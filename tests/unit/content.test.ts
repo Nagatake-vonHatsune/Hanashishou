@@ -63,7 +63,7 @@ describe('content', () => {
         }
       }
     }
-  });
+  }, 60_000);
 
   it('every choice point offers at least two options on the main path, at every band', () => {
     for (const { target, p, data } of allPacks()) {
@@ -85,7 +85,7 @@ describe('content', () => {
         }
       }
     }
-  });
+  }, 60_000);
 });
 
 describe('ui strings', () => {

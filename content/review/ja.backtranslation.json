@@ -268,5 +268,40 @@
     "action.rule": "For {value}, do not use the bathroom.",
     "action.start": "If the noisy work starts before {value} again, send a message to Mrs Lee (12-3B).",
     "predict.neighbour_first.why": "With neighbours, if you greet them pleasantly before talking about the problem, the relationship stays good. After all, you will live next door for a long time."
+  },
+  "ms:health": {
+    "pack.blurb": "Clinics, doctors and medicine in Malaysia, in Malay.",
+    "episode.clinic_visit.blurb": "You feel unwell. Register at the clinic in Malay, convey your symptoms, and understand the explanation of the medicine.",
+    "explain.panel_clinic": "Many Malaysian companies have \"klinik panel\" (contracted clinics). If you show the company card, the company pays. At other clinics you pay \"bayar sendiri\" (at your own expense), and in some cases you can claim later.",
+    "explain.apa_masalah": "\"Apa masalahnya hari ini?\" (What is the matter today?) is the doctor's first question. Say your main symptom first, and next convey since when.",
+    "explain.finish_all": "\"Mesti habiskan semua\" means to take all the tablets in the bag even if you get better partway. \"dah rasa sihat\" is the spoken form of \"sudah rasa sihat\" (already got better). If you don't understand, ask \"Perlu habiskan semua?\".",
+    "explain.two_medicines": "When you receive two kinds of medicine, the way of taking them is often different. For each one, repeating and checking what it is for, how many tablets, and how many times gives peace of mind.",
+    "note.number.why": "You will be called by this number, not your name.",
+    "note.room.why": "It is the place to wait so that you don't miss your number.",
+    "note.mc.why": "It is how many days of sick leave there are. You need to inform the company.",
+    "note.dose.why": "It is the most important point. How many times a day to take the antibiotics.",
+    "note.when.why": "Taking them after meals is also part of the instructions.",
+    "note.course.why": "Even if you get better, you finish taking them all.",
+    "predict.id_first.why": "At Malaysian clinics, registration comes first, so you are first asked for an IC (Malaysians) or passport (foreign residents).",
+    "game.clinic_symptom_back.hint": "Symptom + since when. Build backwards from \"semalam.\".",
+    "episode.dentist_booking.blurb": "Phone in Malay to book a dental check-up, clearly convey the spelling of your name, and when your plans change, change the appointment.",
+    "explain.spelling_letters": "On the phone, letters like D and T, M and N are easy to mishear. Spell names one letter at a time, and use words for difficult letters. \"T untuk Tango, K untuk Kilo\". This is the international spelling alphabet, and it is also used in Malaysia.",
+    "note.appt.why": "It is the booked time. When you call to change it, you will be asked.",
+    "note.early.why": "At clinics, you are often told to come early for registration.",
+    "note.new_appt.why": "It is the new time that replaces the first appointment.",
+    "action.mc": "Send the MC ({value}) to the company.",
+    "action.dose": "Take one antibiotic tablet, {value}.",
+    "action.when": "Take the antibiotics {value}.",
+    "action.course": "Even if you get better, finish taking all the antibiotics.",
+    "action.new_appt": "On {value}, go to Smile Dental 10 minutes early.",
+    "predict.dental_first.why": "The clinic first needs to know what is needed (check-up, cleaning, pain) and book the appropriate time. After that, you are asked your name.",
+    "game.dental_book_front.hint": "A polite booking: Saya hendak menempah ..."
+  },
+  "ms:shared": {
+    "explain.apology_brief": "In Malay too, as in English, a short \"maaf\" and \"terima kasih\" are natural and sound confident. If you apologise many times, the other person may feel awkward.",
+    "explain.too_formal": "Very stiff Malay (\"Saya amat berbesar hati atas kerjasama tuan\") sounds like an official letter. Between colleagues, giving specific thanks in polite everyday Malay sounds friendlier.",
+    "explain.dont_fake_understanding": "When nervous, you want to say \"ya\" without understanding. It usually becomes a source of confusion later. Asking back is normal and not rude. Say \"Maaf, apa maksudnya?\" or \"Boleh ulang sekali lagi?\".",
+    "explain.dont_agree_if_you_cant": "If you agree to an inconvenient time out of courtesy, it becomes a bigger problem later. Giving a polite \"Maaf, ...\" and a different plan is better for everyone.",
+    "feature.passive_di": "Passive using di- (focusing on the action, not the person: \"dihantar\", \"dimulakan\")"
   }
 }

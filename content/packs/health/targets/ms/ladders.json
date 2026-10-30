@@ -1,0 +1,173 @@
+{
+  "ask_clarify": {
+    "1": {
+      "text": "Maaf? Sekali lagi, ya.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Maaf, boleh ulang sekali lagi?",
+      "features": [
+        "polite_request"
+      ]
+    },
+    "3": {
+      "text": "Maaf, saya kurang dengar tadi. Maksudnya, sama ada syarikat saya yang bayar?",
+      "features": [
+        "admits_missing",
+        "checks_guess"
+      ]
+    },
+    "4": {
+      "text": "Maaf, saya kurang biasa dengan istilah itu. Maksudnya, sama ada syarikat saya menanggung kos rawatan, atau saya bayar sendiri?",
+      "features": [
+        "explains_why",
+        "offers_options"
+      ]
+    }
+  },
+  "describe_symptoms": {
+    "1": {
+      "text": "Saya demam.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Saya demam dan sakit tekak sejak semalam.",
+      "features": [
+        "duration",
+        "adds_symptom"
+      ]
+    },
+    "3": {
+      "text": "Saya demam sejak semalam, dan tekak saya agak sakit, terutamanya bila menelan.",
+      "features": [
+        "adds_detail"
+      ]
+    },
+    "4": {
+      "text": "Saya demam sejak semalam, dan tekak saya sangat sakit, terutamanya semasa menelan. Saya juga berasa sangat letih.",
+      "features": [
+        "natural_idiom",
+        "adds_symptom",
+        "standard_form"
+      ]
+    }
+  },
+  "ask_mc": {
+    "1": {
+      "text": "Ya. Saya perlukan MC.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Ya, boleh saya dapatkan MC untuk hari ini?",
+      "features": [
+        "polite_request",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "Ya, tolong. Boleh saya dapatkan MC untuk hari ini? Rasanya saya tidak larat bekerja begini.",
+      "features": [
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "Kalau boleh, ya. Bolehkah saya dapatkan MC untuk hari ini dan esok? Saya tidak mahu menjangkiti rakan sekerja.",
+      "features": [
+        "conditional_softener",
+        "considers_others"
+      ]
+    }
+  },
+  "confirm_instructions": {
+    "1": {
+      "text": "Okey. Tiga kali sehari, selepas makan, habiskan semua.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Jadi, satu biji tiga kali sehari selepas makan, dan saya habiskan semua, betul?",
+      "features": [
+        "tag_check"
+      ]
+    },
+    "3": {
+      "text": "Saya hendak pastikan: satu biji antibiotik tiga kali sehari selepas makan, dan saya perlu habiskan semuanya?",
+      "features": [
+        "check_opener",
+        "precise_noun"
+      ]
+    },
+    "4": {
+      "text": "Biar saya pastikan saya faham: satu biji antibiotik tiga kali sehari selepas makan, habiskan semuanya, dan paracetamol hanya bila perlu, maksimum empat kali sehari?",
+      "features": [
+        "full_summary",
+        "adds_second_point"
+      ]
+    }
+  },
+  "book_appt": {
+    "1": {
+      "text": "Saya hendak jumpa doktor gigi.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Helo, saya hendak buat temu janji dengan doktor gigi.",
+      "features": [
+        "polite_opener"
+      ]
+    },
+    "3": {
+      "text": "Hai, saya hendak tempah pemeriksaan dan cuci gigi.",
+      "features": [
+        "precise_noun"
+      ]
+    },
+    "4": {
+      "text": "Hai, saya ingin menempah pemeriksaan gigi dan pembersihan karang gigi. Salah satu gigi saya agak ngilu sejak seminggu.",
+      "features": [
+        "formal_request",
+        "adds_detail",
+        "duration"
+      ]
+    }
+  },
+  "reschedule": {
+    "1": {
+      "text": "Saya tidak boleh datang pada hari Selasa. Boleh tukar?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Maaf, saya tidak boleh datang pada hari Selasa. Boleh saya tukar temu janji?",
+      "features": [
+        "apology_opener",
+        "direct_request"
+      ]
+    },
+    "3": {
+      "text": "Maaf, ada urusan mendadak pada hari Selasa. Bolehkah temu janji saya dipindahkan ke hari lain lewat minggu ini?",
+      "features": [
+        "gives_reason",
+        "possibility_question",
+        "passive_di"
+      ]
+    },
+    "4": {
+      "text": "Malangnya, ada urusan mendadak pada hari Selasa. Bolehkah temu janji saya dipindahkan ke hari Khamis atau Jumaat, sebaik-baiknya pada waktu pagi?",
+      "features": [
+        "softened_refusal",
+        "specifies_time"
+      ]
+    }
+  }
+}
