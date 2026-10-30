@@ -894,5 +894,116 @@
         "landing"
       ]
     }
+  },
+  "order": {
+    "band": 1,
+    "pos": "verb",
+    "synonyms": [
+      "ask for"
+    ],
+    "antonyms": [
+      "cancel"
+    ],
+    "collocations": [
+      "order food",
+      "order a drink",
+      "ready to order"
+    ],
+    "examples": {
+      "1": "I want to order now.",
+      "3": "I ordered a teh tarik, not a teh O."
+    },
+    "gap": {
+      "sentence": "I ___ a teh tarik, not a teh O.",
+      "distractors": [
+        "orders",
+        "ordering"
+      ],
+      "answer": "ordered"
+    },
+    "opposite": {
+      "sentence": "I ordered a teh tarik.",
+      "answer": "I cancelled my teh tarik.",
+      "distractors": [
+        "I asked for a teh tarik.",
+        "I got a teh tarik."
+      ]
+    }
+  },
+  "bill": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "check"
+    ],
+    "antonyms": [],
+    "notes": {
+      "check": "American English"
+    },
+    "collocations": [
+      "ask for the bill",
+      "pay the bill",
+      "split the bill"
+    ],
+    "examples": {
+      "1": "Can I have the bill?",
+      "3": "Could I have the bill, please? We're in a hurry."
+    },
+    "gap": {
+      "sentence": "Could I have the ___, please?",
+      "distractors": [
+        "bell",
+        "ball"
+      ]
+    }
+  },
+  "less sweet": {
+    "band": 2,
+    "pos": "phrase",
+    "synonyms": [
+      "less sugar"
+    ],
+    "antonyms": [
+      "extra sweet"
+    ],
+    "collocations": [
+      "teh tarik less sweet"
+    ],
+    "examples": {
+      "2": "A teh tarik, less sweet, please.",
+      "3": "Could I get it less sweet? I'm cutting down on sugar."
+    },
+    "gap": {
+      "sentence": "One teh tarik, ___, please. Not too much sugar.",
+      "distractors": [
+        "less sweat",
+        "lesser sweet"
+      ],
+      "answer": "less sweet"
+    }
+  },
+  "bother": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "disturb",
+      "trouble"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "sorry to bother you",
+      "don't bother"
+    ],
+    "examples": {
+      "2": "Sorry to bother you.",
+      "4": "Sorry to bother you, I think this might be someone else's drink."
+    },
+    "gap": {
+      "sentence": "Sorry to ___ you, I think this is the wrong drink.",
+      "distractors": [
+        "brother",
+        "border"
+      ]
+    }
   }
 }

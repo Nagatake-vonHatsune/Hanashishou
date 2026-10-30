@@ -3,8 +3,18 @@
   "order": 1,
   "icon": "🏢",
   "characters": {
-    "Priya": { "name": "Priya (Finance)", "avatar": "📊" },
-    "Mr Lim": { "name": "Mr Lim (your manager)", "avatar": "🗂️" }
+    "Priya": {
+      "name": "Priya (Finance)",
+      "avatar": "📊"
+    },
+    "Mr Lim": {
+      "name": "Mr Lim (your manager)",
+      "avatar": "🗂️"
+    },
+    "Daniel": {
+      "name": "Daniel (Sales)",
+      "avatar": "🧾"
+    }
   },
   "chapters": [
     {
@@ -15,9 +25,33 @@
           "story": "report_deadline",
           "minutes": 12,
           "scenes": [
-            { "id": "o1_the_request", "minutes": 3 },
-            { "id": "o2_not_ready", "minutes": 5 },
-            { "id": "o3_before_the_meeting", "minutes": 4 }
+            {
+              "id": "o1_the_request",
+              "minutes": 3
+            },
+            {
+              "id": "o2_not_ready",
+              "minutes": 5
+            },
+            {
+              "id": "o3_before_the_meeting",
+              "minutes": 4
+            }
+          ]
+        },
+        {
+          "id": "extra_task",
+          "story": "extra_task",
+          "minutes": 8,
+          "scenes": [
+            {
+              "id": "x1_the_favour",
+              "minutes": 4
+            },
+            {
+              "id": "x2_next_week",
+              "minutes": 3
+            }
           ]
         }
       ]

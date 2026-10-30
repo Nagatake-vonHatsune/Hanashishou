@@ -1,11 +1,12 @@
 // First-run check (SPEC 11): can this device speak English offline? If not, how to get a voice.
 
 import { href, go, useProfile } from '../app/hooks';
-import { cs, t } from '../i18n';
+import { t, cl } from '../i18n';
 import { Mascot } from '../mascot/Mascot';
-import { chooseVoice, detectPlatform, englishVoices, speak, supported, voiceStatus } from '../speech';
+import { chooseVoice, detectPlatform, englishVoices, SAMPLE_TEXT, speak, supported, voiceStatus } from '../speech';
+import { OptionRows } from '../app/OptionRows';
 import { useVoices } from '../speech/useVoices';
-import { update, SUPPORT_LANGS } from '../store';
+import { update } from '../store';
 import { initialLevel } from '../level';
 import { BANDS, type Band } from '../content/types';
 
@@ -17,7 +18,7 @@ export function VoiceCheck({ onboarding }: { onboarding: boolean }) {
   const voice = chooseVoice(profile.settings.voiceURI);
   const local = englishVoices().filter((v) => v.localService);
 
-  const test = () => speak(t('voice.sample'), { voiceURI: profile.settings.voiceURI, rate: profile.settings.rate });
+  const test = () => speak(SAMPLE_TEXT, { voiceURI: profile.settings.voiceURI, rate: profile.settings.rate });
   const setBand = (b: Band) => {
     update('settings', (s) => ({ ...s, startBand: b }));
     update('level', () => initialLevel(b));
@@ -58,14 +59,7 @@ export function VoiceCheck({ onboarding }: { onboarding: boolean }) {
       {onboarding && (
         <div class="card">
           <h2>{t('onboarding.support')}</h2>
-          <p class="muted small">{t('settings.support.hint')}</p>
-          <div class="segmented">
-            {SUPPORT_LANGS.map((l) => (
-              <button key={l} type="button" class={`btn${profile.settings.supportLang === l ? ' primary' : ''}`} onClick={() => update('settings', (s) => ({ ...s, supportLang: l }))}>
-                {t(`settings.support.${l}`)}
-              </button>
-            ))}
-          </div>
+          <OptionRows rows={['uiLang', 'supportLang']} compact />
         </div>
       )}
 
@@ -76,10 +70,18 @@ export function VoiceCheck({ onboarding }: { onboarding: boolean }) {
           <div class="band-picker">
             {BANDS.map((b) => (
               <button key={b} type="button" class={`btn${profile.level.band === b ? ' primary' : ''}`} onClick={() => setBand(b)}>
-                {cs(`band.${b}`)}
+                {cl(`band.${b}`)}
               </button>
             ))}
           </div>
+        </div>
+      )}
+
+      {onboarding && (
+        <div class="card">
+          <h2>{t('onboarding.play')}</h2>
+          <p class="muted small">{t('settings.play.hint')}</p>
+          <OptionRows rows={['assist', 'timer']} compact />
         </div>
       )}
 

@@ -83,6 +83,9 @@ export interface SpeakOptions {
 
 export const SLOW_FACTOR = 0.65;
 
+/** Spoken by "Test voice". Always English: the voices are English whatever the interface language. */
+export const SAMPLE_TEXT = "Hello! I'm ready to practise with you.";
+
 /** Must be called directly from a tap/click handler (iOS). Returns false when speech is unavailable. */
 export function speak(text: string, opts: SpeakOptions = {}): boolean {
   if (!supported || !text.trim()) return false;

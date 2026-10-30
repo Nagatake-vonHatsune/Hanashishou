@@ -1,20 +1,146 @@
 {
   "ask_file": {
-    "1": { "text": "Can you send me the file?", "features": ["basic_request"] },
-    "2": { "text": "Could you send me the file when you have a moment?", "features": ["softer_modal", "time_softener"] },
-    "3": { "text": "Would you mind sending me the file before Thursday's meeting? I'd like to review it first.", "features": ["indirect_request", "deadline", "gives_reason"] },
-    "4": { "text": "If it's not too much trouble, could you send the file through before Thursday? That way I can flag anything before we meet.", "features": ["conditional_softener", "phrasal_verb", "purpose_clause"] }
+    "1": {
+      "text": "Can you send me the file?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Could you send me the file when you have a moment?",
+      "features": [
+        "softer_modal",
+        "time_softener"
+      ]
+    },
+    "3": {
+      "text": "Would you mind sending me the file before Thursday's meeting? I'd like to review it first.",
+      "features": [
+        "indirect_request",
+        "deadline",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "If it's not too much trouble, could you send the file through before Thursday? That way I can flag anything before we meet.",
+      "features": [
+        "conditional_softener",
+        "phrasal_verb",
+        "purpose_clause"
+      ]
+    }
   },
   "accept_draft": {
-    "1": { "text": "OK. Please send the draft.", "features": ["basic_request"] },
-    "2": { "text": "That's fine. Can you send the draft today and the final version later?", "features": ["reassurance", "two_step_plan"] },
-    "3": { "text": "No problem. Could you send the draft today, and the final figures once they're confirmed?", "features": ["softer_modal", "condition_clause"] },
-    "4": { "text": "That works for me. If you could send the draft today, I'll start on it, and you can send the confirmed figures when they're ready.", "features": ["positive_agreement", "offers_own_action"] }
+    "1": {
+      "text": "OK. Please send the draft.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "That's fine. Can you send the draft today and the final version later?",
+      "features": [
+        "reassurance",
+        "two_step_plan"
+      ]
+    },
+    "3": {
+      "text": "No problem. Could you send the draft today, and the final figures once they're confirmed?",
+      "features": [
+        "softer_modal",
+        "condition_clause"
+      ]
+    },
+    "4": {
+      "text": "That works for me. If you could send the draft today, I'll start on it, and you can send the confirmed figures when they're ready.",
+      "features": [
+        "positive_agreement",
+        "offers_own_action"
+      ]
+    }
   },
   "thank_colleague": {
-    "1": { "text": "Thanks for the file.", "features": ["basic_statement"] },
-    "2": { "text": "Thank you for sending the figures so quickly.", "features": ["reason_phrase"] },
-    "3": { "text": "Thanks so much for getting the figures to me in time. It really helped.", "features": ["intensifier", "impact_statement"] },
-    "4": { "text": "Thanks for getting the final figures to me before the meeting. I know it's month-end, so I really appreciate it.", "features": ["shows_empathy", "appreciation_verb"] }
+    "1": {
+      "text": "Thanks for the file.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Thank you for sending the figures so quickly.",
+      "features": [
+        "reason_phrase"
+      ]
+    },
+    "3": {
+      "text": "Thanks so much for getting the figures to me in time. It really helped.",
+      "features": [
+        "intensifier",
+        "impact_statement"
+      ]
+    },
+    "4": {
+      "text": "Thanks for getting the final figures to me before the meeting. I know it's month-end, so I really appreciate it.",
+      "features": [
+        "shows_empathy",
+        "appreciation_verb"
+      ]
+    }
+  },
+  "decline_favour": {
+    "1": {
+      "text": "Sorry, I can't. I'm busy on Friday.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Sorry, I can't on Friday. I have a deadline. Maybe ask Aisyah?",
+      "features": [
+        "gives_reason",
+        "offers_alternative"
+      ]
+    },
+    "3": {
+      "text": "I'm afraid I can't take it on Friday, I've got a deadline at 4. Could Aisyah help instead?",
+      "features": [
+        "softened_refusal",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "I'd love to help, but I'm tied up with a 4pm deadline on Friday. Would it help if I briefed Aisyah, or took the follow-up call next week?",
+      "features": [
+        "positive_framing",
+        "offers_options"
+      ]
+    }
+  },
+  "offer_help": {
+    "1": {
+      "text": "Next time, tell me early. I can help.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Next time, if you tell me earlier, I can help.",
+      "features": [
+        "condition_clause"
+      ]
+    },
+    "3": {
+      "text": "If you let me know a few days earlier next time, I'd be happy to help.",
+      "features": [
+        "conditional_offer"
+      ]
+    },
+    "4": {
+      "text": "Happy to help next time. If you give me a couple of days' notice, I can plan around it.",
+      "features": [
+        "positive_agreement",
+        "natural_idiom"
+      ]
+    }
   }
 }

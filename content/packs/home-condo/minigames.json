@@ -2,16 +2,44 @@
   "condo_decline": {
     "type": "phrase_fit",
     "chunks": [
-      { "text": "I'm afraid", "role": "opener" },
-      { "text": "I'll be at work then.", "role": "reason" },
-      { "text": "Would it be possible", "role": "request" },
-      { "text": "to come on Saturday morning instead?", "role": "time" }
+      {
+        "text": "I'm afraid",
+        "role": "opener"
+      },
+      {
+        "text": "I'll be at work then.",
+        "role": "reason"
+      },
+      {
+        "text": "Would it be possible",
+        "role": "request"
+      },
+      {
+        "text": "to come on Saturday morning instead?",
+        "role": "time"
+      }
     ],
-    "distractors": ["can or not?", "you must come"]
+    "distractors": [
+      "can or not?",
+      "you must come"
+    ]
   },
   "condo_words": {
     "type": "vocab_quiz",
-    "words": ["leak", "technician", "avoid"],
+    "words": [
+      "leak",
+      "technician",
+      "avoid"
+    ],
+    "count": 3
+  },
+  "condo_words2": {
+    "type": "vocab_quiz",
+    "words": [
+      "neighbour",
+      "renovation",
+      "remind"
+    ],
     "count": 3
   }
 }

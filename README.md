@@ -5,7 +5,9 @@
 A free, offline, browser-based game for practising spoken English through branching, chat-style conversations set in everyday life in Malaysia. Built for Japanese working adults learning English, playable on phone and PC.
 
 - **Spec:** [SPEC.md](SPEC.md) is the source of truth for scope and design.
-- **Status:** Phase 1 (MVP) feature-complete: four sample episodes (Office, Home and Condo, Daily Life, Health), all node types, three minigames, the Vocabulary Trainer (100-word starter deck), Random picker, Framework Library and Evaluator, all playable offline. Explanations in English plus Japanese or Malay (first drafts, pending native review: see [docs/translation-review.md](docs/translation-review.md)).
+- **Status:** Phase 1 (MVP) complete and live: eight episodes across Office, Home and Condo, Daily Life and Health, all node types, three minigames, the Vocabulary Trainer (116-word starter deck), Random picker, Framework Library and an Evaluator with an action list, all playable offline.
+- **Languages:** interface and explanations in English, Japanese or Malay (Japanese and Malay are first drafts pending native review: see [docs/translation-review.md](docs/translation-review.md)).
+- **Play options** (Settings, or ⚙️ during a scene): help in stages (full, spoilers, partial, none), conversation timer (off, relaxed, natural, quick), notepad (assist, recall, off), listen-first line text, read-aloud, text size (Aa) and four colour themes.
 - **Cost:** zero to run. Static Progressive Web App, no backend, hosted on Cloudflare (Workers static assets, free plan). See [DEPLOY.md](DEPLOY.md).
 - **Writing content:** [docs/AUTHORING.md](docs/AUTHORING.md).
 

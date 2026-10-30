@@ -86,6 +86,12 @@ opposite sentence (`opposite`), nuance finder (`nuance`). Mixed draws from all o
 student's weakest mode. Synonym distractors are other headwords of the same part of speech, so write
 synonyms carefully: two headwords that share a synonym are never used as distractors for each other.
 
+## Action lists
+
+A `#note` becomes an item on the student's end-of-episode action list when the pack's language files have
+`action.<label>`, for example `"action.visit": "Be at home on {value} for the technician."` (`{value}` is the
+note's value). Aim for every episode to end on a concrete outcome: an agreed time, a place, an instruction.
+
 ## Rules the build checks
 
 - Every episode has at least one `#loop`, one `#recall`, one `#game` and one `#pattern` (SPEC 14.12).

@@ -4,7 +4,7 @@
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { loadIndex, loadPack } from '../content/loader';
-import { bi, cs, t } from '../i18n';
+import { bi, t, cl } from '../i18n';
 import { BilingualText } from '../nodes/BilingualText';
 import { getProfile, type VocabEntry } from '../store';
 import { speak } from '../speech';
@@ -133,7 +133,7 @@ export function Vocabulary() {
           const cards = Object.entries(packs[p.id]?.vocab ?? {});
           return (
             <div key={p.id} class="starter-row">
-              <div class="starter-title">{p.icon} {cs('pack.title', p.id)}</div>
+              <div class="starter-title">{p.icon} {cl('pack.title', p.id)}</div>
               <div class="band-picker">
                 {BANDS.map((b) => {
                   const left = cards.filter(([w, c]) => c.band === b && !deck[w]).length;
@@ -147,11 +147,11 @@ export function Vocabulary() {
                       disabled={!left}
                       onClick={() => {
                         const n = addStarterDeck(packs[p.id], b as Band);
-                        setAdded(t('vocab.starter.added', { n, deck: `${cs('pack.title', p.id)} · ${cs(`band.${b}`)}` }));
+                        setAdded(t('vocab.starter.added', { n, deck: `${cl('pack.title', p.id)} · ${cl(`band.${b}`)}` }));
                       }}
                       data-testid="starter-add"
                     >
-                      {cs(`band.${b}`)} {left ? `+${left}` : '✓'}
+                      {cl(`band.${b}`)} {left ? `+${left}` : '✓'}
                     </button>
                   );
                 })}
@@ -173,7 +173,7 @@ export function Vocabulary() {
                   <button type="button" class="word-row" onClick={() => setView({ name: 'card', word: e.word })}>
                     <span>{e.word}</span>
                     <span class="muted small">
-                      {cs(`band.${cardOf(e)!.band}`)} · {!e.lastReviewed ? t('vocab.new') : e.srs.due <= Date.now() ? t('vocab.due') : t('vocab.nextIn', { d: Math.max(1, Math.round((e.srs.due - Date.now()) / 86400000)) })}
+                      {cl(`band.${cardOf(e)!.band}`)} · {!e.lastReviewed ? t('vocab.new') : e.srs.due <= Date.now() ? t('vocab.due') : t('vocab.nextIn', { d: Math.max(1, Math.round((e.srs.due - Date.now()) / 86400000)) })}
                     </span>
                   </button>
                 </li>
@@ -190,7 +190,7 @@ function CardView({ word, card, entry, supportLang }: { word: string; card: Voca
   return (
     <article class="card vocab-card">
       <div class="row">
-        <span class="chip">{cs(`band.${card.band}`)}</span>
+        <span class="chip">{cl(`band.${card.band}`)}</span>
         <span class="muted">{card.pos}</span>
         <button type="button" class="icon-btn" aria-label={t('speech.replay')} onClick={() => say(word)}>🔊</button>
       </div>
@@ -208,7 +208,7 @@ function CardView({ word, card, entry, supportLang }: { word: string; card: Voca
         <ul>
           {Object.entries(card.examples).map(([b, s]) => (
             <li key={b}>
-              <span class="muted small">{cs(`band.${b}`)}</span> {s}
+              <span class="muted small">{cl(`band.${b}`)}</span> {s}
             </li>
           ))}
         </ul>

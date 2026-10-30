@@ -3,9 +3,22 @@
   "order": 2,
   "icon": "🏠",
   "characters": {
-    "Aini": { "name": "Aini (management office)", "avatar": "🏢" },
-    "Guard": { "name": "Security guard", "avatar": "🛡️" },
-    "Mr Raju": { "name": "Mr Raju (technician)", "avatar": "🔧" }
+    "Aini": {
+      "name": "Aini (management office)",
+      "avatar": "🏢"
+    },
+    "Guard": {
+      "name": "Security guard",
+      "avatar": "🛡️"
+    },
+    "Mr Raju": {
+      "name": "Mr Raju (technician)",
+      "avatar": "🔧"
+    },
+    "Mrs Lee": {
+      "name": "Mrs Lee (neighbour, 12-3B)",
+      "avatar": "🌿"
+    }
   },
   "chapters": [
     {
@@ -16,9 +29,33 @@
           "story": "ceiling_leak",
           "minutes": 12,
           "scenes": [
-            { "id": "h1_report", "minutes": 3 },
-            { "id": "h2_the_visit", "minutes": 4 },
-            { "id": "h3_saturday", "minutes": 5 }
+            {
+              "id": "h1_report",
+              "minutes": 3
+            },
+            {
+              "id": "h2_the_visit",
+              "minutes": 4
+            },
+            {
+              "id": "h3_saturday",
+              "minutes": 5
+            }
+          ]
+        },
+        {
+          "id": "noisy_renovation",
+          "story": "noisy_renovation",
+          "minutes": 8,
+          "scenes": [
+            {
+              "id": "n1_knock",
+              "minutes": 4
+            },
+            {
+              "id": "n2_too_early",
+              "minutes": 4
+            }
           ]
         }
       ]

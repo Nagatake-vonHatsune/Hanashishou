@@ -1,20 +1,146 @@
 {
   "report_problem": {
-    "1": { "text": "There is water from my ceiling.", "features": ["basic_statement"] },
-    "2": { "text": "Hello, I'd like to report a leak. There's water coming from my bathroom ceiling.", "features": ["polite_opener", "precise_noun"] },
-    "3": { "text": "Hi, I'm calling to report a leak. Water's been dripping from my bathroom ceiling since this morning.", "features": ["duration", "precise_detail"] },
-    "4": { "text": "Hi, I'd like to report a leak, please. Water's been dripping from my bathroom ceiling since this morning, and it seems to be getting worse.", "features": ["adds_development", "hedge"] }
+    "1": {
+      "text": "There is water from my ceiling.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Hello, I'd like to report a leak. There's water coming from my bathroom ceiling.",
+      "features": [
+        "polite_opener",
+        "precise_noun"
+      ]
+    },
+    "3": {
+      "text": "Hi, I'm calling to report a leak. Water's been dripping from my bathroom ceiling since this morning.",
+      "features": [
+        "duration",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "Hi, I'd like to report a leak, please. Water's been dripping from my bathroom ceiling since this morning, and it seems to be getting worse.",
+      "features": [
+        "adds_development",
+        "hedge"
+      ]
+    }
   },
   "decline_slot": {
-    "1": { "text": "I'm not free then. Can someone come after 6?", "features": ["basic_request"] },
-    "2": { "text": "Sorry, I'm at work then. Is it possible to come after 6pm?", "features": ["apology_opener", "gives_reason", "possibility_question"] },
-    "3": { "text": "I'm afraid I'll be at work then. Would it be possible to come after 6pm, or on Saturday morning?", "features": ["softened_refusal", "offers_alternative"] },
-    "4": { "text": "Unfortunately I'll be at work until 6. Would it be possible to send someone after that, or on Saturday morning if that's easier?", "features": ["precise_detail", "considers_other_side"] }
+    "1": {
+      "text": "I'm not free then. Can someone come after 6?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Sorry, I'm at work then. Is it possible to come after 6pm?",
+      "features": [
+        "apology_opener",
+        "gives_reason",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "I'm afraid I'll be at work then. Would it be possible to come after 6pm, or on Saturday morning?",
+      "features": [
+        "softened_refusal",
+        "offers_alternative"
+      ]
+    },
+    "4": {
+      "text": "Unfortunately I'll be at work until 6. Would it be possible to send someone after that, or on Saturday morning if that's easier?",
+      "features": [
+        "precise_detail",
+        "considers_other_side"
+      ]
+    }
   },
   "check_understanding": {
-    "1": { "text": "OK. Two days, no bathroom.", "features": ["basic_statement"] },
-    "2": { "text": "So I shouldn't use this bathroom for two days, right?", "features": ["tag_check"] },
-    "3": { "text": "Just to check: I shouldn't use this bathroom for two days, and the office will contact the owner upstairs?", "features": ["check_opener", "adds_second_point"] },
-    "4": { "text": "Just so I'm clear: I should avoid using this bathroom for the next two days, and the management office will get in touch with the owner upstairs. Is that right?", "features": ["full_summary", "phrasal_verb"] }
+    "1": {
+      "text": "OK. Two days, no bathroom.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "So I shouldn't use this bathroom for two days, right?",
+      "features": [
+        "tag_check"
+      ]
+    },
+    "3": {
+      "text": "Just to check: I shouldn't use this bathroom for two days, and the office will contact the owner upstairs?",
+      "features": [
+        "check_opener",
+        "adds_second_point"
+      ]
+    },
+    "4": {
+      "text": "Just so I'm clear: I should avoid using this bathroom for the next two days, and the management office will get in touch with the owner upstairs. Is that right?",
+      "features": [
+        "full_summary",
+        "phrasal_verb"
+      ]
+    }
+  },
+  "raise_noise": {
+    "1": {
+      "text": "The noise is very loud. Please start later.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Sorry to bother you. The drilling is very loud in the morning. Could it start later?",
+      "features": [
+        "apology_opener",
+        "softer_modal"
+      ]
+    },
+    "3": {
+      "text": "Sorry to bother you. I work from home on Saturdays, and the drilling's quite loud. Would it be possible to start a bit later?",
+      "features": [
+        "gives_reason",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "I'm sorry to bring this up, but I work from home some Saturdays and the drilling makes calls difficult. Would it be possible for the noisiest work to start after 10?",
+      "features": [
+        "explains_effect",
+        "precise_detail"
+      ]
+    }
+  },
+  "remind_politely": {
+    "1": {
+      "text": "Please remind the contractor: 10am.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "No problem, but could you remind the contractor to start at 10?",
+      "features": [
+        "reassurance",
+        "softer_modal"
+      ]
+    },
+    "3": {
+      "text": "I understand, these things happen. Could you remind the contractor about the 10am start, please?",
+      "features": [
+        "shows_empathy"
+      ]
+    },
+    "4": {
+      "text": "No worries, I know it's hard to control. Would you mind reminding the contractor about the 10am start? It'd really help on my work days.",
+      "features": [
+        "indirect_request",
+        "impact_statement"
+      ]
+    }
   }
 }

@@ -720,5 +720,109 @@
       ],
       "why": "Use \"pretend to + verb\" (\"pretend to understand\") or \"pretend that + a full sentence\"."
     }
+  },
+  "appointment": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "booking"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "make an appointment",
+      "book an appointment",
+      "change an appointment"
+    ],
+    "examples": {
+      "2": "I'd like to make an appointment.",
+      "3": "Could we move my appointment to Thursday?"
+    },
+    "gap": {
+      "sentence": "I'd like to make an ___ with the dentist.",
+      "distractors": [
+        "apartment",
+        "agreement"
+      ]
+    }
+  },
+  "check-up": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "examination"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "dental check-up",
+      "go for a check-up",
+      "yearly check-up"
+    ],
+    "examples": {
+      "2": "I need a dental check-up.",
+      "3": "I'd like to book a check-up and a cleaning."
+    },
+    "gap": {
+      "sentence": "I'd like to book a dental ___, please.",
+      "distractors": [
+        "check-in",
+        "check-out"
+      ]
+    }
+  },
+  "spell": {
+    "band": 1,
+    "pos": "verb",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "spell your name",
+      "spell it out",
+      "how do you spell"
+    ],
+    "examples": {
+      "1": "Can you spell your name?",
+      "3": "It's T-A-N-A-K-A. Shall I spell it again?"
+    },
+    "gap": {
+      "sentence": "Could you ___ your name for me, please?",
+      "distractors": [
+        "spill",
+        "spin"
+      ]
+    }
+  },
+  "reschedule": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "move",
+      "change"
+    ],
+    "antonyms": [
+      "keep"
+    ],
+    "collocations": [
+      "reschedule an appointment",
+      "reschedule for"
+    ],
+    "examples": {
+      "2": "Can I reschedule?",
+      "3": "I need to reschedule my appointment to Thursday."
+    },
+    "gap": {
+      "sentence": "Something came up, so I need to ___ my appointment.",
+      "distractors": [
+        "reschedules",
+        "schedule"
+      ]
+    },
+    "opposite": {
+      "sentence": "I need to reschedule my appointment.",
+      "answer": "I can keep my appointment.",
+      "distractors": [
+        "I need to move my appointment.",
+        "I need to change my appointment."
+      ]
+    }
   }
 }

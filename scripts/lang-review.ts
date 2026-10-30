@@ -13,6 +13,7 @@ const langs = fs.readdirSync(path.join(C, 'lang')).filter((l) => l !== 'en').sor
 const cell = (s: string | undefined) => (s ?? '').replaceAll('|', '\\|').replaceAll('\n', ' ');
 
 const sections: [string, string, (lang: string) => string][] = [
+  ['ui', path.join(C, 'lang', 'en', 'ui.json'), (l) => path.join(C, 'lang', l, 'ui.json')],
   ['shared', path.join(C, 'lang', 'en', 'shared.json'), (l) => path.join(C, 'lang', l, 'shared.json')],
   ...fs.readdirSync(path.join(C, 'packs')).sort().map(
     (p) => [p, path.join(C, 'packs', p, 'lang', 'en.json'), (l: string) => path.join(C, 'packs', p, 'lang', `${l}.json`)] as [string, string, (l: string) => string],

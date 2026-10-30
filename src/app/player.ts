@@ -11,13 +11,15 @@ import { checkRecall, words, type Note, type RecallCheck } from '../notepad';
 import { evaluate, type EvalResult, type SessionRecord } from '../evaluator';
 import { getProfile, sceneKey, update } from '../store';
 import { addToDeck } from '../vocab/deck';
+import { hasContent } from '../i18n';
 import type { Band, ContentIndex, EpisodeMeta, PackData } from '../content/types';
 import type { MinigameResult } from '../minigames/types';
 
 export type Item =
   | { id: string; kind: 'line'; speaker: string; text: string; explain?: string; notes: NoteTag[]; loop: boolean; recall?: RecallCheck }
   | { id: string; kind: 'narration'; text: string; explain?: string }
-  | { id: string; kind: 'you'; text: string; tone?: string; lvl?: Band; stretch?: boolean; guess?: boolean; rating?: SpeakRating }
+  | { id: string; kind: 'you'; text: string; tone?: string; lvl?: Band; stretch?: boolean; guess?: boolean; rating?: SpeakRating; late?: boolean }
+  | { id: string; kind: 'nudge'; speaker?: string }
   | { id: string; kind: 'ladder'; key: string; lvl: Band }
   | { id: string; kind: 'recall-result'; correct: boolean; label: string; explain?: string }
   | { id: string; kind: 'game-result'; score: number; mistakes: number }
@@ -62,6 +64,10 @@ export class Player {
   private lastTags = new TagSet();
   private prediction?: Prediction;
   private afterBlocking?: () => void;
+  private late = false; // the conversation timer ran out before the student answered
+
+  /** Small scoring cost for answering after the conversation timer ran out (no fail state). */
+  static readonly LATE_PENALTY = 0.15;
 
   constructor(private o: PlayerOptions) {
     this.runner = new StoryRunner(o.storyJson);
@@ -119,7 +125,9 @@ export class Player {
     const band = getProfile().level.band;
     const lvl = choice.tags.num('lvl') as Band | undefined;
     const stretch = !!lvl && lvl > band;
-    const you: Item = { id: uid(), kind: 'you', text: choice.text, tone: choice.tags.get('tone'), lvl, stretch, guess: mode === 'predict' };
+    const late = this.late;
+    this.late = false;
+    const you: Item = { id: uid(), kind: 'you', text: choice.text, tone: choice.tags.get('tone'), lvl, stretch, guess: mode === 'predict', late };
     this.items.push(you);
     for (const w of choice.tags.all('vocab')) addToDeck(w, this.o.packId, choice.text);
 
@@ -131,7 +139,7 @@ export class Player {
       const label = this.lastTags.get('recall') ?? '';
       this.items.push({ id: uid(), kind: 'recall-result', correct, label });
     } else if (lvl) {
-      this.signal({ kind: 'choice', value: choiceValue(lvl, band), lvl, stretch });
+      this.signal({ kind: 'choice', value: Math.max(0, choiceValue(lvl, band) - (late ? Player.LATE_PENALTY : 0)), lvl, stretch });
       this.session.picks.push({ sceneId: this.scene.id, text: choice.text, ladder: choice.tags.get('ladder'), lvl, tone: choice.tags.get('tone'), stretch });
     }
 
@@ -159,7 +167,8 @@ export class Player {
     const { youItemId, text } = this.interaction;
     const you = this.items.find((i) => i.id === youItemId);
     if (you && you.kind === 'you') you.rating = rating;
-    else this.items.push({ id: uid(), kind: 'you', text, rating });
+    else this.items.push({ id: uid(), kind: 'you', text, rating, late: this.late });
+    this.late = false;
     this.signal({ kind: 'speak', value: SPEAK_VALUES[rating] });
     this.unblock();
   }
@@ -169,6 +178,15 @@ export class Player {
     this.signal({ kind: 'minigame', value: result.score });
     this.items.push({ id: uid(), kind: 'game-result', score: result.score, mistakes: result.mistakes.length });
     this.unblock();
+  }
+
+  /** The conversation timer ran out: the other person waits and nudges (once per turn). */
+  timeout() {
+    if (this.late || (this.interaction.kind !== 'choices' && this.interaction.kind !== 'speak')) return;
+    this.late = true;
+    const last = [...this.items].reverse().find((i) => i.kind === 'line');
+    this.items.push({ id: uid(), kind: 'nudge', speaker: last?.kind === 'line' ? last.speaker : undefined });
+    this.o.onChange();
   }
 
   /** Notepad recall mode: compare the words the student tapped with the line's key points. */
@@ -194,6 +212,10 @@ export class Player {
   finish(endedEarly: boolean): EvalResult {
     const profile = getProfile();
     const result = evaluate(this.session, profile.level.band, this.o.pack.ladders, this.o.index, endedEarly);
+    // Notes that carry an action (action.<label> in the language files) become the student's action list.
+    result.actions = this.notes
+      .filter((n) => hasContent(`action.${n.label}`, this.o.packId))
+      .map((n) => ({ packId: this.o.packId, label: n.label, value: n.value }));
     update('history', (h) => [...h, result].slice(-100));
     if (endedEarly) {
       // Keep the save so Continue restarts this scene, as a new session.

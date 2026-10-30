@@ -747,5 +747,108 @@
         "Blog"
       ]
     }
+  },
+  "renovation": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "remodelling",
+      "building work"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "kitchen renovation",
+      "under renovation",
+      "renovation noise"
+    ],
+    "examples": {
+      "2": "The renovation is very noisy.",
+      "3": "We're renovating the kitchen; the renovation takes two more weeks."
+    },
+    "gap": {
+      "sentence": "The kitchen ___ will take two more weeks.",
+      "distractors": [
+        "reservation",
+        "revelation"
+      ]
+    }
+  },
+  "contractor": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "builder"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "call the contractor",
+      "hire a contractor"
+    ],
+    "examples": {
+      "2": "The contractor came early.",
+      "3": "I'll tell the contractor to start at 10am."
+    },
+    "gap": {
+      "sentence": "I'll tell the ___ to start the noisy work at 10.",
+      "distractors": [
+        "contract",
+        "contractual"
+      ]
+    }
+  },
+  "drill": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "power drill"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "the drilling",
+      "loud drilling"
+    ],
+    "examples": {
+      "1": "The drill is loud.",
+      "3": "The drilling's quite loud in the morning."
+    },
+    "gap": {
+      "sentence": "The ___ is so loud I can't hear my call.",
+      "distractors": [
+        "drink",
+        "grill"
+      ]
+    }
+  },
+  "remind": {
+    "band": 2,
+    "pos": "verb",
+    "synonyms": [
+      "jog someone's memory"
+    ],
+    "antonyms": [
+      "forget"
+    ],
+    "collocations": [
+      "remind someone about",
+      "remind someone to"
+    ],
+    "examples": {
+      "2": "Please remind me tomorrow.",
+      "3": "Could you remind the contractor about the 10am start?"
+    },
+    "gap": {
+      "sentence": "Could you ___ the contractor to start at 10?",
+      "distractors": [
+        "remember",
+        "remain"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "Please remind me the meeting.",
+        "I reminded about the time."
+      ],
+      "why": "Say \"remind someone about something\" or \"remind someone to do something\"."
+    }
   }
 }

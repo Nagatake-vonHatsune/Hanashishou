@@ -2,15 +2,25 @@
 // features, frameworks) are loaded per pack and per language. Adding a language is a content task.
 
 import uiEn from '../../content/lang/en/ui.json';
+import uiJa from '../../content/lang/ja/ui.json';
+import uiMs from '../../content/lang/ms/ui.json';
 import { loadPackStrings, loadSharedStrings } from '../content/loader';
 import { isPlaceholder } from './placeholder';
 import type { Strings } from '../content/types';
 
-const ui: Strings = uiEn;
+// Interface strings per language; anything missing falls back to English.
+const uiByLang: Record<string, Strings> = { en: uiEn, ja: uiJa as Strings, ms: uiMs as Strings };
+let uiLang = 'en';
 const content: Record<string, Strings> = {};
 
+export function setUiLang(lang: string) {
+  uiLang = uiByLang[lang] ? lang : 'en';
+}
+
+export const has = (key: string) => key in uiEn;
+
 export function t(key: string, vars?: Record<string, string | number>): string {
-  let s = ui[key] ?? key;
+  let s = uiByLang[uiLang][key] ?? (uiEn as Strings)[key] ?? key;
   if (vars) for (const [k, v] of Object.entries(vars)) s = s.replaceAll(`{${k}}`, String(v));
   return s;
 }
@@ -33,6 +43,25 @@ function mergeInto(lang: string, strings: Strings, prefix: string) {
 export function cs(key: string, packId?: string): string {
   const en = content.en ?? {};
   return (packId && en[`${packId}:${key}`]) || en[key] || key;
+}
+
+/** Whether a content string exists in English (pack-local first, then shared). */
+export function hasContent(key: string, packId?: string): boolean {
+  const en = content.en ?? {};
+  return !!((packId && en[`${packId}:${key}`]) || en[key]);
+}
+
+/** Replace {name} placeholders in a bilingual string. */
+export function fill(b: Bilingual, vars: Record<string, string>): Bilingual {
+  const sub = (s?: string) => s && Object.entries(vars).reduce((acc, [k, v]) => acc.replaceAll(`{${k}}`, v), s);
+  return { ...b, en: sub(b.en)!, support: sub(b.support) };
+}
+
+/** A content label (level, tone, pattern, title, feature) in the interface language, falling back to English. */
+export function cl(key: string, packId?: string): string {
+  if (uiLang === 'en') return cs(key, packId);
+  const s = content[uiLang] ?? {};
+  return (packId && s[`${packId}:${key}`]) || s[key] || cs(key, packId);
 }
 
 export interface Bilingual {

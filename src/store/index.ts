@@ -10,6 +10,9 @@ import type { SrsState } from '../vocab/scheduler';
 
 export type SupportLang = 'en' | 'ja' | 'ms';
 export const SUPPORT_LANGS: SupportLang[] = ['en', 'ja', 'ms'];
+export type UiLang = 'en' | 'ja' | 'ms';
+export type Theme = 'lion' | 'teal' | 'neon' | 'flame';
+export type Level4 = 0 | 1 | 2 | 3;
 
 export interface Settings {
   supportLang: SupportLang;
@@ -19,6 +22,12 @@ export interface Settings {
   notepad: NotepadMode;
   startBand: Band;
   firstRunDone: boolean;
+  uiLang: UiLang; // interface language (buttons, menus)
+  theme: Theme;
+  textSize: Level4; // see TEXT_SCALE in app/options.ts
+  timer: Level4; // 0 = off; see TIMER_SECONDS
+  assist: Level4; // 0 full help, 1 spoilers, 2 partial, 3 none
+  lineText: 'show' | 'tap'; // 'tap' hides each line's text until tapped (listen first)
 }
 
 export interface SceneProgress {
@@ -62,6 +71,12 @@ export const defaultSettings: Settings = {
   notepad: 'assist',
   startBand: 2,
   firstRunDone: false,
+  uiLang: 'en',
+  theme: 'lion',
+  textSize: 0,
+  timer: 0,
+  assist: 0,
+  lineText: 'show',
 };
 
 const fresh = (): Profile => ({

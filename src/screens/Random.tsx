@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { loadIndex } from '../content/loader';
-import { cs, t } from '../i18n';
+import { t, cl } from '../i18n';
 import { candidates, pickScene, type RandomFilters, type SceneCandidate } from '../random/pick';
 import { BANDS, type ContentIndex } from '../content/types';
 import { sceneKey } from '../store';
@@ -32,7 +32,7 @@ export function Random() {
           <select value={f.packId} onChange={(e) => set({ packId: (e.target as HTMLSelectElement).value })}>
             <option value="any">{t('random.any')}</option>
             {index.packs.map((p) => (
-              <option key={p.id} value={p.id}>{p.icon} {cs('pack.title', p.id)}</option>
+              <option key={p.id} value={p.id}>{p.icon} {cl('pack.title', p.id)}</option>
             ))}
           </select>
         </label>
@@ -52,7 +52,7 @@ export function Random() {
             <button type="button" class={`btn small${f.band === 'any' ? ' primary' : ''}`} onClick={() => set({ band: 'any' })}>{t('random.any')}</button>
             {BANDS.map((b) => (
               <button key={b} type="button" class={`btn small${f.band === b ? ' primary' : ''}`} onClick={() => set({ band: b })}>
-                {cs(`band.${b}`)}
+                {cl(`band.${b}`)}
               </button>
             ))}
           </div>
@@ -62,9 +62,9 @@ export function Random() {
       {pick ? (
         <section class="card random-pick" data-testid="random-pick">
           <div class="card-kicker">{t(progress ? 'random.leastRecent' : 'random.unplayed')}</div>
-          <h2>{cs(`scene.${pick.sceneId}.title`, pick.packId)}</h2>
+          <h2>{cl(`scene.${pick.sceneId}.title`, pick.packId)}</h2>
           <p class="muted">
-            {cs('pack.title', pick.packId)} · {cs(`episode.${pick.episodeId}.title`, pick.packId)} · {t('browse.minutes', { n: pick.minutes })}
+            {cl('pack.title', pick.packId)} · {cl(`episode.${pick.episodeId}.title`, pick.packId)} · {t('browse.minutes', { n: pick.minutes })}
           </p>
           <div class="row">
             <a class="btn primary" href={href.play(pick.packId, pick.episodeId, { sceneId: pick.sceneId })} data-testid="random-play">▶ {t('random.play')}</a>
