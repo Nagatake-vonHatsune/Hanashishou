@@ -26,9 +26,10 @@ export const assistShows = (level: Level4) => ({
   laddersOpen: level <= 1,
 }) as const;
 
-export type OptionKey = 'timer' | 'assist' | 'notepad' | 'lineText' | 'autoRead' | 'textSize' | 'theme' | 'uiLang' | 'supportLang';
+export type OptionKey = 'targetLang' | 'timer' | 'assist' | 'notepad' | 'lineText' | 'autoRead' | 'textSize' | 'theme' | 'uiLang' | 'supportLang';
 
 export const OPTION_VALUES: { [K in OptionKey]: Settings[K][] } = {
+  targetLang: ['en', 'ja', 'ms'],
   timer: [0, 1, 2, 3],
   assist: [0, 1, 2, 3],
   notepad: ['assist', 'recall', 'off'],

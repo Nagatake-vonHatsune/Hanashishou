@@ -1,0 +1,737 @@
+{
+  "penyambut tetamu": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "kaunter penyambut tetamu",
+      "tanya penyambut tetamu"
+    ],
+    "examples": {
+      "2": "Penyambut tetamu meminta pasport saya.",
+      "4": "Penyambut tetamu menerangkan perbezaan antara panel dan bayar sendiri."
+    },
+    "gap": {
+      "sentence": "___ di kaunter meminta IC atau pasport.",
+      "distractors": [
+        "Pemandu",
+        "Pengawal"
+      ]
+    }
+  },
+  "pasport": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "tunjuk pasport",
+      "nombor pasport"
+    ],
+    "examples": {
+      "1": "Ini pasport saya.",
+      "3": "Penduduk asing biasanya menunjukkan pasport di klinik."
+    },
+    "gap": {
+      "sentence": "Penduduk asing biasanya menunjukkan ___ di klinik.",
+      "distractors": [
+        "tiket",
+        "resit"
+      ]
+    }
+  },
+  "bayar sendiri": {
+    "band": 2,
+    "pos": "expression",
+    "synonyms": [],
+    "antonyms": [
+      "panel"
+    ],
+    "collocations": [
+      "bayar sendiri",
+      "pesakit bayar sendiri"
+    ],
+    "examples": {
+      "2": "Saya bayar sendiri.",
+      "4": "Kalau klinik itu bukan panel, anda perlu bayar sendiri dan tuntut kemudian."
+    },
+    "gap": {
+      "sentence": "Klinik ini bukan panel, jadi saya ___.",
+      "distractors": [
+        "bayar balik",
+        "bayar dulu-dulu"
+      ]
+    }
+  },
+  "kurang dengar": {
+    "band": 2,
+    "pos": "expression",
+    "synonyms": [
+      "tidak dengar jelas"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "maaf, saya kurang dengar",
+      "kurang dengar tadi"
+    ],
+    "examples": {
+      "2": "Maaf, saya kurang dengar.",
+      "4": "Maaf, saya kurang dengar tadi. Boleh ulang sekali lagi?"
+    },
+    "gap": {
+      "sentence": "Maaf, saya ___ tadi. Boleh ulang?",
+      "distractors": [
+        "kurang makan",
+        "kurang tidur"
+      ]
+    }
+  },
+  "istilah": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "perkataan"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "istilah perubatan",
+      "istilah itu"
+    ],
+    "examples": {
+      "3": "Saya tidak faham istilah itu.",
+      "4": "Maaf, saya kurang biasa dengan istilah itu."
+    },
+    "gap": {
+      "sentence": "Maaf, saya kurang biasa dengan ___ itu.",
+      "distractors": [
+        "istimewa",
+        "istirahat"
+      ]
+    }
+  },
+  "menanggung": {
+    "band": 4,
+    "pos": "verb",
+    "synonyms": [
+      "membayar"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "menanggung kos",
+      "ditanggung oleh syarikat"
+    ],
+    "examples": {
+      "3": "Syarikat menanggung kos rawatan.",
+      "4": "Kos rawatan di klinik panel ditanggung oleh syarikat."
+    },
+    "gap": {
+      "sentence": "Syarikat saya ___ kos rawatan di klinik panel.",
+      "distractors": [
+        "menunggu",
+        "menangkap"
+      ]
+    }
+  },
+  "klinik panel": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "klinik panel syarikat",
+      "senarai klinik panel"
+    ],
+    "examples": {
+      "2": "Ini klinik panel syarikat saya.",
+      "4": "Semak senarai klinik panel sebelum pergi supaya tidak perlu bayar sendiri."
+    },
+    "gap": {
+      "sentence": "Syarikat saya bayar kerana ini ___.",
+      "distractors": [
+        "klinik gigi",
+        "kedai ubat"
+      ]
+    }
+  },
+  "berpura-pura": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "berpura-pura faham",
+      "jangan berpura-pura"
+    ],
+    "examples": {
+      "3": "Jangan berpura-pura faham.",
+      "4": "Lebih baik bertanya daripada berpura-pura faham."
+    },
+    "gap": {
+      "sentence": "Jangan ___ faham. Tanya saja.",
+      "distractors": [
+        "berjanji",
+        "bersetuju"
+      ]
+    }
+  },
+  "demam": {
+    "band": 1,
+    "pos": "noun / adjective",
+    "synonyms": [
+      "panas badan"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "demam panas",
+      "kena demam",
+      "demam sejak semalam"
+    ],
+    "examples": {
+      "1": "Saya demam.",
+      "3": "Saya demam sejak semalam."
+    },
+    "gap": {
+      "sentence": "Saya ___ sejak semalam.",
+      "distractors": [
+        "sejuk",
+        "kenyang"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "Saya ada demam sangat banyak.",
+        "Saya demamkan semalam."
+      ],
+      "why": "Simply say \"Saya demam\" (I have a fever). \"Demam panas\" is a high fever."
+    }
+  },
+  "sakit tekak": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "sakit tekak",
+      "ubat sakit tekak"
+    ],
+    "examples": {
+      "1": "Saya sakit tekak.",
+      "3": "Saya demam dan sakit tekak sejak semalam."
+    },
+    "gap": {
+      "sentence": "Saya demam dan ___ sejak semalam.",
+      "distractors": [
+        "sakit kaki",
+        "sakit hati"
+      ]
+    }
+  },
+  "menelan": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "sakit bila menelan",
+      "menelan ubat"
+    ],
+    "examples": {
+      "3": "Tekak sakit bila menelan.",
+      "4": "Tekak saya sangat sakit, terutamanya semasa menelan."
+    },
+    "gap": {
+      "sentence": "Tekak saya sakit bila ___.",
+      "distractors": [
+        "menyanyi",
+        "menulis"
+      ]
+    }
+  },
+  "letih": {
+    "band": 2,
+    "pos": "adjective",
+    "synonyms": [
+      "penat"
+    ],
+    "antonyms": [
+      "bertenaga"
+    ],
+    "collocations": [
+      "berasa letih",
+      "letih sangat"
+    ],
+    "examples": {
+      "2": "Saya letih.",
+      "4": "Saya juga berasa sangat letih sejak pagi."
+    },
+    "gap": {
+      "sentence": "Saya juga berasa sangat ___.",
+      "distractors": [
+        "segar",
+        "lapar"
+      ]
+    },
+    "opposite": {
+      "sentence": "Saya berasa letih.",
+      "answer": "Saya berasa bertenaga.",
+      "distractors": [
+        "Saya berasa penat.",
+        "Saya berasa sakit."
+      ]
+    }
+  },
+  "batuk": {
+    "band": 1,
+    "pos": "noun / verb",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "batuk kering",
+      "ubat batuk"
+    ],
+    "examples": {
+      "1": "Saya batuk.",
+      "3": "Saya batuk sedikit pada waktu malam."
+    },
+    "gap": {
+      "sentence": "Saya ___ sedikit pada waktu malam.",
+      "distractors": [
+        "bersin-bersin hidung",
+        "menangis"
+      ]
+    }
+  },
+  "alahan": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "alahan ubat",
+      "alahan makanan",
+      "ada alahan"
+    ],
+    "examples": {
+      "2": "Saya tiada alahan.",
+      "4": "Beritahu doktor jika anda ada alahan terhadap mana-mana ubat."
+    },
+    "gap": {
+      "sentence": "Ada ___ ubat?",
+      "distractors": [
+        "tempahan",
+        "jualan"
+      ]
+    }
+  },
+  "setahu saya": {
+    "band": 3,
+    "pos": "expression",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "setahu saya, tiada",
+      "setahu saya, ya"
+    ],
+    "examples": {
+      "3": "Setahu saya, tiada.",
+      "4": "Tiada alahan, setahu saya."
+    },
+    "gap": {
+      "sentence": "Tiada alahan, ___.",
+      "distractors": [
+        "seingat dia",
+        "sekali lagi"
+      ]
+    }
+  },
+  "jangkitan": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "jangkitan tekak",
+      "jangkitan kuman"
+    ],
+    "examples": {
+      "3": "Ini jangkitan tekak.",
+      "4": "Doktor memberi antibiotik untuk jangkitan tekak."
+    },
+    "gap": {
+      "sentence": "Tekak awak merah. Nampaknya ___ tekak.",
+      "distractors": [
+        "jangkaan",
+        "jaminan"
+      ]
+    }
+  },
+  "simptom": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "gejala"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "simptom demam",
+      "terangkan simptom"
+    ],
+    "examples": {
+      "2": "Apakah simptom anda?",
+      "4": "Terangkan simptom, sejak bila, dan butiran lain kepada doktor."
+    },
+    "gap": {
+      "sentence": "Terangkan ___ anda dan sejak bila.",
+      "distractors": [
+        "alamat",
+        "gaji"
+      ]
+    }
+  },
+  "larat": {
+    "band": 3,
+    "pos": "adjective",
+    "synonyms": [
+      "mampu"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "tidak larat",
+      "tak larat bekerja"
+    ],
+    "examples": {
+      "3": "Saya tidak larat.",
+      "4": "Rasanya saya tidak larat bekerja begini."
+    },
+    "gap": {
+      "sentence": "Rasanya saya tidak ___ bekerja begini.",
+      "distractors": [
+        "lapar",
+        "lambat"
+      ]
+    }
+  },
+  "menjangkiti": {
+    "band": 4,
+    "pos": "verb",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "menjangkiti orang lain",
+      "menjangkiti rakan sekerja"
+    ],
+    "examples": {
+      "3": "Saya tidak mahu menjangkiti orang lain.",
+      "4": "Saya tidak mahu menjangkiti rakan sekerja, jadi saya berehat di rumah."
+    },
+    "gap": {
+      "sentence": "Saya tidak mahu ___ rakan sekerja.",
+      "distractors": [
+        "menjangkau",
+        "menjamu"
+      ]
+    }
+  },
+  "berehat": {
+    "band": 1,
+    "pos": "verb",
+    "synonyms": [
+      "rehat"
+    ],
+    "antonyms": [
+      "bekerja"
+    ],
+    "collocations": [
+      "berehat di rumah",
+      "berehat secukupnya"
+    ],
+    "examples": {
+      "1": "Saya hendak berehat.",
+      "3": "Kalau demam, lebih baik berehat."
+    },
+    "gap": {
+      "sentence": "Kalau demam, lebih baik ___.",
+      "distractors": [
+        "bersukan",
+        "bekerja lewat"
+      ]
+    },
+    "opposite": {
+      "sentence": "Saya berehat hari ini.",
+      "answer": "Saya bekerja hari ini.",
+      "distractors": [
+        "Saya cuti hari ini.",
+        "Saya di rumah hari ini."
+      ]
+    }
+  },
+  "antibiotik": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "ambil antibiotik",
+      "habiskan antibiotik"
+    ],
+    "examples": {
+      "3": "Doktor memberi antibiotik.",
+      "4": "Antibiotik mesti dihabiskan walaupun anda sudah rasa sihat."
+    },
+    "gap": {
+      "sentence": "Untuk jangkitan tekak, doktor memberi ___.",
+      "distractors": [
+        "vitamin rambut",
+        "ubat gigi"
+      ]
+    }
+  },
+  "biji": {
+    "band": 2,
+    "pos": "counter",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "satu biji",
+      "dua biji"
+    ],
+    "examples": {
+      "2": "Makan satu biji.",
+      "4": "Satu biji, tiga kali sehari, selepas makan."
+    },
+    "gap": {
+      "sentence": "Satu ___, tiga kali sehari, selepas makan.",
+      "distractors": [
+        "helai",
+        "ekor"
+      ]
+    }
+  },
+  "selepas makan": {
+    "band": 1,
+    "pos": "expression",
+    "synonyms": [],
+    "antonyms": [
+      "sebelum makan"
+    ],
+    "collocations": [
+      "ambil selepas makan",
+      "tiga kali sehari selepas makan"
+    ],
+    "examples": {
+      "1": "Ambil selepas makan.",
+      "3": "Satu biji, tiga kali sehari, selepas makan."
+    },
+    "gap": {
+      "sentence": "Ambil ubat ini ___.",
+      "distractors": [
+        "sebelum tidur siang",
+        "semasa memandu"
+      ]
+    },
+    "opposite": {
+      "sentence": "Ambil selepas makan.",
+      "answer": "Ambil sebelum makan.",
+      "distractors": [
+        "Ambil lepas makan.",
+        "Ambil semasa makan."
+      ]
+    }
+  },
+  "habiskan": {
+    "band": 2,
+    "pos": "verb",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "habiskan semua",
+      "habiskan ubat"
+    ],
+    "examples": {
+      "2": "Habiskan semua ubat.",
+      "4": "Mesti habiskan semua antibiotik, walaupun dah rasa sihat."
+    },
+    "gap": {
+      "sentence": "Mesti ___ semua, walaupun sudah rasa sihat.",
+      "distractors": [
+        "simpan",
+        "buang"
+      ]
+    }
+  },
+  "bila perlu": {
+    "band": 2,
+    "pos": "expression",
+    "synonyms": [
+      "jika perlu"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "ambil bila perlu",
+      "dua biji bila perlu"
+    ],
+    "examples": {
+      "2": "Ambil bila perlu.",
+      "4": "Paracetamol diambil bila perlu sahaja, maksimum empat kali sehari."
+    },
+    "gap": {
+      "sentence": "Paracetamol: dua biji ___, jangan lebih daripada empat kali sehari.",
+      "distractors": [
+        "bila-bila masa",
+        "setiap jam"
+      ]
+    }
+  },
+  "semoga cepat sembuh": {
+    "band": 1,
+    "pos": "expression",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "semoga cepat sembuh"
+    ],
+    "examples": {
+      "1": "Semoga cepat sembuh!",
+      "3": "Pembantu klinik berkata, \"Semoga cepat sembuh!\""
+    },
+    "gap": {
+      "sentence": "Ya, betul. ___!",
+      "distractors": [
+        "Selamat pagi",
+        "Selamat datang"
+      ]
+    }
+  },
+  "ngilu": {
+    "band": 3,
+    "pos": "adjective",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "gigi ngilu",
+      "ngilu bila minum air sejuk"
+    ],
+    "examples": {
+      "3": "Gigi saya ngilu.",
+      "4": "Salah satu gigi saya agak ngilu bila minum air sejuk."
+    },
+    "gap": {
+      "sentence": "Gigi saya ___ bila minum air sejuk.",
+      "distractors": [
+        "ngantuk",
+        "nganga"
+      ]
+    }
+  },
+  "temu janji": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "tempahan"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "buat temu janji",
+      "tukar temu janji",
+      "temu janji doktor"
+    ],
+    "examples": {
+      "2": "Saya ada temu janji.",
+      "4": "Saya perlu menukar temu janji kerana ada urusan mendadak."
+    },
+    "gap": {
+      "sentence": "Saya hendak buat ___ dengan doktor gigi.",
+      "distractors": [
+        "temu duga",
+        "janji temu bual"
+      ]
+    }
+  },
+  "pemeriksaan": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "pemeriksaan gigi",
+      "pemeriksaan kesihatan"
+    ],
+    "examples": {
+      "3": "Saya hendak tempah pemeriksaan gigi.",
+      "4": "Buat pemeriksaan gigi setiap enam bulan."
+    },
+    "gap": {
+      "sentence": "Saya hendak tempah ___ dan cuci gigi.",
+      "distractors": [
+        "pemandangan",
+        "pembelian"
+      ]
+    }
+  },
+  "eja": {
+    "band": 2,
+    "pos": "verb",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "eja nama",
+      "boleh ejakan?",
+      "ejaan"
+    ],
+    "examples": {
+      "2": "Boleh ejakan nama anda?",
+      "4": "Di telefon, eja nama huruf demi huruf supaya tidak tersilap."
+    },
+    "gap": {
+      "sentence": "Boleh ___kan nama anda?",
+      "distractors": [
+        "baca",
+        "tulis"
+      ],
+      "answer": "eja"
+    }
+  },
+  "urusan mendadak": {
+    "band": 3,
+    "pos": "expression",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "ada urusan mendadak"
+    ],
+    "examples": {
+      "3": "Saya ada urusan mendadak.",
+      "4": "Malangnya, ada urusan mendadak pada hari Selasa."
+    },
+    "gap": {
+      "sentence": "Maaf, ada ___ pada hari Selasa.",
+      "distractors": [
+        "urusan biasa",
+        "cuti panjang"
+      ]
+    }
+  },
+  "sebaik-baiknya": {
+    "band": 4,
+    "pos": "adverb",
+    "synonyms": [
+      "sebaiknya"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "sebaik-baiknya pada waktu pagi"
+    ],
+    "examples": {
+      "3": "Sebaik-baiknya pagi.",
+      "4": "Hari Khamis atau Jumaat, sebaik-baiknya pada waktu pagi."
+    },
+    "gap": {
+      "sentence": "Khamis atau Jumaat, ___ pada waktu pagi.",
+      "distractors": [
+        "seburuk-buruknya",
+        "sekali-sekala"
+      ]
+    }
+  }
+}

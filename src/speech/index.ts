@@ -39,23 +39,34 @@ export function onVoicesChanged(fn: () => void): () => void {
   return () => listeners.delete(fn);
 }
 
-const LANG_ORDER = ['en-GB', 'en-US', 'en-AU', 'en-IE', 'en-NZ', 'en-CA', 'en-IN', 'en-SG', 'en-ZA'];
+const LANG_ORDER = ['en-GB', 'en-US', 'en-AU', 'en-IE', 'en-NZ', 'en-CA', 'en-IN', 'en-SG', 'en-ZA', 'ja-JP', 'ms-MY', 'ms', 'id-ID'];
 const langRank = (lang: string) => {
   const i = LANG_ORDER.indexOf(lang.replace('_', '-'));
   return i === -1 ? LANG_ORDER.length : i;
 };
 
-/** English voices, offline ones first. */
-export function englishVoices(): SpeechSynthesisVoice[] {
+/**
+ * Voices for a learnt language, offline ones first. Malay voices are rare on phones, so Indonesian voices
+ * (close, but not the same) are listed after any Malay ones as a fallback.
+ */
+export function voicesFor(lang = 'en'): SpeechSynthesisVoice[] {
+  const prefixes = lang === 'ms' ? ['ms', 'id'] : [lang];
+  const rank = (v: SpeechSynthesisVoice) => prefixes.findIndex((p) => v.lang.toLowerCase().startsWith(p));
   return voices
-    .filter((v) => v.lang.toLowerCase().startsWith('en'))
-    .sort((a, b) => Number(b.localService) - Number(a.localService) || langRank(a.lang) - langRank(b.lang) || a.name.localeCompare(b.name));
+    .filter((v) => rank(v) !== -1)
+    .sort((a, b) => rank(a) - rank(b) || Number(b.localService) - Number(a.localService) || langRank(a.lang) - langRank(b.lang) || a.name.localeCompare(b.name));
 }
+
+export const englishVoices = () => voicesFor('en');
+
+/** True when the voice is an Indonesian stand-in for Malay. */
+export const isFallbackVoice = (v: SpeechSynthesisVoice | null | undefined, lang: string) =>
+  !!v && lang === 'ms' && v.lang.toLowerCase().startsWith('id');
 
 const isOnline = () => (typeof navigator === 'undefined' ? true : navigator.onLine);
 
-export function chooseVoice(savedURI?: string, online = isOnline()): SpeechSynthesisVoice | null {
-  const en = englishVoices();
+export function chooseVoice(savedURI?: string, online = isOnline(), lang = 'en'): SpeechSynthesisVoice | null {
+  const en = voicesFor(lang);
   const saved = en.find((v) => v.voiceURI === savedURI);
   if (saved && (saved.localService || online)) return saved;
   const local = en.find((v) => v.localService);
@@ -66,15 +77,16 @@ export function chooseVoice(savedURI?: string, online = isOnline()): SpeechSynth
 
 export type VoiceStatus = 'offline-ready' | 'online-only' | 'none' | 'unsupported';
 
-export function voiceStatus(): VoiceStatus {
+export function voiceStatus(lang = 'en'): VoiceStatus {
   if (!supported) return 'unsupported';
-  const en = englishVoices();
+  const en = voicesFor(lang);
   if (en.some((v) => v.localService)) return 'offline-ready';
   if (en.length) return 'online-only';
   return 'none';
 }
 
 export interface SpeakOptions {
+  lang?: string; // learnt language: 'en' | 'ja' | 'ms'
   slow?: boolean;
   voiceURI?: string;
   rate?: number;
@@ -83,13 +95,18 @@ export interface SpeakOptions {
 
 export const SLOW_FACTOR = 0.65;
 
-/** Spoken by "Test voice". Always English: the voices are English whatever the interface language. */
-export const SAMPLE_TEXT = "Hello! I'm ready to practise with you.";
+/** Spoken by "Test voice", in the language being learnt (not the interface language). */
+export const SAMPLE_TEXTS: Record<string, string> = {
+  en: "Hello! I'm ready to practise with you.",
+  ja: 'こんにちは。一緒に練習しましょう。',
+  ms: 'Helo! Saya sedia untuk berlatih bersama anda.',
+};
+export const SAMPLE_TEXT = SAMPLE_TEXTS.en;
 
 /** Must be called directly from a tap/click handler (iOS). Returns false when speech is unavailable. */
 export function speak(text: string, opts: SpeakOptions = {}): boolean {
   if (!supported || !text.trim()) return false;
-  const voice = chooseVoice(opts.voiceURI);
+  const voice = chooseVoice(opts.voiceURI, isOnline(), opts.lang ?? 'en');
   if (!voice) return false;
   const synth = window.speechSynthesis;
   if (synth.speaking || synth.pending) synth.cancel();

@@ -1,0 +1,149 @@
+{
+  "report_problem": {
+    "1": {
+      "text": "Ada air dari siling saya.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Helo, saya hendak melaporkan kebocoran. Ada air keluar dari siling bilik air saya.",
+      "features": [
+        "polite_opener",
+        "precise_noun"
+      ]
+    },
+    "3": {
+      "text": "Helo, saya telefon untuk melaporkan kebocoran. Air menitis dari siling bilik air saya sejak pagi tadi.",
+      "features": [
+        "duration",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "Helo, saya ingin melaporkan kebocoran. Air menitis dari siling bilik air saya sejak pagi tadi, dan nampaknya semakin teruk.",
+      "features": [
+        "formal_request",
+        "adds_development",
+        "hedge"
+      ]
+    }
+  },
+  "decline_slot": {
+    "1": {
+      "text": "Saya tidak lapang masa itu. Boleh datang selepas pukul 6?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Maaf, saya bekerja masa itu. Bolehkah datang selepas pukul 6 petang?",
+      "features": [
+        "apology_opener",
+        "gives_reason",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Maaf, saya berada di tempat kerja masa itu. Bolehkah datang selepas pukul 6 petang, atau pada pagi Sabtu?",
+      "features": [
+        "softened_refusal",
+        "offers_alternative"
+      ]
+    },
+    "4": {
+      "text": "Malangnya, saya bekerja sehingga pukul 6. Bolehkah juruteknik dihantar selepas itu, atau pada pagi Sabtu kalau itu lebih mudah?",
+      "features": [
+        "passive_di",
+        "considers_other_side"
+      ]
+    }
+  },
+  "check_understanding": {
+    "1": {
+      "text": "Okey. Dua hari, tidak guna bilik air.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Jadi saya tidak boleh guna bilik air ini selama dua hari, betul?",
+      "features": [
+        "tag_check"
+      ]
+    },
+    "3": {
+      "text": "Saya hendak pastikan: saya tidak boleh guna bilik air ini selama dua hari, dan pejabat akan menghubungi pemilik unit atas?",
+      "features": [
+        "check_opener",
+        "adds_second_point"
+      ]
+    },
+    "4": {
+      "text": "Supaya saya lebih jelas: saya perlu mengelak daripada menggunakan bilik air ini selama dua hari, dan pejabat pengurusan akan menghubungi pemilik unit di atas. Betul begitu?",
+      "features": [
+        "full_summary",
+        "standard_form"
+      ]
+    }
+  },
+  "raise_noise": {
+    "1": {
+      "text": "Bunyi itu sangat kuat. Tolong mula lebih lewat.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Maaf mengganggu. Bunyi gerudi sangat kuat pada waktu pagi. Boleh mula lebih lewat?",
+      "features": [
+        "apology_opener",
+        "direct_request"
+      ]
+    },
+    "3": {
+      "text": "Maaf mengganggu. Saya bekerja dari rumah pada hari Sabtu, dan bunyi gerudi agak kuat. Bolehkah mula lewat sedikit?",
+      "features": [
+        "gives_reason",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "Maaf, saya terpaksa bangkitkan hal ini, tetapi saya bekerja dari rumah pada hari Sabtu dan bunyi gerudi menyukarkan saya membuat panggilan. Bolehkah kerja yang paling bising dimulakan selepas pukul 10?",
+      "features": [
+        "explains_effect",
+        "passive_di",
+        "precise_detail"
+      ]
+    }
+  },
+  "remind_politely": {
+    "1": {
+      "text": "Tolong ingatkan kontraktor: pukul 10 pagi.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Tidak mengapa, tetapi boleh ingatkan kontraktor supaya mula pukul 10?",
+      "features": [
+        "reassurance",
+        "softer_modal"
+      ]
+    },
+    "3": {
+      "text": "Saya faham, perkara begini memang berlaku. Boleh tolong ingatkan kontraktor supaya mula pukul 10 pagi?",
+      "features": [
+        "shows_empathy",
+        "polite_request"
+      ]
+    },
+    "4": {
+      "text": "Tidak mengapa, saya tahu memang susah hendak dikawal. Kalau tidak keberatan, boleh ingatkan kontraktor supaya mula pukul 10 pagi? Ini sangat membantu pada hari saya bekerja.",
+      "features": [
+        "indirect_request",
+        "impact_statement"
+      ]
+    }
+  }
+}

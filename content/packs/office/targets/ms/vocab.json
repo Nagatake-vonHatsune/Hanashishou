@@ -1,0 +1,802 @@
+{
+  "angka": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "nombor",
+      "data"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "angka jualan",
+      "angka akhir",
+      "angka yang disahkan"
+    ],
+    "examples": {
+      "1": "Saya perlukan angka jualan.",
+      "3": "Angka suku ketiga masih belum disahkan."
+    },
+    "gap": {
+      "sentence": "Saya perlukan ___ jualan suku ketiga untuk mesyuarat.",
+      "distractors": [
+        "huruf",
+        "warna"
+      ]
+    }
+  },
+  "tarikh akhir": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "had masa"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "tarikh akhir pukul 4",
+      "sebelum tarikh akhir",
+      "melepasi tarikh akhir"
+    ],
+    "examples": {
+      "2": "Tarikh akhirnya hari Jumaat.",
+      "4": "Kalau tidak dapat memenuhi tarikh akhir, beritahu pengurus lebih awal."
+    },
+    "gap": {
+      "sentence": "___ laporan itu ialah Jumaat, pukul 4 petang.",
+      "distractors": [
+        "Tarikh lahir",
+        "Hari cuti"
+      ]
+    }
+  },
+  "hujung bulan": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "akhir bulan"
+    ],
+    "antonyms": [
+      "awal bulan"
+    ],
+    "collocations": [
+      "tutup akaun hujung bulan",
+      "pada hujung bulan",
+      "sebelum hujung bulan"
+    ],
+    "examples": {
+      "2": "Hujung bulan sangat sibuk.",
+      "4": "Bahagian Kewangan paling sibuk pada hujung bulan kerana perlu menutup akaun."
+    },
+    "gap": {
+      "sentence": "Bahagian Kewangan sibuk menutup akaun ___.",
+      "distractors": [
+        "hujung minggu",
+        "awal pagi"
+      ]
+    },
+    "opposite": {
+      "sentence": "Saya bayar pada hujung bulan.",
+      "answer": "Saya bayar pada awal bulan.",
+      "distractors": [
+        "Saya bayar pada akhir bulan.",
+        "Saya bayar pada hujung minggu."
+      ]
+    }
+  },
+  "menyemak": {
+    "band": 2,
+    "pos": "verb",
+    "synonyms": [
+      "memeriksa",
+      "meneliti"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "menyemak fail",
+      "menyemak angka",
+      "menyemak semula"
+    ],
+    "examples": {
+      "2": "Saya hendak menyemak fail itu.",
+      "4": "Saya hendak menyemak angka itu dahulu supaya dapat kenal pasti apa-apa isu."
+    },
+    "gap": {
+      "sentence": "Saya hendak ___ fail itu sebelum mesyuarat.",
+      "distractors": [
+        "menyimpan",
+        "memadam"
+      ]
+    }
+  },
+  "draf": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "rangka"
+    ],
+    "antonyms": [
+      "versi akhir"
+    ],
+    "collocations": [
+      "hantar draf",
+      "draf pertama",
+      "masih draf"
+    ],
+    "examples": {
+      "2": "Ini masih draf.",
+      "3": "Saya boleh hantar draf dulu, tapi angka mungkin berubah."
+    },
+    "gap": {
+      "sentence": "Ini masih ___, jadi angkanya mungkin berubah.",
+      "distractors": [
+        "versi akhir",
+        "resit"
+      ]
+    },
+    "opposite": {
+      "sentence": "Ini draf.",
+      "answer": "Ini versi akhir.",
+      "distractors": [
+        "Ini rangka awal.",
+        "Ini nota."
+      ]
+    }
+  },
+  "versi akhir": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "versi muktamad"
+    ],
+    "antonyms": [
+      "draf"
+    ],
+    "collocations": [
+      "hantar versi akhir",
+      "versi akhir laporan"
+    ],
+    "examples": {
+      "2": "Saya hantar versi akhir esok.",
+      "4": "Versi akhir akan dihantar selepas angka disahkan oleh pengurus."
+    },
+    "gap": {
+      "sentence": "Selepas angka disahkan, saya akan hantar ___.",
+      "distractors": [
+        "draf",
+        "invois"
+      ]
+    }
+  },
+  "maklumkan": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "beritahu"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "nanti saya maklumkan",
+      "sila maklumkan",
+      "maklumkan kepada"
+    ],
+    "examples": {
+      "3": "Nanti saya maklumkan.",
+      "4": "Sila maklumkan kepada saya jika ada sebarang perubahan."
+    },
+    "gap": {
+      "sentence": "Saya akan semak dahulu, nanti saya ___.",
+      "distractors": [
+        "lupakan",
+        "tunggukan"
+      ]
+    },
+    "nuance": {
+      "options": [
+        "maklumkan",
+        "beritahu",
+        "umumkan"
+      ],
+      "situation": "E-mel rasmi kepada pelanggan: \"Sila ___ kepada kami sebelum hari Jumaat.\"",
+      "why": "\"Maklumkan\" sounds right in office and formal writing. \"Beritahu\" is everyday; \"umumkan\" means announce to many people."
+    }
+  },
+  "mesyuarat": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "perjumpaan"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "mesyuarat pagi",
+      "sebelum mesyuarat",
+      "masuk mesyuarat"
+    ],
+    "examples": {
+      "1": "Mesyuarat pukul 11.",
+      "3": "Saya perlukan angka itu sebelum mesyuarat hari Khamis."
+    },
+    "gap": {
+      "sentence": "___ hari Khamis bermula pukul 11 pagi.",
+      "distractors": [
+        "Rehat",
+        "Makan"
+      ]
+    }
+  },
+  "sibuk": {
+    "band": 1,
+    "pos": "adjective",
+    "synonyms": [],
+    "antonyms": [
+      "lapang"
+    ],
+    "collocations": [
+      "sibuk sangat",
+      "sibuk dengan",
+      "waktu sibuk"
+    ],
+    "examples": {
+      "1": "Saya sibuk hari ini.",
+      "3": "Priya sibuk menutup akaun hujung bulan."
+    },
+    "gap": {
+      "sentence": "Maaf, saya ___ sangat hari ini.",
+      "distractors": [
+        "lapang",
+        "kenyang"
+      ]
+    },
+    "opposite": {
+      "sentence": "Saya sibuk petang ini.",
+      "answer": "Saya lapang petang ini.",
+      "distractors": [
+        "Saya banyak kerja petang ini.",
+        "Saya penat petang ini."
+      ]
+    }
+  },
+  "pengurus": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "ketua",
+      "bos"
+    ],
+    "antonyms": [
+      "kakitangan"
+    ],
+    "collocations": [
+      "pengurus saya",
+      "pengurus besar",
+      "jumpa pengurus"
+    ],
+    "examples": {
+      "1": "Pengurus saya Encik Lim.",
+      "3": "Pengurus anda akan bertanya tentang angka itu."
+    },
+    "gap": {
+      "sentence": "___ anda singgah di meja anda.",
+      "distractors": [
+        "Pelanggan",
+        "Pemandu"
+      ]
+    },
+    "nuance": {
+      "options": [
+        "pengurus",
+        "bos",
+        "tuan"
+      ],
+      "situation": "Anda memperkenalkan Encik Lim kepada klien dalam e-mel rasmi: \"Encik Lim ialah ___ saya.\"",
+      "why": "\"Pengurus\" is the neutral job title. \"Bos\" is casual speech; \"tuan\" is a form of address, not a job title."
+    }
+  },
+  "kenal pasti": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "mengesan"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "kenal pasti isu",
+      "kenal pasti masalah",
+      "dikenal pasti"
+    ],
+    "examples": {
+      "3": "Saya hendak kenal pasti isu awal.",
+      "4": "Dengan itu, saya boleh kenal pasti apa-apa isu sebelum mesyuarat."
+    },
+    "gap": {
+      "sentence": "Saya hendak ___ apa-apa isu sebelum mesyuarat.",
+      "distractors": [
+        "kenal baik",
+        "lupa"
+      ]
+    }
+  },
+  "dengan segera": {
+    "band": 3,
+    "pos": "adverb",
+    "synonyms": [
+      "dengan cepat"
+    ],
+    "antonyms": [
+      "lambat"
+    ],
+    "collocations": [
+      "balas dengan segera",
+      "hantar dengan segera"
+    ],
+    "examples": {
+      "3": "Dia membalas dengan segera.",
+      "4": "Terima kasih kerana menghantar angka itu dengan segera."
+    },
+    "gap": {
+      "sentence": "Terima kasih kerana membalas ___.",
+      "distractors": [
+        "dengan lambat",
+        "dengan senyap"
+      ]
+    }
+  },
+  "tepat pada masanya": {
+    "band": 3,
+    "pos": "expression",
+    "synonyms": [
+      "sempat"
+    ],
+    "antonyms": [
+      "terlambat"
+    ],
+    "collocations": [
+      "sampai tepat pada masanya",
+      "siap tepat pada masanya"
+    ],
+    "examples": {
+      "3": "Fail itu sampai tepat pada masanya.",
+      "4": "Terima kasih kerana menghantar angka itu tepat pada masanya. Sangat membantu."
+    },
+    "gap": {
+      "sentence": "Angka itu sampai ___, sebelum mesyuarat.",
+      "distractors": [
+        "terlambat",
+        "semalam"
+      ]
+    },
+    "opposite": {
+      "sentence": "Dia sampai tepat pada masanya.",
+      "answer": "Dia terlambat.",
+      "distractors": [
+        "Dia sempat sampai.",
+        "Dia sampai awal."
+      ]
+    }
+  },
+  "kerjasama": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "bantuan"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "terima kasih atas kerjasama",
+      "kerjasama yang baik"
+    ],
+    "examples": {
+      "2": "Terima kasih atas kerjasama anda.",
+      "4": "Projek ini siap hasil kerjasama semua bahagian."
+    },
+    "gap": {
+      "sentence": "Terima kasih atas ___ anda.",
+      "distractors": [
+        "kelewatan",
+        "kesilapan"
+      ]
+    }
+  },
+  "kelewatan": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "kelambatan"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "kelewatan penghantaran",
+      "maaf atas kelewatan",
+      "berlaku kelewatan"
+    ],
+    "examples": {
+      "2": "Maaf atas kelewatan.",
+      "4": "Berlaku kelewatan kerana angka masih perlu disahkan oleh pengurus."
+    },
+    "gap": {
+      "sentence": "Maaf atas ___ ini; angka belum disahkan.",
+      "distractors": [
+        "kejayaan",
+        "kerjasama"
+      ]
+    }
+  },
+  "rancangan": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "pelan"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "rancangan asal",
+      "ubah rancangan",
+      "ikut rancangan"
+    ],
+    "examples": {
+      "1": "Apa rancangan awak?",
+      "3": "Itu rancangan asal, sebelum berlaku kelewatan."
+    },
+    "gap": {
+      "sentence": "Rabu pukul 3 ialah ___ asal, sebelum kelewatan.",
+      "distractors": [
+        "laporan",
+        "harga"
+      ]
+    }
+  },
+  "menyusahkan": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "menyulitkan",
+      "mengganggu"
+    ],
+    "antonyms": [
+      "memudahkan"
+    ],
+    "collocations": [
+      "kalau tidak menyusahkan",
+      "maaf menyusahkan"
+    ],
+    "examples": {
+      "3": "Maaf kerana menyusahkan.",
+      "4": "Kalau tidak menyusahkan, boleh hantar fail itu sebelum hari Khamis?"
+    },
+    "gap": {
+      "sentence": "Kalau tidak ___, boleh hantar fail itu hari ini?",
+      "distractors": [
+        "memudahkan",
+        "menggembirakan"
+      ]
+    },
+    "opposite": {
+      "sentence": "Ini menyusahkan dia.",
+      "answer": "Ini memudahkan dia.",
+      "distractors": [
+        "Ini menyulitkan dia.",
+        "Ini membantu dia sedikit."
+      ]
+    }
+  },
+  "jualan": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [
+      "pembelian"
+    ],
+    "collocations": [
+      "angka jualan",
+      "bahagian jualan",
+      "jualan meningkat"
+    ],
+    "examples": {
+      "1": "Daniel di bahagian Jualan.",
+      "3": "Angka jualan suku ketiga lebih tinggi daripada tahun lepas."
+    },
+    "gap": {
+      "sentence": "Saya perlukan angka ___ suku ketiga.",
+      "distractors": [
+        "cuti",
+        "parkir"
+      ]
+    }
+  },
+  "suku tahun": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "suku ketiga",
+      "suku tahun pertama",
+      "laporan suku tahun"
+    ],
+    "examples": {
+      "3": "Ini angka suku ketiga.",
+      "4": "Laporan suku tahun perlu disiapkan sebelum hujung bulan."
+    },
+    "gap": {
+      "sentence": "Laporan ___ ini merangkumi bulan Julai hingga September.",
+      "distractors": [
+        "hujung minggu",
+        "harian"
+      ]
+    }
+  },
+  "muktamad": {
+    "band": 4,
+    "pos": "adjective",
+    "synonyms": [
+      "akhir"
+    ],
+    "antonyms": [
+      "sementara"
+    ],
+    "collocations": [
+      "angka muktamad",
+      "keputusan muktamad"
+    ],
+    "examples": {
+      "3": "Ini angka muktamad.",
+      "4": "Keputusan muktamad akan dimaklumkan selepas mesyuarat lembaga."
+    },
+    "gap": {
+      "sentence": "Boleh hantar draf hari ini, dan angka ___ selepas disahkan?",
+      "distractors": [
+        "sementara",
+        "lama"
+      ]
+    },
+    "opposite": {
+      "sentence": "Ini keputusan muktamad.",
+      "answer": "Ini keputusan sementara.",
+      "distractors": [
+        "Ini keputusan akhir.",
+        "Ini keputusan baharu."
+      ]
+    }
+  },
+  "luar kawasan": {
+    "band": 3,
+    "pos": "expression",
+    "synonyms": [
+      "outstation"
+    ],
+    "antonyms": [],
+    "notes": {
+      "outstation": "English loanword, very common in Malaysian speech"
+    },
+    "collocations": [
+      "bertugas di luar kawasan",
+      "ke luar kawasan"
+    ],
+    "examples": {
+      "3": "Saya bertugas di luar kawasan hari Jumaat.",
+      "4": "Pengurus akan bertugas di luar kawasan sepanjang minggu depan."
+    },
+    "gap": {
+      "sentence": "Hari Jumaat Daniel bertugas di ___, jadi dia tidak di pejabat.",
+      "distractors": [
+        "dalam bilik",
+        "rumah"
+      ]
+    }
+  },
+  "minta tolong": {
+    "band": 1,
+    "pos": "expression",
+    "synonyms": [
+      "meminta bantuan"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "boleh saya minta tolong",
+      "minta tolong sikit"
+    ],
+    "examples": {
+      "1": "Boleh saya minta tolong?",
+      "3": "Maaf sebab minta tolong lambat minggu lepas."
+    },
+    "gap": {
+      "sentence": "Boleh saya ___? Saya perlukan bantuan hari Jumaat.",
+      "distractors": [
+        "minta maaf",
+        "minta diri"
+      ]
+    }
+  },
+  "klien": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "pelanggan"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "panggilan klien",
+      "nota klien",
+      "jumpa klien"
+    ],
+    "examples": {
+      "2": "Klien itu Encik Tan.",
+      "4": "Saya akan beri taklimat tentang klien kepada Aisyah sebelum panggilan."
+    },
+    "gap": {
+      "sentence": "Panggilan dengan ___ itu pada hari Jumaat pukul 3.",
+      "distractors": [
+        "pemandu",
+        "jiran"
+      ]
+    },
+    "nuance": {
+      "options": [
+        "klien",
+        "pelanggan",
+        "pengguna"
+      ],
+      "situation": "Syarikat perunding anda menguruskan akaun Encik Tan. Dalam pejabat, dia biasanya disebut ___.",
+      "why": "\"Klien\" is used for clients of professional services. \"Pelanggan\" is the general word for customers; \"pengguna\" means users or consumers."
+    }
+  },
+  "notis": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "makluman awal"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "beri notis",
+      "notis dua hari",
+      "tanpa notis"
+    ],
+    "examples": {
+      "3": "Tolong beri notis awal.",
+      "4": "Kalau beri notis dua tiga hari lebih awal, saya boleh rancang kerja saya."
+    },
+    "gap": {
+      "sentence": "Kalau beri ___ awal, saya boleh rancang kerja saya.",
+      "distractors": [
+        "nota",
+        "nombor"
+      ]
+    }
+  },
+  "taklimat": {
+    "band": 4,
+    "pos": "noun",
+    "synonyms": [
+      "penerangan"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "beri taklimat",
+      "sesi taklimat",
+      "taklimat ringkas"
+    ],
+    "examples": {
+      "3": "Saya akan beri taklimat ringkas.",
+      "4": "Adakah membantu kalau saya beri taklimat kepada Aisyah sebelum panggilan?"
+    },
+    "gap": {
+      "sentence": "Saya boleh beri ___ ringkas kepada Aisyah tentang klien itu.",
+      "distractors": [
+        "tamparan",
+        "tempahan"
+      ]
+    }
+  },
+  "susulan": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "panggilan susulan",
+      "tindakan susulan",
+      "mesyuarat susulan"
+    ],
+    "examples": {
+      "3": "Ada panggilan susulan minggu depan.",
+      "4": "Saya boleh ambil panggilan susulan minggu depan."
+    },
+    "gap": {
+      "sentence": "Saya boleh ambil panggilan ___ minggu depan.",
+      "distractors": [
+        "salah",
+        "awal"
+      ]
+    }
+  },
+  "terikat": {
+    "band": 4,
+    "pos": "adjective",
+    "synonyms": [
+      "sibuk"
+    ],
+    "antonyms": [
+      "lapang"
+    ],
+    "collocations": [
+      "terikat dengan tarikh akhir",
+      "terikat dengan kerja"
+    ],
+    "examples": {
+      "3": "Saya terikat dengan kerja.",
+      "4": "Saya terikat dengan tarikh akhir pukul 4 pada hari Jumaat."
+    },
+    "gap": {
+      "sentence": "Saya ___ dengan tarikh akhir pada hari Jumaat.",
+      "distractors": [
+        "terlepas",
+        "teringat"
+      ]
+    }
+  },
+  "sebab": {
+    "band": 1,
+    "pos": "noun / conjunction",
+    "synonyms": [
+      "alasan",
+      "kerana"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "sebab itu",
+      "apa sebabnya",
+      "beri sebab"
+    ],
+    "examples": {
+      "1": "Apa sebabnya?",
+      "3": "Bila menolak, beri sebab yang ringkas."
+    },
+    "gap": {
+      "sentence": "Bila menolak, beri ___ yang ringkas.",
+      "distractors": [
+        "harga",
+        "nama"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "Saya tidak boleh sebab kerana sibuk.",
+        "Sebab saya sibuk, jadi kerana saya tidak boleh."
+      ],
+      "why": "Use one linking word only: \"Saya tidak boleh sebab sibuk\" or \"... kerana sibuk\", not both."
+    }
+  },
+  "sudi": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "bersedia"
+    ],
+    "antonyms": [
+      "enggan"
+    ],
+    "collocations": [
+      "sudi membantu",
+      "terima kasih kerana sudi"
+    ],
+    "examples": {
+      "3": "Saya sudi membantu.",
+      "4": "Terima kasih kerana sudi menunggu."
+    },
+    "gap": {
+      "sentence": "Saya ___ membantu lain kali.",
+      "distractors": [
+        "enggan",
+        "malas"
+      ]
+    },
+    "opposite": {
+      "sentence": "Dia sudi membantu.",
+      "answer": "Dia enggan membantu.",
+      "distractors": [
+        "Dia bersedia membantu.",
+        "Dia sempat membantu."
+      ]
+    }
+  }
+}

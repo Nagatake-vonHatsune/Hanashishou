@@ -112,37 +112,66 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `results.missing` | This result could not be found. | この結果が見つかりませんでした。 |  | Keputusan ini tidak dijumpai. |
 | `settings.level` | Your level | あなたのレベル |  | Tahap anda |
 | `settings.level.hint` | Choose where to start. The game adjusts as you play. | 始めるレベルを選んでください。プレイに合わせて自動で調整されます。 | Please choose the level to start at. It adjusts automatically as you play. | Pilih tempat untuk bermula. Permainan menyesuaikan diri semasa anda bermain. |
+| `band.equiv.cefr.1` | A2 | A2 |  | A2 |
+| `band.equiv.cefr.2` | B1 | B1 |  | B1 |
+| `band.equiv.cefr.3` | B2 | B2 |  | B2 |
+| `band.equiv.cefr.4` | C1 | C1 |  | C1 |
+| `band.equiv.ielts.1` | below 4.0 | 4.0未満 |  | bawah 4.0 |
+| `band.equiv.ielts.2` | about 4.0–5.0 | 4.0〜5.0程度 |  | sekitar 4.0–5.0 |
+| `band.equiv.ielts.3` | 5.5–6.5 | 5.5〜6.5 |  | 5.5–6.5 |
+| `band.equiv.ielts.4` | 7.0–8.0 | 7.0〜8.0 |  | 7.0–8.0 |
+| `band.equiv.jlpt.1` | N4 | N4 |  | N4 |
+| `band.equiv.jlpt.2` | N3–N2 | N3〜N2 |  | N3–N2 |
+| `band.equiv.jlpt.3` | N2–N1 | N2〜N1 |  | N2–N1 |
+| `band.equiv.jlpt.4` | N1 | N1 |  | N1 |
+| `band.equiv.note` | Rough guides to help you place yourself, not test results. CEFR is the shared yardstick. IELTS measures English and JLPT measures Japanese, so the one for the language you are learning is in bold. IELTS 5.5–6.5 = B2 and 7.0–8.0 = C1 come from IELTS; the lower IELTS bands are approximate. JLPT levels follow the reference CEFR levels on JLPT score reports (from December 2025), which cover reading and listening only. | 自分の位置をつかむための目安で、試験結果ではありません。共通のものさしはCEFRです。IELTSは英語、JLPTは日本語を測る試験なので、学習中の言語に対応するほうを太字にしています。IELTSの5.5〜6.5＝B2、7.0〜8.0＝C1はIELTSの公表によるもので、それより下は目安です。JLPTは、2025年12月試験から認定結果通知書に記載される参考CEFRレベルに基づいています（読解・聴解のみが対象）。 |  | Panduan kasar untuk membantu anda menilai tahap sendiri, bukan keputusan ujian. CEFR ialah ukuran bersama. IELTS mengukur bahasa Inggeris dan JLPT mengukur bahasa Jepun, jadi ujian bagi bahasa yang sedang anda pelajari ditebalkan. IELTS 5.5–6.5 = B2 dan 7.0–8.0 = C1 adalah daripada IELTS; tahap IELTS yang lebih rendah hanya anggaran. Tahap JLPT mengikut tahap CEFR rujukan pada laporan skor JLPT (mulai Disember 2025), yang merangkumi bacaan dan pendengaran sahaja. |
 | `settings.voice` | Voice | 音声 |  | Suara |
-| `settings.voice.none` | No English voice found on this device. Hanashishou works with text only. | この端末に英語の音声が見つかりません。Hanashishou は文字だけで使えます。 | No English voice was found on this device. Hanashishou can be used with text only. | Tiada suara bahasa Inggeris dalam peranti ini. Hanashishou berfungsi dengan teks sahaja. |
-| `settings.voice.pick` | English voice | 英語の音声 |  | Suara bahasa Inggeris |
+| `settings.voice.none` | No voice for {language} found on this device. Hanashishou works with text only. | この端末に{language}の音声が見つかりません。Hanashishou は文字だけで使えます。 | No English voice was found on this device. Hanashishou can be used with text only. | Tiada suara {language} dalam peranti ini. Hanashishou berfungsi dengan teks sahaja. |
+| `settings.voice.pick` | Voice for {language} | {language}の音声 |  | Suara {language} |
 | `settings.voice.auto` | Automatic (best offline voice) | 自動（オフラインで使える最適な音声） |  | Automatik (suara luar talian terbaik) |
 | `settings.rate` | Speed: {rate}× | 速さ：{rate}× |  | Kelajuan: {rate}× |
 | `settings.voiceCheck` | Test your voice offline | オフライン音声をテスト |  | Uji suara luar talian |
 | `settings.reset` | Reset progress | 進捗をリセット |  | Set semula kemajuan |
 | `settings.reset.hint` | Deletes your level, history, saves and vocabulary on this device. This cannot be undone. | この端末のレベル、記録、セーブ、単語をすべて削除します。元に戻せません。 | Deletes all level, records, saves and words on this device. It cannot be undone. | Memadam tahap, sejarah, simpanan dan perbendaharaan kata anda dalam peranti ini. Tindakan ini tidak boleh dibatalkan. |
 | `settings.reset.confirm` | Yes, delete everything | はい、すべて削除します |  | Ya, padam semuanya |
+| `settings.backup` | Backup and restore | バックアップと復元 |  | Sandaran dan pemulihan |
+| `settings.backup.hint` | Your progress is stored only on this device. Save a backup file to keep it safe or to move it to another device. Nothing is uploaded. | 進み具合はこの端末の中にだけ保存されています。バックアップファイルを保存しておけば、万一のときや別の端末に移すときに使えます。どこにもアップロードされません。 |  | Kemajuan anda disimpan pada peranti ini sahaja. Simpan fail sandaran supaya kemajuan anda selamat atau untuk memindahkannya ke peranti lain. Tiada apa-apa yang dimuat naik. |
+| `settings.backup.save` | Save backup file | バックアップを保存 |  | Simpan fail sandaran |
+| `settings.backup.share` | Share backup | バックアップを共有 |  | Kongsi sandaran |
+| `settings.backup.restore` | Restore from file | ファイルから復元 |  | Pulihkan daripada fail |
+| `settings.backup.saved` | Saved {file}. Keep it somewhere safe. | {file} を保存しました。安全な場所に保管してください。 |  | {file} telah disimpan. Simpan fail itu di tempat yang selamat. |
+| `settings.backup.shared` | Backup file shared. | バックアップファイルを共有しました。 |  | Fail sandaran telah dikongsi. |
+| `settings.backup.confirm` | Replace all progress on this device with the backup from {date}? | この端末の進み具合をすべて、{date} のバックアップで置き換えますか？ |  | Gantikan semua kemajuan pada peranti ini dengan sandaran bertarikh {date}? |
+| `settings.backup.replace` | Replace my progress | 置き換える |  | Gantikan kemajuan saya |
+| `settings.backup.done` | Progress restored from the backup. | バックアップから復元しました。 |  | Kemajuan telah dipulihkan daripada sandaran. |
+| `settings.backup.err.not-json` | That file could not be read. Choose a Hanashishou backup file (.json). | このファイルは読み込めませんでした。Hanashishouのバックアップファイル（.json）を選んでください。 |  | Fail itu tidak dapat dibaca. Pilih fail sandaran Hanashishou (.json). |
+| `settings.backup.err.not-backup` | That file is not a Hanashishou backup. | このファイルはHanashishouのバックアップではありません。 |  | Fail itu bukan sandaran Hanashishou. |
+| `settings.backup.err.too-new` | That backup is from a newer version of Hanashishou. Update the app, then try again. | このバックアップは新しいバージョンのHanashishouで作られています。アプリを更新してからもう一度お試しください。 |  | Sandaran itu daripada versi Hanashishou yang lebih baharu. Kemas kini aplikasi, kemudian cuba lagi. |
 | `voice.title` | Test your voice offline | オフライン音声のテスト |  | Uji suara luar talian |
-| `voice.intro` | Before we begin, let's check that your device can read English aloud without the internet. | 始める前に、インターネットなしで英語を読み上げられるか確認しましょう。 | Before starting, let's check whether English can be read aloud without the internet. | Sebelum bermula, mari semak sama ada peranti anda boleh membaca bahasa Inggeris tanpa internet. |
+| `lang.name.en` | English | 英語 |  | bahasa Inggeris |
+| `lang.name.ja` | Japanese | 日本語 |  | bahasa Jepun |
+| `lang.name.ms` | Malay | マレー語 |  | bahasa Melayu |
+| `voice.intro` | Before we begin, let's check that your device can read {language} aloud without the internet. | 始める前に、インターネットなしで{language}を読み上げられるか確認しましょう。 | Before starting, let's check whether English can be read aloud without the internet. | Sebelum bermula, mari semak sama ada peranti anda boleh membaca {language} tanpa internet. |
 | `voice.status.offline-ready` | Ready for offline speech | オフラインで読み上げ可能 |  | Sedia untuk pertuturan luar talian |
-| `voice.status.offline-ready.detail` | This device has an English voice that works without the internet. | この端末には、インターネットなしで使える英語の音声があります。 |  | Peranti ini ada suara bahasa Inggeris yang berfungsi tanpa internet. |
+| `voice.status.offline-ready.detail` | This device has a voice for {language} that works without the internet. | この端末には、インターネットなしで使える{language}の音声があります。 |  | Peranti ini ada suara {language} yang berfungsi tanpa internet. |
 | `voice.status.online-only` | Speech needs the internet here | ここでは読み上げにインターネットが必要です |  | Pertuturan memerlukan internet di sini |
-| `voice.status.online-only.detail` | The English voices on this browser only work online. In flight, Hanashishou will show text only unless you download a voice. | このブラウザの英語音声はオンラインでしか使えません。機内では、音声をダウンロードしない限り文字だけになります。 | This browser's English voices can only be used online. On a plane it will be text only unless you download a voice. | Suara bahasa Inggeris dalam pelayar ini hanya berfungsi dalam talian. Semasa penerbangan, Hanashishou hanya akan menunjukkan teks melainkan anda memuat turun suara. |
-| `voice.status.none` | No English voice found | 英語の音声が見つかりません |  | Tiada suara bahasa Inggeris dijumpai |
+| `voice.status.online-only.detail` | The voices for {language} on this browser only work online. In flight, Hanashishou will show text only unless you download a voice. | このブラウザの{language}音声はオンラインでしか使えません。機内では、音声をダウンロードしない限り文字だけになります。 | This browser's English voices can only be used online. On a plane it will be text only unless you download a voice. | Suara {language} dalam pelayar ini hanya berfungsi dalam talian. Semasa penerbangan, Hanashishou hanya akan menunjukkan teks melainkan anda memuat turun suara. |
+| `voice.status.none` | No voice for {language} found | {language}の音声が見つかりません |  | Tiada suara {language} dijumpai |
 | `voice.status.none.detail` | Hanashishou will work with text only. You can download a voice and come back to this screen. | Hanashishou は文字だけで使えます。音声をダウンロードしてから、この画面に戻ってきてください。 | Hanashishou can be used with text only. Please download a voice and then come back to this screen. | Hanashishou akan berfungsi dengan teks sahaja. Anda boleh memuat turun suara dan kembali ke skrin ini. |
 | `voice.status.unsupported` | Speech is not available in this browser | このブラウザでは読み上げが使えません |  | Pertuturan tidak tersedia dalam pelayar ini |
 | `voice.status.unsupported.detail` | Hanashishou will work with text only. | Hanashishou は文字だけで使えます。 |  | Hanashishou akan berfungsi dengan teks sahaja. |
 | `voice.using` | Using: {name} ({lang}) | 使用中：{name}（{lang}） |  | Menggunakan: {name} ({lang}) |
 | `voice.offline` | offline | オフライン |  | luar talian |
 | `voice.online` | needs internet | 要インターネット |  | perlu internet |
-| `voice.localCount` | {n} offline English voice(s) on this device. | この端末にはオフラインの英語音声が {n} 個あります。 |  | {n} suara bahasa Inggeris luar talian dalam peranti ini. |
+| `voice.localCount` | {n} offline voice(s) for {language} on this device. | この端末にはオフラインの{language}音声が {n} 個あります。 |  | {n} suara {language} luar talian dalam peranti ini. |
 | `voice.test` | Test voice | 音声をテスト |  | Uji suara |
 | `voice.airplaneTip` | To be sure, turn on airplane mode and tap Test voice again. | 念のため、機内モードにしてもう一度「音声をテスト」を押してみてください。 | Just to be sure, please switch to airplane mode and press "Test voice" again. | Untuk pastikan, hidupkan mod kapal terbang dan ketik Uji suara sekali lagi. |
-| `voice.howto.title` | How to get an offline English voice | オフラインの英語音声の入手方法 |  | Cara mendapatkan suara bahasa Inggeris luar talian |
-| `voice.howto.ios` | Open Settings and search for "Spoken Content". Under Voices, choose English and download a voice. Downloaded voices work in airplane mode. | 「設定」を開き、「読み上げコンテンツ」を検索します。「声」で英語を選び、音声をダウンロードしてください。ダウンロードした音声は機内モードでも使えます。 | Open "Settings" and search for "Spoken Content". Choose English under "Voices" and download a voice. Downloaded voices can be used in airplane mode too. | Buka Settings dan cari "Spoken Content". Di bawah Voices, pilih English dan muat turun suara. Suara yang dimuat turun berfungsi dalam mod kapal terbang. |
-| `voice.howto.android` | Open Settings and search for "Text-to-speech". Open your speech engine's settings and install the English voice data so it works offline. | 「設定」を開き、「テキスト読み上げ」を検索します。音声エンジンの設定を開き、英語の音声データをインストールすると、オフラインで使えます。 | Open "Settings" and search for "Text-to-speech". Open the speech engine's settings and install the English voice data; then it can be used offline. | Buka Tetapan dan cari "Text-to-speech" (teks ke pertuturan). Buka tetapan enjin pertuturan anda dan pasang data suara bahasa Inggeris supaya ia berfungsi luar talian. |
-| `voice.howto.windows` | Open Settings and search for "Manage voices" or "Speech". Add an English voice. In Chrome on a PC, voices named "Google" need the internet; Microsoft voices work offline. | 「設定」を開き、「音声の管理」または「音声認識」を検索して、英語の音声を追加してください。パソコンの Chrome では「Google」という名前の音声はインターネットが必要です。Microsoft の音声はオフラインで使えます。 | Open "Settings", search for "Manage voices" or "Speech recognition", and add an English voice. In Chrome on a PC, voices named "Google" need the internet. Microsoft voices can be used offline. | Buka Settings dan cari "Manage voices" atau "Speech". Tambah suara bahasa Inggeris. Dalam Chrome pada PC, suara bernama "Google" memerlukan internet; suara Microsoft berfungsi luar talian. |
-| `voice.howto.mac` | Open System Settings and search for "Spoken Content". Under System voice, choose Manage Voices and download an English voice. | 「システム設定」を開き、「読み上げコンテンツ」を検索します。「システムの声」で「声を管理」を選び、英語の音声をダウンロードしてください。 | Open "System Settings" and search for "Spoken Content". Under "System voice", choose "Manage voices" and download an English voice. | Buka System Settings dan cari "Spoken Content". Di bawah System voice, pilih Manage Voices dan muat turun suara bahasa Inggeris. |
-| `voice.howto.other` | Look in your device settings for "Text-to-speech" or "Voices" and download an English voice. | 端末の設定で「テキスト読み上げ」や「音声」を探し、英語の音声をダウンロードしてください。 | In the device settings, look for "Text-to-speech" or "Voice" and download an English voice. | Cari "Text-to-speech" atau "Voices" dalam tetapan peranti anda dan muat turun suara bahasa Inggeris. |
+| `voice.howto.title` | How to get an offline voice for {language} | オフラインの{language}音声の入手方法 |  | Cara mendapatkan suara {language} luar talian |
+| `voice.howto.ios` | Open Settings and search for "Spoken Content". Under Voices, choose {language} and download a voice. Downloaded voices work in airplane mode. | 「設定」を開き、「読み上げコンテンツ」を検索します。「声」で{language}を選び、音声をダウンロードしてください。ダウンロードした音声は機内モードでも使えます。 | Open "Settings" and search for "Spoken Content". Choose English under "Voices" and download a voice. Downloaded voices can be used in airplane mode too. | Buka Settings dan cari "Spoken Content". Di bawah Voices, pilih {language} dan muat turun suara. Suara yang dimuat turun berfungsi dalam mod kapal terbang. |
+| `voice.howto.android` | Open Settings and search for "Text-to-speech". Open your speech engine's settings and install the {language} voice data so it works offline. | 「設定」を開き、「テキスト読み上げ」を検索します。音声エンジンの設定を開き、{language}の音声データをインストールすると、オフラインで使えます。 | Open "Settings" and search for "Text-to-speech". Open the speech engine's settings and install the English voice data; then it can be used offline. | Buka Tetapan dan cari "Text-to-speech" (teks ke pertuturan). Buka tetapan enjin pertuturan anda dan pasang data suara {language} supaya ia berfungsi luar talian. |
+| `voice.howto.windows` | Open Settings and search for "Manage voices" or "Speech". Add a voice for {language}. In Chrome on a PC, voices named "Google" need the internet; Microsoft voices work offline. | 「設定」を開き、「音声の管理」または「音声認識」を検索して、{language}の音声を追加してください。パソコンの Chrome では「Google」という名前の音声はインターネットが必要です。Microsoft の音声はオフラインで使えます。 | Open "Settings", search for "Manage voices" or "Speech recognition", and add an English voice. In Chrome on a PC, voices named "Google" need the internet. Microsoft voices can be used offline. | Buka Settings dan cari "Manage voices" atau "Speech". Tambah suara {language}. Dalam Chrome pada PC, suara bernama "Google" memerlukan internet; suara Microsoft berfungsi luar talian. |
+| `voice.howto.mac` | Open System Settings and search for "Spoken Content". Under System voice, choose Manage Voices and download a voice for {language}. | 「システム設定」を開き、「読み上げコンテンツ」を検索します。「システムの声」で「声を管理」を選び、{language}の音声をダウンロードしてください。 | Open "System Settings" and search for "Spoken Content". Under "System voice", choose "Manage voices" and download an English voice. | Buka System Settings dan cari "Spoken Content". Di bawah System voice, pilih Manage Voices dan muat turun suara {language}. |
+| `voice.howto.other` | Look in your device settings for "Text-to-speech" or "Voices" and download a voice for {language}. | 端末の設定で「テキスト読み上げ」や「音声」を探し、{language}の音声をダウンロードしてください。 | In the device settings, look for "Text-to-speech" or "Voice" and download an English voice. | Cari "Text-to-speech" atau "Voices" dalam tetapan peranti anda dan muat turun suara {language}. |
 | `voice.howto.after` | Then come back here (Settings → Test your voice offline). If you can't, that's fine: every line is also shown as text. | その後、ここに戻ってきてください（設定 → オフライン音声をテスト）。できなくても大丈夫です。すべてのセリフは文字でも表示されます。 | After that, please come back here (Settings → Test offline voice). It is fine if you can't. All lines are also shown as text. | Kemudian kembali ke sini (Tetapan → Uji suara luar talian). Jika tidak dapat, tidak mengapa: setiap baris juga ditunjukkan sebagai teks. |
 | `onboarding.band` | Where would you like to start? | どこから始めますか？ |  | Dari mana anda mahu bermula? |
 | `onboarding.band.hint` | Not sure? Choose Developing. The game moves you up as you improve, and you can change this in Settings. | 迷ったら「成長レベル」を選んでください。上達に合わせてレベルが上がり、設定でいつでも変えられます。 | If unsure, choose "Growth level". The level rises as you improve, and you can change it any time in settings. | Tidak pasti? Pilih Berkembang. Permainan menaikkan tahap anda apabila anda maju, dan anda boleh menukarnya dalam Tetapan. |
@@ -247,7 +276,12 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `opt.uiLang.en` | English | English |  | English |
 | `opt.uiLang.ja` | 日本語 | 日本語 |  | 日本語 |
 | `opt.uiLang.ms` | Bahasa Melayu | Bahasa Melayu |  | Bahasa Melayu |
-| `opt.uiLang.hint` | Buttons, menus and instructions. The conversations are always in English. | ボタン、メニュー、説明文の言語です。会話はいつも英語です。 | The language of buttons, menus and explanatory text. Conversations are always in English. | Butang, menu dan arahan. Perbualan sentiasa dalam bahasa Inggeris. |
+| `opt.uiLang.hint` | Buttons, menus and instructions. The conversations are in the language you are learning. | ボタン、メニュー、説明の言語です。会話は学習中の言語で進みます。 | The language of buttons, menus and explanatory text. Conversations are always in English. | Butang, menu dan arahan. Perbualan dalam bahasa yang sedang anda pelajari. |
+| `opt.targetLang` | I'm learning | 学習する言語 |  | Saya belajar |
+| `opt.targetLang.en` | English | English 英語 |  | English (bahasa Inggeris) |
+| `opt.targetLang.ja` | 日本語 Japanese | 日本語 |  | 日本語 (bahasa Jepun) |
+| `opt.targetLang.ms` | Bahasa Melayu | Bahasa Melayu マレー語 |  | Bahasa Melayu |
+| `opt.targetLang.hint` | Each language has its own episodes, level, vocabulary and save. Switching keeps your progress in the others. | 言語ごとにエピソード、レベル、単語帳、セーブが分かれています。切り替えても他の言語の進み具合は残ります。 |  | Setiap bahasa ada episod, tahap, kosa kata dan simpanan tersendiri. Menukar bahasa tidak memadamkan kemajuan anda dalam bahasa lain. |
 | `opt.supportLang` | Explanations | 説明の言語 |  | Penerangan |
 | `opt.supportLang.en` | English only | 英語のみ |  | Bahasa Inggeris sahaja |
 | `opt.supportLang.ja` | English + 日本語 | 英語＋日本語 |  | Inggeris + 日本語 |
@@ -299,6 +333,7 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `opt.theme.neon` | Neon | ネオン |  | Neon |
 | `opt.theme.flame` | Blue flame | 青い炎 |  | Api biru |
 | `opt.theme.hint` | Follows your device's light or dark mode. | 端末のライトモード・ダークモードに合わせます。 | Matches the device's light mode / dark mode. | Mengikut mod cerah atau gelap peranti anda. |
+| `voice.fallbackId` | There is no Malay voice on this device, so an Indonesian voice is used. It is close, but some words sound different. Install a Malay voice if you can. | この端末にはマレー語の音声がないため、インドネシア語の音声を使っています。よく似ていますが、発音が違う単語もあります。可能ならマレー語の音声を入れてください。 |  | Tiada suara bahasa Melayu dalam peranti ini, jadi suara bahasa Indonesia digunakan. Bunyinya hampir sama, tetapi sesetengah perkataan berbeza sebutannya. Pasang suara bahasa Melayu jika boleh. |
 
 ## shared
 
@@ -714,4 +749,867 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `vocab.favour.meaning` | Something kind you do to help someone. | 誰かを助けるためにする親切なこと。頼みごと。 |  | Sesuatu yang baik yang anda lakukan untuk membantu seseorang. Pertolongan. |
 | `vocab.tied up.meaning` | Very busy and not free to do anything else. | とても忙しくて、他のことをする余裕がない。手が離せない。 |  | Sangat sibuk dan tidak dapat melakukan perkara lain. |
 | `vocab.notice.meaning` | A warning that something will happen, given some time before. | 何かが起こる前に、前もって伝える知らせ。事前連絡。 |  | Pemberitahuan bahawa sesuatu akan berlaku, diberi lebih awal. Makluman. |
+
+# Learning Japanese
+
+Localised to Japan (station exits, ramen shop, Japanese office, マンション, 内科 and 薬局, phone-number readings).
+
+## ja: shared strings
+
+| Key | English | Bahasa Melayu |
+|---|---|---|
+| `feature.polite_form` | Polite です/ます form | Bentuk sopan です/ます |
+| `feature.cushion_word` | Cushion word first (すみませんが, 恐れ入りますが, お忙しいところ) | Kata pelapik dahulu (すみませんが, 恐れ入りますが, お忙しいところ) |
+| `feature.te_kudasai` | Request with 〜てください | Permintaan dengan 〜てください |
+| `feature.te_itadakemasu` | Softer request with 〜ていただけますか / 〜ていただけませんか | Permintaan yang lebih lembut dengan 〜ていただけますか / 〜ていただけませんか |
+| `feature.humble_keigo` | Humble keigo for your own actions (おります, 伺います, いたします) | Keigo merendah diri untuk tindakan sendiri (おります, 伺います, いたします) |
+| `feature.open_ending` | Leaves the sentence open with 〜んですが so the listener can step in | Membiarkan ayat terbuka dengan 〜んですが supaya pendengar boleh membantu |
+| `feature.hedge` | Softens with 〜と思います or 〜みたいです | Melembutkan dengan 〜と思います atau 〜みたいです |
+| `feature.direct_request` | Direct request (〜てください, 〜てもらえますか) | Permintaan terus (〜てください, 〜てもらえますか) |
+| `feature.indirect_request` | Indirect request (〜ていただけないでしょうか) | Permintaan tidak langsung (〜ていただけないでしょうか) |
+| `feature.contrast` | Adds a contrast (〜じゃなくて) | Menambah perbandingan (〜じゃなくて) |
+| `feature.reassurance` | Reassures (大丈夫です) | Menenangkan (大丈夫です) |
+| `feature.appreciation_verb` | Stronger thanks (本当に助かりました, ありがとうございました) | Terima kasih yang lebih kuat (本当に助かりました, ありがとうございました) |
+| `feature.tag_check` | Checks with ね (〜ですね) | Menyemak dengan ね (〜ですね) |
+| `feature.check_opener` | Signals a check (確認ですが) | Memberi isyarat menyemak (確認ですが) |
+| `feature.softened_refusal` | Softens the "no" (あいにく, 申し訳ないんですが) | Melembutkan "tidak" (あいにく, 申し訳ないんですが) |
+| `feature.phrasal_verb` | Natural verb pair (歩いて行きます, 戻ってきます) | Pasangan kata kerja yang biasa (歩いて行きます, 戻ってきます) |
+| `feature.softer_modal` | Softer request form (〜てもらえますか) | Bentuk permintaan yang lebih lembut (〜てもらえますか) |
+| `feature.natural_idiom` | Natural expression (熱がある, お願いします) | Ungkapan biasa (熱がある, お願いします) |
+| `feature.admits_missing` | Admits missing it (よく聞き取れませんでした) | Mengaku tidak dengar dengan jelas (よく聞き取れませんでした) |
+| `feature.checks_guess` | Checks a guess (〜ということですか) | Menyemak tekaan (〜ということですか) |
+| `explain.apology_brief` | In Japanese, a short apology before a thank-you is normal and polite (すみません、ありがとうございます). Several apologies in a row are also common, but in a quick, practical exchange one clear apology plus thanks is enough. | Dalam bahasa Jepun, permohonan maaf yang ringkas sebelum terima kasih adalah biasa dan sopan (すみません、ありがとうございます). Beberapa kali minta maaf juga biasa, tetapi dalam urusan yang cepat dan praktikal, satu permohonan maaf yang jelas serta terima kasih sudah memadai. |
+| `explain.too_formal` | Very stiff keigo between colleagues you see every day can sound distant. Polite です/ます with a specific thank-you is usually right for a coworker; save the heaviest keigo for customers and senior people outside your team. | Keigo yang terlalu kaku dengan rakan sekerja yang anda jumpa setiap hari boleh kedengaran jauh. Bentuk sopan です/ます dengan ucapan terima kasih yang khusus biasanya sesuai untuk rakan sekerja; simpan keigo yang paling tinggi untuk pelanggan dan orang kanan di luar pasukan anda. |
+| `explain.dont_fake_understanding` | When we are nervous, it is tempting to say はい without understanding. It usually causes confusion later. Asking is normal and polite: すみません、もう一度お願いします, or どういう意味ですか. | Apabila gementar, kita mudah berkata はい walaupun tidak faham. Ini biasanya menimbulkan kekeliruan kemudian. Bertanya itu biasa dan sopan: すみません、もう一度お願いします, atau どういう意味ですか. |
+| `explain.dont_agree_if_you_cant` | Agreeing to a time you can't make, just to be polite, causes bigger problems later. あいにく plus another option is better for everyone. | Bersetuju dengan masa yang anda tidak dapat hadir, semata-mata untuk bersopan, akan menimbulkan masalah yang lebih besar kemudian. あいにく bersama pilihan lain lebih baik untuk semua pihak. |
+| `feature.polite_opener` | Polite opener (すみません, お願いします) | Pembuka yang sopan (すみません, お願いします) |
+| `feature.precise_noun` | Precise noun (行き違い, 水漏れ, 発熱) | Kata nama yang tepat (行き違い, 水漏れ, 発熱) |
+| `feature.linked_clauses` | Links two ideas with the て-form (〜て、〜) | Menghubungkan dua idea dengan bentuk て (〜て、〜) |
+| `feature.reason_phrase` | Says what you are sorry or thankful for (〜て、すみません) | Menyebut sebab minta maaf atau berterima kasih (〜て、すみません) |
+| `feature.time_softener` | Time softener (お手すきのときに) | Pelembut masa (お手すきのときに) |
+| `feature.conditional_softener` | Conditional softener (もし可能でしたら, ご迷惑でなければ) | Pelembut bersyarat (もし可能でしたら, ご迷惑でなければ) |
+| `feature.purpose_clause` | Purpose clause (〜ので / 〜ために) | Klausa tujuan (〜ので / 〜ために) |
+| `feature.condition_clause` | Condition clause (〜たら, 〜次第) | Klausa syarat (〜たら, 〜次第) |
+| `feature.positive_agreement` | Agrees positively (それで大丈夫です) | Bersetuju secara positif (それで大丈夫です) |
+| `feature.intensifier` | Stronger thanks (本当に, 大変) | Terima kasih yang lebih kuat (本当に, 大変) |
+| `feature.impact_statement` | Says the impact (おかげで助かりました) | Menyebut kesannya (おかげで助かりました) |
+| `feature.duration` | Says how long, with 〜から (昨日から) | Menyebut tempoh dengan 〜から (昨日から) |
+| `feature.adds_development` | Adds how it is changing (だんだん, ひどくなって) | Menambah perubahan keadaan (だんだん, ひどくなって) |
+| `feature.possibility_question` | Asks what is possible (〜できますか, 〜は可能でしょうか) | Bertanya apa yang mungkin (〜できますか, 〜は可能でしょうか) |
+| `feature.considers_other_side` | Thinks of the other person (そちらのほうがよろしければ) | Memikirkan pihak lain (そちらのほうがよろしければ) |
+| `feature.full_summary` | Summarises everything, then checks (〜ということですね) | Merumuskan semuanya, kemudian menyemak (〜ということですね) |
+| `feature.specifies_time` | Says exactly when (今日中に) | Menyebut masa dengan tepat (今日中に) |
+| `feature.positive_framing` | Starts positively (ぜひお手伝いしたいんですが) | Bermula secara positif (ぜひお手伝いしたいんですが) |
+| `feature.conditional_offer` | Offers help with a condition (〜ていただければ、〜できます) | Menawarkan bantuan dengan syarat (〜ていただければ、〜できます) |
+| `feature.face_saving` | Lets the other person save face (〜かもしれません) | Menjaga air muka pihak lain (〜かもしれません) |
+| `feature.explains_effect` | Explains the effect on you (〜しにくいんです) | Menerangkan kesannya kepada anda (〜しにくいんです) |
+| `feature.time_estimate` | Adds a time estimate (3分ほどで) | Menambah anggaran masa (3分ほどで) |
+| `feature.shared_framing` | Frames the problem as shared or as your slip (〜てしまったようです) | Menganggap masalah sebagai salah faham bersama atau kesilapan sendiri (〜てしまったようです) |
+| `feature.precise_landmark` | Precise landmark (〜のすぐ前) | Mercu tanda yang tepat (〜のすぐ前) |
+
+Framework examples (in Japanese):
+
+- `location_landmark_time`: 今、南口の銀行の前にいます。2分ぐらいで出られます。
+- `propose_reason_confirm`: 南口は車が停められないので、北口まで歩きます。タクシー乗り場で待っていただけますか。
+- `acknowledge_apologise_thank`: 行き違いになってしまって、すみません。待っていただいて、ありがとうございます。
+- `request_reason_deadline`: 第3四半期の数字を水曜日までに送っていただけますか。木曜日の会議の前に確認したいので。
+- `thank_specific_impact`: 数字を間に合うように送ってくださって、ありがとうございました。会議でとても助かりました。
+- `problem_place_time`: 水漏れの連絡です。今朝から浴室の天井から水が落ちてきています。
+- `acknowledge_reason_alternative`: あいにくその時間は仕事なんです。代わりに土曜日の午前中は可能でしょうか。
+- `summarise_and_check`: 確認ですが、2日間はこの浴室を使わないほうがいいということですね。
+- `pause_ask_check`: すみません、よく聞き取れませんでした。会社が払うかどうか、ということですか。
+- `symptom_since_detail`: 昨日から熱があって、飲み込むときにのどが痛いです。
+- `yes_with_condition`: 次回もぜひお手伝いします。2、3日前に言っていただければ、予定を調整できます。
+- `order_item_detail`: 味玉ラーメンを一つ、麺はかためでお願いします。
+- `polite_correction`: すみません、注文が違うみたいなんですが。味玉ラーメンを頼んだんですが…
+- `soften_effect_request`: お忙しいところすみません。在宅で仕事をしていて、工事の音で電話がしにくいんです。音の大きい作業は10時以降にしていただけないでしょうか。
+- `acknowledge_remind_ask`: 事情はわかりました。業者さんに、作業は10時からとお伝えいただけますか。
+- `spell_it_out`: 電話番号は、ゼロ・キュウ・ゼロ、イチ・ニ・サン・ヨン、ゴ・ロク・ナナ・ハチです。
+
+## ja: daily-life
+
+Stories: `content/packs/daily-life/targets/ja/story/grab_pickup.ink`, `content/packs/daily-life/targets/ja/story/mamak_order.ink`
+
+| Key | English | Bahasa Melayu |
+|---|---|---|
+| `pack.title` | Daily Life | Kehidupan Harian |
+| `pack.blurb` | Getting around, eating out and everyday errands in Japan. | Bergerak, makan di luar dan urusan harian di Jepun. |
+| `chapter.getting-around.title` | Getting around | Bergerak |
+| `episode.grab_pickup.title` | Taxi pickup | Ambil teksi |
+| `episode.grab_pickup.blurb` | Your app taxi is waiting at the station, but at the other exit. Sort it out quickly and politely. | Teksi aplikasi anda menunggu di stesen, tetapi di pintu keluar yang lain. Selesaikan dengan cepat dan sopan. |
+| `scene.s1_where_are_you.title` | Where are you? | Di mana anda? |
+| `scene.s2_meeting_point.title` | Meet me where? | Jumpa di mana? |
+| `scene.s3_which_car.title` | Which car? | Kereta yang mana? |
+| `explain.ja_irassharu` | いらっしゃいますか is honorific keigo for いますか ("are you"). Drivers and shop staff use it for customers. Answer with plain polite います about yourself; never use いらっしゃる for your own actions. | いらっしゃいますか ialah keigo hormat bagi いますか ("anda berada"). Pemandu dan pekerja kedai menggunakannya untuk pelanggan. Jawab tentang diri sendiri dengan bentuk sopan biasa います; jangan gunakan いらっしゃる untuk tindakan sendiri. |
+| `explain.two_exits` | Big Japanese stations have several exits (北口 north, 南口 south, 東口, 西口). Taxi apps often pin one of them. Saying exactly which exit you are at saves time for both of you. | Stesen besar di Jepun ada beberapa pintu keluar (北口 utara, 南口 selatan, 東口, 西口). Aplikasi teksi selalunya menanda salah satu daripadanya. Menyebut pintu keluar yang tepat menjimatkan masa kedua-dua pihak. |
+| `explain.vague_answers` | どこでもいいです ("anywhere is fine") sounds easy-going, but it gives the driver nothing to act on. In a pickup, a specific place (an exit, a landmark) is the most helpful answer. | どこでもいいです ("di mana-mana pun boleh") kedengaran mudah, tetapi pemandu tidak tahu apa yang perlu dibuat. Semasa menunggu kenderaan, tempat yang khusus (pintu keluar, mercu tanda) ialah jawapan yang paling membantu. |
+| `explain.check_plate` | Always check the number plate (ナンバー) before you get into an app taxi. Colour is not enough: many taxis look the same. | Sentiasa semak nombor pendaftaran (ナンバー) sebelum menaiki teksi aplikasi. Warna sahaja tidak cukup: banyak teksi kelihatan sama. |
+| `explain.ja_n_desu` | 停められないんです: the んです ending explains a reason or situation. It sounds softer and more personal than a flat 停められません. | 停められないんです: hujung んです menerangkan sebab atau keadaan. Bunyinya lebih lembut dan peribadi berbanding 停められません yang mendatar. |
+| `explain.ja_itadaku` | 来ていただくことはできますか is a very polite way to ask "could you come?". いただく is humble keigo for receiving a favour. You can answer with simple polite Japanese. | 来ていただくことはできますか ialah cara yang sangat sopan untuk bertanya "bolehkah anda datang?". いただく ialah keigo merendah diri untuk menerima budi. Anda boleh menjawab dengan bahasa Jepun sopan yang mudah. |
+| `explain.ja_open_ending` | わからないんですが… trails off on purpose. In Japanese, leaving a sentence open invites the listener to help without a direct question. Here, the driver is really asking you to choose a place. | わからないんですが… sengaja dibiarkan tergantung. Dalam bahasa Jepun, ayat yang dibiarkan terbuka mengajak pendengar membantu tanpa soalan terus. Di sini, pemandu sebenarnya meminta anda memilih tempat. |
+| `explain.ja_kashikomarimashita` | かしこまりました is the humble, business way to say わかりました ("understood"). You will hear it from drivers and shop staff. You can use 承知しました at work; with friends, わかった is enough. | かしこまりました ialah cara merendah diri dan rasmi untuk わかりました ("faham"). Anda akan mendengarnya daripada pemandu dan pekerja kedai. Di tempat kerja anda boleh guna 承知しました; dengan kawan, わかった sudah cukup. |
+| `explain.ja_too_casual` | ごめんごめん、ありがと！ is how you talk to a close friend. With a driver you have just met, it sounds too casual. Polite です/ます forms (すみません、ありがとうございます) are the safe default with strangers. | ごめんごめん、ありがと！ ialah cara bercakap dengan kawan rapat. Dengan pemandu yang baru dikenali, ia terlalu santai. Bentuk sopan です/ます (すみません、ありがとうございます) ialah pilihan selamat dengan orang yang tidak dikenali. |
+| `note.pickup` | Pickup point | Tempat menunggu |
+| `note.pickup.why` | This is where the driver is now. It tells you there is a problem: you are at another exit. | Di sinilah pemandu berada sekarang. Ini menunjukkan ada masalah: anda di pintu keluar yang lain. |
+| `note.car` | Car | Kereta |
+| `note.car.why` | The colour helps you spot the taxi from a distance. | Warna membantu anda mengenal pasti teksi dari jauh. |
+| `note.plate` | Number plate | Nombor pendaftaran |
+| `note.plate.why` | The plate is the only reliable way to know it is your car. You will need it later. | Nombor pendaftaran ialah satu-satunya cara yang pasti untuk mengenal kereta anda. Anda akan memerlukannya nanti. |
+| `note.meet` | Meeting point | Tempat berjumpa |
+| `note.meet.why` | This is the exact place you agreed. Without it, you could both keep waiting in different places. | Inilah tempat yang tepat yang dipersetujui. Tanpanya, anda berdua mungkin terus menunggu di tempat berlainan. |
+| `predict.first_question.why` | Drivers first need to know where you are. Most pickup chats start with location, so have your answer ready before you open the app. | Pemandu perlu tahu dahulu di mana anda berada. Kebanyakan perbualan semasa menunggu bermula dengan lokasi, jadi sediakan jawapan sebelum membuka aplikasi. |
+| `game.grab_wait_front.hint` | A polite request: place + で + 待っていただけますか？ | Permintaan sopan: tempat + で + 待っていただけますか？ |
+| `game.grab_thanks_back.hint` | Thanks for a favour: 〜ていただいて + ありがとうございました. | Terima kasih atas budi: 〜ていただいて + ありがとうございました. |
+| `action.meet` | Walk to the {value} (taxi stand) at the north exit to meet your driver. | Jalan ke {value} (tempat menunggu teksi) di pintu keluar utara untuk berjumpa pemandu anda. |
+| `action.plate` | Check the number plate {value} before you get in. | Semak nombor pendaftaran {value} sebelum masuk ke kereta. |
+| `action.bill` | Pay {value} at the register before you leave. | Bayar {value} di kaunter sebelum keluar. |
+| `chapter.eating-out.title` | Eating out | Makan di luar |
+| `episode.mamak_order.title` | At the ramen shop | Di kedai ramen |
+| `episode.mamak_order.blurb` | Order late-night ramen, answer the staff's quick question about your noodles, and fix a wrong bowl politely. | Pesan ramen lewat malam, jawab soalan ringkas pekerja tentang mi anda, dan betulkan pesanan yang salah dengan sopan. |
+| `scene.m1_order.title` | Ordering | Memesan |
+| `scene.m2_wrong_drink.title` | Wrong bowl | Mangkuk yang salah |
+| `explain.ramen_shop` | Ramen shops in Japan are fast and busy. Staff greet you with いらっしゃいませ ("welcome"); you don't need to answer it. Some shops use a ticket machine; in this one you order with the staff. | Kedai ramen di Jepun pantas dan sibuk. Pekerja menyambut dengan いらっしゃいませ ("selamat datang"); anda tidak perlu membalasnya. Sesetengah kedai menggunakan mesin tiket; di kedai ini anda memesan dengan pekerja. |
+| `explain.ja_okimari` | ご注文はお決まりですか means "Have you decided your order?" It is the standard polite question in Japanese restaurants. If you need more time, say もう少し待ってください. | ご注文はお決まりですか bermaksud "Sudah buat keputusan tentang pesanan?" Ini soalan sopan yang biasa di restoran Jepun. Jika perlukan masa, katakan もう少し待ってください. |
+| `explain.ramen_words` | Ramen words: 醤油 (soy sauce) and 味噌 (miso) are soup types. Noodle firmness: かため (firm), ふつう (normal), やわらかめ (soft). 少なめ means "a little less" and 多め "a little more". Saying exactly what you want avoids mix-ups. | Perkataan ramen: 醤油 (kicap) dan 味噌 (miso) ialah jenis sup. Kekerasan mi: かため (keras sedikit), ふつう (biasa), やわらかめ (lembut). 少なめ bermaksud "kurang sedikit" dan 多め "lebih sedikit". Menyebut dengan tepat apa yang anda mahu mengelakkan kesilapan. |
+| `note.table` | Seat | Tempat duduk |
+| `note.table.why` | Your seat number. The staff will use it to bring the right bowl. | Nombor tempat duduk anda. Pekerja akan menggunakannya untuk membawa mangkuk yang betul. |
+| `note.bill` | Bill | Bil |
+| `note.bill.why` | How much to pay. In many ramen shops you pay at the register by the door. | Jumlah yang perlu dibayar. Di banyak kedai ramen, anda membayar di kaunter dekat pintu. |
+| `predict.mamak_first.why` | Once you sit down, the staff usually ask for your order straight away, so it helps to decide before they come. | Selepas anda duduk, pekerja biasanya terus bertanya pesanan anda, jadi lebih baik buat keputusan sebelum mereka datang. |
+| `game.mamak_bill_front.hint` | A polite request: すみません、+ thing + をお願いできますか？ | Permintaan sopan: すみません、+ benda + をお願いできますか？ |
+| `vocab.到着.meaning` | Arrival; to arrive (到着する). | Ketibaan; tiba (到着する). |
+| `vocab.迎え.meaning` | Pickup; someone or something coming to collect you. | Jemputan; datang mengambil seseorang. |
+| `vocab.ナンバー.meaning` | Number plate (of a car); short for ナンバープレート. | Nombor pendaftaran kereta; singkatan ナンバープレート. |
+| `vocab.看板.meaning` | A sign or signboard. | Papan tanda. |
+| `vocab.伝える.meaning` | To tell; to pass on a message. | Memberitahu; menyampaikan. |
+| `vocab.工事中.meaning` | Under construction; roadworks in progress. | Dalam pembinaan; kerja jalan sedang dijalankan. |
+| `vocab.停める.meaning` | To stop or park a vehicle. | Memberhentikan atau meletakkan kenderaan. |
+| `vocab.ゆっくり.meaning` | Slowly; take your time. | Perlahan-lahan; ambil masa anda. |
+| `vocab.確認.meaning` | Checking; confirmation; to check or confirm (確認する). | Semakan; pengesahan; menyemak (確認する). |
+| `vocab.あいまい.meaning` | Vague; unclear. | Kabur; tidak jelas. |
+| `vocab.はっきり.meaning` | Clearly; definitely. | Dengan jelas. |
+| `vocab.待ち合わせ.meaning` | Meeting up at an agreed place and time. | Berjumpa di tempat dan masa yang dipersetujui. |
+| `vocab.ノックする.meaning` | To knock (on a door or window). | Mengetuk (pintu atau tingkap). |
+| `vocab.手を振る.meaning` | To wave (your hand). | Melambai tangan. |
+| `vocab.不思議.meaning` | Puzzled; strange; mysterious. | Hairan; pelik. |
+| `vocab.行き違い.meaning` | A mix-up; missing each other. | Salah faham; tersalah tempat dan tidak berjumpa. |
+| `vocab.助かる.meaning` | To be a big help (said as thanks: 助かりました). | Sangat membantu (sebagai ucapan terima kasih: 助かりました). |
+| `vocab.乗車.meaning` | Getting into or riding a vehicle (formal). | Menaiki kenderaan (formal). |
+| `vocab.注文.meaning` | An order; to order (注文する). | Pesanan; memesan (注文する). |
+| `vocab.かため.meaning` | Firm (of noodles); a little hard. | Keras sedikit (mi). |
+| `vocab.少なめ.meaning` | A little less (than usual). | Kurang sedikit (daripada biasa). |
+| `vocab.お会計.meaning` | The bill; paying (at a shop or restaurant). | Bil; membayar (di kedai atau restoran). |
+| `vocab.混む.meaning` | To be crowded (usually 混んでいる). | Sesak; penuh orang (biasanya 混んでいる). |
+| `vocab.店員.meaning` | Shop or restaurant staff member. | Pekerja kedai atau restoran. |
+| `vocab.取り替える.meaning` | To exchange; to replace with the right one. | Menukar; menggantikan dengan yang betul. |
+| `vocab.間違える.meaning` | To get something wrong; to mistake. | Tersilap; tersalah. |
+| `vocab.出口.meaning` | Exit (of a station or building). | Pintu keluar (stesen atau bangunan). |
+| `vocab.反対側.meaning` | The opposite side. | Sebelah sana; bahagian bertentangan. |
+| `vocab.お忙しいところ.meaning` | "When you are busy" (a cushion phrase before asking for something). | "Ketika anda sibuk" (kata pelapik sebelum meminta sesuatu). |
+
+Model sentences by band (Japanese):
+
+| Ladder | Band 1 | Band 2 | Band 3 | Band 4 |
+|---|---|---|---|---|
+| `tell_location` | 南口にいます。 | すみません、南口にいます。北口じゃないです。 | あ、反対側の南口にいると思います。銀行の前です。 | 申し訳ありません、出口を間違えてしまったようです。南口の、銀行のすぐ前におります。 |
+| `meeting_point` | 北口に行きます。 | 大丈夫です。北口まで歩きます。そこで待ってもらえますか？ | わかりました。北口まで歩いて行きます。タクシー乗り場の近くで待っていただけますか？ | 承知しました。北口へ向かいます。恐れ入りますが、タクシー乗り場の前でお待ちいただけますか。3分ほどで着きます。 |
+| `apologise_thank` | すみません。ありがとうございます。 | お待たせしてすみません。来てくださって、ありがとうございます。 | 行き違いになってしまって、すみません。待っていただいて、ありがとうございます。 | 出口を間違えてしまい、申し訳ありませんでした。待っていただいて、本当に助かりました。 |
+| `order_food` | 醤油ラーメンと餃子、ください。 | すみません、醤油ラーメンを一つと、餃子を一つお願いします。 | 醤油ラーメンを一つと、餃子を一つお願いします。麺はかためにできますか。 | 醤油ラーメンを麺かためで一つと、餃子を一つお願いします。あ、ネギは少なめにしてもらえますか。 |
+| `fix_order` | これ、違います。醤油ラーメンを頼みました。 | すみません、これは味噌ラーメンだと思います。醤油ラーメンを頼みました。 | すみません、注文が違うみたいなんですが。醤油ラーメンを頼んだんです。 | お忙しいところすみません。こちら、ほかのお客さんのかもしれません。醤油ラーメンを頼んでいたんですが…。 |
+
+## ja: health
+
+Stories: `content/packs/health/targets/ja/story/clinic_visit.ink`, `content/packs/health/targets/ja/story/dentist_booking.ink`
+
+| Key | English | Bahasa Melayu |
+|---|---|---|
+| `pack.title` | Health | Kesihatan |
+| `pack.blurb` | Clinics, doctors, pharmacies and dentists in Japan. | Klinik, doktor, farmasi dan doktor gigi di Jepun. |
+| `chapter.seeing-a-doctor.title` | Seeing a doctor | Berjumpa doktor |
+| `episode.clinic_visit.title` | At the clinic | Di klinik |
+| `episode.clinic_visit.blurb` | You feel sick. Register at a clinic, describe your symptoms, and understand your medicine at the pharmacy. | Anda tidak sihat. Daftar di klinik, terangkan simptom anda, dan fahami ubat anda di farmasi. |
+| `scene.c1_registration.title` | Reception | Pendaftaran |
+| `scene.c2_the_doctor.title` | With the doctor | Bersama doktor |
+| `scene.c3_your_medicine.title` | Your medicine | Ubat anda |
+| `explain.ja_hokensho` | 保険証 is your health insurance card. In Japan you show it at every clinic, and you usually pay 30% of the cost. Foreign residents get one through work or the national insurance. | 保険証 ialah kad insurans kesihatan anda. Di Jepun anda menunjukkannya di setiap klinik, dan biasanya anda membayar 30% daripada kos. Penduduk asing mendapatnya melalui tempat kerja atau insurans nasional. |
+| `explain.monshinhyou` | 問診票 is a short medical questionnaire: your symptoms, medicines you take, allergies. Clinics in Japan almost always ask you to fill one in at reception before you see the doctor. | 問診票 ialah borang soal selidik perubatan yang ringkas: simptom, ubat yang anda ambil, alahan. Klinik di Jepun hampir selalu meminta anda mengisinya di kaunter sebelum berjumpa doktor. |
+| `explain.ja_dousaremashita` | どうされましたか is the doctor's polite "What seems to be the problem?". Start with your main symptom, then since when. | どうされましたか ialah cara sopan doktor bertanya "Apa masalahnya?". Mulakan dengan simptom utama anda, kemudian sejak bila. |
+| `explain.ja_shindansho` | 診断書 is a medical certificate. Not every Japanese company needs one for a day or two off, and clinics usually charge for it, so the doctor asks first. | 診断書 ialah sijil perubatan. Tidak semua syarikat di Jepun memerlukannya untuk cuti sehari dua, dan klinik biasanya mengenakan bayaran, jadi doktor bertanya dahulu. |
+| `explain.ja_yakkyoku` | In Japan, clinics usually give you a prescription and you collect the medicine at a pharmacy (薬局) nearby. The pharmacist explains how to take it. | Di Jepun, klinik biasanya memberi preskripsi dan anda mengambil ubat di farmasi (薬局) berdekatan. Ahli farmasi akan menerangkan cara mengambilnya. |
+| `explain.finish_all` | 最後まで全部飲みきって means take every tablet in the pack, even if you feel better before then. Always follow the instructions you are given, and ask if you're not sure: 全部飲んだほうがいいですか。 | 最後まで全部飲みきって bermaksud ambil setiap tablet dalam paket, walaupun anda sudah rasa sihat sebelum itu. Sentiasa ikut arahan yang diberi, dan tanya jika tidak pasti: 全部飲んだほうがいいですか。 |
+| `explain.two_medicines` | When you get two medicines, the instructions are often different. It helps to repeat each one back: what it is for, how many, and how often. | Apabila anda menerima dua jenis ubat, arahannya selalunya berbeza. Mengulang setiap satu membantu: untuk apa, berapa banyak, dan berapa kerap. |
+| `note.number` | Queue number | Nombor giliran |
+| `note.number.why` | You'll be called by this number. | Anda akan dipanggil dengan nombor ini. |
+| `note.room` | Room | Bilik |
+| `note.room.why` | Where to wait, so you hear your number. | Tempat menunggu, supaya anda mendengar nombor anda. |
+| `note.mc` | Medical certificate | Sijil perubatan |
+| `note.mc.why` | Which days the certificate covers. Your office will need to know. | Hari yang dilindungi oleh sijil itu. Pejabat anda perlu tahu. |
+| `note.dose` | Antibiotics: how often | Antibiotik: berapa kerap |
+| `note.dose.why` | The most important detail: how often to take the antibiotics. | Butiran paling penting: berapa kerap mengambil antibiotik. |
+| `note.when` | Antibiotics: when | Antibiotik: bila |
+| `note.when.why` | Taking them after meals is part of the instruction. | Mengambilnya selepas makan adalah sebahagian daripada arahan. |
+| `note.course` | Antibiotics: how long | Antibiotik: berapa lama |
+| `note.course.why` | Finish the whole pack, even if you feel better. | Habiskan semua dalam paket, walaupun anda sudah rasa sihat. |
+| `predict.id_first.why` | Japanese clinics register you first, so they ask for your health insurance card (保険証) before anything else. | Klinik di Jepun mendaftarkan anda dahulu, jadi mereka meminta kad insurans kesihatan (保険証) sebelum perkara lain. |
+| `game.clinic_symptom_back.hint` | Since when + symptom: 昨日から + 熱があります. Start from the end. | Sejak bila + simptom: 昨日から + 熱があります. Mula dari hujung. |
+| `episode.dentist_booking.title` | Booking the dentist | Menempah doktor gigi |
+| `episode.dentist_booking.blurb` | Book a dental check-up by phone, give your phone number clearly, then move the appointment when your plans change. | Tempah pemeriksaan gigi melalui telefon, beri nombor telefon anda dengan jelas, kemudian ubah temu janji apabila rancangan berubah. |
+| `scene.d1_the_call.title` | On the phone | Di telefon |
+| `scene.d2_reschedule.title` | Change of plan | Perubahan rancangan |
+| `explain.number_reading` | Phone numbers are read digit by digit: 0 ゼロ, 1 イチ, 2 ニ, 3 サン, 4 ヨン, 5 ゴ, 6 ロク, 7 ナナ, 8 ハチ, 9 キュウ. People say ヨン (not シ) and ナナ (not シチ) to avoid confusion, and pause with の between groups: 090の1234の5678. | Nombor telefon dibaca satu demi satu: 0 ゼロ, 1 イチ, 2 ニ, 3 サン, 4 ヨン, 5 ゴ, 6 ロク, 7 ナナ, 8 ハチ, 9 キュウ. Orang menyebut ヨン (bukan シ) dan ナナ (bukan シチ) untuk mengelakkan kekeliruan, dan berhenti dengan の antara kumpulan: 090の1234の5678. |
+| `explain.ja_denwa_tooi` | お電話が遠いようで means "I can't hear you well" (literally "your phone seems far away"). It is a polite way to say the line is bad. Speak slowly and clearly. | お電話が遠いようで bermaksud "saya kurang jelas mendengar anda" (secara harfiah "telefon anda seolah-olah jauh"). Ia cara sopan mengatakan talian tidak jelas. Bercakap perlahan dan jelas. |
+| `note.appt` | Appointment | Temu janji |
+| `note.appt.why` | Your booked time. The clinic will ask for it if you call to change it. | Masa yang ditempah. Klinik akan bertanya jika anda menelefon untuk menukarnya. |
+| `note.early` | Arrive early | Datang awal |
+| `note.early.why` | Clinics often ask you to come early to register. | Klinik sering meminta anda datang awal untuk mendaftar. |
+| `note.new_appt` | New appointment | Temu janji baharu |
+| `note.new_appt.why` | The new time that replaces the first one. | Masa baharu yang menggantikan masa pertama. |
+| `action.mc` | Send your medical certificate ({value}) to your office. | Hantar sijil perubatan anda ({value}) kepada pejabat. |
+| `action.dose` | Take one antibiotic tablet, {value}. | Ambil satu tablet antibiotik, {value}. |
+| `action.when` | Take the antibiotics {value} (after meals). | Ambil antibiotik {value} (selepas makan). |
+| `action.course` | Finish all the antibiotics, even if you feel better. | Habiskan semua antibiotik, walaupun anda sudah rasa sihat. |
+| `action.new_appt` | Go to Smile Dental on {value}, 10 minutes early. | Pergi ke Smile Dental pada {value}, 10 minit lebih awal. |
+| `predict.dental_first.why` | Clinics first need to know what you need (a check-up, a cleaning, pain) so they can book the right amount of time. Then they ask for your name and number. | Klinik perlu tahu dahulu apa yang anda perlukan (pemeriksaan, cuci gigi, sakit) supaya boleh menempah masa yang sesuai. Kemudian mereka bertanya nama dan nombor anda. |
+| `game.dental_book_front.hint` | A polite booking: 〜の予約をお願いしたいんですが. | Tempahan yang sopan: 〜の予約をお願いしたいんですが. |
+| `vocab.保険証.meaning` | Health insurance card. | Kad insurans kesihatan. |
+| `vocab.問診票.meaning` | Medical questionnaire (filled in before seeing the doctor). | Borang soal selidik perubatan (diisi sebelum berjumpa doktor). |
+| `vocab.記入.meaning` | Filling in (a form). | Mengisi (borang). |
+| `vocab.受付.meaning` | Reception; the reception desk. | Kaunter penyambut tetamu. |
+| `vocab.熱.meaning` | Fever; heat. | Demam; panas. |
+| `vocab.のど.meaning` | Throat. | Tekak. |
+| `vocab.飲み込む.meaning` | To swallow. | Menelan. |
+| `vocab.だるい.meaning` | Sluggish; heavy and tired (body). | Lesu; badan terasa berat dan letih. |
+| `vocab.せき.meaning` | A cough. | Batuk. |
+| `vocab.アレルギー.meaning` | Allergy. | Alahan. |
+| `vocab.炎症.meaning` | Inflammation; infection (of the throat etc.). | Radang; jangkitan. |
+| `vocab.抗生物質.meaning` | Antibiotics. | Antibiotik. |
+| `vocab.錠.meaning` | Counter for tablets (1錠, 2錠). | Penjodoh bilangan untuk tablet (1錠, 2錠). |
+| `vocab.食後.meaning` | After meals. | Selepas makan. |
+| `vocab.飲みきる.meaning` | To finish (all of a medicine). | Menghabiskan (semua ubat). |
+| `vocab.解熱剤.meaning` | Fever reducer (e.g. paracetamol). | Ubat penurun demam (contohnya parasetamol). |
+| `vocab.診断書.meaning` | Medical certificate (written by a doctor). | Sijil perubatan (ditulis oleh doktor). |
+| `vocab.うつす.meaning` | To pass on (an illness) to someone. | Menjangkiti (penyakit) kepada orang lain. |
+| `vocab.休む.meaning` | To rest; to take a day off. | Berehat; mengambil cuti. |
+| `vocab.水分.meaning` | Fluids; water (to drink). | Cecair; air (untuk diminum). |
+| `vocab.症状.meaning` | Symptom. | Simptom; gejala. |
+| `vocab.お大事に.meaning` | "Take care" / "Get well soon" (said to someone who is ill). | "Jaga diri" / "Semoga cepat sembuh" (kepada orang yang sakit). |
+| `vocab.歯医者.meaning` | Dentist; dental clinic. | Doktor gigi; klinik gigi. |
+| `vocab.しみる.meaning` | To be sensitive; to sting (teeth, eyes). | Ngilu; pedih (gigi, mata). |
+| `vocab.予約.meaning` | A booking; an appointment. | Tempahan; temu janji. |
+| `vocab.検診.meaning` | A check-up. | Pemeriksaan kesihatan. |
+| `vocab.電話番号.meaning` | Phone number. | Nombor telefon. |
+| `vocab.変更.meaning` | A change; to change (a booking, plan). | Perubahan; menukar (tempahan, rancangan). |
+| `vocab.急な用事.meaning` | Something urgent that has come up. | Urusan mendadak. |
+
+Model sentences by band (Japanese):
+
+| Ladder | Band 1 | Band 2 | Band 3 | Band 4 |
+|---|---|---|---|---|
+| `ask_clarify` | すみません。もう一度お願いします。 | すみません、もう一度言っていただけますか。 | すみません、よく聞き取れませんでした。症状を書く紙、ということですか。 | すみません、「問診票」という言葉になじみがなくて。症状やアレルギーを書く用紙のことでしょうか。 |
+| `describe_symptoms` | 熱があります。 | 昨日から熱があって、のどが痛いです。 | 昨日から熱があって、特に飲み込むときに、のどがかなり痛いです。 | 昨日から熱が続いていて、飲み込むときにのどがとても痛みます。それに、体がだるいです。 |
+| `ask_mc` | はい。診断書、お願いします。 | はい、今日の分の診断書をお願いできますか。 | はい、お願いします。今日の分の診断書をいただけますか。この状態では仕事ができそうにないので。 | もし可能でしたら、今日と明日の分の診断書をお願いできますか。同僚にうつしたくないので。 |
+| `confirm_instructions` | はい。1日3回、食後、全部飲みます。 | 1回1錠を1日3回、食後に飲んで、全部飲みきるんですね。 | 確認ですが、抗生物質は1日3回食後に1錠ずつで、最後まで飲みきる、ということですね。 | 念のため確認させてください。抗生物質は1日3回、食後に1錠ずつ、最後まで飲みきる。解熱剤はつらいときだけ、1日4回まで、ということでよろしいですか。 |
+| `book_appt` | 歯医者さんに診てもらいたいです。 | すみません、予約をお願いしたいんですが。 | 検診とクリーニングの予約をお願いしたいんですが。 | 検診と歯のクリーニングの予約をお願いできますか。1週間ほど前から、歯が少ししみるんです。 |
+| `reschedule` | 火曜日は行けません。変えられますか。 | すみません、火曜日は行けなくなりました。予約を変更できますか。 | 申し訳ありません、火曜日に急な用事が入ってしまいました。週の後半に変更していただくことはできますか。 | あいにく火曜日に予定が入ってしまいまして。木曜日か金曜日、できれば午前中に変更していただくことは可能でしょうか。 |
+
+## ja: home-condo
+
+Stories: `content/packs/home-condo/targets/ja/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ja/story/noisy_renovation.ink`
+
+| Key | English | Bahasa Melayu |
+|---|---|---|
+| `pack.title` | Home and Condo | Rumah dan Kondominium |
+| `pack.blurb` | Living in a Japanese apartment (マンション): management, repairs and neighbours. | Tinggal di pangsapuri Jepun (マンション): pengurusan, pembaikan dan jiran. |
+| `chapter.living-in-a-condo.title` | Living in an apartment | Tinggal di pangsapuri |
+| `episode.ceiling_leak.title` | Water from the ceiling | Air dari siling |
+| `episode.ceiling_leak.blurb` | Your bathroom ceiling is leaking. Report it to the management company, fix a time that works, and understand the contractor's instructions. | Siling bilik mandi anda bocor. Laporkan kepada syarikat pengurusan, tetapkan masa yang sesuai, dan fahami arahan kontraktor. |
+| `scene.h1_report.title` | Report the leak | Laporkan kebocoran |
+| `scene.h2_the_visit.title` | When can they come? | Bila mereka boleh datang? |
+| `scene.h3_saturday.title` | Saturday morning | Pagi Sabtu |
+| `explain.ja_ikaga` | いかがなさいましたか is a very polite "What seems to be the problem?". Phone staff at management companies use this level of keigo. You can answer in simple polite Japanese. | いかがなさいましたか ialah cara yang sangat sopan untuk bertanya "Apa masalahnya?". Kakitangan syarikat pengurusan menggunakan keigo setinggi ini di telefon. Anda boleh menjawab dalam bahasa Jepun sopan yang mudah. |
+| `explain.ja_ukagau` | 伺ってもよろしいでしょうか means "May I ask?". 伺う is humble keigo for 聞く (ask) and 行く (visit). Staff use it about their own actions, never about yours. | 伺ってもよろしいでしょうか bermaksud "Bolehkah saya bertanya?". 伺う ialah keigo merendah diri bagi 聞く (bertanya) dan 行く (melawat). Kakitangan menggunakannya untuk tindakan mereka sendiri, bukan untuk tindakan anda. |
+| `explain.ja_ukagaeru` | 業者が伺えるのですが means "the contractor can visit you". The sentence ends with が and a question to leave room for you to say no. | 業者が伺えるのですが bermaksud "kontraktor boleh datang ke tempat anda". Ayat itu berakhir dengan が dan soalan supaya anda ada ruang untuk menolak. |
+| `explain.maybe_unclear` | たぶん大丈夫です ("probably fine") leaves the other person unable to plan. When someone needs to book a time, give a clear yes or no, and another option if the answer is no. | たぶん大丈夫です ("rasanya boleh") menyukarkan pihak lain merancang. Apabila seseorang perlu menempah masa, beri jawapan ya atau tidak yang jelas, dan pilihan lain jika jawapannya tidak. |
+| `explain.ja_muzukashii` | 18時以降は…難しいのですが is a polite "no". In Japanese service language, 難しい ("difficult") usually means "not possible". Listen for the alternative that follows. | 18時以降は…難しいのですが ialah "tidak" yang sopan. Dalam bahasa perkhidmatan Jepun, 難しい ("sukar") biasanya bermaksud "tidak boleh". Dengar pilihan lain yang menyusul. |
+| `explain.ja_omie` | お見えになりました is honorific keigo for 来ました ("has arrived"). The caretaker uses it politely about the contractor. | お見えになりました ialah keigo hormat bagi 来ました ("telah tiba"). Penjaga bangunan menggunakannya dengan sopan tentang kontraktor. |
+| `note.unit` | Your flat | Unit anda |
+| `note.unit.why` | Your flat number (号室). The caretaker and contractor will ask for it. | Nombor unit anda (号室). Penjaga bangunan dan kontraktor akan bertanya. |
+| `note.upstairs` | Flat upstairs | Unit di atas |
+| `note.upstairs.why` | Leaks usually come from the flat above. Don't confuse it with your own number. | Kebocoran biasanya datang dari unit di atas. Jangan keliru dengan nombor unit anda sendiri. |
+| `note.visit` | Contractor visit | Lawatan kontraktor |
+| `note.visit.why` | The time you agreed. You need to be home then. | Masa yang dipersetujui. Anda perlu berada di rumah pada masa itu. |
+| `note.rule` | Don't use the bathroom | Jangan guna bilik mandi |
+| `note.rule.why` | The contractor's instruction: how long to avoid using the bathroom. | Arahan kontraktor: berapa lama tidak boleh menggunakan bilik mandi. |
+| `predict.unit_first.why` | In an apartment building, the management company first needs to know which flat you are in, so they can find your records and the flat above you. | Di bangunan pangsapuri, syarikat pengurusan perlu tahu dahulu unit anda, supaya mereka boleh mencari rekod anda dan unit di atas anda. |
+| `game.condo_decline.hint` | A polite no: soften it, give the reason, then ask about another time. | Penolakan yang sopan: lembutkan, beri sebab, kemudian tanya tentang masa lain. |
+| `episode.noisy_renovation.title` | The renovation next door | Pengubahsuaian di sebelah |
+| `episode.noisy_renovation.blurb` | Your neighbour's renovation starts at 8am on a Saturday. Raise it politely, agree a better time, and remind them when it happens again. | Pengubahsuaian jiran anda bermula pukul 8 pagi pada hari Sabtu. Bangkitkan perkara itu dengan sopan, setuju masa yang lebih baik, dan ingatkan mereka apabila ia berlaku lagi. |
+| `scene.n1_knock.title` | Ring the bell | Tekan loceng |
+| `scene.n2_too_early.title` | Too early again | Terlalu awal lagi |
+| `explain.ja_urusakatta` | うるさかったですよね: the neighbour apologises before you say anything. In Japan this is common and makes it easier to talk. A polite reply still states your request clearly. | うるさかったですよね: jiran itu meminta maaf sebelum anda berkata apa-apa. Di Jepun ini biasa dan memudahkan perbualan. Balasan yang sopan tetap menyatakan permintaan anda dengan jelas. |
+| `explain.reno_rules` | Japanese apartment buildings usually set renovation hours in their rules (管理規約), often weekdays during the day. If work keeps disturbing you, the management company can remind the neighbour. Talking to the neighbour first is usually friendlier. | Bangunan pangsapuri di Jepun biasanya menetapkan waktu pengubahsuaian dalam peraturannya (管理規約), selalunya pada waktu siang hari bekerja. Jika kerja itu terus mengganggu, syarikat pengurusan boleh mengingatkan jiran. Bercakap dengan jiran dahulu biasanya lebih mesra. |
+| `explain.polite_but_clear` | Saying 大丈夫です when it isn't means the problem will happen again. You can be polite and still say clearly what you need. | Berkata 大丈夫です walaupun sebenarnya tidak, bermakna masalah itu akan berulang. Anda boleh bersopan dan tetap menyatakan dengan jelas apa yang anda perlukan. |
+| `note.start` | Noisy work starts | Kerja bising bermula |
+| `note.start.why` | The time you agreed. You may need to remind them of it. | Masa yang dipersetujui. Anda mungkin perlu mengingatkan mereka. |
+| `note.duration` | How long | Berapa lama |
+| `note.duration.why` | How long the renovation will last. | Berapa lama pengubahsuaian itu akan berlangsung. |
+| `action.visit` | Be at home on {value} for the contractor. | Berada di rumah pada {value} untuk kontraktor. |
+| `action.rule` | Don't use the bathroom for {value}. | Jangan guna bilik mandi selama {value}. |
+| `action.start` | If the noisy work starts before {value} again, message Takahashi-san (1204). | Jika kerja bising bermula sebelum {value} lagi, hantar mesej kepada Takahashi-san (1204). |
+| `predict.neighbour_first.why` | With neighbours, a friendly greeting before the problem keeps the relationship good. You will live next to them for a long time. | Dengan jiran, sapaan mesra sebelum menyebut masalah menjaga hubungan baik. Anda akan tinggal bersebelahan dengan mereka untuk masa yang lama. |
+| `vocab.天井.meaning` | Ceiling. | Siling. |
+| `vocab.浴室.meaning` | Bathroom (with bath and shower). | Bilik mandi. |
+| `vocab.管理会社.meaning` | The (building) management company. | Syarikat pengurusan bangunan. |
+| `vocab.水漏れ.meaning` | A (water) leak. | Kebocoran air. |
+| `vocab.垂れる.meaning` | To drip; to hang down. | Menitis; terjuntai. |
+| `vocab.だんだん.meaning` | Gradually; little by little. | Beransur-ansur; semakin. |
+| `vocab.落ち着く.meaning` | To calm down; to settle. | Bertenang. |
+| `vocab.業者.meaning` | Contractor; tradesperson; service company. | Kontraktor; tukang; syarikat perkhidmatan. |
+| `vocab.真上.meaning` | Directly above. | Betul-betul di atas. |
+| `vocab.時間帯.meaning` | Time slot; time of day. | Slot masa; waktu. |
+| `vocab.空いている.meaning` | To be free (time); to be empty. | Lapang (masa); kosong. |
+| `vocab.可能.meaning` | Possible. | Boleh; mungkin. |
+| `vocab.あいにく.meaning` | Unfortunately (polite, when you can't do something). | Malangnya; sayangnya (sopan). |
+| `vocab.申し訳ない.meaning` | Sorry; I feel bad (polite apology). | Maaf; rasa bersalah (permohonan maaf sopan). |
+| `vocab.管理人.meaning` | Building caretaker or concierge. | Penjaga bangunan; penyambut di kaunter. |
+| `vocab.上の階.meaning` | The floor above; upstairs. | Tingkat atas. |
+| `vocab.隣.meaning` | Next door; next to. | Sebelah; jiran sebelah. |
+| `vocab.配管.meaning` | Pipes; plumbing. | Paip; sistem paip. |
+| `vocab.連絡.meaning` | Contact; getting in touch; to let someone know. | Menghubungi; memaklumkan. |
+| `vocab.控える.meaning` | To refrain from; to avoid (polite). | Mengelak; menahan diri (sopan). |
+| `vocab.念のため.meaning` | Just to be sure; just in case. | Untuk berjaga-jaga; untuk pastikan. |
+| `vocab.ドリル.meaning` | A drill (tool). | Gerudi. |
+| `vocab.在宅勤務.meaning` | Working from home. | Bekerja dari rumah. |
+| `vocab.リフォーム.meaning` | Renovation (of a home). | Pengubahsuaian (rumah). |
+| `vocab.響く.meaning` | To echo; to carry (of noise through walls). | Bergema; terdengar kuat. |
+| `vocab.言いにくい.meaning` | Hard to say (used to soften an awkward request). | Sukar untuk dikatakan (untuk melembutkan permintaan yang janggal). |
+| `vocab.工事.meaning` | Construction work; building work. | Kerja-kerja pembinaan. |
+| `vocab.事情.meaning` | Circumstances; the situation. | Keadaan; hal; situasi. |
+| `vocab.遠慮.meaning` | Holding back (out of politeness); 遠慮なく = feel free. | Segan; 遠慮なく = jangan segan. |
+| `vocab.近所.meaning` | The neighbourhood; neighbours. | Kejiranan; jiran tetangga. |
+
+Model sentences by band (Japanese):
+
+| Ladder | Band 1 | Band 2 | Band 3 | Band 4 |
+|---|---|---|---|---|
+| `report_problem` | 天井から水が出ています。 | すみません、水漏れの連絡です。浴室の天井から水が出ています。 | 水漏れの連絡でお電話しました。今朝から浴室の天井から水が落ちてきています。 | 水漏れのご連絡です。今朝から浴室の天井から水が垂れていて、だんだんひどくなっているようです。 |
+| `decline_slot` | その時間はだめです。18時のあとに来られますか。 | すみません、その時間は仕事なんです。18時以降は可能ですか。 | あいにくその時間は仕事なんです。18時以降か、土曜日の午前中は可能でしょうか。 | 申し訳ないのですが、18時までは仕事でして。その後か、もしそちらのほうがよろしければ、土曜日の午前中にお願いすることは可能でしょうか。 |
+| `check_understanding` | はい。2日間、浴室は使いません。 | 2日間はこの浴室を使わないほうがいいんですね。 | 確認ですが、2日間はこの浴室を使わない、それから管理会社が上の階の方に連絡する、ということですね。 | 念のため確認させてください。今後2日間はこの浴室の使用を控えて、管理会社から上の階の方にご連絡いただく、ということでよろしいでしょうか。 |
+| `raise_noise` | 音がとても大きいです。もっと遅く始めてください。 | すみません、朝のドリルの音がとても大きくて。もう少し遅く始めてもらえますか。 | お忙しいところすみません。土曜日は家で仕事をしていて、ドリルの音がけっこう響くんです。もう少し遅い時間に始めていただくことはできますか。 | 言いにくいんですが、土曜日は在宅で仕事をしていて、工事の音で電話がしにくいんです。音の大きい作業は10時以降にしていただけないでしょうか。 |
+| `remind_politely` | 業者さんに、10時からと伝えてください。 | 大丈夫です。でも、業者さんに10時から始めるように伝えてもらえますか。 | 事情はわかりました。業者さんに、作業は10時からとお伝えいただけますか。 | いえいえ、なかなか思いどおりにはいかないですよね。業者さんに10時開始の件、もう一度お伝えいただけないでしょうか。仕事の日は本当に助かりますので。 |
+
+## ja: office
+
+Stories: `content/packs/office/targets/ja/story/extra_task.ink`, `content/packs/office/targets/ja/story/report_deadline.ink`
+
+| Key | English | Bahasa Melayu |
+|---|---|---|
+| `pack.title` | Office | Pejabat |
+| `pack.blurb` | Requests, deadlines and working with colleagues at a Japanese office. | Permintaan, tarikh akhir dan bekerja dengan rakan sekerja di pejabat Jepun. |
+| `chapter.working-with-colleagues.title` | Working with colleagues | Bekerja dengan rakan sekerja |
+| `episode.report_deadline.title` | The figures by Thursday | Angka sebelum Khamis |
+| `episode.report_deadline.blurb` | You need sales figures from a busy colleague in accounting before a meeting. Then the figures are late. | Anda perlukan angka jualan daripada rakan sekerja yang sibuk di bahagian akaun sebelum mesyuarat. Kemudian angka itu lewat. |
+| `scene.o1_the_request.title` | Could you send it? | Boleh hantarkan? |
+| `scene.o2_not_ready.title` | Not ready yet | Belum siap |
+| `scene.o3_before_the_meeting.title` | Before the meeting | Sebelum mesyuarat |
+| `explain.month_end` | 月末の締め is month-end closing: accounting finishes the month's books. It is their busiest time, so a clear, polite request helps. バタバタしている means "rushed off my feet". | 月末の締め ialah penutupan akaun hujung bulan: bahagian akaun menyiapkan akaun bulan itu. Itulah masa paling sibuk mereka, jadi permintaan yang jelas dan sopan sangat membantu. バタバタしている bermaksud "sibuk tidak menang tangan". |
+| `explain.ja_yone` | 〜ですよね checks that you both understand the same thing ("..., right?"). Answer はい、そうです if it is right. | 〜ですよね menyemak bahawa anda berdua memahami perkara yang sama ("..., betul?"). Jawab はい、そうです jika betul. |
+| `explain.ja_orikaeshi` | 確認して折り返します means "I'll check and get back to you." 折り返し is a return call or reply. It is a promise to reply, not a refusal. | 確認して折り返します bermaksud "Saya akan semak dan hubungi anda semula." 折り返し ialah panggilan atau balasan semula. Ia janji untuk membalas, bukan penolakan. |
+| `explain.vague_office` | 何でもいいです ("anything is fine") sounds easy-going, but your colleague still has to decide for you. Saying what you need (draft today, final version tomorrow) helps both of you. | 何でもいいです ("apa-apa pun boleh") kedengaran mudah, tetapi rakan sekerja anda masih perlu membuat keputusan untuk anda. Menyebut apa yang anda perlukan (draf hari ini, versi akhir esok) membantu kedua-dua pihak. |
+| `explain.ja_open_ending` | The colleague trails off with 〜助かるんですが…. Leaving the sentence open politely asks you to decide without saying "decide!". | Rakan sekerja itu membiarkan ayat tergantung dengan 〜助かるんですが…. Ayat yang dibiarkan terbuka meminta anda membuat keputusan dengan sopan tanpa berkata "putuskan!". |
+| `explain.ja_boss_casual` | Japanese managers often speak casually to their team (届いた？ instead of 届きましたか). You still answer your manager with です/ます. Address them by title: 林課長, or just 課長. | Pengurus di Jepun sering bercakap secara santai dengan pasukan mereka (届いた？ dan bukan 届きましたか). Anda tetap menjawab pengurus dengan です/ます. Panggil mereka dengan gelaran: 林課長, atau 課長 sahaja. |
+| `note.file` | File | Fail |
+| `note.file.why` | What you asked for. Being specific avoids getting the wrong file. | Apa yang anda minta. Bersikap khusus mengelakkan anda menerima fail yang salah. |
+| `note.deadline` | First deadline | Tarikh akhir pertama |
+| `note.deadline.why` | The time she first promised. You'll need to notice when plans change. | Masa yang dia janjikan pada mulanya. Anda perlu perasan apabila rancangan berubah. |
+| `note.final` | Final version | Versi akhir |
+| `note.final.why` | The new time for the final figures. It replaced the first deadline, and your manager will ask about it. | Masa baharu untuk angka akhir. Ia menggantikan tarikh akhir pertama, dan pengurus anda akan bertanya tentangnya. |
+| `predict.office_tone.why` | Busy colleagues respond best to requests that are polite and specific: what you need, why, and by when. Very short can sound rude; many apologies waste time. | Rakan sekerja yang sibuk paling mudah membalas permintaan yang sopan dan khusus: apa yang anda perlukan, mengapa, dan bila. Terlalu ringkas boleh kedengaran kasar; terlalu banyak maaf membuang masa. |
+| `game.office_draft.hint` | Reassure first, then the request, then what comes later, then the condition. | Tenangkan dahulu, kemudian permintaan, kemudian apa yang datang kemudian, kemudian syaratnya. |
+| `episode.extra_task.title` | Can you cover for me? | Boleh gantikan saya? |
+| `episode.extra_task.blurb` | A colleague asks you to take his client call, but you have your own deadline. Say no kindly, then agree how to help next time. | Rakan sekerja meminta anda mengambil panggilan kliennya, tetapi anda ada tarikh akhir sendiri. Tolak dengan baik, kemudian setuju cara membantu lain kali. |
+| `scene.x1_the_favour.title` | The favour | Permintaan |
+| `scene.x2_next_week.title` | Next week | Minggu depan |
+| `explain.ja_shucchou` | 出張 is a business trip. Note 田中様: clients get 様, a more respectful title than さん. Colleagues inside your company get さん. | 出張 ialah lawatan kerja. Perhatikan 田中様: pelanggan diberi 様, gelaran yang lebih hormat daripada さん. Rakan sekerja dalam syarikat anda diberi さん. |
+| `explain.maybe_unclear_office` | In Japanese, 考えておきます ("I'll think about it") or ちょっと… often means a soft "no". Your colleague can't tell, so he is stuck. A kind, clear "no" with a reason and an alternative helps more. | Dalam bahasa Jepun, 考えておきます ("saya akan fikirkan") atau ちょっと… selalunya bermaksud "tidak" secara lembut. Rakan anda tidak pasti, jadi dia tersekat. "Tidak" yang jelas dan baik bersama sebab dan pilihan lain lebih membantu. |
+| `note.call` | Client call | Panggilan klien |
+| `note.call.why` | When the call is. It clashes with your own deadline. | Bila panggilan itu. Ia bertembung dengan tarikh akhir anda. |
+| `note.client` | Client | Klien |
+| `note.client.why` | Who the call is with. Your colleague will ask you later. | Dengan siapa panggilan itu. Rakan sekerja anda akan bertanya kemudian. |
+| `note.notes` | To send | Untuk dihantar |
+| `note.notes.why` | What you agreed to do to help, instead of taking the call. | Apa yang anda setuju lakukan untuk membantu, sebagai ganti mengambil panggilan itu. |
+| `note.notice` | Notice next time | Notis lain kali |
+| `note.notice.why` | The condition you agreed for helping next time. | Syarat yang anda persetujui untuk membantu lain kali. |
+| `action.final` | Check you have the final figures by {value}, before the meeting. | Pastikan anda menerima angka akhir sebelum {value}, iaitu sebelum mesyuarat. |
+| `action.notes` | Send Suzuki-san the {value} (client notes) before Friday 3pm. | Hantar {value} (nota klien) kepada Suzuki-san sebelum Jumaat pukul 3 petang. |
+| `action.notice` | Next time a colleague asks for a favour, ask for notice ({value}), as you agreed. | Lain kali rakan sekerja meminta tolong, minta notis ({value}) seperti yang dipersetujui. |
+| `predict.decline_style.why` | At work, a good "no" has three parts: a short, kind refusal, the reason, and another way to help. In Japanese it matters even more, because vague answers are often heard as "no". | Di tempat kerja, "tidak" yang baik ada tiga bahagian: penolakan yang ringkas dan baik, sebabnya, dan cara lain untuk membantu. Dalam bahasa Jepun ini lebih penting, kerana jawapan yang kabur sering difahami sebagai "tidak". |
+| `game.office_decline.hint` | Soften the no, give the reason, then suggest someone else. | Lembutkan penolakan, beri sebab, kemudian cadangkan orang lain. |
+| `vocab.資料.meaning` | Documents; materials; data (for work). | Dokumen; bahan; data (untuk kerja). |
+| `vocab.締め切り.meaning` | Deadline. | Tarikh akhir. |
+| `vocab.月末.meaning` | The end of the month. | Hujung bulan. |
+| `vocab.目を通す.meaning` | To look over; to read through quickly. | Membaca sepintas lalu; menyemak dengan cepat. |
+| `vocab.下書き.meaning` | A draft. | Draf. |
+| `vocab.最終版.meaning` | The final version. | Versi akhir. |
+| `vocab.折り返し.meaning` | Getting back to someone; a return call or reply. | Menghubungi semula; panggilan atau balasan semula. |
+| `vocab.会議.meaning` | A meeting. | Mesyuarat. |
+| `vocab.上司.meaning` | Your boss; superior. | Ketua; majikan; orang atasan. |
+| `vocab.確定.meaning` | Being finalised or confirmed (numbers, plans). | Dimuktamadkan; disahkan (angka, rancangan). |
+| `vocab.間に合う.meaning` | To be in time; to make it. | Sempat; tepat pada masanya. |
+| `vocab.早速.meaning` | Right away; promptly (often in thanks: 早速ありがとうございます). | Dengan segera (selalu dalam ucapan terima kasih). |
+| `vocab.遅れ.meaning` | A delay. | Kelewatan. |
+| `vocab.都合.meaning` | Convenience; what suits someone (schedule). | Kesesuaian; masa yang sesuai bagi seseorang. |
+| `vocab.予定.meaning` | A plan; a schedule. | Rancangan; jadual. |
+| `vocab.協力.meaning` | Cooperation; help. | Kerjasama; bantuan. |
+| `vocab.売上.meaning` | Sales (revenue). | Jualan (hasil). |
+| `vocab.出張.meaning` | A business trip. | Lawatan kerja; outstation. |
+| `vocab.お願い.meaning` | A request; a favour. | Permintaan; minta tolong. |
+| `vocab.手が離せない.meaning` | To be tied up; too busy to stop what you are doing. | Tidak dapat meninggalkan kerja; terlalu sibuk. |
+| `vocab.引き継ぐ.meaning` | To hand over (work) or take over from someone. | Menyerahkan tugas; mengambil alih tugas. |
+| `vocab.担当.meaning` | Being in charge of; the person responsible. | Bertanggungjawab; orang yang menguruskan. |
+| `vocab.送る.meaning` | To send. | Menghantar. |
+| `vocab.調整.meaning` | Adjusting; rearranging (a schedule). | Menyesuaikan; mengatur semula (jadual). |
+| `vocab.お疲れさま.meaning` | A greeting between colleagues ("thanks for your hard work"), used as hello or goodbye at work. | Ucapan antara rakan sekerja ("terima kasih atas usaha anda"), digunakan sebagai salam di tempat kerja. |
+| `vocab.依頼.meaning` | A (formal) request. | Permintaan (rasmi). |
+| `vocab.理由.meaning` | A reason. | Sebab; alasan. |
+| `vocab.事前に.meaning` | In advance; beforehand. | Lebih awal; terlebih dahulu. |
+| `vocab.報告書.meaning` | A (written) report. | Laporan bertulis. |
+
+Model sentences by band (Japanese):
+
+| Ladder | Band 1 | Band 2 | Band 3 | Band 4 |
+|---|---|---|---|---|
+| `ask_file` | 資料を送ってください。 | お手すきのときに、資料を送っていただけますか。 | 木曜日の会議の前に、資料を送っていただけないでしょうか。事前に目を通しておきたいので。 | お忙しいところ恐れ入りますが、木曜日までに資料をお送りいただけますでしょうか。会議の前に気になる点を確認しておきたいと思いまして。 |
+| `accept_draft` | はい。下書きを送ってください。 | 大丈夫です。今日は下書きを、あとで最終版を送ってもらえますか。 | 大丈夫です。今日は下書きを送っていただいて、最終版は数字が確定してからお願いできますか。 | それで大丈夫です。今日下書きをいただければ先に進めておきますので、確定した数字はご準備ができ次第お送りください。 |
+| `thank_colleague` | 資料、ありがとうございます。 | 早速送っていただいて、ありがとうございます。 | 会議に間に合うように送っていただいて、本当にありがとうございました。おかげで助かりました。 | 月末のお忙しい時期に、会議前に最終版を送っていただき、本当にありがとうございました。大変助かりました。 |
+| `decline_favour` | すみません、できません。金曜日は忙しいです。 | すみません、金曜日はできません。締め切りがあるんです。鈴木さんに聞いてみるのはどうですか。 | 申し訳ないんですが、金曜日は4時締め切りの報告書があって、電話に出るのは難しいんです。鈴木さんにお願いできないでしょうか。 | ぜひお手伝いしたいんですが、金曜日は4時締め切りの報告書で手が離せなくて。鈴木さんに引き継ぎの説明をするか、来週のフォローの電話を私が担当するのはいかがでしょう。 |
+| `offer_help` | 次は早く言ってください。手伝えます。 | 次は、もっと早く言ってもらえたら手伝えます。 | 次は数日前に言ってもらえれば、喜んで手伝いますよ。 | 次回もぜひお手伝いします。2、3日前に言っていただければ、予定を調整できますので。 |
+
+# Learning Malay
+
+Set in Malaysia. Learner lines are standard Malay following Dewan Bahasa dan Pustaka spelling; other characters use everyday spoken Malay, which the explainers point out. Kamus Dewan / PRPM could not be consulted from the build environment, so every Malay line needs a native check.
+
+## ms: shared strings
+
+| Key | English | 日本語 | JA → EN |
+|---|---|---|---|
+| `feature.standard_form` | Standard Malay instead of a colloquial short form (sudah, tidak, di) | 口語の短縮形ではなく標準マレー語（sudah, tidak, di） |  |
+| `feature.polite_request` | Polite request word (tolong, boleh ..., bolehkah) | 丁寧な依頼の言葉（tolong, boleh ..., bolehkah） |  |
+| `feature.address_term` | Polite address term (encik, puan, cik, doktor) | 丁寧な呼びかけ（encik, puan, cik, doktor） |  |
+| `feature.formal_request` | Formal request (mohon, sila, saya ingin) | あらたまった依頼（mohon, sila, saya ingin） |  |
+| `feature.hedge` | Softens with "rasanya" or "nampaknya" | 「rasanya」「nampaknya」でやわらげる |  |
+| `feature.direct_request` | Direct request ("Boleh ...?") | 直接的な依頼（"Boleh ...?"） |  |
+| `feature.indirect_request` | Indirect request ("Bolehkah ...?", "Kalau tidak keberatan ...") | 間接的な依頼（"Bolehkah ...?"、"Kalau tidak keberatan ..."） |  |
+| `feature.contrast` | Adds a contrast ("bukan Pintu B") | 対比を加える（"bukan Pintu B"） |  |
+| `feature.reassurance` | Reassures ("Tidak mengapa", "Tiada masalah") | 安心させる（"Tidak mengapa"、"Tiada masalah"） |  |
+| `feature.phrasal_verb` | Natural verb choice (jalan ke, datang ke) | 自然な動詞の選び方（jalan ke, datang ke） |  |
+| `feature.softer_modal` | Softer request ("boleh tolong ...?") | やわらかい依頼（"boleh tolong ...?"） |  |
+| `feature.appreciation_verb` | Stronger thanks ("Saya sangat menghargai ...") | より強い感謝（"Saya sangat menghargai ..."） |  |
+| `feature.tag_check` | Checks with "betul?" or "kan?" | 「betul?」「kan?」で確認する |  |
+| `feature.check_opener` | Signals a check ("Saya hendak pastikan:") | 確認の合図（"Saya hendak pastikan:"） |  |
+| `feature.softened_refusal` | Softens the "no" ("Maaf, ...", "Malangnya ...") | 「いいえ」をやわらげる（"Maaf, ..."、"Malangnya ..."） |  |
+| `feature.natural_idiom` | Natural expression (demam, saya hendak ...) | 自然な表現（demam, saya hendak ...） |  |
+| `feature.admits_missing` | Admits missing it ("Maaf, saya kurang dengar") | 聞き取れなかったと認める（"Maaf, saya kurang dengar"） |  |
+| `feature.checks_guess` | Checks a guess ("Maksud puan ...?") | 推測を確認する（"Maksud puan ...?"） |  |
+| `explain.apology_brief` | In Malay, as in English, one short "maaf" plus "terima kasih" sounds natural and confident. Apologising again and again can make the other person feel awkward. | マレー語でも英語と同じように、短い「maaf」と「terima kasih」が自然で、自信があるように聞こえます。何度も謝ると、相手が気まずく感じることがあります。 | In Malay too, as in English, a short "maaf" and "terima kasih" are natural and sound confident. If you apologise many times, the other person may feel awkward. |
+| `explain.too_formal` | Very formal Malay ("Saya amat berbesar hati atas kerjasama tuan") sounds like an official letter. Between colleagues, polite everyday Malay with a specific thank-you sounds friendlier. | とてもかたいマレー語（"Saya amat berbesar hati atas kerjasama tuan"）は公式の手紙のように聞こえます。同僚同士なら、ていねいな普段のマレー語で、具体的にお礼を言うほうが親しみやすく聞こえます。 | Very stiff Malay ("Saya amat berbesar hati atas kerjasama tuan") sounds like an official letter. Between colleagues, giving specific thanks in polite everyday Malay sounds friendlier. |
+| `explain.dont_fake_understanding` | When we are nervous, it is tempting to say "ya" without understanding. It usually causes confusion later. Asking is normal and polite: "Maaf, apa maksudnya?" or "Boleh ulang sekali lagi?" | 緊張していると、わからないまま「ya」と言いたくなります。たいてい後で混乱のもとになります。聞き返すのは普通で、失礼ではありません。「Maaf, apa maksudnya?」や「Boleh ulang sekali lagi?」と言いましょう。 | When nervous, you want to say "ya" without understanding. It usually becomes a source of confusion later. Asking back is normal and not rude. Say "Maaf, apa maksudnya?" or "Boleh ulang sekali lagi?". |
+| `explain.dont_agree_if_you_cant` | Agreeing to a time you can't make, just to be polite, causes bigger problems later. A polite "Maaf, ..." plus another option is better for everyone. | 礼儀のつもりで都合の悪い時間に同意すると、後でもっと大きな問題になります。ていねいな「Maaf, ...」と別の案を出すほうが、みんなのためになります。 | If you agree to an inconvenient time out of courtesy, it becomes a bigger problem later. Giving a polite "Maaf, ..." and a different plan is better for everyone. |
+| `feature.polite_opener` | Polite opener ("Saya hendak ...", "Maaf mengganggu") | ていねいな切り出し（"Saya hendak ..."、"Maaf mengganggu"） |  |
+| `feature.precise_noun` | Precise noun ("salah faham", "kebocoran", "demam") | 正確な名詞（"salah faham"、"kebocoran"、"demam"） |  |
+| `feature.linked_clauses` | Links two ideas with "dan" | 「dan」で二つのことをつなぐ |  |
+| `feature.reason_phrase` | Says what you are sorry or thankful for ("kerana ...", "atas ...") | 何について謝る・感謝するのかを言う（"kerana ..."、"atas ..."） |  |
+| `feature.time_softener` | Time softener ("bila ada masa") | 時間をやわらげる（"bila ada masa"） |  |
+| `feature.conditional_softener` | Conditional softener ("Kalau tidak keberatan", "Jika boleh") | 条件でやわらげる（"Kalau tidak keberatan"、"Jika boleh"） |  |
+| `feature.purpose_clause` | Purpose clause ("supaya ...", "untuk ...") | 目的を表す節（"supaya ..."、"untuk ..."） |  |
+| `feature.condition_clause` | Condition clause ("selepas ... disahkan") | 条件を表す節（"selepas ... disahkan"） |  |
+| `feature.positive_agreement` | Agrees positively ("Itu sesuai untuk saya") | 前向きに同意する（"Itu sesuai untuk saya"） |  |
+| `feature.intensifier` | Stronger thanks ("Terima kasih banyak-banyak") | より強い感謝（"Terima kasih banyak-banyak"） |  |
+| `feature.impact_statement` | Says the impact ("Sangat membantu") | 効果を伝える（"Sangat membantu"） |  |
+| `feature.duration` | Says how long, with "sejak" | 「sejak」でどのくらい続いているかを言う |  |
+| `feature.adds_development` | Adds how it is changing ("semakin teruk") | 変化を加える（"semakin teruk"） |  |
+| `feature.possibility_question` | Asks what is possible ("Bolehkah ...?") | 可能かどうかを尋ねる（"Bolehkah ...?"） |  |
+| `feature.considers_other_side` | Thinks of the other person ("kalau itu lebih mudah") | 相手のことを考える（"kalau itu lebih mudah"） |  |
+| `feature.full_summary` | Summarises everything, then asks "Betul?" | 全体をまとめてから「Betul?」と確認する |  |
+| `feature.specifies_time` | Says exactly when ("untuk hari ini") | いつかを正確に言う（"untuk hari ini"） |  |
+| `feature.positive_framing` | Starts positively ("Saya memang hendak membantu, tetapi ...") | 前向きに始める（"Saya memang hendak membantu, tetapi ..."） |  |
+| `feature.conditional_offer` | Offers help with a condition ("Kalau ..., saya boleh ...") | 条件つきで手伝いを申し出る（"Kalau ..., saya boleh ..."） |  |
+| `feature.face_saving` | Lets the other person save face ("mungkin untuk meja lain") | 相手の面子を保つ（"mungkin untuk meja lain"） |  |
+| `feature.explains_effect` | Explains the effect on you ("menyukarkan saya ...") | 自分への影響を説明する（"menyukarkan saya ..."） |  |
+| `feature.time_estimate` | Adds a time estimate ("dalam tiga minit") | 時間の見込みを加える（"dalam tiga minit"） |  |
+| `feature.shared_framing` | Frames the problem as shared ("kita di pintu yang berlainan") | 問題をお互いのこととして言う（"kita di pintu yang berlainan"） |  |
+| `feature.precise_landmark` | Precise landmark ("betul-betul di sebelah") | 正確な目印（"betul-betul di sebelah"） |  |
+| `feature.passive_di` | Passive with di- (focuses on the action, not the person: "dihantar", "dimulakan") | di- を使った受け身（人ではなく行為に焦点を当てる："dihantar"、"dimulakan"） | Passive using di- (focusing on the action, not the person: "dihantar", "dimulakan") |
+
+Framework examples (in Malay):
+
+- `location_landmark_time`: Saya di Pintu A, sebelah bank. Saya akan keluar dalam dua minit.
+- `propose_reason_confirm`: Saya jalan ke Pintu B, sebab encik tidak boleh berhenti di sini. Boleh tunggu dekat tempat menunggu teksi?
+- `acknowledge_apologise_thank`: Maaf atas salah faham tentang pintu tadi. Terima kasih kerana menunggu.
+- `request_reason_deadline`: Boleh hantar angka suku ketiga kepada saya sebelum hari Rabu? Saya hendak menyemaknya sebelum mesyuarat hari Khamis.
+- `thank_specific_impact`: Terima kasih kerana menghantar angka itu tepat pada masanya. Sangat membantu untuk mesyuarat tadi.
+- `problem_place_time`: Saya hendak melaporkan kebocoran. Air menitis dari siling bilik air saya sejak pagi tadi.
+- `acknowledge_reason_alternative`: Maaf, saya bekerja pada waktu itu. Bolehkah pada pagi Sabtu?
+- `summarise_and_check`: Saya hendak pastikan: saya tidak boleh guna bilik air ini selama dua hari, betul?
+- `pause_ask_check`: Maaf, saya kurang dengar tadi. Maksud puan, sama ada syarikat saya yang bayar?
+- `symptom_since_detail`: Saya demam sejak semalam, dan tekak saya sakit bila menelan.
+- `yes_with_condition`: Saya sudi membantu lain kali. Kalau beritahu saya dua tiga hari lebih awal, saya boleh rancang kerja saya.
+- `order_item_detail`: Saya hendak teh tarik satu, ais, kurang manis.
+- `polite_correction`: Maaf, rasanya pesanan saya tersilap. Saya pesan teh tarik, bukan teh O.
+- `soften_effect_request`: Maaf mengganggu. Saya bekerja dari rumah, dan bunyi gerudi menyukarkan saya membuat panggilan. Bolehkah kerja yang bising dimulakan selepas pukul 10?
+- `acknowledge_remind_ask`: Saya faham, perkara begini memang berlaku. Boleh tolong ingatkan kontraktor supaya mula pukul 10 pagi?
+- `spell_it_out`: Nama saya Tanaka: T-A-N-A-K-A. T untuk Tango, K untuk Kilo.
+
+## ms: daily-life
+
+Stories: `content/packs/daily-life/targets/ms/story/grab_pickup.ink`, `content/packs/daily-life/targets/ms/story/mamak_order.ink`
+
+| Key | English | 日本語 | JA → EN |
+|---|---|---|---|
+| `pack.title` | Daily Life | 日常生活 |  |
+| `pack.blurb` | Getting around, eating out and everyday errands in Malaysia. | マレーシアでの移動、外食、毎日の用事。 | Getting around, eating out and daily errands in Malaysia. |
+| `chapter.getting-around.title` | Getting around | 移動する |  |
+| `episode.grab_pickup.title` | Grab pickup | Grabのお迎え |  |
+| `episode.grab_pickup.blurb` | Your Grab driver is waiting, but not where you are. Sort it out quickly and politely, in Malay. | Grabの運転手が待っていますが、あなたのいる場所ではありません。マレー語で、すばやく、ていねいに解決しましょう。 | The Grab driver is waiting, but not at the place where you are. Let's solve it quickly and politely in Malay. |
+| `scene.s1_where_are_you.title` | Where are you? | どこにいますか？ |  |
+| `scene.s2_meeting_point.title` | Meet me where? | どこで会う？ |  |
+| `scene.s3_which_car.title` | Which car? | どの車？ |  |
+| `explain.ms_dah_kat` | "Dah" is the everyday short form of "sudah" (already), and "kat" is short for "dekat" (at). Spoken Malay uses them all the time; in standard Malay you would say "sudah" and "di". You can answer in standard Malay. | 「dah」は「sudah」（もう、すでに）の、「kat」は「dekat」（〜で、〜に）の話し言葉の短縮形です。話し言葉ではいつも使われますが、標準マレー語では「sudah」「di」と言います。答えは標準マレー語で大丈夫です。 | "dah" is the spoken short form of "sudah" (already, by now), and "kat" of "dekat" (at, in). They are always used in spoken language, but in standard Malay you say "sudah" and "di". It is fine to answer in standard Malay. |
+| `explain.two_entrances` | Big Malaysian malls have many entrances. Drivers wait at the pin on the map, which is often a different gate. Saying exactly which entrance you are at saves time for both of you. | マレーシアの大きなショッピングモールには入口がたくさんあります。運転手は地図のピンの場所で待っていて、それが別のゲートのこともよくあります。どの入口にいるかを正確に言えば、お互いに時間が節約できます。 | Big shopping malls in Malaysia have many entrances. The driver waits at the place of the pin on the map, and it is often a different gate. If you say exactly which entrance you are at, both of you save time. |
+| `explain.vague_answers` | "Mana-mana pun boleh" ("anywhere is fine") sounds easy-going, but it gives the driver nothing to act on. In a pickup, a specific place (a gate, a landmark) is the most helpful answer. | 「Mana-mana pun boleh」（どこでもいい）は気楽に聞こえますが、運転手は何をすればいいかわかりません。お迎えでは、具体的な場所（ゲートや目印）がいちばん役に立つ答えです。 | "Mana-mana pun boleh" (anywhere is fine) sounds easygoing, but the driver does not know what to do. For a pickup, a concrete place (a gate or a landmark) is the most useful answer. |
+| `explain.check_plate` | Always check the number plate before you get into a ride-hailing car. Colour and model are not enough: many cars look the same. | 配車サービスの車に乗る前に、必ずナンバーを確認しましょう。色や車種だけでは不十分です。同じように見える車がたくさんあります。 | Before getting into a ride-hailing car, always check the number plate. Colour and car model alone are not enough. There are many cars that look the same. |
+| `explain.ms_sori_tak` | "Sori" (from English "sorry") and "tak" (short for "tidak", not) are everyday spoken Malay. The standard forms are "maaf" and "tidak". "Halau" means "chase away". | 「sori」（英語の sorry から）と「tak」（「tidak」＝〜ない の短縮形）は日常の話し言葉です。標準形は「maaf」と「tidak」です。「halau」は「追い払う」という意味です。 | "sori" (from English sorry) and "tak" (short form of "tidak" = not) are everyday spoken language. The standard forms are "maaf" and "tidak". "halau" means "to chase away". |
+| `explain.ms_boleh_tak` | "Boleh ... tak?" is the everyday way to ask "Can you ...?". More formal forms are "Bolehkah ...?" or simply "Boleh ...?". A clear answer works best: "Boleh" or "Maaf, tidak boleh, tetapi ...". | 「Boleh ... tak?」は「〜できますか？」と聞く日常的な言い方です。よりていねいな形は「Bolehkah ...?」、または単に「Boleh ...?」です。はっきり答えるのがいちばんです。「Boleh」または「Maaf, tidak boleh, tetapi ...」。 | "Boleh ... tak?" is an everyday way of asking "Can you ...?". The more polite form is "Bolehkah ...?", or simply "Boleh ...?". Answering clearly is best: "Boleh" or "Maaf, tidak boleh, tetapi ...". |
+| `explain.ms_tak_payah` | "Tak payah kelam-kabut" means "No need to rush." "Tak payah" is spoken Malay for "tidak perlu" (no need). | 「Tak payah kelam-kabut」は「急がなくていいですよ」という意味です。「tak payah」は「tidak perlu」（〜する必要はない）の話し言葉です。 | "Tak payah kelam-kabut" means "You don't have to hurry". "tak payah" is the spoken form of "tidak perlu" (there is no need to). |
+| `note.pickup` | Pickup point | 待ち合わせ場所（運転手） |  |
+| `note.pickup.why` | This is where the driver is now. It tells you there is a problem: you are somewhere else. | 運転手が今いる場所です。問題があることがわかります。あなたは別の場所にいます。 | It is the place where the driver is now. You can tell there is a problem. You are at a different place. |
+| `note.car` | Car | 車 |  |
+| `note.car.why` | Colour and model help you find the car from a distance. | 色と車種は、遠くから車を見つける手がかりになります。 | Colour and car model become clues for finding the car from far away. |
+| `note.plate` | Plate number | ナンバー |  |
+| `note.plate.why` | The plate is the only reliable way to know it is your car. You will need it later. | 自分の車だと確実にわかるのはナンバーだけです。後で必要になります。 | Only the number plate lets you know for sure that it is your car. It will be needed later. |
+| `note.meet` | Meeting point | 待ち合わせ場所 |  |
+| `note.meet.why` | This is the exact place you agreed. Without it, you could both keep waiting in different places. | 二人で決めた正確な場所です。これがないと、お互いに別の場所で待ち続けてしまうかもしれません。 | It is the exact place that the two of you decided. Without this, you might each keep waiting at different places. |
+| `predict.first_question.why` | Drivers first need to know where you are. Most pickup chats start with location, so have your answer ready before you open the app. | 運転手はまず、あなたがどこにいるかを知る必要があります。お迎えのチャットはたいてい場所の話から始まるので、アプリを開く前に答えを用意しておきましょう。 | The driver first needs to know where you are. Pickup chats usually begin with talk about the place, so prepare your answer before opening the app. |
+| `game.grab_wait_front.hint` | A polite request: Boleh tolong + verb ...? | ていねいな依頼：Boleh tolong + 動詞 ...? | A polite request: Boleh tolong + verb ...? |
+| `game.grab_thanks_back.hint` | Apology first, then thanks, joined with "dan". | まず謝って、次にお礼。「dan」でつなぎます。 | First apologise, next thanks. Connect with "dan". |
+| `action.meet` | Walk to the {value} at Gate B to meet your driver. | Bゲートの {value}（タクシー乗り場）まで歩いて、運転手と合流する。 | Walk to the {value} (taxi stand) at Gate B and meet up with the driver. |
+| `action.plate` | Check the plate number {value} before you get in. | 乗る前にナンバー {value} を確認する。 | Before getting in, check the number plate {value}. |
+| `action.bill` | Pay {value} at the counter before you leave. | 帰る前にカウンターで {value} を払う。 | Before going home, pay {value} at the counter. |
+| `chapter.eating-out.title` | Eating out | 外食 |  |
+| `episode.mamak_order.title` | At the mamak | ママック食堂で |  |
+| `episode.mamak_order.blurb` | Order supper at a busy mamak restaurant in Malay, answer the waiter's quick questions, and fix a wrong drink politely. | にぎやかなママック食堂でマレー語で夜食を注文し、店員の短い質問に答えて、間違った飲み物をていねいに直してもらいましょう。 | At a lively mamak restaurant, order a late-night meal in Malay, answer the staff's short questions, and politely get the wrong drink fixed. |
+| `scene.m1_order.title` | Makan apa? | Makan apa?（何を食べる？） |  |
+| `scene.m2_wrong_drink.title` | Wrong drink | 違う飲み物 |  |
+| `explain.mamak` | A "mamak" is a casual Indian-Muslim restaurant, often open late or 24 hours. Malaysians of every background meet there for roti canai and teh tarik. Service is fast and friendly. | 「ママック」は、インド系ムスリムの気軽な食堂で、夜遅くまで、または24時間営業のことが多いです。あらゆる背景のマレーシア人が、ロティチャナイやテタリを食べに集まります。サービスは速くて気さくです。 | A "mamak" is a casual eatery of Indian Muslims, and it is often open until late at night or 24 hours. Malaysians of all backgrounds gather to eat roti canai and teh tarik. The service is fast and friendly. |
+| `explain.ms_makan_apa` | "Makan apa? Minum apa?" ("Eat what? Drink what?") leaves out "hendak" (want). The full form is "Hendak makan apa?". It is normal and friendly at a mamak. Answer with what you want. | 「Makan apa? Minum apa?」（何を食べる？何を飲む？）は「hendak」（〜したい）を省いた言い方です。完全な形は「Hendak makan apa?」です。ママックでは普通で、親しみのある言い方です。ほしいものを答えましょう。 | "Makan apa? Minum apa?" (What will you eat? What will you drink?) is a way of saying it that leaves out "hendak" (want to). The complete form is "Hendak makan apa?". At a mamak it is a normal, friendly way of saying it. Answer with the thing you want. |
+| `explain.teh_words` | Mamak drink words: "teh tarik" is sweet milk tea, "teh O" is tea without milk, "kurang manis" means less sweet, "ais" means iced and "panas" means hot. Saying exactly what you want avoids mix-ups. | ママックの飲み物の言葉：「teh tarik」は甘いミルクティー、「teh O」はミルクなしの紅茶、「kurang manis」は甘さ控えめ、「ais」はアイス、「panas」はホットです。ほしいものを正確に言えば、間違いを防げます。 | Mamak drink words: "teh tarik" is sweet milk tea, "teh O" is tea without milk, "kurang manis" is less sweet, "ais" is iced, "panas" is hot. If you say exactly what you want, you can prevent mistakes. |
+| `note.table` | Table | テーブル |  |
+| `note.table.why` | Your table number. The waiter will use it to bring the right order. | あなたのテーブル番号です。店員が正しい注文を運ぶのに使います。 | It is your table number. The staff use it to carry the correct order. |
+| `note.bill` | Bill | 会計 |  |
+| `note.bill.why` | How much to pay. At a mamak you usually pay at the counter. | 支払う金額です。ママックでは、ふつうカウンターで払います。 | It is the amount to pay. At a mamak, you usually pay at the counter. |
+| `predict.mamak_first.why` | At a mamak, the waiter usually comes quickly and asks for your food and drink order together, so it helps to decide before they arrive. | ママックでは、店員がすぐに来て、食べ物と飲み物の注文を一緒に聞くことが多いので、来る前に決めておくと楽です。 | At a mamak, the staff often come right away and ask for the food and drink orders together, so it is easier if you decide before they come. |
+| `game.mamak_bill_front.hint` | A polite request: Boleh saya minta ...? | ていねいな依頼：Boleh saya minta ...? | A polite request: Boleh saya minta ...? |
+| `vocab.tiba.meaning` | To arrive. | 到着する。 |  |
+| `vocab.teka.meaning` | To guess. | 推測する、当てる。 |  |
+| `vocab.nombor plat.meaning` | Car number plate. | 車のナンバー（ナンバープレート）。 |  |
+| `vocab.papan tanda.meaning` | A sign or signboard. | 看板、標識。 |  |
+| `vocab.mendongak.meaning` | To look up (raise your head). | 見上げる。 |  |
+| `vocab.pintu masuk.meaning` | Entrance. | 入口。 |  |
+| `vocab.berlainan.meaning` | Different. | 異なる、別の。 |  |
+| `vocab.senyap.meaning` | Quiet; silent. | 静かな、黙っている。 |  |
+| `vocab.sehala.meaning` | One-way (road). | 一方通行の。 |  |
+| `vocab.pengawal.meaning` | Security guard. | 警備員。 |  |
+| `vocab.kelam-kabut.meaning` | In a rush; flustered. | あわてて、ばたばたして。 |  |
+| `vocab.mengesahkan.meaning` | To confirm. | 確認する、確定する。 |  |
+| `vocab.kabur.meaning` | Vague; unclear. | あいまいな、はっきりしない。 |  |
+| `vocab.jelas.meaning` | Clear. | はっきりした、明確な。 |  |
+| `vocab.mengetuk.meaning` | To knock. | ノックする、たたく。 |  |
+| `vocab.melambai.meaning` | To wave. | 手を振る。 |  |
+| `vocab.keliru.meaning` | Confused. | 困惑した、混乱した。 |  |
+| `vocab.salah faham.meaning` | A misunderstanding; a mix-up. | 誤解、行き違い。 |  |
+| `vocab.menghargai.meaning` | To appreciate. | 感謝する、ありがたく思う。 |  |
+| `vocab.perjalanan.meaning` | A journey; a ride. | 移動、乗車、旅。 |  |
+| `vocab.tempah.meaning` | To book (a ride, a table, a room). | 予約する。 |  |
+| `vocab.mercu tanda.meaning` | A landmark. | 目印、ランドマーク。 |  |
+| `vocab.tunggu.meaning` | To wait (menunggu in standard Malay). | 待つ（標準語では menunggu）。 |  |
+| `vocab.pesanan.meaning` | An order (food or goods). | 注文。 |  |
+| `vocab.kurang manis.meaning` | Less sweet (when ordering drinks). | 甘さ控えめ（飲み物を注文するとき）。 |  |
+| `vocab.asing.meaning` | Separate (food: "kuah asing" = sauce on the side). | 別々の（料理では「kuah asing」＝ソースを別添えに）。 |  |
+| `vocab.tersilap.meaning` | To be mistaken; to get something wrong (by accident). | 間違える、間違いが起きる（うっかり）。 |  |
+| `vocab.mengganggu.meaning` | To disturb; to bother. | 邪魔をする、迷惑をかける。 |  |
+| `vocab.bil.meaning` | The bill. | 会計、伝票。 |  |
+
+Model sentences by band (Malay):
+
+| Ladder | Band 1 | Band 2 | Band 3 | Band 4 |
+|---|---|---|---|---|
+| `tell_location` | Saya di Pintu A. | Maaf, saya di Pintu A, bukan Pintu B. | Rasanya saya di pintu masuk yang satu lagi, Pintu A, sebelah bank. | Maaf, nampaknya kita di pintu masuk yang berlainan. Saya di Pintu A, betul-betul di sebelah bank. |
+| `meeting_point` | Saya jalan ke Pintu B. | Tidak mengapa, saya jalan ke Pintu B. Boleh tunggu di sana? | Tiada masalah, saya jalan ke Pintu B. Boleh tolong tunggu dekat tempat menunggu teksi? | Baiklah, saya datang ke Pintu B. Kalau encik tidak keberatan, tunggu di tempat menunggu teksi, ya? Saya sampai dalam tiga minit. |
+| `apologise_thank` | Maaf. Terima kasih. | Maaf kerana lambat. Terima kasih kerana datang. | Maaf atas salah faham tadi, dan terima kasih kerana menunggu. | Maaf atas salah faham tentang pintu tadi. Saya sangat menghargai encik sudi menunggu. |
+| `order_food` | Roti canai dan teh tarik. | Saya hendak roti canai satu dan teh tarik satu. | Boleh saya dapatkan roti canai satu dengan kuah dal, dan teh tarik satu, kurang manis? | Saya ambil roti canai satu, kuah dal asing, dan teh tarik satu, kurang manis, ya. |
+| `fix_order` | Ini salah. Saya pesan teh tarik. | Maaf, rasanya ini teh O. Saya pesan teh tarik. | Maaf, rasanya pesanan saya tersilap. Saya pesan teh tarik, bukan teh O. | Maaf mengganggu, rasanya minuman ini untuk meja lain. Saya pesan teh tarik kurang manis. |
+
+## ms: health
+
+Stories: `content/packs/health/targets/ms/story/clinic_visit.ink`, `content/packs/health/targets/ms/story/dentist_booking.ink`
+
+| Key | English | 日本語 | JA → EN |
+|---|---|---|---|
+| `pack.title` | Health | 健康 |  |
+| `pack.blurb` | Clinics, doctors and medicine in Malaysia, in Malay. | マレーシアのクリニック、医師、薬をマレー語で。 | Clinics, doctors and medicine in Malaysia, in Malay. |
+| `chapter.seeing-a-doctor.title` | Seeing a doctor | 医者にかかる |  |
+| `episode.clinic_visit.title` | At the clinic | クリニックで |  |
+| `episode.clinic_visit.blurb` | You feel sick. Register at a clinic in Malay, describe your symptoms, and understand your medicine. | 具合が悪いです。マレー語でクリニックの受付をし、症状を伝え、薬の説明を理解しましょう。 | You feel unwell. Register at the clinic in Malay, convey your symptoms, and understand the explanation of the medicine. |
+| `scene.c1_registration.title` | Registration | 受付 |  |
+| `scene.c2_the_doctor.title` | With the doctor | 診察 |  |
+| `scene.c3_your_medicine.title` | Your medicine | お薬 |  |
+| `explain.panel_clinic` | Many Malaysian companies have "klinik panel": clinics they have an agreement with. You show your company card, and the company pays. At other clinics you "bayar sendiri" (self-pay) and may claim the money back later. | マレーシアの多くの会社には「klinik panel」（契約クリニック）があります。会社のカードを見せれば、会社が支払います。ほかのクリニックでは「bayar sendiri」（自費）で払い、あとで請求できる場合があります。 | Many Malaysian companies have "klinik panel" (contracted clinics). If you show the company card, the company pays. At other clinics you pay "bayar sendiri" (at your own expense), and in some cases you can claim later. |
+| `explain.apa_masalah` | "Apa masalahnya hari ini?" ("What's the problem today?") is how a doctor opens. Start with your main symptom, then since when. | 「Apa masalahnya hari ini?」（今日はどうしましたか）は医師の最初の質問です。いちばんの症状から言い、次にいつからかを伝えましょう。 | "Apa masalahnya hari ini?" (What is the matter today?) is the doctor's first question. Say your main symptom first, and next convey since when. |
+| `explain.finish_all` | "Mesti habiskan semua" means take every tablet in the pack, even if you feel better before then. "Dah rasa sihat" is spoken Malay for "sudah rasa sihat" (already feel well). Ask if you're not sure: "Perlu habiskan semua?" | 「Mesti habiskan semua」は、途中でよくなっても、袋の中の錠剤を全部飲むという意味です。「dah rasa sihat」は「sudah rasa sihat」（もうよくなった）の話し言葉です。わからなければ「Perlu habiskan semua?」と聞きましょう。 | "Mesti habiskan semua" means to take all the tablets in the bag even if you get better partway. "dah rasa sihat" is the spoken form of "sudah rasa sihat" (already got better). If you don't understand, ask "Perlu habiskan semua?". |
+| `explain.two_medicines` | When you get two medicines, the instructions are often different. It helps to repeat each one back: what it is for, how many, and how often. | 薬を2種類もらうと、飲み方が違うことがよくあります。それぞれ、何のための薬か、何錠か、何回かを繰り返して確認すると安心です。 | When you receive two kinds of medicine, the way of taking them is often different. For each one, repeating and checking what it is for, how many tablets, and how many times gives peace of mind. |
+| `note.number` | Queue number | 受付番号 |  |
+| `note.number.why` | You'll be called by this number, not by your name. | 名前ではなく、この番号で呼ばれます。 | You will be called by this number, not your name. |
+| `note.room` | Room | 部屋 |  |
+| `note.room.why` | Where to wait, so you hear your number. | 番号を聞き逃さないように待つ場所です。 | It is the place to wait so that you don't miss your number. |
+| `note.mc` | MC | MC（病欠証明） |  |
+| `note.mc.why` | How many days of sick leave you have. Your office will need to know. | 病気休暇が何日あるかです。会社に知らせる必要があります。 | It is how many days of sick leave there are. You need to inform the company. |
+| `note.dose` | Antibiotics: how often | 抗生物質：回数 |  |
+| `note.dose.why` | The most important detail: how often to take the antibiotics. | いちばん大切な点です。抗生物質を1日何回飲むか。 | It is the most important point. How many times a day to take the antibiotics. |
+| `note.when` | Antibiotics: when | 抗生物質：いつ |  |
+| `note.when.why` | Taking them after food is part of the instruction. | 食後に飲むことも指示の一部です。 | Taking them after meals is also part of the instructions. |
+| `note.course` | Antibiotics: how long | 抗生物質：いつまで |  |
+| `note.course.why` | Finish the whole pack, even if you feel better. | よくなっても、全部飲みきります。 | Even if you get better, you finish taking them all. |
+| `predict.id_first.why` | Malaysian clinics usually register you first, so they ask for your IC (Malaysians) or passport (foreign residents) before anything else. | マレーシアのクリニックではまず受付をするので、最初にIC（マレーシア人）かパスポート（外国人居住者）を求められます。 | At Malaysian clinics, registration comes first, so you are first asked for an IC (Malaysians) or passport (foreign residents). |
+| `game.clinic_symptom_back.hint` | Symptom + since when. Start from "semalam." and work backwards. | 症状＋いつから。「semalam.」から後ろ向きに作ります。 | Symptom + since when. Build backwards from "semalam.". |
+| `episode.dentist_booking.title` | Booking the dentist | 歯医者の予約 |  |
+| `episode.dentist_booking.blurb` | Book a dental check-up by phone in Malay, spell your name clearly, then move the appointment when your plans change. | マレー語で電話して歯の検診を予約し、名前のつづりをはっきり伝え、予定が変わったら予約を変更しましょう。 | Phone in Malay to book a dental check-up, clearly convey the spelling of your name, and when your plans change, change the appointment. |
+| `scene.d1_the_call.title` | On the phone | 電話で |  |
+| `scene.d2_reschedule.title` | Change of plan | 予定の変更 |  |
+| `explain.spelling_letters` | On the phone, letters like D and T, or M and N, are easy to confuse. Spell names letter by letter, and use a word for difficult letters: "T untuk Tango, K untuk Kilo." This is the international spelling alphabet, used in Malaysia too. | 電話では、DとT、MとNのような文字は聞き間違えやすいです。名前は一文字ずつつづり、難しい文字には単語を使いましょう。「T untuk Tango, K untuk Kilo」。これは国際的なつづり方のアルファベットで、マレーシアでも使われます。 | On the phone, letters like D and T, M and N are easy to mishear. Spell names one letter at a time, and use words for difficult letters. "T untuk Tango, K untuk Kilo". This is the international spelling alphabet, and it is also used in Malaysia. |
+| `note.appt` | Appointment | 予約 |  |
+| `note.appt.why` | Your booked time. The clinic will ask for it if you call to change it. | 予約した時間です。変更の電話をすると聞かれます。 | It is the booked time. When you call to change it, you will be asked. |
+| `note.early` | Arrive early | 早めに来る |  |
+| `note.early.why` | Clinics often ask you to come early to register. | クリニックでは、受付のために早めに来るよう言われることがよくあります。 | At clinics, you are often told to come early for registration. |
+| `note.new_appt` | New appointment | 新しい予約 |  |
+| `note.new_appt.why` | The new time that replaces the first one. | 最初の予約に代わる新しい時間です。 | It is the new time that replaces the first appointment. |
+| `action.mc` | Send your MC ({value}) to your office. | MC（{value}）を会社に送る。 | Send the MC ({value}) to the company. |
+| `action.dose` | Take one antibiotic tablet {value}. | 抗生物質を1錠、{value} 飲む。 | Take one antibiotic tablet, {value}. |
+| `action.when` | Take the antibiotics {value}. | 抗生物質は {value} に飲む。 | Take the antibiotics {value}. |
+| `action.course` | Finish all the antibiotics, even if you feel better. | よくなっても、抗生物質を全部飲みきる。 | Even if you get better, finish taking all the antibiotics. |
+| `action.new_appt` | Go to Smile Dental on {value}, 10 minutes early. | {value} に、10分早くスマイル・デンタルに行く。 | On {value}, go to Smile Dental 10 minutes early. |
+| `predict.dental_first.why` | Clinics first need to know what you need (a check-up, a cleaning, pain) so they can book the right amount of time. Then they ask for your name. | クリニックはまず、何が必要か（検診、クリーニング、痛み）を知って、適切な時間を予約する必要があります。そのあとで名前を聞かれます。 | The clinic first needs to know what is needed (check-up, cleaning, pain) and book the appropriate time. After that, you are asked your name. |
+| `game.dental_book_front.hint` | A polite booking: Saya hendak menempah ... | ていねいな予約：Saya hendak menempah ... | A polite booking: Saya hendak menempah ... |
+| `vocab.penyambut tetamu.meaning` | Receptionist. | 受付係。 |  |
+| `vocab.pasport.meaning` | Passport. | パスポート。 |  |
+| `vocab.bayar sendiri.meaning` | Self-pay (you pay, not your company). | 自費（会社ではなく自分で払う）。 |  |
+| `vocab.kurang dengar.meaning` | Didn't hear clearly; didn't quite catch it. | よく聞こえなかった、聞き取れなかった。 |  |
+| `vocab.istilah.meaning` | A term (word with a special meaning). | 用語。 |  |
+| `vocab.menanggung.meaning` | To cover (costs); to bear. | （費用を）負担する。 |  |
+| `vocab.klinik panel.meaning` | Panel clinic (one your company has an agreement with). | パネルクリニック（会社が契約しているクリニック）。 |  |
+| `vocab.berpura-pura.meaning` | To pretend. | ふりをする。 |  |
+| `vocab.demam.meaning` | Fever; to have a fever. | 熱、熱がある。 |  |
+| `vocab.sakit tekak.meaning` | Sore throat. | のどの痛み。 |  |
+| `vocab.menelan.meaning` | To swallow. | 飲み込む。 |  |
+| `vocab.letih.meaning` | Tired; exhausted. | 疲れた、だるい。 |  |
+| `vocab.batuk.meaning` | A cough; to cough. | せき、せきをする。 |  |
+| `vocab.alahan.meaning` | Allergy. | アレルギー。 |  |
+| `vocab.setahu saya.meaning` | As far as I know. | 私の知る限り。 |  |
+| `vocab.jangkitan.meaning` | An infection. | 感染、炎症。 |  |
+| `vocab.simptom.meaning` | Symptom. | 症状。 |  |
+| `vocab.larat.meaning` | Able (have the strength) to do something; usually "tidak larat". | （体力的に）できる。ふつう「tidak larat」（もう無理）の形で使う。 |  |
+| `vocab.menjangkiti.meaning` | To infect; to pass on (an illness). | （病気を）うつす、感染させる。 |  |
+| `vocab.berehat.meaning` | To rest. | 休む、休憩する。 |  |
+| `vocab.antibiotik.meaning` | Antibiotics. | 抗生物質。 |  |
+| `vocab.biji.meaning` | Counter for tablets and small round things. | 錠剤など小さく丸いものを数える言葉。 |  |
+| `vocab.selepas makan.meaning` | After meals. | 食後。 |  |
+| `vocab.habiskan.meaning` | To finish (all of something). | 使い切る、飲みきる。 |  |
+| `vocab.bila perlu.meaning` | When needed. | 必要なときに。 |  |
+| `vocab.semoga cepat sembuh.meaning` | Get well soon. | お大事に、早く良くなりますように。 |  |
+| `vocab.ngilu.meaning` | Sensitive (teeth); a sharp ache. | （歯が）しみる。 |  |
+| `vocab.temu janji.meaning` | Appointment. | 予約、約束。 |  |
+| `vocab.pemeriksaan.meaning` | A check-up; an examination. | 検診、検査。 |  |
+| `vocab.eja.meaning` | To spell. | つづりを言う。 |  |
+| `vocab.urusan mendadak.meaning` | Something urgent that has come up. | 急な用事。 |  |
+| `vocab.sebaik-baiknya.meaning` | Ideally; preferably. | できれば、なるべく。 |  |
+
+Model sentences by band (Malay):
+
+| Ladder | Band 1 | Band 2 | Band 3 | Band 4 |
+|---|---|---|---|---|
+| `ask_clarify` | Maaf? Sekali lagi, ya. | Maaf, boleh ulang sekali lagi? | Maaf, saya kurang dengar tadi. Maksudnya, sama ada syarikat saya yang bayar? | Maaf, saya kurang biasa dengan istilah itu. Maksudnya, sama ada syarikat saya menanggung kos rawatan, atau saya bayar sendiri? |
+| `describe_symptoms` | Saya demam. | Saya demam dan sakit tekak sejak semalam. | Saya demam sejak semalam, dan tekak saya agak sakit, terutamanya bila menelan. | Saya demam sejak semalam, dan tekak saya sangat sakit, terutamanya semasa menelan. Saya juga berasa sangat letih. |
+| `ask_mc` | Ya. Saya perlukan MC. | Ya, boleh saya dapatkan MC untuk hari ini? | Ya, tolong. Boleh saya dapatkan MC untuk hari ini? Rasanya saya tidak larat bekerja begini. | Kalau boleh, ya. Bolehkah saya dapatkan MC untuk hari ini dan esok? Saya tidak mahu menjangkiti rakan sekerja. |
+| `confirm_instructions` | Okey. Tiga kali sehari, selepas makan, habiskan semua. | Jadi, satu biji tiga kali sehari selepas makan, dan saya habiskan semua, betul? | Saya hendak pastikan: satu biji antibiotik tiga kali sehari selepas makan, dan saya perlu habiskan semuanya? | Biar saya pastikan saya faham: satu biji antibiotik tiga kali sehari selepas makan, habiskan semuanya, dan paracetamol hanya bila perlu, maksimum empat kali sehari? |
+| `book_appt` | Saya hendak jumpa doktor gigi. | Helo, saya hendak buat temu janji dengan doktor gigi. | Hai, saya hendak tempah pemeriksaan dan cuci gigi. | Hai, saya ingin menempah pemeriksaan gigi dan pembersihan karang gigi. Salah satu gigi saya agak ngilu sejak seminggu. |
+| `reschedule` | Saya tidak boleh datang pada hari Selasa. Boleh tukar? | Maaf, saya tidak boleh datang pada hari Selasa. Boleh saya tukar temu janji? | Maaf, ada urusan mendadak pada hari Selasa. Bolehkah temu janji saya dipindahkan ke hari lain lewat minggu ini? | Malangnya, ada urusan mendadak pada hari Selasa. Bolehkah temu janji saya dipindahkan ke hari Khamis atau Jumaat, sebaik-baiknya pada waktu pagi? |
+
+## ms: home-condo
+
+Stories: `content/packs/home-condo/targets/ms/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ms/story/noisy_renovation.ink`
+
+| Key | English | 日本語 | JA → EN |
+|---|---|---|---|
+| `pack.title` | Home and Condo | 家とコンドミニアム |  |
+| `pack.blurb` | Living in a Malaysian condo, in Malay: management, repairs and neighbours. | マレーシアのコンドミニアムでの暮らしをマレー語で。管理、修理、ご近所。 | Life in a Malaysian condominium, in Malay. Management, repairs, neighbours. |
+| `chapter.living-in-a-condo.title` | Living in a condo | コンドミニアムで暮らす |  |
+| `episode.ceiling_leak.title` | Water from the ceiling | 天井から水が |  |
+| `episode.ceiling_leak.blurb` | Your bathroom ceiling is leaking. Report it in Malay, fix a time that works, and understand the technician's instructions. | 浴室の天井から水が漏れています。マレー語で報告し、都合のいい時間を決め、技術者の指示を理解しましょう。 | Water is leaking from the bathroom ceiling. Report it in Malay, decide a convenient time, and understand the technician's instructions. |
+| `scene.h1_report.title` | Report the leak | 水漏れを報告する |  |
+| `scene.h2_the_visit.title` | When can they come? | いつ来られる？ |  |
+| `scene.h3_saturday.title` | Saturday morning | 土曜日の朝 |  |
+| `explain.ms_boleh_tak` | "Boleh ke tak?" means "Is that OK or not?". It is everyday spoken Malay, not rude: it just asks for a clear answer. | 「Boleh ke tak?」は「大丈夫ですか、だめですか？」という意味です。日常の話し言葉で、失礼ではありません。はっきりした答えを求めているだけです。 | "Boleh ke tak?" means "Is it OK, or is it no good?". It is everyday spoken language and not rude. It is only asking for a clear answer. |
+| `explain.maybe_unclear` | "Mungkin" ("maybe") leaves the other person unable to plan. When someone needs to book a time, give a clear yes or no, and another option if the answer is no. | 「Mungkin」（たぶん）では、相手は予定を立てられません。時間を予約する必要があるときは、はっきり「はい」か「いいえ」を言い、「いいえ」なら別の案を出しましょう。 | With "mungkin" (maybe), the other person cannot make a plan. When a time needs to be booked, clearly say "yes" or "no", and if "no", offer another plan. |
+| `explain.ms_lepas` | "Lepas pukul 6 tak boleh" means "After 6 is not possible." "Lepas" is spoken Malay for "selepas" (after), and "tak boleh" for "tidak boleh". Listen for what she offers instead. | 「Lepas pukul 6 tak boleh」は「6時以降は無理です」という意味です。「lepas」は「selepas」（〜の後）の、「tak boleh」は「tidak boleh」の話し言葉です。代わりに何を提案しているかを聞き取りましょう。 | "Lepas pukul 6 tak boleh" means "After 6 o'clock is impossible". "lepas" is the spoken form of "selepas" (after), and "tak boleh" of "tidak boleh". Catch what she is proposing instead. |
+| `explain.ms_dah` | "Dah sampai" is spoken Malay for "sudah sampai" ("has arrived"). Guards and staff use the short forms all the time. | 「Dah sampai」は「sudah sampai」（到着しました）の話し言葉です。警備員やスタッフはいつも短い形を使います。 | "Dah sampai" is the spoken form of "sudah sampai" (has arrived). Guards and staff always use short forms. |
+| `note.unit` | Your unit | あなたの部屋 |  |
+| `note.unit.why` | Your address in the condo. The guard and technician will ask for it. | コンドミニアムでのあなたの住所です。警備員や技術者に聞かれます。 | It is your address at the condominium. The guard and the technician will ask. |
+| `note.upstairs` | Unit upstairs | 上の階の部屋 |  |
+| `note.upstairs.why` | Leaks usually come from the unit above. Don't confuse it with your own unit number. | 水漏れはたいてい上の部屋から来ます。自分の部屋番号と混同しないようにしましょう。 | Leaks usually come from the room above. Let's not mix it up with your own room number. |
+| `note.visit` | Technician visit | 技術者の訪問 |  |
+| `note.visit.why` | The time you agreed. You need to be home then. | 約束した時間です。その時間には家にいる必要があります。 | It is the promised time. You need to be at home at that time. |
+| `note.rule` | Don't use the bathroom | 浴室を使わない |  |
+| `note.rule.why` | The technician's instruction: how long to avoid using the bathroom. | 技術者の指示：どのくらいの間、浴室を使わないようにするか。 | The technician's instruction: for how long to avoid using the bathroom. |
+| `predict.unit_first.why` | In a condo, the management office first needs to know which unit you are in, so they can find your records and the unit above you. | コンドミニアムでは、管理事務所はまずあなたの部屋番号を知る必要があります。記録や真上の部屋を調べるためです。 | At a condominium, the management office first needs to know your room number. It is in order to look up the records and the room directly above. |
+| `game.condo_decline.hint` | A polite no: soften it, give the reason, then ask about another time. | ていねいな断り：やわらげて、理由を言い、別の時間を尋ねます。 | A polite refusal: soften it, say the reason, and ask about a different time. |
+| `episode.noisy_renovation.title` | The renovation next door | 隣のリフォーム |  |
+| `episode.noisy_renovation.blurb` | Your neighbour's renovation starts at 8am on a Saturday. Raise it politely in Malay, agree a better time, and remind them when it happens again. | 隣のリフォームが土曜の朝8時に始まります。マレー語でていねいに切り出し、よりよい時間を決め、また起きたときには念を押しましょう。 | The renovation next door begins at 8 on Saturday morning. Politely bring it up in Malay, decide a better time, and when it happens again, remind them. |
+| `scene.n1_knock.title` | Knock knock | トントン |  |
+| `scene.n2_too_early.title` | Too early again | また早すぎる |  |
+| `explain.ms_tengah` | "Kami tengah ubah suai dapur" means "We're renovating the kitchen." "Tengah" (or "sedang" in standard Malay) shows something is happening now. "Bising sangat, kan?" is "Very noisy, right?" | 「Kami tengah ubah suai dapur」は「今キッチンをリフォーム中なんです」という意味です。「tengah」（標準語では「sedang」）は、今起きていることを表します。「Bising sangat, kan?」は「すごくうるさいですよね？」です。 | "Kami tengah ubah suai dapur" means "We are renovating the kitchen now". "tengah" ("sedang" in standard language) expresses something happening now. "Bising sangat, kan?" is "It is very noisy, isn't it?". |
+| `explain.reno_rules` | Many condos set renovation hours in their house rules. If a neighbour's work keeps disturbing you, the management office can remind them of the rules. Talking to the neighbour first is usually friendlier. | 多くのコンドミニアムでは、規則でリフォームの時間が決められています。隣の工事でずっと迷惑している場合は、管理事務所から規則を伝えてもらえます。まず隣の人と話すほうが、たいてい感じがいいです。 | At many condominiums, renovation times are set by the rules. If you are continually bothered by the work next door, you can have the management office tell them the rules. Talking with the neighbour first usually feels nicer. |
+| `explain.polite_but_clear` | Saying "Tidak mengapa" ("It's OK") when it isn't means the problem will happen again. You can be polite and still say clearly what you need. | 本当は困っているのに「Tidak mengapa」（大丈夫です）と言うと、同じ問題がまた起きます。ていねいなまま、必要なことをはっきり言えます。 | If you say "Tidak mengapa" (it's fine) even though you are actually troubled, the same problem will happen again. You can say what you need clearly while staying polite. |
+| `note.start` | Noisy work starts | うるさい作業の開始 |  |
+| `note.start.why` | The time you agreed. You may need to remind them of it. | 約束した時間です。念を押す必要があるかもしれません。 | It is the promised time. You may need to remind them. |
+| `note.duration` | How long | 期間 |  |
+| `note.duration.why` | How long the renovation will last. | リフォームがどのくらい続くか。 | How long the renovation continues. |
+| `action.visit` | Be at home on {value} for the technician. | {value} は、技術者のために家にいる。 | At {value}, be at home for the technician. |
+| `action.rule` | Don't use the bathroom for {value}. | {value}、浴室を使わない。 | For {value}, do not use the bathroom. |
+| `action.start` | If the noisy work starts before {value} again, message Puan Lee (12-3B). | うるさい作業がまた {value} より前に始まったら、リーさん（12-3B）にメッセージを送る。 | If the noisy work starts before {value} again, send a message to Mrs Lee (12-3B). |
+| `predict.neighbour_first.why` | With neighbours, a friendly greeting before the problem keeps the relationship good. You will live next to them for a long time. | ご近所とは、問題の話の前に感じよくあいさつすると、関係がよく保てます。長い間、隣に住むのですから。 | With neighbours, if you greet them pleasantly before talking about the problem, the relationship stays good. After all, you will live next door for a long time. |
+| `vocab.siling.meaning` | Ceiling. | 天井。 |  |
+| `vocab.menitis.meaning` | To drip. | ぽたぽた落ちる、したたる。 |  |
+| `vocab.bilik air.meaning` | Bathroom. | 浴室、トイレ・バスルーム。 |  |
+| `vocab.pejabat pengurusan.meaning` | The (condo) management office. | 管理事務所。 |  |
+| `vocab.kebocoran.meaning` | A leak. | 水漏れ、漏れ。 |  |
+| `vocab.semakin teruk.meaning` | Getting worse. | だんだんひどくなる。 |  |
+| `vocab.bertenang.meaning` | To calm down. | 落ち着く。 |  |
+| `vocab.juruteknik.meaning` | Technician. | 技術者、修理の人。 |  |
+| `vocab.blok.meaning` | Block (of a building). | 棟（ブロック）。 |  |
+| `vocab.unit.meaning` | Unit; flat (in a condo). | 部屋、住戸。 |  |
+| `vocab.slot masa.meaning` | Time slot. | 時間帯、枠。 |  |
+| `vocab.lapang.meaning` | Free (not busy). | 手が空いている、暇な。 |  |
+| `vocab.bolehkah.meaning` | "Can ...?" / "Would it be possible ...?" (polite form of boleh). | 「〜できますか」（boleh のていねいな形）。 |  |
+| `vocab.tempat kerja.meaning` | Workplace. | 職場。 |  |
+| `vocab.malangnya.meaning` | Unfortunately. | 残念ながら、あいにく。 |  |
+| `vocab.pondok pengawal.meaning` | Guardhouse. | 守衛所、警備員室。 |  |
+| `vocab.tingkat atas.meaning` | The floor above; upstairs. | 上の階。 |  |
+| `vocab.jiran.meaning` | Neighbour. | 隣人、近所の人。 |  |
+| `vocab.paip.meaning` | Pipe. | 配管、パイプ。 |  |
+| `vocab.pemilik.meaning` | Owner. | 所有者、オーナー。 |  |
+| `vocab.menghubungi.meaning` | To contact. | 連絡する。 |  |
+| `vocab.mengelak.meaning` | To avoid. | 避ける、控える。 |  |
+| `vocab.gerudi.meaning` | A drill. | ドリル。 |  |
+| `vocab.dinding.meaning` | Wall. | 壁。 |  |
+| `vocab.ubah suai.meaning` | To renovate. | リフォームする、改装する。 |  |
+| `vocab.menyukarkan.meaning` | To make (something) difficult. | 〜を難しくする、〜しにくくする。 |  |
+| `vocab.kontraktor.meaning` | Contractor. | 工事業者、請負業者。 |  |
+| `vocab.ingatkan.meaning` | To remind. | 思い出させる、念を押す。 |  |
+| `vocab.berjiran.meaning` | To live as neighbours (hidup berjiran = neighbourly living). | 隣同士で暮らす（hidup berjiran＝近所付き合い）。 |  |
+
+Model sentences by band (Malay):
+
+| Ladder | Band 1 | Band 2 | Band 3 | Band 4 |
+|---|---|---|---|---|
+| `report_problem` | Ada air dari siling saya. | Helo, saya hendak melaporkan kebocoran. Ada air keluar dari siling bilik air saya. | Helo, saya telefon untuk melaporkan kebocoran. Air menitis dari siling bilik air saya sejak pagi tadi. | Helo, saya ingin melaporkan kebocoran. Air menitis dari siling bilik air saya sejak pagi tadi, dan nampaknya semakin teruk. |
+| `decline_slot` | Saya tidak lapang masa itu. Boleh datang selepas pukul 6? | Maaf, saya bekerja masa itu. Bolehkah datang selepas pukul 6 petang? | Maaf, saya berada di tempat kerja masa itu. Bolehkah datang selepas pukul 6 petang, atau pada pagi Sabtu? | Malangnya, saya bekerja sehingga pukul 6. Bolehkah juruteknik dihantar selepas itu, atau pada pagi Sabtu kalau itu lebih mudah? |
+| `check_understanding` | Okey. Dua hari, tidak guna bilik air. | Jadi saya tidak boleh guna bilik air ini selama dua hari, betul? | Saya hendak pastikan: saya tidak boleh guna bilik air ini selama dua hari, dan pejabat akan menghubungi pemilik unit atas? | Supaya saya lebih jelas: saya perlu mengelak daripada menggunakan bilik air ini selama dua hari, dan pejabat pengurusan akan menghubungi pemilik unit di atas. Betul begitu? |
+| `raise_noise` | Bunyi itu sangat kuat. Tolong mula lebih lewat. | Maaf mengganggu. Bunyi gerudi sangat kuat pada waktu pagi. Boleh mula lebih lewat? | Maaf mengganggu. Saya bekerja dari rumah pada hari Sabtu, dan bunyi gerudi agak kuat. Bolehkah mula lewat sedikit? | Maaf, saya terpaksa bangkitkan hal ini, tetapi saya bekerja dari rumah pada hari Sabtu dan bunyi gerudi menyukarkan saya membuat panggilan. Bolehkah kerja yang paling bising dimulakan selepas pukul 10? |
+| `remind_politely` | Tolong ingatkan kontraktor: pukul 10 pagi. | Tidak mengapa, tetapi boleh ingatkan kontraktor supaya mula pukul 10? | Saya faham, perkara begini memang berlaku. Boleh tolong ingatkan kontraktor supaya mula pukul 10 pagi? | Tidak mengapa, saya tahu memang susah hendak dikawal. Kalau tidak keberatan, boleh ingatkan kontraktor supaya mula pukul 10 pagi? Ini sangat membantu pada hari saya bekerja. |
+
+## ms: office
+
+Stories: `content/packs/office/targets/ms/story/extra_task.ink`, `content/packs/office/targets/ms/story/report_deadline.ink`
+
+| Key | English | 日本語 | JA → EN |
+|---|---|---|---|
+| `pack.title` | Office | オフィス |  |
+| `pack.blurb` | Requests, deadlines and working with colleagues at a Malaysian office, in Malay. | マレーシアの職場での依頼、締め切り、同僚との仕事をマレー語で。 | Requests, deadlines and work with colleagues at a Malaysian workplace, in Malay. |
+| `chapter.working-with-colleagues.title` | Working with colleagues | 同僚と働く |  |
+| `episode.report_deadline.title` | The figures by Thursday | 木曜までに数字を |  |
+| `episode.report_deadline.blurb` | You need sales figures from a busy colleague before a meeting. Then the figures are late. | 会議の前に、忙しい同僚から売上の数字をもらう必要があります。ところが、数字が遅れます。 | Before the meeting, you need to get sales figures from a busy colleague. However, the figures are delayed. |
+| `scene.o1_the_request.title` | Can you send it? | 送ってもらえますか？ |  |
+| `scene.o2_not_ready.title` | Not ready yet | まだできていない |  |
+| `scene.o3_before_the_meeting.title` | Before the meeting | 会議の前に |  |
+| `explain.month_end` | "Tutup akaun hujung bulan" is month-end closing: finance finishes the month's accounts. It is their busiest time, so a clear, polite request helps. "Hari ni" is spoken Malay for "hari ini" (today). | 「Tutup akaun hujung bulan」は月末の締めのことで、経理がその月の帳簿を締めます。いちばん忙しい時期なので、はっきりしたていねいな依頼が助かります。「hari ni」は「hari ini」（今日）の話し言葉です。 | "Tutup akaun hujung bulan" is about month-end closing; accounting closes the books of that month. Since it is the busiest period, a clear and polite request helps. "hari ni" is the spoken form of "hari ini" (today). |
+| `explain.ms_kan` | "..., kan?" at the end checks that you both understand the same thing ("..., right?"). It comes from "bukan" (not). Answer "Ya, betul" if it is right. | 文末の「..., kan?」は、お互いに同じことを理解しているか確認する言い方です（「〜ですよね？」）。「bukan」（〜ではない）から来ています。合っていれば「Ya, betul」と答えます。 | "..., kan?" at the end of a sentence is a way of checking that you both understand the same thing ("..., right?"). It comes from "bukan" (is not). If it is correct, answer "Ya, betul". |
+| `explain.ms_maklumkan` | "Nanti saya maklumkan" means "I'll let you know" or "I'll get back to you." "Maklumkan" is a common office word for "inform". It is a promise to reply, not a refusal. | 「Nanti saya maklumkan」は「あとでお知らせします」「折り返します」という意味です。「maklumkan」は「知らせる」の意味で、職場でよく使われる言葉です。断りではなく、返事をする約束です。 | "Nanti saya maklumkan" means "I will let you know later" or "I will get back to you". "maklumkan" means "inform" and is a word often used at work. It is not a refusal but a promise to reply. |
+| `explain.vague_office` | "Apa-apa pun boleh" ("anything is fine") sounds easy-going, but your colleague still has to decide for you. Saying what you need (the draft today, the final version tomorrow) helps both of you. | 「Apa-apa pun boleh」（何でもいいです）は気楽に聞こえますが、同僚はあなたの代わりに決めなければなりません。必要なこと（今日は下書き、明日は最終版）を言えば、お互いに助かります。 | "Apa-apa pun boleh" (anything is fine) sounds easygoing, but your colleague has to decide in your place. If you say what you need (today the draft, tomorrow the final version), it helps both of you. |
+| `explain.ms_dah_dapat` | "Dah dapat?" is spoken Malay for "Sudah dapat?" ("Have you got it yet?"). Managers often speak casually; you can still answer in polite standard Malay. | 「Dah dapat?」は「Sudah dapat?」（もう受け取った？）の話し言葉です。上司はくだけた話し方をすることが多いですが、あなたはていねいな標準マレー語で答えて大丈夫です。 | "Dah dapat?" is the spoken form of "Sudah dapat?" (Have you received it already?). Bosses often speak casually, but it is fine for you to answer in polite standard Malay. |
+| `note.file` | File | ファイル |  |
+| `note.file.why` | What you asked for. Being specific avoids getting the wrong file. | 頼んだもの。具体的に言えば、違うファイルが届くのを防げます。 | The thing you asked for. If you say it concretely, you can prevent a different file from arriving. |
+| `note.deadline` | First deadline | 最初の締め切り |  |
+| `note.deadline.why` | The time Priya first promised. You'll need to notice when plans change. | プリヤさんが最初に約束した時間です。予定が変わったときに気づく必要があります。 | It is the time Priya first promised. When the plan changes, you need to notice. |
+| `note.final` | Final version | 最終版 |  |
+| `note.final.why` | The new time for the final figures. It replaced the first deadline, and your manager will ask about it. | 最終的な数字の新しい時間です。最初の締め切りに代わるもので、上司に聞かれます。 | It is the new time for the final figures. It replaces the first deadline, and your boss will ask about it. |
+| `predict.office_tone.why` | Busy colleagues respond best to requests that are polite and specific: what you need, why, and by when. Very short can sound rude; many apologies waste time. | 忙しい同僚には、ていねいで具体的な依頼がいちばん伝わります。何が必要か、なぜか、いつまでか。短すぎると失礼に聞こえ、謝りすぎると時間のむだになります。 | To a busy colleague, a polite and concrete request gets across best. What is needed, why, by when. Too short sounds rude, and apologising too much wastes time. |
+| `game.office_draft.hint` | Reassure first, then the request, then the extra detail, then the condition. | まず安心させて、次に依頼、次に補足、最後に条件。 | First reassure, next the request, next the supplement, last the condition. |
+| `episode.extra_task.title` | Can you cover for me? | 代わりに出てもらえる？ |  |
+| `episode.extra_task.blurb` | A colleague asks you to take his client call, but you have your own deadline. Say no kindly in Malay, then agree how to help next time. | 同僚からお客様との電話を代わってほしいと頼まれますが、あなたにも締め切りがあります。マレー語でやさしく断り、次回どう手伝うかを決めましょう。 | A colleague asks you to take over a phone call with a client, but you also have a deadline. Kindly refuse in Malay, and decide how you will help next time. |
+| `scene.x1_the_favour.title` | The favour | お願い |  |
+| `scene.x2_next_week.title` | Next week | 翌週 |  |
+| `explain.ms_outstation` | "Kena outstation" means "have to go on a business trip". "Outstation" is an English word used all the time in Malaysian speech; the standard Malay is "bertugas di luar kawasan". "Kena" here means "have to". | 「Kena outstation」は「出張しなければならない」という意味です。「outstation」はマレーシアの会話でいつも使われる英語の言葉で、標準マレー語では「bertugas di luar kawasan」と言います。ここでの「kena」は「〜しなければならない」です。 | "Kena outstation" means "must go on a business trip". "outstation" is an English word always used in Malaysian conversation, and in standard Malay you say "bertugas di luar kawasan". "kena" here means "must do". |
+| `explain.ms_boleh_tak` | "Boleh ke tak?" is the everyday way to ask "Can you or not?". It is not rude; it just asks for a clear answer. More formal: "Bolehkah?" | 「Boleh ke tak?」は「できる？できない？」と聞く日常的な言い方です。失礼ではなく、はっきりした答えを求めているだけです。よりていねいな形は「Bolehkah?」です。 | "Boleh ke tak?" is an everyday way of asking "Can you? Can't you?". It is not rude; it is only asking for a clear answer. The more polite form is "Bolehkah?". |
+| `explain.maybe_unclear_office` | "Mungkin" ("maybe") leaves your colleague stuck: they still don't know if they need to find someone else. A clear, kind "no" plus an alternative is more helpful. | 「Mungkin」（たぶん）では、同僚は困ってしまいます。ほかの人を探すべきかどうか、まだわからないからです。はっきりした、やさしい「いいえ」と別の案のほうが役に立ちます。 | With "mungkin" (maybe), the colleague is troubled. Because they still don't know whether they should look for someone else. A clear, kind "no" and another plan are more useful. |
+| `note.call` | Client call | お客様との電話 |  |
+| `note.call.why` | When the call is. It clashes with your own deadline. | 電話の日時です。あなたの締め切りと重なっています。 | It is the date and time of the call. It overlaps with your deadline. |
+| `note.client` | Client | お客様 |  |
+| `note.client.why` | Who the call is with. Daniel will ask you later. | 電話の相手です。あとでダニエルさんに聞かれます。 | It is the person on the call. Later Daniel will ask you. |
+| `note.notes` | To send | 送るもの |  |
+| `note.notes.why` | What you agreed to do to help, instead of taking the call. | 電話に出る代わりに、手伝うと約束したことです。 | It is the thing you promised to do to help, instead of taking the phone call. |
+| `note.notice` | Notice next time | 次回の事前連絡 |  |
+| `note.notice.why` | The condition you agreed for helping next time. | 次回手伝うために決めた条件です。 | It is the condition decided for helping next time. |
+| `action.final` | Check you have the final figures by {value}, before the meeting. | 会議の前、{value} までに最終版の数字が届いているか確認する。 | Before the meeting, check whether the final figures have arrived by {value}. |
+| `action.notes` | Send Aisyah the {value} before Friday 3pm. | 金曜15時までに、アイシャさんに {value}（お客様のメモ）を送る。 | By Friday 15:00, send Aisyah the {value} (client notes). |
+| `action.notice` | Next time a colleague asks for a favour, ask for {value} of notice, as you agreed. | 次に同僚から頼まれたら、約束どおり {value} 前に知らせてもらう。 | Next time you are asked by a colleague, have them tell you {value} before, as promised. |
+| `predict.decline_style.why` | At work, a good "no" has three parts: a short, kind refusal, the reason, and another way to help. It keeps the relationship and still protects your time. | 職場での上手な断り方には三つの要素があります。短くやさしい断り、理由、そして別の手伝い方です。関係を保ちながら、自分の時間も守れます。 | A skillful way of refusing at work has three elements. A short, kind refusal, the reason, and another way of helping. You can protect your own time while keeping the relationship. |
+| `game.office_decline.hint` | Soften the no, give the reason, then suggest someone else. | 断りをやわらげて、理由を言い、ほかの人を提案します。 | Soften the refusal, say the reason, and propose another person. |
+| `vocab.angka.meaning` | Figures; numbers. | 数字、数値。 |  |
+| `vocab.tarikh akhir.meaning` | Deadline. | 締め切り。 |  |
+| `vocab.hujung bulan.meaning` | The end of the month. | 月末。 |  |
+| `vocab.menyemak.meaning` | To check; to review. | 確認する、目を通す。 |  |
+| `vocab.draf.meaning` | A draft. | 下書き。 |  |
+| `vocab.versi akhir.meaning` | The final version. | 最終版。 |  |
+| `vocab.maklumkan.meaning` | To inform; to let someone know (office word). | 知らせる、連絡する（職場の言葉）。 |  |
+| `vocab.mesyuarat.meaning` | A meeting. | 会議。 |  |
+| `vocab.sibuk.meaning` | Busy. | 忙しい。 |  |
+| `vocab.pengurus.meaning` | Manager. | マネージャー、上司。 |  |
+| `vocab.kenal pasti.meaning` | To identify; to spot (issues). | 特定する、見つける（問題点など）。 |  |
+| `vocab.dengan segera.meaning` | Promptly; right away. | すぐに、早速。 |  |
+| `vocab.tepat pada masanya.meaning` | In time; on time. | 時間どおりに、間に合って。 |  |
+| `vocab.kerjasama.meaning` | Cooperation. | 協力。 |  |
+| `vocab.kelewatan.meaning` | A delay. | 遅れ。 |  |
+| `vocab.rancangan.meaning` | A plan. | 計画、予定。 |  |
+| `vocab.menyusahkan.meaning` | To trouble; to inconvenience someone. | 迷惑をかける、手間をかけさせる。 |  |
+| `vocab.jualan.meaning` | Sales. | 売上、販売。 |  |
+| `vocab.suku tahun.meaning` | A quarter (of the year). | 四半期。 |  |
+| `vocab.muktamad.meaning` | Final; definitive (formal). | 最終的な、確定した（あらたまった言葉）。 |  |
+| `vocab.luar kawasan.meaning` | Away from your home city for work (standard for "outstation"). | 出張で地元を離れて（「outstation」の標準的な言い方）。 |  |
+| `vocab.minta tolong.meaning` | To ask for help; to ask a favour. | 頼む、お願いする。 |  |
+| `vocab.klien.meaning` | Client. | 顧客、取引先。 |  |
+| `vocab.notis.meaning` | Notice (advance warning). | 事前の連絡、通知。 |  |
+| `vocab.taklimat.meaning` | A briefing. | 説明、ブリーフィング。 |  |
+| `vocab.susulan.meaning` | Follow-up. | フォローアップ、事後の対応。 |  |
+| `vocab.terikat.meaning` | Tied up; committed (to something). | 手が離せない、拘束されている。 |  |
+| `vocab.sebab.meaning` | Reason; because. | 理由、〜なので。 |  |
+| `vocab.sudi.meaning` | To be willing; glad to (polite). | 喜んで〜する（ていねい）。 |  |
+
+Model sentences by band (Malay):
+
+| Ladder | Band 1 | Band 2 | Band 3 | Band 4 |
+|---|---|---|---|---|
+| `ask_file` | Boleh hantar fail itu? | Bila ada masa, boleh tolong hantar fail itu? | Boleh tolong hantar fail itu sebelum mesyuarat hari Khamis? Saya hendak menyemaknya dahulu. | Kalau tidak menyusahkan, boleh hantar fail itu sebelum hari Khamis? Dengan itu, saya boleh kenal pasti apa-apa isu sebelum mesyuarat. |
+| `accept_draft` | Okey. Tolong hantar draf. | Tidak mengapa. Boleh hantar draf hari ini dan versi akhir kemudian? | Tiada masalah. Boleh hantar draf hari ini, dan angka muktamad selepas disahkan? | Itu sesuai untuk saya. Kalau awak boleh hantar draf hari ini, saya akan mula menyemaknya, dan awak boleh hantar angka yang disahkan apabila sudah siap. |
+| `thank_colleague` | Terima kasih untuk fail itu. | Terima kasih kerana menghantar angka itu dengan segera. | Terima kasih banyak-banyak kerana menghantar angka itu tepat pada masanya. Sangat membantu. | Terima kasih kerana menghantar angka akhir sebelum mesyuarat. Saya tahu sekarang hujung bulan, jadi saya sangat menghargainya. |
+| `decline_favour` | Maaf, saya tidak boleh. Saya sibuk pada hari Jumaat. | Maaf, hari Jumaat saya tidak boleh. Saya ada tarikh akhir. Mungkin boleh tanya Aisyah? | Maaf, saya tidak dapat mengambil panggilan itu pada hari Jumaat kerana ada tarikh akhir pukul 4. Bolehkah Aisyah tolong? | Saya memang hendak membantu, tetapi saya terikat dengan tarikh akhir pukul 4 pada hari Jumaat. Adakah membantu kalau saya beri taklimat kepada Aisyah, atau saya ambil panggilan susulan minggu depan? |
+| `offer_help` | Lain kali, beritahu awal. Saya boleh tolong. | Lain kali, kalau beritahu lebih awal, saya boleh tolong. | Kalau awak beritahu beberapa hari lebih awal lain kali, saya sudi membantu. | Saya sudi membantu lain kali. Kalau beri notis dua tiga hari lebih awal, saya boleh rancang kerja saya. |
 

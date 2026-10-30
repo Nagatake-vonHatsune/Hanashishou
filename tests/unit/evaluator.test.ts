@@ -12,10 +12,12 @@ const ladders = { a: ladder('a'), b: ladder('b'), c: ladder('c') };
 const index: ContentIndex = {
   builtAt: '',
   languages: ['en'],
+  targets: ['en'],
+  byTarget: {},
   frameworks: {},
   packs: [
     {
-      id: 'p', order: 1, icon: '', characters: {},
+      id: 'p', order: 1, icon: '',
       chapters: [{ id: 'c', episodes: [{ id: 'e', story: 'e', minutes: 10, bands: [1, 2, 3, 4], scenes: [
         { id: 's1', minutes: 3, bands: [1, 2], ladders: [], features: ['softer_modal'], games: [] },
         { id: 's2', minutes: 3, bands: [2, 3], ladders: [], features: ['landmark'], games: [] },

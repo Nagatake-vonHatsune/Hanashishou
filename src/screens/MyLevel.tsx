@@ -1,9 +1,10 @@
 import { href, useProfile } from '../app/hooks';
 import { t, cl } from '../i18n';
+import { currentTarget } from '../store';
 
 export function MyLevel() {
   const profile = useProfile();
-  const recent = profile.history.slice(-12);
+  const recent = profile.history.filter((r) => (r.target ?? 'en') === currentTarget()).slice(-12);
   return (
     <div class="screen my-level">
       <header class="screen-head">

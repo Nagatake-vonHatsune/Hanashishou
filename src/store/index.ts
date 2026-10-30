@@ -5,7 +5,7 @@ import { createStore, get, set, clear } from 'idb-keyval';
 import { initialLevel, type LevelState } from '../level';
 import type { EvalResult, SessionRecord } from '../evaluator';
 import type { Note, NotepadMode } from '../notepad';
-import type { Band } from '../content/types';
+import type { Band, TargetLang } from '../content/types';
 import type { SrsState } from '../vocab/scheduler';
 
 export type SupportLang = 'en' | 'ja' | 'ms';
@@ -15,8 +15,10 @@ export type Theme = 'lion' | 'teal' | 'neon' | 'flame';
 export type Level4 = 0 | 1 | 2 | 3;
 
 export interface Settings {
+  targetLang: TargetLang; // the language being learnt
   supportLang: SupportLang;
-  voiceURI?: string;
+  voiceURI?: string; // English voice (kept from v0.1)
+  voices: Partial<Record<TargetLang, string>>; // chosen voice per learnt language
   rate: number;
   autoRead: boolean;
   notepad: NotepadMode;
@@ -37,6 +39,7 @@ export interface SceneProgress {
 }
 
 export interface SaveSlot {
+  target?: TargetLang; // absent in saves from before target languages (= 'en')
   packId: string;
   episodeId: string;
   sceneIndex: number;
@@ -46,6 +49,7 @@ export interface SaveSlot {
 }
 
 export interface VocabEntry {
+  target?: TargetLang; // absent = 'en'
   word: string;
   packId: string;
   sentence?: string; // where the student met it
@@ -56,7 +60,8 @@ export interface VocabEntry {
 
 export interface Profile {
   settings: Settings;
-  level: LevelState;
+  level: LevelState; // derived: the level for settings.targetLang (stored in `levels`)
+  levels: Partial<Record<TargetLang, LevelState>>;
   scenes: Record<string, SceneProgress>; // key: pack/episode/scene
   save: SaveSlot | null;
   history: EvalResult[];
@@ -65,6 +70,8 @@ export interface Profile {
 }
 
 export const defaultSettings: Settings = {
+  targetLang: 'en',
+  voices: {},
   supportLang: 'ja',
   rate: 1,
   autoRead: true,
@@ -82,6 +89,7 @@ export const defaultSettings: Settings = {
 const fresh = (): Profile => ({
   settings: { ...defaultSettings },
   level: initialLevel(defaultSettings.startBand),
+  levels: {},
   scenes: {},
   save: null,
   history: [],
@@ -89,14 +97,26 @@ const fresh = (): Profile => ({
   vocabStats: {},
 });
 
-const SECTIONS = ['settings', 'level', 'scenes', 'save', 'history', 'vocab', 'vocabStats'] as const;
-type Section = (typeof SECTIONS)[number];
+const SECTIONS = ['settings', 'levels', 'scenes', 'save', 'history', 'vocab', 'vocabStats'] as const;
+type Section = (typeof SECTIONS)[number] | 'level';
 
 const db = typeof indexedDB !== 'undefined' ? createStore('hanashishou', 'profile') : null;
 let profile: Profile = fresh();
 const listeners = new Set<() => void>();
 
-export const sceneKey = (packId: string, episodeId: string, sceneId: string) => `${packId}/${episodeId}/${sceneId}`;
+/** Progress and deck keys are prefixed by the learnt language, except English (keeps v0.1 saves valid). */
+const prefix = (target: TargetLang) => (target === 'en' ? '' : `${target}:`);
+export const currentTarget = (): TargetLang => profile.settings.targetLang ?? 'en';
+export const sceneKey = (packId: string, episodeId: string, sceneId: string, target: TargetLang = currentTarget()) =>
+  `${prefix(target)}${packId}/${episodeId}/${sceneId}`;
+export const deckKey = (word: string, target: TargetLang = currentTarget()) => `${prefix(target)}${word}`;
+export const entryTarget = (e: { target?: TargetLang }): TargetLang => e.target ?? 'en';
+
+/** The level for the language being learnt. */
+function withDerived(p: Profile): Profile {
+  const t = p.settings.targetLang ?? 'en';
+  return { ...p, level: p.levels[t] ?? initialLevel(p.settings.startBand) };
+}
 
 export async function loadProfile(): Promise<Profile> {
   if (!db) return profile;
@@ -106,7 +126,13 @@ export async function loadProfile(): Promise<Profile> {
     if (loaded[i] !== undefined) (base as unknown as Record<Section, unknown>)[s] = loaded[i];
   });
   base.settings = { ...defaultSettings, ...base.settings };
-  profile = base;
+  // v0.1 stored a single English level under 'level'.
+  const legacy = await get('level', db);
+  if (legacy && !base.levels.en) {
+    base.levels = { ...base.levels, en: legacy as LevelState };
+    await set('levels', base.levels, db);
+  }
+  profile = withDerived(base);
   emit();
   return profile;
 }
@@ -115,16 +141,65 @@ export const getProfile = () => profile;
 
 export function update<K extends Section>(section: K, fn: (cur: Profile[K]) => Profile[K]): Profile[K] {
   const next = fn(profile[section]);
-  profile = { ...profile, [section]: next };
-  if (db) void set(section, next, db);
+  if (section === 'level') {
+    const levels = { ...profile.levels, [currentTarget()]: next as LevelState };
+    profile = withDerived({ ...profile, levels });
+    if (db) void set('levels', levels, db);
+  } else {
+    profile = withDerived({ ...profile, [section]: next });
+    if (db) void set(section, next, db);
+  }
   emit();
   return next;
+}
+
+// ---------- backup: export / import (a JSON file; nothing leaves the device unless the student shares it) ----------
+
+export const BACKUP_FORMAT = 1;
+
+export interface Backup {
+  app: 'hanashishou';
+  format: number;
+  exportedAt: string;
+  version: string;
+  data: Omit<Profile, 'level'>;
+}
+
+export function exportBackup(version: string): Backup {
+  const { level: _derived, ...data } = profile;
+  void _derived;
+  return { app: 'hanashishou', format: BACKUP_FORMAT, exportedAt: new Date().toISOString(), version, data };
+}
+
+export function parseBackup(text: string): Backup {
+  let b: Backup;
+  try {
+    b = JSON.parse(text) as Backup;
+  } catch {
+    throw new Error('not-json');
+  }
+  if (b?.app !== 'hanashishou' || typeof b.data !== 'object' || !b.data?.settings) throw new Error('not-backup');
+  if (b.format > BACKUP_FORMAT) throw new Error('too-new');
+  return b;
+}
+
+/** Replace everything on this device with the backup's contents. */
+export async function importBackup(b: Backup): Promise<void> {
+  const base = fresh();
+  const merged: Profile = { ...base, ...b.data, settings: { ...defaultSettings, ...b.data.settings, firstRunDone: true } } as Profile;
+  if (!merged.levels) merged.levels = {};
+  if (db) {
+    await clear(db);
+    await Promise.all(SECTIONS.map((s) => set(s, (merged as unknown as Record<string, unknown>)[s], db)));
+  }
+  profile = withDerived(merged);
+  emit();
 }
 
 export async function resetProgress(): Promise<void> {
   const keepVoice = profile.settings.voiceURI;
   if (db) await clear(db);
-  profile = fresh();
+  profile = withDerived(fresh());
   profile.settings.voiceURI = keepVoice;
   if (db) await set('settings', profile.settings, db);
   emit();

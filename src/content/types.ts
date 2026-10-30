@@ -36,9 +36,11 @@ export interface PackMeta {
   id: string;
   order: number;
   icon: string;
-  characters: Record<string, Character>;
   chapters: ChapterMeta[];
 }
+
+export type TargetLang = 'en' | 'ja' | 'ms';
+export const TARGET_LANGS: TargetLang[] = ['en', 'ja', 'ms'];
 
 export interface FrameworkMeta {
   type: string;
@@ -46,8 +48,10 @@ export interface FrameworkMeta {
 
 export interface ContentIndex {
   builtAt: string;
-  languages: string[];
-  packs: PackMeta[];
+  languages: string[]; // support languages
+  targets: string[]; // languages that can be learnt
+  byTarget: Record<string, { packs: PackMeta[] }>;
+  packs: PackMeta[]; // the packs for the current target (filled in by the loader)
   frameworks: Record<string, FrameworkMeta>;
 }
 
@@ -97,6 +101,8 @@ export interface VocabCard {
 
 export interface PackData {
   id: string;
+  target: string;
+  characters: Record<string, Character>;
   stories: Record<string, Record<string, Record<string, unknown>>>; // storyId → language → compiled ink JSON
   ladders: Record<string, Ladder>;
   minigames: Record<string, MinigameData>;

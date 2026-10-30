@@ -6,12 +6,14 @@ import uiJa from '../../content/lang/ja/ui.json';
 import uiMs from '../../content/lang/ms/ui.json';
 import { loadPackStrings, loadSharedStrings } from '../content/loader';
 import { isPlaceholder } from './placeholder';
+import { currentTarget } from '../store';
 import type { Strings } from '../content/types';
 
 // Interface strings per language; anything missing falls back to English.
 const uiByLang: Record<string, Strings> = { en: uiEn, ja: uiJa as Strings, ms: uiMs as Strings };
 let uiLang = 'en';
-const content: Record<string, Strings> = {};
+let content: Record<string, Strings> = {};
+let contentTarget = 'en'; // the learnt language the loaded content strings belong to
 
 export function setUiLang(lang: string) {
   uiLang = uiByLang[lang] ? lang : 'en';
@@ -22,14 +24,21 @@ export const has = (key: string) => key in uiEn;
 export function t(key: string, vars?: Record<string, string | number>): string {
   let s = uiByLang[uiLang][key] ?? (uiEn as Strings)[key] ?? key;
   if (vars) for (const [k, v] of Object.entries(vars)) s = s.replaceAll(`{${k}}`, String(v));
+  // {language} is the language being learnt, named in the interface language.
+  if (s.includes('{language}')) s = s.replaceAll('{language}', t(`lang.name.${currentTarget()}`));
   return s;
 }
 
-export async function loadStrings(packIds: string[], langs: string[]): Promise<void> {
+/** Load shared and pack strings for the learnt language. Replaces any strings loaded for another target. */
+export async function loadStrings(packIds: string[], langs: string[], target = 'en'): Promise<void> {
+  if (target !== contentTarget) {
+    content = {};
+    contentTarget = target;
+  }
   await Promise.all(
     langs.flatMap((lang) => [
-      loadSharedStrings(lang).then((s) => mergeInto(lang, s, '')),
-      ...packIds.map((id) => loadPackStrings(id, lang).then((s) => mergeInto(lang, s, `${id}:`))),
+      loadSharedStrings(lang, target).then((s) => mergeInto(lang, s, '')),
+      ...packIds.map((id) => loadPackStrings(id, lang, target).then((s) => mergeInto(lang, s, `${id}:`))),
     ]),
   );
 }
@@ -73,7 +82,8 @@ export interface Bilingual {
 
 export function bi(key: string, supportLang: string, packId?: string): Bilingual {
   const en = cs(key, packId);
-  if (supportLang === 'en') return { en, lang: 'en', placeholder: false };
+  // No support line in English, or in the language being learnt (explanations of Japanese aren't repeated in Japanese).
+  if (supportLang === 'en' || supportLang === contentTarget) return { en, lang: 'en', placeholder: false };
   const s = content[supportLang] ?? {};
   const support = (packId && s[`${packId}:${key}`]) || s[key];
   return { en, lang: supportLang, support: support || undefined, placeholder: isPlaceholder(support) };

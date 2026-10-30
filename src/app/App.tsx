@@ -24,11 +24,12 @@ export function App() {
   const route = useRoute();
   const profile = useProfile();
 
+  const target = profile.settings.targetLang ?? 'en';
+  const [loadedTarget, setLoadedTarget] = useState<string | null>(null);
   useEffect(() => {
     (async () => {
       try {
-        const [index] = await Promise.all([loadIndex(), loadProfile()]);
-        await loadStrings(index.packs.map((p) => p.id), index.languages);
+        await loadProfile();
         void loadVoices();
         setReady(true);
       } catch (e) {
@@ -36,6 +37,19 @@ export function App() {
       }
     })();
   }, []);
+  // (Re)load content strings whenever the learnt language changes.
+  useEffect(() => {
+    if (!ready) return;
+    (async () => {
+      try {
+        const index = await loadIndex(target);
+        await loadStrings(index.packs.map((p) => p.id), index.languages, target);
+        setLoadedTarget(target);
+      } catch (e) {
+        setError((e as Error).message);
+      }
+    })();
+  }, [ready, target]);
 
   const { uiLang, theme, textSize } = profile.settings;
   setUiLang(uiLang);
@@ -47,7 +61,7 @@ export function App() {
   }, [uiLang, theme, textSize]);
 
   if (error) return <div class="screen center"><p>{t('error.load')}</p><p class="muted small">{error}</p></div>;
-  if (!ready) return <div class="screen center">{t('common.loading')}</div>;
+  if (!ready || loadedTarget !== target) return <div class="screen center">{t('common.loading')}</div>;
 
   let screen;
   if (!profile.settings.firstRunDone && route.name !== 'play') screen = <VoiceCheck onboarding />;

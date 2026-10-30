@@ -1,0 +1,14 @@
+// Text helpers that depend on the learnt language. Minigame tiles are authored separated by spaces in every
+// language; Japanese is written without spaces, so tiles join with nothing for display and speech.
+
+const CJK = '\\p{Script=Han}\\p{Script=Hiragana}\\p{Script=Katakana}\\u3000-\\u303F\\uFF00-\\uFFEF';
+const GAP = new RegExp(`(?<=[${CJK}])\\s+(?=[${CJK}])`, 'gu');
+
+/** The tiles of an authored minigame sentence. */
+export const tiles = (text: string) => text.split(/\s+/).filter(Boolean);
+
+/** Join tiles back into a sentence: no spaces between Japanese tiles. */
+export const joinTiles = (parts: string[]) => parts.join(' ').replace(GAP, '');
+
+/** An authored sentence as it should be shown or spoken. */
+export const plain = (text: string) => text.replace(GAP, '');

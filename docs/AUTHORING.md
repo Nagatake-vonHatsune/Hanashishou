@@ -13,6 +13,11 @@ content/
   packs/<setting>/minigames.json        minigame data
   packs/<setting>/vocab.json            vocabulary cards
   packs/<setting>/lang/<lang>.json      titles, explainers, note labels, feature notes...
+  packs/<setting>/targets/<t>/          the same pack for learners of Japanese (ja) or Malay (ms):
+                                        story/*.ink, characters.json, ladders.json, minigames.json,
+                                        vocab.json, lang/en.json + lang/<support>.json
+  targets/<t>/<lang>.json               shared strings for that learnt language: feature labels with
+                                        examples in that language, explainer overrides, framework examples
 ```
 
 `npm run content` compiles every `.ink` file with inkjs's own compiler (free, runs at build time)
@@ -109,9 +114,28 @@ note's value). Aim for every episode to end on a concrete outcome: an agreed tim
 - **No fail state.** Wrong recall answers explain and divert back for another try.
 - Keep key choices (with ladders) to a few per scene: each needs all four bands written.
 
+## Learnt languages (English, Japanese, Malay)
+
+Each pack can exist once per learnt language. English lives at the pack root; Japanese and Malay live in
+`packs/<setting>/targets/ja/` and `targets/ms/`. Use the same episode and scene ids as `pack.json` (the
+scenarios are equivalent, localised to where that language is used), and the same tags and band rules.
+The build links them up and the student picks one in Settings ("I'm learning"). Notes:
+
+- Speakers: `Name: line` works for Malay; Japanese uses a full-width colon, `運転手：お待たせしました。`.
+  Every speaker needs an entry in that target's `characters.json`. `You: ...` stays as written in every language.
+- Minigame tiles are separated by spaces in every language. For Japanese, the tiles join without spaces for
+  display and speech, so write `北口 の タクシー乗り場 で 待って いただけますか？`.
+- Explanations are always English plus one support language: Malay for the Japanese version (`lang/ms.json`),
+  Japanese for the Malay version (`lang/ja.json`, with back-translations in `content/review/ja.backtranslation.json`
+  under `ms:<pack>`).
+- Ladder features can be any key in `content/lang/en/shared.json` or `content/targets/<t>/en.json`; the target file
+  also overrides the bracketed English examples so the "what this adds" notes show examples in the learnt language.
+- Malay: learner lines use standard Malay (Dewan Bahasa dan Pustaka spelling); other characters may use everyday
+  spoken forms (dah, kat, tak, boleh ... tak?) as long as an explainer points them out.
+
 ## Support languages (Japanese, Malay)
 
-Never put Japanese or Malay in `.ink` files. Support-language text lives only in `lang/` files
+Never put support-language text in English `.ink` files. Support-language text lives only in `lang/` files
 (`content/lang/<lang>/shared.json` and `content/packs/<pack>/lang/<lang>.json`). Framework example sentences
 (`framework.*.example`) stay in English: they are what students learn to say.
 

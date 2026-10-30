@@ -1,0 +1,70 @@
+{
+  "office_draft": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Tiada masalah.",
+        "role": "opener"
+      },
+      {
+        "text": "Boleh hantar draf hari ini,",
+        "role": "request"
+      },
+      {
+        "text": "dan angka muktamad",
+        "role": "detail"
+      },
+      {
+        "text": "selepas disahkan?",
+        "role": "condition"
+      }
+    ],
+    "distractors": [
+      "boleh tak?",
+      "semalam,"
+    ]
+  },
+  "office_words": {
+    "type": "vocab_quiz",
+    "words": [
+      "tarikh akhir",
+      "draf",
+      "maklumkan"
+    ],
+    "count": 3
+  },
+  "office_decline": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Maaf, hari Jumaat saya tidak boleh,",
+        "role": "opener"
+      },
+      {
+        "text": "saya ada tarikh akhir pukul 4.",
+        "role": "reason"
+      },
+      {
+        "text": "Bolehkah Aisyah",
+        "role": "request"
+      },
+      {
+        "text": "tolong gantikan saya?",
+        "role": "detail"
+      }
+    ],
+    "distractors": [
+      "tak naklah,",
+      "boleh ke tak?"
+    ]
+  },
+  "office_words2": {
+    "type": "vocab_quiz",
+    "words": [
+      "minta tolong",
+      "notis",
+      "luar kawasan"
+    ],
+    "count": 3
+  }
+}

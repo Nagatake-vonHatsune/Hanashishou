@@ -2,11 +2,11 @@
 
 import { href, useProfile } from '../app/hooks';
 import { bi, fill, t, cl } from '../i18n';
-import { getProfile } from '../store';
-import { speak } from '../speech';
+import { say } from '../app/say';
 import { BilingualText } from '../nodes/BilingualText';
 import { Mascot } from '../mascot/Mascot';
 import type { LadderNeighbour } from '../evaluator';
+import { currentTarget } from '../store';
 
 export function Results({ id }: { id: string }) {
   const profile = useProfile();
@@ -22,7 +22,7 @@ export function Results({ id }: { id: string }) {
   const lang = profile.settings.supportLang;
   const band = (b: number) => cl(`band.${b}`);
   const save = profile.save;
-  const canContinue = result.endedEarly && save && save.packId === result.packId && save.episodeId === result.episodeId;
+  const canContinue = result.endedEarly && save && (save.target ?? 'en') === currentTarget() && save.packId === result.packId && save.episodeId === result.episodeId;
   const next = result.nextStep;
 
   return (
@@ -96,8 +96,8 @@ export function Results({ id }: { id: string }) {
                   <div class="muted small">🗣️ {t('results.practiseSaying')}</div>
                   <p class="practise-text">“{next.practise}”</p>
                   <div class="row">
-                    <button type="button" class="btn small" onClick={() => speak(next.practise!, { voiceURI: getProfile().settings.voiceURI, rate: getProfile().settings.rate })}>🔊 {t('speak.hear')}</button>
-                    <button type="button" class="btn small" onClick={() => speak(next.practise!, { voiceURI: getProfile().settings.voiceURI, rate: getProfile().settings.rate, slow: true })}>🐢 {t('speech.slow')}</button>
+                    <button type="button" class="btn small" onClick={() => say(next.practise!)}>🔊 {t('speak.hear')}</button>
+                    <button type="button" class="btn small" onClick={() => say(next.practise!, true)}>🐢 {t('speech.slow')}</button>
                   </div>
                 </div>
               )}

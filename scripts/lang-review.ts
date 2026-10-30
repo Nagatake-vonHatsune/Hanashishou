@@ -34,5 +34,44 @@ for (const [name, enPath, tPath] of sections) {
   }
   md += '\n';
 }
+// ---------- Japanese and Malay as the learnt language ----------
+// Story text in these versions is written in the learnt language (content/packs/<pack>/targets/<lang>/story/*.ink)
+// and needs a native-speaker read-through; the tables below cover the explanation strings and the model sentences.
+const LEARNT: Record<string, { name: string; note: string }> = {
+  ja: { name: 'Japanese', note: 'Localised to Japan (station exits, ramen shop, Japanese office, マンション, 内科 and 薬局, phone-number readings).' },
+  ms: { name: 'Malay', note: 'Set in Malaysia. Learner lines are standard Malay following Dewan Bahasa dan Pustaka spelling; other characters use everyday spoken Malay, which the explainers point out. Kamus Dewan / PRPM could not be consulted from the build environment, so every Malay line needs a native check.' },
+};
+const LANG_NAMES: Record<string, string> = { en: 'English', ja: '日本語', ms: 'Bahasa Melayu' };
+for (const target of fs.existsSync(path.join(C, 'targets')) ? fs.readdirSync(path.join(C, 'targets')).sort() : []) {
+  const info = LEARNT[target] ?? { name: target, note: '' };
+  const support = langs.filter((l) => l !== target);
+  const head = (cols: string[]) => `| Key | English | ${cols.join(' | ')} |\n|---|---|${cols.map(() => '---').join('|')}|\n`;
+  const cols = support.flatMap((l) => (l === 'ja' ? [LANG_NAMES.ja, 'JA → EN'] : [LANG_NAMES[l]]));
+  md += `# Learning ${info.name}\n\n${info.note}\n\n`;
+  md += `## ${target}: shared strings\n\n${head(cols)}`;
+  const tShared = Object.fromEntries(['en', ...support].map((l) => [l, read(path.join(C, 'targets', target, `${l}.json`))]));
+  for (const [k, v] of Object.entries(tShared.en)) {
+    if (/^framework\..+\.example$/.test(k)) continue;
+    md += `| \`${k}\` | ${cell(v)} | ${support.map((l) => (l === 'ja' ? `${cell(tShared.ja?.[k])} | ${cell(back[`${target}:shared`]?.[k])}` : cell(tShared[l]?.[k]))).join(' | ')} |\n`;
+  }
+  md += `\nFramework examples (in ${info.name}):\n\n`;
+  for (const [k, v] of Object.entries(tShared.en)) if (/^framework\..+\.example$/.test(k)) md += `- \`${k.split('.')[1]}\`: ${v}\n`;
+  md += '\n';
+  for (const p of fs.readdirSync(path.join(C, 'packs')).sort()) {
+    const dir = path.join(C, 'packs', p, 'targets', target);
+    if (!fs.existsSync(dir)) continue;
+    const en = read(path.join(dir, 'lang', 'en.json'));
+    const tr = Object.fromEntries(support.map((l) => [l, read(path.join(dir, 'lang', `${l}.json`))]));
+    md += `## ${target}: ${p}\n\nStories: ${fs.readdirSync(path.join(dir, 'story')).map((f) => `\`content/packs/${p}/targets/${target}/story/${f}\``).join(', ')}\n\n${head(cols)}`;
+    for (const [k, v] of Object.entries(en)) {
+      md += `| \`${k}\` | ${cell(v)} | ${support.map((l) => (l === 'ja' ? `${cell(tr.ja?.[k])} | ${cell(back[`${target}:${p}`]?.[k])}` : cell(tr[l]?.[k]))).join(' | ')} |\n`;
+    }
+    const ladders = JSON.parse(fs.readFileSync(path.join(dir, 'ladders.json'), 'utf8')) as Record<string, Record<string, { text: string }>>;
+    md += `\nModel sentences by band (${info.name}):\n\n| Ladder | Band 1 | Band 2 | Band 3 | Band 4 |\n|---|---|---|---|---|\n`;
+    for (const [k, l] of Object.entries(ladders)) md += `| \`${k}\` | ${['1', '2', '3', '4'].map((b) => cell(l[b]?.text)).join(' | ')} |\n`;
+    md += '\n';
+  }
+}
+
 fs.writeFileSync(path.join(ROOT, 'docs', 'translation-review.md'), md);
 console.log('Wrote docs/translation-review.md');

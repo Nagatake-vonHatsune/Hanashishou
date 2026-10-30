@@ -1,0 +1,45 @@
+{
+  "condo_decline": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "あいにく",
+        "role": "opener"
+      },
+      {
+        "text": "その時間は仕事なんです。",
+        "role": "reason"
+      },
+      {
+        "text": "代わりに土曜日の午前中に",
+        "role": "time"
+      },
+      {
+        "text": "来ていただくことは可能でしょうか。",
+        "role": "request"
+      }
+    ],
+    "distractors": [
+      "来てください。",
+      "だめですか？"
+    ]
+  },
+  "condo_words": {
+    "type": "vocab_quiz",
+    "words": [
+      "水漏れ",
+      "業者",
+      "控える"
+    ],
+    "count": 3
+  },
+  "condo_words2": {
+    "type": "vocab_quiz",
+    "words": [
+      "隣",
+      "リフォーム",
+      "遠慮"
+    ],
+    "count": 3
+  }
+}

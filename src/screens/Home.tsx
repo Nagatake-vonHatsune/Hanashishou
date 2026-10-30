@@ -4,16 +4,18 @@ import { loadIndex } from '../content/loader';
 import { t, cl } from '../i18n';
 import { Mascot } from '../mascot/Mascot';
 import { dueToday } from '../vocab/quiz';
-import { update, SUPPORT_LANGS } from '../store';
+import { deckFor } from '../vocab/deck';
+import { currentTarget, update, SUPPORT_LANGS } from '../store';
 import type { ContentIndex } from '../content/types';
 
 export function Home() {
   const profile = useProfile();
   const [index, setIndex] = useState<ContentIndex | null>(null);
   useEffect(() => void loadIndex().then(setIndex), []);
-  const save = profile.save;
+  const save = profile.save && (profile.save.target ?? 'en') === currentTarget() ? profile.save : null;
   const firstEpisode = index?.packs.flatMap((p) => p.chapters.flatMap((c) => c.episodes.map((e) => ({ packId: p.id, e }))))[0];
-  const deckSize = Object.keys(profile.vocab).length;
+  const myDeck = deckFor(profile.vocab);
+  const deckSize = Object.keys(myDeck).length;
 
   return (
     <div class="screen home">
@@ -42,7 +44,7 @@ export function Home() {
         <a class="btn wide" href={href.browse()}>📚 {t('home.browse')}</a>
         <a class="btn wide" href={href.random()} data-testid="home-random">🎲 {t('home.random')}</a>
         <a class="btn wide" href={href.vocab()} data-testid="home-vocab">
-          🃏 {t('home.vocab')} <span class="sub">{t('home.vocab.count', { n: deckSize, due: dueToday(profile.vocab) })}</span>
+          🃏 {t('home.vocab')} <span class="sub">{t('home.vocab.count', { n: deckSize, due: dueToday(myDeck) })}</span>
         </a>
         <a class="btn wide" href={href.frameworks()} data-testid="home-frameworks">🧩 {t('home.frameworks')}</a>
         <a class="btn wide" href={href.level()}>📈 {t('home.level')} <span class="sub">{cl(`band.${profile.level.band}`)}</span></a>

@@ -10,15 +10,11 @@ import { NotepadPanel } from '../notepad/NotepadPanel';
 import { getProfile, update } from '../store';
 import { OptionRows } from '../app/OptionRows';
 import { TIMER_SECONDS } from '../app/options';
-import { chooseVoice, speak } from '../speech';
+import { say, currentVoice } from '../app/say';
 import { useVoices } from '../speech/useVoices';
 
 type PlayRoute = Extract<Route, { name: 'play' }>;
 
-function say(text: string, slow = false) {
-  const { voiceURI, rate } = getProfile().settings;
-  speak(text, { voiceURI, rate, slow });
-}
 
 export function Play({ route }: { route: PlayRoute }) {
   const profile = useProfile();
@@ -45,7 +41,7 @@ export function Play({ route }: { route: PlayRoute }) {
           pack,
           packId: route.packId,
           episode,
-          storyJson: pack.stories[episode.story].en,
+          storyJson: pack.stories[episode.story][pack.target],
           say: (text) => {
             if (getProfile().settings.autoRead) say(text);
           },
@@ -59,7 +55,7 @@ export function Play({ route }: { route: PlayRoute }) {
           p.prepareScene(i);
         }
         if (cancelled) return;
-        setCtxBase({ packId: route.packId, pack, index, characters: packMeta.characters });
+        setCtxBase({ packId: route.packId, pack, index, characters: pack.characters });
         setPlayer(p);
       } catch (e) {
         if (!cancelled) setError((e as Error).message);
@@ -77,7 +73,7 @@ export function Play({ route }: { route: PlayRoute }) {
   }, [itemCount, interactionKind]);
 
   const { settings } = profile;
-  const canSpeak = !!chooseVoice(settings.voiceURI);
+  const canSpeak = !!currentVoice();
   const ctx = useMemo<PlayContextValue | null>(
     () =>
       ctxBase

@@ -1,0 +1,172 @@
+{
+  "ask_clarify": {
+    "1": {
+      "text": "すみません。もう一度お願いします。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "すみません、もう一度言っていただけますか。",
+      "features": [
+        "te_itadakemasu"
+      ]
+    },
+    "3": {
+      "text": "すみません、よく聞き取れませんでした。症状を書く紙、ということですか。",
+      "features": [
+        "admits_missing",
+        "checks_guess"
+      ]
+    },
+    "4": {
+      "text": "すみません、「問診票」という言葉になじみがなくて。症状やアレルギーを書く用紙のことでしょうか。",
+      "features": [
+        "explains_why",
+        "checks_guess",
+        "open_ending"
+      ]
+    }
+  },
+  "describe_symptoms": {
+    "1": {
+      "text": "熱があります。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "昨日から熱があって、のどが痛いです。",
+      "features": [
+        "duration",
+        "adds_symptom"
+      ]
+    },
+    "3": {
+      "text": "昨日から熱があって、特に飲み込むときに、のどがかなり痛いです。",
+      "features": [
+        "adds_detail"
+      ]
+    },
+    "4": {
+      "text": "昨日から熱が続いていて、飲み込むときにのどがとても痛みます。それに、体がだるいです。",
+      "features": [
+        "natural_idiom",
+        "adds_symptom"
+      ]
+    }
+  },
+  "ask_mc": {
+    "1": {
+      "text": "はい。診断書、お願いします。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "はい、今日の分の診断書をお願いできますか。",
+      "features": [
+        "softer_modal",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "はい、お願いします。今日の分の診断書をいただけますか。この状態では仕事ができそうにないので。",
+      "features": [
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "もし可能でしたら、今日と明日の分の診断書をお願いできますか。同僚にうつしたくないので。",
+      "features": [
+        "conditional_softener",
+        "considers_others"
+      ]
+    }
+  },
+  "confirm_instructions": {
+    "1": {
+      "text": "はい。1日3回、食後、全部飲みます。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "1回1錠を1日3回、食後に飲んで、全部飲みきるんですね。",
+      "features": [
+        "tag_check"
+      ]
+    },
+    "3": {
+      "text": "確認ですが、抗生物質は1日3回食後に1錠ずつで、最後まで飲みきる、ということですね。",
+      "features": [
+        "check_opener",
+        "precise_noun"
+      ]
+    },
+    "4": {
+      "text": "念のため確認させてください。抗生物質は1日3回、食後に1錠ずつ、最後まで飲みきる。解熱剤はつらいときだけ、1日4回まで、ということでよろしいですか。",
+      "features": [
+        "full_summary",
+        "adds_second_point"
+      ]
+    }
+  },
+  "book_appt": {
+    "1": {
+      "text": "歯医者さんに診てもらいたいです。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "すみません、予約をお願いしたいんですが。",
+      "features": [
+        "polite_opener",
+        "open_ending"
+      ]
+    },
+    "3": {
+      "text": "検診とクリーニングの予約をお願いしたいんですが。",
+      "features": [
+        "precise_noun"
+      ]
+    },
+    "4": {
+      "text": "検診と歯のクリーニングの予約をお願いできますか。1週間ほど前から、歯が少ししみるんです。",
+      "features": [
+        "adds_detail",
+        "duration"
+      ]
+    }
+  },
+  "reschedule": {
+    "1": {
+      "text": "火曜日は行けません。変えられますか。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "すみません、火曜日は行けなくなりました。予約を変更できますか。",
+      "features": [
+        "apology_opener",
+        "direct_request"
+      ]
+    },
+    "3": {
+      "text": "申し訳ありません、火曜日に急な用事が入ってしまいました。週の後半に変更していただくことはできますか。",
+      "features": [
+        "gives_reason",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "あいにく火曜日に予定が入ってしまいまして。木曜日か金曜日、できれば午前中に変更していただくことは可能でしょうか。",
+      "features": [
+        "softened_refusal",
+        "specifies_time"
+      ]
+    }
+  }
+}

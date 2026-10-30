@@ -2,14 +2,15 @@
 
 import { useMemo, useState } from 'preact/hooks';
 import { t } from '../../i18n';
-import { words } from '../../notepad';
+import { plain, tiles as splitTiles } from '../../i18n/text';
 import { BilingualText } from '../../nodes/BilingualText';
 import { builderScore, expectedNext, makeTiles } from './logic';
 import type { MinigameModule, MinigameProps, Mistake } from '../types';
 import type { SentenceBuilderData } from '../../content/types';
 
 function SentenceBuilder({ data, hint, onDone, say }: MinigameProps<SentenceBuilderData>) {
-  const target = useMemo(() => words(data.target), [data.target]);
+  const target = useMemo(() => splitTiles(data.target), [data.target]);
+  const spoken = plain(data.target);
   const tiles = useMemo(() => makeTiles(data.target, data.distractors), [data.target, data.distractors]);
   const [placed, setPlaced] = useState<number[]>([]); // tile ids in the order they were placed
   const [mistakes, setMistakes] = useState<Mistake[]>([]);
@@ -23,7 +24,7 @@ function SentenceBuilder({ data, hint, onDone, say }: MinigameProps<SentenceBuil
     if (text === expected) {
       const next = [...placed, id];
       setPlaced(next);
-      if (next.length === target.length) say(data.target);
+      if (next.length === target.length) say(spoken);
     } else {
       setMistakes((m) => [...m, { expected, got: text }]);
       setShake(id);
@@ -70,8 +71,8 @@ function SentenceBuilder({ data, hint, onDone, say }: MinigameProps<SentenceBuil
         <div class="game-done">
           <p>{mistakes.length ? t('game.done.mistakes', { n: mistakes.length }) : t('game.done.perfect')}</p>
           <div class="row">
-            <button type="button" class="btn ghost" onClick={() => say(data.target)}>🔊 {t('speech.replay')}</button>
-            <button type="button" class="btn ghost" onClick={() => say(data.target, true)}>🐢 {t('speech.slow')}</button>
+            <button type="button" class="btn ghost" onClick={() => say(spoken)}>🔊 {t('speech.replay')}</button>
+            <button type="button" class="btn ghost" onClick={() => say(spoken, true)}>🐢 {t('speech.slow')}</button>
             <button type="button" class="btn primary" onClick={() => onDone({ score: builderScore(target.length, mistakes.length), mistakes })}>
               {t('common.continue')}
             </button>

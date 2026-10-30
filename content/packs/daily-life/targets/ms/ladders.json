@@ -1,0 +1,149 @@
+{
+  "tell_location": {
+    "1": {
+      "text": "Saya di Pintu A.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Maaf, saya di Pintu A, bukan Pintu B.",
+      "features": [
+        "apology_opener",
+        "contrast"
+      ]
+    },
+    "3": {
+      "text": "Rasanya saya di pintu masuk yang satu lagi, Pintu A, sebelah bank.",
+      "features": [
+        "hedge",
+        "landmark"
+      ]
+    },
+    "4": {
+      "text": "Maaf, nampaknya kita di pintu masuk yang berlainan. Saya di Pintu A, betul-betul di sebelah bank.",
+      "features": [
+        "shared_framing",
+        "precise_landmark"
+      ]
+    }
+  },
+  "meeting_point": {
+    "1": {
+      "text": "Saya jalan ke Pintu B.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Tidak mengapa, saya jalan ke Pintu B. Boleh tunggu di sana?",
+      "features": [
+        "reassurance",
+        "direct_request"
+      ]
+    },
+    "3": {
+      "text": "Tiada masalah, saya jalan ke Pintu B. Boleh tolong tunggu dekat tempat menunggu teksi?",
+      "features": [
+        "polite_request",
+        "landmark"
+      ]
+    },
+    "4": {
+      "text": "Baiklah, saya datang ke Pintu B. Kalau encik tidak keberatan, tunggu di tempat menunggu teksi, ya? Saya sampai dalam tiga minit.",
+      "features": [
+        "indirect_request",
+        "address_term",
+        "time_estimate"
+      ]
+    }
+  },
+  "apologise_thank": {
+    "1": {
+      "text": "Maaf. Terima kasih.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Maaf kerana lambat. Terima kasih kerana datang.",
+      "features": [
+        "reason_phrase"
+      ]
+    },
+    "3": {
+      "text": "Maaf atas salah faham tadi, dan terima kasih kerana menunggu.",
+      "features": [
+        "precise_noun",
+        "linked_clauses"
+      ]
+    },
+    "4": {
+      "text": "Maaf atas salah faham tentang pintu tadi. Saya sangat menghargai encik sudi menunggu.",
+      "features": [
+        "precise_detail",
+        "appreciation_verb",
+        "address_term"
+      ]
+    }
+  },
+  "order_food": {
+    "1": {
+      "text": "Roti canai dan teh tarik.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Saya hendak roti canai satu dan teh tarik satu.",
+      "features": [
+        "polite_opener",
+        "standard_form"
+      ]
+    },
+    "3": {
+      "text": "Boleh saya dapatkan roti canai satu dengan kuah dal, dan teh tarik satu, kurang manis?",
+      "features": [
+        "polite_request",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "Saya ambil roti canai satu, kuah dal asing, dan teh tarik satu, kurang manis, ya.",
+      "features": [
+        "natural_idiom",
+        "precise_detail"
+      ]
+    }
+  },
+  "fix_order": {
+    "1": {
+      "text": "Ini salah. Saya pesan teh tarik.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Maaf, rasanya ini teh O. Saya pesan teh tarik.",
+      "features": [
+        "apology_opener",
+        "hedge"
+      ]
+    },
+    "3": {
+      "text": "Maaf, rasanya pesanan saya tersilap. Saya pesan teh tarik, bukan teh O.",
+      "features": [
+        "hedge",
+        "precise_noun",
+        "contrast"
+      ]
+    },
+    "4": {
+      "text": "Maaf mengganggu, rasanya minuman ini untuk meja lain. Saya pesan teh tarik kurang manis.",
+      "features": [
+        "polite_opener",
+        "face_saving"
+      ]
+    }
+  }
+}

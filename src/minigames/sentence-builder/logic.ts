@@ -1,4 +1,4 @@
-import { words } from '../../notepad';
+import { tiles } from '../../i18n/text';
 
 export interface Tile {
   id: number;
@@ -18,7 +18,7 @@ export function shuffle<T>(items: T[], seed: number): T[] {
 }
 
 export function makeTiles(target: string, distractors: string[] = [], seed = target.length * 7919): Tile[] {
-  const all = [...words(target), ...distractors].map((text, id) => ({ id, text }));
+  const all = [...tiles(target), ...distractors].map((text, id) => ({ id, text }));
   return shuffle(all, seed);
 }
 

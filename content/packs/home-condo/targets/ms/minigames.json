@@ -1,0 +1,45 @@
+{
+  "condo_decline": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Maaf,",
+        "role": "opener"
+      },
+      {
+        "text": "saya berada di tempat kerja masa itu.",
+        "role": "reason"
+      },
+      {
+        "text": "Bolehkah juruteknik datang",
+        "role": "request"
+      },
+      {
+        "text": "pada pagi Sabtu?",
+        "role": "time"
+      }
+    ],
+    "distractors": [
+      "boleh ke tak?",
+      "awak mesti datang"
+    ]
+  },
+  "condo_words": {
+    "type": "vocab_quiz",
+    "words": [
+      "kebocoran",
+      "juruteknik",
+      "mengelak"
+    ],
+    "count": 3
+  },
+  "condo_words2": {
+    "type": "vocab_quiz",
+    "words": [
+      "jiran",
+      "ubah suai",
+      "ingatkan"
+    ],
+    "count": 3
+  }
+}

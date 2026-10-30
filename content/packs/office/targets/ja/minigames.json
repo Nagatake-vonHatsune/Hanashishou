@@ -1,0 +1,70 @@
+{
+  "office_draft": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "大丈夫です。",
+        "role": "opener"
+      },
+      {
+        "text": "今日は下書きを送っていただいて、",
+        "role": "request"
+      },
+      {
+        "text": "最終版は",
+        "role": "detail"
+      },
+      {
+        "text": "確定してからお願いできますか。",
+        "role": "condition"
+      }
+    ],
+    "distractors": [
+      "昨日までに、",
+      "できる？"
+    ]
+  },
+  "office_words": {
+    "type": "vocab_quiz",
+    "words": [
+      "締め切り",
+      "下書き",
+      "折り返し"
+    ],
+    "count": 3
+  },
+  "office_decline": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "申し訳ないんですが、金曜日は難しくて。",
+        "role": "opener"
+      },
+      {
+        "text": "4時締め切りの報告書があるんです。",
+        "role": "reason"
+      },
+      {
+        "text": "鈴木さんに",
+        "role": "request"
+      },
+      {
+        "text": "お願いできないでしょうか。",
+        "role": "detail"
+      }
+    ],
+    "distractors": [
+      "無理です。",
+      "考えておきます。"
+    ]
+  },
+  "office_words2": {
+    "type": "vocab_quiz",
+    "words": [
+      "出張",
+      "調整",
+      "お願い"
+    ],
+    "count": 3
+  }
+}

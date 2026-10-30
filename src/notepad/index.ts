@@ -37,7 +37,24 @@ export function highlight(text: string, values: string[]): Segment[] {
 
 export const normalise = (w: string) => w.toLowerCase().replace(/[^\p{L}\p{N}-]/gu, '');
 
-export const words = (text: string) => text.split(/\s+/).filter(Boolean);
+const CJK = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u;
+let jaSegmenter: Intl.Segmenter | null | undefined;
+
+/** Tappable words of a line. Japanese has no spaces, so it is split with Intl.Segmenter (punctuation stays
+ *  attached to the word before it); everything else splits on spaces. */
+export function words(text: string): string[] {
+  if (!CJK.test(text)) return text.split(/\s+/).filter(Boolean);
+  if (jaSegmenter === undefined) jaSegmenter = typeof Intl.Segmenter === 'function' ? new Intl.Segmenter('ja', { granularity: 'word' }) : null;
+  if (!jaSegmenter) return text.split(/\s+/).filter(Boolean);
+  const out: string[] = [];
+  for (const s of jaSegmenter.segment(text)) {
+    const seg = s.segment.trim();
+    if (!seg) continue;
+    if (!s.isWordLike && out.length) out[out.length - 1] += seg;
+    else out.push(seg);
+  }
+  return out;
+}
 
 export interface RecallCheck {
   hits: Note[];

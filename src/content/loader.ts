@@ -1,5 +1,7 @@
 // Content packs: fetched on demand from /content/ (precached by the service worker, so this works offline).
+// Packs and their strings are per target language (the language being learnt): /content/<target>/...
 
+import { currentTarget } from '../store';
 import type { ContentIndex, PackData, Strings } from './types';
 
 const base = import.meta.env.BASE_URL + 'content/';
@@ -18,8 +20,11 @@ function fetchJson<T>(path: string): Promise<T> {
   return cache.get(path) as Promise<T>;
 }
 
-export const loadIndex = () => fetchJson<ContentIndex>('index.json');
-export const loadPack = (packId: string) => fetchJson<PackData>(`packs/${packId}.json`);
-export const loadPackStrings = (packId: string, lang: string) =>
-  fetchJson<Strings>(`packs/${packId}.${lang}.json`).catch(() => ({}) as Strings);
-export const loadSharedStrings = (lang: string) => fetchJson<Strings>(`shared.${lang}.json`).catch(() => ({}) as Strings);
+/** The content index, with `packs` set to the packs available for the language being learnt. */
+export const loadIndex = (target: string = currentTarget()) =>
+  fetchJson<ContentIndex>('index.json').then((i) => ({ ...i, packs: i.byTarget[target]?.packs ?? [] }));
+export const loadPack = (packId: string, target: string = currentTarget()) => fetchJson<PackData>(`${target}/packs/${packId}.json`);
+export const loadPackStrings = (packId: string, lang: string, target: string = currentTarget()) =>
+  fetchJson<Strings>(`${target}/packs/${packId}.${lang}.json`).catch(() => ({}) as Strings);
+export const loadSharedStrings = (lang: string, target: string = currentTarget()) =>
+  fetchJson<Strings>(`${target}/shared.${lang}.json`).catch(() => ({}) as Strings);

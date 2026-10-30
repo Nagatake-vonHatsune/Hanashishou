@@ -2,7 +2,7 @@
 // and above, and a next step. Honest about what it measures: chosen and recognised sentences, not speech.
 
 import { clampBand, type Signal } from '../level';
-import type { Band, ContentIndex, Ladder, LadderStep } from '../content/types';
+import type { Band, ContentIndex, Ladder, LadderStep, TargetLang } from '../content/types';
 
 export interface SessionPick {
   sceneId: string;
@@ -47,6 +47,7 @@ export interface SceneRef {
 
 export interface EvalResult {
   id: string;
+  target?: TargetLang; // absent in results from before target languages (= 'en')
   packId: string;
   episodeId: string;
   at: number;
