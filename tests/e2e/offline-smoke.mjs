@@ -1,0 +1,161 @@
+// Offline smoke test: build output served locally; first visit online installs the service worker, then the
+// browser goes offline (airplane mode) and the whole Grab episode is played through to the Evaluator.
+// Usage: npm run build && npm run test:e2e        (screenshots in test-results/)
+
+import { createRequire } from 'node:module';
+import { spawn } from 'node:child_process';
+import fs from 'node:fs';
+
+const { chromium, devices } = createRequire(import.meta.url)('playwright');
+const PORT = 4179;
+const URL = `http://localhost:${PORT}/`;
+fs.mkdirSync('test-results', { recursive: true });
+
+const server = spawn(process.execPath, ['node_modules/vite/bin/vite.js', 'preview', '--port', String(PORT), '--strictPort'], { stdio: 'pipe' });
+await new Promise((resolve, reject) => {
+  server.stdout.on('data', (d) => String(d).includes(String(PORT)) && resolve());
+  server.on('exit', (code) => reject(new Error(`preview exited ${code}`)));
+  setTimeout(() => reject(new Error('preview did not start')), 20000);
+});
+
+const browser = await chromium.launch();
+let failed = false;
+let page;
+try {
+  const context = await browser.newContext({ ...devices['iPhone 13'], defaultBrowserType: undefined });
+  page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+
+  // 1. First visit online: install the service worker and wait until it controls the page.
+  await page.goto(URL);
+  await page.evaluate(() => navigator.serviceWorker.ready);
+  await page.reload();
+  await page.waitForFunction(() => !!navigator.serviceWorker.controller);
+  await page.screenshot({ path: 'test-results/01-onboarding.png' });
+
+  // 2. Airplane mode.
+  await context.setOffline(true);
+  const online = [];
+  page.on('requestfailed', (r) => online.push(r.url()));
+  await page.reload();
+  await page.getByTestId('onboarding-done').click();
+  await page.screenshot({ path: 'test-results/02-home.png' });
+
+  // 3. Play every episode offline: always take the first option; wrong options are once-only, so loops resolve.
+  const shot = async (name) => page.screenshot({ path: `test-results/${name}.png` });
+  const tryClick = async (sel) => {
+    const el = page.locator(sel).first();
+    if (await el.isVisible().catch(() => false)) {
+      await el.click();
+      return true;
+    }
+    return false;
+  };
+  const taken = new Set();
+  async function playEpisode(packId, episodeId) {
+    await page.evaluate((h) => (location.hash = h), `#/play/${packId}/${episodeId}`);
+    let tileTry = 0;
+    for (let i = 0; i < 400; i++) {
+      if (await tryClick('[data-testid=continue]')) continue;
+      if (await tryClick('[data-testid=rate]')) continue;
+      if (await tryClick('[data-testid=next-scene]')) continue;
+      if (await tryClick('[data-testid=finish]')) break;
+      if (await page.locator('.choice').first().isVisible().catch(() => false)) {
+        if (!taken.has(`choices-${packId}`)) { taken.add(`choices-${packId}`); await shot(`03-choices-${packId}`); }
+        await page.locator('.choice').first().click();
+        continue;
+      }
+      const quiz = page.locator('.quiz-option:not([disabled])');
+      if (await quiz.count()) {
+        if (!taken.has('quiz')) { taken.add('quiz'); await shot('04-vocab-quiz-in-scene'); }
+        await quiz.first().click();
+        await page.getByTestId('quiz-next').click();
+        continue;
+      }
+      const tiles = page.locator('.tile:not(.used)');
+      if (await tiles.count()) {
+        const kind = (await page.locator('.phrase-fit').count()) ? 'phrase-fit' : 'sentence-builder';
+        if (!taken.has(kind)) { taken.add(kind); await shot(`04-${kind}`); }
+        await tiles.nth(tileTry++ % (await tiles.count())).click({ timeout: 3000 });
+        await page.waitForTimeout(30);
+        continue;
+      }
+      if (await tryClick('.game-done .btn.primary')) continue;
+      await page.waitForTimeout(100);
+    }
+    await page.getByTestId('evaluator').waitFor({ timeout: 5000 });
+    const text = (await page.getByTestId('evaluator').innerText()).toLowerCase();
+    for (const expected of ['this session', 'your overall level', "can't hear you", 'sentences at your level', 'next step']) {
+      if (!text.includes(expected)) throw new Error(`${episodeId}: Evaluator is missing "${expected}"`);
+    }
+    console.log(`  ✓ ${packId}/${episodeId} played offline to the Evaluator`);
+  }
+  await page.getByTestId('start-first').waitFor();
+  const index = await page.evaluate(() => fetch('/content/index.json').then((r) => r.json()));
+  const episodes = index.packs.flatMap((p) => p.chapters.flatMap((c) => c.episodes.map((e) => [p.id, e.id])));
+  if (episodes.length < 3) throw new Error(`expected 3-4 sample episodes, found ${episodes.length}`);
+  for (const [packId, episodeId] of episodes) await playEpisode(packId, episodeId);
+  await page.screenshot({ path: 'test-results/05-evaluator.png', fullPage: true });
+
+  // 4. Vocabulary Trainer: words were added from play; run a review.
+  await page.evaluate(() => (location.hash = '#/vocab'));
+  await page.getByTestId('vocab-due').waitFor();
+  await shot('06-vocab-home');
+  await page.getByTestId('vocab-start').click();
+  for (let i = 0; i < 40; i++) {
+    const opt = page.locator('.quiz-option:not([disabled])');
+    if (!(await opt.count())) break;
+    await opt.first().click();
+    if (i === 0) await shot('07-vocab-quiz');
+    await page.getByTestId('quiz-next').click();
+  }
+  await page.getByText(/correct$/).first().waitFor({ timeout: 5000 });
+  console.log('  ✓ vocabulary review completed offline');
+
+  // 5. Random picker and Framework Library.
+  await page.evaluate(() => (location.hash = '#/random'));
+  await page.getByTestId('random-pick').waitFor();
+  await shot('08-random');
+  await page.evaluate(() => (location.hash = '#/frameworks'));
+  await page.getByTestId('framework').first().waitFor();
+  await page.screenshot({ path: 'test-results/09-frameworks.png', fullPage: true });
+  const locked = await page.locator('.framework.locked').count();
+  if (locked) throw new Error(`${locked} framework(s) still locked after playing every episode`);
+  console.log('  ✓ Random picker and Framework Library work offline (all frameworks collected)');
+
+  // 6. Notepad recall mode: tap the key words in a line, then check against the script's key points.
+  await page.evaluate(() => (location.hash = '#/settings'));
+  await page.getByRole('button', { name: 'Recall', exact: true }).click();
+  await page.evaluate(() => (location.hash = '#/play/daily-life/grab_pickup?scene=s1_where_are_you'));
+  for (let i = 0; i < 10 && !(await page.locator('.recall-words').count()); i++) {
+    if (!(await tryClick('[data-testid=continue]'))) await tryClick('.choice');
+  }
+  await page.locator('.recall-words .word', { hasText: 'Gate' }).first().click();
+  await page.locator('.recall-words .word', { hasText: /^B$/ }).first().click();
+  await page.locator('.recall-words .btn').first().click();
+  await page.locator('.recall-feedback').first().waitFor();
+  await shot('10-notepad-recall');
+  console.log('  ✓ notepad recall mode checks tapped words');
+
+  // 7. Reset progress clears saves, level history and the deck.
+  await page.evaluate(() => (location.hash = '#/settings'));
+  await page.getByRole('button', { name: 'Reset progress' }).click();
+  await page.getByRole('button', { name: 'Yes, delete everything' }).click();
+  await page.evaluate(() => (location.hash = '#/'));
+  await page.getByTestId('onboarding-done').click();
+  await page.getByTestId('start-first').waitFor();
+  if (await page.getByTestId('continue-save').count()) throw new Error('save survived reset');
+  console.log('  ✓ reset progress clears everything');
+  if (errors.length) throw new Error(`Page errors: ${errors.join('; ')}`);
+  console.log('✓ Offline smoke test passed: everything above ran in airplane mode.');
+  if (online.length) console.log(`  (${online.length} request(s) failed offline: ${[...new Set(online)].join(', ')})`);
+} catch (e) {
+  failed = true;
+  console.error('✗ Offline smoke test failed:', e.message);
+  await page?.screenshot({ path: 'test-results/failure.png', fullPage: true }).catch(() => {});
+} finally {
+  await browser.close();
+  server.kill();
+}
+process.exit(failed ? 1 : 0);

@@ -1,0 +1,724 @@
+{
+  "fever": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "temperature",
+      "high temperature"
+    ],
+    "antonyms": [],
+    "notes": {
+      "temperature": "\"I have a temperature\" also means a fever"
+    },
+    "collocations": [
+      "have a fever",
+      "run a fever",
+      "a high fever"
+    ],
+    "examples": {
+      "1": "I have a fever.",
+      "4": "I've been running a fever since yesterday."
+    },
+    "gap": {
+      "sentence": "I've had a ___ since yesterday: 38.5 degrees.",
+      "distractors": [
+        "fewer",
+        "flavour"
+      ],
+      "why": "\"Fever\" and \"fewer\" sound similar; \"fewer\" means \"not as many\"."
+    }
+  },
+  "sore throat": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "throat pain"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "have a sore throat",
+      "a bad sore throat"
+    ],
+    "examples": {
+      "2": "I have a sore throat.",
+      "3": "My throat's quite sore, especially when I swallow."
+    },
+    "gap": {
+      "sentence": "It hurts when I swallow. I think I have a ___.",
+      "distractors": [
+        "sour throat",
+        "sore tooth"
+      ],
+      "why": "\"Sore\" means painful. (\"Sour\" is a taste, like lemon.)"
+    }
+  },
+  "swallow": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "gulp"
+    ],
+    "antonyms": [],
+    "notes": {
+      "gulp": "swallow quickly, in big amounts"
+    },
+    "collocations": [
+      "hard to swallow",
+      "swallow a tablet",
+      "when I swallow"
+    ],
+    "examples": {
+      "2": "It hurts when I swallow.",
+      "3": "Swallow the tablet with water."
+    },
+    "gap": {
+      "sentence": "My throat hurts when I ___.",
+      "distractors": [
+        "follow",
+        "shallow"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "I swallowed my throat.",
+        "Please swallow at the tablet."
+      ],
+      "why": "You swallow food, drink or a tablet: \"swallow the tablet\"."
+    }
+  },
+  "cough": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "a dry cough",
+      "a bad cough",
+      "cough at night"
+    ],
+    "examples": {
+      "1": "I have a cough.",
+      "3": "I only cough at night."
+    },
+    "gap": {
+      "sentence": "Any ___? Or just the fever?",
+      "distractors": [
+        "cost",
+        "couch"
+      ]
+    }
+  },
+  "tired": {
+    "band": 1,
+    "pos": "adjective",
+    "synonyms": [
+      "exhausted",
+      "sleepy"
+    ],
+    "antonyms": [
+      "energetic",
+      "rested"
+    ],
+    "notes": {
+      "exhausted": "very tired"
+    },
+    "collocations": [
+      "feel tired",
+      "very tired",
+      "tired of"
+    ],
+    "examples": {
+      "1": "I feel tired.",
+      "4": "I also feel quite tired."
+    },
+    "gap": {
+      "sentence": "I've slept all day, but I still feel ___.",
+      "distractors": [
+        "tiring",
+        "tyre"
+      ],
+      "why": "People feel \"tired\"; things that make you tired are \"tiring\"."
+    },
+    "opposite": {
+      "sentence": "I feel really tired today.",
+      "answer": "I feel full of energy today.",
+      "distractors": [
+        "I feel exhausted today.",
+        "I feel sleepy today."
+      ]
+    }
+  },
+  "allergy": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "sensitivity"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "an allergy to",
+      "a food allergy",
+      "any allergies"
+    ],
+    "examples": {
+      "2": "I have an allergy to peanuts.",
+      "3": "Any allergy to medicine?"
+    },
+    "gap": {
+      "sentence": "Do you have any ___ to medicine?",
+      "distractors": [
+        "energy",
+        "allergic"
+      ],
+      "why": "\"Allergy\" is the noun; \"allergic\" is the adjective: \"I'm allergic to penicillin.\""
+    },
+    "usage": {
+      "wrong": [
+        "I am allergy to peanuts.",
+        "I have allergic of medicine."
+      ],
+      "why": "Say \"I'm allergic to ...\" or \"I have an allergy to ...\"."
+    }
+  },
+  "infection": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "a throat infection",
+      "an ear infection",
+      "treat an infection"
+    ],
+    "examples": {
+      "2": "I have an infection.",
+      "3": "Looks like a throat infection."
+    },
+    "gap": {
+      "sentence": "Your throat is red. Looks like an ___.",
+      "distractors": [
+        "injection",
+        "inspection"
+      ],
+      "why": "An \"infection\" is an illness. An \"injection\" is medicine given with a needle; an \"inspection\" is a check."
+    }
+  },
+  "antibiotics": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "a course of antibiotics",
+      "take antibiotics",
+      "prescribe antibiotics"
+    ],
+    "examples": {
+      "3": "I'll give you some antibiotics.",
+      "4": "Antibiotics treat infections caused by bacteria; they don't work on viruses."
+    },
+    "gap": {
+      "sentence": "The doctor gave me ___ for my throat infection.",
+      "distractors": [
+        "antibodies",
+        "anti-aging"
+      ]
+    }
+  },
+  "tablet": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "pill"
+    ],
+    "antonyms": [],
+    "notes": {
+      "pill": "more informal"
+    },
+    "collocations": [
+      "take a tablet",
+      "one tablet",
+      "two tablets"
+    ],
+    "examples": {
+      "1": "Take one tablet.",
+      "3": "One tablet, three times a day, after food."
+    },
+    "gap": {
+      "sentence": "Take one ___, three times a day.",
+      "distractors": [
+        "table",
+        "ticket"
+      ],
+      "why": "\"Tablet\" (medicine) and \"table\" (furniture) look alike."
+    },
+    "nuance": {
+      "options": [
+        "tablet",
+        "capsule",
+        "syrup"
+      ],
+      "situation": "A small, hard, round piece of medicine that you swallow with water.",
+      "why": "A small, hard piece of medicine is a \"tablet\". A \"capsule\" has a soft shell; \"syrup\" is liquid."
+    }
+  },
+  "passport": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "show your passport",
+      "passport number"
+    ],
+    "examples": {
+      "1": "Here is my passport.",
+      "3": "Foreign residents usually show a passport at clinics."
+    },
+    "gap": {
+      "sentence": "IC or ___, please.",
+      "distractors": [
+        "password",
+        "pass"
+      ],
+      "why": "\"Passport\" (ID document) and \"password\" (for logging in) are easy to mix up."
+    }
+  },
+  "panel clinic": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "company clinic"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "on the panel",
+      "panel clinic card"
+    ],
+    "examples": {
+      "3": "This clinic is on my company's panel.",
+      "4": "My company has three panel clinics near the office."
+    },
+    "gap": {
+      "sentence": "This is a ___, so my company pays.",
+      "distractors": [
+        "pain clinic",
+        "public panel"
+      ]
+    }
+  },
+  "self-pay": {
+    "band": 3,
+    "pos": "adjective",
+    "synonyms": [
+      "out of pocket"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "a self-pay patient"
+    ],
+    "examples": {
+      "3": "Panel or self-pay?",
+      "4": "If you're self-pay, keep the receipt so you can claim it later."
+    },
+    "gap": {
+      "sentence": "If your company doesn't pay, you are ___.",
+      "distractors": [
+        "self-service",
+        "pay-self"
+      ]
+    }
+  },
+  "medical certificate": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "MC",
+      "sick note"
+    ],
+    "antonyms": [],
+    "notes": {
+      "sick note": "British English"
+    },
+    "collocations": [
+      "get a medical certificate",
+      "a two-day medical certificate"
+    ],
+    "examples": {
+      "2": "I need a medical certificate.",
+      "3": "Could I get an MC for today?"
+    },
+    "gap": {
+      "sentence": "Your office needs a ___ for your sick leave.",
+      "distractors": [
+        "medical certify",
+        "medicine card"
+      ]
+    }
+  },
+  "rest": {
+    "band": 1,
+    "pos": "verb",
+    "synonyms": [
+      "relax"
+    ],
+    "antonyms": [
+      "work"
+    ],
+    "collocations": [
+      "rest well",
+      "get some rest",
+      "take a rest"
+    ],
+    "examples": {
+      "1": "Please rest at home.",
+      "3": "With a fever, it's better to rest."
+    },
+    "gap": {
+      "sentence": "With a fever, it's better to ___ at home today.",
+      "distractors": [
+        "test",
+        "west"
+      ]
+    },
+    "opposite": {
+      "sentence": "Rest at home today.",
+      "answer": "Go to work as usual today.",
+      "distractors": [
+        "Stay home and relax today.",
+        "Take it easy today."
+      ]
+    }
+  },
+  "symptom": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "sign"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "main symptom",
+      "describe your symptoms",
+      "symptoms of"
+    ],
+    "examples": {
+      "2": "What are your symptoms?",
+      "3": "My main symptom is a sore throat."
+    },
+    "gap": {
+      "sentence": "A fever is a common ___ of flu.",
+      "distractors": [
+        "system",
+        "sympathy"
+      ]
+    }
+  },
+  "receptionist": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "front desk staff"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "ask the receptionist",
+      "clinic receptionist"
+    ],
+    "examples": {
+      "1": "The receptionist asked for my passport.",
+      "3": "Ask the receptionist how long the wait is."
+    },
+    "gap": {
+      "sentence": "At the front desk, the ___ asked for my IC.",
+      "distractors": [
+        "reception",
+        "recipe"
+      ],
+      "why": "\"Reception\" is the place; the \"receptionist\" is the person."
+    }
+  },
+  "maximum": {
+    "band": 4,
+    "pos": "noun",
+    "synonyms": [
+      "limit",
+      "upper limit"
+    ],
+    "antonyms": [
+      "minimum"
+    ],
+    "collocations": [
+      "a maximum of",
+      "the maximum dose"
+    ],
+    "examples": {
+      "3": "Four times a day is the maximum.",
+      "4": "Don't take more than the maximum dose."
+    },
+    "gap": {
+      "sentence": "Four times a day is the ___. Don't take more.",
+      "distractors": [
+        "minimum",
+        "maximise"
+      ]
+    },
+    "opposite": {
+      "sentence": "Four tablets is the maximum.",
+      "answer": "Four tablets is the minimum.",
+      "distractors": [
+        "Four tablets is the limit.",
+        "Don't take more than four tablets."
+      ]
+    }
+  },
+  "after food": {
+    "band": 2,
+    "pos": "phrase",
+    "synonyms": [
+      "after meals",
+      "after eating"
+    ],
+    "antonyms": [
+      "before food",
+      "on an empty stomach"
+    ],
+    "collocations": [
+      "take after food"
+    ],
+    "examples": {
+      "2": "Take it after food.",
+      "3": "One tablet three times a day, after meals."
+    },
+    "gap": {
+      "sentence": "Take one tablet three times a day, ___.",
+      "distractors": [
+        "after foods",
+        "after feed"
+      ]
+    },
+    "opposite": {
+      "sentence": "Take this medicine after food.",
+      "answer": "Take this medicine before food.",
+      "distractors": [
+        "Take this medicine after meals.",
+        "Take this medicine when you've eaten."
+      ]
+    }
+  },
+  "as far as I know": {
+    "band": 3,
+    "pos": "phrase",
+    "synonyms": [
+      "to my knowledge"
+    ],
+    "antonyms": [],
+    "notes": {
+      "to my knowledge": "more formal"
+    },
+    "collocations": [],
+    "examples": {
+      "2": "No allergies, as far as I know.",
+      "4": "As far as I know, the clinic is open until ten."
+    },
+    "gap": {
+      "sentence": "No allergies, ___.",
+      "distractors": [
+        "as long as I know",
+        "as far as I go"
+      ]
+    },
+    "nuance": {
+      "options": [
+        "as far as I know",
+        "for sure",
+        "no idea"
+      ],
+      "situation": "You've never had a reaction to medicine, but you've never been tested.",
+      "why": "You're fairly sure but not completely: \"as far as I know\"."
+    }
+  },
+  "plenty": {
+    "band": 2,
+    "pos": "pronoun",
+    "synonyms": [
+      "lots",
+      "a lot"
+    ],
+    "antonyms": [
+      "not enough"
+    ],
+    "collocations": [
+      "plenty of water",
+      "plenty of time"
+    ],
+    "examples": {
+      "1": "Drink plenty of water.",
+      "3": "There's plenty of time before the meeting."
+    },
+    "gap": {
+      "sentence": "Rest well, and drink ___ of water.",
+      "distractors": [
+        "many",
+        "much"
+      ],
+      "why": "\"Plenty of\" works with countable and uncountable nouns. \"Many of water\" and \"much of water\" are wrong."
+    }
+  },
+  "pass on": {
+    "band": 4,
+    "pos": "phrasal verb",
+    "synonyms": [
+      "spread"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "pass it on to",
+      "pass on a message"
+    ],
+    "examples": {
+      "3": "Can you pass on the message?",
+      "4": "I'd rather not pass this on to my colleagues."
+    },
+    "gap": {
+      "sentence": "I'd rather stay home. I don't want to ___ my cold to my colleagues.",
+      "distractors": [
+        "pass by",
+        "pass out"
+      ],
+      "why": "\"Pass on\" an illness = give it to others. \"Pass out\" means to faint!"
+    }
+  },
+  "get well soon": {
+    "band": 1,
+    "pos": "phrase",
+    "synonyms": [
+      "feel better soon"
+    ],
+    "antonyms": [],
+    "collocations": [],
+    "examples": {
+      "1": "Get well soon!",
+      "3": "Sorry to hear you're sick. Get well soon!"
+    },
+    "gap": {
+      "sentence": "Sorry you're sick. ___!",
+      "distractors": [
+        "Get good soon",
+        "Be well fast"
+      ],
+      "answer": "Get well soon"
+    }
+  },
+  "familiar": {
+    "band": 4,
+    "pos": "adjective",
+    "synonyms": [
+      "known",
+      "recognisable"
+    ],
+    "antonyms": [
+      "unfamiliar",
+      "new"
+    ],
+    "collocations": [
+      "familiar with",
+      "not familiar with",
+      "look familiar"
+    ],
+    "examples": {
+      "3": "This place looks familiar.",
+      "4": "Sorry, I'm not familiar with that term."
+    },
+    "gap": {
+      "sentence": "Sorry, I'm not ___ with that term. What does it mean?",
+      "distractors": [
+        "family",
+        "famous"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "I'm not familiar about that term.",
+        "The term is not familiar with me."
+      ],
+      "why": "A person is \"familiar with\" something: \"I'm not familiar with that term.\""
+    },
+    "opposite": {
+      "sentence": "I'm familiar with this word.",
+      "answer": "This word is new to me.",
+      "distractors": [
+        "I know this word.",
+        "I've seen this word before."
+      ]
+    }
+  },
+  "catch": {
+    "band": 2,
+    "pos": "verb",
+    "synonyms": [
+      "hear",
+      "understand"
+    ],
+    "antonyms": [
+      "miss"
+    ],
+    "collocations": [
+      "didn't catch that",
+      "catch your name"
+    ],
+    "examples": {
+      "2": "Sorry, I didn't catch your name.",
+      "3": "Sorry, I didn't quite catch that."
+    },
+    "gap": {
+      "sentence": "Sorry, I didn't quite ___ that. Could you say it again?",
+      "distractors": [
+        "catching",
+        "cash"
+      ]
+    },
+    "nuance": {
+      "options": [
+        "catch",
+        "hold",
+        "take"
+      ],
+      "situation": "The receptionist spoke fast and you missed the words: \"Sorry, I didn't ___ that.\"",
+      "why": "\"I didn't catch that\" means \"I didn't hear or understand it\"."
+    }
+  },
+  "pretend": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "fake",
+      "act"
+    ],
+    "antonyms": [
+      "admit"
+    ],
+    "collocations": [
+      "pretend to understand",
+      "don't pretend"
+    ],
+    "examples": {
+      "2": "Don't pretend to understand.",
+      "4": "Pretending to understand only causes problems later."
+    },
+    "gap": {
+      "sentence": "Don't ___ to understand. Just ask!",
+      "distractors": [
+        "prevent",
+        "present"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "I pretended understanding.",
+        "He pretends that he is understand."
+      ],
+      "why": "Use \"pretend to + verb\" (\"pretend to understand\") or \"pretend that + a full sentence\"."
+    }
+  }
+}

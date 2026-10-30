@@ -1,0 +1,751 @@
+{
+  "leak": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "drip"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "report a leak",
+      "a water leak",
+      "fix the leak"
+    ],
+    "examples": {
+      "2": "There's a leak in my bathroom.",
+      "3": "I'm calling to report a leak."
+    },
+    "gap": {
+      "sentence": "I'm calling to report a ___ in my bathroom ceiling.",
+      "distractors": [
+        "leek",
+        "lake"
+      ],
+      "why": "\"Leak\" (water escaping) sounds the same as \"leek\" (a vegetable)!"
+    }
+  },
+  "ceiling": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [
+      "floor"
+    ],
+    "collocations": [
+      "bathroom ceiling",
+      "a high ceiling",
+      "from the ceiling"
+    ],
+    "examples": {
+      "1": "Look at the ceiling.",
+      "3": "Water's been dripping from my bathroom ceiling since this morning."
+    },
+    "gap": {
+      "sentence": "Water is dripping from the ___.",
+      "distractors": [
+        "floor",
+        "carpet"
+      ]
+    },
+    "opposite": {
+      "sentence": "There is water on the ceiling.",
+      "answer": "There is water on the floor.",
+      "distractors": [
+        "There is water above us.",
+        "There is water up there."
+      ]
+    }
+  },
+  "drip": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "trickle"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "drip from",
+      "keep dripping"
+    ],
+    "examples": {
+      "2": "Water is dripping.",
+      "3": "Water's been dripping from the ceiling since this morning."
+    },
+    "gap": {
+      "sentence": "Water's been ___ from my ceiling since this morning.",
+      "distractors": [
+        "dropping",
+        "dipping"
+      ],
+      "answer": "dripping"
+    },
+    "nuance": {
+      "options": [
+        "drip",
+        "pour",
+        "flood"
+      ],
+      "situation": "A few drops of water fall from the ceiling every minute.",
+      "why": "Small drops, one by one: \"drip\". \"Pour\" is a lot of water at once; \"flood\" covers the floor."
+    }
+  },
+  "management office": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "building management"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "call the management office",
+      "the management office says"
+    ],
+    "examples": {
+      "1": "Call the management office.",
+      "3": "The management office will inform the owner upstairs."
+    },
+    "gap": {
+      "sentence": "To report a leak, call the ___.",
+      "distractors": [
+        "post office",
+        "box office"
+      ]
+    }
+  },
+  "technician": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "repair person",
+      "handyman"
+    ],
+    "antonyms": [],
+    "notes": {
+      "handyman": "does many small repairs"
+    },
+    "collocations": [
+      "send a technician",
+      "the technician will check"
+    ],
+    "examples": {
+      "2": "The technician will come on Saturday.",
+      "3": "I'll ask our technician to check."
+    },
+    "gap": {
+      "sentence": "Our ___ will come and check the pipe.",
+      "distractors": [
+        "technique",
+        "technology"
+      ],
+      "why": "A \"technician\" is a person; \"technique\" and \"technology\" are not."
+    }
+  },
+  "unit": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "apartment",
+      "flat"
+    ],
+    "antonyms": [],
+    "notes": {
+      "flat": "British English"
+    },
+    "collocations": [
+      "unit number",
+      "which unit",
+      "the unit upstairs"
+    ],
+    "examples": {
+      "1": "My unit is 12-3A.",
+      "3": "The unit above you is 13-3A."
+    },
+    "gap": {
+      "sentence": "Which ___ are you in? 12-3A?",
+      "distractors": [
+        "unite",
+        "united"
+      ]
+    }
+  },
+  "upstairs": {
+    "band": 1,
+    "pos": "adverb",
+    "synonyms": [
+      "above"
+    ],
+    "antonyms": [
+      "downstairs"
+    ],
+    "collocations": [
+      "the unit upstairs",
+      "go upstairs",
+      "the neighbour upstairs"
+    ],
+    "examples": {
+      "1": "My friend lives upstairs.",
+      "3": "The leak is from the unit upstairs."
+    },
+    "gap": {
+      "sentence": "Water falls down, so the leak comes from the unit ___.",
+      "distractors": [
+        "downstairs",
+        "inside"
+      ]
+    },
+    "opposite": {
+      "sentence": "The noise comes from upstairs.",
+      "answer": "The noise comes from downstairs.",
+      "distractors": [
+        "The noise comes from above.",
+        "The noise comes from the floor above."
+      ]
+    }
+  },
+  "bathroom": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "toilet",
+      "washroom"
+    ],
+    "antonyms": [],
+    "notes": {
+      "toilet": "common in Malaysian and British English",
+      "washroom": "often for public places"
+    },
+    "collocations": [
+      "bathroom ceiling",
+      "use the bathroom"
+    ],
+    "examples": {
+      "1": "Where is the bathroom?",
+      "3": "I shouldn't use this bathroom for two days."
+    },
+    "gap": {
+      "sentence": "The leak is in my ___ ceiling, above the shower.",
+      "distractors": [
+        "bath",
+        "bathing"
+      ]
+    }
+  },
+  "worse": {
+    "band": 1,
+    "pos": "adjective",
+    "synonyms": [],
+    "antonyms": [
+      "better"
+    ],
+    "collocations": [
+      "getting worse",
+      "even worse",
+      "worse than"
+    ],
+    "examples": {
+      "1": "It's getting worse.",
+      "4": "It seems to be getting worse."
+    },
+    "gap": {
+      "sentence": "The leak is getting ___. There's more water now.",
+      "distractors": [
+        "worst",
+        "badder"
+      ],
+      "why": "\"Worse\" compares; \"worst\" is the most bad; \"badder\" isn't standard English."
+    },
+    "opposite": {
+      "sentence": "The leak is getting worse.",
+      "answer": "The leak is getting better.",
+      "distractors": [
+        "The leak is getting bigger.",
+        "There's more water now."
+      ]
+    }
+  },
+  "report": {
+    "band": 2,
+    "pos": "verb",
+    "synonyms": [
+      "notify"
+    ],
+    "antonyms": [
+      "hide"
+    ],
+    "notes": {
+      "notify": "formal"
+    },
+    "collocations": [
+      "report a leak",
+      "report a problem",
+      "report to"
+    ],
+    "examples": {
+      "2": "I want to report a problem.",
+      "3": "I'm calling to report a leak."
+    },
+    "gap": {
+      "sentence": "I'd like to ___ a leak, please.",
+      "distractors": [
+        "reply",
+        "repeat"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "I reported the management about the leak.",
+        "Can I report to you a leak?"
+      ],
+      "why": "You report a problem, to someone: \"I reported the leak to the management office.\""
+    }
+  },
+  "slot": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "time slot",
+      "opening"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "a free slot",
+      "the 2pm slot",
+      "book a slot"
+    ],
+    "examples": {
+      "2": "Is there a free slot?",
+      "3": "The technician only has that slot tomorrow."
+    },
+    "gap": {
+      "sentence": "The technician only has one free ___ tomorrow: 2 to 5pm.",
+      "distractors": [
+        "slit",
+        "slow"
+      ]
+    }
+  },
+  "free": {
+    "band": 1,
+    "pos": "adjective",
+    "synonyms": [
+      "available"
+    ],
+    "antonyms": [
+      "busy",
+      "occupied"
+    ],
+    "collocations": [
+      "free on Saturday",
+      "free time",
+      "are you free"
+    ],
+    "examples": {
+      "1": "Are you free on Saturday?",
+      "3": "Which day are you free this week?"
+    },
+    "gap": {
+      "sentence": "Sorry, I'm not ___ tomorrow afternoon. I'm at work.",
+      "distractors": [
+        "freely",
+        "freedom"
+      ]
+    }
+  },
+  "pipe": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "tube"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "water pipe",
+      "a broken pipe",
+      "the pipe is leaking"
+    ],
+    "examples": {
+      "1": "The pipe is old.",
+      "3": "The leak is from their bathroom pipe."
+    },
+    "gap": {
+      "sentence": "The water comes from a broken ___ upstairs.",
+      "distractors": [
+        "pip",
+        "pie"
+      ]
+    }
+  },
+  "owner": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "landlord"
+    ],
+    "antonyms": [
+      "tenant"
+    ],
+    "notes": {
+      "landlord": "an owner who rents a home out",
+      "tenant": "a person who rents a home"
+    },
+    "collocations": [
+      "the owner upstairs",
+      "unit owner",
+      "contact the owner"
+    ],
+    "examples": {
+      "2": "Who is the owner?",
+      "3": "Management will inform the owner upstairs."
+    },
+    "gap": {
+      "sentence": "Management will contact the ___ of the unit upstairs.",
+      "distractors": [
+        "own",
+        "owning"
+      ]
+    }
+  },
+  "avoid": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "stay away from",
+      "keep away from"
+    ],
+    "antonyms": [
+      "use"
+    ],
+    "collocations": [
+      "avoid using",
+      "avoid the area",
+      "try to avoid"
+    ],
+    "examples": {
+      "3": "Avoid using the bathroom for two days.",
+      "4": "I should avoid using this bathroom for the next two days."
+    },
+    "gap": {
+      "sentence": "Please ___ using this bathroom for two days.",
+      "distractors": [
+        "prevent",
+        "void"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "Please avoid to use the bathroom.",
+        "I avoid him from using it."
+      ],
+      "why": "After \"avoid\", use the -ing form: \"avoid using\", not \"avoid to use\"."
+    }
+  },
+  "get in touch": {
+    "band": 3,
+    "pos": "phrase",
+    "synonyms": [
+      "contact",
+      "reach"
+    ],
+    "antonyms": [
+      "lose touch"
+    ],
+    "collocations": [
+      "get in touch with",
+      "I'll get in touch"
+    ],
+    "examples": {
+      "2": "I'll get in touch tomorrow.",
+      "4": "The management office will get in touch with the owner upstairs."
+    },
+    "gap": {
+      "sentence": "The office will ___ with the owner today.",
+      "distractors": [
+        "get in touching",
+        "get touch"
+      ]
+    }
+  },
+  "inform": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "tell",
+      "notify"
+    ],
+    "antonyms": [],
+    "notes": {
+      "notify": "more formal"
+    },
+    "collocations": [
+      "inform someone of",
+      "inform the owner",
+      "keep me informed"
+    ],
+    "examples": {
+      "3": "Management will inform the owner.",
+      "4": "Please keep me informed about the repair."
+    },
+    "gap": {
+      "sentence": "Management will ___ the owner about the leak.",
+      "distractors": [
+        "informal",
+        "information"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "I will inform about the leak to you.",
+        "Please inform to the owner."
+      ],
+      "why": "\"Inform\" takes the person directly: \"inform the owner (about the leak)\". No \"to\"."
+    },
+    "nuance": {
+      "options": [
+        "inform",
+        "tell",
+        "chat"
+      ],
+      "situation": "The management office sends an official notice to the owner about the leak.",
+      "why": "Official, factual telling is \"inform\". \"Tell\" is more everyday; \"chat\" is casual talk."
+    }
+  },
+  "afraid": {
+    "band": 3,
+    "pos": "adjective",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "I'm afraid I can't",
+      "I'm afraid not",
+      "afraid of"
+    ],
+    "examples": {
+      "2": "I'm afraid of dogs.",
+      "3": "I'm afraid I'll be at work then."
+    },
+    "gap": {
+      "sentence": "I'm ___ I'll be at work then. Is Saturday possible?",
+      "distractors": [
+        "scared",
+        "fearing"
+      ],
+      "why": "\"I'm afraid ...\" softens bad news. \"Scared\" would mean you are really frightened!"
+    },
+    "nuance": {
+      "options": [
+        "afraid",
+        "scared",
+        "angry"
+      ],
+      "situation": "You politely tell the office you can't make the 2pm slot: \"I'm ___ I can't.\"",
+      "why": "\"I'm afraid I can't\" is the polite phrase. \"Scared\" is real fear."
+    }
+  },
+  "unfortunately": {
+    "band": 3,
+    "pos": "adverb",
+    "synonyms": [
+      "sadly"
+    ],
+    "antonyms": [
+      "fortunately",
+      "luckily"
+    ],
+    "collocations": [
+      "unfortunately, I can't",
+      "unfortunately not"
+    ],
+    "examples": {
+      "3": "Unfortunately, I can't come.",
+      "4": "Unfortunately I'll be at work until 6."
+    },
+    "gap": {
+      "sentence": "___, I'll be at work until 6.",
+      "distractors": [
+        "Fortunately",
+        "Unfortunate"
+      ],
+      "answer": "Unfortunately"
+    },
+    "opposite": {
+      "sentence": "Unfortunately, the leak is getting worse.",
+      "answer": "Luckily, the leak is getting better.",
+      "distractors": [
+        "Sadly, the leak is getting worse.",
+        "I'm afraid the leak is getting worse."
+      ]
+    }
+  },
+  "possible": {
+    "band": 2,
+    "pos": "adjective",
+    "synonyms": [
+      "doable",
+      "feasible"
+    ],
+    "antonyms": [
+      "impossible"
+    ],
+    "notes": {
+      "feasible": "formal"
+    },
+    "collocations": [
+      "is it possible",
+      "if possible",
+      "as soon as possible"
+    ],
+    "examples": {
+      "2": "Is it possible to come after 6?",
+      "3": "Would it be possible to come on Saturday morning?"
+    },
+    "gap": {
+      "sentence": "Would it be ___ to come on Saturday instead?",
+      "distractors": [
+        "possibly",
+        "possibility"
+      ]
+    },
+    "opposite": {
+      "sentence": "It's possible to come on Saturday.",
+      "answer": "It's impossible to come on Saturday.",
+      "distractors": [
+        "Saturday can.",
+        "Saturday is OK."
+      ]
+    }
+  },
+  "instead": {
+    "band": 2,
+    "pos": "adverb",
+    "synonyms": [
+      "rather"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "instead of",
+      "Saturday instead"
+    ],
+    "examples": {
+      "2": "Can we meet on Saturday instead?",
+      "3": "Would it be possible to come on Saturday morning instead?"
+    },
+    "gap": {
+      "sentence": "Tomorrow doesn't work. Could you come on Saturday ___?",
+      "distractors": [
+        "inside",
+        "instant"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "Instead Saturday, can you come Sunday?",
+        "I'll take tea instead coffee."
+      ],
+      "why": "Use \"instead of\" before a noun (\"instead of coffee\"), or \"instead\" at the end (\"Sunday instead\")."
+    }
+  },
+  "neighbour": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "next-door neighbour",
+      "my neighbour"
+    ],
+    "examples": {
+      "1": "My neighbour is friendly.",
+      "3": "12-3B is my next-door neighbour."
+    },
+    "gap": {
+      "sentence": "12-3B? That's my ___ next door.",
+      "distractors": [
+        "neighbourhood",
+        "nephew"
+      ]
+    }
+  },
+  "guardhouse": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "security post"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "at the guardhouse",
+      "call the guardhouse"
+    ],
+    "examples": {
+      "2": "The guardhouse called me.",
+      "3": "Visitors must register at the guardhouse."
+    },
+    "gap": {
+      "sentence": "Visitors register at the ___ by the main gate.",
+      "distractors": [
+        "greenhouse",
+        "guard dog"
+      ]
+    }
+  },
+  "calm down": {
+    "band": 2,
+    "pos": "phrasal verb",
+    "synonyms": [
+      "relax",
+      "settle down"
+    ],
+    "antonyms": [
+      "get upset"
+    ],
+    "collocations": [
+      "please calm down",
+      "calm down a bit"
+    ],
+    "examples": {
+      "2": "Please calm down.",
+      "3": "\"OK, OK, calm down,\" said Aini, when I shouted."
+    },
+    "gap": {
+      "sentence": "OK, OK, ___. We'll fix the leak.",
+      "distractors": [
+        "calm up",
+        "come down"
+      ],
+      "answer": "calm down"
+    },
+    "nuance": {
+      "options": [
+        "calm down",
+        "cheer up",
+        "hurry up"
+      ],
+      "situation": "The caller is angry and shouting about the leak.",
+      "why": "To help someone stop being angry: \"calm down\". (Careful: telling someone to calm down can sometimes annoy them more!)"
+    }
+  },
+  "block": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "tower"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "Block B",
+      "which block",
+      "the next block"
+    ],
+    "examples": {
+      "1": "I live in Block B.",
+      "3": "The unit is 12-3A, Block B."
+    },
+    "gap": {
+      "sentence": "I'm in unit 12-3A, ___ B.",
+      "distractors": [
+        "Black",
+        "Blog"
+      ]
+    }
+  }
+}

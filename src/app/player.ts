@@ -1,0 +1,335 @@
+// Scene player: drives one episode, scene by scene. Converts ink lines and choices into chat items and the
+// interaction shown in the bottom bar, records level signals, and keeps the save slot up to date.
+// UI-agnostic: the Play screen renders `items` and `interaction` and calls the methods below from tap handlers,
+// so speech always starts from a tap (iOS).
+
+import { StoryRunner, type InkChoice, type InkLine } from '../engine/runner';
+import { TagSet, parseGame, parseNote, type NoteTag } from '../engine/tags';
+import { choiceValue, SPEAK_VALUES, type Signal, type SpeakRating } from '../level';
+import { applySignal } from './signals';
+import { checkRecall, words, type Note, type RecallCheck } from '../notepad';
+import { evaluate, type EvalResult, type SessionRecord } from '../evaluator';
+import { getProfile, sceneKey, update } from '../store';
+import { addToDeck } from '../vocab/deck';
+import type { Band, ContentIndex, EpisodeMeta, PackData } from '../content/types';
+import type { MinigameResult } from '../minigames/types';
+
+export type Item =
+  | { id: string; kind: 'line'; speaker: string; text: string; explain?: string; notes: NoteTag[]; loop: boolean; recall?: RecallCheck }
+  | { id: string; kind: 'narration'; text: string; explain?: string }
+  | { id: string; kind: 'you'; text: string; tone?: string; lvl?: Band; stretch?: boolean; guess?: boolean; rating?: SpeakRating }
+  | { id: string; kind: 'ladder'; key: string; lvl: Band }
+  | { id: string; kind: 'recall-result'; correct: boolean; label: string; explain?: string }
+  | { id: string; kind: 'game-result'; score: number; mistakes: number }
+  | { id: string; kind: 'pattern'; pattern?: string; framework?: string; prediction?: Prediction }
+  | { id: string; kind: 'level-up'; band: Band };
+
+export interface Prediction {
+  key: string;
+  text: string;
+  correct: boolean;
+}
+
+export type Interaction =
+  | { kind: 'continue'; start: boolean }
+  | { kind: 'choices'; mode: 'normal' | 'recall' | 'predict'; choices: InkChoice[]; stretch: boolean }
+  | { kind: 'speak'; text: string; youItemId?: string }
+  | { kind: 'game'; gameId: string; hintKey: string }
+  | { kind: 'scene-end'; last: boolean };
+
+export interface PlayerOptions {
+  index: ContentIndex;
+  pack: PackData;
+  packId: string;
+  episode: EpisodeMeta;
+  storyJson: Record<string, unknown>;
+  say: (text: string) => void; // speak a character line (called synchronously from a tap)
+  onChange: () => void;
+}
+
+const uid = () => Math.random().toString(36).slice(2, 10);
+
+export class Player {
+  items: Item[] = [];
+  notes: Note[] = [];
+  interaction: Interaction = { kind: 'continue', start: true };
+  sceneIndex = 0;
+  session: SessionRecord;
+
+  private runner: StoryRunner;
+  private queue: InkLine[] = [];
+  private choices: InkChoice[] = [];
+  private lastTags = new TagSet();
+  private prediction?: Prediction;
+  private afterBlocking?: () => void;
+
+  constructor(private o: PlayerOptions) {
+    this.runner = new StoryRunner(o.storyJson);
+    this.session = this.newSession();
+  }
+
+  get scene() {
+    return this.o.episode.scenes[this.sceneIndex];
+  }
+
+  get sceneCount() {
+    return this.o.episode.scenes.length;
+  }
+
+  get isLastScene() {
+    return this.sceneIndex >= this.o.episode.scenes.length - 1;
+  }
+
+  /** Resume from the save slot: the scene restarts from its beginning with variables (relationships) kept. */
+  resumeFrom(sceneIndex: number, inkState: string, session: SessionRecord, notes: Note[]) {
+    this.runner.loadState(inkState);
+    this.session = session;
+    this.notes = notes;
+    this.prepareScene(sceneIndex);
+  }
+
+  /** Prepare a scene; the first line is revealed by the next tap on Continue. */
+  prepareScene(sceneIndex: number) {
+    this.sceneIndex = sceneIndex;
+    const inkState = this.runner.saveState();
+    const band = getProfile().level.band;
+    this.runner.startScene(this.scene.id, band);
+    this.items = [];
+    this.prediction = undefined;
+    this.lastTags = new TagSet();
+    this.load(this.runner.step());
+    this.interaction = { kind: 'continue', start: true };
+    const key = sceneKey(this.o.packId, this.o.episode.id, this.scene.id);
+    update('scenes', (s) => ({ ...s, [key]: { ...s[key], plays: (s[key]?.plays ?? 0) + 1, lastPlayedAt: Date.now() } }));
+    this.writeSave(inkState);
+    this.o.onChange();
+  }
+
+  /** Tap on Continue / Start: reveal the next line. */
+  advance() {
+    const line = this.queue.shift();
+    if (line) this.reveal(line);
+    if (this.interaction.kind === 'continue') this.settle();
+    this.o.onChange();
+  }
+
+  choose(choice: InkChoice) {
+    if (this.interaction.kind !== 'choices') return;
+    const mode = this.interaction.mode;
+    const band = getProfile().level.band;
+    const lvl = choice.tags.num('lvl') as Band | undefined;
+    const stretch = !!lvl && lvl > band;
+    const you: Item = { id: uid(), kind: 'you', text: choice.text, tone: choice.tags.get('tone'), lvl, stretch, guess: mode === 'predict' };
+    this.items.push(you);
+    for (const w of choice.tags.all('vocab')) addToDeck(w, this.o.packId, choice.text);
+
+    if (mode === 'predict') {
+      this.prediction = { key: this.lastTags.get('predict') ?? '', text: choice.text, correct: choice.tags.has('correct') };
+    } else if (mode === 'recall') {
+      const correct = choice.tags.has('correct');
+      this.signal({ kind: 'recall', value: correct ? 1 : 0 });
+      const label = this.lastTags.get('recall') ?? '';
+      this.items.push({ id: uid(), kind: 'recall-result', correct, label });
+    } else if (lvl) {
+      this.signal({ kind: 'choice', value: choiceValue(lvl, band), lvl, stretch });
+      this.session.picks.push({ sceneId: this.scene.id, text: choice.text, ladder: choice.tags.get('ladder'), lvl, tone: choice.tags.get('tone'), stretch });
+    }
+
+    this.runner.choose(choice.index);
+    this.load(this.runner.step());
+
+    const ladder = choice.tags.get('ladder');
+    const showLadder = () => {
+      if (ladder && lvl && this.o.pack.ladders[ladder]) this.items.push({ id: uid(), kind: 'ladder', key: ladder, lvl });
+    };
+    if (choice.tags.has('speak')) {
+      this.interaction = { kind: 'speak', text: choice.text, youItemId: you.id };
+      this.afterBlocking = showLadder;
+    } else {
+      showLadder();
+      this.interaction = { kind: 'continue', start: false };
+      this.settle();
+    }
+    this.o.onChange();
+  }
+
+  rateSpeech(rating: SpeakRating) {
+    if (this.interaction.kind !== 'speak') return;
+    const { youItemId, text } = this.interaction;
+    const you = this.items.find((i) => i.id === youItemId);
+    if (you && you.kind === 'you') you.rating = rating;
+    else this.items.push({ id: uid(), kind: 'you', text, rating });
+    this.signal({ kind: 'speak', value: SPEAK_VALUES[rating] });
+    this.unblock();
+  }
+
+  finishGame(result: MinigameResult) {
+    if (this.interaction.kind !== 'game') return;
+    this.signal({ kind: 'minigame', value: result.score });
+    this.items.push({ id: uid(), kind: 'game-result', score: result.score, mistakes: result.mistakes.length });
+    this.unblock();
+  }
+
+  /** Notepad recall mode: compare the words the student tapped with the line's key points. */
+  checkNotepad(itemId: string, picked: Set<number>): RecallCheck | undefined {
+    const item = this.items.find((i) => i.id === itemId);
+    if (!item || item.kind !== 'line' || item.recall) return;
+    const notes = item.notes.map((n) => ({ ...n, lineId: item.id }));
+    const result = checkRecall(words(item.text), picked, notes);
+    item.recall = result;
+    this.addNotes(notes);
+    this.signal({ kind: 'notepad', value: result.score });
+    this.o.onChange();
+    return result;
+  }
+
+  nextScene() {
+    if (this.isLastScene) return;
+    this.prepareScene(this.sceneIndex + 1);
+    this.advance();
+  }
+
+  /** End the session (episode finished, or End and evaluate). Returns the saved result. */
+  finish(endedEarly: boolean): EvalResult {
+    const profile = getProfile();
+    const result = evaluate(this.session, profile.level.band, this.o.pack.ladders, this.o.index, endedEarly);
+    update('history', (h) => [...h, result].slice(-100));
+    if (endedEarly) {
+      // Keep the save so Continue restarts this scene, as a new session.
+      update('save', (s) => (s ? { ...s, session: this.newSession(), notes: this.notes } : s));
+    } else {
+      update('save', () => null);
+    }
+    return result;
+  }
+
+  // ---------- internals ----------
+
+  private newSession(): SessionRecord {
+    return {
+      id: `${Date.now().toString(36)}${uid().slice(0, 4)}`,
+      packId: this.o.packId,
+      episodeId: this.o.episode.id,
+      startedAt: Date.now(),
+      bandAtStart: getProfile().level.band,
+      signals: [],
+      picks: [],
+      scenesCompleted: [],
+    };
+  }
+
+  private load(step: { lines: InkLine[]; choices: InkChoice[] }) {
+    this.queue.push(...step.lines);
+    this.choices = step.choices;
+  }
+
+  private unblock() {
+    this.interaction = { kind: 'continue', start: false };
+    const after = this.afterBlocking;
+    this.afterBlocking = undefined;
+    after?.();
+    this.settle();
+    this.o.onChange();
+  }
+
+  /** Decide what the bottom bar shows next. Tag-only lines are processed without a tap. */
+  private settle() {
+    while (this.queue.length && !this.queue[0].text && !this.queue[0].tags.has('game')) {
+      this.reveal(this.queue.shift()!);
+    }
+    if (this.interaction.kind !== 'continue') return; // a game or speak prompt is waiting
+    if (this.queue.length) {
+      this.interaction = { kind: 'continue', start: false };
+    } else if (this.choices.length) {
+      const mode = this.lastTags.has('recall') ? 'recall' : this.lastTags.has('predict') ? 'predict' : 'normal';
+      this.interaction = { kind: 'choices', mode, choices: this.choices, stretch: this.lastTags.has('stretch') };
+    } else {
+      this.endScene();
+    }
+  }
+
+  private reveal(line: InkLine) {
+    const t = line.tags;
+    this.lastTags = t;
+    for (const w of t.all('vocab')) addToDeck(w, this.o.packId, line.text || undefined);
+    const explain = t.get('explain');
+
+    const game = t.get('game');
+    if (game) {
+      if (line.text) this.items.push({ id: uid(), kind: 'narration', text: line.text, explain });
+      const g = parseGame(game);
+      if (g) {
+        this.interaction = { kind: 'game', gameId: g.id, hintKey: `game.${g.id}.hint` };
+        return;
+      }
+    }
+
+    if (t.has('speak') && line.text) {
+      this.interaction = { kind: 'speak', text: line.text };
+      return;
+    }
+
+    if (line.text) {
+      if (line.speaker && line.speaker !== 'You') {
+        const notes = t.all('note').map(parseNote).filter((n): n is NoteTag => !!n);
+        const item: Item = { id: uid(), kind: 'line', speaker: line.speaker, text: line.text, explain, notes, loop: t.has('loop') };
+        this.items.push(item);
+        if (getProfile().settings.notepad === 'assist') this.addNotes(notes.map((n) => ({ ...n, lineId: item.id })));
+        this.o.say(line.text);
+      } else if (line.speaker === 'You') {
+        this.items.push({ id: uid(), kind: 'you', text: line.text });
+      } else {
+        this.items.push({ id: uid(), kind: 'narration', text: line.text, explain });
+      }
+    }
+
+    if (t.has('pattern')) {
+      const prediction = this.prediction;
+      if (prediction) this.signal({ kind: 'prediction', value: prediction.correct ? 1 : 0 });
+      this.items.push({ id: uid(), kind: 'pattern', pattern: t.get('pattern'), framework: t.get('framework'), prediction });
+      this.prediction = undefined;
+    }
+  }
+
+  private addNotes(notes: Note[]) {
+    for (const n of notes) if (!this.notes.some((m) => m.label === n.label && m.value === n.value)) this.notes.push(n);
+    update('save', (s) => (s ? { ...s, notes: this.notes } : s));
+  }
+
+  private endScene() {
+    if (!this.session.scenesCompleted.includes(this.scene.id)) this.session.scenesCompleted.push(this.scene.id);
+    const key = sceneKey(this.o.packId, this.o.episode.id, this.scene.id);
+    update('scenes', (s) => ({ ...s, [key]: { plays: s[key]?.plays ?? 1, lastPlayedAt: Date.now(), completedAt: Date.now() } }));
+    if (!this.isLastScene) {
+      // Save at the start of the next scene so Continue picks up there.
+      const inkState = this.runner.saveState();
+      update('save', () => ({
+        packId: this.o.packId,
+        episodeId: this.o.episode.id,
+        sceneIndex: this.sceneIndex + 1,
+        inkState,
+        session: this.session,
+        notes: this.notes,
+      }));
+    }
+    this.interaction = { kind: 'scene-end', last: this.isLastScene };
+  }
+
+  private signal(s: Omit<Signal, 'band' | 'at'>) {
+    const { signal, state, change } = applySignal(s);
+    this.session.signals.push(signal);
+    if (change === 'up') this.items.push({ id: uid(), kind: 'level-up', band: state.band });
+    update('save', (sv) => (sv ? { ...sv, session: this.session } : sv));
+  }
+
+  private writeSave(inkState: string) {
+    update('save', () => ({
+      packId: this.o.packId,
+      episodeId: this.o.episode.id,
+      sceneIndex: this.sceneIndex,
+      inkState,
+      session: this.session,
+      notes: this.notes,
+    }));
+  }
+}

@@ -1,0 +1,898 @@
+{
+  "entrance": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "entry",
+      "way in"
+    ],
+    "antonyms": [
+      "exit",
+      "way out"
+    ],
+    "collocations": [
+      "main entrance",
+      "side entrance",
+      "at the entrance"
+    ],
+    "examples": {
+      "1": "I'm at the main entrance.",
+      "3": "Let's meet at the side entrance; it's less crowded."
+    },
+    "gap": {
+      "sentence": "I'm waiting at the main ___ of the mall.",
+      "distractors": [
+        "ceiling",
+        "ticket"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "She entranced the mall at 5pm.",
+        "The entrance of the price is high."
+      ],
+      "why": "\"Entrance\" is a noun for the place where you go in. For the action, use \"enter\" or \"go in\"."
+    },
+    "opposite": {
+      "sentence": "Let's meet at the entrance.",
+      "answer": "Let's meet at the exit.",
+      "distractors": [
+        "Let's meet at the front door.",
+        "Let's meet at the way in."
+      ]
+    },
+    "nuance": {
+      "options": [
+        "entrance",
+        "entry",
+        "gate"
+      ],
+      "situation": "The big glass doors you walk through into a hotel lobby.",
+      "why": "\"Entrance\" is the usual word for the doors into a building. \"Entry\" is more about the act or right of going in; a \"gate\" is usually outdoors, in a fence or wall."
+    }
+  },
+  "plate number": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "registration number",
+      "number plate"
+    ],
+    "antonyms": [],
+    "notes": {
+      "number plate": "the plate itself (British English)"
+    },
+    "collocations": [
+      "check the plate number",
+      "the plate number is",
+      "note down the plate number"
+    ],
+    "examples": {
+      "2": "What's the plate number?",
+      "3": "Always check the plate number before you get in."
+    },
+    "gap": {
+      "sentence": "The ___ is VBK 2391.",
+      "distractors": [
+        "car colour",
+        "driver's name"
+      ]
+    },
+    "nuance": {
+      "options": [
+        "plate number",
+        "car model",
+        "car colour"
+      ],
+      "situation": "Three silver cars are waiting. Which detail tells you for sure which car is yours?",
+      "why": "Many cars share a colour and model. Only the plate number is unique."
+    }
+  },
+  "one-way": {
+    "band": 2,
+    "pos": "adjective",
+    "synonyms": [
+      "single-direction"
+    ],
+    "antonyms": [
+      "two-way"
+    ],
+    "collocations": [
+      "one-way street",
+      "one-way road",
+      "one-way system"
+    ],
+    "examples": {
+      "2": "This road is one-way.",
+      "4": "The one-way system around the mall makes pickups tricky."
+    },
+    "gap": {
+      "sentence": "The driver can't turn here: it's a ___ street.",
+      "distractors": [
+        "two-way",
+        "quiet"
+      ]
+    },
+    "opposite": {
+      "sentence": "Cars can only go one way on this road.",
+      "answer": "Cars can go both ways on this road.",
+      "distractors": [
+        "Cars can only go north on this road.",
+        "This road is one-way."
+      ]
+    }
+  },
+  "mix-up": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "misunderstanding",
+      "confusion"
+    ],
+    "antonyms": [],
+    "notes": {
+      "misunderstanding": "more about meaning; a little more formal"
+    },
+    "collocations": [
+      "a mix-up with",
+      "sorry about the mix-up",
+      "there was a mix-up"
+    ],
+    "examples": {
+      "2": "Sorry, there was a mix-up.",
+      "3": "Sorry about the mix-up with the gates."
+    },
+    "gap": {
+      "sentence": "Sorry about the ___ with the gates. I was at Gate A.",
+      "distractors": [
+        "mix",
+        "mixed"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "I mix-upped the gates.",
+        "We had a big mix-up of rice."
+      ],
+      "why": "\"Mix-up\" (with a hyphen) is a noun: \"a mix-up\". The verb is two words: \"I mixed up the gates.\""
+    },
+    "nuance": {
+      "options": [
+        "mix-up",
+        "disaster",
+        "error"
+      ],
+      "situation": "You and your driver went to different gates. It's sorted out in five minutes.",
+      "why": "\"Mix-up\" is small and friendly. \"Disaster\" is far too strong; \"error\" sounds technical or formal."
+    }
+  },
+  "appreciate": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "be grateful for",
+      "value"
+    ],
+    "antonyms": [
+      "take for granted"
+    ],
+    "collocations": [
+      "really appreciate",
+      "appreciate your help",
+      "appreciate you waiting"
+    ],
+    "examples": {
+      "2": "Thanks, I appreciate it.",
+      "4": "I really appreciate you waiting for me."
+    },
+    "gap": {
+      "sentence": "Thank you for waiting. I really ___ it.",
+      "distractors": [
+        "apologise",
+        "expect"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "I appreciate to you for waiting.",
+        "I'm appreciate your help."
+      ],
+      "why": "\"Appreciate\" takes a direct object: \"I appreciate it\", \"I appreciate your help\". No \"to\", and no \"I'm\"."
+    },
+    "nuance": {
+      "options": [
+        "appreciate",
+        "thank",
+        "like"
+      ],
+      "situation": "Your colleague stayed late to help you. You want to show strong, sincere thanks: \"I really ___ it.\"",
+      "why": "\"I really appreciate it\" sounds sincere and warm. \"Thank\" needs a person (\"thank you\"); \"like\" is about enjoying something."
+    }
+  },
+  "arrive": {
+    "band": 1,
+    "pos": "verb",
+    "synonyms": [
+      "get here",
+      "reach"
+    ],
+    "antonyms": [
+      "leave",
+      "depart"
+    ],
+    "notes": {
+      "depart": "formal; for trains and planes"
+    },
+    "collocations": [
+      "arrive at",
+      "arrive in",
+      "just arrived"
+    ],
+    "examples": {
+      "1": "The driver has arrived.",
+      "3": "Your driver arrived a few minutes early and is waiting at Gate B."
+    },
+    "gap": {
+      "sentence": "Your Grab driver has ___. They're waiting outside.",
+      "distractors": [
+        "arrive",
+        "arrival"
+      ],
+      "answer": "arrived",
+      "why": "\"Has arrived\" (present perfect) says the driver is here now."
+    },
+    "usage": {
+      "wrong": [
+        "The driver arrived to Gate B.",
+        "I will arrive the mall at five."
+      ],
+      "why": "Use \"arrive at\" a place (a gate, a building) or \"arrive in\" a city. Never \"arrive to\", and never without a preposition."
+    },
+    "opposite": {
+      "sentence": "The driver has just arrived.",
+      "answer": "The driver has just left.",
+      "distractors": [
+        "The driver is here now.",
+        "The driver came a moment ago."
+      ]
+    }
+  },
+  "confirm": {
+    "band": 2,
+    "pos": "verb",
+    "synonyms": [
+      "check",
+      "verify"
+    ],
+    "antonyms": [
+      "cancel"
+    ],
+    "notes": {
+      "verify": "more formal"
+    },
+    "collocations": [
+      "confirm the time",
+      "confirm a booking",
+      "send a message to confirm"
+    ],
+    "examples": {
+      "2": "Can you confirm the time?",
+      "3": "I'll send a quick message to confirm the meeting point."
+    },
+    "gap": {
+      "sentence": "Send a short message to ___ the meeting point.",
+      "distractors": [
+        "confuse",
+        "congratulate"
+      ]
+    },
+    "nuance": {
+      "options": [
+        "confirm",
+        "check",
+        "guess"
+      ],
+      "situation": "You already agreed on Gate B. Now you send a message so there is no doubt.",
+      "why": "\"Confirm\" makes something certain and agreed. \"Check\" is finding out; \"guess\" is not knowing."
+    }
+  },
+  "guess": {
+    "band": 1,
+    "pos": "verb",
+    "synonyms": [
+      "estimate",
+      "predict"
+    ],
+    "antonyms": [
+      "know"
+    ],
+    "notes": {
+      "predict": "about the future"
+    },
+    "collocations": [
+      "make a guess",
+      "good guess",
+      "guess what"
+    ],
+    "examples": {
+      "1": "Can you guess what he will ask?",
+      "3": "My guess is that the driver will ask where I am."
+    },
+    "gap": {
+      "sentence": "I'm not sure, but let me ___: Gate B?",
+      "distractors": [
+        "know",
+        "forget"
+      ]
+    },
+    "opposite": {
+      "sentence": "I'm just guessing.",
+      "answer": "I know for sure.",
+      "distractors": [
+        "I think so.",
+        "Maybe."
+      ]
+    }
+  },
+  "different": {
+    "band": 1,
+    "pos": "adjective",
+    "synonyms": [
+      "other",
+      "separate"
+    ],
+    "antonyms": [
+      "same"
+    ],
+    "collocations": [
+      "different from",
+      "a different entrance",
+      "completely different"
+    ],
+    "examples": {
+      "1": "We are at different gates.",
+      "4": "Sorry, looks like we're at different entrances."
+    },
+    "gap": {
+      "sentence": "We're at ___ entrances. I'm at A, you're at B.",
+      "distractors": [
+        "same",
+        "difference"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "My gate is different with yours.",
+        "We are difference gates."
+      ],
+      "why": "Say \"different from\" (or \"different to\" in British English), not \"different with\". \"Difference\" is the noun."
+    },
+    "opposite": {
+      "sentence": "We're at different gates.",
+      "answer": "We're at the same gate.",
+      "distractors": [
+        "We're at other gates.",
+        "We're not at the same gate."
+      ]
+    }
+  },
+  "walk over": {
+    "band": 3,
+    "pos": "phrasal verb",
+    "synonyms": [
+      "walk across",
+      "come over"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "walk over to",
+      "I'll walk over"
+    ],
+    "examples": {
+      "2": "I'll walk over now.",
+      "3": "No worries, I'll walk over to Gate B."
+    },
+    "gap": {
+      "sentence": "No worries, I'll ___ to Gate B. It's not far.",
+      "distractors": [
+        "take over",
+        "look over"
+      ]
+    },
+    "nuance": {
+      "options": [
+        "walk over",
+        "walk out",
+        "walk away"
+      ],
+      "situation": "Your driver is at the next gate. You tell them you're coming to them.",
+      "why": "\"Walk over\" means going a short distance towards someone. \"Walk out\" is leaving, often angrily; \"walk away\" is leaving someone."
+    }
+  },
+  "take your time": {
+    "band": 2,
+    "pos": "phrase",
+    "synonyms": [
+      "no rush",
+      "no hurry"
+    ],
+    "antonyms": [
+      "hurry up"
+    ],
+    "collocations": [
+      "please take your time"
+    ],
+    "examples": {
+      "1": "Take your time.",
+      "3": "Take your time, I'll wait at the taxi stand."
+    },
+    "gap": {
+      "sentence": "Don't worry about me. ___, I'll wait here.",
+      "distractors": [
+        "Take a time",
+        "Hurry up"
+      ],
+      "answer": "Take your time"
+    },
+    "opposite": {
+      "sentence": "Take your time.",
+      "answer": "Please hurry.",
+      "distractors": [
+        "No rush.",
+        "There's no hurry."
+      ]
+    }
+  },
+  "guard": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "security guard"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "security guard",
+      "ask the guard"
+    ],
+    "examples": {
+      "1": "Ask the guard.",
+      "3": "The guard won't let cars stop at Gate A."
+    },
+    "gap": {
+      "sentence": "I can't stop here; the ___ will chase me away.",
+      "distractors": [
+        "guide",
+        "garden"
+      ]
+    }
+  },
+  "knock": {
+    "band": 2,
+    "pos": "verb",
+    "synonyms": [
+      "tap",
+      "rap"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "knock on the window",
+      "knock on the door",
+      "knock twice"
+    ],
+    "examples": {
+      "1": "Knock on the door.",
+      "3": "I knocked on the window, but it wasn't my car."
+    },
+    "gap": {
+      "sentence": "You ___ on the car window.",
+      "distractors": [
+        "knew",
+        "kick"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "I knocked the window open my car.",
+        "He knocked at me for help."
+      ],
+      "why": "You \"knock on\" a door or window to be heard. You don't knock a person to ask for help: you \"call\" or \"ask\" them."
+    }
+  },
+  "wave": {
+    "band": 1,
+    "pos": "verb",
+    "synonyms": [
+      "signal",
+      "gesture"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "wave at",
+      "wave goodbye",
+      "wave to someone"
+    ],
+    "examples": {
+      "1": "Wave at the driver.",
+      "3": "I'll wave so you can see me."
+    },
+    "gap": {
+      "sentence": "I'm next to the bank. I'll ___ so you can see me.",
+      "distractors": [
+        "wake",
+        "wear"
+      ]
+    }
+  },
+  "ride": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "trip",
+      "lift"
+    ],
+    "antonyms": [],
+    "notes": {
+      "lift": "British English; usually a free favour from a friend"
+    },
+    "collocations": [
+      "book a ride",
+      "a short ride",
+      "thanks for the ride"
+    ],
+    "examples": {
+      "1": "Thanks for the ride!",
+      "3": "The ride to the office took twenty minutes."
+    },
+    "gap": {
+      "sentence": "After the ___, you send a thank-you in the app.",
+      "distractors": [
+        "road",
+        "rice"
+      ]
+    },
+    "nuance": {
+      "options": [
+        "ride",
+        "lift",
+        "drive"
+      ],
+      "situation": "You pay for a Grab car to take you to work.",
+      "why": "A paid trip in someone's car is a \"ride\". A \"lift\" is usually a free favour from a friend; \"drive\" is what the driver does."
+    }
+  },
+  "book": {
+    "band": 2,
+    "pos": "verb",
+    "synonyms": [
+      "reserve",
+      "order"
+    ],
+    "antonyms": [
+      "cancel"
+    ],
+    "notes": {
+      "reserve": "more formal; tables and rooms"
+    },
+    "collocations": [
+      "book a ride",
+      "book a table",
+      "book online"
+    ],
+    "examples": {
+      "2": "I booked a Grab.",
+      "3": "Next time, book me again!"
+    },
+    "gap": {
+      "sentence": "I'll ___ a Grab to the office.",
+      "distractors": [
+        "read",
+        "borrow"
+      ]
+    },
+    "opposite": {
+      "sentence": "I booked a ride for 9am.",
+      "answer": "I cancelled my 9am ride.",
+      "distractors": [
+        "I reserved a ride for 9am.",
+        "My ride is at 9am."
+      ]
+    }
+  },
+  "clear": {
+    "band": 2,
+    "pos": "adjective",
+    "synonyms": [
+      "specific",
+      "plain"
+    ],
+    "antonyms": [
+      "vague",
+      "unclear"
+    ],
+    "collocations": [
+      "a clear answer",
+      "make it clear",
+      "clear instructions"
+    ],
+    "examples": {
+      "1": "Is that clear?",
+      "3": "You gave one clear meeting place."
+    },
+    "gap": {
+      "sentence": "Give the driver a ___ answer: one gate, one place.",
+      "distractors": [
+        "vague",
+        "clean"
+      ]
+    },
+    "opposite": {
+      "sentence": "Her instructions were clear.",
+      "answer": "Her instructions were confusing.",
+      "distractors": [
+        "Her instructions were simple.",
+        "Her instructions were easy to follow."
+      ]
+    }
+  },
+  "vague": {
+    "band": 3,
+    "pos": "adjective",
+    "synonyms": [
+      "unclear",
+      "fuzzy"
+    ],
+    "antonyms": [
+      "clear",
+      "specific"
+    ],
+    "collocations": [
+      "a vague answer",
+      "a vague plan",
+      "a bit vague"
+    ],
+    "examples": {
+      "3": "\"Anywhere\" is too vague for a driver.",
+      "4": "Her answer was a bit vague, so I asked again."
+    },
+    "gap": {
+      "sentence": "\"Anywhere is OK\" is too ___: the driver doesn't know where to go.",
+      "distractors": [
+        "clear",
+        "exact"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "Please vague the address.",
+        "The answer was very vagueness."
+      ],
+      "why": "\"Vague\" is an adjective: \"a vague answer\", \"too vague\". The noun is \"vagueness\"."
+    },
+    "nuance": {
+      "options": [
+        "vague",
+        "clear",
+        "precise"
+      ],
+      "situation": "Your friend says, \"Let's meet somewhere in KL sometime.\"",
+      "why": "No place and no time: the plan is vague."
+    }
+  },
+  "quiet": {
+    "band": 1,
+    "pos": "adjective",
+    "synonyms": [
+      "silent",
+      "calm"
+    ],
+    "antonyms": [
+      "noisy",
+      "loud"
+    ],
+    "collocations": [
+      "go quiet",
+      "a quiet place",
+      "keep quiet"
+    ],
+    "examples": {
+      "1": "The car is quiet.",
+      "3": "The driver went quiet for a moment, then replied."
+    },
+    "gap": {
+      "sentence": "The driver goes ___ for a moment. Then a new message arrives.",
+      "distractors": [
+        "quite",
+        "quick"
+      ],
+      "why": "\"Quiet\" (no noise) and \"quite\" (fairly) look alike but mean different things."
+    },
+    "opposite": {
+      "sentence": "The car park was very quiet.",
+      "answer": "The car park was very noisy.",
+      "distractors": [
+        "The car park was very calm.",
+        "The car park was silent."
+      ]
+    }
+  },
+  "sign": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "notice",
+      "board"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "the sign says",
+      "a road sign",
+      "follow the signs"
+    ],
+    "examples": {
+      "1": "Look at the sign.",
+      "3": "The sign above you says Gate A."
+    },
+    "gap": {
+      "sentence": "The ___ above the door says \"Gate A\".",
+      "distractors": [
+        "sing",
+        "sight"
+      ]
+    }
+  },
+  "look up": {
+    "band": 2,
+    "pos": "phrasal verb",
+    "synonyms": [
+      "glance up"
+    ],
+    "antonyms": [
+      "look down"
+    ],
+    "collocations": [
+      "look up at",
+      "look something up"
+    ],
+    "examples": {
+      "1": "Look up! The sign is there.",
+      "3": "You look up and see the sign for Gate A."
+    },
+    "gap": {
+      "sentence": "You ___ and see the sign: Gate A.",
+      "distractors": [
+        "look after",
+        "look like"
+      ]
+    }
+  },
+  "confused": {
+    "band": 2,
+    "pos": "adjective",
+    "synonyms": [
+      "puzzled",
+      "unsure"
+    ],
+    "antonyms": [
+      "sure"
+    ],
+    "collocations": [
+      "a bit confused",
+      "confused about",
+      "look confused"
+    ],
+    "examples": {
+      "1": "I'm confused.",
+      "3": "The driver looked confused when I waved."
+    },
+    "gap": {
+      "sentence": "He looks ___. That isn't your car.",
+      "distractors": [
+        "confusing",
+        "confuse"
+      ],
+      "why": "People feel \"confused\"; things that cause it are \"confusing\"."
+    },
+    "usage": {
+      "wrong": [
+        "I'm confusing about the gate number.",
+        "The map confused for me."
+      ],
+      "why": "People are \"confused\"; the thing that causes it is \"confusing\": \"I'm confused about the gate number.\""
+    }
+  },
+  "awkward": {
+    "band": 4,
+    "pos": "adjective",
+    "synonyms": [
+      "uncomfortable",
+      "embarrassing"
+    ],
+    "antonyms": [
+      "comfortable",
+      "relaxed"
+    ],
+    "collocations": [
+      "feel awkward",
+      "an awkward silence",
+      "a bit awkward"
+    ],
+    "examples": {
+      "3": "Too many apologies can feel awkward.",
+      "4": "There was an awkward silence after the joke."
+    },
+    "gap": {
+      "sentence": "Saying sorry five times can make the other person feel ___.",
+      "distractors": [
+        "awkwardly",
+        "award"
+      ]
+    },
+    "nuance": {
+      "options": [
+        "awkward",
+        "rude",
+        "angry"
+      ],
+      "situation": "You said sorry many times. The driver laughs and doesn't know what to say.",
+      "why": "That feeling is \"awkward\": a little uncomfortable, not angry or rude."
+    }
+  },
+  "wait": {
+    "band": 1,
+    "pos": "verb",
+    "synonyms": [
+      "hold on",
+      "stay"
+    ],
+    "antonyms": [
+      "leave"
+    ],
+    "collocations": [
+      "wait for",
+      "wait a moment",
+      "thanks for waiting"
+    ],
+    "examples": {
+      "1": "Please wait for me.",
+      "3": "Could you wait for me at Gate B, please?"
+    },
+    "gap": {
+      "sentence": "Could you ___ for me at Gate B, please?",
+      "distractors": [
+        "weight",
+        "wake"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "Please wait me at the gate.",
+        "I'm waiting you since ten."
+      ],
+      "why": "Say \"wait for\" someone: \"wait for me\". With a person, \"wait\" needs \"for\"."
+    }
+  },
+  "landmark": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "reference point"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "a famous landmark",
+      "use a landmark",
+      "next to a landmark"
+    ],
+    "examples": {
+      "2": "The bank is a good landmark.",
+      "4": "Giving a landmark, like the bank or the taxi stand, saves the driver time."
+    },
+    "gap": {
+      "sentence": "\"Next to the bank\" is a good ___ for drivers.",
+      "distractors": [
+        "landlord",
+        "landing"
+      ]
+    }
+  }
+}

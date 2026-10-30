@@ -1,0 +1,27 @@
+{
+  "id": "health",
+  "order": 4,
+  "icon": "🩺",
+  "characters": {
+    "Receptionist": { "name": "Receptionist", "avatar": "🏥" },
+    "Dr Wong": { "name": "Dr Wong", "avatar": "🩺" },
+    "Clinic assistant": { "name": "Clinic assistant", "avatar": "💊" }
+  },
+  "chapters": [
+    {
+      "id": "seeing-a-doctor",
+      "episodes": [
+        {
+          "id": "clinic_visit",
+          "story": "clinic_visit",
+          "minutes": 13,
+          "scenes": [
+            { "id": "c1_registration", "minutes": 4 },
+            { "id": "c2_the_doctor", "minutes": 4 },
+            { "id": "c3_your_medicine", "minutes": 5 }
+          ]
+        }
+      ]
+    }
+  ]
+}

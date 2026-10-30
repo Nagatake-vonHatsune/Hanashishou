@@ -1,0 +1,20 @@
+{
+  "tell_location": {
+    "1": { "text": "I'm at Gate A.", "features": ["basic_statement"] },
+    "2": { "text": "Sorry, I'm at Gate A, not Gate B.", "features": ["apology_opener", "contrast"] },
+    "3": { "text": "Ah, I think I'm at the other entrance, Gate A, next to the bank.", "features": ["hedge", "landmark"] },
+    "4": { "text": "Sorry, looks like we're at different entrances. I'm at Gate A, just by the bank.", "features": ["shared_framing", "precise_landmark"] }
+  },
+  "meeting_point": {
+    "1": { "text": "I will walk to Gate B.", "features": ["basic_statement"] },
+    "2": { "text": "No problem, I'll walk to Gate B. Can you wait there?", "features": ["reassurance", "direct_request"] },
+    "3": { "text": "No worries, I'll walk over to Gate B. Could you wait near the taxi stand?", "features": ["phrasal_verb", "softer_modal", "landmark"] },
+    "4": { "text": "That's fine, I'll come over to Gate B. Would you mind waiting by the taxi stand? I'll be there in about three minutes.", "features": ["indirect_request", "time_estimate"] }
+  },
+  "apologise_thank": {
+    "1": { "text": "Sorry. Thank you.", "features": ["basic_statement"] },
+    "2": { "text": "Sorry for the wait. Thank you for coming.", "features": ["reason_phrase"] },
+    "3": { "text": "Sorry about the mix-up, and thanks for waiting.", "features": ["precise_noun", "linked_clauses"] },
+    "4": { "text": "Sorry about the mix-up with the gates. I really appreciate you waiting.", "features": ["precise_detail", "appreciation_verb"] }
+  }
+}

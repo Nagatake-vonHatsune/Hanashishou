@@ -1,0 +1,109 @@
+# Writing content for Hanashishou 話匠
+
+Story content lives in `content/`, separate from the code. New scenes never need code changes.
+
+```
+content/
+  lang/en/ui.json                       UI strings (English UI)
+  lang/<lang>/shared.json               bands, tones, patterns, frameworks, ladder features
+  shared/frameworks.json                framework keys → exchange type
+  packs/<setting>/pack.json             chapters → episodes → scenes, characters
+  packs/<setting>/story/en/<story>.ink  the scenes, one knot per scene
+  packs/<setting>/ladders.json          Level Ladder entries (all four bands)
+  packs/<setting>/minigames.json        minigame data
+  packs/<setting>/vocab.json            vocabulary cards
+  packs/<setting>/lang/<lang>.json      titles, explainers, note labels, feature notes...
+```
+
+`npm run content` compiles every `.ink` file with inkjs's own compiler (free, runs at build time)
+and checks every tag. It fails with a line number when a reference is broken.
+`npm run lang:sync` adds any missing support-language keys as `【JA placeholder】`.
+
+## Scenes
+
+Each scene is an ink knot named after its `id` in `pack.json`, ending with `-> DONE`.
+Lines that start with `Name:` are spoken by that character (add them to `characters` in `pack.json`).
+Lines without a name are narration. Use `You:` for a scripted line of the student's.
+
+The student's band (1 to 4) is available as the ink variable `band`. Relationship values are ordinary
+ink variables (for example `VAR rel_driver = 0`), so tone has consequences.
+
+## Tags
+
+Line tags go at the end of the line. **Choice tags go inside the brackets**:
+`* [Sorry, I'm at Gate A. #tone: warm #lvl: 2 #ladder: tell_location #speak]`
+
+| Tag | On | Meaning |
+|---|---|---|
+| `#tone: warm/neutral/blunt/formal` | choice | Tone shown on the choice |
+| `#lvl: 1-4` | choice | Level of the sentence (feeds the level system) |
+| `#ladder: key` | choice | Key choice; links to `ladders.json` (all four bands required). Shows a Level Ladder card and feeds the Evaluator |
+| `#speak` | choice or `You:` line | Speak-aloud prompt with self-rating |
+| `#stretch` | line before choices | Stretch moment: choices above the student's band are marked ⚡ and count double |
+| `#explain: key` | line | "Why?" explainer, text in `lang/<lang>.json` as `explain.key` |
+| `#note: label=value` | line | Key detail for the notepad. The value must appear in the line. Needs `note.label` and `note.label.why` strings |
+| `#recall: label` | line before choices | Recall check against an earlier `#note`. Mark the right option `#correct` |
+| `#predict: key` | line before choices | Prediction, scored on the pattern card. Mark the right option `#correct`. Needs `predict.key.why` |
+| `#loop: key` | line | Marks a loop pass (shown as ↻ again) |
+| `#game: type:id` | line | Launches a minigame from `minigames.json`; the line text is the instruction |
+| `#pattern: type` + `#framework: key` | last line of a scene | Pattern card naming the framework |
+| `#vocab: word` | line or choice | Adds the word to the student's deck (card in `vocab.json`) |
+| `#speaker: Name` | line | Optional; overrides the `Name:` prefix |
+
+## Minigames (`minigames.json`)
+
+```json
+"grab_wait_front":  { "type": "sentence_builder", "direction": "front", "target": "Could you wait for me at Gate B, please?", "distractors": ["can"] },
+"office_draft":     { "type": "phrase_fit", "chunks": [ { "text": "No problem.", "role": "opener" }, { "text": "Could you send the draft today,", "role": "request" } ], "distractors": ["can or not?"] },
+"office_words":     { "type": "vocab_quiz", "words": ["deadline", "draft", "revert"], "count": 3 }
+```
+
+- `direction`: `front` builds from the first word, `back` from the last word.
+- Phrase Fit roles: `opener`, `request`, `reason`, `softener`, `detail`, `time`, `condition`, `check` (shown as slot labels).
+- A hint line can be added as `game.<id>.hint` in the pack's language files.
+
+## Vocabulary cards (`vocab.json`)
+
+Each word lives in exactly one pack (the student's deck is keyed by word). The meaning goes in the language
+files as `vocab.<word>.meaning`. Starter decks are simply a pack's cards grouped by `band`.
+
+```json
+"deadline": {
+  "band": 2, "pos": "noun",
+  "synonyms": ["due date", "cut-off"], "antonyms": [], "notes": { "cut-off": "optional nuance note" },
+  "collocations": ["meet a deadline", "miss a deadline"],
+  "examples": { "2": "The deadline is Wednesday.", "4": "We're on a tight deadline, so the draft will have to do." },
+  "gap":      { "sentence": "Can you meet the ___?", "distractors": ["headline", "dateline"], "answer": "optional, if the form differs", "why": "optional" },
+  "usage":    { "wrong": ["The deadline of me is Friday.", "I deadlined the report."], "why": "required" },
+  "opposite": { "sentence": "...", "answer": "...", "distractors": ["...", "..."], "why": "optional" },
+  "nuance":   { "options": ["deadline", "schedule", "appointment"], "situation": "...", "why": "required" }
+}
+```
+
+Every card needs `gap` and examples at two bands. The other quiz modes are used when the card has the data:
+synonym (`synonyms`), antonym (`antonyms`), correct usage (`usage`; the first example is the right answer),
+opposite sentence (`opposite`), nuance finder (`nuance`). Mixed draws from all of them, weighted towards the
+student's weakest mode. Synonym distractors are other headwords of the same part of speech, so write
+synonyms carefully: two headwords that share a synonym are never used as distractors for each other.
+
+## Rules the build checks
+
+- Every episode has at least one `#loop`, one `#recall`, one `#game` and one `#pattern` (SPEC 14.12).
+- Explainers can live in the pack's language file or in `content/lang/<lang>/shared.json` (use shared for
+  Malaysian English notes that appear in several settings, such as `msian_can_or_not`).
+
+## Patterns that work well
+
+- **Band-gated choices.** Show options around the student's level:
+  normal exchange `L1 {band <= 2}`, `L2 {band <= 3}`, `L3 {band >= 3}`, `L4 {band == 4}`;
+  stretch exchange `L1 {band == 1}`, `L2 {band <= 2}`, `L3 {band >= 2}`, `L4 {band >= 3}`.
+  Add a blunt or over-formal option to give tone consequences.
+- **Loops.** Put weak answers on once-only `*` choices that divert back to the loop, and good answers on
+  sticky `+` choices that exit, so the loop always resolves. Vary the wording with `{stopping: ...}`.
+- **No fail state.** Wrong recall answers explain and divert back for another try.
+- Keep key choices (with ladders) to a few per scene: each needs all four bands written.
+
+## Japanese
+
+Never put Japanese in `.ink` files. Support-language text lives only in `lang/` files. Every Japanese
+string must be reviewed by a native speaker before release; until then keep the `【JA placeholder】` marker.

@@ -1,0 +1,36 @@
+import { href, useProfile } from '../app/hooks';
+import { cs, t } from '../i18n';
+
+export function MyLevel() {
+  const profile = useProfile();
+  const recent = profile.history.slice(-12);
+  return (
+    <div class="screen my-level">
+      <header class="screen-head">
+        <a class="icon-btn" href={href.home()} aria-label={t('common.home')}>←</a>
+        <h1>{t('home.level')}</h1>
+      </header>
+      <div class="level-box big">
+        <div class="label">{t('results.overall')}</div>
+        <div class="value">{cs(`band.${profile.level.band}`)}</div>
+      </div>
+      <h2>{t('level.history')}</h2>
+      {recent.length === 0 ? (
+        <p class="muted">{t('level.noHistory')}</p>
+      ) : (
+        <ol class="trend">
+          {recent.map((r) => (
+            <li key={r.id}>
+              <a href={href.results(r.id)}>
+                <span class="bar" style={{ height: `${r.sessionBand * 25}%` }} title={cs(`band.${r.sessionBand}`)} />
+                <span class="date">{new Date(r.at).toLocaleDateString()}</span>
+                {r.provisional && <span class="prov">*</span>}
+              </a>
+            </li>
+          ))}
+        </ol>
+      )}
+      <p class="muted small">{t('level.trendNote')}</p>
+    </div>
+  );
+}

@@ -1,0 +1,142 @@
+// Renders one chat item. Dialogue lines, the student's lines, narration and the in-chat cards.
+
+import { useContext, useState } from 'preact/hooks';
+import { bi, cs, t } from '../i18n';
+import { highlight, words } from '../notepad';
+import { BilingualText } from './BilingualText';
+import { Explainer } from './Explainer';
+import { LadderCard } from './LadderCard';
+import { PatternCard } from './PatternCard';
+import { SpeechControls } from './SpeechControls';
+import { PlayContext } from './context';
+import type { Item } from '../app/player';
+import type { RecallCheck } from '../notepad';
+
+const RATING_ICON = { smooth: '😀', hesitated: '😅', skipped: '⏭' } as const;
+
+export function ChatItem({ item, onNotepadCheck }: { item: Item; onNotepadCheck: (id: string, picked: Set<number>) => void }) {
+  const ctx = useContext(PlayContext);
+  switch (item.kind) {
+    case 'line': {
+      const ch = ctx.characters[item.speaker];
+      return (
+        <div class="msg them">
+          <div class="avatar" aria-hidden="true">{ch?.avatar ?? item.speaker.slice(0, 1)}</div>
+          <div class="msg-body">
+            <div class="who">
+              {ch?.name ?? item.speaker}
+              {item.loop && <span class="loop-tag" title={t('loop.hint')}>↻ {t('loop.label')}</span>}
+            </div>
+            <div class="bubble">
+              {ctx.notepad === 'recall' && item.notes.length && !item.recall ? (
+                <RecallWords id={item.id} text={item.text} onCheck={onNotepadCheck} />
+              ) : (
+                <LineText text={item.text} values={ctx.notepad === 'off' ? [] : item.notes.map((n) => n.value)} />
+              )}
+              <SpeechControls text={item.text} />
+            </div>
+            {item.recall && <RecallFeedback check={item.recall} />}
+            {item.explain && <Explainer k={item.explain} />}
+          </div>
+        </div>
+      );
+    }
+    case 'narration':
+      return (
+        <div class="narration">
+          <p>{item.text}</p>
+          {item.explain && <Explainer k={item.explain} />}
+        </div>
+      );
+    case 'you':
+      return (
+        <div class="msg me">
+          <div class="msg-body">
+            <div class="who">
+              {item.guess ? t('predict.yourGuess') : t('you')}
+              {item.tone && <span class={`tone tone-${item.tone}`}>{cs(`tone.${item.tone}`)}</span>}
+              {item.stretch && <span class="stretch-tag">⚡ {t('stretch.label')}</span>}
+            </div>
+            <div class="bubble">
+              {item.text}
+              {item.rating && <span class="rating" title={t(`speak.${item.rating}`)}>{RATING_ICON[item.rating]}</span>}
+            </div>
+          </div>
+        </div>
+      );
+    case 'ladder':
+      return <LadderCard k={item.key} lvl={item.lvl} />;
+    case 'recall-result':
+      return (
+        <div class={`card recall-result ${item.correct ? 'good' : 'miss'}`}>
+          <p>{item.correct ? `✓ ${t('recall.right')}` : `✗ ${t('recall.wrong')}`}</p>
+          <BilingualText value={bi(`note.${item.label}.why`, ctx.supportLang, ctx.packId)} />
+        </div>
+      );
+    case 'game-result':
+      return (
+        <div class="card game-result">
+          🧱 {t('game.result', { pct: Math.round(item.score * 100) })}
+          {item.mistakes ? ` · ${t('game.result.mistakes', { n: item.mistakes })}` : ''}
+        </div>
+      );
+    case 'pattern':
+      return <PatternCard pattern={item.pattern} framework={item.framework} prediction={item.prediction} />;
+    case 'level-up':
+      return (
+        <div class="card level-up">
+          🦁 {t('level.up', { band: cs(`band.${item.band}`) })}
+        </div>
+      );
+  }
+}
+
+function LineText({ text, values }: { text: string; values: string[] }) {
+  return (
+    <span class="line-text">
+      {highlight(text, values).map((s, i) => (s.mark ? <mark key={i}>{s.text}</mark> : s.text))}
+    </span>
+  );
+}
+
+/** Notepad recall mode: tap the words you think matter, then check. */
+function RecallWords({ id, text, onCheck }: { id: string; text: string; onCheck: (id: string, picked: Set<number>) => void }) {
+  const [picked, setPicked] = useState<Set<number>>(new Set());
+  const toggle = (i: number) => {
+    const next = new Set(picked);
+    if (next.has(i)) next.delete(i);
+    else next.add(i);
+    setPicked(next);
+  };
+  return (
+    <span class="recall-words">
+      <span class="recall-hint">📝 {t('notepad.recall.hint')}</span>
+      <span>
+        {words(text).map((w, i) => (
+          <button key={i} type="button" class={`word${picked.has(i) ? ' on' : ''}`} onClick={() => toggle(i)}>
+            {w}
+          </button>
+        ))}
+      </span>
+      <button type="button" class="btn small" onClick={() => onCheck(id, picked)}>
+        {t('notepad.recall.check')}
+      </button>
+    </span>
+  );
+}
+
+function RecallFeedback({ check }: { check: RecallCheck }) {
+  const ctx = useContext(PlayContext);
+  return (
+    <div class="card recall-feedback">
+      {check.hits.length > 0 && <p>✓ {t('notepad.caught')}: {check.hits.map((n) => n.value).join(', ')}</p>}
+      {check.missed.map((n) => (
+        <div key={n.label} class="missed">
+          <p>✗ {t('notepad.missed')}: <mark>{n.value}</mark></p>
+          <BilingualText value={bi(`note.${n.label}.why`, ctx.supportLang, ctx.packId)} />
+        </div>
+      ))}
+      {check.extras.length > 0 && <p class="muted">{t('notepad.extras', { words: check.extras.join(', ') })}</p>}
+    </div>
+  );
+}

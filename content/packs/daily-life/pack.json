@@ -1,0 +1,25 @@
+{
+  "id": "daily-life",
+  "order": 3,
+  "icon": "🛵",
+  "characters": {
+    "Driver": { "name": "Faiz (Grab driver)", "avatar": "🚗" }
+  },
+  "chapters": [
+    {
+      "id": "getting-around",
+      "episodes": [
+        {
+          "id": "grab_pickup",
+          "story": "grab_pickup",
+          "minutes": 10,
+          "scenes": [
+            { "id": "s1_where_are_you", "minutes": 3 },
+            { "id": "s2_meeting_point", "minutes": 4 },
+            { "id": "s3_which_car", "minutes": 4 }
+          ]
+        }
+      ]
+    }
+  ]
+}

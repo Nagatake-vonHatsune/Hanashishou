@@ -1,0 +1,27 @@
+{
+  "id": "home-condo",
+  "order": 2,
+  "icon": "🏠",
+  "characters": {
+    "Aini": { "name": "Aini (management office)", "avatar": "🏢" },
+    "Guard": { "name": "Security guard", "avatar": "🛡️" },
+    "Mr Raju": { "name": "Mr Raju (technician)", "avatar": "🔧" }
+  },
+  "chapters": [
+    {
+      "id": "living-in-a-condo",
+      "episodes": [
+        {
+          "id": "ceiling_leak",
+          "story": "ceiling_leak",
+          "minutes": 12,
+          "scenes": [
+            { "id": "h1_report", "minutes": 3 },
+            { "id": "h2_the_visit", "minutes": 4 },
+            { "id": "h3_saturday", "minutes": 5 }
+          ]
+        }
+      ]
+    }
+  ]
+}
