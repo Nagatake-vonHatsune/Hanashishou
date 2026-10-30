@@ -45,3 +45,11 @@ version and show **Reload** (they never reload mid-scene on their own).
 
 If Cloudflare is ever unavailable, `dist/` (from `npm run build`) can be served by any static host,
 for example GitHub Pages.
+
+## Troubleshooting
+
+- **`npm error code ENOENT` … `syscall open` on the first build:** Cloudflare built a branch that has no
+  `package.json` (for example `main` before the app is merged). Set the branch under
+  **Settings → Build → Branch control**, then push a new commit. **Retry** rebuilds the *same* commit it tried
+  before, so it will fail the same way.
+- **Build fails with "Worker name does not match":** the Worker must be called `hanashishou`, as in `wrangler.jsonc`.
