@@ -1,6 +1,6 @@
 ---
-title: "English Speaking Practice Game: Product Spec"
-subtitle: "Handover brief for Claude Code, v2 (30 October 2026): adds Evaluator mode and Vocabulary Trainer"
+title: "Hanashishou 話匠: Product Spec"
+subtitle: "Handover brief for Claude Code, v3 (30 October 2026): adds name and identity; v2 added Evaluator mode and Vocabulary Trainer"
 ---
 
 # 1. Purpose
@@ -11,7 +11,14 @@ The goal is fast adaptation. Students should learn to recognise conversational p
 
 **Primary use:** practice at home, on a commute, or in flight (no internet).
 
-**Working title:** to be decided.
+## 1.1 Name and identity
+
+- **Name:** Hanashishou, always shown with its kanji **話匠** on the title screen and app icon. 話 (*hanashi*) means talk or story; 匠 (*shō*) means master craftsman, as in 巨匠 (*kyoshō*, maestro). Together: "craftsman of speech."
+- **Why the kanji must always appear:** written in romaji alone, *hanashishou* could be read by Japanese speakers as 話し症 ("talking condition"). The kanji fixes the meaning.
+- **Spelling:** "Hanashishou" everywhere in English text (not Hanashisho or Hanashishō). Repo and code identifiers: `hanashishou`.
+- **Tagline:** *Train with the master. Speak like a lion.*
+- **Mascot:** a lion master who coaches the student, representing confidence. The lion links both cultures: Japan's 獅子舞 (shishimai) and the lion dance students see at Chinese New Year in Malaysia. The mascot appears on the title screen, in explainer cards and in the Evaluator. Simple or ASCII art for the MVP. Mascot name to be decided.
+- **To check:** a native Japanese speaker should confirm the name reads naturally before any public release.
 
 # 2. Audience
 
@@ -302,6 +309,7 @@ The MVP is done when:
 # 16. Open items and risks
 
 - **Japanese reviewer:** not yet confirmed.
+- **Name check:** native-speaker reaction to "Hanashishou 話匠" still to be gathered (section 1.1).
 - **ink compiling:** confirm whether ink is compiled in the browser or at build time, and which tool is used, keeping the pipeline free.
 - **Ladder authoring load:** the Evaluator needs four-band versions of every key choice, which roughly multiplies writing effort for those lines. Keep key choices to a few per scene.
 - **Voice quality:** offline voices vary by device. The first-run check manages expectations.

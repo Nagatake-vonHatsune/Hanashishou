@@ -1,4 +1,6 @@
-# English Speaking Practice Game (working title)
+# Hanashishou 話匠
+
+*Train with the master. Speak like a lion.*
 
 A free, offline, browser-based game for practising spoken English through branching, chat-style conversations set in everyday life in Malaysia. Built for Japanese working adults learning English, playable on phone and PC.
 

@@ -1,6 +1,8 @@
 # Instructions for Claude Code
 
-Read SPEC.md in full before doing anything. It is the product spec and the source of truth.
+This project is **Hanashishou 話匠**, an offline English speaking-practice game. Read SPEC.md in full before doing anything. It is the product spec and the source of truth.
+
+Naming: always spell it "Hanashishou" in English text, use `hanashishou` for identifiers, and show the kanji 話匠 wherever the name appears in the UI (SPEC.md section 1.1).
 
 ## Current task: Phase 1 (MVP, SPEC.md section 14)
 
