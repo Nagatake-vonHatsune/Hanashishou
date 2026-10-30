@@ -1,0 +1,146 @@
+{
+  "ask_file": {
+    "1": {
+      "text": "Boleh hantar fail itu?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Bila ada masa, boleh tolong hantar fail itu?",
+      "features": [
+        "time_softener",
+        "polite_request"
+      ]
+    },
+    "3": {
+      "text": "Boleh tolong hantar fail itu sebelum mesyuarat hari Khamis? Saya hendak menyemaknya dahulu.",
+      "features": [
+        "polite_request",
+        "deadline",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "Kalau tidak menyusahkan, boleh hantar fail itu sebelum hari Khamis? Dengan itu, saya boleh kenal pasti apa-apa isu sebelum mesyuarat.",
+      "features": [
+        "conditional_softener",
+        "purpose_clause"
+      ]
+    }
+  },
+  "accept_draft": {
+    "1": {
+      "text": "Okey. Tolong hantar draf.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Tidak mengapa. Boleh hantar draf hari ini dan versi akhir kemudian?",
+      "features": [
+        "reassurance",
+        "two_step_plan"
+      ]
+    },
+    "3": {
+      "text": "Tiada masalah. Boleh hantar draf hari ini, dan angka muktamad selepas disahkan?",
+      "features": [
+        "polite_request",
+        "condition_clause"
+      ]
+    },
+    "4": {
+      "text": "Itu sesuai untuk saya. Kalau awak boleh hantar draf hari ini, saya akan mula menyemaknya, dan awak boleh hantar angka yang disahkan apabila sudah siap.",
+      "features": [
+        "positive_agreement",
+        "offers_own_action"
+      ]
+    }
+  },
+  "thank_colleague": {
+    "1": {
+      "text": "Terima kasih untuk fail itu.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Terima kasih kerana menghantar angka itu dengan segera.",
+      "features": [
+        "reason_phrase"
+      ]
+    },
+    "3": {
+      "text": "Terima kasih banyak-banyak kerana menghantar angka itu tepat pada masanya. Sangat membantu.",
+      "features": [
+        "intensifier",
+        "impact_statement"
+      ]
+    },
+    "4": {
+      "text": "Terima kasih kerana menghantar angka akhir sebelum mesyuarat. Saya tahu sekarang hujung bulan, jadi saya sangat menghargainya.",
+      "features": [
+        "shows_empathy",
+        "appreciation_verb"
+      ]
+    }
+  },
+  "decline_favour": {
+    "1": {
+      "text": "Maaf, saya tidak boleh. Saya sibuk pada hari Jumaat.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Maaf, hari Jumaat saya tidak boleh. Saya ada tarikh akhir. Mungkin boleh tanya Aisyah?",
+      "features": [
+        "gives_reason",
+        "offers_alternative"
+      ]
+    },
+    "3": {
+      "text": "Maaf, saya tidak dapat mengambil panggilan itu pada hari Jumaat kerana ada tarikh akhir pukul 4. Bolehkah Aisyah tolong?",
+      "features": [
+        "softened_refusal",
+        "precise_detail",
+        "standard_form"
+      ]
+    },
+    "4": {
+      "text": "Saya memang hendak membantu, tetapi saya terikat dengan tarikh akhir pukul 4 pada hari Jumaat. Adakah membantu kalau saya beri taklimat kepada Aisyah, atau saya ambil panggilan susulan minggu depan?",
+      "features": [
+        "positive_framing",
+        "offers_options"
+      ]
+    }
+  },
+  "offer_help": {
+    "1": {
+      "text": "Lain kali, beritahu awal. Saya boleh tolong.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Lain kali, kalau beritahu lebih awal, saya boleh tolong.",
+      "features": [
+        "condition_clause"
+      ]
+    },
+    "3": {
+      "text": "Kalau awak beritahu beberapa hari lebih awal lain kali, saya sudi membantu.",
+      "features": [
+        "conditional_offer"
+      ]
+    },
+    "4": {
+      "text": "Saya sudi membantu lain kali. Kalau beri notis dua tiga hari lebih awal, saya boleh rancang kerja saya.",
+      "features": [
+        "positive_agreement",
+        "conditional_offer"
+      ]
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "ask_file": {
+    "1": {
+      "text": "資料を送ってください。",
+      "features": [
+        "basic_request",
+        "te_kudasai"
+      ]
+    },
+    "2": {
+      "text": "お手すきのときに、資料を送っていただけますか。",
+      "features": [
+        "time_softener",
+        "te_itadakemasu"
+      ]
+    },
+    "3": {
+      "text": "木曜日の会議の前に、資料を送っていただけないでしょうか。事前に目を通しておきたいので。",
+      "features": [
+        "indirect_request",
+        "deadline",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "お忙しいところ恐れ入りますが、木曜日までに資料をお送りいただけますでしょうか。会議の前に気になる点を確認しておきたいと思いまして。",
+      "features": [
+        "cushion_word",
+        "humble_keigo",
+        "purpose_clause"
+      ]
+    }
+  },
+  "accept_draft": {
+    "1": {
+      "text": "はい。下書きを送ってください。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "大丈夫です。今日は下書きを、あとで最終版を送ってもらえますか。",
+      "features": [
+        "reassurance",
+        "two_step_plan"
+      ]
+    },
+    "3": {
+      "text": "大丈夫です。今日は下書きを送っていただいて、最終版は数字が確定してからお願いできますか。",
+      "features": [
+        "te_itadakemasu",
+        "condition_clause"
+      ]
+    },
+    "4": {
+      "text": "それで大丈夫です。今日下書きをいただければ先に進めておきますので、確定した数字はご準備ができ次第お送りください。",
+      "features": [
+        "positive_agreement",
+        "offers_own_action",
+        "condition_clause"
+      ]
+    }
+  },
+  "thank_colleague": {
+    "1": {
+      "text": "資料、ありがとうございます。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "早速送っていただいて、ありがとうございます。",
+      "features": [
+        "reason_phrase"
+      ]
+    },
+    "3": {
+      "text": "会議に間に合うように送っていただいて、本当にありがとうございました。おかげで助かりました。",
+      "features": [
+        "intensifier",
+        "impact_statement"
+      ]
+    },
+    "4": {
+      "text": "月末のお忙しい時期に、会議前に最終版を送っていただき、本当にありがとうございました。大変助かりました。",
+      "features": [
+        "shows_empathy",
+        "appreciation_verb"
+      ]
+    }
+  },
+  "decline_favour": {
+    "1": {
+      "text": "すみません、できません。金曜日は忙しいです。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "すみません、金曜日はできません。締め切りがあるんです。鈴木さんに聞いてみるのはどうですか。",
+      "features": [
+        "gives_reason",
+        "offers_alternative"
+      ]
+    },
+    "3": {
+      "text": "申し訳ないんですが、金曜日は4時締め切りの報告書があって、電話に出るのは難しいんです。鈴木さんにお願いできないでしょうか。",
+      "features": [
+        "softened_refusal",
+        "precise_detail",
+        "indirect_request"
+      ]
+    },
+    "4": {
+      "text": "ぜひお手伝いしたいんですが、金曜日は4時締め切りの報告書で手が離せなくて。鈴木さんに引き継ぎの説明をするか、来週のフォローの電話を私が担当するのはいかがでしょう。",
+      "features": [
+        "positive_framing",
+        "offers_options"
+      ]
+    }
+  },
+  "offer_help": {
+    "1": {
+      "text": "次は早く言ってください。手伝えます。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "次は、もっと早く言ってもらえたら手伝えます。",
+      "features": [
+        "condition_clause"
+      ]
+    },
+    "3": {
+      "text": "次は数日前に言ってもらえれば、喜んで手伝いますよ。",
+      "features": [
+        "conditional_offer"
+      ]
+    },
+    "4": {
+      "text": "次回もぜひお手伝いします。2、3日前に言っていただければ、予定を調整できますので。",
+      "features": [
+        "positive_agreement",
+        "conditional_offer",
+        "humble_keigo"
+      ]
+    }
+  }
+}
