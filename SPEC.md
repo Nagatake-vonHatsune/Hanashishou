@@ -1,0 +1,316 @@
+---
+title: "English Speaking Practice Game: Product Spec"
+subtitle: "Handover brief for Claude Code, v2 (30 October 2026): adds Evaluator mode and Vocabulary Trainer"
+---
+
+# 1. Purpose
+
+A free, offline, browser-based game for practising spoken English. Students play through short chat-style conversations, choose how to respond, say their lines aloud, and get explanations of why one response works better than another.
+
+The goal is fast adaptation. Students should learn to recognise conversational patterns, use reusable speech frameworks, predict where a conversation is going, and gain the confidence to improvise.
+
+**Primary use:** practice at home, on a commute, or in flight (no internet).
+
+**Working title:** to be decided.
+
+# 2. Audience
+
+- Japanese working adults living in Malaysia, taught by Sam.
+- Mixed English levels: beginner, intermediate, and those pushing towards advanced.
+- Support language for explanations: Japanese (from the MVP). Malay comes in a later phase.
+- Scenarios reflect their real lives in Malaysia, including Malaysian English they will hear (for example "can or not?", "lah"), explained but not taught for production.
+
+# 3. Non-negotiable principles
+
+1. **Free to run.** No paid APIs, no paid services, no runtime server. Hosting on free static tiers.
+2. **Offline-first.** After the first visit, the full game works in airplane mode.
+3. **Modular.** Content, languages, minigames and the level system are separate modules with clear interfaces, so each can grow without rewriting the others.
+4. **Scalable later.** Data collection, classroom mode and more languages bolt on in later phases without restructuring the MVP.
+5. **Speak aloud, no fail state.** The game prompts speech but does not listen or grade pronunciation. Mistakes lead to explanation and retry, never a game over.
+
+# 4. Core experience
+
+## 4.1 Look and feel
+
+- Chat-app interface, inspired by the dialogue-driven style of Antioch: Scarlet Bay, The Walking Dead and The Wolf Among Us.
+- Simple graphics: character avatars as initials, emoji or ASCII art. No illustrated scenes in the MVP.
+- Must work well one-handed on a phone and also on a PC browser.
+
+## 4.2 Structure
+
+- **Settings** (for example Office, Daily Life, Home and Condo, Health) contain **Chapters**, which contain **Episodes** (10 to 15 minutes), which contain **Scenes** (2 to 4 minutes, so a short commute is enough).
+- Characters remember how the student treated them (relationship values), so tone has consequences rather than simple right or wrong answers.
+
+## 4.3 Navigation (MVP)
+
+- Home: Continue, Browse, Random, Vocabulary, Framework Library, My Level, Settings.
+- During any scenario: an **End and evaluate** button, available at all times, which stops the scenario and opens the Evaluator (section 6.4).
+- Browse: Setting, then Chapter, then Episode, with completion markers.
+- **Random picker:** picks an unplayed or least-recently-played scene. Optional filters: setting, length, and difficulty band.
+
+# 5. Scene building blocks
+
+Every scene is assembled from these node types. Each is implemented as a separate UI component.
+
+| Node | What happens | Trains |
+|---|---|---|
+| Dialogue line | A character speaks (text + text-to-speech). | Listening |
+| Explainer card | Optional "why" panel: context, culture, tone. English + support language. | Nuance |
+| Choice | Branching options, each tagged by tone (warm, neutral, blunt, formal) and level. | Register, judgement |
+| Speak-aloud prompt | Student says the line aloud, then self-rates: smooth, hesitated, skipped. | Fluency, confidence |
+| Loop | The conversation circles a topic until handled well. Wording changes each pass; the theme stays. | Topic control |
+| Recall check | A character returns to something said earlier. Student must recall the detail or the phrase. | Active recall, listening |
+| Prediction | Before a scene, the student guesses what will be asked or what tone fits. Scored at the end. | Situational prediction |
+| Minigame | See section 8. | Sentence structure |
+| Pattern card | End-of-scene card naming the framework used. | Pattern recognition |
+
+# 6. Adaptive difficulty
+
+## 6.1 Levels
+
+Four internal bands. CEFR labels are approximate guides only.
+
+| Band | Label shown to student | Rough CEFR guide |
+|---|---|---|
+| 1 | Foundation | A2 |
+| 2 | Developing | B1 |
+| 3 | Confident | B2 |
+| 4 | Advanced | C1 |
+
+## 6.2 How the level moves (rules-based, offline)
+
+- **Signals:** the level of choices picked, self-ratings on speak-aloud prompts, minigame accuracy, recall-check accuracy.
+- The game keeps a rolling score over recent signals. Sustained strong performance moves the band up. Weak performance moves it down silently. The student never sees a demotion.
+- **Stretch moments:** roughly one in five key exchanges is pitched one band higher. Handling it well counts double towards moving up. This is the "occasional rev up" so students grow organically.
+- The current band is passed into the story script as a variable, so writers can vary character lines and choices by band.
+- The student can manually set a starting band, and adjust it in Settings.
+
+## 6.3 Level Ladder cards
+
+After key exchanges, show the same intent at several levels, with notes on what makes each step higher. This teaches students to see the difference between a lower-level and a higher-level sentence.
+
+Example (asking a colleague for a file):
+
+| Band | Sentence | What changed |
+|---|---|---|
+| 1 | Can you send me the file? | Basic request |
+| 2 | Could you send me the file when you have a moment? | Softer modal ("could"), time softener |
+| 3 | Would you mind sending me the file before Thursday's meeting? I'd like to review it first. | Indirect request, deadline, reason |
+| 4 | If it's not too much trouble, could you send the file through before Thursday? That way I can flag anything before we meet. | Conditional softener, phrasal verb, purpose clause |
+
+## 6.4 Evaluator mode
+
+Runs automatically at the end of a session, or whenever the student taps **End and evaluate**.
+
+**What it shows:**
+
+1. **Your level for this session:** a band (Foundation, Developing, Confident, Advanced) based on the choices made, minigame and recall results, and speaking self-ratings in this session. Shown next to the student's overall level across all sessions.
+2. **Sentences at your level:** 2 to 4 sentences the student actually chose this session that best represent the band they reached.
+3. **One level below and one level above:** for each of those sentences, the equivalent sentence one band lower and one band higher, with short notes on what changes between them (for example "adds a reason", "softer modal", "indirect request").
+4. **Next step:** the one or two sentence features that most separate the student from the next band, with a link to a scene that practises them.
+
+**Rules:**
+
+- **Honest about what it measures.** The game does not hear the student. The level reflects the sentences they chose and recognised, not their spoken accuracy. The results screen states this plainly in one line.
+- **Small samples are marked provisional.** If a session was ended early with too few signals, the result says "provisional" instead of overstating confidence.
+- **Never discouraging.** A session level lower than the overall level is framed as "this scene stretched you", not as a drop.
+- Results save locally and feed the My Level history screen (a simple trend over recent sessions).
+- The results screen is designed so it can later be exported or shared for classroom use (Phase 3), without changing its layout.
+
+**Content requirement:** every key choice in a script links to a Level Ladder entry (`#ladder: key`) holding the same intent at all four bands. The Evaluator pulls its below/above sentences from these entries, so writers must supply all four bands for every key choice.
+
+# 7. Notepad
+
+An optional panel beside the chat.
+
+- **Assist mode:** key details (names, times, amounts, places, what is being asked) are added automatically as they are spoken, and highlighted in the line.
+- **Recall mode (minigame):** the student taps the words they think matter. Their picks are compared with the key points marked in the script. Feedback shows what they missed and why it mattered.
+- **Off:** no notepad.
+
+Purpose: teach students what to pay attention to in spoken sentences.
+
+# 8. Minigames
+
+Each minigame is a self-contained module with a standard interface (input: prompt data from the script; output: score and mistakes). New minigames can be added without touching the story engine.
+
+**MVP minigames:**
+
+1. **Sentence Builder:** assemble a sentence from word tiles. Variants: build from the front, or build from the back (start with the end of the sentence).
+2. **Phrase Fit:** fit phrase chunks together to complete a longer sentence (for example opener + request + reason + softener).
+
+3. **Vocabulary Trainer:** see section 8.1. Runs both as a standalone mode from Home and as a short minigame inside scenes.
+
+**Later candidates:** tone sorting (arrange lines from casual to formal), level-up rewrite (pick the upgrade for a weak sentence), odd one out (which reply is inappropriate here), listening dictation from text-to-speech.
+
+## 8.1 Vocabulary Trainer
+
+A flashcard-and-quiz trainer in the style of Anki, using spaced repetition: words the student gets wrong come back sooner, words they know come back less often. Fully offline.
+
+**Where words come from:**
+
+- **From play:** key words in each scene are tagged (`#vocab: word`) and added to the student's deck automatically when the scene is played. The card keeps the sentence where the student met it.
+- **Starter decks:** a core deck per setting and per band, so students can train before playing.
+
+**Quiz modes:**
+
+| Mode | What the student does | Example |
+|---|---|---|
+| Synonym | Pick the word closest in meaning. | "urgent": pressing / casual / optional |
+| Antonym | Pick the opposite. | "reluctant": eager / unwilling / hesitant |
+| Best word | Choose the word that best fits a gap in a sentence. | "Could you ___ the meeting to Friday?" move / push / postpone |
+| Correct usage | Pick the sentence where the word is used correctly. | Which sentence uses "afford" correctly? |
+| Opposite sentence | Pick the sentence that means the opposite of the given one. | "I'm not against the idea." |
+| Nuance finder | Choose between near-synonyms by shade of meaning, tone or formality, with an explanation. | ask / request / demand |
+| Mixed | A blend of all modes, weighted towards the student's weakest. | |
+
+**Card content (per word):** the word, its band, a meaning in English plus the support language, the scene sentence where it was met, synonyms and antonyms with nuance notes, common word combinations (for example "make a request", not "do a request"), and one sentence at each of two bands showing it in use.
+
+**Session design:** short daily reviews (about 5 minutes) with a "due today" count on Home. Every answer, right or wrong, shows a one-line explanation, so the quiz teaches as well as tests.
+
+**Scheduling:** a simple, free, open-source spaced-repetition method that runs on the device. Claude Code to choose and document it, and keep it swappable as its own module.
+
+**Link to levels:** vocabulary results feed the level system (section 6) as one more signal, and the deck favours words from the student's current band and the band above.
+
+# 9. Pattern cards and Framework Library
+
+- Every scene is tagged with its exchange type: request, refusal, complaint, small talk, negotiation, apology, clarification, and so on.
+- At scene end, a pattern card names the framework, for example "acknowledge, reason, offer an alternative" for a polite refusal, or PREP (point, reason, example, point) for giving an opinion.
+- Cards are collected in a Framework Library, grouped by exchange type, each linking to every scene where it appeared. Seeing the same skeleton across office, clinic and condo is what builds adaptability.
+
+# 10. Languages and explainers
+
+- **All text is stored by language from day one** (story text, UI, explainers), even though the MVP ships English story content only.
+- Explainers display in English plus the student's chosen support language. MVP support languages: English-only and Japanese.
+- Adding Malay later is a content task: add a language file, no code changes.
+- **Japanese review:** Sam drafts at N3 level. All Japanese explainer text must be checked by a native speaker before release (reviewer to be confirmed).
+
+# 11. Text-to-speech
+
+Use the browser's built-in Web Speech API (speech synthesis). Implementation requirements, based on verified current behaviour:
+
+- **Prefer offline voices.** Each voice reports whether it runs locally (the `localService` flag). Filter for local English voices so audio works in flight.
+- **Chrome on desktop:** its built-in Google voices need an internet connection, with no offline fallback. Fall back to an operating-system voice when offline.
+- **iPhone and iPad:** every browser uses Safari's engine, so voice lists match Safari. Speech must start from a tap; speech triggered on a timer or on page load will be silent.
+- **Chrome on Android:** the voice list can be unreliable. Provide a voice picker in Settings and remember the choice.
+- Voices load asynchronously in some browsers. Wait for the voices-changed event before choosing.
+- Controls on every line: replay, and slow (reduced speech rate).
+- If no usable voice exists, the game still works with text only.
+- **First-run check:** a "test your voice offline" screen that tells the student whether their device can speak offline, and how to download a voice if not.
+
+# 12. Technical architecture
+
+## 12.1 Stack (constraints for Claude Code)
+
+- **Static Progressive Web App:** HTML, CSS and JavaScript. Installable to the home screen. A service worker caches the app and all content packs for offline play.
+- **Framework:** Claude Code's choice, but keep it light and free of any runtime server. No external fonts or scripts loaded at runtime (everything bundled, so it works offline).
+- **Story engine:** ink, inkle's open-source (MIT) scripting language for branching narrative, run in the browser by inkjs, its JavaScript port. Stories compile to JSON.
+- **Saving:** on the device only (IndexedDB or localStorage). Include a "reset progress" option.
+- **No analytics, no tracking, no network calls at runtime** in the MVP.
+
+## 12.2 Modules
+
+| Module | Responsibility |
+|---|---|
+| Story engine | Loads compiled ink, runs scenes, reads tags, passes variables (level band, relationships). |
+| Content packs | One pack per setting/chapter. Compiled story JSON + language files. Loaded on demand, cached for offline. |
+| UI components | One per node type (section 5). |
+| Minigames | Plug-in modules with a standard interface (section 8). |
+| Level system | Signals in, band out (section 6). Isolated so the rules can be tuned. |
+| Evaluator | Session and overall results, ladder comparisons, next step (section 6.4). |
+| Vocabulary | Word decks, quiz modes, spaced-repetition scheduler as a swappable sub-module (section 8.1). |
+| Notepad | Assist and recall modes (section 7). |
+| Speech | Voice selection, playback, offline check (section 11). |
+| Localisation | UI and explainer strings per language. |
+| Progress store | Local saves. Designed so a sync or export layer can be added in Phase 3. |
+
+## 12.3 Hosting and cost
+
+- Code in Sam's GitHub repository.
+- Deploy to Cloudflare. Cloudflare now recommends Workers with static assets for new projects (Pages is in maintenance mode). Static asset requests are free and unlimited on the free plan, which covers this whole app.
+- GitHub Pages is a free fallback.
+- Expected running cost: zero.
+
+# 13. Content authoring
+
+## 13.1 Workflow
+
+1. Claude drafts scenes in ink with Sam (chat or Claude Code).
+2. Sam reviews for realism and teaching value.
+3. Japanese explainers go to the native reviewer.
+4. Compile to JSON, add to a content pack, deploy.
+
+Story content stays separate from game code, so new scenarios never require code changes.
+
+## 13.2 Tag conventions (draft, Claude Code to finalise)
+
+ink lines and choices carry tags the game reads. Proposed tags:
+
+| Tag | Meaning |
+|---|---|
+| `#speaker: Name` | Who is speaking |
+| `#tone: warm/neutral/blunt/formal` | Tone of a choice |
+| `#lvl: 1-4` | Level of a choice or line |
+| `#explain: key` | Links to an explainer card in the language files |
+| `#note: label=value` | Key point for the notepad |
+| `#speak` | Turn this line into a speak-aloud prompt |
+| `#recall: key` | Recall check against an earlier key point |
+| `#game: type:id` | Launch a minigame |
+| `#pattern: type` | Exchange type for the pattern card |
+| `#stretch` | Stretch moment (one band higher) |
+| `#ladder: key` | Links a key choice to its Level Ladder entry (all four bands), used by the Evaluator |
+| `#vocab: word` | Adds a word to the student's vocabulary deck |
+
+Illustrative example (exact ink syntax for choice tags to be confirmed by Claude Code):
+
+```
+=== grab_pickup ===
+#speaker: Driver #note: pickup=Gate B #explain: msian_english_you_where
+Driver: Hello, I'm at Gate B already. You where?
+* [I'm coming now, two minutes.] #tone: neutral #lvl: 1
+* [Sorry, I'm on my way down. I'll be there in about two minutes.] #tone: warm #lvl: 2
+```
+
+# 14. MVP scope and acceptance criteria
+
+The MVP is done when:
+
+1. It installs to the home screen on iPhone, Android and desktop, and plays fully in airplane mode after the first visit.
+2. Browse (setting, chapter, episode) and the random picker (with filters) both work.
+3. All node types in section 5 work.
+4. Adaptive bands, stretch moments and Level Ladder cards work, and the starting band can be set manually.
+5. Notepad works in assist, recall and off modes.
+6. Sentence Builder (front and back variants) and Phrase Fit work.
+7. Text-to-speech prefers offline voices, has replay and slow controls, a voice picker, the first-run offline check, and a text-only fallback.
+8. English UI, with Japanese explainer display switchable (placeholder Japanese allowed until reviewed).
+9. Progress saves locally and can be reset.
+10. The Evaluator runs at session end and from End and evaluate, showing session and overall level, the student's own sentences at that level, the equivalents one band below and above, a next step, and a provisional flag for short sessions.
+11. The Vocabulary Trainer works offline with all seven quiz modes, spaced-repetition scheduling, words added automatically from played scenes, and a starter deck of about 100 words drawn from the sample episodes.
+12. 3 to 4 sample episodes, each using at least one loop, one recall check, one minigame and one pattern card:
+    - Office: asking a colleague for something by a deadline
+    - Home and Condo: reporting a leak to condo management
+    - Daily Life: a Grab pickup that goes slightly wrong
+    - Health: a clinic visit, describing symptoms and understanding instructions
+
+# 15. Roadmap
+
+| Phase | Scope |
+|---|---|
+| 1. MVP | Section 14. |
+| 2. Content | Grow the scenario pool, more settings, more minigames, full Framework Library, native-reviewed Japanese. |
+| 3. Data and classroom | Exportable results card, anonymised response logs to refine content, optional free sync layer, two-student classroom mode (each takes a role, as in Antioch), Malay support language. |
+
+# 16. Open items and risks
+
+- **Japanese reviewer:** not yet confirmed.
+- **ink compiling:** confirm whether ink is compiled in the browser or at build time, and which tool is used, keeping the pipeline free.
+- **Ladder authoring load:** the Evaluator needs four-band versions of every key choice, which roughly multiplies writing effort for those lines. Keep key choices to a few per scene.
+- **Voice quality:** offline voices vary by device. The first-run check manages expectations.
+- **Data and consent (Phase 3):** students are adults, but logs should still be anonymous, with consent obtained before collection.
+- **Malaysian English:** treat local features respectfully, as something to understand, not mock.
+
+# 17. Verification notes (as of 30 October 2026)
+
+- Cloudflare hosting: Workers static assets recommended over Pages for new projects; static asset requests free. Sources: Cloudflare Pages-to-Workers migration guide (developers.cloudflare.com); flaviocopes.com hosting free tiers (checked September 2026); morphllm.com Pages vs Workers 2026.
+- Text-to-speech: `localService` flag identifies offline voices; Chrome desktop voices are online-only; iOS browsers use Safari's engine; iOS requires speech to start from a user gesture. Sources: Readium "SpeechSynthesis in browsers and OSes"; MDN SpeechSynthesisVoice.localService; TestMu AI speech synthesis browser support (May 2026).
+- ink and inkjs: MIT-licensed; inkjs is a community-maintained JavaScript port that runs compiled JSON stories. Sources: github.com/inkle/ink.
+- Antioch: Scarlet Bay: two-player co-op detective game built around dialogue choices. Sources: videogamegeek.com; gamepressure.com.
