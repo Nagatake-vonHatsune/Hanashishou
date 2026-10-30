@@ -1,0 +1,26 @@
+{
+  "id": "office",
+  "order": 1,
+  "icon": "🏢",
+  "characters": {
+    "Priya": { "name": "Priya (Finance)", "avatar": "📊" },
+    "Mr Lim": { "name": "Mr Lim (your manager)", "avatar": "🗂️" }
+  },
+  "chapters": [
+    {
+      "id": "working-with-colleagues",
+      "episodes": [
+        {
+          "id": "report_deadline",
+          "story": "report_deadline",
+          "minutes": 12,
+          "scenes": [
+            { "id": "o1_the_request", "minutes": 3 },
+            { "id": "o2_not_ready", "minutes": 5 },
+            { "id": "o3_before_the_meeting", "minutes": 4 }
+          ]
+        }
+      ]
+    }
+  ]
+}

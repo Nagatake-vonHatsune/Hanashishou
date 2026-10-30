@@ -50,6 +50,48 @@ Line tags go at the end of the line. **Choice tags go inside the brackets**:
 | `#vocab: word` | line or choice | Adds the word to the student's deck (card in `vocab.json`) |
 | `#speaker: Name` | line | Optional; overrides the `Name:` prefix |
 
+## Minigames (`minigames.json`)
+
+```json
+"grab_wait_front":  { "type": "sentence_builder", "direction": "front", "target": "Could you wait for me at Gate B, please?", "distractors": ["can"] },
+"office_draft":     { "type": "phrase_fit", "chunks": [ { "text": "No problem.", "role": "opener" }, { "text": "Could you send the draft today,", "role": "request" } ], "distractors": ["can or not?"] },
+"office_words":     { "type": "vocab_quiz", "words": ["deadline", "draft", "revert"], "count": 3 }
+```
+
+- `direction`: `front` builds from the first word, `back` from the last word.
+- Phrase Fit roles: `opener`, `request`, `reason`, `softener`, `detail`, `time`, `condition`, `check` (shown as slot labels).
+- A hint line can be added as `game.<id>.hint` in the pack's language files.
+
+## Vocabulary cards (`vocab.json`)
+
+Each word lives in exactly one pack (the student's deck is keyed by word). The meaning goes in the language
+files as `vocab.<word>.meaning`. Starter decks are simply a pack's cards grouped by `band`.
+
+```json
+"deadline": {
+  "band": 2, "pos": "noun",
+  "synonyms": ["due date", "cut-off"], "antonyms": [], "notes": { "cut-off": "optional nuance note" },
+  "collocations": ["meet a deadline", "miss a deadline"],
+  "examples": { "2": "The deadline is Wednesday.", "4": "We're on a tight deadline, so the draft will have to do." },
+  "gap":      { "sentence": "Can you meet the ___?", "distractors": ["headline", "dateline"], "answer": "optional, if the form differs", "why": "optional" },
+  "usage":    { "wrong": ["The deadline of me is Friday.", "I deadlined the report."], "why": "required" },
+  "opposite": { "sentence": "...", "answer": "...", "distractors": ["...", "..."], "why": "optional" },
+  "nuance":   { "options": ["deadline", "schedule", "appointment"], "situation": "...", "why": "required" }
+}
+```
+
+Every card needs `gap` and examples at two bands. The other quiz modes are used when the card has the data:
+synonym (`synonyms`), antonym (`antonyms`), correct usage (`usage`; the first example is the right answer),
+opposite sentence (`opposite`), nuance finder (`nuance`). Mixed draws from all of them, weighted towards the
+student's weakest mode. Synonym distractors are other headwords of the same part of speech, so write
+synonyms carefully: two headwords that share a synonym are never used as distractors for each other.
+
+## Rules the build checks
+
+- Every episode has at least one `#loop`, one `#recall`, one `#game` and one `#pattern` (SPEC 14.12).
+- Explainers can live in the pack's language file or in `content/lang/<lang>/shared.json` (use shared for
+  Malaysian English notes that appear in several settings, such as `msian_can_or_not`).
+
 ## Patterns that work well
 
 - **Band-gated choices.** Show options around the student's level:

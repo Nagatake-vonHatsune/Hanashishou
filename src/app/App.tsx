@@ -8,6 +8,9 @@ import { Results } from '../screens/Results';
 import { MyLevel } from '../screens/MyLevel';
 import { Settings } from '../screens/Settings';
 import { VoiceCheck } from '../screens/VoiceCheck';
+import { Random } from '../screens/Random';
+import { Vocabulary } from '../screens/Vocabulary';
+import { Frameworks } from '../screens/Frameworks';
 import { loadIndex } from '../content/loader';
 import { loadStrings } from '../i18n';
 import { loadProfile } from '../store';
@@ -51,6 +54,15 @@ export function App() {
         break;
       case 'level':
         screen = <MyLevel />;
+        break;
+      case 'random':
+        screen = <Random />;
+        break;
+      case 'vocab':
+        screen = <Vocabulary />;
+        break;
+      case 'frameworks':
+        screen = <Frameworks />;
         break;
       case 'settings':
         screen = <Settings />;

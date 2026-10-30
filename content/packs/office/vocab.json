@@ -1,0 +1,794 @@
+{
+  "figures": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "numbers",
+      "data"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "sales figures",
+      "the latest figures",
+      "confirm the figures"
+    ],
+    "examples": {
+      "2": "Can you send the figures?",
+      "3": "The Q3 sales figures aren't confirmed yet."
+    },
+    "gap": {
+      "sentence": "I need the Q3 sales ___ for the meeting.",
+      "distractors": [
+        "fingers",
+        "shapes"
+      ],
+      "why": "\"Figures\" means numbers here. (\"Fingers\" sounds similar but means the parts of your hand!)"
+    }
+  },
+  "deadline": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "due date",
+      "cut-off"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "meet a deadline",
+      "miss a deadline",
+      "a tight deadline"
+    ],
+    "examples": {
+      "2": "The deadline is Wednesday.",
+      "4": "We're on a tight deadline, so the draft will have to do for now."
+    },
+    "gap": {
+      "sentence": "Can you meet the ___? We need it by Wednesday, 3pm.",
+      "distractors": [
+        "headline",
+        "dateline"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "The deadline of me is Friday.",
+        "I deadlined the report."
+      ],
+      "why": "\"Deadline\" is a noun: \"the deadline is Friday\", \"meet a deadline\". It isn't a verb."
+    },
+    "nuance": {
+      "options": [
+        "deadline",
+        "schedule",
+        "appointment"
+      ],
+      "situation": "The figures must be sent by Wednesday, 3pm, at the latest.",
+      "why": "A fixed \"at the latest\" time is a deadline. A schedule is a plan of times; an appointment is a meeting at a set time."
+    }
+  },
+  "month-end": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "end of the month"
+    ],
+    "antonyms": [
+      "start of the month"
+    ],
+    "collocations": [
+      "month-end closing",
+      "at month-end",
+      "month-end reports"
+    ],
+    "examples": {
+      "2": "Finance is busy at month-end.",
+      "3": "Sorry, super busy today, month-end closing."
+    },
+    "gap": {
+      "sentence": "Finance is always busy at ___, when they close the accounts.",
+      "distractors": [
+        "midday",
+        "breakfast"
+      ]
+    }
+  },
+  "review": {
+    "band": 2,
+    "pos": "verb",
+    "synonyms": [
+      "check",
+      "go over"
+    ],
+    "antonyms": [
+      "ignore"
+    ],
+    "notes": {
+      "go over": "more casual"
+    },
+    "collocations": [
+      "review a file",
+      "review the figures",
+      "review it first"
+    ],
+    "examples": {
+      "2": "I'll review the file.",
+      "3": "I'd like to review it before the meeting."
+    },
+    "gap": {
+      "sentence": "I'd like to ___ the figures before Thursday's meeting.",
+      "distractors": [
+        "remind",
+        "renew"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "I reviewed to the report.",
+        "Please review me the file."
+      ],
+      "why": "\"Review\" needs a direct object: \"review the report\". Don't add \"to\", and don't put a person straight after it."
+    }
+  },
+  "draft": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "first version",
+      "rough copy"
+    ],
+    "antonyms": [
+      "final version"
+    ],
+    "collocations": [
+      "send the draft",
+      "first draft",
+      "a rough draft"
+    ],
+    "examples": {
+      "2": "Here is the draft.",
+      "3": "Could you send the draft today, and the final figures later?"
+    },
+    "gap": {
+      "sentence": "Send me the ___ first. The final version can come tomorrow.",
+      "distractors": [
+        "drought",
+        "drift"
+      ]
+    },
+    "opposite": {
+      "sentence": "This is only the draft.",
+      "answer": "This is the final version.",
+      "distractors": [
+        "This is the first version.",
+        "This may still change."
+      ]
+    },
+    "nuance": {
+      "options": [
+        "draft",
+        "final",
+        "copy"
+      ],
+      "situation": "The numbers may still change after the boss checks them.",
+      "why": "A version that may still change is a \"draft\"."
+    }
+  },
+  "final": {
+    "band": 1,
+    "pos": "adjective",
+    "synonyms": [
+      "last",
+      "finished"
+    ],
+    "antonyms": [
+      "first",
+      "draft"
+    ],
+    "collocations": [
+      "final version",
+      "final answer",
+      "final figures"
+    ],
+    "examples": {
+      "1": "This is the final version.",
+      "3": "The final figures will come by 10am."
+    },
+    "gap": {
+      "sentence": "The ___ version will come by Thursday, 10am.",
+      "distractors": [
+        "finally",
+        "fine"
+      ],
+      "why": "\"Final\" is the adjective before a noun; \"finally\" is an adverb."
+    }
+  },
+  "version": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "edition"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "final version",
+      "latest version",
+      "new version"
+    ],
+    "examples": {
+      "2": "Is this the latest version?",
+      "4": "Please make sure you're working from the latest version of the file."
+    },
+    "gap": {
+      "sentence": "Is this the latest ___ of the file?",
+      "distractors": [
+        "vision",
+        "person"
+      ]
+    }
+  },
+  "revert": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "reply",
+      "get back to"
+    ],
+    "antonyms": [],
+    "notes": {
+      "get back to": "clearest for international colleagues"
+    },
+    "collocations": [
+      "I'll revert",
+      "revert to you"
+    ],
+    "examples": {
+      "3": "I'll revert to you by Friday.",
+      "4": "In emails to colleagues abroad, I write \"I'll get back to you\" instead of \"I'll revert\"."
+    },
+    "gap": {
+      "sentence": "Priya says, \"I'll ___ to you\": she means she'll reply.",
+      "distractors": [
+        "revise",
+        "reverse"
+      ]
+    }
+  },
+  "flag": {
+    "band": 4,
+    "pos": "verb",
+    "synonyms": [
+      "point out",
+      "highlight",
+      "raise"
+    ],
+    "antonyms": [
+      "ignore",
+      "overlook"
+    ],
+    "collocations": [
+      "flag a problem",
+      "flag anything",
+      "flag it up"
+    ],
+    "examples": {
+      "3": "Please flag any problems.",
+      "4": "That way I can flag anything before we meet."
+    },
+    "gap": {
+      "sentence": "Send it early so I can ___ any problems before the meeting.",
+      "distractors": [
+        "flat",
+        "flap"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "I flagged at the problem.",
+        "Please flag me the report."
+      ],
+      "why": "You \"flag\" a problem: \"flag any problems\". No \"at\", and no person straight after it."
+    },
+    "nuance": {
+      "options": [
+        "flag",
+        "fix",
+        "hide"
+      ],
+      "situation": "You notice a strange number in the report. You tell your manager so they can look at it.",
+      "why": "Pointing out a problem so others notice it is \"flagging\" it."
+    }
+  },
+  "meeting": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "discussion"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "have a meeting",
+      "in a meeting",
+      "before the meeting"
+    ],
+    "examples": {
+      "1": "The meeting is at 11.",
+      "3": "I'd like to review it before Thursday's meeting."
+    },
+    "gap": {
+      "sentence": "Our ___ with the director is at 11am.",
+      "distractors": [
+        "meaning",
+        "meat"
+      ]
+    }
+  },
+  "busy": {
+    "band": 1,
+    "pos": "adjective",
+    "synonyms": [
+      "occupied",
+      "swamped"
+    ],
+    "antonyms": [
+      "free",
+      "available"
+    ],
+    "notes": {
+      "swamped": "informal; very busy"
+    },
+    "collocations": [
+      "super busy",
+      "busy with",
+      "a busy day"
+    ],
+    "examples": {
+      "1": "Sorry, I'm busy now.",
+      "3": "Priya is busy with month-end closing."
+    },
+    "gap": {
+      "sentence": "Sorry, I'm super ___ today. Month-end closing.",
+      "distractors": [
+        "bossy",
+        "easy"
+      ]
+    },
+    "opposite": {
+      "sentence": "I'm really busy this afternoon.",
+      "answer": "I'm free this afternoon.",
+      "distractors": [
+        "I've got a lot to do this afternoon.",
+        "I'm swamped this afternoon."
+      ]
+    }
+  },
+  "manager": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "boss",
+      "supervisor"
+    ],
+    "antonyms": [],
+    "notes": {
+      "boss": "informal"
+    },
+    "collocations": [
+      "my manager",
+      "line manager",
+      "ask your manager"
+    ],
+    "examples": {
+      "1": "My manager is Mr Lim.",
+      "3": "My manager asked when the final figures would arrive."
+    },
+    "gap": {
+      "sentence": "Mr Lim is my ___. He leads our team.",
+      "distractors": [
+        "manage",
+        "management"
+      ]
+    }
+  },
+  "request": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "ask"
+    ],
+    "antonyms": [],
+    "notes": {
+      "ask": "informal noun: \"a big ask\""
+    },
+    "collocations": [
+      "make a request",
+      "a polite request",
+      "a request for"
+    ],
+    "examples": {
+      "2": "I have a small request.",
+      "3": "Thanks for making the request so clear."
+    },
+    "gap": {
+      "sentence": "I'd like to make a small ___: could you send the file?",
+      "distractors": [
+        "require",
+        "question"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "I requested for the file.",
+        "Can I request you the figures?"
+      ],
+      "why": "As a verb, \"request\" takes the thing directly: \"I requested the file\" (no \"for\"). As a noun: \"a request for the file\"."
+    },
+    "nuance": {
+      "options": [
+        "request",
+        "demand",
+        "order"
+      ],
+      "situation": "You politely ask a colleague in another team to send you something.",
+      "why": "A polite ask is a \"request\". A \"demand\" is forceful; an \"order\" comes from someone with authority."
+    }
+  },
+  "reason": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "cause",
+      "purpose"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "the reason is",
+      "a good reason",
+      "for this reason"
+    ],
+    "examples": {
+      "1": "What's the reason?",
+      "3": "Giving a reason makes a request sound more polite."
+    },
+    "gap": {
+      "sentence": "Give a short ___: \"I'd like to review it first.\"",
+      "distractors": [
+        "season",
+        "raisin"
+      ]
+    }
+  },
+  "in time": {
+    "band": 2,
+    "pos": "phrase",
+    "synonyms": [
+      "early enough"
+    ],
+    "antonyms": [
+      "too late"
+    ],
+    "collocations": [
+      "just in time",
+      "in time for",
+      "get it in time"
+    ],
+    "examples": {
+      "2": "I got there just in time.",
+      "3": "Thanks for getting the figures to me in time."
+    },
+    "gap": {
+      "sentence": "Thanks for getting the figures to me ___ for the meeting.",
+      "distractors": [
+        "at time",
+        "by time"
+      ]
+    },
+    "nuance": {
+      "options": [
+        "in time",
+        "on time",
+        "late"
+      ],
+      "situation": "The file arrives at 10:55. The meeting starts at 11:00. You can still read it first.",
+      "why": "Early enough before something is \"in time\". \"On time\" means at the planned time, not late."
+    }
+  },
+  "quickly": {
+    "band": 1,
+    "pos": "adverb",
+    "synonyms": [
+      "fast",
+      "promptly"
+    ],
+    "antonyms": [
+      "slowly"
+    ],
+    "notes": {
+      "promptly": "more formal"
+    },
+    "collocations": [
+      "so quickly",
+      "reply quickly",
+      "as quickly as possible"
+    ],
+    "examples": {
+      "1": "She replied quickly.",
+      "2": "Thank you for sending the figures so quickly."
+    },
+    "gap": {
+      "sentence": "Thank you for sending the figures so ___.",
+      "distractors": [
+        "quick",
+        "quiet"
+      ],
+      "why": "\"Quickly\" (adverb) describes how she sent them; \"quick\" is the adjective."
+    },
+    "opposite": {
+      "sentence": "She answered quickly.",
+      "answer": "She answered slowly.",
+      "distractors": [
+        "She answered fast.",
+        "She answered at once."
+      ]
+    }
+  },
+  "formal": {
+    "band": 2,
+    "pos": "adjective",
+    "synonyms": [
+      "official",
+      "proper"
+    ],
+    "antonyms": [
+      "casual",
+      "informal"
+    ],
+    "collocations": [
+      "too formal",
+      "a formal email",
+      "formal language"
+    ],
+    "examples": {
+      "2": "This email is very formal.",
+      "3": "\"I am deeply grateful\" is too formal for a colleague."
+    },
+    "gap": {
+      "sentence": "Haha, so ___! You can just say \"thanks\".",
+      "distractors": [
+        "formula",
+        "normal"
+      ]
+    },
+    "opposite": {
+      "sentence": "Her email was very formal.",
+      "answer": "Her email was very casual.",
+      "distractors": [
+        "Her email was very polite.",
+        "Her email was very serious."
+      ]
+    },
+    "nuance": {
+      "options": [
+        "formal",
+        "friendly",
+        "rude"
+      ],
+      "situation": "You write \"I am deeply grateful for your kind cooperation\" to a colleague you have lunch with.",
+      "why": "It sounds like an official letter: \"formal\". Not rude, but distant."
+    }
+  },
+  "grateful": {
+    "band": 3,
+    "pos": "adjective",
+    "synonyms": [
+      "thankful",
+      "appreciative"
+    ],
+    "antonyms": [
+      "ungrateful"
+    ],
+    "collocations": [
+      "grateful for",
+      "really grateful",
+      "I'd be grateful if"
+    ],
+    "examples": {
+      "2": "I'm grateful for your help.",
+      "4": "I'd be grateful if you could send it by Friday."
+    },
+    "gap": {
+      "sentence": "I'm really ___ for your help this week.",
+      "distractors": [
+        "great",
+        "greedy"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "I'm grateful to your help.",
+        "Thank you, I'm grateful with you."
+      ],
+      "why": "You are grateful \"for\" something and grateful \"to\" a person: \"I'm grateful to you for your help.\""
+    }
+  },
+  "cooperation": {
+    "band": 4,
+    "pos": "noun",
+    "synonyms": [
+      "teamwork",
+      "collaboration"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "thank you for your cooperation",
+      "close cooperation",
+      "in cooperation with"
+    ],
+    "examples": {
+      "3": "Thank you for your cooperation.",
+      "4": "The project needed close cooperation between Finance and Sales."
+    },
+    "gap": {
+      "sentence": "This project needs close ___ between Finance and Sales.",
+      "distractors": [
+        "corporation",
+        "operation"
+      ]
+    }
+  },
+  "delay": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "hold-up"
+    ],
+    "antonyms": [],
+    "notes": {
+      "hold-up": "informal"
+    },
+    "collocations": [
+      "a short delay",
+      "sorry for the delay",
+      "cause a delay"
+    ],
+    "examples": {
+      "2": "Sorry for the delay.",
+      "3": "There was a delay because the figures weren't confirmed."
+    },
+    "gap": {
+      "sentence": "Sorry for the ___. The figures aren't confirmed yet.",
+      "distractors": [
+        "delete",
+        "daily"
+      ]
+    }
+  },
+  "plan": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "arrangement"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "a new plan",
+      "change of plan",
+      "make a plan"
+    ],
+    "examples": {
+      "1": "What's the plan?",
+      "3": "That was the first plan, before the delay."
+    },
+    "gap": {
+      "sentence": "That was the first ___, before the delay.",
+      "distractors": [
+        "plane",
+        "plant"
+      ]
+    }
+  },
+  "trouble": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "bother",
+      "effort"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "not too much trouble",
+      "no trouble",
+      "sorry for the trouble"
+    ],
+    "examples": {
+      "2": "Sorry for the trouble.",
+      "4": "If it's not too much trouble, could you send the file through before Thursday?"
+    },
+    "gap": {
+      "sentence": "If it's not too much ___, could you send it today?",
+      "distractors": [
+        "travel",
+        "double"
+      ]
+    }
+  },
+  "whatever": {
+    "band": 2,
+    "pos": "pronoun",
+    "synonyms": [
+      "anything"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "whatever you like",
+      "whatever is fine"
+    ],
+    "examples": {
+      "2": "Whatever is fine with me.",
+      "4": "Answering \"whatever\" can sound as if you don't care, so say what you need."
+    },
+    "gap": {
+      "sentence": "___ you send is fine. (But it's better to be specific!)",
+      "distractors": [
+        "Whenever",
+        "However"
+      ],
+      "answer": "Whatever"
+    }
+  },
+  "sales": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "revenue"
+    ],
+    "antonyms": [
+      "purchases"
+    ],
+    "notes": {
+      "revenue": "the money from sales"
+    },
+    "collocations": [
+      "sales figures",
+      "sales team",
+      "Q3 sales"
+    ],
+    "examples": {
+      "2": "Sales were good this year.",
+      "3": "I need the Q3 sales figures for the meeting."
+    },
+    "gap": {
+      "sentence": "I need the Q3 ___ figures for Thursday.",
+      "distractors": [
+        "sails",
+        "sale"
+      ],
+      "why": "\"Sales figures\" (plural \"sales\") is the usual phrase."
+    }
+  },
+  "send through": {
+    "band": 3,
+    "pos": "phrasal verb",
+    "synonyms": [
+      "send over",
+      "forward"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "send it through",
+      "send the file through"
+    ],
+    "examples": {
+      "2": "Can you send it through?",
+      "4": "Could you send the file through before Thursday?"
+    },
+    "gap": {
+      "sentence": "Could you send the file ___ before Thursday?",
+      "distractors": [
+        "though",
+        "thorough"
+      ],
+      "answer": "through",
+      "why": "\"Send through\" = send (a file). \"Though\" and \"thorough\" look similar but mean different things."
+    }
+  }
+}

@@ -5,7 +5,8 @@
 
 import { StoryRunner, type InkChoice, type InkLine } from '../engine/runner';
 import { TagSet, parseGame, parseNote, type NoteTag } from '../engine/tags';
-import { choiceValue, recordSignal, SPEAK_VALUES, type Signal, type SpeakRating } from '../level';
+import { choiceValue, SPEAK_VALUES, type Signal, type SpeakRating } from '../level';
+import { applySignal } from './signals';
 import { checkRecall, words, type Note, type RecallCheck } from '../notepad';
 import { evaluate, type EvalResult, type SessionRecord } from '../evaluator';
 import { getProfile, sceneKey, update } from '../store';
@@ -315,11 +316,8 @@ export class Player {
   }
 
   private signal(s: Omit<Signal, 'band' | 'at'>) {
-    const level = getProfile().level;
-    const full: Signal = { ...s, band: level.band, at: Date.now() };
-    this.session.signals.push(full);
-    const { state, change } = recordSignal(level, full);
-    update('level', () => state);
+    const { signal, state, change } = applySignal(s);
+    this.session.signals.push(signal);
     if (change === 'up') this.items.push({ id: uid(), kind: 'level-up', band: state.band });
     update('save', (sv) => (sv ? { ...sv, session: this.session } : sv));
   }

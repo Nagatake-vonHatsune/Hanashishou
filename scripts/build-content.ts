@@ -18,6 +18,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { KNOWN_TAGS, TONES, parseGame, parseNote, parseTag, type Tag } from '../src/engine/tags';
 import { isPlaceholder } from '../src/i18n/placeholder';
+import { CHUNK_ROLES } from '../src/content/types';
 import type {
   Band, ContentIndex, EpisodeMeta, FrameworkMeta, Ladder, MinigameData, PackData, PackMeta, SceneMeta, Strings, VocabCard,
 } from '../src/content/types';
@@ -95,6 +96,8 @@ for (const [key, fw] of Object.entries(frameworks)) {
 
 // ---------- packs ----------
 
+let vocabTotal = 0;
+const vocabOwner = new Map<string, string>(); // the deck is keyed by word, so each word lives in one pack only
 const index: ContentIndex = { builtAt: new Date().toISOString(), languages, packs: [], frameworks };
 fs.rmSync(OUT, { recursive: true, force: true });
 
@@ -124,11 +127,37 @@ for (const packId of listDirs(path.join(SRC, 'packs'))) {
     }
   }
   for (const [id, g] of Object.entries(minigames)) {
-    if (g.type === 'sentence_builder' && !(g as { target?: string }).target) err(`${where}/minigames.json`, `"${id}" has no target`);
-    if (g.type === 'phrase_fit' && !Array.isArray((g as { chunks?: unknown }).chunks)) err(`${where}/minigames.json`, `"${id}" has no chunks`);
+    const mw = `${where}/minigames.json "${id}"`;
+    if (g.type === 'sentence_builder') {
+      if (!g.target) err(mw, 'has no target');
+      if (!['front', 'back'].includes(g.direction)) err(mw, 'direction must be "front" or "back"');
+    } else if (g.type === 'phrase_fit') {
+      if (!Array.isArray(g.chunks) || g.chunks.length < 2) err(mw, 'needs at least two chunks');
+      for (const c of g.chunks ?? []) if (!(CHUNK_ROLES as readonly string[]).includes(c.role)) err(mw, `unknown chunk role "${c.role}"`);
+    } else if (g.type === 'vocab_quiz') {
+      for (const w of g.words ?? []) if (!vocab[w]) err(mw, `word "${w}" not in vocab.json`);
+      if (!g.words?.length) err(mw, 'needs words');
+    } else {
+      err(mw, `unknown minigame type "${(g as { type: string }).type}"`);
+    }
   }
-  for (const word of Object.keys(vocab)) needEn(`vocab.${word}.meaning`, `${where}/vocab.json`);
+  for (const [word, card] of Object.entries(vocab)) {
+    const vw = `${where}/vocab.json "${word}"`;
+    if (vocabOwner.has(word)) err(vw, `also defined in packs/${vocabOwner.get(word)}; each word must live in one pack`);
+    vocabOwner.set(word, packId);
+    needEn(`vocab.${word}.meaning`, vw);
+    if (![1, 2, 3, 4].includes(card.band)) err(vw, 'band must be 1-4');
+    if (Object.keys(card.examples ?? {}).length < 2) err(vw, 'needs example sentences at two bands');
+    if (!card.gap?.sentence.includes('___')) err(vw, 'gap.sentence must contain ___');
+    if ((card.gap?.distractors.length ?? 0) < 2) err(vw, 'gap needs two distractors');
+    if (card.usage && (card.usage.wrong.length < 2 || !card.usage.why)) err(vw, 'usage needs two wrong sentences and a why');
+    if (card.opposite && (card.opposite.distractors.length < 2 || !card.opposite.answer)) err(vw, 'opposite needs an answer and two distractors');
+    if (card.nuance && (!card.nuance.options.includes(word) || card.nuance.options.length < 3 || !card.nuance.why)) {
+      err(vw, 'nuance needs 3+ options including the word itself, and a why');
+    }
+  }
 
+  vocabTotal += Object.keys(vocab).length;
   const packData: PackData = { id: packId, stories: {}, ladders, minigames, vocab };
   const packMeta: PackMeta = { ...meta, chapters: [] };
 
@@ -172,7 +201,7 @@ for (const packId of listDirs(path.join(SRC, 'packs'))) {
           if (!(KNOWN_TAGS as readonly string[]).includes(tag.key)) err(lw, `unknown tag "#${tag.key}"`);
           switch (tag.key) {
             case 'explain':
-              needEn(`explain.${tag.value}`, lw);
+              if (!en[`explain.${tag.value}`] && !sharedEn[`explain.${tag.value}`]) err(lw, `missing explainer "explain.${tag.value}" (pack or shared en)`);
               break;
             case 'note': {
               const n = parseNote(tag.value);
@@ -229,10 +258,12 @@ for (const packId of listDirs(path.join(SRC, 'packs'))) {
         needEn(`scene.${s.id}.title`, epWhere);
         const tagsIn = (key: string) => lines.flatMap((l) => l.tags.filter((t) => t.key === key).map((t) => t.value));
         const ladderKeys = [...new Set(tagsIn('ladder'))];
+        const sceneBands = [...new Set(tagsIn('lvl').map(Number))].filter((n) => n >= 1 && n <= 4).sort() as Band[];
         const features = [...new Set(ladderKeys.flatMap((k) => Object.values(ladders[k] ?? {}).flatMap((st) => st.features)))];
         scenes.push({
           id: s.id,
           minutes: s.minutes,
+          bands: sceneBands,
           pattern: tagsIn('pattern')[0],
           framework: tagsIn('framework')[0],
           ladders: ladderKeys,
@@ -242,6 +273,10 @@ for (const packId of listDirs(path.join(SRC, 'packs'))) {
       }
       for (const knot of knots) {
         if (!sceneIds.has(knot)) warn(epWhere, `knot "${knot}" is not listed as a scene in pack.json`);
+      }
+      // SPEC 14.12: every sample episode uses at least one loop, recall check, minigame and pattern card.
+      for (const need of ['loop', 'recall', 'game', 'pattern']) {
+        if (!scanned.some((l) => l.tags.some((t) => t.key === need))) err(epWhere, `episode has no #${need} (each episode needs a loop, recall check, minigame and pattern card)`);
       }
       episodes.push({ ...ep, scenes, bands: [...bands].sort() });
     }
@@ -278,4 +313,5 @@ if (errors.length) {
   process.exit(1);
 }
 const episodeCount = index.packs.reduce((n, p) => n + p.chapters.reduce((m, c) => m + c.episodes.length, 0), 0);
-console.log(`Content built: ${index.packs.length} pack(s), ${episodeCount} episode(s), languages: ${languages.join(', ')}.`);
+const wordCount = vocabTotal;
+console.log(`Content built: ${index.packs.length} pack(s), ${episodeCount} episode(s), ${wordCount} vocabulary card(s), languages: ${languages.join(', ')}.`);

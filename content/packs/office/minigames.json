@@ -1,0 +1,17 @@
+{
+  "office_draft": {
+    "type": "phrase_fit",
+    "chunks": [
+      { "text": "No problem.", "role": "opener" },
+      { "text": "Could you send the draft today,", "role": "request" },
+      { "text": "and the final figures", "role": "detail" },
+      { "text": "once they're confirmed?", "role": "condition" }
+    ],
+    "distractors": ["can or not?", "by yesterday,"]
+  },
+  "office_words": {
+    "type": "vocab_quiz",
+    "words": ["deadline", "draft", "revert"],
+    "count": 3
+  }
+}

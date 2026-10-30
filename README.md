@@ -5,7 +5,7 @@
 A free, offline, browser-based game for practising spoken English through branching, chat-style conversations set in everyday life in Malaysia. Built for Japanese working adults learning English, playable on phone and PC.
 
 - **Spec:** [SPEC.md](SPEC.md) is the source of truth for scope and design.
-- **Status:** Phase 1 (MVP), vertical slice: Daily Life, "Grab pickup", playable offline end to end.
+- **Status:** Phase 1 (MVP) feature-complete: four sample episodes (Office, Home and Condo, Daily Life, Health), all node types, three minigames, the Vocabulary Trainer (100-word starter deck), Random picker, Framework Library and Evaluator, all playable offline. Japanese explanations are placeholders pending native review.
 - **Cost:** zero to run. Static Progressive Web App, no backend, hosted on Cloudflare (Workers static assets, free plan). See [DEPLOY.md](DEPLOY.md).
 - **Writing content:** [docs/AUTHORING.md](docs/AUTHORING.md).
 
@@ -21,9 +21,9 @@ npm install
 npm run dev          # compile content, start dev server (open on your phone via the LAN address)
 npm run content      # compile and lint ink stories and language files
 npm run lang:sync    # add missing support-language keys as placeholders
-npm test             # unit tests (level system, Evaluator, notepad, SM-2, every story path at every band)
+npm test             # unit tests (level system, Evaluator, notepad, SM-2, quiz modes on every card, every story path at every band)
 npm run build        # production build into dist/
-npm run test:e2e     # after build: offline smoke test in Chromium (airplane mode, full episode)
+npm run test:e2e     # after build: offline smoke test in Chromium (airplane mode: every episode, vocab review, random, frameworks, notepad, reset)
 ```
 
 ## Layout
@@ -34,11 +34,12 @@ scripts/      build-time content compiler and linter, language sync, icon render
 src/engine    ink runner and tag parser (the only code that touches inkjs)
 src/app       app shell, routing, scene player
 src/nodes     one UI component per scene node type
-src/minigames plug-in minigames (Sentence Builder) with a standard interface
+src/minigames plug-in minigames (Sentence Builder, Phrase Fit, Vocabulary check) with a standard interface
 src/level     signals in, band out
 src/evaluator session and overall results, ladder comparisons, next step
 src/notepad   assist / recall / off
 src/speech    voice selection, offline check
-src/vocab     deck and swappable spaced-repetition scheduler (SM-2)
+src/vocab     deck, seven quiz modes, swappable spaced-repetition scheduler (SM-2)
+src/random    Random picker (unplayed first, then least recently played)
 src/store     on-device progress (IndexedDB)
 ```

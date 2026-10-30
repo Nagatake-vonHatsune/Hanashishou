@@ -13,8 +13,8 @@ Deploys happen through **Workers Builds**: Cloudflare watches the GitHub reposit
 3. Pick the repository `nagatake-vonhatsune/hanashishou`.
 4. Configure the project:
    - **Project / Worker name:** `hanashishou` (must match `name` in `wrangler.jsonc`, or the build fails)
-   - **Git branch:** `claude/hopeful-mendel-yykcm1` for the vertical-slice phone test.
-     Change it to `main` once the work is merged.
+   - **Git branch:** `claude/hopeful-mendel-yykcm1` while testing. Change it to `main` once the work is
+     merged (Worker → Settings → Builds → Branch control).
    - **Build command:** `npm run build`
    - **Deploy command:** `npx wrangler deploy` (the default)
    - Leave the root directory empty and the API token on the default (Cloudflare creates one for you).
@@ -23,7 +23,7 @@ Deploys happen through **Workers Builds**: Cloudflare watches the GitHub reposit
 
 Node.js 22 is pinned in `.node-version`; Workers Builds reads it.
 
-## Testing on your phone (vertical slice)
+## Testing on your phone
 
 1. Open the workers.dev URL on your phone **while online** and wait a few seconds.
    A small "Ready to play offline" message appears once everything is cached.
@@ -31,8 +31,8 @@ Node.js 22 is pinned in `.node-version`; Workers Builds reads it.
    - **iPhone/iPad (Safari):** Share → Add to Home Screen.
    - **Android (Chrome):** menu → Install app (or Add to Home screen).
    - **Desktop Chrome/Edge:** the install icon in the address bar.
-3. Turn on **airplane mode**, open Hanashishou from the home screen, and play
-   Daily Life → Grab pickup through to the Evaluator.
+3. Turn on **airplane mode**, open Hanashishou from the home screen, and play an episode through to the
+   Evaluator. Try Vocabulary, Random scene and the Framework Library too.
 4. On iPhone, speech starts only from a tap: lines are read aloud when you tap Continue, and
    🔊 / 🐢 replay at any time. Use Settings → Test your voice offline to check your voice.
 

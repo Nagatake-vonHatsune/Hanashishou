@@ -41,51 +41,114 @@ try {
   await page.reload();
   await page.getByTestId('onboarding-done').click();
   await page.screenshot({ path: 'test-results/02-home.png' });
-  await page.getByTestId('start-first').click();
 
-  // 3. Play the episode: always take the first available option; wrong options are once-only, so loops resolve.
-  let shots = 0;
-  let tileTry = 0;
-  for (let i = 0; i < 300; i++) {
-    if (await page.getByTestId('evaluator').isVisible().catch(() => false)) break;
-    const tryClick = async (sel) => {
-      const el = page.locator(sel).first();
-      if (await el.isVisible().catch(() => false)) {
-        await el.click();
-        return true;
-      }
-      return false;
-    };
-    if (await tryClick('[data-testid=continue]')) continue;
-    if (await tryClick('[data-testid=rate]')) continue;
-    if (await tryClick('[data-testid=next-scene]')) continue;
-    if (await tryClick('[data-testid=finish]')) break;
-    if (await page.locator('.choice').first().isVisible().catch(() => false)) {
-      if (shots++ < 3) await page.screenshot({ path: `test-results/03-choices-${shots}.png` });
-      await page.locator('.choice').first().click();
-      continue;
+  // 3. Play every episode offline: always take the first option; wrong options are once-only, so loops resolve.
+  const shot = async (name) => page.screenshot({ path: `test-results/${name}.png` });
+  const tryClick = async (sel) => {
+    const el = page.locator(sel).first();
+    if (await el.isVisible().catch(() => false)) {
+      await el.click();
+      return true;
     }
-    const tiles = page.locator('.tile:not(.used)');
-    if (await tiles.count()) {
-      if (shots < 4) {
-        shots = 4;
-        await page.screenshot({ path: 'test-results/04-minigame.png' });
+    return false;
+  };
+  const taken = new Set();
+  async function playEpisode(packId, episodeId) {
+    await page.evaluate((h) => (location.hash = h), `#/play/${packId}/${episodeId}`);
+    let tileTry = 0;
+    for (let i = 0; i < 400; i++) {
+      if (await tryClick('[data-testid=continue]')) continue;
+      if (await tryClick('[data-testid=rate]')) continue;
+      if (await tryClick('[data-testid=next-scene]')) continue;
+      if (await tryClick('[data-testid=finish]')) break;
+      if (await page.locator('.choice').first().isVisible().catch(() => false)) {
+        if (!taken.has(`choices-${packId}`)) { taken.add(`choices-${packId}`); await shot(`03-choices-${packId}`); }
+        await page.locator('.choice').first().click();
+        continue;
       }
-      await tiles.nth(tileTry++ % (await tiles.count())).click({ timeout: 3000 });
-      await page.waitForTimeout(30);
-      continue;
+      const quiz = page.locator('.quiz-option:not([disabled])');
+      if (await quiz.count()) {
+        if (!taken.has('quiz')) { taken.add('quiz'); await shot('04-vocab-quiz-in-scene'); }
+        await quiz.first().click();
+        await page.getByTestId('quiz-next').click();
+        continue;
+      }
+      const tiles = page.locator('.tile:not(.used)');
+      if (await tiles.count()) {
+        const kind = (await page.locator('.phrase-fit').count()) ? 'phrase-fit' : 'sentence-builder';
+        if (!taken.has(kind)) { taken.add(kind); await shot(`04-${kind}`); }
+        await tiles.nth(tileTry++ % (await tiles.count())).click({ timeout: 3000 });
+        await page.waitForTimeout(30);
+        continue;
+      }
+      if (await tryClick('.game-done .btn.primary')) continue;
+      await page.waitForTimeout(100);
     }
-    if (await tryClick('.game-done .btn.primary')) continue;
-    await page.waitForTimeout(100);
+    await page.getByTestId('evaluator').waitFor({ timeout: 5000 });
+    const text = (await page.getByTestId('evaluator').innerText()).toLowerCase();
+    for (const expected of ['this session', 'your overall level', "can't hear you", 'sentences at your level', 'next step']) {
+      if (!text.includes(expected)) throw new Error(`${episodeId}: Evaluator is missing "${expected}"`);
+    }
+    console.log(`  ✓ ${packId}/${episodeId} played offline to the Evaluator`);
   }
-  await page.getByTestId('evaluator').waitFor({ timeout: 5000 });
+  await page.getByTestId('start-first').waitFor();
+  const index = await page.evaluate(() => fetch('/content/index.json').then((r) => r.json()));
+  const episodes = index.packs.flatMap((p) => p.chapters.flatMap((c) => c.episodes.map((e) => [p.id, e.id])));
+  if (episodes.length < 3) throw new Error(`expected 3-4 sample episodes, found ${episodes.length}`);
+  for (const [packId, episodeId] of episodes) await playEpisode(packId, episodeId);
   await page.screenshot({ path: 'test-results/05-evaluator.png', fullPage: true });
-  const text = await page.getByTestId('evaluator').innerText();
-  for (const expected of ['This session', 'Your overall level', "can't hear you", 'Sentences at your level', 'Next step']) {
-    if (!text.toLowerCase().includes(expected.toLowerCase())) throw new Error(`Evaluator is missing "${expected}"`);
+
+  // 4. Vocabulary Trainer: words were added from play; run a review.
+  await page.evaluate(() => (location.hash = '#/vocab'));
+  await page.getByTestId('vocab-due').waitFor();
+  await shot('06-vocab-home');
+  await page.getByTestId('vocab-start').click();
+  for (let i = 0; i < 40; i++) {
+    const opt = page.locator('.quiz-option:not([disabled])');
+    if (!(await opt.count())) break;
+    await opt.first().click();
+    if (i === 0) await shot('07-vocab-quiz');
+    await page.getByTestId('quiz-next').click();
   }
+  await page.getByText(/correct$/).first().waitFor({ timeout: 5000 });
+  console.log('  ✓ vocabulary review completed offline');
+
+  // 5. Random picker and Framework Library.
+  await page.evaluate(() => (location.hash = '#/random'));
+  await page.getByTestId('random-pick').waitFor();
+  await shot('08-random');
+  await page.evaluate(() => (location.hash = '#/frameworks'));
+  await page.getByTestId('framework').first().waitFor();
+  await page.screenshot({ path: 'test-results/09-frameworks.png', fullPage: true });
+  const locked = await page.locator('.framework.locked').count();
+  if (locked) throw new Error(`${locked} framework(s) still locked after playing every episode`);
+  console.log('  ✓ Random picker and Framework Library work offline (all frameworks collected)');
+
+  // 6. Notepad recall mode: tap the key words in a line, then check against the script's key points.
+  await page.evaluate(() => (location.hash = '#/settings'));
+  await page.getByRole('button', { name: 'Recall', exact: true }).click();
+  await page.evaluate(() => (location.hash = '#/play/daily-life/grab_pickup?scene=s1_where_are_you'));
+  for (let i = 0; i < 10 && !(await page.locator('.recall-words').count()); i++) {
+    if (!(await tryClick('[data-testid=continue]'))) await tryClick('.choice');
+  }
+  await page.locator('.recall-words .word', { hasText: 'Gate' }).first().click();
+  await page.locator('.recall-words .word', { hasText: /^B$/ }).first().click();
+  await page.locator('.recall-words .btn').first().click();
+  await page.locator('.recall-feedback').first().waitFor();
+  await shot('10-notepad-recall');
+  console.log('  ✓ notepad recall mode checks tapped words');
+
+  // 7. Reset progress clears saves, level history and the deck.
+  await page.evaluate(() => (location.hash = '#/settings'));
+  await page.getByRole('button', { name: 'Reset progress' }).click();
+  await page.getByRole('button', { name: 'Yes, delete everything' }).click();
+  await page.evaluate(() => (location.hash = '#/'));
+  await page.getByTestId('onboarding-done').click();
+  await page.getByTestId('start-first').waitFor();
+  if (await page.getByTestId('continue-save').count()) throw new Error('save survived reset');
+  console.log('  ✓ reset progress clears everything');
   if (errors.length) throw new Error(`Page errors: ${errors.join('; ')}`);
-  console.log('✓ Offline smoke test passed: onboarding → Grab pickup (3 scenes) → Evaluator, all in airplane mode.');
+  console.log('✓ Offline smoke test passed: everything above ran in airplane mode.');
   if (online.length) console.log(`  (${online.length} request(s) failed offline: ${[...new Set(online)].join(', ')})`);
 } catch (e) {
   failed = true;

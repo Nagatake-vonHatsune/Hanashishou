@@ -40,6 +40,7 @@ export interface VocabEntry {
   packId: string;
   sentence?: string; // where the student met it
   addedAt: number;
+  lastReviewed?: number;
   srs: SrsState;
 }
 
@@ -50,6 +51,7 @@ export interface Profile {
   save: SaveSlot | null;
   history: EvalResult[];
   vocab: Record<string, VocabEntry>;
+  vocabStats: Record<string, { right: number; total: number }>; // per quiz mode, for Mixed weighting
 }
 
 export const defaultSettings: Settings = {
@@ -68,9 +70,10 @@ const fresh = (): Profile => ({
   save: null,
   history: [],
   vocab: {},
+  vocabStats: {},
 });
 
-const SECTIONS = ['settings', 'level', 'scenes', 'save', 'history', 'vocab'] as const;
+const SECTIONS = ['settings', 'level', 'scenes', 'save', 'history', 'vocab', 'vocabStats'] as const;
 type Section = (typeof SECTIONS)[number];
 
 const db = typeof indexedDB !== 'undefined' ? createStore('hanashishou', 'profile') : null;

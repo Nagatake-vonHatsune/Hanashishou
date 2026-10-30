@@ -3,6 +3,7 @@
 
 import type { FunctionComponent } from 'preact';
 import type { Bilingual } from '../i18n';
+import type { PackData } from '../content/types';
 
 export interface Mistake {
   expected: string;
@@ -19,6 +20,8 @@ export interface MinigameProps<D> {
   hint?: Bilingual;
   onDone: (result: MinigameResult) => void;
   say: (text: string, slow?: boolean) => void;
+  pack: PackData; // the scene's content pack (e.g. vocabulary cards)
+  supportLang: string;
 }
 
 export interface MinigameModule<D = any> {

@@ -54,7 +54,7 @@ export function InteractionBar({ interaction, player, onFinish }: { interaction:
       }
       const Game = mod.component;
       const hint = bi(interaction.hintKey, ctx.supportLang, ctx.packId);
-      return <Game key={interaction.gameId} data={data} hint={hint.en === interaction.hintKey ? undefined : hint} say={ctx.say} onDone={(r) => player.finishGame(r)} />;
+      return <Game key={interaction.gameId} data={data} hint={hint.en === interaction.hintKey ? undefined : hint} say={ctx.say} pack={ctx.pack} supportLang={ctx.supportLang} onDone={(r) => player.finishGame(r)} />;
     }
     case 'scene-end':
       return interaction.last ? (

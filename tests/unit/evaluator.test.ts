@@ -17,8 +17,8 @@ const index: ContentIndex = {
     {
       id: 'p', order: 1, icon: '', characters: {},
       chapters: [{ id: 'c', episodes: [{ id: 'e', story: 'e', minutes: 10, bands: [1, 2, 3, 4], scenes: [
-        { id: 's1', minutes: 3, ladders: [], features: ['softer_modal'], games: [] },
-        { id: 's2', minutes: 3, ladders: [], features: ['landmark'], games: [] },
+        { id: 's1', minutes: 3, bands: [1, 2], ladders: [], features: ['softer_modal'], games: [] },
+        { id: 's2', minutes: 3, bands: [2, 3], ladders: [], features: ['landmark'], games: [] },
       ] }] }],
     },
   ],

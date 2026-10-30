@@ -6,6 +6,7 @@ export const BANDS: Band[] = [1, 2, 3, 4];
 export interface SceneMeta {
   id: string; // also the ink knot name
   minutes: number;
+  bands: Band[]; // bands this scene has choices for (Random picker difficulty filter)
   pattern?: string;
   framework?: string;
   ladders: string[];
@@ -63,21 +64,35 @@ export interface SentenceBuilderData {
   distractors?: string[];
 }
 
+export const CHUNK_ROLES = ['opener', 'request', 'reason', 'softener', 'detail', 'time', 'condition', 'check'] as const;
+export type ChunkRole = (typeof CHUNK_ROLES)[number];
+
 export interface PhraseFitData {
   type: 'phrase_fit';
-  chunks: string[]; // in correct order
+  chunks: { text: string; role: ChunkRole }[]; // in correct order
   distractors?: string[];
 }
 
-export type MinigameData = SentenceBuilderData | PhraseFitData | ({ type: string } & Record<string, unknown>);
+export interface VocabQuizData {
+  type: 'vocab_quiz';
+  words: string[];
+  count?: number;
+}
+
+export type MinigameData = SentenceBuilderData | PhraseFitData | VocabQuizData;
 
 export interface VocabCard {
   band: Band;
   pos: string;
   synonyms: string[];
   antonyms: string[];
+  notes?: Record<string, string>; // nuance notes on synonyms/antonyms, e.g. { "pressing": "more formal" }
   collocations: string[];
-  examples: Record<string, string>;
+  examples: Record<string, string>; // band → sentence, at least two bands
+  gap: { sentence: string; answer?: string; distractors: string[]; why?: string }; // best word
+  usage?: { wrong: string[]; why: string }; // correct usage: the first example is the right answer
+  opposite?: { sentence: string; answer: string; distractors: string[]; why?: string };
+  nuance?: { options: string[]; situation: string; why: string };
 }
 
 export interface PackData {

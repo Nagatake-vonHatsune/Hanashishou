@@ -13,6 +13,9 @@ export type Route =
   | { name: 'play'; packId: string; episodeId: string; sceneId?: string; resume?: boolean }
   | { name: 'results'; id: string }
   | { name: 'level' }
+  | { name: 'random' }
+  | { name: 'vocab' }
+  | { name: 'frameworks' }
   | { name: 'settings' }
   | { name: 'voice' };
 
@@ -31,6 +34,12 @@ export function parseRoute(hash: string): Route {
       break;
     case 'level':
       return { name: 'level' };
+    case 'random':
+      return { name: 'random' };
+    case 'vocab':
+      return { name: 'vocab' };
+    case 'frameworks':
+      return { name: 'frameworks' };
     case 'settings':
       return { name: 'settings' };
     case 'voice':
@@ -51,6 +60,9 @@ export const href = {
   },
   results: (id: string) => `#/results/${encodeURIComponent(id)}`,
   level: () => '#/level',
+  random: () => '#/random',
+  vocab: () => '#/vocab',
+  frameworks: () => '#/frameworks',
   settings: () => '#/settings',
   voice: () => '#/voice',
 };

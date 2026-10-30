@@ -1,0 +1,20 @@
+{
+  "report_problem": {
+    "1": { "text": "There is water from my ceiling.", "features": ["basic_statement"] },
+    "2": { "text": "Hello, I'd like to report a leak. There's water coming from my bathroom ceiling.", "features": ["polite_opener", "precise_noun"] },
+    "3": { "text": "Hi, I'm calling to report a leak. Water's been dripping from my bathroom ceiling since this morning.", "features": ["duration", "precise_detail"] },
+    "4": { "text": "Hi, I'd like to report a leak, please. Water's been dripping from my bathroom ceiling since this morning, and it seems to be getting worse.", "features": ["adds_development", "hedge"] }
+  },
+  "decline_slot": {
+    "1": { "text": "I'm not free then. Can someone come after 6?", "features": ["basic_request"] },
+    "2": { "text": "Sorry, I'm at work then. Is it possible to come after 6pm?", "features": ["apology_opener", "gives_reason", "possibility_question"] },
+    "3": { "text": "I'm afraid I'll be at work then. Would it be possible to come after 6pm, or on Saturday morning?", "features": ["softened_refusal", "offers_alternative"] },
+    "4": { "text": "Unfortunately I'll be at work until 6. Would it be possible to send someone after that, or on Saturday morning if that's easier?", "features": ["precise_detail", "considers_other_side"] }
+  },
+  "check_understanding": {
+    "1": { "text": "OK. Two days, no bathroom.", "features": ["basic_statement"] },
+    "2": { "text": "So I shouldn't use this bathroom for two days, right?", "features": ["tag_check"] },
+    "3": { "text": "Just to check: I shouldn't use this bathroom for two days, and the office will contact the owner upstairs?", "features": ["check_opener", "adds_second_point"] },
+    "4": { "text": "Just so I'm clear: I should avoid using this bathroom for the next two days, and the management office will get in touch with the owner upstairs. Is that right?", "features": ["full_summary", "phrasal_verb"] }
+  }
+}

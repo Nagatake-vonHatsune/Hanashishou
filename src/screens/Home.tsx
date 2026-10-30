@@ -3,7 +3,7 @@ import { href, useProfile } from '../app/hooks';
 import { loadIndex } from '../content/loader';
 import { cs, t } from '../i18n';
 import { Mascot } from '../mascot/Mascot';
-import { dueCount } from '../vocab/deck';
+import { dueToday } from '../vocab/quiz';
 import type { ContentIndex } from '../content/types';
 
 export function Home() {
@@ -39,11 +39,11 @@ export function Home() {
           </a>
         )}
         <a class="btn wide" href={href.browse()}>📚 {t('home.browse')}</a>
-        <button type="button" class="btn wide" disabled>🎲 {t('home.random')} <span class="soon">{t('common.soon')}</span></button>
-        <button type="button" class="btn wide" disabled>
-          🃏 {t('home.vocab')} <span class="soon">{t('home.vocab.count', { n: deckSize, due: dueCount(profile.vocab) })} · {t('common.soon')}</span>
-        </button>
-        <button type="button" class="btn wide" disabled>🧩 {t('home.frameworks')} <span class="soon">{t('common.soon')}</span></button>
+        <a class="btn wide" href={href.random()} data-testid="home-random">🎲 {t('home.random')}</a>
+        <a class="btn wide" href={href.vocab()} data-testid="home-vocab">
+          🃏 {t('home.vocab')} <span class="sub">{t('home.vocab.count', { n: deckSize, due: dueToday(profile.vocab) })}</span>
+        </a>
+        <a class="btn wide" href={href.frameworks()} data-testid="home-frameworks">🧩 {t('home.frameworks')}</a>
         <a class="btn wide" href={href.level()}>📈 {t('home.level')} <span class="sub">{cs(`band.${profile.level.band}`)}</span></a>
         <a class="btn wide" href={href.settings()}>⚙️ {t('home.settings')}</a>
       </nav>
