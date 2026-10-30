@@ -1,12 +1,12 @@
-import { useState } from 'preact/hooks';
+import { useRef, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { OptionRows } from '../app/OptionRows';
-import { t, cl } from '../i18n';
-import { englishVoices, SAMPLE_TEXT, speak, supported } from '../speech';
+import { BandPicker } from '../app/BandPicker';
+import { sayCheck, voiceSetting } from '../app/say';
+import { t } from '../i18n';
+import { supported, voicesFor } from '../speech';
 import { useVoices } from '../speech/useVoices';
-import { resetProgress, update, type Settings as S } from '../store';
-import { initialLevel } from '../level';
-import { BANDS, type Band } from '../content/types';
+import { currentTarget, exportBackup, importBackup, parseBackup, resetProgress, update, type Backup, type Settings as S } from '../store';
 
 export function Settings() {
   const profile = useProfile();
@@ -14,7 +14,10 @@ export function Settings() {
   const { settings } = profile;
   const [confirmReset, setConfirmReset] = useState(false);
   const set = (patch: Partial<S>) => update('settings', (s) => ({ ...s, ...patch }));
-  const voices = englishVoices();
+  const target = currentTarget();
+  const voices = voicesFor(target);
+  const setVoice = (uri: string | undefined) =>
+    set({ voices: { ...settings.voices, [target]: uri }, ...(target === 'en' ? { voiceURI: uri } : {}) });
 
   return (
     <div class="screen settings">
@@ -25,7 +28,7 @@ export function Settings() {
 
       <section class="card">
         <h2>{t('settings.languages')}</h2>
-        <OptionRows rows={['uiLang', 'supportLang']} />
+        <OptionRows rows={['targetLang', 'uiLang', 'supportLang']} />
         {settings.supportLang !== 'en' && <p class="muted small">{t('settings.support.draftNote')}</p>}
       </section>
 
@@ -43,21 +46,7 @@ export function Settings() {
       <section class="card">
         <h2>{t('settings.level')}</h2>
         <p class="muted small">{t('settings.level.hint')}</p>
-        <div class="band-picker">
-          {BANDS.map((b) => (
-            <button
-              key={b}
-              type="button"
-              class={`btn${profile.level.band === b ? ' primary' : ''}`}
-              onClick={() => {
-                set({ startBand: b as Band });
-                update('level', () => initialLevel(b));
-              }}
-            >
-              {cl(`band.${b}`)}
-            </button>
-          ))}
-        </div>
+        <BandPicker />
       </section>
 
       <section class="card">
@@ -68,7 +57,7 @@ export function Settings() {
           <>
             <label class="field">
               <span>{t('settings.voice.pick')}</span>
-              <select value={settings.voiceURI ?? ''} onChange={(e) => set({ voiceURI: (e.target as HTMLSelectElement).value || undefined })}>
+              <select value={voiceSetting(target) ?? ''} onChange={(e) => setVoice((e.target as HTMLSelectElement).value || undefined)}>
                 <option value="">{t('settings.voice.auto')}</option>
                 {voices.map((v) => (
                   <option key={v.voiceURI} value={v.voiceURI}>
@@ -81,7 +70,7 @@ export function Settings() {
               <span>{t('settings.rate', { rate: settings.rate.toFixed(2) })}</span>
               <input type="range" min="0.6" max="1.3" step="0.05" value={settings.rate} onInput={(e) => set({ rate: Number((e.target as HTMLInputElement).value) })} />
             </label>
-            <button type="button" class="btn" onClick={() => speak(SAMPLE_TEXT, { voiceURI: settings.voiceURI, rate: settings.rate })}>
+            <button type="button" class="btn" onClick={() => sayCheck()}>
               🔊 {t('voice.test')}
             </button>
           </>
@@ -89,6 +78,8 @@ export function Settings() {
         <OptionRows rows={['autoRead']} compact />
         <a class="btn ghost" href={href.voice()}>{t('settings.voiceCheck')}</a>
       </section>
+
+      <BackupSection />
 
       <section class="card danger">
         <h2>{t('settings.reset')}</h2>
@@ -113,5 +104,91 @@ export function Settings() {
       </section>
       <p class="muted small center">Hanashishou 話匠 · v{__APP_VERSION__}</p>
     </div>
+  );
+}
+
+const backupName = () => `hanashishou-backup-${new Date().toISOString().slice(0, 10)}.json`;
+
+/** Progress export and import as a local file. Nothing leaves the device unless the student moves the file. */
+function BackupSection() {
+  const [msg, setMsg] = useState<{ text: string; ok: boolean } | null>(null);
+  const [pending, setPending] = useState<Backup | null>(null);
+  const input = useRef<HTMLInputElement>(null);
+
+  const file = () => new File([JSON.stringify(exportBackup(__APP_VERSION__))], backupName(), { type: 'application/json' });
+  const canShare = typeof navigator.canShare === 'function' && (() => {
+    try {
+      return navigator.canShare({ files: [file()] });
+    } catch {
+      return false;
+    }
+  })();
+
+  const download = () => {
+    const f = file();
+    const url = URL.createObjectURL(f);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = f.name;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    setMsg({ text: t('settings.backup.saved', { file: f.name }), ok: true });
+  };
+  const share = async () => {
+    try {
+      await navigator.share({ files: [file()], title: 'Hanashishou 話匠' });
+      setMsg({ text: t('settings.backup.shared'), ok: true });
+    } catch (e) {
+      if ((e as Error).name !== 'AbortError') download();
+    }
+  };
+  const pickFile = async (e: Event) => {
+    const el = e.target as HTMLInputElement;
+    const f = el.files?.[0];
+    el.value = '';
+    if (!f) return;
+    try {
+      setPending(parseBackup(await f.text()));
+      setMsg(null);
+    } catch (err) {
+      setMsg({ text: t(`settings.backup.err.${(err as Error).message}`), ok: false });
+    }
+  };
+
+  return (
+    <section class="card" data-testid="backup">
+      <h2>{t('settings.backup')}</h2>
+      <p class="muted small">{t('settings.backup.hint')}</p>
+      {pending ? (
+        <>
+          <p>{t('settings.backup.confirm', { date: new Date(pending.exportedAt).toLocaleString() })}</p>
+          <div class="row">
+            <button type="button" class="btn" onClick={() => setPending(null)}>{t('common.cancel')}</button>
+            <button
+              type="button"
+              class="btn danger"
+              data-testid="backup-confirm"
+              onClick={async () => {
+                await importBackup(pending);
+                setPending(null);
+                setMsg({ text: t('settings.backup.done'), ok: true });
+              }}
+            >
+              {t('settings.backup.replace')}
+            </button>
+          </div>
+        </>
+      ) : (
+        <div class="row wrap">
+          <button type="button" class="btn" onClick={download} data-testid="backup-save">💾 {t('settings.backup.save')}</button>
+          {canShare && <button type="button" class="btn ghost" onClick={() => void share()}>📤 {t('settings.backup.share')}</button>}
+          <button type="button" class="btn" onClick={() => input.current?.click()}>📂 {t('settings.backup.restore')}</button>
+          <input ref={input} type="file" accept="application/json,.json" hidden onChange={pickFile} data-testid="backup-file" />
+        </div>
+      )}
+      {msg && <p class={`small ${msg.ok ? 'good-text' : 'bad-text'}`} role="status">{msg.text}</p>}
+    </section>
   );
 }

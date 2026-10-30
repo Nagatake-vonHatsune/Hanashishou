@@ -9,7 +9,7 @@ import { choiceValue, SPEAK_VALUES, type Signal, type SpeakRating } from '../lev
 import { applySignal } from './signals';
 import { checkRecall, words, type Note, type RecallCheck } from '../notepad';
 import { evaluate, type EvalResult, type SessionRecord } from '../evaluator';
-import { getProfile, sceneKey, update } from '../store';
+import { currentTarget, getProfile, sceneKey, update } from '../store';
 import { addToDeck } from '../vocab/deck';
 import { hasContent } from '../i18n';
 import type { Band, ContentIndex, EpisodeMeta, PackData } from '../content/types';
@@ -213,6 +213,7 @@ export class Player {
     const profile = getProfile();
     const result = evaluate(this.session, profile.level.band, this.o.pack.ladders, this.o.index, endedEarly);
     // Notes that carry an action (action.<label> in the language files) become the student's action list.
+    result.target = currentTarget();
     result.actions = this.notes
       .filter((n) => hasContent(`action.${n.label}`, this.o.packId))
       .map((n) => ({ packId: this.o.packId, label: n.label, value: n.value }));
@@ -338,6 +339,7 @@ export class Player {
       // Save at the start of the next scene so Continue picks up there.
       const inkState = this.runner.saveState();
       update('save', () => ({
+        target: currentTarget(),
         packId: this.o.packId,
         episodeId: this.o.episode.id,
         sceneIndex: this.sceneIndex + 1,
@@ -358,6 +360,7 @@ export class Player {
 
   private writeSave(inkState: string) {
     update('save', () => ({
+      target: currentTarget(),
       packId: this.o.packId,
       episodeId: this.o.episode.id,
       sceneIndex: this.sceneIndex,

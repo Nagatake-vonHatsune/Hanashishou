@@ -1,28 +1,25 @@
 // First-run check (SPEC 11): can this device speak English offline? If not, how to get a voice.
 
-import { href, go, useProfile } from '../app/hooks';
-import { t, cl } from '../i18n';
+import { href, go } from '../app/hooks';
+import { t } from '../i18n';
 import { Mascot } from '../mascot/Mascot';
-import { chooseVoice, detectPlatform, englishVoices, SAMPLE_TEXT, speak, supported, voiceStatus } from '../speech';
+import { detectPlatform, isFallbackVoice, supported, voicesFor, voiceStatus } from '../speech';
+import { currentVoice, sayCheck } from '../app/say';
+import { currentTarget } from '../store';
 import { OptionRows } from '../app/OptionRows';
+import { BandPicker } from '../app/BandPicker';
 import { useVoices } from '../speech/useVoices';
 import { update } from '../store';
-import { initialLevel } from '../level';
-import { BANDS, type Band } from '../content/types';
 
 export function VoiceCheck({ onboarding }: { onboarding: boolean }) {
-  const profile = useProfile();
   useVoices();
-  const status = voiceStatus();
+  const target = currentTarget();
+  const status = voiceStatus(target);
   const platform = detectPlatform();
-  const voice = chooseVoice(profile.settings.voiceURI);
-  const local = englishVoices().filter((v) => v.localService);
+  const voice = currentVoice();
+  const local = voicesFor(target).filter((v) => v.localService);
 
-  const test = () => speak(SAMPLE_TEXT, { voiceURI: profile.settings.voiceURI, rate: profile.settings.rate });
-  const setBand = (b: Band) => {
-    update('settings', (s) => ({ ...s, startBand: b }));
-    update('level', () => initialLevel(b));
-  };
+  const test = () => sayCheck();
   const done = () => {
     update('settings', (s) => ({ ...s, firstRunDone: true }));
     go(href.home());
@@ -39,6 +36,7 @@ export function VoiceCheck({ onboarding }: { onboarding: boolean }) {
       <div class={`card status status-${status}`} data-testid="voice-status">
         <strong>{t(`voice.status.${status}`)}</strong>
         <p>{t(`voice.status.${status}.detail`)}</p>
+        {isFallbackVoice(voice, target) && <p class="small">{t('voice.fallbackId')}</p>}
         {voice && <p class="muted small">{t('voice.using', { name: voice.name, lang: voice.lang })}{voice.localService ? ` · ${t('voice.offline')}` : ` · ${t('voice.online')}`}</p>}
         {local.length > 0 && <p class="muted small">{t('voice.localCount', { n: local.length })}</p>}
       </div>
@@ -59,7 +57,7 @@ export function VoiceCheck({ onboarding }: { onboarding: boolean }) {
       {onboarding && (
         <div class="card">
           <h2>{t('onboarding.support')}</h2>
-          <OptionRows rows={['uiLang', 'supportLang']} compact />
+          <OptionRows rows={['targetLang', 'uiLang', 'supportLang']} compact />
         </div>
       )}
 
@@ -67,13 +65,7 @@ export function VoiceCheck({ onboarding }: { onboarding: boolean }) {
         <div class="card">
           <h2>{t('onboarding.band')}</h2>
           <p class="muted small">{t('onboarding.band.hint')}</p>
-          <div class="band-picker">
-            {BANDS.map((b) => (
-              <button key={b} type="button" class={`btn${profile.level.band === b ? ' primary' : ''}`} onClick={() => setBand(b)}>
-                {cl(`band.${b}`)}
-              </button>
-            ))}
-          </div>
+          <BandPicker />
         </div>
       )}
 

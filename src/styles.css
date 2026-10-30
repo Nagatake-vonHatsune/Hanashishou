@@ -390,3 +390,13 @@ select { min-height: 44px; border-radius: 10px; border: 1px solid var(--line); b
 .checklist li::before { content: '☐'; color: var(--accent-3); font-weight: 700; }
 .practise { margin: 8px 0; padding: 10px 12px; border-radius: 12px; background: var(--accent-soft); }
 .practise-text { font-weight: 700; font-size: 1.05rem; }
+
+/* Level picker with CEFR / IELTS / JLPT guides */
+.band-list { display: grid; gap: 8px; }
+.band-option { display: grid; gap: 4px; text-align: left; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: inherit; font: inherit; cursor: pointer; }
+.band-option.on { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
+.band-name { font-weight: 700; }
+.band-equiv { display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: 0.85em; color: var(--muted); }
+.band-equiv .eq.key { color: var(--text); font-weight: 600; }
+.band-note { margin: 4px 0 0; }
+.bad-text { color: var(--miss); }

@@ -5,12 +5,13 @@ import { useMemo, useState } from 'preact/hooks';
 import { t } from '../../i18n';
 import { BilingualText } from '../../nodes/BilingualText';
 import { builderScore, shuffle } from '../sentence-builder/logic';
+import { joinTiles } from '../../i18n/text';
 import type { MinigameModule, MinigameProps, Mistake } from '../types';
 import type { PhraseFitData } from '../../content/types';
 
 function PhraseFit({ data, hint, onDone, say }: MinigameProps<PhraseFitData>) {
   const target = data.chunks;
-  const sentence = target.map((c) => c.text).join(' ');
+  const sentence = joinTiles(target.map((c) => c.text));
   const tiles = useMemo(
     () => shuffle([...target.map((c) => c.text), ...(data.distractors ?? [])].map((text, id) => ({ id, text })), sentence.length * 31),
     [sentence],

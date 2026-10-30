@@ -18,15 +18,24 @@ beforeAll(() => {
 });
 
 const index = (): ContentIndex => JSON.parse(fs.readFileSync(path.join(OUT, 'index.json'), 'utf8'));
-const pack = (id: string): PackData => JSON.parse(fs.readFileSync(path.join(OUT, 'packs', `${id}.json`), 'utf8'));
+const pack = (target: string, id: string): PackData => JSON.parse(fs.readFileSync(path.join(OUT, target, 'packs', `${id}.json`), 'utf8'));
+/** Every learnt language with every pack it has. */
+const allPacks = () => {
+  const idx = index();
+  return idx.targets.flatMap((target) => (idx.byTarget[target]?.packs ?? []).map((p) => ({ target, p, data: pack(target, p.id) })));
+};
 
 describe('content', () => {
-  it('every scene finishes along every path, at every band', () => {
+  it('every learnt language has every episode', () => {
     const idx = index();
-    for (const p of idx.packs) {
-      const data = pack(p.id);
+    const episodes = (t: string) => (idx.byTarget[t]?.packs ?? []).flatMap((p) => p.chapters.flatMap((c) => c.episodes.map((e) => e.id))).sort();
+    for (const t of idx.targets) expect(episodes(t), t).toEqual(episodes('en'));
+  });
+
+  it('every scene finishes along every path, at every band', () => {
+    for (const { target, p, data } of allPacks()) {
       for (const ep of p.chapters.flatMap((c) => c.episodes)) {
-        const json = data.stories[ep.story].en;
+        const json = data.stories[ep.story][target];
         for (const scene of ep.scenes) {
           for (const band of [1, 2, 3, 4] as Band[]) {
             const seenChoices = new Set<string>();
@@ -40,8 +49,8 @@ describe('content', () => {
                 step = r.step();
               }
               if (step.ended) return;
-              expect(step.choices.length, `${ep.story}/${scene.id} band ${band}: no choices`).toBeGreaterThan(0);
-              expect(depth, `${ep.story}/${scene.id} band ${band}: loop never exits`).toBeLessThan(12);
+              expect(step.choices.length, `${target} ${ep.story}/${scene.id} band ${band}: no choices`).toBeGreaterThan(0);
+              expect(depth, `${target} ${ep.story}/${scene.id} band ${band}: loop never exits`).toBeLessThan(12);
               step.choices.forEach((c, i) => {
                 seenChoices.add(c.text);
                 explore([...path, i], depth + 1);
@@ -56,18 +65,16 @@ describe('content', () => {
   });
 
   it('every choice point offers at least two options on the main path, at every band', () => {
-    const idx = index();
-    for (const p of idx.packs) {
-      const data = pack(p.id);
+    for (const { target, p, data } of allPacks()) {
       for (const ep of p.chapters.flatMap((c) => c.episodes)) {
         for (const scene of ep.scenes) {
           for (const band of [1, 2, 3, 4] as Band[]) {
-            const r = new StoryRunner(data.stories[ep.story].en);
+            const r = new StoryRunner(data.stories[ep.story][target]);
             r.startScene(scene.id, band);
             let step = r.step();
             // follow the first non-wrong path, checking each ladder exchange
             for (let guard = 0; !step.ended && guard < 20; guard++) {
-              expect(step.choices.length, `${scene.id} band ${band}`).toBeGreaterThanOrEqual(2);
+              expect(step.choices.length, `${target} ${scene.id} band ${band}`).toBeGreaterThanOrEqual(2);
               const pick = step.choices.find((c) => c.tags.has('correct') || c.tags.has('ladder')) ?? step.choices[0];
               r.choose(pick.index);
               step = r.step();

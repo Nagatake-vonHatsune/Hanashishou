@@ -3,13 +3,13 @@ import { candidates, pickScene } from '../../src/random/pick';
 import type { ContentIndex } from '../../src/content/types';
 
 const index: ContentIndex = {
-  builtAt: '', languages: ['en'], frameworks: {},
+  builtAt: '', languages: ['en'], targets: ['en'], byTarget: {}, frameworks: {},
   packs: [
-    { id: 'a', order: 1, icon: '', characters: {}, chapters: [{ id: 'c', episodes: [{ id: 'e1', story: 'e1', minutes: 10, bands: [1, 2], scenes: [
+    { id: 'a', order: 1, icon: '', chapters: [{ id: 'c', episodes: [{ id: 'e1', story: 'e1', minutes: 10, bands: [1, 2], scenes: [
       { id: 's1', minutes: 3, bands: [1, 2], ladders: [], features: [], games: [] },
       { id: 's2', minutes: 5, bands: [2, 3], ladders: [], features: [], games: [] },
     ] }] }] },
-    { id: 'b', order: 2, icon: '', characters: {}, chapters: [{ id: 'c', episodes: [{ id: 'e2', story: 'e2', minutes: 10, bands: [3, 4], scenes: [
+    { id: 'b', order: 2, icon: '', chapters: [{ id: 'c', episodes: [{ id: 'e2', story: 'e2', minutes: 10, bands: [3, 4], scenes: [
       { id: 's3', minutes: 2, bands: [3, 4], ladders: [], features: [], games: [] },
     ] }] }] },
   ],

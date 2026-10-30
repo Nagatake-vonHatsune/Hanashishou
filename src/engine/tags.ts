@@ -63,7 +63,8 @@ export function parseGame(value: string): { type: string; id: string } | null {
 
 /** `Driver: Hello` → { speaker: 'Driver', text: 'Hello' }. Lines without a short name prefix are narration. */
 export function splitSpeaker(line: string): { speaker?: string; text: string } {
-  const m = /^([A-Z][\w .'-]{0,30}):\s+(.*)$/s.exec(line.trim());
+  // English and Malay: `Name: text`. Japanese: `名前：text` (full-width colon, no space needed).
+  const m = /^([A-Z][\w .'-]{0,30}):\s+(.*)$/s.exec(line.trim()) ?? /^([^\s：:]{1,15})：\s*(.*)$/su.exec(line.trim());
   if (!m) return { text: line.trim() };
   return { speaker: m[1].trim(), text: m[2].trim() };
 }

@@ -6,17 +6,13 @@ import { href, useProfile } from '../app/hooks';
 import { loadIndex, loadPack } from '../content/loader';
 import { bi, t, cl } from '../i18n';
 import { BilingualText } from '../nodes/BilingualText';
-import { getProfile, type VocabEntry } from '../store';
-import { speak } from '../speech';
-import { addStarterDeck, recordAnswer } from '../vocab/deck';
+import { type VocabEntry } from '../store';
+import { say } from '../app/say';
+import { addStarterDeck, deckFor, recordAnswer } from '../vocab/deck';
 import { buildReview, dueToday, QUIZ_MODES, type ModeChoice } from '../vocab/quiz';
 import { VocabQuiz, type QuizAnswer, type QuizItem } from '../vocab/VocabQuiz';
 import { BANDS, type Band, type ContentIndex, type PackData, type VocabCard } from '../content/types';
 
-const say = (text: string) => {
-  const { voiceURI, rate } = getProfile().settings;
-  speak(text, { voiceURI, rate });
-};
 
 type View = { name: 'deck' } | { name: 'quiz'; items: QuizItem[] } | { name: 'done'; answers: QuizAnswer[] } | { name: 'card'; word: string };
 
@@ -38,7 +34,7 @@ export function Vocabulary() {
 
   const allCards = useMemo(() => Object.assign({}, ...Object.values(packs).map((p) => p.vocab)) as Record<string, VocabCard>, [packs]);
   const cardOf = (e: VocabEntry) => packs[e.packId]?.vocab[e.word];
-  const deck = profile.vocab;
+  const deck = deckFor(profile.vocab);
   const words = Object.values(deck).filter((e) => cardOf(e));
   const due = dueToday(deck);
   const band = profile.level.band;
