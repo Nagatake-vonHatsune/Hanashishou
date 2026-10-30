@@ -1,0 +1,70 @@
+import { useEffect, useState } from 'preact/hooks';
+import { useProfile, useRoute } from './hooks';
+import { UpdateBanner } from './UpdateBanner';
+import { Home } from '../screens/Home';
+import { Browse } from '../screens/Browse';
+import { Play } from '../screens/Play';
+import { Results } from '../screens/Results';
+import { MyLevel } from '../screens/MyLevel';
+import { Settings } from '../screens/Settings';
+import { VoiceCheck } from '../screens/VoiceCheck';
+import { loadIndex } from '../content/loader';
+import { loadStrings } from '../i18n';
+import { loadProfile } from '../store';
+import { loadVoices } from '../speech';
+import { t } from '../i18n';
+
+export function App() {
+  const [ready, setReady] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const route = useRoute();
+  const profile = useProfile();
+
+  useEffect(() => {
+    (async () => {
+      try {
+        const [index] = await Promise.all([loadIndex(), loadProfile()]);
+        await loadStrings(index.packs.map((p) => p.id), index.languages);
+        void loadVoices();
+        setReady(true);
+      } catch (e) {
+        setError((e as Error).message);
+      }
+    })();
+  }, []);
+
+  if (error) return <div class="screen center"><p>{t('error.load')}</p><p class="muted small">{error}</p></div>;
+  if (!ready) return <div class="screen center">{t('common.loading')}</div>;
+
+  let screen;
+  if (!profile.settings.firstRunDone && route.name !== 'play') screen = <VoiceCheck onboarding />;
+  else
+    switch (route.name) {
+      case 'browse':
+        screen = <Browse />;
+        break;
+      case 'play':
+        screen = <Play route={route} />;
+        break;
+      case 'results':
+        screen = <Results id={route.id} />;
+        break;
+      case 'level':
+        screen = <MyLevel />;
+        break;
+      case 'settings':
+        screen = <Settings />;
+        break;
+      case 'voice':
+        screen = <VoiceCheck onboarding={false} />;
+        break;
+      default:
+        screen = <Home />;
+    }
+  return (
+    <>
+      {screen}
+      <UpdateBanner />
+    </>
+  );
+}

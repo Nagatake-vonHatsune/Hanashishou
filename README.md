@@ -5,9 +5,40 @@
 A free, offline, browser-based game for practising spoken English through branching, chat-style conversations set in everyday life in Malaysia. Built for Japanese working adults learning English, playable on phone and PC.
 
 - **Spec:** [SPEC.md](SPEC.md) is the source of truth for scope and design.
-- **Status:** Phase 1 (MVP) not started.
-- **Cost:** zero to run. Static Progressive Web App, no backend, hosted on Cloudflare (Workers static assets, free plan).
+- **Status:** Phase 1 (MVP), vertical slice: Daily Life, "Grab pickup", playable offline end to end.
+- **Cost:** zero to run. Static Progressive Web App, no backend, hosted on Cloudflare (Workers static assets, free plan). See [DEPLOY.md](DEPLOY.md).
+- **Writing content:** [docs/AUTHORING.md](docs/AUTHORING.md).
 
-## Repository layout (planned)
+## Stack
 
-To be set by the Phase 1 plan. Expected split: game code, content packs (ink stories plus language files), and docs, kept separate so new scenarios never need code changes.
+Vite + TypeScript + Preact, ink stories run by inkjs, service worker via vite-plugin-pwa (Workbox),
+saves in IndexedDB, speech via the browser's Web Speech API. No external fonts, scripts or runtime network calls.
+
+## Commands
+
+```
+npm install
+npm run dev          # compile content, start dev server (open on your phone via the LAN address)
+npm run content      # compile and lint ink stories and language files
+npm run lang:sync    # add missing support-language keys as placeholders
+npm test             # unit tests (level system, Evaluator, notepad, SM-2, every story path at every band)
+npm run build        # production build into dist/
+npm run test:e2e     # after build: offline smoke test in Chromium (airplane mode, full episode)
+```
+
+## Layout
+
+```
+content/      stories (ink), ladders, minigames, vocabulary, language files: no code
+scripts/      build-time content compiler and linter, language sync, icon renderer
+src/engine    ink runner and tag parser (the only code that touches inkjs)
+src/app       app shell, routing, scene player
+src/nodes     one UI component per scene node type
+src/minigames plug-in minigames (Sentence Builder) with a standard interface
+src/level     signals in, band out
+src/evaluator session and overall results, ladder comparisons, next step
+src/notepad   assist / recall / off
+src/speech    voice selection, offline check
+src/vocab     deck and swappable spaced-repetition scheduler (SM-2)
+src/store     on-device progress (IndexedDB)
+```

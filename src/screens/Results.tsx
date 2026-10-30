@@ -1,0 +1,111 @@
+// Evaluator results (SPEC 6.4). Laid out as one self-contained card so it can be exported or shared later (Phase 3).
+
+import { href, useProfile } from '../app/hooks';
+import { bi, cs, t } from '../i18n';
+import { BilingualText } from '../nodes/BilingualText';
+import { Mascot } from '../mascot/Mascot';
+import type { LadderNeighbour } from '../evaluator';
+
+export function Results({ id }: { id: string }) {
+  const profile = useProfile();
+  const result = profile.history.find((h) => h.id === id);
+  if (!result) {
+    return (
+      <div class="screen center">
+        <p>{t('results.missing')}</p>
+        <a class="btn" href={href.home()}>{t('common.home')}</a>
+      </div>
+    );
+  }
+  const lang = profile.settings.supportLang;
+  const band = (b: number) => cs(`band.${b}`);
+  const save = profile.save;
+  const canContinue = result.endedEarly && save && save.packId === result.packId && save.episodeId === result.episodeId;
+  const next = result.nextStep;
+
+  return (
+    <div class="screen results">
+      <article class="eval-card" data-testid="evaluator">
+        <header class="eval-head">
+          <Mascot size="small" />
+          <div>
+            <div class="card-kicker">{t('results.kicker')}</div>
+            <h1>{cs(`episode.${result.episodeId}.title`, result.packId)}</h1>
+          </div>
+        </header>
+
+        <section class="levels">
+          <div class="level-box">
+            <div class="label">{t('results.session')}</div>
+            <div class="value">{band(result.sessionBand)}</div>
+            {result.provisional && <div class="chip provisional" title={t('results.provisional.hint')}>{t('results.provisional')}</div>}
+          </div>
+          <div class="level-box">
+            <div class="label">{t('results.overall')}</div>
+            <div class="value">{band(result.overallBand)}</div>
+          </div>
+        </section>
+        {result.stretched && <p class="framing">🦁 {t('results.stretched')}</p>}
+        {result.provisional && <p class="muted small">{t('results.provisional.hint')}</p>}
+        <p class="honest">ℹ️ {t('results.honest')}</p>
+
+        <section>
+          <h2>{t('results.samples')}</h2>
+          {result.samples.length === 0 && <p class="muted">{t('results.noSamples')}</p>}
+          {result.samples.map((s) => (
+            <div key={s.ladder} class="sample">
+              {s.below ? <Neighbour n={s.below} dir="below" label={band(s.below.band)} /> : <div class="neighbour none">{t('results.lowest')}</div>}
+              <div class="mine">
+                <div class="band-tag">★ {t('results.yours')} · {band(s.band)}</div>
+                <p>{s.text}</p>
+              </div>
+              {s.above ? <Neighbour n={s.above} dir="above" label={band(s.above.band)} /> : <div class="neighbour none">{t('results.highest')}</div>}
+            </div>
+          ))}
+        </section>
+
+        <section class="next-step">
+          <h2>{t('results.next')}</h2>
+          {next.features.length ? (
+            <>
+              <ul>
+                {next.features.map((f) => (
+                  <li key={f}>
+                    <BilingualText value={bi(`feature.${f}`, lang)} />
+                  </li>
+                ))}
+              </ul>
+              {next.scene && (
+                <a class="btn primary" href={href.play(next.scene.packId, next.scene.episodeId, { sceneId: next.scene.sceneId })}>
+                  ▶ {t('results.practise', { scene: cs(`scene.${next.scene.sceneId}.title`, next.scene.packId) })}
+                </a>
+              )}
+            </>
+          ) : (
+            <p class="muted">{result.sessionBand === 4 ? t('results.next.top') : t('results.next.none')}</p>
+          )}
+        </section>
+      </article>
+
+      <div class="row actions">
+        {canContinue && (
+          <a class="btn primary" href={href.play(result.packId, result.episodeId, { resume: true })}>{t('home.continue')}</a>
+        )}
+        <a class="btn" href={href.play(result.packId, result.episodeId)}>{t('results.again')}</a>
+        <a class="btn" href={href.home()}>{t('common.home')}</a>
+      </div>
+    </div>
+  );
+}
+
+function Neighbour({ n, dir, label }: { n: LadderNeighbour; dir: 'below' | 'above'; label: string }) {
+  return (
+    <div class={`neighbour ${dir}`}>
+      <div class="band-tag">{dir === 'below' ? '↓' : '↑'} {label}</div>
+      <p>{n.text}</p>
+      <div class="features">
+        {dir === 'below' ? t('results.youAdded') : t('results.theyAdd')}: {n.features.map((f) => cs(`feature.${f}`)).join(' · ')}
+      </div>
+    </div>
+  );
+}
