@@ -7,7 +7,7 @@ export function BilingualText({ value, class: cls = '' }: { value: Bilingual; cl
     <div class={`bilingual ${cls}`}>
       <p class="en">{value.en}</p>
       {value.support && (
-        <p class={`support${value.placeholder ? ' placeholder' : ''}`} lang="ja" title={value.placeholder ? t('i18n.placeholder') : undefined}>
+        <p class={`support${value.placeholder ? ' placeholder' : ''}`} lang={value.lang} title={value.placeholder ? t('i18n.placeholder') : undefined}>
           {value.support}
         </p>
       )}

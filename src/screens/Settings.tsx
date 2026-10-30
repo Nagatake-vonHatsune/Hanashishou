@@ -3,7 +3,7 @@ import { href, useProfile } from '../app/hooks';
 import { cs, t } from '../i18n';
 import { englishVoices, speak, supported } from '../speech';
 import { useVoices } from '../speech/useVoices';
-import { resetProgress, update, type Settings as S } from '../store';
+import { resetProgress, update, SUPPORT_LANGS, type Settings as S } from '../store';
 import { initialLevel } from '../level';
 import { BANDS, type Band } from '../content/types';
 import type { NotepadMode } from '../notepad';
@@ -46,13 +46,14 @@ export function Settings() {
       <section class="card">
         <h2>{t('settings.support')}</h2>
         <div class="segmented">
-          {(['en', 'ja'] as const).map((l) => (
+          {SUPPORT_LANGS.map((l) => (
             <button key={l} type="button" class={`btn${settings.supportLang === l ? ' primary' : ''}`} onClick={() => set({ supportLang: l })}>
               {t(`settings.support.${l}`)}
             </button>
           ))}
         </div>
-        {settings.supportLang === 'ja' && <p class="muted small">{t('settings.support.jaNote')}</p>}
+        <p class="muted small">{t('settings.support.hint')}</p>
+        {settings.supportLang !== 'en' && <p class="muted small">{t('settings.support.draftNote')}</p>}
       </section>
 
       <section class="card">

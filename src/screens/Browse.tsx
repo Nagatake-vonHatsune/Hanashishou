@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { loadIndex } from '../content/loader';
-import { cs, t } from '../i18n';
+import { bi, cs, t } from '../i18n';
 import { sceneKey } from '../store';
 import type { ContentIndex } from '../content/types';
 
@@ -34,6 +34,10 @@ export function Browse() {
                         {done === ep.scenes.length ? '✓' : `${done}/${ep.scenes.length}`}
                       </span>
                       <p>{cs(`episode.${ep.id}.blurb`, pack.id)}</p>
+                      {(() => {
+                        const b = bi(`episode.${ep.id}.blurb`, profile.settings.supportLang, pack.id);
+                        return b.support && !b.placeholder ? <p class="muted small" lang={b.lang}>{b.support}</p> : null;
+                      })()}
                     </a>
                     <ol class="scene-list">
                       {ep.scenes.map((s) => (

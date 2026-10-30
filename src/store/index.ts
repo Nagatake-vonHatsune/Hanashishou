@@ -8,7 +8,8 @@ import type { Note, NotepadMode } from '../notepad';
 import type { Band } from '../content/types';
 import type { SrsState } from '../vocab/scheduler';
 
-export type SupportLang = 'en' | 'ja';
+export type SupportLang = 'en' | 'ja' | 'ms';
+export const SUPPORT_LANGS: SupportLang[] = ['en', 'ja', 'ms'];
 
 export interface Settings {
   supportLang: SupportLang;

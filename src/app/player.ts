@@ -149,6 +149,7 @@ export class Player {
       showLadder();
       this.interaction = { kind: 'continue', start: false };
       this.settle();
+      this.continueAfterTap();
     }
     this.o.onChange();
   }
@@ -229,7 +230,18 @@ export class Player {
     this.afterBlocking = undefined;
     after?.();
     this.settle();
+    this.continueAfterTap();
     this.o.onChange();
+  }
+
+  /**
+   * After the student acts (a choice, a speaking self-rating, a finished minigame), go straight on to the
+   * next line instead of waiting for another tap on Continue. Still inside the same tap, so speech works on iOS.
+   */
+  private continueAfterTap() {
+    if (this.interaction.kind !== 'continue' || !this.queue.length) return;
+    this.reveal(this.queue.shift()!);
+    if (this.interaction.kind === 'continue') this.settle();
   }
 
   /** Decide what the bottom bar shows next. Tag-only lines are processed without a tap. */

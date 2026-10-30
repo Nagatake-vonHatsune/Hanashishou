@@ -37,14 +37,15 @@ export function cs(key: string, packId?: string): string {
 
 export interface Bilingual {
   en: string;
+  lang: string; // support language code, for the lang attribute
   support?: string; // absent when the support language is English or the string is missing
   placeholder: boolean; // support text is a marked placeholder awaiting translation/review
 }
 
 export function bi(key: string, supportLang: string, packId?: string): Bilingual {
   const en = cs(key, packId);
-  if (supportLang === 'en') return { en, placeholder: false };
+  if (supportLang === 'en') return { en, lang: 'en', placeholder: false };
   const s = content[supportLang] ?? {};
   const support = (packId && s[`${packId}:${key}`]) || s[key];
-  return { en, support: support || undefined, placeholder: isPlaceholder(support) };
+  return { en, lang: supportLang, support: support || undefined, placeholder: isPlaceholder(support) };
 }

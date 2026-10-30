@@ -14,6 +14,10 @@ export function PatternCard({ pattern, framework, prediction }: { pattern?: stri
       {framework && (
         <>
           <h3>{cs(`framework.${framework}.name`)}</h3>
+          {(() => {
+            const name = bi(`framework.${framework}.name`, ctx.supportLang);
+            return name.support && !name.placeholder ? <p class="support-title" lang={name.lang}>{name.support}</p> : null;
+          })()}
           <BilingualText value={bi(`framework.${framework}.summary`, ctx.supportLang)} />
           <p class="example">“{cs(`framework.${framework}.example`)}”</p>
         </>

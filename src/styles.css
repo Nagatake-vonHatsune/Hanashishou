@@ -330,3 +330,7 @@ select { min-height: 44px; border-radius: 10px; border: 1px solid var(--line); b
 .framework.locked { opacity: 0.7; }
 .framework .example { font-style: italic; }
 .scene-links { margin: 4px 0 0; padding-left: 18px; }
+
+/* ---------- support language ---------- */
+.lang-switch { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; justify-content: center; }
+.support-title { color: var(--muted); margin-top: -4px; }

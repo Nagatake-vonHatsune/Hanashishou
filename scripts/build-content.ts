@@ -298,7 +298,7 @@ for (const packId of listDirs(path.join(SRC, 'packs'))) {
 }
 
 for (const lang of languages.filter((l) => l !== BASE_LANG)) {
-  const placeholders = Object.keys(sharedEn).filter((k) => isPlaceholder(shared[lang][k]) || !(k in shared[lang]));
+  const placeholders = Object.keys(sharedEn).filter((k) => !/^framework\..+\.example$/.test(k) && (isPlaceholder(shared[lang][k]) || !(k in shared[lang])));
   if (placeholders.length) warn(`lang/${lang}/shared.json`, `${placeholders.length} strings missing or placeholder`);
 }
 for (const lang of languages) writeJson(path.join(OUT, `shared.${lang}.json`), shared[lang]);

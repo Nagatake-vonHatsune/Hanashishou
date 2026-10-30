@@ -7,6 +7,8 @@ import path from 'node:path';
 import { placeholderFor } from '../src/i18n/placeholder';
 
 const ROOT = path.resolve(import.meta.dirname, '..', 'content');
+// English example sentences (what students learn to say) are never translated.
+export const untranslated = (key: string) => /^framework\..+\.example$/.test(key);
 const requested = process.argv.slice(2);
 const langs = requested.length ? requested : fs.readdirSync(path.join(ROOT, 'lang')).filter((l) => l !== 'en');
 
@@ -16,13 +18,14 @@ function sync(enFile: string, target: string, lang: string) {
   const out: Record<string, string> = {};
   let added = 0;
   for (const key of Object.keys(en)) {
+    if (untranslated(key)) continue;
     if (key in cur) out[key] = cur[key];
     else {
       out[key] = placeholderFor(lang);
       added++;
     }
   }
-  for (const key of Object.keys(cur)) if (!(key in out)) out[key] = cur[key];
+  for (const key of Object.keys(cur)) if (!(key in out) && !untranslated(key)) out[key] = cur[key];
   fs.mkdirSync(path.dirname(target), { recursive: true });
   fs.writeFileSync(target, JSON.stringify(out, null, 2) + '\n');
   if (added) console.log(`${path.relative(ROOT, target)}: added ${added} placeholder(s)`);

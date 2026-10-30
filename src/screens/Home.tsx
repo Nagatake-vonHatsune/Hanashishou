@@ -4,6 +4,7 @@ import { loadIndex } from '../content/loader';
 import { cs, t } from '../i18n';
 import { Mascot } from '../mascot/Mascot';
 import { dueToday } from '../vocab/quiz';
+import { update, SUPPORT_LANGS } from '../store';
 import type { ContentIndex } from '../content/types';
 
 export function Home() {
@@ -47,6 +48,14 @@ export function Home() {
         <a class="btn wide" href={href.level()}>📈 {t('home.level')} <span class="sub">{cs(`band.${profile.level.band}`)}</span></a>
         <a class="btn wide" href={href.settings()}>⚙️ {t('home.settings')}</a>
       </nav>
+      <div class="lang-switch" role="group" aria-label={t('settings.support')}>
+        <span class="muted small">{t('home.explanations')}</span>
+        {SUPPORT_LANGS.map((l) => (
+          <button key={l} type="button" class={`chip${profile.settings.supportLang === l ? ' on' : ''}`} onClick={() => update('settings', (s) => ({ ...s, supportLang: l }))}>
+            {t(`lang.${l}`)}
+          </button>
+        ))}
+      </div>
       <p class="footnote muted">{t('app.offlineNote')}</p>
     </div>
   );

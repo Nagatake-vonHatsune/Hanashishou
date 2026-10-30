@@ -5,7 +5,7 @@ import { cs, t } from '../i18n';
 import { Mascot } from '../mascot/Mascot';
 import { chooseVoice, detectPlatform, englishVoices, speak, supported, voiceStatus } from '../speech';
 import { useVoices } from '../speech/useVoices';
-import { update } from '../store';
+import { update, SUPPORT_LANGS } from '../store';
 import { initialLevel } from '../level';
 import { BANDS, type Band } from '../content/types';
 
@@ -52,6 +52,20 @@ export function VoiceCheck({ onboarding }: { onboarding: boolean }) {
           <h2>{t('voice.howto.title')}</h2>
           <p>{t(`voice.howto.${platform}`)}</p>
           <p class="muted small">{t('voice.howto.after')}</p>
+        </div>
+      )}
+
+      {onboarding && (
+        <div class="card">
+          <h2>{t('onboarding.support')}</h2>
+          <p class="muted small">{t('settings.support.hint')}</p>
+          <div class="segmented">
+            {SUPPORT_LANGS.map((l) => (
+              <button key={l} type="button" class={`btn${profile.settings.supportLang === l ? ' primary' : ''}`} onClick={() => update('settings', (s) => ({ ...s, supportLang: l }))}>
+                {t(`settings.support.${l}`)}
+              </button>
+            ))}
+          </div>
         </div>
       )}
 

@@ -103,7 +103,15 @@ synonyms carefully: two headwords that share a synonym are never used as distrac
 - **No fail state.** Wrong recall answers explain and divert back for another try.
 - Keep key choices (with ladders) to a few per scene: each needs all four bands written.
 
-## Japanese
+## Support languages (Japanese, Malay)
 
-Never put Japanese in `.ink` files. Support-language text lives only in `lang/` files. Every Japanese
-string must be reviewed by a native speaker before release; until then keep the `【JA placeholder】` marker.
+Never put Japanese or Malay in `.ink` files. Support-language text lives only in `lang/` files
+(`content/lang/<lang>/shared.json` and `content/packs/<pack>/lang/<lang>.json`). Framework example sentences
+(`framework.*.example`) stay in English: they are what students learn to say.
+
+The current Japanese and Malay are first drafts. After changing any English or support-language string, run
+`npm run lang:review` to regenerate `docs/translation-review.md` for the native-speaker reviewers. When you add
+or change a sentence-level Japanese string, update its literal back-translation in
+`content/review/ja.backtranslation.json`. To add another language: `npm run lang:sync -- <code>` creates the
+files with `【XX placeholder】` markers to fill in, and the language then appears automatically once added to
+`SUPPORT_LANGS` in `src/store/index.ts` with a `settings.support.<code>` / `lang.<code>` label in `ui.json`.
