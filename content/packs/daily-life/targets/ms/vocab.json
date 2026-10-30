@@ -1,0 +1,851 @@
+{
+  "tiba": {
+    "band": 1,
+    "pos": "verb",
+    "synonyms": [
+      "sampai"
+    ],
+    "antonyms": [
+      "bertolak",
+      "pergi"
+    ],
+    "collocations": [
+      "sudah tiba",
+      "tiba di",
+      "baru tiba"
+    ],
+    "examples": {
+      "1": "Pemandu sudah tiba.",
+      "3": "Pemandu anda tiba lebih awal dan sedang menunggu di Pintu B."
+    },
+    "gap": {
+      "sentence": "Pemandu Grab anda sudah ___. Dia menunggu di luar.",
+      "distractors": [
+        "bertolak",
+        "membayar"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "Saya tiba ke pejabat pukul lapan.",
+        "Pemandu tiba Pintu B."
+      ],
+      "why": "Use \"tiba di\" a place: \"tiba di pejabat\", \"tiba di Pintu B\". \"Sampai\" is the everyday word; \"tiba\" is a little more formal."
+    },
+    "opposite": {
+      "sentence": "Pemandu baru tiba.",
+      "answer": "Pemandu baru bertolak.",
+      "distractors": [
+        "Pemandu baru sampai.",
+        "Pemandu ada di sini."
+      ]
+    }
+  },
+  "teka": {
+    "band": 1,
+    "pos": "verb",
+    "synonyms": [
+      "agak"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "cuba teka",
+      "teka-teki",
+      "teka apa"
+    ],
+    "examples": {
+      "1": "Cuba teka.",
+      "3": "Cuba teka soalan pertama pemandu sebelum membuka sembang."
+    },
+    "gap": {
+      "sentence": "Cuba ___ apa yang dia akan tanya.",
+      "distractors": [
+        "jawab",
+        "tulis"
+      ]
+    }
+  },
+  "nombor plat": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "nombor pendaftaran"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "semak nombor plat",
+      "nombor platnya",
+      "catat nombor plat"
+    ],
+    "examples": {
+      "2": "Apakah nombor platnya?",
+      "3": "Sentiasa semak nombor plat sebelum masuk ke kereta."
+    },
+    "gap": {
+      "sentence": "___ kereta itu VBK 2391.",
+      "distractors": [
+        "Warna",
+        "Nama"
+      ]
+    },
+    "nuance": {
+      "options": [
+        "nombor plat",
+        "model kereta",
+        "warna kereta"
+      ],
+      "situation": "Tiga buah kereta perak sedang menunggu. Butiran mana yang pasti menunjukkan kereta anda?",
+      "why": "Many cars share a colour and model. Only the number plate is unique."
+    }
+  },
+  "papan tanda": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "tanda"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "papan tanda jalan",
+      "membaca papan tanda",
+      "pada papan tanda"
+    ],
+    "examples": {
+      "2": "Papan tanda itu tertulis Pintu A.",
+      "4": "Papan tanda di pusat beli-belah itu kecil, jadi pintu masuknya mudah terkeliru."
+    },
+    "gap": {
+      "sentence": "___ di atas anda tertulis Pintu A.",
+      "distractors": [
+        "Siling",
+        "Tiket"
+      ]
+    }
+  },
+  "mendongak": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "melihat ke atas"
+    ],
+    "antonyms": [
+      "menunduk",
+      "tunduk"
+    ],
+    "collocations": [
+      "mendongak ke langit",
+      "mendongak melihat"
+    ],
+    "examples": {
+      "3": "Anda mendongak dan melihat papan tanda.",
+      "4": "Dia mendongak ke arah papan tanda untuk memastikan nama pintu."
+    },
+    "gap": {
+      "sentence": "Anda ___ dan nampak papan tanda Pintu A.",
+      "distractors": [
+        "menunduk",
+        "menoleh"
+      ]
+    },
+    "opposite": {
+      "sentence": "Dia mendongak.",
+      "answer": "Dia menunduk.",
+      "distractors": [
+        "Dia melihat ke atas.",
+        "Dia menoleh."
+      ]
+    }
+  },
+  "pintu masuk": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "laluan masuk"
+    ],
+    "antonyms": [
+      "pintu keluar"
+    ],
+    "collocations": [
+      "pintu masuk utama",
+      "di pintu masuk",
+      "pintu masuk sisi"
+    ],
+    "examples": {
+      "1": "Saya di pintu masuk utama.",
+      "3": "Jom jumpa di pintu masuk sisi; tempat itu kurang sesak."
+    },
+    "gap": {
+      "sentence": "Saya menunggu di ___ utama pusat beli-belah.",
+      "distractors": [
+        "siling",
+        "tiket"
+      ]
+    },
+    "opposite": {
+      "sentence": "Jumpa di pintu masuk.",
+      "answer": "Jumpa di pintu keluar.",
+      "distractors": [
+        "Jumpa di pintu depan.",
+        "Jumpa di laluan masuk."
+      ]
+    }
+  },
+  "berlainan": {
+    "band": 3,
+    "pos": "adjective",
+    "synonyms": [
+      "berbeza",
+      "lain"
+    ],
+    "antonyms": [
+      "sama"
+    ],
+    "collocations": [
+      "tempat yang berlainan",
+      "pintu yang berlainan",
+      "berlainan daripada"
+    ],
+    "examples": {
+      "3": "Kita di pintu yang berlainan.",
+      "4": "Nampaknya kita menunggu di pintu masuk yang berlainan."
+    },
+    "gap": {
+      "sentence": "Nampaknya kita di pintu masuk yang ___.",
+      "distractors": [
+        "sama",
+        "besar"
+      ]
+    },
+    "opposite": {
+      "sentence": "Kita di tempat yang berlainan.",
+      "answer": "Kita di tempat yang sama.",
+      "distractors": [
+        "Kita di tempat yang berbeza.",
+        "Kita di tempat yang jauh."
+      ]
+    }
+  },
+  "senyap": {
+    "band": 2,
+    "pos": "adjective",
+    "synonyms": [
+      "diam",
+      "sunyi"
+    ],
+    "antonyms": [
+      "bising"
+    ],
+    "collocations": [
+      "senyap seketika",
+      "tempat yang senyap",
+      "diam senyap"
+    ],
+    "examples": {
+      "2": "Pemandu senyap seketika.",
+      "4": "Kawasan menunggu teksi itu senyap pada waktu malam."
+    },
+    "gap": {
+      "sentence": "Pemandu ___ seketika, kemudian membalas.",
+      "distractors": [
+        "bising",
+        "sibuk"
+      ]
+    },
+    "opposite": {
+      "sentence": "Bilik itu senyap.",
+      "answer": "Bilik itu bising.",
+      "distractors": [
+        "Bilik itu sunyi.",
+        "Bilik itu kosong."
+      ]
+    }
+  },
+  "sehala": {
+    "band": 2,
+    "pos": "adjective",
+    "synonyms": [],
+    "antonyms": [
+      "dua hala"
+    ],
+    "collocations": [
+      "jalan sehala",
+      "lorong sehala"
+    ],
+    "examples": {
+      "2": "Jalan ini sehala.",
+      "4": "Sistem jalan sehala di sekitar pusat beli-belah menyukarkan pemandu mengambil penumpang."
+    },
+    "gap": {
+      "sentence": "Pemandu tidak boleh membelok di sini kerana ini jalan ___.",
+      "distractors": [
+        "dua hala",
+        "sunyi"
+      ]
+    },
+    "opposite": {
+      "sentence": "Kereta hanya boleh bergerak satu arah di jalan ini.",
+      "answer": "Kereta boleh bergerak dua arah di jalan ini.",
+      "distractors": [
+        "Kereta hanya boleh ke utara di jalan ini.",
+        "Jalan ini sehala."
+      ]
+    }
+  },
+  "pengawal": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "pengawal keselamatan"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "pengawal keselamatan",
+      "pengawal di pintu"
+    ],
+    "examples": {
+      "2": "Pengawal itu menyuruh kereta bergerak.",
+      "3": "Tanya pengawal di pintu masuk kalau anda sesat."
+    },
+    "gap": {
+      "sentence": "___ tidak membenarkan kereta berhenti di Pintu A.",
+      "distractors": [
+        "Pelayan",
+        "Penumpang"
+      ]
+    }
+  },
+  "kelam-kabut": {
+    "band": 3,
+    "pos": "adjective",
+    "synonyms": [
+      "tergesa-gesa"
+    ],
+    "antonyms": [
+      "tenang"
+    ],
+    "collocations": [
+      "jangan kelam-kabut",
+      "kelam-kabut pagi tadi"
+    ],
+    "examples": {
+      "3": "Tak payah kelam-kabut.",
+      "4": "Pagi tadi semuanya kelam-kabut kerana saya terlewat bangun."
+    },
+    "gap": {
+      "sentence": "Tidak perlu ___; ambil masa anda.",
+      "distractors": [
+        "tenang",
+        "perlahan"
+      ]
+    },
+    "opposite": {
+      "sentence": "Dia kelam-kabut.",
+      "answer": "Dia tenang.",
+      "distractors": [
+        "Dia tergesa-gesa.",
+        "Dia penat."
+      ]
+    }
+  },
+  "mengesahkan": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "memastikan"
+    ],
+    "antonyms": [
+      "membatalkan"
+    ],
+    "collocations": [
+      "mengesahkan tempahan",
+      "mengesahkan masa",
+      "mengesahkan tempat"
+    ],
+    "examples": {
+      "2": "Saya hendak mengesahkan tempat berjumpa.",
+      "4": "Sila hantar mesej untuk mengesahkan masa dan tempat."
+    },
+    "gap": {
+      "sentence": "Hantar mesej untuk ___ tempat berjumpa.",
+      "distractors": [
+        "membatalkan",
+        "meneka"
+      ]
+    },
+    "nuance": {
+      "options": [
+        "mengesahkan",
+        "membatalkan",
+        "menempah"
+      ],
+      "situation": "Anda hendak memastikan pemandu tahu tempat berjumpa yang dipersetujui.",
+      "why": "\"Mengesahkan\" means making sure the agreed detail is definite. \"Membatalkan\" is cancelling; \"menempah\" is booking."
+    }
+  },
+  "kabur": {
+    "band": 3,
+    "pos": "adjective",
+    "synonyms": [
+      "tidak jelas"
+    ],
+    "antonyms": [
+      "jelas"
+    ],
+    "collocations": [
+      "jawapan yang kabur",
+      "rancangan yang kabur",
+      "masih kabur"
+    ],
+    "examples": {
+      "3": "\"Mana-mana pun boleh\" ialah jawapan yang kabur.",
+      "4": "Jawapan yang kabur menyukarkan pemandu membuat keputusan."
+    },
+    "gap": {
+      "sentence": "\"Mana-mana pun boleh\" ialah jawapan yang ___.",
+      "distractors": [
+        "tepat",
+        "sopan"
+      ]
+    }
+  },
+  "jelas": {
+    "band": 1,
+    "pos": "adjective",
+    "synonyms": [
+      "terang",
+      "nyata"
+    ],
+    "antonyms": [
+      "kabur"
+    ],
+    "collocations": [
+      "dengan jelas",
+      "jelas sekali",
+      "kurang jelas"
+    ],
+    "examples": {
+      "1": "Cakap dengan jelas.",
+      "3": "Kita sudah ada satu tempat berjumpa yang jelas."
+    },
+    "gap": {
+      "sentence": "Beritahu lokasi anda dengan ___.",
+      "distractors": [
+        "kabur",
+        "lambat"
+      ]
+    },
+    "opposite": {
+      "sentence": "Arahannya jelas.",
+      "answer": "Arahannya kabur.",
+      "distractors": [
+        "Arahannya terang.",
+        "Arahannya panjang."
+      ]
+    }
+  },
+  "mengetuk": {
+    "band": 2,
+    "pos": "verb",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "mengetuk pintu",
+      "mengetuk tingkap"
+    ],
+    "examples": {
+      "2": "Saya mengetuk pintu.",
+      "3": "Anda mengetuk tingkap kereta itu perlahan-lahan."
+    },
+    "gap": {
+      "sentence": "Anda ___ tingkap kereta itu.",
+      "distractors": [
+        "menendang",
+        "menulis"
+      ]
+    }
+  },
+  "melambai": {
+    "band": 2,
+    "pos": "verb",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "melambai tangan",
+      "melambai kepada"
+    ],
+    "examples": {
+      "2": "Dia melambai kepada saya.",
+      "3": "Anda melambai kepada pemandu supaya dia nampak anda."
+    },
+    "gap": {
+      "sentence": "Anda ___ kepada pemandu supaya dia nampak anda.",
+      "distractors": [
+        "memukul",
+        "menunjuk"
+      ]
+    }
+  },
+  "keliru": {
+    "band": 2,
+    "pos": "adjective",
+    "synonyms": [
+      "bingung"
+    ],
+    "antonyms": [
+      "faham"
+    ],
+    "collocations": [
+      "kelihatan keliru",
+      "berasa keliru",
+      "membuat orang keliru"
+    ],
+    "examples": {
+      "2": "Dia kelihatan keliru.",
+      "4": "Arahan yang terlalu panjang boleh membuat pemandu keliru."
+    },
+    "gap": {
+      "sentence": "Pemandu itu kelihatan ___ kerana tidak kenal anda.",
+      "distractors": [
+        "gembira",
+        "lapar"
+      ]
+    },
+    "opposite": {
+      "sentence": "Dia keliru.",
+      "answer": "Dia faham.",
+      "distractors": [
+        "Dia bingung.",
+        "Dia penat."
+      ]
+    }
+  },
+  "salah faham": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "kekeliruan"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "salah faham tentang",
+      "maaf atas salah faham",
+      "berlaku salah faham"
+    ],
+    "examples": {
+      "3": "Maaf atas salah faham tadi.",
+      "4": "Berlaku sedikit salah faham tentang pintu masuk."
+    },
+    "gap": {
+      "sentence": "Maaf atas ___ tentang pintu tadi.",
+      "distractors": [
+        "salah jalan",
+        "faham salah"
+      ]
+    },
+    "nuance": {
+      "options": [
+        "salah faham",
+        "bencana",
+        "kesalahan"
+      ],
+      "situation": "Anda dan pemandu pergi ke pintu yang berlainan. Masalah selesai dalam lima minit.",
+      "why": "\"Salah faham\" is small and friendly. \"Bencana\" (disaster) is far too strong; \"kesalahan\" sounds like blaming someone."
+    }
+  },
+  "menghargai": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "berterima kasih atas"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "sangat menghargai",
+      "menghargai bantuan",
+      "saya hargai"
+    ],
+    "examples": {
+      "3": "Saya menghargai bantuan anda.",
+      "4": "Saya sangat menghargai encik sudi menunggu."
+    },
+    "gap": {
+      "sentence": "Terima kasih kerana menunggu. Saya sangat ___nya.",
+      "distractors": [
+        "memaafkan",
+        "mengharap"
+      ],
+      "answer": "menghargai"
+    },
+    "nuance": {
+      "options": [
+        "menghargai",
+        "menyukai",
+        "memaafkan"
+      ],
+      "situation": "Rakan sekerja tinggal lewat untuk membantu anda. Anda hendak berterima kasih dengan ikhlas.",
+      "why": "\"Saya sangat menghargai ...\" sounds sincere and warm. \"Menyukai\" is about liking; \"memaafkan\" is forgiving."
+    }
+  },
+  "perjalanan": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "selepas perjalanan",
+      "perjalanan yang selamat",
+      "sepanjang perjalanan"
+    ],
+    "examples": {
+      "2": "Perjalanan itu singkat.",
+      "4": "Sepanjang perjalanan, pemandu bercerita tentang trafik di bandar."
+    },
+    "gap": {
+      "sentence": "Selepas ___, anda menghantar ucapan terima kasih.",
+      "distractors": [
+        "makan",
+        "tidur"
+      ]
+    }
+  },
+  "tempah": {
+    "band": 2,
+    "pos": "verb",
+    "synonyms": [
+      "buat tempahan"
+    ],
+    "antonyms": [
+      "batal"
+    ],
+    "collocations": [
+      "tempah Grab",
+      "tempah meja",
+      "sudah tempah"
+    ],
+    "examples": {
+      "2": "Saya tempah Grab.",
+      "4": "Lain kali, saya akan tempah lebih awal kerana trafik sesak."
+    },
+    "gap": {
+      "sentence": "Lain kali, ___ saya lagi, ya?",
+      "distractors": [
+        "batal",
+        "bayar"
+      ]
+    }
+  },
+  "mercu tanda": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "tanda"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "mercu tanda terkenal",
+      "dekat mercu tanda"
+    ],
+    "examples": {
+      "3": "Bank itu ialah mercu tanda yang mudah dilihat.",
+      "4": "Beri pemandu satu mercu tanda yang mudah dilihat, seperti bank atau kedai kopi."
+    },
+    "gap": {
+      "sentence": "Bank itu ialah ___ yang mudah dilihat.",
+      "distractors": [
+        "jalan",
+        "pengawal"
+      ]
+    }
+  },
+  "tunggu": {
+    "band": 1,
+    "pos": "verb",
+    "synonyms": [
+      "nanti"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "tunggu sekejap",
+      "tunggu di sini",
+      "terima kasih kerana menunggu"
+    ],
+    "examples": {
+      "1": "Tunggu sekejap.",
+      "3": "Boleh tolong tunggu dekat tempat menunggu teksi?"
+    },
+    "gap": {
+      "sentence": "Boleh tolong ___ saya di Pintu B?",
+      "distractors": [
+        "tinggal",
+        "cari"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "Saya tunggu untuk awak.",
+        "Tolong tunggu kepada saya."
+      ],
+      "why": "No preposition is needed: \"tunggu saya\", \"menunggu awak\"."
+    }
+  },
+  "pesanan": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "tempahan"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "pesanan saya",
+      "ambil pesanan",
+      "pesanan tersilap"
+    ],
+    "examples": {
+      "2": "Ini pesanan saya.",
+      "3": "Maaf, rasanya pesanan saya tersilap."
+    },
+    "gap": {
+      "sentence": "Maaf, rasanya ___ saya tersilap.",
+      "distractors": [
+        "bayaran",
+        "meja"
+      ]
+    }
+  },
+  "kurang manis": {
+    "band": 2,
+    "pos": "expression",
+    "synonyms": [],
+    "antonyms": [
+      "manis"
+    ],
+    "collocations": [
+      "teh tarik kurang manis",
+      "kopi kurang manis"
+    ],
+    "examples": {
+      "2": "Teh tarik kurang manis, ya.",
+      "4": "Saya ambil teh tarik satu, kurang manis, ya."
+    },
+    "gap": {
+      "sentence": "Teh tarik satu, ___, ya.",
+      "distractors": [
+        "kurang masin",
+        "lebih pedas"
+      ]
+    }
+  },
+  "asing": {
+    "band": 3,
+    "pos": "adjective",
+    "synonyms": [
+      "berasingan"
+    ],
+    "antonyms": [
+      "campur"
+    ],
+    "collocations": [
+      "kuah asing",
+      "bungkus asing",
+      "bayar asing"
+    ],
+    "examples": {
+      "3": "Kuah dal asing, ya.",
+      "4": "Boleh bungkus asing? Saya hendak bawa balik untuk kawan."
+    },
+    "gap": {
+      "sentence": "Roti canai satu, kuah dal ___, ya.",
+      "distractors": [
+        "campur",
+        "besar"
+      ]
+    }
+  },
+  "tersilap": {
+    "band": 2,
+    "pos": "verb",
+    "synonyms": [
+      "tersalah"
+    ],
+    "antonyms": [
+      "betul"
+    ],
+    "collocations": [
+      "tersilap pesanan",
+      "tersilap faham",
+      "saya tersilap"
+    ],
+    "examples": {
+      "2": "Saya tersilap.",
+      "4": "Rasanya pesanan saya tersilap; saya pesan teh tarik."
+    },
+    "gap": {
+      "sentence": "Maaf, rasanya pesanan saya ___.",
+      "distractors": [
+        "tersedia",
+        "terkenal"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "Saya tersilap pesanan itu kepada dia.",
+        "Pesanan saya sudah tersilap-silap betul."
+      ],
+      "why": "\"Tersilap\" means something went wrong by accident: \"pesanan saya tersilap\", \"saya tersilap faham\"."
+    }
+  },
+  "mengganggu": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "menyusahkan"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "maaf mengganggu",
+      "tidak mahu mengganggu"
+    ],
+    "examples": {
+      "3": "Maaf mengganggu.",
+      "4": "Maaf mengganggu, rasanya minuman ini untuk meja lain."
+    },
+    "gap": {
+      "sentence": "Maaf ___, rasanya minuman ini untuk meja lain.",
+      "distractors": [
+        "menunggu",
+        "memesan"
+      ]
+    },
+    "nuance": {
+      "options": [
+        "mengganggu",
+        "menyakitkan",
+        "merosakkan"
+      ],
+      "situation": "Pelayan sedang sibuk. Anda hendak menegur dengan sopan tentang minuman yang salah.",
+      "why": "\"Maaf mengganggu\" softens the interruption. \"Menyakitkan\" (hurting) and \"merosakkan\" (damaging) are far too strong."
+    }
+  },
+  "bil": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "minta bil",
+      "bayar bil",
+      "bil elektrik"
+    ],
+    "examples": {
+      "1": "Boleh saya minta bil?",
+      "3": "Di kedai mamak, biasanya kita bayar bil di kaunter."
+    },
+    "gap": {
+      "sentence": "Boleh saya minta ___?",
+      "distractors": [
+        "meja",
+        "menu"
+      ]
+    }
+  }
+}

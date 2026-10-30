@@ -8,6 +8,7 @@ import path from 'node:path';
 import { StoryRunner } from '../../src/engine/runner';
 import { TagSet } from '../../src/engine/tags';
 import uiEn from '../../content/lang/en/ui.json';
+import { OPTION_VALUES } from '../../src/app/options';
 import type { Band, ContentIndex, PackData } from '../../src/content/types';
 
 const ROOT = path.resolve(import.meta.dirname, '../..');
@@ -98,6 +99,13 @@ describe('ui strings', () => {
         if (!Object.keys(uiEn).some((k) => k.startsWith(`${m[1]}.`))) missing.push(`${f}: ${m[1]}.*`);
       }
     }
+    expect(missing).toEqual([]);
+  });
+
+  it('every play option and each of its values has a label', () => {
+    const missing = Object.entries(OPTION_VALUES).flatMap(([key, values]) =>
+      [`opt.${key}`, ...values.map((v) => `opt.${key}.${String(v)}`)].filter((k) => !(k in uiEn)),
+    );
     expect(missing).toEqual([]);
   });
 

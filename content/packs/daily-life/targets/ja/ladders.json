@@ -1,0 +1,153 @@
+{
+  "tell_location": {
+    "1": {
+      "text": "南口にいます。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "すみません、南口にいます。北口じゃないです。",
+      "features": [
+        "apology_opener",
+        "contrast"
+      ]
+    },
+    "3": {
+      "text": "あ、反対側の南口にいると思います。銀行の前です。",
+      "features": [
+        "hedge",
+        "landmark"
+      ]
+    },
+    "4": {
+      "text": "申し訳ありません、出口を間違えてしまったようです。南口の、銀行のすぐ前におります。",
+      "features": [
+        "shared_framing",
+        "humble_keigo",
+        "precise_landmark"
+      ]
+    }
+  },
+  "meeting_point": {
+    "1": {
+      "text": "北口に行きます。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "大丈夫です。北口まで歩きます。そこで待ってもらえますか？",
+      "features": [
+        "reassurance",
+        "direct_request"
+      ]
+    },
+    "3": {
+      "text": "わかりました。北口まで歩いて行きます。タクシー乗り場の近くで待っていただけますか？",
+      "features": [
+        "phrasal_verb",
+        "te_itadakemasu",
+        "landmark"
+      ]
+    },
+    "4": {
+      "text": "承知しました。北口へ向かいます。恐れ入りますが、タクシー乗り場の前でお待ちいただけますか。3分ほどで着きます。",
+      "features": [
+        "cushion_word",
+        "indirect_request",
+        "time_estimate"
+      ]
+    }
+  },
+  "apologise_thank": {
+    "1": {
+      "text": "すみません。ありがとうございます。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "お待たせしてすみません。来てくださって、ありがとうございます。",
+      "features": [
+        "reason_phrase",
+        "polite_form"
+      ]
+    },
+    "3": {
+      "text": "行き違いになってしまって、すみません。待っていただいて、ありがとうございます。",
+      "features": [
+        "precise_noun",
+        "linked_clauses"
+      ]
+    },
+    "4": {
+      "text": "出口を間違えてしまい、申し訳ありませんでした。待っていただいて、本当に助かりました。",
+      "features": [
+        "precise_detail",
+        "appreciation_verb"
+      ]
+    }
+  },
+  "order_food": {
+    "1": {
+      "text": "醤油ラーメンと餃子、ください。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "すみません、醤油ラーメンを一つと、餃子を一つお願いします。",
+      "features": [
+        "polite_opener",
+        "polite_form"
+      ]
+    },
+    "3": {
+      "text": "醤油ラーメンを一つと、餃子を一つお願いします。麺はかためにできますか。",
+      "features": [
+        "precise_detail",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "醤油ラーメンを麺かためで一つと、餃子を一つお願いします。あ、ネギは少なめにしてもらえますか。",
+      "features": [
+        "natural_idiom",
+        "softer_modal",
+        "adds_detail"
+      ]
+    }
+  },
+  "fix_order": {
+    "1": {
+      "text": "これ、違います。醤油ラーメンを頼みました。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "すみません、これは味噌ラーメンだと思います。醤油ラーメンを頼みました。",
+      "features": [
+        "apology_opener",
+        "hedge"
+      ]
+    },
+    "3": {
+      "text": "すみません、注文が違うみたいなんですが。醤油ラーメンを頼んだんです。",
+      "features": [
+        "hedge",
+        "open_ending",
+        "contrast"
+      ]
+    },
+    "4": {
+      "text": "お忙しいところすみません。こちら、ほかのお客さんのかもしれません。醤油ラーメンを頼んでいたんですが…。",
+      "features": [
+        "cushion_word",
+        "face_saving",
+        "open_ending"
+      ]
+    }
+  }
+}

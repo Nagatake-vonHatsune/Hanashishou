@@ -168,7 +168,33 @@ try {
   await page.locator('[data-option=uiLang] button').nth(0).click();
   console.log('  ✓ themes and the Japanese interface switch instantly');
 
-  // 9. Reset progress clears saves, level history and the deck.
+  // 9. Level guides, progress backup, and the Japanese and Malay versions of every episode.
+  await page.evaluate(() => (location.hash = '#/settings'));
+  const guide = await page.getByTestId('band-picker').innerText();
+  for (const word of ['CEFR', 'IELTS', 'JLPT', 'B2', '5.5–6.5']) if (!guide.includes(word)) throw new Error(`level guide is missing "${word}"`);
+  const [download] = await Promise.all([page.waitForEvent('download'), page.getByTestId('backup-save').click()]);
+  const backupPath = 'test-results/backup.json';
+  await download.saveAs(backupPath);
+  const backup = JSON.parse(fs.readFileSync(backupPath, 'utf8'));
+  if (backup.app !== 'hanashishou' || !backup.data?.history?.length) throw new Error('backup file is missing progress');
+  console.log(`  ✓ level guides shown; backup saved offline (${backup.data.history.length} results, ${Object.keys(backup.data.vocab).length} words)`);
+  for (const [n, target] of [[1, 'ja'], [2, 'ms']]) {
+    await page.evaluate(() => (location.hash = '#/settings'));
+    await page.locator('[data-option=targetLang] button').nth(n).click();
+    await page.evaluate(() => (location.hash = '#/'));
+    await page.getByTestId('start-first').waitFor();
+    const eps = index.byTarget[target].packs.flatMap((p) => p.chapters.flatMap((c) => c.episodes.map((e) => [p.id, e.id])));
+    for (const [packId, episodeId] of eps) await playEpisode(packId, episodeId);
+    await shot(`13-evaluator-${target}`);
+  }
+  await page.evaluate(() => (location.hash = '#/settings'));
+  await page.getByTestId('backup-file').setInputFiles(backupPath);
+  await page.getByTestId('backup-confirm').click();
+  await page.getByText('Progress restored from the backup.').waitFor();
+  await page.locator('[data-option=targetLang] button[aria-pressed=true]').filter({ hasText: 'English' }).waitFor({ timeout: 5000 });
+  console.log('  ✓ Japanese and Malay episodes played offline; backup restored');
+
+  // 10. Reset progress clears saves, level history and the deck.
   await page.evaluate(() => (location.hash = '#/settings'));
   await page.getByRole('button', { name: 'Reset progress' }).click();
   await page.getByRole('button', { name: 'Yes, delete everything' }).click();

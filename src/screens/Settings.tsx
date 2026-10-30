@@ -107,11 +107,18 @@ export function Settings() {
   );
 }
 
+// Survives the content reload that follows a restore when the backup switches the learnt language.
+let lastBackupMsg: { text: string; ok: boolean } | null = null;
+
 const backupName = () => `hanashishou-backup-${new Date().toISOString().slice(0, 10)}.json`;
 
 /** Progress export and import as a local file. Nothing leaves the device unless the student moves the file. */
 function BackupSection() {
-  const [msg, setMsg] = useState<{ text: string; ok: boolean } | null>(null);
+  const [msg, setMsgState] = useState<{ text: string; ok: boolean } | null>(lastBackupMsg);
+  const setMsg = (m: { text: string; ok: boolean } | null) => {
+    lastBackupMsg = m;
+    setMsgState(m);
+  };
   const [pending, setPending] = useState<Backup | null>(null);
   const input = useRef<HTMLInputElement>(null);
 
@@ -171,9 +178,9 @@ function BackupSection() {
               class="btn danger"
               data-testid="backup-confirm"
               onClick={async () => {
-                await importBackup(pending);
-                setPending(null);
                 setMsg({ text: t('settings.backup.done'), ok: true });
+                setPending(null);
+                await importBackup(pending);
               }}
             >
               {t('settings.backup.replace')}
