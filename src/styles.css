@@ -1,42 +1,60 @@
 /* Hanashishou 話匠. System fonts only (works offline). Mobile first, one-handed: actions sit at the bottom. */
 
+/* Themes. "Lion gold" is the default and carries small nods to Sam's palette: Miku teal (your chat bubbles),
+   Jinx pink (stretch moments, highlights) and Azula blue fire (level-ups, the timer). The other three themes lean
+   fully into each: Teal (Miku), Neon (Jinx pink/blue/purple) and Blue flame (Azula blue, red and gold). */
 :root {
-  --bg: #f7f2ea;
-  --surface: #fffaf3;
-  --surface-2: #f1e8da;
-  --text: #2a241d;
-  --muted: #7a6d5d;
-  --line: #e2d6c4;
-  --accent: #c8841a; /* lion gold */
-  --accent-ink: #ffffff;
-  --accent-soft: #f6e3c1;
-  --them: #ffffff;
-  --me: #2f6f5e;
-  --me-ink: #ffffff;
-  --good: #2f7d4f;
-  --miss: #b0503c;
-  --mark: #ffe08a;
   --radius: 16px;
   --shadow: 0 1px 2px rgb(0 0 0 / 0.06), 0 4px 14px rgb(0 0 0 / 0.05);
   --font: system-ui, -apple-system, 'Segoe UI', Roboto, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic UI', Meiryo, sans-serif;
+  --good: #2f7d4f;
+  --miss: #b0503c;
+  --them: #ffffff;
+  --me-ink: #ffffff;
   color-scheme: light dark;
+}
+:root, :root[data-theme='lion'] {
+  --bg: #f7f2ea; --surface: #fffaf3; --surface-2: #f1e8da; --text: #2a241d; --muted: #7a6d5d; --line: #e2d6c4;
+  --accent: #c8841a; --accent-ink: #ffffff; --accent-soft: #f6e3c1;
+  --accent-2: #d6336c; --accent-3: #2563eb; --me: #127a77; --mark: #ffe08a;
+}
+:root[data-theme='teal'] {
+  --bg: #eefaf9; --surface: #ffffff; --surface-2: #dcf2f0; --text: #14302e; --muted: #4f6f6c; --line: #c4e6e2;
+  --accent: #0b7a74; --accent-ink: #ffffff; --accent-soft: #d2f1ee;
+  --accent-2: #d63384; --accent-3: #2b6cb0; --me: #2f3e46; --mark: #ffd1e6;
+}
+:root[data-theme='neon'] {
+  --bg: #f7f3fb; --surface: #ffffff; --surface-2: #ece4f6; --text: #241a33; --muted: #6d5f80; --line: #ddd0ec;
+  --accent: #c2185b; --accent-ink: #ffffff; --accent-soft: #fbd3e4;
+  --accent-2: #1e88e5; --accent-3: #7b2cbf; --me: #3d2a6b; --mark: #b8f2ff;
+}
+:root[data-theme='flame'] {
+  --bg: #f3f5fb; --surface: #ffffff; --surface-2: #e3e8f5; --text: #1a1f2e; --muted: #5d6680; --line: #d3daea;
+  --accent: #1d4ed8; --accent-ink: #ffffff; --accent-soft: #dbe5ff;
+  --accent-2: #b91c1c; --accent-3: #d4a017; --me: #7f1d1d; --mark: #ffe08a;
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #1d1a16;
-    --surface: #27231e;
-    --surface-2: #322c25;
-    --text: #f3ece2;
-    --muted: #b3a593;
-    --line: #3d362e;
-    --accent: #e3a33b;
-    --accent-ink: #1d1a16;
-    --accent-soft: #4a3a20;
-    --them: #2e2923;
-    --me: #3e8a75;
-    --mark: #8a6a12;
-    --shadow: none;
+  :root { --shadow: none; --them: var(--surface-2); }
+  :root, :root[data-theme='lion'] {
+    --bg: #1d1a16; --surface: #27231e; --surface-2: #322c25; --text: #f3ece2; --muted: #b3a593; --line: #3d362e;
+    --accent: #e3a33b; --accent-ink: #1d1a16; --accent-soft: #4a3a20;
+    --accent-2: #f06595; --accent-3: #6ea8fe; --me: #137f7b; --mark: #8a6a12;
+  }
+  :root[data-theme='teal'] {
+    --bg: #0f1d1c; --surface: #15292a; --surface-2: #1c3534; --text: #e6f7f5; --muted: #9cc2be; --line: #24413f;
+    --accent: #39c5bb; --accent-ink: #0f1d1c; --accent-soft: #1d4744;
+    --accent-2: #ff7ab8; --accent-3: #7cb8ff; --me: #2f4a52; --mark: #7a3358;
+  }
+  :root[data-theme='neon'] {
+    --bg: #150f1f; --surface: #1f1730; --surface-2: #2a2040; --text: #f3ecff; --muted: #b9a8d4; --line: #352a4d;
+    --accent: #ff4fa3; --accent-ink: #150f1f; --accent-soft: #4a1f3a;
+    --accent-2: #4fc3ff; --accent-3: #b388ff; --me: #3b2a63; --mark: #1f5f73;
+  }
+  :root[data-theme='flame'] {
+    --bg: #0d111c; --surface: #151b2b; --surface-2: #1d2538; --text: #e8edf8; --muted: #a3afc8; --line: #27304a;
+    --accent: #4f8cff; --accent-ink: #0d111c; --accent-soft: #1c2d55;
+    --accent-2: #f05252; --accent-3: #f2c94c; --me: #6b1d1d; --mark: #5a4a10;
   }
 }
 
@@ -46,7 +64,7 @@ body {
   overflow-x: hidden;
   background: var(--bg);
   color: var(--text);
-  font: 17px/1.5 var(--font);
+  font: 1.0625rem/1.5 var(--font); /* 17px at 100%; scales with the text size setting */
   -webkit-text-size-adjust: 100%;
   -webkit-tap-highlight-color: transparent;
 }
@@ -108,7 +126,11 @@ select { min-height: 44px; border-radius: 10px; border: 1px solid var(--line); b
 
 /* ---------- home ---------- */
 .home .title { text-align: center; margin-top: 12px; }
-.home .kanji { font-size: 4.2rem; font-weight: 800; line-height: 1; letter-spacing: 0.04em; color: var(--accent); }
+.home .kanji {
+  font-size: 4.2rem; font-weight: 800; line-height: 1; letter-spacing: 0.04em; color: var(--accent);
+  background: linear-gradient(120deg, var(--accent) 0%, var(--accent) 45%, var(--accent-2) 70%, var(--accent-3) 100%);
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+}
 .home h1 { font-size: 1.5rem; margin: 6px 0 0; letter-spacing: 0.04em; }
 .tagline { color: var(--muted); font-style: italic; }
 .menu { display: flex; flex-direction: column; gap: 10px; }
@@ -117,7 +139,7 @@ select { min-height: 44px; border-radius: 10px; border: 1px solid var(--line); b
 .mascot { display: flex; align-items: center; gap: 12px; }
 .mascot .lion {
   flex: none; width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; font-size: 2.4rem;
-  background: radial-gradient(circle, var(--accent-soft) 55%, var(--accent) 56%, var(--accent) 64%, transparent 65%);
+  background: radial-gradient(circle, var(--accent-soft) 55%, var(--accent) 56%, var(--accent-3) 64%, transparent 65%);
 }
 .mascot.small .lion { width: 48px; height: 48px; font-size: 1.7rem; }
 .mascot-says { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 14px; display: flex; flex-direction: column; box-shadow: var(--shadow); }
@@ -156,7 +178,7 @@ select { min-height: 44px; border-radius: 10px; border: 1px solid var(--line); b
 .tone-blunt { color: var(--miss); }
 .tone-formal { color: #5865a8; }
 .msg.me .tone { color: var(--me-ink); }
-.stretch-tag { background: var(--accent); color: var(--accent-ink); border-radius: 999px; padding: 0 8px; font-size: 0.72rem; font-weight: 700; }
+.stretch-tag { background: var(--accent-2); color: #fff; border-radius: 999px; padding: 0 8px; font-size: 0.72rem; font-weight: 700; }
 
 .explainer { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
 .narration .explainer { align-items: center; }
@@ -177,7 +199,7 @@ select { min-height: 44px; border-radius: 10px; border: 1px solid var(--line); b
 .miss { border-color: color-mix(in srgb, var(--miss) 50%, var(--line)); }
 .recall-result.good > p:first-child, .prediction.good > p { color: var(--good); font-weight: 700; }
 .recall-result.miss > p:first-child, .prediction.miss > p { color: var(--miss); font-weight: 700; }
-.card.level-up { background: var(--accent-soft); border-color: var(--accent); font-weight: 700; text-align: center; }
+.card.level-up { background: var(--accent-soft); border-color: var(--accent-3); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent-3) 35%, transparent); font-weight: 700; text-align: center; }
 .card.game-result { font-size: 0.9rem; }
 
 .recall-words { display: flex; flex-direction: column; gap: 6px; }
@@ -330,3 +352,41 @@ select { min-height: 44px; border-radius: 10px; border: 1px solid var(--line); b
 .framework.locked { opacity: 0.7; }
 .framework .example { font-style: italic; }
 .scene-links { margin: 4px 0 0; padding-left: 18px; }
+
+/* ---------- support language ---------- */
+.lang-switch { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; justify-content: center; }
+.support-title { color: var(--muted); margin-top: -4px; }
+
+
+/* ---------- play options, timer, spoilers ---------- */
+.option-rows { display: flex; flex-direction: column; gap: 12px; }
+.option-row .option-label { font-size: 0.85rem; font-weight: 700; color: var(--muted); margin-bottom: 4px; }
+.option-row .segmented { grid-template-columns: repeat(auto-fit, minmax(84px, 1fr)); gap: 6px; }
+.option-rows.compact { gap: 10px; }
+.options-sheet { max-height: 85dvh; overflow-y: auto; }
+.sheet-head { justify-content: space-between; }
+.start-options { margin-top: 6px; min-height: 40px; }
+.text-size { font-weight: 800; font-size: 1rem; }
+.timer-bar {
+  height: 4px; border-radius: 4px; margin: -4px 0 8px; transform-origin: left center;
+  background: linear-gradient(90deg, var(--accent-3), var(--accent-2));
+  animation-name: timer-run; animation-timing-function: linear; animation-fill-mode: forwards;
+}
+@keyframes timer-run { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+.nudge { align-self: center; font-size: 0.85rem; color: var(--accent-2); background: var(--surface); border: 1px dashed var(--accent-2); border-radius: 999px; padding: 4px 12px; }
+.late-tag { border-radius: 999px; padding: 0 8px; font-size: 0.72rem; background: var(--surface); color: var(--accent-2); }
+.spoiler-btn { position: relative; display: inline-block; font: inherit; color: inherit; text-align: left; background: transparent; border: 0; padding: 0; cursor: pointer; }
+.spoiler.block .spoiler-btn { display: block; width: 100%; }
+.spoiler-content { filter: blur(6px); user-select: none; display: inline-block; }
+.spoiler-label {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 0.78rem; font-weight: 700;
+  color: var(--accent-ink); background: color-mix(in srgb, var(--accent) 70%, transparent); border-radius: 8px;
+}
+.msg.me .spoiler-label { color: var(--me-ink); }
+
+/* ---------- actionable outcomes ---------- */
+.checklist { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.checklist li { display: flex; gap: 8px; padding: 8px 10px; border-radius: 10px; background: var(--bg); border-left: 3px solid var(--accent-3); }
+.checklist li::before { content: '☐'; color: var(--accent-3); font-weight: 700; }
+.practise { margin: 8px 0; padding: 10px 12px; border-radius: 12px; background: var(--accent-soft); }
+.practise-text { font-weight: 700; font-size: 1.05rem; }

@@ -16,6 +16,6 @@ Naming: always spell it "Hanashishou" in English text, use `hanashishou` for ide
 - Zero running cost. No paid services, no runtime server, no runtime network calls, no analytics.
 - Offline-first: everything bundled and cached by the service worker. No external fonts or scripts at runtime.
 - All text stored by language from day one. Content (ink stories, language files) kept separate from code.
-- Japanese explainer text: use clearly marked placeholders. All Japanese needs native-speaker review before release.
+- Support languages (Japanese, Malay): Sam asked on 30 Oct 2026 for full first-draft translations instead of placeholders. Keep `docs/translation-review.md` current (`npm run lang:review`, with JA back-translations in `content/review/ja.backtranslation.json`). All Japanese and Malay still needs native-speaker review before public release.
 - Text-to-speech: follow SPEC.md section 11 exactly (prefer local voices, start speech from a tap on iOS, text-only fallback).
 - If anything in the spec is ambiguous or contradicts itself, ask Sam rather than guessing.

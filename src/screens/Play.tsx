@@ -2,12 +2,14 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { Player } from '../app/player';
 import { go, href, useProfile, type Route } from '../app/hooks';
 import { loadIndex, loadPack } from '../content/loader';
-import { cs, t } from '../i18n';
+import { t, cl } from '../i18n';
 import { ChatItem } from '../nodes/ChatItem';
 import { InteractionBar } from '../nodes/Interaction';
 import { PlayContext, type PlayContextValue } from '../nodes/context';
 import { NotepadPanel } from '../notepad/NotepadPanel';
-import { getProfile } from '../store';
+import { getProfile, update } from '../store';
+import { OptionRows } from '../app/OptionRows';
+import { TIMER_SECONDS } from '../app/options';
 import { chooseVoice, speak } from '../speech';
 import { useVoices } from '../speech/useVoices';
 
@@ -22,11 +24,12 @@ export function Play({ route }: { route: PlayRoute }) {
   const profile = useProfile();
   useVoices();
   const [player, setPlayer] = useState<Player | null>(null);
-  const [ctxBase, setCtxBase] = useState<Omit<PlayContextValue, 'supportLang' | 'notepad' | 'canSpeak' | 'say'> | null>(null);
+  const [ctxBase, setCtxBase] = useState<Omit<PlayContextValue, 'supportLang' | 'notepad' | 'assist' | 'lineText' | 'canSpeak' | 'say'> | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [, setTick] = useState(0);
   const [notesOpen, setNotesOpen] = useState(false);
   const [confirmEnd, setConfirmEnd] = useState(false);
+  const [optionsOpen, setOptionsOpen] = useState(false);
   const endRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -76,9 +79,22 @@ export function Play({ route }: { route: PlayRoute }) {
   const { settings } = profile;
   const canSpeak = !!chooseVoice(settings.voiceURI);
   const ctx = useMemo<PlayContextValue | null>(
-    () => (ctxBase ? { ...ctxBase, supportLang: settings.supportLang, notepad: settings.notepad, canSpeak, say } : null),
-    [ctxBase, settings.supportLang, settings.notepad, canSpeak],
+    () =>
+      ctxBase
+        ? { ...ctxBase, supportLang: settings.supportLang, notepad: settings.notepad, assist: settings.assist, lineText: settings.lineText, canSpeak, say }
+        : null,
+    [ctxBase, settings.supportLang, settings.notepad, settings.assist, settings.lineText, canSpeak],
   );
+
+  // Conversation timer: while a reply or a speak-aloud prompt waits, count down; on expiry the other person nudges.
+  const seconds = TIMER_SECONDS[settings.timer];
+  const timed = !!player && seconds > 0 && !optionsOpen && (player.interaction.kind === 'choices' || player.interaction.kind === 'speak');
+  const turnKey = `${itemCount}-${interactionKind}`;
+  useEffect(() => {
+    if (!timed || !player) return;
+    const id = setTimeout(() => player.timeout(), seconds * 1000);
+    return () => clearTimeout(id);
+  }, [timed, turnKey, seconds]);
 
   if (error) {
     return (
@@ -94,8 +110,8 @@ export function Play({ route }: { route: PlayRoute }) {
     const result = player.finish(early);
     go(href.results(result.id));
   };
-  const episodeTitle = cs(`episode.${route.episodeId}.title`, route.packId);
-  const sceneTitle = cs(`scene.${player.scene.id}.title`, route.packId);
+  const episodeTitle = cl(`episode.${route.episodeId}.title`, route.packId);
+  const sceneTitle = cl(`scene.${player.scene.id}.title`, route.packId);
 
   return (
     <PlayContext.Provider value={ctx}>
@@ -114,8 +130,19 @@ export function Play({ route }: { route: PlayRoute }) {
               📝<span class="count">{player.notes.length}</span>
             </button>
           )}
-          <button type="button" class="btn small end" onClick={() => setConfirmEnd(true)} data-testid="end-evaluate">
-            {t('play.endEvaluate')}
+          <button
+            type="button"
+            class="icon-btn text-size"
+            aria-label={t('opt.textSize')}
+            onClick={() => update('settings', (s) => ({ ...s, textSize: ((s.textSize + 1) % 4) as typeof s.textSize }))}
+          >
+            Aa
+          </button>
+          <button type="button" class="icon-btn" aria-label={t('play.options')} onClick={() => setOptionsOpen(true)} data-testid="play-options">
+            ⚙️{settings.timer > 0 && <span class="count">⏱</span>}
+          </button>
+          <button type="button" class="btn small end" onClick={() => setConfirmEnd(true)} data-testid="end-evaluate" aria-label={t('play.endEvaluate')}>
+            {t('play.endShort')}
           </button>
         </header>
 
@@ -131,8 +158,21 @@ export function Play({ route }: { route: PlayRoute }) {
         )}
 
         <footer class="action-bar">
-          <InteractionBar interaction={player.interaction} player={player} onFinish={() => finish(false)} />
+          {timed && <div key={turnKey} class="timer-bar" style={{ animationDuration: `${seconds}s` }} aria-hidden="true" />}
+          <InteractionBar interaction={player.interaction} player={player} onFinish={() => finish(false)} onOptions={() => setOptionsOpen(true)} />
         </footer>
+
+        {optionsOpen && (
+          <div class="sheet-backdrop" onClick={() => setOptionsOpen(false)}>
+            <div class="sheet options-sheet" onClick={(e) => e.stopPropagation()} role="dialog" aria-modal="true" aria-label={t('play.options')}>
+              <div class="row sheet-head">
+                <strong>⚙️ {t('play.options')}</strong>
+                <button type="button" class="icon-btn" aria-label={t('common.close')} onClick={() => setOptionsOpen(false)} data-testid="options-close">✕</button>
+              </div>
+              <OptionRows rows={['timer', 'assist', 'notepad', 'lineText', 'autoRead', 'textSize']} compact />
+            </div>
+          </div>
+        )}
 
         {confirmEnd && (
           <div class="sheet-backdrop" onClick={() => setConfirmEnd(false)}>

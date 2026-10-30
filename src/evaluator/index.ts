@@ -57,7 +57,8 @@ export interface EvalResult {
   stretched: boolean;
   endedEarly: boolean;
   samples: Sample[];
-  nextStep: { features: string[]; scene?: SceneRef };
+  nextStep: { features: string[]; scene?: SceneRef; practise?: string };
+  actions?: { packId: string; label: string; value: string }[]; // concrete outcomes from the conversation
 }
 
 export const PROVISIONAL_BELOW = 6; // fewer signals than this and the result is marked provisional
@@ -148,6 +149,6 @@ export function evaluate(
     stretched: band < overallBand,
     endedEarly,
     samples,
-    nextStep: nextStep(samples, session, index),
+    nextStep: { ...nextStep(samples, session, index), practise: samples.find((s) => s.above)?.above?.text },
   };
 }

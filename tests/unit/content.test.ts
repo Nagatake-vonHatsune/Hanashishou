@@ -94,6 +94,13 @@ describe('ui strings', () => {
     expect(missing).toEqual([]);
   });
 
+  it('the Japanese and Malay interfaces translate every interface string', () => {
+    for (const lang of ['ja', 'ms']) {
+      const tr = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/lang', lang, 'ui.json'), 'utf8'));
+      expect(Object.keys(uiEn).filter((k) => !tr[k]), lang).toEqual([]);
+    }
+  });
+
   it('tag sets parse key: value and bare tags', () => {
     const t = new TagSet(['tone: warm', 'speak', 'note: pickup=Gate B']);
     expect(t.get('tone')).toBe('warm');

@@ -5,7 +5,9 @@
 A free, offline, browser-based game for practising spoken English through branching, chat-style conversations set in everyday life in Malaysia. Built for Japanese working adults learning English, playable on phone and PC.
 
 - **Spec:** [SPEC.md](SPEC.md) is the source of truth for scope and design.
-- **Status:** Phase 1 (MVP) feature-complete: four sample episodes (Office, Home and Condo, Daily Life, Health), all node types, three minigames, the Vocabulary Trainer (100-word starter deck), Random picker, Framework Library and Evaluator, all playable offline. Japanese explanations are placeholders pending native review.
+- **Status:** Phase 1 (MVP) complete and live: eight episodes across Office, Home and Condo, Daily Life and Health, all node types, three minigames, the Vocabulary Trainer (116-word starter deck), Random picker, Framework Library and an Evaluator with an action list, all playable offline.
+- **Languages:** interface and explanations in English, Japanese or Malay (Japanese and Malay are first drafts pending native review: see [docs/translation-review.md](docs/translation-review.md)).
+- **Play options** (Settings, or ⚙️ during a scene): help in stages (full, spoilers, partial, none), conversation timer (off, relaxed, natural, quick), notepad (assist, recall, off), listen-first line text, read-aloud, text size (Aa) and four colour themes.
 - **Cost:** zero to run. Static Progressive Web App, no backend, hosted on Cloudflare (Workers static assets, free plan). See [DEPLOY.md](DEPLOY.md).
 - **Writing content:** [docs/AUTHORING.md](docs/AUTHORING.md).
 
@@ -20,7 +22,8 @@ saves in IndexedDB, speech via the browser's Web Speech API. No external fonts, 
 npm install
 npm run dev          # compile content, start dev server (open on your phone via the LAN address)
 npm run content      # compile and lint ink stories and language files
-npm run lang:sync    # add missing support-language keys as placeholders
+npm run lang:sync    # add missing support-language keys as placeholders (e.g. a new language)
+npm run lang:review  # regenerate docs/translation-review.md (English | 日本語 | JA → EN | Bahasa Melayu)
 npm test             # unit tests (level system, Evaluator, notepad, SM-2, quiz modes on every card, every story path at every band)
 npm run build        # production build into dist/
 npm run test:e2e     # after build: offline smoke test in Chromium (airplane mode: every episode, vocab review, random, frameworks, notepad, reset)

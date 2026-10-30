@@ -13,7 +13,8 @@
     "test": "vitest run",
     "test:e2e": "node tests/e2e/offline-smoke.mjs",
     "deploy": "npm run build && wrangler deploy",
-    "lang:sync": "tsx scripts/sync-lang.ts"
+    "lang:sync": "tsx scripts/sync-lang.ts",
+    "lang:review": "tsx scripts/lang-review.ts"
   },
   "license": "UNLICENSED",
   "dependencies": {

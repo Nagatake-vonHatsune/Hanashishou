@@ -1,21 +1,32 @@
 // The bottom action bar: Continue, choices, speak-aloud prompts, minigames and scene end. Thumb-reachable.
 
 import { useContext } from 'preact/hooks';
-import { bi, cs, t } from '../i18n';
+import { bi, t, cl } from '../i18n';
 import { minigames } from '../minigames/registry';
 import { getProfile } from '../store';
 import { PlayContext } from './context';
 import type { Interaction as I, Player } from '../app/player';
 import type { SpeakRating } from '../level';
+import { assistShows } from '../app/options';
+import { Spoiler } from './Spoiler';
+import { BilingualText } from './BilingualText';
 
-export function InteractionBar({ interaction, player, onFinish }: { interaction: I; player: Player; onFinish: () => void }) {
+export function InteractionBar({ interaction, player, onFinish, onOptions }: { interaction: I; player: Player; onFinish: () => void; onOptions: () => void }) {
   const ctx = useContext(PlayContext);
+  const help = assistShows(ctx.assist);
   switch (interaction.kind) {
     case 'continue':
       return (
-        <button type="button" class="btn primary wide" onClick={() => player.advance()} data-testid="continue">
-          {interaction.start ? `▶ ${t('play.start')}` : `${t('common.continue')} ▶`}
-        </button>
+        <>
+          <button type="button" class="btn primary wide" onClick={() => player.advance()} data-testid="continue">
+            {interaction.start ? `▶ ${t('play.start')}` : `${t('common.continue')} ▶`}
+          </button>
+          {interaction.start && (
+            <button type="button" class="btn ghost wide start-options" onClick={onOptions}>
+              ⚙️ {t('play.optionsBefore')}
+            </button>
+          )}
+        </>
       );
     case 'choices': {
       const band = getProfile().level.band;
@@ -31,7 +42,7 @@ export function InteractionBar({ interaction, player, onFinish }: { interaction:
               <button key={c.index} type="button" class="choice" onClick={() => player.choose(c)} data-testid="choice">
                 <span class="choice-text">{c.text}</span>
                 <span class="choice-meta">
-                  {tone && <span class={`tone tone-${tone}`}>{cs(`tone.${tone}`)}</span>}
+                  {tone && help.toneBeforeChoice && <span class={`tone tone-${tone}`}>{cl(`tone.${tone}`)}</span>}
                   {interaction.stretch && lvl && lvl > band && <span class="stretch-tag">⚡ {t('stretch.label')}</span>}
                 </span>
               </button>
@@ -53,8 +64,18 @@ export function InteractionBar({ interaction, player, onFinish }: { interaction:
         );
       }
       const Game = mod.component;
-      const hint = bi(interaction.hintKey, ctx.supportLang, ctx.packId);
-      return <Game key={interaction.gameId} data={data} hint={hint.en === interaction.hintKey ? undefined : hint} say={ctx.say} pack={ctx.pack} supportLang={ctx.supportLang} onDone={(r) => player.finishGame(r)} />;
+      const raw = bi(interaction.hintKey, ctx.supportLang, ctx.packId);
+      const hasHint = raw.en !== interaction.hintKey && help.hint !== 'hide';
+      return (
+        <>
+          {hasHint && help.hint === 'spoiler' && (
+            <Spoiler block label={t('spoiler.hint')}>
+              <BilingualText value={raw} class="game-hint" />
+            </Spoiler>
+          )}
+          <Game key={interaction.gameId} data={data} hint={hasHint && help.hint === 'show' ? raw : undefined} say={ctx.say} pack={ctx.pack} supportLang={ctx.supportLang} onDone={(r) => player.finishGame(r)} />
+        </>
+      );
     }
     case 'scene-end':
       return interaction.last ? (

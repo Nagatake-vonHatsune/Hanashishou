@@ -89,7 +89,8 @@ try {
     for (const expected of ['this session', 'your overall level', "can't hear you", 'sentences at your level', 'next step']) {
       if (!text.includes(expected)) throw new Error(`${episodeId}: Evaluator is missing "${expected}"`);
     }
-    console.log(`  ✓ ${packId}/${episodeId} played offline to the Evaluator`);
+    const actions = await page.getByTestId('action-list').count();
+    console.log(`  ✓ ${packId}/${episodeId} played offline to the Evaluator${actions ? ' (with action list)' : ''}`);
   }
   await page.getByTestId('start-first').waitFor();
   const index = await page.evaluate(() => fetch('/content/index.json').then((r) => r.json()));
@@ -138,7 +139,36 @@ try {
   await shot('10-notepad-recall');
   console.log('  ✓ notepad recall mode checks tapped words');
 
-  // 7. Reset progress clears saves, level history and the deck.
+  // 7. Play options mid-scene: quick timer, spoilers and listen-first; the other person nudges when time runs out.
+  await page.evaluate(() => (location.hash = '#/play/daily-life/mamak_order'));
+  await page.getByTestId('play-options').click();
+  await page.locator('[data-option=timer] button').nth(3).click();
+  await page.locator('[data-option=assist] button').nth(1).click();
+  await page.locator('[data-option=lineText] button').nth(1).click();
+  await page.getByTestId('options-close').click();
+  await page.getByTestId('continue').click();
+  await page.locator('.choice').first().click(); // prediction
+  await page.locator('.spoiler').first().waitFor(); // the waiter's line is hidden until tapped
+  if (!(await page.locator('.choice').count())) await page.getByTestId('continue').click();
+  await page.locator('.choice').first().waitFor();
+  if (await page.locator('.choice .tone').count()) throw new Error('tone labels should be hidden before choosing with spoilers on');
+  await page.getByTestId('nudge').waitFor({ timeout: 10000 });
+  await shot('11-timer-nudge');
+  await page.locator('.choice').first().click();
+  await page.locator('.late-tag').first().waitFor();
+  console.log('  ✓ timer nudges, late replies are marked, spoilers and listen-first hide help');
+
+  // 8. Theme and Japanese interface.
+  await page.evaluate(() => (location.hash = '#/settings'));
+  await page.locator('[data-option=theme] button').nth(2).click();
+  await page.waitForFunction(() => document.documentElement.dataset.theme === 'neon', null, { timeout: 3000 });
+  await page.locator('[data-option=uiLang] button').nth(1).click();
+  await page.getByText('プレイ設定').first().waitFor();
+  await page.screenshot({ path: 'test-results/12-settings-ja.png', fullPage: true });
+  await page.locator('[data-option=uiLang] button').nth(0).click();
+  console.log('  ✓ themes and the Japanese interface switch instantly');
+
+  // 9. Reset progress clears saves, level history and the deck.
   await page.evaluate(() => (location.hash = '#/settings'));
   await page.getByRole('button', { name: 'Reset progress' }).click();
   await page.getByRole('button', { name: 'Yes, delete everything' }).click();

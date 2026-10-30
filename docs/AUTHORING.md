@@ -86,6 +86,12 @@ opposite sentence (`opposite`), nuance finder (`nuance`). Mixed draws from all o
 student's weakest mode. Synonym distractors are other headwords of the same part of speech, so write
 synonyms carefully: two headwords that share a synonym are never used as distractors for each other.
 
+## Action lists
+
+A `#note` becomes an item on the student's end-of-episode action list when the pack's language files have
+`action.<label>`, for example `"action.visit": "Be at home on {value} for the technician."` (`{value}` is the
+note's value). Aim for every episode to end on a concrete outcome: an agreed time, a place, an instruction.
+
 ## Rules the build checks
 
 - Every episode has at least one `#loop`, one `#recall`, one `#game` and one `#pattern` (SPEC 14.12).
@@ -103,7 +109,15 @@ synonyms carefully: two headwords that share a synonym are never used as distrac
 - **No fail state.** Wrong recall answers explain and divert back for another try.
 - Keep key choices (with ladders) to a few per scene: each needs all four bands written.
 
-## Japanese
+## Support languages (Japanese, Malay)
 
-Never put Japanese in `.ink` files. Support-language text lives only in `lang/` files. Every Japanese
-string must be reviewed by a native speaker before release; until then keep the `【JA placeholder】` marker.
+Never put Japanese or Malay in `.ink` files. Support-language text lives only in `lang/` files
+(`content/lang/<lang>/shared.json` and `content/packs/<pack>/lang/<lang>.json`). Framework example sentences
+(`framework.*.example`) stay in English: they are what students learn to say.
+
+The current Japanese and Malay are first drafts. After changing any English or support-language string, run
+`npm run lang:review` to regenerate `docs/translation-review.md` for the native-speaker reviewers. When you add
+or change a sentence-level Japanese string, update its literal back-translation in
+`content/review/ja.backtranslation.json`. To add another language: `npm run lang:sync -- <code>` creates the
+files with `【XX placeholder】` markers to fill in, and the language then appears automatically once added to
+`SUPPORT_LANGS` in `src/store/index.ts` with a `settings.support.<code>` / `lang.<code>` label in `ui.json`.

@@ -1,9 +1,10 @@
 import { useEffect, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { loadIndex } from '../content/loader';
-import { cs, t } from '../i18n';
+import { t, cl } from '../i18n';
 import { Mascot } from '../mascot/Mascot';
 import { dueToday } from '../vocab/quiz';
+import { update, SUPPORT_LANGS } from '../store';
 import type { ContentIndex } from '../content/types';
 
 export function Home() {
@@ -28,14 +29,14 @@ export function Home() {
           <a class="btn primary wide" href={href.play(save.packId, save.episodeId, { resume: true })} data-testid="continue-save">
             ▶ {t('home.continue')}
             <span class="sub">
-              {cs(`episode.${save.episodeId}.title`, save.packId)} · {t('play.sceneOf', { n: save.sceneIndex + 1, total: index?.packs.find((p) => p.id === save.packId)?.chapters.flatMap((c) => c.episodes).find((e) => e.id === save.episodeId)?.scenes.length ?? '?' })}
+              {cl(`episode.${save.episodeId}.title`, save.packId)} · {t('play.sceneOf', { n: save.sceneIndex + 1, total: index?.packs.find((p) => p.id === save.packId)?.chapters.flatMap((c) => c.episodes).find((e) => e.id === save.episodeId)?.scenes.length ?? '?' })}
             </span>
           </a>
         )}
         {!save && firstEpisode && (
           <a class="btn primary wide" href={href.play(firstEpisode.packId, firstEpisode.e.id)} data-testid="start-first">
             ▶ {t('home.start')}
-            <span class="sub">{cs(`episode.${firstEpisode.e.id}.title`, firstEpisode.packId)}</span>
+            <span class="sub">{cl(`episode.${firstEpisode.e.id}.title`, firstEpisode.packId)}</span>
           </a>
         )}
         <a class="btn wide" href={href.browse()}>📚 {t('home.browse')}</a>
@@ -44,9 +45,22 @@ export function Home() {
           🃏 {t('home.vocab')} <span class="sub">{t('home.vocab.count', { n: deckSize, due: dueToday(profile.vocab) })}</span>
         </a>
         <a class="btn wide" href={href.frameworks()} data-testid="home-frameworks">🧩 {t('home.frameworks')}</a>
-        <a class="btn wide" href={href.level()}>📈 {t('home.level')} <span class="sub">{cs(`band.${profile.level.band}`)}</span></a>
+        <a class="btn wide" href={href.level()}>📈 {t('home.level')} <span class="sub">{cl(`band.${profile.level.band}`)}</span></a>
         <a class="btn wide" href={href.settings()}>⚙️ {t('home.settings')}</a>
       </nav>
+      <div class="lang-switch" role="group" aria-label={t('opt.uiLang')}>
+        <span class="muted small">{t('home.language')}</span>
+        {SUPPORT_LANGS.map((l) => (
+          <button
+            key={l}
+            type="button"
+            class={`chip${profile.settings.uiLang === l && profile.settings.supportLang === l ? ' on' : ''}`}
+            onClick={() => update('settings', (s) => ({ ...s, uiLang: l, supportLang: l }))}
+          >
+            {t(`lang.${l}`)}
+          </button>
+        ))}
+      </div>
       <p class="footnote muted">{t('app.offlineNote')}</p>
     </div>
   );

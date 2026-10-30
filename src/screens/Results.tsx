@@ -1,7 +1,9 @@
 // Evaluator results (SPEC 6.4). Laid out as one self-contained card so it can be exported or shared later (Phase 3).
 
 import { href, useProfile } from '../app/hooks';
-import { bi, cs, t } from '../i18n';
+import { bi, fill, t, cl } from '../i18n';
+import { getProfile } from '../store';
+import { speak } from '../speech';
 import { BilingualText } from '../nodes/BilingualText';
 import { Mascot } from '../mascot/Mascot';
 import type { LadderNeighbour } from '../evaluator';
@@ -18,7 +20,7 @@ export function Results({ id }: { id: string }) {
     );
   }
   const lang = profile.settings.supportLang;
-  const band = (b: number) => cs(`band.${b}`);
+  const band = (b: number) => cl(`band.${b}`);
   const save = profile.save;
   const canContinue = result.endedEarly && save && save.packId === result.packId && save.episodeId === result.episodeId;
   const next = result.nextStep;
@@ -30,7 +32,7 @@ export function Results({ id }: { id: string }) {
           <Mascot size="small" />
           <div>
             <div class="card-kicker">{t('results.kicker')}</div>
-            <h1>{cs(`episode.${result.episodeId}.title`, result.packId)}</h1>
+            <h1>{cl(`episode.${result.episodeId}.title`, result.packId)}</h1>
           </div>
         </header>
 
@@ -64,6 +66,20 @@ export function Results({ id }: { id: string }) {
           ))}
         </section>
 
+        {result.actions && result.actions.length > 0 && (
+          <section class="actions-list" data-testid="action-list">
+            <h2>✅ {t('results.actions')}</h2>
+            <p class="muted small">{t('results.actions.hint')}</p>
+            <ul class="checklist">
+              {result.actions.map((a) => (
+                <li key={a.label}>
+                  <BilingualText value={fill(bi(`action.${a.label}`, lang, a.packId), { value: a.value })} />
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
         <section class="next-step">
           <h2>{t('results.next')}</h2>
           {next.features.length ? (
@@ -75,9 +91,19 @@ export function Results({ id }: { id: string }) {
                   </li>
                 ))}
               </ul>
+              {next.practise && (
+                <div class="practise">
+                  <div class="muted small">🗣️ {t('results.practiseSaying')}</div>
+                  <p class="practise-text">“{next.practise}”</p>
+                  <div class="row">
+                    <button type="button" class="btn small" onClick={() => speak(next.practise!, { voiceURI: getProfile().settings.voiceURI, rate: getProfile().settings.rate })}>🔊 {t('speak.hear')}</button>
+                    <button type="button" class="btn small" onClick={() => speak(next.practise!, { voiceURI: getProfile().settings.voiceURI, rate: getProfile().settings.rate, slow: true })}>🐢 {t('speech.slow')}</button>
+                  </div>
+                </div>
+              )}
               {next.scene && (
                 <a class="btn primary" href={href.play(next.scene.packId, next.scene.episodeId, { sceneId: next.scene.sceneId })}>
-                  ▶ {t('results.practise', { scene: cs(`scene.${next.scene.sceneId}.title`, next.scene.packId) })}
+                  ▶ {t('results.practise', { scene: cl(`scene.${next.scene.sceneId}.title`, next.scene.packId) })}
                 </a>
               )}
             </>
@@ -104,7 +130,7 @@ function Neighbour({ n, dir, label }: { n: LadderNeighbour; dir: 'below' | 'abov
       <div class="band-tag">{dir === 'below' ? '↓' : '↑'} {label}</div>
       <p>{n.text}</p>
       <div class="features">
-        {dir === 'below' ? t('results.youAdded') : t('results.theyAdd')}: {n.features.map((f) => cs(`feature.${f}`)).join(' · ')}
+        {dir === 'below' ? t('results.youAdded') : t('results.theyAdd')}: {n.features.map((f) => cl(`feature.${f}`)).join(' · ')}
       </div>
     </div>
   );

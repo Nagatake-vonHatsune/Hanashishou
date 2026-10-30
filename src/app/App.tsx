@@ -12,7 +12,8 @@ import { Random } from '../screens/Random';
 import { Vocabulary } from '../screens/Vocabulary';
 import { Frameworks } from '../screens/Frameworks';
 import { loadIndex } from '../content/loader';
-import { loadStrings } from '../i18n';
+import { loadStrings, setUiLang } from '../i18n';
+import { TEXT_SCALE } from './options';
 import { loadProfile } from '../store';
 import { loadVoices } from '../speech';
 import { t } from '../i18n';
@@ -35,6 +36,15 @@ export function App() {
       }
     })();
   }, []);
+
+  const { uiLang, theme, textSize } = profile.settings;
+  setUiLang(uiLang);
+  useEffect(() => {
+    const root = document.documentElement;
+    root.lang = uiLang;
+    root.dataset.theme = theme;
+    root.style.fontSize = `${TEXT_SCALE[textSize] * 100}%`;
+  }, [uiLang, theme, textSize]);
 
   if (error) return <div class="screen center"><p>{t('error.load')}</p><p class="muted small">{error}</p></div>;
   if (!ready) return <div class="screen center">{t('common.loading')}</div>;

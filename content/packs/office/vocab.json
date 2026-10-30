@@ -790,5 +790,132 @@
       "answer": "through",
       "why": "\"Send through\" = send (a file). \"Though\" and \"thorough\" look similar but mean different things."
     }
+  },
+  "outstation": {
+    "band": 3,
+    "pos": "adjective",
+    "synonyms": [
+      "away",
+      "on a business trip"
+    ],
+    "antonyms": [
+      "in the office"
+    ],
+    "collocations": [
+      "outstation trip",
+      "be outstation"
+    ],
+    "examples": {
+      "2": "I'm outstation on Friday.",
+      "3": "Daniel is outstation, so he can't join the call."
+    },
+    "gap": {
+      "sentence": "I can't join on Friday. I'm ___ in Penang.",
+      "distractors": [
+        "outside",
+        "outlet"
+      ]
+    }
+  },
+  "favour": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "help",
+      "kindness"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "ask a favour",
+      "do someone a favour",
+      "return the favour"
+    ],
+    "examples": {
+      "2": "Can I ask you a favour?",
+      "3": "Thanks for doing me that favour last week."
+    },
+    "gap": {
+      "sentence": "Can I ask you a small ___?",
+      "distractors": [
+        "flavour",
+        "fever"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "Can you favour me the file?",
+        "I favoured to help him."
+      ],
+      "why": "\"Favour\" is usually a noun: \"ask a favour\", \"do someone a favour\"."
+    },
+    "nuance": {
+      "options": [
+        "favour",
+        "order",
+        "demand"
+      ],
+      "situation": "A colleague kindly asks if you could take their call while they travel.",
+      "why": "A kind request for help is a \"favour\". An \"order\" or \"demand\" is not optional."
+    }
+  },
+  "tied up": {
+    "band": 4,
+    "pos": "phrase",
+    "synonyms": [
+      "busy",
+      "occupied"
+    ],
+    "antonyms": [
+      "free",
+      "available"
+    ],
+    "collocations": [
+      "tied up with",
+      "a bit tied up"
+    ],
+    "examples": {
+      "3": "I'm a bit tied up right now.",
+      "4": "I'm tied up with a 4pm deadline on Friday."
+    },
+    "gap": {
+      "sentence": "Sorry, I'm ___ with a deadline until 4.",
+      "distractors": [
+        "tied in",
+        "tide up"
+      ],
+      "answer": "tied up"
+    },
+    "opposite": {
+      "sentence": "I'm tied up all afternoon.",
+      "answer": "I'm free all afternoon.",
+      "distractors": [
+        "I'm busy all afternoon.",
+        "I've got no time this afternoon."
+      ]
+    }
+  },
+  "notice": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "warning"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "two days' notice",
+      "at short notice",
+      "give notice"
+    ],
+    "examples": {
+      "2": "Please give me some notice.",
+      "4": "If you give me a couple of days' notice, I can plan around it."
+    },
+    "gap": {
+      "sentence": "If you give me two days' ___, I can help.",
+      "distractors": [
+        "notes",
+        "nature"
+      ]
+    }
   }
 }

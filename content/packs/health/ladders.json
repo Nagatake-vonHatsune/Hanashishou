@@ -1,26 +1,170 @@
 {
   "ask_clarify": {
-    "1": { "text": "Sorry? Again, please.", "features": ["basic_request"] },
-    "2": { "text": "Sorry, could you say that again?", "features": ["softer_modal"] },
-    "3": { "text": "Sorry, I didn't quite catch that. Do you mean whether my company pays?", "features": ["admits_missing", "checks_guess"] },
-    "4": { "text": "Sorry, I'm not familiar with that term. Do you mean whether my company covers the visit, or I pay myself?", "features": ["explains_why", "offers_options"] }
+    "1": {
+      "text": "Sorry? Again, please.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Sorry, could you say that again?",
+      "features": [
+        "softer_modal"
+      ]
+    },
+    "3": {
+      "text": "Sorry, I didn't quite catch that. Do you mean whether my company pays?",
+      "features": [
+        "admits_missing",
+        "checks_guess"
+      ]
+    },
+    "4": {
+      "text": "Sorry, I'm not familiar with that term. Do you mean whether my company covers the visit, or I pay myself?",
+      "features": [
+        "explains_why",
+        "offers_options"
+      ]
+    }
   },
   "describe_symptoms": {
-    "1": { "text": "I have a fever.", "features": ["basic_statement"] },
-    "2": { "text": "I've had a fever and a sore throat since yesterday.", "features": ["duration", "adds_symptom"] },
-    "3": { "text": "I've had a fever since yesterday, and my throat's quite sore, especially when I swallow.", "features": ["adds_detail"] },
-    "4": { "text": "I've been running a fever since yesterday, and my throat's really sore, especially when I swallow. I also feel quite tired.", "features": ["natural_idiom", "adds_symptom"] }
+    "1": {
+      "text": "I have a fever.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "I've had a fever and a sore throat since yesterday.",
+      "features": [
+        "duration",
+        "adds_symptom"
+      ]
+    },
+    "3": {
+      "text": "I've had a fever since yesterday, and my throat's quite sore, especially when I swallow.",
+      "features": [
+        "adds_detail"
+      ]
+    },
+    "4": {
+      "text": "I've been running a fever since yesterday, and my throat's really sore, especially when I swallow. I also feel quite tired.",
+      "features": [
+        "natural_idiom",
+        "adds_symptom"
+      ]
+    }
   },
   "ask_mc": {
-    "1": { "text": "Yes. MC, please.", "features": ["basic_request"] },
-    "2": { "text": "Yes, could I have an MC for today, please?", "features": ["softer_modal", "specifies_time"] },
-    "3": { "text": "Yes, please. Could I get an MC for today? I don't think I can work like this.", "features": ["gives_reason"] },
-    "4": { "text": "If possible, yes. Could I have an MC for today and tomorrow? I'd rather not pass this on to my colleagues.", "features": ["conditional_softener", "considers_others"] }
+    "1": {
+      "text": "Yes. MC, please.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Yes, could I have an MC for today, please?",
+      "features": [
+        "softer_modal",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "Yes, please. Could I get an MC for today? I don't think I can work like this.",
+      "features": [
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "If possible, yes. Could I have an MC for today and tomorrow? I'd rather not pass this on to my colleagues.",
+      "features": [
+        "conditional_softener",
+        "considers_others"
+      ]
+    }
   },
   "confirm_instructions": {
-    "1": { "text": "OK. Three times a day, after food, finish all.", "features": ["basic_statement"] },
-    "2": { "text": "So, one tablet three times a day after food, and I finish them all, right?", "features": ["tag_check"] },
-    "3": { "text": "Just to check: one antibiotic three times a day after meals, and I should finish the whole course?", "features": ["check_opener", "precise_noun"] },
-    "4": { "text": "Let me make sure I've got this right: one antibiotic three times a day after meals, finish the whole course, and paracetamol only when I need it, up to four times a day?", "features": ["full_summary", "adds_second_point"] }
+    "1": {
+      "text": "OK. Three times a day, after food, finish all.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "So, one tablet three times a day after food, and I finish them all, right?",
+      "features": [
+        "tag_check"
+      ]
+    },
+    "3": {
+      "text": "Just to check: one antibiotic three times a day after meals, and I should finish the whole course?",
+      "features": [
+        "check_opener",
+        "precise_noun"
+      ]
+    },
+    "4": {
+      "text": "Let me make sure I've got this right: one antibiotic three times a day after meals, finish the whole course, and paracetamol only when I need it, up to four times a day?",
+      "features": [
+        "full_summary",
+        "adds_second_point"
+      ]
+    }
+  },
+  "book_appt": {
+    "1": {
+      "text": "I want to see the dentist.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Hello, I'd like to make an appointment with the dentist, please.",
+      "features": [
+        "polite_opener"
+      ]
+    },
+    "3": {
+      "text": "Hi, I'd like to book a check-up and a cleaning, please.",
+      "features": [
+        "precise_noun"
+      ]
+    },
+    "4": {
+      "text": "Hi, I'd like to book a check-up and a scale and polish, please. One of my teeth has been a bit sensitive.",
+      "features": [
+        "adds_detail",
+        "duration"
+      ]
+    }
+  },
+  "reschedule": {
+    "1": {
+      "text": "I can't come on Tuesday. Can I change?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Sorry, I can't come on Tuesday. Can I change my appointment?",
+      "features": [
+        "apology_opener",
+        "direct_request"
+      ]
+    },
+    "3": {
+      "text": "I'm sorry, something's come up on Tuesday. Would it be possible to move my appointment to later in the week?",
+      "features": [
+        "gives_reason",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "I'm afraid something's come up on Tuesday. Could we move my appointment to Thursday or Friday, ideally in the morning?",
+      "features": [
+        "softened_refusal",
+        "specifies_time"
+      ]
+    }
   }
 }

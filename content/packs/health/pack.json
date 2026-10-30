@@ -3,9 +3,22 @@
   "order": 4,
   "icon": "🩺",
   "characters": {
-    "Receptionist": { "name": "Receptionist", "avatar": "🏥" },
-    "Dr Wong": { "name": "Dr Wong", "avatar": "🩺" },
-    "Clinic assistant": { "name": "Clinic assistant", "avatar": "💊" }
+    "Receptionist": {
+      "name": "Receptionist",
+      "avatar": "🏥"
+    },
+    "Dr Wong": {
+      "name": "Dr Wong",
+      "avatar": "🩺"
+    },
+    "Clinic assistant": {
+      "name": "Clinic assistant",
+      "avatar": "💊"
+    },
+    "Dental receptionist": {
+      "name": "Smile Dental (receptionist)",
+      "avatar": "🦷"
+    }
   },
   "chapters": [
     {
@@ -16,9 +29,33 @@
           "story": "clinic_visit",
           "minutes": 13,
           "scenes": [
-            { "id": "c1_registration", "minutes": 4 },
-            { "id": "c2_the_doctor", "minutes": 4 },
-            { "id": "c3_your_medicine", "minutes": 5 }
+            {
+              "id": "c1_registration",
+              "minutes": 4
+            },
+            {
+              "id": "c2_the_doctor",
+              "minutes": 4
+            },
+            {
+              "id": "c3_your_medicine",
+              "minutes": 5
+            }
+          ]
+        },
+        {
+          "id": "dentist_booking",
+          "story": "dentist_booking",
+          "minutes": 8,
+          "scenes": [
+            {
+              "id": "d1_the_call",
+              "minutes": 4
+            },
+            {
+              "id": "d2_reschedule",
+              "minutes": 3
+            }
           ]
         }
       ]

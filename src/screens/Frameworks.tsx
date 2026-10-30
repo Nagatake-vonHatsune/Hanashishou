@@ -4,7 +4,7 @@
 import { useEffect, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { loadIndex } from '../content/loader';
-import { bi, cs, t } from '../i18n';
+import { bi, cs, t, cl } from '../i18n';
 import { BilingualText } from '../nodes/BilingualText';
 import { sceneKey } from '../store';
 import type { ContentIndex } from '../content/types';
@@ -33,7 +33,7 @@ export function Frameworks() {
       <p class="muted">{t('frameworks.intro', { n: collected, total })}</p>
       {[...byType.entries()].map(([type, keys]) => (
         <section key={type}>
-          <h2>{cs(`pattern.${type}`)}</h2>
+          <h2>{cl(`pattern.${type}`)}</h2>
           {keys.map((k) => {
             const scenes = uses(k);
             const got = scenes.some((u) => profile.scenes[sceneKey(u.packId, u.episodeId, u.sceneId)]?.completedAt);
@@ -48,7 +48,7 @@ export function Frameworks() {
                     <li key={u.sceneId}>
                       <a href={href.play(u.packId, u.episodeId, { sceneId: u.sceneId })}>
                         {profile.scenes[sceneKey(u.packId, u.episodeId, u.sceneId)]?.completedAt ? '✓ ' : ''}
-                        {cs('pack.title', u.packId)} · {cs(`scene.${u.sceneId}.title`, u.packId)}
+                        {cl('pack.title', u.packId)} · {cl(`scene.${u.sceneId}.title`, u.packId)}
                       </a>
                     </li>
                   ))}

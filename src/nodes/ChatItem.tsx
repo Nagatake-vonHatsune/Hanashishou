@@ -1,7 +1,7 @@
 // Renders one chat item. Dialogue lines, the student's lines, narration and the in-chat cards.
 
 import { useContext, useState } from 'preact/hooks';
-import { bi, cs, t } from '../i18n';
+import { bi, t, cl } from '../i18n';
 import { highlight, words } from '../notepad';
 import { BilingualText } from './BilingualText';
 import { Explainer } from './Explainer';
@@ -9,6 +9,8 @@ import { LadderCard } from './LadderCard';
 import { PatternCard } from './PatternCard';
 import { SpeechControls } from './SpeechControls';
 import { PlayContext } from './context';
+import { Spoiler } from './Spoiler';
+import { assistShows } from '../app/options';
 import type { Item } from '../app/player';
 import type { RecallCheck } from '../notepad';
 
@@ -16,9 +18,11 @@ const RATING_ICON = { smooth: '😀', hesitated: '😅', skipped: '⏭' } as con
 
 export function ChatItem({ item, onNotepadCheck }: { item: Item; onNotepadCheck: (id: string, picked: Set<number>) => void }) {
   const ctx = useContext(PlayContext);
+  const help = assistShows(ctx.assist);
   switch (item.kind) {
     case 'line': {
       const ch = ctx.characters[item.speaker];
+      const text = <LineText text={item.text} values={ctx.notepad === 'off' || !help.highlights ? [] : item.notes.map((n) => n.value)} />;
       return (
         <div class="msg them">
           <div class="avatar" aria-hidden="true">{ch?.avatar ?? item.speaker.slice(0, 1)}</div>
@@ -30,13 +34,15 @@ export function ChatItem({ item, onNotepadCheck }: { item: Item; onNotepadCheck:
             <div class="bubble">
               {ctx.notepad === 'recall' && item.notes.length && !item.recall ? (
                 <RecallWords id={item.id} text={item.text} onCheck={onNotepadCheck} />
+              ) : ctx.lineText === 'tap' ? (
+                <Spoiler label={t('spoiler.line')}>{text}</Spoiler>
               ) : (
-                <LineText text={item.text} values={ctx.notepad === 'off' ? [] : item.notes.map((n) => n.value)} />
+                text
               )}
               <SpeechControls text={item.text} />
             </div>
             {item.recall && <RecallFeedback check={item.recall} />}
-            {item.explain && <Explainer k={item.explain} />}
+            {item.explain && help.explainers && <Explainer k={item.explain} />}
           </div>
         </div>
       );
@@ -45,7 +51,13 @@ export function ChatItem({ item, onNotepadCheck }: { item: Item; onNotepadCheck:
       return (
         <div class="narration">
           <p>{item.text}</p>
-          {item.explain && <Explainer k={item.explain} />}
+          {item.explain && help.explainers && <Explainer k={item.explain} />}
+        </div>
+      );
+    case 'nudge':
+      return (
+        <div class="nudge" data-testid="nudge">
+          ⏱ {item.speaker ? t('timer.nudge.who', { who: ctx.characters[item.speaker]?.name ?? item.speaker }) : t('timer.nudge')}
         </div>
       );
     case 'you':
@@ -54,8 +66,9 @@ export function ChatItem({ item, onNotepadCheck }: { item: Item; onNotepadCheck:
           <div class="msg-body">
             <div class="who">
               {item.guess ? t('predict.yourGuess') : t('you')}
-              {item.tone && <span class={`tone tone-${item.tone}`}>{cs(`tone.${item.tone}`)}</span>}
+              {item.tone && help.toneAfterChoice && <span class={`tone tone-${item.tone}`}>{cl(`tone.${item.tone}`)}</span>}
               {item.stretch && <span class="stretch-tag">⚡ {t('stretch.label')}</span>}
+              {item.late && <span class="late-tag">⏱ {t('timer.late')}</span>}
             </div>
             <div class="bubble">
               {item.text}
@@ -85,7 +98,7 @@ export function ChatItem({ item, onNotepadCheck }: { item: Item; onNotepadCheck:
     case 'level-up':
       return (
         <div class="card level-up">
-          🦁 {t('level.up', { band: cs(`band.${item.band}`) })}
+          🦁 {t('level.up', { band: cl(`band.${item.band}`) })}
         </div>
       );
   }

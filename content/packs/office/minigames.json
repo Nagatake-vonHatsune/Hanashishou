@@ -2,16 +2,69 @@
   "office_draft": {
     "type": "phrase_fit",
     "chunks": [
-      { "text": "No problem.", "role": "opener" },
-      { "text": "Could you send the draft today,", "role": "request" },
-      { "text": "and the final figures", "role": "detail" },
-      { "text": "once they're confirmed?", "role": "condition" }
+      {
+        "text": "No problem.",
+        "role": "opener"
+      },
+      {
+        "text": "Could you send the draft today,",
+        "role": "request"
+      },
+      {
+        "text": "and the final figures",
+        "role": "detail"
+      },
+      {
+        "text": "once they're confirmed?",
+        "role": "condition"
+      }
     ],
-    "distractors": ["can or not?", "by yesterday,"]
+    "distractors": [
+      "can or not?",
+      "by yesterday,"
+    ]
   },
   "office_words": {
     "type": "vocab_quiz",
-    "words": ["deadline", "draft", "revert"],
+    "words": [
+      "deadline",
+      "draft",
+      "revert"
+    ],
+    "count": 3
+  },
+  "office_decline": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "I'm afraid I can't on Friday,",
+        "role": "opener"
+      },
+      {
+        "text": "I've got a deadline at 4.",
+        "role": "reason"
+      },
+      {
+        "text": "Could Aisyah help",
+        "role": "request"
+      },
+      {
+        "text": "instead?",
+        "role": "detail"
+      }
+    ],
+    "distractors": [
+      "can or not?",
+      "no lah,"
+    ]
+  },
+  "office_words2": {
+    "type": "vocab_quiz",
+    "words": [
+      "favour",
+      "notice",
+      "outstation"
+    ],
     "count": 3
   }
 }

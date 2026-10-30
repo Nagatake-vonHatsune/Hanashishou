@@ -3,12 +3,27 @@
     "type": "sentence_builder",
     "direction": "front",
     "target": "Could you wait for me at Gate B, please?",
-    "distractors": ["can", "waiting"]
+    "distractors": [
+      "can",
+      "waiting"
+    ]
   },
   "grab_thanks_back": {
     "type": "sentence_builder",
     "direction": "back",
     "target": "Sorry about the mix-up, and thanks for waiting.",
-    "distractors": ["sorry", "wait"]
+    "distractors": [
+      "sorry",
+      "wait"
+    ]
+  },
+  "mamak_bill_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "Could I have the bill, please?",
+    "distractors": [
+      "give",
+      "me"
+    ]
   }
 }

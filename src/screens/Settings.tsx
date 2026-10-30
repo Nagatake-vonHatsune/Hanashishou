@@ -1,12 +1,12 @@
 import { useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
-import { cs, t } from '../i18n';
-import { englishVoices, speak, supported } from '../speech';
+import { OptionRows } from '../app/OptionRows';
+import { t, cl } from '../i18n';
+import { englishVoices, SAMPLE_TEXT, speak, supported } from '../speech';
 import { useVoices } from '../speech/useVoices';
 import { resetProgress, update, type Settings as S } from '../store';
 import { initialLevel } from '../level';
 import { BANDS, type Band } from '../content/types';
-import type { NotepadMode } from '../notepad';
 
 export function Settings() {
   const profile = useProfile();
@@ -24,6 +24,23 @@ export function Settings() {
       </header>
 
       <section class="card">
+        <h2>{t('settings.languages')}</h2>
+        <OptionRows rows={['uiLang', 'supportLang']} />
+        {settings.supportLang !== 'en' && <p class="muted small">{t('settings.support.draftNote')}</p>}
+      </section>
+
+      <section class="card">
+        <h2>{t('settings.play')}</h2>
+        <p class="muted small">{t('settings.play.hint')}</p>
+        <OptionRows rows={['assist', 'timer', 'notepad', 'lineText']} />
+      </section>
+
+      <section class="card">
+        <h2>{t('settings.look')}</h2>
+        <OptionRows rows={['textSize', 'theme']} />
+      </section>
+
+      <section class="card">
         <h2>{t('settings.level')}</h2>
         <p class="muted small">{t('settings.level.hint')}</p>
         <div class="band-picker">
@@ -37,22 +54,10 @@ export function Settings() {
                 update('level', () => initialLevel(b));
               }}
             >
-              {cs(`band.${b}`)}
+              {cl(`band.${b}`)}
             </button>
           ))}
         </div>
-      </section>
-
-      <section class="card">
-        <h2>{t('settings.support')}</h2>
-        <div class="segmented">
-          {(['en', 'ja'] as const).map((l) => (
-            <button key={l} type="button" class={`btn${settings.supportLang === l ? ' primary' : ''}`} onClick={() => set({ supportLang: l })}>
-              {t(`settings.support.${l}`)}
-            </button>
-          ))}
-        </div>
-        {settings.supportLang === 'ja' && <p class="muted small">{t('settings.support.jaNote')}</p>}
       </section>
 
       <section class="card">
@@ -76,28 +81,13 @@ export function Settings() {
               <span>{t('settings.rate', { rate: settings.rate.toFixed(2) })}</span>
               <input type="range" min="0.6" max="1.3" step="0.05" value={settings.rate} onInput={(e) => set({ rate: Number((e.target as HTMLInputElement).value) })} />
             </label>
-            <button type="button" class="btn" onClick={() => speak(t('voice.sample'), { voiceURI: settings.voiceURI, rate: settings.rate })}>
+            <button type="button" class="btn" onClick={() => speak(SAMPLE_TEXT, { voiceURI: settings.voiceURI, rate: settings.rate })}>
               🔊 {t('voice.test')}
             </button>
           </>
         )}
-        <label class="field check">
-          <input type="checkbox" checked={settings.autoRead} onChange={(e) => set({ autoRead: (e.target as HTMLInputElement).checked })} />
-          <span>{t('settings.autoRead')}</span>
-        </label>
+        <OptionRows rows={['autoRead']} compact />
         <a class="btn ghost" href={href.voice()}>{t('settings.voiceCheck')}</a>
-      </section>
-
-      <section class="card">
-        <h2>{t('notepad.title')}</h2>
-        <div class="segmented">
-          {(['assist', 'recall', 'off'] as NotepadMode[]).map((m) => (
-            <button key={m} type="button" class={`btn${settings.notepad === m ? ' primary' : ''}`} onClick={() => set({ notepad: m })}>
-              {t(`notepad.mode.${m}`)}
-            </button>
-          ))}
-        </div>
-        <p class="muted small">{t(`notepad.mode.${settings.notepad}.hint`)}</p>
       </section>
 
       <section class="card danger">
