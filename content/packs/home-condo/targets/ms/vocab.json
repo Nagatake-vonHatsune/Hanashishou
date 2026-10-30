@@ -1,0 +1,740 @@
+{
+  "siling": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [
+      "lantai"
+    ],
+    "collocations": [
+      "siling bilik air",
+      "siling bocor",
+      "dari siling"
+    ],
+    "examples": {
+      "1": "Ada air dari siling.",
+      "3": "Siling bilik air saya bocor sejak pagi tadi."
+    },
+    "gap": {
+      "sentence": "Air menitis dari ___ bilik air.",
+      "distractors": [
+        "lantai",
+        "tingkap"
+      ]
+    },
+    "opposite": {
+      "sentence": "Lihat siling itu.",
+      "answer": "Lihat lantai itu.",
+      "distractors": [
+        "Lihat ke atas.",
+        "Lihat dinding itu."
+      ]
+    }
+  },
+  "menitis": {
+    "band": 2,
+    "pos": "verb",
+    "synonyms": [
+      "meleleh"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "air menitis",
+      "menitis dari siling"
+    ],
+    "examples": {
+      "2": "Air menitis dari siling.",
+      "4": "Air menitis dari siling sejak pagi, dan semakin teruk."
+    },
+    "gap": {
+      "sentence": "Air ___ dari siling bilik air sejak pagi tadi.",
+      "distractors": [
+        "menyala",
+        "melompat"
+      ]
+    }
+  },
+  "bilik air": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "tandas"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "bilik air utama",
+      "guna bilik air"
+    ],
+    "examples": {
+      "1": "Bilik air di sebelah kiri.",
+      "3": "Jangan guna bilik air ini selama dua hari."
+    },
+    "gap": {
+      "sentence": "Siling ___ saya bocor.",
+      "distractors": [
+        "dapur kereta",
+        "bilik mesyuarat"
+      ]
+    },
+    "nuance": {
+      "options": [
+        "bilik air",
+        "tandas",
+        "bilik mandi"
+      ],
+      "situation": "Anda melaporkan kebocoran di bilik yang ada pancuran dan tandas di kondominium anda.",
+      "why": "\"Bilik air\" is the everyday word for the bathroom at home. \"Tandas\" is more about the toilet itself or a public toilet; \"bilik mandi\" is the bathing room."
+    }
+  },
+  "pejabat pengurusan": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "telefon pejabat pengurusan",
+      "pihak pengurusan"
+    ],
+    "examples": {
+      "2": "Saya telefon pejabat pengurusan.",
+      "4": "Pejabat pengurusan akan menghubungi pemilik unit di atas."
+    },
+    "gap": {
+      "sentence": "Untuk kebocoran, telefon ___ dahulu.",
+      "distractors": [
+        "pejabat pos",
+        "balai polis"
+      ]
+    }
+  },
+  "kebocoran": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "melaporkan kebocoran",
+      "punca kebocoran",
+      "kebocoran paip"
+    ],
+    "examples": {
+      "2": "Saya hendak melaporkan kebocoran.",
+      "4": "Punca kebocoran itu ialah paip bilik air di unit atas."
+    },
+    "gap": {
+      "sentence": "Helo, saya hendak melaporkan ___ di bilik air.",
+      "distractors": [
+        "kebersihan",
+        "kebakaran hutan"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "Siling saya kebocoran.",
+        "Saya kebocoran air."
+      ],
+      "why": "\"Kebocoran\" is a noun (a leak). For the verb, say \"siling saya bocor\"."
+    }
+  },
+  "semakin teruk": {
+    "band": 3,
+    "pos": "expression",
+    "synonyms": [
+      "bertambah teruk"
+    ],
+    "antonyms": [
+      "semakin baik"
+    ],
+    "collocations": [
+      "nampaknya semakin teruk",
+      "keadaan semakin teruk"
+    ],
+    "examples": {
+      "3": "Kebocoran semakin teruk.",
+      "4": "Air menitis sejak pagi tadi, dan nampaknya semakin teruk."
+    },
+    "gap": {
+      "sentence": "Kebocoran itu nampaknya ___.",
+      "distractors": [
+        "semakin baik",
+        "sudah kering"
+      ]
+    },
+    "opposite": {
+      "sentence": "Keadaan semakin teruk.",
+      "answer": "Keadaan semakin baik.",
+      "distractors": [
+        "Keadaan bertambah teruk.",
+        "Keadaan sama sahaja."
+      ]
+    }
+  },
+  "bertenang": {
+    "band": 2,
+    "pos": "verb",
+    "synonyms": [
+      "bersabar"
+    ],
+    "antonyms": [
+      "panik"
+    ],
+    "collocations": [
+      "bertenang dulu",
+      "sila bertenang"
+    ],
+    "examples": {
+      "2": "Bertenang dulu.",
+      "4": "Bertenang, dan beritahu saya di mana bocornya."
+    },
+    "gap": {
+      "sentence": "Okey, ___ dulu. Bahagian mana yang bocor?",
+      "distractors": [
+        "berlari",
+        "bertolak"
+      ]
+    }
+  },
+  "juruteknik": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "tukang"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "juruteknik kami",
+      "hantar juruteknik",
+      "juruteknik datang"
+    ],
+    "examples": {
+      "2": "Juruteknik datang esok.",
+      "4": "Juruteknik kami boleh datang antara pukul 2 hingga 5 petang."
+    },
+    "gap": {
+      "sentence": "___ akan datang memeriksa paip itu.",
+      "distractors": [
+        "Jurujual",
+        "Jururawat"
+      ]
+    }
+  },
+  "blok": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "Blok B",
+      "blok kediaman"
+    ],
+    "examples": {
+      "1": "Saya di Blok B.",
+      "3": "Unit saya 12-3A, Blok B, tingkat dua belas."
+    },
+    "gap": {
+      "sentence": "Saya tinggal di unit 12-3A, ___ B.",
+      "distractors": [
+        "Bilik",
+        "Bas"
+      ]
+    }
+  },
+  "unit": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "rumah"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "nombor unit",
+      "unit atas",
+      "unit sebelah"
+    ],
+    "examples": {
+      "1": "Unit nombor berapa?",
+      "3": "Unit di atas saya ialah 13-3A."
+    },
+    "gap": {
+      "sentence": "Pejabat pengurusan bertanya nombor ___ anda.",
+      "distractors": [
+        "kereta",
+        "telefon pintar"
+      ]
+    }
+  },
+  "slot masa": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "waktu"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "slot masa yang sesuai",
+      "tempah slot masa"
+    ],
+    "examples": {
+      "3": "Juruteknik cuma ada satu slot masa.",
+      "4": "Sila pilih slot masa yang sesuai untuk anda."
+    },
+    "gap": {
+      "sentence": "Juruteknik cuma ada ___ itu esok.",
+      "distractors": [
+        "slot kereta",
+        "jam tangan"
+      ]
+    }
+  },
+  "lapang": {
+    "band": 2,
+    "pos": "adjective",
+    "synonyms": [
+      "senggang"
+    ],
+    "antonyms": [
+      "sibuk"
+    ],
+    "collocations": [
+      "masa lapang",
+      "hari lapang",
+      "tidak lapang"
+    ],
+    "examples": {
+      "2": "Saya lapang pada hari Sabtu.",
+      "4": "Saya tidak lapang pada waktu petang kerana bekerja."
+    },
+    "gap": {
+      "sentence": "Hari apa anda ___?",
+      "distractors": [
+        "sibuk",
+        "penat"
+      ]
+    }
+  },
+  "bolehkah": {
+    "band": 3,
+    "pos": "question word",
+    "synonyms": [
+      "boleh"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "bolehkah saya",
+      "bolehkah anda",
+      "bolehkah datang"
+    ],
+    "examples": {
+      "3": "Bolehkah datang selepas pukul 6?",
+      "4": "Bolehkah juruteknik dihantar pada pagi Sabtu?"
+    },
+    "gap": {
+      "sentence": "___ datang selepas pukul 6 petang?",
+      "distractors": [
+        "Adakah",
+        "Apakah"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "Bolehkah saya boleh datang?",
+        "Saya bolehkah datang?"
+      ],
+      "why": "\"-kah\" goes on the first word of the question: \"Bolehkah saya datang?\". Don't repeat \"boleh\"."
+    }
+  },
+  "tempat kerja": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "pejabat"
+    ],
+    "antonyms": [
+      "rumah"
+    ],
+    "collocations": [
+      "di tempat kerja",
+      "ke tempat kerja"
+    ],
+    "examples": {
+      "1": "Saya di tempat kerja.",
+      "3": "Saya berada di tempat kerja sehingga pukul 6 petang."
+    },
+    "gap": {
+      "sentence": "Pada waktu petang saya berada di ___.",
+      "distractors": [
+        "tempat letak kereta",
+        "tempat duduk"
+      ]
+    }
+  },
+  "malangnya": {
+    "band": 3,
+    "pos": "adverb",
+    "synonyms": [
+      "sayangnya"
+    ],
+    "antonyms": [
+      "nasib baik"
+    ],
+    "collocations": [
+      "malangnya saya",
+      "malangnya tidak boleh"
+    ],
+    "examples": {
+      "3": "Malangnya, saya tidak boleh.",
+      "4": "Malangnya, saya bekerja sehingga pukul 6."
+    },
+    "gap": {
+      "sentence": "___, saya bekerja sehingga pukul 6.",
+      "distractors": [
+        "Nasib baik",
+        "Gembiranya"
+      ]
+    },
+    "opposite": {
+      "sentence": "Malangnya, dia sudah pergi.",
+      "answer": "Nasib baik, dia belum pergi.",
+      "distractors": [
+        "Sayangnya, dia sudah pergi.",
+        "Dia sudah pergi."
+      ]
+    }
+  },
+  "pondok pengawal": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "di pondok pengawal",
+      "telefon pondok pengawal"
+    ],
+    "examples": {
+      "2": "Pondok pengawal menelefon saya.",
+      "4": "Pelawat perlu mendaftar di pondok pengawal dahulu."
+    },
+    "gap": {
+      "sentence": "___ menelefon untuk memberitahu juruteknik sudah sampai.",
+      "distractors": [
+        "Pondok bas",
+        "Kedai runcit"
+      ]
+    }
+  },
+  "tingkat atas": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [
+      "tingkat bawah"
+    ],
+    "collocations": [
+      "unit tingkat atas",
+      "naik ke tingkat atas"
+    ],
+    "examples": {
+      "1": "Dia tinggal di tingkat atas.",
+      "3": "Kebocoran itu dari unit tingkat atas."
+    },
+    "gap": {
+      "sentence": "Kebocoran itu datang dari unit ___.",
+      "distractors": [
+        "tingkat bawah",
+        "luar"
+      ]
+    }
+  },
+  "jiran": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "jiran tetangga"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "jiran sebelah",
+      "jiran baru"
+    ],
+    "examples": {
+      "1": "Dia jiran saya.",
+      "3": "Jiran sebelah sedang mengubah suai dapur."
+    },
+    "gap": {
+      "sentence": "Unit 12-3B ialah unit ___ sebelah.",
+      "distractors": [
+        "kawan sekerja",
+        "pelanggan"
+      ]
+    }
+  },
+  "paip": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "paip bocor",
+      "paip bilik air",
+      "baiki paip"
+    ],
+    "examples": {
+      "1": "Paip itu bocor.",
+      "3": "Kebocoran itu dari paip bilik air di unit atas."
+    },
+    "gap": {
+      "sentence": "Punca kebocoran ialah ___ bilik air.",
+      "distractors": [
+        "pintu",
+        "lampu"
+      ]
+    }
+  },
+  "pemilik": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "tuan punya"
+    ],
+    "antonyms": [
+      "penyewa"
+    ],
+    "collocations": [
+      "pemilik unit",
+      "maklumkan kepada pemilik"
+    ],
+    "examples": {
+      "2": "Siapa pemilik unit ini?",
+      "4": "Pihak pengurusan akan memaklumkan kepada pemilik unit di atas."
+    },
+    "gap": {
+      "sentence": "Pihak pengurusan akan memaklumkan kepada ___ unit atas.",
+      "distractors": [
+        "penyewa kereta",
+        "pelayan"
+      ]
+    }
+  },
+  "menghubungi": {
+    "band": 2,
+    "pos": "verb",
+    "synonyms": [
+      "berhubung dengan"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "menghubungi pejabat",
+      "sila hubungi"
+    ],
+    "examples": {
+      "2": "Saya akan menghubungi pejabat.",
+      "4": "Pejabat pengurusan akan menghubungi pemilik unit di atas."
+    },
+    "gap": {
+      "sentence": "Pejabat akan ___ pemilik unit atas.",
+      "distractors": [
+        "menghantar",
+        "menghibur"
+      ]
+    }
+  },
+  "mengelak": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "menjauhi"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "mengelak daripada",
+      "untuk mengelak"
+    ],
+    "examples": {
+      "3": "Elakkan guna bilik air ini.",
+      "4": "Saya perlu mengelak daripada menggunakan bilik air ini selama dua hari."
+    },
+    "gap": {
+      "sentence": "Saya perlu ___ daripada menggunakan bilik air ini.",
+      "distractors": [
+        "menggalakkan",
+        "mengajak"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "Saya mengelak menggunakan daripada bilik air.",
+        "Saya mengelak kepada bilik air."
+      ],
+      "why": "Use \"mengelak daripada\" + verb or noun: \"mengelak daripada menggunakan bilik air\"."
+    }
+  },
+  "gerudi": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "bunyi gerudi",
+      "menggerudi dinding"
+    ],
+    "examples": {
+      "2": "Bunyi gerudi sangat kuat.",
+      "4": "Bunyi gerudi menembusi dinding sejak pukul 8 pagi."
+    },
+    "gap": {
+      "sentence": "Bunyi ___ dari unit sebelah sangat kuat.",
+      "distractors": [
+        "piano",
+        "kipas"
+      ]
+    }
+  },
+  "dinding": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "dinding nipis",
+      "menembusi dinding"
+    ],
+    "examples": {
+      "1": "Dinding ini nipis.",
+      "3": "Bunyi itu menembusi dinding."
+    },
+    "gap": {
+      "sentence": "Bunyi gerudi menembusi ___.",
+      "distractors": [
+        "bumbung kereta",
+        "jalan raya"
+      ]
+    }
+  },
+  "ubah suai": {
+    "band": 2,
+    "pos": "verb",
+    "synonyms": [
+      "membaik pulih"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "ubah suai dapur",
+      "kerja ubah suai",
+      "sedang diubah suai"
+    ],
+    "examples": {
+      "2": "Mereka ubah suai dapur.",
+      "4": "Kerja ubah suai dapur akan siap dalam dua minggu."
+    },
+    "gap": {
+      "sentence": "Kami tengah ___ dapur.",
+      "distractors": [
+        "ubah fikiran",
+        "basuh"
+      ]
+    }
+  },
+  "menyukarkan": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "menyusahkan"
+    ],
+    "antonyms": [
+      "memudahkan"
+    ],
+    "collocations": [
+      "menyukarkan saya",
+      "menyukarkan kerja"
+    ],
+    "examples": {
+      "3": "Bunyi itu menyukarkan saya bekerja.",
+      "4": "Bunyi gerudi menyukarkan saya membuat panggilan."
+    },
+    "gap": {
+      "sentence": "Bunyi gerudi ___ saya membuat panggilan.",
+      "distractors": [
+        "memudahkan",
+        "menggembirakan"
+      ]
+    },
+    "opposite": {
+      "sentence": "Bunyi itu menyukarkan kerja saya.",
+      "answer": "Bunyi itu memudahkan kerja saya.",
+      "distractors": [
+        "Bunyi itu menyusahkan kerja saya.",
+        "Bunyi itu tidak kuat."
+      ]
+    }
+  },
+  "kontraktor": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "tukang"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "beritahu kontraktor",
+      "kontraktor datang awal"
+    ],
+    "examples": {
+      "2": "Kontraktor datang awal.",
+      "4": "Saya akan minta kontraktor mula kerja yang bising selepas pukul 10."
+    },
+    "gap": {
+      "sentence": "___ itu datang awal hari ini.",
+      "distractors": [
+        "Konduktor",
+        "Kontrak"
+      ]
+    }
+  },
+  "ingatkan": {
+    "band": 2,
+    "pos": "verb",
+    "synonyms": [
+      "peringatkan"
+    ],
+    "antonyms": [
+      "lupa"
+    ],
+    "collocations": [
+      "tolong ingatkan",
+      "ingatkan saya",
+      "ingatkan kontraktor"
+    ],
+    "examples": {
+      "2": "Tolong ingatkan saya.",
+      "4": "Boleh tolong ingatkan kontraktor supaya mula pukul 10 pagi?"
+    },
+    "gap": {
+      "sentence": "Boleh tolong ___ kontraktor supaya mula pukul 10?",
+      "distractors": [
+        "lupakan",
+        "tinggalkan"
+      ]
+    }
+  },
+  "berjiran": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "hidup berjiran",
+      "semangat berjiran"
+    ],
+    "examples": {
+      "3": "Hidup berjiran perlu saling menghormati.",
+      "4": "Semangat berjiran membuat kehidupan di kondominium lebih harmoni."
+    },
+    "gap": {
+      "sentence": "Hidup ___ memerlukan sikap saling menghormati.",
+      "distractors": [
+        "bersendirian",
+        "berkereta"
+      ]
+    }
+  }
+}

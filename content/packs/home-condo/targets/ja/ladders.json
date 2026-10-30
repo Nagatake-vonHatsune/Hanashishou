@@ -1,0 +1,150 @@
+{
+  "report_problem": {
+    "1": {
+      "text": "天井から水が出ています。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "すみません、水漏れの連絡です。浴室の天井から水が出ています。",
+      "features": [
+        "polite_opener",
+        "precise_noun"
+      ]
+    },
+    "3": {
+      "text": "水漏れの連絡でお電話しました。今朝から浴室の天井から水が落ちてきています。",
+      "features": [
+        "duration",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "水漏れのご連絡です。今朝から浴室の天井から水が垂れていて、だんだんひどくなっているようです。",
+      "features": [
+        "adds_development",
+        "hedge"
+      ]
+    }
+  },
+  "decline_slot": {
+    "1": {
+      "text": "その時間はだめです。18時のあとに来られますか。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "すみません、その時間は仕事なんです。18時以降は可能ですか。",
+      "features": [
+        "apology_opener",
+        "gives_reason",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "あいにくその時間は仕事なんです。18時以降か、土曜日の午前中は可能でしょうか。",
+      "features": [
+        "softened_refusal",
+        "offers_alternative"
+      ]
+    },
+    "4": {
+      "text": "申し訳ないのですが、18時までは仕事でして。その後か、もしそちらのほうがよろしければ、土曜日の午前中にお願いすることは可能でしょうか。",
+      "features": [
+        "precise_detail",
+        "considers_other_side",
+        "cushion_word"
+      ]
+    }
+  },
+  "check_understanding": {
+    "1": {
+      "text": "はい。2日間、浴室は使いません。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "2日間はこの浴室を使わないほうがいいんですね。",
+      "features": [
+        "tag_check"
+      ]
+    },
+    "3": {
+      "text": "確認ですが、2日間はこの浴室を使わない、それから管理会社が上の階の方に連絡する、ということですね。",
+      "features": [
+        "check_opener",
+        "adds_second_point"
+      ]
+    },
+    "4": {
+      "text": "念のため確認させてください。今後2日間はこの浴室の使用を控えて、管理会社から上の階の方にご連絡いただく、ということでよろしいでしょうか。",
+      "features": [
+        "full_summary",
+        "humble_keigo"
+      ]
+    }
+  },
+  "raise_noise": {
+    "1": {
+      "text": "音がとても大きいです。もっと遅く始めてください。",
+      "features": [
+        "basic_request",
+        "te_kudasai"
+      ]
+    },
+    "2": {
+      "text": "すみません、朝のドリルの音がとても大きくて。もう少し遅く始めてもらえますか。",
+      "features": [
+        "apology_opener",
+        "softer_modal"
+      ]
+    },
+    "3": {
+      "text": "お忙しいところすみません。土曜日は家で仕事をしていて、ドリルの音がけっこう響くんです。もう少し遅い時間に始めていただくことはできますか。",
+      "features": [
+        "gives_reason",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "言いにくいんですが、土曜日は在宅で仕事をしていて、工事の音で電話がしにくいんです。音の大きい作業は10時以降にしていただけないでしょうか。",
+      "features": [
+        "cushion_word",
+        "explains_effect",
+        "precise_detail"
+      ]
+    }
+  },
+  "remind_politely": {
+    "1": {
+      "text": "業者さんに、10時からと伝えてください。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "大丈夫です。でも、業者さんに10時から始めるように伝えてもらえますか。",
+      "features": [
+        "reassurance",
+        "softer_modal"
+      ]
+    },
+    "3": {
+      "text": "事情はわかりました。業者さんに、作業は10時からとお伝えいただけますか。",
+      "features": [
+        "shows_empathy",
+        "te_itadakemasu"
+      ]
+    },
+    "4": {
+      "text": "いえいえ、なかなか思いどおりにはいかないですよね。業者さんに10時開始の件、もう一度お伝えいただけないでしょうか。仕事の日は本当に助かりますので。",
+      "features": [
+        "indirect_request",
+        "impact_statement"
+      ]
+    }
+  }
+}
