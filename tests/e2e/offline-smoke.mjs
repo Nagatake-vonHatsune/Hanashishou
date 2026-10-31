@@ -146,6 +146,17 @@ try {
   await checkCallback('home-condo', 'lift_chat', 'hello again');
   console.log('  ✓ linked conversations: memory callbacks and Keep talking links work offline');
 
+  // Progress dashboard and report, from what was just played.
+  await page.evaluate(() => (location.hash = '#/progress'));
+  const stats = await page.getByTestId('progress-stats').innerText();
+  if (!/\d+ \/ \d+/.test(stats)) throw new Error(`progress stats look empty:\n${stats}`);
+  await page.screenshot({ path: 'test-results/18-progress.png', fullPage: true });
+  await page.getByTestId('progress-report').click();
+  const rep = await page.getByTestId('report').innerText();
+  if (!rep.includes('English')) throw new Error('progress report is missing the English summary');
+  await page.screenshot({ path: 'test-results/19-report.png', fullPage: true });
+  console.log('  ✓ progress dashboard and report work offline');
+
   // 4. Vocabulary Trainer: words were added from play; run a review.
   await page.evaluate(() => (location.hash = '#/vocab'));
   await page.getByTestId('vocab-due').waitFor();

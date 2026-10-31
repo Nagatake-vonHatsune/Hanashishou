@@ -13,6 +13,7 @@ import { Vocabulary } from '../screens/Vocabulary';
 import { Frameworks } from '../screens/Frameworks';
 import { LevelCheck } from '../screens/LevelCheck';
 import { Games } from '../screens/Games';
+import { Progress } from '../screens/Progress';
 import { loadIndex } from '../content/loader';
 import { loadStrings, setUiLang } from '../i18n';
 import { TEXT_SCALE } from './options';
@@ -95,6 +96,9 @@ export function App() {
         break;
       case 'voice':
         screen = <VoiceCheck onboarding={false} />;
+        break;
+      case 'progress':
+        screen = <Progress report={route.report} key={String(route.report)} />;
         break;
       case 'games':
         screen = <Games game={route.game} key={route.game ?? 'menu'} />;

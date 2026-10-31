@@ -126,6 +126,42 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `games.again` | Play again | もう一回 | Once more | Main lagi |
 | `games.other` | Other games | ほかのゲーム | Other games | Permainan lain |
 | `games.progress` | {n} of {total} | {total}問中{n}問目 | Question {n} of {total} | {n} daripada {total} |
+| `prog.title` | Progress | 進み具合 | Progress | Kemajuan |
+| `prog.intro` | Worked out on this device from your practice. Nothing is uploaded. | この端末での練習から計算しています。何も送信されません。 | Calculated from practice on this device. Nothing is sent. | Dikira pada peranti ini daripada latihan anda. Tiada apa-apa dimuat naik. |
+| `prog.notStarted` | You have not started {language} yet. | {language}はまだ始めていません。 | You have not started {language} yet. | Anda belum mula {language}. |
+| `prog.level` | Level now | 今のレベル | Current level | Tahap sekarang |
+| `prog.levelCheck` | Level check | レベルチェック | Level check | Semakan tahap |
+| `prog.sinceFirst` | first → latest | 初回 → 最新 | first → latest | pertama → terkini |
+| `prog.oneCheck` | Take it again later to see your growth | あとでもう一度受けると、伸びがわかります | If you take it again later, you can see your growth | Ambil semula nanti untuk melihat kemajuan |
+| `prog.noCheck` | Not taken yet | まだ受けていません | Not taken yet | Belum diambil |
+| `prog.scenes` | Scenes | シーン | Scenes | Babak |
+| `prog.episodes` | {n} of {total} episodes complete | {total}話中{n}話クリア | {n} of {total} episodes cleared | {n} daripada {total} episod selesai |
+| `prog.time` | Practice time | 練習時間 | Practice time | Masa latihan |
+| `prog.minutes` | about {n} min | 約{n}分 | about {n} minutes | kira-kira {n} minit |
+| `prog.minutesShort` | {n} min | {n}分 | {n} minutes | {n} minit |
+| `prog.week` | This week {now} · last week {before} {arrow} | 今週 {now}・先週 {before} {arrow} | This week {now}, last week {before} {arrow} | Minggu ini {now} · minggu lepas {before} {arrow} |
+| `prog.sessions` | Sessions | セッション | Sessions | Sesi |
+| `prog.sessionLevel` | Session level (last 5) | セッションのレベル（直近5回） | Session level (latest 5) | Tahap sesi (5 terakhir) |
+| `prog.firstFive` | first 5: {n} | 最初の5回：{n} | First 5: {n} | 5 pertama: {n} |
+| `prog.needMore` | Play more sessions to see a trend (1 = Foundation, 4 = Advanced) | もっとプレイすると傾向がわかります（1＝基礎、4＝上級） | Play more and you will see a trend (1 = foundation, 4 = advanced) | Main lebih banyak sesi untuk melihat trend (1 = Asas, 4 = Mahir) |
+| `prog.words` | Words | 単語 | Words | Perkataan |
+| `prog.mastered` | {n} mastered | {n}語マスター | {n} mastered | {n} dikuasai |
+| `prog.frameworks` | Frameworks | フレームワーク | Frameworks | Kerangka ayat |
+| `prog.streak` | Streak | 連続日数 | Consecutive days | Hari berturut-turut |
+| `prog.days` | {n} days | {n}日 | {n} days | {n} hari |
+| `prog.day` | 1 day | 1日 | 1 day | 1 hari |
+| `prog.allLanguages` | all languages | 全言語 | all languages | semua bahasa |
+| `prog.quiz` | Accuracy by game type | ゲームの種類別の正答率 | Accuracy by game type | Ketepatan mengikut jenis permainan |
+| `prog.compare` | Your languages side by side | 言語ごとの比較 | Comparison by language | Bahasa anda secara bersebelahan |
+| `prog.language` | Language | 言語 | Language | Bahasa |
+| `prog.honest` | Estimated from practice in Hanashishou (practice time from scene lengths). Not an official score. | Hanashishouでの練習からの推定です（練習時間はシーンの長さから計算）。公式のスコアではありません。 | An estimate from practice in Hanashishou (practice time calculated from scene length). Not an official score. | Anggaran daripada latihan dalam Hanashishou (masa latihan dikira daripada panjang babak). Bukan skor rasmi. |
+| `prog.report` | Progress report | 進み具合レポート | Progress report | Laporan kemajuan |
+| `prog.reportTitle` | Progress report | 進み具合レポート | Progress report | Laporan kemajuan |
+| `prog.reportEmpty` | No practice yet. | まだ練習していません。 | No practice yet. | Belum ada latihan. |
+| `prog.recent` | Recent sessions | 最近のセッション | Recent sessions | Sesi terkini |
+| `prog.name` | Name on the report (optional, not saved) | レポートに載せる名前（任意、保存されません） | Name to put on the report (optional, not saved) | Nama pada laporan (pilihan, tidak disimpan) |
+| `prog.name.ph` | Your name | 名前 | Name | Nama anda |
+| `prog.print` | Print or save as PDF | 印刷・PDFで保存 | Print / save as PDF | Cetak atau simpan sebagai PDF |
 | `home.browse` | Browse | エピソード一覧 |  | Semak imbas |
 | `home.random` | Random scene | ランダムなシーン |  | Babak rawak |
 | `home.vocab` | Vocabulary | 単語 |  | Perbendaharaan kata |

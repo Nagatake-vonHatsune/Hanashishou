@@ -462,3 +462,24 @@ select { min-height: 44px; border-radius: 10px; border: 1px solid var(--line); b
 .game-tile.empty { opacity: 0.45; pointer-events: none; }
 .game-icon { font-size: 1.6rem; }
 .game-score .big { font-size: 1.4rem; font-weight: 700; text-align: center; }
+
+/* ---------- Progress ---------- */
+.stat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin: 12px 0; }
+.stat { border: 1px solid var(--line); border-radius: 14px; background: var(--surface); padding: 10px 12px; display: flex; flex-direction: column; gap: 4px; }
+.stat .label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+.stat .value { font-size: 1.25rem; font-weight: 700; }
+.bar-track { display: block; height: 6px; border-radius: 3px; background: var(--surface-2); overflow: hidden; flex: 1; min-width: 60px; }
+.bar-fill { display: block; height: 100%; background: var(--accent); }
+.bars { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.bars li { display: grid; grid-template-columns: minmax(90px, 1fr) 2fr auto; gap: 8px; align-items: center; }
+table.compare { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+table.compare th, table.compare td { text-align: left; padding: 6px 4px; border-bottom: 1px solid var(--line); }
+.report-page { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
+.report-page h1 { font-size: 1.2rem; }
+.report-page h2 { font-size: 1rem; margin-top: 12px; }
+@media print {
+  .no-print, .update-banner { display: none !important; }
+  body { background: #fff; color: #000; }
+  .report-page { border: 0; padding: 0; }
+}
+.stat .bar-track { flex: none; }

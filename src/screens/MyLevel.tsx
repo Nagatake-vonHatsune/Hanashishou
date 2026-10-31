@@ -18,6 +18,7 @@ export function MyLevel() {
         <div class="label">{t('results.overall')}</div>
         <div class="value">{cl(`band.${profile.level.band}`)}</div>
       </div>
+      <a class="btn wide" href={href.progress()}>📊 {t('prog.title')}</a>
       <h2>🌏 {t('lvl.languages')}</h2>
       <p class="muted small">{t('lvl.languages.hint')}</p>
       <ul class="lang-levels" data-testid="lang-levels">

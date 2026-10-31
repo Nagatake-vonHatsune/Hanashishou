@@ -85,6 +85,7 @@ export function Home() {
           🃏 {t('home.vocab')} <span class="sub">{t('home.vocab.count', { n: deckSize, due: dueToday(myDeck) })}</span>
         </a>
         <a class="btn wide" href={href.frameworks()} data-testid="home-frameworks">🧩 {t('home.frameworks')}</a>
+        <a class="btn wide" href={href.progress()} data-testid="home-progress">📊 {t('prog.title')}</a>
         <a class="btn wide" href={href.level()}>📈 {t('home.level')} <span class="sub">{cl(`band.${profile.level.band}`)}</span></a>
         <a class="btn wide" href={href.settings()}>⚙️ {t('home.settings')}</a>
         {tutorial && tutorialDone && <a class="btn wide ghost" href={href.play(TUTORIAL_PACK, tutorial.id)}>🎓 {t('home.tutorial.again')}</a>}
