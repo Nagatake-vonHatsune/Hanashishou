@@ -1,0 +1,87 @@
+// Hanashishou 話匠 — Social Life / Azula moments / The group project (Malay version; cameo: a demanding perfectionist)
+// Your project partner wants to do everything herself: propose a fair split, then ask what exactly to fix in your draft.
+
+VAR band = 2
+VAR rel_azula = 0
+
+=== gp1_who_does_what ===
+Anda dan Azula ada satu pembentangan bersama untuk kelas malam. Tarikh hantar: Jumaat, pukul 9 pagi. #note: deadline=Jumaat, pukul 9 pagi #explain: about_azula
+Azula: Ini rancangannya. Saya buat kajian, penulisan, reka bentuk dan pembentangan. Awak boleh... pilih fon.
+-> split_loop
+
+= split_loop
+{stopping:
+- Azula: Apa? Kalau saya buat, mesti sempurna. Lebih cepat juga. #loop: split #stretch #explain: fair_split
+- Azula: Baiklah, awak boleh pilih fon DAN warna. Murah hati, kan? #loop: split #stretch
+- Azula: Awak masih tak puas hati. Jadi cakaplah, apa sebenarnya yang awak mahu? #loop: split #stretch
+}
+* [Okey, saya pilih fon. #tone: neutral #lvl: 1]
+  Anda tak akan dapat ilmu baru, dan cikgu nilai anda berdua. #explain: fair_split
+  -> split_loop
+* [Itu tak adil! #tone: blunt #lvl: 1]
+  ~ rel_azula -= 1
+  Azula: Hidup memang tak adil. Yang penting keputusan. #explain: fair_split
+  -> split_loop
++ {band == 1} [Saya nak tolong. Awak buat kajian. Saya buat slaid, dan kita cakap sama-sama. Okey? #tone: warm #lvl: 1 #ladder: propose_split #speak]
+  -> split
++ {band <= 2} [Saya pun nak buat bahagian saya. Apa kata awak buat kajian, saya buat slaid? Kita dua-dua bentang. #tone: warm #lvl: 2 #ladder: propose_split #speak]
+  -> split
++ {band >= 2} [Saya tahu awak mahu ia sempurna, saya pun sama. Bagaimana kalau awak ketuai kajian, saya sediakan slaid, dan kita bentangkan separuh setiap seorang? #tone: warm #lvl: 3 #ladder: propose_split #speak #vocab: ketuai]
+  -> split
++ {band >= 3} [Jelas awak mahu hasilnya tepat, dan saya juga begitu. Apa kata awak menerajui kajian, saya menguruskan slaid, dan kita membahagikan pembentangan? Dengan itu, kita berdua dinilai secara adil. #tone: warm #lvl: 4 #ladder: propose_split #speak #vocab: menerajui]
+  -> split
+
+= split
+~ rel_azula += 1
+Azula: ...Baiklah. Separuh seorang. Tapi separuh saya akan lebih bagus.
+Anda sebut apa yang dia mahu, cadang pelan yang ada tempat untuk kamu berdua, dan semak dia setuju. #pattern: negotiation #framework: summarise_propose_check
+-> DONE
+
+=== gp2_the_draft ===
+Rabu malam. Anda hantar slaid kepada Azula. Dia balas dalam tiga puluh saat.
+Azula: Ini lemah. Betulkan.
+-> ask_loop
+
+= ask_loop
+{stopping:
+- Azula: Jadi? Awak nak betulkan atau tidak? #loop: ask #stretch #explain: ask_for_specifics
+- Azula: Saya kata lemah. Apa yang tak jelas? #loop: ask #stretch
+}
+* [Okey. Maaf. #tone: neutral #lvl: 1]
+  Anda masih tak tahu apa yang perlu ditukar. #explain: ask_for_specifics
+  -> ask_loop
+* [Tak lemah pun! #tone: blunt #lvl: 1]
+  ~ rel_azula -= 1
+  Azula: Cepat melenting. Menarik. #explain: ask_for_specifics
+  -> ask_loop
++ {band == 1} [Okey. Saya tukar apa? Tolong cakap satu benda. #tone: warm #lvl: 1 #ladder: ask_specifics #speak]
+  -> specifics
++ {band <= 2} [Okey, saya nak betulkan. Bahagian mana yang lemah? Ayat atau gambar? #tone: warm #lvl: 2 #ladder: ask_specifics #speak]
+  -> specifics
++ {band >= 2} [Betul juga. Boleh awak beritahu slaid mana yang paling lemah, dan kenapa? Barulah saya boleh betulkan perkara yang betul. #tone: warm #lvl: 3 #ladder: ask_specifics #speak]
+  -> specifics
++ {band >= 3} [Adil juga, lebih baik saya dengar sekarang daripada hari Jumaat. Boleh tunjukkan slaid yang paling lemah dan apa yang kurang? Dengan itu, saya tidak membuang masa membetulkan perkara yang salah. #tone: warm #lvl: 4 #ladder: ask_specifics #speak #vocab: membuang masa]
+  -> specifics
+
+= specifics
+~ rel_azula += 1
+Azula: Slaid 3 dan 5: terlalu banyak teks, tiada angka. Satu idea satu slaid. Bukti, bukan kata sifat.
+-> deadline_check
+
+= deadline_check
+Azula: Dan mesti siap sebelum tarikh hantar. Bila? #recall: deadline
+* [Jumaat, pukul 5 petang]
+  Azula: Lima? Awak baca nota sendiri tak? #explain: check_notes
+  -> deadline_check
+* [Khamis, pukul 9 pagi]
+  Azula: Khamis? Salah, tapi sekurang-kurangnya awal. #explain: check_notes
+  -> deadline_check
++ [Jumaat, pukul 9 pagi #correct]
+  Azula: Jumaat, pukul 9 pagi. Bagus.
+  -> fix
+
+= fix
+Cakap rancangan anda. Bina ayat perkataan demi perkataan. #game: sentence_builder:project_fix_front
+{rel_azula >= 2: Azula: Lebih baik. Jauh lebih baik. Jangan cepat bangga.|Azula: Kita tengok nanti.}
+Anda stop dulu, tanya apa sebenarnya maksudnya, dan semak sebelum buat apa-apa. #pattern: clarification #framework: pause_ask_check
+-> DONE

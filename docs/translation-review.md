@@ -591,6 +591,10 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `explain.diversions` | Some people drift from topic to topic. That's normal and friendly, but you still need your answer. Listen, react briefly, then steer back. | 話題があちこちに飛ぶ人もいます。それは自然で親しみの表れですが、こちらの用件も済ませなければなりません。聞いて、短く反応してから、話を戻しましょう。 | Some people's topics jump all over. That is natural and a sign of friendliness, but you also have to get your business done. Listen, react briefly, then bring the talk back. | Ada orang yang suka melompat dari satu topik ke topik lain. Itu biasa dan mesra, tetapi anda tetap perlukan jawapan. Dengar, beri reaksi ringkas, kemudian kembali ke topik. |
 | `explain.steer_back_politely` | To steer back without being rude: react to their story ("That sounds amazing!"), use a bridge ("Before I forget", "By the way", "Speaking of..."), then make your point, and offer to hear the rest later. Waiting silently or cutting them off rudely both go badly. | 失礼にならずに話を戻すには、まず相手の話に反応し（「楽しそうですね！」）、「忘れないうちに」「ところで」「そういえば」などでつないで、用件を言います。続きはあとで聞くと伝えましょう。黙って待つのも、乱暴にさえぎるのも、うまくいきません。 | To bring the talk back without being rude, first react to their story ("That sounds fun!"), connect with "before I forget", "by the way" or "that reminds me", and state your business. Say you will hear the rest later. Neither waiting silently nor cutting in roughly works well. | Untuk kembali ke topik tanpa biadab: beri reaksi kepada cerita mereka ("Seronoknya!"), guna jambatan ("Sebelum saya terlupa", "Oh ya", "Bercakap pasal..."), kemudian nyatakan perkara anda, dan tawarkan untuk dengar sambungannya nanti. Diam menunggu atau memotong dengan kasar, kedua-duanya tidak baik. |
 | `explain.driver_small_talk` | Drivers often chat: where you're from, whether you like the food. A friendly answer with one detail is plenty, and you can still give directions when you need to. | 運転手はよく話しかけてきます。どこから来たのか、食べ物は好きか、など。一言足した親しみのある答えで十分です。必要なときは、ちゃんと道案内もできます。 | Drivers often start conversations: where you are from, whether you like the food, and so on. A friendly answer with one extra remark is enough. When needed, you can still give directions properly. | Pemandu selalu bersembang: anda dari mana, suka makanan di sini atau tidak. Jawapan mesra dengan satu butiran sudah cukup, dan anda masih boleh beri arah apabila perlu. |
+| `framework.present_past_future.name` | Present, past, future | 今・これまで・これから | Now, until now, from now | Sekarang, dulu, akan datang |
+| `framework.present_past_future.summary` | Say what you do now, what you did before (and what it taught you), and what you want next. | 今していること、これまでしてきたこと（そこで身についたこと）、これからしたいことを、この順に話します。 | Talk in this order about what you do now, what you have done (and what you gained), and what you want to do next. | Sebut apa yang anda buat sekarang, apa yang anda buat dulu (dan apa yang anda pelajari), dan apa yang anda mahu seterusnya. |
+| `framework.weakness_action.name` | Weakness, then action | 短所と取り組み | Weakness and how you tackle it | Kelemahan, kemudian tindakan |
+| `framework.weakness_action.summary` | Name a real, small weakness, say what you are doing about it, and the result so far. | 本当の小さな短所を言い、それにどう取り組んでいるか、どんな効果が出ているかを話します。 | Say a real small weakness, how you are tackling it, and what effect it has had. | Sebut kelemahan kecil yang sebenar, apa yang anda buat tentangnya, dan hasilnya setakat ini. |
 
 ## daily-life
 
@@ -1276,6 +1280,42 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `game.library_room_front.hint` | Could we + book + a + room, please? | Could we + book + a + 部屋, please? | Could we + book + a + room, please? | Could we + book + a + bilik, please? |
 | `game.rematch_front.hint` | Same time + tomorrow, + it's a promise! | Same time + tomorrow, + it's a promise！ | Same time tomorrow, it is a promise! | Same time + tomorrow, + it's a promise! |
 | `game.bike_confirm_front.hint` | OK, please + go ahead with + ... | OK, please + go ahead with + … | OK, please go ahead with ... | OK, please + go ahead with + ... |
+| `vocab.come out.meaning` | (Of food) to arrive from the kitchen in a certain way. | （料理が）〜の状態で出てくる。 | (Food) comes out in a certain state. | (Makanan) sampai dari dapur dalam keadaan tertentu. |
+| `vocab.sort out.meaning` | To fix a problem or arrange something. | （問題を）解決する、片付ける。 | To resolve (a problem). | Menyelesaikan; menguruskan. |
+| `vocab.spot on.meaning` | Exactly right (British, informal). | まさにぴったり、完璧（くだけたイギリス英語）。 | Exactly right (informal British). | Tepat sekali (Inggeris British, tidak formal). |
+| `vocab.take the lead.meaning` | To be in charge of something. | 主導する、中心になってやる。 | To take the lead; to be central. | Menerajui; mengetuai. |
+| `vocab.point me to.meaning` | To show someone where something is. | （場所や箇所を）教える、示す。 | To show (where something is). | Tunjukkan kepada saya. |
+| `vocab.step up.meaning` | To take on more responsibility. | （より責任ある立場に）一歩進む。 | To step up (to a role with more responsibility). | Melangkah setapak lagi; ambil tanggungjawab lebih. |
+| `vocab.take on.meaning` | To accept work or responsibility. | （仕事や責任を）引き受ける。 | To take on (work or responsibility). | Memikul; menerima (tugas). |
+| `vocab.delegate.meaning` | To give part of your work to other people. | （仕事を）任せる、割り振る。 | To delegate (work). | Mengagihkan tugas. |
+| `chapter.special-guests-azula.title` | Azula moments | アズーラとの時間 | Time with Azula | Detik bersama Azula |
+| `episode.azula_restaurant.title` | Not as ordered | 注文と違う | Different from the order | Bukan seperti dipesan |
+| `episode.azula_restaurant.blurb` | Your friend's steak comes out wrong and she is ready to explode. Raise it calmly with the waiter, then thank him for fixing it. | 友だちのステーキが注文と違い、彼女は今にも爆発しそうです。ウェイターに落ち着いて伝え、直してもらったらお礼を言いましょう。 | Your friend's steak is different from the order and she is about to explode. Tell the waiter calmly and thank him once it is fixed. | Stik kawan anda tidak seperti dipesan dan dia hampir meletup. Beritahu pelayan dengan tenang, kemudian ucap terima kasih kerana membetulkannya. |
+| `scene.re1_the_steak.title` | The steak | ステーキ | The steak | Stik |
+| `scene.re2_the_new_one.title` | Take two | 作り直し | Remade | Cubaan kedua |
+| `episode.azula_group_project.title` | The group project | 共同発表 | Joint presentation | Projek berkumpulan |
+| `episode.azula_group_project.blurb` | Your partner wants to do everything herself. Propose a fair split, then, when she calls your slides "weak", ask exactly what to fix. | 相手は全部自分でやりたがります。公平な分担を提案し、スライドを「弱い」と言われたら、何を直せばいいか具体的に聞きましょう。 | Your partner wants to do everything. Propose a fair division, and when told your slides are "weak", ask concretely what to fix. | Rakan anda mahu buat semuanya sendiri. Cadangkan pembahagian yang adil, kemudian apabila dia kata slaid anda "lemah", tanya dengan tepat apa yang perlu dibetulkan. |
+| `scene.gp1_who_does_what.title` | Who does what | 役割分担 | Dividing the roles | Siapa buat apa |
+| `scene.gp2_the_draft.title` | The draft | 下書き | The draft | Draf |
+| `episode.azula_interview.title` | Mock interview | 模擬面接 | Mock interview | Temu duga olok-olok |
+| `episode.azula_interview.blurb` | Your friend plays the toughest interviewer you will ever meet. Talk about yourself in a clear order, then buy a moment and answer the weakness question well. | 友だちが、史上最強に厳しい面接官を演じます。順序よく自己紹介し、少し時間をもらってから、短所の質問にうまく答えましょう。 | Your friend plays the strictest interviewer ever. Introduce yourself in a clear order, then take a moment and answer the weakness question well. | Kawan anda berlakon sebagai penemu duga paling tegas. Ceritakan tentang diri anda dengan teratur, kemudian ambil sedikit masa dan jawab soalan kelemahan dengan baik. |
+| `scene.iv1_tell_me.title` | Tell me about yourself | 自己紹介 | Self-introduction | Ceritakan tentang diri anda |
+| `scene.iv2_the_tough_one.title` | The tough one | 難しい質問 | The difficult question | Soalan sukar |
+| `explain.calm_complaint` | Shouting "This is wrong!" or telling an angry friend to calm down both make things worse. Get the waiter's attention politely and state the facts: what was ordered, what came. | 「違う！」と大声を出すのも、怒っている友だちに「落ち着いて」と言うのも、状況を悪くします。ていねいに店員を呼び、事実だけを伝えましょう。何を頼んで、何が来たか。 | Both shouting "It's wrong!" and telling an angry friend to "calm down" make things worse. Call the staff politely and state only the facts: what you ordered and what came. | Menjerit "Ini salah!" atau menyuruh kawan yang marah bertenang, kedua-duanya memburukkan keadaan. Panggil pelayan dengan sopan dan nyatakan fakta: apa yang dipesan, apa yang sampai. |
+| `explain.fair_split` | Giving in teaches you nothing, and complaining "not fair" starts a fight. Acknowledge what she wants (quality), then propose a split that works for both. | 言いなりになっても何も学べませんし、「ずるい」と言えばけんかになります。相手の望み（質の高さ）を認めてから、二人にとっていい分担を提案しましょう。 | Giving in teaches nothing, and saying "unfair" starts a fight. Acknowledge what she wants (high quality), then propose a division good for both. | Mengalah tidak mengajar apa-apa, dan merungut "tak adil" memulakan pergaduhan. Akui apa yang dia mahu (kualiti), kemudian cadangkan pembahagian yang sesuai untuk kedua-dua pihak. |
+| `explain.ask_for_specifics` | "Weak" doesn't tell you what to change. Instead of apologising or arguing, ask which part and why. Specific feedback is useful feedback. | 「弱い」だけでは何を直せばいいかわかりません。謝ったり言い返したりする代わりに、どこが、なぜかを聞きましょう。具体的な意見こそ役に立ちます。 | "Weak" alone does not tell you what to fix. Instead of apologising or answering back, ask where and why. Concrete opinions are what help. | "Lemah" tidak memberitahu apa yang perlu diubah. Daripada meminta maaf atau berbalah, tanya bahagian mana dan kenapa. Maklum balas yang khusus ialah maklum balas yang berguna. |
+| `explain.tell_me_about_yourself` | Interviewers want two minutes, not your life story. A simple order works: what you do now, what you did before (and what it taught you), and what you want next. | 面接官が聞きたいのは2分程度の話で、人生の物語ではありません。今していること、これまでしてきたこと（そこで身についたこと）、これからしたいこと、の順に話すとまとまります。 | Interviewers want a talk of about two minutes, not a life story. Speak in the order: now, until now (and what you gained), and what you want to do next. | Penemu duga mahu dua minit, bukan kisah hidup anda. Susunan mudah berkesan: apa yang anda buat sekarang, apa yang anda buat dulu (dan apa yang anda pelajari), dan apa yang anda mahu seterusnya. |
+| `explain.buy_time_story` | Silence feels long in an interview, and "I don't know" ends the question. A short thinking phrase ("That's a good question. Let me think for a moment.") buys you time politely. | 面接での沈黙はとても長く感じられ、「わかりません」は質問を終わらせてしまいます。「いい質問ですね。少し考えさせてください」のような一言で、ていねいに時間をかせげます。 | Silence feels very long in an interview, and "I don't know" ends the question. A phrase like "Good question. Please let me think a little" politely buys time. | Diam terasa lama dalam temu duga, dan "saya tak tahu" menamatkan soalan. Frasa pendek ("Soalan yang bagus. Biar saya fikir sekejap.") memberi anda masa dengan sopan. |
+| `explain.weakness_answer` | "I'm a perfectionist" is a cliché and sounds like dodging. Name a real, small weakness and say what you are doing about it. | 「完璧主義です」はありきたりで、ごまかしているように聞こえます。本当の小さな短所を言い、それにどう取り組んでいるかを話しましょう。 | "I am a perfectionist" is commonplace and sounds evasive. Say a real small weakness and talk about how you are working on it. | "Saya seorang perfeksionis" ialah klise dan kedengaran seperti mengelak. Sebut kelemahan kecil yang sebenar dan apa yang anda buat untuk memperbaikinya. |
+| `note.order` | Ordered | 注文 | Order | Pesanan |
+| `note.order.why` | How she ordered her steak. The waiter will check. | ステーキの焼き加減の注文です。ウェイターに確認されます。 | The steak doneness she ordered. The waiter will confirm. | Cara dia pesan stik itu. Pelayan akan semak. |
+| `note.deadline` | Deadline | 締め切り | Deadline | Tarikh hantar |
+| `note.deadline.why` | When the work is due. | 提出の締め切りです。 | The submission deadline. | Bila kerja itu perlu dihantar. |
+| `note.interview` | Interview time | 面接の時間 | Interview time | Masa temu duga |
+| `note.interview.why` | The real interview. Being late is not an option. | 本番の面接です。遅刻は許されません。 | The real interview. Lateness is not allowed. | Temu duga sebenar. Lewat bukan pilihan. |
+| `game.restaurant_thanks_front.hint` | Thank you, + it was + verb + adverb. | Thank you, + it was + 動詞 + 副詞. | Thank you, it was + verb + adverb. | Thank you, + it was + kata kerja + adverba. |
+| `game.project_fix_front.hint` | I'll + verb + what + when. | I'll + 動詞 + 何を + いつ. | I'll + verb + what + when. | I'll + kata kerja + apa + bila. |
+| `game.interview_close_front.hint` | Thank you for + your time + today. | Thank you for + your time + today. | Thank you for your time today. | Thank you for + your time + today. |
 
 ## tutorial
 
@@ -1397,6 +1437,8 @@ Framework examples (in Japanese):
 - `opinion_reason_invite`: 私は速い曲がいいと思います。みんなで一緒に歌えるからです。どう思いますか。
 - `answer_detail_askback`: 楽しかったです。景色がすごくきれいでした。週末はどうでしたか。
 - `acknowledge_bridge_return`: 楽しそうですね！忘れないうちに、こちらにサインをお願いできますか。
+- `present_past_future`: 今は営業をしています。その前は3年間、お店で働いていました。これからはチームをまとめる仕事がしたいです。
+- `weakness_action`: 何でも自分でやろうとしてしまうところです。今は早めに助けを求めるようにしていて、締め切り前にあせることが減りました。
 
 ## ja: daily-life
 
@@ -1992,7 +2034,7 @@ Model sentences by band (Japanese):
 
 ## ja: social
 
-Stories: `content/packs/social/targets/ja/story/azula_speech.ink`, `content/packs/social/targets/ja/story/family_dinner.ink`, `content/packs/social/targets/ja/story/jinx_bike_shop.ink`, `content/packs/social/targets/ja/story/jinx_board_game.ink`, `content/packs/social/targets/ja/story/jinx_fireworks.ink`, `content/packs/social/targets/ja/story/jinx_library.ink`, `content/packs/social/targets/ja/story/miku_encore.ink`, `content/packs/social/targets/ja/story/miku_karaoke.ink`, `content/packs/social/targets/ja/story/miku_market.ink`, `content/packs/social/targets/ja/story/miku_sore_throat.ink`, `content/packs/social/targets/ja/story/monday_catchup.ink`, `content/packs/social/targets/ja/story/weekend_plans.ink`
+Stories: `content/packs/social/targets/ja/story/azula_group_project.ink`, `content/packs/social/targets/ja/story/azula_interview.ink`, `content/packs/social/targets/ja/story/azula_restaurant.ink`, `content/packs/social/targets/ja/story/azula_speech.ink`, `content/packs/social/targets/ja/story/family_dinner.ink`, `content/packs/social/targets/ja/story/jinx_bike_shop.ink`, `content/packs/social/targets/ja/story/jinx_board_game.ink`, `content/packs/social/targets/ja/story/jinx_fireworks.ink`, `content/packs/social/targets/ja/story/jinx_library.ink`, `content/packs/social/targets/ja/story/miku_encore.ink`, `content/packs/social/targets/ja/story/miku_karaoke.ink`, `content/packs/social/targets/ja/story/miku_market.ink`, `content/packs/social/targets/ja/story/miku_sore_throat.ink`, `content/packs/social/targets/ja/story/monday_catchup.ink`, `content/packs/social/targets/ja/story/weekend_plans.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -2195,6 +2237,43 @@ Stories: `content/packs/social/targets/ja/story/azula_speech.ink`, `content/pack
 | `game.library_room_front.hint` | Place + を + 予約できますか (can we book ...?) | Tempat + を + 予約できますか (boleh tempah ...?) |
 | `game.rematch_front.hint` | 明日の同じ時間に + 約束ね (same time tomorrow, promise) | 明日の同じ時間に + 約束ね (masa sama esok, janji) |
 | `game.bike_confirm_front.hint` | じゃあ + 〜でお願いします (please go ahead with ...) | じゃあ + 〜でお願いします (okey, teruskan dengan ...) |
+| `vocab.焼き加減.meaning` | How well something is cooked (e.g. steak). | Tahap kematangan masakan (cth. stik). |
+| `vocab.対応.meaning` | Handling, response (to a situation). | Tindakan; layanan. |
+| `vocab.申し分ない.meaning` | Perfect, beyond criticism. | Tiada cacat cela. |
+| `vocab.中心.meaning` | Centre; the main person or thing. | Pusat; orang utama. |
+| `vocab.主導.meaning` | Leadership, taking the lead. | Kepimpinan; menerajui. |
+| `vocab.的外れ.meaning` | Off the mark, missing the point. | Tersasar; tidak kena. |
+| `vocab.携わる.meaning` | To be involved in (work). | Terlibat dalam. |
+| `vocab.抱え込む.meaning` | To take everything on yourself. | Memikul semua sendiri. |
+| `vocab.傾向.meaning` | Tendency. | Kecenderungan. |
+| `chapter.special-guests-azula.title` | Azula moments | Detik bersama Azula |
+| `episode.azula_restaurant.title` | Not as ordered | Bukan seperti dipesan |
+| `episode.azula_restaurant.blurb` | Your friend's steak comes out wrong and she is ready to explode. Raise it calmly with the waiter, then thank him for fixing it. | Stik kawan anda tidak seperti dipesan dan dia hampir meletup. Beritahu pelayan dengan tenang, kemudian ucap terima kasih kerana membetulkannya. |
+| `scene.re1_the_steak.title` | The steak | Stik |
+| `scene.re2_the_new_one.title` | Take two | Cubaan kedua |
+| `episode.azula_group_project.title` | The group project | Projek berkumpulan |
+| `episode.azula_group_project.blurb` | Your partner wants to do everything herself. Propose a fair split, then, when she calls your slides "weak", ask exactly what to fix. | Rakan anda mahu buat semuanya sendiri. Cadangkan pembahagian yang adil, kemudian apabila dia kata slaid anda "lemah", tanya dengan tepat apa yang perlu dibetulkan. |
+| `scene.gp1_who_does_what.title` | Who does what | Siapa buat apa |
+| `scene.gp2_the_draft.title` | The draft | Draf |
+| `episode.azula_interview.title` | Mock interview | Temu duga olok-olok |
+| `episode.azula_interview.blurb` | Your friend plays the toughest interviewer you will ever meet. Talk about yourself in a clear order, then buy a moment and answer the weakness question well. | Kawan anda berlakon sebagai penemu duga paling tegas. Ceritakan tentang diri anda dengan teratur, kemudian ambil sedikit masa dan jawab soalan kelemahan dengan baik. |
+| `scene.iv1_tell_me.title` | Tell me about yourself | Ceritakan tentang diri anda |
+| `scene.iv2_the_tough_one.title` | The tough one | Soalan sukar |
+| `explain.calm_complaint` | Shouting "This is wrong!" or telling an angry friend to calm down both make things worse. Get the waiter's attention politely and state the facts: what was ordered, what came. | Menjerit "Ini salah!" atau menyuruh kawan yang marah bertenang, kedua-duanya memburukkan keadaan. Panggil pelayan dengan sopan dan nyatakan fakta: apa yang dipesan, apa yang sampai. |
+| `explain.fair_split` | Giving in teaches you nothing, and complaining "not fair" starts a fight. Acknowledge what she wants (quality), then propose a split that works for both. | Mengalah tidak mengajar apa-apa, dan merungut "tak adil" memulakan pergaduhan. Akui apa yang dia mahu (kualiti), kemudian cadangkan pembahagian yang sesuai untuk kedua-dua pihak. |
+| `explain.ask_for_specifics` | "Weak" doesn't tell you what to change. Instead of apologising or arguing, ask which part and why. Specific feedback is useful feedback. | "Lemah" tidak memberitahu apa yang perlu diubah. Daripada meminta maaf atau berbalah, tanya bahagian mana dan kenapa. Maklum balas yang khusus ialah maklum balas yang berguna. |
+| `explain.tell_me_about_yourself` | Interviewers want two minutes, not your life story. A simple order works: what you do now, what you did before (and what it taught you), and what you want next. | Penemu duga mahu dua minit, bukan kisah hidup anda. Susunan mudah berkesan: apa yang anda buat sekarang, apa yang anda buat dulu (dan apa yang anda pelajari), dan apa yang anda mahu seterusnya. |
+| `explain.buy_time_story` | Silence feels long in an interview, and "I don't know" ends the question. A short thinking phrase ("That's a good question. Let me think for a moment.") buys you time politely. | Diam terasa lama dalam temu duga, dan "saya tak tahu" menamatkan soalan. Frasa pendek ("Soalan yang bagus. Biar saya fikir sekejap.") memberi anda masa dengan sopan. |
+| `explain.weakness_answer` | "I'm a perfectionist" is a cliché and sounds like dodging. Name a real, small weakness and say what you are doing about it. | "Saya seorang perfeksionis" ialah klise dan kedengaran seperti mengelak. Sebut kelemahan kecil yang sebenar dan apa yang anda buat untuk memperbaikinya. |
+| `note.order` | Ordered | Pesanan |
+| `note.order.why` | How she ordered her steak. The waiter will check. | Cara dia pesan stik itu. Pelayan akan semak. |
+| `note.deadline` | Deadline | Tarikh hantar |
+| `note.deadline.why` | When the work is due. | Bila kerja itu perlu dihantar. |
+| `note.interview` | Interview time | Masa temu duga |
+| `note.interview.why` | The real interview. Being late is not an option. | Temu duga sebenar. Lewat bukan pilihan. |
+| `game.restaurant_thanks_front.hint` | ありがとうございます + 〜が完璧です (... is perfect) | ありがとうございます + 〜が完璧です (... sempurna) |
+| `game.project_fix_front.hint` | When + what + を + 直します (I'll fix ...) | Bila + apa + を + 直します (saya akan betulkan ...) |
+| `game.interview_close_front.hint` | 本日は + お時間をいただき、+ ありがとうございました (thank you for your time today) | 本日は + お時間をいただき、+ ありがとうございました (terima kasih atas masa anda) |
 
 Model sentences by band (Japanese):
 
@@ -2230,6 +2309,12 @@ Model sentences by band (Japanese):
 | `rematch_offer` | もう遅いです。明日またしましょう。 | もう遅いから、明日の夜にリベンジしない？ | もう遅いけど、リベンジはぜひやりたい。明日の同じ時間はどう？ | リベンジ、受けて立つよ。ただ、もう夜中の12時だから、明日の同じ時間にしない？負けたらまたポップコーン係ね。 |
 | `describe_fault` | ギアを変えると、音がします。聞いてください。直してください。 | ギアを変えると、カチカチ音がするんです。聞いてください。直していただけませんか。 | ギアを変えるたびに、大きなカチカチという音がするんです。ほら、こんな感じです。見ていただけますか。 | ギアを切り替えるたびに大きな音がするんです。お聞かせしますね。素人が自分で直そうとしたので、一度しっかり点検していただけないでしょうか。 |
 | `agree_extra` | わかりました。でも、土曜日に終わらせてください。日曜日に使います。 | わかりました、大丈夫です。土曜日までにできますか。日曜日の朝に使うんです。 | 大丈夫です、お願いします。ただ、日曜の朝一番に使うので、土曜日の午後までに仕上げていただけますか。 | 承知しました、その部品でお願いします。一点だけ、日曜の朝一番に使う予定なので、土曜日の午後までに必ず仕上げていただけると助かります。 |
+| `raise_order` | すみません。このステーキはウェルダンです。ミディアムレアを頼みました。 | すみません、このステーキ、ウェルダンみたいなんです。ミディアムレアを頼んだんですが。 | お忙しいところすみません。ちょっと行き違いがあったようで、ミディアムレアでお願いしたんですが、ウェルダンになっています。替えていただけますか。 | 恐れ入ります。ミディアムレアでお願いしていたのですが、焼き加減がウェルダンになっているようです。お手数ですが、焼き直していただくことは可能でしょうか。 |
+| `thank_waiter` | ありがとうございました。とてもおいしいです。 | すぐに替えてくださって、ありがとうございました。完璧です。 | すぐに対応してくださって助かりました。焼き加減もちょうどいいです。おかげで彼女の機嫌も直りました。 | 迅速かつ丁寧にご対応いただき、ありがとうございました。焼き加減も申し分ありません。おかげさまで、すてきな夜になりました。 |
+| `propose_split` | 私も手伝いたいです。アズーラは調査をしてください。私はスライドを作ります。発表も二人でしましょう。 | 私も自分の分をやりたいんです。アズーラが調査をして、私がスライドを作るのはどうですか。発表は二人でしましょう。 | 完璧にしたい気持ちはわかるし、私も同じだよ。調査はアズーラが中心になって、スライドは私が作って、発表は半分ずつにしない？ | アズーラがいいものにしたいのはよくわかるし、私もそう思ってる。調査はアズーラが主導して、スライドは私が担当、発表は二人で分けるのはどう？それなら二人とも公平に評価されるし。 |
+| `ask_specifics` | わかりました。どこを直しますか。一つ教えてください。 | わかりました、直したいです。どこが弱いんですか。文ですか、写真ですか。 | たしかにそうかも。どのスライドがいちばん弱いか、理由と一緒に教えてくれる？そうすれば、ちゃんと直せるから。 | なるほど、金曜日に言われるより今のほうがありがたいよ。特に弱いスライドと、足りないところを具体的に教えてもらえる？的外れな直し方をしたくないから。 |
+| `about_me` | 今、営業の仕事をしています。前は店で働いていました。これからチームリーダーになりたいです。 | 今は営業をしています。その前は3年間、お店で働いていました。これからはチームをまとめる仕事がしたいです。 | 現在は営業で、主に中小企業のお客様を担当しています。その前の3年間は小売業で働き、お客様の気持ちを読む力がつきました。今後はチームを率いる立場に挑戦したいと考えています。 | 現在は営業職として、中小企業のお客様を担当しております。以前は3年間小売業に携わり、相手の要望をすばやくつかむ力を身につけました。今後はチームを率いる立場でさらに貢献したいと考え、御社を志望いたしました。 |
+| `weakness` | ときどき、一人で仕事をしすぎます。今は早めにチームに相談しています。 | 何でも自分でやろうとしてしまうところです。今は、早めに助けを求めるようにしています。 | 仕事を一人で抱え込みがちなところです。最近はプロジェクトの早い段階で仕事を分担するようにしていて、締め切り前にあせることが減りました。 | 何でも自分で抱え込んでしまう傾向があります。改善のため、早い段階で業務を割り振り、こまめにチームと共有するよう心がけており、締め切り管理に大きな効果が出ております。 |
 
 ## ja: tutorial
 
@@ -2361,6 +2446,8 @@ Framework examples (in Malay):
 - `opinion_reason_invite`: Saya pilih lagu laju. Semua orang boleh nyanyi sama-sama. Awak rasa macam mana?
 - `answer_detail_askback`: Seronok sangat! Pemandangannya cantik. Hujung minggu awak macam mana?
 - `acknowledge_bridge_return`: Seronoknya! Sebelum saya terlupa, boleh tandatangan borang ini?
+- `present_past_future`: Sekarang saya kerja dalam jualan. Sebelum itu, saya kerja di kedai selama tiga tahun. Lepas ini, saya nak ketuai satu pasukan.
+- `weakness_action`: Kadang-kadang saya cuba buat semua sendiri. Sekarang saya minta tolong lebih awal, dan tarikh akhir kurang menekan.
 
 ## ms: daily-life
 
@@ -2946,7 +3033,7 @@ Model sentences by band (Malay):
 
 ## ms: social
 
-Stories: `content/packs/social/targets/ms/story/azula_speech.ink`, `content/packs/social/targets/ms/story/family_dinner.ink`, `content/packs/social/targets/ms/story/jinx_bike_shop.ink`, `content/packs/social/targets/ms/story/jinx_board_game.ink`, `content/packs/social/targets/ms/story/jinx_fireworks.ink`, `content/packs/social/targets/ms/story/jinx_library.ink`, `content/packs/social/targets/ms/story/miku_encore.ink`, `content/packs/social/targets/ms/story/miku_karaoke.ink`, `content/packs/social/targets/ms/story/miku_market.ink`, `content/packs/social/targets/ms/story/miku_sore_throat.ink`, `content/packs/social/targets/ms/story/monday_catchup.ink`, `content/packs/social/targets/ms/story/weekend_plans.ink`
+Stories: `content/packs/social/targets/ms/story/azula_group_project.ink`, `content/packs/social/targets/ms/story/azula_interview.ink`, `content/packs/social/targets/ms/story/azula_restaurant.ink`, `content/packs/social/targets/ms/story/azula_speech.ink`, `content/packs/social/targets/ms/story/family_dinner.ink`, `content/packs/social/targets/ms/story/jinx_bike_shop.ink`, `content/packs/social/targets/ms/story/jinx_board_game.ink`, `content/packs/social/targets/ms/story/jinx_fireworks.ink`, `content/packs/social/targets/ms/story/jinx_library.ink`, `content/packs/social/targets/ms/story/miku_encore.ink`, `content/packs/social/targets/ms/story/miku_karaoke.ink`, `content/packs/social/targets/ms/story/miku_market.ink`, `content/packs/social/targets/ms/story/miku_sore_throat.ink`, `content/packs/social/targets/ms/story/monday_catchup.ink`, `content/packs/social/targets/ms/story/weekend_plans.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -3146,6 +3233,44 @@ Stories: `content/packs/social/targets/ms/story/azula_speech.ink`, `content/pack
 | `game.library_room_front.hint` | Boleh kami + tempah + ...? (could we book ...?) | Boleh kami + tempah + …？（予約できますか） | Boleh kami + tempah + ...? (could we book?) |
 | `game.rematch_front.hint` | Masa yang sama + esok, + janji! (same time tomorrow) | Masa yang sama + esok, + janji!（明日の同じ時間、約束） | Same time tomorrow, promise! |
 | `game.bike_confirm_front.hint` | Okey, + guna + ... (OK, use ...) | Okey, + guna + …（〜を使ってください） | OK, use ... |
+| `vocab.dimasak semula.meaning` | To be cooked again; redone. | 作り直す、焼き直す。 | To be recooked. |
+| `vocab.menyelesaikan.meaning` | To settle, to resolve. | 解決する。 | To resolve. |
+| `vocab.budi bahasa.meaning` | Courtesy, good manners. | 礼儀、ていねいさ。 | Courtesy. |
+| `vocab.ketuai.meaning` | To lead (root form of "mengetuai"). | 率いる（「mengetuai」の語根）。 | To lead. |
+| `vocab.menerajui.meaning` | To lead, to be at the helm (formal). | 主導する、先頭に立つ（改まった言い方）。 | To lead (formal). |
+| `vocab.membuang masa.meaning` | To waste time. | 時間をむだにする。 | To waste time. |
+| `vocab.peruncitan.meaning` | Retail (industry). | 小売業。 | Retail. |
+| `vocab.jawatan.meaning` | Position, post (job). | 職、ポジション。 | Position (job). |
+| `vocab.cenderung.meaning` | Tending to, inclined to. | 〜しがちな、〜の傾向がある。 | Tending to. |
+| `vocab.tabiat.meaning` | Habit. | 習慣、くせ。 | Habit. |
+| `chapter.special-guests-azula.title` | Azula moments | アズーラとの時間 | Time with Azula |
+| `episode.azula_restaurant.title` | Not as ordered | 注文と違う | Different from the order |
+| `episode.azula_restaurant.blurb` | Your friend's steak comes out wrong and she is ready to explode. Raise it calmly with the waiter, then thank him for fixing it. | 友だちのステーキが注文と違い、彼女は今にも爆発しそうです。ウェイターに落ち着いて伝え、直してもらったらお礼を言いましょう。 | Your friend's steak is different from the order and she is about to explode. Tell the waiter calmly and thank him once it is fixed. |
+| `scene.re1_the_steak.title` | The steak | ステーキ | The steak |
+| `scene.re2_the_new_one.title` | Take two | 作り直し | Remade |
+| `episode.azula_group_project.title` | The group project | 共同発表 | Joint presentation |
+| `episode.azula_group_project.blurb` | Your partner wants to do everything herself. Propose a fair split, then, when she calls your slides "weak", ask exactly what to fix. | 相手は全部自分でやりたがります。公平な分担を提案し、スライドを「弱い」と言われたら、何を直せばいいか具体的に聞きましょう。 | Your partner wants to do everything. Propose a fair division, and when told your slides are "weak", ask concretely what to fix. |
+| `scene.gp1_who_does_what.title` | Who does what | 役割分担 | Dividing the roles |
+| `scene.gp2_the_draft.title` | The draft | 下書き | The draft |
+| `episode.azula_interview.title` | Mock interview | 模擬面接 | Mock interview |
+| `episode.azula_interview.blurb` | Your friend plays the toughest interviewer you will ever meet. Talk about yourself in a clear order, then buy a moment and answer the weakness question well. | 友だちが、史上最強に厳しい面接官を演じます。順序よく自己紹介し、少し時間をもらってから、短所の質問にうまく答えましょう。 | Your friend plays the strictest interviewer ever. Introduce yourself in a clear order, then take a moment and answer the weakness question well. |
+| `scene.iv1_tell_me.title` | Tell me about yourself | 自己紹介 | Self-introduction |
+| `scene.iv2_the_tough_one.title` | The tough one | 難しい質問 | The difficult question |
+| `explain.calm_complaint` | Shouting "This is wrong!" or telling an angry friend to calm down both make things worse. Get the waiter's attention politely and state the facts: what was ordered, what came. | 「違う！」と大声を出すのも、怒っている友だちに「落ち着いて」と言うのも、状況を悪くします。ていねいに店員を呼び、事実だけを伝えましょう。何を頼んで、何が来たか。 | Both shouting "It's wrong!" and telling an angry friend to "calm down" make things worse. Call the staff politely and state only the facts: what you ordered and what came. |
+| `explain.fair_split` | Giving in teaches you nothing, and complaining "not fair" starts a fight. Acknowledge what she wants (quality), then propose a split that works for both. | 言いなりになっても何も学べませんし、「ずるい」と言えばけんかになります。相手の望み（質の高さ）を認めてから、二人にとっていい分担を提案しましょう。 | Giving in teaches nothing, and saying "unfair" starts a fight. Acknowledge what she wants (high quality), then propose a division good for both. |
+| `explain.ask_for_specifics` | "Weak" doesn't tell you what to change. Instead of apologising or arguing, ask which part and why. Specific feedback is useful feedback. | 「弱い」だけでは何を直せばいいかわかりません。謝ったり言い返したりする代わりに、どこが、なぜかを聞きましょう。具体的な意見こそ役に立ちます。 | "Weak" alone does not tell you what to fix. Instead of apologising or answering back, ask where and why. Concrete opinions are what help. |
+| `explain.tell_me_about_yourself` | Interviewers want two minutes, not your life story. A simple order works: what you do now, what you did before (and what it taught you), and what you want next. | 面接官が聞きたいのは2分程度の話で、人生の物語ではありません。今していること、これまでしてきたこと（そこで身についたこと）、これからしたいこと、の順に話すとまとまります。 | Interviewers want a talk of about two minutes, not a life story. Speak in the order: now, until now (and what you gained), and what you want to do next. |
+| `explain.buy_time_story` | Silence feels long in an interview, and "I don't know" ends the question. A short thinking phrase ("That's a good question. Let me think for a moment.") buys you time politely. | 面接での沈黙はとても長く感じられ、「わかりません」は質問を終わらせてしまいます。「いい質問ですね。少し考えさせてください」のような一言で、ていねいに時間をかせげます。 | Silence feels very long in an interview, and "I don't know" ends the question. A phrase like "Good question. Please let me think a little" politely buys time. |
+| `explain.weakness_answer` | "I'm a perfectionist" is a cliché and sounds like dodging. Name a real, small weakness and say what you are doing about it. | 「完璧主義です」はありきたりで、ごまかしているように聞こえます。本当の小さな短所を言い、それにどう取り組んでいるかを話しましょう。 | "I am a perfectionist" is commonplace and sounds evasive. Say a real small weakness and talk about how you are working on it. |
+| `note.order` | Ordered | 注文 | Order |
+| `note.order.why` | How she ordered her steak. The waiter will check. | ステーキの焼き加減の注文です。ウェイターに確認されます。 | The steak doneness she ordered. The waiter will confirm. |
+| `note.deadline` | Deadline | 締め切り | Deadline |
+| `note.deadline.why` | When the work is due. | 提出の締め切りです。 | The submission deadline. |
+| `note.interview` | Interview time | 面接の時間 | Interview time |
+| `note.interview.why` | The real interview. Being late is not an option. | 本番の面接です。遅刻は許されません。 | The real interview. Lateness is not allowed. |
+| `game.restaurant_thanks_front.hint` | Terima kasih, + ...nya sempurna (it was perfect) | Terima kasih, + 〜nya sempurna（完璧でした） | Thank you, ... was perfect. |
+| `game.project_fix_front.hint` | Saya + betulkan + what + when (I'll fix ...) | Saya + betulkan + 何を + いつ（直します） | Saya + betulkan + what + when. |
+| `game.interview_close_front.hint` | Terima kasih atas + masa anda + hari ini. | Terima kasih atas + masa anda + hari ini（本日はお時間をありがとうございました） | Thank you for your time today. |
 
 Model sentences by band (Malay):
 
@@ -3181,6 +3306,12 @@ Model sentences by band (Malay):
 | `rematch_offer` | Dah lewat. Kita main lagi esok. | Dah lewat sekarang. Apa kata kita lawan semula esok malam? | Sudah lewat, tapi saya memang mahu lawan semula. Masa yang sama esok? | Saya terima cabaran itu, tetapi sudah hampir tengah malam. Masa yang sama esok, dan yang kalah buat bertih jagung lagi? |
 | `describe_fault` | Ada bunyi bila saya tukar gear. Dengar. Boleh baiki? | Ada bunyi klik bila saya tukar gear. Cuba dengar. Boleh tolong baiki? | Ada bunyi klik yang kuat setiap kali saya menukar gear. Dengar ini. Boleh tolong periksa dan baiki? | Ada bunyi klik yang kuat setiap kali gear ditukar. Biar saya tunjukkan. Ada orang cuba membaikinya di rumah, jadi bolehkah tuan memeriksanya dengan teliti? |
 | `agree_extra` | Okey. Tapi tolong siapkan hari Sabtu. Dia nak guna hari Ahad. | Okey, tak apa. Boleh siap sebelum Sabtu? Dia nak guna pagi Ahad. | Tidak mengapa, teruskan. Asalkan siap sebelum Sabtu petang; dia perlukannya awal pagi Ahad. | Tiada masalah, sila teruskan dengan alat ganti itu. Cuma, dia perlukannya awal pagi Ahad, jadi bolehkah tuan pastikan ia siap sebelum Sabtu petang? |
+| `raise_order` | Maaf. Stik ini well-done. Dia pesan medium-rare. | Maaf, encik. Rasanya stik ini well-done, tapi dia pesan medium-rare. | Maaf mengganggu. Rasanya ada salah faham: yang ini well-done, sedangkan dia pesan medium-rare. Boleh tukar? | Maaf menyusahkan, encik. Nampaknya stik ini dimasak well-done, sedangkan dia memesan medium-rare. Bolehkah ia dimasak semula? |
+| `thank_waiter` | Terima kasih banyak. Sekarang sempurna. | Terima kasih sebab tukar dengan cepat. Sekarang sempurna. | Terima kasih banyak kerana menyelesaikannya dengan cepat; masakannya tepat sekali. Malam dia jadi gembira semula. | Terima kasih kerana menanganinya dengan pantas dan penuh budi bahasa; masakannya memang tepat. Ia telah menyelamatkan malam kami. |
+| `propose_split` | Saya nak tolong. Awak buat kajian. Saya buat slaid, dan kita cakap sama-sama. Okey? | Saya pun nak buat bahagian saya. Apa kata awak buat kajian, saya buat slaid? Kita dua-dua bentang. | Saya tahu awak mahu ia sempurna, saya pun sama. Bagaimana kalau awak ketuai kajian, saya sediakan slaid, dan kita bentangkan separuh setiap seorang? | Jelas awak mahu hasilnya tepat, dan saya juga begitu. Apa kata awak menerajui kajian, saya menguruskan slaid, dan kita membahagikan pembentangan? Dengan itu, kita berdua dinilai secara adil. |
+| `ask_specifics` | Okey. Saya tukar apa? Tolong cakap satu benda. | Okey, saya nak betulkan. Bahagian mana yang lemah? Ayat atau gambar? | Betul juga. Boleh awak beritahu slaid mana yang paling lemah, dan kenapa? Barulah saya boleh betulkan perkara yang betul. | Adil juga, lebih baik saya dengar sekarang daripada hari Jumaat. Boleh tunjukkan slaid yang paling lemah dan apa yang kurang? Dengan itu, saya tidak membuang masa membetulkan perkara yang salah. |
+| `about_me` | Sekarang saya kerja dalam jualan. Dulu saya kerja di kedai. Nanti saya nak jadi ketua pasukan. | Sekarang saya kerja dalam jualan. Sebelum itu, saya kerja di kedai selama tiga tahun. Lepas ini, saya nak ketuai satu pasukan. | Buat masa ini saya dalam bidang jualan, kebanyakannya dengan pelanggan perniagaan kecil. Sebelum itu, tiga tahun dalam peruncitan mengajar saya memahami pelanggan. Kini saya bersedia untuk mengetuai pasukan. | Kini saya bertugas dalam jualan, menguruskan pelanggan perniagaan kecil. Sebelum itu, tiga tahun dalam peruncitan melatih saya membaca keperluan orang dengan cepat. Sekarang saya ingin melangkah setapak lagi dan mengetuai pasukan, dan itulah yang menarik saya kepada jawatan ini. |
+| `weakness` | Kadang-kadang saya buat terlalu banyak kerja seorang diri. Sekarang saya minta tolong pasukan lebih awal. | Kadang-kadang saya cuba buat semua sendiri. Sekarang saya cuba minta tolong lebih awal. | Saya cenderung memikul terlalu banyak tugas sendiri. Saya mula membahagikan tugas lebih awal dalam projek, dan tarikh akhir kini kurang menekan. | Saya mempunyai tabiat memikul terlalu banyak tugas sendiri. Saya memperbaikinya dengan mengagihkan kerja lebih awal dan berhubung dengan pasukan secara berkala, dan kesannya amat ketara pada pengurusan tarikh akhir. |
 
 ## ms: tutorial
 

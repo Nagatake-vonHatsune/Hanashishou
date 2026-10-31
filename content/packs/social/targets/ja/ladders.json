@@ -919,5 +919,204 @@
         "humble_keigo"
       ]
     }
+  },
+  "raise_order": {
+    "1": {
+      "text": "すみません。このステーキはウェルダンです。ミディアムレアを頼みました。",
+      "features": [
+        "polite_opener",
+        "precise_detail"
+      ]
+    },
+    "2": {
+      "text": "すみません、このステーキ、ウェルダンみたいなんです。ミディアムレアを頼んだんですが。",
+      "features": [
+        "polite_opener",
+        "hedge",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "お忙しいところすみません。ちょっと行き違いがあったようで、ミディアムレアでお願いしたんですが、ウェルダンになっています。替えていただけますか。",
+      "features": [
+        "apology_opener",
+        "face_saving",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "恐れ入ります。ミディアムレアでお願いしていたのですが、焼き加減がウェルダンになっているようです。お手数ですが、焼き直していただくことは可能でしょうか。",
+      "features": [
+        "apology_opener",
+        "face_saving",
+        "indirect_request",
+        "humble_keigo"
+      ]
+    }
+  },
+  "thank_waiter": {
+    "1": {
+      "text": "ありがとうございました。とてもおいしいです。",
+      "features": [
+        "appreciation_verb"
+      ]
+    },
+    "2": {
+      "text": "すぐに替えてくださって、ありがとうございました。完璧です。",
+      "features": [
+        "reason_phrase",
+        "appreciation_verb"
+      ]
+    },
+    "3": {
+      "text": "すぐに対応してくださって助かりました。焼き加減もちょうどいいです。おかげで彼女の機嫌も直りました。",
+      "features": [
+        "reason_phrase",
+        "specific_praise",
+        "impact_statement"
+      ]
+    },
+    "4": {
+      "text": "迅速かつ丁寧にご対応いただき、ありがとうございました。焼き加減も申し分ありません。おかげさまで、すてきな夜になりました。",
+      "features": [
+        "reason_phrase",
+        "specific_praise",
+        "natural_idiom",
+        "impact_statement",
+        "humble_keigo"
+      ]
+    }
+  },
+  "propose_split": {
+    "1": {
+      "text": "私も手伝いたいです。アズーラは調査をしてください。私はスライドを作ります。発表も二人でしましょう。",
+      "features": [
+        "basic_request",
+        "offers_own_action"
+      ]
+    },
+    "2": {
+      "text": "私も自分の分をやりたいんです。アズーラが調査をして、私がスライドを作るのはどうですか。発表は二人でしましょう。",
+      "features": [
+        "gives_reason",
+        "possibility_question",
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "完璧にしたい気持ちはわかるし、私も同じだよ。調査はアズーラが中心になって、スライドは私が作って、発表は半分ずつにしない？",
+      "features": [
+        "shows_empathy",
+        "possibility_question",
+        "offers_own_action"
+      ]
+    },
+    "4": {
+      "text": "アズーラがいいものにしたいのはよくわかるし、私もそう思ってる。調査はアズーラが主導して、スライドは私が担当、発表は二人で分けるのはどう？それなら二人とも公平に評価されるし。",
+      "features": [
+        "shows_empathy",
+        "possibility_question",
+        "explains_effect",
+        "humble_keigo"
+      ]
+    }
+  },
+  "ask_specifics": {
+    "1": {
+      "text": "わかりました。どこを直しますか。一つ教えてください。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "わかりました、直したいです。どこが弱いんですか。文ですか、写真ですか。",
+      "features": [
+        "positive_agreement",
+        "checks_guess"
+      ]
+    },
+    "3": {
+      "text": "たしかにそうかも。どのスライドがいちばん弱いか、理由と一緒に教えてくれる？そうすれば、ちゃんと直せるから。",
+      "features": [
+        "positive_agreement",
+        "indirect_request",
+        "purpose_clause"
+      ]
+    },
+    "4": {
+      "text": "なるほど、金曜日に言われるより今のほうがありがたいよ。特に弱いスライドと、足りないところを具体的に教えてもらえる？的外れな直し方をしたくないから。",
+      "features": [
+        "face_saving",
+        "natural_idiom",
+        "indirect_request",
+        "purpose_clause",
+        "humble_keigo"
+      ]
+    }
+  },
+  "about_me": {
+    "1": {
+      "text": "今、営業の仕事をしています。前は店で働いていました。これからチームリーダーになりたいです。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "今は営業をしています。その前は3年間、お店で働いていました。これからはチームをまとめる仕事がしたいです。",
+      "features": [
+        "duration",
+        "adds_detail"
+      ]
+    },
+    "3": {
+      "text": "現在は営業で、主に中小企業のお客様を担当しています。その前の3年間は小売業で働き、お客様の気持ちを読む力がつきました。今後はチームを率いる立場に挑戦したいと考えています。",
+      "features": [
+        "adds_detail",
+        "explains_effect"
+      ]
+    },
+    "4": {
+      "text": "現在は営業職として、中小企業のお客様を担当しております。以前は3年間小売業に携わり、相手の要望をすばやくつかむ力を身につけました。今後はチームを率いる立場でさらに貢献したいと考え、御社を志望いたしました。",
+      "features": [
+        "natural_idiom",
+        "explains_effect",
+        "adds_development",
+        "humble_keigo"
+      ]
+    }
+  },
+  "weakness": {
+    "1": {
+      "text": "ときどき、一人で仕事をしすぎます。今は早めにチームに相談しています。",
+      "features": [
+        "basic_statement",
+        "offers_own_action"
+      ]
+    },
+    "2": {
+      "text": "何でも自分でやろうとしてしまうところです。今は、早めに助けを求めるようにしています。",
+      "features": [
+        "basic_statement",
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "仕事を一人で抱え込みがちなところです。最近はプロジェクトの早い段階で仕事を分担するようにしていて、締め切り前にあせることが減りました。",
+      "features": [
+        "hedge",
+        "offers_own_action",
+        "impact_statement"
+      ]
+    },
+    "4": {
+      "text": "何でも自分で抱え込んでしまう傾向があります。改善のため、早い段階で業務を割り振り、こまめにチームと共有するよう心がけており、締め切り管理に大きな効果が出ております。",
+      "features": [
+        "hedge",
+        "natural_idiom",
+        "offers_own_action",
+        "impact_statement",
+        "humble_keigo"
+      ]
+    }
   }
 }

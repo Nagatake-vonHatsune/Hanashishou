@@ -46,6 +46,10 @@
     "Mechanic": {
       "name": "Bike mechanic",
       "avatar": "🔧"
+    },
+    "Waiter": {
+      "name": "Waiter",
+      "avatar": "🍽️"
     }
   },
   "chapters": [
@@ -260,6 +264,56 @@
             {
               "id": "bk2_the_call",
               "minutes": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-guests-azula",
+      "episodes": [
+        {
+          "id": "azula_restaurant",
+          "story": "azula_restaurant",
+          "minutes": 7,
+          "scenes": [
+            {
+              "id": "re1_the_steak",
+              "minutes": 4
+            },
+            {
+              "id": "re2_the_new_one",
+              "minutes": 3
+            }
+          ]
+        },
+        {
+          "id": "azula_group_project",
+          "story": "azula_group_project",
+          "minutes": 8,
+          "scenes": [
+            {
+              "id": "gp1_who_does_what",
+              "minutes": 4
+            },
+            {
+              "id": "gp2_the_draft",
+              "minutes": 4
+            }
+          ]
+        },
+        {
+          "id": "azula_interview",
+          "story": "azula_interview",
+          "minutes": 8,
+          "scenes": [
+            {
+              "id": "iv1_tell_me",
+              "minutes": 4
+            },
+            {
+              "id": "iv2_the_tough_one",
+              "minutes": 4
             }
           ]
         }

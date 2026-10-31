@@ -154,5 +154,32 @@
       "stop",
       "old"
     ]
+  },
+  "restaurant_thanks_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "Thank you, it was cooked perfectly.",
+    "distractors": [
+      "badly",
+      "cold"
+    ]
+  },
+  "project_fix_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "I'll fix slides 3 and 5 tonight.",
+    "distractors": [
+      "tomorrow",
+      "never"
+    ]
+  },
+  "interview_close_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "Thank you for your time today.",
+    "distractors": [
+      "money",
+      "yesterday"
+    ]
   }
 }

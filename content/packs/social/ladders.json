@@ -902,5 +902,198 @@
         "indirect_request"
       ]
     }
+  },
+  "raise_order": {
+    "1": {
+      "text": "Excuse me. This steak is well-done. She ordered medium-rare.",
+      "features": [
+        "polite_opener",
+        "precise_detail"
+      ]
+    },
+    "2": {
+      "text": "Excuse me, sorry. I think this steak is well-done, but she ordered medium-rare.",
+      "features": [
+        "polite_opener",
+        "hedge",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "Sorry to bother you. I think there's been a mix-up: this one's well-done, and she ordered it medium-rare. Could you change it?",
+      "features": [
+        "apology_opener",
+        "face_saving",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "Excuse me, sorry to trouble you. I'm afraid this steak has come out well-done, and she'd asked for medium-rare. Would it be possible to have it redone?",
+      "features": [
+        "apology_opener",
+        "face_saving",
+        "indirect_request"
+      ]
+    }
+  },
+  "thank_waiter": {
+    "1": {
+      "text": "Thank you very much. It's perfect now.",
+      "features": [
+        "appreciation_verb"
+      ]
+    },
+    "2": {
+      "text": "Thank you so much for changing it so quickly. It's perfect.",
+      "features": [
+        "reason_phrase",
+        "appreciation_verb"
+      ]
+    },
+    "3": {
+      "text": "Thanks so much for sorting that out so quickly; it's cooked perfectly. You've made her evening.",
+      "features": [
+        "reason_phrase",
+        "specific_praise",
+        "impact_statement"
+      ]
+    },
+    "4": {
+      "text": "Thank you for sorting that out so quickly and so graciously; it's spot on. That's turned the whole evening around.",
+      "features": [
+        "reason_phrase",
+        "specific_praise",
+        "natural_idiom",
+        "impact_statement"
+      ]
+    }
+  },
+  "propose_split": {
+    "1": {
+      "text": "I want to help. You do the research. I do the slides and speak too. OK?",
+      "features": [
+        "basic_request",
+        "offers_own_action"
+      ]
+    },
+    "2": {
+      "text": "I want to do my part too. How about you do the research, and I do the slides? We can both present.",
+      "features": [
+        "gives_reason",
+        "possibility_question",
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "I know you want it perfect, and so do I. How about you lead the research, I build the slides, and we each present half?",
+      "features": [
+        "shows_empathy",
+        "possibility_question",
+        "offers_own_action"
+      ]
+    },
+    "4": {
+      "text": "You clearly care about getting it right, and so do I. What if you take the lead on research, I handle the slides, and we split the presentation? We'd both get marked fairly.",
+      "features": [
+        "shows_empathy",
+        "possibility_question",
+        "explains_effect"
+      ]
+    }
+  },
+  "ask_specifics": {
+    "1": {
+      "text": "OK. What do I change? Please tell me one thing.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "OK, I want to fix them. Which part is weak? The text or the pictures?",
+      "features": [
+        "positive_agreement",
+        "checks_guess"
+      ]
+    },
+    "3": {
+      "text": "Fair enough. Could you tell me which slides are weakest, and why? Then I can fix the right things.",
+      "features": [
+        "positive_agreement",
+        "indirect_request",
+        "purpose_clause"
+      ]
+    },
+    "4": {
+      "text": "Fair enough, I'd rather hear it now than on Friday. Could you point me to the weakest slides and what's missing? That way I won't waste time on the wrong things.",
+      "features": [
+        "face_saving",
+        "natural_idiom",
+        "indirect_request",
+        "purpose_clause"
+      ]
+    }
+  },
+  "about_me": {
+    "1": {
+      "text": "Now I work in sales. Before, I worked in a shop. Next, I want to be a team leader.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "I work in sales now. Before that, I worked in a shop for three years. Next, I want to lead a team.",
+      "features": [
+        "duration",
+        "adds_detail"
+      ]
+    },
+    "3": {
+      "text": "I'm in sales at the moment, mostly with small business clients. Before that, I spent three years in retail, which taught me to read customers. Now I'm ready to lead a team.",
+      "features": [
+        "adds_detail",
+        "explains_effect"
+      ]
+    },
+    "4": {
+      "text": "I'm currently in sales, looking after small business clients. Before that, three years in retail taught me how to read people quickly. Now I'm looking to step up and lead a team, which is what drew me to this role.",
+      "features": [
+        "natural_idiom",
+        "explains_effect",
+        "adds_development"
+      ]
+    }
+  },
+  "weakness": {
+    "1": {
+      "text": "I sometimes do too much work alone. Now I ask my team for help early.",
+      "features": [
+        "basic_statement",
+        "offers_own_action"
+      ]
+    },
+    "2": {
+      "text": "I sometimes try to do everything myself. Now I'm learning to ask for help earlier.",
+      "features": [
+        "basic_statement",
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "I tend to take on too much myself. I've started sharing tasks earlier in a project, and it's made deadlines much less stressful.",
+      "features": [
+        "hedge",
+        "offers_own_action",
+        "impact_statement"
+      ]
+    },
+    "4": {
+      "text": "I've a habit of taking too much on myself. I've been working on it by delegating earlier and checking in with the team, which has made a real difference to our deadlines.",
+      "features": [
+        "hedge",
+        "natural_idiom",
+        "offers_own_action",
+        "impact_statement"
+      ]
+    }
   }
 }

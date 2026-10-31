@@ -939,5 +939,210 @@
         "affixed_verbs"
       ]
     }
+  },
+  "raise_order": {
+    "1": {
+      "text": "Maaf. Stik ini well-done. Dia pesan medium-rare.",
+      "features": [
+        "polite_opener",
+        "precise_detail"
+      ]
+    },
+    "2": {
+      "text": "Maaf, encik. Rasanya stik ini well-done, tapi dia pesan medium-rare.",
+      "features": [
+        "polite_opener",
+        "hedge",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "Maaf mengganggu. Rasanya ada salah faham: yang ini well-done, sedangkan dia pesan medium-rare. Boleh tukar?",
+      "features": [
+        "apology_opener",
+        "face_saving",
+        "possibility_question",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Maaf menyusahkan, encik. Nampaknya stik ini dimasak well-done, sedangkan dia memesan medium-rare. Bolehkah ia dimasak semula?",
+      "features": [
+        "apology_opener",
+        "face_saving",
+        "indirect_request",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "thank_waiter": {
+    "1": {
+      "text": "Terima kasih banyak. Sekarang sempurna.",
+      "features": [
+        "appreciation_verb"
+      ]
+    },
+    "2": {
+      "text": "Terima kasih sebab tukar dengan cepat. Sekarang sempurna.",
+      "features": [
+        "reason_phrase",
+        "appreciation_verb"
+      ]
+    },
+    "3": {
+      "text": "Terima kasih banyak kerana menyelesaikannya dengan cepat; masakannya tepat sekali. Malam dia jadi gembira semula.",
+      "features": [
+        "reason_phrase",
+        "specific_praise",
+        "impact_statement",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Terima kasih kerana menanganinya dengan pantas dan penuh budi bahasa; masakannya memang tepat. Ia telah menyelamatkan malam kami.",
+      "features": [
+        "reason_phrase",
+        "specific_praise",
+        "natural_idiom",
+        "impact_statement",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "propose_split": {
+    "1": {
+      "text": "Saya nak tolong. Awak buat kajian. Saya buat slaid, dan kita cakap sama-sama. Okey?",
+      "features": [
+        "basic_request",
+        "offers_own_action"
+      ]
+    },
+    "2": {
+      "text": "Saya pun nak buat bahagian saya. Apa kata awak buat kajian, saya buat slaid? Kita dua-dua bentang.",
+      "features": [
+        "gives_reason",
+        "possibility_question",
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "Saya tahu awak mahu ia sempurna, saya pun sama. Bagaimana kalau awak ketuai kajian, saya sediakan slaid, dan kita bentangkan separuh setiap seorang?",
+      "features": [
+        "shows_empathy",
+        "possibility_question",
+        "offers_own_action",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Jelas awak mahu hasilnya tepat, dan saya juga begitu. Apa kata awak menerajui kajian, saya menguruskan slaid, dan kita membahagikan pembentangan? Dengan itu, kita berdua dinilai secara adil.",
+      "features": [
+        "shows_empathy",
+        "possibility_question",
+        "explains_effect",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "ask_specifics": {
+    "1": {
+      "text": "Okey. Saya tukar apa? Tolong cakap satu benda.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Okey, saya nak betulkan. Bahagian mana yang lemah? Ayat atau gambar?",
+      "features": [
+        "positive_agreement",
+        "checks_guess"
+      ]
+    },
+    "3": {
+      "text": "Betul juga. Boleh awak beritahu slaid mana yang paling lemah, dan kenapa? Barulah saya boleh betulkan perkara yang betul.",
+      "features": [
+        "positive_agreement",
+        "indirect_request",
+        "purpose_clause",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Adil juga, lebih baik saya dengar sekarang daripada hari Jumaat. Boleh tunjukkan slaid yang paling lemah dan apa yang kurang? Dengan itu, saya tidak membuang masa membetulkan perkara yang salah.",
+      "features": [
+        "face_saving",
+        "natural_idiom",
+        "indirect_request",
+        "purpose_clause",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "about_me": {
+    "1": {
+      "text": "Sekarang saya kerja dalam jualan. Dulu saya kerja di kedai. Nanti saya nak jadi ketua pasukan.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Sekarang saya kerja dalam jualan. Sebelum itu, saya kerja di kedai selama tiga tahun. Lepas ini, saya nak ketuai satu pasukan.",
+      "features": [
+        "duration",
+        "adds_detail"
+      ]
+    },
+    "3": {
+      "text": "Buat masa ini saya dalam bidang jualan, kebanyakannya dengan pelanggan perniagaan kecil. Sebelum itu, tiga tahun dalam peruncitan mengajar saya memahami pelanggan. Kini saya bersedia untuk mengetuai pasukan.",
+      "features": [
+        "adds_detail",
+        "explains_effect",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Kini saya bertugas dalam jualan, menguruskan pelanggan perniagaan kecil. Sebelum itu, tiga tahun dalam peruncitan melatih saya membaca keperluan orang dengan cepat. Sekarang saya ingin melangkah setapak lagi dan mengetuai pasukan, dan itulah yang menarik saya kepada jawatan ini.",
+      "features": [
+        "natural_idiom",
+        "explains_effect",
+        "adds_development",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "weakness": {
+    "1": {
+      "text": "Kadang-kadang saya buat terlalu banyak kerja seorang diri. Sekarang saya minta tolong pasukan lebih awal.",
+      "features": [
+        "basic_statement",
+        "offers_own_action"
+      ]
+    },
+    "2": {
+      "text": "Kadang-kadang saya cuba buat semua sendiri. Sekarang saya cuba minta tolong lebih awal.",
+      "features": [
+        "basic_statement",
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "Saya cenderung memikul terlalu banyak tugas sendiri. Saya mula membahagikan tugas lebih awal dalam projek, dan tarikh akhir kini kurang menekan.",
+      "features": [
+        "hedge",
+        "offers_own_action",
+        "impact_statement",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Saya mempunyai tabiat memikul terlalu banyak tugas sendiri. Saya memperbaikinya dengan mengagihkan kerja lebih awal dan berhubung dengan pasukan secara berkala, dan kesannya amat ketara pada pengurusan tarikh akhir.",
+      "features": [
+        "hedge",
+        "natural_idiom",
+        "offers_own_action",
+        "impact_statement",
+        "affixed_verbs"
+      ]
+    }
   }
 }
