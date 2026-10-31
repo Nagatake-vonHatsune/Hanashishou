@@ -1,0 +1,89 @@
+{
+  "tut_greet": {
+    "1": {
+      "text": "こんにちは。はじめまして。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "こんにちは！はじめまして。今日から始めました。",
+      "features": [
+        "polite_form",
+        "adds_detail"
+      ]
+    },
+    "3": {
+      "text": "はじめまして！Hanashishouを使い始めたばかりです。よろしくお願いします。",
+      "features": [
+        "polite_form",
+        "natural_idiom"
+      ]
+    },
+    "4": {
+      "text": "はじめまして。使い始めたばかりですので、ご案内を楽しみにしております。どうぞよろしくお願いいたします。",
+      "features": [
+        "humble_keigo",
+        "linked_clauses"
+      ]
+    }
+  },
+  "tut_ask_back": {
+    "1": {
+      "text": "お元気ですか。",
+      "features": [
+        "asks_back"
+      ]
+    },
+    "2": {
+      "text": "先生になって、どのくらいですか。",
+      "features": [
+        "asks_back",
+        "duration"
+      ]
+    },
+    "3": {
+      "text": "教えることの、どんなところが好きですか。",
+      "features": [
+        "asks_back",
+        "polite_form"
+      ]
+    },
+    "4": {
+      "text": "差し支えなければ、教えることのどんなところに魅力を感じていらっしゃるか、伺ってもよろしいですか。",
+      "features": [
+        "asks_back",
+        "cushion_word",
+        "humble_keigo"
+      ]
+    }
+  },
+  "tut_thanks": {
+    "1": {
+      "text": "ありがとうございました。よくわかりました。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "ありがとうございました！とても役に立ちました。",
+      "features": [
+        "intensifier"
+      ]
+    },
+    "3": {
+      "text": "ありがとうございます。とてもわかりやすくて、本番のシーンをやる準備ができました。",
+      "features": [
+        "impact_statement",
+        "linked_clauses"
+      ]
+    },
+    "4": {
+      "text": "わかりやすいご案内を、ありがとうございました。おかげさまで、実際のシーンに挑戦する準備が整いました。",
+      "features": [
+        "humble_keigo",
+        "impact_statement"
+      ]
+    }
+  }
+}

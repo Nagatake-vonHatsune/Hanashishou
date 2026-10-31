@@ -24,7 +24,10 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `error.load` | Hanashishou could not load its content. Connect to the internet once, then reload. | Hanashishou のコンテンツを読み込めませんでした。一度インターネットに接続して、再読み込みしてください。 | Hanashishou's content could not be loaded. Please connect to the internet once and reload. | Hanashishou tidak dapat memuatkan kandungannya. Sambung ke internet sekali, kemudian muat semula. |
 | `error.notFound` | That episode could not be found. | そのエピソードが見つかりませんでした。 |  | Episod itu tidak dijumpai. |
 | `home.continue` | Continue | 続きから |  | Teruskan |
-| `home.start` | Start your first episode | 最初のエピソードを始める |  | Mulakan episod pertama anda |
+| `home.start` | Try this scene | このシーンをやってみる |  | Cuba babak ini |
+| `home.tutorial` | New here? Start with the tutorial | はじめての方は、まずチュートリアルへ | If it is your first time, go to the tutorial first | Baru di sini? Mula dengan tutorial |
+| `home.tutorial.sub` | About 6 minutes: how every part of Hanashishou works | 約6分：Hanashishouの使い方をひととおり体験できます | About 6 minutes: you can experience how to use Hanashishou from start to finish | Kira-kira 6 minit: cara setiap bahagian Hanashishou berfungsi |
+| `home.tutorial.again` | How to play (tutorial) | 遊び方（チュートリアル） |  | Cara bermain (tutorial) |
 | `home.browse` | Browse | エピソード一覧 |  | Semak imbas |
 | `home.random` | Random scene | ランダムなシーン |  | Babak rawak |
 | `home.vocab` | Vocabulary | 単語 |  | Perbendaharaan kata |
@@ -1053,6 +1056,37 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `predict.mediator.why` | When people want different things, the most helpful role is to listen, sum up, and find one plan with something for each person. | みんなの希望がばらばらなとき、いちばん役に立つのは、聞いて、まとめて、全員の希望が少しずつ入った案を見つけることです。 | When everyone's wishes differ, the most useful thing is to listen, summarise, and find a plan with a little of everyone's wishes. | Apabila orang mahu perkara yang berbeza, peranan paling berguna ialah mendengar, merumuskan, dan mencari satu rancangan yang ada sesuatu untuk setiap orang. |
 | `game.family_plan.hint` | The plan step by step, then check with everyone. | 案を順番に言って、最後にみんなに確認。 | Say the plan in order, and finally check with everyone. | Rancangan langkah demi langkah, kemudian semak dengan semua. |
 
+## tutorial
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `vocab.favourite.meaning` | The one you like best. | いちばん好きな。 | Most liked. | Paling disukai; kegemaran. |
+| `vocab.helpful.meaning` | Useful; making something easier. | 役に立つ、助かる。 | Useful; helps. | Berguna; membantu. |
+| `vocab.pleasure.meaning` | A polite word for something nice, as in "It's a pleasure to meet you." | 喜び。「お会いできてうれしいです」のていねいな言い方に使う。 | Joy. Used in the polite way of saying "I am happy to meet you." | Kegembiraan; digunakan dalam ucapan sopan "It's a pleasure to meet you." |
+| `vocab.curious.meaning` | Wanting to know or learn about something. | 知りたいと思っている、興味がある。 | Wanting to know; interested. | Ingin tahu. |
+| `vocab.jump into.meaning` | To start something quickly and with energy. | （物事に）勢いよく取りかかる。 | To get started on something energetically. | Terus mula melakukan sesuatu dengan bersemangat. |
+| `pack.title` | Start here | はじめに | Introduction | Mula di sini |
+| `pack.blurb` | A short, guided tour of how Hanashishou works. | Hanashishouの使い方を、短く案内します。 | A short guide to how to use Hanashishou. | Lawatan ringkas tentang cara Hanashishou berfungsi. |
+| `chapter.getting-started.title` | Getting started | 使い方 | How to use | Langkah pertama |
+| `episode.how_to_play.title` | How to play | 遊び方 | How to play | Cara bermain |
+| `episode.how_to_play.blurb` | Meet the Master and try every part of a scene: choices, speaking aloud, the notepad, a memory check, a minigame and the Evaluator. | 師匠に会って、シーンのすべての部分を試します。選択肢、声に出す練習、メモ帳、記憶チェック、ミニゲーム、評価画面です。 | Meet the Master and try every part of a scene: choices, practice saying things aloud, the notepad, a memory check, a minigame, and the evaluation screen. | Kenali Sifu dan cuba setiap bahagian babak: pilihan, sebut dengan kuat, buku nota, semakan ingatan, permainan mini dan penilai. |
+| `scene.t1_chat.title` | Say hello | あいさつ | Greeting | Beri salam |
+| `scene.t2_tools.title` | The tools | 道具 | Tools | Alatan |
+| `explain.tut_welcome` | These explanations appear in your own language. Tap 🦁 Why? whenever you see it: it explains culture, grammar or why a line works. | この説明は、あなたの言語で表示されます。「🦁 なぜ？」が出たら、いつでもタップしてください。文化や文法、そのせりふがうまくいく理由を説明します。 | This explanation is shown in your language. When "🦁 Why?" appears, tap it any time. It explains culture, grammar, and the reason a line works. | Penerangan ini dipaparkan dalam bahasa anda sendiri. Tekan 🦁 Kenapa? bila-bila masa anda nampak: ia menerangkan budaya, tatabahasa atau sebab sesuatu baris berkesan. |
+| `explain.tut_lines` | Other characters' lines are read aloud when you tap 🔊. Tap 🐢 to hear them slowly. If you are on a train or can't use sound, change Audio on the Home screen or in ⚙. | 登場人物のせりふは、🔊をタップすると読み上げられます。🐢をタップすると、ゆっくり聞けます。電車の中など音が使えないときは、ホーム画面か⚙の「音声」を変えてください。 | Characters' lines are read aloud when you tap 🔊. Tap 🐢 to listen slowly. When you cannot use sound, such as on a train, change "Audio" on the Home screen or in ⚙. | Baris watak lain dibacakan apabila anda tekan 🔊. Tekan 🐢 untuk mendengar dengan perlahan. Jika anda dalam kereta api atau tidak boleh guna bunyi, tukar Audio di skrin utama atau dalam ⚙. |
+| `explain.tut_tone` | Every choice shows a tone label (warm, neutral, blunt). Blunt lines are allowed, but the other person reacts, just like in real life. | 選択肢には、それぞれトーンの表示（warm、neutral、blunt）があります。bluntなせりふも選べますが、現実と同じように相手は反応します。 | Each choice has a tone label (warm, neutral, blunt). You can choose blunt lines too, but just like in reality, the other person reacts. | Setiap pilihan ada label nada (warm, neutral, blunt). Baris blunt dibenarkan, tetapi orang lain akan bertindak balas, sama seperti dalam kehidupan sebenar. |
+| `explain.tut_choices` | Choices come at different levels. When you see "Say it out loud", say the line, then rate yourself (Smooth, Hesitated or Skipped). Nobody records you; your honest rating helps the app find your level. | 選択肢にはいろいろなレベルがあります。「声に出して言おう」と出たら、せりふを声に出して言い、そのあと自分で評価します（スムーズ、詰まった、スキップ）。録音はされません。正直な評価が、あなたのレベルを見つける助けになります。 | Choices come in various levels. When "Say it out loud" appears, say the line aloud, then rate yourself (Smooth, Got stuck, Skip). Nothing is recorded. An honest rating helps find your level. | Pilihan datang dalam tahap yang berbeza. Apabila anda nampak "Sebut dengan kuat", sebut baris itu, kemudian nilai diri sendiri (Lancar, Tersekat atau Langkau). Tiada siapa merakam anda; penilaian jujur membantu aplikasi mencari tahap anda. |
+| `explain.tut_notepad` | Important details (names, times, numbers) are saved in the 📝 notepad at the top. Later the app may ask you to remember them. | 大事な情報（名前、時間、数字）は、上の📝メモ帳に保存されます。あとで、思い出すように聞かれることがあります。 | Important information (names, times, numbers) is saved in the 📝 notepad at the top. Later you may be asked to recall it. | Butiran penting (nama, masa, nombor) disimpan dalam buku nota 📝 di atas. Nanti aplikasi mungkin minta anda mengingatnya. |
+| `explain.tut_loop` | This is a loop. If your answer doesn't do the job, the other person asks again, so you can try another line. Choose a line that works to move on. | これはループです。答えがうまくいかないと相手がもう一度聞くので、別のせりふを試せます。うまくいくせりふを選ぶと、先に進みます。 | This is a loop. If the answer does not work, the other person asks again, so you can try another line. When you choose a line that works, you move ahead. | Ini ialah gelung. Jika jawapan anda tidak berkesan, orang itu akan bertanya lagi, jadi anda boleh cuba baris lain. Pilih baris yang berkesan untuk teruskan. |
+| `explain.tut_recall` | Memory checks use what you heard earlier. If you forget, open the 📝 notepad. In ⚙ you can switch the notepad to Recall mode for a harder challenge, or turn it off. | 記憶チェックでは、前に聞いたことを使います。忘れたら📝メモ帳を開いてください。⚙でメモ帳を「思い出す」モードにすると難しくなります。オフにもできます。 | In memory checks, you use what you heard before. If you forget, open the 📝 notepad. In ⚙, putting the notepad into "recall" mode makes it harder. It can also be turned off. | Semakan ingatan guna apa yang anda dengar tadi. Jika lupa, buka buku nota 📝. Dalam ⚙ anda boleh tukar buku nota ke mod Ingat untuk cabaran lebih sukar, atau matikannya. |
+| `explain.tut_games` | Minigames practise a useful sentence: build it word by word, fit phrases into the right order, or pick the right word. Mistakes are fine; the game shows the answer. | ミニゲームでは、役に立つ文を練習します。言葉を一つずつ並べたり、フレーズを正しい順番に入れたり、正しい言葉を選んだりします。間違えても大丈夫。答えが表示されます。 | In minigames you practise useful sentences. You line up words one at a time, put phrases in the right order, or choose the right word. It is OK to make mistakes. The answer is shown. | Permainan mini melatih ayat yang berguna: bina perkataan demi perkataan, susun frasa ikut urutan yang betul, atau pilih perkataan yang betul. Salah tidak apa; permainan akan tunjuk jawapan. |
+| `explain.tut_options` | ⚙ lets you turn help and explanations on or off, add a timer, change the notepad mode and Audio. Aa changes the text size. End and evaluate finishes the scene early and shows your results. | ⚙では、ヒントや説明のオン・オフ、タイマー、メモ帳のモード、音声を変えられます。Aaで文字の大きさを変えます。「終了」を押すと、シーンを早く終わらせて結果を見られます。 | In ⚙ you can switch hints and explanations on or off, and change the timer, the notepad mode, and audio. Aa changes the text size. Pressing "End" ends the scene early and you can see the results. | ⚙ membolehkan anda hidupkan atau matikan bantuan dan penerangan, tambah pemasa, tukar mod buku nota dan Audio. Aa menukar saiz teks. Tamat menamatkan babak lebih awal dan memaparkan keputusan anda. |
+| `explain.tut_home` | Words you meet in scenes go into your Vocabulary deck for short daily reviews. Frameworks collects the sentence patterns you have learnt. My Level shows how you are improving. You can back up your progress in Settings. | シーンで出会った単語は、単語カードに入り、毎日少しずつ復習できます。「フレームワーク」には、覚えた文の型が集まります。「マイレベル」では上達の様子が見られます。進み具合は「設定」でバックアップできます。 | Words you meet in scenes go into the word cards, and you can review a little every day. "Frameworks" gathers the sentence patterns you learnt. In "My Level" you can see how you are improving. Your progress can be backed up in "Settings". | Perkataan yang anda jumpa dalam babak masuk ke dek Kosa Kata untuk ulang kaji harian yang singkat. Kerangka ayat mengumpul pola ayat yang telah anda pelajari. Tahap Saya menunjukkan kemajuan anda. Anda boleh sandarkan kemajuan dalam Tetapan. |
+| `predict.tut_predict.why` | Hanashishou is about speaking: each scene is a short conversation you play through, with help when you need it. | Hanashishouは話す練習のためのアプリです。どのシーンも、必要なときに助けがある短い会話です。 | Hanashishou is an app for speaking practice. Every scene is a short conversation with help when you need it. | Hanashishou ialah tentang bertutur: setiap babak ialah perbualan pendek yang anda mainkan, dengan bantuan apabila perlu. |
+| `note.tea` | Favourite tea | 好きなお茶 | Favourite tea | Teh kegemaran |
+| `note.tea.why` | The Master's favourite tea. You will be asked about it in the next scene. | 師匠の好きなお茶です。次のシーンで聞かれます。 | It is the Master's favourite tea. You will be asked in the next scene. | Teh kegemaran Sifu. Anda akan ditanya tentangnya dalam babak seterusnya. |
+| `game.tut_builder_front.hint` | I + am + ready + to + practise! | I + am + ready + to + practise!（準備ができた） | I + am + ready + to + practise! (ready) | I + am + ready + to + practise! (sudah sedia) |
+
 # Learning Japanese
 
 Localised to Japan (station exits, ramen shop, Japanese office, マンション, 内科 and 薬局, phone-number readings).
@@ -1814,6 +1848,47 @@ Model sentences by band (Japanese):
 | `combine_plans` | 18時に夕食。それから屋上でデザート。それから歌。 | 18時に夕食を食べて、それから屋上でデザート、そのあとで歌うのはどうですか。 | 全部合わせたらどうかな？18時にちゃんとした夕食、屋上で手持ち花火をしながらデザート、最後にみんなで歌う。それでいい？ | つまり、アズーラはきちんとしたい、ジンクスはわくわくしたい、ミクはみんなで一緒にいたい、ということですよね。18時にきちんと夕食をとって、屋上でデザートと手持ち花火、最後に歌で締めるのはどうでしょう。みんな、それでいいですか。 |
 | `take_turns` | ジンクスが先、それからアズーラ。 | ジンクスが最初の一本、アズーラが最後の一本をつけるのはどう？ | 交代でやったらどうかな？ジンクスが始まりで、アズーラが最後の大きいフィナーレ。 | 交代でつけるのはどうでしょう。専門家のジンクスがオープニングを飾って、アズーラにはフィナーレをお願いする。結局、それがいちばん大事な一本ですから。 |
 
+## ja: tutorial
+
+Stories: `content/packs/tutorial/targets/ja/story/how_to_play.ink`
+
+| Key | English | Bahasa Melayu |
+|---|---|---|
+| `vocab.はじめまして.meaning` | "Nice to meet you": said the first time you meet someone. | "Selamat berkenalan": diucapkan kali pertama berjumpa seseorang. |
+| `vocab.お茶.meaning` | Tea (the polite word, with お). | Teh (perkataan sopan, dengan お). |
+| `vocab.楽しみ.meaning` | Something you look forward to; 〜を楽しみにしている = to look forward to. | Sesuatu yang dinanti-nantikan; 〜を楽しみにしている = tidak sabar menanti. |
+| `vocab.差し支えなければ.meaning` | "If you don't mind": a polite cushion before a personal question. | "Jika tidak keberatan": pelapik sopan sebelum soalan peribadi. |
+| `vocab.準備.meaning` | Preparation; 準備ができる = to be ready. | Persediaan; 準備ができる = sudah bersedia. |
+| `pack.title` | Start here | Mula di sini |
+| `pack.blurb` | A short, guided tour of how Hanashishou works. | Lawatan ringkas tentang cara Hanashishou berfungsi. |
+| `chapter.getting-started.title` | Getting started | Langkah pertama |
+| `episode.how_to_play.title` | How to play | Cara bermain |
+| `episode.how_to_play.blurb` | Meet the Master and try every part of a scene: choices, speaking aloud, the notepad, a memory check, a minigame and the Evaluator. | Kenali Sifu dan cuba setiap bahagian babak: pilihan, sebut dengan kuat, buku nota, semakan ingatan, permainan mini dan penilai. |
+| `scene.t1_chat.title` | Say hello | Beri salam |
+| `scene.t2_tools.title` | The tools | Alatan |
+| `explain.tut_welcome` | These explanations appear in your own language. Tap 🦁 Why? whenever you see it: it explains culture, grammar or why a line works. | Penerangan ini dipaparkan dalam bahasa anda sendiri. Tekan 🦁 Kenapa? bila-bila masa anda nampak: ia menerangkan budaya, tatabahasa atau sebab sesuatu baris berkesan. |
+| `explain.tut_lines` | Other characters' lines are read aloud when you tap 🔊. Tap 🐢 to hear them slowly. If you are on a train or can't use sound, change Audio on the Home screen or in ⚙. | Baris watak lain dibacakan apabila anda tekan 🔊. Tekan 🐢 untuk mendengar dengan perlahan. Jika anda dalam kereta api atau tidak boleh guna bunyi, tukar Audio di skrin utama atau dalam ⚙. |
+| `explain.tut_tone` | Every choice shows a tone label (warm, neutral, blunt). Blunt lines are allowed, but the other person reacts, just like in real life. | Setiap pilihan ada label nada (warm, neutral, blunt). Baris blunt dibenarkan, tetapi orang lain akan bertindak balas, sama seperti dalam kehidupan sebenar. |
+| `explain.tut_choices` | Choices come at different levels. When you see "Say it out loud", say the line, then rate yourself (Smooth, Hesitated or Skipped). Nobody records you; your honest rating helps the app find your level. | Pilihan datang dalam tahap yang berbeza. Apabila anda nampak "Sebut dengan kuat", sebut baris itu, kemudian nilai diri sendiri (Lancar, Tersekat atau Langkau). Tiada siapa merakam anda; penilaian jujur membantu aplikasi mencari tahap anda. |
+| `explain.tut_notepad` | Important details (names, times, numbers) are saved in the 📝 notepad at the top. Later the app may ask you to remember them. | Butiran penting (nama, masa, nombor) disimpan dalam buku nota 📝 di atas. Nanti aplikasi mungkin minta anda mengingatnya. |
+| `explain.tut_loop` | This is a loop. If your answer doesn't do the job, the other person asks again, so you can try another line. Choose a line that works to move on. | Ini ialah gelung. Jika jawapan anda tidak berkesan, orang itu akan bertanya lagi, jadi anda boleh cuba baris lain. Pilih baris yang berkesan untuk teruskan. |
+| `explain.tut_recall` | Memory checks use what you heard earlier. If you forget, open the 📝 notepad. In ⚙ you can switch the notepad to Recall mode for a harder challenge, or turn it off. | Semakan ingatan guna apa yang anda dengar tadi. Jika lupa, buka buku nota 📝. Dalam ⚙ anda boleh tukar buku nota ke mod Ingat untuk cabaran lebih sukar, atau matikannya. |
+| `explain.tut_games` | Minigames practise a useful sentence: build it word by word, fit phrases into the right order, or pick the right word. Mistakes are fine; the game shows the answer. | Permainan mini melatih ayat yang berguna: bina perkataan demi perkataan, susun frasa ikut urutan yang betul, atau pilih perkataan yang betul. Salah tidak apa; permainan akan tunjuk jawapan. |
+| `explain.tut_options` | ⚙ lets you turn help and explanations on or off, add a timer, change the notepad mode and Audio. Aa changes the text size. End and evaluate finishes the scene early and shows your results. | ⚙ membolehkan anda hidupkan atau matikan bantuan dan penerangan, tambah pemasa, tukar mod buku nota dan Audio. Aa menukar saiz teks. Tamat menamatkan babak lebih awal dan memaparkan keputusan anda. |
+| `explain.tut_home` | Words you meet in scenes go into your Vocabulary deck for short daily reviews. Frameworks collects the sentence patterns you have learnt. My Level shows how you are improving. You can back up your progress in Settings. | Perkataan yang anda jumpa dalam babak masuk ke dek Kosa Kata untuk ulang kaji harian yang singkat. Kerangka ayat mengumpul pola ayat yang telah anda pelajari. Tahap Saya menunjukkan kemajuan anda. Anda boleh sandarkan kemajuan dalam Tetapan. |
+| `predict.tut_predict.why` | Hanashishou is about speaking: each scene is a short conversation you play through, with help when you need it. | Hanashishou ialah tentang bertutur: setiap babak ialah perbualan pendek yang anda mainkan, dengan bantuan apabila perlu. |
+| `note.tea` | Favourite tea | Teh kegemaran |
+| `note.tea.why` | The Master's favourite tea. You will be asked about it in the next scene. | Teh kegemaran Sifu. Anda akan ditanya tentangnya dalam babak seterusnya. |
+| `game.tut_builder_front.hint` | 練習 (practice) + を + 始めましょう！ (〜ましょう = "let's") | 練習 (latihan) + を + 始めましょう！ (〜ましょう = "mari") |
+
+Model sentences by band (Japanese):
+
+| Ladder | Band 1 | Band 2 | Band 3 | Band 4 |
+|---|---|---|---|---|
+| `tut_greet` | こんにちは。はじめまして。 | こんにちは！はじめまして。今日から始めました。 | はじめまして！Hanashishouを使い始めたばかりです。よろしくお願いします。 | はじめまして。使い始めたばかりですので、ご案内を楽しみにしております。どうぞよろしくお願いいたします。 |
+| `tut_ask_back` | お元気ですか。 | 先生になって、どのくらいですか。 | 教えることの、どんなところが好きですか。 | 差し支えなければ、教えることのどんなところに魅力を感じていらっしゃるか、伺ってもよろしいですか。 |
+| `tut_thanks` | ありがとうございました。よくわかりました。 | ありがとうございました！とても役に立ちました。 | ありがとうございます。とてもわかりやすくて、本番のシーンをやる準備ができました。 | わかりやすいご案内を、ありがとうございました。おかげさまで、実際のシーンに挑戦する準備が整いました。 |
+
 # Learning Malay
 
 Set in Malaysia. Learner lines are standard Malay following Dewan Bahasa dan Pustaka spelling; other characters use everyday spoken Malay, which the explainers point out. Kamus Dewan / PRPM could not be consulted from the build environment, so every Malay line needs a native check.
@@ -2568,4 +2643,45 @@ Model sentences by band (Malay):
 | `praise_specific` | Syabas, Azula. | Ucapan yang hebat! Bila awak diam sekejap, memang bagus. | Sangat cemerlang. Jeda selepas isi utama awak sangat berkesan. | Sungguh mengagumkan. Jeda selepas isi utama membuatkan mesejnya sampai; seluruh dewan bersama awak. |
 | `combine_plans` | Makan malam pukul 6. Lepas itu pencuci mulut atas bumbung. Lepas itu nyanyi. | Apa kata makan malam pukul 6, lepas itu pencuci mulut atas bumbung, dan nyanyi lepas itu? | Apa kata kita gabungkan semuanya? Makan malam yang teratur pukul 6, pencuci mulut atas bumbung dengan sedikit bunga api tangan, kemudian semua menyanyi. Setuju? | Jadi, Azula mahu semuanya teratur, Jinx mahu sesuatu yang seronok, dan Miku mahu kita semua bersama. Bagaimana kalau kita makan malam dengan teratur pukul 6, naik ke bumbung untuk pencuci mulut dan bunga api tangan, kemudian tutup dengan nyanyian? Semua setuju? |
 | `take_turns` | Jinx dulu, lepas itu Azula. | Jinx, awak pasang yang pertama, dan Azula, awak pasang yang terakhir? | Apa kata bergilir-gilir? Jinx mulakan pertunjukan, dan Azula nyalakan yang terakhir, yang paling besar. | Bagaimana kalau kamu bergilir-gilir? Jinx membuka pertunjukan kerana dia pakar, dan Azula mendapat bahagian penutup, yang sebenarnya paling penting. |
+
+## ms: tutorial
+
+Stories: `content/packs/tutorial/targets/ms/story/how_to_play.ink`
+
+| Key | English | 日本語 | JA → EN |
+|---|---|---|---|
+| `vocab.sifu.meaning` | Master or teacher (from Cantonese); used in Malaysia for an expert or a teacher you respect. | 師匠、先生（広東語から）。マレーシアでは、尊敬する専門家や先生のことを言います。 | Master, teacher (from Cantonese). In Malaysia it means a respected expert or teacher. |
+| `vocab.kegemaran.meaning` | Favourite (what you like best). | いちばん好きなもの、お気に入り。 | The most liked thing, a favourite. |
+| `vocab.tidak sabar.meaning` | Can't wait; really looking forward to something. | 待ちきれない、とても楽しみにしている。 | Cannot wait; looking forward to it very much. |
+| `vocab.ingin tahu.meaning` | Curious; wanting to know. | 知りたい、興味がある。 | Want to know; interested. |
+| `vocab.bersedia.meaning` | To be ready or prepared (standard form of "sedia"). | 準備ができている（「sedia」の標準形）。 | To be ready (the standard form of "sedia"). |
+| `pack.title` | Start here | はじめに | Introduction |
+| `pack.blurb` | A short, guided tour of how Hanashishou works. | Hanashishouの使い方を、短く案内します。 | A short guide to how to use Hanashishou. |
+| `chapter.getting-started.title` | Getting started | 使い方 | How to use |
+| `episode.how_to_play.title` | How to play | 遊び方 | How to play |
+| `episode.how_to_play.blurb` | Meet the Master and try every part of a scene: choices, speaking aloud, the notepad, a memory check, a minigame and the Evaluator. | 師匠に会って、シーンのすべての部分を試します。選択肢、声に出す練習、メモ帳、記憶チェック、ミニゲーム、評価画面です。 | Meet the Master and try every part of a scene: choices, practice saying things aloud, the notepad, a memory check, a minigame, and the evaluation screen. |
+| `scene.t1_chat.title` | Say hello | あいさつ | Greeting |
+| `scene.t2_tools.title` | The tools | 道具 | Tools |
+| `explain.tut_welcome` | These explanations appear in your own language. Tap 🦁 Why? whenever you see it: it explains culture, grammar or why a line works. | この説明は、あなたの言語で表示されます。「🦁 なぜ？」が出たら、いつでもタップしてください。文化や文法、そのせりふがうまくいく理由を説明します。 | This explanation is shown in your language. When "🦁 Why?" appears, tap it any time. It explains culture, grammar, and the reason a line works. |
+| `explain.tut_lines` | Other characters' lines are read aloud when you tap 🔊. Tap 🐢 to hear them slowly. If you are on a train or can't use sound, change Audio on the Home screen or in ⚙. | 登場人物のせりふは、🔊をタップすると読み上げられます。🐢をタップすると、ゆっくり聞けます。電車の中など音が使えないときは、ホーム画面か⚙の「音声」を変えてください。 | Characters' lines are read aloud when you tap 🔊. Tap 🐢 to listen slowly. When you cannot use sound, such as on a train, change "Audio" on the Home screen or in ⚙. |
+| `explain.tut_tone` | Every choice shows a tone label (warm, neutral, blunt). Blunt lines are allowed, but the other person reacts, just like in real life. | 選択肢には、それぞれトーンの表示（warm、neutral、blunt）があります。bluntなせりふも選べますが、現実と同じように相手は反応します。 | Each choice has a tone label (warm, neutral, blunt). You can choose blunt lines too, but just like in reality, the other person reacts. |
+| `explain.tut_choices` | Choices come at different levels. When you see "Say it out loud", say the line, then rate yourself (Smooth, Hesitated or Skipped). Nobody records you; your honest rating helps the app find your level. | 選択肢にはいろいろなレベルがあります。「声に出して言おう」と出たら、せりふを声に出して言い、そのあと自分で評価します（スムーズ、詰まった、スキップ）。録音はされません。正直な評価が、あなたのレベルを見つける助けになります。 | Choices come in various levels. When "Say it out loud" appears, say the line aloud, then rate yourself (Smooth, Got stuck, Skip). Nothing is recorded. An honest rating helps find your level. |
+| `explain.tut_notepad` | Important details (names, times, numbers) are saved in the 📝 notepad at the top. Later the app may ask you to remember them. | 大事な情報（名前、時間、数字）は、上の📝メモ帳に保存されます。あとで、思い出すように聞かれることがあります。 | Important information (names, times, numbers) is saved in the 📝 notepad at the top. Later you may be asked to recall it. |
+| `explain.tut_loop` | This is a loop. If your answer doesn't do the job, the other person asks again, so you can try another line. Choose a line that works to move on. | これはループです。答えがうまくいかないと相手がもう一度聞くので、別のせりふを試せます。うまくいくせりふを選ぶと、先に進みます。 | This is a loop. If the answer does not work, the other person asks again, so you can try another line. When you choose a line that works, you move ahead. |
+| `explain.tut_recall` | Memory checks use what you heard earlier. If you forget, open the 📝 notepad. In ⚙ you can switch the notepad to Recall mode for a harder challenge, or turn it off. | 記憶チェックでは、前に聞いたことを使います。忘れたら📝メモ帳を開いてください。⚙でメモ帳を「思い出す」モードにすると難しくなります。オフにもできます。 | In memory checks, you use what you heard before. If you forget, open the 📝 notepad. In ⚙, putting the notepad into "recall" mode makes it harder. It can also be turned off. |
+| `explain.tut_games` | Minigames practise a useful sentence: build it word by word, fit phrases into the right order, or pick the right word. Mistakes are fine; the game shows the answer. | ミニゲームでは、役に立つ文を練習します。言葉を一つずつ並べたり、フレーズを正しい順番に入れたり、正しい言葉を選んだりします。間違えても大丈夫。答えが表示されます。 | In minigames you practise useful sentences. You line up words one at a time, put phrases in the right order, or choose the right word. It is OK to make mistakes. The answer is shown. |
+| `explain.tut_options` | ⚙ lets you turn help and explanations on or off, add a timer, change the notepad mode and Audio. Aa changes the text size. End and evaluate finishes the scene early and shows your results. | ⚙では、ヒントや説明のオン・オフ、タイマー、メモ帳のモード、音声を変えられます。Aaで文字の大きさを変えます。「終了」を押すと、シーンを早く終わらせて結果を見られます。 | In ⚙ you can switch hints and explanations on or off, and change the timer, the notepad mode, and audio. Aa changes the text size. Pressing "End" ends the scene early and you can see the results. |
+| `explain.tut_home` | Words you meet in scenes go into your Vocabulary deck for short daily reviews. Frameworks collects the sentence patterns you have learnt. My Level shows how you are improving. You can back up your progress in Settings. | シーンで出会った単語は、単語カードに入り、毎日少しずつ復習できます。「フレームワーク」には、覚えた文の型が集まります。「マイレベル」では上達の様子が見られます。進み具合は「設定」でバックアップできます。 | Words you meet in scenes go into the word cards, and you can review a little every day. "Frameworks" gathers the sentence patterns you learnt. In "My Level" you can see how you are improving. Your progress can be backed up in "Settings". |
+| `predict.tut_predict.why` | Hanashishou is about speaking: each scene is a short conversation you play through, with help when you need it. | Hanashishouは話す練習のためのアプリです。どのシーンも、必要なときに助けがある短い会話です。 | Hanashishou is an app for speaking practice. Every scene is a short conversation with help when you need it. |
+| `note.tea` | Favourite tea | 好きなお茶 | Favourite tea |
+| `note.tea.why` | The Master's favourite tea. You will be asked about it in the next scene. | 師匠の好きなお茶です。次のシーンで聞かれます。 | It is the Master's favourite tea. You will be asked in the next scene. |
+| `game.tut_builder_front.hint` | Saya + sudah + sedia + untuk + cuba! (sedia = ready) | Saya + sudah + sedia + untuk + cuba!（sedia = 準備ができている） | Saya + sudah + sedia + untuk + cuba! (sedia = ready) |
+
+Model sentences by band (Malay):
+
+| Ladder | Band 1 | Band 2 | Band 3 | Band 4 |
+|---|---|---|---|---|
+| `tut_greet` | Helo. Gembira jumpa awak. | Helo! Gembira jumpa awak. Saya baru di sini. | Hai, gembira dapat berkenalan! Saya baru mula menggunakan Hanashishou. | Hai, saya berbesar hati dapat berkenalan. Saya baru bermula, jadi saya tidak sabar untuk mengikuti lawatan ini. |
+| `tut_ask_back` | Apa khabar? | Sudah berapa lama Sifu jadi guru? | Apa yang Sifu paling suka tentang kerja sebagai guru? | Saya ingin tahu: apa yang Sifu paling gemari tentang mengajar, dan sudah berapa lama Sifu melakukannya? |
+| `tut_thanks` | Terima kasih. Saya faham sekarang. | Terima kasih! Sekarang saya tahu cara guna. | Terima kasih banyak. Penerangan itu sangat jelas, dan saya rasa sudah bersedia untuk cuba babak sebenar. | Terima kasih atas pengenalan yang sangat jelas. Saya kini bersedia untuk mencuba babak sebenar. |
 

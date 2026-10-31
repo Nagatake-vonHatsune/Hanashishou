@@ -93,6 +93,9 @@ try {
     console.log(`  ✓ ${packId}/${episodeId} played offline to the Evaluator${actions ? ' (with action list)' : ''}`);
   }
   await page.getByTestId('start-first').waitFor();
+  // A new student sees the tutorial first; the suggested scene is never the tutorial itself.
+  await page.getByTestId('home-tutorial').waitFor();
+  if ((await page.getByTestId('start-first').getAttribute('href'))?.includes('/tutorial/')) throw new Error('Home suggested the tutorial as a random scene');
   const index = await page.evaluate(() => fetch('/content/index.json').then((r) => r.json()));
   const episodes = index.packs.flatMap((p) => p.chapters.flatMap((c) => c.episodes.map((e) => [p.id, e.id])));
   if (episodes.length < 3) throw new Error(`expected 3-4 sample episodes, found ${episodes.length}`);

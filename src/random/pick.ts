@@ -21,10 +21,14 @@ export interface SceneCandidate {
 
 export const SHORT_MAX_MINUTES = 3;
 
+/** The tutorial pack is reached from Home, not from the random picker or suggestions. */
+export const TUTORIAL_PACK = 'tutorial';
+
 export function candidates(index: ContentIndex, f: RandomFilters): SceneCandidate[] {
   const out: SceneCandidate[] = [];
   for (const p of index.packs) {
     if (f.packId !== 'any' && p.id !== f.packId) continue;
+    if (f.packId === 'any' && p.id === TUTORIAL_PACK) continue;
     for (const ep of p.chapters.flatMap((c) => c.episodes)) {
       for (const s of ep.scenes) {
         if (f.length === 'short' && s.minutes > SHORT_MAX_MINUTES) continue;

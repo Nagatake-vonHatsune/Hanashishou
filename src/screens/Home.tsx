@@ -6,15 +6,26 @@ import { Mascot } from '../mascot/Mascot';
 import { dueToday } from '../vocab/quiz';
 import { deckFor } from '../vocab/deck';
 import { OptionRows } from '../app/OptionRows';
-import { currentTarget, update, SUPPORT_LANGS } from '../store';
+import { currentTarget, sceneKey, update, SUPPORT_LANGS } from '../store';
+import { candidates, pickScene, TUTORIAL_PACK, type SceneCandidate } from '../random/pick';
 import type { ContentIndex } from '../content/types';
 
 export function Home() {
   const profile = useProfile();
   const [index, setIndex] = useState<ContentIndex | null>(null);
-  useEffect(() => void loadIndex().then(setIndex), []);
+  const [suggestion, setSuggestion] = useState<SceneCandidate | null>(null);
+  useEffect(() => {
+    void loadIndex().then((idx) => {
+      setIndex(idx);
+      // A fresh suggestion each time Home opens: an unplayed scene near the student's level if there is one.
+      const { band } = profile.level;
+      const near = candidates(idx, { packId: 'any', length: 'any', band });
+      setSuggestion(pickScene(near.length ? near : candidates(idx, { packId: 'any', length: 'any', band: 'any' }), profile.scenes));
+    });
+  }, []);
   const save = profile.save && (profile.save.target ?? 'en') === currentTarget() ? profile.save : null;
-  const firstEpisode = index?.packs.flatMap((p) => p.chapters.flatMap((c) => c.episodes.map((e) => ({ packId: p.id, e }))))[0];
+  const tutorial = index?.packs.find((p) => p.id === TUTORIAL_PACK)?.chapters[0]?.episodes[0];
+  const tutorialDone = !!tutorial && tutorial.scenes.some((s) => profile.scenes[sceneKey(TUTORIAL_PACK, tutorial.id, s.id)]?.completedAt);
   const myDeck = deckFor(profile.vocab);
   const deckSize = Object.keys(myDeck).length;
 
@@ -40,10 +51,18 @@ export function Home() {
             </span>
           </a>
         )}
-        {!save && firstEpisode && (
-          <a class="btn primary wide" href={href.play(firstEpisode.packId, firstEpisode.e.id)} data-testid="start-first">
+        {tutorial && !tutorialDone && (
+          <a class="btn primary wide" href={href.play(TUTORIAL_PACK, tutorial.id)} data-testid="home-tutorial">
+            🎓 {t('home.tutorial')}
+            <span class="sub">{t('home.tutorial.sub')}</span>
+          </a>
+        )}
+        {!save && suggestion && (
+          <a class={`btn wide${tutorial && !tutorialDone ? '' : ' primary'}`} href={href.play(suggestion.packId, suggestion.episodeId, { sceneId: suggestion.sceneId })} data-testid="start-first">
             ▶ {t('home.start')}
-            <span class="sub">{cl(`episode.${firstEpisode.e.id}.title`, firstEpisode.packId)}</span>
+            <span class="sub">
+              {cl(`episode.${suggestion.episodeId}.title`, suggestion.packId)} · {cl(`scene.${suggestion.sceneId}.title`, suggestion.packId)}
+            </span>
           </a>
         )}
         <a class="btn wide" href={href.browse()}>📚 {t('home.browse')}</a>
@@ -54,6 +73,7 @@ export function Home() {
         <a class="btn wide" href={href.frameworks()} data-testid="home-frameworks">🧩 {t('home.frameworks')}</a>
         <a class="btn wide" href={href.level()}>📈 {t('home.level')} <span class="sub">{cl(`band.${profile.level.band}`)}</span></a>
         <a class="btn wide" href={href.settings()}>⚙️ {t('home.settings')}</a>
+        {tutorial && tutorialDone && <a class="btn wide ghost" href={href.play(TUTORIAL_PACK, tutorial.id)}>🎓 {t('home.tutorial.again')}</a>}
       </nav>
       <div class="lang-switch" role="group" aria-label={t('opt.uiLang')}>
         <span class="muted small">{t('home.language')}</span>

@@ -29,4 +29,19 @@ describe('random picker', () => {
     const all = { ...progress, 'b/e2/s3': { plays: 2, lastPlayedAt: 200 } };
     expect(pickScene(list, all)?.sceneId).toBe('s2');
   });
+
+  it('leaves the tutorial out of "any setting" but still finds it by id', () => {
+    const tut = { id: 'tutorial', order: 0, icon: '', chapters: [{ id: 'c', episodes: [{ id: 't', story: 't', minutes: 6, bands: [1, 2, 3, 4] as const, scenes: [
+      { id: 't1', minutes: 3, bands: [1, 2, 3, 4], ladders: [], features: [], games: [] },
+    ] }] }] } as unknown as ContentIndex['packs'][number];
+    const withTut = { ...index, packs: [tut, ...index.packs] };
+    expect(candidates(withTut, { packId: 'any', length: 'any', band: 'any' }).map((c) => c.sceneId)).toEqual(['s1', 's2', 's3']);
+    expect(candidates(withTut, { packId: 'tutorial', length: 'any', band: 'any' }).map((c) => c.sceneId)).toEqual(['t1']);
+  });
+
+  it('varies the pick among unplayed scenes', () => {
+    const list = candidates(index, { packId: 'any', length: 'any', band: 'any' });
+    const picks = new Set([0, 0.4, 0.9].map((r) => pickScene(list, {}, () => r)?.sceneId));
+    expect(picks.size).toBe(3);
+  });
 });

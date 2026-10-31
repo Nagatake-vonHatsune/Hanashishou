@@ -1,0 +1,88 @@
+{
+  "tut_greet": {
+    "1": {
+      "text": "Hello. Nice to meet you.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Hello! Nice to meet you. I'm new here.",
+      "features": [
+        "adds_detail"
+      ]
+    },
+    "3": {
+      "text": "Hi, nice to meet you! I've just started using Hanashishou.",
+      "features": [
+        "natural_idiom",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "Hi, it's a pleasure to meet you. I've just started, so I'm looking forward to the tour.",
+      "features": [
+        "polite_opener",
+        "linked_clauses"
+      ]
+    }
+  },
+  "tut_ask_back": {
+    "1": {
+      "text": "How are you?",
+      "features": [
+        "asks_back"
+      ]
+    },
+    "2": {
+      "text": "How long have you been a teacher?",
+      "features": [
+        "asks_back",
+        "duration"
+      ]
+    },
+    "3": {
+      "text": "What do you enjoy most about teaching?",
+      "features": [
+        "asks_back",
+        "considers_others"
+      ]
+    },
+    "4": {
+      "text": "I'm curious: what do you enjoy most about teaching, and how long have you been doing it?",
+      "features": [
+        "asks_back",
+        "linked_clauses"
+      ]
+    }
+  },
+  "tut_thanks": {
+    "1": {
+      "text": "Thank you. That was helpful.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Thank you! That was really helpful.",
+      "features": [
+        "intensifier"
+      ]
+    },
+    "3": {
+      "text": "Thanks so much. That was really clear, and I feel ready to try a real scene.",
+      "features": [
+        "specific_praise",
+        "impact_statement"
+      ]
+    },
+    "4": {
+      "text": "Thank you, that was a really clear introduction. I feel ready to jump into a real scene now.",
+      "features": [
+        "specific_praise",
+        "impact_statement",
+        "natural_idiom"
+      ]
+    }
+  }
+}

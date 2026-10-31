@@ -1,0 +1,90 @@
+{
+  "tut_greet": {
+    "1": {
+      "text": "Helo. Gembira jumpa awak.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Helo! Gembira jumpa awak. Saya baru di sini.",
+      "features": [
+        "adds_detail"
+      ]
+    },
+    "3": {
+      "text": "Hai, gembira dapat berkenalan! Saya baru mula menggunakan Hanashishou.",
+      "features": [
+        "affixed_verbs",
+        "natural_idiom"
+      ]
+    },
+    "4": {
+      "text": "Hai, saya berbesar hati dapat berkenalan. Saya baru bermula, jadi saya tidak sabar untuk mengikuti lawatan ini.",
+      "features": [
+        "affixed_verbs",
+        "standard_form",
+        "linked_clauses"
+      ]
+    }
+  },
+  "tut_ask_back": {
+    "1": {
+      "text": "Apa khabar?",
+      "features": [
+        "asks_back"
+      ]
+    },
+    "2": {
+      "text": "Sudah berapa lama Sifu jadi guru?",
+      "features": [
+        "asks_back",
+        "duration",
+        "address_term"
+      ]
+    },
+    "3": {
+      "text": "Apa yang Sifu paling suka tentang kerja sebagai guru?",
+      "features": [
+        "asks_back",
+        "address_term"
+      ]
+    },
+    "4": {
+      "text": "Saya ingin tahu: apa yang Sifu paling gemari tentang mengajar, dan sudah berapa lama Sifu melakukannya?",
+      "features": [
+        "asks_back",
+        "affixed_verbs",
+        "linked_clauses"
+      ]
+    }
+  },
+  "tut_thanks": {
+    "1": {
+      "text": "Terima kasih. Saya faham sekarang.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Terima kasih! Sekarang saya tahu cara guna.",
+      "features": [
+        "adds_detail"
+      ]
+    },
+    "3": {
+      "text": "Terima kasih banyak. Penerangan itu sangat jelas, dan saya rasa sudah bersedia untuk cuba babak sebenar.",
+      "features": [
+        "affixed_verbs",
+        "impact_statement"
+      ]
+    },
+    "4": {
+      "text": "Terima kasih atas pengenalan yang sangat jelas. Saya kini bersedia untuk mencuba babak sebenar.",
+      "features": [
+        "standard_form",
+        "impact_statement"
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "tutorial",
+  "order": 0,
+  "icon": "🎓",
+  "characters": {
+    "Master": {
+      "name": "The Master (guide)",
+      "avatar": "🦁"
+    }
+  },
+  "chapters": [
+    {
+      "id": "getting-started",
+      "episodes": [
+        {
+          "id": "how_to_play",
+          "story": "how_to_play",
+          "minutes": 6,
+          "scenes": [
+            {
+              "id": "t1_chat",
+              "minutes": 3
+            },
+            {
+              "id": "t2_tools",
+              "minutes": 3
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

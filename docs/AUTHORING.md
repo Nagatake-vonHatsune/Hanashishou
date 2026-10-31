@@ -24,6 +24,13 @@ content/
 and checks every tag. It fails with a line number when a reference is broken.
 `npm run lang:sync` adds any missing support-language keys as `【JA placeholder】`.
 
+## The tutorial pack
+
+`packs/tutorial/` ("Start here") is the guided first episode. Home offers it to new students until a scene of it is
+finished, then shows a smaller "How to play (tutorial)" link at the bottom of the menu. The Random picker and Home's suggestion skip it. It uses
+every node type once and its explainers (`explain.tut_*`) describe the app, so when a button or label changes in the
+UI, update the tutorial text in all three languages too.
+
 ## Scenes
 
 Each scene is an ink knot named after its `id` in `pack.json`, ending with `-> DONE`.
