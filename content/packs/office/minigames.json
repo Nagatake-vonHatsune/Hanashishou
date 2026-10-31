@@ -243,5 +243,30 @@
       "I'm just going.",
       "Back whenever."
     ]
+  },
+  "town_hall_email": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Thank you for answering my question today.",
+        "role": "opener"
+      },
+      {
+        "text": "I'll let my team know about the pilot",
+        "role": "detail"
+      },
+      {
+        "text": "starting on 1 January.",
+        "role": "time"
+      },
+      {
+        "text": "We look forward to hearing how it goes.",
+        "role": "check"
+      }
+    ],
+    "distractors": [
+      "Why so late?",
+      "Whatever works."
+    ]
   }
 }

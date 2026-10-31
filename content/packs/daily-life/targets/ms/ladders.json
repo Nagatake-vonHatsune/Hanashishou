@@ -1096,5 +1096,108 @@
         "affixed_verbs"
       ]
     }
+  },
+  "propose_move": {
+    "1": {
+      "text": "RM150? Mahal. Boleh saya keluarkan sikit barang?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Oh, maaf. Boleh saya pindah sikit barang ke beg tangan?",
+      "features": [
+        "apology_opener",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Ah, maaf. Boleh saya pindahkan beberapa buku ke beg tangan, bukan bayar caj?",
+      "features": [
+        "apology_opener",
+        "possibility_question",
+        "offers_alternative",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Maaf, saya tersilap anggar. Bolehkah saya memindahkan beberapa buku ke bagasi kabin dan bukannya membayar caj lebihan?",
+      "features": [
+        "face_saving",
+        "softer_modal",
+        "offers_alternative",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "check_weight": {
+    "1": {
+      "text": "Ia 4 kilo. Saya pindah 3 kilo buku. Jadi 7. Okey?",
+      "features": [
+        "precise_detail",
+        "tag_check"
+      ]
+    },
+    "2": {
+      "text": "Sekarang 4 kilo. Kalau saya pindah 3 kilo buku, jadi 7. Okey tak?",
+      "features": [
+        "condition_clause",
+        "tag_check"
+      ]
+    },
+    "3": {
+      "text": "Lebih kurang 4 kilo, jadi kalau saya pindahkan 3 kilo buku, kedua-dua beg tepat pada had. Boleh begitu?",
+      "features": [
+        "condition_clause",
+        "precise_detail",
+        "possibility_question",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Lebih kurang 4 kilo, jadi dengan memindahkan 3 kilo buku, kedua-dua beg tepat pada had. Adakah itu boleh diterima?",
+      "features": [
+        "precise_detail",
+        "condition_clause",
+        "softer_modal",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "ask_gate": {
+    "1": {
+      "text": "Maaf. Penerbangan saya di Pintu 12. Sekarang di mana?",
+      "features": [
+        "polite_opener",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Maaf, penerbangan saya di Pintu 12, tapi pintu sudah tukar. Awak tahu pintu baharu?",
+      "features": [
+        "polite_opener",
+        "adds_detail",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Maaf mengganggu; penerbangan saya sepatutnya dari Pintu 12, tapi skrin kata sudah bertukar. Boleh beritahu ke mana ia dipindahkan?",
+      "features": [
+        "apology_opener",
+        "adds_detail",
+        "indirect_request",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Maaf menyusahkan: penerbangan saya dijadualkan menaiki pesawat di Pintu 12, tetapi pintunya telah bertukar. Adakah anda tahu ke mana ia dipindahkan?",
+      "features": [
+        "apology_opener",
+        "adds_detail",
+        "indirect_request",
+        "softer_modal",
+        "affixed_verbs"
+      ]
+    }
   }
 }

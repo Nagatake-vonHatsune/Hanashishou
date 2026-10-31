@@ -439,5 +439,101 @@
         "precise_noun"
       ]
     }
+  },
+  "describe_pain": {
+    "1": {
+      "text": "My lower back hurts. Three weeks now. It is bad in the evening.",
+      "features": [
+        "basic_statement",
+        "duration"
+      ]
+    },
+    "2": {
+      "text": "My lower back has been hurting for three weeks. It gets worse in the evening, after work.",
+      "features": [
+        "duration",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "I've had a dull ache in my lower back for about three weeks. It's worst in the evenings, after a long day at my desk.",
+      "features": [
+        "precise_noun",
+        "duration",
+        "specifies_time"
+      ]
+    },
+    "4": {
+      "text": "For the past three weeks I've had a dull ache across my lower back; it builds up over the day and peaks in the evening, after hours at my desk.",
+      "features": [
+        "precise_noun",
+        "duration",
+        "adds_development"
+      ]
+    }
+  },
+  "rate_pain": {
+    "1": {
+      "text": "About 5. Walking makes it better.",
+      "features": [
+        "precise_detail",
+        "adds_detail"
+      ]
+    },
+    "2": {
+      "text": "About 5 in the evening. It's better when I walk around.",
+      "features": [
+        "precise_detail",
+        "specifies_time",
+        "adds_detail"
+      ]
+    },
+    "3": {
+      "text": "Around a 5 by the evening, maybe a 2 in the morning. Walking around seems to ease it.",
+      "features": [
+        "precise_detail",
+        "contrast",
+        "hedge"
+      ]
+    },
+    "4": {
+      "text": "I'd say a 5 by the evening, down to a 2 first thing. Getting up and walking around seems to ease it a bit.",
+      "features": [
+        "precise_detail",
+        "contrast",
+        "natural_idiom",
+        "hedge"
+      ]
+    }
+  },
+  "check_exercise": {
+    "1": {
+      "text": "Should it hurt when I do it?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Just to check: 10 times, twice a day. Is it OK if it hurts a little?",
+      "features": [
+        "check_opener",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "So, 10 times, twice a day. Should I feel a stretch, or should I stop if it starts to hurt?",
+      "features": [
+        "full_summary",
+        "offers_options"
+      ]
+    },
+    "4": {
+      "text": "Ten reps, twice a day; got it. Should I be feeling a gentle stretch, or is it a sign to stop if it becomes painful?",
+      "features": [
+        "full_summary",
+        "natural_idiom",
+        "offers_options"
+      ]
+    }
   }
 }

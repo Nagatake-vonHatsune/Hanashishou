@@ -896,5 +896,100 @@
         "humble_keigo"
       ]
     }
+  },
+  "ask_chair": {
+    "1": {
+      "text": "おはようございます。在宅勤務について、質問があります。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "おはようございます。マーケティング部の者です。リモートワークの制度について伺ってもよろしいですか。",
+      "features": [
+        "polite_opener",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "おはようございます。マーケティング部の者です。新しいリモートワーク制度について、もう少し詳しくお聞かせいただけますか。",
+      "features": [
+        "polite_opener",
+        "indirect_request"
+      ]
+    },
+    "4": {
+      "text": "アズーラ会長、ご説明ありがとうございました。マーケティング部の者でございます。リモートワーク制度につきまして、もう少し詳しくお伺いできればと存じます。",
+      "features": [
+        "appreciation_verb",
+        "indirect_request",
+        "softer_modal",
+        "humble_keigo"
+      ]
+    }
+  },
+  "narrow_question": {
+    "1": {
+      "text": "いつ始まりますか。全部のチームですか。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "すみません。いつから始まるのか、全部のチームが対象なのかを知りたいです。",
+      "features": [
+        "apology_opener",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "失礼しました。具体的には、いつから始まるのか、そして全部署が対象なのか一部なのか、という点です。",
+      "features": [
+        "precise_detail",
+        "offers_options"
+      ]
+    },
+    "4": {
+      "text": "ごもっともです。では二点に絞らせていただきます。開始時期と、全社一律での導入か一部の部署のみか、という点でございます。",
+      "features": [
+        "positive_agreement",
+        "natural_idiom",
+        "offers_options",
+        "humble_keigo"
+      ]
+    }
+  },
+  "sum_up_chair": {
+    "1": {
+      "text": "はい、ありがとうございます。1月1日から経理部と情報システム部で、ほかのチームは6月からですね。",
+      "features": [
+        "full_summary",
+        "tag_check"
+      ]
+    },
+    "2": {
+      "text": "はい、ありがとうございます。1月1日に経理部と情報システム部から始まって、うまくいけば6月にほかの部署も、ということですね。",
+      "features": [
+        "full_summary",
+        "condition_clause"
+      ]
+    },
+    "3": {
+      "text": "はい、よくわかりました。確認させてください。1月1日から経理部と情報システム部で試行し、結果がよければ6月からほかの部署にも導入される、ということですね。",
+      "features": [
+        "check_opener",
+        "full_summary",
+        "condition_clause"
+      ]
+    },
+    "4": {
+      "text": "ありがとうございます。要約いたしますと、1月1日より経理部と情報システム部で試行し、成果が確認できれば6月に全社展開される、という理解でよろしいでしょうか。",
+      "features": [
+        "check_opener",
+        "phrasal_verb",
+        "condition_clause",
+        "humble_keigo"
+      ]
+    }
   }
 }

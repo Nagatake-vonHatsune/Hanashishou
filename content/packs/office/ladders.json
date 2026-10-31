@@ -870,5 +870,97 @@
         "phrasal_verb"
       ]
     }
+  },
+  "ask_chair": {
+    "1": {
+      "text": "Good morning. I have a question about working from home.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Good morning, Ms Azula. I'm from Marketing. Could I ask about the remote-work policy?",
+      "features": [
+        "polite_opener",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Good morning, Ms Azula. I'm from Marketing. Could you tell us a little more about the new remote-work policy?",
+      "features": [
+        "polite_opener",
+        "indirect_request"
+      ]
+    },
+    "4": {
+      "text": "Good morning, Ms Azula, and thank you for the update. I'm in Marketing; I was wondering if you could say a little more about the remote-work policy.",
+      "features": [
+        "appreciation_verb",
+        "indirect_request",
+        "softer_modal"
+      ]
+    }
+  },
+  "narrow_question": {
+    "1": {
+      "text": "When does it start, and is it for all teams?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Sorry. My question is: when does it start, and is it for every team?",
+      "features": [
+        "apology_opener",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "Of course. Specifically: when does it start, and will it apply to every team or only some?",
+      "features": [
+        "precise_detail",
+        "offers_options"
+      ]
+    },
+    "4": {
+      "text": "Fair enough. Two things, then: when does it take effect, and will it apply across the board or only to certain teams?",
+      "features": [
+        "positive_agreement",
+        "natural_idiom",
+        "offers_options"
+      ]
+    }
+  },
+  "sum_up_chair": {
+    "1": {
+      "text": "Yes, thank you. So, Finance and IT first, from 1 January, and other teams in June?",
+      "features": [
+        "full_summary",
+        "tag_check"
+      ]
+    },
+    "2": {
+      "text": "Yes, thank you. So it starts with Finance and IT on 1 January, and the rest of us join in June if it goes well?",
+      "features": [
+        "full_summary",
+        "condition_clause"
+      ]
+    },
+    "3": {
+      "text": "It did, thank you. Just to confirm: a pilot with Finance and IT from 1 January, and the other teams from June if the pilot goes well.",
+      "features": [
+        "check_opener",
+        "full_summary",
+        "condition_clause"
+      ]
+    },
+    "4": {
+      "text": "It did, thank you. So, to sum up: Finance and IT pilot it from 1 January, and assuming it goes well, it's rolled out to everyone in June.",
+      "features": [
+        "check_opener",
+        "phrasal_verb",
+        "condition_clause"
+      ]
+    }
   }
 }

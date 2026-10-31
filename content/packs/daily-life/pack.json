@@ -50,6 +50,14 @@
     "Stallholder": {
       "name": "Stallholder (night market)",
       "avatar": "🛍️"
+    },
+    "Check-in": {
+      "name": "Check-in counter",
+      "avatar": "🧳"
+    },
+    "Airport staff": {
+      "name": "Airport staff",
+      "avatar": "🛫"
     }
   },
   "chapters": [
@@ -307,6 +315,24 @@
             }
           ],
           "emoji": "🚌"
+        },
+        {
+          "id": "airport_checkin",
+          "story": "airport_checkin",
+          "minutes": 7,
+          "scenes": [
+            {
+              "id": "ac1_the_bag",
+              "minutes": 4,
+              "emoji": "🧳⚖️📚"
+            },
+            {
+              "id": "ac2_the_gate",
+              "minutes": 3,
+              "emoji": "🛫🔀🏃"
+            }
+          ],
+          "emoji": "🧳"
         }
       ]
     }

@@ -1043,5 +1043,102 @@
         "adds_second_point"
       ]
     }
+  },
+  "propose_move": {
+    "1": {
+      "text": "150? That is a lot. Can I take some things out?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Oh, sorry. Could I move some things into my hand luggage instead?",
+      "features": [
+        "apology_opener",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Ah, sorry about that. Would it be OK if I moved a few books into my hand luggage instead of paying?",
+      "features": [
+        "apology_opener",
+        "possibility_question",
+        "offers_alternative"
+      ]
+    },
+    "4": {
+      "text": "Sorry, I misjudged it. Would you mind if I shifted a few books into my carry-on rather than paying the excess?",
+      "features": [
+        "face_saving",
+        "softer_modal",
+        "offers_alternative"
+      ]
+    }
+  },
+  "check_weight": {
+    "1": {
+      "text": "It is 4 kilos. I move 3 kilos of books. Then it is 7. OK?",
+      "features": [
+        "precise_detail",
+        "tag_check"
+      ]
+    },
+    "2": {
+      "text": "It's 4 kilos now. If I move 3 kilos of books, it'll be 7. Is that OK?",
+      "features": [
+        "condition_clause",
+        "tag_check"
+      ]
+    },
+    "3": {
+      "text": "It's about 4 kilos, so if I move 3 kilos of books across, both bags will be right on the limit. Does that work?",
+      "features": [
+        "condition_clause",
+        "precise_detail",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "It's around 4 kilos, so moving the 3 kilos of books puts both bags exactly at the limit. Would that be acceptable?",
+      "features": [
+        "precise_detail",
+        "condition_clause",
+        "softer_modal"
+      ]
+    }
+  },
+  "ask_gate": {
+    "1": {
+      "text": "Excuse me. My flight was at Gate 12. Where is it now?",
+      "features": [
+        "polite_opener",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Excuse me, my flight was at Gate 12, but there's a gate change. Do you know the new gate?",
+      "features": [
+        "polite_opener",
+        "adds_detail",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Sorry to bother you; my flight was meant to leave from Gate 12, but the screen says it's changed. Could you tell me where it's moved to?",
+      "features": [
+        "apology_opener",
+        "adds_detail",
+        "indirect_request"
+      ]
+    },
+    "4": {
+      "text": "Sorry to trouble you: my flight was due to board at Gate 12, but there's been a gate change. Would you happen to know where it's moved to?",
+      "features": [
+        "apology_opener",
+        "adds_detail",
+        "indirect_request",
+        "softer_modal"
+      ]
+    }
   }
 }

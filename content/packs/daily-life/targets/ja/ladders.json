@@ -1074,5 +1074,105 @@
         "humble_keigo"
       ]
     }
+  },
+  "propose_move": {
+    "1": {
+      "text": "6,000円は高いです。少し出してもいいですか。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "すみません。代わりに、少し手荷物に移してもいいですか。",
+      "features": [
+        "apology_opener",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "すみません。料金を払う代わりに、本を何冊か手荷物に移してもよろしいでしょうか。",
+      "features": [
+        "apology_opener",
+        "possibility_question",
+        "offers_alternative"
+      ]
+    },
+    "4": {
+      "text": "申し訳ございません、重さを読み違えておりました。超過料金をお支払いする代わりに、本を何冊か機内持ち込みの荷物に移させていただけますでしょうか。",
+      "features": [
+        "face_saving",
+        "softer_modal",
+        "offers_alternative",
+        "humble_keigo"
+      ]
+    }
+  },
+  "check_weight": {
+    "1": {
+      "text": "4キロです。本を3キロ入れます。7キロです。いいですか。",
+      "features": [
+        "precise_detail",
+        "tag_check"
+      ]
+    },
+    "2": {
+      "text": "今4キロなので、本を3キロ移したら7キロになります。それでいいですか。",
+      "features": [
+        "condition_clause",
+        "tag_check"
+      ]
+    },
+    "3": {
+      "text": "だいたい4キロなので、本を3キロ移せば、どちらもちょうど上限になります。それで大丈夫でしょうか。",
+      "features": [
+        "condition_clause",
+        "precise_detail",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "現在4キロほどですので、本を3キロ移しますと、両方ともちょうど上限に収まります。それでよろしいでしょうか。",
+      "features": [
+        "precise_detail",
+        "condition_clause",
+        "softer_modal",
+        "humble_keigo"
+      ]
+    }
+  },
+  "ask_gate": {
+    "1": {
+      "text": "すみません。12番ゲートの飛行機です。今、どこですか。",
+      "features": [
+        "polite_opener",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "すみません、12番ゲートの便なんですが、ゲートが変わったみたいで。新しいゲートはどこですか。",
+      "features": [
+        "polite_opener",
+        "adds_detail",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "お忙しいところすみません。12番ゲートから出発する予定の便なんですが、ゲート変更と出ていて。どこに変わったか教えていただけますか。",
+      "features": [
+        "apology_opener",
+        "adds_detail",
+        "indirect_request"
+      ]
+    },
+    "4": {
+      "text": "恐れ入ります。12番ゲートから搭乗予定の便なのですが、ゲートが変更になったようでして。変更先をご存じでしたら、教えていただけますでしょうか。",
+      "features": [
+        "apology_opener",
+        "adds_detail",
+        "indirect_request",
+        "softer_modal",
+        "humble_keigo"
+      ]
+    }
   }
 }

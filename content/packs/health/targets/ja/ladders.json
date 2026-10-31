@@ -450,5 +450,104 @@
         "humble_keigo"
       ]
     }
+  },
+  "describe_pain": {
+    "1": {
+      "text": "腰が痛いです。3週間です。夕方が痛いです。",
+      "features": [
+        "basic_statement",
+        "duration"
+      ]
+    },
+    "2": {
+      "text": "3週間前から腰が痛くて、仕事のあとの夕方になると、ひどくなるんです。",
+      "features": [
+        "duration",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "3週間ほど前から、腰に鈍い痛みがあります。一日中デスクに座ったあとの夕方が、いちばんつらいです。",
+      "features": [
+        "precise_noun",
+        "duration",
+        "specifies_time"
+      ]
+    },
+    "4": {
+      "text": "ここ3週間ほど、腰全体に鈍い痛みが続いておりまして。一日の中で少しずつ強くなり、長時間デスクワークをした夕方にピークになります。",
+      "features": [
+        "precise_noun",
+        "duration",
+        "adds_development",
+        "humble_keigo"
+      ]
+    }
+  },
+  "rate_pain": {
+    "1": {
+      "text": "5ぐらいです。歩くと楽になります。",
+      "features": [
+        "precise_detail",
+        "adds_detail"
+      ]
+    },
+    "2": {
+      "text": "夕方は5ぐらいです。歩き回ると楽になります。",
+      "features": [
+        "precise_detail",
+        "specifies_time",
+        "adds_detail"
+      ]
+    },
+    "3": {
+      "text": "夕方で5ぐらい、朝は2ぐらいです。歩くと少し和らぐ気がします。",
+      "features": [
+        "precise_detail",
+        "contrast",
+        "hedge"
+      ]
+    },
+    "4": {
+      "text": "夕方には5ほど、朝一番は2程度です。立ち上がって歩くと、多少和らぐように感じます。",
+      "features": [
+        "precise_detail",
+        "contrast",
+        "natural_idiom",
+        "hedge",
+        "humble_keigo"
+      ]
+    }
+  },
+  "check_exercise": {
+    "1": {
+      "text": "やるとき、痛くてもいいですか。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "確認ですが、1日2回、10回ずつですね。少し痛くても大丈夫ですか。",
+      "features": [
+        "check_opener",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "1日2回、10回ずつですね。伸びている感じがすればいいのか、痛くなったらやめたほうがいいのか、教えていただけますか。",
+      "features": [
+        "full_summary",
+        "offers_options"
+      ]
+    },
+    "4": {
+      "text": "1日2回、10回ずつ、承知しました。軽く伸びる感覚があれば適切なのか、痛みが出た場合は中止すべきなのか、伺ってもよろしいでしょうか。",
+      "features": [
+        "full_summary",
+        "natural_idiom",
+        "offers_options",
+        "humble_keigo"
+      ]
+    }
   }
 }

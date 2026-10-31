@@ -30,6 +30,10 @@
     "Nurse": {
       "name": "Nurse",
       "avatar": "🩺"
+    },
+    "Physio": {
+      "name": "Physiotherapist",
+      "avatar": "🧘"
     }
   },
   "chapters": [
@@ -135,6 +139,24 @@
             }
           ],
           "emoji": "🩸"
+        },
+        {
+          "id": "physio_session",
+          "story": "physio_session",
+          "minutes": 7,
+          "scenes": [
+            {
+              "id": "ps1_the_pain",
+              "minutes": 4,
+              "emoji": "🪑😣🔢"
+            },
+            {
+              "id": "ps2_the_exercises",
+              "minutes": 3,
+              "emoji": "🧘🔁📅"
+            }
+          ],
+          "emoji": "🧘"
         }
       ]
     }

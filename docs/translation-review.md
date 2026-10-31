@@ -961,6 +961,18 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `note.first.why` | What the seller asked at first. Your friend will ask! | 最初に言われた値段です。友だちに聞かれます！ | The price first stated. Your friend will ask! | Harga yang penjual minta mula-mula. Kawan anda akan tanya! |
 | `game.haggle_deal_front.hint` | OK, + number + then, + it's a deal! | OK, + 数字 + then, + it's a deal! | OK, + number + then, + it's a deal! | OK, + nombor + then, + it's a deal! |
 | `explain.msian_haggling` | At Malaysian night markets (pasar malam) and some bazaars, the first price is often a starting point, and friendly bargaining is normal. Smile, offer a little lower, give a reason (cash now, buying two), and meet in the middle. In malls and shops with price tags, prices are fixed. "Aiyo" is a Malaysian sigh of mock pain. | マレーシアのナイトマーケット（パサールマラム）や一部の市場では、最初の値段は出発点のことが多く、感じのいい値段交渉はふつうです。笑顔で、少し低めの金額を言い、理由をそえて（今すぐ現金、二つ買うなど）、間を取りましょう。値札のあるモールやお店では、値段は決まっています。「Aiyo」は、おおげさに困ってみせるマレーシアのため息です。 | At Malaysian night markets and some markets, the first price is often a starting point and friendly bargaining is normal. Smile, offer a bit lower with a reason (cash now, buying two), and meet halfway. In malls and shops with price tags, prices are fixed. "Aiyo" is a Malaysian sigh of exaggerated distress. | Di pasar malam dan sesetengah bazar di Malaysia, harga pertama selalunya cuma permulaan, dan tawar-menawar dengan mesra adalah biasa. Senyum, tawar sedikit rendah, beri sebab (bayar tunai sekarang, beli dua), dan ambil jalan tengah. Di pusat beli-belah dan kedai bertanda harga, harga tetap. |
+| `vocab.excess baggage.meaning` | Luggage over the weight limit, which costs extra. | 超過手荷物（重量オーバー）。 | Excess baggage. | Lebihan bagasi. |
+| `vocab.carry-on.meaning` | A small bag you take onto the plane. | 機内持ち込み手荷物。 | Carry-on bag. | Bagasi kabin; beg tangan. |
+| `episode.airport_checkin.title` | Airport check-in | 空港のチェックイン | Check-in at the airport | Daftar masuk di lapangan terbang |
+| `episode.airport_checkin.blurb` | Your bag is three kilos over the limit. Propose moving things to your hand luggage, with the numbers. Then, after a gate change, ask where to go. | 預け荷物が3キロオーバー。数字をそえて、手荷物に移す案を出しましょう。そのあと、ゲート変更があったので、どこへ行けばいいか聞きます。 | Your checked bag is 3 kilos over. Propose moving things to hand luggage, with the numbers. Then, after a gate change, ask where to go. | Beg anda lebih tiga kilo daripada had. Cadangkan pindah barang ke beg tangan, dengan nombornya. Kemudian, selepas pintu bertukar, tanya ke mana perlu pergi. |
+| `scene.ac1_the_bag.title` | The bag | 預け荷物 | Checked baggage | Beg |
+| `scene.ac2_the_gate.title` | The gate | ゲート | The gate | Pintu |
+| `note.limit` | Bag limit | 重さの上限 | Weight limit | Had beg |
+| `note.limit.why` | How heavy your checked bag can be. Over it, you pay. | 預け荷物の重さの上限です。超えると料金がかかります。 | The weight limit for checked baggage. Above it, there is a charge. | Berat maksimum beg daftar masuk. Lebih daripada itu, anda bayar. |
+| `note.gate` | Your gate | 搭乗ゲート | Boarding gate | Pintu anda |
+| `note.gate.why` | Where your flight boards, until something changes. | 搭乗するゲートです（変更がなければ）。 | The gate you board from (unless it changes). | Tempat menaiki pesawat, kecuali ada perubahan. |
+| `explain.baggage_options` | Over the weight limit, you can usually pay, or move items into your hand luggage (which has its own limit). Proposing a solution with the numbers is faster and friendlier than arguing about the fee. | 重さを超えたときは、たいてい料金を払うか、手荷物に移すことができます（手荷物にも上限があります）。料金について言い争うより、数字をそえて解決策を提案するほうが早く、感じもいいです。 | When over the limit, you can usually pay or move things to your hand luggage (which also has a limit). Proposing a solution with numbers is faster and friendlier than arguing about the fee. | Jika melebihi had berat, biasanya anda boleh bayar, atau pindahkan barang ke beg tangan (yang ada had sendiri). Mencadangkan penyelesaian dengan nombor lebih cepat dan mesra berbanding bertekak tentang caj. |
+| `game.gate_thanks_front.hint` | Thank you + so much, + I'll + verb + now! | Thank you + so much, + I'll + 動詞 + now! | Thank you + so much, + I'll + verb + now! | Thank you + so much, + I'll + kata kerja + now! |
 
 ## health
 
@@ -1075,6 +1087,18 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `note.fast.why` | How long before the test you must not eat or drink (except water). | 検査の何時間前から、水以外を口にしてはいけないかです。 | How many hours before the test you must not take anything but water. | Berapa lama sebelum ujian anda tak boleh makan atau minum (kecuali air). |
 | `explain.be_honest_with_staff` | Saying "yes" to look good can give you wrong results, the wrong medicine or a wasted trip. Staff ask because it matters. A short, honest answer ("Sorry, I had a coffee") and a question ("Is that a problem?") is all you need. | よく見せようとして「はい」と言うと、結果がまちがったり、合わない薬が出たり、むだ足になったりします。スタッフが聞くのは、それが大事だからです。短く正直に答えて（「すみません、コーヒーを飲みました」）、一つ質問する（「問題ありますか」）だけでじゅうぶんです。 | Saying "yes" to look good can lead to wrong results, the wrong medicine or a wasted trip. Staff ask because it matters. A short honest answer ("Sorry, I drank coffee") and one question ("Is that a problem?") is enough. | Kata "ya" supaya nampak baik boleh beri keputusan yang salah, ubat yang salah atau perjalanan yang sia-sia. Staf tanya kerana ia penting. Jawapan pendek dan jujur ("Maaf, saya minum kopi") dan satu soalan ("Itu masalah ke?") sudah cukup. |
 | `game.results_email_front.hint` | Could you + verb + the report + to me? | Could you + 動詞 + the report + to me? | Could you + verb + the report + to me? | Could you + kata kerja + the report + to me? |
+| `vocab.lower back.meaning` | The bottom part of your back. | 腰（背中の下の部分）。 | Lower back. | Belakang bawah; pinggang. |
+| `vocab.dull ache.meaning` | A pain that is not sharp but goes on and on. | 鈍い痛み。 | A dull ache. | Sakit tumpul; sakit berterusan yang tidak tajam. |
+| `vocab.ease.meaning` | To make pain or a problem less bad. | （痛みなどを）和らげる。 | To ease (pain). | Melegakan. |
+| `episode.physio_session.title` | The physio session | リハビリ | Rehabilitation session | Sesi fisioterapi |
+| `episode.physio_session.blurb` | Describe your back pain clearly (where, how long, when it is worse) and rate it on a scale. Then check the exercise instructions so you do them right at home. | 腰の痛みを（どこが、いつから、いつひどくなるか）はっきり説明し、数字でも伝えましょう。そのあと、家で正しくできるように運動のやり方を確認します。 | Explain your back pain clearly (where, since when, when worse) and give a number. Then check how to do the exercises so you do them correctly at home. | Terangkan sakit belakang dengan jelas (di mana, berapa lama, bila lebih teruk) dan beri skala. Kemudian semak arahan senaman supaya anda buat dengan betul di rumah. |
+| `scene.ps1_the_pain.title` | The pain | 痛み | The pain | Sakit |
+| `scene.ps2_the_exercises.title` | The exercises | 運動 | Exercises | Senaman |
+| `note.reps` | Exercise plan | ストレッチの回数 | How many stretches | Pelan senaman |
+| `note.reps.why` | How many times, and how often. Easy to get wrong at home. | 何回、1日に何度やるかです。家だとまちがえやすいです。 | How many times and how often a day. Easy to get wrong at home. | Berapa kali, dan berapa kerap. Mudah tersilap di rumah. |
+| `explain.describe_pain_well` | Health workers need four things: where it hurts, since when, what makes it worse or better, and how bad it is. One word ("back") starts a long round of questions. | 医療スタッフが知りたいのは四つです。どこが痛いか、いつからか、何でひどくなるか（楽になるか）、どのくらい痛いか。「腰」の一言だけだと、たくさん質問されることになります。 | Medical staff want four things: where it hurts, since when, what makes it worse (or better), and how bad. Only one word, "back", leads to many questions. | Petugas kesihatan perlukan empat perkara: di mana sakit, sejak bila, apa yang buat lebih teruk atau lega, dan teruk mana. Satu perkataan ("belakang") memulakan banyak soalan. |
+| `explain.pain_scale` | Clinics often use a 0 to 10 pain scale: 0 is no pain, 10 is the worst imaginable. A number lets them compare visits. "Very bad" could mean anything. | 病院やクリニックでは、0から10の痛みのスケールがよく使われます。0は痛みなし、10は想像できる最悪の痛みです。数字があると、前回とくらべることができます。「すごく痛い」では、どのくらいかわかりません。 | Clinics often use a 0-10 pain scale: 0 no pain, 10 the worst imaginable. With a number they can compare with last time. "It really hurts" doesn't tell them how much. | Klinik selalu guna skala sakit 0 hingga 10: 0 tiada sakit, 10 paling teruk yang boleh dibayangkan. Nombor membolehkan mereka bandingkan setiap lawatan. "Teruk sangat" boleh bermaksud apa sahaja. |
+| `game.physio_return_front.hint` | Can I + book + another + noun + next week? | Can I + book + another + 名詞 + next week? | Can I + book + another + noun + next week? | Can I + book + another + kata nama + next week? |
 
 ## home-condo
 
@@ -1225,6 +1249,17 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `note.meeting` | His meeting | 中島さんの会議 | His meeting | Mesyuarat dia |
 | `note.meeting.why` | The time he had to be at work. Asking about it later shows you care. | 中島さんが会社に着かなければならなかった時間です。あとで聞くと、気にかけていることが伝わります。 | The time he had to be at work. Asking about it later shows you care. | Masa dia perlu sampai di tempat kerja. Bertanya tentangnya nanti tunjuk anda ambil berat. |
 | `game.hassan_thanks_front.hint` | Thanks for + being + so + adjective! | Thanks for + being + so + 形容詞! | Thanks for + being + so + adjective! | Thanks for + being + so + kata sifat! |
+| `vocab.bark.meaning` | (Of a dog) to make its loud, short sound. | （犬が）ほえる。 | To bark. | Menyalak. |
+| `vocab.aware.meaning` | Knowing that something is happening. | 気づいている、知っている。 | Aware; knowing. | Sedar; tahu. |
+| `vocab.make all the difference.meaning` | To improve a situation a lot. | 大きな違いを生む、とても効果がある。 | To make a big difference. | Membawa perubahan besar. |
+| `episode.barking_dog.title` | The barking dog | ほえる犬 | The barking dog | Anjing yang menyalak |
+| `episode.barking_dog.blurb` | The dog next door barks all day while you work from home. Raise it gently, listen to your neighbour's side, and agree on something that helps you both. | 在宅勤務中、となりの犬が一日中ほえています。やさしく切り出し、お隣さんの事情を聞いて、お互いに助かる方法を決めましょう。 | While you work from home, the neighbour's dog barks all day. Bring it up gently, hear the neighbour's situation, and decide on something that helps both. | Anjing jiran menyalak sepanjang hari semasa anda kerja dari rumah. Bangkitkan dengan lembut, dengar pihak jiran, dan setuju pada sesuatu yang bantu kedua-dua pihak. |
+| `scene.bd1_the_knock.title` | The knock | ノック | The knock | Ketuk pintu |
+| `scene.bd2_wednesday.title` | Wednesday | 水曜日 | Wednesday | Hari Rabu |
+| `note.alone` | When the dog is alone | 犬がひとりの時間 | Time the dog is alone | Bila anjing tinggal seorang |
+| `note.alone.why` | Why he barks: he is alone all day. | ほえる理由です。一日中ひとりなのです。 | The reason he barks: he is alone all day. | Sebab dia menyalak: dia tinggal seorang sepanjang hari. |
+| `explain.complain_softly` | A neighbour complaint goes best when you name the effect on you ("I work from home") rather than blame ("your dog is annoying"), then listen. Neighbours often do not know there is a problem. | 近所への苦情は、相手を責める（「犬がうるさい」）より、自分への影響（「在宅で仕事をしていて」）を伝えるほうがうまくいきます。そのあと相手の話を聞きましょう。お隣さんは、問題に気づいていないことも多いです。 | A complaint to a neighbour goes better if you say the effect on you ("I work from home") rather than blaming ("the dog is noisy"), and then listen. Neighbours often have not noticed the problem. | Aduan kepada jiran paling baik bila anda sebut kesannya pada anda ("Saya kerja dari rumah") dan bukan menyalahkan ("anjing awak menjengkelkan"), kemudian dengar. Jiran selalunya tidak tahu ada masalah. |
+| `game.dog_next_front.hint` | See you + and + name + day + next week! | See you + and + 名前 + 曜日 + next week! | See you + and + name + day + next week! | See you + and + nama + hari + next week! |
 
 ## office
 
@@ -1406,6 +1441,18 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `note.launch.why` | The busiest day of the month. Your dates need to work around it. | その月でいちばん忙しい日です。休みの日程は、この日を避ける必要があります。 | The busiest day of the month. Your leave dates need to avoid it. | Hari paling sibuk bulan itu. Tarikh cuti anda perlu elak hari ini. |
 | `explain.ask_dont_announce` | "I'm going on holiday" sounds like the decision is made. Asking ("Could I take leave from ... to ...?"), giving a reason, and showing how the work will be covered makes it easy for your manager to say yes. Book flights after approval if you can. | 「旅行に行きます」だと、もう決めたことのように聞こえます。「〜から〜まで休みをいただけますか」と相談し、理由を言い、仕事をどうカバーするか示せば、上司も「いいよ」と言いやすくなります。日本では「報告」より「相談」の形が好まれます。できれば、許可をもらってから航空券を買いましょう。 | "I'm going on a trip" sounds like it is already decided. If you consult ("Could I have leave from ... to ...?"), give a reason and show how the work will be covered, the boss can easily say yes. In Japan, a "consultation" is preferred to a "report". If possible, buy the plane ticket after getting approval. | "Saya bercuti" bunyi macam keputusan sudah dibuat. Bertanya ("Boleh saya cuti dari ... hingga ...?"), beri sebab, dan tunjuk bagaimana kerja akan diuruskan buat pengurus mudah setuju. Tempah tiket selepas cuti diluluskan jika boleh. |
 | `game.leave_note.hint` | Dates, reason, who covers, where the notes are. | 日付、理由、だれが担当するか、メモの場所。 | Dates, reason, who covers, where the notes are. | Tarikh, sebab, siapa ganti, di mana nota. |
+| `vocab.town hall.meaning` | A meeting where company leaders speak to all staff and take questions. | 全社集会、タウンホールミーティング。 | All-company meeting. | Majlis town hall; perhimpunan semua kakitangan. |
+| `vocab.across the board.meaning` | For everyone or everything, not only some. | 全体に、一律に。 | Across the board; for everyone. | Secara menyeluruh; untuk semua. |
+| `vocab.roll out.meaning` | To introduce something new to everyone, step by step. | （新しい制度などを）展開する、導入する。 | To roll out (introduce step by step). | Melaksanakan secara berperingkat. |
+| `episode.azula_town_hall.title` | The town hall | 全社集会 | The all-company meeting | Majlis town hall |
+| `episode.azula_town_hall.blurb` | At the yearly town hall, ask the chairperson, Ms Azula, about the remote-work policy. She wants one clear question, so narrow yours down, then sum up her answer. | 年に一度の全社集会で、アズーラ会長にリモートワーク制度について質問します。会長が求めるのは明確な質問一つ。質問を絞り、答えをまとめましょう。 | At the annual all-company meeting, ask Chairperson Azula about the remote-work system. She wants one clear question. Narrow your question and sum up the answer. | Dalam majlis town hall tahunan, tanya pengerusi, Puan Azula, tentang polisi kerja jarak jauh. Dia mahu satu soalan yang jelas, jadi kecilkan soalan anda, kemudian rumuskan jawapannya. |
+| `scene.th1_the_question.title` | The question | 質問 | The question | Soalan |
+| `scene.th2_the_summary.title` | The summary | まとめ | Summary | Rumusan |
+| `note.start` | Pilot start | 試行の開始日 | Start date of the trial | Mula rintis |
+| `note.start.why` | When the remote-work pilot begins. Your team will ask you. | リモートワークの試行が始まる日です。チームに聞かれます。 | The day the remote-work trial starts. Your team will ask. | Bila rintis kerja jarak jauh bermula. Pasukan anda akan tanya. |
+| `explain.town_hall_questions` | At a town hall, say who you are (name or team) before your question, keep it short and polite, and thank the speaker. Senior leaders often prefer a direct, specific question to a long introduction. | 全社集会では、質問の前に所属や名前を名乗り、短くていねいに質問して、お礼を言いましょう。役員は、長い前置きより、率直で具体的な質問を好むことが多いです。 | At an all-company meeting, state your department or name before the question, ask briefly and politely, and say thank you. Executives often prefer a frank, specific question to a long preamble. | Dalam majlis town hall, sebut siapa anda (nama atau pasukan) sebelum bertanya, ringkas dan sopan, dan ucap terima kasih kepada penceramah. Pemimpin kanan biasanya lebih suka soalan yang terus dan khusus berbanding pengenalan yang panjang. |
+| `explain.narrow_your_question` | "Tell us more" is hard to answer. Narrow it to one or two specific points (when? who?). If someone pushes you to be specific, it is not rude: it is a chance to ask a better question. | 「詳しく教えてください」は答えにくい質問です。「いつ？」「だれが対象？」のように、一つか二つの具体的な点に絞りましょう。具体的にと言われるのは失礼なことではなく、よりよい質問をするチャンスです。 | "Please tell me in detail" is hard to answer. Narrow it to one or two specific points, like "when?" or "who is covered?". Being asked to be specific is not rude; it is a chance to ask a better question. | "Terangkan lagi" sukar dijawab. Kecilkan kepada satu atau dua perkara khusus (bila? siapa?). Jika seseorang minta anda lebih khusus, itu bukan biadab: itu peluang untuk tanya soalan yang lebih baik. |
+| `game.town_hall_email.hint` | Thank, recap, the date, close. | お礼、まとめ、日付、結び。 | Thanks, summary, date, closing. | Terima kasih, rumusan, tarikh, penutup. |
 
 ## social
 
@@ -1841,7 +1888,7 @@ Framework examples (in Japanese):
 
 ## ja: daily-life
 
-Stories: `content/packs/daily-life/targets/ja/story/card_blocked.ink`, `content/packs/daily-life/targets/ja/story/food_allergy.ink`, `content/packs/daily-life/targets/ja/story/grab_pickup.ink`, `content/packs/daily-life/targets/ja/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ja/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ja/story/lost_wallet.ink`, `content/packs/daily-life/targets/ja/story/mamak_order.ink`, `content/packs/daily-life/targets/ja/story/missed_bus.ink`, `content/packs/daily-life/targets/ja/story/phone_plan.ink`, `content/packs/daily-life/targets/ja/story/post_parcel.ink`, `content/packs/daily-life/targets/ja/story/price_haggle.ink`, `content/packs/daily-life/targets/ja/story/return_item.ink`
+Stories: `content/packs/daily-life/targets/ja/story/airport_checkin.ink`, `content/packs/daily-life/targets/ja/story/card_blocked.ink`, `content/packs/daily-life/targets/ja/story/food_allergy.ink`, `content/packs/daily-life/targets/ja/story/grab_pickup.ink`, `content/packs/daily-life/targets/ja/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ja/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ja/story/lost_wallet.ink`, `content/packs/daily-life/targets/ja/story/mamak_order.ink`, `content/packs/daily-life/targets/ja/story/missed_bus.ink`, `content/packs/daily-life/targets/ja/story/phone_plan.ink`, `content/packs/daily-life/targets/ja/story/post_parcel.ink`, `content/packs/daily-life/targets/ja/story/price_haggle.ink`, `content/packs/daily-life/targets/ja/story/return_item.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -2083,6 +2130,19 @@ Stories: `content/packs/daily-life/targets/ja/story/card_blocked.ink`, `content/
 | `note.first.why` | What the seller asked at first. Your friend will ask! | Harga yang penjual minta mula-mula. Kawan anda akan tanya! |
 | `game.haggle_deal_front.hint` | Price + で + お願いします (price, please) | Harga + で + お願いします (harga ..., ya) |
 | `explain.ja_flea_market` | In Japan, haggling in shops is unusual, but at flea markets (フリーマーケット, フリマ) a polite request for a discount is normal: 「少しお安くなりませんか」. Keep it modest and friendly; a very low offer can sound rude. | Di Jepun, tawar-menawar di kedai jarang berlaku, tetapi di pasar lambak (フリーマーケット, フリマ) permintaan diskaun yang sopan adalah biasa: 「少しお安くなりませんか」. Tawar secara sederhana dan mesra; tawaran yang terlalu rendah boleh kedengaran biadab. |
+| `vocab.預け荷物.meaning` | Checked baggage. | Bagasi daftar masuk. |
+| `vocab.手荷物.meaning` | Hand luggage. | Beg tangan; bagasi kabin. |
+| `vocab.機内持ち込み.meaning` | Carry-on (taken into the cabin). | Bagasi kabin. |
+| `episode.airport_checkin.title` | Airport check-in | Daftar masuk di lapangan terbang |
+| `episode.airport_checkin.blurb` | Your bag is three kilos over the limit. Propose moving things to your hand luggage, with the numbers. Then, after a gate change, ask where to go. | Beg anda lebih tiga kilo daripada had. Cadangkan pindah barang ke beg tangan, dengan nombornya. Kemudian, selepas pintu bertukar, tanya ke mana perlu pergi. |
+| `scene.ac1_the_bag.title` | The bag | Beg |
+| `scene.ac2_the_gate.title` | The gate | Pintu |
+| `note.limit` | Bag limit | Had beg |
+| `note.limit.why` | How heavy your checked bag can be. Over it, you pay. | Berat maksimum beg daftar masuk. Lebih daripada itu, anda bayar. |
+| `note.gate` | Your gate | Pintu anda |
+| `note.gate.why` | Where your flight boards, until something changes. | Tempat menaiki pesawat, kecuali ada perubahan. |
+| `explain.baggage_options` | Over the weight limit, you can usually pay, or move items into your hand luggage (which has its own limit). Proposing a solution with the numbers is faster and friendlier than arguing about the fee. | Jika melebihi had berat, biasanya anda boleh bayar, atau pindahkan barang ke beg tangan (yang ada had sendiri). Mencadangkan penyelesaian dengan nombor lebih cepat dan mesra berbanding bertekak tentang caj. |
+| `game.gate_thanks_front.hint` | ありがとう + ございます。+ すぐ + verb！ (thanks, I'll ... right away) | ありがとう + ございます。+ すぐ + kata kerja！ (terima kasih, saya ... sekarang) |
 
 Model sentences by band (Japanese):
 
@@ -2123,10 +2183,13 @@ Model sentences by band (Japanese):
 | `ask_price` | こんにちは！このバッグ、かわいいですね。いくらですか。 | こんにちは。このバッグ、すごく気に入ったんですが、おいくらですか。 | こんにちは！すてきなバッグですね。おいくらでお考えですか。 | こんにちは。先ほどから、こちらのバッグが気になっておりまして。おいくらでお譲りいただけますか。 |
 | `make_offer` | かわいいですけど、3,000円はちょっと高いです。1,800円はどうですか。 | すごく気に入ったんですが、3,000円は少し高くて…。1,800円になりませんか。 | とてもすてきなんですが、予算を少しオーバーしていて。今すぐ現金で払うので、1,800円にしていただけませんか。 | とても気に入ったのですが、少々予算を超えておりまして。今この場で現金でお支払いしますので、1,800円でいかがでしょうか。 |
 | `meet_middle` | 2,000円はどうですか。今払います。 | 2,000円になりませんか。今すぐ払えるので。 | 間を取って、2,000円でいかがですか。今、現金でお支払いします。 | 間を取りまして、2,000円でお願いできませんでしょうか。現金ですぐにお支払いしますし、友人にもこちらのお店を紹介しますので。 |
+| `propose_move` | 6,000円は高いです。少し出してもいいですか。 | すみません。代わりに、少し手荷物に移してもいいですか。 | すみません。料金を払う代わりに、本を何冊か手荷物に移してもよろしいでしょうか。 | 申し訳ございません、重さを読み違えておりました。超過料金をお支払いする代わりに、本を何冊か機内持ち込みの荷物に移させていただけますでしょうか。 |
+| `check_weight` | 4キロです。本を3キロ入れます。7キロです。いいですか。 | 今4キロなので、本を3キロ移したら7キロになります。それでいいですか。 | だいたい4キロなので、本を3キロ移せば、どちらもちょうど上限になります。それで大丈夫でしょうか。 | 現在4キロほどですので、本を3キロ移しますと、両方ともちょうど上限に収まります。それでよろしいでしょうか。 |
+| `ask_gate` | すみません。12番ゲートの飛行機です。今、どこですか。 | すみません、12番ゲートの便なんですが、ゲートが変わったみたいで。新しいゲートはどこですか。 | お忙しいところすみません。12番ゲートから出発する予定の便なんですが、ゲート変更と出ていて。どこに変わったか教えていただけますか。 | 恐れ入ります。12番ゲートから搭乗予定の便なのですが、ゲートが変更になったようでして。変更先をご存じでしたら、教えていただけますでしょうか。 |
 
 ## ja: health
 
-Stories: `content/packs/health/targets/ja/story/blood_test.ink`, `content/packs/health/targets/ja/story/clinic_visit.ink`, `content/packs/health/targets/ja/story/dentist_booking.ink`, `content/packs/health/targets/ja/story/gym_membership.ink`, `content/packs/health/targets/ja/story/pharmacy_advice.ink`
+Stories: `content/packs/health/targets/ja/story/blood_test.ink`, `content/packs/health/targets/ja/story/clinic_visit.ink`, `content/packs/health/targets/ja/story/dentist_booking.ink`, `content/packs/health/targets/ja/story/gym_membership.ink`, `content/packs/health/targets/ja/story/pharmacy_advice.ink`, `content/packs/health/targets/ja/story/physio_session.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -2243,6 +2306,18 @@ Stories: `content/packs/health/targets/ja/story/blood_test.ink`, `content/packs/
 | `note.fast.why` | How long before the test you must not eat or drink (except water). | Berapa lama sebelum ujian anda tak boleh makan atau minum (kecuali air). |
 | `explain.be_honest_with_staff` | Saying "yes" to look good can give you wrong results, the wrong medicine or a wasted trip. Staff ask because it matters. A short, honest answer ("Sorry, I had a coffee") and a question ("Is that a problem?") is all you need. | Kata "ya" supaya nampak baik boleh beri keputusan yang salah, ubat yang salah atau perjalanan yang sia-sia. Staf tanya kerana ia penting. Jawapan pendek dan jujur ("Maaf, saya minum kopi") dan satu soalan ("Itu masalah ke?") sudah cukup. |
 | `game.results_email_front.hint` | Thing + を + メールで + 送って + いただけますか (could you email me ...?) | Benda + を + メールで + 送って + いただけますか (boleh e-mel ... kepada saya?) |
+| `vocab.腰.meaning` | Lower back; waist. | Pinggang; belakang bawah. |
+| `vocab.鈍い.meaning` | Dull (pain). | Tumpul (sakit). |
+| `vocab.和らぐ.meaning` | To ease; to become less painful. | Menjadi lega; reda. |
+| `episode.physio_session.title` | The physio session | Sesi fisioterapi |
+| `episode.physio_session.blurb` | Describe your back pain clearly (where, how long, when it is worse) and rate it on a scale. Then check the exercise instructions so you do them right at home. | Terangkan sakit belakang dengan jelas (di mana, berapa lama, bila lebih teruk) dan beri skala. Kemudian semak arahan senaman supaya anda buat dengan betul di rumah. |
+| `scene.ps1_the_pain.title` | The pain | Sakit |
+| `scene.ps2_the_exercises.title` | The exercises | Senaman |
+| `note.reps` | Exercise plan | Pelan senaman |
+| `note.reps.why` | How many times, and how often. Easy to get wrong at home. | Berapa kali, dan berapa kerap. Mudah tersilap di rumah. |
+| `explain.describe_pain_well` | Health workers need four things: where it hurts, since when, what makes it worse or better, and how bad it is. One word ("back") starts a long round of questions. | Petugas kesihatan perlukan empat perkara: di mana sakit, sejak bila, apa yang buat lebih teruk atau lega, dan teruk mana. Satu perkataan ("belakang") memulakan banyak soalan. |
+| `explain.pain_scale` | Clinics often use a 0 to 10 pain scale: 0 is no pain, 10 is the worst imaginable. A number lets them compare visits. "Very bad" could mean anything. | Klinik selalu guna skala sakit 0 hingga 10: 0 tiada sakit, 10 paling teruk yang boleh dibayangkan. Nombor membolehkan mereka bandingkan setiap lawatan. "Teruk sangat" boleh bermaksud apa sahaja. |
+| `game.physio_return_front.hint` | Time + の + 予約を + 取りたい + のですが (I'd like to book ...) | Masa + の + 予約を + 取りたい + のですが (saya nak tempah ...) |
 
 Model sentences by band (Japanese):
 
@@ -2263,10 +2338,13 @@ Model sentences by band (Japanese):
 | `admit_coffee` | すみません。今朝、砂糖入りのコーヒーを飲みました。 | 実は、すみません、今朝砂糖入りのコーヒーを飲んでしまったんです。忘れていて。 | 申し訳ありません、実は今朝、うっかり砂糖入りのコーヒーを飲んでしまいまして。問題ありますか。 | 正直に申し上げますと、今朝、無意識に甘いコーヒーを飲んでしまいました。検査結果に影響はございますか。 |
 | `ask_rebook` | 正しい結果がほしいです。明日来てもいいですか。 | 正しい結果を知りたいので、明日の朝、もう一度来てもいいですか。 | 正確な結果のほうがいいので、明日の朝に変更していただくことはできますか。 | 結果に影響が出るのは避けたいので、恐れ入りますが、明日の朝一番に予約を取り直していただけますでしょうか。 |
 | `ask_results` | ありがとうございます。悪いですか。何をしたらいいですか。 | お電話ありがとうございます。何か重い病気ですか。薬は必要ですか。 | ご連絡ありがとうございます。薬が必要なほど高いのでしょうか。それとも、今は食事に気をつければいいということですか。 | ご連絡ありがとうございます。確認させていただきたいのですが、境界域ということでしょうか、それとも注意が必要な数値でしょうか。また、現段階で服薬は必要でしょうか。 |
+| `describe_pain` | 腰が痛いです。3週間です。夕方が痛いです。 | 3週間前から腰が痛くて、仕事のあとの夕方になると、ひどくなるんです。 | 3週間ほど前から、腰に鈍い痛みがあります。一日中デスクに座ったあとの夕方が、いちばんつらいです。 | ここ3週間ほど、腰全体に鈍い痛みが続いておりまして。一日の中で少しずつ強くなり、長時間デスクワークをした夕方にピークになります。 |
+| `rate_pain` | 5ぐらいです。歩くと楽になります。 | 夕方は5ぐらいです。歩き回ると楽になります。 | 夕方で5ぐらい、朝は2ぐらいです。歩くと少し和らぐ気がします。 | 夕方には5ほど、朝一番は2程度です。立ち上がって歩くと、多少和らぐように感じます。 |
+| `check_exercise` | やるとき、痛くてもいいですか。 | 確認ですが、1日2回、10回ずつですね。少し痛くても大丈夫ですか。 | 1日2回、10回ずつですね。伸びている感じがすればいいのか、痛くなったらやめたほうがいいのか、教えていただけますか。 | 1日2回、10回ずつ、承知しました。軽く伸びる感覚があれば適切なのか、痛みが出た場合は中止すべきなのか、伺ってもよろしいでしょうか。 |
 
 ## ja: home-condo
 
-Stories: `content/packs/home-condo/targets/ja/story/aircon_repair.ink`, `content/packs/home-condo/targets/ja/story/blocked_car.ink`, `content/packs/home-condo/targets/ja/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ja/story/lift_chat.ink`, `content/packs/home-condo/targets/ja/story/moving_out.ink`, `content/packs/home-condo/targets/ja/story/new_neighbour.ink`, `content/packs/home-condo/targets/ja/story/noisy_renovation.ink`, `content/packs/home-condo/targets/ja/story/visitor_parking.ink`
+Stories: `content/packs/home-condo/targets/ja/story/aircon_repair.ink`, `content/packs/home-condo/targets/ja/story/barking_dog.ink`, `content/packs/home-condo/targets/ja/story/blocked_car.ink`, `content/packs/home-condo/targets/ja/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ja/story/lift_chat.ink`, `content/packs/home-condo/targets/ja/story/moving_out.ink`, `content/packs/home-condo/targets/ja/story/new_neighbour.ink`, `content/packs/home-condo/targets/ja/story/noisy_renovation.ink`, `content/packs/home-condo/targets/ja/story/visitor_parking.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -2425,6 +2503,17 @@ Stories: `content/packs/home-condo/targets/ja/story/aircon_repair.ink`, `content
 | `note.meeting` | His meeting | Mesyuarat dia |
 | `note.meeting.why` | The time he had to be at work. Asking about it later shows you care. | Masa dia perlu sampai di tempat kerja. Bertanya tentangnya nanti tunjuk anda ambil berat. |
 | `game.hassan_thanks_front.hint` | Thing + ありがとう + ございます (thank you for ...) | Benda + ありがとう + ございます (terima kasih atas ...) |
+| `vocab.ほえる.meaning` | To bark. | Menyalak. |
+| `vocab.留守.meaning` | Being away from home; absence. | Tiada di rumah. |
+| `vocab.ペットシッター.meaning` | Pet sitter; dog walker. | Penjaga haiwan; pembawa anjing berjalan. |
+| `episode.barking_dog.title` | The barking dog | Anjing yang menyalak |
+| `episode.barking_dog.blurb` | The dog next door barks all day while you work from home. Raise it gently, listen to your neighbour's side, and agree on something that helps you both. | Anjing jiran menyalak sepanjang hari semasa anda kerja dari rumah. Bangkitkan dengan lembut, dengar pihak jiran, dan setuju pada sesuatu yang bantu kedua-dua pihak. |
+| `scene.bd1_the_knock.title` | The knock | Ketuk pintu |
+| `scene.bd2_wednesday.title` | Wednesday | Hari Rabu |
+| `note.alone` | When the dog is alone | Bila anjing tinggal seorang |
+| `note.alone.why` | Why he barks: he is alone all day. | Sebab dia menyalak: dia tinggal seorang sepanjang hari. |
+| `explain.complain_softly` | A neighbour complaint goes best when you name the effect on you ("I work from home") rather than blame ("your dog is annoying"), then listen. Neighbours often do not know there is a problem. | Aduan kepada jiran paling baik bila anda sebut kesannya pada anda ("Saya kerja dari rumah") dan bukan menyalahkan ("anjing awak menjengkelkan"), kemudian dengar. Jiran selalunya tidak tahu ada masalah. |
+| `game.dog_next_front.hint` | Day + も + verb + ね！ (... again on ...!) | Hari + も + kata kerja + ね！ (... lagi pada ...!) |
 
 Model sentences by band (Japanese):
 
@@ -2453,10 +2542,13 @@ Model sentences by band (Japanese):
 | `apologise_block` | すみません！わたしの車です。すぐ動かします。 | 本当にすみません、中島さん！わたしの車です。今すぐ動かします。 | 大変申し訳ありません、中島さん。わたしの車です。荷物を運んでいて、時間を忘れてしまいました。すぐに動かします。 | 誠に申し訳ございません、中島さん。完全にわたしの不注意です。荷物を運んでいるうちに、すっかり時間を忘れてしまいました。ただちに移動いたします。 |
 | `own_it` | おっしゃるとおりです。遅れさせて、すみません。今動かします。 | おっしゃるとおりです。わたしのせいで遅れてしまって、すみません。今動かします。 | 本当におっしゃるとおりです。ご迷惑をおかけしてすみません。二度としません。今すぐ動かします。 | おっしゃるとおりです。会議に遅れるようなご迷惑をおかけし、申し訳ございません。二度とこのようなことがないようにいたします。すぐ移動します。 |
 | `make_amends` | 中島さん、今朝はすみませんでした。9時の会議に間に合いましたか。これ、どうぞ。 | 中島さん、今朝は本当にすみませんでした。9時の会議、間に合いましたか。お菓子を持ってきました。 | 中島さん、今朝は改めてすみませんでした。9時の会議に間に合っているといいんですが。おわびのしるしに、これをどうぞ。 | 中島さん、今朝は大変失礼いたしました。9時の会議に間に合われたでしょうか。ほんのおわびのしるしですが、よろしければお召し上がりください。 |
+| `raise_dog` | こんにちは、高橋さん。すみません。昼間、犬がよくほえています。 | こんにちは、高橋さん。お休みのところすみません。在宅で仕事をしているんですが、昼間、ワンちゃんがよくほえていて。 | おはようございます、高橋さん。土曜日にすみません。在宅勤務をしているんですが、お留守の間、ワンちゃんがかなりほえているようでして。 | おはようございます。お休みのところ申し訳ありません。在宅で仕事をしておりまして、ご存じないかもしれませんが、お留守の間、ワンちゃんがかなりほえているようなんです。 |
+| `suggest_fix` | そうですね。さびしいですね。お昼に散歩はどうですか。 | わかります。さびしいんですね。お昼にだれかが散歩に連れて行くのはどうでしょう。 | それは仕方ないですね。きっとさびしいんだと思います。お昼にペットシッターさんを頼むのはどうでしょう。週に一度なら、わたしが散歩に連れて行ってもいいですよ。 | ごもっともです。一日中ひとりでは、さびしいですよね。お昼にどなたかに散歩をお願いするのはいかがでしょう。週に一度でしたら、わたしがお連れしてもかまいません。 |
+| `report_back` | とてもうれしそうでした！散歩のあとは静かでした。ありがとうございます。 | すごく喜んでいましたよ！午後はずっと静かでした。ペットシッターさんを頼んでくださって、ありがとうございます。 | とても楽しそうでした！午後はずいぶん静かだったので、効果があったみたいです。すぐに対応してくださって、ありがとうございます。 | 大はしゃぎでしたよ。午後は見違えるほど静かで、ペットシッターさんの効果は大きかったと思います。早速ご対応いただき、本当にありがとうございました。 |
 
 ## ja: office
 
-Stories: `content/packs/office/targets/ja/story/annual_leave.ink`, `content/packs/office/targets/ja/story/chatty_colleague.ink`, `content/packs/office/targets/ja/story/extra_task.ink`, `content/packs/office/targets/ja/story/feedback_junior.ink`, `content/packs/office/targets/ja/story/meeting_disagree.ink`, `content/packs/office/targets/ja/story/new_joiner.ink`, `content/packs/office/targets/ja/story/report_deadline.ink`, `content/packs/office/targets/ja/story/sick_day.ink`, `content/packs/office/targets/ja/story/standup_update.ink`, `content/packs/office/targets/ja/story/team_dinner.ink`
+Stories: `content/packs/office/targets/ja/story/annual_leave.ink`, `content/packs/office/targets/ja/story/azula_town_hall.ink`, `content/packs/office/targets/ja/story/chatty_colleague.ink`, `content/packs/office/targets/ja/story/extra_task.ink`, `content/packs/office/targets/ja/story/feedback_junior.ink`, `content/packs/office/targets/ja/story/meeting_disagree.ink`, `content/packs/office/targets/ja/story/new_joiner.ink`, `content/packs/office/targets/ja/story/report_deadline.ink`, `content/packs/office/targets/ja/story/sick_day.ink`, `content/packs/office/targets/ja/story/standup_update.ink`, `content/packs/office/targets/ja/story/team_dinner.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -2643,6 +2735,18 @@ Stories: `content/packs/office/targets/ja/story/annual_leave.ink`, `content/pack
 | `note.launch.why` | The busiest day of the month. Your dates need to work around it. | Hari paling sibuk bulan itu. Tarikh cuti anda perlu elak hari ini. |
 | `explain.ask_dont_announce` | "I'm going on holiday" sounds like the decision is made. Asking ("Could I take leave from ... to ...?"), giving a reason, and showing how the work will be covered makes it easy for your manager to say yes. Book flights after approval if you can. | "Saya bercuti" bunyi macam keputusan sudah dibuat. Bertanya ("Boleh saya cuti dari ... hingga ...?"), beri sebab, dan tunjuk bagaimana kerja akan diuruskan buat pengurus mudah setuju. Tempah tiket selepas cuti diluluskan jika boleh. |
 | `game.leave_note.hint` | Dates, reason (私用のため), who covers, where the notes are. | Tarikh, sebab (私用のため), siapa ganti, di mana nota. |
+| `vocab.全社集会.meaning` | All-company meeting; town hall. | Perhimpunan seluruh syarikat. |
+| `vocab.一律.meaning` | Uniformly; the same for all. | Seragam; sama untuk semua. |
+| `vocab.展開.meaning` | Roll-out; expansion (of a system). | Pelaksanaan; perluasan. |
+| `episode.azula_town_hall.title` | The town hall | Majlis town hall |
+| `episode.azula_town_hall.blurb` | At the yearly town hall, ask the chairperson, Ms Azula, about the remote-work policy. She wants one clear question, so narrow yours down, then sum up her answer. | Dalam majlis town hall tahunan, tanya pengerusi, Puan Azula, tentang polisi kerja jarak jauh. Dia mahu satu soalan yang jelas, jadi kecilkan soalan anda, kemudian rumuskan jawapannya. |
+| `scene.th1_the_question.title` | The question | Soalan |
+| `scene.th2_the_summary.title` | The summary | Rumusan |
+| `note.start` | Pilot start | Mula rintis |
+| `note.start.why` | When the remote-work pilot begins. Your team will ask you. | Bila rintis kerja jarak jauh bermula. Pasukan anda akan tanya. |
+| `explain.town_hall_questions` | At a town hall, say who you are (name or team) before your question, keep it short and polite, and thank the speaker. Senior leaders often prefer a direct, specific question to a long introduction. | Dalam majlis town hall, sebut siapa anda (nama atau pasukan) sebelum bertanya, ringkas dan sopan, dan ucap terima kasih kepada penceramah. Pemimpin kanan biasanya lebih suka soalan yang terus dan khusus berbanding pengenalan yang panjang. |
+| `explain.narrow_your_question` | "Tell us more" is hard to answer. Narrow it to one or two specific points (when? who?). If someone pushes you to be specific, it is not rude: it is a chance to ask a better question. | "Terangkan lagi" sukar dijawab. Kecilkan kepada satu atau dua perkara khusus (bila? siapa?). Jika seseorang minta anda lebih khusus, itu bukan biadab: itu peluang untuk tanya soalan yang lebih baik. |
+| `game.town_hall_email.hint` | Thank (お答えいただき), recap, the date, close. | Terima kasih (お答えいただき), rumusan, tarikh, penutup. |
 
 Model sentences by band (Japanese):
 
@@ -2677,6 +2781,9 @@ Model sentences by band (Japanese):
 | `ask_leave` | はい。来月14日から18日まで、休んでもいいですか。 | はい、林課長。いとこの結婚式があるので、来月14日から18日までお休みをいただきたいんですが。 | はい、お時間ありがとうございます。来月14日から18日まで、有給休暇を取らせていただけないかと思いまして。いとこがメルボルンで結婚するんです。 | お忙しいところお時間をいただき、ありがとうございます。実は、来月14日から18日まで有給休暇を頂戴できればと考えております。いとこがメルボルンで挙式するものでして。 |
 | `propose_cover` | わかります。発売は10日です。そのあとに休みます。中村さんが手伝ってくれます。 | わかっています。でも発売は10日なので、そのあとに休みます。わたしの仕事は中村さんにお願いできます。 | 承知しています。発売が10日なので、休みはその後になります。休む前に、中村さんにしっかり引き継ぎをしておきます。 | ごもっともです。日程は10日の発売後ですので、山場は越えているかと存じます。出発前に、中村さんへ漏れなく引き継ぎを行います。 |
 | `thank_daniel` | 中村さん、ありがとうございます。休む前にメモを渡します。 | 中村さん、ありがとうございます。休む前に、メモを全部送りますね。 | ありがとうございます。前の週に全部説明しますね。抜けがないようにしておきます。 | 中村さん、ありがとうございます。助かります。前の週にすべてご説明して、抜け漏れがないようにしておきますね。 |
+| `ask_chair` | おはようございます。在宅勤務について、質問があります。 | おはようございます。マーケティング部の者です。リモートワークの制度について伺ってもよろしいですか。 | おはようございます。マーケティング部の者です。新しいリモートワーク制度について、もう少し詳しくお聞かせいただけますか。 | アズーラ会長、ご説明ありがとうございました。マーケティング部の者でございます。リモートワーク制度につきまして、もう少し詳しくお伺いできればと存じます。 |
+| `narrow_question` | いつ始まりますか。全部のチームですか。 | すみません。いつから始まるのか、全部のチームが対象なのかを知りたいです。 | 失礼しました。具体的には、いつから始まるのか、そして全部署が対象なのか一部なのか、という点です。 | ごもっともです。では二点に絞らせていただきます。開始時期と、全社一律での導入か一部の部署のみか、という点でございます。 |
+| `sum_up_chair` | はい、ありがとうございます。1月1日から経理部と情報システム部で、ほかのチームは6月からですね。 | はい、ありがとうございます。1月1日に経理部と情報システム部から始まって、うまくいけば6月にほかの部署も、ということですね。 | はい、よくわかりました。確認させてください。1月1日から経理部と情報システム部で試行し、結果がよければ6月からほかの部署にも導入される、ということですね。 | ありがとうございます。要約いたしますと、1月1日より経理部と情報システム部で試行し、成果が確認できれば6月に全社展開される、という理解でよろしいでしょうか。 |
 
 ## ja: social
 
@@ -3186,7 +3293,7 @@ Framework examples (in Malay):
 
 ## ms: daily-life
 
-Stories: `content/packs/daily-life/targets/ms/story/card_blocked.ink`, `content/packs/daily-life/targets/ms/story/food_allergy.ink`, `content/packs/daily-life/targets/ms/story/grab_pickup.ink`, `content/packs/daily-life/targets/ms/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ms/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ms/story/lost_wallet.ink`, `content/packs/daily-life/targets/ms/story/mamak_order.ink`, `content/packs/daily-life/targets/ms/story/missed_bus.ink`, `content/packs/daily-life/targets/ms/story/phone_plan.ink`, `content/packs/daily-life/targets/ms/story/post_parcel.ink`, `content/packs/daily-life/targets/ms/story/price_haggle.ink`, `content/packs/daily-life/targets/ms/story/return_item.ink`
+Stories: `content/packs/daily-life/targets/ms/story/airport_checkin.ink`, `content/packs/daily-life/targets/ms/story/card_blocked.ink`, `content/packs/daily-life/targets/ms/story/food_allergy.ink`, `content/packs/daily-life/targets/ms/story/grab_pickup.ink`, `content/packs/daily-life/targets/ms/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ms/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ms/story/lost_wallet.ink`, `content/packs/daily-life/targets/ms/story/mamak_order.ink`, `content/packs/daily-life/targets/ms/story/missed_bus.ink`, `content/packs/daily-life/targets/ms/story/phone_plan.ink`, `content/packs/daily-life/targets/ms/story/post_parcel.ink`, `content/packs/daily-life/targets/ms/story/price_haggle.ink`, `content/packs/daily-life/targets/ms/story/return_item.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -3423,6 +3530,19 @@ Stories: `content/packs/daily-life/targets/ms/story/card_blocked.ink`, `content/
 | `note.first.why` | What the seller asked at first. Your friend will ask! | 最初に言われた値段です。友だちに聞かれます！ | The price first stated. Your friend will ask! |
 | `game.haggle_deal_front.hint` | Okey, + number + lah, + jadi! (OK, ... then, deal!) | Okey, + 数字 + lah, + jadi!（じゃあ〜で決まり） | Okey, + number + lah, + jadi! (OK, ... then, deal!) |
 | `explain.msian_haggling` | At Malaysian night markets (pasar malam) and some bazaars, the first price is often a starting point, and friendly bargaining is normal. Smile, offer a little lower, give a reason (cash now, buying two), and meet in the middle. In malls and shops with price tags, prices are fixed. "Aiyo" is a Malaysian sigh of mock pain. | マレーシアのナイトマーケット（パサールマラム）や一部の市場では、最初の値段は出発点のことが多く、感じのいい値段交渉はふつうです。笑顔で、少し低めの金額を言い、理由をそえて（今すぐ現金、二つ買うなど）、間を取りましょう。値札のあるモールやお店では、値段は決まっています。「Aiyo」は、おおげさに困ってみせるマレーシアのため息です。 | At Malaysian night markets and some markets, the first price is often a starting point and friendly bargaining is normal. Smile, offer a bit lower with a reason (cash now, buying two), and meet halfway. In malls and shops with price tags, prices are fixed. "Aiyo" is a Malaysian sigh of exaggerated distress. |
+| `vocab.lebihan bagasi.meaning` | Excess baggage. | 超過手荷物。 | Excess baggage. |
+| `vocab.beg tangan.meaning` | Hand luggage (also: handbag). | 手荷物、ハンドバッグ。 | Hand luggage; handbag. |
+| `vocab.bagasi kabin.meaning` | Cabin baggage; carry-on. | 機内持ち込み手荷物。 | Cabin baggage. |
+| `episode.airport_checkin.title` | Airport check-in | 空港のチェックイン | Check-in at the airport |
+| `episode.airport_checkin.blurb` | Your bag is three kilos over the limit. Propose moving things to your hand luggage, with the numbers. Then, after a gate change, ask where to go. | 預け荷物が3キロオーバー。数字をそえて、手荷物に移す案を出しましょう。そのあと、ゲート変更があったので、どこへ行けばいいか聞きます。 | Your checked bag is 3 kilos over. Propose moving things to hand luggage, with the numbers. Then, after a gate change, ask where to go. |
+| `scene.ac1_the_bag.title` | The bag | 預け荷物 | Checked baggage |
+| `scene.ac2_the_gate.title` | The gate | ゲート | The gate |
+| `note.limit` | Bag limit | 重さの上限 | Weight limit |
+| `note.limit.why` | How heavy your checked bag can be. Over it, you pay. | 預け荷物の重さの上限です。超えると料金がかかります。 | The weight limit for checked baggage. Above it, there is a charge. |
+| `note.gate` | Your gate | 搭乗ゲート | Boarding gate |
+| `note.gate.why` | Where your flight boards, until something changes. | 搭乗するゲートです（変更がなければ）。 | The gate you board from (unless it changes). |
+| `explain.baggage_options` | Over the weight limit, you can usually pay, or move items into your hand luggage (which has its own limit). Proposing a solution with the numbers is faster and friendlier than arguing about the fee. | 重さを超えたときは、たいてい料金を払うか、手荷物に移すことができます（手荷物にも上限があります）。料金について言い争うより、数字をそえて解決策を提案するほうが早く、感じもいいです。 | When over the limit, you can usually pay or move things to your hand luggage (which also has a limit). Proposing a solution with numbers is faster and friendlier than arguing about the fee. |
+| `game.gate_thanks_front.hint` | Terima kasih + banyak, + saya + verb + sekarang! (thanks, I'll ... now) | Terima kasih + banyak, + saya + 動詞 + sekarang!（ありがとう、すぐ〜します） | Terima kasih + banyak, + saya + verb + sekarang! (thanks, I'll ... now) |
 
 Model sentences by band (Malay):
 
@@ -3463,10 +3583,13 @@ Model sentences by band (Malay):
 | `ask_price` | Hai! Beg ini cantik. Berapa harga? | Hai, saya suka sangat beg ini. Berapa harganya? | Hai! Cantiknya beg ini. Berapa harga yang awak minta? | Hai! Sudah lama saya perhatikan beg ini. Berapakah harga yang diminta? |
 | `make_offer` | Cantik, tapi RM80 mahal untuk saya. Boleh RM55? | Saya suka sangat, tapi RM80 mahal sikit. Boleh kurang ke RM55? | Cantik, tapi lebih sikit daripada bajet saya. Boleh RM55 kalau saya bayar tunai sekarang? | Saya sangat menyukainya, tetapi harganya agak tinggi bagi saya. Jika saya membayar tunai sekarang, bolehkah RM55? |
 | `meet_middle` | Boleh RM60? Saya bayar sekarang. | Apa kata RM60? Saya boleh bayar sekarang juga. | Kita ambil jalan tengah, RM60? Saya bayar tunai sekarang. | Bolehkah kita ambil jalan tengah pada RM60? Tunai, sekarang juga, dan saya akan ceritakan tentang gerai awak kepada kawan-kawan. |
+| `propose_move` | RM150? Mahal. Boleh saya keluarkan sikit barang? | Oh, maaf. Boleh saya pindah sikit barang ke beg tangan? | Ah, maaf. Boleh saya pindahkan beberapa buku ke beg tangan, bukan bayar caj? | Maaf, saya tersilap anggar. Bolehkah saya memindahkan beberapa buku ke bagasi kabin dan bukannya membayar caj lebihan? |
+| `check_weight` | Ia 4 kilo. Saya pindah 3 kilo buku. Jadi 7. Okey? | Sekarang 4 kilo. Kalau saya pindah 3 kilo buku, jadi 7. Okey tak? | Lebih kurang 4 kilo, jadi kalau saya pindahkan 3 kilo buku, kedua-dua beg tepat pada had. Boleh begitu? | Lebih kurang 4 kilo, jadi dengan memindahkan 3 kilo buku, kedua-dua beg tepat pada had. Adakah itu boleh diterima? |
+| `ask_gate` | Maaf. Penerbangan saya di Pintu 12. Sekarang di mana? | Maaf, penerbangan saya di Pintu 12, tapi pintu sudah tukar. Awak tahu pintu baharu? | Maaf mengganggu; penerbangan saya sepatutnya dari Pintu 12, tapi skrin kata sudah bertukar. Boleh beritahu ke mana ia dipindahkan? | Maaf menyusahkan: penerbangan saya dijadualkan menaiki pesawat di Pintu 12, tetapi pintunya telah bertukar. Adakah anda tahu ke mana ia dipindahkan? |
 
 ## ms: health
 
-Stories: `content/packs/health/targets/ms/story/blood_test.ink`, `content/packs/health/targets/ms/story/clinic_visit.ink`, `content/packs/health/targets/ms/story/dentist_booking.ink`, `content/packs/health/targets/ms/story/gym_membership.ink`, `content/packs/health/targets/ms/story/pharmacy_advice.ink`
+Stories: `content/packs/health/targets/ms/story/blood_test.ink`, `content/packs/health/targets/ms/story/clinic_visit.ink`, `content/packs/health/targets/ms/story/dentist_booking.ink`, `content/packs/health/targets/ms/story/gym_membership.ink`, `content/packs/health/targets/ms/story/pharmacy_advice.ink`, `content/packs/health/targets/ms/story/physio_session.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -3582,6 +3705,18 @@ Stories: `content/packs/health/targets/ms/story/blood_test.ink`, `content/packs/
 | `note.fast.why` | How long before the test you must not eat or drink (except water). | 検査の何時間前から、水以外を口にしてはいけないかです。 | How many hours before the test you must not take anything but water. |
 | `explain.be_honest_with_staff` | Saying "yes" to look good can give you wrong results, the wrong medicine or a wasted trip. Staff ask because it matters. A short, honest answer ("Sorry, I had a coffee") and a question ("Is that a problem?") is all you need. | よく見せようとして「はい」と言うと、結果がまちがったり、合わない薬が出たり、むだ足になったりします。スタッフが聞くのは、それが大事だからです。短く正直に答えて（「すみません、コーヒーを飲みました」）、一つ質問する（「問題ありますか」）だけでじゅうぶんです。 | Saying "yes" to look good can lead to wrong results, the wrong medicine or a wasted trip. Staff ask because it matters. A short honest answer ("Sorry, I drank coffee") and one question ("Is that a problem?") is enough. |
 | `game.results_email_front.hint` | Boleh + verb + thing + kepada saya? (could you ... to me?) | Boleh + 動詞 + もの + kepada saya?（〜を送ってもらえますか） | Boleh + verb + thing + kepada saya? (could you ... to me?) |
+| `vocab.belakang bawah.meaning` | Lower back. | 腰。 | Lower back. |
+| `vocab.sakit tumpul.meaning` | A dull ache. | 鈍い痛み。 | Dull ache. |
+| `vocab.lega.meaning` | Relieved; eased (melegakan = to ease). | 楽になる、ほっとする（melegakan＝和らげる）。 | Relieved; eased. |
+| `episode.physio_session.title` | The physio session | リハビリ | Rehabilitation session |
+| `episode.physio_session.blurb` | Describe your back pain clearly (where, how long, when it is worse) and rate it on a scale. Then check the exercise instructions so you do them right at home. | 腰の痛みを（どこが、いつから、いつひどくなるか）はっきり説明し、数字でも伝えましょう。そのあと、家で正しくできるように運動のやり方を確認します。 | Explain your back pain clearly (where, since when, when worse) and give a number. Then check how to do the exercises so you do them correctly at home. |
+| `scene.ps1_the_pain.title` | The pain | 痛み | The pain |
+| `scene.ps2_the_exercises.title` | The exercises | 運動 | Exercises |
+| `note.reps` | Exercise plan | ストレッチの回数 | How many stretches |
+| `note.reps.why` | How many times, and how often. Easy to get wrong at home. | 何回、1日に何度やるかです。家だとまちがえやすいです。 | How many times and how often a day. Easy to get wrong at home. |
+| `explain.describe_pain_well` | Health workers need four things: where it hurts, since when, what makes it worse or better, and how bad it is. One word ("back") starts a long round of questions. | 医療スタッフが知りたいのは四つです。どこが痛いか、いつからか、何でひどくなるか（楽になるか）、どのくらい痛いか。「腰」の一言だけだと、たくさん質問されることになります。 | Medical staff want four things: where it hurts, since when, what makes it worse (or better), and how bad. Only one word, "back", leads to many questions. |
+| `explain.pain_scale` | Clinics often use a 0 to 10 pain scale: 0 is no pain, 10 is the worst imaginable. A number lets them compare visits. "Very bad" could mean anything. | 病院やクリニックでは、0から10の痛みのスケールがよく使われます。0は痛みなし、10は想像できる最悪の痛みです。数字があると、前回とくらべることができます。「すごく痛い」では、どのくらいかわかりません。 | Clinics often use a 0-10 pain scale: 0 no pain, 10 the worst imaginable. With a number they can compare with last time. "It really hurts" doesn't tell them how much. |
+| `game.physio_return_front.hint` | Boleh + saya + tempah + noun + time? (can I book ...?) | Boleh + saya + tempah + 名詞 + 時期?（〜を予約できますか） | Boleh + saya + tempah + noun + time? (can I book ...?) |
 
 Model sentences by band (Malay):
 
@@ -3602,10 +3737,13 @@ Model sentences by band (Malay):
 | `admit_coffee` | Maaf. Saya minum kopi pagi ini, dengan gula. | Sebenarnya, maaf, saya minum kopi manis pagi ini. Saya terlupa. | Maaf, sebenarnya tidak. Saya terminum kopi manis pagi ini tanpa sedar. Adakah itu masalah? | Saya perlu berterus terang: saya minum kopi manis pagi ini tanpa sedar. Adakah ia akan menjejaskan keputusan? |
 | `ask_rebook` | Saya mahu keputusan yang betul. Boleh saya datang esok? | Saya mahu keputusan yang tepat. Boleh saya datang semula esok pagi? | Saya lebih suka keputusan yang tepat. Boleh saya tukar ke esok pagi? | Saya tidak mahu keputusannya terjejas. Bolehkah saya menempah semula untuk awal pagi esok? |
 | `ask_results` | Terima kasih. Teruk ke? Apa saya perlu buat? | Terima kasih sebab telefon. Teruk ke? Saya perlu makan ubat? | Terima kasih kerana maklumkan. Adakah ia cukup tinggi sampai perlu ubat, atau buat masa ini cukup jaga makan? | Terima kasih kerana menelefon. Untuk memastikan saya faham: adakah bacaan itu di sempadan, atau sesuatu yang membimbangkan? Dan adakah ubat disyorkan pada peringkat ini? |
+| `describe_pain` | Belakang bawah saya sakit. Sudah tiga minggu. Teruk waktu petang. | Belakang bawah saya sakit sejak tiga minggu. Jadi lebih teruk waktu petang, lepas kerja. | Saya rasa sakit tumpul di belakang bawah sejak lebih kurang tiga minggu. Paling teruk waktu petang, selepas seharian di meja. | Sejak tiga minggu lalu, saya mengalami sakit tumpul di seluruh belakang bawah; ia bertambah sepanjang hari dan memuncak pada waktu petang, selepas berjam-jam di meja. |
+| `rate_pain` | Lebih kurang 5. Jalan buat ia lega. | Lebih kurang 5 waktu petang. Lebih baik bila saya jalan-jalan. | Sekitar 5 waktu petang, mungkin 2 waktu pagi. Berjalan nampaknya melegakannya. | Saya rasa 5 menjelang petang, turun ke 2 awal pagi. Bangun dan berjalan seolah-olah melegakannya sedikit. |
+| `check_exercise` | Okey ke kalau sakit masa buat? | Saya nak semak: 10 kali, dua kali sehari. Okey ke kalau sakit sikit? | Jadi, 10 kali, dua kali sehari. Patutkah saya rasa regangan, atau berhenti kalau mula sakit? | Sepuluh ulangan, dua kali sehari; saya faham. Adakah saya sepatutnya merasa regangan yang lembut, atau perlu berhenti jika ia menjadi sakit? |
 
 ## ms: home-condo
 
-Stories: `content/packs/home-condo/targets/ms/story/aircon_repair.ink`, `content/packs/home-condo/targets/ms/story/blocked_car.ink`, `content/packs/home-condo/targets/ms/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ms/story/lift_chat.ink`, `content/packs/home-condo/targets/ms/story/moving_out.ink`, `content/packs/home-condo/targets/ms/story/new_neighbour.ink`, `content/packs/home-condo/targets/ms/story/noisy_renovation.ink`, `content/packs/home-condo/targets/ms/story/visitor_parking.ink`
+Stories: `content/packs/home-condo/targets/ms/story/aircon_repair.ink`, `content/packs/home-condo/targets/ms/story/barking_dog.ink`, `content/packs/home-condo/targets/ms/story/blocked_car.ink`, `content/packs/home-condo/targets/ms/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ms/story/lift_chat.ink`, `content/packs/home-condo/targets/ms/story/moving_out.ink`, `content/packs/home-condo/targets/ms/story/new_neighbour.ink`, `content/packs/home-condo/targets/ms/story/noisy_renovation.ink`, `content/packs/home-condo/targets/ms/story/visitor_parking.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -3756,6 +3894,17 @@ Stories: `content/packs/home-condo/targets/ms/story/aircon_repair.ink`, `content
 | `note.meeting` | His meeting | 中島さんの会議 | His meeting |
 | `note.meeting.why` | The time he had to be at work. Asking about it later shows you care. | 中島さんが会社に着かなければならなかった時間です。あとで聞くと、気にかけていることが伝わります。 | The time he had to be at work. Asking about it later shows you care. |
 | `game.hassan_thanks_front.hint` | Terima kasih + sebab + verb, + person (thanks for ...) | Terima kasih + sebab + 動詞, + 人（〜してくれてありがとう） | Terima kasih + sebab + verb, + person (thanks for ...) |
+| `vocab.menyalak.meaning` | To bark. | ほえる。 | To bark. |
+| `vocab.perasan.meaning` | To notice. | 気づく。 | To notice. |
+| `vocab.berkesan.meaning` | Effective; works well. | 効果がある。 | Effective. |
+| `episode.barking_dog.title` | The barking dog | ほえる犬 | The barking dog |
+| `episode.barking_dog.blurb` | The dog next door barks all day while you work from home. Raise it gently, listen to your neighbour's side, and agree on something that helps you both. | 在宅勤務中、となりの犬が一日中ほえています。やさしく切り出し、お隣さんの事情を聞いて、お互いに助かる方法を決めましょう。 | While you work from home, the neighbour's dog barks all day. Bring it up gently, hear the neighbour's situation, and decide on something that helps both. |
+| `scene.bd1_the_knock.title` | The knock | ノック | The knock |
+| `scene.bd2_wednesday.title` | Wednesday | 水曜日 | Wednesday |
+| `note.alone` | When the dog is alone | 犬がひとりの時間 | Time the dog is alone |
+| `note.alone.why` | Why he barks: he is alone all day. | ほえる理由です。一日中ひとりなのです。 | The reason he barks: he is alone all day. |
+| `explain.complain_softly` | A neighbour complaint goes best when you name the effect on you ("I work from home") rather than blame ("your dog is annoying"), then listen. Neighbours often do not know there is a problem. | 近所への苦情は、相手を責める（「犬がうるさい」）より、自分への影響（「在宅で仕事をしていて」）を伝えるほうがうまくいきます。そのあと相手の話を聞きましょう。お隣さんは、問題に気づいていないことも多いです。 | A complaint to a neighbour goes better if you say the effect on you ("I work from home") rather than blaming ("the dog is noisy"), and then listen. Neighbours often have not noticed the problem. |
+| `game.dog_next_front.hint` | Jumpa + name + day + depan! (see ... next ...) | Jumpa + 名前 + 曜日 + depan!（また来週の〜に） | Jumpa + name + day + depan! (see ... next ...) |
 
 Model sentences by band (Malay):
 
@@ -3784,10 +3933,13 @@ Model sentences by band (Malay):
 | `apologise_block` | Maaf! Ya, itu kereta saya. Saya alih sekarang. | Maaf sangat, Encik Hassan! Itu kereta saya. Saya alih sekarang juga. | Saya betul-betul minta maaf, Encik Hassan, itu kereta saya. Saya angkat kotak dan tak sedar masa berlalu. Saya alihkan sekarang. | Saya mohon maaf, Encik Hassan; ini sepenuhnya salah saya. Saya mengangkat kotak ke atas dan langsung tidak sedar masa berlalu. Saya akan mengalihkannya sekarang. |
 | `own_it` | Encik betul. Maaf encik lewat. Saya alih sekarang. | Encik betul, dan saya minta maaf encik lewat sebab saya. Saya alih sekarang. | Encik memang betul, dan saya minta maaf kerana buat encik lewat. Ia takkan berulang. Saya alihkan sekarang. | Encik memang betul, dan saya memohon maaf kerana menyebabkan encik lewat ke mesyuarat. Ia tidak akan berulang; saya alihkan sekarang juga. |
 | `make_amends` | Hai, Encik Hassan. Maaf pasal pagi tadi. Encik sempat mesyuarat pukul 9? Ini untuk encik. | Hai, Encik Hassan. Maaf sekali lagi pasal pagi tadi. Sempat mesyuarat pukul 9? Saya bawa kuih untuk encik. | Encik Hassan, saya minta maaf sekali lagi tentang pagi tadi. Harap encik sempat mesyuarat pukul 9. Ini, sedikit kuih tanda maaf. | Encik Hassan, saya ingin memohon maaf sekali lagi atas kejadian pagi tadi. Saya harap encik sempat ke mesyuarat pukul 9; sila ambil kuih ini sebagai tanda maaf. |
+| `raise_dog` | Helo, Puan Lee. Maaf ganggu. Anjing puan selalu bising waktu siang. | Hai, Puan Lee. Maaf ganggu. Saya kerja dari rumah, dan anjing puan selalu bising waktu siang. | Hai, Puan Lee, maaf ganggu pada hari Sabtu. Saya bekerja dari rumah, dan saya perasan anjing puan banyak menyalak semasa puan keluar. | Selamat pagi, Puan Lee; maaf mengganggu pada hujung minggu. Saya bekerja dari rumah, dan mungkin puan tidak sedar, tetapi anjing puan agak kerap menyalak semasa puan tiada. |
+| `suggest_fix` | Saya faham. Dia sunyi. Mungkin ada orang bawa jalan waktu tengah hari? | Saya faham; dia sunyi. Boleh ada orang bawa dia jalan waktu tengah hari? | Masuk akal; mungkin dia cuma sunyi. Kalau ada pembawa anjing berjalan waktu tengah hari, boleh membantu? Saya pun boleh bawa dia sekali seminggu. | Itu sangat masuk akal; tentu dia kesunyian. Bagaimana jika seseorang membawanya berjalan pada waktu tengah hari? Saya sendiri sanggup melakukannya sekali seminggu, jika itu membantu. |
+| `report_back` | Dia sangat gembira! Dan senyap lepas jalan. Terima kasih. | Dia suka sangat! Dan petang tadi jauh lebih senyap, jadi terima kasih sebab tempah pembawa anjing. | Dia sangat seronok! Petang tadi jauh lebih senyap, jadi idea itu memang berkesan. Terima kasih sebab cepat bertindak. | Dia gembira sekali! Petang tadi ketara lebih senyap, jadi saya rasa pembawa anjing itu benar-benar membawa perubahan. Terima kasih kerana bertindak begitu pantas. |
 
 ## ms: office
 
-Stories: `content/packs/office/targets/ms/story/annual_leave.ink`, `content/packs/office/targets/ms/story/chatty_colleague.ink`, `content/packs/office/targets/ms/story/extra_task.ink`, `content/packs/office/targets/ms/story/feedback_junior.ink`, `content/packs/office/targets/ms/story/meeting_disagree.ink`, `content/packs/office/targets/ms/story/new_joiner.ink`, `content/packs/office/targets/ms/story/report_deadline.ink`, `content/packs/office/targets/ms/story/sick_day.ink`, `content/packs/office/targets/ms/story/standup_update.ink`, `content/packs/office/targets/ms/story/team_dinner.ink`
+Stories: `content/packs/office/targets/ms/story/annual_leave.ink`, `content/packs/office/targets/ms/story/azula_town_hall.ink`, `content/packs/office/targets/ms/story/chatty_colleague.ink`, `content/packs/office/targets/ms/story/extra_task.ink`, `content/packs/office/targets/ms/story/feedback_junior.ink`, `content/packs/office/targets/ms/story/meeting_disagree.ink`, `content/packs/office/targets/ms/story/new_joiner.ink`, `content/packs/office/targets/ms/story/report_deadline.ink`, `content/packs/office/targets/ms/story/sick_day.ink`, `content/packs/office/targets/ms/story/standup_update.ink`, `content/packs/office/targets/ms/story/team_dinner.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -3974,6 +4126,18 @@ Stories: `content/packs/office/targets/ms/story/annual_leave.ink`, `content/pack
 | `note.launch.why` | The busiest day of the month. Your dates need to work around it. | その月でいちばん忙しい日です。休みの日程は、この日を避ける必要があります。 | The busiest day of the month. Your leave dates need to avoid it. |
 | `explain.ask_dont_announce` | "I'm going on holiday" sounds like the decision is made. Asking ("Could I take leave from ... to ...?"), giving a reason, and showing how the work will be covered makes it easy for your manager to say yes. Book flights after approval if you can. | 「旅行に行きます」だと、もう決めたことのように聞こえます。「〜から〜まで休みをいただけますか」と相談し、理由を言い、仕事をどうカバーするか示せば、上司も「いいよ」と言いやすくなります。日本では「報告」より「相談」の形が好まれます。できれば、許可をもらってから航空券を買いましょう。 | "I'm going on a trip" sounds like it is already decided. If you consult ("Could I have leave from ... to ...?"), give a reason and show how the work will be covered, the boss can easily say yes. In Japan, a "consultation" is preferred to a "report". If possible, buy the plane ticket after getting approval. |
 | `game.leave_note.hint` | Dates, reason (urusan keluarga), who covers, where the notes are. | 日付、理由（urusan keluarga）、だれが担当するか、メモの場所。 | Dates, reason (family matters), who covers, where the notes are. |
+| `vocab.town hall.meaning` | Town hall (all-staff meeting with leaders). | 全社集会。 | All-company meeting. |
+| `vocab.berkuat kuasa.meaning` | To take effect. | 施行される、有効になる。 | To take effect. |
+| `vocab.rintis.meaning` | A pilot (trial run). | 試行、パイロット。 | Pilot; trial. |
+| `episode.azula_town_hall.title` | The town hall | 全社集会 | The all-company meeting |
+| `episode.azula_town_hall.blurb` | At the yearly town hall, ask the chairperson, Ms Azula, about the remote-work policy. She wants one clear question, so narrow yours down, then sum up her answer. | 年に一度の全社集会で、アズーラ会長にリモートワーク制度について質問します。会長が求めるのは明確な質問一つ。質問を絞り、答えをまとめましょう。 | At the annual all-company meeting, ask Chairperson Azula about the remote-work system. She wants one clear question. Narrow your question and sum up the answer. |
+| `scene.th1_the_question.title` | The question | 質問 | The question |
+| `scene.th2_the_summary.title` | The summary | まとめ | Summary |
+| `note.start` | Pilot start | 試行の開始日 | Start date of the trial |
+| `note.start.why` | When the remote-work pilot begins. Your team will ask you. | リモートワークの試行が始まる日です。チームに聞かれます。 | The day the remote-work trial starts. Your team will ask. |
+| `explain.town_hall_questions` | At a town hall, say who you are (name or team) before your question, keep it short and polite, and thank the speaker. Senior leaders often prefer a direct, specific question to a long introduction. | 全社集会では、質問の前に所属や名前を名乗り、短くていねいに質問して、お礼を言いましょう。役員は、長い前置きより、率直で具体的な質問を好むことが多いです。 | At an all-company meeting, state your department or name before the question, ask briefly and politely, and say thank you. Executives often prefer a frank, specific question to a long preamble. |
+| `explain.narrow_your_question` | "Tell us more" is hard to answer. Narrow it to one or two specific points (when? who?). If someone pushes you to be specific, it is not rude: it is a chance to ask a better question. | 「詳しく教えてください」は答えにくい質問です。「いつ？」「だれが対象？」のように、一つか二つの具体的な点に絞りましょう。具体的にと言われるのは失礼なことではなく、よりよい質問をするチャンスです。 | "Please tell me in detail" is hard to answer. Narrow it to one or two specific points, like "when?" or "who is covered?". Being asked to be specific is not rude; it is a chance to ask a better question. |
+| `game.town_hall_email.hint` | Thank (terima kasih kerana menjawab), recap, the date, close. | お礼（terima kasih kerana menjawab）、まとめ、日付、結び。 | Thanks (thank you for answering), summary, date, closing. |
 
 Model sentences by band (Malay):
 
@@ -4008,6 +4172,9 @@ Model sentences by band (Malay):
 | `ask_leave` | Ya. Boleh saya cuti dari 14 hingga 18 haribulan bulan depan? | Ya, Encik Lim. Saya nak ambil cuti dari 14 hingga 18 haribulan bulan depan, untuk majlis kahwin sepupu saya. | Ya, terima kasih. Saya hendak bertanya tentang cuti dari 14 hingga 18 haribulan bulan depan. Sepupu saya akan berkahwin di Melbourne. | Terima kasih kerana meluangkan masa. Saya berharap dapat mengambil cuti tahunan dari 14 hingga 18 haribulan bulan depan; sepupu saya akan berkahwin di Melbourne. |
 | `propose_cover` | Saya tahu. Pelancaran 10 haribulan. Saya pergi lepas itu. Daniel boleh tolong. | Saya tahu. Tapi pelancaran 10 haribulan, dan saya pergi lepas itu. Daniel boleh ganti kerja saya. | Saya faham. Pelancaran pada 10 haribulan, jadi cuti saya jauh selepas itu. Saya akan serah tugas kepada Daniel sebelum pergi. | Itu wajar. Tarikh cuti saya selepas pelancaran pada 10 haribulan, jadi waktu paling genting sudah berlalu. Saya akan pastikan Daniel menerima serahan tugas yang lengkap sebelum saya pergi. |
 | `thank_daniel` | Terima kasih, Daniel. Saya beri nota saya sebelum pergi. | Terima kasih, Daniel. Saya hantar semua nota saya sebelum pergi. | Terima kasih, Daniel. Saya akan terangkan semuanya minggu sebelumnya, supaya tiada yang tercicir. | Terima kasih, Daniel; saya terhutang budi. Saya akan menerangkan semuanya pada minggu sebelumnya supaya tiada perkara yang tercicir. |
+| `ask_chair` | Selamat pagi. Saya ada soalan tentang kerja dari rumah. | Selamat pagi, Puan Azula. Saya dari Pemasaran. Boleh saya tanya tentang polisi kerja jarak jauh? | Selamat pagi, Puan Azula. Saya dari bahagian Pemasaran. Bolehkah puan terangkan sedikit lagi tentang polisi kerja jarak jauh yang baharu? | Selamat pagi, Puan Azula, dan terima kasih atas taklimat tadi. Saya dari bahagian Pemasaran; saya ingin memohon penjelasan lanjut tentang polisi kerja jarak jauh. |
+| `narrow_question` | Bila ia mula, dan untuk semua pasukan ke? | Maaf. Soalan saya: bila ia mula, dan adakah untuk semua pasukan? | Baik. Secara khusus: bila ia bermula, dan adakah ia untuk semua pasukan atau sebahagian sahaja? | Wajar. Dua perkara, kalau begitu: bila ia berkuat kuasa, dan adakah ia akan dilaksanakan secara menyeluruh atau hanya untuk pasukan tertentu? |
+| `sum_up_chair` | Ya, terima kasih. Jadi, Kewangan dan IT dulu, dari 1 Januari, dan pasukan lain bulan Jun? | Ya, terima kasih. Jadi ia mula dengan Kewangan dan IT pada 1 Januari, dan kami yang lain ikut bulan Jun kalau semuanya baik? | Ya, terima kasih. Untuk mengesahkan: rintis bersama Kewangan dan IT mulai 1 Januari, dan pasukan lain mulai Jun jika rintis itu berjaya. | Ya, terima kasih. Kesimpulannya, Kewangan dan IT akan merintis dari 1 Januari, dan sekiranya berjaya, polisi ini akan dilaksanakan untuk semua pada bulan Jun. |
 
 ## ms: social
 

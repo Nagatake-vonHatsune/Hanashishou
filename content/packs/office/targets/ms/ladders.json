@@ -918,5 +918,103 @@
         "affixed_verbs"
       ]
     }
+  },
+  "ask_chair": {
+    "1": {
+      "text": "Selamat pagi. Saya ada soalan tentang kerja dari rumah.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Selamat pagi, Puan Azula. Saya dari Pemasaran. Boleh saya tanya tentang polisi kerja jarak jauh?",
+      "features": [
+        "polite_opener",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Selamat pagi, Puan Azula. Saya dari bahagian Pemasaran. Bolehkah puan terangkan sedikit lagi tentang polisi kerja jarak jauh yang baharu?",
+      "features": [
+        "polite_opener",
+        "indirect_request",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Selamat pagi, Puan Azula, dan terima kasih atas taklimat tadi. Saya dari bahagian Pemasaran; saya ingin memohon penjelasan lanjut tentang polisi kerja jarak jauh.",
+      "features": [
+        "appreciation_verb",
+        "indirect_request",
+        "softer_modal",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "narrow_question": {
+    "1": {
+      "text": "Bila ia mula, dan untuk semua pasukan ke?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Maaf. Soalan saya: bila ia mula, dan adakah untuk semua pasukan?",
+      "features": [
+        "apology_opener",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "Baik. Secara khusus: bila ia bermula, dan adakah ia untuk semua pasukan atau sebahagian sahaja?",
+      "features": [
+        "precise_detail",
+        "offers_options",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Wajar. Dua perkara, kalau begitu: bila ia berkuat kuasa, dan adakah ia akan dilaksanakan secara menyeluruh atau hanya untuk pasukan tertentu?",
+      "features": [
+        "positive_agreement",
+        "natural_idiom",
+        "offers_options",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "sum_up_chair": {
+    "1": {
+      "text": "Ya, terima kasih. Jadi, Kewangan dan IT dulu, dari 1 Januari, dan pasukan lain bulan Jun?",
+      "features": [
+        "full_summary",
+        "tag_check"
+      ]
+    },
+    "2": {
+      "text": "Ya, terima kasih. Jadi ia mula dengan Kewangan dan IT pada 1 Januari, dan kami yang lain ikut bulan Jun kalau semuanya baik?",
+      "features": [
+        "full_summary",
+        "condition_clause"
+      ]
+    },
+    "3": {
+      "text": "Ya, terima kasih. Untuk mengesahkan: rintis bersama Kewangan dan IT mulai 1 Januari, dan pasukan lain mulai Jun jika rintis itu berjaya.",
+      "features": [
+        "check_opener",
+        "full_summary",
+        "condition_clause",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Ya, terima kasih. Kesimpulannya, Kewangan dan IT akan merintis dari 1 Januari, dan sekiranya berjaya, polisi ini akan dilaksanakan untuk semua pada bulan Jun.",
+      "features": [
+        "check_opener",
+        "phrasal_verb",
+        "condition_clause",
+        "affixed_verbs"
+      ]
+    }
   }
 }

@@ -467,5 +467,107 @@
         "affixed_verbs"
       ]
     }
+  },
+  "describe_pain": {
+    "1": {
+      "text": "Belakang bawah saya sakit. Sudah tiga minggu. Teruk waktu petang.",
+      "features": [
+        "basic_statement",
+        "duration"
+      ]
+    },
+    "2": {
+      "text": "Belakang bawah saya sakit sejak tiga minggu. Jadi lebih teruk waktu petang, lepas kerja.",
+      "features": [
+        "duration",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "Saya rasa sakit tumpul di belakang bawah sejak lebih kurang tiga minggu. Paling teruk waktu petang, selepas seharian di meja.",
+      "features": [
+        "precise_noun",
+        "duration",
+        "specifies_time",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Sejak tiga minggu lalu, saya mengalami sakit tumpul di seluruh belakang bawah; ia bertambah sepanjang hari dan memuncak pada waktu petang, selepas berjam-jam di meja.",
+      "features": [
+        "precise_noun",
+        "duration",
+        "adds_development",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "rate_pain": {
+    "1": {
+      "text": "Lebih kurang 5. Jalan buat ia lega.",
+      "features": [
+        "precise_detail",
+        "adds_detail"
+      ]
+    },
+    "2": {
+      "text": "Lebih kurang 5 waktu petang. Lebih baik bila saya jalan-jalan.",
+      "features": [
+        "precise_detail",
+        "specifies_time",
+        "adds_detail"
+      ]
+    },
+    "3": {
+      "text": "Sekitar 5 waktu petang, mungkin 2 waktu pagi. Berjalan nampaknya melegakannya.",
+      "features": [
+        "precise_detail",
+        "contrast",
+        "hedge",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Saya rasa 5 menjelang petang, turun ke 2 awal pagi. Bangun dan berjalan seolah-olah melegakannya sedikit.",
+      "features": [
+        "precise_detail",
+        "contrast",
+        "natural_idiom",
+        "hedge",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "check_exercise": {
+    "1": {
+      "text": "Okey ke kalau sakit masa buat?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Saya nak semak: 10 kali, dua kali sehari. Okey ke kalau sakit sikit?",
+      "features": [
+        "check_opener",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Jadi, 10 kali, dua kali sehari. Patutkah saya rasa regangan, atau berhenti kalau mula sakit?",
+      "features": [
+        "full_summary",
+        "offers_options",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Sepuluh ulangan, dua kali sehari; saya faham. Adakah saya sepatutnya merasa regangan yang lembut, atau perlu berhenti jika ia menjadi sakit?",
+      "features": [
+        "full_summary",
+        "natural_idiom",
+        "offers_options",
+        "affixed_verbs"
+      ]
+    }
   }
 }

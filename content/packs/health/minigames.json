@@ -43,5 +43,14 @@
       "phone",
       "from"
     ]
+  },
+  "physio_return_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "Can I book another session next week?",
+    "distractors": [
+      "last",
+      "cancel"
+    ]
   }
 }

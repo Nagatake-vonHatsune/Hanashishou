@@ -921,5 +921,73 @@
         "地域"
       ]
     }
+  },
+  "腰": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "腰が痛い"
+    ],
+    "examples": {
+      "2": "腰が痛いです。",
+      "3": "長く座ると腰が痛くなります。"
+    },
+    "gap": {
+      "sentence": "長く座ると___が痛くなります。",
+      "distractors": [
+        "首",
+        "足"
+      ]
+    }
+  },
+  "鈍い": {
+    "band": 4,
+    "pos": "adjective",
+    "synonyms": [],
+    "antonyms": [
+      "鋭い"
+    ],
+    "collocations": [
+      "鈍い痛み"
+    ],
+    "examples": {
+      "3": "鈍い痛みがあります。",
+      "4": "腰全体に鈍い痛みが続いております。"
+    },
+    "gap": {
+      "sentence": "腰に___痛みがあります。",
+      "distractors": [
+        "にぶく",
+        "ぬるい"
+      ],
+      "answer": "鈍い"
+    }
+  },
+  "和らぐ": {
+    "band": 4,
+    "pos": "verb",
+    "synonyms": [
+      "楽になる"
+    ],
+    "antonyms": [
+      "ひどくなる"
+    ],
+    "collocations": [
+      "痛みが和らぐ"
+    ],
+    "examples": {
+      "3": "歩くと痛みが和らぎます。",
+      "4": "立ち上がって歩くと、多少和らぐように感じます。"
+    },
+    "gap": {
+      "sentence": "歩くと少し___気がします。",
+      "distractors": [
+        "柔らかい",
+        "和む"
+      ],
+      "answer": "和らぐ"
+    }
   }
 }

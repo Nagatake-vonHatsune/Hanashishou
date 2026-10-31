@@ -243,5 +243,30 @@
       "Saya pergi saja.",
       "Balik bila-bila."
     ]
+  },
+  "town_hall_email": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Terima kasih kerana menjawab soalan saya hari ini.",
+        "role": "opener"
+      },
+      {
+        "text": "Saya akan maklumkan pasukan saya tentang rintis itu",
+        "role": "detail"
+      },
+      {
+        "text": "yang bermula pada 1 Januari.",
+        "role": "time"
+      },
+      {
+        "text": "Kami menantikan perkembangannya.",
+        "role": "check"
+      }
+    ],
+    "distractors": [
+      "Kenapa lambat sangat?",
+      "Suka hatilah."
+    ]
   }
 }

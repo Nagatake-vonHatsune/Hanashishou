@@ -730,5 +730,107 @@
         "affixed_verbs"
       ]
     }
+  },
+  "raise_dog": {
+    "1": {
+      "text": "Helo, Puan Lee. Maaf ganggu. Anjing puan selalu bising waktu siang.",
+      "features": [
+        "apology_opener",
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Hai, Puan Lee. Maaf ganggu. Saya kerja dari rumah, dan anjing puan selalu bising waktu siang.",
+      "features": [
+        "apology_opener",
+        "explains_effect"
+      ]
+    },
+    "3": {
+      "text": "Hai, Puan Lee, maaf ganggu pada hari Sabtu. Saya bekerja dari rumah, dan saya perasan anjing puan banyak menyalak semasa puan keluar.",
+      "features": [
+        "apology_opener",
+        "explains_effect",
+        "hedge",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Selamat pagi, Puan Lee; maaf mengganggu pada hujung minggu. Saya bekerja dari rumah, dan mungkin puan tidak sedar, tetapi anjing puan agak kerap menyalak semasa puan tiada.",
+      "features": [
+        "apology_opener",
+        "face_saving",
+        "hedge",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "suggest_fix": {
+    "1": {
+      "text": "Saya faham. Dia sunyi. Mungkin ada orang bawa jalan waktu tengah hari?",
+      "features": [
+        "shows_empathy",
+        "possibility_question"
+      ]
+    },
+    "2": {
+      "text": "Saya faham; dia sunyi. Boleh ada orang bawa dia jalan waktu tengah hari?",
+      "features": [
+        "shows_empathy",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Masuk akal; mungkin dia cuma sunyi. Kalau ada pembawa anjing berjalan waktu tengah hari, boleh membantu? Saya pun boleh bawa dia sekali seminggu.",
+      "features": [
+        "shows_empathy",
+        "offers_alternative",
+        "offers_own_action",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Itu sangat masuk akal; tentu dia kesunyian. Bagaimana jika seseorang membawanya berjalan pada waktu tengah hari? Saya sendiri sanggup melakukannya sekali seminggu, jika itu membantu.",
+      "features": [
+        "shows_empathy",
+        "offers_alternative",
+        "conditional_offer",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "report_back": {
+    "1": {
+      "text": "Dia sangat gembira! Dan senyap lepas jalan. Terima kasih.",
+      "features": [
+        "basic_statement",
+        "appreciation_verb"
+      ]
+    },
+    "2": {
+      "text": "Dia suka sangat! Dan petang tadi jauh lebih senyap, jadi terima kasih sebab tempah pembawa anjing.",
+      "features": [
+        "explains_effect",
+        "specific_praise"
+      ]
+    },
+    "3": {
+      "text": "Dia sangat seronok! Petang tadi jauh lebih senyap, jadi idea itu memang berkesan. Terima kasih sebab cepat bertindak.",
+      "features": [
+        "explains_effect",
+        "natural_idiom",
+        "specific_praise",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Dia gembira sekali! Petang tadi ketara lebih senyap, jadi saya rasa pembawa anjing itu benar-benar membawa perubahan. Terima kasih kerana bertindak begitu pantas.",
+      "features": [
+        "natural_idiom",
+        "explains_effect",
+        "specific_praise",
+        "affixed_verbs"
+      ]
+    }
   }
 }

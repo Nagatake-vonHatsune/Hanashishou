@@ -684,5 +684,101 @@
         "natural_idiom"
       ]
     }
+  },
+  "raise_dog": {
+    "1": {
+      "text": "Hello, Mrs Lee. Sorry to bother you. Your dog barks a lot in the day.",
+      "features": [
+        "apology_opener",
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Hi, Mrs Lee. Sorry to bother you. I work from home, and your dog barks quite a lot during the day.",
+      "features": [
+        "apology_opener",
+        "explains_effect"
+      ]
+    },
+    "3": {
+      "text": "Hi, Mrs Lee, sorry to bother you on a Saturday. I work from home, and I've noticed your dog barks a lot while you're out.",
+      "features": [
+        "apology_opener",
+        "explains_effect",
+        "hedge"
+      ]
+    },
+    "4": {
+      "text": "Morning, Mrs Lee; sorry to bother you on a weekend. I work from home, and I'm not sure you're aware, but your dog seems to bark quite a lot while you're out.",
+      "features": [
+        "apology_opener",
+        "face_saving",
+        "hedge"
+      ]
+    }
+  },
+  "suggest_fix": {
+    "1": {
+      "text": "I understand. He is lonely. Maybe a dog walker at lunch?",
+      "features": [
+        "shows_empathy",
+        "possibility_question"
+      ]
+    },
+    "2": {
+      "text": "I understand; he's lonely. Could someone walk him at lunchtime?",
+      "features": [
+        "shows_empathy",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "That makes sense; he's probably just lonely. Would a dog walker at lunchtime help? I could even take him out once a week.",
+      "features": [
+        "shows_empathy",
+        "offers_alternative",
+        "offers_own_action"
+      ]
+    },
+    "4": {
+      "text": "That makes complete sense; he must get lonely. What if someone took him out at lunchtime? I'd be happy to do it myself once a week, if that helps.",
+      "features": [
+        "shows_empathy",
+        "offers_alternative",
+        "conditional_offer"
+      ]
+    }
+  },
+  "report_back": {
+    "1": {
+      "text": "He was very happy! And it was quiet after the walk. Thank you.",
+      "features": [
+        "basic_statement",
+        "appreciation_verb"
+      ]
+    },
+    "2": {
+      "text": "He loved it! And it was much quieter in the afternoon, so thank you for booking the walker.",
+      "features": [
+        "explains_effect",
+        "specific_praise"
+      ]
+    },
+    "3": {
+      "text": "He had a great time! And the afternoon was so much quieter, so the walker idea's clearly working. Thanks for sorting it so quickly.",
+      "features": [
+        "explains_effect",
+        "natural_idiom",
+        "specific_praise"
+      ]
+    },
+    "4": {
+      "text": "He had a whale of a time! The afternoon was noticeably quieter too, so I think the walker's made all the difference. Thanks for acting on it so quickly.",
+      "features": [
+        "natural_idiom",
+        "explains_effect",
+        "specific_praise"
+      ]
+    }
   }
 }

@@ -705,5 +705,104 @@
         "humble_keigo"
       ]
     }
+  },
+  "raise_dog": {
+    "1": {
+      "text": "こんにちは、高橋さん。すみません。昼間、犬がよくほえています。",
+      "features": [
+        "apology_opener",
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "こんにちは、高橋さん。お休みのところすみません。在宅で仕事をしているんですが、昼間、ワンちゃんがよくほえていて。",
+      "features": [
+        "apology_opener",
+        "explains_effect"
+      ]
+    },
+    "3": {
+      "text": "おはようございます、高橋さん。土曜日にすみません。在宅勤務をしているんですが、お留守の間、ワンちゃんがかなりほえているようでして。",
+      "features": [
+        "apology_opener",
+        "explains_effect",
+        "hedge"
+      ]
+    },
+    "4": {
+      "text": "おはようございます。お休みのところ申し訳ありません。在宅で仕事をしておりまして、ご存じないかもしれませんが、お留守の間、ワンちゃんがかなりほえているようなんです。",
+      "features": [
+        "apology_opener",
+        "face_saving",
+        "hedge",
+        "humble_keigo"
+      ]
+    }
+  },
+  "suggest_fix": {
+    "1": {
+      "text": "そうですね。さびしいですね。お昼に散歩はどうですか。",
+      "features": [
+        "shows_empathy",
+        "possibility_question"
+      ]
+    },
+    "2": {
+      "text": "わかります。さびしいんですね。お昼にだれかが散歩に連れて行くのはどうでしょう。",
+      "features": [
+        "shows_empathy",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "それは仕方ないですね。きっとさびしいんだと思います。お昼にペットシッターさんを頼むのはどうでしょう。週に一度なら、わたしが散歩に連れて行ってもいいですよ。",
+      "features": [
+        "shows_empathy",
+        "offers_alternative",
+        "offers_own_action"
+      ]
+    },
+    "4": {
+      "text": "ごもっともです。一日中ひとりでは、さびしいですよね。お昼にどなたかに散歩をお願いするのはいかがでしょう。週に一度でしたら、わたしがお連れしてもかまいません。",
+      "features": [
+        "shows_empathy",
+        "offers_alternative",
+        "conditional_offer",
+        "humble_keigo"
+      ]
+    }
+  },
+  "report_back": {
+    "1": {
+      "text": "とてもうれしそうでした！散歩のあとは静かでした。ありがとうございます。",
+      "features": [
+        "basic_statement",
+        "appreciation_verb"
+      ]
+    },
+    "2": {
+      "text": "すごく喜んでいましたよ！午後はずっと静かでした。ペットシッターさんを頼んでくださって、ありがとうございます。",
+      "features": [
+        "explains_effect",
+        "specific_praise"
+      ]
+    },
+    "3": {
+      "text": "とても楽しそうでした！午後はずいぶん静かだったので、効果があったみたいです。すぐに対応してくださって、ありがとうございます。",
+      "features": [
+        "explains_effect",
+        "natural_idiom",
+        "specific_praise"
+      ]
+    },
+    "4": {
+      "text": "大はしゃぎでしたよ。午後は見違えるほど静かで、ペットシッターさんの効果は大きかったと思います。早速ご対応いただき、本当にありがとうございました。",
+      "features": [
+        "natural_idiom",
+        "explains_effect",
+        "specific_praise",
+        "humble_keigo"
+      ]
+    }
   }
 }
