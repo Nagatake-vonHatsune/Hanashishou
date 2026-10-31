@@ -9,7 +9,7 @@ import { choiceValue, SPEAK_VALUES, type Signal, type SpeakRating } from '../lev
 import { applySignal } from './signals';
 import { checkRecall, words, type Note, type RecallCheck } from '../notepad';
 import { evaluate, type EvalResult, type SessionRecord } from '../evaluator';
-import { currentTarget, getProfile, sceneKey, update } from '../store';
+import { canSpeakAloud, currentTarget, getProfile, sceneKey, update } from '../store';
 import { addToDeck } from '../vocab/deck';
 import { hasContent } from '../i18n';
 import type { Band, ContentIndex, EpisodeMeta, PackData } from '../content/types';
@@ -150,7 +150,8 @@ export class Player {
     const showLadder = () => {
       if (ladder && lvl && this.o.pack.ladders[ladder]) this.items.push({ id: uid(), kind: 'ladder', key: ladder, lvl });
     };
-    if (choice.tags.has('speak')) {
+    // Say-it-aloud prompts are skipped when the student can't speak (Audio: no speaking / silent).
+    if (choice.tags.has('speak') && canSpeakAloud()) {
       this.interaction = { kind: 'speak', text: choice.text, youItemId: you.id };
       this.afterBlocking = showLadder;
     } else {
@@ -299,7 +300,7 @@ export class Player {
       }
     }
 
-    if (t.has('speak') && line.text) {
+    if (t.has('speak') && line.text && canSpeakAloud()) {
       this.interaction = { kind: 'speak', text: line.text };
       return;
     }

@@ -165,7 +165,7 @@ export function Play({ route }: { route: PlayRoute }) {
                 <strong>⚙️ {t('play.options')}</strong>
                 <button type="button" class="icon-btn" aria-label={t('common.close')} onClick={() => setOptionsOpen(false)} data-testid="options-close">✕</button>
               </div>
-              <OptionRows rows={['timer', 'assist', 'notepad', 'lineText', 'autoRead', 'textSize']} compact />
+              <OptionRows rows={['audio', 'timer', 'assist', 'notepad', 'lineText', 'autoRead', 'textSize']} compact />
             </div>
           </div>
         )}

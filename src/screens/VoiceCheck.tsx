@@ -56,6 +56,13 @@ export function VoiceCheck({ onboarding }: { onboarding: boolean }) {
 
       {onboarding && (
         <div class="card">
+          <h2>{t('onboarding.audio')}</h2>
+          <OptionRows rows={['audio']} />
+        </div>
+      )}
+
+      {onboarding && (
+        <div class="card">
           <h2>{t('onboarding.support')}</h2>
           <OptionRows rows={['targetLang', 'uiLang', 'supportLang']} compact />
         </div>

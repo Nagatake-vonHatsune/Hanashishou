@@ -5,6 +5,7 @@ import { t, cl } from '../i18n';
 import { Mascot } from '../mascot/Mascot';
 import { dueToday } from '../vocab/quiz';
 import { deckFor } from '../vocab/deck';
+import { OptionRows } from '../app/OptionRows';
 import { currentTarget, update, SUPPORT_LANGS } from '../store';
 import type { ContentIndex } from '../content/types';
 
@@ -25,6 +26,10 @@ export function Home() {
         <p class="tagline">{t('app.tagline')}</p>
       </header>
       <Mascot line={save ? t('mascot.welcomeBack') : t('mascot.welcome')} />
+
+      <div class="home-audio" data-testid="home-audio">
+        <OptionRows rows={['audio']} compact />
+      </div>
 
       <nav class="menu">
         {save && (

@@ -400,3 +400,7 @@ select { min-height: 44px; border-radius: 10px; border: 1px solid var(--line); b
 .band-equiv .eq.key { color: var(--text); font-weight: 600; }
 .band-note { margin: 4px 0 0; }
 .bad-text { color: var(--miss); }
+
+/* Audio mode on the home screen (quick switch for trains and quiet offices) */
+.home-audio { margin: 4px 0 12px; }
+.home-audio .option-row { padding: 0; }

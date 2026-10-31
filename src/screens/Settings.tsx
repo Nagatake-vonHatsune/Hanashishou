@@ -35,7 +35,7 @@ export function Settings() {
       <section class="card">
         <h2>{t('settings.play')}</h2>
         <p class="muted small">{t('settings.play.hint')}</p>
-        <OptionRows rows={['assist', 'timer', 'notepad', 'lineText']} />
+        <OptionRows rows={['audio', 'assist', 'timer', 'notepad', 'lineText']} />
       </section>
 
       <section class="card">

@@ -194,7 +194,28 @@ try {
   await page.locator('[data-option=targetLang] button[aria-pressed=true]').filter({ hasText: 'English' }).waitFor({ timeout: 5000 });
   console.log('  ✓ Japanese and Malay episodes played offline; backup restored');
 
-  // 10. Reset progress clears saves, level history and the deck.
+  // 10. Audio: silent mode (train) skips every say-it-aloud step.
+  await page.evaluate(() => (location.hash = '#/'));
+  await page.locator('[data-testid=home-audio] button').nth(3).click();
+  let spoke = 0;
+  await page.evaluate(() => (location.hash = '#/play/daily-life/grab_pickup'));
+  for (let i = 0; i < 60; i++) {
+    if (await page.getByTestId('rate').first().isVisible().catch(() => false)) throw new Error('say-it-aloud step shown in silent mode');
+    if (await tryClick('[data-testid=continue]')) continue;
+    if (await tryClick('[data-testid=next-scene]')) continue;
+    if (await page.getByTestId('finish').isVisible().catch(() => false)) break;
+    if (await page.locator('.choice').first().isVisible().catch(() => false)) { await page.locator('.choice').first().click(); spoke++; continue; }
+    const tiles = page.locator('.tile:not(.used)');
+    if (await tiles.count()) { await tiles.nth(i % (await tiles.count())).click({ timeout: 3000 }); continue; }
+    if (await tryClick('.game-done .btn.primary')) continue;
+    await page.waitForTimeout(100);
+  }
+  await page.evaluate(() => (location.hash = '#/'));
+  await page.locator('[data-testid=home-audio] button').nth(0).click();
+  if (spoke < 3) throw new Error('silent-mode check made too few choices');
+  console.log(`  ✓ silent audio mode skips say-it-aloud steps (${spoke} choices made)`);
+
+  // 11. Reset progress clears saves, level history and the deck.
   await page.evaluate(() => (location.hash = '#/settings'));
   await page.getByRole('button', { name: 'Reset progress' }).click();
   await page.getByRole('button', { name: 'Yes, delete everything' }).click();

@@ -12,6 +12,8 @@ export type SupportLang = 'en' | 'ja' | 'ms';
 export const SUPPORT_LANGS: SupportLang[] = ['en', 'ja', 'ms'];
 export type UiLang = 'en' | 'ja' | 'ms';
 export type Theme = 'lion' | 'teal' | 'neon' | 'flame';
+/** Audio: everything on, or skip listening (no read-aloud), speaking (no say-it-aloud prompts), or both. */
+export type AudioMode = 'on' | 'noSpeak' | 'noListen' | 'silent';
 export type Level4 = 0 | 1 | 2 | 3;
 
 export interface Settings {
@@ -21,6 +23,7 @@ export interface Settings {
   voices: Partial<Record<TargetLang, string>>; // chosen voice per learnt language
   rate: number;
   autoRead: boolean;
+  audio: AudioMode;
   notepad: NotepadMode;
   startBand: Band;
   firstRunDone: boolean;
@@ -75,6 +78,7 @@ export const defaultSettings: Settings = {
   supportLang: 'ja',
   rate: 1,
   autoRead: true,
+  audio: 'on',
   notepad: 'assist',
   startBand: 2,
   firstRunDone: false,
@@ -213,3 +217,8 @@ export function subscribe(fn: () => void): () => void {
 function emit() {
   for (const fn of listeners) fn();
 }
+
+/** May the app speak lines aloud? (No on a quiet train.) */
+export const canListen = () => !['noListen', 'silent'].includes(getProfile().settings.audio ?? 'on');
+/** Will the student say lines aloud? If not, say-it-aloud prompts are skipped. */
+export const canSpeakAloud = () => !['noSpeak', 'silent'].includes(getProfile().settings.audio ?? 'on');

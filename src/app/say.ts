@@ -2,7 +2,7 @@
 // Must be called from a tap handler (iOS). Returns false when no usable voice exists (text-only fallback).
 
 import { speak, chooseVoice, SAMPLE_TEXTS } from '../speech';
-import { getProfile, currentTarget } from '../store';
+import { canListen, getProfile, currentTarget } from '../store';
 
 export function voiceSetting(target = currentTarget()): string | undefined {
   const s = getProfile().settings;
@@ -10,10 +10,11 @@ export function voiceSetting(target = currentTarget()): string | undefined {
 }
 
 export function say(text: string, slow = false): boolean {
+  if (!canListen()) return false;
   const target = currentTarget();
   return speak(text, { lang: target, voiceURI: voiceSetting(target), rate: getProfile().settings.rate, slow });
 }
 
 export const sayCheck = () => say(SAMPLE_TEXTS[currentTarget()] ?? SAMPLE_TEXTS.en);
 
-export const currentVoice = () => chooseVoice(voiceSetting(), undefined, currentTarget());
+export const currentVoice = () => (canListen() ? chooseVoice(voiceSetting(), undefined, currentTarget()) : undefined);
