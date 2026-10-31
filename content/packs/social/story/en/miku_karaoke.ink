@@ -1,11 +1,11 @@
-// Hanashishou 話匠 — Social Life / Miku moments / Karaoke night (a cheerful singer)
+// Hanashishou 話匠 — Social Life / Mira moments / Karaoke night (a cheerful singer)
 // Book a karaoke room for two, then say no to singing solo, with a counter-offer.
 
 VAR band = 2
 VAR rel_miku = 0
 
 === ka1_the_booking ===
-Friday night. Your colleague Miku, who sings at every office event, has dragged the team to a karaoke centre. You're at the counter. Guess: what will the staff ask first? #predict: karaoke_first
+Friday night. Your colleague Mira, who sings at every office event, has dragged the team to a karaoke centre. You're at the counter. Guess: what will the staff ask first? #predict: karaoke_first
 * [How many people, and for how long #correct]
 * [Which songs you want to sing]
 * [How old you are]
@@ -19,13 +19,13 @@ Staff: Hi, welcome! How many people, and for how long? #explain: karaoke_booking
   Staff: ...Two people? OK. #explain: karaoke_booking
 -
 Staff: Room 7, second floor. Soft drinks are free until 9pm. #note: room=Room 7 #note: drinks=9pm
-Miku: Room 7! I've already made a list of fifty songs. Fifty! #explain: about_miku
+Mira: Room 7! I've already made a list of fifty songs. Fifty!
 -> drinks_loop
 
 = drinks_loop
 {stopping:
-- Miku: Can you ask about drinks? I need a warm one for my voice. #loop: drinks #stretch
-- Miku: So... warm drinks? Pleeease? #loop: drinks #stretch
+- Mira: Can you ask about drinks? I need a warm one for my voice. #loop: drinks #stretch
+- Mira: So... warm drinks? Pleeease? #loop: drinks #stretch
 }
 * [Drinks? #tone: neutral #lvl: 1]
   Staff: Drinks? They're free. Which ones? #explain: karaoke_booking
@@ -61,21 +61,21 @@ Which room are you in? #recall: room
   That's a birthday party. Wrong room. Check your notes! #explain: check_notes
   -> room_check
 + [Room 7 #correct]
-  Room 7. Miku is already halfway through her third song.
+  Room 7. Mira is already halfway through her third song: Miku's latest hit, of course. Everyone knows the chorus.
   -> mic_loop
 
 = mic_loop
 {stopping:
-- Miku: Your turn! Here's the mic. Sing something! #loop: mic #stretch #explain: shy_singer
-- Miku: Come on, just one song! #loop: mic #stretch
-- Miku: Pleeease? Nobody's listening except me! #loop: mic #stretch
+- Mira: Your turn! Here's the mic. Sing something! #loop: mic #stretch #explain: shy_singer
+- Mira: Come on, just one song! #loop: mic #stretch
+- Mira: Pleeease? Nobody's listening except me! #loop: mic #stretch
 }
 * [No. #tone: blunt #lvl: 1]
   ~ rel_miku -= 1
-  Miku: Oh... OK. #explain: shy_singer
+  Mira: Oh... OK. #explain: shy_singer
   -> mic_loop
 * [Maybe later... #tone: neutral #lvl: 1]
-  Miku: Later is now! #explain: shy_singer
+  Mira: Later is now! #explain: shy_singer
   -> mic_loop
 + {band == 1} [I'm shy. Can we sing together? #tone: warm #lvl: 1 #ladder: duet_offer #speak]
   -> duet
@@ -88,8 +88,8 @@ Which room are you in? #recall: room
 
 = duet
 ~ rel_miku += 1
-Miku: A duet! Yes! I know the perfect one.
+Mira: A duet! Yes! I know the perfect one.
 Tell her you're ready. Put the words in order. #game: sentence_builder:karaoke_duet_front
-{rel_miku >= 2: Miku: You were great! See? Singing together makes everything less scary.|Miku: That was fun! Next time, a solo, OK?}
+{rel_miku >= 2: Mira: You were great! See? Singing together makes everything less scary.|Mira: That was fun! Next time, a solo, OK?}
 You said no to singing alone, gave your reason, and offered something you could do. #pattern: refusal #framework: acknowledge_reason_alternative
 -> DONE

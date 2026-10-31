@@ -4,18 +4,18 @@ VAR band = 2
 VAR rel_azula = 0
 
 === a1_rehearsal ===
-Pengurus anda, Azula, akan beri ucapan di sebuah forum kepimpinan esok, dan dia minta anda tengok latihannya. Ucapan itu hebat, tapi dia cakap sangat laju dan tak pernah diam sekejap. Teka: apa maklum balas yang terbaik? #predict: feedback_style #explain: about_azula
+Pengerusi syarikat, Azula, akan beri ucapan di sebuah forum kepimpinan esok, dan dia minta anda tengok latihannya. Ucapan itu hebat, tapi dia cakap sangat laju dan tak pernah diam sekejap. Teka: apa maklum balas yang terbaik? #predict: feedback_style #explain: about_azula
 * [Cakap apa yang bagus, kemudian cadang satu perubahan, dengan sebab. #correct]
 * [Cakap ucapan itu sempurna, supaya dia tak kecewa.]
 * [Sebut semua masalah.]
 -
 Azula: Jadi? Cakap dengan tepat. Aku tak ada masa untuk pujian yang kabur. #vocab: tepat
 * {band <= 2} [Ucapan itu bagus. Tolong cakap perlahan sikit. #tone: neutral #lvl: 1 #ladder: give_feedback #speak]
-* {band <= 3} [Idea awak hebat. Tapi saya rasa awak cakap laju sikit. #tone: warm #lvl: 2 #ladder: give_feedback #speak]
+* {band <= 3} [Idea puan hebat. Tapi saya rasa puan cakap laju sikit. #tone: warm #lvl: 2 #ladder: give_feedback #speak]
   ~ rel_azula += 1
-* {band >= 3} [Struktur ucapan awak sangat baik, dan pembukaannya kuat. Satu perkara: awak bercakap agak laju, jadi kalau lebih perlahan, orang lebih mudah mengikut. #tone: warm #lvl: 3 #ladder: give_feedback #speak #vocab: struktur]
+* {band >= 3} [Struktur ucapan puan sangat baik, dan pembukaannya kuat. Satu perkara: puan bercakap agak laju, jadi kalau lebih perlahan, orang lebih mudah mengikut. #tone: warm #lvl: 3 #ladder: give_feedback #speak #vocab: struktur]
   ~ rel_azula += 1
-* {band == 4} [Hujah awak yang paling kuat pernah saya dengar, terutamanya pembukaannya. Jika boleh saya beri satu cadangan, perlahankan sedikit dan berhenti seketika selepas isi penting, supaya pendengar sempat menghadamnya. #tone: warm #lvl: 4 #ladder: give_feedback #speak #vocab: menghadam]
+* {band == 4} [Hujah puan yang paling kuat pernah saya dengar, terutamanya pembukaannya. Jika boleh saya beri satu cadangan, perlahankan sedikit dan berhenti seketika selepas isi penting, supaya pendengar sempat menghadamnya. #tone: warm #lvl: 4 #ladder: give_feedback #speak #vocab: menghadam]
   ~ rel_azula += 1
 * [Sempurna! #tone: neutral #lvl: 1]
   Azula: Tiada apa yang sempurna. Kau cuma mengampu. Cuba lagi, betul-betul. #explain: empty_praise
@@ -37,13 +37,13 @@ Azula: Jadi? Cakap dengan tepat. Aku tak ada masa untuk pujian yang kabur. #voca
   -> pushback_loop
 + {band == 1} [Orang perlu masa untuk faham. #tone: neutral #lvl: 1 #ladder: hold_point #speak]
   -> accepted
-+ {band <= 2} [Saya faham. Tapi orang perlu masa untuk ikut idea awak. #tone: warm #lvl: 2 #ladder: hold_point #speak]
++ {band <= 2} [Saya faham. Tapi orang perlu masa untuk ikut idea puan. #tone: warm #lvl: 2 #ladder: hold_point #speak]
   ~ rel_azula += 1
   -> accepted
-+ {band >= 2} [Laju memang nampak yakin. Tapi kalau orang terlepas isi terbaik awak, mereka tak boleh bersetuju dengannya. #tone: warm #lvl: 3 #ladder: hold_point #speak]
++ {band >= 2} [Laju memang nampak yakin. Tapi kalau orang terlepas isi terbaik puan, mereka tak boleh bersetuju dengannya. #tone: warm #lvl: 3 #ladder: hold_point #speak]
   ~ rel_azula += 1
   -> accepted
-+ {band >= 3} [Saya faham maksud awak; keyakinan memang penting. Tetapi idea terkuat awak hanya sampai jika pendengar dapat mengikutinya, dan jeda yang tenang juga menampakkan keyakinan. #tone: warm #lvl: 4 #ladder: hold_point #speak #vocab: jeda]
++ {band >= 3} [Saya faham maksud puan; keyakinan memang penting. Tetapi idea terkuat puan hanya sampai jika pendengar dapat mengikutinya, dan jeda yang tenang juga menampakkan keyakinan. #tone: warm #lvl: 4 #ladder: hold_point #speak #vocab: jeda]
   ~ rel_azula += 1
   -> accepted
 
@@ -73,11 +73,11 @@ Ucapan Azula mula pukul berapa? #recall: speech
 Azula mula cakap. Lepas isi utamanya, dia diam sekejap. Dewan jadi senyap, kemudian semua orang tepuk tangan. Selepas itu, dia cari anda.
 Azula: Aku berhenti sekejap. Dua kali. ...Berjaya. Jangan bangga sangat.
 * {band <= 2} [Syabas, Azula. #tone: warm #lvl: 1 #ladder: praise_specific #speak]
-* {band <= 3} [Ucapan yang hebat! Bila awak diam sekejap, memang bagus. #tone: warm #lvl: 2 #ladder: praise_specific #speak]
+* {band <= 3} [Ucapan yang hebat! Bila puan diam sekejap, memang bagus. #tone: warm #lvl: 2 #ladder: praise_specific #speak]
   ~ rel_azula += 1
-* {band >= 3} [Sangat cemerlang. Jeda selepas isi utama awak sangat berkesan. #tone: warm #lvl: 3 #ladder: praise_specific #speak]
+* {band >= 3} [Sangat cemerlang. Jeda selepas isi utama puan sangat berkesan. #tone: warm #lvl: 3 #ladder: praise_specific #speak]
   ~ rel_azula += 1
-* {band == 4} [Sungguh mengagumkan. Jeda selepas isi utama membuatkan mesejnya sampai; seluruh dewan bersama awak. #tone: warm #lvl: 4 #ladder: praise_specific #speak]
+* {band == 4} [Sungguh mengagumkan. Jeda selepas isi utama membuatkan mesejnya sampai; seluruh dewan bersama puan. #tone: warm #lvl: 4 #ladder: praise_specific #speak]
   ~ rel_azula += 1
 -
 {rel_azula >= 2: Azula: ...Terima kasih. Sungguh. Nasihat kau berguna. Aku jarang cakap begini, jadi ingat.|Azula: Hmm. Terima kasih.}

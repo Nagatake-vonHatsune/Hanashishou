@@ -1,16 +1,16 @@
 // Hanashishou 話匠 — Social Life / Special guests / Jinx: Fireworks
-// Jinx, the fireworks technician for the rooftop party you're organising, wants to test one indoors. Say yes, with clear conditions.
+// Jinx, founder of a fireworks startup, is doing the show at the rooftop party you're organising and wants to test one indoors. Say yes, with clear conditions.
 
 VAR band = 2
 VAR rel_jinx = 0
 
 === j1_the_box ===
-Saturday evening, an hour before the residents' rooftop party you're organising. The fireworks technician arrives: Jinx, with a huge grin and a big box that is ticking slightly. Guess: what's in the box? #predict: jinx_box #explain: about_jinx
+Saturday evening, an hour before the residents' rooftop party you're organising. The fireworks arrive with Jinx herself, founder of the little startup that makes them, with a huge grin and a big box that is ticking slightly. Guess: what's in the box? #predict: jinx_box #explain: about_jinx
 * [Fireworks she made herself. #correct]
 * [A birthday cake.]
 * [A pile of books.]
 -
-Jinx: Hi! Jinx, fireworks! I made extra for your party. Hand-built, extra sparkly. I'll test one in the kitchen, OK? #vocab: fireworks
+Jinx: Hi! Jinx, from the fireworks startup! I made extra for your party. Hand-built, extra sparkly. I'll test one in the kitchen, OK? #vocab: fireworks
 -> safety_loop
 
 = safety_loop

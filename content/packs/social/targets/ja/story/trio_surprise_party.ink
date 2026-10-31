@@ -5,35 +5,35 @@ VAR band = 2
 VAR rel_family = 0
 
 === sp1_the_plan ===
-土曜日は同僚のミクの誕生日。ミクが合唱の練習に行っている間に、あなたとIT担当のジンクスと上司のアズーラで、社内カフェでのサプライズパーティーを計画しています。 #explain: about_family
-ジンクス：飾りつけは私！紙吹雪の大砲。室内花火。ミクが入ってきたら小さい爆発。
-アズーラ：スケジュールは私。ゲストは14時45分に集合。ミクは15時に入場。遅刻した人は招待取り消し。
+土曜日は同僚のミウの誕生日。ミウが合唱の練習に行っている間に、あなたとIT担当の彩花と上司の高橋部長で、社内カフェでのサプライズパーティーを計画しています。 #explain: about_family
+彩花：飾りつけは私！紙吹雪の大砲。室内花火。ミウが入ってきたら小さい爆発。
+高橋部長：スケジュールは私。ゲストは14時45分に集合。ミウは15時に入場。遅刻した人は招待取り消し。
 -> jobs_loop
 
 = jobs_loop
 {stopping:
-- ジンクス：で、爆発していい？小さいの。 #loop: jobs #stretch #explain: clear_tasks
-- アズーラ：ケーキを注文する人が必要ね。あなたでしょう？それとも違うの？ #loop: jobs #stretch
+- 彩花：で、爆発していい？小さいの。 #loop: jobs #stretch #explain: clear_tasks
+- 高橋部長：ケーキを注文する人が必要ね。あなたでしょう？それとも違うの？ #loop: jobs #stretch
 }
-* [ジンクス、爆発はだめです。 #tone: blunt #lvl: 1]
-  ジンクス：ぶー。 #explain: clear_tasks
+* [彩花、爆発はだめです。 #tone: blunt #lvl: 1]
+  彩花：ぶー。 #explain: clear_tasks
   -> jobs_loop
 * [みんなで何かしましょう。 #tone: neutral #lvl: 1]
-  アズーラ：それは計画じゃないわ。だれが何をするの？ #explain: clear_tasks
+  高橋部長：それは計画じゃないわ。だれが何をするの？ #explain: clear_tasks
   -> jobs_loop
-+ {band == 1} [ジンクスは風船と紙吹雪をお願いします。アズーラはゲストに時間を伝えてください。私はケーキを頼みます。 #tone: warm #lvl: 1 #ladder: assign_jobs #speak]
++ {band == 1} [彩花は風船と紙吹雪をお願いします。高橋部長はゲストに時間を伝えてください。私はケーキを頼みます。 #tone: warm #lvl: 1 #ladder: assign_jobs #speak]
   -> agreed
-+ {band <= 2} [ジンクスは風船と紙吹雪をやってくれる？でも、部屋の中で花火はなしね。アズーラはゲストに連絡してくれる？ケーキは私が今日頼んでおくよ。 #tone: warm #lvl: 2 #ladder: assign_jobs #speak]
++ {band <= 2} [彩花は風船と紙吹雪をやってくれる？でも、部屋の中で花火はなしね。高橋部長はゲストに連絡してくれる？ケーキは私が今日頼んでおくよ。 #tone: warm #lvl: 2 #ladder: assign_jobs #speak]
   -> agreed
-+ {band >= 2} [ジンクスは飾りつけをお願い。風船と紙吹雪はOK、でも室内で爆発するものはなしで。アズーラさん、木曜日までに皆さんに時間を送っていただけますか。ケーキは私が手配します。 #tone: warm #lvl: 3 #ladder: assign_jobs #speak #vocab: 手配]
++ {band >= 2} [彩花は飾りつけをお願い。風船と紙吹雪はOK、でも室内で爆発するものはなしで。部長、木曜日までに皆さんに時間を送っていただけますか。ケーキは私が手配します。 #tone: warm #lvl: 3 #ladder: assign_jobs #speak #vocab: 手配]
   -> agreed
-+ {band >= 3} [ジンクスは飾りつけ担当で、風船も紙吹雪も思いっきりどうぞ。ただし室内で音が出るものは禁止です。アズーラさん、木曜日までに全員にタイムテーブルを送っていただけますか。ケーキは私が責任を持って手配いたします。 #tone: warm #lvl: 4 #ladder: assign_jobs #speak #vocab: 思いっきり]
++ {band >= 3} [彩花は飾りつけ担当で、風船も紙吹雪も思いっきりどうぞ。ただし室内で音が出るものは禁止です。部長、木曜日までに全員にタイムテーブルを送っていただけますか。ケーキは私が責任を持って手配いたします。 #tone: warm #lvl: 4 #ladder: assign_jobs #speak #vocab: 思いっきり]
   -> agreed
 
 = agreed
 ~ rel_family += 1
-ジンクス：紙吹雪、無制限。決まり。
-アズーラ：木曜日までにタイムテーブル。当然ね。
+彩花：紙吹雪、無制限。決まり。
+高橋部長：木曜日までにタイムテーブル。当然ね。
 だれが何を、なぜ、いつまでにするかを伝えました。 #pattern: request #framework: request_reason_deadline
 -> DONE
 
@@ -50,42 +50,42 @@ VAR rel_family = 0
 
 = name_loop
 {stopping:
-- ケーキ屋：すみません、「ミキ」様でしょうか。 #loop: name #stretch #explain: spell_names
+- ケーキ屋：すみません、「ミユ」様でしょうか。 #loop: name #stretch #explain: spell_names
 - ケーキ屋：すみません、お電話が遠くて。どのような字ですか。 #loop: name #stretch
 }
-* [ミク！ミ・ク！ #tone: blunt #lvl: 1]
-  ケーキ屋：ミ…ミコ様？ #explain: spell_names
+* [ミウ！ミ・ウ！ #tone: blunt #lvl: 1]
+  ケーキ屋：ミ…ミユ様？ #explain: spell_names
   -> name_loop
 * [名前です。 #tone: neutral #lvl: 1]
   ケーキ屋：はい、どのようなお名前でしょうか。 #explain: spell_names
   -> name_loop
-+ {band == 1} [ミクです。カタカナで、ミ、ク。 #tone: warm #lvl: 1 #ladder: spell_name #speak]
++ {band == 1} [ミウです。カタカナで、ミ、ウ。 #tone: warm #lvl: 1 #ladder: spell_name #speak]
   -> spelled
-+ {band <= 2} [ミクです。カタカナで「ミ」と「ク」です。「ミクちゃん、おめでとう」でお願いします。 #tone: warm #lvl: 2 #ladder: spell_name #speak]
++ {band <= 2} [ミウです。カタカナで「ミ」と「ウ」です。「ミウちゃん、おめでとう」でお願いします。 #tone: warm #lvl: 2 #ladder: spell_name #speak]
   -> spelled
-+ {band >= 2} [カタカナでミクです。ミカンのミに、クリのクです。プレートは「ミクちゃん、お誕生日おめでとう」でお願いします。 #tone: warm #lvl: 3 #ladder: spell_name #speak]
++ {band >= 2} [カタカナでミウです。ミカンのミに、ウサギのウです。プレートは「ミウちゃん、お誕生日おめでとう」でお願いします。 #tone: warm #lvl: 3 #ladder: spell_name #speak]
   -> spelled
-+ {band >= 3} [カタカナで「ミク」です。ミカンのミに、クリのクでございます。プレートには「ミクちゃん、お誕生日おめでとう」と、できればティール色で入れていただけますか。 #tone: warm #lvl: 4 #ladder: spell_name #speak]
++ {band >= 3} [カタカナで「ミウ」です。ミカンのミに、ウサギのウでございます。プレートには「ミウちゃん、お誕生日おめでとう」と、できればティール色で入れていただけますか。 #tone: warm #lvl: 4 #ladder: spell_name #speak]
   -> spelled
 
 = spelled
-ケーキ屋：カタカナでミク様、「ミクちゃん、お誕生日おめでとう」ですね。かしこまりました！
+ケーキ屋：カタカナでミウ様、「ミウちゃん、お誕生日おめでとう」ですね。かしこまりました！
 -> pickup_check
 
 = pickup_check
-アズーラからメッセージ：「ケーキの受け取りは何時から？正確に。」 #recall: pickup
+高橋部長からメッセージ：「ケーキの受け取りは何時から？正確に。」 #recall: pickup
 * [15時]
-  それはミクが来る時間です！遅すぎます。メモを見ましょう。 #explain: check_notes
+  それはミウが来る時間です！遅すぎます。メモを見ましょう。 #explain: check_notes
   -> pickup_check
 * [11時]
   早すぎます。もっと遅い時間でした。メモを見ましょう。 #explain: check_notes
   -> pickup_check
 + [13時から #correct]
-  アズーラ：13時から。では13時15分に受け取るわ。アラームをかけておく。
+  高橋部長：13時から。では13時15分に受け取るわ。アラームをかけておく。
   -> confirm
 
 = confirm
 ケーキ屋に注文を確認しましょう。言葉を並べてください。 #game: sentence_builder:cake_confirm_front
-{rel_family >= 1: 土曜日、ミクがちょうど15時に入ってきます。紙吹雪、風船、ティール色の「ミクちゃん、お誕生日おめでとう」。ミクは泣きだして、それから歌いだしました。|土曜日。ケーキは完璧。ミクはとても驚きました。}
+{rel_family >= 1: 土曜日、ミウがちょうど15時に入ってきます。紙吹雪、風船、ティール色の「ミウちゃん、お誕生日おめでとう」。ミウは泣きだして、それから歌いだしました。|土曜日。ケーキは完璧。ミウはとても驚きました。}
 名前を一字ずつ、わかりやすい言葉を使って伝えました。 #pattern: clarification #framework: spell_it_out
 -> DONE

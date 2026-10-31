@@ -31,13 +31,22 @@ finished, then shows a smaller "How to play (tutorial)" link at the bottom of th
 every node type once and its explainers (`explain.tut_*`) describe the app, so when a button or label changes in the
 UI, update the tutorial text in all three languages too.
 
-## Characters Miku, Jinx and Azula
+## Cameos: Miku, Jinx and Azula
 
-Sam's decision (31 Oct 2026, updated 1 Nov 2026): they appear as ordinary people in everyday roles, with names and personality only.
-- **Example roles:** going to a Miku concert, Azula as your manager, Jinx as the bike mechanic.
-- **Keep out:** weapon, power, place or item names, plot, art, quotes, and anything from the private Imperial Singularity lore.
-- **No notice:** the app shows no fan notice and never calls them cameos.
-- **If a rights holder objects:** rename or remove the characters.
+Sam's rule (2 Nov 2026): they are occasional cameos and passing references, not the main cast. Everyday episodes use ordinary characters (for example Ms Tan, Mira, Jess, Siti).
+- **Their roles:**
+  - Azula is the company's chairperson.
+  - Miku is a popular performer everyone likes.
+  - Jinx runs an inventive startup.
+- **Full cameos (keep to about 1 in 8 episodes):**
+  - Azula's speech (`azula_speech`);
+  - Jinx's fireworks startup at your rooftop party (`jinx_fireworks`);
+  - Miku's concert: the encore, assisting on her tour, catering her hotpot (`miku_encore`, `miku_sore_throat`, `miku_market`).
+- **Passing references:**
+  - a Miku hit at karaoke and on the road-trip playlist;
+  - the chairperson Azula behind a launch date in `meeting_disagree`.
+- **Keep out:** weapon, power, place or item names, plot, art, quotes, and anything from the private Imperial Singularity lore. The app shows no fan notice.
+- **If a rights holder objects:** rename the cameos.
 
 ## Linked conversations (long sessions)
 

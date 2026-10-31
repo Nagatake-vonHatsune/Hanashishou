@@ -1,11 +1,11 @@
-// Hanashishou 話匠 — Social Life / Miku moments / Karaoke night (Malay version; a cheerful singer)
+// Hanashishou 話匠 — Social Life / Mira moments / Karaoke night (Malay version; a cheerful singer)
 // Book a karaoke room for two, then say no to singing solo, with a counter-offer.
 
 VAR band = 2
 VAR rel_miku = 0
 
 === ka1_the_booking ===
-Jumaat malam. Rakan sekerja anda, Miku, yang selalu nyanyi di acara pejabat, bawa satu pasukan ke pusat karaoke. Anda di kaunter. Teka: apa pekerja itu akan tanya dulu? #predict: karaoke_first
+Jumaat malam. Rakan sekerja anda, Mira, yang selalu nyanyi di acara pejabat, bawa satu pasukan ke pusat karaoke. Anda di kaunter. Teka: apa pekerja itu akan tanya dulu? #predict: karaoke_first
 * [Berapa orang, dan berapa lama #correct]
 * [Lagu apa yang anda nak nyanyi]
 * [Umur anda]
@@ -19,13 +19,13 @@ Pekerja: Hai, selamat datang! Berapa orang, dan berapa jam? #explain: karaoke_bo
   Pekerja: ...Dua orang? Okey. #explain: karaoke_booking
 -
 Pekerja: Bilik 7, tingkat dua. Minuman ringan percuma sampai pukul 9 malam. #note: room=Bilik 7 #note: drinks=9 malam
-Miku: Bilik 7! Saya dah buat senarai lima puluh lagu. Lima puluh! #explain: about_miku
+Mira: Bilik 7! Saya dah buat senarai lima puluh lagu. Lima puluh!
 -> drinks_loop
 
 = drinks_loop
 {stopping:
-- Miku: Boleh tolong tanya pasal minuman? Saya nak yang panas untuk suara saya. #loop: drinks #stretch
-- Miku: Jadi... minuman panas? Tolonglah! #loop: drinks #stretch
+- Mira: Boleh tolong tanya pasal minuman? Saya nak yang panas untuk suara saya. #loop: drinks #stretch
+- Mira: Jadi... minuman panas? Tolonglah! #loop: drinks #stretch
 }
 * [Minuman? #tone: neutral #lvl: 1]
   Pekerja: Minuman? Percuma. Yang mana? #explain: karaoke_booking
@@ -61,21 +61,21 @@ Anda di bilik mana? #recall: room
   Itu parti hari jadi. Salah bilik. Semak nota anda! #explain: check_notes
   -> room_check
 + [Bilik 7 #correct]
-  Bilik 7. Miku sudah separuh jalan lagu ketiganya.
+  Bilik 7. Mira sudah separuh jalan lagu ketiganya: lagu terbaru Miku, tentunya. Semua orang tahu korusnya.
   -> mic_loop
 
 = mic_loop
 {stopping:
-- Miku: Giliran awak! Nah, mikrofon. Nyanyilah! #loop: mic #stretch #explain: shy_singer
-- Miku: Alah, satu lagu saja! #loop: mic #stretch
-- Miku: Tolonglah? Saya seorang saja yang dengar! #loop: mic #stretch
+- Mira: Giliran awak! Nah, mikrofon. Nyanyilah! #loop: mic #stretch #explain: shy_singer
+- Mira: Alah, satu lagu saja! #loop: mic #stretch
+- Mira: Tolonglah? Saya seorang saja yang dengar! #loop: mic #stretch
 }
 * [Tak nak. #tone: blunt #lvl: 1]
   ~ rel_miku -= 1
-  Miku: Oh... okey. #explain: shy_singer
+  Mira: Oh... okey. #explain: shy_singer
   -> mic_loop
 * [Nanti la... #tone: neutral #lvl: 1]
-  Miku: Nanti itu sekarang! #explain: shy_singer
+  Mira: Nanti itu sekarang! #explain: shy_singer
   -> mic_loop
 + {band == 1} [Saya malu. Boleh kita nyanyi sama-sama? #tone: warm #lvl: 1 #ladder: duet_offer #speak]
   -> duet
@@ -88,8 +88,8 @@ Anda di bilik mana? #recall: room
 
 = duet
 ~ rel_miku += 1
-Miku: Duet! Yeay! Saya tahu lagu yang paling sesuai.
+Mira: Duet! Yeay! Saya tahu lagu yang paling sesuai.
 Cakap pada dia anda sudah sedia. Susun perkataan. #game: sentence_builder:karaoke_duet_front
-{rel_miku >= 2: Miku: Awak hebat! Tengok? Nyanyi sama-sama buat semuanya tak menakutkan.|Miku: Seronok! Lain kali, solo, okey?}
+{rel_miku >= 2: Mira: Awak hebat! Tengok? Nyanyi sama-sama buat semuanya tak menakutkan.|Mira: Seronok! Lain kali, solo, okey?}
 Anda tolak untuk nyanyi seorang, beri sebab, dan tawarkan sesuatu yang anda boleh buat. #pattern: refusal #framework: acknowledge_reason_alternative
 -> DONE

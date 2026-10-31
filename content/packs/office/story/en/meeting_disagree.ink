@@ -5,7 +5,7 @@ VAR band = 2
 VAR rel_lim = 0
 
 === m1_the_proposal ===
-Monday's team meeting. Mr Lim wants to launch the new app two weeks early, on 1 March. You know testing is only half done. Guess: what's the best way to disagree? #predict: disagree_style #vocab: launch
+Monday's team meeting. Mr Lim wants to launch the new app two weeks early, on 1 March, because the chairperson, Azula, would like to announce it at the company anniversary. You know testing is only half done. Guess: what's the best way to disagree? #predict: disagree_style #vocab: launch
 * [Agree with the goal, give your concern, and offer another option. #correct]
 * [Stay quiet, then complain later.]
 * [Say "That's impossible."]

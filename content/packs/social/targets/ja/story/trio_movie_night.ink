@@ -6,37 +6,37 @@ VAR rel_family = 0
 
 === mv1_which_film ===
 金曜日の仕事のあと。同僚四人で映画を一本。映画館の前にいます。 #explain: about_family
-ミク：ミュージカル！最後にみんなで歌うんだよ！
-ジンクス：アクションのやつ。最初の5分で街がまるごと爆発するの！
-アズーラ：チェスの名人のドキュメンタリー。知的な選択はそれだけよ。
-ミク：あなたが決めて！いちばん公平だから。 #explain: picking_sides
+ミウ：ミュージカル！最後にみんなで歌うんだよ！
+彩花：アクションのやつ。最初の5分で街がまるごと爆発するの！
+高橋部長：チェスの名人のドキュメンタリー。知的な選択はそれだけよ。
+ミウ：あなたが決めて！いちばん公平だから。 #explain: picking_sides
 -> film_loop
 
 = film_loop
 {stopping:
-- ジンクス：爆発。爆発って言って。 #loop: film #stretch
-- アズーラ：慎重に選びなさい。 #loop: film #stretch
+- 彩花：爆発。爆発って言って。 #loop: film #stretch
+- 高橋部長：慎重に選びなさい。 #loop: film #stretch
 }
 * [どれでもいいです。 #tone: neutral #lvl: 1]
-  ミク：みんなそう言うの！お願い、選んで！ #explain: give_an_opinion
+  ミウ：みんなそう言うの！お願い、選んで！ #explain: give_an_opinion
   -> film_loop
 * [全部つまらないです。 #tone: blunt #lvl: 1]
   ~ rel_family -= 1
-  ジンクス：うわ、きびしい。 #explain: give_an_opinion
+  彩花：うわ、きびしい。 #explain: give_an_opinion
   -> film_loop
 + {band == 1} [今日はミュージカルを見ましょう。来週はアクションです。いいですか。 #tone: warm #lvl: 1 #ladder: film_choice #speak]
   -> chosen
-+ {band <= 2} [今日はミクの番だから、ミュージカルにしませんか。来週はジンクスが選んで。どうですか。 #tone: warm #lvl: 2 #ladder: film_choice #speak]
++ {band <= 2} [今日はミウの番だから、ミュージカルにしませんか。来週は彩花が選んで。どうですか。 #tone: warm #lvl: 2 #ladder: film_choice #speak]
   -> chosen
-+ {band >= 2} [今日はミュージカルはどうですか。ミクはずっと選んでいなかったので。来週はジンクス、その次はアズーラさんの番。どう思いますか。 #tone: warm #lvl: 3 #ladder: film_choice #speak]
++ {band >= 2} [今日はミュージカルはどうですか。ミウはずっと選んでいなかったので。来週は彩花、その次は部長の番。どう思いますか。 #tone: warm #lvl: 3 #ladder: film_choice #speak]
   -> chosen
-+ {band >= 3} [私はミュージカルに一票です。ミクは久しく選んでいませんし。そのあとは順番で、来週ジンクス、再来週アズーラさん。それでいかがでしょうか。 #tone: warm #lvl: 4 #ladder: film_choice #speak #vocab: 一票]
++ {band >= 3} [私はミュージカルに一票です。ミウは久しく選んでいませんし。そのあとは順番で、来週彩花、再来週部長。それでいかがでしょうか。 #tone: warm #lvl: 4 #ladder: film_choice #speak #vocab: 一票]
   -> chosen
 
 = chosen
 ~ rel_family += 1
-ジンクス：来週は爆発ね。約束だよ。
-アズーラ：その次はチェス。当然よ。
+彩花：来週は爆発ね。約束だよ。
+高橋部長：その次はチェス。当然よ。
 自分の意見と理由を言い、みんながどう思うか聞きました。 #pattern: small_talk #framework: opinion_reason_invite
 -> DONE
 
@@ -59,19 +59,19 @@ VAR rel_family = 0
 -> row_check
 
 = row_check
-ジンクス：ポップコーン買ってきた！何列だっけ？ #recall: row
+彩花：ポップコーン買ってきた！何列だっけ？ #recall: row
 * [F列]
-  ジンクス：F？それは2席ずつのほうでしょ。確認して。 #explain: check_notes
+  彩花：F？それは2席ずつのほうでしょ。確認して。 #explain: check_notes
   -> row_check
 * [A列]
-  ジンクス：A列？最前列？首が痛くなるよ！メモ見て。 #explain: check_notes
+  彩花：A列？最前列？首が痛くなるよ！メモ見て。 #explain: check_notes
   -> row_check
 + [K列 #correct]
-  ジンクス：K！端っこ。ポップコーン投げるのにぴったり。うそだよ！
+  彩花：K！端っこ。ポップコーン投げるのにぴったり。うそだよ！
   -> enjoy
 
 = enjoy
 みんなに場所を伝えましょう。言葉を並べてください。 #game: sentence_builder:cinema_row_front
-{rel_family >= 1: ミュージカルの最後、ミクが一緒に歌います。ジンクスも。アズーラは歌っていないふりをしていますが、足がリズムを刻んでいます。|映画が始まりました。2時間、みんな静かです。}
+{rel_family >= 1: ミュージカルの最後、ミウが一緒に歌います。彩花も。高橋部長は歌っていないふりをしていますが、足がリズムを刻んでいます。|映画が始まりました。2時間、みんな静かです。}
 詳しい希望をつけて頼み、それが無理なときは賢く選びました。 #pattern: request #framework: order_item_detail
 -> DONE

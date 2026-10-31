@@ -1,29 +1,29 @@
-// Hanashishou 話匠 — Social Life / Azula moments / Not as ordered (Japanese version; a demanding perfectionist)
+// Hanashishou 話匠 — Social Life / Social Life / Not as ordered (Japanese version; a demanding perfectionist)
 // A dish arrives wrong and your friend is ready to explode: raise it calmly with the waiter, then thank him.
 
 VAR band = 2
 VAR rel_azula = 0
 
 === re1_the_steak ===
-上司のアズーラと、取引先とのすてきなレストランでの夕食です。アズーラはステーキをミディアムレアで注文しました。でも、来たのはウェルダンです。 #note: order=ミディアムレア #explain: about_azula
-アズーラ：ウェルダン。ミディアムレアとはっきり言ったわ。呼びなさい。いいえ、私が言う。 #explain: calm_complaint
+上司の高橋部長と、取引先とのすてきなレストランでの夕食です。高橋部長はステーキをミディアムレアで注文しました。でも、来たのはウェルダンです。 #note: order=ミディアムレア
+高橋部長：ウェルダン。ミディアムレアとはっきり言ったわ。呼びなさい。いいえ、私が言う。 #explain: calm_complaint
 -> calm_loop
 
 = calm_loop
 {stopping:
-- アズーラ：ありえない。支配人とシェフを呼んで、書面で謝罪させなさい。 #loop: calm #stretch
-- アズーラ：なぜ座ったままなの？店員が行ってしまうわよ！ #loop: calm #stretch
-- アズーラ：いいわ。あなたが言いなさい。でも、直らなかったら私が言う。 #loop: calm #stretch
+- 高橋部長：ありえない。支配人とシェフを呼んで、書面で謝罪させなさい。 #loop: calm #stretch
+- 高橋部長：なぜ座ったままなの？店員が行ってしまうわよ！ #loop: calm #stretch
+- 高橋部長：いいわ。あなたが言いなさい。でも、直らなかったら私が言う。 #loop: calm #stretch
 }
-* [落ち着いて、アズーラ。 #tone: blunt #lvl: 1]
+* [落ち着いて、高橋部長。 #tone: blunt #lvl: 1]
   ~ rel_azula -= 1
-  アズーラ：私に「落ち着いて」なんて言わないで。 #explain: calm_complaint
+  高橋部長：私に「落ち着いて」なんて言わないで。 #explain: calm_complaint
   -> calm_loop
 * [すみません！これ、違います！ #tone: blunt #lvl: 1]
   ウェイター：あ…どこが違いますか。 #explain: calm_complaint
   -> calm_loop
 * [大丈夫です、食べましょう。 #tone: neutral #lvl: 1]
-  アズーラ：絶対にいや。 #explain: calm_complaint
+  高橋部長：絶対にいや。 #explain: calm_complaint
   -> calm_loop
 + {band == 1} [すみません。このステーキはウェルダンです。ミディアムレアを頼みました。 #tone: warm #lvl: 1 #ladder: raise_order #speak]
   -> fixed
@@ -37,7 +37,7 @@ VAR rel_azula = 0
 = fixed
 ~ rel_azula += 1
 ウェイター：大変申し訳ございません！すぐに新しいものをお作りします。
-アズーラ：ふん。まあ…合格ね。
+高橋部長：ふん。まあ…合格ね。
 やわらかく切り出し、だれも責めずに何が違うかと、注文した内容を伝えました。 #pattern: complaint #framework: polite_correction
 -> DONE
 
@@ -48,7 +48,7 @@ VAR rel_azula = 0
 = order_check
 ウェイター：念のため確認ですが、焼き加減はどうなさいますか。 #recall: order
 * [ウェルダン]
-  アズーラの目が細くなりました。急いでメモを見ましょう。 #explain: check_notes
+  高橋部長の目が細くなりました。急いでメモを見ましょう。 #explain: check_notes
   -> order_check
 * [ミディアム]
   おしい！メモを見ましょう。 #explain: check_notes
@@ -58,13 +58,13 @@ VAR rel_azula = 0
   -> thanks
 
 = thanks
-アズーラがステーキを切ります。完璧です。アズーラは一度だけうなずきました。最高のほめ言葉です。
+高橋部長がステーキを切ります。完璧です。高橋部長は一度だけうなずきました。最高のほめ言葉です。
 * {band <= 2} [ありがとうございました。とてもおいしいです。 #tone: warm #lvl: 1 #ladder: thank_waiter #speak]
 * {band <= 3} [すぐに替えてくださって、ありがとうございました。完璧です。 #tone: warm #lvl: 2 #ladder: thank_waiter #speak]
 * {band >= 3} [すぐに対応してくださって助かりました。焼き加減もちょうどいいです。おかげで彼女の機嫌も直りました。 #tone: warm #lvl: 3 #ladder: thank_waiter #speak #vocab: 対応]
 * {band == 4} [迅速かつ丁寧にご対応いただき、ありがとうございました。焼き加減も申し分ありません。おかげさまで、すてきな夜になりました。 #tone: warm #lvl: 4 #ladder: thank_waiter #speak #vocab: 申し分ない]
 -
 もう一度、短くお礼を言いましょう。言葉を並べてください。 #game: sentence_builder:restaurant_thanks_front
-{rel_azula >= 1: アズーラ：うまく対処したわね。レストランには毎回あなたを連れていくことにするわ。|アズーラ：次は私がやるわ。}
+{rel_azula >= 1: 高橋部長：うまく対処したわね。レストランには毎回あなたを連れていくことにするわ。|高橋部長：次は私がやるわ。}
 してもらったことを具体的に言ってお礼をし、それがどう役に立ったかも伝えました。 #pattern: thanks #framework: thank_specific_impact
 -> DONE

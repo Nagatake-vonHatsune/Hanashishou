@@ -4,7 +4,7 @@ VAR band = 2
 VAR rel_lim = 0
 
 === m1_the_proposal ===
-Mesyuarat pasukan hari Isnin. Encik Lim nak lancar aplikasi baharu dua minggu lebih awal, pada 1 Mac. Anda tahu ujian baru separuh siap. Teka: apa cara terbaik untuk tak setuju? #predict: disagree_style #vocab: lancar
+Mesyuarat pasukan hari Isnin. Encik Lim nak lancar aplikasi baharu dua minggu lebih awal, pada 1 Mac, sebab pengerusi syarikat, Azula, nak umumkan pada hari ulang tahun syarikat. Anda tahu ujian baru separuh siap. Teka: apa cara terbaik untuk tak setuju? #predict: disagree_style #vocab: lancar
 * [Setuju dengan matlamat, cakap kebimbangan, dan beri pilihan lain. #correct]
 * [Diam, kemudian komplen nanti.]
 * [Cakap "Itu mustahil."]

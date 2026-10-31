@@ -4,12 +4,12 @@ VAR band = 2
 VAR rel_jinx = 0
 
 === j1_the_box ===
-Sabtu petang, sejam sebelum parti atas bumbung untuk penduduk kondo yang anda uruskan. Juruteknik bunga api sampai: Jinx, dengan senyuman lebar dan sebuah kotak besar yang bunyi tik-tik sikit. Teka: apa dalam kotak itu? #predict: jinx_box #explain: about_jinx
+Sabtu petang, sejam sebelum parti atas bumbung untuk penduduk kondo yang anda uruskan. Jinx sendiri sampai, pengasas syarikat pemula yang membuat bunga api itu, dengan senyuman lebar dan sebuah kotak besar yang bunyi tik-tik sikit. Teka: apa dalam kotak itu? #predict: jinx_box #explain: about_jinx
 * [Bunga api yang dia buat sendiri. #correct]
 * [Kek hari jadi.]
 * [Setimbun buku.]
 -
-Jinx: Hai! Saya Jinx, bunga api! Saya buat lebih untuk parti awak! Buatan tangan, lebih berkilau. Saya cuba satu dalam dapur awak, okey? #vocab: bunga api
+Jinx: Hai! Saya Jinx, dari syarikat bunga api! Saya buat lebih untuk parti awak! Buatan tangan, lebih berkilau. Saya cuba satu dalam dapur awak, okey? #vocab: bunga api
 -> safety_loop
 
 = safety_loop
