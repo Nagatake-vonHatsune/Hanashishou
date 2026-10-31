@@ -4,7 +4,7 @@ VAR band = 2
 VAR rel_miku = 0
 
 === k1_backstage ===
-Anda jadi sukarelawan di belakang pentas konsert Hatsune Miku. Dua puluh minit sebelum konsert mula, Miku cari sesuatu di setiap meja. Dia nampak risau. Teka: apa yang baik untuk buat dulu? #predict: check_in #explain: about_miku #vocab: belakang pentas
+Anda jadi sukarelawan di belakang pentas sebuah konsert. Dua puluh minit sebelum konsert mula, penyanyinya, Miku, cari sesuatu di setiap meja. Dia nampak risau. Teka: apa yang baik untuk buat dulu? #predict: check_in #explain: about_miku #vocab: belakang pentas
 * [Tanya sama ada dia okey, dan tawar diri untuk tolong. #correct]
 * [Minta ambil gambar dengan dia.]
 * [Diam saja; dia sibuk.]

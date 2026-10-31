@@ -1,11 +1,11 @@
 // Hanashishou 話匠 — Social Life / Miku moments / A sore throat (a cheerful singer)
-// Your friend loses her voice before a show: check what she needs, then describe her symptoms at a pharmacy.
+// The singer you assist on tour loses her voice before a show: check what she needs, then describe her symptoms at a pharmacy.
 
 VAR band = 2
 VAR rel_miku = 0
 
 === st1_the_call ===
-Saturday morning. Your phone rings. It's Miku, whispering.
+You're an assistant on a singer's concert tour. Saturday morning, your phone rings. It's the singer, Miku, whispering.
 Miku: My throat hurts... and I have a show tomorrow. Can you buy me something for it? But not anything with honey. I'm allergic. #note: allergy=honey #explain: about_miku
 Miku: And it started last night, after rehearsal. No fever, I think. #note: since=last night
 -> check_loop
@@ -39,10 +39,10 @@ You repeated the key points back and checked them. No wrong medicine today. #pat
 === st2_the_pharmacy ===
 At the pharmacy.
 Pharmacist: Good morning. How can I help?
-* {band <= 2} [My friend has a sore throat. Do you have medicine? #tone: neutral #lvl: 1 #ladder: describe_symptoms #speak]
-* {band <= 3} [Hi. My friend has a sore throat since last night. She has no fever. What do you recommend? #tone: warm #lvl: 2 #ladder: describe_symptoms #speak]
-* {band >= 3} [Hi, I'm buying for a friend. She's had a sore throat since last night, no fever. She's a singer, so she needs her voice tomorrow. #tone: warm #lvl: 3 #ladder: describe_symptoms #speak]
-* {band == 4} [Morning. I'm here on behalf of a friend: she's had a sore throat since last night, no fever, and she has to sing tomorrow. What would you suggest? #tone: warm #lvl: 4 #ladder: describe_symptoms #speak #vocab: on behalf of]
+* {band <= 2} [My colleague has a sore throat. Do you have medicine? #tone: neutral #lvl: 1 #ladder: describe_symptoms #speak]
+* {band <= 3} [Hi. My colleague has a sore throat since last night. She has no fever. What do you recommend? #tone: warm #lvl: 2 #ladder: describe_symptoms #speak]
+* {band >= 3} [Hi, I'm buying for a colleague. She's had a sore throat since last night, no fever. She's a singer, so she needs her voice tomorrow. #tone: warm #lvl: 3 #ladder: describe_symptoms #speak]
+* {band == 4} [Morning. I'm here on behalf of a colleague: she's had a sore throat since last night, no fever, and she has to sing tomorrow. What would you suggest? #tone: warm #lvl: 4 #ladder: describe_symptoms #speak #vocab: on behalf of]
 * [Throat medicine. #tone: blunt #lvl: 1]
   Pharmacist: For you? Can you tell me a bit more? #explain: describe_for_someone
 -

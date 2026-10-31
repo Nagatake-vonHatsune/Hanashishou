@@ -1,11 +1,11 @@
 // Hanashishou 話匠 — Social Life / All three / Road trip (singer, inventor, perfectionist)
-// Three friends want three different trips: sum up and propose one plan; then clear up a rental desk's fuel policy.
+// Three colleagues want three different trips: sum up and propose one plan; then clear up a rental desk's fuel policy.
 
 VAR band = 2
 VAR rel_family = 0
 
 === rt1_the_plan ===
-A long weekend. You're planning a road trip with Miku, Jinx and Azula. Everyone is talking at once. #explain: about_family
+A team-building weekend. You're planning the road trip with Miku (who runs team events), Jinx (IT) and Azula (your manager). Everyone is talking at once. #explain: about_family
 Miku: Can we stop somewhere with live music? Please? #explain: about_miku
 Jinx: I want to stop at every weird roadside thing. Giant statues! #explain: about_jinx
 Azula: We leave at 7am sharp, two stops maximum, and nobody touches the radio. #explain: about_azula

@@ -1,11 +1,11 @@
 // Hanashishou 話匠 — Social Life / Azula moments / Not as ordered (a demanding perfectionist)
-// A dish arrives wrong and your friend is ready to explode: raise it calmly with the waiter, then thank him.
+// A dish arrives wrong and your manager is ready to explode: raise it calmly with the waiter, then thank him.
 
 VAR band = 2
 VAR rel_azula = 0
 
 === re1_the_steak ===
-Dinner at a smart restaurant with Azula. She ordered her steak medium-rare. It arrives well-done. #note: order=medium-rare #explain: about_azula
+A client dinner at a smart restaurant with your manager, Azula. She ordered her steak medium-rare. It arrives well-done. #note: order=medium-rare #explain: about_azula
 Azula: Well-done. I said medium-rare, very clearly. Call him over. No, I'll do it. #explain: calm_complaint
 -> calm_loop
 

@@ -5,7 +5,7 @@ VAR band = 2
 VAR rel_family = 0
 
 === mv1_which_film ===
-Friday night. Four friends, one film. You're outside the cinema. #explain: about_family
+Friday night after work. Four colleagues, one film. You're outside the cinema. #explain: about_family
 Miku: The musical! Everyone sings at the end!
 Jinx: The action one. A whole city explodes. In the first five minutes!
 Azula: The documentary about chess champions. It's the only intelligent choice.

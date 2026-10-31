@@ -5,7 +5,7 @@ VAR band = 2
 VAR rel_family = 0
 
 === mv1_which_film ===
-金曜日の夜。四人で映画を一本。映画館の前にいます。 #explain: about_family
+金曜日の仕事のあと。同僚四人で映画を一本。映画館の前にいます。 #explain: about_family
 ミク：ミュージカル！最後にみんなで歌うんだよ！
 ジンクス：アクションのやつ。最初の5分で街がまるごと爆発するの！
 アズーラ：チェスの名人のドキュメンタリー。知的な選択はそれだけよ。
@@ -28,9 +28,9 @@ VAR rel_family = 0
   -> chosen
 + {band <= 2} [今日はミクの番だから、ミュージカルにしませんか。来週はジンクスが選んで。どうですか。 #tone: warm #lvl: 2 #ladder: film_choice #speak]
   -> chosen
-+ {band >= 2} [今日はミュージカルはどう？ミク、ずっと選んでなかったし。来週はジンクス、その次はアズーラの番。どう思う？ #tone: warm #lvl: 3 #ladder: film_choice #speak]
++ {band >= 2} [今日はミュージカルはどうですか。ミクはずっと選んでいなかったので。来週はジンクス、その次はアズーラさんの番。どう思いますか。 #tone: warm #lvl: 3 #ladder: film_choice #speak]
   -> chosen
-+ {band >= 3} [私はミュージカルに一票かな。ミクは久しく選んでないし。そのあとは順番で、来週ジンクス、再来週アズーラ。それでどう？ #tone: warm #lvl: 4 #ladder: film_choice #speak #vocab: 一票]
++ {band >= 3} [私はミュージカルに一票です。ミクは久しく選んでいませんし。そのあとは順番で、来週ジンクス、再来週アズーラさん。それでいかがでしょうか。 #tone: warm #lvl: 4 #ladder: film_choice #speak #vocab: 一票]
   -> chosen
 
 = chosen

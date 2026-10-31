@@ -1,11 +1,11 @@
-// Hanashishou 話匠 — Social Life / Jinx moments / Quiet, please (a chaotic inventor friend)
-// Ask a restless friend to keep it down in a library, then apologise to the librarian and book a room.
+// Hanashishou 話匠 — Social Life / Jinx moments / Quiet, please (Jinx: a classmate, an engineering student)
+// Ask a restless classmate to keep it down in a library, then apologise to the librarian and book a room.
 
 VAR band = 2
 VAR rel_jinx = 0
 
 === li1_shh ===
-Saturday afternoon at the city library. You're studying for an exam. Jinx came "to keep you company". After five minutes, she's bored. #explain: about_jinx
+Saturday afternoon at the city library. You're studying for an exam with your study group. One of them is Jinx, the engineering student who can fix anything except her attention span. After five minutes, she's bored. #explain: about_jinx
 -> quiet_loop
 
 = quiet_loop
@@ -41,7 +41,7 @@ Too late. The librarian is walking over.
 Librarian: Excuse me. Is everything all right here? This is a quiet area. #explain: library_rules
 * {band <= 2} [Sorry. We will be quiet. #tone: warm #lvl: 1 #ladder: apologise_noise #speak]
 * {band <= 3} [I'm sorry about the noise. We'll be quieter. #tone: warm #lvl: 2 #ladder: apologise_noise #speak]
-* {band >= 3} [Sorry about that. My friend got a bit excited. We'll keep it down. #tone: warm #lvl: 3 #ladder: apologise_noise #speak]
+* {band >= 3} [Sorry about that. My classmate got a bit excited. We'll keep it down. #tone: warm #lvl: 3 #ladder: apologise_noise #speak]
 * {band == 4} [I'm so sorry; we got a bit carried away. We'll keep it down from now on, and thanks for letting us know. #tone: warm #lvl: 4 #ladder: apologise_noise #speak #vocab: carried away]
 * [It wasn't me. #tone: blunt #lvl: 1]
   Librarian: Hmm. Well, please keep it quiet. #explain: library_rules

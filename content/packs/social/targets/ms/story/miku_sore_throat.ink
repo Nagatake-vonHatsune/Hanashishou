@@ -5,7 +5,7 @@ VAR band = 2
 VAR rel_miku = 0
 
 === st1_the_call ===
-Sabtu pagi. Telefon anda bunyi. Itu Miku, dia cakap perlahan sangat.
+Anda pembantu dalam jelajah konsert seorang penyanyi. Sabtu pagi, telefon anda bunyi. Itu penyanyinya, Miku, dia cakap perlahan sangat.
 Miku: Tekak saya sakit... esok saya ada persembahan. Boleh tolong belikan ubat? Tapi jangan yang ada madu. Saya alah pada madu. #note: allergy=madu #explain: about_miku
 Miku: Ia mula malam tadi, lepas latihan. Rasanya tak demam. #note: since=malam tadi
 -> check_loop
@@ -39,10 +39,10 @@ Anda ulang perkara penting dan semak. Tiada ubat salah hari ini. #pattern: clari
 === st2_the_pharmacy ===
 Di farmasi.
 Ahli farmasi: Selamat pagi. Boleh saya bantu?
-* {band <= 2} [Kawan saya sakit tekak. Ada ubat? #tone: neutral #lvl: 1 #ladder: describe_symptoms #speak]
-* {band <= 3} [Hai. Kawan saya sakit tekak sejak malam tadi. Dia tak demam. Ubat apa yang bagus? #tone: warm #lvl: 2 #ladder: describe_symptoms #speak]
-* {band >= 3} [Hai, saya belikan untuk kawan. Dia sakit tekak sejak malam tadi, tidak demam. Dia penyanyi, jadi dia perlukan suaranya esok. #tone: warm #lvl: 3 #ladder: describe_symptoms #speak]
-* {band == 4} [Selamat pagi. Saya datang bagi pihak kawan saya: dia sakit tekak sejak malam tadi, tidak demam, dan perlu menyanyi esok. Apa yang tuan cadangkan? #tone: warm #lvl: 4 #ladder: describe_symptoms #speak #vocab: bagi pihak]
+* {band <= 2} [Rakan sekerja saya sakit tekak. Ada ubat? #tone: neutral #lvl: 1 #ladder: describe_symptoms #speak]
+* {band <= 3} [Hai. Rakan sekerja saya sakit tekak sejak malam tadi. Dia tak demam. Ubat apa yang bagus? #tone: warm #lvl: 2 #ladder: describe_symptoms #speak]
+* {band >= 3} [Hai, saya belikan untuk rakan sekerja. Dia sakit tekak sejak malam tadi, tidak demam. Dia penyanyi, jadi dia perlukan suaranya esok. #tone: warm #lvl: 3 #ladder: describe_symptoms #speak]
+* {band == 4} [Selamat pagi. Saya datang bagi pihak rakan sekerja saya: dia sakit tekak sejak malam tadi, tidak demam, dan perlu menyanyi esok. Apa yang tuan cadangkan? #tone: warm #lvl: 4 #ladder: describe_symptoms #speak #vocab: bagi pihak]
 * [Ubat tekak. #tone: blunt #lvl: 1]
   Ahli farmasi: Untuk awak? Boleh cerita sikit lagi? #explain: describe_for_someone
 -

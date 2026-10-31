@@ -5,7 +5,7 @@ VAR band = 2
 VAR rel_family = 0
 
 === sp1_the_plan ===
-It's Miku's birthday on Saturday. You, Jinx and Azula are planning a surprise party, in a café, while Miku is at rehearsal. #explain: about_family
+It's your colleague Miku's birthday on Saturday. You, Jinx from IT and your manager Azula are planning a surprise party in the office café, while Miku is at choir rehearsal. #explain: about_family
 Jinx: I'll do decorations! Confetti cannons. Indoor fireworks. A small explosion when she walks in.
 Azula: I'll do the schedule. Guests arrive at 2.45. Miku enters at 3.00. Anyone late is uninvited.
 -> jobs_loop

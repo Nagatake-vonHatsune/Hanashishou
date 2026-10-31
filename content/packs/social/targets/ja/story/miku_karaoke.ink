@@ -5,7 +5,7 @@ VAR band = 2
 VAR rel_miku = 0
 
 === ka1_the_booking ===
-金曜日の夜。ミクに連れられて、カラオケ店に来ました。受付にいます。店員は最初に何を聞くと思いますか。 #predict: karaoke_first
+金曜日の夜。会社のイベントで毎回歌う同僚のミクに連れられて、チームでカラオケ店に来ました。受付にいます。店員は最初に何を聞くと思いますか。 #predict: karaoke_first
 * [何人で、何時間か #correct]
 * [何の歌を歌うか]
 * [何歳か]
@@ -37,7 +37,7 @@ VAR rel_miku = 0
   -> booked
 + {band <= 2} [すみません、温かい飲み物はありますか。お茶とか。 #tone: warm #lvl: 2 #ladder: ask_drink #speak]
   -> booked
-+ {band >= 2} [すみません、もう一つ。温かい飲み物はありますか。友だちがのどのために温かいものを飲みたいそうで。 #tone: warm #lvl: 3 #ladder: ask_drink #speak]
++ {band >= 2} [すみません、もう一つ。温かい飲み物はありますか。同僚がのどのために温かいものを飲みたいそうで。 #tone: warm #lvl: 3 #ladder: ask_drink #speak]
   -> booked
 + {band >= 3} [すみません、もう一点だけ。飲み放題に温かいものも含まれていますか。連れが大事な曲のためにのどを温めておきたいそうで。 #tone: warm #lvl: 4 #ladder: ask_drink #speak #vocab: 含まれる]
   -> booked

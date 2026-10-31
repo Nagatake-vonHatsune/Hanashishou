@@ -5,7 +5,7 @@ VAR band = 2
 VAR rel_azula = 0
 
 === iv1_tell_me ===
-Anda ada temu duga kerja hari Isnin. Azula tawarkan diri untuk "sediakan" anda. Dia pegang papan klip dan pemasa. #explain: about_azula
+Anda ada temu duga kenaikan pangkat hari Isnin. Pengurus anda, Azula, tawarkan diri untuk "sediakan" anda. Dia pegang papan klip dan pemasa. #explain: about_azula
 Azula: Temu duga sebenar hari Isnin pukul 10 pagi. Saya jauh lebih tegas daripada mereka. Duduk. #note: interview=10 pagi
 Azula: Ceritakan tentang diri anda. Mula. #explain: tell_me_about_yourself
 -> about_loop

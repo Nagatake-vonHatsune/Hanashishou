@@ -4,23 +4,23 @@ VAR band = 2
 VAR rel_jinx = 0
 
 === j1_the_box ===
-Sabtu petang, sejam sebelum parti anda. Ada orang ketuk pintu. Itu Jinx, dengan rambut tocang biru, senyuman lebar, dan sebuah kotak besar yang bunyi tik-tik sikit. Teka: apa dalam kotak itu? #predict: jinx_box #explain: about_jinx
+Sabtu petang, sejam sebelum parti atas bumbung untuk penduduk kondo yang anda uruskan. Juruteknik bunga api sampai: Jinx, dengan senyuman lebar dan sebuah kotak besar yang bunyi tik-tik sikit. Teka: apa dalam kotak itu? #predict: jinx_box #explain: about_jinx
 * [Bunga api yang dia buat sendiri. #correct]
 * [Kek hari jadi.]
 * [Setimbun buku.]
 -
-Jinx: Kejutan! Aku buat bunga api untuk parti kau! Buatan tangan, lebih berkilau. Aku cuba satu dalam dapur kau, okey? #vocab: bunga api
+Jinx: Hai! Saya Jinx, bunga api! Saya buat lebih untuk parti awak! Buatan tangan, lebih berkilau. Saya cuba satu dalam dapur awak, okey? #vocab: bunga api
 -> safety_loop
 
 = safety_loop
 {stopping:
 - Jinx: Alah, letupan kecil saja! Dapur, boleh? #loop: safety #stretch
 - Jinx: Dapur, balkoni, apa bezanya? #loop: safety #stretch
-- Jinx: Okey, okey. Jadi, di mana aku BOLEH nyalakan? #loop: safety #stretch #vocab: nyalakan
+- Jinx: Okey, okey. Jadi, di mana saya BOLEH nyalakan? #loop: safety #stretch #vocab: nyalakan
 }
 * [Tak boleh! Bawa balik semua! #tone: blunt #lvl: 1]
   ~ rel_jinx -= 1
-  Jinx: ...Fine. Aku bawa balik mainan aku, kalau macam tu. #explain: jinx_feelings
+  Jinx: ...Fine. Saya bawa balik mainan saya, kalau macam tu. #explain: jinx_feelings
   -> safety_loop
 * [Err... okey... #tone: neutral #lvl: 1]
   Anda fikir: siling dapur boleh kena api. Lebih baik cakap sekarang. #explain: dont_agree_if_you_cant
@@ -73,6 +73,6 @@ Jinx: Jadi... melampau sangat ke? Cakap jujur. #explain: jinx_honest
   ~ rel_jinx -= 1
   Jinx: ...Oh. Okey. #explain: jinx_honest
 -
-{rel_jinx >= 2: Jinx: Heh. Lain kali, aku buat satu yang tulis nama SEMUA orang. Di taman. Janji.|Jinx: Okey. Cool.}
+{rel_jinx >= 2: Jinx: Heh. Lain kali, saya buat satu yang tulis nama SEMUA orang. Di taman. Janji.|Jinx: Okey. Cool.}
 Anda jawab dengan jujur dan baik, dan sebut apa yang bagus. #pattern: thanks #framework: thank_specific_impact
 -> DONE

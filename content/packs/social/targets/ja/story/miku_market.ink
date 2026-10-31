@@ -5,7 +5,7 @@ VAR band = 2
 VAR rel_miku = 0
 
 === mk1_the_stall ===
-日曜日。今夜はミクが鍋を作るので、あなたは買い物リストを持って八百屋に来ました。いちばん上に三重線で「長ねぎ」と書いてあります。 #explain: leek_nod
+日曜日。あなたは今夜のライブのケータリング係です。歌手のミクがスタッフみんなの鍋をリクエストしたので、買い物リストを持って八百屋に来ました。いちばん上に三重線で「長ねぎ」と書いてあります。 #explain: leek_nod
 八百屋：いらっしゃい！何にしましょう？
 * {band <= 2} [ねぎを三本ください。いくらですか。 #tone: neutral #lvl: 1 #ladder: buy_veg #speak]
 * {band <= 3} [ねぎを三本ください。おいくらですか。 #tone: warm #lvl: 2 #ladder: buy_veg #speak]
@@ -71,6 +71,6 @@ VAR rel_miku = 0
 -
 八百屋：ああ、ごめんごめん！はい、長ねぎ。太いのね。差額はいいよ。
 お礼を言いましょう。言葉を並べてください。 #game: sentence_builder:market_thanks_front
-ミク：長ねぎ！完璧！7時に来てね、鍋はごちそうするから！🥬
+ミク：長ねぎ！完璧！7時に楽屋に来てね、スタッフみんなで鍋だよ！🥬
 やわらかく切り出し、相手を責めずに何が違うかを言って、ほしかったものを伝えました。 #pattern: complaint #framework: polite_correction
 -> DONE

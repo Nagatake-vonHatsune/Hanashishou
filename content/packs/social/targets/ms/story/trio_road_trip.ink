@@ -5,7 +5,7 @@ VAR band = 2
 VAR rel_family = 0
 
 === rt1_the_plan ===
-Cuti hujung minggu panjang. Anda sedang rancang perjalanan kereta dengan Miku, Jinx dan Azula. Semua cakap serentak. #explain: about_family
+Hujung minggu bina pasukan. Anda sedang rancang perjalanan kereta dengan Miku (urus acara pasukan), Jinx (IT) dan Azula (pengurus anda). Semua cakap serentak. #explain: about_family
 Miku: Boleh kita singgah tempat yang ada muzik secara langsung? Tolonglah? #explain: about_miku
 Jinx: Saya nak singgah setiap benda pelik tepi jalan. Patung gergasi! #explain: about_jinx
 Azula: Kita bertolak pukul 7 pagi tepat, paling banyak dua kali berhenti, dan tiada siapa sentuh radio. #explain: about_azula

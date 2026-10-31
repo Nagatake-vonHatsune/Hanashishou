@@ -5,7 +5,7 @@ VAR band = 2
 VAR rel_miku = 0
 
 === ka1_the_booking ===
-Jumaat malam. Miku bawa anda ke pusat karaoke. Anda di kaunter. Teka: apa pekerja itu akan tanya dulu? #predict: karaoke_first
+Jumaat malam. Rakan sekerja anda, Miku, yang selalu nyanyi di acara pejabat, bawa satu pasukan ke pusat karaoke. Anda di kaunter. Teka: apa pekerja itu akan tanya dulu? #predict: karaoke_first
 * [Berapa orang, dan berapa lama #correct]
 * [Lagu apa yang anda nak nyanyi]
 * [Umur anda]
@@ -37,9 +37,9 @@ Miku: Bilik 7! Saya dah buat senarai lima puluh lagu. Lima puluh! #explain: abou
   -> booked
 + {band <= 2} [Maaf, ada minuman panas? Teh panas, mungkin? #tone: warm #lvl: 2 #ladder: ask_drink #speak]
   -> booked
-+ {band >= 2} [Maaf, satu lagi: ada minuman panas? Kawan saya perlukan minuman panas untuk suaranya. #tone: warm #lvl: 3 #ladder: ask_drink #speak]
++ {band >= 2} [Maaf, satu lagi: ada minuman panas? Rakan sekerja saya perlukan minuman panas untuk suaranya. #tone: warm #lvl: 3 #ladder: ask_drink #speak]
   -> booked
-+ {band >= 3} [Maaf, satu soalan lagi: adakah minuman percuma itu termasuk minuman panas? Kawan saya sedang menjaga suaranya untuk lagu-lagu besar. #tone: warm #lvl: 4 #ladder: ask_drink #speak #vocab: termasuk]
++ {band >= 3} [Maaf, satu soalan lagi: adakah minuman percuma itu termasuk minuman panas? Rakan sekerja saya sedang menjaga suaranya untuk lagu-lagu besar. #tone: warm #lvl: 4 #ladder: ask_drink #speak #vocab: termasuk]
   -> booked
 
 = booked

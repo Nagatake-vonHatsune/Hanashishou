@@ -5,7 +5,7 @@ VAR band = 2
 VAR rel_miku = 0
 
 === mk1_the_stall ===
-Ahad. Malam ini Miku masak steamboat dan dia suruh anda ke pasar dengan senarai. Paling atas, garis tiga kali: BAWANG PERAI. #explain: leek_nod
+Ahad. Anda dalam krew katering untuk konsert malam ini. Penyanyinya, Miku, minta steamboat untuk semua krew, dan anda ke pasar dengan senarai. Paling atas, garis tiga kali: BAWANG PERAI. #explain: leek_nod
 Penjual: Pagi! Nak apa?
 * {band <= 2} [Bawang perai tiga batang. Berapa? #tone: neutral #lvl: 1 #ladder: buy_veg #speak]
 * {band <= 3} [Boleh bagi tiga batang bawang perai? Berapa harga? #tone: warm #lvl: 2 #ladder: buy_veg #speak]
@@ -71,6 +71,6 @@ Penjual: Datang lagi? Ada masalah?
 -
 Penjual: Ah, maaf, maaf! Nah: bawang perai yang betul. Yang besar, tak payah tambah duit.
 Ucap terima kasih. Bina ayat perkataan demi perkataan. #game: sentence_builder:market_thanks_front
-Miku: BAWANG PERAI! Sempurna! Datang pukul tujuh, steamboat saya belanja! 🥬
+Miku: BAWANG PERAI! Sempurna! Bilik persalinan pukul tujuh: steamboat untuk semua krew! 🥬
 Anda mula dengan lembut, cakap apa yang salah tanpa salahkan dia, dan cakap apa yang anda minta. #pattern: complaint #framework: polite_correction
 -> DONE

@@ -5,7 +5,7 @@ VAR band = 2
 VAR rel_jinx = 0
 
 === gn1_house_rules ===
-Malam permainan di rumah anda. Anda keluarkan satu permainan papan lumba yang mudah. Jinx baca peraturan selama tiga saat, kemudian baling kertas itu ke belakang. #explain: about_jinx
+Malam permainan di sebuah kafe permainan papan. Pekerja kafe, Jinx, datang ke meja anda untuk ajar satu permainan lumba yang mudah. Dia baca peraturan selama tiga saat, kemudian baling kertas itu ke belakang. #explain: about_jinx
 Jinx: Bosan! Peraturan baru. Peraturan saya. Satu: dapat enam, baling lagi. Dua: kalau berhenti di petak saya, dapat konfeti. Tiga: yang kalah buat bertih jagung. #note: loser=bertih jagung #explain: house_rules
 -> rules_loop
 

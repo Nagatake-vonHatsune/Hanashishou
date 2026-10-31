@@ -5,7 +5,7 @@ VAR band = 2
 VAR rel_miku = 0
 
 === st1_the_call ===
-土曜日の朝。電話が鳴りました。ミクが小さい声で話しています。
+あなたは歌手のツアーでアシスタントをしています。土曜日の朝、電話が鳴りました。歌手のミクが小さい声で話しています。
 ミク：のどが痛くて…明日ライブなのに。何か買ってきてくれる？でも、はちみつが入ってるのはだめ。アレルギーなの。 #note: allergy=はちみつ #explain: about_miku
 ミク：昨日の夜、リハーサルのあとから痛いの。熱はないと思う。 #note: since=昨日の夜
 -> check_loop
@@ -39,9 +39,9 @@ VAR rel_miku = 0
 === st2_the_pharmacy ===
 薬局で。
 薬剤師：いらっしゃいませ。どうなさいましたか。
-* {band <= 2} [友だちがのどが痛いです。薬はありますか。 #tone: neutral #lvl: 1 #ladder: describe_symptoms #speak]
-* {band <= 3} [友だちが昨日の夜からのどが痛いんです。熱はありません。何かいい薬はありますか。 #tone: warm #lvl: 2 #ladder: describe_symptoms #speak]
-* {band >= 3} [友だちの薬を買いに来たんですが、昨日の夜からのどが痛くて、熱はないそうです。歌手なので、明日までに声を戻したいんです。 #tone: warm #lvl: 3 #ladder: describe_symptoms #speak #vocab: のどが痛い]
+* {band <= 2} [同僚がのどが痛いです。薬はありますか。 #tone: neutral #lvl: 1 #ladder: describe_symptoms #speak]
+* {band <= 3} [同僚が昨日の夜からのどが痛いんです。熱はありません。何かいい薬はありますか。 #tone: warm #lvl: 2 #ladder: describe_symptoms #speak]
+* {band >= 3} [同僚の薬を買いに来たんですが、昨日の夜からのどが痛くて、熱はないそうです。歌手なので、明日までに声を戻したいんです。 #tone: warm #lvl: 3 #ladder: describe_symptoms #speak #vocab: のどが痛い]
 * {band == 4} [友人の代わりに伺ったのですが、昨夜からのどの痛みがあり、熱はないそうです。明日歌わなければならないので、何かおすすめはありますか。 #tone: warm #lvl: 4 #ladder: describe_symptoms #speak #vocab: 代わりに]
 * [のどの薬。 #tone: blunt #lvl: 1]
   薬剤師：ご本人様ですか。もう少し詳しく教えていただけますか。 #explain: describe_for_someone

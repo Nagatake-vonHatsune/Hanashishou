@@ -4,7 +4,7 @@ VAR band = 2
 VAR rel_family = 0
 
 === f1_planning ===
-Miku jemput anda tolong rancang makan malam keluarga pada hari Ahad, bersama Jinx dan Azula, dua beradik yang dia jaga. Mereka sayang satu sama lain, tapi jarang setuju. Teka: apa peranan terbaik anda? #predict: mediator #explain: about_family
+Miku, yang uruskan acara pasukan anda, minta anda tolong rancang makan malam pasukan pada hari Ahad, bersama Jinx dari IT dan pengurus anda, Azula. Mereka rapat, tapi jarang setuju. Teka: apa peranan terbaik anda? #predict: mediator #explain: about_family
 * [Dengar semua orang, kemudian cadang satu rancangan yang ada sesuatu untuk setiap orang. #correct]
 * [Pilih rancangan seorang saja.]
 * [Tak masuk campur.]
@@ -73,7 +73,7 @@ Jinx: Aku nyalakan. Aku pakar bunga api!
 Azula: Kau akan bakar bangunan ini. Biar aku.
 Miku pandang anda dan senyum. #explain: keep_the_peace
 * {band <= 2} [Jinx dulu, lepas itu Azula. #tone: warm #lvl: 1 #ladder: take_turns #speak]
-* {band <= 3} [Jinx, awak pasang yang pertama, dan Azula, awak pasang yang terakhir? #tone: warm #lvl: 2 #ladder: take_turns #speak]
+* {band <= 3} [Jinx, awak pasang yang pertama, dan Puan Azula pasang yang terakhir? #tone: warm #lvl: 2 #ladder: take_turns #speak]
   ~ rel_family += 1
 * {band >= 3} [Apa kata bergilir-gilir? Jinx mulakan pertunjukan, dan Azula nyalakan yang terakhir, yang paling besar. #tone: warm #lvl: 3 #ladder: take_turns #speak #vocab: bergilir-gilir]
   ~ rel_family += 1
@@ -83,6 +83,6 @@ Miku pandang anda dan senyum. #explain: keep_the_peace
 Jinx pasang yang pertama sambil sengih. Di akhir, Azula tak ambil pemetik api. Dia petik jari, api biru kecil keluar, dan bunga api terakhir terus nyala terang.
 Jinx: Menunjuk-nunjuk!
 Azula: Pakar.
-{rel_family >= 2: Miku: Terima kasih sebab ada di sini. Beginilah rasa keluarga kami waktu paling bahagia. Sekarang, semua: masa untuk menyanyi!|Miku: Terima kasih sebab datang. Jom nyanyi!}
+{rel_family >= 2: Miku: Terima kasih sebab tolong. Beginilah pasukan kita waktu paling hebat. Sekarang, semua: masa untuk menyanyi!|Miku: Terima kasih sebab datang. Jom nyanyi!}
 Anda cadang cara kongsi yang adil, jadi tiada siapa yang kalah. #pattern: negotiation #framework: propose_reason_confirm
 -> DONE

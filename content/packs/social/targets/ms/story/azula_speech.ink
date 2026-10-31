@@ -4,7 +4,7 @@ VAR band = 2
 VAR rel_azula = 0
 
 === a1_rehearsal ===
-Azula akan beri ucapan di sebuah forum kepimpinan esok, dan dia minta anda tengok latihannya. Ucapan itu hebat, tapi dia cakap sangat laju dan tak pernah diam sekejap. Teka: apa maklum balas yang terbaik? #predict: feedback_style #explain: about_azula
+Pengurus anda, Azula, akan beri ucapan di sebuah forum kepimpinan esok, dan dia minta anda tengok latihannya. Ucapan itu hebat, tapi dia cakap sangat laju dan tak pernah diam sekejap. Teka: apa maklum balas yang terbaik? #predict: feedback_style #explain: about_azula
 * [Cakap apa yang bagus, kemudian cadang satu perubahan, dengan sebab. #correct]
 * [Cakap ucapan itu sempurna, supaya dia tak kecewa.]
 * [Sebut semua masalah.]

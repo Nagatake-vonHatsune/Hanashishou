@@ -1,10 +1,10 @@
-// Hanashishou 話匠 — Social Life / Special guests / ミク、ジンクス、アズーラ：家族の夕食 (Japanese version)
+// Hanashishou 話匠 — Social Life / Special guests / チームの夕食 (Japanese version)
 
 VAR band = 2
 VAR rel_family = 0
 
 === f1_planning ===
-ミクに、日曜日の家族の夕食の計画を手伝ってほしいと頼まれました。ミクが見守っている二人の姉妹、ジンクスとアズーラも一緒です。二人は仲よしですが、意見はめったに合いません。あなたはどうするのがいいでしょう？ #predict: mediator #explain: about_family
+チームのイベント係のミクに、日曜日のチームの夕食の計画を手伝ってほしいと頼まれました。IT担当のジンクスと、上司のアズーラも一緒です。みんな仲はいいのですが、意見はめったに合いません。あなたはどうするのがいいでしょう？ #predict: mediator #explain: about_family
 * [みんなの話を聞いて、全員の案が少しずつ入った計画を提案する。 #correct]
 * [一人の案を選ぶ。]
 * [かかわらない。]
@@ -36,10 +36,10 @@ VAR rel_family = 0
 + {band <= 2} [18時に夕食を食べて、それから屋上でデザート、そのあとで歌うのはどうですか。 #tone: warm #lvl: 2 #ladder: combine_plans #speak]
   ~ rel_family += 1
   -> agreed
-+ {band >= 2} [全部合わせたらどうかな？18時にちゃんとした夕食、屋上で手持ち花火をしながらデザート、最後にみんなで歌う。それでいい？ #tone: warm #lvl: 3 #ladder: combine_plans #speak #vocab: 合わせる]
++ {band >= 2} [全部合わせるのはどうですか。18時にきちんとした夕食、屋上で手持ち花火をしながらデザート、最後にみんなで歌う。それでいいですか。 #tone: warm #lvl: 3 #ladder: combine_plans #speak #vocab: 合わせる]
   ~ rel_family += 1
   -> agreed
-+ {band >= 3} [つまり、アズーラはきちんとしたい、ジンクスはわくわくしたい、ミクはみんなで一緒にいたい、ということですよね。18時にきちんと夕食をとって、屋上でデザートと手持ち花火、最後に歌で締めるのはどうでしょう。みんな、それでいいですか。 #tone: warm #lvl: 4 #ladder: combine_plans #speak]
++ {band >= 3} [つまり、アズーラさんはきちんとしたい、ジンクスはわくわくしたい、ミクはみんなで一緒にいたい、ということですね。18時にきちんと夕食をとって、屋上でデザートと手持ち花火、最後に歌で締めるのはいかがでしょうか。皆さん、それでよろしいですか。 #tone: warm #lvl: 4 #ladder: combine_plans #speak]
   ~ rel_family += 1
   -> agreed
 
@@ -75,14 +75,14 @@ VAR rel_family = 0
 * {band <= 2} [ジンクスが先、それからアズーラ。 #tone: warm #lvl: 1 #ladder: take_turns #speak]
 * {band <= 3} [ジンクスが最初の一本、アズーラが最後の一本をつけるのはどう？ #tone: warm #lvl: 2 #ladder: take_turns #speak]
   ~ rel_family += 1
-* {band >= 3} [交代でやったらどうかな？ジンクスが始まりで、アズーラが最後の大きいフィナーレ。 #tone: warm #lvl: 3 #ladder: take_turns #speak #vocab: 交代]
+* {band >= 3} [交代でやるのはどうですか。ジンクスが最初で、アズーラさんが最後の大きいフィナーレです。 #tone: warm #lvl: 3 #ladder: take_turns #speak #vocab: 交代]
   ~ rel_family += 1
-* {band == 4} [交代でつけるのはどうでしょう。専門家のジンクスがオープニングを飾って、アズーラにはフィナーレをお願いする。結局、それがいちばん大事な一本ですから。 #tone: warm #lvl: 4 #ladder: take_turns #speak #vocab: 交代]
+* {band == 4} [交代でつけるのはいかがでしょうか。専門家のジンクスがオープニングを飾り、アズーラさんにはフィナーレをお願いする。結局、それがいちばん大事な一本ですから。 #tone: warm #lvl: 4 #ladder: take_turns #speak #vocab: 交代]
   ~ rel_family += 1
 -
 ジンクスが、にやっと笑って最初の一本に火をつけました。最後、アズーラはライターに手を伸ばしません。指をパチンと鳴らすと、小さな青い炎が現れ、最後の手持ち花火がぱっと光りました。
 ジンクス：見せびらかし！
 アズーラ：専門家よ。
-{rel_family >= 2: ミク：今日は来てくれて、ありがとう。これが、いちばん幸せなときの私たち家族なの。さあ、みんなで歌おう！|ミク：来てくれてありがとう。さあ、歌おう！}
+{rel_family >= 2: ミク：手伝ってくれて、ありがとう。これが、いちばんいいときの私たちのチームなの。さあ、みんなで歌おう！|ミク：来てくれてありがとう。さあ、歌おう！}
 公平な分け方を提案したので、誰も負けずにすみました。 #pattern: negotiation #framework: propose_reason_confirm
 -> DONE

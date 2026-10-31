@@ -5,7 +5,7 @@ VAR band = 2
 VAR rel_jinx = 0
 
 === li1_shh ===
-土曜日の午後、市立図書館。あなたは試験勉強をしています。ジンクスは「付き合いで」ついてきました。5分後、もう退屈しています。 #explain: about_jinx
+土曜日の午後、市立図書館。あなたは勉強会のメンバーと試験勉強をしています。その一人が、何でも直せるけれど集中力だけは続かない工学部の学生、ジンクスです。5分後、もう退屈しています。 #explain: about_jinx
 -> quiet_loop
 
 = quiet_loop
@@ -41,7 +41,7 @@ VAR rel_jinx = 0
 司書：すみません、どうかなさいましたか。ここは静かにするエリアなんですが。 #explain: library_rules
 * {band <= 2} [すみません。静かにします。 #tone: warm #lvl: 1 #ladder: apologise_noise #speak]
 * {band <= 3} [うるさくして、すみませんでした。静かにします。 #tone: warm #lvl: 2 #ladder: apologise_noise #speak]
-* {band >= 3} [すみません、友だちがちょっとはしゃいでしまって。これから気をつけます。 #tone: warm #lvl: 3 #ladder: apologise_noise #speak #vocab: はしゃぐ]
+* {band >= 3} [すみません、同級生がちょっとはしゃいでしまって。これから気をつけます。 #tone: warm #lvl: 3 #ladder: apologise_noise #speak #vocab: はしゃぐ]
 * {band == 4} [大変申し訳ありません。つい盛り上がってしまいました。以後気をつけます。ご注意いただき、ありがとうございます。 #tone: warm #lvl: 4 #ladder: apologise_noise #speak #vocab: 以後]
 * [私じゃないです。 #tone: blunt #lvl: 1]
   司書：そうですか。では、お静かにお願いしますね。 #explain: library_rules

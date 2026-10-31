@@ -5,7 +5,7 @@ VAR band = 2
 VAR rel_azula = 0
 
 === iv1_tell_me ===
-月曜日に面接があります。アズーラが「準備してあげる」と言ってくれました。クリップボードとタイマーを持っています。 #explain: about_azula
+月曜日に昇進の面接があります。上司のアズーラが「準備してあげる」と言ってくれました。クリップボードとタイマーを持っています。 #explain: about_azula
 アズーラ：本番は月曜日の10時。私は面接官よりずっと厳しいわよ。座りなさい。 #note: interview=10時
 アズーラ：自己紹介をしてください。どうぞ。 #explain: tell_me_about_yourself
 -> about_loop

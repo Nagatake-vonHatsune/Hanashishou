@@ -5,7 +5,7 @@ VAR band = 2
 VAR rel_miku = 0
 
 === k1_backstage ===
-You're volunteering backstage at a Hatsune Miku concert. Twenty minutes before the show, Miku is searching every table, looking worried. Guess: what's a good first thing to do? #predict: check_in #explain: about_miku #vocab: backstage
+You're volunteering backstage at a concert. Twenty minutes before the show, the singer, Miku, is searching every table, looking worried. Guess: what's a good first thing to do? #predict: check_in #explain: about_miku #vocab: backstage
 * [Ask if she's OK, and offer to help. #correct]
 * [Ask her for a photo.]
 * [Say nothing; she's busy.]

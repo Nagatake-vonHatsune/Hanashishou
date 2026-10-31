@@ -1,11 +1,11 @@
-// Hanashishou 話匠 — Social Life / Special guests / Miku, Jinx and Azula: Family dinner
-// Miku invites you to help plan a family dinner. Jinx and Azula want very different things: find a plan for everyone.
+// Hanashishou 話匠 — Social Life / Big nights / Team dinner
+// Miku, who runs the team's events, asks you to help plan the team dinner. Jinx and Azula want very different things.
 
 VAR band = 2
 VAR rel_family = 0
 
 === f1_planning ===
-Miku has invited you to help plan a family dinner on Sunday with Jinx and Azula, the two sisters she looks after. They love each other loudly, and they rarely agree. Guess: what's your best role? #predict: mediator #explain: about_family
+Miku, who organises your team's events, has asked you to help plan the team dinner on Sunday with Jinx from IT and your manager, Azula. They like each other, loudly, and they rarely agree. Guess: what's your best role? #predict: mediator #explain: about_family
 * [Listen to everyone, then suggest one plan with something from each. #correct]
 * [Choose one person's plan.]
 * [Stay out of it.]
@@ -84,6 +84,6 @@ Miku looks at you and smiles. #explain: keep_the_peace
 Jinx lights the first sparkler with a grin. At the end, Azula doesn't reach for the lighter. She snaps her fingers, and a small blue flame appears, and the last sparkler bursts into light.
 Jinx: Show-off!
 Azula: Expert.
-{rel_family >= 2: Miku: Thank you for being here. This is what our family feels like at its best. Now, everyone: time to sing!|Miku: Thank you for coming. Now, let's sing!}
+{rel_family >= 2: Miku: Thank you for helping. This is what our team feels like at its best. Now, everyone: time to sing!|Miku: Thank you for coming. Now, let's sing!}
 You suggested a fair way to share, so nobody had to lose. #pattern: negotiation #framework: propose_reason_confirm
 -> DONE

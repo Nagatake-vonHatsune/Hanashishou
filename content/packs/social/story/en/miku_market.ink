@@ -1,11 +1,11 @@
 // Hanashishou 話匠 — Social Life / Miku moments / Leeks for the hotpot (a cheerful singer)
-// Buy vegetables at a market for a friend's hotpot, then politely fix a mix-up.
+// Buy vegetables for the crew's hotpot, then politely fix a mix-up.
 
 VAR band = 2
 VAR rel_miku = 0
 
 === mk1_the_stall ===
-Sunday. Miku is cooking hotpot tonight and has sent you to the market with a list. At the top, underlined three times: LEEKS. #explain: leek_nod
+Sunday. You're on the catering crew for tonight's concert. The singer, Miku, has asked for hotpot for everyone, and sent you to the market with a list. At the top, underlined three times: LEEKS. #explain: leek_nod
 Seller: Morning! What would you like?
 * {band <= 2} [Three leeks, please. How much? #tone: neutral #lvl: 1 #ladder: buy_veg #speak]
 * {band <= 3} [Can I have three leeks, please? How much are they? #tone: warm #lvl: 2 #ladder: buy_veg #speak]
@@ -71,6 +71,6 @@ Seller: Back again? Something wrong?
 -
 Seller: Ah, sorry, sorry! Here: real leeks. Big ones, no extra charge.
 Thank him, and say what you'll make. Build it word by word. #game: sentence_builder:market_thanks_front
-Miku: LEEKS! Perfect! Come over at seven, the hotpot is on me! 🥬
+Miku: LEEKS! Perfect! Green room at seven: hotpot for the whole crew! 🥬
 You started softly, said what was wrong without blaming him, and said what you'd asked for. #pattern: complaint #framework: polite_correction
 -> DONE

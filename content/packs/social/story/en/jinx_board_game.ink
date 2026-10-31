@@ -1,11 +1,11 @@
-// Hanashishou 話匠 — Social Life / Jinx moments / House rules (a chaotic inventor friend)
-// A friend keeps adding her own rules to a board game: sum them up and check, then suggest a rematch time.
+// Hanashishou 話匠 — Social Life / Jinx moments / House rules (Jinx: the board game café host)
+// The host at a board game café keeps adding her own rules: sum them up and check, then suggest a rematch time.
 
 VAR band = 2
 VAR rel_jinx = 0
 
 === gn1_house_rules ===
-Game night at your place. You've brought out a simple race board game. Jinx reads the rules for three seconds, then throws them over her shoulder. #explain: about_jinx
+Game night at a board game café. The host, Jinx, joins your table to teach a simple race game. She reads the rules for three seconds, then throws them over her shoulder. #explain: about_jinx
 Jinx: Boring! New rules. My rules. Rule one: roll a six, roll again. Rule two: land on me, you get confetti. Rule three: the loser makes popcorn. #note: loser=makes popcorn #explain: house_rules
 -> rules_loop
 

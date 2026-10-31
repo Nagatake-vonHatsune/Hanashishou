@@ -5,7 +5,7 @@ VAR band = 2
 VAR rel_azula = 0
 
 === a1_rehearsal ===
-Azula is giving a speech at a leadership forum tomorrow, and she has asked you to watch her rehearse. The speech is brilliant, but she speaks very fast and never pauses. Guess: what's the best feedback? #predict: feedback_style #explain: about_azula
+Your manager, Azula, is giving a speech at a leadership forum tomorrow, and she has asked you to watch her rehearse. The speech is brilliant, but she speaks very fast and never pauses. Guess: what's the best feedback? #predict: feedback_style #explain: about_azula
 * [Say what's strong, then suggest one change, with a reason. #correct]
 * [Say it's perfect, so she isn't upset.]
 * [List every problem.]

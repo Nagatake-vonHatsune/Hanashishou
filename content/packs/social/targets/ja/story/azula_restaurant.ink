@@ -5,7 +5,7 @@ VAR band = 2
 VAR rel_azula = 0
 
 === re1_the_steak ===
-アズーラとすてきなレストランで夕食です。アズーラはステーキをミディアムレアで注文しました。でも、来たのはウェルダンです。 #note: order=ミディアムレア #explain: about_azula
+上司のアズーラと、取引先とのすてきなレストランでの夕食です。アズーラはステーキをミディアムレアで注文しました。でも、来たのはウェルダンです。 #note: order=ミディアムレア #explain: about_azula
 アズーラ：ウェルダン。ミディアムレアとはっきり言ったわ。呼びなさい。いいえ、私が言う。 #explain: calm_complaint
 -> calm_loop
 

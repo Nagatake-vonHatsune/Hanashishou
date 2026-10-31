@@ -5,7 +5,7 @@ VAR band = 2
 VAR rel_family = 0
 
 === sp1_the_plan ===
-Hari Sabtu ialah hari jadi Miku. Anda, Jinx dan Azula sedang rancang parti kejutan di sebuah kafe, semasa Miku pergi latihan. #explain: about_family
+Hari Sabtu ialah hari jadi rakan sekerja anda, Miku. Anda, Jinx dari IT dan pengurus anda, Azula, sedang rancang parti kejutan di kafe pejabat, semasa Miku pergi latihan koir. #explain: about_family
 Jinx: Saya buat hiasan! Meriam konfeti. Bunga api dalam bilik. Letupan kecil bila dia masuk.
 Azula: Saya buat jadual. Tetamu tiba pukul 2.45. Miku masuk pukul 3.00. Sesiapa yang lewat, batal jemputan.
 -> jobs_loop
@@ -21,13 +21,13 @@ Azula: Saya buat jadual. Tetamu tiba pukul 2.45. Miku masuk pukul 3.00. Sesiapa 
 * [Semua orang buat sesuatu. #tone: neutral #lvl: 1]
   Azula: Itu bukan rancangan. Siapa buat apa? #explain: clear_tasks
   -> jobs_loop
-+ {band == 1} [Jinx, tolong buat belon dan konfeti. Azula, tolong cakap masanya kepada tetamu. Saya pesan kek. #tone: warm #lvl: 1 #ladder: assign_jobs #speak]
++ {band == 1} [Jinx, tolong buat belon dan konfeti. Puan Azula, tolong cakap masanya kepada tetamu. Saya pesan kek. #tone: warm #lvl: 1 #ladder: assign_jobs #speak]
   -> agreed
-+ {band <= 2} [Jinx, boleh buat belon dan konfeti, tapi tak ada bunga api dalam bilik? Azula, boleh hantar mesej kepada tetamu? Saya pesan kek hari ini. #tone: warm #lvl: 2 #ladder: assign_jobs #speak]
++ {band <= 2} [Jinx, boleh buat belon dan konfeti, tapi tak ada bunga api dalam bilik? Puan Azula, boleh hantar mesej kepada tetamu? Saya pesan kek hari ini. #tone: warm #lvl: 2 #ladder: assign_jobs #speak]
   -> agreed
-+ {band >= 2} [Jinx, boleh uruskan hiasan, belon dan konfeti, tetapi tiada apa-apa yang meletup dalam bilik? Azula, boleh hantar jadual kepada semua sebelum Khamis? Saya uruskan kek. #tone: warm #lvl: 3 #ladder: assign_jobs #speak]
++ {band >= 2} [Jinx, boleh uruskan hiasan, belon dan konfeti, tetapi tiada apa-apa yang meletup dalam bilik? Puan Azula, boleh hantar jadual kepada semua sebelum Khamis? Saya uruskan kek. #tone: warm #lvl: 3 #ladder: assign_jobs #speak]
   -> agreed
-+ {band >= 3} [Jinx, awak bertanggungjawab atas hiasan: belon dan konfeti sebanyak mana pun, cuma tiada yang berbunyi kuat dalam bilik. Azula, boleh edarkan jadual kepada semua sebelum Khamis? Saya akan menguruskan kek. #tone: warm #lvl: 4 #ladder: assign_jobs #speak #vocab: edarkan]
++ {band >= 3} [Jinx, awak bertanggungjawab atas hiasan: belon dan konfeti sebanyak mana pun, cuma tiada yang berbunyi kuat dalam bilik. Puan Azula, boleh edarkan jadual kepada semua sebelum Khamis? Saya akan menguruskan kek. #tone: warm #lvl: 4 #ladder: assign_jobs #speak #vocab: edarkan]
   -> agreed
 
 = agreed

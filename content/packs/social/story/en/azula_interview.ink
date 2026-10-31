@@ -1,11 +1,11 @@
 // Hanashishou 話匠 — Social Life / Azula moments / Mock interview (a demanding perfectionist)
-// Your friend plays a tough interviewer: talk about yourself in order, then buy a moment and answer the weakness question.
+// Your manager plays a tough interviewer: talk about yourself in order, then buy a moment and answer the weakness question.
 
 VAR band = 2
 VAR rel_azula = 0
 
 === iv1_tell_me ===
-You have a job interview on Monday. Azula has offered to "prepare" you. She has a clipboard and a timer. #explain: about_azula
+You have an interview for a promotion on Monday. Your manager, Azula, has offered to "prepare" you. She has a clipboard and a timer. #explain: about_azula
 Azula: The real one is Monday at 10am. I will be much harder than them. Sit. #note: interview=10am
 Azula: Tell me about yourself. Go. #explain: tell_me_about_yourself
 -> about_loop

@@ -5,7 +5,7 @@ VAR band = 2
 VAR rel_miku = 0
 
 === ka1_the_booking ===
-Friday night. Miku has dragged you to a karaoke centre. You're at the counter. Guess: what will the staff ask first? #predict: karaoke_first
+Friday night. Your colleague Miku, who sings at every office event, has dragged the team to a karaoke centre. You're at the counter. Guess: what will the staff ask first? #predict: karaoke_first
 * [How many people, and for how long #correct]
 * [Which songs you want to sing]
 * [How old you are]
@@ -37,9 +37,9 @@ Miku: Room 7! I've already made a list of fifty songs. Fifty! #explain: about_mi
   -> booked
 + {band <= 2} [Excuse me, do you have any hot drinks? Hot tea, maybe? #tone: warm #lvl: 2 #ladder: ask_drink #speak]
   -> booked
-+ {band >= 2} [Sorry, one more thing: are there any hot drinks? My friend needs something warm for her voice. #tone: warm #lvl: 3 #ladder: ask_drink #speak]
++ {band >= 2} [Sorry, one more thing: are there any hot drinks? My colleague needs something warm for her voice. #tone: warm #lvl: 3 #ladder: ask_drink #speak]
   -> booked
-+ {band >= 3} [Sorry, just one more question: do the free drinks include anything hot? My friend's saving her voice for the big songs. #tone: warm #lvl: 4 #ladder: ask_drink #speak]
++ {band >= 3} [Sorry, just one more question: do the free drinks include anything hot? My colleague's saving her voice for the big songs. #tone: warm #lvl: 4 #ladder: ask_drink #speak]
   -> booked
 
 = booked

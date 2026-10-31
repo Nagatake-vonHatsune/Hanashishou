@@ -5,7 +5,7 @@ VAR band = 2
 VAR rel_family = 0
 
 === mv1_which_film ===
-Jumaat malam. Empat kawan, satu filem. Anda di luar pawagam. #explain: about_family
+Jumaat malam selepas kerja. Empat rakan sekerja, satu filem. Anda di luar pawagam. #explain: about_family
 Miku: Muzikal! Semua orang menyanyi di akhir cerita!
 Jinx: Filem aksi itu. Satu bandar meletup. Dalam lima minit pertama!
 Azula: Dokumentari tentang juara catur. Itu satu-satunya pilihan yang bijak.

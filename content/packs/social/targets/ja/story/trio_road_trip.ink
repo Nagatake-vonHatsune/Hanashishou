@@ -5,7 +5,7 @@ VAR band = 2
 VAR rel_family = 0
 
 === rt1_the_plan ===
-三連休。ミク、ジンクス、アズーラと、ドライブ旅行の計画を立てています。みんな一度に話しています。 #explain: about_family
+チームの研修旅行。イベント係のミク、IT担当のジンクス、上司のアズーラと、ドライブ旅行の計画を立てています。みんな一度に話しています。 #explain: about_family
 ミク：ライブ演奏があるところに寄りたいな。お願い！ #explain: about_miku
 ジンクス：道の駅も、変な看板も、全部寄りたい！巨大な像とか！ #explain: about_jinx
 アズーラ：朝7時ちょうどに出発。休憩は最大2回。ラジオにはだれも触らないこと。 #explain: about_azula
@@ -27,9 +27,9 @@ VAR rel_family = 0
   -> agreed
 + {band <= 2} [じゃあ、朝7時に出発して、音楽のところで1回、大仏で1回止まるのはどうですか。 #tone: warm #lvl: 2 #ladder: trip_plan #speak]
   -> agreed
-+ {band >= 2} [アズーラは早く出たい、ミクは音楽、ジンクスは変な像だよね。7時に出て、それぞれ1回ずつ寄って、音楽はミクが選ぶのはどう？みんな、それでいい？ #tone: warm #lvl: 3 #ladder: trip_plan #speak]
++ {band >= 2} [アズーラさんは早く出たい、ミクは音楽、ジンクスは変な像ですね。7時に出て、それぞれ1回ずつ寄って、音楽はミクが選ぶのはどうですか。皆さん、それでいいですか。 #tone: warm #lvl: 3 #ladder: trip_plan #speak]
   -> agreed
-+ {band >= 3} [整理すると、アズーラは早めの出発、ミクはライブ、ジンクスは最高に変な像。7時ちょうどに出て、寄り道は2回、BGMはミクに任せる。これでみんな納得？ #tone: warm #lvl: 4 #ladder: trip_plan #speak #vocab: 整理する]
++ {band >= 3} [整理しますと、アズーラさんは早めの出発、ミクはライブ、ジンクスは最高に変な像。7時ちょうどに出発して寄り道は2回、BGMはミクに任せる、ということでいかがでしょうか。 #tone: warm #lvl: 4 #ladder: trip_plan #speak #vocab: 整理する]
   -> agreed
 
 = agreed

@@ -5,7 +5,7 @@ VAR band = 2
 VAR rel_azula = 0
 
 === re1_the_steak ===
-Makan malam di restoran mewah dengan Azula. Dia pesan stik medium-rare. Yang sampai, well-done. #note: order=medium-rare #explain: about_azula
+Makan malam dengan pelanggan di restoran mewah, bersama pengurus anda, Azula. Dia pesan stik medium-rare. Yang sampai, well-done. #note: order=medium-rare #explain: about_azula
 Azula: Well-done. Saya cakap medium-rare, dengan sangat jelas. Panggil dia. Tak, biar saya sendiri. #explain: calm_complaint
 -> calm_loop
 
