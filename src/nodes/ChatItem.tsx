@@ -119,6 +119,14 @@ export function ChatItem({ item, onNotepadCheck }: { item: Item; onNotepadCheck:
       );
     case 'pattern':
       return <PatternCard pattern={item.pattern} framework={item.framework} prediction={item.prediction} />;
+    case 'goal':
+      return (
+        <div class="goal" data-testid="scene-goal">
+          🎯 {t('goal.label')}{' '}
+          {item.pattern && <strong>{cl(`pattern.${item.pattern}`)}</strong>}
+          {item.framework && <span class="muted"> · {cl(`framework.${item.framework}.name`)}</span>}
+        </div>
+      );
     case 'recap':
       return <Recap scenes={item.scenes} notes={item.notes} />;
     case 'level-up':

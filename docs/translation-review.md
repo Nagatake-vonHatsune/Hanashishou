@@ -49,6 +49,9 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `home.start` | Try this scene | このシーンをやってみる |  | Cuba babak ini |
 | `home.tutorial` | New here? Start with the tutorial | はじめての方は、まずチュートリアルへ | If it is your first time, go to the tutorial first | Baru di sini? Mula dengan tutorial |
 | `home.tutorial.sub` | About 6 minutes: how every part of Hanashishou works | 約6分：Hanashishouの使い方をひととおり体験できます | About 6 minutes: you can experience how to use Hanashishou from start to finish | Kira-kira 6 minit: cara setiap bahagian Hanashishou berfungsi |
+| `review.title` | Review: {title} | 復習：{title} | Review: {title} | Ulang kaji: {title} |
+| `review.sub` | Last played {n} days ago. Coming back after a gap helps you remember. | {n}日前にプレイ。少し時間をあけて復習すると、記憶に残りやすくなります。 | Played {n} days ago. Reviewing after a gap makes it easier to remember. | Kali terakhir dimain {n} hari lalu. Kembali selepas beberapa hari membantu anda ingat. |
+| `goal.label` | This scene: | この場面の目標： | Goal of this scene: | Babak ini: |
 | `tut.intro` | A three-minute practice chat with me. I explain each button as it appears. | わたしと3分間の練習会話をしましょう。ボタンが出てくるたびに説明します。 | Let's do a three-minute practice conversation with me. I explain each button as it appears. | Sembang latihan tiga minit dengan saya. Saya terangkan setiap butang bila ia muncul. |
 | `tut.step.continue` | Tap Continue to see the next line. | 「続ける」をタップすると、次のせりふが出ます。 | Tap "Continue" and the next line appears. | Ketik Teruskan untuk lihat ayat seterusnya. |
 | `tut.step.choose` | Choose what you would say. Each choice shows its tone (warm, neutral, blunt). | 言いたいことを選びます。選択肢には話し方の調子（あたたかい・ふつう・ぶっきらぼう）が表示されます。 | Choose what you want to say. Each option shows its tone (warm, neutral, blunt). | Pilih apa yang anda akan cakap. Setiap pilihan tunjuk nada (mesra, neutral, kasar). |

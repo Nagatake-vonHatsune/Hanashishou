@@ -77,7 +77,7 @@ try {
       if (await tiles.count()) {
         const kind = (await page.locator('.phrase-fit').count()) ? 'phrase-fit' : 'sentence-builder';
         if (!taken.has(kind)) { taken.add(kind); await shot(`04-${kind}`); }
-        await tiles.nth(tileTry++ % (await tiles.count())).click({ timeout: 3000 });
+        await tiles.nth(tileTry++ % (await tiles.count())).click({ timeout: 3000 }).catch(() => {}); // a shaking tile retries next loop
         await page.waitForTimeout(30);
         continue;
       }

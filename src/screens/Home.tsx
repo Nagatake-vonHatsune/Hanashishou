@@ -7,6 +7,7 @@ import { dueToday } from '../vocab/quiz';
 import { deckFor } from '../vocab/deck';
 import { OptionRows } from '../app/OptionRows';
 import { currentTarget, sceneKey, update, SUPPORT_LANGS } from '../store';
+import { dueReviews } from '../review';
 import { candidates, pickScene, TUTORIAL_PACK, type SceneCandidate } from '../random/pick';
 import type { ContentIndex } from '../content/types';
 import { lastCheckLabel } from './LevelCheck';
@@ -80,6 +81,12 @@ export function Home() {
             </span>
           </a>
         )}
+        {index && dueReviews(profile.history, index, profile.settings.targetLang).slice(0, 2).map((d) => (
+          <a key={`${d.packId}/${d.episodeId}`} class="btn wide review" href={href.play(d.packId, d.episodeId)} data-testid="home-review">
+            🔁 {t('review.title', { title: cl(`episode.${d.episodeId}.title`, d.packId) })}
+            <span class="sub">{t('review.sub', { n: d.daysSince })}</span>
+          </a>
+        ))}
         <a class="btn wide" href={href.browse()}>📚 {t('home.browse')}</a>
         <a class="btn wide" href={href.random()} data-testid="home-random">🎲 {t('home.random')}</a>
         <a class="btn wide" href={href.check()} data-testid="home-levelcheck">

@@ -29,6 +29,7 @@ export type Item =
   | { id: string; kind: 'pattern'; pattern?: string; framework?: string; prediction?: Prediction }
   | { id: string; kind: 'level-up'; band: Band }
   | { id: string; kind: 'recap'; scenes: string[]; notes: NoteTag[] }
+  | { id: string; kind: 'goal'; pattern?: string; framework?: string }
   | { id: string; kind: 'buy-time'; good: boolean; why?: Record<string, string>; speaker?: string };
 
 export interface Prediction {
@@ -124,7 +125,8 @@ export class Player {
     const inkState = this.runner.saveState();
     const band = getProfile().level.band;
     this.runner.startScene(this.scene.id, band, getProfile().memory?.[currentTarget()] ?? {});
-    this.items = [];
+    // "Feed up" (Hattie & Timperley, 2007): say what this scene practises before it starts.
+    this.items = this.scene.pattern || this.scene.framework ? [{ id: uid(), kind: 'goal', pattern: this.scene.pattern, framework: this.scene.framework }] : [];
     this.prediction = undefined;
     this.lastTags = new TagSet();
     this.load(this.runner.step());

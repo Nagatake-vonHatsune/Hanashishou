@@ -536,3 +536,5 @@ ruby rt { font-size: 0.55em; font-weight: 400; color: var(--muted); } ruby { rub
 .tut-steps li { display: flex; gap: 12px; align-items: flex-start; }
 .tut-steps p { margin: 0; }
 .tut-icon { font-size: 1.6rem; line-height: 1; }
+.goal { align-self: center; font-size: 0.85rem; background: var(--accent-soft); border-radius: 999px; padding: 4px 12px; text-align: center; }
+.btn.review { border-style: dashed; }
