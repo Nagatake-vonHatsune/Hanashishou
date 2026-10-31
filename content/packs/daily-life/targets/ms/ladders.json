@@ -997,5 +997,104 @@
         "affixed_verbs"
       ]
     }
+  },
+  "ask_price": {
+    "1": {
+      "text": "Hai! Beg ini cantik. Berapa harga?",
+      "features": [
+        "positive_framing",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Hai, saya suka sangat beg ini. Berapa harganya?",
+      "features": [
+        "positive_framing",
+        "intensifier"
+      ]
+    },
+    "3": {
+      "text": "Hai! Cantiknya beg ini. Berapa harga yang awak minta?",
+      "features": [
+        "positive_framing",
+        "precise_noun",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Hai! Sudah lama saya perhatikan beg ini. Berapakah harga yang diminta?",
+      "features": [
+        "natural_idiom",
+        "precise_noun",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "make_offer": {
+    "1": {
+      "text": "Cantik, tapi RM80 mahal untuk saya. Boleh RM55?",
+      "features": [
+        "contrast",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Saya suka sangat, tapi RM80 mahal sikit. Boleh kurang ke RM55?",
+      "features": [
+        "contrast",
+        "hedge",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Cantik, tapi lebih sikit daripada bajet saya. Boleh RM55 kalau saya bayar tunai sekarang?",
+      "features": [
+        "contrast",
+        "conditional_offer",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Saya sangat menyukainya, tetapi harganya agak tinggi bagi saya. Jika saya membayar tunai sekarang, bolehkah RM55?",
+      "features": [
+        "natural_idiom",
+        "conditional_offer",
+        "hedge",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "meet_middle": {
+    "1": {
+      "text": "Boleh RM60? Saya bayar sekarang.",
+      "features": [
+        "basic_request",
+        "offers_own_action"
+      ]
+    },
+    "2": {
+      "text": "Apa kata RM60? Saya boleh bayar sekarang juga.",
+      "features": [
+        "possibility_question",
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "Kita ambil jalan tengah, RM60? Saya bayar tunai sekarang.",
+      "features": [
+        "natural_idiom",
+        "offers_own_action",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Bolehkah kita ambil jalan tengah pada RM60? Tunai, sekarang juga, dan saya akan ceritakan tentang gerai awak kepada kawan-kawan.",
+      "features": [
+        "natural_idiom",
+        "offers_own_action",
+        "adds_second_point",
+        "affixed_verbs"
+      ]
+    }
   }
 }

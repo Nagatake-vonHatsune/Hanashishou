@@ -603,5 +603,107 @@
         "humble_keigo"
       ]
     }
+  },
+  "apologise_block": {
+    "1": {
+      "text": "すみません！わたしの車です。すぐ動かします。",
+      "features": [
+        "apology_opener",
+        "offers_own_action"
+      ]
+    },
+    "2": {
+      "text": "本当にすみません、中島さん！わたしの車です。今すぐ動かします。",
+      "features": [
+        "apology_opener",
+        "intensifier",
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "大変申し訳ありません、中島さん。わたしの車です。荷物を運んでいて、時間を忘れてしまいました。すぐに動かします。",
+      "features": [
+        "apology_opener",
+        "reason_phrase",
+        "natural_idiom"
+      ]
+    },
+    "4": {
+      "text": "誠に申し訳ございません、中島さん。完全にわたしの不注意です。荷物を運んでいるうちに、すっかり時間を忘れてしまいました。ただちに移動いたします。",
+      "features": [
+        "apology_opener",
+        "face_saving",
+        "natural_idiom",
+        "humble_keigo"
+      ]
+    }
+  },
+  "own_it": {
+    "1": {
+      "text": "おっしゃるとおりです。遅れさせて、すみません。今動かします。",
+      "features": [
+        "positive_agreement",
+        "apology_opener"
+      ]
+    },
+    "2": {
+      "text": "おっしゃるとおりです。わたしのせいで遅れてしまって、すみません。今動かします。",
+      "features": [
+        "positive_agreement",
+        "apology_opener",
+        "explains_effect"
+      ]
+    },
+    "3": {
+      "text": "本当におっしゃるとおりです。ご迷惑をおかけしてすみません。二度としません。今すぐ動かします。",
+      "features": [
+        "positive_agreement",
+        "explains_effect",
+        "offers_own_action"
+      ]
+    },
+    "4": {
+      "text": "おっしゃるとおりです。会議に遅れるようなご迷惑をおかけし、申し訳ございません。二度とこのようなことがないようにいたします。すぐ移動します。",
+      "features": [
+        "intensifier",
+        "explains_effect",
+        "offers_own_action",
+        "humble_keigo"
+      ]
+    }
+  },
+  "make_amends": {
+    "1": {
+      "text": "中島さん、今朝はすみませんでした。9時の会議に間に合いましたか。これ、どうぞ。",
+      "features": [
+        "apology_opener",
+        "asks_back"
+      ]
+    },
+    "2": {
+      "text": "中島さん、今朝は本当にすみませんでした。9時の会議、間に合いましたか。お菓子を持ってきました。",
+      "features": [
+        "apology_opener",
+        "asks_back",
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "中島さん、今朝は改めてすみませんでした。9時の会議に間に合っているといいんですが。おわびのしるしに、これをどうぞ。",
+      "features": [
+        "apology_opener",
+        "shows_empathy",
+        "offers_own_action"
+      ]
+    },
+    "4": {
+      "text": "中島さん、今朝は大変失礼いたしました。9時の会議に間に合われたでしょうか。ほんのおわびのしるしですが、よろしければお召し上がりください。",
+      "features": [
+        "apology_opener",
+        "shows_empathy",
+        "natural_idiom",
+        "humble_keigo"
+      ]
+    }
   }
 }

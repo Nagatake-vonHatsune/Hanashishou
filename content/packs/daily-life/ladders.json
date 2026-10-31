@@ -950,5 +950,98 @@
         "explains_effect"
       ]
     }
+  },
+  "ask_price": {
+    "1": {
+      "text": "Hi! This bag is nice. How much is it?",
+      "features": [
+        "positive_framing",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Hi, I really like this bag. How much is it?",
+      "features": [
+        "positive_framing",
+        "intensifier"
+      ]
+    },
+    "3": {
+      "text": "Hi! This bag is lovely. How much are you asking for it?",
+      "features": [
+        "positive_framing",
+        "precise_noun"
+      ]
+    },
+    "4": {
+      "text": "Hi there! I've had my eye on this bag. What are you asking for it?",
+      "features": [
+        "natural_idiom",
+        "precise_noun"
+      ]
+    }
+  },
+  "make_offer": {
+    "1": {
+      "text": "It's nice, but 80 is a lot for me. Can you do 55?",
+      "features": [
+        "contrast",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "I really like it, but 80 is a bit much. Could you do 55?",
+      "features": [
+        "contrast",
+        "hedge",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "It's lovely, but it's a bit over my budget. Would you take 55 if I pay cash now?",
+      "features": [
+        "contrast",
+        "conditional_offer"
+      ]
+    },
+    "4": {
+      "text": "I love it, but that's a little steep for me. If I pay cash right now, could you do 55?",
+      "features": [
+        "natural_idiom",
+        "conditional_offer",
+        "hedge"
+      ]
+    }
+  },
+  "meet_middle": {
+    "1": {
+      "text": "Can we say 60? I pay now.",
+      "features": [
+        "basic_request",
+        "offers_own_action"
+      ]
+    },
+    "2": {
+      "text": "How about 60? I can pay right now.",
+      "features": [
+        "possibility_question",
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "Shall we meet in the middle at 60? I'll pay cash right now.",
+      "features": [
+        "natural_idiom",
+        "offers_own_action"
+      ]
+    },
+    "4": {
+      "text": "Could we meet in the middle at 60? Cash, right now, and I'll tell my friends about your stall.",
+      "features": [
+        "natural_idiom",
+        "offers_own_action",
+        "adds_second_point"
+      ]
+    }
   }
 }

@@ -883,6 +883,17 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `note.next.why` | Your new departure time. Don't miss this one! | 新しい出発時刻です。今度は乗り遅れないように！ | The new departure time. Do not miss it this time! | Masa bertolak baharu anda. Jangan terlepas lagi! |
 | `explain.change_not_refund` | When a rule says no, arguing rarely helps. Accept it in a word ("That's fair"), then ask for something the staff can do, such as changing your ticket, even with a fee. They are much more likely to help. | 規則で「できない」と言われたら、言い争ってもまず変わりません。一言で受け入れて（「そうですよね」）、係の人にできること、たとえば手数料を払っての変更などを頼みましょう。そのほうが、ずっと助けてもらいやすくなります。 | When told "we can't" by the rules, arguing rarely changes anything. Accept it in a word ("I see"), then ask for something the staff can do, such as changing for a fee. You are far more likely to get help. | Bila peraturan kata tidak, bertekak jarang membantu. Terima dalam satu perkataan ("Adil"), kemudian minta sesuatu yang staf boleh buat, seperti tukar tiket, walaupun ada caj. Mereka lebih mungkin membantu. |
 | `game.platform_front.hint` | Which + place + does it + verb + from? | Which + 場所 + does it + 動詞 + from? | Which + place + does it + verb + from? | Which + tempat + does it + kata kerja + from? |
+| `vocab.asking.meaning` | "What are you asking (for it)?" = What price do you want? | 「いくらで売るつもりですか」（asking＝希望価格を言う）。 | "What price are you asking?" | "Berapa harga yang diminta?" |
+| `vocab.steep.meaning` | (Of a price) too high. | （値段が）高すぎる。 | (Price) too high. | (Harga) terlalu tinggi. |
+| `vocab.meet in the middle.meaning` | To agree on a price or plan halfway between two. | 間を取る、歩み寄る。 | To meet halfway. | Ambil jalan tengah. |
+| `episode.price_haggle.title` | Haggling at the market | フリマで値下げ交渉 | Price negotiation at the flea market | Tawar-menawar di pasar |
+| `episode.price_haggle.blurb` | No price tag on the bag you want. Show you like it, make a fair offer with a reason, meet in the middle, and confirm the deal. | ほしいバッグに値札がありません。気に入ったことを伝え、理由をそえて無理のない金額を言い、間を取って、値段を確認しましょう。 | The bag you want has no price tag. Say you like it, name a reasonable amount with a reason, meet halfway, and confirm the price. | Beg yang anda mahu tiada tanda harga. Tunjuk anda suka, beri tawaran yang adil dengan sebab, ambil jalan tengah, dan sahkan harga. |
+| `scene.ph1_the_stall.title` | At the stall | お店で | At the stall | Di gerai |
+| `scene.ph2_the_deal.title` | The deal | 交渉成立 | Deal done | Setuju harga |
+| `note.first` | First price | 最初の値段 | First price | Harga pertama |
+| `note.first.why` | What the seller asked at first. Your friend will ask! | 最初に言われた値段です。友だちに聞かれます！ | The price first stated. Your friend will ask! | Harga yang penjual minta mula-mula. Kawan anda akan tanya! |
+| `game.haggle_deal_front.hint` | OK, + number + then, + it's a deal! | OK, + 数字 + then, + it's a deal! | OK, + number + then, + it's a deal! | OK, + nombor + then, + it's a deal! |
+| `explain.msian_haggling` | At Malaysian night markets (pasar malam) and some bazaars, the first price is often a starting point, and friendly bargaining is normal. Smile, offer a little lower, give a reason (cash now, buying two), and meet in the middle. In malls and shops with price tags, prices are fixed. "Aiyo" is a Malaysian sigh of mock pain. | マレーシアのナイトマーケット（パサールマラム）や一部の市場では、最初の値段は出発点のことが多く、感じのいい値段交渉はふつうです。笑顔で、少し低めの金額を言い、理由をそえて（今すぐ現金、二つ買うなど）、間を取りましょう。値札のあるモールやお店では、値段は決まっています。「Aiyo」は、おおげさに困ってみせるマレーシアのため息です。 | At Malaysian night markets and some markets, the first price is often a starting point and friendly bargaining is normal. Smile, offer a bit lower with a reason (cash now, buying two), and meet halfway. In malls and shops with price tags, prices are fixed. "Aiyo" is a Malaysian sigh of exaggerated distress. | Di pasar malam dan sesetengah bazar di Malaysia, harga pertama selalunya cuma permulaan, dan tawar-menawar dengan mesra adalah biasa. Senyum, tawar sedikit rendah, beri sebab (bayar tunai sekarang, beli dua), dan ambil jalan tengah. Di pusat beli-belah dan kedai bertanda harga, harga tetap. |
 
 ## health
 
@@ -1137,6 +1148,16 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `note.quote.why` | The full price he asked for. You will compare it with a cheaper plan. | 最初に言われた金額です。安い案とくらべるときに使います。 | The amount first stated. You use it to compare with a cheaper plan. | Harga penuh yang dia minta. Anda akan bandingkan dengan pelan yang lebih murah. |
 | `explain.ask_whats_included` | "Standard price" is not a breakdown. Asking "What does that include?" or "How much is each part?" is normal and polite, and it often shows that not everything is needed. | 「普通の料金です」は内訳ではありません。「何が含まれていますか」「それぞれいくらですか」と聞くのは、ふつうのことで、失礼ではありません。聞いてみると、全部は必要ないとわかることもよくあります。 | "It's the normal price" is not a breakdown. Asking "What is included?" or "How much is each?" is normal and not rude. Often, asking shows that not everything is needed. | "Harga biasa" bukan pecahan kos. Tanya "Apa yang termasuk?" atau "Setiap satu berapa?" adalah biasa dan sopan, dan selalunya ia tunjuk bahawa tidak semua perlu. |
 | `game.aircon_first_front.hint` | Could we + start with + the thing + first? | Could we + start with + もの + first? | Could we + start with + the thing + first? | Could we + start with + benda + first? |
+| `vocab.double-park.meaning` | To park next to or behind a car that is already parked, blocking it. | 二重駐車する（ほかの車をふさぐように止める）。 | To double-park (blocking another car). | Parkir berganda. |
+| `vocab.lose track of time.meaning` | To not notice how much time has passed. | 時間を忘れる、時間がたつのに気づかない。 | To forget the time. | Tak sedar masa berlalu. |
+| `vocab.peace offering.meaning` | A small gift to say sorry and be friends again. | 仲直りのしるし、おわびの品。 | A small gift to make up. | Tanda maaf; hadiah berdamai. |
+| `episode.blocked_car.title` | The blocked car | 車をふさいでしまった | I blocked a car | Kereta terhalang |
+| `episode.blocked_car.blurb` | You parked behind a neighbour "for five minutes" and made him late. Apologise properly, act fast, and make it up to him in the evening. | 「ちょっとだけ」のつもりで、となりの人の車の後ろに止めてしまい、遅刻させてしまいました。きちんと謝ってすぐに動き、夜にはおわびをしましょう。 | You parked behind your neighbour's car meaning "only a moment" and made him late. Apologise properly, act at once, and make amends in the evening. | Anda parkir di belakang kereta jiran "lima minit saja" dan buat dia lewat. Minta maaf dengan betul, bertindak cepat, dan tebus kesilapan pada waktu petang. |
+| `scene.bc1_the_horn.title` | The horn | クラクション | The horn | Bunyi hon |
+| `scene.bc2_the_evening.title` | That evening | その夜 | That night | Petang itu |
+| `note.meeting` | His meeting | 中島さんの会議 | His meeting | Mesyuarat dia |
+| `note.meeting.why` | The time he had to be at work. Asking about it later shows you care. | 中島さんが会社に着かなければならなかった時間です。あとで聞くと、気にかけていることが伝わります。 | The time he had to be at work. Asking about it later shows you care. | Masa dia perlu sampai di tempat kerja. Bertanya tentangnya nanti tunjuk anda ambil berat. |
+| `game.hassan_thanks_front.hint` | Thanks for + being + so + adjective! | Thanks for + being + so + 形容詞! | Thanks for + being + so + adjective! | Thanks for + being + so + kata sifat! |
 
 ## office
 
@@ -1307,6 +1328,17 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `note.meeting.why` | When she presents. Is there time to show the manager first? | 小川さんが発表する日時です。その前に上司に見せる時間はあるでしょうか。 | When she presents. Is there time to show the boss before that? | Bila dia membentang. Sempat tak tunjuk kepada pengurus dulu? |
 | `explain.feedback_sandwich` | Good feedback for a junior: start with something real you liked, suggest one specific change, give the reason, and say how small the job is. "Too much text" alone sounds like "this is bad". | 後輩へのよいフィードバックは、まず本当によかった点を伝え、具体的な変更を一つ提案し、理由を言い、それがどのくらい小さな作業かを伝えることです。「文字が多すぎ」だけだと、「これはだめ」と聞こえてしまいます。 | Good feedback to a junior: first say what was genuinely good, propose one specific change, give the reason, and say how small the task is. Only "too much text" sounds like "this is no good". | Maklum balas yang baik untuk junior: mula dengan sesuatu yang anda benar-benar suka, cadangkan satu perubahan yang khusus, beri sebab, dan cakap betapa kecil kerjanya. "Teks banyak sangat" sahaja bunyi macam "ini teruk". |
 | `game.show_lim_front.hint` | You should + verb + it + to + person! | You should + 動詞 + it + to + 人! | You should + verb + it + to + person! | You should + kata kerja + it + to + orang! |
+| `vocab.handover.meaning` | Passing your work to someone else, with the information they need. | 引き継ぎ。 | Handover (of work). | Serahan tugas. |
+| `vocab.crunch.meaning` | A very busy, high-pressure time. | （仕事の）山場、追い込み時期。 | Crunch time; the busiest period. | Waktu paling genting dan sibuk. |
+| `vocab.fall through the cracks.meaning` | To be forgotten or missed by accident. | （仕事などが）抜け落ちる、漏れる。 | To slip through the cracks; be missed. | Tercicir; terlepas pandang. |
+| `episode.annual_leave.title` | The leave request | 有給休暇の相談 | Asking about paid leave | Permohonan cuti |
+| `episode.annual_leave.blurb` | You want a week off for a family wedding in the busiest month. Ask (don't announce), propose dates after the launch, offer a handover, and confirm with your colleague. | いちばん忙しい月に、親せきの結婚式で1週間休みたいと思っています。報告ではなく相談として切り出し、発売後の日程を提案し、引き継ぎを申し出て、同僚とも確認しましょう。 | You want a week off for a relative's wedding in the busiest month. Raise it as a request, not an announcement, propose dates after the launch, offer a handover, and confirm with your colleague. | Anda mahu cuti seminggu untuk majlis kahwin keluarga pada bulan paling sibuk. Minta (jangan umum), cadangkan tarikh selepas pelancaran, tawarkan serahan tugas, dan sahkan dengan rakan sekerja. |
+| `scene.al1_the_request.title` | The request | 相談 | The request | Permintaan |
+| `scene.al2_the_system.title` | In the system | 申請 | Applying | Dalam sistem |
+| `note.launch` | Launch date | 発売日 | Launch date | Tarikh pelancaran |
+| `note.launch.why` | The busiest day of the month. Your dates need to work around it. | その月でいちばん忙しい日です。休みの日程は、この日を避ける必要があります。 | The busiest day of the month. Your leave dates need to avoid it. | Hari paling sibuk bulan itu. Tarikh cuti anda perlu elak hari ini. |
+| `explain.ask_dont_announce` | "I'm going on holiday" sounds like the decision is made. Asking ("Could I take leave from ... to ...?"), giving a reason, and showing how the work will be covered makes it easy for your manager to say yes. Book flights after approval if you can. | 「旅行に行きます」だと、もう決めたことのように聞こえます。「〜から〜まで休みをいただけますか」と相談し、理由を言い、仕事をどうカバーするか示せば、上司も「いいよ」と言いやすくなります。日本では「報告」より「相談」の形が好まれます。できれば、許可をもらってから航空券を買いましょう。 | "I'm going on a trip" sounds like it is already decided. If you consult ("Could I have leave from ... to ...?"), give a reason and show how the work will be covered, the boss can easily say yes. In Japan, a "consultation" is preferred to a "report". If possible, buy the plane ticket after getting approval. | "Saya bercuti" bunyi macam keputusan sudah dibuat. Bertanya ("Boleh saya cuti dari ... hingga ...?"), beri sebab, dan tunjuk bagaimana kerja akan diuruskan buat pengurus mudah setuju. Tempah tiket selepas cuti diluluskan jika boleh. |
+| `game.leave_note.hint` | Dates, reason, who covers, where the notes are. | 日付、理由、だれが担当するか、メモの場所。 | Dates, reason, who covers, where the notes are. | Tarikh, sebab, siapa ganti, di mana nota. |
 
 ## social
 
@@ -1605,6 +1637,17 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `explain.yes_with_condition_tip` | When you can only do part of something, lead with the yes, then the condition: "I'd love to, but I can only come to the dinner." If they push, stay kind and clear. "Maybe" leaves them waiting. | 一部だけ参加できるときは、まず「行きたい」と伝えてから条件を言いましょう。「ぜひ行きたい。でも、二次会だけになるんだけど」。押されても、やさしく、はっきりと。「たぶん」だと、相手は待ち続けてしまいます。 | When you can only take part in some of it, first say "I want to go", then the condition: "I'd love to, but only the after-party." Even when pressed, be kind and clear. With "maybe", the other person keeps waiting. | Bila anda cuma boleh buat sebahagian, mula dengan ya, kemudian syaratnya: "Saya nak sangat, tapi saya cuma boleh datang makan malam." Jika didesak, kekal baik dan jelas. "Mungkin" buat mereka terus menunggu. |
 | `game.wedding_lovely_front.hint` | Yes, + it's + adjective, + and + detail! | Yes, + it's + 形容詞, + and + 詳しいこと! | Yes, + it's + adjective, + and + detail! | Yes, + it's + kata sifat, + and + butiran! |
 | `explain.msian_wedding` | Malaysian weddings are often big and open: a Malay wedding may have the akad nikah (the marriage ceremony) in the morning and a reception (kenduri) where hundreds of guests come and go. Chinese and Indian weddings often have a dinner banquet. Coming only to the reception or dinner is common, and guests often give money in an envelope. | マレーシアの結婚式は、大きくて開かれたものが多いです。マレー系の結婚式では、朝にアカド・ニカ（結婚の儀式）があり、そのあと何百人もの客が出入りする披露宴（クンドゥリ）があることもあります。中華系やインド系では、夜の宴会がよくあります。披露宴や夕食だけに出るのはふつうで、お祝いはお金を封筒に入れて渡すことが多いです。 | Malaysian weddings are often large and open. At a Malay wedding there may be the akad nikah (marriage ceremony) in the morning and then a reception (kenduri) where hundreds of guests come and go. Chinese and Indian weddings often have an evening banquet. Attending only the reception or dinner is normal, and gifts are often money in an envelope. | Majlis perkahwinan di Malaysia selalunya besar dan terbuka: perkahwinan Melayu mungkin ada akad nikah pada waktu pagi dan kenduri, di mana ratusan tetamu datang dan pergi. Perkahwinan Cina dan India selalunya ada jamuan makan malam. Datang ke kenduri atau makan malam sahaja adalah biasa, dan tetamu selalunya beri wang dalam sampul. |
+| `vocab.in a nutshell.meaning` | In a few words; briefly. | ひと言で言うと、要するに。 | In a word; in short. | Ringkasnya. |
+| `vocab.pick up.meaning` | (Of a sensor or device) to detect or notice something. | （センサーなどが）感知する、拾う。 | (Of a sensor) to detect. | Mengesan. |
+| `vocab.the brains behind.meaning` | The person who had the idea and made it work. | （〜の）頭脳、中心となって考えた人。 | The brains behind (something). | Otak di sebalik (sesuatu). |
+| `episode.jinx_demo_day.title` | Demo day with Jinx | ジンクスの展示会 | Jinx's demo event | Hari demo bersama Jinx |
+| `episode.jinx_demo_day.blurb` | Your friend Jinx runs a small, chaotic startup, and her drone is mid-repair at demo day. Explain it to a visitor in one line, answer a tough safety question with a fact, and close politely. | 友だちのジンクスは、小さくてにぎやかなスタートアップの社長です。展示会の当日、ドローンは修理中。来場者に一言で説明し、安全についての質問には事実で答え、ていねいに締めくくりましょう。 | Your friend Jinx is the boss of a small, lively startup. On demo day the drone is being repaired. Explain it to a visitor in a word, answer the safety question with facts, and finish politely. | Kawan anda Jinx menjalankan syarikat permulaan yang kecil dan huru-hara, dan dronnya sedang dibaiki pada hari demo. Terangkan kepada pengunjung dalam satu ayat, jawab soalan keselamatan dengan fakta, dan tamatkan dengan sopan. |
+| `scene.jd1_the_booth.title` | The booth | ブース | The booth | Gerai |
+| `scene.jd2_the_investor.title` | The investor | 投資家 | The investor | Pelabur |
+| `note.battery` | Battery life | バッテリーの時間 | Battery time | Hayat bateri |
+| `note.battery.why` | Jinx asked you to tell visitors this. Someone will ask. | ジンクスに「言っといて」と頼まれたことです。だれかに聞かれます。 | Jinx asked you to tell people this. Someone will ask. | Jinx minta anda beritahu pengunjung. Seseorang akan tanya. |
+| `explain.explain_simply` | To explain something new: one line on what it does and who it helps, then one fact for each worry. "Trust me" or "ask her" gives the listener nothing. Short, concrete answers sound confident. | 新しいものを説明するときは、まず一言で「何をするもので、だれの役に立つか」。心配には、事実を一つずつ。「信じて」や「あの人に聞いて」では、相手は何もわかりません。短く具体的な答えは、自信があるように聞こえます。 | When explaining something new, first say in a word what it does and who it helps. For worries, one fact each. "Trust me" or "ask her" tells the listener nothing. Short, concrete answers sound confident. | Untuk terangkan sesuatu yang baharu: satu ayat tentang apa ia buat dan siapa yang dibantu, kemudian satu fakta untuk setiap kerisauan. "Percayalah" atau "tanya dia" tidak beri apa-apa. Jawapan pendek dan konkrit kedengaran yakin. |
+| `game.investor_news_front.hint` | Jinx, + an investor + wants to + verb + you! | Jinx, + an investor + wants to + 動詞 + you! | Jinx, + an investor + wants to + verb + you! | Jinx, + an investor + wants to + kata kerja + you! |
 
 ## tutorial
 
@@ -1731,7 +1774,7 @@ Framework examples (in Japanese):
 
 ## ja: daily-life
 
-Stories: `content/packs/daily-life/targets/ja/story/card_blocked.ink`, `content/packs/daily-life/targets/ja/story/food_allergy.ink`, `content/packs/daily-life/targets/ja/story/grab_pickup.ink`, `content/packs/daily-life/targets/ja/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ja/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ja/story/lost_wallet.ink`, `content/packs/daily-life/targets/ja/story/mamak_order.ink`, `content/packs/daily-life/targets/ja/story/missed_bus.ink`, `content/packs/daily-life/targets/ja/story/phone_plan.ink`, `content/packs/daily-life/targets/ja/story/post_parcel.ink`, `content/packs/daily-life/targets/ja/story/return_item.ink`
+Stories: `content/packs/daily-life/targets/ja/story/card_blocked.ink`, `content/packs/daily-life/targets/ja/story/food_allergy.ink`, `content/packs/daily-life/targets/ja/story/grab_pickup.ink`, `content/packs/daily-life/targets/ja/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ja/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ja/story/lost_wallet.ink`, `content/packs/daily-life/targets/ja/story/mamak_order.ink`, `content/packs/daily-life/targets/ja/story/missed_bus.ink`, `content/packs/daily-life/targets/ja/story/phone_plan.ink`, `content/packs/daily-life/targets/ja/story/post_parcel.ink`, `content/packs/daily-life/targets/ja/story/price_haggle.ink`, `content/packs/daily-life/targets/ja/story/return_item.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -1962,6 +2005,17 @@ Stories: `content/packs/daily-life/targets/ja/story/card_blocked.ink`, `content/
 | `note.next.why` | Your new departure time. Don't miss this one! | Masa bertolak baharu anda. Jangan terlepas lagi! |
 | `explain.change_not_refund` | When a rule says no, arguing rarely helps. Accept it in a word ("That's fair"), then ask for something the staff can do, such as changing your ticket, even with a fee. They are much more likely to help. | Bila peraturan kata tidak, bertekak jarang membantu. Terima dalam satu perkataan ("Adil"), kemudian minta sesuatu yang staf boleh buat, seperti tukar tiket, walaupun ada caj. Mereka lebih mungkin membantu. |
 | `game.platform_front.hint` | Place + は + どこ + ですか (where is ...?) | Tempat + は + どこ + ですか (... di mana?) |
+| `vocab.値札.meaning` | Price tag. | Tanda harga. |
+| `vocab.譲る.meaning` | To hand over; to sell (politely, between individuals). | Serahkan; jual (secara sopan). |
+| `vocab.現金.meaning` | Cash. | Tunai. |
+| `episode.price_haggle.title` | Haggling at the market | Tawar-menawar di pasar |
+| `episode.price_haggle.blurb` | No price tag on the bag you want. Show you like it, make a fair offer with a reason, meet in the middle, and confirm the deal. | Beg yang anda mahu tiada tanda harga. Tunjuk anda suka, beri tawaran yang adil dengan sebab, ambil jalan tengah, dan sahkan harga. |
+| `scene.ph1_the_stall.title` | At the stall | Di gerai |
+| `scene.ph2_the_deal.title` | The deal | Setuju harga |
+| `note.first` | First price | Harga pertama |
+| `note.first.why` | What the seller asked at first. Your friend will ask! | Harga yang penjual minta mula-mula. Kawan anda akan tanya! |
+| `game.haggle_deal_front.hint` | Price + で + お願いします (price, please) | Harga + で + お願いします (harga ..., ya) |
+| `explain.ja_flea_market` | In Japan, haggling in shops is unusual, but at flea markets (フリーマーケット, フリマ) a polite request for a discount is normal: 「少しお安くなりませんか」. Keep it modest and friendly; a very low offer can sound rude. | Di Jepun, tawar-menawar di kedai jarang berlaku, tetapi di pasar lambak (フリーマーケット, フリマ) permintaan diskaun yang sopan adalah biasa: 「少しお安くなりませんか」. Tawar secara sederhana dan mesra; tawaran yang terlalu rendah boleh kedengaran biadab. |
 
 Model sentences by band (Japanese):
 
@@ -1999,6 +2053,9 @@ Model sentences by band (Japanese):
 | `explain_missed` | すみません。バスに乗れませんでした。10時の仙台行きです。 | すみません、10時の仙台行きに乗り遅れてしまったんです。道がすごく混んでいて。 | すみません、渋滞に巻き込まれて、10時の仙台行きに乗り遅れてしまいました。どうしたらいいでしょうか。 | 恐れ入ります。ひどい渋滞に巻き込まれてしまい、10時発の仙台行きに乗り遅れてしまいました。何か方法はございますでしょうか。 |
 | `ask_change` | わかりました。次のバスに乗れますか。 | わかりました。では、次のバスに変更してもらえませんか。 | そうですよね。それなら、次の便に変更していただけますか。手数料がかかってもかまいません。 | ごもっともです。払い戻しは結構ですので、手数料がかかっても、次の便に振り替えていただくことは可能でしょうか。 |
 | `thank_clerk` | C7番ですね。ありがとうございました！ | C7番乗り場で、15分前からですね。助かりました、ありがとうございます！ | C7番乗り場、11時15分から乗車ですね。手続きしていただいて、本当にありがとうございました。 | C7番乗り場、11時15分から乗車ですね。ご丁寧に対応していただき、ありがとうございました。おかげで旅行があきらめずにすみました。 |
+| `ask_price` | こんにちは！このバッグ、かわいいですね。いくらですか。 | こんにちは。このバッグ、すごく気に入ったんですが、おいくらですか。 | こんにちは！すてきなバッグですね。おいくらでお考えですか。 | こんにちは。先ほどから、こちらのバッグが気になっておりまして。おいくらでお譲りいただけますか。 |
+| `make_offer` | かわいいですけど、3,000円はちょっと高いです。1,800円はどうですか。 | すごく気に入ったんですが、3,000円は少し高くて…。1,800円になりませんか。 | とてもすてきなんですが、予算を少しオーバーしていて。今すぐ現金で払うので、1,800円にしていただけませんか。 | とても気に入ったのですが、少々予算を超えておりまして。今この場で現金でお支払いしますので、1,800円でいかがでしょうか。 |
+| `meet_middle` | 2,000円はどうですか。今払います。 | 2,000円になりませんか。今すぐ払えるので。 | 間を取って、2,000円でいかがですか。今、現金でお支払いします。 | 間を取りまして、2,000円でお願いできませんでしょうか。現金ですぐにお支払いしますし、友人にもこちらのお店を紹介しますので。 |
 
 ## ja: health
 
@@ -2142,7 +2199,7 @@ Model sentences by band (Japanese):
 
 ## ja: home-condo
 
-Stories: `content/packs/home-condo/targets/ja/story/aircon_repair.ink`, `content/packs/home-condo/targets/ja/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ja/story/lift_chat.ink`, `content/packs/home-condo/targets/ja/story/moving_out.ink`, `content/packs/home-condo/targets/ja/story/new_neighbour.ink`, `content/packs/home-condo/targets/ja/story/noisy_renovation.ink`, `content/packs/home-condo/targets/ja/story/visitor_parking.ink`
+Stories: `content/packs/home-condo/targets/ja/story/aircon_repair.ink`, `content/packs/home-condo/targets/ja/story/blocked_car.ink`, `content/packs/home-condo/targets/ja/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ja/story/lift_chat.ink`, `content/packs/home-condo/targets/ja/story/moving_out.ink`, `content/packs/home-condo/targets/ja/story/new_neighbour.ink`, `content/packs/home-condo/targets/ja/story/noisy_renovation.ink`, `content/packs/home-condo/targets/ja/story/visitor_parking.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -2291,6 +2348,16 @@ Stories: `content/packs/home-condo/targets/ja/story/aircon_repair.ink`, `content
 | `note.quote.why` | The full price he asked for. You will compare it with a cheaper plan. | Harga penuh yang dia minta. Anda akan bandingkan dengan pelan yang lebih murah. |
 | `explain.ask_whats_included` | "Standard price" is not a breakdown. Asking "What does that include?" or "How much is each part?" is normal and polite, and it often shows that not everything is needed. | "Harga biasa" bukan pecahan kos. Tanya "Apa yang termasuk?" atau "Setiap satu berapa?" adalah biasa dan sopan, dan selalunya ia tunjuk bahawa tidak semua perlu. |
 | `game.aircon_first_front.hint` | まず + thing + から + お願いできますか (could we start with ...?) | まず + benda + から + お願いできますか (boleh mula dengan ... dulu?) |
+| `vocab.時間を忘れる.meaning` | To lose track of time. | Tak sedar masa berlalu. |
+| `vocab.二度と.meaning` | Never again (with a negative). | Tidak lagi; takkan berulang. |
+| `vocab.おわびのしるし.meaning` | A token of apology; a peace offering. | Tanda maaf. |
+| `episode.blocked_car.title` | The blocked car | Kereta terhalang |
+| `episode.blocked_car.blurb` | You parked behind a neighbour "for five minutes" and made him late. Apologise properly, act fast, and make it up to him in the evening. | Anda parkir di belakang kereta jiran "lima minit saja" dan buat dia lewat. Minta maaf dengan betul, bertindak cepat, dan tebus kesilapan pada waktu petang. |
+| `scene.bc1_the_horn.title` | The horn | Bunyi hon |
+| `scene.bc2_the_evening.title` | That evening | Petang itu |
+| `note.meeting` | His meeting | Mesyuarat dia |
+| `note.meeting.why` | The time he had to be at work. Asking about it later shows you care. | Masa dia perlu sampai di tempat kerja. Bertanya tentangnya nanti tunjuk anda ambil berat. |
+| `game.hassan_thanks_front.hint` | Thing + ありがとう + ございます (thank you for ...) | Benda + ありがとう + ございます (terima kasih atas ...) |
 
 Model sentences by band (Japanese):
 
@@ -2316,10 +2383,13 @@ Model sentences by band (Japanese):
 | `ask_breakdown` | 2万5千円は高いです。何の料金ですか。 | うーん、ちょっと高いですね。2万5千円には何が入っているんですか。 | 思っていたより少し高いですね。2万5千円の内訳を教えていただけますか。 | 予算より少々高めでして。恐れ入りますが、2万5千円の内訳をお聞かせいただけますでしょうか。 |
 | `ask_each` | わかりました。でも、一つずついくらですか。 | わかりました。それぞれの料金を教えてもらえますか。 | はい、わかります。ただ、決める前に、それぞれいくらかかるのか知りたいんです。 | 適正な金額だとは思います。ただ、お願いする前に、内訳を確認させていただければと思いまして。 |
 | `propose_step` | じゃあ、クリーニングと部品を先にお願いします。1万5千円ですね。 | じゃあ、先にクリーニングと部品の交換をお願いします。1万5千円ですよね。ガスは必要なときだけで。 | では、まずクリーニングと排水の部品だけで1万5千円にして、それでも冷えなければガスを補充する、というのはどうでしょう。 | それでは、まずクリーニングと排水部品の交換、計1万5千円でお願いし、それでも冷えが悪いようでしたら、改めてガスの補充をお願いするという形でいかがでしょうか。 |
+| `apologise_block` | すみません！わたしの車です。すぐ動かします。 | 本当にすみません、中島さん！わたしの車です。今すぐ動かします。 | 大変申し訳ありません、中島さん。わたしの車です。荷物を運んでいて、時間を忘れてしまいました。すぐに動かします。 | 誠に申し訳ございません、中島さん。完全にわたしの不注意です。荷物を運んでいるうちに、すっかり時間を忘れてしまいました。ただちに移動いたします。 |
+| `own_it` | おっしゃるとおりです。遅れさせて、すみません。今動かします。 | おっしゃるとおりです。わたしのせいで遅れてしまって、すみません。今動かします。 | 本当におっしゃるとおりです。ご迷惑をおかけしてすみません。二度としません。今すぐ動かします。 | おっしゃるとおりです。会議に遅れるようなご迷惑をおかけし、申し訳ございません。二度とこのようなことがないようにいたします。すぐ移動します。 |
+| `make_amends` | 中島さん、今朝はすみませんでした。9時の会議に間に合いましたか。これ、どうぞ。 | 中島さん、今朝は本当にすみませんでした。9時の会議、間に合いましたか。お菓子を持ってきました。 | 中島さん、今朝は改めてすみませんでした。9時の会議に間に合っているといいんですが。おわびのしるしに、これをどうぞ。 | 中島さん、今朝は大変失礼いたしました。9時の会議に間に合われたでしょうか。ほんのおわびのしるしですが、よろしければお召し上がりください。 |
 
 ## ja: office
 
-Stories: `content/packs/office/targets/ja/story/chatty_colleague.ink`, `content/packs/office/targets/ja/story/extra_task.ink`, `content/packs/office/targets/ja/story/feedback_junior.ink`, `content/packs/office/targets/ja/story/meeting_disagree.ink`, `content/packs/office/targets/ja/story/new_joiner.ink`, `content/packs/office/targets/ja/story/report_deadline.ink`, `content/packs/office/targets/ja/story/sick_day.ink`, `content/packs/office/targets/ja/story/standup_update.ink`, `content/packs/office/targets/ja/story/team_dinner.ink`
+Stories: `content/packs/office/targets/ja/story/annual_leave.ink`, `content/packs/office/targets/ja/story/chatty_colleague.ink`, `content/packs/office/targets/ja/story/extra_task.ink`, `content/packs/office/targets/ja/story/feedback_junior.ink`, `content/packs/office/targets/ja/story/meeting_disagree.ink`, `content/packs/office/targets/ja/story/new_joiner.ink`, `content/packs/office/targets/ja/story/report_deadline.ink`, `content/packs/office/targets/ja/story/sick_day.ink`, `content/packs/office/targets/ja/story/standup_update.ink`, `content/packs/office/targets/ja/story/team_dinner.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -2495,6 +2565,17 @@ Stories: `content/packs/office/targets/ja/story/chatty_colleague.ink`, `content/
 | `note.meeting.why` | When she presents. Is there time to show the manager first? | Bila dia membentang. Sempat tak tunjuk kepada pengurus dulu? |
 | `explain.feedback_sandwich` | Good feedback for a junior: start with something real you liked, suggest one specific change, give the reason, and say how small the job is. "Too much text" alone sounds like "this is bad". | Maklum balas yang baik untuk junior: mula dengan sesuatu yang anda benar-benar suka, cadangkan satu perubahan yang khusus, beri sebab, dan cakap betapa kecil kerjanya. "Teks banyak sangat" sahaja bunyi macam "ini teruk". |
 | `game.show_lim_front.hint` | Person + にも + 見せて + みたら？ (why not show it to ... too?) | Orang + にも + 見せて + みたら？ (cuba tunjuk kepada ... juga?) |
+| `vocab.有給休暇.meaning` | Paid leave; annual leave. | Cuti tahunan (bergaji). |
+| `vocab.引き継ぎ.meaning` | Handover (of work). | Serahan tugas. |
+| `vocab.抜け.meaning` | Something missed or left out (抜け漏れ = gaps and omissions). | Perkara yang tercicir. |
+| `episode.annual_leave.title` | The leave request | Permohonan cuti |
+| `episode.annual_leave.blurb` | You want a week off for a family wedding in the busiest month. Ask (don't announce), propose dates after the launch, offer a handover, and confirm with your colleague. | Anda mahu cuti seminggu untuk majlis kahwin keluarga pada bulan paling sibuk. Minta (jangan umum), cadangkan tarikh selepas pelancaran, tawarkan serahan tugas, dan sahkan dengan rakan sekerja. |
+| `scene.al1_the_request.title` | The request | Permintaan |
+| `scene.al2_the_system.title` | In the system | Dalam sistem |
+| `note.launch` | Launch date | Tarikh pelancaran |
+| `note.launch.why` | The busiest day of the month. Your dates need to work around it. | Hari paling sibuk bulan itu. Tarikh cuti anda perlu elak hari ini. |
+| `explain.ask_dont_announce` | "I'm going on holiday" sounds like the decision is made. Asking ("Could I take leave from ... to ...?"), giving a reason, and showing how the work will be covered makes it easy for your manager to say yes. Book flights after approval if you can. | "Saya bercuti" bunyi macam keputusan sudah dibuat. Bertanya ("Boleh saya cuti dari ... hingga ...?"), beri sebab, dan tunjuk bagaimana kerja akan diuruskan buat pengurus mudah setuju. Tempah tiket selepas cuti diluluskan jika boleh. |
+| `game.leave_note.hint` | Dates, reason (私用のため), who covers, where the notes are. | Tarikh, sebab (私用のため), siapa ganti, di mana nota. |
 
 Model sentences by band (Japanese):
 
@@ -2526,10 +2607,13 @@ Model sentences by band (Japanese):
 | `give_feedback` | いいですよ！データはとてもいいです。でも、文字が多いですね。 | もちろん！データはすごくいいですね。スライドの文字を少し減らしてみたらどうですか。 | もちろん。データはしっかりしていますね。お客様が数字に集中できるように、文字を絞ってみるといいと思います。 | 喜んで。分析は本当によくできていますね。あとは文字を絞れば、数字そのものが語ってくれると思いますよ。 |
 | `reassure_junior` | いいえ、いいですよ！1枚に一つのことだけ書いてください。 | ううん、全然！よくできていますよ。1枚に大事なことを一つだけにすればいいんです。 | 全然そんなことないですよ。いちばん大変なところはもう終わっています。1枚に要点を一つにして、細かいことはメモに回すだけです。 | そんなことはまったくありません。大変な部分はもうできていますから。1枚につき要点を一つに絞って、詳細はノートに移すだけです。20分もあれば直せると思いますよ。 |
 | `praise_result` | とてもよくなりました！数字がわかりやすいです。 | すごくよくなりましたね！数字がぱっと目に入ります。 | ぐっとよくなりましたね。数字が目に入りやすいし、見出しだけで話の流れがわかります。 | 見違えるほどよくなりましたね。数字が一目で伝わりますし、見出しを追うだけでストーリーが理解できます。 |
+| `ask_leave` | はい。来月14日から18日まで、休んでもいいですか。 | はい、林課長。いとこの結婚式があるので、来月14日から18日までお休みをいただきたいんですが。 | はい、お時間ありがとうございます。来月14日から18日まで、有給休暇を取らせていただけないかと思いまして。いとこがメルボルンで結婚するんです。 | お忙しいところお時間をいただき、ありがとうございます。実は、来月14日から18日まで有給休暇を頂戴できればと考えております。いとこがメルボルンで挙式するものでして。 |
+| `propose_cover` | わかります。発売は10日です。そのあとに休みます。中村さんが手伝ってくれます。 | わかっています。でも発売は10日なので、そのあとに休みます。わたしの仕事は中村さんにお願いできます。 | 承知しています。発売が10日なので、休みはその後になります。休む前に、中村さんにしっかり引き継ぎをしておきます。 | ごもっともです。日程は10日の発売後ですので、山場は越えているかと存じます。出発前に、中村さんへ漏れなく引き継ぎを行います。 |
+| `thank_daniel` | 中村さん、ありがとうございます。休む前にメモを渡します。 | 中村さん、ありがとうございます。休む前に、メモを全部送りますね。 | ありがとうございます。前の週に全部説明しますね。抜けがないようにしておきます。 | 中村さん、ありがとうございます。助かります。前の週にすべてご説明して、抜け漏れがないようにしておきますね。 |
 
 ## ja: social
 
-Stories: `content/packs/social/targets/ja/story/azula_group_project.ink`, `content/packs/social/targets/ja/story/azula_interview.ink`, `content/packs/social/targets/ja/story/azula_restaurant.ink`, `content/packs/social/targets/ja/story/azula_speech.ink`, `content/packs/social/targets/ja/story/borrowed_money.ink`, `content/packs/social/targets/ja/story/family_dinner.ink`, `content/packs/social/targets/ja/story/jinx_bike_shop.ink`, `content/packs/social/targets/ja/story/jinx_board_game.ink`, `content/packs/social/targets/ja/story/jinx_fireworks.ink`, `content/packs/social/targets/ja/story/jinx_library.ink`, `content/packs/social/targets/ja/story/miku_encore.ink`, `content/packs/social/targets/ja/story/miku_karaoke.ink`, `content/packs/social/targets/ja/story/miku_market.ink`, `content/packs/social/targets/ja/story/miku_sore_throat.ink`, `content/packs/social/targets/ja/story/monday_catchup.ink`, `content/packs/social/targets/ja/story/trio_movie_night.ink`, `content/packs/social/targets/ja/story/trio_road_trip.ink`, `content/packs/social/targets/ja/story/trio_surprise_party.ink`, `content/packs/social/targets/ja/story/wedding_invite.ink`, `content/packs/social/targets/ja/story/weekend_plans.ink`
+Stories: `content/packs/social/targets/ja/story/azula_group_project.ink`, `content/packs/social/targets/ja/story/azula_interview.ink`, `content/packs/social/targets/ja/story/azula_restaurant.ink`, `content/packs/social/targets/ja/story/azula_speech.ink`, `content/packs/social/targets/ja/story/borrowed_money.ink`, `content/packs/social/targets/ja/story/family_dinner.ink`, `content/packs/social/targets/ja/story/jinx_bike_shop.ink`, `content/packs/social/targets/ja/story/jinx_board_game.ink`, `content/packs/social/targets/ja/story/jinx_demo_day.ink`, `content/packs/social/targets/ja/story/jinx_fireworks.ink`, `content/packs/social/targets/ja/story/jinx_library.ink`, `content/packs/social/targets/ja/story/miku_encore.ink`, `content/packs/social/targets/ja/story/miku_karaoke.ink`, `content/packs/social/targets/ja/story/miku_market.ink`, `content/packs/social/targets/ja/story/miku_sore_throat.ink`, `content/packs/social/targets/ja/story/monday_catchup.ink`, `content/packs/social/targets/ja/story/trio_movie_night.ink`, `content/packs/social/targets/ja/story/trio_road_trip.ink`, `content/packs/social/targets/ja/story/trio_surprise_party.ink`, `content/packs/social/targets/ja/story/wedding_invite.ink`, `content/packs/social/targets/ja/story/weekend_plans.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -2830,6 +2914,17 @@ Stories: `content/packs/social/targets/ja/story/azula_group_project.ink`, `conte
 | `explain.yes_with_condition_tip` | When you can only do part of something, lead with the yes, then the condition: "I'd love to, but I can only come to the dinner." If they push, stay kind and clear. "Maybe" leaves them waiting. | Bila anda cuma boleh buat sebahagian, mula dengan ya, kemudian syaratnya: "Saya nak sangat, tapi saya cuma boleh datang makan malam." Jika didesak, kekal baik dan jelas. "Mungkin" buat mereka terus menunggu. |
 | `game.wedding_lovely_front.hint` | Adjective + ね。+ detail + も + adjective。 (agree, then add) | Kata sifat + ね。+ butiran + も + kata sifat。 (setuju, kemudian tambah) |
 | `explain.ja_wedding` | A Japanese wedding often has a ceremony (挙式) and a seated reception (披露宴) for invited guests, then a more casual after-party (二次会) in the evening, often with a fixed fee (会費). Going only to the 二次会 is common for friends. Gift money for the reception (ご祝儀) goes in a special envelope. | Perkahwinan Jepun selalunya ada upacara (挙式) dan majlis resepsi (披露宴) untuk tetamu jemputan, kemudian majlis selepas (二次会) yang lebih santai pada waktu malam, selalunya dengan yuran tetap (会費). Kawan-kawan biasanya datang ke 二次会 sahaja. Wang hadiah untuk resepsi (ご祝儀) dimasukkan dalam sampul khas. |
+| `vocab.宅配ボックス.meaning` | Parcel locker (in a condo building). | Loker bungkusan (di bangunan kondo). |
+| `vocab.感知.meaning` | Detection; sensing. | Pengesanan. |
+| `vocab.立ち寄る.meaning` | To stop by; to drop in. | Singgah. |
+| `episode.jinx_demo_day.title` | Demo day with Jinx | Hari demo bersama Jinx |
+| `episode.jinx_demo_day.blurb` | Your friend Jinx runs a small, chaotic startup, and her drone is mid-repair at demo day. Explain it to a visitor in one line, answer a tough safety question with a fact, and close politely. | Kawan anda Jinx menjalankan syarikat permulaan yang kecil dan huru-hara, dan dronnya sedang dibaiki pada hari demo. Terangkan kepada pengunjung dalam satu ayat, jawab soalan keselamatan dengan fakta, dan tamatkan dengan sopan. |
+| `scene.jd1_the_booth.title` | The booth | Gerai |
+| `scene.jd2_the_investor.title` | The investor | Pelabur |
+| `note.battery` | Battery life | Hayat bateri |
+| `note.battery.why` | Jinx asked you to tell visitors this. Someone will ask. | Jinx minta anda beritahu pengunjung. Seseorang akan tanya. |
+| `explain.explain_simply` | To explain something new: one line on what it does and who it helps, then one fact for each worry. "Trust me" or "ask her" gives the listener nothing. Short, concrete answers sound confident. | Untuk terangkan sesuatu yang baharu: satu ayat tentang apa ia buat dan siapa yang dibantu, kemudian satu fakta untuk setiap kerisauan. "Percayalah" atau "tanya dia" tidak beri apa-apa. Jawapan pendek dan konkrit kedengaran yakin. |
+| `game.investor_news_front.hint` | Person + が + 話したい + って！ (... says they want to talk!) | Orang + が + 話したい + って！ (... kata nak bercakap!) |
 
 Model sentences by band (Japanese):
 
@@ -2885,6 +2980,9 @@ Model sentences by band (Japanese):
 | `rsvp_partial` | うん！でも、11時は行けない。研修があるの。夜は行けるよ。 | もちろん！でも、5時まで研修があるから、二次会だけでもいい？ | 絶対行くよ！ただ、5時まで研修が入っていて、披露宴は無理なんだけど、二次会には行けるよ。それでもいい？ | 何があっても行くよ！ただ、あいにく5時まで研修があって、挙式と披露宴は欠席させてもらうことになるんだけど、二次会には必ず行くね。 |
 | `hold_kindly` | ごめん、無理なの。でも、二次会には行くよ。お母さんにも会うね！ | 本当にごめんね、行けないの。でも二次会には行くから、そのときにお母さんに会いたいな。 | 行けたらよかったんだけど、本当に。でも二次会にはまっすぐ行くし、お母さんにも絶対あいさつするね。 | できることなら行きたいんだけど、どうしても抜けられない仕事でね。そのかわり、二次会には直行するし、お母さんには必ずごあいさつするから。 |
 | `table_chat` | はい、二次会から来ました。美咲さんの友だちです。あなたは？ | はい、二次会からしか来られなかったんです。美咲さんとは大学の友だちで。どういうご関係ですか。 | ええ、残念ながら二次会からなんです。美咲さんとは大学からの付き合いで。新郎側と新婦側、どちらのお知り合いですか。 | ええ、あいにく昼間は仕事でして。美咲さんとは大学時代からの長い付き合いなんです。そちらは新郎側ですか、それとも新婦側ですか。 |
+| `explain_gadget` | こんにちは！これはドローンです。小さい荷物を家に届けます。 | こんにちは！小さい荷物を、ベランダまで届けてくれるドローンです。 | こんにちは！小さな荷物用の配達ドローンです。ベランダに直接届けるので、宅配ボックスまで取りに行かなくていいんです。 | こんにちは。ひと言で申しますと、小さな荷物をベランダまで直接お届けする配達ドローンです。宅配ボックスまで下りる手間がなくなります。 |
+| `answer_safety` | いい質問ですね。建物の上だけを飛びます。人を見つけたら止まります。 | いい質問ですね。建物の上しか飛ばないし、下に人がいたら止まるんです。 | ごもっともな心配です。決まったルートで建物の上だけを飛んで、下に人を感知すると空中で止まります。 | ごもっともなご懸念です。建物の上空の決まったルートのみを飛行し、センサーが下に人を感知した場合は、その人が離れるまで空中で待機いたします。 |
+| `close_politely` | はい！ジンクスの名刺です。来てくれて、ありがとうございます！ | もちろんです！ジンクスの名刺をどうぞ。立ち寄っていただいて、ありがとうございます！ | ぜひ。こちらがジンクスの名刺です。開発したのは彼女なので、くわしいことは何でも聞いてください。お立ち寄りありがとうございました！ | もちろんでございます。こちらがジンクスの名刺です。開発の中心は彼女ですので、今後のご連絡は彼女にお願いできれば幸いです。本日はお立ち寄りいただき、ありがとうございました。 |
 
 ## ja: tutorial
 
@@ -3021,7 +3119,7 @@ Framework examples (in Malay):
 
 ## ms: daily-life
 
-Stories: `content/packs/daily-life/targets/ms/story/card_blocked.ink`, `content/packs/daily-life/targets/ms/story/food_allergy.ink`, `content/packs/daily-life/targets/ms/story/grab_pickup.ink`, `content/packs/daily-life/targets/ms/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ms/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ms/story/lost_wallet.ink`, `content/packs/daily-life/targets/ms/story/mamak_order.ink`, `content/packs/daily-life/targets/ms/story/missed_bus.ink`, `content/packs/daily-life/targets/ms/story/phone_plan.ink`, `content/packs/daily-life/targets/ms/story/post_parcel.ink`, `content/packs/daily-life/targets/ms/story/return_item.ink`
+Stories: `content/packs/daily-life/targets/ms/story/card_blocked.ink`, `content/packs/daily-life/targets/ms/story/food_allergy.ink`, `content/packs/daily-life/targets/ms/story/grab_pickup.ink`, `content/packs/daily-life/targets/ms/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ms/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ms/story/lost_wallet.ink`, `content/packs/daily-life/targets/ms/story/mamak_order.ink`, `content/packs/daily-life/targets/ms/story/missed_bus.ink`, `content/packs/daily-life/targets/ms/story/phone_plan.ink`, `content/packs/daily-life/targets/ms/story/post_parcel.ink`, `content/packs/daily-life/targets/ms/story/price_haggle.ink`, `content/packs/daily-life/targets/ms/story/return_item.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -3247,6 +3345,17 @@ Stories: `content/packs/daily-life/targets/ms/story/card_blocked.ink`, `content/
 | `note.next.why` | Your new departure time. Don't miss this one! | 新しい出発時刻です。今度は乗り遅れないように！ | The new departure time. Do not miss it this time! |
 | `explain.change_not_refund` | When a rule says no, arguing rarely helps. Accept it in a word ("That's fair"), then ask for something the staff can do, such as changing your ticket, even with a fee. They are much more likely to help. | 規則で「できない」と言われたら、言い争ってもまず変わりません。一言で受け入れて（「そうですよね」）、係の人にできること、たとえば手数料を払っての変更などを頼みましょう。そのほうが、ずっと助けてもらいやすくなります。 | When told "we can't" by the rules, arguing rarely changes anything. Accept it in a word ("I see"), then ask for something the staff can do, such as changing for a fee. You are far more likely to get help. |
 | `game.platform_front.hint` | Bas ini + jalan + dari + place + mana? (where does it leave from?) | Bas ini + jalan + dari + 場所 + mana?（どこから出ますか） | Bas ini + jalan + dari + place + mana? (where does it leave from?) |
+| `vocab.tanda harga.meaning` | Price tag. | 値札。 | Price tag. |
+| `vocab.tunai.meaning` | Cash. | 現金。 | Cash. |
+| `vocab.jalan tengah.meaning` | A middle way; a compromise. | 間を取ること、妥協点。 | A middle way; compromise. |
+| `episode.price_haggle.title` | Haggling at the market | フリマで値下げ交渉 | Price negotiation at the flea market |
+| `episode.price_haggle.blurb` | No price tag on the bag you want. Show you like it, make a fair offer with a reason, meet in the middle, and confirm the deal. | ほしいバッグに値札がありません。気に入ったことを伝え、理由をそえて無理のない金額を言い、間を取って、値段を確認しましょう。 | The bag you want has no price tag. Say you like it, name a reasonable amount with a reason, meet halfway, and confirm the price. |
+| `scene.ph1_the_stall.title` | At the stall | お店で | At the stall |
+| `scene.ph2_the_deal.title` | The deal | 交渉成立 | Deal done |
+| `note.first` | First price | 最初の値段 | First price |
+| `note.first.why` | What the seller asked at first. Your friend will ask! | 最初に言われた値段です。友だちに聞かれます！ | The price first stated. Your friend will ask! |
+| `game.haggle_deal_front.hint` | Okey, + number + lah, + jadi! (OK, ... then, deal!) | Okey, + 数字 + lah, + jadi!（じゃあ〜で決まり） | Okey, + number + lah, + jadi! (OK, ... then, deal!) |
+| `explain.msian_haggling` | At Malaysian night markets (pasar malam) and some bazaars, the first price is often a starting point, and friendly bargaining is normal. Smile, offer a little lower, give a reason (cash now, buying two), and meet in the middle. In malls and shops with price tags, prices are fixed. "Aiyo" is a Malaysian sigh of mock pain. | マレーシアのナイトマーケット（パサールマラム）や一部の市場では、最初の値段は出発点のことが多く、感じのいい値段交渉はふつうです。笑顔で、少し低めの金額を言い、理由をそえて（今すぐ現金、二つ買うなど）、間を取りましょう。値札のあるモールやお店では、値段は決まっています。「Aiyo」は、おおげさに困ってみせるマレーシアのため息です。 | At Malaysian night markets and some markets, the first price is often a starting point and friendly bargaining is normal. Smile, offer a bit lower with a reason (cash now, buying two), and meet halfway. In malls and shops with price tags, prices are fixed. "Aiyo" is a Malaysian sigh of exaggerated distress. |
 
 Model sentences by band (Malay):
 
@@ -3284,6 +3393,9 @@ Model sentences by band (Malay):
 | `explain_missed` | Hai. Saya terlepas bas. Bas pukul 10 ke Pulau Pinang. | Hai, maaf, saya terlepas bas pukul 10 ke Pulau Pinang. Jalan sesak sangat. | Hai, saya baru terlepas bas pukul 10 ke Pulau Pinang; saya tersekat dalam kesesakan. Apa pilihan yang ada? | Hai, saya baru sahaja terlepas bas pukul 10 ke Pulau Pinang kerana kesesakan yang teruk. Adakah apa-apa yang boleh dilakukan? |
 | `ask_change` | Okey, saya faham. Boleh saya naik bas seterusnya? | Saya faham. Boleh saya tukar tiket ke bas seterusnya? | Adil. Kalau begitu, boleh saya pindahkan tiket ke bas seterusnya? Saya sanggup bayar caj kecil. | Saya faham, saya pun tidak mengharapkannya. Bolehkah tiket saya dipindahkan ke perjalanan seterusnya, walaupun dikenakan caj? |
 | `thank_clerk` | Platform 7. Terima kasih banyak! | Platform 7, 15 minit sebelum. Terima kasih sebab tolong! | Platform 7, naik pukul 11.15. Terima kasih banyak kerana uruskan. | Platform 7, menaiki bas mulai 11.15. Terima kasih kerana begitu memahami; anda telah menyelamatkan perjalanan saya. |
+| `ask_price` | Hai! Beg ini cantik. Berapa harga? | Hai, saya suka sangat beg ini. Berapa harganya? | Hai! Cantiknya beg ini. Berapa harga yang awak minta? | Hai! Sudah lama saya perhatikan beg ini. Berapakah harga yang diminta? |
+| `make_offer` | Cantik, tapi RM80 mahal untuk saya. Boleh RM55? | Saya suka sangat, tapi RM80 mahal sikit. Boleh kurang ke RM55? | Cantik, tapi lebih sikit daripada bajet saya. Boleh RM55 kalau saya bayar tunai sekarang? | Saya sangat menyukainya, tetapi harganya agak tinggi bagi saya. Jika saya membayar tunai sekarang, bolehkah RM55? |
+| `meet_middle` | Boleh RM60? Saya bayar sekarang. | Apa kata RM60? Saya boleh bayar sekarang juga. | Kita ambil jalan tengah, RM60? Saya bayar tunai sekarang. | Bolehkah kita ambil jalan tengah pada RM60? Tunai, sekarang juga, dan saya akan ceritakan tentang gerai awak kepada kawan-kawan. |
 
 ## ms: health
 
@@ -3426,7 +3538,7 @@ Model sentences by band (Malay):
 
 ## ms: home-condo
 
-Stories: `content/packs/home-condo/targets/ms/story/aircon_repair.ink`, `content/packs/home-condo/targets/ms/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ms/story/lift_chat.ink`, `content/packs/home-condo/targets/ms/story/moving_out.ink`, `content/packs/home-condo/targets/ms/story/new_neighbour.ink`, `content/packs/home-condo/targets/ms/story/noisy_renovation.ink`, `content/packs/home-condo/targets/ms/story/visitor_parking.ink`
+Stories: `content/packs/home-condo/targets/ms/story/aircon_repair.ink`, `content/packs/home-condo/targets/ms/story/blocked_car.ink`, `content/packs/home-condo/targets/ms/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ms/story/lift_chat.ink`, `content/packs/home-condo/targets/ms/story/moving_out.ink`, `content/packs/home-condo/targets/ms/story/new_neighbour.ink`, `content/packs/home-condo/targets/ms/story/noisy_renovation.ink`, `content/packs/home-condo/targets/ms/story/visitor_parking.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -3567,6 +3679,16 @@ Stories: `content/packs/home-condo/targets/ms/story/aircon_repair.ink`, `content
 | `note.quote.why` | The full price he asked for. You will compare it with a cheaper plan. | 最初に言われた金額です。安い案とくらべるときに使います。 | The amount first stated. You use it to compare with a cheaper plan. |
 | `explain.ask_whats_included` | "Standard price" is not a breakdown. Asking "What does that include?" or "How much is each part?" is normal and polite, and it often shows that not everything is needed. | 「普通の料金です」は内訳ではありません。「何が含まれていますか」「それぞれいくらですか」と聞くのは、ふつうのことで、失礼ではありません。聞いてみると、全部は必要ないとわかることもよくあります。 | "It's the normal price" is not a breakdown. Asking "What is included?" or "How much is each?" is normal and not rude. Often, asking shows that not everything is needed. |
 | `game.aircon_first_front.hint` | Boleh + kita + mula + dengan + thing + dulu? (could we start with ... first?) | Boleh + kita + mula + dengan + もの + dulu?（まず〜から始められますか） | Boleh + kita + mula + dengan + thing + dulu? (could we start with ... first?) |
+| `vocab.parkir berganda.meaning` | Double parking. | 二重駐車。 | Double parking. |
+| `vocab.alih.meaning` | To move (something) to another place. | 動かす、移す。 | To move. |
+| `vocab.tanda maaf.meaning` | A token of apology. | おわびのしるし。 | A sign of apology. |
+| `episode.blocked_car.title` | The blocked car | 車をふさいでしまった | I blocked a car |
+| `episode.blocked_car.blurb` | You parked behind a neighbour "for five minutes" and made him late. Apologise properly, act fast, and make it up to him in the evening. | 「ちょっとだけ」のつもりで、となりの人の車の後ろに止めてしまい、遅刻させてしまいました。きちんと謝ってすぐに動き、夜にはおわびをしましょう。 | You parked behind your neighbour's car meaning "only a moment" and made him late. Apologise properly, act at once, and make amends in the evening. |
+| `scene.bc1_the_horn.title` | The horn | クラクション | The horn |
+| `scene.bc2_the_evening.title` | That evening | その夜 | That night |
+| `note.meeting` | His meeting | 中島さんの会議 | His meeting |
+| `note.meeting.why` | The time he had to be at work. Asking about it later shows you care. | 中島さんが会社に着かなければならなかった時間です。あとで聞くと、気にかけていることが伝わります。 | The time he had to be at work. Asking about it later shows you care. |
+| `game.hassan_thanks_front.hint` | Terima kasih + sebab + verb, + person (thanks for ...) | Terima kasih + sebab + 動詞, + 人（〜してくれてありがとう） | Terima kasih + sebab + verb, + person (thanks for ...) |
 
 Model sentences by band (Malay):
 
@@ -3592,10 +3714,13 @@ Model sentences by band (Malay):
 | `ask_breakdown` | RM450 mahal. Untuk apa? | Hmm, itu agak mahal. Boleh beritahu RM450 itu untuk apa saja? | Itu lebih sikit daripada yang saya jangka. Boleh beri pecahan kos RM450 itu? | Itu agak melebihi bajet saya. Bolehkah encik terangkan pecahan kos bagi RM450 itu? |
 | `ask_each` | Saya faham. Tapi setiap satu berapa? | Saya faham. Boleh beritahu harga untuk setiap satu? | Ya, saya faham. Cuma saya nak tahu kos setiap bahagian sebelum buat keputusan. | Saya yakin harganya berpatutan. Saya cuma ingin melihat pecahannya sebelum bersetuju, jika tidak keberatan. |
 | `propose_step` | Jadi, servis dan alat salur air dulu. Itu RM270, betul? | Jadi, kita buat servis dan alat salur air dulu. Itu RM270, kan? Gas kalau perlu saja. | Apa kata kita mula dengan servis dan alat salur air, jadi RM270, dan tambah gas hanya kalau masih tak sejuk? | Bagaimana jika kita mulakan dengan servis dan penggantian alat salur air, berjumlah RM270, dan tangguhkan gas melainkan ia masih tidak menyejuk dengan baik? |
+| `apologise_block` | Maaf! Ya, itu kereta saya. Saya alih sekarang. | Maaf sangat, Encik Hassan! Itu kereta saya. Saya alih sekarang juga. | Saya betul-betul minta maaf, Encik Hassan, itu kereta saya. Saya angkat kotak dan tak sedar masa berlalu. Saya alihkan sekarang. | Saya mohon maaf, Encik Hassan; ini sepenuhnya salah saya. Saya mengangkat kotak ke atas dan langsung tidak sedar masa berlalu. Saya akan mengalihkannya sekarang. |
+| `own_it` | Encik betul. Maaf encik lewat. Saya alih sekarang. | Encik betul, dan saya minta maaf encik lewat sebab saya. Saya alih sekarang. | Encik memang betul, dan saya minta maaf kerana buat encik lewat. Ia takkan berulang. Saya alihkan sekarang. | Encik memang betul, dan saya memohon maaf kerana menyebabkan encik lewat ke mesyuarat. Ia tidak akan berulang; saya alihkan sekarang juga. |
+| `make_amends` | Hai, Encik Hassan. Maaf pasal pagi tadi. Encik sempat mesyuarat pukul 9? Ini untuk encik. | Hai, Encik Hassan. Maaf sekali lagi pasal pagi tadi. Sempat mesyuarat pukul 9? Saya bawa kuih untuk encik. | Encik Hassan, saya minta maaf sekali lagi tentang pagi tadi. Harap encik sempat mesyuarat pukul 9. Ini, sedikit kuih tanda maaf. | Encik Hassan, saya ingin memohon maaf sekali lagi atas kejadian pagi tadi. Saya harap encik sempat ke mesyuarat pukul 9; sila ambil kuih ini sebagai tanda maaf. |
 
 ## ms: office
 
-Stories: `content/packs/office/targets/ms/story/chatty_colleague.ink`, `content/packs/office/targets/ms/story/extra_task.ink`, `content/packs/office/targets/ms/story/feedback_junior.ink`, `content/packs/office/targets/ms/story/meeting_disagree.ink`, `content/packs/office/targets/ms/story/new_joiner.ink`, `content/packs/office/targets/ms/story/report_deadline.ink`, `content/packs/office/targets/ms/story/sick_day.ink`, `content/packs/office/targets/ms/story/standup_update.ink`, `content/packs/office/targets/ms/story/team_dinner.ink`
+Stories: `content/packs/office/targets/ms/story/annual_leave.ink`, `content/packs/office/targets/ms/story/chatty_colleague.ink`, `content/packs/office/targets/ms/story/extra_task.ink`, `content/packs/office/targets/ms/story/feedback_junior.ink`, `content/packs/office/targets/ms/story/meeting_disagree.ink`, `content/packs/office/targets/ms/story/new_joiner.ink`, `content/packs/office/targets/ms/story/report_deadline.ink`, `content/packs/office/targets/ms/story/sick_day.ink`, `content/packs/office/targets/ms/story/standup_update.ink`, `content/packs/office/targets/ms/story/team_dinner.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -3771,6 +3896,17 @@ Stories: `content/packs/office/targets/ms/story/chatty_colleague.ink`, `content/
 | `note.meeting.why` | When she presents. Is there time to show the manager first? | 小川さんが発表する日時です。その前に上司に見せる時間はあるでしょうか。 | When she presents. Is there time to show the boss before that? |
 | `explain.feedback_sandwich` | Good feedback for a junior: start with something real you liked, suggest one specific change, give the reason, and say how small the job is. "Too much text" alone sounds like "this is bad". | 後輩へのよいフィードバックは、まず本当によかった点を伝え、具体的な変更を一つ提案し、理由を言い、それがどのくらい小さな作業かを伝えることです。「文字が多すぎ」だけだと、「これはだめ」と聞こえてしまいます。 | Good feedback to a junior: first say what was genuinely good, propose one specific change, give the reason, and say how small the task is. Only "too much text" sounds like "this is no good". |
 | `game.show_lim_front.hint` | Cuba + tunjuk + kepada + person! (try showing it to ...!) | Cuba + tunjuk + kepada + 人！（〜に見せてみて） | Cuba + tunjuk + kepada + person! (try showing it to ...!) |
+| `vocab.cuti tahunan.meaning` | Annual leave. | 有給休暇、年次休暇。 | Annual leave. |
+| `vocab.serah tugas.meaning` | To hand over work (serahan tugas = handover). | 仕事を引き継ぐ（serahan tugas＝引き継ぎ）。 | To hand over work. |
+| `vocab.tercicir.meaning` | To be left out or missed by accident. | （うっかり）抜け落ちる、漏れる。 | To be left out by accident. |
+| `episode.annual_leave.title` | The leave request | 有給休暇の相談 | Asking about paid leave |
+| `episode.annual_leave.blurb` | You want a week off for a family wedding in the busiest month. Ask (don't announce), propose dates after the launch, offer a handover, and confirm with your colleague. | いちばん忙しい月に、親せきの結婚式で1週間休みたいと思っています。報告ではなく相談として切り出し、発売後の日程を提案し、引き継ぎを申し出て、同僚とも確認しましょう。 | You want a week off for a relative's wedding in the busiest month. Raise it as a request, not an announcement, propose dates after the launch, offer a handover, and confirm with your colleague. |
+| `scene.al1_the_request.title` | The request | 相談 | The request |
+| `scene.al2_the_system.title` | In the system | 申請 | Applying |
+| `note.launch` | Launch date | 発売日 | Launch date |
+| `note.launch.why` | The busiest day of the month. Your dates need to work around it. | その月でいちばん忙しい日です。休みの日程は、この日を避ける必要があります。 | The busiest day of the month. Your leave dates need to avoid it. |
+| `explain.ask_dont_announce` | "I'm going on holiday" sounds like the decision is made. Asking ("Could I take leave from ... to ...?"), giving a reason, and showing how the work will be covered makes it easy for your manager to say yes. Book flights after approval if you can. | 「旅行に行きます」だと、もう決めたことのように聞こえます。「〜から〜まで休みをいただけますか」と相談し、理由を言い、仕事をどうカバーするか示せば、上司も「いいよ」と言いやすくなります。日本では「報告」より「相談」の形が好まれます。できれば、許可をもらってから航空券を買いましょう。 | "I'm going on a trip" sounds like it is already decided. If you consult ("Could I have leave from ... to ...?"), give a reason and show how the work will be covered, the boss can easily say yes. In Japan, a "consultation" is preferred to a "report". If possible, buy the plane ticket after getting approval. |
+| `game.leave_note.hint` | Dates, reason (urusan keluarga), who covers, where the notes are. | 日付、理由（urusan keluarga）、だれが担当するか、メモの場所。 | Dates, reason (family matters), who covers, where the notes are. |
 
 Model sentences by band (Malay):
 
@@ -3802,10 +3938,13 @@ Model sentences by band (Malay):
 | `give_feedback` | Boleh! Datanya sangat bagus. Tapi teks banyak sangat. | Boleh! Data awak memang bagus. Mungkin kurangkan teks pada setiap slaid? | Tentu. Datanya sangat kukuh. Saya cadangkan awak ringkaskan teks, supaya pelanggan fokus pada nombor awak. | Dengan senang hati. Analisisnya memang mantap; cuma ringkaskan teks supaya nombor-nombor itu yang bercakap. |
 | `reassure_junior` | Tak, ia bagus! Cuma letak satu idea pada setiap slaid. | Tak, langsung tak! Ia bagus. Cuma letak satu idea utama pada setiap slaid. | Langsung tidak, bahagian yang susah sudah siap! Cuma satu ubah suai: satu perkara utama setiap slaid, dan butiran dalam nota. | Sama sekali tidak; bahagian yang sukar sudah selesai. Cuma satu ubah suai: satu mesej utama bagi setiap slaid, dengan butiran dalam nota penyampai. Dua puluh minit sahaja. |
 | `praise_result` | Ini lebih bagus! Nombornya jelas sekarang. | Ini jauh lebih bagus! Nombornya betul-betul jelas sekarang. | Ini peningkatan yang besar. Nombornya menonjol, dan tajuknya sendiri sudah bercerita. | Peningkatan yang sangat ketara; nombornya jelas menonjol, dan jalan ceritanya boleh difahami melalui tajuk sahaja. |
+| `ask_leave` | Ya. Boleh saya cuti dari 14 hingga 18 haribulan bulan depan? | Ya, Encik Lim. Saya nak ambil cuti dari 14 hingga 18 haribulan bulan depan, untuk majlis kahwin sepupu saya. | Ya, terima kasih. Saya hendak bertanya tentang cuti dari 14 hingga 18 haribulan bulan depan. Sepupu saya akan berkahwin di Melbourne. | Terima kasih kerana meluangkan masa. Saya berharap dapat mengambil cuti tahunan dari 14 hingga 18 haribulan bulan depan; sepupu saya akan berkahwin di Melbourne. |
+| `propose_cover` | Saya tahu. Pelancaran 10 haribulan. Saya pergi lepas itu. Daniel boleh tolong. | Saya tahu. Tapi pelancaran 10 haribulan, dan saya pergi lepas itu. Daniel boleh ganti kerja saya. | Saya faham. Pelancaran pada 10 haribulan, jadi cuti saya jauh selepas itu. Saya akan serah tugas kepada Daniel sebelum pergi. | Itu wajar. Tarikh cuti saya selepas pelancaran pada 10 haribulan, jadi waktu paling genting sudah berlalu. Saya akan pastikan Daniel menerima serahan tugas yang lengkap sebelum saya pergi. |
+| `thank_daniel` | Terima kasih, Daniel. Saya beri nota saya sebelum pergi. | Terima kasih, Daniel. Saya hantar semua nota saya sebelum pergi. | Terima kasih, Daniel. Saya akan terangkan semuanya minggu sebelumnya, supaya tiada yang tercicir. | Terima kasih, Daniel; saya terhutang budi. Saya akan menerangkan semuanya pada minggu sebelumnya supaya tiada perkara yang tercicir. |
 
 ## ms: social
 
-Stories: `content/packs/social/targets/ms/story/azula_group_project.ink`, `content/packs/social/targets/ms/story/azula_interview.ink`, `content/packs/social/targets/ms/story/azula_restaurant.ink`, `content/packs/social/targets/ms/story/azula_speech.ink`, `content/packs/social/targets/ms/story/borrowed_money.ink`, `content/packs/social/targets/ms/story/family_dinner.ink`, `content/packs/social/targets/ms/story/jinx_bike_shop.ink`, `content/packs/social/targets/ms/story/jinx_board_game.ink`, `content/packs/social/targets/ms/story/jinx_fireworks.ink`, `content/packs/social/targets/ms/story/jinx_library.ink`, `content/packs/social/targets/ms/story/miku_encore.ink`, `content/packs/social/targets/ms/story/miku_karaoke.ink`, `content/packs/social/targets/ms/story/miku_market.ink`, `content/packs/social/targets/ms/story/miku_sore_throat.ink`, `content/packs/social/targets/ms/story/monday_catchup.ink`, `content/packs/social/targets/ms/story/trio_movie_night.ink`, `content/packs/social/targets/ms/story/trio_road_trip.ink`, `content/packs/social/targets/ms/story/trio_surprise_party.ink`, `content/packs/social/targets/ms/story/wedding_invite.ink`, `content/packs/social/targets/ms/story/weekend_plans.ink`
+Stories: `content/packs/social/targets/ms/story/azula_group_project.ink`, `content/packs/social/targets/ms/story/azula_interview.ink`, `content/packs/social/targets/ms/story/azula_restaurant.ink`, `content/packs/social/targets/ms/story/azula_speech.ink`, `content/packs/social/targets/ms/story/borrowed_money.ink`, `content/packs/social/targets/ms/story/family_dinner.ink`, `content/packs/social/targets/ms/story/jinx_bike_shop.ink`, `content/packs/social/targets/ms/story/jinx_board_game.ink`, `content/packs/social/targets/ms/story/jinx_demo_day.ink`, `content/packs/social/targets/ms/story/jinx_fireworks.ink`, `content/packs/social/targets/ms/story/jinx_library.ink`, `content/packs/social/targets/ms/story/miku_encore.ink`, `content/packs/social/targets/ms/story/miku_karaoke.ink`, `content/packs/social/targets/ms/story/miku_market.ink`, `content/packs/social/targets/ms/story/miku_sore_throat.ink`, `content/packs/social/targets/ms/story/monday_catchup.ink`, `content/packs/social/targets/ms/story/trio_movie_night.ink`, `content/packs/social/targets/ms/story/trio_road_trip.ink`, `content/packs/social/targets/ms/story/trio_surprise_party.ink`, `content/packs/social/targets/ms/story/wedding_invite.ink`, `content/packs/social/targets/ms/story/weekend_plans.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -4105,6 +4244,17 @@ Stories: `content/packs/social/targets/ms/story/azula_group_project.ink`, `conte
 | `explain.yes_with_condition_tip` | When you can only do part of something, lead with the yes, then the condition: "I'd love to, but I can only come to the dinner." If they push, stay kind and clear. "Maybe" leaves them waiting. | 一部だけ参加できるときは、まず「行きたい」と伝えてから条件を言いましょう。「ぜひ行きたい。でも、二次会だけになるんだけど」。押されても、やさしく、はっきりと。「たぶん」だと、相手は待ち続けてしまいます。 | When you can only take part in some of it, first say "I want to go", then the condition: "I'd love to, but only the after-party." Even when pressed, be kind and clear. With "maybe", the other person keeps waiting. |
 | `game.wedding_lovely_front.hint` | Ya, + cantik + sangat, + detail + pun + adjective! (agree, then add) | Ya, + cantik + sangat, + 詳しいこと + pun + 形容詞！（同意して一言足す） | Ya, + cantik + sangat, + detail + pun + adjective! (agree, then add) |
 | `explain.msian_wedding` | Malaysian weddings are often big and open: a Malay wedding may have the akad nikah (the marriage ceremony) in the morning and a reception (kenduri) where hundreds of guests come and go. Chinese and Indian weddings often have a dinner banquet. Coming only to the reception or dinner is common, and guests often give money in an envelope. | マレーシアの結婚式は、大きくて開かれたものが多いです。マレー系の結婚式では、朝にアカド・ニカ（結婚の儀式）があり、そのあと何百人もの客が出入りする披露宴（クンドゥリ）があることもあります。中華系やインド系では、夜の宴会がよくあります。披露宴や夕食だけに出るのはふつうで、お祝いはお金を封筒に入れて渡すことが多いです。 | Malaysian weddings are often large and open. At a Malay wedding there may be the akad nikah (marriage ceremony) in the morning and then a reception (kenduri) where hundreds of guests come and go. Chinese and Indian weddings often have an evening banquet. Attending only the reception or dinner is normal, and gifts are often money in an envelope. |
+| `vocab.balkoni.meaning` | Balcony. | ベランダ、バルコニー。 | Balcony. |
+| `vocab.mengesan.meaning` | To detect. | 感知する、検知する。 | To detect. |
+| `vocab.otak di sebalik.meaning` | The brains behind (something). | （〜の）頭脳、中心人物。 | The brains behind. |
+| `episode.jinx_demo_day.title` | Demo day with Jinx | ジンクスの展示会 | Jinx's demo event |
+| `episode.jinx_demo_day.blurb` | Your friend Jinx runs a small, chaotic startup, and her drone is mid-repair at demo day. Explain it to a visitor in one line, answer a tough safety question with a fact, and close politely. | 友だちのジンクスは、小さくてにぎやかなスタートアップの社長です。展示会の当日、ドローンは修理中。来場者に一言で説明し、安全についての質問には事実で答え、ていねいに締めくくりましょう。 | Your friend Jinx is the boss of a small, lively startup. On demo day the drone is being repaired. Explain it to a visitor in a word, answer the safety question with facts, and finish politely. |
+| `scene.jd1_the_booth.title` | The booth | ブース | The booth |
+| `scene.jd2_the_investor.title` | The investor | 投資家 | The investor |
+| `note.battery` | Battery life | バッテリーの時間 | Battery time |
+| `note.battery.why` | Jinx asked you to tell visitors this. Someone will ask. | ジンクスに「言っといて」と頼まれたことです。だれかに聞かれます。 | Jinx asked you to tell people this. Someone will ask. |
+| `explain.explain_simply` | To explain something new: one line on what it does and who it helps, then one fact for each worry. "Trust me" or "ask her" gives the listener nothing. Short, concrete answers sound confident. | 新しいものを説明するときは、まず一言で「何をするもので、だれの役に立つか」。心配には、事実を一つずつ。「信じて」や「あの人に聞いて」では、相手は何もわかりません。短く具体的な答えは、自信があるように聞こえます。 | When explaining something new, first say in a word what it does and who it helps. For worries, one fact each. "Trust me" or "ask her" tells the listener nothing. Short, concrete answers sound confident. |
+| `game.investor_news_front.hint` | Jinx, + pelabur + nak + verb + awak! (an investor wants to ... you!) | Jinx, + pelabur + nak + 動詞 + awak!（投資家が〜したいって） | Jinx, + pelabur + nak + verb + awak! (an investor wants to ... you!) |
 
 Model sentences by band (Malay):
 
@@ -4160,6 +4310,9 @@ Model sentences by band (Malay):
 | `rsvp_partial` | Ya! Tapi saya tak boleh datang pukul 11. Saya ada latihan. Saya boleh datang malam. | Mestilah! Tapi saya ada latihan sampai pukul 5, jadi saya cuma boleh datang makan malam. Okey tak? | Saya takkan lepaskan peluang ini! Cuma, saya ada latihan sampai pukul 5, jadi saya boleh hadir makan malam tapi bukan akad nikah. Tak apa? | Saya takkan lepaskan peluang ini! Malangnya, saya terikat dengan latihan sehingga pukul 5, jadi terpaksa terlepas akad nikah, tetapi saya pasti hadir untuk makan malam. |
 | `hold_kindly` | Maaf, saya tak boleh. Tapi saya datang makan malam, dan saya jumpa mak awak! | Saya betul-betul minta maaf, saya tak boleh. Tapi saya ada untuk makan malam, dan saya nak sangat jumpa mak awak nanti. | Saya pun harap boleh, sungguh. Tapi saya terus datang ke makan malam, dan saya pasti tegur mak awak. | Saya benar-benar berharap boleh, tetapi ini urusan kerja yang tidak dapat dielakkan. Saya akan terus ke majlis makan malam, dan saya pasti akan mencari mak awak. |
 | `table_chat` | Ya, saya datang untuk makan malam. Saya kawan Aisyah. Awak pula? | Ya, saya cuma boleh datang makan malam. Saya kawan Aisyah dari universiti. Awak kenal mereka macam mana? | Ya, sayangnya saya cuma sempat makan malam. Saya kenal Aisyah dari universiti. Awak pula, pihak pengantin perempuan atau lelaki? | Ya, malangnya kerja menghalang saya pagi tadi. Saya dan Aisyah sudah lama berkawan, sejak universiti. Awak pula, pihak pengantin perempuan atau lelaki? |
+| `explain_gadget` | Hai! Ini dron. Ia hantar barang kecil ke rumah. | Hai! Ini dron kecil yang hantar bungkusan ke balkoni awak. | Hai! Ini dron penghantaran untuk bungkusan kecil. Ia letak terus di balkoni, jadi awak tak perlu turun ke pondok pengawal. | Hai! Ringkasnya, ini dron penghantaran yang menghantar bungkusan kecil terus ke balkoni, jadi tidak perlu lagi turun ke pondok pengawal. |
+| `answer_safety` | Soalan bagus. Ia terbang atas bangunan saja. Ia stop kalau nampak orang. | Soalan bagus. Ia cuma terbang atas bangunan, dan ia stop kalau ada orang di bawah. | Kerisauan yang wajar. Ia cuma terbang ikut laluan tetap atas bangunan, dan ia berhenti di udara jika mengesan orang di bawah. | Kebimbangan yang wajar. Ia hanya mengikut laluan tetap di atas bangunan, dan jika penderianya mengesan sesiapa di bawah, ia akan berlegar sehingga orang itu beralih. |
+| `close_politely` | Ya! Ini kad Jinx. Terima kasih sebab datang! | Mestilah! Ini kad Jinx. Terima kasih banyak sebab singgah! | Tentu. Ini kad Jinx. Dia otak di sebalik semua ini, jadi dia boleh cerita semuanya. Terima kasih kerana singgah! | Sudah tentu; ini kad Jinx. Dialah otak di sebalik semua ini, jadi dia orang yang paling sesuai untuk dihubungi. Terima kasih banyak kerana singgah. |
 
 ## ms: tutorial
 

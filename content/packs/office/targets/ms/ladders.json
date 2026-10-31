@@ -815,5 +815,108 @@
         "affixed_verbs"
       ]
     }
+  },
+  "ask_leave": {
+    "1": {
+      "text": "Ya. Boleh saya cuti dari 14 hingga 18 haribulan bulan depan?",
+      "features": [
+        "basic_request",
+        "specifies_time"
+      ]
+    },
+    "2": {
+      "text": "Ya, Encik Lim. Saya nak ambil cuti dari 14 hingga 18 haribulan bulan depan, untuk majlis kahwin sepupu saya.",
+      "features": [
+        "polite_opener",
+        "specifies_time",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "Ya, terima kasih. Saya hendak bertanya tentang cuti dari 14 hingga 18 haribulan bulan depan. Sepupu saya akan berkahwin di Melbourne.",
+      "features": [
+        "polite_opener",
+        "indirect_request",
+        "gives_reason",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Terima kasih kerana meluangkan masa. Saya berharap dapat mengambil cuti tahunan dari 14 hingga 18 haribulan bulan depan; sepupu saya akan berkahwin di Melbourne.",
+      "features": [
+        "appreciation_verb",
+        "indirect_request",
+        "gives_reason",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "propose_cover": {
+    "1": {
+      "text": "Saya tahu. Pelancaran 10 haribulan. Saya pergi lepas itu. Daniel boleh tolong.",
+      "features": [
+        "specifies_time",
+        "offers_own_action"
+      ]
+    },
+    "2": {
+      "text": "Saya tahu. Tapi pelancaran 10 haribulan, dan saya pergi lepas itu. Daniel boleh ganti kerja saya.",
+      "features": [
+        "contrast",
+        "specifies_time",
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "Saya faham. Pelancaran pada 10 haribulan, jadi cuti saya jauh selepas itu. Saya akan serah tugas kepada Daniel sebelum pergi.",
+      "features": [
+        "shows_empathy",
+        "specifies_time",
+        "offers_own_action",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Itu wajar. Tarikh cuti saya selepas pelancaran pada 10 haribulan, jadi waktu paling genting sudah berlalu. Saya akan pastikan Daniel menerima serahan tugas yang lengkap sebelum saya pergi.",
+      "features": [
+        "positive_agreement",
+        "natural_idiom",
+        "offers_own_action",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "thank_daniel": {
+    "1": {
+      "text": "Terima kasih, Daniel. Saya beri nota saya sebelum pergi.",
+      "features": [
+        "basic_statement",
+        "offers_own_action"
+      ]
+    },
+    "2": {
+      "text": "Terima kasih, Daniel. Saya hantar semua nota saya sebelum pergi.",
+      "features": [
+        "offers_own_action",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "Terima kasih, Daniel. Saya akan terangkan semuanya minggu sebelumnya, supaya tiada yang tercicir.",
+      "features": [
+        "offers_own_action",
+        "natural_idiom",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Terima kasih, Daniel; saya terhutang budi. Saya akan menerangkan semuanya pada minggu sebelumnya supaya tiada perkara yang tercicir.",
+      "features": [
+        "natural_idiom",
+        "offers_own_action",
+        "phrasal_verb",
+        "affixed_verbs"
+      ]
+    }
   }
 }

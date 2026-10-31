@@ -46,6 +46,10 @@
     "Ticket counter": {
       "name": "Ticket counter (bus terminal)",
       "avatar": "🎫"
+    },
+    "Stallholder": {
+      "name": "Stallholder (night market)",
+      "avatar": "🛍️"
     }
   },
   "chapters": [
@@ -185,6 +189,24 @@
             }
           ],
           "emoji": "🛍️↩️"
+        },
+        {
+          "id": "price_haggle",
+          "story": "price_haggle",
+          "minutes": 7,
+          "scenes": [
+            {
+              "id": "ph1_the_stall",
+              "minutes": 4,
+              "emoji": "🌙🛍️🏷️"
+            },
+            {
+              "id": "ph2_the_deal",
+              "minutes": 3,
+              "emoji": "🤝💵👜"
+            }
+          ],
+          "emoji": "🛍️"
         }
       ]
     },

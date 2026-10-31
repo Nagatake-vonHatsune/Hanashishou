@@ -1609,5 +1609,107 @@
         "affixed_verbs"
       ]
     }
+  },
+  "explain_gadget": {
+    "1": {
+      "text": "Hai! Ini dron. Ia hantar barang kecil ke rumah.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Hai! Ini dron kecil yang hantar bungkusan ke balkoni awak.",
+      "features": [
+        "precise_noun",
+        "purpose_clause"
+      ]
+    },
+    "3": {
+      "text": "Hai! Ini dron penghantaran untuk bungkusan kecil. Ia letak terus di balkoni, jadi awak tak perlu turun ke pondok pengawal.",
+      "features": [
+        "precise_noun",
+        "explains_effect",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Hai! Ringkasnya, ini dron penghantaran yang menghantar bungkusan kecil terus ke balkoni, jadi tidak perlu lagi turun ke pondok pengawal.",
+      "features": [
+        "natural_idiom",
+        "precise_noun",
+        "explains_effect",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "answer_safety": {
+    "1": {
+      "text": "Soalan bagus. Ia terbang atas bangunan saja. Ia stop kalau nampak orang.",
+      "features": [
+        "positive_framing",
+        "adds_detail"
+      ]
+    },
+    "2": {
+      "text": "Soalan bagus. Ia cuma terbang atas bangunan, dan ia stop kalau ada orang di bawah.",
+      "features": [
+        "positive_framing",
+        "adds_detail",
+        "condition_clause"
+      ]
+    },
+    "3": {
+      "text": "Kerisauan yang wajar. Ia cuma terbang ikut laluan tetap atas bangunan, dan ia berhenti di udara jika mengesan orang di bawah.",
+      "features": [
+        "shows_empathy",
+        "adds_detail",
+        "condition_clause",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Kebimbangan yang wajar. Ia hanya mengikut laluan tetap di atas bangunan, dan jika penderianya mengesan sesiapa di bawah, ia akan berlegar sehingga orang itu beralih.",
+      "features": [
+        "shows_empathy",
+        "phrasal_verb",
+        "condition_clause",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "close_politely": {
+    "1": {
+      "text": "Ya! Ini kad Jinx. Terima kasih sebab datang!",
+      "features": [
+        "basic_statement",
+        "appreciation_verb"
+      ]
+    },
+    "2": {
+      "text": "Mestilah! Ini kad Jinx. Terima kasih banyak sebab singgah!",
+      "features": [
+        "positive_agreement",
+        "appreciation_verb",
+        "phrasal_verb"
+      ]
+    },
+    "3": {
+      "text": "Tentu. Ini kad Jinx. Dia otak di sebalik semua ini, jadi dia boleh cerita semuanya. Terima kasih kerana singgah!",
+      "features": [
+        "natural_idiom",
+        "appreciation_verb",
+        "phrasal_verb",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Sudah tentu; ini kad Jinx. Dialah otak di sebalik semua ini, jadi dia orang yang paling sesuai untuk dihubungi. Terima kasih banyak kerana singgah.",
+      "features": [
+        "natural_idiom",
+        "offers_alternative",
+        "phrasal_verb",
+        "affixed_verbs"
+      ]
+    }
   }
 }

@@ -796,5 +796,105 @@
         "humble_keigo"
       ]
     }
+  },
+  "ask_leave": {
+    "1": {
+      "text": "はい。来月14日から18日まで、休んでもいいですか。",
+      "features": [
+        "basic_request",
+        "specifies_time"
+      ]
+    },
+    "2": {
+      "text": "はい、林課長。いとこの結婚式があるので、来月14日から18日までお休みをいただきたいんですが。",
+      "features": [
+        "polite_opener",
+        "specifies_time",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "はい、お時間ありがとうございます。来月14日から18日まで、有給休暇を取らせていただけないかと思いまして。いとこがメルボルンで結婚するんです。",
+      "features": [
+        "polite_opener",
+        "indirect_request",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "お忙しいところお時間をいただき、ありがとうございます。実は、来月14日から18日まで有給休暇を頂戴できればと考えております。いとこがメルボルンで挙式するものでして。",
+      "features": [
+        "appreciation_verb",
+        "indirect_request",
+        "gives_reason",
+        "humble_keigo"
+      ]
+    }
+  },
+  "propose_cover": {
+    "1": {
+      "text": "わかります。発売は10日です。そのあとに休みます。中村さんが手伝ってくれます。",
+      "features": [
+        "specifies_time",
+        "offers_own_action"
+      ]
+    },
+    "2": {
+      "text": "わかっています。でも発売は10日なので、そのあとに休みます。わたしの仕事は中村さんにお願いできます。",
+      "features": [
+        "contrast",
+        "specifies_time",
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "承知しています。発売が10日なので、休みはその後になります。休む前に、中村さんにしっかり引き継ぎをしておきます。",
+      "features": [
+        "shows_empathy",
+        "specifies_time",
+        "offers_own_action"
+      ]
+    },
+    "4": {
+      "text": "ごもっともです。日程は10日の発売後ですので、山場は越えているかと存じます。出発前に、中村さんへ漏れなく引き継ぎを行います。",
+      "features": [
+        "positive_agreement",
+        "natural_idiom",
+        "offers_own_action",
+        "humble_keigo"
+      ]
+    }
+  },
+  "thank_daniel": {
+    "1": {
+      "text": "中村さん、ありがとうございます。休む前にメモを渡します。",
+      "features": [
+        "basic_statement",
+        "offers_own_action"
+      ]
+    },
+    "2": {
+      "text": "中村さん、ありがとうございます。休む前に、メモを全部送りますね。",
+      "features": [
+        "offers_own_action",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "ありがとうございます。前の週に全部説明しますね。抜けがないようにしておきます。",
+      "features": [
+        "offers_own_action",
+        "natural_idiom"
+      ]
+    },
+    "4": {
+      "text": "中村さん、ありがとうございます。助かります。前の週にすべてご説明して、抜け漏れがないようにしておきますね。",
+      "features": [
+        "natural_idiom",
+        "offers_own_action",
+        "phrasal_verb",
+        "humble_keigo"
+      ]
+    }
   }
 }

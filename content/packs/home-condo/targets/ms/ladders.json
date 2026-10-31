@@ -625,5 +625,110 @@
         "affixed_verbs"
       ]
     }
+  },
+  "apologise_block": {
+    "1": {
+      "text": "Maaf! Ya, itu kereta saya. Saya alih sekarang.",
+      "features": [
+        "apology_opener",
+        "offers_own_action"
+      ]
+    },
+    "2": {
+      "text": "Maaf sangat, Encik Hassan! Itu kereta saya. Saya alih sekarang juga.",
+      "features": [
+        "apology_opener",
+        "intensifier",
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "Saya betul-betul minta maaf, Encik Hassan, itu kereta saya. Saya angkat kotak dan tak sedar masa berlalu. Saya alihkan sekarang.",
+      "features": [
+        "apology_opener",
+        "reason_phrase",
+        "natural_idiom",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Saya mohon maaf, Encik Hassan; ini sepenuhnya salah saya. Saya mengangkat kotak ke atas dan langsung tidak sedar masa berlalu. Saya akan mengalihkannya sekarang.",
+      "features": [
+        "apology_opener",
+        "face_saving",
+        "natural_idiom",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "own_it": {
+    "1": {
+      "text": "Encik betul. Maaf encik lewat. Saya alih sekarang.",
+      "features": [
+        "positive_agreement",
+        "apology_opener"
+      ]
+    },
+    "2": {
+      "text": "Encik betul, dan saya minta maaf encik lewat sebab saya. Saya alih sekarang.",
+      "features": [
+        "positive_agreement",
+        "apology_opener",
+        "explains_effect"
+      ]
+    },
+    "3": {
+      "text": "Encik memang betul, dan saya minta maaf kerana buat encik lewat. Ia takkan berulang. Saya alihkan sekarang.",
+      "features": [
+        "positive_agreement",
+        "explains_effect",
+        "offers_own_action",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Encik memang betul, dan saya memohon maaf kerana menyebabkan encik lewat ke mesyuarat. Ia tidak akan berulang; saya alihkan sekarang juga.",
+      "features": [
+        "intensifier",
+        "explains_effect",
+        "offers_own_action",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "make_amends": {
+    "1": {
+      "text": "Hai, Encik Hassan. Maaf pasal pagi tadi. Encik sempat mesyuarat pukul 9? Ini untuk encik.",
+      "features": [
+        "apology_opener",
+        "asks_back"
+      ]
+    },
+    "2": {
+      "text": "Hai, Encik Hassan. Maaf sekali lagi pasal pagi tadi. Sempat mesyuarat pukul 9? Saya bawa kuih untuk encik.",
+      "features": [
+        "apology_opener",
+        "asks_back",
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "Encik Hassan, saya minta maaf sekali lagi tentang pagi tadi. Harap encik sempat mesyuarat pukul 9. Ini, sedikit kuih tanda maaf.",
+      "features": [
+        "apology_opener",
+        "shows_empathy",
+        "offers_own_action",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Encik Hassan, saya ingin memohon maaf sekali lagi atas kejadian pagi tadi. Saya harap encik sempat ke mesyuarat pukul 9; sila ambil kuih ini sebagai tanda maaf.",
+      "features": [
+        "apology_opener",
+        "shows_empathy",
+        "natural_idiom",
+        "affixed_verbs"
+      ]
+    }
   }
 }

@@ -218,5 +218,30 @@
       "hide",
       "from"
     ]
+  },
+  "leave_note": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Annual leave, 14 to 18 of next month,",
+        "role": "time"
+      },
+      {
+        "text": "for a family wedding.",
+        "role": "reason"
+      },
+      {
+        "text": "Daniel will cover my tasks,",
+        "role": "detail"
+      },
+      {
+        "text": "and my notes are in the shared folder.",
+        "role": "check"
+      }
+    ],
+    "distractors": [
+      "I'm just going.",
+      "Back whenever."
+    ]
   }
 }

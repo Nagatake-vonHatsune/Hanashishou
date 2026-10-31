@@ -218,5 +218,30 @@
       "sorok",
       "dari"
     ]
+  },
+  "leave_note": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Cuti tahunan, 14 hingga 18 haribulan bulan depan,",
+        "role": "time"
+      },
+      {
+        "text": "untuk urusan keluarga (majlis kahwin).",
+        "role": "reason"
+      },
+      {
+        "text": "Daniel akan ganti tugas saya,",
+        "role": "detail"
+      },
+      {
+        "text": "dan nota saya ada dalam folder kongsi.",
+        "role": "check"
+      }
+    ],
+    "distractors": [
+      "Saya pergi saja.",
+      "Balik bila-bila."
+    ]
   }
 }

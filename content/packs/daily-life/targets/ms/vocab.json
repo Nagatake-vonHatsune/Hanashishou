@@ -1925,5 +1925,71 @@
         "tertidur"
       ]
     }
+  },
+  "tanda harga": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "tiada tanda harga"
+    ],
+    "examples": {
+      "2": "Tiada tanda harga.",
+      "3": "Beg ini tiada tanda harga."
+    },
+    "gap": {
+      "sentence": "Beg ini tiada ___ harga.",
+      "distractors": [
+        "tanya",
+        "tandas"
+      ],
+      "answer": "tanda"
+    }
+  },
+  "tunai": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [
+      "kad"
+    ],
+    "collocations": [
+      "bayar tunai"
+    ],
+    "examples": {
+      "2": "Saya bayar tunai.",
+      "3": "Kalau saya bayar tunai, boleh kurang?"
+    },
+    "gap": {
+      "sentence": "Boleh RM55 kalau saya bayar ___?",
+      "distractors": [
+        "tuna",
+        "tunggu"
+      ]
+    }
+  },
+  "jalan tengah": {
+    "band": 4,
+    "pos": "noun",
+    "synonyms": [
+      "kompromi"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "ambil jalan tengah"
+    ],
+    "examples": {
+      "3": "Kita ambil jalan tengah, RM60?",
+      "4": "Bolehkah kita ambil jalan tengah?"
+    },
+    "gap": {
+      "sentence": "Kita ambil jalan ___, RM60?",
+      "distractors": [
+        "tepi",
+        "terus"
+      ],
+      "answer": "tengah"
+    }
   }
 }

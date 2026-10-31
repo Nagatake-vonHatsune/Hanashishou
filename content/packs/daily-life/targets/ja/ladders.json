@@ -978,5 +978,101 @@
         "humble_keigo"
       ]
     }
+  },
+  "ask_price": {
+    "1": {
+      "text": "こんにちは！このバッグ、かわいいですね。いくらですか。",
+      "features": [
+        "positive_framing",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "こんにちは。このバッグ、すごく気に入ったんですが、おいくらですか。",
+      "features": [
+        "positive_framing",
+        "intensifier"
+      ]
+    },
+    "3": {
+      "text": "こんにちは！すてきなバッグですね。おいくらでお考えですか。",
+      "features": [
+        "positive_framing",
+        "precise_noun"
+      ]
+    },
+    "4": {
+      "text": "こんにちは。先ほどから、こちらのバッグが気になっておりまして。おいくらでお譲りいただけますか。",
+      "features": [
+        "natural_idiom",
+        "precise_noun",
+        "humble_keigo"
+      ]
+    }
+  },
+  "make_offer": {
+    "1": {
+      "text": "かわいいですけど、3,000円はちょっと高いです。1,800円はどうですか。",
+      "features": [
+        "contrast",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "すごく気に入ったんですが、3,000円は少し高くて…。1,800円になりませんか。",
+      "features": [
+        "contrast",
+        "hedge",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "とてもすてきなんですが、予算を少しオーバーしていて。今すぐ現金で払うので、1,800円にしていただけませんか。",
+      "features": [
+        "contrast",
+        "conditional_offer"
+      ]
+    },
+    "4": {
+      "text": "とても気に入ったのですが、少々予算を超えておりまして。今この場で現金でお支払いしますので、1,800円でいかがでしょうか。",
+      "features": [
+        "natural_idiom",
+        "conditional_offer",
+        "hedge",
+        "humble_keigo"
+      ]
+    }
+  },
+  "meet_middle": {
+    "1": {
+      "text": "2,000円はどうですか。今払います。",
+      "features": [
+        "basic_request",
+        "offers_own_action"
+      ]
+    },
+    "2": {
+      "text": "2,000円になりませんか。今すぐ払えるので。",
+      "features": [
+        "possibility_question",
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "間を取って、2,000円でいかがですか。今、現金でお支払いします。",
+      "features": [
+        "natural_idiom",
+        "offers_own_action"
+      ]
+    },
+    "4": {
+      "text": "間を取りまして、2,000円でお願いできませんでしょうか。現金ですぐにお支払いしますし、友人にもこちらのお店を紹介しますので。",
+      "features": [
+        "natural_idiom",
+        "offers_own_action",
+        "adds_second_point",
+        "humble_keigo"
+      ]
+    }
   }
 }

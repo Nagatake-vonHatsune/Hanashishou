@@ -773,5 +773,102 @@
         "adds_second_point"
       ]
     }
+  },
+  "ask_leave": {
+    "1": {
+      "text": "Yes. Can I take leave from the 14th to the 18th next month?",
+      "features": [
+        "basic_request",
+        "specifies_time"
+      ]
+    },
+    "2": {
+      "text": "Yes, Mr Lim. I'd like to take leave from the 14th to the 18th next month, for my cousin's wedding.",
+      "features": [
+        "polite_opener",
+        "specifies_time",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "Yes, thanks. I wanted to ask about taking leave from the 14th to the 18th next month. My cousin's getting married in Melbourne.",
+      "features": [
+        "polite_opener",
+        "indirect_request",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "Thanks for making time. I was hoping to take annual leave from the 14th to the 18th next month; my cousin's getting married in Melbourne.",
+      "features": [
+        "appreciation_verb",
+        "indirect_request",
+        "gives_reason"
+      ]
+    }
+  },
+  "propose_cover": {
+    "1": {
+      "text": "I know. The launch is on the 10th. I go after it. Daniel can help.",
+      "features": [
+        "specifies_time",
+        "offers_own_action"
+      ]
+    },
+    "2": {
+      "text": "I know. But the launch is on the 10th, and I'll leave after it. Daniel can cover my work.",
+      "features": [
+        "contrast",
+        "specifies_time",
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "I understand. The launch is on the 10th, so I'd be back from leave well after it. I'll do a full handover to Daniel before I go.",
+      "features": [
+        "shows_empathy",
+        "specifies_time",
+        "offers_own_action"
+      ]
+    },
+    "4": {
+      "text": "That's fair. The dates fall after the launch on the 10th, so the crunch will be over. I'll make sure Daniel has a full handover before I go.",
+      "features": [
+        "positive_agreement",
+        "natural_idiom",
+        "offers_own_action"
+      ]
+    }
+  },
+  "thank_daniel": {
+    "1": {
+      "text": "Thank you, Daniel. I will give you my notes before I go.",
+      "features": [
+        "basic_statement",
+        "offers_own_action"
+      ]
+    },
+    "2": {
+      "text": "Thanks, Daniel. I'll send you all my notes before I go.",
+      "features": [
+        "offers_own_action",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "Thanks, Daniel. I'll walk you through everything the week before, so nothing falls through the cracks.",
+      "features": [
+        "offers_own_action",
+        "natural_idiom"
+      ]
+    },
+    "4": {
+      "text": "Thanks, Daniel; I owe you. I'll walk you through everything the week before so nothing falls through the cracks.",
+      "features": [
+        "natural_idiom",
+        "offers_own_action",
+        "phrasal_verb"
+      ]
+    }
   }
 }

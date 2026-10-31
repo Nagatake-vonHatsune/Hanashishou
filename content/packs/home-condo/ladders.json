@@ -585,5 +585,104 @@
         "condition_clause"
       ]
     }
+  },
+  "apologise_block": {
+    "1": {
+      "text": "Sorry! Yes, it's my car. I will move it now.",
+      "features": [
+        "apology_opener",
+        "offers_own_action"
+      ]
+    },
+    "2": {
+      "text": "I'm so sorry, Mr Hassan! That's my car. I'll move it right now.",
+      "features": [
+        "apology_opener",
+        "intensifier",
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "I'm really sorry, Mr Hassan, that's mine. I was carrying boxes up and lost track of time. I'll move it right away.",
+      "features": [
+        "apology_opener",
+        "reason_phrase",
+        "natural_idiom"
+      ]
+    },
+    "4": {
+      "text": "I'm so sorry, Mr Hassan; that's entirely my fault. I was hauling boxes upstairs and completely lost track of time. Let me move it this second.",
+      "features": [
+        "apology_opener",
+        "face_saving",
+        "natural_idiom"
+      ]
+    }
+  },
+  "own_it": {
+    "1": {
+      "text": "You are right. I'm sorry you are late. I'm moving now.",
+      "features": [
+        "positive_agreement",
+        "apology_opener"
+      ]
+    },
+    "2": {
+      "text": "You're right, and I'm sorry you're late because of me. Moving it now.",
+      "features": [
+        "positive_agreement",
+        "apology_opener",
+        "explains_effect"
+      ]
+    },
+    "3": {
+      "text": "You're completely right, and I'm sorry I've made you late. It won't happen again. I'm moving it now.",
+      "features": [
+        "positive_agreement",
+        "explains_effect",
+        "offers_own_action"
+      ]
+    },
+    "4": {
+      "text": "You're absolutely right, and I'm sorry I've made you late for your meeting. It won't happen again; I'm moving it now.",
+      "features": [
+        "intensifier",
+        "explains_effect",
+        "offers_own_action"
+      ]
+    }
+  },
+  "make_amends": {
+    "1": {
+      "text": "Hi, Mr Hassan. Sorry about this morning. Did you get to your nine o'clock meeting? These are for you.",
+      "features": [
+        "apology_opener",
+        "asks_back"
+      ]
+    },
+    "2": {
+      "text": "Hi, Mr Hassan. Sorry again about this morning. Did you make your nine o'clock? I brought you some kuih.",
+      "features": [
+        "apology_opener",
+        "asks_back",
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "Mr Hassan, I'm sorry again about this morning. I hope you made your nine o'clock. Here, some kuih to say sorry.",
+      "features": [
+        "apology_opener",
+        "shows_empathy",
+        "offers_own_action"
+      ]
+    },
+    "4": {
+      "text": "Mr Hassan, I wanted to apologise again for this morning. I hope you made your nine o'clock; please, have some of these kuih as a peace offering.",
+      "features": [
+        "apology_opener",
+        "shows_empathy",
+        "natural_idiom"
+      ]
+    }
   }
 }

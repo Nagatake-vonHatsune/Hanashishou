@@ -1532,5 +1532,101 @@
         "offers_options"
       ]
     }
+  },
+  "explain_gadget": {
+    "1": {
+      "text": "Hi! This is a drone. It brings small things to your home.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Hi! It's a small drone that delivers parcels to your balcony.",
+      "features": [
+        "precise_noun",
+        "purpose_clause"
+      ]
+    },
+    "3": {
+      "text": "Hi! It's a delivery drone for small parcels. It drops them right onto your balcony, so you don't have to go down to the guardhouse.",
+      "features": [
+        "precise_noun",
+        "explains_effect"
+      ]
+    },
+    "4": {
+      "text": "Hi there! In a nutshell, it's a delivery drone that drops small parcels straight onto your balcony, so no more trips down to the guardhouse.",
+      "features": [
+        "natural_idiom",
+        "precise_noun",
+        "explains_effect"
+      ]
+    }
+  },
+  "answer_safety": {
+    "1": {
+      "text": "Good question. It flies only over the building. It stops if it sees a person.",
+      "features": [
+        "positive_framing",
+        "adds_detail"
+      ]
+    },
+    "2": {
+      "text": "Good question. It only flies over the building, and it stops if a person is below it.",
+      "features": [
+        "positive_framing",
+        "adds_detail",
+        "condition_clause"
+      ]
+    },
+    "3": {
+      "text": "That's a fair worry. It only flies along a fixed route over the building, and it stops in the air if it senses someone below.",
+      "features": [
+        "shows_empathy",
+        "adds_detail",
+        "condition_clause"
+      ]
+    },
+    "4": {
+      "text": "That's a fair concern. It only follows a fixed route above the building, and if its sensors pick up anyone underneath, it hovers until they've moved.",
+      "features": [
+        "shows_empathy",
+        "phrasal_verb",
+        "condition_clause"
+      ]
+    }
+  },
+  "close_politely": {
+    "1": {
+      "text": "Yes! Here is Jinx's card. Thank you for coming!",
+      "features": [
+        "basic_statement",
+        "appreciation_verb"
+      ]
+    },
+    "2": {
+      "text": "Of course! Here's Jinx's card. Thanks so much for stopping by!",
+      "features": [
+        "positive_agreement",
+        "appreciation_verb",
+        "phrasal_verb"
+      ]
+    },
+    "3": {
+      "text": "Absolutely. Here's Jinx's card. She's the brains behind it, so she can tell you everything. Thanks for stopping by!",
+      "features": [
+        "natural_idiom",
+        "appreciation_verb",
+        "phrasal_verb"
+      ]
+    },
+    "4": {
+      "text": "Absolutely; here's Jinx's card. She's the brains behind the whole thing, so she's the best person to follow up with. Thanks so much for stopping by.",
+      "features": [
+        "natural_idiom",
+        "offers_alternative",
+        "phrasal_verb"
+      ]
+    }
   }
 }

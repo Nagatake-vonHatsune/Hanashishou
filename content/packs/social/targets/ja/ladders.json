@@ -1569,5 +1569,104 @@
         "humble_keigo"
       ]
     }
+  },
+  "explain_gadget": {
+    "1": {
+      "text": "こんにちは！これはドローンです。小さい荷物を家に届けます。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "こんにちは！小さい荷物を、ベランダまで届けてくれるドローンです。",
+      "features": [
+        "precise_noun",
+        "purpose_clause"
+      ]
+    },
+    "3": {
+      "text": "こんにちは！小さな荷物用の配達ドローンです。ベランダに直接届けるので、宅配ボックスまで取りに行かなくていいんです。",
+      "features": [
+        "precise_noun",
+        "explains_effect"
+      ]
+    },
+    "4": {
+      "text": "こんにちは。ひと言で申しますと、小さな荷物をベランダまで直接お届けする配達ドローンです。宅配ボックスまで下りる手間がなくなります。",
+      "features": [
+        "natural_idiom",
+        "precise_noun",
+        "explains_effect",
+        "humble_keigo"
+      ]
+    }
+  },
+  "answer_safety": {
+    "1": {
+      "text": "いい質問ですね。建物の上だけを飛びます。人を見つけたら止まります。",
+      "features": [
+        "positive_framing",
+        "adds_detail"
+      ]
+    },
+    "2": {
+      "text": "いい質問ですね。建物の上しか飛ばないし、下に人がいたら止まるんです。",
+      "features": [
+        "positive_framing",
+        "adds_detail",
+        "condition_clause"
+      ]
+    },
+    "3": {
+      "text": "ごもっともな心配です。決まったルートで建物の上だけを飛んで、下に人を感知すると空中で止まります。",
+      "features": [
+        "shows_empathy",
+        "adds_detail",
+        "condition_clause"
+      ]
+    },
+    "4": {
+      "text": "ごもっともなご懸念です。建物の上空の決まったルートのみを飛行し、センサーが下に人を感知した場合は、その人が離れるまで空中で待機いたします。",
+      "features": [
+        "shows_empathy",
+        "phrasal_verb",
+        "condition_clause",
+        "humble_keigo"
+      ]
+    }
+  },
+  "close_politely": {
+    "1": {
+      "text": "はい！ジンクスの名刺です。来てくれて、ありがとうございます！",
+      "features": [
+        "basic_statement",
+        "appreciation_verb"
+      ]
+    },
+    "2": {
+      "text": "もちろんです！ジンクスの名刺をどうぞ。立ち寄っていただいて、ありがとうございます！",
+      "features": [
+        "positive_agreement",
+        "appreciation_verb",
+        "phrasal_verb"
+      ]
+    },
+    "3": {
+      "text": "ぜひ。こちらがジンクスの名刺です。開発したのは彼女なので、くわしいことは何でも聞いてください。お立ち寄りありがとうございました！",
+      "features": [
+        "natural_idiom",
+        "appreciation_verb",
+        "phrasal_verb"
+      ]
+    },
+    "4": {
+      "text": "もちろんでございます。こちらがジンクスの名刺です。開発の中心は彼女ですので、今後のご連絡は彼女にお願いできれば幸いです。本日はお立ち寄りいただき、ありがとうございました。",
+      "features": [
+        "natural_idiom",
+        "offers_alternative",
+        "phrasal_verb",
+        "humble_keigo"
+      ]
+    }
   }
 }
