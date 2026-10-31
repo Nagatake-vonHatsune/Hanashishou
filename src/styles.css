@@ -538,3 +538,7 @@ ruby rt { font-size: 0.55em; font-weight: 400; color: var(--muted); } ruby { rub
 .tut-icon { font-size: 1.6rem; line-height: 1; }
 .goal { align-self: center; font-size: 0.85rem; background: var(--accent-soft); border-radius: 999px; padding: 4px 12px; text-align: center; }
 .btn.review { border-style: dashed; }
+.lc-overall { display: flex; align-items: center; gap: 10px; }
+.lc-overall .bar-track { flex: 1; }
+.lc-words .chip { font-size: 1rem; padding: 8px 12px; }
+.lc-start-note { border-left: 4px solid var(--accent); }

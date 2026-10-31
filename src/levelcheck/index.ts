@@ -7,7 +7,7 @@
 // level on their own. Passing moves up; failing ends the climb at the last level passed. Failing the starting
 // level steps down to A1 instead. Word-order questions mix in a format that option length cannot give away.
 
-import { CEFR_LEVELS, CHECK_SKILLS, type Band, type CefrLevel, type CheckItem, type CheckSkill } from '../content/types';
+import { CEFR_LEVELS, CHECK_SKILLS, type Band, type CefrLevel, type CheckItem, type CheckSkill, type WarmupWord } from '../content/types';
 
 export const START_LEVEL = 1; // A2
 export const TOP_LEVEL = CEFR_LEVELS.length - 1; // C1
@@ -35,20 +35,40 @@ export interface CheckAnswer {
   sure: boolean; // the student said they knew it (false: guessed or not sure)
 }
 
+/** How long the check is: Quick skips reading; Thorough needs three points to pass a level instead of two. */
+export type CheckLength = 'quick' | 'standard' | 'thorough';
+export const CHECK_LENGTHS: CheckLength[] = ['quick', 'standard', 'thorough'];
+export const LENGTHS: Record<CheckLength, { skills: CheckSkill[]; pass: number }> = {
+  quick: { skills: ['words', 'situations'], pass: 2 },
+  standard: { skills: [...CHECK_SKILLS], pass: 2 },
+  thorough: { skills: [...CHECK_SKILLS], pass: 3 },
+};
+export const MAX_START = 3; // the warm-up can start the climb at most at B2
+
 export interface CheckState {
-  skill: number; // index into CHECK_SKILLS, or CHECK_SKILLS.length when finished
+  skill: number; // index into skills, or skills.length when finished
+  skills: CheckSkill[]; // the skills in this check, in order
+  pass: number; // points needed to pass a level
+  start: number; // the level every skill starts at
+  length: CheckLength;
   progress: Record<CheckSkill, SkillProgress>;
   answers: CheckAnswer[];
 }
 
-const freshSkill = (): SkillProgress => ({ level: START_LEVEL, dir: 'up', right: 0, wrong: 0, passed: -1, done: false });
+const freshSkill = (start: number): SkillProgress => ({ level: start, dir: 'up', right: 0, wrong: 0, passed: -1, done: false });
 
-export function newCheck(): CheckState {
-  return { skill: 0, progress: { words: freshSkill(), reading: freshSkill(), situations: freshSkill() }, answers: [] };
+export function newCheck(opts: { length?: CheckLength; start?: number } = {}): CheckState {
+  const length = opts.length ?? 'standard';
+  const start = Math.max(0, Math.min(MAX_START, opts.start ?? START_LEVEL));
+  return {
+    skill: 0, skills: LENGTHS[length].skills, pass: LENGTHS[length].pass, start, length,
+    progress: { words: freshSkill(start), reading: freshSkill(start), situations: freshSkill(start) },
+    answers: [],
+  };
 }
 
-export const isFinished = (s: CheckState) => s.skill >= CHECK_SKILLS.length;
-export const currentSkill = (s: CheckState): CheckSkill | null => CHECK_SKILLS[s.skill] ?? null;
+export const isFinished = (s: CheckState) => s.skill >= s.skills.length;
+export const currentSkill = (s: CheckState): CheckSkill | null => s.skills[s.skill] ?? null;
 
 /** The next question: one not yet asked, for the current skill at its current level. */
 export function nextItem(s: CheckState, items: CheckItem[], rng = Math.random): CheckItem | null {
@@ -60,9 +80,9 @@ export function nextItem(s: CheckState, items: CheckItem[], rng = Math.random): 
   return pool.length ? pool[Math.floor(rng() * pool.length)] : null;
 }
 
-function step(p: SkillProgress, correct: boolean, sure: boolean): SkillProgress {
+function step(p: SkillProgress, correct: boolean, sure: boolean, pass: number): SkillProgress {
   const n = { ...p, right: p.right + (correct ? (sure ? 1 : GUESS_POINTS) : 0), wrong: p.wrong + (correct ? 0 : 1) };
-  if (n.right >= PASS_RIGHT) {
+  if (n.right >= pass) {
     const passed = Math.max(n.passed, n.level) as LevelIndex;
     if (n.dir === 'up' && n.level < TOP_LEVEL) return { ...n, passed, level: n.level + 1, right: 0, wrong: 0 };
     return { ...n, passed, done: true };
@@ -77,9 +97,10 @@ function step(p: SkillProgress, correct: boolean, sure: boolean): SkillProgress 
 export function answer(s: CheckState, item: CheckItem, correct: boolean, sure = true): CheckState {
   const skill = currentSkill(s);
   if (!skill || item.skill !== skill) return s;
-  const p = step(s.progress[skill], correct, sure);
+  const p = step(s.progress[skill], correct, sure, s.pass);
   const progress = { ...s.progress, [skill]: p };
   return {
+    ...s,
     skill: p.done ? s.skill + 1 : s.skill,
     progress,
     answers: [...s.answers, { id: item.id, skill, level: item.level, correct, sure }],
@@ -94,8 +115,42 @@ export function skipSkill(s: CheckState): CheckState {
   const skill = currentSkill(s);
   if (!skill) return s;
   const p = s.progress[skill];
-  const passed = (p.right >= PASS_RIGHT - GUESS_POINTS ? Math.max(p.passed, p.level) : p.passed) as LevelIndex;
+  const passed = (p.right >= s.pass - GUESS_POINTS ? Math.max(p.passed, p.level) : p.passed) as LevelIndex;
   return { ...s, skill: s.skill + 1, progress: { ...s.progress, [skill]: { ...p, passed, done: true } } };
+}
+
+/** "This is getting too hard": end the current part where it stands (the level being tried is not passed). */
+export function stopSkill(s: CheckState): CheckState {
+  const skill = currentSkill(s);
+  if (!skill) return s;
+  return { ...s, skill: s.skill + 1, progress: { ...s.progress, [skill]: { ...s.progress[skill], done: true } } };
+}
+
+/** Rough share of the check done (0..1), for the progress bar: finished parts, plus how far up the current one is. */
+export function progressOf(s: CheckState): number {
+  if (isFinished(s)) return 1;
+  const span = TOP_LEVEL - s.start + 1;
+  const skill = currentSkill(s)!;
+  const p = s.progress[skill];
+  const within = p.dir === 'down' ? 0.5 : Math.min(0.95, (p.level - s.start + Math.min(1, p.right / s.pass)) / span);
+  return Math.min(0.99, (s.skill + within) / s.skills.length);
+}
+
+/**
+ * Warm-up: from the words and phrases the student says they know, a gentler starting level. A level counts as
+ * known when at least two of its words are ticked; the start is the highest level known in an unbroken run from
+ * A1. Ticking two or more made-up words (over-claiming) lowers the start by one. Never above B2, never below A1.
+ */
+export function warmupStart(words: WarmupWord[], known: Set<string>): { start: number; fakes: number; levels: number } {
+  let levels = 0;
+  for (const level of CEFR_LEVELS) {
+    const real = words.filter((w) => w.level === level);
+    if (!real.length || real.filter((w) => known.has(w.text)).length < Math.min(2, real.length)) break;
+    levels++;
+  }
+  const fakes = words.filter((w) => w.level === null && known.has(w.text)).length;
+  const start = Math.max(0, Math.min(MAX_START, levels - 1 - (fakes >= 2 ? 1 : 0)));
+  return { start, fakes, levels };
 }
 
 /** Is a word-order answer (tiles in the order tapped) one of the accepted sentences? */
@@ -127,7 +182,7 @@ export function lengthBias(items: CheckItem[]) {
 export const MAX_LONGEST_SHARE = 0.3; // the right option may be the longest in at most 30% of questions
 
 export interface CheckOutcome {
-  skills: Record<CheckSkill, LevelIndex>;
+  skills: Partial<Record<CheckSkill, LevelIndex>>; // only the skills in this check
   overall: LevelIndex; // the middle of the three skill levels
   band: Band;
   asked: number;
@@ -142,9 +197,10 @@ export function bandFor(level: LevelIndex): Band {
 }
 
 export function outcome(s: CheckState): CheckOutcome {
-  const skills = Object.fromEntries(CHECK_SKILLS.map((k) => [k, s.progress[k].passed])) as Record<CheckSkill, LevelIndex>;
-  const sorted = CHECK_SKILLS.map((k) => skills[k]).sort((a, b) => a - b);
-  const overall = sorted[Math.floor(sorted.length / 2)];
+  const skills = Object.fromEntries(s.skills.map((k) => [k, s.progress[k].passed])) as Partial<Record<CheckSkill, LevelIndex>>;
+  // the middle skill (of three); with two skills, the lower one, to stay on the safe side
+  const sorted = s.skills.map((k) => s.progress[k].passed).sort((a, b) => a - b);
+  const overall = sorted[Math.floor((sorted.length - 1) / 2)];
   return {
     skills, overall, band: bandFor(overall), asked: s.answers.length,
     correct: s.answers.filter((a) => a.correct).length,

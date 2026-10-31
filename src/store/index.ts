@@ -89,12 +89,14 @@ export interface LevelCheckRecord {
   id: string;
   at: number;
   target: TargetLang;
-  skills: Record<CheckSkill, LevelIndex>;
+  skills: Partial<Record<CheckSkill, LevelIndex>>; // Quick checks leave reading out
   overall: LevelIndex;
   band: Band; // suggested starting band
   asked: number;
   correct: number;
   guessed?: number; // right answers the student said were guesses (absent in older records)
+  length?: 'quick' | 'standard' | 'thorough';
+  start?: number; // the level the climb started at (from the warm-up)
 }
 
 export interface Profile {

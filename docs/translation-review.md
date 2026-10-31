@@ -77,6 +77,29 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `lc.part` | Part {n} of 3 | パート {n}/3 | Part {n}/3 | Bahagian {n} daripada 3 |
 | `lc.question` | Question {n} | 第{n}問 | Question {n} | Soalan {n} |
 | `lc.unsure` | I'm not sure | わからない | I don't know | Saya tidak pasti |
+| `lc.length` | Length | 長さ | Length | Panjang |
+| `lc.length.quick` | Quick | 短め | Short | Ringkas |
+| `lc.length.standard` | Standard | ふつう | Normal | Biasa |
+| `lc.length.thorough` | Thorough | しっかり | Thorough | Teliti |
+| `lc.length.quick.hint` | About 5 minutes. Words and grammar, and everyday situations (no reading). | 約5分。語彙・文法と、日常の場面（読解なし）。 | About 5 minutes. Vocabulary and grammar, and everyday situations (no reading). | Lebih kurang 5 minit. Perkataan dan tatabahasa, dan situasi harian (tiada bacaan). |
+| `lc.length.standard.hint` | About 10 minutes. All three parts. | 約10分。3つのパートすべて。 | About 10 minutes. All three parts. | Lebih kurang 10 minit. Ketiga-tiga bahagian. |
+| `lc.length.thorough.hint` | About 15 minutes. All three parts, with more questions per level for a surer result. | 約15分。3つのパートすべてで、レベルごとの問題が多く、結果がより確かになります。 | About 15 minutes. All three parts, with more questions per level for a more reliable result. | Lebih kurang 15 minit. Ketiga-tiga bahagian, dengan lebih banyak soalan setiap tahap untuk keputusan yang lebih pasti. |
+| `lc.warmup.skip` | Skip the warm-up and start at A2 | ウォームアップをとばして、A2から始める | Skip the warm-up and start from A2 | Langkau memanaskan badan dan mula di A2 |
+| `lc.warmup.title` | Warm-up | ウォームアップ | Warm-up | Memanaskan badan |
+| `lc.warmup.intro` | Tap the verbs and phrases you know: ones you could explain or use in a sentence. This sets a comfortable starting point, so the questions are not too hard too soon. | 知っている動詞やフレーズをタップしてください。意味を説明できたり、文で使えたりするものです。これで、ちょうどいいところから始められるので、いきなり難しくなりすぎません。 | Tap the verbs and phrases you know, ones you can explain or use in a sentence. This lets you start at a comfortable point, so it does not get hard too suddenly. | Ketik kata kerja dan frasa yang anda tahu: yang anda boleh terangkan atau guna dalam ayat. Ini menetapkan titik mula yang selesa, supaya soalan tidak terlalu sukar terlalu awal. |
+| `lc.warmup.honest` | A few of them are made up, so only tap the ones you really know. | いくつかは実在しない言葉です。本当に知っているものだけをタップしてください。 | Some of them are not real words. Tap only the ones you really know. | Beberapa daripadanya rekaan, jadi ketik hanya yang anda betul-betul tahu. |
+| `lc.warmup.verbs` | Verbs | 動詞 | Verbs | Kata kerja |
+| `lc.warmup.phrases` | Phrases | フレーズ | Phrases | Frasa |
+| `lc.warmup.done` | I know these {n}: start the questions | この{n}個を知っています：問題を始める | I know these {n}: start the questions | Saya tahu {n} ini: mula soalan |
+| `lc.warmup.none` | I don't know any yet: start at the beginning | まだどれも知りません：最初から始める | I do not know any yet: start from the beginning | Saya belum tahu satu pun: mula dari awal |
+| `lc.warmup.startAt` | We will start at {level} and go up from there. | {level}から始めて、少しずつ上げていきます。 | We start at {level} and go up gradually. | Kita mula di {level} dan naik dari situ. |
+| `lc.warmup.fakes` | (You tapped {n} made-up word(s), so we started a little lower.) | （実在しない言葉を{n}個選んだので、少し低めから始めます。） | (You chose {n} non-existent words, so we start a little lower.) | (Anda ketik {n} perkataan rekaan, jadi kita mula sedikit rendah.) |
+| `lc.partOf` | Part {n} of {total} | パート{n}／{total} | Part {n} of {total} | Bahagian {n} daripada {total} |
+| `lc.progress` | Level Check progress | レベルチェックの進み具合 | Level Check progress | Kemajuan Semakan Tahap |
+| `lc.progress.pct` | About {n}% done | 約{n}%完了 | About {n}% done | Lebih kurang {n}% siap |
+| `lc.tooHard` | This is getting too hard: finish this part | 難しくなってきた：このパートを終える | It is getting hard: end this part | Ini makin sukar: tamatkan bahagian ini |
+| `lc.tooHard.last` | This is getting too hard: see my result | 難しくなってきた：結果を見る | It is getting hard: see my result | Ini makin sukar: lihat keputusan saya |
+| `lc.notInQuick` | Not in the Quick check | 「短め」では出題なし | Not included in the short check | Tiada dalam semakan Ringkas |
 | `lc.sure.q` | Did you know it, or guess? | わかって選びましたか。それとも、かんですか。 | Did you choose because you knew, or was it a guess? | Anda tahu, atau teka? |
 | `lc.sure.why` | Be honest: a lucky guess counts for half, so your level is your real level. | 正直に答えてください。かんで当たった答えは半分として数えるので、本当のレベルがわかります。 | Please answer honestly. A right guess counts as half, so your real level is found. | Jawab dengan jujur: tekaan yang betul dikira separuh, jadi tahap anda ialah tahap sebenar. |
 | `lc.sure.knew` | I knew it | わかっていた | I knew | Saya tahu |

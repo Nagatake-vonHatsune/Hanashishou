@@ -113,6 +113,12 @@ try {
     const bank = await page.evaluate((t) => fetch(`/content/${t}/levelcheck.json`).then((r) => r.json()), target);
     await page.evaluate(() => (location.hash = '#/check'));
     await page.getByTestId('lc-start').click();
+    // Warm-up: an expert ticks every real word (never the made-up ones); an unsure student ticks none.
+    await page.getByTestId('lc-warmup').waitFor({ timeout: 3000 });
+    if (!taken.has(`lc-warmup-${target}`)) { taken.add(`lc-warmup-${target}`); await shot(`14-levelcheck-warmup-${target}`); }
+    if (mode === 'all') for (const w of bank.warmup.filter((x) => x.level)) await page.getByTestId('lc-word').getByText(w.text, { exact: true }).click();
+    await page.getByTestId('lc-warmup-done').click();
+    if (mode === 'all') await page.getByTestId('lc-start-note').getByText('B2').waitFor({ timeout: 3000 });
     for (let i = 0; i < 80; i++) {
       if (await page.getByTestId('lc-result').isVisible().catch(() => false)) break;
       const q = page.getByTestId('lc-question');
@@ -245,6 +251,17 @@ try {
   }
   const low = await runCheck('en', 'unsure');
   if (!/below A1/.test(low)) throw new Error(`level check: unsure run gave "${low}"`);
+  // Quick check, skipping the warm-up, stopping each part with "too hard": two parts, no reading, a result.
+  await page.evaluate(() => (location.hash = '#/check'));
+  await page.getByTestId('lc-length-quick').click();
+  await page.getByTestId('lc-skip-warmup').click();
+  await page.getByTestId('lc-progress').waitFor({ timeout: 3000 });
+  await shot('15-levelcheck-progress');
+  await page.getByTestId('lc-too-hard').click();
+  await page.getByTestId('lc-too-hard').click();
+  await page.getByTestId('lc-result').getByText('Not in the Quick check').waitFor({ timeout: 3000 });
+  console.log('  ✓ level check: warm-up sets the start, Quick length, progress bar and "too hard" all work');
+  // stopping every part at the start also places the student below A1, so the apply step below uses this result
   await page.getByTestId('lc-apply').click();
   await page.evaluate(() => (location.hash = '#/'));
   await page.getByTestId('home-levelcheck').filter({ hasText: 'below A1' }).waitFor({ timeout: 5000 });

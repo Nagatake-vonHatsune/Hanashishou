@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import fs from 'node:fs';
-import { answer, isFinished, lengthBias, MAX_LONGEST_SHARE, newCheck, nextItem, orderCorrect, orderTiles, outcome, shuffleOptions, skipSkill, type CheckState } from '../../src/levelcheck';
+import { answer, currentSkill, isFinished, lengthBias, MAX_LONGEST_SHARE, MAX_START, newCheck, nextItem, orderCorrect, orderTiles, outcome, progressOf, shuffleOptions, skipSkill, stopSkill, warmupStart, type CheckState } from '../../src/levelcheck';
 import { CEFR_LEVELS, CHECK_SKILLS, type CheckBank, type CheckItem } from '../../src/content/types';
 
 const banks = Object.fromEntries(['en', 'ja', 'ms'].map((t) => [t, JSON.parse(fs.readFileSync(`content/levelcheck/${t}.json`, 'utf8')) as CheckBank]));
@@ -115,5 +115,59 @@ describe('level check: guessing and word order', () => {
       expect(b.longest / b.total, t).toBeLessThanOrEqual(MAX_LONGEST_SHARE);
       expect(b.shortest / b.total, t).toBeLessThanOrEqual(MAX_LONGEST_SHARE);
     }
+  });
+});
+
+describe('level check: length, warm-up and a gentler climb', () => {
+  const items = banks.en.items;
+  const warm = banks.en.warmup!;
+  const real = (upTo: number) => new Set(warm.filter((w) => w.level && CEFR_LEVELS.indexOf(w.level) <= upTo).map((w) => w.text));
+  const fakes = warm.filter((w) => w.level === null).map((w) => w.text);
+
+  it('starts beginners at A1, and never above B2', () => {
+    expect(warmupStart(warm, new Set()).start).toBe(0);
+    expect(warmupStart(warm, real(0)).start).toBe(0); // knows A1 words: test A1 first
+    expect(warmupStart(warm, real(2)).start).toBe(2); // up to B1: start at B1
+    expect(warmupStart(warm, real(4)).start).toBe(MAX_START);
+  });
+  it('lowers the start when made-up words are ticked', () => {
+    const claimed = new Set([...real(2), ...fakes.slice(0, 2)]);
+    const w = warmupStart(warm, claimed);
+    expect(w.fakes).toBe(2);
+    expect(w.start).toBe(1);
+  });
+  it('needs an unbroken run of known levels', () => {
+    const gap = new Set([...real(0), ...warm.filter((w) => w.level === 'B2').map((w) => w.text)]);
+    expect(warmupStart(warm, gap).start).toBe(0);
+  });
+  it('Quick leaves out reading and takes the lower of two skills', () => {
+    let s = newCheck({ length: 'quick' });
+    for (let n = 0; !isFinished(s); n++) {
+      const item = nextItem(s, items, () => 0)!;
+      s = answer(s, item, item.skill === 'words');
+    }
+    const o = outcome(s);
+    expect(o.skills.reading).toBeUndefined();
+    expect(o.skills.words).toBe(4);
+    expect(o.overall).toBe(o.skills.situations);
+  });
+  it('Thorough needs three points to pass a level', () => {
+    let s = newCheck({ length: 'thorough' });
+    const a2 = items.filter((i) => i.skill === 'words' && i.level === 'A2');
+    s = answer(s, a2[0], true);
+    s = answer(s, a2[1], true);
+    expect(s.progress.words.passed).toBe(-1);
+    s = answer(s, a2[2], true);
+    expect(s.progress.words.passed).toBe(1);
+  });
+  it('"too hard" ends the part where it stands, and the progress bar only moves forward', () => {
+    let s = newCheck({ start: 2 });
+    const before = progressOf(s);
+    s = answer(s, items.find((i) => i.skill === 'words' && i.level === 'B1')!, true);
+    expect(progressOf(s)).toBeGreaterThan(before);
+    s = stopSkill(s);
+    expect(currentSkill(s)).toBe('reading');
+    expect(s.progress.words.passed).toBe(-1);
+    expect(progressOf(s)).toBeGreaterThanOrEqual(1 / 3);
   });
 });

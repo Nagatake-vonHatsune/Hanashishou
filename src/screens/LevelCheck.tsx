@@ -10,9 +10,10 @@ import { say } from '../app/say';
 import { initialLevel } from '../level';
 import { canListen, currentTarget, update, type LevelCheckRecord } from '../store';
 import {
-  answer, currentSkill, isFinished, levelName, newCheck, nextItem, orderCorrect, orderTiles, outcome, shuffleOptions, skipSkill, type CheckState, type LevelIndex,
+  answer, CHECK_LENGTHS, currentSkill, isFinished, LENGTHS, levelName, newCheck, nextItem, orderCorrect, orderTiles, outcome, progressOf, shuffleOptions, skipSkill,
+  START_LEVEL, stopSkill, warmupStart, type CheckLength, type CheckState, type LevelIndex,
 } from '../levelcheck';
-import { CEFR_LEVELS, CHECK_SKILLS, type Band, type CheckItem } from '../content/types';
+import { CEFR_LEVELS, CHECK_SKILLS, type Band, type CheckItem, type WarmupWord } from '../content/types';
 import { FeedbackSheet, feedbackContext } from '../feedback/FeedbackSheet';
 
 export function LevelCheck({ resultId }: { resultId?: string }) {
@@ -37,10 +38,21 @@ function CheckRun() {
   const [item, setItem] = useState<CheckItem | null>(null);
   const [feedback, setFeedback] = useState(false);
   const [pending, setPending] = useState<boolean | null>(null); // answered right/wrong; waiting for "knew it / guessed"
+  const [warmup, setWarmup] = useState<WarmupWord[]>([]);
+  const [length, setLength] = useState<CheckLength>('standard');
+  const [phase, setPhase] = useState<'intro' | 'warmup'>('intro');
+  const [startNote, setStartNote] = useState<{ start: number; fakes: number } | null>(null);
   const target = currentTarget();
   useEffect(() => {
-    void loadCheckBank(target).then((b) => setItems(b.items));
+    void loadCheckBank(target).then((b) => {
+      setItems(b.items);
+      setWarmup(b.warmup ?? []);
+    });
   }, [target]);
+  const begin = (start: number, fakes = 0) => {
+    setStartNote({ start, fakes });
+    advance(newCheck({ length, start }));
+  };
 
   const shuffled = useMemo(() => (item ? shuffleOptions(item) : null), [item]);
   const tiles = useMemo(() => (item?.kind === 'order' ? orderTiles(item) : []), [item]);
@@ -54,7 +66,7 @@ function CheckRun() {
     }
     if (isFinished(next)) {
       const o = outcome(next);
-      const rec: LevelCheckRecord = { id: `lc-${Date.now().toString(36)}`, at: Date.now(), target, ...o };
+      const rec: LevelCheckRecord = { id: `lc-${Date.now().toString(36)}`, at: Date.now(), target, ...o, length: next.length, start: next.start };
       update('levelChecks', (list) => [...(list ?? []), rec].slice(-50));
       location.hash = href.check({ resultId: rec.id });
       return;
@@ -66,6 +78,10 @@ function CheckRun() {
 
   if (!items) return <div class="screen center">{t('common.loading')}</div>;
 
+  if ((!state || !item || !shuffled) && phase === 'warmup') {
+    return <Warmup words={warmup} lang={target} onDone={(known) => { const w = warmupStart(warmup, known); begin(w.start, w.fakes); }} />;
+  }
+
   if (!state || !item || !shuffled) {
     return (
       <div class="screen level-check">
@@ -76,7 +92,7 @@ function CheckRun() {
         <Mascot line={t('lc.mascot.intro')} />
         <p>{t('lc.intro')}</p>
         <ol class="lc-parts">
-          {CHECK_SKILLS.map((k) => (
+          {LENGTHS[length].skills.map((k) => (
             <li key={k}>
               <strong>{t(`lc.skill.${k}`)}</strong>
               <span class="muted small"> · {t(`lc.skill.${k}.hint`)}</span>
@@ -84,15 +100,30 @@ function CheckRun() {
           ))}
         </ol>
         <p class="muted small">{t('lc.intro.unsure')}</p>
-        <button type="button" class="btn primary wide" data-testid="lc-start" onClick={() => advance(newCheck())}>
+        <div class="option-row" data-option="lc-length">
+          <div class="option-label">{t('lc.length')}</div>
+          <div class="segmented">
+            {CHECK_LENGTHS.map((l) => (
+              <button key={l} type="button" class={`btn small${length === l ? ' primary' : ''}`} aria-pressed={length === l} data-testid={`lc-length-${l}`} onClick={() => setLength(l)}>
+                {t(`lc.length.${l}`)}
+              </button>
+            ))}
+          </div>
+          <p class="muted small">{t(`lc.length.${length}.hint`)}</p>
+        </div>
+        <button type="button" class="btn primary wide" data-testid="lc-start" onClick={() => (warmup.length ? setPhase('warmup') : begin(START_LEVEL))}>
           ▶ {t('lc.start')}
         </button>
+        {warmup.length > 0 && (
+          <button type="button" class="link-btn small muted" data-testid="lc-skip-warmup" onClick={() => begin(START_LEVEL)}>{t('lc.warmup.skip')}</button>
+        )}
       </div>
     );
   }
 
   const skill = currentSkill(state)!;
-  const part = CHECK_SKILLS.indexOf(skill) + 1;
+  const part = state.skill + 1;
+  const pct = Math.round(progressOf(state) * 100);
   const done = state.answers.filter((a) => a.skill === skill).length;
   // Picking an answer asks how sure the student is; "Not sure" counts as wrong straight away.
   const choose = (i: number | null) => (i === null ? advance(answer(state, item, false, false)) : setPending(i === shuffled.answer));
@@ -104,12 +135,22 @@ function CheckRun() {
         <a class="icon-btn" href={href.home()} aria-label={t('common.home')}>←</a>
         <div>
           <h1>{t(`lc.skill.${skill}`)}</h1>
-          <div class="muted small">{t('lc.part', { n: part })} · {t('lc.question', { n: done + 1 })}</div>
+          <div class="muted small">{t('lc.partOf', { n: part, total: state.skills.length })} · {t('lc.question', { n: done + 1 })} · {CEFR_LEVELS[state.progress[skill].level]}</div>
         </div>
       </header>
-      <div class="lc-progress" aria-hidden="true">
-        {CHECK_SKILLS.map((k, i) => <span key={k} class={i + 1 < part ? 'done' : i + 1 === part ? 'now' : ''} />)}
+      <div class="lc-overall" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={pct} aria-label={t('lc.progress')} data-testid="lc-progress">
+        <span class="bar-track"><span class="bar-fill" style={{ width: `${pct}%` }} /></span>
+        <span class="muted small">{t('lc.progress.pct', { n: pct })}</span>
       </div>
+      <div class="lc-progress" aria-hidden="true">
+        {state.skills.map((k, i) => <span key={k} class={i + 1 < part ? 'done' : i + 1 === part ? 'now' : ''} />)}
+      </div>
+      {startNote && state.answers.length === 0 && (
+        <p class="card lc-start-note" data-testid="lc-start-note">
+          🦁 {t('lc.warmup.startAt', { level: CEFR_LEVELS[startNote.start] })}
+          {startNote.fakes > 0 && <span class="muted small"> {t('lc.warmup.fakes', { n: startNote.fakes })}</span>}
+        </p>
+      )}
       {item.kind !== 'order' && <p class="muted small">{t(`lc.skill.${skill}.hint`)}</p>}
       <div class="lc-question" lang={target} data-testid="lc-question" data-level={item.level}>
         {item.passage && <div class="lc-passage">{item.passage}</div>}
@@ -142,6 +183,11 @@ function CheckRun() {
           <button type="button" class="btn ghost wide" data-testid="lc-unsure" onClick={() => choose(null)}>🤔 {t('lc.unsure')}</button>
         </div>
       )}
+      {pending === null && (
+        <button type="button" class="link-btn small" data-testid="lc-too-hard" onClick={() => advance(stopSkill(state))}>
+          🛑 {state.skill + 1 < state.skills.length ? t('lc.tooHard') : t('lc.tooHard.last')}
+        </button>
+      )}
       <button type="button" class="link-btn small muted" onClick={() => setFeedback(true)}>💬 {t('fb.question')}</button>
       {feedback && (
         <FeedbackSheet
@@ -153,6 +199,46 @@ function CheckRun() {
     </div>
   );
 }
+
+/** Warm-up: tap the verbs and phrases you know. A few are made up, to keep everyone honest. */
+function Warmup({ words, lang, onDone }: { words: WarmupWord[]; lang: string; onDone: (known: Set<string>) => void }) {
+  const [known, setKnown] = useState<Set<string>>(new Set());
+  // a stable mixed order, so levels are not in a row
+  const order = useMemo(() => [...words].sort((a, b) => hash(a.text) - hash(b.text)), [words]);
+  const toggle = (w: string) => {
+    const next = new Set(known);
+    if (next.has(w)) next.delete(w);
+    else next.add(w);
+    setKnown(next);
+  };
+  return (
+    <div class="screen level-check" data-testid="lc-warmup">
+      <header class="screen-head">
+        <a class="icon-btn" href={href.home()} aria-label={t('common.home')}>←</a>
+        <h1>👋 {t('lc.warmup.title')}</h1>
+      </header>
+      <p>{t('lc.warmup.intro')}</p>
+      <p class="muted small">{t('lc.warmup.honest')}</p>
+      {(['verb', 'phrase'] as const).map((kind) => (
+        <section key={kind}>
+          <h2 class="small">{t(`lc.warmup.${kind}s`)}</h2>
+          <div class="chips lc-words" lang={lang}>
+            {order.filter((w) => w.kind === kind).map((w) => (
+              <button key={w.text} type="button" class={`chip${known.has(w.text) ? ' on' : ''}`} aria-pressed={known.has(w.text)} data-testid="lc-word" onClick={() => toggle(w.text)}>
+                {known.has(w.text) ? '✓ ' : ''}{w.text}
+              </button>
+            ))}
+          </div>
+        </section>
+      ))}
+      <button type="button" class="btn primary wide" data-testid="lc-warmup-done" onClick={() => onDone(known)}>
+        ▶ {known.size ? t('lc.warmup.done', { n: known.size }) : t('lc.warmup.none')}
+      </button>
+    </div>
+  );
+}
+
+const hash = (s: string) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 1000003, 7);
 
 /** Word-order question: tap the tiles in order; tap a placed tile to take it back. */
 function OrderQuestion({ tiles, lang, onDone, onUnsure }: { tiles: string[]; lang: string; onDone: (placed: string[]) => void; onUnsure: () => void }) {
@@ -220,9 +306,13 @@ function CheckResult({ record }: { record: LevelCheckRecord }) {
             {CHECK_SKILLS.map((k) => (
               <li key={k}>
                 <span class="lc-skill-name">{t(`lc.skill.${k}`)}</span>
-                <span class="lc-scale" aria-label={levelLabel(record.skills[k])}>
-                  {CEFR_LEVELS.map((l, i) => <span key={l} class={i <= record.skills[k] ? 'on' : ''}>{l}</span>)}
-                </span>
+                {record.skills[k] === undefined ? (
+                  <span class="muted small">{t('lc.notInQuick')}</span>
+                ) : (
+                  <span class="lc-scale" aria-label={levelLabel(record.skills[k]!)}>
+                    {CEFR_LEVELS.map((l, i) => <span key={l} class={i <= record.skills[k]! ? 'on' : ''}>{l}</span>)}
+                  </span>
+                )}
               </li>
             ))}
           </ul>

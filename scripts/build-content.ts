@@ -381,6 +381,11 @@ for (const target of TARGETS) {
         const n = bank.items.filter((i) => i.skill === skill && i.level === level).length;
         if (n < 4) err(`levelcheck/${target}.json`, `${skill} ${level}: ${n} question(s), needs at least 4 (guesses score half, so a level can take four)`);
       }
+    // Warm-up: at least two real words per level (verbs and phrases) and a few made-up ones to catch over-claiming.
+    const warm = bank.warmup ?? [];
+    for (const level of CEFR_LEVELS) if (warm.filter((w) => w.level === level).length < 2) err(`levelcheck/${target}.json`, `warmup ${level}: needs at least 2 words`);
+    if (warm.filter((w) => w.level === null).length < 3) err(`levelcheck/${target}.json`, 'warmup: needs at least 3 made-up words');
+    if (new Set(warm.map((w) => w.text)).size !== warm.length) err(`levelcheck/${target}.json`, 'warmup: duplicate words');
     // Test-wise guessing: the right option must not usually be the longest (chance is about 1 in 4).
     const bias = lengthBias(bank.items);
     if (bias.longest / bias.total > MAX_LONGEST_SHARE) err(`levelcheck/${target}.json`, `the right option is the longest in ${bias.longest} of ${bias.total} questions; lengthen distractors (max ${MAX_LONGEST_SHARE * 100}%)`);

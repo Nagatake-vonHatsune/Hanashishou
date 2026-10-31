@@ -145,8 +145,16 @@ export interface CheckItem {
   order?: string[]; // order: accepted sentences, tiles separated by spaces (the first sets the tiles)
 }
 
+/** Warm-up word for the Level Check: a verb or short phrase at a CEFR level, or a made-up word (level null). */
+export interface WarmupWord {
+  text: string;
+  level: CefrLevel | null; // null: made up, to catch over-claiming
+  kind: 'verb' | 'phrase';
+}
+
 export interface CheckBank {
   items: CheckItem[];
+  warmup?: WarmupWord[];
 }
 
 // ---------- Buy time (content/buytime/<target>.json) ----------
