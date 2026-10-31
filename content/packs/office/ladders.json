@@ -585,5 +585,98 @@
         "phrasal_verb"
       ]
     }
+  },
+  "give_update": {
+    "1": {
+      "text": "The survey is finished. Now I check the answers. The report is ready on Friday.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "We finished the survey last week. Now I'm looking at the answers, and the report will be ready on Friday.",
+      "features": [
+        "linked_clauses",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "We closed the survey on Friday. I'm analysing the responses now, and the report's on track for this Friday.",
+      "features": [
+        "linked_clauses",
+        "natural_idiom",
+        "specifies_time"
+      ]
+    },
+    "4": {
+      "text": "Quick update: the survey closed on Friday, I'm working through the responses now, and the report's on track for this Friday.",
+      "features": [
+        "full_summary",
+        "natural_idiom",
+        "phrasal_verb"
+      ]
+    }
+  },
+  "admit_check": {
+    "1": {
+      "text": "Sorry, I don't know now. I will check and tell you today.",
+      "features": [
+        "admits_missing",
+        "offers_own_action"
+      ]
+    },
+    "2": {
+      "text": "I'm not sure right now. I'll check and send it to you after the meeting.",
+      "features": [
+        "admits_missing",
+        "offers_own_action",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "I don't have the exact figure with me, but I'll check and email it to you right after this.",
+      "features": [
+        "admits_missing",
+        "precise_noun",
+        "offers_own_action"
+      ]
+    },
+    "4": {
+      "text": "I don't want to give you the wrong number off the top of my head, so let me check and email it over straight after this.",
+      "features": [
+        "face_saving",
+        "natural_idiom",
+        "offers_own_action"
+      ]
+    }
+  },
+  "close_loop": {
+    "1": {
+      "text": "I sent the number to Mr Lim. Thank you, Priya.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "I've just emailed Mr Lim the number, so he has it now. Thanks, Priya.",
+      "features": [
+        "explains_effect"
+      ]
+    },
+    "3": {
+      "text": "I've just sent Mr Lim the response rate, and copied you in, so we're all on the same page.",
+      "features": [
+        "adds_detail",
+        "natural_idiom"
+      ]
+    },
+    "4": {
+      "text": "I've just sent the figure over to Mr Lim and copied you in, so we're all on the same page before Friday.",
+      "features": [
+        "phrasal_verb",
+        "adds_detail",
+        "natural_idiom"
+      ]
+    }
   }
 }

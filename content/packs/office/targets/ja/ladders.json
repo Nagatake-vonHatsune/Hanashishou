@@ -602,5 +602,101 @@
         "humble_keigo"
       ]
     }
+  },
+  "give_update": {
+    "1": {
+      "text": "アンケートは終わりました。今、答えを見ています。報告書は金曜日にできます。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "アンケートは先週終わりました。今は回答を見ていて、報告書は金曜日にできる予定です。",
+      "features": [
+        "linked_clauses",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "アンケートは金曜日に締め切りました。現在は回答を分析していて、報告書は予定どおり今週の金曜日に提出できる見込みです。",
+      "features": [
+        "linked_clauses",
+        "natural_idiom",
+        "specifies_time"
+      ]
+    },
+    "4": {
+      "text": "簡単にご報告いたします。アンケートは金曜日に締め切り、現在は回答の分析を進めております。報告書は予定どおり、今週金曜日に提出いたします。",
+      "features": [
+        "full_summary",
+        "natural_idiom",
+        "phrasal_verb",
+        "humble_keigo"
+      ]
+    }
+  },
+  "admit_check": {
+    "1": {
+      "text": "すみません、今はわかりません。確認して、今日お知らせします。",
+      "features": [
+        "admits_missing",
+        "offers_own_action"
+      ]
+    },
+    "2": {
+      "text": "すみません、今すぐにはわからないので、確認して、会議のあとにお送りします。",
+      "features": [
+        "admits_missing",
+        "offers_own_action",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "正確な数字が手元にないので、確認して、このあとすぐメールでお送りします。",
+      "features": [
+        "admits_missing",
+        "precise_noun",
+        "offers_own_action"
+      ]
+    },
+    "4": {
+      "text": "うろ覚えで不正確な数字をお伝えするのは避けたいので、確認のうえ、会議後すぐにメールでご報告いたします。",
+      "features": [
+        "face_saving",
+        "natural_idiom",
+        "offers_own_action",
+        "humble_keigo"
+      ]
+    }
+  },
+  "close_loop": {
+    "1": {
+      "text": "林課長に数字を送りました。ありがとうございます、佐々木さん。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "林課長には、さっき数字をメールしたので、もう届いていると思います。ありがとうございます。",
+      "features": [
+        "explains_effect"
+      ]
+    },
+    "3": {
+      "text": "先ほど林課長に回答率をお送りして、佐々木さんにもCCを入れておきました。これで情報がそろいますね。",
+      "features": [
+        "adds_detail",
+        "natural_idiom"
+      ]
+    },
+    "4": {
+      "text": "先ほど林課長に数字をお送りし、佐々木さんもCCに入れておきました。金曜日の前に、皆さんと認識をそろえておければと思います。",
+      "features": [
+        "phrasal_verb",
+        "adds_detail",
+        "natural_idiom",
+        "humble_keigo"
+      ]
+    }
   }
 }

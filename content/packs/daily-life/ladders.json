@@ -761,5 +761,102 @@
         "indirect_request"
       ]
     }
+  },
+  "say_allergy": {
+    "1": {
+      "text": "Yes. I can't eat peanuts. Which food has no peanuts?",
+      "features": [
+        "basic_statement",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Yes, but I'm allergic to peanuts. Which dishes don't have any?",
+      "features": [
+        "contrast",
+        "precise_noun"
+      ]
+    },
+    "3": {
+      "text": "Before I order, I should mention I'm allergic to peanuts. Which dishes are safe for me?",
+      "features": [
+        "polite_opener",
+        "precise_noun",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "Before I order, I should let you know I have a peanut allergy, quite a serious one. Which dishes would be safe?",
+      "features": [
+        "polite_opener",
+        "intensifier",
+        "indirect_request"
+      ]
+    }
+  },
+  "insist_allergy": {
+    "1": {
+      "text": "Sorry, a little is not OK for me. I'll have the pineapple fried rice.",
+      "features": [
+        "apology_opener",
+        "offers_alternative"
+      ]
+    },
+    "2": {
+      "text": "Sorry, even a little is dangerous for me. I'll have the pineapple fried rice, please.",
+      "features": [
+        "apology_opener",
+        "intensifier",
+        "offers_alternative"
+      ]
+    },
+    "3": {
+      "text": "Thanks, but even a tiny amount can make me really ill. I'll go for the pineapple fried rice, with no peanuts at all.",
+      "features": [
+        "appreciation_verb",
+        "explains_effect",
+        "offers_alternative"
+      ]
+    },
+    "4": {
+      "text": "I appreciate it, but it's a proper allergy; even a trace could put me in hospital. The pineapple fried rice, please, and could you tell the kitchen?",
+      "features": [
+        "appreciation_verb",
+        "natural_idiom",
+        "explains_effect",
+        "direct_request"
+      ]
+    }
+  },
+  "send_back": {
+    "1": {
+      "text": "Excuse me. This has peanuts. I can't eat it.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Excuse me, sorry, but there are peanuts on this. I told you about my allergy.",
+      "features": [
+        "apology_opener",
+        "reason_phrase"
+      ]
+    },
+    "3": {
+      "text": "Sorry to bother you, but there are crushed peanuts on top of this, and I mentioned my allergy.",
+      "features": [
+        "apology_opener",
+        "precise_detail",
+        "reason_phrase"
+      ]
+    },
+    "4": {
+      "text": "Sorry to be a pain, but this has crushed peanuts sprinkled on top, and I did mention my allergy when I ordered.",
+      "features": [
+        "natural_idiom",
+        "precise_detail",
+        "reason_phrase"
+      ]
+    }
   }
 }

@@ -796,5 +796,108 @@
         "affixed_verbs"
       ]
     }
+  },
+  "say_allergy": {
+    "1": {
+      "text": "Ya. Saya tak boleh makan kacang. Makanan mana yang tiada kacang?",
+      "features": [
+        "basic_statement",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Ya, tapi saya alah kacang tanah. Hidangan mana yang tiada kacang?",
+      "features": [
+        "contrast",
+        "precise_noun"
+      ]
+    },
+    "3": {
+      "text": "Sebelum saya pesan, saya nak beritahu saya alah kepada kacang tanah. Hidangan mana yang selamat untuk saya?",
+      "features": [
+        "polite_opener",
+        "precise_noun",
+        "possibility_question",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Sebelum saya membuat pesanan, saya ingin memaklumkan bahawa saya mempunyai alahan kacang tanah yang agak serius. Hidangan manakah yang selamat?",
+      "features": [
+        "polite_opener",
+        "intensifier",
+        "indirect_request",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "insist_allergy": {
+    "1": {
+      "text": "Maaf, sikit pun tak boleh untuk saya. Saya ambil nasi goreng nanas.",
+      "features": [
+        "apology_opener",
+        "offers_alternative"
+      ]
+    },
+    "2": {
+      "text": "Maaf, sikit pun bahaya untuk saya. Saya nak nasi goreng nanas, ya.",
+      "features": [
+        "apology_opener",
+        "intensifier",
+        "offers_alternative"
+      ]
+    },
+    "3": {
+      "text": "Terima kasih, tapi sedikit pun boleh buat saya sakit teruk. Saya ambil nasi goreng nanas, tanpa kacang langsung.",
+      "features": [
+        "appreciation_verb",
+        "explains_effect",
+        "offers_alternative",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Terima kasih, tetapi ini alahan yang sebenar; sedikit sahaja pun boleh menyebabkan saya dimasukkan ke hospital. Nasi goreng nanas, ya, dan tolong maklumkan kepada dapur.",
+      "features": [
+        "appreciation_verb",
+        "natural_idiom",
+        "explains_effect",
+        "direct_request",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "send_back": {
+    "1": {
+      "text": "Maaf. Ini ada kacang. Saya tak boleh makan.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Maaf, tapi ada kacang di atas ini. Saya sudah cakap pasal alahan saya.",
+      "features": [
+        "apology_opener",
+        "reason_phrase"
+      ]
+    },
+    "3": {
+      "text": "Maaf mengganggu, tapi ada kacang tumbuk di atas nasi ini, dan saya sudah beritahu tentang alahan saya.",
+      "features": [
+        "apology_opener",
+        "precise_detail",
+        "reason_phrase",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Maaf menyusahkan, tetapi ada kacang tumbuk ditabur di atasnya, sedangkan saya sudah memaklumkan tentang alahan saya semasa membuat pesanan.",
+      "features": [
+        "natural_idiom",
+        "precise_detail",
+        "reason_phrase",
+        "affixed_verbs"
+      ]
+    }
   }
 }

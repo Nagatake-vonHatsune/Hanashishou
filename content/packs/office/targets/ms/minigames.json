@@ -184,5 +184,30 @@
       "malam",
       "saya"
     ]
+  },
+  "followup_email": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Susulan mesyuarat pagi tadi,",
+        "role": "opener"
+      },
+      {
+        "text": "kadar maklum balas ialah 64%.",
+        "role": "detail"
+      },
+      {
+        "text": "Laporan penuh akan siap pada hari Jumaat.",
+        "role": "time"
+      },
+      {
+        "text": "Beritahu saya jika perlukan apa-apa lagi.",
+        "role": "check"
+      }
+    ],
+    "distractors": [
+      "Saya teka 90%.",
+      "Tak pasti, maaf."
+    ]
   }
 }

@@ -5,7 +5,7 @@ import { describe, expect, it, beforeAll } from 'vitest';
 import { execSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
-import { StoryRunner } from '../../src/engine/runner';
+import { StoryRunner, type StepResult } from '../../src/engine/runner';
 import { TagSet } from '../../src/engine/tags';
 import uiEn from '../../content/lang/en/ui.json';
 import { OPTION_VALUES } from '../../src/app/options';
@@ -41,23 +41,22 @@ describe('content', () => {
           for (const band of [1, 2, 3, 4] as Band[]) {
             const seenChoices = new Set<string>();
             // Depth-first over choice paths (paths capped so loops terminate; sticky good choices must exist).
-            const explore = (path: number[], depth: number): void => {
-              const r = new StoryRunner(json);
-              r.startScene(scene.id, band);
-              let step = r.step();
-              for (const i of path) {
-                r.choose(step.choices[i].index);
-                step = r.step();
-              }
+            // One runner per scene and band: each branch point is saved and restored rather than replayed.
+            const r = new StoryRunner(json);
+            r.startScene(scene.id, band);
+            const explore = (step: StepResult, depth: number): void => {
               if (step.ended) return;
               expect(step.choices.length, `${target} ${ep.story}/${scene.id} band ${band}: no choices`).toBeGreaterThan(0);
               expect(depth, `${target} ${ep.story}/${scene.id} band ${band}: loop never exits`).toBeLessThan(12);
-              step.choices.forEach((c, i) => {
+              const saved = r.saveState();
+              for (const c of step.choices) {
                 seenChoices.add(c.text);
-                explore([...path, i], depth + 1);
-              });
+                r.loadState(saved);
+                r.choose(c.index);
+                explore(r.step(), depth + 1);
+              }
             };
-            explore([], 0);
+            explore(r.step(), 0);
             expect(seenChoices.size).toBeGreaterThan(0);
           }
         }

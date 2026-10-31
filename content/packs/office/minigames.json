@@ -184,5 +184,30 @@
       "dinner",
       "want"
     ]
+  },
+  "followup_email": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Following up on this morning,",
+        "role": "opener"
+      },
+      {
+        "text": "the response rate is 64%.",
+        "role": "detail"
+      },
+      {
+        "text": "The full report will be ready on Friday.",
+        "role": "time"
+      },
+      {
+        "text": "Let me know if you need anything else.",
+        "role": "check"
+      }
+    ],
+    "distractors": [
+      "I guessed 90%.",
+      "Not sure, sorry."
+    ]
   }
 }

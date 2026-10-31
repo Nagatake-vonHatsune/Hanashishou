@@ -184,5 +184,30 @@
       "夜",
       "行きます"
     ]
+  },
+  "followup_email": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "先ほどの朝会の件ですが、",
+        "role": "opener"
+      },
+      {
+        "text": "回答率は64%でした。",
+        "role": "detail"
+      },
+      {
+        "text": "報告書は金曜日に提出いたします。",
+        "role": "time"
+      },
+      {
+        "text": "ほかに必要なものがあれば、お知らせください。",
+        "role": "check"
+      }
+    ],
+    "distractors": [
+      "たぶん90%です。",
+      "よくわかりません。"
+    ]
   }
 }

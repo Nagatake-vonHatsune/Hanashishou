@@ -1344,5 +1344,96 @@
         "conditional_softener"
       ]
     }
+  },
+  "raise_money": {
+    "1": {
+      "text": "Wow, nice! By the way, the concert ticket money...",
+      "features": [
+        "positive_framing",
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Wow, it's really nice! Oh, by the way, about the concert tickets...",
+      "features": [
+        "positive_framing",
+        "natural_idiom"
+      ]
+    },
+    "3": {
+      "text": "It's gorgeous! Oh, that reminds me, I meant to ask about the concert tickets.",
+      "features": [
+        "specific_praise",
+        "natural_idiom"
+      ]
+    },
+    "4": {
+      "text": "That camera's incredible! Oh, speaking of money well spent, I meant to ask you about the concert tickets.",
+      "features": [
+        "specific_praise",
+        "natural_idiom",
+        "face_saving"
+      ]
+    }
+  },
+  "ask_date": {
+    "1": {
+      "text": "Thanks. Can you pay this Friday?",
+      "features": [
+        "specifies_time"
+      ]
+    },
+    "2": {
+      "text": "Thanks! Could you pay me back by Friday? I need it for rent.",
+      "features": [
+        "specifies_time",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "No worries, but would Friday work? It's just that my rent is due next week.",
+      "features": [
+        "reassurance",
+        "possibility_question",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "No rush at all, it's just that rent's due next week. Would you be able to sort it out by Friday?",
+      "features": [
+        "reassurance",
+        "gives_reason",
+        "phrasal_verb"
+      ]
+    }
+  },
+  "thank_friend": {
+    "1": {
+      "text": "Got it, thank you! See you next week.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Got it, thanks Aisyah! That really helps with my rent.",
+      "features": [
+        "explains_effect"
+      ]
+    },
+    "3": {
+      "text": "Got it, thanks! Honestly, that's a big help this month. Next coffee's on me.",
+      "features": [
+        "explains_effect",
+        "offers_own_action"
+      ]
+    },
+    "4": {
+      "text": "All received, thanks! That's taken a weight off my mind this month. Next round of coffee's on me.",
+      "features": [
+        "natural_idiom",
+        "explains_effect",
+        "offers_own_action"
+      ]
+    }
   }
 }

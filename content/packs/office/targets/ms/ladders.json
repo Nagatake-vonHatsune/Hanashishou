@@ -615,5 +615,104 @@
         "affixed_verbs"
       ]
     }
+  },
+  "give_update": {
+    "1": {
+      "text": "Tinjauan sudah habis. Sekarang saya semak jawapan. Laporan siap hari Jumaat.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Tinjauan habis minggu lepas. Sekarang saya tengok jawapan, dan laporan akan siap hari Jumaat.",
+      "features": [
+        "linked_clauses",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "Tinjauan ditutup pada hari Jumaat. Saya sedang menganalisis jawapan, dan laporan dijangka siap pada Jumaat ini.",
+      "features": [
+        "linked_clauses",
+        "natural_idiom",
+        "specifies_time",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Ringkasnya: tinjauan ditutup pada hari Jumaat, saya sedang meneliti jawapan, dan laporan berada di landasan untuk siap Jumaat ini.",
+      "features": [
+        "full_summary",
+        "natural_idiom",
+        "phrasal_verb",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "admit_check": {
+    "1": {
+      "text": "Maaf, saya tak tahu sekarang. Saya semak dan beritahu hari ini.",
+      "features": [
+        "admits_missing",
+        "offers_own_action"
+      ]
+    },
+    "2": {
+      "text": "Saya tak pasti sekarang. Saya semak dan hantar kepada Encik Lim lepas mesyuarat.",
+      "features": [
+        "admits_missing",
+        "offers_own_action",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "Saya tak ada angka tepat sekarang, tapi saya akan semak dan e-mel kepada Encik Lim sejurus selepas ini.",
+      "features": [
+        "admits_missing",
+        "precise_noun",
+        "offers_own_action",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Saya tidak mahu memberikan angka yang salah secara spontan, jadi izinkan saya menyemak dan menghantarnya melalui e-mel sejurus selepas mesyuarat.",
+      "features": [
+        "face_saving",
+        "natural_idiom",
+        "offers_own_action",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "close_loop": {
+    "1": {
+      "text": "Saya sudah hantar nombor itu kepada Encik Lim. Terima kasih, Priya.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Saya baru e-mel nombor itu kepada Encik Lim, jadi dia sudah ada. Terima kasih, Priya.",
+      "features": [
+        "explains_effect"
+      ]
+    },
+    "3": {
+      "text": "Saya baru hantar kadar maklum balas kepada Encik Lim, dan saya sertakan awak dalam salinan, supaya kita semua faham perkara yang sama.",
+      "features": [
+        "adds_detail",
+        "natural_idiom",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Saya baru menghantar angka itu kepada Encik Lim dan menyertakan awak dalam salinan, supaya kita semua sehaluan sebelum Jumaat.",
+      "features": [
+        "phrasal_verb",
+        "adds_detail",
+        "natural_idiom",
+        "affixed_verbs"
+      ]
+    }
   }
 }

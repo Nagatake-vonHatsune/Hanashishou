@@ -524,5 +524,106 @@
         "affixed_verbs"
       ]
     }
+  },
+  "ask_breakdown": {
+    "1": {
+      "text": "RM450 mahal. Untuk apa?",
+      "features": [
+        "basic_statement",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Hmm, itu agak mahal. Boleh beritahu RM450 itu untuk apa saja?",
+      "features": [
+        "hedge",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Itu lebih sikit daripada yang saya jangka. Boleh beri pecahan kos RM450 itu?",
+      "features": [
+        "hedge",
+        "phrasal_verb",
+        "possibility_question",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Itu agak melebihi bajet saya. Bolehkah encik terangkan pecahan kos bagi RM450 itu?",
+      "features": [
+        "natural_idiom",
+        "softer_modal",
+        "phrasal_verb",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "ask_each": {
+    "1": {
+      "text": "Saya faham. Tapi setiap satu berapa?",
+      "features": [
+        "positive_agreement",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Saya faham. Boleh beritahu harga untuk setiap satu?",
+      "features": [
+        "positive_agreement",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Ya, saya faham. Cuma saya nak tahu kos setiap bahagian sebelum buat keputusan.",
+      "features": [
+        "positive_agreement",
+        "reason_phrase",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Saya yakin harganya berpatutan. Saya cuma ingin melihat pecahannya sebelum bersetuju, jika tidak keberatan.",
+      "features": [
+        "reassurance",
+        "phrasal_verb",
+        "conditional_softener",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "propose_step": {
+    "1": {
+      "text": "Jadi, servis dan alat salur air dulu. Itu RM270, betul?",
+      "features": [
+        "basic_statement",
+        "tag_check"
+      ]
+    },
+    "2": {
+      "text": "Jadi, kita buat servis dan alat salur air dulu. Itu RM270, kan? Gas kalau perlu saja.",
+      "features": [
+        "shared_framing",
+        "tag_check",
+        "condition_clause"
+      ]
+    },
+    "3": {
+      "text": "Apa kata kita mula dengan servis dan alat salur air, jadi RM270, dan tambah gas hanya kalau masih tak sejuk?",
+      "features": [
+        "possibility_question",
+        "condition_clause",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Bagaimana jika kita mulakan dengan servis dan penggantian alat salur air, berjumlah RM270, dan tangguhkan gas melainkan ia masih tidak menyejuk dengan baik?",
+      "features": [
+        "possibility_question",
+        "phrasal_verb",
+        "condition_clause",
+        "affixed_verbs"
+      ]
+    }
   }
 }

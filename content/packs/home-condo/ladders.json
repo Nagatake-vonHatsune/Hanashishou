@@ -490,5 +490,100 @@
         "purpose_clause"
       ]
     }
+  },
+  "ask_breakdown": {
+    "1": {
+      "text": "450 is a lot. What is it for?",
+      "features": [
+        "basic_statement",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Hmm, that's quite a lot. Can you tell me what the 450 includes?",
+      "features": [
+        "hedge",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "That's a bit more than I expected. Could you break down what the 450 covers?",
+      "features": [
+        "hedge",
+        "phrasal_verb",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "That's a fair bit more than I'd budgeted for. Would you mind breaking down what the 450 covers?",
+      "features": [
+        "natural_idiom",
+        "softer_modal",
+        "phrasal_verb"
+      ]
+    }
+  },
+  "ask_each": {
+    "1": {
+      "text": "I understand. But how much is each part?",
+      "features": [
+        "positive_agreement",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "I understand. Could you tell me the price for each part?",
+      "features": [
+        "positive_agreement",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Sure, I understand. It's just that I'd like to know how much each part costs before I decide.",
+      "features": [
+        "positive_agreement",
+        "reason_phrase"
+      ]
+    },
+    "4": {
+      "text": "I'm sure it's fair. I'd just like to see how it breaks down before I commit, if that's all right.",
+      "features": [
+        "reassurance",
+        "phrasal_verb",
+        "conditional_softener"
+      ]
+    }
+  },
+  "propose_step": {
+    "1": {
+      "text": "So, service and the drain part first. That is 270, right?",
+      "features": [
+        "basic_statement",
+        "tag_check"
+      ]
+    },
+    "2": {
+      "text": "So let's do the service and the drain part first. That's 270, right? And gas only if it's needed.",
+      "features": [
+        "shared_framing",
+        "tag_check",
+        "condition_clause"
+      ]
+    },
+    "3": {
+      "text": "How about we start with the service and the drain part, so 270, and only top up the gas if it's still not cold?",
+      "features": [
+        "possibility_question",
+        "condition_clause"
+      ]
+    },
+    "4": {
+      "text": "Shall we start with the service and the drain part, which comes to 270, and hold off on the gas unless it's still not cooling properly?",
+      "features": [
+        "possibility_question",
+        "phrasal_verb",
+        "condition_clause"
+      ]
+    }
   }
 }

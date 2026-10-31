@@ -1375,5 +1375,99 @@
         "humble_keigo"
       ]
     }
+  },
+  "raise_money": {
+    "1": {
+      "text": "わあ、いいね！ところで、コンサートのチケット代なんだけど…。",
+      "features": [
+        "positive_framing",
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "わあ、すごくいいね！あ、そういえば、コンサートのチケットのことなんだけど…。",
+      "features": [
+        "positive_framing",
+        "natural_idiom"
+      ]
+    },
+    "3": {
+      "text": "きれいだね！あ、そういえば、コンサートのチケット代のこと、聞こうと思ってたんだ。",
+      "features": [
+        "specific_praise",
+        "natural_idiom"
+      ]
+    },
+    "4": {
+      "text": "そのカメラ、すごいね！お金の話が出たついでに言うと、コンサートのチケット代のこと、ちょっと聞きたかったんだ。",
+      "features": [
+        "specific_praise",
+        "natural_idiom",
+        "face_saving",
+        "humble_keigo"
+      ]
+    }
+  },
+  "ask_date": {
+    "1": {
+      "text": "ありがとう。今週の金曜日に払える？",
+      "features": [
+        "specifies_time"
+      ]
+    },
+    "2": {
+      "text": "ありがとう！金曜日までに返してもらえる？家賃に使いたくて。",
+      "features": [
+        "specifies_time",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "大丈夫だよ。ただ、来週家賃の支払いがあるから、金曜日までにお願いできるかな。",
+      "features": [
+        "reassurance",
+        "possibility_question",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "急かすつもりはないんだけど、来週家賃の引き落としがあって。金曜日までに何とかしてもらえると助かるな。",
+      "features": [
+        "reassurance",
+        "gives_reason",
+        "phrasal_verb",
+        "humble_keigo"
+      ]
+    }
+  },
+  "thank_friend": {
+    "1": {
+      "text": "届いたよ、ありがとう！また来週ね。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "届いたよ、ありがとう、美咲！家賃、本当に助かる。",
+      "features": [
+        "explains_effect"
+      ]
+    },
+    "3": {
+      "text": "届いた、ありがとう！正直、今月はすごく助かったよ。次のコーヒーはおごるね。",
+      "features": [
+        "explains_effect",
+        "offers_own_action"
+      ]
+    },
+    "4": {
+      "text": "ちゃんと届いたよ、ありがとう！おかげで今月の肩の荷が下りたよ。次のお茶はわたしのおごりね。",
+      "features": [
+        "natural_idiom",
+        "explains_effect",
+        "offers_own_action",
+        "humble_keigo"
+      ]
+    }
   }
 }

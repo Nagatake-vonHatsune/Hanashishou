@@ -1409,5 +1409,102 @@
         "affixed_verbs"
       ]
     }
+  },
+  "raise_money": {
+    "1": {
+      "text": "Wah, cantik! Oh ya, duit tiket konsert itu...",
+      "features": [
+        "positive_framing",
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Wah, cantik betul! Oh ya, pasal tiket konsert hari itu...",
+      "features": [
+        "positive_framing",
+        "natural_idiom"
+      ]
+    },
+    "3": {
+      "text": "Cantiknya! Oh, baru saya teringat, saya memang nak tanya pasal tiket konsert itu.",
+      "features": [
+        "specific_praise",
+        "natural_idiom",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Kamera itu memang hebat! Oh, bercakap tentang duit yang berbaloi, saya memang hendak bertanya tentang tiket konsert itu.",
+      "features": [
+        "specific_praise",
+        "natural_idiom",
+        "face_saving",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "ask_date": {
+    "1": {
+      "text": "Terima kasih. Boleh bayar hari Jumaat ini?",
+      "features": [
+        "specifies_time"
+      ]
+    },
+    "2": {
+      "text": "Terima kasih! Boleh bayar balik sebelum Jumaat? Saya perlu untuk sewa rumah.",
+      "features": [
+        "specifies_time",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "Tak apa, tapi Jumaat boleh? Sebab sewa rumah saya kena bayar minggu depan.",
+      "features": [
+        "reassurance",
+        "possibility_question",
+        "gives_reason",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Tak perlu tergesa-gesa, cuma sewa rumah saya perlu dibayar minggu depan. Bolehkah awak selesaikan sebelum Jumaat?",
+      "features": [
+        "reassurance",
+        "gives_reason",
+        "phrasal_verb",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "thank_friend": {
+    "1": {
+      "text": "Dapat, terima kasih! Jumpa minggu depan.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Dapat, terima kasih Aisyah! Itu betul-betul tolong untuk sewa saya.",
+      "features": [
+        "explains_effect"
+      ]
+    },
+    "3": {
+      "text": "Dah dapat, terima kasih! Sejujurnya, itu sangat membantu bulan ini. Kopi lain kali saya belanja.",
+      "features": [
+        "explains_effect",
+        "offers_own_action",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Sudah diterima, terima kasih! Lega rasanya bulan ini. Kopi seterusnya, saya yang belanja.",
+      "features": [
+        "natural_idiom",
+        "explains_effect",
+        "offers_own_action",
+        "affixed_verbs"
+      ]
+    }
   }
 }

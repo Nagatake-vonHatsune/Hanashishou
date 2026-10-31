@@ -783,5 +783,105 @@
         "humble_keigo"
       ]
     }
+  },
+  "say_allergy": {
+    "1": {
+      "text": "はい。ピーナッツが食べられません。ピーナッツがない料理はどれですか。",
+      "features": [
+        "basic_statement",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "はい。でも、ピーナッツのアレルギーがあるんですが、入っていない料理はどれですか。",
+      "features": [
+        "contrast",
+        "precise_noun"
+      ]
+    },
+    "3": {
+      "text": "注文の前に、お伝えしておきたいんですが、ピーナッツのアレルギーがあるんです。食べられる料理はどれでしょうか。",
+      "features": [
+        "polite_opener",
+        "precise_noun",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "注文の前に申し上げておきたいのですが、ピーナッツのアレルギーがありまして、わりと重いほうなんです。どの料理なら大丈夫でしょうか。",
+      "features": [
+        "polite_opener",
+        "intensifier",
+        "indirect_request",
+        "humble_keigo"
+      ]
+    }
+  },
+  "insist_allergy": {
+    "1": {
+      "text": "すみません、少しでもだめです。パイナップルチャーハンをお願いします。",
+      "features": [
+        "apology_opener",
+        "offers_alternative"
+      ]
+    },
+    "2": {
+      "text": "すみません、少しでも危ないんです。パイナップルチャーハンをお願いします。",
+      "features": [
+        "apology_opener",
+        "intensifier",
+        "offers_alternative"
+      ]
+    },
+    "3": {
+      "text": "ありがとうございます。でも、ほんの少しでも具合が悪くなってしまうので、パイナップルチャーハンにします。ピーナッツはまったくなしでお願いします。",
+      "features": [
+        "appreciation_verb",
+        "explains_effect",
+        "offers_alternative"
+      ]
+    },
+    "4": {
+      "text": "お気づかいありがとうございます。ただ、本当のアレルギーなので、微量でも病院に行くことになりかねないんです。パイナップルチャーハンをお願いします。厨房にも伝えていただけますか。",
+      "features": [
+        "appreciation_verb",
+        "natural_idiom",
+        "explains_effect",
+        "direct_request",
+        "humble_keigo"
+      ]
+    }
+  },
+  "send_back": {
+    "1": {
+      "text": "すみません。これ、ピーナッツがあります。食べられません。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "すみません、これにピーナッツがかかっているんですが。アレルギーのこと、お伝えしたんですが…。",
+      "features": [
+        "apology_opener",
+        "reason_phrase"
+      ]
+    },
+    "3": {
+      "text": "お忙しいところすみません。上にくだいたピーナッツがかかっているんです。注文のときにアレルギーのことをお伝えしたんですが。",
+      "features": [
+        "apology_opener",
+        "precise_detail",
+        "reason_phrase"
+      ]
+    },
+    "4": {
+      "text": "お手数をおかけしてすみません。こちら、くだいたピーナッツがかかっておりまして。注文の際にアレルギーのことは申し上げたのですが…。",
+      "features": [
+        "natural_idiom",
+        "precise_detail",
+        "reason_phrase",
+        "humble_keigo"
+      ]
+    }
   }
 }

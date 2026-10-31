@@ -505,5 +505,103 @@
         "humble_keigo"
       ]
     }
+  },
+  "ask_breakdown": {
+    "1": {
+      "text": "2万5千円は高いです。何の料金ですか。",
+      "features": [
+        "basic_statement",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "うーん、ちょっと高いですね。2万5千円には何が入っているんですか。",
+      "features": [
+        "hedge",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "思っていたより少し高いですね。2万5千円の内訳を教えていただけますか。",
+      "features": [
+        "hedge",
+        "phrasal_verb",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "予算より少々高めでして。恐れ入りますが、2万5千円の内訳をお聞かせいただけますでしょうか。",
+      "features": [
+        "natural_idiom",
+        "softer_modal",
+        "phrasal_verb",
+        "humble_keigo"
+      ]
+    }
+  },
+  "ask_each": {
+    "1": {
+      "text": "わかりました。でも、一つずついくらですか。",
+      "features": [
+        "positive_agreement",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "わかりました。それぞれの料金を教えてもらえますか。",
+      "features": [
+        "positive_agreement",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "はい、わかります。ただ、決める前に、それぞれいくらかかるのか知りたいんです。",
+      "features": [
+        "positive_agreement",
+        "reason_phrase"
+      ]
+    },
+    "4": {
+      "text": "適正な金額だとは思います。ただ、お願いする前に、内訳を確認させていただければと思いまして。",
+      "features": [
+        "reassurance",
+        "phrasal_verb",
+        "conditional_softener",
+        "humble_keigo"
+      ]
+    }
+  },
+  "propose_step": {
+    "1": {
+      "text": "じゃあ、クリーニングと部品を先にお願いします。1万5千円ですね。",
+      "features": [
+        "basic_statement",
+        "tag_check"
+      ]
+    },
+    "2": {
+      "text": "じゃあ、先にクリーニングと部品の交換をお願いします。1万5千円ですよね。ガスは必要なときだけで。",
+      "features": [
+        "shared_framing",
+        "tag_check",
+        "condition_clause"
+      ]
+    },
+    "3": {
+      "text": "では、まずクリーニングと排水の部品だけで1万5千円にして、それでも冷えなければガスを補充する、というのはどうでしょう。",
+      "features": [
+        "possibility_question",
+        "condition_clause"
+      ]
+    },
+    "4": {
+      "text": "それでは、まずクリーニングと排水部品の交換、計1万5千円でお願いし、それでも冷えが悪いようでしたら、改めてガスの補充をお願いするという形でいかがでしょうか。",
+      "features": [
+        "possibility_question",
+        "phrasal_verb",
+        "condition_clause",
+        "humble_keigo"
+      ]
+    }
   }
 }

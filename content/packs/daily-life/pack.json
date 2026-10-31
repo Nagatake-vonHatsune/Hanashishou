@@ -38,6 +38,10 @@
     "Station staff": {
       "name": "Station staff",
       "avatar": "🚉"
+    },
+    "Server": {
+      "name": "Waiter (Thai restaurant)",
+      "avatar": "🍜"
     }
   },
   "chapters": [
@@ -136,6 +140,24 @@
             }
           ],
           "emoji": "🍽️🌙"
+        },
+        {
+          "id": "food_allergy",
+          "story": "food_allergy",
+          "minutes": 7,
+          "scenes": [
+            {
+              "id": "fa1_ordering",
+              "minutes": 4,
+              "emoji": "🍜🥜🚫"
+            },
+            {
+              "id": "fa2_the_dish",
+              "minutes": 3,
+              "emoji": "🍍🍚🥜"
+            }
+          ],
+          "emoji": "🥜"
         }
       ]
     },
