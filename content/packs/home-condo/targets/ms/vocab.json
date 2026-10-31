@@ -737,5 +737,239 @@
         "berkereta"
       ]
     }
+  },
+  "lobi lif": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "di lobi lif",
+      "jumpa di lobi lif"
+    ],
+    "examples": {
+      "2": "Saya jumpa jiran di lobi lif.",
+      "3": "Ada papan notis di lobi lif setiap tingkat."
+    },
+    "gap": {
+      "sentence": "Saya jumpa jiran baru di ___ pagi tadi.",
+      "distractors": [
+        "lobi hotel kereta",
+        "butang lif"
+      ]
+    }
+  },
+  "pindah": {
+    "band": 1,
+    "pos": "verb",
+    "synonyms": [
+      "berpindah"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "baru pindah",
+      "pindah ke",
+      "pindah rumah"
+    ],
+    "examples": {
+      "1": "Saya baru pindah.",
+      "3": "Saya pindah ke unit 12-3A minggu lepas."
+    },
+    "gap": {
+      "sentence": "Saya baru ___ ke 12-3A.",
+      "distractors": [
+        "pandai",
+        "pinjam"
+      ]
+    }
+  },
+  "berkenalan": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "kenal"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "gembira dapat berkenalan",
+      "berkenalan dengan"
+    ],
+    "examples": {
+      "3": "Gembira dapat berkenalan.",
+      "4": "Gembira dapat berkenalan dengan encik."
+    },
+    "gap": {
+      "sentence": "Gembira dapat ___ dengan encik.",
+      "distractors": [
+        "berkenan",
+        "berkata"
+      ]
+    }
+  },
+  "menyesuaikan diri": {
+    "band": 4,
+    "pos": "expression",
+    "synonyms": [
+      "biasakan diri"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "masih menyesuaikan diri"
+    ],
+    "examples": {
+      "3": "Saya masih menyesuaikan diri.",
+      "4": "Saya baru berpindah, jadi saya masih menyesuaikan diri di sini."
+    },
+    "gap": {
+      "sentence": "Saya baru pindah, jadi saya masih ___ di sini.",
+      "distractors": [
+        "menyesali diri",
+        "menyerah diri"
+      ],
+      "answer": "menyesuaikan diri"
+    }
+  },
+  "encik pula": {
+    "band": 2,
+    "pos": "expression",
+    "synonyms": [
+      "awak pula"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "Encik pula?",
+      "Puan pula?"
+    ],
+    "examples": {
+      "2": "Saya dari Jepun. Encik pula?",
+      "3": "Saya datang untuk bekerja. Encik pula? Sudah lama di sini?"
+    },
+    "gap": {
+      "sentence": "Saya dari Osaka. Encik ___?",
+      "distractors": [
+        "pulang",
+        "pun"
+      ],
+      "answer": "pula"
+    },
+    "nuance": {
+      "options": [
+        "encik pula",
+        "awak pula",
+        "kenapa"
+      ],
+      "situation": "Anda mahu tanya soalan yang sama kepada jiran lelaki yang lebih tua, dengan sopan.",
+      "why": "\"Encik pula?\" is polite to an older man you don't know well. \"Awak pula?\" is friendlier, between equals; \"Kenapa?\" asks why."
+    }
+  },
+  "asalnya": {
+    "band": 4,
+    "pos": "adverb",
+    "synonyms": [
+      "asal"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "asalnya dari"
+    ],
+    "examples": {
+      "3": "Asalnya saya dari Osaka.",
+      "4": "Asalnya dari Osaka, tetapi saya membesar di Kobe."
+    },
+    "gap": {
+      "sentence": "Saya tinggal di KL sekarang, tetapi ___ dari Osaka.",
+      "distractors": [
+        "akhirnya",
+        "baru-baru ini"
+      ]
+    }
+  },
+  "sampah": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "buang sampah",
+      "tong sampah",
+      "sampah biasa"
+    ],
+    "examples": {
+      "1": "Saya buang sampah di mana?",
+      "3": "Sampah biasa masuk chute sebelah lif."
+    },
+    "gap": {
+      "sentence": "Tong ___ dapur saya penuh.",
+      "distractors": [
+        "air",
+        "bunga"
+      ]
+    }
+  },
+  "kitar semula": {
+    "band": 2,
+    "pos": "noun / verb",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "barang kitar semula",
+      "tong kitar semula"
+    ],
+    "examples": {
+      "2": "Botol masuk tong kitar semula.",
+      "3": "Lori kitar semula datang hari Selasa."
+    },
+    "gap": {
+      "sentence": "Botol dan kertas masuk tong ___ biru.",
+      "distractors": [
+        "sampah dapur",
+        "pasir"
+      ]
+    }
+  },
+  "tong": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "tong sampah",
+      "tong biru"
+    ],
+    "examples": {
+      "1": "Tong itu biru.",
+      "3": "Barang kitar semula letak dalam tong biru di bawah."
+    },
+    "gap": {
+      "sentence": "Letak botol dalam ___ biru di bawah.",
+      "distractors": [
+        "tingkap",
+        "lif"
+      ]
+    }
+  },
+  "jumpa lagi": {
+    "band": 1,
+    "pos": "expression",
+    "synonyms": [
+      "selamat tinggal"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "Jumpa lagi!",
+      "jumpa lagi nanti"
+    ],
+    "examples": {
+      "1": "Terima kasih. Jumpa lagi!",
+      "3": "Sama-sama! Jumpa lagi, Kenji."
+    },
+    "gap": {
+      "sentence": "Terima kasih banyak. ___ lagi!",
+      "distractors": [
+        "Jemput",
+        "Jalan"
+      ],
+      "answer": "Jumpa"
+    }
   }
 }

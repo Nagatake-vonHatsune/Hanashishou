@@ -917,5 +917,295 @@
         "nature"
       ]
     }
+  },
+  "farewell": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "send-off",
+      "leaving party"
+    ],
+    "antonyms": [
+      "welcome party"
+    ],
+    "collocations": [
+      "farewell dinner",
+      "Arif's farewell"
+    ],
+    "examples": {
+      "3": "It's Arif's farewell dinner.",
+      "4": "We're having a farewell for Arif before he moves to Penang."
+    },
+    "gap": {
+      "sentence": "Friday's dinner is Arif's ___; he's leaving the company.",
+      "distractors": [
+        "welcome",
+        "birthday"
+      ]
+    },
+    "opposite": {
+      "sentence": "a farewell party",
+      "answer": "a welcome party",
+      "distractors": [
+        "a leaving party",
+        "a send-off"
+      ]
+    }
+  },
+  "I'd love to": {
+    "band": 2,
+    "pos": "expression",
+    "synonyms": [
+      "I'd be happy to"
+    ],
+    "antonyms": [
+      "I'm afraid I can't"
+    ],
+    "collocations": [
+      "I'd love to come",
+      "I'd love to, thanks"
+    ],
+    "examples": {
+      "2": "Yes, I'd love to!",
+      "3": "Sure, I'd love to come, thanks!"
+    },
+    "gap": {
+      "sentence": "Thanks for inviting me. I'd ___ to come!",
+      "distractors": [
+        "like very",
+        "love it"
+      ],
+      "answer": "love"
+    },
+    "usage": {
+      "wrong": [
+        "I'd love coming to.",
+        "I love to come tomorrow."
+      ],
+      "why": "Use \"I'd love to + verb\" for a future plan: \"I'd love to come.\" \"I love to ...\" is about what you always enjoy."
+    },
+    "nuance": {
+      "options": [
+        "I'd love to",
+        "OK",
+        "If I must"
+      ],
+      "situation": "A colleague invites you to a farewell dinner, and you want to sound happy to go.",
+      "why": "\"I'd love to\" is warm and positive. \"OK\" sounds flat, and \"If I must\" sounds unwilling."
+    }
+  },
+  "think of": {
+    "band": 3,
+    "pos": "phrasal verb",
+    "synonyms": [
+      "remember"
+    ],
+    "antonyms": [
+      "forget"
+    ],
+    "collocations": [
+      "thanks for thinking of me"
+    ],
+    "examples": {
+      "3": "Thanks for thinking of me.",
+      "4": "Thanks for thinking of me; I'd love to come."
+    },
+    "gap": {
+      "sentence": "Thanks for ___ of me!",
+      "distractors": [
+        "thinking about it",
+        "thought"
+      ],
+      "answer": "thinking"
+    }
+  },
+  "spicy": {
+    "band": 1,
+    "pos": "adjective",
+    "synonyms": [
+      "hot"
+    ],
+    "antonyms": [
+      "mild"
+    ],
+    "collocations": [
+      "very spicy",
+      "spicy food",
+      "not too spicy"
+    ],
+    "examples": {
+      "1": "I can eat a little spicy food.",
+      "3": "The food there is quite spicy."
+    },
+    "gap": {
+      "sentence": "This sambal is very ___.",
+      "distractors": [
+        "sweet",
+        "salty"
+      ]
+    },
+    "opposite": {
+      "sentence": "The curry is very spicy.",
+      "answer": "The curry is very mild.",
+      "distractors": [
+        "The curry is very hot.",
+        "The curry is very good."
+      ]
+    }
+  },
+  "mild": {
+    "band": 3,
+    "pos": "adjective",
+    "synonyms": [
+      "not spicy"
+    ],
+    "antonyms": [
+      "spicy",
+      "hot"
+    ],
+    "collocations": [
+      "a milder dish",
+      "mild curry"
+    ],
+    "examples": {
+      "3": "Could there be one milder dish?",
+      "4": "Would it be possible to include a couple of milder dishes?"
+    },
+    "gap": {
+      "sentence": "Could we order one or two ___ dishes? Not spicy.",
+      "distractors": [
+        "wild",
+        "mould"
+      ]
+    }
+  },
+  "agree with": {
+    "band": 4,
+    "pos": "phrasal verb",
+    "synonyms": [
+      "suit"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "doesn't agree with me"
+    ],
+    "examples": {
+      "3": "Very spicy food doesn't agree with me.",
+      "4": "I'm fine with a bit of spice, but very spicy food doesn't agree with me."
+    },
+    "gap": {
+      "sentence": "Very spicy food doesn't ___ with me.",
+      "distractors": [
+        "like",
+        "eat"
+      ],
+      "answer": "agree"
+    }
+  },
+  "dish": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "plate"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "non-spicy dishes",
+      "a few dishes",
+      "main dish"
+    ],
+    "examples": {
+      "2": "I'll order some non-spicy dishes.",
+      "3": "Could there be one or two milder dishes?"
+    },
+    "gap": {
+      "sentence": "I'll order a few non-spicy ___ too.",
+      "distractors": [
+        "dishwashers",
+        "cups"
+      ]
+    }
+  },
+  "run over": {
+    "band": 3,
+    "pos": "phrasal verb",
+    "synonyms": [
+      "overrun",
+      "go on late"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "the meeting ran over",
+      "ran over by 20 minutes"
+    ],
+    "examples": {
+      "3": "My meeting ran over.",
+      "4": "Sorry, the meeting ran over by twenty minutes."
+    },
+    "gap": {
+      "sentence": "Sorry, my meeting ___ over.",
+      "distractors": [
+        "ran out",
+        "went off"
+      ],
+      "answer": "ran"
+    },
+    "usage": {
+      "wrong": [
+        "My meeting ran over me.",
+        "The meeting is running long over."
+      ],
+      "why": "\"The meeting ran over\" means it took longer than planned. Don't add an object."
+    }
+  },
+  "go ahead": {
+    "band": 3,
+    "pos": "phrasal verb",
+    "synonyms": [
+      "start without me"
+    ],
+    "antonyms": [
+      "wait"
+    ],
+    "collocations": [
+      "go ahead and order",
+      "please go ahead"
+    ],
+    "examples": {
+      "3": "Please go ahead!",
+      "4": "Please go ahead and order without me."
+    },
+    "gap": {
+      "sentence": "Please go ___ and order without me.",
+      "distractors": [
+        "on",
+        "off"
+      ],
+      "answer": "ahead"
+    }
+  },
+  "save a seat": {
+    "band": 2,
+    "pos": "expression",
+    "synonyms": [
+      "keep a seat"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "save you a seat",
+      "save a seat for"
+    ],
+    "examples": {
+      "2": "We'll save you a seat.",
+      "3": "No worries, we'll save you a seat next to Arif."
+    },
+    "gap": {
+      "sentence": "No worries! We'll ___ you a seat.",
+      "distractors": [
+        "safe",
+        "serve"
+      ],
+      "answer": "save"
+    }
   }
 }

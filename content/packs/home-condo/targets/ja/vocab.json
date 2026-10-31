@@ -793,5 +793,260 @@
         "会社"
       ]
     }
+  },
+  "引っ越す": {
+    "band": 2,
+    "pos": "verb",
+    "synonyms": [
+      "転居する"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "引っ越してくる",
+      "新しい部屋に引っ越す",
+      "引っ越しのあいさつ"
+    ],
+    "examples": {
+      "2": "先週、引っ越してきました。",
+      "3": "会社の近くに引っ越すことにしました。"
+    },
+    "gap": {
+      "sentence": "先週、1203号室に___てきました。",
+      "distractors": [
+        "引っ張っ",
+        "引き出し"
+      ],
+      "answer": "引っ越し"
+    }
+  },
+  "慣れる": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "仕事に慣れる",
+      "まだ慣れない",
+      "生活に慣れる"
+    ],
+    "examples": {
+      "3": "日本の生活に慣れました。",
+      "4": "まだ慣れないことばかりですが、よろしくお願いいたします。"
+    },
+    "gap": {
+      "sentence": "まだこの町に___ていません。",
+      "distractors": [
+        "習っ",
+        "鳴っ"
+      ],
+      "answer": "慣れ"
+    }
+  },
+  "勤める": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "働く"
+    ],
+    "antonyms": [
+      "辞める"
+    ],
+    "collocations": [
+      "会社に勤める",
+      "銀行に勤めている"
+    ],
+    "examples": {
+      "3": "新宿の会社に勤めています。",
+      "4": "前は銀行に勤めていましたが、今は商社で働いています。"
+    },
+    "gap": {
+      "sentence": "新宿の会社に___ています。",
+      "distractors": [
+        "務め",
+        "努め"
+      ],
+      "answer": "勤め"
+    },
+    "usage": {
+      "wrong": [
+        "会社で勤めています。",
+        "会社を勤めています。"
+      ],
+      "why": "勤める takes に: 会社に勤める. With 働く, use で: 会社で働く."
+    }
+  },
+  "転勤": {
+    "band": 3,
+    "pos": "noun / する verb",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "転勤になる",
+      "東京に転勤する"
+    ],
+    "examples": {
+      "3": "会社の転勤で日本に来ました。",
+      "4": "来年、大阪支社に転勤することになりました。"
+    },
+    "gap": {
+      "sentence": "会社の___で、日本に来ました。",
+      "distractors": [
+        "転職",
+        "通勤"
+      ],
+      "why": "転勤 is a transfer within your company. 転職 is changing companies; 通勤 is commuting."
+    }
+  },
+  "声をかける": {
+    "band": 3,
+    "pos": "expression",
+    "synonyms": [
+      "話しかける"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "いつでも声をかけてください",
+      "気軽に声をかける"
+    ],
+    "examples": {
+      "3": "何かあったら声をかけてください。",
+      "4": "困ったときは、遠慮なく声をかけてくださいね。"
+    },
+    "gap": {
+      "sentence": "何かあったら、いつでも___をかけてくださいね。",
+      "distractors": [
+        "顔",
+        "手"
+      ],
+      "answer": "声"
+    }
+  },
+  "ごみ": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "ごみを出す",
+      "ごみ箱",
+      "ごみの日"
+    ],
+    "examples": {
+      "1": "ごみはどこに出しますか。",
+      "3": "この地域では、ごみを朝8時までに出します。"
+    },
+    "gap": {
+      "sentence": "台所の___箱がいっぱいです。",
+      "distractors": [
+        "本",
+        "靴"
+      ]
+    }
+  },
+  "資源ごみ": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "リサイクル"
+    ],
+    "antonyms": [
+      "燃えるごみ"
+    ],
+    "collocations": [
+      "資源ごみの日",
+      "資源ごみに出す"
+    ],
+    "examples": {
+      "3": "資源ごみは水曜日です。",
+      "4": "びんとかんは資源ごみとして、水曜日の朝に出してください。"
+    },
+    "gap": {
+      "sentence": "びんとかんは___の日に出します。",
+      "distractors": [
+        "燃えるごみ",
+        "粗大ごみ"
+      ]
+    },
+    "nuance": {
+      "options": [
+        "資源ごみ",
+        "燃えるごみ",
+        "粗大ごみ"
+      ],
+      "situation": "空になったびんとかんを出したい。",
+      "why": "Bottles and cans are 資源ごみ (recyclables). 燃えるごみ is burnable rubbish; 粗大ごみ is large items like furniture."
+    }
+  },
+  "燃えるごみ": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "可燃ごみ"
+    ],
+    "antonyms": [
+      "燃えないごみ"
+    ],
+    "collocations": [
+      "燃えるごみの日"
+    ],
+    "examples": {
+      "2": "燃えるごみは月曜と木曜です。",
+      "4": "生ごみは燃えるごみとして、袋の口をしっかり結んで出してください。"
+    },
+    "gap": {
+      "sentence": "生ごみは___の日に出します。",
+      "distractors": [
+        "資源ごみ",
+        "燃えないごみ"
+      ]
+    }
+  },
+  "ごみ置き場": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "集積所"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "ごみ置き場に出す",
+      "1階のごみ置き場"
+    ],
+    "examples": {
+      "2": "ごみ置き場は1階です。",
+      "3": "ごみは朝8時までに、ごみ置き場に出してください。"
+    },
+    "gap": {
+      "sentence": "ごみは、1階の駐車場の横の___に出してください。",
+      "distractors": [
+        "物置",
+        "置き手紙"
+      ]
+    }
+  },
+  "分別": {
+    "band": 4,
+    "pos": "noun / する verb",
+    "synonyms": [
+      "分ける"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "ごみの分別",
+      "分別のルール",
+      "分別して出す"
+    ],
+    "examples": {
+      "3": "ごみを分別して出します。",
+      "4": "分別のルールは地域によって違うので、確認が必要です。"
+    },
+    "gap": {
+      "sentence": "日本では、ごみを種類ごとに___して出します。",
+      "distractors": [
+        "分解",
+        "区別"
+      ],
+      "why": "分別 is the word for sorting rubbish. 分解 is taking apart; 区別 is telling things apart."
+    }
   }
 }

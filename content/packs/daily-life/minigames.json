@@ -25,5 +25,39 @@
       "give",
       "me"
     ]
+  },
+  "return_request": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Hi, I bought this yesterday,",
+        "role": "opener"
+      },
+      {
+        "text": "but it's too small.",
+        "role": "reason"
+      },
+      {
+        "text": "Could I exchange it",
+        "role": "request"
+      },
+      {
+        "text": "for a bigger size?",
+        "role": "detail"
+      }
+    ],
+    "distractors": [
+      "give my money",
+      "can or not?"
+    ]
+  },
+  "parcel_contents_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "Two boxes of snacks and three books.",
+    "distractors": [
+      "box",
+      "book"
+    ]
   }
 }

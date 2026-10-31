@@ -66,5 +66,30 @@
       "お願い"
     ],
     "count": 3
+  },
+  "dinner_reply": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "誘っていただいて、ありがとうございます。",
+        "role": "opener"
+      },
+      {
+        "text": "ぜひ参加させてください。",
+        "role": "request"
+      },
+      {
+        "text": "何時から",
+        "role": "time"
+      },
+      {
+        "text": "ですか。",
+        "role": "detail"
+      }
+    ],
+    "distractors": [
+      "たぶん行きます。",
+      "来られる？"
+    ]
   }
 }

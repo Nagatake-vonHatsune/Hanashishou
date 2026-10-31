@@ -66,5 +66,30 @@
       "outstation"
     ],
     "count": 3
+  },
+  "dinner_reply": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Thanks for asking!",
+        "role": "opener"
+      },
+      {
+        "text": "I'd love to come.",
+        "role": "request"
+      },
+      {
+        "text": "What time",
+        "role": "detail"
+      },
+      {
+        "text": "does it start?",
+        "role": "time"
+      }
+    ],
+    "distractors": [
+      "maybe I see,",
+      "you coming?"
+    ]
   }
 }

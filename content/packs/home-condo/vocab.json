@@ -850,5 +850,282 @@
       ],
       "why": "Say \"remind someone about something\" or \"remind someone to do something\"."
     }
+  },
+  "lift lobby": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "lift area"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "in the lift lobby",
+      "meet in the lift lobby"
+    ],
+    "examples": {
+      "2": "I met my neighbour in the lift lobby.",
+      "3": "The lift lobby on our floor has a notice board."
+    },
+    "gap": {
+      "sentence": "I met my new neighbour in the ___ this morning.",
+      "distractors": [
+        "car park lift",
+        "lift button"
+      ]
+    }
+  },
+  "move in": {
+    "band": 2,
+    "pos": "phrasal verb",
+    "synonyms": [
+      "settle in"
+    ],
+    "antonyms": [
+      "move out"
+    ],
+    "collocations": [
+      "move into 12-3A",
+      "just moved in",
+      "move in last week"
+    ],
+    "examples": {
+      "2": "I just moved in.",
+      "3": "I moved into 12-3A last week."
+    },
+    "gap": {
+      "sentence": "I ___ into 12-3A last week.",
+      "distractors": [
+        "moved up",
+        "moved on"
+      ],
+      "answer": "moved"
+    },
+    "usage": {
+      "wrong": [
+        "I moved in 12-3A yesterday.",
+        "I moved into last week."
+      ],
+      "why": "Say \"move into\" + place (\"I moved into 12-3A\"), or \"move in\" with no place (\"I just moved in\")."
+    },
+    "opposite": {
+      "sentence": "They moved in yesterday.",
+      "answer": "They moved out yesterday.",
+      "distractors": [
+        "They arrived yesterday.",
+        "They settled in yesterday."
+      ]
+    }
+  },
+  "find my way around": {
+    "band": 4,
+    "pos": "expression",
+    "synonyms": [
+      "get to know"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "I'm still finding my way around",
+      "find your way around"
+    ],
+    "examples": {
+      "3": "I'm still finding my way around.",
+      "4": "I moved in last week, so I'm still finding my way around the building."
+    },
+    "gap": {
+      "sentence": "I'm new here, so I'm still finding my ___ around.",
+      "distractors": [
+        "road",
+        "path"
+      ],
+      "answer": "way"
+    }
+  },
+  "how about you": {
+    "band": 2,
+    "pos": "expression",
+    "synonyms": [
+      "and you",
+      "what about you"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "How about you?"
+    ],
+    "examples": {
+      "2": "I'm from Japan. How about you?",
+      "3": "I came over for work. How about you? Have you lived here long?"
+    },
+    "gap": {
+      "sentence": "I'm from Osaka. How ___ you?",
+      "distractors": [
+        "is",
+        "for"
+      ],
+      "answer": "about"
+    },
+    "nuance": {
+      "options": [
+        "how about you",
+        "and you",
+        "why"
+      ],
+      "situation": "You answered a question about yourself. Now you want to ask your neighbour the same thing, in a friendly way.",
+      "why": "\"How about you?\" and \"And you?\" both work; \"How about you?\" sounds a little warmer. \"Why?\" asks for a reason, not the same information."
+    }
+  },
+  "originally": {
+    "band": 4,
+    "pos": "adverb",
+    "synonyms": [
+      "at first"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "I'm from Osaka, originally",
+      "originally from"
+    ],
+    "examples": {
+      "3": "I'm originally from Osaka.",
+      "4": "Osaka, originally, but I grew up in Kobe."
+    },
+    "gap": {
+      "sentence": "I live in KL now, but I'm ___ from Osaka.",
+      "distractors": [
+        "finally",
+        "recently"
+      ]
+    }
+  },
+  "rubbish": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "trash",
+      "garbage"
+    ],
+    "antonyms": [],
+    "notes": {
+      "trash": "American English",
+      "garbage": "American English"
+    },
+    "collocations": [
+      "throw away rubbish",
+      "rubbish bin",
+      "take out the rubbish"
+    ],
+    "examples": {
+      "1": "Where do I put my rubbish?",
+      "3": "In this building, normal rubbish goes down the chute."
+    },
+    "gap": {
+      "sentence": "My kitchen bin is full. Where does the ___ go?",
+      "distractors": [
+        "laundry",
+        "post"
+      ]
+    },
+    "nuance": {
+      "options": [
+        "rubbish",
+        "trash",
+        "garbage"
+      ],
+      "situation": "You are talking to a Malaysian neighbour in a condo.",
+      "why": "All three mean the same. Malaysians usually say \"rubbish\" (British English); \"trash\" and \"garbage\" are American and also understood."
+    }
+  },
+  "recycling": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "recycling bins",
+      "recycling day",
+      "put out the recycling"
+    ],
+    "examples": {
+      "2": "Recycling goes in the blue bins.",
+      "3": "They collect the recycling on Tuesday."
+    },
+    "gap": {
+      "sentence": "Bottles and paper go in the blue ___ bins.",
+      "distractors": [
+        "rubbish chute",
+        "parking"
+      ],
+      "answer": "recycling"
+    }
+  },
+  "figure out": {
+    "band": 3,
+    "pos": "phrasal verb",
+    "synonyms": [
+      "work out",
+      "understand"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "I'm still figuring out",
+      "figure out how"
+    ],
+    "examples": {
+      "3": "I'm trying to figure out the rubbish rules.",
+      "4": "I'm still figuring out the building."
+    },
+    "gap": {
+      "sentence": "I'm still trying to ___ how the recycling works.",
+      "distractors": [
+        "figure in",
+        "figure up"
+      ],
+      "answer": "figure out"
+    }
+  },
+  "chute": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "rubbish chute"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "the rubbish chute",
+      "next to the lift"
+    ],
+    "examples": {
+      "3": "Normal rubbish goes in the chute.",
+      "4": "Don't put bottles down the chute; they go in the recycling bins."
+    },
+    "gap": {
+      "sentence": "Normal rubbish goes in the ___ next to the lift.",
+      "distractors": [
+        "shoot",
+        "chart"
+      ]
+    }
+  },
+  "see you around": {
+    "band": 2,
+    "pos": "expression",
+    "synonyms": [
+      "see you"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "See you around!"
+    ],
+    "examples": {
+      "2": "Thanks! See you around.",
+      "3": "Anytime! See you around, Kenji."
+    },
+    "gap": {
+      "sentence": "Thanks for your help. See you ___!",
+      "distractors": [
+        "about",
+        "arrive"
+      ],
+      "answer": "around"
+    }
   }
 }

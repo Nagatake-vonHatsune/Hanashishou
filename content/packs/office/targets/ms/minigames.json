@@ -66,5 +66,30 @@
       "luar kawasan"
     ],
     "count": 3
+  },
+  "dinner_reply": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Terima kasih ajak!",
+        "role": "opener"
+      },
+      {
+        "text": "Saya nak datang.",
+        "role": "request"
+      },
+      {
+        "text": "Pukul berapa",
+        "role": "time"
+      },
+      {
+        "text": "mula?",
+        "role": "detail"
+      }
+    ],
+    "distractors": [
+      "tengoklah nanti,",
+      "datang tak?"
+    ]
   }
 }

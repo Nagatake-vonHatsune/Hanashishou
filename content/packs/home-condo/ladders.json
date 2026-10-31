@@ -142,5 +142,89 @@
         "impact_statement"
       ]
     }
+  },
+  "introduce_self": {
+    "1": {
+      "text": "Hello. I'm Kenji. I live in 12-3A.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Hello, yes, I'm Kenji. I just moved into 12-3A. Nice to meet you.",
+      "features": [
+        "polite_opener",
+        "phrasal_verb"
+      ]
+    },
+    "3": {
+      "text": "Hi, yes, that's me. I'm Kenji. I moved into 12-3A last week. Nice to meet you.",
+      "features": [
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "Hi, yes, I'm Kenji. I moved into 12-3A last week, so I'm still finding my way around. Nice to meet you.",
+      "features": [
+        "natural_idiom",
+        "adds_detail"
+      ]
+    }
+  },
+  "small_talk_answer": {
+    "1": {
+      "text": "I'm from Japan. I work in KL.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "I'm from Osaka, in Japan. I work at a company near KL Sentral.",
+      "features": [
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "I'm from Osaka. I came over for work, at an office near KL Sentral. How about you?",
+      "features": [
+        "asks_back",
+        "phrasal_verb"
+      ]
+    },
+    "4": {
+      "text": "Osaka, originally. I came over with my company about a month ago. Have you lived here long?",
+      "features": [
+        "natural_idiom",
+        "asks_back"
+      ]
+    }
+  },
+  "ask_rules": {
+    "1": {
+      "text": "Where do I put my rubbish?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Sorry to bother you. Where do I throw my rubbish?",
+      "features": [
+        "apology_opener"
+      ]
+    },
+    "3": {
+      "text": "Sorry to bother you. Could you tell me where the rubbish goes, and how recycling works here?",
+      "features": [
+        "softer_modal",
+        "adds_second_point"
+      ]
+    },
+    "4": {
+      "text": "Sorry to bother you. I'm still figuring out the building: where should the rubbish go, and is there a day for recycling?",
+      "features": [
+        "explains_why",
+        "adds_second_point"
+      ]
+    }
   }
 }

@@ -146,5 +146,94 @@
         "humble_keigo"
       ]
     }
+  },
+  "accept_invite": {
+    "1": {
+      "text": "はい、行きます。ありがとうございます。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "はい、ぜひ行きたいです。誘ってくれて、ありがとうございます。",
+      "features": [
+        "natural_idiom",
+        "reason_phrase"
+      ]
+    },
+    "3": {
+      "text": "ありがとうございます、ぜひ参加させてください。何時からですか。",
+      "features": [
+        "humble_keigo",
+        "adds_second_point"
+      ]
+    },
+    "4": {
+      "text": "お声がけいただき、ありがとうございます。ぜひ参加させていただきます。場所と開始時間を教えていただけますか。",
+      "features": [
+        "appreciation_verb",
+        "humble_keigo",
+        "adds_second_point"
+      ]
+    }
+  },
+  "say_preference": {
+    "1": {
+      "text": "すみません、お酒は飲みません。ジュースをお願いします。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "すみません、お酒は飲めないんです。ソフトドリンクでもいいですか。",
+      "features": [
+        "open_ending",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "実はお酒が飲めないんです。ソフトドリンクで参加してもかまいませんか。",
+      "features": [
+        "natural_idiom",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "せっかくなのですが、お酒は控えておりまして。ソフトドリンクで参加させていただいてもよろしいでしょうか。",
+      "features": [
+        "cushion_word",
+        "humble_keigo",
+        "indirect_request"
+      ]
+    }
+  },
+  "say_late": {
+    "1": {
+      "text": "すみません。遅れます。20分ぐらいです。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "すみません、会議が終わらなくて。20分ぐらいで着きます。",
+      "features": [
+        "gives_reason",
+        "time_estimate"
+      ]
+    },
+    "3": {
+      "text": "申し訳ありません、会議が長引いてしまって。20分ほどで着きますので、先に始めていてください。",
+      "features": [
+        "precise_noun",
+        "considers_others"
+      ]
+    },
+    "4": {
+      "text": "大変申し訳ありません、会議が長引いてしまいました。今出ますので、19時50分ごろには着くと思います。どうぞ先に始めていてください。",
+      "features": [
+        "precise_detail",
+        "considers_others"
+      ]
+    }
   }
 }

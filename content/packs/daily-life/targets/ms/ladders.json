@@ -150,5 +150,180 @@
         "affixed_verbs"
       ]
     }
+  },
+  "explain_return": {
+    "1": {
+      "text": "Baju ini kecil sangat.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Hai, saya beli baju ini semalam, tapi kecil sangat.",
+      "features": [
+        "polite_opener",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "Hai, saya beli baju ini di sini semalam, tetapi saiznya kecil sedikit. Boleh saya tukar dengan saiz yang lebih besar?",
+      "features": [
+        "hedge",
+        "polite_request"
+      ]
+    },
+    "4": {
+      "text": "Hai, saya membeli baju ini di sini semalam, tetapi ternyata saiznya terlalu kecil. Bolehkah saya menukarnya? Saya ada resit.",
+      "features": [
+        "natural_idiom",
+        "possibility_question",
+        "shows_proof"
+      ]
+    }
+  },
+  "choose_exchange": {
+    "1": {
+      "text": "Okey. Saiz M, ya.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Okey, tak apa. Boleh tukar ke saiz M?",
+      "features": [
+        "reassurance",
+        "direct_request"
+      ]
+    },
+    "3": {
+      "text": "Tidak mengapa. Boleh saya tukar ke saiz M? Kalau tiada saiz M, saiz L pun boleh.",
+      "features": [
+        "polite_request",
+        "offers_alternative"
+      ]
+    },
+    "4": {
+      "text": "Tiada masalah, pertukaran pun baik. Bolehkah saya menukarnya dengan saiz M? Kalau stok saiz M sudah habis, saiz L pun sesuai.",
+      "features": [
+        "positive_agreement",
+        "offers_alternative",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "buy_again": {
+    "1": {
+      "text": "Ya. Biru, saiz M.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Ya, boleh. Baju yang sama, warna biru, saiz M.",
+      "features": [
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "Ya, yang sama warna biru, saiz M. Boleh saya cuba dulu?",
+      "features": [
+        "adds_second_point"
+      ]
+    },
+    "4": {
+      "text": "Ya, fesyen yang sama warna biru, saiz M. Bolehkah saya mencubanya dahulu, untuk memastikan saiznya betul?",
+      "features": [
+        "indirect_request",
+        "gives_reason",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "send_parcel": {
+    "1": {
+      "text": "Ke Jepun, ya.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Ya, saya nak hantar bungkusan ini ke Jepun.",
+      "features": [
+        "polite_opener"
+      ]
+    },
+    "3": {
+      "text": "Hai, saya nak hantar ini ke Jepun. Isinya makanan ringan dan buku.",
+      "features": [
+        "adds_detail"
+      ]
+    },
+    "4": {
+      "text": "Hai, saya ingin menghantar bungkusan ini ke Osaka, Jepun. Isinya hanya makanan ringan dan beberapa buah buku, tiada barang yang mudah pecah.",
+      "features": [
+        "formal_request",
+        "precise_detail",
+        "adds_detail"
+      ]
+    }
+  },
+  "choose_speed": {
+    "1": {
+      "text": "Pos udara, ya.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Pos udara, ya. Keluarga saya nak cepat.",
+      "features": [
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "Saya pilih pos udara. Makanan ringan itu mungkin tamat tempoh kalau ambil masa dua bulan.",
+      "features": [
+        "gives_reason",
+        "hedge"
+      ]
+    },
+    "4": {
+      "text": "Pos udara, ya. Dua bulan agak lama; sesetengah makanan ringan itu akan tamat tempoh pada masa itu.",
+      "features": [
+        "hedge",
+        "gives_reason"
+      ]
+    }
+  },
+  "follow_up": {
+    "1": {
+      "text": "Bungkusan saya belum sampai.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Helo, saya hantar bungkusan ke Jepun, tapi belum sampai lagi.",
+      "features": [
+        "polite_opener",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "Hai, saya menghantar bungkusan ke Jepun melalui pos udara sepuluh hari lalu, tetapi masih belum sampai. Boleh tolong semak di mana bungkusan itu?",
+      "features": [
+        "duration",
+        "polite_request",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Hai, saya ingin membuat susulan tentang bungkusan yang saya hantar ke Jepun melalui pos udara sepuluh hari lalu. Bungkusan itu masih belum sampai. Bolehkah tolong semak statusnya?",
+      "features": [
+        "formal_request",
+        "precise_noun",
+        "affixed_verbs"
+      ]
+    }
   }
 }

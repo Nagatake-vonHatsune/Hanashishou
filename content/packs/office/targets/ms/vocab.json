@@ -837,5 +837,275 @@
         "Dia sempat membantu."
       ]
     }
+  },
+  "jemput": {
+    "band": 2,
+    "pos": "verb",
+    "synonyms": [
+      "ajak"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "jemput ke majlis",
+      "jemput makan"
+    ],
+    "examples": {
+      "2": "Dia jemput saya ke majlis.",
+      "3": "Terima kasih kerana jemput saya."
+    },
+    "gap": {
+      "sentence": "Mei Ling nak ___ anda ke majlis perpisahan.",
+      "distractors": [
+        "jumpa",
+        "jaga"
+      ]
+    }
+  },
+  "majlis perpisahan": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [
+      "majlis sambutan"
+    ],
+    "collocations": [
+      "majlis perpisahan Arif"
+    ],
+    "examples": {
+      "3": "Jumaat ini ada majlis perpisahan Arif.",
+      "4": "Majlis perpisahan diadakan sebelum Arif berpindah ke Pulau Pinang."
+    },
+    "gap": {
+      "sentence": "Arif berhenti kerja, jadi ada ___ untuk dia.",
+      "distractors": [
+        "majlis perkahwinan",
+        "majlis hari jadi"
+      ]
+    }
+  },
+  "ajak": {
+    "band": 1,
+    "pos": "verb",
+    "synonyms": [
+      "jemput"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "terima kasih ajak",
+      "ajak makan"
+    ],
+    "examples": {
+      "1": "Terima kasih ajak!",
+      "3": "Dia ajak saya makan malam bersama pasukan."
+    },
+    "gap": {
+      "sentence": "Terima kasih ___ saya!",
+      "distractors": [
+        "ajar",
+        "ambil"
+      ],
+      "answer": "ajak"
+    },
+    "nuance": {
+      "options": [
+        "ajak",
+        "jemput",
+        "paksa"
+      ],
+      "situation": "Kawan sepejabat ajak anda makan bersama. Anda nak ucap terima kasih dengan mesra.",
+      "why": "\"Terima kasih ajak!\" is warm and casual between colleagues. \"Jemput\" is a little more formal; \"paksa\" means to force."
+    }
+  },
+  "hadir": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "datang"
+    ],
+    "antonyms": [
+      "tidak hadir"
+    ],
+    "collocations": [
+      "hadir ke majlis",
+      "ingin hadir"
+    ],
+    "examples": {
+      "3": "Saya akan hadir.",
+      "4": "Saya memang ingin hadir ke majlis itu."
+    },
+    "gap": {
+      "sentence": "Terima kasih kerana menjemput saya; saya memang ingin ___.",
+      "distractors": [
+        "hadiah",
+        "hidang"
+      ]
+    }
+  },
+  "pedas": {
+    "band": 1,
+    "pos": "adjective",
+    "synonyms": [],
+    "antonyms": [
+      "tidak pedas"
+    ],
+    "collocations": [
+      "pedas sikit",
+      "sangat pedas",
+      "makan pedas"
+    ],
+    "examples": {
+      "1": "Saya boleh makan pedas sikit.",
+      "3": "Makanan di sana agak pedas."
+    },
+    "gap": {
+      "sentence": "Sambal ini sangat ___.",
+      "distractors": [
+        "manis",
+        "masin"
+      ]
+    },
+    "opposite": {
+      "sentence": "Kari ini pedas.",
+      "answer": "Kari ini tidak pedas.",
+      "distractors": [
+        "Kari ini panas.",
+        "Kari ini sedap."
+      ]
+    }
+  },
+  "tak tahan": {
+    "band": 2,
+    "pos": "expression",
+    "synonyms": [
+      "tidak tahan"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "tak tahan pedas",
+      "tak tahan sejuk"
+    ],
+    "examples": {
+      "2": "Saya tak tahan pedas.",
+      "3": "Saya tak tahan makanan yang sangat pedas."
+    },
+    "gap": {
+      "sentence": "Saya ___ makanan yang sangat pedas.",
+      "distractors": [
+        "tak tahu",
+        "tak tahun"
+      ],
+      "answer": "tak tahan"
+    }
+  },
+  "lauk": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "hidangan"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "lauk yang kurang pedas",
+      "beberapa lauk"
+    ],
+    "examples": {
+      "2": "Saya nak lauk yang tak pedas.",
+      "3": "Boleh ada satu dua lauk yang kurang pedas?"
+    },
+    "gap": {
+      "sentence": "Saya order juga beberapa ___ yang tak pedas.",
+      "distractors": [
+        "laut",
+        "lagu"
+      ]
+    }
+  },
+  "sesuai dengan": {
+    "band": 4,
+    "pos": "expression",
+    "synonyms": [
+      "cocok dengan"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "kurang sesuai dengan perut saya"
+    ],
+    "examples": {
+      "3": "Makanan pedas kurang sesuai dengan saya.",
+      "4": "Makanan yang terlalu pedas kurang sesuai dengan perut saya."
+    },
+    "gap": {
+      "sentence": "Makanan terlalu pedas kurang ___ perut saya.",
+      "distractors": [
+        "sesuai untuk tahu",
+        "suka dengan"
+      ],
+      "answer": "sesuai dengan"
+    }
+  },
+  "terlajak": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "melebihi masa"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "terlajak masa"
+    ],
+    "examples": {
+      "3": "Mesyuarat terlajak masa.",
+      "4": "Maaf, mesyuarat saya terlajak masa dua puluh minit."
+    },
+    "gap": {
+      "sentence": "Maaf, mesyuarat saya ___ masa.",
+      "distractors": [
+        "terlupa",
+        "terlambat sangat"
+      ]
+    }
+  },
+  "berlarutan": {
+    "band": 4,
+    "pos": "verb",
+    "synonyms": [
+      "terlajak"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "mesyuarat berlarutan"
+    ],
+    "examples": {
+      "3": "Mesyuarat itu berlarutan.",
+      "4": "Maaf sangat-sangat, mesyuarat saya berlarutan."
+    },
+    "gap": {
+      "sentence": "Maaf, mesyuarat saya ___ hingga pukul 7.30.",
+      "distractors": [
+        "berlari",
+        "berlaku"
+      ]
+    }
+  },
+  "simpan tempat": {
+    "band": 2,
+    "pos": "expression",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "simpan tempat untuk awak"
+    ],
+    "examples": {
+      "2": "Kami simpan tempat untuk awak.",
+      "3": "Tak apa! Kami simpan tempat di sebelah Arif."
+    },
+    "gap": {
+      "sentence": "Tak apa! Kami ___ tempat untuk awak.",
+      "distractors": [
+        "simpan duit",
+        "sampai"
+      ],
+      "answer": "simpan"
+    }
   }
 }

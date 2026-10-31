@@ -836,5 +836,450 @@
         "menu"
       ]
     }
+  },
+  "resit": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "simpan resit",
+      "tunjuk resit",
+      "pada resit"
+    ],
+    "examples": {
+      "1": "Ini resitnya.",
+      "3": "Simpan resit itu; anda perlukannya untuk tukar barang."
+    },
+    "gap": {
+      "sentence": "Boleh saya tengok ___?",
+      "distractors": [
+        "resepi",
+        "tiket wayang"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "Saya ada resepi untuk baju ini.",
+        "Saya hilang resit saya punya."
+      ],
+      "why": "\"Resit\" is the paper from the shop. A \"resepi\" is a cooking recipe."
+    }
+  },
+  "tukar": {
+    "band": 1,
+    "pos": "verb",
+    "synonyms": [
+      "ganti"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "tukar saiz",
+      "tukar barang",
+      "tukar ke"
+    ],
+    "examples": {
+      "1": "Boleh tukar?",
+      "3": "Boleh saya tukar dengan saiz yang lebih besar?"
+    },
+    "gap": {
+      "sentence": "Boleh saya ___ ke saiz M?",
+      "distractors": [
+        "tutup",
+        "tulis"
+      ]
+    }
+  },
+  "saiz": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "ukuran"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "saiz M",
+      "saiz besar",
+      "saiz yang sesuai"
+    ],
+    "examples": {
+      "1": "Saiz M, ya.",
+      "3": "Saiznya kecil sedikit."
+    },
+    "gap": {
+      "sentence": "Baju ini ___ S. Saya nak M.",
+      "distractors": [
+        "warna",
+        "harga"
+      ]
+    }
+  },
+  "ternyata": {
+    "band": 4,
+    "pos": "adverb",
+    "synonyms": [
+      "rupa-rupanya"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "ternyata terlalu kecil"
+    ],
+    "examples": {
+      "3": "Ternyata baju itu kecil.",
+      "4": "Saya cuba di rumah, dan ternyata saiznya terlalu kecil."
+    },
+    "gap": {
+      "sentence": "Saya cuba di rumah, dan ___ saiznya terlalu kecil.",
+      "distractors": [
+        "tertanya",
+        "teringat"
+      ]
+    }
+  },
+  "bayaran balik": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "refund"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "buat bayaran balik",
+      "minta bayaran balik"
+    ],
+    "examples": {
+      "3": "Kedai ini tak buat bayaran balik.",
+      "4": "Bayaran balik tidak dibenarkan, tetapi pertukaran boleh dibuat dalam tujuh hari."
+    },
+    "gap": {
+      "sentence": "Maaf, kami tak boleh buat ___, tapi boleh tukar barang.",
+      "distractors": [
+        "bayaran awal",
+        "balik kampung"
+      ]
+    },
+    "nuance": {
+      "options": [
+        "bayaran balik",
+        "pertukaran",
+        "diskaun"
+      ],
+      "situation": "Anda mahu duit anda dipulangkan, bukan baju lain.",
+      "why": "\"Bayaran balik\" gives your money back. \"Pertukaran\" gives another item; \"diskaun\" lowers the price."
+    }
+  },
+  "stok": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "stok habis",
+      "ada stok"
+    ],
+    "examples": {
+      "3": "Stok saiz M sudah habis.",
+      "4": "Kalau stok saiz M sudah habis, saiz L pun sesuai."
+    },
+    "gap": {
+      "sentence": "Maaf, ___ saiz M sudah habis.",
+      "distractors": [
+        "stoking",
+        "stor"
+      ]
+    }
+  },
+  "cuba": {
+    "band": 1,
+    "pos": "verb",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "cuba dulu",
+      "cuba pakai"
+    ],
+    "examples": {
+      "1": "Boleh saya cuba?",
+      "3": "Boleh saya cuba dulu sebelum beli?"
+    },
+    "gap": {
+      "sentence": "Boleh saya ___ baju ini dulu?",
+      "distractors": [
+        "curi",
+        "cuci"
+      ]
+    }
+  },
+  "bilik persalinan": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "bilik persalinan di belakang"
+    ],
+    "examples": {
+      "2": "Di mana bilik persalinan?",
+      "3": "Bilik persalinan di belakang kedai."
+    },
+    "gap": {
+      "sentence": "Awak boleh cuba di ___ di belakang.",
+      "distractors": [
+        "bilik tidur",
+        "bilik mesyuarat"
+      ]
+    }
+  },
+  "pejabat pos": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "ke pejabat pos",
+      "di pejabat pos"
+    ],
+    "examples": {
+      "1": "Saya pergi ke pejabat pos.",
+      "3": "Di pejabat pos, anda ambil nombor giliran dulu."
+    },
+    "gap": {
+      "sentence": "Saya nak pos bungkusan di ___.",
+      "distractors": [
+        "pejabat tanah",
+        "balai bomba"
+      ]
+    }
+  },
+  "makanan ringan": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "snek"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "makanan ringan tempatan"
+    ],
+    "examples": {
+      "1": "Ini makanan ringan.",
+      "3": "Keluarga saya suka makanan ringan Malaysia."
+    },
+    "gap": {
+      "sentence": "Isinya ___ dan buku.",
+      "distractors": [
+        "makanan berat",
+        "ubat"
+      ]
+    }
+  },
+  "bungkusan": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "parsel",
+      "kotak"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "hantar bungkusan",
+      "pos bungkusan"
+    ],
+    "examples": {
+      "1": "Saya nak pos bungkusan.",
+      "3": "Bungkusan itu masih belum sampai."
+    },
+    "gap": {
+      "sentence": "Saya nak hantar ___ ini ke Jepun.",
+      "distractors": [
+        "bungkus nasi",
+        "bunga"
+      ]
+    }
+  },
+  "isi": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "kandungan"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "isinya",
+      "isi bungkusan"
+    ],
+    "examples": {
+      "2": "Isinya buku.",
+      "3": "Isinya makanan ringan dan buku."
+    },
+    "gap": {
+      "sentence": "___nya makanan ringan dan buku.",
+      "distractors": [
+        "Isu",
+        "Iri"
+      ],
+      "answer": "Isi"
+    }
+  },
+  "mudah pecah": {
+    "band": 3,
+    "pos": "adjective",
+    "synonyms": [
+      "rapuh"
+    ],
+    "antonyms": [
+      "kukuh"
+    ],
+    "collocations": [
+      "barang mudah pecah"
+    ],
+    "examples": {
+      "3": "Ada barang mudah pecah?",
+      "4": "Tiada barang yang mudah pecah dalam bungkusan ini."
+    },
+    "gap": {
+      "sentence": "Buku saja, tiada barang yang ___.",
+      "distractors": [
+        "mudah lapar",
+        "mudah marah"
+      ],
+      "answer": "mudah pecah"
+    }
+  },
+  "pos udara": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [
+      "pos laut"
+    ],
+    "collocations": [
+      "hantar melalui pos udara"
+    ],
+    "examples": {
+      "2": "Pos udara, ya.",
+      "3": "Pos udara sampai dalam kira-kira seminggu."
+    },
+    "gap": {
+      "sentence": "Saya nak cepat, jadi saya pilih ___.",
+      "distractors": [
+        "pos laut",
+        "pos darat"
+      ]
+    }
+  },
+  "pos laut": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [
+      "pos udara"
+    ],
+    "collocations": [
+      "hantar melalui pos laut"
+    ],
+    "examples": {
+      "3": "Pos laut ambil masa dua bulan.",
+      "4": "Pos laut lebih murah, tetapi makanan mungkin tamat tempoh."
+    },
+    "gap": {
+      "sentence": "___ lebih murah, tetapi ambil masa dua bulan.",
+      "distractors": [
+        "Pos udara",
+        "Poslaju"
+      ]
+    }
+  },
+  "tamat tempoh": {
+    "band": 3,
+    "pos": "expression",
+    "synonyms": [
+      "luput"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "tarikh tamat tempoh",
+      "sudah tamat tempoh"
+    ],
+    "examples": {
+      "3": "Makanan itu mungkin tamat tempoh.",
+      "4": "Sesetengah makanan ringan itu akan tamat tempoh pada masa itu."
+    },
+    "gap": {
+      "sentence": "Kalau ambil masa dua bulan, makanan itu mungkin ___.",
+      "distractors": [
+        "tamat sekolah",
+        "tutup kedai"
+      ],
+      "answer": "tamat tempoh"
+    }
+  },
+  "borang kastam": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "isi borang kastam"
+    ],
+    "examples": {
+      "3": "Isi borang kastam ini.",
+      "4": "Dalam borang kastam, tulis apa isinya, berapa banyak, dan nilainya."
+    },
+    "gap": {
+      "sentence": "Untuk pos ke luar negara, isi ___: barang apa dan nilainya.",
+      "distractors": [
+        "borang bank",
+        "menu"
+      ]
+    }
+  },
+  "nombor tracking": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "nombor penjejakan"
+    ],
+    "antonyms": [],
+    "notes": {
+      "nombor penjejakan": "formal term used in official notices"
+    },
+    "collocations": [
+      "semak nombor tracking"
+    ],
+    "examples": {
+      "2": "Ini nombor tracking saya.",
+      "3": "Simpan nombor tracking itu kalau bungkusan lambat."
+    },
+    "gap": {
+      "sentence": "___ awak EM 0427 MY.",
+      "distractors": [
+        "Nombor telefon",
+        "Nombor bilik"
+      ]
+    }
+  },
+  "status": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "keadaan"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "semak status",
+      "status bungkusan"
+    ],
+    "examples": {
+      "3": "Boleh semak statusnya?",
+      "4": "Bolehkah tolong semak status bungkusan saya?"
+    },
+    "gap": {
+      "sentence": "Bolehkah tolong semak ___ bungkusan saya?",
+      "distractors": [
+        "statistik",
+        "stesen"
+      ]
+    }
   }
 }

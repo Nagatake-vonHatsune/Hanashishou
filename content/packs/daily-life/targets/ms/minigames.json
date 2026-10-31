@@ -25,5 +25,39 @@
       "bagi",
       "bayar"
     ]
+  },
+  "return_request": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Hai, saya beli baju ini semalam,",
+        "role": "opener"
+      },
+      {
+        "text": "tapi kecil sangat.",
+        "role": "reason"
+      },
+      {
+        "text": "Boleh saya tukar",
+        "role": "request"
+      },
+      {
+        "text": "dengan saiz besar?",
+        "role": "detail"
+      }
+    ],
+    "distractors": [
+      "bagi balik duit,",
+      "boleh ke tak?"
+    ]
+  },
+  "parcel_contents_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "Dua kotak makanan ringan dan tiga buah buku.",
+    "distractors": [
+      "biji",
+      "ekor"
+    ]
   }
 }

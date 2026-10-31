@@ -10,6 +10,14 @@
     "Waiter": {
       "name": "Waiter (mamak restaurant)",
       "avatar": "🍽️"
+    },
+    "Assistant": {
+      "name": "Shop assistant",
+      "avatar": "👕"
+    },
+    "Clerk": {
+      "name": "Post office clerk",
+      "avatar": "📮"
     }
   },
   "chapters": [
@@ -52,6 +60,46 @@
             {
               "id": "m2_wrong_drink",
               "minutes": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shopping",
+      "episodes": [
+        {
+          "id": "return_item",
+          "story": "return_item",
+          "minutes": 7,
+          "scenes": [
+            {
+              "id": "r1_the_problem",
+              "minutes": 4
+            },
+            {
+              "id": "r2_next_time",
+              "minutes": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "errands",
+      "episodes": [
+        {
+          "id": "post_parcel",
+          "story": "post_parcel",
+          "minutes": 8,
+          "scenes": [
+            {
+              "id": "p1_counter",
+              "minutes": 5
+            },
+            {
+              "id": "p2_follow_up",
+              "minutes": 3
             }
           ]
         }

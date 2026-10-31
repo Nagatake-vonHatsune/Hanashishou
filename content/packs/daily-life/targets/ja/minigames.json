@@ -25,5 +25,39 @@
       "払う",
       "ください"
     ]
+  },
+  "return_request": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "すみません、昨日これを買ったんですが、",
+        "role": "opener"
+      },
+      {
+        "text": "小さすぎました。",
+        "role": "reason"
+      },
+      {
+        "text": "大きいサイズに",
+        "role": "detail"
+      },
+      {
+        "text": "交換していただけますか。",
+        "role": "request"
+      }
+    ],
+    "distractors": [
+      "お金を返して。",
+      "だめですか？"
+    ]
+  },
+  "parcel_contents_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "お菓子 2箱 と 本 3冊 です。",
+    "distractors": [
+      "2本",
+      "3枚"
+    ]
   }
 }

@@ -142,5 +142,177 @@
         "precise_detail"
       ]
     }
+  },
+  "explain_return": {
+    "1": {
+      "text": "This shirt is too small.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Hi, I bought this shirt yesterday, but it's too small.",
+      "features": [
+        "polite_opener",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "Hi, I bought this here yesterday, but it's a bit too small. Could I exchange it for a bigger size?",
+      "features": [
+        "hedge",
+        "softer_modal"
+      ]
+    },
+    "4": {
+      "text": "Hi, I bought this shirt here yesterday, but it turns out it's a size too small. Would it be possible to exchange it? I have the receipt.",
+      "features": [
+        "natural_idiom",
+        "possibility_question",
+        "shows_proof"
+      ]
+    }
+  },
+  "choose_exchange": {
+    "1": {
+      "text": "OK. Size M, please.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "OK, no problem. Can I change it to size M?",
+      "features": [
+        "reassurance",
+        "direct_request"
+      ]
+    },
+    "3": {
+      "text": "That's fine. Could I change it to an M, please? If there's no M, an L is OK.",
+      "features": [
+        "softer_modal",
+        "offers_alternative"
+      ]
+    },
+    "4": {
+      "text": "No problem, an exchange is fine. Could I swap it for a medium? If you're out of mediums, a large would work too.",
+      "features": [
+        "positive_agreement",
+        "natural_idiom",
+        "offers_alternative"
+      ]
+    }
+  },
+  "buy_again": {
+    "1": {
+      "text": "Yes. Blue, size M, please.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Yes, please. The same shirt in blue, size M.",
+      "features": [
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "Yes, the same one in blue, in a medium, please. Could I try it on first?",
+      "features": [
+        "softer_modal",
+        "adds_second_point"
+      ]
+    },
+    "4": {
+      "text": "Yes, please: the same style in blue, in a medium. Would it be OK if I tried it on first, just to be sure?",
+      "features": [
+        "indirect_request",
+        "gives_reason"
+      ]
+    }
+  },
+  "send_parcel": {
+    "1": {
+      "text": "To Japan, please.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Yes, I'd like to send this parcel to Japan, please.",
+      "features": [
+        "polite_opener"
+      ]
+    },
+    "3": {
+      "text": "Hi, I'd like to send this to Japan, please. It's snacks and books.",
+      "features": [
+        "adds_detail"
+      ]
+    },
+    "4": {
+      "text": "Hi, I'd like to send this parcel to Osaka, Japan, please. It's just snacks and a few books, nothing fragile.",
+      "features": [
+        "precise_detail",
+        "adds_detail"
+      ]
+    }
+  },
+  "choose_speed": {
+    "1": {
+      "text": "Air, please.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Air, please. My family needs it soon.",
+      "features": [
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "I'll go with air, please. The snacks might expire if it takes two months.",
+      "features": [
+        "natural_idiom",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "Air, please. Two months is a bit long: some of the snacks would expire by then.",
+      "features": [
+        "hedge",
+        "gives_reason"
+      ]
+    }
+  },
+  "follow_up": {
+    "1": {
+      "text": "My parcel is not there.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Hello, I sent a parcel to Japan, but it hasn't arrived yet.",
+      "features": [
+        "polite_opener",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "Hi, I sent a parcel to Japan by air ten days ago, and it still hasn't arrived. Could you check where it is?",
+      "features": [
+        "duration",
+        "softer_modal"
+      ]
+    },
+    "4": {
+      "text": "Hi, I'm following up on a parcel I sent to Japan by air ten days ago. It hasn't arrived yet. Could you check its status?",
+      "features": [
+        "phrasal_verb",
+        "precise_noun"
+      ]
+    }
   }
 }

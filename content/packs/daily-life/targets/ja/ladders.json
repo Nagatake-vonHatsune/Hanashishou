@@ -149,5 +149,176 @@
         "open_ending"
       ]
     }
+  },
+  "explain_return": {
+    "1": {
+      "text": "このシャツ、小さいです。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "すみません、昨日このシャツを買ったんですが、小さすぎました。",
+      "features": [
+        "apology_opener",
+        "open_ending"
+      ]
+    },
+    "3": {
+      "text": "すみません、昨日こちらで買ったんですが、サイズが少し小さかったんです。大きいサイズに交換していただけますか。",
+      "features": [
+        "precise_detail",
+        "te_itadakemasu"
+      ]
+    },
+    "4": {
+      "text": "恐れ入ります。昨日こちらで購入したシャツなんですが、着てみたらサイズが合わなくて。交換していただくことは可能でしょうか。レシートはこちらです。",
+      "features": [
+        "cushion_word",
+        "possibility_question",
+        "shows_proof"
+      ]
+    }
+  },
+  "choose_exchange": {
+    "1": {
+      "text": "じゃあ、Mサイズをお願いします。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "わかりました。Mサイズに交換してもらえますか。",
+      "features": [
+        "reassurance",
+        "softer_modal"
+      ]
+    },
+    "3": {
+      "text": "大丈夫です。Mサイズに交換していただけますか。Mがなければ、Lでもかまいません。",
+      "features": [
+        "te_itadakemasu",
+        "offers_alternative"
+      ]
+    },
+    "4": {
+      "text": "承知しました。では、Mサイズと交換していただけますか。もしMの在庫がなければ、Lでも結構です。",
+      "features": [
+        "humble_keigo",
+        "offers_alternative",
+        "precise_noun"
+      ]
+    }
+  },
+  "buy_again": {
+    "1": {
+      "text": "はい。青のMをください。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "はい、お願いします。同じシャツの青で、Mサイズです。",
+      "features": [
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "はい、同じものの青で、Mをお願いします。先に試着してもいいですか。",
+      "features": [
+        "adds_second_point"
+      ]
+    },
+    "4": {
+      "text": "はい、同じデザインの青で、Mサイズをお願いします。念のため、先に試着させていただいてもよろしいですか。",
+      "features": [
+        "indirect_request",
+        "gives_reason"
+      ]
+    }
+  },
+  "send_parcel": {
+    "1": {
+      "text": "マレーシアまでお願いします。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "この小包をマレーシアに送りたいんですが。",
+      "features": [
+        "open_ending"
+      ]
+    },
+    "3": {
+      "text": "すみません、これをマレーシアに送りたいんですが。中身はお菓子と本です。",
+      "features": [
+        "adds_detail"
+      ]
+    },
+    "4": {
+      "text": "こちらの小包を、マレーシアのクアラルンプールまでお願いしたいんですが。中身はお菓子と本だけで、壊れやすいものは入っていません。",
+      "features": [
+        "precise_detail",
+        "adds_detail"
+      ]
+    }
+  },
+  "choose_speed": {
+    "1": {
+      "text": "航空便でお願いします。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "航空便でお願いします。家族が早くほしいので。",
+      "features": [
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "航空便にします。2か月かかると、お菓子の賞味期限が切れてしまうかもしれないので。",
+      "features": [
+        "gives_reason",
+        "hedge"
+      ]
+    },
+    "4": {
+      "text": "航空便でお願いします。2か月ですと、お菓子の賞味期限が切れてしまうおそれがありますので。",
+      "features": [
+        "gives_reason",
+        "polite_form"
+      ]
+    }
+  },
+  "follow_up": {
+    "1": {
+      "text": "小包がまだ届きません。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "すみません、マレーシアに小包を送ったんですが、まだ届いていないんです。",
+      "features": [
+        "apology_opener",
+        "open_ending"
+      ]
+    },
+    "3": {
+      "text": "10日前に航空便でマレーシアに小包を送ったんですが、まだ届いていないんです。どこにあるか調べていただけますか。",
+      "features": [
+        "duration",
+        "te_itadakemasu"
+      ]
+    },
+    "4": {
+      "text": "10日前に航空便で発送した小包についてお問い合わせしたいのですが。まだ届いていないようなので、状況を確認していただけますでしょうか。",
+      "features": [
+        "humble_keigo",
+        "precise_noun"
+      ]
+    }
   }
 }

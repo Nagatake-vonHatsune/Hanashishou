@@ -1005,5 +1005,497 @@
         "border"
       ]
     }
+  },
+  "receipt": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "proof of purchase"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "keep the receipt",
+      "show the receipt",
+      "on the receipt"
+    ],
+    "examples": {
+      "1": "Here is the receipt.",
+      "3": "Keep the receipt: you'll need it for an exchange."
+    },
+    "gap": {
+      "sentence": "Can I see the ___, please?",
+      "distractors": [
+        "recipe",
+        "ticket machine"
+      ]
+    },
+    "usage": {
+      "wrong": [
+        "Can I have the recipe for this shirt?",
+        "I lost my receive."
+      ],
+      "why": "\"Receipt\" (the p is silent) is the paper from the shop. A \"recipe\" tells you how to cook."
+    }
+  },
+  "too small": {
+    "band": 1,
+    "pos": "expression",
+    "synonyms": [
+      "a size too small"
+    ],
+    "antonyms": [
+      "too big"
+    ],
+    "collocations": [
+      "a bit too small",
+      "way too small"
+    ],
+    "examples": {
+      "1": "This shirt is too small.",
+      "3": "It's a bit too small around the shoulders."
+    },
+    "gap": {
+      "sentence": "I can't wear it. It's ___ small.",
+      "distractors": [
+        "very much",
+        "so much"
+      ],
+      "answer": "too"
+    },
+    "opposite": {
+      "sentence": "The shirt is too small.",
+      "answer": "The shirt is too big.",
+      "distractors": [
+        "The shirt is a bit tight.",
+        "The shirt doesn't fit."
+      ]
+    }
+  },
+  "exchange": {
+    "band": 2,
+    "pos": "verb / noun",
+    "synonyms": [
+      "swap",
+      "change"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "exchange it for",
+      "exchange only",
+      "an exchange"
+    ],
+    "examples": {
+      "2": "Can I exchange this?",
+      "3": "Could I exchange it for a bigger size?"
+    },
+    "gap": {
+      "sentence": "Could I ___ it for a size M?",
+      "distractors": [
+        "refund",
+        "return back"
+      ]
+    }
+  },
+  "turn out": {
+    "band": 4,
+    "pos": "phrasal verb",
+    "synonyms": [
+      "prove to be"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "it turns out",
+      "turned out to be"
+    ],
+    "examples": {
+      "3": "It turned out to be too small.",
+      "4": "I tried it on at home, and it turns out it's a size too small."
+    },
+    "gap": {
+      "sentence": "I tried it on at home, and it ___ out it's too small.",
+      "distractors": [
+        "takes",
+        "gives"
+      ],
+      "answer": "turns"
+    }
+  },
+  "refund": {
+    "band": 2,
+    "pos": "noun / verb",
+    "synonyms": [
+      "money back"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "give a refund",
+      "no refund",
+      "get a refund"
+    ],
+    "examples": {
+      "2": "Sorry, no refund.",
+      "4": "The shop offers exchanges, but not refunds, after seven days."
+    },
+    "gap": {
+      "sentence": "Sorry, we can't give a ___, but you can exchange it.",
+      "distractors": [
+        "receipt",
+        "discount"
+      ]
+    },
+    "nuance": {
+      "options": [
+        "refund",
+        "exchange",
+        "discount"
+      ],
+      "situation": "You want your money back, not another shirt.",
+      "why": "A refund gives your money back. An exchange gives you another item; a discount lowers the price."
+    }
+  },
+  "swap": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "exchange"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "swap it for",
+      "swap sizes"
+    ],
+    "examples": {
+      "3": "Can I swap it for a medium?",
+      "4": "If you're out of mediums, could I swap it for a large instead?"
+    },
+    "gap": {
+      "sentence": "Could I ___ it for a medium?",
+      "distractors": [
+        "swing",
+        "switch off"
+      ]
+    }
+  },
+  "out of": {
+    "band": 3,
+    "pos": "expression",
+    "synonyms": [
+      "sold out of"
+    ],
+    "antonyms": [
+      "in stock"
+    ],
+    "collocations": [
+      "out of stock",
+      "we're out of mediums"
+    ],
+    "examples": {
+      "3": "Sorry, we're out of size M.",
+      "4": "If you're out of mediums, a large would work too."
+    },
+    "gap": {
+      "sentence": "Sorry, we're ___ size M today.",
+      "distractors": [
+        "out from",
+        "off of"
+      ],
+      "answer": "out of"
+    }
+  },
+  "try on": {
+    "band": 2,
+    "pos": "phrasal verb",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "try it on",
+      "try on a shirt"
+    ],
+    "examples": {
+      "2": "Can I try it on?",
+      "4": "Would it be OK if I tried it on first, just to be sure?"
+    },
+    "gap": {
+      "sentence": "Could I ___ it on first?",
+      "distractors": [
+        "test",
+        "wear"
+      ],
+      "answer": "try"
+    },
+    "usage": {
+      "wrong": [
+        "Can I try on it?",
+        "Can I wear it on?"
+      ],
+      "why": "With \"it\", the word goes in the middle: \"try it on\". With a noun, both work: \"try on the shirt\" or \"try the shirt on\"."
+    }
+  },
+  "fitting room": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "changing room"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "the fitting room is at the back"
+    ],
+    "examples": {
+      "2": "Where is the fitting room?",
+      "3": "The fitting room is at the back of the shop."
+    },
+    "gap": {
+      "sentence": "You can try it on in the ___ at the back.",
+      "distractors": [
+        "living room",
+        "waiting room"
+      ]
+    }
+  },
+  "parcel": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "package"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "send a parcel",
+      "parcel to Japan"
+    ],
+    "examples": {
+      "1": "I want to send a parcel.",
+      "3": "I'm sending a parcel of snacks to my family."
+    },
+    "gap": {
+      "sentence": "I'd like to send this ___ to Japan.",
+      "distractors": [
+        "parcel bag",
+        "postman"
+      ]
+    }
+  },
+  "snacks": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "nibbles"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "local snacks",
+      "snacks and books"
+    ],
+    "examples": {
+      "1": "It is snacks and books.",
+      "3": "My family loves Malaysian snacks."
+    },
+    "gap": {
+      "sentence": "It's just ___ and a few books.",
+      "distractors": [
+        "meals",
+        "medicine"
+      ]
+    }
+  },
+  "fragile": {
+    "band": 3,
+    "pos": "adjective",
+    "synonyms": [
+      "breakable",
+      "delicate"
+    ],
+    "antonyms": [
+      "sturdy",
+      "unbreakable"
+    ],
+    "collocations": [
+      "nothing fragile",
+      "mark it fragile"
+    ],
+    "examples": {
+      "3": "Is anything fragile inside?",
+      "4": "It's just snacks and books, nothing fragile."
+    },
+    "gap": {
+      "sentence": "It's only books, nothing ___.",
+      "distractors": [
+        "fragrant",
+        "final"
+      ]
+    },
+    "opposite": {
+      "sentence": "The glass is fragile.",
+      "answer": "The glass is unbreakable.",
+      "distractors": [
+        "The glass breaks easily.",
+        "The glass is thin."
+      ]
+    }
+  },
+  "by air": {
+    "band": 2,
+    "pos": "expression",
+    "synonyms": [
+      "airmail"
+    ],
+    "antonyms": [
+      "by sea",
+      "surface mail"
+    ],
+    "collocations": [
+      "send it by air"
+    ],
+    "examples": {
+      "2": "By air, please.",
+      "3": "I sent it by air ten days ago."
+    },
+    "gap": {
+      "sentence": "I'd like to send it ___, please. It's faster.",
+      "distractors": [
+        "by sky",
+        "on air"
+      ],
+      "answer": "by air"
+    }
+  },
+  "surface mail": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "sea mail"
+    ],
+    "antonyms": [
+      "airmail"
+    ],
+    "collocations": [
+      "by surface mail"
+    ],
+    "examples": {
+      "3": "Surface mail takes about two months.",
+      "4": "Surface mail is cheaper, but the snacks might expire."
+    },
+    "gap": {
+      "sentence": "___ is cheaper, but it takes about two months.",
+      "distractors": [
+        "Email",
+        "Airmail"
+      ]
+    }
+  },
+  "expire": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "go off",
+      "run out"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "expire soon",
+      "expiry date"
+    ],
+    "examples": {
+      "3": "The snacks expire in March.",
+      "4": "Some of the snacks would expire by then."
+    },
+    "gap": {
+      "sentence": "The snacks might ___ if it takes two months.",
+      "distractors": [
+        "expand",
+        "explain"
+      ]
+    }
+  },
+  "customs form": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "customs declaration"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "fill in the customs form"
+    ],
+    "examples": {
+      "3": "Please fill in the customs form.",
+      "4": "On the customs form, write what is inside, how many, and the value."
+    },
+    "gap": {
+      "sentence": "For parcels abroad, fill in a ___: contents and value.",
+      "distractors": [
+        "bank form",
+        "menu"
+      ]
+    }
+  },
+  "tracking number": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "check the tracking number",
+      "tracking number is"
+    ],
+    "examples": {
+      "2": "What is the tracking number?",
+      "3": "Keep the tracking number in case the parcel is late."
+    },
+    "gap": {
+      "sentence": "Your ___ is EM 0427 MY.",
+      "distractors": [
+        "phone number",
+        "room number"
+      ]
+    }
+  },
+  "follow up": {
+    "band": 3,
+    "pos": "phrasal verb",
+    "synonyms": [
+      "check on"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "follow up on",
+      "I'm following up"
+    ],
+    "examples": {
+      "3": "I'm calling to follow up.",
+      "4": "I'm following up on a parcel I sent ten days ago."
+    },
+    "gap": {
+      "sentence": "I'm calling to ___ up on my parcel.",
+      "distractors": [
+        "fall",
+        "pick"
+      ],
+      "answer": "follow"
+    }
+  },
+  "status": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "progress"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "check the status",
+      "parcel status"
+    ],
+    "examples": {
+      "3": "Could you check the status?",
+      "4": "Could you check the status of my parcel?"
+    },
+    "gap": {
+      "sentence": "Could you check the ___ of my parcel?",
+      "distractors": [
+        "statue",
+        "station"
+      ]
+    }
   }
 }

@@ -146,5 +146,91 @@
         "impact_statement"
       ]
     }
+  },
+  "introduce_self": {
+    "1": {
+      "text": "はい。リーです。1203号室です。よろしくお願いします。",
+      "features": [
+        "basic_statement",
+        "polite_form"
+      ]
+    },
+    "2": {
+      "text": "はい、リーです。先週1203号室に引っ越してきました。よろしくお願いします。",
+      "features": [
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "はい、そうです。先週1203号室に引っ越してきたリーと申します。どうぞよろしくお願いします。",
+      "features": [
+        "humble_keigo",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "はい、先週1203号室に越してまいりましたリーと申します。まだ慣れないことばかりですが、どうぞよろしくお願いいたします。",
+      "features": [
+        "humble_keigo",
+        "adds_detail"
+      ]
+    }
+  },
+  "small_talk_answer": {
+    "1": {
+      "text": "マレーシアから来ました。東京の会社で働いています。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "マレーシアのクアラルンプールから来ました。新宿の会社で働いています。",
+      "features": [
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "クアラルンプールから来ました。新宿の会社に勤めています。中島さんは、こちらは長いんですか。",
+      "features": [
+        "asks_back",
+        "natural_idiom"
+      ]
+    },
+    "4": {
+      "text": "出身はクアラルンプールです。会社の転勤で、1か月ほど前に日本に来ました。中島さんは、こちらにお住まいになって長いんですか。",
+      "features": [
+        "precise_noun",
+        "asks_back"
+      ]
+    }
+  },
+  "ask_rules": {
+    "1": {
+      "text": "ごみはどこに出しますか。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "すみません、ごみはどこに出せばいいですか。",
+      "features": [
+        "apology_opener"
+      ]
+    },
+    "3": {
+      "text": "お忙しいところすみません。ごみの出し方と、資源ごみの日を教えていただけますか。",
+      "features": [
+        "cushion_word",
+        "te_itadakemasu",
+        "adds_second_point"
+      ]
+    },
+    "4": {
+      "text": "夜分にすみません。まだこのマンションのことがよくわからなくて。ごみの置き場所と、分別のルールを教えていただけないでしょうか。",
+      "features": [
+        "explains_why",
+        "indirect_request"
+      ]
+    }
   }
 }

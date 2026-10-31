@@ -150,5 +150,94 @@
         "affixed_verbs"
       ]
     }
+  },
+  "accept_invite": {
+    "1": {
+      "text": "Ya, saya datang. Terima kasih.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Ya, saya nak datang. Terima kasih ajak!",
+      "features": [
+        "natural_idiom",
+        "reason_phrase"
+      ]
+    },
+    "3": {
+      "text": "Boleh, saya memang hendak datang, terima kasih! Pukul berapa majlis bermula?",
+      "features": [
+        "positive_agreement",
+        "adds_second_point"
+      ]
+    },
+    "4": {
+      "text": "Terima kasih kerana menjemput saya, saya memang ingin hadir. Di mana tempatnya, dan pukul berapa saya patut sampai?",
+      "features": [
+        "appreciation_verb",
+        "formal_request",
+        "adds_second_point"
+      ]
+    }
+  },
+  "say_preference": {
+    "1": {
+      "text": "Sikit boleh. Jangan pedas sangat.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Pedas sikit tak apa, tapi jangan pedas sangat, ya.",
+      "features": [
+        "contrast"
+      ]
+    },
+    "3": {
+      "text": "Saya boleh makan pedas sedikit, tetapi tak tahan makanan yang sangat pedas. Boleh ada satu dua lauk yang kurang pedas?",
+      "features": [
+        "natural_idiom",
+        "polite_request"
+      ]
+    },
+    "4": {
+      "text": "Pedas sedikit tidak menjadi masalah, tetapi makanan yang terlalu pedas kurang sesuai dengan perut saya. Bolehkah dipesan beberapa lauk yang kurang pedas?",
+      "features": [
+        "natural_idiom",
+        "passive_di",
+        "possibility_question"
+      ]
+    }
+  },
+  "say_late": {
+    "1": {
+      "text": "Maaf. Saya lambat. 20 minit.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Maaf, mesyuarat saya belum habis. Saya sampai dalam 20 minit.",
+      "features": [
+        "gives_reason",
+        "time_estimate"
+      ]
+    },
+    "3": {
+      "text": "Maaf sangat, mesyuarat saya terlajak masa. Saya sampai dalam kira-kira 20 minit. Mulalah dulu, jangan tunggu saya!",
+      "features": [
+        "natural_idiom",
+        "considers_others"
+      ]
+    },
+    "4": {
+      "text": "Maaf sangat-sangat, mesyuarat saya berlarutan. Saya bertolak sekarang dan sepatutnya sampai kira-kira pukul 7.50. Silakan pesan makanan dahulu tanpa saya.",
+      "features": [
+        "precise_detail",
+        "considers_others",
+        "affixed_verbs"
+      ]
+    }
   }
 }

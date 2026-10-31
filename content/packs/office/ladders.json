@@ -142,5 +142,91 @@
         "natural_idiom"
       ]
     }
+  },
+  "accept_invite": {
+    "1": {
+      "text": "Yes, I will come. Thank you.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Yes, I'd like to come. Thanks for asking!",
+      "features": [
+        "polite_opener",
+        "reason_phrase"
+      ]
+    },
+    "3": {
+      "text": "Sure, I'd love to come, thanks! What time does it start?",
+      "features": [
+        "natural_idiom",
+        "adds_second_point"
+      ]
+    },
+    "4": {
+      "text": "Thanks for thinking of me, I'd love to come. Where's it going to be, and what time should I be there?",
+      "features": [
+        "appreciation_verb",
+        "adds_second_point"
+      ]
+    }
+  },
+  "say_preference": {
+    "1": {
+      "text": "A little is OK. Not very spicy.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "A little spicy is OK, but not very spicy, please.",
+      "features": [
+        "contrast"
+      ]
+    },
+    "3": {
+      "text": "I'm OK with a little spice, but I can't handle very spicy food. Could there be one or two milder dishes?",
+      "features": [
+        "natural_idiom",
+        "softer_modal"
+      ]
+    },
+    "4": {
+      "text": "I'm fine with a bit of spice, but very spicy food doesn't agree with me. Would it be possible to include a couple of milder dishes?",
+      "features": [
+        "natural_idiom",
+        "possibility_question"
+      ]
+    }
+  },
+  "say_late": {
+    "1": {
+      "text": "Sorry. I am late. 20 minutes.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Sorry, my meeting is late. I'll be there in 20 minutes.",
+      "features": [
+        "gives_reason",
+        "time_estimate"
+      ]
+    },
+    "3": {
+      "text": "So sorry, my meeting ran over. I'll be there in about 20 minutes. Please start without me!",
+      "features": [
+        "phrasal_verb",
+        "considers_others"
+      ]
+    },
+    "4": {
+      "text": "Really sorry, my meeting ran over. I'm leaving now and should be there by about 7.50. Please go ahead and order without me.",
+      "features": [
+        "precise_detail",
+        "considers_others"
+      ]
+    }
   }
 }
