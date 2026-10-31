@@ -242,5 +242,99 @@
         "adds_second_point"
       ]
     }
+  },
+  "settling_in": {
+    "1": {
+      "text": "Ya, terima kasih. Tempat ini bagus.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Ya, terima kasih! Semua orang di sini baik sangat.",
+      "features": [
+        "positive_framing"
+      ]
+    },
+    "3": {
+      "text": "Sedikit demi sedikit, terima kasih! Di sini jauh lebih senyap berbanding rumah lama saya.",
+      "features": [
+        "natural_idiom",
+        "contrast",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Perlahan-lahan, terima kasih. Suasananya jauh lebih tenang berbanding kediaman saya dahulu, dan saya sangat menghargainya.",
+      "features": [
+        "appreciation_verb",
+        "contrast",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "steer_back": {
+    "1": {
+      "text": "Haha! Encik, ada bungkusan sampai ke pintu encik?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Merah jambu, wah! Oh ya, ada bungkusan saya sampai ke rumah encik tak? Silap hantar.",
+      "features": [
+        "positive_framing",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Merah jambu memang luar biasa! Bercakap pasal penghantaran, saya rasa bungkusan saya tersalah hantar ke pintu encik. Encik ada nampak?",
+      "features": [
+        "natural_idiom",
+        "precise_detail",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Saya pun teringin melihatnya! Sebenarnya, itu mengingatkan saya: bungkusan saya mungkin diletakkan di hadapan pintu encik secara tidak sengaja. Encik ada terjumpa sebuah kotak coklat kecil?",
+      "features": [
+        "natural_idiom",
+        "precise_detail",
+        "softer_modal",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "thank_neighbour": {
+    "1": {
+      "text": "Terima kasih banyak! Encik baik sangat.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Terima kasih sebab simpan bungkusan saya! Nanti saya bawa kopi untuk encik, ya?",
+      "features": [
+        "reason_phrase",
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "Terima kasih banyak kerana menyimpannya; kalau tidak, mungkin ada orang yang mengambilnya. Nanti saya hantar kuih untuk encik.",
+      "features": [
+        "explains_effect",
+        "offers_own_action",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Saya sangat menghargai kesudian encik menjaganya; bungkusan itu mungkin hilang jika tidak. Izinkan saya menghantar sedikit kuih nanti sebagai tanda terima kasih.",
+      "features": [
+        "appreciation_verb",
+        "explains_effect",
+        "offers_own_action",
+        "affixed_verbs"
+      ]
+    }
   }
 }

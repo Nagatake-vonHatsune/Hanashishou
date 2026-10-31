@@ -1,6 +1,8 @@
 // Evaluator results (SPEC 6.4). Laid out as one self-contained card so it can be exported or shared later (Phase 3).
 
-import { useState } from 'preact/hooks';
+import { useEffect, useState } from 'preact/hooks';
+import { loadIndex } from '../content/loader';
+import type { EpisodeLink } from '../content/types';
 import { href, useProfile } from '../app/hooks';
 import { FeedbackSheet, feedbackContext } from '../feedback/FeedbackSheet';
 import { bi, fill, t, cl } from '../i18n';
@@ -14,6 +16,15 @@ import { TUTORIAL_PACK } from '../random/pick';
 export function Results({ id }: { id: string }) {
   const profile = useProfile();
   const [feedback, setFeedback] = useState(false);
+  const [links, setLinks] = useState<EpisodeLink[]>([]);
+  const resPack = profile.history.find((h) => h.id === id)?.packId;
+  const resEp = profile.history.find((h) => h.id === id)?.episodeId;
+  useEffect(() => {
+    void loadIndex().then((idx) => {
+      const ep = idx.packs.find((p) => p.id === resPack)?.chapters.flatMap((c) => c.episodes).find((e) => e.id === resEp);
+      setLinks(ep?.links ?? []);
+    });
+  }, [resPack, resEp]);
   const result = profile.history.find((h) => h.id === id);
   if (!result) {
     return (
@@ -123,6 +134,20 @@ export function Results({ id }: { id: string }) {
         </section>
       </article>
 
+      {!result.endedEarly && links.length > 0 && (
+        <section class="keep-talking" data-testid="keep-talking">
+          <h2>🔗 {t('link.title')}</h2>
+          <p class="muted small">{t('link.hint')}</p>
+          {links.map((l) => {
+            const pk = l.packId ?? result.packId;
+            return (
+              <a key={`${pk}/${l.episodeId}`} class="btn wide" href={href.play(pk, l.episodeId)} data-testid="keep-talking-link">
+                ▶ {cl(`episode.${l.episodeId}.title`, pk)}
+              </a>
+            );
+          })}
+        </section>
+      )}
       <div class="row actions">
         {canContinue && (
           <a class="btn primary" href={href.play(result.packId, result.episodeId, { resume: true })}>{t('home.continue')}</a>

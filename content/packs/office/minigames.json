@@ -125,5 +125,30 @@
       "soft launch"
     ],
     "count": 3
+  },
+  "steer_back_order": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "That sounds amazing!",
+        "role": "opener"
+      },
+      {
+        "text": "Before I forget,",
+        "role": "softener"
+      },
+      {
+        "text": "could you sign this form?",
+        "role": "request"
+      },
+      {
+        "text": "HR needs it by five.",
+        "role": "reason"
+      }
+    ],
+    "distractors": [
+      "Stop talking.",
+      "Whatever."
+    ]
   }
 }

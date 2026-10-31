@@ -41,7 +41,7 @@ Anda memang nak pergi, tapi pagi Ahad anda ada panggilan video dengan keluarga d
   -> agreed
 
 = agreed
-Aisyah: Set! Sabtu, pukul 7.30 pagi, di tempat letak kereta Bukit Gasing. Bawa air! #note: plan=7.30 pagi #note: place=tempat letak kereta Bukit Gasing #vocab: set
+Aisyah: Set! Sabtu, pukul 7.30 pagi, di tempat letak kereta Bukit Gasing. Bawa air! #note: plan=7.30 pagi #note: place=tempat letak kereta Bukit Gasing #remember: hike_place=Bukit Gasing #vocab: set
 Balas untuk setuju. Bina ayat satu demi satu perkataan. #game: sentence_builder:weekend_confirm_front
 Anda tak boleh pada hari dia cadang, jadi anda cadang hari lain dengan sebab, dan setuju masa dan tempat yang jelas. #pattern: negotiation #framework: propose_reason_confirm
 -> DONE

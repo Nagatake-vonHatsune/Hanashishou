@@ -53,6 +53,32 @@
               "id": "s3_which_car",
               "minutes": 4
             }
+          ],
+          "links": [
+            {
+              "episodeId": "grab_ride_chat"
+            }
+          ]
+        },
+        {
+          "id": "grab_ride_chat",
+          "story": "grab_ride_chat",
+          "minutes": 7,
+          "scenes": [
+            {
+              "id": "gr1_small_talk",
+              "minutes": 4
+            },
+            {
+              "id": "gr2_the_turn",
+              "minutes": 3
+            }
+          ],
+          "links": [
+            {
+              "packId": "social",
+              "episodeId": "monday_catchup"
+            }
           ]
         }
       ]

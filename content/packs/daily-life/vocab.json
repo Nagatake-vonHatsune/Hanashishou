@@ -1835,5 +1835,73 @@
         "late lunch"
       ]
     }
+  },
+  "petrol station": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "gas station (US)"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "after the petrol station",
+      "stop at a petrol station"
+    ],
+    "examples": {
+      "1": "My office is after the petrol station.",
+      "2": "Turn left after the petrol station."
+    },
+    "gap": {
+      "sentence": "My office is right after the ___ station.",
+      "distractors": [
+        "police",
+        "pedal"
+      ],
+      "answer": "petrol"
+    }
+  },
+  "cut in": {
+    "band": 3,
+    "pos": "phrasal verb",
+    "synonyms": [
+      "interrupt"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "sorry to cut in"
+    ],
+    "examples": {
+      "3": "Sorry to cut in, but it's the next left.",
+      "4": "She cut in before I could finish."
+    },
+    "gap": {
+      "sentence": "Sorry to cut ___, but it's the next left.",
+      "distractors": [
+        "on",
+        "out"
+      ],
+      "answer": "in"
+    }
+  },
+  "hold that thought": {
+    "band": 4,
+    "pos": "expression",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "hold that thought!"
+    ],
+    "examples": {
+      "3": "Hold that thought! I need to answer this call.",
+      "4": "Sorry, hold that thought! It's the blue tower on the left."
+    },
+    "gap": {
+      "sentence": "Sorry, hold that ___! It's the next left.",
+      "distractors": [
+        "think",
+        "though"
+      ],
+      "answer": "thought"
+    }
   }
 }

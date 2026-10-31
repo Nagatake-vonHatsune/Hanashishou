@@ -125,5 +125,30 @@
       "pelancaran awal"
     ],
     "count": 3
+  },
+  "steer_back_order": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Seronoknya!",
+        "role": "opener"
+      },
+      {
+        "text": "Sebelum saya terlupa,",
+        "role": "softener"
+      },
+      {
+        "text": "boleh tandatangan borang ini?",
+        "role": "request"
+      },
+      {
+        "text": "HR nak sebelum pukul 5.",
+        "role": "reason"
+      }
+    ],
+    "distractors": [
+      "Diam sekejap.",
+      "Suka hati la."
+    ]
   }
 }

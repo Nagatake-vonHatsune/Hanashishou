@@ -505,5 +505,101 @@
         "gives_reason"
       ]
     }
+  },
+  "where_from": {
+    "1": {
+      "text": "Saya dari Jepun. Sekarang saya tinggal di sini.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Saya dari Jepun, tapi dah setahun tinggal di KL.",
+      "features": [
+        "adds_detail",
+        "duration"
+      ]
+    },
+    "3": {
+      "text": "Asalnya dari Jepun. Saya berpindah ke sini kira-kira setahun lalu, jadi KL sudah mula terasa seperti rumah.",
+      "features": [
+        "adds_detail",
+        "natural_idiom",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Asalnya dari Jepun, tetapi sudah setahun saya di sini, cukup lama untuk mempunyai pendapat yang kuat tentang nasi lemak!",
+      "features": [
+        "natural_idiom",
+        "adds_development",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "direct_turn": {
+    "1": {
+      "text": "Maaf, pejabat saya selepas stesen minyak. Tolong belok kiri di situ.",
+      "features": [
+        "polite_opener",
+        "landmark"
+      ]
+    },
+    "2": {
+      "text": "Oh, maaf ganggu! Pejabat saya betul-betul selepas stesen minyak, sebelah kiri.",
+      "features": [
+        "polite_opener",
+        "precise_landmark"
+      ]
+    },
+    "3": {
+      "text": "Maaf mencelah, tapi bangunan biru itu betul-betul selepas stesen minyak. Boleh ikut lorong kiri?",
+      "features": [
+        "polite_opener",
+        "precise_landmark",
+        "indirect_request",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Maaf, sekejap ya! Pejabat saya di menara biru sejurus selepas stesen minyak, jadi jika encik boleh mengambil lorong kiri, itu sangat membantu.",
+      "features": [
+        "natural_idiom",
+        "precise_landmark",
+        "conditional_softener",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "end_ride": {
+    "1": {
+      "text": "Terima kasih! Selamat pergi ke Osaka!",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Terima kasih! Semoga seronok di Osaka. Jangan lupa beli jaket tebal!",
+      "features": [
+        "positive_framing",
+        "adds_detail"
+      ]
+    },
+    "3": {
+      "text": "Terima kasih banyak, seronok berbual dengan encik. Kirim salam kepada anak encik, dan jangan lupa jaket tebal untuk musim sejuk!",
+      "features": [
+        "considers_others",
+        "adds_detail",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Terima kasih, saya seronok berbual. Semoga perjalanan encik menyeronokkan, dan bawalah jaket yang betul-betul tebal; musim sejuk Osaka bukan main-main.",
+      "features": [
+        "considers_others",
+        "natural_idiom",
+        "affixed_verbs"
+      ]
+    }
   }
 }

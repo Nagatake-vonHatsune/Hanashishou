@@ -30,8 +30,12 @@ export class StoryRunner {
   }
 
   /** Jump to a scene knot. The student's current band is passed in as the ink variable `band`. */
-  startScene(knot: string, band: Band): void {
+  startScene(knot: string, band: Band, memory: Record<string, string> = {}): void {
     this.setVar('band', band);
+    // Cross-episode memory: a story that declares VAR mem_<key> = "" gets what earlier episodes remembered.
+    for (const [k, v] of Object.entries(memory)) {
+      if (this.story.variablesState.GlobalVariableExistsWithName(`mem_${k}`)) this.setVar(`mem_${k}`, v);
+    }
     this.story.ChoosePathString(knot);
   }
 

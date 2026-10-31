@@ -381,5 +381,101 @@
         "face_saving"
       ]
     }
+  },
+  "share_weekend": {
+    "1": {
+      "text": "Seronok. Tapi saya penat lepas itu. Awak?",
+      "features": [
+        "basic_statement",
+        "asks_back"
+      ]
+    },
+    "2": {
+      "text": "Seronok sangat, tapi hari ini kaki saya sakit! Hujung minggu awak macam mana?",
+      "features": [
+        "adds_detail",
+        "asks_back"
+      ]
+    },
+    "3": {
+      "text": "Seronok sangat, terima kasih! Pemandangannya berbaloi, walaupun kaki saya masih lenguh hari ini. Awak pula?",
+      "features": [
+        "adds_detail",
+        "contrast",
+        "asks_back",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Saya sangat menikmatinya. Pendakian itu hampir membuatkan saya menyerah, tetapi pemandangannya berbaloi. Awak pula? Ada apa-apa yang seronok?",
+      "features": [
+        "natural_idiom",
+        "contrast",
+        "asks_back",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "follow_up_q": {
+    "1": {
+      "text": "Wah, best! Awak makan kuih apa?",
+      "features": [
+        "asks_back"
+      ]
+    },
+    "2": {
+      "text": "Seronoknya! Kenduri itu besar ke?",
+      "features": [
+        "asks_back",
+        "positive_framing"
+      ]
+    },
+    "3": {
+      "text": "Seronoknya! Kuih apa yang paling sedap? Saya baru pernah cuba kuih lapis.",
+      "features": [
+        "asks_back",
+        "adds_detail",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Itulah jenis kenduri yang terbaik! Kuih mana yang paling memikat hati awak? Saya masih menerokai senarai kuih.",
+      "features": [
+        "natural_idiom",
+        "asks_back",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "next_plan": {
+    "1": {
+      "text": "Jom pergi Melaka sama-sama bulan depan!",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Apa kata kita pergi Melaka bulan depan? Awak boleh tunjuk kuih yang paling sedap.",
+      "features": [
+        "possibility_question",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "Bagaimana kalau kita ke Melaka bulan depan, pergi dan balik hari? Awak boleh jadi pemandu pelancong kuih saya.",
+      "features": [
+        "possibility_question",
+        "natural_idiom",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Apa kata kita berkunjung ke Melaka bulan depan? Awak pasti pemandu pelancong kuih yang hebat, dan saya akan memandu.",
+      "features": [
+        "natural_idiom",
+        "offers_own_action",
+        "affixed_verbs"
+      ]
+    }
   }
 }

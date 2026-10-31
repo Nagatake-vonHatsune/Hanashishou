@@ -22,7 +22,7 @@ Encik Hassan: Eh, helo! Awak yang baru pindah ke 12-3A, kan? #explain: ms_kan
   ~ rel_hassan -= 1
   Encik Hassan: ...Okey. Selamat datang.
 -
-Encik Hassan: Saya Hassan, unit 12-3C. Selamat datang! Awak dari mana? #note: neighbour=Hassan #explain: small_talk_questions
+Encik Hassan: Saya Hassan, unit 12-3C. Selamat datang! Awak dari mana? #note: neighbour=Hassan #remember: neighbour=Hassan #explain: small_talk_questions
 * {band <= 2} [Saya dari Jepun. Saya kerja di KL. #tone: neutral #lvl: 1 #ladder: small_talk_answer #speak]
 * {band <= 3} [Saya dari Osaka, di Jepun. Saya kerja di syarikat dekat KL Sentral. #tone: warm #lvl: 2 #ladder: small_talk_answer #speak]
 * {band >= 3} [Saya dari Osaka. Saya datang ke sini untuk bekerja, di pejabat berhampiran KL Sentral. Encik pula? #tone: warm #lvl: 3 #ladder: small_talk_answer #speak #vocab: encik pula]

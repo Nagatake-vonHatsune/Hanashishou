@@ -501,5 +501,98 @@
         "gives_reason"
       ]
     }
+  },
+  "where_from": {
+    "1": {
+      "text": "マレーシアから来ました。今、東京に住んでいます。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "マレーシアから来たんですが、東京に住んで一年になります。",
+      "features": [
+        "adds_detail",
+        "duration"
+      ]
+    },
+    "3": {
+      "text": "出身はマレーシアです。一年前に引っ越してきたので、東京もだいぶ地元みたいになってきました。",
+      "features": [
+        "adds_detail",
+        "natural_idiom"
+      ]
+    },
+    "4": {
+      "text": "もともとはマレーシアなんですが、こちらに来てもう一年です。ラーメンについて一家言持つくらいには慣れましたよ！",
+      "features": [
+        "natural_idiom",
+        "adds_development",
+        "humble_keigo"
+      ]
+    }
+  },
+  "direct_turn": {
+    "1": {
+      "text": "すみません、ガソリンスタンドの先です。そこで左に曲がってください。",
+      "features": [
+        "polite_opener",
+        "landmark"
+      ]
+    },
+    "2": {
+      "text": "あ、すみません！会社はガソリンスタンドのすぐ先の、左側なんです。",
+      "features": [
+        "polite_opener",
+        "precise_landmark"
+      ]
+    },
+    "3": {
+      "text": "お話の途中ですみません。ガソリンスタンドのすぐ先の青いビルなので、左の車線に入っていただけますか。",
+      "features": [
+        "polite_opener",
+        "precise_landmark",
+        "indirect_request"
+      ]
+    },
+    "4": {
+      "text": "お話の腰を折ってすみません！ガソリンスタンドを過ぎてすぐの青いビルなので、左車線に寄っていただけると助かります。",
+      "features": [
+        "natural_idiom",
+        "precise_landmark",
+        "conditional_softener",
+        "humble_keigo"
+      ]
+    }
+  },
+  "end_ride": {
+    "1": {
+      "text": "ありがとうございました！マレーシア旅行、楽しんでください！",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "ありがとうございました！マレーシア、楽しんでくださいね。傘を忘れないでください！",
+      "features": [
+        "positive_framing",
+        "adds_detail"
+      ]
+    },
+    "3": {
+      "text": "ありがとうございました、楽しかったです。娘さんによろしくお伝えください。雨季の傘もお忘れなく！",
+      "features": [
+        "considers_others",
+        "adds_detail"
+      ]
+    },
+    "4": {
+      "text": "お話しできて楽しかったです。すてきな旅になりますように。向こうのスコールは本当にすごいので、折りたたみ傘は必須ですよ。",
+      "features": [
+        "considers_others",
+        "natural_idiom",
+        "humble_keigo"
+      ]
+    }
   }
 }

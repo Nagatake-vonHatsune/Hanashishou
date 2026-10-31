@@ -84,6 +84,7 @@ export interface Profile {
   vocab: Record<string, VocabEntry>;
   vocabStats: Record<string, { right: number; total: number }>; // per quiz mode, for Mixed weighting
   levelChecks: LevelCheckRecord[];
+  memory: Partial<Record<TargetLang, Record<string, string>>>; // #remember facts from finished conversations
 }
 
 export const defaultSettings: Settings = {
@@ -114,9 +115,10 @@ const fresh = (): Profile => ({
   vocab: {},
   vocabStats: {},
   levelChecks: [],
+  memory: {},
 });
 
-const SECTIONS = ['settings', 'levels', 'scenes', 'save', 'history', 'vocab', 'vocabStats', 'levelChecks'] as const;
+const SECTIONS = ['settings', 'levels', 'scenes', 'save', 'history', 'vocab', 'vocabStats', 'levelChecks', 'memory'] as const;
 type Section = (typeof SECTIONS)[number] | 'level';
 
 const db = typeof indexedDB !== 'undefined' ? createStore('hanashishou', 'profile') : null;
@@ -208,6 +210,7 @@ export async function importBackup(b: Backup): Promise<void> {
   const merged: Profile = { ...base, ...b.data, settings: { ...defaultSettings, ...b.data.settings, firstRunDone: true } } as Profile;
   if (!merged.levels) merged.levels = {};
   if (!merged.levelChecks) merged.levelChecks = [];
+  if (!merged.memory) merged.memory = {};
   if (db) {
     await clear(db);
     await Promise.all(SECTIONS.map((s) => set(s, (merged as unknown as Record<string, unknown>)[s], db)));

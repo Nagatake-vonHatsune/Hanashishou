@@ -192,6 +192,8 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `results.next.top` | You are working at the top level. Try new scenes to use these patterns in new places. | 最高レベルで話せています。新しいシーンで、同じ型を別の場面でも使ってみましょう。 | You are speaking at the top level. In new scenes, try using the same patterns in other situations too. | Anda bekerja pada tahap tertinggi. Cuba babak baharu untuk menggunakan corak ini di tempat lain. |
 | `results.practise` | Practise: {scene} | 練習：{scene} |  | Latih: {scene} |
 | `results.again` | Play again | もう一度プレイ |  | Main semula |
+| `link.title` | Keep talking | 会話を続ける | Continue the conversation | Teruskan berbual |
+| `link.hint` | Want a longer session? These conversations pick up where this one left off. | もっと長く練習したいですか？この会話の続きから始まる会話です。 | Do you want to practise longer? These conversations start from where this one ended. | Mahu sesi yang lebih panjang? Perbualan ini bersambung dari tempat perbualan tadi berhenti. |
 | `results.missing` | This result could not be found. | この結果が見つかりませんでした。 |  | Keputusan ini tidak dijumpai. |
 | `settings.level` | Your level | あなたのレベル |  | Tahap anda |
 | `settings.level.hint` | Choose where to start. The game adjusts as you play. | 始めるレベルを選んでください。プレイに合わせて自動で調整されます。 | Please choose the level to start at. It adjusts automatically as you play. | Pilih tempat untuk bermula. Permainan menyesuaikan diri semasa anda bermain. |
@@ -578,6 +580,17 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `pattern.feedback` | Feedback | フィードバック |  | Maklum balas |
 | `feature.specific_praise` | Praises something specific | 具体的な点をほめる |  | Memuji perkara yang khusus |
 | `feature.sums_up_views` | Sums up what each person wants | それぞれの希望をまとめる |  | Merumuskan apa yang setiap orang mahu |
+| `pattern.steer_back` | Steering back | 話を戻す | Bringing the talk back | Kembali ke topik |
+| `framework.answer_detail_askback.name` | Answer, detail, ask back | 答える・一言足す・聞き返す | Answer, add a word, ask back | Jawab, butiran, tanya balik |
+| `framework.answer_detail_askback.summary` | Answer the question, add one detail the other person can react to, and ask them something back. | 質問に答え、相手が反応しやすい一言を足して、聞き返します。 | Answer the question, add one remark the other person can easily react to, and ask back. | Jawab soalan, tambah satu butiran yang orang lain boleh beri reaksi, dan tanya mereka balik. |
+| `framework.acknowledge_bridge_return.name` | Acknowledge, bridge, return | 受け止める・つなぐ・戻す | Receive, connect, return | Akui, sambung, kembali |
+| `framework.acknowledge_bridge_return.summary` | React warmly to what they said, use a bridge phrase ("by the way", "before I forget"), then return to your point. Offer to hear the rest later. | 相手の話に温かく反応し、「ところで」「忘れないうちに」などでつないで、自分の用件に戻ります。続きはあとで聞くと伝えましょう。 | React warmly to the other person's story, connect with "by the way" or "before I forget", and return to your business. Say you will hear the rest later. | Beri reaksi mesra kepada cerita mereka, guna frasa jambatan ("oh ya", "sebelum saya terlupa"), kemudian kembali kepada perkara anda. Tawarkan untuk dengar sambungannya nanti. |
+| `explain.callback_small_talk` | People love it when you remember what they told you last time. If you played an earlier conversation with this person, they bring it up here: small talk is built on these callbacks. | 前に話したことを覚えていてもらえると、人はうれしいものです。この人との前の会話をプレイしていれば、ここでその話が出てきます。雑談は、こうした「前の話の続き」でできています。 | People are glad when you remember what they told you before. If you played an earlier conversation with this person, that topic comes up here. Small talk is made of these "continuations of earlier talk". | Orang suka apabila anda ingat apa yang mereka cerita kali lepas. Jika anda sudah main perbualan lebih awal dengan orang ini, mereka akan sebut tentangnya di sini: sembang dibina daripada sambungan seperti ini. |
+| `explain.one_word_answers` | One-word answers ("Fine.", "Yes.") stop small talk dead. Add one detail and ask something back. | 一言だけの返事（「ふつう」「はい」）だと、雑談はそこで止まってしまいます。一言足して、聞き返しましょう。 | With a one-word reply ("normal", "yes"), small talk stops there. Add one more remark and ask back. | Jawapan sepatah ("Biasa.", "Ya.") mematikan sembang. Tambah satu butiran dan tanya sesuatu balik. |
+| `explain.follow_up_questions` | When someone shares news, a follow-up question about it ("Which one was your favourite?") shows you were listening. Saying only "OK" makes them stop. | だれかが近況を話してくれたら、それについてもう一つ質問すると（「どれがいちばんよかった？」）、ちゃんと聞いていたことが伝わります。「そうですか」だけだと、相手は話をやめてしまいます。 | When someone tells you their news, asking one more question about it ("Which was best?") shows you were listening. With only "I see", the other person stops talking. | Apabila seseorang berkongsi cerita, soalan susulan ("Yang mana paling sedap?") menunjukkan anda mendengar. Kalau cakap "Okey" saja, mereka akan berhenti bercerita. |
+| `explain.diversions` | Some people drift from topic to topic. That's normal and friendly, but you still need your answer. Listen, react briefly, then steer back. | 話題があちこちに飛ぶ人もいます。それは自然で親しみの表れですが、こちらの用件も済ませなければなりません。聞いて、短く反応してから、話を戻しましょう。 | Some people's topics jump all over. That is natural and a sign of friendliness, but you also have to get your business done. Listen, react briefly, then bring the talk back. | Ada orang yang suka melompat dari satu topik ke topik lain. Itu biasa dan mesra, tetapi anda tetap perlukan jawapan. Dengar, beri reaksi ringkas, kemudian kembali ke topik. |
+| `explain.steer_back_politely` | To steer back without being rude: react to their story ("That sounds amazing!"), use a bridge ("Before I forget", "By the way", "Speaking of..."), then make your point, and offer to hear the rest later. Waiting silently or cutting them off rudely both go badly. | 失礼にならずに話を戻すには、まず相手の話に反応し（「楽しそうですね！」）、「忘れないうちに」「ところで」「そういえば」などでつないで、用件を言います。続きはあとで聞くと伝えましょう。黙って待つのも、乱暴にさえぎるのも、うまくいきません。 | To bring the talk back without being rude, first react to their story ("That sounds fun!"), connect with "before I forget", "by the way" or "that reminds me", and state your business. Say you will hear the rest later. Neither waiting silently nor cutting in roughly works well. | Untuk kembali ke topik tanpa biadab: beri reaksi kepada cerita mereka ("Seronoknya!"), guna jambatan ("Sebelum saya terlupa", "Oh ya", "Bercakap pasal..."), kemudian nyatakan perkara anda, dan tawarkan untuk dengar sambungannya nanti. Diam menunggu atau memotong dengan kasar, kedua-duanya tidak baik. |
+| `explain.driver_small_talk` | Drivers often chat: where you're from, whether you like the food. A friendly answer with one detail is plenty, and you can still give directions when you need to. | 運転手はよく話しかけてきます。どこから来たのか、食べ物は好きか、など。一言足した親しみのある答えで十分です。必要なときは、ちゃんと道案内もできます。 | Drivers often start conversations: where you are from, whether you like the food, and so on. A friendly answer with one extra remark is enough. When needed, you can still give directions properly. | Pemandu selalu bersembang: anda dari mana, suka makanan di sini atau tidak. Jawapan mesra dengan satu butiran sudah cukup, dan anda masih boleh beri arah apabila perlu. |
 
 ## daily-life
 
@@ -744,6 +757,16 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `action.breakfast` | Breakfast is {value} on the first floor. | 朝食は1階で {value}。 | Breakfast is {value} on the first floor. | Sarapan {value} di tingkat satu. |
 | `predict.checkin_first.why` | At check-in, the front desk first finds your booking: your name or booking number. | チェックインでは、フロントはまず予約を探します。名前か予約番号です。 | At check-in, the front desk first looks for the booking: the name or booking number. | Semasa daftar masuk, kaunter mencari tempahan anda dahulu: nama atau nombor tempahan. |
 | `game.hotel_quiet_front.hint` | Could I have + a + adjective + room, please? | Could I have + a + 形容詞 + room, please? | Could I have + a + adjective + room, please? | Could I have + a + kata sifat + room, please? |
+| `vocab.petrol station.meaning` | A place where you buy fuel for a car. | ガソリンスタンド。 | Petrol station. | Stesen minyak. |
+| `vocab.cut in.meaning` | To interrupt someone who is speaking. | （話に）割り込む。 | To cut into (a conversation). | Mencelah. |
+| `vocab.hold that thought.meaning` | "Pause what you're saying; we'll come back to it." | 「その話、ちょっと待って。あとで続きを聞かせて」。 | "Wait a moment on that story. Tell me the rest later." | "Simpan dulu cerita itu; kita sambung nanti." |
+| `episode.grab_ride_chat.title` | The chatty driver | 話好きの運転手 | The driver who likes to talk | Pemandu yang peramah |
+| `episode.grab_ride_chat.blurb` | Your driver loves to chat, and your turn is coming up fast. Answer his small talk, then cut in politely with the landmark before you miss it. | 運転手は話好きで、曲がる場所がどんどん近づいてきます。雑談に答えてから、通り過ぎる前に、ていねいに話をさえぎって目印を伝えましょう。 | The driver loves to talk, and the place to turn is getting closer. Answer the small talk, then, before you pass it, politely interrupt and tell him the landmark. | Pemandu anda suka bersembang, dan simpang anda makin dekat. Jawab sembangnya, kemudian mencelah dengan sopan dan beri tanda tempat sebelum terlepas. |
+| `scene.gr1_small_talk.title` | Small talk | 雑談 | Small talk | Sembang |
+| `scene.gr2_the_turn.title` | The turn | 曲がり角 | The corner | Simpang |
+| `note.landmark` | Landmark | 目印 | Landmark | Tanda tempat |
+| `note.landmark.why` | Your office is right after it. Easy to miss while chatting. | 会社はそのすぐ先です。話していると見逃しやすいです。 | The office is right past it. When talking, it is easy to miss. | Pejabat anda betul-betul selepas tempat ini. Mudah terlepas semasa bersembang. |
+| `game.ride_stop_front.hint` | Could you + verb + place, please? | Could you + 動詞 + 場所, please? | Could you + verb + place, please? | Could you + kata kerja + tempat, please? |
 
 ## health
 
@@ -916,6 +939,16 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `action.recycling` | Put bottles and paper in the blue recycling bins before {value}. | {value} までに、びんや紙を青いリサイクル箱に入れる。 | By {value}, put bottles and paper in the blue recycling boxes. | Masukkan botol dan kertas ke dalam tong kitar semula biru sebelum {value}. |
 | `predict.greet_first.why` | With a new neighbour, a greeting and your name come first. Questions about rules feel more natural once you have introduced yourself. | 新しい隣人には、まずあいさつと名前です。規則についての質問は、自己紹介のあとのほうが自然です。 | With a new neighbour, first a greeting and your name. Questions about rules are more natural after introducing yourself. | Dengan jiran baru, sapaan dan nama didahulukan. Soalan tentang peraturan lebih sesuai selepas anda memperkenalkan diri. |
 | `game.neighbour_thanks_front.hint` | Thanks + so much + for + what they did, then their name. | Thanks + so much + for + してくれたこと、最後に名前。 | Thanks + so much + for + what they did, and the name at the end. | Thanks + so much + for + apa yang mereka buat, kemudian nama mereka. |
+| `vocab.parcel tracker.meaning` | An app or page that shows where your parcel is. | 荷物の配送状況を見るアプリやページ。 | An app or page for checking delivery status. | Aplikasi penjejak bungkusan. |
+| `vocab.speaking of.meaning` | A bridge phrase that links to a related topic. | 〜と言えば（話題をつなぐ表現）。 | Speaking of ... (an expression linking topics). | Bercakap pasal; sebut tentang. |
+| `vocab.come across.meaning` | To find something by chance. | 偶然見つける、見かける。 | To find by chance; to happen to see. | Terjumpa. |
+| `episode.lift_chat.title` | Lift chat | エレベーターでの立ち話 | Standing chat in the lift | Sembang dalam lif |
+| `episode.lift_chat.blurb` | Your parcel went to the wrong door. In the lift, your neighbour has news about pink paint, durians and the car park. Chat, then steer back to your parcel. If you played New neighbour, he remembers you. | 荷物が違う部屋に届いてしまいました。エレベーターで、となりの人はペンキや夏祭りの話を始めます。話に付き合ってから、荷物の話に戻しましょう。「新しいお隣さん」をプレイしていれば、あなたのことを覚えています。 | Your parcel was delivered to the wrong room. In the lift, the neighbour starts talking about paint and the summer festival. Go along with the talk, then bring it back to the parcel. If you played "New neighbour", he remembers you. | Bungkusan anda dihantar ke pintu yang salah. Dalam lif, jiran anda ada cerita tentang cat merah jambu, durian dan tempat letak kereta. Sembang dulu, kemudian kembali kepada bungkusan anda. Jika anda sudah main Jiran baru, dia ingat anda. |
+| `scene.lc1_in_the_lift.title` | In the lift | エレベーターで | In the lift | Dalam lif |
+| `scene.lc2_the_parcel.title` | The parcel | 荷物 | The parcel | Bungkusan itu |
+| `note.door` | Door in the photo | 写真のドア | The door in the photo | Pintu dalam gambar |
+| `note.door.why` | Where the courier left your parcel. | 配達員が荷物を置いた場所です。 | It is where the delivery person left the parcel. | Tempat kurier tinggalkan bungkusan anda. |
+| `game.parcel_thanks_front.hint` | Thank you for + -ing + ...! | Thank you for + -ing形 + …！ | Thank you for + -ing form + ...! | Thank you for + -ing + ...! |
 
 ## office
 
@@ -933,8 +966,8 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `explain.vague_office` | "Whatever is fine" sounds easy-going, but your colleague still has to decide for you. Saying what you need ("the draft today, the final version tomorrow") helps both of you. | "Whatever is fine" は気楽に聞こえますが、結局は同僚があなたの代わりに決めなければなりません。何が必要か（「今日は下書き、明日は最終版」など）を伝えると、お互いに助かります。 | "Whatever is fine" sounds relaxed, but in the end your colleague has to decide in your place. Telling what you need (e.g. "the draft today, the final version tomorrow") helps each other. | "Whatever is fine" kedengaran santai, tetapi rakan sekerja anda masih perlu membuat keputusan untuk anda. Menyatakan apa yang anda perlukan ("draf hari ini, versi akhir esok") membantu kedua-dua pihak. |
 | `note.file` | File | ファイル |  | Fail |
 | `note.file.why` | What you asked for. Being specific avoids getting the wrong file. | 依頼したものです。具体的に伝えれば、違うファイルが届くのを防げます。 | It is what you requested. If you say it concretely, you can prevent a different file arriving. | Apa yang anda minta. Menjadi khusus mengelakkan anda mendapat fail yang salah. |
-| `note.deadline` | First deadline | 最初の締め切り |  | Tarikh akhir pertama |
-| `note.deadline.why` | The time Priya first promised. You'll need to notice when plans change. | Priya が最初に約束した時間です。予定が変わったら気づく必要があります。 | It is the time Priya first promised. You need to notice if the plan changes. | Masa yang mula-mula dijanjikan oleh Priya. Anda perlu perasan apabila rancangan berubah. |
+| `note.deadline` | HR deadline | 人事の締め切り | HR deadline | Had masa HR |
+| `note.deadline.why` | When HR stops accepting forms today. | 人事部が今日、書類を受け付ける最後の時間です。 | It is the last time today that HR accepts documents. | Bila HR berhenti terima borang hari ini. |
 | `note.final` | Final version | 最終版 |  | Versi akhir |
 | `note.final.why` | The new time for the final figures. It replaced the first deadline, and your manager will ask about it. | 最終的な数字が届く新しい時間です。最初の締め切りに代わるもので、上司に聞かれます。 | It is the new time the final numbers will arrive. It replaces the first deadline, and your boss will ask about it. | Masa baharu untuk angka akhir. Ia menggantikan tarikh akhir pertama, dan pengurus anda akan bertanya tentangnya. |
 | `predict.office_tone.why` | Busy colleagues respond best to requests that are polite and specific: what you need, why, and by when. Very short can sound rude; many apologies waste time. | 忙しい同僚には、丁寧で具体的な依頼が一番伝わります。何が、なぜ、いつまでに必要か。短すぎると失礼に聞こえることがあり、謝りすぎは時間の無駄になります。 | With a busy colleague, a polite, specific request gets through best: what is needed, why, and by when. Too short can sound rude, and apologising too much is a waste of time. | Rakan sekerja yang sibuk paling baik menerima permintaan yang sopan dan khusus: apa yang anda perlukan, mengapa, dan bila. Terlalu ringkas boleh kedengaran kurang sopan; terlalu banyak meminta maaf membuang masa. |
@@ -1032,6 +1065,15 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `action.public` | Make sure marketing knows the public launch is on {value}. | 一般リリースが {value} だとマーケティング部に伝わっているか確認する。 | Check that the marketing department has been told the general release is {value}. | Pastikan bahagian pemasaran tahu pelancaran awam pada {value}. |
 | `predict.disagree_style.why` | At work, disagreement goes best when you share the goal, name one concern, and offer an option. It shows you're solving the problem, not blocking it. | 職場では、目的は同じだと示し、懸念をひとつ挙げ、代案を出すと、反対がうまく伝わります。邪魔をしているのではなく、問題を解こうとしているのが伝わります。 | At work, disagreement gets across well if you show the goal is the same, raise one concern, and put forward an alternative. It conveys that you are trying to solve the problem, not get in the way. | Di tempat kerja, tidak bersetuju paling berkesan apabila anda berkongsi matlamat, menyebut satu kebimbangan, dan menawarkan pilihan. Ia menunjukkan anda menyelesaikan masalah, bukan menghalang. |
 | `game.meeting_proposal.hint` | Acknowledge, give the reason, then suggest another date. | 受け止めて、理由を言い、別の日付を提案します。 | Acknowledge, say the reason, and propose another date. | Akui, beri sebab, kemudian cadangkan tarikh lain. |
+| `vocab.leave form.meaning` | The form you fill in to ask for days off work. | 休暇届（休みを申請する書類）。 | Leave form (document to apply for time off). | Borang cuti. |
+| `vocab.race the clock.meaning` | To hurry because there is very little time. | 時間との勝負をする、大急ぎでする。 | To race against time; to hurry. | Berkejar dengan masa. |
+| `vocab.cut-off.meaning` | The latest time something is accepted. | 締め切り（時刻）。 | Deadline (time). | Had masa; waktu tutup. |
+| `chapter.small-talk.title` | Small talk | 雑談 | Small talk | Sembang |
+| `episode.chatty_colleague.title` | The chatty colleague | おしゃべりな同僚 | The talkative colleague | Rakan sekerja yang peramah |
+| `episode.chatty_colleague.blurb` | You need a signature before HR closes, but your team lead keeps drifting to her holiday, her cat and lunch. Show interest, bridge, and steer back to your point. | 人事部が閉まる前にサインが必要なのに、チームリーダーの話は旅行や猫やお昼のことにそれていきます。興味を示し、話をつないで、自分の用件に戻しましょう。 | You need a signature before HR closes, but the team leader's talk drifts to her trip, her cat and lunch. Show interest, connect the talk, and bring it back to your business. | Anda perlukan tandatangan sebelum HR tutup, tetapi ketua pasukan anda asyik bercerita tentang percutian, kucing dan makan tengah hari. Tunjukkan minat, sambung, dan kembali kepada perkara anda. |
+| `scene.cc1_the_form.title` | The form | 休暇届 | The leave form | Borang itu |
+| `scene.cc2_back_on_track.title` | Back on track | 本題に戻る | Back to the main topic | Kembali ke landasan |
+| `game.steer_back_order.hint` | React, bridge, ask, give the reason. | 反応する、つなぐ、頼む、理由を言う。 | React, connect, ask, say the reason. | Beri reaksi, sambung, minta, beri sebab. |
 
 ## social
 
@@ -1141,6 +1183,19 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `action.roof` | Roof at {value} for dessert and sparklers. | {value} に屋上でデザートと手持ち花火。 | At {value}, dessert and handheld fireworks on the roof. | Naik ke bumbung pada {value} untuk pencuci mulut dan bunga api. |
 | `predict.mediator.why` | When people want different things, the most helpful role is to listen, sum up, and find one plan with something for each person. | みんなの希望がばらばらなとき、いちばん役に立つのは、聞いて、まとめて、全員の希望が少しずつ入った案を見つけることです。 | When everyone's wishes differ, the most useful thing is to listen, summarise, and find a plan with a little of everyone's wishes. | Apabila orang mahu perkara yang berbeza, peranan paling berguna ialah mendengar, merumuskan, dan mencari satu rancangan yang ada sesuatu untuk setiap orang. |
 | `game.family_plan.hint` | The plan step by step, then check with everyone. | 案を順番に言って、最後にみんなに確認。 | Say the plan in order, and finally check with everyone. | Rancangan langkah demi langkah, kemudian semak dengan semua. |
+| `vocab.cousin.meaning` | Your aunt's or uncle's child. | いとこ。 | Cousin. | Sepupu. |
+| `vocab.make up for.meaning` | To make a bad thing feel OK by giving something good. | （悪いことを）埋め合わせる、補って余りある。 | To make up for (a bad thing). | Menebus; menggantikan sesuatu yang kurang baik. |
+| `vocab.win over.meaning` | To make someone like or support you, or something. | （人の）心をつかむ、気に入られる。 | To capture someone's heart; to be liked. | Memikat hati; mendapat sokongan. |
+| `chapter.catch-ups.title` | Catch-ups | 近況報告 | Catching up | Bertanya khabar |
+| `episode.monday_catchup.title` | Monday catch-up | 月曜日の雑談 | Monday chat | Sembang hari Isnin |
+| `episode.monday_catchup.blurb` | Bump into a friend on Monday morning. Answer with a detail, ask back, and follow up on her news. If you played Weekend plans, she remembers your hike. | 月曜の朝、友だちにばったり会います。一言足して答え、聞き返し、相手の話にもう一つ質問しましょう。「週末の予定」をプレイしていれば、ハイキングのことを覚えています。 | On Monday morning you run into a friend. Answer with one extra word, ask back, and ask one more question about her story. If you played "Weekend plans", she remembers the hike. | Terserempak dengan kawan pada pagi Isnin. Jawab dengan satu butiran, tanya balik, dan tanya lagi tentang ceritanya. Jika anda sudah main Rancangan hujung minggu, dia ingat tentang pendakian anda. |
+| `scene.mc1_how_was_it.title` | How was it? | どうだった？ | How was it? | Macam mana? |
+| `scene.mc2_photos.title` | The photos | 写真 | Photos | Gambar-gambar |
+| `note.wedding` | Wedding | 結婚式 | Wedding | Kenduri kahwin |
+| `note.wedding.why` | Where she went for the wedding. She may test you! | 結婚式があった場所です。あとで聞かれるかもしれません！ | It is where the wedding was. You may be asked later! | Tempat kenduri kahwin itu. Dia mungkin tanya anda! |
+| `explain.msian_kuih` | Kuih are Malaysian bite-sized cakes and snacks, often colourful and made with coconut, palm sugar and rice flour. At weddings there are often whole tables of them. Onde-onde are green balls filled with liquid palm sugar. | クエ（kuih）は、ココナッツやヤシ砂糖、米粉で作る、マレーシアの色とりどりの一口菓子です。結婚式ではテーブルいっぱいに並ぶこともあります。オンデオンデは、中に液状のヤシ砂糖が入った緑の団子です。 | Kuih are colourful Malaysian bite-sized sweets made with coconut, palm sugar and rice flour. At weddings a whole table may be lined with them. Onde-onde are green dumplings with liquid palm sugar inside. | Kuih ialah kek dan snek kecil Malaysia, selalunya berwarna-warni dan dibuat daripada kelapa, gula melaka dan tepung beras. Di kenduri kahwin, selalunya ada satu meja penuh kuih. Onde-onde ialah bebola hijau berinti gula melaka cair. |
+| `explain.ja_wagashi` | Wagashi (和菓子) are traditional Japanese sweets, often made with sweet bean paste and rice. Kanazawa is famous for them. Kintsuba (きんつば) is a square sweet of red bean paste in a thin crust. | 和菓子は、あんこや米を使った日本の伝統的なお菓子です。金沢は和菓子で有名です。きんつばは、あんこを薄い皮で包んだ四角いお菓子です。 | Wagashi are traditional Japanese sweets using bean paste and rice. Kanazawa is famous for wagashi. Kintsuba is a square sweet of bean paste wrapped in a thin skin. | Wagashi (和菓子) ialah manisan tradisional Jepun, selalunya dibuat daripada pes kacang manis dan beras. Kanazawa terkenal dengannya. Kintsuba (きんつば) ialah manisan segi empat berinti pes kacang merah dengan kulit nipis. |
+| `game.catchup_next_front.hint` | Let's + go + to + place + when! | Let's + go + to + 場所 + いつ！ | Let's + go + to + place + when! | Let's + go + to + tempat + bila! |
 
 ## tutorial
 
@@ -1260,10 +1315,12 @@ Framework examples (in Japanese):
 - `praise_suggest_reason`: 出だしがとてもいいです。ひとつだけ言うと、もう少しゆっくり話すと、みんながついていきやすいと思います。
 - `summarise_propose_check`: じゃあ、きちんとした食事もしたいし、楽しいこともしたいんですね。6時に食べて、そのあと屋上に行くのはどうですか。みんな、それでいいですか。
 - `opinion_reason_invite`: 私は速い曲がいいと思います。みんなで一緒に歌えるからです。どう思いますか。
+- `answer_detail_askback`: 楽しかったです。景色がすごくきれいでした。週末はどうでしたか。
+- `acknowledge_bridge_return`: 楽しそうですね！忘れないうちに、こちらにサインをお願いできますか。
 
 ## ja: daily-life
 
-Stories: `content/packs/daily-life/targets/ja/story/card_blocked.ink`, `content/packs/daily-life/targets/ja/story/grab_pickup.ink`, `content/packs/daily-life/targets/ja/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ja/story/mamak_order.ink`, `content/packs/daily-life/targets/ja/story/post_parcel.ink`, `content/packs/daily-life/targets/ja/story/return_item.ink`
+Stories: `content/packs/daily-life/targets/ja/story/card_blocked.ink`, `content/packs/daily-life/targets/ja/story/grab_pickup.ink`, `content/packs/daily-life/targets/ja/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ja/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ja/story/mamak_order.ink`, `content/packs/daily-life/targets/ja/story/post_parcel.ink`, `content/packs/daily-life/targets/ja/story/return_item.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -1438,6 +1495,17 @@ Stories: `content/packs/daily-life/targets/ja/story/card_blocked.ink`, `content/
 | `action.breakfast` | Breakfast is {value}, in the restaurant on the 2nd floor. | Sarapan {value}, di restoran tingkat 2. |
 | `predict.checkin_first.why` | At check-in, the front desk first finds your booking by name. | Semasa daftar masuk, kaunter mencari tempahan anda dahulu dengan nama. |
 | `game.hotel_quiet_front.hint` | A polite request: adjective + 部屋 + に + 変えていただけますか. | Permintaan sopan: kata sifat + 部屋 + に + 変えていただけますか. |
+| `vocab.ガソリンスタンド.meaning` | Petrol station. | Stesen minyak. |
+| `vocab.出身.meaning` | Where you are from (home town or country). | Tempat asal. |
+| `vocab.車線.meaning` | Traffic lane. | Lorong (jalan raya). |
+| `vocab.話の腰を折る.meaning` | To interrupt someone's story. | Memotong cakap orang yang sedang bercerita. |
+| `episode.grab_ride_chat.title` | The chatty driver | Pemandu yang peramah |
+| `episode.grab_ride_chat.blurb` | Your driver loves to chat, and your turn is coming up fast. Answer his small talk, then cut in politely with the landmark before you miss it. | Pemandu anda suka bersembang, dan simpang anda makin dekat. Jawab sembangnya, kemudian mencelah dengan sopan dan beri tanda tempat sebelum terlepas. |
+| `scene.gr1_small_talk.title` | Small talk | Sembang |
+| `scene.gr2_the_turn.title` | The turn | Simpang |
+| `note.landmark` | Landmark | Tanda tempat |
+| `note.landmark.why` | Your office is right after it. Easy to miss while chatting. | Pejabat anda betul-betul selepas tempat ini. Mudah terlepas semasa bersembang. |
+| `game.ride_stop_front.hint` | Place + で + 〜てください (please do ... at ...) | Tempat + で + 〜てください (tolong ... di ...) |
 
 Model sentences by band (Japanese):
 
@@ -1460,6 +1528,9 @@ Model sentences by band (Japanese):
 | `check_in` | はい。リーです。 | はい、リーで予約しています。 | はい、リーの名前で2泊予約しているんですが。 | こんばんは。先週インターネットで予約いたしました、リーと申します。2泊でお願いしております。 |
 | `ask_room` | 静かな部屋がいいです。 | すみません、もう少し静かな部屋はありますか。眠りが浅いので。 | もし可能でしたら、エレベーターから離れた部屋にしていただけますか。眠りが浅いもので。 | 恐れ入りますが、エレベーターから離れた、できれば上の階のお部屋に変えていただくことは可能でしょうか。眠りが浅いもので。難しければ、このままで結構です。 |
 | `late_checkout` | 13時にチェックアウトしてもいいですか。 | 812号室のリーです。少し遅く、13時にチェックアウトできますか。 | 812号室のリーです。13時ごろまでレイトチェックアウトをお願いすることはできますか。新幹線が15時なので。 | 812号室のリーと申します。恐れ入りますが、13時ごろまでのレイトチェックアウトは可能でしょうか。新幹線が15時発なもので。 |
+| `where_from` | マレーシアから来ました。今、東京に住んでいます。 | マレーシアから来たんですが、東京に住んで一年になります。 | 出身はマレーシアです。一年前に引っ越してきたので、東京もだいぶ地元みたいになってきました。 | もともとはマレーシアなんですが、こちらに来てもう一年です。ラーメンについて一家言持つくらいには慣れましたよ！ |
+| `direct_turn` | すみません、ガソリンスタンドの先です。そこで左に曲がってください。 | あ、すみません！会社はガソリンスタンドのすぐ先の、左側なんです。 | お話の途中ですみません。ガソリンスタンドのすぐ先の青いビルなので、左の車線に入っていただけますか。 | お話の腰を折ってすみません！ガソリンスタンドを過ぎてすぐの青いビルなので、左車線に寄っていただけると助かります。 |
+| `end_ride` | ありがとうございました！マレーシア旅行、楽しんでください！ | ありがとうございました！マレーシア、楽しんでくださいね。傘を忘れないでください！ | ありがとうございました、楽しかったです。娘さんによろしくお伝えください。雨季の傘もお忘れなく！ | お話しできて楽しかったです。すてきな旅になりますように。向こうのスコールは本当にすごいので、折りたたみ傘は必須ですよ。 |
 
 ## ja: health
 
@@ -1558,7 +1629,7 @@ Model sentences by band (Japanese):
 
 ## ja: home-condo
 
-Stories: `content/packs/home-condo/targets/ja/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ja/story/new_neighbour.ink`, `content/packs/home-condo/targets/ja/story/noisy_renovation.ink`
+Stories: `content/packs/home-condo/targets/ja/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ja/story/lift_chat.ink`, `content/packs/home-condo/targets/ja/story/new_neighbour.ink`, `content/packs/home-condo/targets/ja/story/noisy_renovation.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -1659,6 +1730,17 @@ Stories: `content/packs/home-condo/targets/ja/story/ceiling_leak.ink`, `content/
 | `action.recycling` | Put bottles and cans out at the collection point by 8am on {value}. | Letakkan botol dan tin di tempat kutipan sebelum pukul 8 pagi pada {value}. |
 | `predict.greet_first.why` | In Japan, the moving-in greeting comes first: your name, your flat, and よろしくお願いします. Questions about rules feel natural after that. | Di Jepun, salam pindah rumah didahulukan: nama, nombor unit, dan よろしくお願いします. Soalan tentang peraturan lebih sesuai selepas itu. |
 | `game.neighbour_thanks_front.hint` | Thanks for a favour: 〜てくださって + ありがとうございました. | Terima kasih atas budi: 〜てくださって + ありがとうございました. |
+| `vocab.宅配便.meaning` | Parcel delivery; a delivered parcel. | Penghantaran bungkusan; bungkusan. |
+| `vocab.ところで.meaning` | "By the way" (to change the topic). | "Oh ya" / "by the way" (untuk tukar topik). |
+| `vocab.そういえば.meaning` | "That reminds me..." (bring up a related topic). | "Baru teringat..." (sebut topik yang berkaitan). |
+| `vocab.預かる.meaning` | To keep something safe for someone. | Menyimpan (barang orang lain) dengan selamat. |
+| `episode.lift_chat.title` | Lift chat | Sembang dalam lif |
+| `episode.lift_chat.blurb` | Your parcel went to the wrong door. In the lift, your neighbour has news about pink paint, durians and the car park. Chat, then steer back to your parcel. If you played New neighbour, he remembers you. | Bungkusan anda dihantar ke pintu yang salah. Dalam lif, jiran anda ada cerita tentang cat merah jambu, durian dan tempat letak kereta. Sembang dulu, kemudian kembali kepada bungkusan anda. Jika anda sudah main Jiran baru, dia ingat anda. |
+| `scene.lc1_in_the_lift.title` | In the lift | Dalam lif |
+| `scene.lc2_the_parcel.title` | The parcel | Bungkusan itu |
+| `note.door` | Door in the photo | Pintu dalam gambar |
+| `note.door.why` | Where the courier left your parcel. | Tempat kurier tinggalkan bungkusan anda. |
+| `game.parcel_thanks_front.hint` | 〜てくださって、ありがとうございました (thanks for doing ...) | 〜てくださって、ありがとうございました (terima kasih kerana ...) |
 
 Model sentences by band (Japanese):
 
@@ -1672,10 +1754,13 @@ Model sentences by band (Japanese):
 | `introduce_self` | はい。リーです。1203号室です。よろしくお願いします。 | はい、リーです。先週1203号室に引っ越してきました。よろしくお願いします。 | はい、そうです。先週1203号室に引っ越してきたリーと申します。どうぞよろしくお願いします。 | はい、先週1203号室に越してまいりましたリーと申します。まだ慣れないことばかりですが、どうぞよろしくお願いいたします。 |
 | `small_talk_answer` | マレーシアから来ました。東京の会社で働いています。 | マレーシアのクアラルンプールから来ました。新宿の会社で働いています。 | クアラルンプールから来ました。新宿の会社に勤めています。中島さんは、こちらは長いんですか。 | 出身はクアラルンプールです。会社の転勤で、1か月ほど前に日本に来ました。中島さんは、こちらにお住まいになって長いんですか。 |
 | `ask_rules` | ごみはどこに出しますか。 | すみません、ごみはどこに出せばいいですか。 | お忙しいところすみません。ごみの出し方と、資源ごみの日を教えていただけますか。 | 夜分にすみません。まだこのマンションのことがよくわからなくて。ごみの置き場所と、分別のルールを教えていただけないでしょうか。 |
+| `settling_in` | はい、ありがとうございます。いいところですね。 | はい、おかげさまで。みなさん、とても親切なんです。 | 少しずつ慣れてきました。前の家よりずっと静かで、助かっています。 | おかげさまで、少しずつですが。以前の住まいよりはるかに静かで、本当にありがたいです。 |
+| `steer_back` | そうですか！あの、私の荷物が中島さんの部屋に行きませんでしたか。 | ピンクですか、すごいですね！ところで、私の荷物が間違って届いていないでしょうか。 | ピンクはすごいですね！そういえば、荷物で思い出したんですが、私の宅配便が中島さんのお宅に間違って届いていませんか。 | それはぜひ見てみたいです！あ、それで思い出したんですが、私宛ての荷物がお宅の前に置かれてしまったようなんです。小さい茶色の箱、お見かけになりませんでしたか。 |
+| `thank_neighbour` | どうもありがとうございました。とても親切ですね。 | 預かっていただいて、本当にありがとうございました。あとでお菓子を持っていきますね。 | 中に入れておいてくださって助かりました。外に置いたままだったら、なくなっていたかもしれません。あとでお菓子をお持ちします。 | わざわざ保管してくださり、本当にありがとうございました。あのままでは紛失していたかもしれません。ささやかですが、のちほどお礼にお菓子をお届けします。 |
 
 ## ja: office
 
-Stories: `content/packs/office/targets/ja/story/extra_task.ink`, `content/packs/office/targets/ja/story/meeting_disagree.ink`, `content/packs/office/targets/ja/story/report_deadline.ink`, `content/packs/office/targets/ja/story/team_dinner.ink`
+Stories: `content/packs/office/targets/ja/story/chatty_colleague.ink`, `content/packs/office/targets/ja/story/extra_task.ink`, `content/packs/office/targets/ja/story/meeting_disagree.ink`, `content/packs/office/targets/ja/story/report_deadline.ink`, `content/packs/office/targets/ja/story/team_dinner.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -1695,8 +1780,8 @@ Stories: `content/packs/office/targets/ja/story/extra_task.ink`, `content/packs/
 | `explain.ja_boss_casual` | Japanese managers often speak casually to their team (届いた？ instead of 届きましたか). You still answer your manager with です/ます. Address them by title: 林課長, or just 課長. | Pengurus di Jepun sering bercakap secara santai dengan pasukan mereka (届いた？ dan bukan 届きましたか). Anda tetap menjawab pengurus dengan です/ます. Panggil mereka dengan gelaran: 林課長, atau 課長 sahaja. |
 | `note.file` | File | Fail |
 | `note.file.why` | What you asked for. Being specific avoids getting the wrong file. | Apa yang anda minta. Bersikap khusus mengelakkan anda menerima fail yang salah. |
-| `note.deadline` | First deadline | Tarikh akhir pertama |
-| `note.deadline.why` | The time she first promised. You'll need to notice when plans change. | Masa yang dia janjikan pada mulanya. Anda perlu perasan apabila rancangan berubah. |
+| `note.deadline` | HR deadline | Had masa HR |
+| `note.deadline.why` | When HR stops accepting forms today. | Bila HR berhenti terima borang hari ini. |
 | `note.final` | Final version | Versi akhir |
 | `note.final.why` | The new time for the final figures. It replaced the first deadline, and your manager will ask about it. | Masa baharu untuk angka akhir. Ia menggantikan tarikh akhir pertama, dan pengurus anda akan bertanya tentangnya. |
 | `predict.office_tone.why` | Busy colleagues respond best to requests that are polite and specific: what you need, why, and by when. Very short can sound rude; many apologies waste time. | Rakan sekerja yang sibuk paling mudah membalas permintaan yang sopan dan khusus: apa yang anda perlukan, mengapa, dan bila. Terlalu ringkas boleh kedengaran kasar; terlalu banyak maaf membuang masa. |
@@ -1795,6 +1880,16 @@ Stories: `content/packs/office/targets/ja/story/extra_task.ink`, `content/packs/
 | `action.public` | Make sure marketing knows the public launch is on {value}. | Pastikan bahagian pemasaran tahu pelancaran awam pada {value}. |
 | `predict.disagree_style.why` | In Japanese workplaces, open disagreement is softened: share the goal, name one concern, and offer an option, so you are solving the problem, not blocking it. | Di tempat kerja di Jepun, tidak bersetuju secara terbuka dilembutkan: kongsi matlamat, sebut satu kebimbangan, dan tawarkan pilihan, supaya anda menyelesaikan masalah, bukan menghalang. |
 | `game.meeting_proposal.hint` | Acknowledge, give the reason, the new date, then the polite request. | Akui, beri sebab, tarikh baharu, kemudian permintaan sopan. |
+| `vocab.休暇届.meaning` | Leave form (request for days off). | Borang cuti. |
+| `vocab.忘れないうちに.meaning` | "Before I forget" (a bridge back to your point). | "Sebelum saya terlupa" (sambungan untuk kembali ke topik). |
+| `vocab.じっくり.meaning` | Slowly and thoroughly, taking your time. | Dengan teliti, tanpa tergesa-gesa. |
+| `vocab.とんでもない.meaning` | "Not at all!" (a humble reply to thanks or an apology). | "Tidak mengapa langsung!" (jawapan merendah diri). |
+| `chapter.small-talk.title` | Small talk | Sembang |
+| `episode.chatty_colleague.title` | The chatty colleague | Rakan sekerja yang peramah |
+| `episode.chatty_colleague.blurb` | You need a signature before HR closes, but your team lead keeps drifting to her holiday, her cat and lunch. Show interest, bridge, and steer back to your point. | Anda perlukan tandatangan sebelum HR tutup, tetapi ketua pasukan anda asyik bercerita tentang percutian, kucing dan makan tengah hari. Tunjukkan minat, sambung, dan kembali kepada perkara anda. |
+| `scene.cc1_the_form.title` | The form | Borang itu |
+| `scene.cc2_back_on_track.title` | Back on track | Kembali ke landasan |
+| `game.steer_back_order.hint` | React, bridge (忘れないうちに), ask, give the reason. | Beri reaksi, sambung (忘れないうちに), minta, beri sebab. |
 
 Model sentences by band (Japanese):
 
@@ -1811,10 +1906,13 @@ Model sentences by band (Japanese):
 | `raise_concern` | 早すぎると思います。テストがまだ終わっていません。 | お気持ちはわかりますが、3月1日は早すぎると思います。テストがまだ終わっていないんです。 | 早めるメリットはよくわかるのですが、テストが気になります。まだ半分しか終わっていないので。 | 早くリリースすれば売上につながるというのは、おっしゃるとおりだと思います。ただ、懸念はテストです。まだ半分しか終わっておらず、リリース後に不具合が出ると、かえってコストがかかるかと。 |
 | `propose_plan` | 3月1日は社員だけで使います。お客様は3月15日です。 | 3月1日に社員だけで先に使って、お客様には15日に出すのはどうですか。テストのあとで。 | 3月1日に社内向けに先行リリースして、一般公開は3月15日にするのはいかがでしょうか。 | ひとつの案ですが、3月1日に社内向けに先行リリースして早めにフィードバックを集め、テストが終わってから3月15日に一般公開する、というのはいかがでしょうか。 |
 | `summarise_actions` | 社内は3月1日です。一般公開は3月15日です。 | 社内向けは3月1日、一般公開は3月15日に決まりました。 | 簡単にまとめると、3月1日に社内で先行リリース、3月15日に一般公開です。林課長から、マーケティングへの連絡をお願いしたいとのことでした。 | 結論から申しますと、3月1日に社内向けの先行リリース、テスト完了後の3月15日に一般公開となりました。佐々木さんには、マーケティングへの共有をお願いしたいとのことです。 |
+| `ask_signature` | はい、おいしかったです。すみません、休暇届にサインをお願いします。 | はい、とてもおいしかったです。急いでいてすみませんが、休暇届にサインしていただけませんか。今日までなんです。 | 本当においしかったですね！いきなりですみません、休暇届にサインをいただけますか。人事に今日の17時までに出さなければならなくて。 | ええ、絶品でしたね！ゆっくりお話ししたいところなんですが、時間との勝負でして。休暇届にサインをいただけないでしょうか。人事の締め切りが17時なんです。 |
+| `steer_back` | 楽しそうですね！でも、先にサインをお願いします。 | わあ、聞きたいです！でも、先にサインしていただけませんか。17時までなんです。 | すごく楽しそうですね。ぜひお昼に聞かせてください。あ、忘れないうちに、サインをお願いできますか。17時締め切りなので。 | ラーメン屋巡りのお話、明日のお昼にでもじっくり伺いたいです。人事の17時の締め切りに間に合うよう、先にこちらにサインをいただけますか。 |
+| `offer_later` | 大丈夫です！明日、お昼に北海道の話を聞かせてください。 | 全然大丈夫です！北海道の話、本当に聞きたいんです。明日お昼、どうですか。 | 謝らないでください、本当に興味があったんです！明日のお昼、どうですか。ラーメン屋リスト、全部見たいです。 | とんでもないです、人事の締め切りで焦っていただけなので。明日のお昼にでも、ラーメン屋リストのご説明をじっくり伺えればうれしいです。 |
 
 ## ja: social
 
-Stories: `content/packs/social/targets/ja/story/azula_speech.ink`, `content/packs/social/targets/ja/story/family_dinner.ink`, `content/packs/social/targets/ja/story/jinx_fireworks.ink`, `content/packs/social/targets/ja/story/miku_encore.ink`, `content/packs/social/targets/ja/story/weekend_plans.ink`
+Stories: `content/packs/social/targets/ja/story/azula_speech.ink`, `content/packs/social/targets/ja/story/family_dinner.ink`, `content/packs/social/targets/ja/story/jinx_fireworks.ink`, `content/packs/social/targets/ja/story/miku_encore.ink`, `content/packs/social/targets/ja/story/monday_catchup.ink`, `content/packs/social/targets/ja/story/weekend_plans.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -1917,6 +2015,20 @@ Stories: `content/packs/social/targets/ja/story/azula_speech.ink`, `content/pack
 | `action.roof` | Roof at {value} for dessert and sparklers. | Naik ke bumbung pada {value} untuk pencuci mulut dan bunga api. |
 | `predict.mediator.why` | When people want different things, the most helpful role is to listen, sum up, and find one plan with something for each person. | Apabila orang mahu perkara yang berbeza, peranan paling berguna ialah mendengar, merumuskan, dan mencari satu rancangan yang ada sesuatu untuk setiap orang. |
 | `game.family_plan.hint` | The plan step by step, then check with everyone. | Rancangan langkah demi langkah, kemudian semak dengan semua. |
+| `vocab.いとこ.meaning` | Cousin. | Sepupu. |
+| `vocab.筋肉痛.meaning` | Sore muscles (after exercise). | Otot lenguh (selepas bersenam). |
+| `vocab.日帰り.meaning` | A day trip (going and coming back the same day). | Pergi dan balik hari. |
+| `vocab.足を延ばす.meaning` | To go a little further than planned. | Pergi lebih jauh sedikit daripada rancangan. |
+| `chapter.catch-ups.title` | Catch-ups | Bertanya khabar |
+| `episode.monday_catchup.title` | Monday catch-up | Sembang hari Isnin |
+| `episode.monday_catchup.blurb` | Bump into a friend on Monday morning. Answer with a detail, ask back, and follow up on her news. If you played Weekend plans, she remembers your hike. | Terserempak dengan kawan pada pagi Isnin. Jawab dengan satu butiran, tanya balik, dan tanya lagi tentang ceritanya. Jika anda sudah main Rancangan hujung minggu, dia ingat tentang pendakian anda. |
+| `scene.mc1_how_was_it.title` | How was it? | Macam mana? |
+| `scene.mc2_photos.title` | The photos | Gambar-gambar |
+| `note.wedding` | Wedding | Kenduri kahwin |
+| `note.wedding.why` | Where she went for the wedding. She may test you! | Tempat kenduri kahwin itu. Dia mungkin tanya anda! |
+| `explain.msian_kuih` | Kuih are Malaysian bite-sized cakes and snacks, often colourful and made with coconut, palm sugar and rice flour. At weddings there are often whole tables of them. Onde-onde are green balls filled with liquid palm sugar. | Kuih ialah kek dan snek kecil Malaysia, selalunya berwarna-warni dan dibuat daripada kelapa, gula melaka dan tepung beras. Di kenduri kahwin, selalunya ada satu meja penuh kuih. Onde-onde ialah bebola hijau berinti gula melaka cair. |
+| `explain.ja_wagashi` | Wagashi (和菓子) are traditional Japanese sweets, often made with sweet bean paste and rice. Kanazawa is famous for them. Kintsuba (きんつば) is a square sweet of red bean paste in a thin crust. | Wagashi (和菓子) ialah manisan tradisional Jepun, selalunya dibuat daripada pes kacang manis dan beras. Kanazawa terkenal dengannya. Kintsuba (きんつば) ialah manisan segi empat berinti pes kacang merah dengan kulit nipis. |
+| `game.catchup_next_front.hint` | When + place + に + 行こう (let's go, casual) | Bila + tempat + に + 行こう (jom pergi) |
 
 Model sentences by band (Japanese):
 
@@ -1935,6 +2047,9 @@ Model sentences by band (Japanese):
 | `praise_specific` | よかったです、アズーラ。 | すばらしいスピーチでした！間がすごく効いていました。 | 本当にすばらしかったです。いちばん大事な点のあとの間が、とても力強かったです。 | 見事でした。要点のあとの間で、言葉がしっかり届いていました。会場全体が引き込まれていたのがわかりました。 |
 | `combine_plans` | 18時に夕食。それから屋上でデザート。それから歌。 | 18時に夕食を食べて、それから屋上でデザート、そのあとで歌うのはどうですか。 | 全部合わせたらどうかな？18時にちゃんとした夕食、屋上で手持ち花火をしながらデザート、最後にみんなで歌う。それでいい？ | つまり、アズーラはきちんとしたい、ジンクスはわくわくしたい、ミクはみんなで一緒にいたい、ということですよね。18時にきちんと夕食をとって、屋上でデザートと手持ち花火、最後に歌で締めるのはどうでしょう。みんな、それでいいですか。 |
 | `take_turns` | ジンクスが先、それからアズーラ。 | ジンクスが最初の一本、アズーラが最後の一本をつけるのはどう？ | 交代でやったらどうかな？ジンクスが始まりで、アズーラが最後の大きいフィナーレ。 | 交代でつけるのはどうでしょう。専門家のジンクスがオープニングを飾って、アズーラにはフィナーレをお願いする。結局、それがいちばん大事な一本ですから。 |
+| `share_weekend` | 楽しかったです。でも、疲れました。美咲さんは？ | すごく楽しかったです。でも、今日は足が痛いんです。美咲さんの週末はどうでしたか。 | すごくよかったよ！景色が最高だった。足はちょっと筋肉痛だけどね。美咲は？ | 最高だったよ。登りはさすがにきつかったけど、あの景色を見たら疲れも吹き飛んだ。美咲は？何か楽しいことあった？ |
+| `follow_up_q` | いいですね！どんな和菓子を食べましたか。 | 楽しそうですね！大きい結婚式だったんですか。 | いいなあ！どの和菓子がいちばんおいしかった？私、まだ大福しか食べたことないんだ。 | 最高の結婚式じゃない！で、優勝した和菓子はどれ？私、和菓子はまだ勉強中なんだよね。 |
+| `next_plan` | 来月、一緒に金沢へ行きませんか。 | 来月、金沢に行きませんか。おいしい和菓子のお店を教えてください。 | 来月、金沢に日帰りで行かない？美咲に和菓子ガイドをお願いしたいな。 | 来月あたり、金沢まで足を延ばさない？美咲なら最高の和菓子ガイドになりそうだし、新幹線の予約は私がするから。 |
 
 ## ja: tutorial
 
@@ -2064,10 +2179,12 @@ Framework examples (in Malay):
 - `praise_suggest_reason`: Pembukaan awak bagus. Satu cadangan: cakap perlahan sikit, supaya orang boleh ikut.
 - `summarise_propose_check`: Jadi, seorang nak makan dengan teratur, seorang nak seronok. Apa kata kita makan pukul 6, kemudian naik ke bumbung? Semua setuju?
 - `opinion_reason_invite`: Saya pilih lagu laju. Semua orang boleh nyanyi sama-sama. Awak rasa macam mana?
+- `answer_detail_askback`: Seronok sangat! Pemandangannya cantik. Hujung minggu awak macam mana?
+- `acknowledge_bridge_return`: Seronoknya! Sebelum saya terlupa, boleh tandatangan borang ini?
 
 ## ms: daily-life
 
-Stories: `content/packs/daily-life/targets/ms/story/card_blocked.ink`, `content/packs/daily-life/targets/ms/story/grab_pickup.ink`, `content/packs/daily-life/targets/ms/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ms/story/mamak_order.ink`, `content/packs/daily-life/targets/ms/story/post_parcel.ink`, `content/packs/daily-life/targets/ms/story/return_item.ink`
+Stories: `content/packs/daily-life/targets/ms/story/card_blocked.ink`, `content/packs/daily-life/targets/ms/story/grab_pickup.ink`, `content/packs/daily-life/targets/ms/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ms/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ms/story/mamak_order.ink`, `content/packs/daily-life/targets/ms/story/post_parcel.ink`, `content/packs/daily-life/targets/ms/story/return_item.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -2239,6 +2356,16 @@ Stories: `content/packs/daily-life/targets/ms/story/card_blocked.ink`, `content/
 | `action.breakfast` | Breakfast is {value}, on the first floor. | 朝食は1階で {value}。 | Breakfast is {value} on the first floor. |
 | `predict.checkin_first.why` | At check-in, the front desk first finds your booking: your name or booking number. | チェックインでは、フロントはまず予約を探します。名前か予約番号です。 | At check-in, the front desk first looks for the booking: the name or booking number. |
 | `game.hotel_quiet_front.hint` | Boleh saya dapat + bilik + yang + adjective? | Boleh saya dapat + bilik + yang + 形容詞? | Boleh saya dapat + bilik + yang + adjective? |
+| `vocab.stesen minyak.meaning` | Petrol station. | ガソリンスタンド。 | Petrol station. |
+| `vocab.mencelah.meaning` | To cut in, to interrupt (politely). | （話に）割り込む。 | To cut into (a conversation). |
+| `vocab.sejurus.meaning` | Right, immediately (after or before); formal. | 〜のすぐ（後・前）（改まった言い方）。 | Right (after); immediately. |
+| `episode.grab_ride_chat.title` | The chatty driver | 話好きの運転手 | The driver who likes to talk |
+| `episode.grab_ride_chat.blurb` | Your driver loves to chat, and your turn is coming up fast. Answer his small talk, then cut in politely with the landmark before you miss it. | 運転手は話好きで、曲がる場所がどんどん近づいてきます。雑談に答えてから、通り過ぎる前に、ていねいに話をさえぎって目印を伝えましょう。 | The driver loves to talk, and the place to turn is getting closer. Answer the small talk, then, before you pass it, politely interrupt and tell him the landmark. |
+| `scene.gr1_small_talk.title` | Small talk | 雑談 | Small talk |
+| `scene.gr2_the_turn.title` | The turn | 曲がり角 | The corner |
+| `note.landmark` | Landmark | 目印 | Landmark |
+| `note.landmark.why` | Your office is right after it. Easy to miss while chatting. | 会社はそのすぐ先です。話していると見逃しやすいです。 | The office is right past it. When talking, it is easy to miss. |
+| `game.ride_stop_front.hint` | Tolong + verb + place, ya (please ...) | Tolong + 動詞 + 場所, ya（〜してください） | Tolong + verb + place, ya (please ...) |
 
 Model sentences by band (Malay):
 
@@ -2261,6 +2388,9 @@ Model sentences by band (Malay):
 | `check_in` | Ya. Nama saya Kenji Tanaka. | Ya, saya ada tempahan atas nama Tanaka. | Ya, saya ada tempahan untuk dua malam, atas nama Kenji Tanaka. | Selamat malam. Ya, saya telah membuat tempahan atas nama Tanaka untuk dua malam. Saya menempah dalam talian minggu lepas. |
 | `ask_room` | Boleh saya dapat bilik yang senyap? | Maaf, ada bilik yang lebih senyap? Saya cepat bangun kalau bising. | Kalau boleh, boleh saya dapat bilik yang jauh dari lif? Saya mudah terjaga. | Bolehkah saya mendapat bilik yang lebih jauh dari lif, mungkin di tingkat yang lebih tinggi? Saya mudah terjaga. Kalau tidak boleh, tidak mengapa. |
 | `late_checkout` | Boleh saya daftar keluar pukul 1 petang? | Helo, ini bilik 1208. Boleh saya daftar keluar lambat sikit, pukul 1 petang? | Hai, ini bilik 1208. Bolehkah saya daftar keluar lewat, sekitar pukul 1 petang? Bas saya pukul 3. | Hai, saya Encik Tanaka dari bilik 1208. Saya ingin bertanya sama ada daftar keluar lewat dibenarkan, katakan pukul 1 petang? Bas saya hanya bertolak pukul 3. |
+| `where_from` | Saya dari Jepun. Sekarang saya tinggal di sini. | Saya dari Jepun, tapi dah setahun tinggal di KL. | Asalnya dari Jepun. Saya berpindah ke sini kira-kira setahun lalu, jadi KL sudah mula terasa seperti rumah. | Asalnya dari Jepun, tetapi sudah setahun saya di sini, cukup lama untuk mempunyai pendapat yang kuat tentang nasi lemak! |
+| `direct_turn` | Maaf, pejabat saya selepas stesen minyak. Tolong belok kiri di situ. | Oh, maaf ganggu! Pejabat saya betul-betul selepas stesen minyak, sebelah kiri. | Maaf mencelah, tapi bangunan biru itu betul-betul selepas stesen minyak. Boleh ikut lorong kiri? | Maaf, sekejap ya! Pejabat saya di menara biru sejurus selepas stesen minyak, jadi jika encik boleh mengambil lorong kiri, itu sangat membantu. |
+| `end_ride` | Terima kasih! Selamat pergi ke Osaka! | Terima kasih! Semoga seronok di Osaka. Jangan lupa beli jaket tebal! | Terima kasih banyak, seronok berbual dengan encik. Kirim salam kepada anak encik, dan jangan lupa jaket tebal untuk musim sejuk! | Terima kasih, saya seronok berbual. Semoga perjalanan encik menyeronokkan, dan bawalah jaket yang betul-betul tebal; musim sejuk Osaka bukan main-main. |
 
 ## ms: health
 
@@ -2358,7 +2488,7 @@ Model sentences by band (Malay):
 
 ## ms: home-condo
 
-Stories: `content/packs/home-condo/targets/ms/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ms/story/new_neighbour.ink`, `content/packs/home-condo/targets/ms/story/noisy_renovation.ink`
+Stories: `content/packs/home-condo/targets/ms/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ms/story/lift_chat.ink`, `content/packs/home-condo/targets/ms/story/new_neighbour.ink`, `content/packs/home-condo/targets/ms/story/noisy_renovation.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -2455,6 +2585,16 @@ Stories: `content/packs/home-condo/targets/ms/story/ceiling_leak.ink`, `content/
 | `action.recycling` | Put bottles and paper in the blue recycling bins before {value}. | {value} までに、びんや紙を青いリサイクル箱に入れる。 | By {value}, put bottles and paper in the blue recycling boxes. |
 | `predict.greet_first.why` | With a new neighbour, a greeting and your name come first. Questions about rules feel more natural once you have introduced yourself. | 新しい隣人には、まずあいさつと名前です。規則についての質問は、自己紹介のあとのほうが自然です。 | With a new neighbour, first a greeting and your name. Questions about rules are more natural after introducing yourself. |
 | `game.neighbour_thanks_front.hint` | Terima kasih banyak + atas + what they did + encik. | Terima kasih banyak + atas + してくれたこと + encik。 | Terima kasih banyak + atas + what they did + encik. |
+| `vocab.oh ya.meaning` | "Oh, by the way" (to change the topic). | 「あ、そうだ」「ところで」。 | "Oh, right" / "by the way". |
+| `vocab.menyimpan.meaning` | To keep, to store (standard form of "simpan"). | 保管する、取っておく（「simpan」の標準形）。 | To keep, to store. |
+| `vocab.kesudian.meaning` | Kindness, willingness to do something for someone (formal). | （〜してくださる）ご厚意（改まった言い方）。 | Kindness (formal). |
+| `episode.lift_chat.title` | Lift chat | エレベーターでの立ち話 | Standing chat in the lift |
+| `episode.lift_chat.blurb` | Your parcel went to the wrong door. In the lift, your neighbour has news about pink paint, durians and the car park. Chat, then steer back to your parcel. If you played New neighbour, he remembers you. | 荷物が違う部屋に届いてしまいました。エレベーターで、となりの人はペンキや夏祭りの話を始めます。話に付き合ってから、荷物の話に戻しましょう。「新しいお隣さん」をプレイしていれば、あなたのことを覚えています。 | Your parcel was delivered to the wrong room. In the lift, the neighbour starts talking about paint and the summer festival. Go along with the talk, then bring it back to the parcel. If you played "New neighbour", he remembers you. |
+| `scene.lc1_in_the_lift.title` | In the lift | エレベーターで | In the lift |
+| `scene.lc2_the_parcel.title` | The parcel | 荷物 | The parcel |
+| `note.door` | Door in the photo | 写真のドア | The door in the photo |
+| `note.door.why` | Where the courier left your parcel. | 配達員が荷物を置いた場所です。 | It is where the delivery person left the parcel. |
+| `game.parcel_thanks_front.hint` | Terima kasih sebab + verb + ... (thanks for ...) | Terima kasih sebab + 動詞 + …（〜してくれてありがとう） | Terima kasih sebab + verb + ... (thanks for ...) |
 
 Model sentences by band (Malay):
 
@@ -2468,10 +2608,13 @@ Model sentences by band (Malay):
 | `introduce_self` | Helo. Saya Kenji. Saya tinggal di 12-3A. | Helo, ya, saya Kenji. Saya baru pindah ke 12-3A. Gembira jumpa encik. | Hai, ya, betul. Saya Kenji. Saya berpindah ke 12-3A minggu lepas. Gembira dapat berkenalan. | Hai, ya, saya Kenji. Saya berpindah ke 12-3A minggu lepas, jadi saya masih menyesuaikan diri di sini. Gembira dapat berkenalan dengan encik. |
 | `small_talk_answer` | Saya dari Jepun. Saya kerja di KL. | Saya dari Osaka, di Jepun. Saya kerja di syarikat dekat KL Sentral. | Saya dari Osaka. Saya datang ke sini untuk bekerja, di pejabat berhampiran KL Sentral. Encik pula? | Asalnya dari Osaka. Syarikat menghantar saya ke sini kira-kira sebulan lalu. Encik sudah lama tinggal di sini? |
 | `ask_rules` | Saya buang sampah di mana? | Maaf ganggu. Saya nak buang sampah. Buang di mana? | Maaf mengganggu. Boleh encik beritahu di mana saya perlu membuang sampah, dan bagaimana dengan kitar semula? | Maaf mengganggu. Saya masih belum biasa dengan bangunan ini: di mana sampah perlu dibuang, dan adakah hari khusus untuk kitar semula? |
+| `settling_in` | Ya, terima kasih. Tempat ini bagus. | Ya, terima kasih! Semua orang di sini baik sangat. | Sedikit demi sedikit, terima kasih! Di sini jauh lebih senyap berbanding rumah lama saya. | Perlahan-lahan, terima kasih. Suasananya jauh lebih tenang berbanding kediaman saya dahulu, dan saya sangat menghargainya. |
+| `steer_back` | Haha! Encik, ada bungkusan sampai ke pintu encik? | Merah jambu, wah! Oh ya, ada bungkusan saya sampai ke rumah encik tak? Silap hantar. | Merah jambu memang luar biasa! Bercakap pasal penghantaran, saya rasa bungkusan saya tersalah hantar ke pintu encik. Encik ada nampak? | Saya pun teringin melihatnya! Sebenarnya, itu mengingatkan saya: bungkusan saya mungkin diletakkan di hadapan pintu encik secara tidak sengaja. Encik ada terjumpa sebuah kotak coklat kecil? |
+| `thank_neighbour` | Terima kasih banyak! Encik baik sangat. | Terima kasih sebab simpan bungkusan saya! Nanti saya bawa kopi untuk encik, ya? | Terima kasih banyak kerana menyimpannya; kalau tidak, mungkin ada orang yang mengambilnya. Nanti saya hantar kuih untuk encik. | Saya sangat menghargai kesudian encik menjaganya; bungkusan itu mungkin hilang jika tidak. Izinkan saya menghantar sedikit kuih nanti sebagai tanda terima kasih. |
 
 ## ms: office
 
-Stories: `content/packs/office/targets/ms/story/extra_task.ink`, `content/packs/office/targets/ms/story/meeting_disagree.ink`, `content/packs/office/targets/ms/story/report_deadline.ink`, `content/packs/office/targets/ms/story/team_dinner.ink`
+Stories: `content/packs/office/targets/ms/story/chatty_colleague.ink`, `content/packs/office/targets/ms/story/extra_task.ink`, `content/packs/office/targets/ms/story/meeting_disagree.ink`, `content/packs/office/targets/ms/story/report_deadline.ink`, `content/packs/office/targets/ms/story/team_dinner.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -2490,8 +2633,8 @@ Stories: `content/packs/office/targets/ms/story/extra_task.ink`, `content/packs/
 | `explain.ms_dah_dapat` | "Dah dapat?" is spoken Malay for "Sudah dapat?" ("Have you got it yet?"). Managers often speak casually; you can still answer in polite standard Malay. | 「Dah dapat?」は「Sudah dapat?」（もう受け取った？）の話し言葉です。上司はくだけた話し方をすることが多いですが、あなたはていねいな標準マレー語で答えて大丈夫です。 | "Dah dapat?" is the spoken form of "Sudah dapat?" (Have you received it already?). Bosses often speak casually, but it is fine for you to answer in polite standard Malay. |
 | `note.file` | File | ファイル |  |
 | `note.file.why` | What you asked for. Being specific avoids getting the wrong file. | 頼んだもの。具体的に言えば、違うファイルが届くのを防げます。 | The thing you asked for. If you say it concretely, you can prevent a different file from arriving. |
-| `note.deadline` | First deadline | 最初の締め切り |  |
-| `note.deadline.why` | The time Priya first promised. You'll need to notice when plans change. | プリヤさんが最初に約束した時間です。予定が変わったときに気づく必要があります。 | It is the time Priya first promised. When the plan changes, you need to notice. |
+| `note.deadline` | HR deadline | 人事の締め切り | HR deadline |
+| `note.deadline.why` | When HR stops accepting forms today. | 人事部が今日、書類を受け付ける最後の時間です。 | It is the last time today that HR accepts documents. |
 | `note.final` | Final version | 最終版 |  |
 | `note.final.why` | The new time for the final figures. It replaced the first deadline, and your manager will ask about it. | 最終的な数字の新しい時間です。最初の締め切りに代わるもので、上司に聞かれます。 | It is the new time for the final figures. It replaces the first deadline, and your boss will ask about it. |
 | `predict.office_tone.why` | Busy colleagues respond best to requests that are polite and specific: what you need, why, and by when. Very short can sound rude; many apologies waste time. | 忙しい同僚には、ていねいで具体的な依頼がいちばん伝わります。何が必要か、なぜか、いつまでか。短すぎると失礼に聞こえ、謝りすぎると時間のむだになります。 | To a busy colleague, a polite and concrete request gets across best. What is needed, why, by when. Too short sounds rude, and apologising too much wastes time. |
@@ -2593,6 +2736,14 @@ Stories: `content/packs/office/targets/ms/story/extra_task.ink`, `content/packs/
 | `action.public` | Make sure marketing knows the public launch is on {value}. | 一般リリースが {value} だとマーケティング部に伝わっているか確認する。 | Check that the marketing department has been told the general release is {value}. |
 | `predict.disagree_style.why` | At work, disagreement goes best when you share the goal, name one concern, and offer an option. | 職場では、目的は同じだと示し、懸念をひとつ挙げ、代案を出すと、反対がうまく伝わります。 | At work, disagreement gets across well if you show the goal is the same, raise one concern, and put forward an alternative. |
 | `game.meeting_proposal.hint` | Acknowledge, give the reason, then suggest another date. | 受け止めて、理由を言い、別の日付を提案します。 | Acknowledge, say the reason, and propose another date. |
+| `vocab.borang cuti.meaning` | Leave form. | 休暇届。 | Leave form. |
+| `vocab.sebelum saya terlupa.meaning` | "Before I forget" (a bridge back to your point). | 「忘れないうちに」（話を戻すつなぎ）。 | "Before I forget" (a link to return to the topic). |
+| `chapter.small-talk.title` | Small talk | 雑談 | Small talk |
+| `episode.chatty_colleague.title` | The chatty colleague | おしゃべりな同僚 | The talkative colleague |
+| `episode.chatty_colleague.blurb` | You need a signature before HR closes, but your team lead keeps drifting to her holiday, her cat and lunch. Show interest, bridge, and steer back to your point. | 人事部が閉まる前にサインが必要なのに、チームリーダーの話は旅行や猫やお昼のことにそれていきます。興味を示し、話をつないで、自分の用件に戻しましょう。 | You need a signature before HR closes, but the team leader's talk drifts to her trip, her cat and lunch. Show interest, connect the talk, and bring it back to your business. |
+| `scene.cc1_the_form.title` | The form | 休暇届 | The leave form |
+| `scene.cc2_back_on_track.title` | Back on track | 本題に戻る | Back to the main topic |
+| `game.steer_back_order.hint` | React, bridge (sebelum saya terlupa), ask, give the reason. | 反応する、つなぐ（sebelum saya terlupa）、頼む、理由を言う。 | React, connect (sebelum saya terlupa), ask, say the reason. |
 
 Model sentences by band (Malay):
 
@@ -2609,10 +2760,13 @@ Model sentences by band (Malay):
 | `raise_concern` | Saya rasa terlalu awal. Ujian belum siap. | Saya faham, tapi saya rasa 1 Mac terlalu awal. Ujian belum siap lagi. | Saya faham kenapa itu membantu, tetapi saya agak risau tentang ujian. Kita baru separuh jalan. | Saya setuju pelancaran awal akan membantu jualan. Kebimbangan saya ialah ujian: kita baru separuh jalan, dan pepijat semasa pelancaran mungkin menelan kos yang lebih tinggi. |
 | `propose_plan` | Staf guna dulu pada 1 Mac. Pelanggan pada 15 Mac. | Boleh staf guna dulu, pada 1 Mac? Kemudian pelanggan pada 15 Mac, lepas ujian siap. | Apa kata kita buat pelancaran awal untuk kakitangan pada 1 Mac, dan pelancaran awam pada 15 Mac? | Satu pilihan ialah pelancaran awal untuk kakitangan pada 1 Mac, supaya kita mendapat maklum balas awal, kemudian pelancaran awam pada 15 Mac selepas ujian selesai. |
 | `summarise_actions` | Staf 1 Mac. Awam 15 Mac. | Keputusannya: staf pada 1 Mac, orang awam pada 15 Mac. | Ringkasnya: pelancaran awal untuk kakitangan pada 1 Mac, pelancaran awam pada 15 Mac. Encik Lim minta awak maklumkan bahagian pemasaran. | Keputusan mesyuarat: pelancaran awal untuk kakitangan pada 1 Mac, dan pelancaran awam pada 15 Mac selepas ujian selesai. Tindakan untuk awak ialah memaklumkan bahagian pemasaran. |
+| `ask_signature` | Hai! Ya, sedap. Boleh tandatangan borang cuti saya? | Hai! Sedap sangat. Maaf, saya nak cepat. Boleh tandatangan borang cuti saya? HR nak hari ini. | Memang sedap! Maaf kerana terus ke pokok persoalan, boleh tandatangan borang cuti saya? HR perlukannya sebelum pukul lima hari ini. | Memang sedap! Saya ingin berbual lama, tetapi saya sedang berkejar dengan masa: boleh tandatangani borang cuti saya? HR menutup penerimaan pada pukul lima. |
+| `steer_back` | Seronoknya! Tapi boleh tandatangan borang saya dulu? | Wah, saya nak dengar cerita itu! Tapi boleh tandatangan borang saya dulu? HR nak sebelum pukul 5. | Bunyinya sangat menarik; cerita semua masa makan tengah hari nanti? Sebelum saya terlupa, boleh tandatangan borang ini? HR perlukannya sebelum pukul lima. | Saya mahu dengar tentang semua kedai ramen itu, mungkin semasa makan tengah hari esok? Supaya saya tidak terlepas tarikh tutup HR pukul lima, boleh tandatangani borang ini dahulu? |
+| `offer_later` | Tak apa! Cerita pasal Jepun masa makan tengah hari esok. | Tak apa langsung! Saya memang nak dengar cerita Jepun. Makan tengah hari esok? | Jangan minta maaf, saya memang berminat! Makan tengah hari esok? Saya nak tengok senarai ramen itu. | Tidak mengapa, saya cuma tergesa-gesa kerana HR. Makan tengah hari esok? Saya menantikan taklimat penuh tentang senarai ramen itu. |
 
 ## ms: social
 
-Stories: `content/packs/social/targets/ms/story/azula_speech.ink`, `content/packs/social/targets/ms/story/family_dinner.ink`, `content/packs/social/targets/ms/story/jinx_fireworks.ink`, `content/packs/social/targets/ms/story/miku_encore.ink`, `content/packs/social/targets/ms/story/weekend_plans.ink`
+Stories: `content/packs/social/targets/ms/story/azula_speech.ink`, `content/packs/social/targets/ms/story/family_dinner.ink`, `content/packs/social/targets/ms/story/jinx_fireworks.ink`, `content/packs/social/targets/ms/story/miku_encore.ink`, `content/packs/social/targets/ms/story/monday_catchup.ink`, `content/packs/social/targets/ms/story/weekend_plans.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -2715,6 +2869,20 @@ Stories: `content/packs/social/targets/ms/story/azula_speech.ink`, `content/pack
 | `action.roof` | Roof at {value} for dessert and sparklers. | {value} に屋上でデザートと手持ち花火。 | At {value}, dessert and handheld fireworks on the roof. |
 | `predict.mediator.why` | When people want different things, the most helpful role is to listen, sum up, and find one plan with something for each person. | みんなの希望がばらばらなとき、いちばん役に立つのは、聞いて、まとめて、全員の希望が少しずつ入った案を見つけることです。 | When everyone's wishes differ, the most useful thing is to listen, summarise, and find a plan with a little of everyone's wishes. |
 | `game.family_plan.hint` | The plan step by step, then check with everyone. | 案を順番に言って、最後にみんなに確認。 | Say the plan in order, and finally check with everyone. |
+| `vocab.sepupu.meaning` | Cousin. | いとこ。 | Cousin. |
+| `vocab.lenguh.meaning` | Aching, stiff (muscles). | （筋肉が）だるい、痛い。 | (Muscles) aching. |
+| `vocab.berbaloi.meaning` | Worth it. | それだけの価値がある。 | Worth it. |
+| `vocab.memikat hati.meaning` | To win someone over; to charm. | 心をつかむ。 | To capture the heart. |
+| `chapter.catch-ups.title` | Catch-ups | 近況報告 | Catching up |
+| `episode.monday_catchup.title` | Monday catch-up | 月曜日の雑談 | Monday chat |
+| `episode.monday_catchup.blurb` | Bump into a friend on Monday morning. Answer with a detail, ask back, and follow up on her news. If you played Weekend plans, she remembers your hike. | 月曜の朝、友だちにばったり会います。一言足して答え、聞き返し、相手の話にもう一つ質問しましょう。「週末の予定」をプレイしていれば、ハイキングのことを覚えています。 | On Monday morning you run into a friend. Answer with one extra word, ask back, and ask one more question about her story. If you played "Weekend plans", she remembers the hike. |
+| `scene.mc1_how_was_it.title` | How was it? | どうだった？ | How was it? |
+| `scene.mc2_photos.title` | The photos | 写真 | Photos |
+| `note.wedding` | Wedding | 結婚式 | Wedding |
+| `note.wedding.why` | Where she went for the wedding. She may test you! | 結婚式があった場所です。あとで聞かれるかもしれません！ | It is where the wedding was. You may be asked later! |
+| `explain.msian_kuih` | Kuih are Malaysian bite-sized cakes and snacks, often colourful and made with coconut, palm sugar and rice flour. At weddings there are often whole tables of them. Onde-onde are green balls filled with liquid palm sugar. | クエ（kuih）は、ココナッツやヤシ砂糖、米粉で作る、マレーシアの色とりどりの一口菓子です。結婚式ではテーブルいっぱいに並ぶこともあります。オンデオンデは、中に液状のヤシ砂糖が入った緑の団子です。 | Kuih are colourful Malaysian bite-sized sweets made with coconut, palm sugar and rice flour. At weddings a whole table may be lined with them. Onde-onde are green dumplings with liquid palm sugar inside. |
+| `explain.ja_wagashi` | Wagashi (和菓子) are traditional Japanese sweets, often made with sweet bean paste and rice. Kanazawa is famous for them. Kintsuba (きんつば) is a square sweet of red bean paste in a thin crust. | 和菓子は、あんこや米を使った日本の伝統的なお菓子です。金沢は和菓子で有名です。きんつばは、あんこを薄い皮で包んだ四角いお菓子です。 | Wagashi are traditional Japanese sweets using bean paste and rice. Kanazawa is famous for wagashi. Kintsuba is a square sweet of bean paste wrapped in a thin skin. |
+| `game.catchup_next_front.hint` | Jom + pergi + place + when (let's go) | Jom + pergi + 場所 + いつ（行こう） | Jom + pergi + place + when (let's go) |
 
 Model sentences by band (Malay):
 
@@ -2733,6 +2901,9 @@ Model sentences by band (Malay):
 | `praise_specific` | Syabas, Azula. | Ucapan yang hebat! Bila awak diam sekejap, memang bagus. | Sangat cemerlang. Jeda selepas isi utama awak sangat berkesan. | Sungguh mengagumkan. Jeda selepas isi utama membuatkan mesejnya sampai; seluruh dewan bersama awak. |
 | `combine_plans` | Makan malam pukul 6. Lepas itu pencuci mulut atas bumbung. Lepas itu nyanyi. | Apa kata makan malam pukul 6, lepas itu pencuci mulut atas bumbung, dan nyanyi lepas itu? | Apa kata kita gabungkan semuanya? Makan malam yang teratur pukul 6, pencuci mulut atas bumbung dengan sedikit bunga api tangan, kemudian semua menyanyi. Setuju? | Jadi, Azula mahu semuanya teratur, Jinx mahu sesuatu yang seronok, dan Miku mahu kita semua bersama. Bagaimana kalau kita makan malam dengan teratur pukul 6, naik ke bumbung untuk pencuci mulut dan bunga api tangan, kemudian tutup dengan nyanyian? Semua setuju? |
 | `take_turns` | Jinx dulu, lepas itu Azula. | Jinx, awak pasang yang pertama, dan Azula, awak pasang yang terakhir? | Apa kata bergilir-gilir? Jinx mulakan pertunjukan, dan Azula nyalakan yang terakhir, yang paling besar. | Bagaimana kalau kamu bergilir-gilir? Jinx membuka pertunjukan kerana dia pakar, dan Azula mendapat bahagian penutup, yang sebenarnya paling penting. |
+| `share_weekend` | Seronok. Tapi saya penat lepas itu. Awak? | Seronok sangat, tapi hari ini kaki saya sakit! Hujung minggu awak macam mana? | Seronok sangat, terima kasih! Pemandangannya berbaloi, walaupun kaki saya masih lenguh hari ini. Awak pula? | Saya sangat menikmatinya. Pendakian itu hampir membuatkan saya menyerah, tetapi pemandangannya berbaloi. Awak pula? Ada apa-apa yang seronok? |
+| `follow_up_q` | Wah, best! Awak makan kuih apa? | Seronoknya! Kenduri itu besar ke? | Seronoknya! Kuih apa yang paling sedap? Saya baru pernah cuba kuih lapis. | Itulah jenis kenduri yang terbaik! Kuih mana yang paling memikat hati awak? Saya masih menerokai senarai kuih. |
+| `next_plan` | Jom pergi Melaka sama-sama bulan depan! | Apa kata kita pergi Melaka bulan depan? Awak boleh tunjuk kuih yang paling sedap. | Bagaimana kalau kita ke Melaka bulan depan, pergi dan balik hari? Awak boleh jadi pemandu pelancong kuih saya. | Apa kata kita berkunjung ke Melaka bulan depan? Awak pasti pemandu pelancong kuih yang hebat, dan saya akan memandu. |
 
 ## ms: tutorial
 

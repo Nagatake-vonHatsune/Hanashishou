@@ -103,6 +103,9 @@ for (const [key, fw] of Object.entries(frameworks)) {
 // content/targets/<lang>/<support>.json adds target-specific shared strings (features, explainers, examples).
 
 const TARGETS = ['en', ...listDirs(path.join(SRC, 'targets'))];
+// Cross-episode memory: #remember keys written per target, and mem_<key> variables stories read.
+const remembered: Record<string, Set<string>> = {};
+const memRead: Record<string, { key: string; where: string }[]> = {};
 let vocabTotal = 0;
 const index: ContentIndex = { builtAt: new Date().toISOString(), languages, targets: TARGETS, packs: [], byTarget: {}, frameworks };
 fs.rmSync(OUT, { recursive: true, force: true });
@@ -213,6 +216,7 @@ for (const target of TARGETS) {
         for (const e of compiler.errors) err(epWhere, e);
         for (const w of compiler.warnings) warn(epWhere, w);
         const { lines: scanned, knots } = scanInk(src);
+        for (const m of src.matchAll(/^\s*VAR\s+mem_(\w+)\s*=\s*"/gm)) (memRead[target] ??= []).push({ key: m[1], where: epWhere });
 
         const notesSoFar = new Set<string>();
         const bands = new Set<Band>();
@@ -236,6 +240,16 @@ for (const target of TARGETS) {
                 needEn(`note.${n.label}.why`, lw);
                 if (!line.text.toLowerCase().includes(n.value.toLowerCase())) err(lw, `#note value "${n.value}" does not appear in the line`);
                 notesSoFar.add(n.label);
+                break;
+              }
+              case 'remember': {
+                const n = parseNote(tag.value);
+                if (!n) err(lw, `#remember must be "key=value", got "${tag.value}"`);
+                else {
+                  if (!/^\w+$/.test(n.label)) err(lw, `#remember key "${n.label}" must be letters, digits or _ (it becomes the ink variable mem_${n.label})`);
+                  if (!line.text.toLowerCase().includes(n.value.toLowerCase())) err(lw, `#remember value "${n.value}" does not appear in the line`);
+                  (remembered[target] ??= new Set()).add(n.label);
+                }
                 break;
               }
               case 'recall':
@@ -366,6 +380,16 @@ for (const target of TARGETS) {
 for (const lang of languages.filter((l) => l !== BASE_LANG)) {
   const placeholders = Object.keys(sharedEn).filter((k) => !/^framework\..+\.example$/.test(k) && (isPlaceholder(shared[lang][k]) || !(k in shared[lang])));
   if (placeholders.length) warn(`lang/${lang}/shared.json`, `${placeholders.length} strings missing or placeholder`);
+}
+
+// Long sessions: links must point at episodes that exist for the same learnt language; memory reads need a writer.
+for (const target of TARGETS) {
+  const packs = index.byTarget[target]?.packs ?? [];
+  const exists = (p: string, e: string) => packs.some((pk) => pk.id === p && pk.chapters.some((c) => c.episodes.some((x) => x.id === e)));
+  for (const pk of packs)
+    for (const ep of pk.chapters.flatMap((c) => c.episodes))
+      for (const l of ep.links ?? []) if (!exists(l.packId ?? pk.id, l.episodeId)) err(`packs/${pk.id} (${target})`, `episode ${ep.id} links to missing episode ${l.packId ?? pk.id}/${l.episodeId}`);
+  for (const r of memRead[target] ?? []) if (!remembered[target]?.has(r.key)) err(r.where, `reads mem_${r.key}, but no episode in "${target}" has #remember: ${r.key}=...`);
 }
 
 index.packs = index.byTarget.en?.packs ?? [];

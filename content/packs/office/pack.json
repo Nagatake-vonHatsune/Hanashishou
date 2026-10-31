@@ -71,6 +71,11 @@
               "id": "t2_running_late",
               "minutes": 3
             }
+          ],
+          "links": [
+            {
+              "episodeId": "chatty_colleague"
+            }
           ]
         }
       ]
@@ -90,6 +95,32 @@
             {
               "id": "m2_summary",
               "minutes": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "small-talk",
+      "episodes": [
+        {
+          "id": "chatty_colleague",
+          "story": "chatty_colleague",
+          "minutes": 7,
+          "scenes": [
+            {
+              "id": "cc1_the_form",
+              "minutes": 4
+            },
+            {
+              "id": "cc2_back_on_track",
+              "minutes": 3
+            }
+          ],
+          "links": [
+            {
+              "packId": "home-condo",
+              "episodeId": "lift_chat"
             }
           ]
         }

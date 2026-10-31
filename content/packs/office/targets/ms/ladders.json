@@ -330,5 +330,100 @@
         "affixed_verbs"
       ]
     }
+  },
+  "ask_signature": {
+    "1": {
+      "text": "Hai! Ya, sedap. Boleh tandatangan borang cuti saya?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Hai! Sedap sangat. Maaf, saya nak cepat. Boleh tandatangan borang cuti saya? HR nak hari ini.",
+      "features": [
+        "polite_opener",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "Memang sedap! Maaf kerana terus ke pokok persoalan, boleh tandatangan borang cuti saya? HR perlukannya sebelum pukul lima hari ini.",
+      "features": [
+        "polite_opener",
+        "deadline",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Memang sedap! Saya ingin berbual lama, tetapi saya sedang berkejar dengan masa: boleh tandatangani borang cuti saya? HR menutup penerimaan pada pukul lima.",
+      "features": [
+        "natural_idiom",
+        "deadline",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "steer_back": {
+    "1": {
+      "text": "Seronoknya! Tapi boleh tandatangan borang saya dulu?",
+      "features": [
+        "positive_framing",
+        "direct_request"
+      ]
+    },
+    "2": {
+      "text": "Wah, saya nak dengar cerita itu! Tapi boleh tandatangan borang saya dulu? HR nak sebelum pukul 5.",
+      "features": [
+        "positive_framing",
+        "deadline"
+      ]
+    },
+    "3": {
+      "text": "Bunyinya sangat menarik; cerita semua masa makan tengah hari nanti? Sebelum saya terlupa, boleh tandatangan borang ini? HR perlukannya sebelum pukul lima.",
+      "features": [
+        "offers_alternative",
+        "deadline",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Saya mahu dengar tentang semua kedai ramen itu, mungkin semasa makan tengah hari esok? Supaya saya tidak terlepas tarikh tutup HR pukul lima, boleh tandatangani borang ini dahulu?",
+      "features": [
+        "offers_alternative",
+        "natural_idiom",
+        "deadline",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "offer_later": {
+    "1": {
+      "text": "Tak apa! Cerita pasal Jepun masa makan tengah hari esok.",
+      "features": [
+        "reassurance"
+      ]
+    },
+    "2": {
+      "text": "Tak apa langsung! Saya memang nak dengar cerita Jepun. Makan tengah hari esok?",
+      "features": [
+        "reassurance",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Jangan minta maaf, saya memang berminat! Makan tengah hari esok? Saya nak tengok senarai ramen itu.",
+      "features": [
+        "reassurance",
+        "shows_empathy",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Tidak mengapa, saya cuma tergesa-gesa kerana HR. Makan tengah hari esok? Saya menantikan taklimat penuh tentang senarai ramen itu.",
+      "features": [
+        "face_saving",
+        "natural_idiom",
+        "affixed_verbs"
+      ]
+    }
   }
 }

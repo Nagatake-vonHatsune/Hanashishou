@@ -42,7 +42,7 @@ VAR rel_aisyah = 0
   -> agreed
 
 = agreed
-美咲：決まり！土曜日の7時半、高尾山口駅の改札ね。水を忘れずに！ #note: plan=7時半 #note: place=高尾山口駅の改札 #vocab: 改札
+美咲：決まり！土曜日の7時半、高尾山口駅の改札ね。水を忘れずに！ #note: plan=7時半 #note: place=高尾山口駅の改札 #remember: hike_place=高尾山 #vocab: 改札
 確認の返事をしましょう。言葉を順番に並べてください。 #game: sentence_builder:weekend_confirm_front
 都合の悪い日には理由を言って別の日を提案し、時間と場所をはっきり決めました。 #pattern: negotiation #framework: propose_reason_confirm
 -> DONE

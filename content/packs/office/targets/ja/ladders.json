@@ -326,5 +326,97 @@
         "adds_second_point"
       ]
     }
+  },
+  "ask_signature": {
+    "1": {
+      "text": "はい、おいしかったです。すみません、休暇届にサインをお願いします。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "はい、とてもおいしかったです。急いでいてすみませんが、休暇届にサインしていただけませんか。今日までなんです。",
+      "features": [
+        "polite_opener",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "本当においしかったですね！いきなりですみません、休暇届にサインをいただけますか。人事に今日の17時までに出さなければならなくて。",
+      "features": [
+        "polite_opener",
+        "deadline"
+      ]
+    },
+    "4": {
+      "text": "ええ、絶品でしたね！ゆっくりお話ししたいところなんですが、時間との勝負でして。休暇届にサインをいただけないでしょうか。人事の締め切りが17時なんです。",
+      "features": [
+        "natural_idiom",
+        "deadline",
+        "humble_keigo"
+      ]
+    }
+  },
+  "steer_back": {
+    "1": {
+      "text": "楽しそうですね！でも、先にサインをお願いします。",
+      "features": [
+        "positive_framing",
+        "direct_request"
+      ]
+    },
+    "2": {
+      "text": "わあ、聞きたいです！でも、先にサインしていただけませんか。17時までなんです。",
+      "features": [
+        "positive_framing",
+        "deadline"
+      ]
+    },
+    "3": {
+      "text": "すごく楽しそうですね。ぜひお昼に聞かせてください。あ、忘れないうちに、サインをお願いできますか。17時締め切りなので。",
+      "features": [
+        "offers_alternative",
+        "deadline"
+      ]
+    },
+    "4": {
+      "text": "ラーメン屋巡りのお話、明日のお昼にでもじっくり伺いたいです。人事の17時の締め切りに間に合うよう、先にこちらにサインをいただけますか。",
+      "features": [
+        "offers_alternative",
+        "natural_idiom",
+        "deadline",
+        "humble_keigo"
+      ]
+    }
+  },
+  "offer_later": {
+    "1": {
+      "text": "大丈夫です！明日、お昼に北海道の話を聞かせてください。",
+      "features": [
+        "reassurance"
+      ]
+    },
+    "2": {
+      "text": "全然大丈夫です！北海道の話、本当に聞きたいんです。明日お昼、どうですか。",
+      "features": [
+        "reassurance",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "謝らないでください、本当に興味があったんです！明日のお昼、どうですか。ラーメン屋リスト、全部見たいです。",
+      "features": [
+        "reassurance",
+        "shows_empathy"
+      ]
+    },
+    "4": {
+      "text": "とんでもないです、人事の締め切りで焦っていただけなので。明日のお昼にでも、ラーメン屋リストのご説明をじっくり伺えればうれしいです。",
+      "features": [
+        "face_saving",
+        "natural_idiom",
+        "humble_keigo"
+      ]
+    }
   }
 }

@@ -3,7 +3,7 @@
 
 export const KNOWN_TAGS = [
   'speaker', 'tone', 'lvl', 'explain', 'note', 'speak', 'recall', 'game', 'pattern',
-  'framework', 'stretch', 'ladder', 'vocab', 'predict', 'loop', 'correct',
+  'framework', 'stretch', 'ladder', 'vocab', 'predict', 'loop', 'correct', 'remember',
 ] as const;
 
 export type TagKey = (typeof KNOWN_TAGS)[number];

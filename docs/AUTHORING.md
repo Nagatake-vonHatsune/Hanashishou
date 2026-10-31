@@ -31,6 +31,24 @@ finished, then shows a smaller "How to play (tutorial)" link at the bottom of th
 every node type once and its explainers (`explain.tut_*`) describe the app, so when a button or label changes in the
 UI, update the tutorial text in all three languages too.
 
+## Linked conversations (long sessions)
+
+**Memory callbacks**
+- `#remember: key=value` on a line saves a fact when the student hears it. The value must appear in the line. Facts are stored per learnt language.
+- A later story declares `VAR mem_<key> = ""` and branches on it with a block conditional:
+  `{mem_key != "":` (newline) callback line `- else:` (newline) generic line `}`.
+- Don't put tags inside inline `{a|b}` conditionals; the linter can't read them.
+- The build fails if a story reads a `mem_` key that no episode remembers.
+
+**Keep talking**
+- In `pack.json`, an episode can list `"links": [{"episodeId": "...", "packId": "..."}]`. Leave out `packId` for an episode in the same pack.
+- The results screen offers those links as "Keep talking", so students can chain conversations into a long session.
+
+**Diversions and circular talk**
+- Use a `{stopping: ...}` loop where the other person keeps drifting to other topics. Use `#loop` and `#stretch`.
+- Passive replies ("Wow, nice.") loop again; a rude one costs relationship.
+- The way out is acknowledge, bridge, return: pattern `steer_back`, framework `acknowledge_bridge_return`.
+
 ## Level Check questions (`content/levelcheck/<target>.json`)
 
 One bank per learnt language. Each question has an `id`, a `skill` and a `level`:

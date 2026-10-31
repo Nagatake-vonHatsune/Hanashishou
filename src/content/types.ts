@@ -20,6 +20,13 @@ export interface EpisodeMeta {
   minutes: number;
   scenes: SceneMeta[];
   bands: Band[]; // bands the episode's choices cover
+  links?: EpisodeLink[]; // follow-on conversations offered after this one (long sessions)
+}
+
+/** A follow-on episode: "keep talking" after the results. packId defaults to the same pack. */
+export interface EpisodeLink {
+  packId?: string;
+  episodeId: string;
 }
 
 export interface ChapterMeta {

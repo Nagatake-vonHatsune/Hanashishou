@@ -378,5 +378,95 @@
         "face_saving"
       ]
     }
+  },
+  "share_weekend": {
+    "1": {
+      "text": "It was good. I was tired after. And you?",
+      "features": [
+        "basic_statement",
+        "asks_back"
+      ]
+    },
+    "2": {
+      "text": "It was great, but my legs hurt today! How was your weekend?",
+      "features": [
+        "adds_detail",
+        "asks_back"
+      ]
+    },
+    "3": {
+      "text": "Really good, thanks! The view was worth it, though my legs are complaining today. What about you?",
+      "features": [
+        "adds_detail",
+        "contrast",
+        "asks_back"
+      ]
+    },
+    "4": {
+      "text": "Loved it. The climb nearly finished me off, but the view made up for it. How about you? Anything fun?",
+      "features": [
+        "natural_idiom",
+        "contrast",
+        "asks_back"
+      ]
+    }
+  },
+  "follow_up_q": {
+    "1": {
+      "text": "Oh, nice! What kuih did you eat?",
+      "features": [
+        "asks_back"
+      ]
+    },
+    "2": {
+      "text": "That sounds fun! Was it a big wedding?",
+      "features": [
+        "asks_back",
+        "positive_framing"
+      ]
+    },
+    "3": {
+      "text": "That sounds lovely! Which kuih was your favourite? I've only tried kuih lapis.",
+      "features": [
+        "asks_back",
+        "adds_detail"
+      ]
+    },
+    "4": {
+      "text": "Sounds like the best kind of wedding! Which one won you over? I'm still working my way through the kuih list.",
+      "features": [
+        "natural_idiom",
+        "asks_back"
+      ]
+    }
+  },
+  "next_plan": {
+    "1": {
+      "text": "Let's go to Melaka together next month!",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Why don't we go to Melaka next month? You can show me the best kuih.",
+      "features": [
+        "possibility_question",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "How about a day trip to Melaka next month? You could be my kuih guide.",
+      "features": [
+        "possibility_question",
+        "natural_idiom"
+      ]
+    },
+    "4": {
+      "text": "Fancy a day trip to Melaka next month? You'd make an excellent kuih guide, and I'll handle the driving.",
+      "features": [
+        "natural_idiom",
+        "offers_own_action"
+      ]
+    }
   }
 }

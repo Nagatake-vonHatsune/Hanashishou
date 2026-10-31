@@ -125,5 +125,30 @@
       "先行リリース"
     ],
     "count": 3
+  },
+  "steer_back_order": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "すごく楽しそうですね。",
+        "role": "opener"
+      },
+      {
+        "text": "忘れないうちに、",
+        "role": "softener"
+      },
+      {
+        "text": "サインをお願いできますか。",
+        "role": "request"
+      },
+      {
+        "text": "17時締め切りなので。",
+        "role": "reason"
+      }
+    ],
+    "distractors": [
+      "その話はいいです。",
+      "べつに。"
+    ]
   }
 }

@@ -45,6 +45,11 @@
               "id": "w2_late",
               "minutes": 3
             }
+          ],
+          "links": [
+            {
+              "episodeId": "monday_catchup"
+            }
           ]
         }
       ]
@@ -109,6 +114,32 @@
             {
               "id": "f2_sunday",
               "minutes": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catch-ups",
+      "episodes": [
+        {
+          "id": "monday_catchup",
+          "story": "monday_catchup",
+          "minutes": 7,
+          "scenes": [
+            {
+              "id": "mc1_how_was_it",
+              "minutes": 4
+            },
+            {
+              "id": "mc2_photos",
+              "minutes": 3
+            }
+          ],
+          "links": [
+            {
+              "packId": "office",
+              "episodeId": "chatty_colleague"
             }
           ]
         }

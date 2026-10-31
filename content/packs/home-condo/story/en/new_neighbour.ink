@@ -22,7 +22,7 @@ Mr Hassan: Oh, hello! You're the new one in 12-3A, is it? #explain: msian_is_it
   ~ rel_hassan -= 1
   Mr Hassan: ...OK. Welcome, then.
 -
-Mr Hassan: I'm Hassan, from 12-3C. Welcome! So, where are you from? #note: neighbour=Hassan #explain: small_talk_questions
+Mr Hassan: I'm Hassan, from 12-3C. Welcome! So, where are you from? #note: neighbour=Hassan #remember: neighbour=Hassan #explain: small_talk_questions
 * {band <= 2} [I'm from Japan. I work in KL. #tone: neutral #lvl: 1 #ladder: small_talk_answer #speak]
 * {band <= 3} [I'm from Osaka, in Japan. I work at a company near KL Sentral. #tone: warm #lvl: 2 #ladder: small_talk_answer #speak]
 * {band >= 3} [I'm from Osaka. I came over for work, at an office near KL Sentral. How about you? #tone: warm #lvl: 3 #ladder: small_talk_answer #speak #vocab: how about you]

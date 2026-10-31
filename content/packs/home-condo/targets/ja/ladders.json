@@ -232,5 +232,96 @@
         "indirect_request"
       ]
     }
+  },
+  "settling_in": {
+    "1": {
+      "text": "はい、ありがとうございます。いいところですね。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "はい、おかげさまで。みなさん、とても親切なんです。",
+      "features": [
+        "positive_framing"
+      ]
+    },
+    "3": {
+      "text": "少しずつ慣れてきました。前の家よりずっと静かで、助かっています。",
+      "features": [
+        "natural_idiom",
+        "contrast"
+      ]
+    },
+    "4": {
+      "text": "おかげさまで、少しずつですが。以前の住まいよりはるかに静かで、本当にありがたいです。",
+      "features": [
+        "appreciation_verb",
+        "contrast",
+        "humble_keigo"
+      ]
+    }
+  },
+  "steer_back": {
+    "1": {
+      "text": "そうですか！あの、私の荷物が中島さんの部屋に行きませんでしたか。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "ピンクですか、すごいですね！ところで、私の荷物が間違って届いていないでしょうか。",
+      "features": [
+        "positive_framing",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "ピンクはすごいですね！そういえば、荷物で思い出したんですが、私の宅配便が中島さんのお宅に間違って届いていませんか。",
+      "features": [
+        "natural_idiom",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "それはぜひ見てみたいです！あ、それで思い出したんですが、私宛ての荷物がお宅の前に置かれてしまったようなんです。小さい茶色の箱、お見かけになりませんでしたか。",
+      "features": [
+        "natural_idiom",
+        "precise_detail",
+        "softer_modal",
+        "humble_keigo"
+      ]
+    }
+  },
+  "thank_neighbour": {
+    "1": {
+      "text": "どうもありがとうございました。とても親切ですね。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "預かっていただいて、本当にありがとうございました。あとでお菓子を持っていきますね。",
+      "features": [
+        "reason_phrase",
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "中に入れておいてくださって助かりました。外に置いたままだったら、なくなっていたかもしれません。あとでお菓子をお持ちします。",
+      "features": [
+        "explains_effect",
+        "offers_own_action"
+      ]
+    },
+    "4": {
+      "text": "わざわざ保管してくださり、本当にありがとうございました。あのままでは紛失していたかもしれません。ささやかですが、のちほどお礼にお菓子をお届けします。",
+      "features": [
+        "appreciation_verb",
+        "explains_effect",
+        "offers_own_action",
+        "humble_keigo"
+      ]
+    }
   }
 }

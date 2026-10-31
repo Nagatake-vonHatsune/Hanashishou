@@ -106,7 +106,7 @@ export class Player {
     this.sceneIndex = sceneIndex;
     const inkState = this.runner.saveState();
     const band = getProfile().level.band;
-    this.runner.startScene(this.scene.id, band);
+    this.runner.startScene(this.scene.id, band, getProfile().memory?.[currentTarget()] ?? {});
     this.items = [];
     this.prediction = undefined;
     this.lastTags = new TagSet();
@@ -328,6 +328,11 @@ export class Player {
     const t = line.tags;
     this.lastTags = t;
     for (const w of t.all('vocab')) addToDeck(w, this.o.packId, line.text || undefined);
+    const remember = t.all('remember').map(parseNote).filter((n): n is NoteTag => !!n);
+    if (remember.length) {
+      const target = currentTarget();
+      update('memory', (m) => ({ ...m, [target]: { ...(m?.[target] ?? {}), ...Object.fromEntries(remember.map((n) => [n.label, n.value])) } }));
+    }
     const explain = t.get('explain');
 
     const game = t.get('game');

@@ -22,7 +22,7 @@ VAR rel_mei = 0
   山田：あ…じゃあ、明日までに教えてもらえますか？お店の予約があるので。 #explain: maybe_unclear_dinner
   もう一度考えて、行くと伝えました。
 -
-山田：金曜日の19時半から、駅前の居酒屋「とり吉」です。 #note: dinner=19時半 #note: place=とり吉 #explain: ja_izakaya
+山田：金曜日の19時半から、駅前の居酒屋「とり吉」です。 #note: dinner=19時半 #note: place=とり吉 #remember: dinner_place=とり吉 #explain: ja_izakaya
 -> drink_loop
 
 = drink_loop

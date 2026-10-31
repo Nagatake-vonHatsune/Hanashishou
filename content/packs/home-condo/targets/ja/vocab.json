@@ -1048,5 +1048,96 @@
       ],
       "why": "分別 is the word for sorting rubbish. 分解 is taking apart; 区別 is telling things apart."
     }
+  },
+  "宅配便": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "荷物"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "宅配便が届く"
+    ],
+    "examples": {
+      "2": "宅配便が届きました。",
+      "3": "宅配便が間違って隣に届いた。"
+    },
+    "gap": {
+      "sentence": "___がとなりの部屋に届いてしまいました。",
+      "distractors": [
+        "郵便局",
+        "自転車"
+      ]
+    }
+  },
+  "ところで": {
+    "band": 2,
+    "pos": "conjunction",
+    "synonyms": [
+      "そういえば"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "ところで、〜"
+    ],
+    "examples": {
+      "2": "ところで、私の荷物、届いていませんか。",
+      "3": "ところで、来週の会議は何時からですか。"
+    },
+    "gap": {
+      "sentence": "ピンクですか！___、私の荷物が届いていませんか。",
+      "distractors": [
+        "だから",
+        "それで"
+      ]
+    }
+  },
+  "そういえば": {
+    "band": 3,
+    "pos": "expression",
+    "synonyms": [
+      "ところで"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "そういえば、〜"
+    ],
+    "examples": {
+      "3": "そういえば、荷物が届いていませんか。",
+      "4": "そういえば、先週の件はどうなりましたか。"
+    },
+    "gap": {
+      "sentence": "___、荷物で思い出したんですが…",
+      "distractors": [
+        "それでも",
+        "ところが"
+      ]
+    }
+  },
+  "預かる": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "保管する"
+    ],
+    "antonyms": [
+      "預ける"
+    ],
+    "collocations": [
+      "荷物を預かる"
+    ],
+    "examples": {
+      "3": "荷物を預かってくださって、ありがとうございます。",
+      "4": "お隣の宅配便を預かっておいた。"
+    },
+    "gap": {
+      "sentence": "荷物を___くださって、ありがとうございました。",
+      "distractors": [
+        "預けて",
+        "借りて"
+      ],
+      "answer": "預かって"
+    }
   }
 }

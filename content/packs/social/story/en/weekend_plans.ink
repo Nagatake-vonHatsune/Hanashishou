@@ -42,7 +42,7 @@ You'd love to go, but on Sunday morning you have a video call with your family i
   -> agreed
 
 = agreed
-Aisyah: Deal! Saturday, 7.30am, at the Bukit Gasing car park. Bring water! #note: plan=7.30am #note: place=Bukit Gasing car park
+Aisyah: Deal! Saturday, 7.30am, at the Bukit Gasing car park. Bring water! #note: plan=7.30am #note: place=Bukit Gasing car park #remember: hike_place=Bukit Gasing
 Reply to confirm. Build it word by word. #game: sentence_builder:weekend_confirm_front
 You couldn't make her day, so you suggested another with a reason, and agreed a clear time and place. #pattern: negotiation #framework: propose_reason_confirm
 -> DONE

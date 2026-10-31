@@ -75,6 +75,32 @@
               "id": "nb2_rubbish",
               "minutes": 4
             }
+          ],
+          "links": [
+            {
+              "episodeId": "lift_chat"
+            }
+          ]
+        },
+        {
+          "id": "lift_chat",
+          "story": "lift_chat",
+          "minutes": 7,
+          "scenes": [
+            {
+              "id": "lc1_in_the_lift",
+              "minutes": 4
+            },
+            {
+              "id": "lc2_the_parcel",
+              "minutes": 3
+            }
+          ],
+          "links": [
+            {
+              "packId": "daily-life",
+              "episodeId": "grab_ride_chat"
+            }
           ]
         }
       ]

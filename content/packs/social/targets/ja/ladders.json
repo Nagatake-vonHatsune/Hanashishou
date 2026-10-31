@@ -379,5 +379,97 @@
         "face_saving"
       ]
     }
+  },
+  "share_weekend": {
+    "1": {
+      "text": "楽しかったです。でも、疲れました。美咲さんは？",
+      "features": [
+        "basic_statement",
+        "asks_back"
+      ]
+    },
+    "2": {
+      "text": "すごく楽しかったです。でも、今日は足が痛いんです。美咲さんの週末はどうでしたか。",
+      "features": [
+        "adds_detail",
+        "asks_back"
+      ]
+    },
+    "3": {
+      "text": "すごくよかったよ！景色が最高だった。足はちょっと筋肉痛だけどね。美咲は？",
+      "features": [
+        "adds_detail",
+        "contrast",
+        "asks_back"
+      ]
+    },
+    "4": {
+      "text": "最高だったよ。登りはさすがにきつかったけど、あの景色を見たら疲れも吹き飛んだ。美咲は？何か楽しいことあった？",
+      "features": [
+        "natural_idiom",
+        "contrast",
+        "asks_back",
+        "humble_keigo"
+      ]
+    }
+  },
+  "follow_up_q": {
+    "1": {
+      "text": "いいですね！どんな和菓子を食べましたか。",
+      "features": [
+        "asks_back"
+      ]
+    },
+    "2": {
+      "text": "楽しそうですね！大きい結婚式だったんですか。",
+      "features": [
+        "asks_back",
+        "positive_framing"
+      ]
+    },
+    "3": {
+      "text": "いいなあ！どの和菓子がいちばんおいしかった？私、まだ大福しか食べたことないんだ。",
+      "features": [
+        "asks_back",
+        "adds_detail"
+      ]
+    },
+    "4": {
+      "text": "最高の結婚式じゃない！で、優勝した和菓子はどれ？私、和菓子はまだ勉強中なんだよね。",
+      "features": [
+        "natural_idiom",
+        "asks_back"
+      ]
+    }
+  },
+  "next_plan": {
+    "1": {
+      "text": "来月、一緒に金沢へ行きませんか。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "来月、金沢に行きませんか。おいしい和菓子のお店を教えてください。",
+      "features": [
+        "possibility_question",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "来月、金沢に日帰りで行かない？美咲に和菓子ガイドをお願いしたいな。",
+      "features": [
+        "possibility_question",
+        "natural_idiom"
+      ]
+    },
+    "4": {
+      "text": "来月あたり、金沢まで足を延ばさない？美咲なら最高の和菓子ガイドになりそうだし、新幹線の予約は私がするから。",
+      "features": [
+        "natural_idiom",
+        "offers_own_action",
+        "humble_keigo"
+      ]
+    }
   }
 }

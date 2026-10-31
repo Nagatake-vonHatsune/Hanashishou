@@ -22,7 +22,7 @@ VAR rel_hassan = 0
   ~ rel_hassan -= 1
   中島：…あ、そうですか。よろしく。
 -
-中島：中島です。1202号室です。こちらこそ、よろしくお願いします。どちらからいらしたんですか？ #note: neighbour=中島 #explain: small_talk_questions
+中島：中島です。1202号室です。こちらこそ、よろしくお願いします。どちらからいらしたんですか？ #note: neighbour=中島 #remember: neighbour=中島 #explain: small_talk_questions
 * {band <= 2} [マレーシアから来ました。東京の会社で働いています。 #tone: neutral #lvl: 1 #ladder: small_talk_answer #speak]
 * {band <= 3} [マレーシアのクアラルンプールから来ました。新宿の会社で働いています。 #tone: warm #lvl: 2 #ladder: small_talk_answer #speak]
 * {band >= 3} [クアラルンプールから来ました。新宿の会社に勤めています。中島さんは、こちらは長いんですか。 #tone: warm #lvl: 3 #ladder: small_talk_answer #speak #vocab: 勤める]

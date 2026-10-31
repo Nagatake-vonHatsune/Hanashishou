@@ -21,7 +21,7 @@ Mei Ling: Hai! Jumaat malam ni kita ada makan malam pasukan, majlis perpisahan A
   Mei Ling: Okey... bagi tahu saya sebelum esok, ya? Kami perlu tempah meja. #explain: maybe_unclear_dinner
   Anda fikir semula, dan cakap anda akan datang.
 -
-Mei Ling: Jumaat, pukul 7.30 malam, di Restoran Seri Melayu, lima minit dari pejabat. #note: dinner=7.30 malam #note: place=Restoran Seri Melayu
+Mei Ling: Jumaat, pukul 7.30 malam, di Restoran Seri Melayu, lima minit dari pejabat. #note: dinner=7.30 malam #note: place=Restoran Seri Melayu #remember: dinner_place=Restoran Seri Melayu
 -> spicy_loop
 
 = spicy_loop

@@ -22,7 +22,7 @@ Mei Ling: Hey! Friday night we're having a team dinner, Arif's farewell. You com
   Mei Ling: OK... let me know by tomorrow, ya? We need to book the table. #explain: maybe_unclear_dinner
   You think again, and tell her you'll come.
 -
-Mei Ling: Friday, 7.30pm, at Restoran Seri Melayu, five minutes from the office. #note: dinner=7.30pm #note: place=Restoran Seri Melayu
+Mei Ling: Friday, 7.30pm, at Restoran Seri Melayu, five minutes from the office. #note: dinner=7.30pm #note: place=Restoran Seri Melayu #remember: dinner_place=Restoran Seri Melayu
 -> spicy_loop
 
 = spicy_loop

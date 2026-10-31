@@ -488,5 +488,95 @@
         "gives_reason"
       ]
     }
+  },
+  "where_from": {
+    "1": {
+      "text": "I'm from Japan. I live here now.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "I'm from Japan, but I've lived in KL for a year.",
+      "features": [
+        "adds_detail",
+        "duration"
+      ]
+    },
+    "3": {
+      "text": "I'm from Japan, originally. I moved here about a year ago, so KL is starting to feel like home.",
+      "features": [
+        "adds_detail",
+        "natural_idiom"
+      ]
+    },
+    "4": {
+      "text": "Originally Japan, but I've been here a year now, long enough to have strong opinions about nasi lemak!",
+      "features": [
+        "natural_idiom",
+        "adds_development"
+      ]
+    }
+  },
+  "direct_turn": {
+    "1": {
+      "text": "Sorry, my office is after the petrol station. Please turn left there.",
+      "features": [
+        "polite_opener",
+        "landmark"
+      ]
+    },
+    "2": {
+      "text": "Oh, sorry to interrupt! My office is just after the petrol station, on the left.",
+      "features": [
+        "polite_opener",
+        "precise_landmark"
+      ]
+    },
+    "3": {
+      "text": "Sorry to cut in, but it's the blue building just after the petrol station. Could you keep left?",
+      "features": [
+        "polite_opener",
+        "precise_landmark",
+        "indirect_request"
+      ]
+    },
+    "4": {
+      "text": "Sorry, hold that thought! It's the blue tower just past the petrol station, so if you could keep left, that would be perfect.",
+      "features": [
+        "natural_idiom",
+        "precise_landmark",
+        "conditional_softener"
+      ]
+    }
+  },
+  "end_ride": {
+    "1": {
+      "text": "Thank you! Good luck with your trip to Osaka!",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Thanks for the ride! I hope you enjoy Osaka. Buy a warm jacket!",
+      "features": [
+        "positive_framing",
+        "adds_detail"
+      ]
+    },
+    "3": {
+      "text": "Thanks so much, that was a fun ride. Say hi to your daughter, and don't forget a proper jacket for winter!",
+      "features": [
+        "considers_others",
+        "adds_detail"
+      ]
+    },
+    "4": {
+      "text": "Thanks, I enjoyed the chat. Have a wonderful trip, and do pack a proper jacket; Osaka winters are no joke.",
+      "features": [
+        "considers_others",
+        "natural_idiom"
+      ]
+    }
   }
 }

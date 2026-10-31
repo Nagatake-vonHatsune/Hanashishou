@@ -90,8 +90,22 @@ try {
       if (!text.includes(expected)) throw new Error(`${episodeId}: Evaluator is missing "${expected}"`);
     }
     if (packId === 'tutorial' && !(await page.getByTestId('tutorial-levelcheck').count())) throw new Error('tutorial results do not offer the level check');
+    const meta = index.packs.find((p) => p.id === packId)?.chapters.flatMap((c) => c.episodes).find((e) => e.id === episodeId);
+    if (meta?.links?.length) await page.getByTestId('keep-talking').waitFor({ timeout: 3000 }).catch(() => { throw new Error(`${episodeId}: no "Keep talking" links on the results`); });
     const actions = await page.getByTestId('action-list').count();
     console.log(`  ✓ ${packId}/${episodeId} played offline to the Evaluator${actions ? ' (with action list)' : ''}`);
+  }
+  // Long sessions: an episode that reads cross-episode memory recalls what an earlier one remembered.
+  async function checkCallback(packId, episodeId, expected) {
+    await page.evaluate((h) => (location.hash = h), `#/play/${packId}/${episodeId}`);
+    await page.getByTestId('continue').waitFor();
+    for (let i = 0; i < 4 && !(await page.locator('main.chat').getByText(expected).count()); i++) {
+      await tryClick('[data-testid=continue]');
+      await page.waitForTimeout(150);
+    }
+    if (!(await page.locator('main.chat').getByText(expected).count())) {
+      throw new Error(`${episodeId}: expected a callback to "${expected}", saw:\n${(await page.locator('main.chat').innerText()).slice(0, 300)}`);
+    }
   }
   // Level Check: answer from the bank (the first option is the right one), or tap "I'm not sure" every time.
   async function runCheck(target, mode) {
@@ -127,6 +141,9 @@ try {
   if (episodes.length < 3) throw new Error(`expected 3-4 sample episodes, found ${episodes.length}`);
   for (const [packId, episodeId] of episodes) await playEpisode(packId, episodeId);
   await page.screenshot({ path: 'test-results/05-evaluator.png', fullPage: true });
+  await checkCallback('social', 'monday_catchup', 'Bukit Gasing');
+  await checkCallback('home-condo', 'lift_chat', 'hello again');
+  console.log('  ✓ linked conversations: memory callbacks and Keep talking links work offline');
 
   // 4. Vocabulary Trainer: words were added from play; run a review.
   await page.evaluate(() => (location.hash = '#/vocab'));
