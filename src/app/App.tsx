@@ -14,6 +14,7 @@ import { Frameworks } from '../screens/Frameworks';
 import { LevelCheck } from '../screens/LevelCheck';
 import { Games } from '../screens/Games';
 import { Phrasebook } from '../screens/Phrasebook';
+import { TutorialIntro } from '../screens/TutorialIntro';
 import { Progress } from '../screens/Progress';
 import { loadIndex } from '../content/loader';
 import { loadStrings, setUiLang } from '../i18n';
@@ -104,6 +105,9 @@ export function App() {
         break;
       case 'phrases':
         screen = <Phrasebook />;
+        break;
+      case 'tutorial':
+        screen = <TutorialIntro />;
         break;
       case 'games':
         screen = <Games game={route.game} key={route.game ?? 'menu'} />;

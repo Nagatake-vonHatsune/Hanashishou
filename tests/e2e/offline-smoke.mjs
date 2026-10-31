@@ -118,6 +118,18 @@ try {
       const q = page.getByTestId('lc-question');
       if (!(await q.isVisible().catch(() => false))) { await page.waitForTimeout(50); continue; }
       if (mode === 'unsure') { await page.getByTestId('lc-unsure').click({ timeout: 3000 }).catch(() => {}); continue; }
+      if (await page.getByTestId('lc-sure').isVisible().catch(() => false)) { await page.getByTestId('lc-knew').click({ timeout: 3000 }).catch(() => {}); continue; }
+      if (await page.getByTestId('lc-order').isVisible().catch(() => false)) {
+        // Word order: find the question by its tiles, then tap them in the right order.
+        const shown = (await page.getByTestId('lc-tile').allInnerTexts()).map((x) => x.trim());
+        const key = (a) => [...a].sort().join('|');
+        const ord = bank.items.find((it) => it.kind === 'order' && key(it.order[0].split(' ').filter(Boolean)) === key(shown));
+        if (!ord) throw new Error(`level check: word-order question not found in the ${target} bank: ${shown.join(' ')}`);
+        if (!taken.has(`lc-order-${target}`)) { taken.add(`lc-order-${target}`); await shot(`14-levelcheck-order-${target}`); }
+        for (const w of ord.order[0].split(' ').filter(Boolean)) await page.locator('[data-testid=lc-tile]:not([disabled])').getByText(w, { exact: true }).first().click({ timeout: 3000 });
+        await page.getByTestId('lc-order-done').click();
+        continue;
+      }
       const prompt = (await q.locator('.lc-prompt').innerText()).replace('🔊', '').trim();
       const item = bank.items.find((it) => it.prompt.trim() === prompt);
       if (!item) throw new Error(`level check: question not found in the ${target} bank: ${prompt}`);
@@ -137,6 +149,18 @@ try {
   // A new student sees the tutorial first; the suggested scene is never the tutorial itself.
   await page.getByTestId('home-tutorial').waitFor();
   if ((await page.getByTestId('start-first').getAttribute('href'))?.includes('/tutorial/')) throw new Error('Home suggested the tutorial as a random scene');
+  // The tutorial opens with a bilingual "what to expect" screen offering Start, Level Check first, or Skip.
+  await page.getByTestId('home-tutorial').click();
+  await page.getByTestId('tutorial-intro').waitFor({ timeout: 3000 });
+  await page.getByTestId('tutorial-start').waitFor({ timeout: 3000 });
+  await shot('02b-tutorial-intro');
+  await page.evaluate(() => (location.hash = '#/'));
+  // Starting at a later scene opens with "The story so far", so a memory check has its context.
+  await page.evaluate(() => (location.hash = '#/play/health/gym_membership?scene=g2_the_pause'));
+  await page.getByTestId('recap').waitFor({ timeout: 3000 });
+  if (!(await page.getByTestId('recap').innerText()).includes('Full')) throw new Error('recap is missing the earlier note');
+  await shot('02c-recap');
+  await page.evaluate(() => (location.hash = '#/'));
   const index = await page.evaluate(() => fetch('/content/index.json').then((r) => r.json()));
   const episodes = index.packs.flatMap((p) => p.chapters.flatMap((c) => c.episodes.map((e) => [p.id, e.id])));
   if (episodes.length < 3) throw new Error(`expected 3-4 sample episodes, found ${episodes.length}`);

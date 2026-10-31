@@ -119,6 +119,8 @@ export function ChatItem({ item, onNotepadCheck }: { item: Item; onNotepadCheck:
       );
     case 'pattern':
       return <PatternCard pattern={item.pattern} framework={item.framework} prediction={item.prediction} />;
+    case 'recap':
+      return <Recap scenes={item.scenes} notes={item.notes} />;
     case 'level-up':
       return (
         <div class="card level-up">
@@ -180,6 +182,31 @@ function RecallFeedback({ check }: { check: RecallCheck }) {
         </div>
       ))}
       {check.extras.length > 0 && <p class="muted">{t('notepad.extras', { words: check.extras.join(', ') })}</p>}
+    </div>
+  );
+}
+
+/** "Story so far": shown when a scene is started directly, so a recall question has its context. */
+function Recap({ scenes, notes }: { scenes: string[]; notes: { label: string; value: string }[] }) {
+  const ctx = useContext(PlayContext);
+  const blurb = bi(`episode.${ctx.episodeId}.blurb`, ctx.supportLang, ctx.packId);
+  return (
+    <div class="card recap" data-testid="recap">
+      <strong>📖 {t('recap.title')}</strong>
+      <BilingualText value={blurb} />
+      <p class="muted small">{t('recap.scenes', { scenes: scenes.map((s) => cl(`scene.${s}.title`, ctx.packId)).join(' → ') })}</p>
+      {notes.length > 0 && (
+        <>
+          <p class="small">{t('recap.notes')}</p>
+          <ul class="recap-notes">
+            {notes.map((n) => (
+              <li key={n.label}>
+                <span class="muted">{cl(`note.${n.label}`, ctx.packId)}:</span> <strong lang={ctx.pack.target}>{n.value}</strong>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
     </div>
   );
 }

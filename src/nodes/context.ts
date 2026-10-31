@@ -16,6 +16,7 @@ export interface PlayContextValue {
   lineText: 'show' | 'tap';
   canSpeak: boolean;
   say: (text: string, slow?: boolean) => void;
+  guided: boolean; // tutorial: explanations open by default and always shown in the support language
   furigana: Furigana | null; // readings to show over kanji, or null (off, not Japanese, or above band 2 on auto)
   pairReader?: string; // pair mode: the student who reads the other characters' lines aloud
 }

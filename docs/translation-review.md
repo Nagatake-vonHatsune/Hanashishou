@@ -49,6 +49,15 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `home.start` | Try this scene | このシーンをやってみる |  | Cuba babak ini |
 | `home.tutorial` | New here? Start with the tutorial | はじめての方は、まずチュートリアルへ | If it is your first time, go to the tutorial first | Baru di sini? Mula dengan tutorial |
 | `home.tutorial.sub` | About 6 minutes: how every part of Hanashishou works | 約6分：Hanashishouの使い方をひととおり体験できます | About 6 minutes: you can experience how to use Hanashishou from start to finish | Kira-kira 6 minit: cara setiap bahagian Hanashishou berfungsi |
+| `tut.intro` | A three-minute practice chat with me. I explain each button as it appears. | わたしと3分間の練習会話をしましょう。ボタンが出てくるたびに説明します。 | Let's do a three-minute practice conversation with me. I explain each button as it appears. | Sembang latihan tiga minit dengan saya. Saya terangkan setiap butang bila ia muncul. |
+| `tut.step.continue` | Tap Continue to see the next line. | 「続ける」をタップすると、次のせりふが出ます。 | Tap "Continue" and the next line appears. | Ketik Teruskan untuk lihat ayat seterusnya. |
+| `tut.step.choose` | Choose what you would say. Each choice shows its tone (warm, neutral, blunt). | 言いたいことを選びます。選択肢には話し方の調子（あたたかい・ふつう・ぶっきらぼう）が表示されます。 | Choose what you want to say. Each option shows its tone (warm, neutral, blunt). | Pilih apa yang anda akan cakap. Setiap pilihan tunjuk nada (mesra, neutral, kasar). |
+| `tut.step.say` | Say your line out loud, then rate yourself honestly. Nothing is recorded. | 自分のせりふを声に出して言い、正直に自己評価します。録音はされません。 | Say your line out loud and rate yourself honestly. Nothing is recorded. | Sebut ayat anda dengan kuat, kemudian nilai diri anda dengan jujur. Tiada apa yang dirakam. |
+| `tut.step.why` | Explanations appear in your own language. In the tutorial they open by themselves. | 説明はあなたの言語で表示されます。チュートリアルでは自動で開きます。 | Explanations appear in your language. In the tutorial they open automatically. | Penerangan dipaparkan dalam bahasa anda sendiri. Dalam tutorial, ia terbuka sendiri. |
+| `tut.time` | About 3 minutes. You can leave any time with ← and come back from Home. | 約3分です。←でいつでもやめられ、ホームからまた始められます。 | About 3 minutes. You can stop any time with ← and restart from Home. | Lebih kurang 3 minit. Anda boleh keluar bila-bila masa dengan ← dan kembali dari Laman Utama. |
+| `tut.start` | Start the tutorial | チュートリアルを始める | Start the tutorial | Mula tutorial |
+| `tut.checkFirst` | Find my level first | 先にレベルをチェックする | Check my level first | Cari tahap saya dulu |
+| `tut.skip` | Skip the tutorial: I know how to play | チュートリアルをスキップ（遊び方はわかる） | Skip the tutorial (I know how to play) | Langkau tutorial: saya tahu cara main |
 | `home.tutorial.again` | How to play (tutorial) | 遊び方（チュートリアル） |  | Cara bermain (tutorial) |
 | `lc.title` | Level check | レベルチェック | Level check | Semakan tahap |
 | `lc.home.sub.new` | About 10 minutes: find your starting level | 約10分：始めるレベルを見つけよう | About 10 minutes: let's find the level to start at | Lebih kurang 10 minit: cari tahap permulaan anda |
@@ -65,6 +74,13 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `lc.part` | Part {n} of 3 | パート {n}/3 | Part {n}/3 | Bahagian {n} daripada 3 |
 | `lc.question` | Question {n} | 第{n}問 | Question {n} | Soalan {n} |
 | `lc.unsure` | I'm not sure | わからない | I don't know | Saya tidak pasti |
+| `lc.sure.q` | Did you know it, or guess? | わかって選びましたか。それとも、かんですか。 | Did you choose because you knew, or was it a guess? | Anda tahu, atau teka? |
+| `lc.sure.why` | Be honest: a lucky guess counts for half, so your level is your real level. | 正直に答えてください。かんで当たった答えは半分として数えるので、本当のレベルがわかります。 | Please answer honestly. A right guess counts as half, so your real level is found. | Jawab dengan jujur: tekaan yang betul dikira separuh, jadi tahap anda ialah tahap sebenar. |
+| `lc.sure.knew` | I knew it | わかっていた | I knew | Saya tahu |
+| `lc.sure.guessed` | I guessed | かんで選んだ | I guessed | Saya teka |
+| `lc.order.hint` | Tap the words in order. Tap a word again to take it back. | ことばを順番にタップしてください。もう一度タップすると戻せます。 | Tap the words in order. Tap again to put one back. | Ketik perkataan mengikut urutan. Ketik sekali lagi untuk ambil balik. |
+| `lc.order.done` | Check my sentence | この文で答える | Answer with this sentence | Semak ayat saya |
+| `lc.guessed` | {n} right by guessing (counted as half) | かんで正解 {n}問（半分として計算） | {n} correct by guessing (counted as half) | {n} betul secara teka (dikira separuh) |
 | `lc.result.title` | Your level check result | レベルチェックの結果 | Level check results | Keputusan semakan tahap anda |
 | `lc.result.overall` | Estimated level (CEFR) | 推定レベル（CEFR） | Estimated level (CEFR) | Anggaran tahap (CEFR) |
 | `lc.result.pre` | Just starting (below A1) | 入門（A1より前） | Introductory (before A1) | Baru bermula (di bawah A1) |
@@ -548,6 +564,9 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `opt.theme.flame` | Dragon Fire Blue | Dragon Fire Blue |  | Dragon Fire Blue |
 | `opt.theme.hint` | Follows your device's light or dark mode. | 端末のライトモード・ダークモードに合わせます。 | Matches the device's light mode / dark mode. | Mengikut mod cerah atau gelap peranti anda. |
 | `voice.fallbackId` | There is no Malay voice on this device, so an Indonesian voice is used. It is close, but some words sound different. Install a Malay voice if you can. | この端末にはマレー語の音声がないため、インドネシア語の音声を使っています。よく似ていますが、発音が違う単語もあります。可能ならマレー語の音声を入れてください。 |  | Tiada suara bahasa Melayu dalam peranti ini, jadi suara bahasa Indonesia digunakan. Bunyinya hampir sama, tetapi sesetengah perkataan berbeza sebutannya. Pasang suara bahasa Melayu jika boleh. |
+| `recap.title` | The story so far | これまでのあらすじ | The story so far | Cerita setakat ini |
+| `recap.scenes` | Earlier: {scenes} | 前の場面：{scenes} | Earlier scenes: {scenes} | Sebelum ini: {scenes} |
+| `recap.notes` | What you found out (also in your notepad 📝): | わかったこと（メモ帳📝にもあります）： | What you learned (also in the notepad 📝): | Apa yang anda tahu (juga dalam buku nota 📝): |
 
 ## shared
 

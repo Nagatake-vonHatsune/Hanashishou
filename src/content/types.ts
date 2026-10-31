@@ -13,6 +13,7 @@ export interface SceneMeta {
   ladders: string[];
   features: string[]; // every ladder feature this scene practises (drives the Evaluator's next step)
   games: string[];
+  notes?: { label: string; value: string }[]; // #note facts this scene gives (recap when a later scene is started directly)
 }
 
 export interface EpisodeMeta {
@@ -136,10 +137,12 @@ export interface CheckItem {
   id: string;
   skill: CheckSkill;
   level: CefrLevel;
+  kind?: 'choice' | 'order'; // default choice: pick one of four options (the first is right)
   who?: string; // situations: who is speaking
   passage?: string; // reading: the text to read
   prompt: string;
-  options: string[];
+  options: string[]; // choice: four options, right one first; order: unused (empty)
+  order?: string[]; // order: accepted sentences, tiles separated by spaces (the first sets the tiles)
 }
 
 export interface CheckBank {

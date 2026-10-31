@@ -9,7 +9,7 @@ import { Spoiler } from './Spoiler';
 export function BilingualText({ value, class: cls = '' }: { value: Bilingual; class?: string }) {
   // In a scene, the assistance stage decides whether the support-language line is shown, a spoiler, or hidden.
   const play = useContext(PlayContext);
-  const mode = play ? assistShows(play.assist).translation : 'show';
+  const mode = play && !play.guided ? assistShows(play.assist).translation : 'show';
   const support = value.support && (
     <p class={`support${value.placeholder ? ' placeholder' : ''}`} lang={value.lang} title={value.placeholder ? t('i18n.placeholder') : undefined}>
       {value.support}

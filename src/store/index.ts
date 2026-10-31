@@ -36,6 +36,7 @@ export interface Settings {
   lineText: 'show' | 'tap'; // 'tap' hides each line's text until tapped (listen first)
   contrast: 'normal' | 'high'; // high: black/white colours, solid borders, underlined links
   furigana: 'auto' | 'on' | 'off'; // Japanese readings over kanji; auto = at bands 1-2
+  tutorialSkipped?: boolean; // the student chose to skip the tutorial (it stays available from Home)
 }
 
 export interface SceneProgress {
@@ -93,6 +94,7 @@ export interface LevelCheckRecord {
   band: Band; // suggested starting band
   asked: number;
   correct: number;
+  guessed?: number; // right answers the student said were guesses (absent in older records)
 }
 
 export interface Profile {

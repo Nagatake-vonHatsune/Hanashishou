@@ -7,7 +7,7 @@ import { PlayContext } from './context';
 
 export function Explainer({ k }: { k: string }) {
   const ctx = useContext(PlayContext);
-  const [open, setOpen] = useState(false);
+  const [open, setOpen] = useState(!!ctx?.guided);
   return (
     <div class="explainer">
       <button type="button" class={`chip why${open ? ' on' : ''}`} aria-expanded={open} onClick={() => setOpen(!open)}>

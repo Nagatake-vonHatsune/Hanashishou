@@ -10,7 +10,7 @@ import { say } from '../app/say';
 import { initialLevel } from '../level';
 import { canListen, currentTarget, update, type LevelCheckRecord } from '../store';
 import {
-  answer, currentSkill, isFinished, levelName, newCheck, nextItem, outcome, shuffleOptions, skipSkill, type CheckState, type LevelIndex,
+  answer, currentSkill, isFinished, levelName, newCheck, nextItem, orderCorrect, orderTiles, outcome, shuffleOptions, skipSkill, type CheckState, type LevelIndex,
 } from '../levelcheck';
 import { CEFR_LEVELS, CHECK_SKILLS, type Band, type CheckItem } from '../content/types';
 import { FeedbackSheet, feedbackContext } from '../feedback/FeedbackSheet';
@@ -36,12 +36,14 @@ function CheckRun() {
   const [state, setState] = useState<CheckState | null>(null);
   const [item, setItem] = useState<CheckItem | null>(null);
   const [feedback, setFeedback] = useState(false);
+  const [pending, setPending] = useState<boolean | null>(null); // answered right/wrong; waiting for "knew it / guessed"
   const target = currentTarget();
   useEffect(() => {
     void loadCheckBank(target).then((b) => setItems(b.items));
   }, [target]);
 
   const shuffled = useMemo(() => (item ? shuffleOptions(item) : null), [item]);
+  const tiles = useMemo(() => (item?.kind === 'order' ? orderTiles(item) : []), [item]);
 
   const advance = (s: CheckState) => {
     let next = s;
@@ -59,6 +61,7 @@ function CheckRun() {
     }
     setState(next);
     setItem(it);
+    setPending(null);
   };
 
   if (!items) return <div class="screen center">{t('common.loading')}</div>;
@@ -91,7 +94,9 @@ function CheckRun() {
   const skill = currentSkill(state)!;
   const part = CHECK_SKILLS.indexOf(skill) + 1;
   const done = state.answers.filter((a) => a.skill === skill).length;
-  const choose = (i: number | null) => advance(answer(state, item, i === shuffled.answer));
+  // Picking an answer asks how sure the student is; "Not sure" counts as wrong straight away.
+  const choose = (i: number | null) => (i === null ? advance(answer(state, item, false, false)) : setPending(i === shuffled.answer));
+  const rate = (sure: boolean) => advance(answer(state, item, !!pending, sure));
 
   return (
     <div class="screen level-check">
@@ -105,7 +110,7 @@ function CheckRun() {
       <div class="lc-progress" aria-hidden="true">
         {CHECK_SKILLS.map((k, i) => <span key={k} class={i + 1 < part ? 'done' : i + 1 === part ? 'now' : ''} />)}
       </div>
-      <p class="muted small">{t(`lc.skill.${skill}.hint`)}</p>
+      {item.kind !== 'order' && <p class="muted small">{t(`lc.skill.${skill}.hint`)}</p>}
       <div class="lc-question" lang={target} data-testid="lc-question" data-level={item.level}>
         {item.passage && <div class="lc-passage">{item.passage}</div>}
         {item.who && <div class="lc-who">{item.who}</div>}
@@ -116,14 +121,27 @@ function CheckRun() {
           )}
         </p>
       </div>
-      <div class="lc-options" lang={target}>
-        {shuffled.options.map((o, i) => (
-          <button key={`${item.id}-${i}`} type="button" class="btn wide lc-option" data-testid="lc-option" onClick={() => choose(i)}>
-            {o}
-          </button>
-        ))}
-        <button type="button" class="btn ghost wide" data-testid="lc-unsure" onClick={() => choose(null)}>🤔 {t('lc.unsure')}</button>
-      </div>
+      {pending !== null ? (
+        <div class="lc-sure card" data-testid="lc-sure">
+          <p><strong>{t('lc.sure.q')}</strong></p>
+          <p class="muted small">{t('lc.sure.why')}</p>
+          <div class="row">
+            <button type="button" class="btn primary" data-testid="lc-knew" onClick={() => rate(true)}>✅ {t('lc.sure.knew')}</button>
+            <button type="button" class="btn" data-testid="lc-guessed" onClick={() => rate(false)}>🎲 {t('lc.sure.guessed')}</button>
+          </div>
+        </div>
+      ) : item.kind === 'order' ? (
+        <OrderQuestion key={item.id} tiles={tiles} lang={target} onDone={(placed) => setPending(orderCorrect(item, placed))} onUnsure={() => choose(null)} />
+      ) : (
+        <div class="lc-options" lang={target}>
+          {shuffled.options.map((o, i) => (
+            <button key={`${item.id}-${i}`} type="button" class="btn wide lc-option" data-testid="lc-option" onClick={() => choose(i)}>
+              {o}
+            </button>
+          ))}
+          <button type="button" class="btn ghost wide" data-testid="lc-unsure" onClick={() => choose(null)}>🤔 {t('lc.unsure')}</button>
+        </div>
+      )}
       <button type="button" class="link-btn small muted" onClick={() => setFeedback(true)}>💬 {t('fb.question')}</button>
       {feedback && (
         <FeedbackSheet
@@ -132,6 +150,30 @@ function CheckRun() {
           onClose={() => setFeedback(false)}
         />
       )}
+    </div>
+  );
+}
+
+/** Word-order question: tap the tiles in order; tap a placed tile to take it back. */
+function OrderQuestion({ tiles, lang, onDone, onUnsure }: { tiles: string[]; lang: string; onDone: (placed: string[]) => void; onUnsure: () => void }) {
+  const [placed, setPlaced] = useState<number[]>([]);
+  const all = placed.length === tiles.length;
+  return (
+    <div class="lc-order" lang={lang} data-testid="lc-order">
+      <div class="sb-answer">
+        {placed.length ? placed.map((i) => (
+          <button key={i} type="button" class="tile placed" onClick={() => setPlaced(placed.filter((x) => x !== i))}>{tiles[i]}</button>
+        )) : <span class="muted small">{t('lc.order.hint')}</span>}
+      </div>
+      <div class="sb-tiles">
+        {tiles.map((w, i) => (
+          <button key={i} type="button" class={`tile${placed.includes(i) ? ' used' : ''}`} disabled={placed.includes(i)} data-testid="lc-tile" onClick={() => setPlaced([...placed, i])}>{w}</button>
+        ))}
+      </div>
+      <div class="lc-options">
+        <button type="button" class="btn primary wide" disabled={!all} data-testid="lc-order-done" onClick={() => onDone(placed.map((i) => tiles[i]))}>{t('lc.order.done')}</button>
+        <button type="button" class="btn ghost wide" data-testid="lc-unsure" onClick={onUnsure}>🤔 {t('lc.unsure')}</button>
+      </div>
     </div>
   );
 }
@@ -184,7 +226,7 @@ function CheckResult({ record }: { record: LevelCheckRecord }) {
               </li>
             ))}
           </ul>
-          <p class="muted small">{t('lc.score', { right: record.correct, n: record.asked })}</p>
+          <p class="muted small">{t('lc.score', { right: record.correct, n: record.asked })}{record.guessed ? ` · ${t('lc.guessed', { n: record.guessed })}` : ''}</p>
         </section>
 
         <section class="lc-equiv">

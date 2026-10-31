@@ -1,569 +1,753 @@
 {
- "items": [
-  {
-   "id": "w_a1_1",
-   "skill": "words",
-   "level": "A1",
-   "prompt": "Satu minggu ada tujuh ___.",
-   "options": [
-    "hari",
-    "bulan",
-    "tahun",
-    "jam"
-   ]
-  },
-  {
-   "id": "w_a1_2",
-   "skill": "words",
-   "level": "A1",
-   "prompt": "Ini buku ___? Buku saya.",
-   "options": [
-    "siapa",
-    "apa",
-    "mana",
-    "bila"
-   ]
-  },
-  {
-   "id": "w_a1_3",
-   "skill": "words",
-   "level": "A1",
-   "prompt": "Saya ___ nasi lemak setiap pagi.",
-   "options": [
-    "makan",
-    "minum",
-    "tidur",
-    "duduk"
-   ]
-  },
-  {
-   "id": "w_a2_1",
-   "skill": "words",
-   "level": "A2",
-   "prompt": "Semalam saya ___ ke pasar dengan ibu.",
-   "options": [
-    "pergi",
-    "akan pergi",
-    "sedang pergi",
-    "belum pergi"
-   ]
-  },
-  {
-   "id": "w_a2_2",
-   "skill": "words",
-   "level": "A2",
-   "prompt": "Baju ini terlalu kecil. Ada saiz yang lebih ___?",
-   "options": [
-    "besar",
-    "kecil",
-    "mahal",
-    "pendek"
-   ]
-  },
-  {
-   "id": "w_a2_3",
-   "skill": "words",
-   "level": "A2",
-   "prompt": "___ harga kopi ini? Lima ringgit.",
-   "options": [
-    "Berapa",
-    "Bila",
-    "Siapa",
-    "Kenapa"
-   ]
-  },
-  {
-   "id": "w_b1_1",
-   "skill": "words",
-   "level": "B1",
-   "prompt": "Kalau hujan esok, kita ___ batalkan perkelahan.",
-   "options": [
-    "akan",
-    "sudah",
-    "pernah",
-    "sedang"
-   ]
-  },
-  {
-   "id": "w_b1_2",
-   "skill": "words",
-   "level": "B1",
-   "prompt": "Saya sudah tinggal di sini ___ tahun 2019.",
-   "options": [
-    "sejak",
-    "selama",
-    "hingga",
-    "semasa"
-   ]
-  },
-  {
-   "id": "w_b1_3",
-   "skill": "words",
-   "level": "B1",
-   "prompt": "Dia tidak datang ___ dia sakit.",
-   "options": [
-    "kerana",
-    "tetapi",
-    "supaya",
-    "walaupun"
-   ]
-  },
-  {
-   "id": "w_b2_1",
-   "skill": "words",
-   "level": "B2",
-   "prompt": "Surat itu ___ oleh pengurus semalam.",
-   "options": [
-    "ditandatangani",
-    "menandatangani",
-    "tandatangan",
-    "bertandatangan"
-   ]
-  },
-  {
-   "id": "w_b2_2",
-   "skill": "words",
-   "level": "B2",
-   "prompt": "Pelanggan itu ___ tentang kelewatan penghantaran.",
-   "options": [
-    "mengadu",
-    "diadu",
-    "pengaduan",
-    "teradu"
-   ]
-  },
-  {
-   "id": "w_b2_3",
-   "skill": "words",
-   "level": "B2",
-   "prompt": "Mesyuarat itu ___ kerana pengerusi jatuh sakit.",
-   "options": [
-    "ditangguhkan",
-    "menangguhkan",
-    "tertangguhkan",
-    "bertangguh"
-   ]
-  },
-  {
-   "id": "w_c1_1",
-   "skill": "words",
-   "level": "C1",
-   "prompt": "Penemuan baharu itu ___ keraguan terhadap teori asal.",
-   "options": [
-    "menimbulkan",
-    "ditimbulkan",
-    "timbul",
-    "bertimbulan"
-   ]
-  },
-  {
-   "id": "w_c1_2",
-   "skill": "words",
-   "level": "C1",
-   "prompt": "___ mendapat sokongan awal, cadangan itu tetap ditolak oleh lembaga.",
-   "options": [
-    "Meskipun",
-    "Oleh itu",
-    "Sekiranya",
-    "Supaya"
-   ]
-  },
-  {
-   "id": "w_c1_3",
-   "skill": "words",
-   "level": "C1",
-   "prompt": "Projek itu siap lebih awal ___ kerjasama semua pihak.",
-   "options": [
-    "berkat",
-    "akibat",
-    "demi",
-    "tanpa"
-   ]
-  },
-  {
-   "id": "r_a1_1",
-   "skill": "reading",
-   "level": "A1",
-   "passage": "KEDAI KOPI\nBuka: Isnin hingga Jumaat, 8 pagi hingga 6 petang\nTutup: Sabtu dan Ahad",
-   "prompt": "Bila kedai kopi tutup?",
-   "options": [
-    "Sabtu dan Ahad",
-    "Isnin",
-    "Pagi",
-    "Jumaat"
-   ]
-  },
-  {
-   "id": "r_a1_2",
-   "skill": "reading",
-   "level": "A1",
-   "passage": "Ali, saya di stesen. Kereta api lambat. Saya sampai rumah awak pukul 7, bukan 6. Maaf! Mei",
-   "prompt": "Pukul berapa Mei sampai?",
-   "options": [
-    "Pukul 7",
-    "Pukul 6",
-    "Pukul 6.30",
-    "Sekarang"
-   ]
-  },
-  {
-   "id": "r_a1_3",
-   "skill": "reading",
-   "level": "A1",
-   "passage": "HILANG: kucing hitam kecil. Nama: Comel. Sila telefon 012-345 6789.",
-   "prompt": "Notis ini tentang apa?",
-   "options": [
-    "Kucing yang hilang",
-    "Kucing murah",
-    "Telefon baru",
-    "Kedai haiwan"
-   ]
-  },
-  {
-   "id": "r_a2_1",
-   "skill": "reading",
-   "level": "A2",
-   "passage": "Kepada penduduk: lif Blok B rosak. Juruteknik akan baiki lif itu pada hari Selasa, 9 pagi hingga 3 petang. Sila guna lif Blok A. Maaf atas kesulitan. Pengurusan",
-   "prompt": "Penduduk Blok B patut buat apa pada hari Selasa pukul 11 pagi?",
-   "options": [
-    "Guna lif Blok A",
-    "Guna lif Blok B",
-    "Telefon pengurusan",
-    "Tunggu di rumah"
-   ]
-  },
-  {
-   "id": "r_a2_2",
-   "skill": "reading",
-   "level": "A2",
-   "passage": "Tawaran istimewa! Beli dua kopi, dapat satu kek percuma. Sebelum pukul 11 pagi sahaja.",
-   "prompt": "Anda beli dua kopi pada pukul 10 pagi. Apa anda dapat?",
-   "options": [
-    "Satu kek percuma",
-    "Satu kopi percuma",
-    "Tiada apa-apa",
-    "Dua kek percuma"
-   ]
-  },
-  {
-   "id": "r_a2_3",
-   "skill": "reading",
-   "level": "A2",
-   "passage": "Hai semua, mesyuarat esok pindah dari Bilik 3 ke Bilik 5 sebab Bilik 3 tiada projektor. Masa sama: 10 pagi. Priya",
-   "prompt": "Kenapa bilik mesyuarat tukar?",
-   "options": [
-    "Bilik 3 tiada projektor",
-    "Masa mesyuarat tukar",
-    "Bilik 5 lebih besar",
-    "Priya sibuk"
-   ]
-  },
-  {
-   "id": "r_b1_1",
-   "skill": "reading",
-   "level": "B1",
-   "passage": "Terima kasih kerana menempah dengan GreenStay. Daftar masuk bermula pukul 3 petang. Jika anda tiba selepas pukul 10 malam, sila beritahu kami lebih awal kerana kaunter tutup pada pukul 10 malam dan kunci akan disimpan dalam peti kunci.",
-   "prompt": "Penerbangan anda tiba pukul 11 malam. Apa yang patut anda buat?",
-   "options": [
-    "Beritahu hotel sebelum tiba",
-    "Tiba sebelum pukul 3 petang",
-    "Tunggu sehingga kaunter dibuka",
-    "Tempah hotel lain"
-   ]
-  },
-  {
-   "id": "r_b1_2",
-   "skill": "reading",
-   "level": "B1",
-   "passage": "Dulu saya fikir kerja dari rumah senang. Sebenarnya, lebih susah untuk berhenti kerja pada waktu malam kerana komputer riba sentiasa ada di depan saya. Sekarang saya simpan komputer riba dalam laci pada pukul 6 petang.",
-   "prompt": "Kenapa penulis simpan komputer riba dalam laci?",
-   "options": [
-    "Supaya dia berhenti kerja pada waktu malam",
-    "Kerana komputer itu rosak",
-    "Supaya anak-anak tidak main",
-    "Kerana pejabat tutup pukul 6"
-   ]
-  },
-  {
-   "id": "r_b1_3",
-   "skill": "reading",
-   "level": "B1",
-   "passage": "Notis klinik: pesakit yang demam atau batuk mesti memakai pelitup muka dan menunggu di luar. Pesakit lain boleh menunggu di dalam.",
-   "prompt": "Anda batuk. Di mana anda patut tunggu?",
-   "options": [
-    "Di luar, dengan pelitup muka",
-    "Di dalam, dengan pelitup muka",
-    "Di dalam, tanpa pelitup muka",
-    "Di rumah"
-   ]
-  },
-  {
-   "id": "r_b2_1",
-   "skill": "reading",
-   "level": "B2",
-   "passage": "Walaupun aplikasi baharu itu bertujuan untuk memendekkan masa menunggu, ramai pelanggan berpendapat bahawa keadaan menjadi sebaliknya: barisan hanya berpindah dari kaunter ke telefon mereka, manakala mereka yang tidak mempunyai telefon pintar kini menunggu paling lama.",
-   "prompt": "Apakah idea utama penulis?",
-   "options": [
-    "Aplikasi itu tidak menyelesaikan masalah, malah mewujudkan masalah baharu",
-    "Aplikasi itu memendekkan masa menunggu semua orang",
-    "Pelanggan lebih suka beratur di kaunter",
-    "Telefon pintar terlalu mahal"
-   ]
-  },
-  {
-   "id": "r_b2_2",
-   "skill": "reading",
-   "level": "B2",
-   "passage": "Dukacita dimaklumkan bahawa bengkel yang dijadualkan pada 12 Mac telah ditangguhkan atas sebab-sebab yang tidak dapat dielakkan. Peserta berdaftar akan dihubungi setelah tarikh baharu disahkan; tiada tindakan diperlukan buat masa ini.",
-   "prompt": "Apakah yang perlu dilakukan oleh peserta berdaftar sekarang?",
-   "options": [
-    "Tiada; mereka akan dihubungi",
-    "Mendaftar semula",
-    "Menghubungi penganjur untuk tarikh baharu",
-    "Hadir pada 12 Mac"
-   ]
-  },
-  {
-   "id": "r_b2_3",
-   "skill": "reading",
-   "level": "B2",
-   "passage": "Pengkritik minggu kerja empat hari berpendapat bahawa ia hanya memampatkan kerja lima hari ke dalam empat hari. Penyokongnya pula menegaskan bahawa manfaat sebenar datang daripada mengurangkan mesyuarat yang tidak perlu, bukan daripada waktu kerja yang lebih panjang.",
-   "prompt": "Menurut penyokong, dari mana datangnya manfaat minggu kerja empat hari?",
-   "options": [
-    "Mengurangkan mesyuarat yang tidak perlu",
-    "Waktu kerja yang lebih panjang",
-    "Kerja lima hari dalam empat hari",
-    "Kurang kerja secara keseluruhan"
-   ]
-  },
-  {
-   "id": "r_c1_1",
-   "skill": "reading",
-   "level": "C1",
-   "passage": "Laporan itu tidak secara terang-terangan menyalahkan kontraktor, namun huraiannya tentang pemeriksaan yang tertangguh dan e-mel yang tidak berjawab hampir tidak meninggalkan keraguan tentang pihak yang dianggap bertanggungjawab oleh penulisnya.",
-   "prompt": "Apakah yang tersirat dalam laporan itu?",
-   "options": [
-    "Kontraktor dianggap bertanggungjawab walaupun tidak dinyatakan secara langsung",
-    "Laporan itu jelas menyalahkan kontraktor",
-    "Tiada pihak yang bertanggungjawab",
-    "Pemeriksa yang dipersalahkan"
-   ]
-  },
-  {
-   "id": "r_c1_2",
-   "skill": "reading",
-   "level": "C1",
-   "passage": "Meminta bantuan lebih awal, menurut penulis, bukanlah tanda kelemahan; sebaliknya, langkah itulah yang membolehkan masalah kecil ditangani sebelum menjadi masalah yang mahal.",
-   "prompt": "Apakah pandangan penulis tentang meminta bantuan lebih awal?",
-   "options": [
-    "Ia bijak kerana dapat mengelakkan masalah yang lebih besar",
-    "Ia menunjukkan kelemahan",
-    "Ia mahal",
-    "Ia patut ditangguhkan sehingga masalah menjadi serius"
-   ]
-  },
-  {
-   "id": "r_c1_3",
-   "skill": "reading",
-   "level": "C1",
-   "passage": "Angka-angka itu, walaupun mengagumkan, perlu ditafsir dengan berhati-hati: tinjauan dijalankan secara dalam talian, pada waktu bekerja, dan hanya dalam kalangan mereka yang telah melanggan surat berita.",
-   "prompt": "Mengapakah angka itu perlu ditafsir dengan berhati-hati?",
-   "options": [
-    "Responden mungkin tidak mewakili orang ramai",
-    "Angka itu tidak mengagumkan",
-    "Tinjauan itu terlalu panjang",
-    "Surat berita itu baharu"
-   ]
-  },
-  {
-   "id": "s_a1_1",
-   "skill": "situations",
-   "level": "A1",
-   "prompt": "Selamat pagi! Apa khabar?",
-   "options": [
-    "Khabar baik, terima kasih. Awak?",
-    "Saya umur 25 tahun.",
-    "Selamat malam!",
-    "Ya, saya ada."
-   ]
-  },
-  {
-   "id": "s_a1_2",
-   "skill": "situations",
-   "level": "A1",
-   "prompt": "Siapa nama awak?",
-   "options": [
-    "Nama saya Aiko. Selamat berkenalan.",
-    "Saya sihat, terima kasih.",
-    "Hari ini Isnin.",
-    "Dari Jepun."
-   ]
-  },
-  {
-   "id": "s_a1_3",
-   "skill": "situations",
-   "level": "A1",
-   "prompt": "Terima kasih atas bantuan awak!",
-   "options": [
-    "Sama-sama.",
-    "Ya, boleh.",
-    "Minta maaf.",
-    "Saya juga."
-   ]
-  },
-  {
-   "id": "s_a2_1",
-   "skill": "situations",
-   "level": "A2",
-   "who": "Pekerja kedai",
-   "prompt": "Boleh saya bantu?",
-   "options": [
-    "Ya, saya cari jaket.",
-    "Tidak, saya tak boleh.",
-    "Ya, awak tak boleh.",
-    "Saya bantu awak."
-   ]
-  },
-  {
-   "id": "s_a2_2",
-   "skill": "situations",
-   "level": "A2",
-   "prompt": "Maaf, saya lambat!",
-   "options": [
-    "Tak apa. Kita baru mula.",
-    "Ya, awak minta maaf.",
-    "Selamat datang ke rumah saya.",
-    "Bagus, terima kasih."
-   ]
-  },
-  {
-   "id": "s_a2_3",
-   "skill": "situations",
-   "level": "A2",
-   "prompt": "Nak minum teh atau kopi?",
-   "options": [
-    "Kopi, terima kasih.",
-    "Ya, nak.",
-    "Saya suka minum.",
-    "Dua-dua air."
-   ]
-  },
-  {
-   "id": "s_b1_1",
-   "skill": "situations",
-   "level": "B1",
-   "who": "Rakan sekerja",
-   "prompt": "Boleh tolong saya dengan laporan ini petang nanti?",
-   "options": [
-    "Saya agak sibuk sekarang, tapi saya boleh tolong selepas pukul 3. Okey?",
-    "Tak.",
-    "Laporan itu bagus.",
-    "Ya, saya tolong awak semalam."
-   ]
-  },
-  {
-   "id": "s_b1_2",
-   "skill": "situations",
-   "level": "B1",
-   "who": "Kawan",
-   "prompt": "Saya gagal ujian memandu lagi.",
-   "options": [
-    "Alamak, sabar ya. Lain kali mesti lulus.",
-    "Kenapa awak teruk sangat memandu?",
-    "Tahniah!",
-    "Saya tak ada kereta."
-   ]
-  },
-  {
-   "id": "s_b1_3",
-   "skill": "situations",
-   "level": "B1",
-   "who": "Di telefon",
-   "prompt": "Helo, boleh saya bercakap dengan Encik Tan?",
-   "options": [
-    "Maaf, dia tiada di sini sekarang. Boleh saya ambil pesanan?",
-    "Tak boleh cakap.",
-    "Ya, cakaplah.",
-    "Encik Tan seorang lelaki."
-   ]
-  },
-  {
-   "id": "s_b2_1",
-   "skill": "situations",
-   "level": "B2",
-   "who": "Pengurus",
-   "prompt": "Saya tahu ini agak mengejut, tapi boleh awak buat pembentangan dalam mesyuarat esok?",
-   "options": [
-    "Boleh. Boleh encik kongsikan perkara utama yang perlu saya sentuh?",
-    "Itu bukan kerja saya.",
-    "Esok hari Khamis.",
-    "Kalau encik minta lebih awal, saya buat."
-   ]
-  },
-  {
-   "id": "s_b2_2",
-   "skill": "situations",
-   "level": "B2",
-   "who": "Pelanggan",
-   "prompt": "Ini kali kedua pesanan saya sampai dalam keadaan rosak.",
-   "options": [
-    "Saya benar-benar minta maaf. Saya akan uruskan penggantian dan menyiasat punca masalah ini.",
-    "Itu salah syarikat kurier, bukan kami.",
-    "Okey. Ada apa-apa lagi?",
-    "Barang rosak memang biasa."
-   ]
-  },
-  {
-   "id": "s_b2_3",
-   "skill": "situations",
-   "level": "B2",
-   "who": "Jiran",
-   "prompt": "Muzik awak agak kuat malam tadi.",
-   "options": [
-    "Oh, maafkan saya. Saya tak sedar bunyinya sampai ke rumah awak. Saya akan perlahankan.",
-    "Tak kuat pun.",
-    "Lagu apa yang awak dengar?",
-    "Saya memang suka muzik kuat."
-   ]
-  },
-  {
-   "id": "s_c1_1",
-   "skill": "situations",
-   "level": "C1",
-   "who": "Pegawai kanan, dalam mesyuarat",
-   "prompt": "Saya kurang yakin bajet kita cukup untuk semua itu.",
-   "options": [
-    "Itu pandangan yang wajar. Bagaimana jika saya sediakan pilihan berskala kecil supaya kita boleh membandingkannya?",
-    "Tuan salah, bajet cukup.",
-    "Saya pun kurang yakin, jadi kita batalkan sahaja.",
-    "Bajet tetap bajet."
-   ]
-  },
-  {
-   "id": "s_c1_2",
-   "skill": "situations",
-   "level": "C1",
-   "who": "Pelanggan korporat",
-   "prompt": "Kami sebenarnya mengharapkan cadangan yang lebih bercita-cita tinggi.",
-   "options": [
-    "Baik. Boleh tuan nyatakan bahagian mana yang terasa terlalu berhati-hati, supaya kami dapat mempertingkatkannya?",
-    "Inilah yang terbaik kami mampu.",
-    "Cita-cita tinggi itu berisiko.",
-    "Baik, kami akan besarkan semuanya."
-   ]
-  },
-  {
-   "id": "s_c1_3",
-   "skill": "situations",
-   "level": "C1",
-   "who": "Penemu duga",
-   "prompt": "Apakah kelemahan terbesar anda?",
-   "options": [
-    "Saya cenderung memikul terlalu banyak tugas sendiri, jadi saya sedang belajar mengagihkan kerja lebih awal.",
-    "Saya tiada kelemahan.",
-    "Saya selalu lewat.",
-    "Soalan itu sukar. Soalan seterusnya, tolong."
-   ]
-  }
- ]
+  "items": [
+    {
+      "id": "w_a1_1",
+      "skill": "words",
+      "level": "A1",
+      "prompt": "Satu minggu ada tujuh ___.",
+      "options": [
+        "hari",
+        "bulan",
+        "tahun",
+        "jam"
+      ]
+    },
+    {
+      "id": "w_a1_2",
+      "skill": "words",
+      "level": "A1",
+      "prompt": "Ini buku ___? Buku saya.",
+      "options": [
+        "siapa",
+        "apa",
+        "mana",
+        "bila"
+      ]
+    },
+    {
+      "id": "w_a1_3",
+      "skill": "words",
+      "level": "A1",
+      "prompt": "Saya ___ nasi lemak setiap pagi.",
+      "options": [
+        "makan",
+        "minum",
+        "tidur",
+        "duduk"
+      ]
+    },
+    {
+      "id": "w_a2_1",
+      "skill": "words",
+      "level": "A2",
+      "prompt": "Semalam saya ___ ke pasar dengan ibu.",
+      "options": [
+        "pergi",
+        "akan pergi",
+        "sedang pergi",
+        "belum pergi"
+      ]
+    },
+    {
+      "id": "w_a2_2",
+      "skill": "words",
+      "level": "A2",
+      "prompt": "Baju ini terlalu kecil. Ada saiz yang lebih ___?",
+      "options": [
+        "besar",
+        "kecil",
+        "mahal",
+        "pendek"
+      ]
+    },
+    {
+      "id": "w_a2_3",
+      "skill": "words",
+      "level": "A2",
+      "prompt": "___ harga kopi ini? Lima ringgit.",
+      "options": [
+        "Berapa",
+        "Bila",
+        "Siapa",
+        "Kenapa"
+      ]
+    },
+    {
+      "id": "w_b1_1",
+      "skill": "words",
+      "level": "B1",
+      "prompt": "Kalau hujan esok, kita ___ batalkan perkelahan.",
+      "options": [
+        "akan",
+        "sudah",
+        "pernah",
+        "sedang"
+      ]
+    },
+    {
+      "id": "w_b1_2",
+      "skill": "words",
+      "level": "B1",
+      "prompt": "Saya sudah tinggal di sini ___ tahun 2019.",
+      "options": [
+        "sejak",
+        "selama",
+        "hingga",
+        "semasa"
+      ]
+    },
+    {
+      "id": "w_b1_3",
+      "skill": "words",
+      "level": "B1",
+      "prompt": "Dia tidak datang ___ dia sakit.",
+      "options": [
+        "kerana",
+        "tetapi",
+        "supaya",
+        "walaupun"
+      ]
+    },
+    {
+      "id": "w_b2_1",
+      "skill": "words",
+      "level": "B2",
+      "prompt": "Surat itu ___ oleh pengurus semalam.",
+      "options": [
+        "ditandatangani",
+        "menandatangani",
+        "tandatangan",
+        "bertandatangan"
+      ]
+    },
+    {
+      "id": "w_b2_2",
+      "skill": "words",
+      "level": "B2",
+      "prompt": "Pelanggan itu ___ tentang kelewatan penghantaran.",
+      "options": [
+        "mengadu",
+        "diadu",
+        "pengaduan",
+        "teradu"
+      ]
+    },
+    {
+      "id": "w_b2_3",
+      "skill": "words",
+      "level": "B2",
+      "prompt": "Mesyuarat itu ___ kerana pengerusi jatuh sakit.",
+      "options": [
+        "ditangguhkan",
+        "menangguhkan",
+        "tertangguhkan",
+        "bertangguh"
+      ]
+    },
+    {
+      "id": "w_c1_1",
+      "skill": "words",
+      "level": "C1",
+      "prompt": "Penemuan baharu itu ___ keraguan terhadap teori asal.",
+      "options": [
+        "menimbulkan",
+        "ditimbulkan",
+        "timbul",
+        "bertimbulan"
+      ]
+    },
+    {
+      "id": "w_c1_2",
+      "skill": "words",
+      "level": "C1",
+      "prompt": "___ mendapat sokongan awal, cadangan itu tetap ditolak oleh lembaga.",
+      "options": [
+        "Meskipun",
+        "Oleh itu",
+        "Sekiranya",
+        "Supaya"
+      ]
+    },
+    {
+      "id": "w_c1_3",
+      "skill": "words",
+      "level": "C1",
+      "prompt": "Projek itu siap lebih awal ___ kerjasama semua pihak.",
+      "options": [
+        "berkat",
+        "akibat",
+        "demi",
+        "tanpa"
+      ]
+    },
+    {
+      "id": "r_a1_1",
+      "skill": "reading",
+      "level": "A1",
+      "passage": "KEDAI KOPI\nBuka: Isnin hingga Jumaat, 8 pagi hingga 6 petang\nTutup: Sabtu dan Ahad",
+      "prompt": "Bila kedai kopi tutup?",
+      "options": [
+        "Sabtu dan Ahad",
+        "Isnin",
+        "Pagi",
+        "Jumaat"
+      ]
+    },
+    {
+      "id": "r_a1_2",
+      "skill": "reading",
+      "level": "A1",
+      "passage": "Ali, saya di stesen. Kereta api lambat. Saya sampai rumah awak pukul 7, bukan 6. Maaf! Mei",
+      "prompt": "Pukul berapa Mei sampai?",
+      "options": [
+        "Pukul 7",
+        "Pukul 6",
+        "Pukul 6.30",
+        "Sekarang"
+      ]
+    },
+    {
+      "id": "r_a1_3",
+      "skill": "reading",
+      "level": "A1",
+      "passage": "HILANG: kucing hitam kecil. Nama: Comel. Sila telefon 012-345 6789.",
+      "prompt": "Notis ini tentang apa?",
+      "options": [
+        "Kucing yang hilang",
+        "Kucing murah",
+        "Telefon baru",
+        "Kedai haiwan"
+      ]
+    },
+    {
+      "id": "r_a2_1",
+      "skill": "reading",
+      "level": "A2",
+      "passage": "Kepada penduduk: lif Blok B rosak. Juruteknik akan baiki lif itu pada hari Selasa, 9 pagi hingga 3 petang. Sila guna lif Blok A. Maaf atas kesulitan. Pengurusan",
+      "prompt": "Penduduk Blok B patut buat apa pada hari Selasa pukul 11 pagi?",
+      "options": [
+        "Guna lif Blok A",
+        "Guna lif Blok B",
+        "Telefon pengurusan",
+        "Tunggu di rumah"
+      ]
+    },
+    {
+      "id": "r_a2_2",
+      "skill": "reading",
+      "level": "A2",
+      "passage": "Tawaran istimewa! Beli dua kopi, dapat satu kek percuma. Sebelum pukul 11 pagi sahaja.",
+      "prompt": "Anda beli dua kopi pada pukul 10 pagi. Apa anda dapat?",
+      "options": [
+        "Satu kek percuma",
+        "Satu kopi percuma",
+        "Tiada apa-apa",
+        "Dua kek percuma"
+      ]
+    },
+    {
+      "id": "r_a2_3",
+      "skill": "reading",
+      "level": "A2",
+      "passage": "Hai semua, mesyuarat esok pindah dari Bilik 3 ke Bilik 5 sebab Bilik 3 tiada projektor. Masa sama: 10 pagi. Priya",
+      "prompt": "Kenapa bilik mesyuarat tukar?",
+      "options": [
+        "Bilik 3 tiada projektor",
+        "Masa mesyuarat tukar ke waktu petang",
+        "Bilik 5 lebih besar",
+        "Priya sibuk"
+      ]
+    },
+    {
+      "id": "r_b1_1",
+      "skill": "reading",
+      "level": "B1",
+      "passage": "Terima kasih kerana menempah dengan GreenStay. Daftar masuk bermula pukul 3 petang. Jika anda tiba selepas pukul 10 malam, sila beritahu kami lebih awal kerana kaunter tutup pada pukul 10 malam dan kunci akan disimpan dalam peti kunci.",
+      "prompt": "Penerbangan anda tiba pukul 11 malam. Apa yang patut anda buat?",
+      "options": [
+        "Beritahu hotel sebelum tiba",
+        "Tiba sebelum pukul 3 petang",
+        "Tunggu sehingga kaunter dibuka",
+        "Tempah hotel lain"
+      ]
+    },
+    {
+      "id": "r_b1_2",
+      "skill": "reading",
+      "level": "B1",
+      "passage": "Dulu saya fikir kerja dari rumah senang. Sebenarnya, lebih susah untuk berhenti kerja pada waktu malam kerana komputer riba sentiasa ada di depan saya. Sekarang saya simpan komputer riba dalam laci pada pukul 6 petang.",
+      "prompt": "Kenapa penulis simpan komputer riba dalam laci?",
+      "options": [
+        "Supaya dia berhenti kerja pada waktu malam",
+        "Kerana komputer itu rosak",
+        "Supaya anak-anak tidak main",
+        "Kerana pejabat tutup pukul 6"
+      ]
+    },
+    {
+      "id": "r_b1_3",
+      "skill": "reading",
+      "level": "B1",
+      "passage": "Notis klinik: pesakit yang demam atau batuk mesti memakai pelitup muka dan menunggu di luar. Pesakit lain boleh menunggu di dalam.",
+      "prompt": "Anda batuk. Di mana anda patut tunggu?",
+      "options": [
+        "Di luar, dengan pelitup muka",
+        "Di dalam, dengan pelitup muka",
+        "Di dalam, tanpa pelitup muka",
+        "Di rumah"
+      ]
+    },
+    {
+      "id": "r_b2_1",
+      "skill": "reading",
+      "level": "B2",
+      "passage": "Walaupun aplikasi baharu itu bertujuan untuk memendekkan masa menunggu, ramai pelanggan berpendapat bahawa keadaan menjadi sebaliknya: barisan hanya berpindah dari kaunter ke telefon mereka, manakala mereka yang tidak mempunyai telefon pintar kini menunggu paling lama.",
+      "prompt": "Apakah idea utama penulis?",
+      "options": [
+        "Aplikasi itu tidak menyelesaikan masalah, malah mewujudkan masalah baharu",
+        "Aplikasi itu memendekkan masa menunggu untuk semua pelanggan, termasuk yang tiada telefon",
+        "Pelanggan lebih suka beratur di kaunter",
+        "Telefon pintar terlalu mahal"
+      ]
+    },
+    {
+      "id": "r_b2_2",
+      "skill": "reading",
+      "level": "B2",
+      "passage": "Dukacita dimaklumkan bahawa bengkel yang dijadualkan pada 12 Mac telah ditangguhkan atas sebab-sebab yang tidak dapat dielakkan. Peserta berdaftar akan dihubungi setelah tarikh baharu disahkan; tiada tindakan diperlukan buat masa ini.",
+      "prompt": "Apakah yang perlu dilakukan oleh peserta berdaftar sekarang?",
+      "options": [
+        "Tiada; mereka akan dihubungi",
+        "Mendaftar semula",
+        "Menghubungi penganjur untuk tarikh baharu",
+        "Hadir pada 12 Mac"
+      ]
+    },
+    {
+      "id": "r_b2_3",
+      "skill": "reading",
+      "level": "B2",
+      "passage": "Pengkritik minggu kerja empat hari berpendapat bahawa ia hanya memampatkan kerja lima hari ke dalam empat hari. Penyokongnya pula menegaskan bahawa manfaat sebenar datang daripada mengurangkan mesyuarat yang tidak perlu, bukan daripada waktu kerja yang lebih panjang.",
+      "prompt": "Menurut penyokong, dari mana datangnya manfaat minggu kerja empat hari?",
+      "options": [
+        "Mengurangkan mesyuarat yang tidak perlu",
+        "Waktu kerja yang lebih panjang setiap hari",
+        "Kerja lima hari dimampatkan ke dalam empat hari sahaja",
+        "Kurang kerja secara keseluruhan"
+      ]
+    },
+    {
+      "id": "r_c1_1",
+      "skill": "reading",
+      "level": "C1",
+      "passage": "Laporan itu tidak secara terang-terangan menyalahkan kontraktor, namun huraiannya tentang pemeriksaan yang tertangguh dan e-mel yang tidak berjawab hampir tidak meninggalkan keraguan tentang pihak yang dianggap bertanggungjawab oleh penulisnya.",
+      "prompt": "Apakah yang tersirat dalam laporan itu?",
+      "options": [
+        "Kontraktor dianggap bertanggungjawab walaupun tidak dinyatakan secara langsung",
+        "Laporan itu jelas menyalahkan kontraktor",
+        "Tiada pihak yang bertanggungjawab atas masalah yang diterangkan dalam laporan itu",
+        "Pemeriksa yang dipersalahkan"
+      ]
+    },
+    {
+      "id": "r_c1_2",
+      "skill": "reading",
+      "level": "C1",
+      "passage": "Meminta bantuan lebih awal, menurut penulis, bukanlah tanda kelemahan; sebaliknya, langkah itulah yang membolehkan masalah kecil ditangani sebelum menjadi masalah yang mahal.",
+      "prompt": "Apakah pandangan penulis tentang meminta bantuan lebih awal?",
+      "options": [
+        "Ia bijak kerana dapat mengelakkan masalah yang lebih besar",
+        "Ia menunjukkan kelemahan",
+        "Ia mahal",
+        "Ia patut ditangguhkan sehingga masalah menjadi terlalu serius untuk diselesaikan sendiri"
+      ]
+    },
+    {
+      "id": "r_c1_3",
+      "skill": "reading",
+      "level": "C1",
+      "passage": "Angka-angka itu, walaupun mengagumkan, perlu ditafsir dengan berhati-hati: tinjauan dijalankan secara dalam talian, pada waktu bekerja, dan hanya dalam kalangan mereka yang telah melanggan surat berita.",
+      "prompt": "Mengapakah angka itu perlu ditafsir dengan berhati-hati?",
+      "options": [
+        "Responden mungkin tidak mewakili orang ramai",
+        "Angka itu tidak mengagumkan",
+        "Tinjauan itu terlalu panjang",
+        "Surat berita itu baharu"
+      ]
+    },
+    {
+      "id": "s_a1_1",
+      "skill": "situations",
+      "level": "A1",
+      "prompt": "Selamat pagi! Apa khabar?",
+      "options": [
+        "Khabar baik, terima kasih. Awak?",
+        "Saya umur 25 tahun.",
+        "Selamat malam! Jumpa lagi esok pagi.",
+        "Ya, saya ada."
+      ]
+    },
+    {
+      "id": "s_a1_2",
+      "skill": "situations",
+      "level": "A1",
+      "prompt": "Siapa nama awak?",
+      "options": [
+        "Nama saya Aiko. Selamat berkenalan.",
+        "Saya sihat, terima kasih. Awak pula apa khabar?",
+        "Hari ini Isnin.",
+        "Dari Jepun."
+      ]
+    },
+    {
+      "id": "s_a1_3",
+      "skill": "situations",
+      "level": "A1",
+      "prompt": "Terima kasih atas bantuan awak!",
+      "options": [
+        "Sama-sama.",
+        "Ya, boleh.",
+        "Minta maaf.",
+        "Saya juga."
+      ]
+    },
+    {
+      "id": "s_a2_1",
+      "skill": "situations",
+      "level": "A2",
+      "who": "Pekerja kedai",
+      "prompt": "Boleh saya bantu?",
+      "options": [
+        "Ya, saya cari jaket.",
+        "Tidak, saya tak boleh.",
+        "Ya, awak tak boleh.",
+        "Saya bantu awak."
+      ]
+    },
+    {
+      "id": "s_a2_2",
+      "skill": "situations",
+      "level": "A2",
+      "prompt": "Maaf, saya lambat!",
+      "options": [
+        "Tak apa. Kita baru mula.",
+        "Ya, awak minta maaf.",
+        "Selamat datang ke rumah saya.",
+        "Bagus, terima kasih."
+      ]
+    },
+    {
+      "id": "s_a2_3",
+      "skill": "situations",
+      "level": "A2",
+      "prompt": "Nak minum teh atau kopi?",
+      "options": [
+        "Kopi, terima kasih.",
+        "Ya, nak.",
+        "Saya suka minum.",
+        "Dua-dua air."
+      ]
+    },
+    {
+      "id": "s_b1_1",
+      "skill": "situations",
+      "level": "B1",
+      "who": "Rakan sekerja",
+      "prompt": "Boleh tolong saya dengan laporan ini petang nanti?",
+      "options": [
+        "Saya agak sibuk sekarang, tapi saya boleh tolong selepas pukul 3. Okey?",
+        "Tak.",
+        "Laporan itu bagus, dan saya suka warna yang awak guna dalam laporan itu.",
+        "Ya, saya tolong awak semalam."
+      ]
+    },
+    {
+      "id": "s_b1_2",
+      "skill": "situations",
+      "level": "B1",
+      "who": "Kawan",
+      "prompt": "Saya gagal ujian memandu lagi.",
+      "options": [
+        "Alamak, sabar ya. Lain kali mesti lulus.",
+        "Kenapa awak teruk sangat memandu?",
+        "Tahniah!",
+        "Saya tak ada kereta."
+      ]
+    },
+    {
+      "id": "s_b1_3",
+      "skill": "situations",
+      "level": "B1",
+      "who": "Di telefon",
+      "prompt": "Helo, boleh saya bercakap dengan Encik Tan?",
+      "options": [
+        "Maaf, dia tiada di sini sekarang. Boleh saya ambil pesanan?",
+        "Tak boleh cakap.",
+        "Ya, cakaplah.",
+        "Encik Tan seorang lelaki yang kerja di pejabat ini, dan dia sangat tinggi."
+      ]
+    },
+    {
+      "id": "s_b2_1",
+      "skill": "situations",
+      "level": "B2",
+      "who": "Pengurus",
+      "prompt": "Saya tahu ini agak mengejut, tapi boleh awak buat pembentangan dalam mesyuarat esok?",
+      "options": [
+        "Boleh. Boleh encik kongsikan perkara utama yang perlu saya sentuh?",
+        "Itu bukan kerja saya, jadi saya rasa encik patut minta orang lain buat pembentangan itu.",
+        "Esok hari Khamis.",
+        "Kalau encik minta lebih awal, saya buat."
+      ]
+    },
+    {
+      "id": "s_b2_2",
+      "skill": "situations",
+      "level": "B2",
+      "who": "Pelanggan",
+      "prompt": "Ini kali kedua pesanan saya sampai dalam keadaan rosak.",
+      "options": [
+        "Saya benar-benar minta maaf. Saya akan uruskan penggantian dan menyiasat punca masalah ini.",
+        "Itu salah syarikat kurier, bukan kami, jadi puan perlu hubungi mereka terus tentang bungkusan yang rosak itu.",
+        "Okey. Ada apa-apa lagi?",
+        "Barang rosak memang biasa."
+      ]
+    },
+    {
+      "id": "s_b2_3",
+      "skill": "situations",
+      "level": "B2",
+      "who": "Jiran",
+      "prompt": "Muzik awak agak kuat malam tadi.",
+      "options": [
+        "Oh, maafkan saya. Saya tak sedar bunyinya sampai ke rumah awak. Saya akan perlahankan.",
+        "Tak kuat pun.",
+        "Ya ke? Lagu apa? Malam tadi saya dengar senarai lagu yang sangat best, sebenarnya, sampai lewat malam.",
+        "Saya memang suka muzik kuat."
+      ]
+    },
+    {
+      "id": "s_c1_1",
+      "skill": "situations",
+      "level": "C1",
+      "who": "Pegawai kanan, dalam mesyuarat",
+      "prompt": "Saya kurang yakin bajet kita cukup untuk semua itu.",
+      "options": [
+        "Itu pandangan yang wajar. Bagaimana jika saya sediakan pilihan berskala kecil supaya kita boleh membandingkannya?",
+        "Tuan salah, bajet cukup.",
+        "Terus terang, saya pun kurang yakin, jadi lebih baik kita batalkan sahaja keseluruhan idea ini dan beralih kepada perkara seterusnya.",
+        "Bajet tetap bajet."
+      ]
+    },
+    {
+      "id": "s_c1_2",
+      "skill": "situations",
+      "level": "C1",
+      "who": "Pelanggan korporat",
+      "prompt": "Kami sebenarnya mengharapkan cadangan yang lebih bercita-cita tinggi.",
+      "options": [
+        "Baik. Boleh tuan nyatakan bahagian mana yang terasa terlalu berhati-hati, supaya kami dapat mempertingkatkannya?",
+        "Sejujurnya, inilah yang terbaik yang kami mampu dengan masa dan bajet yang diberikan, jadi tidak banyak ruang untuk berubah lagi.",
+        "Cita-cita tinggi itu berisiko.",
+        "Baik, kami akan besarkan semuanya."
+      ]
+    },
+    {
+      "id": "s_c1_3",
+      "skill": "situations",
+      "level": "C1",
+      "who": "Penemu duga",
+      "prompt": "Apakah kelemahan terbesar anda?",
+      "options": [
+        "Saya cenderung memikul terlalu banyak tugas sendiri, jadi saya sedang belajar mengagihkan kerja lebih awal.",
+        "Saya tiada kelemahan.",
+        "Saya selalu lewat.",
+        "Soalan itu sukar. Sejujurnya saya lebih suka tidak menjawabnya, jadi bolehkah kita teruskan ke soalan seterusnya?"
+      ]
+    },
+    {
+      "id": "o_a1_1",
+      "skill": "words",
+      "level": "A1",
+      "kind": "order",
+      "prompt": "Susun perkataan untuk membina ayat.",
+      "options": [],
+      "order": [
+        "Saya ada dua orang adik."
+      ]
+    },
+    {
+      "id": "r_a1_4",
+      "skill": "reading",
+      "level": "A1",
+      "passage": "Kolam renang: buka 7 pagi–9 malam. Tiada makanan. Kanak-kanak bawah 12 tahun mesti datang dengan orang dewasa.",
+      "prompt": "Boleh budak 10 tahun berenang seorang diri?",
+      "options": [
+        "Tidak.",
+        "Boleh, dari 7 pagi hingga 9 malam setiap hari.",
+        "Boleh, kalau dia tidak bawa makanan.",
+        "Hanya hujung minggu, dengan kawan."
+      ]
+    },
+    {
+      "id": "s_a1_4",
+      "skill": "situations",
+      "level": "A1",
+      "prompt": "Awak dari mana?",
+      "options": [
+        "Malaysia.",
+        "Saya dari sini ke sana, terima kasih.",
+        "Ya, saya dari.",
+        "Saya pergi sekolah naik bas setiap hari."
+      ]
+    },
+    {
+      "id": "o_a2_1",
+      "skill": "words",
+      "level": "A2",
+      "kind": "order",
+      "prompt": "Susun perkataan untuk membina ayat.",
+      "options": [],
+      "order": [
+        "Boleh awak beritahu saya di mana stesen?"
+      ]
+    },
+    {
+      "id": "r_a2_4",
+      "skill": "reading",
+      "level": "A2",
+      "passage": "Sam, klinik gigi telefon. Temu janji hari Selasa sudah tukar ke hari Khamis, masa sama (4 petang). Ibu",
+      "prompt": "Bila temu janji sekarang?",
+      "options": [
+        "Khamis, 4 petang",
+        "Selasa, 4 petang, hari yang sama",
+        "Khamis pagi, sebelum sekolah mula",
+        "Selasa 4 petang, kemudian Khamis juga"
+      ]
+    },
+    {
+      "id": "s_a2_4",
+      "skill": "situations",
+      "level": "A2",
+      "prompt": "Sudah sedia untuk pesan?",
+      "options": [
+        "Belum, maaf.",
+        "Ya, saya sedia pesan awak sekarang, tolong.",
+        "Maaf, saya tak lapar untuk menu hari ini.",
+        "Pesanan sudah siap, terima kasih."
+      ],
+      "who": "Pelayan"
+    },
+    {
+      "id": "o_b1_1",
+      "skill": "words",
+      "level": "B1",
+      "kind": "order",
+      "prompt": "Susun perkataan untuk membina ayat.",
+      "options": [],
+      "order": [
+        "Saya sudah tinggal di sini sejak tahun lepas."
+      ]
+    },
+    {
+      "id": "r_b1_4",
+      "skill": "reading",
+      "level": "B1",
+      "passage": "Notis perpustakaan: mulai 1 Mac, anda boleh pinjam sehingga lapan buku, bukan lima, tetapi DVD mesti dipulangkan dalam masa seminggu.",
+      "prompt": "Apa yang berubah?",
+      "options": [
+        "Anda boleh pinjam lebih banyak buku.",
+        "Mulai Mac, DVD boleh dipinjam lebih lama daripada seminggu.",
+        "Perpustakaan akan berhenti meminjamkan DVD selepas 1 Mac.",
+        "Anda mesti pulangkan buku dalam masa seminggu."
+      ]
+    },
+    {
+      "id": "s_b1_4",
+      "skill": "situations",
+      "level": "B1",
+      "prompt": "Nak pergi tengok wayang hari Sabtu?",
+      "options": [
+        "Nak! Pukul berapa?",
+        "Ya, saya pergi tengok wayang hari Sabtu dengan adik saya.",
+        "Tak nak, sebab panggung wayang ialah tempat.",
+        "Sabtu ialah hari selepas Jumaat."
+      ],
+      "who": "Kawan"
+    },
+    {
+      "id": "o_b2_1",
+      "skill": "words",
+      "level": "B2",
+      "kind": "order",
+      "prompt": "Susun perkataan untuk membina ayat.",
+      "options": [],
+      "order": [
+        "Kalau saya tahu, saya pasti akan telefon awak."
+      ]
+    },
+    {
+      "id": "r_b2_4",
+      "skill": "reading",
+      "level": "B2",
+      "passage": "Walaupun majlis bandaraya menegaskan lorong basikal baharu telah menjadikan pusat bandar lebih selamat, pemilik kedai tempatan mendakwa kekurangan tempat letak kereta telah menyebabkan pelanggan beralih ke pusat beli-belah di luar bandar.",
+      "prompt": "Apa kata pemilik kedai?",
+      "options": [
+        "Mereka kehilangan pelanggan.",
+        "Lorong basikal menjadikan pusat bandar lebih selamat untuk semua, termasuk pembeli.",
+        "Majlis patut membina lebih banyak tempat letak kereta di pusat beli-belah luar bandar.",
+        "Penunggang basikal berbelanja lebih banyak di kedai mereka berbanding pemandu."
+      ]
+    },
+    {
+      "id": "s_b2_4",
+      "skill": "situations",
+      "level": "B2",
+      "prompt": "Awak keberatan tak kalau ganti syif saya hari Jumaat?",
+      "options": [
+        "Tak keberatan. Pukul berapa?",
+        "Ya, saya sangat keberatan, jadi saya akan ganti syif awak hari Jumaat.",
+        "Saya keberatan, tapi tak keberatan, jadi mungkin ya atau tidak.",
+        "Jumaat sibuk, jadi awak patut kerja lebih lama pada hari Jumaat."
+      ],
+      "who": "Rakan sekerja"
+    },
+    {
+      "id": "o_c1_1",
+      "skill": "words",
+      "level": "C1",
+      "kind": "order",
+      "prompt": "Susun perkataan untuk membina ayat.",
+      "options": [],
+      "order": [
+        "Jarang sekali saya melihat majlis yang begitu teratur."
+      ]
+    },
+    {
+      "id": "r_c1_4",
+      "skill": "reading",
+      "level": "C1",
+      "passage": "Jaminan menteri bahawa skim itu 'neutral dari segi kos' telah, seperti dijangka, disambut dengan keraguan oleh ahli ekonomi, yang menegaskan bahawa skim serupa di tempat lain telah melebihi bajet dengan ketara.",
+      "prompt": "Bagaimanakah pandangan ahli ekonomi terhadap dakwaan menteri?",
+      "options": [
+        "Ragu-ragu, berdasarkan skim lepas.",
+        "Mereka bersetuju kerana skim serupa di tempat lain kekal dalam bajet.",
+        "Mereka terkejut skim itu langsung tidak memerlukan sebarang kos.",
+        "Mereka berpendapat menteri patut meletak jawatan kerana kos itu."
+      ]
+    },
+    {
+      "id": "s_c1_4",
+      "skill": "situations",
+      "level": "C1",
+      "prompt": "Itu... memang pendekatan yang menarik.",
+      "options": [
+        "Terima kasih. Ada bahagian yang awak kurang pasti?",
+        "Terima kasih banyak! Saya sangat gembira awak suka setiap bahagiannya.",
+        "Ya, memang menarik, kerana saya sengaja buat ia menarik.",
+        "Saya tahu. Itu pendekatan terbaik yang pernah dibentangkan dalam pasukan ini."
+      ],
+      "who": "Rakan sekerja, selepas pembentangan anda"
+    }
+  ]
 }

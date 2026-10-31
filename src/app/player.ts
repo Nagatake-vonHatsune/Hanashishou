@@ -28,6 +28,7 @@ export type Item =
   | { id: string; kind: 'game-result'; score: number; mistakes: number }
   | { id: string; kind: 'pattern'; pattern?: string; framework?: string; prediction?: Prediction }
   | { id: string; kind: 'level-up'; band: Band }
+  | { id: string; kind: 'recap'; scenes: string[]; notes: NoteTag[] }
   | { id: string; kind: 'buy-time'; good: boolean; why?: Record<string, string>; speaker?: string };
 
 export interface Prediction {
@@ -101,6 +102,20 @@ export class Player {
     this.session = session;
     this.notes = notes;
     this.prepareScene(sceneIndex);
+  }
+
+  /**
+   * Start at a chosen scene (Browse, Random, a saved phrase). A later scene can depend on earlier ones (a recall
+   * question about a note from scene 1), so it opens with a "Story so far" card and the earlier notes in the notepad.
+   */
+  startAt(sceneIndex: number) {
+    this.prepareScene(sceneIndex);
+    if (sceneIndex === 0) return;
+    const earlier = this.o.episode.scenes.slice(0, sceneIndex);
+    const notes = earlier.flatMap((s) => s.notes ?? []);
+    this.items.unshift({ id: uid(), kind: 'recap', scenes: earlier.map((s) => s.id), notes });
+    this.addNotes(notes.map((n) => ({ ...n, lineId: 'recap' })));
+    this.o.onChange();
   }
 
   /** Prepare a scene; the first line is revealed by the next tap on Continue. */

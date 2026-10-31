@@ -29,6 +29,13 @@ export function t(key: string, vars?: Record<string, string | number>): string {
   return s;
 }
 
+/** An interface string in a given language (e.g. the language being learnt), falling back to English. */
+export function tIn(lang: string, key: string, vars?: Record<string, string | number>): string {
+  let s = uiByLang[lang]?.[key] ?? (uiEn as Strings)[key] ?? key;
+  if (vars) for (const [k, v] of Object.entries(vars)) s = s.replaceAll(`{${k}}`, String(v));
+  return s;
+}
+
 /** Load shared and pack strings for the learnt language. Replaces any strings loaded for another target. */
 export async function loadStrings(packIds: string[], langs: string[], target = 'en'): Promise<void> {
   if (target !== contentTarget) {

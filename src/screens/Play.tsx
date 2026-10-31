@@ -14,6 +14,7 @@ import { TIMER_SECONDS } from '../app/options';
 import { say, currentVoice } from '../app/say';
 import { useVoices } from '../speech/useVoices';
 import { FeedbackSheet, feedbackContext } from '../feedback/FeedbackSheet';
+import { TUTORIAL_PACK } from '../random/pick';
 
 type PlayRoute = Extract<Route, { name: 'play' }>;
 
@@ -22,7 +23,7 @@ export function Play({ route }: { route: PlayRoute }) {
   const profile = useProfile();
   useVoices();
   const [player, setPlayer] = useState<Player | null>(null);
-  const [ctxBase, setCtxBase] = useState<Omit<PlayContextValue, 'episodeId' | 'sceneId' | 'furigana' | 'supportLang' | 'notepad' | 'assist' | 'lineText' | 'canSpeak' | 'say'> | null>(null);
+  const [ctxBase, setCtxBase] = useState<Omit<PlayContextValue, 'episodeId' | 'sceneId' | 'furigana' | 'guided' | 'supportLang' | 'notepad' | 'assist' | 'lineText' | 'canSpeak' | 'say'> | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [, setTick] = useState(0);
   const [notesOpen, setNotesOpen] = useState(false);
@@ -59,7 +60,7 @@ export function Play({ route }: { route: PlayRoute }) {
           p.resumeFrom(save.sceneIndex, save.inkState, save.session, save.notes);
         } else {
           const i = Math.max(0, episode.scenes.findIndex((s) => s.id === route.sceneId));
-          p.prepareScene(i);
+          p.startAt(i);
         }
         if (cancelled) return;
         setCtxBase({ packId: route.packId, pack, index, characters: pack.characters });
@@ -86,7 +87,7 @@ export function Play({ route }: { route: PlayRoute }) {
   const ctx = useMemo<PlayContextValue | null>(
     () =>
       ctxBase
-        ? { ...ctxBase, episodeId: route.episodeId, sceneId: player?.scene.id ?? '', furigana: showFurigana ? (ctxBase.pack.furigana ?? null) : null, supportLang: settings.supportLang, notepad: settings.notepad, assist: settings.assist, lineText: settings.lineText, canSpeak, say, pairReader: pairNames(pair, sceneIdx)?.reader }
+        ? { ...ctxBase, episodeId: route.episodeId, sceneId: player?.scene.id ?? '', furigana: showFurigana ? (ctxBase.pack.furigana ?? null) : null, guided: ctxBase.packId === TUTORIAL_PACK, supportLang: settings.supportLang, notepad: settings.notepad, assist: settings.assist, lineText: settings.lineText, canSpeak, say, pairReader: pairNames(pair, sceneIdx)?.reader }
         : null,
     [ctxBase, settings.supportLang, settings.notepad, settings.assist, settings.lineText, canSpeak, pair, sceneIdx, showFurigana],
   );

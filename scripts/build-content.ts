@@ -17,6 +17,7 @@
 import { Compiler } from 'inkjs/full';
 import fs from 'node:fs';
 import path from 'node:path';
+import { lengthBias, MAX_LONGEST_SHARE } from '../src/levelcheck';
 import { KNOWN_TAGS, TONES, parseGame, parseNote, parseTag, type Tag } from '../src/engine/tags';
 import { isPlaceholder } from '../src/i18n/placeholder';
 import { CHUNK_ROLES, CEFR_LEVELS, CHECK_SKILLS, type CheckBank } from '../src/content/types';
@@ -313,6 +314,7 @@ for (const target of TARGETS) {
             ladders: ladderKeys,
             features: features.filter((f) => f !== 'basic_statement'),
             games: tagsIn('game').map((g) => parseGame(g)?.id ?? g),
+            notes: tagsIn('note').map(parseNote).filter((n): n is NonNullable<typeof n> => !!n).map((n) => ({ label: n.label, value: n.value })),
           });
         }
         for (const knot of knots) {
@@ -367,14 +369,26 @@ for (const target of TARGETS) {
       ids.add(it.id);
       if (!(CHECK_SKILLS as readonly string[]).includes(it.skill)) err(w, `unknown skill "${it.skill}"`);
       if (!(CEFR_LEVELS as readonly string[]).includes(it.level)) err(w, `unknown level "${it.level}"`);
-      if (it.options.length !== 4 || new Set(it.options).size !== 4) err(w, 'needs four different options');
+      if ((it.kind ?? 'choice') === 'order') {
+        if (!it.order?.length || it.order.some((a) => a.split(' ').filter(Boolean).length < 3)) err(w, 'word-order questions need accepted sentences of 3+ tiles');
+        const tiles = (a: string) => a.split(' ').filter(Boolean).sort().join(' ');
+        if (it.order?.some((a) => tiles(a) !== tiles(it.order![0]))) err(w, 'every accepted order must use the same tiles');
+      } else if (it.options.length !== 4 || new Set(it.options).size !== 4) err(w, 'needs four different options');
       if (it.skill === 'reading' && !it.passage) err(w, 'reading questions need a passage');
     }
     for (const skill of CHECK_SKILLS)
       for (const level of CEFR_LEVELS) {
         const n = bank.items.filter((i) => i.skill === skill && i.level === level).length;
-        if (n < 3) err(`levelcheck/${target}.json`, `${skill} ${level}: ${n} question(s), needs at least 3`);
+        if (n < 4) err(`levelcheck/${target}.json`, `${skill} ${level}: ${n} question(s), needs at least 4 (guesses score half, so a level can take four)`);
       }
+    // Test-wise guessing: the right option must not usually be the longest (chance is about 1 in 4).
+    const bias = lengthBias(bank.items);
+    if (bias.longest / bias.total > MAX_LONGEST_SHARE) err(`levelcheck/${target}.json`, `the right option is the longest in ${bias.longest} of ${bias.total} questions; lengthen distractors (max ${MAX_LONGEST_SHARE * 100}%)`);
+    if (bias.shortest / bias.total > MAX_LONGEST_SHARE) err(`levelcheck/${target}.json`, `the right option is the shortest in ${bias.shortest} of ${bias.total} questions (max ${MAX_LONGEST_SHARE * 100}%)`);
+    for (const skill of CHECK_SKILLS) {
+      const b = lengthBias(bank.items.filter((i) => i.skill === skill));
+      if (b.total && b.longest / b.total > 0.4) err(`levelcheck/${target}.json`, `${skill}: the right option is the longest in ${b.longest} of ${b.total} questions (max 40% per skill)`);
+    }
     writeJson(path.join(OUT, target, 'levelcheck.json'), bank);
   }
   packsOut.sort((a, b) => a.order - b.order);

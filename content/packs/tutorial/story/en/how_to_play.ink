@@ -26,8 +26,8 @@ Sifu: Now, remember this: my favourite tea is jasmine tea. #note: tea=jasmine te
 
 = ask_loop
 {stopping:
-- Master: Now ask me a question back. People like it when you show interest. #loop: tut_ask #stretch #explain: tut_loop
-- Master: Try again: ask me something about myself. #loop: tut_ask #stretch
+- Sifu: Now ask me a question back. People like it when you show interest. #loop: tut_ask #stretch #explain: tut_loop
+- Sifu: Try again: ask me something about myself. #loop: tut_ask #stretch
 }
 * [OK. #tone: neutral #lvl: 1]
   Sifu: "OK" isn't a question! When the other person asks again, your answer hasn't worked yet. #explain: tut_loop

@@ -26,7 +26,7 @@ export function Home() {
   }, []);
   const save = profile.save && (profile.save.target ?? 'en') === currentTarget() ? profile.save : null;
   const tutorial = index?.packs.find((p) => p.id === TUTORIAL_PACK)?.chapters[0]?.episodes[0];
-  const tutorialDone = !!tutorial && tutorial.scenes.some((s) => profile.scenes[sceneKey(TUTORIAL_PACK, tutorial.id, s.id)]?.completedAt);
+  const tutorialDone = !!profile.settings.tutorialSkipped || (!!tutorial && tutorial.scenes.some((s) => profile.scenes[sceneKey(TUTORIAL_PACK, tutorial.id, s.id)]?.completedAt));
   const lastCheck = [...(profile.levelChecks ?? [])].reverse().find((r) => r.target === currentTarget());
   const newLanguage = !profile.levels[currentTarget()] && !lastCheck && !!profile.settings.firstRunDone && Object.keys(profile.levels).length > 0;
   const myDeck = deckFor(profile.vocab);
@@ -55,10 +55,15 @@ export function Home() {
           </a>
         )}
         {tutorial && !tutorialDone && (
-          <a class="btn primary wide" href={href.play(TUTORIAL_PACK, tutorial.id)} data-testid="home-tutorial">
-            🎓 {t('home.tutorial')}
-            <span class="sub">{t('home.tutorial.sub')}</span>
-          </a>
+          <>
+            <a class="btn primary wide" href={href.tutorial()} data-testid="home-tutorial">
+              🎓 {t('home.tutorial')}
+              <span class="sub">{t('home.tutorial.sub')}</span>
+            </a>
+            <button type="button" class="link-btn small muted" data-testid="home-tutorial-skip" onClick={() => update('settings', (s) => ({ ...s, tutorialSkipped: true }))}>
+              {t('tut.skip')}
+            </button>
+          </>
         )}
         {newLanguage && (
           <a class="btn primary wide" href={href.check()} data-testid="home-new-language">
@@ -91,7 +96,7 @@ export function Home() {
         <a class="btn wide" href={href.progress()} data-testid="home-progress">📊 {t('prog.title')}</a>
         <a class="btn wide" href={href.level()}>📈 {t('home.level')} <span class="sub">{cl(`band.${profile.level.band}`)}</span></a>
         <a class="btn wide" href={href.settings()}>⚙️ {t('home.settings')}</a>
-        {tutorial && tutorialDone && <a class="btn wide ghost" href={href.play(TUTORIAL_PACK, tutorial.id)}>🎓 {t('home.tutorial.again')}</a>}
+        {tutorial && tutorialDone && <a class="btn wide ghost" href={href.tutorial()}>🎓 {t('home.tutorial.again')}</a>}
       </nav>
       <div class="lang-switch" role="group" aria-label={t('opt.uiLang')}>
         <span class="muted small">{t('home.language')}</span>

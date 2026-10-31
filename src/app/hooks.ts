@@ -21,7 +21,8 @@ export type Route =
   | { name: 'check'; resultId?: string; from?: string }
   | { name: 'games'; game?: string }
   | { name: 'progress'; report: boolean }
-  | { name: 'phrases' };
+  | { name: 'phrases' }
+  | { name: 'tutorial' };
 
 export function parseRoute(hash: string): Route {
   const [path, query = ''] = hash.replace(/^#\/?/, '').split('?');
@@ -52,6 +53,8 @@ export function parseRoute(hash: string): Route {
       return { name: 'progress', report: parts[1] === 'report' };
     case 'phrases':
       return { name: 'phrases' };
+    case 'tutorial':
+      return { name: 'tutorial' };
     case 'games':
       return { name: 'games', game: parts[1] };
     case 'check':
@@ -79,6 +82,7 @@ export const href = {
   settings: () => '#/settings',
   voice: () => '#/voice',
   phrases: () => '#/phrases',
+  tutorial: () => '#/tutorial',
   progress: (report = false) => `#/progress${report ? '/report' : ''}`,
   games: (game?: string) => `#/games${game ? `/${encodeURIComponent(game)}` : ''}`,
   check: (opts: { resultId?: string; from?: string } = {}) =>
