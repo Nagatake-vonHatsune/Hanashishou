@@ -1,6 +1,7 @@
 // The bottom action bar: Continue, choices, speak-aloud prompts, minigames and scene end. Thumb-reachable.
 
-import { useContext } from 'preact/hooks';
+import { useContext, useEffect, useState } from 'preact/hooks';
+import { sayAll, stopAll } from '../app/say';
 import { bi, t, cl } from '../i18n';
 import { minigames } from '../minigames/registry';
 import { getProfile } from '../store';
@@ -10,6 +11,7 @@ import type { SpeakRating } from '../level';
 import { assistShows } from '../app/options';
 import { Spoiler } from './Spoiler';
 import { BilingualText } from './BilingualText';
+import { Furi } from './Furigana';
 
 export function InteractionBar({ interaction, player, onFinish, onOptions }: { interaction: I; player: Player; onFinish: () => void; onOptions: () => void }) {
   const ctx = useContext(PlayContext);
@@ -40,7 +42,7 @@ export function InteractionBar({ interaction, player, onFinish, onOptions }: { i
             const lvl = c.tags.num('lvl');
             return (
               <button key={c.index} type="button" class="choice" onClick={() => player.choose(c)} data-testid="choice">
-                <span class="choice-text">{c.text}</span>
+                <span class="choice-text"><Furi text={c.text} /></span>
                 <span class="choice-meta">
                   {tone && help.toneBeforeChoice && <span class={`tone tone-${tone}`}>{cl(`tone.${tone}`)}</span>}
                   {interaction.stretch && lvl && lvl > band && <span class="stretch-tag">⚡ {t('stretch.label')}</span>}
@@ -78,14 +80,19 @@ export function InteractionBar({ interaction, player, onFinish, onOptions }: { i
       );
     }
     case 'scene-end':
-      return interaction.last ? (
-        <button type="button" class="btn primary wide" onClick={onFinish} data-testid="finish">
-          🦁 {t('play.seeResults')}
-        </button>
-      ) : (
-        <button type="button" class="btn primary wide" onClick={() => player.nextScene()} data-testid="next-scene">
-          {t('play.nextScene')} ▶
-        </button>
+      return (
+        <div class="scene-end">
+          <ListenScene player={player} />
+          {interaction.last ? (
+            <button type="button" class="btn primary wide" onClick={() => { stopAll(); onFinish(); }} data-testid="finish">
+              🦁 {t('play.seeResults')}
+            </button>
+          ) : (
+            <button type="button" class="btn primary wide" onClick={() => { stopAll(); player.nextScene(); }} data-testid="next-scene">
+              {t('play.nextScene')} ▶
+            </button>
+          )}
+        </div>
       );
   }
 }
@@ -96,7 +103,7 @@ function SpeakAloud({ text, onRate }: { text: string; onRate: (r: SpeakRating) =
   return (
     <div class="speak">
       <div class="speak-head">🗣️ {t('speak.prompt')}</div>
-      <p class="speak-text">{text}</p>
+      <p class="speak-text"><Furi text={text} /></p>
       {canSpeak && (
         <div class="row">
           <button type="button" class="btn ghost" onClick={() => say(text)}>🔊 {t('speak.hear')}</button>
@@ -110,5 +117,29 @@ function SpeakAloud({ text, onRate }: { text: string; onRate: (r: SpeakRating) =
         <button type="button" class="btn" onClick={() => onRate('skipped')}>⏭ {t('speak.skipped')}</button>
       </div>
     </div>
+  );
+}
+
+/** Listen mode: after a scene, hear the whole conversation again, line by line (started from a tap). */
+function ListenScene({ player }: { player: Player }) {
+  const { canSpeak } = useContext(PlayContext);
+  const [at, setAt] = useState<number | null>(null);
+  useEffect(() => () => stopAll(), []);
+  if (!canSpeak) return null;
+  const lines = player.items.flatMap((i) => (i.kind === 'line' || (i.kind === 'you' && !i.guess) ? [i.text] : []));
+  if (lines.length < 2) return null;
+  if (at !== null) {
+    return (
+      <button type="button" class="btn ghost wide" data-testid="listen-stop" onClick={() => { stopAll(); setAt(null); }}>
+        ⏹ {t('listen.stop', { n: at + 1, total: lines.length })}
+      </button>
+    );
+  }
+  return (
+    <button type="button" class="btn ghost wide" data-testid="listen-scene" onClick={() => {
+      if (sayAll(lines, (i) => setAt(i), () => setAt(null))) setAt(0);
+    }}>
+      🎧 {t('listen.scene')}
+    </button>
   );
 }

@@ -187,6 +187,8 @@ for (const target of TARGETS) {
 
     vocabTotal += Object.keys(vocab).length;
     const packData: PackData = { id: packId, target, stories: {}, ladders, minigames, vocab, characters };
+    const furiganaFile = path.join(dir, 'furigana.json');
+    if (target === 'ja' && fs.existsSync(furiganaFile)) packData.furigana = JSON.parse(fs.readFileSync(furiganaFile, 'utf8'));
     const { characters: _drop, ...metaRest } = meta;
     void _drop;
     const packMeta: PackMeta = { ...metaRest, chapters: [] };

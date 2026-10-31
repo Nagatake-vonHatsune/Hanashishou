@@ -122,6 +122,32 @@ export function speak(text: string, opts: SpeakOptions = {}): boolean {
   return true;
 }
 
+/**
+ * Listen mode: queue several lines in one go. All utterances are queued inside the same tap, which iOS allows.
+ * onLine(i) fires as each line starts; onDone when the last ends or speech stops. Returns false when unavailable.
+ */
+export function speakAll(texts: string[], opts: SpeakOptions & { onLine?: (i: number) => void } = {}): boolean {
+  const lines = texts.filter((t) => t.trim());
+  if (!supported || !lines.length) return false;
+  const voice = chooseVoice(opts.voiceURI, isOnline(), opts.lang ?? 'en');
+  if (!voice) return false;
+  const synth = window.speechSynthesis;
+  synth.cancel();
+  lines.forEach((text, i) => {
+    const u = new SpeechSynthesisUtterance(text);
+    u.voice = voice;
+    u.lang = voice.lang;
+    u.rate = (opts.rate ?? 1) * (opts.slow ? SLOW_FACTOR : 1);
+    u.onstart = () => opts.onLine?.(i);
+    if (i === lines.length - 1) {
+      u.onend = () => opts.onEnd?.();
+      u.onerror = () => opts.onEnd?.();
+    }
+    synth.speak(u);
+  });
+  return true;
+}
+
 export function stopSpeaking() {
   if (supported) window.speechSynthesis.cancel();
 }

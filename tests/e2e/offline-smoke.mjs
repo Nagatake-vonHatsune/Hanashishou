@@ -350,6 +350,63 @@ try {
   if (spoke < 3) throw new Error('silent-mode check made too few choices');
   console.log(`  ✓ silent audio mode skips say-it-aloud steps (${spoke} choices made)`);
 
+  // 10b. Quality of life: Browse search, phrasebook, redo my mistakes, high contrast and furigana.
+  await page.evaluate(() => (location.hash = '#/browse'));
+  await page.getByTestId('browse-episode').first().waitFor({ timeout: 5000 });
+  const allEps = await page.getByTestId('browse-episode').count();
+  await page.getByTestId('browse-search').fill('mamak');
+  await page.waitForFunction((n) => document.querySelectorAll('[data-testid=browse-episode]').length < n, allEps, { timeout: 3000 });
+  if (!(await page.getByTestId('browse-episode').count())) throw new Error('browse search found nothing for "mamak"');
+  await page.getByTestId('browse-search').fill('zzzzqqq');
+  await page.getByTestId('browse-none').waitFor({ timeout: 3000 });
+  await page.getByTestId('browse-search').fill('');
+  await page.getByTestId('browse-status-done').click();
+  const doneEps = await page.getByTestId('browse-episode').count();
+  if (!doneEps || doneEps > allEps) throw new Error('browse "finished" filter is wrong');
+  await page.getByTestId('browse-status-all').click();
+  await shot('17-browse-filters');
+
+  await page.evaluate(() => (location.hash = '#/play/daily-life/grab_pickup'));
+  for (let i = 0; i < 20 && !(await page.getByTestId('star-phrase').count()); i++) {
+    if (!(await tryClick('[data-testid=continue]'))) await tryClick('.choice');
+    await page.waitForTimeout(50);
+  }
+  await page.getByTestId('star-phrase').first().click();
+  await page.evaluate(() => (location.hash = '#/phrases'));
+  await page.getByTestId('phrase-list').locator('li').first().waitFor({ timeout: 3000 });
+  await shot('18-phrasebook');
+  await page.evaluate(() => (location.hash = '#/games'));
+  const phraseTile = page.getByTestId('game-phrases');
+  if (await phraseTile.evaluate((el) => el.classList.contains('empty'))) throw new Error('game room: My phrases is empty after starring a line');
+  await phraseTile.click();
+  await page.locator('.sentence-builder').waitFor({ timeout: 3000 });
+  await page.evaluate(() => (location.hash = '#/games'));
+  const mistakeTile = page.getByTestId('game-mistakes');
+  if (!(await mistakeTile.evaluate((el) => el.classList.contains('empty')))) {
+    await mistakeTile.click();
+    await page.locator('[data-testid=recall-redo], .sentence-builder, .phrase-fit').first().waitFor({ timeout: 3000 });
+    await shot('19-redo-mistakes');
+  } else throw new Error('game room: no mistakes recorded after playing with first options');
+
+  await page.evaluate(() => (location.hash = '#/settings'));
+  await page.locator('[data-option=contrast] button').nth(1).click();
+  await page.waitForFunction(() => document.documentElement.dataset.contrast === 'high', null, { timeout: 3000 });
+  await shot('20-high-contrast');
+  await page.locator('[data-option=contrast] button').nth(0).click();
+  await page.locator('[data-option=targetLang] button').nth(1).click();
+  await page.locator('[data-option=furigana] button').nth(1).click();
+  await page.evaluate(() => (location.hash = '#/play/daily-life/grab_pickup'));
+  for (let i = 0; i < 20 && !(await page.locator('.chat ruby rt').count()); i++) {
+    if (!(await tryClick('[data-testid=continue]'))) await tryClick('.choice');
+    await page.waitForTimeout(50);
+  }
+  if (!(await page.locator('.chat ruby rt').count())) throw new Error('furigana not shown over Japanese kanji');
+  await shot('21-furigana');
+  await page.evaluate(() => (location.hash = '#/settings'));
+  await page.locator('[data-option=furigana] button').nth(0).click();
+  await page.locator('[data-option=targetLang] button').nth(0).click();
+  console.log('  ✓ browse search and filters, phrasebook practice, redo my mistakes, high contrast and furigana work offline');
+
   // 11. Reset progress clears saves, level history and the deck.
   await page.evaluate(() => (location.hash = '#/settings'));
   await page.getByRole('button', { name: 'Reset progress' }).click();

@@ -116,7 +116,11 @@ export interface PackData {
   ladders: Record<string, Ladder>;
   minigames: Record<string, MinigameData>;
   vocab: Record<string, VocabCard>;
+  furigana?: Furigana; // Japanese only: kanji readings for each line shown on screen
 }
+
+/** Kanji readings per displayed text: [start, end, reading] spans (UTF-16 offsets into the text). */
+export type Furigana = Record<string, [number, number, string][]>;
 
 export type Strings = Record<string, string>;
 

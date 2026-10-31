@@ -1,10 +1,12 @@
 import { createContext } from 'preact';
 import type { NotepadMode } from '../notepad';
 import type { Level4 } from '../store';
-import type { Character, ContentIndex, PackData } from '../content/types';
+import type { Character, ContentIndex, Furigana, PackData } from '../content/types';
 
 export interface PlayContextValue {
   packId: string;
+  episodeId: string;
+  sceneId: string;
   pack: PackData;
   index: ContentIndex;
   characters: Record<string, Character>;
@@ -14,6 +16,7 @@ export interface PlayContextValue {
   lineText: 'show' | 'tap';
   canSpeak: boolean;
   say: (text: string, slow?: boolean) => void;
+  furigana: Furigana | null; // readings to show over kanji, or null (off, not Japanese, or above band 2 on auto)
   pairReader?: string; // pair mode: the student who reads the other characters' lines aloud
 }
 

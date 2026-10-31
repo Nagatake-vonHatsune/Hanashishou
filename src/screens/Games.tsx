@@ -13,13 +13,18 @@ import { VocabQuiz, type QuizAnswer, type QuizItem } from '../vocab/VocabQuiz';
 import { minigames } from '../minigames/registry';
 import type { MinigameResult } from '../minigames/types';
 import type { Band, MinigameData, PackData, VocabCard } from '../content/types';
+import { phrasePuzzle, phrasesFor } from '../phrases';
+import { clearMistake, mistakesFor } from '../mistakes';
+import type { Mistake, SavedPhrase } from '../store';
+import { cl } from '../i18n';
 
 export const ROUND = 10;
 const TILE_GAMES = ['sentence_builder', 'phrase_fit'] as const;
 type TileGame = (typeof TILE_GAMES)[number];
 type GameId = QuizMode | 'mixed' | TileGame;
 
-const ICON: Record<GameId, string> = {
+const ICON: Record<GameId | 'phrases' | 'mistakes', string> = {
+  phrases: '⭐', mistakes: '🔁',
   synonym: '🟰', antonym: '↔️', best_word: '🧩', usage: '✍️', opposite: '🔄', nuance: '🎚️', mixed: '🎲', sentence_builder: '🧱', phrase_fit: '🔗',
 };
 
@@ -59,6 +64,8 @@ export function Games({ game }: { game?: string }) {
   const isQuiz = (g: string): g is QuizMode | 'mixed' => g === 'mixed' || (QUIZ_MODES as readonly string[]).includes(g);
   const count = (g: GameId) => (isQuiz(g) ? quizPool(packs, g, band, allLevels).length : tilePool(packs, g).length);
 
+  if (game === 'phrases') return <PhraseRun packs={packs} />;
+  if (game === 'mistakes') return <MistakeRun packs={packs} />;
   if (game && (isQuiz(game) || (TILE_GAMES as readonly string[]).includes(game))) {
     return isQuiz(game) ? (
       <QuizRun key={`${game}-${allLevels}`} mode={game} packs={packs} band={band} allLevels={allLevels} />
@@ -80,6 +87,7 @@ export function Games({ game }: { game?: string }) {
         <button type="button" class={`chip${allLevels ? ' on' : ''}`} aria-pressed={allLevels} onClick={() => setAllLevels(true)}>{t('games.allLevels')}</button>
       </div>
       <div class="game-grid">
+        <PersonalTiles />
         {games.map((g) => {
           const n = count(g);
           const tile = !isQuiz(g);
@@ -174,6 +182,170 @@ function TileRun({ type, packs }: { type: TileGame; packs: PackData[] }) {
           />
         </>
       )}
+    </div>
+  );
+}
+
+/** "Redo my mistakes" and "My phrases": the student's own practice, shown first when there is something in them. */
+function PersonalTiles() {
+  const profile = useProfile();
+  const target = profile.settings.targetLang;
+  const mistakes = mistakesFor(target, profile.mistakes).length;
+  const phrases = phrasesFor(target, profile.phrases).filter((p) => phrasePuzzle(p)).length;
+  return (
+    <>
+      <a class={`game-tile personal${mistakes ? '' : ' empty'}`} href={mistakes ? href.games('mistakes') : undefined} aria-disabled={!mistakes} data-testid="game-mistakes">
+        <span class="game-icon" aria-hidden="true">{ICON.mistakes}</span>
+        <strong>{t('games.mistakes')}</strong>
+        <span class="muted small">{mistakes ? t('games.mistakes.hint') : t('games.mistakes.none')}</span>
+        <span class="muted small">{t('games.available', { n: mistakes })}</span>
+      </a>
+      <a class={`game-tile personal${phrases ? '' : ' empty'}`} href={phrases ? href.games('phrases') : href.phrases()} data-testid="game-phrases">
+        <span class="game-icon" aria-hidden="true">{ICON.phrases}</span>
+        <strong>{t('games.phrases')}</strong>
+        <span class="muted small">{phrases ? t('games.phrases.hint') : t('games.phrases.none')}</span>
+        <span class="muted small">{t('games.available', { n: phrases })}</span>
+      </a>
+    </>
+  );
+}
+
+const PER_ROUND = 5;
+
+/** Saved phrases rebuilt word by word, alternating from the front and from the back. */
+function PhraseRun({ packs }: { packs: PackData[] }) {
+  const profile = useProfile();
+  const target = profile.settings.targetLang;
+  const pool = useMemo(() => shuffled(phrasesFor(target).filter((p) => phrasePuzzle(p))), [target]);
+  const [i, setI] = useState(0);
+  const [inRound, setInRound] = useState<MinigameResult[]>([]);
+  const Game = minigames.sentence_builder.component;
+  if (!pool.length) return <EmptyRound title={`${ICON.phrases} ${t('games.phrases')}`} text={t('games.phrases.none')} />;
+  const perRound = Math.min(PER_ROUND, pool.length);
+  const phrase: SavedPhrase = pool[i % pool.length];
+  const pack = packs.find((p) => p.id === phrase.packId) ?? packs[0];
+  return (
+    <div class="screen games">
+      <Header title={`${ICON.phrases} ${t('games.phrases')}`} />
+      {inRound.length >= perRound ? (
+        <Score right={inRound.filter((r) => r.mistakes.length === 0).length} total={inRound.length} onAgain={() => setInRound([])} />
+      ) : (
+        <>
+          <p class="muted small">{t('games.progress', { n: inRound.length + 1, total: perRound })} · {cl(`episode.${phrase.episodeId}.title`, phrase.packId)}</p>
+          <Game
+            key={`${phrase.text}-${i}`}
+            data={phrasePuzzle(phrase, i % 2 === 1)!}
+            hint={{ en: t('games.phrases.build'), lang: 'en', placeholder: false }}
+            onDone={(r: MinigameResult) => {
+              setInRound([...inRound, r]);
+              setI(i + 1);
+            }}
+            say={(text: string, slow?: boolean) => say(text, slow)}
+            pack={pack}
+            supportLang={profile.settings.supportLang}
+          />
+        </>
+      )}
+    </div>
+  );
+}
+
+/** Missed recall questions and minigames, oldest first. A clean answer clears the mistake. */
+function MistakeRun({ packs }: { packs: PackData[] }) {
+  const profile = useProfile();
+  const target = profile.settings.targetLang;
+  const [round] = useState(() => mistakesFor(target).filter((m) => m.kind === 'recall' || packs.find((p) => p.id === m.packId)?.minigames[m.gameId]).slice(0, PER_ROUND));
+  const [i, setI] = useState(0);
+  const [right, setRight] = useState(0);
+  if (!round.length) return <EmptyRound title={`${ICON.mistakes} ${t('games.mistakes')}`} text={t('games.mistakes.none')} />;
+  const done = i >= round.length;
+  const m = round[Math.min(i, round.length - 1)];
+  const next = (clean: boolean) => {
+    if (clean) {
+      clearMistake(m.id);
+      setRight(right + 1);
+    }
+    setI(i + 1);
+  };
+  return (
+    <div class="screen games">
+      <Header title={`${ICON.mistakes} ${t('games.mistakes')}`} />
+      {done ? (
+        <div class="card game-score" data-testid="game-score">
+          <p class="big">{t('games.score', { right, total: round.length })}</p>
+          <p class="muted small">{t('games.mistakes.left', { n: mistakesFor(target, profile.mistakes).length })}</p>
+          <a class="btn" href={href.games()}>{t('games.other')}</a>
+        </div>
+      ) : (
+        <>
+          <p class="muted small">{t('games.progress', { n: i + 1, total: round.length })} · {cl(`episode.${m.episodeId}.title`, m.packId)}</p>
+          {m.kind === 'recall' ? (
+            <RecallRedo key={m.id} m={m} onDone={next} />
+          ) : (
+            <GameRedo key={m.id} m={m} packs={packs} onDone={next} />
+          )}
+        </>
+      )}
+    </div>
+  );
+}
+
+function RecallRedo({ m, onDone }: { m: Extract<Mistake, { kind: 'recall' }>; onDone: (clean: boolean) => void }) {
+  const profile = useProfile();
+  const order = useMemo(() => shuffled(m.options.map((text, i) => ({ text, i }))), [m.id]);
+  const [picked, setPicked] = useState<number | null>(null);
+  const why = bi(`note.${m.label}.why`, profile.settings.supportLang, m.packId);
+  return (
+    <div class="card recall-redo" data-testid="recall-redo">
+      <p class="quiz-prompt" lang={m.target}>{m.prompt}</p>
+      <div class="quiz-options" lang={m.target}>
+        {order.map((o) => (
+          <button
+            key={o.i}
+            type="button"
+            class={`quiz-option${picked !== null && o.i === m.answer ? ' right' : ''}${picked === o.i && o.i !== m.answer ? ' wrong' : ''}`}
+            disabled={picked !== null}
+            data-testid="recall-redo-option"
+            onClick={() => setPicked(o.i)}
+          >
+            {o.text}
+          </button>
+        ))}
+      </div>
+      {picked !== null && (
+        <>
+          <p>{picked === m.answer ? `✓ ${t('recall.right')}` : `✗ ${t('recall.wrong')}`}</p>
+          <p class="muted small">{why.en}{why.support ? ` · ${why.support}` : ''}</p>
+          <button type="button" class="btn primary" data-testid="redo-next" onClick={() => onDone(picked === m.answer)}>{t('games.next')}</button>
+        </>
+      )}
+    </div>
+  );
+}
+
+function GameRedo({ m, packs, onDone }: { m: Extract<Mistake, { kind: 'game' }>; packs: PackData[]; onDone: (clean: boolean) => void }) {
+  const profile = useProfile();
+  const pack = packs.find((p) => p.id === m.packId)!;
+  const data = pack.minigames[m.gameId];
+  const Game = minigames[data.type].component;
+  return (
+    <Game
+      data={data}
+      hint={bi(`game.${m.gameId}.hint`, profile.settings.supportLang, m.packId)}
+      onDone={(r: MinigameResult) => onDone(r.mistakes.length === 0)}
+      say={(text: string, slow?: boolean) => say(text, slow)}
+      pack={pack}
+      supportLang={profile.settings.supportLang}
+    />
+  );
+}
+
+function EmptyRound({ title, text }: { title: string; text: string }) {
+  return (
+    <div class="screen games">
+      <Header title={title} />
+      <p class="card muted">{text}</p>
+      <a class="btn" href={href.games()}>{t('games.other')}</a>
     </div>
   );
 }

@@ -34,6 +34,8 @@ export interface Settings {
   timer: Level4; // 0 = off; see TIMER_SECONDS
   assist: Level4; // 0 full help, 1 spoilers, 2 partial, 3 none
   lineText: 'show' | 'tap'; // 'tap' hides each line's text until tapped (listen first)
+  contrast: 'normal' | 'high'; // high: black/white colours, solid borders, underlined links
+  furigana: 'auto' | 'on' | 'off'; // Japanese readings over kanji; auto = at bands 1-2
 }
 
 export interface SceneProgress {
@@ -62,6 +64,25 @@ export interface VocabEntry {
   srs: SrsState;
 }
 
+/** A line the student starred to keep (the phrasebook). Key: phraseKey(target, text). */
+export interface SavedPhrase {
+  target: TargetLang;
+  text: string;
+  speaker?: string; // who said it; absent for the student's own lines
+  mine: boolean; // the student's own (chosen) line
+  packId: string;
+  episodeId: string;
+  sceneId: string;
+  savedAt: number;
+}
+
+/** Something to try again in "Redo my mistakes": a missed recall question or a minigame with mistakes. */
+export type Mistake =
+  | { id: string; kind: 'recall'; target: TargetLang; packId: string; episodeId: string; sceneId: string; label: string; prompt: string; options: string[]; answer: number; at: number }
+  | { id: string; kind: 'game'; target: TargetLang; packId: string; episodeId: string; gameId: string; at: number };
+
+export const MAX_MISTAKES = 40;
+
 /** One Level Check result (see src/levelcheck). Levels are CEFR indexes: -1 below A1, 0 = A1 ... 4 = C1. */
 export interface LevelCheckRecord {
   id: string;
@@ -85,6 +106,8 @@ export interface Profile {
   vocabStats: Record<string, { right: number; total: number }>; // per quiz mode, for Mixed weighting
   levelChecks: LevelCheckRecord[];
   memory: Partial<Record<TargetLang, Record<string, string>>>; // #remember facts from finished conversations
+  phrases: Record<string, SavedPhrase>;
+  mistakes: Mistake[];
 }
 
 export const defaultSettings: Settings = {
@@ -103,6 +126,8 @@ export const defaultSettings: Settings = {
   timer: 0,
   assist: 0,
   lineText: 'show',
+  contrast: 'normal',
+  furigana: 'auto',
 };
 
 const fresh = (): Profile => ({
@@ -116,9 +141,11 @@ const fresh = (): Profile => ({
   vocabStats: {},
   levelChecks: [],
   memory: {},
+  phrases: {},
+  mistakes: [],
 });
 
-const SECTIONS = ['settings', 'levels', 'scenes', 'save', 'history', 'vocab', 'vocabStats', 'levelChecks', 'memory'] as const;
+const SECTIONS = ['settings', 'levels', 'scenes', 'save', 'history', 'vocab', 'vocabStats', 'levelChecks', 'memory', 'phrases', 'mistakes'] as const;
 type Section = (typeof SECTIONS)[number] | 'level';
 
 const db = typeof indexedDB !== 'undefined' ? createStore('hanashishou', 'profile') : null;
@@ -131,6 +158,7 @@ export const currentTarget = (): TargetLang => profile.settings.targetLang ?? 'e
 export const sceneKey = (packId: string, episodeId: string, sceneId: string, target: TargetLang = currentTarget()) =>
   `${prefix(target)}${packId}/${episodeId}/${sceneId}`;
 export const deckKey = (word: string, target: TargetLang = currentTarget()) => `${prefix(target)}${word}`;
+export const phraseKey = (target: TargetLang, text: string) => `${target}:${text}`;
 export const entryTarget = (e: { target?: TargetLang }): TargetLang => e.target ?? 'en';
 
 /** The level for the language being learnt. */
@@ -211,6 +239,8 @@ export async function importBackup(b: Backup): Promise<void> {
   if (!merged.levels) merged.levels = {};
   if (!merged.levelChecks) merged.levelChecks = [];
   if (!merged.memory) merged.memory = {};
+  if (!merged.phrases) merged.phrases = {};
+  if (!merged.mistakes) merged.mistakes = [];
   if (db) {
     await clear(db);
     await Promise.all(SECTIONS.map((s) => set(s, (merged as unknown as Record<string, unknown>)[s], db)));

@@ -84,6 +84,9 @@ export function Home() {
         <a class="btn wide" href={href.vocab()} data-testid="home-vocab">
           🃏 {t('home.vocab')} <span class="sub">{t('home.vocab.count', { n: deckSize, due: dueToday(myDeck) })}</span>
         </a>
+        <a class="btn wide" href={href.phrases()} data-testid="home-phrases">
+          ⭐ {t('phrases.title')} <span class="sub">{t('phrases.home.sub', { n: Object.values(profile.phrases ?? {}).filter((p) => p.target === profile.settings.targetLang).length })}</span>
+        </a>
         <a class="btn wide" href={href.frameworks()} data-testid="home-frameworks">🧩 {t('home.frameworks')}</a>
         <a class="btn wide" href={href.progress()} data-testid="home-progress">📊 {t('prog.title')}</a>
         <a class="btn wide" href={href.level()}>📈 {t('home.level')} <span class="sub">{cl(`band.${profile.level.band}`)}</span></a>

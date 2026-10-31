@@ -16,6 +16,7 @@ import type { Band, BuyTimePhrase, ContentIndex, EpisodeMeta, PackData } from '.
 import { pickBuyTime, shouldOffer } from './buytime';
 import type { MinigameResult } from '../minigames/types';
 import type { FeedbackLine } from '../feedback';
+import { clearGame, clearRecall, missGame, missRecall } from '../mistakes';
 
 export type Item =
   | { id: string; kind: 'line'; speaker: string; text: string; explain?: string; notes: NoteTag[]; loop: boolean; recall?: RecallCheck }
@@ -66,6 +67,7 @@ export class Player {
   private queue: InkLine[] = [];
   private choices: InkChoice[] = [];
   private lastTags = new TagSet();
+  private lastText = ''; // text of the last revealed line (the recall question, for Redo my mistakes)
   private prediction?: Prediction;
   private afterBlocking?: () => void;
   private late = false; // the conversation timer ran out before the student answered
@@ -146,6 +148,12 @@ export class Player {
       this.signal({ kind: 'recall', value: correct ? 1 : 0 });
       const label = this.lastTags.get('recall') ?? '';
       this.items.push({ id: uid(), kind: 'recall-result', correct, label });
+      const where = { target: currentTarget(), packId: this.o.packId, episodeId: this.o.episode.id, sceneId: this.scene.id, label };
+      if (correct) clearRecall(where.target, where.packId, where.sceneId, label);
+      else {
+        const options = this.interaction.choices.map((c) => c.text);
+        missRecall({ ...where, prompt: this.lastText, options, answer: this.interaction.choices.findIndex((c) => c.tags.has('correct')) });
+      }
     } else if (lvl) {
       this.signal({ kind: 'choice', value: Math.max(0, choiceValue(lvl, band) - (late ? Player.LATE_PENALTY : 0)), lvl, stretch });
       this.session.picks.push({ sceneId: this.scene.id, text: choice.text, ladder: choice.tags.get('ladder'), lvl, tone: choice.tags.get('tone'), stretch });
@@ -185,6 +193,9 @@ export class Player {
   finishGame(result: MinigameResult) {
     if (this.interaction.kind !== 'game') return;
     this.signal({ kind: 'minigame', value: result.score });
+    const gameId = this.interaction.gameId;
+    if (result.mistakes.length) missGame({ target: currentTarget(), packId: this.o.packId, episodeId: this.o.episode.id, gameId });
+    else clearGame(currentTarget(), this.o.packId, gameId);
     this.items.push({ id: uid(), kind: 'game-result', score: result.score, mistakes: result.mistakes.length });
     this.unblock();
   }
@@ -327,6 +338,7 @@ export class Player {
   private reveal(line: InkLine) {
     const t = line.tags;
     this.lastTags = t;
+    if (line.text) this.lastText = line.text;
     for (const w of t.all('vocab')) addToDeck(w, this.o.packId, line.text || undefined);
     const remember = t.all('remember').map(parseNote).filter((n): n is NoteTag => !!n);
     if (remember.length) {

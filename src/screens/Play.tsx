@@ -22,7 +22,7 @@ export function Play({ route }: { route: PlayRoute }) {
   const profile = useProfile();
   useVoices();
   const [player, setPlayer] = useState<Player | null>(null);
-  const [ctxBase, setCtxBase] = useState<Omit<PlayContextValue, 'supportLang' | 'notepad' | 'assist' | 'lineText' | 'canSpeak' | 'say'> | null>(null);
+  const [ctxBase, setCtxBase] = useState<Omit<PlayContextValue, 'episodeId' | 'sceneId' | 'furigana' | 'supportLang' | 'notepad' | 'assist' | 'lineText' | 'canSpeak' | 'say'> | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [, setTick] = useState(0);
   const [notesOpen, setNotesOpen] = useState(false);
@@ -82,12 +82,13 @@ export function Play({ route }: { route: PlayRoute }) {
   const { settings } = profile;
   const canSpeak = !!currentVoice();
   const sceneIdx = player?.sceneIndex ?? 0;
+  const showFurigana = settings.targetLang === 'ja' && (settings.furigana === 'on' || (settings.furigana !== 'off' && profile.level.band <= 2));
   const ctx = useMemo<PlayContextValue | null>(
     () =>
       ctxBase
-        ? { ...ctxBase, supportLang: settings.supportLang, notepad: settings.notepad, assist: settings.assist, lineText: settings.lineText, canSpeak, say, pairReader: pairNames(pair, sceneIdx)?.reader }
+        ? { ...ctxBase, episodeId: route.episodeId, sceneId: player?.scene.id ?? '', furigana: showFurigana ? (ctxBase.pack.furigana ?? null) : null, supportLang: settings.supportLang, notepad: settings.notepad, assist: settings.assist, lineText: settings.lineText, canSpeak, say, pairReader: pairNames(pair, sceneIdx)?.reader }
         : null,
-    [ctxBase, settings.supportLang, settings.notepad, settings.assist, settings.lineText, canSpeak, pair, sceneIdx],
+    [ctxBase, settings.supportLang, settings.notepad, settings.assist, settings.lineText, canSpeak, pair, sceneIdx, showFurigana],
   );
 
   // Conversation timer: while a reply or a speak-aloud prompt waits, count down; on expiry the other person nudges.
@@ -206,7 +207,7 @@ export function Play({ route }: { route: PlayRoute }) {
                 <strong>⚙️ {t('play.options')}</strong>
                 <button type="button" class="icon-btn" aria-label={t('common.close')} onClick={() => setOptionsOpen(false)} data-testid="options-close">✕</button>
               </div>
-              <OptionRows rows={['audio', 'timer', 'assist', 'notepad', 'lineText', 'autoRead', 'textSize']} compact />
+              <OptionRows rows={['audio', 'timer', 'assist', 'notepad', 'lineText', 'autoRead', 'textSize', 'contrast', ...(settings.targetLang === 'ja' ? (['furigana'] as const) : [])]} compact />
               <button type="button" class="btn ghost wide" data-testid="play-feedback" onClick={() => { setOptionsOpen(false); setFeedbackOpen(true); }}>
                 💬 {t('fb.scene')}
               </button>

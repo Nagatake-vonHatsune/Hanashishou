@@ -122,3 +122,40 @@ describe('ui strings', () => {
     expect(t.all('note')).toEqual(['pickup=Gate B']);
   });
 });
+
+describe('furigana', () => {
+  it('has readings for every Japanese line and choice that contains kanji', () => {
+    const KANJI = /\p{Script=Han}/u;
+    const missing = new Set<string>();
+    for (const { target, p, data } of allPacks()) {
+      if (target !== 'ja') continue;
+      const map = data.furigana ?? {};
+      for (const ep of p.chapters.flatMap((c) => c.episodes)) {
+        const json = data.stories[ep.story][target];
+        for (const scene of ep.scenes) {
+          for (const band of [1, 2, 3, 4] as Band[]) {
+            const r = new StoryRunner(json);
+            r.startScene(scene.id, band);
+            const seen = new Set<string>();
+            const explore = (step: StepResult, depth: number): void => {
+              for (const l of step.lines) if (KANJI.test(l.text) && !map[l.text]) missing.add(`${p.id}/${ep.story}: ${l.text}`);
+              if (step.ended || depth > 12) return;
+              const saved = r.saveState();
+              for (const c of step.choices) {
+                if (KANJI.test(c.text) && !map[c.text]) missing.add(`${p.id}/${ep.story}: [${c.text}]`);
+                const key = `${depth}:${c.text}`;
+                if (seen.has(key)) continue;
+                seen.add(key);
+                r.loadState(saved);
+                r.choose(c.index);
+                explore(r.step(), depth + 1);
+              }
+            };
+            explore(r.step(), 0);
+          }
+        }
+      }
+    }
+    expect([...missing].slice(0, 20), `run: node scripts/furigana.mjs (${missing.size} missing)`).toEqual([]);
+  });
+});

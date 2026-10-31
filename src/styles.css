@@ -294,7 +294,14 @@ select { min-height: 44px; border-radius: 10px; border: 1px solid var(--line); b
 
 /* ---------- browse / level ---------- */
 .setting h2 { margin-top: 6px; }
-.chapter h3 { margin: 12px 0 6px; color: var(--muted); }
+.chapter h3 { margin: 12px 0 6px; color: var(--muted); display: inline; }
+.chapter > summary { cursor: pointer; padding: 6px 0; list-style-position: inside; }
+.chapter > summary::marker { color: var(--muted); }
+.chapter[open] > summary { margin-bottom: 6px; }
+.browse-filters { position: sticky; top: 0; z-index: 2; background: var(--bg); padding: 8px 0; display: flex; flex-direction: column; gap: 8px; border-bottom: 1px solid var(--line); }
+.browse-search { width: 100%; font: inherit; min-height: 44px; padding: 8px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--text); }
+.browse-filters select { font: inherit; min-height: 40px; padding: 6px 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--text); flex: 1; min-width: 0; }
+.browse-filters .link-btn { margin-left: 8px; }
 .episode { display: flex; flex-direction: column; gap: 8px; }
 .episode-link { text-decoration: none; display: block; }
 .progress-mark { float: right; font-weight: 700; color: var(--muted); }
@@ -489,3 +496,33 @@ table.compare th, table.compare td { text-align: left; padding: 6px 4px; border-
 .pair-tag { margin-left: 8px; font-size: 0.75rem; color: var(--accent-2); }
 .pair-link { float: right; margin: 4px 0 0 8px; text-decoration: none; }
 .pair-steps { padding-left: 1.2rem; }
+
+/* ---------- phrasebook and personal practice ---------- */
+.icon-btn.star { color: var(--muted); }
+.icon-btn.star.on { color: var(--accent); }
+.phrase-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.phrase-text { font-weight: 700; font-size: 1.05rem; margin: 0 0 4px; }
+.phrase .row { gap: 6px; flex-wrap: wrap; align-items: center; }
+.game-tile.personal { border-style: dashed; }
+.recall-redo { display: flex; flex-direction: column; gap: 10px; }
+.scene-end { display: flex; flex-direction: column; gap: 8px; width: 100%; }
+
+/* ---------- high contrast (Settings → Display); overrides every theme, light and dark ---------- */
+:root[data-contrast='high'] {
+  --bg: #ffffff; --surface: #ffffff; --surface-2: #ececec; --text: #000000; --muted: #1f1f1f; --line: #000000;
+  --accent: #0033b3; --accent-ink: #ffffff; --accent-soft: #dce4ff; --accent-2: #a3001b; --accent-3: #0033b3;
+  --me: #00315c; --me-ink: #ffffff; --them: #ffffff; --mark: #ffee00; --good: #005c1f; --miss: #a3001b; --shadow: none;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-contrast='high'] {
+    --bg: #000000; --surface: #000000; --surface-2: #1c1c1c; --text: #ffffff; --muted: #e6e6e6; --line: #ffffff;
+    --accent: #ffd400; --accent-ink: #000000; --accent-soft: #3a3000; --accent-2: #ff8fa3; --accent-3: #8fc1ff;
+    --me: #003a66; --me-ink: #ffffff; --them: #000000; --mark: #7a5c00; --good: #7dff9e; --miss: #ff8f8f;
+  }
+}
+:root[data-contrast='high'] a { text-decoration: underline; }
+:root[data-contrast='high'] .btn, :root[data-contrast='high'] .card, :root[data-contrast='high'] .bubble,
+:root[data-contrast='high'] .chip, :root[data-contrast='high'] .tile, :root[data-contrast='high'] .game-tile { border-width: 2px; border-style: solid; border-color: var(--line); }
+:root[data-contrast='high'] .muted { color: var(--muted); opacity: 1; }
+:root[data-contrast='high'] :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+ruby rt { font-size: 0.55em; font-weight: 400; color: var(--muted); } ruby { ruby-align: center; }

@@ -26,7 +26,7 @@ export const assistShows = (level: Level4) => ({
   laddersOpen: level <= 1,
 }) as const;
 
-export type OptionKey = 'audio' | 'targetLang' | 'timer' | 'assist' | 'notepad' | 'lineText' | 'autoRead' | 'textSize' | 'theme' | 'uiLang' | 'supportLang';
+export type OptionKey = 'audio' | 'targetLang' | 'timer' | 'assist' | 'notepad' | 'lineText' | 'autoRead' | 'textSize' | 'theme' | 'uiLang' | 'supportLang' | 'contrast' | 'furigana';
 
 export const OPTION_VALUES: { [K in OptionKey]: Settings[K][] } = {
   audio: ['on', 'noSpeak', 'noListen', 'silent'],
@@ -40,4 +40,6 @@ export const OPTION_VALUES: { [K in OptionKey]: Settings[K][] } = {
   theme: ['lion', 'flame', 'neon', 'teal'],
   uiLang: ['en', 'ja', 'ms'],
   supportLang: ['en', 'ja', 'ms'],
+  contrast: ['normal', 'high'],
+  furigana: ['auto', 'on', 'off'],
 };

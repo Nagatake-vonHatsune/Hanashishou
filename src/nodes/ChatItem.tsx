@@ -10,6 +10,8 @@ import { PatternCard } from './PatternCard';
 import { SpeechControls } from './SpeechControls';
 import { PlayContext } from './context';
 import { Spoiler } from './Spoiler';
+import { StarPhrase } from './StarPhrase';
+import { Furi } from './Furigana';
 import { assistShows } from '../app/options';
 import type { Item } from '../app/player';
 import type { RecallCheck } from '../notepad';
@@ -41,6 +43,7 @@ export function ChatItem({ item, onNotepadCheck }: { item: Item; onNotepadCheck:
                 text
               )}
               <SpeechControls text={item.text} />
+              <StarPhrase text={item.text} speaker={item.speaker} mine={false} />
             </div>
             {item.recall && <RecallFeedback check={item.recall} />}
             {item.explain && help.explainers && <Explainer k={item.explain} />}
@@ -51,7 +54,7 @@ export function ChatItem({ item, onNotepadCheck }: { item: Item; onNotepadCheck:
     case 'narration':
       return (
         <div class="narration">
-          <p>{item.text}</p>
+          <p><Furi text={item.text} /></p>
           {item.explain && help.explainers && <Explainer k={item.explain} />}
         </div>
       );
@@ -91,8 +94,9 @@ export function ChatItem({ item, onNotepadCheck }: { item: Item; onNotepadCheck:
               {item.late && <span class="late-tag">⏱ {t('timer.late')}</span>}
             </div>
             <div class="bubble">
-              {item.text}
+              <Furi text={item.text} />
               {item.rating && <span class="rating" title={t(`speak.${item.rating}`)}>{RATING_ICON[item.rating]}</span>}
+              {!item.guess && <StarPhrase text={item.text} mine />}
             </div>
           </div>
         </div>
@@ -125,9 +129,15 @@ export function ChatItem({ item, onNotepadCheck }: { item: Item; onNotepadCheck:
 }
 
 function LineText({ text, values }: { text: string; values: string[] }) {
+  let at = 0;
   return (
     <span class="line-text">
-      {highlight(text, values).map((s, i) => (s.mark ? <mark key={i}>{s.text}</mark> : s.text))}
+      {highlight(text, values).map((s, i) => {
+        const start = at;
+        at += s.text.length;
+        const inner = <Furi text={s.text} start={start} full={text} />;
+        return s.mark ? <mark key={i}>{inner}</mark> : <span key={i}>{inner}</span>;
+      })}
     </span>
   );
 }

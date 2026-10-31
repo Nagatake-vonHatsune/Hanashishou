@@ -116,6 +116,26 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `home.newLanguage` | New to {language}? Find your level | {language}は初めて？レベルをチェックしよう | First time with {language}? Let's check your level | Baru dalam {language}? Cari tahap anda |
 | `home.newLanguage.sub` | Your level is kept separately for each language | レベルは言語ごとに別々に記録されます | Levels are recorded separately for each language | Tahap anda disimpan berasingan untuk setiap bahasa |
 | `games.title` | Game room | ゲームルーム | Game room | Bilik permainan |
+| `phrase.save` | Save to my phrasebook | フレーズ帳に保存 | Save to phrase notebook | Simpan dalam buku frasa saya |
+| `phrase.unsave` | Remove from my phrasebook | フレーズ帳から外す | Remove from phrase notebook | Buang dari buku frasa saya |
+| `phrases.title` | My phrasebook | フレーズ帳 | Phrase notebook | Buku frasa saya |
+| `phrases.home.sub` | {n} saved | {n}件保存 | {n} saved | {n} disimpan |
+| `phrases.intro` | Tap ☆ next to any line in a conversation to keep it here. Listen to it, or practise it by building it word by word. | 会話の中で、行の横の☆をタップすると、ここに保存されます。聞いたり、言葉を並べて練習したりできます。 | Tap ☆ beside a line in a conversation and it is saved here. You can listen, or practise by arranging the words. | Ketik ☆ di sebelah mana-mana ayat dalam perbualan untuk simpan di sini. Dengar, atau latih dengan membina ayat satu demi satu perkataan. |
+| `phrases.empty` | Nothing saved yet. In a conversation, tap ☆ on a line you want to remember. | まだ何も保存されていません。会話の中で、覚えたい行の☆をタップしましょう。 | Nothing saved yet. In a conversation, tap ☆ on a line you want to remember. | Belum ada yang disimpan. Dalam perbualan, ketik ☆ pada ayat yang anda mahu ingat. |
+| `phrases.search` | Search my phrases | フレーズを検索 | Search phrases | Cari frasa saya |
+| `phrases.practise` | Practise {n} phrases | {n}個のフレーズを練習 | Practise {n} phrases | Latih {n} frasa |
+| `phrases.mine` | You said | あなたの言葉 | Your words | Anda kata |
+| `phrases.open` | Play the scene | 場面をプレイ | Play the scene | Main babak ini |
+| `phrases.remove` | Remove | 外す | Remove | Buang |
+| `games.phrases` | My phrases | わたしのフレーズ | My phrases | Frasa saya |
+| `games.phrases.hint` | Rebuild lines you saved, word by word. | 保存した行を、言葉を並べて組み立て直します。 | Rebuild saved lines by arranging the words. | Bina semula ayat yang anda simpan, satu demi satu perkataan. |
+| `games.phrases.none` | Save lines with ☆ during a conversation to practise them here. | 会話中に☆で行を保存すると、ここで練習できます。 | Save lines with ☆ during a conversation to practise here. | Simpan ayat dengan ☆ semasa perbualan untuk berlatih di sini. |
+| `games.phrases.build` | Put the words in order. | 言葉を正しい順番に並べましょう。 | Put the words in order. | Susun perkataan mengikut urutan. |
+| `games.mistakes` | Redo my mistakes | まちがえた問題 | Questions I got wrong | Ulang kesilapan saya |
+| `games.mistakes.hint` | Try again the notes you missed and the games you slipped on. | まちがえたメモの問題や、ミスしたゲームにもう一度挑戦します。 | Try again the note questions you missed and the games you slipped on. | Cuba semula soalan nota yang salah dan permainan yang tersilap. |
+| `games.mistakes.none` | No mistakes waiting. Well done! | やり直す問題はありません。よくできました！ | No questions to redo. Well done! | Tiada kesilapan menunggu. Syabas! |
+| `games.mistakes.left` | {n} left to redo | 残り{n}問 | {n} left | {n} lagi untuk diulang |
+| `games.next` | Next | 次へ | Next | Seterusnya |
 | `games.home.sub` | Play one game type as much as you like | 好きなゲームを好きなだけ | Play your favourite game as much as you like | Main satu jenis permainan sepuas hati |
 | `games.intro` | Pick a game and play rounds of it. Words come from every scene in {language}, not just the ones you have met. | ゲームを選んで、何回でも遊べます。単語は、まだ出会っていないものも含め、{language}のすべてのシーンから出題されます。 | Choose a game and play as many rounds as you like. Words come from all {language} scenes, including ones you have not met yet. | Pilih satu permainan dan main berulang kali. Perkataan datang daripada semua babak {language}, bukan hanya yang anda sudah jumpa. |
 | `games.myLevel` | Near my level | 自分のレベル付近 | Around my level | Dekat tahap saya |
@@ -184,6 +204,20 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `home.level` | My Level | マイレベル |  | Tahap Saya |
 | `home.settings` | Settings | 設定 |  | Tetapan |
 | `browse.minutes` | {n} min | {n}分 |  | {n} min |
+| `browse.search` | Search conversations | 会話を検索 | Search conversations | Cari perbualan |
+| `browse.search.ph` | Search: café, deadline, Jinx… | 検索：カフェ、締め切り、ジンクス… | Search: café, deadline, Jinx… | Cari: kafe, deadline, Jinx… |
+| `browse.status` | Progress | 進み具合 | Progress | Kemajuan |
+| `browse.status.all` | All | すべて | All | Semua |
+| `browse.status.new` | Not played | まだ | Not yet | Belum main |
+| `browse.status.started` | In progress | 途中 | Partway | Sedang main |
+| `browse.status.done` | Finished | 終わった | Finished | Selesai |
+| `browse.setting` | Setting | 場面 | Setting | Latar |
+| `browse.setting.all` | All settings | すべての場面 | All settings | Semua latar |
+| `browse.skill` | Skill | スキル | Skill | Kemahiran |
+| `browse.skill.all` | All skills | すべてのスキル | All skills | Semua kemahiran |
+| `browse.count` | {n} of {total} conversations | {total}件中 {n}件 | {n} of {total} | {n} daripada {total} perbualan |
+| `browse.clear` | Clear filters | 条件をクリア | Clear conditions | Kosongkan penapis |
+| `browse.none` | Nothing matches. Try fewer words or clear the filters. | 見つかりませんでした。言葉を減らすか、条件をクリアしてみてください。 | Nothing found. Try fewer words or clear the conditions. | Tiada yang sepadan. Cuba kurangkan perkataan atau kosongkan penapis. |
 | `play.start` | Start scene | シーン開始 |  | Mula babak |
 | `play.sceneOf` | Scene {n} of {total} | シーン {n}/{total} |  | Babak {n} daripada {total} |
 | `play.nextScene` | Next scene | 次のシーン |  | Babak seterusnya |
@@ -491,6 +525,17 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `opt.autoRead.false` | Off | オフ |  | Tutup |
 | `opt.autoRead.hint` | Character lines are read aloud when they appear. | 登場人物のセリフが表示されると読み上げます。 |  | Dialog watak dibacakan apabila ia muncul. |
 | `opt.textSize` | Text size | 文字の大きさ |  | Saiz teks |
+| `opt.contrast` | Contrast | コントラスト | Contrast | Kontras |
+| `opt.contrast.normal` | Normal | ふつう | Normal | Biasa |
+| `opt.contrast.high` | High | 高い | High | Tinggi |
+| `opt.contrast.hint.high` | Black and white colours, solid borders and underlined links. Easier to read in bright light or with low vision. | 白黒の配色、はっきりした枠線、下線つきのリンク。明るい場所や、見えにくい方にも読みやすくなります。 | Black-and-white colours, clear borders, underlined links. Easier to read in bright places or for people who find it hard to see. | Warna hitam putih, sempadan tebal dan pautan bergaris. Lebih mudah dibaca dalam cahaya terang atau jika penglihatan kurang jelas. |
+| `opt.furigana` | Furigana (readings over kanji) | ふりがな | Furigana | Furigana (bacaan atas kanji) |
+| `opt.furigana.auto` | Bands 1–2 | レベル1〜2 | Levels 1–2 | Tahap 1–2 |
+| `opt.furigana.on` | Always | いつも | Always | Sentiasa |
+| `opt.furigana.off` | Off | なし | None | Tutup |
+| `opt.furigana.hint` | Small hiragana over kanji, so you can read new words. Readings were added by a tool and are being checked. | 漢字の上に小さいひらがなを表示します。読みはツールで付けたもので、確認中です。 | Shows small hiragana above kanji. The readings were added by a tool and are being checked. | Hiragana kecil di atas kanji, supaya anda boleh baca perkataan baharu. Bacaan ditambah oleh alat dan sedang disemak. |
+| `listen.scene` | Listen to this scene | この場面を聞く | Listen to this scene | Dengar babak ini |
+| `listen.stop` | Stop · line {n} of {total} | 停止 · {total}行中 {n}行目 | Stop · line {n} of {total} | Henti · ayat {n} daripada {total} |
 | `opt.textSize.0` | A | A |  | A |
 | `opt.textSize.1` | A+ | A+ |  | A+ |
 | `opt.textSize.2` | A++ | A++ |  | A++ |

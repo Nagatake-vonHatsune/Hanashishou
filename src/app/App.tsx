@@ -13,6 +13,7 @@ import { Vocabulary } from '../screens/Vocabulary';
 import { Frameworks } from '../screens/Frameworks';
 import { LevelCheck } from '../screens/LevelCheck';
 import { Games } from '../screens/Games';
+import { Phrasebook } from '../screens/Phrasebook';
 import { Progress } from '../screens/Progress';
 import { loadIndex } from '../content/loader';
 import { loadStrings, setUiLang } from '../i18n';
@@ -54,14 +55,15 @@ export function App() {
     })();
   }, [ready, target]);
 
-  const { uiLang, theme, textSize } = profile.settings;
+  const { uiLang, theme, textSize, contrast } = profile.settings;
   setUiLang(uiLang);
   useEffect(() => {
     const root = document.documentElement;
     root.lang = uiLang;
     root.dataset.theme = theme;
     root.style.fontSize = `${TEXT_SCALE[textSize] * 100}%`;
-  }, [uiLang, theme, textSize]);
+    root.dataset.contrast = contrast ?? 'normal';
+  }, [uiLang, theme, textSize, contrast]);
 
   if (error) return <div class="screen center"><p>{t('error.load')}</p><p class="muted small">{error}</p></div>;
   if (!ready || loadedTarget !== target) return <div class="screen center">{t('common.loading')}</div>;
@@ -99,6 +101,9 @@ export function App() {
         break;
       case 'progress':
         screen = <Progress report={route.report} key={String(route.report)} />;
+        break;
+      case 'phrases':
+        screen = <Phrasebook />;
         break;
       case 'games':
         screen = <Games game={route.game} key={route.game ?? 'menu'} />;

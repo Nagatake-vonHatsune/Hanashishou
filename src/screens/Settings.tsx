@@ -41,7 +41,8 @@ export function Settings() {
 
       <section class="card">
         <h2>{t('settings.look')}</h2>
-        <OptionRows rows={['textSize', 'theme']} />
+        <OptionRows rows={['textSize', 'contrast', 'theme']} />
+        {profile.settings.targetLang === 'ja' && <OptionRows rows={['furigana']} />}
       </section>
 
       <section class="card">
