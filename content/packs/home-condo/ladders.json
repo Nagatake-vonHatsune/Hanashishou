@@ -314,5 +314,89 @@
         "offers_own_action"
       ]
     }
+  },
+  "register_visitor": {
+    "1": {
+      "text": "My parents visit on Saturday. Can they park here?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "My parents are visiting on Saturday. Can I register them for visitor parking?",
+      "features": [
+        "polite_opener",
+        "basic_request"
+      ]
+    },
+    "3": {
+      "text": "Hi, my parents are coming on Saturday. Could I register their car for visitor parking?",
+      "features": [
+        "possibility_question",
+        "specifies_time"
+      ]
+    },
+    "4": {
+      "text": "Hi, my parents are visiting this Saturday. Could I pre-register their car for visitor parking?",
+      "features": [
+        "possibility_question",
+        "precise_noun"
+      ]
+    }
+  },
+  "spell_plate": {
+    "1": {
+      "text": "W, V, A, eight, eight, one, two.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "It's W, V, A, then eight, eight, one, two.",
+      "features": [
+        "linked_clauses"
+      ]
+    },
+    "3": {
+      "text": "It's W for Whiskey, V for Victor, A for Alpha, then eight, eight, one, two.",
+      "features": [
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "Sure: W for Whiskey, V for Victor, A for Alpha, then double eight, one, two.",
+      "features": [
+        "precise_detail",
+        "natural_idiom"
+      ]
+    }
+  },
+  "thank_guard": {
+    "1": {
+      "text": "Thank you for your help on Saturday.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Thanks for registering the car. My parents found the bays easily.",
+      "features": [
+        "reason_phrase"
+      ]
+    },
+    "3": {
+      "text": "Thanks for sorting out the parking. My parents found the visitor bays straight away.",
+      "features": [
+        "explains_effect",
+        "phrasal_verb"
+      ]
+    },
+    "4": {
+      "text": "Thanks for sorting out the parking on Saturday; my parents found the bays straight away, which made their visit so much easier.",
+      "features": [
+        "appreciation_verb",
+        "explains_effect"
+      ]
+    }
   }
 }

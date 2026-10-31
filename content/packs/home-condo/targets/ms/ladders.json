@@ -336,5 +336,95 @@
         "affixed_verbs"
       ]
     }
+  },
+  "register_visitor": {
+    "1": {
+      "text": "Ibu bapa saya datang hari Sabtu. Boleh mereka parkir sini?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Ibu bapa saya datang hari Sabtu. Boleh saya daftar kereta mereka untuk parkir pelawat?",
+      "features": [
+        "polite_opener",
+        "basic_request"
+      ]
+    },
+    "3": {
+      "text": "Hai, ibu bapa saya akan datang hari Sabtu. Boleh saya mendaftarkan kereta mereka untuk parkir pelawat?",
+      "features": [
+        "possibility_question",
+        "specifies_time",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Hai, ibu bapa saya akan melawat Sabtu ini. Bolehkah saya mendaftarkan kereta mereka lebih awal untuk parkir pelawat?",
+      "features": [
+        "possibility_question",
+        "precise_noun",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "spell_plate": {
+    "1": {
+      "text": "W, V, A, lapan, lapan, satu, dua.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "W, V, A, kemudian lapan, lapan, satu, dua.",
+      "features": [
+        "linked_clauses"
+      ]
+    },
+    "3": {
+      "text": "W untuk Whiskey, V untuk Victor, A untuk Alpha, kemudian lapan, lapan, satu, dua.",
+      "features": [
+        "precise_detail",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Boleh: W untuk Whiskey, V untuk Victor, A untuk Alpha, kemudian lapan berganda, satu, dua.",
+      "features": [
+        "precise_detail",
+        "natural_idiom",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "thank_guard": {
+    "1": {
+      "text": "Terima kasih sebab tolong saya hari Sabtu.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Terima kasih sebab daftar kereta itu. Ibu bapa saya senang jumpa petak parkir.",
+      "features": [
+        "reason_phrase"
+      ]
+    },
+    "3": {
+      "text": "Terima kasih kerana uruskan parkir itu. Ibu bapa saya terus jumpa petak pelawat.",
+      "features": [
+        "explains_effect",
+        "phrasal_verb",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Terima kasih kerana menguruskan parkir pada hari Sabtu; ibu bapa saya terus menemui petak pelawat, jadi lawatan mereka jauh lebih mudah.",
+      "features": [
+        "appreciation_verb",
+        "explains_effect",
+        "affixed_verbs"
+      ]
+    }
   }
 }

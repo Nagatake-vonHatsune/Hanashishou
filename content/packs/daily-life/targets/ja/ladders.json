@@ -594,5 +594,102 @@
         "humble_keigo"
       ]
     }
+  },
+  "state_needs": {
+    "1": {
+      "text": "はい。データがたくさんほしいです。予算は3,000円です。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "はい。電車で動画をよく見るので、データが多いプランがいいんですが。予算は3,000円くらいです。",
+      "features": [
+        "gives_reason",
+        "time_estimate"
+      ]
+    },
+    "3": {
+      "text": "はい。通勤中に動画をよく見るので、データ量を重視したいです。できれば月3,000円以内で。",
+      "features": [
+        "reason_phrase",
+        "hedge"
+      ]
+    },
+    "4": {
+      "text": "はい、データ容量の多いプランを探しておりまして。通勤中に動画を見ることが多いので。予算は月3,000円以内で考えております。",
+      "features": [
+        "natural_idiom",
+        "reason_phrase",
+        "hedge",
+        "humble_keigo"
+      ]
+    }
+  },
+  "decline_upsell": {
+    "1": {
+      "text": "いいえ、けっこうです。7,000円は高いです。3,000円までのプランはありますか。",
+      "features": [
+        "softened_refusal",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "ありがとうございます。でも、ちょっと高いので、3,000円以下のプランはありませんか。",
+      "features": [
+        "softened_refusal",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "イヤホンは魅力的ですけど、予算の倍以上なので。3,000円以内でいちばんデータが多いのはどれですか。",
+      "features": [
+        "contrast",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "ありがたいお話ですが、予算を大きく超えてしまうので。3,000円以内で、データ容量がいちばん多いプランを教えていただけますか。",
+      "features": [
+        "contrast",
+        "natural_idiom",
+        "indirect_request",
+        "humble_keigo"
+      ]
+    }
+  },
+  "report_data": {
+    "1": {
+      "text": "データが使えません。でも、20GB残っています。見てください。",
+      "features": [
+        "basic_statement",
+        "shows_proof"
+      ]
+    },
+    "2": {
+      "text": "今朝からデータが使えないんですが、まだ20GB残っているんです。これがスクリーンショットです。",
+      "features": [
+        "contrast",
+        "shows_proof"
+      ]
+    },
+    "3": {
+      "text": "今朝からデータ通信ができなくなってしまって。アプリでは20GB残っているのに、です。スクショを撮ってきたので、確認していただけますか。",
+      "features": [
+        "contrast",
+        "shows_proof",
+        "direct_request"
+      ]
+    },
+    "4": {
+      "text": "今朝から急にデータ通信が使えなくなりまして。アプリ上ではまだ20GB残っております。こちらが画面のスクリーンショットですので、お調べいただけますでしょうか。",
+      "features": [
+        "contrast",
+        "shows_proof",
+        "indirect_request",
+        "phrasal_verb",
+        "humble_keigo"
+      ]
+    }
   }
 }

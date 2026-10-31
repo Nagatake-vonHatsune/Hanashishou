@@ -18,6 +18,10 @@
     "Dental receptionist": {
       "name": "Smile Dental (receptionist)",
       "avatar": "🦷"
+    },
+    "Gym staff": {
+      "name": "Gym staff",
+      "avatar": "🏋️"
     }
   },
   "chapters": [
@@ -64,6 +68,29 @@
             }
           ],
           "emoji": "🦷📅"
+        }
+      ]
+    },
+    {
+      "id": "staying-well",
+      "episodes": [
+        {
+          "id": "gym_membership",
+          "story": "gym_membership",
+          "minutes": 7,
+          "scenes": [
+            {
+              "id": "g1_the_counter",
+              "minutes": 4,
+              "emoji": "🏋️💳🕖"
+            },
+            {
+              "id": "g2_the_pause",
+              "minutes": 3,
+              "emoji": "✈️⏸️🏋️"
+            }
+          ],
+          "emoji": "🏋️"
         }
       ]
     }

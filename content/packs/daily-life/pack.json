@@ -30,6 +30,10 @@
     "Front desk": {
       "name": "Hotel front desk",
       "avatar": "🛎️"
+    },
+    "Phone shop": {
+      "name": "Phone shop assistant",
+      "avatar": "📱"
     }
   },
   "chapters": [
@@ -174,6 +178,24 @@
             }
           ],
           "emoji": "💳🚫"
+        },
+        {
+          "id": "phone_plan",
+          "story": "phone_plan",
+          "minutes": 7,
+          "scenes": [
+            {
+              "id": "pp1_the_plan",
+              "minutes": 4,
+              "emoji": "📱🎶💸"
+            },
+            {
+              "id": "pp2_the_problem",
+              "minutes": 3,
+              "emoji": "📶❌📸"
+            }
+          ],
+          "emoji": "📱"
         }
       ]
     },

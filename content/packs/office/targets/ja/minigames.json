@@ -150,5 +150,30 @@
       "その話はいいです。",
       "べつに。"
     ]
+  },
+  "handover_order": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "急にごめんなさい。",
+        "role": "opener"
+      },
+      {
+        "text": "お客様のレポートの仕上げをお願いできますか。",
+        "role": "request"
+      },
+      {
+        "text": "今日の15時締め切りで、",
+        "role": "time"
+      },
+      {
+        "text": "資料は共有フォルダにあります。",
+        "role": "detail"
+      }
+    ],
+    "distractors": [
+      "早くやって。",
+      "知らないよ。"
+    ]
   }
 }

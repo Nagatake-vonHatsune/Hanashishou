@@ -418,5 +418,97 @@
         "humble_keigo"
       ]
     }
+  },
+  "sick_message": {
+    "1": {
+      "text": "おはようございます。今日は体の具合が悪いです。会社を休みます。すみません。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "林課長、おはようございます。熱があるので、今日は休ませていただけませんか。申し訳ありません。",
+      "features": [
+        "polite_opener",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "林課長、おはようございます。今朝から体調をくずして熱が出てしまい、本日はお休みをいただきたいです。メールは確認するようにします。",
+      "features": [
+        "gives_reason",
+        "offers_own_action"
+      ]
+    },
+    "4": {
+      "text": "林課長、おはようございます。朝早くに申し訳ございません。発熱のため、本日はお休みをいただけますでしょうか。メールは随時確認し、明日改めてご報告いたします。",
+      "features": [
+        "apology_opener",
+        "phrasal_verb",
+        "offers_own_action",
+        "humble_keigo"
+      ]
+    }
+  },
+  "suggest_cover": {
+    "1": {
+      "text": "中村さんにお願いしたいです。メモは共有フォルダにあります。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "中村さんにお願いできませんか。メモは共有フォルダに入っています。",
+      "features": [
+        "possibility_question",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "中村さんがこのお客様に詳しいので、お願いできればと思います。下書きとメモは共有フォルダにあります。",
+      "features": [
+        "gives_reason",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "このお客様の担当経験がある中村さんにお願いするのがよいかと存じます。必要な資料は共有フォルダにまとめてあり、残りの二つの項目に印をつけております。",
+      "features": [
+        "gives_reason",
+        "precise_detail",
+        "offers_own_action",
+        "humble_keigo"
+      ]
+    }
+  },
+  "thank_cover": {
+    "1": {
+      "text": "中村さん、ありがとうございます。とても助かります。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "中村さん、本当にありがとうございます。今日は本当に助かりました。",
+      "features": [
+        "intensifier"
+      ]
+    },
+    "3": {
+      "text": "急なお願いを引き受けてくださって、ありがとうございます。この借りは必ず返します。戻ったらランチをごちそうさせてください。",
+      "features": [
+        "natural_idiom",
+        "offers_own_action"
+      ]
+    },
+    "4": {
+      "text": "急なお願いにもかかわらず引き受けていただき、本当に感謝しております。おかげで安心して休めます。戻りましたら、ぜひランチをごちそうさせてください。",
+      "features": [
+        "appreciation_verb",
+        "natural_idiom",
+        "offers_own_action",
+        "humble_keigo"
+      ]
+    }
   }
 }

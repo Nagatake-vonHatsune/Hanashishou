@@ -425,5 +425,100 @@
         "affixed_verbs"
       ]
     }
+  },
+  "sick_message": {
+    "1": {
+      "text": "Selamat pagi, Encik Lim. Saya sakit hari ini. Saya tak boleh datang kerja.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Selamat pagi, Encik Lim. Saya demam, jadi saya tak dapat masuk pejabat hari ini. Maaf.",
+      "features": [
+        "polite_opener",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "Selamat pagi, Encik Lim. Saya bangun dengan demam, jadi saya tidak dapat masuk hari ini. Saya akan pantau e-mel.",
+      "features": [
+        "gives_reason",
+        "offers_own_action",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Selamat pagi, Encik Lim. Maaf, saya diserang demam dan tidak dapat hadir hari ini. Saya akan menyemak e-mel apabila boleh dan memaklumkan perkembangan esok.",
+      "features": [
+        "apology_opener",
+        "phrasal_verb",
+        "offers_own_action",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "suggest_cover": {
+    "1": {
+      "text": "Daniel boleh buat. Nota saya ada dalam folder kongsi.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Boleh Daniel tolong buat? Nota saya ada dalam folder kongsi.",
+      "features": [
+        "possibility_question",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "Daniel kenal pelanggan itu, jadi dia boleh menyiapkannya. Draf dan nota saya ada dalam folder kongsi.",
+      "features": [
+        "gives_reason",
+        "precise_detail",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Daniel paling sesuai; dia kenal pelanggan itu. Semua yang dia perlukan ada dalam folder kongsi, dan saya sudah menandakan dua bahagian terakhir.",
+      "features": [
+        "gives_reason",
+        "precise_detail",
+        "offers_own_action",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "thank_cover": {
+    "1": {
+      "text": "Terima kasih, Daniel. Awak banyak tolong saya.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Terima kasih banyak, Daniel. Awak betul-betul tolong saya hari ini.",
+      "features": [
+        "intensifier"
+      ]
+    },
+    "3": {
+      "text": "Terima kasih kerana ambil alih tugas ini, Daniel. Saya terhutang budi. Saya belanja makan tengah hari bila saya balik.",
+      "features": [
+        "natural_idiom",
+        "offers_own_action",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Saya sangat menghargai bantuan awak, Daniel; awak telah meringankan beban fikiran saya. Makan tengah hari saya belanja apabila saya kembali.",
+      "features": [
+        "appreciation_verb",
+        "natural_idiom",
+        "offers_own_action",
+        "affixed_verbs"
+      ]
+    }
   }
 }

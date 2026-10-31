@@ -150,5 +150,30 @@
       "Stop talking.",
       "Whatever."
     ]
+  },
+  "handover_order": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Sorry to drop this on you,",
+        "role": "opener"
+      },
+      {
+        "text": "could you finish the client report?",
+        "role": "request"
+      },
+      {
+        "text": "It's due at 3pm,",
+        "role": "time"
+      },
+      {
+        "text": "and my notes are in the shared folder.",
+        "role": "detail"
+      }
+    ],
+    "distractors": [
+      "Do it now.",
+      "Not my problem."
+    ]
   }
 }

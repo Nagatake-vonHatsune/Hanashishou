@@ -150,5 +150,30 @@
       "Diam sekejap.",
       "Suka hati la."
     ]
+  },
+  "handover_order": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Maaf sebab tiba-tiba,",
+        "role": "opener"
+      },
+      {
+        "text": "boleh siapkan laporan pelanggan?",
+        "role": "request"
+      },
+      {
+        "text": "Ia perlu siap pukul 3 petang,",
+        "role": "time"
+      },
+      {
+        "text": "dan nota saya ada dalam folder kongsi.",
+        "role": "detail"
+      }
+    ],
+    "distractors": [
+      "Buat sekarang.",
+      "Bukan masalah saya."
+    ]
   }
 }

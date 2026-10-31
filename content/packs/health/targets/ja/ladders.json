@@ -168,5 +168,95 @@
         "specifies_time"
       ]
     }
+  },
+  "ask_plans": {
+    "1": {
+      "text": "はい。1か月いくらですか。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "はい、入会したいんですが、月会費はいくらですか。",
+      "features": [
+        "polite_opener"
+      ]
+    },
+    "3": {
+      "text": "はい、入会を考えているんですが、どんなプランがあって、月いくらになりますか。",
+      "features": [
+        "polite_opener",
+        "linked_clauses"
+      ]
+    },
+    "4": {
+      "text": "はい、入会を検討しておりまして。主に平日の夜に通う予定なのですが、プランについてご説明いただけますか。",
+      "features": [
+        "indirect_request",
+        "adds_detail",
+        "humble_keigo"
+      ]
+    }
+  },
+  "choose_plan": {
+    "1": {
+      "text": "19時からしか行けません。レギュラーをお願いします。",
+      "features": [
+        "gives_reason"
+      ]
+    },
+    "2": {
+      "text": "19時以降しか行けないので、レギュラー会員のほうがいいです。",
+      "features": [
+        "reason_phrase"
+      ]
+    },
+    "3": {
+      "text": "デイタイムもいいんですが、仕事のあと19時ごろしか行けないので、レギュラーにします。",
+      "features": [
+        "contrast",
+        "reason_phrase"
+      ]
+    },
+    "4": {
+      "text": "魅力的なプランですが、19時以降しか伺えないので、デイタイムでは難しいかと思います。レギュラー会員でお願いいたします。",
+      "features": [
+        "softened_refusal",
+        "phrasal_verb",
+        "humble_keigo"
+      ]
+    }
+  },
+  "pause_request": {
+    "1": {
+      "text": "6週間、出張に行きます。6週間、お金を払いたくないです。",
+      "features": [
+        "basic_request",
+        "duration"
+      ]
+    },
+    "2": {
+      "text": "仕事で6週間いないんですが、会員を休むことはできますか。",
+      "features": [
+        "possibility_question",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "6週間ほど出張で留守にするので、退会ではなく、休会することはできますか。",
+      "features": [
+        "possibility_question",
+        "offers_alternative"
+      ]
+    },
+    "4": {
+      "text": "実は6週間の海外出張が決まりまして、退会ではなく、その間だけ休会させていただくことは可能でしょうか。",
+      "features": [
+        "indirect_request",
+        "offers_alternative",
+        "natural_idiom",
+        "humble_keigo"
+      ]
+    }
   }
 }

@@ -771,7 +771,7 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `action.new_size` | Next time you buy this brand, choose {value}. | 次にこのブランドで買うときは {value} を選ぶ。 | Next time you buy this brand, choose {value}. | Lain kali membeli jenama ini, pilih {value}. |
 | `predict.receipt_first.why` | For a return or exchange, shops first check the receipt: when you bought it, and the price. Have it ready. | 返品や交換では、店はまずレシートで、いつ買ったか、いくらだったかを確認します。すぐ出せるようにしておきましょう。 | For returns and exchanges, the shop first checks with the receipt when it was bought and how much it was. Keep it ready to show right away. | Untuk pemulangan atau pertukaran, kedai menyemak resit dahulu: bila dibeli, dan harganya. Sediakan resit. |
 | `game.return_request.hint` | What you did, what is wrong, what you would like, and the detail. | したこと、問題、お願い、くわしい内容の順。 | In the order: what you did, the problem, the request, the details. | Apa yang anda buat, apa masalahnya, apa yang anda mahu, dan butirannya. |
-| `chapter.errands.title` | Errands | 用事 |  | Urusan harian |
+| `chapter.errands.title` | Errands | 用事 | Errands | Urusan harian |
 | `episode.post_parcel.title` | Posting a parcel | 小包を送る |  | Pos bungkusan |
 | `episode.post_parcel.blurb` | Send a parcel home to Japan: what is inside, where it goes, and how fast. Then follow it up when it is late. | 日本の家族に小包を送ります。中身、送り先、届く早さを伝え、届かないときは問い合わせましょう。 | Send a parcel to family in Japan. Convey the contents, destination and speed of arrival, and when it does not arrive, make an inquiry. | Hantar bungkusan ke Jepun: apa isinya, ke mana, dan berapa cepat. Kemudian buat susulan apabila lewat. |
 | `scene.p1_counter.title` | At the counter | 窓口で |  | Di kaunter |
@@ -839,6 +839,18 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `note.landmark` | Landmark | 目印 | Landmark | Tanda tempat |
 | `note.landmark.why` | Your office is right after it. Easy to miss while chatting. | 会社はそのすぐ先です。話していると見逃しやすいです。 | The office is right past it. When talking, it is easy to miss. | Pejabat anda betul-betul selepas tempat ini. Mudah terlepas semasa bersembang. |
 | `game.ride_stop_front.hint` | Could you + verb + place, please? | Could you + 動詞 + 場所, please? | Could you + verb + place, please? | Could you + kata kerja + tempat, please? |
+| `vocab.prepaid.meaning` | Paid for before you use it. | プリペイドの、前払いの。 | Prepaid; paid in advance. | Prabayar. |
+| `vocab.commute.meaning` | The journey to and from work or school. | 通勤、通学。 | Commute (to work or school). | Perjalanan berulang-alik ke tempat kerja. |
+| `vocab.screenshot.meaning` | A picture of what is on your screen. | スクリーンショット、画面の写真。 | Screenshot. | Tangkap layar. |
+| `episode.phone_plan.title` | The phone plan | スマホのプラン | The smartphone plan | Pelan telefon |
+| `episode.phone_plan.blurb` | Choose a prepaid plan by saying what you need and what you can spend, resist the upsell, then come back with proof when your data stops working. | 必要なものと予算を伝えてプランを選び、高いプランのおすすめは断りましょう。データが使えなくなったら、証拠を持ってお店に戻ります。 | Say what you need and your budget to choose a plan, and decline the recommendation of a pricier plan. When the data stops working, go back to the shop with proof. | Pilih pelan prabayar dengan cakap apa yang anda perlu dan bajet anda, tolak jualan tambahan, kemudian datang semula dengan bukti bila data anda tak jalan. |
+| `scene.pp1_the_plan.title` | Choosing a plan | プラン選び | Choosing a plan | Pilih pelan |
+| `scene.pp2_the_problem.title` | The problem | トラブル | Trouble | Masalah |
+| `note.renew` | Renewal date | 更新日 | Renewal date | Tarikh pembaharuan |
+| `note.renew.why` | The day your plan starts again each month. Handy if something goes wrong. | 毎月プランが新しくなる日です。トラブルのときに役に立ちます。 | The day each month the plan renews. Useful when there is trouble. | Hari pelan anda mula semula setiap bulan. Berguna jika ada masalah. |
+| `explain.say_your_needs` | Shop staff can only help if they know what you need. Say how you use your phone and your budget. Then a free gift is easier to say no to. | 店員さんは、あなたに何が必要かわからないと助けられません。スマホの使い方と予算を伝えましょう。そうすれば、プレゼントつきのおすすめも断りやすくなります。 | The shop staff cannot help unless they know what you need. Say how you use your phone and your budget. Then it becomes easier to decline a recommendation that comes with a gift. | Staf kedai hanya boleh tolong jika mereka tahu apa yang anda perlu. Cakap bagaimana anda guna telefon dan bajet anda. Selepas itu, lebih mudah tolak hadiah percuma. |
+| `explain.problem_with_proof` | "It's broken" gives staff nothing to check. Say what stopped, when, and show proof (a screenshot). Then ask for one clear fix. | 「壊れています」だけでは、店員さんは何を調べればいいかわかりません。何が、いつから使えないかを言い、証拠（スクリーンショット）を見せて、してほしいことを一つはっきり頼みましょう。 | With only "it is broken", the staff do not know what to check. Say what does not work and since when, show proof (a screenshot), and clearly ask for one thing. | "Rosak" tak beri staf apa-apa untuk disemak. Cakap apa yang berhenti, bila, dan tunjuk bukti (tangkap layar). Kemudian minta satu penyelesaian yang jelas. |
+| `game.data_problem_front.hint` | Subject + stopped + -ing + when. | 主語 + stopped + -ing形 + いつ. | Subject + stopped + -ing form + when. | Subjek + stopped + -ing + bila. |
 
 ## health
 
@@ -917,6 +929,22 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `vocab.check-up.meaning` | A general examination by a doctor or dentist to see if you are healthy. | 健康かどうかを調べるための、医師や歯医者による全体的な検査。検診。 |  | Pemeriksaan umum oleh doktor atau doktor gigi untuk melihat sama ada anda sihat. Pemeriksaan kesihatan. |
 | `vocab.spell.meaning` | To say or write the letters of a word in order. | 単語の文字を順番に言う、または書く。つづる。 |  | Menyebut atau menulis huruf sesuatu perkataan mengikut urutan. Mengeja. |
 | `vocab.reschedule.meaning` | To change the time or date of a planned event. | 予定していたことの日時を変える。予定を変更する。 |  | Menukar masa atau tarikh sesuatu yang telah dirancang. Menjadualkan semula. |
+| `vocab.off-peak.meaning` | At the quieter, cheaper times of day. | 利用の少ない（安い）時間帯の。 | Of the quiet (cheap) time of day. | Luar waktu puncak; waktu kurang sibuk dan lebih murah. |
+| `vocab.go with.meaning` | To choose (an option). | （選択肢を）選ぶ、〜にする。 | To choose; to go for. | Pilih; ambil (satu pilihan). |
+| `vocab.freeze.meaning` | To pause a membership or account for a time. | （会員資格や口座を）一時停止する、凍結する。 | To stop for a while; to freeze (a membership). | Bekukan; tangguh buat sementara (keahlian atau akaun). |
+| `chapter.staying-well.title` | Staying well | 健康づくり | Keeping healthy | Kekal sihat |
+| `episode.gym_membership.title` | The gym | スポーツジム | The sports gym | Gim |
+| `episode.gym_membership.blurb` | Join a gym without falling for a plan that doesn't fit your hours. Two months later, pause your membership instead of cancelling it. | 自分の時間に合わないプランに乗せられずに、ジムに入会しましょう。2か月後には、退会ではなく休会を頼みます。 | Join the gym without being talked into a plan that does not fit your hours. Two months later, ask for a break instead of quitting. | Masuk gim tanpa terpedaya dengan pakej yang tak sesuai dengan waktu anda. Dua bulan kemudian, tangguhkan keahlian, bukan batalkan. |
+| `scene.g1_the_counter.title` | At the counter | 受付で | At reception | Di kaunter |
+| `scene.g2_the_pause.title` | The pause | 休会 | Taking a break | Tangguh |
+| `note.offpeak` | Off-peak hours | 安いプランの時間 | Hours of the cheap plan | Waktu pakej murah |
+| `note.offpeak.why` | The cheap plan only works at these times. Does that fit your evenings? | 安いプランは、この時間しか使えません。夜しか行けないあなたに合いますか。 | The cheap plan can only be used at this time. Does it fit you, who can only go at night? | Pakej murah hanya boleh guna pada waktu ini. Sesuai dengan waktu malam anda? |
+| `note.plan` | Your plan | あなたのプラン | Your plan | Pakej anda |
+| `note.plan.why` | The plan you chose. You will need it when you come back to the counter. | 選んだプランです。またカウンターに来たときに必要です。 | The plan you chose. You need it when you come to the counter again. | Pakej yang anda pilih. Anda perlukannya bila datang semula ke kaunter. |
+| `explain.gym_plans` | Gyms often push a cheaper "off-peak" plan. It is a good deal only if you can go at those hours. Ask what the plans are before you say yes. | ジムでは、安い「デイタイム」や「オフピーク」のプランをすすめられることがよくあります。その時間に行けるときだけお得です。返事をする前に、どんなプランがあるか聞きましょう。 | At gyms you are often recommended cheap "daytime" or "off-peak" plans. They are a good deal only when you can go at those times. Before answering, ask what plans there are. | Gim selalu promosi pakej "luar waktu puncak" yang lebih murah. Ia berbaloi hanya jika anda boleh pergi pada waktu itu. Tanya pakej apa yang ada sebelum setuju. |
+| `explain.read_the_conditions` | A friendly push is not a reason to agree. Check the condition (here, the hours) against your own life, then say no politely with your reason. | 感じよくすすめられても、それは「はい」と言う理由になりません。条件（ここでは時間）が自分の生活に合うか確かめて、理由を言ってていねいに断りましょう。 | Even if it is recommended nicely, that is not a reason to say yes. Check whether the condition (here, the time) fits your life, give your reason and decline politely. | Dipujuk dengan mesra bukan sebab untuk setuju. Semak syaratnya (di sini, waktu) dengan hidup anda, kemudian tolak dengan sopan dan beri sebab. |
+| `explain.pause_not_cancel` | Many gyms let you pause (freeze) a membership for a fee instead of cancelling. Cancelling can cost more, and joining again may mean a new joining fee. Say what you want: pause, not cancel. | 多くのジムでは、退会しなくても、手数料を払えば休会できます。退会すると手数料がかかったり、もう一度入会金を払うことになったりします。「やめる」ではなく「休みたい」とはっきり言いましょう。 | At many gyms you can take a break by paying a fee without quitting. If you quit there may be a fee, or you may have to pay the joining fee again. Say clearly "I want a break", not "I quit". | Banyak gim benarkan anda tangguh (beku) keahlian dengan caj kecil, bukan batal. Batal boleh jadi lebih mahal, dan masuk semula mungkin perlu yuran baharu. Cakap apa yang anda mahu: tangguh, bukan batal. |
+| `game.gym_freeze_front.hint` | Please + verb + it + from + day. | Please + 動詞 + it + from + 曜日. | Please + verb + it + from + day. | Please + kata kerja + it + from + hari. |
 
 ## home-condo
 
@@ -1021,6 +1049,19 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `note.door` | Door in the photo | 写真のドア | The door in the photo | Pintu dalam gambar |
 | `note.door.why` | Where the courier left your parcel. | 配達員が荷物を置いた場所です。 | It is where the delivery person left the parcel. | Tempat kurier tinggalkan bungkusan anda. |
 | `game.parcel_thanks_front.hint` | Thank you for + -ing + ...! | Thank you for + -ing形 + …！ | Thank you for + -ing form + ...! | Thank you for + -ing + ...! |
+| `vocab.register.meaning` | To put a name or car on an official list. | 登録する。 | To register. | Daftar. |
+| `vocab.double.meaning` | Two of the same, said once ("double eight" = 88). | 同じものが二つ（double eight＝88）。 | Two of the same (double eight = 88). | Berganda; dua yang sama ("double eight" = 88). |
+| `episode.visitor_parking.title` | Visitor parking | 来客用駐車場 | Visitors' car park | Parkir pelawat |
+| `episode.visitor_parking.blurb` | Your parents are visiting. Register their car at the guardhouse, spell the plate so it can't be misheard, then check the parking rules. | 両親が遊びに来ます。管理人さんに車を登録しましょう。聞き間違えられないようにナンバーを伝えて、駐車場のルールも確認します。 | Your parents are coming to visit. Register the car with the building manager. Tell him the number so it cannot be misheard, and check the car park rules too. | Ibu bapa anda datang. Daftar kereta mereka di pondok pengawal, eja nombor plat supaya tak salah dengar, kemudian semak peraturan parkir. |
+| `scene.v1_at_the_gate.title` | At the gate | 管理人室で | At the manager's office | Di pintu pagar |
+| `scene.v2_the_rules.title` | The rules | ルール | The rules | Peraturan |
+| `note.plate` | Car plate | 車のナンバー | Car number | Nombor plat |
+| `note.plate.why` | You will need to say it clearly, piece by piece. | 一つずつ、はっきり言う必要があります。 | You need to say it clearly, one by one. | Anda perlu sebut dengan jelas, satu demi satu. |
+| `note.hours` | Visitor time limit | 来客用の時間制限 | Time limit for visitors | Had masa pelawat |
+| `note.hours.why` | Stay longer and the barrier charges a fee. Someone will ask you. | これより長くとめると料金がかかります。あとで聞かれます。 | If you park longer than this, there is a charge. You will be asked later. | Lebih lama daripada ini, palang akan caj. Seseorang akan tanya anda. |
+| `explain.condo_visitors` | Many condos have numbered visitor bays and a time limit. Register visitors in advance (often in an app or at the guardhouse) and pass the rules on to them. | 多くのマンションには、番号つきの来客用駐車スペースと時間制限があります。事前に（アプリや管理人室で）登録して、来る人にもルールを伝えましょう。 | Many condominiums have numbered visitor spaces and a time limit. Register in advance (in an app or at the manager's office), and tell the visitors the rules too. | Banyak kondo ada petak pelawat bernombor dan had masa. Daftar pelawat lebih awal (selalunya dalam aplikasi atau di pondok pengawal) dan beritahu mereka peraturannya. |
+| `game.guard_thanks_front.hint` | Thanks again, + have a good + time of day! | Thanks again, + have a good + 時間帯! | Thanks again, + have a good + time of day! | Thanks again, + have a good + waktu! |
+| `explain.spell_plates` | Letters like B and V, or M and N, are easy to mishear. Say plates slowly, letter by letter, and use words for letters (V for Victor). Numbers can be grouped: "double eight". | BとV、MとNなどは聞き間違えやすい字です。ナンバーはゆっくり一字ずつ言い、字には例の言葉を使いましょう（V for Victor）。数字はまとめて言うこともできます（double eight＝88）。 | Letters such as B and V, or M and N, are easy to mishear. Say the plate slowly one letter at a time and use example words for letters (V for Victor). Numbers can be grouped (double eight = 88). | Huruf seperti B dan V, atau M dan N, mudah salah dengar. Sebut nombor plat perlahan-lahan, satu demi satu huruf, dan guna perkataan untuk huruf (V untuk Victor). Nombor boleh disebut berkumpulan: "lapan berganda". |
 
 ## office
 
@@ -1146,6 +1187,19 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `scene.cc1_the_form.title` | The form | 休暇届 | The leave form | Borang itu |
 | `scene.cc2_back_on_track.title` | Back on track | 本題に戻る | Back to the main topic | Kembali ke landasan |
 | `game.steer_back_order.hint` | React, bridge, ask, give the reason. | 反応する、つなぐ、頼む、理由を言う。 | React, connect, ask, say the reason. | Beri reaksi, sambung, minta, beri sebab. |
+| `vocab.come down with.meaning` | To start to have an illness. | （病気に）かかる。 | To catch (an illness). | Diserang (penyakit); jatuh sakit. |
+| `vocab.step in.meaning` | To help by doing a job someone else cannot do. | （代わりに）引き受ける、助けに入る。 | To step in and help (in someone's place). | Ambil alih; tolong gantikan. |
+| `vocab.I owe you one.meaning` | "I will do a favour for you later" (thanks for a favour). | 「借りができたね」（お礼の言葉）。 | "I owe you one" (a way of thanking). | "Saya terhutang budi" (ucapan terima kasih). |
+| `episode.sick_day.title` | Calling in sick | 病欠の連絡 | Calling in sick | Cuti sakit |
+| `episode.sick_day.blurb` | You wake up with a fever and a report due today. Tell your manager, suggest who can finish it, then hand it over clearly and thank your colleague. | 熱が出たのに、今日締め切りのレポートがあります。上司に連絡し、だれに頼むかを提案して、はっきり引き継ぎ、同僚にお礼を言いましょう。 | You have a fever, but there is a report due today. Contact your boss, propose who to ask, hand over clearly, and thank your colleague. | Anda bangun dengan demam, dan ada laporan yang perlu siap hari ini. Beritahu pengurus, cadangkan siapa boleh siapkan, kemudian serah tugas dengan jelas dan ucap terima kasih kepada rakan sekerja. |
+| `scene.sd1_the_message.title` | The message | 連絡 | Contacting | Mesej itu |
+| `scene.sd2_the_handover.title` | The handover | 引き継ぎ | Handover | Serahan tugas |
+| `note.due` | Report deadline | レポートの締め切り | Report deadline | Deadline laporan |
+| `note.due.why` | Whoever finishes the report needs to know this. | レポートを仕上げる人は、これを知っておく必要があります。 | The person who finishes the report needs to know this. | Siapa yang siapkan laporan perlu tahu ini. |
+| `predict.sick_message.why` | A good sick message is short: you are unwell, you are not coming in, and what is urgent today. Your manager needs to plan, not read your symptoms. | よい病欠の連絡は短いものです。体調が悪いこと、出社できないこと、今日急ぎの仕事は何か。上司に必要なのは段取りを考える情報で、症状のくわしい説明ではありません。 | A good sick message is short: you are unwell, you cannot come in, and what is urgent today. Your boss needs information to plan, not a detailed account of symptoms. | Mesej cuti sakit yang baik adalah pendek: anda tak sihat, anda tak datang, dan apa yang penting hari ini. Pengurus perlu buat rancangan, bukan baca simptom anda. |
+| `explain.sick_message_tips` | Two words like "Not coming" can sound cold or worrying. Add a greeting, a short reason and one line about work, so your manager knows you are OK and can plan. | 「今日行けません」だけだと、冷たく聞こえたり、心配させたりします。あいさつ、短い理由、仕事について一言を加えれば、上司も安心して段取りできます。日本では、上司への連絡は敬語で、「申し訳ありません」をそえるのが普通です。 | Saying only "I can't come today" can sound cold or worrying. Add a greeting, a short reason and a word about work, and your boss can plan without worry. In Japan, contact your boss in keigo and add "申し訳ありません". | Dua patah perkataan seperti "Tak datang" boleh kedengaran dingin atau merisaukan. Tambah salam, sebab yang pendek dan satu ayat tentang kerja, supaya pengurus tahu anda okey dan boleh merancang. |
+| `explain.suggest_cover` | When you are off, the work still needs doing. Offer a name and where the files are. It shows you care about the team, not just about yourself. | 休むときも、仕事は残ります。だれに頼めるか、資料がどこにあるかを伝えましょう。自分のことだけでなく、チームのことも考えていると伝わります。 | Even when you are off, the work remains. Say who could do it and where the materials are. It shows you are thinking of the team, not only yourself. | Bila anda cuti, kerja masih perlu dibuat. Beri satu nama dan di mana fail itu. Ini tunjuk anda ambil berat tentang pasukan, bukan diri sendiri sahaja. |
+| `game.handover_order.hint` | Apologise, ask, say when, say where. | 謝る、頼む、いつまでか、どこにあるか。 | Apologise, ask, by when, where. | Minta maaf, minta tolong, bila, di mana. |
 
 ## social
 
@@ -1547,7 +1601,7 @@ Framework examples (in Japanese):
 
 ## ja: daily-life
 
-Stories: `content/packs/daily-life/targets/ja/story/card_blocked.ink`, `content/packs/daily-life/targets/ja/story/grab_pickup.ink`, `content/packs/daily-life/targets/ja/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ja/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ja/story/mamak_order.ink`, `content/packs/daily-life/targets/ja/story/post_parcel.ink`, `content/packs/daily-life/targets/ja/story/return_item.ink`
+Stories: `content/packs/daily-life/targets/ja/story/card_blocked.ink`, `content/packs/daily-life/targets/ja/story/grab_pickup.ink`, `content/packs/daily-life/targets/ja/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ja/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ja/story/mamak_order.ink`, `content/packs/daily-life/targets/ja/story/phone_plan.ink`, `content/packs/daily-life/targets/ja/story/post_parcel.ink`, `content/packs/daily-life/targets/ja/story/return_item.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -1733,6 +1787,18 @@ Stories: `content/packs/daily-life/targets/ja/story/card_blocked.ink`, `content/
 | `note.landmark` | Landmark | Tanda tempat |
 | `note.landmark.why` | Your office is right after it. Easy to miss while chatting. | Pejabat anda betul-betul selepas tempat ini. Mudah terlepas semasa bersembang. |
 | `game.ride_stop_front.hint` | Place + で + 〜てください (please do ... at ...) | Tempat + で + 〜てください (tolong ... di ...) |
+| `vocab.予算.meaning` | Budget. | Bajet. |
+| `vocab.通勤.meaning` | Commuting to work. | Berulang-alik ke tempat kerja. |
+| `vocab.スクリーンショット.meaning` | Screenshot (casual: スクショ). | Tangkap layar. |
+| `episode.phone_plan.title` | The phone plan | Pelan telefon |
+| `episode.phone_plan.blurb` | Choose a prepaid plan by saying what you need and what you can spend, resist the upsell, then come back with proof when your data stops working. | Pilih pelan prabayar dengan cakap apa yang anda perlu dan bajet anda, tolak jualan tambahan, kemudian datang semula dengan bukti bila data anda tak jalan. |
+| `scene.pp1_the_plan.title` | Choosing a plan | Pilih pelan |
+| `scene.pp2_the_problem.title` | The problem | Masalah |
+| `note.renew` | Renewal date | Tarikh pembaharuan |
+| `note.renew.why` | The day your plan starts again each month. Handy if something goes wrong. | Hari pelan anda mula semula setiap bulan. Berguna jika ada masalah. |
+| `explain.say_your_needs` | Shop staff can only help if they know what you need. Say how you use your phone and your budget. Then a free gift is easier to say no to. | Staf kedai hanya boleh tolong jika mereka tahu apa yang anda perlu. Cakap bagaimana anda guna telefon dan bajet anda. Selepas itu, lebih mudah tolak hadiah percuma. |
+| `explain.problem_with_proof` | "It's broken" gives staff nothing to check. Say what stopped, when, and show proof (a screenshot). Then ask for one clear fix. | "Rosak" tak beri staf apa-apa untuk disemak. Cakap apa yang berhenti, bila, dan tunjuk bukti (tangkap layar). Kemudian minta satu penyelesaian yang jelas. |
+| `game.data_problem_front.hint` | When + から + thing + が + 使えません (... has not worked since ...) | Bila + から + benda + が + 使えません (... tak jalan sejak ...) |
 
 Model sentences by band (Japanese):
 
@@ -1758,10 +1824,13 @@ Model sentences by band (Japanese):
 | `where_from` | マレーシアから来ました。今、東京に住んでいます。 | マレーシアから来たんですが、東京に住んで一年になります。 | 出身はマレーシアです。一年前に引っ越してきたので、東京もだいぶ地元みたいになってきました。 | もともとはマレーシアなんですが、こちらに来てもう一年です。ラーメンについて一家言持つくらいには慣れましたよ！ |
 | `direct_turn` | すみません、ガソリンスタンドの先です。そこで左に曲がってください。 | あ、すみません！会社はガソリンスタンドのすぐ先の、左側なんです。 | お話の途中ですみません。ガソリンスタンドのすぐ先の青いビルなので、左の車線に入っていただけますか。 | お話の腰を折ってすみません！ガソリンスタンドを過ぎてすぐの青いビルなので、左車線に寄っていただけると助かります。 |
 | `end_ride` | ありがとうございました！マレーシア旅行、楽しんでください！ | ありがとうございました！マレーシア、楽しんでくださいね。傘を忘れないでください！ | ありがとうございました、楽しかったです。娘さんによろしくお伝えください。雨季の傘もお忘れなく！ | お話しできて楽しかったです。すてきな旅になりますように。向こうのスコールは本当にすごいので、折りたたみ傘は必須ですよ。 |
+| `state_needs` | はい。データがたくさんほしいです。予算は3,000円です。 | はい。電車で動画をよく見るので、データが多いプランがいいんですが。予算は3,000円くらいです。 | はい。通勤中に動画をよく見るので、データ量を重視したいです。できれば月3,000円以内で。 | はい、データ容量の多いプランを探しておりまして。通勤中に動画を見ることが多いので。予算は月3,000円以内で考えております。 |
+| `decline_upsell` | いいえ、けっこうです。7,000円は高いです。3,000円までのプランはありますか。 | ありがとうございます。でも、ちょっと高いので、3,000円以下のプランはありませんか。 | イヤホンは魅力的ですけど、予算の倍以上なので。3,000円以内でいちばんデータが多いのはどれですか。 | ありがたいお話ですが、予算を大きく超えてしまうので。3,000円以内で、データ容量がいちばん多いプランを教えていただけますか。 |
+| `report_data` | データが使えません。でも、20GB残っています。見てください。 | 今朝からデータが使えないんですが、まだ20GB残っているんです。これがスクリーンショットです。 | 今朝からデータ通信ができなくなってしまって。アプリでは20GB残っているのに、です。スクショを撮ってきたので、確認していただけますか。 | 今朝から急にデータ通信が使えなくなりまして。アプリ上ではまだ20GB残っております。こちらが画面のスクリーンショットですので、お調べいただけますでしょうか。 |
 
 ## ja: health
 
-Stories: `content/packs/health/targets/ja/story/clinic_visit.ink`, `content/packs/health/targets/ja/story/dentist_booking.ink`
+Stories: `content/packs/health/targets/ja/story/clinic_visit.ink`, `content/packs/health/targets/ja/story/dentist_booking.ink`, `content/packs/health/targets/ja/story/gym_membership.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -1842,6 +1911,22 @@ Stories: `content/packs/health/targets/ja/story/clinic_visit.ink`, `content/pack
 | `vocab.電話番号.meaning` | Phone number. | Nombor telefon. |
 | `vocab.変更.meaning` | A change; to change (a booking, plan). | Perubahan; menukar (tempahan, rancangan). |
 | `vocab.急な用事.meaning` | Something urgent that has come up. | Urusan mendadak. |
+| `vocab.検討.meaning` | Consideration; thinking something over. | Pertimbangan. |
+| `vocab.デイタイム.meaning` | Daytime (plan); off-peak hours. | Waktu siang; luar waktu puncak. |
+| `vocab.休会.meaning` | Pausing a membership (not quitting). | Tangguh keahlian (bukan berhenti). |
+| `chapter.staying-well.title` | Staying well | Kekal sihat |
+| `episode.gym_membership.title` | The gym | Gim |
+| `episode.gym_membership.blurb` | Join a gym without falling for a plan that doesn't fit your hours. Two months later, pause your membership instead of cancelling it. | Masuk gim tanpa terpedaya dengan pakej yang tak sesuai dengan waktu anda. Dua bulan kemudian, tangguhkan keahlian, bukan batalkan. |
+| `scene.g1_the_counter.title` | At the counter | Di kaunter |
+| `scene.g2_the_pause.title` | The pause | Tangguh |
+| `note.offpeak` | Off-peak hours | Waktu pakej murah |
+| `note.offpeak.why` | The cheap plan only works at these times. Does that fit your evenings? | Pakej murah hanya boleh guna pada waktu ini. Sesuai dengan waktu malam anda? |
+| `note.plan` | Your plan | Pakej anda |
+| `note.plan.why` | The plan you chose. You will need it when you come back to the counter. | Pakej yang anda pilih. Anda perlukannya bila datang semula ke kaunter. |
+| `explain.gym_plans` | Gyms often push a cheaper "off-peak" plan. It is a good deal only if you can go at those hours. Ask what the plans are before you say yes. | Gim selalu promosi pakej "luar waktu puncak" yang lebih murah. Ia berbaloi hanya jika anda boleh pergi pada waktu itu. Tanya pakej apa yang ada sebelum setuju. |
+| `explain.read_the_conditions` | A friendly push is not a reason to agree. Check the condition (here, the hours) against your own life, then say no politely with your reason. | Dipujuk dengan mesra bukan sebab untuk setuju. Semak syaratnya (di sini, waktu) dengan hidup anda, kemudian tolak dengan sopan dan beri sebab. |
+| `explain.pause_not_cancel` | Many gyms let you pause (freeze) a membership for a fee instead of cancelling. Cancelling can cost more, and joining again may mean a new joining fee. Say what you want: pause, not cancel. | Banyak gim benarkan anda tangguh (beku) keahlian dengan caj kecil, bukan batal. Batal boleh jadi lebih mahal, dan masuk semula mungkin perlu yuran baharu. Cakap apa yang anda mahu: tangguh, bukan batal. |
+| `game.gym_freeze_front.hint` | Day + から + 休会したいです (I want to pause from ...) | Hari + から + 休会したいです (saya hendak tangguh mulai ...) |
 
 Model sentences by band (Japanese):
 
@@ -1853,10 +1938,13 @@ Model sentences by band (Japanese):
 | `confirm_instructions` | はい。1日3回、食後、全部飲みます。 | 1回1錠を1日3回、食後に飲んで、全部飲みきるんですね。 | 確認ですが、抗生物質は1日3回食後に1錠ずつで、最後まで飲みきる、ということですね。 | 念のため確認させてください。抗生物質は1日3回、食後に1錠ずつ、最後まで飲みきる。解熱剤はつらいときだけ、1日4回まで、ということでよろしいですか。 |
 | `book_appt` | 歯医者さんに診てもらいたいです。 | すみません、予約をお願いしたいんですが。 | 検診とクリーニングの予約をお願いしたいんですが。 | 検診と歯のクリーニングの予約をお願いできますか。1週間ほど前から、歯が少ししみるんです。 |
 | `reschedule` | 火曜日はだめです。ほかの日はありますか。 | すみません、火曜日は行けなくなりました。予約を変更できますか。 | 申し訳ありません、火曜日に急な用事が入ってしまいました。週の後半に変更していただくことはできますか。 | あいにく火曜日に予定が入ってしまいまして。木曜日か金曜日、できれば午前中に変更していただくことは可能でしょうか。 |
+| `ask_plans` | はい。1か月いくらですか。 | はい、入会したいんですが、月会費はいくらですか。 | はい、入会を考えているんですが、どんなプランがあって、月いくらになりますか。 | はい、入会を検討しておりまして。主に平日の夜に通う予定なのですが、プランについてご説明いただけますか。 |
+| `choose_plan` | 19時からしか行けません。レギュラーをお願いします。 | 19時以降しか行けないので、レギュラー会員のほうがいいです。 | デイタイムもいいんですが、仕事のあと19時ごろしか行けないので、レギュラーにします。 | 魅力的なプランですが、19時以降しか伺えないので、デイタイムでは難しいかと思います。レギュラー会員でお願いいたします。 |
+| `pause_request` | 6週間、出張に行きます。6週間、お金を払いたくないです。 | 仕事で6週間いないんですが、会員を休むことはできますか。 | 6週間ほど出張で留守にするので、退会ではなく、休会することはできますか。 | 実は6週間の海外出張が決まりまして、退会ではなく、その間だけ休会させていただくことは可能でしょうか。 |
 
 ## ja: home-condo
 
-Stories: `content/packs/home-condo/targets/ja/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ja/story/lift_chat.ink`, `content/packs/home-condo/targets/ja/story/new_neighbour.ink`, `content/packs/home-condo/targets/ja/story/noisy_renovation.ink`
+Stories: `content/packs/home-condo/targets/ja/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ja/story/lift_chat.ink`, `content/packs/home-condo/targets/ja/story/new_neighbour.ink`, `content/packs/home-condo/targets/ja/story/noisy_renovation.ink`, `content/packs/home-condo/targets/ja/story/visitor_parking.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -1968,6 +2056,20 @@ Stories: `content/packs/home-condo/targets/ja/story/ceiling_leak.ink`, `content/
 | `note.door` | Door in the photo | Pintu dalam gambar |
 | `note.door.why` | Where the courier left your parcel. | Tempat kurier tinggalkan bungkusan anda. |
 | `game.parcel_thanks_front.hint` | 〜てくださって、ありがとうございました (thanks for doing ...) | 〜てくださって、ありがとうございました (terima kasih kerana ...) |
+| `vocab.管理人室.meaning` | The building manager's office. | Bilik pengurus bangunan; pondok pengawal. |
+| `vocab.来客用.meaning` | For visitors. | Untuk pelawat. |
+| `vocab.登録.meaning` | Registration. | Pendaftaran. |
+| `episode.visitor_parking.title` | Visitor parking | Parkir pelawat |
+| `episode.visitor_parking.blurb` | Your parents are visiting. Register their car at the guardhouse, spell the plate so it can't be misheard, then check the parking rules. | Ibu bapa anda datang. Daftar kereta mereka di pondok pengawal, eja nombor plat supaya tak salah dengar, kemudian semak peraturan parkir. |
+| `scene.v1_at_the_gate.title` | At the gate | Di pintu pagar |
+| `scene.v2_the_rules.title` | The rules | Peraturan |
+| `note.plate` | Car plate | Nombor plat |
+| `note.plate.why` | You will need to say it clearly, piece by piece. | Anda perlu sebut dengan jelas, satu demi satu. |
+| `note.hours` | Visitor time limit | Had masa pelawat |
+| `note.hours.why` | Stay longer and the barrier charges a fee. Someone will ask you. | Lebih lama daripada ini, palang akan caj. Seseorang akan tanya anda. |
+| `explain.condo_visitors` | Many condos have numbered visitor bays and a time limit. Register visitors in advance (often in an app or at the guardhouse) and pass the rules on to them. | Banyak kondo ada petak pelawat bernombor dan had masa. Daftar pelawat lebih awal (selalunya dalam aplikasi atau di pondok pengawal) dan beritahu mereka peraturannya. |
+| `game.guard_thanks_front.hint` | いつも + ありがとう + ございます。 (thanks, as always) | いつも + ありがとう + ございます。 (terima kasih, seperti biasa) |
+| `explain.ja_plate_reading` | Japanese plates have a place name, a three-digit class number, one hiragana and up to four digits: 品川 500 さ 12-34. To avoid mishearing a kana, say a word that starts with it: 「さくら」の「さ」 (sa as in sakura). Read the last four digits in pairs: いち・に、さん・よん. | Nombor plat Jepun ada nama tempat, nombor kelas tiga digit, satu hiragana dan hingga empat digit: 品川 500 さ 12-34. Supaya kana tak salah dengar, sebut perkataan yang bermula dengannya: 「さくら」の「さ」 (sa macam sakura). Baca empat digit terakhir berpasangan: いち・に、さん・よん. |
 
 Model sentences by band (Japanese):
 
@@ -1984,10 +2086,13 @@ Model sentences by band (Japanese):
 | `settling_in` | はい、ありがとうございます。いいところですね。 | はい、おかげさまで。みなさん、とても親切なんです。 | 少しずつ慣れてきました。前の家よりずっと静かで、助かっています。 | おかげさまで、少しずつですが。以前の住まいよりはるかに静かで、本当にありがたいです。 |
 | `steer_back` | そうですか！あの、私の荷物が中島さんの部屋に行きませんでしたか。 | ピンクですか、すごいですね！ところで、私の荷物が間違って届いていないでしょうか。 | ピンクはすごいですね！そういえば、荷物で思い出したんですが、私の宅配便が中島さんのお宅に間違って届いていませんか。 | それはぜひ見てみたいです！あ、それで思い出したんですが、私宛ての荷物がお宅の前に置かれてしまったようなんです。小さい茶色の箱、お見かけになりませんでしたか。 |
 | `thank_neighbour` | どうもありがとうございました。とても親切ですね。 | 預かっていただいて、本当にありがとうございました。あとでお菓子を持っていきますね。 | 中に入れておいてくださって助かりました。外に置いたままだったら、なくなっていたかもしれません。あとでお菓子をお持ちします。 | わざわざ保管してくださり、本当にありがとうございました。あのままでは紛失していたかもしれません。ささやかですが、のちほどお礼にお菓子をお届けします。 |
+| `register_visitor` | 土曜日に両親が来ます。車をとめてもいいですか。 | 土曜日に両親が来るんですが、来客用の駐車場を使えますか。 | 土曜日に両親が車で来るので、来客用駐車場の登録をお願いしたいんですが。 | 今週の土曜日に両親が車で参りますので、来客用駐車場を事前に登録させていただけますか。 |
+| `spell_plate` | 品川、500、「さ」、12-34です。 | 品川の500、ひらがなは「さ」、番号は12-34です。 | 品川500、「さくら」の「さ」、いち・にの、さん・よんです。 | はい、品川の500、ひらがなは「さくら」の「さ」で、番号はいち・に、さん・よんです。 |
+| `thank_guard` | 土曜日はありがとうございました。 | 車の登録、ありがとうございました。両親もすぐ駐車場がわかりました。 | 駐車場の件、ありがとうございました。両親も来客用の場所がすぐわかって、助かりました。 | 土曜日は駐車場の件でお世話になりました。おかげさまで、両親もすぐに場所がわかり、とても助かりました。 |
 
 ## ja: office
 
-Stories: `content/packs/office/targets/ja/story/chatty_colleague.ink`, `content/packs/office/targets/ja/story/extra_task.ink`, `content/packs/office/targets/ja/story/meeting_disagree.ink`, `content/packs/office/targets/ja/story/report_deadline.ink`, `content/packs/office/targets/ja/story/team_dinner.ink`
+Stories: `content/packs/office/targets/ja/story/chatty_colleague.ink`, `content/packs/office/targets/ja/story/extra_task.ink`, `content/packs/office/targets/ja/story/meeting_disagree.ink`, `content/packs/office/targets/ja/story/report_deadline.ink`, `content/packs/office/targets/ja/story/sick_day.ink`, `content/packs/office/targets/ja/story/team_dinner.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -2117,6 +2222,19 @@ Stories: `content/packs/office/targets/ja/story/chatty_colleague.ink`, `content/
 | `scene.cc1_the_form.title` | The form | Borang itu |
 | `scene.cc2_back_on_track.title` | Back on track | Kembali ke landasan |
 | `game.steer_back_order.hint` | React, bridge (忘れないうちに), ask, give the reason. | Beri reaksi, sambung (忘れないうちに), minta, beri sebab. |
+| `vocab.体調.meaning` | Physical condition; how you feel. | Keadaan badan; kesihatan. |
+| `vocab.共有フォルダ.meaning` | Shared folder. | Folder kongsi. |
+| `vocab.引き受ける.meaning` | To take on (a task). | Ambil alih; terima (tugas). |
+| `episode.sick_day.title` | Calling in sick | Cuti sakit |
+| `episode.sick_day.blurb` | You wake up with a fever and a report due today. Tell your manager, suggest who can finish it, then hand it over clearly and thank your colleague. | Anda bangun dengan demam, dan ada laporan yang perlu siap hari ini. Beritahu pengurus, cadangkan siapa boleh siapkan, kemudian serah tugas dengan jelas dan ucap terima kasih kepada rakan sekerja. |
+| `scene.sd1_the_message.title` | The message | Mesej itu |
+| `scene.sd2_the_handover.title` | The handover | Serahan tugas |
+| `note.due` | Report deadline | Deadline laporan |
+| `note.due.why` | Whoever finishes the report needs to know this. | Siapa yang siapkan laporan perlu tahu ini. |
+| `predict.sick_message.why` | A good sick message is short: you are unwell, you are not coming in, and what is urgent today. Your manager needs to plan, not read your symptoms. | Mesej cuti sakit yang baik adalah pendek: anda tak sihat, anda tak datang, dan apa yang penting hari ini. Pengurus perlu buat rancangan, bukan baca simptom anda. |
+| `explain.sick_message_tips` | Two words like "Not coming" can sound cold or worrying. Add a greeting, a short reason and one line about work, so your manager knows you are OK and can plan. | Dua patah perkataan seperti "Tak datang" boleh kedengaran dingin atau merisaukan. Tambah salam, sebab yang pendek dan satu ayat tentang kerja, supaya pengurus tahu anda okey dan boleh merancang. |
+| `explain.suggest_cover` | When you are off, the work still needs doing. Offer a name and where the files are. It shows you care about the team, not just about yourself. | Bila anda cuti, kerja masih perlu dibuat. Beri satu nama dan di mana fail itu. Ini tunjuk anda ambil berat tentang pasukan, bukan diri sendiri sahaja. |
+| `game.handover_order.hint` | Apologise (急にごめんなさい), ask, say when, say where. | Minta maaf (急にごめんなさい), minta tolong, bila, di mana. |
 
 Model sentences by band (Japanese):
 
@@ -2136,6 +2254,9 @@ Model sentences by band (Japanese):
 | `ask_signature` | はい、おいしかったです。すみません、休暇届にサインをお願いします。 | はい、とてもおいしかったです。急いでいてすみませんが、休暇届にサインしていただけませんか。今日までなんです。 | 本当においしかったですね！いきなりですみません、休暇届にサインをいただけますか。人事に今日の17時までに出さなければならなくて。 | ええ、絶品でしたね！ゆっくりお話ししたいところなんですが、時間との勝負でして。休暇届にサインをいただけないでしょうか。人事の締め切りが17時なんです。 |
 | `steer_back` | 楽しそうですね！でも、先にサインをお願いします。 | わあ、聞きたいです！でも、先にサインしていただけませんか。17時までなんです。 | すごく楽しそうですね。ぜひお昼に聞かせてください。あ、忘れないうちに、サインをお願いできますか。17時締め切りなので。 | ラーメン屋巡りのお話、明日のお昼にでもじっくり伺いたいです。人事の17時の締め切りに間に合うよう、先にこちらにサインをいただけますか。 |
 | `offer_later` | 大丈夫です！明日、お昼に北海道の話を聞かせてください。 | 全然大丈夫です！北海道の話、本当に聞きたいんです。明日お昼、どうですか。 | 謝らないでください、本当に興味があったんです！明日のお昼、どうですか。ラーメン屋リスト、全部見たいです。 | とんでもないです、人事の締め切りで焦っていただけなので。明日のお昼にでも、ラーメン屋リストのご説明をじっくり伺えればうれしいです。 |
+| `sick_message` | おはようございます。今日は体の具合が悪いです。会社を休みます。すみません。 | 林課長、おはようございます。熱があるので、今日は休ませていただけませんか。申し訳ありません。 | 林課長、おはようございます。今朝から体調をくずして熱が出てしまい、本日はお休みをいただきたいです。メールは確認するようにします。 | 林課長、おはようございます。朝早くに申し訳ございません。発熱のため、本日はお休みをいただけますでしょうか。メールは随時確認し、明日改めてご報告いたします。 |
+| `suggest_cover` | 中村さんにお願いしたいです。メモは共有フォルダにあります。 | 中村さんにお願いできませんか。メモは共有フォルダに入っています。 | 中村さんがこのお客様に詳しいので、お願いできればと思います。下書きとメモは共有フォルダにあります。 | このお客様の担当経験がある中村さんにお願いするのがよいかと存じます。必要な資料は共有フォルダにまとめてあり、残りの二つの項目に印をつけております。 |
+| `thank_cover` | 中村さん、ありがとうございます。とても助かります。 | 中村さん、本当にありがとうございます。今日は本当に助かりました。 | 急なお願いを引き受けてくださって、ありがとうございます。この借りは必ず返します。戻ったらランチをごちそうさせてください。 | 急なお願いにもかかわらず引き受けていただき、本当に感謝しております。おかげで安心して休めます。戻りましたら、ぜひランチをごちそうさせてください。 |
 
 ## ja: social
 
@@ -2601,7 +2722,7 @@ Framework examples (in Malay):
 
 ## ms: daily-life
 
-Stories: `content/packs/daily-life/targets/ms/story/card_blocked.ink`, `content/packs/daily-life/targets/ms/story/grab_pickup.ink`, `content/packs/daily-life/targets/ms/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ms/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ms/story/mamak_order.ink`, `content/packs/daily-life/targets/ms/story/post_parcel.ink`, `content/packs/daily-life/targets/ms/story/return_item.ink`
+Stories: `content/packs/daily-life/targets/ms/story/card_blocked.ink`, `content/packs/daily-life/targets/ms/story/grab_pickup.ink`, `content/packs/daily-life/targets/ms/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ms/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ms/story/mamak_order.ink`, `content/packs/daily-life/targets/ms/story/phone_plan.ink`, `content/packs/daily-life/targets/ms/story/post_parcel.ink`, `content/packs/daily-life/targets/ms/story/return_item.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -2711,7 +2832,7 @@ Stories: `content/packs/daily-life/targets/ms/story/card_blocked.ink`, `content/
 | `action.new_size` | Next time you buy this brand, choose {value}. | 次にこのブランドで買うときは {value} を選ぶ。 | Next time you buy this brand, choose {value}. |
 | `predict.receipt_first.why` | For an exchange, shops first check the receipt: when you bought it, and the price. Have it ready. | 交換では、店はまずレシートで、いつ買ったか、いくらだったかを確認します。すぐ出せるようにしておきましょう。 | For exchanges, the shop first checks with the receipt when it was bought and how much it was. Keep it ready to show right away. |
 | `game.return_request.hint` | What you did, what is wrong, what you would like, and the detail. | したこと、問題、お願い、くわしい内容の順。 | In the order: what you did, the problem, the request, the details. |
-| `chapter.errands.title` | Errands | 用事 |  |
+| `chapter.errands.title` | Errands | 用事 | Errands |
 | `episode.post_parcel.title` | Posting a parcel | 小包を送る |  |
 | `episode.post_parcel.blurb` | Send a parcel home to Japan from a Malaysian post office, in Malay: what is inside, where it goes, how fast. Then follow it up when it is late. | マレーシアの郵便局から日本の家族に小包を送ります。マレー語で中身、送り先、早さを伝え、届かないときは問い合わせましょう。 | Send a parcel from a Malaysian post office to family in Japan. Convey the contents, destination and speed in Malay, and when it does not arrive, make an inquiry. |
 | `scene.p1_counter.title` | At the counter | 窓口で |  |
@@ -2783,6 +2904,18 @@ Stories: `content/packs/daily-life/targets/ms/story/card_blocked.ink`, `content/
 | `note.landmark` | Landmark | 目印 | Landmark |
 | `note.landmark.why` | Your office is right after it. Easy to miss while chatting. | 会社はそのすぐ先です。話していると見逃しやすいです。 | The office is right past it. When talking, it is easy to miss. |
 | `game.ride_stop_front.hint` | Tolong + verb + place, ya (please ...) | Tolong + 動詞 + 場所, ya（〜してください） | Tolong + verb + place, ya (please ...) |
+| `vocab.prabayar.meaning` | Prepaid. | プリペイドの。 | Prepaid. |
+| `vocab.berulang-alik.meaning` | To commute; to go back and forth. | 通勤する、行き来する。 | To commute; to go back and forth. |
+| `vocab.tangkap layar.meaning` | Screenshot. | スクリーンショット。 | Screenshot. |
+| `episode.phone_plan.title` | The phone plan | スマホのプラン | The smartphone plan |
+| `episode.phone_plan.blurb` | Choose a prepaid plan by saying what you need and what you can spend, resist the upsell, then come back with proof when your data stops working. | 必要なものと予算を伝えてプランを選び、高いプランのおすすめは断りましょう。データが使えなくなったら、証拠を持ってお店に戻ります。 | Say what you need and your budget to choose a plan, and decline the recommendation of a pricier plan. When the data stops working, go back to the shop with proof. |
+| `scene.pp1_the_plan.title` | Choosing a plan | プラン選び | Choosing a plan |
+| `scene.pp2_the_problem.title` | The problem | トラブル | Trouble |
+| `note.renew` | Renewal date | 更新日 | Renewal date |
+| `note.renew.why` | The day your plan starts again each month. Handy if something goes wrong. | 毎月プランが新しくなる日です。トラブルのときに役に立ちます。 | The day each month the plan renews. Useful when there is trouble. |
+| `explain.say_your_needs` | Shop staff can only help if they know what you need. Say how you use your phone and your budget. Then a free gift is easier to say no to. | 店員さんは、あなたに何が必要かわからないと助けられません。スマホの使い方と予算を伝えましょう。そうすれば、プレゼントつきのおすすめも断りやすくなります。 | The shop staff cannot help unless they know what you need. Say how you use your phone and your budget. Then it becomes easier to decline a recommendation that comes with a gift. |
+| `explain.problem_with_proof` | "It's broken" gives staff nothing to check. Say what stopped, when, and show proof (a screenshot). Then ask for one clear fix. | 「壊れています」だけでは、店員さんは何を調べればいいかわかりません。何が、いつから使えないかを言い、証拠（スクリーンショット）を見せて、してほしいことを一つはっきり頼みましょう。 | With only "it is broken", the staff do not know what to check. Say what does not work and since when, show proof (a screenshot), and clearly ask for one thing. |
+| `game.data_problem_front.hint` | Thing + saya + tak jalan + when (... stopped working) | もの + saya + tak jalan + いつ（〜が使えなくなった） | Thing + saya + tak jalan + when (... stopped working) |
 
 Model sentences by band (Malay):
 
@@ -2808,10 +2941,13 @@ Model sentences by band (Malay):
 | `where_from` | Saya dari Jepun. Sekarang saya tinggal di sini. | Saya dari Jepun, tapi dah setahun tinggal di KL. | Asalnya dari Jepun. Saya berpindah ke sini kira-kira setahun lalu, jadi KL sudah mula terasa seperti rumah. | Asalnya dari Jepun, tetapi sudah setahun saya di sini, cukup lama untuk mempunyai pendapat yang kuat tentang nasi lemak! |
 | `direct_turn` | Maaf, pejabat saya selepas stesen minyak. Tolong belok kiri di situ. | Oh, maaf ganggu! Pejabat saya betul-betul selepas stesen minyak, sebelah kiri. | Maaf mencelah, tapi bangunan biru itu betul-betul selepas stesen minyak. Boleh ikut lorong kiri? | Maaf, sekejap ya! Pejabat saya di menara biru sejurus selepas stesen minyak, jadi jika encik boleh mengambil lorong kiri, itu sangat membantu. |
 | `end_ride` | Terima kasih! Selamat pergi ke Osaka! | Terima kasih! Semoga seronok di Osaka. Jangan lupa beli jaket tebal! | Terima kasih banyak, seronok berbual dengan encik. Kirim salam kepada anak encik, dan jangan lupa jaket tebal untuk musim sejuk! | Terima kasih, saya seronok berbual. Semoga perjalanan encik menyeronokkan, dan bawalah jaket yang betul-betul tebal; musim sejuk Osaka bukan main-main. |
+| `state_needs` | Ya. Saya perlu banyak data. Bajet saya RM50. | Ya. Saya selalu tonton video dalam tren, jadi saya perlu banyak data. Bajet saya lebih kurang RM50. | Ya. Saya banyak menstrim video semasa berulang-alik, jadi data paling penting. Sebaik-baiknya bawah RM50 sebulan. | Ya, saya sedang mencari pelan prabayar dengan data yang banyak, kerana saya kerap menstrim video semasa berulang-alik. Sebaik-baiknya tidak melebihi RM50 sebulan. |
+| `decline_upsell` | Tak apa, terima kasih. RM99 mahal sangat. Ada pelan bawah RM50? | Terima kasih, tapi itu mahal untuk saya. Ada pelan bawah RM50? | Fon telinga itu menarik, tapi RM99 dua kali ganda bajet saya. Pelan data apa yang terbaik bawah RM50? | Memang menarik, tetapi jauh melebihi bajet saya. Berapa banyak data yang saya boleh dapat dengan bawah RM50? |
+| `report_data` | Data saya tak jalan. Tapi saya ada 35GB lagi. Tengok. | Data saya tak jalan pagi tadi, tapi saya masih ada 35GB. Ini tangkap layar. | Data saya berhenti berfungsi pagi tadi, walaupun aplikasi menunjukkan 35GB lagi. Ini tangkap layarnya. Boleh tolong semak? | Data saya terputus pagi tadi, walaupun aplikasi menunjukkan baki 35GB; ini tangkap layarnya. Bolehkah anda menyiasat masalah ini? |
 
 ## ms: health
 
-Stories: `content/packs/health/targets/ms/story/clinic_visit.ink`, `content/packs/health/targets/ms/story/dentist_booking.ink`
+Stories: `content/packs/health/targets/ms/story/clinic_visit.ink`, `content/packs/health/targets/ms/story/dentist_booking.ink`, `content/packs/health/targets/ms/story/gym_membership.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -2891,6 +3027,22 @@ Stories: `content/packs/health/targets/ms/story/clinic_visit.ink`, `content/pack
 | `vocab.eja.meaning` | To spell. | つづりを言う。 |  |
 | `vocab.urusan mendadak.meaning` | Something urgent that has come up. | 急な用事。 |  |
 | `vocab.sebaik-baiknya.meaning` | Ideally; preferably. | できれば、なるべく。 |  |
+| `vocab.yuran.meaning` | A fee (for membership, school, a club). | 料金、会費。 | Fee; membership fee. |
+| `vocab.waktu puncak.meaning` | Peak hours; the busiest time. | ピーク時間、混む時間帯。 | Peak time; the crowded hours. |
+| `vocab.tangguh.meaning` | To put off; to pause for a while. | 延期する、一時休む。 | To postpone; to pause for a while. |
+| `chapter.staying-well.title` | Staying well | 健康づくり | Keeping healthy |
+| `episode.gym_membership.title` | The gym | スポーツジム | The sports gym |
+| `episode.gym_membership.blurb` | Join a gym without falling for a plan that doesn't fit your hours. Two months later, pause your membership instead of cancelling it. | 自分の時間に合わないプランに乗せられずに、ジムに入会しましょう。2か月後には、退会ではなく休会を頼みます。 | Join the gym without being talked into a plan that does not fit your hours. Two months later, ask for a break instead of quitting. |
+| `scene.g1_the_counter.title` | At the counter | 受付で | At reception |
+| `scene.g2_the_pause.title` | The pause | 休会 | Taking a break |
+| `note.offpeak` | Off-peak hours | 安いプランの時間 | Hours of the cheap plan |
+| `note.offpeak.why` | The cheap plan only works at these times. Does that fit your evenings? | 安いプランは、この時間しか使えません。夜しか行けないあなたに合いますか。 | The cheap plan can only be used at this time. Does it fit you, who can only go at night? |
+| `note.plan` | Your plan | あなたのプラン | Your plan |
+| `note.plan.why` | The plan you chose. You will need it when you come back to the counter. | 選んだプランです。またカウンターに来たときに必要です。 | The plan you chose. You need it when you come to the counter again. |
+| `explain.gym_plans` | Gyms often push a cheaper "off-peak" plan. It is a good deal only if you can go at those hours. Ask what the plans are before you say yes. | ジムでは、安い「デイタイム」や「オフピーク」のプランをすすめられることがよくあります。その時間に行けるときだけお得です。返事をする前に、どんなプランがあるか聞きましょう。 | At gyms you are often recommended cheap "daytime" or "off-peak" plans. They are a good deal only when you can go at those times. Before answering, ask what plans there are. |
+| `explain.read_the_conditions` | A friendly push is not a reason to agree. Check the condition (here, the hours) against your own life, then say no politely with your reason. | 感じよくすすめられても、それは「はい」と言う理由になりません。条件（ここでは時間）が自分の生活に合うか確かめて、理由を言ってていねいに断りましょう。 | Even if it is recommended nicely, that is not a reason to say yes. Check whether the condition (here, the time) fits your life, give your reason and decline politely. |
+| `explain.pause_not_cancel` | Many gyms let you pause (freeze) a membership for a fee instead of cancelling. Cancelling can cost more, and joining again may mean a new joining fee. Say what you want: pause, not cancel. | 多くのジムでは、退会しなくても、手数料を払えば休会できます。退会すると手数料がかかったり、もう一度入会金を払うことになったりします。「やめる」ではなく「休みたい」とはっきり言いましょう。 | At many gyms you can take a break by paying a fee without quitting. If you quit there may be a fee, or you may have to pay the joining fee again. Say clearly "I want a break", not "I quit". |
+| `game.gym_freeze_front.hint` | Tolong + tangguh + dari + day (please pause from ...) | Tolong + tangguh + dari + 曜日（〜から休会してください） | Tolong + tangguh + dari + day (please pause from ...) |
 
 Model sentences by band (Malay):
 
@@ -2902,10 +3054,13 @@ Model sentences by band (Malay):
 | `confirm_instructions` | Okey. Tiga kali sehari, lepas makan, makan sampai habis. | Jadi, satu biji tiga kali sehari lepas makan, dan saya makan sampai habis, betul? | Saya hendak pastikan: satu biji antibiotik tiga kali sehari selepas makan, dan saya perlu habiskan semuanya? | Biar saya pastikan saya faham: satu biji antibiotik tiga kali sehari selepas makan, habiskan semuanya, dan paracetamol hanya bila perlu, maksimum empat kali sehari? |
 | `book_appt` | Saya hendak jumpa doktor gigi. | Helo, saya hendak buat temu janji dengan doktor gigi. | Hai, saya hendak tempah pemeriksaan dan cuci gigi. | Hai, saya ingin menempah pemeriksaan gigi dan pembersihan karang gigi. Salah satu gigi saya agak ngilu sejak seminggu. |
 | `reschedule` | Saya tidak boleh datang pada hari Selasa. Boleh tukar? | Maaf, saya tidak boleh datang pada hari Selasa. Boleh saya tukar temu janji? | Maaf, ada urusan mendadak pada hari Selasa. Bolehkah temu janji saya dipindahkan ke hari lain lewat minggu ini? | Malangnya, ada urusan mendadak pada hari Selasa. Bolehkah temu janji saya dipindahkan ke hari Khamis atau Jumaat, sebaik-baiknya pada waktu pagi? |
+| `ask_plans` | Ya. Berapa sebulan? | Ya, saya hendak masuk. Berapa yuran sebulan? | Ya, saya berminat untuk menyertai. Ada pakej apa, dan berapa harganya sebulan? | Ya, saya sedang mempertimbangkan untuk menyertai. Boleh terangkan pakej yang ada? Saya biasanya datang waktu malam. |
+| `choose_plan` | Saya datang lepas pukul 7. Saya perlu pakej Penuh. | Saya cuma boleh datang lepas pukul 7, jadi pakej Penuh lebih sesuai. | Pakej itu menarik, tapi saya hanya boleh datang selepas kerja, sekitar pukul 7. Jadi saya ambil pakej Penuh. | Memang menarik, tetapi saya hanya dapat datang selepas pukul 7, jadi pakej itu tidak sesuai. Saya memilih pakej Penuh. |
+| `pause_request` | Saya pergi kerja luar negara enam minggu. Boleh saya stop bayar enam minggu? | Saya kerja di luar negara enam minggu. Boleh saya tangguh keahlian saya? | Saya akan bertugas di luar negara selama enam minggu. Boleh saya menangguhkan keahlian, bukan membatalkannya? | Saya ditugaskan ke luar negara selama enam minggu, jadi saya ingin bertanya sama ada keahlian saya boleh dibekukan buat sementara, bukannya dibatalkan terus. |
 
 ## ms: home-condo
 
-Stories: `content/packs/home-condo/targets/ms/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ms/story/lift_chat.ink`, `content/packs/home-condo/targets/ms/story/new_neighbour.ink`, `content/packs/home-condo/targets/ms/story/noisy_renovation.ink`
+Stories: `content/packs/home-condo/targets/ms/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ms/story/lift_chat.ink`, `content/packs/home-condo/targets/ms/story/new_neighbour.ink`, `content/packs/home-condo/targets/ms/story/noisy_renovation.ink`, `content/packs/home-condo/targets/ms/story/visitor_parking.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -3012,6 +3167,18 @@ Stories: `content/packs/home-condo/targets/ms/story/ceiling_leak.ink`, `content/
 | `note.door` | Door in the photo | 写真のドア | The door in the photo |
 | `note.door.why` | Where the courier left your parcel. | 配達員が荷物を置いた場所です。 | It is where the delivery person left the parcel. |
 | `game.parcel_thanks_front.hint` | Terima kasih sebab + verb + ... (thanks for ...) | Terima kasih sebab + 動詞 + …（〜してくれてありがとう） | Terima kasih sebab + verb + ... (thanks for ...) |
+| `vocab.pelawat.meaning` | Visitor. | 来客、訪問者。 | Visitor. |
+| `episode.visitor_parking.title` | Visitor parking | 来客用駐車場 | Visitors' car park |
+| `episode.visitor_parking.blurb` | Your parents are visiting. Register their car at the guardhouse, spell the plate so it can't be misheard, then check the parking rules. | 両親が遊びに来ます。管理人さんに車を登録しましょう。聞き間違えられないようにナンバーを伝えて、駐車場のルールも確認します。 | Your parents are coming to visit. Register the car with the building manager. Tell him the number so it cannot be misheard, and check the car park rules too. |
+| `scene.v1_at_the_gate.title` | At the gate | 管理人室で | At the manager's office |
+| `scene.v2_the_rules.title` | The rules | ルール | The rules |
+| `note.plate` | Car plate | 車のナンバー | Car number |
+| `note.plate.why` | You will need to say it clearly, piece by piece. | 一つずつ、はっきり言う必要があります。 | You need to say it clearly, one by one. |
+| `note.hours` | Visitor time limit | 来客用の時間制限 | Time limit for visitors |
+| `note.hours.why` | Stay longer and the barrier charges a fee. Someone will ask you. | これより長くとめると料金がかかります。あとで聞かれます。 | If you park longer than this, there is a charge. You will be asked later. |
+| `explain.condo_visitors` | Many condos have numbered visitor bays and a time limit. Register visitors in advance (often in an app or at the guardhouse) and pass the rules on to them. | 多くのマンションには、番号つきの来客用駐車スペースと時間制限があります。事前に（アプリや管理人室で）登録して、来る人にもルールを伝えましょう。 | Many condominiums have numbered visitor spaces and a time limit. Register in advance (in an app or at the manager's office), and tell the visitors the rules too. |
+| `game.guard_thanks_front.hint` | Terima kasih lagi, + selamat + time of day! | Terima kasih lagi, + selamat + 時間帯！ | Terima kasih lagi, + selamat + time of day! |
+| `explain.spell_plates` | Letters like B and V, or M and N, are easy to mishear. Say plates slowly, letter by letter, and use words for letters (V for Victor). Numbers can be grouped: "double eight". | BとV、MとNなどは聞き間違えやすい字です。ナンバーはゆっくり一字ずつ言い、字には例の言葉を使いましょう（V for Victor）。数字はまとめて言うこともできます（double eight＝88）。 | Letters such as B and V, or M and N, are easy to mishear. Say the plate slowly one letter at a time and use example words for letters (V for Victor). Numbers can be grouped (double eight = 88). |
 
 Model sentences by band (Malay):
 
@@ -3028,10 +3195,13 @@ Model sentences by band (Malay):
 | `settling_in` | Ya, terima kasih. Tempat ini bagus. | Ya, terima kasih! Semua orang di sini baik sangat. | Sedikit demi sedikit, terima kasih! Di sini jauh lebih senyap berbanding rumah lama saya. | Perlahan-lahan, terima kasih. Suasananya jauh lebih tenang berbanding kediaman saya dahulu, dan saya sangat menghargainya. |
 | `steer_back` | Haha! Encik, ada bungkusan sampai ke pintu encik? | Merah jambu, wah! Oh ya, ada bungkusan saya sampai ke rumah encik tak? Silap hantar. | Merah jambu memang luar biasa! Bercakap pasal penghantaran, saya rasa bungkusan saya tersalah hantar ke pintu encik. Encik ada nampak? | Saya pun teringin melihatnya! Sebenarnya, itu mengingatkan saya: bungkusan saya mungkin diletakkan di hadapan pintu encik secara tidak sengaja. Encik ada terjumpa sebuah kotak coklat kecil? |
 | `thank_neighbour` | Terima kasih banyak! Encik baik sangat. | Terima kasih sebab simpan bungkusan saya! Nanti saya bawa kopi untuk encik, ya? | Terima kasih banyak kerana menyimpannya; kalau tidak, mungkin ada orang yang mengambilnya. Nanti saya hantar kuih untuk encik. | Saya sangat menghargai kesudian encik menjaganya; bungkusan itu mungkin hilang jika tidak. Izinkan saya menghantar sedikit kuih nanti sebagai tanda terima kasih. |
+| `register_visitor` | Ibu bapa saya datang hari Sabtu. Boleh mereka parkir sini? | Ibu bapa saya datang hari Sabtu. Boleh saya daftar kereta mereka untuk parkir pelawat? | Hai, ibu bapa saya akan datang hari Sabtu. Boleh saya mendaftarkan kereta mereka untuk parkir pelawat? | Hai, ibu bapa saya akan melawat Sabtu ini. Bolehkah saya mendaftarkan kereta mereka lebih awal untuk parkir pelawat? |
+| `spell_plate` | W, V, A, lapan, lapan, satu, dua. | W, V, A, kemudian lapan, lapan, satu, dua. | W untuk Whiskey, V untuk Victor, A untuk Alpha, kemudian lapan, lapan, satu, dua. | Boleh: W untuk Whiskey, V untuk Victor, A untuk Alpha, kemudian lapan berganda, satu, dua. |
+| `thank_guard` | Terima kasih sebab tolong saya hari Sabtu. | Terima kasih sebab daftar kereta itu. Ibu bapa saya senang jumpa petak parkir. | Terima kasih kerana uruskan parkir itu. Ibu bapa saya terus jumpa petak pelawat. | Terima kasih kerana menguruskan parkir pada hari Sabtu; ibu bapa saya terus menemui petak pelawat, jadi lawatan mereka jauh lebih mudah. |
 
 ## ms: office
 
-Stories: `content/packs/office/targets/ms/story/chatty_colleague.ink`, `content/packs/office/targets/ms/story/extra_task.ink`, `content/packs/office/targets/ms/story/meeting_disagree.ink`, `content/packs/office/targets/ms/story/report_deadline.ink`, `content/packs/office/targets/ms/story/team_dinner.ink`
+Stories: `content/packs/office/targets/ms/story/chatty_colleague.ink`, `content/packs/office/targets/ms/story/extra_task.ink`, `content/packs/office/targets/ms/story/meeting_disagree.ink`, `content/packs/office/targets/ms/story/report_deadline.ink`, `content/packs/office/targets/ms/story/sick_day.ink`, `content/packs/office/targets/ms/story/team_dinner.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -3161,6 +3331,19 @@ Stories: `content/packs/office/targets/ms/story/chatty_colleague.ink`, `content/
 | `scene.cc1_the_form.title` | The form | 休暇届 | The leave form |
 | `scene.cc2_back_on_track.title` | Back on track | 本題に戻る | Back to the main topic |
 | `game.steer_back_order.hint` | React, bridge (sebelum saya terlupa), ask, give the reason. | 反応する、つなぐ（sebelum saya terlupa）、頼む、理由を言う。 | React, connect (sebelum saya terlupa), ask, say the reason. |
+| `vocab.pantau.meaning` | To keep an eye on; to monitor. | 見守る、チェックし続ける。 | To keep checking; to monitor. |
+| `vocab.folder kongsi.meaning` | Shared folder. | 共有フォルダ。 | Shared folder. |
+| `vocab.terhutang budi.meaning` | To owe someone a favour; to be grateful. | 恩がある、借りがある。 | To owe a debt of gratitude. |
+| `episode.sick_day.title` | Calling in sick | 病欠の連絡 | Calling in sick |
+| `episode.sick_day.blurb` | You wake up with a fever and a report due today. Tell your manager, suggest who can finish it, then hand it over clearly and thank your colleague. | 熱が出たのに、今日締め切りのレポートがあります。上司に連絡し、だれに頼むかを提案して、はっきり引き継ぎ、同僚にお礼を言いましょう。 | You have a fever, but there is a report due today. Contact your boss, propose who to ask, hand over clearly, and thank your colleague. |
+| `scene.sd1_the_message.title` | The message | 連絡 | Contacting |
+| `scene.sd2_the_handover.title` | The handover | 引き継ぎ | Handover |
+| `note.due` | Report deadline | レポートの締め切り | Report deadline |
+| `note.due.why` | Whoever finishes the report needs to know this. | レポートを仕上げる人は、これを知っておく必要があります。 | The person who finishes the report needs to know this. |
+| `predict.sick_message.why` | A good sick message is short: you are unwell, you are not coming in, and what is urgent today. Your manager needs to plan, not read your symptoms. | よい病欠の連絡は短いものです。体調が悪いこと、出社できないこと、今日急ぎの仕事は何か。上司に必要なのは段取りを考える情報で、症状のくわしい説明ではありません。 | A good sick message is short: you are unwell, you cannot come in, and what is urgent today. Your boss needs information to plan, not a detailed account of symptoms. |
+| `explain.sick_message_tips` | Two words like "Not coming" can sound cold or worrying. Add a greeting, a short reason and one line about work, so your manager knows you are OK and can plan. | 「今日行けません」だけだと、冷たく聞こえたり、心配させたりします。あいさつ、短い理由、仕事について一言を加えれば、上司も安心して段取りできます。日本では、上司への連絡は敬語で、「申し訳ありません」をそえるのが普通です。 | Saying only "I can't come today" can sound cold or worrying. Add a greeting, a short reason and a word about work, and your boss can plan without worry. In Japan, contact your boss in keigo and add "申し訳ありません". |
+| `explain.suggest_cover` | When you are off, the work still needs doing. Offer a name and where the files are. It shows you care about the team, not just about yourself. | 休むときも、仕事は残ります。だれに頼めるか、資料がどこにあるかを伝えましょう。自分のことだけでなく、チームのことも考えていると伝わります。 | Even when you are off, the work remains. Say who could do it and where the materials are. It shows you are thinking of the team, not only yourself. |
+| `game.handover_order.hint` | Apologise (maaf sebab tiba-tiba), ask, say when, say where. | 謝る（maaf sebab tiba-tiba）、頼む、いつまでか、どこにあるか。 | Apologise (maaf sebab tiba-tiba), ask, by when, where. |
 
 Model sentences by band (Malay):
 
@@ -3180,6 +3363,9 @@ Model sentences by band (Malay):
 | `ask_signature` | Hai! Ya, sedap. Boleh tandatangan borang cuti saya? | Hai! Sedap sangat. Maaf, saya nak cepat. Boleh tandatangan borang cuti saya? HR nak hari ini. | Memang sedap! Maaf kerana terus ke pokok persoalan, boleh tandatangan borang cuti saya? HR perlukannya sebelum pukul lima hari ini. | Memang sedap! Saya ingin berbual lama, tetapi saya sedang berkejar dengan masa: boleh tandatangani borang cuti saya? HR menutup penerimaan pada pukul lima. |
 | `steer_back` | Seronoknya! Tapi boleh tandatangan borang saya dulu? | Wah, saya nak dengar cerita itu! Tapi boleh tandatangan borang saya dulu? HR nak sebelum pukul 5. | Bunyinya sangat menarik; cerita semua masa makan tengah hari nanti? Sebelum saya terlupa, boleh tandatangan borang ini? HR perlukannya sebelum pukul lima. | Saya mahu dengar tentang semua kedai ramen itu, mungkin semasa makan tengah hari esok? Supaya saya tidak terlepas tarikh tutup HR pukul lima, boleh tandatangani borang ini dahulu? |
 | `offer_later` | Tak apa! Cerita pasal Jepun masa makan tengah hari esok. | Tak apa langsung! Saya memang nak dengar cerita Jepun. Makan tengah hari esok? | Jangan minta maaf, saya memang berminat! Makan tengah hari esok? Saya nak tengok senarai ramen itu. | Tidak mengapa, saya cuma tergesa-gesa kerana HR. Makan tengah hari esok? Saya menantikan taklimat penuh tentang senarai ramen itu. |
+| `sick_message` | Selamat pagi, Encik Lim. Saya sakit hari ini. Saya tak boleh datang kerja. | Selamat pagi, Encik Lim. Saya demam, jadi saya tak dapat masuk pejabat hari ini. Maaf. | Selamat pagi, Encik Lim. Saya bangun dengan demam, jadi saya tidak dapat masuk hari ini. Saya akan pantau e-mel. | Selamat pagi, Encik Lim. Maaf, saya diserang demam dan tidak dapat hadir hari ini. Saya akan menyemak e-mel apabila boleh dan memaklumkan perkembangan esok. |
+| `suggest_cover` | Daniel boleh buat. Nota saya ada dalam folder kongsi. | Boleh Daniel tolong buat? Nota saya ada dalam folder kongsi. | Daniel kenal pelanggan itu, jadi dia boleh menyiapkannya. Draf dan nota saya ada dalam folder kongsi. | Daniel paling sesuai; dia kenal pelanggan itu. Semua yang dia perlukan ada dalam folder kongsi, dan saya sudah menandakan dua bahagian terakhir. |
+| `thank_cover` | Terima kasih, Daniel. Awak banyak tolong saya. | Terima kasih banyak, Daniel. Awak betul-betul tolong saya hari ini. | Terima kasih kerana ambil alih tugas ini, Daniel. Saya terhutang budi. Saya belanja makan tengah hari bila saya balik. | Saya sangat menghargai bantuan awak, Daniel; awak telah meringankan beban fikiran saya. Makan tengah hari saya belanja apabila saya kembali. |
 
 ## ms: social
 

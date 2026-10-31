@@ -407,5 +407,94 @@
         "natural_idiom"
       ]
     }
+  },
+  "sick_message": {
+    "1": {
+      "text": "Good morning. I am sick today. I can't come to work.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Good morning, Mr Lim. I have a fever, so I can't come in today. Sorry.",
+      "features": [
+        "polite_opener",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "Morning, Mr Lim. I've woken up with a fever, so I won't be able to come in today. I'll keep an eye on my email.",
+      "features": [
+        "gives_reason",
+        "offers_own_action"
+      ]
+    },
+    "4": {
+      "text": "Morning, Mr Lim. I'm afraid I've come down with a fever and won't make it in today. I'll check my email when I can and update you tomorrow.",
+      "features": [
+        "apology_opener",
+        "phrasal_verb",
+        "offers_own_action"
+      ]
+    }
+  },
+  "suggest_cover": {
+    "1": {
+      "text": "Daniel can finish it. My notes are in the shared folder.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Could Daniel finish it? My notes are in the shared folder.",
+      "features": [
+        "possibility_question",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "Daniel knows the client, so he could finish it. My draft and notes are in the shared folder.",
+      "features": [
+        "gives_reason",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "Daniel's the best person for it; he knows the client. Everything he needs is in the shared folder, and I've flagged the last two sections.",
+      "features": [
+        "gives_reason",
+        "precise_detail",
+        "offers_own_action"
+      ]
+    }
+  },
+  "thank_cover": {
+    "1": {
+      "text": "Thank you, Daniel. You help me a lot.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Thank you so much, Daniel. You really saved me today.",
+      "features": [
+        "intensifier"
+      ]
+    },
+    "3": {
+      "text": "Thanks so much for taking this on, Daniel. I owe you one. I'll buy you lunch when I'm back.",
+      "features": [
+        "natural_idiom",
+        "offers_own_action"
+      ]
+    },
+    "4": {
+      "text": "I really appreciate you stepping in, Daniel; you've taken a weight off my mind. Lunch is on me when I'm back.",
+      "features": [
+        "appreciation_verb",
+        "natural_idiom",
+        "offers_own_action"
+      ]
+    }
   }
 }

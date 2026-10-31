@@ -323,5 +323,92 @@
         "humble_keigo"
       ]
     }
+  },
+  "register_visitor": {
+    "1": {
+      "text": "土曜日に両親が来ます。車をとめてもいいですか。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "土曜日に両親が来るんですが、来客用の駐車場を使えますか。",
+      "features": [
+        "polite_opener",
+        "basic_request"
+      ]
+    },
+    "3": {
+      "text": "土曜日に両親が車で来るので、来客用駐車場の登録をお願いしたいんですが。",
+      "features": [
+        "possibility_question",
+        "specifies_time"
+      ]
+    },
+    "4": {
+      "text": "今週の土曜日に両親が車で参りますので、来客用駐車場を事前に登録させていただけますか。",
+      "features": [
+        "possibility_question",
+        "precise_noun",
+        "humble_keigo"
+      ]
+    }
+  },
+  "spell_plate": {
+    "1": {
+      "text": "品川、500、「さ」、12-34です。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "品川の500、ひらがなは「さ」、番号は12-34です。",
+      "features": [
+        "linked_clauses"
+      ]
+    },
+    "3": {
+      "text": "品川500、「さくら」の「さ」、いち・にの、さん・よんです。",
+      "features": [
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "はい、品川の500、ひらがなは「さくら」の「さ」で、番号はいち・に、さん・よんです。",
+      "features": [
+        "precise_detail",
+        "natural_idiom",
+        "humble_keigo"
+      ]
+    }
+  },
+  "thank_guard": {
+    "1": {
+      "text": "土曜日はありがとうございました。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "車の登録、ありがとうございました。両親もすぐ駐車場がわかりました。",
+      "features": [
+        "reason_phrase"
+      ]
+    },
+    "3": {
+      "text": "駐車場の件、ありがとうございました。両親も来客用の場所がすぐわかって、助かりました。",
+      "features": [
+        "explains_effect",
+        "phrasal_verb"
+      ]
+    },
+    "4": {
+      "text": "土曜日は駐車場の件でお世話になりました。おかげさまで、両親もすぐに場所がわかり、とても助かりました。",
+      "features": [
+        "appreciation_verb",
+        "explains_effect",
+        "humble_keigo"
+      ]
+    }
   }
 }

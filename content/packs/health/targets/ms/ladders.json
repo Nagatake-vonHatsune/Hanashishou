@@ -176,5 +176,98 @@
         "affixed_verbs"
       ]
     }
+  },
+  "ask_plans": {
+    "1": {
+      "text": "Ya. Berapa sebulan?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Ya, saya hendak masuk. Berapa yuran sebulan?",
+      "features": [
+        "polite_opener"
+      ]
+    },
+    "3": {
+      "text": "Ya, saya berminat untuk menyertai. Ada pakej apa, dan berapa harganya sebulan?",
+      "features": [
+        "polite_opener",
+        "linked_clauses",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Ya, saya sedang mempertimbangkan untuk menyertai. Boleh terangkan pakej yang ada? Saya biasanya datang waktu malam.",
+      "features": [
+        "indirect_request",
+        "adds_detail",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "choose_plan": {
+    "1": {
+      "text": "Saya datang lepas pukul 7. Saya perlu pakej Penuh.",
+      "features": [
+        "gives_reason"
+      ]
+    },
+    "2": {
+      "text": "Saya cuma boleh datang lepas pukul 7, jadi pakej Penuh lebih sesuai.",
+      "features": [
+        "reason_phrase"
+      ]
+    },
+    "3": {
+      "text": "Pakej itu menarik, tapi saya hanya boleh datang selepas kerja, sekitar pukul 7. Jadi saya ambil pakej Penuh.",
+      "features": [
+        "contrast",
+        "reason_phrase",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Memang menarik, tetapi saya hanya dapat datang selepas pukul 7, jadi pakej itu tidak sesuai. Saya memilih pakej Penuh.",
+      "features": [
+        "softened_refusal",
+        "phrasal_verb",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "pause_request": {
+    "1": {
+      "text": "Saya pergi kerja luar negara enam minggu. Boleh saya stop bayar enam minggu?",
+      "features": [
+        "basic_request",
+        "duration"
+      ]
+    },
+    "2": {
+      "text": "Saya kerja di luar negara enam minggu. Boleh saya tangguh keahlian saya?",
+      "features": [
+        "possibility_question",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "Saya akan bertugas di luar negara selama enam minggu. Boleh saya menangguhkan keahlian, bukan membatalkannya?",
+      "features": [
+        "possibility_question",
+        "offers_alternative",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Saya ditugaskan ke luar negara selama enam minggu, jadi saya ingin bertanya sama ada keahlian saya boleh dibekukan buat sementara, bukannya dibatalkan terus.",
+      "features": [
+        "indirect_request",
+        "offers_alternative",
+        "natural_idiom",
+        "affixed_verbs"
+      ]
+    }
   }
 }

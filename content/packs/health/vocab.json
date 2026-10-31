@@ -824,5 +824,85 @@
         "I need to change my appointment."
       ]
     }
+  },
+  "off-peak": {
+    "band": 3,
+    "pos": "adjective",
+    "synonyms": [
+      "quiet-time"
+    ],
+    "antonyms": [
+      "peak"
+    ],
+    "collocations": [
+      "off-peak plan",
+      "off-peak hours"
+    ],
+    "examples": {
+      "2": "The off-peak plan is cheaper.",
+      "3": "Off-peak means before 5pm."
+    },
+    "gap": {
+      "sentence": "The ___ plan is cheaper, but only before 5pm.",
+      "distractors": [
+        "of-peak",
+        "top-peak"
+      ],
+      "answer": "off-peak"
+    }
+  },
+  "go with": {
+    "band": 4,
+    "pos": "phrasal verb",
+    "synonyms": [
+      "choose",
+      "pick"
+    ],
+    "antonyms": [
+      "turn down"
+    ],
+    "collocations": [
+      "go with the full plan",
+      "I'll go with that"
+    ],
+    "examples": {
+      "3": "I'll go with the full plan.",
+      "4": "I think I'll go with the second option."
+    },
+    "gap": {
+      "sentence": "I'll go ___ the full plan, thanks.",
+      "distractors": [
+        "for to",
+        "at"
+      ],
+      "answer": "with"
+    }
+  },
+  "freeze": {
+    "band": 4,
+    "pos": "verb",
+    "synonyms": [
+      "pause",
+      "suspend"
+    ],
+    "antonyms": [
+      "cancel"
+    ],
+    "collocations": [
+      "freeze a membership",
+      "freeze an account"
+    ],
+    "examples": {
+      "3": "Can I freeze my membership?",
+      "4": "I'd like to freeze it rather than cancel."
+    },
+    "gap": {
+      "sentence": "Could I ___ my membership while I travel?",
+      "distractors": [
+        "froze",
+        "fridge"
+      ],
+      "answer": "freeze"
+    }
   }
 }

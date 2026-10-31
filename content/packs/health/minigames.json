@@ -16,5 +16,14 @@
       "want",
       "make"
     ]
+  },
+  "gym_freeze_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "Please freeze it from Monday.",
+    "distractors": [
+      "cancel",
+      "Friday"
+    ]
   }
 }

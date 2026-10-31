@@ -166,5 +166,92 @@
         "specifies_time"
       ]
     }
+  },
+  "ask_plans": {
+    "1": {
+      "text": "Yes. How much is it per month?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Yes, please. How much is a monthly membership?",
+      "features": [
+        "polite_opener"
+      ]
+    },
+    "3": {
+      "text": "Yes, I'd like to join. What plans do you have, and how much are they a month?",
+      "features": [
+        "polite_opener",
+        "linked_clauses"
+      ]
+    },
+    "4": {
+      "text": "Yes, I'm thinking of joining. Could you walk me through the plans? I'd mainly come in the evenings.",
+      "features": [
+        "indirect_request",
+        "adds_detail"
+      ]
+    }
+  },
+  "choose_plan": {
+    "1": {
+      "text": "I come after 7pm. I need the full plan.",
+      "features": [
+        "gives_reason"
+      ]
+    },
+    "2": {
+      "text": "I can only come after 7pm, so the full plan is better for me.",
+      "features": [
+        "reason_phrase"
+      ]
+    },
+    "3": {
+      "text": "Off-peak sounds good, but I can only come after work, around 7. So I'll take the full plan.",
+      "features": [
+        "contrast",
+        "reason_phrase"
+      ]
+    },
+    "4": {
+      "text": "It's tempting, but I can only make it after 7pm, so off-peak wouldn't work for me. I'll go with the full plan.",
+      "features": [
+        "softened_refusal",
+        "phrasal_verb"
+      ]
+    }
+  },
+  "pause_request": {
+    "1": {
+      "text": "I travel for six weeks. Can I stop paying for six weeks?",
+      "features": [
+        "basic_request",
+        "duration"
+      ]
+    },
+    "2": {
+      "text": "I'm travelling for work for six weeks. Can I pause my membership?",
+      "features": [
+        "possibility_question",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "I'll be away for work for six weeks. Is it possible to pause my membership rather than cancel it?",
+      "features": [
+        "possibility_question",
+        "offers_alternative"
+      ]
+    },
+    "4": {
+      "text": "I'm away on a work posting for six weeks, so I was wondering if I could freeze my membership rather than cancel it altogether.",
+      "features": [
+        "indirect_request",
+        "offers_alternative",
+        "natural_idiom"
+      ]
+    }
   }
 }

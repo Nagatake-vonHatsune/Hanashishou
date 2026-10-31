@@ -733,5 +733,78 @@
         "sekali-sekala"
       ]
     }
+  },
+  "yuran": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "bayaran"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "yuran bulanan",
+      "yuran keahlian"
+    ],
+    "examples": {
+      "2": "Berapa yuran sebulan?",
+      "3": "Yuran keahlian RM150 sebulan."
+    },
+    "gap": {
+      "sentence": "Berapa ___ gim ini sebulan?",
+      "distractors": [
+        "yakin",
+        "ulang"
+      ]
+    }
+  },
+  "waktu puncak": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "waktu sibuk"
+    ],
+    "antonyms": [
+      "luar waktu puncak"
+    ],
+    "collocations": [
+      "luar waktu puncak"
+    ],
+    "examples": {
+      "3": "Pakej luar waktu puncak lebih murah.",
+      "4": "Gim sesak pada waktu puncak."
+    },
+    "gap": {
+      "sentence": "Pakej luar ___ hanya sebelum 5 petang.",
+      "distractors": [
+        "waktu pucat",
+        "waktu pusat"
+      ],
+      "answer": "waktu puncak"
+    }
+  },
+  "tangguh": {
+    "band": 2,
+    "pos": "verb",
+    "synonyms": [
+      "tunda"
+    ],
+    "antonyms": [
+      "teruskan"
+    ],
+    "collocations": [
+      "tangguh keahlian",
+      "tangguh mesyuarat"
+    ],
+    "examples": {
+      "2": "Boleh saya tangguh keahlian?",
+      "3": "Saya mahu tangguh, bukan batal."
+    },
+    "gap": {
+      "sentence": "Boleh saya ___ keahlian saya enam minggu?",
+      "distractors": [
+        "tanggung",
+        "tanggal"
+      ]
+    }
   }
 }

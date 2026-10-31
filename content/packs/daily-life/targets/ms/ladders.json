@@ -601,5 +601,105 @@
         "affixed_verbs"
       ]
     }
+  },
+  "state_needs": {
+    "1": {
+      "text": "Ya. Saya perlu banyak data. Bajet saya RM50.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Ya. Saya selalu tonton video dalam tren, jadi saya perlu banyak data. Bajet saya lebih kurang RM50.",
+      "features": [
+        "gives_reason",
+        "time_estimate"
+      ]
+    },
+    "3": {
+      "text": "Ya. Saya banyak menstrim video semasa berulang-alik, jadi data paling penting. Sebaik-baiknya bawah RM50 sebulan.",
+      "features": [
+        "reason_phrase",
+        "hedge",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Ya, saya sedang mencari pelan prabayar dengan data yang banyak, kerana saya kerap menstrim video semasa berulang-alik. Sebaik-baiknya tidak melebihi RM50 sebulan.",
+      "features": [
+        "natural_idiom",
+        "reason_phrase",
+        "hedge",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "decline_upsell": {
+    "1": {
+      "text": "Tak apa, terima kasih. RM99 mahal sangat. Ada pelan bawah RM50?",
+      "features": [
+        "softened_refusal",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Terima kasih, tapi itu mahal untuk saya. Ada pelan bawah RM50?",
+      "features": [
+        "softened_refusal",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "Fon telinga itu menarik, tapi RM99 dua kali ganda bajet saya. Pelan data apa yang terbaik bawah RM50?",
+      "features": [
+        "contrast",
+        "possibility_question",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Memang menarik, tetapi jauh melebihi bajet saya. Berapa banyak data yang saya boleh dapat dengan bawah RM50?",
+      "features": [
+        "contrast",
+        "natural_idiom",
+        "indirect_request",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "report_data": {
+    "1": {
+      "text": "Data saya tak jalan. Tapi saya ada 35GB lagi. Tengok.",
+      "features": [
+        "basic_statement",
+        "shows_proof"
+      ]
+    },
+    "2": {
+      "text": "Data saya tak jalan pagi tadi, tapi saya masih ada 35GB. Ini tangkap layar.",
+      "features": [
+        "contrast",
+        "shows_proof"
+      ]
+    },
+    "3": {
+      "text": "Data saya berhenti berfungsi pagi tadi, walaupun aplikasi menunjukkan 35GB lagi. Ini tangkap layarnya. Boleh tolong semak?",
+      "features": [
+        "contrast",
+        "shows_proof",
+        "direct_request",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Data saya terputus pagi tadi, walaupun aplikasi menunjukkan baki 35GB; ini tangkap layarnya. Bolehkah anda menyiasat masalah ini?",
+      "features": [
+        "contrast",
+        "shows_proof",
+        "indirect_request",
+        "phrasal_verb",
+        "affixed_verbs"
+      ]
+    }
   }
 }
