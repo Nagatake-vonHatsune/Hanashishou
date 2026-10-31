@@ -61,6 +61,44 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `tut.start` | Start the tutorial | チュートリアルを始める | Start the tutorial | Mula tutorial |
 | `tut.checkFirst` | Find my level first | 先にレベルをチェックする | Check my level first | Cari tahap saya dulu |
 | `tut.skip` | Skip the tutorial: I know how to play | チュートリアルをスキップ（遊び方はわかる） | Skip the tutorial (I know how to play) | Langkau tutorial: saya tahu cara main |
+| `comfort.title` | Make it comfortable | 見やすく設定しましょう | Let's make it easy to see | Jadikan ia selesa |
+| `comfort.intro` | Before we start, let's set things up so they are easy to read. One step at a time; you can change all of this later in Settings. | 始める前に、読みやすいように設定しましょう。一つずつ進めます。あとで「設定」からいつでも変えられます。 | Before starting, let's set things to be easy to read. One step at a time; you can change it any time later in Settings. | Sebelum mula, mari tetapkan supaya mudah dibaca. Satu langkah demi satu; anda boleh tukar semua ini kemudian dalam Tetapan. |
+| `comfort.stepOf` | Step {n} of {total} | ステップ {n}／{total} | Step {n} of {total} | Langkah {n} daripada {total} |
+| `comfort.language` | Your languages | 言語 | Languages | Bahasa anda |
+| `comfort.language.hint` | Which language are you learning, and which language should buttons and explanations use? | どの言語を学びますか。ボタンや説明はどの言語で表示しますか。 | Which language will you learn? Which language should buttons and explanations use? | Bahasa apa yang anda pelajari, dan bahasa apa untuk butang dan penerangan? |
+| `comfort.textSize` | Text size | 文字の大きさ | Text size | Saiz teks |
+| `comfort.textSize.hint` | Pick the size you can read comfortably at arm's length. The preview below changes as you tap. | 腕をのばした距離で楽に読める大きさを選んでください。タップすると、下のプレビューが変わります。 | Choose a size you can read comfortably at arm's length. The preview below changes when you tap. | Pilih saiz yang anda boleh baca dengan selesa dari jarak lengan. Pratonton di bawah berubah bila anda ketik. |
+| `comfort.theme` | Colour theme | テーマの色 | Colour theme | Tema warna |
+| `comfort.theme.hint` | Choose the colours you like. Dark mode follows your phone's setting. | 好きな色を選んでください。ダークモードはスマホの設定に合わせます。 | Choose colours you like. Dark mode follows your phone's setting. | Pilih warna yang anda suka. Mod gelap mengikut tetapan telefon anda. |
+| `comfort.contrast` | Contrast | コントラスト | Contrast | Kontras |
+| `comfort.contrast.hint` | High contrast uses black and white with solid borders: easier in bright sunlight or if small grey text is hard to see. | 高コントラストは白黒とはっきりした枠線を使います。明るい日差しの下や、小さな灰色の文字が見えにくいときに便利です。 | High contrast uses black and white with clear borders. Helpful in strong sunlight or when small grey text is hard to see. | Kontras tinggi guna hitam putih dengan sempadan tebal: lebih mudah di bawah cahaya matahari terang atau jika teks kelabu kecil sukar dilihat. |
+| `comfort.furigana` | Furigana | ふりがな | Furigana | Furigana |
+| `comfort.furigana.hint` | Small hiragana over kanji, so you can read new words. "Bands 1–2" shows them while you are a beginner and hides them as you level up. | 漢字の上に小さいひらがなを表示します。「レベル1〜2」にすると、初級のうちは表示され、レベルが上がると消えます。 | Small hiragana over kanji. With "Levels 1–2" they show while you are a beginner and disappear as you level up. | Hiragana kecil di atas kanji, supaya anda boleh baca perkataan baharu. "Tahap 1–2" menunjukkannya semasa anda masih pemula dan menyembunyikannya bila tahap naik. |
+| `comfort.preview` | Preview | プレビュー | Preview | Pratonton |
+| `comfort.sample` | This is how explanations, buttons and links will look. | 説明やボタン、リンクはこのように表示されます。 | Explanations, buttons and links will look like this. | Beginilah rupa penerangan, butang dan pautan. |
+| `comfort.sampleButton` | A button | ボタン | Button | Butang |
+| `comfort.sampleLink` | A link | リンク | Link | Pautan |
+| `comfort.next` | Next | 次へ | Next | Seterusnya |
+| `comfort.finish` | Looks good | これでOK | This is fine | Nampak bagus |
+| `comfort.skip` | Skip: keep the defaults | スキップ（初期設定のまま） | Skip (keep the default settings) | Langkau: kekalkan tetapan asal |
+| `warmup.title` | Warm-up | ウォームアップ | Warm-up | Memanaskan badan |
+| `warmup.home.sub` | 2 minutes, six easy questions to get going | 2分、やさしい6問で準備運動 | 2 minutes, six easy questions to get started | 2 minit, enam soalan mudah untuk bermula |
+| `warmup.intro` | Fill the gap. We start easy and go up a little each time you get two right. | 空欄をうめましょう。やさしいところから始めて、2問続けて正解するたびに少しずつ上がります。 | Fill in the blank. We start easy and go up a little every time you get two right in a row. | Isi tempat kosong. Kita mula dengan mudah dan naik sedikit setiap kali anda betul dua kali. |
+| `warmup.progress` | Question {n} of {total} | {total}問中 {n}問目 | Question {n} of {total} | Soalan {n} daripada {total} |
+| `warmup.cheer.1` | Nice one! | いいですね！ | Nice! | Bagus! |
+| `warmup.cheer.2` | That's it, you've got this. | その調子です！ | That's the way! | Macam itulah, anda boleh! |
+| `warmup.cheer.3` | Spot on. | ばっちりです。 | Spot on. | Tepat sekali. |
+| `warmup.ease.1` | No problem: that one was tricky. Here comes another. | 大丈夫、今のはちょっと難しかったですね。次へ行きましょう。 | No problem, that one was a bit hard. On to the next. | Tak apa: yang itu agak sukar. Ini satu lagi. |
+| `warmup.ease.2` | Good try. Mistakes are how we learn. | いい挑戦でした。まちがいから学ぶものです。 | Good try. We learn from mistakes. | Cubaan yang bagus. Kita belajar daripada kesilapan. |
+| `warmup.up` | Going up a level! | レベルアップ！ | Level up! | Naik satu tahap! |
+| `warmup.score` | {right} of {total} right | {total}問中 {right}問正解 | {right} of {total} correct | {right} daripada {total} betul |
+| `warmup.reached` | You warmed up to: {band} | ウォームアップで到達したレベル：{band} | Level reached in the warm-up: {band} | Anda sampai ke tahap: {band} |
+| `warmup.end.good` | Great warm-up! You're ready for a real conversation. | いいウォームアップでした！本番の会話の準備ができましたね。 | A great warm-up! You are ready for a real conversation. | Memanaskan badan yang hebat! Anda sudah sedia untuk perbualan sebenar. |
+| `warmup.end.gentle` | Well done for warming up. Let's start with something comfortable. | ウォームアップおつかれさまでした。まずは無理のないところから始めましょう。 | Well done on the warm-up. Let's start with something comfortable. | Syabas kerana memanaskan badan. Mari mula dengan sesuatu yang selesa. |
+| `warmup.keep` | Start conversations at {band} | {band}で会話を始める | Start conversations at {band} | Mula perbualan di {band} |
+| `warmup.play` | Play a conversation | 会話をプレイする | Play a conversation | Main satu perbualan |
+| `warmup.check` | Take the full Level Check | レベルチェックを受ける | Take the full Level Check | Ambil Semakan Tahap penuh |
+| `warmup.again` | Warm up again | もう一度ウォームアップ | Warm up once more | Memanaskan badan sekali lagi |
 | `home.tutorial.again` | How to play (tutorial) | 遊び方（チュートリアル） |  | Cara bermain (tutorial) |
 | `lc.title` | Level check | レベルチェック | Level check | Semakan tahap |
 | `lc.home.sub.new` | About 10 minutes: find your starting level | 約10分：始めるレベルを見つけよう | About 10 minutes: let's find the level to start at | Lebih kurang 10 minit: cari tahap permulaan anda |

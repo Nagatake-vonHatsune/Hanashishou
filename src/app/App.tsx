@@ -15,6 +15,7 @@ import { LevelCheck } from '../screens/LevelCheck';
 import { Games } from '../screens/Games';
 import { Phrasebook } from '../screens/Phrasebook';
 import { TutorialIntro } from '../screens/TutorialIntro';
+import { WarmupGame } from '../screens/WarmupGame';
 import { Progress } from '../screens/Progress';
 import { loadIndex } from '../content/loader';
 import { loadStrings, setUiLang } from '../i18n';
@@ -108,6 +109,9 @@ export function App() {
         break;
       case 'tutorial':
         screen = <TutorialIntro />;
+        break;
+      case 'warmup':
+        screen = <WarmupGame />;
         break;
       case 'games':
         screen = <Games game={route.game} key={route.game ?? 'menu'} />;

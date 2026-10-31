@@ -39,6 +39,12 @@ try {
   const online = [];
   page.on('requestfailed', (r) => online.push(r.url()));
   await page.reload();
+  // First run: the comfort check, one setting at a time, then the voice check.
+  await page.getByTestId('comfort').waitFor({ timeout: 5000 });
+  for (let i = 0; i < 6 && (await page.getByTestId('comfort').isVisible().catch(() => false)); i++) {
+    if (i === 1) await page.screenshot({ path: 'test-results/01b-comfort-text-size.png' });
+    await page.getByTestId('comfort-next').click();
+  }
   await page.getByTestId('onboarding-done').click();
   await page.screenshot({ path: 'test-results/02-home.png' });
 
@@ -160,6 +166,16 @@ try {
   await page.getByTestId('tutorial-intro').waitFor({ timeout: 3000 });
   await page.getByTestId('tutorial-start').waitFor({ timeout: 3000 });
   await shot('02b-tutorial-intro');
+  await page.evaluate(() => (location.hash = '#/'));
+  // Warm-up game: six gentle questions, then a friendly summary.
+  await page.getByTestId('home-warmup').click();
+  for (let i = 0; i < 20 && !(await page.getByTestId('warmup-done').isVisible().catch(() => false)); i++) {
+    const opt = page.locator('.quiz-option:not([disabled])');
+    if (await opt.count()) { await opt.first().click(); await page.getByTestId('quiz-next').click(); }
+    else await page.waitForTimeout(50);
+    if (i === 1) await shot('02d-warmup');
+  }
+  await page.getByTestId('warmup-done').waitFor({ timeout: 3000 });
   await page.evaluate(() => (location.hash = '#/'));
   // Starting at a later scene opens with "The story so far", so a memory check has its context.
   await page.evaluate(() => (location.hash = '#/play/health/gym_membership?scene=g2_the_pause'));
@@ -453,6 +469,7 @@ try {
   await page.getByRole('button', { name: 'Reset progress' }).click();
   await page.getByRole('button', { name: 'Yes, delete everything' }).click();
   await page.evaluate(() => (location.hash = '#/'));
+  await page.getByTestId('comfort-skip').click();
   await page.getByTestId('onboarding-done').click();
   await page.getByTestId('start-first').waitFor();
   if (await page.getByTestId('continue-save').count()) throw new Error('save survived reset');

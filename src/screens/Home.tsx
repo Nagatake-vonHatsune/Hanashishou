@@ -66,6 +66,9 @@ export function Home() {
             </button>
           </>
         )}
+        <a class={`btn wide${!save && (tutorialDone || !tutorial) && profile.history.every((r) => (r.target ?? 'en') !== profile.settings.targetLang) ? ' primary' : ''}`} href={href.warmup()} data-testid="home-warmup">
+          🔥 {t('warmup.title')} <span class="sub">{t('warmup.home.sub')}</span>
+        </a>
         {newLanguage && (
           <a class="btn primary wide" href={href.check()} data-testid="home-new-language">
             📏 {t('home.newLanguage', { language: t(`lang.name.${currentTarget()}`) })}
