@@ -9,6 +9,7 @@
 //   public/content/packs/<pack>.json      compiled stories, ladders, minigames, vocab
 //   public/content/packs/<pack>.<lang>.json
 //   public/content/shared.<lang>.json
+//   public/content/<target>/levelcheck.json  from content/levelcheck/<target>.json (Level Check questions)
 //
 // The linter fails the build on broken references so writers find mistakes before players do.
 // Missing or placeholder support-language strings are reported as warnings only.
@@ -18,7 +19,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { KNOWN_TAGS, TONES, parseGame, parseNote, parseTag, type Tag } from '../src/engine/tags';
 import { isPlaceholder } from '../src/i18n/placeholder';
-import { CHUNK_ROLES } from '../src/content/types';
+import { CHUNK_ROLES, CEFR_LEVELS, CHECK_SKILLS, type CheckBank } from '../src/content/types';
 import type {
   Band, ContentIndex, EpisodeMeta, FrameworkMeta, Ladder, MinigameData, PackData, PackMeta, SceneMeta, Strings, VocabCard,
 } from '../src/content/types';
@@ -324,6 +325,29 @@ for (const target of TARGETS) {
   }
 
   for (const lang of languages) writeJson(path.join(OUT, target, `shared.${lang}.json`), tShared[lang]);
+
+  // Level Check: every skill needs at least three questions at every level, each with four different options.
+  const bankFile = path.join(SRC, 'levelcheck', `${target}.json`);
+  if (!fs.existsSync(bankFile)) err(`levelcheck/${target}.json`, 'missing (each learnt language needs a Level Check bank)');
+  else {
+    const bank = readJson<CheckBank>(bankFile);
+    const ids = new Set<string>();
+    for (const it of bank.items) {
+      const w = `levelcheck/${target}.json ${it.id}`;
+      if (ids.has(it.id)) err(w, 'duplicate id');
+      ids.add(it.id);
+      if (!(CHECK_SKILLS as readonly string[]).includes(it.skill)) err(w, `unknown skill "${it.skill}"`);
+      if (!(CEFR_LEVELS as readonly string[]).includes(it.level)) err(w, `unknown level "${it.level}"`);
+      if (it.options.length !== 4 || new Set(it.options).size !== 4) err(w, 'needs four different options');
+      if (it.skill === 'reading' && !it.passage) err(w, 'reading questions need a passage');
+    }
+    for (const skill of CHECK_SKILLS)
+      for (const level of CEFR_LEVELS) {
+        const n = bank.items.filter((i) => i.skill === skill && i.level === level).length;
+        if (n < 3) err(`levelcheck/${target}.json`, `${skill} ${level}: ${n} question(s), needs at least 3`);
+      }
+    writeJson(path.join(OUT, target, 'levelcheck.json'), bank);
+  }
   packsOut.sort((a, b) => a.order - b.order);
   index.byTarget[target] = { packs: packsOut };
 }

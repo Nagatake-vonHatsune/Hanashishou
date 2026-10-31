@@ -9,6 +9,7 @@ import { OptionRows } from '../app/OptionRows';
 import { currentTarget, sceneKey, update, SUPPORT_LANGS } from '../store';
 import { candidates, pickScene, TUTORIAL_PACK, type SceneCandidate } from '../random/pick';
 import type { ContentIndex } from '../content/types';
+import { lastCheckLabel } from './LevelCheck';
 
 export function Home() {
   const profile = useProfile();
@@ -26,6 +27,7 @@ export function Home() {
   const save = profile.save && (profile.save.target ?? 'en') === currentTarget() ? profile.save : null;
   const tutorial = index?.packs.find((p) => p.id === TUTORIAL_PACK)?.chapters[0]?.episodes[0];
   const tutorialDone = !!tutorial && tutorial.scenes.some((s) => profile.scenes[sceneKey(TUTORIAL_PACK, tutorial.id, s.id)]?.completedAt);
+  const lastCheck = [...(profile.levelChecks ?? [])].reverse().find((r) => r.target === currentTarget());
   const myDeck = deckFor(profile.vocab);
   const deckSize = Object.keys(myDeck).length;
 
@@ -67,6 +69,9 @@ export function Home() {
         )}
         <a class="btn wide" href={href.browse()}>📚 {t('home.browse')}</a>
         <a class="btn wide" href={href.random()} data-testid="home-random">🎲 {t('home.random')}</a>
+        <a class="btn wide" href={href.check()} data-testid="home-levelcheck">
+          📏 {t('lc.title')} <span class="sub">{lastCheck ? lastCheckLabel(lastCheck) : t('lc.home.sub.new')}</span>
+        </a>
         <a class="btn wide" href={href.vocab()} data-testid="home-vocab">
           🃏 {t('home.vocab')} <span class="sub">{t('home.vocab.count', { n: deckSize, due: dueToday(myDeck) })}</span>
         </a>

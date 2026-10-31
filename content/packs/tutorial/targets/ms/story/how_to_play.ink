@@ -9,8 +9,8 @@ Mula-mula, teka. Banyak babak mula dengan tekaan begini. Dalam tutorial ini, apa
 * [Ambil ujian tatabahasa.]
 * [Tonton video.]
 -
-Sifu: Helo, selamat datang! Saya Sifu. Hari ini saya jadi pemandu awak. #explain: tut_lines #vocab: sifu
-Sifu: Mari mula dengan mudah. Cuba beri salam kepada saya.
+Sifu: Helo, selamat datang! Saya Sifu Shishi-ou. Hari ini saya jadi pemandu awak. #explain: tut_name #vocab: sifu
+Sifu: Mari mula dengan mudah. Cuba beri salam kepada saya. #explain: tut_lines
 * {band <= 2} [Helo. Gembira jumpa awak. #tone: neutral #lvl: 1 #ladder: tut_greet #speak]
 * {band <= 3} [Helo! Gembira jumpa awak. Saya baru di sini. #tone: warm #lvl: 2 #ladder: tut_greet #speak]
 * {band >= 3} [Hai, gembira dapat berkenalan! Saya baru mula menggunakan Hanashishou. #tone: warm #lvl: 3 #ladder: tut_greet #speak]
@@ -72,6 +72,7 @@ Sifu: Selepas setiap babak, penilai tunjuk tahap awak dan langkah seterusnya. Di
 * {band >= 3} [Terima kasih banyak. Penerangan itu sangat jelas, dan saya rasa sudah bersedia untuk cuba babak sebenar. #tone: warm #lvl: 3 #ladder: tut_thanks #speak #vocab: bersedia]
 * {band == 4} [Terima kasih atas pengenalan yang sangat jelas. Saya kini bersedia untuk mencuba babak sebenar. #tone: warm #lvl: 4 #ladder: tut_thanks #speak #vocab: bersedia]
 -
+Sifu: Satu lagi: di skrin seterusnya, cuba Semakan Tahap. Lebih kurang sepuluh minit, dan saya akan cadang tahap yang sesuai untuk awak mula. #explain: tut_levelcheck
 Sifu: Awak sudah sedia. Sekarang cuba babak sebenar, dan ingat: jangan takut buat salah.
 Anda ucap terima kasih untuk sesuatu yang khusus. Itulah penghujung tutorial! #pattern: thanks #framework: thank_specific_impact
 -> DONE

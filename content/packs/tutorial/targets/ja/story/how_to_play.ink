@@ -9,8 +9,8 @@ Hanashishouへようこそ！この短い練習で、使い方をひととおり
 * [文法のテストを受ける。]
 * [ビデオを見る。]
 -
-師匠：こんにちは。ようこそ！私は師匠です。今日はあなたの案内をします。 #explain: tut_lines
-師匠：まずは簡単に、あいさつをしてみましょう。
+師匠：こんにちは。ようこそ！私は獅子王（ししおう）です。今日はあなたの師匠として、案内をします。 #explain: tut_name
+師匠：まずは簡単に、あいさつをしてみましょう。 #explain: tut_lines
 * {band <= 2} [こんにちは。はじめまして。 #tone: neutral #lvl: 1 #ladder: tut_greet #speak #vocab: はじめまして]
 * {band <= 3} [こんにちは！はじめまして。今日から始めました。 #tone: warm #lvl: 2 #ladder: tut_greet #speak #vocab: はじめまして]
 * {band >= 3} [はじめまして！Hanashishouを使い始めたばかりです。よろしくお願いします。 #tone: warm #lvl: 3 #ladder: tut_greet #speak]
@@ -72,6 +72,7 @@ Hanashishouへようこそ！この短い練習で、使い方をひととおり
 * {band >= 3} [ありがとうございます。とてもわかりやすくて、本番のシーンをやる準備ができました。 #tone: warm #lvl: 3 #ladder: tut_thanks #speak #vocab: 準備]
 * {band == 4} [わかりやすいご案内を、ありがとうございました。おかげさまで、実際のシーンに挑戦する準備が整いました。 #tone: warm #lvl: 4 #ladder: tut_thanks #speak #vocab: 準備]
 -
+師匠：最後にもう一つ。次の画面で、レベルチェックをやってみてください。10分ぐらいです。あなたに合ったレベルを教えます。 #explain: tut_levelcheck
 師匠：準備はできましたね。さあ、練習に行きましょう。間違いは、上達のもとですよ。
 具体的にお礼を言いました。これでチュートリアルは終わりです！ #pattern: thanks #framework: thank_specific_impact
 -> DONE

@@ -11,6 +11,7 @@ import { VoiceCheck } from '../screens/VoiceCheck';
 import { Random } from '../screens/Random';
 import { Vocabulary } from '../screens/Vocabulary';
 import { Frameworks } from '../screens/Frameworks';
+import { LevelCheck } from '../screens/LevelCheck';
 import { loadIndex } from '../content/loader';
 import { loadStrings, setUiLang } from '../i18n';
 import { TEXT_SCALE } from './options';
@@ -93,6 +94,9 @@ export function App() {
         break;
       case 'voice':
         screen = <VoiceCheck onboarding={false} />;
+        break;
+      case 'check':
+        screen = <LevelCheck resultId={route.resultId} key={route.resultId ?? 'new'} />;
         break;
       default:
         screen = <Home />;

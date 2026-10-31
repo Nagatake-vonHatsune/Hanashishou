@@ -17,7 +17,8 @@ export type Route =
   | { name: 'vocab' }
   | { name: 'frameworks' }
   | { name: 'settings' }
-  | { name: 'voice' };
+  | { name: 'voice' }
+  | { name: 'check'; resultId?: string; from?: string };
 
 export function parseRoute(hash: string): Route {
   const [path, query = ''] = hash.replace(/^#\/?/, '').split('?');
@@ -44,6 +45,8 @@ export function parseRoute(hash: string): Route {
       return { name: 'settings' };
     case 'voice':
       return { name: 'voice' };
+    case 'check':
+      return { name: 'check', resultId: parts[1], from: q.get('from') ?? undefined };
   }
   return { name: 'home' };
 }
@@ -65,6 +68,8 @@ export const href = {
   frameworks: () => '#/frameworks',
   settings: () => '#/settings',
   voice: () => '#/voice',
+  check: (opts: { resultId?: string; from?: string } = {}) =>
+    `#/check${opts.resultId ? `/${encodeURIComponent(opts.resultId)}` : ''}${opts.from ? `?from=${encodeURIComponent(opts.from)}` : ''}`,
 };
 
 export function useRoute(): Route {

@@ -17,7 +17,7 @@ The goal is fast adaptation. Students should learn to recognise conversational p
 - **Why the kanji must always appear:** written in romaji alone, *hanashishou* could be read by Japanese speakers as 話し症 ("talking condition"). The kanji fixes the meaning.
 - **Spelling:** "Hanashishou" everywhere in English text (not Hanashisho or Hanashishō). Repo and code identifiers: `hanashishou`.
 - **Tagline:** *Train with the master. Speak like a lion.*
-- **Mascot:** a lion master who coaches the student, representing confidence. The lion links both cultures: Japan's 獅子舞 (shishimai) and the lion dance students see at Chinese New Year in Malaysia. The mascot appears on the title screen, in explainer cards and in the Evaluator. Simple or ASCII art for the MVP. Mascot name to be decided.
+- **Mascot:** a lion master who coaches the student, representing confidence. The lion links both cultures: Japan's 獅子舞 (shishimai) and the lion dance students see at Chinese New Year in Malaysia. The mascot appears on the title screen, in explainer cards and in the Evaluator. Simple or ASCII art for the MVP. Mascot name: **Sifu Shishi-ou** (Cantonese 師父 "master" + Japanese 獅子王 "king of the lions"; 獅子王師匠 in the Japanese interface), chosen by Sam on 31 Oct 2026.
 - **To check:** a native Japanese speaker should confirm the name reads naturally before any public release.
 
 # 2. Audience

@@ -110,3 +110,25 @@ export interface PackData {
 }
 
 export type Strings = Record<string, string>;
+
+// ---------- Level Check (content/levelcheck/<target>.json) ----------
+
+export const CEFR_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'] as const;
+export type CefrLevel = (typeof CEFR_LEVELS)[number];
+export const CHECK_SKILLS = ['words', 'reading', 'situations'] as const;
+export type CheckSkill = (typeof CHECK_SKILLS)[number];
+
+/** One question. The first option is the correct answer; the screen shuffles them. */
+export interface CheckItem {
+  id: string;
+  skill: CheckSkill;
+  level: CefrLevel;
+  who?: string; // situations: who is speaking
+  passage?: string; // reading: the text to read
+  prompt: string;
+  options: string[];
+}
+
+export interface CheckBank {
+  items: CheckItem[];
+}

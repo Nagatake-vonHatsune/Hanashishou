@@ -5,7 +5,8 @@ import { createStore, get, set, clear } from 'idb-keyval';
 import { initialLevel, type LevelState } from '../level';
 import type { EvalResult, SessionRecord } from '../evaluator';
 import type { Note, NotepadMode } from '../notepad';
-import type { Band, TargetLang } from '../content/types';
+import type { Band, CheckSkill, TargetLang } from '../content/types';
+import type { LevelIndex } from '../levelcheck';
 import type { SrsState } from '../vocab/scheduler';
 
 export type SupportLang = 'en' | 'ja' | 'ms';
@@ -61,6 +62,18 @@ export interface VocabEntry {
   srs: SrsState;
 }
 
+/** One Level Check result (see src/levelcheck). Levels are CEFR indexes: -1 below A1, 0 = A1 ... 4 = C1. */
+export interface LevelCheckRecord {
+  id: string;
+  at: number;
+  target: TargetLang;
+  skills: Record<CheckSkill, LevelIndex>;
+  overall: LevelIndex;
+  band: Band; // suggested starting band
+  asked: number;
+  correct: number;
+}
+
 export interface Profile {
   settings: Settings;
   level: LevelState; // derived: the level for settings.targetLang (stored in `levels`)
@@ -70,6 +83,7 @@ export interface Profile {
   history: EvalResult[];
   vocab: Record<string, VocabEntry>;
   vocabStats: Record<string, { right: number; total: number }>; // per quiz mode, for Mixed weighting
+  levelChecks: LevelCheckRecord[];
 }
 
 export const defaultSettings: Settings = {
@@ -99,9 +113,10 @@ const fresh = (): Profile => ({
   history: [],
   vocab: {},
   vocabStats: {},
+  levelChecks: [],
 });
 
-const SECTIONS = ['settings', 'levels', 'scenes', 'save', 'history', 'vocab', 'vocabStats'] as const;
+const SECTIONS = ['settings', 'levels', 'scenes', 'save', 'history', 'vocab', 'vocabStats', 'levelChecks'] as const;
 type Section = (typeof SECTIONS)[number] | 'level';
 
 const db = typeof indexedDB !== 'undefined' ? createStore('hanashishou', 'profile') : null;
@@ -192,6 +207,7 @@ export async function importBackup(b: Backup): Promise<void> {
   const base = fresh();
   const merged: Profile = { ...base, ...b.data, settings: { ...defaultSettings, ...b.data.settings, firstRunDone: true } } as Profile;
   if (!merged.levels) merged.levels = {};
+  if (!merged.levelChecks) merged.levelChecks = [];
   if (db) {
     await clear(db);
     await Promise.all(SECTIONS.map((s) => set(s, (merged as unknown as Record<string, unknown>)[s], db)));

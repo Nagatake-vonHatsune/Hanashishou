@@ -404,3 +404,24 @@ select { min-height: 44px; border-radius: 10px; border: 1px solid var(--line); b
 /* Audio mode on the home screen (quick switch for trains and quiet offices) */
 .home-audio { margin: 4px 0 12px; }
 .home-audio .option-row { padding: 0; }
+
+/* ---------- Level Check ---------- */
+.lc-parts { padding-left: 1.2rem; }
+.lc-parts li { margin: 0.3rem 0; }
+.lc-progress { display: flex; gap: 6px; margin: 0.25rem 0 0.75rem; }
+.lc-progress span { flex: 1; height: 6px; border-radius: 3px; background: var(--line); }
+.lc-progress span.done { background: var(--accent); }
+.lc-progress span.now { background: var(--accent-soft); outline: 1px solid var(--accent); }
+.lc-question { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 1rem; margin-bottom: 0.75rem; }
+.lc-passage { white-space: pre-line; background: var(--surface-2); border-radius: 10px; padding: 0.75rem; margin-bottom: 0.75rem; line-height: 1.6; }
+.lc-who { font-size: 0.85rem; color: var(--muted); margin-bottom: 0.25rem; }
+.lc-prompt { font-size: 1.1rem; margin: 0; line-height: 1.5; }
+.lc-prompt.said::before { content: '💬 '; }
+.lc-options { display: flex; flex-direction: column; gap: 0.5rem; }
+.lc-option { text-align: left; justify-content: flex-start; white-space: normal; }
+.lc-skills { list-style: none; padding: 0; margin: 0; }
+.lc-skills li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.4rem; padding: 0.35rem 0; border-bottom: 1px solid var(--line); }
+.lc-scale { display: inline-flex; gap: 3px; }
+.lc-scale span { font-size: 0.75rem; padding: 0.15rem 0.4rem; border-radius: 6px; background: var(--surface-2); color: var(--muted); }
+.lc-scale span.on { background: var(--accent); color: var(--accent-ink); }
+.lc-equiv, .lc-suggest { margin-top: 1rem; }

@@ -1,0 +1,234 @@
+// Level Check (placement): a short adaptive test that estimates a CEFR level, shows the matching IELTS or JLPT
+// range where an official table exists, and suggests a starting band. Rules live in src/levelcheck.
+
+import { useEffect, useMemo, useState } from 'preact/hooks';
+import { href, useProfile } from '../app/hooks';
+import { loadCheckBank } from '../content/loader';
+import { t, cl } from '../i18n';
+import { Mascot } from '../mascot/Mascot';
+import { say } from '../app/say';
+import { initialLevel } from '../level';
+import { canListen, currentTarget, update, type LevelCheckRecord } from '../store';
+import {
+  answer, currentSkill, isFinished, levelName, newCheck, nextItem, outcome, shuffleOptions, skipSkill, type CheckState, type LevelIndex,
+} from '../levelcheck';
+import { CEFR_LEVELS, CHECK_SKILLS, type Band, type CheckItem } from '../content/types';
+
+export function LevelCheck({ resultId }: { resultId?: string }) {
+  const profile = useProfile();
+  const record = resultId ? profile.levelChecks.find((r) => r.id === resultId) : undefined;
+  if (resultId) {
+    return record ? (
+      <CheckResult record={record} />
+    ) : (
+      <div class="screen center">
+        <p>{t('results.missing')}</p>
+        <a class="btn" href={href.home()}>{t('common.home')}</a>
+      </div>
+    );
+  }
+  return <CheckRun />;
+}
+
+function CheckRun() {
+  const [items, setItems] = useState<CheckItem[] | null>(null);
+  const [state, setState] = useState<CheckState | null>(null);
+  const [item, setItem] = useState<CheckItem | null>(null);
+  const target = currentTarget();
+  useEffect(() => {
+    void loadCheckBank(target).then((b) => setItems(b.items));
+  }, [target]);
+
+  const shuffled = useMemo(() => (item ? shuffleOptions(item) : null), [item]);
+
+  const advance = (s: CheckState) => {
+    let next = s;
+    let it = nextItem(next, items!);
+    while (!it && !isFinished(next)) {
+      next = skipSkill(next);
+      it = nextItem(next, items!);
+    }
+    if (isFinished(next)) {
+      const o = outcome(next);
+      const rec: LevelCheckRecord = { id: `lc-${Date.now().toString(36)}`, at: Date.now(), target, ...o };
+      update('levelChecks', (list) => [...(list ?? []), rec].slice(-50));
+      location.hash = href.check({ resultId: rec.id });
+      return;
+    }
+    setState(next);
+    setItem(it);
+  };
+
+  if (!items) return <div class="screen center">{t('common.loading')}</div>;
+
+  if (!state || !item || !shuffled) {
+    return (
+      <div class="screen level-check">
+        <header class="screen-head">
+          <a class="icon-btn" href={href.home()} aria-label={t('common.home')}>←</a>
+          <h1>📏 {t('lc.title')}</h1>
+        </header>
+        <Mascot line={t('lc.mascot.intro')} />
+        <p>{t('lc.intro')}</p>
+        <ol class="lc-parts">
+          {CHECK_SKILLS.map((k) => (
+            <li key={k}>
+              <strong>{t(`lc.skill.${k}`)}</strong>
+              <span class="muted small"> · {t(`lc.skill.${k}.hint`)}</span>
+            </li>
+          ))}
+        </ol>
+        <p class="muted small">{t('lc.intro.unsure')}</p>
+        <button type="button" class="btn primary wide" data-testid="lc-start" onClick={() => advance(newCheck())}>
+          ▶ {t('lc.start')}
+        </button>
+      </div>
+    );
+  }
+
+  const skill = currentSkill(state)!;
+  const part = CHECK_SKILLS.indexOf(skill) + 1;
+  const done = state.answers.filter((a) => a.skill === skill).length;
+  const choose = (i: number | null) => advance(answer(state, item, i === shuffled.answer));
+
+  return (
+    <div class="screen level-check">
+      <header class="screen-head">
+        <a class="icon-btn" href={href.home()} aria-label={t('common.home')}>←</a>
+        <div>
+          <h1>{t(`lc.skill.${skill}`)}</h1>
+          <div class="muted small">{t('lc.part', { n: part })} · {t('lc.question', { n: done + 1 })}</div>
+        </div>
+      </header>
+      <div class="lc-progress" aria-hidden="true">
+        {CHECK_SKILLS.map((k, i) => <span key={k} class={i + 1 < part ? 'done' : i + 1 === part ? 'now' : ''} />)}
+      </div>
+      <p class="muted small">{t(`lc.skill.${skill}.hint`)}</p>
+      <div class="lc-question" lang={target} data-testid="lc-question" data-level={item.level}>
+        {item.passage && <div class="lc-passage">{item.passage}</div>}
+        {item.who && <div class="lc-who">{item.who}</div>}
+        <p class={`lc-prompt${skill === 'situations' ? ' said' : ''}`}>
+          {item.prompt}
+          {skill === 'situations' && canListen() && (
+            <button type="button" class="icon-btn" aria-label={t('speech.replay')} onClick={() => say(item.prompt)}>🔊</button>
+          )}
+        </p>
+      </div>
+      <div class="lc-options" lang={target}>
+        {shuffled.options.map((o, i) => (
+          <button key={`${item.id}-${i}`} type="button" class="btn wide lc-option" data-testid="lc-option" onClick={() => choose(i)}>
+            {o}
+          </button>
+        ))}
+        <button type="button" class="btn ghost wide" data-testid="lc-unsure" onClick={() => choose(null)}>🤔 {t('lc.unsure')}</button>
+      </div>
+    </div>
+  );
+}
+
+const levelLabel = (l: LevelIndex) => levelName(l) ?? t('lc.result.pre');
+
+function CheckResult({ record }: { record: LevelCheckRecord }) {
+  const profile = useProfile();
+  const [applied, setApplied] = useState(false);
+  const target = record.target;
+  const sameTarget = target === currentTarget();
+  const current = profile.level.band;
+  const played = profile.history.some((r) => (r.target ?? 'en') === target);
+  const name = levelName(record.overall);
+  const apply = (b: Band) => {
+    update('settings', (s) => ({ ...s, startBand: b }));
+    update('level', () => initialLevel(b));
+    setApplied(true);
+  };
+
+  return (
+    <div class="screen results level-check">
+      <article class="eval-card" data-testid="lc-result">
+        <header class="eval-head">
+          <Mascot size="small" />
+          <div>
+            <div class="card-kicker">{t('results.kicker')}</div>
+            <h1>{t('lc.result.title')}</h1>
+          </div>
+        </header>
+        <p class="muted small">{t('lc.mascot.done')}</p>
+
+        <section class="levels">
+          <div class="level-box big">
+            <div class="label">{t('lc.result.overall')}</div>
+            <div class="value" data-testid="lc-overall">{levelLabel(record.overall)}</div>
+          </div>
+        </section>
+        <p>{t(`lc.cefr.${name ?? 'pre'}`)}</p>
+
+        <section>
+          <h2>{t('lc.result.skills')}</h2>
+          <ul class="lc-skills">
+            {CHECK_SKILLS.map((k) => (
+              <li key={k}>
+                <span class="lc-skill-name">{t(`lc.skill.${k}`)}</span>
+                <span class="lc-scale" aria-label={levelLabel(record.skills[k])}>
+                  {CEFR_LEVELS.map((l, i) => <span key={l} class={i <= record.skills[k] ? 'on' : ''}>{l}</span>)}
+                </span>
+              </li>
+            ))}
+          </ul>
+          <p class="muted small">{t('lc.score', { right: record.correct, n: record.asked })}</p>
+        </section>
+
+        <section class="lc-equiv">
+          {target === 'en' && (
+            <>
+              <div class="level-box"><div class="label">{t('lc.result.equiv.ielts')}</div><div class="value" data-testid="lc-ielts">{t(`lc.ielts.${name ?? 'pre'}`)}</div></div>
+              <p class="muted small">{t('lc.equiv.note.en')}</p>
+            </>
+          )}
+          {target === 'ja' && (
+            <>
+              <div class="level-box"><div class="label">{t('lc.result.equiv.jlpt')}</div><div class="value" data-testid="lc-jlpt">{t(`lc.jlpt.${name ?? 'pre'}`)}</div></div>
+              <p class="muted small">{t('lc.equiv.note.ja')}</p>
+            </>
+          )}
+          {target === 'ms' && <p class="muted small">{t('lc.equiv.note.ms')}</p>}
+        </section>
+
+        {sameTarget && (
+          <section class="lc-suggest">
+            <div class="levels">
+              <div class="level-box">
+                <div class="label">{t('lc.result.scenes')}</div>
+                <div class="value">{played ? cl(`band.${current}`) : '–'}</div>
+                {!played && <div class="muted small">{t('lc.result.scenes.none')}</div>}
+              </div>
+              <div class="level-box">
+                <div class="label">{t('lc.result.suggest')}</div>
+                <div class="value" data-testid="lc-band">{cl(`band.${record.band}`)}</div>
+                <div class="muted small">CEFR {t(`band.equiv.cefr.${record.band}`)}</div>
+              </div>
+            </div>
+            {applied ? (
+              <p class="framing" data-testid="lc-applied">🦁 {t('lc.applied', { band: cl(`band.${record.band}`) })}</p>
+            ) : current === record.band ? (
+              <p class="framing">✓ {t('lc.same')}</p>
+            ) : (
+              <button type="button" class="btn primary wide" data-testid="lc-apply" onClick={() => apply(record.band)}>
+                {t('lc.apply', { band: cl(`band.${record.band}`) })}
+              </button>
+            )}
+          </section>
+        )}
+        <p class="honest">ℹ️ {t('lc.honest', { n: record.asked })}</p>
+      </article>
+      <div class="row actions">
+        <a class="btn" href={href.check()}>{t('lc.retake')}</a>
+        <a class="btn" href={href.home()}>{t('common.home')}</a>
+      </div>
+    </div>
+  );
+}
+
+/** One-line summary for Home and My Level. */
+export function lastCheckLabel(rec: LevelCheckRecord): string {
+  return t('lc.home.sub.last', { level: levelLabel(rec.overall), date: new Date(rec.at).toLocaleDateString() });
+}

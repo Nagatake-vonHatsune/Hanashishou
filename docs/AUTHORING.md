@@ -31,6 +31,24 @@ finished, then shows a smaller "How to play (tutorial)" link at the bottom of th
 every node type once and its explainers (`explain.tut_*`) describe the app, so when a button or label changes in the
 UI, update the tutorial text in all three languages too.
 
+## Level Check questions (`content/levelcheck/<target>.json`)
+
+One bank per learnt language. Each question has an `id`, a `skill` and a `level`:
+- **Skills:** `words`, `reading` or `situations`.
+- **Levels:** `A1` to `C1`.
+
+Other fields:
+- `prompt` (required) and exactly four `options`. **The first option is the right answer**; the screen shuffles them.
+- `passage` (required for reading).
+- `who` (optional for situations: who is speaking).
+
+The build needs at least three questions per skill and level. Pitch Japanese questions at JLPT N5 (A1) to N1 (C1) grammar and vocabulary.
+
+Writing good questions:
+- Wrong options should be clearly wrong to someone at that level. In situations, they can be grammatical but rude, off-topic or the wrong register.
+- Avoid options that are substrings of each other where you can.
+- Keep prompts unique within a bank (the e2e test finds questions by prompt).
+
 ## Scenes
 
 Each scene is an ink knot named after its `id` in `pack.json`, ending with `-> DONE`.

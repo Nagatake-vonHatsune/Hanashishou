@@ -89,8 +89,34 @@ try {
     for (const expected of ['this session', 'your overall level', "can't hear you", 'sentences at your level', 'next step']) {
       if (!text.includes(expected)) throw new Error(`${episodeId}: Evaluator is missing "${expected}"`);
     }
+    if (packId === 'tutorial' && !(await page.getByTestId('tutorial-levelcheck').count())) throw new Error('tutorial results do not offer the level check');
     const actions = await page.getByTestId('action-list').count();
     console.log(`  ✓ ${packId}/${episodeId} played offline to the Evaluator${actions ? ' (with action list)' : ''}`);
+  }
+  // Level Check: answer from the bank (the first option is the right one), or tap "I'm not sure" every time.
+  async function runCheck(target, mode) {
+    const bank = await page.evaluate((t) => fetch(`/content/${t}/levelcheck.json`).then((r) => r.json()), target);
+    await page.evaluate(() => (location.hash = '#/check'));
+    await page.getByTestId('lc-start').click();
+    for (let i = 0; i < 80; i++) {
+      if (await page.getByTestId('lc-result').isVisible().catch(() => false)) break;
+      const q = page.getByTestId('lc-question');
+      if (!(await q.isVisible().catch(() => false))) { await page.waitForTimeout(50); continue; }
+      if (mode === 'unsure') { await page.getByTestId('lc-unsure').click({ timeout: 3000 }).catch(() => {}); continue; }
+      const prompt = (await q.locator('.lc-prompt').innerText()).replace('🔊', '').trim();
+      const item = bank.items.find((it) => it.prompt.trim() === prompt);
+      if (!item) throw new Error(`level check: question not found in the ${target} bank: ${prompt}`);
+      if (i === 2 && !taken.has(`lc-${target}`)) { taken.add(`lc-${target}`); await shot(`14-levelcheck-${target}`); }
+      // After the last answer the result replaces the question, so a pending click may find nothing: that's fine.
+      await page.getByTestId('lc-option').getByText(item.options[0], { exact: true }).click({ timeout: 3000 }).catch(() => {});
+    }
+    await page.getByTestId('lc-result').waitFor({ timeout: 5000 });
+    if (mode === 'all') {
+      const score = await page.getByTestId('lc-result').innerText();
+      const m = score.match(/(\d+) of (\d+) correct/);
+      if (m && m[1] !== m[2]) throw new Error(`level check (${target}): all-correct run scored ${m[0]}`);
+    }
+    return page.getByTestId('lc-overall').innerText();
   }
   await page.getByTestId('start-first').waitFor();
   // A new student sees the tutorial first; the suggested scene is never the tutorial itself.
@@ -116,6 +142,22 @@ try {
   }
   await page.getByText(/correct$/).first().waitFor({ timeout: 5000 });
   console.log('  ✓ vocabulary review completed offline');
+
+  // 4b. Level Check: someone who knows every answer is placed at C1 (IELTS 7.0–8.0); someone unsure of everything,
+  // below A1. Applying the suggestion sets the level.
+  if ((await runCheck('en', 'all')) !== 'C1') throw new Error('level check: all-correct run is not C1');
+  if (!(await page.getByTestId('lc-ielts').innerText()).includes('7.0')) throw new Error('level check: IELTS guide missing');
+  await page.screenshot({ path: 'test-results/15-levelcheck-result.png', fullPage: true });
+  if (await page.getByTestId('lc-apply').count()) {
+    await page.getByTestId('lc-apply').click();
+    await page.getByTestId('lc-applied').waitFor();
+  }
+  const low = await runCheck('en', 'unsure');
+  if (!/below A1/.test(low)) throw new Error(`level check: unsure run gave "${low}"`);
+  await page.getByTestId('lc-apply').click();
+  await page.evaluate(() => (location.hash = '#/'));
+  await page.getByTestId('home-levelcheck').filter({ hasText: 'below A1' }).waitFor({ timeout: 5000 });
+  console.log('  ✓ level check places students (C1 with IELTS guide; below A1), applies the level, and shows on Home');
 
   // 5. Random picker and Framework Library.
   await page.evaluate(() => (location.hash = '#/random'));
@@ -189,6 +231,8 @@ try {
     const eps = index.byTarget[target].packs.flatMap((p) => p.chapters.flatMap((c) => c.episodes.map((e) => [p.id, e.id])));
     for (const [packId, episodeId] of eps) await playEpisode(packId, episodeId);
     await shot(`13-evaluator-${target}`);
+    if ((await runCheck(target, 'all')) !== 'C1') throw new Error(`level check (${target}): all-correct run is not C1`);
+    if (target === 'ja' && !(await page.getByTestId('lc-jlpt').innerText()).includes('N1')) throw new Error('level check: JLPT guide missing');
   }
   await page.evaluate(() => (location.hash = '#/settings'));
   await page.getByTestId('backup-file').setInputFiles(backupPath);

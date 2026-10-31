@@ -1,4 +1,4 @@
-// The lion master (SPEC 1.1). Simple art for the MVP. Name to be decided: see ui.json "mascot.name".
+// The lion master, Sifu Shishi-ou (SPEC 1.1). Simple art for the MVP. Name per language: ui.json "mascot.name".
 
 import { t } from '../i18n';
 

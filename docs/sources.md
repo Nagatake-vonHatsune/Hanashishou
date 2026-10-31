@@ -36,3 +36,26 @@ Last checked: 31 October 2026.
 **Limits:**
 - The lesson-by-lesson placement of grammar beyond what is cited above comes from knowledge of the books, not from the text. Please spot-check against your own copies.
 - No text from these books is reproduced. The scenarios are original and follow the books' grammar sequence only.
+
+## Level Check: CEFR, IELTS and JLPT
+
+The Level Check estimates a CEFR level (A1 to C1) and shows a rough guide in the matching test. Checked on 31 October 2026 through search results from the official sites. The pages themselves could not be opened from the build environment, because the network policy blocks jlpt.jp, ielts.org and coe.int.
+
+| Source | Used for | Status |
+|---|---|---|
+| JLPT, "Indication of the CEFR Level for Reference" ([jlpt.jp](https://www.jlpt.jp/e/about/cefr_reference.html)); Japan Foundation announcement ([jpf.go.jp](https://www.jpf.go.jp/e/project/japanese/teach/tsushin/news/202601.html)) | JLPT total score to CEFR, shown on score reports from the December 2025 test. N5 80+ = A1. N4 90+ = A2. N3 95-103 = A2, 104+ = B1. N2 90-111 = B1, 112+ = B2. N1 100-141 = B2, 142+ = C1. Only shown for passes, and only up to C1. Covers language knowledge, reading and listening, not speaking or writing. | Figures confirmed from official-site search snippets; page not opened |
+| IELTS, "IELTS and the CEFR" ([ielts.org](https://ielts.org/news-and-insights/everything-you-need-to-know-about-ielts-and-the-cefr)) | 5.5-6.5 = B2, 7.0-8.0 = C1, 8.5+ = C2. About 4.0-5.0 = B1, with band 5 a B1/B2 borderline. | Confirmed from official-site search snippets; page not opened. The B1 range below 5.5 is less firmly stated |
+| Council of Europe, CEFR global scale | The one-line "what this level means" texts are short paraphrases, not quotations | From knowledge; coe.int not reachable |
+| Malay | No widely used Malay test with a published CEFR table was found, so only the CEFR estimate is shown | Not found; open to correction |
+
+**How the check works.** See `src/levelcheck/index.ts`.
+- **Skills:** three, namely words and grammar, reading, and everyday situations (choosing the best reply).
+- **Ladder:** each skill climbs from A2. A level is passed on 2 right answers out of up to 3. A random guess passes a 4-option level about 16% of the time.
+- **Failing:** failing a level ends that skill's climb. Failing A2 steps down to A1.
+- **Overall level:** the middle of the three skills.
+- **Starting band:** follows the level picker. A1-A2 = band 1, B1 = 2, B2 = 3, C1 = 4.
+
+**Limits.**
+- This is an unvalidated placement estimate, not a test linked to the CEFR by a standard-setting study.
+- It does not test listening, speaking or writing.
+- The questions are original. They follow the level of each framework (CEFR descriptors; JLPT N5-N1 grammar for Japanese) as judged by the author, and still need a teacher's review.

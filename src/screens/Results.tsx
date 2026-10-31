@@ -7,6 +7,7 @@ import { BilingualText } from '../nodes/BilingualText';
 import { Mascot } from '../mascot/Mascot';
 import type { LadderNeighbour } from '../evaluator';
 import { currentTarget } from '../store';
+import { TUTORIAL_PACK } from '../random/pick';
 
 export function Results({ id }: { id: string }) {
   const profile = useProfile();
@@ -36,6 +37,12 @@ export function Results({ id }: { id: string }) {
           </div>
         </header>
 
+        {result.packId === TUTORIAL_PACK && (
+          <a class="btn primary wide" href={href.check({ from: 'tutorial' })} data-testid="tutorial-levelcheck">
+            📏 {t('lc.tutorial.title')}
+            <span class="sub">{t('lc.tutorial.sub')}</span>
+          </a>
+        )}
         <section class="levels">
           <div class="level-box">
             <div class="label">{t('results.session')}</div>
