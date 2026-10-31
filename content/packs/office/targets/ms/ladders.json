@@ -239,5 +239,96 @@
         "affixed_verbs"
       ]
     }
+  },
+  "raise_concern": {
+    "1": {
+      "text": "Saya rasa terlalu awal. Ujian belum siap.",
+      "features": [
+        "basic_statement",
+        "hedge"
+      ]
+    },
+    "2": {
+      "text": "Saya faham, tapi saya rasa 1 Mac terlalu awal. Ujian belum siap lagi.",
+      "features": [
+        "shows_empathy",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "Saya faham kenapa itu membantu, tetapi saya agak risau tentang ujian. Kita baru separuh jalan.",
+      "features": [
+        "shows_empathy",
+        "hedge",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "Saya setuju pelancaran awal akan membantu jualan. Kebimbangan saya ialah ujian: kita baru separuh jalan, dan pepijat semasa pelancaran mungkin menelan kos yang lebih tinggi.",
+      "features": [
+        "positive_framing",
+        "precise_noun",
+        "explains_effect"
+      ]
+    }
+  },
+  "propose_plan": {
+    "1": {
+      "text": "Staf guna dulu pada 1 Mac. Pelanggan pada 15 Mac.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Boleh staf guna dulu, pada 1 Mac? Kemudian pelanggan pada 15 Mac, lepas ujian siap.",
+      "features": [
+        "direct_request",
+        "two_step_plan"
+      ]
+    },
+    "3": {
+      "text": "Apa kata kita buat pelancaran awal untuk kakitangan pada 1 Mac, dan pelancaran awam pada 15 Mac?",
+      "features": [
+        "offers_alternative",
+        "two_step_plan"
+      ]
+    },
+    "4": {
+      "text": "Satu pilihan ialah pelancaran awal untuk kakitangan pada 1 Mac, supaya kita mendapat maklum balas awal, kemudian pelancaran awam pada 15 Mac selepas ujian selesai.",
+      "features": [
+        "offers_alternative",
+        "purpose_clause",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "summarise_actions": {
+    "1": {
+      "text": "Staf 1 Mac. Awam 15 Mac.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Keputusannya: staf pada 1 Mac, orang awam pada 15 Mac.",
+      "features": [
+        "check_opener"
+      ]
+    },
+    "3": {
+      "text": "Ringkasnya: pelancaran awal untuk kakitangan pada 1 Mac, pelancaran awam pada 15 Mac. Encik Lim minta awak maklumkan bahagian pemasaran.",
+      "features": [
+        "full_summary",
+        "adds_second_point"
+      ]
+    },
+    "4": {
+      "text": "Keputusan mesyuarat: pelancaran awal untuk kakitangan pada 1 Mac, dan pelancaran awam pada 15 Mac selepas ujian selesai. Tindakan untuk awak ialah memaklumkan bahagian pemasaran.",
+      "features": [
+        "full_summary",
+        "adds_second_point",
+        "affixed_verbs"
+      ]
+    }
   }
 }

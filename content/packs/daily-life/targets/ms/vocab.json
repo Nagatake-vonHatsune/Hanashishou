@@ -1281,5 +1281,343 @@
         "stesen"
       ]
     }
+  },
+  "ditolak": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "kena tolak"
+    ],
+    "antonyms": [
+      "diluluskan"
+    ],
+    "collocations": [
+      "kad ditolak",
+      "bayaran ditolak"
+    ],
+    "examples": {
+      "3": "Kad saya ditolak.",
+      "4": "Kad debit saya ditolak dua kali di pasar raya."
+    },
+    "gap": {
+      "sentence": "Maaf, kad encik ___. Ada kad lain?",
+      "distractors": [
+        "ditulis",
+        "ditunggu"
+      ]
+    }
+  },
+  "talian bank": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "talian bantuan"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "telefon talian bank"
+    ],
+    "examples": {
+      "2": "Saya telefon talian bank.",
+      "3": "Nombor talian bank ada di belakang kad."
+    },
+    "gap": {
+      "sentence": "Telefon ___ di belakang kad anda.",
+      "distractors": [
+        "talian hayat",
+        "tali pinggang"
+      ]
+    }
+  },
+  "disekat": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "dibekukan"
+    ],
+    "antonyms": [
+      "dibuka"
+    ],
+    "collocations": [
+      "kad disekat",
+      "akaun disekat"
+    ],
+    "examples": {
+      "3": "Kad saya disekat.",
+      "4": "Bolehkah tolong semak sama ada kad saya disekat?"
+    },
+    "gap": {
+      "sentence": "Kad itu ___ kerana PIN salah tiga kali.",
+      "distractors": [
+        "disimpan",
+        "disukai"
+      ]
+    }
+  },
+  "PIN": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "nombor PIN",
+      "PIN salah",
+      "tekan PIN"
+    ],
+    "examples": {
+      "1": "Saya lupa PIN.",
+      "3": "Jangan beri PIN anda kepada sesiapa."
+    },
+    "gap": {
+      "sentence": "Tekan ___ anda di mesin ATM.",
+      "distractors": [
+        "pen",
+        "pin rambut"
+      ]
+    }
+  },
+  "buka sekatan": {
+    "band": 2,
+    "pos": "expression",
+    "synonyms": [],
+    "antonyms": [
+      "sekat"
+    ],
+    "collocations": [
+      "buka sekatan kad"
+    ],
+    "examples": {
+      "2": "Boleh buka sekatan kad saya?",
+      "3": "Boleh tolong buka sekatan hari ini?"
+    },
+    "gap": {
+      "sentence": "Boleh tolong ___ kad saya?",
+      "distractors": [
+        "buka kedai",
+        "tutup sekatan"
+      ],
+      "answer": "buka sekatan"
+    }
+  },
+  "penipuan": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "penipuan telefon",
+      "awas penipuan"
+    ],
+    "examples": {
+      "3": "Itu panggilan penipuan.",
+      "4": "Bank sering memberi amaran tentang penipuan telefon."
+    },
+    "gap": {
+      "sentence": "Bank tak pernah minta PIN. Itu ___.",
+      "distractors": [
+        "pembaikan",
+        "penerangan"
+      ]
+    }
+  },
+  "segera": {
+    "band": 2,
+    "pos": "adjective / adverb",
+    "synonyms": [
+      "cepat"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "ini segera",
+      "dengan segera"
+    ],
+    "examples": {
+      "2": "Ini segera!",
+      "4": "Penipu selalu kata urusan itu segera, supaya anda tak sempat berfikir."
+    },
+    "gap": {
+      "sentence": "Penipu selalu kata ia ___, supaya anda panik.",
+      "distractors": [
+        "senang",
+        "sejuk"
+      ]
+    }
+  },
+  "kod TAC": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "OTP"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "jangan kongsi kod TAC"
+    ],
+    "examples": {
+      "3": "Jangan beri kod TAC kepada sesiapa.",
+      "4": "Saya tidak pernah berkongsi PIN atau kod TAC melalui telefon."
+    },
+    "gap": {
+      "sentence": "Jangan beri ___ kepada sesiapa, walaupun \"bank\".",
+      "distractors": [
+        "kod pos",
+        "kod bar"
+      ]
+    }
+  },
+  "kaunter": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "kaunter hotel",
+      "di kaunter"
+    ],
+    "examples": {
+      "1": "Tanya di kaunter.",
+      "3": "Telefon kaunter kalau perlu apa-apa."
+    },
+    "gap": {
+      "sentence": "Daftar masuk di ___ hotel.",
+      "distractors": [
+        "kantin",
+        "kampung"
+      ]
+    }
+  },
+  "atas nama": {
+    "band": 2,
+    "pos": "expression",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "tempahan atas nama"
+    ],
+    "examples": {
+      "2": "Saya ada tempahan atas nama Tanaka.",
+      "3": "Bilik itu ditempah atas nama syarikat."
+    },
+    "gap": {
+      "sentence": "Saya ada tempahan ___ Tanaka.",
+      "distractors": [
+        "di nama",
+        "untuk namanya"
+      ],
+      "answer": "atas nama"
+    }
+  },
+  "dalam talian": {
+    "band": 3,
+    "pos": "expression",
+    "synonyms": [
+      "online"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "tempah dalam talian",
+      "bayar dalam talian"
+    ],
+    "examples": {
+      "3": "Saya tempah dalam talian.",
+      "4": "Saya menempah dalam talian minggu lepas."
+    },
+    "gap": {
+      "sentence": "Saya tempah bilik ___ minggu lepas.",
+      "distractors": [
+        "dalam telefon",
+        "dalam tali"
+      ],
+      "answer": "dalam talian"
+    }
+  },
+  "sarapan": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "sarapan pagi",
+      "masa sarapan"
+    ],
+    "examples": {
+      "1": "Sarapan pukul 7.",
+      "3": "Sarapan dari pukul 7 hingga 10.30 pagi."
+    },
+    "gap": {
+      "sentence": "___ dari pukul 7 hingga 10.30 pagi.",
+      "distractors": [
+        "Makan malam",
+        "Minum petang"
+      ]
+    }
+  },
+  "mudah terjaga": {
+    "band": 3,
+    "pos": "expression",
+    "synonyms": [
+      "cepat bangun"
+    ],
+    "antonyms": [
+      "tidur mati"
+    ],
+    "collocations": [
+      "saya mudah terjaga"
+    ],
+    "examples": {
+      "3": "Saya mudah terjaga.",
+      "4": "Saya mudah terjaga, jadi bilik jauh dari lif lebih baik."
+    },
+    "gap": {
+      "sentence": "Saya ___, jadi saya perlukan bilik yang senyap.",
+      "distractors": [
+        "mudah tidur",
+        "mudah lapar"
+      ],
+      "answer": "mudah terjaga"
+    }
+  },
+  "daftar keluar": {
+    "band": 2,
+    "pos": "expression",
+    "synonyms": [],
+    "antonyms": [
+      "daftar masuk"
+    ],
+    "collocations": [
+      "waktu daftar keluar"
+    ],
+    "examples": {
+      "2": "Daftar keluar pukul 12.",
+      "3": "Boleh saya daftar keluar lambat sikit?"
+    },
+    "gap": {
+      "sentence": "Waktu ___ ialah pukul 12 tengah hari.",
+      "distractors": [
+        "daftar masuk",
+        "daftar nama"
+      ]
+    }
+  },
+  "daftar keluar lewat": {
+    "band": 3,
+    "pos": "expression",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "minta daftar keluar lewat"
+    ],
+    "examples": {
+      "3": "Bolehkah saya daftar keluar lewat?",
+      "4": "Saya ingin bertanya sama ada daftar keluar lewat dibenarkan."
+    },
+    "gap": {
+      "sentence": "Bas saya pukul 3. Boleh saya ___?",
+      "distractors": [
+        "daftar masuk awal",
+        "keluar awal"
+      ],
+      "answer": "daftar keluar lewat"
+    }
   }
 }

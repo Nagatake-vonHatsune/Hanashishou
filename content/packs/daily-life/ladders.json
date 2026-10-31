@@ -314,5 +314,179 @@
         "precise_noun"
       ]
     }
+  },
+  "report_card": {
+    "1": {
+      "text": "My card is not working.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Hello, my debit card doesn't work. It was declined at a shop just now.",
+      "features": [
+        "polite_opener",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "Hi, my debit card was declined twice at a supermarket just now. Could you check what's wrong?",
+      "features": [
+        "precise_detail",
+        "softer_modal"
+      ]
+    },
+    "4": {
+      "text": "Hi, my debit card was declined twice at a supermarket about ten minutes ago, and I'm not sure why. Could you check whether there's a block on it?",
+      "features": [
+        "time_estimate",
+        "hedge",
+        "precise_noun"
+      ]
+    }
+  },
+  "choose_fix": {
+    "1": {
+      "text": "Please unblock it.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Can you unblock it, please? I need it today.",
+      "features": [
+        "direct_request",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "Could you unblock it today, please? I still have the card, and I know the right PIN now.",
+      "features": [
+        "softer_modal",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "If possible, I'd rather unblock it than get a new card. I still have it, and I've checked the PIN.",
+      "features": [
+        "conditional_softener",
+        "offers_options"
+      ]
+    }
+  },
+  "refuse_scam": {
+    "1": {
+      "text": "No. I will call my bank.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Sorry, I can't give you my PIN. I'll call the bank myself.",
+      "features": [
+        "apology_opener",
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "I'm not comfortable sharing my PIN on the phone. I'll call the number on my card instead.",
+      "features": [
+        "gives_reason",
+        "offers_alternative"
+      ]
+    },
+    "4": {
+      "text": "I'm afraid I never share my PIN or one-time codes over the phone. I'll contact the bank directly, on the number printed on my card.",
+      "features": [
+        "softened_refusal",
+        "precise_detail"
+      ]
+    }
+  },
+  "check_in": {
+    "1": {
+      "text": "Yes. My name is Kenji Tanaka.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Yes, I have a booking under Tanaka.",
+      "features": [
+        "natural_idiom"
+      ]
+    },
+    "3": {
+      "text": "Yes, I have a reservation for two nights, under Kenji Tanaka.",
+      "features": [
+        "precise_noun",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "Good evening. Yes, I've got a reservation under Tanaka for two nights. I booked online last week.",
+      "features": [
+        "polite_opener",
+        "adds_detail"
+      ]
+    }
+  },
+  "ask_room": {
+    "1": {
+      "text": "Can I have a quiet room, please?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Sorry, is there a quieter room? I'm a light sleeper.",
+      "features": [
+        "apology_opener",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "If possible, could I have a room away from the lift? I'm a light sleeper.",
+      "features": [
+        "conditional_softener",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "Would it be possible to have a room further from the lift, maybe on a higher floor? I'm a light sleeper. If not, that's fine.",
+      "features": [
+        "possibility_question",
+        "considers_other_side"
+      ]
+    }
+  },
+  "late_checkout": {
+    "1": {
+      "text": "Can I check out at 1pm?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Hello, this is room 1208. Can I check out a little late, at 1pm?",
+      "features": [
+        "polite_opener",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "Hi, this is room 1208. Would it be possible to have a late check-out, around 1pm? My bus isn't until 3.",
+      "features": [
+        "possibility_question",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "Hi, it's Mr Tanaka in 1208. I was wondering if a late check-out might be possible, say 1pm? My bus doesn't leave until 3.",
+      "features": [
+        "indirect_request",
+        "gives_reason"
+      ]
+    }
   }
 }

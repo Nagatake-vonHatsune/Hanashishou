@@ -91,5 +91,39 @@
       "maybe I see,",
       "you coming?"
     ]
+  },
+  "meeting_proposal": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "I see why that would help,",
+        "role": "opener"
+      },
+      {
+        "text": "but testing isn't finished.",
+        "role": "reason"
+      },
+      {
+        "text": "Could we launch",
+        "role": "request"
+      },
+      {
+        "text": "on 15 March instead?",
+        "role": "time"
+      }
+    ],
+    "distractors": [
+      "that's impossible,",
+      "no way"
+    ]
+  },
+  "meeting_words": {
+    "type": "vocab_quiz",
+    "words": [
+      "launch",
+      "concern",
+      "soft launch"
+    ],
+    "count": 3
   }
 }

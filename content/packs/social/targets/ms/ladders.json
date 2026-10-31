@@ -1,0 +1,385 @@
+{
+  "counter_offer": {
+    "1": {
+      "text": "Maaf, hari Ahad saya tak boleh. Sabtu boleh.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Seronok tu, tapi hari Ahad saya sibuk. Boleh kita pergi hari Sabtu?",
+      "features": [
+        "positive_framing",
+        "offers_alternative"
+      ]
+    },
+    "3": {
+      "text": "Saya memang nak ikut, tetapi pagi Ahad saya ada panggilan dengan keluarga. Hari Sabtu boleh tak untuk awak?",
+      "features": [
+        "gives_reason",
+        "considers_other_side"
+      ]
+    },
+    "4": {
+      "text": "Seronoknya! Malangnya, pagi Ahad saya ada panggilan video dengan keluarga. Ada kemungkinan tak kita pergi hari Sabtu? Saya lapang sepanjang hari.",
+      "features": [
+        "softened_refusal",
+        "natural_idiom",
+        "adds_detail"
+      ]
+    }
+  },
+  "suggest_time": {
+    "1": {
+      "text": "Pukul 7.30 pagi okey.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Apa kata pukul 7.30 pagi, sebelum panas?",
+      "features": [
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "Apa kata pukul 7.30 pagi? Kita boleh habis sebelum terlalu panas, dan sarapan selepas itu.",
+      "features": [
+        "gives_reason",
+        "adds_second_point"
+      ]
+    },
+    "4": {
+      "text": "Bagaimana kalau pukul 7.30 pagi? Dengan cara itu kita dapat mengelak cuaca panas, dan boleh bersarapan berdekatan selepas mendaki.",
+      "features": [
+        "purpose_clause",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "sorry_late": {
+    "1": {
+      "text": "Maaf, saya lambat. 10 minit.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Maaf, jalan sesak. Saya sampai dalam 10 minit.",
+      "features": [
+        "gives_reason",
+        "time_estimate"
+      ]
+    },
+    "3": {
+      "text": "Maaf sangat, saya tersangkut dalam kesesakan. Saya sampai dalam kira-kira 10 minit. Mulalah dulu tanpa saya!",
+      "features": [
+        "natural_idiom",
+        "considers_others"
+      ]
+    },
+    "4": {
+      "text": "Maaf sangat, saya tersangkut dalam kesesakan di lebuh raya. Saya sepatutnya sampai sekitar pukul 7.40. Kalau semua sudah bersedia, jangan tunggu saya; saya akan menyusul.",
+      "features": [
+        "precise_detail",
+        "considers_others",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "offer_help_now": {
+    "1": {
+      "text": "Saya tolong cari.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Jangan risau, saya tolong cari. Kali terakhir awak letak di mana?",
+      "features": [
+        "reassurance",
+        "adds_second_point"
+      ]
+    },
+    "3": {
+      "text": "Jangan risau, kita pasti jumpa. Kali terakhir awak nampak di mana? Kita mula cari di situ.",
+      "features": [
+        "reassurance",
+        "offers_own_action"
+      ]
+    },
+    "4": {
+      "text": "Bertenang, kita masih ada dua puluh minit. Kali terakhir awak pegang di mana? Saya periksa bilik persalinan artis, awak periksa pentas.",
+      "features": [
+        "reassurance",
+        "two_step_plan"
+      ]
+    }
+  },
+  "give_opinion": {
+    "1": {
+      "text": "Lagu laju. Semua orang boleh nyanyi.",
+      "features": [
+        "basic_statement",
+        "gives_reason"
+      ]
+    },
+    "2": {
+      "text": "Saya rasa lagu laju lebih bagus. Semua orang boleh nyanyi sama-sama.",
+      "features": [
+        "hedge",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "Saya pilih lagu laju. Di akhir konsert, semua orang mesti nak menyanyi bersama. Awak rasa macam mana?",
+      "features": [
+        "gives_reason",
+        "asks_back"
+      ]
+    },
+    "4": {
+      "text": "Pada pendapat saya, lebih baik ditutup dengan lagu laju: penonton akan pulang dengan gembira, mengingati saat menyanyi bersama. Tapi ini konsert awak; mana yang awak rasa paling sesuai?",
+      "features": [
+        "natural_idiom",
+        "considers_other_side",
+        "asks_back"
+      ]
+    }
+  },
+  "compliment_show": {
+    "1": {
+      "text": "Konsert yang hebat!",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Konsert itu hebat. Encore itu bahagian yang paling saya suka.",
+      "features": [
+        "specific_praise"
+      ]
+    },
+    "3": {
+      "text": "Sangat mengagumkan. Bila seluruh dewan menyanyi encore dengan awak, itulah bahagian terbaik!",
+      "features": [
+        "specific_praise",
+        "intensifier"
+      ]
+    },
+    "4": {
+      "text": "Sungguh luar biasa. Menutup dengan lagu laju telah menyatukan seluruh dewan; saya rasa tiada siapa akan melupakannya.",
+      "features": [
+        "specific_praise",
+        "impact_statement",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "set_condition": {
+    "1": {
+      "text": "Bukan dalam dapur. Di luar boleh.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Wah, terima kasih! Tapi jangan dalam rumah, ya. Boleh buat di luar?",
+      "features": [
+        "positive_framing",
+        "direct_request"
+      ]
+    },
+    "3": {
+      "text": "Cantiknya! Apa kata kita nyalakan di luar, di taman seberang jalan? Dapur terlalu kecil.",
+      "features": [
+        "positive_framing",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "Saya sangat menghargai awak buat semua ini! Mari kita nyalakan di taman, pukul 9 bila semua orang sudah sampai. Cuma janji dengan saya, jangan ada apa-apa dekat langsir.",
+      "features": [
+        "positive_framing",
+        "precise_detail",
+        "conditional_offer"
+      ]
+    }
+  },
+  "reassure_friend": {
+    "1": {
+      "text": "Bagus sangat. Terima kasih, Jinx.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Hebat! Semua orang suka. Terima kasih.",
+      "features": [
+        "impact_statement"
+      ]
+    },
+    "3": {
+      "text": "Jujurnya? Itu bahagian terbaik malam ini. Terima kasih sebab buat untuk kami.",
+      "features": [
+        "specific_praise",
+        "reason_phrase"
+      ]
+    },
+    "4": {
+      "text": "Sejujurnya, itulah kemuncak parti ini. Awak sudah berusaha keras membuatnya, dan semua orang dapat merasakannya.",
+      "features": [
+        "specific_praise",
+        "shows_empathy",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "give_feedback": {
+    "1": {
+      "text": "Ucapan itu bagus. Tolong cakap perlahan sikit.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Idea awak hebat. Tapi saya rasa awak cakap laju sikit.",
+      "features": [
+        "specific_praise",
+        "hedge"
+      ]
+    },
+    "3": {
+      "text": "Struktur ucapan awak sangat baik, dan pembukaannya kuat. Satu perkara: awak bercakap agak laju, jadi kalau lebih perlahan, orang lebih mudah mengikut.",
+      "features": [
+        "specific_praise",
+        "gives_reason",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Hujah awak yang paling kuat pernah saya dengar, terutamanya pembukaannya. Jika boleh saya beri satu cadangan, perlahankan sedikit dan berhenti seketika selepas isi penting, supaya pendengar sempat menghadamnya.",
+      "features": [
+        "specific_praise",
+        "conditional_softener",
+        "purpose_clause"
+      ]
+    }
+  },
+  "hold_point": {
+    "1": {
+      "text": "Orang perlu masa untuk faham.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Saya faham. Tapi orang perlu masa untuk ikut idea awak.",
+      "features": [
+        "shows_empathy",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "Laju memang nampak yakin. Tapi kalau orang terlepas isi terbaik awak, mereka tak boleh bersetuju dengannya.",
+      "features": [
+        "shows_empathy",
+        "explains_effect"
+      ]
+    },
+    "4": {
+      "text": "Saya faham maksud awak; keyakinan memang penting. Tetapi idea terkuat awak hanya sampai jika pendengar dapat mengikutinya, dan jeda yang tenang juga menampakkan keyakinan.",
+      "features": [
+        "shows_empathy",
+        "natural_idiom",
+        "explains_effect"
+      ]
+    }
+  },
+  "praise_specific": {
+    "1": {
+      "text": "Syabas, Azula.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Ucapan yang hebat! Bila awak diam sekejap, memang bagus.",
+      "features": [
+        "specific_praise"
+      ]
+    },
+    "3": {
+      "text": "Sangat cemerlang. Jeda selepas isi utama awak sangat berkesan.",
+      "features": [
+        "specific_praise",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "Sungguh mengagumkan. Jeda selepas isi utama membuatkan mesejnya sampai; seluruh dewan bersama awak.",
+      "features": [
+        "specific_praise",
+        "impact_statement"
+      ]
+    }
+  },
+  "combine_plans": {
+    "1": {
+      "text": "Makan malam pukul 6. Lepas itu pencuci mulut atas bumbung. Lepas itu nyanyi.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Apa kata makan malam pukul 6, lepas itu pencuci mulut atas bumbung, dan nyanyi lepas itu?",
+      "features": [
+        "offers_options"
+      ]
+    },
+    "3": {
+      "text": "Apa kata kita gabungkan semuanya? Makan malam yang teratur pukul 6, pencuci mulut atas bumbung dengan sedikit bunga api tangan, kemudian semua menyanyi. Setuju?",
+      "features": [
+        "offers_options",
+        "tag_check"
+      ]
+    },
+    "4": {
+      "text": "Jadi, Azula mahu semuanya teratur, Jinx mahu sesuatu yang seronok, dan Miku mahu kita semua bersama. Bagaimana kalau kita makan malam dengan teratur pukul 6, naik ke bumbung untuk pencuci mulut dan bunga api tangan, kemudian tutup dengan nyanyian? Semua setuju?",
+      "features": [
+        "sums_up_views",
+        "offers_options",
+        "considers_others"
+      ]
+    }
+  },
+  "take_turns": {
+    "1": {
+      "text": "Jinx dulu, lepas itu Azula.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Jinx, awak pasang yang pertama, dan Azula, awak pasang yang terakhir?",
+      "features": [
+        "offers_options"
+      ]
+    },
+    "3": {
+      "text": "Apa kata bergilir-gilir? Jinx mulakan pertunjukan, dan Azula nyalakan yang terakhir, yang paling besar.",
+      "features": [
+        "offers_options",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "Bagaimana kalau kamu bergilir-gilir? Jinx membuka pertunjukan kerana dia pakar, dan Azula mendapat bahagian penutup, yang sebenarnya paling penting.",
+      "features": [
+        "offers_options",
+        "gives_reason",
+        "face_saving"
+      ]
+    }
+  }
+}

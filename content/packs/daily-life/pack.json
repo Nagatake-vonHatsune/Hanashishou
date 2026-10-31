@@ -18,6 +18,18 @@
     "Clerk": {
       "name": "Post office clerk",
       "avatar": "📮"
+    },
+    "Officer": {
+      "name": "Bank officer (hotline)",
+      "avatar": "🏦"
+    },
+    "Caller": {
+      "name": "Unknown caller",
+      "avatar": "☎️"
+    },
+    "Front desk": {
+      "name": "Hotel front desk",
+      "avatar": "🛎️"
     }
   },
   "chapters": [
@@ -99,6 +111,41 @@
             },
             {
               "id": "p2_follow_up",
+              "minutes": 3
+            }
+          ]
+        },
+        {
+          "id": "card_blocked",
+          "story": "card_blocked",
+          "minutes": 8,
+          "scenes": [
+            {
+              "id": "b1_declined",
+              "minutes": 5
+            },
+            {
+              "id": "b2_the_call",
+              "minutes": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "travel",
+      "episodes": [
+        {
+          "id": "hotel_checkin",
+          "story": "hotel_checkin",
+          "minutes": 7,
+          "scenes": [
+            {
+              "id": "h1_arrival",
+              "minutes": 4
+            },
+            {
+              "id": "h2_morning",
               "minutes": 3
             }
           ]

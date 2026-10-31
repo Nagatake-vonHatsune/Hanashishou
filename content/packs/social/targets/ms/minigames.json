@@ -1,0 +1,95 @@
+{
+  "weekend_confirm_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "Jumpa hari Sabtu pukul 7.30 pagi!",
+    "distractors": [
+      "Ahad",
+      "malam"
+    ]
+  },
+  "encore_opinion": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Saya pilih lagu laju.",
+        "role": "opener"
+      },
+      {
+        "text": "Semua orang boleh nyanyi sama-sama,",
+        "role": "reason"
+      },
+      {
+        "text": "dan mereka balik dengan gembira.",
+        "role": "detail"
+      },
+      {
+        "text": "Awak rasa macam mana?",
+        "role": "check"
+      }
+    ],
+    "distractors": [
+      "dua-dua bagus.",
+      "saya tak tahu."
+    ]
+  },
+  "jinx_outside_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "Boleh kita nyalakan di luar?",
+    "distractors": [
+      "dapur",
+      "dalam"
+    ]
+  },
+  "azula_feedback": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Pembukaan awak kuat.",
+        "role": "opener"
+      },
+      {
+        "text": "Satu cadangan:",
+        "role": "softener"
+      },
+      {
+        "text": "cakap perlahan sikit,",
+        "role": "request"
+      },
+      {
+        "text": "supaya orang boleh ikut.",
+        "role": "reason"
+      }
+    ],
+    "distractors": [
+      "sempurna!",
+      "membosankan."
+    ]
+  },
+  "family_plan": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Jadi, makan malam pukul 6,",
+        "role": "opener"
+      },
+      {
+        "text": "lepas itu pencuci mulut atas bumbung,",
+        "role": "detail"
+      },
+      {
+        "text": "dan nyanyi lepas itu.",
+        "role": "time"
+      },
+      {
+        "text": "Semua setuju?",
+        "role": "check"
+      }
+    ],
+    "distractors": [
+      "rancangan Azula paling bagus.",
+      "bunga api sekarang!"
+    ]
+  }
+}

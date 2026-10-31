@@ -320,5 +320,186 @@
         "precise_noun"
       ]
     }
+  },
+  "report_card": {
+    "1": {
+      "text": "カードが使えません。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "すみません、デビットカードが使えないんです。さっき、お店で使えませんでした。",
+      "features": [
+        "apology_opener",
+        "open_ending",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "さきほどスーパーでデビットカードが2回使えなかったんです。どうなっているか確認していただけますか。",
+      "features": [
+        "precise_detail",
+        "te_itadakemasu"
+      ]
+    },
+    "4": {
+      "text": "10分ほど前にスーパーでデビットカードが2回とも通らなかったのですが、原因がわからなくて。利用停止になっていないか、確認していただけますでしょうか。",
+      "features": [
+        "time_estimate",
+        "open_ending",
+        "indirect_request"
+      ]
+    }
+  },
+  "choose_fix": {
+    "1": {
+      "text": "ロックを解除してください。",
+      "features": [
+        "basic_request",
+        "te_kudasai"
+      ]
+    },
+    "2": {
+      "text": "ロックを解除してもらえますか。今日使いたいんです。",
+      "features": [
+        "softer_modal",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "今日中にロックを解除していただけますか。カードは手元にありますし、正しい暗証番号もわかりました。",
+      "features": [
+        "te_itadakemasu",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "もし可能でしたら、再発行ではなくロックの解除でお願いできますでしょうか。カードは手元にあり、暗証番号も確認済みです。",
+      "features": [
+        "conditional_softener",
+        "offers_options",
+        "polite_form"
+      ]
+    }
+  },
+  "refuse_scam": {
+    "1": {
+      "text": "いいえ。銀行に電話します。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "すみません、暗証番号は言えません。自分で銀行に電話します。",
+      "features": [
+        "apology_opener",
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "電話で暗証番号をお伝えすることはできません。カードに書いてある番号に、こちらからかけ直します。",
+      "features": [
+        "softened_refusal",
+        "offers_alternative"
+      ]
+    },
+    "4": {
+      "text": "申し訳ありませんが、暗証番号や確認コードを電話でお伝えすることはいたしません。カードに記載されている番号に、直接問い合わせます。",
+      "features": [
+        "softened_refusal",
+        "humble_keigo",
+        "precise_detail"
+      ]
+    }
+  },
+  "check_in": {
+    "1": {
+      "text": "はい。リーです。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "はい、リーで予約しています。",
+      "features": [
+        "natural_idiom"
+      ]
+    },
+    "3": {
+      "text": "はい、リーの名前で2泊予約しているんですが。",
+      "features": [
+        "precise_detail",
+        "open_ending"
+      ]
+    },
+    "4": {
+      "text": "こんばんは。先週インターネットで予約いたしました、リーと申します。2泊でお願いしております。",
+      "features": [
+        "humble_keigo",
+        "adds_detail"
+      ]
+    }
+  },
+  "ask_room": {
+    "1": {
+      "text": "静かな部屋がいいです。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "すみません、もう少し静かな部屋はありますか。眠りが浅いので。",
+      "features": [
+        "apology_opener",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "もし可能でしたら、エレベーターから離れた部屋にしていただけますか。眠りが浅いもので。",
+      "features": [
+        "conditional_softener",
+        "te_itadakemasu",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "恐れ入りますが、エレベーターから離れた、できれば上の階のお部屋に変えていただくことは可能でしょうか。眠りが浅いもので。難しければ、このままで結構です。",
+      "features": [
+        "cushion_word",
+        "possibility_question",
+        "considers_other_side"
+      ]
+    }
+  },
+  "late_checkout": {
+    "1": {
+      "text": "13時にチェックアウトしてもいいですか。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "812号室のリーです。少し遅く、13時にチェックアウトできますか。",
+      "features": [
+        "polite_opener",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "812号室のリーです。13時ごろまでレイトチェックアウトをお願いすることはできますか。新幹線が15時なので。",
+      "features": [
+        "possibility_question",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "812号室のリーと申します。恐れ入りますが、13時ごろまでのレイトチェックアウトは可能でしょうか。新幹線が15時発なもので。",
+      "features": [
+        "humble_keigo",
+        "cushion_word",
+        "gives_reason"
+      ]
+    }
   }
 }

@@ -1,0 +1,383 @@
+{
+  "counter_offer": {
+    "1": {
+      "text": "すみません、日曜日はだめです。土曜日はいいです。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "楽しそう！でも日曜日は用事があるんです。土曜日はどうですか。",
+      "features": [
+        "positive_framing",
+        "offers_alternative"
+      ]
+    },
+    "3": {
+      "text": "行きたいんだけど、日曜の朝は家族と電話する約束があって。土曜日じゃだめかな？",
+      "features": [
+        "gives_reason",
+        "open_ending",
+        "offers_alternative"
+      ]
+    },
+    "4": {
+      "text": "いいね、行きたい！ただ、あいにく日曜の朝は家族とビデオ通話の予定が入ってて。もしよかったら、土曜日にできないかな？一日空いてるから。",
+      "features": [
+        "positive_framing",
+        "softened_refusal",
+        "adds_detail"
+      ]
+    }
+  },
+  "suggest_time": {
+    "1": {
+      "text": "7時半はどうですか。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "7時半はどう？混む前に登れるから。",
+      "features": [
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "7時半はどうかな？混む前に登れるし、下りたらお昼にそばも食べられるよ。",
+      "features": [
+        "gives_reason",
+        "adds_second_point"
+      ]
+    },
+    "4": {
+      "text": "じゃあ、7時半に待ち合わせるのはどう？それなら混雑を避けられるし、下山したらふもとでそばでも食べようよ。",
+      "features": [
+        "natural_idiom",
+        "purpose_clause"
+      ]
+    }
+  },
+  "sorry_late": {
+    "1": {
+      "text": "すみません、遅れます。10分ぐらいです。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "ごめん、電車が遅れてて。10分ぐらいで着くよ。",
+      "features": [
+        "gives_reason",
+        "time_estimate"
+      ]
+    },
+    "3": {
+      "text": "本当にごめん、電車が遅れてるんだ。10分ぐらいで着くから、先に行っててもいいよ！",
+      "features": [
+        "gives_reason",
+        "considers_others"
+      ]
+    },
+    "4": {
+      "text": "ごめん、信号トラブルで電車が止まってて。7時40分ごろには着けると思う。準備ができてたら待たずに先に行ってて、すぐ追いつくから。",
+      "features": [
+        "precise_detail",
+        "considers_others"
+      ]
+    }
+  },
+  "offer_help_now": {
+    "1": {
+      "text": "私も一緒に探します。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "大丈夫、一緒に探します。最後にどこで見ましたか。",
+      "features": [
+        "reassurance",
+        "adds_second_point"
+      ]
+    },
+    "3": {
+      "text": "大丈夫、きっと見つかりますよ。最後にどこで見ましたか？そこから探しましょう。",
+      "features": [
+        "reassurance",
+        "offers_own_action"
+      ]
+    },
+    "4": {
+      "text": "落ち着いてください、まだ20分あります。最後にどこで持っていましたか？私は楽屋を見てきますから、ミクさんはステージのほうをお願いします。",
+      "features": [
+        "reassurance",
+        "two_step_plan"
+      ]
+    }
+  },
+  "give_opinion": {
+    "1": {
+      "text": "速い曲がいいです。みんな踊れますから。",
+      "features": [
+        "basic_statement",
+        "gives_reason"
+      ]
+    },
+    "2": {
+      "text": "速い曲のほうがいいと思います。みんな一緒に歌えますから。",
+      "features": [
+        "hedge",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "私なら速い曲にします。最後はみんな一緒に歌いたいと思うので。ミクさんはどう思いますか？",
+      "features": [
+        "gives_reason",
+        "asks_back"
+      ]
+    },
+    "4": {
+      "text": "個人的には、速い曲で締めるのがいいと思います。みんなで歌った思い出を持って、最高の気分で帰れるので。でも、ミクさんのライブですから、ミクさんがいちばんいいと思うのはどちらですか？",
+      "features": [
+        "natural_idiom",
+        "considers_other_side",
+        "asks_back"
+      ]
+    }
+  },
+  "compliment_show": {
+    "1": {
+      "text": "すごくいいライブでした！",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "最高のライブでした。アンコールがいちばん好きでした。",
+      "features": [
+        "specific_praise"
+      ]
+    },
+    "3": {
+      "text": "本当にすごかったです。会場のみんながミクさんと一緒にアンコールを歌ったところが、いちばんよかったです！",
+      "features": [
+        "specific_praise",
+        "intensifier"
+      ]
+    },
+    "4": {
+      "text": "本当に感動しました。速い曲で締めたことで、会場がひとつになりましたね。きっと誰も忘れないと思います。",
+      "features": [
+        "specific_praise",
+        "impact_statement"
+      ]
+    }
+  },
+  "set_condition": {
+    "1": {
+      "text": "キッチンはだめです。外ならいいです。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "わあ、ありがとう！でも、家の中はやめてね。外でやってくれる？",
+      "features": [
+        "positive_framing",
+        "direct_request"
+      ]
+    },
+    "3": {
+      "text": "すごくきれいそう！向かいの公園でやらない？キッチンは狭すぎるから。",
+      "features": [
+        "positive_framing",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "作ってきてくれたなんて、すごくうれしい！じゃあ、みんなが集まる9時に、公園でやろうよ。ただ、カーテンの近くには絶対に持っていかないって約束してね。",
+      "features": [
+        "positive_framing",
+        "precise_detail",
+        "conditional_offer"
+      ]
+    }
+  },
+  "reassure_friend": {
+    "1": {
+      "text": "すごくよかったです。ありがとう、ジンクス。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "最高だったよ！みんな喜んでた。ありがとう。",
+      "features": [
+        "impact_statement"
+      ]
+    },
+    "3": {
+      "text": "正直に言うとね、今夜いちばんよかったのは花火だよ。作ってきてくれて、ありがとう。",
+      "features": [
+        "specific_praise",
+        "reason_phrase"
+      ]
+    },
+    "4": {
+      "text": "正直、パーティーの一番の見どころだったよ。あれだけ手間をかけて作ってくれたのが、みんなにも伝わってた。",
+      "features": [
+        "specific_praise",
+        "shows_empathy"
+      ]
+    }
+  },
+  "give_feedback": {
+    "1": {
+      "text": "とてもいいです。もっとゆっくり話してください。",
+      "features": [
+        "basic_statement",
+        "te_kudasai"
+      ]
+    },
+    "2": {
+      "text": "内容はすごくいいです。でも、少し話すのが速いと思います。",
+      "features": [
+        "specific_praise",
+        "hedge"
+      ]
+    },
+    "3": {
+      "text": "構成がすばらしくて、出だしも力強いです。ひとつだけ言うと、話すのがかなり速いので、少しゆっくりにすると聞き手がついていきやすいと思います。",
+      "features": [
+        "specific_praise",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "これまで聞いた中でいちばん説得力のある主張だと思います。特に出だしです。ひとつ提案するなら、要点のあとで少しゆっくり、間を取ってみてはどうでしょう。聞き手が内容をのみこむ時間ができますから。",
+      "features": [
+        "specific_praise",
+        "conditional_softener",
+        "purpose_clause"
+      ]
+    }
+  },
+  "hold_point": {
+    "1": {
+      "text": "みんな、わかるまで時間がいります。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "わかります。でも、聞く人には考える時間が必要なんです。",
+      "features": [
+        "shows_empathy",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "速さが自信に見えるのは確かです。でも、いちばん大事な点を聞き逃したら、聞き手は賛成もできません。",
+      "features": [
+        "shows_empathy",
+        "explains_effect"
+      ]
+    },
+    "4": {
+      "text": "おっしゃることはわかります。自信は大事です。ただ、どんなに強い主張も、聞き手がついてこられなければ届きません。それに、落ち着いた間も自信があるように見えるものです。",
+      "features": [
+        "shows_empathy",
+        "natural_idiom",
+        "explains_effect"
+      ]
+    }
+  },
+  "praise_specific": {
+    "1": {
+      "text": "よかったです、アズーラ。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "すばらしいスピーチでした！間がすごく効いていました。",
+      "features": [
+        "specific_praise"
+      ]
+    },
+    "3": {
+      "text": "本当にすばらしかったです。いちばん大事な点のあとの間が、とても力強かったです。",
+      "features": [
+        "specific_praise",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "見事でした。要点のあとの間で、言葉がしっかり届いていました。会場全体が引き込まれていたのがわかりました。",
+      "features": [
+        "specific_praise",
+        "impact_statement"
+      ]
+    }
+  },
+  "combine_plans": {
+    "1": {
+      "text": "18時に夕食。それから屋上でデザート。それから歌。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "18時に夕食を食べて、それから屋上でデザート、そのあとで歌うのはどうですか。",
+      "features": [
+        "offers_options"
+      ]
+    },
+    "3": {
+      "text": "全部合わせたらどうかな？18時にちゃんとした夕食、屋上で手持ち花火をしながらデザート、最後にみんなで歌う。それでいい？",
+      "features": [
+        "offers_options",
+        "tag_check"
+      ]
+    },
+    "4": {
+      "text": "つまり、アズーラはきちんとしたい、ジンクスはわくわくしたい、ミクはみんなで一緒にいたい、ということですよね。18時にきちんと夕食をとって、屋上でデザートと手持ち花火、最後に歌で締めるのはどうでしょう。みんな、それでいいですか。",
+      "features": [
+        "sums_up_views",
+        "offers_options",
+        "considers_others"
+      ]
+    }
+  },
+  "take_turns": {
+    "1": {
+      "text": "ジンクスが先、それからアズーラ。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "ジンクスが最初の一本、アズーラが最後の一本をつけるのはどう？",
+      "features": [
+        "offers_options"
+      ]
+    },
+    "3": {
+      "text": "交代でやったらどうかな？ジンクスが始まりで、アズーラが最後の大きいフィナーレ。",
+      "features": [
+        "offers_options",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "交代でつけるのはどうでしょう。専門家のジンクスがオープニングを飾って、アズーラにはフィナーレをお願いする。結局、それがいちばん大事な一本ですから。",
+      "features": [
+        "offers_options",
+        "gives_reason",
+        "face_saving"
+      ]
+    }
+  }
+}

@@ -1207,5 +1207,168 @@
       ],
       "answer": "save"
     }
+  },
+  "launch": {
+    "band": 2,
+    "pos": "noun / verb",
+    "synonyms": [
+      "release"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "launch date",
+      "the launch",
+      "launch early"
+    ],
+    "examples": {
+      "2": "The launch is on 15 March.",
+      "3": "Launching early would help sales."
+    },
+    "gap": {
+      "sentence": "We will ___ the new app in March.",
+      "distractors": [
+        "lunch",
+        "laugh"
+      ]
+    }
+  },
+  "move forward": {
+    "band": 3,
+    "pos": "phrasal verb",
+    "synonyms": [
+      "bring forward"
+    ],
+    "antonyms": [
+      "push back",
+      "postpone"
+    ],
+    "collocations": [
+      "move the launch forward",
+      "move forward to"
+    ],
+    "examples": {
+      "3": "Let's move the meeting forward to 9am.",
+      "4": "I'd like to move the launch forward to 1 March."
+    },
+    "gap": {
+      "sentence": "I'd like to ___ the launch forward to 1 March.",
+      "distractors": [
+        "go",
+        "run"
+      ],
+      "answer": "move"
+    },
+    "opposite": {
+      "sentence": "We moved the launch forward.",
+      "answer": "We pushed the launch back.",
+      "distractors": [
+        "We brought the launch forward.",
+        "We changed the launch."
+      ]
+    }
+  },
+  "halfway": {
+    "band": 3,
+    "pos": "adverb",
+    "synonyms": [
+      "half done"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "halfway through",
+      "halfway there"
+    ],
+    "examples": {
+      "3": "We're halfway through testing.",
+      "4": "We're only halfway through, so 1 March is risky."
+    },
+    "gap": {
+      "sentence": "Testing is only ___ through.",
+      "distractors": [
+        "half way of",
+        "halftime"
+      ],
+      "answer": "halfway"
+    }
+  },
+  "concern": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "worry"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "my concern is",
+      "raise a concern",
+      "any concerns?"
+    ],
+    "examples": {
+      "3": "Any concerns?",
+      "4": "My concern is testing."
+    },
+    "gap": {
+      "sentence": "My main ___ is testing: it isn't finished.",
+      "distractors": [
+        "concert",
+        "consent"
+      ]
+    },
+    "nuance": {
+      "options": [
+        "concern",
+        "complaint",
+        "problem"
+      ],
+      "situation": "In a meeting, you politely mention something that worries you.",
+      "why": "\"Concern\" is polite and forward-looking. \"Complaint\" sounds like blame; \"problem\" is fine but stronger."
+    }
+  },
+  "soft launch": {
+    "band": 4,
+    "pos": "noun",
+    "synonyms": [
+      "pilot"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "soft launch for staff"
+    ],
+    "examples": {
+      "3": "Let's do a soft launch first.",
+      "4": "A soft launch for staff would give us early feedback."
+    },
+    "gap": {
+      "sentence": "How about a ___ for staff first, and the public launch later?",
+      "distractors": [
+        "soft drink",
+        "hard launch"
+      ],
+      "answer": "soft launch"
+    }
+  },
+  "action": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "task",
+      "to-do"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "action for you",
+      "action items"
+    ],
+    "examples": {
+      "3": "The action for you is to update marketing.",
+      "4": "Let's go through the actions before we finish."
+    },
+    "gap": {
+      "sentence": "The ___ for you is to update marketing.",
+      "distractors": [
+        "actor",
+        "auction"
+      ]
+    }
   }
 }

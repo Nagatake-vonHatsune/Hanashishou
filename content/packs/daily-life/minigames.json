@@ -59,5 +59,23 @@
       "box",
       "book"
     ]
+  },
+  "bank_unblock_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "Could you unblock my card, please?",
+    "distractors": [
+      "open",
+      "blocking"
+    ]
+  },
+  "hotel_quiet_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "Could I have a quiet room, please?",
+    "distractors": [
+      "silent",
+      "give"
+    ]
   }
 }

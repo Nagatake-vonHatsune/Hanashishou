@@ -480,6 +480,15 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `framework.thank_accept_ask.summary` | Thank them for inviting you, say yes, and ask the one detail you need. | 誘ってくれたことにお礼を言い、参加すると伝えて、知りたいことをひとつ聞きます。 | Say thank you for being invited, convey that you will join, and ask one thing you want to know. | Ucap terima kasih kerana dijemput, setuju, dan tanya satu butiran yang anda perlu. |
 | `feature.asks_back` | Asks a question back ("How about you?") | 質問を返す（"How about you?"） | Return a question ("How about you?") | Tanya balik ("How about you?") |
 | `feature.shows_proof` | Mentions proof ("I have the receipt") | 証拠に触れる（"I have the receipt"） | Touch on proof ("I have the receipt") | Sebut bukti ("I have the receipt") |
+| `framework.praise_suggest_reason.name` | Praise, suggest, reason | ほめる・提案・理由 |  | Puji, cadang, sebab |
+| `framework.praise_suggest_reason.summary` | Say one specific thing that works, suggest one change, and give the reason for it. | よい点をひとつ具体的にほめて、変えるとよい点をひとつ提案し、その理由を言います。 | Specifically praise one good point, propose one point that would be good to change, and say the reason. | Puji satu perkara khusus yang bagus, cadangkan satu perubahan, dan beri sebabnya. |
+| `framework.summarise_propose_check.name` | Sum up, propose, check | まとめ・提案・確認 |  | Rumus, cadang, semak |
+| `framework.summarise_propose_check.summary` | Sum up what each person wants, propose one plan that includes them, and check everyone agrees. | それぞれの希望をまとめて、全員の希望が入った案を出し、みんながいいか確認します。 | Summarise each person's wishes, put forward a plan that includes everyone's wishes, and check that everyone is OK with it. | Rumuskan apa yang setiap orang mahu, cadangkan satu rancangan untuk semua, dan semak semua setuju. |
+| `framework.opinion_reason_invite.name` | Opinion, reason, invite | 意見・理由・問いかけ |  | Pendapat, sebab, ajak |
+| `framework.opinion_reason_invite.summary` | Give your view, add a reason, then invite the other person's view. | 自分の意見を言い、理由を加えて、相手の意見も聞きます。 | Say your own opinion, add a reason, and also ask the other person's opinion. | Beri pendapat, tambah sebab, kemudian tanya pendapat orang itu pula. |
+| `pattern.feedback` | Feedback | フィードバック |  | Maklum balas |
+| `feature.specific_praise` | Praises something specific | 具体的な点をほめる |  | Memuji perkara yang khusus |
+| `feature.sums_up_views` | Sums up what each person wants | それぞれの希望をまとめる |  | Merumuskan apa yang setiap orang mahu |
 
 ## daily-life
 
@@ -605,6 +614,47 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `action.delivery` | Tell your family the parcel should arrive {value}. | 小包は {value} 届く予定だと家族に伝える。 | Tell the family the parcel is due to arrive {value}. | Beritahu keluarga bahawa bungkusan sepatutnya sampai {value}. |
 | `predict.parcel_first.why` | At the post office, the clerk first needs the destination and contents: they decide the price, the speed and the customs form. | 郵便局では、まず送り先と中身が必要です。それで料金、早さ、税関告知書が決まります。 | At the post office, first the destination and contents are needed. With them, the price, speed and customs declaration are decided. | Di pejabat pos, kerani perlu tahu destinasi dan isi dahulu: itu menentukan harga, kelajuan dan borang kastam. |
 | `game.parcel_contents_front.hint` | Number + boxes of + item, and + number + item. | 数 + boxes of + 品物、and + 数 + 品物。 | Number + boxes of + item, and + number + item. | Bilangan + boxes of + barang, and + bilangan + barang. |
+| `vocab.declined.meaning` | (Of a card payment) refused. | （カード決済が）拒否された、通らなかった。 |  | (Bayaran kad) ditolak. |
+| `vocab.hotline.meaning` | A phone number for help or service. | 相談窓口の電話、ホットライン。 |  | Talian bantuan. |
+| `vocab.PIN.meaning` | The secret number for your bank card. | 暗証番号。 |  | Nombor PIN kad bank. |
+| `vocab.unblock.meaning` | To remove a block so something can be used again. | ロックを解除する。 |  | Buka sekatan. |
+| `vocab.scam.meaning` | A trick to steal money or information. | 詐欺。 |  | Penipuan. |
+| `vocab.urgent.meaning` | Needing action immediately. | 緊急の、急ぎの。 |  | Segera; mendesak. |
+| `vocab.one-time code.meaning` | A code sent to your phone for one transaction (TAC/OTP). | ワンタイムパスワード（1回だけ使える確認コード）。 |  | Kod sekali guna (TAC/OTP). |
+| `vocab.front desk.meaning` | The reception desk in a hotel. | （ホテルの）フロント。 |  | Kaunter penyambut tetamu hotel. |
+| `vocab.booking.meaning` | An arrangement to have a room, seat or table. | 予約。 |  | Tempahan. |
+| `vocab.reservation.meaning` | A booking (a little more formal). | 予約（少しあらたまった言い方）。 |  | Tempahan (lebih formal). |
+| `vocab.light sleeper.meaning` | Someone who wakes up easily. | 眠りが浅い人、物音ですぐ起きる人。 |  | Orang yang mudah terjaga. |
+| `vocab.check out.meaning` | To leave a hotel and pay. | チェックアウトする。 |  | Daftar keluar. |
+| `vocab.late check-out.meaning` | Leaving the hotel later than the usual time. | レイトチェックアウト。 |  | Daftar keluar lewat. |
+| `episode.card_blocked.title` | Card blocked | カードが使えない |  | Kad disekat |
+| `episode.card_blocked.blurb` | Your card is declined. Call the bank to unblock it, then deal calmly with a scam call that asks for your PIN. | カードが使えません。銀行に電話してロックを解除してもらい、暗証番号を聞いてくる詐欺電話には落ち着いて対応しましょう。 | The card cannot be used. Call the bank to have the lock released, and calmly deal with a scam call that asks for your PIN. | Kad anda ditolak. Telefon bank untuk membuka sekatan, kemudian tangani panggilan penipuan yang meminta PIN anda dengan tenang. |
+| `scene.b1_declined.title` | Declined | カードが通らない |  | Ditolak |
+| `scene.b2_the_call.title` | A strange call | あやしい電話 |  | Panggilan pelik |
+| `explain.security_questions` | Banks ask a few security questions (like the last four digits of your card) to check it is really you. They never ask for your full PIN. | 銀行は本人確認のために、いくつか質問をします（カード番号の下4桁など）。暗証番号そのものを聞くことはありません。 | Banks ask several questions to confirm your identity (such as the last 4 digits of the card number). They never ask for the PIN itself. | Bank bertanya beberapa soalan keselamatan (seperti empat digit terakhir kad) untuk memastikan itu memang anda. Mereka tidak pernah meminta PIN penuh anda. |
+| `explain.vague_bank` | "You decide" leaves the officer stuck: they need your choice. Unblocking keeps your card number; a new card takes days. | 「You decide」では担当者が困ります。あなたが選ぶ必要があります。ロック解除ならカード番号はそのまま、新しいカードは届くまで数日かかります。 | With "You decide", the person in charge is troubled. You need to choose. With unlocking, the card number stays the same; a new card takes several days to arrive. | "You decide" menyukarkan pegawai: mereka perlukan pilihan anda. Membuka sekatan mengekalkan nombor kad; kad baru mengambil masa beberapa hari. |
+| `explain.bank_scam` | Real banks never ask for your PIN or a one-time code (TAC/OTP) on the phone. If someone does, end the call and phone the number printed on your card. | 本物の銀行は、電話で暗証番号やワンタイムパスワード（TAC/OTP）を聞くことは絶対にありません。聞かれたら電話を切り、カードに書いてある番号に自分でかけましょう。 | A real bank absolutely never asks for a PIN or one-time password (TAC/OTP) by phone. If asked, hang up and call the number written on your card yourself. | Bank sebenar tidak pernah meminta PIN atau kod sekali guna (TAC/OTP) melalui telefon. Jika ada yang meminta, tamatkan panggilan dan telefon nombor yang tertera pada kad anda. |
+| `explain.stay_calm_scam` | Getting angry keeps you on the line, which is what scammers want. A calm, clear "no" and hanging up is safest. | 怒ると電話が長引き、それこそ詐欺師の思うつぼです。落ち着いてはっきり断り、電話を切るのがいちばん安全です。 | If you get angry the call goes on longer, which is just what the scammer wants. Calmly and clearly refusing and hanging up is the safest. | Marah membuatkan anda terus bercakap, dan itulah yang penipu mahu. "Tidak" yang tenang dan jelas, kemudian tamatkan panggilan, adalah paling selamat. |
+| `note.card` | Card ending | カード下4桁 |  | Empat digit terakhir kad |
+| `note.card.why` | The last four digits identify your card in security checks. | 本人確認で、カードを特定する下4桁です。 | It is the last 4 digits that identify the card in identity checks. | Empat digit terakhir mengenal pasti kad anda dalam semakan keselamatan. |
+| `note.wait` | Wait before using | 使うまで待つ時間 |  | Tunggu sebelum guna |
+| `note.wait.why` | Using the card too soon could fail again. | 早く使いすぎると、また通らないかもしれません。 | If you use it too early, it might not go through again. | Menggunakan kad terlalu cepat mungkin gagal lagi. |
+| `action.wait` | Wait {value} before using your card again. | カードを使う前に {value} 待つ。 | Wait {value} before using the card. | Tunggu {value} sebelum menggunakan kad semula. |
+| `predict.card_first.why` | Pay another way first so nobody waits, then call the bank: only they can see why the card was declined. | まず別の方法で払ってレジを待たせないようにし、それから銀行に電話します。なぜ通らなかったのかがわかるのは銀行だけです。 | First pay another way so the register is not kept waiting, then call the bank. Only the bank knows why it did not go through. | Bayar dengan cara lain dahulu supaya tiada siapa menunggu, kemudian telefon bank: hanya bank tahu kenapa kad ditolak. |
+| `game.bank_unblock_front.hint` | A polite request: Could you + verb + my card, please? | ていねいな依頼：Could you + 動詞 + my card, please? | A polite request: Could you + verb + my card, please? | Permintaan sopan: Could you + kata kerja + my card, please? |
+| `chapter.travel.title` | Travel | 旅行 |  | Melancong |
+| `episode.hotel_checkin.title` | Checking in | ホテルのチェックイン |  | Daftar masuk hotel |
+| `episode.hotel_checkin.blurb` | Check in at a hotel in Penang, ask for a quieter room, make it to breakfast, and ask for a late check-out. | ペナンのホテルでチェックインし、静かな部屋を頼み、朝食に間に合わせ、レイトチェックアウトをお願いしましょう。 | Check in at a hotel in Penang, ask for a quiet room, make it in time for breakfast, and ask for a late check-out. | Daftar masuk di hotel di Pulau Pinang, minta bilik yang lebih senyap, sempat bersarapan, dan minta daftar keluar lewat. |
+| `scene.h1_arrival.title` | Arrival | 到着 |  | Ketibaan |
+| `scene.h2_morning.title` | The next morning | 翌朝 |  | Pagi esoknya |
+| `explain.hotel_requests` | Hotels are used to requests (a quiet room, a higher floor, a late check-out). Ask at check-in, with a short reason, and add "if not, that's fine" to keep it easy. | ホテルはリクエスト（静かな部屋、上の階、レイトチェックアウト）に慣れています。チェックインのときに短い理由を添えて頼み、「無理なら大丈夫です」と加えると頼みやすくなります。 | Hotels are used to requests (a quiet room, an upper floor, a late check-out). Ask at check-in with a short reason, and adding "if it is not possible, it is fine" makes it easier to ask. | Hotel sudah biasa dengan permintaan (bilik senyap, tingkat tinggi, daftar keluar lewat). Minta semasa daftar masuk dengan sebab yang ringkas, dan tambah "kalau tak boleh, tak apa" supaya mudah. |
+| `note.breakfast` | Breakfast | 朝食 |  | Sarapan |
+| `note.breakfast.why` | When breakfast is served. Easy to miss on a holiday morning. | 朝食の時間です。旅行の朝は寝過ごしやすいです。 | It is the breakfast time. On a travel morning, it is easy to oversleep. | Waktu sarapan. Mudah terlepas pada pagi cuti. |
+| `note.room` | Room | 部屋 |  | Bilik |
+| `note.room.why` | Your room number. | 部屋番号です。 | It is the room number. | Nombor bilik anda. |
+| `action.breakfast` | Breakfast is {value} on the first floor. | 朝食は1階で {value}。 | Breakfast is {value} on the first floor. | Sarapan {value} di tingkat satu. |
+| `predict.checkin_first.why` | At check-in, the front desk first finds your booking: your name or booking number. | チェックインでは、フロントはまず予約を探します。名前か予約番号です。 | At check-in, the front desk first looks for the booking: the name or booking number. | Semasa daftar masuk, kaunter mencari tempahan anda dahulu: nama atau nombor tempahan. |
+| `game.hotel_quiet_front.hint` | Could I have + a + adjective + room, please? | Could I have + a + 形容詞 + room, please? | Could I have + a + adjective + room, please? | Could I have + a + kata sifat + room, please? |
 
 ## health
 
@@ -873,6 +923,135 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `action.dinner` | Be at the restaurant by {value} on Friday, or message Mei Ling if you will be late. | 金曜日は {value} までにお店へ。遅れるときはメイリンさんに連絡する。 | On Friday, go to the restaurant by {value}. If you will be late, contact Mei Ling. | Sampai di restoran sebelum {value} pada hari Jumaat, atau hantar mesej kepada Mei Ling jika lambat. |
 | `predict.invite_reply.why` | A good reply thanks the person, gives a clear yes, and asks the one detail you need. "Maybe" makes planning hard for the organiser. | よい返事は、お礼を言い、はっきり「はい」と答え、必要なことをひとつ聞きます。「たぶん」は幹事を困らせます。 | A good reply says thanks, answers a clear "yes", and asks one necessary thing. "Probably" troubles the organiser. | Jawapan yang baik berterima kasih, memberi "ya" yang jelas, dan bertanya satu butiran yang diperlukan. "Mungkin" menyukarkan penganjur merancang. |
 | `game.dinner_reply.hint` | Thank, accept, then ask your question. | お礼、承諾、それから質問。 | Thanks, acceptance, then the question. | Terima kasih, setuju, kemudian tanya soalan. |
+| `vocab.launch.meaning` | The start of selling or using a new product. | 発売、リリース、ローンチ。 |  | Pelancaran. |
+| `vocab.move forward.meaning` | To make something happen earlier than planned. | （予定を）前倒しにする。 |  | Mempercepatkan (tarikh). |
+| `vocab.halfway.meaning` | At the middle point; half done. | 半分まで、途中で。 |  | Separuh jalan. |
+| `vocab.concern.meaning` | A worry, said politely. | 懸念、心配な点。 |  | Kebimbangan. |
+| `vocab.soft launch.meaning` | A small, early launch to a limited group before the full launch. | （限定的な）先行リリース、ソフトローンチ。 |  | Pelancaran awal secara terhad. |
+| `vocab.action.meaning` | (In meetings) a task someone must do. | （会議の）やるべきこと、アクション。 |  | Tindakan (tugasan). |
+| `chapter.meetings.title` | Meetings | 会議 |  | Mesyuarat |
+| `episode.meeting_disagree.title` | Too early to launch | リリースは早すぎる |  | Terlalu awal untuk lancar |
+| `episode.meeting_disagree.blurb` | Your manager wants to launch two weeks early. Disagree kindly, with a plan, then give a colleague a clear summary. | 上司がリリースを2週間早めたいと言います。代案を添えて感じよく反対し、同僚にわかりやすくまとめを伝えましょう。 | The boss says they want to bring the release forward 2 weeks. Disagree pleasantly with an alternative, and give a colleague a clear summary. | Pengurus anda mahu melancarkan dua minggu lebih awal. Tidak bersetuju dengan baik, dengan rancangan, kemudian beri ringkasan yang jelas kepada rakan sekerja. |
+| `scene.m1_the_proposal.title` | The proposal | 提案 |  | Cadangan |
+| `scene.m2_summary.title` | What did we decide? | 何が決まった？ |  | Apa keputusannya? |
+| `explain.too_direct_meeting` | "That's impossible" closes the discussion and can sound like a challenge to your manager. Agreeing with the goal first, then raising a concern, keeps the door open. | 「That's impossible」は話し合いを打ち切り、上司への反発に聞こえることがあります。まず目的に賛成し、それから懸念を伝えると、話し合いが続きます。 | "That's impossible" cuts off the discussion and can sound like defying the boss. If you first agree with the goal and then convey the concern, the discussion continues. | "That's impossible" menamatkan perbincangan dan boleh kedengaran seperti mencabar pengurus. Bersetuju dengan matlamat dahulu, kemudian menyatakan kebimbangan, membiarkan perbincangan terus terbuka. |
+| `explain.vague_meeting` | Raising a concern without a suggestion leaves your manager stuck. Offer one concrete option ("staff first, customers later"). | 代案なしに懸念だけ言うと、上司は困ってしまいます。具体的な案をひとつ出しましょう（「社内で先に、お客様には後で」）。 | If you only state the concern without an alternative, the boss is troubled. Put forward one concrete plan ("internally first, for customers later"). | Menyatakan kebimbangan tanpa cadangan menyukarkan pengurus. Tawarkan satu pilihan yang konkrit ("kakitangan dahulu, pelanggan kemudian"). |
+| `note.staff` | Staff launch | 社内リリース |  | Pelancaran kakitangan |
+| `note.staff.why` | The early, staff-only date. | 社員だけの、早いほうの日付です。 | It is the earlier date, for employees only. | Tarikh awal, untuk kakitangan sahaja. |
+| `note.public` | Public launch | 一般リリース |  | Pelancaran awam |
+| `note.public.why` | The date customers get the app. Colleagues will ask you. | お客様がアプリを使える日です。同僚に聞かれます。 | It is the day customers can use the app. Colleagues will ask you. | Tarikh pelanggan mendapat aplikasi. Rakan sekerja akan bertanya. |
+| `action.public` | Make sure marketing knows the public launch is on {value}. | 一般リリースが {value} だとマーケティング部に伝わっているか確認する。 | Check that the marketing department has been told the general release is {value}. | Pastikan bahagian pemasaran tahu pelancaran awam pada {value}. |
+| `predict.disagree_style.why` | At work, disagreement goes best when you share the goal, name one concern, and offer an option. It shows you're solving the problem, not blocking it. | 職場では、目的は同じだと示し、懸念をひとつ挙げ、代案を出すと、反対がうまく伝わります。邪魔をしているのではなく、問題を解こうとしているのが伝わります。 | At work, disagreement gets across well if you show the goal is the same, raise one concern, and put forward an alternative. It conveys that you are trying to solve the problem, not get in the way. | Di tempat kerja, tidak bersetuju paling berkesan apabila anda berkongsi matlamat, menyebut satu kebimbangan, dan menawarkan pilihan. Ia menunjukkan anda menyelesaikan masalah, bukan menghalang. |
+| `game.meeting_proposal.hint` | Acknowledge, give the reason, then suggest another date. | 受け止めて、理由を言い、別の日付を提案します。 | Acknowledge, say the reason, and propose another date. | Akui, beri sebab, kemudian cadangkan tarikh lain. |
+
+## social
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `vocab.weekend.meaning` | Saturday and Sunday. | 週末。 |  | Hujung minggu. |
+| `vocab.hiking.meaning` | Walking in the hills or countryside for fun. | ハイキング、山歩き。 |  | Mendaki bukit. |
+| `vocab.any chance.meaning` | A soft way to ask if something is possible. | （もしかして）〜できる可能性はありますか、というやわらかい聞き方。 | A soft way of asking "Is there a possibility that ... could be done?". | Cara lembut untuk bertanya sama ada sesuatu mungkin. |
+| `vocab.beat the heat.meaning` | To avoid the hottest part of the day. | 暑さを避ける。 |  | Mengelak panas. |
+| `vocab.traffic.meaning` | Cars on the road; traffic jams. | 交通、渋滞。 |  | Lalu lintas; kesesakan. |
+| `vocab.stuck.meaning` | Unable to move. | 動けない、はまっている。 |  | Tersekat. |
+| `vocab.catch up.meaning` | To reach people who started before you. | （先に行った人に）追いつく。 |  | Mengejar (orang yang sudah bermula). |
+| `vocab.backstage.meaning` | Behind the stage, where performers get ready. | 舞台裏、楽屋側。 |  | Belakang pentas. |
+| `vocab.setlist.meaning` | The list of songs for a show, in order. | セットリスト（ライブの曲順）。 |  | Senarai lagu persembahan. |
+| `vocab.dressing room.meaning` | A room where performers change and get ready. | 楽屋。 |  | Bilik persalinan artis. |
+| `vocab.honest.meaning` | Truthful; saying what you really think. | 正直な。 |  | Jujur. |
+| `vocab.sing along.meaning` | To sing together with a performer. | 一緒に歌う。 |  | Menyanyi bersama. |
+| `vocab.on a high.meaning` | Feeling very happy and excited. | 最高の気分で、盛り上がったまま。 |  | Dalam keadaan sangat gembira. |
+| `vocab.crew.meaning` | The team working on a show, ship or plane. | スタッフ、クルー。 |  | Krew. |
+| `vocab.fireworks.meaning` | Explosives that make coloured lights in the sky. | 花火。 |  | Bunga api. |
+| `vocab.set off.meaning` | To make fireworks or an alarm go off. | （花火などに）火をつける、作動させる。 |  | Menyalakan (bunga api); membunyikan (penggera). |
+| `vocab.promise.meaning` | To say you will definitely do something. | 約束（する）。 |  | Janji; berjanji. |
+| `vocab.deal.meaning` | An agreement. "Deal!" = "I agree." | 取り決め。「Deal!」＝「決まり！」 |  | Persetujuan. "Deal!" = "Setuju!" |
+| `vocab.honestly.meaning` | Truly; said to show you mean it. | 正直に言うと、本当に。 |  | Sejujurnya. |
+| `vocab.highlight.meaning` | The best or most exciting part. | いちばんの見どころ、ハイライト。 |  | Kemuncak; bahagian terbaik. |
+| `vocab.precise.meaning` | Exact and clear. | 正確な、的確な。 |  | Tepat. |
+| `vocab.structure.meaning` | How the parts of something are organised. | 構成、組み立て。 |  | Struktur. |
+| `vocab.take in.meaning` | To understand and remember information. | （情報を）理解する、のみこむ。 |  | Memahami (maklumat). |
+| `vocab.land.meaning` | (Of an idea or joke) to be understood and have an effect. | （考えなどが）伝わる、響く。 |  | (Idea) sampai dan difahami. |
+| `vocab.on time.meaning` | At the planned time; not late. | 時間どおりに。 |  | Tepat pada waktunya. |
+| `vocab.help out.meaning` | To help someone, often with a task. | 手伝う。 |  | Membantu. |
+| `vocab.combine.meaning` | To put two or more things together. | 組み合わせる。 |  | Menggabungkan. |
+| `vocab.work for.meaning` | To be OK or convenient for someone. | （人にとって）都合がいい、それでいい。 |  | Sesuai untuk (seseorang). |
+| `vocab.sparklers.meaning` | Small hand-held fireworks that sparkle. | 手持ち花火（スパークラー）。 |  | Bunga api pegang tangan. |
+| `vocab.finale.meaning` | The last and biggest part of a show. | フィナーレ、最後の見せ場。 |  | Penutup; kemuncak akhir. |
+| `vocab.take turns.meaning` | To do something one after the other. | 順番にする、交代でする。 |  | Bergilir-gilir. |
+| `pack.title` | Social Life | 人づきあい |  | Kehidupan Sosial |
+| `pack.blurb` | Friends, plans, and some special guests. | 友だち、予定、そしてスペシャルゲスト。 | Friends, plans, and special guests. | Kawan, rancangan, dan beberapa tetamu istimewa. |
+| `chapter.friends.title` | Friends | 友だち |  | Kawan-kawan |
+| `chapter.special-guests.title` | Special guests | スペシャルゲスト |  | Tetamu istimewa |
+| `episode.weekend_plans.title` | Weekend plans | 週末の予定 |  | Rancangan hujung minggu |
+| `episode.weekend_plans.blurb` | A friend invites you hiking on a day you can't make. Suggest another day, agree a time, then message when you're running late. | 友だちに、都合の悪い日のハイキングに誘われます。別の日を提案し、時間を決め、遅れるときは連絡しましょう。 | A friend invites you hiking on a day that does not suit you. Propose another day, decide the time, and when you will be late, get in touch. | Kawan mengajak anda mendaki pada hari anda tidak boleh. Cadangkan hari lain, setuju masa, kemudian hantar mesej apabila lambat. |
+| `scene.w1_invite.title` | Sunday? | 日曜日？ |  | Ahad? |
+| `scene.w2_late.title` | Stuck in traffic | 渋滞 |  | Tersekat dalam kesesakan |
+| `explain.msian_hiking` | Early-morning hikes are popular around Kuala Lumpur (Bukit Gasing, Bukit Tabur) because it gets hot fast. Friends often go at 7am and have breakfast after. | クアラルンプール周辺では、すぐ暑くなるので早朝ハイキングが人気です（ブキッ・ガシン、ブキッ・タブール）。友だち同士で朝7時ごろに登り、そのあと朝ごはんを食べることがよくあります。 | Around Kuala Lumpur it gets hot quickly, so early-morning hiking is popular (Bukit Gasing, Bukit Tabur). Friends often climb around 7am and have breakfast after. | Mendaki awal pagi popular di sekitar Kuala Lumpur (Bukit Gasing, Bukit Tabur) kerana cuaca cepat panas. Kawan-kawan selalu pergi pukul 7 pagi dan bersarapan selepas itu. |
+| `explain.soften_no_friends` | "No. Sunday is bad." is clear but cold. With friends, a warm "I'd love to, but..." and another day keeps the plan alive. | 「No. Sunday is bad.」ははっきりしていますが冷たく聞こえます。友だちには、「行きたいけど…」と温かく言い、別の日を出すと、予定がつながります。 | "No. Sunday is bad." is clear but sounds cold. With friends, if you warmly say "I want to go, but..." and give another day, the plan continues. | "No. Sunday is bad." jelas tetapi dingin. Dengan kawan, "Saya nak sangat, tapi..." yang mesra dan hari lain membuatkan rancangan diteruskan. |
+| `explain.vague_friends` | "Any time" or "late" leaves your friend to decide everything. Suggest a specific time with a reason. | 「Any time」や「late」では、友だちが全部決めなければなりません。理由を添えて、具体的な時間を提案しましょう。 | With "Any time" or "late", the friend has to decide everything. Propose a concrete time with a reason. | "Any time" atau "late" membuatkan kawan anda terpaksa memutuskan semuanya. Cadangkan masa yang khusus dengan sebab. |
+| `explain.give_a_time` | "Coming" tells people nothing they can plan with. Give a time ("in 10 minutes") and say whether to wait. | 「Coming」だけでは、相手は予定が立てられません。時間（「10分で」）を伝え、待つかどうかも言いましょう。 | With only "Coming", the other person cannot make plans. Convey the time ("in 10 minutes") and also whether to wait. | "Coming" tidak memberi maklumat untuk merancang. Beri masa ("dalam 10 minit") dan beritahu sama ada perlu tunggu. |
+| `note.plan` | Meeting time | 待ち合わせ時間 |  | Masa berjumpa |
+| `note.plan.why` | The time you agreed. You will need it on Saturday. | 約束した時間です。土曜日に必要になります。 | It is the promised time. You will need it on Saturday. | Masa yang dipersetujui. Anda akan perlukannya pada hari Sabtu. |
+| `note.place` | Meeting place | 待ち合わせ場所 |  | Tempat berjumpa |
+| `note.place.why` | Where you agreed to meet. | 待ち合わせの場所です。 | It is the place to meet. | Tempat yang dipersetujui untuk berjumpa. |
+| `action.plan` | Be at the Bukit Gasing car park by {value} on Saturday, with water. | 土曜日の {value} までに、水を持ってブキッ・ガシンの駐車場へ。 | By {value} on Saturday, go to the Bukit Gasing car park with water. | Sampai di tempat letak kereta Bukit Gasing sebelum {value} pada hari Sabtu, bawa air. |
+| `game.weekend_confirm_front.hint` | See you + on + day + at + time! | See you + on + 曜日 + at + 時間！ | See you + on + day of week + at + time! | See you + on + hari + at + masa! |
+| `episode.miku_encore.title` | Hatsune Miku: The encore | 初音ミク：アンコール |  | Hatsune Miku: Lagu encore |
+| `episode.miku_encore.blurb` | Help Hatsune Miku find her setlist before the show, give her an honest opinion on the encore, and thank her after. | ライブ前に初音ミクのセットリスト探しを手伝い、アンコールについて正直な意見を伝え、終わったあとにお礼を言いましょう。 | Before the concert, help look for Hatsune Miku's setlist, give an honest opinion about the encore, and say thanks after it ends. | Bantu Hatsune Miku mencari senarai lagunya sebelum persembahan, beri pendapat jujur tentang lagu encore, dan ucap terima kasih selepas itu. |
+| `scene.k1_backstage.title` | Backstage | 舞台裏 |  | Belakang pentas |
+| `scene.k2_after_show.title` | After the show | ライブのあと |  | Selepas persembahan |
+| `explain.about_miku` | Hatsune Miku is a virtual singer with long teal twin-tails. Her voice comes from software, and thousands of creators write songs for her; at her concerts, the audience sings along. | 初音ミクは、長いティールのツインテールのバーチャルシンガーです。声はソフトウェアから生まれ、たくさんのクリエイターが彼女のために曲を作っています。ライブでは観客も一緒に歌います。 | Hatsune Miku is a virtual singer with long teal twin-tails. Her voice is born from software, and many creators make songs for her. At concerts, the audience sings together too. | Hatsune Miku ialah penyanyi maya dengan rambut ekor kembar panjang berwarna hijau kebiruan. Suaranya datang daripada perisian, dan ribuan pencipta menulis lagu untuknya; di konsertnya, penonton menyanyi bersama. |
+| `explain.kind_words_backstage` | Backstage, everyone is stressed. A quick, kind offer of help ("Don't worry, I'll help") means a lot, even when you are busy. | 舞台裏ではみんな緊張しています。忙しくても、すぐにやさしく手伝いを申し出る（「大丈夫、手伝うよ」）と、とても助かります。 | Backstage everyone is tense. Even if busy, quickly and kindly offering to help ("It is OK, I will help") helps a great deal. | Di belakang pentas, semua orang tertekan. Tawaran bantuan yang cepat dan baik ("Jangan risau, saya tolong") sangat bermakna, walaupun anda sibuk. |
+| `explain.give_an_opinion` | When someone asks for your opinion, "both are good" or "I don't know" doesn't help them decide. Choose one, give a reason, and ask what they think. | 意見を聞かれたとき、「どちらもいい」や「わからない」では決める助けになりません。ひとつ選んで理由を言い、相手の考えも聞きましょう。 | When asked your opinion, "both are good" or "I don't know" does not help decide. Choose one, say the reason, and ask the other person's view too. | Apabila seseorang bertanya pendapat anda, "dua-dua bagus" atau "saya tak tahu" tidak membantu mereka membuat keputusan. Pilih satu, beri sebab, dan tanya pendapat mereka. |
+| `note.encore` | Encore | アンコール |  | Lagu encore |
+| `note.encore.why` | Which song is the encore. The crew will need it. | アンコールの曲です。スタッフに必要になります。 | It is the encore song. The staff will need it. | Lagu mana untuk encore. Krew akan memerlukannya. |
+| `predict.check_in.why` | When someone is clearly stressed, asking if they are OK and offering help is kind and practical. Photos can wait. | 明らかに困っている人には、大丈夫かと声をかけて手伝いを申し出るのが親切で実際的です。写真はあとでいいです。 | To someone who is clearly in trouble, asking if they are OK and offering help is kind and practical. Photos can wait. | Apabila seseorang jelas tertekan, bertanya sama ada mereka okey dan menawarkan bantuan adalah baik dan praktikal. Gambar boleh tunggu. |
+| `game.encore_opinion.hint` | Your choice, the reason, the result, then ask her view. | 自分の選択、理由、結果、それから相手の意見を聞く。 | Your choice, the reason, the result, then ask her view. | Pilihan anda, sebab, hasilnya, kemudian tanya pendapatnya. |
+| `episode.jinx_fireworks.title` | Jinx: Fireworks | ジンクス：花火 |  | Jinx: Bunga api |
+| `episode.jinx_fireworks.blurb` | Jinx, the inventor from Zaun, brings home-made fireworks to your party. Say yes, with clear conditions, then tell her honestly how it went. | ゾウンの発明家ジンクスが、手作りの花火をパーティーに持ってきます。はっきりした条件つきでOKし、あとでどうだったか正直に伝えましょう。 | Jinx, the inventor from Zaun, brings handmade fireworks to the party. Say OK with clear conditions, and afterwards tell her honestly how it was. | Jinx, pencipta dari Zaun, membawa bunga api buatan sendiri ke parti anda. Setuju, dengan syarat yang jelas, kemudian beritahu dia dengan jujur bagaimana hasilnya. |
+| `scene.j1_the_box.title` | The ticking box | カチカチ鳴る箱 |  | Kotak berdetik |
+| `scene.j2_showtime.title` | Showtime | 本番 |  | Masa persembahan |
+| `explain.about_jinx` | Jinx is from Arcane and League of Legends: a brilliant, chaotic inventor from Zaun who builds her own guns and explosives (Pow-Pow, Fishbones, and her Flame Chompers). She loves a big bang, and under the chaos she cares a lot about the people she trusts. | ジンクスは『Arcane』と『リーグ・オブ・レジェンド』のキャラクターです。ゾウン出身の天才的でカオスな発明家で、自分で銃や爆発物（パウパウ、フィッシュボーン、フレイム・チョンパー）を作ります。派手な爆発が大好きですが、その奥では信頼する人をとても大切にしています。 | Jinx is a character from "Arcane" and "League of Legends". A genius, chaotic inventor from Zaun, she makes her own guns and explosives (Pow-Pow, Fishbones, Flame Chompers). She loves flashy explosions, but deep down she treasures the people she trusts. | Jinx dari Arcane dan League of Legends: pencipta yang bijak dan huru-hara dari Zaun yang membina senjata dan bahan letupannya sendiri (Pow-Pow, Fishbones, dan Flame Chompers). Dia suka letupan besar, dan di sebalik huru-hara itu dia sangat sayang kepada orang yang dia percaya. |
+| `explain.jinx_feelings` | Jinx brought a gift she made herself. A flat "No! Take them away!" rejects her, not just the idea. Say yes to the gift, and set the rule clearly. | ジンクスは自分で作った贈り物を持ってきました。「No! Take them away!」と突き放すと、アイデアだけでなく彼女自身を拒むことになります。贈り物は受け取り、ルールをはっきり決めましょう。 | Jinx brought a gift she made herself. Pushing her away with "No! Take them away!" rejects not only the idea but her herself. Accept the gift and clearly decide the rules. | Jinx membawa hadiah yang dibuatnya sendiri. "No! Take them away!" yang kasar menolak dirinya, bukan hanya ideanya. Terima hadiah itu, dan tetapkan peraturan dengan jelas. |
+| `explain.jinx_honest` | "Was it too much?" Jinx sometimes worries she ruins things. If it went well, say so honestly and name what was good; specific praise is easier to believe. | 「やりすぎだった？」ジンクスは、自分が何かを台無しにしたのではと心配することがあります。うまくいったなら、正直にそう言い、何がよかったかを具体的に伝えましょう。具体的なほめ言葉のほうが信じやすいです。 | "Was it too much?" Jinx sometimes worries whether she has ruined something. If it went well, say so honestly and convey concretely what was good. Concrete praise is easier to believe. | "Was it too much?" Jinx kadang-kadang risau dia merosakkan sesuatu. Kalau semuanya berjalan baik, katakan dengan jujur dan sebut apa yang bagus; pujian yang khusus lebih mudah dipercayai. |
+| `note.show` | Fireworks | 花火の時間 |  | Masa bunga api |
+| `note.show.why` | When the fireworks start. Your guests will ask. | 花火が始まる時間です。お客さんに聞かれます。 | It is the time the fireworks start. Guests will ask. | Bila bunga api bermula. Tetamu anda akan bertanya. |
+| `note.spot` | Where | 場所 |  | Tempat |
+| `note.spot.why` | Where it is safe to set them off. | 安全に花火ができる場所です。 | It is a place where fireworks can be done safely. | Tempat yang selamat untuk menyalakannya. |
+| `action.show` | Fireworks at {value}, in the park, nowhere near the curtains. | 花火は {value} に公園で。カーテンの近くではやらない。 | Fireworks at {value} in the park. Not near the curtains. | Bunga api pada {value}, di taman, jauh dari langsir. |
+| `predict.jinx_box.why` | Jinx is an inventor who loves explosions, so home-made fireworks were a safe guess. Knowing someone helps you predict what they will say. | ジンクスは爆発が大好きな発明家なので、手作りの花火だと予想できました。相手を知っていると、何を言うか予想しやすくなります。 | Jinx is an inventor who loves explosions, so you could predict handmade fireworks. Knowing the person makes it easier to predict what they will say. | Jinx ialah pencipta yang suka letupan, jadi bunga api buatan sendiri ialah tekaan yang selamat. Mengenali seseorang membantu anda meneka apa yang dia akan cakap. |
+| `game.jinx_outside_front.hint` | A polite request: Can we + set them off + where + please? | ていねいな依頼：Can we + set them off + 場所 + please? | A polite request: Can we + set them off + place + please? | Permintaan sopan: Can we + set them off + di mana + please? |
+| `episode.azula_speech.title` | Azula: The speech | アズーラ：スピーチ |  | Azula: Ucapan |
+| `episode.azula_speech.blurb` | Azula wants precise feedback on her speech. Praise something specific, suggest one change, and hold your point when she pushes back. | アズーラはスピーチへの的確なフィードバックを求めています。具体的にほめ、変えるとよい点をひとつ提案し、反論されても意見を通しましょう。 | Azula wants accurate feedback on her speech. Praise concretely, propose one point that would be good to change, and even when argued with, hold your opinion. | Azula mahu maklum balas yang tepat tentang ucapannya. Puji sesuatu yang khusus, cadangkan satu perubahan, dan pertahankan pendapat anda apabila dia membantah. |
+| `scene.a1_rehearsal.title` | The rehearsal | リハーサル |  | Latihan |
+| `scene.a2_the_day.title` | The day | 本番の日 |  | Hari itu |
+| `explain.about_azula` | Azula is from Avatar: The Last Airbender: a Fire Nation princess and prodigy who bends blue fire and lightning. She is brilliant, demanding, and a perfectionist, and she respects people who are honest with her. | アズーラは『アバター 伝説の少年アン』のキャラクターです。火の国の王女で、青い炎と雷を操る天才です。頭がよく、要求が高い完璧主義者で、正直に言ってくれる人を尊重します。 | Azula is a character from "Avatar: The Last Airbender". A princess of the Fire Nation and a genius who wields blue fire and lightning. She is smart, demanding and a perfectionist, and she respects people who tell her honestly. | Azula dari Avatar: The Last Airbender: puteri dan genius Negara Api yang mengawal api biru dan kilat. Dia bijak, cerewet dan perfeksionis, dan dia menghormati orang yang jujur dengannya. |
+| `explain.empty_praise` | "It's perfect!" sounds kind, but with someone who wants to improve it sounds empty, or like flattery. Specific praise plus one useful suggestion is more respectful. | 「It's perfect!」はやさしく聞こえますが、上達したい人には中身がない、お世辞のように聞こえます。具体的にほめて、役に立つ提案をひとつするほうが、相手を尊重しています。 | "It's perfect!" sounds kind, but to someone who wants to improve it sounds empty, like flattery. Praising concretely and making one useful proposal respects the other person more. | "It's perfect!" kedengaran baik, tetapi bagi orang yang mahu memperbaiki diri, ia kedengaran kosong atau seperti mengampu. Pujian yang khusus dan satu cadangan berguna lebih menghormati. |
+| `explain.hold_your_point` | When a confident person pushes back, it is fine to keep your view. Agree with what is true in theirs ("Speed does show confidence"), then give your reason again. | 自信のある人に反論されても、自分の意見を保っていいのです。相手の言うことの正しい部分に同意し（「速さは自信の表れでもあります」）、それからもう一度理由を言いましょう。 | Even if a confident person argues back, you may keep your own opinion. Agree with the correct part of what they say ("Speed is also a sign of confidence"), then say your reason once more. | Apabila orang yang yakin membantah, tidak mengapa untuk kekal dengan pandangan anda. Setuju dengan apa yang benar dalam pendapatnya ("Laju memang menunjukkan keyakinan"), kemudian beri sebab anda sekali lagi. |
+| `note.speech` | Speech time | スピーチの時間 |  | Masa ucapan |
+| `note.speech.why` | When Azula speaks. She told you to be there. | アズーラが話す時間です。来るように言われました。 | It is the time Azula speaks. You were told to come. | Bila Azula berucap. Dia suruh anda hadir. |
+| `note.hall` | Where | 場所 |  | Tempat |
+| `note.hall.why` | Where the speech is. | スピーチの場所です。 | It is the place of the speech. | Tempat ucapan itu. |
+| `action.speech` | Be in the main hall before {value} for Azula's speech. | {value} までに、アズーラのスピーチのために大ホールへ。 | By {value}, go to the main hall for Azula's speech. | Berada di dewan utama sebelum {value} untuk ucapan Azula. |
+| `predict.feedback_style.why` | Useful feedback names what works, suggests one change, and says why. "It's perfect" helps nobody; a list of every problem overwhelms. | 役に立つフィードバックは、よい点を挙げ、変えるとよい点をひとつ提案し、理由を言います。「完璧」では誰の助けにもならず、問題を全部並べると相手は圧倒されます。 | Useful feedback names good points, proposes one point to change, and says the reason. "Perfect" helps nobody, and listing every problem overwhelms the person. | Maklum balas yang berguna menyebut apa yang bagus, mencadangkan satu perubahan, dan memberi sebab. "Sempurna" tidak membantu sesiapa; senarai semua masalah membebankan. |
+| `game.azula_feedback.hint` | Praise, soften, suggest, then the reason. | ほめる、やわらげる、提案する、理由。 | Praise, soften, propose, reason. | Puji, lembutkan, cadang, kemudian sebab. |
+| `episode.family_dinner.title` | Miku, Jinx and Azula: Family dinner | ミク、ジンクス、アズーラ：家族の夕食 |  | Miku, Jinx dan Azula: Makan malam keluarga |
+| `episode.family_dinner.blurb` | Miku asks you to help plan a family dinner. Jinx wants fireworks, Azula wants a schedule, Miku wants everyone singing. Find one plan for all three. | ミクに家族の夕食の計画を手伝ってほしいと頼まれます。ジンクスは花火、アズーラはスケジュール、ミクはみんなで歌いたい。三人みんなが納得する案を見つけましょう。 | Miku asks you to help plan a family dinner. Jinx wants fireworks, Azula a schedule, Miku wants to sing with everyone. Find a plan all three are satisfied with. | Miku meminta anda membantu merancang makan malam keluarga. Jinx mahu bunga api, Azula mahu jadual, Miku mahu semua menyanyi. Cari satu rancangan untuk ketiga-tiganya. |
+| `scene.f1_planning.title` | Three plans | 三つの案 |  | Tiga rancangan |
+| `scene.f2_sunday.title` | On the roof | 屋上で |  | Di atas bumbung |
+| `explain.about_family` | Here, Miku looks after Jinx and Azula like a family. Jinx is chaotic and loves explosions; Azula is precise and loves order. They argue often, but they are on the same side. | ここでは、ミクがジンクスとアズーラを家族として見守っています。ジンクスはカオスで爆発好き、アズーラは几帳面で秩序が好き。よく言い合いますが、二人は同じ側にいます。 | Here, Miku watches over Jinx and Azula as family. Jinx is chaotic and loves explosions; Azula is meticulous and loves order. They often argue, but the two are on the same side. | Di sini, Miku menjaga Jinx dan Azula seperti keluarga. Jinx huru-hara dan suka letupan; Azula teliti dan suka keteraturan. Mereka selalu bertengkar, tetapi mereka di pihak yang sama. |
+| `explain.picking_sides` | Choosing one person's plan makes the others feel they lost. Sum up what each person wants, then offer a plan with something from everyone. | 一人の案だけを選ぶと、ほかの人は負けた気分になります。それぞれの希望をまとめてから、みんなの希望が少しずつ入った案を出しましょう。 | If you choose only one person's plan, the others feel they lost. Summarise each person's wishes, then offer a plan that includes a little of everyone's wishes. | Memilih rancangan seorang membuatkan yang lain rasa kalah. Rumuskan apa yang setiap orang mahu, kemudian tawarkan rancangan yang ada sesuatu untuk semua. |
+| `explain.keep_the_peace` | When two people want the same thing, taking turns is fair. Giving each person something they value (the start, or the finale) helps both feel respected. | 二人が同じものをほしがったら、順番にするのが公平です。それぞれが大事に思うもの（始まりか、フィナーレか）を渡すと、どちらも尊重されていると感じます。 | When two people want the same thing, taking turns is fair. Giving each something they value (the start, or the finale) makes both feel respected. | Apabila dua orang mahu perkara yang sama, bergilir-gilir adalah adil. Memberi setiap orang sesuatu yang mereka hargai (permulaan, atau penutup) membantu kedua-duanya rasa dihormati. |
+| `note.dinner` | Dinner | 夕食 |  | Makan malam |
+| `note.dinner.why` | When dinner starts. Azula will be on time. | 夕食が始まる時間です。アズーラは時間どおりに来ます。 | It is the time dinner starts. Azula will come on time. | Bila makan malam bermula. Azula akan tepat pada waktunya. |
+| `note.roof` | Roof | 屋上 |  | Bumbung |
+| `note.roof.why` | When to go up for dessert and sparklers. Jinx will ask. | デザートと手持ち花火のために屋上へ行く時間です。ジンクスに聞かれます。 | It is the time to go up to the roof for dessert and handheld fireworks. Jinx will ask. | Bila naik untuk pencuci mulut dan bunga api. Jinx akan bertanya. |
+| `note.songs` | Songs | 歌 |  | Lagu |
+| `note.songs.why` | When everyone sings together, Miku's favourite part. | みんなで歌う時間。ミクのいちばん好きな時間です。 | It is the time everyone sings together. Miku's favourite time. | Bila semua menyanyi bersama, bahagian kegemaran Miku. |
+| `action.roof` | Roof at {value} for dessert and sparklers. | {value} に屋上でデザートと手持ち花火。 | At {value}, dessert and handheld fireworks on the roof. | Naik ke bumbung pada {value} untuk pencuci mulut dan bunga api. |
+| `predict.mediator.why` | When people want different things, the most helpful role is to listen, sum up, and find one plan with something for each person. | みんなの希望がばらばらなとき、いちばん役に立つのは、聞いて、まとめて、全員の希望が少しずつ入った案を見つけることです。 | When everyone's wishes differ, the most useful thing is to listen, summarise, and find a plan with a little of everyone's wishes. | Apabila orang mahu perkara yang berbeza, peranan paling berguna ialah mendengar, merumuskan, dan mencari satu rancangan yang ada sesuatu untuk setiap orang. |
+| `game.family_plan.hint` | The plan step by step, then check with everyone. | 案を順番に言って、最後にみんなに確認。 | Say the plan in order, and finally check with everyone. | Rancangan langkah demi langkah, kemudian semak dengan semua. |
 
 # Learning Japanese
 
@@ -956,10 +1135,13 @@ Framework examples (in Japanese):
 - `problem_proof_request`: 昨日これを買ったんですが、小さすぎました。レシートはこちらです。交換していただけますか。
 - `what_where_how`: この本をマレーシアまで、航空便でお願いします。
 - `thank_accept_ask`: 誘ってくださって、ありがとうございます。ぜひ行きたいです。何時からですか。
+- `praise_suggest_reason`: 出だしがとてもいいです。ひとつだけ言うと、もう少しゆっくり話すと、みんながついていきやすいと思います。
+- `summarise_propose_check`: じゃあ、きちんとした食事もしたいし、楽しいこともしたいんですね。6時に食べて、そのあと屋上に行くのはどうですか。みんな、それでいいですか。
+- `opinion_reason_invite`: 私は速い曲がいいと思います。みんなで一緒に歌えるからです。どう思いますか。
 
 ## ja: daily-life
 
-Stories: `content/packs/daily-life/targets/ja/story/grab_pickup.ink`, `content/packs/daily-life/targets/ja/story/mamak_order.ink`, `content/packs/daily-life/targets/ja/story/post_parcel.ink`, `content/packs/daily-life/targets/ja/story/return_item.ink`
+Stories: `content/packs/daily-life/targets/ja/story/card_blocked.ink`, `content/packs/daily-life/targets/ja/story/grab_pickup.ink`, `content/packs/daily-life/targets/ja/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ja/story/mamak_order.ink`, `content/packs/daily-life/targets/ja/story/post_parcel.ink`, `content/packs/daily-life/targets/ja/story/return_item.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -1090,6 +1272,50 @@ Stories: `content/packs/daily-life/targets/ja/story/grab_pickup.ink`, `content/p
 | `action.delivery` | Tell your family the parcel should arrive in about {value}. | Beritahu keluarga bahawa bungkusan sepatutnya sampai dalam kira-kira {value}. |
 | `predict.parcel_first.why` | At a Japanese post office, the clerk first needs the destination and contents: they decide the price, the service and the customs form. | Di pejabat pos di Jepun, kerani perlu tahu destinasi dan isi dahulu: itu menentukan harga, perkhidmatan dan borang kastam. |
 | `game.parcel_contents_front.hint` | Item + number with counter (箱 for boxes, 冊 for books), joined with と. | Barang + bilangan dengan penjodoh bilangan (箱 untuk kotak, 冊 untuk buku), disambung dengan と. |
+| `vocab.使えない.meaning` | Can't be used; doesn't work. | Tidak boleh digunakan; tidak berfungsi. |
+| `vocab.コールセンター.meaning` | Call centre; customer helpline. | Pusat panggilan; talian bantuan pelanggan. |
+| `vocab.利用停止.meaning` | Suspension of use (a block on a card or account). | Penggantungan penggunaan (sekatan pada kad atau akaun). |
+| `vocab.暗証番号.meaning` | PIN (secret code for a card). | Nombor PIN. |
+| `vocab.再発行.meaning` | Reissue (of a card or document). | Pengeluaran semula (kad atau dokumen). |
+| `vocab.解除.meaning` | Release; removing (a lock or block). | Membuka (sekatan atau kunci). |
+| `vocab.詐欺.meaning` | Fraud; a scam. | Penipuan. |
+| `vocab.かけ直す.meaning` | To call back. | Menelefon semula. |
+| `vocab.確認コード.meaning` | Verification code (one-time code sent to your phone). | Kod pengesahan (kod sekali guna yang dihantar ke telefon). |
+| `vocab.フロント.meaning` | Hotel front desk; reception. | Kaunter penyambut tetamu hotel. |
+| `vocab.泊.meaning` | Counter for nights (1泊, 2泊). | Penjodoh bilangan untuk malam (1泊, 2泊). |
+| `vocab.朝食.meaning` | Breakfast (formal word; everyday: 朝ごはん). | Sarapan (perkataan formal; harian: 朝ごはん). |
+| `vocab.希望.meaning` | A wish; a preference. | Hasrat; pilihan. |
+| `vocab.眠りが浅い.meaning` | To be a light sleeper. | Mudah terjaga semasa tidur. |
+| `vocab.チェックアウト.meaning` | Check-out (from a hotel). | Daftar keluar (dari hotel). |
+| `vocab.レイトチェックアウト.meaning` | Late check-out. | Daftar keluar lewat. |
+| `episode.card_blocked.title` | Card blocked | Kad disekat |
+| `episode.card_blocked.blurb` | Your card stops working at the register. Call the bank in Japanese to unblock it, then deal calmly with a scam call asking for your PIN. | Kad anda tidak berfungsi di kaunter. Telefon bank dalam bahasa Jepun untuk membuka sekatan, kemudian tangani panggilan penipuan yang meminta PIN dengan tenang. |
+| `scene.b1_declined.title` | It won't go through | Kad tak lepas |
+| `scene.b2_the_call.title` | A strange call | Panggilan pelik |
+| `explain.security_questions` | Japanese bank call centres check your identity (ご本人確認), for example with the last four digits of your card. They never ask for your 暗証番号 (PIN). | Pusat panggilan bank di Jepun menyemak identiti anda (ご本人確認), contohnya dengan empat digit terakhir kad. Mereka tidak pernah meminta 暗証番号 (PIN) anda. |
+| `explain.vague_bank` | 決めてください ("you decide") leaves the operator stuck. Unblocking (解除) keeps your card; a reissue (再発行) takes days. | 決めてください ("awak tentukan") menyukarkan operator. Membuka sekatan (解除) mengekalkan kad anda; pengeluaran semula (再発行) mengambil masa beberapa hari. |
+| `explain.bank_scam` | Japanese banks and the police warn about phone scams (詐欺) in which callers pretend to be bank staff. Real banks never ask for your 暗証番号 or a 確認コード. Hang up and call the number on your card. | Bank dan polis di Jepun memberi amaran tentang penipuan telefon (詐欺) di mana pemanggil menyamar sebagai kakitangan bank. Bank sebenar tidak pernah meminta 暗証番号 atau 確認コード. Tamatkan panggilan dan telefon nombor pada kad anda. |
+| `explain.stay_calm_scam` | Getting angry keeps you on the line, which is what scammers want. A calm refusal and hanging up is safest. | Marah membuatkan anda terus dalam talian, dan itulah yang penipu mahu. Penolakan yang tenang dan menamatkan panggilan adalah paling selamat. |
+| `note.card` | Card ending | Empat digit terakhir kad |
+| `note.card.why` | The last four digits identify your card in security checks. | Empat digit terakhir mengenal pasti kad anda dalam semakan keselamatan. |
+| `note.wait` | Wait before using | Tunggu sebelum guna |
+| `note.wait.why` | Using the card too soon could fail again. | Menggunakan kad terlalu cepat mungkin gagal lagi. |
+| `action.wait` | Wait {value} before using your card again. | Tunggu {value} sebelum menggunakan kad semula. |
+| `predict.card_first.why` | Pay another way first so nobody waits, then call the bank: only they can see why the card stopped. | Bayar dengan cara lain dahulu supaya tiada siapa menunggu, kemudian telefon bank: hanya bank tahu kenapa kad itu berhenti berfungsi. |
+| `game.bank_unblock_front.hint` | A polite request: 〜を解除していただけますか. | Permintaan sopan: 〜を解除していただけますか. |
+| `chapter.travel.title` | Travel | Melancong |
+| `episode.hotel_checkin.title` | Checking in | Daftar masuk hotel |
+| `episode.hotel_checkin.blurb` | Check in at a hotel in Kyoto, ask for a quieter room, make it to breakfast, and ask for a late check-out before your shinkansen. | Daftar masuk di hotel di Kyoto, minta bilik yang lebih senyap, sempat bersarapan, dan minta daftar keluar lewat sebelum shinkansen anda. |
+| `scene.h1_arrival.title` | Arrival | Ketibaan |
+| `scene.h2_morning.title` | The next morning | Pagi esoknya |
+| `explain.hotel_requests` | Japanese hotels handle requests politely and well. Ask at check-in with a short reason (眠りが浅いので), and add 難しければ結構です ("if it's difficult, that's fine"). | Hotel di Jepun melayan permintaan dengan sopan dan baik. Minta semasa daftar masuk dengan sebab yang ringkas (眠りが浅いので), dan tambah 難しければ結構です ("kalau sukar, tidak mengapa"). |
+| `note.breakfast` | Breakfast | Sarapan |
+| `note.breakfast.why` | When breakfast is served. Easy to miss on a holiday morning. | Waktu sarapan. Mudah terlepas pada pagi cuti. |
+| `note.room` | Room | Bilik |
+| `note.room.why` | Your room number. | Nombor bilik anda. |
+| `action.breakfast` | Breakfast is {value}, in the restaurant on the 2nd floor. | Sarapan {value}, di restoran tingkat 2. |
+| `predict.checkin_first.why` | At check-in, the front desk first finds your booking by name. | Semasa daftar masuk, kaunter mencari tempahan anda dahulu dengan nama. |
+| `game.hotel_quiet_front.hint` | A polite request: adjective + 部屋 + に + 変えていただけますか. | Permintaan sopan: kata sifat + 部屋 + に + 変えていただけますか. |
 
 Model sentences by band (Japanese):
 
@@ -1106,6 +1332,12 @@ Model sentences by band (Japanese):
 | `send_parcel` | マレーシアまでお願いします。 | この小包をマレーシアに送りたいんですが。 | すみません、これをマレーシアに送りたいんですが。中身はお菓子と本です。 | こちらの小包を、マレーシアのクアラルンプールまでお願いしたいんですが。中身はお菓子と本だけで、壊れやすいものは入っていません。 |
 | `choose_speed` | 航空便でお願いします。 | 航空便でお願いします。家族が早くほしいので。 | 航空便にします。2か月かかると、お菓子の賞味期限が切れてしまうかもしれないので。 | 航空便でお願いします。2か月ですと、お菓子の賞味期限が切れてしまうおそれがありますので。 |
 | `follow_up` | 小包がまだ届きません。 | すみません、マレーシアに小包を送ったんですが、まだ届いていないんです。 | 10日前に航空便でマレーシアに小包を送ったんですが、まだ届いていないんです。どこにあるか調べていただけますか。 | 10日前に航空便で発送した小包についてお問い合わせしたいのですが。まだ届いていないようなので、状況を確認していただけますでしょうか。 |
+| `report_card` | カードが使えません。 | すみません、デビットカードが使えないんです。さっき、お店で使えませんでした。 | さきほどスーパーでデビットカードが2回使えなかったんです。どうなっているか確認していただけますか。 | 10分ほど前にスーパーでデビットカードが2回とも通らなかったのですが、原因がわからなくて。利用停止になっていないか、確認していただけますでしょうか。 |
+| `choose_fix` | ロックを解除してください。 | ロックを解除してもらえますか。今日使いたいんです。 | 今日中にロックを解除していただけますか。カードは手元にありますし、正しい暗証番号もわかりました。 | もし可能でしたら、再発行ではなくロックの解除でお願いできますでしょうか。カードは手元にあり、暗証番号も確認済みです。 |
+| `refuse_scam` | いいえ。銀行に電話します。 | すみません、暗証番号は言えません。自分で銀行に電話します。 | 電話で暗証番号をお伝えすることはできません。カードに書いてある番号に、こちらからかけ直します。 | 申し訳ありませんが、暗証番号や確認コードを電話でお伝えすることはいたしません。カードに記載されている番号に、直接問い合わせます。 |
+| `check_in` | はい。リーです。 | はい、リーで予約しています。 | はい、リーの名前で2泊予約しているんですが。 | こんばんは。先週インターネットで予約いたしました、リーと申します。2泊でお願いしております。 |
+| `ask_room` | 静かな部屋がいいです。 | すみません、もう少し静かな部屋はありますか。眠りが浅いので。 | もし可能でしたら、エレベーターから離れた部屋にしていただけますか。眠りが浅いもので。 | 恐れ入りますが、エレベーターから離れた、できれば上の階のお部屋に変えていただくことは可能でしょうか。眠りが浅いもので。難しければ、このままで結構です。 |
+| `late_checkout` | 13時にチェックアウトしてもいいですか。 | 812号室のリーです。少し遅く、13時にチェックアウトできますか。 | 812号室のリーです。13時ごろまでレイトチェックアウトをお願いすることはできますか。新幹線が15時なので。 | 812号室のリーと申します。恐れ入りますが、13時ごろまでのレイトチェックアウトは可能でしょうか。新幹線が15時発なもので。 |
 
 ## ja: health
 
@@ -1321,7 +1553,7 @@ Model sentences by band (Japanese):
 
 ## ja: office
 
-Stories: `content/packs/office/targets/ja/story/extra_task.ink`, `content/packs/office/targets/ja/story/report_deadline.ink`, `content/packs/office/targets/ja/story/team_dinner.ink`
+Stories: `content/packs/office/targets/ja/story/extra_task.ink`, `content/packs/office/targets/ja/story/meeting_disagree.ink`, `content/packs/office/targets/ja/story/report_deadline.ink`, `content/packs/office/targets/ja/story/team_dinner.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -1421,6 +1653,26 @@ Stories: `content/packs/office/targets/ja/story/extra_task.ink`, `content/packs/
 | `action.dinner` | Be at the izakaya by {value} on Friday, or message Yamada-san if you will be late. | Sampai di izakaya sebelum {value} pada hari Jumaat, atau hantar mesej kepada Yamada-san jika lambat. |
 | `predict.invite_reply.why` | A good reply thanks the person, gives a clear yes, and asks the one detail you need. A vague "maybe" is often heard as "no" in Japanese. | Jawapan yang baik berterima kasih, memberi "ya" yang jelas, dan bertanya satu butiran yang perlu. "Mungkin" yang kabur sering difahami sebagai "tidak" dalam bahasa Jepun. |
 | `game.dinner_reply.hint` | Thank, accept, then ask your question. | Terima kasih, setuju, kemudian tanya soalan. |
+| `vocab.リリース.meaning` | Release; launch (of a product). | Pelancaran (produk). |
+| `vocab.前倒し.meaning` | Moving a date earlier than planned. | Mempercepatkan (tarikh). |
+| `vocab.半分.meaning` | Half. | Separuh. |
+| `vocab.懸念.meaning` | A concern (formal). | Kebimbangan (formal). |
+| `vocab.先行リリース.meaning` | An early, limited launch (soft launch). | Pelancaran awal secara terhad. |
+| `vocab.共有.meaning` | Sharing (information with others). | Berkongsi (maklumat). |
+| `chapter.meetings.title` | Meetings | Mesyuarat |
+| `episode.meeting_disagree.title` | Too early to launch | Terlalu awal untuk lancar |
+| `episode.meeting_disagree.blurb` | Your 課長 wants to launch two weeks early. Disagree kindly in Japanese, with a plan, then give a colleague a clear summary. | 課長 anda mahu melancarkan dua minggu lebih awal. Tidak bersetuju dengan baik dalam bahasa Jepun, dengan rancangan, kemudian beri ringkasan yang jelas kepada rakan sekerja. |
+| `scene.m1_the_proposal.title` | The proposal | Cadangan |
+| `scene.m2_summary.title` | What did we decide? | Apa keputusannya? |
+| `explain.too_direct_meeting` | 無理です closes the discussion and can sound like defying your manager. In Japanese meetings, agree with the aim first (おっしゃるとおりです), then raise the concern (ただ、懸念は…). | 無理です menamatkan perbincangan dan boleh kedengaran seperti melawan pengurus. Dalam mesyuarat di Jepun, setuju dengan matlamat dahulu (おっしゃるとおりです), kemudian nyatakan kebimbangan (ただ、懸念は…). |
+| `explain.vague_meeting` | A concern with no suggestion leaves your manager stuck. Offer one concrete option. | Kebimbangan tanpa cadangan menyukarkan pengurus. Tawarkan satu pilihan yang konkrit. |
+| `note.staff` | Staff launch | Pelancaran kakitangan |
+| `note.staff.why` | The early, staff-only date. | Tarikh awal, untuk kakitangan sahaja. |
+| `note.public` | Public launch | Pelancaran awam |
+| `note.public.why` | The date customers get the app. Colleagues will ask you. | Tarikh pelanggan mendapat aplikasi. Rakan sekerja akan bertanya. |
+| `action.public` | Make sure marketing knows the public launch is on {value}. | Pastikan bahagian pemasaran tahu pelancaran awam pada {value}. |
+| `predict.disagree_style.why` | In Japanese workplaces, open disagreement is softened: share the goal, name one concern, and offer an option, so you are solving the problem, not blocking it. | Di tempat kerja di Jepun, tidak bersetuju secara terbuka dilembutkan: kongsi matlamat, sebut satu kebimbangan, dan tawarkan pilihan, supaya anda menyelesaikan masalah, bukan menghalang. |
+| `game.meeting_proposal.hint` | Acknowledge, give the reason, the new date, then the polite request. | Akui, beri sebab, tarikh baharu, kemudian permintaan sopan. |
 
 Model sentences by band (Japanese):
 
@@ -1434,6 +1686,133 @@ Model sentences by band (Japanese):
 | `accept_invite` | はい、行きます。ありがとうございます。 | はい、ぜひ行きたいです。誘ってくれて、ありがとうございます。 | ありがとうございます、ぜひ参加させてください。何時からですか。 | お声がけいただき、ありがとうございます。ぜひ参加させていただきます。場所と開始時間を教えていただけますか。 |
 | `say_preference` | すみません、お酒は飲みません。ジュースをお願いします。 | すみません、お酒は飲めないんです。ソフトドリンクでもいいですか。 | 実はお酒が飲めないんです。ソフトドリンクで参加してもかまいませんか。 | せっかくなのですが、お酒は控えておりまして。ソフトドリンクで参加させていただいてもよろしいでしょうか。 |
 | `say_late` | すみません。遅れます。20分ぐらいです。 | すみません、会議が終わらなくて。20分ぐらいで着きます。 | 申し訳ありません、会議が長引いてしまって。20分ほどで着きますので、先に始めていてください。 | 大変申し訳ありません、会議が長引いてしまいました。今出ますので、19時50分ごろには着くと思います。どうぞ先に始めていてください。 |
+| `raise_concern` | 早すぎると思います。テストがまだ終わっていません。 | お気持ちはわかりますが、3月1日は早すぎると思います。テストがまだ終わっていないんです。 | 早めるメリットはよくわかるのですが、テストが気になります。まだ半分しか終わっていないので。 | 早くリリースすれば売上につながるというのは、おっしゃるとおりだと思います。ただ、懸念はテストです。まだ半分しか終わっておらず、リリース後に不具合が出ると、かえってコストがかかるかと。 |
+| `propose_plan` | 3月1日は社員だけで使います。お客様は3月15日です。 | 3月1日に社員だけで先に使って、お客様には15日に出すのはどうですか。テストのあとで。 | 3月1日に社内向けに先行リリースして、一般公開は3月15日にするのはいかがでしょうか。 | ひとつの案ですが、3月1日に社内向けに先行リリースして早めにフィードバックを集め、テストが終わってから3月15日に一般公開する、というのはいかがでしょうか。 |
+| `summarise_actions` | 社内は3月1日です。一般公開は3月15日です。 | 社内向けは3月1日、一般公開は3月15日に決まりました。 | 簡単にまとめると、3月1日に社内で先行リリース、3月15日に一般公開です。林課長から、マーケティングへの連絡をお願いしたいとのことでした。 | 結論から申しますと、3月1日に社内向けの先行リリース、テスト完了後の3月15日に一般公開となりました。佐々木さんには、マーケティングへの共有をお願いしたいとのことです。 |
+
+## ja: social
+
+Stories: `content/packs/social/targets/ja/story/azula_speech.ink`, `content/packs/social/targets/ja/story/family_dinner.ink`, `content/packs/social/targets/ja/story/jinx_fireworks.ink`, `content/packs/social/targets/ja/story/miku_encore.ink`, `content/packs/social/targets/ja/story/weekend_plans.ink`
+
+| Key | English | Bahasa Melayu |
+|---|---|---|
+| `vocab.週末.meaning` | Weekend. | Hujung minggu. |
+| `vocab.ハイキング.meaning` | Hiking. | Mendaki bukit. |
+| `vocab.用事.meaning` | Something to do; a prior engagement. | Urusan; ada hal. |
+| `vocab.混雑.meaning` | Crowding; congestion. | Kesesakan. |
+| `vocab.改札.meaning` | Ticket gate (at a station). | Pintu tiket (di stesen). |
+| `vocab.遅れる.meaning` | To be late; to be delayed. | Lambat; tertangguh. |
+| `vocab.追いつく.meaning` | To catch up (with people ahead). | Mengejar (orang di hadapan). |
+| `vocab.舞台裏.meaning` | Backstage. | Belakang pentas. |
+| `vocab.セットリスト.meaning` | Setlist (songs in order for a show). | Senarai lagu persembahan. |
+| `vocab.楽屋.meaning` | Dressing room (performers'). | Bilik persalinan artis. |
+| `vocab.正直.meaning` | Honest. | Jujur. |
+| `vocab.締める.meaning` | To close; to wrap up (a show or event). | Menutup; mengakhiri (persembahan). |
+| `vocab.スタッフ.meaning` | Staff; crew. | Kakitangan; krew. |
+| `vocab.花火.meaning` | Fireworks. | Bunga api. |
+| `vocab.約束.meaning` | A promise. | Janji. |
+| `vocab.決まり.meaning` | "It's decided!" / "Deal!"; a rule. | "Setuju!"; peraturan. |
+| `vocab.正直に言うと.meaning` | To be honest; honestly. | Sejujurnya. |
+| `vocab.見どころ.meaning` | The highlight; the best part to see. | Kemuncak; bahagian terbaik untuk dilihat. |
+| `vocab.的確.meaning` | Precise; to the point. | Tepat. |
+| `vocab.構成.meaning` | Structure; composition. | Struktur. |
+| `vocab.間を取る.meaning` | To pause (in speech). | Berhenti seketika (semasa bercakap). |
+| `vocab.届く.meaning` | To reach; (of words) to get through to people. | Sampai; (kata-kata) sampai kepada orang. |
+| `vocab.手伝う.meaning` | To help. | Membantu. |
+| `vocab.合わせる.meaning` | To combine; to put together. | Menggabungkan. |
+| `vocab.手持ち花火.meaning` | Hand-held fireworks (sparklers). | Bunga api pegang tangan. |
+| `vocab.交代.meaning` | Taking turns; switching. | Bergilir-gilir; bertukar. |
+| `pack.title` | Social Life | Kehidupan Sosial |
+| `pack.blurb` | Friends, plans, and some special guests, in Japanese. | Kawan, rancangan, dan beberapa tetamu istimewa, dalam bahasa Jepun. |
+| `chapter.friends.title` | Friends | Kawan-kawan |
+| `chapter.special-guests.title` | Special guests | Tetamu istimewa |
+| `episode.weekend_plans.title` | Weekend plans | Rancangan hujung minggu |
+| `episode.weekend_plans.blurb` | A friend invites you to hike Mt Takao on a day you can't make. Suggest another day, agree a time, then message when your train is late. | Kawan mengajak anda mendaki Gunung Takao pada hari anda tidak boleh. Cadangkan hari lain, setuju masa, kemudian hantar mesej apabila kereta api lambat. |
+| `scene.w1_invite.title` | Sunday? | Ahad? |
+| `scene.w2_late.title` | The train is late | Kereta api lambat |
+| `explain.ja_casual_friends` | Between friends, Japanese drops です/ます: 行かない？ ("Want to go?"), だめかな？. Use casual speech back to a friend who speaks casually; polite forms are fine too at band 1. | Antara kawan, bahasa Jepun menggugurkan です/ます: 行かない？ ("Nak pergi?"), だめかな？. Balas dengan gaya santai kepada kawan yang bercakap santai; bentuk sopan juga boleh pada tahap 1. |
+| `explain.soften_no_friends` | 無理。日曜はだめ。 is clear but cold. With friends, 行きたいんだけど… ("I'd love to, but...") and another day keeps the plan alive. | 無理。日曜はだめ。 jelas tetapi dingin. Dengan kawan, 行きたいんだけど… ("Saya nak sangat, tapi...") dan hari lain membuatkan rancangan diteruskan. |
+| `explain.vague_friends` | 何時でもいい ("any time") leaves your friend to decide everything. Suggest a specific time with a reason. | 何時でもいい ("bila-bila masa") membuatkan kawan anda terpaksa memutuskan semuanya. Cadangkan masa yang khusus dengan sebab. |
+| `explain.give_a_time` | 今行く ("coming now") tells people nothing they can plan with. Give a time (10分ぐらいで) and say whether to wait (先に行ってて). | 今行く ("datang sekarang") tidak memberi maklumat untuk merancang. Beri masa (10分ぐらいで) dan beritahu sama ada perlu tunggu (先に行ってて). |
+| `note.plan` | Meeting time | Masa berjumpa |
+| `note.plan.why` | The time you agreed. You will need it on Saturday. | Masa yang dipersetujui. Anda akan perlukannya pada hari Sabtu. |
+| `note.place` | Meeting place | Tempat berjumpa |
+| `note.place.why` | Where you agreed to meet. | Tempat yang dipersetujui untuk berjumpa. |
+| `action.plan` | Be at the Takaosanguchi station ticket gate by {value} on Saturday, with water. | Berada di pintu tiket stesen Takaosanguchi sebelum {value} pada hari Sabtu, bawa air. |
+| `game.weekend_confirm_front.hint` | Day + の + time + に + place + で + 会おう！ | Hari + の + masa + に + tempat + で + 会おう！ |
+| `episode.miku_encore.title` | Hatsune Miku: The encore | Hatsune Miku: Lagu encore |
+| `episode.miku_encore.blurb` | Help Hatsune Miku find her setlist before the show, give her an honest opinion on the encore in Japanese, and thank her after. | Bantu Hatsune Miku mencari senarai lagunya sebelum persembahan, beri pendapat jujur tentang lagu encore dalam bahasa Jepun, dan ucap terima kasih selepas itu. |
+| `scene.k1_backstage.title` | Backstage | Belakang pentas |
+| `scene.k2_after_show.title` | After the show | Selepas persembahan |
+| `explain.about_miku` | Hatsune Miku (初音ミク) is a virtual singer with long teal twin-tails. Her voice comes from software, and thousands of creators write songs for her; at her concerts, the audience sings along. | Hatsune Miku (初音ミク) ialah penyanyi maya dengan rambut ekor kembar panjang berwarna hijau kebiruan. Suaranya daripada perisian, dan ribuan pencipta menulis lagu untuknya; di konsertnya, penonton menyanyi bersama. |
+| `explain.kind_words_backstage` | Backstage, everyone is stressed. A quick, kind 大丈夫、一緒に探します means a lot, even when you are busy. | Di belakang pentas, semua orang tertekan. 大丈夫、一緒に探します yang cepat dan baik sangat bermakna, walaupun anda sibuk. |
+| `explain.give_an_opinion` | どちらもいい ("both are good") or わかりません doesn't help someone decide. Choose one, give a reason (〜から/〜ので), and ask どう思いますか. | どちらもいい ("dua-dua bagus") atau わかりません tidak membantu seseorang membuat keputusan. Pilih satu, beri sebab (〜から/〜ので), dan tanya どう思いますか. |
+| `note.encore` | Encore | Lagu encore |
+| `note.encore.why` | Which song is the encore. The crew will need it. | Lagu mana untuk encore. Krew akan memerlukannya. |
+| `predict.check_in.why` | When someone is clearly stressed, asking if they are OK and offering help is kind and practical. Photos can wait. | Apabila seseorang jelas tertekan, bertanya sama ada mereka okey dan menawarkan bantuan adalah baik dan praktikal. Gambar boleh tunggu. |
+| `game.encore_opinion.hint` | Your choice, the reason, the result, then ask her view. | Pilihan anda, sebab, hasilnya, kemudian tanya pendapatnya. |
+| `episode.jinx_fireworks.title` | Jinx: Fireworks | Jinx: Bunga api |
+| `episode.jinx_fireworks.blurb` | Jinx brings home-made fireworks to your party. Say yes in Japanese, with clear conditions, then tell her honestly how it went. | Jinx membawa bunga api buatan sendiri ke parti anda. Setuju dalam bahasa Jepun, dengan syarat yang jelas, kemudian beritahu dia dengan jujur bagaimana hasilnya. |
+| `scene.j1_the_box.title` | The ticking box | Kotak berdetik |
+| `scene.j2_showtime.title` | Showtime | Masa persembahan |
+| `explain.about_jinx` | Jinx (ジンクス) is from Arcane and League of Legends: a brilliant, chaotic inventor from Zaun who builds her own guns and explosives (Pow-Pow, Fishbones, Flame Chompers). She loves a big bang, and cares a lot about the people she trusts. | Jinx (ジンクス) dari Arcane dan League of Legends: pencipta bijak dan huru-hara dari Zaun yang membina senjata dan bahan letupannya sendiri (Pow-Pow, Fishbones, Flame Chompers). Dia suka letupan besar, dan sangat sayang kepada orang yang dia percaya. |
+| `explain.jinx_feelings` | Jinx brought a gift she made herself. だめ！持って帰って！ rejects her, not just the idea. Accept the gift, and set the rule clearly. | Jinx membawa hadiah yang dibuatnya sendiri. だめ！持って帰って！ menolak dirinya, bukan hanya idea itu. Terima hadiah itu, dan tetapkan peraturan dengan jelas. |
+| `explain.jinx_honest` | やりすぎだった？ ("Was it too much?") Jinx sometimes worries she ruins things. If it went well, say so honestly and name what was good. | やりすぎだった？ ("Melampau ke?") Jinx kadang-kadang risau dia merosakkan sesuatu. Kalau semuanya baik, katakan dengan jujur dan sebut apa yang bagus. |
+| `note.show` | Fireworks | Masa bunga api |
+| `note.show.why` | When the fireworks start. Your guests will ask. | Bila bunga api bermula. Tetamu anda akan bertanya. |
+| `note.spot` | Where | Tempat |
+| `note.spot.why` | Where it is safe to set them off. | Tempat yang selamat untuk menyalakannya. |
+| `action.show` | Fireworks at {value}, in the park, nowhere near the curtains. | Bunga api pada {value}, di taman, jauh dari langsir. |
+| `predict.jinx_box.why` | Jinx is an inventor who loves explosions, so home-made fireworks were a safe guess. | Jinx ialah pencipta yang suka letupan, jadi bunga api buatan sendiri ialah tekaan yang selamat. |
+| `game.jinx_outside_front.hint` | Casual request to a friend: 〜は + place + で + やってくれる？ | Permintaan santai kepada kawan: 〜は + tempat + で + やってくれる？ |
+| `episode.azula_speech.title` | Azula: The speech | Azula: Ucapan |
+| `episode.azula_speech.blurb` | Azula wants precise feedback on her speech. Praise something specific in Japanese, suggest one change, and hold your point when she pushes back. | Azula mahu maklum balas yang tepat tentang ucapannya. Puji sesuatu yang khusus dalam bahasa Jepun, cadangkan satu perubahan, dan pertahankan pendapat apabila dia membantah. |
+| `scene.a1_rehearsal.title` | The rehearsal | Latihan |
+| `scene.a2_the_day.title` | The day | Hari itu |
+| `explain.about_azula` | Azula (アズーラ) is from Avatar: The Last Airbender: a Fire Nation princess and prodigy who bends blue fire and lightning. She is brilliant, demanding, and a perfectionist; she respects honesty. | Azula (アズーラ) dari Avatar: The Last Airbender: puteri dan genius Negara Api yang mengawal api biru dan kilat. Dia bijak, cerewet dan perfeksionis; dia menghormati kejujuran. |
+| `explain.empty_praise` | 完璧です！ ("It's perfect!") sounds empty to someone who wants to improve. Specific praise plus one suggestion (ひとつだけ言うと…) is more respectful. | 完璧です！ ("Sempurna!") kedengaran kosong bagi orang yang mahu memperbaiki diri. Pujian khusus dan satu cadangan (ひとつだけ言うと…) lebih menghormati. |
+| `explain.hold_your_point` | When someone pushes back, agree with what is true (速さが自信に見えるのは確かです), then give your reason again (でも…). | Apabila seseorang membantah, setuju dengan apa yang benar (速さが自信に見えるのは確かです), kemudian beri sebab anda sekali lagi (でも…). |
+| `note.speech` | Speech time | Masa ucapan |
+| `note.speech.why` | When Azula speaks. She told you to be there. | Bila Azula berucap. Dia suruh anda hadir. |
+| `note.hall` | Where | Tempat |
+| `note.hall.why` | Where the speech is. | Tempat ucapan itu. |
+| `action.speech` | Be in the main hall before {value} for Azula's speech. | Berada di dewan utama sebelum {value} untuk ucapan Azula. |
+| `predict.feedback_style.why` | Useful feedback names what works, suggests one change, and says why. 完璧です helps nobody; a list of every problem overwhelms. | Maklum balas yang berguna menyebut apa yang bagus, mencadangkan satu perubahan, dan memberi sebab. 完璧です tidak membantu; senarai semua masalah membebankan. |
+| `game.azula_feedback.hint` | Praise, soften, suggest, then the reason. | Puji, lembutkan, cadang, kemudian sebab. |
+| `episode.family_dinner.title` | Miku, Jinx and Azula: Family dinner | Miku, Jinx dan Azula: Makan malam keluarga |
+| `episode.family_dinner.blurb` | Miku asks you to help plan a family dinner. Jinx wants fireworks, Azula wants a schedule, Miku wants everyone singing. Find one plan for all three, in Japanese. | Miku meminta anda membantu merancang makan malam keluarga. Jinx mahu bunga api, Azula mahu jadual, Miku mahu semua menyanyi. Cari satu rancangan untuk ketiga-tiganya, dalam bahasa Jepun. |
+| `scene.f1_planning.title` | Three plans | Tiga rancangan |
+| `scene.f2_sunday.title` | On the roof | Di atas bumbung |
+| `explain.about_family` | Here, Miku looks after Jinx and Azula like a family. Jinx is chaotic and loves explosions; Azula is precise and loves order. They argue often, but they are on the same side. | Di sini, Miku menjaga Jinx dan Azula seperti keluarga. Jinx huru-hara dan suka letupan; Azula teliti dan suka keteraturan. Mereka selalu bertengkar, tetapi mereka di pihak yang sama. |
+| `explain.picking_sides` | Choosing one person's plan makes the others feel they lost. Sum up what each wants (つまり…ということですよね), then offer a plan with something from everyone. | Memilih rancangan seorang membuatkan yang lain rasa kalah. Rumuskan apa yang setiap orang mahu (つまり…ということですよね), kemudian tawarkan rancangan yang ada sesuatu untuk semua. |
+| `explain.keep_the_peace` | When two people want the same thing, taking turns (交代) is fair. Giving each something they value helps both feel respected. | Apabila dua orang mahu perkara yang sama, bergilir-gilir (交代) adalah adil. Memberi setiap orang sesuatu yang mereka hargai membantu kedua-duanya rasa dihormati. |
+| `note.dinner` | Dinner | Makan malam |
+| `note.dinner.why` | When dinner starts. Azula will be on time. | Bila makan malam bermula. Azula akan tepat pada waktunya. |
+| `note.roof` | Roof | Bumbung |
+| `note.roof.why` | When to go up for dessert and sparklers. Jinx will ask. | Bila naik untuk pencuci mulut dan bunga api. Jinx akan bertanya. |
+| `note.songs` | Songs | Lagu |
+| `note.songs.why` | When everyone sings together, Miku's favourite part. | Bila semua menyanyi bersama, bahagian kegemaran Miku. |
+| `action.roof` | Roof at {value} for dessert and sparklers. | Naik ke bumbung pada {value} untuk pencuci mulut dan bunga api. |
+| `predict.mediator.why` | When people want different things, the most helpful role is to listen, sum up, and find one plan with something for each person. | Apabila orang mahu perkara yang berbeza, peranan paling berguna ialah mendengar, merumuskan, dan mencari satu rancangan yang ada sesuatu untuk setiap orang. |
+| `game.family_plan.hint` | The plan step by step, then check with everyone. | Rancangan langkah demi langkah, kemudian semak dengan semua. |
+
+Model sentences by band (Japanese):
+
+| Ladder | Band 1 | Band 2 | Band 3 | Band 4 |
+|---|---|---|---|---|
+| `counter_offer` | すみません、日曜日はだめです。土曜日はいいです。 | 楽しそう！でも日曜日は用事があるんです。土曜日はどうですか。 | 行きたいんだけど、日曜の朝は家族と電話する約束があって。土曜日じゃだめかな？ | いいね、行きたい！ただ、あいにく日曜の朝は家族とビデオ通話の予定が入ってて。もしよかったら、土曜日にできないかな？一日空いてるから。 |
+| `suggest_time` | 7時半はどうですか。 | 7時半はどう？混む前に登れるから。 | 7時半はどうかな？混む前に登れるし、下りたらお昼にそばも食べられるよ。 | じゃあ、7時半に待ち合わせるのはどう？それなら混雑を避けられるし、下山したらふもとでそばでも食べようよ。 |
+| `sorry_late` | すみません、遅れます。10分ぐらいです。 | ごめん、電車が遅れてて。10分ぐらいで着くよ。 | 本当にごめん、電車が遅れてるんだ。10分ぐらいで着くから、先に行っててもいいよ！ | ごめん、信号トラブルで電車が止まってて。7時40分ごろには着けると思う。準備ができてたら待たずに先に行ってて、すぐ追いつくから。 |
+| `offer_help_now` | 私も一緒に探します。 | 大丈夫、一緒に探します。最後にどこで見ましたか。 | 大丈夫、きっと見つかりますよ。最後にどこで見ましたか？そこから探しましょう。 | 落ち着いてください、まだ20分あります。最後にどこで持っていましたか？私は楽屋を見てきますから、ミクさんはステージのほうをお願いします。 |
+| `give_opinion` | 速い曲がいいです。みんな踊れますから。 | 速い曲のほうがいいと思います。みんな一緒に歌えますから。 | 私なら速い曲にします。最後はみんな一緒に歌いたいと思うので。ミクさんはどう思いますか？ | 個人的には、速い曲で締めるのがいいと思います。みんなで歌った思い出を持って、最高の気分で帰れるので。でも、ミクさんのライブですから、ミクさんがいちばんいいと思うのはどちらですか？ |
+| `compliment_show` | すごくいいライブでした！ | 最高のライブでした。アンコールがいちばん好きでした。 | 本当にすごかったです。会場のみんながミクさんと一緒にアンコールを歌ったところが、いちばんよかったです！ | 本当に感動しました。速い曲で締めたことで、会場がひとつになりましたね。きっと誰も忘れないと思います。 |
+| `set_condition` | キッチンはだめです。外ならいいです。 | わあ、ありがとう！でも、家の中はやめてね。外でやってくれる？ | すごくきれいそう！向かいの公園でやらない？キッチンは狭すぎるから。 | 作ってきてくれたなんて、すごくうれしい！じゃあ、みんなが集まる9時に、公園でやろうよ。ただ、カーテンの近くには絶対に持っていかないって約束してね。 |
+| `reassure_friend` | すごくよかったです。ありがとう、ジンクス。 | 最高だったよ！みんな喜んでた。ありがとう。 | 正直に言うとね、今夜いちばんよかったのは花火だよ。作ってきてくれて、ありがとう。 | 正直、パーティーの一番の見どころだったよ。あれだけ手間をかけて作ってくれたのが、みんなにも伝わってた。 |
+| `give_feedback` | とてもいいです。もっとゆっくり話してください。 | 内容はすごくいいです。でも、少し話すのが速いと思います。 | 構成がすばらしくて、出だしも力強いです。ひとつだけ言うと、話すのがかなり速いので、少しゆっくりにすると聞き手がついていきやすいと思います。 | これまで聞いた中でいちばん説得力のある主張だと思います。特に出だしです。ひとつ提案するなら、要点のあとで少しゆっくり、間を取ってみてはどうでしょう。聞き手が内容をのみこむ時間ができますから。 |
+| `hold_point` | みんな、わかるまで時間がいります。 | わかります。でも、聞く人には考える時間が必要なんです。 | 速さが自信に見えるのは確かです。でも、いちばん大事な点を聞き逃したら、聞き手は賛成もできません。 | おっしゃることはわかります。自信は大事です。ただ、どんなに強い主張も、聞き手がついてこられなければ届きません。それに、落ち着いた間も自信があるように見えるものです。 |
+| `praise_specific` | よかったです、アズーラ。 | すばらしいスピーチでした！間がすごく効いていました。 | 本当にすばらしかったです。いちばん大事な点のあとの間が、とても力強かったです。 | 見事でした。要点のあとの間で、言葉がしっかり届いていました。会場全体が引き込まれていたのがわかりました。 |
+| `combine_plans` | 18時に夕食。それから屋上でデザート。それから歌。 | 18時に夕食を食べて、それから屋上でデザート、そのあとで歌うのはどうですか。 | 全部合わせたらどうかな？18時にちゃんとした夕食、屋上で手持ち花火をしながらデザート、最後にみんなで歌う。それでいい？ | つまり、アズーラはきちんとしたい、ジンクスはわくわくしたい、ミクはみんなで一緒にいたい、ということですよね。18時にきちんと夕食をとって、屋上でデザートと手持ち花火、最後に歌で締めるのはどうでしょう。みんな、それでいいですか。 |
+| `take_turns` | ジンクスが先、それからアズーラ。 | ジンクスが最初の一本、アズーラが最後の一本をつけるのはどう？ | 交代でやったらどうかな？ジンクスが始まりで、アズーラが最後の大きいフィナーレ。 | 交代でつけるのはどうでしょう。専門家のジンクスがオープニングを飾って、アズーラにはフィナーレをお願いする。結局、それがいちばん大事な一本ですから。 |
 
 # Learning Malay
 
@@ -1517,10 +1896,13 @@ Framework examples (in Malay):
 - `problem_proof_request`: Saya beli baju ini semalam, tapi kecil sangat. Ini resitnya. Boleh tukar?
 - `what_where_how`: Saya hendak hantar buku ini ke Osaka, pos udara.
 - `thank_accept_ask`: Terima kasih ajak! Saya nak pergi. Pukul berapa mula?
+- `praise_suggest_reason`: Pembukaan awak bagus. Satu cadangan: cakap perlahan sikit, supaya orang boleh ikut.
+- `summarise_propose_check`: Jadi, seorang nak makan dengan teratur, seorang nak seronok. Apa kata kita makan pukul 6, kemudian naik ke bumbung? Semua setuju?
+- `opinion_reason_invite`: Saya pilih lagu laju. Semua orang boleh nyanyi sama-sama. Awak rasa macam mana?
 
 ## ms: daily-life
 
-Stories: `content/packs/daily-life/targets/ms/story/grab_pickup.ink`, `content/packs/daily-life/targets/ms/story/mamak_order.ink`, `content/packs/daily-life/targets/ms/story/post_parcel.ink`, `content/packs/daily-life/targets/ms/story/return_item.ink`
+Stories: `content/packs/daily-life/targets/ms/story/card_blocked.ink`, `content/packs/daily-life/targets/ms/story/grab_pickup.ink`, `content/packs/daily-life/targets/ms/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ms/story/mamak_order.ink`, `content/packs/daily-life/targets/ms/story/post_parcel.ink`, `content/packs/daily-life/targets/ms/story/return_item.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -1649,6 +2031,49 @@ Stories: `content/packs/daily-life/targets/ms/story/grab_pickup.ink`, `content/p
 | `action.delivery` | Tell your family the parcel should arrive in {value}. | 小包はあと {value} で届く予定だと家族に伝える。 | Tell the family the parcel is due to arrive in {value}. |
 | `predict.parcel_first.why` | At the post office, the clerk first needs the destination and contents: they decide the price, the speed and the customs form. | 郵便局では、まず送り先と中身が必要です。それで料金、早さ、税関告知書が決まります。 | At the post office, first the destination and contents are needed. With them, the price, speed and customs declaration are decided. |
 | `game.parcel_contents_front.hint` | Number + kotak + item, dan + number + buah + item. "Buah" is the counter for books. | 数 + kotak + 品物、dan + 数 + buah + 品物。「buah」は本などを数える言葉です。 | Number + kotak + item, dan + number + buah + item. "buah" is a word for counting books and the like. |
+| `vocab.ditolak.meaning` | Declined; refused (kena tolak in everyday speech). | 拒否された（日常の言い方は kena tolak）。 |  |
+| `vocab.talian bank.meaning` | Bank hotline. | 銀行の問い合わせ電話。 |  |
+| `vocab.disekat.meaning` | Blocked (a card or account). | （カードや口座が）止められた、ロックされた。 |  |
+| `vocab.PIN.meaning` | PIN (secret card number). | 暗証番号。 |  |
+| `vocab.buka sekatan.meaning` | To unblock. | ロックを解除する。 |  |
+| `vocab.penipuan.meaning` | A scam; fraud. | 詐欺。 |  |
+| `vocab.segera.meaning` | Urgent; right away. | 急ぎの、すぐに。 |  |
+| `vocab.kod TAC.meaning` | TAC code (one-time code sent by the bank). | TACコード（銀行が送るワンタイムパスワード）。 |  |
+| `vocab.kaunter.meaning` | Counter; front desk. | カウンター、フロント。 |  |
+| `vocab.atas nama.meaning` | Under the name (of). | 〜の名前で。 |  |
+| `vocab.dalam talian.meaning` | Online. | オンラインで。 |  |
+| `vocab.sarapan.meaning` | Breakfast. | 朝食。 |  |
+| `vocab.mudah terjaga.meaning` | To be a light sleeper. | 眠りが浅い、すぐ目が覚める。 |  |
+| `vocab.daftar keluar.meaning` | Check out (of a hotel). | チェックアウトする。 |  |
+| `vocab.daftar keluar lewat.meaning` | Late check-out. | レイトチェックアウト。 |  |
+| `episode.card_blocked.title` | Card blocked | カードが使えない |  |
+| `episode.card_blocked.blurb` | Your card is declined. Call the bank in Malay to unblock it, then deal calmly with a scam call asking for your PIN and TAC. | カードが使えません。マレー語で銀行に電話してロックを解除してもらい、暗証番号とTACを聞いてくる詐欺電話には落ち着いて対応しましょう。 | The card cannot be used. Phone the bank in Malay to have the lock released, and calmly deal with a scam call asking for the PIN and TAC. |
+| `scene.b1_declined.title` | Declined | カードが通らない |  |
+| `scene.b2_the_call.title` | A strange call | あやしい電話 |  |
+| `explain.security_questions` | Banks ask a few security questions (like the last four digits of your card) to check it is you. They never ask for your full PIN. | 銀行は本人確認のために、いくつか質問をします（カード番号の下4桁など）。暗証番号そのものを聞くことはありません。 | Banks ask several questions to confirm your identity (such as the last 4 digits of the card number). They never ask for the PIN itself. |
+| `explain.vague_bank` | "Awak pilih" ("you choose") leaves the officer stuck. Unblocking keeps your card; a new card takes days. | 「Awak pilih」（あなたが選んで）では担当者が困ります。ロック解除ならカードはそのまま、新しいカードは数日かかります。 | With "Awak pilih" (you choose), the person in charge is troubled. With unlocking the card stays the same; a new card takes several days. |
+| `explain.bank_scam` | In Malaysia, scammers often pretend to be from a bank (or the police, or a courier) and ask for your PIN or TAC. Real banks never ask for these. Hang up and call the number on your card. | マレーシアでは、詐欺師が銀行（または警察や宅配業者）を名乗り、暗証番号やTACを聞いてくることがよくあります。本物の銀行は絶対に聞きません。電話を切って、カードに書いてある番号にかけましょう。 | In Malaysia, scammers often claim to be a bank (or police or a courier) and ask for the PIN or TAC. A real bank absolutely never asks. Hang up and call the number written on the card. |
+| `explain.stay_calm_scam` | Getting angry keeps you on the line, which is what scammers want. A calm "Tak" and hanging up is safest. | 怒ると電話が長引き、詐欺師の思うつぼです。落ち着いて「Tak」と断り、電話を切るのがいちばん安全です。 | If you get angry the call goes on, which is what the scammer wants. Calmly refusing with "Tak" and hanging up is the safest. |
+| `note.card` | Card ending | カード下4桁 |  |
+| `note.card.why` | The last four digits identify your card in security checks. | 本人確認でカードを特定する下4桁です。 | It is the last 4 digits that identify the card in identity checks. |
+| `note.wait` | Wait before using | 使うまで待つ時間 |  |
+| `note.wait.why` | Using the card too soon could fail again. | 早く使いすぎると、また通らないかもしれません。 | If you use it too early, it might not go through again. |
+| `action.wait` | Wait {value} before using your card again. | カードを使う前に {value} 待つ。 | Wait {value} before using the card. |
+| `predict.card_first.why` | Pay another way first so nobody waits, then call the bank: only they can see why the card was declined. | まず別の方法で払ってレジを待たせないようにし、それから銀行に電話します。なぜ通らなかったのかがわかるのは銀行だけです。 | First pay another way so the register is not kept waiting, then call the bank. Only the bank knows why it did not go through. |
+| `game.bank_unblock_front.hint` | A polite request: Boleh tolong + verb + ...? | ていねいな依頼：Boleh tolong + 動詞 + ...? | A polite request: Boleh tolong + verb + ...? |
+| `chapter.travel.title` | Travel | 旅行 |  |
+| `episode.hotel_checkin.title` | Checking in | ホテルのチェックイン |  |
+| `episode.hotel_checkin.blurb` | Check in at a hotel in Penang in Malay, ask for a quieter room, make it to breakfast, and ask for a late check-out. | ペナンのホテルでマレー語でチェックインし、静かな部屋を頼み、朝食に間に合わせ、レイトチェックアウトをお願いしましょう。 | Check in in Malay at a hotel in Penang, ask for a quiet room, make it in time for breakfast, and ask for a late check-out. |
+| `scene.h1_arrival.title` | Arrival | 到着 |  |
+| `scene.h2_morning.title` | The next morning | 翌朝 |  |
+| `explain.hotel_requests` | Hotels are used to requests (a quiet room, a higher floor, a late check-out). Ask at check-in with a short reason, and add "Kalau tak boleh, tak apa" ("if not, it's fine"). | ホテルはリクエスト（静かな部屋、上の階、レイトチェックアウト）に慣れています。チェックインのときに短い理由を添えて頼み、「Kalau tak boleh, tak apa」（無理なら大丈夫です）と加えましょう。 | Hotels are used to requests (a quiet room, an upper floor, a late check-out). Ask at check-in with a short reason, and add "Kalau tak boleh, tak apa" (if it is not possible, it is fine). |
+| `note.breakfast` | Breakfast | 朝食 |  |
+| `note.breakfast.why` | When breakfast is served. Easy to miss on a holiday morning. | 朝食の時間です。旅行の朝は寝過ごしやすいです。 | It is the breakfast time. On a travel morning, it is easy to oversleep. |
+| `note.room` | Room | 部屋 |  |
+| `note.room.why` | Your room number. | 部屋番号です。 | It is the room number. |
+| `action.breakfast` | Breakfast is {value}, on the first floor. | 朝食は1階で {value}。 | Breakfast is {value} on the first floor. |
+| `predict.checkin_first.why` | At check-in, the front desk first finds your booking: your name or booking number. | チェックインでは、フロントはまず予約を探します。名前か予約番号です。 | At check-in, the front desk first looks for the booking: the name or booking number. |
+| `game.hotel_quiet_front.hint` | Boleh saya dapat + bilik + yang + adjective? | Boleh saya dapat + bilik + yang + 形容詞? | Boleh saya dapat + bilik + yang + adjective? |
 
 Model sentences by band (Malay):
 
@@ -1665,6 +2090,12 @@ Model sentences by band (Malay):
 | `send_parcel` | Ke Jepun, ya. | Ya, saya nak hantar bungkusan ini ke Jepun. | Hai, saya nak hantar ini ke Jepun. Isinya makanan ringan dan buku. | Hai, saya ingin menghantar bungkusan ini ke Osaka, Jepun. Isinya hanya makanan ringan dan beberapa buah buku, tiada barang yang mudah pecah. |
 | `choose_speed` | Pos udara, ya. | Pos udara, ya. Keluarga saya nak cepat. | Saya pilih pos udara. Makanan ringan itu mungkin tamat tempoh kalau ambil masa dua bulan. | Pos udara, ya. Dua bulan agak lama; sesetengah makanan ringan itu akan tamat tempoh pada masa itu. |
 | `follow_up` | Bungkusan saya belum sampai. | Helo, saya hantar bungkusan ke Jepun, tapi belum sampai lagi. | Hai, saya menghantar bungkusan ke Jepun melalui pos udara sepuluh hari lalu, tetapi masih belum sampai. Boleh tolong semak di mana bungkusan itu? | Hai, saya ingin membuat susulan tentang bungkusan yang saya hantar ke Jepun melalui pos udara sepuluh hari lalu. Bungkusan itu masih belum sampai. Bolehkah tolong semak statusnya? |
+| `report_card` | Kad saya tak boleh guna. | Helo, kad debit saya tak boleh guna. Tadi kedai tolak kad saya. | Hai, kad debit saya ditolak dua kali di pasar raya tadi. Boleh tolong semak apa masalahnya? | Hai, kad debit saya ditolak dua kali di sebuah pasar raya kira-kira sepuluh minit lalu, dan saya tidak pasti sebabnya. Bolehkah tolong semak sama ada kad saya disekat? |
+| `choose_fix` | Tolong buka sekatan kad ini. | Boleh buka sekatan? Saya perlu guna hari ini. | Boleh tolong buka sekatan hari ini? Kad itu masih ada dengan saya, dan saya sudah ingat PIN yang betul. | Kalau boleh, saya lebih suka sekatan dibuka daripada mendapat kad baharu. Kad itu masih ada pada saya, dan saya sudah menyemak PIN. |
+| `refuse_scam` | Tak. Saya telefon bank sendiri. | Maaf, saya tak boleh beri PIN. Saya akan telefon bank sendiri. | Saya tidak selesa memberi PIN melalui telefon. Saya akan telefon nombor pada kad saya. | Maaf, saya tidak pernah berkongsi PIN atau kod TAC melalui telefon. Saya akan menghubungi bank terus, melalui nombor yang tertera pada kad saya. |
+| `check_in` | Ya. Nama saya Kenji Tanaka. | Ya, saya ada tempahan atas nama Tanaka. | Ya, saya ada tempahan untuk dua malam, atas nama Kenji Tanaka. | Selamat malam. Ya, saya telah membuat tempahan atas nama Tanaka untuk dua malam. Saya menempah dalam talian minggu lepas. |
+| `ask_room` | Boleh saya dapat bilik yang senyap? | Maaf, ada bilik yang lebih senyap? Saya cepat bangun kalau bising. | Kalau boleh, boleh saya dapat bilik yang jauh dari lif? Saya mudah terjaga. | Bolehkah saya mendapat bilik yang lebih jauh dari lif, mungkin di tingkat yang lebih tinggi? Saya mudah terjaga. Kalau tidak boleh, tidak mengapa. |
+| `late_checkout` | Boleh saya daftar keluar pukul 1 petang? | Helo, ini bilik 1208. Boleh saya daftar keluar lambat sikit, pukul 1 petang? | Hai, ini bilik 1208. Bolehkah saya daftar keluar lewat, sekitar pukul 1 petang? Bas saya pukul 3. | Hai, saya Encik Tanaka dari bilik 1208. Saya ingin bertanya sama ada daftar keluar lewat dibenarkan, katakan pukul 1 petang? Bas saya hanya bertolak pukul 3. |
 
 ## ms: health
 
@@ -1875,7 +2306,7 @@ Model sentences by band (Malay):
 
 ## ms: office
 
-Stories: `content/packs/office/targets/ms/story/extra_task.ink`, `content/packs/office/targets/ms/story/report_deadline.ink`, `content/packs/office/targets/ms/story/team_dinner.ink`
+Stories: `content/packs/office/targets/ms/story/extra_task.ink`, `content/packs/office/targets/ms/story/meeting_disagree.ink`, `content/packs/office/targets/ms/story/report_deadline.ink`, `content/packs/office/targets/ms/story/team_dinner.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -1977,6 +2408,26 @@ Stories: `content/packs/office/targets/ms/story/extra_task.ink`, `content/packs/
 | `action.dinner` | Be at the restaurant by {value} on Friday, or message Mei Ling if you will be late. | 金曜日は {value} までにお店へ。遅れるときはメイリンさんに連絡する。 | On Friday, go to the restaurant by {value}. If you will be late, contact Mei Ling. |
 | `predict.invite_reply.why` | A good reply thanks the person, gives a clear yes, and asks the one detail you need. "Mungkin" makes planning hard for the organiser. | よい返事は、お礼を言い、はっきり「はい」と答え、必要なことをひとつ聞きます。「mungkin」は幹事を困らせます。 | A good reply says thanks, answers a clear "yes", and asks one necessary thing. "mungkin" troubles the organiser. |
 | `game.dinner_reply.hint` | Thank, accept, then ask your question. | お礼、承諾、それから質問。 | Thanks, acceptance, then the question. |
+| `vocab.lancar.meaning` | To launch (melancarkan in standard writing). | リリースする、発売する（標準の書き言葉では melancarkan）。 |  |
+| `vocab.awalkan.meaning` | To bring forward (a date). | （日程を）早める、前倒しにする。 |  |
+| `vocab.separuh jalan.meaning` | Halfway (through). | 半分まで、途中で。 |  |
+| `vocab.kebimbangan.meaning` | A concern; a worry (formal). | 懸念、心配な点（あらたまった言い方）。 |  |
+| `vocab.pelancaran awal.meaning` | A soft launch (early, limited launch). | 先行リリース（限定的な早めのリリース）。 |  |
+| `vocab.tindakan.meaning` | Action (a task someone must do). | （やるべき）アクション、対応。 |  |
+| `chapter.meetings.title` | Meetings | 会議 |  |
+| `episode.meeting_disagree.title` | Too early to launch | リリースは早すぎる |  |
+| `episode.meeting_disagree.blurb` | Your manager wants to launch two weeks early. Disagree kindly in Malay, with a plan, then give a colleague a clear summary. | 上司がリリースを2週間早めたいと言います。マレー語で代案を添えて感じよく反対し、同僚にわかりやすくまとめを伝えましょう。 | The boss says they want to bring the release forward 2 weeks. Disagree pleasantly in Malay with an alternative, and give a colleague a clear summary. |
+| `scene.m1_the_proposal.title` | The proposal | 提案 |  |
+| `scene.m2_summary.title` | What did we decide? | 何が決まった？ |  |
+| `explain.too_direct_meeting` | "Itu mustahil" ("That's impossible") closes the discussion and can sound like a challenge. Agree with the aim first ("Saya faham..."), then raise the concern ("tapi..."). | 「Itu mustahil」（無理です）は話し合いを打ち切り、反発に聞こえることがあります。まず目的に賛成し（「Saya faham...」）、それから懸念を伝えましょう（「tapi...」）。 | "Itu mustahil" (it is impossible) cuts off the discussion and can sound like defiance. First agree with the goal ("Saya faham..."), then convey the concern ("tapi..."). |
+| `explain.vague_meeting` | A concern with no suggestion leaves your manager stuck. Offer one concrete option ("staf dulu, pelanggan kemudian"). | 代案のない懸念では、上司が困ってしまいます。具体的な案をひとつ出しましょう（「staf dulu, pelanggan kemudian」）。 | With a concern without an alternative, the boss is troubled. Put forward one concrete plan ("staf dulu, pelanggan kemudian"). |
+| `note.staff` | Staff launch | 社内リリース |  |
+| `note.staff.why` | The early, staff-only date. | 社員だけの、早いほうの日付です。 | It is the earlier date, for employees only. |
+| `note.public` | Public launch | 一般リリース |  |
+| `note.public.why` | The date customers get the app. Colleagues will ask you. | お客様がアプリを使える日です。同僚に聞かれます。 | It is the day customers can use the app. Colleagues will ask you. |
+| `action.public` | Make sure marketing knows the public launch is on {value}. | 一般リリースが {value} だとマーケティング部に伝わっているか確認する。 | Check that the marketing department has been told the general release is {value}. |
+| `predict.disagree_style.why` | At work, disagreement goes best when you share the goal, name one concern, and offer an option. | 職場では、目的は同じだと示し、懸念をひとつ挙げ、代案を出すと、反対がうまく伝わります。 | At work, disagreement gets across well if you show the goal is the same, raise one concern, and put forward an alternative. |
+| `game.meeting_proposal.hint` | Acknowledge, give the reason, then suggest another date. | 受け止めて、理由を言い、別の日付を提案します。 | Acknowledge, say the reason, and propose another date. |
 
 Model sentences by band (Malay):
 
@@ -1990,4 +2441,131 @@ Model sentences by band (Malay):
 | `accept_invite` | Ya, saya datang. Terima kasih. | Ya, saya nak datang. Terima kasih ajak! | Boleh, saya memang hendak datang, terima kasih! Pukul berapa majlis bermula? | Terima kasih kerana menjemput saya, saya memang ingin hadir. Di mana tempatnya, dan pukul berapa saya patut sampai? |
 | `say_preference` | Sikit boleh. Jangan pedas sangat. | Pedas sikit tak apa, tapi jangan pedas sangat, ya. | Saya boleh makan pedas sedikit, tetapi tak tahan makanan yang sangat pedas. Boleh ada satu dua lauk yang kurang pedas? | Pedas sedikit tidak menjadi masalah, tetapi makanan yang terlalu pedas kurang sesuai dengan perut saya. Bolehkah dipesan beberapa lauk yang kurang pedas? |
 | `say_late` | Maaf. Saya lambat. 20 minit. | Maaf, mesyuarat saya belum habis. Saya sampai dalam 20 minit. | Maaf sangat, mesyuarat saya terlajak masa. Saya sampai dalam kira-kira 20 minit. Mulalah dulu, jangan tunggu saya! | Maaf sangat-sangat, mesyuarat saya berlarutan. Saya bertolak sekarang dan sepatutnya sampai kira-kira pukul 7.50. Silakan pesan makanan dahulu tanpa saya. |
+| `raise_concern` | Saya rasa terlalu awal. Ujian belum siap. | Saya faham, tapi saya rasa 1 Mac terlalu awal. Ujian belum siap lagi. | Saya faham kenapa itu membantu, tetapi saya agak risau tentang ujian. Kita baru separuh jalan. | Saya setuju pelancaran awal akan membantu jualan. Kebimbangan saya ialah ujian: kita baru separuh jalan, dan pepijat semasa pelancaran mungkin menelan kos yang lebih tinggi. |
+| `propose_plan` | Staf guna dulu pada 1 Mac. Pelanggan pada 15 Mac. | Boleh staf guna dulu, pada 1 Mac? Kemudian pelanggan pada 15 Mac, lepas ujian siap. | Apa kata kita buat pelancaran awal untuk kakitangan pada 1 Mac, dan pelancaran awam pada 15 Mac? | Satu pilihan ialah pelancaran awal untuk kakitangan pada 1 Mac, supaya kita mendapat maklum balas awal, kemudian pelancaran awam pada 15 Mac selepas ujian selesai. |
+| `summarise_actions` | Staf 1 Mac. Awam 15 Mac. | Keputusannya: staf pada 1 Mac, orang awam pada 15 Mac. | Ringkasnya: pelancaran awal untuk kakitangan pada 1 Mac, pelancaran awam pada 15 Mac. Encik Lim minta awak maklumkan bahagian pemasaran. | Keputusan mesyuarat: pelancaran awal untuk kakitangan pada 1 Mac, dan pelancaran awam pada 15 Mac selepas ujian selesai. Tindakan untuk awak ialah memaklumkan bahagian pemasaran. |
+
+## ms: social
+
+Stories: `content/packs/social/targets/ms/story/azula_speech.ink`, `content/packs/social/targets/ms/story/family_dinner.ink`, `content/packs/social/targets/ms/story/jinx_fireworks.ink`, `content/packs/social/targets/ms/story/miku_encore.ink`, `content/packs/social/targets/ms/story/weekend_plans.ink`
+
+| Key | English | 日本語 | JA → EN |
+|---|---|---|---|
+| `vocab.hujung minggu.meaning` | Weekend. | 週末。 |  |
+| `vocab.mendaki.meaning` | To hike; to climb (a hill). | （山を）登る、ハイキングする。 |  |
+| `vocab.ada kemungkinan.meaning` | Is there a chance; possibly. | 〜の可能性がある、もしかして〜できる？ |  |
+| `vocab.set.meaning` | "Deal!" / "Agreed!" (everyday speech). | 「決まり！」（日常の話し言葉）。 |  |
+| `vocab.jalan sesak.meaning` | Traffic jam; heavy traffic. | 渋滞。 |  |
+| `vocab.tersangkut.meaning` | Stuck (in traffic or somewhere). | （渋滞などで）身動きがとれない。 |  |
+| `vocab.menyusul.meaning` | To follow on; to catch up later. | あとから追いつく、後に続く。 |  |
+| `vocab.belakang pentas.meaning` | Backstage. | 舞台裏。 |  |
+| `vocab.senarai lagu.meaning` | Setlist; song list. | セットリスト、曲順。 |  |
+| `vocab.bilik persalinan artis.meaning` | Performers' dressing room. | 楽屋。 |  |
+| `vocab.jujur.meaning` | Honest. | 正直な。 |  |
+| `vocab.pada pendapat saya.meaning` | In my opinion. | 私の意見では。 |  |
+| `vocab.krew.meaning` | Crew. | スタッフ、クルー。 |  |
+| `vocab.bunga api.meaning` | Fireworks. | 花火。 |  |
+| `vocab.nyalakan.meaning` | To light; to set off (fireworks). | （花火などに）火をつける。 |  |
+| `vocab.janji.meaning` | A promise; to promise. | 約束（する）。 |  |
+| `vocab.jujurnya.meaning` | Honestly; to be honest. | 正直に言うと。 |  |
+| `vocab.kemuncak.meaning` | The highlight; the peak. | いちばんの見どころ、クライマックス。 |  |
+| `vocab.tepat.meaning` | Precise; exact. | 的確な、正確な。 |  |
+| `vocab.struktur.meaning` | Structure. | 構成。 |  |
+| `vocab.menghadam.meaning` | To digest; (of information) to take in. | （情報を）のみこむ、消化する。 |  |
+| `vocab.jeda.meaning` | A pause. | 間（ま）、休止。 |  |
+| `vocab.tolong.meaning` | To help; please (in requests). | 手伝う；（依頼で）〜してください。 |  |
+| `vocab.gabungkan.meaning` | To combine. | 組み合わせる、合わせる。 |  |
+| `vocab.bunga api tangan.meaning` | Sparklers (hand-held fireworks). | 手持ち花火。 |  |
+| `vocab.bergilir-gilir.meaning` | To take turns. | 順番にする、交代でする。 |  |
+| `pack.title` | Social Life | 人づきあい |  |
+| `pack.blurb` | Friends, plans, and some special guests, in Malay. | 友だち、予定、そしてスペシャルゲストをマレー語で。 | Friends, plans, and special guests, in Malay. |
+| `chapter.friends.title` | Friends | 友だち |  |
+| `chapter.special-guests.title` | Special guests | スペシャルゲスト |  |
+| `episode.weekend_plans.title` | Weekend plans | 週末の予定 |  |
+| `episode.weekend_plans.blurb` | A friend invites you hiking on a day you can't make. Suggest another day in Malay, agree a time, then message when you're late. | 友だちに、都合の悪い日のハイキングに誘われます。マレー語で別の日を提案し、時間を決め、遅れるときは連絡しましょう。 | A friend invites you hiking on a day that does not suit you. Propose another day in Malay, decide the time, and when you will be late, get in touch. |
+| `scene.w1_invite.title` | Sunday? | 日曜日？ |  |
+| `scene.w2_late.title` | Stuck in traffic | 渋滞 |  |
+| `explain.msian_hiking` | Early-morning hikes are popular around Kuala Lumpur (Bukit Gasing, Bukit Tabur) because it gets hot fast. "Jom" means "let's"; "Set!" means "deal!". | クアラルンプール周辺では、すぐ暑くなるので早朝ハイキングが人気です（ブキッ・ガシン、ブキッ・タブール）。「Jom」は「〜しよう」、「Set!」は「決まり！」という意味です。 | Around Kuala Lumpur it gets hot quickly, so early-morning hiking is popular (Bukit Gasing, Bukit Tabur). "Jom" means "let's ...", "Set!" means "decided!". |
+| `explain.soften_no_friends` | "Tak boleh. Ahad tak sesuai." is clear but cold. With friends, "Seronok tu, tapi..." ("Sounds fun, but...") and another day keeps the plan alive. | 「Tak boleh. Ahad tak sesuai.」ははっきりしていますが冷たく聞こえます。友だちには「Seronok tu, tapi...」（楽しそう、でも…）と言い、別の日を出しましょう。 | "Tak boleh. Ahad tak sesuai." is clear but sounds cold. To friends, say "Seronok tu, tapi..." (sounds fun, but...) and give another day. |
+| `explain.vague_friends` | "Bila-bila pun boleh" ("any time") leaves your friend to decide everything. Suggest a specific time with a reason. | 「Bila-bila pun boleh」（いつでもいい）では、友だちが全部決めなければなりません。理由を添えて、具体的な時間を提案しましょう。 | With "Bila-bila pun boleh" (any time is fine), the friend has to decide everything. Propose a concrete time with a reason. |
+| `explain.give_a_time` | "Datang" ("coming") tells people nothing they can plan with. Give a time ("dalam 10 minit") and say whether to wait. | 「Datang」（行く）だけでは、相手は予定が立てられません。時間（「dalam 10 minit」）を伝え、待つかどうかも言いましょう。 | With only "Datang" (coming), the other person cannot make plans. Convey the time ("dalam 10 minit") and also whether to wait. |
+| `note.plan` | Meeting time | 待ち合わせ時間 |  |
+| `note.plan.why` | The time you agreed. You will need it on Saturday. | 約束した時間です。土曜日に必要になります。 | It is the promised time. You will need it on Saturday. |
+| `note.place` | Meeting place | 待ち合わせ場所 |  |
+| `note.place.why` | Where you agreed to meet. | 待ち合わせの場所です。 | It is the place to meet. |
+| `action.plan` | Be at the Bukit Gasing car park by {value} on Saturday, with water. | 土曜日の {value} までに、水を持ってブキッ・ガシンの駐車場へ。 | By {value} on Saturday, go to the Bukit Gasing car park with water. |
+| `game.weekend_confirm_front.hint` | Jumpa + day + pukul + time! | Jumpa + 曜日 + pukul + 時間！ | Jumpa + day + pukul + time! |
+| `episode.miku_encore.title` | Hatsune Miku: The encore | 初音ミク：アンコール |  |
+| `episode.miku_encore.blurb` | Help Hatsune Miku find her setlist before the show, give her an honest opinion on the encore in Malay, and thank her after. | ライブ前に初音ミクのセットリスト探しを手伝い、マレー語でアンコールについて正直な意見を伝え、終わったあとにお礼を言いましょう。 | Before the concert, help look for Hatsune Miku's setlist, give an honest opinion about the encore in Malay, and say thanks after it ends. |
+| `scene.k1_backstage.title` | Backstage | 舞台裏 |  |
+| `scene.k2_after_show.title` | After the show | ライブのあと |  |
+| `explain.about_miku` | Hatsune Miku is a virtual singer with long teal twin-tails. Her voice comes from software, and thousands of creators write songs for her; at her concerts, the audience sings along. | 初音ミクは、長いティールのツインテールのバーチャルシンガーです。声はソフトウェアから生まれ、たくさんのクリエイターが彼女のために曲を作っています。ライブでは観客も一緒に歌います。 | Hatsune Miku is a virtual singer with long teal twin-tails. Her voice is born from software, and many creators make songs for her. At concerts, the audience sings together too. |
+| `explain.kind_words_backstage` | Backstage, everyone is stressed. A quick, kind "Jangan risau, saya tolong" means a lot, even when you are busy. | 舞台裏ではみんな緊張しています。忙しくても、すぐにやさしく「Jangan risau, saya tolong」と言うと、とても助かります。 | Backstage everyone is tense. Even if busy, quickly and kindly saying "Jangan risau, saya tolong" helps a great deal. |
+| `explain.give_an_opinion` | "Dua-dua bagus" ("both are good") or "Saya tak tahu" doesn't help someone decide. Choose one, give a reason, and ask "Awak rasa macam mana?" | 「Dua-dua bagus」（どちらもいい）や「Saya tak tahu」では、決める助けになりません。ひとつ選んで理由を言い、「Awak rasa macam mana?」と聞きましょう。 | "Dua-dua bagus" (both are good) or "Saya tak tahu" does not help decide. Choose one, say the reason, and ask "Awak rasa macam mana?". |
+| `note.encore` | Encore | アンコール |  |
+| `note.encore.why` | Which song is the encore. The crew will need it. | アンコールの曲です。スタッフに必要になります。 | It is the encore song. The staff will need it. |
+| `predict.check_in.why` | When someone is clearly stressed, asking if they are OK and offering help is kind and practical. Photos can wait. | 明らかに困っている人には、大丈夫かと声をかけて手伝いを申し出るのが親切で実際的です。写真はあとでいいです。 | To someone who is clearly in trouble, asking if they are OK and offering help is kind and practical. Photos can wait. |
+| `game.encore_opinion.hint` | Your choice, the reason, the result, then ask her view. | 自分の選択、理由、結果、それから相手の意見を聞く。 | Your choice, the reason, the result, then ask her view. |
+| `episode.jinx_fireworks.title` | Jinx: Fireworks | ジンクス：花火 |  |
+| `episode.jinx_fireworks.blurb` | Jinx brings home-made fireworks to your party. Say yes in Malay, with clear conditions, then tell her honestly how it went. | ジンクスが手作りの花火をパーティーに持ってきます。マレー語ではっきりした条件つきでOKし、あとでどうだったか正直に伝えましょう。 | Jinx brings handmade fireworks to the party. Say OK in Malay with clear conditions, and afterwards tell her honestly how it was. |
+| `scene.j1_the_box.title` | The ticking box | カチカチ鳴る箱 |  |
+| `scene.j2_showtime.title` | Showtime | 本番 |  |
+| `explain.about_jinx` | Jinx is from Arcane and League of Legends: a brilliant, chaotic inventor from Zaun who builds her own guns and explosives (Pow-Pow, Fishbones, Flame Chompers). She loves a big bang, and cares a lot about the people she trusts. She talks casually ("aku", "kau"). | ジンクスは『Arcane』と『リーグ・オブ・レジェンド』のキャラクターです。ゾウン出身の天才的でカオスな発明家で、自分で銃や爆発物（パウパウ、フィッシュボーン、フレイム・チョンパー）を作ります。派手な爆発が大好きで、信頼する人をとても大切にします。くだけた話し方（「aku」「kau」）をします。 | Jinx is a character from "Arcane" and "League of Legends". A genius, chaotic inventor from Zaun, she makes her own guns and explosives (Pow-Pow, Fishbones, Flame Chompers). She loves flashy explosions and treasures the people she trusts. She speaks casually ("aku", "kau"). |
+| `explain.jinx_feelings` | Jinx brought a gift she made herself. "Tak boleh! Bawa balik semua!" rejects her, not just the idea. Accept the gift, and set the rule clearly. | ジンクスは自分で作った贈り物を持ってきました。「Tak boleh! Bawa balik semua!」は、アイデアだけでなく彼女自身を拒みます。贈り物は受け取り、ルールをはっきり決めましょう。 | Jinx brought a gift she made herself. "Tak boleh! Bawa balik semua!" rejects not only the idea but her herself. Accept the gift and clearly decide the rules. |
+| `explain.jinx_honest` | "Melampau sangat ke?" ("Was it too much?") Jinx sometimes worries she ruins things. If it went well, say so honestly and name what was good. | 「Melampau sangat ke?」（やりすぎだった？）ジンクスは、自分が何かを台無しにしたのではと心配することがあります。うまくいったなら正直にそう言い、何がよかったかを伝えましょう。 | "Melampau sangat ke?" (Was it too much?) Jinx sometimes worries she has ruined something. If it went well, say so honestly and convey what was good. |
+| `note.show` | Fireworks | 花火の時間 |  |
+| `note.show.why` | When the fireworks start. Your guests will ask. | 花火が始まる時間です。お客さんに聞かれます。 | It is the time the fireworks start. Guests will ask. |
+| `note.spot` | Where | 場所 |  |
+| `note.spot.why` | Where it is safe to set them off. | 安全に花火ができる場所です。 | It is a place where fireworks can be done safely. |
+| `action.show` | Fireworks at {value}, in the park, nowhere near the curtains. | 花火は {value} に公園で。カーテンの近くではやらない。 | Fireworks at {value} in the park. Not near the curtains. |
+| `predict.jinx_box.why` | Jinx is an inventor who loves explosions, so home-made fireworks were a safe guess. | ジンクスは爆発が大好きな発明家なので、手作りの花火だと予想できました。 | Jinx is an inventor who loves explosions, so you could predict handmade fireworks. |
+| `game.jinx_outside_front.hint` | A polite request: Boleh kita + verb + where? | ていねいな依頼：Boleh kita + 動詞 + 場所? | A polite request: Boleh kita + verb + place? |
+| `episode.azula_speech.title` | Azula: The speech | アズーラ：スピーチ |  |
+| `episode.azula_speech.blurb` | Azula wants precise feedback on her speech. Praise something specific in Malay, suggest one change, and hold your point when she pushes back. | アズーラはスピーチへの的確なフィードバックを求めています。マレー語で具体的にほめ、変えるとよい点をひとつ提案し、反論されても意見を通しましょう。 | Azula wants accurate feedback on her speech. Praise concretely in Malay, propose one point to change, and even when argued with, hold your opinion. |
+| `scene.a1_rehearsal.title` | The rehearsal | リハーサル |  |
+| `scene.a2_the_day.title` | The day | 本番の日 |  |
+| `explain.about_azula` | Azula is from Avatar: The Last Airbender: a Fire Nation princess and prodigy who bends blue fire and lightning. She is brilliant, demanding, and a perfectionist; she respects honesty. She speaks sharply ("aku", "kau"). | アズーラは『アバター 伝説の少年アン』のキャラクターです。火の国の王女で、青い炎と雷を操る天才です。頭がよく、要求が高い完璧主義者で、正直さを尊重します。きつい話し方（「aku」「kau」）をします。 | Azula is a character from "Avatar: The Last Airbender". A princess of the Fire Nation and a genius who wields blue fire and lightning. Smart, demanding and a perfectionist, she respects honesty. She speaks sharply ("aku", "kau"). |
+| `explain.empty_praise` | "Sempurna!" ("Perfect!") sounds empty to someone who wants to improve. Specific praise plus one suggestion ("Satu cadangan...") is more respectful. | 「Sempurna!」（完璧！）は、上達したい人には中身がないように聞こえます。具体的にほめて、提案をひとつ（「Satu cadangan...」）するほうが、相手を尊重しています。 | "Sempurna!" (Perfect!) sounds empty to someone who wants to improve. Praising concretely and making one proposal ("Satu cadangan...") respects the other person more. |
+| `explain.hold_your_point` | When someone pushes back, agree with what is true ("Laju memang nampak yakin"), then give your reason again ("Tapi..."). | 反論されたら、相手の言うことの正しい部分に同意し（「Laju memang nampak yakin」）、それからもう一度理由を言いましょう（「Tapi...」）。 | When argued with, agree with the correct part of what they say ("Laju memang nampak yakin"), then say your reason once more ("Tapi..."). |
+| `note.speech` | Speech time | スピーチの時間 |  |
+| `note.speech.why` | When Azula speaks. She told you to be there. | アズーラが話す時間です。来るように言われました。 | It is the time Azula speaks. You were told to come. |
+| `note.hall` | Where | 場所 |  |
+| `note.hall.why` | Where the speech is. | スピーチの場所です。 | It is the place of the speech. |
+| `action.speech` | Be in the main hall before {value} for Azula's speech. | {value} までに、アズーラのスピーチのために大ホールへ。 | By {value}, go to the main hall for Azula's speech. |
+| `predict.feedback_style.why` | Useful feedback names what works, suggests one change, and says why. "Sempurna" helps nobody; a list of every problem overwhelms. | 役に立つフィードバックは、よい点を挙げ、変える点をひとつ提案し、理由を言います。「Sempurna」では誰の助けにもならず、問題を全部並べると圧倒されます。 | Useful feedback names good points, proposes one point to change, and says the reason. "Sempurna" helps nobody, and listing every problem overwhelms. |
+| `game.azula_feedback.hint` | Praise, soften, suggest, then the reason. | ほめる、やわらげる、提案する、理由。 | Praise, soften, propose, reason. |
+| `episode.family_dinner.title` | Miku, Jinx and Azula: Family dinner | ミク、ジンクス、アズーラ：家族の夕食 |  |
+| `episode.family_dinner.blurb` | Miku asks you to help plan a family dinner. Jinx wants fireworks, Azula wants a schedule, Miku wants everyone singing. Find one plan for all three, in Malay. | ミクに家族の夕食の計画を手伝ってほしいと頼まれます。ジンクスは花火、アズーラはスケジュール、ミクはみんなで歌いたい。マレー語で三人みんなが納得する案を見つけましょう。 | Miku asks you to help plan a family dinner. Jinx wants fireworks, Azula a schedule, Miku wants to sing with everyone. In Malay, find a plan all three are satisfied with. |
+| `scene.f1_planning.title` | Three plans | 三つの案 |  |
+| `scene.f2_sunday.title` | On the roof | 屋上で |  |
+| `explain.about_family` | Here, Miku looks after Jinx and Azula like a family. Jinx is chaotic and loves explosions; Azula is precise and loves order. They argue often, but they are on the same side. | ここでは、ミクがジンクスとアズーラを家族として見守っています。ジンクスはカオスで爆発好き、アズーラは几帳面で秩序が好き。よく言い合いますが、二人は同じ側にいます。 | Here, Miku watches over Jinx and Azula as family. Jinx is chaotic and loves explosions; Azula is meticulous and loves order. They often argue, but the two are on the same side. |
+| `explain.picking_sides` | Choosing one person's plan makes the others feel they lost. Sum up what each wants ("Jadi, Azula mahu..."), then offer a plan with something from everyone. | 一人の案だけを選ぶと、ほかの人は負けた気分になります。それぞれの希望をまとめてから（「Jadi, Azula mahu...」）、みんなの希望が入った案を出しましょう。 | If you choose only one person's plan, the others feel they lost. Summarise each person's wishes ("Jadi, Azula mahu...") and offer a plan that includes everyone's wishes. |
+| `explain.keep_the_peace` | When two people want the same thing, taking turns ("bergilir-gilir") is fair. Giving each something they value helps both feel respected. | 二人が同じものをほしがったら、順番にする（「bergilir-gilir」）のが公平です。それぞれが大事に思うものを渡すと、どちらも尊重されていると感じます。 | When two people want the same thing, taking turns ("bergilir-gilir") is fair. Giving each something they value makes both feel respected. |
+| `note.dinner` | Dinner | 夕食 |  |
+| `note.dinner.why` | When dinner starts. Azula will be on time. | 夕食が始まる時間です。アズーラは時間どおりに来ます。 | It is the time dinner starts. Azula will come on time. |
+| `note.roof` | Roof | 屋上 |  |
+| `note.roof.why` | When to go up for dessert and sparklers. Jinx will ask. | デザートと手持ち花火のために屋上へ行く時間です。ジンクスに聞かれます。 | It is the time to go up to the roof for dessert and handheld fireworks. Jinx will ask. |
+| `note.songs` | Songs | 歌 |  |
+| `note.songs.why` | When everyone sings together, Miku's favourite part. | みんなで歌う時間。ミクのいちばん好きな時間です。 | It is the time everyone sings together. Miku's favourite time. |
+| `action.roof` | Roof at {value} for dessert and sparklers. | {value} に屋上でデザートと手持ち花火。 | At {value}, dessert and handheld fireworks on the roof. |
+| `predict.mediator.why` | When people want different things, the most helpful role is to listen, sum up, and find one plan with something for each person. | みんなの希望がばらばらなとき、いちばん役に立つのは、聞いて、まとめて、全員の希望が少しずつ入った案を見つけることです。 | When everyone's wishes differ, the most useful thing is to listen, summarise, and find a plan with a little of everyone's wishes. |
+| `game.family_plan.hint` | The plan step by step, then check with everyone. | 案を順番に言って、最後にみんなに確認。 | Say the plan in order, and finally check with everyone. |
+
+Model sentences by band (Malay):
+
+| Ladder | Band 1 | Band 2 | Band 3 | Band 4 |
+|---|---|---|---|---|
+| `counter_offer` | Maaf, hari Ahad saya tak boleh. Sabtu boleh. | Seronok tu, tapi hari Ahad saya sibuk. Boleh kita pergi hari Sabtu? | Saya memang nak ikut, tetapi pagi Ahad saya ada panggilan dengan keluarga. Hari Sabtu boleh tak untuk awak? | Seronoknya! Malangnya, pagi Ahad saya ada panggilan video dengan keluarga. Ada kemungkinan tak kita pergi hari Sabtu? Saya lapang sepanjang hari. |
+| `suggest_time` | Pukul 7.30 pagi okey. | Apa kata pukul 7.30 pagi, sebelum panas? | Apa kata pukul 7.30 pagi? Kita boleh habis sebelum terlalu panas, dan sarapan selepas itu. | Bagaimana kalau pukul 7.30 pagi? Dengan cara itu kita dapat mengelak cuaca panas, dan boleh bersarapan berdekatan selepas mendaki. |
+| `sorry_late` | Maaf, saya lambat. 10 minit. | Maaf, jalan sesak. Saya sampai dalam 10 minit. | Maaf sangat, saya tersangkut dalam kesesakan. Saya sampai dalam kira-kira 10 minit. Mulalah dulu tanpa saya! | Maaf sangat, saya tersangkut dalam kesesakan di lebuh raya. Saya sepatutnya sampai sekitar pukul 7.40. Kalau semua sudah bersedia, jangan tunggu saya; saya akan menyusul. |
+| `offer_help_now` | Saya tolong cari. | Jangan risau, saya tolong cari. Kali terakhir awak letak di mana? | Jangan risau, kita pasti jumpa. Kali terakhir awak nampak di mana? Kita mula cari di situ. | Bertenang, kita masih ada dua puluh minit. Kali terakhir awak pegang di mana? Saya periksa bilik persalinan artis, awak periksa pentas. |
+| `give_opinion` | Lagu laju. Semua orang boleh nyanyi. | Saya rasa lagu laju lebih bagus. Semua orang boleh nyanyi sama-sama. | Saya pilih lagu laju. Di akhir konsert, semua orang mesti nak menyanyi bersama. Awak rasa macam mana? | Pada pendapat saya, lebih baik ditutup dengan lagu laju: penonton akan pulang dengan gembira, mengingati saat menyanyi bersama. Tapi ini konsert awak; mana yang awak rasa paling sesuai? |
+| `compliment_show` | Konsert yang hebat! | Konsert itu hebat. Encore itu bahagian yang paling saya suka. | Sangat mengagumkan. Bila seluruh dewan menyanyi encore dengan awak, itulah bahagian terbaik! | Sungguh luar biasa. Menutup dengan lagu laju telah menyatukan seluruh dewan; saya rasa tiada siapa akan melupakannya. |
+| `set_condition` | Bukan dalam dapur. Di luar boleh. | Wah, terima kasih! Tapi jangan dalam rumah, ya. Boleh buat di luar? | Cantiknya! Apa kata kita nyalakan di luar, di taman seberang jalan? Dapur terlalu kecil. | Saya sangat menghargai awak buat semua ini! Mari kita nyalakan di taman, pukul 9 bila semua orang sudah sampai. Cuma janji dengan saya, jangan ada apa-apa dekat langsir. |
+| `reassure_friend` | Bagus sangat. Terima kasih, Jinx. | Hebat! Semua orang suka. Terima kasih. | Jujurnya? Itu bahagian terbaik malam ini. Terima kasih sebab buat untuk kami. | Sejujurnya, itulah kemuncak parti ini. Awak sudah berusaha keras membuatnya, dan semua orang dapat merasakannya. |
+| `give_feedback` | Ucapan itu bagus. Tolong cakap perlahan sikit. | Idea awak hebat. Tapi saya rasa awak cakap laju sikit. | Struktur ucapan awak sangat baik, dan pembukaannya kuat. Satu perkara: awak bercakap agak laju, jadi kalau lebih perlahan, orang lebih mudah mengikut. | Hujah awak yang paling kuat pernah saya dengar, terutamanya pembukaannya. Jika boleh saya beri satu cadangan, perlahankan sedikit dan berhenti seketika selepas isi penting, supaya pendengar sempat menghadamnya. |
+| `hold_point` | Orang perlu masa untuk faham. | Saya faham. Tapi orang perlu masa untuk ikut idea awak. | Laju memang nampak yakin. Tapi kalau orang terlepas isi terbaik awak, mereka tak boleh bersetuju dengannya. | Saya faham maksud awak; keyakinan memang penting. Tetapi idea terkuat awak hanya sampai jika pendengar dapat mengikutinya, dan jeda yang tenang juga menampakkan keyakinan. |
+| `praise_specific` | Syabas, Azula. | Ucapan yang hebat! Bila awak diam sekejap, memang bagus. | Sangat cemerlang. Jeda selepas isi utama awak sangat berkesan. | Sungguh mengagumkan. Jeda selepas isi utama membuatkan mesejnya sampai; seluruh dewan bersama awak. |
+| `combine_plans` | Makan malam pukul 6. Lepas itu pencuci mulut atas bumbung. Lepas itu nyanyi. | Apa kata makan malam pukul 6, lepas itu pencuci mulut atas bumbung, dan nyanyi lepas itu? | Apa kata kita gabungkan semuanya? Makan malam yang teratur pukul 6, pencuci mulut atas bumbung dengan sedikit bunga api tangan, kemudian semua menyanyi. Setuju? | Jadi, Azula mahu semuanya teratur, Jinx mahu sesuatu yang seronok, dan Miku mahu kita semua bersama. Bagaimana kalau kita makan malam dengan teratur pukul 6, naik ke bumbung untuk pencuci mulut dan bunga api tangan, kemudian tutup dengan nyanyian? Semua setuju? |
+| `take_turns` | Jinx dulu, lepas itu Azula. | Jinx, awak pasang yang pertama, dan Azula, awak pasang yang terakhir? | Apa kata bergilir-gilir? Jinx mulakan pertunjukan, dan Azula nyalakan yang terakhir, yang paling besar. | Bagaimana kalau kamu bergilir-gilir? Jinx membuka pertunjukan kerana dia pakar, dan Azula mendapat bahagian penutup, yang sebenarnya paling penting. |
 

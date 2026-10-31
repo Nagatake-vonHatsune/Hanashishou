@@ -1,0 +1,382 @@
+{
+  "counter_offer": {
+    "1": {
+      "text": "Sorry, I can't on Sunday. Saturday is OK.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Sounds fun, but I'm busy on Sunday. Can we go on Saturday?",
+      "features": [
+        "positive_framing",
+        "offers_alternative"
+      ]
+    },
+    "3": {
+      "text": "I'd love to, but I have a call with my family on Sunday morning. Would Saturday work for you?",
+      "features": [
+        "gives_reason",
+        "considers_other_side"
+      ]
+    },
+    "4": {
+      "text": "That sounds great! Unfortunately, I've got a video call with my family on Sunday morning. Any chance we could go on Saturday instead? I'm free all day.",
+      "features": [
+        "softened_refusal",
+        "natural_idiom",
+        "adds_detail"
+      ]
+    }
+  },
+  "suggest_time": {
+    "1": {
+      "text": "7.30am is good.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "How about 7.30am, before it gets hot?",
+      "features": [
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "How about 7.30am? We'd finish before it gets too hot, and we could have breakfast after.",
+      "features": [
+        "gives_reason",
+        "adds_second_point"
+      ]
+    },
+    "4": {
+      "text": "Shall we say 7.30am? That way we beat the heat, and we could grab breakfast nearby afterwards.",
+      "features": [
+        "natural_idiom",
+        "purpose_clause"
+      ]
+    }
+  },
+  "sorry_late": {
+    "1": {
+      "text": "Sorry, I am late. 10 minutes.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Sorry, the traffic is bad. I'll be there in 10 minutes.",
+      "features": [
+        "gives_reason",
+        "time_estimate"
+      ]
+    },
+    "3": {
+      "text": "So sorry, I'm stuck in traffic. I'll be there in about 10 minutes. Feel free to start without me!",
+      "features": [
+        "natural_idiom",
+        "considers_others"
+      ]
+    },
+    "4": {
+      "text": "Really sorry, I'm stuck in traffic on the highway. I should be there by 7.40. Don't wait for me if you're ready; I'll catch up.",
+      "features": [
+        "precise_detail",
+        "considers_others"
+      ]
+    }
+  },
+  "offer_help_now": {
+    "1": {
+      "text": "I will help you look.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Don't worry, I'll help you look. Where did you last have it?",
+      "features": [
+        "reassurance",
+        "adds_second_point"
+      ]
+    },
+    "3": {
+      "text": "Don't worry, we'll find it. Where did you last see it? Let's start there.",
+      "features": [
+        "reassurance",
+        "offers_own_action"
+      ]
+    },
+    "4": {
+      "text": "Don't panic, we've got twenty minutes. Where did you last have it? I'll check the dressing room while you check the stage.",
+      "features": [
+        "reassurance",
+        "two_step_plan"
+      ]
+    }
+  },
+  "give_opinion": {
+    "1": {
+      "text": "A fast song. Everyone can dance.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "I think a fast song is better. Everyone can sing along.",
+      "features": [
+        "hedge",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "I'd go with a fast one. Everyone will want to sing along at the end. What do you think?",
+      "features": [
+        "natural_idiom",
+        "gives_reason",
+        "asks_back"
+      ]
+    },
+    "4": {
+      "text": "Personally, I'd end on a fast song: people will leave on a high, remembering singing together. But it's your show; what feels right to you?",
+      "features": [
+        "natural_idiom",
+        "considers_other_side",
+        "asks_back"
+      ]
+    }
+  },
+  "compliment_show": {
+    "1": {
+      "text": "It was a great show!",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "The show was great. The encore was my favourite part.",
+      "features": [
+        "specific_praise"
+      ]
+    },
+    "3": {
+      "text": "That was amazing. Hearing the whole hall sing the encore with you was the best part!",
+      "features": [
+        "specific_praise",
+        "intensifier"
+      ]
+    },
+    "4": {
+      "text": "That was incredible. Ending on a fast song brought the whole hall together; I don't think anyone will forget it.",
+      "features": [
+        "specific_praise",
+        "impact_statement"
+      ]
+    }
+  },
+  "set_condition": {
+    "1": {
+      "text": "Not in the kitchen, please. Outside is OK.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Wow, thank you! But not inside, please. Can you do it outside?",
+      "features": [
+        "positive_framing",
+        "direct_request"
+      ]
+    },
+    "3": {
+      "text": "These look amazing! Could we set them off outside, in the park across the road? The kitchen's too small.",
+      "features": [
+        "positive_framing",
+        "softer_modal",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "I love that you made these! Let's do it outside, in the park, at 9 when everyone's here. Just promise me nothing goes near the curtains.",
+      "features": [
+        "positive_framing",
+        "precise_detail",
+        "conditional_offer"
+      ]
+    }
+  },
+  "reassure_friend": {
+    "1": {
+      "text": "It was great. Thank you, Jinx.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "It was amazing! Everyone loved it. Thank you.",
+      "features": [
+        "impact_statement"
+      ]
+    },
+    "3": {
+      "text": "Honestly? It was the best part of the night. Thanks for making them for us.",
+      "features": [
+        "specific_praise",
+        "reason_phrase"
+      ]
+    },
+    "4": {
+      "text": "Honestly, it was the highlight of the party. You put so much work into those, and everyone could tell.",
+      "features": [
+        "specific_praise",
+        "shows_empathy"
+      ]
+    }
+  },
+  "give_feedback": {
+    "1": {
+      "text": "It is very good. Please speak more slowly.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Your ideas are great. But I think you speak a bit fast.",
+      "features": [
+        "specific_praise",
+        "hedge"
+      ]
+    },
+    "3": {
+      "text": "The structure is excellent, and your opening is strong. One thing: you speak quite fast, so slowing down would help people follow.",
+      "features": [
+        "specific_praise",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "Your argument is the strongest I've heard, especially the opening. If I had one suggestion, it'd be to slow down and pause after key points, so people have time to take them in.",
+      "features": [
+        "specific_praise",
+        "conditional_softener",
+        "purpose_clause"
+      ]
+    }
+  },
+  "hold_point": {
+    "1": {
+      "text": "People need time to understand.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "I understand. But people need time to follow your ideas.",
+      "features": [
+        "shows_empathy",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "Speed does show confidence. But if people miss your best points, they can't agree with them.",
+      "features": [
+        "shows_empathy",
+        "explains_effect"
+      ]
+    },
+    "4": {
+      "text": "I see your point; confidence matters. But your strongest ideas only land if people can follow them, and a calm pause looks confident too.",
+      "features": [
+        "shows_empathy",
+        "natural_idiom",
+        "explains_effect"
+      ]
+    }
+  },
+  "praise_specific": {
+    "1": {
+      "text": "Well done, Azula.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Great speech! The pauses really worked.",
+      "features": [
+        "specific_praise"
+      ]
+    },
+    "3": {
+      "text": "That was excellent. The pause after your main point was really powerful.",
+      "features": [
+        "specific_praise",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "That was outstanding. The pause after your main point let it land; you could feel the whole hall with you.",
+      "features": [
+        "specific_praise",
+        "impact_statement"
+      ]
+    }
+  },
+  "combine_plans": {
+    "1": {
+      "text": "Dinner at 6pm. Then dessert on the roof. Then songs.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "How about dinner at 6pm, then dessert on the roof, and songs after that?",
+      "features": [
+        "offers_options"
+      ]
+    },
+    "3": {
+      "text": "What if we combine them? A proper dinner at 6, dessert on the roof with a few sparklers, then everyone sings. Does that work?",
+      "features": [
+        "offers_options",
+        "tag_check"
+      ]
+    },
+    "4": {
+      "text": "So Azula wants it done properly, Jinx wants something exciting, and Miku wants us all together. What if we have a proper dinner at 6, go up to the roof for dessert and sparklers, then finish with songs? Would that work for everyone?",
+      "features": [
+        "sums_up_views",
+        "offers_options",
+        "considers_others"
+      ]
+    }
+  },
+  "take_turns": {
+    "1": {
+      "text": "Jinx first, then Azula.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Jinx, you light the first one, and Azula, you light the last one?",
+      "features": [
+        "offers_options"
+      ]
+    },
+    "3": {
+      "text": "How about taking turns? Jinx starts the show, and Azula lights the finale, the big one at the end.",
+      "features": [
+        "offers_options",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "Why don't you take turns? Jinx opens the show, since she's the expert, and Azula gets the finale, which is the most important one anyway.",
+      "features": [
+        "offers_options",
+        "gives_reason",
+        "face_saving"
+      ]
+    }
+  }
+}

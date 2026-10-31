@@ -1,0 +1,737 @@
+{
+  "weekend": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [
+      "weekday"
+    ],
+    "collocations": [
+      "this weekend",
+      "at the weekend",
+      "weekend plans"
+    ],
+    "examples": {
+      "1": "What are you doing this weekend?",
+      "3": "Any plans for the weekend?"
+    },
+    "gap": {
+      "sentence": "Are you free this ___?",
+      "distractors": [
+        "weekday morning",
+        "weakened"
+      ]
+    }
+  },
+  "hiking": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "trekking"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "go hiking",
+      "hiking trail"
+    ],
+    "examples": {
+      "2": "Let's go hiking on Saturday.",
+      "3": "Bukit Gasing is popular for morning hiking."
+    },
+    "gap": {
+      "sentence": "Want to go ___ on Saturday morning?",
+      "distractors": [
+        "hiking up",
+        "hitchhike"
+      ],
+      "answer": "hiking"
+    }
+  },
+  "any chance": {
+    "band": 4,
+    "pos": "expression",
+    "synonyms": [
+      "is it possible"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "any chance we could",
+      "any chance you could"
+    ],
+    "examples": {
+      "3": "Any chance we could go on Saturday?",
+      "4": "Any chance we could do Saturday instead? I'm free all day."
+    },
+    "gap": {
+      "sentence": "___ we could go on Saturday instead?",
+      "distractors": [
+        "Any change",
+        "Any chances of"
+      ],
+      "answer": "Any chance"
+    }
+  },
+  "beat the heat": {
+    "band": 4,
+    "pos": "expression",
+    "synonyms": [
+      "avoid the heat"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "let's beat the heat"
+    ],
+    "examples": {
+      "3": "We start early to beat the heat.",
+      "4": "Shall we say 7.30am? That way we beat the heat."
+    },
+    "gap": {
+      "sentence": "Let's start early to ___ the heat.",
+      "distractors": [
+        "win",
+        "hit"
+      ],
+      "answer": "beat"
+    }
+  },
+  "traffic": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "jam"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "heavy traffic",
+      "stuck in traffic",
+      "the traffic is bad"
+    ],
+    "examples": {
+      "1": "The traffic is bad.",
+      "3": "I'm stuck in traffic on the highway."
+    },
+    "gap": {
+      "sentence": "Sorry, the ___ is terrible this morning.",
+      "distractors": [
+        "traffic light",
+        "tariff"
+      ]
+    }
+  },
+  "stuck": {
+    "band": 2,
+    "pos": "adjective",
+    "synonyms": [
+      "trapped"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "stuck in traffic",
+      "get stuck"
+    ],
+    "examples": {
+      "2": "I'm stuck in traffic.",
+      "3": "So sorry, I'm stuck in traffic. I'll be there soon."
+    },
+    "gap": {
+      "sentence": "Sorry, I'm ___ in traffic.",
+      "distractors": [
+        "stick",
+        "stack"
+      ]
+    }
+  },
+  "catch up": {
+    "band": 3,
+    "pos": "phrasal verb",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "I'll catch up",
+      "catch up with"
+    ],
+    "examples": {
+      "3": "Start without me. I'll catch up.",
+      "4": "Don't wait for me if you're ready; I'll catch up."
+    },
+    "gap": {
+      "sentence": "Go ahead without me. I'll ___ up.",
+      "distractors": [
+        "catch on",
+        "cash"
+      ],
+      "answer": "catch"
+    }
+  },
+  "backstage": {
+    "band": 2,
+    "pos": "adverb / noun",
+    "synonyms": [],
+    "antonyms": [
+      "on stage"
+    ],
+    "collocations": [
+      "go backstage",
+      "backstage pass"
+    ],
+    "examples": {
+      "2": "I am helping backstage.",
+      "3": "You're volunteering backstage at a concert."
+    },
+    "gap": {
+      "sentence": "I'm helping ___ before the show.",
+      "distractors": [
+        "front row",
+        "downstairs only"
+      ]
+    }
+  },
+  "setlist": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "lose the setlist",
+      "on the setlist"
+    ],
+    "examples": {
+      "3": "Have you seen my setlist?",
+      "4": "The encore is the last song on the setlist."
+    },
+    "gap": {
+      "sentence": "I've lost my ___! Which song comes next?",
+      "distractors": [
+        "set table",
+        "checklist book"
+      ]
+    }
+  },
+  "dressing room": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "green room"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "in the dressing room"
+    ],
+    "examples": {
+      "3": "Check the dressing room.",
+      "4": "I'll check the dressing room while you check the stage."
+    },
+    "gap": {
+      "sentence": "I'll check the ___ while you check the stage.",
+      "distractors": [
+        "dining room",
+        "living room"
+      ]
+    }
+  },
+  "honest": {
+    "band": 2,
+    "pos": "adjective",
+    "synonyms": [
+      "truthful",
+      "frank"
+    ],
+    "antonyms": [
+      "dishonest"
+    ],
+    "collocations": [
+      "honest opinion",
+      "be honest"
+    ],
+    "examples": {
+      "2": "Please be honest.",
+      "3": "I want your honest opinion."
+    },
+    "gap": {
+      "sentence": "I want your ___ opinion, please.",
+      "distractors": [
+        "honey",
+        "honour"
+      ]
+    }
+  },
+  "sing along": {
+    "band": 2,
+    "pos": "phrasal verb",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "sing along to",
+      "everyone can sing along"
+    ],
+    "examples": {
+      "2": "Everyone can sing along.",
+      "3": "Everyone will want to sing along at the end."
+    },
+    "gap": {
+      "sentence": "A fast song is good: everyone can ___ along.",
+      "distractors": [
+        "sign",
+        "sink"
+      ],
+      "answer": "sing"
+    }
+  },
+  "on a high": {
+    "band": 4,
+    "pos": "expression",
+    "synonyms": [
+      "excited"
+    ],
+    "antonyms": [
+      "down"
+    ],
+    "collocations": [
+      "leave on a high",
+      "end on a high"
+    ],
+    "examples": {
+      "3": "Let's end on a high.",
+      "4": "People will leave on a high."
+    },
+    "gap": {
+      "sentence": "Let's end the show ___ a high.",
+      "distractors": [
+        "in",
+        "at"
+      ],
+      "answer": "on"
+    }
+  },
+  "crew": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "team"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "lighting crew",
+      "the crew"
+    ],
+    "examples": {
+      "2": "The crew is ready.",
+      "3": "The lighting crew needs to know the encore."
+    },
+    "gap": {
+      "sentence": "The lighting ___ needs the setlist.",
+      "distractors": [
+        "crow",
+        "screw"
+      ]
+    }
+  },
+  "fireworks": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "set off fireworks",
+      "fireworks show"
+    ],
+    "examples": {
+      "1": "I love fireworks.",
+      "3": "She made the fireworks herself."
+    },
+    "gap": {
+      "sentence": "Jinx made ___ for the party!",
+      "distractors": [
+        "firewood",
+        "firemen"
+      ]
+    }
+  },
+  "set off": {
+    "band": 3,
+    "pos": "phrasal verb",
+    "synonyms": [
+      "light"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "set off fireworks",
+      "set off the alarm"
+    ],
+    "examples": {
+      "3": "Where can we set them off?",
+      "4": "Let's set the fireworks off in the park, not in the kitchen."
+    },
+    "gap": {
+      "sentence": "Could we ___ them off outside?",
+      "distractors": [
+        "put",
+        "take"
+      ],
+      "answer": "set"
+    }
+  },
+  "promise": {
+    "band": 2,
+    "pos": "verb / noun",
+    "synonyms": [
+      "swear"
+    ],
+    "antonyms": [
+      "break a promise"
+    ],
+    "collocations": [
+      "promise me",
+      "keep a promise",
+      "pinky promise"
+    ],
+    "examples": {
+      "2": "Promise me you will be careful.",
+      "4": "Just promise me nothing goes near the curtains."
+    },
+    "gap": {
+      "sentence": "Just ___ me nothing goes near the curtains.",
+      "distractors": [
+        "premise",
+        "prompt"
+      ]
+    }
+  },
+  "deal": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "agreement"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "it's a deal",
+      "Deal!"
+    ],
+    "examples": {
+      "2": "Deal!",
+      "3": "OK, it's a deal: the park at 9pm."
+    },
+    "gap": {
+      "sentence": "Park, 9pm, no curtains. ___!",
+      "distractors": [
+        "Dial",
+        "Dell"
+      ],
+      "answer": "Deal"
+    }
+  },
+  "honestly": {
+    "band": 3,
+    "pos": "adverb",
+    "synonyms": [
+      "truly"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "honestly?",
+      "honestly, it was great"
+    ],
+    "examples": {
+      "3": "Honestly? It was the best part.",
+      "4": "Honestly, it was the highlight of the party."
+    },
+    "gap": {
+      "sentence": "___, it was the best part of the night.",
+      "distractors": [
+        "Hopefully",
+        "Easily"
+      ]
+    }
+  },
+  "highlight": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "best part"
+    ],
+    "antonyms": [
+      "low point"
+    ],
+    "collocations": [
+      "the highlight of",
+      "highlight of the night"
+    ],
+    "examples": {
+      "3": "The fireworks were the highlight.",
+      "4": "Honestly, it was the highlight of the party."
+    },
+    "gap": {
+      "sentence": "The fireworks were the ___ of the party.",
+      "distractors": [
+        "headlight",
+        "highway"
+      ]
+    }
+  },
+  "precise": {
+    "band": 3,
+    "pos": "adjective",
+    "synonyms": [
+      "exact"
+    ],
+    "antonyms": [
+      "vague"
+    ],
+    "collocations": [
+      "be precise",
+      "precise feedback"
+    ],
+    "examples": {
+      "3": "Please be precise.",
+      "4": "Be precise; I don't have time for vague compliments."
+    },
+    "gap": {
+      "sentence": "Be ___. I don't have time for vague compliments.",
+      "distractors": [
+        "precious",
+        "previous"
+      ]
+    }
+  },
+  "structure": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "organisation"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "the structure of a speech",
+      "clear structure"
+    ],
+    "examples": {
+      "3": "The structure is excellent.",
+      "4": "The structure of your argument is very clear."
+    },
+    "gap": {
+      "sentence": "The ___ of your speech is excellent.",
+      "distractors": [
+        "structural",
+        "stricture"
+      ]
+    }
+  },
+  "take in": {
+    "band": 4,
+    "pos": "phrasal verb",
+    "synonyms": [
+      "absorb"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "take it in",
+      "time to take in"
+    ],
+    "examples": {
+      "3": "It is a lot to take in.",
+      "4": "Pause after key points, so people have time to take them in."
+    },
+    "gap": {
+      "sentence": "Pause, so people have time to ___ it in.",
+      "distractors": [
+        "make",
+        "put"
+      ],
+      "answer": "take"
+    }
+  },
+  "land": {
+    "band": 4,
+    "pos": "verb",
+    "synonyms": [
+      "get through"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "let it land",
+      "the point landed"
+    ],
+    "examples": {
+      "3": "Pause and let the point land.",
+      "4": "Your strongest ideas only land if people can follow them."
+    },
+    "gap": {
+      "sentence": "Pause after your main point and let it ___.",
+      "distractors": [
+        "fly",
+        "fall"
+      ]
+    }
+  },
+  "on time": {
+    "band": 1,
+    "pos": "expression",
+    "synonyms": [
+      "punctual"
+    ],
+    "antonyms": [
+      "late"
+    ],
+    "collocations": [
+      "be on time",
+      "arrive on time"
+    ],
+    "examples": {
+      "1": "Please be on time.",
+      "3": "You arrive on time, with five minutes to spare."
+    },
+    "gap": {
+      "sentence": "The speech starts at 10am. Be ___ time!",
+      "distractors": [
+        "in",
+        "at"
+      ],
+      "answer": "on"
+    }
+  },
+  "help out": {
+    "band": 2,
+    "pos": "phrasal verb",
+    "synonyms": [
+      "help"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "help out with",
+      "can you help out?"
+    ],
+    "examples": {
+      "2": "Can you help out?",
+      "3": "Thanks for helping out with the dinner."
+    },
+    "gap": {
+      "sentence": "Can you help ___ with the dinner plan?",
+      "distractors": [
+        "in",
+        "up"
+      ],
+      "answer": "out"
+    }
+  },
+  "combine": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "mix",
+      "join"
+    ],
+    "antonyms": [
+      "separate"
+    ],
+    "collocations": [
+      "combine ideas",
+      "combine them"
+    ],
+    "examples": {
+      "3": "What if we combine them?",
+      "4": "Let's combine the best parts of both plans."
+    },
+    "gap": {
+      "sentence": "What if we ___ the two plans?",
+      "distractors": [
+        "comb",
+        "compare"
+      ]
+    }
+  },
+  "work for": {
+    "band": 3,
+    "pos": "phrasal verb",
+    "synonyms": [
+      "suit"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "does that work for you?",
+      "work for everyone"
+    ],
+    "examples": {
+      "3": "Does that work for you?",
+      "4": "Would that work for everyone?"
+    },
+    "gap": {
+      "sentence": "Would that ___ for everyone?",
+      "distractors": [
+        "play",
+        "walk"
+      ],
+      "answer": "work"
+    }
+  },
+  "sparklers": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "light sparklers",
+      "a box of sparklers"
+    ],
+    "examples": {
+      "2": "Let's light the sparklers.",
+      "3": "Dessert on the roof, with a few sparklers."
+    },
+    "gap": {
+      "sentence": "Dessert on the roof, with a few ___!",
+      "distractors": [
+        "sprinklers",
+        "speakers"
+      ]
+    }
+  },
+  "finale": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "grand finish"
+    ],
+    "antonyms": [
+      "opening"
+    ],
+    "collocations": [
+      "the big finale",
+      "light the finale"
+    ],
+    "examples": {
+      "3": "Azula lights the finale.",
+      "4": "The finale is the most important one anyway."
+    },
+    "gap": {
+      "sentence": "Azula lights the ___, the big one at the end.",
+      "distractors": [
+        "final exam",
+        "finance"
+      ]
+    }
+  },
+  "take turns": {
+    "band": 3,
+    "pos": "expression",
+    "synonyms": [
+      "share"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "take turns lighting",
+      "why don't you take turns?"
+    ],
+    "examples": {
+      "3": "How about taking turns?",
+      "4": "Why don't you take turns? Jinx first, then Azula."
+    },
+    "gap": {
+      "sentence": "Why don't you take ___? Jinx first, then Azula.",
+      "distractors": [
+        "times",
+        "tours"
+      ],
+      "answer": "turns"
+    }
+  }
+}

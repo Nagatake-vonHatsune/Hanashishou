@@ -91,5 +91,39 @@
       "たぶん行きます。",
       "来られる？"
     ]
+  },
+  "meeting_proposal": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "早めるメリットはわかるのですが、",
+        "role": "opener"
+      },
+      {
+        "text": "テストがまだ終わっていません。",
+        "role": "reason"
+      },
+      {
+        "text": "一般公開は3月15日に",
+        "role": "time"
+      },
+      {
+        "text": "してはいかがでしょうか。",
+        "role": "request"
+      }
+    ],
+    "distractors": [
+      "無理です。",
+      "絶対だめです。"
+    ]
+  },
+  "meeting_words": {
+    "type": "vocab_quiz",
+    "words": [
+      "リリース",
+      "懸念",
+      "先行リリース"
+    ],
+    "count": 3
   }
 }

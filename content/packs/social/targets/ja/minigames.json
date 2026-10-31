@@ -1,0 +1,95 @@
+{
+  "weekend_confirm_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "土曜日 の 7時半 に 改札 で 会おう！",
+    "distractors": [
+      "日曜日",
+      "を"
+    ]
+  },
+  "encore_opinion": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "私なら速い曲にします。",
+        "role": "opener"
+      },
+      {
+        "text": "みんなで一緒に歌えるし、",
+        "role": "reason"
+      },
+      {
+        "text": "最高の気分で帰れるから。",
+        "role": "detail"
+      },
+      {
+        "text": "どう思いますか？",
+        "role": "check"
+      }
+    ],
+    "distractors": [
+      "どちらもいいです。",
+      "わかりません。"
+    ]
+  },
+  "jinx_outside_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "花火 は 外 で やって くれる？",
+    "distractors": [
+      "キッチン",
+      "中"
+    ]
+  },
+  "azula_feedback": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "出だしがとても力強いです。",
+        "role": "opener"
+      },
+      {
+        "text": "ひとつだけ言うと、",
+        "role": "softener"
+      },
+      {
+        "text": "少しゆっくり話すと、",
+        "role": "request"
+      },
+      {
+        "text": "みんながついていきやすいです。",
+        "role": "reason"
+      }
+    ],
+    "distractors": [
+      "完璧です！",
+      "つまらないです。"
+    ]
+  },
+  "family_plan": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "じゃあ、18時に夕食、",
+        "role": "opener"
+      },
+      {
+        "text": "それから屋上でデザート、",
+        "role": "detail"
+      },
+      {
+        "text": "最後にみんなで歌う。",
+        "role": "time"
+      },
+      {
+        "text": "みんな、それでいい？",
+        "role": "check"
+      }
+    ],
+    "distractors": [
+      "アズーラの案がいちばん。",
+      "今すぐ花火！"
+    ]
+  }
+}

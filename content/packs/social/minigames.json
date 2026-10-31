@@ -1,0 +1,95 @@
+{
+  "weekend_confirm_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "See you on Saturday at 7.30!",
+    "distractors": [
+      "in",
+      "Sunday"
+    ]
+  },
+  "encore_opinion": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "I'd go with a fast song.",
+        "role": "opener"
+      },
+      {
+        "text": "Everyone can sing along,",
+        "role": "reason"
+      },
+      {
+        "text": "and they'll leave happy.",
+        "role": "detail"
+      },
+      {
+        "text": "What do you think?",
+        "role": "check"
+      }
+    ],
+    "distractors": [
+      "both are good.",
+      "I don't know."
+    ]
+  },
+  "jinx_outside_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "Can we set them off outside, please?",
+    "distractors": [
+      "inside",
+      "kitchen"
+    ]
+  },
+  "azula_feedback": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Your opening is strong.",
+        "role": "opener"
+      },
+      {
+        "text": "One suggestion:",
+        "role": "softener"
+      },
+      {
+        "text": "slow down a little,",
+        "role": "request"
+      },
+      {
+        "text": "so people can follow.",
+        "role": "reason"
+      }
+    ],
+    "distractors": [
+      "it's perfect!",
+      "it's boring."
+    ]
+  },
+  "family_plan": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "So, dinner at 6,",
+        "role": "opener"
+      },
+      {
+        "text": "then dessert on the roof,",
+        "role": "detail"
+      },
+      {
+        "text": "and songs after that.",
+        "role": "time"
+      },
+      {
+        "text": "Does that work for everyone?",
+        "role": "check"
+      }
+    ],
+    "distractors": [
+      "Azula's plan is best.",
+      "fireworks now!"
+    ]
+  }
+}

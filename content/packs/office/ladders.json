@@ -228,5 +228,95 @@
         "considers_others"
       ]
     }
+  },
+  "raise_concern": {
+    "1": {
+      "text": "I think it is too early. Testing is not finished.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "I understand, but I think 1 March is too early. Testing isn't finished yet.",
+      "features": [
+        "shows_empathy",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "I see why that would help, but I'm a bit worried about testing. We're only halfway through.",
+      "features": [
+        "shows_empathy",
+        "hedge",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "I agree that launching early would help sales. My concern is testing: we're only halfway through, and bugs at launch could cost us more.",
+      "features": [
+        "positive_framing",
+        "precise_noun",
+        "explains_effect"
+      ]
+    }
+  },
+  "propose_plan": {
+    "1": {
+      "text": "Staff can use it on 1 March. Customers on 15 March.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Can staff use it first, on 1 March? Then customers on 15 March, after testing.",
+      "features": [
+        "direct_request",
+        "two_step_plan"
+      ]
+    },
+    "3": {
+      "text": "How about a soft launch for staff on 1 March, and the public launch on 15 March?",
+      "features": [
+        "offers_alternative",
+        "two_step_plan"
+      ]
+    },
+    "4": {
+      "text": "One option would be a soft launch for staff on 1 March, so we get early feedback, then the public launch on 15 March once testing is done.",
+      "features": [
+        "offers_alternative",
+        "purpose_clause",
+        "condition_clause"
+      ]
+    }
+  },
+  "summarise_actions": {
+    "1": {
+      "text": "Staff launch 1 March. Public launch 15 March.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "We decided: staff launch on 1 March, public launch on 15 March.",
+      "features": [
+        "check_opener"
+      ]
+    },
+    "3": {
+      "text": "Quick summary: soft launch for staff on 1 March, public launch on 15 March. Mr Lim asked you to update marketing.",
+      "features": [
+        "full_summary",
+        "adds_second_point"
+      ]
+    },
+    "4": {
+      "text": "Here's where we landed: a staff soft launch on 1 March, and the public launch on 15 March once testing's done. The action for you is to update marketing.",
+      "features": [
+        "natural_idiom",
+        "full_summary",
+        "adds_second_point"
+      ]
+    }
   }
 }

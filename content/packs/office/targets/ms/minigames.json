@@ -91,5 +91,39 @@
       "tengoklah nanti,",
       "datang tak?"
     ]
+  },
+  "meeting_proposal": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Saya faham kenapa itu membantu,",
+        "role": "opener"
+      },
+      {
+        "text": "tapi ujian belum siap.",
+        "role": "reason"
+      },
+      {
+        "text": "Boleh kita lancar",
+        "role": "request"
+      },
+      {
+        "text": "pada 15 Mac?",
+        "role": "time"
+      }
+    ],
+    "distractors": [
+      "itu mustahil,",
+      "tak boleh langsung"
+    ]
+  },
+  "meeting_words": {
+    "type": "vocab_quiz",
+    "words": [
+      "lancar",
+      "kebimbangan",
+      "pelancaran awal"
+    ],
+    "count": 3
   }
 }

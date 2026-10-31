@@ -235,5 +235,96 @@
         "considers_others"
       ]
     }
+  },
+  "raise_concern": {
+    "1": {
+      "text": "早すぎると思います。テストがまだ終わっていません。",
+      "features": [
+        "basic_statement",
+        "hedge"
+      ]
+    },
+    "2": {
+      "text": "お気持ちはわかりますが、3月1日は早すぎると思います。テストがまだ終わっていないんです。",
+      "features": [
+        "shows_empathy",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "早めるメリットはよくわかるのですが、テストが気になります。まだ半分しか終わっていないので。",
+      "features": [
+        "shows_empathy",
+        "open_ending",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "早くリリースすれば売上につながるというのは、おっしゃるとおりだと思います。ただ、懸念はテストです。まだ半分しか終わっておらず、リリース後に不具合が出ると、かえってコストがかかるかと。",
+      "features": [
+        "positive_framing",
+        "precise_noun",
+        "explains_effect"
+      ]
+    }
+  },
+  "propose_plan": {
+    "1": {
+      "text": "3月1日は社員だけで使います。お客様は3月15日です。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "3月1日に社員だけで先に使って、お客様には15日に出すのはどうですか。テストのあとで。",
+      "features": [
+        "offers_alternative",
+        "two_step_plan"
+      ]
+    },
+    "3": {
+      "text": "3月1日に社内向けに先行リリースして、一般公開は3月15日にするのはいかがでしょうか。",
+      "features": [
+        "offers_alternative",
+        "polite_form"
+      ]
+    },
+    "4": {
+      "text": "ひとつの案ですが、3月1日に社内向けに先行リリースして早めにフィードバックを集め、テストが終わってから3月15日に一般公開する、というのはいかがでしょうか。",
+      "features": [
+        "offers_alternative",
+        "purpose_clause",
+        "condition_clause"
+      ]
+    }
+  },
+  "summarise_actions": {
+    "1": {
+      "text": "社内は3月1日です。一般公開は3月15日です。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "社内向けは3月1日、一般公開は3月15日に決まりました。",
+      "features": [
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "簡単にまとめると、3月1日に社内で先行リリース、3月15日に一般公開です。林課長から、マーケティングへの連絡をお願いしたいとのことでした。",
+      "features": [
+        "full_summary",
+        "adds_second_point"
+      ]
+    },
+    "4": {
+      "text": "結論から申しますと、3月1日に社内向けの先行リリース、テスト完了後の3月15日に一般公開となりました。佐々木さんには、マーケティングへの共有をお願いしたいとのことです。",
+      "features": [
+        "humble_keigo",
+        "full_summary",
+        "adds_second_point"
+      ]
+    }
   }
 }

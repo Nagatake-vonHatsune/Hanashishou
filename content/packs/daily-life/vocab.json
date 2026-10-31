@@ -1497,5 +1497,343 @@
         "station"
       ]
     }
+  },
+  "declined": {
+    "band": 2,
+    "pos": "adjective",
+    "synonyms": [
+      "rejected"
+    ],
+    "antonyms": [
+      "approved"
+    ],
+    "collocations": [
+      "card declined",
+      "payment declined"
+    ],
+    "examples": {
+      "2": "My card was declined.",
+      "3": "My card was declined twice at the supermarket."
+    },
+    "gap": {
+      "sentence": "Sorry, your card was ___. Do you have another one?",
+      "distractors": [
+        "decided",
+        "delivered"
+      ]
+    },
+    "opposite": {
+      "sentence": "The payment was declined.",
+      "answer": "The payment was approved.",
+      "distractors": [
+        "The payment was rejected.",
+        "The payment was late."
+      ]
+    }
+  },
+  "hotline": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "helpline"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "bank hotline",
+      "call the hotline"
+    ],
+    "examples": {
+      "2": "I called the bank hotline.",
+      "3": "The hotline number is on the back of your card."
+    },
+    "gap": {
+      "sentence": "Call the ___ on the back of your card.",
+      "distractors": [
+        "hot line",
+        "hotdog"
+      ],
+      "answer": "hotline"
+    }
+  },
+  "PIN": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "enter your PIN",
+      "wrong PIN",
+      "PIN number"
+    ],
+    "examples": {
+      "1": "I forgot my PIN.",
+      "3": "Never tell anyone your PIN, even on the phone."
+    },
+    "gap": {
+      "sentence": "Please enter your ___ at the ATM.",
+      "distractors": [
+        "password book",
+        "pen"
+      ]
+    }
+  },
+  "unblock": {
+    "band": 2,
+    "pos": "verb",
+    "synonyms": [
+      "reactivate"
+    ],
+    "antonyms": [
+      "block"
+    ],
+    "collocations": [
+      "unblock a card",
+      "unblock it today"
+    ],
+    "examples": {
+      "2": "Can you unblock my card?",
+      "3": "Could you unblock it today, please?"
+    },
+    "gap": {
+      "sentence": "Could you ___ my card, please?",
+      "distractors": [
+        "unlock the door of",
+        "unpack"
+      ]
+    },
+    "opposite": {
+      "sentence": "Please unblock my card.",
+      "answer": "Please block my card.",
+      "distractors": [
+        "Please reactivate my card.",
+        "Please cancel my card."
+      ]
+    }
+  },
+  "scam": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "fraud",
+      "con"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "phone scam",
+      "a scam call"
+    ],
+    "examples": {
+      "2": "That call was a scam.",
+      "3": "Banks warn customers about phone scams every month."
+    },
+    "gap": {
+      "sentence": "Banks never ask for your PIN. That call is a ___.",
+      "distractors": [
+        "scan",
+        "scarf"
+      ]
+    }
+  },
+  "urgent": {
+    "band": 2,
+    "pos": "adjective",
+    "synonyms": [
+      "pressing"
+    ],
+    "antonyms": [
+      "not urgent"
+    ],
+    "collocations": [
+      "it's urgent",
+      "urgent call"
+    ],
+    "examples": {
+      "2": "It is urgent.",
+      "4": "Scammers often say it's urgent, so you don't have time to think."
+    },
+    "gap": {
+      "sentence": "Scammers often say it is ___, so you panic.",
+      "distractors": [
+        "urban",
+        "surgeon"
+      ]
+    }
+  },
+  "one-time code": {
+    "band": 4,
+    "pos": "noun",
+    "synonyms": [
+      "TAC",
+      "OTP"
+    ],
+    "antonyms": [],
+    "notes": {
+      "TAC": "common in Malaysia",
+      "OTP": "one-time password"
+    },
+    "collocations": [
+      "never share a one-time code"
+    ],
+    "examples": {
+      "3": "Never share a one-time code.",
+      "4": "I never share my PIN or one-time codes over the phone."
+    },
+    "gap": {
+      "sentence": "Never share your ___ with anyone, even the bank.",
+      "distractors": [
+        "phone case",
+        "zip code"
+      ]
+    }
+  },
+  "front desk": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [
+      "reception"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "at the front desk",
+      "call the front desk"
+    ],
+    "examples": {
+      "1": "Ask at the front desk.",
+      "3": "Call the front desk if you need anything."
+    },
+    "gap": {
+      "sentence": "Check in at the ___, please.",
+      "distractors": [
+        "front door",
+        "desk lamp"
+      ]
+    }
+  },
+  "booking": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "reservation"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "a booking under",
+      "make a booking"
+    ],
+    "examples": {
+      "2": "I have a booking under Tanaka.",
+      "3": "I made the booking online last week."
+    },
+    "gap": {
+      "sentence": "I have a ___ under the name Tanaka.",
+      "distractors": [
+        "booklet",
+        "bookshop"
+      ]
+    }
+  },
+  "reservation": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "booking"
+    ],
+    "antonyms": [
+      "cancellation"
+    ],
+    "collocations": [
+      "have a reservation",
+      "reservation for two nights"
+    ],
+    "examples": {
+      "3": "I have a reservation for two nights.",
+      "4": "I've got a reservation under Tanaka."
+    },
+    "gap": {
+      "sentence": "I have a ___ for two nights.",
+      "distractors": [
+        "reservoir",
+        "restoration"
+      ]
+    },
+    "nuance": {
+      "options": [
+        "reservation",
+        "booking",
+        "appointment"
+      ],
+      "situation": "At a five-star hotel front desk.",
+      "why": "\"Reservation\" sounds a little more formal; \"booking\" is fine anywhere. An \"appointment\" is with a doctor, dentist, etc."
+    }
+  },
+  "light sleeper": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [
+      "heavy sleeper"
+    ],
+    "collocations": [
+      "I'm a light sleeper"
+    ],
+    "examples": {
+      "3": "I'm a light sleeper.",
+      "4": "I'm a light sleeper, so a room away from the lift would be great."
+    },
+    "gap": {
+      "sentence": "I wake up easily. I'm a ___ sleeper.",
+      "distractors": [
+        "bright",
+        "little"
+      ],
+      "answer": "light"
+    }
+  },
+  "check out": {
+    "band": 2,
+    "pos": "phrasal verb",
+    "synonyms": [],
+    "antonyms": [
+      "check in"
+    ],
+    "collocations": [
+      "check out at 12",
+      "check out late"
+    ],
+    "examples": {
+      "2": "Can I check out at 1pm?",
+      "3": "We need to check out by noon."
+    },
+    "gap": {
+      "sentence": "Can I ___ out a little late?",
+      "distractors": [
+        "check up",
+        "look"
+      ],
+      "answer": "check"
+    }
+  },
+  "late check-out": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [
+      "early check-in"
+    ],
+    "collocations": [
+      "ask for a late check-out",
+      "late check-out at 1pm"
+    ],
+    "examples": {
+      "3": "Could I have a late check-out?",
+      "4": "I was wondering if a late check-out might be possible."
+    },
+    "gap": {
+      "sentence": "Would it be possible to have a ___, around 1pm?",
+      "distractors": [
+        "late check-in",
+        "late lunch"
+      ]
+    }
   }
 }

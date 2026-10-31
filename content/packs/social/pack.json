@@ -1,0 +1,118 @@
+{
+  "id": "social",
+  "order": 5,
+  "icon": "🎤",
+  "characters": {
+    "Aisyah": {
+      "name": "Aisyah (friend)",
+      "avatar": "🥾"
+    },
+    "Miku": {
+      "name": "Hatsune Miku",
+      "avatar": "🎤"
+    },
+    "Lighting crew": {
+      "name": "Lighting crew",
+      "avatar": "💡"
+    },
+    "Jinx": {
+      "name": "Jinx",
+      "avatar": "🎆"
+    },
+    "Guest": {
+      "name": "Party guest",
+      "avatar": "🥳"
+    },
+    "Azula": {
+      "name": "Azula",
+      "avatar": "🔥"
+    }
+  },
+  "chapters": [
+    {
+      "id": "friends",
+      "episodes": [
+        {
+          "id": "weekend_plans",
+          "story": "weekend_plans",
+          "minutes": 7,
+          "scenes": [
+            {
+              "id": "w1_invite",
+              "minutes": 4
+            },
+            {
+              "id": "w2_late",
+              "minutes": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-guests",
+      "episodes": [
+        {
+          "id": "miku_encore",
+          "story": "miku_encore",
+          "minutes": 8,
+          "scenes": [
+            {
+              "id": "k1_backstage",
+              "minutes": 5
+            },
+            {
+              "id": "k2_after_show",
+              "minutes": 3
+            }
+          ]
+        },
+        {
+          "id": "jinx_fireworks",
+          "story": "jinx_fireworks",
+          "minutes": 7,
+          "scenes": [
+            {
+              "id": "j1_the_box",
+              "minutes": 4
+            },
+            {
+              "id": "j2_showtime",
+              "minutes": 3
+            }
+          ]
+        },
+        {
+          "id": "azula_speech",
+          "story": "azula_speech",
+          "minutes": 8,
+          "scenes": [
+            {
+              "id": "a1_rehearsal",
+              "minutes": 5
+            },
+            {
+              "id": "a2_the_day",
+              "minutes": 3
+            }
+          ]
+        },
+        {
+          "id": "family_dinner",
+          "story": "family_dinner",
+          "minutes": 9,
+          "scenes": [
+            {
+              "id": "f1_planning",
+              "minutes": 5
+            },
+            {
+              "id": "f2_sunday",
+              "minutes": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

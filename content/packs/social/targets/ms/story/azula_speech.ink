@@ -1,0 +1,85 @@
+// Hanashishou 話匠 — Social Life / Special guests / Azula: Ucapan (Malay version)
+
+VAR band = 2
+VAR rel_azula = 0
+
+=== a1_rehearsal ===
+Azula akan beri ucapan di sebuah forum kepimpinan esok, dan dia minta anda tengok latihannya. Ucapan itu hebat, tapi dia cakap sangat laju dan tak pernah diam sekejap. Teka: apa maklum balas yang terbaik? #predict: feedback_style #explain: about_azula
+* [Cakap apa yang bagus, kemudian cadang satu perubahan, dengan sebab. #correct]
+* [Cakap ucapan itu sempurna, supaya dia tak kecewa.]
+* [Sebut semua masalah.]
+-
+Azula: Jadi? Cakap dengan tepat. Aku tak ada masa untuk pujian yang kabur. #vocab: tepat
+* {band <= 2} [Ucapan itu bagus. Tolong cakap perlahan sikit. #tone: neutral #lvl: 1 #ladder: give_feedback #speak]
+* {band <= 3} [Idea awak hebat. Tapi saya rasa awak cakap laju sikit. #tone: warm #lvl: 2 #ladder: give_feedback #speak]
+  ~ rel_azula += 1
+* {band >= 3} [Struktur ucapan awak sangat baik, dan pembukaannya kuat. Satu perkara: awak bercakap agak laju, jadi kalau lebih perlahan, orang lebih mudah mengikut. #tone: warm #lvl: 3 #ladder: give_feedback #speak #vocab: struktur]
+  ~ rel_azula += 1
+* {band == 4} [Hujah awak yang paling kuat pernah saya dengar, terutamanya pembukaannya. Jika boleh saya beri satu cadangan, perlahankan sedikit dan berhenti seketika selepas isi penting, supaya pendengar sempat menghadamnya. #tone: warm #lvl: 4 #ladder: give_feedback #speak #vocab: menghadam]
+  ~ rel_azula += 1
+* [Sempurna! #tone: neutral #lvl: 1]
+  Azula: Tiada apa yang sempurna. Kau cuma mengampu. Cuba lagi, betul-betul. #explain: empty_praise
+  Anda fikir semula, dan cakap dia cakap terlalu laju.
+-
+-> pushback_loop
+
+= pushback_loop
+{stopping:
+- Azula: Perlahan? Laju menunjukkan keyakinan. Kenapa aku perlu perlahan? #loop: pushback #stretch
+- Azula: Hmm. Beri aku sebab yang boleh aku guna. #loop: pushback #stretch
+}
+* [Awak betul. Maaf. #tone: neutral #lvl: 1]
+  Azula: Jadi kau tak ada sebab langsung? Mengecewakan. #explain: hold_your_point
+  -> pushback_loop
+* [Sebab saya kata begitu. #tone: blunt #lvl: 1]
+  ~ rel_azula -= 1
+  Azula: Itu bukan sebab. Fikir lagi. #explain: hold_your_point
+  -> pushback_loop
++ {band == 1} [Orang perlu masa untuk faham. #tone: neutral #lvl: 1 #ladder: hold_point #speak]
+  -> accepted
++ {band <= 2} [Saya faham. Tapi orang perlu masa untuk ikut idea awak. #tone: warm #lvl: 2 #ladder: hold_point #speak]
+  ~ rel_azula += 1
+  -> accepted
++ {band >= 2} [Laju memang nampak yakin. Tapi kalau orang terlepas isi terbaik awak, mereka tak boleh bersetuju dengannya. #tone: warm #lvl: 3 #ladder: hold_point #speak]
+  ~ rel_azula += 1
+  -> accepted
++ {band >= 3} [Saya faham maksud awak; keyakinan memang penting. Tetapi idea terkuat awak hanya sampai jika pendengar dapat mengikutinya, dan jeda yang tenang juga menampakkan keyakinan. #tone: warm #lvl: 4 #ladder: hold_point #speak #vocab: jeda]
+  ~ rel_azula += 1
+  -> accepted
+
+= accepted
+Azula: ...Baiklah. Berhenti sekejap. Aku cuba. Esok pukul 10 pagi, di dewan utama. Kau mesti datang. #note: speech=10 pagi #note: hall=dewan utama
+Latih cara beri maklum balas. Susun frasa ikut urutan yang betul. #game: phrase_fit:azula_feedback
+Anda puji sesuatu yang khusus, cadang satu perubahan, beri sebab, dan pegang pendapat anda dengan sopan. #pattern: feedback #framework: praise_suggest_reason
+-> DONE
+
+=== a2_the_day ===
+Pagi esoknya. Anda dalam tren.
+-> time_check
+
+= time_check
+Ucapan Azula mula pukul berapa? #recall: speech
+* [11 pagi]
+  Anda semak nota. Lebih awal daripada itu. #explain: check_notes
+  -> time_check
+* [9 pagi]
+  Anda semak nota. Lebih lewat daripada itu. #explain: check_notes
+  -> time_check
++ [10 pagi #correct]
+  Betul: pukul 10 pagi. Anda sampai lima minit awal.
+  -> after_speech
+
+= after_speech
+Azula mula cakap. Lepas isi utamanya, dia diam sekejap. Dewan jadi senyap, kemudian semua orang tepuk tangan. Selepas itu, dia cari anda.
+Azula: Aku berhenti sekejap. Dua kali. ...Berjaya. Jangan bangga sangat.
+* {band <= 2} [Syabas, Azula. #tone: warm #lvl: 1 #ladder: praise_specific #speak]
+* {band <= 3} [Ucapan yang hebat! Bila awak diam sekejap, memang bagus. #tone: warm #lvl: 2 #ladder: praise_specific #speak]
+  ~ rel_azula += 1
+* {band >= 3} [Sangat cemerlang. Jeda selepas isi utama awak sangat berkesan. #tone: warm #lvl: 3 #ladder: praise_specific #speak]
+  ~ rel_azula += 1
+* {band == 4} [Sungguh mengagumkan. Jeda selepas isi utama membuatkan mesejnya sampai; seluruh dewan bersama awak. #tone: warm #lvl: 4 #ladder: praise_specific #speak]
+  ~ rel_azula += 1
+-
+{rel_azula >= 2: Azula: ...Terima kasih. Sungguh. Nasihat kau berguna. Aku jarang cakap begini, jadi ingat.|Azula: Hmm. Terima kasih.}
+Anda puji satu perkara yang khusus, jadi dia tahu pujian itu ikhlas. #pattern: feedback #framework: praise_suggest_reason
+-> DONE

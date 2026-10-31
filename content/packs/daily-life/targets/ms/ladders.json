@@ -325,5 +325,185 @@
         "affixed_verbs"
       ]
     }
+  },
+  "report_card": {
+    "1": {
+      "text": "Kad saya tak boleh guna.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Helo, kad debit saya tak boleh guna. Tadi kedai tolak kad saya.",
+      "features": [
+        "polite_opener",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "Hai, kad debit saya ditolak dua kali di pasar raya tadi. Boleh tolong semak apa masalahnya?",
+      "features": [
+        "precise_detail",
+        "polite_request",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Hai, kad debit saya ditolak dua kali di sebuah pasar raya kira-kira sepuluh minit lalu, dan saya tidak pasti sebabnya. Bolehkah tolong semak sama ada kad saya disekat?",
+      "features": [
+        "time_estimate",
+        "hedge",
+        "passive_di"
+      ]
+    }
+  },
+  "choose_fix": {
+    "1": {
+      "text": "Tolong buka sekatan kad ini.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Boleh buka sekatan? Saya perlu guna hari ini.",
+      "features": [
+        "direct_request",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "Boleh tolong buka sekatan hari ini? Kad itu masih ada dengan saya, dan saya sudah ingat PIN yang betul.",
+      "features": [
+        "polite_request",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "Kalau boleh, saya lebih suka sekatan dibuka daripada mendapat kad baharu. Kad itu masih ada pada saya, dan saya sudah menyemak PIN.",
+      "features": [
+        "conditional_softener",
+        "offers_options",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "refuse_scam": {
+    "1": {
+      "text": "Tak. Saya telefon bank sendiri.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Maaf, saya tak boleh beri PIN. Saya akan telefon bank sendiri.",
+      "features": [
+        "apology_opener",
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "Saya tidak selesa memberi PIN melalui telefon. Saya akan telefon nombor pada kad saya.",
+      "features": [
+        "gives_reason",
+        "offers_alternative",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Maaf, saya tidak pernah berkongsi PIN atau kod TAC melalui telefon. Saya akan menghubungi bank terus, melalui nombor yang tertera pada kad saya.",
+      "features": [
+        "softened_refusal",
+        "precise_detail",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "check_in": {
+    "1": {
+      "text": "Ya. Nama saya Kenji Tanaka.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Ya, saya ada tempahan atas nama Tanaka.",
+      "features": [
+        "natural_idiom"
+      ]
+    },
+    "3": {
+      "text": "Ya, saya ada tempahan untuk dua malam, atas nama Kenji Tanaka.",
+      "features": [
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "Selamat malam. Ya, saya telah membuat tempahan atas nama Tanaka untuk dua malam. Saya menempah dalam talian minggu lepas.",
+      "features": [
+        "polite_opener",
+        "adds_detail",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "ask_room": {
+    "1": {
+      "text": "Boleh saya dapat bilik yang senyap?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Maaf, ada bilik yang lebih senyap? Saya cepat bangun kalau bising.",
+      "features": [
+        "apology_opener",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "Kalau boleh, boleh saya dapat bilik yang jauh dari lif? Saya mudah terjaga.",
+      "features": [
+        "conditional_softener",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "Bolehkah saya mendapat bilik yang lebih jauh dari lif, mungkin di tingkat yang lebih tinggi? Saya mudah terjaga. Kalau tidak boleh, tidak mengapa.",
+      "features": [
+        "possibility_question",
+        "considers_other_side",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "late_checkout": {
+    "1": {
+      "text": "Boleh saya daftar keluar pukul 1 petang?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Helo, ini bilik 1208. Boleh saya daftar keluar lambat sikit, pukul 1 petang?",
+      "features": [
+        "polite_opener",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "Hai, ini bilik 1208. Bolehkah saya daftar keluar lewat, sekitar pukul 1 petang? Bas saya pukul 3.",
+      "features": [
+        "possibility_question",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "Hai, saya Encik Tanaka dari bilik 1208. Saya ingin bertanya sama ada daftar keluar lewat dibenarkan, katakan pukul 1 petang? Bas saya hanya bertolak pukul 3.",
+      "features": [
+        "formal_request",
+        "passive_di",
+        "gives_reason"
+      ]
+    }
   }
 }
