@@ -678,5 +678,100 @@
         "natural_idiom"
       ]
     }
+  },
+  "give_feedback": {
+    "1": {
+      "text": "Sure! The data is very good. But there is a lot of text.",
+      "features": [
+        "specific_praise",
+        "contrast"
+      ]
+    },
+    "2": {
+      "text": "Sure! Your data is really good. Maybe use less text on each slide?",
+      "features": [
+        "specific_praise",
+        "softer_modal"
+      ]
+    },
+    "3": {
+      "text": "Of course. The data's really strong. I'd suggest cutting the text down, so the client focuses on your numbers.",
+      "features": [
+        "specific_praise",
+        "phrasal_verb",
+        "purpose_clause"
+      ]
+    },
+    "4": {
+      "text": "Happy to. The analysis is genuinely strong; I'd just trim the text so your numbers do the talking.",
+      "features": [
+        "specific_praise",
+        "natural_idiom",
+        "purpose_clause"
+      ]
+    }
+  },
+  "reassure_junior": {
+    "1": {
+      "text": "No, it is good! Just put one idea on each slide.",
+      "features": [
+        "reassurance",
+        "direct_request"
+      ]
+    },
+    "2": {
+      "text": "No, not at all! It's good. Just put one main idea on each slide.",
+      "features": [
+        "reassurance",
+        "specific_praise"
+      ]
+    },
+    "3": {
+      "text": "Not at all, the hard part is done! It's just one tweak: one main point per slide, and the details in your notes.",
+      "features": [
+        "reassurance",
+        "natural_idiom",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "Not at all; the hard part's done. It's one tweak: one key message per slide, with the detail in the speaker notes. It'll take you twenty minutes.",
+      "features": [
+        "reassurance",
+        "natural_idiom",
+        "time_estimate"
+      ]
+    }
+  },
+  "praise_result": {
+    "1": {
+      "text": "This is much better! The numbers are clear now.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "This is so much better! The numbers really stand out now.",
+      "features": [
+        "intensifier",
+        "specific_praise"
+      ]
+    },
+    "3": {
+      "text": "This is a big improvement. The numbers really stand out, and the headings tell the story on their own.",
+      "features": [
+        "specific_praise",
+        "phrasal_verb",
+        "adds_second_point"
+      ]
+    },
+    "4": {
+      "text": "That's a huge improvement; the numbers leap off the page, and you could follow the story from the headings alone.",
+      "features": [
+        "specific_praise",
+        "natural_idiom",
+        "adds_second_point"
+      ]
+    }
   }
 }

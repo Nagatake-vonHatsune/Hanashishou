@@ -873,6 +873,16 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `note.safe.why` | The dish with no peanuts. You will need to check what arrives. | ピーナッツが入っていない料理です。出てきた料理を確かめるときに必要です。 | The dish without peanuts. You need it to check what comes out. | Hidangan tanpa kacang. Anda perlu semak apa yang sampai nanti. |
 | `explain.allergy_firm` | With a real allergy, "just a little" or "pick them out" is not safe. Be friendly but firm: say how serious it is, choose a safe dish, and ask them to tell the kitchen. You don't need to apologise for your health. | 本当のアレルギーなら、「少しだけ」や「よければ大丈夫」は安全ではありません。感じよく、でもはっきりと。どのくらい重いかを伝え、安全な料理を選び、厨房にも伝えてもらいましょう。自分の体のことで謝る必要はありません。 | With a real allergy, "just a little" or "pick them out" is not safe. Be pleasant but clear: say how serious it is, choose a safe dish, and have them tell the kitchen too. You do not need to apologise for your own body. | Dengan alahan sebenar, "sikit saja" atau "asingkan saja" tidak selamat. Mesra tapi tegas: cakap betapa serius, pilih hidangan yang selamat, dan minta mereka beritahu dapur. Anda tak perlu minta maaf tentang kesihatan anda. |
 | `game.allergy_new_front.hint` | Could you + verb + a new one + without + thing? | Could you + 動詞 + a new one + without + もの? | Could you + verb + a new one + without + thing? | Could you + kata kerja + a new one + without + benda? |
+| `vocab.stuck in traffic.meaning` | Unable to move because the roads are full. | 渋滞に巻き込まれて。 | Caught in a traffic jam. | Tersekat dalam kesesakan. |
+| `vocab.departure.meaning` | The time a bus, train or plane leaves. | 出発（便）。 | Departure. | Perjalanan yang bertolak; masa berlepas. |
+| `episode.missed_bus.title` | The missed bus | 乗り遅れた高速バス | The highway bus I missed | Terlepas bas |
+| `episode.missed_bus.blurb` | Traffic made you miss the express bus. Explain in one line, don't fight the no-refund rule, ask to change to the next bus, then check the time and platform. | 渋滞で高速バスに乗り遅れてしまいました。事情は一言で伝え、払い戻しできない規則とは争わずに次の便への変更を頼み、時間と乗り場を確認しましょう。 | Because of traffic you missed the highway bus. Explain the situation in a word, do not fight the no-refund rule but ask to change to the next bus, and check the time and boarding place. | Kesesakan buat anda terlepas bas ekspres. Terangkan dalam satu ayat, jangan lawan peraturan tiada bayaran balik, minta tukar ke bas seterusnya, kemudian semak masa dan platform. |
+| `scene.mb1_the_counter.title` | At the counter | 窓口で | At the counter | Di kaunter |
+| `scene.mb2_the_platform.title` | The platform | 乗り場 | Boarding place | Platform |
+| `note.next` | Next bus | 次の便 | Next service | Bas seterusnya |
+| `note.next.why` | Your new departure time. Don't miss this one! | 新しい出発時刻です。今度は乗り遅れないように！ | The new departure time. Do not miss it this time! | Masa bertolak baharu anda. Jangan terlepas lagi! |
+| `explain.change_not_refund` | When a rule says no, arguing rarely helps. Accept it in a word ("That's fair"), then ask for something the staff can do, such as changing your ticket, even with a fee. They are much more likely to help. | 規則で「できない」と言われたら、言い争ってもまず変わりません。一言で受け入れて（「そうですよね」）、係の人にできること、たとえば手数料を払っての変更などを頼みましょう。そのほうが、ずっと助けてもらいやすくなります。 | When told "we can't" by the rules, arguing rarely changes anything. Accept it in a word ("I see"), then ask for something the staff can do, such as changing for a fee. You are far more likely to get help. | Bila peraturan kata tidak, bertekak jarang membantu. Terima dalam satu perkataan ("Adil"), kemudian minta sesuatu yang staf boleh buat, seperti tukar tiket, walaupun ada caj. Mereka lebih mungkin membantu. |
+| `game.platform_front.hint` | Which + place + does it + verb + from? | Which + 場所 + does it + 動詞 + from? | Which + place + does it + verb + from? | Which + tempat + does it + kata kerja + from? |
 
 ## health
 
@@ -976,6 +986,17 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `scene.ph2_reading_back.title` | Reading it back | 飲み方の確認 | Checking how to take it | Ulang semula |
 | `explain.drowsy_medicine` | Some cold and allergy medicines (especially antihistamines) can make you drowsy. If you drive or operate machines, say so and ask for a non-drowsy option. Saying "OK" just to be polite can be dangerous here. | かぜ薬やアレルギーの薬（特に抗ヒスタミン薬）の中には、眠くなるものがあります。運転や機械の操作をするなら、それを伝えて、眠くなりにくい薬を頼みましょう。ここで気をつかって「大丈夫です」と言うのは危険です。 | Some cold and allergy medicines (especially antihistamines) make you sleepy. If you drive or operate machines, say so and ask for a medicine less likely to make you sleepy. Saying "it's fine" here out of politeness is dangerous. | Sesetengah ubat selesema dan alahan (terutamanya antihistamin) boleh buat anda mengantuk. Jika anda memandu atau kendalikan mesin, beritahu dan minta pilihan yang tidak menyebabkan mengantuk. Cakap "okey" sekadar sopan boleh jadi bahaya di sini. |
 | `game.pharmacy_write_front.hint` | Could you + verb + it + on + thing, please? | Could you + 動詞 + it + on + もの, please? | Could you + verb + it + on + thing, please? | Could you + kata kerja + it + on + benda, please? |
+| `vocab.fast.meaning` | To not eat (or drink) for a time, e.g. before a test. | 絶食する、食事を断つ。 | To fast; to go without eating. | Berpuasa. |
+| `vocab.own up.meaning` | To admit you did something wrong. | （自分の失敗を）認める、白状する。 | To admit (a mistake). | Mengaku (kesalahan). |
+| `vocab.borderline.meaning` | Very close to the limit between normal and not normal. | 境界の、ぎりぎりの。 | Borderline; right at the limit. | Di sempadan; hampir melepasi had. |
+| `episode.blood_test.title` | The blood test | 健康診断の採血 | Blood test at the health check | Ujian darah |
+| `episode.blood_test.blurb` | You were meant to fast before your blood test, but you had a sweet coffee. Tell the nurse the truth, rebook, then ask the right questions when the results come back. | 採血の前は食事を控えるはずだったのに、甘いコーヒーを飲んでしまいました。看護師に正直に伝えて予約を取り直し、結果が出たら大事な質問をしましょう。 | You were supposed to not eat before the blood test, but you drank a sweet coffee. Tell the nurse honestly, rebook, and ask the important questions when the results come out. | Anda sepatutnya berpuasa sebelum ujian darah, tapi anda minum kopi manis. Beritahu jururawat perkara sebenar, tempah semula, kemudian tanya soalan yang betul bila keputusan keluar. |
+| `scene.bt1_the_fast.title` | The fast | 絶食 | Fasting | Puasa |
+| `scene.bt2_the_results.title` | The results | 結果 | Results | Keputusan |
+| `note.fast` | Fasting time | 食事をしない時間 | Time without eating | Masa puasa |
+| `note.fast.why` | How long before the test you must not eat or drink (except water). | 検査の何時間前から、水以外を口にしてはいけないかです。 | How many hours before the test you must not take anything but water. | Berapa lama sebelum ujian anda tak boleh makan atau minum (kecuali air). |
+| `explain.be_honest_with_staff` | Saying "yes" to look good can give you wrong results, the wrong medicine or a wasted trip. Staff ask because it matters. A short, honest answer ("Sorry, I had a coffee") and a question ("Is that a problem?") is all you need. | よく見せようとして「はい」と言うと、結果がまちがったり、合わない薬が出たり、むだ足になったりします。スタッフが聞くのは、それが大事だからです。短く正直に答えて（「すみません、コーヒーを飲みました」）、一つ質問する（「問題ありますか」）だけでじゅうぶんです。 | Saying "yes" to look good can lead to wrong results, the wrong medicine or a wasted trip. Staff ask because it matters. A short honest answer ("Sorry, I drank coffee") and one question ("Is that a problem?") is enough. | Kata "ya" supaya nampak baik boleh beri keputusan yang salah, ubat yang salah atau perjalanan yang sia-sia. Staf tanya kerana ia penting. Jawapan pendek dan jujur ("Maaf, saya minum kopi") dan satu soalan ("Itu masalah ke?") sudah cukup. |
+| `game.results_email_front.hint` | Could you + verb + the report + to me? | Could you + 動詞 + the report + to me? | Could you + verb + the report + to me? | Could you + kata kerja + the report + to me? |
 
 ## home-condo
 
@@ -1275,6 +1296,17 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `note.next.why` | The date you have promised. Someone will check it with you. | 約束した日です。だれかに確認されます。 | The date you promised. Someone will check it with you. | Tarikh yang anda janji. Seseorang akan semak dengan anda. |
 | `explain.done_now_next` | A good stand-up update has three parts: what is done, what you are doing now, and what is next (with a date). Keep it to a minute. "It's fine" tells your manager nothing. | よい朝会の報告は三つの部分からできています。終わったこと、今していること、次にすること（日付つき）。1分以内にまとめましょう。「大丈夫です」だけでは、上司には何もわかりません。日本の会議では、「〜の見込みです」「予定どおり」などの言い方がよく使われます。 | A good morning-meeting report has three parts: what is done, what you are doing now, what is next (with a date). Keep it within a minute. "It's fine" alone tells the boss nothing. In Japanese meetings, phrases such as "見込みです" and "予定どおり" are common. | Laporan mesyuarat ringkas yang baik ada tiga bahagian: apa yang sudah siap, apa yang anda buat sekarang, dan apa seterusnya (dengan tarikh). Hadkan kepada satu minit. "Okey" tidak beri apa-apa maklumat kepada pengurus. |
 | `game.followup_email.hint` | Opener, the fact, the date, the offer. | 書き出し、事実、日付、申し出。 | Opening, fact, date, offer. | Pembuka, fakta, tarikh, tawaran. |
+| `vocab.cut down.meaning` | To make smaller or shorter; to reduce. | 減らす、削る。 | To reduce; to cut down. | Kurangkan; ringkaskan. |
+| `vocab.tweak.meaning` | A small change to improve something. | ちょっとした手直し、微調整。 | A small adjustment. | Ubah suai kecil. |
+| `vocab.stand out.meaning` | To be easy to see or notice. | 目立つ、目に入る。 | To stand out. | Menonjol. |
+| `episode.feedback_junior.title` | Feedback on the slides | 後輩の資料にアドバイス | Advice on a junior's slides | Maklum balas tentang slaid |
+| `episode.feedback_junior.blurb` | Farah, the new joiner, asks you to check her first slide deck. Praise what is good, suggest one change with a reason, and keep her confidence up. If you welcomed her on day one, she remembers. | 新人の小川さんが、初めて作った資料を見てほしいと言ってきます。いいところをほめ、理由をそえて変える点を一つ提案し、自信をなくさないようにしましょう。初日に歓迎していれば、覚えていてくれます。 | The new hire asks you to look at the first materials she made. Praise the good points, suggest one change with a reason, and do not let her lose confidence. If you welcomed her on the first day, she remembers. | Farah, pekerja baharu, minta anda semak slaid pertamanya. Puji yang baik, cadangkan satu perubahan dengan sebab, dan jaga keyakinannya. Jika anda sambut dia pada hari pertama, dia ingat. |
+| `scene.fb1_the_slides.title` | The slides | 資料 | The materials | Slaid |
+| `scene.fb2_the_new_version.title` | The new version | 直した資料 | The revised materials | Versi baharu |
+| `note.meeting` | Client meeting | 打ち合わせの日時 | Date and time of the meeting | Mesyuarat pelanggan |
+| `note.meeting.why` | When she presents. Is there time to show the manager first? | 小川さんが発表する日時です。その前に上司に見せる時間はあるでしょうか。 | When she presents. Is there time to show the boss before that? | Bila dia membentang. Sempat tak tunjuk kepada pengurus dulu? |
+| `explain.feedback_sandwich` | Good feedback for a junior: start with something real you liked, suggest one specific change, give the reason, and say how small the job is. "Too much text" alone sounds like "this is bad". | 後輩へのよいフィードバックは、まず本当によかった点を伝え、具体的な変更を一つ提案し、理由を言い、それがどのくらい小さな作業かを伝えることです。「文字が多すぎ」だけだと、「これはだめ」と聞こえてしまいます。 | Good feedback to a junior: first say what was genuinely good, propose one specific change, give the reason, and say how small the task is. Only "too much text" sounds like "this is no good". | Maklum balas yang baik untuk junior: mula dengan sesuatu yang anda benar-benar suka, cadangkan satu perubahan yang khusus, beri sebab, dan cakap betapa kecil kerjanya. "Teks banyak sangat" sahaja bunyi macam "ini teruk". |
+| `game.show_lim_front.hint` | You should + verb + it + to + person! | You should + 動詞 + it + to + 人! | You should + verb + it + to + person! | You should + kata kerja + it + to + orang! |
 
 ## social
 
@@ -1561,6 +1593,18 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `explain.pin_down_a_date` | "Later" and "soon" are not dates. Thank the person, then ask for a specific day, with a short reason if you have one ("my rent is due"). It is easier to keep a promise with a date. | 「今度」や「近いうちに」は日にちではありません。お礼を言ってから、具体的な日を聞きましょう。理由があれば短くそえて（「家賃があるから」）。日にちがあるほうが、約束は守りやすくなります。 | "Next time" and "soon" are not dates. Say thanks, then ask for a specific day, adding a short reason if you have one ("because of rent"). Promises are easier to keep with a date. | "Nanti" dan "tak lama lagi" bukan tarikh. Ucap terima kasih, kemudian minta hari yang tepat, dengan sebab ringkas jika ada ("sewa rumah perlu dibayar"). Janji lebih mudah ditepati jika ada tarikh. |
 | `game.duitnow_front.hint` | You can + verb + it + to + my + thing. | You can + 動詞 + it + to + my + もの. | You can + verb + it + to + my + thing. | You can + kata kerja + it + to + my + benda. |
 | `explain.msian_duitnow` | DuitNow is Malaysia's instant transfer system: you can send money to a phone number or IC number instead of a bank account number. | DuitNowはマレーシアの即時送金サービスです。銀行の口座番号の代わりに、電話番号やIC番号に送金できます。 | DuitNow is Malaysia's instant transfer service. Instead of a bank account number, you can send money to a phone number or IC number. | DuitNow ialah sistem pindahan segera Malaysia: anda boleh hantar wang ke nombor telefon atau nombor IC, bukan nombor akaun bank. |
+| `vocab.wouldn't miss it.meaning` | "I will definitely come" (warm). | 「絶対に行くよ」（温かい言い方）。 | "I will definitely come" (warm). | "Saya takkan lepaskan peluang ini" (mesra). |
+| `vocab.make a point of.meaning` | To make sure you do something, on purpose. | 必ず〜するようにする。 | To make sure to do (on purpose). | Pastikan (melakukan sesuatu) dengan sengaja. |
+| `vocab.go way back.meaning` | To have known each other for a long time. | 古い付き合いである。 | To go back a long way (old friends). | Sudah lama kenal. |
+| `episode.wedding_invite.title` | The wedding invitation | 結婚式の招待 | Wedding invitation | Jemputan kahwin |
+| `episode.wedding_invite.blurb` | Your friend is getting married, and you can only come to the dinner. Say yes with a clear condition, hold kindly when she pushes, then make small talk with a stranger at your table. | 友だちが結婚します。でも、あなたが行けるのは夜の会だけ。条件をはっきり伝えて「行く」と言い、押されてもやさしく断り、当日はとなりの席の知らない人と雑談しましょう。 | Your friend is getting married, but you can only go to the evening party. Say "I'll come" with a clear condition, decline kindly even when pressed, and on the day chat with the stranger beside you. | Kawan anda akan berkahwin, dan anda cuma boleh datang ke makan malam. Kata ya dengan syarat yang jelas, kekal dengan baik bila dia mendesak, kemudian bersembang dengan orang yang tak dikenali di meja anda. |
+| `scene.wi1_the_rsvp.title` | The RSVP | 出欠の返事 | Replying yes or no | Jawapan jemputan |
+| `scene.wi2_the_table.title` | At the table | テーブルで | At the table | Di meja |
+| `note.wedding_dinner` | When you can come | 行ける時間 | When you can go | Masa anda boleh datang |
+| `note.wedding_dinner.why` | The part of the day you can make. Someone will ask! | あなたが行ける時間帯です。だれかに聞かれます！ | The part of the day you can attend. Someone will ask! | Bahagian majlis yang anda sempat hadir. Seseorang akan tanya! |
+| `explain.yes_with_condition_tip` | When you can only do part of something, lead with the yes, then the condition: "I'd love to, but I can only come to the dinner." If they push, stay kind and clear. "Maybe" leaves them waiting. | 一部だけ参加できるときは、まず「行きたい」と伝えてから条件を言いましょう。「ぜひ行きたい。でも、二次会だけになるんだけど」。押されても、やさしく、はっきりと。「たぶん」だと、相手は待ち続けてしまいます。 | When you can only take part in some of it, first say "I want to go", then the condition: "I'd love to, but only the after-party." Even when pressed, be kind and clear. With "maybe", the other person keeps waiting. | Bila anda cuma boleh buat sebahagian, mula dengan ya, kemudian syaratnya: "Saya nak sangat, tapi saya cuma boleh datang makan malam." Jika didesak, kekal baik dan jelas. "Mungkin" buat mereka terus menunggu. |
+| `game.wedding_lovely_front.hint` | Yes, + it's + adjective, + and + detail! | Yes, + it's + 形容詞, + and + 詳しいこと! | Yes, + it's + adjective, + and + detail! | Yes, + it's + kata sifat, + and + butiran! |
+| `explain.msian_wedding` | Malaysian weddings are often big and open: a Malay wedding may have the akad nikah (the marriage ceremony) in the morning and a reception (kenduri) where hundreds of guests come and go. Chinese and Indian weddings often have a dinner banquet. Coming only to the reception or dinner is common, and guests often give money in an envelope. | マレーシアの結婚式は、大きくて開かれたものが多いです。マレー系の結婚式では、朝にアカド・ニカ（結婚の儀式）があり、そのあと何百人もの客が出入りする披露宴（クンドゥリ）があることもあります。中華系やインド系では、夜の宴会がよくあります。披露宴や夕食だけに出るのはふつうで、お祝いはお金を封筒に入れて渡すことが多いです。 | Malaysian weddings are often large and open. At a Malay wedding there may be the akad nikah (marriage ceremony) in the morning and then a reception (kenduri) where hundreds of guests come and go. Chinese and Indian weddings often have an evening banquet. Attending only the reception or dinner is normal, and gifts are often money in an envelope. | Majlis perkahwinan di Malaysia selalunya besar dan terbuka: perkahwinan Melayu mungkin ada akad nikah pada waktu pagi dan kenduri, di mana ratusan tetamu datang dan pergi. Perkahwinan Cina dan India selalunya ada jamuan makan malam. Datang ke kenduri atau makan malam sahaja adalah biasa, dan tetamu selalunya beri wang dalam sampul. |
 
 ## tutorial
 
@@ -1687,7 +1731,7 @@ Framework examples (in Japanese):
 
 ## ja: daily-life
 
-Stories: `content/packs/daily-life/targets/ja/story/card_blocked.ink`, `content/packs/daily-life/targets/ja/story/food_allergy.ink`, `content/packs/daily-life/targets/ja/story/grab_pickup.ink`, `content/packs/daily-life/targets/ja/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ja/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ja/story/lost_wallet.ink`, `content/packs/daily-life/targets/ja/story/mamak_order.ink`, `content/packs/daily-life/targets/ja/story/phone_plan.ink`, `content/packs/daily-life/targets/ja/story/post_parcel.ink`, `content/packs/daily-life/targets/ja/story/return_item.ink`
+Stories: `content/packs/daily-life/targets/ja/story/card_blocked.ink`, `content/packs/daily-life/targets/ja/story/food_allergy.ink`, `content/packs/daily-life/targets/ja/story/grab_pickup.ink`, `content/packs/daily-life/targets/ja/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ja/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ja/story/lost_wallet.ink`, `content/packs/daily-life/targets/ja/story/mamak_order.ink`, `content/packs/daily-life/targets/ja/story/missed_bus.ink`, `content/packs/daily-life/targets/ja/story/phone_plan.ink`, `content/packs/daily-life/targets/ja/story/post_parcel.ink`, `content/packs/daily-life/targets/ja/story/return_item.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -1907,6 +1951,17 @@ Stories: `content/packs/daily-life/targets/ja/story/card_blocked.ink`, `content/
 | `note.safe.why` | The dish with no peanuts. You will need to check what arrives. | Hidangan tanpa kacang. Anda perlu semak apa yang sampai nanti. |
 | `explain.allergy_firm` | With a real allergy, "just a little" or "pick them out" is not safe. Be friendly but firm: say how serious it is, choose a safe dish, and ask them to tell the kitchen. You don't need to apologise for your health. | Dengan alahan sebenar, "sikit saja" atau "asingkan saja" tidak selamat. Mesra tapi tegas: cakap betapa serius, pilih hidangan yang selamat, dan minta mereka beritahu dapur. Anda tak perlu minta maaf tentang kesihatan anda. |
 | `game.allergy_new_front.hint` | Thing + なしで + 作り直して + いただけますか (could you remake it without ...?) | Benda + なしで + 作り直して + いただけますか (boleh buat semula tanpa ...?) |
+| `vocab.乗り遅れる.meaning` | To miss (a bus, train). | Terlepas (bas, tren). |
+| `vocab.渋滞.meaning` | Traffic jam. | Kesesakan jalan raya. |
+| `vocab.振り替える.meaning` | To transfer (a ticket) to another time. | Pindahkan (tiket) ke masa lain. |
+| `episode.missed_bus.title` | The missed bus | Terlepas bas |
+| `episode.missed_bus.blurb` | Traffic made you miss the express bus. Explain in one line, don't fight the no-refund rule, ask to change to the next bus, then check the time and platform. | Kesesakan buat anda terlepas bas ekspres. Terangkan dalam satu ayat, jangan lawan peraturan tiada bayaran balik, minta tukar ke bas seterusnya, kemudian semak masa dan platform. |
+| `scene.mb1_the_counter.title` | At the counter | Di kaunter |
+| `scene.mb2_the_platform.title` | The platform | Platform |
+| `note.next` | Next bus | Bas seterusnya |
+| `note.next.why` | Your new departure time. Don't miss this one! | Masa bertolak baharu anda. Jangan terlepas lagi! |
+| `explain.change_not_refund` | When a rule says no, arguing rarely helps. Accept it in a word ("That's fair"), then ask for something the staff can do, such as changing your ticket, even with a fee. They are much more likely to help. | Bila peraturan kata tidak, bertekak jarang membantu. Terima dalam satu perkataan ("Adil"), kemudian minta sesuatu yang staf boleh buat, seperti tukar tiket, walaupun ada caj. Mereka lebih mungkin membantu. |
+| `game.platform_front.hint` | Place + は + どこ + ですか (where is ...?) | Tempat + は + どこ + ですか (... di mana?) |
 
 Model sentences by band (Japanese):
 
@@ -1941,10 +1996,13 @@ Model sentences by band (Japanese):
 | `say_allergy` | はい。ピーナッツが食べられません。ピーナッツがない料理はどれですか。 | はい。でも、ピーナッツのアレルギーがあるんですが、入っていない料理はどれですか。 | 注文の前に、お伝えしておきたいんですが、ピーナッツのアレルギーがあるんです。食べられる料理はどれでしょうか。 | 注文の前に申し上げておきたいのですが、ピーナッツのアレルギーがありまして、わりと重いほうなんです。どの料理なら大丈夫でしょうか。 |
 | `insist_allergy` | すみません、少しでもだめです。パイナップルチャーハンをお願いします。 | すみません、少しでも危ないんです。パイナップルチャーハンをお願いします。 | ありがとうございます。でも、ほんの少しでも具合が悪くなってしまうので、パイナップルチャーハンにします。ピーナッツはまったくなしでお願いします。 | お気づかいありがとうございます。ただ、本当のアレルギーなので、微量でも病院に行くことになりかねないんです。パイナップルチャーハンをお願いします。厨房にも伝えていただけますか。 |
 | `send_back` | すみません。これ、ピーナッツがあります。食べられません。 | すみません、これにピーナッツがかかっているんですが。アレルギーのこと、お伝えしたんですが…。 | お忙しいところすみません。上にくだいたピーナッツがかかっているんです。注文のときにアレルギーのことをお伝えしたんですが。 | お手数をおかけしてすみません。こちら、くだいたピーナッツがかかっておりまして。注文の際にアレルギーのことは申し上げたのですが…。 |
+| `explain_missed` | すみません。バスに乗れませんでした。10時の仙台行きです。 | すみません、10時の仙台行きに乗り遅れてしまったんです。道がすごく混んでいて。 | すみません、渋滞に巻き込まれて、10時の仙台行きに乗り遅れてしまいました。どうしたらいいでしょうか。 | 恐れ入ります。ひどい渋滞に巻き込まれてしまい、10時発の仙台行きに乗り遅れてしまいました。何か方法はございますでしょうか。 |
+| `ask_change` | わかりました。次のバスに乗れますか。 | わかりました。では、次のバスに変更してもらえませんか。 | そうですよね。それなら、次の便に変更していただけますか。手数料がかかってもかまいません。 | ごもっともです。払い戻しは結構ですので、手数料がかかっても、次の便に振り替えていただくことは可能でしょうか。 |
+| `thank_clerk` | C7番ですね。ありがとうございました！ | C7番乗り場で、15分前からですね。助かりました、ありがとうございます！ | C7番乗り場、11時15分から乗車ですね。手続きしていただいて、本当にありがとうございました。 | C7番乗り場、11時15分から乗車ですね。ご丁寧に対応していただき、ありがとうございました。おかげで旅行があきらめずにすみました。 |
 
 ## ja: health
 
-Stories: `content/packs/health/targets/ja/story/clinic_visit.ink`, `content/packs/health/targets/ja/story/dentist_booking.ink`, `content/packs/health/targets/ja/story/gym_membership.ink`, `content/packs/health/targets/ja/story/pharmacy_advice.ink`
+Stories: `content/packs/health/targets/ja/story/blood_test.ink`, `content/packs/health/targets/ja/story/clinic_visit.ink`, `content/packs/health/targets/ja/story/dentist_booking.ink`, `content/packs/health/targets/ja/story/gym_membership.ink`, `content/packs/health/targets/ja/story/pharmacy_advice.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -2050,6 +2108,17 @@ Stories: `content/packs/health/targets/ja/story/clinic_visit.ink`, `content/pack
 | `scene.ph2_reading_back.title` | Reading it back | Ulang semula |
 | `explain.drowsy_medicine` | Some cold and allergy medicines (especially antihistamines) can make you drowsy. If you drive or operate machines, say so and ask for a non-drowsy option. Saying "OK" just to be polite can be dangerous here. | Sesetengah ubat selesema dan alahan (terutamanya antihistamin) boleh buat anda mengantuk. Jika anda memandu atau kendalikan mesin, beritahu dan minta pilihan yang tidak menyebabkan mengantuk. Cakap "okey" sekadar sopan boleh jadi bahaya di sini. |
 | `game.pharmacy_write_front.hint` | Thing + に + 〜ていただけますか (could you ... on ...?) | Benda + に + 〜ていただけますか (boleh tolong ... di ...?) |
+| `vocab.健康診断.meaning` | Health check-up (often yearly, through work). | Saringan kesihatan. |
+| `vocab.うっかり.meaning` | Carelessly; without thinking. | Tanpa sedar; terlupa. |
+| `vocab.境界域.meaning` | Borderline range (in test results). | Julat sempadan (dalam keputusan ujian). |
+| `episode.blood_test.title` | The blood test | Ujian darah |
+| `episode.blood_test.blurb` | You were meant to fast before your blood test, but you had a sweet coffee. Tell the nurse the truth, rebook, then ask the right questions when the results come back. | Anda sepatutnya berpuasa sebelum ujian darah, tapi anda minum kopi manis. Beritahu jururawat perkara sebenar, tempah semula, kemudian tanya soalan yang betul bila keputusan keluar. |
+| `scene.bt1_the_fast.title` | The fast | Puasa |
+| `scene.bt2_the_results.title` | The results | Keputusan |
+| `note.fast` | Fasting time | Masa puasa |
+| `note.fast.why` | How long before the test you must not eat or drink (except water). | Berapa lama sebelum ujian anda tak boleh makan atau minum (kecuali air). |
+| `explain.be_honest_with_staff` | Saying "yes" to look good can give you wrong results, the wrong medicine or a wasted trip. Staff ask because it matters. A short, honest answer ("Sorry, I had a coffee") and a question ("Is that a problem?") is all you need. | Kata "ya" supaya nampak baik boleh beri keputusan yang salah, ubat yang salah atau perjalanan yang sia-sia. Staf tanya kerana ia penting. Jawapan pendek dan jujur ("Maaf, saya minum kopi") dan satu soalan ("Itu masalah ke?") sudah cukup. |
+| `game.results_email_front.hint` | Thing + を + メールで + 送って + いただけますか (could you email me ...?) | Benda + を + メールで + 送って + いただけますか (boleh e-mel ... kepada saya?) |
 
 Model sentences by band (Japanese):
 
@@ -2067,6 +2136,9 @@ Model sentences by band (Japanese):
 | `describe_cold` | せきと鼻づまりがあります。3日前からです。 | 3日前から、せきと鼻づまりがあるんですが、何かいい薬はありますか。 | 3日ほど前から鼻がつまっていて、から咳も続いているんです。何かおすすめの薬はありますか。 | ここ3日ほど鼻づまりと、しつこいから咳が続いておりまして。特に夜がひどいのですが、何かおすすめはございますか。 |
 | `ask_non_drowsy` | すみません、仕事で運転します。眠くならない薬はありますか。 | 実は、仕事で車を運転するんです。眠くならない薬はありませんか。 | あ、仕事で運転するので、眠くなるのはちょっと困るんです。眠くなりにくいタイプはありますか。 | 教えていただいてありがとうございます。運転の仕事をしておりますので、眠気が出るものは避けたいのですが、ほかに何かございますか。 |
 | `read_back_dose` | 1回1錠、1日3回、食後ですね。 | 確認ですが、1回1錠を1日3回、ごはんのあとに飲めばいいんですよね。 | 念のため確認させてください。1回1錠を1日3回、食後に。それから、これは眠くなりにくいほうですね。 | 確認させていただきます。1回1錠を1日3回食後に服用し、1週間たってもよくならなければ、病院を受診すればよろしいでしょうか。 |
+| `admit_coffee` | すみません。今朝、砂糖入りのコーヒーを飲みました。 | 実は、すみません、今朝砂糖入りのコーヒーを飲んでしまったんです。忘れていて。 | 申し訳ありません、実は今朝、うっかり砂糖入りのコーヒーを飲んでしまいまして。問題ありますか。 | 正直に申し上げますと、今朝、無意識に甘いコーヒーを飲んでしまいました。検査結果に影響はございますか。 |
+| `ask_rebook` | 正しい結果がほしいです。明日来てもいいですか。 | 正しい結果を知りたいので、明日の朝、もう一度来てもいいですか。 | 正確な結果のほうがいいので、明日の朝に変更していただくことはできますか。 | 結果に影響が出るのは避けたいので、恐れ入りますが、明日の朝一番に予約を取り直していただけますでしょうか。 |
+| `ask_results` | ありがとうございます。悪いですか。何をしたらいいですか。 | お電話ありがとうございます。何か重い病気ですか。薬は必要ですか。 | ご連絡ありがとうございます。薬が必要なほど高いのでしょうか。それとも、今は食事に気をつければいいということですか。 | ご連絡ありがとうございます。確認させていただきたいのですが、境界域ということでしょうか、それとも注意が必要な数値でしょうか。また、現段階で服薬は必要でしょうか。 |
 
 ## ja: home-condo
 
@@ -2247,7 +2319,7 @@ Model sentences by band (Japanese):
 
 ## ja: office
 
-Stories: `content/packs/office/targets/ja/story/chatty_colleague.ink`, `content/packs/office/targets/ja/story/extra_task.ink`, `content/packs/office/targets/ja/story/meeting_disagree.ink`, `content/packs/office/targets/ja/story/new_joiner.ink`, `content/packs/office/targets/ja/story/report_deadline.ink`, `content/packs/office/targets/ja/story/sick_day.ink`, `content/packs/office/targets/ja/story/standup_update.ink`, `content/packs/office/targets/ja/story/team_dinner.ink`
+Stories: `content/packs/office/targets/ja/story/chatty_colleague.ink`, `content/packs/office/targets/ja/story/extra_task.ink`, `content/packs/office/targets/ja/story/feedback_junior.ink`, `content/packs/office/targets/ja/story/meeting_disagree.ink`, `content/packs/office/targets/ja/story/new_joiner.ink`, `content/packs/office/targets/ja/story/report_deadline.ink`, `content/packs/office/targets/ja/story/sick_day.ink`, `content/packs/office/targets/ja/story/standup_update.ink`, `content/packs/office/targets/ja/story/team_dinner.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -2412,6 +2484,17 @@ Stories: `content/packs/office/targets/ja/story/chatty_colleague.ink`, `content/
 | `note.next.why` | The date you have promised. Someone will check it with you. | Tarikh yang anda janji. Seseorang akan semak dengan anda. |
 | `explain.done_now_next` | A good stand-up update has three parts: what is done, what you are doing now, and what is next (with a date). Keep it to a minute. "It's fine" tells your manager nothing. | Laporan mesyuarat ringkas yang baik ada tiga bahagian: apa yang sudah siap, apa yang anda buat sekarang, dan apa seterusnya (dengan tarikh). Hadkan kepada satu minit. "Okey" tidak beri apa-apa maklumat kepada pengurus. |
 | `game.followup_email.hint` | Opener (先ほどの件ですが), the fact, the date, the offer. | Pembuka (先ほどの件ですが), fakta, tarikh, tawaran. |
+| `vocab.絞る.meaning` | To narrow down; to cut down (text, points). | Kurangkan; fokuskan. |
+| `vocab.要点.meaning` | Main point; key message. | Perkara utama. |
+| `vocab.目に入る.meaning` | To catch your eye; to be easy to see. | Mudah dilihat; menonjol. |
+| `episode.feedback_junior.title` | Feedback on the slides | Maklum balas tentang slaid |
+| `episode.feedback_junior.blurb` | Farah, the new joiner, asks you to check her first slide deck. Praise what is good, suggest one change with a reason, and keep her confidence up. If you welcomed her on day one, she remembers. | Farah, pekerja baharu, minta anda semak slaid pertamanya. Puji yang baik, cadangkan satu perubahan dengan sebab, dan jaga keyakinannya. Jika anda sambut dia pada hari pertama, dia ingat. |
+| `scene.fb1_the_slides.title` | The slides | Slaid |
+| `scene.fb2_the_new_version.title` | The new version | Versi baharu |
+| `note.meeting` | Client meeting | Mesyuarat pelanggan |
+| `note.meeting.why` | When she presents. Is there time to show the manager first? | Bila dia membentang. Sempat tak tunjuk kepada pengurus dulu? |
+| `explain.feedback_sandwich` | Good feedback for a junior: start with something real you liked, suggest one specific change, give the reason, and say how small the job is. "Too much text" alone sounds like "this is bad". | Maklum balas yang baik untuk junior: mula dengan sesuatu yang anda benar-benar suka, cadangkan satu perubahan yang khusus, beri sebab, dan cakap betapa kecil kerjanya. "Teks banyak sangat" sahaja bunyi macam "ini teruk". |
+| `game.show_lim_front.hint` | Person + にも + 見せて + みたら？ (why not show it to ... too?) | Orang + にも + 見せて + みたら？ (cuba tunjuk kepada ... juga?) |
 
 Model sentences by band (Japanese):
 
@@ -2440,10 +2523,13 @@ Model sentences by band (Japanese):
 | `give_update` | アンケートは終わりました。今、答えを見ています。報告書は金曜日にできます。 | アンケートは先週終わりました。今は回答を見ていて、報告書は金曜日にできる予定です。 | アンケートは金曜日に締め切りました。現在は回答を分析していて、報告書は予定どおり今週の金曜日に提出できる見込みです。 | 簡単にご報告いたします。アンケートは金曜日に締め切り、現在は回答の分析を進めております。報告書は予定どおり、今週金曜日に提出いたします。 |
 | `admit_check` | すみません、今はわかりません。確認して、今日お知らせします。 | すみません、今すぐにはわからないので、確認して、会議のあとにお送りします。 | 正確な数字が手元にないので、確認して、このあとすぐメールでお送りします。 | うろ覚えで不正確な数字をお伝えするのは避けたいので、確認のうえ、会議後すぐにメールでご報告いたします。 |
 | `close_loop` | 林課長に数字を送りました。ありがとうございます、佐々木さん。 | 林課長には、さっき数字をメールしたので、もう届いていると思います。ありがとうございます。 | 先ほど林課長に回答率をお送りして、佐々木さんにもCCを入れておきました。これで情報がそろいますね。 | 先ほど林課長に数字をお送りし、佐々木さんもCCに入れておきました。金曜日の前に、皆さんと認識をそろえておければと思います。 |
+| `give_feedback` | いいですよ！データはとてもいいです。でも、文字が多いですね。 | もちろん！データはすごくいいですね。スライドの文字を少し減らしてみたらどうですか。 | もちろん。データはしっかりしていますね。お客様が数字に集中できるように、文字を絞ってみるといいと思います。 | 喜んで。分析は本当によくできていますね。あとは文字を絞れば、数字そのものが語ってくれると思いますよ。 |
+| `reassure_junior` | いいえ、いいですよ！1枚に一つのことだけ書いてください。 | ううん、全然！よくできていますよ。1枚に大事なことを一つだけにすればいいんです。 | 全然そんなことないですよ。いちばん大変なところはもう終わっています。1枚に要点を一つにして、細かいことはメモに回すだけです。 | そんなことはまったくありません。大変な部分はもうできていますから。1枚につき要点を一つに絞って、詳細はノートに移すだけです。20分もあれば直せると思いますよ。 |
+| `praise_result` | とてもよくなりました！数字がわかりやすいです。 | すごくよくなりましたね！数字がぱっと目に入ります。 | ぐっとよくなりましたね。数字が目に入りやすいし、見出しだけで話の流れがわかります。 | 見違えるほどよくなりましたね。数字が一目で伝わりますし、見出しを追うだけでストーリーが理解できます。 |
 
 ## ja: social
 
-Stories: `content/packs/social/targets/ja/story/azula_group_project.ink`, `content/packs/social/targets/ja/story/azula_interview.ink`, `content/packs/social/targets/ja/story/azula_restaurant.ink`, `content/packs/social/targets/ja/story/azula_speech.ink`, `content/packs/social/targets/ja/story/borrowed_money.ink`, `content/packs/social/targets/ja/story/family_dinner.ink`, `content/packs/social/targets/ja/story/jinx_bike_shop.ink`, `content/packs/social/targets/ja/story/jinx_board_game.ink`, `content/packs/social/targets/ja/story/jinx_fireworks.ink`, `content/packs/social/targets/ja/story/jinx_library.ink`, `content/packs/social/targets/ja/story/miku_encore.ink`, `content/packs/social/targets/ja/story/miku_karaoke.ink`, `content/packs/social/targets/ja/story/miku_market.ink`, `content/packs/social/targets/ja/story/miku_sore_throat.ink`, `content/packs/social/targets/ja/story/monday_catchup.ink`, `content/packs/social/targets/ja/story/trio_movie_night.ink`, `content/packs/social/targets/ja/story/trio_road_trip.ink`, `content/packs/social/targets/ja/story/trio_surprise_party.ink`, `content/packs/social/targets/ja/story/weekend_plans.ink`
+Stories: `content/packs/social/targets/ja/story/azula_group_project.ink`, `content/packs/social/targets/ja/story/azula_interview.ink`, `content/packs/social/targets/ja/story/azula_restaurant.ink`, `content/packs/social/targets/ja/story/azula_speech.ink`, `content/packs/social/targets/ja/story/borrowed_money.ink`, `content/packs/social/targets/ja/story/family_dinner.ink`, `content/packs/social/targets/ja/story/jinx_bike_shop.ink`, `content/packs/social/targets/ja/story/jinx_board_game.ink`, `content/packs/social/targets/ja/story/jinx_fireworks.ink`, `content/packs/social/targets/ja/story/jinx_library.ink`, `content/packs/social/targets/ja/story/miku_encore.ink`, `content/packs/social/targets/ja/story/miku_karaoke.ink`, `content/packs/social/targets/ja/story/miku_market.ink`, `content/packs/social/targets/ja/story/miku_sore_throat.ink`, `content/packs/social/targets/ja/story/monday_catchup.ink`, `content/packs/social/targets/ja/story/trio_movie_night.ink`, `content/packs/social/targets/ja/story/trio_road_trip.ink`, `content/packs/social/targets/ja/story/trio_surprise_party.ink`, `content/packs/social/targets/ja/story/wedding_invite.ink`, `content/packs/social/targets/ja/story/weekend_plans.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -2732,6 +2818,18 @@ Stories: `content/packs/social/targets/ja/story/azula_group_project.ink`, `conte
 | `explain.money_with_friends` | Money between friends feels awkward, so people wait. A light bridge ("By the way...", "That reminds me...") lets you raise it without blaming. "You owe me money" sounds like an accusation. | Hal duit antara kawan rasa janggal, jadi orang selalu tunggu. Penyambung ringan ("Oh ya...", "Baru saya teringat...") bantu anda bangkitkan tanpa menyalahkan. "Awak hutang saya" bunyi macam tuduhan. |
 | `explain.pin_down_a_date` | "Later" and "soon" are not dates. Thank the person, then ask for a specific day, with a short reason if you have one ("my rent is due"). It is easier to keep a promise with a date. | "Nanti" dan "tak lama lagi" bukan tarikh. Ucap terima kasih, kemudian minta hari yang tepat, dengan sebab ringkas jika ada ("sewa rumah perlu dibayar"). Janji lebih mudah ditepati jika ada tarikh. |
 | `game.duitnow_front.hint` | App + で + 送って + くれる？ (could you send it by ...?, casual) | Aplikasi + で + 送って + くれる？ (boleh hantar guna ...?, santai) |
+| `vocab.二次会.meaning` | After-party (e.g. after a wedding reception). | Majlis selepas (selepas resepsi). |
+| `vocab.直行.meaning` | Going straight (to a place). | Terus pergi (ke sesuatu tempat). |
+| `vocab.付き合い.meaning` | Friendship; relationship; how long you have known someone. | Persahabatan; hubungan. |
+| `episode.wedding_invite.title` | The wedding invitation | Jemputan kahwin |
+| `episode.wedding_invite.blurb` | Your friend is getting married, and you can only come to the dinner. Say yes with a clear condition, hold kindly when she pushes, then make small talk with a stranger at your table. | Kawan anda akan berkahwin, dan anda cuma boleh datang ke makan malam. Kata ya dengan syarat yang jelas, kekal dengan baik bila dia mendesak, kemudian bersembang dengan orang yang tak dikenali di meja anda. |
+| `scene.wi1_the_rsvp.title` | The RSVP | Jawapan jemputan |
+| `scene.wi2_the_table.title` | At the table | Di meja |
+| `note.wedding_dinner` | When you can come | Masa anda boleh datang |
+| `note.wedding_dinner.why` | The part of the day you can make. Someone will ask! | Bahagian majlis yang anda sempat hadir. Seseorang akan tanya! |
+| `explain.yes_with_condition_tip` | When you can only do part of something, lead with the yes, then the condition: "I'd love to, but I can only come to the dinner." If they push, stay kind and clear. "Maybe" leaves them waiting. | Bila anda cuma boleh buat sebahagian, mula dengan ya, kemudian syaratnya: "Saya nak sangat, tapi saya cuma boleh datang makan malam." Jika didesak, kekal baik dan jelas. "Mungkin" buat mereka terus menunggu. |
+| `game.wedding_lovely_front.hint` | Adjective + ね。+ detail + も + adjective。 (agree, then add) | Kata sifat + ね。+ butiran + も + kata sifat。 (setuju, kemudian tambah) |
+| `explain.ja_wedding` | A Japanese wedding often has a ceremony (挙式) and a seated reception (披露宴) for invited guests, then a more casual after-party (二次会) in the evening, often with a fixed fee (会費). Going only to the 二次会 is common for friends. Gift money for the reception (ご祝儀) goes in a special envelope. | Perkahwinan Jepun selalunya ada upacara (挙式) dan majlis resepsi (披露宴) untuk tetamu jemputan, kemudian majlis selepas (二次会) yang lebih santai pada waktu malam, selalunya dengan yuran tetap (会費). Kawan-kawan biasanya datang ke 二次会 sahaja. Wang hadiah untuk resepsi (ご祝儀) dimasukkan dalam sampul khas. |
 
 Model sentences by band (Japanese):
 
@@ -2784,6 +2882,9 @@ Model sentences by band (Japanese):
 | `raise_money` | わあ、いいね！ところで、コンサートのチケット代なんだけど…。 | わあ、すごくいいね！あ、そういえば、コンサートのチケットのことなんだけど…。 | きれいだね！あ、そういえば、コンサートのチケット代のこと、聞こうと思ってたんだ。 | そのカメラ、すごいね！お金の話が出たついでに言うと、コンサートのチケット代のこと、ちょっと聞きたかったんだ。 |
 | `ask_date` | ありがとう。今週の金曜日に払える？ | ありがとう！金曜日までに返してもらえる？家賃に使いたくて。 | 大丈夫だよ。ただ、来週家賃の支払いがあるから、金曜日までにお願いできるかな。 | 急かすつもりはないんだけど、来週家賃の引き落としがあって。金曜日までに何とかしてもらえると助かるな。 |
 | `thank_friend` | 届いたよ、ありがとう！また来週ね。 | 届いたよ、ありがとう、美咲！家賃、本当に助かる。 | 届いた、ありがとう！正直、今月はすごく助かったよ。次のコーヒーはおごるね。 | ちゃんと届いたよ、ありがとう！おかげで今月の肩の荷が下りたよ。次のお茶はわたしのおごりね。 |
+| `rsvp_partial` | うん！でも、11時は行けない。研修があるの。夜は行けるよ。 | もちろん！でも、5時まで研修があるから、二次会だけでもいい？ | 絶対行くよ！ただ、5時まで研修が入っていて、披露宴は無理なんだけど、二次会には行けるよ。それでもいい？ | 何があっても行くよ！ただ、あいにく5時まで研修があって、挙式と披露宴は欠席させてもらうことになるんだけど、二次会には必ず行くね。 |
+| `hold_kindly` | ごめん、無理なの。でも、二次会には行くよ。お母さんにも会うね！ | 本当にごめんね、行けないの。でも二次会には行くから、そのときにお母さんに会いたいな。 | 行けたらよかったんだけど、本当に。でも二次会にはまっすぐ行くし、お母さんにも絶対あいさつするね。 | できることなら行きたいんだけど、どうしても抜けられない仕事でね。そのかわり、二次会には直行するし、お母さんには必ずごあいさつするから。 |
+| `table_chat` | はい、二次会から来ました。美咲さんの友だちです。あなたは？ | はい、二次会からしか来られなかったんです。美咲さんとは大学の友だちで。どういうご関係ですか。 | ええ、残念ながら二次会からなんです。美咲さんとは大学からの付き合いで。新郎側と新婦側、どちらのお知り合いですか。 | ええ、あいにく昼間は仕事でして。美咲さんとは大学時代からの長い付き合いなんです。そちらは新郎側ですか、それとも新婦側ですか。 |
 
 ## ja: tutorial
 
@@ -2920,7 +3021,7 @@ Framework examples (in Malay):
 
 ## ms: daily-life
 
-Stories: `content/packs/daily-life/targets/ms/story/card_blocked.ink`, `content/packs/daily-life/targets/ms/story/food_allergy.ink`, `content/packs/daily-life/targets/ms/story/grab_pickup.ink`, `content/packs/daily-life/targets/ms/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ms/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ms/story/lost_wallet.ink`, `content/packs/daily-life/targets/ms/story/mamak_order.ink`, `content/packs/daily-life/targets/ms/story/phone_plan.ink`, `content/packs/daily-life/targets/ms/story/post_parcel.ink`, `content/packs/daily-life/targets/ms/story/return_item.ink`
+Stories: `content/packs/daily-life/targets/ms/story/card_blocked.ink`, `content/packs/daily-life/targets/ms/story/food_allergy.ink`, `content/packs/daily-life/targets/ms/story/grab_pickup.ink`, `content/packs/daily-life/targets/ms/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ms/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ms/story/lost_wallet.ink`, `content/packs/daily-life/targets/ms/story/mamak_order.ink`, `content/packs/daily-life/targets/ms/story/missed_bus.ink`, `content/packs/daily-life/targets/ms/story/phone_plan.ink`, `content/packs/daily-life/targets/ms/story/post_parcel.ink`, `content/packs/daily-life/targets/ms/story/return_item.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -3136,6 +3237,16 @@ Stories: `content/packs/daily-life/targets/ms/story/card_blocked.ink`, `content/
 | `note.safe.why` | The dish with no peanuts. You will need to check what arrives. | ピーナッツが入っていない料理です。出てきた料理を確かめるときに必要です。 | The dish without peanuts. You need it to check what comes out. |
 | `explain.allergy_firm` | With a real allergy, "just a little" or "pick them out" is not safe. Be friendly but firm: say how serious it is, choose a safe dish, and ask them to tell the kitchen. You don't need to apologise for your health. | 本当のアレルギーなら、「少しだけ」や「よければ大丈夫」は安全ではありません。感じよく、でもはっきりと。どのくらい重いかを伝え、安全な料理を選び、厨房にも伝えてもらいましょう。自分の体のことで謝る必要はありません。 | With a real allergy, "just a little" or "pick them out" is not safe. Be pleasant but clear: say how serious it is, choose a safe dish, and have them tell the kitchen too. You do not need to apologise for your own body. |
 | `game.allergy_new_front.hint` | Boleh + buat + yang baharu + tanpa + thing? (could you make a new one without ...?) | Boleh + buat + yang baharu + tanpa + もの？（〜なしで作り直してもらえますか） | Boleh + buat + yang baharu + tanpa + thing? (could you make a new one without ...?) |
+| `vocab.sesak.meaning` | Crowded; jammed (of traffic). | 混んでいる、渋滞している。 | Crowded; jammed. |
+| `vocab.terlepas.meaning` | To miss (a bus, a chance). | （バスやチャンスを）逃す、乗り遅れる。 | To miss (a bus, a chance). |
+| `episode.missed_bus.title` | The missed bus | 乗り遅れた高速バス | The highway bus I missed |
+| `episode.missed_bus.blurb` | Traffic made you miss the express bus. Explain in one line, don't fight the no-refund rule, ask to change to the next bus, then check the time and platform. | 渋滞で高速バスに乗り遅れてしまいました。事情は一言で伝え、払い戻しできない規則とは争わずに次の便への変更を頼み、時間と乗り場を確認しましょう。 | Because of traffic you missed the highway bus. Explain the situation in a word, do not fight the no-refund rule but ask to change to the next bus, and check the time and boarding place. |
+| `scene.mb1_the_counter.title` | At the counter | 窓口で | At the counter |
+| `scene.mb2_the_platform.title` | The platform | 乗り場 | Boarding place |
+| `note.next` | Next bus | 次の便 | Next service |
+| `note.next.why` | Your new departure time. Don't miss this one! | 新しい出発時刻です。今度は乗り遅れないように！ | The new departure time. Do not miss it this time! |
+| `explain.change_not_refund` | When a rule says no, arguing rarely helps. Accept it in a word ("That's fair"), then ask for something the staff can do, such as changing your ticket, even with a fee. They are much more likely to help. | 規則で「できない」と言われたら、言い争ってもまず変わりません。一言で受け入れて（「そうですよね」）、係の人にできること、たとえば手数料を払っての変更などを頼みましょう。そのほうが、ずっと助けてもらいやすくなります。 | When told "we can't" by the rules, arguing rarely changes anything. Accept it in a word ("I see"), then ask for something the staff can do, such as changing for a fee. You are far more likely to get help. |
+| `game.platform_front.hint` | Bas ini + jalan + dari + place + mana? (where does it leave from?) | Bas ini + jalan + dari + 場所 + mana?（どこから出ますか） | Bas ini + jalan + dari + place + mana? (where does it leave from?) |
 
 Model sentences by band (Malay):
 
@@ -3170,10 +3281,13 @@ Model sentences by band (Malay):
 | `say_allergy` | Ya. Saya tak boleh makan kacang. Makanan mana yang tiada kacang? | Ya, tapi saya alah kacang tanah. Hidangan mana yang tiada kacang? | Sebelum saya pesan, saya nak beritahu saya alah kepada kacang tanah. Hidangan mana yang selamat untuk saya? | Sebelum saya membuat pesanan, saya ingin memaklumkan bahawa saya mempunyai alahan kacang tanah yang agak serius. Hidangan manakah yang selamat? |
 | `insist_allergy` | Maaf, sikit pun tak boleh untuk saya. Saya ambil nasi goreng nanas. | Maaf, sikit pun bahaya untuk saya. Saya nak nasi goreng nanas, ya. | Terima kasih, tapi sedikit pun boleh buat saya sakit teruk. Saya ambil nasi goreng nanas, tanpa kacang langsung. | Terima kasih, tetapi ini alahan yang sebenar; sedikit sahaja pun boleh menyebabkan saya dimasukkan ke hospital. Nasi goreng nanas, ya, dan tolong maklumkan kepada dapur. |
 | `send_back` | Maaf. Ini ada kacang. Saya tak boleh makan. | Maaf, tapi ada kacang di atas ini. Saya sudah cakap pasal alahan saya. | Maaf mengganggu, tapi ada kacang tumbuk di atas nasi ini, dan saya sudah beritahu tentang alahan saya. | Maaf menyusahkan, tetapi ada kacang tumbuk ditabur di atasnya, sedangkan saya sudah memaklumkan tentang alahan saya semasa membuat pesanan. |
+| `explain_missed` | Hai. Saya terlepas bas. Bas pukul 10 ke Pulau Pinang. | Hai, maaf, saya terlepas bas pukul 10 ke Pulau Pinang. Jalan sesak sangat. | Hai, saya baru terlepas bas pukul 10 ke Pulau Pinang; saya tersekat dalam kesesakan. Apa pilihan yang ada? | Hai, saya baru sahaja terlepas bas pukul 10 ke Pulau Pinang kerana kesesakan yang teruk. Adakah apa-apa yang boleh dilakukan? |
+| `ask_change` | Okey, saya faham. Boleh saya naik bas seterusnya? | Saya faham. Boleh saya tukar tiket ke bas seterusnya? | Adil. Kalau begitu, boleh saya pindahkan tiket ke bas seterusnya? Saya sanggup bayar caj kecil. | Saya faham, saya pun tidak mengharapkannya. Bolehkah tiket saya dipindahkan ke perjalanan seterusnya, walaupun dikenakan caj? |
+| `thank_clerk` | Platform 7. Terima kasih banyak! | Platform 7, 15 minit sebelum. Terima kasih sebab tolong! | Platform 7, naik pukul 11.15. Terima kasih banyak kerana uruskan. | Platform 7, menaiki bas mulai 11.15. Terima kasih kerana begitu memahami; anda telah menyelamatkan perjalanan saya. |
 
 ## ms: health
 
-Stories: `content/packs/health/targets/ms/story/clinic_visit.ink`, `content/packs/health/targets/ms/story/dentist_booking.ink`, `content/packs/health/targets/ms/story/gym_membership.ink`, `content/packs/health/targets/ms/story/pharmacy_advice.ink`
+Stories: `content/packs/health/targets/ms/story/blood_test.ink`, `content/packs/health/targets/ms/story/clinic_visit.ink`, `content/packs/health/targets/ms/story/dentist_booking.ink`, `content/packs/health/targets/ms/story/gym_membership.ink`, `content/packs/health/targets/ms/story/pharmacy_advice.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -3278,6 +3392,17 @@ Stories: `content/packs/health/targets/ms/story/clinic_visit.ink`, `content/pack
 | `scene.ph2_reading_back.title` | Reading it back | 飲み方の確認 | Checking how to take it |
 | `explain.drowsy_medicine` | Some cold and allergy medicines (especially antihistamines) can make you drowsy. If you drive or operate machines, say so and ask for a non-drowsy option. Saying "OK" just to be polite can be dangerous here. | かぜ薬やアレルギーの薬（特に抗ヒスタミン薬）の中には、眠くなるものがあります。運転や機械の操作をするなら、それを伝えて、眠くなりにくい薬を頼みましょう。ここで気をつかって「大丈夫です」と言うのは危険です。 | Some cold and allergy medicines (especially antihistamines) make you sleepy. If you drive or operate machines, say so and ask for a medicine less likely to make you sleepy. Saying "it's fine" here out of politeness is dangerous. |
 | `game.pharmacy_write_front.hint` | Boleh tolong + verb + di + thing? (could you ...?) | Boleh tolong + 動詞 + di + もの？（〜してもらえますか） | Boleh tolong + verb + di + thing? (could you ...?) |
+| `vocab.puasa.meaning` | To fast; not to eat or drink. | 断食する、食事をしない。 | To fast. |
+| `vocab.terlupa.meaning` | To forget (by accident). | うっかり忘れる。 | To forget (by accident). |
+| `vocab.berterus terang.meaning` | To be frank; to say it honestly. | 率直に言う、正直に話す。 | To speak frankly. |
+| `episode.blood_test.title` | The blood test | 健康診断の採血 | Blood test at the health check |
+| `episode.blood_test.blurb` | You were meant to fast before your blood test, but you had a sweet coffee. Tell the nurse the truth, rebook, then ask the right questions when the results come back. | 採血の前は食事を控えるはずだったのに、甘いコーヒーを飲んでしまいました。看護師に正直に伝えて予約を取り直し、結果が出たら大事な質問をしましょう。 | You were supposed to not eat before the blood test, but you drank a sweet coffee. Tell the nurse honestly, rebook, and ask the important questions when the results come out. |
+| `scene.bt1_the_fast.title` | The fast | 絶食 | Fasting |
+| `scene.bt2_the_results.title` | The results | 結果 | Results |
+| `note.fast` | Fasting time | 食事をしない時間 | Time without eating |
+| `note.fast.why` | How long before the test you must not eat or drink (except water). | 検査の何時間前から、水以外を口にしてはいけないかです。 | How many hours before the test you must not take anything but water. |
+| `explain.be_honest_with_staff` | Saying "yes" to look good can give you wrong results, the wrong medicine or a wasted trip. Staff ask because it matters. A short, honest answer ("Sorry, I had a coffee") and a question ("Is that a problem?") is all you need. | よく見せようとして「はい」と言うと、結果がまちがったり、合わない薬が出たり、むだ足になったりします。スタッフが聞くのは、それが大事だからです。短く正直に答えて（「すみません、コーヒーを飲みました」）、一つ質問する（「問題ありますか」）だけでじゅうぶんです。 | Saying "yes" to look good can lead to wrong results, the wrong medicine or a wasted trip. Staff ask because it matters. A short honest answer ("Sorry, I drank coffee") and one question ("Is that a problem?") is enough. |
+| `game.results_email_front.hint` | Boleh + verb + thing + kepada saya? (could you ... to me?) | Boleh + 動詞 + もの + kepada saya?（〜を送ってもらえますか） | Boleh + verb + thing + kepada saya? (could you ... to me?) |
 
 Model sentences by band (Malay):
 
@@ -3295,6 +3420,9 @@ Model sentences by band (Malay):
 | `describe_cold` | Saya batuk dan hidung sumbat. Sudah tiga hari. | Hai. Saya batuk dan hidung sumbat sejak tiga hari. Ada ubat untuk itu? | Hai. Hidung saya tersumbat dan saya batuk kering sejak tiga hari lalu. Boleh cadangkan sesuatu? | Hai. Sejak tiga hari lalu, hidung saya tersumbat dan batuk kering saya tidak berhenti-henti, lebih teruk pada waktu malam. Apakah yang anda cadangkan? |
 | `ask_non_drowsy` | Maaf, saya bawa kereta untuk kerja. Ada ubat yang tak buat ngantuk? | Sebenarnya, saya bawa kereta untuk kerja. Ada ubat yang tak buat saya ngantuk? | Ah, saya memandu untuk kerja, jadi saya tak boleh mengantuk. Ada versi yang tidak menyebabkan rasa mengantuk? | Terima kasih kerana memberitahu. Saya memandu sebagai pekerjaan, jadi mengantuk bukan pilihan. Adakah alternatif yang tidak menyebabkan rasa mengantuk? |
 | `read_back_dose` | Jadi, satu biji, tiga kali sehari, lepas makan? | Saya nak semak: satu biji tiga kali sehari, selepas makan, betul? | Biar saya pastikan: satu biji tiga kali sehari selepas makan, dan ini jenis yang tidak menyebabkan mengantuk. | Untuk memastikan saya faham: satu biji tiga kali sehari selepas makan, dan jika tiada perubahan dalam seminggu, saya perlu berjumpa doktor? |
+| `admit_coffee` | Maaf. Saya minum kopi pagi ini, dengan gula. | Sebenarnya, maaf, saya minum kopi manis pagi ini. Saya terlupa. | Maaf, sebenarnya tidak. Saya terminum kopi manis pagi ini tanpa sedar. Adakah itu masalah? | Saya perlu berterus terang: saya minum kopi manis pagi ini tanpa sedar. Adakah ia akan menjejaskan keputusan? |
+| `ask_rebook` | Saya mahu keputusan yang betul. Boleh saya datang esok? | Saya mahu keputusan yang tepat. Boleh saya datang semula esok pagi? | Saya lebih suka keputusan yang tepat. Boleh saya tukar ke esok pagi? | Saya tidak mahu keputusannya terjejas. Bolehkah saya menempah semula untuk awal pagi esok? |
+| `ask_results` | Terima kasih. Teruk ke? Apa saya perlu buat? | Terima kasih sebab telefon. Teruk ke? Saya perlu makan ubat? | Terima kasih kerana maklumkan. Adakah ia cukup tinggi sampai perlu ubat, atau buat masa ini cukup jaga makan? | Terima kasih kerana menelefon. Untuk memastikan saya faham: adakah bacaan itu di sempadan, atau sesuatu yang membimbangkan? Dan adakah ubat disyorkan pada peringkat ini? |
 
 ## ms: home-condo
 
@@ -3467,7 +3595,7 @@ Model sentences by band (Malay):
 
 ## ms: office
 
-Stories: `content/packs/office/targets/ms/story/chatty_colleague.ink`, `content/packs/office/targets/ms/story/extra_task.ink`, `content/packs/office/targets/ms/story/meeting_disagree.ink`, `content/packs/office/targets/ms/story/new_joiner.ink`, `content/packs/office/targets/ms/story/report_deadline.ink`, `content/packs/office/targets/ms/story/sick_day.ink`, `content/packs/office/targets/ms/story/standup_update.ink`, `content/packs/office/targets/ms/story/team_dinner.ink`
+Stories: `content/packs/office/targets/ms/story/chatty_colleague.ink`, `content/packs/office/targets/ms/story/extra_task.ink`, `content/packs/office/targets/ms/story/feedback_junior.ink`, `content/packs/office/targets/ms/story/meeting_disagree.ink`, `content/packs/office/targets/ms/story/new_joiner.ink`, `content/packs/office/targets/ms/story/report_deadline.ink`, `content/packs/office/targets/ms/story/sick_day.ink`, `content/packs/office/targets/ms/story/standup_update.ink`, `content/packs/office/targets/ms/story/team_dinner.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -3632,6 +3760,17 @@ Stories: `content/packs/office/targets/ms/story/chatty_colleague.ink`, `content/
 | `note.next.why` | The date you have promised. Someone will check it with you. | 約束した日です。だれかに確認されます。 | The date you promised. Someone will check it with you. |
 | `explain.done_now_next` | A good stand-up update has three parts: what is done, what you are doing now, and what is next (with a date). Keep it to a minute. "It's fine" tells your manager nothing. | よい朝会の報告は三つの部分からできています。終わったこと、今していること、次にすること（日付つき）。1分以内にまとめましょう。「大丈夫です」だけでは、上司には何もわかりません。日本の会議では、「〜の見込みです」「予定どおり」などの言い方がよく使われます。 | A good morning-meeting report has three parts: what is done, what you are doing now, what is next (with a date). Keep it within a minute. "It's fine" alone tells the boss nothing. In Japanese meetings, phrases such as "見込みです" and "予定どおり" are common. |
 | `game.followup_email.hint` | Opener (susulan mesyuarat pagi tadi), the fact, the date, the offer. | 書き出し（susulan mesyuarat pagi tadi）、事実、日付、申し出。 | Opening (following up this morning's meeting), fact, date, offer. |
+| `vocab.slaid.meaning` | Slide (in a presentation). | スライド。 | Slide. |
+| `vocab.ringkaskan.meaning` | To shorten; to summarise. | 短くする、要約する。 | To shorten; to summarise. |
+| `vocab.menonjol.meaning` | To stand out. | 目立つ。 | To stand out. |
+| `episode.feedback_junior.title` | Feedback on the slides | 後輩の資料にアドバイス | Advice on a junior's slides |
+| `episode.feedback_junior.blurb` | Farah, the new joiner, asks you to check her first slide deck. Praise what is good, suggest one change with a reason, and keep her confidence up. If you welcomed her on day one, she remembers. | 新人の小川さんが、初めて作った資料を見てほしいと言ってきます。いいところをほめ、理由をそえて変える点を一つ提案し、自信をなくさないようにしましょう。初日に歓迎していれば、覚えていてくれます。 | The new hire asks you to look at the first materials she made. Praise the good points, suggest one change with a reason, and do not let her lose confidence. If you welcomed her on the first day, she remembers. |
+| `scene.fb1_the_slides.title` | The slides | 資料 | The materials |
+| `scene.fb2_the_new_version.title` | The new version | 直した資料 | The revised materials |
+| `note.meeting` | Client meeting | 打ち合わせの日時 | Date and time of the meeting |
+| `note.meeting.why` | When she presents. Is there time to show the manager first? | 小川さんが発表する日時です。その前に上司に見せる時間はあるでしょうか。 | When she presents. Is there time to show the boss before that? |
+| `explain.feedback_sandwich` | Good feedback for a junior: start with something real you liked, suggest one specific change, give the reason, and say how small the job is. "Too much text" alone sounds like "this is bad". | 後輩へのよいフィードバックは、まず本当によかった点を伝え、具体的な変更を一つ提案し、理由を言い、それがどのくらい小さな作業かを伝えることです。「文字が多すぎ」だけだと、「これはだめ」と聞こえてしまいます。 | Good feedback to a junior: first say what was genuinely good, propose one specific change, give the reason, and say how small the task is. Only "too much text" sounds like "this is no good". |
+| `game.show_lim_front.hint` | Cuba + tunjuk + kepada + person! (try showing it to ...!) | Cuba + tunjuk + kepada + 人！（〜に見せてみて） | Cuba + tunjuk + kepada + person! (try showing it to ...!) |
 
 Model sentences by band (Malay):
 
@@ -3660,10 +3799,13 @@ Model sentences by band (Malay):
 | `give_update` | Tinjauan sudah habis. Sekarang saya semak jawapan. Laporan siap hari Jumaat. | Tinjauan habis minggu lepas. Sekarang saya tengok jawapan, dan laporan akan siap hari Jumaat. | Tinjauan ditutup pada hari Jumaat. Saya sedang menganalisis jawapan, dan laporan dijangka siap pada Jumaat ini. | Ringkasnya: tinjauan ditutup pada hari Jumaat, saya sedang meneliti jawapan, dan laporan berada di landasan untuk siap Jumaat ini. |
 | `admit_check` | Maaf, saya tak tahu sekarang. Saya semak dan beritahu hari ini. | Saya tak pasti sekarang. Saya semak dan hantar kepada Encik Lim lepas mesyuarat. | Saya tak ada angka tepat sekarang, tapi saya akan semak dan e-mel kepada Encik Lim sejurus selepas ini. | Saya tidak mahu memberikan angka yang salah secara spontan, jadi izinkan saya menyemak dan menghantarnya melalui e-mel sejurus selepas mesyuarat. |
 | `close_loop` | Saya sudah hantar nombor itu kepada Encik Lim. Terima kasih, Priya. | Saya baru e-mel nombor itu kepada Encik Lim, jadi dia sudah ada. Terima kasih, Priya. | Saya baru hantar kadar maklum balas kepada Encik Lim, dan saya sertakan awak dalam salinan, supaya kita semua faham perkara yang sama. | Saya baru menghantar angka itu kepada Encik Lim dan menyertakan awak dalam salinan, supaya kita semua sehaluan sebelum Jumaat. |
+| `give_feedback` | Boleh! Datanya sangat bagus. Tapi teks banyak sangat. | Boleh! Data awak memang bagus. Mungkin kurangkan teks pada setiap slaid? | Tentu. Datanya sangat kukuh. Saya cadangkan awak ringkaskan teks, supaya pelanggan fokus pada nombor awak. | Dengan senang hati. Analisisnya memang mantap; cuma ringkaskan teks supaya nombor-nombor itu yang bercakap. |
+| `reassure_junior` | Tak, ia bagus! Cuma letak satu idea pada setiap slaid. | Tak, langsung tak! Ia bagus. Cuma letak satu idea utama pada setiap slaid. | Langsung tidak, bahagian yang susah sudah siap! Cuma satu ubah suai: satu perkara utama setiap slaid, dan butiran dalam nota. | Sama sekali tidak; bahagian yang sukar sudah selesai. Cuma satu ubah suai: satu mesej utama bagi setiap slaid, dengan butiran dalam nota penyampai. Dua puluh minit sahaja. |
+| `praise_result` | Ini lebih bagus! Nombornya jelas sekarang. | Ini jauh lebih bagus! Nombornya betul-betul jelas sekarang. | Ini peningkatan yang besar. Nombornya menonjol, dan tajuknya sendiri sudah bercerita. | Peningkatan yang sangat ketara; nombornya jelas menonjol, dan jalan ceritanya boleh difahami melalui tajuk sahaja. |
 
 ## ms: social
 
-Stories: `content/packs/social/targets/ms/story/azula_group_project.ink`, `content/packs/social/targets/ms/story/azula_interview.ink`, `content/packs/social/targets/ms/story/azula_restaurant.ink`, `content/packs/social/targets/ms/story/azula_speech.ink`, `content/packs/social/targets/ms/story/borrowed_money.ink`, `content/packs/social/targets/ms/story/family_dinner.ink`, `content/packs/social/targets/ms/story/jinx_bike_shop.ink`, `content/packs/social/targets/ms/story/jinx_board_game.ink`, `content/packs/social/targets/ms/story/jinx_fireworks.ink`, `content/packs/social/targets/ms/story/jinx_library.ink`, `content/packs/social/targets/ms/story/miku_encore.ink`, `content/packs/social/targets/ms/story/miku_karaoke.ink`, `content/packs/social/targets/ms/story/miku_market.ink`, `content/packs/social/targets/ms/story/miku_sore_throat.ink`, `content/packs/social/targets/ms/story/monday_catchup.ink`, `content/packs/social/targets/ms/story/trio_movie_night.ink`, `content/packs/social/targets/ms/story/trio_road_trip.ink`, `content/packs/social/targets/ms/story/trio_surprise_party.ink`, `content/packs/social/targets/ms/story/weekend_plans.ink`
+Stories: `content/packs/social/targets/ms/story/azula_group_project.ink`, `content/packs/social/targets/ms/story/azula_interview.ink`, `content/packs/social/targets/ms/story/azula_restaurant.ink`, `content/packs/social/targets/ms/story/azula_speech.ink`, `content/packs/social/targets/ms/story/borrowed_money.ink`, `content/packs/social/targets/ms/story/family_dinner.ink`, `content/packs/social/targets/ms/story/jinx_bike_shop.ink`, `content/packs/social/targets/ms/story/jinx_board_game.ink`, `content/packs/social/targets/ms/story/jinx_fireworks.ink`, `content/packs/social/targets/ms/story/jinx_library.ink`, `content/packs/social/targets/ms/story/miku_encore.ink`, `content/packs/social/targets/ms/story/miku_karaoke.ink`, `content/packs/social/targets/ms/story/miku_market.ink`, `content/packs/social/targets/ms/story/miku_sore_throat.ink`, `content/packs/social/targets/ms/story/monday_catchup.ink`, `content/packs/social/targets/ms/story/trio_movie_night.ink`, `content/packs/social/targets/ms/story/trio_road_trip.ink`, `content/packs/social/targets/ms/story/trio_surprise_party.ink`, `content/packs/social/targets/ms/story/wedding_invite.ink`, `content/packs/social/targets/ms/story/weekend_plans.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -3951,6 +4093,18 @@ Stories: `content/packs/social/targets/ms/story/azula_group_project.ink`, `conte
 | `explain.pin_down_a_date` | "Later" and "soon" are not dates. Thank the person, then ask for a specific day, with a short reason if you have one ("my rent is due"). It is easier to keep a promise with a date. | 「今度」や「近いうちに」は日にちではありません。お礼を言ってから、具体的な日を聞きましょう。理由があれば短くそえて（「家賃があるから」）。日にちがあるほうが、約束は守りやすくなります。 | "Next time" and "soon" are not dates. Say thanks, then ask for a specific day, adding a short reason if you have one ("because of rent"). Promises are easier to keep with a date. |
 | `game.duitnow_front.hint` | Hantar + guna + app + ke + thing + saya (send it by ... to my ...) | Hantar + guna + アプリ + ke + もの + saya（〜で〜に送って） | Hantar + guna + app + ke + thing + saya (send it by ... to my ...) |
 | `explain.msian_duitnow` | DuitNow is Malaysia's instant transfer system: you can send money to a phone number or IC number instead of a bank account number. | DuitNowはマレーシアの即時送金サービスです。銀行の口座番号の代わりに、電話番号やIC番号に送金できます。 | DuitNow is Malaysia's instant transfer service. Instead of a bank account number, you can send money to a phone number or IC number. |
+| `vocab.akad nikah.meaning` | The Muslim marriage ceremony (the solemnisation). | アカド・ニカ（イスラム教の結婚の儀式）。 | Akad nikah (Islamic marriage ceremony). |
+| `vocab.lepaskan peluang.meaning` | To miss a chance (takkan lepaskan peluang = wouldn't miss it). | チャンスを逃す（takkan lepaskan peluang＝絶対に逃さない）。 | To let a chance go. |
+| `vocab.pengantin.meaning` | Bride or groom (pengantin perempuan / lelaki). | 新郎新婦（perempuan＝新婦、lelaki＝新郎）。 | Bride or groom. |
+| `episode.wedding_invite.title` | The wedding invitation | 結婚式の招待 | Wedding invitation |
+| `episode.wedding_invite.blurb` | Your friend is getting married, and you can only come to the dinner. Say yes with a clear condition, hold kindly when she pushes, then make small talk with a stranger at your table. | 友だちが結婚します。でも、あなたが行けるのは夜の会だけ。条件をはっきり伝えて「行く」と言い、押されてもやさしく断り、当日はとなりの席の知らない人と雑談しましょう。 | Your friend is getting married, but you can only go to the evening party. Say "I'll come" with a clear condition, decline kindly even when pressed, and on the day chat with the stranger beside you. |
+| `scene.wi1_the_rsvp.title` | The RSVP | 出欠の返事 | Replying yes or no |
+| `scene.wi2_the_table.title` | At the table | テーブルで | At the table |
+| `note.wedding_dinner` | When you can come | 行ける時間 | When you can go |
+| `note.wedding_dinner.why` | The part of the day you can make. Someone will ask! | あなたが行ける時間帯です。だれかに聞かれます！ | The part of the day you can attend. Someone will ask! |
+| `explain.yes_with_condition_tip` | When you can only do part of something, lead with the yes, then the condition: "I'd love to, but I can only come to the dinner." If they push, stay kind and clear. "Maybe" leaves them waiting. | 一部だけ参加できるときは、まず「行きたい」と伝えてから条件を言いましょう。「ぜひ行きたい。でも、二次会だけになるんだけど」。押されても、やさしく、はっきりと。「たぶん」だと、相手は待ち続けてしまいます。 | When you can only take part in some of it, first say "I want to go", then the condition: "I'd love to, but only the after-party." Even when pressed, be kind and clear. With "maybe", the other person keeps waiting. |
+| `game.wedding_lovely_front.hint` | Ya, + cantik + sangat, + detail + pun + adjective! (agree, then add) | Ya, + cantik + sangat, + 詳しいこと + pun + 形容詞！（同意して一言足す） | Ya, + cantik + sangat, + detail + pun + adjective! (agree, then add) |
+| `explain.msian_wedding` | Malaysian weddings are often big and open: a Malay wedding may have the akad nikah (the marriage ceremony) in the morning and a reception (kenduri) where hundreds of guests come and go. Chinese and Indian weddings often have a dinner banquet. Coming only to the reception or dinner is common, and guests often give money in an envelope. | マレーシアの結婚式は、大きくて開かれたものが多いです。マレー系の結婚式では、朝にアカド・ニカ（結婚の儀式）があり、そのあと何百人もの客が出入りする披露宴（クンドゥリ）があることもあります。中華系やインド系では、夜の宴会がよくあります。披露宴や夕食だけに出るのはふつうで、お祝いはお金を封筒に入れて渡すことが多いです。 | Malaysian weddings are often large and open. At a Malay wedding there may be the akad nikah (marriage ceremony) in the morning and then a reception (kenduri) where hundreds of guests come and go. Chinese and Indian weddings often have an evening banquet. Attending only the reception or dinner is normal, and gifts are often money in an envelope. |
 
 Model sentences by band (Malay):
 
@@ -4003,6 +4157,9 @@ Model sentences by band (Malay):
 | `raise_money` | Wah, cantik! Oh ya, duit tiket konsert itu... | Wah, cantik betul! Oh ya, pasal tiket konsert hari itu... | Cantiknya! Oh, baru saya teringat, saya memang nak tanya pasal tiket konsert itu. | Kamera itu memang hebat! Oh, bercakap tentang duit yang berbaloi, saya memang hendak bertanya tentang tiket konsert itu. |
 | `ask_date` | Terima kasih. Boleh bayar hari Jumaat ini? | Terima kasih! Boleh bayar balik sebelum Jumaat? Saya perlu untuk sewa rumah. | Tak apa, tapi Jumaat boleh? Sebab sewa rumah saya kena bayar minggu depan. | Tak perlu tergesa-gesa, cuma sewa rumah saya perlu dibayar minggu depan. Bolehkah awak selesaikan sebelum Jumaat? |
 | `thank_friend` | Dapat, terima kasih! Jumpa minggu depan. | Dapat, terima kasih Aisyah! Itu betul-betul tolong untuk sewa saya. | Dah dapat, terima kasih! Sejujurnya, itu sangat membantu bulan ini. Kopi lain kali saya belanja. | Sudah diterima, terima kasih! Lega rasanya bulan ini. Kopi seterusnya, saya yang belanja. |
+| `rsvp_partial` | Ya! Tapi saya tak boleh datang pukul 11. Saya ada latihan. Saya boleh datang malam. | Mestilah! Tapi saya ada latihan sampai pukul 5, jadi saya cuma boleh datang makan malam. Okey tak? | Saya takkan lepaskan peluang ini! Cuma, saya ada latihan sampai pukul 5, jadi saya boleh hadir makan malam tapi bukan akad nikah. Tak apa? | Saya takkan lepaskan peluang ini! Malangnya, saya terikat dengan latihan sehingga pukul 5, jadi terpaksa terlepas akad nikah, tetapi saya pasti hadir untuk makan malam. |
+| `hold_kindly` | Maaf, saya tak boleh. Tapi saya datang makan malam, dan saya jumpa mak awak! | Saya betul-betul minta maaf, saya tak boleh. Tapi saya ada untuk makan malam, dan saya nak sangat jumpa mak awak nanti. | Saya pun harap boleh, sungguh. Tapi saya terus datang ke makan malam, dan saya pasti tegur mak awak. | Saya benar-benar berharap boleh, tetapi ini urusan kerja yang tidak dapat dielakkan. Saya akan terus ke majlis makan malam, dan saya pasti akan mencari mak awak. |
+| `table_chat` | Ya, saya datang untuk makan malam. Saya kawan Aisyah. Awak pula? | Ya, saya cuma boleh datang makan malam. Saya kawan Aisyah dari universiti. Awak kenal mereka macam mana? | Ya, sayangnya saya cuma sempat makan malam. Saya kenal Aisyah dari universiti. Awak pula, pihak pengantin perempuan atau lelaki? | Ya, malangnya kerja menghalang saya pagi tadi. Saya dan Aisyah sudah lama berkawan, sejak universiti. Awak pula, pihak pengantin perempuan atau lelaki? |
 
 ## ms: tutorial
 

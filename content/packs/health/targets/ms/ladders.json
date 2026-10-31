@@ -369,5 +369,103 @@
         "affixed_verbs"
       ]
     }
+  },
+  "admit_coffee": {
+    "1": {
+      "text": "Maaf. Saya minum kopi pagi ini, dengan gula.",
+      "features": [
+        "apology_opener",
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Sebenarnya, maaf, saya minum kopi manis pagi ini. Saya terlupa.",
+      "features": [
+        "apology_opener",
+        "admits_missing"
+      ]
+    },
+    "3": {
+      "text": "Maaf, sebenarnya tidak. Saya terminum kopi manis pagi ini tanpa sedar. Adakah itu masalah?",
+      "features": [
+        "apology_opener",
+        "admits_missing",
+        "checks_guess",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Saya perlu berterus terang: saya minum kopi manis pagi ini tanpa sedar. Adakah ia akan menjejaskan keputusan?",
+      "features": [
+        "natural_idiom",
+        "admits_missing",
+        "indirect_request",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "ask_rebook": {
+    "1": {
+      "text": "Saya mahu keputusan yang betul. Boleh saya datang esok?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Saya mahu keputusan yang tepat. Boleh saya datang semula esok pagi?",
+      "features": [
+        "gives_reason",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Saya lebih suka keputusan yang tepat. Boleh saya tukar ke esok pagi?",
+      "features": [
+        "reason_phrase",
+        "possibility_question",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Saya tidak mahu keputusannya terjejas. Bolehkah saya menempah semula untuk awal pagi esok?",
+      "features": [
+        "natural_idiom",
+        "possibility_question",
+        "specifies_time",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "ask_results": {
+    "1": {
+      "text": "Terima kasih. Teruk ke? Apa saya perlu buat?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Terima kasih sebab telefon. Teruk ke? Saya perlu makan ubat?",
+      "features": [
+        "polite_opener",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Terima kasih kerana maklumkan. Adakah ia cukup tinggi sampai perlu ubat, atau buat masa ini cukup jaga makan?",
+      "features": [
+        "polite_opener",
+        "offers_options",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Terima kasih kerana menelefon. Untuk memastikan saya faham: adakah bacaan itu di sempadan, atau sesuatu yang membimbangkan? Dan adakah ubat disyorkan pada peringkat ini?",
+      "features": [
+        "check_opener",
+        "offers_options",
+        "precise_noun",
+        "affixed_verbs"
+      ]
+    }
   }
 }

@@ -355,5 +355,100 @@
         "humble_keigo"
       ]
     }
+  },
+  "admit_coffee": {
+    "1": {
+      "text": "すみません。今朝、砂糖入りのコーヒーを飲みました。",
+      "features": [
+        "apology_opener",
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "実は、すみません、今朝砂糖入りのコーヒーを飲んでしまったんです。忘れていて。",
+      "features": [
+        "apology_opener",
+        "admits_missing"
+      ]
+    },
+    "3": {
+      "text": "申し訳ありません、実は今朝、うっかり砂糖入りのコーヒーを飲んでしまいまして。問題ありますか。",
+      "features": [
+        "apology_opener",
+        "admits_missing",
+        "checks_guess"
+      ]
+    },
+    "4": {
+      "text": "正直に申し上げますと、今朝、無意識に甘いコーヒーを飲んでしまいました。検査結果に影響はございますか。",
+      "features": [
+        "natural_idiom",
+        "admits_missing",
+        "indirect_request",
+        "humble_keigo"
+      ]
+    }
+  },
+  "ask_rebook": {
+    "1": {
+      "text": "正しい結果がほしいです。明日来てもいいですか。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "正しい結果を知りたいので、明日の朝、もう一度来てもいいですか。",
+      "features": [
+        "gives_reason",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "正確な結果のほうがいいので、明日の朝に変更していただくことはできますか。",
+      "features": [
+        "reason_phrase",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "結果に影響が出るのは避けたいので、恐れ入りますが、明日の朝一番に予約を取り直していただけますでしょうか。",
+      "features": [
+        "natural_idiom",
+        "possibility_question",
+        "specifies_time",
+        "humble_keigo"
+      ]
+    }
+  },
+  "ask_results": {
+    "1": {
+      "text": "ありがとうございます。悪いですか。何をしたらいいですか。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "お電話ありがとうございます。何か重い病気ですか。薬は必要ですか。",
+      "features": [
+        "polite_opener",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "ご連絡ありがとうございます。薬が必要なほど高いのでしょうか。それとも、今は食事に気をつければいいということですか。",
+      "features": [
+        "polite_opener",
+        "offers_options"
+      ]
+    },
+    "4": {
+      "text": "ご連絡ありがとうございます。確認させていただきたいのですが、境界域ということでしょうか、それとも注意が必要な数値でしょうか。また、現段階で服薬は必要でしょうか。",
+      "features": [
+        "check_opener",
+        "offers_options",
+        "precise_noun",
+        "humble_keigo"
+      ]
+    }
   }
 }

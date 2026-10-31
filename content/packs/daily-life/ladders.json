@@ -858,5 +858,97 @@
         "reason_phrase"
       ]
     }
+  },
+  "explain_missed": {
+    "1": {
+      "text": "Hi. I missed my bus. The 10 o'clock to Penang.",
+      "features": [
+        "basic_statement",
+        "specifies_time"
+      ]
+    },
+    "2": {
+      "text": "Hi, I'm sorry, I missed the 10am bus to Penang. The traffic was really bad.",
+      "features": [
+        "apology_opener",
+        "reason_phrase"
+      ]
+    },
+    "3": {
+      "text": "Hi, I'm afraid I've just missed the 10am to Penang; I got stuck in traffic. What are my options?",
+      "features": [
+        "apology_opener",
+        "natural_idiom",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "Hi, I'm afraid I've just missed the 10am to Penang; the traffic was a nightmare. Is there anything you can do?",
+      "features": [
+        "apology_opener",
+        "natural_idiom",
+        "indirect_request"
+      ]
+    }
+  },
+  "ask_change": {
+    "1": {
+      "text": "OK, I understand. Can I take the next bus?",
+      "features": [
+        "positive_agreement",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "I understand. Could I change my ticket to the next bus instead?",
+      "features": [
+        "positive_agreement",
+        "offers_alternative"
+      ]
+    },
+    "3": {
+      "text": "That's fair. In that case, could I move my ticket to the next bus? I'm happy to pay a small fee.",
+      "features": [
+        "positive_agreement",
+        "offers_alternative",
+        "conditional_offer"
+      ]
+    },
+    "4": {
+      "text": "Fair enough, I wouldn't expect one. Would it be possible to transfer my ticket to the next departure instead, even with a fee?",
+      "features": [
+        "natural_idiom",
+        "offers_alternative",
+        "conditional_offer"
+      ]
+    }
+  },
+  "thank_clerk": {
+    "1": {
+      "text": "Platform 7. Thank you very much!",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Platform 7, 15 minutes before. Thank you for your help!",
+      "features": [
+        "full_summary"
+      ]
+    },
+    "3": {
+      "text": "Platform 7, boarding at quarter past eleven. Thanks so much for sorting that out.",
+      "features": [
+        "full_summary",
+        "phrasal_verb"
+      ]
+    },
+    "4": {
+      "text": "Platform 7, boarding from quarter past. Thanks for being so understanding; you've saved my trip.",
+      "features": [
+        "full_summary",
+        "explains_effect"
+      ]
+    }
   }
 }

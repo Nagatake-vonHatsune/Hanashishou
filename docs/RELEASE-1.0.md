@@ -9,7 +9,7 @@ The current version is **0.9.0** (release candidate). Bump `package.json` to 1.0
 | # | Item | Status | Who |
 |---|---|---|---|
 | 1 | SPEC section 14 MVP acceptance criteria | ✅ Met; the offline e2e checks them on every change | Claude |
-| 2 | Three learnt languages (English, Japanese, Malay) in parity: 49 episodes / 102 scenes each, with tutorial, Level Check, game room and progress | ✅ Done | Claude |
+| 2 | Three learnt languages (English, Japanese, Malay) in parity: 53 episodes / 110 scenes each, with tutorial, Level Check, game room and progress | ✅ Done | Claude |
 | 3 | Classroom: exportable results card (print/PDF, share) | ✅ Done | Claude |
 | 4 | Classroom: two-student pair mode (one phone, take roles, swap each scene) | ✅ Done | Claude |
 | 5 | Progress dashboard and shareable report | ✅ Done | Claude |
@@ -27,7 +27,7 @@ The current version is **0.9.0** (release candidate). Bump `package.json` to 1.0
 
 ## After 1.0 (1.x)
 
-- **Content:** more episodes towards 139 per learnt language (currently 49), in batches of 3-4 in all three languages.
+- **Content:** more episodes towards 139 per learnt language (currently 53), in batches of 3-4 in all three languages.
 - **Recorded audio:** native volunteers record lines as static files. This stays free and works offline.
 - **Contributor template:** teachers write scenes in a shared sheet and Claude converts them.
 - **Out of scope while the app stays zero-cost:**

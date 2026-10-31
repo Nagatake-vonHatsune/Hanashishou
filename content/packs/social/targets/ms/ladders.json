@@ -1506,5 +1506,108 @@
         "affixed_verbs"
       ]
     }
+  },
+  "rsvp_partial": {
+    "1": {
+      "text": "Ya! Tapi saya tak boleh datang pukul 11. Saya ada latihan. Saya boleh datang malam.",
+      "features": [
+        "positive_agreement",
+        "contrast"
+      ]
+    },
+    "2": {
+      "text": "Mestilah! Tapi saya ada latihan sampai pukul 5, jadi saya cuma boleh datang makan malam. Okey tak?",
+      "features": [
+        "positive_agreement",
+        "condition_clause",
+        "tag_check"
+      ]
+    },
+    "3": {
+      "text": "Saya takkan lepaskan peluang ini! Cuma, saya ada latihan sampai pukul 5, jadi saya boleh hadir makan malam tapi bukan akad nikah. Tak apa?",
+      "features": [
+        "natural_idiom",
+        "condition_clause",
+        "tag_check",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Saya takkan lepaskan peluang ini! Malangnya, saya terikat dengan latihan sehingga pukul 5, jadi terpaksa terlepas akad nikah, tetapi saya pasti hadir untuk makan malam.",
+      "features": [
+        "natural_idiom",
+        "phrasal_verb",
+        "condition_clause",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "hold_kindly": {
+    "1": {
+      "text": "Maaf, saya tak boleh. Tapi saya datang makan malam, dan saya jumpa mak awak!",
+      "features": [
+        "apology_opener",
+        "offers_alternative"
+      ]
+    },
+    "2": {
+      "text": "Saya betul-betul minta maaf, saya tak boleh. Tapi saya ada untuk makan malam, dan saya nak sangat jumpa mak awak nanti.",
+      "features": [
+        "apology_opener",
+        "offers_alternative",
+        "positive_framing"
+      ]
+    },
+    "3": {
+      "text": "Saya pun harap boleh, sungguh. Tapi saya terus datang ke makan malam, dan saya pasti tegur mak awak.",
+      "features": [
+        "shows_empathy",
+        "offers_alternative",
+        "offers_own_action",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Saya benar-benar berharap boleh, tetapi ini urusan kerja yang tidak dapat dielakkan. Saya akan terus ke majlis makan malam, dan saya pasti akan mencari mak awak.",
+      "features": [
+        "shows_empathy",
+        "natural_idiom",
+        "offers_own_action",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "table_chat": {
+    "1": {
+      "text": "Ya, saya datang untuk makan malam. Saya kawan Aisyah. Awak pula?",
+      "features": [
+        "basic_statement",
+        "asks_back"
+      ]
+    },
+    "2": {
+      "text": "Ya, saya cuma boleh datang makan malam. Saya kawan Aisyah dari universiti. Awak kenal mereka macam mana?",
+      "features": [
+        "adds_detail",
+        "asks_back"
+      ]
+    },
+    "3": {
+      "text": "Ya, sayangnya saya cuma sempat makan malam. Saya kenal Aisyah dari universiti. Awak pula, pihak pengantin perempuan atau lelaki?",
+      "features": [
+        "adds_detail",
+        "offers_options",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Ya, malangnya kerja menghalang saya pagi tadi. Saya dan Aisyah sudah lama berkawan, sejak universiti. Awak pula, pihak pengantin perempuan atau lelaki?",
+      "features": [
+        "natural_idiom",
+        "adds_detail",
+        "offers_options",
+        "affixed_verbs"
+      ]
+    }
   }
 }

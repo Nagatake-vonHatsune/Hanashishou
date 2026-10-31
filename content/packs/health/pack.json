@@ -26,6 +26,10 @@
     "Pharmacist": {
       "name": "Pharmacist",
       "avatar": "💊"
+    },
+    "Nurse": {
+      "name": "Nurse",
+      "avatar": "🩺"
     }
   },
   "chapters": [
@@ -113,6 +117,24 @@
             }
           ],
           "emoji": "🏋️"
+        },
+        {
+          "id": "blood_test",
+          "story": "blood_test",
+          "minutes": 7,
+          "scenes": [
+            {
+              "id": "bt1_the_fast",
+              "minutes": 4,
+              "emoji": "☕🩸⏰"
+            },
+            {
+              "id": "bt2_the_results",
+              "minutes": 3,
+              "emoji": "📞📋🥗"
+            }
+          ],
+          "emoji": "🩸"
         }
       ]
     }

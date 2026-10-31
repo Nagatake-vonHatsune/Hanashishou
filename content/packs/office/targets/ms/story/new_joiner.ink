@@ -38,7 +38,7 @@ Farah: Terima kasih. Pengerusi syarikat, Puan Azula, beri ucapan alu-aluan masa 
 
 = opened
 ~ rel_farah += 1
-Farah: Saya dulu di agensi kecil di Pulau Pinang! Ini syarikat besar pertama saya. Err... pencetak di mana? Saya perlu cetak borang.
+Farah: Saya dulu di agensi kecil di Pulau Pinang! Ini syarikat besar pertama saya. Err... pencetak di mana? Saya perlu cetak borang. #remember: farah_from=Pulau Pinang
 Anda beritahu dia: di Tingkat 12, sebelah lif. #note: printer=Tingkat 12
 Anda sambut dia, kenalkan diri, dan tanya soalan supaya dia selesa sembang. #pattern: small_talk #framework: greet_name_detail
 -> DONE

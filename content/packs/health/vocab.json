@@ -977,5 +977,80 @@
       ],
       "answer": "nagging"
     }
+  },
+  "fast": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "go without food"
+    ],
+    "antonyms": [
+      "eat"
+    ],
+    "collocations": [
+      "fast for 10 hours",
+      "fasting blood test"
+    ],
+    "examples": {
+      "2": "Please fast for 10 hours.",
+      "3": "You've been fasting since last night, yes?"
+    },
+    "gap": {
+      "sentence": "Please ___ for 10 hours before the test.",
+      "distractors": [
+        "fat",
+        "feast"
+      ]
+    }
+  },
+  "own up": {
+    "band": 4,
+    "pos": "phrasal verb",
+    "synonyms": [
+      "admit",
+      "confess"
+    ],
+    "antonyms": [
+      "deny"
+    ],
+    "collocations": [
+      "own up to a mistake"
+    ],
+    "examples": {
+      "3": "I have to own up: I had a coffee.",
+      "4": "I should own up; I forgot to fast."
+    },
+    "gap": {
+      "sentence": "I should own ___: I had a coffee this morning.",
+      "distractors": [
+        "in",
+        "out"
+      ],
+      "answer": "up"
+    }
+  },
+  "borderline": {
+    "band": 4,
+    "pos": "adjective",
+    "synonyms": [
+      "marginal"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "borderline high",
+      "a borderline result"
+    ],
+    "examples": {
+      "3": "Your cholesterol is borderline.",
+      "4": "Is it borderline, or something to worry about?"
+    },
+    "gap": {
+      "sentence": "Is it ___, or something I should worry about?",
+      "distractors": [
+        "boundary",
+        "borderland"
+      ],
+      "answer": "borderline"
+    }
   }
 }

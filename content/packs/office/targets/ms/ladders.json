@@ -714,5 +714,106 @@
         "affixed_verbs"
       ]
     }
+  },
+  "give_feedback": {
+    "1": {
+      "text": "Boleh! Datanya sangat bagus. Tapi teks banyak sangat.",
+      "features": [
+        "specific_praise",
+        "contrast"
+      ]
+    },
+    "2": {
+      "text": "Boleh! Data awak memang bagus. Mungkin kurangkan teks pada setiap slaid?",
+      "features": [
+        "specific_praise",
+        "softer_modal"
+      ]
+    },
+    "3": {
+      "text": "Tentu. Datanya sangat kukuh. Saya cadangkan awak ringkaskan teks, supaya pelanggan fokus pada nombor awak.",
+      "features": [
+        "specific_praise",
+        "phrasal_verb",
+        "purpose_clause",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Dengan senang hati. Analisisnya memang mantap; cuma ringkaskan teks supaya nombor-nombor itu yang bercakap.",
+      "features": [
+        "specific_praise",
+        "natural_idiom",
+        "purpose_clause",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "reassure_junior": {
+    "1": {
+      "text": "Tak, ia bagus! Cuma letak satu idea pada setiap slaid.",
+      "features": [
+        "reassurance",
+        "direct_request"
+      ]
+    },
+    "2": {
+      "text": "Tak, langsung tak! Ia bagus. Cuma letak satu idea utama pada setiap slaid.",
+      "features": [
+        "reassurance",
+        "specific_praise"
+      ]
+    },
+    "3": {
+      "text": "Langsung tidak, bahagian yang susah sudah siap! Cuma satu ubah suai: satu perkara utama setiap slaid, dan butiran dalam nota.",
+      "features": [
+        "reassurance",
+        "natural_idiom",
+        "precise_detail",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Sama sekali tidak; bahagian yang sukar sudah selesai. Cuma satu ubah suai: satu mesej utama bagi setiap slaid, dengan butiran dalam nota penyampai. Dua puluh minit sahaja.",
+      "features": [
+        "reassurance",
+        "natural_idiom",
+        "time_estimate",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "praise_result": {
+    "1": {
+      "text": "Ini lebih bagus! Nombornya jelas sekarang.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Ini jauh lebih bagus! Nombornya betul-betul jelas sekarang.",
+      "features": [
+        "intensifier",
+        "specific_praise"
+      ]
+    },
+    "3": {
+      "text": "Ini peningkatan yang besar. Nombornya menonjol, dan tajuknya sendiri sudah bercerita.",
+      "features": [
+        "specific_praise",
+        "phrasal_verb",
+        "adds_second_point",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Peningkatan yang sangat ketara; nombornya jelas menonjol, dan jalan ceritanya boleh difahami melalui tajuk sahaja.",
+      "features": [
+        "specific_praise",
+        "natural_idiom",
+        "adds_second_point",
+        "affixed_verbs"
+      ]
+    }
   }
 }

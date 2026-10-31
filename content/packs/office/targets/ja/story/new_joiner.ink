@@ -39,7 +39,7 @@ VAR rel_farah = 0
 
 = opened
 ~ rel_farah += 1
-小川：福岡の小さい広告会社にいました！大きい会社は初めてで。あの…プリンターはどこですか。書類を印刷したくて。
+小川：福岡の小さい広告会社にいました！大きい会社は初めてで。あの…プリンターはどこですか。書類を印刷したくて。 #remember: farah_from=福岡
 あなたは教えます。12階の、エレベーターの横です。 #note: printer=12階
 歓迎して、自分のことを伝え、質問をして話しやすくしました。 #pattern: small_talk #framework: greet_name_detail
 -> DONE

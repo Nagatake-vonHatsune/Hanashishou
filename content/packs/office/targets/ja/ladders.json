@@ -698,5 +698,103 @@
         "humble_keigo"
       ]
     }
+  },
+  "give_feedback": {
+    "1": {
+      "text": "いいですよ！データはとてもいいです。でも、文字が多いですね。",
+      "features": [
+        "specific_praise",
+        "contrast"
+      ]
+    },
+    "2": {
+      "text": "もちろん！データはすごくいいですね。スライドの文字を少し減らしてみたらどうですか。",
+      "features": [
+        "specific_praise",
+        "softer_modal"
+      ]
+    },
+    "3": {
+      "text": "もちろん。データはしっかりしていますね。お客様が数字に集中できるように、文字を絞ってみるといいと思います。",
+      "features": [
+        "specific_praise",
+        "phrasal_verb",
+        "purpose_clause"
+      ]
+    },
+    "4": {
+      "text": "喜んで。分析は本当によくできていますね。あとは文字を絞れば、数字そのものが語ってくれると思いますよ。",
+      "features": [
+        "specific_praise",
+        "natural_idiom",
+        "purpose_clause",
+        "humble_keigo"
+      ]
+    }
+  },
+  "reassure_junior": {
+    "1": {
+      "text": "いいえ、いいですよ！1枚に一つのことだけ書いてください。",
+      "features": [
+        "reassurance",
+        "direct_request"
+      ]
+    },
+    "2": {
+      "text": "ううん、全然！よくできていますよ。1枚に大事なことを一つだけにすればいいんです。",
+      "features": [
+        "reassurance",
+        "specific_praise"
+      ]
+    },
+    "3": {
+      "text": "全然そんなことないですよ。いちばん大変なところはもう終わっています。1枚に要点を一つにして、細かいことはメモに回すだけです。",
+      "features": [
+        "reassurance",
+        "natural_idiom",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "そんなことはまったくありません。大変な部分はもうできていますから。1枚につき要点を一つに絞って、詳細はノートに移すだけです。20分もあれば直せると思いますよ。",
+      "features": [
+        "reassurance",
+        "natural_idiom",
+        "time_estimate",
+        "humble_keigo"
+      ]
+    }
+  },
+  "praise_result": {
+    "1": {
+      "text": "とてもよくなりました！数字がわかりやすいです。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "すごくよくなりましたね！数字がぱっと目に入ります。",
+      "features": [
+        "intensifier",
+        "specific_praise"
+      ]
+    },
+    "3": {
+      "text": "ぐっとよくなりましたね。数字が目に入りやすいし、見出しだけで話の流れがわかります。",
+      "features": [
+        "specific_praise",
+        "phrasal_verb",
+        "adds_second_point"
+      ]
+    },
+    "4": {
+      "text": "見違えるほどよくなりましたね。数字が一目で伝わりますし、見出しを追うだけでストーリーが理解できます。",
+      "features": [
+        "specific_praise",
+        "natural_idiom",
+        "adds_second_point",
+        "humble_keigo"
+      ]
+    }
   }
 }

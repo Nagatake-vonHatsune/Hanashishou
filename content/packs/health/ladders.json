@@ -347,5 +347,97 @@
         "condition_clause"
       ]
     }
+  },
+  "admit_coffee": {
+    "1": {
+      "text": "Sorry. I had a coffee this morning, with sugar.",
+      "features": [
+        "apology_opener",
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Actually, I'm sorry, I had a coffee with sugar this morning. I forgot.",
+      "features": [
+        "apology_opener",
+        "admits_missing"
+      ]
+    },
+    "3": {
+      "text": "I'm afraid not, sorry. I had a coffee with sugar this morning without thinking. Is that a problem?",
+      "features": [
+        "apology_opener",
+        "admits_missing",
+        "checks_guess"
+      ]
+    },
+    "4": {
+      "text": "I should own up: I had a sweet coffee this morning on autopilot. Does that affect the results?",
+      "features": [
+        "natural_idiom",
+        "admits_missing",
+        "indirect_request"
+      ]
+    }
+  },
+  "ask_rebook": {
+    "1": {
+      "text": "I want correct results. Can I come back tomorrow?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "I'd like the results to be right. Could I come back tomorrow morning?",
+      "features": [
+        "gives_reason",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "I'd rather get accurate results. Would it be possible to come back tomorrow morning instead?",
+      "features": [
+        "reason_phrase",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "I'd rather not skew the results. Would it be all right to rebook for first thing tomorrow?",
+      "features": [
+        "natural_idiom",
+        "possibility_question",
+        "specifies_time"
+      ]
+    }
+  },
+  "ask_results": {
+    "1": {
+      "text": "Thank you. Is it serious? What should I do?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Thanks for calling. Is it something serious? Do I need medicine?",
+      "features": [
+        "polite_opener",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Thanks for letting me know. Is it high enough that I need medicine, or is it more about diet for now?",
+      "features": [
+        "polite_opener",
+        "offers_options"
+      ]
+    },
+    "4": {
+      "text": "Thanks for the call. Just so I understand: is it borderline, or something I should be concerned about? And would you recommend medication at this stage?",
+      "features": [
+        "check_opener",
+        "offers_options",
+        "precise_noun"
+      ]
+    }
   }
 }

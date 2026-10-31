@@ -1469,5 +1469,105 @@
         "humble_keigo"
       ]
     }
+  },
+  "rsvp_partial": {
+    "1": {
+      "text": "うん！でも、11時は行けない。研修があるの。夜は行けるよ。",
+      "features": [
+        "positive_agreement",
+        "contrast"
+      ]
+    },
+    "2": {
+      "text": "もちろん！でも、5時まで研修があるから、二次会だけでもいい？",
+      "features": [
+        "positive_agreement",
+        "condition_clause",
+        "tag_check"
+      ]
+    },
+    "3": {
+      "text": "絶対行くよ！ただ、5時まで研修が入っていて、披露宴は無理なんだけど、二次会には行けるよ。それでもいい？",
+      "features": [
+        "natural_idiom",
+        "condition_clause",
+        "tag_check"
+      ]
+    },
+    "4": {
+      "text": "何があっても行くよ！ただ、あいにく5時まで研修があって、挙式と披露宴は欠席させてもらうことになるんだけど、二次会には必ず行くね。",
+      "features": [
+        "natural_idiom",
+        "phrasal_verb",
+        "condition_clause",
+        "humble_keigo"
+      ]
+    }
+  },
+  "hold_kindly": {
+    "1": {
+      "text": "ごめん、無理なの。でも、二次会には行くよ。お母さんにも会うね！",
+      "features": [
+        "apology_opener",
+        "offers_alternative"
+      ]
+    },
+    "2": {
+      "text": "本当にごめんね、行けないの。でも二次会には行くから、そのときにお母さんに会いたいな。",
+      "features": [
+        "apology_opener",
+        "offers_alternative",
+        "positive_framing"
+      ]
+    },
+    "3": {
+      "text": "行けたらよかったんだけど、本当に。でも二次会にはまっすぐ行くし、お母さんにも絶対あいさつするね。",
+      "features": [
+        "shows_empathy",
+        "offers_alternative",
+        "offers_own_action"
+      ]
+    },
+    "4": {
+      "text": "できることなら行きたいんだけど、どうしても抜けられない仕事でね。そのかわり、二次会には直行するし、お母さんには必ずごあいさつするから。",
+      "features": [
+        "shows_empathy",
+        "natural_idiom",
+        "offers_own_action",
+        "humble_keigo"
+      ]
+    }
+  },
+  "table_chat": {
+    "1": {
+      "text": "はい、二次会から来ました。美咲さんの友だちです。あなたは？",
+      "features": [
+        "basic_statement",
+        "asks_back"
+      ]
+    },
+    "2": {
+      "text": "はい、二次会からしか来られなかったんです。美咲さんとは大学の友だちで。どういうご関係ですか。",
+      "features": [
+        "adds_detail",
+        "asks_back"
+      ]
+    },
+    "3": {
+      "text": "ええ、残念ながら二次会からなんです。美咲さんとは大学からの付き合いで。新郎側と新婦側、どちらのお知り合いですか。",
+      "features": [
+        "adds_detail",
+        "offers_options"
+      ]
+    },
+    "4": {
+      "text": "ええ、あいにく昼間は仕事でして。美咲さんとは大学時代からの長い付き合いなんです。そちらは新郎側ですか、それとも新婦側ですか。",
+      "features": [
+        "natural_idiom",
+        "adds_detail",
+        "offers_options",
+        "humble_keigo"
+      ]
+    }
   }
 }

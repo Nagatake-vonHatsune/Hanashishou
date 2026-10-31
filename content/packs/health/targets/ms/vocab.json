@@ -877,5 +877,76 @@
         "mengantar"
       ]
     }
+  },
+  "puasa": {
+    "band": 2,
+    "pos": "verb",
+    "synonyms": [],
+    "antonyms": [
+      "makan"
+    ],
+    "collocations": [
+      "puasa sebelum ujian"
+    ],
+    "examples": {
+      "2": "Saya puasa sejak malam tadi.",
+      "3": "Awak perlu puasa 10 jam."
+    },
+    "gap": {
+      "sentence": "Awak sudah ___ sejak malam tadi, kan?",
+      "distractors": [
+        "pusing",
+        "pasang"
+      ]
+    }
+  },
+  "terlupa": {
+    "band": 2,
+    "pos": "verb",
+    "synonyms": [
+      "lupa"
+    ],
+    "antonyms": [
+      "ingat"
+    ],
+    "collocations": [
+      "saya terlupa"
+    ],
+    "examples": {
+      "2": "Maaf, saya terlupa.",
+      "3": "Saya terlupa tentang puasa."
+    },
+    "gap": {
+      "sentence": "Maaf, saya ___ tentang puasa.",
+      "distractors": [
+        "terlepas",
+        "terlambat"
+      ]
+    }
+  },
+  "berterus terang": {
+    "band": 4,
+    "pos": "verb",
+    "synonyms": [
+      "jujur"
+    ],
+    "antonyms": [
+      "berselindung"
+    ],
+    "collocations": [
+      "saya perlu berterus terang"
+    ],
+    "examples": {
+      "3": "Saya mahu berterus terang.",
+      "4": "Saya perlu berterus terang: saya minum kopi."
+    },
+    "gap": {
+      "sentence": "Saya perlu ___ terang: saya minum kopi pagi ini.",
+      "distractors": [
+        "bertemu",
+        "berterima"
+      ],
+      "answer": "berterus"
+    }
   }
 }

@@ -42,6 +42,10 @@
     "Server": {
       "name": "Waiter (Thai restaurant)",
       "avatar": "🍜"
+    },
+    "Ticket counter": {
+      "name": "Ticket counter (bus terminal)",
+      "avatar": "🎫"
     }
   },
   "chapters": [
@@ -263,6 +267,24 @@
             }
           ],
           "emoji": "🏨🛎️"
+        },
+        {
+          "id": "missed_bus",
+          "story": "missed_bus",
+          "minutes": 7,
+          "scenes": [
+            {
+              "id": "mb1_the_counter",
+              "minutes": 4,
+              "emoji": "🚌💨🎫"
+            },
+            {
+              "id": "mb2_the_platform",
+              "minutes": 3,
+              "emoji": "🕦🅿️🙏"
+            }
+          ],
+          "emoji": "🚌"
         }
       ]
     }

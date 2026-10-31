@@ -883,5 +883,100 @@
         "humble_keigo"
       ]
     }
+  },
+  "explain_missed": {
+    "1": {
+      "text": "すみません。バスに乗れませんでした。10時の仙台行きです。",
+      "features": [
+        "basic_statement",
+        "specifies_time"
+      ]
+    },
+    "2": {
+      "text": "すみません、10時の仙台行きに乗り遅れてしまったんです。道がすごく混んでいて。",
+      "features": [
+        "apology_opener",
+        "reason_phrase"
+      ]
+    },
+    "3": {
+      "text": "すみません、渋滞に巻き込まれて、10時の仙台行きに乗り遅れてしまいました。どうしたらいいでしょうか。",
+      "features": [
+        "apology_opener",
+        "natural_idiom",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "恐れ入ります。ひどい渋滞に巻き込まれてしまい、10時発の仙台行きに乗り遅れてしまいました。何か方法はございますでしょうか。",
+      "features": [
+        "apology_opener",
+        "natural_idiom",
+        "indirect_request",
+        "humble_keigo"
+      ]
+    }
+  },
+  "ask_change": {
+    "1": {
+      "text": "わかりました。次のバスに乗れますか。",
+      "features": [
+        "positive_agreement",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "わかりました。では、次のバスに変更してもらえませんか。",
+      "features": [
+        "positive_agreement",
+        "offers_alternative"
+      ]
+    },
+    "3": {
+      "text": "そうですよね。それなら、次の便に変更していただけますか。手数料がかかってもかまいません。",
+      "features": [
+        "positive_agreement",
+        "offers_alternative",
+        "conditional_offer"
+      ]
+    },
+    "4": {
+      "text": "ごもっともです。払い戻しは結構ですので、手数料がかかっても、次の便に振り替えていただくことは可能でしょうか。",
+      "features": [
+        "natural_idiom",
+        "offers_alternative",
+        "conditional_offer",
+        "humble_keigo"
+      ]
+    }
+  },
+  "thank_clerk": {
+    "1": {
+      "text": "C7番ですね。ありがとうございました！",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "C7番乗り場で、15分前からですね。助かりました、ありがとうございます！",
+      "features": [
+        "full_summary"
+      ]
+    },
+    "3": {
+      "text": "C7番乗り場、11時15分から乗車ですね。手続きしていただいて、本当にありがとうございました。",
+      "features": [
+        "full_summary",
+        "phrasal_verb"
+      ]
+    },
+    "4": {
+      "text": "C7番乗り場、11時15分から乗車ですね。ご丁寧に対応していただき、ありがとうございました。おかげで旅行があきらめずにすみました。",
+      "features": [
+        "full_summary",
+        "explains_effect",
+        "humble_keigo"
+      ]
+    }
   }
 }

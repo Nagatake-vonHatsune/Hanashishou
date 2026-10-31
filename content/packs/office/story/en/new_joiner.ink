@@ -39,7 +39,7 @@ Farah: Thanks. The chairperson, Ms Azula, gave the welcome talk at orientation. 
 
 = opened
 ~ rel_farah += 1
-Farah: I was at a small agency in Penang! This is my first big company. Um... where's the printer? I need to print my forms.
+Farah: I was at a small agency in Penang! This is my first big company. Um... where's the printer? I need to print my forms. #remember: farah_from=Penang
 You tell her: it's on Level 12, next to the lifts. #note: printer=Level 12
 You welcomed her, said who you are, and asked a question to open her up. #pattern: small_talk #framework: greet_name_detail
 -> DONE
