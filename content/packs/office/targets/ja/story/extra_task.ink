@@ -66,7 +66,7 @@ VAR rel_daniel = 0
 
 = next_time
 中村：先週は急にお願いしてごめんね。次も頼んでいいかな？
-* {band <= 2} [次は早く言ってください。手伝えます。 #tone: neutral #lvl: 1 #ladder: offer_help #speak]
+* {band <= 2} [次は早く言ってください。手伝います。 #tone: neutral #lvl: 1 #ladder: offer_help #speak]
 * {band <= 3} [次は、もっと早く言ってもらえたら手伝えます。 #tone: warm #lvl: 2 #ladder: offer_help #speak]
 * {band >= 3} [次は数日前に言ってもらえれば、喜んで手伝いますよ。 #tone: warm #lvl: 3 #ladder: offer_help #speak]
 * {band == 4} [次回もぜひお手伝いします。2、3日前に言っていただければ、予定を調整できますので。 #tone: warm #lvl: 4 #ladder: offer_help #speak #vocab: 調整]

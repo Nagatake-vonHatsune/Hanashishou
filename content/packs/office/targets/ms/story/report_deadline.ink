@@ -5,15 +5,15 @@ VAR band = 2
 VAR rel_priya = 0
 
 === o1_the_request ===
-Anda perlukan angka jualan suku ketiga daripada Priya di bahagian Kewangan sebelum mesyuarat hari Khamis. Sebelum menghantar mesej, cuba teka. #predict: office_tone #vocab: angka #vocab: mesyuarat
-* [Sopan dan khusus: apa, mengapa dan bila. #correct]
-* [Sangat ringkas, supaya tidak membuang masanya.]
-* [Panjang, dengan banyak permohonan maaf.]
+Anda perlu angka jualan suku ketiga daripada Priya di bahagian Kewangan sebelum mesyuarat hari Khamis. Sebelum hantar mesej, cuba teka. #predict: office_tone #vocab: angka #vocab: mesyuarat
+* [Sopan dan jelas: apa, kenapa dan bila. #correct]
+* [Sangat pendek, supaya tidak ambil masa dia.]
+* [Panjang, dengan banyak minta maaf.]
 -
 Priya: Hai! Maaf, sibuk sangat hari ni, tutup akaun hujung bulan. Ada apa? #explain: month_end #vocab: hujung bulan
 * {band <= 2} [Boleh hantar fail itu? #tone: neutral #lvl: 1 #ladder: ask_file #speak]
   Priya: Fail yang mana? Banyak sangat fail hari ni.
-  Anda menerangkan bahawa anda perlukan angka jualan suku ketiga untuk mesyuarat hari Khamis.
+  Anda cakap: anda perlu angka jualan suku ketiga untuk mesyuarat hari Khamis.
 * {band <= 3} [Bila ada masa, boleh tolong hantar fail itu? #tone: warm #lvl: 2 #ladder: ask_file #speak]
   ~ rel_priya += 1
   Priya: Boleh. Angka jualan suku ketiga, kan? #explain: ms_kan
@@ -23,17 +23,17 @@ Priya: Hai! Maaf, sibuk sangat hari ni, tutup akaun hujung bulan. Ada apa? #expl
 * {band == 4} [Kalau tidak menyusahkan, boleh hantar fail itu sebelum hari Khamis? Dengan itu, saya boleh kenal pasti apa-apa isu sebelum mesyuarat. #tone: warm #lvl: 4 #ladder: ask_file #speak #vocab: menyusahkan #vocab: kenal pasti]
   ~ rel_priya += 1
   Priya: Boleh, idea yang bagus. Angka jualan suku ketiga, kan? #explain: ms_kan
-* [Saya perlukan fail itu sekarang. #tone: blunt #lvl: 1]
+* [Saya perlu fail itu sekarang. #tone: blunt #lvl: 1]
   ~ rel_priya -= 1
   Priya: Sekarang? Alamak, saya tengah tutup akaun ni. Fail yang mana?
-  Anda menerangkan bahawa anda perlukan angka jualan suku ketiga untuk mesyuarat hari Khamis.
+  Anda cakap: anda perlu angka jualan suku ketiga untuk mesyuarat hari Khamis.
 -
 Priya: Okey, angka jualan suku ketiga. Saya boleh hantar sebelum hari Rabu, pukul 3 petang. Nanti saya maklumkan. #note: file=angka jualan suku ketiga #note: deadline=Rabu, pukul 3 petang #explain: ms_maklumkan #vocab: maklumkan #vocab: jualan
 Anda meminta dengan jelas: apa yang diperlukan, mengapa, dan bila. #pattern: request #framework: request_reason_deadline
 -> DONE
 
 === o2_not_ready ===
-Hari Rabu, pukul 4 petang. Fail belum sampai. Anda menghantar mesej kepada Priya.
+Hari Rabu, pukul 4 petang. Fail belum sampai. Anda hantar mesej kepada Priya.
 Priya: Maaf sangat, angka belum disahkan lagi. Bos saya masih semak.
 -> draft_loop
 
@@ -55,7 +55,7 @@ Priya: Maaf sangat, angka belum disahkan lagi. Bos saya masih semak.
   -> draft_loop
 + {band == 1} [Okey. Tolong hantar draf. #tone: neutral #lvl: 1 #ladder: accept_draft #speak]
   -> agreed
-+ {band <= 2} [Tidak mengapa. Boleh hantar draf hari ini dan versi akhir kemudian? #tone: warm #lvl: 2 #ladder: accept_draft #speak]
++ {band <= 2} [Tak apa. Boleh hantar draf hari ini dan versi akhir nanti? #tone: warm #lvl: 2 #ladder: accept_draft #speak]
   ~ rel_priya += 1
   -> agreed
 + {band >= 2} [Tiada masalah. Boleh hantar draf hari ini, dan angka muktamad selepas disahkan? #tone: warm #lvl: 3 #ladder: accept_draft #speak #vocab: muktamad]
@@ -67,8 +67,8 @@ Priya: Maaf sangat, angka belum disahkan lagi. Bos saya masih semak.
 
 = agreed
 Priya: Okey, saya hantar draf sekarang. Versi akhir sebelum hari Khamis, pukul 10 pagi, sebelum mesyuarat awak. #note: final=Khamis, pukul 10 pagi
-Latih permintaan ini. Susun frasa mengikut urutan yang betul. #game: phrase_fit:office_draft
-Anda mengubah kelewatan menjadi rancangan yang sesuai untuk kedua-dua pihak. #vocab: rancangan #pattern: negotiation #framework: propose_reason_confirm
+Latih ayat ini. Susun frasa ikut urutan yang betul. #game: phrase_fit:office_draft
+Anda tukar kelewatan jadi rancangan yang sesuai untuk dua-dua pihak. #vocab: rancangan #pattern: negotiation #framework: propose_reason_confirm
 -> DONE
 
 === o3_before_the_meeting ===
@@ -89,10 +89,10 @@ Encik Lim: Pukul berapa Priya kata versi akhir akan sampai? #recall: final
   -> thanks
 
 = thanks
-Pukul 9.50 pagi, angka akhir sampai. Anda membalas mesej Priya.
+Pukul 9.50 pagi, angka akhir sampai. Anda balas mesej Priya.
 * {band <= 2} [Terima kasih untuk fail itu. #tone: neutral #lvl: 1 #ladder: thank_colleague #speak]
   Priya: Sama-sama!
-* {band <= 3} [Terima kasih kerana menghantar angka itu dengan segera. #tone: warm #lvl: 2 #ladder: thank_colleague #speak #vocab: dengan segera]
+* {band <= 3} [Terima kasih sebab hantar angka itu dengan cepat. #tone: warm #lvl: 2 #ladder: thank_colleague #speak]
   ~ rel_priya += 1
   Priya: Tak ada masalah! Semoga berjaya dalam mesyuarat.
 * {band >= 3} [Terima kasih banyak-banyak kerana menghantar angka itu tepat pada masanya. Sangat membantu. #tone: warm #lvl: 3 #ladder: thank_colleague #speak #vocab: tepat pada masanya]
@@ -109,5 +109,5 @@ Pukul 9.50 pagi, angka akhir sampai. Anda membalas mesej Priya.
 -
 Sebelum mesyuarat, semak beberapa perkataan minggu ini. #game: vocab_quiz:office_words
 {rel_priya >= 2: Priya: Eh, nanti makan tengah hari sama-sama? Ada kedai nasi lemak baru kat bawah.|Priya: Okey, semoga berjaya dalam mesyuarat!}
-Anda berterima kasih untuk sesuatu yang khusus dan menyatakan mengapa ia penting. #pattern: thanks #framework: thank_specific_impact
+Anda ucap terima kasih untuk satu perkara yang khusus, dan cakap kenapa ia penting. #pattern: thanks #framework: thank_specific_impact
 -> DONE

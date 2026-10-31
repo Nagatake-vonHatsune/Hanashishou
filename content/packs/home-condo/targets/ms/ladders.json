@@ -7,7 +7,7 @@
       ]
     },
     "2": {
-      "text": "Helo, saya hendak melaporkan kebocoran. Ada air keluar dari siling bilik air saya.",
+      "text": "Helo, saya mahu buat aduan. Siling bilik air saya bocor, ada air keluar.",
       "features": [
         "polite_opener",
         "precise_noun"
@@ -17,7 +17,8 @@
       "text": "Helo, saya telefon untuk melaporkan kebocoran. Air menitis dari siling bilik air saya sejak pagi tadi.",
       "features": [
         "duration",
-        "precise_detail"
+        "precise_detail",
+        "affixed_verbs"
       ]
     },
     "4": {
@@ -25,7 +26,8 @@
       "features": [
         "formal_request",
         "adds_development",
-        "hedge"
+        "hedge",
+        "affixed_verbs"
       ]
     }
   },
@@ -37,7 +39,7 @@
       ]
     },
     "2": {
-      "text": "Maaf, saya bekerja masa itu. Bolehkah datang selepas pukul 6 petang?",
+      "text": "Maaf, saya kerja masa itu. Boleh datang lepas pukul 6 petang?",
       "features": [
         "apology_opener",
         "gives_reason",
@@ -48,7 +50,8 @@
       "text": "Maaf, saya berada di tempat kerja masa itu. Bolehkah datang selepas pukul 6 petang, atau pada pagi Sabtu?",
       "features": [
         "softened_refusal",
-        "offers_alternative"
+        "offers_alternative",
+        "affixed_verbs"
       ]
     },
     "4": {
@@ -76,14 +79,16 @@
       "text": "Saya hendak pastikan: saya tidak boleh guna bilik air ini selama dua hari, dan pejabat akan menghubungi pemilik unit atas?",
       "features": [
         "check_opener",
-        "adds_second_point"
+        "adds_second_point",
+        "affixed_verbs"
       ]
     },
     "4": {
       "text": "Supaya saya lebih jelas: saya perlu mengelak daripada menggunakan bilik air ini selama dua hari, dan pejabat pengurusan akan menghubungi pemilik unit di atas. Betul begitu?",
       "features": [
         "full_summary",
-        "standard_form"
+        "standard_form",
+        "affixed_verbs"
       ]
     }
   },
@@ -95,7 +100,7 @@
       ]
     },
     "2": {
-      "text": "Maaf mengganggu. Bunyi gerudi sangat kuat pada waktu pagi. Boleh mula lebih lewat?",
+      "text": "Maaf ganggu. Bunyi gerudi sangat kuat waktu pagi. Boleh mula lebih lewat?",
       "features": [
         "apology_opener",
         "direct_request"
@@ -105,7 +110,8 @@
       "text": "Maaf mengganggu. Saya bekerja dari rumah pada hari Sabtu, dan bunyi gerudi agak kuat. Bolehkah mula lewat sedikit?",
       "features": [
         "gives_reason",
-        "possibility_question"
+        "possibility_question",
+        "affixed_verbs"
       ]
     },
     "4": {
@@ -113,19 +119,20 @@
       "features": [
         "explains_effect",
         "passive_di",
-        "precise_detail"
+        "precise_detail",
+        "affixed_verbs"
       ]
     }
   },
   "remind_politely": {
     "1": {
-      "text": "Tolong ingatkan kontraktor: pukul 10 pagi.",
+      "text": "Tolong cakap dengan kontraktor: pukul 10 pagi.",
       "features": [
         "basic_request"
       ]
     },
     "2": {
-      "text": "Tidak mengapa, tetapi boleh ingatkan kontraktor supaya mula pukul 10?",
+      "text": "Tak apa, tapi boleh tolong cakap dengan kontraktor, mula pukul 10?",
       "features": [
         "reassurance",
         "softer_modal"
@@ -135,14 +142,16 @@
       "text": "Saya faham, perkara begini memang berlaku. Boleh tolong ingatkan kontraktor supaya mula pukul 10 pagi?",
       "features": [
         "shows_empathy",
-        "polite_request"
+        "polite_request",
+        "affixed_verbs"
       ]
     },
     "4": {
       "text": "Tidak mengapa, saya tahu memang susah hendak dikawal. Kalau tidak keberatan, boleh ingatkan kontraktor supaya mula pukul 10 pagi? Ini sangat membantu pada hari saya bekerja.",
       "features": [
         "indirect_request",
-        "impact_statement"
+        "impact_statement",
+        "affixed_verbs"
       ]
     }
   }

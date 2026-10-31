@@ -65,7 +65,7 @@ VAR band = 2
   -> change
 
 = change
-* {band <= 2} [火曜日は行けません。変えられますか。 #tone: neutral #lvl: 1 #ladder: reschedule #speak]
+* {band <= 2} [火曜日はだめです。ほかの日はありますか。 #tone: neutral #lvl: 1 #ladder: reschedule #speak]
 * {band <= 3} [すみません、火曜日は行けなくなりました。予約を変更できますか。 #tone: warm #lvl: 2 #ladder: reschedule #speak]
 * {band >= 3} [申し訳ありません、火曜日に急な用事が入ってしまいました。週の後半に変更していただくことはできますか。 #tone: warm #lvl: 3 #ladder: reschedule #speak #vocab: 急な用事]
 * {band == 4} [あいにく火曜日に予定が入ってしまいまして。木曜日か金曜日、できれば午前中に変更していただくことは可能でしょうか。 #tone: warm #lvl: 4 #ladder: reschedule #speak]

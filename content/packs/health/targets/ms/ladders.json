@@ -23,7 +23,8 @@
       "text": "Maaf, saya kurang biasa dengan istilah itu. Maksudnya, sama ada syarikat saya menanggung kos rawatan, atau saya bayar sendiri?",
       "features": [
         "explains_why",
-        "offers_options"
+        "offers_options",
+        "affixed_verbs"
       ]
     }
   },
@@ -44,7 +45,8 @@
     "3": {
       "text": "Saya demam sejak semalam, dan tekak saya agak sakit, terutamanya bila menelan.",
       "features": [
-        "adds_detail"
+        "adds_detail",
+        "affixed_verbs"
       ]
     },
     "4": {
@@ -52,19 +54,20 @@
       "features": [
         "natural_idiom",
         "adds_symptom",
-        "standard_form"
+        "standard_form",
+        "affixed_verbs"
       ]
     }
   },
   "ask_mc": {
     "1": {
-      "text": "Ya. Saya perlukan MC.",
+      "text": "Ya. Saya perlu MC.",
       "features": [
         "basic_request"
       ]
     },
     "2": {
-      "text": "Ya, boleh saya dapatkan MC untuk hari ini?",
+      "text": "Ya, boleh saya dapat MC untuk hari ini?",
       "features": [
         "polite_request",
         "specifies_time"
@@ -80,19 +83,20 @@
       "text": "Kalau boleh, ya. Bolehkah saya dapatkan MC untuk hari ini dan esok? Saya tidak mahu menjangkiti rakan sekerja.",
       "features": [
         "conditional_softener",
-        "considers_others"
+        "considers_others",
+        "affixed_verbs"
       ]
     }
   },
   "confirm_instructions": {
     "1": {
-      "text": "Okey. Tiga kali sehari, selepas makan, habiskan semua.",
+      "text": "Okey. Tiga kali sehari, lepas makan, makan sampai habis.",
       "features": [
         "basic_statement"
       ]
     },
     "2": {
-      "text": "Jadi, satu biji tiga kali sehari selepas makan, dan saya habiskan semua, betul?",
+      "text": "Jadi, satu biji tiga kali sehari lepas makan, dan saya makan sampai habis, betul?",
       "features": [
         "tag_check"
       ]
@@ -136,7 +140,8 @@
       "features": [
         "formal_request",
         "adds_detail",
-        "duration"
+        "duration",
+        "affixed_verbs"
       ]
     }
   },
@@ -159,14 +164,16 @@
       "features": [
         "gives_reason",
         "possibility_question",
-        "passive_di"
+        "passive_di",
+        "affixed_verbs"
       ]
     },
     "4": {
       "text": "Malangnya, ada urusan mendadak pada hari Selasa. Bolehkah temu janji saya dipindahkan ke hari Khamis atau Jumaat, sebaik-baiknya pada waktu pagi?",
       "features": [
         "softened_refusal",
-        "specifies_time"
+        "specifies_time",
+        "affixed_verbs"
       ]
     }
   }

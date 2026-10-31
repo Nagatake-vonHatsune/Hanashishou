@@ -56,7 +56,7 @@ You: 1203号室です。 #speak
 * [はい、明日の14時で。 #tone: neutral #lvl: 1]
   明日の14時には会議があることを思い出しました。無理です。 #explain: dont_agree_if_you_cant
   -> slot_loop
-+ {band == 1} [その時間はだめです。18時のあとに来られますか。 #tone: neutral #lvl: 1 #ladder: decline_slot #speak]
++ {band == 1} [その時間はだめです。18時のあとはどうですか。 #tone: neutral #lvl: 1 #ladder: decline_slot #speak]
   -> saturday
 + {band <= 2} [すみません、その時間は仕事なんです。18時以降は可能ですか。 #tone: warm #lvl: 2 #ladder: decline_slot #speak #vocab: 可能]
   ~ rel_office += 1

@@ -130,8 +130,16 @@ The build links them up and the student picks one in Settings ("I'm learning"). 
   under `ms:<pack>`).
 - Ladder features can be any key in `content/lang/en/shared.json` or `content/targets/<t>/en.json`; the target file
   also overrides the bracketed English examples so the "what this adds" notes show examples in the learnt language.
-- Malay: learner lines use standard Malay (Dewan Bahasa dan Pustaka spelling); other characters may use everyday
-  spoken forms (dah, kat, tak, boleh ... tak?) as long as an explainer points them out.
+- Malay, bands 1-2: no affixed verbs in the learner's lines or the narration (no be-/ber-, me-/meN-, meN-...-kan).
+  Use root words as people speak: jalan, tunggu, hantar, cakap, tolong, tak apa. Use the everyday loanword where
+  Malaysians do ("deadline", not "tarikh akhir"). Bands 3-4 bring in the affixed standard forms, tagged with the
+  `affixed_verbs` feature. Spelling follows Dewan Bahasa dan Pustaka. Other characters may use everyday spoken
+  forms (dah, kat, tak, boleh ... tak?) as long as an explainer points them out. Vocabulary cards at bands 1-2 are
+  root words.
+- Japanese: band 1 uses only grammar from Minna no Nihongo Shokyu I (Lessons 1-25, e.g. 〜てください, 〜たいです,
+  〜てもいいですか); band 2 adds Shokyu II (〜んです, 〜ていただけますか, potential forms); bands 3-4 follow the TRY!
+  N3-N1 grammar (cushion phrases, 〜ていただけないでしょうか, humble keigo).
+- Sources and their limits: [docs/sources.md](sources.md).
 
 ## Support languages (Japanese, Malay)
 

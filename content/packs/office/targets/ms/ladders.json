@@ -18,14 +18,16 @@
       "features": [
         "polite_request",
         "deadline",
-        "gives_reason"
+        "gives_reason",
+        "affixed_verbs"
       ]
     },
     "4": {
       "text": "Kalau tidak menyusahkan, boleh hantar fail itu sebelum hari Khamis? Dengan itu, saya boleh kenal pasti apa-apa isu sebelum mesyuarat.",
       "features": [
         "conditional_softener",
-        "purpose_clause"
+        "purpose_clause",
+        "affixed_verbs"
       ]
     }
   },
@@ -37,7 +39,7 @@
       ]
     },
     "2": {
-      "text": "Tidak mengapa. Boleh hantar draf hari ini dan versi akhir kemudian?",
+      "text": "Tak apa. Boleh hantar draf hari ini dan versi akhir nanti?",
       "features": [
         "reassurance",
         "two_step_plan"
@@ -47,14 +49,16 @@
       "text": "Tiada masalah. Boleh hantar draf hari ini, dan angka muktamad selepas disahkan?",
       "features": [
         "polite_request",
-        "condition_clause"
+        "condition_clause",
+        "affixed_verbs"
       ]
     },
     "4": {
       "text": "Itu sesuai untuk saya. Kalau awak boleh hantar draf hari ini, saya akan mula menyemaknya, dan awak boleh hantar angka yang disahkan apabila sudah siap.",
       "features": [
         "positive_agreement",
-        "offers_own_action"
+        "offers_own_action",
+        "affixed_verbs"
       ]
     }
   },
@@ -66,7 +70,7 @@
       ]
     },
     "2": {
-      "text": "Terima kasih kerana menghantar angka itu dengan segera.",
+      "text": "Terima kasih sebab hantar angka itu dengan cepat.",
       "features": [
         "reason_phrase"
       ]
@@ -75,14 +79,16 @@
       "text": "Terima kasih banyak-banyak kerana menghantar angka itu tepat pada masanya. Sangat membantu.",
       "features": [
         "intensifier",
-        "impact_statement"
+        "impact_statement",
+        "affixed_verbs"
       ]
     },
     "4": {
       "text": "Terima kasih kerana menghantar angka akhir sebelum mesyuarat. Saya tahu sekarang hujung bulan, jadi saya sangat menghargainya.",
       "features": [
         "shows_empathy",
-        "appreciation_verb"
+        "appreciation_verb",
+        "affixed_verbs"
       ]
     }
   },
@@ -94,37 +100,37 @@
       ]
     },
     "2": {
-      "text": "Maaf, hari Jumaat saya tidak boleh. Saya ada tarikh akhir. Mungkin boleh tanya Aisyah?",
+      "text": "Maaf, hari Jumaat saya tidak boleh. Saya ada deadline. Mungkin boleh tanya Aisyah?",
       "features": [
         "gives_reason",
         "offers_alternative"
       ]
     },
     "3": {
-      "text": "Maaf, saya tidak dapat mengambil panggilan itu pada hari Jumaat kerana ada tarikh akhir pukul 4. Bolehkah Aisyah tolong?",
+      "text": "Maaf, saya tidak dapat ambil panggilan itu pada hari Jumaat sebab ada deadline pukul 4. Bolehkah Aisyah tolong?",
       "features": [
         "softened_refusal",
-        "precise_detail",
-        "standard_form"
+        "precise_detail"
       ]
     },
     "4": {
       "text": "Saya memang hendak membantu, tetapi saya terikat dengan tarikh akhir pukul 4 pada hari Jumaat. Adakah membantu kalau saya beri taklimat kepada Aisyah, atau saya ambil panggilan susulan minggu depan?",
       "features": [
         "positive_framing",
-        "offers_options"
+        "offers_options",
+        "affixed_verbs"
       ]
     }
   },
   "offer_help": {
     "1": {
-      "text": "Lain kali, beritahu awal. Saya boleh tolong.",
+      "text": "Lain kali, cakap awal. Saya boleh tolong.",
       "features": [
         "basic_statement"
       ]
     },
     "2": {
-      "text": "Lain kali, kalau beritahu lebih awal, saya boleh tolong.",
+      "text": "Lain kali, kalau cakap lebih awal, saya boleh tolong.",
       "features": [
         "condition_clause"
       ]
@@ -132,14 +138,16 @@
     "3": {
       "text": "Kalau awak beritahu beberapa hari lebih awal lain kali, saya sudi membantu.",
       "features": [
-        "conditional_offer"
+        "conditional_offer",
+        "affixed_verbs"
       ]
     },
     "4": {
       "text": "Saya sudi membantu lain kali. Kalau beri notis dua tiga hari lebih awal, saya boleh rancang kerja saya.",
       "features": [
         "positive_agreement",
-        "conditional_offer"
+        "conditional_offer",
+        "affixed_verbs"
       ]
     }
   }

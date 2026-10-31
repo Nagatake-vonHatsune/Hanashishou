@@ -3,8 +3,8 @@
 VAR band = 2
 
 === d1_the_call ===
-Salah satu gigi anda terasa ngilu sejak seminggu. Anda menelefon klinik gigi untuk menempah pemeriksaan. Teka: apa yang akan ditanya dahulu? #predict: dental_first #vocab: ngilu
-* [Apa yang anda perlukan, kemudian nama anda. #correct]
+Satu gigi anda rasa ngilu sejak seminggu. Anda telefon klinik gigi untuk tempah pemeriksaan. Teka: apa mereka akan tanya dulu? #predict: dental_first #vocab: ngilu
+* [Apa yang anda perlu, kemudian nama anda. #correct]
 * [Butiran bank anda.]
 * [Alamat rumah anda.]
 -
@@ -17,7 +17,7 @@ Klinik Gigi: Selamat pagi, Smile Dental. Boleh saya bantu?
   Klinik Gigi: Hari ini penuh, tapi saya boleh tempahkan hari lain.
 -
 Klinik Gigi: Baik. Boleh saya dapatkan nama?
-Dalam babak ini, nama keluarga anda Tanaka. Anda menyebutnya sekali.
+Dalam babak ini, nama keluarga anda Tanaka. Anda sebut sekali.
 -> spell_loop
 
 = spell_loop
@@ -39,15 +39,15 @@ Dalam babak ini, nama keluarga anda Tanaka. Anda menyebutnya sekali.
 
 = booked
 Klinik Gigi: Terima kasih. Selasa, 4 haribulan, pukul 11 pagi, okey? Sila datang 10 minit lebih awal. #note: appt=Selasa, 4 haribulan, pukul 11 pagi #note: early=10 minit
-Latih permintaan tempahan ini. Bina ayat perkataan demi perkataan. #game: sentence_builder:dental_book_front
-Anda menyatakan keperluan anda, mengeja nama dengan jelas, dan mendapat masa. #pattern: clarification #framework: spell_it_out
+Latih ayat tempahan ini. Bina ayat satu demi satu perkataan. #game: sentence_builder:dental_book_front
+Anda cakap apa yang anda perlu, eja nama dengan jelas, dan dapat masa. #pattern: clarification #framework: spell_it_out
 -> DONE
 
 === d2_reschedule ===
-Hari Isnin. Pengurus anda memindahkan mesyuarat penting ke pagi Selasa. Anda menelefon Smile Dental semula.
+Hari Isnin. Pengurus anda pindah mesyuarat penting ke pagi Selasa. Anda telefon Smile Dental semula.
 Klinik Gigi: Smile Dental, selamat petang. Boleh saya bantu?
-* [Hai, saya Tanaka. Saya ada temu janji, tetapi perlu menukarnya. #tone: neutral]
-* [Helo, saya hendak menukar temu janji saya. #tone: warm]
+* [Hai, saya Tanaka. Saya ada temu janji, tapi saya perlu tukar. #tone: neutral]
+* [Helo, saya hendak tukar temu janji saya. #tone: warm]
 -
 -> appt_check
 
@@ -70,5 +70,5 @@ Klinik Gigi: Baik. Bila temu janji anda sekarang? #recall: appt
 * {band == 4} [Malangnya, ada urusan mendadak pada hari Selasa. Bolehkah temu janji saya dipindahkan ke hari Khamis atau Jumaat, sebaik-baiknya pada waktu pagi? #tone: warm #lvl: 4 #ladder: reschedule #speak #vocab: sebaik-baiknya]
 -
 Klinik Gigi: Tiada masalah. Khamis pukul 9.30 pagi, okey? Ingat, datang 10 minit lebih awal. #note: new_appt=Khamis pukul 9.30 pagi
-Anda memberi sebab, meminta perubahan, dan bersetuju dengan masa baharu. #pattern: negotiation #framework: propose_reason_confirm
+Anda beri sebab, minta tukar, dan setuju dengan masa baharu. #pattern: negotiation #framework: propose_reason_confirm
 -> DONE

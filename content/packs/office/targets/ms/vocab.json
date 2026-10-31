@@ -24,24 +24,63 @@
       ]
     }
   },
-  "tarikh akhir": {
-    "band": 2,
+  "deadline": {
+    "band": 1,
     "pos": "noun",
     "synonyms": [
-      "had masa"
+      "tarikh akhir"
     ],
     "antonyms": [],
+    "notes": {
+      "tarikh akhir": "formal; used in writing and official notices"
+    },
     "collocations": [
-      "tarikh akhir pukul 4",
+      "ada deadline",
+      "deadline pukul 4",
+      "kejar deadline"
+    ],
+    "examples": {
+      "1": "Saya ada deadline hari Jumaat.",
+      "3": "Deadline laporan itu pukul 4 petang, jadi saya tak boleh ambil panggilan."
+    },
+    "gap": {
+      "sentence": "Maaf, hari Jumaat saya tak boleh. Saya ada ___.",
+      "distractors": [
+        "cuti",
+        "makan"
+      ]
+    },
+    "nuance": {
+      "options": [
+        "deadline",
+        "tarikh akhir",
+        "tarikh lahir"
+      ],
+      "situation": "Anda cakap dengan kawan sepejabat: \"Hari Jumaat saya ada ___ pukul 4.\"",
+      "why": "In everyday office talk Malaysians say \"deadline\". \"Tarikh akhir\" is the formal written term (notices, letters); \"tarikh lahir\" is a birthday."
+    }
+  },
+  "tarikh akhir": {
+    "band": 4,
+    "pos": "noun",
+    "synonyms": [
+      "deadline"
+    ],
+    "antonyms": [],
+    "notes": {
+      "deadline": "what people say in conversation"
+    },
+    "collocations": [
+      "tarikh akhir permohonan",
       "sebelum tarikh akhir",
       "melepasi tarikh akhir"
     ],
     "examples": {
-      "2": "Tarikh akhirnya hari Jumaat.",
-      "4": "Kalau tidak dapat memenuhi tarikh akhir, beritahu pengurus lebih awal."
+      "3": "Tarikh akhir permohonan ialah 30 November.",
+      "4": "Kalau tidak dapat memenuhi tarikh akhir, maklumkan kepada pengurus lebih awal."
     },
     "gap": {
-      "sentence": "___ laporan itu ialah Jumaat, pukul 4 petang.",
+      "sentence": "___ permohonan ialah 30 November.",
       "distractors": [
         "Tarikh lahir",
         "Hari cuti"
@@ -83,7 +122,7 @@
     }
   },
   "menyemak": {
-    "band": 2,
+    "band": 3,
     "pos": "verb",
     "synonyms": [
       "memeriksa",

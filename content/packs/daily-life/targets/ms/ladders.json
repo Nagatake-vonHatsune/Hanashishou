@@ -24,7 +24,8 @@
       "text": "Maaf, nampaknya kita di pintu masuk yang berlainan. Saya di Pintu A, betul-betul di sebelah bank.",
       "features": [
         "shared_framing",
-        "precise_landmark"
+        "precise_landmark",
+        "affixed_verbs"
       ]
     }
   },
@@ -36,7 +37,7 @@
       ]
     },
     "2": {
-      "text": "Tidak mengapa, saya jalan ke Pintu B. Boleh tunggu di sana?",
+      "text": "Tak apa, saya jalan ke Pintu B. Boleh tunggu di sana?",
       "features": [
         "reassurance",
         "direct_request"
@@ -46,7 +47,8 @@
       "text": "Tiada masalah, saya jalan ke Pintu B. Boleh tolong tunggu dekat tempat menunggu teksi?",
       "features": [
         "polite_request",
-        "landmark"
+        "landmark",
+        "affixed_verbs"
       ]
     },
     "4": {
@@ -54,7 +56,8 @@
       "features": [
         "indirect_request",
         "address_term",
-        "time_estimate"
+        "time_estimate",
+        "affixed_verbs"
       ]
     }
   },
@@ -75,7 +78,8 @@
       "text": "Maaf atas salah faham tadi, dan terima kasih kerana menunggu.",
       "features": [
         "precise_noun",
-        "linked_clauses"
+        "linked_clauses",
+        "affixed_verbs"
       ]
     },
     "4": {
@@ -83,7 +87,8 @@
       "features": [
         "precise_detail",
         "appreciation_verb",
-        "address_term"
+        "address_term",
+        "affixed_verbs"
       ]
     }
   },
@@ -97,8 +102,7 @@
     "2": {
       "text": "Saya hendak roti canai satu dan teh tarik satu.",
       "features": [
-        "polite_opener",
-        "standard_form"
+        "polite_opener"
       ]
     },
     "3": {
@@ -142,7 +146,8 @@
       "text": "Maaf mengganggu, rasanya minuman ini untuk meja lain. Saya pesan teh tarik kurang manis.",
       "features": [
         "polite_opener",
-        "face_saving"
+        "face_saving",
+        "affixed_verbs"
       ]
     }
   }

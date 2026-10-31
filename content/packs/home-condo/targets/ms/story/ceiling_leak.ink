@@ -5,7 +5,7 @@ VAR band = 2
 VAR rel_office = 0
 
 === h1_report ===
-Air menitis dari siling bilik air anda. Anda menelefon pejabat pengurusan. Mula-mula, cuba teka. #predict: unit_first #vocab: menitis #vocab: siling #vocab: bilik air
+Air menitis dari siling bilik air anda. Anda telefon pejabat pengurusan. Mula-mula, cuba teka. #predict: unit_first #vocab: menitis #vocab: siling #vocab: bilik air
 * [Nombor unit anda. #correct]
 * [Nama penuh anda.]
 * [Berapa banyak air.]
@@ -14,7 +14,7 @@ Aini: Helo, pejabat pengurusan, Aini bercakap. Ya, boleh saya bantu? #vocab: pej
 * {band <= 2} [Ada air dari siling saya. #tone: neutral #lvl: 1 #ladder: report_problem #speak]
   Aini: Air dari siling? Bahagian mana dalam unit?
   Anda memberitahu Aini: bilik air, sejak pagi tadi.
-* {band <= 3} [Helo, saya hendak melaporkan kebocoran. Ada air keluar dari siling bilik air saya. #tone: warm #lvl: 2 #ladder: report_problem #speak #vocab: kebocoran]
+* {band <= 3} [Helo, saya mahu buat aduan. Siling bilik air saya bocor, ada air keluar. #tone: warm #lvl: 2 #ladder: report_problem #speak]
   ~ rel_office += 1
   Aini: Alamak. Sejak bila?
   Anda memberitahu Aini: sejak pagi tadi.
@@ -32,18 +32,18 @@ Aini: Helo, pejabat pengurusan, Aini bercakap. Ya, boleh saya bantu? #vocab: pej
 Aini: Alamak. Okey, unit nombor berapa? #explain: msian_alamak #vocab: unit
 You: Saya di unit 12-3A, Blok B. #speak
 Aini: Okey, 12-3A, Blok B. Unit di atas ialah 13-3A. Saya minta juruteknik kami periksa. #note: unit=12-3A #note: upstairs=13-3A #vocab: juruteknik #vocab: blok
-Anda menyatakan masalahnya, tempatnya, dan sejak bila. #pattern: complaint #framework: problem_place_time
+Anda cakap masalahnya, tempatnya, dan sejak bila. #pattern: complaint #framework: problem_place_time
 -> DONE
 
 === h2_the_visit ===
-Sejam kemudian, Aini menelefon anda semula.
-Aini: Juruteknik kami boleh datang esok, antara pukul 2 hingga 5 petang. Boleh ke tak? #explain: ms_boleh_tak #vocab: slot masa
+Sejam kemudian, Aini telefon anda semula.
+Aini: Juruteknik kami boleh datang esok, antara pukul 2 hingga 5 petang. Boleh ke tak? #explain: ms_boleh_tak
 -> slot_loop
 
 = slot_loop
 {stopping:
 - Anda bekerja esok petang. #loop: slot #stretch
-- Aini: Jadi macam mana? Juruteknik cuma ada slot itu esok. #loop: slot #stretch
+- Aini: Jadi macam mana? Juruteknik cuma ada slot itu esok. #loop: slot #stretch #vocab: slot
 - Aini: Maaf, saya perlu beri jawapan kepada juruteknik. Pukul berapa yang sesuai untuk anda? #loop: slot #stretch
 }
 * [Mungkin. #tone: neutral #lvl: 1]
@@ -58,10 +58,10 @@ Aini: Juruteknik kami boleh datang esok, antara pukul 2 hingga 5 petang. Boleh k
   -> slot_loop
 + {band == 1} [Saya tidak lapang masa itu. Boleh datang selepas pukul 6? #tone: neutral #lvl: 1 #ladder: decline_slot #speak]
   -> saturday
-+ {band <= 2} [Maaf, saya bekerja masa itu. Bolehkah datang selepas pukul 6 petang? #tone: warm #lvl: 2 #ladder: decline_slot #speak #vocab: bolehkah]
++ {band <= 2} [Maaf, saya kerja masa itu. Boleh datang lepas pukul 6 petang? #tone: warm #lvl: 2 #ladder: decline_slot #speak]
   ~ rel_office += 1
   -> saturday
-+ {band >= 2} [Maaf, saya berada di tempat kerja masa itu. Bolehkah datang selepas pukul 6 petang, atau pada pagi Sabtu? #tone: warm #lvl: 3 #ladder: decline_slot #speak #vocab: tempat kerja]
++ {band >= 2} [Maaf, saya berada di tempat kerja masa itu. Bolehkah datang selepas pukul 6 petang, atau pada pagi Sabtu? #tone: warm #lvl: 3 #ladder: decline_slot #speak #vocab: tempat kerja #vocab: bolehkah]
   ~ rel_office += 1
   -> saturday
 + {band >= 3} [Malangnya, saya bekerja sehingga pukul 6. Bolehkah juruteknik dihantar selepas itu, atau pada pagi Sabtu kalau itu lebih mudah? #tone: warm #lvl: 4 #ladder: decline_slot #speak #vocab: malangnya]
@@ -71,17 +71,17 @@ Aini: Juruteknik kami boleh datang esok, antara pukul 2 hingga 5 petang. Boleh k
 = saturday
 Aini: Lepas pukul 6 tak boleh, juruteknik habis kerja pukul 5. Tapi pagi Sabtu boleh. Sabtu, pukul 10 pagi, okey? #note: visit=Sabtu, pukul 10 pagi #explain: ms_lepas
 Anda bersetuju: Sabtu, pukul 10 pagi.
-Latih cara menolak dengan sopan. Susun frasa mengikut urutan yang betul. #game: phrase_fit:condo_decline
-Anda menolak dengan sopan, memberi sebab, dan menawarkan masa lain. #pattern: refusal #framework: acknowledge_reason_alternative
+Latih cara tolak dengan sopan. Susun frasa ikut urutan yang betul. #game: phrase_fit:condo_decline
+Anda tolak dengan sopan, beri sebab, dan cadang masa lain. #pattern: refusal #framework: acknowledge_reason_alternative
 -> DONE
 
 === h3_saturday ===
-Sabtu, pukul 9.55 pagi. Pondok pengawal menelefon anda. #vocab: pondok pengawal
+Sabtu, pukul 9.55 pagi. Pondok pengawal telefon anda. #vocab: pondok pengawal
 Pengawal: Helo, juruteknik dah sampai. Unit nombor berapa, ya? #explain: ms_dah
 -> unit_check
 
 = unit_check
-Apakah nombor unit yang anda berikan kepada pejabat pengurusan? #recall: unit
+Anda beri nombor unit apa kepada pejabat pengurusan? #recall: unit
 * [13-3A]
   Pengawal: 13-3A? Itu unit tingkat atas, bukan unit awak. #explain: check_notes #vocab: tingkat atas
   -> unit_check
@@ -108,5 +108,5 @@ Encik Raju: Pihak pengurusan akan maklumkan kepada pemilik. Jangan guna bilik ai
 -
 Encik Raju: Lepas dua hari, saya datang periksa lagi.
 Sebelum dia pergi, semak beberapa perkataan untuk situasi ini. #game: vocab_quiz:condo_words
-Anda mengulang arahan untuk memastikan anda faham. #pattern: clarification #framework: summarise_and_check
+Anda ulang arahan supaya anda pasti faham. #pattern: clarification #framework: summarise_and_check
 -> DONE

@@ -8,14 +8,14 @@ VAR band = 2
 VAR rel_driver = 0
 
 === s1_where_are_you ===
-Telefon anda berbunyi. Pemandu Grab anda sudah tiba. Sebelum membuka sembang, cuba teka soalan pertamanya. #predict: first_question #vocab: tiba #vocab: teka
-* [Di mana anda berada sekarang. #correct]
-* [Bagaimana anda akan membayar.]
-* [Jalan mana yang hendak diambil.]
+Telefon anda bunyi. Pemandu Grab anda sudah sampai. Sebelum buka sembang, cuba teka soalan pertama dia. #predict: first_question #vocab: sampai #vocab: teka
+* [Anda di mana sekarang. #correct]
+* [Cara anda bayar.]
+* [Jalan mana dia mahu ikut.]
 -
 Pemandu: Saya dah sampai kat Pintu B. Bos kat mana? #note: pickup=Pintu B #explain: ms_dah_kat
 Pemandu: Myvi warna perak, nombor plat VBK 2391. #note: car=Myvi warna perak #note: plate=VBK 2391 #vocab: nombor plat
-Anda mendongak. Papan tanda di atas anda tertulis Pintu A. #explain: two_entrances #vocab: mendongak #vocab: papan tanda
+Anda tengok atas. Papan tanda di atas tulis Pintu A. #explain: two_entrances #vocab: tengok #vocab: papan tanda
 * {band <= 2} [Saya di Pintu A. #tone: neutral #lvl: 1 #ladder: tell_location #speak]
   Pemandu: Pintu A ya? Okey, tunggu.
 * {band <= 3} [Maaf, saya di Pintu A, bukan Pintu B. #tone: warm #lvl: 2 #ladder: tell_location #speak]
@@ -31,7 +31,7 @@ Anda mendongak. Papan tanda di atas anda tertulis Pintu A. #explain: two_entranc
   ~ rel_driver -= 1
   Pemandu: Okey.
 -
-Pemandu senyap seketika. Anda telah memberitahu lokasi anda dengan jelas dan cepat. #vocab: senyap #pattern: clarification #framework: location_landmark_time
+Pemandu senyap sekejap. Anda sudah cakap lokasi anda dengan jelas dan cepat. #vocab: senyap #pattern: clarification #framework: location_landmark_time
 -> DONE
 
 === s2_meeting_point ===
@@ -57,7 +57,7 @@ Pemandu: Sori bos, Pintu A jalan sehala. Saya tak boleh berhenti situ, nanti pen
   -> meeting_loop
 + {band == 1} [Saya jalan ke Pintu B. #tone: neutral #lvl: 1 #ladder: meeting_point #speak]
   -> agreed
-+ {band <= 2} [Tidak mengapa, saya jalan ke Pintu B. Boleh tunggu di sana? #tone: warm #lvl: 2 #ladder: meeting_point #speak]
++ {band <= 2} [Tak apa, saya jalan ke Pintu B. Boleh tunggu di sana? #tone: warm #lvl: 2 #ladder: meeting_point #speak #vocab: tunggu]
   ~ rel_driver += 1
   -> agreed
 + {band >= 2} [Tiada masalah, saya jalan ke Pintu B. Boleh tolong tunggu dekat tempat menunggu teksi? #tone: warm #lvl: 3 #ladder: meeting_point #speak]
@@ -69,22 +69,22 @@ Pemandu: Sori bos, Pintu A jalan sehala. Saya tak boleh berhenti situ, nanti pen
 
 = agreed
 Pemandu: Okey, saya tunggu kat tempat menunggu teksi, Pintu B. Tak payah kelam-kabut. #note: meet=tempat menunggu teksi #explain: ms_tak_payah #vocab: kelam-kabut
-Hantar mesej ringkas untuk mengesahkan. Bina ayat perkataan demi perkataan. #game: sentence_builder:grab_wait_front #vocab: mengesahkan
-Anda mula berjalan. Rancangan yang kabur kini menjadi satu tempat berjumpa yang jelas. #vocab: kabur #vocab: jelas #pattern: negotiation #framework: propose_reason_confirm
+Hantar mesej pendek untuk sahkan. Bina ayat satu demi satu perkataan. #game: sentence_builder:grab_wait_front
+Anda mula jalan. Rancangan yang kabur kini jadi satu tempat jumpa yang jelas. #vocab: kabur #vocab: jelas #pattern: negotiation #framework: propose_reason_confirm
 -> DONE
 
 === s3_which_car ===
-Anda sampai di Pintu B. Tiga buah kereta perak sedang menunggu dekat tempat menunggu teksi.
+Anda sampai di Pintu B. Tiga kereta perak sedang tunggu dekat tempat menunggu teksi.
 Pemandu: Saya dah ada kat sini. Kereta perak, nampak saya tak?
 -> plate_check
 
 = plate_check
-Apakah nombor plat yang diberikan oleh pemandu? #recall: plate
+Pemandu beri nombor plat apa tadi? #recall: plate
 * [VKB 2391]
-  Anda mengetuk tingkap. Lelaki di dalam menggeleng. Itu bukan kereta anda. #explain: check_plate #vocab: mengetuk
+  Anda ketuk tingkap. Lelaki di dalam geleng kepala. Itu bukan kereta anda. #explain: check_plate #vocab: ketuk
   -> plate_check
 * [VBK 2931]
-  Anda melambai kepada pemandu itu. Dia kelihatan keliru. Kereta yang salah. #explain: check_plate #vocab: melambai #vocab: keliru
+  Anda lambai pada pemandu itu. Dia nampak keliru. Kereta yang salah. #explain: check_plate #vocab: lambai #vocab: keliru
   -> plate_check
 + [VBK 2391 #correct]
   Anda menyemak nombor plat: VBK 2391. Itulah kereta anda.
@@ -97,19 +97,19 @@ Pemandu: Sori ya, sana tak boleh berhenti. Kesian bos jalan jauh.
 * {band <= 3} [Maaf kerana lambat. Terima kasih kerana datang. #tone: warm #lvl: 2 #ladder: apologise_thank #speak]
   ~ rel_driver += 1
   Pemandu: Tak ada hal, bos.
-* {band >= 3} [Maaf atas salah faham tadi, dan terima kasih kerana menunggu. #tone: warm #lvl: 3 #ladder: apologise_thank #speak #vocab: salah faham #vocab: tunggu]
+* {band >= 3} [Maaf atas salah faham tadi, dan terima kasih kerana menunggu. #tone: warm #lvl: 3 #ladder: apologise_thank #speak #vocab: salah faham]
   ~ rel_driver += 1
   Pemandu: Alah, tak apa. Hari-hari jadi macam ni kat sini.
 * {band == 4} [Maaf atas salah faham tentang pintu tadi. Saya sangat menghargai encik sudi menunggu. #tone: warm #lvl: 4 #ladder: apologise_thank #speak #vocab: menghargai]
   ~ rel_driver += 1
   Pemandu: Alah, tak payah berterima kasih. Hari-hari jadi macam ni kat sini.
-* [Maaf sangat-sangat. Saya betul-betul minta maaf. Maaf kerana menyusahkan. #tone: formal #lvl: 1]
+* [Maaf sangat-sangat. Saya betul-betul minta maaf. Maaf, saya buat susah. #tone: formal #lvl: 1]
   Pemandu: Alah, tak payah minta maaf banyak kali! #explain: apology_brief
 * [Awak yang tunggu di pintu yang salah. #tone: blunt #lvl: 1]
   ~ rel_driver -= 1
   Pemandu: Hmm. Okey.
 -
-Selepas perjalanan, anda menghantar ucapan terima kasih dalam aplikasi. Kali ini, bina ayat dari belakang. #game: sentence_builder:grab_thanks_back #vocab: perjalanan
+Lepas sampai, anda hantar ucapan terima kasih dalam aplikasi. Kali ini, bina ayat dari belakang. #game: sentence_builder:grab_thanks_back
 {rel_driver >= 2: Pemandu: Terima kasih, bos! Lain kali tempah saya lagi, ya? Bagi lima bintang!|{rel_driver >= 0: Pemandu: Okey, terima kasih. Selamat jalan.|Pemandu: Okey.}}
-Perjalanan berakhir dengan baik. Anda mengakui masalah, meminta maaf sekali dan berterima kasih. #pattern: apology #framework: acknowledge_apologise_thank
+Perjalanan habis dengan baik. Anda akui masalah, minta maaf sekali dan ucap terima kasih. #vocab: perjalanan #pattern: apology #framework: acknowledge_apologise_thank
 -> DONE

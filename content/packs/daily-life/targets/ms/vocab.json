@@ -1,42 +1,37 @@
 {
-  "tiba": {
+  "sampai": {
     "band": 1,
     "pos": "verb",
     "synonyms": [
-      "sampai"
+      "tiba"
     ],
     "antonyms": [
-      "bertolak",
       "pergi"
     ],
+    "notes": {
+      "tiba": "more formal; same meaning"
+    },
     "collocations": [
-      "sudah tiba",
-      "tiba di",
-      "baru tiba"
+      "sudah sampai",
+      "sampai di",
+      "baru sampai"
     ],
     "examples": {
-      "1": "Pemandu sudah tiba.",
-      "3": "Pemandu anda tiba lebih awal dan sedang menunggu di Pintu B."
+      "1": "Pemandu sudah sampai.",
+      "3": "Pemandu anda sampai lebih awal dan sedang tunggu di Pintu B."
     },
     "gap": {
-      "sentence": "Pemandu Grab anda sudah ___. Dia menunggu di luar.",
+      "sentence": "Pemandu Grab anda sudah ___. Dia tunggu di luar.",
       "distractors": [
-        "bertolak",
-        "membayar"
+        "pergi",
+        "bayar"
       ]
     },
-    "usage": {
-      "wrong": [
-        "Saya tiba ke pejabat pukul lapan.",
-        "Pemandu tiba Pintu B."
-      ],
-      "why": "Use \"tiba di\" a place: \"tiba di pejabat\", \"tiba di Pintu B\". \"Sampai\" is the everyday word; \"tiba\" is a little more formal."
-    },
     "opposite": {
-      "sentence": "Pemandu baru tiba.",
-      "answer": "Pemandu baru bertolak.",
+      "sentence": "Pemandu baru sampai.",
+      "answer": "Pemandu baru pergi.",
       "distractors": [
-        "Pemandu baru sampai.",
+        "Pemandu baru tiba.",
         "Pemandu ada di sini."
       ]
     }
@@ -122,37 +117,31 @@
       ]
     }
   },
-  "mendongak": {
-    "band": 3,
+  "tengok": {
+    "band": 1,
     "pos": "verb",
     "synonyms": [
-      "melihat ke atas"
+      "lihat"
     ],
-    "antonyms": [
-      "menunduk",
-      "tunduk"
-    ],
+    "antonyms": [],
+    "notes": {
+      "lihat": "more standard",
+      "melihat": "standard written form"
+    },
     "collocations": [
-      "mendongak ke langit",
-      "mendongak melihat"
+      "tengok atas",
+      "tengok sini",
+      "cuba tengok"
     ],
     "examples": {
-      "3": "Anda mendongak dan melihat papan tanda.",
-      "4": "Dia mendongak ke arah papan tanda untuk memastikan nama pintu."
+      "1": "Tengok atas.",
+      "3": "Anda tengok atas dan nampak papan tanda Pintu A."
     },
     "gap": {
-      "sentence": "Anda ___ dan nampak papan tanda Pintu A.",
+      "sentence": "Anda ___ atas dan nampak papan tanda.",
       "distractors": [
-        "menunduk",
-        "menoleh"
-      ]
-    },
-    "opposite": {
-      "sentence": "Dia mendongak.",
-      "answer": "Dia menunduk.",
-      "distractors": [
-        "Dia melihat ke atas.",
-        "Dia menoleh."
+        "dengar",
+        "makan"
       ]
     }
   },
@@ -443,45 +432,45 @@
       ]
     }
   },
-  "mengetuk": {
-    "band": 2,
+  "ketuk": {
+    "band": 1,
     "pos": "verb",
     "synonyms": [],
     "antonyms": [],
     "collocations": [
-      "mengetuk pintu",
-      "mengetuk tingkap"
+      "ketuk pintu",
+      "ketuk tingkap"
     ],
     "examples": {
-      "2": "Saya mengetuk pintu.",
-      "3": "Anda mengetuk tingkap kereta itu perlahan-lahan."
+      "2": "Saya ketuk pintu.",
+      "3": "Anda ketuk tingkap kereta itu perlahan-lahan."
     },
     "gap": {
       "sentence": "Anda ___ tingkap kereta itu.",
       "distractors": [
-        "menendang",
-        "menulis"
+        "tendang",
+        "tulis"
       ]
     }
   },
-  "melambai": {
+  "lambai": {
     "band": 2,
     "pos": "verb",
     "synonyms": [],
     "antonyms": [],
     "collocations": [
-      "melambai tangan",
-      "melambai kepada"
+      "lambai tangan",
+      "lambai pada"
     ],
     "examples": {
-      "2": "Dia melambai kepada saya.",
-      "3": "Anda melambai kepada pemandu supaya dia nampak anda."
+      "2": "Dia lambai pada saya.",
+      "3": "Anda lambai pada pemandu supaya dia nampak anda."
     },
     "gap": {
-      "sentence": "Anda ___ kepada pemandu supaya dia nampak anda.",
+      "sentence": "Anda ___ pada pemandu supaya dia nampak anda.",
       "distractors": [
-        "memukul",
-        "menunjuk"
+        "pukul",
+        "tolak"
       ]
     }
   },
@@ -762,7 +751,7 @@
     }
   },
   "tersilap": {
-    "band": 2,
+    "band": 3,
     "pos": "verb",
     "synonyms": [
       "tersalah"
