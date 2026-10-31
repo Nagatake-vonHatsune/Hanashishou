@@ -31,15 +31,13 @@ finished, then shows a smaller "How to play (tutorial)" link at the bottom of th
 every node type once and its explainers (`explain.tut_*`) describe the app, so when a button or label changes in the
 UI, update the tutorial text in all three languages too.
 
-## Character cameos (Miku, Jinx, Azula)
+## Characters Miku, Jinx and Azula
 
-Sam's decision (31 Oct 2026): names and personality only, as subtle nods.
-- **Keep it personality only:** no weapon, power, place or item names, no plot, no art, no quotes, and nothing from the private Imperial Singularity lore.
-  - Miku: a cheerful singer who loves a crowd singing along, and leeks.
-  - Jinx: a chaotic inventor who loves a big bang and hates rules.
-  - Azula: a sharp, demanding perfectionist who respects honesty.
-- **Where they go:** the chapters whose ids start with `special-guests`. Browse shows the fan-tribute notice under these chapters, and Settings shows it too.
-- **Why so careful:** Riot's fan policy bars using its IP in apps without a licence, Paramount has no fan policy, and Crypton allows non-commercial fan works. Keeping the cameos to names and personality lowers the risk but does not remove it. Remove them if a rights holder asks.
+Sam's decision (31 Oct 2026, updated 1 Nov 2026): they appear as ordinary people in everyday roles, with names and personality only.
+- **Example roles:** going to a Miku concert, Azula as your manager, Jinx as the bike mechanic.
+- **Keep out:** weapon, power, place or item names, plot, art, quotes, and anything from the private Imperial Singularity lore.
+- **No notice:** the app shows no fan notice and never calls them cameos.
+- **If a rights holder objects:** rename or remove the characters.
 
 ## Linked conversations (long sessions)
 

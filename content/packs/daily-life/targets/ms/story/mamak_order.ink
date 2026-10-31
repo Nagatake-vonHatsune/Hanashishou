@@ -6,7 +6,8 @@ VAR rel_waiter = 0
 VAR iced = false
 
 === m1_order ===
-Pukul 10 malam. Anda dan seorang kawan duduk di sebuah kedai mamak yang sibuk. Teka apa pelayan akan tanya. #predict: mamak_first #explain: mamak
+Pukul 10 malam. Anda dan seorang kawan duduk di sebuah kedai mamak yang sibuk, di meja 12 (nombornya ada di bucu meja).
+Teka apa pelayan akan tanya. #predict: mamak_first #explain: mamak
 * [Apa yang anda hendak makan dan minum. #correct]
 * [Berapa orang yang akan datang.]
 * [Sama ada anda sudah tempah meja.]

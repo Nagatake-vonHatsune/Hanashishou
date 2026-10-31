@@ -1,4 +1,4 @@
-// Hanashishou 話匠 — Social Life / Miku moments / Negi for the hotpot (Japanese version; cameo: a cheerful singer)
+// Hanashishou 話匠 — Social Life / Miku moments / Negi for the hotpot (Japanese version; a cheerful singer)
 // Buy vegetables at a greengrocer for a friend's hotpot, then politely fix a mix-up (長ねぎ vs 青ねぎ).
 
 VAR band = 2

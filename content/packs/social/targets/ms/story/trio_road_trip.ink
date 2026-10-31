@@ -1,4 +1,4 @@
-// Hanashishou 話匠 — Social Life / All three / Road trip (Malay version; cameos: singer, inventor, perfectionist)
+// Hanashishou 話匠 — Social Life / All three / Road trip (Malay version; singer, inventor, perfectionist)
 // Three friends want three different trips: sum up and propose one plan; then clear up a rental desk's fuel policy.
 
 VAR band = 2

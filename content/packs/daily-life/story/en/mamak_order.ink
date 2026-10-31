@@ -6,7 +6,8 @@ VAR rel_waiter = 0
 VAR iced = false
 
 === m1_order ===
-It's 10pm. You and a friend sit down at a busy mamak restaurant. Guess what the waiter will ask. #predict: mamak_first #explain: mamak
+It's 10pm. You and a friend sit down at a busy mamak restaurant, at table 12 (the number is painted on the corner of the table).
+Guess what the waiter will ask. #predict: mamak_first #explain: mamak
 * [What you want to eat and drink. #correct]
 * [How many people are coming.]
 * [If you have a booking.]

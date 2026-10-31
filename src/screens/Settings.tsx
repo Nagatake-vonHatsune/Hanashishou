@@ -105,7 +105,6 @@ export function Settings() {
       </section>
       <FeedbackButton />
       <p class="muted small center">Hanashishou 話匠 · v{__APP_VERSION__}</p>
-      <p class="muted small center" data-testid="fan-notice">{t('about.fanNotice')}</p>
     </div>
   );
 }

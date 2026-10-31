@@ -1,4 +1,4 @@
-// Hanashishou 話匠 — Social Life / Azula moments / Not as ordered (cameo: a demanding perfectionist)
+// Hanashishou 話匠 — Social Life / Azula moments / Not as ordered (a demanding perfectionist)
 // A dish arrives wrong and your friend is ready to explode: raise it calmly with the waiter, then thank him.
 
 VAR band = 2

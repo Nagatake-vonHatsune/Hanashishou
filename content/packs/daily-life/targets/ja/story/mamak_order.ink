@@ -6,7 +6,8 @@ VAR rel_waiter = 0
 VAR firm = false
 
 === m1_order ===
-夜の10時。友だちと、混んでいるラーメン屋のカウンターに座りました。店員が何を聞くか考えてみましょう。 #predict: mamak_first #explain: ramen_shop #vocab: 混む #vocab: 店員
+夜の10時。友だちと、混んでいるラーメン屋のカウンターに座りました。席の番号は12番です（カウンターに番号が書いてあります）。
+店員が何を聞くか考えてみましょう。 #predict: mamak_first #explain: ramen_shop #vocab: 混む #vocab: 店員
 * [何を注文するか #correct]
 * [何人で来たか]
 * [予約があるか]

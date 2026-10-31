@@ -1,4 +1,4 @@
-// Hanashishou 話匠 — Social Life / Miku moments / Karaoke night (Japanese version; cameo: a cheerful singer)
+// Hanashishou 話匠 — Social Life / Miku moments / Karaoke night (Japanese version; a cheerful singer)
 // Book a karaoke room for two, then say no to singing solo, with a counter-offer.
 
 VAR band = 2

@@ -1,4 +1,4 @@
-// Hanashishou 話匠 — Social Life / Azula moments / Mock interview (Japanese version; cameo: a demanding perfectionist)
+// Hanashishou 話匠 — Social Life / Azula moments / Mock interview (Japanese version; a demanding perfectionist)
 // Your friend plays a tough interviewer: talk about yourself in order, then buy a moment and answer the weakness question.
 
 VAR band = 2

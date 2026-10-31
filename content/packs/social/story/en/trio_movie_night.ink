@@ -1,4 +1,4 @@
-// Hanashishou 話匠 — Social Life / All three / Movie night (cameos: singer, inventor, perfectionist)
+// Hanashishou 話匠 — Social Life / All three / Movie night (singer, inventor, perfectionist)
 // Choose a film for four people with three opinions, then buy seats together at a busy cinema.
 
 VAR band = 2

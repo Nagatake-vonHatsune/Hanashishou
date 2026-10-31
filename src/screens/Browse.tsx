@@ -23,7 +23,6 @@ export function Browse() {
           {pack.chapters.map((ch) => (
             <div key={ch.id} class="chapter">
               <h3>{cl(`chapter.${ch.id}.title`, pack.id)}</h3>
-              {ch.id.startsWith('special-guests') && <p class="muted small">ℹ️ {t('about.fanNotice')}</p>}
               {ch.episodes.map((ep) => {
                 const done = ep.scenes.filter((s) => profile.scenes[sceneKey(pack.id, ep.id, s.id)]?.completedAt).length;
                 return (

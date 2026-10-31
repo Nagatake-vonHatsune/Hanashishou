@@ -1,24 +1,25 @@
-// Hanashishou 話匠 — Social Life / Jinx moments / The bike shop (Japanese version; cameo: a chaotic inventor friend)
-// Describe a fault at a bike shop while a friend keeps suggesting "upgrades"; then agree to an extra cost with a condition.
+// Hanashishou 話匠 — Social Life / Jinx moments / The bike shop (Japanese version; Jinx: the mechanic, a chaotic inventor)
+// Describe a fault to a mechanic who keeps suggesting "upgrades"; then agree to an extra cost with a condition.
 
 VAR band = 2
 VAR rel_jinx = 0
 
 === bk1_the_fault ===
-ジンクスの自転車を自転車屋に持ってきました。先週、ジンクスが自分で「修理」したそうです。それから、ギアを変えるたびに大きなカチカチという音がします。 #explain: about_jinx
-店長：いらっしゃい！どうしました？
+自転車を小さな自転車屋に持ってきました。先週、自分で直そうとしたら、ギアを変えるたびに大きなカチカチという音がするようになりました。 #explain: about_jinx
+店長のジンクスは、プレゼントをもらったような顔で自転車を見ています。
+ジンクス：おっ、いじりがいがありそう！どうしました？
 -> fault_loop
 
 = fault_loop
 {stopping:
-- ジンクス：音楽が鳴るベルをつけてって言って。あとロケット。小さいやつ。 #loop: fault #stretch #explain: stay_on_topic
-- ジンクス：あ、ライトも！いっぱい！青いの！ #loop: fault #stretch
+- ジンクス：待って、その前に。音楽が鳴るベル、つけない？あとロケット。小さいやつ。 #loop: fault #stretch #explain: stay_on_topic
+- ジンクス：あ、ライトも！いっぱい！青いの！…で、どこが悪いんでしたっけ？ #loop: fault #stretch
 }
-* [ライトがほしいそうです。 #tone: neutral #lvl: 1]
-  店長：ライトはつけられますよ。でも、どこが悪いんですか。 #explain: stay_on_topic
+* [ライト？いいですね。 #tone: neutral #lvl: 1]
+  ジンクス：でしょ！ライト！…で、どこが悪いの？ #explain: stay_on_topic
   -> fault_loop
 * [壊れています。 #tone: neutral #lvl: 1]
-  店長：どんなふうに？ #explain: stay_on_topic
+  ジンクス：どんなふうに？「壊れてる」は大好きな言葉だけど、詳しく教えて。 #explain: stay_on_topic
   -> fault_loop
 + {band == 1} [ギアを変えると、音がします。聞いてください。直してください。 #tone: warm #lvl: 1 #ladder: describe_fault #speak]
   -> quote
@@ -26,19 +27,19 @@ VAR rel_jinx = 0
   -> quote
 + {band >= 2} [ギアを変えるたびに、大きなカチカチという音がするんです。ほら、こんな感じです。見ていただけますか。 #tone: warm #lvl: 3 #ladder: describe_fault #speak #vocab: たびに]
   -> quote
-+ {band >= 3} [ギアを切り替えるたびに大きな音がするんです。お聞かせしますね。素人が自分で直そうとしたので、一度しっかり点検していただけないでしょうか。 #tone: warm #lvl: 4 #ladder: describe_fault #speak #vocab: 点検]
++ {band >= 3} [ギアを切り替えるたびに大きな音がするんです。お聞かせしますね。自分で直そうとしてしまったので、一度しっかり点検していただけないでしょうか。 #tone: warm #lvl: 4 #ladder: describe_fault #speak #vocab: 点検]
   -> quote
 
 = quote
 ~ rel_jinx += 1
-店長：うん、ギアですね。木曜日の17時以降にできます。4500円です。 #note: ready=木曜日 #note: price=4500円 #vocab: ギア
-ジンクス：…で、ロケットは？だめ？そっか。
+ジンクス：うん、ギアだね。木曜日の17時以降にできます。4500円です。 #note: ready=木曜日 #note: price=4500円 #vocab: ギア
+ジンクス：…で、ロケットは？だめ？そっか。覚えとくね。
 何が悪いかを言い、実際に見せて、一つはっきりお願いしました。 #pattern: complaint #framework: problem_proof_request
 -> DONE
 
 === bk2_the_call ===
-水曜日。自転車屋から電話です。
-店長：自転車屋です。すみません、部品を一つ交換しないといけなくて。あと2000円かかって、木曜日じゃなくて土曜日になります。
+水曜日。自転車屋のジンクスから電話です。
+ジンクス：自転車屋のジンクスです！悪いニュースといいニュース。悪いほう：部品を一つ替えないといけなくて、あと2000円、できあがりは木曜じゃなくて土曜日。いいほう：原因がわかったよ。爆発しかけてた。うそうそ！たぶん。
 -> price_check
 
 = price_check
@@ -54,16 +55,16 @@ VAR rel_jinx = 0
   -> agree
 
 = agree
-ジンクスは日曜日の朝、自転車で出かける予定があります。
+あなたは日曜日の朝、自転車で出かける予定があります。
 * {band <= 2} [わかりました。でも、土曜日に終わらせてください。日曜日に使います。 #tone: warm #lvl: 1 #ladder: agree_extra #speak]
 * {band <= 3} [わかりました、大丈夫です。土曜日までにできますか。日曜日の朝に使うんです。 #tone: warm #lvl: 2 #ladder: agree_extra #speak]
 * {band >= 3} [大丈夫です、お願いします。ただ、日曜の朝一番に使うので、土曜日の午後までに仕上げていただけますか。 #tone: warm #lvl: 3 #ladder: agree_extra #speak #vocab: 仕上げる]
 * {band == 4} [承知しました、その部品でお願いします。一点だけ、日曜の朝一番に使う予定なので、土曜日の午後までに必ず仕上げていただけると助かります。 #tone: warm #lvl: 4 #ladder: agree_extra #speak #vocab: 朝一番]
 * [なんでそんなに高いんですか。 #tone: blunt #lvl: 1]
-  店長：部品代なんですよ、すみません。注文しますか、しませんか。 #explain: yes_with_a_condition
+  ジンクス：部品代だってば、私のせいじゃないよ！注文する？しない？ #explain: yes_with_a_condition
 -
-店長：土曜日の15時までに。約束します。
+ジンクス：土曜日の15時までに。約束。指切りしてもいいよ。
 確認しましょう。言葉を並べてください。 #game: sentence_builder:bike_confirm_front
-ジンクス：日曜の予定、セーフ！さて、ロケットの件だけど… 🚀
+{rel_jinx >= 1: ジンクス：じゃあ土曜日に！ベルをおまけでつけとくね。ふつうのやつ。たぶん。🔔|ジンクス：はーい、じゃあね！}
 引き受けて、条件を一つはっきり伝えました。 #pattern: negotiation #framework: yes_with_condition
 -> DONE

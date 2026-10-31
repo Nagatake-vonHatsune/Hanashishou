@@ -1,4 +1,4 @@
-// Hanashishou 話匠 — Social Life / All three / The surprise party (cameos: singer, inventor, perfectionist)
+// Hanashishou 話匠 — Social Life / All three / The surprise party (singer, inventor, perfectionist)
 // Plan a surprise party with two very different helpers, then order a cake by phone and spell the name.
 
 VAR band = 2

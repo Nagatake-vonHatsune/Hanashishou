@@ -1,4 +1,4 @@
-// Hanashishou 話匠 — Social Life / Jinx moments / House rules (Malay version; cameo: a chaotic inventor friend)
+// Hanashishou 話匠 — Social Life / Jinx moments / House rules (Malay version; a chaotic inventor friend)
 // A friend keeps adding her own rules to a board game: sum them up and check, then suggest a rematch time.
 
 VAR band = 2

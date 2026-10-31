@@ -1,4 +1,4 @@
-// Hanashishou 話匠 — Social Life / Jinx moments / Quiet, please (Malay version; cameo: a chaotic inventor friend)
+// Hanashishou 話匠 — Social Life / Jinx moments / Quiet, please (Malay version; a chaotic inventor friend)
 // Ask a restless friend to keep it down in a library, then apologise to the librarian and book a room.
 
 VAR band = 2

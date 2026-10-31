@@ -1,11 +1,11 @@
-// Hanashishou 話匠 — Social Life / Azula moments / The group project (cameo: a demanding perfectionist)
-// Your project partner wants to do everything herself: propose a fair split, then ask what exactly to fix in your draft.
+// Hanashishou 話匠 — Social Life / Azula moments / The group project (Azula: your manager, a demanding perfectionist)
+// Your manager wants to do everything herself: propose a fair split, then ask what exactly to fix in your draft.
 
 VAR band = 2
 VAR rel_azula = 0
 
 === gp1_who_does_what ===
-You and Azula have a joint presentation for your evening class. It's due on Friday at 9am. #note: deadline=Friday at 9am #explain: about_azula
+Your manager, Azula, has asked you to help with a client presentation. It's due on Friday at 9am. #note: deadline=Friday at 9am #explain: about_azula
 Azula: Here's the plan. I'll do the research, the writing, the design and the presentation. You can... choose the font.
 -> split_loop
 
@@ -16,25 +16,25 @@ Azula: Here's the plan. I'll do the research, the writing, the design and the pr
 - Azula: You're still not happy. Then tell me, what exactly do you want? #loop: split #stretch
 }
 * [OK, I'll choose the font. #tone: neutral #lvl: 1]
-  You'd learn nothing, and the teacher marks you both. #explain: fair_split
+  You'd learn nothing, and you want the client to see your work too. #explain: fair_split
   -> split_loop
 * [That's not fair! #tone: blunt #lvl: 1]
   ~ rel_azula -= 1
-  Azula: Life isn't fair. Results are what count. #explain: fair_split
+  Azula: Fairness isn't a metric. Results are. #explain: fair_split
   -> split_loop
-+ {band == 1} [I want to help. You do the research. I do the slides and speak too. OK? #tone: warm #lvl: 1 #ladder: propose_split #speak]
++ {band == 1} [I want to help. You do the research. I can do the slides and present too. Is that OK? #tone: warm #lvl: 1 #ladder: propose_split #speak]
   -> split
-+ {band <= 2} [I want to do my part too. How about you do the research, and I do the slides? We can both present. #tone: warm #lvl: 2 #ladder: propose_split #speak]
++ {band <= 2} [I'd like to do my part too. How about you do the research, and I do the slides? We could both present. #tone: warm #lvl: 2 #ladder: propose_split #speak]
   -> split
 + {band >= 2} [I know you want it perfect, and so do I. How about you lead the research, I build the slides, and we each present half? #tone: warm #lvl: 3 #ladder: propose_split #speak]
   -> split
-+ {band >= 3} [You clearly care about getting it right, and so do I. What if you take the lead on research, I handle the slides, and we split the presentation? We'd both get marked fairly. #tone: warm #lvl: 4 #ladder: propose_split #speak #vocab: take the lead]
++ {band >= 3} [You clearly care about getting it right, and so do I. What if you take the lead on research, I handle the slides, and we split the presentation? The client would see the whole team. #tone: warm #lvl: 4 #ladder: propose_split #speak #vocab: take the lead]
   -> split
 
 = split
 ~ rel_azula += 1
-Azula: ...Fine. Half each. But my half will be better.
-You said what she wanted, proposed a plan that included you both, and checked she agreed. #pattern: negotiation #framework: summarise_propose_check
+Azula: ...Fine. Half each. But my half will be better. Don't tell the client I said that.
+You said what your manager wanted, proposed a plan that included you both, and checked she agreed. #pattern: negotiation #framework: summarise_propose_check
 -> DONE
 
 === gp2_the_draft ===

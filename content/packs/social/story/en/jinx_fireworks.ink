@@ -1,5 +1,5 @@
 // Hanashishou 話匠 — Social Life / Special guests / Jinx: Fireworks
-// Jinx (cameo: a chaotic inventor friend) brings home-made fireworks to your party. Say yes, with clear conditions.
+// Jinx (a chaotic inventor friend) brings home-made fireworks to your party. Say yes, with clear conditions.
 
 VAR band = 2
 VAR rel_jinx = 0

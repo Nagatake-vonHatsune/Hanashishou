@@ -1,4 +1,4 @@
-// Hanashishou 話匠 — Social Life / Miku moments / A sore throat (Malay version; cameo: a cheerful singer)
+// Hanashishou 話匠 — Social Life / Miku moments / A sore throat (Malay version; a cheerful singer)
 // Your friend loses her voice before a show: check what she needs, then describe her symptoms at a pharmacy.
 
 VAR band = 2

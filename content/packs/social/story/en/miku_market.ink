@@ -1,4 +1,4 @@
-// Hanashishou 話匠 — Social Life / Miku moments / Leeks for the hotpot (cameo: a cheerful singer)
+// Hanashishou 話匠 — Social Life / Miku moments / Leeks for the hotpot (a cheerful singer)
 // Buy vegetables at a market for a friend's hotpot, then politely fix a mix-up.
 
 VAR band = 2
