@@ -162,6 +162,19 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `prog.name` | Name on the report (optional, not saved) | レポートに載せる名前（任意、保存されません） | Name to put on the report (optional, not saved) | Nama pada laporan (pilihan, tidak disimpan) |
 | `prog.name.ph` | Your name | 名前 | Name | Nama anda |
 | `prog.print` | Print or save as PDF | 印刷・PDFで保存 | Print / save as PDF | Cetak atau simpan sebagai PDF |
+| `results.shareCard` | Share results card | 結果カードを共有 | Share the results card | Kongsi kad keputusan |
+| `pair.link` | Pair | ペア | Pair | Berpasangan |
+| `pair.title` | Play with a partner | ペアで練習 | Practise in pairs | Main berpasangan |
+| `pair.intro` | Two students, one phone. One answers as "You"; the other is the voice of everyone else and reads their lines aloud. Swap at every new scene. | 二人で一台のスマホを使います。一人が「あなた」として答え、もう一人がほかの登場人物の声になって、せりふを声に出して読みます。シーンが変わるたびに交代します。 | Two people use one phone. One answers as "you"; the other becomes the voice of the other characters and reads their lines aloud. Swap each time the scene changes. | Dua pelajar, satu telefon. Seorang menjawab sebagai "Anda"; seorang lagi menjadi suara watak lain dan membaca baris mereka dengan kuat. Bertukar setiap kali babak baru bermula. |
+| `pair.step1` | The reader reads each character line aloud, with feeling. The app stays quiet. | 読む人は、登場人物のせりふを気持ちを込めて声に出して読みます。アプリは読み上げません。 | The reader reads the characters' lines aloud with feeling. The app does not read aloud. | Pembaca membaca setiap baris watak dengan kuat dan penuh perasaan. Aplikasi tidak bersuara. |
+| `pair.step2` | The answerer chooses a reply and says it to the reader, face to face. | 答える人は返事を選んで、読む人に向かって直接言います。 | The answerer chooses a reply and says it directly to the reader. | Penjawab memilih jawapan dan menyebutnya terus kepada pembaca, bersemuka. |
+| `pair.step3` | At the next scene, swap roles. The results at the end are shared. | 次のシーンで役を交代します。最後の結果は二人の結果です。 | In the next scene, swap roles. The final result belongs to both. | Pada babak seterusnya, tukar peranan. Keputusan di akhir ialah keputusan bersama. |
+| `pair.nameA` | Student A (answers first) | Aさん（先に答える人） | Person A (the one who answers first) | Pelajar A (menjawab dulu) |
+| `pair.nameB` | Student B (reads first) | Bさん（先に読む人） | Person B (the one who reads first) | Pelajar B (membaca dulu) |
+| `pair.start` | Start | 始める | Start | Mula |
+| `pair.turn` | {answer} answers · {read} reads the other lines aloud | {answer}さんが答える・{read}さんがほかのせりふを読む | {answer} answers, {read} reads the other lines | {answer} menjawab · {read} membaca baris lain dengan kuat |
+| `pair.swapped` | roles swapped | 役を交代しました | roles swapped | peranan bertukar |
+| `pair.reads` | {name} reads | {name}さんが読む | {name} reads | {name} baca |
 | `home.browse` | Browse | エピソード一覧 |  | Semak imbas |
 | `home.random` | Random scene | ランダムなシーン |  | Babak rawak |
 | `home.vocab` | Vocabulary | 単語 |  | Perbendaharaan kata |

@@ -14,6 +14,7 @@ export interface PlayContextValue {
   lineText: 'show' | 'tap';
   canSpeak: boolean;
   say: (text: string, slow?: boolean) => void;
+  pairReader?: string; // pair mode: the student who reads the other characters' lines aloud
 }
 
 export const PlayContext = createContext<PlayContextValue>(null as unknown as PlayContextValue);

@@ -157,6 +157,26 @@ try {
   await page.screenshot({ path: 'test-results/19-report.png', fullPage: true });
   console.log('  ✓ progress dashboard and report work offline');
 
+  // Classroom: pair mode (two students, one phone) and the results card export.
+  await page.evaluate(() => (location.hash = '#/play/daily-life/grab_pickup?pair=1'));
+  await page.getByTestId('pair-a').fill('Aiko');
+  await page.getByTestId('pair-start').click();
+  if (!(await page.getByTestId('pair-banner').innerText()).includes('Aiko answers')) throw new Error('pair banner missing');
+  for (let i = 0; i < 10 && !(await page.locator('.pair-tag').count()); i++) {
+    if (!(await tryClick('[data-testid=continue]'))) await tryClick('.choice');
+    await page.waitForTimeout(150);
+  }
+  if (!(await page.locator('.pair-tag').count())) throw new Error('pair mode: character lines are not marked for the reader');
+  await shot('20-pair-mode');
+  const lastId = await page.evaluate(() => new Promise((res) => {
+    const r = indexedDB.open('hanashishou');
+    r.onsuccess = () => { const g = r.result.transaction('profile').objectStore('profile').get('history'); g.onsuccess = () => res(g.result.at(-1).id); };
+  }));
+  await page.evaluate((id) => (location.hash = `#/results/${id}`), lastId);
+  await page.getByTestId('results-print').waitFor();
+  await page.getByTestId('results-share').waitFor();
+  console.log('  ✓ pair mode and results card export work offline');
+
   // 4. Vocabulary Trainer: words were added from play; run a review.
   await page.evaluate(() => (location.hash = '#/vocab'));
   await page.getByTestId('vocab-due').waitFor();

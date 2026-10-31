@@ -304,7 +304,7 @@ select { min-height: 44px; border-radius: 10px; border: 1px solid var(--line); b
 .trend { list-style: none; padding: 0; margin: 0; display: flex; gap: 6px; align-items: flex-end; height: 140px; }
 .trend li { flex: 1; height: 100%; }
 .trend a { display: flex; flex-direction: column; justify-content: flex-end; height: 100%; text-decoration: none; align-items: center; gap: 4px; }
-.trend .bar { width: 100%; background: var(--accent); border-radius: 6px 6px 0 0; min-height: 6px; }
+.trend .bar { width: 100%; background: var(--accent); border-radius: 6px 6px 0 0; min-height: 6px; max-height: calc(100% - 16px); }
 .trend .date { font-size: 0.6rem; color: var(--muted); }
 .status-offline-ready { border-color: var(--good); }
 .status-online-only, .status-none, .status-unsupported { border-color: var(--miss); }
@@ -483,3 +483,9 @@ table.compare th, table.compare td { text-align: left; padding: 6px 4px; border-
   .report-page { border: 0; padding: 0; }
 }
 .stat .bar-track { flex: none; }
+
+/* ---------- Pair mode ---------- */
+.pair-banner { background: var(--accent-soft); border-bottom: 1px solid var(--accent); padding: 6px 12px; font-size: 0.9rem; text-align: center; }
+.pair-tag { margin-left: 8px; font-size: 0.75rem; color: var(--accent-2); }
+.pair-link { float: right; margin: 4px 0 0 8px; text-decoration: none; }
+.pair-steps { padding-left: 1.2rem; }

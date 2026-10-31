@@ -29,6 +29,8 @@ export function Play({ route }: { route: PlayRoute }) {
   const [confirmEnd, setConfirmEnd] = useState(false);
   const [optionsOpen, setOptionsOpen] = useState(false);
   const [feedbackOpen, setFeedbackOpen] = useState(false);
+  const [pair, setPair] = useState<{ a: string; b: string } | null>(null);
+  const pairMode = !!route.pair;
   const endRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -47,7 +49,8 @@ export function Play({ route }: { route: PlayRoute }) {
           storyJson: pack.stories[episode.story][pack.target],
           buyTime: buyTime.phrases,
           say: (text) => {
-            if (getProfile().settings.autoRead) say(text);
+            // In pair mode the partner reads the lines aloud, so the app does not.
+            if (getProfile().settings.autoRead && !route.pair) say(text);
           },
           onChange: () => setTick((n) => n + 1),
         });
@@ -68,7 +71,7 @@ export function Play({ route }: { route: PlayRoute }) {
     return () => {
       cancelled = true;
     };
-  }, [route.packId, route.episodeId, route.sceneId, route.resume]);
+  }, [route.packId, route.episodeId, route.sceneId, route.resume, route.pair]);
 
   const itemCount = player?.items.length ?? 0;
   const interactionKind = player?.interaction.kind;
@@ -78,12 +81,13 @@ export function Play({ route }: { route: PlayRoute }) {
 
   const { settings } = profile;
   const canSpeak = !!currentVoice();
+  const sceneIdx = player?.sceneIndex ?? 0;
   const ctx = useMemo<PlayContextValue | null>(
     () =>
       ctxBase
-        ? { ...ctxBase, supportLang: settings.supportLang, notepad: settings.notepad, assist: settings.assist, lineText: settings.lineText, canSpeak, say }
+        ? { ...ctxBase, supportLang: settings.supportLang, notepad: settings.notepad, assist: settings.assist, lineText: settings.lineText, canSpeak, say, pairReader: pairNames(pair, sceneIdx)?.reader }
         : null,
-    [ctxBase, settings.supportLang, settings.notepad, settings.assist, settings.lineText, canSpeak],
+    [ctxBase, settings.supportLang, settings.notepad, settings.assist, settings.lineText, canSpeak, pair, sceneIdx],
   );
 
   // Conversation timer: while a reply or a speak-aloud prompt waits, count down; on expiry the other person nudges.
@@ -113,6 +117,8 @@ export function Play({ route }: { route: PlayRoute }) {
     );
   }
   if (!player || !ctx) return <div class="screen center">{t('common.loading')}</div>;
+  if (pairMode && !pair) return <PairSetup onStart={setPair} />;
+  const roles = pairNames(pair, player.sceneIndex);
 
   const finish = (early: boolean) => {
     const result = player.finish(early);
@@ -154,6 +160,12 @@ export function Play({ route }: { route: PlayRoute }) {
           </button>
         </header>
 
+        {roles && (
+          <div class="pair-banner" data-testid="pair-banner">
+            👥 {t('pair.turn', { answer: roles.answerer, read: roles.reader })}
+            {player.sceneIndex > 0 && <span class="muted small"> · {t('pair.swapped')}</span>}
+          </div>
+        )}
         <main class="chat" aria-live="polite">
           {player.scene.emoji && (
             <div class="scene-strip" aria-hidden="true" data-testid="scene-strip">
@@ -225,5 +237,34 @@ export function Play({ route }: { route: PlayRoute }) {
         )}
       </div>
     </PlayContext.Provider>
+  );
+}
+
+/** Pair mode roles: A answers in even scenes, B in odd ones; the other reads the characters' lines. */
+export function pairNames(pair: { a: string; b: string } | null, sceneIndex: number) {
+  if (!pair) return null;
+  const even = sceneIndex % 2 === 0;
+  return { answerer: even ? pair.a : pair.b, reader: even ? pair.b : pair.a };
+}
+
+function PairSetup({ onStart }: { onStart: (p: { a: string; b: string }) => void }) {
+  const [a, setA] = useState('');
+  const [b, setB] = useState('');
+  return (
+    <div class="screen pair-setup">
+      <header class="screen-head">
+        <a class="icon-btn" href={href.home()} aria-label={t('common.home')}>←</a>
+        <h1>👥 {t('pair.title')}</h1>
+      </header>
+      <p>{t('pair.intro')}</p>
+      <ol class="pair-steps">
+        <li>{t('pair.step1')}</li>
+        <li>{t('pair.step2')}</li>
+        <li>{t('pair.step3')}</li>
+      </ol>
+      <label class="field"><span class="small">{t('pair.nameA')}</span><input type="text" value={a} onInput={(e) => setA((e.target as HTMLInputElement).value)} placeholder="A" data-testid="pair-a" /></label>
+      <label class="field"><span class="small">{t('pair.nameB')}</span><input type="text" value={b} onInput={(e) => setB((e.target as HTMLInputElement).value)} placeholder="B" /></label>
+      <button type="button" class="btn primary wide" data-testid="pair-start" onClick={() => onStart({ a: a.trim() || 'A', b: b.trim() || 'B' })}>▶ {t('pair.start')}</button>
+    </div>
   );
 }

@@ -27,6 +27,7 @@ export function Browse() {
                 const done = ep.scenes.filter((s) => profile.scenes[sceneKey(pack.id, ep.id, s.id)]?.completedAt).length;
                 return (
                   <div key={ep.id} class="episode card">
+                    <a class="pair-link small" href={href.play(pack.id, ep.id, { pair: true })} data-testid="pair-link">👥 {t('pair.link')}</a>
                     <a class="episode-link" href={href.play(pack.id, ep.id)}>
                       <strong>{ep.emoji && <span class="ep-emoji" aria-hidden="true">{ep.emoji} </span>}{cl(`episode.${ep.id}.title`, pack.id)}</strong>
                       <span class="muted"> · {t('browse.minutes', { n: ep.minutes })}</span>

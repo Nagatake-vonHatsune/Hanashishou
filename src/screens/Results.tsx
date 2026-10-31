@@ -39,6 +39,24 @@ export function Results({ id }: { id: string }) {
   const save = profile.save;
   const canContinue = result.endedEarly && save && (save.target ?? 'en') === currentTarget() && save.packId === result.packId && save.episodeId === result.episodeId;
   const next = result.nextStep;
+  // A plain-text results card for a teacher or classmate (no server: the phone's share sheet or clipboard).
+  const shareResult = async () => {
+    const lines = [
+      `Hanashishou 話匠 · ${t('results.kicker')}`,
+      `${cl(`episode.${result.episodeId}.title`, result.packId)} · ${t(`lang.name.${result.target ?? 'en'}`)} · ${new Date(result.at).toLocaleDateString()}`,
+      `${t('results.session')}: ${band(result.sessionBand)}${result.provisional ? ` (${t('results.provisional')})` : ''} · ${t('results.overall')}: ${band(result.overallBand)}`,
+      ...result.samples.map((s) => `• ${s.text} [${band(s.band)}]`),
+      next.features.length ? `${t('results.next')}: ${next.features.map((f) => cl(`feature.${f}`)).join('; ')}` : '',
+      t('results.honest'),
+    ].filter(Boolean);
+    const text = lines.join('\n');
+    try {
+      if (navigator.share) await navigator.share({ title: 'Hanashishou', text });
+      else await navigator.clipboard.writeText(text);
+    } catch {
+      /* cancelled */
+    }
+  };
 
   return (
     <div class="screen results">
@@ -134,8 +152,12 @@ export function Results({ id }: { id: string }) {
         </section>
       </article>
 
+      <div class="row wrap no-print">
+        <button type="button" class="btn" onClick={() => window.print()} data-testid="results-print">🖨️ {t('prog.print')}</button>
+        <button type="button" class="btn" onClick={() => void shareResult()} data-testid="results-share">📤 {t('results.shareCard')}</button>
+      </div>
       {!result.endedEarly && links.length > 0 && (
-        <section class="keep-talking" data-testid="keep-talking">
+        <section class="keep-talking no-print" data-testid="keep-talking">
           <h2>🔗 {t('link.title')}</h2>
           <p class="muted small">{t('link.hint')}</p>
           {links.map((l) => {
@@ -148,14 +170,14 @@ export function Results({ id }: { id: string }) {
           })}
         </section>
       )}
-      <div class="row actions">
+      <div class="row actions no-print">
         {canContinue && (
           <a class="btn primary" href={href.play(result.packId, result.episodeId, { resume: true })}>{t('home.continue')}</a>
         )}
         <a class="btn" href={href.play(result.packId, result.episodeId)}>{t('results.again')}</a>
         <a class="btn" href={href.home()}>{t('common.home')}</a>
       </div>
-      <button type="button" class="btn ghost wide" data-testid="results-feedback" onClick={() => setFeedback(true)}>💬 {t('fb.button')}</button>
+      <button type="button" class="btn ghost wide no-print" data-testid="results-feedback" onClick={() => setFeedback(true)}>💬 {t('fb.button')}</button>
       {feedback && (
         <FeedbackSheet
           context={feedbackContext({ screen: 'results', packId: result.packId, episodeId: result.episodeId, resultId: result.id })}

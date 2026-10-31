@@ -30,6 +30,7 @@ export function ChatItem({ item, onNotepadCheck }: { item: Item; onNotepadCheck:
             <div class="who">
               {ch?.name ?? item.speaker}
               {item.loop && <span class="loop-tag" title={t('loop.hint')}>↻ {t('loop.label')}</span>}
+              {ctx.pairReader && <span class="pair-tag">🗣️ {t('pair.reads', { name: ctx.pairReader })}</span>}
             </div>
             <div class="bubble">
               {ctx.notepad === 'recall' && item.notes.length && !item.recall ? (
