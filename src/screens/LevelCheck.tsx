@@ -13,6 +13,7 @@ import {
   answer, currentSkill, isFinished, levelName, newCheck, nextItem, outcome, shuffleOptions, skipSkill, type CheckState, type LevelIndex,
 } from '../levelcheck';
 import { CEFR_LEVELS, CHECK_SKILLS, type Band, type CheckItem } from '../content/types';
+import { FeedbackSheet, feedbackContext } from '../feedback/FeedbackSheet';
 
 export function LevelCheck({ resultId }: { resultId?: string }) {
   const profile = useProfile();
@@ -34,6 +35,7 @@ function CheckRun() {
   const [items, setItems] = useState<CheckItem[] | null>(null);
   const [state, setState] = useState<CheckState | null>(null);
   const [item, setItem] = useState<CheckItem | null>(null);
+  const [feedback, setFeedback] = useState(false);
   const target = currentTarget();
   useEffect(() => {
     void loadCheckBank(target).then((b) => setItems(b.items));
@@ -122,6 +124,14 @@ function CheckRun() {
         ))}
         <button type="button" class="btn ghost wide" data-testid="lc-unsure" onClick={() => choose(null)}>🤔 {t('lc.unsure')}</button>
       </div>
+      <button type="button" class="link-btn small muted" onClick={() => setFeedback(true)}>💬 {t('fb.question')}</button>
+      {feedback && (
+        <FeedbackSheet
+          context={feedbackContext({ screen: 'levelcheck' })}
+          lines={[{ kind: 'question', itemId: item.id, text: [item.passage, item.prompt].filter(Boolean).join(' / ') }]}
+          onClose={() => setFeedback(false)}
+        />
+      )}
     </div>
   );
 }

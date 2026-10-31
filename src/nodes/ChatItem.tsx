@@ -54,6 +54,25 @@ export function ChatItem({ item, onNotepadCheck }: { item: Item; onNotepadCheck:
           {item.explain && help.explainers && <Explainer k={item.explain} />}
         </div>
       );
+    case 'buy-time': {
+      const who = item.speaker ? (ctx.characters[item.speaker]?.name ?? item.speaker) : '';
+      const why = item.why ? (item.why[ctx.supportLang] ?? item.why.en) : '';
+      return (
+        <div class={`card buy-time ${item.good ? 'good' : 'weak'}`} data-testid="buy-time-result">
+          {item.good ? (
+            <>
+              <strong>🦁 {who ? t('bt.bought.who', { who }) : t('bt.bought')}</strong>
+              <p class="small">{t('bt.good')}</p>
+            </>
+          ) : (
+            <>
+              <strong>🦁 {t('bt.weak')}</strong>
+              <p class="small">{why}</p>
+            </>
+          )}
+        </div>
+      );
+    }
     case 'nudge':
       return (
         <div class="nudge" data-testid="nudge">

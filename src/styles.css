@@ -425,3 +425,21 @@ select { min-height: 44px; border-radius: 10px; border: 1px solid var(--line); b
 .lc-scale span { font-size: 0.75rem; padding: 0.15rem 0.4rem; border-radius: 6px; background: var(--surface-2); color: var(--muted); }
 .lc-scale span.on { background: var(--accent); color: var(--accent-ink); }
 .lc-equiv, .lc-suggest { margin-top: 1rem; }
+
+/* ---------- Feedback ---------- */
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.feedback-sheet { max-height: 92vh; overflow-y: auto; }
+.feedback-sheet textarea, .feedback-sheet select { font: inherit; padding: 8px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--text); width: 100%; box-sizing: border-box; }
+.feedback-preview { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.78rem; }
+.link-btn { background: none; border: 0; padding: 8px 0; margin-top: 8px; font: inherit; cursor: pointer; text-decoration: underline; color: var(--muted); align-self: flex-start; }
+
+/* ---------- Buy time (quick-time event) ---------- */
+.qte { position: relative; overflow: hidden; background: var(--accent-soft); border: 1px solid var(--accent); border-radius: 14px; padding: 10px 12px 12px; margin-bottom: 8px; animation: qte-in 0.25s ease-out; }
+.qte p { margin: 2px 0 8px; }
+.qte-options { display: flex; flex-wrap: wrap; gap: 6px; }
+.qte-bar { position: absolute; left: 0; top: 0; height: 3px; width: 100%; background: var(--accent); transform-origin: left; animation: qte-shrink linear forwards; }
+@keyframes qte-shrink { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+@keyframes qte-in { from { transform: translateY(8px); opacity: 0; } to { transform: none; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .qte { animation: none; } }
+.card.buy-time.good { border-color: var(--me); }
+.card.buy-time p { margin: 4px 0 0; }

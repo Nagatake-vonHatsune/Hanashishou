@@ -12,19 +12,22 @@ import { evaluate, type EvalResult, type SessionRecord } from '../evaluator';
 import { canSpeakAloud, currentTarget, getProfile, sceneKey, update } from '../store';
 import { addToDeck } from '../vocab/deck';
 import { hasContent } from '../i18n';
-import type { Band, ContentIndex, EpisodeMeta, PackData } from '../content/types';
+import type { Band, BuyTimePhrase, ContentIndex, EpisodeMeta, PackData } from '../content/types';
+import { pickBuyTime, shouldOffer } from './buytime';
 import type { MinigameResult } from '../minigames/types';
+import type { FeedbackLine } from '../feedback';
 
 export type Item =
   | { id: string; kind: 'line'; speaker: string; text: string; explain?: string; notes: NoteTag[]; loop: boolean; recall?: RecallCheck }
   | { id: string; kind: 'narration'; text: string; explain?: string }
-  | { id: string; kind: 'you'; text: string; tone?: string; lvl?: Band; stretch?: boolean; guess?: boolean; rating?: SpeakRating; late?: boolean }
+  | { id: string; kind: 'you'; text: string; tone?: string; lvl?: Band; ladder?: string; stretch?: boolean; guess?: boolean; rating?: SpeakRating; late?: boolean }
   | { id: string; kind: 'nudge'; speaker?: string }
   | { id: string; kind: 'ladder'; key: string; lvl: Band }
   | { id: string; kind: 'recall-result'; correct: boolean; label: string; explain?: string }
   | { id: string; kind: 'game-result'; score: number; mistakes: number }
   | { id: string; kind: 'pattern'; pattern?: string; framework?: string; prediction?: Prediction }
-  | { id: string; kind: 'level-up'; band: Band };
+  | { id: string; kind: 'level-up'; band: Band }
+  | { id: string; kind: 'buy-time'; good: boolean; why?: Record<string, string>; speaker?: string };
 
 export interface Prediction {
   key: string;
@@ -46,6 +49,7 @@ export interface PlayerOptions {
   episode: EpisodeMeta;
   storyJson: Record<string, unknown>;
   say: (text: string) => void; // speak a character line (called synchronously from a tap)
+  buyTime?: BuyTimePhrase[]; // phrases for the buy-time quick-time event
   onChange: () => void;
 }
 
@@ -65,6 +69,9 @@ export class Player {
   private prediction?: Prediction;
   private afterBlocking?: () => void;
   private late = false; // the conversation timer ran out before the student answered
+  /** Buy-time quick-time event on offer (after the timer ran out), or null. */
+  qte: BuyTimePhrase[] | null = null;
+  private qteShown = 0;
 
   /** Small scoring cost for answering after the conversation timer ran out (no fail state). */
   static readonly LATE_PENALTY = 0.15;
@@ -121,13 +128,14 @@ export class Player {
 
   choose(choice: InkChoice) {
     if (this.interaction.kind !== 'choices') return;
+    this.qte = null;
     const mode = this.interaction.mode;
     const band = getProfile().level.band;
     const lvl = choice.tags.num('lvl') as Band | undefined;
     const stretch = !!lvl && lvl > band;
     const late = this.late;
     this.late = false;
-    const you: Item = { id: uid(), kind: 'you', text: choice.text, tone: choice.tags.get('tone'), lvl, stretch, guess: mode === 'predict', late };
+    const you: Item = { id: uid(), kind: 'you', text: choice.text, tone: choice.tags.get('tone'), lvl, ladder: choice.tags.get('ladder'), stretch, guess: mode === 'predict', late };
     this.items.push(you);
     for (const w of choice.tags.all('vocab')) addToDeck(w, this.o.packId, choice.text);
 
@@ -187,6 +195,23 @@ export class Player {
     this.late = true;
     const last = [...this.items].reverse().find((i) => i.kind === 'line');
     this.items.push({ id: uid(), kind: 'nudge', speaker: last?.kind === 'line' ? last.speaker : undefined });
+    if (this.o.buyTime?.length && shouldOffer(this.qteShown)) {
+      this.qte = pickBuyTime(this.o.buyTime);
+      this.qteShown++;
+    }
+    this.o.onChange();
+  }
+
+  /** The student picked a buy-time phrase (or let the card run out: null). A good one stops the clock penalty. */
+  buyTimeWith(phrase: BuyTimePhrase | null) {
+    if (!this.qte) return;
+    this.qte = null;
+    if (phrase) {
+      const last = [...this.items].reverse().find((i) => i.kind === 'line');
+      this.items.push({ id: uid(), kind: 'you', text: phrase.text, tone: phrase.good ? 'warm' : 'blunt' });
+      this.items.push({ id: uid(), kind: 'buy-time', good: phrase.good, why: phrase.why, speaker: last?.kind === 'line' ? last.speaker : undefined });
+      if (phrase.good) this.late = false;
+    }
     this.o.onChange();
   }
 
@@ -226,6 +251,21 @@ export class Player {
       update('save', () => null);
     }
     return result;
+  }
+
+  /** Recent lines and choices, oldest first, for the feedback sheet. */
+  feedbackLines(max = 10): FeedbackLine[] {
+    const out: FeedbackLine[] = [];
+    for (const i of this.items) {
+      if (i.kind === 'line') out.push({ kind: 'line', speaker: i.speaker, text: i.text });
+      else if (i.kind === 'narration') out.push({ kind: 'narration', text: i.text });
+      else if (i.kind === 'you') out.push({ kind: 'choice', text: i.text, ladder: i.ladder, lvl: i.lvl });
+    }
+    return out.slice(-max);
+  }
+
+  get episodeId() {
+    return this.o.episode.id;
   }
 
   // ---------- internals ----------

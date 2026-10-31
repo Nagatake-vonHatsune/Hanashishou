@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { candidates, pickScene } from '../../src/random/pick';
 import type { ContentIndex } from '../../src/content/types';
+import { pickBuyTime, shouldOffer, BUY_TIME_MAX } from '../../src/app/buytime';
 
 const index: ContentIndex = {
   builtAt: '', languages: ['en'], targets: ['en'], byTarget: {}, frameworks: {},
@@ -43,5 +44,26 @@ describe('random picker', () => {
     const list = candidates(index, { packId: 'any', length: 'any', band: 'any' });
     const picks = new Set([0, 0.4, 0.9].map((r) => pickScene(list, {}, () => r)?.sceneId));
     expect(picks.size).toBe(3);
+  });
+});
+
+describe('buy time', () => {
+  const phrases = [
+    { text: 'a', good: true }, { text: 'b', good: true }, { text: 'c', good: true },
+    { text: 'x', good: false, why: { en: 'no' } }, { text: 'y', good: false, why: { en: 'no' } },
+  ];
+  it('offers two good phrases and one weak one', () => {
+    for (const r of [0, 0.5, 0.99]) {
+      const picked = pickBuyTime(phrases, () => r);
+      expect(picked).toHaveLength(3);
+      expect(picked.filter((p) => p.good)).toHaveLength(2);
+      expect(new Set(picked.map((p) => p.text)).size).toBe(3);
+    }
+  });
+  it('always offers the first time, then sometimes, up to a maximum', () => {
+    expect(shouldOffer(0, () => 0.99)).toBe(true);
+    expect(shouldOffer(1, () => 0.99)).toBe(false);
+    expect(shouldOffer(1, () => 0)).toBe(true);
+    expect(shouldOffer(BUY_TIME_MAX, () => 0)).toBe(false);
   });
 });

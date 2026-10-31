@@ -326,6 +326,17 @@ for (const target of TARGETS) {
 
   for (const lang of languages) writeJson(path.join(OUT, target, `shared.${lang}.json`), tShared[lang]);
 
+  // Buy-time phrases (quick-time event when the conversation timer runs out): good ones and weak ones with a why.
+  const btFile = path.join(SRC, 'buytime', `${target}.json`);
+  if (!fs.existsSync(btFile)) err(`buytime/${target}.json`, 'missing (each learnt language needs buy-time phrases)');
+  else {
+    const bt = readJson<{ phrases: { text: string; good: boolean; why?: Record<string, string> }[] }>(btFile);
+    if (bt.phrases.filter((p) => p.good).length < 4) err(`buytime/${target}.json`, 'needs at least 4 good phrases');
+    if (bt.phrases.filter((p) => !p.good).length < 2) err(`buytime/${target}.json`, 'needs at least 2 weak phrases');
+    for (const p of bt.phrases) if (!p.good && !p.why?.en) err(`buytime/${target}.json`, `"${p.text}" needs a why in English`);
+    writeJson(path.join(OUT, target, 'buytime.json'), bt);
+  }
+
   // Level Check: every skill needs at least three questions at every level, each with four different options.
   const bankFile = path.join(SRC, 'levelcheck', `${target}.json`);
   if (!fs.existsSync(bankFile)) err(`levelcheck/${target}.json`, 'missing (each learnt language needs a Level Check bank)');

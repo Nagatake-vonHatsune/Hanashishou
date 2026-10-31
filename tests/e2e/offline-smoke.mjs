@@ -198,10 +198,25 @@ try {
   await page.locator('.choice').first().waitFor();
   if (await page.locator('.choice .tone').count()) throw new Error('tone labels should be hidden before choosing with spoilers on');
   await page.getByTestId('nudge').waitFor({ timeout: 10000 });
+  // The first time the timer runs out in a session, the buy-time quick-time event appears.
+  await page.getByTestId('buy-time').waitFor({ timeout: 3000 });
   await shot('11-timer-nudge');
+  await page.getByTestId('buy-time-option').first().click();
+  await page.getByTestId('buy-time-result').waitFor();
+  const bought = await page.locator('.buy-time.good').count();
   await page.locator('.choice').first().click();
-  await page.locator('.late-tag').first().waitFor();
-  console.log('  ✓ timer nudges, late replies are marked, spoilers and listen-first hide help');
+  if (!bought) await page.locator('.late-tag').first().waitFor();
+  console.log(`  ✓ timer nudges, buy-time event works (${bought ? 'good phrase: no late mark' : 'weak phrase explained, late reply marked'}), spoilers and listen-first hide help`);
+
+  // Feedback: the in-scene sheet builds a copyable text pinned to this scene.
+  await page.getByTestId('play-options').click();
+  await page.getByTestId('play-feedback').click();
+  await page.getByTestId('feedback-message').fill('Test message');
+  const fb = await page.getByTestId('feedback-text').inputValue();
+  if (!fb.includes('Ref: HS·en·daily-life/mamak_order/') || !fb.includes('Message: Test message')) throw new Error(`feedback text is wrong:\n${fb}`);
+  await shot('16-feedback');
+  await page.locator('.feedback-sheet .icon-btn').click();
+  console.log('  ✓ feedback sheet builds a reference-coded text offline');
 
   // 8. Theme and Japanese interface.
   await page.evaluate(() => (location.hash = '#/settings'));

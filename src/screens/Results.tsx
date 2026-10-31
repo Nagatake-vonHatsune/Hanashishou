@@ -1,6 +1,8 @@
 // Evaluator results (SPEC 6.4). Laid out as one self-contained card so it can be exported or shared later (Phase 3).
 
+import { useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
+import { FeedbackSheet, feedbackContext } from '../feedback/FeedbackSheet';
 import { bi, fill, t, cl } from '../i18n';
 import { say } from '../app/say';
 import { BilingualText } from '../nodes/BilingualText';
@@ -11,6 +13,7 @@ import { TUTORIAL_PACK } from '../random/pick';
 
 export function Results({ id }: { id: string }) {
   const profile = useProfile();
+  const [feedback, setFeedback] = useState(false);
   const result = profile.history.find((h) => h.id === id);
   if (!result) {
     return (
@@ -127,6 +130,14 @@ export function Results({ id }: { id: string }) {
         <a class="btn" href={href.play(result.packId, result.episodeId)}>{t('results.again')}</a>
         <a class="btn" href={href.home()}>{t('common.home')}</a>
       </div>
+      <button type="button" class="btn ghost wide" data-testid="results-feedback" onClick={() => setFeedback(true)}>💬 {t('fb.button')}</button>
+      {feedback && (
+        <FeedbackSheet
+          context={feedbackContext({ screen: 'results', packId: result.packId, episodeId: result.episodeId, resultId: result.id })}
+          lines={result.samples.map((s) => ({ kind: 'choice' as const, text: s.text, ladder: s.ladder, lvl: s.band }))}
+          onClose={() => setFeedback(false)}
+        />
+      )}
     </div>
   );
 }

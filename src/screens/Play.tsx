@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { Player } from '../app/player';
 import { go, href, useProfile, type Route } from '../app/hooks';
-import { loadIndex, loadPack } from '../content/loader';
+import { loadBuyTime, loadIndex, loadPack } from '../content/loader';
+import { BUY_TIME_SECONDS } from '../app/buytime';
 import { t, cl } from '../i18n';
 import { ChatItem } from '../nodes/ChatItem';
 import { InteractionBar } from '../nodes/Interaction';
@@ -12,6 +13,7 @@ import { OptionRows } from '../app/OptionRows';
 import { TIMER_SECONDS } from '../app/options';
 import { say, currentVoice } from '../app/say';
 import { useVoices } from '../speech/useVoices';
+import { FeedbackSheet, feedbackContext } from '../feedback/FeedbackSheet';
 
 type PlayRoute = Extract<Route, { name: 'play' }>;
 
@@ -26,13 +28,14 @@ export function Play({ route }: { route: PlayRoute }) {
   const [notesOpen, setNotesOpen] = useState(false);
   const [confirmEnd, setConfirmEnd] = useState(false);
   const [optionsOpen, setOptionsOpen] = useState(false);
+  const [feedbackOpen, setFeedbackOpen] = useState(false);
   const endRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     let cancelled = false;
     (async () => {
       try {
-        const [index, pack] = await Promise.all([loadIndex(), loadPack(route.packId)]);
+        const [index, pack, buyTime] = await Promise.all([loadIndex(), loadPack(route.packId), loadBuyTime()]);
         const packMeta = index.packs.find((p) => p.id === route.packId);
         const episode = packMeta?.chapters.flatMap((c) => c.episodes).find((e) => e.id === route.episodeId);
         if (!packMeta || !episode) throw new Error(t('error.notFound'));
@@ -42,6 +45,7 @@ export function Play({ route }: { route: PlayRoute }) {
           packId: route.packId,
           episode,
           storyJson: pack.stories[episode.story][pack.target],
+          buyTime: buyTime.phrases,
           say: (text) => {
             if (getProfile().settings.autoRead) say(text);
           },
@@ -84,13 +88,21 @@ export function Play({ route }: { route: PlayRoute }) {
 
   // Conversation timer: while a reply or a speak-aloud prompt waits, count down; on expiry the other person nudges.
   const seconds = TIMER_SECONDS[settings.timer];
-  const timed = !!player && seconds > 0 && !optionsOpen && (player.interaction.kind === 'choices' || player.interaction.kind === 'speak');
+  const timed = !!player && seconds > 0 && !optionsOpen && !feedbackOpen && (player.interaction.kind === 'choices' || player.interaction.kind === 'speak');
   const turnKey = `${itemCount}-${interactionKind}`;
   useEffect(() => {
     if (!timed || !player) return;
     const id = setTimeout(() => player.timeout(), seconds * 1000);
     return () => clearTimeout(id);
   }, [timed, turnKey, seconds]);
+
+  // Buy-time card: disappears on its own after a few seconds.
+  const qte = player?.qte;
+  useEffect(() => {
+    if (!qte || !player) return;
+    const id = setTimeout(() => player.buyTimeWith(null), BUY_TIME_SECONDS * 1000);
+    return () => clearTimeout(id);
+  }, [qte]);
 
   if (error) {
     return (
@@ -155,6 +167,18 @@ export function Play({ route }: { route: PlayRoute }) {
 
         <footer class="action-bar">
           {timed && <div key={turnKey} class="timer-bar" style={{ animationDuration: `${seconds}s` }} aria-hidden="true" />}
+          {qte && (
+            <div class="qte" data-testid="buy-time" role="group" aria-label={t('bt.title')}>
+              <div class="qte-bar" style={{ animationDuration: `${BUY_TIME_SECONDS}s` }} aria-hidden="true" />
+              <strong>⏳ {t('bt.title')}</strong>
+              <p class="small muted">{t('bt.hint')}</p>
+              <div class="qte-options" lang={profile.settings.targetLang}>
+                {qte.map((p) => (
+                  <button key={p.text} type="button" class="btn small" data-testid="buy-time-option" onClick={() => player.buyTimeWith(p)}>{p.text}</button>
+                ))}
+              </div>
+            </div>
+          )}
           <InteractionBar interaction={player.interaction} player={player} onFinish={() => finish(false)} onOptions={() => setOptionsOpen(true)} />
         </footer>
 
@@ -166,8 +190,19 @@ export function Play({ route }: { route: PlayRoute }) {
                 <button type="button" class="icon-btn" aria-label={t('common.close')} onClick={() => setOptionsOpen(false)} data-testid="options-close">✕</button>
               </div>
               <OptionRows rows={['audio', 'timer', 'assist', 'notepad', 'lineText', 'autoRead', 'textSize']} compact />
+              <button type="button" class="btn ghost wide" data-testid="play-feedback" onClick={() => { setOptionsOpen(false); setFeedbackOpen(true); }}>
+                💬 {t('fb.scene')}
+              </button>
             </div>
           </div>
+        )}
+
+        {feedbackOpen && (
+          <FeedbackSheet
+            context={feedbackContext({ screen: 'play', packId: route.packId, episodeId: route.episodeId, sceneId: player.scene.id })}
+            lines={player.feedbackLines()}
+            onClose={() => setFeedbackOpen(false)}
+          />
         )}
 
         {confirmEnd && (

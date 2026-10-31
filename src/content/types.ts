@@ -132,3 +132,11 @@ export interface CheckItem {
 export interface CheckBank {
   items: CheckItem[];
 }
+
+// ---------- Buy time (content/buytime/<target>.json) ----------
+
+export interface BuyTimePhrase {
+  text: string;
+  good: boolean;
+  why?: Record<string, string>; // weak phrases: why, by support language
+}

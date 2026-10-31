@@ -6,6 +6,7 @@ import { sayCheck, voiceSetting } from '../app/say';
 import { t } from '../i18n';
 import { supported, voicesFor } from '../speech';
 import { useVoices } from '../speech/useVoices';
+import { FeedbackSheet, feedbackContext } from '../feedback/FeedbackSheet';
 import { currentTarget, exportBackup, importBackup, parseBackup, resetProgress, update, type Backup, type Settings as S } from '../store';
 
 export function Settings() {
@@ -102,7 +103,9 @@ export function Settings() {
           <button type="button" class="btn danger" onClick={() => setConfirmReset(true)}>{t('settings.reset')}</button>
         )}
       </section>
+      <FeedbackButton />
       <p class="muted small center">Hanashishou 話匠 · v{__APP_VERSION__}</p>
+      <p class="muted small center" data-testid="fan-notice">{t('about.fanNotice')}</p>
     </div>
   );
 }
@@ -113,6 +116,16 @@ let lastBackupMsg: { text: string; ok: boolean } | null = null;
 const backupName = () => `hanashishou-backup-${new Date().toISOString().slice(0, 10)}.json`;
 
 /** Progress export and import as a local file. Nothing leaves the device unless the student moves the file. */
+function FeedbackButton() {
+  const [open, setOpen] = useState(false);
+  return (
+    <section>
+      <button type="button" class="btn wide" data-testid="settings-feedback" onClick={() => setOpen(true)}>💬 {t('fb.button')}</button>
+      {open && <FeedbackSheet context={feedbackContext({ screen: 'settings' })} onClose={() => setOpen(false)} />}
+    </section>
+  );
+}
+
 function BackupSection() {
   const [msg, setMsgState] = useState<{ text: string; ok: boolean } | null>(lastBackupMsg);
   const setMsg = (m: { text: string; ok: boolean } | null) => {

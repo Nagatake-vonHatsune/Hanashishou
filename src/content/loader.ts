@@ -2,7 +2,7 @@
 // Packs and their strings are per target language (the language being learnt): /content/<target>/...
 
 import { currentTarget } from '../store';
-import type { CheckBank, ContentIndex, PackData, Strings } from './types';
+import type { BuyTimePhrase, CheckBank, ContentIndex, PackData, Strings } from './types';
 
 const base = import.meta.env.BASE_URL + 'content/';
 const cache = new Map<string, Promise<unknown>>();
@@ -29,3 +29,4 @@ export const loadPackStrings = (packId: string, lang: string, target: string = c
 export const loadSharedStrings = (lang: string, target: string = currentTarget()) =>
   fetchJson<Strings>(`${target}/shared.${lang}.json`).catch(() => ({}) as Strings);
 export const loadCheckBank = (target: string = currentTarget()) => fetchJson<CheckBank>(`${target}/levelcheck.json`);
+export const loadBuyTime = (target: string = currentTarget()) => fetchJson<{ phrases: BuyTimePhrase[] }>(`${target}/buytime.json`).catch(() => ({ phrases: [] as BuyTimePhrase[] }));
