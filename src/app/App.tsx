@@ -12,6 +12,7 @@ import { Random } from '../screens/Random';
 import { Vocabulary } from '../screens/Vocabulary';
 import { Frameworks } from '../screens/Frameworks';
 import { LevelCheck } from '../screens/LevelCheck';
+import { Games } from '../screens/Games';
 import { loadIndex } from '../content/loader';
 import { loadStrings, setUiLang } from '../i18n';
 import { TEXT_SCALE } from './options';
@@ -94,6 +95,9 @@ export function App() {
         break;
       case 'voice':
         screen = <VoiceCheck onboarding={false} />;
+        break;
+      case 'games':
+        screen = <Games game={route.game} key={route.game ?? 'menu'} />;
         break;
       case 'check':
         screen = <LevelCheck resultId={route.resultId} key={route.resultId ?? 'new'} />;

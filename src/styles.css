@@ -454,3 +454,11 @@ select { min-height: 44px; border-radius: 10px; border: 1px solid var(--line); b
 .lang-levels li.now { border-color: var(--accent); }
 .lang-levels .lang-name { font-weight: 600; }
 .lang-levels .lang-band { flex: 1; color: var(--muted); }
+
+/* ---------- Game room ---------- */
+.game-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin-top: 12px; }
+.game-tile { display: flex; flex-direction: column; gap: 4px; padding: 12px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--text); text-decoration: none; }
+.game-tile:active { background: var(--surface-2); }
+.game-tile.empty { opacity: 0.45; pointer-events: none; }
+.game-icon { font-size: 1.6rem; }
+.game-score .big { font-size: 1.4rem; font-weight: 700; text-align: center; }

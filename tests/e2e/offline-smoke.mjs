@@ -161,6 +161,24 @@ try {
   await page.getByText(/correct$/).first().waitFor({ timeout: 5000 });
   console.log('  ✓ vocabulary review completed offline');
 
+  // 4a. Game room: a full round of one quiz mode, then one sentence-builder puzzle, all offline.
+  await page.evaluate(() => (location.hash = '#/games'));
+  await page.getByTestId('game-synonym').click();
+  for (let i = 0; i < 12; i++) {
+    if (await page.getByTestId('game-score').isVisible().catch(() => false)) break;
+    await page.locator('.quiz-option:not([disabled])').first().click();
+    await page.getByTestId('quiz-next').click();
+  }
+  await page.getByTestId('game-score').waitFor({ timeout: 5000 });
+  await shot('17-game-room');
+  await page.evaluate(() => (location.hash = '#/games/sentence_builder'));
+  for (let i = 0, tileTry = 0; i < 60 && !(await page.locator('.game-done').count()); i++) {
+    const tiles = page.locator('.tile:not(.used)');
+    if (await tiles.count()) await tiles.nth(tileTry++ % (await tiles.count())).click({ timeout: 3000 });
+  }
+  await page.locator('.game-done').waitFor({ timeout: 5000 });
+  console.log('  ✓ game room: a synonym round and a sentence builder offline');
+
   // 4b. Level Check: someone who knows every answer is placed at C1 (IELTS 7.0–8.0); someone unsure of everything,
   // below A1. Applying the suggestion sets the level.
   if ((await runCheck('en', 'all')) !== 'C1') throw new Error('level check: all-correct run is not C1');
@@ -210,6 +228,7 @@ try {
   await page.locator('[data-option=lineText] button').nth(1).click();
   await page.getByTestId('options-close').click();
   await page.getByTestId('continue').click();
+  for (let i = 0; i < 8 && !(await page.locator('.choice').first().isVisible().catch(() => false)); i++) { await tryClick('[data-testid=continue]'); await page.waitForTimeout(150); }
   await page.locator('.choice').first().click(); // prediction
   await page.locator('.spoiler').first().waitFor(); // the waiter's line is hidden until tapped
   if (!(await page.locator('.choice').count())) await page.getByTestId('continue').click();

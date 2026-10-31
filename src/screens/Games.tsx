@@ -1,0 +1,179 @@
+// Game room: standalone practice of one game type at a time (synonyms, antonyms, gap fill, sentence builder ...).
+// Rounds draw from every pack in the language being learnt, near the student's level. Results only tune the
+// quiz-mode weighting; they do not add words to the spaced-repetition deck or move the level.
+
+import { useEffect, useMemo, useState } from 'preact/hooks';
+import { href, useProfile } from '../app/hooks';
+import { loadIndex, loadPack } from '../content/loader';
+import { bi, t } from '../i18n';
+import { say } from '../app/say';
+import { update } from '../store';
+import { availableModes, QUIZ_MODES, type ModeChoice, type QuizMode } from '../vocab/quiz';
+import { VocabQuiz, type QuizAnswer, type QuizItem } from '../vocab/VocabQuiz';
+import { minigames } from '../minigames/registry';
+import type { MinigameResult } from '../minigames/types';
+import type { Band, MinigameData, PackData, VocabCard } from '../content/types';
+
+export const ROUND = 10;
+const TILE_GAMES = ['sentence_builder', 'phrase_fit'] as const;
+type TileGame = (typeof TILE_GAMES)[number];
+type GameId = QuizMode | 'mixed' | TileGame;
+
+const ICON: Record<GameId, string> = {
+  synonym: '🟰', antonym: '↔️', best_word: '🧩', usage: '✍️', opposite: '🔄', nuance: '🎚️', mixed: '🎲', sentence_builder: '🧱', phrase_fit: '🔗',
+};
+
+/** Shuffle a copy (Fisher-Yates). */
+function shuffled<T>(list: T[], rng = Math.random): T[] {
+  const a = [...list];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+/** Cards that support a quiz mode, near the student's band unless allLevels. */
+export function quizPool(packs: PackData[], mode: ModeChoice, band: Band, allLevels: boolean): QuizItem[] {
+  const near = (b: number) => allLevels || Math.abs(b - band) <= 1;
+  return packs.flatMap((p) =>
+    Object.entries(p.vocab)
+      .filter(([, card]) => near(card.band) && (mode === 'mixed' ? availableModes(card).length > 0 : availableModes(card).includes(mode)))
+      .map(([word, card]) => ({ word, packId: p.id, card })),
+  );
+}
+
+export function tilePool(packs: PackData[], type: TileGame): { packId: string; id: string; data: MinigameData }[] {
+  return packs.flatMap((p) => Object.entries(p.minigames).filter(([, d]) => d.type === type).map(([id, data]) => ({ packId: p.id, id, data })));
+}
+
+export function Games({ game }: { game?: string }) {
+  const profile = useProfile();
+  const [packs, setPacks] = useState<PackData[] | null>(null);
+  const [allLevels, setAllLevels] = useState(false);
+  useEffect(() => {
+    void loadIndex().then(async (idx) => setPacks(await Promise.all(idx.packs.map((p) => loadPack(p.id)))));
+  }, []);
+  if (!packs) return <div class="screen center">{t('common.loading')}</div>;
+  const band = profile.level.band;
+  const isQuiz = (g: string): g is QuizMode | 'mixed' => g === 'mixed' || (QUIZ_MODES as readonly string[]).includes(g);
+  const count = (g: GameId) => (isQuiz(g) ? quizPool(packs, g, band, allLevels).length : tilePool(packs, g).length);
+
+  if (game && (isQuiz(game) || (TILE_GAMES as readonly string[]).includes(game))) {
+    return isQuiz(game) ? (
+      <QuizRun key={`${game}-${allLevels}`} mode={game} packs={packs} band={band} allLevels={allLevels} />
+    ) : (
+      <TileRun key={game} type={game as TileGame} packs={packs} />
+    );
+  }
+
+  const games: GameId[] = ['synonym', 'antonym', 'best_word', 'nuance', 'usage', 'opposite', 'mixed', 'sentence_builder', 'phrase_fit'];
+  return (
+    <div class="screen games">
+      <header class="screen-head">
+        <a class="icon-btn" href={href.home()} aria-label={t('common.home')}>←</a>
+        <h1>🎮 {t('games.title')}</h1>
+      </header>
+      <p class="muted">{t('games.intro')}</p>
+      <div class="chips" role="group">
+        <button type="button" class={`chip${allLevels ? '' : ' on'}`} aria-pressed={!allLevels} onClick={() => setAllLevels(false)}>{t('games.myLevel')}</button>
+        <button type="button" class={`chip${allLevels ? ' on' : ''}`} aria-pressed={allLevels} onClick={() => setAllLevels(true)}>{t('games.allLevels')}</button>
+      </div>
+      <div class="game-grid">
+        {games.map((g) => {
+          const n = count(g);
+          const tile = !isQuiz(g);
+          return (
+            <a key={g} class={`game-tile${n ? '' : ' empty'}`} href={n ? href.games(g) : undefined} data-testid={`game-${g}`} aria-disabled={!n}>
+              <span class="game-icon" aria-hidden="true">{ICON[g]}</span>
+              <strong>{tile ? t(minigames[g].title) : t(`vocab.mode.${g}`)}</strong>
+              <span class="muted small">{tile ? t(`games.${g}.hint`) : t(`vocab.mode.${g}.hint`)}</span>
+              <span class="muted small">{t('games.available', { n })}</span>
+            </a>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
+function Header({ title }: { title: string }) {
+  return (
+    <header class="screen-head">
+      <a class="icon-btn" href={href.games()} aria-label={t('games.title')}>←</a>
+      <h1>{title}</h1>
+    </header>
+  );
+}
+
+function Score({ right, total, onAgain }: { right: number; total: number; onAgain: () => void }) {
+  return (
+    <div class="card game-score" data-testid="game-score">
+      <p class="big">{t('games.score', { right, total })}</p>
+      <div class="row">
+        <button type="button" class="btn primary" onClick={onAgain} data-testid="game-again">🔁 {t('games.again')}</button>
+        <a class="btn" href={href.games()}>{t('games.other')}</a>
+      </div>
+    </div>
+  );
+}
+
+function QuizRun({ mode, packs, band, allLevels }: { mode: ModeChoice; packs: PackData[]; band: Band; allLevels: boolean }) {
+  const profile = useProfile();
+  const pool = useMemo(() => quizPool(packs, mode, band, allLevels), [packs, mode, band, allLevels]);
+  const all = useMemo(() => Object.assign({}, ...packs.map((p) => p.vocab)) as Record<string, VocabCard>, [packs]);
+  const [round, setRound] = useState(0);
+  const items = useMemo(() => shuffled(pool).slice(0, ROUND), [pool, round]);
+  const [done, setDone] = useState<QuizAnswer[] | null>(null);
+  const record = (a: QuizAnswer) =>
+    update('vocabStats', (s) => {
+      const cur = s[a.mode] ?? { right: 0, total: 0 };
+      return { ...s, [a.mode]: { right: cur.right + (a.correct ? 1 : 0), total: cur.total + 1 } };
+    });
+  return (
+    <div class="screen games">
+      <Header title={`${ICON[mode]} ${t(`vocab.mode.${mode}`)}`} />
+      {done ? (
+        <Score right={done.filter((a) => a.correct).length} total={done.length} onAgain={() => { setDone(null); setRound(round + 1); }} />
+      ) : (
+        <VocabQuiz key={round} items={items} all={all} mode={mode} supportLang={profile.settings.supportLang} onAnswer={record} onDone={setDone} say={say} />
+      )}
+    </div>
+  );
+}
+
+function TileRun({ type, packs }: { type: TileGame; packs: PackData[] }) {
+  const profile = useProfile();
+  const pool = useMemo(() => shuffled(tilePool(packs, type)), [packs, type]);
+  const [i, setI] = useState(0);
+  const [inRound, setInRound] = useState<MinigameResult[]>([]);
+  const perRound = Math.min(5, pool.length);
+  const mod = minigames[type];
+  const Game = mod.component;
+  const item = pool[i % pool.length];
+  const pack = packs.find((p) => p.id === item.packId)!;
+  return (
+    <div class="screen games">
+      <Header title={`${ICON[type]} ${t(mod.title)}`} />
+      {inRound.length >= perRound ? (
+        <Score right={inRound.filter((r) => r.mistakes.length === 0).length} total={inRound.length} onAgain={() => setInRound([])} />
+      ) : (
+        <>
+          <p class="muted small">{t('games.progress', { n: inRound.length + 1, total: perRound })}</p>
+          <Game
+            key={`${item.packId}-${item.id}-${i}`}
+            data={item.data}
+            hint={bi(`game.${item.id}.hint`, profile.settings.supportLang, item.packId)}
+            onDone={(r: MinigameResult) => {
+              setInRound([...inRound, r]);
+              setI(i + 1);
+            }}
+            say={(text: string, slow?: boolean) => say(text, slow)}
+            pack={pack}
+            supportLang={profile.settings.supportLang}
+          />
+        </>
+      )}
+    </div>
+  );
+}

@@ -80,6 +80,7 @@ export function Home() {
         <a class="btn wide" href={href.check()} data-testid="home-levelcheck">
           📏 {t('lc.title')} <span class="sub">{lastCheck ? lastCheckLabel(lastCheck) : t('lc.home.sub.new')}</span>
         </a>
+        <a class="btn wide" href={href.games()} data-testid="home-games">🎮 {t('games.title')} <span class="sub">{t('games.home.sub')}</span></a>
         <a class="btn wide" href={href.vocab()} data-testid="home-vocab">
           🃏 {t('home.vocab')} <span class="sub">{t('home.vocab.count', { n: deckSize, due: dueToday(myDeck) })}</span>
         </a>

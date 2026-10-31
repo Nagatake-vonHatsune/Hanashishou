@@ -107,6 +107,25 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `lc.mylevel.latest` | Latest level check | 最新のレベルチェック | Latest level check | Semakan tahap terkini |
 | `lc.mascot.intro` | Answer what you can. When it gets too hard, the check stops: that's how it finds your level! | できるところまで答えてください。難しくなりすぎたら、そこで終わります。それでレベルがわかるんですよ！ | Answer as far as you can. When it gets too hard, it ends there. That is how your level is found! | Jawab apa yang awak boleh. Bila terlalu sukar, semakan berhenti: begitulah cara ia cari tahap awak! |
 | `lc.mascot.done` | Well done. Here is where I'd start you. | よくがんばりました。ここから始めるのがおすすめです。 | You did well. I recommend starting here. | Syabas. Inilah tahap yang saya cadangkan untuk awak mula. |
+| `lvl.languages` | Your languages | 学習中の言語 | Languages you are learning | Bahasa anda |
+| `lvl.languages.hint` | Each language keeps its own level, so you can be Advanced in one and Foundation in another. Switching language switches level. | 言語ごとにレベルは別々です。ある言語は「上級」、別の言語は「基礎」ということもできます。言語を切り替えると、レベルも切り替わります。 | Levels are separate for each language. You can be "advanced" in one and "foundation" in another. When you switch languages, the level switches too. | Setiap bahasa ada tahapnya sendiri, jadi anda boleh berada di tahap Mahir dalam satu bahasa dan Asas dalam bahasa lain. Tukar bahasa, tahap pun bertukar. |
+| `lvl.notStarted` | Not started yet | まだ始めていません | Not started yet | Belum mula |
+| `lvl.learningNow` | Learning now | 学習中 | Learning now | Sedang dipelajari |
+| `lvl.switchTo` | Switch to {language} | {language}に切り替える | Switch to {language} | Tukar ke {language} |
+| `home.newLanguage` | New to {language}? Find your level | {language}は初めて？レベルをチェックしよう | First time with {language}? Let's check your level | Baru dalam {language}? Cari tahap anda |
+| `home.newLanguage.sub` | Your level is kept separately for each language | レベルは言語ごとに別々に記録されます | Levels are recorded separately for each language | Tahap anda disimpan berasingan untuk setiap bahasa |
+| `games.title` | Game room | ゲームルーム | Game room | Bilik permainan |
+| `games.home.sub` | Play one game type as much as you like | 好きなゲームを好きなだけ | Play your favourite game as much as you like | Main satu jenis permainan sepuas hati |
+| `games.intro` | Pick a game and play rounds of it. Words come from every scene in {language}, not just the ones you have met. | ゲームを選んで、何回でも遊べます。単語は、まだ出会っていないものも含め、{language}のすべてのシーンから出題されます。 | Choose a game and play as many rounds as you like. Words come from all {language} scenes, including ones you have not met yet. | Pilih satu permainan dan main berulang kali. Perkataan datang daripada semua babak {language}, bukan hanya yang anda sudah jumpa. |
+| `games.myLevel` | Near my level | 自分のレベル付近 | Around my level | Dekat tahap saya |
+| `games.allLevels` | All levels | すべてのレベル | All levels | Semua tahap |
+| `games.available` | {n} available | {n}問 | {n} questions | {n} tersedia |
+| `games.sentence_builder.hint` | Tap the words in order to build a sentence. | 言葉を順番にタップして、文を作ります。 | Tap words in order to make a sentence. | Tekan perkataan mengikut urutan untuk membina ayat. |
+| `games.phrase_fit.hint` | Put the chunks of a longer sentence in the right order. | 長い文のかたまりを、正しい順番に並べます。 | Put the chunks of a long sentence in the correct order. | Susun bahagian ayat yang panjang mengikut urutan yang betul. |
+| `games.score` | {right} of {total} correct | {total}問中{right}問正解 | {right} correct out of {total} | {right} daripada {total} betul |
+| `games.again` | Play again | もう一回 | Once more | Main lagi |
+| `games.other` | Other games | ほかのゲーム | Other games | Permainan lain |
+| `games.progress` | {n} of {total} | {total}問中{n}問目 | Question {n} of {total} | {n} daripada {total} |
 | `home.browse` | Browse | エピソード一覧 |  | Semak imbas |
 | `home.random` | Random scene | ランダムなシーン |  | Babak rawak |
 | `home.vocab` | Vocabulary | 単語 |  | Perbendaharaan kata |
