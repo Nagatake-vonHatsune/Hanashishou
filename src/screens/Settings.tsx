@@ -104,6 +104,7 @@ export function Settings() {
         )}
       </section>
       <FeedbackButton />
+      <p class="muted small" data-testid="privacy">🔒 {t('about.privacy')}</p>
       <p class="muted small center">Hanashishou 話匠 · v{__APP_VERSION__}</p>
     </div>
   );
