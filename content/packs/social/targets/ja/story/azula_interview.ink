@@ -52,6 +52,9 @@ VAR rel_azula = 0
 + [いい質問ですね。少し考えさせてください。 #tone: warm #lvl: 2 #speak]
   アズーラ：ふん。いいでしょう。どうぞ。
   -> weakness
++ [ええと、そうですね… #tone: neutral #lvl: 1 #speak]
+  アズーラ：いいわ。でも、あまり待たせないで。
+  -> weakness
 
 = weakness
 * {band <= 2} [ときどき、一人で仕事をしすぎます。今は早めにチームに相談しています。 #tone: warm #lvl: 1 #ladder: weakness #speak]

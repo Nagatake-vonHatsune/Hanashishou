@@ -52,6 +52,9 @@ Your mind goes blank. Azula waits, staring.
 + [That's a good question. Let me think for a moment. #tone: warm #lvl: 2 #speak]
   Azula: Hm. Acceptable. Take your moment.
   -> weakness
++ [Hmm, let me see... #tone: neutral #lvl: 1 #speak]
+  Azula: Fine. But don't take all day.
+  -> weakness
 
 = weakness
 * {band <= 2} [I sometimes do too much work alone. Now I ask my team for help early. #tone: warm #lvl: 1 #ladder: weakness #speak]

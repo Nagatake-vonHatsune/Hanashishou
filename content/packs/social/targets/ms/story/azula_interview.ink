@@ -52,6 +52,9 @@ Fikiran anda kosong. Azula tunggu, renung anda.
 + [Soalan yang bagus. Biar saya fikir sekejap. #tone: warm #lvl: 2 #speak]
   Azula: Hm. Boleh diterima. Silakan.
   -> weakness
++ [Hmm, macam mana ya... #tone: neutral #lvl: 1 #speak]
+  Azula: Baiklah. Tapi jangan lama sangat.
+  -> weakness
 
 = weakness
 * {band <= 2} [Kadang-kadang saya buat terlalu banyak kerja seorang diri. Sekarang saya minta tolong pasukan lebih awal. #tone: warm #lvl: 1 #ladder: weakness #speak]
