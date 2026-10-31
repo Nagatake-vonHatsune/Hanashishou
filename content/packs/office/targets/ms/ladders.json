@@ -520,5 +520,100 @@
         "affixed_verbs"
       ]
     }
+  },
+  "welcome_new": {
+    "1": {
+      "text": "Hai, Farah! Saya dari Pemasaran. Selamat datang!",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Hai, Farah, selamat datang! Saya kerja di Pemasaran. Kalau perlu apa-apa, tanya saja.",
+      "features": [
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "Hai, Farah, selamat datang ke pasukan! Saya dari Pemasaran, duduk sebelah awak, jadi panggil saja kalau perlukan apa-apa.",
+      "features": [
+        "offers_own_action",
+        "natural_idiom",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Selamat menyertai kami, Farah! Saya dari Pemasaran, duduk betul-betul di sebelah, jadi jangan segan bertanya jika ada apa-apa yang kurang jelas.",
+      "features": [
+        "natural_idiom",
+        "offers_own_action",
+        "softer_modal",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "ask_follow_up": {
+    "1": {
+      "text": "Ha, ya! Dulu awak kerja di mana?",
+      "features": [
+        "asks_back"
+      ]
+    },
+    "2": {
+      "text": "Ha, betul! Jadi, sebelum masuk sini, awak kerja di mana?",
+      "features": [
+        "positive_agreement",
+        "asks_back"
+      ]
+    },
+    "3": {
+      "text": "Dia memang buat semua orang berjaga-jaga! Jadi, awak buat kerja apa sebelum menyertai kami?",
+      "features": [
+        "natural_idiom",
+        "asks_back",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Memang, dia membuatkan kami sentiasa berjaga-jaga! Jadi, bagaimana hari pertama setakat ini? Dan awak bekerja di mana sebelum ini?",
+      "features": [
+        "natural_idiom",
+        "asks_back",
+        "adds_second_point",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "give_directions": {
+    "1": {
+      "text": "Tingkat 12. Naik lif, dan ia di sebelah kiri.",
+      "features": [
+        "landmark"
+      ]
+    },
+    "2": {
+      "text": "Di Tingkat 12. Bila keluar dari lif, ia di sebelah kiri.",
+      "features": [
+        "landmark",
+        "linked_clauses"
+      ]
+    },
+    "3": {
+      "text": "Tingkat 12. Keluar dari lif, belok kiri, dan ia betul-betul selepas pantri. Awak perlu pas pekerja untuk mencetak.",
+      "features": [
+        "precise_landmark",
+        "adds_detail",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Di Tingkat 12; belok kiri sebaik keluar dari lif dan ia terletak selepas pantri. Oh ya, awak perlu mengimbas pas pekerja untuk melepaskan cetakan.",
+      "features": [
+        "precise_landmark",
+        "adds_detail",
+        "phrasal_verb",
+        "affixed_verbs"
+      ]
+    }
   }
 }

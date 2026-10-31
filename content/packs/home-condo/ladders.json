@@ -398,5 +398,97 @@
         "explains_effect"
       ]
     }
+  },
+  "dispute_marks": {
+    "1": {
+      "text": "Sorry, but the marks were there before.",
+      "features": [
+        "apology_opener",
+        "contrast"
+      ]
+    },
+    "2": {
+      "text": "Sorry, Mrs Ong, but those marks were already there when I moved in.",
+      "features": [
+        "apology_opener",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "I understand, but I'm fairly sure those marks were already there when I moved in.",
+      "features": [
+        "shows_empathy",
+        "hedge",
+        "contrast"
+      ]
+    },
+    "4": {
+      "text": "I can see why you'd think that, but those marks were actually there when I moved in. I think I can show you.",
+      "features": [
+        "considers_other_side",
+        "contrast",
+        "offers_own_action"
+      ]
+    }
+  },
+  "show_photos": {
+    "1": {
+      "text": "I have photos from my first day. Look, the marks are here.",
+      "features": [
+        "shows_proof"
+      ]
+    },
+    "2": {
+      "text": "I took photos on my first day. Here, you can see the marks already.",
+      "features": [
+        "shows_proof",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "I took photos on move-in day. Here, you can see the same marks, and the date is on the photo.",
+      "features": [
+        "shows_proof",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "I actually took photos on move-in day. Here: the same marks, with the date stamped on them. So I'd rather not pay for those.",
+      "features": [
+        "shows_proof",
+        "precise_detail",
+        "softened_refusal"
+      ]
+    }
+  },
+  "confirm_refund": {
+    "1": {
+      "text": "Thank you, Mrs Ong. Can you send it in a message?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Thanks, Mrs Ong. Could you send me that in a message, just so we both have it?",
+      "features": [
+        "possibility_question",
+        "reason_phrase"
+      ]
+    },
+    "3": {
+      "text": "Thanks, Mrs Ong. Would you mind putting that in a message, so we both have it in writing?",
+      "features": [
+        "softer_modal",
+        "natural_idiom"
+      ]
+    },
+    "4": {
+      "text": "Thank you, Mrs Ong. Would you mind confirming that by message, so we've both got it in writing?",
+      "features": [
+        "softer_modal",
+        "natural_idiom",
+        "purpose_clause"
+      ]
+    }
   }
 }

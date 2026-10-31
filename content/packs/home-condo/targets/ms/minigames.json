@@ -68,5 +68,30 @@
       "maaf",
       "pagi"
     ]
+  },
+  "refund_confirm": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Jadi, untuk pastikan,",
+        "role": "check"
+      },
+      {
+        "text": "puan tolak RM150 untuk cuci,",
+        "role": "detail"
+      },
+      {
+        "text": "dan pindahkan baki kepada saya",
+        "role": "request"
+      },
+      {
+        "text": "dalam 14 hari?",
+        "role": "time"
+      }
+    ],
+    "distractors": [
+      "Bayar sekarang.",
+      "Suka hati puan."
+    ]
   }
 }

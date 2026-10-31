@@ -701,5 +701,100 @@
         "affixed_verbs"
       ]
     }
+  },
+  "report_lost": {
+    "1": {
+      "text": "Dompet saya hilang dalam tren pagi tadi.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Hai, saya rasa saya tertinggal dompet dalam tren pagi tadi, sekitar pukul 8.15.",
+      "features": [
+        "hedge",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "Hai, saya tertinggal dompet dalam tren ke KL Sentral pagi tadi, lebih kurang pukul 8.15. Ada sesiapa serahkan dompet?",
+      "features": [
+        "precise_detail",
+        "possibility_question",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Hai, saya tertinggal dompet dalam tren 8.15 ke KL Sentral pagi tadi. Saya ingin bertanya sama ada sesiapa telah menyerahkannya.",
+      "features": [
+        "apology_opener",
+        "precise_detail",
+        "indirect_request",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "describe_wallet": {
+    "1": {
+      "text": "Warna coklat. Ada IC saya dan gambar kucing saya.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Dompet warna coklat. IC saya ada di dalam, dan gambar kucing saya.",
+      "features": [
+        "adds_detail"
+      ]
+    },
+    "3": {
+      "text": "Dompet kulit kecil warna coklat. Di dalamnya ada IC, dua kad bank dan gambar kucing saya.",
+      "features": [
+        "precise_noun",
+        "adds_detail",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Dompet kulit kecil warna coklat, sedikit lusuh di bucunya. Di dalamnya ada IC, dua kad bank dan, err, gambar kucing saya.",
+      "features": [
+        "precise_noun",
+        "adds_detail",
+        "face_saving",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "arrange_pickup": {
+    "1": {
+      "text": "Terima kasih banyak! Bila saya boleh datang?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Oh, terima kasih banyak! Bila saya boleh datang ambil?",
+      "features": [
+        "intensifier",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Lega saya, terima kasih! Pejabat buka sampai pukul berapa? Saya boleh singgah lepas kerja.",
+      "features": [
+        "phrasal_verb",
+        "offers_own_action",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Leganya, terima kasih banyak kerana menelefon! Bolehkah saya singgah selepas kerja untuk mengambilnya?",
+      "features": [
+        "appreciation_verb",
+        "phrasal_verb",
+        "indirect_request",
+        "affixed_verbs"
+      ]
+    }
   }
 }

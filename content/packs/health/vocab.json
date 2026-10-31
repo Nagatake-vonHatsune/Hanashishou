@@ -904,5 +904,78 @@
       ],
       "answer": "freeze"
     }
+  },
+  "drowsy": {
+    "band": 3,
+    "pos": "adjective",
+    "synonyms": [
+      "sleepy"
+    ],
+    "antonyms": [
+      "alert"
+    ],
+    "collocations": [
+      "make you drowsy",
+      "feel drowsy"
+    ],
+    "examples": {
+      "2": "This medicine makes me drowsy.",
+      "3": "They may make you a bit drowsy."
+    },
+    "gap": {
+      "sentence": "These tablets may make you a bit ___.",
+      "distractors": [
+        "dowdy",
+        "drowned"
+      ]
+    }
+  },
+  "non-drowsy": {
+    "band": 4,
+    "pos": "adjective",
+    "synonyms": [],
+    "antonyms": [
+      "drowsy"
+    ],
+    "collocations": [
+      "a non-drowsy version",
+      "non-drowsy tablets"
+    ],
+    "examples": {
+      "3": "Is there a non-drowsy version?",
+      "4": "I need a non-drowsy alternative; I drive."
+    },
+    "gap": {
+      "sentence": "I drive for work. Is there a ___ version?",
+      "distractors": [
+        "non-dry",
+        "no-sleep"
+      ],
+      "answer": "non-drowsy"
+    }
+  },
+  "nagging": {
+    "band": 4,
+    "pos": "adjective",
+    "synonyms": [
+      "persistent"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "a nagging cough",
+      "a nagging pain"
+    ],
+    "examples": {
+      "3": "I've got a nagging cough.",
+      "4": "I've had a nagging dry cough for three days."
+    },
+    "gap": {
+      "sentence": "I've had a ___ dry cough for three days.",
+      "distractors": [
+        "nagged",
+        "naggy"
+      ],
+      "answer": "nagging"
+    }
   }
 }

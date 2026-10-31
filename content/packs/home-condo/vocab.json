@@ -1249,5 +1249,79 @@
         "twin"
       ]
     }
+  },
+  "deposit": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "security deposit"
+    ],
+    "antonyms": [
+      "refund"
+    ],
+    "collocations": [
+      "pay a deposit",
+      "get your deposit back"
+    ],
+    "examples": {
+      "2": "The deposit is RM2,400.",
+      "3": "I'd like my deposit back, please."
+    },
+    "gap": {
+      "sentence": "She will return the ___ after checking the unit.",
+      "distractors": [
+        "deposition",
+        "depot"
+      ]
+    }
+  },
+  "transfer": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "send"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "transfer money",
+      "transfer the rest"
+    ],
+    "examples": {
+      "2": "I'll transfer the money tomorrow.",
+      "3": "I'll transfer the rest within 14 days."
+    },
+    "gap": {
+      "sentence": "I'll ___ the rest to you within 14 days.",
+      "distractors": [
+        "transform",
+        "translate"
+      ]
+    }
+  },
+  "in writing": {
+    "band": 4,
+    "pos": "expression",
+    "synonyms": [
+      "on record"
+    ],
+    "antonyms": [
+      "verbally"
+    ],
+    "collocations": [
+      "get it in writing",
+      "put it in writing"
+    ],
+    "examples": {
+      "3": "Could you put that in writing?",
+      "4": "So we've both got it in writing."
+    },
+    "gap": {
+      "sentence": "Could you put that in ___, please?",
+      "distractors": [
+        "written",
+        "writings"
+      ],
+      "answer": "writing"
+    }
   }
 }

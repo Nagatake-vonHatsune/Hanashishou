@@ -496,5 +496,94 @@
         "offers_own_action"
       ]
     }
+  },
+  "welcome_new": {
+    "1": {
+      "text": "Hi, Farah! I'm in Marketing. Welcome!",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Hi, Farah, welcome! I work in Marketing. Let me know if you need anything.",
+      "features": [
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "Hi, Farah, welcome to the team! I'm in Marketing, right next to you, so just shout if you need anything.",
+      "features": [
+        "offers_own_action",
+        "natural_idiom"
+      ]
+    },
+    "4": {
+      "text": "Welcome aboard, Farah! I'm in Marketing, just next to you, so don't hesitate to ask if anything's unclear.",
+      "features": [
+        "natural_idiom",
+        "offers_own_action",
+        "softer_modal"
+      ]
+    }
+  },
+  "ask_follow_up": {
+    "1": {
+      "text": "Ha, yes! Where did you work before?",
+      "features": [
+        "asks_back"
+      ]
+    },
+    "2": {
+      "text": "Ha, she is! So, where were you before you joined us?",
+      "features": [
+        "positive_agreement",
+        "asks_back"
+      ]
+    },
+    "3": {
+      "text": "She keeps everyone on their toes! So, what were you doing before you joined?",
+      "features": [
+        "natural_idiom",
+        "asks_back"
+      ]
+    },
+    "4": {
+      "text": "She certainly keeps us on our toes! So how are you finding it so far? And where were you before this?",
+      "features": [
+        "natural_idiom",
+        "asks_back",
+        "adds_second_point"
+      ]
+    }
+  },
+  "give_directions": {
+    "1": {
+      "text": "Level 12. Take the lift, and it is on the left.",
+      "features": [
+        "landmark"
+      ]
+    },
+    "2": {
+      "text": "It's on Level 12. When you get out of the lift, it's on your left.",
+      "features": [
+        "landmark",
+        "linked_clauses"
+      ]
+    },
+    "3": {
+      "text": "Level 12. Come out of the lift, turn left, and it's just past the pantry. You'll need your staff pass to print.",
+      "features": [
+        "precise_landmark",
+        "adds_detail"
+      ]
+    },
+    "4": {
+      "text": "It's on Level 12; turn left out of the lift and it's just past the pantry. Oh, and you'll need to tap your staff pass to release the print job.",
+      "features": [
+        "precise_landmark",
+        "adds_detail",
+        "phrasal_verb"
+      ]
+    }
   }
 }

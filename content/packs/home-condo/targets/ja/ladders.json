@@ -410,5 +410,100 @@
         "humble_keigo"
       ]
     }
+  },
+  "dispute_marks": {
+    "1": {
+      "text": "すみません、その汚れは前からありました。",
+      "features": [
+        "apology_opener",
+        "contrast"
+      ]
+    },
+    "2": {
+      "text": "すみません、岡田さん、その汚れは入居したときからあったんですが。",
+      "features": [
+        "apology_opener",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "おっしゃることはわかるんですが、その汚れは入居したときにはもうあったと思うんです。",
+      "features": [
+        "shows_empathy",
+        "hedge",
+        "contrast"
+      ]
+    },
+    "4": {
+      "text": "そうお考えになるのもわかりますが、実はその汚れは入居時からございまして。お見せできるものがあると思います。",
+      "features": [
+        "considers_other_side",
+        "contrast",
+        "offers_own_action",
+        "humble_keigo"
+      ]
+    }
+  },
+  "show_photos": {
+    "1": {
+      "text": "入居した日の写真があります。見てください。ここに汚れがあります。",
+      "features": [
+        "shows_proof"
+      ]
+    },
+    "2": {
+      "text": "入居した日に写真を撮ったんです。ほら、もう汚れがありますよね。",
+      "features": [
+        "shows_proof",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "入居日に撮った写真があるんです。こちらです。同じ汚れがあって、日付も入っています。",
+      "features": [
+        "shows_proof",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "実は入居日に写真を撮っておりまして。こちらをご覧ください。同じ汚れが写っていて、日付も入っております。ですので、この分のご負担はご容赦いただけないでしょうか。",
+      "features": [
+        "shows_proof",
+        "precise_detail",
+        "softened_refusal",
+        "humble_keigo"
+      ]
+    }
+  },
+  "confirm_refund": {
+    "1": {
+      "text": "ありがとうございます。メッセージで送ってもらえますか。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "ありがとうございます。念のため、今の内容をメッセージで送っていただけますか。",
+      "features": [
+        "possibility_question",
+        "reason_phrase"
+      ]
+    },
+    "3": {
+      "text": "ありがとうございます。お互いに記録が残るように、今の内容をメッセージでいただけますか。",
+      "features": [
+        "softer_modal",
+        "natural_idiom"
+      ]
+    },
+    "4": {
+      "text": "ありがとうございます。お手数ですが、双方の記録として、今の内容をメッセージでお送りいただけますでしょうか。",
+      "features": [
+        "softer_modal",
+        "natural_idiom",
+        "purpose_clause",
+        "humble_keigo"
+      ]
+    }
   }
 }

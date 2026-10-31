@@ -1974,5 +1974,76 @@
         "snapshop"
       ]
     }
+  },
+  "leather": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "a leather wallet",
+      "brown leather"
+    ],
+    "examples": {
+      "2": "It's a brown leather wallet.",
+      "3": "It's small, brown leather, a bit worn."
+    },
+    "gap": {
+      "sentence": "It's a small brown ___ wallet.",
+      "distractors": [
+        "lather",
+        "letter"
+      ]
+    }
+  },
+  "hand in": {
+    "band": 3,
+    "pos": "phrasal verb",
+    "synonyms": [
+      "turn in"
+    ],
+    "antonyms": [
+      "keep"
+    ],
+    "collocations": [
+      "hand in a wallet",
+      "has anyone handed it in"
+    ],
+    "examples": {
+      "2": "Someone handed in a wallet.",
+      "3": "Has anyone handed one in?"
+    },
+    "gap": {
+      "sentence": "Has anyone handed ___ a brown wallet?",
+      "distractors": [
+        "on",
+        "out"
+      ],
+      "answer": "in"
+    }
+  },
+  "come by": {
+    "band": 3,
+    "pos": "phrasal verb",
+    "synonyms": [
+      "drop by",
+      "stop by"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "come by after work"
+    ],
+    "examples": {
+      "2": "Can I come by after work?",
+      "3": "I could come by at seven."
+    },
+    "gap": {
+      "sentence": "Could I come ___ after work to collect it?",
+      "distractors": [
+        "to",
+        "at"
+      ],
+      "answer": "by"
+    }
   }
 }

@@ -426,5 +426,103 @@
         "affixed_verbs"
       ]
     }
+  },
+  "dispute_marks": {
+    "1": {
+      "text": "Maaf, tapi kesan itu sudah ada dulu.",
+      "features": [
+        "apology_opener",
+        "contrast"
+      ]
+    },
+    "2": {
+      "text": "Maaf, Puan Ong, tapi kesan itu sudah ada masa saya masuk.",
+      "features": [
+        "apology_opener",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "Saya faham, tapi saya agak pasti kesan itu sudah ada semasa saya mula menyewa.",
+      "features": [
+        "shows_empathy",
+        "hedge",
+        "contrast",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Saya faham kenapa puan berfikir begitu, tetapi kesan itu sebenarnya sudah ada semasa saya berpindah masuk. Saya rasa saya boleh tunjukkan.",
+      "features": [
+        "considers_other_side",
+        "contrast",
+        "offers_own_action",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "show_photos": {
+    "1": {
+      "text": "Saya ada gambar dari hari pertama. Tengok, kesan ini ada.",
+      "features": [
+        "shows_proof"
+      ]
+    },
+    "2": {
+      "text": "Saya ambil gambar pada hari pertama. Ini, puan boleh nampak kesan itu sudah ada.",
+      "features": [
+        "shows_proof",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "Saya ambil gambar pada hari masuk. Ini, kesan yang sama, dan tarikhnya tertera pada gambar.",
+      "features": [
+        "shows_proof",
+        "precise_detail",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Sebenarnya saya mengambil gambar pada hari berpindah masuk. Ini kesan yang sama, lengkap dengan tarikh. Jadi saya harap saya tidak perlu membayar untuk itu.",
+      "features": [
+        "shows_proof",
+        "precise_detail",
+        "softened_refusal",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "confirm_refund": {
+    "1": {
+      "text": "Terima kasih, Puan Ong. Boleh hantar dalam mesej?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Terima kasih, Puan Ong. Boleh hantar itu dalam mesej, supaya kita berdua ada rekod?",
+      "features": [
+        "possibility_question",
+        "reason_phrase"
+      ]
+    },
+    "3": {
+      "text": "Terima kasih, Puan Ong. Boleh puan sahkan dalam mesej, supaya kita berdua ada rekod bertulis?",
+      "features": [
+        "softer_modal",
+        "natural_idiom",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Terima kasih, Puan Ong. Bolehkah puan mengesahkannya melalui mesej, supaya kita berdua mempunyai rekod bertulis?",
+      "features": [
+        "softer_modal",
+        "natural_idiom",
+        "purpose_clause",
+        "affixed_verbs"
+      ]
+    }
   }
 }

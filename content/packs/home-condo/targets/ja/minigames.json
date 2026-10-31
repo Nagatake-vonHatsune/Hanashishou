@@ -68,5 +68,30 @@
       "すみません",
       "でした"
     ]
+  },
+  "refund_confirm": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "確認ですが、",
+        "role": "check"
+      },
+      {
+        "text": "クリーニング代の2万円を引いて、",
+        "role": "detail"
+      },
+      {
+        "text": "残りを振り込んでいただけるのは、",
+        "role": "request"
+      },
+      {
+        "text": "2週間以内ということですね。",
+        "role": "time"
+      }
+    ],
+    "distractors": [
+      "今すぐ払って。",
+      "どうでもいいです。"
+    ]
   }
 }

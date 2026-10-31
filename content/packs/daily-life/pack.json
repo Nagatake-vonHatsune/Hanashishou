@@ -34,6 +34,10 @@
     "Phone shop": {
       "name": "Phone shop assistant",
       "avatar": "📱"
+    },
+    "Station staff": {
+      "name": "Station staff",
+      "avatar": "🚉"
     }
   },
   "chapters": [
@@ -91,6 +95,24 @@
             }
           ],
           "emoji": "🚗💬"
+        },
+        {
+          "id": "lost_wallet",
+          "story": "lost_wallet",
+          "minutes": 7,
+          "scenes": [
+            {
+              "id": "lw1_the_report",
+              "minutes": 4,
+              "emoji": "🚆👛❓"
+            },
+            {
+              "id": "lw2_the_call",
+              "minutes": 3,
+              "emoji": "📞🟫🙏"
+            }
+          ],
+          "emoji": "👛"
         }
       ]
     },

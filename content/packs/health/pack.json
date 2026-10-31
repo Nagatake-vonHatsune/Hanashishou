@@ -22,6 +22,10 @@
     "Gym staff": {
       "name": "Gym staff",
       "avatar": "🏋️"
+    },
+    "Pharmacist": {
+      "name": "Pharmacist",
+      "avatar": "💊"
     }
   },
   "chapters": [
@@ -68,6 +72,24 @@
             }
           ],
           "emoji": "🦷📅"
+        },
+        {
+          "id": "pharmacy_advice",
+          "story": "pharmacy_advice",
+          "minutes": 7,
+          "scenes": [
+            {
+              "id": "ph1_the_counter",
+              "minutes": 4,
+              "emoji": "🤧💊🚗"
+            },
+            {
+              "id": "ph2_reading_back",
+              "minutes": 3,
+              "emoji": "📝💊✅"
+            }
+          ],
+          "emoji": "💊"
         }
       ]
     },

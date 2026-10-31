@@ -68,5 +68,30 @@
       "sorry",
       "morning"
     ]
+  },
+  "refund_confirm": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "So, just to confirm,",
+        "role": "check"
+      },
+      {
+        "text": "you'll take off 150 for cleaning",
+        "role": "detail"
+      },
+      {
+        "text": "and transfer the rest to me",
+        "role": "request"
+      },
+      {
+        "text": "within 14 days?",
+        "role": "time"
+      }
+    ],
+    "distractors": [
+      "Pay me now.",
+      "Whatever you say."
+    ]
   }
 }

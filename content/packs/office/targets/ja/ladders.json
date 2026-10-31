@@ -510,5 +510,97 @@
         "humble_keigo"
       ]
     }
+  },
+  "welcome_new": {
+    "1": {
+      "text": "小川さん、はじめまして。マーケティング部です。よろしくお願いします。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "小川さん、ようこそ！マーケティング部です。何かあったら、いつでも聞いてくださいね。",
+      "features": [
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "小川さん、ようこそ！マーケティング部で、すぐとなりの席なので、わからないことがあったら遠慮なく声をかけてくださいね。",
+      "features": [
+        "offers_own_action",
+        "natural_idiom"
+      ]
+    },
+    "4": {
+      "text": "小川さん、ようこそいらっしゃいました。マーケティング部の者で、となりの席におりますので、何かご不明な点があれば、どうぞ遠慮なくおっしゃってください。",
+      "features": [
+        "natural_idiom",
+        "offers_own_action",
+        "softer_modal",
+        "humble_keigo"
+      ]
+    }
+  },
+  "ask_follow_up": {
+    "1": {
+      "text": "そうですね！前はどこで働いていましたか。",
+      "features": [
+        "asks_back"
+      ]
+    },
+    "2": {
+      "text": "そうなんですよ！ところで、うちに来る前はどちらにいたんですか。",
+      "features": [
+        "positive_agreement",
+        "asks_back"
+      ]
+    },
+    "3": {
+      "text": "会長の前だと、みんな背筋が伸びますよね！ところで、前はどんなお仕事をされていたんですか。",
+      "features": [
+        "natural_idiom",
+        "asks_back"
+      ]
+    },
+    "4": {
+      "text": "会長の前では、だれでも背筋が伸びますよね。ところで、初日はいかがですか。こちらに来られる前は、どちらにいらっしゃったんですか。",
+      "features": [
+        "natural_idiom",
+        "asks_back",
+        "adds_second_point",
+        "humble_keigo"
+      ]
+    }
+  },
+  "give_directions": {
+    "1": {
+      "text": "12階です。エレベーターを降りて、左にあります。",
+      "features": [
+        "landmark"
+      ]
+    },
+    "2": {
+      "text": "12階です。エレベーターを降りると、左側にありますよ。",
+      "features": [
+        "landmark",
+        "linked_clauses"
+      ]
+    },
+    "3": {
+      "text": "12階です。エレベーターを降りて左に曲がると、給湯室のすぐ先にあります。印刷には社員証が要りますよ。",
+      "features": [
+        "precise_landmark",
+        "adds_detail"
+      ]
+    },
+    "4": {
+      "text": "12階でございます。エレベーターを降りて左に進むと、給湯室を過ぎたところにございます。なお、印刷の際は社員証をかざす必要がありますので、ご注意ください。",
+      "features": [
+        "precise_landmark",
+        "adds_detail",
+        "phrasal_verb",
+        "humble_keigo"
+      ]
+    }
   }
 }

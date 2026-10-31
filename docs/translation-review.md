@@ -851,6 +851,17 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `explain.say_your_needs` | Shop staff can only help if they know what you need. Say how you use your phone and your budget. Then a free gift is easier to say no to. | 店員さんは、あなたに何が必要かわからないと助けられません。スマホの使い方と予算を伝えましょう。そうすれば、プレゼントつきのおすすめも断りやすくなります。 | The shop staff cannot help unless they know what you need. Say how you use your phone and your budget. Then it becomes easier to decline a recommendation that comes with a gift. | Staf kedai hanya boleh tolong jika mereka tahu apa yang anda perlu. Cakap bagaimana anda guna telefon dan bajet anda. Selepas itu, lebih mudah tolak hadiah percuma. |
 | `explain.problem_with_proof` | "It's broken" gives staff nothing to check. Say what stopped, when, and show proof (a screenshot). Then ask for one clear fix. | 「壊れています」だけでは、店員さんは何を調べればいいかわかりません。何が、いつから使えないかを言い、証拠（スクリーンショット）を見せて、してほしいことを一つはっきり頼みましょう。 | With only "it is broken", the staff do not know what to check. Say what does not work and since when, show proof (a screenshot), and clearly ask for one thing. | "Rosak" tak beri staf apa-apa untuk disemak. Cakap apa yang berhenti, bila, dan tunjuk bukti (tangkap layar). Kemudian minta satu penyelesaian yang jelas. |
 | `game.data_problem_front.hint` | Subject + stopped + -ing + when. | 主語 + stopped + -ing形 + いつ. | Subject + stopped + -ing form + when. | Subjek + stopped + -ing + bila. |
+| `vocab.leather.meaning` | Material made from animal skin, used for wallets, bags and shoes. | 革。 | Leather. | Kulit (bahan). |
+| `vocab.hand in.meaning` | To give something you found to an office or official. | （拾った物を）届ける、提出する。 | To hand in (a found item). | Serahkan (barang yang dijumpai). |
+| `vocab.come by.meaning` | To visit a place for a short time. | （ちょっと）寄る、立ち寄る。 | To drop in; to stop by. | Singgah. |
+| `episode.lost_wallet.title` | The lost wallet | 忘れた財布 | The forgotten wallet | Dompet yang hilang |
+| `episode.lost_wallet.blurb` | You left your wallet on the train. Report it with where and when, describe it so it can be recognised, then pick out yours when the station calls back. | 電車に財布を忘れてしまいました。どこで、いつかを伝え、見分けがつくように説明しましょう。駅から電話が来たら、自分の財布を選びます。 | You forgot your wallet on the train. Say where and when, and explain so it can be told apart. When the station phones, pick out your wallet. | Anda tertinggal dompet dalam tren. Laporkan dengan tempat dan masa, terangkan supaya ia mudah dikenal pasti, kemudian pilih dompet anda bila stesen telefon semula. |
+| `scene.lw1_the_report.title` | The report | 届け出 | Reporting | Laporan |
+| `scene.lw2_the_call.title` | The call | 電話 | The phone call | Panggilan |
+| `note.colour` | Wallet colour | 財布の色 | Colour of the wallet | Warna dompet |
+| `note.colour.why` | The easiest way to tell your wallet from others. | ほかの財布と見分けるいちばん簡単な方法です。 | The easiest way to tell it apart from other wallets. | Cara paling mudah untuk bezakan dompet anda dengan yang lain. |
+| `explain.describe_lost_item` | Staff need details to match your item: colour, material, size, and something unusual inside. Where and when you lost it helps them check the right train or shift. | 係の人は、届いた物と照らし合わせるために、色、素材、大きさ、中に入っている変わった物などの情報が必要です。どこで、いつなくしたかがわかれば、どの電車や時間帯を調べればいいかもわかります。 | The staff need information to match items that were handed in: colour, material, size, unusual things inside. If they know where and when you lost it, they know which train or time slot to check. | Staf perlukan butiran untuk padankan barang anda: warna, bahan, saiz, dan sesuatu yang luar biasa di dalam. Di mana dan bila anda hilang membantu mereka semak tren atau syif yang betul. |
+| `game.pickup_time_front.hint` | I can + phrasal verb + at + time + this evening. | I can + 句動詞 + at + 時間 + this evening. | I can + phrasal verb + at + time + this evening. | I can + kata kerja frasa + at + masa + this evening. |
 
 ## health
 
@@ -874,8 +885,8 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `note.room.why` | Where to wait, so you hear your number. | どこで待つか。番号が呼ばれるのを聞き逃さないためです。 | Where to wait. So you don't miss your number being called. | Tempat menunggu, supaya anda mendengar nombor anda dipanggil. |
 | `note.mc` | MC | MC（診断書） |  | MC (cuti sakit) |
 | `note.mc.why` | How many days of sick leave you have. Your office will need to know. | 病気で休む日数です。会社に伝える必要があります。 | The number of days off for illness. You need to tell your company. | Berapa hari cuti sakit anda. Pejabat anda perlu tahu. |
-| `note.dose` | Antibiotics: how often | 抗生物質：飲む回数 |  | Antibiotik: berapa kerap |
-| `note.dose.why` | The most important detail: how often to take the antibiotics. | 一番大事な情報です。抗生物質を一日に何回飲むか。 | The most important information: how many times a day to take the antibiotics. | Butiran paling penting: berapa kali sehari mengambil antibiotik. |
+| `note.dose` | How often | 1日に何回 | How many times a day | Berapa kali |
+| `note.dose.why` | How many times a day to take the medicine. You will read it back. | 1日に何回薬を飲むかです。あとで自分でくり返します。 | How many times a day you take the medicine. You will repeat it yourself later. | Berapa kali sehari makan ubat ini. Anda akan ulang nanti. |
 | `note.when` | Antibiotics: when | 抗生物質：飲むタイミング |  | Antibiotik: bila |
 | `note.when.why` | Taking them after food is part of the instruction. | 食後に飲むことも指示の一部です。 | Taking them after meals is also part of the instruction. | Mengambilnya selepas makan adalah sebahagian daripada arahan. |
 | `note.course` | Antibiotics: how long | 抗生物質：飲む期間 |  | Antibiotik: berapa lama |
@@ -945,6 +956,15 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `explain.read_the_conditions` | A friendly push is not a reason to agree. Check the condition (here, the hours) against your own life, then say no politely with your reason. | 感じよくすすめられても、それは「はい」と言う理由になりません。条件（ここでは時間）が自分の生活に合うか確かめて、理由を言ってていねいに断りましょう。 | Even if it is recommended nicely, that is not a reason to say yes. Check whether the condition (here, the time) fits your life, give your reason and decline politely. | Dipujuk dengan mesra bukan sebab untuk setuju. Semak syaratnya (di sini, waktu) dengan hidup anda, kemudian tolak dengan sopan dan beri sebab. |
 | `explain.pause_not_cancel` | Many gyms let you pause (freeze) a membership for a fee instead of cancelling. Cancelling can cost more, and joining again may mean a new joining fee. Say what you want: pause, not cancel. | 多くのジムでは、退会しなくても、手数料を払えば休会できます。退会すると手数料がかかったり、もう一度入会金を払うことになったりします。「やめる」ではなく「休みたい」とはっきり言いましょう。 | At many gyms you can take a break by paying a fee without quitting. If you quit there may be a fee, or you may have to pay the joining fee again. Say clearly "I want a break", not "I quit". | Banyak gim benarkan anda tangguh (beku) keahlian dengan caj kecil, bukan batal. Batal boleh jadi lebih mahal, dan masuk semula mungkin perlu yuran baharu. Cakap apa yang anda mahu: tangguh, bukan batal. |
 | `game.gym_freeze_front.hint` | Please + verb + it + from + day. | Please + 動詞 + it + from + 曜日. | Please + verb + it + from + day. | Please + kata kerja + it + from + hari. |
+| `vocab.drowsy.meaning` | Sleepy, especially because of medicine. | （薬などで）眠い、ぼんやりした。 | Sleepy (because of medicine, etc.). | Mengantuk. |
+| `vocab.non-drowsy.meaning` | (Of medicine) not making you sleepy. | （薬が）眠くならない。 | (Medicine) that does not make you sleepy. | Tidak menyebabkan mengantuk. |
+| `vocab.nagging.meaning` | (Of a pain or cough) small but not going away. | （痛みやせきが）しつこい、なかなか治らない。 | (Pain or cough) persistent; not going away. | (Sakit atau batuk) tak berhenti-henti; berlarutan. |
+| `episode.pharmacy_advice.title` | At the pharmacy | 薬局で | At the pharmacy | Di farmasi |
+| `episode.pharmacy_advice.blurb` | Describe your cold to the pharmacist and ask for medicine that will not make you sleepy, because you drive for work. Then read the dose back to check. | 薬剤師にかぜの症状を伝え、仕事で運転するので眠くならない薬を頼みましょう。最後に、飲み方をくり返して確認します。 | Tell the pharmacist your cold symptoms and, because you drive for work, ask for medicine that will not make you sleepy. Finally, repeat how to take it to check. | Terangkan selesema anda kepada ahli farmasi dan minta ubat yang tak buat anda mengantuk, kerana anda memandu untuk kerja. Kemudian ulang dos untuk semak. |
+| `scene.ph1_the_counter.title` | At the counter | カウンターで | At the counter | Di kaunter |
+| `scene.ph2_reading_back.title` | Reading it back | 飲み方の確認 | Checking how to take it | Ulang semula |
+| `explain.drowsy_medicine` | Some cold and allergy medicines (especially antihistamines) can make you drowsy. If you drive or operate machines, say so and ask for a non-drowsy option. Saying "OK" just to be polite can be dangerous here. | かぜ薬やアレルギーの薬（特に抗ヒスタミン薬）の中には、眠くなるものがあります。運転や機械の操作をするなら、それを伝えて、眠くなりにくい薬を頼みましょう。ここで気をつかって「大丈夫です」と言うのは危険です。 | Some cold and allergy medicines (especially antihistamines) make you sleepy. If you drive or operate machines, say so and ask for a medicine less likely to make you sleepy. Saying "it's fine" here out of politeness is dangerous. | Sesetengah ubat selesema dan alahan (terutamanya antihistamin) boleh buat anda mengantuk. Jika anda memandu atau kendalikan mesin, beritahu dan minta pilihan yang tidak menyebabkan mengantuk. Cakap "okey" sekadar sopan boleh jadi bahaya di sini. |
+| `game.pharmacy_write_front.hint` | Could you + verb + it + on + thing, please? | Could you + 動詞 + it + on + もの, please? | Could you + verb + it + on + thing, please? | Could you + kata kerja + it + on + benda, please? |
 
 ## home-condo
 
@@ -1062,6 +1082,19 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `explain.condo_visitors` | Many condos have numbered visitor bays and a time limit. Register visitors in advance (often in an app or at the guardhouse) and pass the rules on to them. | 多くのマンションには、番号つきの来客用駐車スペースと時間制限があります。事前に（アプリや管理人室で）登録して、来る人にもルールを伝えましょう。 | Many condominiums have numbered visitor spaces and a time limit. Register in advance (in an app or at the manager's office), and tell the visitors the rules too. | Banyak kondo ada petak pelawat bernombor dan had masa. Daftar pelawat lebih awal (selalunya dalam aplikasi atau di pondok pengawal) dan beritahu mereka peraturannya. |
 | `game.guard_thanks_front.hint` | Thanks again, + have a good + time of day! | Thanks again, + have a good + 時間帯! | Thanks again, + have a good + time of day! | Thanks again, + have a good + waktu! |
 | `explain.spell_plates` | Letters like B and V, or M and N, are easy to mishear. Say plates slowly, letter by letter, and use words for letters (V for Victor). Numbers can be grouped: "double eight". | BとV、MとNなどは聞き間違えやすい字です。ナンバーはゆっくり一字ずつ言い、字には例の言葉を使いましょう（V for Victor）。数字はまとめて言うこともできます（double eight＝88）。 | Letters such as B and V, or M and N, are easy to mishear. Say the plate slowly one letter at a time and use example words for letters (V for Victor). Numbers can be grouped (double eight = 88). | Huruf seperti B dan V, atau M dan N, mudah salah dengar. Sebut nombor plat perlahan-lahan, satu demi satu huruf, dan guna perkataan untuk huruf (V untuk Victor). Nombor boleh disebut berkumpulan: "lapan berganda". |
+| `vocab.deposit.meaning` | Money you pay at the start, returned at the end if nothing is damaged. | 敷金、保証金、手付金。 | Deposit; security money. | Deposit; wang cagaran. |
+| `vocab.transfer.meaning` | To send money from one account to another. | 振り込む、送金する。 | To transfer (money). | Pindahkan (wang). |
+| `vocab.in writing.meaning` | Written down, so there is a record. | 書面で、文字で（記録として）。 | In writing (as a record). | Secara bertulis. |
+| `episode.moving_out.title` | Moving out | 退去の立ち会い | The move-out inspection | Pindah keluar |
+| `episode.moving_out.blurb` | Your landlord wants to keep part of your deposit for wall marks that were there before you moved in. Disagree politely, show your photos, then sum up the refund and get it in writing. | 入居前からあった壁の汚れのために、大家さんが敷金の一部を引こうとしています。ていねいに反対して写真を見せ、返金の内容をまとめて、文字で残してもらいましょう。 | The landlord is trying to deduct part of the deposit for wall marks that were there before you moved in. Disagree politely, show the photos, sum up the refund, and have it left in writing. | Tuan rumah anda mahu tolak sebahagian deposit untuk kesan di dinding yang sudah ada sebelum anda masuk. Tak setuju dengan sopan, tunjuk gambar, kemudian rumuskan bayaran balik dan minta ia dalam bentuk bertulis. |
+| `scene.mo1_the_inspection.title` | The inspection | 部屋の確認 | Checking the room | Pemeriksaan |
+| `scene.mo2_the_refund.title` | The refund | 敷金の返金 | Refund of the deposit | Bayaran balik |
+| `note.deposit` | Deposit | 敷金 | Deposit | Deposit |
+| `note.deposit.why` | How much you paid at the start. You will check the refund against it. | 最初に払った金額です。返ってくる金額をこれで確かめます。 | The amount you paid at the start. You check the returned amount against it. | Jumlah yang anda bayar di awal. Anda akan semak bayaran balik dengan jumlah ini. |
+| `note.refund` | Refund deadline | 返金の期限 | Refund deadline | Tarikh bayaran balik |
+| `note.refund.why` | When the money should arrive. Worth having in writing. | お金が振り込まれる期限です。文字で残しておくと安心です。 | The deadline by which the money is transferred. It is reassuring to have it in writing. | Bila wang itu patut sampai. Baik ada dalam bentuk bertulis. |
+| `explain.deposit_deductions` | Landlords can usually deduct for damage, but not for normal wear or marks that were already there. Photos from move-in day, with dates, are your best proof. Stay calm: "That's not fair!" starts a fight; "Here's a photo" ends one. In Japan, the deposit is 敷金 and the rules on what tenants pay are called 原状回復. | 大家さんは、傷や破損の分は差し引けますが、ふつうの使用による劣化や、もともとあった汚れの分は通常引けません。日付入りの入居日の写真が、いちばんの証拠です。落ち着いて話しましょう。「おかしい！」はけんかの始まり、「こちらが写真です」はけんかの終わりです。日本では、入居者がどこまで負担するかのルールを「原状回復」といいます。 | The landlord can deduct for damage, but usually not for normal wear or marks that were already there. Dated photos from move-in day are the best proof. Talk calmly: "That's wrong!" starts a fight; "Here is the photo" ends it. In Japan the rules on how much the tenant pays are called "genjo kaifuku". | Tuan rumah biasanya boleh tolak untuk kerosakan, tetapi bukan untuk haus biasa atau kesan yang sudah ada. Gambar pada hari masuk, dengan tarikh, ialah bukti terbaik anda. Bertenang: "Tak adil!" mulakan pergaduhan; "Ini gambarnya" tamatkannya. |
+| `game.refund_confirm.hint` | Check, the deduction, the request, the deadline. | 確認、差し引く分、お願い、期限。 | Check, deduction, request, deadline. | Semak, potongan, permintaan, tarikh. |
 
 ## office
 
@@ -1200,6 +1233,16 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `explain.sick_message_tips` | Two words like "Not coming" can sound cold or worrying. Add a greeting, a short reason and one line about work, so your manager knows you are OK and can plan. | 「今日行けません」だけだと、冷たく聞こえたり、心配させたりします。あいさつ、短い理由、仕事について一言を加えれば、上司も安心して段取りできます。日本では、上司への連絡は敬語で、「申し訳ありません」をそえるのが普通です。 | Saying only "I can't come today" can sound cold or worrying. Add a greeting, a short reason and a word about work, and your boss can plan without worry. In Japan, contact your boss in keigo and add "申し訳ありません". | Dua patah perkataan seperti "Tak datang" boleh kedengaran dingin atau merisaukan. Tambah salam, sebab yang pendek dan satu ayat tentang kerja, supaya pengurus tahu anda okey dan boleh merancang. |
 | `explain.suggest_cover` | When you are off, the work still needs doing. Offer a name and where the files are. It shows you care about the team, not just about yourself. | 休むときも、仕事は残ります。だれに頼めるか、資料がどこにあるかを伝えましょう。自分のことだけでなく、チームのことも考えていると伝わります。 | Even when you are off, the work remains. Say who could do it and where the materials are. It shows you are thinking of the team, not only yourself. | Bila anda cuti, kerja masih perlu dibuat. Beri satu nama dan di mana fail itu. Ini tunjuk anda ambil berat tentang pasukan, bukan diri sendiri sahaja. |
 | `game.handover_order.hint` | Apologise, ask, say when, say where. | 謝る、頼む、いつまでか、どこにあるか。 | Apologise, ask, by when, where. | Minta maaf, minta tolong, bila, di mana. |
+| `vocab.welcome aboard.meaning` | "Welcome to the team" (friendly). | 「ようこそ」（チームや会社に新しく入った人へ）。 | "Welcome (to the team)" (to someone new). | "Selamat menyertai kami" (mesra). |
+| `vocab.on your toes.meaning` | Alert and ready (keep someone on their toes = keep them alert). | 気が抜けない、気を引きしめている。 | Alert; on guard. | Sentiasa berjaga-jaga. |
+| `episode.new_joiner.title` | The new joiner | 新しい同僚 | The new colleague | Rakan sekerja baharu |
+| `episode.new_joiner.blurb` | A quiet new colleague starts today. Welcome her, keep the chat going with a follow-up question, give clear directions, and invite her to lunch with the team. | 今日から、おとなしい新人が入ってきました。歓迎して、質問で会話を続け、場所をわかりやすく教えて、チームのランチに誘いましょう。 | A quiet new colleague has joined today. Welcome her, keep the conversation going with questions, explain places clearly, and invite her to the team lunch. | Rakan sekerja baharu yang pendiam mula hari ini. Sambut dia, teruskan sembang dengan soalan susulan, beri arah yang jelas, dan ajak dia makan tengah hari dengan pasukan. |
+| `scene.nj1_welcome.title` | Welcome | 歓迎 | Welcome | Selamat datang |
+| `scene.nj2_lunch.title` | Directions and lunch | 道案内とランチ | Directions and lunch | Arah dan makan tengah hari |
+| `note.printer` | Printer | プリンターの場所 | Where the printer is | Pencetak |
+| `note.printer.why` | Where the printer is. New people ask twice! | プリンターのある場所です。新人さんは2回聞くものです！ | Where the printer is. New people always ask twice! | Lokasi pencetak. Orang baru selalu tanya dua kali! |
+| `explain.welcome_new_joiner` | A good welcome is short: your name, your team, and an offer of help. New people often answer briefly because they are nervous, so it helps to ask an easy question about them. | よい歓迎のあいさつは短いものです。名前、部署、そして「何でも聞いてね」の一言。新人は緊張して短く答えがちなので、相手について答えやすい質問をすると話が続きます。 | A good welcome is short: name, department, and "ask me anything". New people tend to answer briefly because they are nervous, so asking an easy question about them keeps the talk going. | Sambutan yang baik adalah pendek: nama anda, pasukan anda, dan tawaran untuk tolong. Orang baru selalu jawab pendek kerana gementar, jadi tanya soalan mudah tentang mereka. |
+| `game.lunch_invite_front.hint` | Would you like to + verb + us + for + meal? | Would you like to + 動詞 + us + for + 食事? | Would you like to + verb + us + for + meal? | Would you like to + kata kerja + us + for + makan? |
 
 ## social
 
@@ -1601,7 +1644,7 @@ Framework examples (in Japanese):
 
 ## ja: daily-life
 
-Stories: `content/packs/daily-life/targets/ja/story/card_blocked.ink`, `content/packs/daily-life/targets/ja/story/grab_pickup.ink`, `content/packs/daily-life/targets/ja/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ja/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ja/story/mamak_order.ink`, `content/packs/daily-life/targets/ja/story/phone_plan.ink`, `content/packs/daily-life/targets/ja/story/post_parcel.ink`, `content/packs/daily-life/targets/ja/story/return_item.ink`
+Stories: `content/packs/daily-life/targets/ja/story/card_blocked.ink`, `content/packs/daily-life/targets/ja/story/grab_pickup.ink`, `content/packs/daily-life/targets/ja/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ja/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ja/story/lost_wallet.ink`, `content/packs/daily-life/targets/ja/story/mamak_order.ink`, `content/packs/daily-life/targets/ja/story/phone_plan.ink`, `content/packs/daily-life/targets/ja/story/post_parcel.ink`, `content/packs/daily-life/targets/ja/story/return_item.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -1799,6 +1842,18 @@ Stories: `content/packs/daily-life/targets/ja/story/card_blocked.ink`, `content/
 | `explain.say_your_needs` | Shop staff can only help if they know what you need. Say how you use your phone and your budget. Then a free gift is easier to say no to. | Staf kedai hanya boleh tolong jika mereka tahu apa yang anda perlu. Cakap bagaimana anda guna telefon dan bajet anda. Selepas itu, lebih mudah tolak hadiah percuma. |
 | `explain.problem_with_proof` | "It's broken" gives staff nothing to check. Say what stopped, when, and show proof (a screenshot). Then ask for one clear fix. | "Rosak" tak beri staf apa-apa untuk disemak. Cakap apa yang berhenti, bila, dan tunjuk bukti (tangkap layar). Kemudian minta satu penyelesaian yang jelas. |
 | `game.data_problem_front.hint` | When + から + thing + が + 使えません (... has not worked since ...) | Bila + から + benda + が + 使えません (... tak jalan sejak ...) |
+| `vocab.革.meaning` | Leather. | Kulit (bahan). |
+| `vocab.すり切れる.meaning` | To become worn (at the edges). | Jadi lusuh; haus. |
+| `vocab.寄る.meaning` | To drop in; to stop by on the way. | Singgah. |
+| `episode.lost_wallet.title` | The lost wallet | Dompet yang hilang |
+| `episode.lost_wallet.blurb` | You left your wallet on the train. Report it with where and when, describe it so it can be recognised, then pick out yours when the station calls back. | Anda tertinggal dompet dalam tren. Laporkan dengan tempat dan masa, terangkan supaya ia mudah dikenal pasti, kemudian pilih dompet anda bila stesen telefon semula. |
+| `scene.lw1_the_report.title` | The report | Laporan |
+| `scene.lw2_the_call.title` | The call | Panggilan |
+| `note.colour` | Wallet colour | Warna dompet |
+| `note.colour.why` | The easiest way to tell your wallet from others. | Cara paling mudah untuk bezakan dompet anda dengan yang lain. |
+| `explain.describe_lost_item` | Staff need details to match your item: colour, material, size, and something unusual inside. Where and when you lost it helps them check the right train or shift. | Staf perlukan butiran untuk padankan barang anda: warna, bahan, saiz, dan sesuatu yang luar biasa di dalam. Di mana dan bila anda hilang membantu mereka semak tren atau syif yang betul. |
+| `game.pickup_time_front.hint` | Day + の + time + に + 取りに + 行きます (I will come to pick it up at ...) | Hari + の + masa + に + 取りに + 行きます (saya datang ambil pada ...) |
+| `explain.ja_wasuremono` | In Japan, items left on trains are usually handed in and kept by the railway, often listed by line and time, before going to the police. Ask at the station office (駅の窓口) or the lost-property office (忘れ物センター). Bring ID when you collect. | Di Jepun, barang yang tertinggal dalam tren biasanya diserahkan dan disimpan oleh syarikat kereta api, selalunya ikut laluan dan masa, sebelum dihantar ke polis. Tanya di kaunter stesen (駅の窓口) atau pejabat barang hilang (忘れ物センター). Bawa kad pengenalan semasa mengambilnya. |
 
 Model sentences by band (Japanese):
 
@@ -1827,10 +1882,13 @@ Model sentences by band (Japanese):
 | `state_needs` | はい。データがたくさんほしいです。予算は3,000円です。 | はい。電車で動画をよく見るので、データが多いプランがいいんですが。予算は3,000円くらいです。 | はい。通勤中に動画をよく見るので、データ量を重視したいです。できれば月3,000円以内で。 | はい、データ容量の多いプランを探しておりまして。通勤中に動画を見ることが多いので。予算は月3,000円以内で考えております。 |
 | `decline_upsell` | いいえ、けっこうです。7,000円は高いです。3,000円までのプランはありますか。 | ありがとうございます。でも、ちょっと高いので、3,000円以下のプランはありませんか。 | イヤホンは魅力的ですけど、予算の倍以上なので。3,000円以内でいちばんデータが多いのはどれですか。 | ありがたいお話ですが、予算を大きく超えてしまうので。3,000円以内で、データ容量がいちばん多いプランを教えていただけますか。 |
 | `report_data` | データが使えません。でも、20GB残っています。見てください。 | 今朝からデータが使えないんですが、まだ20GB残っているんです。これがスクリーンショットです。 | 今朝からデータ通信ができなくなってしまって。アプリでは20GB残っているのに、です。スクショを撮ってきたので、確認していただけますか。 | 今朝から急にデータ通信が使えなくなりまして。アプリ上ではまだ20GB残っております。こちらが画面のスクリーンショットですので、お調べいただけますでしょうか。 |
+| `report_lost` | 今朝、電車に財布を忘れました。 | すみません、今朝8時15分ごろの電車に、財布を忘れてしまったんですが。 | すみません、今朝8時15分ごろの渋谷行きの電車に財布を忘れてしまって。届いていないでしょうか。 | 恐れ入ります。今朝8時15分ごろの渋谷行きの電車に、財布を置き忘れてしまいまして。もしかして届いていないかと思いまして。 |
+| `describe_wallet` | 茶色です。マイナンバーカードと猫の写真が入っています。 | 茶色い財布です。中にマイナンバーカードと、猫の写真が入っています。 | 小さめの茶色い革の財布です。中にはマイナンバーカードとキャッシュカードが2枚、それから猫の写真が入っています。 | 小ぶりの茶色い革の財布で、角が少しすり切れています。マイナンバーカードとキャッシュカードが2枚、それから…お恥ずかしいんですが、猫の写真が入っております。 |
+| `arrange_pickup` | ありがとうございます！いつ行ってもいいですか。 | 本当にありがとうございます！いつ取りに行けばいいですか。 | よかった、ありがとうございます！窓口は何時まで開いていますか。仕事のあとに寄りたいんですが。 | ああ、ほっとしました。お電話いただき、ありがとうございます。仕事のあとに受け取りに伺ってもよろしいでしょうか。 |
 
 ## ja: health
 
-Stories: `content/packs/health/targets/ja/story/clinic_visit.ink`, `content/packs/health/targets/ja/story/dentist_booking.ink`, `content/packs/health/targets/ja/story/gym_membership.ink`
+Stories: `content/packs/health/targets/ja/story/clinic_visit.ink`, `content/packs/health/targets/ja/story/dentist_booking.ink`, `content/packs/health/targets/ja/story/gym_membership.ink`, `content/packs/health/targets/ja/story/pharmacy_advice.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -1855,8 +1913,8 @@ Stories: `content/packs/health/targets/ja/story/clinic_visit.ink`, `content/pack
 | `note.room.why` | Where to wait, so you hear your number. | Tempat menunggu, supaya anda mendengar nombor anda. |
 | `note.mc` | Medical certificate | Sijil perubatan |
 | `note.mc.why` | Which days the certificate covers. Your office will need to know. | Hari yang dilindungi oleh sijil itu. Pejabat anda perlu tahu. |
-| `note.dose` | Antibiotics: how often | Antibiotik: berapa kerap |
-| `note.dose.why` | The most important detail: how often to take the antibiotics. | Butiran paling penting: berapa kerap mengambil antibiotik. |
+| `note.dose` | How often | Berapa kali |
+| `note.dose.why` | How many times a day to take the medicine. You will read it back. | Berapa kali sehari makan ubat ini. Anda akan ulang nanti. |
 | `note.when` | Antibiotics: when | Antibiotik: bila |
 | `note.when.why` | Taking them after meals is part of the instruction. | Mengambilnya selepas makan adalah sebahagian daripada arahan. |
 | `note.course` | Antibiotics: how long | Antibiotik: berapa lama |
@@ -1927,6 +1985,15 @@ Stories: `content/packs/health/targets/ja/story/clinic_visit.ink`, `content/pack
 | `explain.read_the_conditions` | A friendly push is not a reason to agree. Check the condition (here, the hours) against your own life, then say no politely with your reason. | Dipujuk dengan mesra bukan sebab untuk setuju. Semak syaratnya (di sini, waktu) dengan hidup anda, kemudian tolak dengan sopan dan beri sebab. |
 | `explain.pause_not_cancel` | Many gyms let you pause (freeze) a membership for a fee instead of cancelling. Cancelling can cost more, and joining again may mean a new joining fee. Say what you want: pause, not cancel. | Banyak gim benarkan anda tangguh (beku) keahlian dengan caj kecil, bukan batal. Batal boleh jadi lebih mahal, dan masuk semula mungkin perlu yuran baharu. Cakap apa yang anda mahu: tangguh, bukan batal. |
 | `game.gym_freeze_front.hint` | Day + から + 休会したいです (I want to pause from ...) | Hari + から + 休会したいです (saya hendak tangguh mulai ...) |
+| `vocab.鼻づまり.meaning` | A blocked nose. | Hidung sumbat. |
+| `vocab.眠気.meaning` | Sleepiness; drowsiness. | Rasa mengantuk. |
+| `vocab.服用.meaning` | Taking medicine (formal). | Pengambilan ubat (formal). |
+| `episode.pharmacy_advice.title` | At the pharmacy | Di farmasi |
+| `episode.pharmacy_advice.blurb` | Describe your cold to the pharmacist and ask for medicine that will not make you sleepy, because you drive for work. Then read the dose back to check. | Terangkan selesema anda kepada ahli farmasi dan minta ubat yang tak buat anda mengantuk, kerana anda memandu untuk kerja. Kemudian ulang dos untuk semak. |
+| `scene.ph1_the_counter.title` | At the counter | Di kaunter |
+| `scene.ph2_reading_back.title` | Reading it back | Ulang semula |
+| `explain.drowsy_medicine` | Some cold and allergy medicines (especially antihistamines) can make you drowsy. If you drive or operate machines, say so and ask for a non-drowsy option. Saying "OK" just to be polite can be dangerous here. | Sesetengah ubat selesema dan alahan (terutamanya antihistamin) boleh buat anda mengantuk. Jika anda memandu atau kendalikan mesin, beritahu dan minta pilihan yang tidak menyebabkan mengantuk. Cakap "okey" sekadar sopan boleh jadi bahaya di sini. |
+| `game.pharmacy_write_front.hint` | Thing + に + 〜ていただけますか (could you ... on ...?) | Benda + に + 〜ていただけますか (boleh tolong ... di ...?) |
 
 Model sentences by band (Japanese):
 
@@ -1941,10 +2008,13 @@ Model sentences by band (Japanese):
 | `ask_plans` | はい。1か月いくらですか。 | はい、入会したいんですが、月会費はいくらですか。 | はい、入会を考えているんですが、どんなプランがあって、月いくらになりますか。 | はい、入会を検討しておりまして。主に平日の夜に通う予定なのですが、プランについてご説明いただけますか。 |
 | `choose_plan` | 19時からしか行けません。レギュラーをお願いします。 | 19時以降しか行けないので、レギュラー会員のほうがいいです。 | デイタイムもいいんですが、仕事のあと19時ごろしか行けないので、レギュラーにします。 | 魅力的なプランですが、19時以降しか伺えないので、デイタイムでは難しいかと思います。レギュラー会員でお願いいたします。 |
 | `pause_request` | 6週間、出張に行きます。6週間、お金を払いたくないです。 | 仕事で6週間いないんですが、会員を休むことはできますか。 | 6週間ほど出張で留守にするので、退会ではなく、休会することはできますか。 | 実は6週間の海外出張が決まりまして、退会ではなく、その間だけ休会させていただくことは可能でしょうか。 |
+| `describe_cold` | せきと鼻づまりがあります。3日前からです。 | 3日前から、せきと鼻づまりがあるんですが、何かいい薬はありますか。 | 3日ほど前から鼻がつまっていて、から咳も続いているんです。何かおすすめの薬はありますか。 | ここ3日ほど鼻づまりと、しつこいから咳が続いておりまして。特に夜がひどいのですが、何かおすすめはございますか。 |
+| `ask_non_drowsy` | すみません、仕事で運転します。眠くならない薬はありますか。 | 実は、仕事で車を運転するんです。眠くならない薬はありませんか。 | あ、仕事で運転するので、眠くなるのはちょっと困るんです。眠くなりにくいタイプはありますか。 | 教えていただいてありがとうございます。運転の仕事をしておりますので、眠気が出るものは避けたいのですが、ほかに何かございますか。 |
+| `read_back_dose` | 1回1錠、1日3回、食後ですね。 | 確認ですが、1回1錠を1日3回、ごはんのあとに飲めばいいんですよね。 | 念のため確認させてください。1回1錠を1日3回、食後に。それから、これは眠くなりにくいほうですね。 | 確認させていただきます。1回1錠を1日3回食後に服用し、1週間たってもよくならなければ、病院を受診すればよろしいでしょうか。 |
 
 ## ja: home-condo
 
-Stories: `content/packs/home-condo/targets/ja/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ja/story/lift_chat.ink`, `content/packs/home-condo/targets/ja/story/new_neighbour.ink`, `content/packs/home-condo/targets/ja/story/noisy_renovation.ink`, `content/packs/home-condo/targets/ja/story/visitor_parking.ink`
+Stories: `content/packs/home-condo/targets/ja/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ja/story/lift_chat.ink`, `content/packs/home-condo/targets/ja/story/moving_out.ink`, `content/packs/home-condo/targets/ja/story/new_neighbour.ink`, `content/packs/home-condo/targets/ja/story/noisy_renovation.ink`, `content/packs/home-condo/targets/ja/story/visitor_parking.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -2070,6 +2140,19 @@ Stories: `content/packs/home-condo/targets/ja/story/ceiling_leak.ink`, `content/
 | `explain.condo_visitors` | Many condos have numbered visitor bays and a time limit. Register visitors in advance (often in an app or at the guardhouse) and pass the rules on to them. | Banyak kondo ada petak pelawat bernombor dan had masa. Daftar pelawat lebih awal (selalunya dalam aplikasi atau di pondok pengawal) dan beritahu mereka peraturannya. |
 | `game.guard_thanks_front.hint` | いつも + ありがとう + ございます。 (thanks, as always) | いつも + ありがとう + ございます。 (terima kasih, seperti biasa) |
 | `explain.ja_plate_reading` | Japanese plates have a place name, a three-digit class number, one hiragana and up to four digits: 品川 500 さ 12-34. To avoid mishearing a kana, say a word that starts with it: 「さくら」の「さ」 (sa as in sakura). Read the last four digits in pairs: いち・に、さん・よん. | Nombor plat Jepun ada nama tempat, nombor kelas tiga digit, satu hiragana dan hingga empat digit: 品川 500 さ 12-34. Supaya kana tak salah dengar, sebut perkataan yang bermula dengannya: 「さくら」の「さ」 (sa macam sakura). Baca empat digit terakhir berpasangan: いち・に、さん・よん. |
+| `vocab.敷金.meaning` | Deposit (for renting a flat in Japan). | Deposit sewa (di Jepun). |
+| `vocab.入居.meaning` | Moving into a flat or house. | Masuk menyewa; berpindah masuk. |
+| `vocab.振り込む.meaning` | To pay by bank transfer. | Pindahkan wang (melalui bank). |
+| `episode.moving_out.title` | Moving out | Pindah keluar |
+| `episode.moving_out.blurb` | Your landlord wants to keep part of your deposit for wall marks that were there before you moved in. Disagree politely, show your photos, then sum up the refund and get it in writing. | Tuan rumah anda mahu tolak sebahagian deposit untuk kesan di dinding yang sudah ada sebelum anda masuk. Tak setuju dengan sopan, tunjuk gambar, kemudian rumuskan bayaran balik dan minta ia dalam bentuk bertulis. |
+| `scene.mo1_the_inspection.title` | The inspection | Pemeriksaan |
+| `scene.mo2_the_refund.title` | The refund | Bayaran balik |
+| `note.deposit` | Deposit | Deposit |
+| `note.deposit.why` | How much you paid at the start. You will check the refund against it. | Jumlah yang anda bayar di awal. Anda akan semak bayaran balik dengan jumlah ini. |
+| `note.refund` | Refund deadline | Tarikh bayaran balik |
+| `note.refund.why` | When the money should arrive. Worth having in writing. | Bila wang itu patut sampai. Baik ada dalam bentuk bertulis. |
+| `explain.deposit_deductions` | Landlords can usually deduct for damage, but not for normal wear or marks that were already there. Photos from move-in day, with dates, are your best proof. Stay calm: "That's not fair!" starts a fight; "Here's a photo" ends one. In Japan, the deposit is 敷金 and the rules on what tenants pay are called 原状回復. | Tuan rumah biasanya boleh tolak untuk kerosakan, tetapi bukan untuk haus biasa atau kesan yang sudah ada. Gambar pada hari masuk, dengan tarikh, ialah bukti terbaik anda. Bertenang: "Tak adil!" mulakan pergaduhan; "Ini gambarnya" tamatkannya. |
+| `game.refund_confirm.hint` | Check (確認ですが), the deduction, the request, the deadline. | Semak (確認ですが), potongan, permintaan, tarikh. |
 
 Model sentences by band (Japanese):
 
@@ -2089,10 +2172,13 @@ Model sentences by band (Japanese):
 | `register_visitor` | 土曜日に両親が来ます。車をとめてもいいですか。 | 土曜日に両親が来るんですが、来客用の駐車場を使えますか。 | 土曜日に両親が車で来るので、来客用駐車場の登録をお願いしたいんですが。 | 今週の土曜日に両親が車で参りますので、来客用駐車場を事前に登録させていただけますか。 |
 | `spell_plate` | 品川、500、「さ」、12-34です。 | 品川の500、ひらがなは「さ」、番号は12-34です。 | 品川500、「さくら」の「さ」、いち・にの、さん・よんです。 | はい、品川の500、ひらがなは「さくら」の「さ」で、番号はいち・に、さん・よんです。 |
 | `thank_guard` | 土曜日はありがとうございました。 | 車の登録、ありがとうございました。両親もすぐ駐車場がわかりました。 | 駐車場の件、ありがとうございました。両親も来客用の場所がすぐわかって、助かりました。 | 土曜日は駐車場の件でお世話になりました。おかげさまで、両親もすぐに場所がわかり、とても助かりました。 |
+| `dispute_marks` | すみません、その汚れは前からありました。 | すみません、岡田さん、その汚れは入居したときからあったんですが。 | おっしゃることはわかるんですが、その汚れは入居したときにはもうあったと思うんです。 | そうお考えになるのもわかりますが、実はその汚れは入居時からございまして。お見せできるものがあると思います。 |
+| `show_photos` | 入居した日の写真があります。見てください。ここに汚れがあります。 | 入居した日に写真を撮ったんです。ほら、もう汚れがありますよね。 | 入居日に撮った写真があるんです。こちらです。同じ汚れがあって、日付も入っています。 | 実は入居日に写真を撮っておりまして。こちらをご覧ください。同じ汚れが写っていて、日付も入っております。ですので、この分のご負担はご容赦いただけないでしょうか。 |
+| `confirm_refund` | ありがとうございます。メッセージで送ってもらえますか。 | ありがとうございます。念のため、今の内容をメッセージで送っていただけますか。 | ありがとうございます。お互いに記録が残るように、今の内容をメッセージでいただけますか。 | ありがとうございます。お手数ですが、双方の記録として、今の内容をメッセージでお送りいただけますでしょうか。 |
 
 ## ja: office
 
-Stories: `content/packs/office/targets/ja/story/chatty_colleague.ink`, `content/packs/office/targets/ja/story/extra_task.ink`, `content/packs/office/targets/ja/story/meeting_disagree.ink`, `content/packs/office/targets/ja/story/report_deadline.ink`, `content/packs/office/targets/ja/story/sick_day.ink`, `content/packs/office/targets/ja/story/team_dinner.ink`
+Stories: `content/packs/office/targets/ja/story/chatty_colleague.ink`, `content/packs/office/targets/ja/story/extra_task.ink`, `content/packs/office/targets/ja/story/meeting_disagree.ink`, `content/packs/office/targets/ja/story/new_joiner.ink`, `content/packs/office/targets/ja/story/report_deadline.ink`, `content/packs/office/targets/ja/story/sick_day.ink`, `content/packs/office/targets/ja/story/team_dinner.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -2235,6 +2321,17 @@ Stories: `content/packs/office/targets/ja/story/chatty_colleague.ink`, `content/
 | `explain.sick_message_tips` | Two words like "Not coming" can sound cold or worrying. Add a greeting, a short reason and one line about work, so your manager knows you are OK and can plan. | Dua patah perkataan seperti "Tak datang" boleh kedengaran dingin atau merisaukan. Tambah salam, sebab yang pendek dan satu ayat tentang kerja, supaya pengurus tahu anda okey dan boleh merancang. |
 | `explain.suggest_cover` | When you are off, the work still needs doing. Offer a name and where the files are. It shows you care about the team, not just about yourself. | Bila anda cuti, kerja masih perlu dibuat. Beri satu nama dan di mana fail itu. Ini tunjuk anda ambil berat tentang pasukan, bukan diri sendiri sahaja. |
 | `game.handover_order.hint` | Apologise (急にごめんなさい), ask, say when, say where. | Minta maaf (急にごめんなさい), minta tolong, bila, di mana. |
+| `vocab.遠慮なく.meaning` | Don't hesitate; feel free. | Jangan segan. |
+| `vocab.背筋が伸びる.meaning` | To sit up straight; to feel you must be on your best behaviour. | Rasa perlu berjaga-jaga dan berkelakuan baik. |
+| `vocab.給湯室.meaning` | Office kitchenette; pantry. | Pantri pejabat. |
+| `episode.new_joiner.title` | The new joiner | Rakan sekerja baharu |
+| `episode.new_joiner.blurb` | A quiet new colleague starts today. Welcome her, keep the chat going with a follow-up question, give clear directions, and invite her to lunch with the team. | Rakan sekerja baharu yang pendiam mula hari ini. Sambut dia, teruskan sembang dengan soalan susulan, beri arah yang jelas, dan ajak dia makan tengah hari dengan pasukan. |
+| `scene.nj1_welcome.title` | Welcome | Selamat datang |
+| `scene.nj2_lunch.title` | Directions and lunch | Arah dan makan tengah hari |
+| `note.printer` | Printer | Pencetak |
+| `note.printer.why` | Where the printer is. New people ask twice! | Lokasi pencetak. Orang baru selalu tanya dua kali! |
+| `explain.welcome_new_joiner` | A good welcome is short: your name, your team, and an offer of help. New people often answer briefly because they are nervous, so it helps to ask an easy question about them. | Sambutan yang baik adalah pendek: nama anda, pasukan anda, dan tawaran untuk tolong. Orang baru selalu jawab pendek kerana gementar, jadi tanya soalan mudah tentang mereka. |
+| `game.lunch_invite_front.hint` | よかったら、+ meal + 一緒に + 行きませんか (would you like to go together?) | よかったら、+ makan + 一緒に + 行きませんか (jom pergi bersama?) |
 
 Model sentences by band (Japanese):
 
@@ -2257,6 +2354,9 @@ Model sentences by band (Japanese):
 | `sick_message` | おはようございます。今日は体の具合が悪いです。会社を休みます。すみません。 | 林課長、おはようございます。熱があるので、今日は休ませていただけませんか。申し訳ありません。 | 林課長、おはようございます。今朝から体調をくずして熱が出てしまい、本日はお休みをいただきたいです。メールは確認するようにします。 | 林課長、おはようございます。朝早くに申し訳ございません。発熱のため、本日はお休みをいただけますでしょうか。メールは随時確認し、明日改めてご報告いたします。 |
 | `suggest_cover` | 中村さんにお願いしたいです。メモは共有フォルダにあります。 | 中村さんにお願いできませんか。メモは共有フォルダに入っています。 | 中村さんがこのお客様に詳しいので、お願いできればと思います。下書きとメモは共有フォルダにあります。 | このお客様の担当経験がある中村さんにお願いするのがよいかと存じます。必要な資料は共有フォルダにまとめてあり、残りの二つの項目に印をつけております。 |
 | `thank_cover` | 中村さん、ありがとうございます。とても助かります。 | 中村さん、本当にありがとうございます。今日は本当に助かりました。 | 急なお願いを引き受けてくださって、ありがとうございます。この借りは必ず返します。戻ったらランチをごちそうさせてください。 | 急なお願いにもかかわらず引き受けていただき、本当に感謝しております。おかげで安心して休めます。戻りましたら、ぜひランチをごちそうさせてください。 |
+| `welcome_new` | 小川さん、はじめまして。マーケティング部です。よろしくお願いします。 | 小川さん、ようこそ！マーケティング部です。何かあったら、いつでも聞いてくださいね。 | 小川さん、ようこそ！マーケティング部で、すぐとなりの席なので、わからないことがあったら遠慮なく声をかけてくださいね。 | 小川さん、ようこそいらっしゃいました。マーケティング部の者で、となりの席におりますので、何かご不明な点があれば、どうぞ遠慮なくおっしゃってください。 |
+| `ask_follow_up` | そうですね！前はどこで働いていましたか。 | そうなんですよ！ところで、うちに来る前はどちらにいたんですか。 | 会長の前だと、みんな背筋が伸びますよね！ところで、前はどんなお仕事をされていたんですか。 | 会長の前では、だれでも背筋が伸びますよね。ところで、初日はいかがですか。こちらに来られる前は、どちらにいらっしゃったんですか。 |
+| `give_directions` | 12階です。エレベーターを降りて、左にあります。 | 12階です。エレベーターを降りると、左側にありますよ。 | 12階です。エレベーターを降りて左に曲がると、給湯室のすぐ先にあります。印刷には社員証が要りますよ。 | 12階でございます。エレベーターを降りて左に進むと、給湯室を過ぎたところにございます。なお、印刷の際は社員証をかざす必要がありますので、ご注意ください。 |
 
 ## ja: social
 
@@ -2722,7 +2822,7 @@ Framework examples (in Malay):
 
 ## ms: daily-life
 
-Stories: `content/packs/daily-life/targets/ms/story/card_blocked.ink`, `content/packs/daily-life/targets/ms/story/grab_pickup.ink`, `content/packs/daily-life/targets/ms/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ms/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ms/story/mamak_order.ink`, `content/packs/daily-life/targets/ms/story/phone_plan.ink`, `content/packs/daily-life/targets/ms/story/post_parcel.ink`, `content/packs/daily-life/targets/ms/story/return_item.ink`
+Stories: `content/packs/daily-life/targets/ms/story/card_blocked.ink`, `content/packs/daily-life/targets/ms/story/grab_pickup.ink`, `content/packs/daily-life/targets/ms/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ms/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ms/story/lost_wallet.ink`, `content/packs/daily-life/targets/ms/story/mamak_order.ink`, `content/packs/daily-life/targets/ms/story/phone_plan.ink`, `content/packs/daily-life/targets/ms/story/post_parcel.ink`, `content/packs/daily-life/targets/ms/story/return_item.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -2916,6 +3016,17 @@ Stories: `content/packs/daily-life/targets/ms/story/card_blocked.ink`, `content/
 | `explain.say_your_needs` | Shop staff can only help if they know what you need. Say how you use your phone and your budget. Then a free gift is easier to say no to. | 店員さんは、あなたに何が必要かわからないと助けられません。スマホの使い方と予算を伝えましょう。そうすれば、プレゼントつきのおすすめも断りやすくなります。 | The shop staff cannot help unless they know what you need. Say how you use your phone and your budget. Then it becomes easier to decline a recommendation that comes with a gift. |
 | `explain.problem_with_proof` | "It's broken" gives staff nothing to check. Say what stopped, when, and show proof (a screenshot). Then ask for one clear fix. | 「壊れています」だけでは、店員さんは何を調べればいいかわかりません。何が、いつから使えないかを言い、証拠（スクリーンショット）を見せて、してほしいことを一つはっきり頼みましょう。 | With only "it is broken", the staff do not know what to check. Say what does not work and since when, show proof (a screenshot), and clearly ask for one thing. |
 | `game.data_problem_front.hint` | Thing + saya + tak jalan + when (... stopped working) | もの + saya + tak jalan + いつ（〜が使えなくなった） | Thing + saya + tak jalan + when (... stopped working) |
+| `vocab.kulit.meaning` | Leather; also skin. | 革；皮膚。 | Leather; skin. |
+| `vocab.tertinggal.meaning` | To be left behind by accident. | （うっかり）置き忘れる。 | To leave behind by mistake. |
+| `vocab.singgah.meaning` | To drop in; to stop by. | 立ち寄る。 | To drop in. |
+| `episode.lost_wallet.title` | The lost wallet | 忘れた財布 | The forgotten wallet |
+| `episode.lost_wallet.blurb` | You left your wallet on the train. Report it with where and when, describe it so it can be recognised, then pick out yours when the station calls back. | 電車に財布を忘れてしまいました。どこで、いつかを伝え、見分けがつくように説明しましょう。駅から電話が来たら、自分の財布を選びます。 | You forgot your wallet on the train. Say where and when, and explain so it can be told apart. When the station phones, pick out your wallet. |
+| `scene.lw1_the_report.title` | The report | 届け出 | Reporting |
+| `scene.lw2_the_call.title` | The call | 電話 | The phone call |
+| `note.colour` | Wallet colour | 財布の色 | Colour of the wallet |
+| `note.colour.why` | The easiest way to tell your wallet from others. | ほかの財布と見分けるいちばん簡単な方法です。 | The easiest way to tell it apart from other wallets. |
+| `explain.describe_lost_item` | Staff need details to match your item: colour, material, size, and something unusual inside. Where and when you lost it helps them check the right train or shift. | 係の人は、届いた物と照らし合わせるために、色、素材、大きさ、中に入っている変わった物などの情報が必要です。どこで、いつなくしたかがわかれば、どの電車や時間帯を調べればいいかもわかります。 | The staff need information to match items that were handed in: colour, material, size, unusual things inside. If they know where and when you lost it, they know which train or time slot to check. |
+| `game.pickup_time_front.hint` | Saya + datang ambil + pukul + time (I will come and get it at ...) | Saya + datang ambil + pukul + 時間（〜時に取りに行きます） | Saya + datang ambil + pukul + time (I will come and get it at ...) |
 
 Model sentences by band (Malay):
 
@@ -2944,10 +3055,13 @@ Model sentences by band (Malay):
 | `state_needs` | Ya. Saya perlu banyak data. Bajet saya RM50. | Ya. Saya selalu tonton video dalam tren, jadi saya perlu banyak data. Bajet saya lebih kurang RM50. | Ya. Saya banyak menstrim video semasa berulang-alik, jadi data paling penting. Sebaik-baiknya bawah RM50 sebulan. | Ya, saya sedang mencari pelan prabayar dengan data yang banyak, kerana saya kerap menstrim video semasa berulang-alik. Sebaik-baiknya tidak melebihi RM50 sebulan. |
 | `decline_upsell` | Tak apa, terima kasih. RM99 mahal sangat. Ada pelan bawah RM50? | Terima kasih, tapi itu mahal untuk saya. Ada pelan bawah RM50? | Fon telinga itu menarik, tapi RM99 dua kali ganda bajet saya. Pelan data apa yang terbaik bawah RM50? | Memang menarik, tetapi jauh melebihi bajet saya. Berapa banyak data yang saya boleh dapat dengan bawah RM50? |
 | `report_data` | Data saya tak jalan. Tapi saya ada 35GB lagi. Tengok. | Data saya tak jalan pagi tadi, tapi saya masih ada 35GB. Ini tangkap layar. | Data saya berhenti berfungsi pagi tadi, walaupun aplikasi menunjukkan 35GB lagi. Ini tangkap layarnya. Boleh tolong semak? | Data saya terputus pagi tadi, walaupun aplikasi menunjukkan baki 35GB; ini tangkap layarnya. Bolehkah anda menyiasat masalah ini? |
+| `report_lost` | Dompet saya hilang dalam tren pagi tadi. | Hai, saya rasa saya tertinggal dompet dalam tren pagi tadi, sekitar pukul 8.15. | Hai, saya tertinggal dompet dalam tren ke KL Sentral pagi tadi, lebih kurang pukul 8.15. Ada sesiapa serahkan dompet? | Hai, saya tertinggal dompet dalam tren 8.15 ke KL Sentral pagi tadi. Saya ingin bertanya sama ada sesiapa telah menyerahkannya. |
+| `describe_wallet` | Warna coklat. Ada IC saya dan gambar kucing saya. | Dompet warna coklat. IC saya ada di dalam, dan gambar kucing saya. | Dompet kulit kecil warna coklat. Di dalamnya ada IC, dua kad bank dan gambar kucing saya. | Dompet kulit kecil warna coklat, sedikit lusuh di bucunya. Di dalamnya ada IC, dua kad bank dan, err, gambar kucing saya. |
+| `arrange_pickup` | Terima kasih banyak! Bila saya boleh datang? | Oh, terima kasih banyak! Bila saya boleh datang ambil? | Lega saya, terima kasih! Pejabat buka sampai pukul berapa? Saya boleh singgah lepas kerja. | Leganya, terima kasih banyak kerana menelefon! Bolehkah saya singgah selepas kerja untuk mengambilnya? |
 
 ## ms: health
 
-Stories: `content/packs/health/targets/ms/story/clinic_visit.ink`, `content/packs/health/targets/ms/story/dentist_booking.ink`, `content/packs/health/targets/ms/story/gym_membership.ink`
+Stories: `content/packs/health/targets/ms/story/clinic_visit.ink`, `content/packs/health/targets/ms/story/dentist_booking.ink`, `content/packs/health/targets/ms/story/gym_membership.ink`, `content/packs/health/targets/ms/story/pharmacy_advice.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -2969,8 +3083,8 @@ Stories: `content/packs/health/targets/ms/story/clinic_visit.ink`, `content/pack
 | `note.room.why` | Where to wait, so you hear your number. | 番号を聞き逃さないように待つ場所です。 | It is the place to wait so that you don't miss your number. |
 | `note.mc` | MC | MC（病欠証明） |  |
 | `note.mc.why` | How many days of sick leave you have. Your office will need to know. | 病気休暇が何日あるかです。会社に知らせる必要があります。 | It is how many days of sick leave there are. You need to inform the company. |
-| `note.dose` | Antibiotics: how often | 抗生物質：回数 |  |
-| `note.dose.why` | The most important detail: how often to take the antibiotics. | いちばん大切な点です。抗生物質を1日何回飲むか。 | It is the most important point. How many times a day to take the antibiotics. |
+| `note.dose` | How often | 1日に何回 | How many times a day |
+| `note.dose.why` | How many times a day to take the medicine. You will read it back. | 1日に何回薬を飲むかです。あとで自分でくり返します。 | How many times a day you take the medicine. You will repeat it yourself later. |
 | `note.when` | Antibiotics: when | 抗生物質：いつ |  |
 | `note.when.why` | Taking them after food is part of the instruction. | 食後に飲むことも指示の一部です。 | Taking them after meals is also part of the instructions. |
 | `note.course` | Antibiotics: how long | 抗生物質：いつまで |  |
@@ -3043,6 +3157,15 @@ Stories: `content/packs/health/targets/ms/story/clinic_visit.ink`, `content/pack
 | `explain.read_the_conditions` | A friendly push is not a reason to agree. Check the condition (here, the hours) against your own life, then say no politely with your reason. | 感じよくすすめられても、それは「はい」と言う理由になりません。条件（ここでは時間）が自分の生活に合うか確かめて、理由を言ってていねいに断りましょう。 | Even if it is recommended nicely, that is not a reason to say yes. Check whether the condition (here, the time) fits your life, give your reason and decline politely. |
 | `explain.pause_not_cancel` | Many gyms let you pause (freeze) a membership for a fee instead of cancelling. Cancelling can cost more, and joining again may mean a new joining fee. Say what you want: pause, not cancel. | 多くのジムでは、退会しなくても、手数料を払えば休会できます。退会すると手数料がかかったり、もう一度入会金を払うことになったりします。「やめる」ではなく「休みたい」とはっきり言いましょう。 | At many gyms you can take a break by paying a fee without quitting. If you quit there may be a fee, or you may have to pay the joining fee again. Say clearly "I want a break", not "I quit". |
 | `game.gym_freeze_front.hint` | Tolong + tangguh + dari + day (please pause from ...) | Tolong + tangguh + dari + 曜日（〜から休会してください） | Tolong + tangguh + dari + day (please pause from ...) |
+| `vocab.hidung sumbat.meaning` | A blocked nose. | 鼻づまり。 | Blocked nose. |
+| `vocab.batuk kering.meaning` | A dry cough. | から咳。 | Dry cough. |
+| `vocab.mengantuk.meaning` | Sleepy; drowsy. | 眠い。 | Sleepy. |
+| `episode.pharmacy_advice.title` | At the pharmacy | 薬局で | At the pharmacy |
+| `episode.pharmacy_advice.blurb` | Describe your cold to the pharmacist and ask for medicine that will not make you sleepy, because you drive for work. Then read the dose back to check. | 薬剤師にかぜの症状を伝え、仕事で運転するので眠くならない薬を頼みましょう。最後に、飲み方をくり返して確認します。 | Tell the pharmacist your cold symptoms and, because you drive for work, ask for medicine that will not make you sleepy. Finally, repeat how to take it to check. |
+| `scene.ph1_the_counter.title` | At the counter | カウンターで | At the counter |
+| `scene.ph2_reading_back.title` | Reading it back | 飲み方の確認 | Checking how to take it |
+| `explain.drowsy_medicine` | Some cold and allergy medicines (especially antihistamines) can make you drowsy. If you drive or operate machines, say so and ask for a non-drowsy option. Saying "OK" just to be polite can be dangerous here. | かぜ薬やアレルギーの薬（特に抗ヒスタミン薬）の中には、眠くなるものがあります。運転や機械の操作をするなら、それを伝えて、眠くなりにくい薬を頼みましょう。ここで気をつかって「大丈夫です」と言うのは危険です。 | Some cold and allergy medicines (especially antihistamines) make you sleepy. If you drive or operate machines, say so and ask for a medicine less likely to make you sleepy. Saying "it's fine" here out of politeness is dangerous. |
+| `game.pharmacy_write_front.hint` | Boleh tolong + verb + di + thing? (could you ...?) | Boleh tolong + 動詞 + di + もの？（〜してもらえますか） | Boleh tolong + verb + di + thing? (could you ...?) |
 
 Model sentences by band (Malay):
 
@@ -3057,10 +3180,13 @@ Model sentences by band (Malay):
 | `ask_plans` | Ya. Berapa sebulan? | Ya, saya hendak masuk. Berapa yuran sebulan? | Ya, saya berminat untuk menyertai. Ada pakej apa, dan berapa harganya sebulan? | Ya, saya sedang mempertimbangkan untuk menyertai. Boleh terangkan pakej yang ada? Saya biasanya datang waktu malam. |
 | `choose_plan` | Saya datang lepas pukul 7. Saya perlu pakej Penuh. | Saya cuma boleh datang lepas pukul 7, jadi pakej Penuh lebih sesuai. | Pakej itu menarik, tapi saya hanya boleh datang selepas kerja, sekitar pukul 7. Jadi saya ambil pakej Penuh. | Memang menarik, tetapi saya hanya dapat datang selepas pukul 7, jadi pakej itu tidak sesuai. Saya memilih pakej Penuh. |
 | `pause_request` | Saya pergi kerja luar negara enam minggu. Boleh saya stop bayar enam minggu? | Saya kerja di luar negara enam minggu. Boleh saya tangguh keahlian saya? | Saya akan bertugas di luar negara selama enam minggu. Boleh saya menangguhkan keahlian, bukan membatalkannya? | Saya ditugaskan ke luar negara selama enam minggu, jadi saya ingin bertanya sama ada keahlian saya boleh dibekukan buat sementara, bukannya dibatalkan terus. |
+| `describe_cold` | Saya batuk dan hidung sumbat. Sudah tiga hari. | Hai. Saya batuk dan hidung sumbat sejak tiga hari. Ada ubat untuk itu? | Hai. Hidung saya tersumbat dan saya batuk kering sejak tiga hari lalu. Boleh cadangkan sesuatu? | Hai. Sejak tiga hari lalu, hidung saya tersumbat dan batuk kering saya tidak berhenti-henti, lebih teruk pada waktu malam. Apakah yang anda cadangkan? |
+| `ask_non_drowsy` | Maaf, saya bawa kereta untuk kerja. Ada ubat yang tak buat ngantuk? | Sebenarnya, saya bawa kereta untuk kerja. Ada ubat yang tak buat saya ngantuk? | Ah, saya memandu untuk kerja, jadi saya tak boleh mengantuk. Ada versi yang tidak menyebabkan rasa mengantuk? | Terima kasih kerana memberitahu. Saya memandu sebagai pekerjaan, jadi mengantuk bukan pilihan. Adakah alternatif yang tidak menyebabkan rasa mengantuk? |
+| `read_back_dose` | Jadi, satu biji, tiga kali sehari, lepas makan? | Saya nak semak: satu biji tiga kali sehari, selepas makan, betul? | Biar saya pastikan: satu biji tiga kali sehari selepas makan, dan ini jenis yang tidak menyebabkan mengantuk. | Untuk memastikan saya faham: satu biji tiga kali sehari selepas makan, dan jika tiada perubahan dalam seminggu, saya perlu berjumpa doktor? |
 
 ## ms: home-condo
 
-Stories: `content/packs/home-condo/targets/ms/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ms/story/lift_chat.ink`, `content/packs/home-condo/targets/ms/story/new_neighbour.ink`, `content/packs/home-condo/targets/ms/story/noisy_renovation.ink`, `content/packs/home-condo/targets/ms/story/visitor_parking.ink`
+Stories: `content/packs/home-condo/targets/ms/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ms/story/lift_chat.ink`, `content/packs/home-condo/targets/ms/story/moving_out.ink`, `content/packs/home-condo/targets/ms/story/new_neighbour.ink`, `content/packs/home-condo/targets/ms/story/noisy_renovation.ink`, `content/packs/home-condo/targets/ms/story/visitor_parking.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -3179,6 +3305,19 @@ Stories: `content/packs/home-condo/targets/ms/story/ceiling_leak.ink`, `content/
 | `explain.condo_visitors` | Many condos have numbered visitor bays and a time limit. Register visitors in advance (often in an app or at the guardhouse) and pass the rules on to them. | 多くのマンションには、番号つきの来客用駐車スペースと時間制限があります。事前に（アプリや管理人室で）登録して、来る人にもルールを伝えましょう。 | Many condominiums have numbered visitor spaces and a time limit. Register in advance (in an app or at the manager's office), and tell the visitors the rules too. |
 | `game.guard_thanks_front.hint` | Terima kasih lagi, + selamat + time of day! | Terima kasih lagi, + selamat + 時間帯！ | Terima kasih lagi, + selamat + time of day! |
 | `explain.spell_plates` | Letters like B and V, or M and N, are easy to mishear. Say plates slowly, letter by letter, and use words for letters (V for Victor). Numbers can be grouped: "double eight". | BとV、MとNなどは聞き間違えやすい字です。ナンバーはゆっくり一字ずつ言い、字には例の言葉を使いましょう（V for Victor）。数字はまとめて言うこともできます（double eight＝88）。 | Letters such as B and V, or M and N, are easy to mishear. Say the plate slowly one letter at a time and use example words for letters (V for Victor). Numbers can be grouped (double eight = 88). |
+| `vocab.deposit.meaning` | Deposit (for renting). | 敷金、保証金。 | Deposit. |
+| `vocab.kesan.meaning` | A mark (on a wall); also an effect. | 跡、汚れ；効果。 | Mark; trace; effect. |
+| `vocab.baki.meaning` | The rest; the balance (of money). | 残り、残高。 | Remainder; balance. |
+| `episode.moving_out.title` | Moving out | 退去の立ち会い | The move-out inspection |
+| `episode.moving_out.blurb` | Your landlord wants to keep part of your deposit for wall marks that were there before you moved in. Disagree politely, show your photos, then sum up the refund and get it in writing. | 入居前からあった壁の汚れのために、大家さんが敷金の一部を引こうとしています。ていねいに反対して写真を見せ、返金の内容をまとめて、文字で残してもらいましょう。 | The landlord is trying to deduct part of the deposit for wall marks that were there before you moved in. Disagree politely, show the photos, sum up the refund, and have it left in writing. |
+| `scene.mo1_the_inspection.title` | The inspection | 部屋の確認 | Checking the room |
+| `scene.mo2_the_refund.title` | The refund | 敷金の返金 | Refund of the deposit |
+| `note.deposit` | Deposit | 敷金 | Deposit |
+| `note.deposit.why` | How much you paid at the start. You will check the refund against it. | 最初に払った金額です。返ってくる金額をこれで確かめます。 | The amount you paid at the start. You check the returned amount against it. |
+| `note.refund` | Refund deadline | 返金の期限 | Refund deadline |
+| `note.refund.why` | When the money should arrive. Worth having in writing. | お金が振り込まれる期限です。文字で残しておくと安心です。 | The deadline by which the money is transferred. It is reassuring to have it in writing. |
+| `explain.deposit_deductions` | Landlords can usually deduct for damage, but not for normal wear or marks that were already there. Photos from move-in day, with dates, are your best proof. Stay calm: "That's not fair!" starts a fight; "Here's a photo" ends one. In Japan, the deposit is 敷金 and the rules on what tenants pay are called 原状回復. | 大家さんは、傷や破損の分は差し引けますが、ふつうの使用による劣化や、もともとあった汚れの分は通常引けません。日付入りの入居日の写真が、いちばんの証拠です。落ち着いて話しましょう。「おかしい！」はけんかの始まり、「こちらが写真です」はけんかの終わりです。日本では、入居者がどこまで負担するかのルールを「原状回復」といいます。 | The landlord can deduct for damage, but usually not for normal wear or marks that were already there. Dated photos from move-in day are the best proof. Talk calmly: "That's wrong!" starts a fight; "Here is the photo" ends it. In Japan the rules on how much the tenant pays are called "genjo kaifuku". |
+| `game.refund_confirm.hint` | Check (untuk pastikan), the deduction, the request, the deadline. | 確認（untuk pastikan）、差し引く分、お願い、期限。 | Check (untuk pastikan), deduction, request, deadline. |
 
 Model sentences by band (Malay):
 
@@ -3198,10 +3337,13 @@ Model sentences by band (Malay):
 | `register_visitor` | Ibu bapa saya datang hari Sabtu. Boleh mereka parkir sini? | Ibu bapa saya datang hari Sabtu. Boleh saya daftar kereta mereka untuk parkir pelawat? | Hai, ibu bapa saya akan datang hari Sabtu. Boleh saya mendaftarkan kereta mereka untuk parkir pelawat? | Hai, ibu bapa saya akan melawat Sabtu ini. Bolehkah saya mendaftarkan kereta mereka lebih awal untuk parkir pelawat? |
 | `spell_plate` | W, V, A, lapan, lapan, satu, dua. | W, V, A, kemudian lapan, lapan, satu, dua. | W untuk Whiskey, V untuk Victor, A untuk Alpha, kemudian lapan, lapan, satu, dua. | Boleh: W untuk Whiskey, V untuk Victor, A untuk Alpha, kemudian lapan berganda, satu, dua. |
 | `thank_guard` | Terima kasih sebab tolong saya hari Sabtu. | Terima kasih sebab daftar kereta itu. Ibu bapa saya senang jumpa petak parkir. | Terima kasih kerana uruskan parkir itu. Ibu bapa saya terus jumpa petak pelawat. | Terima kasih kerana menguruskan parkir pada hari Sabtu; ibu bapa saya terus menemui petak pelawat, jadi lawatan mereka jauh lebih mudah. |
+| `dispute_marks` | Maaf, tapi kesan itu sudah ada dulu. | Maaf, Puan Ong, tapi kesan itu sudah ada masa saya masuk. | Saya faham, tapi saya agak pasti kesan itu sudah ada semasa saya mula menyewa. | Saya faham kenapa puan berfikir begitu, tetapi kesan itu sebenarnya sudah ada semasa saya berpindah masuk. Saya rasa saya boleh tunjukkan. |
+| `show_photos` | Saya ada gambar dari hari pertama. Tengok, kesan ini ada. | Saya ambil gambar pada hari pertama. Ini, puan boleh nampak kesan itu sudah ada. | Saya ambil gambar pada hari masuk. Ini, kesan yang sama, dan tarikhnya tertera pada gambar. | Sebenarnya saya mengambil gambar pada hari berpindah masuk. Ini kesan yang sama, lengkap dengan tarikh. Jadi saya harap saya tidak perlu membayar untuk itu. |
+| `confirm_refund` | Terima kasih, Puan Ong. Boleh hantar dalam mesej? | Terima kasih, Puan Ong. Boleh hantar itu dalam mesej, supaya kita berdua ada rekod? | Terima kasih, Puan Ong. Boleh puan sahkan dalam mesej, supaya kita berdua ada rekod bertulis? | Terima kasih, Puan Ong. Bolehkah puan mengesahkannya melalui mesej, supaya kita berdua mempunyai rekod bertulis? |
 
 ## ms: office
 
-Stories: `content/packs/office/targets/ms/story/chatty_colleague.ink`, `content/packs/office/targets/ms/story/extra_task.ink`, `content/packs/office/targets/ms/story/meeting_disagree.ink`, `content/packs/office/targets/ms/story/report_deadline.ink`, `content/packs/office/targets/ms/story/sick_day.ink`, `content/packs/office/targets/ms/story/team_dinner.ink`
+Stories: `content/packs/office/targets/ms/story/chatty_colleague.ink`, `content/packs/office/targets/ms/story/extra_task.ink`, `content/packs/office/targets/ms/story/meeting_disagree.ink`, `content/packs/office/targets/ms/story/new_joiner.ink`, `content/packs/office/targets/ms/story/report_deadline.ink`, `content/packs/office/targets/ms/story/sick_day.ink`, `content/packs/office/targets/ms/story/team_dinner.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -3344,6 +3486,17 @@ Stories: `content/packs/office/targets/ms/story/chatty_colleague.ink`, `content/
 | `explain.sick_message_tips` | Two words like "Not coming" can sound cold or worrying. Add a greeting, a short reason and one line about work, so your manager knows you are OK and can plan. | 「今日行けません」だけだと、冷たく聞こえたり、心配させたりします。あいさつ、短い理由、仕事について一言を加えれば、上司も安心して段取りできます。日本では、上司への連絡は敬語で、「申し訳ありません」をそえるのが普通です。 | Saying only "I can't come today" can sound cold or worrying. Add a greeting, a short reason and a word about work, and your boss can plan without worry. In Japan, contact your boss in keigo and add "申し訳ありません". |
 | `explain.suggest_cover` | When you are off, the work still needs doing. Offer a name and where the files are. It shows you care about the team, not just about yourself. | 休むときも、仕事は残ります。だれに頼めるか、資料がどこにあるかを伝えましょう。自分のことだけでなく、チームのことも考えていると伝わります。 | Even when you are off, the work remains. Say who could do it and where the materials are. It shows you are thinking of the team, not only yourself. |
 | `game.handover_order.hint` | Apologise (maaf sebab tiba-tiba), ask, say when, say where. | 謝る（maaf sebab tiba-tiba）、頼む、いつまでか、どこにあるか。 | Apologise (maaf sebab tiba-tiba), ask, by when, where. |
+| `vocab.jangan segan.meaning` | Don't be shy; feel free. | 遠慮しないで、気軽に。 | Don't hold back; feel free. |
+| `vocab.berjaga-jaga.meaning` | To be alert; to stay on guard. | 気を引きしめる、用心する。 | To be on guard; to be careful. |
+| `vocab.pantri.meaning` | Office pantry; kitchenette. | 給湯室、パントリー。 | Pantry; kitchenette. |
+| `episode.new_joiner.title` | The new joiner | 新しい同僚 | The new colleague |
+| `episode.new_joiner.blurb` | A quiet new colleague starts today. Welcome her, keep the chat going with a follow-up question, give clear directions, and invite her to lunch with the team. | 今日から、おとなしい新人が入ってきました。歓迎して、質問で会話を続け、場所をわかりやすく教えて、チームのランチに誘いましょう。 | A quiet new colleague has joined today. Welcome her, keep the conversation going with questions, explain places clearly, and invite her to the team lunch. |
+| `scene.nj1_welcome.title` | Welcome | 歓迎 | Welcome |
+| `scene.nj2_lunch.title` | Directions and lunch | 道案内とランチ | Directions and lunch |
+| `note.printer` | Printer | プリンターの場所 | Where the printer is |
+| `note.printer.why` | Where the printer is. New people ask twice! | プリンターのある場所です。新人さんは2回聞くものです！ | Where the printer is. New people always ask twice! |
+| `explain.welcome_new_joiner` | A good welcome is short: your name, your team, and an offer of help. New people often answer briefly because they are nervous, so it helps to ask an easy question about them. | よい歓迎のあいさつは短いものです。名前、部署、そして「何でも聞いてね」の一言。新人は緊張して短く答えがちなので、相手について答えやすい質問をすると話が続きます。 | A good welcome is short: name, department, and "ask me anything". New people tend to answer briefly because they are nervous, so asking an easy question about them keeps the talk going. |
+| `game.lunch_invite_front.hint` | Jom + makan + meal + dengan kami! (let's eat together) | Jom + makan + 食事 + dengan kami!（一緒に食べよう） | Jom + makan + meal + dengan kami! (let's eat together) |
 
 Model sentences by band (Malay):
 
@@ -3366,6 +3519,9 @@ Model sentences by band (Malay):
 | `sick_message` | Selamat pagi, Encik Lim. Saya sakit hari ini. Saya tak boleh datang kerja. | Selamat pagi, Encik Lim. Saya demam, jadi saya tak dapat masuk pejabat hari ini. Maaf. | Selamat pagi, Encik Lim. Saya bangun dengan demam, jadi saya tidak dapat masuk hari ini. Saya akan pantau e-mel. | Selamat pagi, Encik Lim. Maaf, saya diserang demam dan tidak dapat hadir hari ini. Saya akan menyemak e-mel apabila boleh dan memaklumkan perkembangan esok. |
 | `suggest_cover` | Daniel boleh buat. Nota saya ada dalam folder kongsi. | Boleh Daniel tolong buat? Nota saya ada dalam folder kongsi. | Daniel kenal pelanggan itu, jadi dia boleh menyiapkannya. Draf dan nota saya ada dalam folder kongsi. | Daniel paling sesuai; dia kenal pelanggan itu. Semua yang dia perlukan ada dalam folder kongsi, dan saya sudah menandakan dua bahagian terakhir. |
 | `thank_cover` | Terima kasih, Daniel. Awak banyak tolong saya. | Terima kasih banyak, Daniel. Awak betul-betul tolong saya hari ini. | Terima kasih kerana ambil alih tugas ini, Daniel. Saya terhutang budi. Saya belanja makan tengah hari bila saya balik. | Saya sangat menghargai bantuan awak, Daniel; awak telah meringankan beban fikiran saya. Makan tengah hari saya belanja apabila saya kembali. |
+| `welcome_new` | Hai, Farah! Saya dari Pemasaran. Selamat datang! | Hai, Farah, selamat datang! Saya kerja di Pemasaran. Kalau perlu apa-apa, tanya saja. | Hai, Farah, selamat datang ke pasukan! Saya dari Pemasaran, duduk sebelah awak, jadi panggil saja kalau perlukan apa-apa. | Selamat menyertai kami, Farah! Saya dari Pemasaran, duduk betul-betul di sebelah, jadi jangan segan bertanya jika ada apa-apa yang kurang jelas. |
+| `ask_follow_up` | Ha, ya! Dulu awak kerja di mana? | Ha, betul! Jadi, sebelum masuk sini, awak kerja di mana? | Dia memang buat semua orang berjaga-jaga! Jadi, awak buat kerja apa sebelum menyertai kami? | Memang, dia membuatkan kami sentiasa berjaga-jaga! Jadi, bagaimana hari pertama setakat ini? Dan awak bekerja di mana sebelum ini? |
+| `give_directions` | Tingkat 12. Naik lif, dan ia di sebelah kiri. | Di Tingkat 12. Bila keluar dari lif, ia di sebelah kiri. | Tingkat 12. Keluar dari lif, belok kiri, dan ia betul-betul selepas pantri. Awak perlu pas pekerja untuk mencetak. | Di Tingkat 12; belok kiri sebaik keluar dari lif dan ia terletak selepas pantri. Oh ya, awak perlu mengimbas pas pekerja untuk melepaskan cetakan. |
 
 ## ms: social
 
