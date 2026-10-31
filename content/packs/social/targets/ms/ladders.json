@@ -477,5 +477,261 @@
         "affixed_verbs"
       ]
     }
+  },
+  "book_room": {
+    "1": {
+      "text": "Dua orang, dua jam.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Dua orang, dua jam, ya. Ada bilik kecil?",
+      "features": [
+        "basic_request",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Hai, boleh kami dapatkan bilik untuk dua orang, selama dua jam? Bilik kecil pun tidak mengapa.",
+      "features": [
+        "polite_opener",
+        "possibility_question",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Hai, ada bilik kosong untuk kami berdua? Dua jam sudah memadai, dan bilik kecil pun sesuai.",
+      "features": [
+        "natural_idiom",
+        "possibility_question",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "ask_drink": {
+    "1": {
+      "text": "Ada teh panas?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Maaf, ada minuman panas? Teh panas, mungkin?",
+      "features": [
+        "polite_opener",
+        "adds_detail"
+      ]
+    },
+    "3": {
+      "text": "Maaf, satu lagi: ada minuman panas? Kawan saya perlukan minuman panas untuk suaranya.",
+      "features": [
+        "polite_opener",
+        "gives_reason",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Maaf, satu soalan lagi: adakah minuman percuma itu termasuk minuman panas? Kawan saya sedang menjaga suaranya untuk lagu-lagu besar.",
+      "features": [
+        "polite_opener",
+        "gives_reason",
+        "natural_idiom",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "duet_offer": {
+    "1": {
+      "text": "Saya malu. Boleh kita nyanyi sama-sama?",
+      "features": [
+        "basic_statement",
+        "offers_alternative"
+      ]
+    },
+    "2": {
+      "text": "Saya agak malu. Boleh kita nyanyi duet?",
+      "features": [
+        "hedge",
+        "offers_alternative"
+      ]
+    },
+    "3": {
+      "text": "Saya gementar kalau menyanyi seorang, tapi saya suka kalau kita berduet.",
+      "features": [
+        "gives_reason",
+        "offers_alternative",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Saya terlalu gementar untuk menyanyi solo, tetapi saya sanggup berduet, asalkan awak ambil nada tinggi!",
+      "features": [
+        "softened_refusal",
+        "offers_alternative",
+        "natural_idiom",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "repeat_needs": {
+    "1": {
+      "text": "Okey. Ubat tekak, tak ada madu.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Okey, jadi ubat untuk tekak, tapi tak ada madu. Betul?",
+      "features": [
+        "tag_check"
+      ]
+    },
+    "3": {
+      "text": "Faham: ubat sakit tekak, tiada madu, dan mula malam tadi. Betul begitu?",
+      "features": [
+        "check_opener",
+        "full_summary",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Biar saya pastikan: sesuatu untuk melegakan tekak, langsung tiada madu, dan sakit sejak malam tadi tanpa demam. Ada apa-apa lagi?",
+      "features": [
+        "check_opener",
+        "full_summary",
+        "asks_back",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "describe_symptoms": {
+    "1": {
+      "text": "Kawan saya sakit tekak. Ada ubat?",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Hai. Kawan saya sakit tekak sejak malam tadi. Dia tak demam. Ubat apa yang bagus?",
+      "features": [
+        "duration",
+        "adds_detail"
+      ]
+    },
+    "3": {
+      "text": "Hai, saya belikan untuk kawan. Dia sakit tekak sejak malam tadi, tidak demam. Dia penyanyi, jadi dia perlukan suaranya esok.",
+      "features": [
+        "duration",
+        "adds_detail",
+        "gives_reason",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Selamat pagi. Saya datang bagi pihak kawan saya: dia sakit tekak sejak malam tadi, tidak demam, dan perlu menyanyi esok. Apa yang tuan cadangkan?",
+      "features": [
+        "natural_idiom",
+        "duration",
+        "indirect_request",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "buy_veg": {
+    "1": {
+      "text": "Bawang perai tiga batang. Berapa?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Boleh bagi tiga batang bawang perai? Berapa harga?",
+      "features": [
+        "basic_request",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Selamat pagi! Boleh saya dapatkan tiga batang bawang perai, yang besar kalau ada? Berapa harganya?",
+      "features": [
+        "polite_opener",
+        "adds_detail",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Selamat pagi! Saya mencari tiga batang bawang perai, lebih besar lebih baik; untuk steamboat. Berapa semuanya?",
+      "features": [
+        "natural_idiom",
+        "gives_reason",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "add_item": {
+    "1": {
+      "text": "Ya, cendawan satu kotak.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Nak. Cendawan satu kotak juga, ya.",
+      "features": [
+        "positive_agreement"
+      ]
+    },
+    "3": {
+      "text": "Kebetulan! Cendawan satu kotak juga. Itu sahaja.",
+      "features": [
+        "positive_agreement",
+        "adds_second_point",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Tepat sekali, memang ada dalam senarai saya. Cendawan satu kotak juga, dan itu sahaja, terima kasih.",
+      "features": [
+        "positive_agreement",
+        "natural_idiom",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "exchange_item": {
+    "1": {
+      "text": "Maaf, ini daun bawang. Saya nak bawang perai. Boleh tukar?",
+      "features": [
+        "apology_opener",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Maaf, saya rasa ini daun bawang. Saya nak bawang perai. Boleh tukar, tolong?",
+      "features": [
+        "apology_opener",
+        "hedge",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Maaf mengganggu lagi. Rasanya ada salah faham: ini daun bawang, tetapi saya minta bawang perai. Boleh saya tukar?",
+      "features": [
+        "apology_opener",
+        "face_saving",
+        "possibility_question",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Maaf kerana datang semula; mungkin kita tersalah faham: ini daun bawang, sedangkan saya mencari bawang perai. Boleh saya menukarnya?",
+      "features": [
+        "face_saving",
+        "natural_idiom",
+        "indirect_request",
+        "affixed_verbs"
+      ]
+    }
   }
 }

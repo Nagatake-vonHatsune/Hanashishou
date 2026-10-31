@@ -1196,6 +1196,47 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `explain.msian_kuih` | Kuih are Malaysian bite-sized cakes and snacks, often colourful and made with coconut, palm sugar and rice flour. At weddings there are often whole tables of them. Onde-onde are green balls filled with liquid palm sugar. | クエ（kuih）は、ココナッツやヤシ砂糖、米粉で作る、マレーシアの色とりどりの一口菓子です。結婚式ではテーブルいっぱいに並ぶこともあります。オンデオンデは、中に液状のヤシ砂糖が入った緑の団子です。 | Kuih are colourful Malaysian bite-sized sweets made with coconut, palm sugar and rice flour. At weddings a whole table may be lined with them. Onde-onde are green dumplings with liquid palm sugar inside. | Kuih ialah kek dan snek kecil Malaysia, selalunya berwarna-warni dan dibuat daripada kelapa, gula melaka dan tepung beras. Di kenduri kahwin, selalunya ada satu meja penuh kuih. Onde-onde ialah bebola hijau berinti gula melaka cair. |
 | `explain.ja_wagashi` | Wagashi (和菓子) are traditional Japanese sweets, often made with sweet bean paste and rice. Kanazawa is famous for them. Kintsuba (きんつば) is a square sweet of red bean paste in a thin crust. | 和菓子は、あんこや米を使った日本の伝統的なお菓子です。金沢は和菓子で有名です。きんつばは、あんこを薄い皮で包んだ四角いお菓子です。 | Wagashi are traditional Japanese sweets using bean paste and rice. Kanazawa is famous for wagashi. Kintsuba is a square sweet of bean paste wrapped in a thin skin. | Wagashi (和菓子) ialah manisan tradisional Jepun, selalunya dibuat daripada pes kacang manis dan beras. Kanazawa terkenal dengannya. Kintsuba (きんつば) ialah manisan segi empat berinti pes kacang merah dengan kulit nipis. |
 | `game.catchup_next_front.hint` | Let's + go + to + place + when! | Let's + go + to + 場所 + いつ！ | Let's + go + to + place + when! | Let's + go + to + tempat + bila! |
+| `vocab.should do.meaning` | "Should be enough" (casual). | 「それで足りるはず」（くだけた言い方）。 | "That should be enough" (casual). | "Rasanya cukup" (santai). |
+| `vocab.duet.meaning` | A song for two singers. | デュエット（二人で歌う歌）。 | Duet (a song for two). | Duet; lagu untuk dua penyanyi. |
+| `vocab.go solo.meaning` | To do something alone, without the group. | 一人でやる、ソロでやる。 | To do it alone; to go solo. | Buat seorang diri; solo. |
+| `vocab.soothe.meaning` | To make pain or worry feel less. | （痛みや不安を）和らげる。 | To relieve (pain or worry). | Melegakan; menenangkan. |
+| `vocab.on behalf of.meaning` | For someone else, as their representative. | 〜の代わりに、〜を代表して。 | On behalf of; representing. | Bagi pihak. |
+| `vocab.I'm after.meaning` | "I'm looking for" (casual, British English). | 「〜をさがしています」（くだけたイギリス英語）。 | "I am looking for" (casual British English). | "Saya cari" (santai, Inggeris British). |
+| `vocab.get your wires crossed.meaning` | To misunderstand each other. | 話が行き違う、誤解し合う。 | To misunderstand each other. | Tersalah faham antara satu sama lain. |
+| `chapter.special-guests-miku.title` | Miku moments | ミクとの時間 | Time with Miku | Detik bersama Miku |
+| `episode.miku_karaoke.title` | Karaoke night | カラオケの夜 | Karaoke night | Malam karaoke |
+| `episode.miku_karaoke.blurb` | Book a karaoke room for two, ask about drinks, then say no to singing solo, kindly, with a better idea. | カラオケの部屋を予約し、飲み物について聞き、ソロで歌うのはやさしく断って、もっといい案を出しましょう。 | Book a karaoke room, ask about drinks, and kindly decline singing solo while offering a better idea. | Tempah bilik karaoke untuk dua orang, tanya tentang minuman, kemudian tolak menyanyi solo dengan baik, dengan idea yang lebih baik. |
+| `scene.ka1_the_booking.title` | At the counter | 受付で | At reception | Di kaunter |
+| `scene.ka2_your_turn.title` | Your turn | あなたの番 | Your turn | Giliran anda |
+| `episode.miku_sore_throat.title` | A sore throat | のどが痛い | Sore throat | Sakit tekak |
+| `episode.miku_sore_throat.blurb` | Your friend has a show tomorrow and almost no voice. Check what she needs, then buy the right medicine for her. | 友だちは明日ライブなのに、ほとんど声が出ません。必要なものを確認して、合う薬を買ってあげましょう。 | Your friend has a show tomorrow but can hardly speak. Confirm what she needs and buy suitable medicine for her. | Kawan anda ada persembahan esok, tetapi suaranya hampir hilang. Semak apa yang dia perlukan, kemudian belikan ubat yang betul. |
+| `scene.st1_the_call.title` | The call | 電話 | Phone call | Panggilan |
+| `scene.st2_the_pharmacy.title` | At the pharmacy | 薬局で | At the pharmacy | Di farmasi |
+| `episode.miku_market.title` | Leeks for the hotpot | 鍋のねぎ | Negi for the hotpot | Bawang perai untuk steamboat |
+| `episode.miku_market.blurb` | Shop for your friend's hotpot, then go back and fix a mix-up without blaming anyone. | 友だちの鍋の買い物をして、間違いがあったら、だれも責めずに直してもらいましょう。 | Shop for your friend's hotpot, and if there is a mistake, get it fixed without blaming anyone. | Beli barang untuk steamboat kawan anda, kemudian kembali dan betulkan salah faham tanpa menyalahkan sesiapa. |
+| `scene.mk1_the_stall.title` | At the stall | 八百屋で | At the greengrocer | Di gerai |
+| `scene.mk2_the_mix_up.title` | The mix-up | 行き違い | The mix-up | Salah faham |
+| `explain.karaoke_booking` | Karaoke places charge by the hour and the number of people, so staff ask that first. Free soft drinks are common, often until a set time. | カラオケは人数と時間で料金が決まるので、店員はまずそれを聞きます。ソフトドリンクが決まった時間まで飲み放題のことも多いです。 | Karaoke prices depend on the number of people and hours, so staff ask that first. Often soft drinks are unlimited until a set time. | Pusat karaoke caj mengikut jam dan bilangan orang, jadi pekerja tanya itu dulu. Minuman ringan percuma biasa disediakan, selalunya sampai waktu tertentu. |
+| `explain.shy_singer` | A bare "no" to a friend can sound cold. Give a short reason and offer something you can do instead: a duet, another song, or cheering them on. | 友だちへの「いや」だけの返事は冷たく聞こえます。短い理由を言って、代わりにできることを提案しましょう。デュエット、別の曲、応援するなど。 | A plain "no" to a friend sounds cold. Say a short reason and suggest something you can do instead: a duet, another song, cheering them on. | "Tak nak" begitu saja kepada kawan boleh kedengaran dingin. Beri sebab ringkas dan tawarkan sesuatu yang anda boleh buat: duet, lagu lain, atau bersorak untuknya. |
+| `explain.repeat_back` | When details matter (allergies, times, numbers), say them back. It catches mistakes and shows you were listening. | アレルギー、時間、数字など大事なことは、繰り返して確認しましょう。間違いが防げて、ちゃんと聞いていたことも伝わります。 | Repeat back important things like allergies, times and numbers to confirm. It prevents mistakes and shows you were listening. | Apabila butiran penting (alahan, masa, nombor), ulang semula. Ia mengelakkan kesilapan dan menunjukkan anda mendengar. |
+| `explain.describe_for_someone` | When buying medicine for someone else, say so, then give the main symptom, since when, and anything important, such as allergies. | ほかの人の薬を買うときは、そう伝えてから、いちばんの症状、いつからか、アレルギーなど大事なことを言いましょう。 | When buying someone else's medicine, say so first, then tell the main symptom, since when, and important things like allergies. | Apabila membeli ubat untuk orang lain, beritahu begitu, kemudian beri simptom utama, sejak bila, dan apa-apa yang penting seperti alahan. |
+| `explain.leek_nod` | A small nod: leeks are famously linked with this singer in fan culture. Leeks (長ねぎ, bawang perai) are big and thick; spring onions (青ねぎ, daun bawang) are thin. | ちょっとしたファンネタです。ねぎはこの歌い手とよく結びつけられています。長ねぎ（leek, bawang perai）は白くて太く、青ねぎ（spring onion, daun bawang）は細いです。 | A little fan in-joke. Negi is often associated with this singer. Naganegi (leek) is white and thick, aonegi (spring onion) is thin. | Sedikit isyarat: dalam budaya peminat, bawang perai terkenal dikaitkan dengan penyanyi ini. Bawang perai (leek, 長ねぎ) besar dan tebal; daun bawang (spring onion, 青ねぎ) halus. |
+| `explain.market_bunches` | At markets, vegetables are often sold by the bunch (束, ikat) rather than one by one. If the seller says "bunches" for something you count, check you mean the same thing. | 市場や八百屋では、野菜は一本ずつではなく「束」で売られることがよくあります。数えるつもりのものを「束」と言われたら、同じものか確かめましょう。 | At markets and greengrocers, vegetables are often sold in bunches, not one at a time. If something you meant to count is called a "bunch", check it is the same thing. | Di pasar, sayur selalunya dijual secara ikat (bunch, 束), bukan satu-satu. Jika penjual sebut "ikat" untuk barang yang anda kira, pastikan anda maksudkan benda yang sama. |
+| `explain.blame_free` | "You gave me the wrong thing" blames the seller. "I think there was a mix-up" shares the problem and gets a friendlier fix. | 「間違ったものをくれた」は相手を責める言い方です。「行き違いがあったみたいで」と言うと問題を共有でき、気持ちよく直してもらえます。 | "You gave me the wrong thing" blames the other person. Saying "there seems to have been a mix-up" shares the problem and gets it fixed pleasantly. | "Awak bagi barang salah" menyalahkan penjual. "Rasanya ada salah faham" berkongsi masalah itu dan menghasilkan penyelesaian yang lebih mesra. |
+| `predict.karaoke_first.why` | Karaoke is priced by people and time, so that comes first. Song choice happens in the room. | カラオケは人数と時間で料金が決まるので、まずそれを聞かれます。曲は部屋で選びます。 | Karaoke prices depend on people and time, so that is asked first. Songs are chosen in the room. | Karaoke dicaj mengikut bilangan orang dan masa, jadi itu ditanya dulu. Lagu dipilih dalam bilik. |
+| `note.room` | Room | 部屋 | Room | Bilik |
+| `note.room.why` | Your karaoke room. Easy to forget when you go out for drinks. | カラオケの部屋です。飲み物を取りに行くと忘れやすいです。 | Your karaoke room. Easy to forget when you go to get drinks. | Bilik karaoke anda. Mudah lupa bila keluar ambil minuman. |
+| `note.drinks` | Free drinks until | 飲み放題 | Unlimited drinks | Minuman percuma sampai |
+| `note.drinks.why` | When the free drinks stop. | ドリンクが無料の時間です。 | The time drinks are free. | Bila minuman percuma tamat. |
+| `note.allergy` | Allergy | アレルギー | Allergy | Alahan |
+| `note.allergy.why` | The pharmacist will ask. Getting this wrong matters. | 薬剤師に聞かれます。間違えると大変です。 | The pharmacist will ask. A mistake would be serious. | Ahli farmasi akan tanya. Silap di sini boleh jadi serius. |
+| `note.since` | Since | いつから | Since when | Sejak |
+| `note.since.why` | When the sore throat started. | のどが痛くなった時です。 | When the throat started hurting. | Bila sakit tekak itu mula. |
+| `note.price` | Price paid | 払った金額 | Amount paid | Harga yang dibayar |
+| `note.price.why` | What you paid for the vegetables. Useful if something goes wrong. | 野菜に払った金額です。何かあったときに役立ちます。 | The amount paid for the vegetables. Useful if something happens. | Harga sayur yang anda bayar. Berguna jika ada masalah. |
+| `game.karaoke_duet_front.hint` | Let's + verb + this one + together! | Let's + 動詞 + this one + together！ | Let's + verb + this one + together! | Let's + kata kerja + this one + together! |
+| `game.pharmacy_honey_front.hint` | Do you have one + without + ...? | Do you have one + without + …？ | Do you have one + without + ...? | Do you have one + without + ...? |
+| `game.market_thanks_front.hint` | Thank you! + These are perfect for + ... | Thank you! + These are perfect for + … | Thank you! + These are perfect for + ... | Thank you! + These are perfect for + ... |
 
 ## tutorial
 
@@ -1912,7 +1953,7 @@ Model sentences by band (Japanese):
 
 ## ja: social
 
-Stories: `content/packs/social/targets/ja/story/azula_speech.ink`, `content/packs/social/targets/ja/story/family_dinner.ink`, `content/packs/social/targets/ja/story/jinx_fireworks.ink`, `content/packs/social/targets/ja/story/miku_encore.ink`, `content/packs/social/targets/ja/story/monday_catchup.ink`, `content/packs/social/targets/ja/story/weekend_plans.ink`
+Stories: `content/packs/social/targets/ja/story/azula_speech.ink`, `content/packs/social/targets/ja/story/family_dinner.ink`, `content/packs/social/targets/ja/story/jinx_fireworks.ink`, `content/packs/social/targets/ja/story/miku_encore.ink`, `content/packs/social/targets/ja/story/miku_karaoke.ink`, `content/packs/social/targets/ja/story/miku_market.ink`, `content/packs/social/targets/ja/story/miku_sore_throat.ink`, `content/packs/social/targets/ja/story/monday_catchup.ink`, `content/packs/social/targets/ja/story/weekend_plans.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -2029,6 +2070,49 @@ Stories: `content/packs/social/targets/ja/story/azula_speech.ink`, `content/pack
 | `explain.msian_kuih` | Kuih are Malaysian bite-sized cakes and snacks, often colourful and made with coconut, palm sugar and rice flour. At weddings there are often whole tables of them. Onde-onde are green balls filled with liquid palm sugar. | Kuih ialah kek dan snek kecil Malaysia, selalunya berwarna-warni dan dibuat daripada kelapa, gula melaka dan tepung beras. Di kenduri kahwin, selalunya ada satu meja penuh kuih. Onde-onde ialah bebola hijau berinti gula melaka cair. |
 | `explain.ja_wagashi` | Wagashi (和菓子) are traditional Japanese sweets, often made with sweet bean paste and rice. Kanazawa is famous for them. Kintsuba (きんつば) is a square sweet of red bean paste in a thin crust. | Wagashi (和菓子) ialah manisan tradisional Jepun, selalunya dibuat daripada pes kacang manis dan beras. Kanazawa terkenal dengannya. Kintsuba (きんつば) ialah manisan segi empat berinti pes kacang merah dengan kulit nipis. |
 | `game.catchup_next_front.hint` | When + place + に + 行こう (let's go, casual) | Bila + tempat + に + 行こう (jom pergi) |
+| `vocab.小さめ.meaning` | A bit small, on the small side. | Agak kecil. |
+| `vocab.含まれる.meaning` | To be included. | Termasuk. |
+| `vocab.デュエット.meaning` | Duet. | Duet. |
+| `vocab.お任せする.meaning` | To leave something to someone (polite). | Serahkan kepada seseorang (sopan). |
+| `vocab.了解.meaning` | "Got it" (casual). | "Faham" / "Baik" (santai). |
+| `vocab.のどが痛い.meaning` | To have a sore throat. | Sakit tekak. |
+| `vocab.代わりに.meaning` | Instead of; on behalf of. | Sebagai ganti; bagi pihak. |
+| `vocab.以上.meaning` | "That's all" (when ordering). | "Itu sahaja" (semasa memesan). |
+| `vocab.お手数をおかけする.meaning` | To put someone to trouble (humble apology). | Menyusahkan seseorang (permohonan maaf yang merendah diri). |
+| `chapter.special-guests-miku.title` | Miku moments | Detik bersama Miku |
+| `episode.miku_karaoke.title` | Karaoke night | Malam karaoke |
+| `episode.miku_karaoke.blurb` | Book a karaoke room for two, ask about drinks, then say no to singing solo, kindly, with a better idea. | Tempah bilik karaoke untuk dua orang, tanya tentang minuman, kemudian tolak menyanyi solo dengan baik, dengan idea yang lebih baik. |
+| `scene.ka1_the_booking.title` | At the counter | Di kaunter |
+| `scene.ka2_your_turn.title` | Your turn | Giliran anda |
+| `episode.miku_sore_throat.title` | A sore throat | Sakit tekak |
+| `episode.miku_sore_throat.blurb` | Your friend has a show tomorrow and almost no voice. Check what she needs, then buy the right medicine for her. | Kawan anda ada persembahan esok, tetapi suaranya hampir hilang. Semak apa yang dia perlukan, kemudian belikan ubat yang betul. |
+| `scene.st1_the_call.title` | The call | Panggilan |
+| `scene.st2_the_pharmacy.title` | At the pharmacy | Di farmasi |
+| `episode.miku_market.title` | Leeks for the hotpot | Bawang perai untuk steamboat |
+| `episode.miku_market.blurb` | Shop for your friend's hotpot, then go back and fix a mix-up without blaming anyone. | Beli barang untuk steamboat kawan anda, kemudian kembali dan betulkan salah faham tanpa menyalahkan sesiapa. |
+| `scene.mk1_the_stall.title` | At the stall | Di gerai |
+| `scene.mk2_the_mix_up.title` | The mix-up | Salah faham |
+| `explain.karaoke_booking` | Karaoke places charge by the hour and the number of people, so staff ask that first. Free soft drinks are common, often until a set time. | Pusat karaoke caj mengikut jam dan bilangan orang, jadi pekerja tanya itu dulu. Minuman ringan percuma biasa disediakan, selalunya sampai waktu tertentu. |
+| `explain.shy_singer` | A bare "no" to a friend can sound cold. Give a short reason and offer something you can do instead: a duet, another song, or cheering them on. | "Tak nak" begitu saja kepada kawan boleh kedengaran dingin. Beri sebab ringkas dan tawarkan sesuatu yang anda boleh buat: duet, lagu lain, atau bersorak untuknya. |
+| `explain.repeat_back` | When details matter (allergies, times, numbers), say them back. It catches mistakes and shows you were listening. | Apabila butiran penting (alahan, masa, nombor), ulang semula. Ia mengelakkan kesilapan dan menunjukkan anda mendengar. |
+| `explain.describe_for_someone` | When buying medicine for someone else, say so, then give the main symptom, since when, and anything important, such as allergies. | Apabila membeli ubat untuk orang lain, beritahu begitu, kemudian beri simptom utama, sejak bila, dan apa-apa yang penting seperti alahan. |
+| `explain.leek_nod` | A small nod: leeks are famously linked with this singer in fan culture. Leeks (長ねぎ, bawang perai) are big and thick; spring onions (青ねぎ, daun bawang) are thin. | Sedikit isyarat: dalam budaya peminat, bawang perai terkenal dikaitkan dengan penyanyi ini. Bawang perai (leek, 長ねぎ) besar dan tebal; daun bawang (spring onion, 青ねぎ) halus. |
+| `explain.market_bunches` | At markets, vegetables are often sold by the bunch (束, ikat) rather than one by one. If the seller says "bunches" for something you count, check you mean the same thing. | Di pasar, sayur selalunya dijual secara ikat (bunch, 束), bukan satu-satu. Jika penjual sebut "ikat" untuk barang yang anda kira, pastikan anda maksudkan benda yang sama. |
+| `explain.blame_free` | "You gave me the wrong thing" blames the seller. "I think there was a mix-up" shares the problem and gets a friendlier fix. | "Awak bagi barang salah" menyalahkan penjual. "Rasanya ada salah faham" berkongsi masalah itu dan menghasilkan penyelesaian yang lebih mesra. |
+| `predict.karaoke_first.why` | Karaoke is priced by people and time, so that comes first. Song choice happens in the room. | Karaoke dicaj mengikut bilangan orang dan masa, jadi itu ditanya dulu. Lagu dipilih dalam bilik. |
+| `note.room` | Room | Bilik |
+| `note.room.why` | Your karaoke room. Easy to forget when you go out for drinks. | Bilik karaoke anda. Mudah lupa bila keluar ambil minuman. |
+| `note.drinks` | Free drinks until | Minuman percuma sampai |
+| `note.drinks.why` | When the free drinks stop. | Bila minuman percuma tamat. |
+| `note.allergy` | Allergy | Alahan |
+| `note.allergy.why` | The pharmacist will ask. Getting this wrong matters. | Ahli farmasi akan tanya. Silap di sini boleh jadi serius. |
+| `note.since` | Since | Sejak |
+| `note.since.why` | When the sore throat started. | Bila sakit tekak itu mula. |
+| `note.price` | Price paid | Harga yang dibayar |
+| `note.price.why` | What you paid for the vegetables. Useful if something goes wrong. | Harga sayur yang anda bayar. Berguna jika ada masalah. |
+| `game.karaoke_duet_front.hint` | この + 名詞 + を + 一緒に + 〜よう（誘い） | この + 名詞 + を + 一緒に + 〜よう (ajakan) |
+| `game.pharmacy_honey_front.hint` | 〜が入っていないものはありますか (one without ...) | 〜が入っていないものはありますか (yang tiada ...) |
+| `game.market_thanks_front.hint` | ありがとうございます + 〜にぴったりです (perfect for ...) | ありがとうございます + 〜にぴったりです (sesuai untuk ...) |
 
 Model sentences by band (Japanese):
 
@@ -2050,6 +2134,14 @@ Model sentences by band (Japanese):
 | `share_weekend` | 楽しかったです。でも、疲れました。美咲さんは？ | すごく楽しかったです。でも、今日は足が痛いんです。美咲さんの週末はどうでしたか。 | すごくよかったよ！景色が最高だった。足はちょっと筋肉痛だけどね。美咲は？ | 最高だったよ。登りはさすがにきつかったけど、あの景色を見たら疲れも吹き飛んだ。美咲は？何か楽しいことあった？ |
 | `follow_up_q` | いいですね！どんな和菓子を食べましたか。 | 楽しそうですね！大きい結婚式だったんですか。 | いいなあ！どの和菓子がいちばんおいしかった？私、まだ大福しか食べたことないんだ。 | 最高の結婚式じゃない！で、優勝した和菓子はどれ？私、和菓子はまだ勉強中なんだよね。 |
 | `next_plan` | 来月、一緒に金沢へ行きませんか。 | 来月、金沢に行きませんか。おいしい和菓子のお店を教えてください。 | 来月、金沢に日帰りで行かない？美咲に和菓子ガイドをお願いしたいな。 | 来月あたり、金沢まで足を延ばさない？美咲なら最高の和菓子ガイドになりそうだし、新幹線の予約は私がするから。 |
+| `book_room` | 二人です。二時間お願いします。 | 二人で二時間お願いします。小さい部屋はありますか。 | 二人で、二時間お願いできますか。部屋は小さめでかまいません。 | 二名で二時間、空いているお部屋はありますか。狭いお部屋で十分です。 |
+| `ask_drink` | 温かいお茶はありますか。 | すみません、温かい飲み物はありますか。お茶とか。 | すみません、もう一つ。温かい飲み物はありますか。友だちがのどのために温かいものを飲みたいそうで。 | すみません、もう一点だけ。飲み放題に温かいものも含まれていますか。連れが大事な曲のためにのどを温めておきたいそうで。 |
+| `duet_offer` | 恥ずかしいです。一緒に歌いませんか。 | ちょっと恥ずかしいんです。デュエットしませんか。 | 一人で歌うのは緊張するけど、ミクとデュエットならぜひ歌いたいな。 | ソロはさすがに緊張しちゃうけど、デュエットなら喜んで。高いパートはミクにお任せするね！ |
+| `repeat_needs` | わかりました。のどの薬ですね。はちみつはだめですね。 | じゃあ、のどの薬で、はちみつが入っていないものですね。 | 了解。のどの痛みに効くもので、はちみつなし。昨日の夜からだよね。合ってる？ | 念のため確認するね。のどの痛みを和らげるもので、はちみつは絶対なし。昨日の夜から痛くて、熱はない。ほかに何かある？ |
+| `describe_symptoms` | 友だちがのどが痛いです。薬はありますか。 | 友だちが昨日の夜からのどが痛いんです。熱はありません。何かいい薬はありますか。 | 友だちの薬を買いに来たんですが、昨日の夜からのどが痛くて、熱はないそうです。歌手なので、明日までに声を戻したいんです。 | 友人の代わりに伺ったのですが、昨夜からのどの痛みがあり、熱はないそうです。明日歌わなければならないので、何かおすすめはありますか。 |
+| `buy_veg` | ねぎを三本ください。いくらですか。 | ねぎを三本ください。おいくらですか。 | こんにちは。ねぎを三本お願いします。できれば太いのを。おいくらですか。 | こんにちは。鍋に使うので、ねぎを三本いただけますか。立派なのがあればそれで。おいくらになりますか。 |
+| `add_item` | はい、しいたけを一パックください。 | じゃあ、しいたけも一パックお願いします。 | ちょうどよかった。しいたけも一パックお願いします。それで全部です。 | ちょうどリストに入っていました。しいたけも一パックいただけますか。以上でお願いします。 |
+| `exchange_item` | すみません、これは青ねぎです。長ねぎがほしいです。替えてもいいですか。 | すみません、これ、青ねぎみたいなんです。長ねぎがほしかったんですが、替えていただけませんか。 | 何度もすみません。ちょっと行き違いがあったみたいで、長ねぎをお願いしたつもりが青ねぎだったんです。取り替えていただけますか。 | お手数をおかけしてすみません。私の伝え方が悪かったのですが、長ねぎのつもりでした。もし可能でしたら、取り替えていただけないでしょうか。 |
 
 ## ja: tutorial
 
@@ -2766,7 +2858,7 @@ Model sentences by band (Malay):
 
 ## ms: social
 
-Stories: `content/packs/social/targets/ms/story/azula_speech.ink`, `content/packs/social/targets/ms/story/family_dinner.ink`, `content/packs/social/targets/ms/story/jinx_fireworks.ink`, `content/packs/social/targets/ms/story/miku_encore.ink`, `content/packs/social/targets/ms/story/monday_catchup.ink`, `content/packs/social/targets/ms/story/weekend_plans.ink`
+Stories: `content/packs/social/targets/ms/story/azula_speech.ink`, `content/packs/social/targets/ms/story/family_dinner.ink`, `content/packs/social/targets/ms/story/jinx_fireworks.ink`, `content/packs/social/targets/ms/story/miku_encore.ink`, `content/packs/social/targets/ms/story/miku_karaoke.ink`, `content/packs/social/targets/ms/story/miku_market.ink`, `content/packs/social/targets/ms/story/miku_sore_throat.ink`, `content/packs/social/targets/ms/story/monday_catchup.ink`, `content/packs/social/targets/ms/story/weekend_plans.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -2883,6 +2975,48 @@ Stories: `content/packs/social/targets/ms/story/azula_speech.ink`, `content/pack
 | `explain.msian_kuih` | Kuih are Malaysian bite-sized cakes and snacks, often colourful and made with coconut, palm sugar and rice flour. At weddings there are often whole tables of them. Onde-onde are green balls filled with liquid palm sugar. | クエ（kuih）は、ココナッツやヤシ砂糖、米粉で作る、マレーシアの色とりどりの一口菓子です。結婚式ではテーブルいっぱいに並ぶこともあります。オンデオンデは、中に液状のヤシ砂糖が入った緑の団子です。 | Kuih are colourful Malaysian bite-sized sweets made with coconut, palm sugar and rice flour. At weddings a whole table may be lined with them. Onde-onde are green dumplings with liquid palm sugar inside. |
 | `explain.ja_wagashi` | Wagashi (和菓子) are traditional Japanese sweets, often made with sweet bean paste and rice. Kanazawa is famous for them. Kintsuba (きんつば) is a square sweet of red bean paste in a thin crust. | 和菓子は、あんこや米を使った日本の伝統的なお菓子です。金沢は和菓子で有名です。きんつばは、あんこを薄い皮で包んだ四角いお菓子です。 | Wagashi are traditional Japanese sweets using bean paste and rice. Kanazawa is famous for wagashi. Kintsuba is a square sweet of bean paste wrapped in a thin skin. |
 | `game.catchup_next_front.hint` | Jom + pergi + place + when (let's go) | Jom + pergi + 場所 + いつ（行こう） | Jom + pergi + place + when (let's go) |
+| `vocab.memadai.meaning` | Enough, sufficient (standard form). | 十分な（標準的な言い方）。 | Sufficient. |
+| `vocab.termasuk.meaning` | Included. | 含まれる。 | Included. |
+| `vocab.gementar.meaning` | Nervous. | 緊張している。 | Nervous. |
+| `vocab.asalkan.meaning` | As long as. | 〜さえすれば、〜なら。 | As long as. |
+| `vocab.melegakan.meaning` | To relieve, to soothe. | 和らげる。 | To relieve. |
+| `vocab.bagi pihak.meaning` | On behalf of. | 〜の代わりに、〜を代表して。 | On behalf of. |
+| `vocab.kebetulan.meaning` | Coincidence; good timing. | 偶然、ちょうどよかった。 | Coincidence. |
+| `vocab.sedangkan.meaning` | Whereas; when in fact. | 〜なのに、一方で。 | Whereas; even though. |
+| `chapter.special-guests-miku.title` | Miku moments | ミクとの時間 | Time with Miku |
+| `episode.miku_karaoke.title` | Karaoke night | カラオケの夜 | Karaoke night |
+| `episode.miku_karaoke.blurb` | Book a karaoke room for two, ask about drinks, then say no to singing solo, kindly, with a better idea. | カラオケの部屋を予約し、飲み物について聞き、ソロで歌うのはやさしく断って、もっといい案を出しましょう。 | Book a karaoke room, ask about drinks, and kindly decline singing solo while offering a better idea. |
+| `scene.ka1_the_booking.title` | At the counter | 受付で | At reception |
+| `scene.ka2_your_turn.title` | Your turn | あなたの番 | Your turn |
+| `episode.miku_sore_throat.title` | A sore throat | のどが痛い | Sore throat |
+| `episode.miku_sore_throat.blurb` | Your friend has a show tomorrow and almost no voice. Check what she needs, then buy the right medicine for her. | 友だちは明日ライブなのに、ほとんど声が出ません。必要なものを確認して、合う薬を買ってあげましょう。 | Your friend has a show tomorrow but can hardly speak. Confirm what she needs and buy suitable medicine for her. |
+| `scene.st1_the_call.title` | The call | 電話 | Phone call |
+| `scene.st2_the_pharmacy.title` | At the pharmacy | 薬局で | At the pharmacy |
+| `episode.miku_market.title` | Leeks for the hotpot | 鍋のねぎ | Negi for the hotpot |
+| `episode.miku_market.blurb` | Shop for your friend's hotpot, then go back and fix a mix-up without blaming anyone. | 友だちの鍋の買い物をして、間違いがあったら、だれも責めずに直してもらいましょう。 | Shop for your friend's hotpot, and if there is a mistake, get it fixed without blaming anyone. |
+| `scene.mk1_the_stall.title` | At the stall | 八百屋で | At the greengrocer |
+| `scene.mk2_the_mix_up.title` | The mix-up | 行き違い | The mix-up |
+| `explain.karaoke_booking` | Karaoke places charge by the hour and the number of people, so staff ask that first. Free soft drinks are common, often until a set time. | カラオケは人数と時間で料金が決まるので、店員はまずそれを聞きます。ソフトドリンクが決まった時間まで飲み放題のことも多いです。 | Karaoke prices depend on the number of people and hours, so staff ask that first. Often soft drinks are unlimited until a set time. |
+| `explain.shy_singer` | A bare "no" to a friend can sound cold. Give a short reason and offer something you can do instead: a duet, another song, or cheering them on. | 友だちへの「いや」だけの返事は冷たく聞こえます。短い理由を言って、代わりにできることを提案しましょう。デュエット、別の曲、応援するなど。 | A plain "no" to a friend sounds cold. Say a short reason and suggest something you can do instead: a duet, another song, cheering them on. |
+| `explain.repeat_back` | When details matter (allergies, times, numbers), say them back. It catches mistakes and shows you were listening. | アレルギー、時間、数字など大事なことは、繰り返して確認しましょう。間違いが防げて、ちゃんと聞いていたことも伝わります。 | Repeat back important things like allergies, times and numbers to confirm. It prevents mistakes and shows you were listening. |
+| `explain.describe_for_someone` | When buying medicine for someone else, say so, then give the main symptom, since when, and anything important, such as allergies. | ほかの人の薬を買うときは、そう伝えてから、いちばんの症状、いつからか、アレルギーなど大事なことを言いましょう。 | When buying someone else's medicine, say so first, then tell the main symptom, since when, and important things like allergies. |
+| `explain.leek_nod` | A small nod: leeks are famously linked with this singer in fan culture. Leeks (長ねぎ, bawang perai) are big and thick; spring onions (青ねぎ, daun bawang) are thin. | ちょっとしたファンネタです。ねぎはこの歌い手とよく結びつけられています。長ねぎ（leek, bawang perai）は白くて太く、青ねぎ（spring onion, daun bawang）は細いです。 | A little fan in-joke. Negi is often associated with this singer. Naganegi (leek) is white and thick, aonegi (spring onion) is thin. |
+| `explain.market_bunches` | At markets, vegetables are often sold by the bunch (束, ikat) rather than one by one. If the seller says "bunches" for something you count, check you mean the same thing. | 市場や八百屋では、野菜は一本ずつではなく「束」で売られることがよくあります。数えるつもりのものを「束」と言われたら、同じものか確かめましょう。 | At markets and greengrocers, vegetables are often sold in bunches, not one at a time. If something you meant to count is called a "bunch", check it is the same thing. |
+| `explain.blame_free` | "You gave me the wrong thing" blames the seller. "I think there was a mix-up" shares the problem and gets a friendlier fix. | 「間違ったものをくれた」は相手を責める言い方です。「行き違いがあったみたいで」と言うと問題を共有でき、気持ちよく直してもらえます。 | "You gave me the wrong thing" blames the other person. Saying "there seems to have been a mix-up" shares the problem and gets it fixed pleasantly. |
+| `predict.karaoke_first.why` | Karaoke is priced by people and time, so that comes first. Song choice happens in the room. | カラオケは人数と時間で料金が決まるので、まずそれを聞かれます。曲は部屋で選びます。 | Karaoke prices depend on people and time, so that is asked first. Songs are chosen in the room. |
+| `note.room` | Room | 部屋 | Room |
+| `note.room.why` | Your karaoke room. Easy to forget when you go out for drinks. | カラオケの部屋です。飲み物を取りに行くと忘れやすいです。 | Your karaoke room. Easy to forget when you go to get drinks. |
+| `note.drinks` | Free drinks until | 飲み放題 | Unlimited drinks |
+| `note.drinks.why` | When the free drinks stop. | ドリンクが無料の時間です。 | The time drinks are free. |
+| `note.allergy` | Allergy | アレルギー | Allergy |
+| `note.allergy.why` | The pharmacist will ask. Getting this wrong matters. | 薬剤師に聞かれます。間違えると大変です。 | The pharmacist will ask. A mistake would be serious. |
+| `note.since` | Since | いつから | Since when |
+| `note.since.why` | When the sore throat started. | のどが痛くなった時です。 | When the throat started hurting. |
+| `note.price` | Price paid | 払った金額 | Amount paid |
+| `note.price.why` | What you paid for the vegetables. Useful if something goes wrong. | 野菜に払った金額です。何かあったときに役立ちます。 | The amount paid for the vegetables. Useful if something happens. |
+| `game.karaoke_duet_front.hint` | Jom + verb + this + together (let's ...) | Jom + 動詞 + これ + sama-sama（〜しよう） | Jom + verb + this + together. |
+| `game.pharmacy_honey_front.hint` | Ada yang + tiada + ...? (one without ...) | Ada yang + tiada + …？（〜なしのものはありますか） | Ada yang + tiada + ...? (one without ...) |
+| `game.market_thanks_front.hint` | Terima kasih! + Ini sesuai untuk + ... (perfect for ...) | Terima kasih! + Ini sesuai untuk + …（〜にぴったり） | Terima kasih! + Ini sesuai untuk + ... (perfect for ...) |
 
 Model sentences by band (Malay):
 
@@ -2904,6 +3038,14 @@ Model sentences by band (Malay):
 | `share_weekend` | Seronok. Tapi saya penat lepas itu. Awak? | Seronok sangat, tapi hari ini kaki saya sakit! Hujung minggu awak macam mana? | Seronok sangat, terima kasih! Pemandangannya berbaloi, walaupun kaki saya masih lenguh hari ini. Awak pula? | Saya sangat menikmatinya. Pendakian itu hampir membuatkan saya menyerah, tetapi pemandangannya berbaloi. Awak pula? Ada apa-apa yang seronok? |
 | `follow_up_q` | Wah, best! Awak makan kuih apa? | Seronoknya! Kenduri itu besar ke? | Seronoknya! Kuih apa yang paling sedap? Saya baru pernah cuba kuih lapis. | Itulah jenis kenduri yang terbaik! Kuih mana yang paling memikat hati awak? Saya masih menerokai senarai kuih. |
 | `next_plan` | Jom pergi Melaka sama-sama bulan depan! | Apa kata kita pergi Melaka bulan depan? Awak boleh tunjuk kuih yang paling sedap. | Bagaimana kalau kita ke Melaka bulan depan, pergi dan balik hari? Awak boleh jadi pemandu pelancong kuih saya. | Apa kata kita berkunjung ke Melaka bulan depan? Awak pasti pemandu pelancong kuih yang hebat, dan saya akan memandu. |
+| `book_room` | Dua orang, dua jam. | Dua orang, dua jam, ya. Ada bilik kecil? | Hai, boleh kami dapatkan bilik untuk dua orang, selama dua jam? Bilik kecil pun tidak mengapa. | Hai, ada bilik kosong untuk kami berdua? Dua jam sudah memadai, dan bilik kecil pun sesuai. |
+| `ask_drink` | Ada teh panas? | Maaf, ada minuman panas? Teh panas, mungkin? | Maaf, satu lagi: ada minuman panas? Kawan saya perlukan minuman panas untuk suaranya. | Maaf, satu soalan lagi: adakah minuman percuma itu termasuk minuman panas? Kawan saya sedang menjaga suaranya untuk lagu-lagu besar. |
+| `duet_offer` | Saya malu. Boleh kita nyanyi sama-sama? | Saya agak malu. Boleh kita nyanyi duet? | Saya gementar kalau menyanyi seorang, tapi saya suka kalau kita berduet. | Saya terlalu gementar untuk menyanyi solo, tetapi saya sanggup berduet, asalkan awak ambil nada tinggi! |
+| `repeat_needs` | Okey. Ubat tekak, tak ada madu. | Okey, jadi ubat untuk tekak, tapi tak ada madu. Betul? | Faham: ubat sakit tekak, tiada madu, dan mula malam tadi. Betul begitu? | Biar saya pastikan: sesuatu untuk melegakan tekak, langsung tiada madu, dan sakit sejak malam tadi tanpa demam. Ada apa-apa lagi? |
+| `describe_symptoms` | Kawan saya sakit tekak. Ada ubat? | Hai. Kawan saya sakit tekak sejak malam tadi. Dia tak demam. Ubat apa yang bagus? | Hai, saya belikan untuk kawan. Dia sakit tekak sejak malam tadi, tidak demam. Dia penyanyi, jadi dia perlukan suaranya esok. | Selamat pagi. Saya datang bagi pihak kawan saya: dia sakit tekak sejak malam tadi, tidak demam, dan perlu menyanyi esok. Apa yang tuan cadangkan? |
+| `buy_veg` | Bawang perai tiga batang. Berapa? | Boleh bagi tiga batang bawang perai? Berapa harga? | Selamat pagi! Boleh saya dapatkan tiga batang bawang perai, yang besar kalau ada? Berapa harganya? | Selamat pagi! Saya mencari tiga batang bawang perai, lebih besar lebih baik; untuk steamboat. Berapa semuanya? |
+| `add_item` | Ya, cendawan satu kotak. | Nak. Cendawan satu kotak juga, ya. | Kebetulan! Cendawan satu kotak juga. Itu sahaja. | Tepat sekali, memang ada dalam senarai saya. Cendawan satu kotak juga, dan itu sahaja, terima kasih. |
+| `exchange_item` | Maaf, ini daun bawang. Saya nak bawang perai. Boleh tukar? | Maaf, saya rasa ini daun bawang. Saya nak bawang perai. Boleh tukar, tolong? | Maaf mengganggu lagi. Rasanya ada salah faham: ini daun bawang, tetapi saya minta bawang perai. Boleh saya tukar? | Maaf kerana datang semula; mungkin kita tersalah faham: ini daun bawang, sedangkan saya mencari bawang perai. Boleh saya menukarnya? |
 
 ## ms: tutorial
 

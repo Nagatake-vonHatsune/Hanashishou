@@ -468,5 +468,245 @@
         "offers_own_action"
       ]
     }
+  },
+  "book_room": {
+    "1": {
+      "text": "Two people, two hours, please.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Two people for two hours, please. Is there a small room?",
+      "features": [
+        "basic_request",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Hi, could we get a room for two, for two hours? A small one is fine.",
+      "features": [
+        "polite_opener",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "Hi there, do you have a room free for the two of us? Two hours should do, and a small room is perfect.",
+      "features": [
+        "natural_idiom",
+        "possibility_question"
+      ]
+    }
+  },
+  "ask_drink": {
+    "1": {
+      "text": "Do you have hot tea, please?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Excuse me, do you have any hot drinks? Hot tea, maybe?",
+      "features": [
+        "polite_opener",
+        "adds_detail"
+      ]
+    },
+    "3": {
+      "text": "Sorry, one more thing: are there any hot drinks? My friend needs something warm for her voice.",
+      "features": [
+        "polite_opener",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "Sorry, just one more question: do the free drinks include anything hot? My friend's saving her voice for the big songs.",
+      "features": [
+        "polite_opener",
+        "gives_reason",
+        "natural_idiom"
+      ]
+    }
+  },
+  "duet_offer": {
+    "1": {
+      "text": "I'm shy. Can we sing together?",
+      "features": [
+        "basic_statement",
+        "offers_alternative"
+      ]
+    },
+    "2": {
+      "text": "I'm a bit shy. Could we sing a duet?",
+      "features": [
+        "hedge",
+        "offers_alternative"
+      ]
+    },
+    "3": {
+      "text": "Singing alone makes me nervous, but I'd love to do a duet with you.",
+      "features": [
+        "gives_reason",
+        "offers_alternative"
+      ]
+    },
+    "4": {
+      "text": "I'm far too nervous to go solo, but I'd happily do a duet, as long as you take the high notes!",
+      "features": [
+        "softened_refusal",
+        "offers_alternative",
+        "natural_idiom"
+      ]
+    }
+  },
+  "repeat_needs": {
+    "1": {
+      "text": "OK. Medicine for your throat, no honey.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "OK, so something for your throat, but no honey. Right?",
+      "features": [
+        "tag_check"
+      ]
+    },
+    "3": {
+      "text": "Got it: something for a sore throat, nothing with honey, and it started last night. Is that right?",
+      "features": [
+        "check_opener",
+        "full_summary"
+      ]
+    },
+    "4": {
+      "text": "Let me check I've got this: something to soothe your throat, absolutely no honey, and it's been sore since last night with no fever. Anything else?",
+      "features": [
+        "check_opener",
+        "full_summary",
+        "asks_back"
+      ]
+    }
+  },
+  "describe_symptoms": {
+    "1": {
+      "text": "My friend has a sore throat. Do you have medicine?",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Hi. My friend has a sore throat since last night. She has no fever. What do you recommend?",
+      "features": [
+        "duration",
+        "adds_detail"
+      ]
+    },
+    "3": {
+      "text": "Hi, I'm buying for a friend. She's had a sore throat since last night, no fever. She's a singer, so she needs her voice tomorrow.",
+      "features": [
+        "duration",
+        "adds_detail",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "Morning. I'm here on behalf of a friend: she's had a sore throat since last night, no fever, and she has to sing tomorrow. What would you suggest?",
+      "features": [
+        "natural_idiom",
+        "duration",
+        "indirect_request"
+      ]
+    }
+  },
+  "buy_veg": {
+    "1": {
+      "text": "Three leeks, please. How much?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Can I have three leeks, please? How much are they?",
+      "features": [
+        "basic_request",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Morning! Could I get three leeks, nice big ones if you have them? How much are they?",
+      "features": [
+        "polite_opener",
+        "adds_detail"
+      ]
+    },
+    "4": {
+      "text": "Morning! I'm after three leeks, the bigger the better; they're for a hotpot. What do I owe you?",
+      "features": [
+        "natural_idiom",
+        "gives_reason"
+      ]
+    }
+  },
+  "add_item": {
+    "1": {
+      "text": "Yes, one box of mushrooms, please.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Yes, please. One box of mushrooms, too.",
+      "features": [
+        "positive_agreement"
+      ]
+    },
+    "3": {
+      "text": "Oh, good timing. One box of mushrooms as well, please. That's everything.",
+      "features": [
+        "positive_agreement",
+        "adds_second_point"
+      ]
+    },
+    "4": {
+      "text": "Perfect, they're on my list. One box of mushrooms as well, and that should be everything, thanks.",
+      "features": [
+        "positive_agreement",
+        "natural_idiom"
+      ]
+    }
+  },
+  "exchange_item": {
+    "1": {
+      "text": "Sorry, these are spring onions. I want leeks. Can I change them?",
+      "features": [
+        "apology_opener",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Sorry, I think these are spring onions. I wanted leeks. Could I change them, please?",
+      "features": [
+        "apology_opener",
+        "hedge",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Sorry to bother you again. I think there was a mix-up: these are spring onions, but I asked for leeks. Could I swap them?",
+      "features": [
+        "apology_opener",
+        "face_saving",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "Sorry to come back, I think we got our wires crossed: these are spring onions, and I was after leeks. Would it be possible to swap them?",
+      "features": [
+        "face_saving",
+        "natural_idiom",
+        "indirect_request"
+      ]
+    }
   }
 }

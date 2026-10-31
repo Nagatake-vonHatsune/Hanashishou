@@ -471,5 +471,253 @@
         "humble_keigo"
       ]
     }
+  },
+  "book_room": {
+    "1": {
+      "text": "二人です。二時間お願いします。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "二人で二時間お願いします。小さい部屋はありますか。",
+      "features": [
+        "basic_request",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "二人で、二時間お願いできますか。部屋は小さめでかまいません。",
+      "features": [
+        "polite_opener",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "二名で二時間、空いているお部屋はありますか。狭いお部屋で十分です。",
+      "features": [
+        "natural_idiom",
+        "possibility_question",
+        "humble_keigo"
+      ]
+    }
+  },
+  "ask_drink": {
+    "1": {
+      "text": "温かいお茶はありますか。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "すみません、温かい飲み物はありますか。お茶とか。",
+      "features": [
+        "polite_opener",
+        "adds_detail"
+      ]
+    },
+    "3": {
+      "text": "すみません、もう一つ。温かい飲み物はありますか。友だちがのどのために温かいものを飲みたいそうで。",
+      "features": [
+        "polite_opener",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "すみません、もう一点だけ。飲み放題に温かいものも含まれていますか。連れが大事な曲のためにのどを温めておきたいそうで。",
+      "features": [
+        "polite_opener",
+        "gives_reason",
+        "natural_idiom",
+        "humble_keigo"
+      ]
+    }
+  },
+  "duet_offer": {
+    "1": {
+      "text": "恥ずかしいです。一緒に歌いませんか。",
+      "features": [
+        "basic_statement",
+        "offers_alternative"
+      ]
+    },
+    "2": {
+      "text": "ちょっと恥ずかしいんです。デュエットしませんか。",
+      "features": [
+        "hedge",
+        "offers_alternative"
+      ]
+    },
+    "3": {
+      "text": "一人で歌うのは緊張するけど、ミクとデュエットならぜひ歌いたいな。",
+      "features": [
+        "gives_reason",
+        "offers_alternative"
+      ]
+    },
+    "4": {
+      "text": "ソロはさすがに緊張しちゃうけど、デュエットなら喜んで。高いパートはミクにお任せするね！",
+      "features": [
+        "softened_refusal",
+        "offers_alternative",
+        "natural_idiom",
+        "humble_keigo"
+      ]
+    }
+  },
+  "repeat_needs": {
+    "1": {
+      "text": "わかりました。のどの薬ですね。はちみつはだめですね。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "じゃあ、のどの薬で、はちみつが入っていないものですね。",
+      "features": [
+        "tag_check"
+      ]
+    },
+    "3": {
+      "text": "了解。のどの痛みに効くもので、はちみつなし。昨日の夜からだよね。合ってる？",
+      "features": [
+        "check_opener",
+        "full_summary"
+      ]
+    },
+    "4": {
+      "text": "念のため確認するね。のどの痛みを和らげるもので、はちみつは絶対なし。昨日の夜から痛くて、熱はない。ほかに何かある？",
+      "features": [
+        "check_opener",
+        "full_summary",
+        "asks_back",
+        "humble_keigo"
+      ]
+    }
+  },
+  "describe_symptoms": {
+    "1": {
+      "text": "友だちがのどが痛いです。薬はありますか。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "友だちが昨日の夜からのどが痛いんです。熱はありません。何かいい薬はありますか。",
+      "features": [
+        "duration",
+        "adds_detail"
+      ]
+    },
+    "3": {
+      "text": "友だちの薬を買いに来たんですが、昨日の夜からのどが痛くて、熱はないそうです。歌手なので、明日までに声を戻したいんです。",
+      "features": [
+        "duration",
+        "adds_detail",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "友人の代わりに伺ったのですが、昨夜からのどの痛みがあり、熱はないそうです。明日歌わなければならないので、何かおすすめはありますか。",
+      "features": [
+        "natural_idiom",
+        "duration",
+        "indirect_request",
+        "humble_keigo"
+      ]
+    }
+  },
+  "buy_veg": {
+    "1": {
+      "text": "ねぎを三本ください。いくらですか。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "ねぎを三本ください。おいくらですか。",
+      "features": [
+        "basic_request",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "こんにちは。ねぎを三本お願いします。できれば太いのを。おいくらですか。",
+      "features": [
+        "polite_opener",
+        "adds_detail"
+      ]
+    },
+    "4": {
+      "text": "こんにちは。鍋に使うので、ねぎを三本いただけますか。立派なのがあればそれで。おいくらになりますか。",
+      "features": [
+        "natural_idiom",
+        "gives_reason",
+        "humble_keigo"
+      ]
+    }
+  },
+  "add_item": {
+    "1": {
+      "text": "はい、しいたけを一パックください。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "じゃあ、しいたけも一パックお願いします。",
+      "features": [
+        "positive_agreement"
+      ]
+    },
+    "3": {
+      "text": "ちょうどよかった。しいたけも一パックお願いします。それで全部です。",
+      "features": [
+        "positive_agreement",
+        "adds_second_point"
+      ]
+    },
+    "4": {
+      "text": "ちょうどリストに入っていました。しいたけも一パックいただけますか。以上でお願いします。",
+      "features": [
+        "positive_agreement",
+        "natural_idiom",
+        "humble_keigo"
+      ]
+    }
+  },
+  "exchange_item": {
+    "1": {
+      "text": "すみません、これは青ねぎです。長ねぎがほしいです。替えてもいいですか。",
+      "features": [
+        "apology_opener",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "すみません、これ、青ねぎみたいなんです。長ねぎがほしかったんですが、替えていただけませんか。",
+      "features": [
+        "apology_opener",
+        "hedge",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "何度もすみません。ちょっと行き違いがあったみたいで、長ねぎをお願いしたつもりが青ねぎだったんです。取り替えていただけますか。",
+      "features": [
+        "apology_opener",
+        "face_saving",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "お手数をおかけしてすみません。私の伝え方が悪かったのですが、長ねぎのつもりでした。もし可能でしたら、取り替えていただけないでしょうか。",
+      "features": [
+        "face_saving",
+        "natural_idiom",
+        "indirect_request",
+        "humble_keigo"
+      ]
+    }
   }
 }

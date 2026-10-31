@@ -26,6 +26,18 @@
     "Azula": {
       "name": "Azula",
       "avatar": "🔥"
+    },
+    "Staff": {
+      "name": "Karaoke staff",
+      "avatar": "🎙️"
+    },
+    "Pharmacist": {
+      "name": "Pharmacist",
+      "avatar": "💊"
+    },
+    "Seller": {
+      "name": "Market seller",
+      "avatar": "🥬"
     }
   },
   "chapters": [
@@ -140,6 +152,56 @@
             {
               "packId": "office",
               "episodeId": "chatty_colleague"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-guests-miku",
+      "episodes": [
+        {
+          "id": "miku_karaoke",
+          "story": "miku_karaoke",
+          "minutes": 7,
+          "scenes": [
+            {
+              "id": "ka1_the_booking",
+              "minutes": 4
+            },
+            {
+              "id": "ka2_your_turn",
+              "minutes": 3
+            }
+          ]
+        },
+        {
+          "id": "miku_sore_throat",
+          "story": "miku_sore_throat",
+          "minutes": 7,
+          "scenes": [
+            {
+              "id": "st1_the_call",
+              "minutes": 3
+            },
+            {
+              "id": "st2_the_pharmacy",
+              "minutes": 4
+            }
+          ]
+        },
+        {
+          "id": "miku_market",
+          "story": "miku_market",
+          "minutes": 7,
+          "scenes": [
+            {
+              "id": "mk1_the_stall",
+              "minutes": 4
+            },
+            {
+              "id": "mk2_the_mix_up",
+              "minutes": 3
             }
           ]
         }

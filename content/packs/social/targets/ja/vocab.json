@@ -679,5 +679,200 @@
       ],
       "answer": "延ばさない"
     }
+  },
+  "小さめ": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [
+      "大きめ"
+    ],
+    "collocations": [
+      "小さめの部屋"
+    ],
+    "examples": {
+      "3": "部屋は小さめでかまいません。",
+      "4": "小さめのサイズはありますか。"
+    },
+    "gap": {
+      "sentence": "部屋は___でかまいません。",
+      "distractors": [
+        "小さい",
+        "小さく"
+      ]
+    }
+  },
+  "含まれる": {
+    "band": 4,
+    "pos": "verb",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "料金に含まれる"
+    ],
+    "examples": {
+      "3": "料金に飲み物は含まれますか。",
+      "4": "飲み放題に温かいものも含まれていますか。"
+    },
+    "gap": {
+      "sentence": "飲み放題に温かいものも___いますか。",
+      "distractors": [
+        "含めて",
+        "入れて"
+      ],
+      "answer": "含まれて"
+    }
+  },
+  "デュエット": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [
+      "ソロ"
+    ],
+    "collocations": [
+      "デュエットする"
+    ],
+    "examples": {
+      "2": "デュエットしませんか。",
+      "3": "ミクとデュエットならぜひ歌いたい。"
+    },
+    "gap": {
+      "sentence": "恥ずかしいので、___しませんか。",
+      "distractors": [
+        "ダイエット",
+        "デザート"
+      ]
+    }
+  },
+  "お任せする": {
+    "band": 4,
+    "pos": "expression",
+    "synonyms": [
+      "任せる"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "〜にお任せする"
+    ],
+    "examples": {
+      "3": "料理はお任せします。",
+      "4": "高いパートはミクにお任せするね。"
+    },
+    "gap": {
+      "sentence": "高いパートはミクに___するね。",
+      "distractors": [
+        "お願い",
+        "お待ち"
+      ],
+      "answer": "お任せ"
+    }
+  },
+  "了解": {
+    "band": 3,
+    "pos": "expression",
+    "synonyms": [
+      "わかった"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "了解です"
+    ],
+    "examples": {
+      "3": "了解。はちみつなしね。",
+      "4": "了解しました。"
+    },
+    "gap": {
+      "sentence": "___。のどの薬で、はちみつなしね。",
+      "distractors": [
+        "了承",
+        "理解"
+      ]
+    }
+  },
+  "のどが痛い": {
+    "band": 2,
+    "pos": "expression",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "昨日からのどが痛い"
+    ],
+    "examples": {
+      "2": "友だちがのどが痛いんです。",
+      "3": "昨日の夜からのどが痛いそうです。"
+    },
+    "gap": {
+      "sentence": "友だちが昨日から___んです。",
+      "distractors": [
+        "お腹が空いた",
+        "のどが渇いた"
+      ],
+      "answer": "のどが痛い"
+    }
+  },
+  "代わりに": {
+    "band": 4,
+    "pos": "expression",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "友人の代わりに"
+    ],
+    "examples": {
+      "3": "友だちの代わりに来ました。",
+      "4": "友人の代わりに伺いました。"
+    },
+    "gap": {
+      "sentence": "友人の___伺いました。",
+      "distractors": [
+        "ために",
+        "ように"
+      ],
+      "answer": "代わりに"
+    }
+  },
+  "以上": {
+    "band": 4,
+    "pos": "expression",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "以上でお願いします"
+    ],
+    "examples": {
+      "3": "以上です。",
+      "4": "以上でお願いします。"
+    },
+    "gap": {
+      "sentence": "しいたけも一パック。___でお願いします。",
+      "distractors": [
+        "以下",
+        "以前"
+      ]
+    }
+  },
+  "お手数をおかけする": {
+    "band": 4,
+    "pos": "expression",
+    "synonyms": [
+      "ご迷惑をおかけする"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "お手数をおかけしてすみません"
+    ],
+    "examples": {
+      "3": "お手数をおかけします。",
+      "4": "お手数をおかけしてすみません。"
+    },
+    "gap": {
+      "sentence": "___してすみません。取り替えていただけますか。",
+      "distractors": [
+        "お手伝いを",
+        "お手洗いを"
+      ],
+      "answer": "お手数をおかけ"
+    }
   }
 }
