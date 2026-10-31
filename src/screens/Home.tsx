@@ -28,6 +28,7 @@ export function Home() {
   const tutorial = index?.packs.find((p) => p.id === TUTORIAL_PACK)?.chapters[0]?.episodes[0];
   const tutorialDone = !!tutorial && tutorial.scenes.some((s) => profile.scenes[sceneKey(TUTORIAL_PACK, tutorial.id, s.id)]?.completedAt);
   const lastCheck = [...(profile.levelChecks ?? [])].reverse().find((r) => r.target === currentTarget());
+  const newLanguage = !profile.levels[currentTarget()] && !lastCheck && !!profile.settings.firstRunDone && Object.keys(profile.levels).length > 0;
   const myDeck = deckFor(profile.vocab);
   const deckSize = Object.keys(myDeck).length;
 
@@ -57,6 +58,12 @@ export function Home() {
           <a class="btn primary wide" href={href.play(TUTORIAL_PACK, tutorial.id)} data-testid="home-tutorial">
             🎓 {t('home.tutorial')}
             <span class="sub">{t('home.tutorial.sub')}</span>
+          </a>
+        )}
+        {newLanguage && (
+          <a class="btn primary wide" href={href.check()} data-testid="home-new-language">
+            📏 {t('home.newLanguage', { language: t(`lang.name.${currentTarget()}`) })}
+            <span class="sub">{t('home.newLanguage.sub')}</span>
           </a>
         )}
         {!save && suggestion && (

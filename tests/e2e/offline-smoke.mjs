@@ -261,6 +261,8 @@ try {
     await page.locator('[data-option=targetLang] button').nth(n).click();
     await page.evaluate(() => (location.hash = '#/'));
     await page.getByTestId('start-first').waitFor();
+    // A language with no level yet: Home suggests finding your level in it (levels are kept per language).
+    await page.getByTestId('home-new-language').waitFor({ timeout: 3000 });
     const eps = index.byTarget[target].packs.flatMap((p) => p.chapters.flatMap((c) => c.episodes.map((e) => [p.id, e.id])));
     for (const [packId, episodeId] of eps) await playEpisode(packId, episodeId);
     await shot(`13-evaluator-${target}`);
@@ -272,7 +274,10 @@ try {
   await page.getByTestId('backup-confirm').click();
   await page.getByText('Progress restored from the backup.').waitFor();
   await page.locator('[data-option=targetLang] button[aria-pressed=true]').filter({ hasText: 'English' }).waitFor({ timeout: 5000 });
-  console.log('  ✓ Japanese and Malay episodes played offline; backup restored');
+  await page.evaluate(() => (location.hash = '#/level'));
+  const langs = await page.getByTestId('lang-levels').innerText();
+  for (const w of ['English', 'Japanese', 'Malay']) if (!langs.includes(w)) throw new Error(`My Level is missing ${w}`);
+  console.log('  ✓ Japanese and Malay episodes played offline; backup restored; levels shown per language');
 
   // 10. Audio: silent mode (train) skips every say-it-aloud step.
   await page.evaluate(() => (location.hash = '#/'));

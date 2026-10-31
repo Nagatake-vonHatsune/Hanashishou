@@ -1,6 +1,7 @@
 import { href, useProfile } from '../app/hooks';
 import { t, cl } from '../i18n';
-import { currentTarget } from '../store';
+import { currentTarget, update } from '../store';
+import { TARGET_LANGS } from '../content/types';
 import { lastCheckLabel } from './LevelCheck';
 
 export function MyLevel() {
@@ -17,6 +18,29 @@ export function MyLevel() {
         <div class="label">{t('results.overall')}</div>
         <div class="value">{cl(`band.${profile.level.band}`)}</div>
       </div>
+      <h2>🌏 {t('lvl.languages')}</h2>
+      <p class="muted small">{t('lvl.languages.hint')}</p>
+      <ul class="lang-levels" data-testid="lang-levels">
+        {TARGET_LANGS.map((lang) => {
+          const lv = profile.levels[lang];
+          const check = [...(profile.levelChecks ?? [])].reverse().find((r) => r.target === lang);
+          const now = lang === currentTarget();
+          return (
+            <li key={lang} class={now ? 'now' : ''}>
+              <span class="lang-name">{t(`lang.name.${lang}`)}</span>
+              <span class="lang-band">{lv ? cl(`band.${lv.band}`) : t('lvl.notStarted')}</span>
+              {check && <span class="muted small">📏 {lastCheckLabel(check)}</span>}
+              {now ? (
+                <span class="chip on">{t('lvl.learningNow')}</span>
+              ) : (
+                <button type="button" class="chip" onClick={() => update('settings', (s) => ({ ...s, targetLang: lang }))}>
+                  {t('lvl.switchTo', { language: t(`lang.name.${lang}`) })}
+                </button>
+              )}
+            </li>
+          );
+        })}
+      </ul>
       <h2>📏 {t('lc.mylevel.latest')}</h2>
       {lastCheck ? (
         <a class="btn wide" href={href.check({ resultId: lastCheck.id })} data-testid="mylevel-check">{lastCheckLabel(lastCheck)}</a>
