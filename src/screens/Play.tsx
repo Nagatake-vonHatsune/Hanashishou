@@ -155,6 +155,11 @@ export function Play({ route }: { route: PlayRoute }) {
         </header>
 
         <main class="chat" aria-live="polite">
+          {player.scene.emoji && (
+            <div class="scene-strip" aria-hidden="true" data-testid="scene-strip">
+              {player.scene.emoji}
+            </div>
+          )}
           {player.items.map((item) => (
             <ChatItem key={item.id} item={item} onNotepadCheck={(id, picked) => player.checkNotepad(id, picked)} />
           ))}

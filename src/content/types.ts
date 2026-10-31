@@ -6,6 +6,7 @@ export const BANDS: Band[] = [1, 2, 3, 4];
 export interface SceneMeta {
   id: string; // also the ink knot name
   minutes: number;
+  emoji?: string; // a short emoji strip that sets the scene (visual guide, language-neutral)
   bands: Band[]; // bands this scene has choices for (Random picker difficulty filter)
   pattern?: string;
   framework?: string;
@@ -21,6 +22,7 @@ export interface EpisodeMeta {
   scenes: SceneMeta[];
   bands: Band[]; // bands the episode's choices cover
   links?: EpisodeLink[]; // follow-on conversations offered after this one (long sessions)
+  emoji?: string; // the episode's emoji, shown in Browse and suggestions
 }
 
 /** A follow-on episode: "keep talking" after the results. packId defaults to the same pack. */

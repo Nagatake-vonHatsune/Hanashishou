@@ -112,7 +112,7 @@ fs.rmSync(OUT, { recursive: true, force: true });
 
 type RawMeta = Omit<PackMeta, 'chapters'> & {
   characters?: PackData['characters'];
-  chapters: { id: string; episodes: (Omit<EpisodeMeta, 'scenes' | 'bands'> & { scenes: { id: string; minutes: number }[] })[] }[];
+  chapters: { id: string; episodes: (Omit<EpisodeMeta, 'scenes' | 'bands'> & { scenes: { id: string; minutes: number; emoji?: string }[] })[] }[];
 };
 
 for (const target of TARGETS) {
@@ -300,9 +300,11 @@ for (const target of TARGETS) {
           const ladderKeys = [...new Set(tagsIn('ladder'))];
           const sceneBands = [...new Set(tagsIn('lvl').map(Number))].filter((n) => n >= 1 && n <= 4).sort() as Band[];
           const features = [...new Set(ladderKeys.flatMap((k) => Object.values(ladders[k] ?? {}).flatMap((st) => st.features)))];
+          if (!s.emoji) warn(epWhere, `scene "${s.id}" has no emoji strip in pack.json`);
           scenes.push({
             id: s.id,
             minutes: s.minutes,
+            emoji: s.emoji,
             bands: sceneBands,
             pattern: tagsIn('pattern')[0],
             framework: tagsIn('framework')[0],

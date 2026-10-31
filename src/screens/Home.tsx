@@ -63,6 +63,7 @@ export function Home() {
           <a class={`btn wide${tutorial && !tutorialDone ? '' : ' primary'}`} href={href.play(suggestion.packId, suggestion.episodeId, { sceneId: suggestion.sceneId })} data-testid="start-first">
             ▶ {t('home.start')}
             <span class="sub">
+              {suggestion.emoji && <span aria-hidden="true">{suggestion.emoji} </span>}
               {cl(`episode.${suggestion.episodeId}.title`, suggestion.packId)} · {cl(`scene.${suggestion.sceneId}.title`, suggestion.packId)}
             </span>
           </a>

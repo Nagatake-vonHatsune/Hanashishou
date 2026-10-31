@@ -99,6 +99,7 @@ try {
   async function checkCallback(packId, episodeId, expected) {
     await page.evaluate((h) => (location.hash = h), `#/play/${packId}/${episodeId}`);
     await page.getByTestId('continue').waitFor();
+    if (!(await page.getByTestId('scene-strip').count())) throw new Error(`${episodeId}: no scene emoji strip`);
     for (let i = 0; i < 4 && !(await page.locator('main.chat').getByText(expected).count()); i++) {
       await tryClick('[data-testid=continue]');
       await page.waitForTimeout(150);

@@ -75,6 +75,14 @@ Writing good questions:
 - Avoid options that are substrings of each other where you can.
 - Keep prompts unique within a bank (the e2e test finds questions by prompt).
 
+## Emoji strips
+
+Every episode and scene in `pack.json` has an `emoji` field: a short strip of 2 to 4 emoji that sets the scene. Example: `"emoji": "🌙🍽️🍵"`.
+- They show at the top of each scene, in Browse, on Home and in Random.
+- They are visual support only, so screen readers skip them.
+- Keep them language-neutral (the same strip serves English, Japanese and Malay) and literal: place, objects, mood.
+- The build warns when a scene has none.
+
 ## Scenes
 
 Each scene is an ink knot named after its `id` in `pack.json`, ending with `-> DONE`.

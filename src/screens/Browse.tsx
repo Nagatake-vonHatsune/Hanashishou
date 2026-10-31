@@ -28,7 +28,7 @@ export function Browse() {
                 return (
                   <div key={ep.id} class="episode card">
                     <a class="episode-link" href={href.play(pack.id, ep.id)}>
-                      <strong>{cl(`episode.${ep.id}.title`, pack.id)}</strong>
+                      <strong>{ep.emoji && <span class="ep-emoji" aria-hidden="true">{ep.emoji} </span>}{cl(`episode.${ep.id}.title`, pack.id)}</strong>
                       <span class="muted"> · {t('browse.minutes', { n: ep.minutes })}</span>
                       <span class={`progress-mark${done === ep.scenes.length ? ' complete' : ''}`}>
                         {done === ep.scenes.length ? '✓' : `${done}/${ep.scenes.length}`}

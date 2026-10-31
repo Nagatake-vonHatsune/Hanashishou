@@ -43,22 +43,26 @@
           "scenes": [
             {
               "id": "s1_where_are_you",
-              "minutes": 3
+              "minutes": 3,
+              "emoji": "📱🚕❓"
             },
             {
               "id": "s2_meeting_point",
-              "minutes": 4
+              "minutes": 4,
+              "emoji": "📍🏦🚶"
             },
             {
               "id": "s3_which_car",
-              "minutes": 4
+              "minutes": 4,
+              "emoji": "🚗🔢✅"
             }
           ],
           "links": [
             {
               "episodeId": "grab_ride_chat"
             }
-          ]
+          ],
+          "emoji": "🚕📍"
         },
         {
           "id": "grab_ride_chat",
@@ -67,11 +71,13 @@
           "scenes": [
             {
               "id": "gr1_small_talk",
-              "minutes": 4
+              "minutes": 4,
+              "emoji": "🚗💬🌏"
             },
             {
               "id": "gr2_the_turn",
-              "minutes": 3
+              "minutes": 3,
+              "emoji": "⛽🏢⬅️"
             }
           ],
           "links": [
@@ -79,7 +85,8 @@
               "packId": "social",
               "episodeId": "monday_catchup"
             }
-          ]
+          ],
+          "emoji": "🚗💬"
         }
       ]
     },
@@ -93,13 +100,16 @@
           "scenes": [
             {
               "id": "m1_order",
-              "minutes": 4
+              "minutes": 4,
+              "emoji": "🌙🍽️🍵"
             },
             {
               "id": "m2_wrong_drink",
-              "minutes": 4
+              "minutes": 4,
+              "emoji": "☕❌🙏"
             }
-          ]
+          ],
+          "emoji": "🍽️🌙"
         }
       ]
     },
@@ -113,13 +123,16 @@
           "scenes": [
             {
               "id": "r1_the_problem",
-              "minutes": 4
+              "minutes": 4,
+              "emoji": "👕🧾😕"
             },
             {
               "id": "r2_next_time",
-              "minutes": 3
+              "minutes": 3,
+              "emoji": "🔁🛍️🙂"
             }
-          ]
+          ],
+          "emoji": "🛍️↩️"
         }
       ]
     },
@@ -133,13 +146,16 @@
           "scenes": [
             {
               "id": "p1_counter",
-              "minutes": 5
+              "minutes": 5,
+              "emoji": "📦✈️🏤"
             },
             {
               "id": "p2_follow_up",
-              "minutes": 3
+              "minutes": 3,
+              "emoji": "🔎📦📞"
             }
-          ]
+          ],
+          "emoji": "📮📦"
         },
         {
           "id": "card_blocked",
@@ -148,13 +164,16 @@
           "scenes": [
             {
               "id": "b1_declined",
-              "minutes": 5
+              "minutes": 5,
+              "emoji": "💳🚫🛒"
             },
             {
               "id": "b2_the_call",
-              "minutes": 3
+              "minutes": 3,
+              "emoji": "📞🏦🔐"
             }
-          ]
+          ],
+          "emoji": "💳🚫"
         }
       ]
     },
@@ -168,13 +187,16 @@
           "scenes": [
             {
               "id": "h1_arrival",
-              "minutes": 4
+              "minutes": 4,
+              "emoji": "🛎️🧳🔑"
             },
             {
               "id": "h2_morning",
-              "minutes": 3
+              "minutes": 3,
+              "emoji": "🌅🍳🕚"
             }
-          ]
+          ],
+          "emoji": "🏨🛎️"
         }
       ]
     }

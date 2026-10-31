@@ -62,6 +62,7 @@ export function Random() {
       {pick ? (
         <section class="card random-pick" data-testid="random-pick">
           <div class="card-kicker">{t(progress ? 'random.leastRecent' : 'random.unplayed')}</div>
+          {pick.emoji && <div class="scene-strip" aria-hidden="true">{pick.emoji}</div>}
           <h2>{cl(`scene.${pick.sceneId}.title`, pick.packId)}</h2>
           <p class="muted">
             {cl('pack.title', pick.packId)} · {cl(`episode.${pick.episodeId}.title`, pick.packId)} · {t('browse.minutes', { n: pick.minutes })}

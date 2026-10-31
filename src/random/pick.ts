@@ -17,6 +17,7 @@ export interface SceneCandidate {
   episodeId: string;
   sceneId: string;
   minutes: number;
+  emoji?: string;
 }
 
 export const SHORT_MAX_MINUTES = 3;
@@ -34,7 +35,7 @@ export function candidates(index: ContentIndex, f: RandomFilters): SceneCandidat
         if (f.length === 'short' && s.minutes > SHORT_MAX_MINUTES) continue;
         if (f.length === 'long' && s.minutes <= SHORT_MAX_MINUTES) continue;
         if (f.band !== 'any' && !s.bands.includes(f.band)) continue;
-        out.push({ packId: p.id, episodeId: ep.id, sceneId: s.id, minutes: s.minutes });
+        out.push({ packId: p.id, episodeId: ep.id, sceneId: s.id, minutes: s.minutes, emoji: s.emoji });
       }
     }
   }

@@ -31,17 +31,21 @@
           "scenes": [
             {
               "id": "o1_the_request",
-              "minutes": 3
+              "minutes": 3,
+              "emoji": "🏢📊🙏"
             },
             {
               "id": "o2_not_ready",
-              "minutes": 5
+              "minutes": 5,
+              "emoji": "⏳😬📨"
             },
             {
               "id": "o3_before_the_meeting",
-              "minutes": 4
+              "minutes": 4,
+              "emoji": "🗓️✅🙌"
             }
-          ]
+          ],
+          "emoji": "📊⏰"
         },
         {
           "id": "extra_task",
@@ -50,13 +54,16 @@
           "scenes": [
             {
               "id": "x1_the_favour",
-              "minutes": 4
+              "minutes": 4,
+              "emoji": "🙋📋🤔"
             },
             {
               "id": "x2_next_week",
-              "minutes": 3
+              "minutes": 3,
+              "emoji": "🗓️🤝✅"
             }
-          ]
+          ],
+          "emoji": "📋➕"
         },
         {
           "id": "team_dinner",
@@ -65,18 +72,21 @@
           "scenes": [
             {
               "id": "t1_invite",
-              "minutes": 5
+              "minutes": 5,
+              "emoji": "✉️🍛🎉"
             },
             {
               "id": "t2_running_late",
-              "minutes": 3
+              "minutes": 3,
+              "emoji": "🚦⏰📱"
             }
           ],
           "links": [
             {
               "episodeId": "chatty_colleague"
             }
-          ]
+          ],
+          "emoji": "🍽️🎉"
         }
       ]
     },
@@ -90,13 +100,16 @@
           "scenes": [
             {
               "id": "m1_the_proposal",
-              "minutes": 5
+              "minutes": 5,
+              "emoji": "📽️🤔🗣️"
             },
             {
               "id": "m2_summary",
-              "minutes": 3
+              "minutes": 3,
+              "emoji": "📝🤝✅"
             }
-          ]
+          ],
+          "emoji": "🗣️⚖️"
         }
       ]
     },
@@ -110,11 +123,13 @@
           "scenes": [
             {
               "id": "cc1_the_form",
-              "minutes": 4
+              "minutes": 4,
+              "emoji": "📝⏰💬✈️"
             },
             {
               "id": "cc2_back_on_track",
-              "minutes": 3
+              "minutes": 3,
+              "emoji": "🏃📄🍜"
             }
           ],
           "links": [
@@ -122,7 +137,8 @@
               "packId": "home-condo",
               "episodeId": "lift_chat"
             }
-          ]
+          ],
+          "emoji": "💬📝"
         }
       ]
     }

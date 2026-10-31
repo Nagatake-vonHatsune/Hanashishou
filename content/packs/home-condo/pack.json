@@ -35,17 +35,21 @@
           "scenes": [
             {
               "id": "h1_report",
-              "minutes": 3
+              "minutes": 3,
+              "emoji": "💧📞🛠️"
             },
             {
               "id": "h2_the_visit",
-              "minutes": 4
+              "minutes": 4,
+              "emoji": "🔧🚪🗓️"
             },
             {
               "id": "h3_saturday",
-              "minutes": 5
+              "minutes": 5,
+              "emoji": "🛠️✅🙏"
             }
-          ]
+          ],
+          "emoji": "💧🏠"
         },
         {
           "id": "noisy_renovation",
@@ -54,13 +58,16 @@
           "scenes": [
             {
               "id": "n1_knock",
-              "minutes": 4
+              "minutes": 4,
+              "emoji": "🚪🔨😣"
             },
             {
               "id": "n2_too_early",
-              "minutes": 4
+              "minutes": 4,
+              "emoji": "⏰🔨🙏"
             }
-          ]
+          ],
+          "emoji": "🔨🔊"
         },
         {
           "id": "new_neighbour",
@@ -69,18 +76,21 @@
           "scenes": [
             {
               "id": "nb1_hello",
-              "minutes": 4
+              "minutes": 4,
+              "emoji": "👋🏢😊"
             },
             {
               "id": "nb2_rubbish",
-              "minutes": 4
+              "minutes": 4,
+              "emoji": "🗑️♻️📅"
             }
           ],
           "links": [
             {
               "episodeId": "lift_chat"
             }
-          ]
+          ],
+          "emoji": "👋🏢"
         },
         {
           "id": "lift_chat",
@@ -89,11 +99,13 @@
           "scenes": [
             {
               "id": "lc1_in_the_lift",
-              "minutes": 4
+              "minutes": 4,
+              "emoji": "🛗💬🎨"
             },
             {
               "id": "lc2_the_parcel",
-              "minutes": 3
+              "minutes": 3,
+              "emoji": "🚪📦🙏"
             }
           ],
           "links": [
@@ -101,7 +113,8 @@
               "packId": "daily-life",
               "episodeId": "grab_ride_chat"
             }
-          ]
+          ],
+          "emoji": "🛗📦"
         }
       ]
     }
