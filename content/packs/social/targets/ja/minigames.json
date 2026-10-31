@@ -127,5 +127,32 @@
       "すみません",
       "サラダ"
     ]
+  },
+  "library_room_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "学習室 を 予約 できますか。",
+    "distractors": [
+      "図書室",
+      "を 借りて"
+    ]
+  },
+  "rematch_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "明日 の 同じ 時間 に、 約束 ね！",
+    "distractors": [
+      "昨日",
+      "たぶん"
+    ]
+  },
+  "bike_confirm_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "じゃあ、 その 部品 で お願いします。",
+    "distractors": [
+      "古い",
+      "やめて"
+    ]
   }
 }

@@ -38,6 +38,14 @@
     "Seller": {
       "name": "Market seller",
       "avatar": "🥬"
+    },
+    "Librarian": {
+      "name": "Librarian",
+      "avatar": "📚"
+    },
+    "Mechanic": {
+      "name": "Bike mechanic",
+      "avatar": "🔧"
     }
   },
   "chapters": [
@@ -201,6 +209,56 @@
             },
             {
               "id": "mk2_the_mix_up",
+              "minutes": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-guests-jinx",
+      "episodes": [
+        {
+          "id": "jinx_library",
+          "story": "jinx_library",
+          "minutes": 7,
+          "scenes": [
+            {
+              "id": "li1_shh",
+              "minutes": 3
+            },
+            {
+              "id": "li2_the_librarian",
+              "minutes": 4
+            }
+          ]
+        },
+        {
+          "id": "jinx_board_game",
+          "story": "jinx_board_game",
+          "minutes": 7,
+          "scenes": [
+            {
+              "id": "gn1_house_rules",
+              "minutes": 4
+            },
+            {
+              "id": "gn2_the_rematch",
+              "minutes": 3
+            }
+          ]
+        },
+        {
+          "id": "jinx_bike_shop",
+          "story": "jinx_bike_shop",
+          "minutes": 7,
+          "scenes": [
+            {
+              "id": "bk1_the_fault",
+              "minutes": 4
+            },
+            {
+              "id": "bk2_the_call",
               "minutes": 3
             }
           ]

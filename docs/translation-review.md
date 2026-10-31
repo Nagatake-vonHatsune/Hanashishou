@@ -1233,10 +1233,49 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `note.since` | Since | いつから | Since when | Sejak |
 | `note.since.why` | When the sore throat started. | のどが痛くなった時です。 | When the throat started hurting. | Bila sakit tekak itu mula. |
 | `note.price` | Price paid | 払った金額 | Amount paid | Harga yang dibayar |
-| `note.price.why` | What you paid for the vegetables. Useful if something goes wrong. | 野菜に払った金額です。何かあったときに役立ちます。 | The amount paid for the vegetables. Useful if something happens. | Harga sayur yang anda bayar. Berguna jika ada masalah. |
+| `note.price.why` | The price you were told. Useful if something changes. | 言われた金額です。何か変わったときに役立ちます。 | The amount you were told. Useful if something changes. | Harga yang diberitahu. Berguna jika ada perubahan. |
 | `game.karaoke_duet_front.hint` | Let's + verb + this one + together! | Let's + 動詞 + this one + together！ | Let's + verb + this one + together! | Let's + kata kerja + this one + together! |
 | `game.pharmacy_honey_front.hint` | Do you have one + without + ...? | Do you have one + without + …？ | Do you have one + without + ...? | Do you have one + without + ...? |
 | `game.market_thanks_front.hint` | Thank you! + These are perfect for + ... | Thank you! + These are perfect for + … | Thank you! + These are perfect for + ... | Thank you! + These are perfect for + ... |
+| `vocab.keep it down.meaning` | To be quieter. | 静かにする、声を小さくする。 | To be quiet; to lower your voice. | Perlahankan suara. |
+| `vocab.exam mode.meaning` | Fully focused on studying for exams (casual). | 試験モード（試験勉強に集中している状態）。 | Exam mode (focused on exam study). | Mod peperiksaan (santai). |
+| `vocab.carried away.meaning` | So excited that you lose control a little. | 夢中になって、つい調子に乗る。 | Getting so absorbed that you go too far. | Terbawa-bawa; terlalu teruja. |
+| `vocab.study room.meaning` | A room for studying, often bookable in a library. | 学習室。 | Study room. | Bilik belajar; bilik perbincangan. |
+| `vocab.sum up.meaning` | To say the main points briefly. | 要点をまとめる。 | To summarise the main points. | Merumuskan; meringkaskan. |
+| `vocab.you're on.meaning` | "I accept your challenge!" (casual). | 「受けて立つよ！」（くだけた言い方）。 | "I accept the challenge!" (casual). | "Saya terima cabaran itu!" (santai). |
+| `vocab.have a look.meaning` | To look at or check something. | 見てみる、点検する。 | To take a look; to check. | Tengok; periksa. |
+| `vocab.gears.meaning` | The parts of a bike you change to ride faster or more easily. | （自転車の）ギア。 | Gears (of a bicycle). | Gear basikal. |
+| `vocab.first thing.meaning` | Very early, before anything else. | 朝一番に、何よりも先に。 | First thing (in the morning). | Awal-awal; perkara pertama. |
+| `chapter.special-guests-jinx.title` | Jinx moments | ジンクスとの時間 | Time with Jinx | Detik bersama Jinx |
+| `episode.jinx_library.title` | Quiet, please | お静かに | Please be quiet | Tolong senyap |
+| `episode.jinx_library.blurb` | Your restless friend makes a library very lively. Ask her kindly to keep it down, then apologise to the librarian and book a room where you can talk. | じっとしていられない友だちのせいで、図書館がにぎやかになってしまいました。やさしく静かにしてと頼み、司書さんに謝って、話せる部屋を予約しましょう。 | Because of a friend who cannot sit still, the library has become lively. Kindly ask her to be quiet, apologise to the librarian, and book a room where you can talk. | Kawan anda yang tidak duduk diam membuatkan perpustakaan jadi meriah. Minta dia dengan baik untuk perlahankan suara, kemudian minta maaf kepada pustakawan dan tempah bilik untuk berbincang. |
+| `scene.li1_shh.title` | Shh! | しーっ！ | Shh! | Syyy! |
+| `scene.li2_the_librarian.title` | The librarian | 司書さん | The librarian | Pustakawan |
+| `episode.jinx_board_game.title` | House rules | オリジナルルール | Original rules | Peraturan sendiri |
+| `episode.jinx_board_game.blurb` | Game night, and your friend keeps adding her own rules. Sum them up to show you were listening, then turn down a midnight rematch with a better time. | ゲームナイト。友だちが次々に自分のルールを追加します。まとめて言い直して聞いていたことを示し、真夜中のリベンジは、もっといい時間を提案して断りましょう。 | Game night. Your friend adds her own rules one after another. Restate them to show you listened, and decline a midnight rematch by suggesting a better time. | Malam permainan, dan kawan anda asyik menambah peraturannya sendiri. Rumuskan peraturan itu untuk menunjukkan anda mendengar, kemudian tolak perlawanan semula tengah malam dengan masa yang lebih baik. |
+| `scene.gn1_house_rules.title` | New rules | 新ルール | New rules | Peraturan baru |
+| `scene.gn2_the_rematch.title` | The rematch | リベンジ | Revenge match | Lawan semula |
+| `episode.jinx_bike_shop.title` | The bike shop | 自転車屋で | At the bike shop | Kedai basikal |
+| `episode.jinx_bike_shop.blurb` | Explain a bike fault while your friend keeps asking for "upgrades". Then the shop calls with an extra cost: agree, with one clear condition. | 友だちが「改造」の話ばかりする横で、自転車の不具合を説明しましょう。そのあと店から追加料金の電話が来ます。条件を一つはっきり伝えて、引き受けましょう。 | Explain the bike problem while your friend keeps talking about "modifications". Then the shop calls about an extra charge. Accept, clearly stating one condition. | Terangkan kerosakan basikal sementara kawan anda asyik minta "naik taraf". Kemudian kedai telefon tentang kos tambahan: setuju, dengan satu syarat yang jelas. |
+| `scene.bk1_the_fault.title` | The fault | 不具合 | The problem | Kerosakan |
+| `scene.bk2_the_call.title` | The call | 電話 | Phone call | Panggilan |
+| `explain.quiet_please` | Laughing along or saying nothing lets it continue, and "shut up" hurts. A short request with a reason ("people are studying") and a plan ("break in ten minutes") works with friends. | 一緒に笑ったり黙っていたりすると続いてしまいますし、「うるさい」は相手を傷つけます。理由（「みんな勉強してる」）と予定（「10分後に休憩」）をつけた短いお願いが、友だちにはいちばん効きます。 | Laughing along or staying silent lets it go on, and "you're noisy" hurts. A short request with a reason ("everyone is studying") and a plan ("break in 10 minutes") works best with friends. | Ketawa bersama atau diam membuatkan ia berterusan, dan "diamlah" menyakitkan hati. Permintaan pendek dengan sebab ("orang sedang ulang kaji") dan rancangan ("rehat sepuluh minit lagi") berkesan dengan kawan. |
+| `explain.library_rules` | Libraries often have quiet areas and bookable group rooms. When staff remind you of a rule, a short apology and "thank you for letting us know" is the smoothest reply. | 図書館には静かにするエリアと、予約できるグループ室があることが多いです。職員に注意されたら、短く謝って「教えてくださってありがとうございます」と言うのがいちばんスムーズです。 | Libraries often have quiet areas and group rooms you can book. When staff warn you, apologising briefly and saying "thank you for letting us know" is smoothest. | Perpustakaan selalunya ada kawasan senyap dan bilik kumpulan yang boleh ditempah. Apabila kakitangan mengingatkan peraturan, maaf yang ringkas dan "terima kasih kerana menegur" ialah jawapan yang paling lancar. |
+| `explain.house_rules` | Many families and friends play with their own "house rules". Listening carefully and summing them up before you start avoids arguments later. | 家族や友だち同士で、自分たちだけの「オリジナルルール」で遊ぶことはよくあります。始める前によく聞いてまとめておけば、あとでもめずにすみます。 | Families and friends often play with their own "original rules". If you listen well and sum them up before starting, there are no arguments later. | Ramai keluarga dan kawan bermain dengan "peraturan sendiri". Mendengar dengan teliti dan merumuskannya sebelum mula mengelakkan pertengkaran kemudian. |
+| `explain.sum_up_rules` | "Yes, I get it" doesn't prove anything. Saying the rules back in your own words shows you were listening and catches misunderstandings. | 「わかった」だけでは証明になりません。自分の言葉でルールを言い直すと、聞いていたことが伝わり、誤解も防げます。 | Just "I understand" proves nothing. Restating the rules in your own words shows you listened and prevents misunderstandings. | "Ya, saya faham" tidak membuktikan apa-apa. Menyebut semula peraturan dengan perkataan sendiri menunjukkan anda mendengar dan mengelakkan salah faham. |
+| `explain.stay_on_topic` | The mechanic needs the fault, not the wish list. Describe what happens, when it happens, and show them; extras can wait. | 店の人が知りたいのは不具合で、ほしいものリストではありません。何が起きるか、いつ起きるかを言って、実際に見せましょう。追加の話はあとで。 | What the shop wants to know is the problem, not a wish list. Say what happens and when, and actually show it. Extras later. | Mekanik perlukan maklumat kerosakan, bukan senarai keinginan. Terangkan apa yang berlaku, bila ia berlaku, dan tunjukkan; benda tambahan boleh tunggu. |
+| `explain.yes_with_a_condition` | Complaining about the price doesn't move the decision forward. If the fix is reasonable, say yes and add the one thing you need (a deadline, a limit). | 値段の文句を言っても話は進みません。修理が妥当なら引き受けて、必要な条件を一つ（期限や上限など）足しましょう。 | Complaining about the price does not move things along. If the repair is reasonable, accept and add the one condition you need (a deadline, a limit). | Merungut tentang harga tidak membantu membuat keputusan. Jika baikan itu munasabah, setuju dan tambah satu perkara yang anda perlukan (tarikh akhir, had harga). |
+| `note.break` | Break | 休憩 | Break | Rehat |
+| `note.break.why` | When you promised a break. | 休憩すると約束した時間です。 | The time you promised a break. | Bila anda janji untuk berehat. |
+| `note.closing` | Rooms close | 学習室の終了時間 | Study room closing time | Bilik tutup |
+| `note.closing.why` | When the study rooms close. Your friend will ask. | 学習室が閉まる時間です。友だちに聞かれます。 | The time the study room closes. Your friend will ask. | Bila bilik perbincangan tutup. Kawan anda akan tanya. |
+| `note.loser` | Loser has to | 負けた人は | The loser | Yang kalah kena |
+| `note.loser.why` | The forfeit in your friend's house rules. | 友だちのルールの罰ゲームです。 | The penalty in your friend's rules. | Denda dalam peraturan kawan anda. |
+| `note.ready` | Ready on | できあがり | Ready | Siap pada |
+| `note.ready.why` | When the repair should be done. | 修理ができあがる予定の日です。 | The planned day the repair will be finished. | Bila baikan sepatutnya siap. |
+| `game.library_room_front.hint` | Could we + book + a + room, please? | Could we + book + a + 部屋, please? | Could we + book + a + room, please? | Could we + book + a + bilik, please? |
+| `game.rematch_front.hint` | Same time + tomorrow, + it's a promise! | Same time + tomorrow, + it's a promise！ | Same time tomorrow, it is a promise! | Same time + tomorrow, + it's a promise! |
+| `game.bike_confirm_front.hint` | OK, please + go ahead with + ... | OK, please + go ahead with + … | OK, please go ahead with ... | OK, please + go ahead with + ... |
 
 ## tutorial
 
@@ -1953,7 +1992,7 @@ Model sentences by band (Japanese):
 
 ## ja: social
 
-Stories: `content/packs/social/targets/ja/story/azula_speech.ink`, `content/packs/social/targets/ja/story/family_dinner.ink`, `content/packs/social/targets/ja/story/jinx_fireworks.ink`, `content/packs/social/targets/ja/story/miku_encore.ink`, `content/packs/social/targets/ja/story/miku_karaoke.ink`, `content/packs/social/targets/ja/story/miku_market.ink`, `content/packs/social/targets/ja/story/miku_sore_throat.ink`, `content/packs/social/targets/ja/story/monday_catchup.ink`, `content/packs/social/targets/ja/story/weekend_plans.ink`
+Stories: `content/packs/social/targets/ja/story/azula_speech.ink`, `content/packs/social/targets/ja/story/family_dinner.ink`, `content/packs/social/targets/ja/story/jinx_bike_shop.ink`, `content/packs/social/targets/ja/story/jinx_board_game.ink`, `content/packs/social/targets/ja/story/jinx_fireworks.ink`, `content/packs/social/targets/ja/story/jinx_library.ink`, `content/packs/social/targets/ja/story/miku_encore.ink`, `content/packs/social/targets/ja/story/miku_karaoke.ink`, `content/packs/social/targets/ja/story/miku_market.ink`, `content/packs/social/targets/ja/story/miku_sore_throat.ink`, `content/packs/social/targets/ja/story/monday_catchup.ink`, `content/packs/social/targets/ja/story/weekend_plans.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -2109,10 +2148,53 @@ Stories: `content/packs/social/targets/ja/story/azula_speech.ink`, `content/pack
 | `note.since` | Since | Sejak |
 | `note.since.why` | When the sore throat started. | Bila sakit tekak itu mula. |
 | `note.price` | Price paid | Harga yang dibayar |
-| `note.price.why` | What you paid for the vegetables. Useful if something goes wrong. | Harga sayur yang anda bayar. Berguna jika ada masalah. |
+| `note.price.why` | The price you were told. Useful if something changes. | Harga yang diberitahu. Berguna jika ada perubahan. |
 | `game.karaoke_duet_front.hint` | この + 名詞 + を + 一緒に + 〜よう（誘い） | この + 名詞 + を + 一緒に + 〜よう (ajakan) |
 | `game.pharmacy_honey_front.hint` | 〜が入っていないものはありますか (one without ...) | 〜が入っていないものはありますか (yang tiada ...) |
 | `game.market_thanks_front.hint` | ありがとうございます + 〜にぴったりです (perfect for ...) | ありがとうございます + 〜にぴったりです (sesuai untuk ...) |
+| `vocab.集中.meaning` | Concentration, focus. | Tumpuan. |
+| `vocab.ピリピリ.meaning` | Tense, on edge (onomatopoeia). | Tegang (onomatopeia). |
+| `vocab.はしゃぐ.meaning` | To get excited and noisy, to frolic. | Terlalu teruja dan bising. |
+| `vocab.以後.meaning` | From now on, hereafter (formal). | Selepas ini (rasmi). |
+| `vocab.学習室.meaning` | Study room. | Bilik belajar. |
+| `vocab.まとめる.meaning` | To sum up; to put together. | Merumuskan; mengumpulkan. |
+| `vocab.リベンジ.meaning` | A rematch, a chance to get even (casual). | Perlawanan semula (santai). |
+| `vocab.受けて立つ.meaning` | To accept a challenge. | Menerima cabaran. |
+| `vocab.たびに.meaning` | Every time ... | Setiap kali ... |
+| `vocab.点検.meaning` | Inspection, check-up. | Pemeriksaan. |
+| `vocab.ギア.meaning` | Gear (of a bicycle). | Gear. |
+| `vocab.仕上げる.meaning` | To finish, to complete (a job). | Menyiapkan. |
+| `vocab.朝一番.meaning` | First thing in the morning. | Awal pagi; perkara pertama pada waktu pagi. |
+| `chapter.special-guests-jinx.title` | Jinx moments | Detik bersama Jinx |
+| `episode.jinx_library.title` | Quiet, please | Tolong senyap |
+| `episode.jinx_library.blurb` | Your restless friend makes a library very lively. Ask her kindly to keep it down, then apologise to the librarian and book a room where you can talk. | Kawan anda yang tidak duduk diam membuatkan perpustakaan jadi meriah. Minta dia dengan baik untuk perlahankan suara, kemudian minta maaf kepada pustakawan dan tempah bilik untuk berbincang. |
+| `scene.li1_shh.title` | Shh! | Syyy! |
+| `scene.li2_the_librarian.title` | The librarian | Pustakawan |
+| `episode.jinx_board_game.title` | House rules | Peraturan sendiri |
+| `episode.jinx_board_game.blurb` | Game night, and your friend keeps adding her own rules. Sum them up to show you were listening, then turn down a midnight rematch with a better time. | Malam permainan, dan kawan anda asyik menambah peraturannya sendiri. Rumuskan peraturan itu untuk menunjukkan anda mendengar, kemudian tolak perlawanan semula tengah malam dengan masa yang lebih baik. |
+| `scene.gn1_house_rules.title` | New rules | Peraturan baru |
+| `scene.gn2_the_rematch.title` | The rematch | Lawan semula |
+| `episode.jinx_bike_shop.title` | The bike shop | Kedai basikal |
+| `episode.jinx_bike_shop.blurb` | Explain a bike fault while your friend keeps asking for "upgrades". Then the shop calls with an extra cost: agree, with one clear condition. | Terangkan kerosakan basikal sementara kawan anda asyik minta "naik taraf". Kemudian kedai telefon tentang kos tambahan: setuju, dengan satu syarat yang jelas. |
+| `scene.bk1_the_fault.title` | The fault | Kerosakan |
+| `scene.bk2_the_call.title` | The call | Panggilan |
+| `explain.quiet_please` | Laughing along or saying nothing lets it continue, and "shut up" hurts. A short request with a reason ("people are studying") and a plan ("break in ten minutes") works with friends. | Ketawa bersama atau diam membuatkan ia berterusan, dan "diamlah" menyakitkan hati. Permintaan pendek dengan sebab ("orang sedang ulang kaji") dan rancangan ("rehat sepuluh minit lagi") berkesan dengan kawan. |
+| `explain.library_rules` | Libraries often have quiet areas and bookable group rooms. When staff remind you of a rule, a short apology and "thank you for letting us know" is the smoothest reply. | Perpustakaan selalunya ada kawasan senyap dan bilik kumpulan yang boleh ditempah. Apabila kakitangan mengingatkan peraturan, maaf yang ringkas dan "terima kasih kerana menegur" ialah jawapan yang paling lancar. |
+| `explain.house_rules` | Many families and friends play with their own "house rules". Listening carefully and summing them up before you start avoids arguments later. | Ramai keluarga dan kawan bermain dengan "peraturan sendiri". Mendengar dengan teliti dan merumuskannya sebelum mula mengelakkan pertengkaran kemudian. |
+| `explain.sum_up_rules` | "Yes, I get it" doesn't prove anything. Saying the rules back in your own words shows you were listening and catches misunderstandings. | "Ya, saya faham" tidak membuktikan apa-apa. Menyebut semula peraturan dengan perkataan sendiri menunjukkan anda mendengar dan mengelakkan salah faham. |
+| `explain.stay_on_topic` | The mechanic needs the fault, not the wish list. Describe what happens, when it happens, and show them; extras can wait. | Mekanik perlukan maklumat kerosakan, bukan senarai keinginan. Terangkan apa yang berlaku, bila ia berlaku, dan tunjukkan; benda tambahan boleh tunggu. |
+| `explain.yes_with_a_condition` | Complaining about the price doesn't move the decision forward. If the fix is reasonable, say yes and add the one thing you need (a deadline, a limit). | Merungut tentang harga tidak membantu membuat keputusan. Jika baikan itu munasabah, setuju dan tambah satu perkara yang anda perlukan (tarikh akhir, had harga). |
+| `note.break` | Break | Rehat |
+| `note.break.why` | When you promised a break. | Bila anda janji untuk berehat. |
+| `note.closing` | Rooms close | Bilik tutup |
+| `note.closing.why` | When the study rooms close. Your friend will ask. | Bila bilik perbincangan tutup. Kawan anda akan tanya. |
+| `note.loser` | Loser has to | Yang kalah kena |
+| `note.loser.why` | The forfeit in your friend's house rules. | Denda dalam peraturan kawan anda. |
+| `note.ready` | Ready on | Siap pada |
+| `note.ready.why` | When the repair should be done. | Bila baikan sepatutnya siap. |
+| `game.library_room_front.hint` | Place + を + 予約できますか (can we book ...?) | Tempat + を + 予約できますか (boleh tempah ...?) |
+| `game.rematch_front.hint` | 明日の同じ時間に + 約束ね (same time tomorrow, promise) | 明日の同じ時間に + 約束ね (masa sama esok, janji) |
+| `game.bike_confirm_front.hint` | じゃあ + 〜でお願いします (please go ahead with ...) | じゃあ + 〜でお願いします (okey, teruskan dengan ...) |
 
 Model sentences by band (Japanese):
 
@@ -2142,6 +2224,12 @@ Model sentences by band (Japanese):
 | `buy_veg` | ねぎを三本ください。いくらですか。 | ねぎを三本ください。おいくらですか。 | こんにちは。ねぎを三本お願いします。できれば太いのを。おいくらですか。 | こんにちは。鍋に使うので、ねぎを三本いただけますか。立派なのがあればそれで。おいくらになりますか。 |
 | `add_item` | はい、しいたけを一パックください。 | じゃあ、しいたけも一パックお願いします。 | ちょうどよかった。しいたけも一パックお願いします。それで全部です。 | ちょうどリストに入っていました。しいたけも一パックいただけますか。以上でお願いします。 |
 | `exchange_item` | すみません、これは青ねぎです。長ねぎがほしいです。替えてもいいですか。 | すみません、これ、青ねぎみたいなんです。長ねぎがほしかったんですが、替えていただけませんか。 | 何度もすみません。ちょっと行き違いがあったみたいで、長ねぎをお願いしたつもりが青ねぎだったんです。取り替えていただけますか。 | お手数をおかけしてすみません。私の伝え方が悪かったのですが、長ねぎのつもりでした。もし可能でしたら、取り替えていただけないでしょうか。 |
+| `ask_quiet` | ジンクス、静かにしてください。みんな勉強しています。 | ジンクス、もう少し静かにしてくれない？みんな勉強してるから。 | ジンクス、ちょっと声を小さくしてくれる？みんな勉強に集中してるんだ。10分したら外で休憩しよう。 | ねえジンクス、ちょっとだけ静かにしてもらえる？みんな試験前でピリピリしてるから。あと10分したら外で休憩しよう、ね？ |
+| `apologise_noise` | すみません。静かにします。 | うるさくして、すみませんでした。静かにします。 | すみません、友だちがちょっとはしゃいでしまって。これから気をつけます。 | 大変申し訳ありません。つい盛り上がってしまいました。以後気をつけます。ご注意いただき、ありがとうございます。 |
+| `sum_up_rules` | 6はもう一回、ジンクスのマスは紙吹雪、負けた人はポップコーンですね。 | じゃあ、6が出たらもう一回で、ジンクスのマスに止まったら紙吹雪。負けた人はポップコーンを作る。合ってる？ | 確認ね。6ならもう一回振れて、ジンクスのマスに止まると紙吹雪、負けた人がポップコーン係。これで全部？ | まとめると、6はボーナスでもう一回、ジンクスのマスに止まったら紙吹雪、負けたらポップコーン係。抜けてるルールはない？ |
+| `rematch_offer` | もう遅いです。明日またしましょう。 | もう遅いから、明日の夜にリベンジしない？ | もう遅いけど、リベンジはぜひやりたい。明日の同じ時間はどう？ | リベンジ、受けて立つよ。ただ、もう夜中の12時だから、明日の同じ時間にしない？負けたらまたポップコーン係ね。 |
+| `describe_fault` | ギアを変えると、音がします。聞いてください。直してください。 | ギアを変えると、カチカチ音がするんです。聞いてください。直していただけませんか。 | ギアを変えるたびに、大きなカチカチという音がするんです。ほら、こんな感じです。見ていただけますか。 | ギアを切り替えるたびに大きな音がするんです。お聞かせしますね。素人が自分で直そうとしたので、一度しっかり点検していただけないでしょうか。 |
+| `agree_extra` | わかりました。でも、土曜日に終わらせてください。日曜日に使います。 | わかりました、大丈夫です。土曜日までにできますか。日曜日の朝に使うんです。 | 大丈夫です、お願いします。ただ、日曜の朝一番に使うので、土曜日の午後までに仕上げていただけますか。 | 承知しました、その部品でお願いします。一点だけ、日曜の朝一番に使う予定なので、土曜日の午後までに必ず仕上げていただけると助かります。 |
 
 ## ja: tutorial
 
@@ -2858,7 +2946,7 @@ Model sentences by band (Malay):
 
 ## ms: social
 
-Stories: `content/packs/social/targets/ms/story/azula_speech.ink`, `content/packs/social/targets/ms/story/family_dinner.ink`, `content/packs/social/targets/ms/story/jinx_fireworks.ink`, `content/packs/social/targets/ms/story/miku_encore.ink`, `content/packs/social/targets/ms/story/miku_karaoke.ink`, `content/packs/social/targets/ms/story/miku_market.ink`, `content/packs/social/targets/ms/story/miku_sore_throat.ink`, `content/packs/social/targets/ms/story/monday_catchup.ink`, `content/packs/social/targets/ms/story/weekend_plans.ink`
+Stories: `content/packs/social/targets/ms/story/azula_speech.ink`, `content/packs/social/targets/ms/story/family_dinner.ink`, `content/packs/social/targets/ms/story/jinx_bike_shop.ink`, `content/packs/social/targets/ms/story/jinx_board_game.ink`, `content/packs/social/targets/ms/story/jinx_fireworks.ink`, `content/packs/social/targets/ms/story/jinx_library.ink`, `content/packs/social/targets/ms/story/miku_encore.ink`, `content/packs/social/targets/ms/story/miku_karaoke.ink`, `content/packs/social/targets/ms/story/miku_market.ink`, `content/packs/social/targets/ms/story/miku_sore_throat.ink`, `content/packs/social/targets/ms/story/monday_catchup.ink`, `content/packs/social/targets/ms/story/weekend_plans.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -3013,10 +3101,51 @@ Stories: `content/packs/social/targets/ms/story/azula_speech.ink`, `content/pack
 | `note.since` | Since | いつから | Since when |
 | `note.since.why` | When the sore throat started. | のどが痛くなった時です。 | When the throat started hurting. |
 | `note.price` | Price paid | 払った金額 | Amount paid |
-| `note.price.why` | What you paid for the vegetables. Useful if something goes wrong. | 野菜に払った金額です。何かあったときに役立ちます。 | The amount paid for the vegetables. Useful if something happens. |
+| `note.price.why` | The price you were told. Useful if something changes. | 言われた金額です。何か変わったときに役立ちます。 | The amount you were told. Useful if something changes. |
 | `game.karaoke_duet_front.hint` | Jom + verb + this + together (let's ...) | Jom + 動詞 + これ + sama-sama（〜しよう） | Jom + verb + this + together. |
 | `game.pharmacy_honey_front.hint` | Ada yang + tiada + ...? (one without ...) | Ada yang + tiada + …？（〜なしのものはありますか） | Ada yang + tiada + ...? (one without ...) |
 | `game.market_thanks_front.hint` | Terima kasih! + Ini sesuai untuk + ... (perfect for ...) | Terima kasih! + Ini sesuai untuk + …（〜にぴったり） | Terima kasih! + Ini sesuai untuk + ... (perfect for ...) |
+| `vocab.perlahankan.meaning` | To lower (the voice); to slow down. | （声を）小さくする、ゆっくりにする。 | To lower (the voice). |
+| `vocab.mod peperiksaan.meaning` | "Exam mode" (fully focused on exams, casual). | 試験モード（くだけた言い方）。 | Exam mode. |
+| `vocab.teruja.meaning` | Excited. | わくわくしている、興奮している。 | Excited. |
+| `vocab.terbawa-bawa.meaning` | Carried away. | つい夢中になって、調子に乗って。 | Carried away. |
+| `vocab.bilik perbincangan.meaning` | Discussion room (often bookable in a library). | グループ学習室、ディスカッションルーム。 | Discussion room. |
+| `vocab.kesimpulannya.meaning` | "To sum up..." | 「まとめると…」。 | "To sum up..." |
+| `vocab.terima cabaran.meaning` | To accept a challenge. | 挑戦を受けて立つ。 | To accept a challenge. |
+| `vocab.dengan teliti.meaning` | Carefully, thoroughly. | 念入りに、しっかりと。 | Carefully. |
+| `vocab.gear.meaning` | Gear (of a bicycle). | ギア。 | Gear. |
+| `vocab.teruskan.meaning` | Go ahead; continue. | 進めてください、続けてください。 | Please go ahead. |
+| `vocab.awal pagi.meaning` | Early in the morning; first thing. | 朝早く、朝一番に。 | Early morning. |
+| `chapter.special-guests-jinx.title` | Jinx moments | ジンクスとの時間 | Time with Jinx |
+| `episode.jinx_library.title` | Quiet, please | お静かに | Please be quiet |
+| `episode.jinx_library.blurb` | Your restless friend makes a library very lively. Ask her kindly to keep it down, then apologise to the librarian and book a room where you can talk. | じっとしていられない友だちのせいで、図書館がにぎやかになってしまいました。やさしく静かにしてと頼み、司書さんに謝って、話せる部屋を予約しましょう。 | Because of a friend who cannot sit still, the library has become lively. Kindly ask her to be quiet, apologise to the librarian, and book a room where you can talk. |
+| `scene.li1_shh.title` | Shh! | しーっ！ | Shh! |
+| `scene.li2_the_librarian.title` | The librarian | 司書さん | The librarian |
+| `episode.jinx_board_game.title` | House rules | オリジナルルール | Original rules |
+| `episode.jinx_board_game.blurb` | Game night, and your friend keeps adding her own rules. Sum them up to show you were listening, then turn down a midnight rematch with a better time. | ゲームナイト。友だちが次々に自分のルールを追加します。まとめて言い直して聞いていたことを示し、真夜中のリベンジは、もっといい時間を提案して断りましょう。 | Game night. Your friend adds her own rules one after another. Restate them to show you listened, and decline a midnight rematch by suggesting a better time. |
+| `scene.gn1_house_rules.title` | New rules | 新ルール | New rules |
+| `scene.gn2_the_rematch.title` | The rematch | リベンジ | Revenge match |
+| `episode.jinx_bike_shop.title` | The bike shop | 自転車屋で | At the bike shop |
+| `episode.jinx_bike_shop.blurb` | Explain a bike fault while your friend keeps asking for "upgrades". Then the shop calls with an extra cost: agree, with one clear condition. | 友だちが「改造」の話ばかりする横で、自転車の不具合を説明しましょう。そのあと店から追加料金の電話が来ます。条件を一つはっきり伝えて、引き受けましょう。 | Explain the bike problem while your friend keeps talking about "modifications". Then the shop calls about an extra charge. Accept, clearly stating one condition. |
+| `scene.bk1_the_fault.title` | The fault | 不具合 | The problem |
+| `scene.bk2_the_call.title` | The call | 電話 | Phone call |
+| `explain.quiet_please` | Laughing along or saying nothing lets it continue, and "shut up" hurts. A short request with a reason ("people are studying") and a plan ("break in ten minutes") works with friends. | 一緒に笑ったり黙っていたりすると続いてしまいますし、「うるさい」は相手を傷つけます。理由（「みんな勉強してる」）と予定（「10分後に休憩」）をつけた短いお願いが、友だちにはいちばん効きます。 | Laughing along or staying silent lets it go on, and "you're noisy" hurts. A short request with a reason ("everyone is studying") and a plan ("break in 10 minutes") works best with friends. |
+| `explain.library_rules` | Libraries often have quiet areas and bookable group rooms. When staff remind you of a rule, a short apology and "thank you for letting us know" is the smoothest reply. | 図書館には静かにするエリアと、予約できるグループ室があることが多いです。職員に注意されたら、短く謝って「教えてくださってありがとうございます」と言うのがいちばんスムーズです。 | Libraries often have quiet areas and group rooms you can book. When staff warn you, apologising briefly and saying "thank you for letting us know" is smoothest. |
+| `explain.house_rules` | Many families and friends play with their own "house rules". Listening carefully and summing them up before you start avoids arguments later. | 家族や友だち同士で、自分たちだけの「オリジナルルール」で遊ぶことはよくあります。始める前によく聞いてまとめておけば、あとでもめずにすみます。 | Families and friends often play with their own "original rules". If you listen well and sum them up before starting, there are no arguments later. |
+| `explain.sum_up_rules` | "Yes, I get it" doesn't prove anything. Saying the rules back in your own words shows you were listening and catches misunderstandings. | 「わかった」だけでは証明になりません。自分の言葉でルールを言い直すと、聞いていたことが伝わり、誤解も防げます。 | Just "I understand" proves nothing. Restating the rules in your own words shows you listened and prevents misunderstandings. |
+| `explain.stay_on_topic` | The mechanic needs the fault, not the wish list. Describe what happens, when it happens, and show them; extras can wait. | 店の人が知りたいのは不具合で、ほしいものリストではありません。何が起きるか、いつ起きるかを言って、実際に見せましょう。追加の話はあとで。 | What the shop wants to know is the problem, not a wish list. Say what happens and when, and actually show it. Extras later. |
+| `explain.yes_with_a_condition` | Complaining about the price doesn't move the decision forward. If the fix is reasonable, say yes and add the one thing you need (a deadline, a limit). | 値段の文句を言っても話は進みません。修理が妥当なら引き受けて、必要な条件を一つ（期限や上限など）足しましょう。 | Complaining about the price does not move things along. If the repair is reasonable, accept and add the one condition you need (a deadline, a limit). |
+| `note.break` | Break | 休憩 | Break |
+| `note.break.why` | When you promised a break. | 休憩すると約束した時間です。 | The time you promised a break. |
+| `note.closing` | Rooms close | 学習室の終了時間 | Study room closing time |
+| `note.closing.why` | When the study rooms close. Your friend will ask. | 学習室が閉まる時間です。友だちに聞かれます。 | The time the study room closes. Your friend will ask. |
+| `note.loser` | Loser has to | 負けた人は | The loser |
+| `note.loser.why` | The forfeit in your friend's house rules. | 友だちのルールの罰ゲームです。 | The penalty in your friend's rules. |
+| `note.ready` | Ready on | できあがり | Ready |
+| `note.ready.why` | When the repair should be done. | 修理ができあがる予定の日です。 | The planned day the repair will be finished. |
+| `game.library_room_front.hint` | Boleh kami + tempah + ...? (could we book ...?) | Boleh kami + tempah + …？（予約できますか） | Boleh kami + tempah + ...? (could we book?) |
+| `game.rematch_front.hint` | Masa yang sama + esok, + janji! (same time tomorrow) | Masa yang sama + esok, + janji!（明日の同じ時間、約束） | Same time tomorrow, promise! |
+| `game.bike_confirm_front.hint` | Okey, + guna + ... (OK, use ...) | Okey, + guna + …（〜を使ってください） | OK, use ... |
 
 Model sentences by band (Malay):
 
@@ -3046,6 +3175,12 @@ Model sentences by band (Malay):
 | `buy_veg` | Bawang perai tiga batang. Berapa? | Boleh bagi tiga batang bawang perai? Berapa harga? | Selamat pagi! Boleh saya dapatkan tiga batang bawang perai, yang besar kalau ada? Berapa harganya? | Selamat pagi! Saya mencari tiga batang bawang perai, lebih besar lebih baik; untuk steamboat. Berapa semuanya? |
 | `add_item` | Ya, cendawan satu kotak. | Nak. Cendawan satu kotak juga, ya. | Kebetulan! Cendawan satu kotak juga. Itu sahaja. | Tepat sekali, memang ada dalam senarai saya. Cendawan satu kotak juga, dan itu sahaja, terima kasih. |
 | `exchange_item` | Maaf, ini daun bawang. Saya nak bawang perai. Boleh tukar? | Maaf, saya rasa ini daun bawang. Saya nak bawang perai. Boleh tukar, tolong? | Maaf mengganggu lagi. Rasanya ada salah faham: ini daun bawang, tetapi saya minta bawang perai. Boleh saya tukar? | Maaf kerana datang semula; mungkin kita tersalah faham: ini daun bawang, sedangkan saya mencari bawang perai. Boleh saya menukarnya? |
+| `ask_quiet` | Jinx, tolong senyap. Orang tengah ulang kaji. | Jinx, boleh perlahan sikit? Orang di sini tengah ulang kaji. | Jinx, boleh perlahankan suara sedikit? Orang sedang cuba belajar. Kita berehat di luar sepuluh minit lagi. | Psst, Jinx: boleh rendahkan suara sedikit? Semua orang dalam mod peperiksaan. Beri saya sepuluh minit, kemudian kita berehat di luar, setuju? |
+| `apologise_noise` | Maaf. Kami akan senyap. | Maaf sebab bising. Kami akan lebih senyap. | Maaf tentang itu. Kawan saya agak teruja. Kami akan perlahankan suara. | Saya benar-benar minta maaf; kami terbawa-bawa tadi. Kami akan menjaga suara mulai sekarang, dan terima kasih kerana menegur. |
+| `sum_up_rules` | Okey. Enam: baling lagi. Petak awak: konfeti. Kalah: bertih jagung. Betul? | Okey, kalau saya dapat enam, saya baling lagi. Kalau saya kena petak awak, konfeti. Yang kalah buat bertih jagung. Betul? | Biar saya semak: enam bermaksud baling sekali lagi, berhenti di petak awak bermaksud konfeti, dan yang kalah membuat bertih jagung. Itu sahaja? | Baik, kesimpulannya: enam memberi balingan bonus, berhenti di petak awak mencetuskan konfeti, dan yang kalah bertugas membuat bertih jagung. Ada yang saya tertinggal? |
+| `rematch_offer` | Dah lewat. Kita main lagi esok. | Dah lewat sekarang. Apa kata kita lawan semula esok malam? | Sudah lewat, tapi saya memang mahu lawan semula. Masa yang sama esok? | Saya terima cabaran itu, tetapi sudah hampir tengah malam. Masa yang sama esok, dan yang kalah buat bertih jagung lagi? |
+| `describe_fault` | Ada bunyi bila saya tukar gear. Dengar. Boleh baiki? | Ada bunyi klik bila saya tukar gear. Cuba dengar. Boleh tolong baiki? | Ada bunyi klik yang kuat setiap kali saya menukar gear. Dengar ini. Boleh tolong periksa dan baiki? | Ada bunyi klik yang kuat setiap kali gear ditukar. Biar saya tunjukkan. Ada orang cuba membaikinya di rumah, jadi bolehkah tuan memeriksanya dengan teliti? |
+| `agree_extra` | Okey. Tapi tolong siapkan hari Sabtu. Dia nak guna hari Ahad. | Okey, tak apa. Boleh siap sebelum Sabtu? Dia nak guna pagi Ahad. | Tidak mengapa, teruskan. Asalkan siap sebelum Sabtu petang; dia perlukannya awal pagi Ahad. | Tiada masalah, sila teruskan dengan alat ganti itu. Cuma, dia perlukannya awal pagi Ahad, jadi bolehkah tuan pastikan ia siap sebelum Sabtu petang? |
 
 ## ms: tutorial
 

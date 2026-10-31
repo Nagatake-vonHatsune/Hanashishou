@@ -127,5 +127,32 @@
       "sorry",
       "salad"
     ]
+  },
+  "library_room_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "Could we book a study room, please?",
+    "distractors": [
+      "quiet",
+      "cook"
+    ]
+  },
+  "rematch_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "Same time tomorrow, it's a promise!",
+    "distractors": [
+      "yesterday",
+      "maybe"
+    ]
+  },
+  "bike_confirm_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "OK, please go ahead with the new part.",
+    "distractors": [
+      "stop",
+      "old"
+    ]
   }
 }

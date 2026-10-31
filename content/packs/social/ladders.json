@@ -708,5 +708,199 @@
         "indirect_request"
       ]
     }
+  },
+  "ask_quiet": {
+    "1": {
+      "text": "Jinx, please be quiet. People are studying.",
+      "features": [
+        "basic_request",
+        "gives_reason"
+      ]
+    },
+    "2": {
+      "text": "Jinx, can you be a bit quieter? People are studying here.",
+      "features": [
+        "softer_modal",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "Jinx, could you keep it down a little? People are trying to study. Let's take a break outside in ten minutes.",
+      "features": [
+        "softer_modal",
+        "gives_reason",
+        "offers_alternative"
+      ]
+    },
+    "4": {
+      "text": "Psst, Jinx: could you keep it down a bit? Everyone's in exam mode. Give me ten minutes and we'll take a break outside, deal?",
+      "features": [
+        "natural_idiom",
+        "gives_reason",
+        "offers_alternative",
+        "tag_check"
+      ]
+    }
+  },
+  "apologise_noise": {
+    "1": {
+      "text": "Sorry. We will be quiet.",
+      "features": [
+        "apology_opener"
+      ]
+    },
+    "2": {
+      "text": "I'm sorry about the noise. We'll be quieter.",
+      "features": [
+        "apology_opener",
+        "reason_phrase"
+      ]
+    },
+    "3": {
+      "text": "Sorry about that. My friend got a bit excited. We'll keep it down.",
+      "features": [
+        "apology_opener",
+        "explains_why",
+        "reassurance"
+      ]
+    },
+    "4": {
+      "text": "I'm so sorry; we got a bit carried away. We'll keep it down from now on, and thanks for letting us know.",
+      "features": [
+        "apology_opener",
+        "natural_idiom",
+        "appreciation_verb"
+      ]
+    }
+  },
+  "sum_up_rules": {
+    "1": {
+      "text": "OK. Six: roll again. Land on you: confetti. Loser: popcorn. Right?",
+      "features": [
+        "full_summary"
+      ]
+    },
+    "2": {
+      "text": "OK, so if I roll a six, I roll again. If I land on you, confetti. And the loser makes popcorn. Right?",
+      "features": [
+        "full_summary",
+        "tag_check"
+      ]
+    },
+    "3": {
+      "text": "Let me check: a six means another roll, landing on you means confetti, and whoever loses makes the popcorn. Is that it?",
+      "features": [
+        "check_opener",
+        "full_summary",
+        "tag_check"
+      ]
+    },
+    "4": {
+      "text": "Right, so to sum up: sixes earn a bonus roll, landing on you triggers confetti, and the loser's on popcorn duty. Have I missed anything?",
+      "features": [
+        "check_opener",
+        "natural_idiom",
+        "full_summary",
+        "asks_back"
+      ]
+    }
+  },
+  "rematch_offer": {
+    "1": {
+      "text": "It's late. Let's play again tomorrow.",
+      "features": [
+        "basic_statement",
+        "specifies_time"
+      ]
+    },
+    "2": {
+      "text": "It's late now. How about a rematch tomorrow night?",
+      "features": [
+        "gives_reason",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "It's getting late, but I'd love a rematch. Same time tomorrow?",
+      "features": [
+        "contrast",
+        "positive_framing",
+        "specifies_time"
+      ]
+    },
+    "4": {
+      "text": "You're on for a rematch, but it's nearly midnight. Same time tomorrow, and the loser's on popcorn again?",
+      "features": [
+        "natural_idiom",
+        "contrast",
+        "specifies_time"
+      ]
+    }
+  },
+  "describe_fault": {
+    "1": {
+      "text": "It makes a noise when I change gear. Listen. Can you fix it?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "It makes a clicking noise when I change gear. Listen. Can you fix it, please?",
+      "features": [
+        "precise_detail",
+        "basic_request"
+      ]
+    },
+    "3": {
+      "text": "It clicks loudly every time I change gear. Here, listen. Could you take a look and fix it?",
+      "features": [
+        "precise_detail",
+        "shows_proof",
+        "indirect_request"
+      ]
+    },
+    "4": {
+      "text": "There's a loud click whenever I change gear. I'll show you. Someone tried to fix it at home, so could you have a proper look?",
+      "features": [
+        "precise_detail",
+        "shows_proof",
+        "explains_why",
+        "indirect_request"
+      ]
+    }
+  },
+  "agree_extra": {
+    "1": {
+      "text": "OK. But please finish on Saturday. She needs it on Sunday.",
+      "features": [
+        "positive_agreement",
+        "condition_clause"
+      ]
+    },
+    "2": {
+      "text": "OK, that's fine. Can it be ready by Saturday? She needs it on Sunday morning.",
+      "features": [
+        "positive_agreement",
+        "possibility_question",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "That's fine, go ahead. As long as it's ready by Saturday afternoon; she needs it first thing Sunday.",
+      "features": [
+        "positive_agreement",
+        "condition_clause",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "No problem, go ahead with the part. The only thing is, she needs it first thing Sunday, so could you make sure it's ready by Saturday afternoon?",
+      "features": [
+        "positive_agreement",
+        "natural_idiom",
+        "condition_clause",
+        "indirect_request"
+      ]
+    }
   }
 }

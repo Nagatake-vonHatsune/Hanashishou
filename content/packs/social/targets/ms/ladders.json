@@ -733,5 +733,211 @@
         "affixed_verbs"
       ]
     }
+  },
+  "ask_quiet": {
+    "1": {
+      "text": "Jinx, tolong senyap. Orang tengah ulang kaji.",
+      "features": [
+        "basic_request",
+        "gives_reason"
+      ]
+    },
+    "2": {
+      "text": "Jinx, boleh perlahan sikit? Orang di sini tengah ulang kaji.",
+      "features": [
+        "softer_modal",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "Jinx, boleh perlahankan suara sedikit? Orang sedang cuba belajar. Kita berehat di luar sepuluh minit lagi.",
+      "features": [
+        "softer_modal",
+        "gives_reason",
+        "offers_alternative",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Psst, Jinx: boleh rendahkan suara sedikit? Semua orang dalam mod peperiksaan. Beri saya sepuluh minit, kemudian kita berehat di luar, setuju?",
+      "features": [
+        "natural_idiom",
+        "gives_reason",
+        "offers_alternative",
+        "tag_check",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "apologise_noise": {
+    "1": {
+      "text": "Maaf. Kami akan senyap.",
+      "features": [
+        "apology_opener"
+      ]
+    },
+    "2": {
+      "text": "Maaf sebab bising. Kami akan lebih senyap.",
+      "features": [
+        "apology_opener",
+        "reason_phrase"
+      ]
+    },
+    "3": {
+      "text": "Maaf tentang itu. Kawan saya agak teruja. Kami akan perlahankan suara.",
+      "features": [
+        "apology_opener",
+        "explains_why",
+        "reassurance",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Saya benar-benar minta maaf; kami terbawa-bawa tadi. Kami akan menjaga suara mulai sekarang, dan terima kasih kerana menegur.",
+      "features": [
+        "apology_opener",
+        "natural_idiom",
+        "appreciation_verb",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "sum_up_rules": {
+    "1": {
+      "text": "Okey. Enam: baling lagi. Petak awak: konfeti. Kalah: bertih jagung. Betul?",
+      "features": [
+        "full_summary"
+      ]
+    },
+    "2": {
+      "text": "Okey, kalau saya dapat enam, saya baling lagi. Kalau saya kena petak awak, konfeti. Yang kalah buat bertih jagung. Betul?",
+      "features": [
+        "full_summary",
+        "tag_check"
+      ]
+    },
+    "3": {
+      "text": "Biar saya semak: enam bermaksud baling sekali lagi, berhenti di petak awak bermaksud konfeti, dan yang kalah membuat bertih jagung. Itu sahaja?",
+      "features": [
+        "check_opener",
+        "full_summary",
+        "tag_check",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Baik, kesimpulannya: enam memberi balingan bonus, berhenti di petak awak mencetuskan konfeti, dan yang kalah bertugas membuat bertih jagung. Ada yang saya tertinggal?",
+      "features": [
+        "check_opener",
+        "natural_idiom",
+        "full_summary",
+        "asks_back",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "rematch_offer": {
+    "1": {
+      "text": "Dah lewat. Kita main lagi esok.",
+      "features": [
+        "basic_statement",
+        "specifies_time"
+      ]
+    },
+    "2": {
+      "text": "Dah lewat sekarang. Apa kata kita lawan semula esok malam?",
+      "features": [
+        "gives_reason",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Sudah lewat, tapi saya memang mahu lawan semula. Masa yang sama esok?",
+      "features": [
+        "contrast",
+        "positive_framing",
+        "specifies_time",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Saya terima cabaran itu, tetapi sudah hampir tengah malam. Masa yang sama esok, dan yang kalah buat bertih jagung lagi?",
+      "features": [
+        "natural_idiom",
+        "contrast",
+        "specifies_time",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "describe_fault": {
+    "1": {
+      "text": "Ada bunyi bila saya tukar gear. Dengar. Boleh baiki?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Ada bunyi klik bila saya tukar gear. Cuba dengar. Boleh tolong baiki?",
+      "features": [
+        "precise_detail",
+        "basic_request"
+      ]
+    },
+    "3": {
+      "text": "Ada bunyi klik yang kuat setiap kali saya menukar gear. Dengar ini. Boleh tolong periksa dan baiki?",
+      "features": [
+        "precise_detail",
+        "shows_proof",
+        "indirect_request",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Ada bunyi klik yang kuat setiap kali gear ditukar. Biar saya tunjukkan. Ada orang cuba membaikinya di rumah, jadi bolehkah tuan memeriksanya dengan teliti?",
+      "features": [
+        "precise_detail",
+        "shows_proof",
+        "explains_why",
+        "indirect_request",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "agree_extra": {
+    "1": {
+      "text": "Okey. Tapi tolong siapkan hari Sabtu. Dia nak guna hari Ahad.",
+      "features": [
+        "positive_agreement",
+        "condition_clause"
+      ]
+    },
+    "2": {
+      "text": "Okey, tak apa. Boleh siap sebelum Sabtu? Dia nak guna pagi Ahad.",
+      "features": [
+        "positive_agreement",
+        "possibility_question",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "Tidak mengapa, teruskan. Asalkan siap sebelum Sabtu petang; dia perlukannya awal pagi Ahad.",
+      "features": [
+        "positive_agreement",
+        "condition_clause",
+        "gives_reason",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Tiada masalah, sila teruskan dengan alat ganti itu. Cuma, dia perlukannya awal pagi Ahad, jadi bolehkah tuan pastikan ia siap sebelum Sabtu petang?",
+      "features": [
+        "positive_agreement",
+        "natural_idiom",
+        "condition_clause",
+        "indirect_request",
+        "affixed_verbs"
+      ]
+    }
   }
 }
