@@ -1118,5 +1118,262 @@
         "humble_keigo"
       ]
     }
+  },
+  "trip_plan": {
+    "1": {
+      "text": "じゃあ、7時に出ましょう。音楽で1回、大仏で1回止まりましょう。いいですか。",
+      "features": [
+        "basic_statement",
+        "tag_check"
+      ]
+    },
+    "2": {
+      "text": "じゃあ、朝7時に出発して、音楽のところで1回、大仏で1回止まるのはどうですか。",
+      "features": [
+        "specifies_time",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "アズーラは早く出たい、ミクは音楽、ジンクスは変な像だよね。7時に出て、それぞれ1回ずつ寄って、音楽はミクが選ぶのはどう？みんな、それでいい？",
+      "features": [
+        "full_summary",
+        "possibility_question",
+        "tag_check"
+      ]
+    },
+    "4": {
+      "text": "整理すると、アズーラは早めの出発、ミクはライブ、ジンクスは最高に変な像。7時ちょうどに出て、寄り道は2回、BGMはミクに任せる。これでみんな納得？",
+      "features": [
+        "full_summary",
+        "natural_idiom",
+        "tag_check",
+        "humble_keigo"
+      ]
+    }
+  },
+  "check_policy": {
+    "1": {
+      "text": "すみません、「満タン返し」は何ですか。いっぱいにして返しますか。",
+      "features": [
+        "admits_missing",
+        "checks_guess"
+      ]
+    },
+    "2": {
+      "text": "すみません、「満タン返し」がよくわからないんですが、ガソリンをいっぱいにして返すということですか。",
+      "features": [
+        "admits_missing",
+        "checks_guess"
+      ]
+    },
+    "3": {
+      "text": "すみません、「満タン返し」について教えていただけますか。ガソリンを満タンにしてから返す、という意味でしょうか。",
+      "features": [
+        "polite_opener",
+        "indirect_request",
+        "checks_guess"
+      ]
+    },
+    "4": {
+      "text": "念のため確認させてください。「満タン返し」というのは、今満タンなので、満タンにして返却し、そうでない場合は料金がかかる、ということでしょうか。",
+      "features": [
+        "check_opener",
+        "full_summary",
+        "checks_guess",
+        "humble_keigo"
+      ]
+    }
+  },
+  "film_choice": {
+    "1": {
+      "text": "今日はミュージカルを見ましょう。来週はアクションです。いいですか。",
+      "features": [
+        "basic_statement",
+        "tag_check"
+      ]
+    },
+    "2": {
+      "text": "今日はミクの番だから、ミュージカルにしませんか。来週はジンクスが選んで。どうですか。",
+      "features": [
+        "gives_reason",
+        "offers_alternative",
+        "asks_back"
+      ]
+    },
+    "3": {
+      "text": "今日はミュージカルはどう？ミク、ずっと選んでなかったし。来週はジンクス、その次はアズーラの番。どう思う？",
+      "features": [
+        "possibility_question",
+        "gives_reason",
+        "asks_back"
+      ]
+    },
+    "4": {
+      "text": "私はミュージカルに一票かな。ミクは久しく選んでないし。そのあとは順番で、来週ジンクス、再来週アズーラ。それでどう？",
+      "features": [
+        "hedge",
+        "gives_reason",
+        "natural_idiom",
+        "asks_back",
+        "humble_keigo"
+      ]
+    }
+  },
+  "buy_tickets": {
+    "1": {
+      "text": "ミュージカルを4枚ください。隣の席がいいです。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "20時のミュージカルを4枚お願いします。並んで座れますか。",
+      "features": [
+        "specifies_time",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "20時のミュージカルを4枚お願いできますか。できれば4人並びで、真ん中あたりがいいんですが。",
+      "features": [
+        "specifies_time",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "20時からのミュージカルを4名分お願いします。可能でしたら4席並びで、中央付近ですと助かります。",
+      "features": [
+        "specifies_time",
+        "precise_detail",
+        "conditional_softener",
+        "humble_keigo"
+      ]
+    }
+  },
+  "choose_seats": {
+    "1": {
+      "text": "K列をお願いします。一緒に座りたいです。",
+      "features": [
+        "basic_request",
+        "gives_reason"
+      ]
+    },
+    "2": {
+      "text": "K列でいいです。みんなで並んで座りたいので。",
+      "features": [
+        "positive_agreement",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "K列でお願いします。見やすさより、並んで座れるほうが大事なので。",
+      "features": [
+        "positive_agreement",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "では、K列でお願いいたします。私たちにとっては、眺めより一緒に座れることのほうが大切ですので。",
+      "features": [
+        "positive_agreement",
+        "appreciation_verb",
+        "gives_reason",
+        "humble_keigo"
+      ]
+    }
+  },
+  "assign_jobs": {
+    "1": {
+      "text": "ジンクスは風船と紙吹雪をお願いします。アズーラはゲストに時間を伝えてください。私はケーキを頼みます。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "ジンクスは風船と紙吹雪をやってくれる？でも、部屋の中で花火はなしね。アズーラはゲストに連絡してくれる？ケーキは私が今日頼んでおくよ。",
+      "features": [
+        "direct_request",
+        "condition_clause"
+      ]
+    },
+    "3": {
+      "text": "ジンクスは飾りつけをお願い。風船と紙吹雪はOK、でも室内で爆発するものはなしで。アズーラは木曜日までにみんなに時間を送ってくれる？ケーキは私が手配するね。",
+      "features": [
+        "indirect_request",
+        "condition_clause",
+        "deadline"
+      ]
+    },
+    "4": {
+      "text": "ジンクスは飾りつけ担当。風船も紙吹雪も思いっきりどうぞ、ただし室内で音が出るものは禁止。アズーラは木曜日までに全員にタイムテーブルを送ってもらえる？ケーキは私が責任を持って手配するよ。",
+      "features": [
+        "natural_idiom",
+        "condition_clause",
+        "deadline",
+        "humble_keigo"
+      ]
+    }
+  },
+  "order_cake": {
+    "1": {
+      "text": "もしもし。土曜日に誕生日のケーキがほしいです。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "もしもし、今週の土曜日に誕生日ケーキを注文したいんですが。",
+      "features": [
+        "basic_request",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "もしもし、土曜日に誕生日ケーキをお願いしたいんですが。8人ぐらいで食べられる大きさでお願いします。",
+      "features": [
+        "specifies_time",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "お世話になります。今週土曜日に、8名ほどで召し上がれる誕生日ケーキを予約させていただきたいのですが。",
+      "features": [
+        "polite_opener",
+        "specifies_time",
+        "precise_detail",
+        "humble_keigo"
+      ]
+    }
+  },
+  "spell_name": {
+    "1": {
+      "text": "ミクです。カタカナで、ミ、ク。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "ミクです。カタカナで「ミ」と「ク」です。「ミクちゃん、おめでとう」でお願いします。",
+      "features": [
+        "basic_statement",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "カタカナでミクです。ミカンのミに、クリのクです。プレートは「ミクちゃん、お誕生日おめでとう」でお願いします。",
+      "features": [
+        "precise_detail",
+        "natural_idiom"
+      ]
+    },
+    "4": {
+      "text": "カタカナで「ミク」です。ミカンのミに、クリのクでございます。プレートには「ミクちゃん、お誕生日おめでとう」と、できればティール色で入れていただけますか。",
+      "features": [
+        "precise_detail",
+        "conditional_softener",
+        "humble_keigo"
+      ]
+    }
   }
 }

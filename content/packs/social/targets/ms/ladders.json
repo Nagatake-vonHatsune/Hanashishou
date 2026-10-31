@@ -1144,5 +1144,270 @@
         "affixed_verbs"
       ]
     }
+  },
+  "trip_plan": {
+    "1": {
+      "text": "Okey. Kita pergi pukul 7. Satu kali singgah muzik, satu kali patung. Okey?",
+      "features": [
+        "basic_statement",
+        "tag_check"
+      ]
+    },
+    "2": {
+      "text": "Okey, jadi kita pergi pukul 7 pagi. Kita singgah sekali untuk muzik dan sekali untuk patung. Boleh?",
+      "features": [
+        "specifies_time",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Jadi Azula mahu bertolak awal, Miku mahu muzik, dan Jinx mahu patung pelik. Apa kata kita bertolak pukul 7, singgah sekali untuk setiap seorang, dan Miku pilih lagu? Semua setuju?",
+      "features": [
+        "full_summary",
+        "possibility_question",
+        "tag_check",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Baik: bertolak awal untuk Azula, muzik secara langsung untuk Miku, dan satu patung yang sangat pelik untuk Jinx. Bertolak pukul 7 tepat, dua kali singgah, dan Miku bertanggungjawab atas senarai lagu. Semua setuju?",
+      "features": [
+        "full_summary",
+        "natural_idiom",
+        "tag_check",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "check_policy": {
+    "1": {
+      "text": "Maaf, apa itu \"penuh ke penuh\"? Kami pulang dengan tangki penuh?",
+      "features": [
+        "admits_missing",
+        "checks_guess"
+      ]
+    },
+    "2": {
+      "text": "Maaf, saya tak faham \"penuh ke penuh\". Kami kena pulangkan dengan tangki penuh?",
+      "features": [
+        "admits_missing",
+        "checks_guess"
+      ]
+    },
+    "3": {
+      "text": "Maaf, boleh terangkan \"penuh ke penuh\"? Maksudnya kami pulangkan kereta dengan tangki penuh?",
+      "features": [
+        "polite_opener",
+        "indirect_request",
+        "checks_guess",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Maaf, untuk kepastian tentang \"penuh ke penuh\": tangki penuh sekarang, kami pulangkan dalam keadaan penuh, dan jika tidak, akan dikenakan caj?",
+      "features": [
+        "check_opener",
+        "full_summary",
+        "checks_guess",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "film_choice": {
+    "1": {
+      "text": "Malam ini muzikal. Minggu depan, filem aksi. Okey?",
+      "features": [
+        "basic_statement",
+        "tag_check"
+      ]
+    },
+    "2": {
+      "text": "Jom tengok muzikal malam ini, sebab giliran Miku. Minggu depan, Jinx pilih. Okey?",
+      "features": [
+        "gives_reason",
+        "offers_alternative",
+        "asks_back"
+      ]
+    },
+    "3": {
+      "text": "Apa kata kita tengok muzikal malam ini, sebab Miku sudah lama tak pilih, kemudian filem Jinx minggu depan dan filem Azula minggu selepasnya? Macam mana?",
+      "features": [
+        "possibility_question",
+        "gives_reason",
+        "asks_back",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Saya undi muzikal malam ini; Miku sudah lama tidak memilih. Selepas itu kita bergilir: Jinx minggu depan, Azula selepasnya. Adil, bukan?",
+      "features": [
+        "hedge",
+        "gives_reason",
+        "natural_idiom",
+        "asks_back",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "buy_tickets": {
+    "1": {
+      "text": "Empat tiket muzikal. Tempat duduk sebelah-sebelah.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Empat tiket muzikal pukul 8 malam. Boleh kami duduk sebelah-sebelah?",
+      "features": [
+        "specifies_time",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Hai, boleh kami dapatkan empat tiket muzikal pukul 8? Sebaik-baiknya empat tempat duduk bersebelahan, di tengah.",
+      "features": [
+        "specifies_time",
+        "precise_detail",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Hai, empat tiket untuk muzikal pukul 8, ya. Empat bersebelahan jika boleh; barisan tengah paling sesuai.",
+      "features": [
+        "specifies_time",
+        "precise_detail",
+        "conditional_softener",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "choose_seats": {
+    "1": {
+      "text": "Barisan K, tolong. Kami nak duduk sama-sama.",
+      "features": [
+        "basic_request",
+        "gives_reason"
+      ]
+    },
+    "2": {
+      "text": "Barisan K pun okey, terima kasih. Kami nak duduk sama-sama.",
+      "features": [
+        "positive_agreement",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "Kami ambil barisan K, terima kasih. Duduk bersama lebih penting daripada pemandangan.",
+      "features": [
+        "positive_agreement",
+        "gives_reason",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Barisan K sudah sangat baik, terima kasih; dapat duduk bersama lebih bermakna bagi kami berbanding pemandangan yang sempurna.",
+      "features": [
+        "positive_agreement",
+        "appreciation_verb",
+        "gives_reason",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "assign_jobs": {
+    "1": {
+      "text": "Jinx, tolong buat belon dan konfeti. Azula, tolong cakap masanya kepada tetamu. Saya pesan kek.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Jinx, boleh buat belon dan konfeti, tapi tak ada bunga api dalam bilik? Azula, boleh hantar mesej kepada tetamu? Saya pesan kek hari ini.",
+      "features": [
+        "direct_request",
+        "condition_clause"
+      ]
+    },
+    "3": {
+      "text": "Jinx, boleh uruskan hiasan, belon dan konfeti, tetapi tiada apa-apa yang meletup dalam bilik? Azula, boleh hantar jadual kepada semua sebelum Khamis? Saya uruskan kek.",
+      "features": [
+        "indirect_request",
+        "condition_clause",
+        "deadline",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Jinx, awak bertanggungjawab atas hiasan: belon dan konfeti sebanyak mana pun, cuma tiada yang berbunyi kuat dalam bilik. Azula, boleh edarkan jadual kepada semua sebelum Khamis? Saya akan menguruskan kek.",
+      "features": [
+        "natural_idiom",
+        "condition_clause",
+        "deadline",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "order_cake": {
+    "1": {
+      "text": "Helo. Saya nak kek hari jadi untuk hari Sabtu.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Hai, saya nak pesan kek hari jadi untuk Sabtu ini.",
+      "features": [
+        "basic_request",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "Hai, saya ingin memesan kek hari jadi untuk hari Sabtu, cukup untuk lebih kurang lapan orang.",
+      "features": [
+        "specifies_time",
+        "precise_detail",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Hai, saya berhasrat untuk menempah sebiji kek hari jadi untuk Sabtu ini, mencukupi untuk kira-kira lapan orang.",
+      "features": [
+        "polite_opener",
+        "specifies_time",
+        "precise_detail",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "spell_name": {
+    "1": {
+      "text": "Miku. M, I, K, U.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Miku: M, I, K, U. Tulis \"Selamat Hari Jadi Miku\", ya.",
+      "features": [
+        "basic_statement",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "Miku: M macam mata, I macam ikan, K macam kucing, U macam ular. Tulis \"Selamat Hari Jadi Miku\", ya.",
+      "features": [
+        "precise_detail",
+        "natural_idiom",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Baik, namanya Miku, dieja M-I-K-U: M macam mata, I macam ikan, K macam kucing, U macam ular. Bolehkah ditulis \"Selamat Hari Jadi Miku\" dalam warna hijau kebiruan, jika boleh?",
+      "features": [
+        "precise_detail",
+        "conditional_softener",
+        "affixed_verbs"
+      ]
+    }
   }
 }

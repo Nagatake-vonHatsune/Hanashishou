@@ -50,6 +50,18 @@
     "Waiter": {
       "name": "Waiter",
       "avatar": "🍽️"
+    },
+    "Agent": {
+      "name": "Car rental desk",
+      "avatar": "🚗"
+    },
+    "Box office": {
+      "name": "Cinema box office",
+      "avatar": "🎬"
+    },
+    "Baker": {
+      "name": "Bakery",
+      "avatar": "🎂"
     }
   },
   "chapters": [
@@ -313,6 +325,56 @@
             },
             {
               "id": "iv2_the_tough_one",
+              "minutes": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-guests-family",
+      "episodes": [
+        {
+          "id": "trio_road_trip",
+          "story": "trio_road_trip",
+          "minutes": 8,
+          "scenes": [
+            {
+              "id": "rt1_the_plan",
+              "minutes": 4
+            },
+            {
+              "id": "rt2_the_rental",
+              "minutes": 4
+            }
+          ]
+        },
+        {
+          "id": "trio_movie_night",
+          "story": "trio_movie_night",
+          "minutes": 8,
+          "scenes": [
+            {
+              "id": "mv1_which_film",
+              "minutes": 4
+            },
+            {
+              "id": "mv2_the_counter",
+              "minutes": 4
+            }
+          ]
+        },
+        {
+          "id": "trio_surprise_party",
+          "story": "trio_surprise_party",
+          "minutes": 8,
+          "scenes": [
+            {
+              "id": "sp1_the_plan",
+              "minutes": 4
+            },
+            {
+              "id": "sp2_the_cake_call",
               "minutes": 4
             }
           ]

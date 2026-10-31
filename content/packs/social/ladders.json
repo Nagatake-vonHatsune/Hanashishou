@@ -1095,5 +1095,254 @@
         "impact_statement"
       ]
     }
+  },
+  "trip_plan": {
+    "1": {
+      "text": "OK. We leave at 7. One music stop, one statue stop. OK?",
+      "features": [
+        "basic_statement",
+        "tag_check"
+      ]
+    },
+    "2": {
+      "text": "OK, so we leave at 7am. We stop once for music and once for a statue. Is that OK?",
+      "features": [
+        "specifies_time",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "So Azula wants an early start, Miku wants music, and Jinx wants a weird statue. How about we leave at 7, stop once for each, and Miku picks the playlist? Everyone happy?",
+      "features": [
+        "full_summary",
+        "possibility_question",
+        "tag_check"
+      ]
+    },
+    "4": {
+      "text": "Right: an early start for Azula, live music for Miku, and one gloriously weird statue for Jinx. Leave at 7 sharp, two stops, and Miku's in charge of the playlist. Does that work for everyone?",
+      "features": [
+        "full_summary",
+        "natural_idiom",
+        "tag_check"
+      ]
+    }
+  },
+  "check_policy": {
+    "1": {
+      "text": "Sorry, what is \"full to full\"? We bring it back full?",
+      "features": [
+        "admits_missing",
+        "checks_guess"
+      ]
+    },
+    "2": {
+      "text": "Sorry, I don't understand \"full to full\". Do we return it with a full tank?",
+      "features": [
+        "admits_missing",
+        "checks_guess"
+      ]
+    },
+    "3": {
+      "text": "Sorry, could you explain \"full to full\"? Does that mean we bring it back with a full tank?",
+      "features": [
+        "polite_opener",
+        "indirect_request",
+        "checks_guess"
+      ]
+    },
+    "4": {
+      "text": "Sorry, just to be clear on \"full to full\": the tank's full now, and we return it full, otherwise there's a charge?",
+      "features": [
+        "check_opener",
+        "full_summary",
+        "checks_guess"
+      ]
+    }
+  },
+  "film_choice": {
+    "1": {
+      "text": "The musical tonight. Next week, the action film. OK?",
+      "features": [
+        "basic_statement",
+        "tag_check"
+      ]
+    },
+    "2": {
+      "text": "Let's see the musical tonight, because it's Miku's turn. Next week, Jinx chooses. Is that OK?",
+      "features": [
+        "gives_reason",
+        "offers_alternative",
+        "asks_back"
+      ]
+    },
+    "3": {
+      "text": "How about the musical tonight, since Miku hasn't picked in ages, then Jinx's film next week and Azula's the week after? What do you think?",
+      "features": [
+        "possibility_question",
+        "gives_reason",
+        "asks_back"
+      ]
+    },
+    "4": {
+      "text": "I'd go for the musical tonight; Miku hasn't had a pick in ages. Then we take turns: Jinx next week, Azula after that. Fair enough?",
+      "features": [
+        "hedge",
+        "gives_reason",
+        "natural_idiom",
+        "asks_back"
+      ]
+    }
+  },
+  "buy_tickets": {
+    "1": {
+      "text": "Four tickets for the musical, please. Seats together.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Four tickets for the musical at 8pm, please. Can we sit together?",
+      "features": [
+        "specifies_time",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Hi, could we get four for the 8pm musical? Ideally four seats together, near the middle.",
+      "features": [
+        "specifies_time",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "Hi, four for the 8 o'clock musical, please. Four together if possible; middle rows would be ideal.",
+      "features": [
+        "specifies_time",
+        "precise_detail",
+        "conditional_softener"
+      ]
+    }
+  },
+  "choose_seats": {
+    "1": {
+      "text": "Row K, please. We want to sit together.",
+      "features": [
+        "basic_request",
+        "gives_reason"
+      ]
+    },
+    "2": {
+      "text": "Row K is fine, thanks. We'd like to sit together.",
+      "features": [
+        "positive_agreement",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "We'll take row K, thanks. Sitting together matters more than the view.",
+      "features": [
+        "positive_agreement",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "Row K would be great, thanks; being together's more important to us than the perfect view.",
+      "features": [
+        "positive_agreement",
+        "appreciation_verb",
+        "gives_reason"
+      ]
+    }
+  },
+  "assign_jobs": {
+    "1": {
+      "text": "Jinx, please do balloons and confetti. Azula, please tell the guests the time. I order the cake.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Jinx, can you do balloons and confetti, but no fireworks inside? Azula, can you message the guests? I'll order the cake today.",
+      "features": [
+        "direct_request",
+        "condition_clause"
+      ]
+    },
+    "3": {
+      "text": "Jinx, could you handle decorations, balloons and confetti, but nothing that explodes indoors? Azula, could you send everyone the timings by Thursday? I'll sort out the cake.",
+      "features": [
+        "indirect_request",
+        "condition_clause",
+        "deadline"
+      ]
+    },
+    "4": {
+      "text": "Jinx, you're in charge of decorations: go wild with balloons and confetti, just nothing that goes bang indoors. Azula, could you get the timings to everyone by Thursday? I'll take care of the cake.",
+      "features": [
+        "natural_idiom",
+        "condition_clause",
+        "deadline"
+      ]
+    }
+  },
+  "order_cake": {
+    "1": {
+      "text": "Hello. I want a birthday cake for Saturday, please.",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Hi, I'd like to order a birthday cake for this Saturday, please.",
+      "features": [
+        "basic_request",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "Hi, I'd like to order a birthday cake for Saturday. Something for about eight people.",
+      "features": [
+        "specifies_time",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "Hi there, I'm hoping to order a birthday cake for this Saturday, enough for about eight people.",
+      "features": [
+        "polite_opener",
+        "specifies_time",
+        "precise_detail"
+      ]
+    }
+  },
+  "spell_name": {
+    "1": {
+      "text": "Miku. M, I, K, U.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "It's Miku: M, I, K, U. \"Happy Birthday Miku\", please.",
+      "features": [
+        "basic_statement",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "It's Miku: M for Mike, I for India, K for Kilo, U for Uniform. \"Happy Birthday Miku\", please.",
+      "features": [
+        "precise_detail",
+        "natural_idiom"
+      ]
+    },
+    "4": {
+      "text": "Sure, it's Miku, spelt M-I-K-U: M for Mike, I for India, K for Kilo, U for Uniform. Could you write \"Happy Birthday Miku\" in teal, if that's possible?",
+      "features": [
+        "precise_detail",
+        "conditional_softener"
+      ]
+    }
   }
 }

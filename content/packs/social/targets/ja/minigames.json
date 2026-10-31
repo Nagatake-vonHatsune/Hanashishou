@@ -181,5 +181,32 @@
       "お金",
       "昨日"
     ]
+  },
+  "rental_thanks_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "ありがとう ございます。 満タン で 返します。",
+    "distractors": [
+      "空っぽ",
+      "日曜日"
+    ]
+  },
+  "cinema_row_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "席 は K列 の 端 だよ。",
+    "distractors": [
+      "F列",
+      "真ん中"
+    ]
+  },
+  "cake_confirm_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "では、 土曜日 の 13時 に 受け取ります。",
+    "distractors": [
+      "日曜日",
+      "15時"
+    ]
   }
 }

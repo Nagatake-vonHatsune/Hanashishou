@@ -181,5 +181,32 @@
       "money",
       "yesterday"
     ]
+  },
+  "rental_thanks_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "Thanks! We'll bring it back full.",
+    "distractors": [
+      "empty",
+      "Sunday"
+    ]
+  },
+  "cinema_row_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "We're in row K, on the side.",
+    "distractors": [
+      "F",
+      "front"
+    ]
+  },
+  "cake_confirm_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "So that's one cake for Saturday at 1pm.",
+    "distractors": [
+      "Sunday",
+      "two"
+    ]
   }
 }

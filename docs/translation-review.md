@@ -1316,6 +1316,43 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `game.restaurant_thanks_front.hint` | Thank you, + it was + verb + adverb. | Thank you, + it was + 動詞 + 副詞. | Thank you, it was + verb + adverb. | Thank you, + it was + kata kerja + adverba. |
 | `game.project_fix_front.hint` | I'll + verb + what + when. | I'll + 動詞 + 何を + いつ. | I'll + verb + what + when. | I'll + kata kerja + apa + bila. |
 | `game.interview_close_front.hint` | Thank you for + your time + today. | Thank you for + your time + today. | Thank you for your time today. | Thank you for + your time + today. |
+| `vocab.in charge of.meaning` | Responsible for. | 〜の担当で、〜を任されて。 | In charge of. | Bertanggungjawab atas. |
+| `vocab.in ages.meaning` | For a very long time. | 長いこと、久しく。 | For a long time. | Sudah lama. |
+| `vocab.fair enough.meaning` | "That's reasonable" (agreeing). | 「もっともだね」「それならいいよ」。 | "That is reasonable." | "Munasabah juga" (bersetuju). |
+| `vocab.just to be clear.meaning` | Used before checking that you understand. | 念のため確認すると。 | To confirm, just in case. | Untuk kepastian. |
+| `vocab.matter.meaning` | To be important. | 重要である、大事である。 | To matter; to be important. | Penting. |
+| `vocab.go wild.meaning` | To do something with lots of energy and freedom. | 思いっきりやる、好きなだけやる。 | To go all out; do as much as you like. | Buat sesuka hati dengan bersemangat. |
+| `vocab.spelt.meaning` | Past form of "spell" (British; US: spelled). | spell（つづる）の過去形（イギリス式。アメリカ式は spelled）。 | Past form of "spell" (British). | Bentuk lampau "spell" (Inggeris British; AS: spelled). |
+| `chapter.special-guests-family.title` | All three | 三人そろって | All three together | Bertiga |
+| `episode.trio_road_trip.title` | Road trip | ドライブ旅行 | Driving trip | Perjalanan kereta |
+| `episode.trio_road_trip.blurb` | Three friends want three different road trips. Sum up and propose one plan, then clear up a rental desk's fuel policy before you drive off. | 三人の友だちが、三つの違う旅をしたがっています。希望をまとめて一つの案を出し、出発前にレンタカーのガソリンのルールを確認しましょう。 | Three friends want three different trips. Sum up their wishes, propose one plan, and before setting off, confirm the rental car's fuel rules. | Tiga kawan mahu tiga perjalanan yang berbeza. Rumuskan dan cadangkan satu pelan, kemudian jelaskan polisi minyak di kaunter kereta sewa sebelum bertolak. |
+| `scene.rt1_the_plan.title` | The plan | 計画 | The plan | Rancangan |
+| `scene.rt2_the_rental.title` | The rental desk | レンタカー店 | The rental car shop | Kaunter kereta sewa |
+| `episode.trio_movie_night.title` | Movie night | 映画の夜 | Movie night | Malam wayang |
+| `episode.trio_movie_night.blurb` | Four friends, three opinions, one film. Choose fairly and give a reason, then get seats together at a busy box office. | 四人の友だち、三つの意見、映画は一本。理由を添えて公平に決め、混んでいるチケット売り場で並びの席を取りましょう。 | Four friends, three opinions, one film. Decide fairly with a reason, then get seats together at a crowded ticket counter. | Empat kawan, tiga pendapat, satu filem. Pilih dengan adil dan beri sebab, kemudian dapatkan tempat duduk bersebelahan di kaunter yang sibuk. |
+| `scene.mv1_which_film.title` | Which film? | どの映画？ | Which film? | Filem mana? |
+| `scene.mv2_the_counter.title` | At the counter | チケット売り場で | At the ticket counter | Di kaunter |
+| `episode.trio_surprise_party.title` | The surprise party | サプライズパーティー | Surprise party | Parti kejutan |
+| `episode.trio_surprise_party.blurb` | Plan a surprise party with two very different helpers, then order the cake by phone and spell the name so it comes out right. | まったく違うタイプの二人と、サプライズパーティーを計画します。それから電話でケーキを注文し、名前を間違えられないように伝えましょう。 | Plan a surprise party with two completely different people. Then order the cake by phone and convey the name so it is not mistaken. | Rancang parti kejutan dengan dua pembantu yang sangat berbeza, kemudian pesan kek melalui telefon dan eja nama itu supaya ditulis dengan betul. |
+| `scene.sp1_the_plan.title` | Who does what | 役割分担 | Dividing roles | Siapa buat apa |
+| `scene.sp2_the_cake_call.title` | The cake call | ケーキの電話 | The cake phone call | Panggilan kek |
+| `explain.rental_terms` | "Full to full" means the tank is full when you collect the car and must be full when you return it, or you pay for fuel (often at a high price). Return times are strict, with late fees. | 「満タン返し」は、借りるときにガソリンが満タンで、返すときも満タンにして返すというルールです。そうでないとガソリン代（割高なことが多い）を払います。返却時間も厳しく、遅れると延滞料がかかります。 | "Return with a full tank" is the rule that petrol is full when you borrow and you return it full. Otherwise you pay for petrol (often more expensive). Return times are strict too, and lateness costs a late fee. | "Penuh ke penuh" bermaksud tangki penuh semasa anda ambil kereta dan mesti penuh semasa dipulangkan, atau anda bayar minyak (selalunya lebih mahal). Masa pulang ketat, dengan denda lewat. |
+| `explain.check_unclear` | Saying "no questions" when you don't understand can cost you money later. Say which part you don't understand and offer your guess: it's quick, and staff are used to it. | わからないのに「質問はありません」と言うと、あとでお金がかかることがあります。どこがわからないかを言い、自分の理解を確かめましょう。すぐ済みますし、店の人も慣れています。 | Saying "no questions" when you do not understand can cost money later. Say where you do not understand and check your understanding. It is quick, and staff are used to it. | Berkata "tiada soalan" walaupun tidak faham boleh menyebabkan kos kemudian. Sebut bahagian yang anda tidak faham dan beri tekaan anda: cepat, dan kakitangan sudah biasa. |
+| `explain.cinema_seats` | Cinemas show seats by row (letter) and number. When your first choice isn't available, say what matters most to you (sitting together, the view) and choose. | 映画館の席は、列（アルファベット）と番号で表されます。希望の席がないときは、何がいちばん大事か（並んで座る、見やすさ）を言って選びましょう。 | Cinema seats are shown by row (letter) and number. If your preferred seat is not available, say what matters most (sitting together, the view) and choose. | Pawagam menunjukkan tempat duduk mengikut barisan (huruf) dan nombor. Jika pilihan pertama tiada, sebut apa yang paling penting (duduk bersama, pemandangan) dan pilih. |
+| `explain.clear_tasks` | "Everyone does something" isn't a plan. Give each person one clear job, any limits (no fireworks indoors!), and a deadline. | 「みんなで何かする」は計画ではありません。一人ひとりにはっきりした役割と、守ること（室内で花火はなし！）と、締め切りを伝えましょう。 | "Everyone does something" is not a plan. Give each person a clear role, the rules to keep (no fireworks indoors!), and a deadline. | "Semua orang buat sesuatu" bukan rancangan. Beri setiap orang satu tugas yang jelas, hadnya (tiada bunga api dalam bilik!), dan tarikh akhir. |
+| `explain.cake_order` | Bakeries usually need the day, the size (how many people), and the message on the cake. Names are easy to mishear on the phone, so expect to spell them. | ケーキ屋では、日にち、大きさ（何人分か）、ケーキに書くメッセージが必要です。電話では名前を聞き間違えやすいので、字を伝える準備をしておきましょう。 | At a cake shop you need the date, size (for how many people), and the message on the cake. On the phone names are easily misheard, so be ready to explain how they are written. | Kedai kek biasanya perlukan hari, saiz (untuk berapa orang), dan mesej di atas kek. Nama mudah tersalah dengar melalui telefon, jadi bersedialah untuk mengejanya. |
+| `explain.spell_names` | Shouting a name louder doesn't help. Spell it letter by letter, and use a word for each letter (M for Mike). In Japanese, say the script and a word for each sound (ミカンのミ). | 名前を大声で言っても伝わりません。一字ずつ伝え、それぞれにわかりやすい言葉を添えましょう（ミカンのミ、クリのク）。英語ではアルファベットを一文字ずつ言い、単語を添えます（M for Mike）。 | Saying a name loudly does not get it across. Convey it one character at a time with an easy word for each (mi as in mikan, ku as in kuri). In English, say letters one by one with a word (M for Mike). | Menjerit nama dengan lebih kuat tidak membantu. Eja huruf demi huruf, dan guna perkataan untuk setiap huruf (M macam mata). Dalam bahasa Jepun, sebut jenis tulisan dan perkataan untuk setiap bunyi (ミカンのミ). |
+| `note.fuel` | Fuel policy | ガソリン | Petrol | Polisi minyak |
+| `note.fuel.why` | How the tank must be when you return the car. | 車を返すときのガソリンの状態です。 | The state of the petrol when returning the car. | Keadaan tangki semasa memulangkan kereta. |
+| `note.return` | Return by | 返却 | Return | Pulangkan sebelum |
+| `note.return.why` | Late returns cost extra. | 返却が遅れると追加料金がかかります。 | Late return costs extra. | Lewat pulangkan dikenakan caj tambahan. |
+| `note.row` | Row | 列 | Row | Barisan |
+| `note.row.why` | Where your seats are. | 席の場所です。 | Where your seats are. | Tempat duduk anda. |
+| `note.pickup` | Cake pickup | ケーキの受け取り | Cake pickup | Ambil kek |
+| `note.pickup.why` | When the cake is ready. It must come before the party. | ケーキができる時間です。パーティーより前でないといけません。 | The time the cake is ready. It must be before the party. | Bila kek siap. Mesti sebelum parti. |
+| `game.rental_thanks_front.hint` | Thanks! + We'll + verb + it + back + adjective. | Thanks! + We'll + 動詞 + it back + 形容詞. | Thanks! We'll + verb + it back + adjective. | Thanks! + We'll + kata kerja + it back + kata sifat. |
+| `game.cinema_row_front.hint` | We're in + row + letter, + where. | We're in + row + 文字, + 場所. | We're in row + letter, + where. | We're in + row + huruf, + tempat. |
+| `game.cake_confirm_front.hint` | So that's + what + for + day + at + time. | So that's + 何 + for + 曜日 + at + 時間. | So that's + what + for + day + at + time. | So that's + apa + for + hari + at + masa. |
 
 ## tutorial
 
@@ -2034,7 +2071,7 @@ Model sentences by band (Japanese):
 
 ## ja: social
 
-Stories: `content/packs/social/targets/ja/story/azula_group_project.ink`, `content/packs/social/targets/ja/story/azula_interview.ink`, `content/packs/social/targets/ja/story/azula_restaurant.ink`, `content/packs/social/targets/ja/story/azula_speech.ink`, `content/packs/social/targets/ja/story/family_dinner.ink`, `content/packs/social/targets/ja/story/jinx_bike_shop.ink`, `content/packs/social/targets/ja/story/jinx_board_game.ink`, `content/packs/social/targets/ja/story/jinx_fireworks.ink`, `content/packs/social/targets/ja/story/jinx_library.ink`, `content/packs/social/targets/ja/story/miku_encore.ink`, `content/packs/social/targets/ja/story/miku_karaoke.ink`, `content/packs/social/targets/ja/story/miku_market.ink`, `content/packs/social/targets/ja/story/miku_sore_throat.ink`, `content/packs/social/targets/ja/story/monday_catchup.ink`, `content/packs/social/targets/ja/story/weekend_plans.ink`
+Stories: `content/packs/social/targets/ja/story/azula_group_project.ink`, `content/packs/social/targets/ja/story/azula_interview.ink`, `content/packs/social/targets/ja/story/azula_restaurant.ink`, `content/packs/social/targets/ja/story/azula_speech.ink`, `content/packs/social/targets/ja/story/family_dinner.ink`, `content/packs/social/targets/ja/story/jinx_bike_shop.ink`, `content/packs/social/targets/ja/story/jinx_board_game.ink`, `content/packs/social/targets/ja/story/jinx_fireworks.ink`, `content/packs/social/targets/ja/story/jinx_library.ink`, `content/packs/social/targets/ja/story/miku_encore.ink`, `content/packs/social/targets/ja/story/miku_karaoke.ink`, `content/packs/social/targets/ja/story/miku_market.ink`, `content/packs/social/targets/ja/story/miku_sore_throat.ink`, `content/packs/social/targets/ja/story/monday_catchup.ink`, `content/packs/social/targets/ja/story/trio_movie_night.ink`, `content/packs/social/targets/ja/story/trio_road_trip.ink`, `content/packs/social/targets/ja/story/trio_surprise_party.ink`, `content/packs/social/targets/ja/story/weekend_plans.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -2274,6 +2311,43 @@ Stories: `content/packs/social/targets/ja/story/azula_group_project.ink`, `conte
 | `game.restaurant_thanks_front.hint` | ありがとうございます + 〜が完璧です (... is perfect) | ありがとうございます + 〜が完璧です (... sempurna) |
 | `game.project_fix_front.hint` | When + what + を + 直します (I'll fix ...) | Bila + apa + を + 直します (saya akan betulkan ...) |
 | `game.interview_close_front.hint` | 本日は + お時間をいただき、+ ありがとうございました (thank you for your time today) | 本日は + お時間をいただき、+ ありがとうございました (terima kasih atas masa anda) |
+| `vocab.整理する.meaning` | To sort out, to organise (ideas). | Menyusun; merumuskan. |
+| `vocab.満タン.meaning` | A full tank (of fuel). | Tangki penuh. |
+| `vocab.返却.meaning` | Return (of something borrowed). | Pemulangan. |
+| `vocab.一票.meaning` | One vote ("I vote for..."). | Satu undi. |
+| `vocab.見やすさ.meaning` | How easy something is to see; the view. | Kemudahan untuk melihat; pemandangan. |
+| `vocab.手配.meaning` | Arrangement, organising (tickets, cars, cakes). | Urusan; pengaturan. |
+| `vocab.思いっきり.meaning` | As much as you like; with all your energy. | Sepuas hati; habis-habisan. |
+| `chapter.special-guests-family.title` | All three | Bertiga |
+| `episode.trio_road_trip.title` | Road trip | Perjalanan kereta |
+| `episode.trio_road_trip.blurb` | Three friends want three different road trips. Sum up and propose one plan, then clear up a rental desk's fuel policy before you drive off. | Tiga kawan mahu tiga perjalanan yang berbeza. Rumuskan dan cadangkan satu pelan, kemudian jelaskan polisi minyak di kaunter kereta sewa sebelum bertolak. |
+| `scene.rt1_the_plan.title` | The plan | Rancangan |
+| `scene.rt2_the_rental.title` | The rental desk | Kaunter kereta sewa |
+| `episode.trio_movie_night.title` | Movie night | Malam wayang |
+| `episode.trio_movie_night.blurb` | Four friends, three opinions, one film. Choose fairly and give a reason, then get seats together at a busy box office. | Empat kawan, tiga pendapat, satu filem. Pilih dengan adil dan beri sebab, kemudian dapatkan tempat duduk bersebelahan di kaunter yang sibuk. |
+| `scene.mv1_which_film.title` | Which film? | Filem mana? |
+| `scene.mv2_the_counter.title` | At the counter | Di kaunter |
+| `episode.trio_surprise_party.title` | The surprise party | Parti kejutan |
+| `episode.trio_surprise_party.blurb` | Plan a surprise party with two very different helpers, then order the cake by phone and spell the name so it comes out right. | Rancang parti kejutan dengan dua pembantu yang sangat berbeza, kemudian pesan kek melalui telefon dan eja nama itu supaya ditulis dengan betul. |
+| `scene.sp1_the_plan.title` | Who does what | Siapa buat apa |
+| `scene.sp2_the_cake_call.title` | The cake call | Panggilan kek |
+| `explain.rental_terms` | "Full to full" means the tank is full when you collect the car and must be full when you return it, or you pay for fuel (often at a high price). Return times are strict, with late fees. | "Penuh ke penuh" bermaksud tangki penuh semasa anda ambil kereta dan mesti penuh semasa dipulangkan, atau anda bayar minyak (selalunya lebih mahal). Masa pulang ketat, dengan denda lewat. |
+| `explain.check_unclear` | Saying "no questions" when you don't understand can cost you money later. Say which part you don't understand and offer your guess: it's quick, and staff are used to it. | Berkata "tiada soalan" walaupun tidak faham boleh menyebabkan kos kemudian. Sebut bahagian yang anda tidak faham dan beri tekaan anda: cepat, dan kakitangan sudah biasa. |
+| `explain.cinema_seats` | Cinemas show seats by row (letter) and number. When your first choice isn't available, say what matters most to you (sitting together, the view) and choose. | Pawagam menunjukkan tempat duduk mengikut barisan (huruf) dan nombor. Jika pilihan pertama tiada, sebut apa yang paling penting (duduk bersama, pemandangan) dan pilih. |
+| `explain.clear_tasks` | "Everyone does something" isn't a plan. Give each person one clear job, any limits (no fireworks indoors!), and a deadline. | "Semua orang buat sesuatu" bukan rancangan. Beri setiap orang satu tugas yang jelas, hadnya (tiada bunga api dalam bilik!), dan tarikh akhir. |
+| `explain.cake_order` | Bakeries usually need the day, the size (how many people), and the message on the cake. Names are easy to mishear on the phone, so expect to spell them. | Kedai kek biasanya perlukan hari, saiz (untuk berapa orang), dan mesej di atas kek. Nama mudah tersalah dengar melalui telefon, jadi bersedialah untuk mengejanya. |
+| `explain.spell_names` | Shouting a name louder doesn't help. Spell it letter by letter, and use a word for each letter (M for Mike). In Japanese, say the script and a word for each sound (ミカンのミ). | Menjerit nama dengan lebih kuat tidak membantu. Eja huruf demi huruf, dan guna perkataan untuk setiap huruf (M macam mata). Dalam bahasa Jepun, sebut jenis tulisan dan perkataan untuk setiap bunyi (ミカンのミ). |
+| `note.fuel` | Fuel policy | Polisi minyak |
+| `note.fuel.why` | How the tank must be when you return the car. | Keadaan tangki semasa memulangkan kereta. |
+| `note.return` | Return by | Pulangkan sebelum |
+| `note.return.why` | Late returns cost extra. | Lewat pulangkan dikenakan caj tambahan. |
+| `note.row` | Row | Barisan |
+| `note.row.why` | Where your seats are. | Tempat duduk anda. |
+| `note.pickup` | Cake pickup | Ambil kek |
+| `note.pickup.why` | When the cake is ready. It must come before the party. | Bila kek siap. Mesti sebelum parti. |
+| `game.rental_thanks_front.hint` | ありがとうございます + 〜で返します (we'll return it ...) | ありがとうございます + 〜で返します (kami pulangkan ...) |
+| `game.cinema_row_front.hint` | 席は + 列 + の + 場所 + だよ (casual: our seats are ...) | 席は + 列 + の + 場所 + だよ (tempat duduk kita ...) |
+| `game.cake_confirm_front.hint` | では + 曜日 + の + 時間 + に + 受け取ります (we'll pick it up ...) | では + 曜日 + の + 時間 + に + 受け取ります (kami ambil ...) |
 
 Model sentences by band (Japanese):
 
@@ -2315,6 +2389,14 @@ Model sentences by band (Japanese):
 | `ask_specifics` | わかりました。どこを直しますか。一つ教えてください。 | わかりました、直したいです。どこが弱いんですか。文ですか、写真ですか。 | たしかにそうかも。どのスライドがいちばん弱いか、理由と一緒に教えてくれる？そうすれば、ちゃんと直せるから。 | なるほど、金曜日に言われるより今のほうがありがたいよ。特に弱いスライドと、足りないところを具体的に教えてもらえる？的外れな直し方をしたくないから。 |
 | `about_me` | 今、営業の仕事をしています。前は店で働いていました。これからチームリーダーになりたいです。 | 今は営業をしています。その前は3年間、お店で働いていました。これからはチームをまとめる仕事がしたいです。 | 現在は営業で、主に中小企業のお客様を担当しています。その前の3年間は小売業で働き、お客様の気持ちを読む力がつきました。今後はチームを率いる立場に挑戦したいと考えています。 | 現在は営業職として、中小企業のお客様を担当しております。以前は3年間小売業に携わり、相手の要望をすばやくつかむ力を身につけました。今後はチームを率いる立場でさらに貢献したいと考え、御社を志望いたしました。 |
 | `weakness` | ときどき、一人で仕事をしすぎます。今は早めにチームに相談しています。 | 何でも自分でやろうとしてしまうところです。今は、早めに助けを求めるようにしています。 | 仕事を一人で抱え込みがちなところです。最近はプロジェクトの早い段階で仕事を分担するようにしていて、締め切り前にあせることが減りました。 | 何でも自分で抱え込んでしまう傾向があります。改善のため、早い段階で業務を割り振り、こまめにチームと共有するよう心がけており、締め切り管理に大きな効果が出ております。 |
+| `trip_plan` | じゃあ、7時に出ましょう。音楽で1回、大仏で1回止まりましょう。いいですか。 | じゃあ、朝7時に出発して、音楽のところで1回、大仏で1回止まるのはどうですか。 | アズーラは早く出たい、ミクは音楽、ジンクスは変な像だよね。7時に出て、それぞれ1回ずつ寄って、音楽はミクが選ぶのはどう？みんな、それでいい？ | 整理すると、アズーラは早めの出発、ミクはライブ、ジンクスは最高に変な像。7時ちょうどに出て、寄り道は2回、BGMはミクに任せる。これでみんな納得？ |
+| `check_policy` | すみません、「満タン返し」は何ですか。いっぱいにして返しますか。 | すみません、「満タン返し」がよくわからないんですが、ガソリンをいっぱいにして返すということですか。 | すみません、「満タン返し」について教えていただけますか。ガソリンを満タンにしてから返す、という意味でしょうか。 | 念のため確認させてください。「満タン返し」というのは、今満タンなので、満タンにして返却し、そうでない場合は料金がかかる、ということでしょうか。 |
+| `film_choice` | 今日はミュージカルを見ましょう。来週はアクションです。いいですか。 | 今日はミクの番だから、ミュージカルにしませんか。来週はジンクスが選んで。どうですか。 | 今日はミュージカルはどう？ミク、ずっと選んでなかったし。来週はジンクス、その次はアズーラの番。どう思う？ | 私はミュージカルに一票かな。ミクは久しく選んでないし。そのあとは順番で、来週ジンクス、再来週アズーラ。それでどう？ |
+| `buy_tickets` | ミュージカルを4枚ください。隣の席がいいです。 | 20時のミュージカルを4枚お願いします。並んで座れますか。 | 20時のミュージカルを4枚お願いできますか。できれば4人並びで、真ん中あたりがいいんですが。 | 20時からのミュージカルを4名分お願いします。可能でしたら4席並びで、中央付近ですと助かります。 |
+| `choose_seats` | K列をお願いします。一緒に座りたいです。 | K列でいいです。みんなで並んで座りたいので。 | K列でお願いします。見やすさより、並んで座れるほうが大事なので。 | では、K列でお願いいたします。私たちにとっては、眺めより一緒に座れることのほうが大切ですので。 |
+| `assign_jobs` | ジンクスは風船と紙吹雪をお願いします。アズーラはゲストに時間を伝えてください。私はケーキを頼みます。 | ジンクスは風船と紙吹雪をやってくれる？でも、部屋の中で花火はなしね。アズーラはゲストに連絡してくれる？ケーキは私が今日頼んでおくよ。 | ジンクスは飾りつけをお願い。風船と紙吹雪はOK、でも室内で爆発するものはなしで。アズーラは木曜日までにみんなに時間を送ってくれる？ケーキは私が手配するね。 | ジンクスは飾りつけ担当。風船も紙吹雪も思いっきりどうぞ、ただし室内で音が出るものは禁止。アズーラは木曜日までに全員にタイムテーブルを送ってもらえる？ケーキは私が責任を持って手配するよ。 |
+| `order_cake` | もしもし。土曜日に誕生日のケーキがほしいです。 | もしもし、今週の土曜日に誕生日ケーキを注文したいんですが。 | もしもし、土曜日に誕生日ケーキをお願いしたいんですが。8人ぐらいで食べられる大きさでお願いします。 | お世話になります。今週土曜日に、8名ほどで召し上がれる誕生日ケーキを予約させていただきたいのですが。 |
+| `spell_name` | ミクです。カタカナで、ミ、ク。 | ミクです。カタカナで「ミ」と「ク」です。「ミクちゃん、おめでとう」でお願いします。 | カタカナでミクです。ミカンのミに、クリのクです。プレートは「ミクちゃん、お誕生日おめでとう」でお願いします。 | カタカナで「ミク」です。ミカンのミに、クリのクでございます。プレートには「ミクちゃん、お誕生日おめでとう」と、できればティール色で入れていただけますか。 |
 
 ## ja: tutorial
 
@@ -3033,7 +3115,7 @@ Model sentences by band (Malay):
 
 ## ms: social
 
-Stories: `content/packs/social/targets/ms/story/azula_group_project.ink`, `content/packs/social/targets/ms/story/azula_interview.ink`, `content/packs/social/targets/ms/story/azula_restaurant.ink`, `content/packs/social/targets/ms/story/azula_speech.ink`, `content/packs/social/targets/ms/story/family_dinner.ink`, `content/packs/social/targets/ms/story/jinx_bike_shop.ink`, `content/packs/social/targets/ms/story/jinx_board_game.ink`, `content/packs/social/targets/ms/story/jinx_fireworks.ink`, `content/packs/social/targets/ms/story/jinx_library.ink`, `content/packs/social/targets/ms/story/miku_encore.ink`, `content/packs/social/targets/ms/story/miku_karaoke.ink`, `content/packs/social/targets/ms/story/miku_market.ink`, `content/packs/social/targets/ms/story/miku_sore_throat.ink`, `content/packs/social/targets/ms/story/monday_catchup.ink`, `content/packs/social/targets/ms/story/weekend_plans.ink`
+Stories: `content/packs/social/targets/ms/story/azula_group_project.ink`, `content/packs/social/targets/ms/story/azula_interview.ink`, `content/packs/social/targets/ms/story/azula_restaurant.ink`, `content/packs/social/targets/ms/story/azula_speech.ink`, `content/packs/social/targets/ms/story/family_dinner.ink`, `content/packs/social/targets/ms/story/jinx_bike_shop.ink`, `content/packs/social/targets/ms/story/jinx_board_game.ink`, `content/packs/social/targets/ms/story/jinx_fireworks.ink`, `content/packs/social/targets/ms/story/jinx_library.ink`, `content/packs/social/targets/ms/story/miku_encore.ink`, `content/packs/social/targets/ms/story/miku_karaoke.ink`, `content/packs/social/targets/ms/story/miku_market.ink`, `content/packs/social/targets/ms/story/miku_sore_throat.ink`, `content/packs/social/targets/ms/story/monday_catchup.ink`, `content/packs/social/targets/ms/story/trio_movie_night.ink`, `content/packs/social/targets/ms/story/trio_road_trip.ink`, `content/packs/social/targets/ms/story/trio_surprise_party.ink`, `content/packs/social/targets/ms/story/weekend_plans.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -3271,6 +3353,43 @@ Stories: `content/packs/social/targets/ms/story/azula_group_project.ink`, `conte
 | `game.restaurant_thanks_front.hint` | Terima kasih, + ...nya sempurna (it was perfect) | Terima kasih, + 〜nya sempurna（完璧でした） | Thank you, ... was perfect. |
 | `game.project_fix_front.hint` | Saya + betulkan + what + when (I'll fix ...) | Saya + betulkan + 何を + いつ（直します） | Saya + betulkan + what + when. |
 | `game.interview_close_front.hint` | Terima kasih atas + masa anda + hari ini. | Terima kasih atas + masa anda + hari ini（本日はお時間をありがとうございました） | Thank you for your time today. |
+| `vocab.bertanggungjawab.meaning` | To be responsible (for). | 責任を持つ、担当する。 | To be responsible. |
+| `vocab.dikenakan caj.meaning` | To be charged (a fee). | 料金がかかる、請求される。 | To be charged a fee. |
+| `vocab.bergilir.meaning` | To take turns. | 交代でする、順番にする。 | To take turns. |
+| `vocab.bermakna.meaning` | Meaningful; important (to someone). | 意味のある、大切な。 | Meaningful. |
+| `vocab.edarkan.meaning` | To distribute, to send out (root + -kan). | 配る、配布する。 | To distribute. |
+| `vocab.berhasrat.meaning` | To intend, to wish to (formal). | 〜したいと思う（改まった言い方）。 | To intend (formal). |
+| `vocab.dieja.meaning` | Spelt (passive of "eja"). | つづられる、〜とつづる。 | Spelled. |
+| `chapter.special-guests-family.title` | All three | 三人そろって | All three together |
+| `episode.trio_road_trip.title` | Road trip | ドライブ旅行 | Driving trip |
+| `episode.trio_road_trip.blurb` | Three friends want three different road trips. Sum up and propose one plan, then clear up a rental desk's fuel policy before you drive off. | 三人の友だちが、三つの違う旅をしたがっています。希望をまとめて一つの案を出し、出発前にレンタカーのガソリンのルールを確認しましょう。 | Three friends want three different trips. Sum up their wishes, propose one plan, and before setting off, confirm the rental car's fuel rules. |
+| `scene.rt1_the_plan.title` | The plan | 計画 | The plan |
+| `scene.rt2_the_rental.title` | The rental desk | レンタカー店 | The rental car shop |
+| `episode.trio_movie_night.title` | Movie night | 映画の夜 | Movie night |
+| `episode.trio_movie_night.blurb` | Four friends, three opinions, one film. Choose fairly and give a reason, then get seats together at a busy box office. | 四人の友だち、三つの意見、映画は一本。理由を添えて公平に決め、混んでいるチケット売り場で並びの席を取りましょう。 | Four friends, three opinions, one film. Decide fairly with a reason, then get seats together at a crowded ticket counter. |
+| `scene.mv1_which_film.title` | Which film? | どの映画？ | Which film? |
+| `scene.mv2_the_counter.title` | At the counter | チケット売り場で | At the ticket counter |
+| `episode.trio_surprise_party.title` | The surprise party | サプライズパーティー | Surprise party |
+| `episode.trio_surprise_party.blurb` | Plan a surprise party with two very different helpers, then order the cake by phone and spell the name so it comes out right. | まったく違うタイプの二人と、サプライズパーティーを計画します。それから電話でケーキを注文し、名前を間違えられないように伝えましょう。 | Plan a surprise party with two completely different people. Then order the cake by phone and convey the name so it is not mistaken. |
+| `scene.sp1_the_plan.title` | Who does what | 役割分担 | Dividing roles |
+| `scene.sp2_the_cake_call.title` | The cake call | ケーキの電話 | The cake phone call |
+| `explain.rental_terms` | "Full to full" means the tank is full when you collect the car and must be full when you return it, or you pay for fuel (often at a high price). Return times are strict, with late fees. | 「満タン返し」は、借りるときにガソリンが満タンで、返すときも満タンにして返すというルールです。そうでないとガソリン代（割高なことが多い）を払います。返却時間も厳しく、遅れると延滞料がかかります。 | "Return with a full tank" is the rule that petrol is full when you borrow and you return it full. Otherwise you pay for petrol (often more expensive). Return times are strict too, and lateness costs a late fee. |
+| `explain.check_unclear` | Saying "no questions" when you don't understand can cost you money later. Say which part you don't understand and offer your guess: it's quick, and staff are used to it. | わからないのに「質問はありません」と言うと、あとでお金がかかることがあります。どこがわからないかを言い、自分の理解を確かめましょう。すぐ済みますし、店の人も慣れています。 | Saying "no questions" when you do not understand can cost money later. Say where you do not understand and check your understanding. It is quick, and staff are used to it. |
+| `explain.cinema_seats` | Cinemas show seats by row (letter) and number. When your first choice isn't available, say what matters most to you (sitting together, the view) and choose. | 映画館の席は、列（アルファベット）と番号で表されます。希望の席がないときは、何がいちばん大事か（並んで座る、見やすさ）を言って選びましょう。 | Cinema seats are shown by row (letter) and number. If your preferred seat is not available, say what matters most (sitting together, the view) and choose. |
+| `explain.clear_tasks` | "Everyone does something" isn't a plan. Give each person one clear job, any limits (no fireworks indoors!), and a deadline. | 「みんなで何かする」は計画ではありません。一人ひとりにはっきりした役割と、守ること（室内で花火はなし！）と、締め切りを伝えましょう。 | "Everyone does something" is not a plan. Give each person a clear role, the rules to keep (no fireworks indoors!), and a deadline. |
+| `explain.cake_order` | Bakeries usually need the day, the size (how many people), and the message on the cake. Names are easy to mishear on the phone, so expect to spell them. | ケーキ屋では、日にち、大きさ（何人分か）、ケーキに書くメッセージが必要です。電話では名前を聞き間違えやすいので、字を伝える準備をしておきましょう。 | At a cake shop you need the date, size (for how many people), and the message on the cake. On the phone names are easily misheard, so be ready to explain how they are written. |
+| `explain.spell_names` | Shouting a name louder doesn't help. Spell it letter by letter, and use a word for each letter (M for Mike). In Japanese, say the script and a word for each sound (ミカンのミ). | 名前を大声で言っても伝わりません。一字ずつ伝え、それぞれにわかりやすい言葉を添えましょう（ミカンのミ、クリのク）。英語ではアルファベットを一文字ずつ言い、単語を添えます（M for Mike）。 | Saying a name loudly does not get it across. Convey it one character at a time with an easy word for each (mi as in mikan, ku as in kuri). In English, say letters one by one with a word (M for Mike). |
+| `note.fuel` | Fuel policy | ガソリン | Petrol |
+| `note.fuel.why` | How the tank must be when you return the car. | 車を返すときのガソリンの状態です。 | The state of the petrol when returning the car. |
+| `note.return` | Return by | 返却 | Return |
+| `note.return.why` | Late returns cost extra. | 返却が遅れると追加料金がかかります。 | Late return costs extra. |
+| `note.row` | Row | 列 | Row |
+| `note.row.why` | Where your seats are. | 席の場所です。 | Where your seats are. |
+| `note.pickup` | Cake pickup | ケーキの受け取り | Cake pickup |
+| `note.pickup.why` | When the cake is ready. It must come before the party. | ケーキができる時間です。パーティーより前でないといけません。 | The time the cake is ready. It must be before the party. |
+| `game.rental_thanks_front.hint` | Terima kasih! + Kami pulangkan + dengan + ... (we'll return it ...) | Terima kasih! + Kami pulangkan + dengan + …（〜で返します） | Thanks! We will return it with ... |
+| `game.cinema_row_front.hint` | Kita di + barisan + huruf, + di mana. | Kita di + barisan + 文字, + 場所（〜列の〜だよ） | We are in row + letter, + where. |
+| `game.cake_confirm_front.hint` | Jadi, + apa + untuk + hari + pukul + masa. | Jadi, + 何 + untuk + 曜日 + pukul + 時間（では〜曜日〜時に） | So, + what + for + day + at + time. |
 
 Model sentences by band (Malay):
 
@@ -3312,6 +3431,14 @@ Model sentences by band (Malay):
 | `ask_specifics` | Okey. Saya tukar apa? Tolong cakap satu benda. | Okey, saya nak betulkan. Bahagian mana yang lemah? Ayat atau gambar? | Betul juga. Boleh awak beritahu slaid mana yang paling lemah, dan kenapa? Barulah saya boleh betulkan perkara yang betul. | Adil juga, lebih baik saya dengar sekarang daripada hari Jumaat. Boleh tunjukkan slaid yang paling lemah dan apa yang kurang? Dengan itu, saya tidak membuang masa membetulkan perkara yang salah. |
 | `about_me` | Sekarang saya kerja dalam jualan. Dulu saya kerja di kedai. Nanti saya nak jadi ketua pasukan. | Sekarang saya kerja dalam jualan. Sebelum itu, saya kerja di kedai selama tiga tahun. Lepas ini, saya nak ketuai satu pasukan. | Buat masa ini saya dalam bidang jualan, kebanyakannya dengan pelanggan perniagaan kecil. Sebelum itu, tiga tahun dalam peruncitan mengajar saya memahami pelanggan. Kini saya bersedia untuk mengetuai pasukan. | Kini saya bertugas dalam jualan, menguruskan pelanggan perniagaan kecil. Sebelum itu, tiga tahun dalam peruncitan melatih saya membaca keperluan orang dengan cepat. Sekarang saya ingin melangkah setapak lagi dan mengetuai pasukan, dan itulah yang menarik saya kepada jawatan ini. |
 | `weakness` | Kadang-kadang saya buat terlalu banyak kerja seorang diri. Sekarang saya minta tolong pasukan lebih awal. | Kadang-kadang saya cuba buat semua sendiri. Sekarang saya cuba minta tolong lebih awal. | Saya cenderung memikul terlalu banyak tugas sendiri. Saya mula membahagikan tugas lebih awal dalam projek, dan tarikh akhir kini kurang menekan. | Saya mempunyai tabiat memikul terlalu banyak tugas sendiri. Saya memperbaikinya dengan mengagihkan kerja lebih awal dan berhubung dengan pasukan secara berkala, dan kesannya amat ketara pada pengurusan tarikh akhir. |
+| `trip_plan` | Okey. Kita pergi pukul 7. Satu kali singgah muzik, satu kali patung. Okey? | Okey, jadi kita pergi pukul 7 pagi. Kita singgah sekali untuk muzik dan sekali untuk patung. Boleh? | Jadi Azula mahu bertolak awal, Miku mahu muzik, dan Jinx mahu patung pelik. Apa kata kita bertolak pukul 7, singgah sekali untuk setiap seorang, dan Miku pilih lagu? Semua setuju? | Baik: bertolak awal untuk Azula, muzik secara langsung untuk Miku, dan satu patung yang sangat pelik untuk Jinx. Bertolak pukul 7 tepat, dua kali singgah, dan Miku bertanggungjawab atas senarai lagu. Semua setuju? |
+| `check_policy` | Maaf, apa itu "penuh ke penuh"? Kami pulang dengan tangki penuh? | Maaf, saya tak faham "penuh ke penuh". Kami kena pulangkan dengan tangki penuh? | Maaf, boleh terangkan "penuh ke penuh"? Maksudnya kami pulangkan kereta dengan tangki penuh? | Maaf, untuk kepastian tentang "penuh ke penuh": tangki penuh sekarang, kami pulangkan dalam keadaan penuh, dan jika tidak, akan dikenakan caj? |
+| `film_choice` | Malam ini muzikal. Minggu depan, filem aksi. Okey? | Jom tengok muzikal malam ini, sebab giliran Miku. Minggu depan, Jinx pilih. Okey? | Apa kata kita tengok muzikal malam ini, sebab Miku sudah lama tak pilih, kemudian filem Jinx minggu depan dan filem Azula minggu selepasnya? Macam mana? | Saya undi muzikal malam ini; Miku sudah lama tidak memilih. Selepas itu kita bergilir: Jinx minggu depan, Azula selepasnya. Adil, bukan? |
+| `buy_tickets` | Empat tiket muzikal. Tempat duduk sebelah-sebelah. | Empat tiket muzikal pukul 8 malam. Boleh kami duduk sebelah-sebelah? | Hai, boleh kami dapatkan empat tiket muzikal pukul 8? Sebaik-baiknya empat tempat duduk bersebelahan, di tengah. | Hai, empat tiket untuk muzikal pukul 8, ya. Empat bersebelahan jika boleh; barisan tengah paling sesuai. |
+| `choose_seats` | Barisan K, tolong. Kami nak duduk sama-sama. | Barisan K pun okey, terima kasih. Kami nak duduk sama-sama. | Kami ambil barisan K, terima kasih. Duduk bersama lebih penting daripada pemandangan. | Barisan K sudah sangat baik, terima kasih; dapat duduk bersama lebih bermakna bagi kami berbanding pemandangan yang sempurna. |
+| `assign_jobs` | Jinx, tolong buat belon dan konfeti. Azula, tolong cakap masanya kepada tetamu. Saya pesan kek. | Jinx, boleh buat belon dan konfeti, tapi tak ada bunga api dalam bilik? Azula, boleh hantar mesej kepada tetamu? Saya pesan kek hari ini. | Jinx, boleh uruskan hiasan, belon dan konfeti, tetapi tiada apa-apa yang meletup dalam bilik? Azula, boleh hantar jadual kepada semua sebelum Khamis? Saya uruskan kek. | Jinx, awak bertanggungjawab atas hiasan: belon dan konfeti sebanyak mana pun, cuma tiada yang berbunyi kuat dalam bilik. Azula, boleh edarkan jadual kepada semua sebelum Khamis? Saya akan menguruskan kek. |
+| `order_cake` | Helo. Saya nak kek hari jadi untuk hari Sabtu. | Hai, saya nak pesan kek hari jadi untuk Sabtu ini. | Hai, saya ingin memesan kek hari jadi untuk hari Sabtu, cukup untuk lebih kurang lapan orang. | Hai, saya berhasrat untuk menempah sebiji kek hari jadi untuk Sabtu ini, mencukupi untuk kira-kira lapan orang. |
+| `spell_name` | Miku. M, I, K, U. | Miku: M, I, K, U. Tulis "Selamat Hari Jadi Miku", ya. | Miku: M macam mata, I macam ikan, K macam kucing, U macam ular. Tulis "Selamat Hari Jadi Miku", ya. | Baik, namanya Miku, dieja M-I-K-U: M macam mata, I macam ikan, K macam kucing, U macam ular. Bolehkah ditulis "Selamat Hari Jadi Miku" dalam warna hijau kebiruan, jika boleh? |
 
 ## ms: tutorial
 
