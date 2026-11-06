@@ -174,5 +174,30 @@
       "belok kanan di sekolah.",
       "Jauh sangat."
     ]
+  },
+  "shoe_request": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Maaf,",
+        "role": "opener"
+      },
+      {
+        "text": "ada saiz 42 untuk kasut ini?",
+        "role": "request"
+      },
+      {
+        "text": "Hitam pun boleh.",
+        "role": "condition"
+      },
+      {
+        "text": "Boleh saya cuba?",
+        "role": "check"
+      }
+    ],
+    "distractors": [
+      "Besar lagi. Cepat.",
+      "Warna apa-apa saja."
+    ]
   }
 }

@@ -1195,5 +1195,99 @@
         "humble_keigo"
       ]
     }
+  },
+  "offer_turn": {
+    "1": {
+      "text": "どうぞ、お先に。",
+      "features": [
+        "polite_opener"
+      ]
+    },
+    "2": {
+      "text": "会長、お先にどうぞ。",
+      "features": [
+        "polite_opener"
+      ]
+    },
+    "3": {
+      "text": "あ、お先にどうぞ。わたしは急いでいませんので。",
+      "features": [
+        "polite_opener",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "会長、どうぞお先に。わたくしは急ぎませんので。",
+      "features": [
+        "polite_opener",
+        "natural_idiom",
+        "intensifier",
+        "humble_keigo"
+      ]
+    }
+  },
+  "say_project": {
+    "1": {
+      "text": "新しい予約アプリです。テストをしています。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "新しい予約アプリのテストをしています。来月リリースです。",
+      "features": [
+        "basic_statement",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "主に新しい予約アプリです。来月のリリースに向けて、ユーザーテストをしております。会長は、お忙しい一週間でしたか。",
+      "features": [
+        "adds_detail",
+        "specifies_time",
+        "asks_back"
+      ]
+    },
+    "4": {
+      "text": "主に新しい予約アプリを担当しております。来月のリリースに向けて、ユーザーテストを進めているところです。会長も、今週はお忙しかったのではありませんか。",
+      "features": [
+        "adds_detail",
+        "natural_idiom",
+        "asks_back",
+        "humble_keigo"
+      ]
+    }
+  },
+  "confirm_update": {
+    "1": {
+      "text": "はい。金曜日までに、A4一枚です。",
+      "features": [
+        "full_summary"
+      ]
+    },
+    "2": {
+      "text": "はい、金曜日までにA4一枚の報告書を送ります。",
+      "features": [
+        "full_summary",
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "はい、順調です。金曜日の朝までに、A4一枚の報告書をお送りします。",
+      "features": [
+        "reassurance",
+        "full_summary",
+        "specifies_time"
+      ]
+    },
+    "4": {
+      "text": "順調に進んでおります。金曜日の朝一番に、A4一枚の報告書をメールでお送りいたします。",
+      "features": [
+        "natural_idiom",
+        "full_summary",
+        "specifies_time",
+        "humble_keigo"
+      ]
+    }
   }
 }

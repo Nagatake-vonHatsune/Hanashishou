@@ -1373,5 +1373,107 @@
         "humble_keigo"
       ]
     }
+  },
+  "ask_size": {
+    "1": {
+      "text": "小さいです。26.5センチはありますか。",
+      "features": [
+        "basic_statement",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "ちょっと小さいです。26.5センチのサイズはありますか。",
+      "features": [
+        "hedge",
+        "possibility_question",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "少しきついので、26.5センチがあるか見てもらえますか。",
+      "features": [
+        "hedge",
+        "possibility_question",
+        "indirect_request"
+      ]
+    },
+    "4": {
+      "text": "少々きつく感じまして。恐れ入りますが、26.5センチがあるかどうか、確認していただけますか。",
+      "features": [
+        "face_saving",
+        "hedge",
+        "softer_modal",
+        "indirect_request",
+        "humble_keigo"
+      ]
+    }
+  },
+  "decide_colour": {
+    "1": {
+      "text": "はい。黒をはいてみます。",
+      "features": [
+        "positive_agreement",
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "はい、黒でいいです。はいてみてもいいですか。",
+      "features": [
+        "positive_agreement",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "大丈夫です。黒の26.5センチを、はいてみたいです。",
+      "features": [
+        "reassurance",
+        "precise_detail",
+        "basic_request"
+      ]
+    },
+    "4": {
+      "text": "黒でも構いません。26.5センチを試着させていただけますか。",
+      "features": [
+        "positive_agreement",
+        "natural_idiom",
+        "possibility_question",
+        "humble_keigo"
+      ]
+    }
+  },
+  "say_fit": {
+    "1": {
+      "text": "いいです！これをください。ありがとうございます。",
+      "features": [
+        "positive_agreement",
+        "appreciation_verb"
+      ]
+    },
+    "2": {
+      "text": "ちょうどいいです。これをください。ありがとうございます！",
+      "features": [
+        "precise_detail",
+        "appreciation_verb"
+      ]
+    },
+    "3": {
+      "text": "ぴったりです。これにします。探してくださって、ありがとうございます！",
+      "features": [
+        "intensifier",
+        "appreciation_verb",
+        "specific_praise"
+      ]
+    },
+    "4": {
+      "text": "サイズもぴったりです。こちらをいただきます。わざわざ在庫を確認していただき、ありがとうございました。",
+      "features": [
+        "natural_idiom",
+        "appreciation_verb",
+        "specific_praise",
+        "intensifier",
+        "humble_keigo"
+      ]
+    }
   }
 }

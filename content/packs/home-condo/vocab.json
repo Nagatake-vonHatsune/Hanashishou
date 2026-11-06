@@ -1654,5 +1654,77 @@
         "navigation"
       ]
     }
+  },
+  "router": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "modem"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "restart the router",
+      "the light on the router"
+    ],
+    "examples": {
+      "1": "The router light is red.",
+      "2": "I restarted the router twice."
+    },
+    "gap": {
+      "sentence": "The light on the ___ is blinking red.",
+      "distractors": [
+        "rooter",
+        "rotor"
+      ],
+      "answer": "router"
+    }
+  },
+  "blink": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "flash"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "blinking red"
+    ],
+    "examples": {
+      "2": "The light is blinking.",
+      "3": "The light on the router keeps blinking red."
+    },
+    "gap": {
+      "sentence": "The light keeps ___ing red.",
+      "distractors": [
+        "blank",
+        "block"
+      ],
+      "answer": "blink"
+    }
+  },
+  "beforehand": {
+    "band": 4,
+    "pos": "adverb",
+    "synonyms": [
+      "in advance"
+    ],
+    "antonyms": [
+      "afterwards"
+    ],
+    "collocations": [
+      "call beforehand"
+    ],
+    "examples": {
+      "3": "Please call me beforehand.",
+      "4": "Could the technician give me a call half an hour beforehand?"
+    },
+    "gap": {
+      "sentence": "Could he call me half an hour ___?",
+      "distractors": [
+        "behind",
+        "before"
+      ],
+      "answer": "beforehand"
+    }
   }
 }

@@ -138,5 +138,39 @@
       "morning",
       "bad"
     ]
+  },
+  "wifi_family_message": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Heads up, everyone:",
+        "role": "opener"
+      },
+      {
+        "text": "the internet is down because of a line problem.",
+        "role": "detail"
+      },
+      {
+        "text": "A technician is coming tomorrow, 2 to 4 pm.",
+        "role": "time"
+      },
+      {
+        "text": "Can someone be home then?",
+        "role": "check"
+      }
+    ],
+    "distractors": [
+      "It's all MyNet's fault!!",
+      "No idea when."
+    ]
+  },
+  "wifi_words": {
+    "type": "vocab_quiz",
+    "words": [
+      "router",
+      "blink",
+      "technician"
+    ],
+    "count": 3
   }
 }

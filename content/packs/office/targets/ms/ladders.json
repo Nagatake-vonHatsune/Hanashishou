@@ -1226,5 +1226,102 @@
         "affixed_verbs"
       ]
     }
+  },
+  "offer_turn": {
+    "1": {
+      "text": "Silakan, puan dulu.",
+      "features": [
+        "polite_opener"
+      ]
+    },
+    "2": {
+      "text": "Silakan dulu, Puan Azula.",
+      "features": [
+        "polite_opener"
+      ]
+    },
+    "3": {
+      "text": "Oh, silakan dulu, puan. Saya tak tergesa-gesa.",
+      "features": [
+        "polite_opener",
+        "gives_reason",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Silakan, Puan Azula. Saya langsung tidak tergesa-gesa.",
+      "features": [
+        "polite_opener",
+        "natural_idiom",
+        "intensifier",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "say_project": {
+    "1": {
+      "text": "Aplikasi tempahan baru. Saya uji aplikasi itu.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Saya uji aplikasi tempahan yang baru. Kami lancar bulan depan.",
+      "features": [
+        "basic_statement",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "Kebanyakannya aplikasi tempahan baru. Saya menjalankan ujian pengguna sebelum pelancaran bulan depan. Puan pula, minggu ini sibuk?",
+      "features": [
+        "adds_detail",
+        "specifies_time",
+        "asks_back",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Terutamanya aplikasi tempahan baru: saya sedang menjalankan ujian pengguna menjelang pelancaran bulan depan. Adakah minggu ini sibuk untuk puan?",
+      "features": [
+        "adds_detail",
+        "natural_idiom",
+        "asks_back",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "confirm_update": {
+    "1": {
+      "text": "Ya. Satu muka surat, sebelum Jumaat.",
+      "features": [
+        "full_summary"
+      ]
+    },
+    "2": {
+      "text": "Ya, saya hantar laporan satu muka surat sebelum Jumaat.",
+      "features": [
+        "full_summary",
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "Ya, semuanya mengikut jadual; puan akan terima laporan satu muka surat itu pagi Jumaat.",
+      "features": [
+        "reassurance",
+        "full_summary",
+        "specifies_time",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Semuanya berjalan mengikut jadual; laporan satu muka surat itu akan berada dalam peti masuk puan awal pagi Jumaat.",
+      "features": [
+        "natural_idiom",
+        "full_summary",
+        "specifies_time",
+        "affixed_verbs"
+      ]
+    }
   }
 }

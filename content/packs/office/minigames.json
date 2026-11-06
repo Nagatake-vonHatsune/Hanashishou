@@ -286,5 +286,39 @@
       "wrap up"
     ],
     "count": 3
+  },
+  "azula_reply_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "Thank you, I will send it by Friday.",
+    "distractors": [
+      "Monday",
+      "maybe"
+    ]
+  },
+  "azula_update_email": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Dear Ms Azula,",
+        "role": "opener"
+      },
+      {
+        "text": "here is the one-page update on the booking app.",
+        "role": "detail"
+      },
+      {
+        "text": "User tests finish on the 20th,",
+        "role": "time"
+      },
+      {
+        "text": "and we are on track for the launch.",
+        "role": "check"
+      }
+    ],
+    "distractors": [
+      "Sorry for the very long report.",
+      "Please reply ASAP!!"
+    ]
   }
 }

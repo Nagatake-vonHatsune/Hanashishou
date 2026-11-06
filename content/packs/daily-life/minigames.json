@@ -174,5 +174,30 @@
       "turn right at the school.",
       "It's very far away."
     ]
+  },
+  "shoe_request": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Excuse me,",
+        "role": "opener"
+      },
+      {
+        "text": "do you have these in size 42?",
+        "role": "request"
+      },
+      {
+        "text": "Black is fine,",
+        "role": "condition"
+      },
+      {
+        "text": "can I try them on?",
+        "role": "check"
+      }
+    ],
+    "distractors": [
+      "Bigger. Now.",
+      "Whatever colour."
+    ]
   }
 }

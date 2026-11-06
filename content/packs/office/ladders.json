@@ -1160,5 +1160,96 @@
         "impact_statement"
       ]
     }
+  },
+  "offer_turn": {
+    "1": {
+      "text": "Please, you go first.",
+      "features": [
+        "polite_opener"
+      ]
+    },
+    "2": {
+      "text": "Please go ahead, Ms Azula.",
+      "features": [
+        "polite_opener"
+      ]
+    },
+    "3": {
+      "text": "Oh, please go ahead. I'm not in a rush.",
+      "features": [
+        "polite_opener",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "Please, after you, Ms Azula. I'm in no rush at all.",
+      "features": [
+        "polite_opener",
+        "natural_idiom",
+        "intensifier"
+      ]
+    }
+  },
+  "say_project": {
+    "1": {
+      "text": "The new booking app. I test it.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "I'm testing the new booking app. We launch next month.",
+      "features": [
+        "basic_statement",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "Mainly the new booking app. I'm running the user tests before the launch next month. And you, a busy week?",
+      "features": [
+        "adds_detail",
+        "specifies_time",
+        "asks_back"
+      ]
+    },
+    "4": {
+      "text": "Mostly the new booking app: I'm running the user tests ahead of next month's launch. Has it been a busy week for you?",
+      "features": [
+        "adds_detail",
+        "natural_idiom",
+        "asks_back"
+      ]
+    }
+  },
+  "confirm_update": {
+    "1": {
+      "text": "Yes. One page, by Friday.",
+      "features": [
+        "full_summary"
+      ]
+    },
+    "2": {
+      "text": "Yes, I'll send you the one-page update by Friday.",
+      "features": [
+        "full_summary",
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "Yes, it's on track; you'll have the one-page update by Friday morning.",
+      "features": [
+        "reassurance",
+        "full_summary",
+        "specifies_time"
+      ]
+    },
+    "4": {
+      "text": "It's well on track; I'll have the one-page update in your inbox first thing on Friday.",
+      "features": [
+        "natural_idiom",
+        "full_summary",
+        "specifies_time"
+      ]
+    }
   }
 }

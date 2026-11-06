@@ -535,5 +535,99 @@
         "offers_options"
       ]
     }
+  },
+  "say_first_visit": {
+    "1": {
+      "text": "Yes. My first visit.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Yes, it's my first visit. Do I need to fill in a form?",
+      "features": [
+        "basic_statement",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Yes, it's my first visit here. Is there a form I need to fill in?",
+      "features": [
+        "adds_detail",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "Yes, this is my first visit; is there a registration form I should fill in first?",
+      "features": [
+        "adds_detail",
+        "softer_modal",
+        "indirect_request"
+      ]
+    }
+  },
+  "hand_id": {
+    "1": {
+      "text": "Here is my passport.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Here you go. This is my passport. Is that OK?",
+      "features": [
+        "basic_statement",
+        "tag_check"
+      ]
+    },
+    "3": {
+      "text": "Sure, here's my passport. I don't have an IC. Is that OK?",
+      "features": [
+        "positive_agreement",
+        "gives_reason",
+        "tag_check"
+      ]
+    },
+    "4": {
+      "text": "Of course, here's my passport. I don't have an IC, as I'm not Malaysian; I hope that's all right?",
+      "features": [
+        "positive_agreement",
+        "explains_why",
+        "hedge"
+      ]
+    }
+  },
+  "describe_symptom": {
+    "1": {
+      "text": "My throat hurts. Two days now.",
+      "features": [
+        "basic_statement",
+        "duration"
+      ]
+    },
+    "2": {
+      "text": "I have a sore throat. It started two days ago.",
+      "features": [
+        "precise_noun",
+        "duration"
+      ]
+    },
+    "3": {
+      "text": "I've had a sore throat for two days, and it's worse in the morning.",
+      "features": [
+        "precise_noun",
+        "duration",
+        "specifies_time"
+      ]
+    },
+    "4": {
+      "text": "I've had a sore throat for a couple of days now; it's at its worst first thing in the morning.",
+      "features": [
+        "precise_noun",
+        "duration",
+        "natural_idiom",
+        "specifies_time"
+      ]
+    }
   }
 }

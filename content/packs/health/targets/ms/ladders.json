@@ -569,5 +569,105 @@
         "affixed_verbs"
       ]
     }
+  },
+  "say_first_visit": {
+    "1": {
+      "text": "Ya. Kali pertama.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Ya, ini kali pertama. Saya perlu isi borang?",
+      "features": [
+        "basic_statement",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Ya, ini kali pertama saya di sini. Ada borang yang saya perlu isi?",
+      "features": [
+        "adds_detail",
+        "possibility_question",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Ya, ini lawatan pertama saya; adakah borang pendaftaran yang perlu saya isi dahulu?",
+      "features": [
+        "adds_detail",
+        "softer_modal",
+        "indirect_request",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "hand_id": {
+    "1": {
+      "text": "Ini pasport saya.",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Nah. Ini pasport saya. Boleh?",
+      "features": [
+        "basic_statement",
+        "tag_check"
+      ]
+    },
+    "3": {
+      "text": "Boleh, ini pasport saya. Saya tak ada IC. Tak apa, kan?",
+      "features": [
+        "positive_agreement",
+        "gives_reason",
+        "tag_check",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Sudah tentu, ini pasport saya. Saya tidak mempunyai IC kerana saya bukan warganegara; harap tidak menjadi masalah?",
+      "features": [
+        "positive_agreement",
+        "explains_why",
+        "hedge",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "describe_symptom": {
+    "1": {
+      "text": "Tekak saya sakit. Sudah dua hari.",
+      "features": [
+        "basic_statement",
+        "duration"
+      ]
+    },
+    "2": {
+      "text": "Saya sakit tekak. Mula dua hari lepas.",
+      "features": [
+        "precise_noun",
+        "duration"
+      ]
+    },
+    "3": {
+      "text": "Saya sakit tekak sejak dua hari lepas, dan lebih teruk waktu pagi.",
+      "features": [
+        "precise_noun",
+        "duration",
+        "specifies_time",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Saya mengalami sakit tekak sejak dua hari lalu; ia paling teruk sebaik sahaja bangun pagi.",
+      "features": [
+        "precise_noun",
+        "duration",
+        "natural_idiom",
+        "specifies_time",
+        "affixed_verbs"
+      ]
+    }
   }
 }

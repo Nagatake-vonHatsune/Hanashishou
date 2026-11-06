@@ -138,5 +138,39 @@
       "pagi",
       "jumpa"
     ]
+  },
+  "wifi_family_message": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Makluman untuk semua:",
+        "role": "opener"
+      },
+      {
+        "text": "internet terputus sebab masalah talian.",
+        "role": "detail"
+      },
+      {
+        "text": "Juruteknik datang esok, pukul 2 hingga 4 petang.",
+        "role": "time"
+      },
+      {
+        "text": "Ada sesiapa boleh ada di rumah?",
+        "role": "check"
+      }
+    ],
+    "distractors": [
+      "Semua salah MyNet!!",
+      "Tak tahu bila."
+    ]
+  },
+  "wifi_words": {
+    "type": "vocab_quiz",
+    "words": [
+      "penghala",
+      "berkelip",
+      "juruteknik"
+    ],
+    "count": 3
   }
 }

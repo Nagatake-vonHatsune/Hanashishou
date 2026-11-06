@@ -286,5 +286,39 @@
       "延長"
     ],
     "count": 3
+  },
+  "azula_reply_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "ありがとうございます。 金曜日 までに お送りします。",
+    "distractors": [
+      "月曜日",
+      "たぶん"
+    ]
+  },
+  "azula_update_email": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "アズーラ会長",
+        "role": "opener"
+      },
+      {
+        "text": "予約アプリの報告書（A4一枚）をお送りします。",
+        "role": "detail"
+      },
+      {
+        "text": "ユーザーテストは20日に終わる予定で、",
+        "role": "time"
+      },
+      {
+        "text": "リリースに向けて順調に進んでおります。",
+        "role": "check"
+      }
+    ],
+    "distractors": [
+      "長い報告書ですみません。",
+      "至急お返事ください！！"
+    ]
   }
 }

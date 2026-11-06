@@ -1404,5 +1404,110 @@
         "affixed_verbs"
       ]
     }
+  },
+  "ask_size": {
+    "1": {
+      "text": "Kecil. Ada saiz 42?",
+      "features": [
+        "basic_statement",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Kecil sikit. Ada saiz 42 untuk kasut ini?",
+      "features": [
+        "hedge",
+        "possibility_question",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "Agak ketat. Boleh tolong semak kalau ada saiz 42?",
+      "features": [
+        "hedge",
+        "possibility_question",
+        "indirect_request",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Malangnya, ia sedikit ketat. Bolehkah awak tolong semak sama ada saiz 42 masih ada?",
+      "features": [
+        "face_saving",
+        "hedge",
+        "softer_modal",
+        "indirect_request",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "decide_colour": {
+    "1": {
+      "text": "Okey. Saya cuba yang hitam.",
+      "features": [
+        "positive_agreement",
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Okey, hitam pun boleh. Boleh saya cuba?",
+      "features": [
+        "positive_agreement",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Tak apa, saya cuba yang hitam saiz 42, ya.",
+      "features": [
+        "reassurance",
+        "precise_detail",
+        "basic_request",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Sebenarnya hitam pun sesuai. Bolehkah saya mencuba saiz 42?",
+      "features": [
+        "positive_agreement",
+        "natural_idiom",
+        "possibility_question",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "say_fit": {
+    "1": {
+      "text": "Bagus! Saya ambil. Terima kasih.",
+      "features": [
+        "positive_agreement",
+        "appreciation_verb"
+      ]
+    },
+    "2": {
+      "text": "Saiz ini muat. Saya ambil, terima kasih!",
+      "features": [
+        "precise_detail",
+        "appreciation_verb"
+      ]
+    },
+    "3": {
+      "text": "Yang ini muat betul-betul. Saya ambil. Terima kasih sebab tolong semak!",
+      "features": [
+        "intensifier",
+        "appreciation_verb",
+        "specific_praise",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Ia muat dengan sempurna. Saya ambil yang ini; terima kasih banyak kerana menyemak stok di belakang.",
+      "features": [
+        "natural_idiom",
+        "appreciation_verb",
+        "specific_praise",
+        "intensifier",
+        "affixed_verbs"
+      ]
+    }
   }
 }

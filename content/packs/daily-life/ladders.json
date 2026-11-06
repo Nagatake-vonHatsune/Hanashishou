@@ -1333,5 +1333,104 @@
         "intensifier"
       ]
     }
+  },
+  "ask_size": {
+    "1": {
+      "text": "They are small. Do you have size 42?",
+      "features": [
+        "basic_statement",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "They're a bit small. Do you have them in size 42?",
+      "features": [
+        "hedge",
+        "possibility_question",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "They're a little tight. Could you check if you have them in a 42?",
+      "features": [
+        "hedge",
+        "possibility_question",
+        "indirect_request"
+      ]
+    },
+    "4": {
+      "text": "They're just a touch too tight, unfortunately. Would you mind checking whether you have them in a 42?",
+      "features": [
+        "face_saving",
+        "hedge",
+        "softer_modal",
+        "indirect_request"
+      ]
+    }
+  },
+  "decide_colour": {
+    "1": {
+      "text": "OK. I will try the black.",
+      "features": [
+        "positive_agreement",
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "OK, black is fine. Can I try them?",
+      "features": [
+        "positive_agreement",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "That's fine, I'll try the black ones in a 42, please.",
+      "features": [
+        "reassurance",
+        "precise_detail",
+        "basic_request"
+      ]
+    },
+    "4": {
+      "text": "Black works for me, actually. Could I try them on in a 42?",
+      "features": [
+        "positive_agreement",
+        "natural_idiom",
+        "possibility_question"
+      ]
+    }
+  },
+  "say_fit": {
+    "1": {
+      "text": "Good! I will take them. Thank you.",
+      "features": [
+        "positive_agreement",
+        "appreciation_verb"
+      ]
+    },
+    "2": {
+      "text": "They fit well. I'll take them, thank you!",
+      "features": [
+        "precise_detail",
+        "appreciation_verb"
+      ]
+    },
+    "3": {
+      "text": "These fit perfectly. I'll take them. Thanks for checking!",
+      "features": [
+        "intensifier",
+        "appreciation_verb",
+        "specific_praise"
+      ]
+    },
+    "4": {
+      "text": "They're a perfect fit. I'll take them; thanks so much for checking the stock room.",
+      "features": [
+        "natural_idiom",
+        "appreciation_verb",
+        "specific_praise",
+        "intensifier"
+      ]
+    }
   }
 }

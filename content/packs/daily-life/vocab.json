@@ -2397,5 +2397,72 @@
         "directors"
       ]
     }
+  },
+  "size": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "in size 42",
+      "a bigger size"
+    ],
+    "examples": {
+      "1": "Do you have size 42?",
+      "2": "Do you have these in a bigger size?"
+    },
+    "gap": {
+      "sentence": "Do you have these in ___ 42?",
+      "distractors": [
+        "side",
+        "sign"
+      ]
+    }
+  },
+  "fit": {
+    "band": 2,
+    "pos": "verb",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "fit well",
+      "a perfect fit"
+    ],
+    "examples": {
+      "1": "They fit.",
+      "2": "They fit well. I will take them."
+    },
+    "gap": {
+      "sentence": "They ___ well. I will take them.",
+      "distractors": [
+        "fill",
+        "feel"
+      ]
+    }
+  },
+  "in stock": {
+    "band": 2,
+    "pos": "phrase",
+    "synonyms": [
+      "available"
+    ],
+    "antonyms": [
+      "sold out"
+    ],
+    "collocations": [
+      "only black in stock"
+    ],
+    "examples": {
+      "1": "Black is in stock.",
+      "2": "In 42, it's only black in stock."
+    },
+    "gap": {
+      "sentence": "In 42, it's only black in ___.",
+      "distractors": [
+        "stick",
+        "store"
+      ],
+      "answer": "stock"
+    }
   }
 }

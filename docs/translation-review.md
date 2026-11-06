@@ -1165,6 +1165,18 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `explain.ask_a_stranger` | With a stranger, start with "Excuse me" (or "Sorry"), then ask one short question. People are happy to help when you are polite and quick. | 知らない人には、まず「すみません」と言ってから、短い質問を一つしましょう。ていねいで短いと、相手も気持ちよく助けてくれます。 | To a stranger, first say "excuse me", then ask one short question. Polite and short makes people happy to help. | Dengan orang yang tidak dikenali, mulakan dengan "Maaf", kemudian tanya satu soalan pendek. Orang suka membantu bila anda sopan dan ringkas. |
 | `explain.say_it_back` | Saying the directions back ("So I go straight and turn left?") is the easiest way to check you understood. It is normal and polite, not rude. | 道をくり返して言う（「まっすぐ行って、左ですね」）のは、わかったかどうか確かめるいちばん簡単な方法です。失礼ではなく、ふつうのことです。 | Repeating the way ("go straight, then left, right?") is the easiest way to check you understood. It is normal, not rude. | Mengulang arah ("Jadi saya jalan terus dan belok kiri?") ialah cara paling mudah untuk pastikan anda faham. Ia biasa dan sopan, bukan biadab. |
 | `game.directions_message.hint` | Hello, where from, the way, how long, what if lost. | 挨拶、どこから、道順、時間、迷ったら。 | Greeting, from where, the route, time, if lost. | Salam, dari mana, arah, berapa lama, kalau sesat. |
+| `vocab.size.meaning` | How big something is (shoe size 42). | サイズ、大きさ。 | Size. | Saiz. |
+| `vocab.fit.meaning` | To be the right size for you. | （サイズが）合う。 | To fit. | Muat; padan. |
+| `vocab.in stock.meaning` | Available in the shop now. | 在庫がある。 | In stock. | Ada dalam stok. |
+| `episode.shoe_size.title` | Another size, please | サイズちがいをください | A different size, please | Saiz lain, ya |
+| `episode.shoe_size.blurb` | The trainers you like are too small. Ask for a bigger size, say yes to a different colour, then say they fit. | 気に入ったスニーカーが小さいです。大きいサイズを頼んで、ちがう色でもいいと答え、ぴったりだと伝えましょう。 | The trainers you like are small. Ask for a bigger size, say a different colour is OK, and say they fit perfectly. | Kasut sukan yang anda suka terlalu kecil. Minta saiz lebih besar, setuju dengan warna lain, kemudian beritahu kasut itu muat. |
+| `scene.ss1_the_shoes.title` | The shoes | くつ | The shoes | Kasut |
+| `scene.ss2_the_fit.title` | The fit | はき心地 | How they fit | Muat |
+| `note.shoe_colour` | Colour in stock | 在庫の色 | Colour in stock | Warna dalam stok |
+| `note.shoe_colour.why` | The only colour they have in your size. | あなたのサイズで、ある色はこれだけです。 | The only colour in your size. | Satu-satunya warna yang ada dalam saiz anda. |
+| `explain.ask_for_a_size` | In a shop, say the size you want ("Do you have these in 42?"). "Bigger" makes the assistant guess, and it sounds like an order. | お店では、ほしいサイズを言いましょう（「26.5センチはありますか」）。「大きいの」だけだと店員が考えないといけないし、命令のように聞こえます。 | In a shop, say the size you want ("Do you have 26.5 cm?"). Only "a big one" makes the staff guess and sounds like an order. | Di kedai, sebut saiz yang anda mahu ("Ada saiz 42?"). "Besar lagi" buat pembantu kedai meneka, dan bunyinya macam arahan. |
+| `explain.decide_clearly` | When someone offers you an option, give a clear yes or no. "Maybe" and "Whatever" leave them waiting. If yes, say what you want next ("Can I try them?"). | 何かをすすめられたら、「はい」か「いいえ」をはっきり言いましょう。「たぶん」や「なんでもいい」だと、相手は待つしかありません。「はい」なら、次にしたいことも言いましょう（「はいてみてもいいですか」）。 | When offered something, say yes or no clearly. With "maybe" or "anything is fine", the other person can only wait. If yes, say what you want next ("Can I try them on?"). | Bila seseorang beri satu pilihan, beri jawapan ya atau tidak yang jelas. "Mungkin" dan "Suka hatilah" buat mereka menunggu. Jika ya, sebut apa yang anda mahu seterusnya ("Boleh saya cuba?"). |
+| `game.shoe_request.hint` | Excuse me, the size, the colour, can I try? | すみません、サイズ、色、はいてもいい？ | Excuse me, size, colour, may I try? | Maaf, saiz, warna, boleh cuba? |
 
 ## health
 
@@ -1291,6 +1303,16 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `explain.describe_pain_well` | Health workers need four things: where it hurts, since when, what makes it worse or better, and how bad it is. One word ("back") starts a long round of questions. | 医療スタッフが知りたいのは四つです。どこが痛いか、いつからか、何でひどくなるか（楽になるか）、どのくらい痛いか。「腰」の一言だけだと、たくさん質問されることになります。 | Medical staff want four things: where it hurts, since when, what makes it worse (or better), and how bad. Only one word, "back", leads to many questions. | Petugas kesihatan perlukan empat perkara: di mana sakit, sejak bila, apa yang buat lebih teruk atau lega, dan teruk mana. Satu perkataan ("belakang") memulakan banyak soalan. |
 | `explain.pain_scale` | Clinics often use a 0 to 10 pain scale: 0 is no pain, 10 is the worst imaginable. A number lets them compare visits. "Very bad" could mean anything. | 病院やクリニックでは、0から10の痛みのスケールがよく使われます。0は痛みなし、10は想像できる最悪の痛みです。数字があると、前回とくらべることができます。「すごく痛い」では、どのくらいかわかりません。 | Clinics often use a 0-10 pain scale: 0 no pain, 10 the worst imaginable. With a number they can compare with last time. "It really hurts" doesn't tell them how much. | Klinik selalu guna skala sakit 0 hingga 10: 0 tiada sakit, 10 paling teruk yang boleh dibayangkan. Nombor membolehkan mereka bandingkan setiap lawatan. "Teruk sangat" boleh bermaksud apa sahaja. |
 | `game.physio_return_front.hint` | Can I + book + another + noun + next week? | Can I + book + another + 名詞 + next week? | Can I + book + another + noun + next week? | Can I + book + another + kata nama + next week? |
+| `vocab.first visit.meaning` | The first time you go to a clinic, office or shop. | 初めての来院・訪問、初診。 | First visit. | Lawatan pertama; kali pertama. |
+| `vocab.fill in.meaning` | To write the information a form asks for. | （書類に）記入する。 | To fill in (a form). | Isi (borang). |
+| `episode.clinic_registration.title` | First visit at the clinic | クリニックの初診 | First visit at the clinic | Kali pertama di klinik |
+| `episode.clinic_registration.blurb` | Register at a clinic you've never been to: say it's your first visit, hand over your ID, remember your number, then tell the nurse what's wrong. | 初めてのクリニックで受付をします。初診だと伝えて、保険証を出し、番号を覚えて、看護師さんにどこが悪いかを話しましょう。 | Register at a clinic for the first time. Say it is your first visit, show your insurance card, remember your number, and tell the nurse what is wrong. | Daftar di klinik yang anda tidak pernah pergi: sebut ini kali pertama, serahkan ID, ingat nombor anda, kemudian beritahu jururawat apa masalahnya. |
+| `scene.cr1_the_counter.title` | The counter | 受付 | Reception | Kaunter |
+| `scene.cr2_the_nurse.title` | The nurse | 看護師 | The nurse | Jururawat |
+| `note.queue` | Your number | あなたの番号 | Your number | Nombor anda |
+| `note.queue.why` | They call numbers, not names. | 名前ではなく、番号で呼ばれます。 | They call you by number, not by name. | Mereka panggil nombor, bukan nama. |
+| `explain.register_first` | At a new clinic, you register before you see the doctor: they need your ID (or insurance card) and a short form. Have it ready and the wait is shorter. | 初めてのクリニックでは、先生に診てもらう前に受付をします。身分証明書（日本では保険証）と問診票が必要です。準備しておくと、早く終わります。 | At a clinic for the first time, you register before seeing the doctor. They need ID (in Japan, the insurance card) and a questionnaire. Having them ready makes it faster. | Di klinik baru, anda daftar sebelum jumpa doktor: mereka perlukan ID (atau kad insurans) dan borang pendek. Sediakan awal dan masa menunggu lebih singkat. |
+| `game.clinic_wait_back.hint` | Thank you, + I will + verb + place. | Thank you, + I will + 動詞 + 場所. | Thank you, + I will + verb + place. | Thank you, + I will + kata kerja + tempat. |
 
 ## home-condo
 
@@ -1475,6 +1497,18 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `note.parcels.why` | Count before you walk away. | 帰る前に数を確かめましょう。 | Check the number before you leave. | Kira sebelum anda pergi. |
 | `explain.give_your_unit` | Guards and building staff look things up by unit (or room) number, not by your name or what the building looks like. Say the number first, then add the block or floor if it helps. | 管理人や警備の人は、名前や建物の見た目ではなく、部屋番号で探します。まず番号を言い、必要なら棟や階をつけ加えましょう。 | Building staff search by room number, not by name or how the building looks. Say the number first, and add the building or floor if needed. | Pengawal dan staf bangunan cari barang ikut nombor unit, bukan nama anda atau rupa bangunan. Sebut nombor dulu, kemudian tambah blok atau tingkat jika perlu. |
 | `game.guard_goodnight_back.hint` | Thank you, + have a + adjective + time of day! | Thank you, + have a + 形容詞 + 時間帯! | Thank you, + have a + adjective + time of day! | Thank you, + have a + kata adjektif + masa! |
+| `vocab.router.meaning` | The box that gives your home its internet and Wi-Fi. | ルーター。 | Router. | Penghala; router. |
+| `vocab.blink.meaning` | (Of a light) to go on and off quickly. | （ランプが）点滅する。 | To blink (light). | Berkelip. |
+| `vocab.beforehand.meaning` | Before something happens; in advance. | 事前に、前もって。 | Beforehand. | Lebih awal; terlebih dahulu. |
+| `episode.wifi_down.title` | The internet is down | ネットがつながらない | The internet does not connect | Internet terputus |
+| `episode.wifi_down.blurb` | No internet since this morning. Tell support what is wrong and since when, say what you already tried, then book a technician with one condition. | 今朝からネットがつながりません。何が、いつからおかしいかをサポートに伝え、もう試したことを言って、条件を一つつけて作業員の訪問を予約しましょう。 | No internet since this morning. Tell support what is wrong and since when, say what you already tried, and book a visit with one condition. | Tiada internet sejak pagi tadi. Beritahu khidmat pelanggan apa yang rosak dan sejak bila, sebut apa yang anda sudah cuba, kemudian tempah juruteknik dengan satu syarat. |
+| `scene.wd1_the_problem.title` | The problem | 問題 | The problem | Masalah |
+| `scene.wd2_the_booking.title` | The booking | 予約 | The booking | Tempahan |
+| `note.slot` | Technician visit | 訪問の時間 | Visit time | Lawatan juruteknik |
+| `note.slot.why` | When someone must be home. | だれかが家にいなければならない時間です。 | When someone needs to be home. | Bila seseorang mesti ada di rumah. |
+| `explain.describe_tech_problem` | Support needs three things: what is wrong, since when, and what you can see (a red light, an error message). "It's broken" means they have to ask all three. | サポートが知りたいのは三つです。何がおかしいか、いつからか、何が見えるか（赤いランプ、エラーメッセージ）。「壊れました」だけだと、三つとも質問しなければなりません。 | Support wants three things: what is wrong, since when, and what you see (a red light, an error message). With only "it broke", they must ask all three. | Khidmat pelanggan perlukan tiga perkara: apa yang rosak, sejak bila, dan apa yang anda nampak (lampu merah, mesej ralat). "Rosak" sahaja bermakna mereka perlu tanya ketiga-tiganya. |
+| `explain.say_what_you_tried` | When support asks "Have you tried...?", say exactly what you did and what happened. "Yes" alone, or getting annoyed, only adds another round of questions. | 「〜は試しましたか」と聞かれたら、何をして、どうなったかを具体的に言いましょう。「はい」だけや、いらいらした答えだと、また質問が増えるだけです。 | When asked "Did you try ...?", say concretely what you did and what happened. Only "yes" or an irritated answer just adds more questions. | Bila khidmat pelanggan tanya "Sudah cuba...?", sebut tepat apa yang anda buat dan apa yang berlaku. "Sudah" sahaja, atau marah, hanya menambah satu pusingan soalan lagi. |
+| `game.wifi_family_message.hint` | Heads up, what is wrong, when they come, who can be home? | お知らせ、何が問題か、いつ来るか、だれが家にいられるか | Notice, the problem, when they come, who can be home | Makluman, apa masalah, bila mereka datang, siapa boleh ada di rumah? |
 
 ## office
 
@@ -1695,6 +1729,17 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `note.extra.why` | How long they asked to stay. | あとどのくらい使いたいと言ったかです。 | How much longer they said they wanted to use it. | Berapa lama mereka minta untuk tinggal. |
 | `explain.ask_for_your_room` | If someone is in a room you booked, start with "Sorry" and say the time you booked. Most people just lost track of time; a calm reminder is enough. | 予約した部屋にだれかいたら、「すみません」と言って、予約した時間を伝えましょう。たいていは時間を忘れていただけなので、落ち着いて伝えれば十分です。 | If someone is in a room you booked, say "excuse me" and tell them the booked time. Usually they just forgot the time, so a calm reminder is enough. | Jika ada orang dalam bilik yang anda tempah, mulakan dengan "Maaf" dan sebut masa tempahan anda. Kebanyakan orang cuma terlupa masa; peringatan yang tenang sudah cukup. |
 | `explain.yes_with_a_time` | You can say yes and still protect your time: agree, then give one clear limit ("My call is at 2:15"). "No" alone, or "Hmm", leaves the other person guessing. | 「いいですよ」と言いながら、自分の時間も守れます。まず受け入れて、それからはっきりした条件を一つ（「2時15分から電話です」）伝えましょう。「だめです」や「うーん」だけだと、相手は困ります。 | You can say "OK" and still protect your time. First accept, then give one clear condition ("my call is from 2:15"). Only "no" or "hmm" leaves the other person stuck. | Anda boleh kata ya dan masih jaga masa anda: setuju, kemudian beri satu had yang jelas ("Panggilan saya pukul 2:15"). "Tak boleh" sahaja, atau "Hmm", buat orang lain tertanya-tanya. |
+| `vocab.in a rush.meaning` | In a hurry; needing to be quick. | 急いでいる。 | In a hurry. | Tergesa-gesa. |
+| `episode.azula_coffee.title` | Coffee with the chairperson | 会長とコーヒー | Coffee with the chairperson | Kopi bersama pengerusi |
+| `episode.azula_coffee.blurb` | The chairperson, Ms Azula, is behind you at the coffee machine. Let her go first, answer "What are you working on?" with one clear thing, then confirm what she asks for. | コーヒーマシンで、うしろにアズーラ会長が。先をゆずり、「どんな仕事を？」に一つのことをはっきり答えて、頼まれたことを確認しましょう。 | At the coffee machine, Chairperson Azula is behind you. Let her go first, answer "What work are you doing?" with one clear thing, and confirm what she asks. | Pengerusi, Puan Azula, berada di belakang anda di mesin kopi. Beri dia dulu, jawab "Awak buat kerja apa?" dengan satu perkara yang jelas, kemudian sahkan apa yang dia minta. |
+| `scene.ac1_the_pantry.title` | The pantry | 給湯室 | The kitchenette | Pantri |
+| `scene.ac2_the_corridor.title` | The corridor | 廊下 | The corridor | Koridor |
+| `note.update` | What she asked for | 頼まれたこと | What you were asked | Apa yang dia minta |
+| `note.update.why` | How long, and by when. She will remember. | どのくらいの長さで、いつまでか。会長は覚えています。 | How long and by when. The chairperson will remember. | Berapa panjang, dan bila. Dia akan ingat. |
+| `explain.let_them_go_first` | Letting a senior person (or anyone in a hurry) go first is a small, friendly gesture in many offices. It is never required, but it opens a conversation nicely. | 目上の人（や急いでいる人）に先をゆずるのは、多くの職場でよくある、ちょっとした気づかいです。必ずではありませんが、会話のいいきっかけになります。 | Letting a superior (or someone in a hurry) go first is a small courtesy common in many workplaces. Not required, but a good start for a conversation. | Memberi orang yang lebih senior (atau sesiapa yang tergesa-gesa) dulu ialah isyarat mesra yang kecil di banyak pejabat. Ia tidak wajib, tetapi membuka perbualan dengan baik. |
+| `explain.answer_with_one_thing` | "What are you working on?" is small talk, but senior people often want a real answer. Name one main thing, add one detail (a date, a goal), and you can ask a question back. | 「どんな仕事を？」は雑談ですが、上の人はちゃんとした答えを聞きたいことが多いです。いちばん大きな仕事を一つ言い、くわしいことを一つ（日付や目的）加え、相手にも質問できます。 | "What work are you doing?" is chit-chat, but superiors often want a real answer. Name your one main job, add one detail (a date, a goal), and you may ask back. | "Awak buat kerja apa?" ialah perbualan ringan, tetapi orang senior selalunya mahu jawapan sebenar. Sebut satu kerja utama, tambah satu butiran (tarikh, matlamat), dan anda boleh tanya balik. |
+| `game.azula_reply_front.hint` | Thank you, + I will + verb + it + by + day. | Thank you, + I will + 動詞 + it + by + 曜日. | Thank you, + I will + verb + it + by + day. | Thank you, + I will + kata kerja + it + by + hari. |
+| `game.azula_update_email.hint` | Greeting, what it is, the date, the status. | あいさつ、何か、日付、状況。 | Greeting, what it is, date, status. | Salam, apa ia, tarikh, status. |
 
 ## social
 
@@ -2155,7 +2200,7 @@ Framework examples (in Japanese):
 
 ## ja: daily-life
 
-Stories: `content/packs/daily-life/targets/ja/story/airport_checkin.ink`, `content/packs/daily-life/targets/ja/story/ask_directions.ink`, `content/packs/daily-life/targets/ja/story/card_blocked.ink`, `content/packs/daily-life/targets/ja/story/food_allergy.ink`, `content/packs/daily-life/targets/ja/story/grab_pickup.ink`, `content/packs/daily-life/targets/ja/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ja/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ja/story/lost_wallet.ink`, `content/packs/daily-life/targets/ja/story/mamak_order.ink`, `content/packs/daily-life/targets/ja/story/missed_bus.ink`, `content/packs/daily-life/targets/ja/story/phone_plan.ink`, `content/packs/daily-life/targets/ja/story/post_parcel.ink`, `content/packs/daily-life/targets/ja/story/price_haggle.ink`, `content/packs/daily-life/targets/ja/story/return_item.ink`, `content/packs/daily-life/targets/ja/story/wrong_order.ink`
+Stories: `content/packs/daily-life/targets/ja/story/airport_checkin.ink`, `content/packs/daily-life/targets/ja/story/ask_directions.ink`, `content/packs/daily-life/targets/ja/story/card_blocked.ink`, `content/packs/daily-life/targets/ja/story/food_allergy.ink`, `content/packs/daily-life/targets/ja/story/grab_pickup.ink`, `content/packs/daily-life/targets/ja/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ja/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ja/story/lost_wallet.ink`, `content/packs/daily-life/targets/ja/story/mamak_order.ink`, `content/packs/daily-life/targets/ja/story/missed_bus.ink`, `content/packs/daily-life/targets/ja/story/phone_plan.ink`, `content/packs/daily-life/targets/ja/story/post_parcel.ink`, `content/packs/daily-life/targets/ja/story/price_haggle.ink`, `content/packs/daily-life/targets/ja/story/return_item.ink`, `content/packs/daily-life/targets/ja/story/shoe_size.ink`, `content/packs/daily-life/targets/ja/story/wrong_order.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -2437,6 +2482,17 @@ Stories: `content/packs/daily-life/targets/ja/story/airport_checkin.ink`, `conte
 | `explain.ask_a_stranger` | With a stranger, start with "Excuse me" (or "Sorry"), then ask one short question. People are happy to help when you are polite and quick. | Dengan orang yang tidak dikenali, mulakan dengan "Maaf", kemudian tanya satu soalan pendek. Orang suka membantu bila anda sopan dan ringkas. |
 | `explain.say_it_back` | Saying the directions back ("So I go straight and turn left?") is the easiest way to check you understood. It is normal and polite, not rude. | Mengulang arah ("Jadi saya jalan terus dan belok kiri?") ialah cara paling mudah untuk pastikan anda faham. Ia biasa dan sopan, bukan biadab. |
 | `game.directions_message.hint` | Hello (こんにちは), from where (から), the way, how long (ぐらい), what if lost. | Salam (こんにちは), dari mana (から), arah, berapa lama (ぐらい), kalau sesat. |
+| `vocab.サイズ.meaning` | Size. | Saiz. |
+| `vocab.ぴったり.meaning` | Perfectly (fits exactly). | Muat betul-betul; tepat. |
+| `episode.shoe_size.title` | Another size, please | Saiz lain, ya |
+| `episode.shoe_size.blurb` | The trainers you like are too small. Ask for a bigger size, say yes to a different colour, then say they fit. | Kasut sukan yang anda suka terlalu kecil. Minta saiz lebih besar, setuju dengan warna lain, kemudian beritahu kasut itu muat. |
+| `scene.ss1_the_shoes.title` | The shoes | Kasut |
+| `scene.ss2_the_fit.title` | The fit | Muat |
+| `note.shoe_colour` | Colour in stock | Warna dalam stok |
+| `note.shoe_colour.why` | The only colour they have in your size. | Satu-satunya warna yang ada dalam saiz anda. |
+| `explain.ask_for_a_size` | In a shop, say the size you want ("Do you have these in 42?"). "Bigger" makes the assistant guess, and it sounds like an order. | Di kedai, sebut saiz yang anda mahu ("Ada saiz 42?"). "Besar lagi" buat pembantu kedai meneka, dan bunyinya macam arahan. |
+| `explain.decide_clearly` | When someone offers you an option, give a clear yes or no. "Maybe" and "Whatever" leave them waiting. If yes, say what you want next ("Can I try them?"). | Bila seseorang beri satu pilihan, beri jawapan ya atau tidak yang jelas. "Mungkin" dan "Suka hatilah" buat mereka menunggu. Jika ya, sebut apa yang anda mahu seterusnya ("Boleh saya cuba?"). |
+| `game.shoe_request.hint` | Excuse me (すみません), the size (ありますか), the colour (でもいい), can I try (てもいいですか) | Maaf (すみません), saiz (ありますか), warna (でもいい), boleh cuba (てもいいですか) |
 
 Model sentences by band (Japanese):
 
@@ -2486,10 +2542,13 @@ Model sentences by band (Japanese):
 | `ask_way` | すみません。駅はどこですか。 | すみません、駅までの道を教えてください。 | お忙しいところすみません。駅へはどう行けばいいか、教えてもらえますか。 | 突然すみません。駅までの道を教えていただけないでしょうか。スマホの電池が切れてしまいまして。 |
 | `check_way` | まっすぐ、銀行の角を左ですね。 | まっすぐ行って、銀行の角を左に曲がるんですね。 | 確認ですが、まっすぐ行って、銀行の角を左、で合っていますか。 | このまままっすぐ進んで、銀行の角を左に曲がる、ということでよろしいでしょうか。 |
 | `thank_stranger` | はい！ありがとうございました！ | はい、本当にありがとうございました。とてもわかりやすかったです。 | おかげさまで、すぐにわかりました。ありがとうございます！ | おかげさまで迷わずに来られました。教えていただかなければ、きっと迷っていたと思います。 |
+| `ask_size` | 小さいです。26.5センチはありますか。 | ちょっと小さいです。26.5センチのサイズはありますか。 | 少しきついので、26.5センチがあるか見てもらえますか。 | 少々きつく感じまして。恐れ入りますが、26.5センチがあるかどうか、確認していただけますか。 |
+| `decide_colour` | はい。黒をはいてみます。 | はい、黒でいいです。はいてみてもいいですか。 | 大丈夫です。黒の26.5センチを、はいてみたいです。 | 黒でも構いません。26.5センチを試着させていただけますか。 |
+| `say_fit` | いいです！これをください。ありがとうございます。 | ちょうどいいです。これをください。ありがとうございます！ | ぴったりです。これにします。探してくださって、ありがとうございます！ | サイズもぴったりです。こちらをいただきます。わざわざ在庫を確認していただき、ありがとうございました。 |
 
 ## ja: health
 
-Stories: `content/packs/health/targets/ja/story/blood_test.ink`, `content/packs/health/targets/ja/story/clinic_visit.ink`, `content/packs/health/targets/ja/story/dentist_booking.ink`, `content/packs/health/targets/ja/story/gym_membership.ink`, `content/packs/health/targets/ja/story/pharmacy_advice.ink`, `content/packs/health/targets/ja/story/physio_session.ink`
+Stories: `content/packs/health/targets/ja/story/blood_test.ink`, `content/packs/health/targets/ja/story/clinic_registration.ink`, `content/packs/health/targets/ja/story/clinic_visit.ink`, `content/packs/health/targets/ja/story/dentist_booking.ink`, `content/packs/health/targets/ja/story/gym_membership.ink`, `content/packs/health/targets/ja/story/pharmacy_advice.ink`, `content/packs/health/targets/ja/story/physio_session.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -2618,6 +2677,15 @@ Stories: `content/packs/health/targets/ja/story/blood_test.ink`, `content/packs/
 | `explain.describe_pain_well` | Health workers need four things: where it hurts, since when, what makes it worse or better, and how bad it is. One word ("back") starts a long round of questions. | Petugas kesihatan perlukan empat perkara: di mana sakit, sejak bila, apa yang buat lebih teruk atau lega, dan teruk mana. Satu perkataan ("belakang") memulakan banyak soalan. |
 | `explain.pain_scale` | Clinics often use a 0 to 10 pain scale: 0 is no pain, 10 is the worst imaginable. A number lets them compare visits. "Very bad" could mean anything. | Klinik selalu guna skala sakit 0 hingga 10: 0 tiada sakit, 10 paling teruk yang boleh dibayangkan. Nombor membolehkan mereka bandingkan setiap lawatan. "Teruk sangat" boleh bermaksud apa sahaja. |
 | `game.physio_return_front.hint` | Time + の + 予約を + 取りたい + のですが (I'd like to book ...) | Masa + の + 予約を + 取りたい + のですが (saya nak tempah ...) |
+| `vocab.初診.meaning` | First visit (to a clinic or hospital). | Lawatan pertama ke klinik. |
+| `episode.clinic_registration.title` | First visit at the clinic | Kali pertama di klinik |
+| `episode.clinic_registration.blurb` | Register at a clinic you've never been to: say it's your first visit, hand over your ID, remember your number, then tell the nurse what's wrong. | Daftar di klinik yang anda tidak pernah pergi: sebut ini kali pertama, serahkan ID, ingat nombor anda, kemudian beritahu jururawat apa masalahnya. |
+| `scene.cr1_the_counter.title` | The counter | Kaunter |
+| `scene.cr2_the_nurse.title` | The nurse | Jururawat |
+| `note.queue` | Your number | Nombor anda |
+| `note.queue.why` | They call numbers, not names. | Mereka panggil nombor, bukan nama. |
+| `explain.register_first` | At a new clinic, you register before you see the doctor: they need your ID (or insurance card) and a short form. Have it ready and the wait is shorter. | Di klinik baru, anda daftar sebelum jumpa doktor: mereka perlukan ID (atau kad insurans) dan borang pendek. Sediakan awal dan masa menunggu lebih singkat. |
+| `game.clinic_wait_back.hint` | ありがとう + ございます。+ place + で + verb (ます)。 | ありがとう + ございます。+ tempat + で + kata kerja (ます)。 |
 
 Model sentences by band (Japanese):
 
@@ -2641,10 +2709,13 @@ Model sentences by band (Japanese):
 | `describe_pain` | 腰が痛いです。3週間です。夕方が痛いです。 | 3週間前から腰が痛くて、仕事のあとの夕方になると、ひどくなるんです。 | 3週間ほど前から、腰に鈍い痛みがあります。一日中デスクに座ったあとの夕方が、いちばんつらいです。 | ここ3週間ほど、腰全体に鈍い痛みが続いておりまして。一日の中で少しずつ強くなり、長時間デスクワークをした夕方にピークになります。 |
 | `rate_pain` | 5ぐらいです。歩くと楽になります。 | 夕方は5ぐらいです。歩き回ると楽になります。 | 夕方で5ぐらい、朝は2ぐらいです。歩くと少し和らぐ気がします。 | 夕方には5ほど、朝一番は2程度です。立ち上がって歩くと、多少和らぐように感じます。 |
 | `check_exercise` | やるとき、痛くてもいいですか。 | 確認ですが、1日2回、10回ずつですね。少し痛くても大丈夫ですか。 | 1日2回、10回ずつですね。伸びている感じがすればいいのか、痛くなったらやめたほうがいいのか、教えていただけますか。 | 1日2回、10回ずつ、承知しました。軽く伸びる感覚があれば適切なのか、痛みが出た場合は中止すべきなのか、伺ってもよろしいでしょうか。 |
+| `say_first_visit` | はい。初診です。 | はい、初めてです。何か書く紙はありますか。 | はい、初診です。問診票に記入したほうがいいですか。 | はい、初めて伺いました。先に問診票などに記入する必要はございますか。 |
+| `hand_id` | はい、保険証です。 | はい、どうぞ。保険証です。これでいいですか。 | はい、保険証です。在留カードも必要ですか。 | こちら、保険証でございます。在留カードもお見せしたほうがよろしいでしょうか。 |
+| `describe_symptom` | のどが痛いです。二日前からです。 | のどが痛いんです。おとといから痛くなりました。 | 二日前からのどが痛くて、朝起きたときが特にひどいんです。 | 二日ほど前からのどの痛みが続いておりまして、特に朝起きたときがいちばんつらいです。 |
 
 ## ja: home-condo
 
-Stories: `content/packs/home-condo/targets/ja/story/aircon_repair.ink`, `content/packs/home-condo/targets/ja/story/barking_dog.ink`, `content/packs/home-condo/targets/ja/story/bbq_booking.ink`, `content/packs/home-condo/targets/ja/story/blocked_car.ink`, `content/packs/home-condo/targets/ja/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ja/story/guardhouse_parcel.ink`, `content/packs/home-condo/targets/ja/story/lift_chat.ink`, `content/packs/home-condo/targets/ja/story/moving_out.ink`, `content/packs/home-condo/targets/ja/story/new_neighbour.ink`, `content/packs/home-condo/targets/ja/story/noisy_renovation.ink`, `content/packs/home-condo/targets/ja/story/visitor_parking.ink`
+Stories: `content/packs/home-condo/targets/ja/story/aircon_repair.ink`, `content/packs/home-condo/targets/ja/story/barking_dog.ink`, `content/packs/home-condo/targets/ja/story/bbq_booking.ink`, `content/packs/home-condo/targets/ja/story/blocked_car.ink`, `content/packs/home-condo/targets/ja/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ja/story/guardhouse_parcel.ink`, `content/packs/home-condo/targets/ja/story/lift_chat.ink`, `content/packs/home-condo/targets/ja/story/moving_out.ink`, `content/packs/home-condo/targets/ja/story/new_neighbour.ink`, `content/packs/home-condo/targets/ja/story/noisy_renovation.ink`, `content/packs/home-condo/targets/ja/story/visitor_parking.ink`, `content/packs/home-condo/targets/ja/story/wifi_down.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -2838,6 +2909,20 @@ Stories: `content/packs/home-condo/targets/ja/story/aircon_repair.ink`, `content
 | `note.parcels.why` | Count before you walk away. | Kira sebelum anda pergi. |
 | `explain.give_your_unit` | Guards and building staff look things up by unit (or room) number, not by your name or what the building looks like. Say the number first, then add the block or floor if it helps. | Pengawal dan staf bangunan cari barang ikut nombor unit, bukan nama anda atau rupa bangunan. Sebut nombor dulu, kemudian tambah blok atau tingkat jika perlu. |
 | `game.guard_goodnight_back.hint` | ありがとう + ございました。+ greeting for the time of day | ありがとう + ございました。+ ucapan ikut masa |
+| `vocab.ルーター.meaning` | Router. | Penghala. |
+| `vocab.点滅.meaning` | Blinking (点滅する = to blink). | Berkelip. |
+| `vocab.作業員.meaning` | Technician; worker (sent to do repairs). | Juruteknik; pekerja. |
+| `vocab.回線.meaning` | Line (phone or internet). | Talian. |
+| `vocab.事前.meaning` | Beforehand; in advance (事前に). | Terlebih dahulu. |
+| `episode.wifi_down.title` | The internet is down | Internet terputus |
+| `episode.wifi_down.blurb` | No internet since this morning. Tell support what is wrong and since when, say what you already tried, then book a technician with one condition. | Tiada internet sejak pagi tadi. Beritahu khidmat pelanggan apa yang rosak dan sejak bila, sebut apa yang anda sudah cuba, kemudian tempah juruteknik dengan satu syarat. |
+| `scene.wd1_the_problem.title` | The problem | Masalah |
+| `scene.wd2_the_booking.title` | The booking | Tempahan |
+| `note.slot` | Technician visit | Lawatan juruteknik |
+| `note.slot.why` | When someone must be home. | Bila seseorang mesti ada di rumah. |
+| `explain.describe_tech_problem` | Support needs three things: what is wrong, since when, and what you can see (a red light, an error message). "It's broken" means they have to ask all three. | Khidmat pelanggan perlukan tiga perkara: apa yang rosak, sejak bila, dan apa yang anda nampak (lampu merah, mesej ralat). "Rosak" sahaja bermakna mereka perlu tanya ketiga-tiganya. |
+| `explain.say_what_you_tried` | When support asks "Have you tried...?", say exactly what you did and what happened. "Yes" alone, or getting annoyed, only adds another round of questions. | Bila khidmat pelanggan tanya "Sudah cuba...?", sebut tepat apa yang anda buat dan apa yang berlaku. "Sudah" sahaja, atau marah, hanya menambah satu pusingan soalan lagi. |
+| `game.wifi_family_message.hint` | Heads up (みんなへ), what is wrong, when they come, who can be home? | Makluman (みんなへ), apa masalah, bila mereka datang, siapa boleh ada di rumah? |
 
 Model sentences by band (Japanese):
 
@@ -2875,10 +2960,13 @@ Model sentences by band (Japanese):
 | `ask_parcel` | こんばんは。荷物がありますか。 | こんばんは。わたしの荷物があると思うんですが、受け取ることはできますか。 | こんばんは。荷物を預かっていただいていると通知が来たので、受け取りに来ました。 | 夜分に失礼いたします。こちらで荷物を預かっていただいているとの通知をいただきまして、受け取りに伺いました。 |
 | `give_unit` | B棟の1203号室です。 | B棟の1203号室です。お願いします。 | B棟の1203号室です。12階の3号室です。 | B棟1203号室で届いているかと思います。12階の3号室です。 |
 | `ask_second` | すみません。荷物は二つですよね。 | すみません、荷物は二つだと思うんですが、小さいほうはどこですか。 | すみません、たしか二つあったと思うんですが。大きい箱と、小さい箱が。 | 恐れ入ります、念のための確認ですが、大きい箱のほかに、小さいお荷物ももう一つあったかと思うのですが。 |
+| `report_fault` | すみません。インターネットがつながりません。今朝からです。 | すみません、家のインターネットが使えないんです。今朝から止まっています。 | 今朝から自宅のインターネットがつながらなくて、ルーターのランプが赤く点滅しているんです。 | 今朝8時ごろから自宅の回線がつながらない状態でして、ルーターのランプが赤く点滅し続けております。 |
+| `already_tried` | はい。電源を切って、つけました。まだ赤です。 | はい、電源を切って、2回つけ直しました。でも、ランプはまだ赤いです。 | はい、コンセントを1分抜いてから、2回再起動しましたが、ランプは赤いままなんです。 | はい、試しました。電源を1分ほど抜いてから2回再起動いたしましたが、ランプは赤く点滅したままです。 |
+| `confirm_slot` | はい、14時から16時で大丈夫です。来る前に電話をください。 | はい、明日の14時から16時でお願いします。来る前に電話してもらえますか。 | 明日の14時から16時で大丈夫です。作業員の方から、30分くらい前に電話をもらえますか。 | ぜひお願いいたします。明日14時から16時で結構です。恐れ入りますが、事前に30分ほど前にお電話をいただくことは可能でしょうか。 |
 
 ## ja: office
 
-Stories: `content/packs/office/targets/ja/story/annual_leave.ink`, `content/packs/office/targets/ja/story/azula_town_hall.ink`, `content/packs/office/targets/ja/story/chatty_colleague.ink`, `content/packs/office/targets/ja/story/extra_task.ink`, `content/packs/office/targets/ja/story/feedback_junior.ink`, `content/packs/office/targets/ja/story/handover_notes.ink`, `content/packs/office/targets/ja/story/meeting_disagree.ink`, `content/packs/office/targets/ja/story/meeting_room.ink`, `content/packs/office/targets/ja/story/new_joiner.ink`, `content/packs/office/targets/ja/story/report_deadline.ink`, `content/packs/office/targets/ja/story/sick_day.ink`, `content/packs/office/targets/ja/story/standup_update.ink`, `content/packs/office/targets/ja/story/team_dinner.ink`
+Stories: `content/packs/office/targets/ja/story/annual_leave.ink`, `content/packs/office/targets/ja/story/azula_coffee.ink`, `content/packs/office/targets/ja/story/azula_town_hall.ink`, `content/packs/office/targets/ja/story/chatty_colleague.ink`, `content/packs/office/targets/ja/story/extra_task.ink`, `content/packs/office/targets/ja/story/feedback_junior.ink`, `content/packs/office/targets/ja/story/handover_notes.ink`, `content/packs/office/targets/ja/story/meeting_disagree.ink`, `content/packs/office/targets/ja/story/meeting_room.ink`, `content/packs/office/targets/ja/story/new_joiner.ink`, `content/packs/office/targets/ja/story/report_deadline.ink`, `content/packs/office/targets/ja/story/sick_day.ink`, `content/packs/office/targets/ja/story/standup_update.ink`, `content/packs/office/targets/ja/story/team_dinner.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -3101,6 +3189,18 @@ Stories: `content/packs/office/targets/ja/story/annual_leave.ink`, `content/pack
 | `note.extra.why` | How long they asked to stay. | Berapa lama mereka minta untuk tinggal. |
 | `explain.ask_for_your_room` | If someone is in a room you booked, start with "Sorry" and say the time you booked. Most people just lost track of time; a calm reminder is enough. | Jika ada orang dalam bilik yang anda tempah, mulakan dengan "Maaf" dan sebut masa tempahan anda. Kebanyakan orang cuma terlupa masa; peringatan yang tenang sudah cukup. |
 | `explain.yes_with_a_time` | You can say yes and still protect your time: agree, then give one clear limit ("My call is at 2:15"). "No" alone, or "Hmm", leaves the other person guessing. | Anda boleh kata ya dan masih jaga masa anda: setuju, kemudian beri satu had yang jelas ("Panggilan saya pukul 2:15"). "Tak boleh" sahaja, atau "Hmm", buat orang lain tertanya-tanya. |
+| `vocab.お先にどうぞ.meaning` | After you; please go first. | Silakan dulu. |
+| `vocab.順調.meaning` | Going well; on track (順調に). | Lancar; mengikut jadual. |
+| `episode.azula_coffee.title` | Coffee with the chairperson | Kopi bersama pengerusi |
+| `episode.azula_coffee.blurb` | The chairperson, Ms Azula, is behind you at the coffee machine. Let her go first, answer "What are you working on?" with one clear thing, then confirm what she asks for. | Pengerusi, Puan Azula, berada di belakang anda di mesin kopi. Beri dia dulu, jawab "Awak buat kerja apa?" dengan satu perkara yang jelas, kemudian sahkan apa yang dia minta. |
+| `scene.ac1_the_pantry.title` | The pantry | Pantri |
+| `scene.ac2_the_corridor.title` | The corridor | Koridor |
+| `note.update` | What she asked for | Apa yang dia minta |
+| `note.update.why` | How long, and by when. She will remember. | Berapa panjang, dan bila. Dia akan ingat. |
+| `explain.let_them_go_first` | Letting a senior person (or anyone in a hurry) go first is a small, friendly gesture in many offices. It is never required, but it opens a conversation nicely. | Memberi orang yang lebih senior (atau sesiapa yang tergesa-gesa) dulu ialah isyarat mesra yang kecil di banyak pejabat. Ia tidak wajib, tetapi membuka perbualan dengan baik. |
+| `explain.answer_with_one_thing` | "What are you working on?" is small talk, but senior people often want a real answer. Name one main thing, add one detail (a date, a goal), and you can ask a question back. | "Awak buat kerja apa?" ialah perbualan ringan, tetapi orang senior selalunya mahu jawapan sebenar. Sebut satu kerja utama, tambah satu butiran (tarikh, matlamat), dan anda boleh tanya balik. |
+| `game.azula_reply_front.hint` | ありがとうございます。+ day + までに + humble verb. | ありがとうございます。+ hari + までに + kata kerja merendah diri. |
+| `game.azula_update_email.hint` | Greeting (会長), what it is (お送りします), the date (予定で), the status (順調). | Salam (会長), apa ia (お送りします), tarikh (予定で), status (順調). |
 
 Model sentences by band (Japanese):
 
@@ -3144,6 +3244,9 @@ Model sentences by band (Japanese):
 | `say_booked` | はい、すみません。2時から予約しています。 | すみません、2時からこの会議室を予約しているんですが、もうすぐ終わりますか。 | お話し中すみません。2時からこちらを予約しているんですが、そろそろ終わりそうですか。 | お話し中、失礼いたします。2時からこちらの会議室を予約しておりまして、そろそろお使い終わりになりますでしょうか。 |
 | `agree_time` | はい、5分ですね。電話は2時15分です。 | 5分なら大丈夫です。電話会議が2時15分からなんです。 | どうぞ、5分なら大丈夫です。ただ、2時15分からお客様と電話なので、それまでに準備したいんです。 | 5分くらいでしたら、どうぞ。ただ、お客様から2時15分にお電話をいただくので、少し準備の時間をいただけると助かります。 |
 | `accept_thanks` | いいえ、大丈夫です。ありがとうございました。 | いえいえ、早く終わってくれて、ありがとうございます。 | いえいえ、こちらこそ。すぐに切り上げてもらって助かりました。 | とんでもないです。すぐに切り上げていただいたおかげで、準備の時間が取れました。 |
+| `offer_turn` | どうぞ、お先に。 | 会長、お先にどうぞ。 | あ、お先にどうぞ。わたしは急いでいませんので。 | 会長、どうぞお先に。わたくしは急ぎませんので。 |
+| `say_project` | 新しい予約アプリです。テストをしています。 | 新しい予約アプリのテストをしています。来月リリースです。 | 主に新しい予約アプリです。来月のリリースに向けて、ユーザーテストをしております。会長は、お忙しい一週間でしたか。 | 主に新しい予約アプリを担当しております。来月のリリースに向けて、ユーザーテストを進めているところです。会長も、今週はお忙しかったのではありませんか。 |
+| `confirm_update` | はい。金曜日までに、A4一枚です。 | はい、金曜日までにA4一枚の報告書を送ります。 | はい、順調です。金曜日の朝までに、A4一枚の報告書をお送りします。 | 順調に進んでおります。金曜日の朝一番に、A4一枚の報告書をメールでお送りいたします。 |
 
 ## ja: social
 
@@ -3685,7 +3788,7 @@ Framework examples (in Malay):
 
 ## ms: daily-life
 
-Stories: `content/packs/daily-life/targets/ms/story/airport_checkin.ink`, `content/packs/daily-life/targets/ms/story/ask_directions.ink`, `content/packs/daily-life/targets/ms/story/card_blocked.ink`, `content/packs/daily-life/targets/ms/story/food_allergy.ink`, `content/packs/daily-life/targets/ms/story/grab_pickup.ink`, `content/packs/daily-life/targets/ms/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ms/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ms/story/lost_wallet.ink`, `content/packs/daily-life/targets/ms/story/mamak_order.ink`, `content/packs/daily-life/targets/ms/story/missed_bus.ink`, `content/packs/daily-life/targets/ms/story/phone_plan.ink`, `content/packs/daily-life/targets/ms/story/post_parcel.ink`, `content/packs/daily-life/targets/ms/story/price_haggle.ink`, `content/packs/daily-life/targets/ms/story/return_item.ink`, `content/packs/daily-life/targets/ms/story/wrong_order.ink`
+Stories: `content/packs/daily-life/targets/ms/story/airport_checkin.ink`, `content/packs/daily-life/targets/ms/story/ask_directions.ink`, `content/packs/daily-life/targets/ms/story/card_blocked.ink`, `content/packs/daily-life/targets/ms/story/food_allergy.ink`, `content/packs/daily-life/targets/ms/story/grab_pickup.ink`, `content/packs/daily-life/targets/ms/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ms/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ms/story/lost_wallet.ink`, `content/packs/daily-life/targets/ms/story/mamak_order.ink`, `content/packs/daily-life/targets/ms/story/missed_bus.ink`, `content/packs/daily-life/targets/ms/story/phone_plan.ink`, `content/packs/daily-life/targets/ms/story/post_parcel.ink`, `content/packs/daily-life/targets/ms/story/price_haggle.ink`, `content/packs/daily-life/targets/ms/story/return_item.ink`, `content/packs/daily-life/targets/ms/story/shoe_size.ink`, `content/packs/daily-life/targets/ms/story/wrong_order.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -3961,6 +4064,16 @@ Stories: `content/packs/daily-life/targets/ms/story/airport_checkin.ink`, `conte
 | `explain.ask_a_stranger` | With a stranger, start with "Excuse me" (or "Sorry"), then ask one short question. People are happy to help when you are polite and quick. | 知らない人には、まず「すみません」と言ってから、短い質問を一つしましょう。ていねいで短いと、相手も気持ちよく助けてくれます。 | To a stranger, first say "excuse me", then ask one short question. Polite and short makes people happy to help. |
 | `explain.say_it_back` | Saying the directions back ("So I go straight and turn left?") is the easiest way to check you understood. It is normal and polite, not rude. | 道をくり返して言う（「まっすぐ行って、左ですね」）のは、わかったかどうか確かめるいちばん簡単な方法です。失礼ではなく、ふつうのことです。 | Repeating the way ("go straight, then left, right?") is the easiest way to check you understood. It is normal, not rude. |
 | `game.directions_message.hint` | Hello (Hai), from where (dari), the way, how long (lebih kurang), what if lost (kalau sesat). | 挨拶（Hai）、どこから（dari）、道順、時間（lebih kurang）、迷ったら（kalau sesat）。 | Greeting (Hai), from where (dari), route, time (about), if lost. |
+| `vocab.muat.meaning` | To fit (the right size). | （サイズが）合う、入る。 | To fit. |
+| `episode.shoe_size.title` | Another size, please | サイズちがいをください | A different size, please |
+| `episode.shoe_size.blurb` | The trainers you like are too small. Ask for a bigger size, say yes to a different colour, then say they fit. | 気に入ったスニーカーが小さいです。大きいサイズを頼んで、ちがう色でもいいと答え、ぴったりだと伝えましょう。 | The trainers you like are small. Ask for a bigger size, say a different colour is OK, and say they fit perfectly. |
+| `scene.ss1_the_shoes.title` | The shoes | くつ | The shoes |
+| `scene.ss2_the_fit.title` | The fit | はき心地 | How they fit |
+| `note.shoe_colour` | Colour in stock | 在庫の色 | Colour in stock |
+| `note.shoe_colour.why` | The only colour they have in your size. | あなたのサイズで、ある色はこれだけです。 | The only colour in your size. |
+| `explain.ask_for_a_size` | In a shop, say the size you want ("Do you have these in 42?"). "Bigger" makes the assistant guess, and it sounds like an order. | お店では、ほしいサイズを言いましょう（「26.5センチはありますか」）。「大きいの」だけだと店員が考えないといけないし、命令のように聞こえます。 | In a shop, say the size you want ("Do you have 26.5 cm?"). Only "a big one" makes the staff guess and sounds like an order. |
+| `explain.decide_clearly` | When someone offers you an option, give a clear yes or no. "Maybe" and "Whatever" leave them waiting. If yes, say what you want next ("Can I try them?"). | 何かをすすめられたら、「はい」か「いいえ」をはっきり言いましょう。「たぶん」や「なんでもいい」だと、相手は待つしかありません。「はい」なら、次にしたいことも言いましょう（「はいてみてもいいですか」）。 | When offered something, say yes or no clearly. With "maybe" or "anything is fine", the other person can only wait. If yes, say what you want next ("Can I try them on?"). |
+| `game.shoe_request.hint` | Excuse me (Maaf), the size (ada saiz), the colour (pun boleh), can I try (boleh saya cuba) | すみません（Maaf）、サイズ（ada saiz）、色（pun boleh）、はいてもいい（boleh saya cuba） | Excuse me, size, colour is fine, may I try |
 
 Model sentences by band (Malay):
 
@@ -4010,10 +4123,13 @@ Model sentences by band (Malay):
 | `ask_way` | Maaf, mak cik. Stesen LRT di mana? | Maaf, mak cik. Boleh tunjuk jalan ke stesen LRT? | Maaf mengganggu, mak cik. Boleh tunjukkan saya jalan ke stesen LRT? | Maaf mengganggu, mak cik. Mak cik tahu tak jalan ke stesen LRT? Bateri telefon saya baru sahaja habis. |
 | `check_way` | Terus, kemudian kiri di bank? | Jadi saya jalan terus, dan belok kiri di bank? | Saya nak pastikan: jalan terus, kemudian belok kiri di bank, betul? | Maksudnya, saya teruskan berjalan dan membelok ke kiri di bank. Betul begitu, mak cik? |
 | `thank_stranger` | Ya! Terima kasih, mak cik! | Ya, terima kasih banyak! Arah mak cik sangat jelas. | Dah, terima kasih kepada mak cik! Senang sangat nak cari. | Sudah! Arah mak cik sangat tepat; kalau tidak, saya pasti sudah sesat. |
+| `ask_size` | Kecil. Ada saiz 42? | Kecil sikit. Ada saiz 42 untuk kasut ini? | Agak ketat. Boleh tolong semak kalau ada saiz 42? | Malangnya, ia sedikit ketat. Bolehkah awak tolong semak sama ada saiz 42 masih ada? |
+| `decide_colour` | Okey. Saya cuba yang hitam. | Okey, hitam pun boleh. Boleh saya cuba? | Tak apa, saya cuba yang hitam saiz 42, ya. | Sebenarnya hitam pun sesuai. Bolehkah saya mencuba saiz 42? |
+| `say_fit` | Bagus! Saya ambil. Terima kasih. | Saiz ini muat. Saya ambil, terima kasih! | Yang ini muat betul-betul. Saya ambil. Terima kasih sebab tolong semak! | Ia muat dengan sempurna. Saya ambil yang ini; terima kasih banyak kerana menyemak stok di belakang. |
 
 ## ms: health
 
-Stories: `content/packs/health/targets/ms/story/blood_test.ink`, `content/packs/health/targets/ms/story/clinic_visit.ink`, `content/packs/health/targets/ms/story/dentist_booking.ink`, `content/packs/health/targets/ms/story/gym_membership.ink`, `content/packs/health/targets/ms/story/pharmacy_advice.ink`, `content/packs/health/targets/ms/story/physio_session.ink`
+Stories: `content/packs/health/targets/ms/story/blood_test.ink`, `content/packs/health/targets/ms/story/clinic_registration.ink`, `content/packs/health/targets/ms/story/clinic_visit.ink`, `content/packs/health/targets/ms/story/dentist_booking.ink`, `content/packs/health/targets/ms/story/gym_membership.ink`, `content/packs/health/targets/ms/story/pharmacy_advice.ink`, `content/packs/health/targets/ms/story/physio_session.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -4141,6 +4257,17 @@ Stories: `content/packs/health/targets/ms/story/blood_test.ink`, `content/packs/
 | `explain.describe_pain_well` | Health workers need four things: where it hurts, since when, what makes it worse or better, and how bad it is. One word ("back") starts a long round of questions. | 医療スタッフが知りたいのは四つです。どこが痛いか、いつからか、何でひどくなるか（楽になるか）、どのくらい痛いか。「腰」の一言だけだと、たくさん質問されることになります。 | Medical staff want four things: where it hurts, since when, what makes it worse (or better), and how bad. Only one word, "back", leads to many questions. |
 | `explain.pain_scale` | Clinics often use a 0 to 10 pain scale: 0 is no pain, 10 is the worst imaginable. A number lets them compare visits. "Very bad" could mean anything. | 病院やクリニックでは、0から10の痛みのスケールがよく使われます。0は痛みなし、10は想像できる最悪の痛みです。数字があると、前回とくらべることができます。「すごく痛い」では、どのくらいかわかりません。 | Clinics often use a 0-10 pain scale: 0 no pain, 10 the worst imaginable. With a number they can compare with last time. "It really hurts" doesn't tell them how much. |
 | `game.physio_return_front.hint` | Boleh + saya + tempah + noun + time? (can I book ...?) | Boleh + saya + tempah + 名詞 + 時期?（〜を予約できますか） | Boleh + saya + tempah + noun + time? (can I book ...?) |
+| `vocab.kali pertama.meaning` | The first time. | 初めて。 | The first time. |
+| `vocab.isi borang.meaning` | To fill in a form. | 用紙に記入する。 | To fill in a form. |
+| `vocab.daftar.meaning` | To register. | 登録する、受付をする。 | To register. |
+| `episode.clinic_registration.title` | First visit at the clinic | クリニックの初診 | First visit at the clinic |
+| `episode.clinic_registration.blurb` | Register at a clinic you've never been to: say it's your first visit, hand over your ID, remember your number, then tell the nurse what's wrong. | 初めてのクリニックで受付をします。初診だと伝えて、保険証を出し、番号を覚えて、看護師さんにどこが悪いかを話しましょう。 | Register at a clinic for the first time. Say it is your first visit, show your insurance card, remember your number, and tell the nurse what is wrong. |
+| `scene.cr1_the_counter.title` | The counter | 受付 | Reception |
+| `scene.cr2_the_nurse.title` | The nurse | 看護師 | The nurse |
+| `note.queue` | Your number | あなたの番号 | Your number |
+| `note.queue.why` | They call numbers, not names. | 名前ではなく、番号で呼ばれます。 | They call you by number, not by name. |
+| `explain.register_first` | At a new clinic, you register before you see the doctor: they need your ID (or insurance card) and a short form. Have it ready and the wait is shorter. | 初めてのクリニックでは、先生に診てもらう前に受付をします。身分証明書（日本では保険証）と問診票が必要です。準備しておくと、早く終わります。 | At a clinic for the first time, you register before seeing the doctor. They need ID (in Japan, the insurance card) and a questionnaire. Having them ready makes it faster. |
+| `game.clinic_wait_back.hint` | Terima kasih, + saya + verb + place. | Terima kasih, + saya + 動詞 + 場所.（ここで〜します） | Thank you, + I + verb + place. |
 
 Model sentences by band (Malay):
 
@@ -4164,10 +4291,13 @@ Model sentences by band (Malay):
 | `describe_pain` | Belakang bawah saya sakit. Sudah tiga minggu. Teruk waktu petang. | Belakang bawah saya sakit sejak tiga minggu. Jadi lebih teruk waktu petang, lepas kerja. | Saya rasa sakit tumpul di belakang bawah sejak lebih kurang tiga minggu. Paling teruk waktu petang, selepas seharian di meja. | Sejak tiga minggu lalu, saya mengalami sakit tumpul di seluruh belakang bawah; ia bertambah sepanjang hari dan memuncak pada waktu petang, selepas berjam-jam di meja. |
 | `rate_pain` | Lebih kurang 5. Jalan buat ia lega. | Lebih kurang 5 waktu petang. Lebih baik bila saya jalan-jalan. | Sekitar 5 waktu petang, mungkin 2 waktu pagi. Berjalan nampaknya melegakannya. | Saya rasa 5 menjelang petang, turun ke 2 awal pagi. Bangun dan berjalan seolah-olah melegakannya sedikit. |
 | `check_exercise` | Okey ke kalau sakit masa buat? | Saya nak semak: 10 kali, dua kali sehari. Okey ke kalau sakit sikit? | Jadi, 10 kali, dua kali sehari. Patutkah saya rasa regangan, atau berhenti kalau mula sakit? | Sepuluh ulangan, dua kali sehari; saya faham. Adakah saya sepatutnya merasa regangan yang lembut, atau perlu berhenti jika ia menjadi sakit? |
+| `say_first_visit` | Ya. Kali pertama. | Ya, ini kali pertama. Saya perlu isi borang? | Ya, ini kali pertama saya di sini. Ada borang yang saya perlu isi? | Ya, ini lawatan pertama saya; adakah borang pendaftaran yang perlu saya isi dahulu? |
+| `hand_id` | Ini pasport saya. | Nah. Ini pasport saya. Boleh? | Boleh, ini pasport saya. Saya tak ada IC. Tak apa, kan? | Sudah tentu, ini pasport saya. Saya tidak mempunyai IC kerana saya bukan warganegara; harap tidak menjadi masalah? |
+| `describe_symptom` | Tekak saya sakit. Sudah dua hari. | Saya sakit tekak. Mula dua hari lepas. | Saya sakit tekak sejak dua hari lepas, dan lebih teruk waktu pagi. | Saya mengalami sakit tekak sejak dua hari lalu; ia paling teruk sebaik sahaja bangun pagi. |
 
 ## ms: home-condo
 
-Stories: `content/packs/home-condo/targets/ms/story/aircon_repair.ink`, `content/packs/home-condo/targets/ms/story/barking_dog.ink`, `content/packs/home-condo/targets/ms/story/bbq_booking.ink`, `content/packs/home-condo/targets/ms/story/blocked_car.ink`, `content/packs/home-condo/targets/ms/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ms/story/guardhouse_parcel.ink`, `content/packs/home-condo/targets/ms/story/lift_chat.ink`, `content/packs/home-condo/targets/ms/story/moving_out.ink`, `content/packs/home-condo/targets/ms/story/new_neighbour.ink`, `content/packs/home-condo/targets/ms/story/noisy_renovation.ink`, `content/packs/home-condo/targets/ms/story/visitor_parking.ink`
+Stories: `content/packs/home-condo/targets/ms/story/aircon_repair.ink`, `content/packs/home-condo/targets/ms/story/barking_dog.ink`, `content/packs/home-condo/targets/ms/story/bbq_booking.ink`, `content/packs/home-condo/targets/ms/story/blocked_car.ink`, `content/packs/home-condo/targets/ms/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ms/story/guardhouse_parcel.ink`, `content/packs/home-condo/targets/ms/story/lift_chat.ink`, `content/packs/home-condo/targets/ms/story/moving_out.ink`, `content/packs/home-condo/targets/ms/story/new_neighbour.ink`, `content/packs/home-condo/targets/ms/story/noisy_renovation.ink`, `content/packs/home-condo/targets/ms/story/visitor_parking.ink`, `content/packs/home-condo/targets/ms/story/wifi_down.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -4352,6 +4482,18 @@ Stories: `content/packs/home-condo/targets/ms/story/aircon_repair.ink`, `content
 | `note.parcels.why` | Count before you walk away. | 帰る前に数を確かめましょう。 | Check the number before you leave. |
 | `explain.give_your_unit` | Guards and building staff look things up by unit (or room) number, not by your name or what the building looks like. Say the number first, then add the block or floor if it helps. | 管理人や警備の人は、名前や建物の見た目ではなく、部屋番号で探します。まず番号を言い、必要なら棟や階をつけ加えましょう。 | Building staff search by room number, not by name or how the building looks. Say the number first, and add the building or floor if needed. |
 | `game.guard_goodnight_back.hint` | Terima kasih, + selamat + time of day! | Terima kasih, + selamat + 時間帯!（〜のあいさつ） | Thank you, + good + time of day! |
+| `vocab.penghala.meaning` | Router. | ルーター。 | Router. |
+| `vocab.berkelip.meaning` | To blink (a light). | 点滅する。 | To blink. |
+| `vocab.talian.meaning` | (Phone or internet) line. | 回線。 | Line. |
+| `episode.wifi_down.title` | The internet is down | ネットがつながらない | The internet does not connect |
+| `episode.wifi_down.blurb` | No internet since this morning. Tell support what is wrong and since when, say what you already tried, then book a technician with one condition. | 今朝からネットがつながりません。何が、いつからおかしいかをサポートに伝え、もう試したことを言って、条件を一つつけて作業員の訪問を予約しましょう。 | No internet since this morning. Tell support what is wrong and since when, say what you already tried, and book a visit with one condition. |
+| `scene.wd1_the_problem.title` | The problem | 問題 | The problem |
+| `scene.wd2_the_booking.title` | The booking | 予約 | The booking |
+| `note.slot` | Technician visit | 訪問の時間 | Visit time |
+| `note.slot.why` | When someone must be home. | だれかが家にいなければならない時間です。 | When someone needs to be home. |
+| `explain.describe_tech_problem` | Support needs three things: what is wrong, since when, and what you can see (a red light, an error message). "It's broken" means they have to ask all three. | サポートが知りたいのは三つです。何がおかしいか、いつからか、何が見えるか（赤いランプ、エラーメッセージ）。「壊れました」だけだと、三つとも質問しなければなりません。 | Support wants three things: what is wrong, since when, and what you see (a red light, an error message). With only "it broke", they must ask all three. |
+| `explain.say_what_you_tried` | When support asks "Have you tried...?", say exactly what you did and what happened. "Yes" alone, or getting annoyed, only adds another round of questions. | 「〜は試しましたか」と聞かれたら、何をして、どうなったかを具体的に言いましょう。「はい」だけや、いらいらした答えだと、また質問が増えるだけです。 | When asked "Did you try ...?", say concretely what you did and what happened. Only "yes" or an irritated answer just adds more questions. |
+| `game.wifi_family_message.hint` | Heads up (Makluman), what is wrong, when they come, who can be home? | お知らせ（Makluman）、何が問題か、いつ来るか、だれが家にいられるか | Notice, the problem, when they come, who can be home |
 
 Model sentences by band (Malay):
 
@@ -4389,10 +4531,13 @@ Model sentences by band (Malay):
 | `ask_parcel` | Helo. Barang saya ada di sini. Boleh saya ambil? | Hai, saya rasa barang saya ada di sini. Boleh saya ambil? | Hai, saya dapat notifikasi yang barang saya ditinggalkan di sini. Boleh saya ambil? | Hai, saya menerima notifikasi bahawa ada barang ditinggalkan untuk saya di sini. Bolehkah saya mengambilnya? |
 | `give_unit` | Unit B-12-3. | Untuk Unit B-12-3, ya. | Untuk Unit B-12-3. Blok B, tingkat dua belas. | Sepatutnya atas nama Unit B-12-3; iaitu Blok B, tingkat dua belas, unit tiga. |
 | `ask_second` | Maaf. Saya ada dua kotak, kan? | Maaf, saya rasa ada dua kotak. Yang kecil di mana? | Maaf, saya rasa ada dua kotak untuk saya: satu besar dan satu kecil? | Maaf, sekadar memastikan: rasanya sepatutnya ada dua, kotak besar dan satu lagi yang lebih kecil? |
+| `report_fault` | Hai. Internet saya tak boleh guna. Sejak pagi tadi. | Hai, internet rumah saya tak jalan. Ia mati pagi tadi. | Hai, internet rumah saya terputus sejak pagi tadi, dan lampu pada penghala berkelip merah. | Hai, talian internet rumah kami terputus sejak lebih kurang pukul 8 pagi; penghala itu menunjukkan lampu merah yang berkelip-kelip. |
+| `already_tried` | Sudah. Saya tutup dan buka. Lampu masih merah. | Sudah, saya tutup dan buka dua kali. Lampu masih merah. | Ya, saya sudah cabut plag selama seminit dan hidupkan semula dua kali, tapi lampu masih merah. | Sudah: saya mencabut plag selama seminit penuh dan menghidupkannya semula dua kali, tetapi lampunya masih berkelip merah. |
+| `confirm_slot` | Ya, pukul 2 hingga 4 okey. Tolong telefon saya dulu. | Ya, esok pukul 2 hingga 4 boleh. Boleh dia telefon saya sebelum datang? | Ya, esok antara pukul 2 dan 4 sesuai. Boleh juruteknik itu telefon saya lebih kurang 30 minit sebelum datang? | Ya, sila; esok antara pukul 2 dan 4 sesuai untuk saya. Adakah mungkin juruteknik itu menelefon saya setengah jam lebih awal? |
 
 ## ms: office
 
-Stories: `content/packs/office/targets/ms/story/annual_leave.ink`, `content/packs/office/targets/ms/story/azula_town_hall.ink`, `content/packs/office/targets/ms/story/chatty_colleague.ink`, `content/packs/office/targets/ms/story/extra_task.ink`, `content/packs/office/targets/ms/story/feedback_junior.ink`, `content/packs/office/targets/ms/story/handover_notes.ink`, `content/packs/office/targets/ms/story/meeting_disagree.ink`, `content/packs/office/targets/ms/story/meeting_room.ink`, `content/packs/office/targets/ms/story/new_joiner.ink`, `content/packs/office/targets/ms/story/report_deadline.ink`, `content/packs/office/targets/ms/story/sick_day.ink`, `content/packs/office/targets/ms/story/standup_update.ink`, `content/packs/office/targets/ms/story/team_dinner.ink`
+Stories: `content/packs/office/targets/ms/story/annual_leave.ink`, `content/packs/office/targets/ms/story/azula_coffee.ink`, `content/packs/office/targets/ms/story/azula_town_hall.ink`, `content/packs/office/targets/ms/story/chatty_colleague.ink`, `content/packs/office/targets/ms/story/extra_task.ink`, `content/packs/office/targets/ms/story/feedback_junior.ink`, `content/packs/office/targets/ms/story/handover_notes.ink`, `content/packs/office/targets/ms/story/meeting_disagree.ink`, `content/packs/office/targets/ms/story/meeting_room.ink`, `content/packs/office/targets/ms/story/new_joiner.ink`, `content/packs/office/targets/ms/story/report_deadline.ink`, `content/packs/office/targets/ms/story/sick_day.ink`, `content/packs/office/targets/ms/story/standup_update.ink`, `content/packs/office/targets/ms/story/team_dinner.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -4617,6 +4762,19 @@ Stories: `content/packs/office/targets/ms/story/annual_leave.ink`, `content/pack
 | `note.extra.why` | How long they asked to stay. | あとどのくらい使いたいと言ったかです。 | How much longer they said they wanted to use it. |
 | `explain.ask_for_your_room` | If someone is in a room you booked, start with "Sorry" and say the time you booked. Most people just lost track of time; a calm reminder is enough. | 予約した部屋にだれかいたら、「すみません」と言って、予約した時間を伝えましょう。たいていは時間を忘れていただけなので、落ち着いて伝えれば十分です。 | If someone is in a room you booked, say "excuse me" and tell them the booked time. Usually they just forgot the time, so a calm reminder is enough. |
 | `explain.yes_with_a_time` | You can say yes and still protect your time: agree, then give one clear limit ("My call is at 2:15"). "No" alone, or "Hmm", leaves the other person guessing. | 「いいですよ」と言いながら、自分の時間も守れます。まず受け入れて、それからはっきりした条件を一つ（「2時15分から電話です」）伝えましょう。「だめです」や「うーん」だけだと、相手は困ります。 | You can say "OK" and still protect your time. First accept, then give one clear condition ("my call is from 2:15"). Only "no" or "hmm" leaves the other person stuck. |
+| `vocab.silakan.meaning` | Please (go ahead); after you. | どうぞ。 | Please, go ahead. |
+| `vocab.pelancaran.meaning` | Launch (of a product). | 発売、リリース。 | Launch. |
+| `vocab.mengikut jadual.meaning` | On schedule; on track. | 予定どおり、順調に。 | On schedule. |
+| `episode.azula_coffee.title` | Coffee with the chairperson | 会長とコーヒー | Coffee with the chairperson |
+| `episode.azula_coffee.blurb` | The chairperson, Ms Azula, is behind you at the coffee machine. Let her go first, answer "What are you working on?" with one clear thing, then confirm what she asks for. | コーヒーマシンで、うしろにアズーラ会長が。先をゆずり、「どんな仕事を？」に一つのことをはっきり答えて、頼まれたことを確認しましょう。 | At the coffee machine, Chairperson Azula is behind you. Let her go first, answer "What work are you doing?" with one clear thing, and confirm what she asks. |
+| `scene.ac1_the_pantry.title` | The pantry | 給湯室 | The kitchenette |
+| `scene.ac2_the_corridor.title` | The corridor | 廊下 | The corridor |
+| `note.update` | What she asked for | 頼まれたこと | What you were asked |
+| `note.update.why` | How long, and by when. She will remember. | どのくらいの長さで、いつまでか。会長は覚えています。 | How long and by when. The chairperson will remember. |
+| `explain.let_them_go_first` | Letting a senior person (or anyone in a hurry) go first is a small, friendly gesture in many offices. It is never required, but it opens a conversation nicely. | 目上の人（や急いでいる人）に先をゆずるのは、多くの職場でよくある、ちょっとした気づかいです。必ずではありませんが、会話のいいきっかけになります。 | Letting a superior (or someone in a hurry) go first is a small courtesy common in many workplaces. Not required, but a good start for a conversation. |
+| `explain.answer_with_one_thing` | "What are you working on?" is small talk, but senior people often want a real answer. Name one main thing, add one detail (a date, a goal), and you can ask a question back. | 「どんな仕事を？」は雑談ですが、上の人はちゃんとした答えを聞きたいことが多いです。いちばん大きな仕事を一つ言い、くわしいことを一つ（日付や目的）加え、相手にも質問できます。 | "What work are you doing?" is chit-chat, but superiors often want a real answer. Name your one main job, add one detail (a date, a goal), and you may ask back. |
+| `game.azula_reply_front.hint` | Terima kasih, + saya + verb + sebelum + day. | Terima kasih, + saya + 動詞 + sebelum + 曜日.（〜までに〜します） | Thank you, + I + verb + before + day. |
+| `game.azula_update_email.hint` | Greeting (Puan), what it is (ini laporan), the date (pada), the status (mengikut jadual). | あいさつ（Puan）、何か（ini laporan）、日付（pada）、状況（mengikut jadual）。 | Greeting, what it is, date, status. |
 
 Model sentences by band (Malay):
 
@@ -4660,6 +4818,9 @@ Model sentences by band (Malay):
 | `say_booked` | Ya, maaf. Saya tempah bilik ini pukul 2. | Maaf, saya tempah bilik ini untuk pukul 2. Awak dah nak habis? | Maaf ganggu. Saya sudah tempah bilik ini dari pukul 2. Hampir selesai? | Maaf mengganggu, tetapi saya rasa bilik ini sudah saya tempah dari pukul 2. Adakah awak akan selesai tidak lama lagi? |
 | `agree_time` | Okey. Lima minit. Panggilan saya pukul 2:15. | Okey, lima minit tak apa. Panggilan saya mula pukul 2:15. | Boleh, lima minit tak apa. Pelanggan saya telefon pukul 2:15, jadi saya perlu bersiap sebelum itu. | Tiada masalah, ambillah lima minit. Tetapi pelanggan saya akan menelefon pada 2:15, jadi saya perlukan sedikit masa untuk bersiap. |
 | `accept_thanks` | Tak apa. Terima kasih juga. | Tak apa! Terima kasih sebab habis cepat. | Tak mengapa. Terima kasih sebab selesaikan dengan cepat. | Tidak mengapa. Terima kasih kerana menyelesaikannya dengan cepat; saya sempat bersiap. |
+| `offer_turn` | Silakan, puan dulu. | Silakan dulu, Puan Azula. | Oh, silakan dulu, puan. Saya tak tergesa-gesa. | Silakan, Puan Azula. Saya langsung tidak tergesa-gesa. |
+| `say_project` | Aplikasi tempahan baru. Saya uji aplikasi itu. | Saya uji aplikasi tempahan yang baru. Kami lancar bulan depan. | Kebanyakannya aplikasi tempahan baru. Saya menjalankan ujian pengguna sebelum pelancaran bulan depan. Puan pula, minggu ini sibuk? | Terutamanya aplikasi tempahan baru: saya sedang menjalankan ujian pengguna menjelang pelancaran bulan depan. Adakah minggu ini sibuk untuk puan? |
+| `confirm_update` | Ya. Satu muka surat, sebelum Jumaat. | Ya, saya hantar laporan satu muka surat sebelum Jumaat. | Ya, semuanya mengikut jadual; puan akan terima laporan satu muka surat itu pagi Jumaat. | Semuanya berjalan mengikut jadual; laporan satu muka surat itu akan berada dalam peti masuk puan awal pagi Jumaat. |
 
 ## ms: social
 

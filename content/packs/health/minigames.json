@@ -52,5 +52,23 @@
       "last",
       "cancel"
     ]
+  },
+  "clinic_wait_back": {
+    "type": "sentence_builder",
+    "direction": "back",
+    "target": "Thank you, I will wait here.",
+    "distractors": [
+      "go",
+      "there"
+    ]
+  },
+  "clinic_words": {
+    "type": "vocab_quiz",
+    "words": [
+      "passport",
+      "allergy",
+      "fill in"
+    ],
+    "count": 3
   }
 }

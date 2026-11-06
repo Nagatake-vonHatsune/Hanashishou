@@ -1850,5 +1850,71 @@
         "bersama"
       ]
     }
+  },
+  "silakan": {
+    "band": 2,
+    "pos": "phrase",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "silakan dulu"
+    ],
+    "examples": {
+      "1": "Silakan.",
+      "2": "Silakan dulu, Puan Azula."
+    },
+    "gap": {
+      "sentence": "___ dulu, Puan Azula.",
+      "distractors": [
+        "Selamat",
+        "Sila-sila"
+      ],
+      "answer": "Silakan"
+    }
+  },
+  "pelancaran": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "pelancaran bulan depan"
+    ],
+    "examples": {
+      "2": "Pelancaran bulan depan.",
+      "3": "Kami uji aplikasi itu sebelum pelancaran bulan depan."
+    },
+    "gap": {
+      "sentence": "Ujian itu sebelum ___ bulan depan.",
+      "distractors": [
+        "pelanggaran",
+        "pelantikan"
+      ]
+    }
+  },
+  "mengikut jadual": {
+    "band": 4,
+    "pos": "phrase",
+    "synonyms": [
+      "lancar"
+    ],
+    "antonyms": [
+      "lewat"
+    ],
+    "collocations": [
+      "berjalan mengikut jadual"
+    ],
+    "examples": {
+      "3": "Projek ini mengikut jadual.",
+      "4": "Semuanya berjalan mengikut jadual."
+    },
+    "gap": {
+      "sentence": "Semuanya berjalan mengikut ___.",
+      "distractors": [
+        "jadi",
+        "jalan"
+      ],
+      "answer": "jadual"
+    }
   }
 }

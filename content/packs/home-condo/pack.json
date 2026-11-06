@@ -30,6 +30,10 @@
     "Management": {
       "name": "Management office",
       "avatar": "🏢"
+    },
+    "Support": {
+      "name": "MyNet support",
+      "avatar": "📶"
     }
   },
   "chapters": [
@@ -260,6 +264,25 @@
           ],
           "emoji": "📦",
           "level": "starter"
+        },
+        {
+          "id": "wifi_down",
+          "story": "wifi_down",
+          "minutes": 7,
+          "scenes": [
+            {
+              "id": "wd1_the_problem",
+              "minutes": 4,
+              "emoji": "📶🔴📞"
+            },
+            {
+              "id": "wd2_the_booking",
+              "minutes": 3,
+              "emoji": "🧑‍🔧📅✅"
+            }
+          ],
+          "level": "core",
+          "emoji": "📶"
         }
       ]
     }

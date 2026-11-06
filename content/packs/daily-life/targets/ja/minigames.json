@@ -174,5 +174,30 @@
       "学校の角を右です。",
       "とても遠いです。"
     ]
+  },
+  "shoe_request": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "すみません、",
+        "role": "opener"
+      },
+      {
+        "text": "これの26.5センチはありますか。",
+        "role": "request"
+      },
+      {
+        "text": "黒でもいいです。",
+        "role": "condition"
+      },
+      {
+        "text": "はいてみてもいいですか。",
+        "role": "check"
+      }
+    ],
+    "distractors": [
+      "大きいの。早く。",
+      "色はなんでもいいです。"
+    ]
   }
 }

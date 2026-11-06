@@ -52,5 +52,23 @@
       "先週",
       "やめたい"
     ]
+  },
+  "clinic_wait_back": {
+    "type": "sentence_builder",
+    "direction": "back",
+    "target": "ありがとう ございます。 ここで 待ちます。",
+    "distractors": [
+      "あそこで",
+      "帰ります"
+    ]
+  },
+  "clinic_words": {
+    "type": "vocab_quiz",
+    "words": [
+      "初診",
+      "保険証",
+      "受付"
+    ],
+    "count": 3
   }
 }

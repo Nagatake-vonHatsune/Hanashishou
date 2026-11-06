@@ -549,5 +549,102 @@
         "humble_keigo"
       ]
     }
+  },
+  "say_first_visit": {
+    "1": {
+      "text": "はい。初診です。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "はい、初めてです。何か書く紙はありますか。",
+      "features": [
+        "basic_statement",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "はい、初診です。問診票に記入したほうがいいですか。",
+      "features": [
+        "adds_detail",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "はい、初めて伺いました。先に問診票などに記入する必要はございますか。",
+      "features": [
+        "adds_detail",
+        "softer_modal",
+        "indirect_request",
+        "humble_keigo"
+      ]
+    }
+  },
+  "hand_id": {
+    "1": {
+      "text": "はい、保険証です。",
+      "features": [
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "はい、どうぞ。保険証です。これでいいですか。",
+      "features": [
+        "basic_statement",
+        "tag_check"
+      ]
+    },
+    "3": {
+      "text": "はい、保険証です。在留カードも必要ですか。",
+      "features": [
+        "positive_agreement",
+        "gives_reason",
+        "tag_check"
+      ]
+    },
+    "4": {
+      "text": "こちら、保険証でございます。在留カードもお見せしたほうがよろしいでしょうか。",
+      "features": [
+        "positive_agreement",
+        "explains_why",
+        "hedge",
+        "humble_keigo"
+      ]
+    }
+  },
+  "describe_symptom": {
+    "1": {
+      "text": "のどが痛いです。二日前からです。",
+      "features": [
+        "basic_statement",
+        "duration"
+      ]
+    },
+    "2": {
+      "text": "のどが痛いんです。おとといから痛くなりました。",
+      "features": [
+        "precise_noun",
+        "duration"
+      ]
+    },
+    "3": {
+      "text": "二日前からのどが痛くて、朝起きたときが特にひどいんです。",
+      "features": [
+        "precise_noun",
+        "duration",
+        "specifies_time"
+      ]
+    },
+    "4": {
+      "text": "二日ほど前からのどの痛みが続いておりまして、特に朝起きたときがいちばんつらいです。",
+      "features": [
+        "precise_noun",
+        "duration",
+        "natural_idiom",
+        "specifies_time",
+        "humble_keigo"
+      ]
+    }
   }
 }

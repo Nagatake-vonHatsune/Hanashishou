@@ -286,5 +286,39 @@
       "bersiap"
     ],
     "count": 3
+  },
+  "azula_reply_front": {
+    "type": "sentence_builder",
+    "direction": "front",
+    "target": "Terima kasih, saya hantar sebelum Jumaat.",
+    "distractors": [
+      "Isnin",
+      "mungkin"
+    ]
+  },
+  "azula_update_email": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Puan Azula,",
+        "role": "opener"
+      },
+      {
+        "text": "ini laporan satu muka surat tentang aplikasi tempahan.",
+        "role": "detail"
+      },
+      {
+        "text": "Ujian pengguna tamat pada 20 haribulan,",
+        "role": "time"
+      },
+      {
+        "text": "dan kami mengikut jadual untuk pelancaran.",
+        "role": "check"
+      }
+    ],
+    "distractors": [
+      "Maaf, laporan ini sangat panjang.",
+      "Sila balas SEGERA!!"
+    ]
   }
 }

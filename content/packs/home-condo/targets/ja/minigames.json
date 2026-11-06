@@ -138,5 +138,39 @@
       "おはよう",
       "ください"
     ]
+  },
+  "wifi_family_message": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "みんなへ：",
+        "role": "opener"
+      },
+      {
+        "text": "回線の問題で、ネットがつながりません。",
+        "role": "detail"
+      },
+      {
+        "text": "明日の14時から16時に作業員が来ます。",
+        "role": "time"
+      },
+      {
+        "text": "だれか家にいられますか。",
+        "role": "check"
+      }
+    ],
+    "distractors": [
+      "全部マイネットのせい！",
+      "いつ直るかわかりません。"
+    ]
+  },
+  "wifi_words": {
+    "type": "vocab_quiz",
+    "words": [
+      "ルーター",
+      "点滅",
+      "回線"
+    ],
+    "count": 3
   }
 }
