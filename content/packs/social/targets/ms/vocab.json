@@ -278,6 +278,7 @@
     "band": 2,
     "pos": "noun",
     "synonyms": [
+      "kru",
       "pasukan"
     ],
     "antonyms": [],
@@ -292,9 +293,12 @@
     "gap": {
       "sentence": "___ lampu perlu tahu lagu encore.",
       "distractors": [
-        "Kru kereta",
+        "Kereta",
         "Kerusi"
       ]
+    },
+    "notes": {
+      "kru": "the Kamus Dewan spelling; both are in common use"
     }
   },
   "bunga api": {
@@ -1802,6 +1806,169 @@
         "pedas"
       ],
       "answer": "perang"
+    }
+  },
+  "lepak": {
+    "band": 1,
+    "pos": "verb",
+    "synonyms": [
+      "santai"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "jom lepak",
+      "lepak di mamak"
+    ],
+    "examples": {
+      "1": "Jom lepak lepas kerja!",
+      "2": "Kami selalu lepak di kedai mamak hujung minggu."
+    },
+    "gap": {
+      "sentence": "Malam ni kita ___ di mamak, nak ikut?",
+      "distractors": [
+        "lepas",
+        "lekap"
+      ]
+    }
+  },
+  "lama tak jumpa": {
+    "band": 1,
+    "pos": "expression",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "eh, lama tak jumpa"
+    ],
+    "examples": {
+      "1": "Eh, lama tak jumpa!",
+      "3": "Lama sungguh kita tak berjumpa; kali terakhir rasanya di majlis kahwin Aini."
+    },
+    "gap": {
+      "sentence": "Eh, Rahman! ___! Apa khabar?",
+      "answer": "Lama tak jumpa",
+      "distractors": [
+        "Jumpa lagi",
+        "Lama lagi"
+      ]
+    }
+  },
+  "mana ada": {
+    "band": 2,
+    "pos": "expression",
+    "synonyms": [
+      "tak adalah"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "mana ada, biasa saja"
+    ],
+    "examples": {
+      "2": "Mana ada! Biasa saja.",
+      "3": "Mana ada saya marah; saya cuma penat."
+    },
+    "gap": {
+      "sentence": "Wah, cantiknya baju awak! ___, baju lama saja.",
+      "answer": "Mana ada",
+      "distractors": [
+        "Mana satu",
+        "Ada apa"
+      ]
+    }
+  },
+  "buah tangan": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "oleh-oleh",
+      "cenderamata"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "bawa buah tangan",
+      "buah tangan dari Jepun"
+    ],
+    "examples": {
+      "3": "Saya bawa sedikit buah tangan dari Jepun.",
+      "4": "Kalau berkunjung ke rumah orang, elok bawa buah tangan walaupun sedikit."
+    },
+    "gap": {
+      "sentence": "Jangan datang tangan kosong; bawa ___ sikit.",
+      "distractors": [
+        "buah hati",
+        "tangan kanan"
+      ]
+    }
+  },
+  "kepala batu": {
+    "band": 3,
+    "pos": "adjective",
+    "synonyms": [
+      "degil",
+      "keras kepala"
+    ],
+    "antonyms": [
+      "dengar kata"
+    ],
+    "collocations": [
+      "memang kepala batu"
+    ],
+    "examples": {
+      "3": "Adik saya memang kepala batu, tak mahu dengar nasihat.",
+      "4": "Jangan jadi kepala batu; cuba dengar pendapat orang lain dulu."
+    },
+    "gap": {
+      "sentence": "Dia tak mahu dengar nasihat sesiapa, memang ___.",
+      "distractors": [
+        "kepala angin",
+        "batu api"
+      ]
+    },
+    "notes": {
+      "kepala angin": "hot-headed, quick to lose control",
+      "batu api": "someone who stirs up trouble"
+    }
+  },
+  "mulut murai": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "si mulut murai"
+    ],
+    "examples": {
+      "3": "Dia memang mulut murai, dari pagi tak berhenti bercakap.",
+      "4": "Rahsia itu cepat tersebar kerana ada mulut murai dalam kumpulan kita."
+    },
+    "gap": {
+      "sentence": "Dari pagi dia tak berhenti bercakap, memang ___.",
+      "distractors": [
+        "mulut manis",
+        "murah hati"
+      ]
+    }
+  },
+  "tangan kosong": {
+    "band": 3,
+    "pos": "adjective",
+    "synonyms": [],
+    "antonyms": [
+      "bawa buah tangan"
+    ],
+    "collocations": [
+      "datang tangan kosong",
+      "pulang tangan kosong"
+    ],
+    "examples": {
+      "3": "Tak elok datang tangan kosong ke rumah terbuka.",
+      "4": "Selepas tiga jam memancing, kami pulang dengan tangan kosong."
+    },
+    "gap": {
+      "sentence": "Saya malu datang ___, jadi saya beli kuih.",
+      "distractors": [
+        "tangan terbuka",
+        "kaki ayam"
+      ]
     }
   }
 }

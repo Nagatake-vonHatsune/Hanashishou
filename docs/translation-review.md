@@ -4093,6 +4093,10 @@ Stories: `content/packs/daily-life/targets/ms/story/airport_checkin.ink`, `conte
 | `explain.ask_for_a_size` | In a shop, say the size you want ("Do you have these in 42?"). "Bigger" makes the assistant guess, and it sounds like an order. | お店では、ほしいサイズを言いましょう（「26.5センチはありますか」）。「大きいの」だけだと店員が考えないといけないし、命令のように聞こえます。 | In a shop, say the size you want ("Do you have 26.5 cm?"). Only "a big one" makes the staff guess and sounds like an order. |
 | `explain.decide_clearly` | When someone offers you an option, give a clear yes or no. "Maybe" and "Whatever" leave them waiting. If yes, say what you want next ("Can I try them?"). | 何かをすすめられたら、「はい」か「いいえ」をはっきり言いましょう。「たぶん」や「なんでもいい」だと、相手は待つしかありません。「はい」なら、次にしたいことも言いましょう（「はいてみてもいいですか」）。 | When offered something, say yes or no clearly. With "maybe" or "anything is fine", the other person can only wait. If yes, say what you want next ("Can I try them on?"). |
 | `game.shoe_request.hint` | Excuse me (Maaf), the size (ada saiz), the colour (pun boleh), can I try (boleh saya cuba) | すみません（Maaf）、サイズ（ada saiz）、色（pun boleh）、はいてもいい（boleh saya cuba） | Excuse me, size, colour is fine, may I try |
+| `vocab.tapau.meaning` | To take away (food). From Cantonese; everyone in Malaysia says it. | （食べ物を）持ち帰りにする。広東語由来で、マレーシアではだれもが使う。 | To take (food) home. From Cantonese, and in Malaysia everyone uses it. |
+| `vocab.teh tarik.meaning` | Teh tarik: sweet, frothy 'pulled' milk tea. | テ・タリッ（泡立てた甘いミルクティー）。 | Teh tarik (frothed, sweet milk tea). |
+| `vocab.boleh tahan.meaning` | Not bad, pretty good. Before an adjective: quite (boleh tahan mahal = quite expensive). | なかなかいい。形容詞の前では「かなり」（boleh tahan mahal＝けっこう高い）。 | Quite good. Before an adjective, "quite" (boleh tahan mahal = fairly expensive). |
+| `vocab.panjang tangan.meaning` | Light-fingered, likely to steal (idiom: 'long hand'; Japanese says 手が長い). | 手癖が悪い（慣用句。直訳は「長い手」）。 | Has a habit of stealing (idiom; literally "long hand"). |
 
 Model sentences by band (Malay):
 
@@ -4287,6 +4291,10 @@ Stories: `content/packs/health/targets/ms/story/blood_test.ink`, `content/packs/
 | `note.queue.why` | They call numbers, not names. | 名前ではなく、番号で呼ばれます。 | They call you by number, not by name. |
 | `explain.register_first` | At a new clinic, you register before you see the doctor: they need your ID (or insurance card) and a short form. Have it ready and the wait is shorter. | 初めてのクリニックでは、先生に診てもらう前に受付をします。身分証明書（日本では保険証）と問診票が必要です。準備しておくと、早く終わります。 | At a clinic for the first time, you register before seeing the doctor. They need ID (in Japan, the insurance card) and a questionnaire. Having them ready makes it faster. |
 | `game.clinic_wait_back.hint` | Terima kasih, + saya + verb + place. | Terima kasih, + saya + 動詞 + 場所.（ここで〜します） | Thank you, + I + verb + place. |
+| `vocab.bahu.meaning` | Shoulder. | 肩。 | Shoulder. |
+| `vocab.lutut.meaning` | Knee. | ひざ。 | Knee. |
+| `vocab.pinggang.meaning` | Waist; lower back (sakit pinggang = lower-back pain). | 腰（sakit pinggang＝腰痛）。 | Lower back (sakit pinggang = lower-back pain). |
+| `vocab.peluh.meaning` | Sweat (berpeluh = to sweat). | 汗（berpeluh＝汗をかく）。 | Sweat (berpeluh = to sweat). |
 
 Model sentences by band (Malay):
 
@@ -4794,6 +4802,11 @@ Stories: `content/packs/office/targets/ms/story/annual_leave.ink`, `content/pack
 | `explain.answer_with_one_thing` | "What are you working on?" is small talk, but senior people often want a real answer. Name one main thing, add one detail (a date, a goal), and you can ask a question back. | 「どんな仕事を？」は雑談ですが、上の人はちゃんとした答えを聞きたいことが多いです。いちばん大きな仕事を一つ言い、くわしいことを一つ（日付や目的）加え、相手にも質問できます。 | "What work are you doing?" is chit-chat, but superiors often want a real answer. Name your one main job, add one detail (a date, a goal), and you may ask back. |
 | `game.azula_reply_front.hint` | Terima kasih, + saya + verb + sebelum + day. | Terima kasih, + saya + 動詞 + sebelum + 曜日.（〜までに〜します） | Thank you, + I + verb + before + day. |
 | `game.azula_update_email.hint` | Greeting (Puan), what it is (ini laporan), the date (pada), the status (mengikut jadual). | あいさつ（Puan）、何か（ini laporan）、日付（pada）、状況（mengikut jadual）。 | Greeting, what it is, date, status. |
+| `vocab.alamak.meaning` | Oh no! Oops! (everyday exclamation). | しまった！あらら！（日常の感嘆詞）。 | Oh no! Oops! (an everyday exclamation). |
+| `vocab.ringan tulang.meaning` | Hard-working, always ready to help (idiom: 'light bones'). | 働き者で、よく手伝う（慣用句。直訳は「軽い骨」）。 | Hard-working and helps a lot (idiom; literally "light bones"). |
+| `vocab.cakar ayam.meaning` | Messy handwriting (idiom: 'chicken scratch'). | ひどく汚い字（慣用句。直訳は「鶏の引っかき跡」）。 | Very messy handwriting (idiom; literally "chicken scratch marks"). |
+| `vocab.jangan ambil hati.meaning` | Don't take it to heart. | 気を悪くしないでね。 | Please don't feel offended. |
+| `vocab.air muka.meaning` | The look on your face; face, pride (jaga air muka = to save face). | 顔色・表情；面目（jaga air muka＝面子を保つ）。 | Complexion, expression; honour (jaga air muka = keep face). |
 
 Model sentences by band (Malay):
 
@@ -5179,6 +5192,13 @@ Stories: `content/packs/social/targets/ms/story/azula_group_project.ink`, `conte
 | `note.miku_drink.why` | How she wants it. Get it wrong and her voice suffers! | ミクのほしい飲み方です。まちがえると、声に悪いです！ | How Miku wants it. Get it wrong and it is bad for her voice! |
 | `explain.repeat_an_order` | When someone asks you to buy something, say the order back. It takes three seconds and saves a second trip to the shop. | 買い物を頼まれたら、注文をくり返して言いましょう。3秒でできて、もう一度お店に行かなくてすみます。 | When asked to buy something, repeat the order. It takes three seconds and saves a second trip to the shop. |
 | `explain.sugar_and_ice` | Bubble tea shops ask two things after the drink: sugar level (often 0, 25, 50 or 100%) and ice. Say both clearly; "anything" usually gets you the standard, sweet and icy. | タピオカ屋さんでは、飲み物のあとに二つ聞かれます。甘さ（0、25、50、100%など）と氷です。両方はっきり言いましょう。「なんでもいい」だと、たいていふつうの甘さで氷ありになります。 | Tapioca shops ask two things after the drink: sweetness (0, 25, 50, 100% etc.) and ice. Say both clearly; "anything" usually gets normal sweetness with ice. |
+| `vocab.lepak.meaning` | To hang out, chill (casual). | ぶらぶらする・だべる（くだけた言い方）。 | To hang around, chat idly (casual way of speaking). |
+| `vocab.lama tak jumpa.meaning` | Long time no see. | 久しぶり。 | It's been a long time. |
+| `vocab.mana ada.meaning` | Not at all, no way (brushing off a compliment, or denying). | そんなことないよ（ほめ言葉への謙遜や、否定）。 | That's not so (modesty in reply to praise, or denial). |
+| `vocab.buah tangan.meaning` | A gift you bring when visiting (idiom: 'fruit of the hand'), like 手土産. | 手土産（慣用句。直訳は「手の果実」）。 | A gift brought by hand when visiting (idiom; literally "fruit of the hand"). |
+| `vocab.kepala batu.meaning` | Stubborn (idiom: 'stone head'). | 頑固（慣用句。直訳は「石の頭」）。 | Stubborn (idiom; literally "stone head"). |
+| `vocab.mulut murai.meaning` | Chatterbox (idiom: 'magpie-robin mouth'). | おしゃべりな人（慣用句。直訳は「シキチョウの口」）。 | A talkative person (idiom; literally "magpie-robin's mouth"). |
+| `vocab.tangan kosong.meaning` | Empty-handed. | 手ぶらで。 | Empty-handed. |
 
 Model sentences by band (Malay):
 
