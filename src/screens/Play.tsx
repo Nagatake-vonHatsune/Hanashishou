@@ -208,7 +208,7 @@ export function Play({ route }: { route: PlayRoute }) {
                 <strong>⚙️ {t('play.options')}</strong>
                 <button type="button" class="icon-btn" aria-label={t('common.close')} onClick={() => setOptionsOpen(false)} data-testid="options-close">✕</button>
               </div>
-              <OptionRows rows={['audio', 'timer', 'assist', 'notepad', 'lineText', 'autoRead', 'textSize', 'contrast', ...(settings.targetLang === 'ja' ? (['furigana'] as const) : [])]} compact />
+              <OptionRows rows={['guidance', 'audio', 'timer', 'assist', 'notepad', 'lineText', 'autoRead', 'textSize', 'contrast', ...(settings.targetLang === 'ja' ? (['furigana'] as const) : [])]} compact />
               <button type="button" class="btn ghost wide" data-testid="play-feedback" onClick={() => { setOptionsOpen(false); setFeedbackOpen(true); }}>
                 💬 {t('fb.scene')}
               </button>

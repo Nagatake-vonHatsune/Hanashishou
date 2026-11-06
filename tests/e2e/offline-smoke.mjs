@@ -41,7 +41,7 @@ try {
   await page.reload();
   // First run: the comfort check, one setting at a time, then the voice check.
   await page.getByTestId('comfort').waitFor({ timeout: 5000 });
-  for (let i = 0; i < 6 && (await page.getByTestId('comfort').isVisible().catch(() => false)); i++) {
+  for (let i = 0; i < 8 && (await page.getByTestId('comfort').isVisible().catch(() => false)); i++) {
     if (i === 1) await page.screenshot({ path: 'test-results/01b-comfort-text-size.png' });
     await page.getByTestId('comfort-next').click();
   }
@@ -64,10 +64,21 @@ try {
     let tileTry = 0;
     for (let i = 0; i < 400; i++) {
       if (await tryClick('[data-testid=continue]')) continue;
+      if (await tryClick('[data-testid=quiz-end-finish]')) continue;
       if (await tryClick('[data-testid=rate]')) continue;
       if (await tryClick('[data-testid=next-scene]')) continue;
       if (await tryClick('[data-testid=finish]')) break;
       if (await page.locator('.choice').first().isVisible().catch(() => false)) {
+        if (!taken.has('guide')) {
+          // every choice point says what to do, with the situation, and ❓ toggles the full help
+          taken.add('guide');
+          const g = page.getByTestId('guide');
+          if (!(await g.isVisible().catch(() => false))) throw new Error('no instruction shown at a choice point');
+          await shot('03a-guide-full');
+          await page.getByTestId('guide-help').click();
+          await page.getByTestId('guide-help').click();
+          await page.getByTestId('guide-more').waitFor({ timeout: 2000 });
+        }
         if (!taken.has(`choices-${packId}`)) { taken.add(`choices-${packId}`); await shot(`03-choices-${packId}`); }
         await page.locator('.choice').first().click();
         continue;
@@ -79,6 +90,8 @@ try {
         await page.getByTestId('quiz-next').click();
         continue;
       }
+      if (await tryClick('[data-testid=game-show]')) continue;
+      if (await tryClick('[data-testid=game-check]:not([disabled])')) continue;
       const tiles = page.locator('.tile:not(.used)');
       if (await tiles.count()) {
         const kind = (await page.locator('.phrase-fit').count()) ? 'phrase-fit' : 'sentence-builder';
@@ -228,21 +241,40 @@ try {
   await page.getByTestId('vocab-due').waitFor();
   await shot('06-vocab-home');
   await page.getByTestId('vocab-start').click();
-  for (let i = 0; i < 40; i++) {
+  // Pick the second option so some answers are wrong: the why card and the branch practice must appear.
+  let branched = false, sawWhy = false, sawEnd = false;
+  for (let i = 0; i < 120; i++) {
+    if (await tryClick('[data-testid=quiz-end-finish]')) { sawEnd = true; continue; }
     const opt = page.locator('.quiz-option:not([disabled])');
-    if (!(await opt.count())) break;
-    await opt.first().click();
-    if (i === 0) await shot('07-vocab-quiz');
-    await page.getByTestId('quiz-next').click();
+    if (await opt.count()) {
+      await opt.nth(Math.min(1, (await opt.count()) - 1)).click();
+      if (i === 0) await shot('07-vocab-quiz');
+      if (!branched && (await page.getByTestId('quiz-why').isVisible().catch(() => false))) {
+        sawWhy = true;
+        await shot('07b-vocab-why-wrong');
+        await page.getByTestId('quiz-branch-start').click();
+        await page.getByTestId('quiz-branch').waitFor({ timeout: 3000 });
+        await shot('07c-vocab-branch');
+        branched = true;
+        continue;
+      }
+      await page.getByTestId('quiz-next').click();
+      continue;
+    }
+    if (await tryClick('[data-testid=quiz-next]')) continue;
+    if (await page.getByText(/correct$/).first().isVisible().catch(() => false)) break;
+    await page.waitForTimeout(100);
   }
   await page.getByText(/correct$/).first().waitFor({ timeout: 5000 });
-  console.log('  ✓ vocabulary review completed offline');
+  if (!sawWhy) throw new Error('a wrong vocabulary answer did not explain why');
+  console.log(`  ✓ vocabulary review completed offline (why card and branch practice shown${sawEnd ? ', end practice offered' : ''})`);
 
   // 4a. Game room: a full round of one quiz mode, then one sentence-builder puzzle, all offline.
   await page.evaluate(() => (location.hash = '#/games'));
   await page.getByTestId('game-synonym').click();
   for (let i = 0; i < 12; i++) {
     if (await page.getByTestId('game-score').isVisible().catch(() => false)) break;
+    if (await tryClick('[data-testid=quiz-end-finish]')) continue;
     await page.locator('.quiz-option:not([disabled])').first().click();
     await page.getByTestId('quiz-next').click();
   }
@@ -250,6 +282,8 @@ try {
   await shot('17-game-room');
   await page.evaluate(() => (location.hash = '#/games/sentence_builder'));
   for (let i = 0, tileTry = 0; i < 60 && !(await page.locator('.game-done').count()); i++) {
+    if (await tryClick('[data-testid=game-show]')) continue;
+    if (await tryClick('[data-testid=game-check]:not([disabled])')) continue;
     const tiles = page.locator('.tile:not(.used)');
     if (await tiles.count()) await tiles.nth(tileTry++ % (await tiles.count())).click({ timeout: 3000 });
   }
@@ -397,6 +431,8 @@ try {
     if (await tryClick('[data-testid=next-scene]')) continue;
     if (await page.getByTestId('finish').isVisible().catch(() => false)) break;
     if (await page.locator('.choice').first().isVisible().catch(() => false)) { await page.locator('.choice').first().click(); spoke++; continue; }
+    if (await tryClick('[data-testid=game-show]')) continue;
+    if (await tryClick('[data-testid=game-check]:not([disabled])')) continue;
     const tiles = page.locator('.tile:not(.used)');
     if (await tiles.count()) { await tiles.nth(i % (await tiles.count())).click({ timeout: 3000 }); continue; }
     if (await tryClick('.game-done .btn.primary')) continue;

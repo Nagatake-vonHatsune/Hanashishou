@@ -544,3 +544,31 @@ ruby rt { font-size: 0.55em; font-weight: 400; color: var(--muted); } ruby { rub
 .lc-start-note { border-left: 4px solid var(--accent); }
 .warmup-cheer { font-weight: 600; margin: 4px 0; }
 .comfort-link { text-decoration: underline; color: var(--accent); } .comfort-preview { display: flex; flex-direction: column; gap: 8px; }
+.sb-word.placed { border: 1px solid var(--accent); background: var(--accent-soft); border-radius: 10px; padding: 4px 10px; font: inherit; color: var(--text); cursor: pointer; }
+.sb-word.placed.ok { border-color: var(--good); }
+.sb-slot.bad { border-color: var(--miss); color: var(--miss); text-align: center; font-weight: 700; }
+.pf-slots li.bad { border-color: var(--miss); }
+.pf-slots li.ok { border-color: var(--good); }
+.pf-text.link-btn { text-align: left; font-weight: 600; color: var(--text); text-decoration: none; }
+/* ---------- step guide (instruction / situation / help) ---------- */
+.guide { border-left: 4px solid var(--accent); background: var(--surface); border-radius: 10px; padding: 6px 10px; margin-bottom: 8px; display: flex; flex-direction: column; gap: 2px; }
+.guide-row { display: flex; align-items: center; gap: 8px; }
+.guide-do { flex: 1; font-size: 0.95rem; }
+.guide-icon { font-size: 1.1rem; }
+.guide-help { font-size: 1rem; min-width: 36px; min-height: 36px; }
+.guide-help.on { background: var(--accent-soft); border-radius: 50%; }
+.guide p { margin: 0; }
+.guide-sit { font-size: 0.85rem; color: var(--muted); }
+.guide-more { font-size: 0.85rem; background: var(--accent-soft); border-radius: 8px; padding: 6px 8px; margin-top: 4px !important; }
+.guide-minimal { padding: 4px 8px; }
+
+/* Why it was wrong, and the short practice branch */
+.quiz-why { display: flex; flex-direction: column; gap: 6px; }
+.option-meaning { border-left: 3px solid var(--line); padding: 4px 0 4px 10px; }
+.quiz-why .option-meaning:first-child { border-left-color: var(--miss); }
+.quiz-why .option-meaning:last-child { border-left-color: var(--good); }
+.option-meaning p { margin: 2px 0 0; }
+.quiz-all summary { cursor: pointer; font-weight: 600; }
+.quiz-all .option-meaning { margin-top: 6px; }
+.quiz-branch { border: 2px dashed var(--accent); border-radius: 14px; padding: 10px; display: flex; flex-direction: column; gap: 8px; }
+.quiz-end { display: flex; flex-direction: column; gap: 8px; }

@@ -36,6 +36,7 @@ export interface Settings {
   lineText: 'show' | 'tap'; // 'tap' hides each line's text until tapped (listen first)
   contrast: 'normal' | 'high'; // high: black/white colours, solid borders, underlined links
   furigana: 'auto' | 'on' | 'off'; // Japanese readings over kanji; auto = at bands 1-2
+  guidance?: 'full' | 'standard' | 'minimal'; // how much each step explains what to do (default full)
   tutorialSkipped?: boolean; // the student chose to skip the tutorial (it stays available from Home)
 }
 

@@ -105,7 +105,8 @@ function EpisodeCard({ pack, ep, done }: { pack: PackMeta; ep: EpisodeMeta; done
           {done === ep.scenes.length ? '✓' : `${done}/${ep.scenes.length}`}
         </span>
         <p>{cl(`episode.${ep.id}.blurb`, pack.id)}</p>
-        {b.support && !b.placeholder && <p class="muted small" lang={b.lang}>{b.support}</p>}
+        {/* the support line only when it adds something: not when it repeats the interface-language blurb above */}
+        {b.support && !b.placeholder && b.support !== cl(`episode.${ep.id}.blurb`, pack.id) && <p class="muted small" lang={b.lang}>{b.support}</p>}
       </a>
       <ol class="scene-list">
         {ep.scenes.map((s) => (

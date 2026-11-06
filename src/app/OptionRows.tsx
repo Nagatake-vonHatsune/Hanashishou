@@ -13,12 +13,20 @@ export function OptionRows({ rows, compact = false }: { rows: OptionKey[]; compa
     <div class={`option-rows${compact ? ' compact' : ''}`}>
       {rows.map((key) => {
         const current = settings[key];
-        const set = (v: Settings[typeof key]) => update('settings', (s) => ({ ...s, [key]: v }));
+        const set = (v: Settings[typeof key]) =>
+          update('settings', (s) => {
+            const next = { ...s, [key]: v };
+            // Explanations in the language being learnt add nothing: move them to the interface language (or English).
+            if (key === 'targetLang' && next.supportLang === v) next.supportLang = next.uiLang !== v ? next.uiLang : 'en';
+            return next;
+          });
+        // Explanations are never offered in the language being learnt (they would only repeat it).
+        const values = (OPTION_VALUES[key] as Settings[typeof key][]).filter((v) => key !== 'supportLang' || v === 'en' || v !== settings.targetLang);
         return (
           <div key={key} class="option-row" data-option={key}>
             <div class="option-label">{t(`opt.${key}`)}</div>
             <div class="segmented">
-              {(OPTION_VALUES[key] as Settings[typeof key][]).map((v) => (
+              {values.map((v) => (
                 <button
                   key={String(v)}
                   type="button"

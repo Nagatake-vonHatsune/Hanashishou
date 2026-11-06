@@ -1,42 +1,26 @@
 // Sentence Builder (SPEC 8): assemble a sentence from word tiles, from the front or from the back.
 
-import { useMemo, useState } from 'preact/hooks';
+import { useMemo } from 'preact/hooks';
 import { t } from '../../i18n';
 import { plain, tiles as splitTiles } from '../../i18n/text';
 import { BilingualText } from '../../nodes/BilingualText';
-import { builderScore, expectedNext, makeTiles } from './logic';
-import type { MinigameModule, MinigameProps, Mistake } from '../types';
+import { builderScore, makeTiles } from './logic';
+import { check, CHECKS_BEFORE_REVEAL, place, remove, reveal, useBuilder } from './useBuilder';
+import type { MinigameModule, MinigameProps } from '../types';
 import type { SentenceBuilderData } from '../../content/types';
 
 function SentenceBuilder({ data, hint, onDone, say }: MinigameProps<SentenceBuilderData>) {
   const target = useMemo(() => splitTiles(data.target), [data.target]);
   const spoken = plain(data.target);
   const tiles = useMemo(() => makeTiles(data.target, data.distractors), [data.target, data.distractors]);
-  const [placed, setPlaced] = useState<number[]>([]); // tile ids in the order they were placed
-  const [mistakes, setMistakes] = useState<Mistake[]>([]);
-  const [shake, setShake] = useState<number | null>(null);
-  const done = placed.length === target.length;
+  const [s, setS] = useBuilder(target.length);
   const back = data.direction === 'back';
-
-  const tap = (id: number, text: string) => {
-    if (done || placed.includes(id)) return;
-    const expected = expectedNext(target, placed.length, data.direction)!;
-    if (text === expected) {
-      const next = [...placed, id];
-      setPlaced(next);
-      if (next.length === target.length) say(spoken);
-    } else {
-      setMistakes((m) => [...m, { expected, got: text }]);
-      setShake(id);
-      setTimeout(() => setShake(null), 400);
-    }
-  };
-
   const textOf = (id: number) => tiles.find((x) => x.id === id)!.text;
-  const placedWords = placed.map(textOf);
-  const slots = back
-    ? [...Array(target.length - placed.length).fill(null), ...[...placedWords].reverse()]
-    : [...placedWords, ...Array(target.length - placed.length).fill(null)];
+  const full = s.slots.every((x) => x !== null);
+  const update = (next: typeof s) => {
+    setS(next);
+    if (next.solved && !s.solved) say(spoken);
+  };
 
   return (
     <div class="game sentence-builder">
@@ -44,36 +28,49 @@ function SentenceBuilder({ data, hint, onDone, say }: MinigameProps<SentenceBuil
         {t('game.sentence_builder')} · {back ? t('game.sentence_builder.back') : t('game.sentence_builder.front')}
       </div>
       {hint && <BilingualText value={hint} class="game-hint" />}
-      <div class={`sb-answer${done ? ' done' : ''}`} aria-live="polite">
-        {slots.map((w, i) => (
-          <span key={i} class={w ? 'sb-word' : 'sb-slot'}>
-            {w ?? ''}
-          </span>
-        ))}
-      </div>
-      {!done && (
-        <div class="sb-tiles">
-          {tiles.map((tile) => (
-            <button
-              key={tile.id}
-              type="button"
-              class={`tile${placed.includes(tile.id) ? ' used' : ''}${shake === tile.id ? ' shake' : ''}`}
-              disabled={placed.includes(tile.id)}
-              onClick={() => tap(tile.id, tile.text)}
-              data-tile={tile.text}
-            >
-              {tile.text}
+      <div class={`sb-answer${s.solved ? ' done' : ''}`} aria-live="polite" data-testid="sb-answer">
+        {s.slots.map((id, i) =>
+          id !== null ? (
+            <button key={i} type="button" class={`sb-word placed${s.marks[i] === 'ok' ? ' ok' : ''}`} disabled={s.solved} onClick={() => setS(remove(s, i))} aria-label={t('game.takeBack', { word: textOf(id) })}>
+              {textOf(id)}
             </button>
-          ))}
-        </div>
+          ) : (
+            <span key={i} class={`sb-slot${s.marks[i] === 'bad' ? ' bad' : ''}`} aria-label={s.marks[i] === 'bad' ? t('game.slotWrong') : undefined}>{s.marks[i] === 'bad' ? '✗' : ''}</span>
+          ),
+        )}
+      </div>
+      {!s.solved && (
+        <>
+          <div class="sb-tiles">
+            {tiles.map((tile) => (
+              <button
+                key={tile.id}
+                type="button"
+                class={`tile${s.slots.includes(tile.id) ? ' used' : ''}`}
+                disabled={s.slots.includes(tile.id)}
+                onClick={() => setS(place(s, tile.id, back))}
+                data-tile={tile.text}
+              >
+                {tile.text}
+              </button>
+            ))}
+          </div>
+          <p class="muted small">{s.checks > 0 && !full ? t('game.tryAgain') : t('game.howTo')}</p>
+          <div class="row">
+            <button type="button" class="btn primary" disabled={!full} onClick={() => update(check(s, target, textOf))} data-testid="game-check">✓ {t('game.check')}</button>
+            {s.checks >= CHECKS_BEFORE_REVEAL && (
+              <button type="button" class="btn ghost" onClick={() => update(reveal(s, target, tiles))} data-testid="game-show">👀 {t('game.showMe')}</button>
+            )}
+          </div>
+        </>
       )}
-      {done && (
+      {s.solved && (
         <div class="game-done">
-          <p>{mistakes.length ? t('game.done.mistakes', { n: mistakes.length }) : t('game.done.perfect')}</p>
+          <p>{s.revealed ? t('game.done.revealed') : s.mistakes.length ? t('game.done.mistakes', { n: s.mistakes.length }) : t('game.done.perfect')}</p>
           <div class="row">
             <button type="button" class="btn ghost" onClick={() => say(spoken)}>🔊 {t('speech.replay')}</button>
             <button type="button" class="btn ghost" onClick={() => say(spoken, true)}>🐢 {t('speech.slow')}</button>
-            <button type="button" class="btn primary" onClick={() => onDone({ score: builderScore(target.length, mistakes.length), mistakes })}>
+            <button type="button" class="btn primary" onClick={() => onDone({ score: builderScore(target.length, s.mistakes.length), mistakes: s.mistakes })}>
               {t('common.continue')}
             </button>
           </div>

@@ -5,15 +5,57 @@ import { sayAll, stopAll } from '../app/say';
 import { bi, t, cl } from '../i18n';
 import { minigames } from '../minigames/registry';
 import { getProfile } from '../store';
-import { PlayContext } from './context';
+import { PlayContext, type PlayContextValue } from './context';
 import type { Interaction as I, Player } from '../app/player';
 import type { SpeakRating } from '../level';
 import { assistShows } from '../app/options';
 import { Spoiler } from './Spoiler';
 import { BilingualText } from './BilingualText';
 import { Furi } from './Furigana';
+import { Guide, type GuideKind } from './Guide';
 
-export function InteractionBar({ interaction, player, onFinish, onOptions }: { interaction: I; player: Player; onFinish: () => void; onOptions: () => void }) {
+export function InteractionBar(props: { interaction: I; player: Player; onFinish: () => void; onOptions: () => void }) {
+  const { interaction, player } = props;
+  const ctx = useContext(PlayContext);
+  const kind = guideKind(interaction, ctx.pack.minigames);
+  return (
+    <>
+      <Guide key={`${kind}-${player.items.length}`} kind={kind} situation={situationFor(kind, player, ctx)} />
+      <Steps {...props} />
+    </>
+  );
+}
+
+function guideKind(i: I, games: PlayContextValue['pack']['minigames']): GuideKind {
+  switch (i.kind) {
+    case 'continue':
+      return i.start ? 'start' : 'continue';
+    case 'choices':
+      return i.mode === 'predict' ? 'predict' : i.mode === 'recall' ? 'recall' : 'choose';
+    case 'speak':
+      return 'speak';
+    case 'game': {
+      const type = games[i.gameId]?.type;
+      return type === 'phrase_fit' ? 'game.phrase_fit' : type === 'vocab_quiz' ? 'game.vocab_quiz' : 'game.sentence_builder';
+    }
+    case 'scene-end':
+      return 'end';
+  }
+}
+
+/** The situation line: the scene, and who is waiting for an answer. */
+function situationFor(kind: GuideKind, player: Player, ctx: PlayContextValue): string | undefined {
+  const scene = cl(`scene.${player.scene.id}.title`, ctx.packId);
+  const last = [...player.items].reverse().find((i) => i.kind === 'line');
+  const who = last?.kind === 'line' ? (ctx.characters[last.speaker]?.name ?? last.speaker) : undefined;
+  if (kind === 'start') return t('guide.sit.start', { scene });
+  if (kind === 'predict') return t('guide.sit.predict', { scene });
+  if ((kind === 'choose' || kind === 'speak') && who) return t('guide.sit.who', { scene, who });
+  if (kind === 'recall') return who ? t('guide.sit.recall', { scene, who }) : t('guide.sit.scene', { scene });
+  return undefined;
+}
+
+function Steps({ interaction, player, onFinish, onOptions }: { interaction: I; player: Player; onFinish: () => void; onOptions: () => void }) {
   const ctx = useContext(PlayContext);
   const help = assistShows(ctx.assist);
   switch (interaction.kind) {
@@ -34,9 +76,6 @@ export function InteractionBar({ interaction, player, onFinish, onOptions }: { i
       const band = getProfile().level.band;
       return (
         <div class="choices">
-          <div class="choices-head">
-            {interaction.mode === 'predict' ? `🔮 ${t('predict.prompt')}` : interaction.mode === 'recall' ? `🧠 ${t('recall.prompt')}` : `💬 ${t('choice.prompt')}`}
-          </div>
           {interaction.choices.map((c) => {
             const tone = c.tags.get('tone');
             const lvl = c.tags.num('lvl');

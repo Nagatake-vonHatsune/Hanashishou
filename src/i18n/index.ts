@@ -73,6 +73,13 @@ export function fill(b: Bilingual, vars: Record<string, string>): Bilingual {
   return { ...b, en: sub(b.en)!, support: sub(b.support) };
 }
 
+/** Which pack a content key belongs to (e.g. a vocabulary meaning), when the caller does not know it. */
+export function packOfKey(key: string): string | undefined {
+  const en = content.en ?? {};
+  for (const k in en) if (k.endsWith(`:${key}`)) return k.slice(0, k.length - key.length - 1);
+  return undefined;
+}
+
 /** A content label (level, tone, pattern, title, feature) in the interface language, falling back to English. */
 export function cl(key: string, packId?: string): string {
   if (uiLang === 'en') return cs(key, packId);

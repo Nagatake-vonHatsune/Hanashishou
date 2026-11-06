@@ -16,6 +16,7 @@ import type { OptionKey } from '../app/options';
 /** First-run comfort check, one setting at a time with a live preview, before the voice check. */
 const COMFORT: { key: string; rows: OptionKey[]; preview: boolean }[] = [
   { key: 'language', rows: ['targetLang', 'uiLang', 'supportLang'], preview: false },
+  { key: 'guidance', rows: ['guidance'], preview: false },
   { key: 'textSize', rows: ['textSize'], preview: true },
   { key: 'theme', rows: ['theme'], preview: true },
   { key: 'contrast', rows: ['contrast'], preview: true },
