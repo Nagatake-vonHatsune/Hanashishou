@@ -2329,5 +2329,73 @@
       ],
       "answer": "mistake"
     }
+  },
+  "straight": {
+    "band": 1,
+    "pos": "adverb",
+    "synonyms": [
+      "ahead"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "go straight",
+      "straight ahead"
+    ],
+    "examples": {
+      "1": "Go straight.",
+      "2": "Go straight, then turn left."
+    },
+    "gap": {
+      "sentence": "Go ___, then turn left at the bank.",
+      "distractors": [
+        "strange",
+        "street"
+      ]
+    }
+  },
+  "turn": {
+    "band": 1,
+    "pos": "verb",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "turn left",
+      "turn right"
+    ],
+    "examples": {
+      "1": "Turn left at the bank.",
+      "2": "Where do I turn?"
+    },
+    "gap": {
+      "sentence": "___ left at the bank.",
+      "distractors": [
+        "Tune",
+        "Torn"
+      ],
+      "answer": "Turn"
+    }
+  },
+  "directions": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [
+      "the way"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "give directions",
+      "ask for directions"
+    ],
+    "examples": {
+      "2": "Your directions were very clear.",
+      "3": "I asked an aunty for directions."
+    },
+    "gap": {
+      "sentence": "Thank you! Your ___ were very clear.",
+      "distractors": [
+        "decisions",
+        "directors"
+      ]
+    }
   }
 }

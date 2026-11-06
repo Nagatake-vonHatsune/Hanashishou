@@ -117,7 +117,8 @@
               "episodeId": "monday_catchup"
             }
           ],
-          "emoji": "🥾⛰️"
+          "emoji": "🥾⛰️",
+          "level": "starter"
         },
         {
           "id": "borrowed_money",
@@ -140,7 +141,8 @@
             {
               "episodeId": "wedding_invite"
             }
-          ]
+          ],
+          "level": "stretch"
         },
         {
           "id": "wedding_invite",
@@ -158,7 +160,8 @@
               "emoji": "💐🍽️🎶"
             }
           ],
-          "emoji": "💒"
+          "emoji": "💒",
+          "level": "core"
         }
       ]
     },
@@ -181,7 +184,8 @@
               "emoji": "🎶👏💡"
             }
           ],
-          "emoji": "🎤🎶"
+          "emoji": "🎤🎶",
+          "level": "core"
         },
         {
           "id": "jinx_fireworks",
@@ -199,7 +203,8 @@
               "emoji": "🎆🌃👏"
             }
           ],
-          "emoji": "🎆🎉"
+          "emoji": "🎆🎉",
+          "level": "core"
         },
         {
           "id": "azula_speech",
@@ -217,7 +222,8 @@
               "emoji": "🏛️🎙️👏"
             }
           ],
-          "emoji": "🎙️📝"
+          "emoji": "🎙️📝",
+          "level": "stretch"
         },
         {
           "id": "family_dinner",
@@ -235,7 +241,8 @@
               "emoji": "🍽️🎶🎆"
             }
           ],
-          "emoji": "🍽️🏠"
+          "emoji": "🍽️🏠",
+          "level": "core"
         }
       ]
     },
@@ -264,7 +271,8 @@
               "episodeId": "chatty_colleague"
             }
           ],
-          "emoji": "☕💬"
+          "emoji": "☕💬",
+          "level": "starter"
         }
       ]
     },
@@ -287,7 +295,8 @@
               "emoji": "🎤😳🎶"
             }
           ],
-          "emoji": "🎤🎶"
+          "emoji": "🎤🎶",
+          "level": "starter"
         },
         {
           "id": "miku_sore_throat",
@@ -305,7 +314,8 @@
               "emoji": "💊🏪🍯🚫"
             }
           ],
-          "emoji": "🤒💊"
+          "emoji": "🤒💊",
+          "level": "core"
         },
         {
           "id": "miku_market",
@@ -323,7 +333,27 @@
               "emoji": "🧅❓🔁"
             }
           ],
-          "emoji": "🥬🍲"
+          "emoji": "🥬🍲",
+          "level": "starter"
+        },
+        {
+          "id": "miku_drinks_run",
+          "story": "miku_drinks_run",
+          "minutes": 6,
+          "scenes": [
+            {
+              "id": "dr1_the_order",
+              "minutes": 3,
+              "emoji": "🎤🧋📝"
+            },
+            {
+              "id": "dr2_the_handover",
+              "minutes": 3,
+              "emoji": "🧋🙌🎶"
+            }
+          ],
+          "emoji": "🧋",
+          "level": "starter"
         }
       ]
     },
@@ -346,7 +376,8 @@
               "emoji": "📚🙏🚪"
             }
           ],
-          "emoji": "📚🤫"
+          "emoji": "📚🤫",
+          "level": "starter"
         },
         {
           "id": "jinx_board_game",
@@ -364,7 +395,8 @@
               "emoji": "🏆🍿🌙"
             }
           ],
-          "emoji": "🎲🎉"
+          "emoji": "🎲🎉",
+          "level": "core"
         },
         {
           "id": "jinx_bike_shop",
@@ -382,7 +414,8 @@
               "emoji": "📞🔩🗓️"
             }
           ],
-          "emoji": "🚲🔧"
+          "emoji": "🚲🔧",
+          "level": "core"
         },
         {
           "id": "jinx_demo_day",
@@ -400,7 +433,8 @@
               "emoji": "💼🔋🃏"
             }
           ],
-          "emoji": "🚁"
+          "emoji": "🚁",
+          "level": "stretch"
         },
         {
           "id": "jinx_late_parts",
@@ -418,7 +452,8 @@
               "emoji": "🥽🗓️☕"
             }
           ],
-          "emoji": "📦"
+          "emoji": "📦",
+          "level": "core"
         }
       ]
     },
@@ -441,7 +476,8 @@
               "emoji": "🥩✅🙏"
             }
           ],
-          "emoji": "🥩🍽️"
+          "emoji": "🥩🍽️",
+          "level": "core"
         },
         {
           "id": "azula_group_project",
@@ -459,7 +495,8 @@
               "emoji": "🖥️❓✏️"
             }
           ],
-          "emoji": "📊💼"
+          "emoji": "📊💼",
+          "level": "stretch"
         },
         {
           "id": "azula_interview",
@@ -477,7 +514,8 @@
               "emoji": "🤔⏳💬"
             }
           ],
-          "emoji": "💼🎯"
+          "emoji": "💼🎯",
+          "level": "stretch"
         }
       ]
     },
@@ -500,7 +538,8 @@
               "emoji": "🔑⛽📅"
             }
           ],
-          "emoji": "🚗🗺️"
+          "emoji": "🚗🗺️",
+          "level": "core"
         },
         {
           "id": "trio_movie_night",
@@ -518,7 +557,8 @@
               "emoji": "🎟️💺🍿"
             }
           ],
-          "emoji": "🎬🍿"
+          "emoji": "🎬🍿",
+          "level": "starter"
         },
         {
           "id": "trio_surprise_party",
@@ -536,7 +576,8 @@
               "emoji": "📞🎂🔤"
             }
           ],
-          "emoji": "🎂🎉"
+          "emoji": "🎂🎉",
+          "level": "core"
         }
       ]
     }

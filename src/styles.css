@@ -579,3 +579,24 @@ ruby rt { font-size: 0.55em; font-weight: 400; color: var(--muted); } ruby { rub
 .weak-reply p { margin: 4px 0; }
 .weak-better strong { display: block; }
 .reply-practice { display: flex; flex-direction: column; gap: 8px; margin-top: 6px; }
+
+/* Episode picker: start here, places, difficulty */
+.start-here { display: flex; flex-direction: column; gap: 8px; }
+.start-here h2, .places h2 { margin: 0; font-size: 1.15rem; }
+.picks { display: flex; flex-direction: column; gap: 8px; }
+.pick { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--text); text-decoration: none; min-height: 56px; }
+.pick-emoji { font-size: 1.6rem; }
+.pick-body { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+.places { margin-top: 16px; }
+.place-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; margin-top: 8px; }
+.place { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; padding: 12px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--text); font: inherit; text-align: left; cursor: pointer; min-height: 110px; }
+.place-icon { font-size: 1.8rem; }
+.place-bar { display: block; width: 100%; height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; margin-top: auto; }
+.place-bar span { display: block; height: 100%; background: var(--good); }
+.browse-filters { margin-top: 16px; display: flex; flex-direction: column; gap: 6px; }
+.browse-label { font-weight: 700; font-size: 0.9rem; }
+.browse-more summary { cursor: pointer; font-weight: 600; margin: 4px 0; }
+.browse-place-head { margin: 4px 0 0; }
+.difficulty { display: inline-block; font-size: 0.8rem; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line); white-space: nowrap; margin-left: 6px; }
+.difficulty-starter { background: color-mix(in srgb, var(--good) 14%, var(--surface)); }
+.difficulty-stretch { background: color-mix(in srgb, var(--accent) 16%, var(--surface)); }

@@ -1815,5 +1815,106 @@
         "affixed_verbs"
       ]
     }
+  },
+  "repeat_order": {
+    "1": {
+      "text": "Okey! Teh susu gula perang. Kurang manis, tanpa ais.",
+      "features": [
+        "full_summary"
+      ]
+    },
+    "2": {
+      "text": "Boleh! Teh susu gula perang, kurang manis, tanpa ais, kan?",
+      "features": [
+        "positive_agreement",
+        "full_summary",
+        "tag_check"
+      ]
+    },
+    "3": {
+      "text": "Boleh sangat! Jadi, teh susu gula perang yang kurang manis dan tanpa ais?",
+      "features": [
+        "positive_agreement",
+        "full_summary",
+        "checks_guess",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Dengan senang hati! Jadi, satu teh susu gula perang, kurang manis dan tanpa ais langsung, betul?",
+      "features": [
+        "positive_agreement",
+        "natural_idiom",
+        "full_summary",
+        "tag_check",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "order_drink": {
+    "1": {
+      "text": "Satu teh susu gula perang. Kurang manis, tanpa ais.",
+      "features": [
+        "basic_request",
+        "precise_detail"
+      ]
+    },
+    "2": {
+      "text": "Satu teh susu gula perang, ya. Kurang manis dan tanpa ais.",
+      "features": [
+        "basic_request",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "Boleh saya dapatkan satu teh susu gula perang? Kurang manis dan tanpa ais.",
+      "features": [
+        "possibility_question",
+        "precise_detail",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Saya mahu memesan satu teh susu gula perang. Gula suku sahaja, dan tanpa ais langsung.",
+      "features": [
+        "softer_modal",
+        "precise_detail",
+        "intensifier",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "hand_over": {
+    "1": {
+      "text": "Yang ini! Kurang manis, tanpa ais.",
+      "features": [
+        "basic_statement",
+        "precise_detail"
+      ]
+    },
+    "2": {
+      "text": "Yang ini awak punya. Kurang manis dan tanpa ais.",
+      "features": [
+        "basic_statement",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "Nah: kurang manis, tanpa ais, macam yang awak suka.",
+      "features": [
+        "precise_detail",
+        "shows_empathy",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Inilah dia: kurang manis, tanpa ais, tepat seperti yang dipesan. Suara awak selamat!",
+      "features": [
+        "precise_detail",
+        "natural_idiom",
+        "reassurance",
+        "affixed_verbs"
+      ]
+    }
   }
 }

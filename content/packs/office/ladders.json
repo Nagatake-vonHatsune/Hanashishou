@@ -1063,5 +1063,102 @@
         "specifies_time"
       ]
     }
+  },
+  "say_booked": {
+    "1": {
+      "text": "Yes, sorry. I booked it for 2 pm.",
+      "features": [
+        "apology_opener",
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Sorry, I booked this room for 2 pm. Are you nearly done?",
+      "features": [
+        "apology_opener",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Sorry to interrupt. I've got this room booked from 2. Are you nearly done?",
+      "features": [
+        "apology_opener",
+        "specifies_time",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "Sorry to interrupt, but I think I've got the room booked from 2. Would you be finishing up soon?",
+      "features": [
+        "apology_opener",
+        "hedge",
+        "softer_modal"
+      ]
+    }
+  },
+  "agree_time": {
+    "1": {
+      "text": "OK. Five minutes. My call is at 2:15.",
+      "features": [
+        "positive_agreement",
+        "specifies_time"
+      ]
+    },
+    "2": {
+      "text": "OK, five minutes is fine. My call starts at 2:15.",
+      "features": [
+        "positive_agreement",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "Sure, five minutes is fine. My client calls at 2:15, so I need to set up before then.",
+      "features": [
+        "positive_agreement",
+        "gives_reason",
+        "phrasal_verb"
+      ]
+    },
+    "4": {
+      "text": "No problem, take five. My client's calling in at 2:15, though, so I'll need a few minutes to set up.",
+      "features": [
+        "positive_agreement",
+        "natural_idiom",
+        "contrast",
+        "phrasal_verb"
+      ]
+    }
+  },
+  "accept_thanks": {
+    "1": {
+      "text": "No problem. Thank you for leaving.",
+      "features": [
+        "reassurance",
+        "appreciation_verb"
+      ]
+    },
+    "2": {
+      "text": "No problem! Thanks for finishing so fast.",
+      "features": [
+        "reassurance",
+        "specific_praise"
+      ]
+    },
+    "3": {
+      "text": "No worries at all. It was nice of you to wrap up so quickly.",
+      "features": [
+        "reassurance",
+        "specific_praise",
+        "phrasal_verb"
+      ]
+    },
+    "4": {
+      "text": "Not at all. It was kind of you to wrap up so quickly; it gave me time to set up.",
+      "features": [
+        "reassurance",
+        "phrasal_verb",
+        "impact_statement"
+      ]
+    }
   }
 }

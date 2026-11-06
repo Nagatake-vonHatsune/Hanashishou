@@ -1095,5 +1095,105 @@
         "humble_keigo"
       ]
     }
+  },
+  "say_booked": {
+    "1": {
+      "text": "はい、すみません。2時から予約しています。",
+      "features": [
+        "apology_opener",
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "すみません、2時からこの会議室を予約しているんですが、もうすぐ終わりますか。",
+      "features": [
+        "apology_opener",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "お話し中すみません。2時からこちらを予約しているんですが、そろそろ終わりそうですか。",
+      "features": [
+        "apology_opener",
+        "specifies_time",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "お話し中、失礼いたします。2時からこちらの会議室を予約しておりまして、そろそろお使い終わりになりますでしょうか。",
+      "features": [
+        "apology_opener",
+        "hedge",
+        "softer_modal",
+        "humble_keigo"
+      ]
+    }
+  },
+  "agree_time": {
+    "1": {
+      "text": "はい、5分ですね。電話は2時15分です。",
+      "features": [
+        "positive_agreement",
+        "specifies_time"
+      ]
+    },
+    "2": {
+      "text": "5分なら大丈夫です。電話会議が2時15分からなんです。",
+      "features": [
+        "positive_agreement",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "どうぞ、5分なら大丈夫です。ただ、2時15分からお客様と電話なので、それまでに準備したいんです。",
+      "features": [
+        "positive_agreement",
+        "gives_reason",
+        "phrasal_verb"
+      ]
+    },
+    "4": {
+      "text": "5分くらいでしたら、どうぞ。ただ、お客様から2時15分にお電話をいただくので、少し準備の時間をいただけると助かります。",
+      "features": [
+        "positive_agreement",
+        "natural_idiom",
+        "contrast",
+        "phrasal_verb",
+        "humble_keigo"
+      ]
+    }
+  },
+  "accept_thanks": {
+    "1": {
+      "text": "いいえ、大丈夫です。ありがとうございました。",
+      "features": [
+        "reassurance",
+        "appreciation_verb"
+      ]
+    },
+    "2": {
+      "text": "いえいえ、早く終わってくれて、ありがとうございます。",
+      "features": [
+        "reassurance",
+        "specific_praise"
+      ]
+    },
+    "3": {
+      "text": "いえいえ、こちらこそ。すぐに切り上げてもらって助かりました。",
+      "features": [
+        "reassurance",
+        "specific_praise",
+        "phrasal_verb"
+      ]
+    },
+    "4": {
+      "text": "とんでもないです。すぐに切り上げていただいたおかげで、準備の時間が取れました。",
+      "features": [
+        "reassurance",
+        "phrasal_verb",
+        "impact_statement",
+        "humble_keigo"
+      ]
+    }
   }
 }

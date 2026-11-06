@@ -1240,5 +1240,98 @@
         "hedge"
       ]
     }
+  },
+  "ask_way": {
+    "1": {
+      "text": "Excuse me. Where is the LRT station?",
+      "features": [
+        "polite_opener",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Excuse me, sorry. Can you tell me the way to the LRT station?",
+      "features": [
+        "apology_opener",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Sorry to bother you. Could you tell me how to get to the LRT station?",
+      "features": [
+        "apology_opener",
+        "possibility_question",
+        "indirect_request"
+      ]
+    },
+    "4": {
+      "text": "Sorry to bother you, but would you happen to know the way to the LRT station? My phone's just died.",
+      "features": [
+        "apology_opener",
+        "softer_modal",
+        "gives_reason"
+      ]
+    }
+  },
+  "check_way": {
+    "1": {
+      "text": "Straight, then left at the bank?",
+      "features": [
+        "checks_guess"
+      ]
+    },
+    "2": {
+      "text": "So I go straight, and turn left at the bank?",
+      "features": [
+        "checks_guess",
+        "linked_clauses"
+      ]
+    },
+    "3": {
+      "text": "Just to check: straight ahead, then left at the bank, right?",
+      "features": [
+        "check_opener",
+        "checks_guess",
+        "tag_check"
+      ]
+    },
+    "4": {
+      "text": "So I keep going straight and take a left at the bank. Have I got that right?",
+      "features": [
+        "check_opener",
+        "phrasal_verb",
+        "checks_guess"
+      ]
+    }
+  },
+  "thank_stranger": {
+    "1": {
+      "text": "Yes! Thank you, aunty!",
+      "features": [
+        "appreciation_verb"
+      ]
+    },
+    "2": {
+      "text": "Yes, thank you so much! Your directions were very clear.",
+      "features": [
+        "appreciation_verb",
+        "specific_praise"
+      ]
+    },
+    "3": {
+      "text": "I did, thanks to you! It was really easy to find.",
+      "features": [
+        "appreciation_verb",
+        "impact_statement"
+      ]
+    },
+    "4": {
+      "text": "I did! Your directions were perfect; I'd have been completely lost without you.",
+      "features": [
+        "specific_praise",
+        "impact_statement",
+        "intensifier"
+      ]
+    }
   }
 }

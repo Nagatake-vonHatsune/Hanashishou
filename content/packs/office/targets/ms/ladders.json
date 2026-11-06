@@ -1123,5 +1123,108 @@
         "affixed_verbs"
       ]
     }
+  },
+  "say_booked": {
+    "1": {
+      "text": "Ya, maaf. Saya tempah bilik ini pukul 2.",
+      "features": [
+        "apology_opener",
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Maaf, saya tempah bilik ini untuk pukul 2. Awak dah nak habis?",
+      "features": [
+        "apology_opener",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Maaf ganggu. Saya sudah tempah bilik ini dari pukul 2. Hampir selesai?",
+      "features": [
+        "apology_opener",
+        "specifies_time",
+        "possibility_question",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Maaf mengganggu, tetapi saya rasa bilik ini sudah saya tempah dari pukul 2. Adakah awak akan selesai tidak lama lagi?",
+      "features": [
+        "apology_opener",
+        "hedge",
+        "softer_modal",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "agree_time": {
+    "1": {
+      "text": "Okey. Lima minit. Panggilan saya pukul 2:15.",
+      "features": [
+        "positive_agreement",
+        "specifies_time"
+      ]
+    },
+    "2": {
+      "text": "Okey, lima minit tak apa. Panggilan saya mula pukul 2:15.",
+      "features": [
+        "positive_agreement",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "Boleh, lima minit tak apa. Pelanggan saya telefon pukul 2:15, jadi saya perlu bersiap sebelum itu.",
+      "features": [
+        "positive_agreement",
+        "gives_reason",
+        "phrasal_verb",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Tiada masalah, ambillah lima minit. Tetapi pelanggan saya akan menelefon pada 2:15, jadi saya perlukan sedikit masa untuk bersiap.",
+      "features": [
+        "positive_agreement",
+        "natural_idiom",
+        "contrast",
+        "phrasal_verb",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "accept_thanks": {
+    "1": {
+      "text": "Tak apa. Terima kasih juga.",
+      "features": [
+        "reassurance",
+        "appreciation_verb"
+      ]
+    },
+    "2": {
+      "text": "Tak apa! Terima kasih sebab habis cepat.",
+      "features": [
+        "reassurance",
+        "specific_praise"
+      ]
+    },
+    "3": {
+      "text": "Tak mengapa. Terima kasih sebab selesaikan dengan cepat.",
+      "features": [
+        "reassurance",
+        "specific_praise",
+        "phrasal_verb",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Tidak mengapa. Terima kasih kerana menyelesaikannya dengan cepat; saya sempat bersiap.",
+      "features": [
+        "reassurance",
+        "phrasal_verb",
+        "impact_statement",
+        "affixed_verbs"
+      ]
+    }
   }
 }

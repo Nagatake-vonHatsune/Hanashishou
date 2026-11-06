@@ -324,6 +324,7 @@ for (const target of TARGETS) {
         for (const need of ['loop', 'recall', 'game', 'pattern']) {
           if (!scanned.some((l) => l.tags.some((t) => t.key === need))) err(epWhere, `episode has no #${need} (each episode needs a loop, recall check, minigame and pattern card)`);
         }
+        if (!ep.level || !['starter', 'core', 'stretch'].includes(ep.level)) err(epWhere, `episode needs "level": "starter", "core" or "stretch" in pack.json`);
         episodes.push({ ...ep, scenes, bands: [...bands].sort() });
       }
       if (episodes.length) packMeta.chapters.push({ id: chapter.id, episodes });

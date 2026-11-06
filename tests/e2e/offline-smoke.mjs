@@ -468,17 +468,28 @@ try {
 
   // 10b. Quality of life: Browse search, phrasebook, redo my mistakes, high contrast and furigana.
   await page.evaluate(() => (location.hash = '#/browse'));
-  await page.getByTestId('browse-episode').first().waitFor({ timeout: 5000 });
-  const allEps = await page.getByTestId('browse-episode').count();
+  // Start here: continue / picks for the level, then settings as tiles; the long list only after a choice.
+  await page.getByTestId('browse-start').waitFor({ timeout: 5000 });
+  if (!(await page.getByTestId('browse-pick').count())) throw new Error('browse "Start here" has no picks');
+  if (await page.getByTestId('browse-episode').count()) throw new Error('browse should not open on the full list');
+  await shot('17a-browse-start');
+  await page.getByTestId('browse-place').first().click();
+  await page.getByTestId('browse-episode').first().waitFor({ timeout: 3000 });
+  await shot('17b-browse-place');
+  await page.getByTestId('browse-back').click();
+  await page.getByTestId('browse-level-starter').click();
+  const starterBadges = await page.getByTestId('episode-difficulty').allInnerTexts();
+  if (!starterBadges.length || new Set(starterBadges).size !== 1) throw new Error(`difficulty filter shows mixed levels: ${[...new Set(starterBadges)]}`);
+  await page.getByTestId('browse-level-all').click();
   await page.getByTestId('browse-search').fill('mamak');
-  await page.waitForFunction((n) => document.querySelectorAll('[data-testid=browse-episode]').length < n, allEps, { timeout: 3000 });
-  if (!(await page.getByTestId('browse-episode').count())) throw new Error('browse search found nothing for "mamak"');
+  await page.getByTestId('browse-episode').first().waitFor({ timeout: 3000 });
   await page.getByTestId('browse-search').fill('zzzzqqq');
   await page.getByTestId('browse-none').waitFor({ timeout: 3000 });
   await page.getByTestId('browse-search').fill('');
+  await page.locator('.browse-more summary').click();
   await page.getByTestId('browse-status-done').click();
   const doneEps = await page.getByTestId('browse-episode').count();
-  if (!doneEps || doneEps > allEps) throw new Error('browse "finished" filter is wrong');
+  if (!doneEps) throw new Error('browse "finished" filter is wrong');
   await page.getByTestId('browse-status-all').click();
   await shot('17-browse-filters');
 

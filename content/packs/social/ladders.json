@@ -1726,5 +1726,100 @@
         "impact_statement"
       ]
     }
+  },
+  "repeat_order": {
+    "1": {
+      "text": "OK! Brown sugar milk tea. Less sugar, no ice.",
+      "features": [
+        "full_summary"
+      ]
+    },
+    "2": {
+      "text": "Sure! Brown sugar milk tea, less sugar, no ice, right?",
+      "features": [
+        "positive_agreement",
+        "full_summary",
+        "tag_check"
+      ]
+    },
+    "3": {
+      "text": "Sure thing! So that's a brown sugar milk tea with less sugar and no ice?",
+      "features": [
+        "positive_agreement",
+        "full_summary",
+        "checks_guess"
+      ]
+    },
+    "4": {
+      "text": "Happy to! So, one brown sugar milk tea, less sugar, and hold the ice, right?",
+      "features": [
+        "positive_agreement",
+        "natural_idiom",
+        "full_summary",
+        "tag_check"
+      ]
+    }
+  },
+  "order_drink": {
+    "1": {
+      "text": "One brown sugar milk tea. Less sugar, no ice.",
+      "features": [
+        "basic_request",
+        "precise_detail"
+      ]
+    },
+    "2": {
+      "text": "One brown sugar milk tea, please. Less sugar and no ice.",
+      "features": [
+        "basic_request",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "Could I get a brown sugar milk tea, please? Less sugar and no ice.",
+      "features": [
+        "possibility_question",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "Could I have a brown sugar milk tea, please? Quarter sugar level, and no ice at all.",
+      "features": [
+        "softer_modal",
+        "precise_detail",
+        "intensifier"
+      ]
+    }
+  },
+  "hand_over": {
+    "1": {
+      "text": "This one! Less sugar, no ice.",
+      "features": [
+        "basic_statement",
+        "precise_detail"
+      ]
+    },
+    "2": {
+      "text": "This one is yours. Less sugar and no ice.",
+      "features": [
+        "basic_statement",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "Here you go: less sugar, no ice, just how you like it.",
+      "features": [
+        "precise_detail",
+        "shows_empathy"
+      ]
+    },
+    "4": {
+      "text": "That's the one: less sugar, no ice, exactly as ordered. Your voice is safe!",
+      "features": [
+        "precise_detail",
+        "natural_idiom",
+        "reassurance"
+      ]
+    }
   }
 }

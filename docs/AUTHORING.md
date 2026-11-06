@@ -87,6 +87,13 @@ Writing good questions:
 ## Emoji strips
 
 Every episode and scene in `pack.json` has an `emoji` field: a short strip of 2 to 4 emoji that sets the scene. Example: `"emoji": "🌙🍽️🍵"`.
+
+Every episode also has a `level`: `"starter"`, `"core"` or `"stretch"` (the build fails without it). Browse uses it for the difficulty filter and for the "Start here" picks (band 1 gets Starter, band 2 Starter then Core, band 3 Core then Stretch, band 4 Stretch then Core).
+- **Starter:** short, everyday exchanges, simple replies, one small problem at most. Good for building confidence.
+- **Core:** everyday work and life with a problem to fix or a detail to check.
+- **Stretch:** more at stake, people who push back, longer replies (negotiation, disagreement, senior people).
+
+Mix the minigames: use `phrase_fit` and `vocab_quiz` as well as `sentence_builder` (and both `front` and `back` directions).
 - They show at the top of each scene, in Browse, on Home and in Random.
 - They are visual support only, so screen readers skip them.
 - Keep them language-neutral (the same strip serves English, Japanese and Malay) and literal: place, objects, mood.

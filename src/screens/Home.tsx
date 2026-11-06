@@ -90,7 +90,7 @@ export function Home() {
             <span class="sub">{t('review.sub', { n: d.daysSince })}</span>
           </a>
         ))}
-        <a class="btn wide" href={href.browse()}>📚 {t('home.browse')}</a>
+        <a class="btn wide" href={href.browse()} data-testid="home-browse">📚 {t('home.browse')} <span class="sub">{t('home.browse.sub')}</span></a>
         <a class="btn wide" href={href.random()} data-testid="home-random">🎲 {t('home.random')}</a>
         <a class="btn wide" href={href.check()} data-testid="home-levelcheck">
           📏 {t('lc.title')} <span class="sub">{lastCheck ? lastCheckLabel(lastCheck) : t('lc.home.sub.new')}</span>

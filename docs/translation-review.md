@@ -350,6 +350,26 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `browse.skill.all` | All skills | すべてのスキル | All skills | Semua kemahiran |
 | `browse.count` | {n} of {total} conversations | {total}件中 {n}件 | {n} of {total} | {n} daripada {total} perbualan |
 | `browse.clear` | Clear filters | 条件をクリア | Clear conditions | Kosongkan penapis |
+| `browse.start.title` | Start here | ここから始める | Start from here | Mula di sini |
+| `browse.start.sub` | Picked for your level ({level}) and where you left off. | あなたのレベル（{level}）と、前回の続きに合わせて選びました。 | Chosen to match your level ({level}) and where you left off. | Dipilih ikut tahap anda ({level}) dan tempat anda berhenti. |
+| `browse.start.new` | New here? Start with a 🌱 Starter episode: short, everyday conversations with simple replies. | はじめての方は、🌱 入門のエピソードからどうぞ。短い日常会話で、返事もかんたんです。 | First time? Start with a 🌱 Beginner episode. Short everyday conversations with easy replies. | Baru di sini? Mulakan dengan episod 🌱 Permulaan: perbualan harian yang pendek dengan jawapan mudah. |
+| `browse.start.continue` | Continue | 続きから | Continue from where you stopped | Sambung |
+| `browse.start.started` | Started | プレイ中 | In progress | Sedang main |
+| `browse.start.replay` | 🔁 Play again | 🔁 もう一度 | 🔁 Once more | 🔁 Main semula |
+| `browse.places` | Pick a place | 場所を選ぶ | Choose a place | Pilih tempat |
+| `browse.places.sub` | Each place has its own conversations. Tap one to see them all. | 場所ごとに、いろいろな会話があります。タップすると全部見られます。 | Each place has various conversations. Tap to see them all. | Setiap tempat ada perbualan sendiri. Ketik untuk lihat semuanya. |
+| `browse.place.count` | {n} episodes · {starters} 🌱 | {n}話 · 🌱 {starters} | {n} episodes · 🌱 {starters} | {n} episod · {starters} 🌱 |
+| `browse.place.progress` | {done} of {total} finished | {total}話中{done}話クリア | {done} of {total} cleared | {done} daripada {total} selesai |
+| `browse.difficulty` | Difficulty | むずかしさ | Difficulty | Tahap kesukaran |
+| `browse.difficulty.all` | All | すべて | All | Semua |
+| `browse.moreFilters` | More filters | ほかの絞り込み | Other filters | Penapis lain |
+| `difficulty.starter` | 🌱 Starter | 🌱 入門 | 🌱 Beginner | 🌱 Permulaan |
+| `difficulty.core` | 🌿 Core | 🌿 標準 | 🌿 Standard | 🌿 Teras |
+| `difficulty.stretch` | 🌳 Stretch | 🌳 挑戦 | 🌳 Challenge | 🌳 Cabaran |
+| `difficulty.starter.hint` | Short, everyday conversations with simple replies. A good place to begin and build confidence. | 短い日常会話で、返事もかんたんです。最初の一歩や、自信をつけるのにぴったりです。 | Short everyday conversations with easy replies. Perfect for a first step and for building confidence. | Perbualan harian yang pendek dengan jawapan mudah. Tempat yang baik untuk mula dan bina keyakinan. |
+| `difficulty.core.hint` | Everyday work and life, with a bit more to handle: a problem to fix, a detail to check. | 仕事や生活のよくある場面です。解決する問題や、確認することが少し増えます。 | Common work and life situations, with a few more problems to solve and things to check. | Kerja dan kehidupan harian, dengan sedikit lagi cabaran: masalah untuk diselesaikan, butiran untuk disemak. |
+| `difficulty.stretch.hint` | Harder conversations: more at stake, people who push back, and longer replies. | むずかしい会話です。大事なことがかかっていたり、反対されたり、返事も長くなります。 | Difficult conversations: something important is at stake, people object, and replies are longer. | Perbualan yang lebih sukar: lebih banyak yang dipertaruhkan, orang yang membantah, dan jawapan lebih panjang. |
+| `home.browse.sub` | Start here: picked for your level | ここから：あなたのレベルに合わせて | From here: matched to your level | Mula di sini: dipilih ikut tahap anda |
 | `browse.none` | Nothing matches. Try fewer words or clear the filters. | 見つかりませんでした。言葉を減らすか、条件をクリアしてみてください。 | Nothing found. Try fewer words or clear the conditions. | Tiada yang sepadan. Cuba kurangkan perkataan atau kosongkan penapis. |
 | `play.start` | Start scene | シーン開始 |  | Mula babak |
 | `play.sceneOf` | Scene {n} of {total} | シーン {n}/{total} |  | Babak {n} daripada {total} |
@@ -1133,6 +1153,18 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `explain.two_fixes_choose_one` | When staff offer two options (eat this one, or wait for a new one), choose one clearly and add your one condition (not spicy). "Whatever" or "I don't know" leaves them stuck. | 店員が二つの方法（これを食べるか、新しいのを待つか）を出したら、どちらかをはっきり選び、条件を一つ（辛くしない）伝えましょう。「どっちでもいい」「わかりません」だと、店員が困ってしまいます。 | When staff offer two ways (eat this, or wait for a new one), choose one clearly and add one condition (not spicy). "Either is fine" or "I do not know" puts the staff in a difficult position. | Bila pekerja beri dua pilihan (makan yang ini, atau tunggu yang baru), pilih satu dengan jelas dan tambah satu syarat anda (tidak pedas). "Suka hatilah" atau "Saya tak tahu" buat mereka buntu. |
 | `explain.check_the_bill` | Check the bill before you pay. If something is wrong, say what you actually had: staff fix it faster when you are specific, and "sorry, just one thing" keeps it friendly. | 払う前に伝票を確認しましょう。まちがいがあったら、実際に食べたものを伝えます。具体的に言うと早く直してもらえますし、「すみません、一つだけ」と言うと感じよく伝わります。 | Check the bill before paying. If wrong, say what you actually ate. Being specific gets it fixed faster, and "excuse me, just one thing" sounds pleasant. | Semak bil sebelum bayar. Jika ada yang salah, sebut apa yang anda betul-betul makan: pekerja betulkan lebih cepat bila anda spesifik, dan "maaf, satu perkara sahaja" kekalkan suasana mesra. |
 | `game.wrong_order_thanks_front.hint` | Thank you, + the food + was + adjective! | Thank you, + the food + was + 形容詞! | Thank you, + the food + was + adjective! | Thank you, + the food + was + kata adjektif! |
+| `vocab.straight.meaning` | In a line, without turning. | まっすぐ。 | Straight. | Terus; lurus. |
+| `vocab.turn.meaning` | To change direction (turn left, turn right). | 曲がる。 | To turn. | Belok. |
+| `vocab.directions.meaning` | Instructions on how to get somewhere. | 道順、道案内。 | Directions. | Arah; tunjuk jalan. |
+| `episode.ask_directions.title` | Asking the way | 道をたずねる | Asking the way | Tanya jalan |
+| `episode.ask_directions.blurb` | Your phone is dead and you need the station. Ask a stranger, say the directions back, then thank her. | スマホの電池が切れて、駅への道がわかりません。知らない人に道を聞いて、くり返して確認し、お礼を言いましょう。 | Your phone battery died and you do not know the way to the station. Ask a stranger, repeat to check, and say thank you. | Telefon anda mati dan anda perlu ke stesen. Tanya orang yang tidak dikenali, ulang arah itu, kemudian ucap terima kasih. |
+| `scene.ad1_the_question.title` | The question | 質問 | The question | Soalan |
+| `scene.ad2_the_station.title` | The station | 駅 | The station | Stesen |
+| `note.way` | The way | 道順 | The route | Arah |
+| `note.way.why` | Where to turn. Easy to forget after five minutes of walking. | どこで曲がるかです。5分歩くと忘れやすいです。 | Where to turn. Easy to forget after walking five minutes. | Di mana nak belok. Mudah lupa selepas lima minit berjalan. |
+| `explain.ask_a_stranger` | With a stranger, start with "Excuse me" (or "Sorry"), then ask one short question. People are happy to help when you are polite and quick. | 知らない人には、まず「すみません」と言ってから、短い質問を一つしましょう。ていねいで短いと、相手も気持ちよく助けてくれます。 | To a stranger, first say "excuse me", then ask one short question. Polite and short makes people happy to help. | Dengan orang yang tidak dikenali, mulakan dengan "Maaf", kemudian tanya satu soalan pendek. Orang suka membantu bila anda sopan dan ringkas. |
+| `explain.say_it_back` | Saying the directions back ("So I go straight and turn left?") is the easiest way to check you understood. It is normal and polite, not rude. | 道をくり返して言う（「まっすぐ行って、左ですね」）のは、わかったかどうか確かめるいちばん簡単な方法です。失礼ではなく、ふつうのことです。 | Repeating the way ("go straight, then left, right?") is the easiest way to check you understood. It is normal, not rude. | Mengulang arah ("Jadi saya jalan terus dan belok kiri?") ialah cara paling mudah untuk pastikan anda faham. Ia biasa dan sopan, bukan biadab. |
+| `game.directions_message.hint` | Hello, where from, the way, how long, what if lost. | 挨拶、どこから、道順、時間、迷ったら。 | Greeting, from where, the route, time, if lost. | Salam, dari mana, arah, berapa lama, kalau sesat. |
 
 ## health
 
@@ -1433,6 +1465,16 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `episode.bbq_booking.title` | Booking the BBQ pit | BBQエリアの予約 | Booking the BBQ area | Tempah tempat BBQ |
 | `episode.bbq_booking.blurb` | Book the condo BBQ pit for your birthday, with the details the office needs for its form. The day after, collect your deposit. | 誕生日に、マンションのBBQエリアを予約します。管理事務所の申込書に必要なことを伝えましょう。次の日は、保証金を返してもらいます。 | Book the condo BBQ area for your birthday. Tell them what the management office form needs. The next day, get your deposit back. | Tempah tempat BBQ kondo untuk hari jadi anda, dengan maklumat yang pejabat perlukan untuk borang. Esoknya, ambil semula deposit anda. |
 | `game.bbq_thanks_front.hint` | Thanks, + we will + verb + again + soon! | Thanks, + we will + 動詞 + again + soon! | Thanks, + we will + verb + again + soon! | Thanks, + we will + kata kerja + again + soon! |
+| `vocab.collect.meaning` | To go and get something that is waiting for you. | （預けてある物を）受け取る、取りに行く。 | To collect. | Ambil (barang yang menunggu). |
+| `vocab.notification.meaning` | A message on your phone telling you something happened. | 通知。 | Notification. | Notifikasi; makluman. |
+| `episode.guardhouse_parcel.title` | A parcel at the guardhouse | 管理人室の荷物 | Parcels at the manager's office | Bungkusan di pondok pengawal |
+| `episode.guardhouse_parcel.blurb` | Your parcel is waiting downstairs. Give your unit number clearly, then check that you got everything. | 荷物が下で待っています。部屋の番号をはっきり伝えて、全部受け取ったか確認しましょう。 | Your parcel is waiting downstairs. Clearly say your room number and check you received everything. | Bungkusan anda menunggu di bawah. Beri nombor unit dengan jelas, kemudian semak sama ada anda dapat semuanya. |
+| `scene.gp1_the_parcel.title` | The parcel | 荷物 | The parcel | Bungkusan |
+| `scene.gp2_the_boxes.title` | The boxes | 箱 | The boxes | Kotak |
+| `note.parcels` | How many parcels | 荷物の数 | Number of parcels | Berapa bungkusan |
+| `note.parcels.why` | Count before you walk away. | 帰る前に数を確かめましょう。 | Check the number before you leave. | Kira sebelum anda pergi. |
+| `explain.give_your_unit` | Guards and building staff look things up by unit (or room) number, not by your name or what the building looks like. Say the number first, then add the block or floor if it helps. | 管理人や警備の人は、名前や建物の見た目ではなく、部屋番号で探します。まず番号を言い、必要なら棟や階をつけ加えましょう。 | Building staff search by room number, not by name or how the building looks. Say the number first, and add the building or floor if needed. | Pengawal dan staf bangunan cari barang ikut nombor unit, bukan nama anda atau rupa bangunan. Sebut nombor dulu, kemudian tambah blok atau tingkat jika perlu. |
+| `game.guard_goodnight_back.hint` | Thank you, + have a + adjective + time of day! | Thank you, + have a + 形容詞 + 時間帯! | Thank you, + have a + adjective + time of day! | Thank you, + have a + kata adjektif + masa! |
 
 ## office
 
@@ -1641,6 +1683,18 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `explain.handover_questions` | Before a colleague goes on leave, check two things: the one priority (with its deadline), and who to ask if something comes up. Saying the date back shows you have understood. | 同僚が休暇に入る前に、二つ確認しましょう。いちばん大事な仕事（とその期限）と、何かあったときにだれに聞けばいいかです。日付をくり返して言うと、ちゃんとわかったことが伝わります。 | Before a colleague goes on leave, confirm two things: the most important job (and its deadline), and who to ask if something happens. Repeating the date shows you really understood. | Sebelum rakan sekerja bercuti, semak dua perkara: satu keutamaan (dengan deadlinenya), dan siapa yang boleh ditanya jika ada masalah. Mengulang tarikh itu menunjukkan anda faham. |
 | `explain.dont_promise_unknown` | If a client asks about something you cannot confirm, do not say yes or no. Say you will check, with whom, and when you will call back. "I don't know" on its own sounds unhelpful. | 確認できないことをお客様に聞かれたら、「はい」とも「いいえ」とも言わないでおきましょう。だれに確認して、いつ折り返すかを伝えます。「わかりません」だけだと、不親切に聞こえます。 | When a client asks something you cannot confirm, say neither "yes" nor "no". Say who you will check with and when you will call back. Only "I do not know" sounds unkind. | Jika pelanggan bertanya tentang sesuatu yang anda tidak boleh sahkan, jangan kata ya atau tidak. Katakan anda akan semak, dengan siapa, dan bila anda akan telefon semula. "Saya tak tahu" sahaja kedengaran tidak membantu. |
 | `game.handover_daniel_front.hint` | Can you + check + the + client + noun? | Can you + check + the + 取引先 + 名詞? | Can you + check + the + client + noun? | Can you + check + the + pelanggan + kata nama? |
+| `vocab.interrupt.meaning` | To stop someone while they are talking or busy. | （話や作業を）じゃまする、中断させる。 | To interrupt. | Ganggu; mencelah. |
+| `vocab.nearly.meaning` | Almost. | ほとんど、もうすぐ。 | Almost. | Hampir. |
+| `vocab.set up.meaning` | To get things ready (a room, a laptop, a call). | 準備する、セットする。 | To set up. | Bersiap; sediakan. |
+| `vocab.wrap up.meaning` | To finish (a meeting or task). | （会議などを）切り上げる、終える。 | To wrap up. | Selesaikan; tamatkan. |
+| `episode.meeting_room.title` | Someone's in my room | 会議室がまだ使用中 | The meeting room is still in use | Bilik saya masih ada orang |
+| `episode.meeting_room.blurb` | You booked the meeting room, but your colleagues are still inside. Say so politely, agree to a few more minutes with one condition, then accept their thanks. | 会議室を予約したのに、同僚たちがまだ使っています。ていねいに伝えて、条件を一つつけて少し待つことにし、お礼に答えましょう。 | You booked the meeting room but colleagues are still using it. Tell them politely, agree to wait a little with one condition, and reply to their thanks. | Anda sudah tempah bilik mesyuarat, tetapi rakan sekerja masih di dalam. Beritahu dengan sopan, setuju beri beberapa minit dengan satu syarat, kemudian terima ucapan terima kasih mereka. |
+| `scene.mr1_the_room.title` | The room | 会議室 | The meeting room | Bilik |
+| `scene.mr2_the_thanks.title` | The thanks | お礼 | Thanks | Terima kasih |
+| `note.extra` | Extra time | 延長 | Extension | Masa tambahan |
+| `note.extra.why` | How long they asked to stay. | あとどのくらい使いたいと言ったかです。 | How much longer they said they wanted to use it. | Berapa lama mereka minta untuk tinggal. |
+| `explain.ask_for_your_room` | If someone is in a room you booked, start with "Sorry" and say the time you booked. Most people just lost track of time; a calm reminder is enough. | 予約した部屋にだれかいたら、「すみません」と言って、予約した時間を伝えましょう。たいていは時間を忘れていただけなので、落ち着いて伝えれば十分です。 | If someone is in a room you booked, say "excuse me" and tell them the booked time. Usually they just forgot the time, so a calm reminder is enough. | Jika ada orang dalam bilik yang anda tempah, mulakan dengan "Maaf" dan sebut masa tempahan anda. Kebanyakan orang cuma terlupa masa; peringatan yang tenang sudah cukup. |
+| `explain.yes_with_a_time` | You can say yes and still protect your time: agree, then give one clear limit ("My call is at 2:15"). "No" alone, or "Hmm", leaves the other person guessing. | 「いいですよ」と言いながら、自分の時間も守れます。まず受け入れて、それからはっきりした条件を一つ（「2時15分から電話です」）伝えましょう。「だめです」や「うーん」だけだと、相手は困ります。 | You can say "OK" and still protect your time. First accept, then give one clear condition ("my call is from 2:15"). Only "no" or "hmm" leaves the other person stuck. | Anda boleh kata ya dan masih jaga masa anda: setuju, kemudian beri satu had yang jelas ("Panggilan saya pukul 2:15"). "Tak boleh" sahaja, atau "Hmm", buat orang lain tertanya-tanya. |
 
 ## social
 
@@ -1964,6 +2018,17 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `explain.chase_politely` | When chasing a late order, give the order number first, say when it was due, then ask them to check. Suppliers deal with many customers: details get you help faster. | 遅れている注文を問い合わせるときは、まず注文番号を言い、いつ届く予定だったかを伝えてから、確認をお願いしましょう。取引先にはお客さんがたくさんいるので、くわしく伝えると早く対応してもらえます。 | When asking about a late order, first say the order number, say when it was due, then ask them to check. Suppliers have many customers; giving details gets a faster response. | Bila bertanya tentang pesanan yang lewat, beri nombor pesanan dahulu, sebut bila ia sepatutnya sampai, kemudian minta mereka semak. Pembekal ada ramai pelanggan: butiran membantu anda dapat bantuan lebih cepat. |
 | `explain.firm_date` | "Maybe next week" is not a date. Ask politely for a specific day, and say why you need it (a deadline). A reason makes people try harder to give a real answer. | 「来週には、たぶん」は日にちではありません。具体的な日にちをていねいに聞き、なぜ必要か（期限）を伝えましょう。理由があると、相手もちゃんと答えようとしてくれます。 | "Probably next week" is not a date. Politely ask for a specific date and say why you need it (the deadline). With a reason, the other person also tries to answer properly. | "Mungkin minggu depan" bukan tarikh. Minta satu hari yang khusus dengan sopan, dan beri sebab anda perlukannya (deadline). Sebab membuatkan orang berusaha memberi jawapan yang sebenar. |
 | `game.jinx_tracking_front.hint` | Please + send + the + noun + time. | Please + send + the + 名詞 + 時. | Please + send + the + noun + time. | Please + send + the + kata nama + masa. |
+| `vocab.rehearsal.meaning` | A practice before a show or concert. | リハーサル、下げいこ。 | Rehearsal. | Raptai; latihan sebelum persembahan. |
+| `vocab.sugar level.meaning` | How sweet you want a drink (for example 25% or 50%). | 甘さ（の程度）。 | Sweetness level. | Tahap gula. |
+| `vocab.hold the ice.meaning` | Informal: please make it without ice. | （くだけた言い方）氷なしで。 | Without ice (casual). | (Tidak formal) tanpa ais. |
+| `episode.miku_drinks_run.title` | The drinks run | 飲み物の買い出し | Buying drinks | Beli air |
+| `episode.miku_drinks_run.blurb` | After rehearsal, Miku asks you to buy bubble tea. Repeat her order, order it clearly at the shop, then hand it over. | リハーサルのあと、ミクに飲み物を頼まれました。注文をくり返して確認し、お店ではっきり頼んで、ミクに渡しましょう。 | After rehearsal, Miku asks you for a drink. Repeat the order to check, order clearly at the shop, and hand it to Miku. | Selepas raptai, Miku minta anda beli bubble tea. Ulang pesanan dia, pesan dengan jelas di kedai, kemudian serahkan kepada dia. |
+| `scene.dr1_the_order.title` | The order | 注文 | The order | Pesanan |
+| `scene.dr2_the_handover.title` | The handover | 手渡し | Handing it over | Serah |
+| `note.miku_drink` | Miku's drink | ミクの飲み物 | Miku's drink | Air Miku |
+| `note.miku_drink.why` | How she wants it. Get it wrong and her voice suffers! | ミクのほしい飲み方です。まちがえると、声に悪いです！ | How Miku wants it. Get it wrong and it is bad for her voice! | Cara dia mahu. Kalau salah, suara dia terjejas! |
+| `explain.repeat_an_order` | When someone asks you to buy something, say the order back. It takes three seconds and saves a second trip to the shop. | 買い物を頼まれたら、注文をくり返して言いましょう。3秒でできて、もう一度お店に行かなくてすみます。 | When asked to buy something, repeat the order. It takes three seconds and saves a second trip to the shop. | Bila seseorang minta anda beli sesuatu, ulang pesanan itu. Ia ambil tiga saat dan elak anda pergi ke kedai dua kali. |
+| `explain.sugar_and_ice` | Bubble tea shops ask two things after the drink: sugar level (often 0, 25, 50 or 100%) and ice. Say both clearly; "anything" usually gets you the standard, sweet and icy. | タピオカ屋さんでは、飲み物のあとに二つ聞かれます。甘さ（0、25、50、100%など）と氷です。両方はっきり言いましょう。「なんでもいい」だと、たいていふつうの甘さで氷ありになります。 | Tapioca shops ask two things after the drink: sweetness (0, 25, 50, 100% etc.) and ice. Say both clearly; "anything" usually gets normal sweetness with ice. | Kedai bubble tea tanya dua perkara selepas air: tahap gula (selalunya 0, 25, 50 atau 100%) dan ais. Sebut kedua-duanya dengan jelas; "apa-apa saja" biasanya dapat yang biasa, manis dan berais. |
 
 ## tutorial
 
@@ -2090,7 +2155,7 @@ Framework examples (in Japanese):
 
 ## ja: daily-life
 
-Stories: `content/packs/daily-life/targets/ja/story/airport_checkin.ink`, `content/packs/daily-life/targets/ja/story/card_blocked.ink`, `content/packs/daily-life/targets/ja/story/food_allergy.ink`, `content/packs/daily-life/targets/ja/story/grab_pickup.ink`, `content/packs/daily-life/targets/ja/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ja/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ja/story/lost_wallet.ink`, `content/packs/daily-life/targets/ja/story/mamak_order.ink`, `content/packs/daily-life/targets/ja/story/missed_bus.ink`, `content/packs/daily-life/targets/ja/story/phone_plan.ink`, `content/packs/daily-life/targets/ja/story/post_parcel.ink`, `content/packs/daily-life/targets/ja/story/price_haggle.ink`, `content/packs/daily-life/targets/ja/story/return_item.ink`, `content/packs/daily-life/targets/ja/story/wrong_order.ink`
+Stories: `content/packs/daily-life/targets/ja/story/airport_checkin.ink`, `content/packs/daily-life/targets/ja/story/ask_directions.ink`, `content/packs/daily-life/targets/ja/story/card_blocked.ink`, `content/packs/daily-life/targets/ja/story/food_allergy.ink`, `content/packs/daily-life/targets/ja/story/grab_pickup.ink`, `content/packs/daily-life/targets/ja/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ja/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ja/story/lost_wallet.ink`, `content/packs/daily-life/targets/ja/story/mamak_order.ink`, `content/packs/daily-life/targets/ja/story/missed_bus.ink`, `content/packs/daily-life/targets/ja/story/phone_plan.ink`, `content/packs/daily-life/targets/ja/story/post_parcel.ink`, `content/packs/daily-life/targets/ja/story/price_haggle.ink`, `content/packs/daily-life/targets/ja/story/return_item.ink`, `content/packs/daily-life/targets/ja/story/wrong_order.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -2359,6 +2424,19 @@ Stories: `content/packs/daily-life/targets/ja/story/airport_checkin.ink`, `conte
 | `explain.two_fixes_choose_one` | When staff offer two options (eat this one, or wait for a new one), choose one clearly and add your one condition (not spicy). "Whatever" or "I don't know" leaves them stuck. | Bila pekerja beri dua pilihan (makan yang ini, atau tunggu yang baru), pilih satu dengan jelas dan tambah satu syarat anda (tidak pedas). "Suka hatilah" atau "Saya tak tahu" buat mereka buntu. |
 | `explain.check_the_bill` | Check the bill before you pay. If something is wrong, say what you actually had: staff fix it faster when you are specific, and "sorry, just one thing" keeps it friendly. | Semak bil sebelum bayar. Jika ada yang salah, sebut apa yang anda betul-betul makan: pekerja betulkan lebih cepat bila anda spesifik, dan "maaf, satu perkara sahaja" kekalkan suasana mesra. |
 | `game.wrong_order_thanks_front.hint` | ありがとう + ございました。+ とても + adjective (past) + です。 | ありがとう + ございました。+ とても + kata adjektif (lampau) + です。 |
+| `vocab.道.meaning` | Road; the way (to somewhere). | Jalan. |
+| `vocab.まっすぐ.meaning` | Straight (ahead). | Terus; lurus. |
+| `vocab.角.meaning` | Corner. | Sudut; simpang. |
+| `vocab.曲がる.meaning` | To turn (a corner). | Belok. |
+| `episode.ask_directions.title` | Asking the way | Tanya jalan |
+| `episode.ask_directions.blurb` | Your phone is dead and you need the station. Ask a stranger, say the directions back, then thank her. | Telefon anda mati dan anda perlu ke stesen. Tanya orang yang tidak dikenali, ulang arah itu, kemudian ucap terima kasih. |
+| `scene.ad1_the_question.title` | The question | Soalan |
+| `scene.ad2_the_station.title` | The station | Stesen |
+| `note.way` | The way | Arah |
+| `note.way.why` | Where to turn. Easy to forget after five minutes of walking. | Di mana nak belok. Mudah lupa selepas lima minit berjalan. |
+| `explain.ask_a_stranger` | With a stranger, start with "Excuse me" (or "Sorry"), then ask one short question. People are happy to help when you are polite and quick. | Dengan orang yang tidak dikenali, mulakan dengan "Maaf", kemudian tanya satu soalan pendek. Orang suka membantu bila anda sopan dan ringkas. |
+| `explain.say_it_back` | Saying the directions back ("So I go straight and turn left?") is the easiest way to check you understood. It is normal and polite, not rude. | Mengulang arah ("Jadi saya jalan terus dan belok kiri?") ialah cara paling mudah untuk pastikan anda faham. Ia biasa dan sopan, bukan biadab. |
+| `game.directions_message.hint` | Hello (こんにちは), from where (から), the way, how long (ぐらい), what if lost. | Salam (こんにちは), dari mana (から), arah, berapa lama (ぐらい), kalau sesat. |
 
 Model sentences by band (Japanese):
 
@@ -2405,6 +2483,9 @@ Model sentences by band (Japanese):
 | `point_out_mistake` | すみません、塩ラーメンを頼みました。 | すみません、これ、わたしのじゃないと思います。塩ラーメンを頼んだんですが。 | すみません、取り違えがあったみたいです。わたしが頼んだのは塩ラーメンなんです。 | お忙しいところ申し訳ありません。どうやら取り違えがあったようで、わたしは塩ラーメンをお願いしておりました。ほかのお席のものかもしれません。 |
 | `pick_fix` | 待ちます。辛くしないでください。 | 大丈夫です、15分待ちます。でも、辛くしないでください。 | 大丈夫です、塩ラーメンを待ちます。辛いものが食べられないので、辛くないか確認してもらえますか。 | お気になさらないでください、待ちますので。ただ、辛いものがまったく食べられないので、念のため辛味が入っていないか確認していただけますか。 |
 | `check_bill` | すみません、ラーメンが二つあります。わたしは一つです。 | すみません、伝票に辛味噌ラーメンも入っていると思います。わたしは塩ラーメンだけです。 | すみません、さっきの辛味噌ラーメンが、まちがって伝票に入っているみたいなんですが。食べたのは塩ラーメンだけです。 | 恐れ入ります、一点だけ。先ほどの辛味噌ラーメンが、誤って伝票に含まれているようでして。いただいたのは塩ラーメンのみです。 |
+| `ask_way` | すみません。駅はどこですか。 | すみません、駅までの道を教えてください。 | お忙しいところすみません。駅へはどう行けばいいか、教えてもらえますか。 | 突然すみません。駅までの道を教えていただけないでしょうか。スマホの電池が切れてしまいまして。 |
+| `check_way` | まっすぐ、銀行の角を左ですね。 | まっすぐ行って、銀行の角を左に曲がるんですね。 | 確認ですが、まっすぐ行って、銀行の角を左、で合っていますか。 | このまままっすぐ進んで、銀行の角を左に曲がる、ということでよろしいでしょうか。 |
+| `thank_stranger` | はい！ありがとうございました！ | はい、本当にありがとうございました。とてもわかりやすかったです。 | おかげさまで、すぐにわかりました。ありがとうございます！ | おかげさまで迷わずに来られました。教えていただかなければ、きっと迷っていたと思います。 |
 
 ## ja: health
 
@@ -2563,7 +2644,7 @@ Model sentences by band (Japanese):
 
 ## ja: home-condo
 
-Stories: `content/packs/home-condo/targets/ja/story/aircon_repair.ink`, `content/packs/home-condo/targets/ja/story/barking_dog.ink`, `content/packs/home-condo/targets/ja/story/bbq_booking.ink`, `content/packs/home-condo/targets/ja/story/blocked_car.ink`, `content/packs/home-condo/targets/ja/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ja/story/lift_chat.ink`, `content/packs/home-condo/targets/ja/story/moving_out.ink`, `content/packs/home-condo/targets/ja/story/new_neighbour.ink`, `content/packs/home-condo/targets/ja/story/noisy_renovation.ink`, `content/packs/home-condo/targets/ja/story/visitor_parking.ink`
+Stories: `content/packs/home-condo/targets/ja/story/aircon_repair.ink`, `content/packs/home-condo/targets/ja/story/barking_dog.ink`, `content/packs/home-condo/targets/ja/story/bbq_booking.ink`, `content/packs/home-condo/targets/ja/story/blocked_car.ink`, `content/packs/home-condo/targets/ja/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ja/story/guardhouse_parcel.ink`, `content/packs/home-condo/targets/ja/story/lift_chat.ink`, `content/packs/home-condo/targets/ja/story/moving_out.ink`, `content/packs/home-condo/targets/ja/story/new_neighbour.ink`, `content/packs/home-condo/targets/ja/story/noisy_renovation.ink`, `content/packs/home-condo/targets/ja/story/visitor_parking.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -2746,6 +2827,17 @@ Stories: `content/packs/home-condo/targets/ja/story/aircon_repair.ink`, `content
 | `episode.bbq_booking.title` | Booking the party room | Tempah bilik parti |
 | `episode.bbq_booking.blurb` | Book your building's party room for a birthday get-together, with the details the office needs for its form. The day after, collect your deposit. | Tempah bilik parti bangunan anda untuk majlis hari jadi, dengan maklumat yang pejabat perlukan untuk borang. Esoknya, ambil semula deposit anda. |
 | `game.bbq_thanks_front.hint` | ありがとう + ございました。+ また + noun + します。 (we will ... again) | ありがとう + ございました。+ また + kata nama + します。 (kami akan ... lagi) |
+| `vocab.通知.meaning` | Notification. | Notifikasi. |
+| `vocab.受け取る.meaning` | To receive; to collect. | Terima; ambil. |
+| `vocab.号室.meaning` | Room number (1203号室 = room 1203). | Nombor bilik/unit. |
+| `episode.guardhouse_parcel.title` | A parcel at the guardhouse | Bungkusan di pondok pengawal |
+| `episode.guardhouse_parcel.blurb` | Your parcel is waiting downstairs. Give your unit number clearly, then check that you got everything. | Bungkusan anda menunggu di bawah. Beri nombor unit dengan jelas, kemudian semak sama ada anda dapat semuanya. |
+| `scene.gp1_the_parcel.title` | The parcel | Bungkusan |
+| `scene.gp2_the_boxes.title` | The boxes | Kotak |
+| `note.parcels` | How many parcels | Berapa bungkusan |
+| `note.parcels.why` | Count before you walk away. | Kira sebelum anda pergi. |
+| `explain.give_your_unit` | Guards and building staff look things up by unit (or room) number, not by your name or what the building looks like. Say the number first, then add the block or floor if it helps. | Pengawal dan staf bangunan cari barang ikut nombor unit, bukan nama anda atau rupa bangunan. Sebut nombor dulu, kemudian tambah blok atau tingkat jika perlu. |
+| `game.guard_goodnight_back.hint` | ありがとう + ございました。+ greeting for the time of day | ありがとう + ございました。+ ucapan ikut masa |
 
 Model sentences by band (Japanese):
 
@@ -2780,10 +2872,13 @@ Model sentences by band (Japanese):
 | `book_facility` | 集会室を予約したいです。土曜日の夜です。 | おはようございます。土曜日の夜、集会室を予約できますか。 | おはようございます。今週の土曜日の夜、集会室が空いていれば予約したいんですが。 | おはようございます。今週土曜日の夜、集会室は空いておりますでしょうか。ささやかな誕生日の集まりのために、お借りできればと思いまして。 |
 | `give_details` | 15人です。6時から9時までです。 | 15人ぐらいです。夜6時から9時まで使いたいです。 | 15人ほどで、6時から、閉まる9時まで使わせてもらえますか。 | 15名ほどで、18時から、遅くとも21時までには片付けて退室いたします。 |
 | `ask_refund` | こんにちは。保証金を返してください。片付けました。 | こんにちは。保証金の3,000円を返してもらえますか。昨日、集会室をきれいにしました。 | こんにちは。保証金の3,000円をいただきに来ました。昨日の夜、ちゃんと片付けましたし、必要なら写真もあります。 | おはようございます。保証金3,000円の返金をお願いしたく伺いました。9時までに片付けを済ませ、念のため写真も撮っております。 |
+| `ask_parcel` | こんばんは。荷物がありますか。 | こんばんは。わたしの荷物があると思うんですが、受け取ることはできますか。 | こんばんは。荷物を預かっていただいていると通知が来たので、受け取りに来ました。 | 夜分に失礼いたします。こちらで荷物を預かっていただいているとの通知をいただきまして、受け取りに伺いました。 |
+| `give_unit` | B棟の1203号室です。 | B棟の1203号室です。お願いします。 | B棟の1203号室です。12階の3号室です。 | B棟1203号室で届いているかと思います。12階の3号室です。 |
+| `ask_second` | すみません。荷物は二つですよね。 | すみません、荷物は二つだと思うんですが、小さいほうはどこですか。 | すみません、たしか二つあったと思うんですが。大きい箱と、小さい箱が。 | 恐れ入ります、念のための確認ですが、大きい箱のほかに、小さいお荷物ももう一つあったかと思うのですが。 |
 
 ## ja: office
 
-Stories: `content/packs/office/targets/ja/story/annual_leave.ink`, `content/packs/office/targets/ja/story/azula_town_hall.ink`, `content/packs/office/targets/ja/story/chatty_colleague.ink`, `content/packs/office/targets/ja/story/extra_task.ink`, `content/packs/office/targets/ja/story/feedback_junior.ink`, `content/packs/office/targets/ja/story/handover_notes.ink`, `content/packs/office/targets/ja/story/meeting_disagree.ink`, `content/packs/office/targets/ja/story/new_joiner.ink`, `content/packs/office/targets/ja/story/report_deadline.ink`, `content/packs/office/targets/ja/story/sick_day.ink`, `content/packs/office/targets/ja/story/standup_update.ink`, `content/packs/office/targets/ja/story/team_dinner.ink`
+Stories: `content/packs/office/targets/ja/story/annual_leave.ink`, `content/packs/office/targets/ja/story/azula_town_hall.ink`, `content/packs/office/targets/ja/story/chatty_colleague.ink`, `content/packs/office/targets/ja/story/extra_task.ink`, `content/packs/office/targets/ja/story/feedback_junior.ink`, `content/packs/office/targets/ja/story/handover_notes.ink`, `content/packs/office/targets/ja/story/meeting_disagree.ink`, `content/packs/office/targets/ja/story/meeting_room.ink`, `content/packs/office/targets/ja/story/new_joiner.ink`, `content/packs/office/targets/ja/story/report_deadline.ink`, `content/packs/office/targets/ja/story/sick_day.ink`, `content/packs/office/targets/ja/story/standup_update.ink`, `content/packs/office/targets/ja/story/team_dinner.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -2995,6 +3090,17 @@ Stories: `content/packs/office/targets/ja/story/annual_leave.ink`, `content/pack
 | `explain.handover_questions` | Before a colleague goes on leave, check two things: the one priority (with its deadline), and who to ask if something comes up. Saying the date back shows you have understood. | Sebelum rakan sekerja bercuti, semak dua perkara: satu keutamaan (dengan deadlinenya), dan siapa yang boleh ditanya jika ada masalah. Mengulang tarikh itu menunjukkan anda faham. |
 | `explain.dont_promise_unknown` | If a client asks about something you cannot confirm, do not say yes or no. Say you will check, with whom, and when you will call back. "I don't know" on its own sounds unhelpful. | Jika pelanggan bertanya tentang sesuatu yang anda tidak boleh sahkan, jangan kata ya atau tidak. Katakan anda akan semak, dengan siapa, dan bila anda akan telefon semula. "Saya tak tahu" sahaja kedengaran tidak membantu. |
 | `game.handover_daniel_front.hint` | Client + の + noun を + 確認して + もらえますか。 (can you check ...?) | Pelanggan + の + kata nama を + 確認して + もらえますか。 (boleh semak ...?) |
+| `vocab.会議室.meaning` | Meeting room. | Bilik mesyuarat. |
+| `vocab.使用中.meaning` | In use; occupied. | Sedang digunakan. |
+| `vocab.延長.meaning` | Extension (延長する = to extend time). | Lanjutan (延長する = lanjutkan masa). |
+| `episode.meeting_room.title` | Someone's in my room | Bilik saya masih ada orang |
+| `episode.meeting_room.blurb` | You booked the meeting room, but your colleagues are still inside. Say so politely, agree to a few more minutes with one condition, then accept their thanks. | Anda sudah tempah bilik mesyuarat, tetapi rakan sekerja masih di dalam. Beritahu dengan sopan, setuju beri beberapa minit dengan satu syarat, kemudian terima ucapan terima kasih mereka. |
+| `scene.mr1_the_room.title` | The room | Bilik |
+| `scene.mr2_the_thanks.title` | The thanks | Terima kasih |
+| `note.extra` | Extra time | Masa tambahan |
+| `note.extra.why` | How long they asked to stay. | Berapa lama mereka minta untuk tinggal. |
+| `explain.ask_for_your_room` | If someone is in a room you booked, start with "Sorry" and say the time you booked. Most people just lost track of time; a calm reminder is enough. | Jika ada orang dalam bilik yang anda tempah, mulakan dengan "Maaf" dan sebut masa tempahan anda. Kebanyakan orang cuma terlupa masa; peringatan yang tenang sudah cukup. |
+| `explain.yes_with_a_time` | You can say yes and still protect your time: agree, then give one clear limit ("My call is at 2:15"). "No" alone, or "Hmm", leaves the other person guessing. | Anda boleh kata ya dan masih jaga masa anda: setuju, kemudian beri satu had yang jelas ("Panggilan saya pukul 2:15"). "Tak boleh" sahaja, atau "Hmm", buat orang lain tertanya-tanya. |
 
 Model sentences by band (Japanese):
 
@@ -3035,10 +3141,13 @@ Model sentences by band (Japanese):
 | `confirm_priority` | わかりました。請求書が先ですね。木曜日までですね。 | わかりました。請求書がいちばん大事なんですね。木曜日までに送ればいいですか。 | 了解です。田中商事さんの請求書が最優先で、木曜日までに送る、ということですね。 | 念のため確認させてください。田中商事様の請求書を最優先とし、木曜日までに送付、そのほかは小川さんが戻られてからで差し支えないでしょうか。 |
 | `ask_backup` | 問題があったら、だれに聞けばいいですか。 | 請求書のことで問題があったら、だれに聞いたらいいですか。 | お休みのあいだに請求書のことで何かあったら、どなたに相談すればいいでしょうか。 | ご不在のあいだに請求書の件で何か起きた場合、どなたにご相談するのがよろしいでしょうか。 |
 | `promise_callback` | すみません、わかりません。中村さんに聞いて、電話します。 | 割引のことは、ちょっとわからないんです。中村さんに確認して、今日中にお電話します。 | 申し訳ないのですが、割引についてはメモがないんです。経理の中村に確認して、3時までに折り返しお電話します。 | ご連絡ありがとうございます。あいにく小川のメモに割引の記載がございませんので、経理の中村に確認のうえ、請求書の送付前、3時までに折り返しお電話いたします。 |
+| `say_booked` | はい、すみません。2時から予約しています。 | すみません、2時からこの会議室を予約しているんですが、もうすぐ終わりますか。 | お話し中すみません。2時からこちらを予約しているんですが、そろそろ終わりそうですか。 | お話し中、失礼いたします。2時からこちらの会議室を予約しておりまして、そろそろお使い終わりになりますでしょうか。 |
+| `agree_time` | はい、5分ですね。電話は2時15分です。 | 5分なら大丈夫です。電話会議が2時15分からなんです。 | どうぞ、5分なら大丈夫です。ただ、2時15分からお客様と電話なので、それまでに準備したいんです。 | 5分くらいでしたら、どうぞ。ただ、お客様から2時15分にお電話をいただくので、少し準備の時間をいただけると助かります。 |
+| `accept_thanks` | いいえ、大丈夫です。ありがとうございました。 | いえいえ、早く終わってくれて、ありがとうございます。 | いえいえ、こちらこそ。すぐに切り上げてもらって助かりました。 | とんでもないです。すぐに切り上げていただいたおかげで、準備の時間が取れました。 |
 
 ## ja: social
 
-Stories: `content/packs/social/targets/ja/story/azula_group_project.ink`, `content/packs/social/targets/ja/story/azula_interview.ink`, `content/packs/social/targets/ja/story/azula_restaurant.ink`, `content/packs/social/targets/ja/story/azula_speech.ink`, `content/packs/social/targets/ja/story/borrowed_money.ink`, `content/packs/social/targets/ja/story/family_dinner.ink`, `content/packs/social/targets/ja/story/jinx_bike_shop.ink`, `content/packs/social/targets/ja/story/jinx_board_game.ink`, `content/packs/social/targets/ja/story/jinx_demo_day.ink`, `content/packs/social/targets/ja/story/jinx_fireworks.ink`, `content/packs/social/targets/ja/story/jinx_late_parts.ink`, `content/packs/social/targets/ja/story/jinx_library.ink`, `content/packs/social/targets/ja/story/miku_encore.ink`, `content/packs/social/targets/ja/story/miku_karaoke.ink`, `content/packs/social/targets/ja/story/miku_market.ink`, `content/packs/social/targets/ja/story/miku_sore_throat.ink`, `content/packs/social/targets/ja/story/monday_catchup.ink`, `content/packs/social/targets/ja/story/trio_movie_night.ink`, `content/packs/social/targets/ja/story/trio_road_trip.ink`, `content/packs/social/targets/ja/story/trio_surprise_party.ink`, `content/packs/social/targets/ja/story/wedding_invite.ink`, `content/packs/social/targets/ja/story/weekend_plans.ink`
+Stories: `content/packs/social/targets/ja/story/azula_group_project.ink`, `content/packs/social/targets/ja/story/azula_interview.ink`, `content/packs/social/targets/ja/story/azula_restaurant.ink`, `content/packs/social/targets/ja/story/azula_speech.ink`, `content/packs/social/targets/ja/story/borrowed_money.ink`, `content/packs/social/targets/ja/story/family_dinner.ink`, `content/packs/social/targets/ja/story/jinx_bike_shop.ink`, `content/packs/social/targets/ja/story/jinx_board_game.ink`, `content/packs/social/targets/ja/story/jinx_demo_day.ink`, `content/packs/social/targets/ja/story/jinx_fireworks.ink`, `content/packs/social/targets/ja/story/jinx_late_parts.ink`, `content/packs/social/targets/ja/story/jinx_library.ink`, `content/packs/social/targets/ja/story/miku_drinks_run.ink`, `content/packs/social/targets/ja/story/miku_encore.ink`, `content/packs/social/targets/ja/story/miku_karaoke.ink`, `content/packs/social/targets/ja/story/miku_market.ink`, `content/packs/social/targets/ja/story/miku_sore_throat.ink`, `content/packs/social/targets/ja/story/monday_catchup.ink`, `content/packs/social/targets/ja/story/trio_movie_night.ink`, `content/packs/social/targets/ja/story/trio_road_trip.ink`, `content/packs/social/targets/ja/story/trio_surprise_party.ink`, `content/packs/social/targets/ja/story/wedding_invite.ink`, `content/packs/social/targets/ja/story/weekend_plans.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -3365,6 +3474,17 @@ Stories: `content/packs/social/targets/ja/story/azula_group_project.ink`, `conte
 | `explain.chase_politely` | When chasing a late order, give the order number first, say when it was due, then ask them to check. Suppliers deal with many customers: details get you help faster. | Bila bertanya tentang pesanan yang lewat, beri nombor pesanan dahulu, sebut bila ia sepatutnya sampai, kemudian minta mereka semak. Pembekal ada ramai pelanggan: butiran membantu anda dapat bantuan lebih cepat. |
 | `explain.firm_date` | "Maybe next week" is not a date. Ask politely for a specific day, and say why you need it (a deadline). A reason makes people try harder to give a real answer. | "Mungkin minggu depan" bukan tarikh. Minta satu hari yang khusus dengan sopan, dan beri sebab anda perlukannya (deadline). Sebab membuatkan orang berusaha memberi jawapan yang sebenar. |
 | `game.jinx_tracking_front.hint` | Time + noun + を + 送って + ください。 (please send ...) | Masa + kata nama + を + 送って + ください。 (tolong hantar ...) |
+| `vocab.リハーサル.meaning` | Rehearsal. | Raptai. |
+| `vocab.甘さ控えめ.meaning` | Less sweet; less sugar. | Kurang manis. |
+| `vocab.氷なし.meaning` | No ice. | Tanpa ais. |
+| `episode.miku_drinks_run.title` | The drinks run | Beli air |
+| `episode.miku_drinks_run.blurb` | After rehearsal, Miku asks you to buy bubble tea. Repeat her order, order it clearly at the shop, then hand it over. | Selepas raptai, Miku minta anda beli bubble tea. Ulang pesanan dia, pesan dengan jelas di kedai, kemudian serahkan kepada dia. |
+| `scene.dr1_the_order.title` | The order | Pesanan |
+| `scene.dr2_the_handover.title` | The handover | Serah |
+| `note.miku_drink` | Miku's drink | Air Miku |
+| `note.miku_drink.why` | How she wants it. Get it wrong and her voice suffers! | Cara dia mahu. Kalau salah, suara dia terjejas! |
+| `explain.repeat_an_order` | When someone asks you to buy something, say the order back. It takes three seconds and saves a second trip to the shop. | Bila seseorang minta anda beli sesuatu, ulang pesanan itu. Ia ambil tiga saat dan elak anda pergi ke kedai dua kali. |
+| `explain.sugar_and_ice` | Bubble tea shops ask two things after the drink: sugar level (often 0, 25, 50 or 100%) and ice. Say both clearly; "anything" usually gets you the standard, sweet and icy. | Kedai bubble tea tanya dua perkara selepas air: tahap gula (selalunya 0, 25, 50 atau 100%) dan ais. Sebut kedua-duanya dengan jelas; "apa-apa saja" biasanya dapat yang biasa, manis dan berais. |
 
 Model sentences by band (Japanese):
 
@@ -3426,6 +3546,9 @@ Model sentences by band (Japanese):
 | `chase_order` | もしもし。注文番号JX-42です。月曜日に来ませんでした。 | お世話になっています。注文番号JX-42の件でお電話しました。月曜日に届く予定でしたが、まだ来ていないんです。 | お世話になっております。注文番号JX-42の件なんですが、月曜日着の予定で、まだ届いていないんです。状況を確認してもらえますか。 | いつもお世話になっております。月曜日に納品予定だった注文番号JX-42の件で、確認させていただきたくお電話いたしました。まだこちらに届いておりませんので、ご確認いただけますでしょうか。 |
 | `pin_down_date` | 来週の何曜日ですか。 | 何日に届きますか。デモでモーターを使うんです。 | 具体的な日にちを教えてもらえますか。20日のデモの前に必要なんです。 | 事情は承知いたしました。恐れ入りますが、確実な納品日を教えていただけますでしょうか。20日のデモまでに、手元にそろえておく必要がございまして。 |
 | `brief_jinx` | モーターは17日の火曜日に来ます。午前中です。 | いいニュース！モーターは17日の火曜日、午前中に届くよ。追跡番号も送ってくれるって。 | 短く言うと、工場の出荷が遅れてたけど、モーターは17日の火曜日の午前中に届くって。デモの3日前だよ。 | 要するに、工場の都合で遅れてたけど、17日火曜の午前中で確約してもらった。デモまで3日、余裕があるってこと。 |
+| `repeat_order` | うん！黒糖ミルクティー、甘さ控えめ、氷なしね。 | いいよ！黒糖ミルクティーで、甘さ控えめ、氷なしだよね？ | 任せて！黒糖ミルクティーの甘さ控えめで、氷なし、で合ってる？ | 喜んで！黒糖ミルクティーを一つ、甘さ控えめの氷抜きね。のどのためにも、常温がいいもんね。 |
+| `order_drink` | 黒糖ミルクティーを一つ。甘さ控えめ、氷なしです。 | 黒糖ミルクティーを一つください。甘さ控えめで、氷なしでお願いします。 | 黒糖ミルクティーを一つお願いします。甘さは控えめ、氷なしにしてもらえますか。 | 黒糖ミルクティーを一つお願いいたします。甘さは25%で、氷はなしでお願いできますか。 |
+| `hand_over` | これだよ！甘さ控えめ、氷なし。 | これがミクの。甘さ控えめで、氷なしだよ。 | はい、どうぞ。甘さ控えめ、氷なし。ミクの好きなとおりにしたよ。 | ご注文どおり、甘さ控えめの氷なしです。これで明日の声もばっちりだね！ |
 
 ## ja: tutorial
 
@@ -3562,7 +3685,7 @@ Framework examples (in Malay):
 
 ## ms: daily-life
 
-Stories: `content/packs/daily-life/targets/ms/story/airport_checkin.ink`, `content/packs/daily-life/targets/ms/story/card_blocked.ink`, `content/packs/daily-life/targets/ms/story/food_allergy.ink`, `content/packs/daily-life/targets/ms/story/grab_pickup.ink`, `content/packs/daily-life/targets/ms/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ms/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ms/story/lost_wallet.ink`, `content/packs/daily-life/targets/ms/story/mamak_order.ink`, `content/packs/daily-life/targets/ms/story/missed_bus.ink`, `content/packs/daily-life/targets/ms/story/phone_plan.ink`, `content/packs/daily-life/targets/ms/story/post_parcel.ink`, `content/packs/daily-life/targets/ms/story/price_haggle.ink`, `content/packs/daily-life/targets/ms/story/return_item.ink`, `content/packs/daily-life/targets/ms/story/wrong_order.ink`
+Stories: `content/packs/daily-life/targets/ms/story/airport_checkin.ink`, `content/packs/daily-life/targets/ms/story/ask_directions.ink`, `content/packs/daily-life/targets/ms/story/card_blocked.ink`, `content/packs/daily-life/targets/ms/story/food_allergy.ink`, `content/packs/daily-life/targets/ms/story/grab_pickup.ink`, `content/packs/daily-life/targets/ms/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ms/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ms/story/lost_wallet.ink`, `content/packs/daily-life/targets/ms/story/mamak_order.ink`, `content/packs/daily-life/targets/ms/story/missed_bus.ink`, `content/packs/daily-life/targets/ms/story/phone_plan.ink`, `content/packs/daily-life/targets/ms/story/post_parcel.ink`, `content/packs/daily-life/targets/ms/story/price_haggle.ink`, `content/packs/daily-life/targets/ms/story/return_item.ink`, `content/packs/daily-life/targets/ms/story/wrong_order.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -3826,6 +3949,18 @@ Stories: `content/packs/daily-life/targets/ms/story/airport_checkin.ink`, `conte
 | `explain.two_fixes_choose_one` | When staff offer two options (eat this one, or wait for a new one), choose one clearly and add your one condition (not spicy). "Whatever" or "I don't know" leaves them stuck. | 店員が二つの方法（これを食べるか、新しいのを待つか）を出したら、どちらかをはっきり選び、条件を一つ（辛くしない）伝えましょう。「どっちでもいい」「わかりません」だと、店員が困ってしまいます。 | When staff offer two ways (eat this, or wait for a new one), choose one clearly and add one condition (not spicy). "Either is fine" or "I do not know" puts the staff in a difficult position. |
 | `explain.check_the_bill` | Check the bill before you pay. If something is wrong, say what you actually had: staff fix it faster when you are specific, and "sorry, just one thing" keeps it friendly. | 払う前に伝票を確認しましょう。まちがいがあったら、実際に食べたものを伝えます。具体的に言うと早く直してもらえますし、「すみません、一つだけ」と言うと感じよく伝わります。 | Check the bill before paying. If wrong, say what you actually ate. Being specific gets it fixed faster, and "excuse me, just one thing" sounds pleasant. |
 | `game.wrong_order_thanks_front.hint` | Terima kasih, + makanan + sangat + adjective! | Terima kasih, + makanan + sangat + 形容詞!（とても〜でした） | Thank you, + food + very + adjective! |
+| `vocab.tunjuk jalan.meaning` | To show (someone) the way. | 道を教える。 | To show the way. |
+| `vocab.belok.meaning` | To turn (left or right). | 曲がる。 | To turn. |
+| `vocab.arah.meaning` | Direction; directions. | 方向、道順。 | Direction; route. |
+| `episode.ask_directions.title` | Asking the way | 道をたずねる | Asking the way |
+| `episode.ask_directions.blurb` | Your phone is dead and you need the station. Ask a stranger, say the directions back, then thank her. | スマホの電池が切れて、駅への道がわかりません。知らない人に道を聞いて、くり返して確認し、お礼を言いましょう。 | Your phone battery died and you do not know the way to the station. Ask a stranger, repeat to check, and say thank you. |
+| `scene.ad1_the_question.title` | The question | 質問 | The question |
+| `scene.ad2_the_station.title` | The station | 駅 | The station |
+| `note.way` | The way | 道順 | The route |
+| `note.way.why` | Where to turn. Easy to forget after five minutes of walking. | どこで曲がるかです。5分歩くと忘れやすいです。 | Where to turn. Easy to forget after walking five minutes. |
+| `explain.ask_a_stranger` | With a stranger, start with "Excuse me" (or "Sorry"), then ask one short question. People are happy to help when you are polite and quick. | 知らない人には、まず「すみません」と言ってから、短い質問を一つしましょう。ていねいで短いと、相手も気持ちよく助けてくれます。 | To a stranger, first say "excuse me", then ask one short question. Polite and short makes people happy to help. |
+| `explain.say_it_back` | Saying the directions back ("So I go straight and turn left?") is the easiest way to check you understood. It is normal and polite, not rude. | 道をくり返して言う（「まっすぐ行って、左ですね」）のは、わかったかどうか確かめるいちばん簡単な方法です。失礼ではなく、ふつうのことです。 | Repeating the way ("go straight, then left, right?") is the easiest way to check you understood. It is normal, not rude. |
+| `game.directions_message.hint` | Hello (Hai), from where (dari), the way, how long (lebih kurang), what if lost (kalau sesat). | 挨拶（Hai）、どこから（dari）、道順、時間（lebih kurang）、迷ったら（kalau sesat）。 | Greeting (Hai), from where (dari), route, time (about), if lost. |
 
 Model sentences by band (Malay):
 
@@ -3872,6 +4007,9 @@ Model sentences by band (Malay):
 | `point_out_mistake` | Maaf, saya pesan nasi goreng. | Maaf, saya rasa ini bukan pesanan saya. Saya pesan nasi goreng, tak pedas. | Maaf, saya rasa ada tersilap. Saya pesan nasi goreng kampung, tanpa cili. | Maaf mengganggu, tetapi saya rasa pesanan ini tersilap: saya memesan nasi goreng kampung, tanpa cili. Mungkin ini untuk meja lain? |
 | `pick_fix` | Saya tunggu. Tak pedas, ya. | Tak apa, saya boleh tunggu 15 minit. Tapi tak pedas, ya. | Tak apa, saya tunggu nasi goreng itu. Boleh pastikan tiada cili? Saya tak boleh makan pedas. | Tak mengapa, saya tidak kisah menunggu. Bolehkah tolong pastikan ia tanpa cili? Saya memang tidak tahan makanan pedas. |
 | `check_bill` | Maaf, bil ini ada dua hidangan. Saya makan satu saja. | Maaf, saya rasa bil ini ada mee goreng juga. Saya makan nasi goreng saja. | Maaf, saya rasa mee goreng tadi tersilap masuk dalam bil saya. Saya makan nasi goreng sahaja. | Maaf, satu perkara sahaja: nampaknya mee goreng tadi termasuk dalam bil saya secara tidak sengaja. Saya hanya makan nasi goreng. |
+| `ask_way` | Maaf, mak cik. Stesen LRT di mana? | Maaf, mak cik. Boleh tunjuk jalan ke stesen LRT? | Maaf mengganggu, mak cik. Boleh tunjukkan saya jalan ke stesen LRT? | Maaf mengganggu, mak cik. Mak cik tahu tak jalan ke stesen LRT? Bateri telefon saya baru sahaja habis. |
+| `check_way` | Terus, kemudian kiri di bank? | Jadi saya jalan terus, dan belok kiri di bank? | Saya nak pastikan: jalan terus, kemudian belok kiri di bank, betul? | Maksudnya, saya teruskan berjalan dan membelok ke kiri di bank. Betul begitu, mak cik? |
+| `thank_stranger` | Ya! Terima kasih, mak cik! | Ya, terima kasih banyak! Arah mak cik sangat jelas. | Dah, terima kasih kepada mak cik! Senang sangat nak cari. | Sudah! Arah mak cik sangat tepat; kalau tidak, saya pasti sudah sesat. |
 
 ## ms: health
 
@@ -4029,7 +4167,7 @@ Model sentences by band (Malay):
 
 ## ms: home-condo
 
-Stories: `content/packs/home-condo/targets/ms/story/aircon_repair.ink`, `content/packs/home-condo/targets/ms/story/barking_dog.ink`, `content/packs/home-condo/targets/ms/story/bbq_booking.ink`, `content/packs/home-condo/targets/ms/story/blocked_car.ink`, `content/packs/home-condo/targets/ms/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ms/story/lift_chat.ink`, `content/packs/home-condo/targets/ms/story/moving_out.ink`, `content/packs/home-condo/targets/ms/story/new_neighbour.ink`, `content/packs/home-condo/targets/ms/story/noisy_renovation.ink`, `content/packs/home-condo/targets/ms/story/visitor_parking.ink`
+Stories: `content/packs/home-condo/targets/ms/story/aircon_repair.ink`, `content/packs/home-condo/targets/ms/story/barking_dog.ink`, `content/packs/home-condo/targets/ms/story/bbq_booking.ink`, `content/packs/home-condo/targets/ms/story/blocked_car.ink`, `content/packs/home-condo/targets/ms/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ms/story/guardhouse_parcel.ink`, `content/packs/home-condo/targets/ms/story/lift_chat.ink`, `content/packs/home-condo/targets/ms/story/moving_out.ink`, `content/packs/home-condo/targets/ms/story/new_neighbour.ink`, `content/packs/home-condo/targets/ms/story/noisy_renovation.ink`, `content/packs/home-condo/targets/ms/story/visitor_parking.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -4204,6 +4342,16 @@ Stories: `content/packs/home-condo/targets/ms/story/aircon_repair.ink`, `content
 | `episode.bbq_booking.title` | Booking the BBQ pit | BBQエリアの予約 | Booking the BBQ area |
 | `episode.bbq_booking.blurb` | Book the condo BBQ pit for your birthday, with the details the office needs for its form. The day after, collect your deposit. | 誕生日に、マンションのBBQエリアを予約します。管理事務所の申込書に必要なことを伝えましょう。次の日は、保証金を返してもらいます。 | Book the condo BBQ area for your birthday. Tell them what the management office form needs. The next day, get your deposit back. |
 | `game.bbq_thanks_front.hint` | Terima kasih, + kami + akan + verb + lagi! (we will ... again) | Terima kasih, + kami + akan + 動詞 + lagi!（また〜します） | Terima kasih, + kami + akan + verb + lagi! (we will ... again) |
+| `vocab.notifikasi.meaning` | Notification. | 通知。 | Notification. |
+| `vocab.ambil.meaning` | To take; to collect. | 取る、受け取る。 | To take. |
+| `episode.guardhouse_parcel.title` | A parcel at the guardhouse | 管理人室の荷物 | Parcels at the manager's office |
+| `episode.guardhouse_parcel.blurb` | Your parcel is waiting downstairs. Give your unit number clearly, then check that you got everything. | 荷物が下で待っています。部屋の番号をはっきり伝えて、全部受け取ったか確認しましょう。 | Your parcel is waiting downstairs. Clearly say your room number and check you received everything. |
+| `scene.gp1_the_parcel.title` | The parcel | 荷物 | The parcel |
+| `scene.gp2_the_boxes.title` | The boxes | 箱 | The boxes |
+| `note.parcels` | How many parcels | 荷物の数 | Number of parcels |
+| `note.parcels.why` | Count before you walk away. | 帰る前に数を確かめましょう。 | Check the number before you leave. |
+| `explain.give_your_unit` | Guards and building staff look things up by unit (or room) number, not by your name or what the building looks like. Say the number first, then add the block or floor if it helps. | 管理人や警備の人は、名前や建物の見た目ではなく、部屋番号で探します。まず番号を言い、必要なら棟や階をつけ加えましょう。 | Building staff search by room number, not by name or how the building looks. Say the number first, and add the building or floor if needed. |
+| `game.guard_goodnight_back.hint` | Terima kasih, + selamat + time of day! | Terima kasih, + selamat + 時間帯!（〜のあいさつ） | Thank you, + good + time of day! |
 
 Model sentences by band (Malay):
 
@@ -4238,10 +4386,13 @@ Model sentences by band (Malay):
 | `book_facility` | Saya nak tempah tempat BBQ. Sabtu malam. | Selamat pagi. Boleh saya tempah tempat BBQ untuk Sabtu petang? | Selamat pagi. Saya ingin menempah tempat BBQ untuk Sabtu petang ini, kalau masih kosong. | Selamat pagi! Saya ingin bertanya sama ada tempat BBQ masih kosong pada Sabtu petang ini. Saya bercadang menempahnya untuk majlis hari jadi yang kecil. |
 | `give_details` | 15 orang. Dari pukul 6 sampai 10 malam. | Lebih kurang 15 orang, dari pukul 6 petang sampai 10 malam. | Kami lebih kurang 15 orang, dari pukul 6 hingga 10, bila waktu senyap bermula. | Kami sekitar 15 orang, dari pukul 6 petang hingga selewat-lewatnya pukul 10, jadi kami akan selesai sebelum waktu senyap. |
 | `ask_refund` | Hai. Boleh saya ambil deposit saya? Kami sudah kemas. | Hai, saya nak ambil deposit RM100 saya. Kami sudah kemas tempat BBQ semalam. | Hai, saya datang untuk deposit RM100 saya. Kami sudah mengemas kawasan BBQ semalam, dan saya ada gambar kalau perlu. | Selamat pagi! Saya datang untuk menuntut deposit RM100. Kami telah mengemas kawasan BBQ sebelum pukul 10, dan saya ada mengambil beberapa gambar sebagai bukti. |
+| `ask_parcel` | Helo. Barang saya ada di sini. Boleh saya ambil? | Hai, saya rasa barang saya ada di sini. Boleh saya ambil? | Hai, saya dapat notifikasi yang barang saya ditinggalkan di sini. Boleh saya ambil? | Hai, saya menerima notifikasi bahawa ada barang ditinggalkan untuk saya di sini. Bolehkah saya mengambilnya? |
+| `give_unit` | Unit B-12-3. | Untuk Unit B-12-3, ya. | Untuk Unit B-12-3. Blok B, tingkat dua belas. | Sepatutnya atas nama Unit B-12-3; iaitu Blok B, tingkat dua belas, unit tiga. |
+| `ask_second` | Maaf. Saya ada dua kotak, kan? | Maaf, saya rasa ada dua kotak. Yang kecil di mana? | Maaf, saya rasa ada dua kotak untuk saya: satu besar dan satu kecil? | Maaf, sekadar memastikan: rasanya sepatutnya ada dua, kotak besar dan satu lagi yang lebih kecil? |
 
 ## ms: office
 
-Stories: `content/packs/office/targets/ms/story/annual_leave.ink`, `content/packs/office/targets/ms/story/azula_town_hall.ink`, `content/packs/office/targets/ms/story/chatty_colleague.ink`, `content/packs/office/targets/ms/story/extra_task.ink`, `content/packs/office/targets/ms/story/feedback_junior.ink`, `content/packs/office/targets/ms/story/handover_notes.ink`, `content/packs/office/targets/ms/story/meeting_disagree.ink`, `content/packs/office/targets/ms/story/new_joiner.ink`, `content/packs/office/targets/ms/story/report_deadline.ink`, `content/packs/office/targets/ms/story/sick_day.ink`, `content/packs/office/targets/ms/story/standup_update.ink`, `content/packs/office/targets/ms/story/team_dinner.ink`
+Stories: `content/packs/office/targets/ms/story/annual_leave.ink`, `content/packs/office/targets/ms/story/azula_town_hall.ink`, `content/packs/office/targets/ms/story/chatty_colleague.ink`, `content/packs/office/targets/ms/story/extra_task.ink`, `content/packs/office/targets/ms/story/feedback_junior.ink`, `content/packs/office/targets/ms/story/handover_notes.ink`, `content/packs/office/targets/ms/story/meeting_disagree.ink`, `content/packs/office/targets/ms/story/meeting_room.ink`, `content/packs/office/targets/ms/story/new_joiner.ink`, `content/packs/office/targets/ms/story/report_deadline.ink`, `content/packs/office/targets/ms/story/sick_day.ink`, `content/packs/office/targets/ms/story/standup_update.ink`, `content/packs/office/targets/ms/story/team_dinner.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -4455,6 +4606,17 @@ Stories: `content/packs/office/targets/ms/story/annual_leave.ink`, `content/pack
 | `explain.handover_questions` | Before a colleague goes on leave, check two things: the one priority (with its deadline), and who to ask if something comes up. Saying the date back shows you have understood. | 同僚が休暇に入る前に、二つ確認しましょう。いちばん大事な仕事（とその期限）と、何かあったときにだれに聞けばいいかです。日付をくり返して言うと、ちゃんとわかったことが伝わります。 | Before a colleague goes on leave, confirm two things: the most important job (and its deadline), and who to ask if something happens. Repeating the date shows you really understood. |
 | `explain.dont_promise_unknown` | If a client asks about something you cannot confirm, do not say yes or no. Say you will check, with whom, and when you will call back. "I don't know" on its own sounds unhelpful. | 確認できないことをお客様に聞かれたら、「はい」とも「いいえ」とも言わないでおきましょう。だれに確認して、いつ折り返すかを伝えます。「わかりません」だけだと、不親切に聞こえます。 | When a client asks something you cannot confirm, say neither "yes" nor "no". Say who you will check with and when you will call back. Only "I do not know" sounds unkind. |
 | `game.handover_daniel_front.hint` | Boleh + awak + semak + noun + client? (can you check ...?) | Boleh + awak + semak + 名詞 + 取引先?（〜を確認してもらえますか） | Boleh + awak + semak + noun + client? (can you check ...?) |
+| `vocab.bilik mesyuarat.meaning` | Meeting room. | 会議室。 | Meeting room. |
+| `vocab.ganggu.meaning` | To disturb; to interrupt. | じゃまする。 | To disturb. |
+| `vocab.bersiap.meaning` | To get ready. | 準備する、したくする。 | To get ready. |
+| `episode.meeting_room.title` | Someone's in my room | 会議室がまだ使用中 | The meeting room is still in use |
+| `episode.meeting_room.blurb` | You booked the meeting room, but your colleagues are still inside. Say so politely, agree to a few more minutes with one condition, then accept their thanks. | 会議室を予約したのに、同僚たちがまだ使っています。ていねいに伝えて、条件を一つつけて少し待つことにし、お礼に答えましょう。 | You booked the meeting room but colleagues are still using it. Tell them politely, agree to wait a little with one condition, and reply to their thanks. |
+| `scene.mr1_the_room.title` | The room | 会議室 | The meeting room |
+| `scene.mr2_the_thanks.title` | The thanks | お礼 | Thanks |
+| `note.extra` | Extra time | 延長 | Extension |
+| `note.extra.why` | How long they asked to stay. | あとどのくらい使いたいと言ったかです。 | How much longer they said they wanted to use it. |
+| `explain.ask_for_your_room` | If someone is in a room you booked, start with "Sorry" and say the time you booked. Most people just lost track of time; a calm reminder is enough. | 予約した部屋にだれかいたら、「すみません」と言って、予約した時間を伝えましょう。たいていは時間を忘れていただけなので、落ち着いて伝えれば十分です。 | If someone is in a room you booked, say "excuse me" and tell them the booked time. Usually they just forgot the time, so a calm reminder is enough. |
+| `explain.yes_with_a_time` | You can say yes and still protect your time: agree, then give one clear limit ("My call is at 2:15"). "No" alone, or "Hmm", leaves the other person guessing. | 「いいですよ」と言いながら、自分の時間も守れます。まず受け入れて、それからはっきりした条件を一つ（「2時15分から電話です」）伝えましょう。「だめです」や「うーん」だけだと、相手は困ります。 | You can say "OK" and still protect your time. First accept, then give one clear condition ("my call is from 2:15"). Only "no" or "hmm" leaves the other person stuck. |
 
 Model sentences by band (Malay):
 
@@ -4495,10 +4657,13 @@ Model sentences by band (Malay):
 | `confirm_priority` | Okey. Invois dulu. Sebelum hari Khamis. | Okey, jadi invois itu paling penting. Mesti hantar sebelum hari Khamis, kan? | Faham, jadi invois Tan & Co itu keutamaan, dan perlu dihantar sebelum hari Khamis. Betul? | Saya nak pastikan saya faham: invois Tan & Co menjadi keutamaan dan mesti dihantar sebelum hari Khamis, manakala yang lain boleh menunggu sehingga awak kembali? |
 | `ask_backup` | Kalau ada masalah, saya tanya siapa? | Kalau ada masalah dengan invois, saya boleh tanya siapa? | Kalau timbul masalah dengan invois semasa awak cuti, siapa yang patut saya rujuk? | Sekiranya timbul apa-apa masalah berkaitan invois semasa awak bercuti, siapakah orang yang paling sesuai untuk saya rujuk? |
 | `promise_callback` | Saya tak tahu tentang ini. Saya tanya Daniel dan telefon cik balik. | Saya tak pasti tentang diskaun itu. Saya semak dengan Daniel dan telefon cik balik hari ini. | Maaf, tiada nota tentang diskaun. Biar saya semak dengan Daniel di Kewangan, dan saya akan hubungi semula sebelum pukul 3. | Terima kasih kerana memaklumkan. Diskaun itu tiada dalam nota Farah, jadi izinkan saya menyemak dengan Daniel di Kewangan dan menghubungi cik semula sebelum pukul 3, sebelum invois dihantar. |
+| `say_booked` | Ya, maaf. Saya tempah bilik ini pukul 2. | Maaf, saya tempah bilik ini untuk pukul 2. Awak dah nak habis? | Maaf ganggu. Saya sudah tempah bilik ini dari pukul 2. Hampir selesai? | Maaf mengganggu, tetapi saya rasa bilik ini sudah saya tempah dari pukul 2. Adakah awak akan selesai tidak lama lagi? |
+| `agree_time` | Okey. Lima minit. Panggilan saya pukul 2:15. | Okey, lima minit tak apa. Panggilan saya mula pukul 2:15. | Boleh, lima minit tak apa. Pelanggan saya telefon pukul 2:15, jadi saya perlu bersiap sebelum itu. | Tiada masalah, ambillah lima minit. Tetapi pelanggan saya akan menelefon pada 2:15, jadi saya perlukan sedikit masa untuk bersiap. |
+| `accept_thanks` | Tak apa. Terima kasih juga. | Tak apa! Terima kasih sebab habis cepat. | Tak mengapa. Terima kasih sebab selesaikan dengan cepat. | Tidak mengapa. Terima kasih kerana menyelesaikannya dengan cepat; saya sempat bersiap. |
 
 ## ms: social
 
-Stories: `content/packs/social/targets/ms/story/azula_group_project.ink`, `content/packs/social/targets/ms/story/azula_interview.ink`, `content/packs/social/targets/ms/story/azula_restaurant.ink`, `content/packs/social/targets/ms/story/azula_speech.ink`, `content/packs/social/targets/ms/story/borrowed_money.ink`, `content/packs/social/targets/ms/story/family_dinner.ink`, `content/packs/social/targets/ms/story/jinx_bike_shop.ink`, `content/packs/social/targets/ms/story/jinx_board_game.ink`, `content/packs/social/targets/ms/story/jinx_demo_day.ink`, `content/packs/social/targets/ms/story/jinx_fireworks.ink`, `content/packs/social/targets/ms/story/jinx_late_parts.ink`, `content/packs/social/targets/ms/story/jinx_library.ink`, `content/packs/social/targets/ms/story/miku_encore.ink`, `content/packs/social/targets/ms/story/miku_karaoke.ink`, `content/packs/social/targets/ms/story/miku_market.ink`, `content/packs/social/targets/ms/story/miku_sore_throat.ink`, `content/packs/social/targets/ms/story/monday_catchup.ink`, `content/packs/social/targets/ms/story/trio_movie_night.ink`, `content/packs/social/targets/ms/story/trio_road_trip.ink`, `content/packs/social/targets/ms/story/trio_surprise_party.ink`, `content/packs/social/targets/ms/story/wedding_invite.ink`, `content/packs/social/targets/ms/story/weekend_plans.ink`
+Stories: `content/packs/social/targets/ms/story/azula_group_project.ink`, `content/packs/social/targets/ms/story/azula_interview.ink`, `content/packs/social/targets/ms/story/azula_restaurant.ink`, `content/packs/social/targets/ms/story/azula_speech.ink`, `content/packs/social/targets/ms/story/borrowed_money.ink`, `content/packs/social/targets/ms/story/family_dinner.ink`, `content/packs/social/targets/ms/story/jinx_bike_shop.ink`, `content/packs/social/targets/ms/story/jinx_board_game.ink`, `content/packs/social/targets/ms/story/jinx_demo_day.ink`, `content/packs/social/targets/ms/story/jinx_fireworks.ink`, `content/packs/social/targets/ms/story/jinx_late_parts.ink`, `content/packs/social/targets/ms/story/jinx_library.ink`, `content/packs/social/targets/ms/story/miku_drinks_run.ink`, `content/packs/social/targets/ms/story/miku_encore.ink`, `content/packs/social/targets/ms/story/miku_karaoke.ink`, `content/packs/social/targets/ms/story/miku_market.ink`, `content/packs/social/targets/ms/story/miku_sore_throat.ink`, `content/packs/social/targets/ms/story/monday_catchup.ink`, `content/packs/social/targets/ms/story/trio_movie_night.ink`, `content/packs/social/targets/ms/story/trio_road_trip.ink`, `content/packs/social/targets/ms/story/trio_surprise_party.ink`, `content/packs/social/targets/ms/story/wedding_invite.ink`, `content/packs/social/targets/ms/story/weekend_plans.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -4823,6 +4988,17 @@ Stories: `content/packs/social/targets/ms/story/azula_group_project.ink`, `conte
 | `explain.chase_politely` | When chasing a late order, give the order number first, say when it was due, then ask them to check. Suppliers deal with many customers: details get you help faster. | 遅れている注文を問い合わせるときは、まず注文番号を言い、いつ届く予定だったかを伝えてから、確認をお願いしましょう。取引先にはお客さんがたくさんいるので、くわしく伝えると早く対応してもらえます。 | When asking about a late order, first say the order number, say when it was due, then ask them to check. Suppliers have many customers; giving details gets a faster response. |
 | `explain.firm_date` | "Maybe next week" is not a date. Ask politely for a specific day, and say why you need it (a deadline). A reason makes people try harder to give a real answer. | 「来週には、たぶん」は日にちではありません。具体的な日にちをていねいに聞き、なぜ必要か（期限）を伝えましょう。理由があると、相手もちゃんと答えようとしてくれます。 | "Probably next week" is not a date. Politely ask for a specific date and say why you need it (the deadline). With a reason, the other person also tries to answer properly. |
 | `game.jinx_tracking_front.hint` | Tolong + hantar + noun + time. (please send ...) | Tolong + hantar + 名詞 + 時.（〜を送ってください） | Tolong + hantar + noun + time. (please send ...) |
+| `vocab.raptai.meaning` | Rehearsal. | リハーサル。 | Rehearsal. |
+| `vocab.tanpa ais.meaning` | Without ice. | 氷なし。 | Without ice. |
+| `vocab.gula perang.meaning` | Brown sugar. | 黒糖、ブラウンシュガー。 | Brown sugar. |
+| `episode.miku_drinks_run.title` | The drinks run | 飲み物の買い出し | Buying drinks |
+| `episode.miku_drinks_run.blurb` | After rehearsal, Miku asks you to buy bubble tea. Repeat her order, order it clearly at the shop, then hand it over. | リハーサルのあと、ミクに飲み物を頼まれました。注文をくり返して確認し、お店ではっきり頼んで、ミクに渡しましょう。 | After rehearsal, Miku asks you for a drink. Repeat the order to check, order clearly at the shop, and hand it to Miku. |
+| `scene.dr1_the_order.title` | The order | 注文 | The order |
+| `scene.dr2_the_handover.title` | The handover | 手渡し | Handing it over |
+| `note.miku_drink` | Miku's drink | ミクの飲み物 | Miku's drink |
+| `note.miku_drink.why` | How she wants it. Get it wrong and her voice suffers! | ミクのほしい飲み方です。まちがえると、声に悪いです！ | How Miku wants it. Get it wrong and it is bad for her voice! |
+| `explain.repeat_an_order` | When someone asks you to buy something, say the order back. It takes three seconds and saves a second trip to the shop. | 買い物を頼まれたら、注文をくり返して言いましょう。3秒でできて、もう一度お店に行かなくてすみます。 | When asked to buy something, repeat the order. It takes three seconds and saves a second trip to the shop. |
+| `explain.sugar_and_ice` | Bubble tea shops ask two things after the drink: sugar level (often 0, 25, 50 or 100%) and ice. Say both clearly; "anything" usually gets you the standard, sweet and icy. | タピオカ屋さんでは、飲み物のあとに二つ聞かれます。甘さ（0、25、50、100%など）と氷です。両方はっきり言いましょう。「なんでもいい」だと、たいていふつうの甘さで氷ありになります。 | Tapioca shops ask two things after the drink: sweetness (0, 25, 50, 100% etc.) and ice. Say both clearly; "anything" usually gets normal sweetness with ice. |
 
 Model sentences by band (Malay):
 
@@ -4884,6 +5060,9 @@ Model sentences by band (Malay):
 | `chase_order` | Helo. Pesanan kami JX-42 lewat. Patut sampai hari Isnin. | Selamat pagi. Saya call tentang pesanan JX-42. Patut sampai hari Isnin, tapi belum sampai lagi. | Selamat pagi. Saya menelefon tentang pesanan JX-42. Ia sepatutnya sampai hari Isnin, tetapi kami belum menerimanya. Boleh encik semak? | Selamat pagi. Saya ingin bertanya lanjut tentang pesanan JX-42, yang sepatutnya tiba pada hari Isnin. Kami masih belum menerimanya, jadi saya harap encik dapat menyemaknya. |
 | `pin_down_date` | Hari apa minggu depan? | Boleh encik bagi satu hari? Kami perlu motor itu untuk demo. | Boleh encik beri tarikh yang tepat? Kami perlukan motor itu sebelum demo pada 20 haribulan. | Saya faham. Namun, bolehkah encik memberikan tarikh yang muktamad? Kami perlu menerimanya sebelum demo pada 20 haribulan. |
 | `brief_jinx` | Motor sampai hari Selasa, 17hb. Sebelum tengah hari. | Berita baik: motor sampai hari Selasa 17hb, sebelum tengah hari. Dia akan hantar nombor penjejakan. | Versi pendek: barang dari kilang lambat, tapi motor akan tiba hari Selasa 17hb, sebelum tengah hari. Tiga hari sebelum demo. | Ringkasnya: kilang menyebabkan kelewatan, tetapi mereka sudah berjanji untuk Selasa 17hb, sebelum tengah hari, jadi kita ada ruang tiga hari sebelum demo. |
+| `repeat_order` | Okey! Teh susu gula perang. Kurang manis, tanpa ais. | Boleh! Teh susu gula perang, kurang manis, tanpa ais, kan? | Boleh sangat! Jadi, teh susu gula perang yang kurang manis dan tanpa ais? | Dengan senang hati! Jadi, satu teh susu gula perang, kurang manis dan tanpa ais langsung, betul? |
+| `order_drink` | Satu teh susu gula perang. Kurang manis, tanpa ais. | Satu teh susu gula perang, ya. Kurang manis dan tanpa ais. | Boleh saya dapatkan satu teh susu gula perang? Kurang manis dan tanpa ais. | Saya mahu memesan satu teh susu gula perang. Gula suku sahaja, dan tanpa ais langsung. |
+| `hand_over` | Yang ini! Kurang manis, tanpa ais. | Yang ini awak punya. Kurang manis dan tanpa ais. | Nah: kurang manis, tanpa ais, macam yang awak suka. | Inilah dia: kurang manis, tanpa ais, tepat seperti yang dipesan. Suara awak selamat! |
 
 ## ms: tutorial
 

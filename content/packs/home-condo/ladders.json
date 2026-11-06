@@ -880,5 +880,103 @@
         "natural_idiom"
       ]
     }
+  },
+  "ask_parcel": {
+    "1": {
+      "text": "Hello. My parcel is here. Can I take it?",
+      "features": [
+        "polite_opener",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Hi, I think my parcel is here. Can I collect it?",
+      "features": [
+        "polite_opener",
+        "hedge",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Hi, I got a message that my parcel was dropped off here. Could I collect it?",
+      "features": [
+        "polite_opener",
+        "explains_why",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "Hi there, I got a notification that a parcel was left here for me. Would I be able to pick it up?",
+      "features": [
+        "polite_opener",
+        "explains_why",
+        "softer_modal",
+        "phrasal_verb"
+      ]
+    }
+  },
+  "give_unit": {
+    "1": {
+      "text": "Unit B-12-3.",
+      "features": [
+        "precise_detail"
+      ]
+    },
+    "2": {
+      "text": "It's for Unit B-12-3, please.",
+      "features": [
+        "precise_detail",
+        "basic_request"
+      ]
+    },
+    "3": {
+      "text": "It's for Unit B-12-3. That's Block B, twelfth floor.",
+      "features": [
+        "precise_detail",
+        "adds_detail"
+      ]
+    },
+    "4": {
+      "text": "It should be under Unit B-12-3; that's Block B, twelfth floor, unit three.",
+      "features": [
+        "hedge",
+        "precise_detail",
+        "adds_detail"
+      ]
+    }
+  },
+  "ask_second": {
+    "1": {
+      "text": "Sorry. I have two parcels, right?",
+      "features": [
+        "apology_opener",
+        "tag_check"
+      ]
+    },
+    "2": {
+      "text": "Excuse me, I think there are two parcels. Where is the small one?",
+      "features": [
+        "apology_opener",
+        "hedge",
+        "basic_request"
+      ]
+    },
+    "3": {
+      "text": "Sorry, I think there were two parcels for me: a big box and a small one?",
+      "features": [
+        "apology_opener",
+        "hedge",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "Sorry, just checking: I think there should be two, the big box and a smaller one?",
+      "features": [
+        "apology_opener",
+        "check_opener",
+        "hedge",
+        "precise_detail"
+      ]
+    }
   }
 }

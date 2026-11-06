@@ -2220,5 +2220,88 @@
         "伝言"
       ]
     }
+  },
+  "道": {
+    "band": 1,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "駅までの道",
+      "道を聞く"
+    ],
+    "examples": {
+      "1": "道を教えてください。",
+      "2": "駅までの道を教えてください。"
+    },
+    "gap": {
+      "sentence": "駅までの___を教えてください。",
+      "distractors": [
+        "店",
+        "車"
+      ]
+    }
+  },
+  "まっすぐ": {
+    "band": 1,
+    "pos": "adverb",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "まっすぐ行く"
+    ],
+    "examples": {
+      "1": "まっすぐ行ってください。",
+      "2": "まっすぐ行って、左に曲がります。"
+    },
+    "gap": {
+      "sentence": "___行って、銀行の角を左です。",
+      "distractors": [
+        "ゆっくり",
+        "すっかり"
+      ]
+    }
+  },
+  "角": {
+    "band": 2,
+    "pos": "noun",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "銀行の角",
+      "角を曲がる"
+    ],
+    "examples": {
+      "1": "角を左です。",
+      "2": "銀行の角を左に曲がってください。"
+    },
+    "gap": {
+      "sentence": "銀行の___を左に曲がってください。",
+      "distractors": [
+        "前",
+        "中"
+      ]
+    }
+  },
+  "曲がる": {
+    "band": 2,
+    "pos": "verb",
+    "synonyms": [],
+    "antonyms": [],
+    "collocations": [
+      "左に曲がる"
+    ],
+    "examples": {
+      "1": "左に曲がります。",
+      "2": "銀行の角を左に曲がるんですね。"
+    },
+    "gap": {
+      "sentence": "銀行の角を左に___。",
+      "distractors": [
+        "上がる",
+        "下がる"
+      ],
+      "answer": "曲がる"
+    }
   }
 }

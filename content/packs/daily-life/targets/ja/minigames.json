@@ -149,5 +149,30 @@
       "まずかった",
       "ます"
     ]
+  },
+  "directions_message": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "こんにちは！バス停から、",
+        "role": "opener"
+      },
+      {
+        "text": "まっすぐ行って、銀行の角を左です。",
+        "role": "detail"
+      },
+      {
+        "text": "5分ぐらいです。",
+        "role": "time"
+      },
+      {
+        "text": "わからなかったら電話してね！",
+        "role": "check"
+      }
+    ],
+    "distractors": [
+      "学校の角を右です。",
+      "とても遠いです。"
+    ]
   }
 }

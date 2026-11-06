@@ -1305,5 +1305,104 @@
         "affixed_verbs"
       ]
     }
+  },
+  "ask_way": {
+    "1": {
+      "text": "Maaf, mak cik. Stesen LRT di mana?",
+      "features": [
+        "polite_opener",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Maaf, mak cik. Boleh tunjuk jalan ke stesen LRT?",
+      "features": [
+        "apology_opener",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Maaf mengganggu, mak cik. Boleh tunjukkan saya jalan ke stesen LRT?",
+      "features": [
+        "apology_opener",
+        "possibility_question",
+        "indirect_request",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Maaf mengganggu, mak cik. Mak cik tahu tak jalan ke stesen LRT? Bateri telefon saya baru sahaja habis.",
+      "features": [
+        "apology_opener",
+        "softer_modal",
+        "gives_reason",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "check_way": {
+    "1": {
+      "text": "Terus, kemudian kiri di bank?",
+      "features": [
+        "checks_guess"
+      ]
+    },
+    "2": {
+      "text": "Jadi saya jalan terus, dan belok kiri di bank?",
+      "features": [
+        "checks_guess",
+        "linked_clauses"
+      ]
+    },
+    "3": {
+      "text": "Saya nak pastikan: jalan terus, kemudian belok kiri di bank, betul?",
+      "features": [
+        "check_opener",
+        "checks_guess",
+        "tag_check",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Maksudnya, saya teruskan berjalan dan membelok ke kiri di bank. Betul begitu, mak cik?",
+      "features": [
+        "check_opener",
+        "phrasal_verb",
+        "checks_guess",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "thank_stranger": {
+    "1": {
+      "text": "Ya! Terima kasih, mak cik!",
+      "features": [
+        "appreciation_verb"
+      ]
+    },
+    "2": {
+      "text": "Ya, terima kasih banyak! Arah mak cik sangat jelas.",
+      "features": [
+        "appreciation_verb",
+        "specific_praise"
+      ]
+    },
+    "3": {
+      "text": "Dah, terima kasih kepada mak cik! Senang sangat nak cari.",
+      "features": [
+        "appreciation_verb",
+        "impact_statement",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Sudah! Arah mak cik sangat tepat; kalau tidak, saya pasti sudah sesat.",
+      "features": [
+        "specific_praise",
+        "impact_statement",
+        "intensifier",
+        "affixed_verbs"
+      ]
+    }
   }
 }

@@ -938,5 +938,109 @@
         "affixed_verbs"
       ]
     }
+  },
+  "ask_parcel": {
+    "1": {
+      "text": "Helo. Barang saya ada di sini. Boleh saya ambil?",
+      "features": [
+        "polite_opener",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Hai, saya rasa barang saya ada di sini. Boleh saya ambil?",
+      "features": [
+        "polite_opener",
+        "hedge",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Hai, saya dapat notifikasi yang barang saya ditinggalkan di sini. Boleh saya ambil?",
+      "features": [
+        "polite_opener",
+        "explains_why",
+        "possibility_question",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Hai, saya menerima notifikasi bahawa ada barang ditinggalkan untuk saya di sini. Bolehkah saya mengambilnya?",
+      "features": [
+        "polite_opener",
+        "explains_why",
+        "softer_modal",
+        "phrasal_verb",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "give_unit": {
+    "1": {
+      "text": "Unit B-12-3.",
+      "features": [
+        "precise_detail"
+      ]
+    },
+    "2": {
+      "text": "Untuk Unit B-12-3, ya.",
+      "features": [
+        "precise_detail",
+        "basic_request"
+      ]
+    },
+    "3": {
+      "text": "Untuk Unit B-12-3. Blok B, tingkat dua belas.",
+      "features": [
+        "precise_detail",
+        "adds_detail",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Sepatutnya atas nama Unit B-12-3; iaitu Blok B, tingkat dua belas, unit tiga.",
+      "features": [
+        "hedge",
+        "precise_detail",
+        "adds_detail",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "ask_second": {
+    "1": {
+      "text": "Maaf. Saya ada dua kotak, kan?",
+      "features": [
+        "apology_opener",
+        "tag_check"
+      ]
+    },
+    "2": {
+      "text": "Maaf, saya rasa ada dua kotak. Yang kecil di mana?",
+      "features": [
+        "apology_opener",
+        "hedge",
+        "basic_request"
+      ]
+    },
+    "3": {
+      "text": "Maaf, saya rasa ada dua kotak untuk saya: satu besar dan satu kecil?",
+      "features": [
+        "apology_opener",
+        "hedge",
+        "precise_detail",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Maaf, sekadar memastikan: rasanya sepatutnya ada dua, kotak besar dan satu lagi yang lebih kecil?",
+      "features": [
+        "apology_opener",
+        "check_opener",
+        "hedge",
+        "precise_detail",
+        "affixed_verbs"
+      ]
+    }
   }
 }

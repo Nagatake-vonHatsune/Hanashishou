@@ -149,5 +149,30 @@
       "masin",
       "tidak"
     ]
+  },
+  "directions_message": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Hai! Dari perhentian bas,",
+        "role": "opener"
+      },
+      {
+        "text": "jalan terus dan belok kiri di bank.",
+        "role": "detail"
+      },
+      {
+        "text": "Lebih kurang lima minit.",
+        "role": "time"
+      },
+      {
+        "text": "Telefon saya kalau sesat!",
+        "role": "check"
+      }
+    ],
+    "distractors": [
+      "belok kanan di sekolah.",
+      "Jauh sangat."
+    ]
   }
 }

@@ -57,7 +57,8 @@
               "emoji": "🗓️✅🙌"
             }
           ],
-          "emoji": "📊⏰"
+          "emoji": "📊⏰",
+          "level": "core"
         },
         {
           "id": "extra_task",
@@ -75,7 +76,8 @@
               "emoji": "🗓️🤝✅"
             }
           ],
-          "emoji": "📋➕"
+          "emoji": "📋➕",
+          "level": "stretch"
         },
         {
           "id": "team_dinner",
@@ -98,7 +100,8 @@
               "episodeId": "chatty_colleague"
             }
           ],
-          "emoji": "🍽️🎉"
+          "emoji": "🍽️🎉",
+          "level": "core"
         },
         {
           "id": "sick_day",
@@ -116,7 +119,8 @@
               "emoji": "🛏️📁🤝"
             }
           ],
-          "emoji": "🤒"
+          "emoji": "🤒",
+          "level": "starter"
         },
         {
           "id": "new_joiner",
@@ -139,7 +143,8 @@
             {
               "episodeId": "feedback_junior"
             }
-          ]
+          ],
+          "level": "starter"
         },
         {
           "id": "feedback_junior",
@@ -157,7 +162,8 @@
               "emoji": "📈✨👏"
             }
           ],
-          "emoji": "🗂️"
+          "emoji": "🗂️",
+          "level": "stretch"
         },
         {
           "id": "annual_leave",
@@ -175,7 +181,8 @@
               "emoji": "💻📝🤝"
             }
           ],
-          "emoji": "🏖️"
+          "emoji": "🏖️",
+          "level": "stretch"
         },
         {
           "id": "handover_notes",
@@ -193,7 +200,8 @@
               "emoji": "📞💸🤔"
             }
           ],
-          "emoji": "📋"
+          "emoji": "📋",
+          "level": "core"
         }
       ]
     },
@@ -216,7 +224,8 @@
               "emoji": "📝🤝✅"
             }
           ],
-          "emoji": "🗣️⚖️"
+          "emoji": "🗣️⚖️",
+          "level": "stretch"
         },
         {
           "id": "standup_update",
@@ -234,7 +243,8 @@
               "emoji": "📧📈✅"
             }
           ],
-          "emoji": "📊"
+          "emoji": "📊",
+          "level": "core"
         },
         {
           "id": "azula_town_hall",
@@ -252,7 +262,27 @@
               "emoji": "📋✅🔥"
             }
           ],
-          "emoji": "🎤"
+          "emoji": "🎤",
+          "level": "stretch"
+        },
+        {
+          "id": "meeting_room",
+          "story": "meeting_room",
+          "minutes": 6,
+          "scenes": [
+            {
+              "id": "mr1_the_room",
+              "minutes": 3,
+              "emoji": "🚪⏰🙋"
+            },
+            {
+              "id": "mr2_the_thanks",
+              "minutes": 3,
+              "emoji": "🙏💧📞"
+            }
+          ],
+          "emoji": "🚪",
+          "level": "starter"
         }
       ]
     },
@@ -281,7 +311,8 @@
               "episodeId": "lift_chat"
             }
           ],
-          "emoji": "💬📝"
+          "emoji": "💬📝",
+          "level": "starter"
         }
       ]
     }

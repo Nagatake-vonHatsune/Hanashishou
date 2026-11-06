@@ -24,7 +24,12 @@ export interface EpisodeMeta {
   bands: Band[]; // bands the episode's choices cover
   links?: EpisodeLink[]; // follow-on conversations offered after this one (long sessions)
   emoji?: string; // the episode's emoji, shown in Browse and suggestions
+  level?: EpisodeLevel; // how demanding the episode is overall, for picking where to start
 }
+
+/** Starter: short everyday exchanges with simple replies. Core: the main range. Stretch: harder, longer, more at stake. */
+export const EPISODE_LEVELS = ['starter', 'core', 'stretch'] as const;
+export type EpisodeLevel = (typeof EPISODE_LEVELS)[number];
 
 /** A follow-on episode: "keep talking" after the results. packId defaults to the same pack. */
 export interface EpisodeLink {

@@ -149,5 +149,30 @@
       "is",
       "bad"
     ]
+  },
+  "directions_message": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Hi! From the bus stop,",
+        "role": "opener"
+      },
+      {
+        "text": "go straight and turn left at the bank.",
+        "role": "detail"
+      },
+      {
+        "text": "It's about five minutes.",
+        "role": "time"
+      },
+      {
+        "text": "Call me if you get lost!",
+        "role": "check"
+      }
+    ],
+    "distractors": [
+      "turn right at the school.",
+      "It's very far away."
+    ]
   }
 }

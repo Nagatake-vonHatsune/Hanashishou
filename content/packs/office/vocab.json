@@ -1952,5 +1952,101 @@
       ],
       "answer": "back"
     }
+  },
+  "interrupt": {
+    "band": 3,
+    "pos": "verb",
+    "synonyms": [
+      "disturb"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "sorry to interrupt"
+    ],
+    "examples": {
+      "2": "Sorry to interrupt.",
+      "3": "Sorry to interrupt, but I've booked this room."
+    },
+    "gap": {
+      "sentence": "Sorry to ___, but I booked this room.",
+      "distractors": [
+        "interact",
+        "interpret"
+      ]
+    }
+  },
+  "nearly": {
+    "band": 2,
+    "pos": "adverb",
+    "synonyms": [
+      "almost"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "nearly done",
+      "nearly finished"
+    ],
+    "examples": {
+      "2": "Are you nearly done?",
+      "3": "We're nearly finished, sorry!"
+    },
+    "gap": {
+      "sentence": "Are you ___ done?",
+      "distractors": [
+        "newly",
+        "neatly"
+      ]
+    }
+  },
+  "set up": {
+    "band": 3,
+    "pos": "phrasal verb",
+    "synonyms": [
+      "prepare",
+      "get ready"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "set up for a call",
+      "set up the room"
+    ],
+    "examples": {
+      "2": "I need to set up.",
+      "3": "I need five minutes to set up before the call."
+    },
+    "gap": {
+      "sentence": "I need a few minutes to ___ up before the call.",
+      "distractors": [
+        "sit",
+        "get"
+      ],
+      "answer": "set"
+    }
+  },
+  "wrap up": {
+    "band": 4,
+    "pos": "phrasal verb",
+    "synonyms": [
+      "finish"
+    ],
+    "antonyms": [
+      "start"
+    ],
+    "collocations": [
+      "wrap up a meeting",
+      "wrap up quickly"
+    ],
+    "examples": {
+      "3": "Let's wrap up in five minutes.",
+      "4": "It was kind of you to wrap up so quickly."
+    },
+    "gap": {
+      "sentence": "Let's ___ up the meeting in five minutes.",
+      "distractors": [
+        "rap",
+        "warp"
+      ],
+      "answer": "wrap"
+    }
   }
 }

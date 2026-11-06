@@ -1277,5 +1277,101 @@
         "humble_keigo"
       ]
     }
+  },
+  "ask_way": {
+    "1": {
+      "text": "すみません。駅はどこですか。",
+      "features": [
+        "polite_opener",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "すみません、駅までの道を教えてください。",
+      "features": [
+        "apology_opener",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "お忙しいところすみません。駅へはどう行けばいいか、教えてもらえますか。",
+      "features": [
+        "apology_opener",
+        "possibility_question",
+        "indirect_request"
+      ]
+    },
+    "4": {
+      "text": "突然すみません。駅までの道を教えていただけないでしょうか。スマホの電池が切れてしまいまして。",
+      "features": [
+        "apology_opener",
+        "softer_modal",
+        "gives_reason",
+        "humble_keigo"
+      ]
+    }
+  },
+  "check_way": {
+    "1": {
+      "text": "まっすぐ、銀行の角を左ですね。",
+      "features": [
+        "checks_guess"
+      ]
+    },
+    "2": {
+      "text": "まっすぐ行って、銀行の角を左に曲がるんですね。",
+      "features": [
+        "checks_guess",
+        "linked_clauses"
+      ]
+    },
+    "3": {
+      "text": "確認ですが、まっすぐ行って、銀行の角を左、で合っていますか。",
+      "features": [
+        "check_opener",
+        "checks_guess",
+        "tag_check"
+      ]
+    },
+    "4": {
+      "text": "このまままっすぐ進んで、銀行の角を左に曲がる、ということでよろしいでしょうか。",
+      "features": [
+        "check_opener",
+        "phrasal_verb",
+        "checks_guess",
+        "humble_keigo"
+      ]
+    }
+  },
+  "thank_stranger": {
+    "1": {
+      "text": "はい！ありがとうございました！",
+      "features": [
+        "appreciation_verb"
+      ]
+    },
+    "2": {
+      "text": "はい、本当にありがとうございました。とてもわかりやすかったです。",
+      "features": [
+        "appreciation_verb",
+        "specific_praise"
+      ]
+    },
+    "3": {
+      "text": "おかげさまで、すぐにわかりました。ありがとうございます！",
+      "features": [
+        "appreciation_verb",
+        "impact_statement"
+      ]
+    },
+    "4": {
+      "text": "おかげさまで迷わずに来られました。教えていただかなければ、きっと迷っていたと思います。",
+      "features": [
+        "specific_praise",
+        "impact_statement",
+        "intensifier",
+        "humble_keigo"
+      ]
+    }
   }
 }

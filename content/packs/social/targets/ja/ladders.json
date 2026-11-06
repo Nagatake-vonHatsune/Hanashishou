@@ -1769,5 +1769,103 @@
         "humble_keigo"
       ]
     }
+  },
+  "repeat_order": {
+    "1": {
+      "text": "うん！黒糖ミルクティー、甘さ控えめ、氷なしね。",
+      "features": [
+        "full_summary"
+      ]
+    },
+    "2": {
+      "text": "いいよ！黒糖ミルクティーで、甘さ控えめ、氷なしだよね？",
+      "features": [
+        "positive_agreement",
+        "full_summary",
+        "tag_check"
+      ]
+    },
+    "3": {
+      "text": "任せて！黒糖ミルクティーの甘さ控えめで、氷なし、で合ってる？",
+      "features": [
+        "positive_agreement",
+        "full_summary",
+        "checks_guess"
+      ]
+    },
+    "4": {
+      "text": "喜んで！黒糖ミルクティーを一つ、甘さ控えめの氷抜きね。のどのためにも、常温がいいもんね。",
+      "features": [
+        "positive_agreement",
+        "natural_idiom",
+        "full_summary",
+        "tag_check",
+        "humble_keigo"
+      ]
+    }
+  },
+  "order_drink": {
+    "1": {
+      "text": "黒糖ミルクティーを一つ。甘さ控えめ、氷なしです。",
+      "features": [
+        "basic_request",
+        "precise_detail"
+      ]
+    },
+    "2": {
+      "text": "黒糖ミルクティーを一つください。甘さ控えめで、氷なしでお願いします。",
+      "features": [
+        "basic_request",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "黒糖ミルクティーを一つお願いします。甘さは控えめ、氷なしにしてもらえますか。",
+      "features": [
+        "possibility_question",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "黒糖ミルクティーを一つお願いいたします。甘さは25%で、氷はなしでお願いできますか。",
+      "features": [
+        "softer_modal",
+        "precise_detail",
+        "intensifier",
+        "humble_keigo"
+      ]
+    }
+  },
+  "hand_over": {
+    "1": {
+      "text": "これだよ！甘さ控えめ、氷なし。",
+      "features": [
+        "basic_statement",
+        "precise_detail"
+      ]
+    },
+    "2": {
+      "text": "これがミクの。甘さ控えめで、氷なしだよ。",
+      "features": [
+        "basic_statement",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "はい、どうぞ。甘さ控えめ、氷なし。ミクの好きなとおりにしたよ。",
+      "features": [
+        "precise_detail",
+        "shows_empathy"
+      ]
+    },
+    "4": {
+      "text": "ご注文どおり、甘さ控えめの氷なしです。これで明日の声もばっちりだね！",
+      "features": [
+        "precise_detail",
+        "natural_idiom",
+        "reassurance",
+        "humble_keigo"
+      ]
+    }
   }
 }

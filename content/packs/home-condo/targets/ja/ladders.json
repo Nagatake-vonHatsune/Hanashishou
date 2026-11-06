@@ -907,5 +907,106 @@
         "humble_keigo"
       ]
     }
+  },
+  "ask_parcel": {
+    "1": {
+      "text": "こんばんは。荷物がありますか。",
+      "features": [
+        "polite_opener",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "こんばんは。わたしの荷物があると思うんですが、受け取ることはできますか。",
+      "features": [
+        "polite_opener",
+        "hedge",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "こんばんは。荷物を預かっていただいていると通知が来たので、受け取りに来ました。",
+      "features": [
+        "polite_opener",
+        "explains_why",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "夜分に失礼いたします。こちらで荷物を預かっていただいているとの通知をいただきまして、受け取りに伺いました。",
+      "features": [
+        "polite_opener",
+        "explains_why",
+        "softer_modal",
+        "phrasal_verb",
+        "humble_keigo"
+      ]
+    }
+  },
+  "give_unit": {
+    "1": {
+      "text": "B棟の1203号室です。",
+      "features": [
+        "precise_detail"
+      ]
+    },
+    "2": {
+      "text": "B棟の1203号室です。お願いします。",
+      "features": [
+        "precise_detail",
+        "basic_request"
+      ]
+    },
+    "3": {
+      "text": "B棟の1203号室です。12階の3号室です。",
+      "features": [
+        "precise_detail",
+        "adds_detail"
+      ]
+    },
+    "4": {
+      "text": "B棟1203号室で届いているかと思います。12階の3号室です。",
+      "features": [
+        "hedge",
+        "precise_detail",
+        "adds_detail",
+        "humble_keigo"
+      ]
+    }
+  },
+  "ask_second": {
+    "1": {
+      "text": "すみません。荷物は二つですよね。",
+      "features": [
+        "apology_opener",
+        "tag_check"
+      ]
+    },
+    "2": {
+      "text": "すみません、荷物は二つだと思うんですが、小さいほうはどこですか。",
+      "features": [
+        "apology_opener",
+        "hedge",
+        "basic_request"
+      ]
+    },
+    "3": {
+      "text": "すみません、たしか二つあったと思うんですが。大きい箱と、小さい箱が。",
+      "features": [
+        "apology_opener",
+        "hedge",
+        "precise_detail"
+      ]
+    },
+    "4": {
+      "text": "恐れ入ります、念のための確認ですが、大きい箱のほかに、小さいお荷物ももう一つあったかと思うのですが。",
+      "features": [
+        "apology_opener",
+        "check_opener",
+        "hedge",
+        "precise_detail",
+        "humble_keigo"
+      ]
+    }
   }
 }

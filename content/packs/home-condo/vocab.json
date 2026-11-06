@@ -1610,5 +1610,49 @@
       ],
       "answer": "clean"
     }
+  },
+  "collect": {
+    "band": 2,
+    "pos": "verb",
+    "synonyms": [
+      "pick up"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "collect a parcel"
+    ],
+    "examples": {
+      "1": "Can I collect my parcel?",
+      "2": "I came to collect my parcel."
+    },
+    "gap": {
+      "sentence": "Hi, can I ___ my parcel?",
+      "distractors": [
+        "correct",
+        "connect"
+      ]
+    }
+  },
+  "notification": {
+    "band": 3,
+    "pos": "noun",
+    "synonyms": [
+      "alert"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "get a notification"
+    ],
+    "examples": {
+      "2": "I got a notification.",
+      "3": "I got a notification that my parcel was here."
+    },
+    "gap": {
+      "sentence": "I got a ___ that my parcel arrived.",
+      "distractors": [
+        "nomination",
+        "navigation"
+      ]
+    }
   }
 }
