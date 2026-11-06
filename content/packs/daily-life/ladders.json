@@ -1140,5 +1140,105 @@
         "softer_modal"
       ]
     }
+  },
+  "point_out_mistake": {
+    "1": {
+      "text": "Sorry, I ordered nasi goreng.",
+      "features": [
+        "apology_opener",
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Sorry, I think this is not my order. I ordered nasi goreng, no chilli.",
+      "features": [
+        "apology_opener",
+        "hedge",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "Excuse me, I think there's been a mix-up. I ordered the nasi goreng kampung, without chilli.",
+      "features": [
+        "polite_opener",
+        "hedge",
+        "precise_noun"
+      ]
+    },
+    "4": {
+      "text": "Sorry to bother you, but I think there's been a mix-up: I ordered the nasi goreng kampung, no chilli. This might be for another table?",
+      "features": [
+        "apology_opener",
+        "face_saving",
+        "offers_alternative"
+      ]
+    }
+  },
+  "pick_fix": {
+    "1": {
+      "text": "I will wait. No chilli, please.",
+      "features": [
+        "basic_statement",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "It's OK, I can wait 15 minutes. But no chilli, please.",
+      "features": [
+        "reassurance",
+        "precise_detail",
+        "contrast"
+      ]
+    },
+    "3": {
+      "text": "No problem, I'll wait for the nasi goreng. Could you make sure there's no chilli? I can't eat spicy food.",
+      "features": [
+        "reassurance",
+        "possibility_question",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "That's fine, I don't mind waiting. Would you mind double-checking it comes without chilli? I really can't handle spicy food.",
+      "features": [
+        "reassurance",
+        "indirect_request",
+        "gives_reason",
+        "intensifier"
+      ]
+    }
+  },
+  "check_bill": {
+    "1": {
+      "text": "Sorry, the bill has two dishes. I only had one.",
+      "features": [
+        "apology_opener",
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Excuse me, I think the bill has the mee goreng too. I only had the nasi goreng.",
+      "features": [
+        "polite_opener",
+        "hedge",
+        "contrast"
+      ]
+    },
+    "3": {
+      "text": "Sorry, I think the mee goreng's been added to my bill by mistake. I only had the nasi goreng.",
+      "features": [
+        "apology_opener",
+        "hedge",
+        "precise_noun"
+      ]
+    },
+    "4": {
+      "text": "Sorry, just one thing: it looks like the mee goreng from earlier ended up on my bill by mistake. I only had the nasi goreng.",
+      "features": [
+        "apology_opener",
+        "natural_idiom",
+        "hedge"
+      ]
+    }
   }
 }

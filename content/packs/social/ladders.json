@@ -1628,5 +1628,103 @@
         "phrasal_verb"
       ]
     }
+  },
+  "chase_order": {
+    "1": {
+      "text": "Hello. Our order JX-42 is late. It was for Monday.",
+      "features": [
+        "basic_statement",
+        "deadline"
+      ]
+    },
+    "2": {
+      "text": "Good morning. I'm calling about order JX-42. It was due on Monday, but it hasn't come yet.",
+      "features": [
+        "polite_opener",
+        "precise_detail",
+        "contrast"
+      ]
+    },
+    "3": {
+      "text": "Good morning. I'm calling about order JX-42. It was due on Monday, and we haven't received it yet. Could you check on it?",
+      "features": [
+        "polite_opener",
+        "precise_detail",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "Good morning. I'm just calling to follow up on order JX-42, which was due on Monday. We haven't received it yet, so I was hoping you could look into it.",
+      "features": [
+        "polite_opener",
+        "phrasal_verb",
+        "indirect_request"
+      ]
+    }
+  },
+  "pin_down_date": {
+    "1": {
+      "text": "Which day next week, please?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Can you give me a day, please? We need the motors for a demo.",
+      "features": [
+        "possibility_question",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "Could you give me a specific day? We need the motors before our demo on the 20th.",
+      "features": [
+        "possibility_question",
+        "precise_detail",
+        "deadline"
+      ]
+    },
+    "4": {
+      "text": "I understand. Would you be able to give me a firm date, though? We need them in hand before our demo on the 20th.",
+      "features": [
+        "shows_empathy",
+        "softer_modal",
+        "natural_idiom",
+        "deadline"
+      ]
+    }
+  },
+  "brief_jinx": {
+    "1": {
+      "text": "The motors come on Tuesday, the 17th. Before noon.",
+      "features": [
+        "basic_statement",
+        "specifies_time"
+      ]
+    },
+    "2": {
+      "text": "Good news: the motors will come on Tuesday the 17th, before noon. They'll send a tracking number.",
+      "features": [
+        "positive_framing",
+        "specifies_time",
+        "adds_detail"
+      ]
+    },
+    "3": {
+      "text": "Short version: the factory was late, but the motors will arrive on Tuesday the 17th, before noon. That's three days before the demo.",
+      "features": [
+        "full_summary",
+        "contrast",
+        "impact_statement"
+      ]
+    },
+    "4": {
+      "text": "In short: the factory held things up, but they've committed to Tuesday the 17th, before noon, which gives us three days' breathing room before the demo.",
+      "features": [
+        "natural_idiom",
+        "contrast",
+        "impact_statement"
+      ]
+    }
   }
 }

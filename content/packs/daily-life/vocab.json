@@ -2281,5 +2281,53 @@
       ],
       "answer": "carry"
     }
+  },
+  "double-check": {
+    "band": 4,
+    "pos": "verb",
+    "synonyms": [
+      "check again"
+    ],
+    "antonyms": [],
+    "collocations": [
+      "double-check the order"
+    ],
+    "examples": {
+      "3": "Could you double-check it?",
+      "4": "Would you mind double-checking it comes without chilli?"
+    },
+    "gap": {
+      "sentence": "Could you ___-check there is no chilli?",
+      "distractors": [
+        "triple",
+        "single"
+      ],
+      "answer": "double"
+    }
+  },
+  "by mistake": {
+    "band": 3,
+    "pos": "phrase",
+    "synonyms": [
+      "accidentally"
+    ],
+    "antonyms": [
+      "on purpose"
+    ],
+    "collocations": [
+      "added by mistake"
+    ],
+    "examples": {
+      "2": "It is on my bill by mistake.",
+      "3": "I think it's been added to my bill by mistake."
+    },
+    "gap": {
+      "sentence": "I think it was added by ___.",
+      "distractors": [
+        "mistaken",
+        "missing"
+      ],
+      "answer": "mistake"
+    }
   }
 }

@@ -1016,5 +1016,112 @@
         "affixed_verbs"
       ]
     }
+  },
+  "confirm_priority": {
+    "1": {
+      "text": "Okey. Invois dulu. Sebelum hari Khamis.",
+      "features": [
+        "basic_statement",
+        "deadline"
+      ]
+    },
+    "2": {
+      "text": "Okey, jadi invois itu paling penting. Mesti hantar sebelum hari Khamis, kan?",
+      "features": [
+        "check_opener",
+        "deadline",
+        "tag_check"
+      ]
+    },
+    "3": {
+      "text": "Faham, jadi invois Tan & Co itu keutamaan, dan perlu dihantar sebelum hari Khamis. Betul?",
+      "features": [
+        "full_summary",
+        "deadline",
+        "tag_check",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Saya nak pastikan saya faham: invois Tan & Co menjadi keutamaan dan mesti dihantar sebelum hari Khamis, manakala yang lain boleh menunggu sehingga awak kembali?",
+      "features": [
+        "check_opener",
+        "full_summary",
+        "deadline",
+        "tag_check",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "ask_backup": {
+    "1": {
+      "text": "Kalau ada masalah, saya tanya siapa?",
+      "features": [
+        "basic_request",
+        "condition_clause"
+      ]
+    },
+    "2": {
+      "text": "Kalau ada masalah dengan invois, saya boleh tanya siapa?",
+      "features": [
+        "condition_clause",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "Kalau timbul masalah dengan invois semasa awak cuti, siapa yang patut saya rujuk?",
+      "features": [
+        "condition_clause",
+        "phrasal_verb",
+        "specifies_time",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Sekiranya timbul apa-apa masalah berkaitan invois semasa awak bercuti, siapakah orang yang paling sesuai untuk saya rujuk?",
+      "features": [
+        "softer_modal",
+        "condition_clause",
+        "phrasal_verb",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "promise_callback": {
+    "1": {
+      "text": "Saya tak tahu tentang ini. Saya tanya Daniel dan telefon cik balik.",
+      "features": [
+        "admits_missing",
+        "offers_own_action"
+      ]
+    },
+    "2": {
+      "text": "Saya tak pasti tentang diskaun itu. Saya semak dengan Daniel dan telefon cik balik hari ini.",
+      "features": [
+        "hedge",
+        "offers_own_action",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "Maaf, tiada nota tentang diskaun. Biar saya semak dengan Daniel di Kewangan, dan saya akan hubungi semula sebelum pukul 3.",
+      "features": [
+        "apology_opener",
+        "admits_missing",
+        "two_step_plan",
+        "specifies_time",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Terima kasih kerana memaklumkan. Diskaun itu tiada dalam nota Farah, jadi izinkan saya menyemak dengan Daniel di Kewangan dan menghubungi cik semula sebelum pukul 3, sebelum invois dihantar.",
+      "features": [
+        "appreciation_verb",
+        "explains_why",
+        "two_step_plan",
+        "specifies_time",
+        "affixed_verbs"
+      ]
+    }
   }
 }

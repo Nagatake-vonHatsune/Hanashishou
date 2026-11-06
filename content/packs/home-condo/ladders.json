@@ -780,5 +780,105 @@
         "specific_praise"
       ]
     }
+  },
+  "book_facility": {
+    "1": {
+      "text": "I want to book the BBQ pit. Saturday night.",
+      "features": [
+        "basic_request",
+        "specifies_time"
+      ]
+    },
+    "2": {
+      "text": "Good morning. Can I book the BBQ pit for Saturday evening?",
+      "features": [
+        "polite_opener",
+        "possibility_question",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "Good morning. I'd like to book the BBQ pit for this Saturday evening, if it's free.",
+      "features": [
+        "polite_opener",
+        "softer_modal",
+        "condition_clause"
+      ]
+    },
+    "4": {
+      "text": "Morning! I was wondering if the BBQ pit is available this Saturday evening. I'd like to book it for a small birthday get-together.",
+      "features": [
+        "polite_opener",
+        "indirect_request",
+        "purpose_clause"
+      ]
+    }
+  },
+  "give_details": {
+    "1": {
+      "text": "15 people. From 6 to 10 pm.",
+      "features": [
+        "precise_detail",
+        "specifies_time"
+      ]
+    },
+    "2": {
+      "text": "About 15 people, from 6 pm to 10 pm.",
+      "features": [
+        "hedge",
+        "precise_detail",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "There'll be about 15 of us, from 6 until 10, when quiet hours start.",
+      "features": [
+        "hedge",
+        "linked_clauses",
+        "considers_others"
+      ]
+    },
+    "4": {
+      "text": "We'll be around 15 people, from 6 pm until 10 at the latest, so we'll be done before quiet hours.",
+      "features": [
+        "hedge",
+        "natural_idiom",
+        "considers_others"
+      ]
+    }
+  },
+  "ask_refund": {
+    "1": {
+      "text": "Hi. Can I have my deposit back? We cleaned up.",
+      "features": [
+        "basic_request",
+        "gives_reason"
+      ]
+    },
+    "2": {
+      "text": "Hi, I'd like my RM100 deposit back, please. We cleaned the BBQ area last night.",
+      "features": [
+        "polite_opener",
+        "precise_detail",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "Hi, I'm here for my RM100 deposit. We cleaned up the BBQ area last night, and I've got photos if you need them.",
+      "features": [
+        "precise_detail",
+        "gives_reason",
+        "shows_proof"
+      ]
+    },
+    "4": {
+      "text": "Morning! I've come to collect my RM100 deposit. We cleaned up the BBQ area before 10, and I took a few photos, just in case.",
+      "features": [
+        "polite_opener",
+        "precise_detail",
+        "shows_proof",
+        "natural_idiom"
+      ]
+    }
   }
 }

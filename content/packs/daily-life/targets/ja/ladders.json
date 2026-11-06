@@ -1174,5 +1174,108 @@
         "humble_keigo"
       ]
     }
+  },
+  "point_out_mistake": {
+    "1": {
+      "text": "すみません、塩ラーメンを頼みました。",
+      "features": [
+        "apology_opener",
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "すみません、これ、わたしのじゃないと思います。塩ラーメンを頼んだんですが。",
+      "features": [
+        "apology_opener",
+        "hedge",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "すみません、取り違えがあったみたいです。わたしが頼んだのは塩ラーメンなんです。",
+      "features": [
+        "polite_opener",
+        "hedge",
+        "precise_noun"
+      ]
+    },
+    "4": {
+      "text": "お忙しいところ申し訳ありません。どうやら取り違えがあったようで、わたしは塩ラーメンをお願いしておりました。ほかのお席のものかもしれません。",
+      "features": [
+        "apology_opener",
+        "face_saving",
+        "offers_alternative",
+        "humble_keigo"
+      ]
+    }
+  },
+  "pick_fix": {
+    "1": {
+      "text": "待ちます。辛くしないでください。",
+      "features": [
+        "basic_statement",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "大丈夫です、15分待ちます。でも、辛くしないでください。",
+      "features": [
+        "reassurance",
+        "precise_detail",
+        "contrast"
+      ]
+    },
+    "3": {
+      "text": "大丈夫です、塩ラーメンを待ちます。辛いものが食べられないので、辛くないか確認してもらえますか。",
+      "features": [
+        "reassurance",
+        "possibility_question",
+        "gives_reason"
+      ]
+    },
+    "4": {
+      "text": "お気になさらないでください、待ちますので。ただ、辛いものがまったく食べられないので、念のため辛味が入っていないか確認していただけますか。",
+      "features": [
+        "reassurance",
+        "indirect_request",
+        "gives_reason",
+        "intensifier",
+        "humble_keigo"
+      ]
+    }
+  },
+  "check_bill": {
+    "1": {
+      "text": "すみません、ラーメンが二つあります。わたしは一つです。",
+      "features": [
+        "apology_opener",
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "すみません、伝票に辛味噌ラーメンも入っていると思います。わたしは塩ラーメンだけです。",
+      "features": [
+        "polite_opener",
+        "hedge",
+        "contrast"
+      ]
+    },
+    "3": {
+      "text": "すみません、さっきの辛味噌ラーメンが、まちがって伝票に入っているみたいなんですが。食べたのは塩ラーメンだけです。",
+      "features": [
+        "apology_opener",
+        "hedge",
+        "precise_noun"
+      ]
+    },
+    "4": {
+      "text": "恐れ入ります、一点だけ。先ほどの辛味噌ラーメンが、誤って伝票に含まれているようでして。いただいたのは塩ラーメンのみです。",
+      "features": [
+        "apology_opener",
+        "natural_idiom",
+        "hedge",
+        "humble_keigo"
+      ]
+    }
   }
 }

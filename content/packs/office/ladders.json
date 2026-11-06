@@ -962,5 +962,106 @@
         "condition_clause"
       ]
     }
+  },
+  "confirm_priority": {
+    "1": {
+      "text": "OK. The invoice first. By Thursday.",
+      "features": [
+        "basic_statement",
+        "deadline"
+      ]
+    },
+    "2": {
+      "text": "OK, so the invoice is the most important. It must go out by Thursday, right?",
+      "features": [
+        "check_opener",
+        "deadline",
+        "tag_check"
+      ]
+    },
+    "3": {
+      "text": "Got it, so the Tan & Co invoice is the priority, and it needs to go out by Thursday. Is that right?",
+      "features": [
+        "full_summary",
+        "deadline",
+        "tag_check"
+      ]
+    },
+    "4": {
+      "text": "Just so I've got it right: the Tan & Co invoice takes priority and has to go out by Thursday, and the rest can wait until you're back?",
+      "features": [
+        "check_opener",
+        "full_summary",
+        "deadline",
+        "tag_check"
+      ]
+    }
+  },
+  "ask_backup": {
+    "1": {
+      "text": "Who can I ask if there is a problem?",
+      "features": [
+        "basic_request",
+        "condition_clause"
+      ]
+    },
+    "2": {
+      "text": "If there's a problem with the invoice, who can I ask?",
+      "features": [
+        "condition_clause",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "If any problems come up with the invoice, who should I go to while you're away?",
+      "features": [
+        "condition_clause",
+        "phrasal_verb",
+        "specifies_time"
+      ]
+    },
+    "4": {
+      "text": "Who would be the best person to go to if anything should come up with the invoice while you're away?",
+      "features": [
+        "softer_modal",
+        "condition_clause",
+        "phrasal_verb"
+      ]
+    }
+  },
+  "promise_callback": {
+    "1": {
+      "text": "I don't know about this. I will ask Daniel and call you back.",
+      "features": [
+        "admits_missing",
+        "offers_own_action"
+      ]
+    },
+    "2": {
+      "text": "I'm not sure about the discount. I'll check with Daniel and call you back today.",
+      "features": [
+        "hedge",
+        "offers_own_action",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "I'm afraid I don't have any notes on a discount. Let me check with Daniel in Finance, and I'll get back to you by 3 pm.",
+      "features": [
+        "apology_opener",
+        "admits_missing",
+        "two_step_plan",
+        "specifies_time"
+      ]
+    },
+    "4": {
+      "text": "Thanks for flagging that. The discount isn't in Farah's notes, so let me check with Daniel in Finance and get back to you by 3 pm, before the invoice goes out.",
+      "features": [
+        "appreciation_verb",
+        "explains_why",
+        "two_step_plan",
+        "specifies_time"
+      ]
+    }
   }
 }

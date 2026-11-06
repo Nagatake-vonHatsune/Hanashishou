@@ -26,6 +26,10 @@
     "Mrs Ong": {
       "name": "Mrs Ong (your landlord)",
       "avatar": "🔑"
+    },
+    "Management": {
+      "name": "Management office",
+      "avatar": "🏢"
     }
   },
   "chapters": [
@@ -209,6 +213,24 @@
             }
           ],
           "emoji": "🐶"
+        },
+        {
+          "id": "bbq_booking",
+          "story": "bbq_booking",
+          "minutes": 7,
+          "scenes": [
+            {
+              "id": "bb1_the_booking",
+              "minutes": 4,
+              "emoji": "🏢📅🍖"
+            },
+            {
+              "id": "bb2_the_deposit",
+              "minutes": 3,
+              "emoji": "🧹💵🙏"
+            }
+          ],
+          "emoji": "🍖"
         }
       ]
     }

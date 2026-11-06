@@ -991,5 +991,109 @@
         "humble_keigo"
       ]
     }
+  },
+  "confirm_priority": {
+    "1": {
+      "text": "わかりました。請求書が先ですね。木曜日までですね。",
+      "features": [
+        "basic_statement",
+        "deadline"
+      ]
+    },
+    "2": {
+      "text": "わかりました。請求書がいちばん大事なんですね。木曜日までに送ればいいですか。",
+      "features": [
+        "check_opener",
+        "deadline",
+        "tag_check"
+      ]
+    },
+    "3": {
+      "text": "了解です。田中商事さんの請求書が最優先で、木曜日までに送る、ということですね。",
+      "features": [
+        "full_summary",
+        "deadline",
+        "tag_check"
+      ]
+    },
+    "4": {
+      "text": "念のため確認させてください。田中商事様の請求書を最優先とし、木曜日までに送付、そのほかは小川さんが戻られてからで差し支えないでしょうか。",
+      "features": [
+        "check_opener",
+        "full_summary",
+        "deadline",
+        "tag_check",
+        "humble_keigo"
+      ]
+    }
+  },
+  "ask_backup": {
+    "1": {
+      "text": "問題があったら、だれに聞けばいいですか。",
+      "features": [
+        "basic_request",
+        "condition_clause"
+      ]
+    },
+    "2": {
+      "text": "請求書のことで問題があったら、だれに聞いたらいいですか。",
+      "features": [
+        "condition_clause",
+        "possibility_question"
+      ]
+    },
+    "3": {
+      "text": "お休みのあいだに請求書のことで何かあったら、どなたに相談すればいいでしょうか。",
+      "features": [
+        "condition_clause",
+        "phrasal_verb",
+        "specifies_time"
+      ]
+    },
+    "4": {
+      "text": "ご不在のあいだに請求書の件で何か起きた場合、どなたにご相談するのがよろしいでしょうか。",
+      "features": [
+        "softer_modal",
+        "condition_clause",
+        "phrasal_verb",
+        "humble_keigo"
+      ]
+    }
+  },
+  "promise_callback": {
+    "1": {
+      "text": "すみません、わかりません。中村さんに聞いて、電話します。",
+      "features": [
+        "admits_missing",
+        "offers_own_action"
+      ]
+    },
+    "2": {
+      "text": "割引のことは、ちょっとわからないんです。中村さんに確認して、今日中にお電話します。",
+      "features": [
+        "hedge",
+        "offers_own_action",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "申し訳ないのですが、割引についてはメモがないんです。経理の中村に確認して、3時までに折り返しお電話します。",
+      "features": [
+        "apology_opener",
+        "admits_missing",
+        "two_step_plan",
+        "specifies_time"
+      ]
+    },
+    "4": {
+      "text": "ご連絡ありがとうございます。あいにく小川のメモに割引の記載がございませんので、経理の中村に確認のうえ、請求書の送付前、3時までに折り返しお電話いたします。",
+      "features": [
+        "appreciation_verb",
+        "explains_why",
+        "two_step_plan",
+        "specifies_time",
+        "humble_keigo"
+      ]
+    }
   }
 }

@@ -1668,5 +1668,106 @@
         "humble_keigo"
       ]
     }
+  },
+  "chase_order": {
+    "1": {
+      "text": "もしもし。注文番号JX-42です。月曜日に来ませんでした。",
+      "features": [
+        "basic_statement",
+        "deadline"
+      ]
+    },
+    "2": {
+      "text": "お世話になっています。注文番号JX-42の件でお電話しました。月曜日に届く予定でしたが、まだ来ていないんです。",
+      "features": [
+        "polite_opener",
+        "precise_detail",
+        "contrast"
+      ]
+    },
+    "3": {
+      "text": "お世話になっております。注文番号JX-42の件なんですが、月曜日着の予定で、まだ届いていないんです。状況を確認してもらえますか。",
+      "features": [
+        "polite_opener",
+        "precise_detail",
+        "possibility_question"
+      ]
+    },
+    "4": {
+      "text": "いつもお世話になっております。月曜日に納品予定だった注文番号JX-42の件で、確認させていただきたくお電話いたしました。まだこちらに届いておりませんので、ご確認いただけますでしょうか。",
+      "features": [
+        "polite_opener",
+        "phrasal_verb",
+        "indirect_request",
+        "humble_keigo"
+      ]
+    }
+  },
+  "pin_down_date": {
+    "1": {
+      "text": "来週の何曜日ですか。",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "何日に届きますか。デモでモーターを使うんです。",
+      "features": [
+        "possibility_question",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "具体的な日にちを教えてもらえますか。20日のデモの前に必要なんです。",
+      "features": [
+        "possibility_question",
+        "precise_detail",
+        "deadline"
+      ]
+    },
+    "4": {
+      "text": "事情は承知いたしました。恐れ入りますが、確実な納品日を教えていただけますでしょうか。20日のデモまでに、手元にそろえておく必要がございまして。",
+      "features": [
+        "shows_empathy",
+        "softer_modal",
+        "natural_idiom",
+        "deadline",
+        "humble_keigo"
+      ]
+    }
+  },
+  "brief_jinx": {
+    "1": {
+      "text": "モーターは17日の火曜日に来ます。午前中です。",
+      "features": [
+        "basic_statement",
+        "specifies_time"
+      ]
+    },
+    "2": {
+      "text": "いいニュース！モーターは17日の火曜日、午前中に届くよ。追跡番号も送ってくれるって。",
+      "features": [
+        "positive_framing",
+        "specifies_time",
+        "adds_detail"
+      ]
+    },
+    "3": {
+      "text": "短く言うと、工場の出荷が遅れてたけど、モーターは17日の火曜日の午前中に届くって。デモの3日前だよ。",
+      "features": [
+        "full_summary",
+        "contrast",
+        "impact_statement"
+      ]
+    },
+    "4": {
+      "text": "要するに、工場の都合で遅れてたけど、17日火曜の午前中で確約してもらった。デモまで3日、余裕があるってこと。",
+      "features": [
+        "natural_idiom",
+        "contrast",
+        "impact_statement",
+        "humble_keigo"
+      ]
+    }
   }
 }

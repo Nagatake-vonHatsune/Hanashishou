@@ -804,5 +804,108 @@
         "humble_keigo"
       ]
     }
+  },
+  "book_facility": {
+    "1": {
+      "text": "集会室を予約したいです。土曜日の夜です。",
+      "features": [
+        "basic_request",
+        "specifies_time"
+      ]
+    },
+    "2": {
+      "text": "おはようございます。土曜日の夜、集会室を予約できますか。",
+      "features": [
+        "polite_opener",
+        "possibility_question",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "おはようございます。今週の土曜日の夜、集会室が空いていれば予約したいんですが。",
+      "features": [
+        "polite_opener",
+        "softer_modal",
+        "condition_clause"
+      ]
+    },
+    "4": {
+      "text": "おはようございます。今週土曜日の夜、集会室は空いておりますでしょうか。ささやかな誕生日の集まりのために、お借りできればと思いまして。",
+      "features": [
+        "polite_opener",
+        "indirect_request",
+        "purpose_clause",
+        "humble_keigo"
+      ]
+    }
+  },
+  "give_details": {
+    "1": {
+      "text": "15人です。6時から9時までです。",
+      "features": [
+        "precise_detail",
+        "specifies_time"
+      ]
+    },
+    "2": {
+      "text": "15人ぐらいです。夜6時から9時まで使いたいです。",
+      "features": [
+        "hedge",
+        "precise_detail",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "15人ほどで、6時から、閉まる9時まで使わせてもらえますか。",
+      "features": [
+        "hedge",
+        "linked_clauses",
+        "considers_others"
+      ]
+    },
+    "4": {
+      "text": "15名ほどで、18時から、遅くとも21時までには片付けて退室いたします。",
+      "features": [
+        "hedge",
+        "natural_idiom",
+        "considers_others",
+        "humble_keigo"
+      ]
+    }
+  },
+  "ask_refund": {
+    "1": {
+      "text": "こんにちは。保証金を返してください。片付けました。",
+      "features": [
+        "basic_request",
+        "gives_reason"
+      ]
+    },
+    "2": {
+      "text": "こんにちは。保証金の3,000円を返してもらえますか。昨日、集会室をきれいにしました。",
+      "features": [
+        "polite_opener",
+        "precise_detail",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "こんにちは。保証金の3,000円をいただきに来ました。昨日の夜、ちゃんと片付けましたし、必要なら写真もあります。",
+      "features": [
+        "precise_detail",
+        "gives_reason",
+        "shows_proof"
+      ]
+    },
+    "4": {
+      "text": "おはようございます。保証金3,000円の返金をお願いしたく伺いました。9時までに片付けを済ませ、念のため写真も撮っております。",
+      "features": [
+        "polite_opener",
+        "precise_detail",
+        "shows_proof",
+        "natural_idiom",
+        "humble_keigo"
+      ]
+    }
   }
 }

@@ -1119,6 +1119,20 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `note.gate.why` | Where your flight boards, until something changes. | 搭乗するゲートです（変更がなければ）。 | The gate you board from (unless it changes). | Tempat menaiki pesawat, kecuali ada perubahan. |
 | `explain.baggage_options` | Over the weight limit, you can usually pay, or move items into your hand luggage (which has its own limit). Proposing a solution with the numbers is faster and friendlier than arguing about the fee. | 重さを超えたときは、たいてい料金を払うか、手荷物に移すことができます（手荷物にも上限があります）。料金について言い争うより、数字をそえて解決策を提案するほうが早く、感じもいいです。 | When over the limit, you can usually pay or move things to your hand luggage (which also has a limit). Proposing a solution with numbers is faster and friendlier than arguing about the fee. | Jika melebihi had berat, biasanya anda boleh bayar, atau pindahkan barang ke beg tangan (yang ada had sendiri). Mencadangkan penyelesaian dengan nombor lebih cepat dan mesra berbanding bertekak tentang caj. |
 | `game.gate_thanks_front.hint` | Thank you + so much, + I'll + verb + now! | Thank you + so much, + I'll + 動詞 + now! | Thank you + so much, + I'll + verb + now! | Thank you + so much, + I'll + kata kerja + now! |
+| `vocab.double-check.meaning` | To check again to be sure. | 再確認する、念のため確認する。 | To check again. | Semak semula. |
+| `vocab.by mistake.meaning` | Not on purpose; because of an error. | まちがって、うっかり。 | By mistake. | Secara tidak sengaja; tersilap. |
+| `episode.wrong_order.title` | The wrong order | 注文ちがい | The wrong order | Pesanan yang salah |
+| `episode.wrong_order.blurb` | The wrong dish arrives, and you cannot eat spicy food. Point it out without blame, choose one clear fix, then sort out the bill. | ちがう料理が来ました。あなたは辛いものが食べられません。相手を責めずに伝えて、解決方法を一つ選び、最後にお会計も確認しましょう。 | The wrong dish came, and you cannot eat spicy food. Tell them without blaming, choose one solution, and finally check the bill. | Hidangan yang salah sampai, dan anda tidak boleh makan pedas. Tegur tanpa menyalahkan, pilih satu cara yang jelas, kemudian semak bil. |
+| `scene.wo1_the_plate.title` | The plate | 料理 | The dish | Pinggan |
+| `scene.wo2_the_bill.title` | The bill | お会計 | The bill | Bil |
+| `note.my_order` | Your order | 注文したもの | What you ordered | Pesanan anda |
+| `note.my_order.why` | What you asked for. You need it when something goes wrong. | 頼んだものです。何かまちがいがあったときに必要です。 | What you ordered. You need it when there is a mistake. | Apa yang anda minta. Anda perlukannya jika ada yang salah. |
+| `note.kitchen_wait` | Waiting time | 待ち時間 | Waiting time | Masa menunggu |
+| `note.kitchen_wait.why` | How long a new dish will take. | 新しい料理ができるまでの時間です。 | The time until a new dish is ready. | Berapa lama hidangan baru akan siap. |
+| `explain.point_out_politely` | Point out a wrong order with a soft start (sorry, excuse me), then say what you ordered. Avoid "Wrong!": mistakes happen in a busy kitchen, and blame makes it awkward for everyone. | 注文ちがいは、「すみません」とやわらかく始めて、頼んだものを伝えましょう。「ちがう！」は避けます。混んでいる店ではまちがいも起きます。責めると、みんなが気まずくなります。 | For a wrong order, start softly with "excuse me" and say what you ordered. Avoid "Wrong!". In a busy shop mistakes happen; blaming makes everyone uncomfortable. | Tegur pesanan yang salah dengan permulaan yang lembut (maaf, tumpang tanya), kemudian sebut apa yang anda pesan. Elakkan "Salah!": kesilapan biasa berlaku di dapur yang sibuk, dan menyalahkan orang membuat semua rasa janggal. |
+| `explain.two_fixes_choose_one` | When staff offer two options (eat this one, or wait for a new one), choose one clearly and add your one condition (not spicy). "Whatever" or "I don't know" leaves them stuck. | 店員が二つの方法（これを食べるか、新しいのを待つか）を出したら、どちらかをはっきり選び、条件を一つ（辛くしない）伝えましょう。「どっちでもいい」「わかりません」だと、店員が困ってしまいます。 | When staff offer two ways (eat this, or wait for a new one), choose one clearly and add one condition (not spicy). "Either is fine" or "I do not know" puts the staff in a difficult position. | Bila pekerja beri dua pilihan (makan yang ini, atau tunggu yang baru), pilih satu dengan jelas dan tambah satu syarat anda (tidak pedas). "Suka hatilah" atau "Saya tak tahu" buat mereka buntu. |
+| `explain.check_the_bill` | Check the bill before you pay. If something is wrong, say what you actually had: staff fix it faster when you are specific, and "sorry, just one thing" keeps it friendly. | 払う前に伝票を確認しましょう。まちがいがあったら、実際に食べたものを伝えます。具体的に言うと早く直してもらえますし、「すみません、一つだけ」と言うと感じよく伝わります。 | Check the bill before paying. If wrong, say what you actually ate. Being specific gets it fixed faster, and "excuse me, just one thing" sounds pleasant. | Semak bil sebelum bayar. Jika ada yang salah, sebut apa yang anda betul-betul makan: pekerja betulkan lebih cepat bila anda spesifik, dan "maaf, satu perkara sahaja" kekalkan suasana mesra. |
+| `game.wrong_order_thanks_front.hint` | Thank you, + the food + was + adjective! | Thank you, + the food + was + 形容詞! | Thank you, + the food + was + adjective! | Thank you, + the food + was + kata adjektif! |
 
 ## health
 
@@ -1406,6 +1420,19 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `note.alone.why` | Why he barks: he is alone all day. | ほえる理由です。一日中ひとりなのです。 | The reason he barks: he is alone all day. | Sebab dia menyalak: dia tinggal seorang sepanjang hari. |
 | `explain.complain_softly` | A neighbour complaint goes best when you name the effect on you ("I work from home") rather than blame ("your dog is annoying"), then listen. Neighbours often do not know there is a problem. | 近所への苦情は、相手を責める（「犬がうるさい」）より、自分への影響（「在宅で仕事をしていて」）を伝えるほうがうまくいきます。そのあと相手の話を聞きましょう。お隣さんは、問題に気づいていないことも多いです。 | A complaint to a neighbour goes better if you say the effect on you ("I work from home") rather than blaming ("the dog is noisy"), and then listen. Neighbours often have not noticed the problem. | Aduan kepada jiran paling baik bila anda sebut kesannya pada anda ("Saya kerja dari rumah") dan bukan menyalahkan ("anjing awak menjengkelkan"), kemudian dengar. Jiran selalunya tidak tahu ada masalah. |
 | `game.dog_next_front.hint` | See you + and + name + day + next week! | See you + and + 名前 + 曜日 + next week! | See you + and + name + day + next week! | See you + and + nama + hari + next week! |
+| `vocab.barbecue.meaning` | A meal cooked outside over a fire or grill (also: BBQ). | バーベキュー。 | Barbecue. | Barbeku; BBQ. |
+| `vocab.get-together.meaning` | An informal meeting of friends, often a small party. | （気軽な）集まり、小さなパーティー。 | A casual get-together. | Majlis kecil; perjumpaan santai. |
+| `vocab.at the latest.meaning` | No later than (the time you say). | 遅くとも。 | At the latest. | Selewat-lewatnya. |
+| `vocab.clean up.meaning` | To make a place tidy after using it. | 片付ける、きれいにする。 | To clean up. | Kemas; bersihkan. |
+| `scene.bb1_the_booking.title` | The booking | 予約 | The booking | Tempahan |
+| `scene.bb2_the_deposit.title` | The deposit | 保証金 | The deposit | Deposit |
+| `note.bbq_deposit` | Deposit | 保証金 | Deposit | Deposit |
+| `note.bbq_deposit.why` | You get it back if you leave the place clean. | きれいにして返せば、もどってきます。 | It comes back if you return the place clean. | Anda dapat semula jika tempat itu bersih. |
+| `explain.facility_booking` | Offices need the same details for every booking: which facility, which day and time, how many people, and until when. Give them all at once and the form is done. | 施設の予約で聞かれることは、いつも同じです。どの施設を、何日の何時から、何人で、何時まで使うか。最初にまとめて伝えれば、申込書がすぐ書けます。 | For facility bookings, the questions are always the same: which facility, from what time on what day, how many people, until what time. Give them all at the start and the form is done quickly. | Pejabat perlukan maklumat yang sama untuk setiap tempahan: kemudahan mana, hari dan masa, berapa orang, dan sampai bila. Beri semuanya sekali gus dan borang itu siap. |
+| `explain.refundable_deposit` | A refundable deposit is money you pay first and get back if you follow the rules (here: leave it clean). When you collect it, remind them what was agreed. | 返金される保証金は、先に払って、ルールを守れば（ここでは、きれいに片付ければ）もどってくるお金です。受け取るときは、約束したことを伝えましょう。 | A refundable deposit is money paid first that comes back if you follow the rules (here, clean up). When receiving it, mention what was agreed. | Deposit yang boleh dipulangkan ialah wang yang anda bayar dahulu dan dapat semula jika anda ikut peraturan (di sini: tinggalkan tempat itu bersih). Semasa mengambilnya, ingatkan mereka apa yang telah dipersetujui. |
+| `episode.bbq_booking.title` | Booking the BBQ pit | BBQエリアの予約 | Booking the BBQ area | Tempah tempat BBQ |
+| `episode.bbq_booking.blurb` | Book the condo BBQ pit for your birthday, with the details the office needs for its form. The day after, collect your deposit. | 誕生日に、マンションのBBQエリアを予約します。管理事務所の申込書に必要なことを伝えましょう。次の日は、保証金を返してもらいます。 | Book the condo BBQ area for your birthday. Tell them what the management office form needs. The next day, get your deposit back. | Tempah tempat BBQ kondo untuk hari jadi anda, dengan maklumat yang pejabat perlukan untuk borang. Esoknya, ambil semula deposit anda. |
+| `game.bbq_thanks_front.hint` | Thanks, + we will + verb + again + soon! | Thanks, + we will + 動詞 + again + soon! | Thanks, + we will + verb + again + soon! | Thanks, + we will + kata kerja + again + soon! |
 
 ## office
 
@@ -1599,6 +1626,21 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `explain.town_hall_questions` | At a town hall, say who you are (name or team) before your question, keep it short and polite, and thank the speaker. Senior leaders often prefer a direct, specific question to a long introduction. | 全社集会では、質問の前に所属や名前を名乗り、短くていねいに質問して、お礼を言いましょう。役員は、長い前置きより、率直で具体的な質問を好むことが多いです。 | At an all-company meeting, state your department or name before the question, ask briefly and politely, and say thank you. Executives often prefer a frank, specific question to a long preamble. | Dalam majlis town hall, sebut siapa anda (nama atau pasukan) sebelum bertanya, ringkas dan sopan, dan ucap terima kasih kepada penceramah. Pemimpin kanan biasanya lebih suka soalan yang terus dan khusus berbanding pengenalan yang panjang. |
 | `explain.narrow_your_question` | "Tell us more" is hard to answer. Narrow it to one or two specific points (when? who?). If someone pushes you to be specific, it is not rude: it is a chance to ask a better question. | 「詳しく教えてください」は答えにくい質問です。「いつ？」「だれが対象？」のように、一つか二つの具体的な点に絞りましょう。具体的にと言われるのは失礼なことではなく、よりよい質問をするチャンスです。 | "Please tell me in detail" is hard to answer. Narrow it to one or two specific points, like "when?" or "who is covered?". Being asked to be specific is not rude; it is a chance to ask a better question. | "Terangkan lagi" sukar dijawab. Kecilkan kepada satu atau dua perkara khusus (bila? siapa?). Jika seseorang minta anda lebih khusus, itu bukan biadab: itu peluang untuk tanya soalan yang lebih baik. |
 | `game.town_hall_email.hint` | Thank, recap, the date, close. | お礼、まとめ、日付、結び。 | Thanks, summary, date, closing. | Terima kasih, rumusan, tarikh, penutup. |
+| `vocab.cover.meaning` | To do someone's work while they are away. | （休んでいる人の仕事を）代わりにする、カバーする。 | To do someone's work in their place. | Ganti; buat kerja orang lain semasa dia tiada. |
+| `vocab.priority.meaning` | The most important thing, to do first. | 優先事項、いちばん大事なこと。 | Priority; the most important thing. | Keutamaan. |
+| `vocab.come up.meaning` | (Of a problem or question) to appear, often unexpectedly. | （問題などが）起きる、出てくる。 | (A problem) to come up. | Timbul (masalah atau soalan). |
+| `vocab.get back to.meaning` | To reply to someone later, after checking. | （確認して）あとで返事をする、折り返す。 | To reply later. | Hubungi semula; balas kemudian. |
+| `episode.handover_notes.title` | The handover | 引き継ぎ | Handover | Serah tugas |
+| `episode.handover_notes.blurb` | Cover for a colleague on leave. Check the one priority, find out who to ask, then handle a client's surprise request without promising what you don't know. | 休暇に入る同僚の仕事を引き継ぎます。いちばん大事なことを確認し、困ったときにだれに聞くかを聞いておきましょう。そのあと、お客様からの急なお願いに、知らないことは約束せずに対応します。 | You take over the work of a colleague going on leave. Confirm the most important thing and ask who to go to when in trouble. Then handle a sudden request from a client without promising what you do not know. | Ganti rakan sekerja yang bercuti. Semak satu perkara paling penting, tanya siapa yang boleh dirujuk, kemudian layan permintaan mengejut pelanggan tanpa berjanji tentang perkara yang anda tidak tahu. |
+| `scene.hn1_the_list.title` | The list | メモ | The memo | Senarai |
+| `scene.hn2_the_call.title` | The call | 電話 | The phone call | Panggilan |
+| `note.invoice_due` | Invoice deadline | 請求書の期限 | Invoice deadline | Deadline invois |
+| `note.invoice_due.why` | The one thing that cannot wait. | これだけは待てない、という仕事です。 | The one job that cannot wait. | Satu perkara yang tidak boleh tunggu. |
+| `note.backup` | Who to ask | だれに聞くか | Who to ask | Siapa nak tanya |
+| `note.backup.why` | Who can help while your colleague is away. | 同僚がいないあいだに助けてくれる人です。 | The person who will help while your colleague is away. | Siapa boleh bantu semasa rakan anda tiada. |
+| `explain.handover_questions` | Before a colleague goes on leave, check two things: the one priority (with its deadline), and who to ask if something comes up. Saying the date back shows you have understood. | 同僚が休暇に入る前に、二つ確認しましょう。いちばん大事な仕事（とその期限）と、何かあったときにだれに聞けばいいかです。日付をくり返して言うと、ちゃんとわかったことが伝わります。 | Before a colleague goes on leave, confirm two things: the most important job (and its deadline), and who to ask if something happens. Repeating the date shows you really understood. | Sebelum rakan sekerja bercuti, semak dua perkara: satu keutamaan (dengan deadlinenya), dan siapa yang boleh ditanya jika ada masalah. Mengulang tarikh itu menunjukkan anda faham. |
+| `explain.dont_promise_unknown` | If a client asks about something you cannot confirm, do not say yes or no. Say you will check, with whom, and when you will call back. "I don't know" on its own sounds unhelpful. | 確認できないことをお客様に聞かれたら、「はい」とも「いいえ」とも言わないでおきましょう。だれに確認して、いつ折り返すかを伝えます。「わかりません」だけだと、不親切に聞こえます。 | When a client asks something you cannot confirm, say neither "yes" nor "no". Say who you will check with and when you will call back. Only "I do not know" sounds unkind. | Jika pelanggan bertanya tentang sesuatu yang anda tidak boleh sahkan, jangan kata ya atau tidak. Katakan anda akan semak, dengan siapa, dan bila anda akan telefon semula. "Saya tak tahu" sahaja kedengaran tidak membantu. |
+| `game.handover_daniel_front.hint` | Can you + check + the + client + noun? | Can you + check + the + 取引先 + 名詞? | Can you + check + the + client + noun? | Can you + check + the + pelanggan + kata nama? |
 
 ## social
 
@@ -1908,6 +1950,20 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `note.battery.why` | Jinx asked you to tell visitors this. Someone will ask. | ジンクスに「言っといて」と頼まれたことです。だれかに聞かれます。 | Jinx asked you to tell people this. Someone will ask. | Jinx minta anda beritahu pengunjung. Seseorang akan tanya. |
 | `explain.explain_simply` | To explain something new: one line on what it does and who it helps, then one fact for each worry. "Trust me" or "ask her" gives the listener nothing. Short, concrete answers sound confident. | 新しいものを説明するときは、まず一言で「何をするもので、だれの役に立つか」。心配には、事実を一つずつ。「信じて」や「あの人に聞いて」では、相手は何もわかりません。短く具体的な答えは、自信があるように聞こえます。 | When explaining something new, first say in a word what it does and who it helps. For worries, one fact each. "Trust me" or "ask her" tells the listener nothing. Short, concrete answers sound confident. | Untuk terangkan sesuatu yang baharu: satu ayat tentang apa ia buat dan siapa yang dibantu, kemudian satu fakta untuk setiap kerisauan. "Percayalah" atau "tanya dia" tidak beri apa-apa. Jawapan pendek dan konkrit kedengaran yakin. |
 | `game.investor_news_front.hint` | Jinx, + an investor + wants to + verb + you! | Jinx, + an investor + wants to + 動詞 + you! | Jinx, + an investor + wants to + verb + you! | Jinx, + an investor + wants to + kata kerja + you! |
+| `vocab.supplier.meaning` | A company that sells parts or goods to another business. | 仕入れ先、部品などを売る会社。 | Supplier. | Pembekal. |
+| `vocab.firm.meaning` | Fixed and certain; not likely to change (a firm date). | 確実な、確定した（firm date＝確定日）。 | Fixed; certain. | Muktamad; pasti. |
+| `vocab.breathing room.meaning` | Extra time or space, so you are not rushed. | （時間などの）余裕。 | Room to spare. | Ruang masa; kelonggaran. |
+| `episode.jinx_late_parts.title` | The late parts | 届かない部品 | Parts that have not arrived | Alat ganti yang lewat |
+| `episode.jinx_late_parts.blurb` | Jinx's motors are late, and she is busy welding. Chase the supplier politely, pin down a real date, then give her the short version. | ジンクスのモーターが届きません。本人は溶接中。取引先にていねいに問い合わせて、はっきりした日にちを聞き、ジンクスに短く報告しましょう。 | Jinx's motors have not arrived. She is welding. Politely ask the supplier, get a clear date, and report briefly to Jinx. | Motor Jinx lewat, dan dia sibuk mengimpal. Hubungi pembekal dengan sopan, dapatkan tarikh yang tepat, kemudian beri dia versi pendek. |
+| `scene.lp1_the_call.title` | The call | 電話 | The phone call | Panggilan |
+| `scene.lp2_the_report.title` | The report | 報告 | The report | Laporan |
+| `note.order_no` | Order number | 注文番号 | Order number | Nombor pesanan |
+| `note.order_no.why` | The supplier needs it to find your order. | 取引先が注文を探すのに必要です。 | The supplier needs it to find the order. | Pembekal perlukannya untuk cari pesanan anda. |
+| `note.new_date` | Delivery date | 納品日 | Delivery date | Tarikh penghantaran |
+| `note.new_date.why` | Jinx will ask. A real day, not "next week". | ジンクスに聞かれます。「来週」ではなく、本当の日にちです。 | Jinx will ask. A real date, not "next week". | Jinx akan tanya. Hari yang sebenar, bukan "minggu depan". |
+| `explain.chase_politely` | When chasing a late order, give the order number first, say when it was due, then ask them to check. Suppliers deal with many customers: details get you help faster. | 遅れている注文を問い合わせるときは、まず注文番号を言い、いつ届く予定だったかを伝えてから、確認をお願いしましょう。取引先にはお客さんがたくさんいるので、くわしく伝えると早く対応してもらえます。 | When asking about a late order, first say the order number, say when it was due, then ask them to check. Suppliers have many customers; giving details gets a faster response. | Bila bertanya tentang pesanan yang lewat, beri nombor pesanan dahulu, sebut bila ia sepatutnya sampai, kemudian minta mereka semak. Pembekal ada ramai pelanggan: butiran membantu anda dapat bantuan lebih cepat. |
+| `explain.firm_date` | "Maybe next week" is not a date. Ask politely for a specific day, and say why you need it (a deadline). A reason makes people try harder to give a real answer. | 「来週には、たぶん」は日にちではありません。具体的な日にちをていねいに聞き、なぜ必要か（期限）を伝えましょう。理由があると、相手もちゃんと答えようとしてくれます。 | "Probably next week" is not a date. Politely ask for a specific date and say why you need it (the deadline). With a reason, the other person also tries to answer properly. | "Mungkin minggu depan" bukan tarikh. Minta satu hari yang khusus dengan sopan, dan beri sebab anda perlukannya (deadline). Sebab membuatkan orang berusaha memberi jawapan yang sebenar. |
+| `game.jinx_tracking_front.hint` | Please + send + the + noun + time. | Please + send + the + 名詞 + 時. | Please + send + the + noun + time. | Please + send + the + kata nama + masa. |
 
 ## tutorial
 
@@ -2034,7 +2090,7 @@ Framework examples (in Japanese):
 
 ## ja: daily-life
 
-Stories: `content/packs/daily-life/targets/ja/story/airport_checkin.ink`, `content/packs/daily-life/targets/ja/story/card_blocked.ink`, `content/packs/daily-life/targets/ja/story/food_allergy.ink`, `content/packs/daily-life/targets/ja/story/grab_pickup.ink`, `content/packs/daily-life/targets/ja/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ja/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ja/story/lost_wallet.ink`, `content/packs/daily-life/targets/ja/story/mamak_order.ink`, `content/packs/daily-life/targets/ja/story/missed_bus.ink`, `content/packs/daily-life/targets/ja/story/phone_plan.ink`, `content/packs/daily-life/targets/ja/story/post_parcel.ink`, `content/packs/daily-life/targets/ja/story/price_haggle.ink`, `content/packs/daily-life/targets/ja/story/return_item.ink`
+Stories: `content/packs/daily-life/targets/ja/story/airport_checkin.ink`, `content/packs/daily-life/targets/ja/story/card_blocked.ink`, `content/packs/daily-life/targets/ja/story/food_allergy.ink`, `content/packs/daily-life/targets/ja/story/grab_pickup.ink`, `content/packs/daily-life/targets/ja/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ja/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ja/story/lost_wallet.ink`, `content/packs/daily-life/targets/ja/story/mamak_order.ink`, `content/packs/daily-life/targets/ja/story/missed_bus.ink`, `content/packs/daily-life/targets/ja/story/phone_plan.ink`, `content/packs/daily-life/targets/ja/story/post_parcel.ink`, `content/packs/daily-life/targets/ja/story/price_haggle.ink`, `content/packs/daily-life/targets/ja/story/return_item.ink`, `content/packs/daily-life/targets/ja/story/wrong_order.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -2289,6 +2345,20 @@ Stories: `content/packs/daily-life/targets/ja/story/airport_checkin.ink`, `conte
 | `note.gate.why` | Where your flight boards, until something changes. | Tempat menaiki pesawat, kecuali ada perubahan. |
 | `explain.baggage_options` | Over the weight limit, you can usually pay, or move items into your hand luggage (which has its own limit). Proposing a solution with the numbers is faster and friendlier than arguing about the fee. | Jika melebihi had berat, biasanya anda boleh bayar, atau pindahkan barang ke beg tangan (yang ada had sendiri). Mencadangkan penyelesaian dengan nombor lebih cepat dan mesra berbanding bertekak tentang caj. |
 | `game.gate_thanks_front.hint` | ありがとう + ございます。+ すぐ + verb！ (thanks, I'll ... right away) | ありがとう + ございます。+ すぐ + kata kerja！ (terima kasih, saya ... sekarang) |
+| `vocab.取り違え.meaning` | A mix-up (taking one thing for another). | Tersilap; tertukar. |
+| `vocab.伝票.meaning` | The bill; a sales slip. | Bil; slip. |
+| `episode.wrong_order.title` | The wrong order | Pesanan yang salah |
+| `episode.wrong_order.blurb` | The wrong dish arrives, and you cannot eat spicy food. Point it out without blame, choose one clear fix, then sort out the bill. | Hidangan yang salah sampai, dan anda tidak boleh makan pedas. Tegur tanpa menyalahkan, pilih satu cara yang jelas, kemudian semak bil. |
+| `scene.wo1_the_plate.title` | The plate | Pinggan |
+| `scene.wo2_the_bill.title` | The bill | Bil |
+| `note.my_order` | Your order | Pesanan anda |
+| `note.my_order.why` | What you asked for. You need it when something goes wrong. | Apa yang anda minta. Anda perlukannya jika ada yang salah. |
+| `note.kitchen_wait` | Waiting time | Masa menunggu |
+| `note.kitchen_wait.why` | How long a new dish will take. | Berapa lama hidangan baru akan siap. |
+| `explain.point_out_politely` | Point out a wrong order with a soft start (sorry, excuse me), then say what you ordered. Avoid "Wrong!": mistakes happen in a busy kitchen, and blame makes it awkward for everyone. | Tegur pesanan yang salah dengan permulaan yang lembut (maaf, tumpang tanya), kemudian sebut apa yang anda pesan. Elakkan "Salah!": kesilapan biasa berlaku di dapur yang sibuk, dan menyalahkan orang membuat semua rasa janggal. |
+| `explain.two_fixes_choose_one` | When staff offer two options (eat this one, or wait for a new one), choose one clearly and add your one condition (not spicy). "Whatever" or "I don't know" leaves them stuck. | Bila pekerja beri dua pilihan (makan yang ini, atau tunggu yang baru), pilih satu dengan jelas dan tambah satu syarat anda (tidak pedas). "Suka hatilah" atau "Saya tak tahu" buat mereka buntu. |
+| `explain.check_the_bill` | Check the bill before you pay. If something is wrong, say what you actually had: staff fix it faster when you are specific, and "sorry, just one thing" keeps it friendly. | Semak bil sebelum bayar. Jika ada yang salah, sebut apa yang anda betul-betul makan: pekerja betulkan lebih cepat bila anda spesifik, dan "maaf, satu perkara sahaja" kekalkan suasana mesra. |
+| `game.wrong_order_thanks_front.hint` | ありがとう + ございました。+ とても + adjective (past) + です。 | ありがとう + ございました。+ とても + kata adjektif (lampau) + です。 |
 
 Model sentences by band (Japanese):
 
@@ -2332,6 +2402,9 @@ Model sentences by band (Japanese):
 | `propose_move` | 6,000円は高いです。少し出してもいいですか。 | すみません。代わりに、少し手荷物に移してもいいですか。 | すみません。料金を払う代わりに、本を何冊か手荷物に移してもよろしいでしょうか。 | 申し訳ございません、重さを読み違えておりました。超過料金をお支払いする代わりに、本を何冊か機内持ち込みの荷物に移させていただけますでしょうか。 |
 | `check_weight` | 4キロです。本を3キロ入れます。7キロです。いいですか。 | 今4キロなので、本を3キロ移したら7キロになります。それでいいですか。 | だいたい4キロなので、本を3キロ移せば、どちらもちょうど上限になります。それで大丈夫でしょうか。 | 現在4キロほどですので、本を3キロ移しますと、両方ともちょうど上限に収まります。それでよろしいでしょうか。 |
 | `ask_gate` | すみません。12番ゲートの飛行機です。今、どこですか。 | すみません、12番ゲートの便なんですが、ゲートが変わったみたいで。新しいゲートはどこですか。 | お忙しいところすみません。12番ゲートから出発する予定の便なんですが、ゲート変更と出ていて。どこに変わったか教えていただけますか。 | 恐れ入ります。12番ゲートから搭乗予定の便なのですが、ゲートが変更になったようでして。変更先をご存じでしたら、教えていただけますでしょうか。 |
+| `point_out_mistake` | すみません、塩ラーメンを頼みました。 | すみません、これ、わたしのじゃないと思います。塩ラーメンを頼んだんですが。 | すみません、取り違えがあったみたいです。わたしが頼んだのは塩ラーメンなんです。 | お忙しいところ申し訳ありません。どうやら取り違えがあったようで、わたしは塩ラーメンをお願いしておりました。ほかのお席のものかもしれません。 |
+| `pick_fix` | 待ちます。辛くしないでください。 | 大丈夫です、15分待ちます。でも、辛くしないでください。 | 大丈夫です、塩ラーメンを待ちます。辛いものが食べられないので、辛くないか確認してもらえますか。 | お気になさらないでください、待ちますので。ただ、辛いものがまったく食べられないので、念のため辛味が入っていないか確認していただけますか。 |
+| `check_bill` | すみません、ラーメンが二つあります。わたしは一つです。 | すみません、伝票に辛味噌ラーメンも入っていると思います。わたしは塩ラーメンだけです。 | すみません、さっきの辛味噌ラーメンが、まちがって伝票に入っているみたいなんですが。食べたのは塩ラーメンだけです。 | 恐れ入ります、一点だけ。先ほどの辛味噌ラーメンが、誤って伝票に含まれているようでして。いただいたのは塩ラーメンのみです。 |
 
 ## ja: health
 
@@ -2490,7 +2563,7 @@ Model sentences by band (Japanese):
 
 ## ja: home-condo
 
-Stories: `content/packs/home-condo/targets/ja/story/aircon_repair.ink`, `content/packs/home-condo/targets/ja/story/barking_dog.ink`, `content/packs/home-condo/targets/ja/story/blocked_car.ink`, `content/packs/home-condo/targets/ja/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ja/story/lift_chat.ink`, `content/packs/home-condo/targets/ja/story/moving_out.ink`, `content/packs/home-condo/targets/ja/story/new_neighbour.ink`, `content/packs/home-condo/targets/ja/story/noisy_renovation.ink`, `content/packs/home-condo/targets/ja/story/visitor_parking.ink`
+Stories: `content/packs/home-condo/targets/ja/story/aircon_repair.ink`, `content/packs/home-condo/targets/ja/story/barking_dog.ink`, `content/packs/home-condo/targets/ja/story/bbq_booking.ink`, `content/packs/home-condo/targets/ja/story/blocked_car.ink`, `content/packs/home-condo/targets/ja/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ja/story/lift_chat.ink`, `content/packs/home-condo/targets/ja/story/moving_out.ink`, `content/packs/home-condo/targets/ja/story/new_neighbour.ink`, `content/packs/home-condo/targets/ja/story/noisy_renovation.ink`, `content/packs/home-condo/targets/ja/story/visitor_parking.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -2660,6 +2733,19 @@ Stories: `content/packs/home-condo/targets/ja/story/aircon_repair.ink`, `content
 | `note.alone.why` | Why he barks: he is alone all day. | Sebab dia menyalak: dia tinggal seorang sepanjang hari. |
 | `explain.complain_softly` | A neighbour complaint goes best when you name the effect on you ("I work from home") rather than blame ("your dog is annoying"), then listen. Neighbours often do not know there is a problem. | Aduan kepada jiran paling baik bila anda sebut kesannya pada anda ("Saya kerja dari rumah") dan bukan menyalahkan ("anjing awak menjengkelkan"), kemudian dengar. Jiran selalunya tidak tahu ada masalah. |
 | `game.dog_next_front.hint` | Day + も + verb + ね！ (... again on ...!) | Hari + も + kata kerja + ね！ (... lagi pada ...!) |
+| `vocab.集会室.meaning` | A building's shared party or meeting room. | Bilik serbaguna bangunan. |
+| `vocab.保証金.meaning` | A (refundable) deposit. | Deposit (boleh dipulangkan). |
+| `vocab.遅くとも.meaning` | At the latest. | Selewat-lewatnya. |
+| `vocab.片付け.meaning` | Tidying up (片付ける = to tidy up). | Mengemas (片付ける = kemas). |
+| `scene.bb1_the_booking.title` | The booking | Tempahan |
+| `scene.bb2_the_deposit.title` | The deposit | Deposit |
+| `note.bbq_deposit` | Deposit | Deposit |
+| `note.bbq_deposit.why` | You get it back if you leave the place clean. | Anda dapat semula jika tempat itu bersih. |
+| `explain.facility_booking` | Offices need the same details for every booking: which facility, which day and time, how many people, and until when. Give them all at once and the form is done. | Pejabat perlukan maklumat yang sama untuk setiap tempahan: kemudahan mana, hari dan masa, berapa orang, dan sampai bila. Beri semuanya sekali gus dan borang itu siap. |
+| `explain.refundable_deposit` | A refundable deposit is money you pay first and get back if you follow the rules (here: leave it clean). When you collect it, remind them what was agreed. | Deposit yang boleh dipulangkan ialah wang yang anda bayar dahulu dan dapat semula jika anda ikut peraturan (di sini: tinggalkan tempat itu bersih). Semasa mengambilnya, ingatkan mereka apa yang telah dipersetujui. |
+| `episode.bbq_booking.title` | Booking the party room | Tempah bilik parti |
+| `episode.bbq_booking.blurb` | Book your building's party room for a birthday get-together, with the details the office needs for its form. The day after, collect your deposit. | Tempah bilik parti bangunan anda untuk majlis hari jadi, dengan maklumat yang pejabat perlukan untuk borang. Esoknya, ambil semula deposit anda. |
+| `game.bbq_thanks_front.hint` | ありがとう + ございました。+ また + noun + します。 (we will ... again) | ありがとう + ございました。+ また + kata nama + します。 (kami akan ... lagi) |
 
 Model sentences by band (Japanese):
 
@@ -2691,10 +2777,13 @@ Model sentences by band (Japanese):
 | `raise_dog` | こんにちは、高橋さん。すみません。昼間、犬がよくほえています。 | こんにちは、高橋さん。お休みのところすみません。在宅で仕事をしているんですが、昼間、ワンちゃんがよくほえていて。 | おはようございます、高橋さん。土曜日にすみません。在宅勤務をしているんですが、お留守の間、ワンちゃんがかなりほえているようでして。 | おはようございます。お休みのところ申し訳ありません。在宅で仕事をしておりまして、ご存じないかもしれませんが、お留守の間、ワンちゃんがかなりほえているようなんです。 |
 | `suggest_fix` | そうですね。さびしいですね。お昼に散歩はどうですか。 | わかります。さびしいんですね。お昼にだれかが散歩に連れて行くのはどうでしょう。 | それは仕方ないですね。きっとさびしいんだと思います。お昼にペットシッターさんを頼むのはどうでしょう。週に一度なら、わたしが散歩に連れて行ってもいいですよ。 | ごもっともです。一日中ひとりでは、さびしいですよね。お昼にどなたかに散歩をお願いするのはいかがでしょう。週に一度でしたら、わたしがお連れしてもかまいません。 |
 | `report_back` | とてもうれしそうでした！散歩のあとは静かでした。ありがとうございます。 | すごく喜んでいましたよ！午後はずっと静かでした。ペットシッターさんを頼んでくださって、ありがとうございます。 | とても楽しそうでした！午後はずいぶん静かだったので、効果があったみたいです。すぐに対応してくださって、ありがとうございます。 | 大はしゃぎでしたよ。午後は見違えるほど静かで、ペットシッターさんの効果は大きかったと思います。早速ご対応いただき、本当にありがとうございました。 |
+| `book_facility` | 集会室を予約したいです。土曜日の夜です。 | おはようございます。土曜日の夜、集会室を予約できますか。 | おはようございます。今週の土曜日の夜、集会室が空いていれば予約したいんですが。 | おはようございます。今週土曜日の夜、集会室は空いておりますでしょうか。ささやかな誕生日の集まりのために、お借りできればと思いまして。 |
+| `give_details` | 15人です。6時から9時までです。 | 15人ぐらいです。夜6時から9時まで使いたいです。 | 15人ほどで、6時から、閉まる9時まで使わせてもらえますか。 | 15名ほどで、18時から、遅くとも21時までには片付けて退室いたします。 |
+| `ask_refund` | こんにちは。保証金を返してください。片付けました。 | こんにちは。保証金の3,000円を返してもらえますか。昨日、集会室をきれいにしました。 | こんにちは。保証金の3,000円をいただきに来ました。昨日の夜、ちゃんと片付けましたし、必要なら写真もあります。 | おはようございます。保証金3,000円の返金をお願いしたく伺いました。9時までに片付けを済ませ、念のため写真も撮っております。 |
 
 ## ja: office
 
-Stories: `content/packs/office/targets/ja/story/annual_leave.ink`, `content/packs/office/targets/ja/story/azula_town_hall.ink`, `content/packs/office/targets/ja/story/chatty_colleague.ink`, `content/packs/office/targets/ja/story/extra_task.ink`, `content/packs/office/targets/ja/story/feedback_junior.ink`, `content/packs/office/targets/ja/story/meeting_disagree.ink`, `content/packs/office/targets/ja/story/new_joiner.ink`, `content/packs/office/targets/ja/story/report_deadline.ink`, `content/packs/office/targets/ja/story/sick_day.ink`, `content/packs/office/targets/ja/story/standup_update.ink`, `content/packs/office/targets/ja/story/team_dinner.ink`
+Stories: `content/packs/office/targets/ja/story/annual_leave.ink`, `content/packs/office/targets/ja/story/azula_town_hall.ink`, `content/packs/office/targets/ja/story/chatty_colleague.ink`, `content/packs/office/targets/ja/story/extra_task.ink`, `content/packs/office/targets/ja/story/feedback_junior.ink`, `content/packs/office/targets/ja/story/handover_notes.ink`, `content/packs/office/targets/ja/story/meeting_disagree.ink`, `content/packs/office/targets/ja/story/new_joiner.ink`, `content/packs/office/targets/ja/story/report_deadline.ink`, `content/packs/office/targets/ja/story/sick_day.ink`, `content/packs/office/targets/ja/story/standup_update.ink`, `content/packs/office/targets/ja/story/team_dinner.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -2893,6 +2982,19 @@ Stories: `content/packs/office/targets/ja/story/annual_leave.ink`, `content/pack
 | `explain.town_hall_questions` | At a town hall, say who you are (name or team) before your question, keep it short and polite, and thank the speaker. Senior leaders often prefer a direct, specific question to a long introduction. | Dalam majlis town hall, sebut siapa anda (nama atau pasukan) sebelum bertanya, ringkas dan sopan, dan ucap terima kasih kepada penceramah. Pemimpin kanan biasanya lebih suka soalan yang terus dan khusus berbanding pengenalan yang panjang. |
 | `explain.narrow_your_question` | "Tell us more" is hard to answer. Narrow it to one or two specific points (when? who?). If someone pushes you to be specific, it is not rude: it is a chance to ask a better question. | "Terangkan lagi" sukar dijawab. Kecilkan kepada satu atau dua perkara khusus (bila? siapa?). Jika seseorang minta anda lebih khusus, itu bukan biadab: itu peluang untuk tanya soalan yang lebih baik. |
 | `game.town_hall_email.hint` | Thank (お答えいただき), recap, the date, close. | Terima kasih (お答えいただき), rumusan, tarikh, penutup. |
+| `vocab.最優先.meaning` | Top priority. | Keutamaan tertinggi. |
+| `vocab.相談.meaning` | Consultation; asking for advice (相談する = to ask, consult). | Rundingan; minta nasihat. |
+| `episode.handover_notes.title` | The handover | Serah tugas |
+| `episode.handover_notes.blurb` | Cover for a colleague on leave. Check the one priority, find out who to ask, then handle a client's surprise request without promising what you don't know. | Ganti rakan sekerja yang bercuti. Semak satu perkara paling penting, tanya siapa yang boleh dirujuk, kemudian layan permintaan mengejut pelanggan tanpa berjanji tentang perkara yang anda tidak tahu. |
+| `scene.hn1_the_list.title` | The list | Senarai |
+| `scene.hn2_the_call.title` | The call | Panggilan |
+| `note.invoice_due` | Invoice deadline | Deadline invois |
+| `note.invoice_due.why` | The one thing that cannot wait. | Satu perkara yang tidak boleh tunggu. |
+| `note.backup` | Who to ask | Siapa nak tanya |
+| `note.backup.why` | Who can help while your colleague is away. | Siapa boleh bantu semasa rakan anda tiada. |
+| `explain.handover_questions` | Before a colleague goes on leave, check two things: the one priority (with its deadline), and who to ask if something comes up. Saying the date back shows you have understood. | Sebelum rakan sekerja bercuti, semak dua perkara: satu keutamaan (dengan deadlinenya), dan siapa yang boleh ditanya jika ada masalah. Mengulang tarikh itu menunjukkan anda faham. |
+| `explain.dont_promise_unknown` | If a client asks about something you cannot confirm, do not say yes or no. Say you will check, with whom, and when you will call back. "I don't know" on its own sounds unhelpful. | Jika pelanggan bertanya tentang sesuatu yang anda tidak boleh sahkan, jangan kata ya atau tidak. Katakan anda akan semak, dengan siapa, dan bila anda akan telefon semula. "Saya tak tahu" sahaja kedengaran tidak membantu. |
+| `game.handover_daniel_front.hint` | Client + の + noun を + 確認して + もらえますか。 (can you check ...?) | Pelanggan + の + kata nama を + 確認して + もらえますか。 (boleh semak ...?) |
 
 Model sentences by band (Japanese):
 
@@ -2930,10 +3032,13 @@ Model sentences by band (Japanese):
 | `ask_chair` | おはようございます。在宅勤務について、質問があります。 | おはようございます。マーケティング部の者です。リモートワークの制度について伺ってもよろしいですか。 | おはようございます。マーケティング部の者です。新しいリモートワーク制度について、もう少し詳しくお聞かせいただけますか。 | アズーラ会長、ご説明ありがとうございました。マーケティング部の者でございます。リモートワーク制度につきまして、もう少し詳しくお伺いできればと存じます。 |
 | `narrow_question` | いつ始まりますか。全部のチームですか。 | すみません。いつから始まるのか、全部のチームが対象なのかを知りたいです。 | 失礼しました。具体的には、いつから始まるのか、そして全部署が対象なのか一部なのか、という点です。 | ごもっともです。では二点に絞らせていただきます。開始時期と、全社一律での導入か一部の部署のみか、という点でございます。 |
 | `sum_up_chair` | はい、ありがとうございます。1月1日から経理部と情報システム部で、ほかのチームは6月からですね。 | はい、ありがとうございます。1月1日に経理部と情報システム部から始まって、うまくいけば6月にほかの部署も、ということですね。 | はい、よくわかりました。確認させてください。1月1日から経理部と情報システム部で試行し、結果がよければ6月からほかの部署にも導入される、ということですね。 | ありがとうございます。要約いたしますと、1月1日より経理部と情報システム部で試行し、成果が確認できれば6月に全社展開される、という理解でよろしいでしょうか。 |
+| `confirm_priority` | わかりました。請求書が先ですね。木曜日までですね。 | わかりました。請求書がいちばん大事なんですね。木曜日までに送ればいいですか。 | 了解です。田中商事さんの請求書が最優先で、木曜日までに送る、ということですね。 | 念のため確認させてください。田中商事様の請求書を最優先とし、木曜日までに送付、そのほかは小川さんが戻られてからで差し支えないでしょうか。 |
+| `ask_backup` | 問題があったら、だれに聞けばいいですか。 | 請求書のことで問題があったら、だれに聞いたらいいですか。 | お休みのあいだに請求書のことで何かあったら、どなたに相談すればいいでしょうか。 | ご不在のあいだに請求書の件で何か起きた場合、どなたにご相談するのがよろしいでしょうか。 |
+| `promise_callback` | すみません、わかりません。中村さんに聞いて、電話します。 | 割引のことは、ちょっとわからないんです。中村さんに確認して、今日中にお電話します。 | 申し訳ないのですが、割引についてはメモがないんです。経理の中村に確認して、3時までに折り返しお電話します。 | ご連絡ありがとうございます。あいにく小川のメモに割引の記載がございませんので、経理の中村に確認のうえ、請求書の送付前、3時までに折り返しお電話いたします。 |
 
 ## ja: social
 
-Stories: `content/packs/social/targets/ja/story/azula_group_project.ink`, `content/packs/social/targets/ja/story/azula_interview.ink`, `content/packs/social/targets/ja/story/azula_restaurant.ink`, `content/packs/social/targets/ja/story/azula_speech.ink`, `content/packs/social/targets/ja/story/borrowed_money.ink`, `content/packs/social/targets/ja/story/family_dinner.ink`, `content/packs/social/targets/ja/story/jinx_bike_shop.ink`, `content/packs/social/targets/ja/story/jinx_board_game.ink`, `content/packs/social/targets/ja/story/jinx_demo_day.ink`, `content/packs/social/targets/ja/story/jinx_fireworks.ink`, `content/packs/social/targets/ja/story/jinx_library.ink`, `content/packs/social/targets/ja/story/miku_encore.ink`, `content/packs/social/targets/ja/story/miku_karaoke.ink`, `content/packs/social/targets/ja/story/miku_market.ink`, `content/packs/social/targets/ja/story/miku_sore_throat.ink`, `content/packs/social/targets/ja/story/monday_catchup.ink`, `content/packs/social/targets/ja/story/trio_movie_night.ink`, `content/packs/social/targets/ja/story/trio_road_trip.ink`, `content/packs/social/targets/ja/story/trio_surprise_party.ink`, `content/packs/social/targets/ja/story/wedding_invite.ink`, `content/packs/social/targets/ja/story/weekend_plans.ink`
+Stories: `content/packs/social/targets/ja/story/azula_group_project.ink`, `content/packs/social/targets/ja/story/azula_interview.ink`, `content/packs/social/targets/ja/story/azula_restaurant.ink`, `content/packs/social/targets/ja/story/azula_speech.ink`, `content/packs/social/targets/ja/story/borrowed_money.ink`, `content/packs/social/targets/ja/story/family_dinner.ink`, `content/packs/social/targets/ja/story/jinx_bike_shop.ink`, `content/packs/social/targets/ja/story/jinx_board_game.ink`, `content/packs/social/targets/ja/story/jinx_demo_day.ink`, `content/packs/social/targets/ja/story/jinx_fireworks.ink`, `content/packs/social/targets/ja/story/jinx_late_parts.ink`, `content/packs/social/targets/ja/story/jinx_library.ink`, `content/packs/social/targets/ja/story/miku_encore.ink`, `content/packs/social/targets/ja/story/miku_karaoke.ink`, `content/packs/social/targets/ja/story/miku_market.ink`, `content/packs/social/targets/ja/story/miku_sore_throat.ink`, `content/packs/social/targets/ja/story/monday_catchup.ink`, `content/packs/social/targets/ja/story/trio_movie_night.ink`, `content/packs/social/targets/ja/story/trio_road_trip.ink`, `content/packs/social/targets/ja/story/trio_surprise_party.ink`, `content/packs/social/targets/ja/story/wedding_invite.ink`, `content/packs/social/targets/ja/story/weekend_plans.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -3245,6 +3350,21 @@ Stories: `content/packs/social/targets/ja/story/azula_group_project.ink`, `conte
 | `note.battery.why` | Jinx asked you to tell visitors this. Someone will ask. | Jinx minta anda beritahu pengunjung. Seseorang akan tanya. |
 | `explain.explain_simply` | To explain something new: one line on what it does and who it helps, then one fact for each worry. "Trust me" or "ask her" gives the listener nothing. Short, concrete answers sound confident. | Untuk terangkan sesuatu yang baharu: satu ayat tentang apa ia buat dan siapa yang dibantu, kemudian satu fakta untuk setiap kerisauan. "Percayalah" atau "tanya dia" tidak beri apa-apa. Jawapan pendek dan konkrit kedengaran yakin. |
 | `game.investor_news_front.hint` | Person + が + 話したい + って！ (... says they want to talk!) | Orang + が + 話したい + って！ (... kata nak bercakap!) |
+| `vocab.取引先.meaning` | A business partner; a client or supplier. | Rakan niaga; pembekal atau pelanggan. |
+| `vocab.納品.meaning` | Delivery (of ordered goods) (納品日 = delivery date). | Penghantaran barang (納品日 = tarikh penghantaran). |
+| `vocab.具体的.meaning` | Specific; concrete. | Khusus; spesifik. |
+| `vocab.余裕.meaning` | Time or room to spare. | Ruang; masa terluang. |
+| `episode.jinx_late_parts.title` | The late parts | Alat ganti yang lewat |
+| `episode.jinx_late_parts.blurb` | Jinx's motors are late, and she is busy welding. Chase the supplier politely, pin down a real date, then give her the short version. | Motor Jinx lewat, dan dia sibuk mengimpal. Hubungi pembekal dengan sopan, dapatkan tarikh yang tepat, kemudian beri dia versi pendek. |
+| `scene.lp1_the_call.title` | The call | Panggilan |
+| `scene.lp2_the_report.title` | The report | Laporan |
+| `note.order_no` | Order number | Nombor pesanan |
+| `note.order_no.why` | The supplier needs it to find your order. | Pembekal perlukannya untuk cari pesanan anda. |
+| `note.new_date` | Delivery date | Tarikh penghantaran |
+| `note.new_date.why` | Jinx will ask. A real day, not "next week". | Jinx akan tanya. Hari yang sebenar, bukan "minggu depan". |
+| `explain.chase_politely` | When chasing a late order, give the order number first, say when it was due, then ask them to check. Suppliers deal with many customers: details get you help faster. | Bila bertanya tentang pesanan yang lewat, beri nombor pesanan dahulu, sebut bila ia sepatutnya sampai, kemudian minta mereka semak. Pembekal ada ramai pelanggan: butiran membantu anda dapat bantuan lebih cepat. |
+| `explain.firm_date` | "Maybe next week" is not a date. Ask politely for a specific day, and say why you need it (a deadline). A reason makes people try harder to give a real answer. | "Mungkin minggu depan" bukan tarikh. Minta satu hari yang khusus dengan sopan, dan beri sebab anda perlukannya (deadline). Sebab membuatkan orang berusaha memberi jawapan yang sebenar. |
+| `game.jinx_tracking_front.hint` | Time + noun + を + 送って + ください。 (please send ...) | Masa + kata nama + を + 送って + ください。 (tolong hantar ...) |
 
 Model sentences by band (Japanese):
 
@@ -3303,6 +3423,9 @@ Model sentences by band (Japanese):
 | `explain_gadget` | こんにちは！これはドローンです。小さい荷物を家に届けます。 | こんにちは！小さい荷物を、ベランダまで届けてくれるドローンです。 | こんにちは！小さな荷物用の配達ドローンです。ベランダに直接届けるので、宅配ボックスまで取りに行かなくていいんです。 | こんにちは。ひと言で申しますと、小さな荷物をベランダまで直接お届けする配達ドローンです。宅配ボックスまで下りる手間がなくなります。 |
 | `answer_safety` | いい質問ですね。建物の上だけを飛びます。人を見つけたら止まります。 | いい質問ですね。建物の上しか飛ばないし、下に人がいたら止まるんです。 | ごもっともな心配です。決まったルートで建物の上だけを飛んで、下に人を感知すると空中で止まります。 | ごもっともなご懸念です。建物の上空の決まったルートのみを飛行し、センサーが下に人を感知した場合は、その人が離れるまで空中で待機いたします。 |
 | `close_politely` | はい！ジンクスの名刺です。来てくれて、ありがとうございます！ | もちろんです！ジンクスの名刺をどうぞ。立ち寄っていただいて、ありがとうございます！ | ぜひ。こちらがジンクスの名刺です。開発したのは彼女なので、くわしいことは何でも聞いてください。お立ち寄りありがとうございました！ | もちろんでございます。こちらがジンクスの名刺です。開発の中心は彼女ですので、今後のご連絡は彼女にお願いできれば幸いです。本日はお立ち寄りいただき、ありがとうございました。 |
+| `chase_order` | もしもし。注文番号JX-42です。月曜日に来ませんでした。 | お世話になっています。注文番号JX-42の件でお電話しました。月曜日に届く予定でしたが、まだ来ていないんです。 | お世話になっております。注文番号JX-42の件なんですが、月曜日着の予定で、まだ届いていないんです。状況を確認してもらえますか。 | いつもお世話になっております。月曜日に納品予定だった注文番号JX-42の件で、確認させていただきたくお電話いたしました。まだこちらに届いておりませんので、ご確認いただけますでしょうか。 |
+| `pin_down_date` | 来週の何曜日ですか。 | 何日に届きますか。デモでモーターを使うんです。 | 具体的な日にちを教えてもらえますか。20日のデモの前に必要なんです。 | 事情は承知いたしました。恐れ入りますが、確実な納品日を教えていただけますでしょうか。20日のデモまでに、手元にそろえておく必要がございまして。 |
+| `brief_jinx` | モーターは17日の火曜日に来ます。午前中です。 | いいニュース！モーターは17日の火曜日、午前中に届くよ。追跡番号も送ってくれるって。 | 短く言うと、工場の出荷が遅れてたけど、モーターは17日の火曜日の午前中に届くって。デモの3日前だよ。 | 要するに、工場の都合で遅れてたけど、17日火曜の午前中で確約してもらった。デモまで3日、余裕があるってこと。 |
 
 ## ja: tutorial
 
@@ -3439,7 +3562,7 @@ Framework examples (in Malay):
 
 ## ms: daily-life
 
-Stories: `content/packs/daily-life/targets/ms/story/airport_checkin.ink`, `content/packs/daily-life/targets/ms/story/card_blocked.ink`, `content/packs/daily-life/targets/ms/story/food_allergy.ink`, `content/packs/daily-life/targets/ms/story/grab_pickup.ink`, `content/packs/daily-life/targets/ms/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ms/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ms/story/lost_wallet.ink`, `content/packs/daily-life/targets/ms/story/mamak_order.ink`, `content/packs/daily-life/targets/ms/story/missed_bus.ink`, `content/packs/daily-life/targets/ms/story/phone_plan.ink`, `content/packs/daily-life/targets/ms/story/post_parcel.ink`, `content/packs/daily-life/targets/ms/story/price_haggle.ink`, `content/packs/daily-life/targets/ms/story/return_item.ink`
+Stories: `content/packs/daily-life/targets/ms/story/airport_checkin.ink`, `content/packs/daily-life/targets/ms/story/card_blocked.ink`, `content/packs/daily-life/targets/ms/story/food_allergy.ink`, `content/packs/daily-life/targets/ms/story/grab_pickup.ink`, `content/packs/daily-life/targets/ms/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ms/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ms/story/lost_wallet.ink`, `content/packs/daily-life/targets/ms/story/mamak_order.ink`, `content/packs/daily-life/targets/ms/story/missed_bus.ink`, `content/packs/daily-life/targets/ms/story/phone_plan.ink`, `content/packs/daily-life/targets/ms/story/post_parcel.ink`, `content/packs/daily-life/targets/ms/story/price_haggle.ink`, `content/packs/daily-life/targets/ms/story/return_item.ink`, `content/packs/daily-life/targets/ms/story/wrong_order.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -3689,6 +3812,20 @@ Stories: `content/packs/daily-life/targets/ms/story/airport_checkin.ink`, `conte
 | `note.gate.why` | Where your flight boards, until something changes. | 搭乗するゲートです（変更がなければ）。 | The gate you board from (unless it changes). |
 | `explain.baggage_options` | Over the weight limit, you can usually pay, or move items into your hand luggage (which has its own limit). Proposing a solution with the numbers is faster and friendlier than arguing about the fee. | 重さを超えたときは、たいてい料金を払うか、手荷物に移すことができます（手荷物にも上限があります）。料金について言い争うより、数字をそえて解決策を提案するほうが早く、感じもいいです。 | When over the limit, you can usually pay or move things to your hand luggage (which also has a limit). Proposing a solution with numbers is faster and friendlier than arguing about the fee. |
 | `game.gate_thanks_front.hint` | Terima kasih + banyak, + saya + verb + sekarang! (thanks, I'll ... now) | Terima kasih + banyak, + saya + 動詞 + sekarang!（ありがとう、すぐ〜します） | Terima kasih + banyak, + saya + verb + sekarang! (thanks, I'll ... now) |
+| `vocab.pastikan.meaning` | To make sure. | 確かめる、必ず〜するようにする。 | To make sure. |
+| `vocab.tidak sengaja.meaning` | By accident; not on purpose. | うっかり、わざとではなく。 | By accident. |
+| `episode.wrong_order.title` | The wrong order | 注文ちがい | The wrong order |
+| `episode.wrong_order.blurb` | The wrong dish arrives, and you cannot eat spicy food. Point it out without blame, choose one clear fix, then sort out the bill. | ちがう料理が来ました。あなたは辛いものが食べられません。相手を責めずに伝えて、解決方法を一つ選び、最後にお会計も確認しましょう。 | The wrong dish came, and you cannot eat spicy food. Tell them without blaming, choose one solution, and finally check the bill. |
+| `scene.wo1_the_plate.title` | The plate | 料理 | The dish |
+| `scene.wo2_the_bill.title` | The bill | お会計 | The bill |
+| `note.my_order` | Your order | 注文したもの | What you ordered |
+| `note.my_order.why` | What you asked for. You need it when something goes wrong. | 頼んだものです。何かまちがいがあったときに必要です。 | What you ordered. You need it when there is a mistake. |
+| `note.kitchen_wait` | Waiting time | 待ち時間 | Waiting time |
+| `note.kitchen_wait.why` | How long a new dish will take. | 新しい料理ができるまでの時間です。 | The time until a new dish is ready. |
+| `explain.point_out_politely` | Point out a wrong order with a soft start (sorry, excuse me), then say what you ordered. Avoid "Wrong!": mistakes happen in a busy kitchen, and blame makes it awkward for everyone. | 注文ちがいは、「すみません」とやわらかく始めて、頼んだものを伝えましょう。「ちがう！」は避けます。混んでいる店ではまちがいも起きます。責めると、みんなが気まずくなります。 | For a wrong order, start softly with "excuse me" and say what you ordered. Avoid "Wrong!". In a busy shop mistakes happen; blaming makes everyone uncomfortable. |
+| `explain.two_fixes_choose_one` | When staff offer two options (eat this one, or wait for a new one), choose one clearly and add your one condition (not spicy). "Whatever" or "I don't know" leaves them stuck. | 店員が二つの方法（これを食べるか、新しいのを待つか）を出したら、どちらかをはっきり選び、条件を一つ（辛くしない）伝えましょう。「どっちでもいい」「わかりません」だと、店員が困ってしまいます。 | When staff offer two ways (eat this, or wait for a new one), choose one clearly and add one condition (not spicy). "Either is fine" or "I do not know" puts the staff in a difficult position. |
+| `explain.check_the_bill` | Check the bill before you pay. If something is wrong, say what you actually had: staff fix it faster when you are specific, and "sorry, just one thing" keeps it friendly. | 払う前に伝票を確認しましょう。まちがいがあったら、実際に食べたものを伝えます。具体的に言うと早く直してもらえますし、「すみません、一つだけ」と言うと感じよく伝わります。 | Check the bill before paying. If wrong, say what you actually ate. Being specific gets it fixed faster, and "excuse me, just one thing" sounds pleasant. |
+| `game.wrong_order_thanks_front.hint` | Terima kasih, + makanan + sangat + adjective! | Terima kasih, + makanan + sangat + 形容詞!（とても〜でした） | Thank you, + food + very + adjective! |
 
 Model sentences by band (Malay):
 
@@ -3732,6 +3869,9 @@ Model sentences by band (Malay):
 | `propose_move` | RM150? Mahal. Boleh saya keluarkan sikit barang? | Oh, maaf. Boleh saya pindah sikit barang ke beg tangan? | Ah, maaf. Boleh saya pindahkan beberapa buku ke beg tangan, bukan bayar caj? | Maaf, saya tersilap anggar. Bolehkah saya memindahkan beberapa buku ke bagasi kabin dan bukannya membayar caj lebihan? |
 | `check_weight` | Ia 4 kilo. Saya pindah 3 kilo buku. Jadi 7. Okey? | Sekarang 4 kilo. Kalau saya pindah 3 kilo buku, jadi 7. Okey tak? | Lebih kurang 4 kilo, jadi kalau saya pindahkan 3 kilo buku, kedua-dua beg tepat pada had. Boleh begitu? | Lebih kurang 4 kilo, jadi dengan memindahkan 3 kilo buku, kedua-dua beg tepat pada had. Adakah itu boleh diterima? |
 | `ask_gate` | Maaf. Penerbangan saya di Pintu 12. Sekarang di mana? | Maaf, penerbangan saya di Pintu 12, tapi pintu sudah tukar. Awak tahu pintu baharu? | Maaf mengganggu; penerbangan saya sepatutnya dari Pintu 12, tapi skrin kata sudah bertukar. Boleh beritahu ke mana ia dipindahkan? | Maaf menyusahkan: penerbangan saya dijadualkan menaiki pesawat di Pintu 12, tetapi pintunya telah bertukar. Adakah anda tahu ke mana ia dipindahkan? |
+| `point_out_mistake` | Maaf, saya pesan nasi goreng. | Maaf, saya rasa ini bukan pesanan saya. Saya pesan nasi goreng, tak pedas. | Maaf, saya rasa ada tersilap. Saya pesan nasi goreng kampung, tanpa cili. | Maaf mengganggu, tetapi saya rasa pesanan ini tersilap: saya memesan nasi goreng kampung, tanpa cili. Mungkin ini untuk meja lain? |
+| `pick_fix` | Saya tunggu. Tak pedas, ya. | Tak apa, saya boleh tunggu 15 minit. Tapi tak pedas, ya. | Tak apa, saya tunggu nasi goreng itu. Boleh pastikan tiada cili? Saya tak boleh makan pedas. | Tak mengapa, saya tidak kisah menunggu. Bolehkah tolong pastikan ia tanpa cili? Saya memang tidak tahan makanan pedas. |
+| `check_bill` | Maaf, bil ini ada dua hidangan. Saya makan satu saja. | Maaf, saya rasa bil ini ada mee goreng juga. Saya makan nasi goreng saja. | Maaf, saya rasa mee goreng tadi tersilap masuk dalam bil saya. Saya makan nasi goreng sahaja. | Maaf, satu perkara sahaja: nampaknya mee goreng tadi termasuk dalam bil saya secara tidak sengaja. Saya hanya makan nasi goreng. |
 
 ## ms: health
 
@@ -3889,7 +4029,7 @@ Model sentences by band (Malay):
 
 ## ms: home-condo
 
-Stories: `content/packs/home-condo/targets/ms/story/aircon_repair.ink`, `content/packs/home-condo/targets/ms/story/barking_dog.ink`, `content/packs/home-condo/targets/ms/story/blocked_car.ink`, `content/packs/home-condo/targets/ms/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ms/story/lift_chat.ink`, `content/packs/home-condo/targets/ms/story/moving_out.ink`, `content/packs/home-condo/targets/ms/story/new_neighbour.ink`, `content/packs/home-condo/targets/ms/story/noisy_renovation.ink`, `content/packs/home-condo/targets/ms/story/visitor_parking.ink`
+Stories: `content/packs/home-condo/targets/ms/story/aircon_repair.ink`, `content/packs/home-condo/targets/ms/story/barking_dog.ink`, `content/packs/home-condo/targets/ms/story/bbq_booking.ink`, `content/packs/home-condo/targets/ms/story/blocked_car.ink`, `content/packs/home-condo/targets/ms/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ms/story/lift_chat.ink`, `content/packs/home-condo/targets/ms/story/moving_out.ink`, `content/packs/home-condo/targets/ms/story/new_neighbour.ink`, `content/packs/home-condo/targets/ms/story/noisy_renovation.ink`, `content/packs/home-condo/targets/ms/story/visitor_parking.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -4051,6 +4191,19 @@ Stories: `content/packs/home-condo/targets/ms/story/aircon_repair.ink`, `content
 | `note.alone.why` | Why he barks: he is alone all day. | ほえる理由です。一日中ひとりなのです。 | The reason he barks: he is alone all day. |
 | `explain.complain_softly` | A neighbour complaint goes best when you name the effect on you ("I work from home") rather than blame ("your dog is annoying"), then listen. Neighbours often do not know there is a problem. | 近所への苦情は、相手を責める（「犬がうるさい」）より、自分への影響（「在宅で仕事をしていて」）を伝えるほうがうまくいきます。そのあと相手の話を聞きましょう。お隣さんは、問題に気づいていないことも多いです。 | A complaint to a neighbour goes better if you say the effect on you ("I work from home") rather than blaming ("the dog is noisy"), and then listen. Neighbours often have not noticed the problem. |
 | `game.dog_next_front.hint` | Jumpa + name + day + depan! (see ... next ...) | Jumpa + 名前 + 曜日 + depan!（また来週の〜に） | Jumpa + name + day + depan! (see ... next ...) |
+| `vocab.parti.meaning` | A party. | パーティー。 | Party. |
+| `vocab.majlis.meaning` | A function, event or gathering. | 集まり、式、会。 | Gathering; event. |
+| `vocab.selewat-lewatnya.meaning` | At the latest. | 遅くとも。 | At the latest. |
+| `vocab.kemas.meaning` | To tidy up (also: tidy, neat). | 片付ける（きちんとした）。 | To tidy up. |
+| `scene.bb1_the_booking.title` | The booking | 予約 | The booking |
+| `scene.bb2_the_deposit.title` | The deposit | 保証金 | The deposit |
+| `note.bbq_deposit` | Deposit | 保証金 | Deposit |
+| `note.bbq_deposit.why` | You get it back if you leave the place clean. | きれいにして返せば、もどってきます。 | It comes back if you return the place clean. |
+| `explain.facility_booking` | Offices need the same details for every booking: which facility, which day and time, how many people, and until when. Give them all at once and the form is done. | 施設の予約で聞かれることは、いつも同じです。どの施設を、何日の何時から、何人で、何時まで使うか。最初にまとめて伝えれば、申込書がすぐ書けます。 | For facility bookings, the questions are always the same: which facility, from what time on what day, how many people, until what time. Give them all at the start and the form is done quickly. |
+| `explain.refundable_deposit` | A refundable deposit is money you pay first and get back if you follow the rules (here: leave it clean). When you collect it, remind them what was agreed. | 返金される保証金は、先に払って、ルールを守れば（ここでは、きれいに片付ければ）もどってくるお金です。受け取るときは、約束したことを伝えましょう。 | A refundable deposit is money paid first that comes back if you follow the rules (here, clean up). When receiving it, mention what was agreed. |
+| `episode.bbq_booking.title` | Booking the BBQ pit | BBQエリアの予約 | Booking the BBQ area |
+| `episode.bbq_booking.blurb` | Book the condo BBQ pit for your birthday, with the details the office needs for its form. The day after, collect your deposit. | 誕生日に、マンションのBBQエリアを予約します。管理事務所の申込書に必要なことを伝えましょう。次の日は、保証金を返してもらいます。 | Book the condo BBQ area for your birthday. Tell them what the management office form needs. The next day, get your deposit back. |
+| `game.bbq_thanks_front.hint` | Terima kasih, + kami + akan + verb + lagi! (we will ... again) | Terima kasih, + kami + akan + 動詞 + lagi!（また〜します） | Terima kasih, + kami + akan + verb + lagi! (we will ... again) |
 
 Model sentences by band (Malay):
 
@@ -4082,10 +4235,13 @@ Model sentences by band (Malay):
 | `raise_dog` | Helo, Puan Lee. Maaf ganggu. Anjing puan selalu bising waktu siang. | Hai, Puan Lee. Maaf ganggu. Saya kerja dari rumah, dan anjing puan selalu bising waktu siang. | Hai, Puan Lee, maaf ganggu pada hari Sabtu. Saya bekerja dari rumah, dan saya perasan anjing puan banyak menyalak semasa puan keluar. | Selamat pagi, Puan Lee; maaf mengganggu pada hujung minggu. Saya bekerja dari rumah, dan mungkin puan tidak sedar, tetapi anjing puan agak kerap menyalak semasa puan tiada. |
 | `suggest_fix` | Saya faham. Dia sunyi. Mungkin ada orang bawa jalan waktu tengah hari? | Saya faham; dia sunyi. Boleh ada orang bawa dia jalan waktu tengah hari? | Masuk akal; mungkin dia cuma sunyi. Kalau ada pembawa anjing berjalan waktu tengah hari, boleh membantu? Saya pun boleh bawa dia sekali seminggu. | Itu sangat masuk akal; tentu dia kesunyian. Bagaimana jika seseorang membawanya berjalan pada waktu tengah hari? Saya sendiri sanggup melakukannya sekali seminggu, jika itu membantu. |
 | `report_back` | Dia sangat gembira! Dan senyap lepas jalan. Terima kasih. | Dia suka sangat! Dan petang tadi jauh lebih senyap, jadi terima kasih sebab tempah pembawa anjing. | Dia sangat seronok! Petang tadi jauh lebih senyap, jadi idea itu memang berkesan. Terima kasih sebab cepat bertindak. | Dia gembira sekali! Petang tadi ketara lebih senyap, jadi saya rasa pembawa anjing itu benar-benar membawa perubahan. Terima kasih kerana bertindak begitu pantas. |
+| `book_facility` | Saya nak tempah tempat BBQ. Sabtu malam. | Selamat pagi. Boleh saya tempah tempat BBQ untuk Sabtu petang? | Selamat pagi. Saya ingin menempah tempat BBQ untuk Sabtu petang ini, kalau masih kosong. | Selamat pagi! Saya ingin bertanya sama ada tempat BBQ masih kosong pada Sabtu petang ini. Saya bercadang menempahnya untuk majlis hari jadi yang kecil. |
+| `give_details` | 15 orang. Dari pukul 6 sampai 10 malam. | Lebih kurang 15 orang, dari pukul 6 petang sampai 10 malam. | Kami lebih kurang 15 orang, dari pukul 6 hingga 10, bila waktu senyap bermula. | Kami sekitar 15 orang, dari pukul 6 petang hingga selewat-lewatnya pukul 10, jadi kami akan selesai sebelum waktu senyap. |
+| `ask_refund` | Hai. Boleh saya ambil deposit saya? Kami sudah kemas. | Hai, saya nak ambil deposit RM100 saya. Kami sudah kemas tempat BBQ semalam. | Hai, saya datang untuk deposit RM100 saya. Kami sudah mengemas kawasan BBQ semalam, dan saya ada gambar kalau perlu. | Selamat pagi! Saya datang untuk menuntut deposit RM100. Kami telah mengemas kawasan BBQ sebelum pukul 10, dan saya ada mengambil beberapa gambar sebagai bukti. |
 
 ## ms: office
 
-Stories: `content/packs/office/targets/ms/story/annual_leave.ink`, `content/packs/office/targets/ms/story/azula_town_hall.ink`, `content/packs/office/targets/ms/story/chatty_colleague.ink`, `content/packs/office/targets/ms/story/extra_task.ink`, `content/packs/office/targets/ms/story/feedback_junior.ink`, `content/packs/office/targets/ms/story/meeting_disagree.ink`, `content/packs/office/targets/ms/story/new_joiner.ink`, `content/packs/office/targets/ms/story/report_deadline.ink`, `content/packs/office/targets/ms/story/sick_day.ink`, `content/packs/office/targets/ms/story/standup_update.ink`, `content/packs/office/targets/ms/story/team_dinner.ink`
+Stories: `content/packs/office/targets/ms/story/annual_leave.ink`, `content/packs/office/targets/ms/story/azula_town_hall.ink`, `content/packs/office/targets/ms/story/chatty_colleague.ink`, `content/packs/office/targets/ms/story/extra_task.ink`, `content/packs/office/targets/ms/story/feedback_junior.ink`, `content/packs/office/targets/ms/story/handover_notes.ink`, `content/packs/office/targets/ms/story/meeting_disagree.ink`, `content/packs/office/targets/ms/story/new_joiner.ink`, `content/packs/office/targets/ms/story/report_deadline.ink`, `content/packs/office/targets/ms/story/sick_day.ink`, `content/packs/office/targets/ms/story/standup_update.ink`, `content/packs/office/targets/ms/story/team_dinner.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -4284,6 +4440,21 @@ Stories: `content/packs/office/targets/ms/story/annual_leave.ink`, `content/pack
 | `explain.town_hall_questions` | At a town hall, say who you are (name or team) before your question, keep it short and polite, and thank the speaker. Senior leaders often prefer a direct, specific question to a long introduction. | 全社集会では、質問の前に所属や名前を名乗り、短くていねいに質問して、お礼を言いましょう。役員は、長い前置きより、率直で具体的な質問を好むことが多いです。 | At an all-company meeting, state your department or name before the question, ask briefly and politely, and say thank you. Executives often prefer a frank, specific question to a long preamble. |
 | `explain.narrow_your_question` | "Tell us more" is hard to answer. Narrow it to one or two specific points (when? who?). If someone pushes you to be specific, it is not rude: it is a chance to ask a better question. | 「詳しく教えてください」は答えにくい質問です。「いつ？」「だれが対象？」のように、一つか二つの具体的な点に絞りましょう。具体的にと言われるのは失礼なことではなく、よりよい質問をするチャンスです。 | "Please tell me in detail" is hard to answer. Narrow it to one or two specific points, like "when?" or "who is covered?". Being asked to be specific is not rude; it is a chance to ask a better question. |
 | `game.town_hall_email.hint` | Thank (terima kasih kerana menjawab), recap, the date, close. | お礼（terima kasih kerana menjawab）、まとめ、日付、結び。 | Thanks (thank you for answering), summary, date, closing. |
+| `vocab.ganti.meaning` | To replace; to stand in for someone. | 代わりをする、代わる。 | To stand in; to replace. |
+| `vocab.keutamaan.meaning` | Priority. | 優先、優先事項。 | Priority. |
+| `vocab.timbul.meaning` | (Of a problem) to come up, to arise. | （問題が）起きる、出てくる。 | (A problem) to arise. |
+| `vocab.hubungi semula.meaning` | To get back to someone; to call back. | 折り返し連絡する。 | To contact again; to call back. |
+| `episode.handover_notes.title` | The handover | 引き継ぎ | Handover |
+| `episode.handover_notes.blurb` | Cover for a colleague on leave. Check the one priority, find out who to ask, then handle a client's surprise request without promising what you don't know. | 休暇に入る同僚の仕事を引き継ぎます。いちばん大事なことを確認し、困ったときにだれに聞くかを聞いておきましょう。そのあと、お客様からの急なお願いに、知らないことは約束せずに対応します。 | You take over the work of a colleague going on leave. Confirm the most important thing and ask who to go to when in trouble. Then handle a sudden request from a client without promising what you do not know. |
+| `scene.hn1_the_list.title` | The list | メモ | The memo |
+| `scene.hn2_the_call.title` | The call | 電話 | The phone call |
+| `note.invoice_due` | Invoice deadline | 請求書の期限 | Invoice deadline |
+| `note.invoice_due.why` | The one thing that cannot wait. | これだけは待てない、という仕事です。 | The one job that cannot wait. |
+| `note.backup` | Who to ask | だれに聞くか | Who to ask |
+| `note.backup.why` | Who can help while your colleague is away. | 同僚がいないあいだに助けてくれる人です。 | The person who will help while your colleague is away. |
+| `explain.handover_questions` | Before a colleague goes on leave, check two things: the one priority (with its deadline), and who to ask if something comes up. Saying the date back shows you have understood. | 同僚が休暇に入る前に、二つ確認しましょう。いちばん大事な仕事（とその期限）と、何かあったときにだれに聞けばいいかです。日付をくり返して言うと、ちゃんとわかったことが伝わります。 | Before a colleague goes on leave, confirm two things: the most important job (and its deadline), and who to ask if something happens. Repeating the date shows you really understood. |
+| `explain.dont_promise_unknown` | If a client asks about something you cannot confirm, do not say yes or no. Say you will check, with whom, and when you will call back. "I don't know" on its own sounds unhelpful. | 確認できないことをお客様に聞かれたら、「はい」とも「いいえ」とも言わないでおきましょう。だれに確認して、いつ折り返すかを伝えます。「わかりません」だけだと、不親切に聞こえます。 | When a client asks something you cannot confirm, say neither "yes" nor "no". Say who you will check with and when you will call back. Only "I do not know" sounds unkind. |
+| `game.handover_daniel_front.hint` | Boleh + awak + semak + noun + client? (can you check ...?) | Boleh + awak + semak + 名詞 + 取引先?（〜を確認してもらえますか） | Boleh + awak + semak + noun + client? (can you check ...?) |
 
 Model sentences by band (Malay):
 
@@ -4321,10 +4492,13 @@ Model sentences by band (Malay):
 | `ask_chair` | Selamat pagi. Saya ada soalan tentang kerja dari rumah. | Selamat pagi, Puan Azula. Saya dari Pemasaran. Boleh saya tanya tentang polisi kerja jarak jauh? | Selamat pagi, Puan Azula. Saya dari bahagian Pemasaran. Bolehkah puan terangkan sedikit lagi tentang polisi kerja jarak jauh yang baharu? | Selamat pagi, Puan Azula, dan terima kasih atas taklimat tadi. Saya dari bahagian Pemasaran; saya ingin memohon penjelasan lanjut tentang polisi kerja jarak jauh. |
 | `narrow_question` | Bila ia mula, dan untuk semua pasukan ke? | Maaf. Soalan saya: bila ia mula, dan adakah untuk semua pasukan? | Baik. Secara khusus: bila ia bermula, dan adakah ia untuk semua pasukan atau sebahagian sahaja? | Wajar. Dua perkara, kalau begitu: bila ia berkuat kuasa, dan adakah ia akan dilaksanakan secara menyeluruh atau hanya untuk pasukan tertentu? |
 | `sum_up_chair` | Ya, terima kasih. Jadi, Kewangan dan IT dulu, dari 1 Januari, dan pasukan lain bulan Jun? | Ya, terima kasih. Jadi ia mula dengan Kewangan dan IT pada 1 Januari, dan kami yang lain ikut bulan Jun kalau semuanya baik? | Ya, terima kasih. Untuk mengesahkan: rintis bersama Kewangan dan IT mulai 1 Januari, dan pasukan lain mulai Jun jika rintis itu berjaya. | Ya, terima kasih. Kesimpulannya, Kewangan dan IT akan merintis dari 1 Januari, dan sekiranya berjaya, polisi ini akan dilaksanakan untuk semua pada bulan Jun. |
+| `confirm_priority` | Okey. Invois dulu. Sebelum hari Khamis. | Okey, jadi invois itu paling penting. Mesti hantar sebelum hari Khamis, kan? | Faham, jadi invois Tan & Co itu keutamaan, dan perlu dihantar sebelum hari Khamis. Betul? | Saya nak pastikan saya faham: invois Tan & Co menjadi keutamaan dan mesti dihantar sebelum hari Khamis, manakala yang lain boleh menunggu sehingga awak kembali? |
+| `ask_backup` | Kalau ada masalah, saya tanya siapa? | Kalau ada masalah dengan invois, saya boleh tanya siapa? | Kalau timbul masalah dengan invois semasa awak cuti, siapa yang patut saya rujuk? | Sekiranya timbul apa-apa masalah berkaitan invois semasa awak bercuti, siapakah orang yang paling sesuai untuk saya rujuk? |
+| `promise_callback` | Saya tak tahu tentang ini. Saya tanya Daniel dan telefon cik balik. | Saya tak pasti tentang diskaun itu. Saya semak dengan Daniel dan telefon cik balik hari ini. | Maaf, tiada nota tentang diskaun. Biar saya semak dengan Daniel di Kewangan, dan saya akan hubungi semula sebelum pukul 3. | Terima kasih kerana memaklumkan. Diskaun itu tiada dalam nota Farah, jadi izinkan saya menyemak dengan Daniel di Kewangan dan menghubungi cik semula sebelum pukul 3, sebelum invois dihantar. |
 
 ## ms: social
 
-Stories: `content/packs/social/targets/ms/story/azula_group_project.ink`, `content/packs/social/targets/ms/story/azula_interview.ink`, `content/packs/social/targets/ms/story/azula_restaurant.ink`, `content/packs/social/targets/ms/story/azula_speech.ink`, `content/packs/social/targets/ms/story/borrowed_money.ink`, `content/packs/social/targets/ms/story/family_dinner.ink`, `content/packs/social/targets/ms/story/jinx_bike_shop.ink`, `content/packs/social/targets/ms/story/jinx_board_game.ink`, `content/packs/social/targets/ms/story/jinx_demo_day.ink`, `content/packs/social/targets/ms/story/jinx_fireworks.ink`, `content/packs/social/targets/ms/story/jinx_library.ink`, `content/packs/social/targets/ms/story/miku_encore.ink`, `content/packs/social/targets/ms/story/miku_karaoke.ink`, `content/packs/social/targets/ms/story/miku_market.ink`, `content/packs/social/targets/ms/story/miku_sore_throat.ink`, `content/packs/social/targets/ms/story/monday_catchup.ink`, `content/packs/social/targets/ms/story/trio_movie_night.ink`, `content/packs/social/targets/ms/story/trio_road_trip.ink`, `content/packs/social/targets/ms/story/trio_surprise_party.ink`, `content/packs/social/targets/ms/story/wedding_invite.ink`, `content/packs/social/targets/ms/story/weekend_plans.ink`
+Stories: `content/packs/social/targets/ms/story/azula_group_project.ink`, `content/packs/social/targets/ms/story/azula_interview.ink`, `content/packs/social/targets/ms/story/azula_restaurant.ink`, `content/packs/social/targets/ms/story/azula_speech.ink`, `content/packs/social/targets/ms/story/borrowed_money.ink`, `content/packs/social/targets/ms/story/family_dinner.ink`, `content/packs/social/targets/ms/story/jinx_bike_shop.ink`, `content/packs/social/targets/ms/story/jinx_board_game.ink`, `content/packs/social/targets/ms/story/jinx_demo_day.ink`, `content/packs/social/targets/ms/story/jinx_fireworks.ink`, `content/packs/social/targets/ms/story/jinx_late_parts.ink`, `content/packs/social/targets/ms/story/jinx_library.ink`, `content/packs/social/targets/ms/story/miku_encore.ink`, `content/packs/social/targets/ms/story/miku_karaoke.ink`, `content/packs/social/targets/ms/story/miku_market.ink`, `content/packs/social/targets/ms/story/miku_sore_throat.ink`, `content/packs/social/targets/ms/story/monday_catchup.ink`, `content/packs/social/targets/ms/story/trio_movie_night.ink`, `content/packs/social/targets/ms/story/trio_road_trip.ink`, `content/packs/social/targets/ms/story/trio_surprise_party.ink`, `content/packs/social/targets/ms/story/wedding_invite.ink`, `content/packs/social/targets/ms/story/weekend_plans.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -4635,6 +4809,20 @@ Stories: `content/packs/social/targets/ms/story/azula_group_project.ink`, `conte
 | `note.battery.why` | Jinx asked you to tell visitors this. Someone will ask. | ジンクスに「言っといて」と頼まれたことです。だれかに聞かれます。 | Jinx asked you to tell people this. Someone will ask. |
 | `explain.explain_simply` | To explain something new: one line on what it does and who it helps, then one fact for each worry. "Trust me" or "ask her" gives the listener nothing. Short, concrete answers sound confident. | 新しいものを説明するときは、まず一言で「何をするもので、だれの役に立つか」。心配には、事実を一つずつ。「信じて」や「あの人に聞いて」では、相手は何もわかりません。短く具体的な答えは、自信があるように聞こえます。 | When explaining something new, first say in a word what it does and who it helps. For worries, one fact each. "Trust me" or "ask her" tells the listener nothing. Short, concrete answers sound confident. |
 | `game.investor_news_front.hint` | Jinx, + pelabur + nak + verb + awak! (an investor wants to ... you!) | Jinx, + pelabur + nak + 動詞 + awak!（投資家が〜したいって） | Jinx, + pelabur + nak + verb + awak! (an investor wants to ... you!) |
+| `vocab.pembekal.meaning` | Supplier. | 仕入れ先、取引先。 | Supplier. |
+| `vocab.bertanya lanjut.meaning` | To follow up; to ask further. | （さらに）問い合わせる。 | To ask further; to follow up. |
+| `vocab.ringkasnya.meaning` | In short; to sum up. | 要するに、手短に言うと。 | In short. |
+| `episode.jinx_late_parts.title` | The late parts | 届かない部品 | Parts that have not arrived |
+| `episode.jinx_late_parts.blurb` | Jinx's motors are late, and she is busy welding. Chase the supplier politely, pin down a real date, then give her the short version. | ジンクスのモーターが届きません。本人は溶接中。取引先にていねいに問い合わせて、はっきりした日にちを聞き、ジンクスに短く報告しましょう。 | Jinx's motors have not arrived. She is welding. Politely ask the supplier, get a clear date, and report briefly to Jinx. |
+| `scene.lp1_the_call.title` | The call | 電話 | The phone call |
+| `scene.lp2_the_report.title` | The report | 報告 | The report |
+| `note.order_no` | Order number | 注文番号 | Order number |
+| `note.order_no.why` | The supplier needs it to find your order. | 取引先が注文を探すのに必要です。 | The supplier needs it to find the order. |
+| `note.new_date` | Delivery date | 納品日 | Delivery date |
+| `note.new_date.why` | Jinx will ask. A real day, not "next week". | ジンクスに聞かれます。「来週」ではなく、本当の日にちです。 | Jinx will ask. A real date, not "next week". |
+| `explain.chase_politely` | When chasing a late order, give the order number first, say when it was due, then ask them to check. Suppliers deal with many customers: details get you help faster. | 遅れている注文を問い合わせるときは、まず注文番号を言い、いつ届く予定だったかを伝えてから、確認をお願いしましょう。取引先にはお客さんがたくさんいるので、くわしく伝えると早く対応してもらえます。 | When asking about a late order, first say the order number, say when it was due, then ask them to check. Suppliers have many customers; giving details gets a faster response. |
+| `explain.firm_date` | "Maybe next week" is not a date. Ask politely for a specific day, and say why you need it (a deadline). A reason makes people try harder to give a real answer. | 「来週には、たぶん」は日にちではありません。具体的な日にちをていねいに聞き、なぜ必要か（期限）を伝えましょう。理由があると、相手もちゃんと答えようとしてくれます。 | "Probably next week" is not a date. Politely ask for a specific date and say why you need it (the deadline). With a reason, the other person also tries to answer properly. |
+| `game.jinx_tracking_front.hint` | Tolong + hantar + noun + time. (please send ...) | Tolong + hantar + 名詞 + 時.（〜を送ってください） | Tolong + hantar + noun + time. (please send ...) |
 
 Model sentences by band (Malay):
 
@@ -4693,6 +4881,9 @@ Model sentences by band (Malay):
 | `explain_gadget` | Hai! Ini dron. Ia hantar barang kecil ke rumah. | Hai! Ini dron kecil yang hantar bungkusan ke balkoni awak. | Hai! Ini dron penghantaran untuk bungkusan kecil. Ia letak terus di balkoni, jadi awak tak perlu turun ke pondok pengawal. | Hai! Ringkasnya, ini dron penghantaran yang menghantar bungkusan kecil terus ke balkoni, jadi tidak perlu lagi turun ke pondok pengawal. |
 | `answer_safety` | Soalan bagus. Ia terbang atas bangunan saja. Ia stop kalau nampak orang. | Soalan bagus. Ia cuma terbang atas bangunan, dan ia stop kalau ada orang di bawah. | Kerisauan yang wajar. Ia cuma terbang ikut laluan tetap atas bangunan, dan ia berhenti di udara jika mengesan orang di bawah. | Kebimbangan yang wajar. Ia hanya mengikut laluan tetap di atas bangunan, dan jika penderianya mengesan sesiapa di bawah, ia akan berlegar sehingga orang itu beralih. |
 | `close_politely` | Ya! Ini kad Jinx. Terima kasih sebab datang! | Mestilah! Ini kad Jinx. Terima kasih banyak sebab singgah! | Tentu. Ini kad Jinx. Dia otak di sebalik semua ini, jadi dia boleh cerita semuanya. Terima kasih kerana singgah! | Sudah tentu; ini kad Jinx. Dialah otak di sebalik semua ini, jadi dia orang yang paling sesuai untuk dihubungi. Terima kasih banyak kerana singgah. |
+| `chase_order` | Helo. Pesanan kami JX-42 lewat. Patut sampai hari Isnin. | Selamat pagi. Saya call tentang pesanan JX-42. Patut sampai hari Isnin, tapi belum sampai lagi. | Selamat pagi. Saya menelefon tentang pesanan JX-42. Ia sepatutnya sampai hari Isnin, tetapi kami belum menerimanya. Boleh encik semak? | Selamat pagi. Saya ingin bertanya lanjut tentang pesanan JX-42, yang sepatutnya tiba pada hari Isnin. Kami masih belum menerimanya, jadi saya harap encik dapat menyemaknya. |
+| `pin_down_date` | Hari apa minggu depan? | Boleh encik bagi satu hari? Kami perlu motor itu untuk demo. | Boleh encik beri tarikh yang tepat? Kami perlukan motor itu sebelum demo pada 20 haribulan. | Saya faham. Namun, bolehkah encik memberikan tarikh yang muktamad? Kami perlu menerimanya sebelum demo pada 20 haribulan. |
+| `brief_jinx` | Motor sampai hari Selasa, 17hb. Sebelum tengah hari. | Berita baik: motor sampai hari Selasa 17hb, sebelum tengah hari. Dia akan hantar nombor penjejakan. | Versi pendek: barang dari kilang lambat, tapi motor akan tiba hari Selasa 17hb, sebelum tengah hari. Tiga hari sebelum demo. | Ringkasnya: kilang menyebabkan kelewatan, tetapi mereka sudah berjanji untuk Selasa 17hb, sebelum tengah hari, jadi kita ada ruang tiga hari sebelum demo. |
 
 ## ms: tutorial
 

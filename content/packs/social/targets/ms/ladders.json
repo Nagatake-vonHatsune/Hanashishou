@@ -1711,5 +1711,109 @@
         "affixed_verbs"
       ]
     }
+  },
+  "chase_order": {
+    "1": {
+      "text": "Helo. Pesanan kami JX-42 lewat. Patut sampai hari Isnin.",
+      "features": [
+        "basic_statement",
+        "deadline"
+      ]
+    },
+    "2": {
+      "text": "Selamat pagi. Saya call tentang pesanan JX-42. Patut sampai hari Isnin, tapi belum sampai lagi.",
+      "features": [
+        "polite_opener",
+        "precise_detail",
+        "contrast"
+      ]
+    },
+    "3": {
+      "text": "Selamat pagi. Saya menelefon tentang pesanan JX-42. Ia sepatutnya sampai hari Isnin, tetapi kami belum menerimanya. Boleh encik semak?",
+      "features": [
+        "polite_opener",
+        "precise_detail",
+        "possibility_question",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Selamat pagi. Saya ingin bertanya lanjut tentang pesanan JX-42, yang sepatutnya tiba pada hari Isnin. Kami masih belum menerimanya, jadi saya harap encik dapat menyemaknya.",
+      "features": [
+        "polite_opener",
+        "phrasal_verb",
+        "indirect_request",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "pin_down_date": {
+    "1": {
+      "text": "Hari apa minggu depan?",
+      "features": [
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Boleh encik bagi satu hari? Kami perlu motor itu untuk demo.",
+      "features": [
+        "possibility_question",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "Boleh encik beri tarikh yang tepat? Kami perlukan motor itu sebelum demo pada 20 haribulan.",
+      "features": [
+        "possibility_question",
+        "precise_detail",
+        "deadline",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Saya faham. Namun, bolehkah encik memberikan tarikh yang muktamad? Kami perlu menerimanya sebelum demo pada 20 haribulan.",
+      "features": [
+        "shows_empathy",
+        "softer_modal",
+        "natural_idiom",
+        "deadline",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "brief_jinx": {
+    "1": {
+      "text": "Motor sampai hari Selasa, 17hb. Sebelum tengah hari.",
+      "features": [
+        "basic_statement",
+        "specifies_time"
+      ]
+    },
+    "2": {
+      "text": "Berita baik: motor sampai hari Selasa 17hb, sebelum tengah hari. Dia akan hantar nombor penjejakan.",
+      "features": [
+        "positive_framing",
+        "specifies_time",
+        "adds_detail"
+      ]
+    },
+    "3": {
+      "text": "Versi pendek: barang dari kilang lambat, tapi motor akan tiba hari Selasa 17hb, sebelum tengah hari. Tiga hari sebelum demo.",
+      "features": [
+        "full_summary",
+        "contrast",
+        "impact_statement",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Ringkasnya: kilang menyebabkan kelewatan, tetapi mereka sudah berjanji untuk Selasa 17hb, sebelum tengah hari, jadi kita ada ruang tiga hari sebelum demo.",
+      "features": [
+        "natural_idiom",
+        "contrast",
+        "impact_statement",
+        "affixed_verbs"
+      ]
+    }
   }
 }

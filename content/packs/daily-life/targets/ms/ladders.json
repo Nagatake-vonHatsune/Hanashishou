@@ -1199,5 +1199,111 @@
         "affixed_verbs"
       ]
     }
+  },
+  "point_out_mistake": {
+    "1": {
+      "text": "Maaf, saya pesan nasi goreng.",
+      "features": [
+        "apology_opener",
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Maaf, saya rasa ini bukan pesanan saya. Saya pesan nasi goreng, tak pedas.",
+      "features": [
+        "apology_opener",
+        "hedge",
+        "precise_detail"
+      ]
+    },
+    "3": {
+      "text": "Maaf, saya rasa ada tersilap. Saya pesan nasi goreng kampung, tanpa cili.",
+      "features": [
+        "polite_opener",
+        "hedge",
+        "precise_noun",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Maaf mengganggu, tetapi saya rasa pesanan ini tersilap: saya memesan nasi goreng kampung, tanpa cili. Mungkin ini untuk meja lain?",
+      "features": [
+        "apology_opener",
+        "face_saving",
+        "offers_alternative",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "pick_fix": {
+    "1": {
+      "text": "Saya tunggu. Tak pedas, ya.",
+      "features": [
+        "basic_statement",
+        "basic_request"
+      ]
+    },
+    "2": {
+      "text": "Tak apa, saya boleh tunggu 15 minit. Tapi tak pedas, ya.",
+      "features": [
+        "reassurance",
+        "precise_detail",
+        "contrast"
+      ]
+    },
+    "3": {
+      "text": "Tak apa, saya tunggu nasi goreng itu. Boleh pastikan tiada cili? Saya tak boleh makan pedas.",
+      "features": [
+        "reassurance",
+        "possibility_question",
+        "gives_reason",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Tak mengapa, saya tidak kisah menunggu. Bolehkah tolong pastikan ia tanpa cili? Saya memang tidak tahan makanan pedas.",
+      "features": [
+        "reassurance",
+        "indirect_request",
+        "gives_reason",
+        "intensifier",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "check_bill": {
+    "1": {
+      "text": "Maaf, bil ini ada dua hidangan. Saya makan satu saja.",
+      "features": [
+        "apology_opener",
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Maaf, saya rasa bil ini ada mee goreng juga. Saya makan nasi goreng saja.",
+      "features": [
+        "polite_opener",
+        "hedge",
+        "contrast"
+      ]
+    },
+    "3": {
+      "text": "Maaf, saya rasa mee goreng tadi tersilap masuk dalam bil saya. Saya makan nasi goreng sahaja.",
+      "features": [
+        "apology_opener",
+        "hedge",
+        "precise_noun",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Maaf, satu perkara sahaja: nampaknya mee goreng tadi termasuk dalam bil saya secara tidak sengaja. Saya hanya makan nasi goreng.",
+      "features": [
+        "apology_opener",
+        "natural_idiom",
+        "hedge",
+        "affixed_verbs"
+      ]
+    }
   }
 }

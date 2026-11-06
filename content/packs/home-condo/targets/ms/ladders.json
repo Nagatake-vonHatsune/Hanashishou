@@ -832,5 +832,111 @@
         "affixed_verbs"
       ]
     }
+  },
+  "book_facility": {
+    "1": {
+      "text": "Saya nak tempah tempat BBQ. Sabtu malam.",
+      "features": [
+        "basic_request",
+        "specifies_time"
+      ]
+    },
+    "2": {
+      "text": "Selamat pagi. Boleh saya tempah tempat BBQ untuk Sabtu petang?",
+      "features": [
+        "polite_opener",
+        "possibility_question",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "Selamat pagi. Saya ingin menempah tempat BBQ untuk Sabtu petang ini, kalau masih kosong.",
+      "features": [
+        "polite_opener",
+        "softer_modal",
+        "condition_clause",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Selamat pagi! Saya ingin bertanya sama ada tempat BBQ masih kosong pada Sabtu petang ini. Saya bercadang menempahnya untuk majlis hari jadi yang kecil.",
+      "features": [
+        "polite_opener",
+        "indirect_request",
+        "purpose_clause",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "give_details": {
+    "1": {
+      "text": "15 orang. Dari pukul 6 sampai 10 malam.",
+      "features": [
+        "precise_detail",
+        "specifies_time"
+      ]
+    },
+    "2": {
+      "text": "Lebih kurang 15 orang, dari pukul 6 petang sampai 10 malam.",
+      "features": [
+        "hedge",
+        "precise_detail",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "Kami lebih kurang 15 orang, dari pukul 6 hingga 10, bila waktu senyap bermula.",
+      "features": [
+        "hedge",
+        "linked_clauses",
+        "considers_others",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Kami sekitar 15 orang, dari pukul 6 petang hingga selewat-lewatnya pukul 10, jadi kami akan selesai sebelum waktu senyap.",
+      "features": [
+        "hedge",
+        "natural_idiom",
+        "considers_others",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "ask_refund": {
+    "1": {
+      "text": "Hai. Boleh saya ambil deposit saya? Kami sudah kemas.",
+      "features": [
+        "basic_request",
+        "gives_reason"
+      ]
+    },
+    "2": {
+      "text": "Hai, saya nak ambil deposit RM100 saya. Kami sudah kemas tempat BBQ semalam.",
+      "features": [
+        "polite_opener",
+        "precise_detail",
+        "gives_reason"
+      ]
+    },
+    "3": {
+      "text": "Hai, saya datang untuk deposit RM100 saya. Kami sudah mengemas kawasan BBQ semalam, dan saya ada gambar kalau perlu.",
+      "features": [
+        "precise_detail",
+        "gives_reason",
+        "shows_proof",
+        "affixed_verbs"
+      ]
+    },
+    "4": {
+      "text": "Selamat pagi! Saya datang untuk menuntut deposit RM100. Kami telah mengemas kawasan BBQ sebelum pukul 10, dan saya ada mengambil beberapa gambar sebagai bukti.",
+      "features": [
+        "polite_opener",
+        "precise_detail",
+        "shows_proof",
+        "natural_idiom",
+        "affixed_verbs"
+      ]
+    }
   }
 }
