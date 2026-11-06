@@ -122,6 +122,10 @@ export function Vocabulary() {
         )}
       </section>
 
+      {profile.settings.targetLang === 'ms' && (
+        <a class="btn wide" href={href.katakata()} data-testid="vocab-katakata">🦌 {t('katakata.title')}</a>
+      )}
+
       <section class="card">
         <h2>{t('vocab.starter')}</h2>
         <p class="muted small">{t('vocab.starter.hint')}</p>

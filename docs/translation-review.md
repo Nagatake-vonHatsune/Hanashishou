@@ -736,6 +736,25 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `recap.title` | The story so far | これまでのあらすじ | The story so far | Cerita setakat ini |
 | `recap.scenes` | Earlier: {scenes} | 前の場面：{scenes} | Earlier scenes: {scenes} | Sebelum ini: {scenes} |
 | `recap.notes` | What you found out (also in your notepad 📝): | わかったこと（メモ帳📝にもあります）： | What you learned (also in the notepad 📝): | Apa yang anda tahu (juga dalam buku nota 📝): |
+| `katakata.title` | Bring words from Kata-Kata | Kata-Kata から単語を引き継ぐ | Take over words from Kata-Kata | Bawa kata dari Kata-Kata |
+| `katakata.intro` | Studied Malay words in Kata-Kata? Choose the word file you exported there (Kata-Kata → To Hanashishou). The words join your Malay deck here, with their review schedule. | Kata-Kata でマレー語の単語を勉強しましたか？Kata-Kata の「話匠へ」で書き出した単語ファイルを選んでください。単語が復習の予定ごと、ここのマレー語の単語帳に入ります。 | Did you study Malay words in Kata-Kata? Please choose the word file you exported with Kata-Kata's "To Hanashishou". The words go into the Malay word book here, review schedule and all. | Sudah belajar kata bahasa Melayu dalam Kata-Kata? Pilih fail kata yang anda eksport di sana (Kata-Kata → Ke Hanashishou). Kata itu akan masuk ke dek bahasa Melayu di sini bersama jadual ulang kajinya. |
+| `katakata.choose` | Choose the word file | 単語ファイルを選ぶ | Choose the word file | Pilih fail kata |
+| `katakata.private` | The file stays on this device. Nothing is uploaded. | ファイルはこの端末の中だけで読み込みます。どこにも送信されません。 | The file is read only inside this device. It is not sent anywhere. | Fail ini kekal dalam peranti ini. Tiada apa-apa dimuat naik. |
+| `katakata.preview` | {student}'s Kata-Kata words, exported {date} | {student} さんの Kata-Kata の単語（{date} 書き出し） | {student}'s Kata-Kata words (exported {date}) | Kata Kata-Kata milik {student}, dieksport {date} |
+| `katakata.add` | {n} words will join your Malay deck | マレー語の単語帳に {n} 語が入ります | {n} words will go into the Malay word book | {n} kata akan masuk ke dek bahasa Melayu anda |
+| `katakata.already` | {n} are already in your deck and stay as they are | {n} 語はすでに単語帳にあるので、そのままにします | {n} words are already in the word book, so they are left as they are | {n} kata sudah ada dalam dek anda dan dikekalkan |
+| `katakata.other` | {n} more are Kata-Kata words that Hanashishou doesn't quiz: keep reviewing them in Kata-Kata | ほかの {n} 語は話匠の単語帳にない Kata-Kata の単語です。Kata-Kata で復習を続けてください | The other {n} words are Kata-Kata words not in Hanashishou's word book. Please continue reviewing them in Kata-Kata | {n} kata lagi tiada dalam kuiz Hanashishou: teruskan mengulang kajinya dalam Kata-Kata |
+| `katakata.band` | Suggested Malay starting band: {band} | マレー語のおすすめ開始レベル：{band} | Recommended starting level for Malay: {band} | Tahap permulaan bahasa Melayu dicadangkan: {band} |
+| `katakata.switch` | The language you learn will switch to Malay. | 学ぶ言語をマレー語に切り替えます。 | The language you learn will be switched to Malay. | Bahasa yang anda pelajari akan ditukar kepada bahasa Melayu. |
+| `katakata.confirm` | Bring my words | 単語を引き継ぐ | Take over the words | Bawa kata saya |
+| `katakata.done` | {n} words added to your Malay deck. Selamat datang! | マレー語の単語帳に {n} 語を追加しました。Selamat datang! | Added {n} words to the Malay word book. Selamat datang (welcome)! | {n} kata ditambah ke dek bahasa Melayu anda. Selamat datang! |
+| `katakata.next.check` | Take the Malay Level Check | マレー語の Level Check を受ける | Take the Malay Level Check | Ambil Level Check bahasa Melayu |
+| `katakata.next.vocab` | Open my deck | 単語帳を開く | Open the word book | Buka dek saya |
+| `katakata.next.setup` | Continue setting up | 設定を続ける | Continue the setup | Teruskan persediaan |
+| `katakata.err.not-json` | That file couldn't be read. Choose the .json file from Kata-Kata. | このファイルは読み込めません。Kata-Kata の .json ファイルを選んでください。 | This file cannot be read. Please choose the .json file from Kata-Kata. | Fail itu tidak dapat dibaca. Pilih fail .json daripada Kata-Kata. |
+| `katakata.err.not-katakata` | That isn't a Kata-Kata word file. In Kata-Kata, use To Hanashishou → Export word file. | Kata-Kata の単語ファイルではありません。Kata-Kata の「話匠へ」→「単語ファイルを書き出す」を使ってください。 | This is not a Kata-Kata word file. Please use Kata-Kata's "To Hanashishou" → "Export word file". | Itu bukan fail kata Kata-Kata. Dalam Kata-Kata, gunakan Ke Hanashishou → Eksport fail kata. |
+| `katakata.err.too-new` | This file is from a newer Kata-Kata. Update Hanashishou, then try again. | 新しい Kata-Kata のファイルです。話匠を更新してから、もう一度お試しください。 | This is a file from a newer Kata-Kata. Please update Hanashishou and try again. | Fail ini daripada Kata-Kata yang lebih baharu. Kemas kini Hanashishou, kemudian cuba lagi. |
+| `katakata.link` | New to Malay? Start with the word trainer | マレー語が初めてなら、単語トレーナーから： | If Malay is new to you, start from the word trainer: | Baru belajar bahasa Melayu? Mula dengan jurulatih kata |
 
 ## shared
 

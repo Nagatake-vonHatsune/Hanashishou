@@ -210,6 +210,7 @@ function BackupSection() {
         </div>
       )}
       {msg && <p class={`small ${msg.ok ? 'good-text' : 'bad-text'}`} role="status">{msg.text}</p>}
+      <p class="small"><a href={href.katakata()} data-testid="settings-katakata">🦌 {t('katakata.title')}</a></p>
     </section>
   );
 }

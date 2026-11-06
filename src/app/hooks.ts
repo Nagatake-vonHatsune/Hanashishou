@@ -23,7 +23,8 @@ export type Route =
   | { name: 'progress'; report: boolean }
   | { name: 'phrases' }
   | { name: 'tutorial' }
-  | { name: 'warmup' };
+  | { name: 'warmup' }
+  | { name: 'katakata'; ui?: string };
 
 export function parseRoute(hash: string): Route {
   const [path, query = ''] = hash.replace(/^#\/?/, '').split('?');
@@ -62,6 +63,8 @@ export function parseRoute(hash: string): Route {
       return { name: 'games', game: parts[1] };
     case 'check':
       return { name: 'check', resultId: parts[1], from: q.get('from') ?? undefined };
+    case 'katakata':
+      return { name: 'katakata', ui: q.get('ui') ?? undefined };
   }
   return { name: 'home' };
 }
@@ -87,6 +90,7 @@ export const href = {
   phrases: () => '#/phrases',
   tutorial: () => '#/tutorial',
   warmup: () => '#/warmup',
+  katakata: () => '#/katakata',
   progress: (report = false) => `#/progress${report ? '/report' : ''}`,
   games: (game?: string) => `#/games${game ? `/${encodeURIComponent(game)}` : ''}`,
   check: (opts: { resultId?: string; from?: string } = {}) =>

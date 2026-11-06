@@ -17,6 +17,7 @@ import { Phrasebook } from '../screens/Phrasebook';
 import { TutorialIntro } from '../screens/TutorialIntro';
 import { WarmupGame } from '../screens/WarmupGame';
 import { Progress } from '../screens/Progress';
+import { FromKatakata } from '../screens/FromKatakata';
 import { loadIndex } from '../content/loader';
 import { loadStrings, setUiLang } from '../i18n';
 import { TEXT_SCALE } from './options';
@@ -71,7 +72,8 @@ export function App() {
   if (!ready || loadedTarget !== target) return <div class="screen center">{t('common.loading')}</div>;
 
   let screen;
-  if (!profile.settings.firstRunDone && route.name !== 'play') screen = <VoiceCheck onboarding />;
+  // Arriving from Kata-Kata skips ahead to the import, so onboarding then starts with Malay already set.
+  if (!profile.settings.firstRunDone && route.name !== 'play' && route.name !== 'katakata') screen = <VoiceCheck onboarding />;
   else
     switch (route.name) {
       case 'browse':
@@ -118,6 +120,9 @@ export function App() {
         break;
       case 'check':
         screen = <LevelCheck resultId={route.resultId} key={route.resultId ?? 'new'} />;
+        break;
+      case 'katakata':
+        screen = <FromKatakata ui={route.ui} />;
         break;
       default:
         screen = <Home />;
