@@ -13,6 +13,8 @@ import { Spoiler } from './Spoiler';
 import { BilingualText } from './BilingualText';
 import { Furi } from './Furigana';
 import { Guide, type GuideKind } from './Guide';
+import { ReplyPractice } from '../replies/ReplyPractice';
+import { replyQuestions } from '../replies/practice';
 
 export function InteractionBar(props: { interaction: I; player: Player; onFinish: () => void; onOptions: () => void }) {
   const { interaction, player } = props;
@@ -122,6 +124,7 @@ function Steps({ interaction, player, onFinish, onOptions }: { interaction: I; p
       return (
         <div class="scene-end">
           <ListenScene player={player} />
+          {player.weak.some((w) => w.better) && <WeakAgain key={player.scene.id} player={player} />}
           {interaction.last ? (
             <button type="button" class="btn primary wide" onClick={() => { stopAll(); onFinish(); }} data-testid="finish">
               🦁 {t('play.seeResults')}
@@ -179,6 +182,20 @@ function ListenScene({ player }: { player: Player }) {
       if (sayAll(lines, (i) => setAt(i), () => setAt(null))) setAt(0);
     }}>
       🎧 {t('listen.scene')}
+    </button>
+  );
+}
+
+/** Once more at the end of the scene: practise every reply that did not work. */
+function WeakAgain({ player }: { player: Player }) {
+  const [open, setOpen] = useState<boolean | 'done'>(false);
+  if (open === 'done') return null;
+  if (open) return <ReplyPractice weak={player.weak} onDone={() => setOpen('done')} />;
+  const { pack } = useContext(PlayContext);
+  const n = replyQuestions(player.weak, pack.ladders, getProfile().level.band, (id) => id ?? '').length;
+  return (
+    <button type="button" class="btn ghost wide" data-testid="weak-again" onClick={() => setOpen(true)}>
+      🔁 {t('reply.practiseAll', { n })}
     </button>
   );
 }

@@ -63,6 +63,21 @@ try {
     await page.evaluate((h) => (location.hash = h), `#/play/${packId}/${episodeId}`);
     let tileTry = 0;
     for (let i = 0; i < 400; i++) {
+      // weak-reply practice: open it once at the card and once at a scene end, answer, close
+      if (await page.getByTestId('reply-option').first().isVisible().catch(() => false)) {
+        await page.getByTestId('reply-option').first().click();
+        if (!taken.has('reply-q')) { taken.add('reply-q'); await shot('05b-weak-reply-practice'); }
+        await page.getByTestId('reply-next').click();
+        continue;
+      }
+      if (await tryClick('[data-testid=reply-close]')) { taken.add('reply-done'); continue; }
+      if (!taken.has('weak-card') && (await page.getByTestId('weak-practise').first().isVisible().catch(() => false))) {
+        taken.add('weak-card');
+        await shot('05a-weak-reply-card');
+        await page.getByTestId('weak-practise').first().click();
+        continue;
+      }
+      if (!taken.has('weak-again') && (await tryClick('[data-testid=weak-again]'))) { taken.add('weak-again'); continue; }
       if (await tryClick('[data-testid=continue]')) continue;
       if (await tryClick('[data-testid=quiz-end-finish]')) continue;
       if (await tryClick('[data-testid=rate]')) continue;
@@ -104,6 +119,12 @@ try {
       await page.waitForTimeout(100);
     }
     await page.getByTestId('evaluator').waitFor({ timeout: 5000 });
+    if (await page.getByTestId('step-down').isVisible().catch(() => false)) {
+      taken.add('step-down');
+      await shot('09b-step-down');
+      await page.getByTestId('step-down-no').click(); // keep Full so the rest of the run sees the same guide
+      if (await page.getByTestId('step-down').isVisible().catch(() => false)) throw new Error('step-down suggestion did not go away');
+    }
     const text = (await page.getByTestId('evaluator').innerText()).toLowerCase();
     for (const expected of ['this session', 'your overall level', "can't hear you", 'sentences at your level', 'next step']) {
       if (!text.includes(expected)) throw new Error(`${episodeId}: Evaluator is missing "${expected}"`);
@@ -200,6 +221,8 @@ try {
   const episodes = index.packs.flatMap((p) => p.chapters.flatMap((c) => c.episodes.map((e) => [p.id, e.id])));
   if (episodes.length < 3) throw new Error(`expected 3-4 sample episodes, found ${episodes.length}`);
   for (const [packId, episodeId] of episodes) await playEpisode(packId, episodeId);
+  for (const k of ['weak-card', 'reply-done', 'weak-again', 'step-down']) if (!taken.has(k)) throw new Error(`never saw: ${k}`);
+  console.log('  ✓ weak replies explained and practised (at the reply and at scene end); step-down suggestion offered once');
   await page.screenshot({ path: 'test-results/05-evaluator.png', fullPage: true });
   await checkCallback('social', 'monday_catchup', 'Bukit Gasing');
   await checkCallback('home-condo', 'lift_chat', 'hello again');

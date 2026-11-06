@@ -12,6 +12,7 @@ import { PlayContext } from './context';
 import { Spoiler } from './Spoiler';
 import { StarPhrase } from './StarPhrase';
 import { Furi } from './Furigana';
+import { WeakReplyCard } from '../replies/ReplyPractice';
 import { assistShows } from '../app/options';
 import type { Item } from '../app/player';
 import type { RecallCheck } from '../notepad';
@@ -103,6 +104,8 @@ export function ChatItem({ item, onNotepadCheck }: { item: Item; onNotepadCheck:
       );
     case 'ladder':
       return <LadderCard k={item.key} lvl={item.lvl} />;
+    case 'weak-reply':
+      return <WeakReplyCard reply={item.reply} />;
     case 'recall-result':
       return (
         <div class={`card recall-result ${item.correct ? 'good' : 'miss'}`}>

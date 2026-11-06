@@ -37,6 +37,7 @@ export interface Settings {
   contrast: 'normal' | 'high'; // high: black/white colours, solid borders, underlined links
   furigana: 'auto' | 'on' | 'off'; // Japanese readings over kanji; auto = at bands 1-2
   guidance?: 'full' | 'standard' | 'minimal'; // how much each step explains what to do (default full)
+  guidanceAsked?: boolean; // the one-time "shorter instructions?" suggestion has been answered
   tutorialSkipped?: boolean; // the student chose to skip the tutorial (it stays available from Home)
 }
 

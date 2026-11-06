@@ -30,7 +30,40 @@ export type Item =
   | { id: string; kind: 'level-up'; band: Band }
   | { id: string; kind: 'recap'; scenes: string[]; notes: NoteTag[] }
   | { id: string; kind: 'goal'; pattern?: string; framework?: string }
-  | { id: string; kind: 'buy-time'; good: boolean; why?: Record<string, string>; speaker?: string };
+  | { id: string; kind: 'buy-time'; good: boolean; why?: Record<string, string>; speaker?: string }
+  | { id: string; kind: 'weak-reply'; reply: WeakReply };
+
+/** A reply that did not do the job: blunt, or a dead end in a loop that made the other person ask again. */
+export interface WeakReply {
+  reason: 'loop' | 'blunt';
+  text: string; // what the student chose
+  better?: string; // a reply from the same moment that works, near the student's level
+  betterLvl?: Band;
+  others: string[]; // other weak options from the same moment
+  ladder?: string; // the ladder for this moment, when there is one
+  who?: string; // who the student was answering (speaker id)
+}
+
+/** Is this choice weak, given the other options at the same moment? Returns the explainer data, or undefined. */
+export function weakReply(choice: InkChoice, all: InkChoice[], inLoop: boolean, band: Band, who?: string): WeakReply | undefined {
+  const tone = choice.tags.get('tone');
+  const works = (c: InkChoice) => c.tags.has('ladder') && c.tags.get('tone') !== 'blunt';
+  if (works(choice)) return undefined;
+  const reason = tone === 'blunt' ? 'blunt' : inLoop && !choice.tags.has('ladder') ? 'loop' : undefined;
+  if (!reason) return undefined;
+  const good = all.filter(works);
+  const dist = (c: InkChoice) => Math.abs((c.tags.num('lvl') ?? band) - band);
+  const better = [...good].sort((a, b) => dist(a) - dist(b))[0];
+  return {
+    reason,
+    text: choice.text,
+    better: better?.text,
+    betterLvl: better?.tags.num('lvl') as Band | undefined,
+    others: all.filter((c) => c !== choice && !works(c)).map((c) => c.text),
+    ladder: better?.tags.get('ladder'),
+    who,
+  };
+}
 
 export interface Prediction {
   key: string;
@@ -64,6 +97,8 @@ export class Player {
   interaction: Interaction = { kind: 'continue', start: true };
   sceneIndex = 0;
   session: SessionRecord;
+  weak: WeakReply[] = []; // weak replies in this scene, offered again as practice at the scene end
+  private pendingWeak?: WeakReply; // shown after the other person's answer
 
   private runner: StoryRunner;
   private queue: InkLine[] = [];
@@ -128,6 +163,8 @@ export class Player {
     // "Feed up" (Hattie & Timperley, 2007): say what this scene practises before it starts.
     this.items = this.scene.pattern || this.scene.framework ? [{ id: uid(), kind: 'goal', pattern: this.scene.pattern, framework: this.scene.framework }] : [];
     this.prediction = undefined;
+    this.weak = [];
+    this.pendingWeak = undefined;
     this.lastTags = new TagSet();
     this.load(this.runner.step());
     this.interaction = { kind: 'continue', start: true };
@@ -174,6 +211,14 @@ export class Player {
     } else if (lvl) {
       this.signal({ kind: 'choice', value: Math.max(0, choiceValue(lvl, band) - (late ? Player.LATE_PENALTY : 0)), lvl, stretch });
       this.session.picks.push({ sceneId: this.scene.id, text: choice.text, ladder: choice.tags.get('ladder'), lvl, tone: choice.tags.get('tone'), stretch });
+    }
+    if (mode === 'normal') {
+      const last = [...this.items].reverse().find((i) => i.kind === 'line');
+      const weak = weakReply(choice, this.interaction.choices, this.lastTags.has('loop'), band, last?.kind === 'line' ? last.speaker : undefined);
+      if (weak) {
+        this.weak.push(weak);
+        this.pendingWeak = weak;
+      }
     }
 
     this.runner.choose(choice.index);
@@ -345,11 +390,19 @@ export class Player {
     if (this.queue.length) {
       this.interaction = { kind: 'continue', start: false };
     } else if (this.choices.length) {
+      this.flushWeak();
       const mode = this.lastTags.has('recall') ? 'recall' : this.lastTags.has('predict') ? 'predict' : 'normal';
       this.interaction = { kind: 'choices', mode, choices: this.choices, stretch: this.lastTags.has('stretch') };
     } else {
       this.endScene();
     }
+  }
+
+  /** Show the weak-reply card after the other person has answered (their answer shows why it was weak). */
+  private flushWeak() {
+    if (!this.pendingWeak) return;
+    this.items.push({ id: uid(), kind: 'weak-reply', reply: this.pendingWeak });
+    this.pendingWeak = undefined;
   }
 
   private reveal(line: InkLine) {
@@ -393,6 +446,8 @@ export class Player {
       }
     }
 
+    if (line.text) this.flushWeak();
+
     if (t.has('pattern')) {
       const prediction = this.prediction;
       if (prediction) this.signal({ kind: 'prediction', value: prediction.correct ? 1 : 0 });
@@ -423,6 +478,7 @@ export class Player {
         notes: this.notes,
       }));
     }
+    this.flushWeak();
     this.interaction = { kind: 'scene-end', last: this.isLastScene };
   }
 

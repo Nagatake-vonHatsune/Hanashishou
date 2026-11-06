@@ -572,3 +572,10 @@ ruby rt { font-size: 0.55em; font-weight: 400; color: var(--muted); } ruby { rub
 .quiz-all .option-meaning { margin-top: 6px; }
 .quiz-branch { border: 2px dashed var(--accent); border-radius: 14px; padding: 10px; display: flex; flex-direction: column; gap: 8px; }
 .quiz-end { display: flex; flex-direction: column; gap: 8px; }
+
+/* Weak reply: why it did not work, a reply that does, and the practice round */
+.weak-reply { border-left: 4px solid var(--miss); display: flex; flex-direction: column; gap: 6px; }
+.weak-reply summary { cursor: pointer; font-weight: 700; }
+.weak-reply p { margin: 4px 0; }
+.weak-better strong { display: block; }
+.reply-practice { display: flex; flex-direction: column; gap: 8px; margin-top: 6px; }

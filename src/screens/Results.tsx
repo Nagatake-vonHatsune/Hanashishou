@@ -10,7 +10,7 @@ import { say } from '../app/say';
 import { BilingualText } from '../nodes/BilingualText';
 import { Mascot } from '../mascot/Mascot';
 import type { LadderNeighbour } from '../evaluator';
-import { currentTarget } from '../store';
+import { currentTarget, update } from '../store';
 import { TUTORIAL_PACK } from '../random/pick';
 
 export function Results({ id }: { id: string }) {
@@ -69,6 +69,7 @@ export function Results({ id }: { id: string }) {
           </div>
         </header>
 
+        <StepDown />
         {result.packId === TUTORIAL_PACK && (
           <a class="btn primary wide" href={href.check({ from: 'tutorial' })} data-testid="tutorial-levelcheck">
             📏 {t('lc.tutorial.title')}
@@ -198,5 +199,25 @@ function Neighbour({ n, dir, label }: { n: LadderNeighbour; dir: 'below' | 'abov
         {dir === 'below' ? t('results.youAdded') : t('results.theyAdd')}: {n.features.map((f) => cl(`feature.${f}`)).join(' · ')}
       </div>
     </div>
+  );
+}
+
+/** After a few scenes on Full instructions, suggest Standard once. The student decides; Settings can change it back. */
+export const STEP_DOWN_AFTER = 5;
+function StepDown() {
+  const profile = useProfile();
+  const st = profile.settings;
+  const done = Object.values(profile.scenes).filter((s) => s?.completedAt).length;
+  if ((st.guidance ?? 'full') !== 'full' || st.guidanceAsked || done < STEP_DOWN_AFTER) return null;
+  const answer = (guidance: 'full' | 'standard') => update('settings', (s) => ({ ...s, guidance, guidanceAsked: true }));
+  return (
+    <section class="card step-down" data-testid="step-down">
+      <p><strong>{t('stepDown.title', { n: done })}</strong></p>
+      <p class="muted small">{t('stepDown.text')}</p>
+      <div class="row">
+        <button type="button" class="btn primary" data-testid="step-down-yes" onClick={() => answer('standard')}>{t('stepDown.yes')}</button>
+        <button type="button" class="btn" data-testid="step-down-no" onClick={() => answer('full')}>{t('stepDown.no')}</button>
+      </div>
+    </section>
   );
 }
