@@ -253,5 +253,30 @@
       "氷なし"
     ],
     "count": 3
+  },
+  "tapau_order": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "すみません、",
+        "role": "opener"
+      },
+      {
+        "text": "ギョーザを一つ、",
+        "role": "request"
+      },
+      {
+        "text": "持ち帰りでお願いします。",
+        "role": "detail"
+      },
+      {
+        "text": "ルームメイトの分なんです。",
+        "role": "reason"
+      }
+    ],
+    "distractors": [
+      "早くして。",
+      "持って帰る？"
+    ]
   }
 }

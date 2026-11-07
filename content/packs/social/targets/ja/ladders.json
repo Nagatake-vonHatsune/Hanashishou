@@ -1867,5 +1867,104 @@
         "humble_keigo"
       ]
     }
+  },
+  "join_in": {
+    "1": {
+      "text": "うん、行く！",
+      "features": [
+        "positive_agreement"
+      ]
+    },
+    "2": {
+      "text": "行く行く！おなかがすいた。",
+      "features": [
+        "positive_agreement",
+        "reason_phrase"
+      ]
+    },
+    "3": {
+      "text": "もちろん！あれだけ走ったら、ハンバーグ二つはいけそう。",
+      "features": [
+        "positive_agreement",
+        "reason_phrase",
+        "intensifier"
+      ]
+    },
+    "4": {
+      "text": "行かないわけないでしょ。二人にあれだけ走らされたんだから、何か食べないと帰れないよ。",
+      "features": [
+        "natural_idiom",
+        "reason_phrase",
+        "linked_clauses"
+      ]
+    }
+  },
+  "answer_askback": {
+    "1": {
+      "text": "いいよ！みんな優しい。健太は？忙しい？",
+      "features": [
+        "basic_statement",
+        "asks_back"
+      ]
+    },
+    "2": {
+      "text": "けっこういいよ！チームの人がすごく優しいんだ。健太は？まだ新しいプロジェクトで忙しい？",
+      "features": [
+        "adds_detail",
+        "asks_back"
+      ]
+    },
+    "3": {
+      "text": "悪くないよ。チームはいいんだけど、締め切りがきつくて。健太のほうは？あの大きいプロジェクト、もう始まった？",
+      "features": [
+        "adds_detail",
+        "contrast",
+        "asks_back"
+      ]
+    },
+    "4": {
+      "text": "おかげさまで、なんとかやってるよ。チームは最高、締め切りはちょっと怖いけどね。それより、健太のプロジェクト、結局リリースできたの？",
+      "features": [
+        "natural_idiom",
+        "contrast",
+        "asks_back",
+        "linked_clauses"
+      ]
+    }
+  },
+  "accept_treat": {
+    "1": {
+      "text": "ありがとう、健太！次は私が払うね。",
+      "features": [
+        "appreciation_verb",
+        "offers_own_action"
+      ]
+    },
+    "2": {
+      "text": "ごちそうさま！ボーナスおめでとう。次はおごらせてね。",
+      "features": [
+        "appreciation_verb",
+        "positive_framing",
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "本当にいいの？じゃあ、お言葉に甘えて。ごちそうさま！次は絶対おごるからね。",
+      "features": [
+        "appreciation_verb",
+        "positive_framing",
+        "intensifier",
+        "offers_own_action"
+      ]
+    },
+    "4": {
+      "text": "ボーナスにそこまで言われたら断れないね。じゃあ、お言葉に甘えて、ごちそうさまです。次は私の番だから、それは譲らないよ。",
+      "features": [
+        "natural_idiom",
+        "appreciation_verb",
+        "face_saving",
+        "offers_own_action"
+      ]
+    }
   }
 }

@@ -253,5 +253,30 @@
       "hold the ice"
     ],
     "count": 3
+  },
+  "tapau_order": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Excuse me, boss,",
+        "role": "opener"
+      },
+      {
+        "text": "one roti telur,",
+        "role": "request"
+      },
+      {
+        "text": "takeaway, please.",
+        "role": "detail"
+      },
+      {
+        "text": "It's for my housemate.",
+        "role": "reason"
+      }
+    ],
+    "distractors": [
+      "Give me fast.",
+      "Tapau or not?"
+    ]
   }
 }

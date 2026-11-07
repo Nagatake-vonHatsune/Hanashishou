@@ -1916,5 +1916,109 @@
         "affixed_verbs"
       ]
     }
+  },
+  "join_in": {
+    "1": {
+      "text": "Ya, saya ikut!",
+      "features": [
+        "positive_agreement"
+      ]
+    },
+    "2": {
+      "text": "Boleh, saya ikut! Saya lapar gila.",
+      "features": [
+        "positive_agreement",
+        "reason_phrase"
+      ]
+    },
+    "3": {
+      "text": "Mestilah! Lepas main tadi, rasanya saya boleh makan tiga keping roti canai.",
+      "features": [
+        "positive_agreement",
+        "reason_phrase",
+        "intensifier"
+      ]
+    },
+    "4": {
+      "text": "Takkan saya nak lepaskan peluang! Selepas penat dikejar kamu berdua satu padang, saya memang perlukan teh tarik.",
+      "features": [
+        "natural_idiom",
+        "reason_phrase",
+        "linked_clauses",
+        "passive_di",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "answer_askback": {
+    "1": {
+      "text": "Bagus! Orang di sana baik. Awak pula? Sibuk?",
+      "features": [
+        "basic_statement",
+        "asks_back"
+      ]
+    },
+    "2": {
+      "text": "Boleh tahan! Pasukan saya memang baik. Awak pula? Masih sibuk dengan projek baru?",
+      "features": [
+        "adds_detail",
+        "asks_back"
+      ]
+    },
+    "3": {
+      "text": "Boleh tahan. Pasukan saya hebat, cuma deadline agak ketat. Awak pula? Projek besar tu dah jalan?",
+      "features": [
+        "adds_detail",
+        "contrast",
+        "asks_back"
+      ]
+    },
+    "4": {
+      "text": "Boleh tahan, kata orang! Pasukan hebat, deadline pula menakutkan sikit. Tapi cukuplah pasal saya: projek awak akhirnya dilancarkan tak?",
+      "features": [
+        "natural_idiom",
+        "contrast",
+        "asks_back",
+        "linked_clauses",
+        "passive_di",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "accept_treat": {
+    "1": {
+      "text": "Terima kasih, Arif! Lain kali saya bayar.",
+      "features": [
+        "appreciation_verb",
+        "offers_own_action"
+      ]
+    },
+    "2": {
+      "text": "Terima kasih banyak! Tahniah dapat bonus. Lain kali saya belanja pula.",
+      "features": [
+        "appreciation_verb",
+        "positive_framing",
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "Baiknya awak, terima kasih! Tahniah atas bonus tu. Lain kali memang saya belanja.",
+      "features": [
+        "appreciation_verb",
+        "positive_framing",
+        "intensifier",
+        "offers_own_action"
+      ]
+    },
+    "4": {
+      "text": "Kalau bonus dah bercakap, saya tak berani membantah! Terima kasih, Arif, murah hati betul. Lain kali giliran saya pula, jangan bantah.",
+      "features": [
+        "natural_idiom",
+        "appreciation_verb",
+        "face_saving",
+        "offers_own_action",
+        "affixed_verbs"
+      ]
+    }
   }
 }

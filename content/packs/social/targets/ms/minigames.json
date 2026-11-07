@@ -253,5 +253,30 @@
       "gula perang"
     ],
     "count": 3
+  },
+  "tapau_order": {
+    "type": "phrase_fit",
+    "chunks": [
+      {
+        "text": "Bos,",
+        "role": "opener"
+      },
+      {
+        "text": "roti telur satu,",
+        "role": "request"
+      },
+      {
+        "text": "tapau, ya.",
+        "role": "detail"
+      },
+      {
+        "text": "Untuk kawan serumah saya.",
+        "role": "reason"
+      }
+    ],
+    "distractors": [
+      "Cepat sikit!",
+      "Bungkus ke tak?"
+    ]
   }
 }

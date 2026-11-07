@@ -1821,5 +1821,104 @@
         "reassurance"
       ]
     }
+  },
+  "join_in": {
+    "1": {
+      "text": "Yes, I'm coming!",
+      "features": [
+        "positive_agreement"
+      ]
+    },
+    "2": {
+      "text": "Sure, count me in! I'm starving.",
+      "features": [
+        "positive_agreement",
+        "reason_phrase"
+      ]
+    },
+    "3": {
+      "text": "Count me in! After that game, I could eat three roti canai.",
+      "features": [
+        "positive_agreement",
+        "reason_phrase",
+        "intensifier"
+      ]
+    },
+    "4": {
+      "text": "Wouldn't miss it. After the way you two ran me around that pitch, the least you can do is let me refuel.",
+      "features": [
+        "natural_idiom",
+        "reason_phrase",
+        "linked_clauses"
+      ]
+    }
+  },
+  "answer_askback": {
+    "1": {
+      "text": "It's good! The people are nice. And you? Busy?",
+      "features": [
+        "basic_statement",
+        "asks_back"
+      ]
+    },
+    "2": {
+      "text": "Pretty good! My team is really friendly. How about you? Still busy with the new project?",
+      "features": [
+        "adds_detail",
+        "asks_back"
+      ]
+    },
+    "3": {
+      "text": "Not bad at all. My team's great, though the deadlines are tight. What about you? Did that big project go live?",
+      "features": [
+        "adds_detail",
+        "contrast",
+        "asks_back"
+      ]
+    },
+    "4": {
+      "text": "Boleh tahan, as you'd say! Great team, slightly terrifying deadlines. Anyway, enough about me: did your project launch in the end?",
+      "features": [
+        "natural_idiom",
+        "contrast",
+        "asks_back",
+        "linked_clauses"
+      ]
+    }
+  },
+  "accept_treat": {
+    "1": {
+      "text": "Thank you, Arif! Next time, I pay.",
+      "features": [
+        "appreciation_verb",
+        "offers_own_action"
+      ]
+    },
+    "2": {
+      "text": "Thanks so much! Congrats on the bonus. Next time it's my treat.",
+      "features": [
+        "appreciation_verb",
+        "positive_framing",
+        "offers_own_action"
+      ]
+    },
+    "3": {
+      "text": "That's really kind, thank you! Congrats on the bonus. The next round is definitely on me.",
+      "features": [
+        "appreciation_verb",
+        "positive_framing",
+        "intensifier",
+        "offers_own_action"
+      ]
+    },
+    "4": {
+      "text": "Well, I can't argue with a bonus. Thanks, Arif, that's really generous, and the next round's on me, no arguments.",
+      "features": [
+        "natural_idiom",
+        "appreciation_verb",
+        "face_saving",
+        "offers_own_action"
+      ]
+    }
   }
 }

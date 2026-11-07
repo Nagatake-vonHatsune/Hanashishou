@@ -1323,5 +1323,105 @@
         "affixed_verbs"
       ]
     }
+  },
+  "take_compliment": {
+    "1": {
+      "text": "Terima kasih! Ya, baju baru.",
+      "features": [
+        "appreciation_verb",
+        "basic_statement"
+      ]
+    },
+    "2": {
+      "text": "Mana ada, biasa je! Tapi terima kasih.",
+      "features": [
+        "appreciation_verb",
+        "adds_detail"
+      ]
+    },
+    "3": {
+      "text": "Haha, terima kasih! Akhirnya saya belanja diri sendiri hujung minggu lepas.",
+      "features": [
+        "appreciation_verb",
+        "adds_detail",
+        "natural_idiom"
+      ]
+    },
+    "4": {
+      "text": "Terima kasih, baiknya awak! Saya terbeli masa jualan murah hujung minggu, jadi lega kalau nampak okey.",
+      "features": [
+        "appreciation_verb",
+        "positive_framing",
+        "natural_idiom",
+        "linked_clauses",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "tease_back": {
+    "1": {
+      "text": "Tak ada date! Kerja je. Awak pula? Hujung minggu okey?",
+      "features": [
+        "basic_statement",
+        "asks_back"
+      ]
+    },
+    "2": {
+      "text": "Haha, mana ada date, mesyuarat dengan Encik Lim je! Awak pula? Hujung minggu best?",
+      "features": [
+        "adds_detail",
+        "asks_back"
+      ]
+    },
+    "3": {
+      "text": "Haha! Date saya cuma dengan Encik Lim pukul sepuluh. Awak pula? Nampak santai betul untuk hari Isnin.",
+      "features": [
+        "natural_idiom",
+        "contrast",
+        "asks_back"
+      ]
+    },
+    "4": {
+      "text": "Kalaulah! Date besar saya ialah mesyuarat bajet pukul sepuluh. Tapi awak tu, ceria semacam pagi Isnin; itu lebih mencurigakan.",
+      "features": [
+        "natural_idiom",
+        "contrast",
+        "asks_back",
+        "linked_clauses",
+        "affixed_verbs"
+      ]
+    }
+  },
+  "laugh_it_off": {
+    "1": {
+      "text": "Haha, saya kena! Jumpa pukul 12.30.",
+      "features": [
+        "positive_agreement",
+        "specifies_time"
+      ]
+    },
+    "2": {
+      "text": "Haha, saya betul-betul kena tadi! Okey, jumpa di mamak pukul 12.30.",
+      "features": [
+        "natural_idiom",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "Haha, sekejap tadi saya betul-betul percaya! Tapi sebab awak belanja, saya nak pesan dua teh tarik.",
+      "features": [
+        "natural_idiom",
+        "adds_development"
+      ]
+    },
+    "4": {
+      "text": "Okey, awak berjaya mengenakan saya, hebat. Tetapi selepas lakonan tadi, rasanya makan tengah hari memang patut awak tanggung.",
+      "features": [
+        "natural_idiom",
+        "face_saving",
+        "linked_clauses",
+        "affixed_verbs"
+      ]
+    }
   }
 }

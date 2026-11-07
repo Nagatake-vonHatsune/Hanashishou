@@ -1289,5 +1289,104 @@
         "humble_keigo"
       ]
     }
+  },
+  "take_compliment": {
+    "1": {
+      "text": "ありがとうございます。新しいです。",
+      "features": [
+        "appreciation_verb",
+        "basic_statement",
+        "polite_form"
+      ]
+    },
+    "2": {
+      "text": "ありがとうございます！週末に買ったんです。",
+      "features": [
+        "appreciation_verb",
+        "adds_detail"
+      ]
+    },
+    "3": {
+      "text": "えっ、ありがとうございます！週末に思い切って買っちゃいました。",
+      "features": [
+        "appreciation_verb",
+        "adds_detail",
+        "natural_idiom"
+      ]
+    },
+    "4": {
+      "text": "そう言っていただけるとうれしいです。週末につい衝動買いしてしまったので、ほっとしました。",
+      "features": [
+        "appreciation_verb",
+        "positive_framing",
+        "natural_idiom",
+        "linked_clauses",
+        "humble_keigo"
+      ]
+    }
+  },
+  "tease_back": {
+    "1": {
+      "text": "デートじゃないです！仕事です。中村さんは？週末はどうでしたか。",
+      "features": [
+        "basic_statement",
+        "asks_back"
+      ]
+    },
+    "2": {
+      "text": "ははは、デートじゃなくて、林課長と会議なんです！中村さんは？いい週末でしたか。",
+      "features": [
+        "adds_detail",
+        "asks_back"
+      ]
+    },
+    "3": {
+      "text": "残念ながら、デートの相手は10時の林課長です。中村さんこそ、月曜なのにずいぶん元気そうですね。",
+      "features": [
+        "natural_idiom",
+        "contrast",
+        "asks_back"
+      ]
+    },
+    "4": {
+      "text": "だったらいいんですけどね。大事な約束は10時の予算会議です。それより中村さんこそ、月曜の朝からご機嫌で、そちらのほうがあやしいですよ。",
+      "features": [
+        "natural_idiom",
+        "contrast",
+        "asks_back",
+        "linked_clauses"
+      ]
+    }
+  },
+  "laugh_it_off": {
+    "1": {
+      "text": "びっくりしました！じゃあ、12時半に。",
+      "features": [
+        "positive_agreement",
+        "specifies_time"
+      ]
+    },
+    "2": {
+      "text": "もう、すっかりだまされました！じゃあ、12時半に定食屋で。",
+      "features": [
+        "natural_idiom",
+        "specifies_time"
+      ]
+    },
+    "3": {
+      "text": "一瞬本気にしちゃいましたよ！でも、中村さんのおごりなら、デザートも頼んじゃおうかな。",
+      "features": [
+        "natural_idiom",
+        "adds_development"
+      ]
+    },
+    "4": {
+      "text": "いやあ、見事にやられました。あの名演技のあとですから、ランチはもちろん中村さんのおごりですよね。",
+      "features": [
+        "natural_idiom",
+        "face_saving",
+        "linked_clauses"
+      ]
+    }
   }
 }
