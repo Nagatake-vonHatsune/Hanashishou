@@ -103,6 +103,19 @@ export const SAMPLE_TEXTS: Record<string, string> = {
 };
 export const SAMPLE_TEXT = SAMPLE_TEXTS.en;
 
+/**
+ * Respellings for the device voice only; the screen keeps the real spelling. Malay and Indonesian voices
+ * read "khabar" with a harsh kh, but Malaysians say "kabar" (Sam, 7 Nov 2026).
+ */
+const SAY_AS: Record<string, Array<[RegExp, string]>> = {
+  ms: [[/\b([Kk])habar/g, '$1abar']],
+};
+
+/** The text handed to the voice for a learnt language (lang 'ms', 'ms-MY', ...). */
+export function spokenText(text: string, lang = 'en'): string {
+  return (SAY_AS[lang.slice(0, 2)] ?? []).reduce((t, [re, to]) => t.replace(re, to), text);
+}
+
 /** Must be called directly from a tap/click handler (iOS). Returns false when speech is unavailable. */
 export function speak(text: string, opts: SpeakOptions = {}): boolean {
   if (!supported || !text.trim()) return false;
@@ -110,7 +123,7 @@ export function speak(text: string, opts: SpeakOptions = {}): boolean {
   if (!voice) return false;
   const synth = window.speechSynthesis;
   if (synth.speaking || synth.pending) synth.cancel();
-  const u = new SpeechSynthesisUtterance(text);
+  const u = new SpeechSynthesisUtterance(spokenText(text, opts.lang));
   u.voice = voice;
   u.lang = voice.lang;
   u.rate = (opts.rate ?? 1) * (opts.slow ? SLOW_FACTOR : 1);
@@ -134,7 +147,7 @@ export function speakAll(texts: string[], opts: SpeakOptions & { onLine?: (i: nu
   const synth = window.speechSynthesis;
   synth.cancel();
   lines.forEach((text, i) => {
-    const u = new SpeechSynthesisUtterance(text);
+    const u = new SpeechSynthesisUtterance(spokenText(text, opts.lang));
     u.voice = voice;
     u.lang = voice.lang;
     u.rate = (opts.rate ?? 1) * (opts.slow ? SLOW_FACTOR : 1);
