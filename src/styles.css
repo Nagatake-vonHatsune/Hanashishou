@@ -600,3 +600,56 @@ ruby rt { font-size: 0.55em; font-weight: 400; color: var(--muted); } ruby { rub
 .difficulty { display: inline-block; font-size: 0.8rem; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line); white-space: nowrap; margin-left: 6px; }
 .difficulty-starter { background: color-mix(in srgb, var(--good) 14%, var(--surface)); }
 .difficulty-stretch { background: color-mix(in srgb, var(--accent) 16%, var(--surface)); }
+
+/* ---------- calmer scene screen: the conversation and the reply keep the screen ---------- */
+.play-header { gap: 4px; }
+.scene-dots { display: flex; gap: 4px; margin-top: 4px; }
+.scene-dots span { flex: 1; max-width: 48px; height: 4px; border-radius: 2px; background: var(--line); }
+.scene-dots span.done { background: var(--good); }
+.scene-dots span.now { background: var(--accent); }
+.menu-btn { font-size: 1.35rem; }
+.menu-btn .count { position: absolute; top: 2px; right: 0; font-size: 0.65rem; }
+
+/* tools under a line: small and quiet, the sentence comes first */
+.line-tools { display: flex; align-items: flex-start; flex-wrap: wrap; gap: 2px; margin-top: -2px; }
+.line-tools .speech-controls { margin-left: 0; }
+.line-tools .icon-btn { min-width: 36px; min-height: 32px; font-size: 0.95rem; opacity: 0.7; }
+.line-tools .icon-btn.star.on { opacity: 1; }
+.line-tools .explainer { flex: 1 1 100%; }
+.line-tools .explainer:not(:has(.explainer-card)) { flex: 0 0 auto; margin-left: 4px; align-self: center; }
+.msg.me .bubble .icon-btn.star { min-width: 28px; min-height: 28px; font-size: 0.9rem; opacity: 0.75; color: inherit; margin-left: 4px; }
+
+/* the step guide is one line; the explanation opens under it on ❓ */
+.guide { border-left: 0; background: transparent; padding: 0; margin-bottom: 6px; }
+.guide-row { gap: 6px; min-height: 32px; }
+.guide-do { font-size: 0.85rem; line-height: 1.3; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.guide.open .guide-do { display: block; }
+.guide-do strong { color: var(--text); font-size: 0.95rem; }
+.guide-help { min-width: 32px; min-height: 32px; font-size: 0.9rem; opacity: 0.75; }
+.guide-help.on { opacity: 1; }
+.guide-more { display: flex; flex-direction: column; gap: 4px; margin-top: 2px !important; max-height: 30dvh; overflow-y: auto; }
+
+/* replies: all of them visible without scrolling on a phone */
+.action-bar { padding-top: 8px; }
+.choices { gap: 6px; }
+.choice { padding: 10px 12px; flex-direction: row; align-items: center; justify-content: space-between; gap: 8px; line-height: 1.35; }
+.choice-text { flex: 1; min-width: 0; }
+.choice-meta { flex: none; flex-direction: column; align-items: flex-end; gap: 2px; }
+.speak-text { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+
+/* ---------- Home: three groups instead of one long list ---------- */
+.home .title { margin-top: 4px; }
+.home .kanji { line-height: 1.1; }
+.home-sec { display: flex; flex-direction: column; gap: 10px; margin-top: 18px; }
+.home-sec h2 { margin: 0; font-size: 1.05rem; }
+.tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.btn.tile { flex-direction: column; justify-content: center; text-align: center; min-height: 64px; padding: 10px 8px; line-height: 1.25; }
+.btn.tile .sub { display: block; }
+.home-places { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 8px; }
+.home-place { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 10px 6px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--text); text-decoration: none; font-size: 0.85rem; font-weight: 600; text-align: center; box-shadow: var(--shadow); }
+.home-place:active { background: var(--surface-2); }
+.home-place-icon { font-size: 1.7rem; }
+.home-audio { margin: 18px 0 4px; }
+.more-options summary { cursor: pointer; font-weight: 600; padding: 6px 0; }
+/* the filter block scrolls with the page: stuck to the top it covered the list on a phone */
+.browse-filters { position: static; }

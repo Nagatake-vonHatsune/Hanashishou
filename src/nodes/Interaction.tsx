@@ -16,7 +16,7 @@ import { Guide, type GuideKind } from './Guide';
 import { ReplyPractice } from '../replies/ReplyPractice';
 import { replyQuestions } from '../replies/practice';
 
-export function InteractionBar(props: { interaction: I; player: Player; onFinish: () => void; onOptions: () => void }) {
+export function InteractionBar(props: { interaction: I; player: Player; onFinish: () => void }) {
   const { interaction, player } = props;
   const ctx = useContext(PlayContext);
   const kind = guideKind(interaction, ctx.pack.minigames);
@@ -57,22 +57,15 @@ function situationFor(kind: GuideKind, player: Player, ctx: PlayContextValue): s
   return undefined;
 }
 
-function Steps({ interaction, player, onFinish, onOptions }: { interaction: I; player: Player; onFinish: () => void; onOptions: () => void }) {
+function Steps({ interaction, player, onFinish }: { interaction: I; player: Player; onFinish: () => void }) {
   const ctx = useContext(PlayContext);
   const help = assistShows(ctx.assist);
   switch (interaction.kind) {
     case 'continue':
       return (
-        <>
-          <button type="button" class="btn primary wide" onClick={() => player.advance()} data-testid="continue">
-            {interaction.start ? `▶ ${t('play.start')}` : `${t('common.continue')} ▶`}
-          </button>
-          {interaction.start && (
-            <button type="button" class="btn ghost wide start-options" onClick={onOptions}>
-              ⚙️ {t('play.optionsBefore')}
-            </button>
-          )}
-        </>
+        <button type="button" class="btn primary wide" onClick={() => player.advance()} data-testid="continue">
+          {interaction.start ? `▶ ${t('play.start')}` : `${t('common.continue')} ▶`}
+        </button>
       );
     case 'choices': {
       const band = getProfile().level.band;
@@ -84,10 +77,12 @@ function Steps({ interaction, player, onFinish, onOptions }: { interaction: I; p
             return (
               <button key={c.index} type="button" class="choice" onClick={() => player.choose(c)} data-testid="choice">
                 <span class="choice-text"><Furi text={c.text} /></span>
-                <span class="choice-meta">
-                  {tone && help.toneBeforeChoice && <span class={`tone tone-${tone}`}>{cl(`tone.${tone}`)}</span>}
-                  {interaction.stretch && lvl && lvl > band && <span class="stretch-tag">⚡ {t('stretch.label')}</span>}
-                </span>
+                {((tone && help.toneBeforeChoice) || (interaction.stretch && lvl && lvl > band)) && (
+                  <span class="choice-meta">
+                    {tone && help.toneBeforeChoice && <span class={`tone tone-${tone}`}>{cl(`tone.${tone}`)}</span>}
+                    {interaction.stretch && lvl && lvl > band && <span class="stretch-tag">⚡ {t('stretch.label')}</span>}
+                  </span>
+                )}
               </button>
             );
           })}
@@ -144,16 +139,16 @@ function SpeakAloud({ text, onRate }: { text: string; onRate: (r: SpeakRating) =
   const { say, canSpeak } = useContext(PlayContext);
   return (
     <div class="speak">
-      <div class="speak-head">🗣️ {t('speak.prompt')}</div>
-      <p class="speak-text"><Furi text={text} /></p>
-      {canSpeak && (
-        <div class="row">
-          <button type="button" class="btn ghost" onClick={() => say(text)}>🔊 {t('speak.hear')}</button>
-          <button type="button" class="btn ghost" onClick={() => say(text, true)}>🐢 {t('speech.slow')}</button>
-        </div>
-      )}
-      <div class="speak-rate-label">{t('speak.howDidItGo')}</div>
-      <div class="row rate">
+      <div class="speak-text">
+        <Furi text={text} />
+        {canSpeak && (
+          <span class="speech-controls">
+            <button type="button" class="icon-btn" aria-label={t('speak.hear')} title={t('speak.hear')} onClick={() => say(text)}>🔊</button>
+            <button type="button" class="icon-btn" aria-label={t('speech.slow')} title={t('speech.slow')} onClick={() => say(text, true)}>🐢</button>
+          </span>
+        )}
+      </div>
+      <div class="row rate" role="group" aria-label={t('speak.howDidItGo')}>
         <button type="button" class="btn" onClick={() => onRate('smooth')} data-testid="rate">😀 {t('speak.smooth')}</button>
         <button type="button" class="btn" onClick={() => onRate('hesitated')}>😅 {t('speak.hesitated')}</button>
         <button type="button" class="btn" onClick={() => onRate('skipped')}>⏭ {t('speak.skipped')}</button>

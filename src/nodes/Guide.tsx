@@ -2,8 +2,11 @@
 // scene says what to do, sets the situation, and offers ❓ for a fuller explanation in the student's own
 // language. Settings → Instructions: Full (everything shown, plus the instruction in the language being
 // learnt), Standard (instruction and situation), Minimal (an icon and a word; ❓ reveals the rest).
+// The guide itself is always one line, so the conversation and the replies keep the screen; the explanation
+// opens on ❓ (and by itself the first time a kind of step is met, on Full).
 
-import { useState } from 'preact/hooks';
+import { useEffect, useState } from 'preact/hooks';
+import { update } from '../store';
 import { useProfile } from '../app/hooks';
 import { t, tIn } from '../i18n';
 
@@ -19,20 +22,33 @@ const ICON: Record<GuideKind, string> = {
 export function Guide({ kind, situation }: { kind: GuideKind; situation?: string }) {
   const { settings } = useProfile();
   const level = settings.guidance ?? 'full';
-  const [open, setOpen] = useState(level === 'full');
-  // "Continue" is self-explanatory once a student has the hang of it: only Full mode spells it out.
-  if (kind === 'continue' && level !== 'full') return null;
+  // The explanation opens by itself only the first time a kind of step is met (Full instructions); after that
+  // the guide is one line, like a minigame's instruction, and ❓ brings the explanation back.
+  const [first] = useState(() => level === 'full' && !(settings.guideSeen ?? []).includes(kind));
+  const [open, setOpen] = useState(first);
+  useEffect(() => {
+    if (first) update('settings', (s) => ((s.guideSeen ?? []).includes(kind) ? s : { ...s, guideSeen: [...(s.guideSeen ?? []), kind] }));
+  }, []);
+  // "Start" and "Continue" explain themselves: shown once (Full), then not at all.
+  if ((kind === 'continue' || kind === 'start') && !first) return null;
   const learnt = settings.targetLang !== settings.uiLang;
   return (
-    <div class={`guide guide-${level}`} data-testid="guide" data-kind={kind}>
+    <div class={`guide guide-${level}${open ? ' open' : ''}`} data-testid="guide" data-kind={kind}>
       <div class="guide-row">
         <span class="guide-icon" aria-hidden="true">{ICON[kind]}</span>
-        <strong class="guide-do">{level === 'minimal' ? t(`guide.${kind}.short`) : t(`guide.${kind}.do`)}</strong>
+        <span class="guide-do">
+          <strong>{t(`guide.${kind}.short`)}</strong>
+          {level !== 'minimal' && <span class="guide-what"> · {t(`guide.${kind}.do`)}</span>}
+        </span>
         <button type="button" class={`icon-btn guide-help${open ? ' on' : ''}`} aria-expanded={open} aria-label={t('guide.help')} title={t('guide.help')} data-testid="guide-help" onClick={() => setOpen(!open)}>❓</button>
       </div>
-      {level === 'full' && learnt && <p class="guide-learnt muted small" lang={settings.targetLang}>{tIn(settings.targetLang, `guide.${kind}.do`)}</p>}
-      {situation && (level !== 'minimal' || open) && <p class="guide-sit">📍 {situation}</p>}
-      {open && <p class="guide-more" data-testid="guide-more">{t(`guide.${kind}.more`)}</p>}
+      {open && (
+        <div class="guide-more" data-testid="guide-more">
+          {level === 'full' && learnt && <p class="muted small" lang={settings.targetLang}>{tIn(settings.targetLang, `guide.${kind}.do`)}</p>}
+          {situation && <p class="guide-sit">📍 {situation}</p>}
+          <p>{t(`guide.${kind}.more`)}</p>
+        </div>
+      )}
     </div>
   );
 }

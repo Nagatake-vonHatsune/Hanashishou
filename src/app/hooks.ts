@@ -9,7 +9,7 @@ export function useProfile(): Profile {
 
 export type Route =
   | { name: 'home' }
-  | { name: 'browse' }
+  | { name: 'browse'; pack?: string }
   | { name: 'play'; packId: string; episodeId: string; sceneId?: string; resume?: boolean; pair?: boolean }
   | { name: 'results'; id: string }
   | { name: 'level' }
@@ -32,7 +32,7 @@ export function parseRoute(hash: string): Route {
   const q = new URLSearchParams(query);
   switch (parts[0]) {
     case 'browse':
-      return { name: 'browse' };
+      return { name: 'browse', pack: q.get('pack') ?? undefined };
     case 'play':
       if (parts[1] && parts[2]) return { name: 'play', packId: parts[1], episodeId: parts[2], sceneId: q.get('scene') ?? undefined, resume: q.has('resume'), pair: q.has('pair') };
       break;
@@ -71,7 +71,7 @@ export function parseRoute(hash: string): Route {
 
 export const href = {
   home: () => '#/',
-  browse: () => '#/browse',
+  browse: (pack?: string) => `#/browse${pack ? `?pack=${encodeURIComponent(pack)}` : ''}`,
   play: (packId: string, episodeId: string, opts: { sceneId?: string; resume?: boolean; pair?: boolean } = {}) => {
     const q = new URLSearchParams();
     if (opts.sceneId) q.set('scene', opts.sceneId);

@@ -43,11 +43,13 @@ export function ChatItem({ item, onNotepadCheck }: { item: Item; onNotepadCheck:
               ) : (
                 text
               )}
+            </div>
+            <div class="line-tools">
               <SpeechControls text={item.text} />
               <StarPhrase text={item.text} speaker={item.speaker} mine={false} />
+              {item.explain && help.explainers && <Explainer k={item.explain} />}
             </div>
             {item.recall && <RecallFeedback check={item.recall} />}
-            {item.explain && help.explainers && <Explainer k={item.explain} />}
           </div>
         </div>
       );

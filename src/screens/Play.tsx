@@ -8,7 +8,7 @@ import { ChatItem } from '../nodes/ChatItem';
 import { InteractionBar } from '../nodes/Interaction';
 import { PlayContext, type PlayContextValue } from '../nodes/context';
 import { NotepadPanel } from '../notepad/NotepadPanel';
-import { getProfile, update } from '../store';
+import { getProfile } from '../store';
 import { OptionRows } from '../app/OptionRows';
 import { TIMER_SECONDS } from '../app/options';
 import { say, currentVoice } from '../app/say';
@@ -140,25 +140,20 @@ export function Play({ route }: { route: PlayRoute }) {
               {t('play.sceneOf', { n: player.sceneIndex + 1, total: player.sceneCount })} · {sceneTitle}
               {!canSpeak && <span class="text-only"> · {t('speech.textOnly')}</span>}
             </div>
+            <div class="scene-dots" aria-hidden="true">
+              {Array.from({ length: player.sceneCount }, (_, i) => (
+                <span key={i} class={i < player.sceneIndex ? 'done' : i === player.sceneIndex ? 'now' : ''} />
+              ))}
+            </div>
           </div>
           {settings.notepad !== 'off' && (
             <button type="button" class="icon-btn notes-toggle" aria-label={t('notepad.title')} onClick={() => setNotesOpen(!notesOpen)}>
               📝<span class="count">{player.notes.length}</span>
             </button>
           )}
-          <button
-            type="button"
-            class="icon-btn text-size"
-            aria-label={t('opt.textSize')}
-            onClick={() => update('settings', (s) => ({ ...s, textSize: ((s.textSize + 1) % 4) as typeof s.textSize }))}
-          >
-            Aa
-          </button>
-          <button type="button" class="icon-btn" aria-label={t('play.options')} onClick={() => setOptionsOpen(true)} data-testid="play-options">
-            ⚙️{settings.timer > 0 && <span class="count">⏱</span>}
-          </button>
-          <button type="button" class="btn small end" onClick={() => setConfirmEnd(true)} data-testid="end-evaluate" aria-label={t('play.endEvaluate')}>
-            {t('play.endShort')}
+          {/* One menu for everything that is not the conversation: end and evaluate, play options, feedback. */}
+          <button type="button" class="icon-btn menu-btn" aria-label={t('play.options')} title={t('play.options')} onClick={() => setOptionsOpen(true)} data-testid="play-options">
+            ☰{settings.timer > 0 && <span class="count">⏱</span>}
           </button>
         </header>
 
@@ -198,7 +193,7 @@ export function Play({ route }: { route: PlayRoute }) {
               </div>
             </div>
           )}
-          <InteractionBar interaction={player.interaction} player={player} onFinish={() => finish(false)} onOptions={() => setOptionsOpen(true)} />
+          <InteractionBar interaction={player.interaction} player={player} onFinish={() => finish(false)} />
         </footer>
 
         {optionsOpen && (
@@ -208,7 +203,14 @@ export function Play({ route }: { route: PlayRoute }) {
                 <strong>⚙️ {t('play.options')}</strong>
                 <button type="button" class="icon-btn" aria-label={t('common.close')} onClick={() => setOptionsOpen(false)} data-testid="options-close">✕</button>
               </div>
-              <OptionRows rows={['guidance', 'audio', 'timer', 'assist', 'notepad', 'lineText', 'autoRead', 'textSize', 'contrast', ...(settings.targetLang === 'ja' ? (['furigana'] as const) : [])]} compact />
+              <button type="button" class="btn wide" onClick={() => { setOptionsOpen(false); setConfirmEnd(true); }} data-testid="end-evaluate">
+                🦁 {t('play.endEvaluate')}
+              </button>
+              <OptionRows rows={['audio', 'assist', 'timer', 'textSize']} compact />
+              <details class="more-options" data-testid="more-options">
+                <summary>{t('play.moreOptions')}</summary>
+                <OptionRows rows={['guidance', 'notepad', 'lineText', 'autoRead', 'contrast', ...(settings.targetLang === 'ja' ? (['furigana'] as const) : [])]} compact />
+              </details>
               <button type="button" class="btn ghost wide" data-testid="play-feedback" onClick={() => { setOptionsOpen(false); setFeedbackOpen(true); }}>
                 💬 {t('fb.scene')}
               </button>
