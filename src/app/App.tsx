@@ -68,6 +68,10 @@ export function App() {
     root.dataset.contrast = contrast ?? 'normal';
   }, [uiLang, theme, textSize, contrast]);
 
+  // A new screen starts at its top (Home after the first-run check used to open scrolled to the bottom).
+  const firstRunDone = profile.settings.firstRunDone;
+  useEffect(() => window.scrollTo(0, 0), [route.name, firstRunDone]);
+
   if (error) return <div class="screen center"><p>{t('error.load')}</p><p class="muted small">{error}</p></div>;
   if (!ready || loadedTarget !== target) return <div class="screen center">{t('common.loading')}</div>;
 
@@ -77,7 +81,7 @@ export function App() {
   else
     switch (route.name) {
       case 'browse':
-        screen = <Browse />;
+        screen = <Browse pack={route.pack} key={route.pack ?? 'all'} />;
         break;
       case 'play':
         screen = <Play route={route} />;

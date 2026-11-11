@@ -14,10 +14,11 @@ import { EPISODE_LEVELS, type ContentIndex, type EpisodeMeta, type PackMeta } fr
 // Kept for the session, so coming back from a scene keeps the search and filters.
 let lastFilter: BrowseFilter = emptyFilter();
 
-export function Browse() {
+export function Browse({ pack }: { pack?: string }) {
   const profile = useProfile();
   const [index, setIndex] = useState<ContentIndex | null>(null);
-  const [f, setF] = useState<BrowseFilter>(lastFilter);
+  // Opened from a place on Home: straight to that place's conversations.
+  const [f, setF] = useState<BrowseFilter>(() => (pack ? (lastFilter = { ...emptyFilter(), packId: pack }) : lastFilter));
   useEffect(() => void loadIndex().then(setIndex), []);
   const set = (patch: Partial<BrowseFilter>) => setF((cur) => (lastFilter = { ...cur, ...patch }));
   const support = profile.settings.supportLang;

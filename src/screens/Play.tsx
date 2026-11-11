@@ -5,10 +5,10 @@ import { loadBuyTime, loadIndex, loadPack } from '../content/loader';
 import { BUY_TIME_SECONDS } from '../app/buytime';
 import { t, cl } from '../i18n';
 import { ChatItem } from '../nodes/ChatItem';
-import { InteractionBar } from '../nodes/Interaction';
+import { InteractionBar, awaitingLines } from '../nodes/Interaction';
 import { PlayContext, type PlayContextValue } from '../nodes/context';
 import { NotepadPanel } from '../notepad/NotepadPanel';
-import { getProfile, update } from '../store';
+import { getProfile } from '../store';
 import { OptionRows } from '../app/OptionRows';
 import { TIMER_SECONDS } from '../app/options';
 import { say, currentVoice } from '../app/say';
@@ -17,6 +17,9 @@ import { FeedbackSheet, feedbackContext } from '../feedback/FeedbackSheet';
 import { TUTORIAL_PACK } from '../random/pick';
 
 type PlayRoute = Extract<Route, { name: 'play' }>;
+
+// "Turn your phone sideways" (shown in portrait on phones): once closed, it stays closed until the app is reopened.
+let rotateHintDismissed = false;
 
 
 export function Play({ route }: { route: PlayRoute }) {
@@ -31,6 +34,7 @@ export function Play({ route }: { route: PlayRoute }) {
   const [optionsOpen, setOptionsOpen] = useState(false);
   const [feedbackOpen, setFeedbackOpen] = useState(false);
   const [pair, setPair] = useState<{ a: string; b: string } | null>(null);
+  const [rotateDismissed, setRotateDismissed] = useState(rotateHintDismissed);
   const pairMode = !!route.pair;
   const endRef = useRef<HTMLDivElement>(null);
 
@@ -121,6 +125,8 @@ export function Play({ route }: { route: PlayRoute }) {
   if (!player || !ctx) return <div class="screen center">{t('common.loading')}</div>;
   if (pairMode && !pair) return <PairSetup onStart={setPair} />;
   const roles = pairNames(pair, player.sceneIndex);
+  // The lines waiting for the student's answer are outlined, so the question stands out from the rest of the chat.
+  const awaiting = new Set(awaitingLines(player).map((i) => i.id));
 
   const finish = (early: boolean) => {
     const result = player.finish(early);
@@ -140,25 +146,20 @@ export function Play({ route }: { route: PlayRoute }) {
               {t('play.sceneOf', { n: player.sceneIndex + 1, total: player.sceneCount })} · {sceneTitle}
               {!canSpeak && <span class="text-only"> · {t('speech.textOnly')}</span>}
             </div>
+            <div class="scene-dots" aria-hidden="true">
+              {Array.from({ length: player.sceneCount }, (_, i) => (
+                <span key={i} class={i < player.sceneIndex ? 'done' : i === player.sceneIndex ? 'now' : ''} />
+              ))}
+            </div>
           </div>
           {settings.notepad !== 'off' && (
             <button type="button" class="icon-btn notes-toggle" aria-label={t('notepad.title')} onClick={() => setNotesOpen(!notesOpen)}>
               📝<span class="count">{player.notes.length}</span>
             </button>
           )}
-          <button
-            type="button"
-            class="icon-btn text-size"
-            aria-label={t('opt.textSize')}
-            onClick={() => update('settings', (s) => ({ ...s, textSize: ((s.textSize + 1) % 4) as typeof s.textSize }))}
-          >
-            Aa
-          </button>
-          <button type="button" class="icon-btn" aria-label={t('play.options')} onClick={() => setOptionsOpen(true)} data-testid="play-options">
-            ⚙️{settings.timer > 0 && <span class="count">⏱</span>}
-          </button>
-          <button type="button" class="btn small end" onClick={() => setConfirmEnd(true)} data-testid="end-evaluate" aria-label={t('play.endEvaluate')}>
-            {t('play.endShort')}
+          {/* One menu for everything that is not the conversation: end and evaluate, play options, feedback. */}
+          <button type="button" class="icon-btn menu-btn" aria-label={t('play.options')} title={t('play.options')} onClick={() => setOptionsOpen(true)} data-testid="play-options">
+            ☰{settings.timer > 0 && <span class="count">⏱</span>}
           </button>
         </header>
 
@@ -169,13 +170,19 @@ export function Play({ route }: { route: PlayRoute }) {
           </div>
         )}
         <main class="chat" aria-live="polite">
+          {!rotateDismissed && (
+            <div class="rotate-hint" data-testid="rotate-hint">
+              <span>🔄 {t('rotate.hint')}</span>
+              <button type="button" class="icon-btn" aria-label={t('common.close')} onClick={() => { rotateHintDismissed = true; setRotateDismissed(true); }}>✕</button>
+            </div>
+          )}
           {player.scene.emoji && (
             <div class="scene-strip" aria-hidden="true" data-testid="scene-strip">
               {player.scene.emoji}
             </div>
           )}
           {player.items.map((item) => (
-            <ChatItem key={item.id} item={item} onNotepadCheck={(id, picked) => player.checkNotepad(id, picked)} />
+            <ChatItem key={item.id} item={item} awaiting={awaiting.has(item.id)} onNotepadCheck={(id, picked) => player.checkNotepad(id, picked)} />
           ))}
           <div ref={endRef} class="chat-end" />
         </main>
@@ -198,7 +205,7 @@ export function Play({ route }: { route: PlayRoute }) {
               </div>
             </div>
           )}
-          <InteractionBar interaction={player.interaction} player={player} onFinish={() => finish(false)} onOptions={() => setOptionsOpen(true)} />
+          <InteractionBar interaction={player.interaction} player={player} onFinish={() => finish(false)} />
         </footer>
 
         {optionsOpen && (
@@ -208,7 +215,14 @@ export function Play({ route }: { route: PlayRoute }) {
                 <strong>⚙️ {t('play.options')}</strong>
                 <button type="button" class="icon-btn" aria-label={t('common.close')} onClick={() => setOptionsOpen(false)} data-testid="options-close">✕</button>
               </div>
-              <OptionRows rows={['guidance', 'audio', 'timer', 'assist', 'notepad', 'lineText', 'autoRead', 'textSize', 'contrast', ...(settings.targetLang === 'ja' ? (['furigana'] as const) : [])]} compact />
+              <button type="button" class="btn wide" onClick={() => { setOptionsOpen(false); setConfirmEnd(true); }} data-testid="end-evaluate">
+                🦁 {t('play.endEvaluate')}
+              </button>
+              <OptionRows rows={['audio', 'assist', 'timer', 'textSize']} compact />
+              <details class="more-options" data-testid="more-options">
+                <summary>{t('play.moreOptions')}</summary>
+                <OptionRows rows={['guidance', 'notepad', 'lineText', 'autoRead', 'contrast', ...(settings.targetLang === 'ja' ? (['furigana'] as const) : [])]} compact />
+              </details>
               <button type="button" class="btn ghost wide" data-testid="play-feedback" onClick={() => { setOptionsOpen(false); setFeedbackOpen(true); }}>
                 💬 {t('fb.scene')}
               </button>

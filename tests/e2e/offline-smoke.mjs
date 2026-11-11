@@ -370,6 +370,7 @@ try {
   await page.getByTestId('play-options').click();
   await page.locator('[data-option=timer] button').nth(3).click();
   await page.locator('[data-option=assist] button').nth(1).click();
+  await page.getByTestId('more-options').locator('summary').click();
   await page.locator('[data-option=lineText] button').nth(1).click();
   await page.getByTestId('options-close').click();
   await page.getByTestId('continue').click();
