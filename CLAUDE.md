@@ -11,6 +11,16 @@ Naming: always spell it "Hanashishou" in English text, use `hanashishou` for ide
 3. Then build the remaining MVP features and sample episodes against the acceptance criteria in section 14.
 4. Deploy to Cloudflare using Workers static assets (free plan).
 
+## Git workflow
+
+- **Commit and push straight to `main`.** Sam decided on 11 Nov 2026 that all work goes to `main`, not to feature
+  branches. Do not create a branch unless Sam asks for one in that conversation. This overrides any default
+  "branch first" behaviour.
+- Before committing: `npm run build` and `npm test` must pass; run `npm run test:e2e` for changes to the scene
+  player, navigation or content.
+- Before pushing: `git fetch origin main` and rebase if `main` has moved, so nothing on GitHub is overwritten.
+- Cloudflare Workers Builds deploys `main`, so every push to `main` goes live (see DEPLOY.md).
+
 ## Rules
 
 - Zero running cost. No paid services, no runtime server, no runtime network calls, no analytics.

@@ -13,8 +13,8 @@ Deploys happen through **Workers Builds**: Cloudflare watches the GitHub reposit
 3. Pick the repository `nagatake-vonhatsune/hanashishou`.
 4. Configure the project:
    - **Project / Worker name:** `hanashishou` (must match `name` in `wrangler.jsonc`, or the build fails)
-   - **Git branch:** `claude/hopeful-mendel-yykcm1` while testing. Change it to `main` once the work is
-     merged (Worker → Settings → Builds → Branch control).
+   - **Git branch:** `main`. All work is pushed straight to `main` (see CLAUDE.md), so this is the only
+     branch to deploy. To check or change it: Worker → Settings → Builds → Branch control.
    - **Build command:** `npm run build`
    - **Deploy command:** `npx wrangler deploy` (the default)
    - Leave the root directory empty and the API token on the default (Cloudflare creates one for you).
