@@ -19,7 +19,7 @@ import type { RecallCheck } from '../notepad';
 
 const RATING_ICON = { smooth: '😀', hesitated: '😅', skipped: '⏭' } as const;
 
-export function ChatItem({ item, onNotepadCheck }: { item: Item; onNotepadCheck: (id: string, picked: Set<number>) => void }) {
+export function ChatItem({ item, onNotepadCheck, awaiting = false }: { item: Item; onNotepadCheck: (id: string, picked: Set<number>) => void; awaiting?: boolean }) {
   const ctx = useContext(PlayContext);
   const help = assistShows(ctx.assist);
   switch (item.kind) {
@@ -27,7 +27,7 @@ export function ChatItem({ item, onNotepadCheck }: { item: Item; onNotepadCheck:
       const ch = ctx.characters[item.speaker];
       const text = <LineText text={item.text} values={ctx.notepad === 'off' || !help.highlights ? [] : item.notes.map((n) => n.value)} />;
       return (
-        <div class="msg them">
+        <div class={`msg them${awaiting ? ' awaiting' : ''}`}>
           <div class="avatar" aria-hidden="true">{ch?.avatar ?? item.speaker.slice(0, 1)}</div>
           <div class="msg-body">
             <div class="who">

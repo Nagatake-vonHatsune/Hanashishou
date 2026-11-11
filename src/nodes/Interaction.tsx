@@ -22,9 +22,35 @@ export function InteractionBar(props: { interaction: I; player: Player; onFinish
   const kind = guideKind(interaction, ctx.pack.minigames);
   return (
     <>
+      {(interaction.kind === 'choices' || interaction.kind === 'speak') && <Asking player={player} />}
       <Guide key={`${kind}-${player.items.length}`} kind={kind} situation={situationFor(kind, player, ctx)} />
       <Steps {...props} />
     </>
+  );
+}
+
+/** The other person's lines since the student last spoke: the turn being answered. */
+export function awaitingLines(player: Player) {
+  if (player.interaction.kind !== 'choices' && player.interaction.kind !== 'speak') return [];
+  const lastYou = player.items.map((i) => i.kind).lastIndexOf('you');
+  return player.items.slice(lastYou + 1).flatMap((i) => (i.kind === 'line' ? [i] : []));
+}
+
+/**
+ * Landscape only (hidden by CSS in portrait, where the line sits right above the replies): who you are answering,
+ * as the heading of the reply panel. Their lines are outlined in the conversation on the left.
+ */
+function Asking({ player }: { player: Player }) {
+  const ctx = useContext(PlayContext);
+  const last = awaitingLines(player).pop();
+  if (!last) return null;
+  const ch = ctx.characters[last.speaker];
+  return (
+    <div class="asking" data-testid="asking">
+      <span class="avatar" aria-hidden="true">{ch?.avatar ?? last.speaker.slice(0, 1)}</span>
+      <span class="asking-who">{ch?.name ?? last.speaker}</span>
+      <span class="asking-arrow" aria-hidden="true">💬</span>
+    </div>
   );
 }
 

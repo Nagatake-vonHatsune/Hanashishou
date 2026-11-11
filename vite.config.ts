@@ -23,7 +23,7 @@ export default defineConfig({
         start_url: './',
         scope: './',
         display: 'standalone',
-        orientation: 'portrait',
+        orientation: 'any', // scenes have a side-by-side layout in landscape
         background_color: '#1d1a16',
         theme_color: '#1d1a16',
         icons: [

@@ -25,7 +25,8 @@ export function Guide({ kind, situation }: { kind: GuideKind; situation?: string
   // The explanation opens by itself only the first time a kind of step is met (Full instructions); after that
   // the guide is one line, like a minigame's instruction, and ❓ brings the explanation back.
   const [first] = useState(() => level === 'full' && !(settings.guideSeen ?? []).includes(kind));
-  const [open, setOpen] = useState(first);
+  // On a short screen (a phone held sideways) the explanation would push the replies away: there it waits for ❓.
+  const [open, setOpen] = useState(() => first && (typeof window === 'undefined' || window.innerHeight >= 520));
   useEffect(() => {
     if (first) update('settings', (s) => ((s.guideSeen ?? []).includes(kind) ? s : { ...s, guideSeen: [...(s.guideSeen ?? []), kind] }));
   }, []);

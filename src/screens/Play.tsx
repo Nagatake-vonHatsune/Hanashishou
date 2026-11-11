@@ -5,7 +5,7 @@ import { loadBuyTime, loadIndex, loadPack } from '../content/loader';
 import { BUY_TIME_SECONDS } from '../app/buytime';
 import { t, cl } from '../i18n';
 import { ChatItem } from '../nodes/ChatItem';
-import { InteractionBar } from '../nodes/Interaction';
+import { InteractionBar, awaitingLines } from '../nodes/Interaction';
 import { PlayContext, type PlayContextValue } from '../nodes/context';
 import { NotepadPanel } from '../notepad/NotepadPanel';
 import { getProfile } from '../store';
@@ -17,6 +17,9 @@ import { FeedbackSheet, feedbackContext } from '../feedback/FeedbackSheet';
 import { TUTORIAL_PACK } from '../random/pick';
 
 type PlayRoute = Extract<Route, { name: 'play' }>;
+
+// "Turn your phone sideways" (shown in portrait on phones): once closed, it stays closed until the app is reopened.
+let rotateHintDismissed = false;
 
 
 export function Play({ route }: { route: PlayRoute }) {
@@ -31,6 +34,7 @@ export function Play({ route }: { route: PlayRoute }) {
   const [optionsOpen, setOptionsOpen] = useState(false);
   const [feedbackOpen, setFeedbackOpen] = useState(false);
   const [pair, setPair] = useState<{ a: string; b: string } | null>(null);
+  const [rotateDismissed, setRotateDismissed] = useState(rotateHintDismissed);
   const pairMode = !!route.pair;
   const endRef = useRef<HTMLDivElement>(null);
 
@@ -121,6 +125,8 @@ export function Play({ route }: { route: PlayRoute }) {
   if (!player || !ctx) return <div class="screen center">{t('common.loading')}</div>;
   if (pairMode && !pair) return <PairSetup onStart={setPair} />;
   const roles = pairNames(pair, player.sceneIndex);
+  // The lines waiting for the student's answer are outlined, so the question stands out from the rest of the chat.
+  const awaiting = new Set(awaitingLines(player).map((i) => i.id));
 
   const finish = (early: boolean) => {
     const result = player.finish(early);
@@ -164,13 +170,19 @@ export function Play({ route }: { route: PlayRoute }) {
           </div>
         )}
         <main class="chat" aria-live="polite">
+          {!rotateDismissed && (
+            <div class="rotate-hint" data-testid="rotate-hint">
+              <span>🔄 {t('rotate.hint')}</span>
+              <button type="button" class="icon-btn" aria-label={t('common.close')} onClick={() => { rotateHintDismissed = true; setRotateDismissed(true); }}>✕</button>
+            </div>
+          )}
           {player.scene.emoji && (
             <div class="scene-strip" aria-hidden="true" data-testid="scene-strip">
               {player.scene.emoji}
             </div>
           )}
           {player.items.map((item) => (
-            <ChatItem key={item.id} item={item} onNotepadCheck={(id, picked) => player.checkNotepad(id, picked)} />
+            <ChatItem key={item.id} item={item} awaiting={awaiting.has(item.id)} onNotepadCheck={(id, picked) => player.checkNotepad(id, picked)} />
           ))}
           <div ref={endRef} class="chat-end" />
         </main>

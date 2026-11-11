@@ -253,7 +253,7 @@ select { min-height: 44px; border-radius: 10px; border: 1px solid var(--line); b
 .notepad dl { margin: 0; display: flex; flex-direction: column; gap: 8px; }
 .notepad dt { font-size: 0.75rem; color: var(--muted); font-weight: 700; }
 .notepad dd { margin: 0; font-weight: 700; font-size: 1.05rem; }
-@media (min-width: 900px) {
+@media (min-width: 1000px) and (orientation: portrait) {
   .play.with-notepad { grid-template-columns: minmax(0, 1fr) 280px; }
   .play.with-notepad .chat { grid-column: 1; }
   .play.with-notepad .action-bar { grid-column: 1; }
@@ -653,3 +653,50 @@ ruby rt { font-size: 0.55em; font-weight: 400; color: var(--muted); } ruby { rub
 .more-options summary { cursor: pointer; font-weight: 600; padding: 6px 0; }
 /* the filter block scrolls with the page: stuck to the top it covered the list on a phone */
 .browse-filters { position: static; }
+
+/* ---------- landscape: conversation on the left, your turn on the right ---------- */
+.asking, .rotate-hint { display: none; }
+@media (orientation: portrait) and (max-width: 599px) {
+  .rotate-hint { display: flex; align-items: center; gap: 6px; font-size: 0.8rem; color: var(--muted); background: var(--surface); border: 1px dashed var(--line); border-radius: 12px; padding: 2px 4px 2px 10px; }
+  .rotate-hint span { flex: 1; }
+  .rotate-hint .icon-btn { min-width: 32px; min-height: 32px; font-size: 0.9rem; }
+}
+@media (orientation: landscape) and (min-width: 600px) {
+  .play { grid-template-columns: minmax(0, 1fr) minmax(300px, 46%); grid-template-rows: auto auto minmax(0, 1fr); }
+  .play-header { grid-row: 1; padding-top: calc(4px + env(safe-area-inset-top)); padding-bottom: 4px; padding-left: calc(10px + env(safe-area-inset-left)); padding-right: calc(10px + env(safe-area-inset-right)); }
+  .play-header .icon-btn { min-height: 36px; }
+  .play-title { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .scene-dots { flex: 1 1 100%; margin-top: 0; }
+  .pair-banner { grid-column: 1 / -1; grid-row: 2; }
+  .chat { grid-column: 1; grid-row: 3; padding-left: calc(12px + env(safe-area-inset-left)); }
+  .scene-strip { font-size: 1.4rem; padding: 0; }
+  .action-bar {
+    grid-column: 2; grid-row: 3; max-height: none; border-top: 0; border-left: 1px solid var(--line);
+    display: flex; flex-direction: column; gap: 8px; padding: 10px calc(12px + env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) 12px;
+  }
+  /* content sits at the bottom of the panel (thumb reach) and scrolls from the top when it is long */
+  .action-bar > :first-child { margin-top: auto; }
+  .action-bar .guide { margin-bottom: 0; }
+  .action-bar .timer-bar { margin-top: 0; }
+
+  /* 1. who you are answering (their lines are outlined on the left) */
+  .asking { display: flex; align-items: center; gap: 6px; font-size: 0.85rem; font-weight: 700; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+  .asking .avatar { width: 26px; height: 26px; font-size: 0.9rem; }
+  .asking-who { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  /* 2. what to do: the guide line; 3. your options */
+  .action-bar .guide { border-top: 1px solid var(--line); padding-top: 6px; }
+  .action-bar .asking + .guide { border-top: 0; padding-top: 0; }
+  .choice { padding: 8px 12px; }
+  .notepad { left: auto; width: min(420px, 60%); max-height: 80dvh; border-radius: 18px 0 0 0; }
+}
+@media (orientation: landscape) and (min-width: 1000px) {
+  .play.with-notepad { grid-template-columns: minmax(0, 1fr) minmax(320px, 40%) 260px; }
+  .play.with-notepad .notepad {
+    position: static; grid-column: 3; grid-row: 3; transform: none; max-height: none; width: auto; border-radius: 0;
+    border-top: 0; border-left: 1px solid var(--line); box-shadow: none; visibility: visible;
+  }
+  .notes-toggle, .notepad-head .close { display: none; }
+}
+
+/* the line(s) waiting for an answer: outlined, so the question stands out from the rest of the conversation */
+.msg.awaiting .bubble { border-color: var(--accent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 35%, transparent), var(--shadow); }
