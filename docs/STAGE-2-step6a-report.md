@@ -73,5 +73,7 @@ For reference: after chapter 16, band 1 has 5 playable (`pharmacy_advice`, `clin
 ## Checks and not verified
 
 - `npm run build`, `npm test` and `npm run test:e2e` passed before each commit (results below). The build also confirms every `firstMet` word still appears in its story; I broke a file on purpose to confirm it fails (chapter below plan, a word not in the story, an unknown episode) and restored it.
+- Results at the tags commit `bf9fcce`: build passed; 22 test files, 99 tests passed; the e2e offline smoke test passed (all 75 episodes, three learnt languages, in airplane mode). The report commit that follows is docs only (build and unit tests re-run).
+- **Hashes for step 6b:** tags commit `bf9fcce`; the final `main` hash is the commit that adds this line, given in the hand-off message. Step 6b should rebuild from that final hash (the content under `content/packs/` is identical at both).
 - Not verified: Kamus Dewan (end of project); the ledger's own placements (read as they are); that the audit script's grouping of multi-word ledger phrases matches Kata-Kata's own reading in a few edge cases (for example «kali pertama» counts as one Jambatan unit, not as «kali» Ch3 plus «pertama» Ch3); Kata-Kata step 6b has not run, so nothing downstream is confirmed.
 - The audit script is not committed (it reads another repo's ledger). The method above and the lists reproduce it.
