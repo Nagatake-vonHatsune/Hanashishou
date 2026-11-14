@@ -9,7 +9,7 @@ const PACKS = path.resolve(import.meta.dirname, '../../content/packs');
 
 interface Tag {
   chapter: number;
-  plannedChapter: number;
+  plannedChapter: number | null;
   firstMet: string[];
 }
 
@@ -18,6 +18,17 @@ const tags = (): Record<string, Record<string, Tag>> => {
   for (const pack of fs.readdirSync(PACKS)) {
     const file = path.join(PACKS, pack, 'targets', 'ms', 'course.json');
     if (fs.existsSync(file)) out[pack] = JSON.parse(fs.readFileSync(file, 'utf8'));
+  }
+  return out;
+};
+
+/** Every episode that has a Malay story, by pack (the build reads the same files). */
+const malayEpisodes = (): Record<string, string[]> => {
+  const out: Record<string, string[]> = {};
+  for (const pack of fs.readdirSync(PACKS)) {
+    const meta = JSON.parse(fs.readFileSync(path.join(PACKS, pack, 'pack.json'), 'utf8')) as { chapters: { episodes: { id: string; story: string }[] }[] };
+    const ids = meta.chapters.flatMap((c) => c.episodes).filter((e) => fs.existsSync(path.join(PACKS, pack, 'targets', 'ms', 'story', `${e.story}.ink`))).map((e) => e.id);
+    if (ids.length) out[pack] = ids.sort();
   }
   return out;
 };
@@ -42,10 +53,15 @@ const PLAN: Record<string, [string, number]> = {
 };
 
 describe('Malay course chapter tags', () => {
-  it('tags every scene the Stage 2 plan links to a chapter, in the pack the plan names, and no others', () => {
-    const all = tags();
-    const found = Object.fromEntries(Object.entries(all).flatMap(([pack, eps]) => Object.entries(eps).map(([ep, t]) => [ep, [pack, t.plannedChapter]])));
-    expect(found).toEqual(PLAN);
+  it('tags every Malay episode, in the pack that has it, and nothing else', () => {
+    const tagged = Object.fromEntries(Object.entries(tags()).map(([pack, eps]) => [pack, Object.keys(eps).sort()]));
+    expect(tagged).toEqual(malayEpisodes());
+  });
+
+  it('keeps the Stage 2 plan links: the 15 plan-linked episodes carry their planned chapter, all others carry null', () => {
+    const found = Object.fromEntries(Object.entries(tags()).flatMap(([pack, eps]) => Object.entries(eps).map(([ep, t]) => [ep, [pack, t.plannedChapter]])));
+    const planned = Object.fromEntries(Object.entries(found).filter(([, v]) => v[1] !== null));
+    expect(planned).toEqual(PLAN);
   });
 
   it('keeps the rules: whole chapters 1 to 18, never earlier than planned, a clean firstMet list', () => {
@@ -53,7 +69,8 @@ describe('Malay course chapter tags', () => {
       for (const [ep, t] of Object.entries(eps)) {
         const where = `${pack}/${ep}`;
         expect(Number.isInteger(t.chapter) && t.chapter >= 1 && t.chapter <= 18, `${where} chapter`).toBe(true);
-        expect(t.chapter, `${where} is earlier than planned`).toBeGreaterThanOrEqual(t.plannedChapter);
+        expect(t.plannedChapter === null || (Number.isInteger(t.plannedChapter) && t.plannedChapter >= 1 && t.plannedChapter <= 18), `${where} plannedChapter`).toBe(true);
+        if (t.plannedChapter !== null) expect(t.chapter, `${where} is earlier than planned`).toBeGreaterThanOrEqual(t.plannedChapter);
         expect(new Set(t.firstMet).size, `${where} firstMet duplicates`).toBe(t.firstMet.length);
         expect(t.firstMet.every((w) => w === w.toLowerCase() && w.trim() === w && w.length > 0), `${where} firstMet spelling`).toBe(true);
         expect([...t.firstMet].sort(), `${where} firstMet is sorted`).toEqual(t.firstMet);

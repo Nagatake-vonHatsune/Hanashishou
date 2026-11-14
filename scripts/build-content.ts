@@ -334,11 +334,17 @@ for (const target of TARGETS) {
 
     // Course chapter tags (Malay only): targets/ms/course.json says after which chapter of the Malay course an episode can be
     // played at band 1. Read by Kata-Kata's bridge, not by the app. Format and rules: docs/AUTHORING.md.
+    // Every Malay episode needs a tag (plannedChapter is null where the Stage 2 plan names no chapter).
     const courseFile = path.join(dir, 'course.json');
-    if (fs.existsSync(courseFile)) {
+    if (fs.existsSync(courseFile) || target === 'ms') {
       const cw = `${where}/course.json`;
       if (target !== 'ms') err(cw, 'course chapter tags are for the Malay course only');
-      const course = readJson<Record<string, { chapter?: number; plannedChapter?: number; firstMet?: string[] }>>(courseFile);
+      const course = fs.existsSync(courseFile)
+        ? readJson<Record<string, { chapter?: number; plannedChapter?: number | null; firstMet?: string[] }>>(courseFile)
+        : {};
+      if (target === 'ms') {
+        for (const epId of inkByEpisode.keys()) if (!(epId in course)) err(cw, `episode "${epId}" has no course tag (every Malay episode needs one, see docs/AUTHORING.md)`);
+      }
       for (const [epId, tag] of Object.entries(course)) {
         const tw = `${cw} "${epId}"`;
         const ink = inkByEpisode.get(epId);
@@ -348,7 +354,7 @@ for (const target of TARGETS) {
         }
         const chapterOk = (n: unknown): n is number => Number.isInteger(n) && (n as number) >= 1 && (n as number) <= 18;
         if (!chapterOk(tag.chapter)) err(tw, 'chapter must be a whole number from 1 to 18');
-        if (!chapterOk(tag.plannedChapter)) err(tw, 'plannedChapter must be a whole number from 1 to 18');
+        if (tag.plannedChapter !== null && !chapterOk(tag.plannedChapter)) err(tw, 'plannedChapter must be a whole number from 1 to 18, or null where the plan names no chapter');
         if (chapterOk(tag.chapter) && chapterOk(tag.plannedChapter) && tag.chapter < tag.plannedChapter) err(tw, 'chapter cannot be earlier than plannedChapter');
         if (!Array.isArray(tag.firstMet)) {
           err(tw, 'firstMet must be a list (empty if every word is placed)');

@@ -2,6 +2,8 @@
 
 **14 November 2026 · Claude.** Authorised by Sam (step 6a brief). Started at `55fd4ed`. Cikgu Sensai (`843c1fb`) and Kata-Kata (`1987ab9`) were read only; neither repo, the ledger sheet nor any Malay line was edited.
 
+> **Update, step 6a-2 (14 Nov 2026):** all 75 Malay scenes are now tagged and Sam answered questions 1, 2, 3 and 6 below; see [STAGE-2-step6a2-report.md](STAGE-2-step6a2-report.md). Eight of the `firstMet` lists in this report were corrected there (three names removed, seven ordinary words added); no chapter changed.
+
 ## Summary
 
 - **Tags written** for the 15 Malay scenes the plan links to a chapter (the 12 named in 18E plus the three optional chapter 16 anchors), as Sam chose: a sidecar `content/packs/<pack>/targets/ms/course.json` per pack with `chapter`, `plannedChapter` and `firstMet`. Format and rules: [AUTHORING.md](AUTHORING.md#course-chapter-tags-malay). The build validates the files; `tests/unit/course.test.ts` pins them.

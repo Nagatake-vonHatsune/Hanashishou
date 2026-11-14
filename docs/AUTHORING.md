@@ -222,14 +222,17 @@ The build links them up and the student picks one in Settings ("I'm learning"). 
 `packs/<setting>/targets/ms/course.json` says after which chapter of the Malay course (Cikgu Sensai, Kata-Kata; chapters 1 to 18) a learner can play an episode **at band 1**. It is read by Kata-Kata's bridge, not by the app, and it shows in no UI text, so the support-language files and `docs/translation-review.md` are unaffected. (These are course chapters, not the pack "chapters" in `pack.json`.)
 
 ```json
-"grab_ride_chat": { "chapter": 17, "plannedChapter": 10, "firstMet": ["bangunan", "hampir", "jaket"] }
+"grab_ride_chat": { "chapter": 17, "plannedChapter": 10, "firstMet": ["bangunan", "hampir", "jaket"] },
+"ask_directions": { "chapter": 14, "plannedChapter": null, "firstMet": ["amboi", "arah", "baguslah"] }
 ```
 
-- `plannedChapter`: the chapter the Stage 2 plan links the episode to (Cikgu Sensai `docs/stage-2-plan.md` section 5).
+- `plannedChapter`: the chapter the Stage 2 plan links the episode to (Cikgu Sensai `docs/stage-2-plan.md` section 5), or `null` where the plan names none. The build requires the key.
 - `chapter`: the earliest chapter at which every word of the band 1 lines and choices that the Kata-Kata ledger places is placed (the ledger's lowest `ChN` in its Kata-Kata place column; a regular di-, -nya or -kah form uses its base's row). Never below `plannedChapter`.
-- `firstMet`: band 1 words the ledger does not place (no chapter, or no row at all), lower case, sorted: "met first in this episode". The tag does not claim these are taught by `chapter`. Names and single letters are left out.
-- The Malay lines are never edited to fit a tag. When the story changes, redo the check (`docs/STAGE-2-step6a-report.md` and `docs/STAGE-2-step6a-words.md` give the method and the lists); the build fails if a tagged episode is missing or a `firstMet` word no longer appears in the story.
-- Only episodes the plan links to a chapter are tagged so far (15 of 75). The ledger is Kata-Kata `content/ledger/malay-ledger.csv`.
+- `firstMet`: band 1 words the ledger does not place (no chapter, or no row at all), lower case, sorted: "met first in this episode". The tag does not claim these are taught by `chapter`. Names (people, places, brands, number plates), spelled-out letters and single letters are left out.
+- **What happens to `firstMet` words (Sam, 14 Nov 2026):** they are pre-taught through Kata-Kata's Jambatan pack, so every `firstMet` word should have a Jambatan card. A word with a ledger row but no card needs a card; a word with no ledger row at all goes to Sam as a list to approve, as a bridge-only row (not course core). The lists are in `docs/STAGE-2-step6a2-report.md` (group (c)) and `docs/STAGE-2-step6a2-metfirst.csv`.
+- The Malay lines are never edited to fit a tag. When the story changes, redo the check (`docs/STAGE-2-step6a-report.md` and `docs/STAGE-2-step6a2-report.md` give the method and the lists); the build fails if a Malay episode has no tag or a `firstMet` word no longer appears in the story. A new Malay episode therefore needs its tag in the same change.
+- **Every Malay episode is tagged** (75 of 75, Sam's decision of 14 Nov 2026; 15 carry a `plannedChapter`, the rest `null`). The ledger is Kata-Kata `content/ledger/malay-ledger.csv`.
+- The Kata-Kata importer's handling of slash alternatives («pintu masuk / pintu keluar») and its suggested starting band (band 1 after Stage 1 and after Stage 2, band 2 left to the adaptive rule) are Kata-Kata step 6b work; Hanashishou's app behaviour is unchanged.
 
 ## Support languages (Japanese, Malay)
 
