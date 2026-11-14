@@ -14,7 +14,8 @@
     "test:e2e": "node tests/e2e/offline-smoke.mjs",
     "deploy": "npm run build && wrangler deploy",
     "lang:sync": "tsx scripts/sync-lang.ts",
-    "lang:review": "tsx scripts/lang-review.ts"
+    "lang:review": "tsx scripts/lang-review.ts",
+    "audit:malay": "tsx scripts/malay-audit.ts"
   },
   "license": "UNLICENSED",
   "dependencies": {

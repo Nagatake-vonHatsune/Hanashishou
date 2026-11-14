@@ -34,7 +34,7 @@ Siti: Ooh, projek baru! Apa masalahnya?
 ~ rel_jinx += 1
 Siti: Hmm, ya, gear ini. Siap hari Khamis lepas pukul 5 petang. Empat puluh lima ringgit. #note: ready=Khamis #note: price=Empat puluh lima ringgit #vocab: gear
 Siti: ...roket? Tak boleh? Okey. Saya simpan idea itu dulu.
-Anda cakap apa yang rosak, tunjuk buktinya, dan minta satu baikan yang jelas. #pattern: complaint #framework: problem_proof_request
+Anda cakap apa yang rosak, tunjuk buktinya, dan minta kerja baik pulih yang jelas. #pattern: complaint #framework: problem_proof_request
 -> DONE
 
 === bk2_the_call ===

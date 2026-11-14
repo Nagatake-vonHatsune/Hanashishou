@@ -44,7 +44,7 @@ Anda cakap benar, tanya apa maksudnya, dan pilih langkah seterusnya yang jelas. 
 
 === bt2_the_results ===
 Seminggu kemudian, klinik telefon.
-Jururawat: Keputusan awak kebanyakannya okey. Kolesterol awak agak tinggi sedikit. Doktor cadangkan kurangkan makanan bergoreng, lebih bersenam, dan ujian semula dalam enam bulan.
+Jururawat: Keputusan awak kebanyakannya okey. Kolesterol awak agak tinggi sedikit. Doktor cadangkan kurangkan makanan goreng, lebih bersenam, dan ujian semula dalam enam bulan.
 -> fast_check
 
 = fast_check

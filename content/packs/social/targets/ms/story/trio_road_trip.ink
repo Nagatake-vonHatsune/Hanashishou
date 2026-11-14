@@ -21,7 +21,7 @@ Puan Tan: Kita bertolak pukul 7 pagi tepat, paling banyak dua kali berhenti, dan
   Puan Tan: Itu bukan rancangan. #explain: picking_sides
   -> plan_loop
 * [Puan Tan betul. #tone: neutral #lvl: 1]
-  Jess: Mestilah awak sebelahkan DIA. #explain: picking_sides
+  Jess: Mestilah awak duduk sebelah DIA. #explain: picking_sides
   -> plan_loop
 + {band == 1} [Okey. Kita pergi pukul 7. Satu kali singgah muzik, satu kali patung. Okey? #tone: warm #lvl: 1 #ladder: trip_plan #speak]
   -> agreed
