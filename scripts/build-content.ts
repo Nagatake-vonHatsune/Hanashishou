@@ -193,6 +193,7 @@ for (const target of TARGETS) {
     const { characters: _drop, ...metaRest } = meta;
     void _drop;
     const packMeta: PackMeta = { ...metaRest, chapters: [] };
+    const inkByEpisode = new Map<string, string>();
 
     for (const chapter of meta.chapters) {
       needEn(`chapter.${chapter.id}.title`, where);
@@ -209,6 +210,7 @@ for (const target of TARGETS) {
         needEn(`episode.${ep.id}.blurb`, epWhere);
         packData.stories[ep.story] = {};
         const src = fs.readFileSync(file, 'utf8');
+        inkByEpisode.set(ep.id, src);
         const compiler = new Compiler(src);
         try {
           const story = compiler.Compile();
@@ -328,6 +330,37 @@ for (const target of TARGETS) {
         episodes.push({ ...ep, scenes, bands: [...bands].sort() });
       }
       if (episodes.length) packMeta.chapters.push({ id: chapter.id, episodes });
+    }
+
+    // Course chapter tags (Malay only): targets/ms/course.json says after which chapter of the Malay course an episode can be
+    // played at band 1. Read by Kata-Kata's bridge, not by the app. Format and rules: docs/AUTHORING.md.
+    const courseFile = path.join(dir, 'course.json');
+    if (fs.existsSync(courseFile)) {
+      const cw = `${where}/course.json`;
+      if (target !== 'ms') err(cw, 'course chapter tags are for the Malay course only');
+      const course = readJson<Record<string, { chapter?: number; plannedChapter?: number; firstMet?: string[] }>>(courseFile);
+      for (const [epId, tag] of Object.entries(course)) {
+        const tw = `${cw} "${epId}"`;
+        const ink = inkByEpisode.get(epId);
+        if (ink === undefined) {
+          err(tw, 'is not an episode of this pack with a Malay story');
+          continue;
+        }
+        const chapterOk = (n: unknown): n is number => Number.isInteger(n) && (n as number) >= 1 && (n as number) <= 18;
+        if (!chapterOk(tag.chapter)) err(tw, 'chapter must be a whole number from 1 to 18');
+        if (!chapterOk(tag.plannedChapter)) err(tw, 'plannedChapter must be a whole number from 1 to 18');
+        if (chapterOk(tag.chapter) && chapterOk(tag.plannedChapter) && tag.chapter < tag.plannedChapter) err(tw, 'chapter cannot be earlier than plannedChapter');
+        if (!Array.isArray(tag.firstMet)) {
+          err(tw, 'firstMet must be a list (empty if every word is placed)');
+          continue;
+        }
+        if (new Set(tag.firstMet).size !== tag.firstMet.length) err(tw, 'firstMet has duplicates');
+        const text = ink.toLowerCase();
+        for (const w of tag.firstMet) {
+          const re = new RegExp(`(?<![\\p{L}'-])${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s+')}(?![\\p{L}'-])`, 'u');
+          if (w !== w.toLowerCase() || !re.test(text)) err(tw, `firstMet word "${w}" must be lower case and appear in the Malay story (the list is out of date)`);
+        }
+      }
     }
 
     // Support languages: report gaps and placeholders (warnings; native review happens before release).

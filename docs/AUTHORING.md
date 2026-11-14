@@ -16,6 +16,7 @@ content/
   packs/<setting>/targets/<t>/          the same pack for learners of Japanese (ja) or Malay (ms):
                                         story/*.ink, characters.json, ladders.json, minigames.json,
                                         vocab.json, lang/en.json + lang/<support>.json
+  packs/<setting>/targets/ms/course.json  Malay only: the course chapter each linked episode suits (see below)
   targets/<t>/<lang>.json               shared strings for that learnt language: feature labels with
                                         examples in that language, explainer overrides, framework examples
 ```
@@ -215,6 +216,20 @@ The build links them up and the student picks one in Settings ("I'm learning"). 
   〜てもいいですか); band 2 adds Shokyu II (〜んです, 〜ていただけますか, potential forms); bands 3-4 follow the TRY!
   N3-N1 grammar (cushion phrases, 〜ていただけないでしょうか, humble keigo).
 - Sources and their limits: [docs/sources.md](sources.md).
+
+## Course chapter tags (Malay)
+
+`packs/<setting>/targets/ms/course.json` says after which chapter of the Malay course (Cikgu Sensai, Kata-Kata; chapters 1 to 18) a learner can play an episode **at band 1**. It is read by Kata-Kata's bridge, not by the app, and it shows in no UI text, so the support-language files and `docs/translation-review.md` are unaffected. (These are course chapters, not the pack "chapters" in `pack.json`.)
+
+```json
+"grab_ride_chat": { "chapter": 17, "plannedChapter": 10, "firstMet": ["bangunan", "hampir", "jaket"] }
+```
+
+- `plannedChapter`: the chapter the Stage 2 plan links the episode to (Cikgu Sensai `docs/stage-2-plan.md` section 5).
+- `chapter`: the earliest chapter at which every word of the band 1 lines and choices that the Kata-Kata ledger places is placed (the ledger's lowest `ChN` in its Kata-Kata place column; a regular di-, -nya or -kah form uses its base's row). Never below `plannedChapter`.
+- `firstMet`: band 1 words the ledger does not place (no chapter, or no row at all), lower case, sorted: "met first in this episode". The tag does not claim these are taught by `chapter`. Names and single letters are left out.
+- The Malay lines are never edited to fit a tag. When the story changes, redo the check (`docs/STAGE-2-step6a-report.md` and `docs/STAGE-2-step6a-words.md` give the method and the lists); the build fails if a tagged episode is missing or a `firstMet` word no longer appears in the story.
+- Only episodes the plan links to a chapter are tagged so far (15 of 75). The ledger is Kata-Kata `content/ledger/malay-ledger.csv`.
 
 ## Support languages (Japanese, Malay)
 
