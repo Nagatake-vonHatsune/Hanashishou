@@ -155,7 +155,7 @@ for (const packId of packIds) {
 }
 
 // ---------- matching words to the ledger ----------
-const GATE = { di: 9, nya: 2, kah: 2 };
+const GATE = { di: 9, nya: 2, kah: 2, lah: 2 }; // lah: Sam, 14 Nov 2026 ("your call"): -lah forms like -kah
 interface Hit { word: string; row: LedgerRow | null; chapter: number | null; via?: string }
 
 /** One line → its words, each resolved to a ledger row (own row, else the base word of a regular di-, -nya or -kah form). */
@@ -181,6 +181,7 @@ function resolve(text: string): Hit[] {
     if (/^di[\p{L}]{3,}/u.test(t)) tries.push([t.slice(2), 'di-', GATE.di]);
     if (/[\p{L}]{3,}nya$/u.test(t)) tries.push([t.slice(0, -3), '-nya', GATE.nya]);
     if (/[\p{L}]{3,}kah$/u.test(t)) tries.push([t.slice(0, -3), '-kah', GATE.kah]);
+    if (/[\p{L}]{3,}lah$/u.test(t)) tries.push([t.slice(0, -3), '-lah', GATE.lah]);
     for (const [base, via, gate] of tries) {
       const row = phraseIndex.get(base);
       if (row) {

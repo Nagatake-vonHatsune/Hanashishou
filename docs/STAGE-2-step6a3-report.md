@@ -7,7 +7,7 @@
 - **Line fixes (task 1):** three Malay lines changed, one per dropped word: «baikan», «bergoreng», «sebelahkan». **«kesulitan» needed no change**: both uses (`card_blocked`, `wifi_down`) are official lines (a bank officer and a customer-service agent), which you said are fine. Build, 100 unit tests (which walk every path of every scene at all four bands) and the offline e2e all pass.
 - **Tag rule:** the six practice-pool rows now count as unplaced. **9 of 75 tags changed** (details below): all six chapter 18 scenes left chapter 18 (five to 17, `trio_movie_night` to 14), and four `firstMet` lists changed from the line fixes. New chapter spread: 14: 11, 15: 2, 16: 11, 17: 51, 18: 0.
 - **Audit committed:** `scripts/malay-audit.ts` (`npm run audit:malay`). With the step 6a-2 rule it reproduces all 75 committed tags and the 1005-word met-first list (groups 78 / 79 / 848) exactly.
-- **First bridge batch (task 2):** of the **846** group (c) words (no ledger row), **216** appear in 3 or more scenes. **33 are excluded** (14 fillers and particles, 4 English insertions, 10 minigame-instruction words, 5 forms of live ledger rows). The other **183** words become **181 rows** in `docs/STAGE-2-step6a3-bridge-batch1.csv` (two pairs are merged into one headword each). No row duplicates a live ledger row.
+- **First bridge batch (task 2):** of the **846** group (c) words (no ledger row), **216** appear in 3 or more scenes. **33 are excluded** (14 fillers and particles, 4 English insertions, 10 minigame-instruction words, 5 forms of live ledger rows). The other **183** words become **181 rows** in `docs/STAGE-2-step6a3-bridge-batch1.csv` (two pairs are merged into one headword each). No row duplicates a live ledger row. **These figures are superseded by the follow-up section below** (after Sam's answers: 832 / 212 / 26 excluded / 186 words / **184 rows**).
 - **Group (a):** 80 ledger rows (78 with no place, plus «hidup» L-1308 and «giliran» L-1309, which the new rule moves here) need only Jambatan cards in Kata-Kata step 6b.
 - **Stage 3 core candidates:** 30 words, listed below.
 
@@ -183,7 +183,7 @@ Everyday, high-frequency words in the batch that the course could teach as core 
 - **Excluded here but worth a look for Stage 3:** «sebut» (22; the verb "to say, pronounce") and «nota» (61), which have real dialogue use as well as minigame use; «hai» and «helo» (greetings); the particle «la» (and «lah», which is already a ledger item).
 - **Work-specific, later:** pelanggan (11), bahagian (10), pasukan (14), laporan (7), caj (7), sistem (4), polisi (4).
 
-## Questions for Sam
+## Questions for Sam (as asked; Sam's answers and what I did are in the next section)
 
 1. **«duduk sebelah DIA»** (`trio_road_trip`): I took «duduk sebelah» from your options, but with the capitalised DIA it can read as "sit next to her" rather than "take her side". Keep it, use «letak sebelah dia» (equally literal), or use a figurative form such as «Mestilah awak di sebelah DIA» (on her side)? I made no change beyond your list.
 2. **«baikan» in two Malay explainer strings** (`explain.yes_with_a_condition`, `note.ready.why` in `social/lang/ms.json` and `social/targets/ja/lang/ms.json`: "Jika baikan itu munasabah", "Bila baikan sepatutnya siap"). They are outside "the Malay scene files", so I left them. Shall I change them to «pembaikan» / «baik pulih» in a follow-up (and re-run `npm run lang:review`)?
@@ -192,6 +192,20 @@ Everyday, high-frequency words in the batch that the course could teach as core 
 5. **Coach-text words.** 31 batch rows (18 "not spoken" and 13 "mostly pattern-card or minigame lines", flagged in the CSV) are words learners meet in the app's own coaching lines rather than from characters. Keep all of them in the first batch, or defer these 31?
 6. **Tags.** I used the ledger's own «pe-», «pe(N)-» and «pe-an» (the brief's list had «pe-an» only) and «lex» for reduplications and compounds. Is that what the importer expects, or do you want everything folded into the brief's list?
 7. **Remainder of group (c):** 630 words remain (116 in two scenes, 514 in one scene), plus the pair partners «parkir», «pesawat», «mall». Next batch: the two-scene words, or wait until the first batch is in the ledger?
+
+## Follow-up: Sam's answers to the questions (14 Nov 2026)
+
+1. **«duduk sebelah DIA»:** OK, kept.
+2. **«baikan» in the explainer strings:** done. `explain.yes_with_a_condition` and `note.ready.why` in `social/lang/ms.json` and `social/targets/ja/lang/ms.json` now say «kerja baik pulih» ("Jika kerja baik pulih itu munasabah", "Bila kerja baik pulih sepatutnya siap."). `npm run lang:review` re-run. No «baikan» is left in the repo.
+3. **-lah forms (Sam: "your call"):** I made -lah a regular form like -kah and -nya (gate 2, base word's row) in `scripts/malay-audit.ts` and AUTHORING.md. Reason: it is the same kind of regular particle form, and the stories use it widely (14 distinct forms in 23 scenes: «mestilah», «itulah», «cakaplah», «apalah», «baguslah», «tolonglah», «rehatlah», «jadilah» and others). **Effect: no chapter changes; 23 `firstMet` lists lose the -lah word** (e.g. `wifi_down` −«mestilah», `ask_directions` −«baguslah», «cakaplah», `trio_road_trip` −«mestilah», «tolonglah»). Met-first words 1005 → 991; group (c) 846 → 832; (a) 80 and (b) 79 unchanged. The five rows I had excluded as forms of live rows are now handled by the rule: «mestilah», «itulah», «cakaplah», «apalah» no longer appear in group (c) at all; «baharu» still needs the alias on L-0195.
+4. **«sebut», «nota», «ayat» and «baharu»:** "Sure": the three are back in the batch as rows (flags say where they are used) and «baharu» stays an alias on L-0195 for Kata-Kata step 6b, not a row.
+5. **Coach-text words:** OK, all 31 stay.
+6. **"It's ok to put in character lines":** I could not match this to question 6 (tags), so I made no change for it. See the question below.
+7. **Remainder of group (c):** not answered; no second batch started.
+
+**Updated batch numbers:** group (c) is **832** words: 506 in one scene, 114 in two, **212 in three or more**. Excluded: 26 (14 fillers and particles; 4 English insertions; 7 minigame-instruction words: «perkataan», «bina», «demi», «susun», «urutan», «frasa», «permintaan»; and «baharu»). That leaves **186 words → 184 rows** (affix tag: root 117, -kan 14, lex 10, se- 10, -an 9, -nya 4, meN- 4, pe(N)- 4, pe-an 4, pe- 2, ter- 2, ber- 2, ke-an 1, chunk 1; home pack: social 83, daily-life 43, office 29, home-condo 20, health 9). Remaining in group (c) for a later batch: 620 words (506 + 114).
+
+**Question still open:** your sixth answer ("It's ok to put in character lines"): did you mean that the words flagged as coach text (appear only in narration, pattern cards or minigame lines) may be put into character lines later, or something about the affix tags (question 6)? If it is the first, I can do that as its own step (it would change Malay lines and tags, so I have not started it). For the tags, I kept the ledger's own «pe-», «pe(N)-», «pe-an» and «lex».
 
 ## Checks and not verified
 
