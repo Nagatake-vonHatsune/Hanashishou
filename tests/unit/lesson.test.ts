@@ -5,7 +5,7 @@ import { describe, expect, it } from 'vitest';
 import fs from 'node:fs';
 import path from 'node:path';
 import {
-  checkLesson, choiceScore, flatten, lessonStats, MIN_ITEMS, NOTE_MAX_WORDS, optionVerdict, reviewCsv, stageStarts, usSpellings, wordCount,
+  checkLesson, choiceScore, flatten, lessonItems, lessonStats, MIN_ITEMS, NOTE_MAX_WORDS, optionVerdict, reviewCsv, stageStarts, usSpellings, wordCount,
 } from '../../src/focus/lesson';
 import { checkAllLessons } from '../../scripts/lesson-content';
 import { ERROR_TYPES, LESSON_FORMATS, type GrammarPack, type Lesson, type LessonItem } from '../../src/focus/types';
@@ -48,11 +48,11 @@ describe('scoring and steps', () => {
   });
 });
 
-describe('the lessons (three Focus, four Business)', () => {
+describe('the lessons (three Focus, four Business, four Daily life)', () => {
   it('pass the checker', () => {
     const res = checkAllLessons(CONTENT, ['ja', 'ms']);
     expect(res.errors).toEqual([]);
-    expect(res.lessons).toHaveLength(7);
+    expect(res.lessons).toHaveLength(11);
   });
   it('the Business lessons are grouped, have no pack, and come after the Focus lessons', () => {
     const res = checkAllLessons(CONTENT, ['ja', 'ms']);
@@ -61,6 +61,21 @@ describe('the lessons (three Focus, four Business)', () => {
     expect(biz.every((l) => !l.pack)).toBe(true);
     const lastFocus = Math.max(...res.lessons.filter((l) => !l.group).map((l) => l.order));
     expect(biz.every((l) => l.order > lastFocus)).toBe(true);
+  });
+  it('the Daily life lessons are grouped, have no pack, and come after the Business lessons', () => {
+    const res = checkAllLessons(CONTENT, ['ja', 'ms']);
+    const daily = res.lessons.filter((l) => l.group === 'daily').sort((a, b) => a.order - b.order);
+    expect(daily.map((l) => l.id)).toEqual(['daily-home', 'daily-services', 'daily-health', 'daily-social']);
+    expect(daily.every((l) => !l.pack)).toBe(true);
+    const lastBiz = Math.max(...res.lessons.filter((l) => l.group === 'business').map((l) => l.order));
+    expect(daily.every((l) => l.order > lastBiz)).toBe(true);
+  });
+  it('"costs is" and "costs has" are subject–verb agreement errors', () => {
+    const res = checkAllLessons(CONTENT, ['ja', 'ms']);
+    const opts = res.lessons.flatMap((l) => lessonItems(l).flatMap(({ item }) => item.options));
+    for (const t of ['Compared with last quarter, costs is up 4%.', "We can't go below RM19, because our costs has increased."])
+      expect(opts.find((o) => o.text === t)?.error, t).toBe('agreement');
+    expect(ERROR_TYPES).toContain('agreement');
   });
   for (const f of files) {
     it(`${f}: ≥ ${MIN_ITEMS} items, every format, ≥ 25% wrong, 25 to 30 minutes, full translations`, () => {

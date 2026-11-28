@@ -1,0 +1,1720 @@
+{
+ "id": "daily-home",
+ "group": "daily",
+ "icon": "🏢",
+ "order": 8,
+ "title": {
+  "en": "Home and condo",
+  "ja": "住まいとコンドミニアム",
+  "ja_en": "Home and condominium",
+  "ms": "Rumah dan kondominium"
+ },
+ "summary": {
+  "en": "Report a problem to the management office, book and brief a contractor, and sort things out with the neighbours, in a condo in Klang Valley.",
+  "ja": "管理事務所に不具合を伝え、業者を手配して説明し、隣人とうまく話をつける。クランバレーのコンドミニアムでの場面です。",
+  "ja_en": "Report problems to the management office, arrange and explain things to contractors, and work things out with neighbours. Scenes in a condominium in the Klang Valley.",
+  "ms": "Laporkan masalah kepada pejabat pengurusan, tempah dan terangkan kepada kontraktor, dan selesaikan hal dengan jiran, di sebuah kondo di Lembah Klang."
+ },
+ "goal": {
+  "en": "Explain what is wrong at home and how long it has been like that, ask for a visit politely, and raise a problem with a neighbour without starting a quarrel.",
+  "ja": "家で何が問題で、いつからそうなのかを説明し、ていねいに来てもらうよう頼み、けんかにならずに隣人に問題を伝えられる。",
+  "ja_en": "You can explain what's wrong at home and since when, ask politely for someone to come, and bring up a problem with a neighbour without a fight.",
+  "ms": "Terangkan apa yang rosak di rumah dan sudah berapa lama, minta lawatan dengan sopan, dan bangkitkan masalah dengan jiran tanpa bertengkar."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Talk about your home in Malaysia. Then two quick pairs and a message to the guardhouse with one slip.",
+    "ja": "マレーシアでの住まいについて話しましょう。そのあと短い2択2問と、ミスが1つある守衛所へのメッセージです。",
+    "ja_en": "Let's talk about where you live in Malaysia. After that, two short two-choice questions and a message to the guardhouse with one mistake.",
+    "ms": "Bercakap tentang rumah anda di Malaysia. Kemudian dua pasangan pantas dan satu mesej kepada pondok pengawal yang ada satu kesilapan."
+   },
+   "teacher": {
+    "en": "Ask: what has broken in your home this year, and who fixed it? Write two or three problems on the board for later.",
+    "ja": "「今年、家で何が壊れた？だれが直した？」と聞きましょう。問題を2〜3個板書しておき、あとで使います。",
+    "ja_en": "Ask 'What broke in your home this year? Who fixed it?' Write two or three problems on the board and use them later.",
+    "ms": "Tanya: apa yang rosak di rumah anda tahun ini, dan siapa yang membaikinya? Tulis dua atau tiga masalah di papan untuk digunakan kemudian."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "hom-w1",
+     "band": 2,
+     "task": {
+      "en": "Your home in Malaysia. Answer the three questions with examples.",
+      "ja": "マレーシアでの住まい。3つの質問に例を挙げて答えましょう。",
+      "ja_en": "Your home in Malaysia. Let's answer the three questions with examples.",
+      "ms": "Rumah anda di Malaysia. Jawab tiga soalan dengan contoh."
+     },
+     "questions": [
+      "Where do you live: a condo, an apartment or a house?",
+      "What do you like about it?",
+      "What has gone wrong at home, and who fixed it?"
+     ],
+     "phrases": [
+      "I live in a condo in...",
+      "What I like is...",
+      "Last month, the... broke.",
+      "The management office sent..."
+     ],
+     "models": {
+      "2": "I live in a condo in Mont Kiara. I like the pool and the gym. Last month, the aircon broke. The management office sent a technician.",
+      "3": "I live in a condo in Mont Kiara, on the 12th floor. What I like is the view and the pool. Last month the aircon in my bedroom stopped working, so I called the management office and they sent a technician the next day.",
+      "4": "I rent a two-bedroom condo in Mont Kiara, mainly because it's close to the international school and the office. What I like most is the security and the pool. The only real problem so far was a leak from the unit upstairs: it took the management office about a week to sort out, because the owner was overseas."
+     }
+    },
+    {
+     "id": "hom-l01",
+     "kind": "pair",
+     "band": 2,
+     "context": "Calling the management office",
+     "options": [
+      {
+       "text": "The air conditioner in my bedroom isn't working.",
+       "meaning": {
+        "en": "air conditioner = the machine that cools a room; people in Malaysia usually say 'aircon'.",
+        "ja": "air conditioner ＝ 部屋を冷やす機械。マレーシアではふつう aircon と言う。",
+        "ja_en": "air conditioner = the machine that cools a room. In Malaysia people usually say aircon."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "The cooler in my bedroom isn't working.",
+       "meaning": {
+        "en": "cooler = a box that keeps drinks cold; for クーラー say 'aircon'.",
+        "ja": "cooler ＝ 飲み物を冷やしておく箱。クーラーは aircon と言う。",
+        "ja_en": "cooler = a box that keeps drinks cold. For kuuraa say aircon."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "In English a \"cooler\" is a box for cold drinks. For クーラー, say \"aircon\" or \"air conditioner\".",
+        "ja": "英語の cooler は飲み物を冷やす箱です。クーラーは aircon か air conditioner と言いましょう。",
+        "ja_en": "In English, cooler is a box for cold drinks. For kuuraa, say aircon or air conditioner.",
+        "ms": "Dalam bahasa Inggeris, \"cooler\" ialah kotak untuk minuman sejuk. Untuk クーラー, sebut \"aircon\" atau \"air conditioner\"."
+       },
+       "fix": "The aircon in my bedroom isn't working.",
+       "review": "An \"air cooler\" (a fan that blows over water) is sold in Malaysia, so \"the cooler\" could be understood; for a split-unit aircon it is the false friend クーラー."
+      }
+     ]
+    },
+    {
+     "id": "hom-l02",
+     "kind": "pair",
+     "band": 2,
+     "context": "Your neighbour's renovation starts at 8 a.m. on Sunday",
+     "options": [
+      {
+       "text": "Hi, sorry to bother you. Would it be possible to start the drilling a bit later on Sundays?",
+       "meaning": {
+        "en": "Would it be possible…? = a soft request; it leaves the neighbour room to agree.",
+        "ja": "Would it be possible…? ＝ やわらかい依頼。相手が受け入れやすい。",
+        "ja_en": "Would it be possible…? = a soft request. Easy for the neighbour to accept."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "You're too noisy. Stop the drilling on Sundays.",
+       "meaning": {
+        "en": "Stop the drilling = a bare order; good English, but it starts a quarrel with a neighbour.",
+        "ja": "Stop the drilling ＝ むき出しの命令。英語は正しいが、隣人とけんかになる。",
+        "ja_en": "Stop the drilling = a bare order. Correct English, but it starts a fight with the neighbour."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct English, but a bare order to a neighbour sounds hostile. Apologise, then ask: \"Would it be possible to start a bit later?\"",
+        "ja": "英語は正しいですが、隣人へのむき出しの命令は敵意があるように聞こえます。謝ってから頼みましょう：Would it be possible to start a bit later?",
+        "ja_en": "The English is correct, but a bare order to a neighbour sounds hostile. Apologise, then ask: Would it be possible to start a bit later?",
+        "ms": "Bahasa Inggerisnya betul, tetapi arahan terus kepada jiran kedengaran bermusuhan. Minta maaf, kemudian minta: \"Would it be possible to start a bit later?\""
+       },
+       "fix": "Sorry to bother you, but would it be possible to start the drilling a bit later on Sundays?"
+      }
+     ]
+    },
+    {
+     "id": "hom-l03",
+     "kind": "slip",
+     "band": 2,
+     "context": "Haruka messages the guardhouse at night",
+     "options": [
+      {
+       "text": "Good evening. I'm in unit 12-3A.",
+       "meaning": {
+        "en": "unit 12-3A = the flat's number: floor 12, unit 3A.",
+        "ja": "unit 12-3A ＝ 部屋番号。12階の3A。",
+        "ja_en": "unit 12-3A = the flat number. Floor 12, 3A."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Is leaking from the kitchen ceiling.",
+       "meaning": {
+        "en": "Water is leaking = English needs a subject: 'Water is…' or 'It's…'.",
+        "ja": "Water is leaking ＝ 英語には主語が必要：Water is… か It's…。",
+        "ja_en": "Water is leaking = English needs a subject. Water is… or It's…."
+       },
+       "verdict": "wrong",
+       "error": "dropped_subject",
+       "note": {
+        "en": "English needs a subject. Say what is leaking: \"Water is leaking from the kitchen ceiling.\"",
+        "ja": "英語には主語が必要です。何が漏れているかを言いましょう：Water is leaking from the kitchen ceiling.",
+        "ja_en": "English needs a subject. Say what is leaking: Water is leaking from the kitchen ceiling.",
+        "ms": "Bahasa Inggeris memerlukan subjek. Sebut apa yang bocor: \"Water is leaking from the kitchen ceiling.\""
+       },
+       "fix": "Water is leaking from the kitchen ceiling."
+      },
+      {
+       "text": "Could someone come and have a look tonight?",
+       "meaning": {
+        "en": "have a look = check something quickly to see the problem.",
+        "ja": "have a look ＝ 問題を見るためにちょっと確認する。",
+        "ja_en": "have a look = check briefly to see the problem."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese drops the subject when it is obvious (天井から漏れています). English needs one: \"Water is leaking\" or \"It's leaking\".",
+      "ja": "日本語では分かりきった主語を省きます（天井から漏れています）。英語では Water is leaking や It's leaking のように主語が必要です。",
+      "ja_en": "In Japanese an obvious subject is left out (it's leaking from the ceiling). In English a subject is needed, like Water is leaking or It's leaking.",
+      "ms": "Bahasa Jepun meninggalkan subjek apabila ia jelas (天井から漏れています). Bahasa Inggeris memerlukannya: \"Water is leaking\" atau \"It's leaking\"."
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Listen to Haruka calling the management office about a leak. Notice the highlighted phrases, then check what you noticed.",
+    "ja": "Haruka が水漏れについて管理事務所に電話します。色のついた表現に注目してから、気づいたことを確認しましょう。",
+    "ja_en": "Haruka phones the management office about a water leak. Pay attention to the coloured expressions, then check what you noticed.",
+    "ms": "Dengar Haruka menelefon pejabat pengurusan tentang kebocoran. Perhatikan frasa yang ditonjolkan, kemudian semak apa yang anda perasan."
+   },
+   "teacher": {
+    "en": "Play the call (P). Ask: how does Haruka say how long the leak has been going on? How does she ask for a time?",
+    "ja": "電話を再生（P）して「Haruka は水漏れがどのくらい続いているかをどう言った？時間はどう頼んだ？」と聞きましょう。",
+    "ja_en": "Play the call (P) and ask 'How did Haruka say how long the leak has continued? How did she ask for a time?'",
+    "ms": "Mainkan panggilan (P). Tanya: bagaimana Haruka menyatakan berapa lama kebocoran berlaku? Bagaimana dia meminta masa?"
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "hom-m1",
+     "title": {
+      "en": "Reporting a leak to the management office",
+      "ja": "管理事務所に水漏れを伝える",
+      "ja_en": "Reporting a water leak to the management office",
+      "ms": "Melaporkan kebocoran kepada pejabat pengurusan"
+     },
+     "lines": [
+      {
+       "speaker": "Haruka",
+       "text": "Hi, **I'm calling from unit 12-3A**. **There's a leak** in my bathroom ceiling."
+      },
+      {
+       "speaker": "Encik Farid",
+       "text": "Oh dear. Since when?"
+      },
+      {
+       "speaker": "Haruka",
+       "text": "**It's been dripping since** last night, and **it's getting worse**."
+      },
+      {
+       "speaker": "Encik Farid",
+       "text": "It may be coming from the unit above. I'll send our technician."
+      },
+      {
+       "speaker": "Haruka",
+       "text": "Thank you. **Would it be possible for him to come** before noon? **I'm working from home** today."
+      },
+      {
+       "speaker": "Encik Farid",
+       "text": "He can come at eleven."
+      },
+      {
+       "speaker": "Haruka",
+       "text": "Great. **Could you let me know** if it's coming from upstairs? **I'd appreciate it.**"
+      },
+      {
+       "speaker": "Encik Farid",
+       "text": "Of course. We'll keep you posted."
+      }
+     ],
+     "points": [
+      {
+       "en": "Say where you live and what the problem is: \"I'm calling from unit 12-3A. There's a leak in...\"",
+       "ja": "どこに住んでいて何が問題かを言う：I'm calling from unit 12-3A. There's a leak in...",
+       "ja_en": "Say where you live and what the problem is: I'm calling from unit 12-3A. There's a leak in...",
+       "ms": "Sebut di mana anda tinggal dan apa masalahnya: \"I'm calling from unit 12-3A. There's a leak in...\""
+      },
+      {
+       "en": "A problem that started before and is still going on: \"It's been dripping since last night.\"",
+       "ja": "前に始まって今も続いている問題：It's been dripping since last night.",
+       "ja_en": "A problem that started before and still continues: It's been dripping since last night.",
+       "ms": "Masalah yang bermula dahulu dan masih berterusan: \"It's been dripping since last night.\""
+      },
+      {
+       "en": "Ask for a time politely and give a reason: \"Would it be possible for him to come before noon? I'm working from home today.\"",
+       "ja": "理由を添えて、ていねいに時間を頼む：Would it be possible for him to come before noon? I'm working from home today.",
+       "ja_en": "Ask for a time politely with a reason: Would it be possible for him to come before noon? I'm working from home today.",
+       "ms": "Minta masa dengan sopan dan beri sebab: \"Would it be possible for him to come before noon? I'm working from home today.\""
+      },
+      {
+       "en": "Close by asking for news: \"Could you let me know...? I'd appreciate it.\"",
+       "ja": "知らせを頼んで終える：Could you let me know...? I'd appreciate it.",
+       "ja_en": "Finish by asking to be told: Could you let me know...? I'd appreciate it.",
+       "ms": "Tutup dengan meminta berita: \"Could you let me know...? I'd appreciate it.\""
+      }
+     ]
+    },
+    {
+     "id": "hom-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "Telling the office how long the machine has been broken",
+     "prompt": "Which ones work?",
+     "options": [
+      {
+       "text": "The washing machine has been broken since Monday.",
+       "meaning": {
+        "en": "has been broken since = broken from Monday until now.",
+        "ja": "has been broken since ＝ 月曜日から今までずっと壊れている。",
+        "ja_en": "has been broken since = broken from Monday up to now."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "The washing machine stopped working on Monday, and it still isn't fixed.",
+       "meaning": {
+        "en": "stopped … still isn't = when it started, then the situation now.",
+        "ja": "stopped … still isn't ＝ 始まった時と、今の状況。",
+        "ja_en": "stopped … still isn't = when it began, and the situation now."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "The washing machine is broken since Monday.",
+       "meaning": {
+        "en": "since Monday = from then until now, so 'has been', not 'is'.",
+        "ja": "since Monday ＝ その時から今まで。is ではなく has been。",
+        "ja_en": "since Monday = from then until now. has been, not is."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "With \"since\", use the present perfect: \"has been broken since Monday\".",
+        "ja": "since と一緒には現在完了を使います：has been broken since Monday。",
+        "ja_en": "With since, use the present perfect: has been broken since Monday.",
+        "ms": "Dengan \"since\", gunakan present perfect: \"has been broken since Monday\"."
+       },
+       "fix": "The washing machine has been broken since Monday."
+      }
+     ]
+    },
+    {
+     "id": "hom-l05",
+     "kind": "pair",
+     "band": 2,
+     "context": "Booking the contractor",
+     "options": [
+      {
+       "text": "Could you come on Saturday morning?",
+       "meaning": {
+        "en": "on Saturday morning = 'on' with a day, even with 'morning' after it.",
+        "ja": "on Saturday morning ＝ 曜日には on。後ろに morning があっても on。",
+        "ja_en": "on Saturday morning = on with a day. Even with morning after it, on."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Could you come in Saturday morning?",
+       "meaning": {
+        "en": "on Saturday morning = 'in the morning', but with a named day it becomes 'on'.",
+        "ja": "on Saturday morning ＝ in the morning でも、曜日がつくと on になる。",
+        "ja_en": "on Saturday morning = it's in the morning, but with a day name it becomes on."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "With a named day, use \"on\", even with \"morning\": \"on Saturday morning\".",
+        "ja": "曜日がつくときは、morning があっても on を使います：on Saturday morning。",
+        "ja_en": "When there is a day name, use on even with morning: on Saturday morning.",
+        "ms": "Dengan nama hari, gunakan \"on\", walaupun ada \"morning\": \"on Saturday morning\"."
+       },
+       "fix": "Could you come on Saturday morning?"
+      }
+     ]
+    },
+    {
+     "id": "hom-l06",
+     "kind": "spot",
+     "band": 2,
+     "context": "Telling the contractor what is wrong",
+     "options": [
+      {
+       "text": "The toilet don't flush properly.",
+       "meaning": {
+        "en": "doesn't = 'the toilet' is one thing, so 'doesn't', not 'don't'.",
+        "ja": "doesn't ＝ the toilet は1つなので don't ではなく doesn't。",
+        "ja_en": "doesn't = the toilet is one thing, so doesn't, not don't."
+       },
+       "verdict": "wrong",
+       "error": "agreement",
+       "note": {
+        "en": "One toilet takes \"doesn't\": \"The toilet doesn't flush properly.\"",
+        "ja": "トイレ1つなら doesn't です：The toilet doesn't flush properly.",
+        "ja_en": "For one toilet, it's doesn't: The toilet doesn't flush properly.",
+        "ms": "Satu tandas menggunakan \"doesn't\": \"The toilet doesn't flush properly.\""
+       },
+       "fix": "The toilet doesn't flush properly."
+      },
+      {
+       "text": "The toilet doesn't flush properly.",
+       "meaning": {
+        "en": "flush = send water through the toilet to empty it.",
+        "ja": "flush ＝ トイレの水を流す。",
+        "ja_en": "flush = run water through the toilet."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "The toilet isn't flushing properly, and it keeps running.",
+       "meaning": {
+        "en": "keeps running = the water doesn't stop after you flush.",
+        "ja": "keeps running ＝ 流したあと水が止まらない。",
+        "ja_en": "keeps running = the water doesn't stop after flushing."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "hom-l07",
+     "kind": "slip",
+     "band": 3,
+     "context": "Haruka explains the problems to Mr Tan, the contractor",
+     "options": [
+      {
+       "text": "The tap in the kitchen keeps dripping.",
+       "meaning": {
+        "en": "tap = what you turn to get water; 'keeps dripping' = the drops don't stop.",
+        "ja": "tap ＝ 蛇口。keeps dripping ＝ しずくが止まらない。",
+        "ja_en": "tap = faucet. keeps dripping = the drops don't stop."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I've tried closing it tightly, but it still drips.",
+       "meaning": {
+        "en": "I've tried … = I did this already; it didn't solve the problem.",
+        "ja": "I've tried … ＝ もうやってみたが、解決しなかった。",
+        "ja_en": "I've tried … = already tried it, but it didn't solve it."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Also, I'd like to do a reform of the bathroom next year.",
+       "meaning": {
+        "en": "renovate = repair and improve a room; 'reform' means changing a system or law.",
+        "ja": "renovate ＝ 部屋を修理して良くする。reform は制度や法律を変えること。",
+        "ja_en": "renovate = repair and improve a room. reform means changing a system or a law."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "In English \"reform\" means changing a system or law. For リフォーム, say \"renovate the bathroom\".",
+        "ja": "英語の reform は制度や法律を変えることです。リフォームは renovate the bathroom と言いましょう。",
+        "ja_en": "In English, reform means changing a system or law. For rifoomu, say renovate the bathroom.",
+        "ms": "Dalam bahasa Inggeris, \"reform\" bermaksud mengubah sistem atau undang-undang. Untuk リフォーム, sebut \"renovate the bathroom\"."
+       },
+       "fix": "Also, I'd like to renovate the bathroom next year."
+      },
+      {
+       "text": "Could you give me a quote for that too?",
+       "meaning": {
+        "en": "quote = the price they will charge, given before the work.",
+        "ja": "quote ＝ 見積もり。作業の前に出す値段。",
+        "ja_en": "quote = an estimate. The price given before the work."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "リフォーム comes from \"reform\", but in English that word is for laws, systems and people. Homes are \"renovated\" or \"done up\".",
+      "ja": "リフォームは reform から来ていますが、英語の reform は法律・制度・人に使います。家は renovate または do up と言います。",
+      "ja_en": "Rifoomu comes from reform, but English reform is used for laws, systems and people. For homes, say renovate or do up.",
+      "ms": "リフォーム berasal daripada \"reform\", tetapi dalam bahasa Inggeris perkataan itu untuk undang-undang, sistem dan orang. Untuk rumah, sebut \"renovated\" atau \"done up\"."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Eighteen short items: the guardhouse, the office, the contractor and the neighbours. Read every explanation, even when you are right.",
+    "ja": "短い問題が18問：守衛所、管理事務所、業者、隣人。正解のときも、説明は全部読みましょう。",
+    "ja_en": "18 short questions: the guardhouse, the management office, contractors, neighbours. Even when you're right, read all the explanations.",
+    "ms": "Lapan belas soalan ringkas: pondok pengawal, pejabat pengurusan, kontraktor dan jiran. Baca setiap penerangan, walaupun anda betul."
+   },
+   "teacher": {
+    "en": "For the neighbour items, ask two learners to act them out: one says the blunt line, the other reacts honestly. Then try the softer line.",
+    "ja": "隣人の問題では2人に演じてもらいましょう。1人がぶっきらぼうな文を言い、もう1人は正直に反応します。そのあとやわらかい文を試します。",
+    "ja_en": "For the neighbour questions, have two people act them out. One says the blunt line and the other reacts honestly. Then try the soft line.",
+    "ms": "Untuk soalan jiran, minta dua pelajar berlakon: seorang menyebut ayat yang kasar, seorang lagi bertindak balas dengan jujur. Kemudian cuba ayat yang lebih lembut."
+   },
+   "steps": [
+    {
+     "id": "hom-l08",
+     "kind": "pair",
+     "band": 2,
+     "context": "At the guardhouse: a friend is visiting",
+     "options": [
+      {
+       "text": "My friend is coming at seven. Could you let her in?",
+       "meaning": {
+        "en": "let her in = allow her to come in through the gate.",
+        "ja": "let her in ＝ 門から中に入れてあげる。",
+        "ja_en": "let her in = let her come in through the gate."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "My friend is coming at seven. Could you let in her?",
+       "meaning": {
+        "en": "let her in = a pronoun goes between 'let' and 'in'.",
+        "ja": "let her in ＝ 代名詞は let と in の間に入る。",
+        "ja_en": "let her in = a pronoun goes between let and in."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "With a pronoun, put it in the middle: \"let her in\", not \"let in her\".",
+        "ja": "代名詞は真ん中に置きます：let in her ではなく let her in。",
+        "ja_en": "Put a pronoun in the middle: let her in, not let in her.",
+        "ms": "Dengan kata ganti nama, letakkan di tengah: \"let her in\", bukan \"let in her\"."
+       },
+       "fix": "My friend is coming at seven. Could you let her in?"
+      }
+     ]
+    },
+    {
+     "id": "hom-l09",
+     "kind": "choice",
+     "band": 3,
+     "context": "Asking the management office about the rules",
+     "prompt": "Which questions work?",
+     "options": [
+      {
+       "text": "Can I put my bicycle in the car park?",
+       "meaning": {
+        "en": "car park = the area where cars are left; British for 'parking lot'.",
+        "ja": "car park ＝ 駐車場。イギリス英語の言い方。",
+        "ja_en": "car park = parking area. The British English way to say it."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Are residents allowed to keep bicycles in the car park?",
+       "meaning": {
+        "en": "are … allowed to = asks what the rules permit.",
+        "ja": "are … allowed to ＝ 規則で許されているかを聞く。",
+        "ja_en": "are … allowed to = asks whether the rules permit it."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Is it OK to put my bicycle in car park?",
+       "meaning": {
+        "en": "the car park = the one in this building, so it needs 'the'.",
+        "ja": "the car park ＝ この建物の駐車場なので the が必要。",
+        "ja_en": "the car park = the one in this building, so the is needed."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "The building's own car park needs \"the\": \"in the car park\".",
+        "ja": "その建物の駐車場には the をつけます：in the car park。",
+        "ja_en": "The building's car park takes the: in the car park.",
+        "ms": "Tempat letak kereta bangunan itu sendiri memerlukan \"the\": \"in the car park\"."
+       },
+       "fix": "Is it OK to put my bicycle in the car park?"
+      }
+     ]
+    },
+    {
+     "id": "hom-l10",
+     "kind": "pair",
+     "band": 2,
+     "context": "Chatting with your new neighbour in the lift",
+     "options": [
+      {
+       "text": "I'm still waiting for my furniture from Japan.",
+       "meaning": {
+        "en": "furniture = tables, beds and chairs together; uncountable, so no -s.",
+        "ja": "furniture ＝ 机・ベッド・いすなどの家具全体。不可算なので -s なし。",
+        "ja_en": "furniture = tables, beds, chairs and so on. Uncountable, so no -s."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'm still waiting for my furnitures from Japan.",
+       "meaning": {
+        "en": "furniture = uncountable; for one item say 'a piece of furniture'.",
+        "ja": "furniture ＝ 不可算。1つなら a piece of furniture。",
+        "ja_en": "furniture = uncountable. For one item, a piece of furniture."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "\"Furniture\" has no plural: \"my furniture\", or \"some pieces of furniture\".",
+        "ja": "furniture に複数形はありません：my furniture、または some pieces of furniture。",
+        "ja_en": "furniture has no plural: my furniture, or some pieces of furniture.",
+        "ms": "\"Furniture\" tiada bentuk jamak: \"my furniture\", atau \"some pieces of furniture\"."
+       },
+       "fix": "I'm still waiting for my furniture from Japan."
+      }
+     ]
+    },
+    {
+     "id": "hom-l11",
+     "kind": "spot",
+     "band": 3,
+     "context": "Writing to the management office about noise",
+     "options": [
+      {
+       "text": "The unit above make a loud noise every night after midnight.",
+       "meaning": {
+        "en": "makes = 'the unit above' is one, so the verb needs -s.",
+        "ja": "makes ＝ the unit above は1つなので動詞に -s が必要。",
+        "ja_en": "makes = the unit above is one, so the verb needs -s."
+       },
+       "verdict": "wrong",
+       "error": "agreement",
+       "note": {
+        "en": "\"The unit above\" is singular, so add -s: \"The unit above makes a loud noise...\"",
+        "ja": "the unit above は単数なので -s をつけます：The unit above makes a loud noise...",
+        "ja_en": "the unit above is singular, so add -s: The unit above makes a loud noise...",
+        "ms": "\"The unit above\" tunggal, jadi tambah -s: \"The unit above makes a loud noise...\""
+       },
+       "fix": "The unit above makes a loud noise every night after midnight."
+      },
+      {
+       "text": "The unit above makes a loud noise every night after midnight.",
+       "meaning": {
+        "en": "makes a noise = produces a sound; 'every night' = again and again.",
+        "ja": "makes a noise ＝ 音を立てる。every night ＝ 毎晩くり返し。",
+        "ja_en": "makes a noise = makes a sound. every night = repeatedly every night."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "There's been a lot of noise from the unit above after midnight.",
+       "meaning": {
+        "en": "There's been = it has happened again and again up to now.",
+        "ja": "There's been ＝ 今までくり返し起きている。",
+        "ja_en": "There's been = it has happened repeatedly up to now."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "hom-l12",
+     "kind": "pair",
+     "band": 3,
+     "context": "The guard can't reach you",
+     "options": [
+      {
+       "text": "The intercom in my unit isn't working, so the guard can't call me.",
+       "meaning": {
+        "en": "intercom = the speaker by the door for talking to the guard or visitors.",
+        "ja": "intercom ＝ ドアのそばの、守衛や来客と話す通話機。",
+        "ja_en": "intercom = the device by the door for talking with the guard or visitors."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "The interphone in my unit isn't working, so the guard can't call me.",
+       "meaning": {
+        "en": "intercom = the door speaker; 'interphone' is the Japanese English word.",
+        "ja": "intercom ＝ ドアの通話機。interphone は和製英語。",
+        "ja_en": "intercom = the door device. interphone is Japanese-made English."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "For インターホン, English speakers say \"intercom\".",
+        "ja": "インターホンは英語では intercom と言います。",
+        "ja_en": "For intaahon, English speakers say intercom.",
+        "ms": "Untuk インターホン, penutur bahasa Inggeris menyebut \"intercom\"."
+       },
+       "fix": "The intercom in my unit isn't working, so the guard can't call me.",
+       "review": "\"Interphone\" appears in some Asian English and in product names, so a Malaysian guard may understand it; standard English says \"intercom\"."
+      }
+     ]
+    },
+    {
+     "id": "hom-l13",
+     "kind": "slip",
+     "band": 2,
+     "context": "Haruka messages her landlord, Mr Wong",
+     "options": [
+      {
+       "text": "Hi Mr Wong, sorry to message you so early.",
+       "meaning": {
+        "en": "sorry to message you so early = an apology for the time.",
+        "ja": "sorry to message you so early ＝ 時間が早いことへのおわび。",
+        "ja_en": "sorry to message you so early = an apology for the early hour."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Fridge stopped working this morning.",
+       "meaning": {
+        "en": "the fridge = the one in your flat, so it needs 'the'.",
+        "ja": "the fridge ＝ 自分の部屋の冷蔵庫なので the が必要。",
+        "ja_en": "the fridge = the one in your flat, so the is needed."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "Your own fridge is a known, single thing, so say \"the fridge\".",
+        "ja": "自分の部屋の冷蔵庫は分かっている1つのものなので the fridge と言います。",
+        "ja_en": "The fridge in your flat is a known single thing, so say the fridge.",
+        "ms": "Peti sejuk anda ialah benda tunggal yang diketahui, jadi sebut \"the fridge\"."
+       },
+       "fix": "The fridge stopped working this morning."
+      },
+      {
+       "text": "All the food inside is getting warm.",
+       "meaning": {
+        "en": "getting warm = slowly becoming warmer.",
+        "ja": "getting warm ＝ だんだん温かくなっている。",
+        "ja_en": "getting warm = gradually becoming warmer."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Could you send someone to look at it today?",
+       "meaning": {
+        "en": "look at it = check it to find the problem.",
+        "ja": "look at it ＝ 問題を見つけるために調べる。",
+        "ja_en": "look at it = check it to find the problem."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese has no \"the\", so a message often starts with a bare noun (冷蔵庫が…). In English, a known single thing takes \"the\": \"the fridge\".",
+      "ja": "日本語には the がないので、メッセージを名詞だけで始めがちです（冷蔵庫が…）。英語では分かっている1つのものに the をつけます：the fridge。",
+      "ja_en": "Japanese has no the, so messages tend to start with just a noun (the fridge is...). In English, a known single thing takes the: the fridge.",
+      "ms": "Bahasa Jepun tiada \"the\", jadi mesej sering bermula dengan kata nama sahaja (冷蔵庫が…). Dalam bahasa Inggeris, benda tunggal yang diketahui menerima \"the\": \"the fridge\"."
+     }
+    },
+    {
+     "id": "hom-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "Someone has parked in your bay",
+     "prompt": "Which ones are polite enough for a neighbour?",
+     "options": [
+      {
+       "text": "Sorry, is this your car? I think it's in my parking bay.",
+       "meaning": {
+        "en": "parking bay = the marked space for one car.",
+        "ja": "parking bay ＝ 1台分の区切られた駐車スペース。",
+        "ja_en": "parking bay = a marked space for one car."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Sorry to bother you, but I think your car might be in my bay. Could you move it?",
+       "meaning": {
+        "en": "might be = softens it, so you are not accusing them.",
+        "ja": "might be ＝ 表現をやわらげ、相手を責めない。",
+        "ja_en": "might be = softens it, so you don't accuse them."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "This is my parking bay. Move your car.",
+       "meaning": {
+        "en": "Move your car = a bare order; good English, but hostile to a neighbour.",
+        "ja": "Move your car ＝ むき出しの命令。英語は正しいが、隣人には敵意がある。",
+        "ja_en": "Move your car = a bare order. Correct English, but hostile to a neighbour."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it sounds like an order. Ask first: \"Sorry, I think your car might be in my bay.\"",
+        "ja": "正しいですが、命令に聞こえます。まず聞きましょう：Sorry, I think your car might be in my bay.",
+        "ja_en": "It's correct, but sounds like an order. Ask first: Sorry, I think your car might be in my bay.",
+        "ms": "Betul, tetapi kedengaran seperti arahan. Tanya dahulu: \"Sorry, I think your car might be in my bay.\""
+       },
+       "fix": "Sorry to bother you, but I think your car might be in my bay. Could you move it?"
+      }
+     ]
+    },
+    {
+     "id": "hom-l15",
+     "kind": "pair",
+     "band": 2,
+     "context": "Telling your neighbour about the condo",
+     "options": [
+      {
+       "text": "I really like this condo, especially the pool.",
+       "meaning": {
+        "en": "really like = like a lot; 'really' goes before 'like'.",
+        "ja": "really like ＝ とても好き。really は like の前。",
+        "ja_en": "really like = like a lot. really comes before like."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I very like this condo, especially the pool.",
+       "meaning": {
+        "en": "very = can't go before a verb; say 'really like' or 'like … very much'.",
+        "ja": "very ＝ 動詞の前には置けない。really like か like … very much。",
+        "ja_en": "very = can't go before a verb. Say really like or like … very much."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "\"Very\" can't come before a verb. Say \"I really like this condo\" or \"I like it very much\".",
+        "ja": "very は動詞の前に置けません。I really like this condo か I like it very much と言いましょう。",
+        "ja_en": "very can't come before a verb. Say I really like this condo or I like it very much.",
+        "ms": "\"Very\" tidak boleh diletakkan sebelum kata kerja. Sebut \"I really like this condo\" atau \"I like it very much\"."
+       },
+       "fix": "I really like this condo, especially the pool."
+      }
+     ]
+    },
+    {
+     "id": "hom-l16",
+     "kind": "spot",
+     "band": 3,
+     "context": "A notice in the lift: the water will be off",
+     "options": [
+      {
+       "text": "There will be water cut on Thursday from 9 a.m. to 5 p.m.",
+       "meaning": {
+        "en": "a water cut = one event, so it needs 'a'.",
+        "ja": "a water cut ＝ 1回の出来事なので a が必要。",
+        "ja_en": "a water cut = a single event, so a is needed."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "A single event needs \"a\": \"There will be a water cut on Thursday.\"",
+        "ja": "1回の出来事には a をつけます：There will be a water cut on Thursday.",
+        "ja_en": "A single event takes a: There will be a water cut on Thursday.",
+        "ms": "Satu peristiwa memerlukan \"a\": \"There will be a water cut on Thursday.\""
+       },
+       "fix": "There will be a water cut on Thursday from 9 a.m. to 5 p.m."
+      },
+      {
+       "text": "There will be a water cut on Thursday from 9 a.m. to 5 p.m.",
+       "meaning": {
+        "en": "water cut = a time when the water supply is turned off; usual in Malaysia.",
+        "ja": "water cut ＝ 断水。マレーシアでよく使う言い方。",
+        "ja_en": "water cut = a time when water is shut off. Common in Malaysia."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "The water will be off on Thursday from nine till five.",
+       "meaning": {
+        "en": "be off = not supplied; 'till' = until, in speech.",
+        "ja": "be off ＝ 止まっている。till ＝ 話し言葉の until。",
+        "ja_en": "be off = not supplied. till = spoken until."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "hom-l17",
+     "kind": "pair",
+     "band": 3,
+     "context": "The drain still smells after the technician's visit",
+     "options": [
+      {
+       "text": "I'm afraid there's still a bad smell from the drain. Could someone take another look?",
+       "meaning": {
+        "en": "I'm afraid = softens bad news; 'take another look' = check again.",
+        "ja": "I'm afraid ＝ よくない知らせをやわらげる。take another look ＝ もう一度見る。",
+        "ja_en": "I'm afraid = softens bad news. take another look = check again."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "The smell is still there. Your technician didn't fix anything.",
+       "meaning": {
+        "en": "didn't fix anything = blames a person; good English, but it makes the office defensive.",
+        "ja": "didn't fix anything ＝ 人を責める。英語は正しいが、事務所が身構える。",
+        "ja_en": "didn't fix anything = blames a person. Correct English, but the office gets defensive."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it blames the staff, so they get defensive. Report the fact and ask: \"Could someone take another look?\"",
+        "ja": "正しいですが、スタッフを責めているので相手が身構えます。事実を伝えて頼みましょう：Could someone take another look?",
+        "ja_en": "It's correct, but it blames the staff so they become defensive. Report the fact and ask: Could someone take another look?",
+        "ms": "Betul, tetapi ia menyalahkan kakitangan, jadi mereka menjadi defensif. Laporkan fakta dan minta: \"Could someone take another look?\""
+       },
+       "fix": "I'm afraid there's still a bad smell from the drain. Could someone take another look?"
+      }
+     ]
+    },
+    {
+     "id": "hom-l18",
+     "kind": "slip",
+     "band": 3,
+     "context": "Haruka writes to the management office about the gym",
+     "options": [
+      {
+       "text": "Dear Encik Farid,",
+       "meaning": {
+        "en": "Encik = the polite Malay title for a man, used with his first name.",
+        "ja": "Encik ＝ 男性へのていねいなマレー語の敬称。名前の前につける。",
+        "ja_en": "Encik = a polite Malay title for men, put before the name."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'd like to report a problem in the residents' gym.",
+       "meaning": {
+        "en": "I'd like to report = a polite way to start a complaint in writing.",
+        "ja": "I'd like to report ＝ 書面で苦情を始めるていねいな言い方。",
+        "ja_en": "I'd like to report = a polite way to start a written complaint."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Two of the treadmills is out of order.",
+       "meaning": {
+        "en": "are = 'two of the treadmills' is plural, so 'are', not 'is'.",
+        "ja": "are ＝ two of the treadmills は複数なので is ではなく are。",
+        "ja_en": "are = two of the treadmills is plural, so are, not is."
+       },
+       "verdict": "wrong",
+       "error": "agreement",
+       "note": {
+        "en": "\"Two of the treadmills\" is plural: \"are out of order\".",
+        "ja": "two of the treadmills は複数です：are out of order。",
+        "ja_en": "two of the treadmills is plural: are out of order.",
+        "ms": "\"Two of the treadmills\" jamak: \"are out of order\"."
+       },
+       "fix": "Two of the treadmills are out of order."
+      },
+      {
+       "text": "Could you let me know when they will be repaired?",
+       "meaning": {
+        "en": "when they will be repaired = inside a question, keep the normal order.",
+        "ja": "when they will be repaired ＝ 疑問文の中では普通の語順のまま。",
+        "ja_en": "when they will be repaired = inside a question, keep normal word order."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese verbs don't change for one or many, so \"is\" and \"are\" are easy to mix up. Two treadmills: \"are\".",
+      "ja": "日本語の動詞は1つでも複数でも形が変わらないので、is と are を混同しがちです。ランニングマシン2台なら are です。",
+      "ja_en": "Japanese verbs don't change for one or many, so is and are tend to get mixed up. Two treadmills: are.",
+      "ms": "Kata kerja Jepun tidak berubah untuk satu atau banyak, jadi \"is\" dan \"are\" mudah tertukar. Dua treadmill: \"are\"."
+     }
+    },
+    {
+     "id": "hom-l19",
+     "kind": "choice",
+     "band": 4,
+     "context": "Asking the contractor for a price",
+     "prompt": "Which ones work?",
+     "options": [
+      {
+       "text": "Can you tell me the price before you start?",
+       "meaning": {
+        "en": "price = how much the work will cost.",
+        "ja": "price ＝ 作業にかかる値段。",
+        "ja_en": "price = how much the work will cost."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Could you give me a written quote before you start the work?",
+       "meaning": {
+        "en": "written quote = the price on paper, so it can't change later.",
+        "ja": "written quote ＝ 書面の見積もり。あとで変わらない。",
+        "ja_en": "written quote = an estimate on paper, so it won't change later."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Before you go ahead, could you send me an itemised quote, so I can check it with my landlord?",
+       "meaning": {
+        "en": "itemised = each part listed with its own price; 'go ahead' = start.",
+        "ja": "itemised ＝ 項目ごとに値段を書いた。go ahead ＝ 始める。",
+        "ja_en": "itemised = each item listed with its own price. go ahead = start."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Could you give me quote before you start?",
+       "meaning": {
+        "en": "a quote = one price offer; a countable noun needs 'a'.",
+        "ja": "a quote ＝ 1通の見積もり。可算名詞なので a が必要。",
+        "ja_en": "a quote = one estimate. A countable noun, so a is needed."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "\"Quote\" is countable here, so it needs \"a\": \"Could you give me a quote?\"",
+        "ja": "ここでの quote は可算名詞なので a が必要です：Could you give me a quote?",
+        "ja_en": "Here quote is countable, so it needs a: Could you give me a quote?",
+        "ms": "\"Quote\" boleh dikira di sini, jadi perlu \"a\": \"Could you give me a quote?\""
+       },
+       "fix": "Could you give me a quote before you start?"
+      }
+     ]
+    },
+    {
+     "id": "hom-l20",
+     "kind": "pair",
+     "band": 2,
+     "context": "Asking where the rubbish goes",
+     "options": [
+      {
+       "text": "Where should I put my rubbish?",
+       "meaning": {
+        "en": "rubbish = things you throw away; British for 'garbage' or 'trash'.",
+        "ja": "rubbish ＝ ごみ。イギリス英語の言い方。",
+        "ja_en": "rubbish = trash. The British English word."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Where should I put my rubbishes?",
+       "meaning": {
+        "en": "rubbish = uncountable; say 'my rubbish' or 'my rubbish bags'.",
+        "ja": "rubbish ＝ 不可算。my rubbish か my rubbish bags。",
+        "ja_en": "rubbish = uncountable. Say my rubbish or my rubbish bags."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "\"Rubbish\" is uncountable, so no -s: \"my rubbish\" or \"my rubbish bags\".",
+        "ja": "rubbish は不可算なので -s はつきません：my rubbish か my rubbish bags。",
+        "ja_en": "rubbish is uncountable, so no -s: my rubbish or my rubbish bags.",
+        "ms": "\"Rubbish\" tidak boleh dikira, jadi tiada -s: \"my rubbish\" atau \"my rubbish bags\"."
+       },
+       "fix": "Where should I put my rubbish?"
+      }
+     ]
+    },
+    {
+     "id": "hom-l21",
+     "kind": "spot",
+     "band": 3,
+     "context": "Telling a neighbour about the lift",
+     "options": [
+      {
+       "text": "Lift B is under the maintenance until Friday.",
+       "meaning": {
+        "en": "under maintenance = being serviced; a fixed phrase with no 'the'.",
+        "ja": "under maintenance ＝ 点検中。the をつけない決まった言い方。",
+        "ja_en": "under maintenance = being serviced. A set phrase with no the."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "The fixed phrase has no article: \"under maintenance\", like \"under repair\".",
+        "ja": "決まった言い方なので冠詞はつけません：under maintenance（under repair と同じ）。",
+        "ja_en": "It's a set phrase, so no article: under maintenance, like under repair.",
+        "ms": "Frasa tetap ini tiada artikel: \"under maintenance\", seperti \"under repair\"."
+       },
+       "fix": "Lift B is under maintenance until Friday."
+      },
+      {
+       "text": "Lift B is under maintenance until Friday.",
+       "meaning": {
+        "en": "until Friday = continuing up to Friday, then it ends.",
+        "ja": "until Friday ＝ 金曜日まで続き、そこで終わる。",
+        "ja_en": "until Friday = continues up to Friday and ends there."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Lift B is closed for maintenance until Friday, so we'll have to use Lift A.",
+       "meaning": {
+        "en": "closed for maintenance = shut while it is being serviced.",
+        "ja": "closed for maintenance ＝ 点検のため使えない。",
+        "ja_en": "closed for maintenance = can't be used because of servicing."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "hom-l22",
+     "kind": "pair",
+     "band": 3,
+     "context": "A parcel arrived while you were out",
+     "options": [
+      {
+       "text": "Could you keep my parcel at the guardhouse until tonight?",
+       "meaning": {
+        "en": "guardhouse = the small building at the gate where the guards work.",
+        "ja": "guardhouse ＝ 門の守衛所。",
+        "ja_en": "guardhouse = the guards' small building at the gate."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Could you keep my parcel at the front until tonight?",
+       "meaning": {
+        "en": "the front = the front part of something; for フロント say 'guardhouse' or 'front desk'.",
+        "ja": "the front ＝ ものの前の部分。フロントは guardhouse か front desk。",
+        "ja_en": "the front = the front part of something. For furonto, say guardhouse or front desk."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "\"The front\" means the front part of something. For フロント, say \"the guardhouse\" or \"the front desk\".",
+        "ja": "the front は「前の部分」という意味です。フロントは the guardhouse か the front desk と言いましょう。",
+        "ja_en": "the front means the front part of something. For furonto, say the guardhouse or the front desk.",
+        "ms": "\"The front\" bermaksud bahagian hadapan sesuatu. Untuk フロント, sebut \"the guardhouse\" atau \"the front desk\"."
+       },
+       "fix": "Could you keep my parcel at the guardhouse until tonight?",
+       "review": "\"At the front\" could be understood as \"at the front entrance\" in a building with one gate; as a translation of フロント (the desk or guardhouse) it is the false friend."
+      }
+     ]
+    },
+    {
+     "id": "hom-l23",
+     "kind": "slip",
+     "band": 2,
+     "context": "Haruka asks Mrs Lee about recycling",
+     "options": [
+      {
+       "text": "Morning, Mrs Lee! Can I ask you something?",
+       "meaning": {
+        "en": "Can I ask you something? = a friendly way to start a question.",
+        "ja": "Can I ask you something? ＝ 質問を始める気さくな言い方。",
+        "ja_en": "Can I ask you something? = a friendly way to start a question."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Do you know where the recycling bins are?",
+       "meaning": {
+        "en": "recycling bins = containers for paper, plastic and cans.",
+        "ja": "recycling bins ＝ 紙・プラスチック・缶の資源ごみ箱。",
+        "ja_en": "recycling bins = containers for paper, plastic and cans."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I have many plastic bottle to throw away.",
+       "meaning": {
+        "en": "bottles = 'many' needs a plural noun.",
+        "ja": "bottles ＝ many のあとは複数形の名詞。",
+        "ja_en": "bottles = after many, a plural noun."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "After \"many\", the noun needs -s: \"many plastic bottles\".",
+        "ja": "many のあとの名詞には -s が必要です：many plastic bottles。",
+        "ja_en": "After many, the noun needs -s: many plastic bottles.",
+        "ms": "Selepas \"many\", kata nama memerlukan -s: \"many plastic bottles\"."
+       },
+       "fix": "I have many plastic bottles to throw away."
+      },
+      {
+       "text": "Thanks! That's really helpful.",
+       "meaning": {
+        "en": "helpful = useful; a warm thank-you to a neighbour.",
+        "ja": "helpful ＝ 役に立つ。隣人への温かいお礼。",
+        "ja_en": "helpful = useful. A warm thank-you to a neighbour."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese nouns have no plural ending, so after 多い the noun stays the same. English adds -s after \"many\": \"many bottles\".",
+      "ja": "日本語の名詞には複数の語尾がないので、「たくさんの」のあとも形が変わりません。英語では many のあとに -s をつけます：many bottles。",
+      "ja_en": "Japanese nouns have no plural ending, so the noun doesn't change after 'many'. In English add -s after many: many bottles.",
+      "ms": "Kata nama Jepun tiada akhiran jamak, jadi selepas 多い kata nama kekal sama. Bahasa Inggeris menambah -s selepas \"many\": \"many bottles\"."
+     }
+    },
+    {
+     "id": "hom-l24",
+     "kind": "choice",
+     "band": 3,
+     "context": "Mrs Lee asks if her son can use your parking bay all month",
+     "prompt": "Which ones say no politely?",
+     "options": [
+      {
+       "text": "Sorry, I need it every day for my car.",
+       "meaning": {
+        "en": "Sorry, I need it = a short, kind no with a reason.",
+        "ja": "Sorry, I need it ＝ 理由つきの短く親切な断り。",
+        "ja_en": "Sorry, I need it = a short, kind no with a reason."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'm sorry, I'd like to help, but I use it every day. Maybe the office has a spare bay?",
+       "meaning": {
+        "en": "I'd like to help, but = softens the no; then it offers another idea.",
+        "ja": "I'd like to help, but ＝ 断りをやわらげ、別の案を出す。",
+        "ja_en": "I'd like to help, but = softens the refusal, then offers another idea."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "No. It's my bay.",
+       "meaning": {
+        "en": "No. It's my bay = a flat refusal; correct, but cold to a neighbour.",
+        "ja": "No. It's my bay ＝ そっけない断り。正しいが、隣人には冷たい。",
+        "ja_en": "No. It's my bay = a curt refusal. Correct, but cold to a neighbour."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but cold to a neighbour you see every day. Say sorry, give a reason and offer an idea.",
+        "ja": "正しいですが、毎日会う隣人には冷たすぎます。謝って、理由を言い、案を出しましょう。",
+        "ja_en": "It's correct, but too cold for a neighbour you see every day. Apologise, give a reason, and offer an idea.",
+        "ms": "Betul, tetapi dingin kepada jiran yang anda jumpa setiap hari. Minta maaf, beri sebab dan cadangkan idea."
+       },
+       "fix": "I'm sorry, I'd like to help, but I use it every day."
+      }
+     ]
+    },
+    {
+     "id": "hom-l25",
+     "kind": "pair",
+     "band": 4,
+     "context": "Following up with the office a week later",
+     "options": [
+      {
+       "text": "I just wanted to follow up on the leak I reported last week. Is there any update?",
+       "meaning": {
+        "en": "follow up on = ask again about something you raised before.",
+        "ja": "follow up on ＝ 前に伝えたことについて改めて確認する。",
+        "ja_en": "follow up on = check again about something raised before."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Why hasn't anyone fixed the leak yet? It's been a week.",
+       "meaning": {
+        "en": "Why hasn't anyone…? = sounds like an accusation; good English, but it puts staff on the defensive.",
+        "ja": "Why hasn't anyone…? ＝ 責めているように聞こえる。英語は正しいが、相手が身構える。",
+        "ja_en": "Why hasn't anyone…? = sounds like blaming. Correct English, but the staff get defensive."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but \"Why hasn't anyone...?\" sounds like an accusation. Follow up instead: \"Is there any update?\"",
+        "ja": "正しいですが、Why hasn't anyone...? は責めているように聞こえます。代わりに確認しましょう：Is there any update?",
+        "ja_en": "It's correct, but Why hasn't anyone...? sounds like blaming. Check instead: Is there any update?",
+        "ms": "Betul, tetapi \"Why hasn't anyone...?\" kedengaran seperti tuduhan. Susuli pula: \"Is there any update?\""
+       },
+       "fix": "I just wanted to follow up on the leak I reported last week. Is there any update?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now speak for longer: a call to the office and a talk with a neighbour. Use the questions as a guide.",
+    "ja": "今度は長めに話します。管理事務所への電話と、隣人との会話です。質問を手がかりにしましょう。",
+    "ja_en": "Now speak longer. A call to the management office and a talk with a neighbour. Use the questions as clues.",
+    "ms": "Sekarang bercakap lebih lama: panggilan kepada pejabat dan perbualan dengan jiran. Gunakan soalan sebagai panduan."
+   },
+   "teacher": {
+    "en": "Pairs: one is Haruka, one is Encik Farid or the neighbour. The listener says \"Mm\" and waits; the speaker must give a reason and ask softly.",
+    "ja": "ペアで1人が Haruka、1人が Encik Farid か隣人を演じます。聞き手は「Mm」とだけ言って待ち、話し手は理由を言ってやわらかく頼みます。",
+    "ja_en": "In pairs, one plays Haruka and one plays Encik Farid or the neighbour. The listener just says 'Mm' and waits. The speaker gives a reason and asks softly.",
+    "ms": "Berpasangan: seorang menjadi Haruka, seorang lagi Encik Farid atau jiran. Pendengar berkata \"Mm\" dan menunggu; penutur mesti memberi sebab dan meminta dengan lembut."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "hom-f1",
+     "band": 3,
+     "task": {
+      "en": "Call the management office: your aircon is leaking water onto the floor. Explain the problem, say how long it has been happening, ask for a time and close politely.",
+      "ja": "管理事務所に電話します。エアコンから床に水が漏れています。問題を説明し、いつから続いているかを言い、時間を頼んで、ていねいに終えましょう。",
+      "ja_en": "Phone the management office. Water is leaking from the aircon onto the floor. Explain the problem, say since when it has continued, ask for a time, and finish politely.",
+      "ms": "Telefon pejabat pengurusan: aircon anda membocorkan air ke lantai. Terangkan masalah, sebut sudah berapa lama ia berlaku, minta masa dan tutup dengan sopan."
+     },
+     "questions": [
+      "How will you say where you live and what is wrong?",
+      "How will you say how long it has been happening?",
+      "How will you ask for a time that suits you?"
+     ],
+     "phrases": [
+      "I'm calling from unit...",
+      "It's been... since...",
+      "Would it be possible for someone to come...?",
+      "I'm working from home, so...",
+      "Could you let me know...?"
+     ],
+     "models": {
+      "2": "Hello, I'm calling from unit 12-3A. My aircon leaks water on the floor. It started on Monday. Can someone come tomorrow morning? Thank you.",
+      "3": "Hi, I'm calling from unit 12-3A. The aircon in my bedroom is leaking water onto the floor. It's been happening since Monday, and it's getting worse. Would it be possible for someone to come tomorrow morning? I'm working from home, so any time before twelve is fine. Thanks very much.",
+      "4": "Hi Encik Farid, it's Haruka from 12-3A. Sorry to trouble you again: the bedroom aircon has been leaking onto the floor since Monday, and last night it soaked the carpet. I think the drain pipe might be blocked. Would it be possible for your technician to pop up tomorrow morning? I'm working from home, so I'll be in. Could you let me know if it's something the owner needs to pay for? Thanks, I really appreciate it."
+     }
+    },
+    {
+     "id": "hom-f2",
+     "kind": "spot",
+     "band": 3,
+     "context": "Explaining the leak",
+     "options": [
+      {
+       "text": "The aircon leak water onto the floor every time I use it.",
+       "meaning": {
+        "en": "leaks = 'the aircon' is one thing, so add -s.",
+        "ja": "leaks ＝ the aircon は1つなので -s をつける。",
+        "ja_en": "leaks = the aircon is one thing, so add -s."
+       },
+       "verdict": "wrong",
+       "error": "agreement",
+       "note": {
+        "en": "\"The aircon\" is singular, so add -s: \"The aircon leaks water...\"",
+        "ja": "the aircon は単数なので -s をつけます：The aircon leaks water...",
+        "ja_en": "the aircon is singular, so add -s: The aircon leaks water...",
+        "ms": "\"The aircon\" tunggal, jadi tambah -s: \"The aircon leaks water...\""
+       },
+       "fix": "The aircon leaks water onto the floor every time I use it."
+      },
+      {
+       "text": "The aircon leaks water onto the floor every time I use it.",
+       "meaning": {
+        "en": "leaks = lets water escape where it shouldn't.",
+        "ja": "leaks ＝ 水が出てはいけないところから漏れる。",
+        "ja_en": "leaks = water escapes where it shouldn't."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Water keeps dripping from the aircon whenever I switch it on.",
+       "meaning": {
+        "en": "whenever = every time; 'keeps dripping' = it doesn't stop.",
+        "ja": "whenever ＝ ～するたびに。keeps dripping ＝ 止まらない。",
+        "ja_en": "whenever = every time. keeps dripping = it doesn't stop."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "hom-f3",
+     "band": 4,
+     "task": {
+      "en": "Talk to your neighbour: their renovation starts early and dust comes onto your balcony. Raise it kindly, suggest a fix and keep the relationship good.",
+      "ja": "隣人と話します。改装工事が朝早く始まり、ほこりがベランダに来ます。やさしく切り出し、解決策を提案し、良い関係を保ちましょう。",
+      "ja_en": "Talk with your neighbour. Their renovation starts early and dust comes onto your balcony. Bring it up kindly, suggest a solution, and keep a good relationship.",
+      "ms": "Bercakap dengan jiran anda: kerja ubah suai mereka bermula awal dan habuk masuk ke balkoni anda. Bangkitkan dengan baik, cadangkan penyelesaian dan jaga hubungan."
+     },
+     "questions": [
+      "How will you open the conversation in a friendly way?",
+      "How will you describe the problem without blaming anyone?",
+      "What will you suggest, and how will you thank them?"
+     ],
+     "phrases": [
+      "Sorry to bother you, but...",
+      "I'm not sure if you know, but...",
+      "Would it be possible to...?",
+      "Maybe they could...",
+      "I really appreciate it."
+     ],
+     "models": {
+      "2": "Hi, sorry to bother you. The work starts very early, at eight. And there is dust on my balcony. Can the workers start at ten? Thank you.",
+      "3": "Hi, sorry to bother you. I'm not sure if you know, but the drilling starts quite early, around eight, and some dust is coming onto my balcony. Would it be possible for the workers to start a bit later, maybe at nine? And maybe they could cover the window? I really appreciate it.",
+      "4": "Hi Mrs Lee, sorry to bother you, and congratulations on the new kitchen! I'm not sure if you're aware, but the drilling has been starting at about eight, and quite a lot of dust has been blowing onto my balcony. I completely understand it has to be done. Would it be possible for them to start at nine, and maybe put a sheet over the window on my side? That would make a big difference. Thanks so much for understanding."
+     }
+    },
+    {
+     "id": "hom-f4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Talking to your neighbour",
+     "options": [
+      {
+       "text": "Sorry, but is very noisy in the morning.",
+       "meaning": {
+        "en": "it's = English needs a subject: 'it's very noisy'.",
+        "ja": "it's ＝ 英語には主語が必要：it's very noisy。",
+        "ja_en": "it's = English needs a subject: it's very noisy."
+       },
+       "verdict": "wrong",
+       "error": "dropped_subject",
+       "note": {
+        "en": "Add the subject: \"Sorry, but it's very noisy in the morning.\"",
+        "ja": "主語を入れましょう：Sorry, but it's very noisy in the morning.",
+        "ja_en": "Put in the subject: Sorry, but it's very noisy in the morning.",
+        "ms": "Tambah subjek: \"Sorry, but it's very noisy in the morning.\""
+       },
+       "fix": "Sorry, but it's very noisy in the morning."
+      },
+      {
+       "text": "Sorry, but it's quite noisy in the morning.",
+       "meaning": {
+        "en": "quite noisy = rather noisy; 'quite' softens it a little.",
+        "ja": "quite noisy ＝ かなりうるさい。quite で少しやわらげる。",
+        "ja_en": "quite noisy = fairly noisy. quite softens it a little."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'm sorry to mention it, but the drilling gets quite loud early in the morning.",
+       "meaning": {
+        "en": "I'm sorry to mention it = softens a complaint to a neighbour.",
+        "ja": "I'm sorry to mention it ＝ 隣人への苦情をやわらげる。",
+        "ja_en": "I'm sorry to mention it = softens a complaint to a neighbour."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "Look back at today's rules, then do the five-item exit check.",
+    "ja": "今日のルールをふり返ってから、5問の確認テストをしましょう。",
+    "ja_en": "Look back at today's rules, then do the five-question check test.",
+    "ms": "Lihat semula peraturan hari ini, kemudian buat semakan keluar lima soalan."
+   },
+   "teacher": {
+    "en": "Go back to the problems on the board from the warm-up. Ask the room to report one of them in one sentence, politely.",
+    "ja": "ウォームアップで板書した問題に戻り、そのうち1つを1文でていねいに伝えてもらいましょう。",
+    "ja_en": "Go back to the problems written on the board in the warm-up, and have people report one of them politely in one sentence.",
+    "ms": "Kembali kepada masalah di papan daripada sesi memanaskan badan. Minta kelas melaporkan satu daripadanya dalam satu ayat, dengan sopan."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "hom-m2",
+     "title": {
+      "en": "Today's five rules",
+      "ja": "今日の5つのルール",
+      "ja_en": "Today's five rules",
+      "ms": "Lima peraturan hari ini"
+     },
+     "points": [
+      {
+       "en": "Say who and where first: \"I'm calling from unit 12-3A.\"",
+       "ja": "まずだれでどこかを言う：I'm calling from unit 12-3A.",
+       "ja_en": "First say who and where: I'm calling from unit 12-3A.",
+       "ms": "Sebut siapa dan di mana dahulu: \"I'm calling from unit 12-3A.\""
+      },
+      {
+       "en": "A problem that is still going on: \"It's been leaking since Monday.\"",
+       "ja": "今も続いている問題：It's been leaking since Monday.",
+       "ja_en": "A problem that still continues: It's been leaking since Monday.",
+       "ms": "Masalah yang masih berterusan: \"It's been leaking since Monday.\""
+      },
+      {
+       "en": "One thing, add -s: \"The toilet doesn't flush.\" \"The aircon leaks.\"",
+       "ja": "1つのものには -s：The toilet doesn't flush. The aircon leaks.",
+       "ja_en": "One thing, add -s: The toilet doesn't flush. The aircon leaks.",
+       "ms": "Satu benda, tambah -s: \"The toilet doesn't flush.\" \"The aircon leaks.\""
+      },
+      {
+       "en": "Home words: aircon (not cooler), intercom, renovate (not reform); rubbish and furniture take no -s.",
+       "ja": "家の言葉：aircon（cooler ではない）、intercom、renovate（reform ではない）。rubbish と furniture に -s はつかない。",
+       "ja_en": "Home words: aircon (not cooler), intercom, renovate (not reform). rubbish and furniture take no -s.",
+       "ms": "Perkataan rumah: aircon (bukan cooler), intercom, renovate (bukan reform); rubbish dan furniture tiada -s."
+      },
+      {
+       "en": "With neighbours and the office, no orders: \"Sorry to bother you, but would it be possible...?\"",
+       "ja": "隣人や事務所には命令しない：Sorry to bother you, but would it be possible...?",
+       "ja_en": "No orders to neighbours or the office: Sorry to bother you, but would it be possible...?",
+       "ms": "Dengan jiran dan pejabat, tiada arahan: \"Sorry to bother you, but would it be possible...?\""
+      }
+     ]
+    },
+    {
+     "id": "hom-e1",
+     "kind": "pair",
+     "band": 2,
+     "context": "Calling the office about the lift",
+     "options": [
+      {
+       "text": "The lift on our side has been stuck since this morning.",
+       "meaning": {
+        "en": "has been stuck since = stuck from this morning until now.",
+        "ja": "has been stuck since ＝ 今朝から今まで止まっている。",
+        "ja_en": "has been stuck since = stuck from this morning up to now."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "The lift on our side is stuck since this morning.",
+       "meaning": {
+        "en": "since this morning = until now, so 'has been stuck'.",
+        "ja": "since this morning ＝ 今まで続いているので has been stuck。",
+        "ja_en": "since this morning = continues up to now, so has been stuck."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "With \"since\", use the present perfect: \"has been stuck since this morning\".",
+        "ja": "since と一緒には現在完了を使います：has been stuck since this morning。",
+        "ja_en": "With since, use the present perfect: has been stuck since this morning.",
+        "ms": "Dengan \"since\", gunakan present perfect: \"has been stuck since this morning\"."
+       },
+       "fix": "The lift on our side has been stuck since this morning."
+      }
+     ]
+    },
+    {
+     "id": "hom-e2",
+     "kind": "pair",
+     "band": 2,
+     "context": "Telling the contractor about the shower",
+     "options": [
+      {
+       "text": "The shower doesn't get hot.",
+       "meaning": {
+        "en": "doesn't get hot = never becomes hot.",
+        "ja": "doesn't get hot ＝ 熱くならない。",
+        "ja_en": "doesn't get hot = never becomes hot."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "The shower don't get hot.",
+       "meaning": {
+        "en": "doesn't = 'the shower' is one thing, so 'doesn't'.",
+        "ja": "doesn't ＝ the shower は1つなので doesn't。",
+        "ja_en": "doesn't = the shower is one thing, so doesn't."
+       },
+       "verdict": "wrong",
+       "error": "agreement",
+       "note": {
+        "en": "One shower takes \"doesn't\": \"The shower doesn't get hot.\"",
+        "ja": "シャワー1つなら doesn't です：The shower doesn't get hot.",
+        "ja_en": "For one shower, it's doesn't: The shower doesn't get hot.",
+        "ms": "Satu pancuran menggunakan \"doesn't\": \"The shower doesn't get hot.\""
+       },
+       "fix": "The shower doesn't get hot."
+      }
+     ]
+    },
+    {
+     "id": "hom-e3",
+     "kind": "choice",
+     "band": 3,
+     "context": "Asking a contractor about the kitchen",
+     "prompt": "Which ones work?",
+     "options": [
+      {
+       "text": "I want to change my kitchen. How much will it cost?",
+       "meaning": {
+        "en": "How much will it cost? = asks the price before the work.",
+        "ja": "How much will it cost? ＝ 作業の前に値段を聞く。",
+        "ja_en": "How much will it cost? = asks the price before the work."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "We're thinking of renovating the kitchen. Could you give us a rough idea of the cost?",
+       "meaning": {
+        "en": "a rough idea = an approximate figure, not an exact price.",
+        "ja": "a rough idea ＝ 正確ではない、だいたいの金額。",
+        "ja_en": "a rough idea = an approximate amount, not exact."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "We're thinking of a kitchen reform. Could you give us a rough idea of the cost?",
+       "meaning": {
+        "en": "renovating = improving a room; 'reform' is for laws and systems.",
+        "ja": "renovating ＝ 部屋を改装する。reform は法律や制度に使う。",
+        "ja_en": "renovating = improving a room. reform is used for laws and systems."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "For リフォーム, say \"renovating the kitchen\". \"Reform\" is for laws and systems.",
+        "ja": "リフォームは renovating the kitchen と言います。reform は法律や制度に使います。",
+        "ja_en": "For rifoomu, say renovating the kitchen. reform is for laws and systems.",
+        "ms": "Untuk リフォーム, sebut \"renovating the kitchen\". \"Reform\" untuk undang-undang dan sistem."
+       },
+       "fix": "We're thinking of renovating the kitchen. Could you give us a rough idea of the cost?"
+      }
+     ]
+    },
+    {
+     "id": "hom-e4",
+     "kind": "spot",
+     "band": 3,
+     "context": "Your neighbour's dog barks at night",
+     "options": [
+      {
+       "text": "Your dog barks all night. Do something about it.",
+       "meaning": {
+        "en": "Do something about it = a bare order; correct, but hostile to a neighbour.",
+        "ja": "Do something about it ＝ むき出しの命令。正しいが、隣人には敵意がある。",
+        "ja_en": "Do something about it = a bare order. Correct, but hostile to a neighbour."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but an order to a neighbour starts a quarrel. Mention it gently, then ask.",
+        "ja": "正しいですが、隣人への命令はけんかのもとです。やさしく伝えてから頼みましょう。",
+        "ja_en": "It's correct, but ordering a neighbour starts a fight. Mention it gently, then ask.",
+        "ms": "Betul, tetapi arahan kepada jiran mencetuskan pertengkaran. Sebut dengan lembut, kemudian minta."
+       },
+       "fix": "Sorry to mention it, but I can hear your dog at night. Is there anything you could do?"
+      },
+      {
+       "text": "Sorry, I can hear your dog barking at night.",
+       "meaning": {
+        "en": "can hear = notice the sound; a gentle way to raise it.",
+        "ja": "can hear ＝ 音が聞こえる。やさしく切り出す言い方。",
+        "ja_en": "can hear = notice the sound. A gentle way to bring it up."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'm sorry to mention it, but your dog barks quite a lot at night. Is there anything that might help?",
+       "meaning": {
+        "en": "Is there anything that might help? = invites them to suggest a solution.",
+        "ja": "Is there anything that might help? ＝ 相手に解決策を考えてもらう。",
+        "ja_en": "Is there anything that might help? = invites them to think of a solution."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "hom-e5",
+     "kind": "slip",
+     "band": 2,
+     "context": "Haruka messages the guardhouse about a delivery",
+     "options": [
+      {
+       "text": "Hi, this is Haruka from 12-3A.",
+       "meaning": {
+        "en": "this is = how you say who you are in a call or message.",
+        "ja": "this is ＝ 電話やメッセージで名乗る言い方。",
+        "ja_en": "this is = how you give your name in a call or message."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Delivery truck is coming at two today.",
+       "meaning": {
+        "en": "A delivery truck = one truck you mention for the first time, so 'a'.",
+        "ja": "A delivery truck ＝ 初めて話題にする1台のトラックなので a。",
+        "ja_en": "A delivery truck = one truck mentioned for the first time, so a."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "A truck you mention for the first time needs \"a\": \"A delivery truck is coming...\"",
+        "ja": "初めて話題にするトラックには a をつけます：A delivery truck is coming...",
+        "ja_en": "A truck mentioned for the first time takes a: A delivery truck is coming...",
+        "ms": "Trak yang disebut buat kali pertama memerlukan \"a\": \"A delivery truck is coming...\""
+       },
+       "fix": "A delivery truck is coming at two today."
+      },
+      {
+       "text": "Could you let them use the service lift?",
+       "meaning": {
+        "en": "service lift = the lift for moving furniture and goods.",
+        "ja": "service lift ＝ 家具や荷物を運ぶためのエレベーター。",
+        "ja_en": "service lift = the lift for moving furniture and goods."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Thanks very much.",
+       "meaning": {
+        "en": "Thanks very much = a warm, short thank-you.",
+        "ja": "Thanks very much ＝ 短く温かいお礼。",
+        "ja_en": "Thanks very much = a short, warm thank-you."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese has no \"a\" or \"the\", so sentences often start with a bare noun. A new, single thing in English needs \"a\".",
+      "ja": "日本語には a も the もないので、文を名詞だけで始めがちです。英語では初めて出る1つのものに a が必要です。",
+      "ja_en": "Japanese has neither a nor the, so sentences tend to start with just a noun. In English, a single thing that appears for the first time needs a.",
+      "ms": "Bahasa Jepun tiada \"a\" atau \"the\", jadi ayat sering bermula dengan kata nama sahaja. Benda tunggal yang baharu dalam bahasa Inggeris memerlukan \"a\"."
+     }
+    }
+   ]
+  }
+ ]
+}

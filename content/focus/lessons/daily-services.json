@@ -1,0 +1,1744 @@
+{
+ "id": "daily-services",
+ "group": "daily",
+ "icon": "🧾",
+ "order": 9,
+ "title": {
+  "en": "Services and complaints",
+  "ja": "サービスと苦情",
+  "ja_en": "Services and complaints",
+  "ms": "Perkhidmatan dan aduan"
+ },
+ "summary": {
+  "en": "A restaurant, food delivery, the bank and the telco: say what went wrong, ask for a refund politely and get the details, in Klang Valley.",
+  "ja": "レストラン、デリバリー、銀行、携帯会社。何があったかを伝え、ていねいに返金を頼み、詳細を確認する。クランバレーでの場面です。",
+  "ja_en": "Restaurants, food delivery, banks and mobile companies. Say what happened, ask for a refund politely, and confirm the details. Scenes in the Klang Valley.",
+  "ms": "Restoran, penghantaran makanan, bank dan syarikat telekomunikasi: sebut apa yang salah, minta bayaran balik dengan sopan dan dapatkan butiran, di Lembah Klang."
+ },
+ "goal": {
+  "en": "Complain about a service as facts, not blame, ask for a refund or a fix politely, and leave with a reference number and a date.",
+  "ja": "人を責めずに事実としてサービスの苦情を言い、ていねいに返金や対応を頼み、受付番号と日付を確認して終えられる。",
+  "ja_en": "You can complain about a service as facts without blaming anyone, ask politely for a refund or a fix, and finish with a reference number and date.",
+  "ms": "Buat aduan tentang perkhidmatan sebagai fakta, bukan menyalahkan, minta bayaran balik atau pembetulan dengan sopan, dan pulang dengan nombor rujukan dan tarikh."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Talk about shops and services in Malaysia. Then two quick pairs and an order at a food court with one slip.",
+    "ja": "マレーシアのお店やサービスについて話しましょう。そのあと短い2択2問と、ミスが1つあるフードコートでの注文です。",
+    "ja_en": "Let's talk about shops and services in Malaysia. After that, two short two-choice questions and an order at a food court with one mistake.",
+    "ms": "Bercakap tentang kedai dan perkhidmatan di Malaysia. Kemudian dua pasangan pantas dan satu pesanan di medan selera yang ada satu kesilapan."
+   },
+   "teacher": {
+    "en": "Ask: when did a service go wrong for you here? Did you complain? Collect one story to use in the freer part.",
+    "ja": "「こちらでサービスに困ったことは？苦情を言った？」と聞きましょう。後半の会話で使う話を1つ集めます。",
+    "ja_en": "Ask 'When did a service go wrong for you here? Did you complain?' Collect one story to use in the later speaking.",
+    "ms": "Tanya: bila perkhidmatan di sini mengecewakan anda? Adakah anda membuat aduan? Kumpul satu cerita untuk bahagian bercakap bebas."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "svc-w1",
+     "band": 2,
+     "task": {
+      "en": "Services in Malaysia. Answer the three questions with examples.",
+      "ja": "マレーシアのサービス。3つの質問に例を挙げて答えましょう。",
+      "ja_en": "Services in Malaysia. Let's answer the three questions with examples.",
+      "ms": "Perkhidmatan di Malaysia. Jawab tiga soalan dengan contoh."
+     },
+     "questions": [
+      "Do you order food delivery? How often?",
+      "Which service here is better than in Japan, and which is worse?",
+      "When did you last complain about something?"
+     ],
+     "phrases": [
+      "I order... about... times a week.",
+      "I think... is better here, because...",
+      "... is slower than in Japan.",
+      "Last month, I complained about..."
+     ],
+     "models": {
+      "2": "I order food delivery about three times a week. I think delivery is better here, because it is cheap. The bank is slower than in Japan. Last month, I complained about my internet.",
+      "3": "I order delivery about three times a week, usually on weekdays when I get home late. I think food delivery is better here, because it's fast and cheap, but banks are slower than in Japan. Last month I complained to my telco because my bill was wrong.",
+      "4": "I use delivery apps far more here than I ever did in Japan, mostly for dinner on busy days. Delivery and eating out are better value here, honestly, but anything with paperwork, like the bank, takes much longer. The last time I complained was about a double charge on my card; it took three calls, but in the end they refunded it."
+     }
+    },
+    {
+     "id": "svc-l01",
+     "kind": "pair",
+     "band": 2,
+     "context": "At a restaurant: the food hasn't come",
+     "options": [
+      {
+       "text": "Excuse me, we ordered about forty minutes ago. Could you check on our food?",
+       "meaning": {
+        "en": "ago = back from now; 'forty minutes ago' = forty minutes before now.",
+        "ja": "ago ＝ 今からさかのぼって。forty minutes ago ＝ 40分前。",
+        "ja_en": "ago = counting back from now. forty minutes ago = 40 minutes before now."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Excuse me, we ordered before forty minutes. Could you check on our food?",
+       "meaning": {
+        "en": "ago = counted back from now; 'before' needs a time or event after it.",
+        "ja": "ago ＝ 今から数えて前。before のあとには時刻や出来事が来る。",
+        "ja_en": "ago = before, counting from now. before needs a time or event after it."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "For 40分前, say \"forty minutes ago\". \"Before\" goes with a time or event: \"before seven\".",
+        "ja": "40分前は forty minutes ago と言います。before は時刻や出来事と使います：before seven。",
+        "ja_en": "For '40 minutes before', say forty minutes ago. before is used with a time or event: before seven.",
+        "ms": "Untuk 40分前, sebut \"forty minutes ago\". \"Before\" digunakan dengan masa atau peristiwa: \"before seven\"."
+       },
+       "fix": "Excuse me, we ordered about forty minutes ago. Could you check on our food?"
+      }
+     ]
+    },
+    {
+     "id": "svc-l02",
+     "kind": "pair",
+     "band": 2,
+     "context": "The waiter brings the wrong dish",
+     "options": [
+      {
+       "text": "Sorry, I think this isn't what I ordered. I asked for the chicken rice.",
+       "meaning": {
+        "en": "I think this isn't = says the problem softly, not as an accusation.",
+        "ja": "I think this isn't ＝ 責めずにやわらかく問題を伝える。",
+        "ja_en": "I think this isn't = states the problem softly, without blaming."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "This is wrong. Change it.",
+       "meaning": {
+        "en": "Change it = a bare order; good English, but rude to a waiter.",
+        "ja": "Change it ＝ むき出しの命令。英語は正しいが、店員に失礼。",
+        "ja_en": "Change it = a bare order. Correct English, but rude to a waiter."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it sounds rude, and the waiter may not be the one who made the mistake. Say what you ordered.",
+        "ja": "正しいですが失礼に聞こえ、ミスをしたのはその店員ではないかもしれません。何を注文したかを言いましょう。",
+        "ja_en": "It's correct but sounds rude, and the waiter may not be the one who made the mistake. Say what you ordered.",
+        "ms": "Betul, tetapi kedengaran kasar, dan pelayan itu mungkin bukan yang membuat kesilapan. Sebut apa yang anda pesan."
+       },
+       "fix": "Sorry, I think this isn't what I ordered. I asked for the chicken rice."
+      }
+     ]
+    },
+    {
+     "id": "svc-l03",
+     "kind": "slip",
+     "band": 2,
+     "context": "Daisuke orders at a food court",
+     "options": [
+      {
+       "text": "Hi, can I have the mee goreng, please?",
+       "meaning": {
+        "en": "can I have = the usual polite way to order food.",
+        "ja": "can I have ＝ 食べ物を注文するふつうのていねいな言い方。",
+        "ja_en": "can I have = the usual polite way to order food."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Is spicy?",
+       "meaning": {
+        "en": "Is it spicy? = English needs a subject, even in a short question.",
+        "ja": "Is it spicy? ＝ 短い質問でも英語には主語が必要。",
+        "ja_en": "Is it spicy? = Even short questions need a subject in English."
+       },
+       "verdict": "wrong",
+       "error": "dropped_subject",
+       "note": {
+        "en": "Even a short question needs a subject: \"Is it spicy?\"",
+        "ja": "短い質問でも主語が必要です：Is it spicy?",
+        "ja_en": "Even a short question needs a subject: Is it spicy?",
+        "ms": "Soalan pendek pun memerlukan subjek: \"Is it spicy?\""
+       },
+       "fix": "Is it spicy?"
+      },
+      {
+       "text": "Just a little chilli, please.",
+       "meaning": {
+        "en": "just a little = a small amount only.",
+        "ja": "just a little ＝ ほんの少しだけ。",
+        "ja_en": "just a little = only a small amount."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "And one iced lemon tea.",
+       "meaning": {
+        "en": "iced = with ice, served cold.",
+        "ja": "iced ＝ 氷入りの、冷たい。",
+        "ja_en": "iced = with ice, cold."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "In Japanese 辛いですか？ needs no subject. English needs one, even in two words: \"Is it spicy?\"",
+      "ja": "日本語の「辛いですか？」に主語はいりませんが、英語では短くても主語が必要です：Is it spicy?",
+      "ja_en": "Japanese 'Is (it) spicy?' needs no subject, but in English even a short question needs a subject: Is it spicy?",
+      "ms": "Dalam bahasa Jepun 辛いですか？ tidak memerlukan subjek. Bahasa Inggeris memerlukannya, walaupun dua perkataan: \"Is it spicy?\""
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Listen to Daisuke calling his telco about a wrong charge. Notice the highlighted phrases, then check what you noticed.",
+    "ja": "Daisuke が間違った請求について携帯会社に電話します。色のついた表現に注目してから、気づいたことを確認しましょう。",
+    "ja_en": "Daisuke phones his mobile company about a wrong charge. Pay attention to the coloured expressions, then check what you noticed.",
+    "ms": "Dengar Daisuke menelefon syarikat telekomunikasinya tentang caj yang salah. Perhatikan frasa yang ditonjolkan, kemudian semak apa yang anda perasan."
+   },
+   "teacher": {
+    "en": "Play the call (P). Ask: does Daisuke say \"You made a mistake\"? What does he say instead? What details does he ask for at the end?",
+    "ja": "電話を再生（P）して「Daisuke は You made a mistake と言った？代わりに何と言った？最後にどんな詳細を聞いた？」と聞きましょう。",
+    "ja_en": "Play the call (P) and ask 'Did Daisuke say You made a mistake? What did he say instead? What details did he ask for at the end?'",
+    "ms": "Mainkan panggilan (P). Tanya: adakah Daisuke berkata \"You made a mistake\"? Apa yang dia katakan? Butiran apa yang dia minta di akhir?"
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "svc-m1",
+     "title": {
+      "en": "A wrong charge on the phone bill",
+      "ja": "携帯料金の間違った請求",
+      "ja_en": "A wrong charge on the phone bill",
+      "ms": "Caj yang salah pada bil telefon"
+     },
+     "lines": [
+      {
+       "speaker": "Kevin",
+       "text": "Good afternoon, how can I help you?"
+      },
+      {
+       "speaker": "Daisuke",
+       "text": "Hi. **I'm calling about my bill.** **I've been charged** RM80 for roaming, but **I didn't travel** last month."
+      },
+      {
+       "speaker": "Kevin",
+       "text": "Let me check... Yes, I can see the charge."
+      },
+      {
+       "speaker": "Daisuke",
+       "text": "**I'm sure there's been a mistake.** **Would it be possible to** remove it?"
+      },
+      {
+       "speaker": "Kevin",
+       "text": "I'll need to raise a ticket. It takes about five working days."
+      },
+      {
+       "speaker": "Daisuke",
+       "text": "OK. **Could I have the ticket number, please?** And **will the money go back to** my card?"
+      },
+      {
+       "speaker": "Kevin",
+       "text": "It'll be credited to your next bill."
+      },
+      {
+       "speaker": "Daisuke",
+       "text": "Great. **Thanks for sorting this out.**"
+      }
+     ],
+     "points": [
+      {
+       "en": "Say why you are calling: \"I'm calling about my bill.\"",
+       "ja": "電話の用件を言う：I'm calling about my bill.",
+       "ja_en": "Say the reason for calling: I'm calling about my bill.",
+       "ms": "Sebut sebab menelefon: \"I'm calling about my bill.\""
+      },
+      {
+       "en": "Give the facts: \"I've been charged RM80 for roaming, but I didn't travel last month.\"",
+       "ja": "事実を伝える：I've been charged RM80 for roaming, but I didn't travel last month.",
+       "ja_en": "State the facts: I've been charged RM80 for roaming, but I didn't travel last month.",
+       "ms": "Beri fakta: \"I've been charged RM80 for roaming, but I didn't travel last month.\""
+      },
+      {
+       "en": "Blame the situation, not the person: \"I'm sure there's been a mistake\", not \"You made a mistake\".",
+       "ja": "人ではなく状況のせいにする：You made a mistake ではなく I'm sure there's been a mistake。",
+       "ja_en": "Blame the situation, not the person: not You made a mistake but I'm sure there's been a mistake.",
+       "ms": "Salahkan keadaan, bukan orang: \"I'm sure there's been a mistake\", bukan \"You made a mistake\"."
+      },
+      {
+       "en": "Get the details before you hang up: the ticket number, when, and how you will get the money back.",
+       "ja": "電話を切る前に詳細をもらう：受付番号、いつか、どう返金されるか。",
+       "ja_en": "Get the details before hanging up: the reference number, when, and how the money comes back.",
+       "ms": "Dapatkan butiran sebelum meletak telefon: nombor tiket, bila, dan bagaimana wang dikembalikan."
+      },
+      {
+       "en": "Thank them for the fix: \"Thanks for sorting this out.\"",
+       "ja": "解決してくれたことにお礼を言う：Thanks for sorting this out.",
+       "ja_en": "Thank them for solving it: Thanks for sorting this out.",
+       "ms": "Ucap terima kasih atas penyelesaian: \"Thanks for sorting this out.\""
+      }
+     ]
+    },
+    {
+     "id": "svc-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "The headphones you bought stopped working",
+     "prompt": "Which ones work?",
+     "options": [
+      {
+       "text": "Can I get a refund, please? They don't work.",
+       "meaning": {
+        "en": "refund = money paid back to you.",
+        "ja": "refund ＝ 返金。",
+        "ja_en": "refund = money paid back."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "They stopped working after two days. Would it be possible to get a refund or a replacement?",
+       "meaning": {
+        "en": "replacement = a new one instead of the faulty one.",
+        "ja": "replacement ＝ 不良品の代わりの新しいもの。",
+        "ja_en": "replacement = a new one instead of the faulty one."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "I want my money back now.",
+       "meaning": {
+        "en": "I want … now = a demand; good English, but it puts the staff on the defensive.",
+        "ja": "I want … now ＝ 要求。英語は正しいが、店員が身構える。",
+        "ja_en": "I want … now = a demand. Correct English, but the staff get defensive."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it sounds like a demand. Say what happened, then ask: \"Would it be possible to get a refund?\"",
+        "ja": "正しいですが、要求に聞こえます。何があったかを言ってから頼みましょう：Would it be possible to get a refund?",
+        "ja_en": "It's correct but sounds like a demand. Say what happened and then ask: Would it be possible to get a refund?",
+        "ms": "Betul, tetapi kedengaran seperti tuntutan. Sebut apa yang berlaku, kemudian minta: \"Would it be possible to get a refund?\""
+       },
+       "fix": "They stopped working after two days. Would it be possible to get a refund?",
+       "review": "Asking firmly for a refund for a faulty item is normal; \"I want my money back\" is direct rather than wrong, and some shop staff would accept it without offence."
+      }
+     ]
+    },
+    {
+     "id": "svc-l05",
+     "kind": "pair",
+     "band": 2,
+     "context": "At a convenience store counter",
+     "options": [
+      {
+       "text": "I'd like to top up my e-wallet with RM50.",
+       "meaning": {
+        "en": "top up = add money to a card, phone or e-wallet.",
+        "ja": "top up ＝ カード・携帯・電子マネーにお金を足す。",
+        "ja_en": "top up = add money to a card, phone or e-wallet."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'd like to charge my e-wallet with RM50.",
+       "meaning": {
+        "en": "top up = add money; 'charge' means ask someone to pay, or fill a battery.",
+        "ja": "top up ＝ お金を足す。charge は代金を請求する、または充電する。",
+        "ja_en": "top up = add money. charge means bill someone, or charge a battery."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "For チャージ, say \"top up\": \"top up my e-wallet\". \"Charge\" means asking someone to pay.",
+        "ja": "チャージは top up と言います：top up my e-wallet。charge は代金を請求するという意味です。",
+        "ja_en": "For chaaji, say top up: top up my e-wallet. charge means asking someone to pay.",
+        "ms": "Untuk チャージ, sebut \"top up\": \"top up my e-wallet\". \"Charge\" bermaksud meminta seseorang membayar."
+       },
+       "fix": "I'd like to top up my e-wallet with RM50."
+      }
+     ]
+    },
+    {
+     "id": "svc-l06",
+     "kind": "spot",
+     "band": 2,
+     "context": "At the bank counter",
+     "options": [
+      {
+       "text": "I want to open bank account.",
+       "meaning": {
+        "en": "a bank account = one account; a countable noun needs 'a'.",
+        "ja": "a bank account ＝ 1つの口座。可算名詞なので a が必要。",
+        "ja_en": "a bank account = one account. A countable noun needs a."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "One account needs \"a\": \"I'd like to open a bank account.\"",
+        "ja": "1つの口座には a をつけます：I'd like to open a bank account.",
+        "ja_en": "One account takes a: I'd like to open a bank account.",
+        "ms": "Satu akaun memerlukan \"a\": \"I'd like to open a bank account.\""
+       },
+       "fix": "I'd like to open a bank account."
+      },
+      {
+       "text": "I'd like to open a bank account.",
+       "meaning": {
+        "en": "I'd like to = a polite way to say what you want.",
+        "ja": "I'd like to ＝ したいことを言うていねいな言い方。",
+        "ja_en": "I'd like to = a polite way to say what you want."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'd like to open a savings account. What do I need to bring?",
+       "meaning": {
+        "en": "savings account = an account for keeping money and earning interest.",
+        "ja": "savings account ＝ お金をためて利息がつく普通預金口座。",
+        "ja_en": "savings account = an account for saving money and earning interest."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "svc-l07",
+     "kind": "slip",
+     "band": 3,
+     "context": "Daisuke chats with the delivery app's help desk",
+     "options": [
+      {
+       "text": "Hi, my order hasn't arrived yet.",
+       "meaning": {
+        "en": "hasn't arrived yet = it should be here by now, but it isn't.",
+        "ja": "hasn't arrived yet ＝ もう着くはずなのに、まだ着いていない。",
+        "ja_en": "hasn't arrived yet = should be here by now but isn't."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "The app says it was delivered at 7.15, but I didn't get it.",
+       "meaning": {
+        "en": "The app says = what the app shows; then the fact that is different.",
+        "ja": "The app says ＝ アプリの表示。そのあと違う事実を言う。",
+        "ja_en": "The app says = what the app shows. Then the fact that differs."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Maybe the rider went to wrong block.",
+       "meaning": {
+        "en": "the wrong block = 'wrong' here always takes 'the'.",
+        "ja": "the wrong block ＝ この wrong には必ず the がつく。",
+        "ja_en": "the wrong block = this wrong always takes the."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "\"Wrong\" in this sense always takes \"the\": \"the wrong block\", \"the wrong address\".",
+        "ja": "この意味の wrong には必ず the がつきます：the wrong block、the wrong address。",
+        "ja_en": "This meaning of wrong always takes the: the wrong block, the wrong address.",
+        "ms": "\"Wrong\" dalam makna ini sentiasa menerima \"the\": \"the wrong block\", \"the wrong address\"."
+       },
+       "fix": "Maybe the rider went to the wrong block."
+      },
+      {
+       "text": "Could you check with him, please?",
+       "meaning": {
+        "en": "check with him = ask him to find out.",
+        "ja": "check with him ＝ 彼に聞いて確かめる。",
+        "ja_en": "check with him = ask him and find out."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese has no \"the\", so \"wrong block\" sounds complete. In English \"the wrong...\" and \"the right...\" always take \"the\".",
+      "ja": "日本語には the がないので wrong block で足りているように感じます。英語の the wrong... や the right... には必ず the がつきます。",
+      "ja_en": "Japanese has no the, so wrong block feels complete. In English, the wrong... and the right... always take the.",
+      "ms": "Bahasa Jepun tiada \"the\", jadi \"wrong block\" terasa lengkap. Dalam bahasa Inggeris \"the wrong...\" dan \"the right...\" sentiasa menerima \"the\"."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Eighteen short items: restaurants, delivery, the bank, the telco and shops. Read every explanation, even when you are right.",
+    "ja": "短い問題が18問：レストラン、デリバリー、銀行、携帯会社、お店。正解のときも、説明は全部読みましょう。",
+    "ja_en": "18 short questions: restaurants, delivery, the bank, the mobile company, shops. Even when you're right, read all the explanations.",
+    "ms": "Lapan belas soalan ringkas: restoran, penghantaran, bank, syarikat telekomunikasi dan kedai. Baca setiap penerangan, walaupun anda betul."
+   },
+   "teacher": {
+    "en": "For the blunt items, ask: how would the staff member feel? Would they help you more, or less? Then say the softer line together.",
+    "ja": "ぶっきらぼうな文の問題では「店員はどう感じる？もっと助けてくれる？それとも逆？」と聞き、やわらかい文をみんなで言いましょう。",
+    "ja_en": "For the blunt questions, ask 'How would the staff member feel? Would they help more or less?' Then say the soft line together.",
+    "ms": "Untuk soalan kasar, tanya: bagaimana perasaan kakitangan itu? Adakah mereka akan lebih membantu, atau kurang? Kemudian sebut ayat yang lebih lembut bersama-sama."
+   },
+   "steps": [
+    {
+     "id": "svc-l08",
+     "kind": "pair",
+     "band": 2,
+     "context": "Paying at a café",
+     "options": [
+      {
+       "text": "How much are the two coffees?",
+       "meaning": {
+        "en": "are = 'the two coffees' is plural, so 'are'.",
+        "ja": "are ＝ the two coffees は複数なので are。",
+        "ja_en": "are = the two coffees is plural, so are."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "How much is the two coffees?",
+       "meaning": {
+        "en": "are = with a plural subject, the verb is 'are', not 'is'.",
+        "ja": "are ＝ 複数の主語には is ではなく are。",
+        "ja_en": "are = with a plural subject, are, not is."
+       },
+       "verdict": "wrong",
+       "error": "agreement",
+       "note": {
+        "en": "\"The two coffees\" is plural: \"How much are the two coffees?\"",
+        "ja": "the two coffees は複数です：How much are the two coffees?",
+        "ja_en": "the two coffees is plural: How much are the two coffees?",
+        "ms": "\"The two coffees\" jamak: \"How much are the two coffees?\""
+       },
+       "fix": "How much are the two coffees?"
+      }
+     ]
+    },
+    {
+     "id": "svc-l09",
+     "kind": "choice",
+     "band": 3,
+     "context": "Your soup has gone cold",
+     "prompt": "Which ones tell the waiter politely?",
+     "options": [
+      {
+       "text": "Excuse me, this soup isn't very hot.",
+       "meaning": {
+        "en": "isn't very hot = says 'cold' gently.",
+        "ja": "isn't very hot ＝ 「冷たい」をやわらかく言う。",
+        "ja_en": "isn't very hot = says cold gently."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Sorry, the soup's gone a bit cold. Could you warm it up for me?",
+       "meaning": {
+        "en": "gone cold = become cold; 'warm it up' = heat it again.",
+        "ja": "gone cold ＝ 冷めてしまった。warm it up ＝ 温め直す。",
+        "ja_en": "gone cold = has cooled down. warm it up = heat it again."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Excuse me, this soup is not enough hot.",
+       "meaning": {
+        "en": "not hot enough = 'enough' comes after the adjective.",
+        "ja": "not hot enough ＝ enough は形容詞のあと。",
+        "ja_en": "not hot enough = enough comes after the adjective."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "\"Enough\" goes after an adjective: \"not hot enough\", \"not big enough\".",
+        "ja": "enough は形容詞のあとに置きます：not hot enough、not big enough。",
+        "ja_en": "enough goes after the adjective: not hot enough, not big enough.",
+        "ms": "\"Enough\" diletakkan selepas kata sifat: \"not hot enough\", \"not big enough\"."
+       },
+       "fix": "Excuse me, this soup is not hot enough."
+      }
+     ]
+    },
+    {
+     "id": "svc-l10",
+     "kind": "pair",
+     "band": 2,
+     "context": "Sending bags at a courier counter",
+     "options": [
+      {
+       "text": "I have two pieces of luggage to send to Penang.",
+       "meaning": {
+        "en": "pieces of luggage = how you count bags and suitcases.",
+        "ja": "pieces of luggage ＝ かばんやスーツケースの数え方。",
+        "ja_en": "pieces of luggage = how you count bags and suitcases."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I have two luggages to send to Penang.",
+       "meaning": {
+        "en": "luggage = uncountable; count it as 'pieces of luggage' or 'bags'.",
+        "ja": "luggage ＝ 不可算。pieces of luggage か bags で数える。",
+        "ja_en": "luggage = uncountable. Count it with pieces of luggage or bags."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "\"Luggage\" has no plural. Say \"two pieces of luggage\" or \"two bags\".",
+        "ja": "luggage に複数形はありません。two pieces of luggage か two bags と言いましょう。",
+        "ja_en": "luggage has no plural. Say two pieces of luggage or two bags.",
+        "ms": "\"Luggage\" tiada bentuk jamak. Sebut \"two pieces of luggage\" atau \"two bags\"."
+       },
+       "fix": "I have two pieces of luggage to send to Penang."
+      }
+     ]
+    },
+    {
+     "id": "svc-l11",
+     "kind": "spot",
+     "band": 3,
+     "context": "Calling the bank: the ATM kept your card",
+     "options": [
+      {
+       "text": "The ATM kept my card yesterday, and I still don't get it back.",
+       "meaning": {
+        "en": "still haven't got = not done up to now; use the present perfect.",
+        "ja": "still haven't got ＝ 今までまだ。現在完了を使う。",
+        "ja_en": "still haven't got = not yet up to now. Use the present perfect."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "For \"not yet, up to now\", use the present perfect: \"I still haven't got it back.\"",
+        "ja": "「今までまだ～ない」は現在完了を使います：I still haven't got it back.",
+        "ja_en": "For 'not yet, up to now', use the present perfect: I still haven't got it back.",
+        "ms": "Untuk \"belum lagi, sehingga sekarang\", gunakan present perfect: \"I still haven't got it back.\""
+       },
+       "fix": "The ATM kept my card yesterday, and I still haven't got it back."
+      },
+      {
+       "text": "The ATM kept my card yesterday, and I still haven't got it back.",
+       "meaning": {
+        "en": "get it back = have it returned to you.",
+        "ja": "get it back ＝ 返してもらう。",
+        "ja_en": "get it back = have it returned."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "The ATM swallowed my card yesterday. Could you tell me how to get it back?",
+       "meaning": {
+        "en": "swallowed = took the card in and didn't give it back (informal).",
+        "ja": "swallowed ＝ カードを吸い込んで返さなかった（くだけた言い方）。",
+        "ja_en": "swallowed = took the card in and didn't return it (informal)."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "svc-l12",
+     "kind": "pair",
+     "band": 3,
+     "context": "The telco wants you to sign a two-year contract",
+     "options": [
+      {
+       "text": "Thanks, but I'd rather not commit to two years. Is there a monthly plan?",
+       "meaning": {
+        "en": "I'd rather not commit = I prefer not to agree to it; a polite no.",
+        "ja": "I'd rather not commit ＝ 約束したくない。ていねいな断り。",
+        "ja_en": "I'd rather not commit = I'd prefer not to agree to it. A polite no."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "No. Two years is too long. Give me a monthly plan.",
+       "meaning": {
+        "en": "Give me = a bare order; good English, but rude to a salesperson.",
+        "ja": "Give me ＝ むき出しの命令。英語は正しいが、販売員に失礼。",
+        "ja_en": "Give me = a bare order. Correct English, but rude to a salesperson."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it sounds like an order. Thank them, say what you prefer, then ask.",
+        "ja": "正しいですが、命令に聞こえます。お礼を言い、希望を伝えてから聞きましょう。",
+        "ja_en": "It's correct, but it sounds like an order. Thank them, say what you'd prefer, then ask.",
+        "ms": "Betul, tetapi kedengaran seperti arahan. Ucap terima kasih, sebut pilihan anda, kemudian tanya."
+       },
+       "fix": "Thanks, but I'd rather not commit to two years. Is there a monthly plan?"
+      }
+     ]
+    },
+    {
+     "id": "svc-l13",
+     "kind": "slip",
+     "band": 2,
+     "context": "Daisuke calls about his home internet",
+     "options": [
+      {
+       "text": "Hi, I'm calling about my home internet.",
+       "meaning": {
+        "en": "I'm calling about = says why you are phoning.",
+        "ja": "I'm calling about ＝ 電話の用件を言う。",
+        "ja_en": "I'm calling about = says the reason for the call."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "The connection keep dropping every few minutes.",
+       "meaning": {
+        "en": "keeps = 'the connection' is one thing, so add -s.",
+        "ja": "keeps ＝ the connection は1つなので -s をつける。",
+        "ja_en": "keeps = the connection is one thing, so add -s."
+       },
+       "verdict": "wrong",
+       "error": "agreement",
+       "note": {
+        "en": "\"The connection\" is singular, so add -s: \"The connection keeps dropping.\"",
+        "ja": "the connection は単数なので -s をつけます：The connection keeps dropping.",
+        "ja_en": "the connection is singular, so add -s: The connection keeps dropping.",
+        "ms": "\"The connection\" tunggal, jadi tambah -s: \"The connection keeps dropping.\""
+       },
+       "fix": "The connection keeps dropping every few minutes."
+      },
+      {
+       "text": "I've already restarted the router twice.",
+       "meaning": {
+        "en": "restarted = turned off and on again.",
+        "ja": "restarted ＝ 一度切ってまた入れた。",
+        "ja_en": "restarted = turned off and on again."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Could you send a technician to have a look?",
+       "meaning": {
+        "en": "technician = a person who repairs equipment.",
+        "ja": "technician ＝ 機器を修理する人。",
+        "ja_en": "technician = a person who repairs equipment."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese verbs don't change with the subject, so the -s on \"keeps\" is easy to forget. One connection: \"keeps\".",
+      "ja": "日本語の動詞は主語で形が変わらないので、keeps の -s を忘れがちです。接続は1つなので keeps です。",
+      "ja_en": "Japanese verbs don't change with the subject, so it's easy to forget the -s of keeps. One connection: keeps.",
+      "ms": "Kata kerja Jepun tidak berubah mengikut subjek, jadi -s pada \"keeps\" mudah terlupa. Satu sambungan: \"keeps\"."
+     }
+    },
+    {
+     "id": "svc-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "Booking a table by phone",
+     "prompt": "Which ones work?",
+     "options": [
+      {
+       "text": "Can I book a table for four at eight tonight?",
+       "meaning": {
+        "en": "book a table = reserve one at a restaurant.",
+        "ja": "book a table ＝ レストランの席を予約する。",
+        "ja_en": "book a table = reserve a seat at a restaurant."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'd like to reserve a table for four for tonight, around eight, if possible.",
+       "meaning": {
+        "en": "if possible = softens the request; you accept another time.",
+        "ja": "if possible ＝ 依頼をやわらげ、別の時間でもいいと示す。",
+        "ja_en": "if possible = softens the request, shows another time is OK."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Could you fit four of us in at about eight tonight? Ideally somewhere a bit quieter.",
+       "meaning": {
+        "en": "fit us in = find space for us; 'ideally' = if it can be perfect.",
+        "ja": "fit us in ＝ 席を何とか作る。ideally ＝ できれば理想は。",
+        "ja_en": "fit us in = make room for us. ideally = if it could be perfect."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Can I book table for four at eight tonight?",
+       "meaning": {
+        "en": "a table = one table; a countable noun needs 'a'.",
+        "ja": "a table ＝ 1つのテーブル。可算名詞なので a が必要。",
+        "ja_en": "a table = one table. A countable noun needs a."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "One table needs \"a\": \"Can I book a table for four?\"",
+        "ja": "テーブル1つには a をつけます：Can I book a table for four?",
+        "ja_en": "One table takes a: Can I book a table for four?",
+        "ms": "Satu meja memerlukan \"a\": \"Can I book a table for four?\""
+       },
+       "fix": "Can I book a table for four at eight tonight?"
+      }
+     ]
+    },
+    {
+     "id": "svc-l15",
+     "kind": "pair",
+     "band": 2,
+     "context": "The bank officer needs your signature",
+     "options": [
+      {
+       "text": "Where should I sign?",
+       "meaning": {
+        "en": "sign = write your name in your own way, as a verb.",
+        "ja": "sign ＝ （動詞）署名する。",
+        "ja_en": "sign = (verb) write your signature."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Where should I write my sign?",
+       "meaning": {
+        "en": "signature = your name in your own writing; a 'sign' is a notice.",
+        "ja": "signature ＝ 署名。sign（名詞）は看板や標識。",
+        "ja_en": "signature = a person's written name. A sign (noun) is a notice."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "A \"sign\" is a notice. For サイン, say \"signature\", or use the verb: \"Where should I sign?\"",
+        "ja": "名詞の sign は看板や標識です。サインは signature と言うか、動詞で Where should I sign? と言いましょう。",
+        "ja_en": "A sign (noun) is a notice. For sain, say signature, or use the verb: Where should I sign?",
+        "ms": "\"Sign\" ialah papan tanda. Untuk サイン, sebut \"signature\", atau gunakan kata kerja: \"Where should I sign?\""
+       },
+       "fix": "Where should I sign?"
+      }
+     ]
+    },
+    {
+     "id": "svc-l16",
+     "kind": "spot",
+     "band": 3,
+     "context": "Checking the delivery charge with the app",
+     "options": [
+      {
+       "text": "The delivery fee are higher than the app showed.",
+       "meaning": {
+        "en": "is = 'the delivery fee' is one thing, so 'is'.",
+        "ja": "is ＝ the delivery fee は1つなので is。",
+        "ja_en": "is = the delivery fee is one thing, so is."
+       },
+       "verdict": "wrong",
+       "error": "agreement",
+       "note": {
+        "en": "\"The delivery fee\" is singular: \"The delivery fee is higher...\"",
+        "ja": "the delivery fee は単数です：The delivery fee is higher...",
+        "ja_en": "the delivery fee is singular: The delivery fee is higher...",
+        "ms": "\"The delivery fee\" tunggal: \"The delivery fee is higher...\""
+       },
+       "fix": "The delivery fee is higher than the app showed."
+      },
+      {
+       "text": "The delivery fee is higher than the app showed.",
+       "meaning": {
+        "en": "higher than = more than; 'showed' = what the app said before.",
+        "ja": "higher than ＝ ～より高い。showed ＝ アプリが前に表示した。",
+        "ja_en": "higher than = more than. showed = what the app displayed before."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I was charged more for delivery than the app said.",
+       "meaning": {
+        "en": "was charged = had to pay; 'more … than' compares the amounts.",
+        "ja": "was charged ＝ 請求された。more … than で金額を比べる。",
+        "ja_en": "was charged = was made to pay. more … than compares amounts."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "svc-l17",
+     "kind": "pair",
+     "band": 3,
+     "context": "Customer service answers after a long wait",
+     "options": [
+      {
+       "text": "Hi, thanks for taking my call. I've been waiting quite a while, so I hope we can sort this out quickly.",
+       "meaning": {
+        "en": "sort this out = solve the problem; mentions the wait without anger.",
+        "ja": "sort this out ＝ 問題を解決する。怒らずに待ち時間に触れる。",
+        "ja_en": "sort this out = solve the problem. Mentions the wait without anger."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Finally! I've been waiting forty minutes. Your service is terrible.",
+       "meaning": {
+        "en": "Your service is terrible = an attack; good English, but the agent didn't cause the wait.",
+        "ja": "Your service is terrible ＝ 攻撃。英語は正しいが、待たせたのはその担当者ではない。",
+        "ja_en": "Your service is terrible = an attack. Correct English, but the agent didn't cause the wait."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it attacks the person who is about to help you. Mention the wait calmly, then explain.",
+        "ja": "正しいですが、これから助けてくれる人を攻撃しています。待ち時間は落ち着いて伝え、それから説明しましょう。",
+        "ja_en": "It's correct, but it attacks the person about to help you. Mention the wait calmly, then explain.",
+        "ms": "Betul, tetapi ia menyerang orang yang akan membantu anda. Sebut masa menunggu dengan tenang, kemudian terangkan."
+       },
+       "fix": "Hi, thanks for taking my call. I've been waiting quite a while, so I hope we can sort this out quickly."
+      }
+     ]
+    },
+    {
+     "id": "svc-l18",
+     "kind": "slip",
+     "band": 3,
+     "context": "Daisuke emails the bank about a double charge",
+     "options": [
+      {
+       "text": "Dear Sir or Madam,",
+       "meaning": {
+        "en": "Dear Sir or Madam = the opening when you don't know the person's name.",
+        "ja": "Dear Sir or Madam ＝ 相手の名前が分からないときの書き出し。",
+        "ja_en": "Dear Sir or Madam = the opening when you don't know the name."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I am writing about a payment on my credit card.",
+       "meaning": {
+        "en": "I am writing about = says the reason for the email.",
+        "ja": "I am writing about ＝ メールの用件を言う。",
+        "ja_en": "I am writing about = says the reason for the email."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I have been charged twice for the same meal on 3 November.",
+       "meaning": {
+        "en": "was charged = 'on 3 November' is a finished time, so use the past.",
+        "ja": "was charged ＝ on 3 November は終わった時なので過去形。",
+        "ja_en": "was charged = on 3 November is a finished time, so past tense."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "With a finished date, use the past simple: \"I was charged twice on 3 November.\"",
+        "ja": "終わった日付と一緒には過去形を使います：I was charged twice on 3 November.",
+        "ja_en": "With a finished date, use the past simple: I was charged twice on 3 November.",
+        "ms": "Dengan tarikh yang sudah berlalu, gunakan past simple: \"I was charged twice on 3 November.\""
+       },
+       "fix": "I was charged twice for the same meal on 3 November."
+      },
+      {
+       "text": "Could you please refund the second payment?",
+       "meaning": {
+        "en": "refund = pay the money back.",
+        "ja": "refund ＝ 返金する。",
+        "ja_en": "refund = pay the money back."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese 〜されました covers both \"was charged\" and \"have been charged\". With a date like \"on 3 November\", English needs the past simple.",
+      "ja": "日本語の「〜されました」は was charged にも have been charged にもなります。on 3 November のような日付があると、英語は過去形です。",
+      "ja_en": "Japanese '-saremashita' covers both was charged and have been charged. With a date like on 3 November, English needs the past simple.",
+      "ms": "Bentuk Jepun 〜されました merangkumi \"was charged\" dan \"have been charged\". Dengan tarikh seperti \"on 3 November\", bahasa Inggeris memerlukan past simple."
+     }
+    },
+    {
+     "id": "svc-l19",
+     "kind": "choice",
+     "band": 4,
+     "context": "Asking the telco to drop a late fee",
+     "prompt": "Which ones work?",
+     "options": [
+      {
+       "text": "Can you remove the late fee? I paid only one day late.",
+       "meaning": {
+        "en": "late fee = extra money charged for paying after the due date.",
+        "ja": "late fee ＝ 期限後に払ったときの延滞料。",
+        "ja_en": "late fee = extra charge for paying after the due date."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I paid one day late because of a public holiday. Would you be able to remove the late fee?",
+       "meaning": {
+        "en": "Would you be able to…? = a polite request that allows a no.",
+        "ja": "Would you be able to…? ＝ 断る余地を残したていねいな依頼。",
+        "ja_en": "Would you be able to…? = a polite request that leaves room for no."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "I've been a customer for five years and always pay on time. Is there any chance you could waive the fee this once?",
+       "meaning": {
+        "en": "waive = agree not to charge it; 'this once' = only this time.",
+        "ja": "waive ＝ 請求しないことにする。this once ＝ 今回だけ。",
+        "ja_en": "waive = agree not to charge it. this once = just this time."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Is there any chance you could waive the late fee? I paid just two day late.",
+       "meaning": {
+        "en": "two days = more than one, so 'days'.",
+        "ja": "two days ＝ 1より多いので days。",
+        "ja_en": "two days = more than one, so days."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "More than one day needs -s: \"two days late\".",
+        "ja": "2日以上には -s をつけます：two days late。",
+        "ja_en": "More than one day needs -s: two days late.",
+        "ms": "Lebih daripada satu hari memerlukan -s: \"two days late\"."
+       },
+       "fix": "Is there any chance you could waive the late fee? I paid just two days late."
+      }
+     ]
+    },
+    {
+     "id": "svc-l20",
+     "kind": "pair",
+     "band": 2,
+     "context": "At a hotel restaurant",
+     "options": [
+      {
+       "text": "How much is the buffet for one person?",
+       "meaning": {
+        "en": "buffet = a meal where you serve yourself from many dishes.",
+        "ja": "buffet ＝ 料理を自分で取る食べ放題形式の食事。",
+        "ja_en": "buffet = a meal where you serve yourself from many dishes."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "How much is the viking for one person?",
+       "meaning": {
+        "en": "buffet = self-service meal; a 'Viking' is a Norse sea warrior.",
+        "ja": "buffet ＝ セルフサービスの食事。Viking は北欧の海賊。",
+        "ja_en": "buffet = a self-service meal. A Viking is a Norse sea raider."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "For バイキング, say \"buffet\". In English a \"Viking\" is a sea warrior from long ago.",
+        "ja": "バイキングは buffet と言います。英語の Viking は昔の北欧の海の戦士です。",
+        "ja_en": "For baikingu, say buffet. In English, a Viking is an old Norse sea warrior.",
+        "ms": "Untuk バイキング, sebut \"buffet\". Dalam bahasa Inggeris \"Viking\" ialah pahlawan laut zaman dahulu."
+       },
+       "fix": "How much is the buffet for one person?"
+      }
+     ]
+    },
+    {
+     "id": "svc-l21",
+     "kind": "spot",
+     "band": 3,
+     "context": "Calling the bank: you've lost your card",
+     "options": [
+      {
+       "text": "I think I lost my card in the LRT this morning.",
+       "meaning": {
+        "en": "on the LRT = 'on' for trains, buses and planes you travel in.",
+        "ja": "on the LRT ＝ 乗って移動する電車・バス・飛行機には on。",
+        "ja_en": "on the LRT = on for trains, buses and planes you ride in."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "For trains and buses, use \"on\": \"on the LRT\", \"on the bus\".",
+        "ja": "電車やバスには on を使います：on the LRT、on the bus。",
+        "ja_en": "For trains and buses, use on: on the LRT, on the bus.",
+        "ms": "Untuk kereta api dan bas, gunakan \"on\": \"on the LRT\", \"on the bus\"."
+       },
+       "fix": "I think I lost my card on the LRT this morning.",
+       "review": "\"In the LRT\" is often heard in Malaysian English, and \"in the train\" is possible when you mean inside the carriage; for travelling by train, standard English uses \"on\"."
+      },
+      {
+       "text": "I think I lost my card on the LRT this morning.",
+       "meaning": {
+        "en": "lost = can't find it any more.",
+        "ja": "lost ＝ なくした。",
+        "ja_en": "lost = can no longer find it."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I think my card was stolen on the LRT this morning. Could you block it straight away?",
+       "meaning": {
+        "en": "block it = stop the card working; 'straight away' = now.",
+        "ja": "block it ＝ カードを使えなくする。straight away ＝ すぐに。",
+        "ja_en": "block it = stop the card from working. straight away = immediately."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "svc-l22",
+     "kind": "pair",
+     "band": 3,
+     "context": "You want to call the shop for free",
+     "options": [
+      {
+       "text": "Do you have a toll-free number I can call?",
+       "meaning": {
+        "en": "toll-free number = a phone number that costs the caller nothing.",
+        "ja": "toll-free number ＝ かける人が無料の電話番号。",
+        "ja_en": "toll-free number = a number that is free for the caller."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Do you have a free dial number I can call?",
+       "meaning": {
+        "en": "toll-free number = free to call; 'free dial' is a Japanese product name.",
+        "ja": "toll-free number ＝ 無料でかけられる番号。フリーダイヤルは日本のサービス名。",
+        "ja_en": "toll-free number = free to call. free dial is a Japanese service name."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "フリーダイヤル is a Japanese service name. In English say \"toll-free number\" or \"free number\".",
+        "ja": "フリーダイヤルは日本のサービス名です。英語では toll-free number か free number と言います。",
+        "ja_en": "Free dial is a Japanese service name. In English, say toll-free number or free number.",
+        "ms": "フリーダイヤル ialah nama perkhidmatan Jepun. Dalam bahasa Inggeris sebut \"toll-free number\" atau \"free number\"."
+       },
+       "fix": "Do you have a toll-free number I can call?"
+      }
+     ]
+    },
+    {
+     "id": "svc-l23",
+     "kind": "slip",
+     "band": 2,
+     "context": "Daisuke takes a kettle back to the shop",
+     "options": [
+      {
+       "text": "Hi, I bought this kettle here last week.",
+       "meaning": {
+        "en": "bought … last week = a finished time, so the past simple.",
+        "ja": "bought … last week ＝ 終わった時なので過去形。",
+        "ja_en": "bought … last week = a finished time, so past simple."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Here's the receipt.",
+       "meaning": {
+        "en": "receipt = the paper that shows you paid.",
+        "ja": "receipt ＝ 支払いを示すレシート。",
+        "ja_en": "receipt = the paper showing you paid."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "It is not working since Saturday.",
+       "meaning": {
+        "en": "hasn't worked since = from Saturday until now: present perfect.",
+        "ja": "hasn't worked since ＝ 土曜日から今まで。現在完了。",
+        "ja_en": "hasn't worked since = from Saturday to now. Present perfect."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "With \"since\", use the present perfect: \"It hasn't worked since Saturday.\"",
+        "ja": "since と一緒には現在完了を使います：It hasn't worked since Saturday.",
+        "ja_en": "With since, use the present perfect: It hasn't worked since Saturday.",
+        "ms": "Dengan \"since\", gunakan present perfect: \"It hasn't worked since Saturday.\""
+       },
+       "fix": "It hasn't worked since Saturday."
+      },
+      {
+       "text": "Could I exchange it for a new one?",
+       "meaning": {
+        "en": "exchange it for = swap it for another one.",
+        "ja": "exchange it for ＝ 別のものと交換する。",
+        "ja_en": "exchange it for = swap it for another one."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese 土曜日から動いていません uses the same form as now. English needs the present perfect with \"since\": \"hasn't worked\".",
+      "ja": "日本語の「土曜日から動いていません」は今と同じ形ですが、英語では since と一緒に現在完了が必要です：hasn't worked。",
+      "ja_en": "Japanese 'It hasn't been working since Saturday' uses the same form as now, but English needs the present perfect with since: hasn't worked.",
+      "ms": "Bahasa Jepun 土曜日から動いていません menggunakan bentuk yang sama seperti sekarang. Bahasa Inggeris memerlukan present perfect dengan \"since\": \"hasn't worked\"."
+     }
+    },
+    {
+     "id": "svc-l24",
+     "kind": "choice",
+     "band": 3,
+     "context": "Cancelling your gym membership",
+     "prompt": "Which ones work?",
+     "options": [
+      {
+       "text": "I'd like to cancel my membership, please.",
+       "meaning": {
+        "en": "cancel = end an agreement or a booking.",
+        "ja": "cancel ＝ 契約や予約をやめる。",
+        "ja_en": "cancel = end an agreement or booking."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'm moving to Penang next month, so I'll need to cancel my membership. What do I need to do?",
+       "meaning": {
+        "en": "What do I need to do? = asks for the steps, not a favour.",
+        "ja": "What do I need to do? ＝ 手続きを聞く。",
+        "ja_en": "What do I need to do? = asks for the procedure."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "I'm cancelling. Stop taking money from my card.",
+       "meaning": {
+        "en": "Stop taking money = a bare order; good English, but cold to the front desk.",
+        "ja": "Stop taking money ＝ むき出しの命令。英語は正しいが、受付には冷たい。",
+        "ja_en": "Stop taking money = a bare order. Correct English, but cold to the front desk."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but an order to the desk staff. Say what you'd like and ask what to do.",
+        "ja": "正しいですが、受付スタッフへの命令です。したいことを言って、手続きを聞きましょう。",
+        "ja_en": "It's correct, but it's an order to the front desk staff. Say what you'd like and ask what to do.",
+        "ms": "Betul, tetapi ia arahan kepada kakitangan kaunter. Sebut apa yang anda mahu dan tanya apa yang perlu dibuat."
+       },
+       "fix": "I'd like to cancel my membership, please. What do I need to do?"
+      }
+     ]
+    },
+    {
+     "id": "svc-l25",
+     "kind": "pair",
+     "band": 4,
+     "context": "The bank says you must come to the branch in person",
+     "options": [
+      {
+       "text": "I appreciate that it's your policy, but I'm overseas until the 20th. Is there any way to do this online?",
+       "meaning": {
+        "en": "I appreciate that = I understand and accept it; then the 'but'.",
+        "ja": "I appreciate that ＝ 理解して受け入れる。そのあと but で続ける。",
+        "ja_en": "I appreciate that = I understand and accept it. Then but."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "That's a silly rule. I can't come in.",
+       "meaning": {
+        "en": "silly rule = criticises the bank; good English, but the officer can't change it.",
+        "ja": "silly rule ＝ 銀行を批判する。英語は正しいが、行員には変えられない。",
+        "ja_en": "silly rule = criticises the bank. Correct English, but the officer can't change it."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it criticises a rule the officer can't change. Accept it, explain, then ask about other ways.",
+        "ja": "正しいですが、行員には変えられない規則を批判しています。受け入れて、事情を説明し、別の方法を聞きましょう。",
+        "ja_en": "It's correct, but it criticises a rule the officer can't change. Accept it, explain, then ask about other ways.",
+        "ms": "Betul, tetapi ia mengkritik peraturan yang pegawai itu tidak boleh ubah. Terima, terangkan, kemudian tanya cara lain."
+       },
+       "fix": "I understand it's your policy, but I'm overseas until the 20th. Is there any way to do this online?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now speak for longer: a call to your telco and a problem at a restaurant. Use the questions as a guide.",
+    "ja": "今度は長めに話します。携帯会社への電話と、レストランでの問題です。質問を手がかりにしましょう。",
+    "ja_en": "Now speak longer. A call to the mobile company and a problem at a restaurant. Use the questions as clues.",
+    "ms": "Sekarang bercakap lebih lama: panggilan kepada syarikat telekomunikasi dan masalah di restoran. Gunakan soalan sebagai panduan."
+   },
+   "teacher": {
+    "en": "Pairs: the staff member says \"I'm afraid I can't do that\" once. The customer stays polite and asks for another option.",
+    "ja": "ペアで、店員役は1回「I'm afraid I can't do that」と言います。客役はていねいなまま、別の方法を頼みます。",
+    "ja_en": "In pairs, the staff role says 'I'm afraid I can't do that' once. The customer stays polite and asks for another way.",
+    "ms": "Berpasangan: kakitangan berkata \"I'm afraid I can't do that\" sekali. Pelanggan kekal sopan dan meminta pilihan lain."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "svc-f1",
+     "band": 3,
+     "task": {
+      "en": "Call your telco: you have been charged for a music service you never ordered. Explain, ask for a refund and get the details before you hang up.",
+      "ja": "携帯会社に電話します。注文していない音楽サービスの料金を請求されました。説明して返金を頼み、電話を切る前に詳細を聞きましょう。",
+      "ja_en": "Phone your mobile company. You were charged for a music service you never ordered. Explain, ask for a refund, and get the details before hanging up.",
+      "ms": "Telefon syarikat telekomunikasi anda: anda dicaj untuk perkhidmatan muzik yang anda tidak pernah pesan. Terangkan, minta bayaran balik dan dapatkan butiran sebelum meletak telefon."
+     },
+     "questions": [
+      "How will you explain the problem as facts, not blame?",
+      "How will you ask for the money back?",
+      "Which details will you ask for at the end?"
+     ],
+     "phrases": [
+      "I'm calling about...",
+      "I've been charged for..., but I never...",
+      "I'm sure there's been a mistake.",
+      "Would it be possible to...?",
+      "Could I have the reference number?"
+     ],
+     "models": {
+      "2": "Hello, I'm calling about my bill. I see a charge for a music service, RM15. I never ordered it. Can you remove it, please? Can I have the reference number? Thank you.",
+      "3": "Hi, I'm calling about my October bill. I've been charged RM15 for a music service, but I never signed up for it. I'm sure there's been a mistake. Would it be possible to cancel it and refund the charge? Could I have the reference number, please? And when will I see the refund? Thanks for your help.",
+      "4": "Hi, good afternoon. I'm calling about a charge on my October bill: RM15 for a music streaming add-on that I've never subscribed to, and I don't even use that kind of service. I'm sure it's just a mistake, but I'd like it removed, refunded, and blocked so it doesn't come back next month. Could you give me a reference number and tell me whether the refund will go to my card or my next bill? Thanks, I appreciate you sorting it out."
+     }
+    },
+    {
+     "id": "svc-f2",
+     "kind": "spot",
+     "band": 3,
+     "context": "On the call to the telco",
+     "options": [
+      {
+       "text": "I didn't order this music service, but I was charged it.",
+       "meaning": {
+        "en": "charged for = 'charge' needs 'for' before the thing you pay for.",
+        "ja": "charged for ＝ charge は支払う対象の前に for が必要。",
+        "ja_en": "charged for = charge needs for before the thing paid for."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "You are charged \"for\" something: \"I was charged for it.\"",
+        "ja": "請求の対象には for をつけます：I was charged for it.",
+        "ja_en": "You're charged for something: I was charged for it.",
+        "ms": "Anda dicaj \"for\" sesuatu: \"I was charged for it.\""
+       },
+       "fix": "I didn't order this music service, but I was charged for it."
+      },
+      {
+       "text": "I didn't order this music service, but I was charged for it.",
+       "meaning": {
+        "en": "was charged for = had to pay for.",
+        "ja": "was charged for ＝ ～の料金を請求された。",
+        "ja_en": "was charged for = was made to pay for."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I've been charged for a music service I never signed up for.",
+       "meaning": {
+        "en": "signed up for = joined or agreed to use.",
+        "ja": "signed up for ＝ 申し込んだ、登録した。",
+        "ja_en": "signed up for = registered or applied for."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "svc-f3",
+     "band": 4,
+     "task": {
+      "en": "At a restaurant with a client: the food is very late and one dish is wrong. Tell the staff, ask for a fix, and keep the evening pleasant.",
+      "ja": "顧客とレストランにいます。料理がとても遅く、1品は間違っています。店員に伝え、対応を頼み、楽しい雰囲気を保ちましょう。",
+      "ja_en": "You're at a restaurant with a client. The food is very late and one dish is wrong. Tell the staff, ask them to fix it, and keep the evening pleasant.",
+      "ms": "Di restoran bersama pelanggan: makanan sangat lewat dan satu hidangan salah. Beritahu kakitangan, minta pembetulan dan pastikan malam itu menyenangkan."
+     },
+     "questions": [
+      "How will you get the waiter's attention politely?",
+      "How will you describe the two problems?",
+      "What will you ask for, and what will you say to your client?"
+     ],
+     "phrases": [
+      "Excuse me, sorry to trouble you.",
+      "We ordered about... ago.",
+      "I think this isn't what we ordered.",
+      "Would it be possible to...?",
+      "Sorry about this. It's usually very good."
+     ],
+     "models": {
+      "2": "Excuse me. We ordered forty minutes ago. And this is not my dish. I ordered the fish. Can you check, please? Sorry, Mr Lim.",
+      "3": "Excuse me, sorry to trouble you. We ordered about forty minutes ago, and one of our main dishes still hasn't come. Also, I think this isn't what I ordered: I asked for the grilled fish. Would it be possible to check on both? Thank you. Sorry about this, Mr Lim. It's usually very good here.",
+      "4": "Excuse me, sorry to trouble you. We ordered about forty minutes ago and we're still waiting for one main course, and I'm afraid this one isn't quite right: I asked for the grilled fish rather than the fried. I know you're very busy tonight. Would it be possible to bring the fish when it's ready and let us know roughly how long? Thanks so much. Mr Lim, apologies, this place is normally excellent. Shall we start on the starters while we wait?"
+     }
+    },
+    {
+     "id": "svc-f4",
+     "kind": "spot",
+     "band": 2,
+     "context": "At the restaurant",
+     "options": [
+      {
+       "text": "Excuse me, could we have menu again, please?",
+       "meaning": {
+        "en": "the menu = the one the restaurant has, so 'the'.",
+        "ja": "the menu ＝ その店のメニューなので the。",
+        "ja_en": "the menu = the restaurant's menu, so the."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "The restaurant's menu needs \"the\": \"Could we have the menu again?\"",
+        "ja": "その店のメニューには the をつけます：Could we have the menu again?",
+        "ja_en": "The restaurant's menu takes the: Could we have the menu again?",
+        "ms": "Menu restoran itu memerlukan \"the\": \"Could we have the menu again?\""
+       },
+       "fix": "Excuse me, could we have the menu again, please?"
+      },
+      {
+       "text": "Excuse me, could we have the menu again, please?",
+       "meaning": {
+        "en": "again = one more time; you saw it earlier.",
+        "ja": "again ＝ もう一度。前に見たもの。",
+        "ja_en": "again = one more time. Seen earlier."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Excuse me, could we see the menu again? We'd like to order dessert.",
+       "meaning": {
+        "en": "dessert = the sweet dish at the end of a meal.",
+        "ja": "dessert ＝ 食事の最後の甘いもの。",
+        "ja_en": "dessert = the sweet dish at the end of a meal."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "Look back at today's rules, then do the five-item exit check.",
+    "ja": "今日のルールをふり返ってから、5問の確認テストをしましょう。",
+    "ja_en": "Look back at today's rules, then do the five-question check test.",
+    "ms": "Lihat semula peraturan hari ini, kemudian buat semakan keluar lima soalan."
+   },
+   "teacher": {
+    "en": "Go back to the story from the warm-up. Ask the room for the first two sentences of a polite complaint about it.",
+    "ja": "ウォームアップで出た話に戻り、それについてのていねいな苦情の最初の2文をクラスに考えてもらいましょう。",
+    "ja_en": "Go back to the story from the warm-up, and have the class come up with the first two sentences of a polite complaint about it.",
+    "ms": "Kembali kepada cerita daripada sesi memanaskan badan. Minta kelas memberi dua ayat pertama aduan yang sopan tentangnya."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "svc-m2",
+     "title": {
+      "en": "Today's five rules",
+      "ja": "今日の5つのルール",
+      "ja_en": "Today's five rules",
+      "ms": "Lima peraturan hari ini"
+     },
+     "points": [
+      {
+       "en": "Give the facts, then ask: \"I've been charged twice. Would it be possible to refund one?\"",
+       "ja": "事実を伝えてから頼む：I've been charged twice. Would it be possible to refund one?",
+       "ja_en": "State the facts, then ask: I've been charged twice. Would it be possible to refund one?",
+       "ms": "Beri fakta, kemudian minta: \"I've been charged twice. Would it be possible to refund one?\""
+      },
+      {
+       "en": "Blame the situation, not the person: \"I think there's been a mistake.\"",
+       "ja": "人ではなく状況のせいにする：I think there's been a mistake.",
+       "ja_en": "Blame the situation, not the person: I think there's been a mistake.",
+       "ms": "Salahkan keadaan, bukan orang: \"I think there's been a mistake.\""
+      },
+      {
+       "en": "Time words: \"forty minutes ago\" (not before); a finished date takes the past: \"I was charged on 3 November\".",
+       "ja": "時の言葉：forty minutes ago（before ではない）。終わった日付には過去形：I was charged on 3 November。",
+       "ja_en": "Time words: forty minutes ago (not before). A finished date takes the past: I was charged on 3 November.",
+       "ms": "Perkataan masa: \"forty minutes ago\" (bukan before); tarikh yang berlalu menggunakan past: \"I was charged on 3 November\"."
+      },
+      {
+       "en": "Service words: top up (not charge), buffet (not viking), signature (not sign), toll-free number.",
+       "ja": "サービスの言葉：top up（charge ではない）、buffet（viking ではない）、signature（sign ではない）、toll-free number。",
+       "ja_en": "Service words: top up (not charge), buffet (not viking), signature (not sign), toll-free number.",
+       "ms": "Perkataan perkhidmatan: top up (bukan charge), buffet (bukan viking), signature (bukan sign), toll-free number."
+      },
+      {
+       "en": "Before you hang up, get the details: a reference number, when, and how.",
+       "ja": "電話を切る前に詳細をもらう：受付番号、いつ、どのように。",
+       "ja_en": "Before hanging up, get the details: a reference number, when, and how.",
+       "ms": "Sebelum meletak telefon, dapatkan butiran: nombor rujukan, bila dan bagaimana."
+      }
+     ]
+    },
+    {
+     "id": "svc-e1",
+     "kind": "pair",
+     "band": 2,
+     "context": "Paying for drinks",
+     "options": [
+      {
+       "text": "The two drinks cost RM12.",
+       "meaning": {
+        "en": "cost = with a plural subject, no -s: 'the drinks cost'.",
+        "ja": "cost ＝ 複数の主語なので -s なし：the drinks cost。",
+        "ja_en": "cost = plural subject, so no -s: the drinks cost."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "The two drinks costs RM12.",
+       "meaning": {
+        "en": "cost = 'the two drinks' is plural, so no -s on the verb.",
+        "ja": "cost ＝ the two drinks は複数なので動詞に -s はつけない。",
+        "ja_en": "cost = the two drinks is plural, so no -s on the verb."
+       },
+       "verdict": "wrong",
+       "error": "agreement",
+       "note": {
+        "en": "A plural subject takes no -s: \"The two drinks cost RM12.\"",
+        "ja": "複数の主語のときは -s をつけません：The two drinks cost RM12.",
+        "ja_en": "A plural subject takes no -s: The two drinks cost RM12.",
+        "ms": "Subjek jamak tidak menerima -s: \"The two drinks cost RM12.\""
+       },
+       "fix": "The two drinks cost RM12."
+      }
+     ]
+    },
+    {
+     "id": "svc-e2",
+     "kind": "pair",
+     "band": 2,
+     "context": "A charge you don't understand at the bank",
+     "options": [
+      {
+       "text": "Sorry, could you explain this charge again?",
+       "meaning": {
+        "en": "could you explain = a polite request for more information.",
+        "ja": "could you explain ＝ 説明を頼むていねいな言い方。",
+        "ja_en": "could you explain = a polite request for an explanation."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Explain this charge.",
+       "meaning": {
+        "en": "Explain this charge = a bare order; good English, but sharp to a bank officer.",
+        "ja": "Explain this charge ＝ むき出しの命令。英語は正しいが、行員にはきつい。",
+        "ja_en": "Explain this charge = a bare order. Correct English, but sharp to a bank officer."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it is an order. Add \"Sorry, could you...?\" to make it a request.",
+        "ja": "正しいですが命令です。Sorry, could you...? をつけて依頼にしましょう。",
+        "ja_en": "It's correct but it's an order. Add Sorry, could you...? to make it a request.",
+        "ms": "Betul, tetapi ia arahan. Tambah \"Sorry, could you...?\" untuk menjadikannya permintaan."
+       },
+       "fix": "Sorry, could you explain this charge again?"
+      }
+     ]
+    },
+    {
+     "id": "svc-e3",
+     "kind": "choice",
+     "band": 3,
+     "context": "Returning a faulty fan",
+     "prompt": "Which ones work?",
+     "options": [
+      {
+       "text": "This doesn't work. Can I get a refund?",
+       "meaning": {
+        "en": "doesn't work = is broken.",
+        "ja": "doesn't work ＝ 動かない、壊れている。",
+        "ja_en": "doesn't work = is broken."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'm afraid this stopped working after a day. Could I get a refund, or swap it for another one?",
+       "meaning": {
+        "en": "swap it for = change it for a different one.",
+        "ja": "swap it for ＝ 別のものと取りかえる。",
+        "ja_en": "swap it for = exchange it for a different one."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "This is broken since yesterday. Can I get a refund?",
+       "meaning": {
+        "en": "has been broken since = from yesterday until now.",
+        "ja": "has been broken since ＝ 昨日から今まで。",
+        "ja_en": "has been broken since = from yesterday up to now."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "With \"since\", use the present perfect: \"It has been broken since yesterday.\"",
+        "ja": "since と一緒には現在完了を使います：It has been broken since yesterday.",
+        "ja_en": "With since, use the present perfect: It has been broken since yesterday.",
+        "ms": "Dengan \"since\", gunakan present perfect: \"It has been broken since yesterday.\""
+       },
+       "fix": "This has been broken since yesterday. Can I get a refund?"
+      }
+     ]
+    },
+    {
+     "id": "svc-e4",
+     "kind": "spot",
+     "band": 3,
+     "context": "Calling the bus company's lost property office",
+     "options": [
+      {
+       "text": "I left my umbrella in the bus this morning.",
+       "meaning": {
+        "en": "on the bus = 'on' for buses and trains you travel in.",
+        "ja": "on the bus ＝ 乗るバスや電車には on。",
+        "ja_en": "on the bus = on for buses and trains you ride."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "For buses and trains, use \"on\": \"I left my umbrella on the bus.\"",
+        "ja": "バスや電車には on を使います：I left my umbrella on the bus.",
+        "ja_en": "For buses and trains, use on: I left my umbrella on the bus.",
+        "ms": "Untuk bas dan kereta api, gunakan \"on\": \"I left my umbrella on the bus.\""
+       },
+       "fix": "I left my umbrella on the bus this morning."
+      },
+      {
+       "text": "I left my umbrella on the bus this morning.",
+       "meaning": {
+        "en": "left = forgot it there.",
+        "ja": "left ＝ 置き忘れた。",
+        "ja_en": "left = forgot it there."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I think I left my umbrella on the 8.15 bus from Bangsar. Has anyone handed it in?",
+       "meaning": {
+        "en": "handed it in = given it to the office.",
+        "ja": "handed it in ＝ 事務所に届けた。",
+        "ja_en": "handed it in = gave it to the office."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "svc-e5",
+     "kind": "slip",
+     "band": 2,
+     "context": "Daisuke at a busy restaurant",
+     "options": [
+      {
+       "text": "Excuse me.",
+       "meaning": {
+        "en": "Excuse me = how you politely get a waiter's attention.",
+        "ja": "Excuse me ＝ 店員をていねいに呼ぶ言い方。",
+        "ja_en": "Excuse me = a polite way to call a waiter."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "We ordered thirty minutes ago.",
+       "meaning": {
+        "en": "ago = back from now.",
+        "ja": "ago ＝ 今からさかのぼって。",
+        "ja_en": "ago = counting back from now."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Is still not here.",
+       "meaning": {
+        "en": "Our food is = English needs a subject: 'Our food is still not here.'",
+        "ja": "Our food is ＝ 英語には主語が必要：Our food is still not here.",
+        "ja_en": "Our food is = English needs a subject: Our food is still not here."
+       },
+       "verdict": "wrong",
+       "error": "dropped_subject",
+       "note": {
+        "en": "Say what is not here: \"Our food is still not here\" or \"It's still not here\".",
+        "ja": "何が来ていないかを言いましょう：Our food is still not here か It's still not here。",
+        "ja_en": "Say what hasn't come: Our food is still not here or It's still not here.",
+        "ms": "Sebut apa yang belum sampai: \"Our food is still not here\" atau \"It's still not here\"."
+       },
+       "fix": "Our food is still not here."
+      },
+      {
+       "text": "Could you check on it, please?",
+       "meaning": {
+        "en": "check on = find out how something is going.",
+        "ja": "check on ＝ 状況を確かめる。",
+        "ja_en": "check on = find out how it's going."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese まだ来ていません needs no subject. English needs one: \"Our food is still not here.\"",
+      "ja": "日本語の「まだ来ていません」に主語はいりませんが、英語では必要です：Our food is still not here.",
+      "ja_en": "Japanese '(It) hasn't come yet' needs no subject, but English does: Our food is still not here.",
+      "ms": "Bahasa Jepun まだ来ていません tidak memerlukan subjek. Bahasa Inggeris memerlukannya: \"Our food is still not here.\""
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -48,8 +48,8 @@ describe('the "blunt" verdict', () => {
     expect(stats.reduce((n, s) => n + s.blunt, 0)).toBe(7);
   });
 
-  it('the Business lessons use blunt where register is the point, each with a note and a softer fix', () => {
-    for (const l of allLessons().filter((x) => x.group === 'business')) {
+  it('the Business and Daily life lessons use blunt where register is the point, each with a note and a softer fix', () => {
+    for (const l of allLessons().filter((x) => x.group === 'business' || x.group === 'daily')) {
       const b = items(l).flatMap((it) => it.options).filter((o) => o.verdict === 'blunt');
       expect(b.length, l.id).toBeGreaterThan(0);
       for (const o of b) expect(o.note?.en && o.note.ja && o.note.ms && o.fix?.trim(), `${l.id}: ${o.text}`).toBeTruthy();
@@ -118,9 +118,9 @@ describe('the meaning rule', () => {
   it('every option in every lesson, grammar pack and email has a meaning that passes', () => {
     const res = checkAllLessons(CONTENT, ['ja', 'ms']);
     const counts = meaningCounts(CONTENT, res.lessons);
-    expect(counts.map((c) => c.where).sort()).toEqual(['biz-calls', 'biz-meetings', 'biz-negotiating', 'biz-numbers', 'emails (pack)', 'prepositions (pack)', 'prepositions-lesson', 'softening (pack)', 'softening-lesson', 'tenses (pack)', 'tenses-lesson']);
+    expect(counts.map((c) => c.where).sort()).toEqual(['biz-calls', 'biz-meetings', 'biz-negotiating', 'biz-numbers', 'daily-health', 'daily-home', 'daily-services', 'daily-social', 'emails (pack)', 'prepositions (pack)', 'prepositions-lesson', 'softening (pack)', 'softening-lesson', 'tenses (pack)', 'tenses-lesson']);
     for (const c of counts) expect(c.withMeaning, c.where).toBe(c.options);
-    expect(counts.reduce((n, c) => n + c.options, 0)).toBe(1003);
+    expect(counts.reduce((n, c) => n + c.options, 0)).toBe(1364);
   });
 
   it('the lesson checker fails a right, a wrong or a blunt option without a meaning', () => {

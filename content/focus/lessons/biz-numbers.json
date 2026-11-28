@@ -366,7 +366,7 @@
         "ja_en": "costs are = a plural subject takes are, not is."
        },
        "verdict": "wrong",
-       "error": "plural",
+       "error": "agreement",
        "note": {
         "en": "\"Costs\" is plural, so the verb is \"are\": \"costs are up 4%\".",
         "ja": "costs は複数なので動詞は are です：costs are up 4%。",
@@ -842,7 +842,8 @@
         "ms": "Gunakan \"in\" untuk apa yang berubah dan \"of\" untuk jumlah: \"a fall in sales\", \"a fall of 10%\"."
        },
        "fix": "In June there was a sharp fall in sales.",
-       "review": "\"A fall of sales\" is occasionally seen, but \"a fall in sales\" is the standard business collocation; \"of\" normally gives the amount."
+       "review": "\"A fall of sales\" is occasionally seen, but \"a fall in sales\" is the standard business collocation; \"of\" normally gives the amount.",
+       "decision": "Keep wrong (Sam, 28 Nov 2026)."
       }
      ]
     },
@@ -1172,7 +1173,7 @@
      "id": "num-l22",
      "kind": "pair",
      "band": 3,
-     "context": "Fewer complaints this year",
+     "context": "Writing the annual quality report for head office",
      "options": [
       {
        "text": "We received fewer complaints this year.",
@@ -1194,13 +1195,14 @@
        "verdict": "wrong",
        "error": "plural",
        "note": {
-        "en": "Use \"fewer\" with things you can count: \"fewer complaints\". Use \"less\" with uncountable nouns: \"less time\".",
-        "ja": "数えられるものには fewer を使います：fewer complaints。不可算名詞には less：less time。",
-        "ja_en": "For things you can count use fewer: fewer complaints. For uncountable nouns, less: less time.",
-        "ms": "Gunakan \"fewer\" untuk benda yang boleh dikira: \"fewer complaints\". Gunakan \"less\" untuk kata nama tidak boleh dikira: \"less time\"."
+        "en": "\"Less complaints\" is heard in Malaysia and around Asia. In a written report, use \"fewer\" with things you count: \"fewer complaints\".",
+        "ja": "「less complaints」はマレーシアやアジア各地で耳にしますが、書面の報告書では数えられるものに fewer を使います：fewer complaints。",
+        "ja_en": "\"less complaints\" is heard in Malaysia and around Asia, but in a written report use fewer for things you can count: fewer complaints.",
+        "ms": "\"Less complaints\" kedengaran di Malaysia dan di seluruh Asia. Dalam laporan bertulis, gunakan \"fewer\" untuk benda yang dikira: \"fewer complaints\"."
        },
        "fix": "We received fewer complaints this year.",
-       "review": "\"Less\" with plural nouns (\"less complaints\") is common in everyday speech; careful and written English uses \"fewer\"."
+       "review": "\"Less\" with plural nouns (\"less complaints\") is common in everyday speech; careful and written English uses \"fewer\".",
+       "decision": "Keep wrong (Sam, 28 Nov 2026)."
       }
      ]
     },
@@ -1353,7 +1355,8 @@
         "ms": "Frasa tetapnya ialah \"year on year\" (atau \"compared with last year\")."
        },
        "fix": "Exports to Japan were up 7% year on year.",
-       "review": "\"From year to year\" exists (meaning each year), and \"year-to-date\" is a different measure; \"up 7% year to year\" is non-standard but could be understood."
+       "review": "\"From year to year\" exists (meaning each year), and \"year-to-date\" is a different measure; \"up 7% year to year\" is non-standard but could be understood.",
+       "decision": "Keep wrong (Sam, 28 Nov 2026)."
       }
      ]
     }

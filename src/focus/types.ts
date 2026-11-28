@@ -28,9 +28,9 @@ interface PackBase {
 
 // ---------- grammar ----------
 
-/** The seven error types for wrong options (typical slips of Japanese speakers; see src/focus/lesson.ts). A sentence
+/** The eight error types for wrong options (typical slips of Japanese speakers; see src/focus/lesson.ts). A sentence
  *  that is grammatical but too direct for the situation is not an error type: it has the verdict "blunt". */
-export const ERROR_TYPES = ['article', 'plural', 'tense', 'preposition', 'word_order', 'dropped_subject', 'false_friend'] as const;
+export const ERROR_TYPES = ['article', 'plural', 'tense', 'preposition', 'word_order', 'dropped_subject', 'agreement', 'false_friend'] as const;
 export type ErrorType = (typeof ERROR_TYPES)[number];
 
 /** The three verdicts: right; wrong (not good English); blunt (grammatical, but wrong for the situation: too direct). */
@@ -238,8 +238,9 @@ export interface LessonStage {
   steps: LessonStep[];
 }
 
-/** Where a lesson is listed: with the Focus lessons (no group) or under the "Business" heading. */
-export const LESSON_GROUPS = ['business'] as const;
+/** Where a lesson is listed: with the Focus lessons (no group), or under the "Business" or "Daily life" heading (in this
+ *  order, after the Focus lessons). */
+export const LESSON_GROUPS = ['business', 'daily'] as const;
 export type LessonGroup = (typeof LESSON_GROUPS)[number];
 
 export interface Lesson {
