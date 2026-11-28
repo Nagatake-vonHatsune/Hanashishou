@@ -37,7 +37,7 @@ Kedai Telefon: Hai! Cari pelan baharu?
 
 = chosen
 ~ rel_staff += 1
-Kedai Telefon: Kalau begitu, pelan RM45: 60GB sebulan. Pelan ini diperbaharui setiap 1 haribulan. #note: renew=1 haribulan
+Kedai Telefon: Kalau begitu, pelan RM45: 60GB sebulan. Pelan ini diperbaharui setiap 1 hari bulan. #note: renew=1 hari bulan
 Anda cakap apa yang anda perlu dan bajet anda, dan tolak jualan tambahan dengan sopan. #pattern: refusal #framework: acknowledge_reason_alternative
 -> DONE
 
@@ -56,14 +56,14 @@ Kedai Telefon: Saya semak... Ah, sistem fikir pelan anda sudah tamat. Bila pelan
 
 = renew_check
 Bila tarikh pembaharuan pelan anda? #recall: renew
-* [15 haribulan]
+* [15 hari bulan]
   Bukan itu yang dia beritahu. Semak nota anda. #explain: check_notes
   -> renew_check
-* [30 haribulan]
+* [30 hari bulan]
   Dekat hujung bulan, tapi bukan. Semak nota anda. #explain: check_notes
   -> renew_check
-+ [1 haribulan #correct]
-  Kedai Telefon: 1 haribulan, ya. Jadi pelan itu tak patut tamat. Saya betulkan sekarang.
++ [1 hari bulan #correct]
+  Kedai Telefon: 1 hari bulan, ya. Jadi pelan itu tak patut tamat. Saya betulkan sekarang.
   -> fixed
 
 = fixed

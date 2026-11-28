@@ -34,13 +34,13 @@ Encik Kumar: Kumar Parts, selamat pagi.
   -> pinned
 + {band <= 2} [Boleh encik bagi satu hari? Kami perlu motor itu untuk demo. #tone: warm #lvl: 2 #ladder: pin_down_date #speak]
   -> pinned
-+ {band >= 2} [Boleh encik beri tarikh yang tepat? Kami perlukan motor itu sebelum demo pada 20 haribulan. #tone: warm #lvl: 3 #ladder: pin_down_date #speak]
++ {band >= 2} [Boleh encik beri tarikh yang tepat? Kami perlukan motor itu sebelum demo pada 20 hari bulan. #tone: warm #lvl: 3 #ladder: pin_down_date #speak]
   -> pinned
-+ {band >= 3} [Saya faham. Namun, bolehkah encik memberikan tarikh yang muktamad? Kami perlu menerimanya sebelum demo pada 20 haribulan. #tone: warm #lvl: 4 #ladder: pin_down_date #speak]
++ {band >= 3} [Saya faham. Namun, bolehkah encik memberikan tarikh yang muktamad? Kami perlu menerimanya sebelum demo pada 20 hari bulan. #tone: warm #lvl: 4 #ladder: pin_down_date #speak]
   -> pinned
 
 = pinned
-Encik Kumar: Okey, saya semak... Selasa, 17 haribulan, sebelum tengah hari. Saya hantar nombor penjejakan nanti. #note: new_date=Selasa, 17 haribulan, sebelum tengah hari
+Encik Kumar: Okey, saya semak... Selasa, 17 hari bulan, sebelum tengah hari. Saya hantar nombor penjejakan nanti. #note: new_date=Selasa, 17 hari bulan, sebelum tengah hari
 Anda minta satu perkara yang jelas, beri sebab, dan sebut bila. #pattern: request #framework: request_reason_deadline
 -> DONE
 
@@ -54,10 +54,10 @@ Bila motor itu akan sampai? #recall: new_date
 * [Minggu depan, mungkin]
   Itu jawapan pertama dia. Anda dapat tarikh yang betul. Semak nota anda. #explain: check_notes
   -> date_check
-* [Jumaat, 20 haribulan]
+* [Jumaat, 20 hari bulan]
   20hb ialah hari demo. Semak nota anda. #explain: check_notes
   -> date_check
-+ [Selasa, 17 haribulan, sebelum tengah hari #correct]
++ [Selasa, 17 hari bulan, sebelum tengah hari #correct]
   -> brief
 
 = brief
