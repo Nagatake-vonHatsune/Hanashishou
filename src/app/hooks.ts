@@ -24,7 +24,8 @@ export type Route =
   | { name: 'phrases' }
   | { name: 'tutorial' }
   | { name: 'warmup' }
-  | { name: 'katakata'; ui?: string };
+  | { name: 'katakata'; ui?: string }
+  | { name: 'focus'; pack?: string; unit?: string; mode?: string };
 
 export function parseRoute(hash: string): Route {
   const [path, query = ''] = hash.replace(/^#\/?/, '').split('?');
@@ -65,6 +66,8 @@ export function parseRoute(hash: string): Route {
       return { name: 'check', resultId: parts[1], from: q.get('from') ?? undefined };
     case 'katakata':
       return { name: 'katakata', ui: q.get('ui') ?? undefined };
+    case 'focus':
+      return { name: 'focus', pack: parts[1], unit: parts[2], mode: q.get('mode') ?? undefined };
   }
   return { name: 'home' };
 }
@@ -92,6 +95,8 @@ export const href = {
   warmup: () => '#/warmup',
   katakata: () => '#/katakata',
   progress: (report = false) => `#/progress${report ? '/report' : ''}`,
+  focus: (pack?: string, opts: { unit?: string; mode?: string } = {}) =>
+    `#/focus${pack ? `/${encodeURIComponent(pack)}` : ''}${pack && opts.unit ? `/${encodeURIComponent(opts.unit)}` : ''}${opts.mode ? `?mode=${encodeURIComponent(opts.mode)}` : ''}`,
   games: (game?: string) => `#/games${game ? `/${encodeURIComponent(game)}` : ''}`,
   check: (opts: { resultId?: string; from?: string } = {}) =>
     `#/check${opts.resultId ? `/${encodeURIComponent(opts.resultId)}` : ''}${opts.from ? `?from=${encodeURIComponent(opts.from)}` : ''}`,

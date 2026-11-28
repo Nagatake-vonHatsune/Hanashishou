@@ -700,3 +700,85 @@ ruby rt { font-size: 0.55em; font-weight: 400; color: var(--muted); } ruby { rub
 
 /* the line(s) waiting for an answer: outlined, so the question stands out from the rest of the conversation */
 .msg.awaiting .bubble { border-color: var(--accent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 35%, transparent), var(--shadow); }
+
+/* ---------- Focus packs (集中練習) ---------- */
+.focus-packs { display: grid; gap: 10px; }
+.focus-pack { display: flex; gap: 12px; align-items: flex-start; color: inherit; text-decoration: none; }
+.focus-pack-icon { font-size: 2rem; line-height: 1; }
+.focus-pack-body { display: flex; flex-direction: column; gap: 4px; }
+.focus-bands { display: flex; flex-wrap: wrap; gap: 4px; }
+.focus-band { display: inline-block; font-size: 0.75rem; font-weight: 700; border-radius: 999px; padding: 1px 8px; border: 1px solid var(--line); background: var(--surface-2); align-self: flex-start; }
+.focus-band.b2 { border-color: var(--accent-3); }
+.focus-band.b3 { border-color: var(--accent); }
+.focus-band.b4 { border-color: var(--accent-2); }
+.focus-modes { display: flex; flex-direction: column; gap: 8px; }
+.focus-topics { margin: 6px 0; padding-left: 1.2em; }
+.focus-units { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.focus-unit { display: flex; justify-content: space-between; gap: 8px; align-items: center; color: inherit; text-decoration: none; }
+.focus-item { display: flex; flex-direction: column; gap: 10px; }
+.focus-item-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.focus-context { margin: 0; color: var(--muted); font-size: 0.9rem; }
+.focus-prompt { font-size: 1.15rem; margin: 0; line-height: 1.6; }
+.focus-gap { display: inline-block; min-width: 4em; border-bottom: 2px solid var(--accent); text-align: center; padding: 0 4px; }
+.focus-gap.filled { background: var(--accent-soft); font-weight: 700; }
+.focus-key { display: inline-block; min-width: 1.4em; font-size: 0.75rem; color: var(--muted); }
+.focus-full { font-weight: 700; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 0; }
+.focus-whys { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.focus-whys li { border-left: 3px solid var(--line); padding-left: 8px; }
+.focus-whys li.right { border-left-color: var(--good); }
+.focus-whys li.wrong { border-left-color: var(--miss); }
+.focus-whys .bilingual p { margin: 2px 0; }
+.focus-rule { background: var(--accent-soft); border-radius: 12px; padding: 8px 12px; }
+.focus-rule .bilingual p { margin: 2px 0; }
+.focus-tokens { display: flex; flex-wrap: wrap; gap: 6px; font-size: 1.1rem; margin: 0; }
+.focus-token { font: inherit; min-height: 44px; padding: 4px 10px; border-radius: 10px; border: 1px dashed var(--line); background: var(--surface); color: var(--text); cursor: pointer; }
+.focus-token.miss { border-color: var(--miss); text-decoration: line-through; color: var(--muted); }
+.focus-token.found { border: 2px solid var(--miss); background: color-mix(in srgb, var(--miss) 12%, var(--surface)); }
+.focus-token.fixed { border: 2px solid var(--good); background: color-mix(in srgb, var(--good) 15%, var(--surface)); font-weight: 700; }
+.focus-token:disabled { cursor: default; opacity: 1; }
+.focus-progress { width: 100%; height: 6px; accent-color: var(--accent); }
+.focus-review ul { padding-left: 1.1em; }
+.focus-review li { margin-bottom: 6px; }
+.focus-brief dl { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 4px 10px; }
+.focus-brief dt { font-weight: 700; color: var(--muted); font-size: 0.85rem; }
+.focus-brief dd { margin: 0; }
+.focus-brief dd .bilingual p { margin: 0; }
+.focus-mail { font-family: inherit; }
+.focus-mail-subject { margin: 0 0 8px; font-weight: 700; border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+.focus-mail-body p { margin: 0 0 8px; line-height: 1.6; }
+.focus-slot { display: inline-block; border: 1px dashed var(--muted); border-radius: 8px; padding: 0 8px; color: var(--muted); font-size: 0.85rem; }
+.focus-slot.active { border: 2px solid var(--accent); color: var(--text); background: var(--accent-soft); }
+.focus-filled { background: color-mix(in srgb, var(--good) 15%, var(--surface)); color: var(--text); border-radius: 4px; padding: 0 2px; }
+.focus-register { font-weight: 700; color: var(--miss); }
+.focus-note { margin-bottom: 8px; }
+.focus-note .bilingual p { margin: 2px 0; }
+.focus-draft { width: 100%; font: inherit; padding: 10px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--text); box-sizing: border-box; }
+.focus-model { display: grid; grid-template-columns: 1fr auto; gap: 4px 8px; align-items: start; border-top: 1px solid var(--line); padding-top: 8px; margin-top: 8px; }
+.focus-model .focus-band { grid-column: 1 / -1; }
+.focus-model p { margin: 0; }
+.focus-checks { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
+.focus-checks label { display: flex; gap: 8px; align-items: flex-start; cursor: pointer; }
+.focus-checks input { width: 22px; height: 22px; margin-top: 2px; flex: none; }
+.focus-checks .bilingual p { margin: 0; }
+.focus-questions { margin: 0; padding-left: 1.3em; font-size: 1.05rem; }
+.focus-questions li { margin-bottom: 4px; }
+.focus-phrases { list-style: none; margin: 0; padding: 0; }
+.focus-phrases li { padding: 2px 0; }
+.focus-phrases .link-btn { margin: 0; padding: 0 4px 0 0; text-decoration: none; }
+.focus-talk-help { display: grid; gap: 14px; }
+.focus-speaking { text-align: center; }
+.focus-timer { font-size: 3rem; font-weight: 800; margin: 8px 0; font-variant-numeric: tabular-nums; }
+.focus-timer.up { color: var(--accent-2); font-size: 1.6rem; }
+
+/* Class view: a laptop or a TV across the room. Big text, wide layout, the help cards side by side. */
+.screen.focus-class { max-width: 1200px; font-size: 1.3rem; }
+.screen.focus-class .quiz-option, .screen.focus-class .focus-token { min-height: 60px; font-size: 1.25rem; }
+.screen.focus-class .focus-prompt { font-size: 1.6rem; }
+.screen.focus-class .focus-questions { font-size: 1.45rem; }
+.screen.focus-class .focus-timer { font-size: 5rem; }
+@media (min-width: 900px) {
+  .screen.focus-class .focus-packs { grid-template-columns: repeat(2, 1fr); }
+  .screen.focus-class .focus-talk-help { grid-template-columns: repeat(3, 1fr); }
+  .screen.focus-class .quiz-options { display: grid; grid-template-columns: repeat(2, 1fr); }
+}
+.focus-prompt, .focus-full { white-space: pre-line; }

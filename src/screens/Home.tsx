@@ -11,12 +11,17 @@ import { dueReviews } from '../review';
 import { candidates, pickScene, TUTORIAL_PACK, type SceneCandidate } from '../random/pick';
 import type { ContentIndex } from '../content/types';
 import { lastCheckLabel } from './LevelCheck';
+import { loadFocusIndex } from '../content/loader';
+import { txIn } from '../focus/logic';
+import type { FocusIndex } from '../focus/types';
 
 export function Home() {
   const profile = useProfile();
   const [index, setIndex] = useState<ContentIndex | null>(null);
   const [suggestion, setSuggestion] = useState<SceneCandidate | null>(null);
+  const [focus, setFocus] = useState<FocusIndex | null>(null);
   useEffect(() => {
+    if (currentTarget() === 'en') void loadFocusIndex().then(setFocus).catch(() => setFocus(null));
     void loadIndex().then((idx) => {
       setIndex(idx);
       // A fresh suggestion each time Home opens: an unplayed scene near the student's level if there is one.
@@ -102,6 +107,21 @@ export function Home() {
           <a class="btn tile" href={href.random()} data-testid="home-random">🎲 {t('home.random')}</a>
         </div>
       </section>
+
+      {focus && focus.packs.length > 0 && (
+        <section class="home-sec" aria-labelledby="home-focus" data-testid="home-focus">
+          <h2 id="home-focus">🎯 {t('focus.title')}</h2>
+          <p class="muted small">{t('focus.home.sub')}</p>
+          <div class="tiles">
+            {focus.packs.map((p) => (
+              <a key={p.id} class="btn tile" href={href.focus(p.id)} data-testid="home-focus-pack">
+                {p.icon} {txIn(p.title, profile.settings.uiLang)} <span class="sub">{t(`focus.kind.${p.kind}`)}</span>
+              </a>
+            ))}
+            <a class="btn tile" href={href.focus()} data-testid="home-focus-all">🎯 {t('focus.allPacks')} <span class="sub">{t('focus.home.classHint')}</span></a>
+          </div>
+        </section>
+      )}
 
       <section class="home-sec" aria-labelledby="home-practice">
         <h2 id="home-practice">🎮 {t('home.sec.practice')}</h2>

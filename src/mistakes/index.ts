@@ -37,3 +37,15 @@ export const clearMistake = (mistakeId: string) => update('mistakes', (all) => (
 
 /** Mistakes for one learnt language, oldest first (so the longest-waiting come up first). */
 export const mistakesFor = (target: TargetLang, all = getProfile().mistakes ?? []) => all.filter((m) => m.target === target);
+
+// Focus packs (src/focus): a grammar item or an email that did not go perfectly.
+const sameFocus = (m: Mistake, focusPack: string, unitId: string) => m.kind === 'focus' && m.focusPack === focusPack && m.unitId === unitId;
+
+export function missFocus(m: New<'focus'>) {
+  put({ ...m, kind: 'focus', id: id(), at: Date.now() }, (x) => sameFocus(x, m.focusPack, m.unitId));
+}
+
+export function clearFocus(target: TargetLang, focusPack: string, unitId: string) {
+  if (!(getProfile().mistakes ?? []).some((x) => sameTarget(x, target) && sameFocus(x, focusPack, unitId))) return;
+  update('mistakes', (all) => all.filter((x) => !(sameTarget(x, target) && sameFocus(x, focusPack, unitId))));
+}

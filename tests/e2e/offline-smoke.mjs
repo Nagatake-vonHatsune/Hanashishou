@@ -347,7 +347,8 @@ try {
   await page.evaluate(() => (location.hash = '#/frameworks'));
   await page.getByTestId('framework').first().waitFor();
   await page.screenshot({ path: 'test-results/09-frameworks.png', fullPage: true });
-  const locked = await page.locator('.framework.locked').count();
+  // Frameworks used only by Focus talk cards unlock from Focus, not from episodes.
+  const locked = await page.evaluate(() => [...document.querySelectorAll('.framework.locked')].filter((el) => el.querySelector('.scene-links a:not([data-testid=framework-talk])')).length);
   if (locked) throw new Error(`${locked} framework(s) still locked after playing every episode`);
   console.log('  ✓ Random picker and Framework Library work offline (all frameworks collected)');
 
@@ -534,6 +535,69 @@ try {
   await page.locator('[data-option=furigana] button').nth(0).click();
   await page.locator('[data-option=targetLang] button').nth(0).click();
   console.log('  ✓ browse search and filters, phrasebook practice, redo my mistakes, high contrast and furigana work offline');
+
+  // 10b. Focus packs (English only): a mixed grammar round, an email, and a talk card in class view, all offline.
+  await page.evaluate(() => (location.hash = '#/'));
+  await page.getByTestId('home-focus').waitFor({ timeout: 5000 });
+  await page.getByTestId('home-focus-all').click();
+  await page.getByTestId('focus-pack').first().waitFor({ timeout: 5000 });
+  await shot('22-focus-home');
+  await page.getByTestId('focus-pack').first().click();
+  await page.getByTestId('focus-mix').click();
+  const focusTypes = new Set();
+  for (let n = 0; n < 15 && !(await page.getByTestId('focus-score').isVisible().catch(() => false)); n++) {
+    const item = page.locator('[data-testid^=focus-item-]');
+    await item.waitFor({ timeout: 3000 });
+    const type = (await item.getAttribute('data-testid')).slice('focus-item-'.length);
+    if (type === 'build') {
+      for (let k = 0; k < 4 && !(await page.locator('.game-done').isVisible().catch(() => false)); k++) {
+        if (await tryClick('[data-testid=game-show]')) break;
+        for (let j = 0; j < 20 && (await page.locator('.sb-tiles .tile:not(.used)').count()); j++) {
+          await page.locator('.sb-tiles .tile:not(.used)').first().click();
+          if (await page.locator('.sb-slot').count() === 0) break;
+        }
+        await tryClick('[data-testid=game-check]');
+      }
+      await page.locator('.game-done .btn.primary').click();
+    } else {
+      if (type === 'fix') {
+        await page.locator('[data-testid=focus-token]:not([data-right])').first().click();
+        await page.locator('[data-testid=focus-token][data-right]').click();
+      }
+      // One slip first (so Redo my mistakes gets the item), then the right answer.
+      await page.locator('[data-testid=focus-option]:not([data-right])').first().click();
+      await page.locator('[data-testid=focus-option][data-right]').click();
+      if (!focusTypes.has(type)) await shot(`23-focus-${type}`);
+    }
+    focusTypes.add(type);
+    await page.getByTestId('focus-next').click();
+  }
+  await page.getByTestId('focus-score').waitFor({ timeout: 3000 });
+  await shot('24-focus-score');
+  await page.evaluate(() => (location.hash = '#/focus/emails/reschedule'));
+  await page.getByTestId('email-start').click();
+  for (let g = 0; g < 6 && (await page.getByTestId('email-gap').isVisible().catch(() => false)); g++) await page.locator('[data-testid=email-option][data-right]').click();
+  await page.getByTestId('email-write').click();
+  await page.getByTestId('email-draft').fill('Would Friday at 10 or Monday afternoon suit you?');
+  await page.getByTestId('email-models').click();
+  await page.getByTestId('email-check').first().check();
+  await shot('25-focus-email');
+  await page.evaluate(() => (location.hash = '#/focus'));
+  await page.getByTestId('focus-view-class').click();
+  await page.evaluate(() => (location.hash = '#/focus/talk/small-talk'));
+  await page.getByTestId('talk-card').waitFor({ timeout: 3000 });
+  if ((await page.getByTestId('talk-timer-0').getAttribute('aria-pressed')) !== 'true') throw new Error('Focus: the talk timer should be off by default in class view');
+  await page.getByTestId('talk-start').click();
+  await page.getByTestId('talk-done').click();
+  await page.getByTestId('talk-rate-smooth').click();
+  await page.getByTestId('talk-models').waitFor({ timeout: 3000 });
+  await shot('26-focus-talk-class');
+  await page.evaluate(() => (location.hash = '#/focus'));
+  await page.getByTestId('focus-view-personal').click();
+  await page.evaluate(() => (location.hash = '#/games'));
+  await page.getByTestId('game-mistakes').click();
+  await page.locator('[data-testid^=focus-item-], [data-testid=recall-redo], .sentence-builder, .phrase-fit').first().waitFor({ timeout: 3000 });
+  console.log(`  ✓ Focus packs work offline: grammar round (${[...focusTypes].join(', ')}), email with models and self-check, free talk in class view`);
 
   // 11. Reset progress clears saves, level history and the deck.
   await page.evaluate(() => (location.hash = '#/settings'));

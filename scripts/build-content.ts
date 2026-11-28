@@ -18,6 +18,7 @@ import { Compiler } from 'inkjs/full';
 import fs from 'node:fs';
 import path from 'node:path';
 import { lengthBias, MAX_LONGEST_SHARE } from '../src/levelcheck';
+import { buildFocus } from './focus-content';
 import { KNOWN_TAGS, TONES, parseGame, parseNote, parseTag, type Tag } from '../src/engine/tags';
 import { isPlaceholder } from '../src/i18n/placeholder';
 import { CHUNK_ROLES, CEFR_LEVELS, CHECK_SKILLS, type CheckBank } from '../src/content/types';
@@ -458,6 +459,9 @@ for (const target of TARGETS) {
 index.packs = index.byTarget.en?.packs ?? [];
 writeJson(path.join(OUT, 'index.json'), index);
 
+// Focus packs (English only): grammar, finish the email, free talk.
+const focus = buildFocus({ src: SRC, out: OUT, frameworks, supportLangs: languages.filter((l) => l !== BASE_LANG), err, warn });
+
 for (const w of warnings) console.warn(`  warn  ${w}`);
 if (errors.length) {
   for (const e of errors) console.error(`  ERROR ${e}`);
@@ -469,4 +473,4 @@ const summary = TARGETS.map((t) => {
   const eps = packs.reduce((n, p) => n + p.chapters.reduce((m, c) => m + c.episodes.length, 0), 0);
   return `${t}: ${eps} episode(s)`;
 }).join(', ');
-console.log(`Content built: ${summary}; ${vocabTotal} vocabulary card(s) in total; support languages: ${languages.join(', ')}.`);
+console.log(`Content built: ${summary}; ${vocabTotal} vocabulary card(s) in total; ${focus.packs} Focus pack(s) with ${focus.units} item(s); support languages: ${languages.join(', ')}.`);

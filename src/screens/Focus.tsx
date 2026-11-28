@@ -1,0 +1,184 @@
+// Focus (集中練習): targeted packs outside the scene mode, for class (laptop or TV) and for home (phone).
+// Grammar rounds, finish the email, free talk. English only; everything stays on the device.
+
+import { useEffect, useMemo, useState } from 'preact/hooks';
+import { href, useProfile } from '../app/hooks';
+import { loadFocusIndex, loadFocusPack } from '../content/loader';
+import { cl, t } from '../i18n';
+import { update, currentTarget } from '../store';
+import { pickRound, txIn, type RoundMode } from '../focus/logic';
+import { unitRecord } from '../focus/record';
+import { FOCUS_BANDS, type FocusBand, type FocusIndex, type FocusPack, type FocusPackMeta, type GrammarPack, type Text3 } from '../focus/types';
+import { GrammarRound } from '../focus/GrammarRound';
+import { EmailRun } from '../focus/EmailRun';
+import { TalkRun } from '../focus/TalkRun';
+import { BandChips, bandLabel, FocusHeader, ICON_FOCUS, useFocusView } from '../focus/ui';
+
+function ViewToggle() {
+  const { view } = useFocusView();
+  const set = (v: 'personal' | 'class') => update('settings', (s) => ({ ...s, focusView: v }));
+  return (
+    <div class="chips" role="group" aria-label={t('focus.view')}>
+      <button type="button" class={`chip${view === 'personal' ? ' on' : ''}`} aria-pressed={view === 'personal'} onClick={() => set('personal')} data-testid="focus-view-personal">📱 {t('focus.view.personal')}</button>
+      <button type="button" class={`chip${view === 'class' ? ' on' : ''}`} aria-pressed={view === 'class'} onClick={() => set('class')} data-testid="focus-view-class">📺 {t('focus.view.class')}</button>
+    </div>
+  );
+}
+
+export function Focus({ pack, unit, mode }: { pack?: string; unit?: string; mode?: string }) {
+  const [index, setIndex] = useState<FocusIndex | null>(null);
+  const [data, setData] = useState<FocusPack | null>(null);
+  const [error, setError] = useState(false);
+  useEffect(() => {
+    void loadFocusIndex().then(setIndex).catch(() => setError(true));
+    if (pack) void loadFocusPack(pack).then(setData).catch(() => setError(true));
+  }, [pack]);
+  const { cls } = useFocusView();
+  if (currentTarget() !== 'en')
+    return (
+      <div class={cls}>
+        <FocusHeader title={`${ICON_FOCUS} ${t('focus.title')}`} back={href.home()} />
+        <p class="card muted">{t('focus.englishOnly')}</p>
+      </div>
+    );
+  if (error) return <div class="screen center"><p>{t('error.load')}</p></div>;
+  if (!index || (pack && !data)) return <div class="screen center">{t('common.loading')}</div>;
+  const meta = index.packs.find((p) => p.id === pack);
+  if (!pack || !data || !meta) return <FocusHome index={index} />;
+  const parsed: RoundMode | undefined = mode === 'mix' ? 'mix' : FOCUS_BANDS.includes(Number(mode) as FocusBand) ? (Number(mode) as FocusBand) : undefined;
+  if (data.kind === 'grammar' && parsed) return <GrammarRound pack={data} meta={meta} mode={parsed} />;
+  if (data.kind === 'email' && unit) {
+    const e = data.emails.find((x) => x.id === unit);
+    if (e) return <EmailRun pack={data} meta={meta} email={e} selfCheck={index.selfCheck} mode={parsed} />;
+  }
+  if (data.kind === 'talk' && unit) {
+    const c = data.cards.find((x) => x.id === unit);
+    if (c) return <TalkRun pack={data} meta={meta} card={c} mode={parsed} />;
+  }
+  return <PackScreen meta={meta} data={data} />;
+}
+
+function FocusHome({ index }: { index: FocusIndex }) {
+  const profile = useProfile();
+  const { cls } = useFocusView();
+  const ui = profile.settings.uiLang;
+  return (
+    <div class={cls} data-testid="focus-home">
+      <FocusHeader title={`${ICON_FOCUS} ${t('focus.title')}`} back={href.home()} />
+      <p class="muted">{t('focus.intro')}</p>
+      <ViewToggle />
+      <p class="muted small">{t(profile.settings.focusView === 'class' ? 'focus.view.class.hint' : 'focus.view.personal.hint')}</p>
+      <div class="focus-packs">
+        {index.packs.map((p) => (
+          <a key={p.id} class="card focus-pack" href={href.focus(p.id)} data-testid="focus-pack">
+            <span class="focus-pack-icon" aria-hidden="true">{p.icon}</span>
+            <span class="focus-pack-body">
+              <span class="card-kicker">{t(`focus.kind.${p.kind}`)}</span>
+              <strong>{txIn(p.title, ui)}</strong>
+              <span class="muted small">{txIn(p.summary, ui)}</span>
+              <BandChips bands={p.bands} />
+              <span class="muted small">{t(`focus.count.${p.kind}`, { n: p.count })} · {t('focus.done', { n: doneCount(p, profile.focus?.units) })}</span>
+            </span>
+          </a>
+        ))}
+      </div>
+      <p class="footnote muted">{t('focus.privacy')}</p>
+    </div>
+  );
+}
+
+/** Units tried at least once (keys are "<pack>/<unit>"). */
+const doneCount = (p: FocusPackMeta, units: Record<string, unknown> = {}) => Object.keys(units).filter((k) => k.startsWith(`${p.id}/`)).length;
+
+function ModeButtons({ meta }: { meta: FocusPackMeta }) {
+  const profile = useProfile();
+  const band = profile.level.band;
+  return (
+    <div class="focus-modes">
+      <a class="btn primary wide" href={href.focus(meta.id, { mode: 'mix' })} data-testid="focus-mix">
+        🎲 {t('focus.mix')}
+        <span class="sub">{t('focus.mix.sub', { band: cl(`band.${band}`), above: band < 4 ? cl(`band.${band + 1}`) : cl(`band.${band}`) })}</span>
+      </a>
+      <div class="row">
+        {meta.bands.map((b) => (
+          <a key={b} class="btn" href={href.focus(meta.id, { mode: String(b) })} data-testid={`focus-band-${b}`}>
+            {bandLabel(b)} <span class="muted small">({meta.perBand[b]})</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function PackScreen({ meta, data }: { meta: FocusPackMeta; data: FocusPack }) {
+  const profile = useProfile();
+  const { cls } = useFocusView();
+  const ui = profile.settings.uiLang;
+  return (
+    <div class={cls} data-testid="focus-pack-screen">
+      <FocusHeader title={`${meta.icon} ${txIn(meta.title, ui)}`} back={href.focus()} />
+      <p class="muted">{txIn(meta.summary, ui)}</p>
+      <BandChips bands={meta.bands} />
+      {data.kind === 'grammar' ? <GrammarIntro pack={data} meta={meta} /> : <UnitList meta={meta} data={data} />}
+    </div>
+  );
+}
+
+function GrammarIntro({ pack, meta }: { pack: GrammarPack; meta: FocusPackMeta }) {
+  const profile = useProfile();
+  const ui = profile.settings.uiLang;
+  return (
+    <>
+      <ModeButtons meta={meta} />
+      <section class="card">
+        <h2 class="card-kicker">{t('focus.topics')}</h2>
+        <ul class="focus-topics">
+          {Object.entries(pack.topics).map(([k, v]) => (
+            <li key={k}>
+              {txIn(v, ui)} <span class="muted small">({pack.items.filter((i) => i.topic === k).length})</span>
+            </li>
+          ))}
+        </ul>
+        <p class="muted small">{t('focus.grammar.types')}</p>
+      </section>
+    </>
+  );
+}
+
+/** Emails and talk cards: pick one, or let Mixed pick near the learner's level. */
+function UnitList({ meta, data }: { meta: FocusPackMeta; data: FocusPack }) {
+  const profile = useProfile();
+  const ui = profile.settings.uiLang;
+  const [filter, setFilter] = useState<FocusBand | 'all'>('all');
+  const units: { id: string; band: FocusBand; topic: Text3 }[] = data.kind === 'email' ? data.emails : data.kind === 'talk' ? data.cards : [];
+  const pick = useMemo(() => pickRound(units, profile.level.band, 'mix', (u) => unitRecord(meta.id, u.id), 1)[0], [units]);
+  return (
+    <>
+      {pick && (
+        <a class="btn primary wide" href={href.focus(meta.id, { unit: pick.id, mode: 'mix' })} data-testid="focus-mix">
+          🎲 {t('focus.pickForMe')}
+          <span class="sub">{txIn(pick.topic, ui)} · {bandLabel(pick.band)}</span>
+        </a>
+      )}
+      <div class="chips" role="group" aria-label={t('focus.bands')}>
+        <button type="button" class={`chip${filter === 'all' ? ' on' : ''}`} onClick={() => setFilter('all')}>{t('focus.allBands')}</button>
+        {meta.bands.map((b) => (
+          <button key={b} type="button" class={`chip${filter === b ? ' on' : ''}`} onClick={() => setFilter(b)} data-testid={`focus-filter-${b}`}>{bandLabel(b)}</button>
+        ))}
+      </div>
+      <ul class="focus-units">
+        {units.filter((u) => filter === 'all' || u.band === filter).map((u) => {
+          const r = unitRecord(meta.id, u.id);
+          return (
+            <li key={u.id}>
+              <a class="card focus-unit" href={href.focus(meta.id, { unit: u.id, mode: filter === 'all' ? undefined : String(filter) })} data-testid="focus-unit">
+                <strong>{r ? '✓ ' : ''}{txIn(u.topic, ui)}</strong>
+                <span class={`focus-band b${u.band}`}>{bandLabel(u.band)}</span>
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+    </>
+  );
+}

@@ -34,6 +34,28 @@ for (const [name, enPath, tPath] of sections) {
   }
   md += '\n';
 }
+// ---------- Focus packs (English learners): explanations are stored inline as { en, ja, ja_en, ms } ----------
+const focusDir = path.join(C, 'focus');
+if (fs.existsSync(focusDir)) {
+  type T3 = { en: string; ja?: string; ja_en?: string; ms?: string };
+  const walk = (v: unknown, key: string, out: [string, T3][]) => {
+    if (Array.isArray(v)) v.forEach((x, i) => walk(x, `${key}[${i + 1}]`, out));
+    else if (v && typeof v === 'object') {
+      const o = v as Record<string, unknown>;
+      if (typeof o.en === 'string' && ('ja' in o || 'ms' in o)) out.push([key, o as T3]);
+      else for (const [k, x] of Object.entries(o)) walk(x, typeof o.id === 'string' && !['id'].includes(k) ? `${o.id}.${k}` : key ? `${key}.${k}` : k, out);
+    }
+  };
+  md += `# Focus packs\n\nEnglish learners only (content/focus/). The English sentences learners practise are not translated; the tables cover the explanations, notes, briefs and labels. The JA → EN column is stored inline as \`ja_en\`.\n\n`;
+  for (const f of fs.readdirSync(focusDir).filter((x) => x.endsWith('.json')).sort()) {
+    const rows: [string, T3][] = [];
+    walk(JSON.parse(fs.readFileSync(path.join(focusDir, f), 'utf8')), '', rows);
+    md += `## focus: ${f.replace('.json', '')}\n\n| Key | English | 日本語 | JA → EN | Bahasa Melayu |\n|---|---|---|---|---|\n`;
+    for (const [k, t] of rows) md += `| \`${k.replace(/^\./, '')}\` | ${cell(t.en)} | ${cell(t.ja)} | ${cell(t.ja_en)} | ${cell(t.ms)} |\n`;
+    md += '\n';
+  }
+}
+
 // ---------- Japanese and Malay as the learnt language ----------
 // Story text in these versions is written in the learnt language (content/packs/<pack>/targets/<lang>/story/*.ink)
 // and needs a native-speaker read-through; the tables below cover the explanation strings and the model sentences.

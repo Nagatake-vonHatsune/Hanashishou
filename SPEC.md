@@ -50,7 +50,7 @@ The goal is fast adaptation. Students should learn to recognise conversational p
 
 ## 4.3 Navigation (MVP)
 
-- Home: Continue, Browse, Random, Vocabulary, Framework Library, My Level, Settings.
+- Home: Continue, Browse, Random, Focus (section 8.2), Vocabulary, Framework Library, My Level, Settings.
 - During any scenario: an **End and evaluate** button, available at all times, which stops the scenario and opens the Evaluator (section 6.4).
 - Browse: Setting, then Chapter, then Episode, with completion markers.
 - **Random picker:** picks an unplayed or least-recently-played scene. Optional filters: setting, length, and difficulty band.
@@ -178,6 +178,24 @@ A flashcard-and-quiz trainer in the style of Anki, using spaced repetition: word
 
 **Link to levels:** vocabulary results feed the level system (section 6) as one more signal, and the deck favours words from the student's current band and the band above.
 
+## 8.2 Focus packs (集中練習; Sam's brief of 15 November 2026, phase 1 built 28 November 2026)
+
+Focused activity packs outside the scene mode, for targeted practice in class (often on a laptop or a TV) and at home on a phone. English learners only. Aim: move an intermediate (B1) working adult towards upper intermediate (B2) and business English, with C1 as a stretch. Proficient (C2) comes later.
+
+- **Where:** a Focus section on Home and its own route (`#/focus`). Labels: en "Focus", ja "集中練習", ms "Fokus".
+- **Bands:** each pack shows the bands it covers, using the internal bands (2 Developing ≈ B1, 3 Confident ≈ B2, 4 Advanced ≈ C1); CEFR labels are guides only (6.1). A pack is played by band or Mixed; Mixed favours the learner's band and the band above, as the vocabulary deck does (8.1).
+- **Results:** grammar items and emails feed the level as minigame accuracy, free talk as a speak-aloud self-rating (6.2). Only work at or above the learner's band counts; work above it that goes well counts double. Items that did not go perfectly go to Redo my mistakes. A move up is shown; a move down never is.
+- **Views:** Phone (compact; the talk timer starts at 60 s) and Class view (big text, wide layout, number keys 1 to 4 pick an answer; the talk timer starts off).
+- **Privacy:** offline, no network calls, nothing leaves the device, no accounts. Typed email text is saved on the device only.
+
+**Pack A, grammar** (three packs of 30 items, 10 per band): tenses at work; prepositions; softening and conditionals. Item types: choose the right form (3 or 4 options, a one-line explanation for every option), fix the mistake (tap the wrong word, then choose the correction), build the sentence (the Sentence Builder). Every item has a band, a short rule note and a work context set in Malaysia.
+
+**Pack B, finish the email** (8 emails): ask for information, reschedule a meeting, chase a late reply, apologise for a delay, decline politely, confirm arrangements, introduce a colleague, reply to a complaint. Each has a brief (who, why, relationship), 3 to 5 gaps whose options differ in register (too casual / right / too stiff) with a note on each, a "write your own" step, model answers at bands 2, 3 and 4, and a self-check list the learner ticks.
+
+**Pack C, free talk** (12 prompt cards, B1 to C1, mostly business): topic, 3 guiding questions, a framework from `content/shared/frameworks.json`, 4 to 6 useful phrases and buy-time phrases. Flow: optional speaking timer (30, 60, 90 or 120 s), self-rating, then model answers at bands 2, 3 and 4 read aloud with text-to-speech (replay and slow).
+
+Authoring rules: docs/AUTHORING.md, "Focus packs".
+
 # 9. Pattern cards and Framework Library
 
 - Every scene is tagged with its exchange type: request, refusal, complaint, small talk, negotiation, apology, clarification, and so on.
@@ -225,6 +243,7 @@ Use the browser's built-in Web Speech API (speech synthesis). Implementation req
 | Level system | Signals in, band out (section 6). Isolated so the rules can be tuned. |
 | Evaluator | Session and overall results, ladder comparisons, next step (section 6.4). |
 | Vocabulary | Word decks, quiz modes, spaced-repetition scheduler as a swappable sub-module (section 8.1). |
+| Focus | Focus packs: grammar rounds, finish the email, free talk, class view (section 8.2). |
 | Notepad | Assist and recall modes (section 7). |
 | Speech | Voice selection, playback, offline check (section 11). |
 | Localisation | UI and explainer strings per language. |

@@ -30,3 +30,7 @@ export const loadSharedStrings = (lang: string, target: string = currentTarget()
   fetchJson<Strings>(`${target}/shared.${lang}.json`).catch(() => ({}) as Strings);
 export const loadCheckBank = (target: string = currentTarget()) => fetchJson<CheckBank>(`${target}/levelcheck.json`);
 export const loadBuyTime = (target: string = currentTarget()) => fetchJson<{ phrases: BuyTimePhrase[] }>(`${target}/buytime.json`).catch(() => ({ phrases: [] as BuyTimePhrase[] }));
+
+// Focus packs (English only): public/content/focus/index.json and focus/<pack>.json.
+export const loadFocusIndex = () => fetchJson<import('../focus/types').FocusIndex>('focus/index.json');
+export const loadFocusPack = <P extends import('../focus/types').FocusPack = import('../focus/types').FocusPack>(id: string) => fetchJson<P>(`focus/${encodeURIComponent(id)}.json`);

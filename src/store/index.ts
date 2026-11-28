@@ -40,6 +40,8 @@ export interface Settings {
   guideSeen?: string[]; // step kinds whose explanation has opened once (Full instructions open each only once)
   guidanceAsked?: boolean; // the one-time "shorter instructions?" suggestion has been answered
   tutorialSkipped?: boolean; // the student chose to skip the tutorial (it stays available from Home)
+  focusView?: 'personal' | 'class'; // Focus packs: phone layout, or big text for a laptop or TV in class
+  focusTimer?: { personal: number; class: number }; // free-talk speaking timer per view, in seconds (0 = off)
 }
 
 export interface SceneProgress {
@@ -83,7 +85,15 @@ export interface SavedPhrase {
 /** Something to try again in "Redo my mistakes": a missed recall question or a minigame with mistakes. */
 export type Mistake =
   | { id: string; kind: 'recall'; target: TargetLang; packId: string; episodeId: string; sceneId: string; label: string; prompt: string; options: string[]; answer: number; at: number }
-  | { id: string; kind: 'game'; target: TargetLang; packId: string; episodeId: string; gameId: string; at: number };
+  | { id: string; kind: 'game'; target: TargetLang; packId: string; episodeId: string; gameId: string; at: number }
+  | { id: string; kind: 'focus'; target: TargetLang; focusPack: string; unitId: string; at: number };
+
+/** Focus packs (src/focus): how each grammar item, email and talk card went, and the learner's own email drafts.
+ *  Key: "<focus pack>/<unit id>". Drafts never leave the device (only in a backup file the student makes). */
+export interface FocusProgress {
+  units: Record<string, { tries: number; right: number; last: number; lastRight: boolean }>;
+  drafts: Record<string, string>;
+}
 
 export const MAX_MISTAKES = 40;
 
@@ -115,6 +125,7 @@ export interface Profile {
   memory: Partial<Record<TargetLang, Record<string, string>>>; // #remember facts from finished conversations
   phrases: Record<string, SavedPhrase>;
   mistakes: Mistake[];
+  focus: FocusProgress;
 }
 
 export const defaultSettings: Settings = {
@@ -150,9 +161,10 @@ const fresh = (): Profile => ({
   memory: {},
   phrases: {},
   mistakes: [],
+  focus: { units: {}, drafts: {} },
 });
 
-const SECTIONS = ['settings', 'levels', 'scenes', 'save', 'history', 'vocab', 'vocabStats', 'levelChecks', 'memory', 'phrases', 'mistakes'] as const;
+const SECTIONS = ['settings', 'levels', 'scenes', 'save', 'history', 'vocab', 'vocabStats', 'levelChecks', 'memory', 'phrases', 'mistakes', 'focus'] as const;
 type Section = (typeof SECTIONS)[number] | 'level';
 
 const db = typeof indexedDB !== 'undefined' ? createStore('hanashishou', 'profile') : null;
@@ -248,6 +260,7 @@ export async function importBackup(b: Backup): Promise<void> {
   if (!merged.memory) merged.memory = {};
   if (!merged.phrases) merged.phrases = {};
   if (!merged.mistakes) merged.mistakes = [];
+  if (!merged.focus) merged.focus = { units: {}, drafts: {} };
   if (db) {
     await clear(db);
     await Promise.all(SECTIONS.map((s) => set(s, (merged as unknown as Record<string, unknown>)[s], db)));

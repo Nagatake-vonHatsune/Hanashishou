@@ -1,0 +1,357 @@
+{
+ "id": "talk",
+ "kind": "talk",
+ "icon": "🎙️",
+ "order": 5,
+ "title": {
+  "en": "Free talk",
+  "ja": "フリートーク",
+  "ja_en": "Free talk",
+  "ms": "Bual bebas"
+ },
+ "summary": {
+  "en": "Twelve prompt cards, mostly business. Plan with a framework and useful phrases, speak against the timer, rate yourself, then hear model answers at three levels.",
+  "ja": "お題カード12枚（主にビジネス）。型と使える表現で準備し、タイマーに合わせて話し、自己評価してから、3つのレベルのモデル解答を聞きます。",
+  "ja_en": "12 topic cards (mainly business). Prepare with a pattern and useful expressions, speak with the timer, self-evaluate, then listen to model answers at three levels.",
+  "ms": "Dua belas kad topik, kebanyakannya perniagaan. Rancang dengan kerangka dan frasa berguna, bercakap mengikut pemasa, nilai diri anda, kemudian dengar jawapan contoh pada tiga tahap."
+ },
+ "cards": [
+  {
+   "id": "intro-company",
+   "band": 2,
+   "topic": {
+    "en": "Introduce your company",
+    "ja": "自分の会社を紹介する",
+    "ja_en": "Introducing your own company",
+    "ms": "Perkenalkan syarikat anda"
+   },
+   "questions": [
+    "What does your company do, and where is it?",
+    "How long have you worked there, and what is your role?",
+    "What is your team working on next?"
+   ],
+   "framework": "present_past_future",
+   "phrases": [
+    "We make... / We provide...",
+    "Our main office is in...",
+    "I've worked there for... years.",
+    "I'm in charge of...",
+    "Next year, we're planning to..."
+   ],
+   "models": {
+    "2": "I work for Aozora Electronics. We make parts for air conditioners. Our factory is in Penang. I have worked there for three years, and I am in the sales team. Next year, we are going to open a new office in Johor.",
+    "3": "I work for Aozora Electronics, a Japanese company that makes parts for air conditioners. Our main plant is in Penang, and we supply customers all over Southeast Asia. I've been there for three years, and I'm in charge of our Malaysian customers. Right now we're preparing to open a sales office in Johor next year.",
+    "4": "I'm with Aozora Electronics, a Japanese manufacturer of air-conditioner components. We've been in Penang for about fifteen years, and most of what we produce goes to customers across the region. I joined three years ago and look after our key Malaysian accounts. Looking ahead, our focus is on growing in the south, so we'll be opening a Johor office next year, which I'm quite excited about."
+   }
+  },
+  {
+   "id": "small-talk",
+   "band": 2,
+   "topic": {
+    "en": "Small talk with a client",
+    "ja": "お客さまとの雑談",
+    "ja_en": "Small talk with a customer",
+    "ms": "Bual santai dengan pelanggan"
+   },
+   "questions": [
+    "How was your trip here?",
+    "Have you tried any Malaysian food yet?",
+    "What do you usually do at the weekend?"
+   ],
+   "framework": "answer_detail_askback",
+   "phrases": [
+    "It was fine, thanks. Just a bit...",
+    "I really enjoyed...",
+    "Have you ever tried...?",
+    "How about you?",
+    "That sounds great."
+   ],
+   "models": {
+    "2": "The trip was fine, thank you. The traffic was a bit heavy. I had nasi lemak this morning, and it was very good. How about you? Do you like spicy food?",
+    "3": "It was fine, thanks, although the traffic on the highway was quite heavy. I had nasi lemak for breakfast, and I really enjoyed the sambal. At the weekend I usually go hiking in Bukit Kiara. How about you? Do you have time to look around KL while you're here?",
+    "4": "Not bad at all, thanks, apart from the usual jam near Damansara. I've been working my way through the local food, actually: this morning it was nasi lemak, and I've become slightly addicted to the sambal. Weekends tend to be quiet for me, mostly hiking or a long breakfast. Have you had a chance to explore the city yet, or is it all meetings this time?"
+   }
+  },
+  {
+   "id": "explain-delay",
+   "band": 2,
+   "topic": {
+    "en": "Explain a delay",
+    "ja": "遅れを説明する",
+    "ja_en": "Explaining a delay",
+    "ms": "Terangkan kelewatan"
+   },
+   "questions": [
+    "What is late, and by how long?",
+    "Why is it late?",
+    "What can you offer to help?"
+   ],
+   "framework": "acknowledge_reason_alternative",
+   "phrases": [
+    "I'm sorry, but...",
+    "...will be about ... late.",
+    "This is because...",
+    "What we can do is...",
+    "Would that work for you?"
+   ],
+   "models": {
+    "2": "I'm sorry, but your order will be two days late. Our truck broke down. We can send half of the order today. Is that OK?",
+    "3": "I'm sorry to tell you that your order will be about two days late. One of our trucks broke down on the way to the port. What we can do is send half of the order today, and the rest on Thursday. Would that work for you?",
+    "4": "I'm afraid I have some bad news: your order is going to be about two days late. One of our trucks broke down on the way to the port, and we couldn't get a replacement in time. To keep things moving on your side, we could send half the order today and the balance on Thursday. Would that help, or is there another arrangement that would suit you better?"
+   }
+  },
+  {
+   "id": "report-problem",
+   "band": 2,
+   "topic": {
+    "en": "Describe a problem to IT or a supplier",
+    "ja": "ITや業者に問題を説明する",
+    "ja_en": "Explaining a problem to IT or a vendor",
+    "ms": "Terangkan masalah kepada IT atau pembekal"
+   },
+   "questions": [
+    "What is not working?",
+    "Where is the problem?",
+    "Since when, and is it getting worse?"
+   ],
+   "framework": "problem_place_time",
+   "phrases": [
+    "...isn't working.",
+    "It's in the...",
+    "It started on...",
+    "It's getting worse.",
+    "Could you send someone to check?"
+   ],
+   "models": {
+    "2": "The printer on the third floor is not working. It stopped on Monday morning. It shows an error message. Could you send someone to check it?",
+    "3": "The printer on the third floor hasn't been working since Monday morning. Every time we send a document, it shows a paper jam error, but there's no paper stuck inside. It's getting worse, because now the scanner has stopped too. Could you send someone to check it today?",
+    "4": "We've had a problem with the third-floor printer since Monday morning. It keeps showing a paper jam error, even though nothing is stuck, and as of this morning the scanner has stopped responding as well. Since the whole finance team relies on it for month-end, I'd be grateful if someone could take a look today, or let us know if there's a workaround in the meantime."
+   }
+  },
+  {
+   "id": "describe-process",
+   "band": 3,
+   "topic": {
+    "en": "Describe a process",
+    "ja": "手順を説明する",
+    "ja_en": "Explaining a procedure",
+    "ms": "Terangkan satu proses"
+   },
+   "questions": [
+    "What is the process for, and how many steps are there?",
+    "What happens at each step?",
+    "What do people often get wrong?"
+   ],
+   "framework": "overview_steps_check",
+   "phrases": [
+    "There are ... steps.",
+    "First, ...",
+    "After that, ...",
+    "Finally, ...",
+    "One thing to watch out for is...",
+    "Does that make sense?"
+   ],
+   "models": {
+    "2": "There are three steps to claim expenses. First, you scan your receipts. Then you fill in the form online. Finally, your manager checks it. Is that clear?",
+    "3": "Claiming expenses takes three steps. First, you scan your receipts and upload them to the portal. After that, you fill in the claim form and choose the project code. Finally, your manager approves it, and the money comes with your next salary. One thing people often forget is the project code. Does that make sense?",
+    "4": "The expense process is fairly simple once you've done it, and there are three steps. You start by scanning your receipts and uploading them to the portal. Next, you complete the claim form, making sure you pick the right project code, because that's where most claims get sent back. Once your manager has approved it, the payment goes through with your next salary. Is there any part you'd like me to go over again?"
+   }
+  },
+  {
+   "id": "opinion-proposal",
+   "band": 3,
+   "topic": {
+    "en": "Give an opinion on a proposal",
+    "ja": "提案について意見を言う",
+    "ja_en": "Saying your opinion about a proposal",
+    "ms": "Beri pendapat tentang satu cadangan"
+   },
+   "questions": [
+    "Proposal: move the team to a four-day office week (one day working from home). Do you agree?",
+    "Why?",
+    "Can you give one example from your own work?"
+   ],
+   "framework": "point_reason_example_point",
+   "phrases": [
+    "In my opinion...",
+    "The main reason is...",
+    "For example, ...",
+    "That's why I think...",
+    "On the other hand, ..."
+   ],
+   "models": {
+    "2": "I think it is a good idea. People can save time. For example, my trip to the office takes one hour. So I agree with the proposal.",
+    "3": "In my opinion, it's a good idea. The main reason is that people would save time and energy on travelling. For example, my commute from Klang takes over an hour each way, so one day at home would give me two extra hours to work. That's why I support the proposal, as long as we keep our meetings on office days.",
+    "4": "On balance, I'm in favour of the proposal. The main benefit is the time people would get back, which I think would show up in productivity. To take my own case, I spend over two hours a day commuting from Klang, and a day at home would mean I could focus on reports without interruptions. So yes, I'd support it, provided we agree which days the whole team is in the office."
+   }
+  },
+  {
+   "id": "handle-complaint",
+   "band": 3,
+   "topic": {
+    "en": "Handle a complaint",
+    "ja": "苦情に対応する",
+    "ja_en": "Dealing with a complaint",
+    "ms": "Uruskan aduan"
+   },
+   "questions": [
+    "A customer says their delivery came with broken items. What do you say first?",
+    "What will you do about it?",
+    "How do you end the call?"
+   ],
+   "framework": "acknowledge_apologise_thank",
+   "phrases": [
+    "I'm very sorry to hear that.",
+    "I completely understand.",
+    "What we'll do is...",
+    "I'll make sure that...",
+    "Thank you for letting us know."
+   ],
+   "models": {
+    "2": "I'm very sorry about the broken items. We will send new ones tomorrow. Thank you for telling us.",
+    "3": "I'm very sorry to hear that some of the items arrived broken. I completely understand how annoying that is. What we'll do is send replacements tomorrow morning, free of charge, and I'll check how they were packed. Thank you for letting us know so quickly.",
+    "4": "I'm really sorry to hear that, and I can understand how frustrating it is, especially when you were counting on that delivery. Let me put it right: we'll send replacements first thing tomorrow at no cost, and I'll look into how the goods were packed so it doesn't happen again. Thank you for flagging it so quickly; it genuinely helps us improve."
+   }
+  },
+  {
+   "id": "project-update",
+   "band": 3,
+   "topic": {
+    "en": "Give a project update",
+    "ja": "プロジェクトの進捗を報告する",
+    "ja_en": "Reporting a project's progress",
+    "ms": "Beri kemas kini projek"
+   },
+   "questions": [
+    "Where is the project now?",
+    "What has the team finished since last time?",
+    "What happens next, and is there any risk?"
+   ],
+   "framework": "present_past_future",
+   "phrases": [
+    "We're currently...",
+    "Since our last meeting, we've...",
+    "The next step is...",
+    "One risk is...",
+    "We're on track to..."
+   ],
+   "models": {
+    "2": "Now we are testing the new system. Last week we finished the training. Next, we will start in the Johor office. There is one problem: some laptops are old.",
+    "3": "We're currently testing the new system in the Penang office. Since our last meeting, we've finished training for all the managers. The next step is the launch in Johor at the end of the month. One risk is that some laptops there are quite old, so we may need to replace a few.",
+    "4": "We're now in the testing phase in Penang, and so far the results have been encouraging. Since we last met, all the managers have completed their training, which was the main milestone for this month. Our next step is the Johor launch at the end of the month. The one risk I'd flag is the age of some laptops there; if we replace around ten of them now, we should stay on track."
+   }
+  },
+  {
+   "id": "summarise-meeting",
+   "band": 3,
+   "topic": {
+    "en": "Sum up a meeting and agree next steps",
+    "ja": "会議をまとめて次の行動を決める",
+    "ja_en": "Summarising a meeting and deciding the next actions",
+    "ms": "Rumuskan mesyuarat dan setuju langkah seterusnya"
+   },
+   "questions": [
+    "What did each side want?",
+    "What plan can you propose that includes both?",
+    "Who does what, and by when?"
+   ],
+   "framework": "summarise_propose_check",
+   "phrases": [
+    "So, to sum up...",
+    "You'd like..., and we'd like...",
+    "How about if we...?",
+    "So the next steps are...",
+    "Does everyone agree?"
+   ],
+   "models": {
+    "2": "So, you want the goods in May, and we need more time. How about we send half in May and half in June? Is that OK for everyone?",
+    "3": "So, to sum up: you'd like the goods in May, and we need more time for testing. How about if we send half the order in May and the rest in mid-June? I'll send the new schedule by Friday. Does everyone agree?",
+    "4": "Let me just sum up where we are. Your priority is having stock in May for the launch, while ours is making sure testing isn't rushed. What if we split the shipment, with half in May and the remainder by mid-June? If that works, I'll circulate a revised schedule by Friday and Encik Hafiz will confirm the shipping dates. Is everyone comfortable with that?"
+   }
+  },
+  {
+   "id": "disagree-meeting",
+   "band": 4,
+   "topic": {
+    "en": "Disagree politely in a meeting",
+    "ja": "会議でていねいに反対する",
+    "ja_en": "Disagreeing politely in a meeting",
+    "ms": "Tidak bersetuju dengan sopan dalam mesyuarat"
+   },
+   "questions": [
+    "Your manager wants to cut the training budget by half. What is your view?",
+    "What is your reason?",
+    "How do you invite others to respond?"
+   ],
+   "framework": "opinion_reason_invite",
+   "phrases": [
+    "I see your point, but...",
+    "I'm not sure that's the best option.",
+    "My concern is that...",
+    "Could we look at...?",
+    "What do others think?"
+   ],
+   "models": {
+    "2": "I understand, but I don't agree. The new staff need training. What do you think?",
+    "3": "I see your point about saving money, but I'm not sure cutting the training budget by half is the best option. My concern is that new staff will make more mistakes, which could cost us more later. Could we look at other savings first? What do others think?",
+    "4": "I can see why we're looking at costs, and I agree we need to make savings somewhere. I'm just not convinced that halving the training budget is the right place to start. My concern is that it would hit our newer staff hardest, and the mistakes that follow could end up costing more than we save. Would it be worth reviewing travel and software costs first? I'd be interested to hear what others think."
+   }
+  },
+  {
+   "id": "negotiate-deadline",
+   "band": 4,
+   "topic": {
+    "en": "Negotiate a new deadline",
+    "ja": "締め切りを交渉する",
+    "ja_en": "Negotiating a deadline",
+    "ms": "Berunding tarikh akhir baharu"
+   },
+   "questions": [
+    "Your client wants a report by Monday, but you need until Thursday. What do you propose?",
+    "Why do you need more time?",
+    "How do you check they agree?"
+   ],
+   "framework": "propose_reason_confirm",
+   "phrases": [
+    "Would it be possible to...?",
+    "The reason is that...",
+    "That way, ...",
+    "If that's difficult, we could...",
+    "Would that work for you?"
+   ],
+   "models": {
+    "2": "Can we send the report on Thursday? We need more time to check the numbers. Is that OK?",
+    "3": "Would it be possible to send the report on Thursday instead of Monday? The reason is that we're still waiting for the final sales figures, and I'd like the numbers to be correct. If you need something on Monday, we could send a short summary first. Would that work for you?",
+    "4": "I wanted to ask whether we could move the report deadline to Thursday. We're still waiting on the final sales figures, and I'd rather give you numbers you can rely on than send something we'd need to correct later. If it would help, I could send a short summary of the key findings on Monday, so you have something for your meeting. Would that be acceptable on your side?"
+   }
+  },
+  {
+   "id": "appraisal-weakness",
+   "band": 4,
+   "topic": {
+    "en": "Talk about a weakness in an appraisal",
+    "ja": "評価面談で弱みについて話す",
+    "ja_en": "Talking about weaknesses in an evaluation interview",
+    "ms": "Bercakap tentang kelemahan dalam penilaian prestasi"
+   },
+   "questions": [
+    "What is one skill you want to improve?",
+    "What are you doing about it?",
+    "What has changed so far?"
+   ],
+   "framework": "weakness_action",
+   "phrases": [
+    "One area I'd like to improve is...",
+    "To work on this, I've...",
+    "So far, ...",
+    "I'd like to keep...",
+    "I'd appreciate your feedback on..."
+   ],
+   "models": {
+    "2": "I want to improve my presentations. I practise with my team every week. Now I am more confident.",
+    "3": "One area I'd like to improve is speaking in meetings with senior managers. To work on this, I've started preparing three key points before each meeting. So far, I feel more confident, and I spoke up twice last month. I'd appreciate your feedback on how I come across.",
+    "4": "One area I've been working on is speaking up in meetings with senior managers; I tend to hold back even when I have something useful to add. Over the last quarter, I've made a habit of preparing two or three key points beforehand and asking at least one question in each meeting. It's made a noticeable difference, and I've had positive comments from the regional team. I'd value your view on where I could push this further."
+   }
+  }
+ ]
+}

@@ -18,6 +18,7 @@ import { TutorialIntro } from '../screens/TutorialIntro';
 import { WarmupGame } from '../screens/WarmupGame';
 import { Progress } from '../screens/Progress';
 import { FromKatakata } from '../screens/FromKatakata';
+import { Focus } from '../screens/Focus';
 import { loadIndex } from '../content/loader';
 import { loadStrings, setUiLang } from '../i18n';
 import { TEXT_SCALE } from './options';
@@ -124,6 +125,9 @@ export function App() {
         break;
       case 'check':
         screen = <LevelCheck resultId={route.resultId} key={route.resultId ?? 'new'} />;
+        break;
+      case 'focus':
+        screen = <Focus pack={route.pack} unit={route.unit} mode={route.mode} key={`${route.pack ?? ''}/${route.unit ?? ''}/${route.mode ?? ''}`} />;
         break;
       case 'katakata':
         screen = <FromKatakata ui={route.ui} />;

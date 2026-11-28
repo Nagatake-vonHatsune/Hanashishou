@@ -1,0 +1,245 @@
+// One grammar item: choose the right form, fix the mistake, or build the sentence (the Sentence Builder minigame).
+// No fail state: a wrong pick shows why and the learner tries again. The score counts the first try only.
+
+import { useEffect, useMemo, useState } from 'preact/hooks';
+import { t } from '../i18n';
+import { say } from '../app/say';
+import { useProfile } from '../app/hooks';
+import { BilingualText } from '../nodes/BilingualText';
+import { minigames } from '../minigames/registry';
+import type { MinigameResult } from '../minigames/types';
+import type { PackData, SentenceBuilderData } from '../content/types';
+import { fixDisplay, itemScore, parseFix, tx, txIn } from './logic';
+import type { BuildItem, ChooseItem, FixItem, GrammarItem, GrammarPack, Option } from './types';
+import { bandLabel } from './ui';
+
+function shuffledIdx(n: number, seed: string) {
+  // Stable per item, so options do not jump on re-render.
+  let s = [...seed].reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 2147483647, 7) || 1;
+  const a = [...Array(n).keys()];
+  for (let i = a.length - 1; i > 0; i--) {
+    s = (s * 16807) % 2147483647;
+    const j = s % (i + 1);
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+/** Number keys 1-4 pick an option and Enter goes on, for a laptop in class. */
+function useKeys(onNumber: (n: number) => void, onEnter: () => void, active = true) {
+  useEffect(() => {
+    if (!active) return;
+    const on = (e: KeyboardEvent) => {
+      if (e.target instanceof HTMLTextAreaElement || e.target instanceof HTMLInputElement) return;
+      if (/^[1-4]$/.test(e.key)) onNumber(Number(e.key) - 1);
+      else if (e.key === 'Enter' && !(e.target instanceof HTMLButtonElement)) onEnter();
+    };
+    window.addEventListener('keydown', on);
+    return () => window.removeEventListener('keydown', on);
+  });
+}
+
+function SpeakButtons({ text }: { text: string }) {
+  return (
+    <span class="row">
+      <button type="button" class="icon-btn" aria-label={t('speech.replay')} title={t('speech.replay')} onClick={() => say(text)}>🔊</button>
+      <button type="button" class="icon-btn" aria-label={t('speech.slow')} title={t('speech.slow')} onClick={() => say(text, true)}>🐢</button>
+    </span>
+  );
+}
+
+function Rule({ item }: { item: GrammarItem }) {
+  const profile = useProfile();
+  return (
+    <div class="focus-rule" data-testid="focus-rule">
+      <span class="card-kicker">📐 {t('focus.rule')}</span>
+      <BilingualText value={tx(item.rule, profile.settings.supportLang)} />
+    </div>
+  );
+}
+
+/** Every option with its one-line explanation, the right one first. */
+function AllWhys({ options, label }: { options: Option[]; label: (o: Option) => string }) {
+  const profile = useProfile();
+  return (
+    <ul class="focus-whys">
+      {options.map((o, i) => (
+        <li key={i} class={i === 0 ? 'right' : 'wrong'}>
+          <strong>{i === 0 ? '✓' : '✗'} {label(o)}</strong>
+          <BilingualText value={tx(o.why, profile.settings.supportLang)} />
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+export interface ItemProps<I> {
+  item: I;
+  pack: GrammarPack;
+  onDone: (score: number) => void;
+}
+
+function Choose({ item, onDone }: ItemProps<ChooseItem>) {
+  const profile = useProfile();
+  const order = useMemo(() => shuffledIdx(item.options.length, item.id), [item.id]);
+  const [tried, setTried] = useState<number[]>([]);
+  const solved = tried.includes(0);
+  const full = item.prompt.replace('___', item.options[0].text);
+  const pick = (i: number) => {
+    if (solved || tried.includes(i)) return;
+    setTried([...tried, i]);
+  };
+  const last = tried[tried.length - 1];
+  const finish = () => solved && onDone(itemScore(item, { firstTry: tried[0] === 0 }));
+  useKeys((n) => order[n] !== undefined && pick(order[n]), finish);
+  const [before, after] = item.prompt.split('___');
+  return (
+    <>
+      <p class="focus-prompt" lang="en">
+        {before}
+        <span class={`focus-gap${solved ? ' filled' : ''}`}>{solved ? item.options[0].text : '____'}</span>
+        {after}
+      </p>
+      <div class="quiz-options" lang="en">
+        {order.map((i, n) => (
+          <button
+            key={i}
+            type="button"
+            class={`quiz-option${tried.includes(i) ? (i === 0 ? ' right' : ' wrong') : ''}`}
+            disabled={solved || tried.includes(i)}
+            onClick={() => pick(i)}
+            data-testid="focus-option"
+            data-right={i === 0 ? '1' : undefined}
+          >
+            <span class="focus-key" aria-hidden="true">{n + 1}</span> {item.options[i].text}
+          </button>
+        ))}
+      </div>
+      {last !== undefined && !solved && (
+        <div class="quiz-feedback miss" aria-live="polite">
+          <span class="verdict">✗ {t('focus.notQuite')}</span>
+          <BilingualText value={tx(item.options[last].why, profile.settings.supportLang)} />
+          <span class="muted small">{t('focus.tryAgain')}</span>
+        </div>
+      )}
+      {solved && (
+        <div class="quiz-feedback good" aria-live="polite">
+          <span class="verdict">✓ {tried[0] === 0 ? t('focus.right') : t('focus.gotIt')}</span>
+          <p class="focus-full" lang="en">{full} <SpeakButtons text={full} /></p>
+          <AllWhys options={item.options} label={(o) => o.text} />
+          <Rule item={item} />
+          <button type="button" class="btn primary" onClick={finish} data-testid="focus-next">{t('focus.next')}</button>
+        </div>
+      )}
+    </>
+  );
+}
+
+function Fix({ item, onDone }: ItemProps<FixItem>) {
+  const profile = useProfile();
+  const parts = useMemo(() => parseFix(item.sentence), [item.sentence]);
+  const order = useMemo(() => shuffledIdx(item.options.length, item.id), [item.id]);
+  const [taps, setTaps] = useState<number[]>([]);
+  const found = taps.includes(parts.wrong);
+  const [tried, setTried] = useState<number[]>([]);
+  const solved = tried.includes(0);
+  const label = (o: Option) => (o.text === '' ? t('focus.fix.delete', { word: parts.tokens[parts.wrong] }) : o.text);
+  const tap = (i: number) => !found && !taps.includes(i) && setTaps([...taps, i]);
+  const pick = (i: number) => found && !solved && !tried.includes(i) && setTried([...tried, i]);
+  const finish = () => solved && onDone(itemScore(item, { foundFirst: taps[0] === parts.wrong, fixedFirst: tried[0] === 0 }));
+  useKeys((n) => (found ? order[n] !== undefined && pick(order[n]) : undefined), finish);
+  const lastTap = taps[taps.length - 1];
+  const lastPick = tried[tried.length - 1];
+  return (
+    <>
+      <p class="muted small">{found ? t('focus.fix.choose') : t('focus.fix.tap')}</p>
+      <p class="focus-tokens" lang="en" aria-label={fixDisplay(item.sentence)}>
+        {parts.tokens.map((tok, i) => (
+          <button
+            key={i}
+            type="button"
+            class={`focus-token${taps.includes(i) ? (i === parts.wrong ? ' found' : ' miss') : ''}${solved && i === parts.wrong ? ' fixed' : ''}`}
+            disabled={found}
+            onClick={() => tap(i)}
+            data-testid="focus-token"
+            data-right={i === parts.wrong ? '1' : undefined}
+          >
+            {solved && i === parts.wrong ? (item.options[0].text || '∅') : tok}
+          </button>
+        ))}
+      </p>
+      {!found && lastTap !== undefined && <p class="quiz-feedback miss" aria-live="polite"><span class="verdict">✗ {t('focus.fix.notThat')}</span></p>}
+      {found && (
+        <div class="quiz-options" lang="en">
+          {order.map((i, n) => (
+            <button
+              key={i}
+              type="button"
+              class={`quiz-option${tried.includes(i) ? (i === 0 ? ' right' : ' wrong') : ''}`}
+              disabled={solved || tried.includes(i)}
+              onClick={() => pick(i)}
+              data-testid="focus-option"
+              data-right={i === 0 ? '1' : undefined}
+            >
+              <span class="focus-key" aria-hidden="true">{n + 1}</span> {label(item.options[i])}
+            </button>
+          ))}
+        </div>
+      )}
+      {found && lastPick !== undefined && !solved && (
+        <div class="quiz-feedback miss" aria-live="polite">
+          <span class="verdict">✗ {t('focus.notQuite')}</span>
+          <BilingualText value={tx(item.options[lastPick].why, profile.settings.supportLang)} />
+        </div>
+      )}
+      {solved && (
+        <div class="quiz-feedback good" aria-live="polite">
+          <span class="verdict">✓ {taps[0] === parts.wrong && tried[0] === 0 ? t('focus.right') : t('focus.gotIt')}</span>
+          <p class="focus-full" lang="en">{item.corrected} <SpeakButtons text={item.corrected} /></p>
+          <AllWhys options={item.options} label={label} />
+          <Rule item={item} />
+          <button type="button" class="btn primary" onClick={finish} data-testid="focus-next">{t('focus.next')}</button>
+        </div>
+      )}
+    </>
+  );
+}
+
+const NO_PACK = { id: 'focus', vocab: {}, minigames: {} } as unknown as PackData;
+
+function Build({ item, onDone }: ItemProps<BuildItem>) {
+  const profile = useProfile();
+  const [score, setScore] = useState<number | null>(null);
+  const Game = minigames.sentence_builder.component;
+  const data: SentenceBuilderData = { type: 'sentence_builder', direction: item.direction ?? 'front', target: item.target, distractors: item.distractors };
+  const hint = item.hint ? tx(item.hint, profile.settings.supportLang) : { en: t('focus.build.hint'), lang: 'en', placeholder: false };
+  useKeys(() => undefined, () => score !== null && onDone(score), score !== null);
+  return score === null ? (
+    <Game data={data} hint={hint} onDone={(r: MinigameResult) => setScore(r.score)} say={(s: string, slow?: boolean) => say(s, slow)} pack={NO_PACK} supportLang={profile.settings.supportLang} />
+  ) : (
+    <div class="quiz-feedback good">
+      <p class="focus-full" lang="en">{item.target} <SpeakButtons text={item.target} /></p>
+      <Rule item={item} />
+      <button type="button" class="btn primary" onClick={() => onDone(score)} data-testid="focus-next">{t('focus.next')}</button>
+    </div>
+  );
+}
+
+/** The item card: band, topic and work context, then the task. */
+export function GrammarItemView({ item, pack, onDone }: ItemProps<GrammarItem>) {
+  const profile = useProfile();
+  const ui = profile.settings.uiLang;
+  return (
+    <article class="card focus-item" data-testid={`focus-item-${item.type}`}>
+      <div class="focus-item-head">
+        <span class={`focus-band b${item.band}`}>{bandLabel(item.band)}</span>
+        <span class="muted small">{txIn(pack.topics[item.topic], ui)}</span>
+      </div>
+      <p class="focus-context">🏢 {item.context}</p>
+      <p class="card-kicker">{t(`focus.type.${item.type}`)}</p>
+      {item.type === 'choose' && <Choose item={item} pack={pack} onDone={onDone} />}
+      {item.type === 'fix' && <Fix item={item} pack={pack} onDone={onDone} />}
+      {item.type === 'build' && <Build item={item} pack={pack} onDone={onDone} />}
+    </article>
+  );
+}

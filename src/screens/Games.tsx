@@ -17,6 +17,11 @@ import { phrasePuzzle, phrasesFor } from '../phrases';
 import { clearMistake, mistakesFor } from '../mistakes';
 import type { Mistake, SavedPhrase } from '../store';
 import { cl } from '../i18n';
+import { loadFocusPack } from '../content/loader';
+import { GrammarItemView } from '../focus/GrammarItem';
+import { recordScored } from '../focus/record';
+import { isClean, txIn } from '../focus/logic';
+import type { FocusPack, GrammarPack } from '../focus/types';
 
 export const ROUND = 10;
 const TILE_GAMES = ['sentence_builder', 'phrase_fit'] as const;
@@ -254,7 +259,7 @@ function PhraseRun({ packs }: { packs: PackData[] }) {
 function MistakeRun({ packs }: { packs: PackData[] }) {
   const profile = useProfile();
   const target = profile.settings.targetLang;
-  const [round] = useState(() => mistakesFor(target).filter((m) => m.kind === 'recall' || packs.find((p) => p.id === m.packId)?.minigames[m.gameId]).slice(0, PER_ROUND));
+  const [round] = useState(() => mistakesFor(target).filter((m) => m.kind === 'recall' || m.kind === 'focus' || packs.find((p) => p.id === m.packId)?.minigames[m.gameId]).slice(0, PER_ROUND));
   const [i, setI] = useState(0);
   const [right, setRight] = useState(0);
   if (!round.length) return <EmptyRound title={`${ICON.mistakes} ${t('games.mistakes')}`} text={t('games.mistakes.none')} />;
@@ -278,14 +283,46 @@ function MistakeRun({ packs }: { packs: PackData[] }) {
         </div>
       ) : (
         <>
-          <p class="muted small">{t('games.progress', { n: i + 1, total: round.length })} · {cl(`episode.${m.episodeId}.title`, m.packId)}</p>
-          {m.kind === 'recall' ? (
+          <p class="muted small">{t('games.progress', { n: i + 1, total: round.length })} · {m.kind === 'focus' ? `🎯 ${t('focus.title')}` : cl(`episode.${m.episodeId}.title`, m.packId)}</p>
+          {m.kind === 'focus' ? (
+            <FocusRedo key={m.id} m={m} onDone={next} />
+          ) : m.kind === 'recall' ? (
             <RecallRedo key={m.id} m={m} onDone={next} />
           ) : (
             <GameRedo key={m.id} m={m} packs={packs} onDone={next} />
           )}
         </>
       )}
+    </div>
+  );
+}
+
+/** A Focus grammar item, played again in place; an email opens in Focus (finishing it cleanly clears it). */
+function FocusRedo({ m, onDone }: { m: Extract<Mistake, { kind: 'focus' }>; onDone: (clean: boolean) => void }) {
+  const profile = useProfile();
+  const [pack, setPack] = useState<FocusPack | null | undefined>(undefined);
+  useEffect(() => void loadFocusPack(m.focusPack).then(setPack).catch(() => setPack(null)), [m.id]);
+  if (pack === undefined) return <p class="muted">{t('common.loading')}</p>;
+  const item = pack?.kind === 'grammar' ? pack.items.find((x) => x.id === m.unitId) : undefined;
+  if (pack && item)
+    return (
+      <GrammarItemView
+        item={item}
+        pack={pack as GrammarPack}
+        onDone={(score) => {
+          recordScored(pack.id, item.id, item.band, score, { signal: false });
+          onDone(isClean(score));
+        }}
+      />
+    );
+  const email = pack?.kind === 'email' ? pack.emails.find((x) => x.id === m.unitId) : undefined;
+  return (
+    <div class="card">
+      <p>{email ? `✉️ ${txIn(email.topic, profile.settings.uiLang)}` : t('focus.redo.gone')}</p>
+      <div class="row">
+        {email && <a class="btn primary" href={href.focus(m.focusPack, { unit: m.unitId })}>{t('focus.redo.open')}</a>}
+        <button type="button" class="btn" data-testid="redo-next" onClick={() => (email ? onDone(false) : (clearMistake(m.id), onDone(false)))}>{t('games.next')}</button>
+      </div>
     </div>
   );
 }

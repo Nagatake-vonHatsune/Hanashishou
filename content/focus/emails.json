@@ -1,0 +1,1772 @@
+{
+ "id": "emails",
+ "kind": "email",
+ "icon": "✉️",
+ "order": 4,
+ "title": {
+  "en": "Finish the email",
+  "ja": "メールを仕上げる",
+  "ja_en": "Finishing an email",
+  "ms": "Lengkapkan e-mel"
+ },
+ "summary": {
+  "en": "Eight work emails. Fill each gap with the right register, write one part yourself, then compare it with model answers.",
+  "ja": "仕事のメール8通です。空所をちょうどよい丁寧さの表現でうめ、一部分を自分で書き、モデル解答とくらべます。",
+  "ja_en": "Eight work emails. Fill the blanks with expressions of just the right politeness, write one part yourself, and compare with model answers.",
+  "ms": "Lapan e-mel kerja. Isi setiap ruang dengan laras yang betul, tulis satu bahagian sendiri, kemudian bandingkan dengan jawapan contoh."
+ },
+ "emails": [
+  {
+   "id": "ask-info",
+   "band": 2,
+   "topic": {
+    "en": "Ask for information",
+    "ja": "情報をたずねる",
+    "ja_en": "Asking for information",
+    "ms": "Meminta maklumat"
+   },
+   "brief": {
+    "who": {
+     "en": "Ms Lee, a sales executive at Seri Mas Logistics, a company you have never used.",
+     "ja": "Seri Mas Logistics の営業担当、Lee さん。初めて利用する会社です。",
+     "ja_en": "Ms Lee, sales representative at Seri Mas Logistics. A company you are using for the first time.",
+     "ms": "Ms Lee, eksekutif jualan di Seri Mas Logistics, syarikat yang belum pernah anda gunakan."
+    },
+    "why": {
+     "en": "You want the price and transit time for shipping one 20-foot container from Port Klang to Yokohama in March.",
+     "ja": "3月にポートクランから横浜へ20フィートコンテナ1本を送る料金と輸送日数を知りたいです。",
+     "ja_en": "You want to know the fee and transit days for sending one 20-foot container from Port Klang to Yokohama in March.",
+     "ms": "Anda mahu tahu harga dan tempoh penghantaran satu kontena 20 kaki dari Pelabuhan Klang ke Yokohama pada bulan Mac."
+    },
+    "relationship": {
+     "en": "First contact: polite and clear. You do not know her.",
+     "ja": "初めての連絡です。ていねいに、分かりやすく。相手のことはまだ知りません。",
+     "ja_en": "This is the first contact. Polite and easy to understand. You don't know the other person yet.",
+     "ms": "Hubungan pertama: sopan dan jelas. Anda tidak mengenalinya."
+    }
+   },
+   "subject": "Enquiry: shipping a container to Yokohama in March",
+   "body": "{{open}}\n{{purpose}} We are planning to ship one 20-foot container of food products from Port Klang to Yokohama in March.\n{{request}}\n{{close}}\nBest regards,\nKenji Mori\nKenari Foods Sdn Bhd",
+   "gaps": [
+    {
+     "id": "open",
+     "part": "opening",
+     "options": [
+      {
+       "text": "Dear Ms Lee,",
+       "register": "right",
+       "why": {
+        "en": "Dear + title + family name is the safe choice for a first email.",
+        "ja": "初めてのメールでは Dear＋敬称＋姓が無難です。",
+        "ja_en": "For a first email, Dear + title + surname is safe.",
+        "ms": "Dear + gelaran + nama keluarga ialah pilihan selamat untuk e-mel pertama."
+       }
+      },
+      {
+       "text": "Hi Lee!",
+       "register": "casual",
+       "why": {
+        "en": "Too casual for a first contact, and \"Lee\" without a title can sound abrupt.",
+        "ja": "初めての相手にはくだけすぎです。敬称なしの Lee はぶっきらぼうに聞こえることもあります。",
+        "ja_en": "Too casual for someone you're contacting for the first time. Lee without a title can also sound curt.",
+        "ms": "Terlalu santai untuk hubungan pertama, dan \"Lee\" tanpa gelaran boleh kedengaran kasar."
+       }
+      },
+      {
+       "text": "Dear Respected Madam Lee,",
+       "register": "stiff",
+       "why": {
+        "en": "\"Respected\" and \"Madam\" together sound old-fashioned and over the top in a modern email.",
+        "ja": "Respected と Madam を重ねると、今のメールでは古くて大げさに聞こえます。",
+        "ja_en": "Putting Respected and Madam together sounds old and exaggerated in today's email.",
+        "ms": "\"Respected\" dan \"Madam\" bersama kedengaran lapuk dan berlebihan dalam e-mel moden."
+       }
+      }
+     ]
+    },
+    {
+     "id": "purpose",
+     "part": "purpose",
+     "options": [
+      {
+       "text": "I am writing to ask about your shipping services.",
+       "register": "right",
+       "why": {
+        "en": "Says why you are writing in the first line, politely.",
+        "ja": "1行目で、なぜ書いているかをていねいに伝えています。",
+        "ja_en": "In the first line, it politely says why you are writing.",
+        "ms": "Menyatakan tujuan dalam baris pertama, dengan sopan."
+       }
+      },
+      {
+       "text": "Just wanna ask about shipping.",
+       "register": "casual",
+       "why": {
+        "en": "\"Wanna\" is chat language. Fine with a friend, not with a new supplier.",
+        "ja": "wanna はチャットの言葉です。友だちならいいですが、新しい取引先には使いません。",
+        "ja_en": "Wanna is chat language. Fine with friends, but not used with a new business partner.",
+        "ms": "\"Wanna\" bahasa sembang. Sesuai dengan kawan, bukan pembekal baharu."
+       }
+      },
+      {
+       "text": "I am writing herewith to humbly enquire regarding the matter of your esteemed shipping services.",
+       "register": "stiff",
+       "why": {
+        "en": "Herewith, humbly and esteemed pile up. The reader has to dig for the point.",
+        "ja": "herewith, humbly, esteemed が重なり、読み手は要点を探さなければなりません。",
+        "ja_en": "Herewith, humbly, esteemed pile up, and the reader has to search for the main point.",
+        "ms": "Herewith, humbly dan esteemed bertimbun. Pembaca terpaksa mencari maksudnya."
+       }
+      }
+     ]
+    },
+    {
+     "id": "request",
+     "part": "request",
+     "options": [
+      {
+       "text": "Could you let me know the price and the transit time?",
+       "register": "right",
+       "why": {
+        "en": "A clear, polite question that says exactly what you need.",
+        "ja": "必要なことをはっきり、ていねいにたずねています。",
+        "ja_en": "It clearly and politely asks for what is needed.",
+        "ms": "Soalan yang jelas dan sopan, tepat tentang apa yang anda perlukan."
+       }
+      },
+      {
+       "text": "Pls tell me price n time.",
+       "register": "casual",
+       "why": {
+        "en": "Text-message shortcuts (pls, n) look careless in a business email.",
+        "ja": "pls や n のような短縮はビジネスメールでは雑に見えます。",
+        "ja_en": "Abbreviations like pls and n look sloppy in a business email.",
+        "ms": "Singkatan mesej (pls, n) nampak cuai dalam e-mel perniagaan."
+       }
+      },
+      {
+       "text": "We would be most grateful should you be so kind as to furnish us with the relevant tariff and transit duration.",
+       "register": "stiff",
+       "why": {
+        "en": "Very formal and long. \"Furnish\" and \"tariff\" make a simple question hard to read.",
+        "ja": "とても改まっていて長いです。furnish や tariff で簡単な質問が読みにくくなっています。",
+        "ja_en": "It's very formal and long. Furnish and tariff make a simple question hard to read.",
+        "ms": "Sangat formal dan panjang. \"Furnish\" dan \"tariff\" menyukarkan soalan yang mudah."
+       }
+      }
+     ]
+    },
+    {
+     "id": "close",
+     "part": "closing",
+     "options": [
+      {
+       "text": "Thank you in advance. I look forward to hearing from you.",
+       "register": "right",
+       "why": {
+        "en": "A standard, friendly close for a first enquiry.",
+        "ja": "初めての問い合わせの、標準的で感じのよい結びです。",
+        "ja_en": "A standard, pleasant closing for a first enquiry.",
+        "ms": "Penutup standard dan mesra untuk pertanyaan pertama."
+       }
+      },
+      {
+       "text": "Thx!! Waiting ur reply.",
+       "register": "casual",
+       "why": {
+        "en": "Thx, ur and double exclamation marks are for chat. \"Waiting ur reply\" also sounds impatient.",
+        "ja": "thx, ur、!! はチャット用です。Waiting ur reply は急かしているようにも聞こえます。",
+        "ja_en": "Thx, ur, !! are for chat. Waiting ur reply also sounds like you're rushing them.",
+        "ms": "Thx, ur dan tanda seru berganda untuk sembang. \"Waiting ur reply\" juga kedengaran tidak sabar."
+       }
+      },
+      {
+       "text": "Your favourable reply at your earliest convenience is most humbly awaited.",
+       "register": "stiff",
+       "why": {
+        "en": "The passive and \"most humbly\" sound like an old letter, not a modern email.",
+        "ja": "受け身と most humbly で、今のメールではなく古い手紙のように聞こえます。",
+        "ja_en": "With the passive and most humbly, it sounds like an old letter, not today's email.",
+        "ms": "Ayat pasif dan \"most humbly\" kedengaran seperti surat lama, bukan e-mel moden."
+       }
+      }
+     ]
+    }
+   ],
+   "write": {
+    "part": "request",
+    "task": {
+     "en": "Write the request in your own words: ask for the price and the transit time, and say you need the answer by Friday.",
+     "ja": "依頼の部分を自分のことばで書きましょう。料金と輸送日数をたずね、金曜日までに返事がほしいと伝えます。",
+     "ja_en": "Let's write the request part in your own words. Ask the fee and transit days, and say you want a reply by Friday.",
+     "ms": "Tulis permintaan dengan ayat anda sendiri: tanya harga dan tempoh penghantaran, dan nyatakan anda perlukan jawapan sebelum Jumaat."
+    },
+    "models": {
+     "2": "Could you tell me the price and the transit time for one 20-foot container? I need the information by Friday.",
+     "3": "Could you let me know the price and transit time for one 20-foot container? It would be very helpful to have your quotation by Friday, as we need to confirm our plans next week.",
+     "4": "Would you be able to send us a quotation for one 20-foot container, including the transit time? If possible, we would appreciate it by Friday, as we are finalising our March schedule early next week."
+    }
+   }
+  },
+  {
+   "id": "reschedule",
+   "band": 2,
+   "topic": {
+    "en": "Reschedule a meeting",
+    "ja": "会議の日程を変える",
+    "ja_en": "Changing the date of a meeting",
+    "ms": "Menjadualkan semula mesyuarat"
+   },
+   "brief": {
+    "who": {
+     "en": "Mr Rahman, procurement manager at a client company. You have worked with him for a year.",
+     "ja": "取引先の購買部長、Rahman さん。1年いっしょに仕事をしています。",
+     "ja_en": "Mr Rahman, purchasing manager at a client. You've worked together for a year.",
+     "ms": "Mr Rahman, pengurus perolehan di syarikat pelanggan. Anda sudah bekerja dengannya selama setahun."
+    },
+    "why": {
+     "en": "You need to move Thursday's 10 a.m. meeting because your plant visit has been brought forward.",
+     "ja": "工場訪問が前倒しになったため、木曜10時の会議を変更しなければなりません。",
+     "ja_en": "Because the factory visit was moved earlier, you must change Thursday's 10 o'clock meeting.",
+     "ms": "Anda perlu menukar mesyuarat Khamis pukul 10 pagi kerana lawatan kilang anda dicepatkan."
+    },
+    "relationship": {
+     "en": "Friendly but professional. He is a client.",
+     "ja": "親しいけれど仕事らしく。相手はお客さまです。",
+     "ja_en": "Friendly but businesslike. The other person is a customer.",
+     "ms": "Mesra tetapi profesional. Dia pelanggan."
+    }
+   },
+   "subject": "Thursday's meeting: could we move it?",
+   "body": "{{open}}\n{{purpose}}\nOur plant visit in Kulim has been moved to Thursday, so I will not be in KL that morning. {{softener}}\n{{request}}\n{{close}}\nBest regards,\nAiko Sato",
+   "gaps": [
+    {
+     "id": "open",
+     "part": "opening",
+     "options": [
+      {
+       "text": "Dear Mr Rahman,",
+       "register": "right",
+       "why": {
+        "en": "Title and family name: friendly enough for a client you know.",
+        "ja": "敬称と姓で、知っているお客さまにちょうどよい親しさです。",
+        "ja_en": "With title and surname, it's just the right closeness for a customer you know.",
+        "ms": "Gelaran dan nama keluarga: cukup mesra untuk pelanggan yang anda kenal."
+       }
+      },
+      {
+       "text": "Hey Rahman,",
+       "register": "casual",
+       "why": {
+        "en": "\"Hey\" and no title are too casual for a client.",
+        "ja": "hey と敬称なしは、お客さまにはくだけすぎです。",
+        "ja_en": "Hey and no title are too casual for a customer.",
+        "ms": "\"Hey\" tanpa gelaran terlalu santai untuk pelanggan."
+       }
+      },
+      {
+       "text": "Respected Sir,",
+       "register": "stiff",
+       "why": {
+        "en": "Very formal and impersonal: it sounds as if you don't know him.",
+        "ja": "とても改まっていて他人行儀で、知らない人に書いているようです。",
+        "ja_en": "Very formal and distant, as if writing to someone you don't know.",
+        "ms": "Sangat formal dan tidak peribadi: seolah-olah anda tidak mengenalinya."
+       }
+      }
+     ]
+    },
+    {
+     "id": "purpose",
+     "part": "purpose",
+     "options": [
+      {
+       "text": "I'm writing about our meeting on Thursday at 10 a.m.",
+       "register": "right",
+       "why": {
+        "en": "Names the meeting at once, so he knows what the email is about.",
+        "ja": "最初に会議を特定しているので、何のメールかすぐ分かります。",
+        "ja_en": "Because the meeting is identified first, it's immediately clear what the email is about.",
+        "ms": "Terus menyebut mesyuarat itu, jadi dia tahu tujuan e-mel."
+       }
+      },
+      {
+       "text": "About Thursday ah, cannot make it.",
+       "register": "casual",
+       "why": {
+        "en": "Malaysian chat style. Friendly between colleagues, but too casual for a client email.",
+        "ja": "マレーシアのチャット風の言い方です。同僚同士なら親しげですが、お客さまへのメールにはくだけすぎです。",
+        "ja_en": "It's a Malaysian chat-style way of speaking. Friendly between colleagues, but too casual for an email to a customer.",
+        "ms": "Gaya sembang Malaysia. Mesra antara rakan sekerja, tetapi terlalu santai untuk e-mel kepada pelanggan."
+       }
+      },
+      {
+       "text": "Kindly be informed that the meeting scheduled on Thursday is hereby postponed.",
+       "register": "stiff",
+       "why": {
+        "en": "Sounds like an official notice, and it decides for the client instead of asking.",
+        "ja": "公式な通知のように聞こえ、お客さまにたずねずに一方的に決めています。",
+        "ja_en": "It sounds like an official notice, and decides one-sidedly without asking the customer.",
+        "ms": "Kedengaran seperti notis rasmi, dan membuat keputusan untuk pelanggan tanpa bertanya."
+       }
+      }
+     ]
+    },
+    {
+     "id": "softener",
+     "part": "softener",
+     "options": [
+      {
+       "text": "I'm sorry for the short notice.",
+       "register": "right",
+       "why": {
+        "en": "One short apology is enough for a small change.",
+        "ja": "小さな変更なら、短いおわび一つで十分です。",
+        "ja_en": "For a small change, one short apology is enough.",
+        "ms": "Satu permohonan maaf ringkas sudah cukup untuk perubahan kecil."
+       }
+      },
+      {
+       "text": "Sorry ya.",
+       "register": "casual",
+       "why": {
+        "en": "Friendly, but too light for changing a client's meeting.",
+        "ja": "親しげですが、お客さまとの会議の変更には軽すぎます。",
+        "ja_en": "It's friendly, but too light for changing a meeting with a customer.",
+        "ms": "Mesra, tetapi terlalu ringan untuk menukar mesyuarat pelanggan."
+       }
+      },
+      {
+       "text": "Please accept our deepest and most sincere apologies for any inconvenience caused.",
+       "register": "stiff",
+       "why": {
+        "en": "Too heavy for a simple date change. Save this for serious problems.",
+        "ja": "ただの日程変更には重すぎます。深刻な問題のときに取っておきましょう。",
+        "ja_en": "Too heavy for just a schedule change. Keep it for serious problems.",
+        "ms": "Terlalu berat untuk perubahan tarikh yang mudah. Simpan untuk masalah serius."
+       }
+      }
+     ]
+    },
+    {
+     "id": "request",
+     "part": "request",
+     "options": [
+      {
+       "text": "Would Friday at 10 a.m. or Monday afternoon work for you?",
+       "register": "right",
+       "why": {
+        "en": "Offers two clear options and lets him choose.",
+        "ja": "はっきりした選択肢を二つ示し、相手に選んでもらっています。",
+        "ja_en": "It shows two clear choices and lets the other person choose.",
+        "ms": "Menawarkan dua pilihan yang jelas dan membiarkan dia memilih."
+       }
+      },
+      {
+       "text": "Fri can?",
+       "register": "casual",
+       "why": {
+        "en": "Too short and too casual: it reads like a text message.",
+        "ja": "短すぎてくだけすぎで、ショートメッセージのようです。",
+        "ja_en": "It's too short and too casual, like a text message.",
+        "ms": "Terlalu pendek dan santai: seperti mesej teks."
+       }
+      },
+      {
+       "text": "We request that you confirm your availability for an alternative date at your earliest convenience.",
+       "register": "stiff",
+       "why": {
+        "en": "Stiff and vague: no dates are offered, so he has to do the work.",
+        "ja": "かたくてあいまいです。日にちの提案がないので、相手に手間をかけます。",
+        "ja_en": "It's stiff and vague. Since no dates are proposed, it makes work for the other person.",
+        "ms": "Kaku dan kabur: tiada tarikh ditawarkan, jadi dia yang terpaksa memikirkannya."
+       }
+      }
+     ]
+    },
+    {
+     "id": "close",
+     "part": "closing",
+     "options": [
+      {
+       "text": "Thank you, and sorry again for the change.",
+       "register": "right",
+       "why": {
+        "en": "Warm and short. Fits a client you know.",
+        "ja": "あたたかく短い結びで、知っているお客さまに合います。",
+        "ja_en": "A warm, short closing that suits a customer you know.",
+        "ms": "Mesra dan ringkas. Sesuai untuk pelanggan yang anda kenal."
+       }
+      },
+      {
+       "text": "TQ!",
+       "register": "casual",
+       "why": {
+        "en": "Malaysian chat shorthand. Too casual for a client email.",
+        "ja": "マレーシアのチャットでの略語です。お客さまへのメールにはくだけすぎです。",
+        "ja_en": "It's an abbreviation used in Malaysian chat. Too casual for an email to a customer.",
+        "ms": "Singkatan sembang Malaysia. Terlalu santai untuk e-mel pelanggan."
+       }
+      },
+      {
+       "text": "Thank you for your kind attention to this matter. We remain at your disposal.",
+       "register": "stiff",
+       "why": {
+        "en": "Stiff, letter-style phrases that sound cold after a friendly year of work.",
+        "ja": "手紙のようなかたい表現で、1年の親しい付き合いの後では冷たく聞こえます。",
+        "ja_en": "Stiff, letter-like expressions; after a year of friendly dealings they sound cold.",
+        "ms": "Frasa kaku gaya surat yang kedengaran dingin selepas setahun bekerja dengan mesra."
+       }
+      }
+     ]
+    }
+   ],
+   "write": {
+    "part": "request",
+    "task": {
+     "en": "Write your own request: offer two new times and ask which one suits him.",
+     "ja": "自分で依頼を書きましょう。新しい時間を二つ提案し、どちらが都合がよいかたずねます。",
+     "ja_en": "Write the request yourself. Propose two new times and ask which is convenient.",
+     "ms": "Tulis permintaan anda sendiri: tawarkan dua masa baharu dan tanya yang mana sesuai untuknya."
+    },
+    "models": {
+     "2": "Can we meet on Friday at 10 a.m. or on Monday afternoon? Please tell me which is better for you.",
+     "3": "Would Friday at 10 a.m. or Monday afternoon work for you? I'm happy to come to your office either day.",
+     "4": "Would it be possible to move our meeting to Friday at 10 a.m., or alternatively to Monday afternoon? Whichever suits you better is fine with me, and I can come to your office."
+    }
+   }
+  },
+  {
+   "id": "confirm",
+   "band": 2,
+   "topic": {
+    "en": "Confirm arrangements",
+    "ja": "手配を確認する",
+    "ja_en": "Confirming arrangements",
+    "ms": "Mengesahkan aturan"
+   },
+   "brief": {
+    "who": {
+     "en": "Tanaka-san, a manager from head office in Tokyo who is visiting your Penang plant next week. You have met once.",
+     "ja": "来週ペナン工場を訪れる、東京本社の田中さん（管理職）。一度会ったことがあります。",
+     "ja_en": "Mr Tanaka (a manager) from Tokyo head office who will visit the Penang factory next week. You have met once.",
+     "ms": "Tanaka-san, pengurus dari ibu pejabat di Tokyo yang akan melawat kilang anda di Pulau Pinang minggu depan. Anda pernah berjumpa sekali."
+    },
+    "why": {
+     "en": "Confirm the plan: airport pickup on Tuesday at 14:30, the hotel booking, and the factory tour on Wednesday at 9:00.",
+     "ja": "予定を確認します。火曜14:30の空港出迎え、ホテルの予約、水曜9:00の工場見学です。",
+     "ja_en": "You confirm the schedule. Airport pickup Tuesday 14:30, the hotel reservation, factory tour Wednesday 9:00.",
+     "ms": "Sahkan rancangan: jemputan di lapangan terbang hari Selasa pukul 14:30, tempahan hotel, dan lawatan kilang hari Rabu pukul 9:00."
+    },
+    "relationship": {
+     "en": "A senior colleague. Polite, clear and easy to scan.",
+     "ja": "目上の同僚です。ていねいで、分かりやすく、ざっと読めるように。",
+     "ja_en": "A senior colleague. Polite, easy to understand, and quick to read through.",
+     "ms": "Rakan sekerja yang lebih senior. Sopan, jelas dan mudah dibaca sepintas lalu."
+    }
+   },
+   "subject": "Your visit to Penang next week: arrangements",
+   "body": "{{open}}\n{{purpose}}\n- Tuesday, 14:30: our driver, Mr Lim, will meet you at Arrivals with a name card.\n- Tuesday night: your hotel is booked near our office (confirmation attached).\n- Wednesday, 9:00: factory tour, then lunch with the team.\n{{request}}\n{{close}}\nBest regards,\nNurul Huda",
+   "gaps": [
+    {
+     "id": "open",
+     "part": "opening",
+     "options": [
+      {
+       "text": "Dear Tanaka-san,",
+       "register": "right",
+       "why": {
+        "en": "In Japanese companies, \"Tanaka-san\" in English emails is normal and polite.",
+        "ja": "日系企業では、英語のメールでも Tanaka-san はふつうで、ていねいです。",
+        "ja_en": "In Japanese companies, Tanaka-san is normal and polite even in English emails.",
+        "ms": "Dalam syarikat Jepun, \"Tanaka-san\" dalam e-mel Inggeris adalah biasa dan sopan."
+       }
+      },
+      {
+       "text": "Hi Tanaka!",
+       "register": "casual",
+       "why": {
+        "en": "Family name with no title and an exclamation mark: too casual for a senior manager.",
+        "ja": "敬称のない姓と！は、目上の管理職にはくだけすぎです。",
+        "ja_en": "A surname with no title and '!' is too casual for a senior manager.",
+        "ms": "Nama keluarga tanpa gelaran dan tanda seru: terlalu santai untuk pengurus kanan."
+       }
+      },
+      {
+       "text": "Dear Esteemed Mr Tanaka-san,",
+       "register": "stiff",
+       "why": {
+        "en": "Mr and -san together say the title twice, and \"Esteemed\" is over the top.",
+        "ja": "Mr と -san を重ねると敬称が二重になり、Esteemed も大げさです。",
+        "ja_en": "Mr and -san together make a double title, and Esteemed is exaggerated.",
+        "ms": "Mr dan -san bersama menyebut gelaran dua kali, dan \"Esteemed\" berlebihan."
+       }
+      }
+     ]
+    },
+    {
+     "id": "purpose",
+     "part": "purpose",
+     "options": [
+      {
+       "text": "I'm writing to confirm the arrangements for your visit next week.",
+       "register": "right",
+       "why": {
+        "en": "Clear purpose in the first line; the list below then makes sense.",
+        "ja": "1行目で目的がはっきりしているので、下のリストが分かりやすくなります。",
+        "ja_en": "Because the purpose is clear in the first line, the list below is easy to understand.",
+        "ms": "Tujuan yang jelas dalam baris pertama; senarai di bawah mudah difahami."
+       }
+      },
+      {
+       "text": "Here's the plan for next week k.",
+       "register": "casual",
+       "why": {
+        "en": "\"k\" is chat shorthand. Too casual for a senior visitor.",
+        "ja": "k はチャットの略語です。目上の訪問者にはくだけすぎです。",
+        "ja_en": "k is a chat abbreviation. Too casual for a senior visitor.",
+        "ms": "\"k\" singkatan sembang. Terlalu santai untuk pelawat kanan."
+       }
+      },
+      {
+       "text": "Herewith please find the confirmation of the itinerary pertaining to your esteemed visit.",
+       "register": "stiff",
+       "why": {
+        "en": "\"Herewith\", \"pertaining to\" and \"esteemed\" make a simple message heavy.",
+        "ja": "herewith, pertaining to, esteemed で、簡単な内容が重くなっています。",
+        "ja_en": "Herewith, pertaining to, esteemed make simple content heavy.",
+        "ms": "\"Herewith\", \"pertaining to\" dan \"esteemed\" memberatkan mesej yang mudah."
+       }
+      }
+     ]
+    },
+    {
+     "id": "request",
+     "part": "request",
+     "options": [
+      {
+       "text": "Could you let me know if anything needs to change?",
+       "register": "right",
+       "why": {
+        "en": "Invites changes politely and keeps it short.",
+        "ja": "変更があれば知らせてほしいと、短くていねいに頼んでいます。",
+        "ja_en": "It asks politely and briefly to be told of any changes.",
+        "ms": "Menjemput perubahan dengan sopan dan ringkas."
+       }
+      },
+      {
+       "text": "Anything change just tell me.",
+       "register": "casual",
+       "why": {
+        "en": "Sounds like a quick chat message, not a note to a senior manager.",
+        "ja": "目上の管理職へのメッセージではなく、気軽なチャットのように聞こえます。",
+        "ja_en": "It sounds like a casual chat, not a message to a senior manager.",
+        "ms": "Kedengaran seperti mesej sembang ringkas, bukan nota kepada pengurus kanan."
+       }
+      },
+      {
+       "text": "Should any amendment be required, you are requested to notify the undersigned forthwith.",
+       "register": "stiff",
+       "why": {
+        "en": "Sounds like a legal notice. \"The undersigned\" and \"forthwith\" are far too stiff.",
+        "ja": "法的な通知のように聞こえます。the undersigned や forthwith はかたすぎます。",
+        "ja_en": "It sounds like a legal notice. The undersigned and forthwith are too stiff.",
+        "ms": "Kedengaran seperti notis undang-undang. \"The undersigned\" dan \"forthwith\" terlalu kaku."
+       }
+      }
+     ]
+    },
+    {
+     "id": "close",
+     "part": "closing",
+     "options": [
+      {
+       "text": "We look forward to seeing you in Penang.",
+       "register": "right",
+       "why": {
+        "en": "Warm and polite; it fits a welcome email.",
+        "ja": "あたたかくていねいで、歓迎のメールに合います。",
+        "ja_en": "Warm and polite; it fits a welcome email.",
+        "ms": "Mesra dan sopan; sesuai untuk e-mel alu-aluan."
+       }
+      },
+      {
+       "text": "See ya!",
+       "register": "casual",
+       "why": {
+        "en": "Too casual for a senior manager.",
+        "ja": "目上の管理職にはくだけすぎです。",
+        "ja_en": "Too casual for a senior manager.",
+        "ms": "Terlalu santai untuk pengurus kanan."
+       }
+      },
+      {
+       "text": "We eagerly await the honour of your presence.",
+       "register": "stiff",
+       "why": {
+        "en": "Sounds like a wedding invitation, not a work visit.",
+        "ja": "仕事の訪問ではなく、結婚式の招待状のように聞こえます。",
+        "ja_en": "It sounds like a wedding invitation rather than a work visit.",
+        "ms": "Kedengaran seperti kad jemputan perkahwinan, bukan lawatan kerja."
+       }
+      }
+     ]
+    }
+   ],
+   "write": {
+    "part": "purpose",
+    "task": {
+     "en": "Write the first lines yourself: greet him and say what this email is for.",
+     "ja": "最初の数行を自分で書きましょう。あいさつをして、このメールの目的を伝えます。",
+     "ja_en": "Let's write the first few lines yourself. Greet him and say the purpose of this email.",
+     "ms": "Tulis baris pertama sendiri: beri salam dan nyatakan tujuan e-mel ini."
+    },
+    "models": {
+     "2": "Dear Tanaka-san, This email is about your visit next week. Here is the plan.",
+     "3": "Dear Tanaka-san, I hope you are well. I'm writing to confirm the arrangements for your visit to our Penang plant next week.",
+     "4": "Dear Tanaka-san, I hope this finds you well. Ahead of your visit to our Penang plant next week, I'd like to confirm the arrangements we have made, which are set out below."
+    }
+   }
+  },
+  {
+   "id": "chase",
+   "band": 3,
+   "topic": {
+    "en": "Chase a late reply",
+    "ja": "返事の催促",
+    "ja_en": "Prompting a reply",
+    "ms": "Mengingatkan jawapan yang lewat"
+   },
+   "brief": {
+    "who": {
+     "en": "Mr Wong, account manager at a packaging supplier. You work with him often.",
+     "ja": "包装資材メーカーの営業担当、Wong さん。よくいっしょに仕事をしています。",
+     "ja_en": "Mr Wong, sales representative at a packaging materials maker. You often work together.",
+     "ms": "Mr Wong, pengurus akaun di pembekal pembungkusan. Anda selalu bekerja dengannya."
+    },
+    "why": {
+     "en": "You sent him artwork for the new boxes on 3 March. You need his approval by Wednesday, or you lose your production slot.",
+     "ja": "3月3日に新しい箱のデザインを送りました。水曜日までに承認がないと、生産枠を失います。",
+     "ja_en": "On 3 March you sent the design for the new boxes. If there's no approval by Wednesday, you lose the production slot.",
+     "ms": "Anda menghantar reka bentuk kotak baharu pada 3 Mac. Anda perlukan kelulusannya sebelum Rabu, atau slot pengeluaran akan hilang."
+    },
+    "relationship": {
+     "en": "A regular supplier: friendly, but you need action.",
+     "ja": "いつもの取引先です。親しく、でも動いてもらう必要があります。",
+     "ja_en": "A usual business partner. Friendly, but you need them to act.",
+     "ms": "Pembekal tetap: mesra, tetapi anda perlukan tindakan."
+    }
+   },
+   "subject": "Following up: artwork approval for the new boxes",
+   "body": "{{open}}\n{{purpose}} I sent the final artwork for the new boxes on 3 March.\n{{softener}}\n{{request}}\n{{close}}\nKind regards,\nSiti Rahim",
+   "gaps": [
+    {
+     "id": "open",
+     "part": "opening",
+     "options": [
+      {
+       "text": "Hi Mr Wong,",
+       "register": "right",
+       "why": {
+        "en": "Hi + title + name: friendly and still professional for a regular contact.",
+        "ja": "Hi＋敬称＋名前は、いつもの相手に親しく、かつ仕事らしい書き出しです。",
+        "ja_en": "Hi + title + name is a friendly yet businesslike opening for a regular contact.",
+        "ms": "Hi + gelaran + nama: mesra dan masih profesional untuk kenalan tetap."
+       }
+      },
+      {
+       "text": "Wong!!",
+       "register": "casual",
+       "why": {
+        "en": "Just the name with two exclamation marks sounds like shouting.",
+        "ja": "名前だけに！！をつけると、どなっているように聞こえます。",
+        "ja_en": "Just the name with '!!' sounds like shouting.",
+        "ms": "Nama sahaja dengan dua tanda seru kedengaran seperti menjerit."
+       }
+      },
+      {
+       "text": "Dear Sir/Madam,",
+       "register": "stiff",
+       "why": {
+        "en": "For someone you work with often, this sounds as if you don't know him.",
+        "ja": "よくいっしょに仕事をする相手にこれを使うと、知らない人のように聞こえます。",
+        "ja_en": "Using this for someone you often work with makes it sound like a stranger.",
+        "ms": "Untuk orang yang selalu bekerja dengan anda, ini kedengaran seperti anda tidak mengenalinya."
+       }
+      }
+     ]
+    },
+    {
+     "id": "purpose",
+     "part": "purpose",
+     "options": [
+      {
+       "text": "I'm following up on the artwork approval.",
+       "register": "right",
+       "why": {
+        "en": "Neutral and clear: it reminds without blaming.",
+        "ja": "中立的で明確です。責めずに思い出してもらえます。",
+        "ja_en": "Neutral and clear. It reminds without blaming.",
+        "ms": "Neutral dan jelas: mengingatkan tanpa menyalahkan."
+       }
+      },
+      {
+       "text": "Eh, any news ah?",
+       "register": "casual",
+       "why": {
+        "en": "Friendly chat style, but too vague and casual for an email that needs action.",
+        "ja": "親しいチャット風ですが、動いてもらいたいメールにはあいまいでくだけすぎです。",
+        "ja_en": "Friendly chat style, but too vague and casual for an email you want them to act on.",
+        "ms": "Gaya sembang mesra, tetapi terlalu kabur dan santai untuk e-mel yang memerlukan tindakan."
+       }
+      },
+      {
+       "text": "This is to bring to your attention that no response has been received to date.",
+       "register": "stiff",
+       "why": {
+        "en": "Cold and formal: it sounds like a complaint, which can hurt a good relationship.",
+        "ja": "冷たく改まっていて、苦情のように聞こえます。よい関係を損ねかねません。",
+        "ja_en": "Cold and formal, it sounds like a complaint. It could harm a good relationship.",
+        "ms": "Dingin dan formal: kedengaran seperti aduan, yang boleh menjejaskan hubungan baik."
+       }
+      }
+     ]
+    },
+    {
+     "id": "softener",
+     "part": "softener",
+     "options": [
+      {
+       "text": "I know you're busy, but we're getting close to the print date.",
+       "register": "right",
+       "why": {
+        "en": "Shows understanding, then gives the reason for urgency.",
+        "ja": "相手の事情に理解を示してから、急ぐ理由を伝えています。",
+        "ja_en": "It shows understanding of their situation, then gives the reason for hurrying.",
+        "ms": "Menunjukkan anda faham, kemudian memberi sebab ia mendesak."
+       }
+      },
+      {
+       "text": "Hurry up la.",
+       "register": "casual",
+       "why": {
+        "en": "Sounds impatient and rude in writing, even with \"la\".",
+        "ja": "la がついても、書き言葉ではいらだっていて失礼に聞こえます。",
+        "ja_en": "Even with la, in writing it sounds irritated and rude.",
+        "ms": "Kedengaran tidak sabar dan kurang sopan secara bertulis, walaupun dengan \"la\"."
+       }
+      },
+      {
+       "text": "We trust that you are cognisant of the gravity of the situation.",
+       "register": "stiff",
+       "why": {
+        "en": "Stiff and slightly threatening. It puts pressure on him instead of helping.",
+        "ja": "かたくて、少し脅すような言い方です。助けるより圧力をかけています。",
+        "ja_en": "Stiff and a little threatening. It puts pressure on rather than helps.",
+        "ms": "Kaku dan sedikit mengugut. Ia menekan, bukan membantu."
+       }
+      }
+     ]
+    },
+    {
+     "id": "request",
+     "part": "request",
+     "options": [
+      {
+       "text": "Could you let me know by Wednesday if the artwork is approved, so we can keep our production slot?",
+       "register": "right",
+       "why": {
+        "en": "Specific request, clear deadline and the reason for it.",
+        "ja": "具体的な依頼、はっきりした締め切り、そしてその理由があります。",
+        "ja_en": "There is a specific request, a clear deadline, and the reason for it.",
+        "ms": "Permintaan yang khusus, tarikh akhir yang jelas, dan sebabnya."
+       }
+      },
+      {
+       "text": "Reply me by Wed ok.",
+       "register": "casual",
+       "why": {
+        "en": "Too blunt, and \"reply me\" is chat style (standard: reply to me).",
+        "ja": "ぶっきらぼうすぎます。reply me はチャット風です（標準は reply to me）。",
+        "ja_en": "Too blunt. Reply me is chat style (standard is reply to me).",
+        "ms": "Terlalu kasar, dan \"reply me\" gaya sembang (standard: reply to me)."
+       }
+      },
+      {
+       "text": "You are hereby requested to furnish your approval no later than Wednesday, failing which production shall be delayed.",
+       "register": "stiff",
+       "why": {
+        "en": "Sounds like a legal warning to a supplier you get on well with.",
+        "ja": "仲のよい取引先に、法的な警告をしているように聞こえます。",
+        "ja_en": "It sounds like giving a legal warning to a business partner you get on well with.",
+        "ms": "Kedengaran seperti amaran undang-undang kepada pembekal yang anda rapat."
+       }
+      }
+     ]
+    },
+    {
+     "id": "close",
+     "part": "closing",
+     "options": [
+      {
+       "text": "Thanks very much for your help.",
+       "register": "right",
+       "why": {
+        "en": "Friendly thanks that keeps the relationship good.",
+        "ja": "関係をよく保つ、親しみのあるお礼です。",
+        "ja_en": "A friendly thank-you that keeps the relationship good.",
+        "ms": "Ucapan terima kasih yang mesra dan menjaga hubungan."
+       }
+      },
+      {
+       "text": "Tq.",
+       "register": "casual",
+       "why": {
+        "en": "Chat shorthand: too casual in an email.",
+        "ja": "チャットの略語で、メールにはくだけすぎです。",
+        "ja_en": "A chat abbreviation, too casual for email.",
+        "ms": "Singkatan sembang: terlalu santai dalam e-mel."
+       }
+      },
+      {
+       "text": "Your immediate attention to this matter is expected.",
+       "register": "stiff",
+       "why": {
+        "en": "Sounds like an order from a boss, not a thank-you.",
+        "ja": "お礼ではなく、上司からの命令のように聞こえます。",
+        "ja_en": "It sounds like an order from a boss, not a thank-you.",
+        "ms": "Kedengaran seperti arahan daripada bos, bukan ucapan terima kasih."
+       }
+      }
+     ]
+    }
+   ],
+   "write": {
+    "part": "request",
+    "task": {
+     "en": "Write the request yourself: ask for approval by Wednesday and say why the date matters.",
+     "ja": "依頼を自分で書きましょう。水曜日までの承認を頼み、なぜその日が大事なのかを伝えます。",
+     "ja_en": "Write the request yourself. Ask for approval by Wednesday and say why that date is important.",
+     "ms": "Tulis permintaan sendiri: minta kelulusan sebelum Rabu dan nyatakan kenapa tarikh itu penting."
+    },
+    "models": {
+     "2": "Please tell me by Wednesday if the artwork is OK. We need your answer to keep our printing date.",
+     "3": "Could you let me know by Wednesday if the artwork is approved? If we don't confirm by then, we may lose our production slot.",
+     "4": "Would you be able to confirm the artwork by Wednesday? Our production slot depends on it, and I'd hate for us to lose it at this stage."
+    }
+   }
+  },
+  {
+   "id": "decline",
+   "band": 3,
+   "topic": {
+    "en": "Decline politely",
+    "ja": "ていねいに断る",
+    "ja_en": "Declining politely",
+    "ms": "Menolak dengan sopan"
+   },
+   "brief": {
+    "who": {
+     "en": "Ms Kaur, events manager at a business association that invited your company to speak at a seminar.",
+     "ja": "セミナーでの講演を依頼してくれた、ビジネス団体のイベント担当、Kaur さん。",
+     "ja_en": "Ms Kaur, events person at a business organisation who asked your company to give a talk at a seminar.",
+     "ms": "Ms Kaur, pengurus acara di persatuan perniagaan yang menjemput syarikat anda berucap di seminar."
+    },
+    "why": {
+     "en": "Your general manager cannot speak on 18 May. You want to offer a colleague instead, or a later event.",
+     "ja": "5月18日は社長が講演できません。代わりに同僚を出すか、後のイベントを提案したいです。",
+     "ja_en": "On 18 May the president can't give a talk. You want to propose a colleague instead, or a later event.",
+     "ms": "Pengurus besar anda tidak dapat berucap pada 18 Mei. Anda mahu menawarkan rakan sekerja sebagai ganti, atau acara lain kemudian."
+    },
+    "relationship": {
+     "en": "A friendly outside contact. You want to keep the relationship.",
+     "ja": "親しい社外の相手です。関係は大事にしたいです。",
+     "ja_en": "A friendly outside contact. You want to value the relationship.",
+     "ms": "Kenalan luar yang mesra. Anda mahu menjaga hubungan."
+    }
+   },
+   "subject": "Seminar on 18 May",
+   "body": "{{open}}\n{{purpose}}\n{{softener}} our general manager is in Tokyo that week, so he will not be able to speak on 18 May.\n{{request}}\n{{close}}\nBest regards,\nRyo Nakamura",
+   "gaps": [
+    {
+     "id": "open",
+     "part": "opening",
+     "options": [
+      {
+       "text": "Dear Ms Kaur,",
+       "register": "right",
+       "why": {
+        "en": "Polite and warm enough for an outside contact.",
+        "ja": "社外の相手に十分ていねいで、あたたかさもあります。",
+        "ja_en": "Polite enough and also warm for an outside contact.",
+        "ms": "Sopan dan cukup mesra untuk kenalan luar."
+       }
+      },
+      {
+       "text": "Hiya Kaur,",
+       "register": "casual",
+       "why": {
+        "en": "\"Hiya\" with no title is too casual for an outside organisation.",
+        "ja": "hiya と敬称なしは、社外の団体にはくだけすぎです。",
+        "ja_en": "Hiya and no title are too casual for an outside organisation.",
+        "ms": "\"Hiya\" tanpa gelaran terlalu santai untuk organisasi luar."
+       }
+      },
+      {
+       "text": "To the Honourable Events Manager,",
+       "register": "stiff",
+       "why": {
+        "en": "Using her job title instead of her name sounds distant and stiff.",
+        "ja": "名前ではなく役職で呼ぶと、よそよそしくかたく聞こえます。",
+        "ja_en": "Calling her by job title instead of name sounds distant and stiff.",
+        "ms": "Menggunakan jawatan dan bukan namanya kedengaran jauh dan kaku."
+       }
+      }
+     ]
+    },
+    {
+     "id": "purpose",
+     "part": "purpose",
+     "options": [
+      {
+       "text": "Thank you very much for inviting our company to speak at your seminar.",
+       "register": "right",
+       "why": {
+        "en": "Thank first: it softens the \"no\" that follows.",
+        "ja": "最初にお礼を言うと、そのあとの断りがやわらかくなります。",
+        "ja_en": "Saying thanks first softens the refusal that follows.",
+        "ms": "Berterima kasih dahulu melembutkan penolakan yang menyusul."
+       }
+      },
+      {
+       "text": "Tq for the invite!",
+       "register": "casual",
+       "why": {
+        "en": "Chat shorthand. Too light before saying no.",
+        "ja": "チャットの略語です。断る前の言葉としては軽すぎます。",
+        "ja_en": "A chat abbreviation. Too light as words before declining.",
+        "ms": "Singkatan sembang. Terlalu ringan sebelum menolak."
+       }
+      },
+      {
+       "text": "We acknowledge receipt of your letter of invitation dated 2 April.",
+       "register": "stiff",
+       "why": {
+        "en": "Sounds like an office filing a document, with no thanks.",
+        "ja": "お礼がなく、事務所が書類を受け付けたように聞こえます。",
+        "ja_en": "There are no thanks, and it sounds like an office receiving a document.",
+        "ms": "Kedengaran seperti pejabat merekodkan dokumen, tanpa ucapan terima kasih."
+       }
+      }
+     ]
+    },
+    {
+     "id": "softener",
+     "part": "softener",
+     "options": [
+      {
+       "text": "Unfortunately,",
+       "register": "right",
+       "why": {
+        "en": "One word signals the bad news gently.",
+        "ja": "一語で、よくない知らせをやさしく予告します。",
+        "ja_en": "One word gently signals bad news.",
+        "ms": "Satu perkataan memberi isyarat berita buruk dengan lembut."
+       }
+      },
+      {
+       "text": "Bad news ya,",
+       "register": "casual",
+       "why": {
+        "en": "Too casual and a bit abrupt for declining an invitation.",
+        "ja": "招待を断るには、くだけすぎで少しぶっきらぼうです。",
+        "ja_en": "Too casual and a little curt for declining an invitation.",
+        "ms": "Terlalu santai dan agak kasar untuk menolak jemputan."
+       }
+      },
+      {
+       "text": "It is with profound regret that we must inform you that",
+       "register": "stiff",
+       "why": {
+        "en": "Far too heavy for missing one seminar.",
+        "ja": "セミナーを一回欠席するだけには重すぎます。",
+        "ja_en": "Too heavy just for missing one seminar.",
+        "ms": "Terlalu berat untuk tidak dapat hadir satu seminar."
+       }
+      }
+     ]
+    },
+    {
+     "id": "request",
+     "part": "request",
+     "options": [
+      {
+       "text": "Would it be possible for our deputy manager, Ms Lim, to speak instead? We would also be happy to join a later event.",
+       "register": "right",
+       "why": {
+        "en": "Offers two alternatives, so the \"no\" becomes a \"yes, but\".",
+        "ja": "代わりの案を二つ出しているので、「無理です」が「こうならできます」になります。",
+        "ja_en": "Because two alternatives are offered, 'we can't' becomes 'we can if...'.",
+        "ms": "Menawarkan dua pilihan, jadi \"tidak\" menjadi \"ya, tetapi\"."
+       }
+      },
+      {
+       "text": "Can send Ms Lim instead or not?",
+       "register": "casual",
+       "why": {
+        "en": "Malaysian spoken style. Fine in a chat, too casual for this email.",
+        "ja": "マレーシアの話し言葉風です。チャットならいいですが、このメールにはくだけすぎです。",
+        "ja_en": "It's Malaysian spoken style. Fine in chat, but too casual for this email.",
+        "ms": "Gaya lisan Malaysia. Sesuai dalam sembang, terlalu santai untuk e-mel ini."
+       }
+      },
+      {
+       "text": "We hereby nominate Ms Lim as substitute speaker and await your formal acceptance thereof.",
+       "register": "stiff",
+       "why": {
+        "en": "Legal-style words (hereby, thereof) make a friendly offer sound cold.",
+        "ja": "法律風の言葉（hereby, thereof）で、親切な提案が冷たく聞こえます。",
+        "ja_en": "Legal-style words (hereby, thereof) make a kind offer sound cold.",
+        "ms": "Perkataan gaya undang-undang (hereby, thereof) menjadikan tawaran mesra kedengaran dingin."
+       }
+      }
+     ]
+    },
+    {
+     "id": "close",
+     "part": "closing",
+     "options": [
+      {
+       "text": "Thank you again for thinking of us, and I hope we can work together soon.",
+       "register": "right",
+       "why": {
+        "en": "Ends on the relationship, not on the refusal.",
+        "ja": "断りではなく、関係のことばで終わっています。",
+        "ja_en": "It ends with words about the relationship, not the refusal.",
+        "ms": "Berakhir dengan hubungan, bukan penolakan."
+       }
+      },
+      {
+       "text": "Sorry ah, next time!",
+       "register": "casual",
+       "why": {
+        "en": "Friendly, but too casual and vague for an outside organisation.",
+        "ja": "親しげですが、社外の団体にはくだけすぎで、あいまいです。",
+        "ja_en": "Friendly, but too casual and vague for an outside organisation.",
+        "ms": "Mesra, tetapi terlalu santai dan kabur untuk organisasi luar."
+       }
+      },
+      {
+       "text": "Assuring you of our highest consideration at all times.",
+       "register": "stiff",
+       "why": {
+        "en": "A diplomatic-letter formula. Too stiff for an email to someone you know.",
+        "ja": "外交文書の決まり文句です。知っている相手へのメールにはかたすぎます。",
+        "ja_en": "A set phrase from diplomatic documents. Too stiff for an email to someone you know.",
+        "ms": "Formula surat diplomatik. Terlalu kaku untuk e-mel kepada orang yang anda kenal."
+       }
+      }
+     ]
+    }
+   ],
+   "write": {
+    "part": "request",
+    "task": {
+     "en": "Write your own alternative: offer a colleague as speaker, or a later event.",
+     "ja": "代わりの案を自分で書きましょう。同僚を講演者として提案するか、後のイベントを提案します。",
+     "ja_en": "Write an alternative yourself. Propose a colleague as speaker, or a later event.",
+     "ms": "Tulis pilihan anda sendiri: tawarkan rakan sekerja sebagai penceramah, atau acara lain kemudian."
+    },
+    "models": {
+     "2": "Can our deputy manager, Ms Lim, speak instead? We can also join your next event.",
+     "3": "Would it be possible for our deputy manager, Ms Lim, to speak instead? If not, we would be happy to take part in a later event.",
+     "4": "If it would help, our deputy manager, Ms Lim, would be delighted to speak in his place. Alternatively, we would very much welcome the chance to contribute to a later event."
+    }
+   }
+  },
+  {
+   "id": "introduce",
+   "band": 3,
+   "topic": {
+    "en": "Introduce a colleague",
+    "ja": "同僚を紹介する",
+    "ja_en": "Introducing a colleague",
+    "ms": "Memperkenalkan rakan sekerja"
+   },
+   "brief": {
+    "who": {
+     "en": "Mr Ong, a customer you have known for years.",
+     "ja": "何年も付き合いのあるお客さま、Ong さん。",
+     "ja_en": "Mr Ong, a customer you've known for many years.",
+     "ms": "Mr Ong, pelanggan yang anda kenal bertahun-tahun."
+    },
+    "why": {
+     "en": "Introduce your colleague Nurul Huda, who will look after his account from 1 July when you move to the Tokyo office.",
+     "ja": "あなたが7月1日に東京オフィスへ異動するので、担当を引き継ぐ同僚の Nurul Huda さんを紹介します。",
+     "ja_en": "Because you transfer to the Tokyo office on 1 July, you introduce your colleague Nurul Huda, who will take over the account.",
+     "ms": "Perkenalkan rakan sekerja anda, Nurul Huda, yang akan menguruskan akaunnya mulai 1 Julai apabila anda berpindah ke pejabat Tokyo."
+    },
+    "relationship": {
+     "en": "Long-standing and warm.",
+     "ja": "長い付き合いで、あたたかい関係です。",
+     "ja_en": "A long, warm relationship.",
+     "ms": "Lama dan mesra."
+    }
+   },
+   "subject": "Introducing Nurul Huda, your new contact from 1 July",
+   "body": "{{open}}\n{{purpose}}\nNurul has been with us for five years and knows your orders well. {{softener}}\n{{request}}\n{{close}}\nWarm regards,\nTakeshi Ito",
+   "gaps": [
+    {
+     "id": "open",
+     "part": "opening",
+     "options": [
+      {
+       "text": "Hi Mr Ong,",
+       "register": "right",
+       "why": {
+        "en": "Warm and respectful for a long-standing customer.",
+        "ja": "長い付き合いのお客さまに、あたたかく敬意のある書き出しです。",
+        "ja_en": "A warm and respectful opening for a long-standing customer.",
+        "ms": "Mesra dan hormat untuk pelanggan lama."
+       }
+      },
+      {
+       "text": "Ong bro,",
+       "register": "casual",
+       "why": {
+        "en": "Too casual for a customer, even one you know well.",
+        "ja": "よく知っていても、お客さまにはくだけすぎです。",
+        "ja_en": "Even if you know them well, it's too casual for a customer.",
+        "ms": "Terlalu santai untuk pelanggan, walaupun anda kenal rapat."
+       }
+      },
+      {
+       "text": "Dear Valued Customer,",
+       "register": "stiff",
+       "why": {
+        "en": "Sounds like a mass mailing. It ignores years of relationship.",
+        "ja": "一斉送信のメールのようで、長年の関係を無視しています。",
+        "ja_en": "It's like a mass email and ignores the years of relationship.",
+        "ms": "Kedengaran seperti e-mel beramai-ramai. Ia mengabaikan hubungan bertahun-tahun."
+       }
+      }
+     ]
+    },
+    {
+     "id": "purpose",
+     "part": "purpose",
+     "options": [
+      {
+       "text": "I'd like to introduce my colleague, Nurul Huda, who will look after your account from 1 July.",
+       "register": "right",
+       "why": {
+        "en": "Says who, what and when in one clear sentence.",
+        "ja": "誰が、何を、いつからを一文ではっきり伝えています。",
+        "ja_en": "It clearly says who, what and from when in one sentence.",
+        "ms": "Menyatakan siapa, apa dan bila dalam satu ayat yang jelas."
+       }
+      },
+      {
+       "text": "This is Nurul, she takes over k.",
+       "register": "casual",
+       "why": {
+        "en": "Too casual, and it leaves out when and why.",
+        "ja": "くだけすぎで、いつからか、なぜかが抜けています。",
+        "ja_en": "Too casual, and missing from when and why.",
+        "ms": "Terlalu santai, dan tidak menyebut bila dan kenapa."
+       }
+      },
+      {
+       "text": "Please be informed that the undersigned shall be relieved of duties and replaced by Puan Nurul Huda with effect from 1 July.",
+       "register": "stiff",
+       "why": {
+        "en": "Sounds like an HR notice, not a personal introduction.",
+        "ja": "個人的な紹介ではなく、人事の通知のように聞こえます。",
+        "ja_en": "It sounds like an HR notice, not a personal introduction.",
+        "ms": "Kedengaran seperti notis sumber manusia, bukan perkenalan peribadi."
+       }
+      }
+     ]
+    },
+    {
+     "id": "softener",
+     "part": "softener",
+     "options": [
+      {
+       "text": "I'm sure you'll be in very good hands.",
+       "register": "right",
+       "why": {
+        "en": "Reassures the customer warmly.",
+        "ja": "お客さまをあたたかく安心させています。",
+        "ja_en": "It warmly reassures the customer.",
+        "ms": "Meyakinkan pelanggan dengan mesra."
+       }
+      },
+      {
+       "text": "Confirm she better than me lol.",
+       "register": "casual",
+       "why": {
+        "en": "Joking chat style; it does not reassure in a business email.",
+        "ja": "冗談まじりのチャット風で、ビジネスメールでは安心感を与えません。",
+        "ja_en": "It's joking chat style and doesn't give reassurance in a business email.",
+        "ms": "Gaya sembang bergurau; tidak meyakinkan dalam e-mel perniagaan."
+       }
+      },
+      {
+       "text": "We have every confidence that she shall discharge her duties to your utmost satisfaction.",
+       "register": "stiff",
+       "why": {
+        "en": "Stiff and impersonal for a warm, long relationship.",
+        "ja": "長くあたたかい関係には、かたくて他人行儀です。",
+        "ja_en": "Stiff and distant for a long, warm relationship.",
+        "ms": "Kaku dan tidak peribadi untuk hubungan lama yang mesra."
+       }
+      }
+     ]
+    },
+    {
+     "id": "request",
+     "part": "request",
+     "options": [
+      {
+       "text": "Would you be free for a short call next week so I can introduce you both?",
+       "register": "right",
+       "why": {
+        "en": "A specific, easy next step.",
+        "ja": "具体的で、応じやすい次の一歩です。",
+        "ja_en": "A specific next step that's easy to respond to.",
+        "ms": "Langkah seterusnya yang khusus dan mudah."
+       }
+      },
+      {
+       "text": "Can call next week?",
+       "register": "casual",
+       "why": {
+        "en": "Too short and casual; it is not clear who calls whom.",
+        "ja": "短すぎてくだけすぎです。誰が誰に電話するのかも分かりません。",
+        "ja_en": "Too short and casual. It's also unclear who calls whom.",
+        "ms": "Terlalu pendek dan santai; tidak jelas siapa yang menelefon siapa."
+       }
+      },
+      {
+       "text": "Kindly indicate a convenient date for an introductory teleconference.",
+       "register": "stiff",
+       "why": {
+        "en": "\"Kindly\" is common in Malaysian offices, but with \"teleconference\" and no warmth it reads like a form letter.",
+        "ja": "kindly はマレーシアの職場でよく使われますが、teleconference と組み、あたたかさもないので定型文のように読めます。",
+        "ja_en": "Kindly is often used in Malaysian workplaces, but combined with teleconference and no warmth, it reads like a form letter.",
+        "ms": "\"Kindly\" biasa di pejabat Malaysia, tetapi dengan \"teleconference\" dan tanpa kemesraan, ia seperti surat borang."
+       }
+      }
+     ]
+    },
+    {
+     "id": "close",
+     "part": "closing",
+     "options": [
+      {
+       "text": "It has been a real pleasure working with you. Thank you for everything.",
+       "register": "right",
+       "why": {
+        "en": "A warm goodbye that fits years of working together.",
+        "ja": "長年いっしょに働いた相手にふさわしい、あたたかい別れのことばです。",
+        "ja_en": "Warm parting words suitable for someone you've worked with for years.",
+        "ms": "Ucapan selamat tinggal yang mesra, sesuai untuk bertahun-tahun bekerja bersama."
+       }
+      },
+      {
+       "text": "Bye bye!",
+       "register": "casual",
+       "why": {
+        "en": "Too casual and too short for a farewell to a customer.",
+        "ja": "お客さまへの別れのことばとしては、くだけすぎで短すぎます。",
+        "ja_en": "Too casual and too short as parting words to a customer.",
+        "ms": "Terlalu santai dan pendek untuk ucapan perpisahan kepada pelanggan."
+       }
+      },
+      {
+       "text": "We thank you for your continued patronage.",
+       "register": "stiff",
+       "why": {
+        "en": "A stock phrase for any customer. It misses the personal goodbye.",
+        "ja": "どのお客さまにも使う決まり文句で、個人的な別れが伝わりません。",
+        "ja_en": "A set phrase used for any customer, so a personal farewell doesn't come across.",
+        "ms": "Frasa lazim untuk mana-mana pelanggan. Ia tidak menyampaikan ucapan peribadi."
+       }
+      }
+     ]
+    }
+   ],
+   "write": {
+    "part": "purpose",
+    "task": {
+     "en": "Write the introduction yourself: who Nurul is, and when she takes over.",
+     "ja": "紹介の部分を自分で書きましょう。Nurul さんがどんな人か、いつから担当するかを伝えます。",
+     "ja_en": "Write the introduction part yourself. Say what kind of person Nurul is and when she takes over.",
+     "ms": "Tulis perkenalan sendiri: siapa Nurul, dan bila dia mengambil alih."
+    },
+    "models": {
+     "2": "This is my colleague, Nurul Huda. From 1 July, she will look after your account.",
+     "3": "I'd like to introduce my colleague, Nurul Huda, who will look after your account from 1 July, when I move to our Tokyo office.",
+     "4": "I'm delighted to introduce my colleague, Nurul Huda, who will be taking over your account from 1 July, when I move to our Tokyo office. She has worked closely with me on your orders, so the handover should be seamless."
+    }
+   }
+  },
+  {
+   "id": "apologise",
+   "band": 4,
+   "topic": {
+    "en": "Apologise for a delay",
+    "ja": "遅れをおわびする",
+    "ja_en": "Apologising for a delay",
+    "ms": "Memohon maaf atas kelewatan"
+   },
+   "brief": {
+    "who": {
+     "en": "Mr Hashimoto, purchasing director at an important Japanese client.",
+     "ja": "重要な日本の取引先の購買担当役員、橋本さん。",
+     "ja_en": "Mr Hashimoto, purchasing executive at an important Japanese client.",
+     "ms": "Mr Hashimoto, pengarah pembelian di syarikat pelanggan Jepun yang penting."
+    },
+    "why": {
+     "en": "The 500 control units due on 10 June will arrive on 17 June: a component supplier had a fire. You can deliver 200 units on 12 June and the rest on 17 June.",
+     "ja": "6月10日納品予定の制御ユニット500台が、部品メーカーの火災で6月17日になります。6月12日に200台、残りを17日に納品できます。",
+     "ja_en": "The 500 control units due 10 June become 17 June due to a fire at a parts maker. You can deliver 200 on 12 June and the rest on the 17th.",
+     "ms": "500 unit kawalan yang sepatutnya tiba pada 10 Jun akan tiba pada 17 Jun: pembekal komponen mengalami kebakaran. Anda boleh hantar 200 unit pada 12 Jun dan bakinya pada 17 Jun."
+    },
+    "relationship": {
+     "en": "A senior, important client: formal, but human. Apologise once, clearly.",
+     "ja": "目上の重要なお客さまです。改まっていても、人間味をもって。おわびは一度、はっきりと。",
+     "ja_en": "A senior, important customer. Formal but with a human touch. Apologise once, clearly.",
+     "ms": "Pelanggan kanan yang penting: formal, tetapi berperikemanusiaan. Mohon maaf sekali, dengan jelas."
+    }
+   },
+   "subject": "Order 4471: revised delivery dates",
+   "body": "{{open}}\n{{purpose}}\nA fire at one of our component suppliers has stopped production of a key part for five days. {{softener}}\nTo reduce the impact, we can deliver 200 units on 12 June and the remaining 300 on 17 June. {{request}}\n{{close}}\nYours sincerely,\nFarah Aziz\nCustomer Service Manager",
+   "gaps": [
+    {
+     "id": "open",
+     "part": "opening",
+     "options": [
+      {
+       "text": "Dear Mr Hashimoto,",
+       "register": "right",
+       "why": {
+        "en": "Formal and correct for a senior client.",
+        "ja": "目上のお客さまに、改まっていて正しい書き出しです。",
+        "ja_en": "A formal and correct opening for a senior customer.",
+        "ms": "Formal dan betul untuk pelanggan kanan."
+       }
+      },
+      {
+       "text": "Hi Hashimoto-san!",
+       "register": "casual",
+       "why": {
+        "en": "Friendly, but \"Hi\" and \"!\" are too light for bad news to a director.",
+        "ja": "親しげですが、役員への悪い知らせには Hi と！は軽すぎます。",
+        "ja_en": "Friendly, but Hi and '!' are too light for bad news to an executive.",
+        "ms": "Mesra, tetapi \"Hi\" dan tanda seru terlalu ringan untuk berita buruk kepada pengarah."
+       }
+      },
+      {
+       "text": "Most Honourable Mr Hashimoto,",
+       "register": "stiff",
+       "why": {
+        "en": "Over the top; it sounds like a ceremony, not a business email.",
+        "ja": "大げさで、ビジネスメールではなく儀式のように聞こえます。",
+        "ja_en": "Exaggerated; it sounds like a ceremony rather than a business email.",
+        "ms": "Berlebihan; kedengaran seperti majlis rasmi, bukan e-mel perniagaan."
+       }
+      }
+     ]
+    },
+    {
+     "id": "purpose",
+     "part": "purpose",
+     "options": [
+      {
+       "text": "I am writing to let you know that your order of 500 control units will be delayed by one week, and I sincerely apologise.",
+       "register": "right",
+       "why": {
+        "en": "The problem, the size of the delay and one clear apology, all in the first lines.",
+        "ja": "問題、遅れの長さ、はっきりしたおわび一つが、すべて最初の行にあります。",
+        "ja_en": "The problem, the length of the delay, and one clear apology are all in the first lines.",
+        "ms": "Masalah, tempoh kelewatan dan satu permohonan maaf yang jelas, semuanya dalam baris pertama."
+       }
+      },
+      {
+       "text": "Sorry, your stuff will be late one week.",
+       "register": "casual",
+       "why": {
+        "en": "\"Your stuff\" is far too casual for an important order.",
+        "ja": "your stuff は重要な注文にはくだけすぎです。",
+        "ja_en": "Your stuff is too casual for an important order.",
+        "ms": "\"Your stuff\" terlalu santai untuk pesanan penting."
+       }
+      },
+      {
+       "text": "It is with the deepest regret and profoundest shame that we must humbly report a delay.",
+       "register": "stiff",
+       "why": {
+        "en": "Over-apologising hides the facts: how long, how many, what now.",
+        "ja": "おわびしすぎて、事実（どれくらい、何台、これからどうするか）が見えなくなっています。",
+        "ja_en": "Apologising too much hides the facts (how long, how many units, what next).",
+        "ms": "Terlalu banyak memohon maaf menyembunyikan fakta: berapa lama, berapa banyak, apa seterusnya."
+       }
+      }
+     ]
+    },
+    {
+     "id": "softener",
+     "part": "softener",
+     "options": [
+      {
+       "text": "We fully understand the difficulty this may cause your production team.",
+       "register": "right",
+       "why": {
+        "en": "Shows you understand the impact on them, without excuses.",
+        "ja": "言い訳をせず、相手への影響を理解していることを示しています。",
+        "ja_en": "Without making excuses, it shows you understand the effect on them.",
+        "ms": "Menunjukkan anda faham kesannya kepada mereka, tanpa alasan."
+       }
+      },
+      {
+       "text": "Hope it's ok la.",
+       "register": "casual",
+       "why": {
+        "en": "Makes light of a real problem for the client.",
+        "ja": "お客さまにとって本当の問題を軽く扱っています。",
+        "ja_en": "It treats lightly a problem that's real for the customer.",
+        "ms": "Memandang ringan masalah sebenar bagi pelanggan."
+       }
+      },
+      {
+       "text": "We are aware that no words can adequately express the magnitude of our failure.",
+       "register": "stiff",
+       "why": {
+        "en": "Dramatic and heavy. A senior reader wants facts and a plan.",
+        "ja": "大げさで重いです。目上の読み手がほしいのは事実と対策です。",
+        "ja_en": "Exaggerated and heavy. What a senior reader wants is facts and countermeasures.",
+        "ms": "Dramatik dan berat. Pembaca kanan mahu fakta dan pelan."
+       }
+      }
+     ]
+    },
+    {
+     "id": "request",
+     "part": "request",
+     "options": [
+      {
+       "text": "Could you let us know by Friday whether this partial delivery would work for you?",
+       "register": "right",
+       "why": {
+        "en": "A clear question with a date, so the client can decide.",
+        "ja": "日付のあるはっきりした質問なので、お客さまが判断できます。",
+        "ja_en": "A clear question with a date, so the customer can decide.",
+        "ms": "Soalan yang jelas dengan tarikh, supaya pelanggan boleh membuat keputusan."
+       }
+      },
+      {
+       "text": "Ok or not, tell me by Fri.",
+       "register": "casual",
+       "why": {
+        "en": "Blunt and casual: it sounds like an order to the client.",
+        "ja": "ぶっきらぼうでくだけていて、お客さまへの命令のように聞こえます。",
+        "ja_en": "Curt and casual, it sounds like an order to the customer.",
+        "ms": "Kasar dan santai: kedengaran seperti arahan kepada pelanggan."
+       }
+      },
+      {
+       "text": "We would humbly beg you to grant us the favour of your decision at your earliest possible convenience.",
+       "register": "stiff",
+       "why": {
+        "en": "Begging and \"at your earliest convenience\" make it weak and vague: no date.",
+        "ja": "懇願する言い方と at your earliest convenience で、弱くあいまいになり、日付もありません。",
+        "ja_en": "The begging wording and at your earliest convenience make it weak and vague, with no date either.",
+        "ms": "Merayu dan \"at your earliest convenience\" menjadikannya lemah dan kabur: tiada tarikh."
+       }
+      }
+     ]
+    },
+    {
+     "id": "close",
+     "part": "closing",
+     "options": [
+      {
+       "text": "Once again, please accept our apologies. I will update you as soon as the part is back in production.",
+       "register": "right",
+       "why": {
+        "en": "A final apology plus a promise of follow-up: it builds trust.",
+        "ja": "最後のおわびと、続報の約束で、信頼につながります。",
+        "ja_en": "A final apology and a promise of updates lead to trust.",
+        "ms": "Permohonan maaf terakhir dan janji untuk memberi maklumat lanjut: membina kepercayaan."
+       }
+      },
+      {
+       "text": "Sorry again!",
+       "register": "casual",
+       "why": {
+        "en": "Too light for a director, and it gives no next step.",
+        "ja": "役員には軽すぎ、次の動きも示していません。",
+        "ja_en": "Too light for an executive, and it doesn't show the next action.",
+        "ms": "Terlalu ringan untuk pengarah, dan tiada langkah seterusnya."
+       }
+      },
+      {
+       "text": "We once again tender our most profound apologies and remain at your entire disposal.",
+       "register": "stiff",
+       "why": {
+        "en": "Old-fashioned and heavy; a third big apology weakens the message.",
+        "ja": "古めかしく重いです。3回目の大きなおわびで、かえって伝わりにくくなります。",
+        "ja_en": "Old-fashioned and heavy. A third big apology makes it harder to get across.",
+        "ms": "Lapuk dan berat; permohonan maaf besar kali ketiga melemahkan mesej."
+       }
+      }
+     ]
+    }
+   ],
+   "write": {
+    "part": "purpose",
+    "task": {
+     "en": "Write the opening lines yourself: the problem, the new date, and one clear apology.",
+     "ja": "最初の数行を自分で書きましょう。問題、新しい日付、はっきりしたおわびを一度。",
+     "ja_en": "Write the first few lines yourself. The problem, the new date, and one clear apology.",
+     "ms": "Tulis baris pembukaan sendiri: masalahnya, tarikh baharu, dan satu permohonan maaf yang jelas."
+    },
+    "models": {
+     "2": "I am sorry, but your order of 500 control units will be late. They will arrive on 17 June, not 10 June.",
+     "3": "I am writing to let you know that your order of 500 control units will be delayed by one week, to 17 June. I sincerely apologise for this.",
+     "4": "I am very sorry to inform you that, owing to a fire at one of our component suppliers, delivery of your 500 control units will be delayed from 10 June to 17 June. Please accept my sincere apologies."
+    }
+   }
+  },
+  {
+   "id": "complaint",
+   "band": 4,
+   "topic": {
+    "en": "Reply to a complaint",
+    "ja": "苦情に返信する",
+    "ja_en": "Replying to a complaint",
+    "ms": "Membalas aduan"
+   },
+   "brief": {
+    "who": {
+     "en": "Ms Chandran, operations manager at a hotel group that buys your cleaning products. She complained that 12 cartons in the last delivery were damaged.",
+     "ja": "あなたの会社の清掃用品を買っているホテルグループの運営責任者、Chandran さん。前回の納品で12箱が破損していたと苦情がありました。",
+     "ja_en": "Ms Chandran, operations manager at a hotel group that buys your company's cleaning products. She complained that 12 boxes were damaged in the last delivery.",
+     "ms": "Ms Chandran, pengurus operasi di kumpulan hotel yang membeli produk pembersihan anda. Dia mengadu 12 karton dalam penghantaran terakhir rosak."
+    },
+    "why": {
+     "en": "You checked: the damage happened in transit. You will replace the cartons free on Thursday and use stronger packaging from next month.",
+     "ja": "確認したところ、破損は輸送中に起きていました。木曜日に無料で交換し、来月から丈夫な梱包に変えます。",
+     "ja_en": "On checking, the damage happened during transport. You'll replace them free on Thursday and change to sturdier packing from next month.",
+     "ms": "Anda sudah menyemak: kerosakan berlaku semasa penghantaran. Anda akan menggantikan karton itu secara percuma pada hari Khamis dan menggunakan pembungkusan yang lebih kukuh mulai bulan depan."
+    },
+    "relationship": {
+     "en": "An important customer, and she is upset. Calm, warm and specific.",
+     "ja": "重要なお客さまで、怒っています。落ち着いて、あたたかく、具体的に。",
+     "ja_en": "An important customer, and she is angry. Calmly, warmly, specifically.",
+     "ms": "Pelanggan penting, dan dia kecewa. Tenang, mesra dan khusus."
+    }
+   },
+   "subject": "Your delivery of 2 June: replacement cartons",
+   "body": "{{open}}\n{{purpose}}\nWe have checked the shipment, and the cartons were damaged in transit. {{softener}}\nWe will replace all 12 cartons free of charge on Thursday, and from next month we will use stronger packaging. {{request}}\n{{close}}\nYours sincerely,\nDaniel Tan\nKey Accounts Manager",
+   "gaps": [
+    {
+     "id": "open",
+     "part": "opening",
+     "options": [
+      {
+       "text": "Dear Ms Chandran,",
+       "register": "right",
+       "why": {
+        "en": "Polite and personal: she knows a real person is answering.",
+        "ja": "ていねいで個人的です。本当の人が返事をしていると伝わります。",
+        "ja_en": "Polite and personal. It conveys that a real person is replying.",
+        "ms": "Sopan dan peribadi: dia tahu orang sebenar yang menjawab."
+       }
+      },
+      {
+       "text": "Hi there!",
+       "register": "casual",
+       "why": {
+        "en": "Too cheerful for someone who is upset, and it has no name.",
+        "ja": "怒っている相手には明るすぎて、名前もありません。",
+        "ja_en": "Too cheerful for an angry person, and there's no name either.",
+        "ms": "Terlalu ceria untuk orang yang kecewa, dan tiada nama."
+       }
+      },
+      {
+       "text": "Dear Complainant,",
+       "register": "stiff",
+       "why": {
+        "en": "Cold and bureaucratic: it treats her as a case number.",
+        "ja": "冷たく役所的で、相手を事件番号のように扱っています。",
+        "ja_en": "Cold and bureaucratic, it treats the other person like a case number.",
+        "ms": "Dingin dan birokratik: melayannya seperti nombor kes."
+       }
+      }
+     ]
+    },
+    {
+     "id": "purpose",
+     "part": "purpose",
+     "options": [
+      {
+       "text": "Thank you for letting us know about the damaged cartons, and I am very sorry for the trouble this has caused.",
+       "register": "right",
+       "why": {
+        "en": "Thanks her for telling you and apologises once, clearly.",
+        "ja": "知らせてくれたことに感謝し、はっきり一度おわびしています。",
+        "ja_en": "It thanks her for letting you know and apologises once clearly.",
+        "ms": "Berterima kasih kerana memaklumkan dan memohon maaf sekali dengan jelas."
+       }
+      },
+      {
+       "text": "Oops, sorry about the boxes!",
+       "register": "casual",
+       "why": {
+        "en": "\"Oops\" makes the problem sound small and funny.",
+        "ja": "oops を使うと、問題が小さくおかしなことのように聞こえます。",
+        "ja_en": "Using oops makes the problem sound small and funny.",
+        "ms": "\"Oops\" menjadikan masalah itu kedengaran kecil dan lucu."
+       }
+      },
+      {
+       "text": "We acknowledge receipt of your complaint, reference no. 2026/114, which has been duly noted.",
+       "register": "stiff",
+       "why": {
+        "en": "Reads like a form letter: no thanks, no apology, no person.",
+        "ja": "定型文のようで、お礼もおわびも、人の気配もありません。",
+        "ja_en": "Like a form letter: no thanks, no apology, no sign of a person.",
+        "ms": "Seperti surat borang: tiada terima kasih, tiada maaf, tiada sentuhan peribadi."
+       }
+      }
+     ]
+    },
+    {
+     "id": "softener",
+     "part": "softener",
+     "options": [
+      {
+       "text": "I understand how frustrating this must be, especially during your busy season.",
+       "register": "right",
+       "why": {
+        "en": "Shows empathy with her real situation before the solution.",
+        "ja": "解決策の前に、相手の実際の状況に共感を示しています。",
+        "ja_en": "Before the solution, it shows empathy for the other person's actual situation.",
+        "ms": "Menunjukkan empati terhadap keadaan sebenarnya sebelum memberi penyelesaian."
+       }
+      },
+      {
+       "text": "Chill, it happens.",
+       "register": "casual",
+       "why": {
+        "en": "Dismissive. It tells an upset customer her feelings do not matter.",
+        "ja": "相手を軽くあしらっています。怒っているお客さまに、気持ちはどうでもいいと言っているようです。",
+        "ja_en": "It brushes the person off. It's like telling an angry customer their feelings don't matter.",
+        "ms": "Memperkecilkan. Ia memberitahu pelanggan yang kecewa bahawa perasaannya tidak penting."
+       }
+      },
+      {
+       "text": "We regret any inconvenience that may or may not have been caused.",
+       "register": "stiff",
+       "why": {
+        "en": "Stiff and defensive: \"may or may not\" sounds as if you doubt her.",
+        "ja": "かたくて防御的です。may or may not で相手を疑っているように聞こえます。",
+        "ja_en": "Stiff and defensive. May or may not sounds like you doubt the other person.",
+        "ms": "Kaku dan defensif: \"may or may not\" kedengaran seolah-olah anda meraguinya."
+       }
+      }
+     ]
+    },
+    {
+     "id": "request",
+     "part": "request",
+     "options": [
+      {
+       "text": "Could you let me know if Thursday morning suits your team for the delivery?",
+       "register": "right",
+       "why": {
+        "en": "Checks her convenience: she stays in control.",
+        "ja": "相手の都合を確認しているので、相手が主導権を持てます。",
+        "ja_en": "Because it checks the other person's convenience, she keeps control.",
+        "ms": "Menyemak kesesuaiannya: dia tetap mengawal keadaan."
+       }
+      },
+      {
+       "text": "Thursday ok right?",
+       "register": "casual",
+       "why": {
+        "en": "Assumes the answer and sounds careless.",
+        "ja": "答えを決めつけていて、いいかげんに聞こえます。",
+        "ja_en": "It assumes the answer and sounds careless.",
+        "ms": "Mengandaikan jawapan dan kedengaran cuai."
+       }
+      },
+      {
+       "text": "Kindly confirm receiving hours forthwith.",
+       "register": "stiff",
+       "why": {
+        "en": "An order to an upset customer. \"Forthwith\" is legal language.",
+        "ja": "怒っているお客さまへの命令です。forthwith は法律の言葉です。",
+        "ja_en": "An order to an angry customer. Forthwith is legal language.",
+        "ms": "Arahan kepada pelanggan yang kecewa. \"Forthwith\" bahasa undang-undang."
+       }
+      }
+     ]
+    },
+    {
+     "id": "close",
+     "part": "closing",
+     "options": [
+      {
+       "text": "Thank you for your patience. Please call me directly if there is anything else.",
+       "register": "right",
+       "why": {
+        "en": "Thanks her and gives a direct line: a person she can reach.",
+        "ja": "お礼を言い、直接連絡できる窓口を示しています。",
+        "ja_en": "It thanks her and shows a contact point she can reach directly.",
+        "ms": "Berterima kasih dan memberi talian terus: orang yang boleh dihubungi."
+       }
+      },
+      {
+       "text": "Cheers!",
+       "register": "casual",
+       "why": {
+        "en": "Too light after a complaint.",
+        "ja": "苦情への返信には軽すぎます。",
+        "ja_en": "Too light for a reply to a complaint.",
+        "ms": "Terlalu ringan selepas aduan."
+       }
+      },
+      {
+       "text": "Assuring you of our best attention at all times, we remain, yours faithfully.",
+       "register": "stiff",
+       "why": {
+        "en": "Old letter formula. (In British usage, \"Yours faithfully\" is for letters to an unnamed reader.)",
+        "ja": "古い手紙の決まり文句です。（イギリス式では Yours faithfully は名前の分からない相手への手紙に使います。）",
+        "ja_en": "An old letter set phrase. (In British style, Yours faithfully is for letters to someone whose name you don't know.)",
+        "ms": "Formula surat lama. (Dalam penggunaan British, \"Yours faithfully\" untuk surat kepada pembaca yang tidak dinamakan.)"
+       }
+      }
+     ]
+    }
+   ],
+   "write": {
+    "part": "softener",
+    "task": {
+     "en": "Write the part that shows you understand how she feels (one or two sentences).",
+     "ja": "相手の気持ちを理解していることを示す部分を書きましょう（1〜2文）。",
+     "ja_en": "Write the part showing you understand the other person's feelings (1-2 sentences).",
+     "ms": "Tulis bahagian yang menunjukkan anda faham perasaannya (satu atau dua ayat)."
+    },
+    "models": {
+     "2": "I understand this is a big problem for you. I am very sorry.",
+     "3": "I understand how frustrating this must be, especially when your hotels are busy. We take it very seriously.",
+     "4": "I completely understand how frustrating this must be, particularly during your busy season, and I appreciate you raising it with us so promptly. Please rest assured we are treating it as a priority."
+    }
+   }
+  }
+ ]
+}

@@ -236,6 +236,46 @@ The build links them up and the student picks one in Settings ("I'm learning"). 
 - **Every Malay episode is tagged** (75 of 75, Sam's decision of 14 Nov 2026; 15 carry a `plannedChapter`, the rest `null`). The ledger is Kata-Kata `content/ledger/malay-ledger.csv`; this repo reads Sam's copy, `docs/katakata-malay-ledger.csv`.
 - The Kata-Kata importer's handling of slash alternatives («pintu masuk / pintu keluar») and its suggested starting band (band 1 after Stage 1 and after Stage 2, band 2 left to the adaptive rule) are Kata-Kata step 6b work; Hanashishou's app behaviour is unchanged.
 
+## Focus packs (`content/focus/`)
+
+Focus packs (集中練習) are short, targeted practice outside the scenes, for English learners only (SPEC 8.2). One JSON
+file per pack; the file name is the pack `id`. `npm run content` checks them and writes `public/content/focus/`.
+
+- **Bands:** every item, email and card has a `band` of 2, 3 or 4 (Developing ≈ B1, Confident ≈ B2, Advanced ≈ C1).
+  The pack's band chips and per-band counts come from these. Aim for about 10 grammar items per band.
+- **Explanations are inline**, as `{ "en": "...", "ja": "...", "ja_en": "...", "ms": "..." }`: the English, the
+  Japanese and Malay drafts, and a literal back-translation of the Japanese (`ja_en`, for reviewers; the build removes
+  it). `npm run lang:review` lists them all under "Focus packs". The English the learner practises (prompts, options,
+  emails, questions, phrases, model answers) is English only.
+- **Work contexts** are set in Malaysia with Japanese and Malaysian companies. The company names are invented:
+  Aozora Electronics, Tsubame Components, Kenari Foods, Seri Mas Logistics, Hoshizora Trading, Mutiara Digital,
+  Midori Engineering. Keep grammar rules to mainstream modern usage, as in standard learner grammars.
+
+**Grammar** (`kind: "grammar"`): `topics` (key → label) and `items`. Each item has `id`, `band`, `topic`, `context`
+(one line: the work situation) and `rule` (the short rule note), plus one of:
+
+| `type` | Fields | Notes |
+|---|---|---|
+| `choose` | `prompt` with one `___`, `options` (3 or 4) | **The first option is right**; the screen shuffles them. Every option has a one-line `why`. The build fails if the right option is the longest (or the shortest) in more than 40% of a pack's choose items. |
+| `fix` | `sentence` with one `[wrong part]`, `options` (3 or 4), `corrected` | The learner taps the wrong part, then picks the correction. The first option is right; an empty `text` means "delete it". The build checks that the first option turns `sentence` into `corrected`. |
+| `build` | `target`, `distractors`, `direction` (`front`/`back`), optional `hint` | Played with the Sentence Builder minigame. |
+
+**Finish the email** (`kind: "email"`): `emails`, each with `topic`, `brief` (`who`, `why`, `relationship`), `subject`,
+`body` (lines separated by `\n`, gaps written `{{id}}`), 3 to 5 `gaps` and `write`. A gap has a `part` (`opening`,
+`purpose`, `request`, `softener` or `closing`) and exactly three options with `register` `right`, `casual` and `stiff`,
+each with a `why`. `write` names the `part` the learner types, a `task`, and `models` at bands 2, 3 and 4. The
+self-check list shared by all emails is `content/focus/self-check.json`. What the learner types is saved on the
+device only (it goes into a backup file only if the learner makes one).
+
+**Free talk** (`kind: "talk"`): `cards`, each with `topic`, three `questions`, a `framework` (a key in
+`content/shared/frameworks.json`), 4 to 6 `phrases` and `models` at bands 2, 3 and 4. Buy-time phrases come from
+`content/buytime/en.json`. A framework used only by talk cards shows in the Framework Library with links to the cards.
+
+**What feeds the level:** a grammar item or an email (gap choices, right register first time) counts as minigame
+accuracy; a talk card counts as a speak-aloud self-rating (first attempt only). Only work at or above the learner's band
+counts, and work above it that goes well counts double (a stretch). Grammar items and emails that were not perfect go
+to Redo my mistakes.
+
 ## Support languages (Japanese, Malay)
 
 Never put support-language text in English `.ink` files. Support-language text lives only in `lang/` files
