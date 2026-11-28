@@ -48,11 +48,19 @@ describe('scoring and steps', () => {
   });
 });
 
-describe('the three lessons', () => {
+describe('the lessons (three Focus, four Business)', () => {
   it('pass the checker', () => {
     const res = checkAllLessons(CONTENT, ['ja', 'ms']);
     expect(res.errors).toEqual([]);
-    expect(res.lessons).toHaveLength(3);
+    expect(res.lessons).toHaveLength(7);
+  });
+  it('the Business lessons are grouped, have no pack, and come after the Focus lessons', () => {
+    const res = checkAllLessons(CONTENT, ['ja', 'ms']);
+    const biz = res.lessons.filter((l) => l.group === 'business').sort((a, b) => a.order - b.order);
+    expect(biz.map((l) => l.id)).toEqual(['biz-meetings', 'biz-calls', 'biz-numbers', 'biz-negotiating']);
+    expect(biz.every((l) => !l.pack)).toBe(true);
+    const lastFocus = Math.max(...res.lessons.filter((l) => !l.group).map((l) => l.order));
+    expect(biz.every((l) => l.order > lastFocus)).toBe(true);
   });
   for (const f of files) {
     it(`${f}: ≥ ${MIN_ITEMS} items, every format, ≥ 25% wrong, 25 to 30 minutes, full translations`, () => {
@@ -78,6 +86,11 @@ describe('the three lessons', () => {
 describe('the checker fails broken lessons', () => {
   const base = read('softening-lesson.json');
   const errs = (l: Lesson) => checkLesson(l).errors.join('\n');
+  it('an unknown group', () => {
+    const l = structuredClone(base) as Lesson;
+    (l as unknown as { group: string }).group = 'travel';
+    expect(errs(l)).toMatch(/unknown group "travel"/);
+  });
 
   it('a wrong option with no error type or no note', () => {
     const l = clone(base);

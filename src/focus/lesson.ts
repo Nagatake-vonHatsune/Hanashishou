@@ -3,7 +3,7 @@
 // checker), so the build script and the unit tests use exactly the same code as the app.
 
 import {
-  ERROR_TYPES, FOCUS_BANDS, LESSON_FORMATS, MEANING_MAX_WORDS, STAGE_IDS, VERDICTS,
+  ERROR_TYPES, FOCUS_BANDS, LESSON_FORMATS, LESSON_GROUPS, MEANING_MAX_WORDS, STAGE_IDS, VERDICTS,
   type ErrorType, type FocusBand, type Lesson, type LessonFormat, type LessonItem, type LessonStep, type StageId, type Text3, type VerdictFields,
 } from './types';
 
@@ -200,6 +200,7 @@ export function checkLesson(lesson: Lesson, opts: CheckOpts = {}): { errors: str
 
   if (!lesson.id || !/^[a-z0-9-]+$/.test(lesson.id)) err(L, 'needs an id of lower-case letters, digits and hyphens');
   if (!lesson.icon) err(L, 'needs an icon');
+  if (lesson.group !== undefined && !(LESSON_GROUPS as readonly string[]).includes(lesson.group)) err(L, `unknown group "${String(lesson.group)}" (use ${LESSON_GROUPS.join(', ')}, or leave it out for a Focus lesson)`);
   text(L, lesson.title, 'title');
   text(L, lesson.summary, 'summary');
   text(L, lesson.goal, 'goal');

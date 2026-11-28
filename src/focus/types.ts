@@ -238,9 +238,14 @@ export interface LessonStage {
   steps: LessonStep[];
 }
 
+/** Where a lesson is listed: with the Focus lessons (no group) or under the "Business" heading. */
+export const LESSON_GROUPS = ['business'] as const;
+export type LessonGroup = (typeof LESSON_GROUPS)[number];
+
 export interface Lesson {
   id: string;
   pack?: string; // the Focus pack it deepens
+  group?: LessonGroup; // listed under its own heading after the Focus lessons
   icon: string;
   order: number;
   title: Text3;
@@ -253,6 +258,7 @@ export interface Lesson {
 export interface LessonMeta {
   id: string;
   pack?: string;
+  group?: LessonGroup;
   icon: string;
   order: number;
   title: Text3;

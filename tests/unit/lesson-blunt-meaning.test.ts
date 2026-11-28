@@ -33,8 +33,9 @@ describe('the "blunt" verdict', () => {
     expect(ERROR_TYPES as readonly string[]).not.toContain('too_direct');
   });
 
-  it('the seven former too_direct options are now blunt, each with a note and a softer fix', () => {
-    const all = allLessons().flatMap((l) => items(l).flatMap((it) => it.options));
+  it('the seven former too_direct options (Focus lessons) are now blunt, each with a note and a softer fix', () => {
+    const focus = allLessons().filter((l) => !l.group);
+    const all = focus.flatMap((l) => items(l).flatMap((it) => it.options));
     const b = all.filter((o) => o.verdict === 'blunt');
     expect(b).toHaveLength(7);
     for (const o of b) {
@@ -43,8 +44,16 @@ describe('the "blunt" verdict', () => {
       expect(o.fix?.trim()).toBeTruthy();
     }
     expect(all.some((o) => (o.error as string) === 'too_direct')).toBe(false);
-    const stats = allLessons().map(lessonStats);
+    const stats = focus.map(lessonStats);
     expect(stats.reduce((n, s) => n + s.blunt, 0)).toBe(7);
+  });
+
+  it('the Business lessons use blunt where register is the point, each with a note and a softer fix', () => {
+    for (const l of allLessons().filter((x) => x.group === 'business')) {
+      const b = items(l).flatMap((it) => it.options).filter((o) => o.verdict === 'blunt');
+      expect(b.length, l.id).toBeGreaterThan(0);
+      for (const o of b) expect(o.note?.en && o.note.ja && o.note.ms && o.fix?.trim(), `${l.id}: ${o.text}`).toBeTruthy();
+    }
   });
 
   it('scores as not right in a choice item: picking it costs the same as picking a wrong one', () => {
@@ -79,10 +88,10 @@ describe('the "blunt" verdict', () => {
     expect(errs(l)).toMatch(/now the verdict "blunt"/);
   });
 
-  it('a blunt option can be the one slip or the one spotted sentence, and all three lessons pass', () => {
+  it('a blunt option can be the one slip or the one spotted sentence, and every lesson passes', () => {
     for (const l of allLessons()) expect(checkLesson(l).errors).toEqual([]);
     const kinds = new Set(allLessons().flatMap((l) => items(l).filter((it) => it.options.some((o) => o.verdict === 'blunt')).map((it) => it.kind)));
-    expect([...kinds].sort()).toEqual(['choice', 'slip', 'spot']);
+    for (const k of ['choice', 'slip', 'spot']) expect([...kinds]).toContain(k);
   });
 
   it('is never sent to the review list automatically, even when it matches a variant pattern', () => {
@@ -109,9 +118,9 @@ describe('the meaning rule', () => {
   it('every option in every lesson, grammar pack and email has a meaning that passes', () => {
     const res = checkAllLessons(CONTENT, ['ja', 'ms']);
     const counts = meaningCounts(CONTENT, res.lessons);
-    expect(counts.map((c) => c.where).sort()).toEqual(['emails (pack)', 'prepositions (pack)', 'prepositions-lesson', 'softening (pack)', 'softening-lesson', 'tenses (pack)', 'tenses-lesson']);
+    expect(counts.map((c) => c.where).sort()).toEqual(['biz-calls', 'biz-meetings', 'biz-negotiating', 'biz-numbers', 'emails (pack)', 'prepositions (pack)', 'prepositions-lesson', 'softening (pack)', 'softening-lesson', 'tenses (pack)', 'tenses-lesson']);
     for (const c of counts) expect(c.withMeaning, c.where).toBe(c.options);
-    expect(counts.reduce((n, c) => n + c.options, 0)).toBe(616);
+    expect(counts.reduce((n, c) => n + c.options, 0)).toBe(1003);
   });
 
   it('the lesson checker fails a right, a wrong or a blunt option without a meaning', () => {

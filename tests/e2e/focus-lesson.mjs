@@ -1,5 +1,6 @@
-// Lesson mode (Focus), end to end in a real browser. Short on purpose: one lesson self-paced on a phone (taps), one
-// lesson teacher-led in class view (keyboard / presenter-clicker keys only), on top of the built app.
+// Lesson mode (Focus), end to end in a real browser: one lesson self-paced on a phone (taps), and five lessons
+// teacher-led in class view (keyboard / presenter-clicker keys only: prepositions and the four Business lessons),
+// on top of the built app. Focus home lists the three Focus lessons, then the four under a "Business" heading.
 //   Solo: the five timed parts, every format (a) to (d), verdicts with levels and error types, a summary with the exit
 //         check, results saved for the learner, and no wrong sentence ever read aloud.
 //   Flow (Sam, 28 Nov 2026): a "too blunt" pick shows in amber with its softer version, every option shows its meaning,
@@ -28,6 +29,9 @@ for (const f of fs.readdirSync(LESSONS).filter((x) => x.endsWith('.json'))) {
   const l = JSON.parse(fs.readFileSync(path.join(LESSONS, f), 'utf8'));
   for (const st of l.stages) for (const s of st.steps) for (const o of s.options ?? []) if (o.verdict === 'wrong' || o.verdict === 'blunt') wrongTexts.add(o.text);
 }
+
+// Played through by keys in class view: the Focus lesson from PR #5, then every Business lesson.
+const CLASS_LESSONS = ['prepositions-lesson', 'biz-meetings', 'biz-calls', 'biz-numbers', 'biz-negotiating'];
 
 const server = spawn(process.execPath, ['node_modules/vite/bin/vite.js', 'preview', '--port', String(PORT), '--strictPort'], { stdio: 'pipe' });
 await new Promise((resolve, reject) => {
@@ -115,7 +119,11 @@ async function solo(browser) {
   const { page, errors } = await newPage(browser, { ...devices['iPhone 13'] });
   check(await page.getByTestId('focus-view-personal').getAttribute('aria-pressed') === 'true', 'phone view is the default');
   const cards = page.getByTestId('focus-lesson');
-  check((await cards.count()) === 3, `three lessons on Focus home (got ${await cards.count()})`);
+  check((await cards.count()) === 7, `seven lessons on Focus home (got ${await cards.count()})`);
+  const biz = page.locator('[data-testid=lesson-group-business] [data-testid=focus-lesson]');
+  check((await biz.count()) === 4 && /business/i.test(await page.locator('[data-testid=lesson-group-business] h3').innerText()), `four lessons under the "Business" heading (got ${await biz.count()})`);
+  const order = await page.locator('[data-testid=focus-lessons] [data-testid=focus-lesson]').evaluateAll((els) => els.map((e) => e.getAttribute('href')));
+  check(order.slice(3).every((h) => /biz-/.test(h ?? '')) && order.slice(0, 3).every((h) => !/biz-/.test(h ?? '')), `the Business lessons come after the Focus lessons (${order.join(', ')})`);
   await cards.first().click();
   await page.getByTestId('lesson').waitFor();
   const mins = await page.getByTestId('lesson-stage-min').allInnerTexts();
@@ -209,13 +217,13 @@ async function solo(browser) {
 }
 
 // ---------- class view: teacher-led, keyboard / clicker only ----------
-async function classView(browser) {
-  console.log('class view (laptop, 1280x720)');
+async function classView(browser, lessonId) {
+  console.log(`class view (laptop, 1280x720): ${lessonId}`);
   const { page, errors } = await newPage(browser, { viewport: { width: 1280, height: 720 } });
   await page.getByTestId('focus-view-class').click();
   check(!(await page.getByTestId('class-record').isChecked()), '"Record for this learner" is off by default');
   const before = await learnerData(page);
-  await page.evaluate(() => (location.hash = '#/focus/lesson/prepositions-lesson'));
+  await page.evaluate((id) => (location.hash = `#/focus/lesson/${id}`), lessonId);
   await page.getByTestId('lesson-intro').waitFor();
   check(await vis(page.getByTestId('lesson-teacher')), 'the teacher tip shows in class view');
   check(await vis(page.getByTestId('class-bar')), 'the class bar (with the Record switch) shows in a lesson');
@@ -245,7 +253,7 @@ async function classView(browser) {
       const still = (await item.getAttribute('data-item').catch(() => '')) === id;
       const shown = await vis(page.locator('[data-testid^=lesson-item-] .lesson-verdicts').first());
       if (still && shown) revealedBeforeMove++;
-      if (!shot && kind === 'choice' && process.env.SHOTS_DIR) { await page.screenshot({ path: path.join(SHOTS, 'class-1280x720-choice-revealed.png') }); shot = true; }
+      if (!shot && kind === 'choice' && process.env.SHOTS_DIR && lessonId === CLASS_LESSONS[0]) { await page.screenshot({ path: path.join(SHOTS, 'class-1280x720-choice-revealed.png') }); shot = true; }
       await key('p'); // P plays a right answer (never a wrong one)
       await key('ArrowRight'); // ...then moves on
       if (!backChecked && items === 3) {
@@ -268,7 +276,7 @@ async function classView(browser) {
   const after = await learnerData(page);
   check(after === before, 'with Record off, the class run left the learner\'s data unchanged');
   check(!errors.length, `no page errors (${errors.join(' | ')})`);
-  console.log(`  ✓ class: ${items} items by keys in ${presses} presses, learner data unchanged`);
+  console.log(`  ✓ class ${lessonId}: ${items} items by keys in ${presses} presses, learner data unchanged`);
   await page.context().close();
 }
 
@@ -366,7 +374,7 @@ const browser = await chromium.launch();
 try {
   await solo(browser);
   await flow(browser);
-  await classView(browser);
+  for (const id of CLASS_LESSONS) await classView(browser, id);
 } catch (e) {
   failures.push(String(e?.stack ?? e));
   console.error(e);

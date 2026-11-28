@@ -1,0 +1,1809 @@
+{
+ "id": "biz-numbers",
+ "group": "business",
+ "icon": "📈",
+ "order": 6,
+ "title": {
+  "en": "Presenting numbers",
+  "ja": "数字を発表する",
+  "ja_en": "Presenting numbers",
+  "ms": "Membentangkan angka"
+ },
+ "summary": {
+  "en": "Describe trends, compare periods and round figures: rose sharply, levelled off, roughly, compared with last quarter.",
+  "ja": "傾向を説明し、期間を比べ、数字を丸めて言う：rose sharply、levelled off、roughly、compared with last quarter。",
+  "ja_en": "Explain trends, compare periods and give rounded numbers: rose sharply, levelled off, roughly, compared with last quarter.",
+  "ms": "Terangkan trend, bandingkan tempoh dan bundarkan angka: rose sharply, levelled off, roughly, compared with last quarter."
+ },
+ "goal": {
+  "en": "Present a chart to your manager or head office: say what went up or down and by how much, compare it with an earlier period, and round the numbers.",
+  "ja": "上司や本社にグラフを発表できる。何がどれだけ上がった・下がったかを言い、前の期間と比べ、数字を丸めて言える。",
+  "ja_en": "You can present a graph to your boss or head office. You can say what rose or fell and by how much, compare it with an earlier period, and round numbers.",
+  "ms": "Bentangkan carta kepada pengurus atau ibu pejabat: sebut apa yang naik atau turun dan sebanyak mana, bandingkan dengan tempoh sebelumnya, dan bundarkan angka."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Talk about the numbers you use at work. Then two quick pairs and a report with one slip.",
+    "ja": "仕事で使う数字について話しましょう。そのあと短い2択2問と、ミスが1つある報告です。",
+    "ja_en": "Let's talk about numbers you use at work. After that, two short two-choice questions and a report with one mistake.",
+    "ms": "Bercakap tentang angka yang anda gunakan di tempat kerja. Kemudian dua pasangan pantas dan satu laporan yang ada kesilapan."
+   },
+   "teacher": {
+    "en": "Write two real numbers from the room on the board (for example, staff numbers or orders). You will describe them again in the wrap-up.",
+    "ja": "クラスから実際の数字を2つ（社員数や注文数など）ボードに書きましょう。まとめでもう一度説明します。",
+    "ja_en": "Write two real numbers from the class on the board (number of employees, orders, etc.). They'll be explained again in the summary.",
+    "ms": "Tulis dua angka sebenar daripada kelas di papan (contohnya bilangan kakitangan atau pesanan). Anda akan menerangkannya semula semasa rumusan."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "num-w1",
+     "band": 2,
+     "task": {
+      "en": "Numbers at work. Answer the three questions with examples.",
+      "ja": "仕事での数字。3つの質問に例を挙げて答えましょう。",
+      "ja_en": "Numbers at work. Let's answer the three questions with examples.",
+      "ms": "Angka di tempat kerja. Jawab tiga soalan dengan contoh."
+     },
+     "questions": [
+      "What numbers do you report at work?",
+      "Who do you report them to, and how often?",
+      "Which numbers are hard to say in English?"
+     ],
+     "phrases": [
+      "I report...",
+      "every week / every month",
+      "to my manager / to head office",
+      "Big numbers like... are hard."
+     ],
+     "models": {
+      "2": "I report the sales numbers every month. I send them to my manager and to head office. Big numbers like 1,500,000 are hard for me.",
+      "3": "I report monthly sales and the number of returns. I present them to my manager every month, and to head office in Osaka every quarter. Large numbers are hard to say quickly, especially millions, and I sometimes mix up fifteen and fifty.",
+      "4": "I'm responsible for the monthly sales figures and our returns rate, which I present to my manager each month and to head office in Osaka every quarter. What I find tricky is saying large figures fluently, millions in particular, and making sure \"fifteen\" and \"fifty\" sound clearly different on a call."
+     }
+    },
+    {
+     "id": "num-l01",
+     "kind": "pair",
+     "band": 2,
+     "context": "Describing a chart",
+     "options": [
+      {
+       "text": "Sales rose by 8% in March.",
+       "meaning": {
+        "en": "rose by 8% = went up, and 'by' gives the size of the change.",
+        "ja": "rose by 8% ＝ 上がった。by で変化の大きさを示す。",
+        "ja_en": "rose by 8% = went up. by shows the size of the change."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Sales rose at 8% in March.",
+       "meaning": {
+        "en": "rose by 8% = the size of a change takes 'by', not 'at'.",
+        "ja": "rose by 8% ＝ 変化の大きさには at ではなく by。",
+        "ja_en": "rose by 8% = the size of a change takes by, not at."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "For the size of a change, use \"by\": \"Sales rose by 8%.\" (\"Rose to 8%\" gives the new level.)",
+        "ja": "変化の大きさには by を使います：Sales rose by 8%.（rose to 8% は新しい水準を表します）",
+        "ja_en": "For the size of a change, use by: Sales rose by 8%. (rose to 8% shows the new level.)",
+        "ms": "Untuk saiz perubahan, gunakan \"by\": \"Sales rose by 8%.\" (\"Rose to 8%\" memberi paras baharu.)"
+       },
+       "fix": "Sales rose by 8% in March."
+      }
+     ]
+    },
+    {
+     "id": "num-l02",
+     "kind": "pair",
+     "band": 2,
+     "context": "Saying a big number",
+     "options": [
+      {
+       "text": "We sold five million units last year.",
+       "meaning": {
+        "en": "five million = after a number, 'million' has no '-s'.",
+        "ja": "five million ＝ 数のあとの million に -s はつけない。",
+        "ja_en": "five million = million after a number takes no -s."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "We sold five millions units last year.",
+       "meaning": {
+        "en": "five million = 'million', 'thousand' and 'hundred' stay singular after a number.",
+        "ja": "five million ＝ million・thousand・hundred は数のあとで単数のまま。",
+        "ja_en": "five million = million, thousand, hundred stay singular after a number."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "After a number, \"million\", \"thousand\" and \"hundred\" take no \"-s\": \"five million units\".",
+        "ja": "数のあとの million・thousand・hundred に -s はつけません：five million units。",
+        "ja_en": "After a number, million, thousand, hundred don't take -s: five million units.",
+        "ms": "Selepas nombor, \"million\", \"thousand\" dan \"hundred\" tiada \"-s\": \"five million units\"."
+       },
+       "fix": "We sold five million units last year."
+      }
+     ]
+    },
+    {
+     "id": "num-l03",
+     "kind": "slip",
+     "band": 2,
+     "context": "Aisyah presents last month's results",
+     "options": [
+      {
+       "text": "Good morning. Here are last month's figures.",
+       "meaning": {
+        "en": "figures = numbers, especially in business reports.",
+        "ja": "figures ＝ 数字（特にビジネスの報告で）。",
+        "ja_en": "figures = numbers (especially in business reports)."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "As you can see, orders went up.",
+       "meaning": {
+        "en": "As you can see = points the audience to the chart.",
+        "ja": "As you can see ＝ 聞き手にグラフを見てもらう。",
+        "ja_en": "As you can see = directs the audience to the graph."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "There was big increase in orders from Japan.",
+       "meaning": {
+        "en": "a big increase = one increase; a singular countable noun needs 'a'.",
+        "ja": "a big increase ＝ 1つの増加。単数の可算名詞には a。",
+        "ja_en": "a big increase = one increase. A singular countable noun takes a."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "\"Increase\" here is one countable thing: \"There was a big increase in orders.\"",
+        "ja": "ここでの increase は数えられる1つのものです：There was a big increase in orders.",
+        "ja_en": "Here increase is one countable thing: There was a big increase in orders.",
+        "ms": "\"Increase\" di sini satu benda boleh dikira: \"There was a big increase in orders.\""
+       },
+       "fix": "There was a big increase in orders from Japan."
+      },
+      {
+       "text": "Most of them were for the new model.",
+       "meaning": {
+        "en": "Most of them = the larger part of the orders.",
+        "ja": "Most of them ＝ 注文の大部分。",
+        "ja_en": "Most of them = the greater part of the orders."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese has no \"a\", so it is easy to drop before a phrase like \"big increase\". A single countable noun needs \"a\" or \"the\".",
+      "ja": "日本語には a がないので、「大きな増加」 のような語句の前で落としがちです。単数の可算名詞には a か the が必要です。",
+      "ja_en": "Japanese has no a, so it tends to be dropped before phrases like big increase. A singular countable noun needs a or the.",
+      "ms": "Bahasa Jepun tiada \"a\", jadi ia mudah tertinggal sebelum frasa seperti \"big increase\". Kata nama tunggal boleh dikira memerlukan \"a\" atau \"the\"."
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Listen to a quarterly report. Notice the highlighted words, then check what you noticed.",
+    "ja": "四半期の報告を聞きましょう。色のついた語に注目してから、気づいたことを確認します。",
+    "ja_en": "Let's listen to a quarterly report. Pay attention to the coloured words, then check what you noticed.",
+    "ms": "Dengar laporan suku tahunan. Perhatikan perkataan yang ditonjolkan, kemudian semak apa yang anda perasan."
+   },
+   "teacher": {
+    "en": "Play the report (P). Draw the line for July to September on the board as learners describe it.",
+    "ja": "報告を再生（P）します。学習者の説明に合わせて、7月から9月の線をボードに描きましょう。",
+    "ja_en": "Play the report (P). As the learners explain, draw the line from July to September on the board.",
+    "ms": "Mainkan laporan (P). Lukis garis Julai hingga September di papan semasa pelajar menerangkannya."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "num-m1",
+     "title": {
+      "en": "Third-quarter results for head office",
+      "ja": "本社への第3四半期の報告",
+      "ja_en": "Third-quarter report to head office",
+      "ms": "Keputusan suku ketiga untuk ibu pejabat"
+     },
+     "lines": [
+      {
+       "speaker": "Ravi",
+       "text": "Let's look at the figures for the third quarter."
+      },
+      {
+       "speaker": "Ravi",
+       "text": "Sales **rose sharply** in July, **by** about 15%."
+      },
+      {
+       "speaker": "Ravi",
+       "text": "They **levelled off** in August and **fell slightly** in September."
+      },
+      {
+       "speaker": "Ravi",
+       "text": "**Compared with** the second quarter, revenue was up **roughly** 9%."
+      },
+      {
+       "speaker": "Mr Sato",
+       "text": "And costs?"
+      },
+      {
+       "speaker": "Ravi",
+       "text": "Costs **went up** too, but **only by** 3%, **just under** our forecast."
+      },
+      {
+       "speaker": "Ravi",
+       "text": "**Overall**, it was our best quarter **since** 2023."
+      }
+     ],
+     "points": [
+      {
+       "en": "Up and down: rise, go up, increase; fall, go down, drop. \"By\" gives the amount: \"rose by 15%\".",
+       "ja": "上下：rise・go up・increase、fall・go down・drop。by で量を示す：rose by 15%。",
+       "ja_en": "Up and down: rise, go up, increase / fall, go down, drop. by shows the amount: rose by 15%.",
+       "ms": "Naik dan turun: rise, go up, increase; fall, go down, drop. \"By\" memberi jumlah: \"rose by 15%\"."
+      },
+      {
+       "en": "How fast: sharply, steadily, slightly. \"Levelled off\" means it stopped changing.",
+       "ja": "変化の速さ：sharply・steadily・slightly。levelled off は「横ばいになった」。",
+       "ja_en": "Speed of change: sharply, steadily, slightly. levelled off means 'became flat'.",
+       "ms": "Berapa cepat: sharply, steadily, slightly. \"Levelled off\" bermaksud berhenti berubah."
+      },
+      {
+       "en": "Compare: \"Compared with the second quarter,...\", \"up 9% on last year\".",
+       "ja": "比べる：Compared with the second quarter,...、up 9% on last year。",
+       "ja_en": "Compare: Compared with the second quarter,..., up 9% on last year.",
+       "ms": "Bandingkan: \"Compared with the second quarter,...\", \"up 9% on last year\"."
+      },
+      {
+       "en": "Round the number: roughly, about, around, just under, just over.",
+       "ja": "数字を丸める：roughly・about・around・just under・just over。",
+       "ja_en": "Round numbers: roughly, about, around, just under, just over.",
+       "ms": "Bundarkan nombor: roughly, about, around, just under, just over."
+      },
+      {
+       "en": "Finished time, past simple: \"in July\". Up to now, present perfect: \"since 2023\".",
+       "ja": "終わった時は過去形：in July。今までは現在完了：since 2023。",
+       "ja_en": "Finished time: past simple: in July. Up to now: present perfect: since 2023.",
+       "ms": "Masa yang sudah tamat, past simple: \"in July\". Hingga kini, present perfect: \"since 2023\"."
+      }
+     ]
+    },
+    {
+     "id": "num-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "You sold 9,870 units",
+     "prompt": "Which ways of rounding work?",
+     "options": [
+      {
+       "text": "We sold about 10,000 units.",
+       "meaning": {
+        "en": "about = not exact, a little more or less.",
+        "ja": "about ＝ 正確ではなく、だいたい。",
+        "ja_en": "about = not exact, approximately."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "We sold just under 10,000 units.",
+       "meaning": {
+        "en": "just under = a little less than.",
+        "ja": "just under ＝ ～を少し下回る。",
+        "ja_en": "just under = a little less than ~."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "We sold in the region of 10,000 units.",
+       "meaning": {
+        "en": "in the region of = approximately; more formal than 'about'.",
+        "ja": "in the region of ＝ おおよそ。about よりフォーマル。",
+        "ja_en": "in the region of = approximately. More formal than about."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "We sold 10,000 roughly units.",
+       "meaning": {
+        "en": "roughly 10,000 = 'roughly' goes before the number.",
+        "ja": "roughly 10,000 ＝ roughly は数の前に置く。",
+        "ja_en": "roughly 10,000 = roughly goes before the number."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "Put \"roughly\", \"about\" or \"around\" before the number: \"roughly 10,000 units\".",
+        "ja": "roughly・about・around は数の前に置きます：roughly 10,000 units。",
+        "ja_en": "Put roughly, about, around before the number: roughly 10,000 units.",
+        "ms": "Letakkan \"roughly\", \"about\" atau \"around\" sebelum nombor: \"roughly 10,000 units\"."
+       },
+       "fix": "We sold roughly 10,000 units."
+      }
+     ]
+    },
+    {
+     "id": "num-l05",
+     "kind": "pair",
+     "band": 2,
+     "context": "Comparing two quarters",
+     "options": [
+      {
+       "text": "Compared with last quarter, costs are up 4%.",
+       "meaning": {
+        "en": "costs are up = 'costs' is plural, so 'are'.",
+        "ja": "costs are up ＝ costs は複数なので are。",
+        "ja_en": "costs are up = costs is plural, so are."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Compared with last quarter, costs is up 4%.",
+       "meaning": {
+        "en": "costs are = a plural subject takes 'are', not 'is'.",
+        "ja": "costs are ＝ 複数の主語には is ではなく are。",
+        "ja_en": "costs are = a plural subject takes are, not is."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "\"Costs\" is plural, so the verb is \"are\": \"costs are up 4%\".",
+        "ja": "costs は複数なので動詞は are です：costs are up 4%。",
+        "ja_en": "costs is plural, so the verb is are: costs are up 4%.",
+        "ms": "\"Costs\" jamak, jadi kata kerjanya \"are\": \"costs are up 4%\"."
+       },
+       "fix": "Compared with last quarter, costs are up 4%."
+      }
+     ]
+    },
+    {
+     "id": "num-l06",
+     "kind": "spot",
+     "band": 2,
+     "context": "Online sales since April",
+     "options": [
+      {
+       "text": "Since April, online sales rose by 20%.",
+       "meaning": {
+        "en": "since April = up to now, so the present perfect: 'have risen'.",
+        "ja": "since April ＝ 今までのことなので現在完了：have risen。",
+        "ja_en": "since April = up to now, so present perfect: have risen."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "\"Since\" means up to now, so use the present perfect: \"Since April, online sales have risen by 20%.\"",
+        "ja": "since は「今まで」なので現在完了を使います：Since April, online sales have risen by 20%.",
+        "ja_en": "since means 'up to now', so use present perfect: Since April, online sales have risen by 20%.",
+        "ms": "\"Since\" bermaksud hingga kini, jadi gunakan present perfect: \"Since April, online sales have risen by 20%.\""
+       },
+       "fix": "Since April, online sales have risen by 20%."
+      },
+      {
+       "text": "Since April, online sales have risen by 20%.",
+       "meaning": {
+        "en": "have risen = the rise from April up to now.",
+        "ja": "have risen ＝ 4月から今までの上昇。",
+        "ja_en": "have risen = the rise from April until now."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Online sales have grown steadily since April, by 20% in total.",
+       "meaning": {
+        "en": "grown steadily = increased at an even speed; 'in total' = all together.",
+        "ja": "grown steadily ＝ 一定のペースで伸びた。in total ＝ 合計で。",
+        "ja_en": "grown steadily = grew at a steady pace. in total = altogether."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "num-l07",
+     "kind": "slip",
+     "band": 3,
+     "context": "Kenji explains a fall in sales",
+     "options": [
+      {
+       "text": "Sales fell slightly in September.",
+       "meaning": {
+        "en": "fell slightly = went down a little.",
+        "ja": "fell slightly ＝ 少し下がった。",
+        "ja_en": "fell slightly = went down a little."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "This was mainly because of the public holidays.",
+       "meaning": {
+        "en": "mainly because of = the most important reason was.",
+        "ja": "mainly because of ＝ おもな理由は～。",
+        "ja_en": "mainly because of = the main reason was ~."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Between August to October, two big orders moved to next year.",
+       "meaning": {
+        "en": "between … and = 'between' always pairs with 'and'; or say 'from … to'.",
+        "ja": "between … and ＝ between はいつも and と組む。または from … to。",
+        "ja_en": "between … and = between always pairs with and. Or from … to."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Say \"between August and October\" or \"from August to October\", not \"between... to\".",
+        "ja": "between... to ではなく、between August and October か from August to October と言います。",
+        "ja_en": "Not between... to, but between August and October or from August to October.",
+        "ms": "Sebut \"between August and October\" atau \"from August to October\", bukan \"between... to\"."
+       },
+       "fix": "Between August and October, two big orders moved to next year."
+      },
+      {
+       "text": "We expect a recovery in the fourth quarter.",
+       "meaning": {
+        "en": "a recovery = sales going back up after a fall.",
+        "ja": "a recovery ＝ 下がったあと売上が回復すること。",
+        "ja_en": "a recovery = sales coming back after a fall."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "8月から10月の間 mixes から (from), まで (to) and 間 (between), so \"between... to\" slips out. English pairs \"between\" with \"and\", and \"from\" with \"to\".",
+      "ja": "「8月から10月の間」は「から」「まで」「間」が混ざるので、between... to と言いがちです。英語では between は and と、from は to と組みます。",
+      "ja_en": "'Between from August to October' mixes from, to and between, so people tend to say between... to. In English between pairs with and, and from with to.",
+      "ms": "8月から10月の間 mencampurkan から (from), まで (to) dan 間 (between), jadi \"between... to\" terkeluar. Bahasa Inggeris memadankan \"between\" dengan \"and\", dan \"from\" dengan \"to\"."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Eighteen short items: up and down, how much, how fast, comparisons and rounding. Read every explanation, even when you are right.",
+    "ja": "短い問題が18問：上下、どれだけ、どのくらいの速さ、比較、丸め方。正解のときも、説明は全部読みましょう。",
+    "ja_en": "18 short questions: up and down, how much, how fast, comparisons, rounding. Even when you're right, read all the explanations.",
+    "ms": "Lapan belas soalan ringkas: naik dan turun, sebanyak mana, berapa cepat, perbandingan dan pembundaran. Baca setiap penerangan, walaupun anda betul."
+   },
+   "teacher": {
+    "en": "Keep a quick sketch of each trend on the board. Learners say the sentence before you reveal.",
+    "ja": "それぞれの傾向をボードに簡単に描いておきましょう。答えを見せる前に、学習者に文を言ってもらいます。",
+    "ja_en": "Draw a quick sketch of each trend on the board. Before you show the answer, have the learners say the sentence.",
+    "ms": "Lakar setiap trend dengan cepat di papan. Pelajar sebut ayat sebelum anda menunjukkan jawapan."
+   },
+   "steps": [
+    {
+     "id": "num-l08",
+     "kind": "choice",
+     "band": 2,
+     "context": "A line that goes up every month",
+     "prompt": "Which descriptions work?",
+     "options": [
+      {
+       "text": "Sales went up every month.",
+       "meaning": {
+        "en": "every month = each month; 'every' takes a singular noun.",
+        "ja": "every month ＝ 毎月。every のあとは単数名詞。",
+        "ja_en": "every month = each month. every takes a singular noun."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Sales rose steadily throughout the year.",
+       "meaning": {
+        "en": "rose steadily = went up at an even speed; throughout = from start to end.",
+        "ja": "rose steadily ＝ 一定のペースで上がった。throughout ＝ 最初から最後まで。",
+        "ja_en": "rose steadily = rose at a steady pace. throughout = from beginning to end."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Sales climbed steadily, month on month, all year.",
+       "meaning": {
+        "en": "month on month = each month compared with the month before.",
+        "ja": "month on month ＝ 毎月、前の月と比べて。",
+        "ja_en": "month on month = each month compared with the previous month."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Sales went up every months.",
+       "meaning": {
+        "en": "every month = 'every' is always followed by a singular noun.",
+        "ja": "every month ＝ every のあとはいつも単数名詞。",
+        "ja_en": "every month = every is always followed by a singular noun."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "\"Every\" takes a singular noun: \"every month\", not \"every months\".",
+        "ja": "every のあとは単数名詞です：every months ではなく every month。",
+        "ja_en": "every takes a singular noun: not every months but every month.",
+        "ms": "\"Every\" diikuti kata nama tunggal: \"every month\", bukan \"every months\"."
+       },
+       "fix": "Sales went up every month."
+      }
+     ]
+    },
+    {
+     "id": "num-l09",
+     "kind": "pair",
+     "band": 2,
+     "context": "Reporting a drop",
+     "options": [
+      {
+       "text": "Profit fell by 3% last quarter.",
+       "meaning": {
+        "en": "fell = went down; 'last quarter' is finished, so the past simple.",
+        "ja": "fell ＝ 下がった。last quarter は終わっているので過去形。",
+        "ja_en": "fell = went down. last quarter is over, so past tense."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Profit has fallen by 3% last quarter.",
+       "meaning": {
+        "en": "last quarter = a finished period, so the past simple 'fell'.",
+        "ja": "last quarter ＝ 終わった期間なので過去形 fell。",
+        "ja_en": "last quarter = a finished period, so past tense fell."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "With a finished time like \"last quarter\", use the past simple: \"Profit fell by 3% last quarter.\"",
+        "ja": "last quarter のような終わった時には過去形を使います：Profit fell by 3% last quarter.",
+        "ja_en": "With a finished time like last quarter, use past simple: Profit fell by 3% last quarter.",
+        "ms": "Dengan masa yang sudah tamat seperti \"last quarter\", gunakan past simple: \"Profit fell by 3% last quarter.\""
+       },
+       "fix": "Profit fell by 3% last quarter."
+      }
+     ]
+    },
+    {
+     "id": "num-l10",
+     "kind": "spot",
+     "band": 3,
+     "context": "Presenting this year's result",
+     "options": [
+      {
+       "text": "Is about 20% higher than last year.",
+       "meaning": {
+        "en": "It's about 20% higher = English needs 'it' as the subject.",
+        "ja": "It's about 20% higher ＝ 英語には主語 it が必要。",
+        "ja_en": "It's about 20% higher = English needs it as the subject."
+       },
+       "verdict": "wrong",
+       "error": "dropped_subject",
+       "note": {
+        "en": "English needs a subject: \"It's about 20% higher than last year.\"",
+        "ja": "英語には主語が必要です：It's about 20% higher than last year.",
+        "ja_en": "English needs a subject: It's about 20% higher than last year.",
+        "ms": "Bahasa Inggeris memerlukan subjek: \"It's about 20% higher than last year.\""
+       },
+       "fix": "It's about 20% higher than last year."
+      },
+      {
+       "text": "It's about 20% higher than last year.",
+       "meaning": {
+        "en": "higher than last year = a comparison with the year before.",
+        "ja": "higher than last year ＝ 前の年との比較。",
+        "ja_en": "higher than last year = a comparison with the previous year."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "That's roughly 20% up on last year.",
+       "meaning": {
+        "en": "up on last year = higher than last year (British business English).",
+        "ja": "up on last year ＝ 前年より高い（イギリスのビジネス英語）。",
+        "ja_en": "up on last year = higher than the previous year (British business English)."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "num-l11",
+     "kind": "choice",
+     "band": 3,
+     "context": "Comparing two factories",
+     "prompt": "Which comparisons work?",
+     "options": [
+      {
+       "text": "Penang produced more units than Johor.",
+       "meaning": {
+        "en": "more … than = a simple comparison of two amounts.",
+        "ja": "more … than ＝ 2つの量の簡単な比較。",
+        "ja_en": "more … than = a simple comparison of two amounts."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Penang produced twice as many units as Johor.",
+       "meaning": {
+        "en": "twice as many … as = two times the number.",
+        "ja": "twice as many … as ＝ 2倍の数。",
+        "ja_en": "twice as many … as = double the number."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Penang's output was double that of Johor.",
+       "meaning": {
+        "en": "double that of = two times the amount of; formal.",
+        "ja": "double that of ＝ ～の2倍。フォーマル。",
+        "ja_en": "double that of = twice the amount of ~. Formal."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Penang produced twice as many unit as Johor.",
+       "meaning": {
+        "en": "many units = 'many' needs a plural countable noun.",
+        "ja": "many units ＝ many のあとは可算名詞の複数形。",
+        "ja_en": "many units = many takes a plural countable noun."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "After \"many\", use the plural: \"twice as many units\".",
+        "ja": "many のあとは複数形にします：twice as many units。",
+        "ja_en": "After many, make it plural: twice as many units.",
+        "ms": "Selepas \"many\", gunakan jamak: \"twice as many units\"."
+       },
+       "fix": "Penang produced twice as many units as Johor."
+      }
+     ]
+    },
+    {
+     "id": "num-l12",
+     "kind": "pair",
+     "band": 2,
+     "context": "Giving a forecast",
+     "options": [
+      {
+       "text": "Next quarter, we expect sales to rise again.",
+       "meaning": {
+        "en": "expect … to rise = think it will go up.",
+        "ja": "expect … to rise ＝ 上がると見込む。",
+        "ja_en": "expect … to rise = predict it will go up."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Next quarter, we expect that sales rise again.",
+       "meaning": {
+        "en": "expect sales to rise = for the future, 'expect … to' or 'expect that … will'.",
+        "ja": "expect sales to rise ＝ 未来は expect … to か expect that … will。",
+        "ja_en": "expect sales to rise = for the future, expect … to or expect that … will."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "For the future, say \"we expect sales to rise\" or \"we expect that sales will rise\".",
+        "ja": "未来のことは we expect sales to rise か we expect that sales will rise と言います。",
+        "ja_en": "For the future, say we expect sales to rise or we expect that sales will rise.",
+        "ms": "Untuk masa depan, sebut \"we expect sales to rise\" atau \"we expect that sales will rise\"."
+       },
+       "fix": "Next quarter, we expect sales to rise again."
+      }
+     ]
+    },
+    {
+     "id": "num-l13",
+     "kind": "slip",
+     "band": 2,
+     "context": "Yuki presents staff numbers",
+     "options": [
+      {
+       "text": "We now have 240 staff in Shah Alam.",
+       "meaning": {
+        "en": "staff = all the people who work here; used as a group noun.",
+        "ja": "staff ＝ ここで働く人全員。集合名詞として使う。",
+        "ja_en": "staff = all the people who work here. Used as a collective noun."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "That's 30 more than last year.",
+       "meaning": {
+        "en": "30 more than = the difference between two numbers.",
+        "ja": "30 more than ＝ 2つの数の差。",
+        "ja_en": "30 more than = the difference between two numbers."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "We plan to hire two hundreds operators next year.",
+       "meaning": {
+        "en": "two hundred = after a number, 'hundred' has no '-s'.",
+        "ja": "two hundred ＝ 数のあとの hundred に -s はつけない。",
+        "ja_en": "two hundred = hundred after a number takes no -s."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "After a number, \"hundred\" takes no \"-s\": \"two hundred operators\".",
+        "ja": "数のあとの hundred に -s はつけません：two hundred operators。",
+        "ja_en": "After a number, hundred doesn't take -s: two hundred operators.",
+        "ms": "Selepas nombor, \"hundred\" tiada \"-s\": \"two hundred operators\"."
+       },
+       "fix": "We plan to hire two hundred operators next year."
+      },
+      {
+       "text": "Most of them will work on the new line.",
+       "meaning": {
+        "en": "work on the new line = work at the new production line.",
+        "ja": "work on the new line ＝ 新しい生産ラインで働く。",
+        "ja_en": "work on the new line = work on the new production line."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese counts 百 and 千 the same way for any amount, so learners add \"-s\" by analogy with plurals. After a number, \"hundred\", \"thousand\" and \"million\" stay singular.",
+      "ja": "日本語の「百」「千」はどんな数でも同じ形なので、複数形のつもりで -s をつけがちです。数のあとの hundred・thousand・million は単数のままです。",
+      "ja_en": "Japanese 'hundred' and 'thousand' have the same form for any number, so people tend to add -s thinking of plurals. After a number, hundred, thousand, million stay singular.",
+      "ms": "Bahasa Jepun mengira 百 dan 千 dengan cara sama untuk sebarang jumlah, jadi pelajar menambah \"-s\" seperti jamak. Selepas nombor, \"hundred\", \"thousand\" dan \"million\" kekal tunggal."
+     }
+    },
+    {
+     "id": "num-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "A slide with a sharp fall in June",
+     "prompt": "Which descriptions work?",
+     "options": [
+      {
+       "text": "Sales went down a lot in June.",
+       "meaning": {
+        "en": "went down a lot = fell by a large amount.",
+        "ja": "went down a lot ＝ 大きく下がった。",
+        "ja_en": "went down a lot = dropped by a large amount."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "There was a sharp fall in sales in June.",
+       "meaning": {
+        "en": "a sharp fall in = a big, sudden drop in; 'fall in' names what fell.",
+        "ja": "a sharp fall in ＝ ～の急な大きな下落。fall in で何が下がったかを示す。",
+        "ja_en": "a sharp fall in = a big sudden drop in ~. fall in shows what fell."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Sales dropped sharply in June before recovering in July.",
+       "meaning": {
+        "en": "before recovering = and then went back up.",
+        "ja": "before recovering ＝ そのあと回復した。",
+        "ja_en": "before recovering = and then came back up."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "In June there was a sharp fall of sales.",
+       "meaning": {
+        "en": "a fall in sales = name what fell with 'in'; 'of' gives the amount ('a fall of 10%').",
+        "ja": "a fall in sales ＝ 何が下がったかは in。of は量（a fall of 10%）。",
+        "ja_en": "a fall in sales = what fell takes in. of shows the amount (a fall of 10%)."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Use \"in\" for what changed and \"of\" for the amount: \"a fall in sales\", \"a fall of 10%\".",
+        "ja": "変化したものには in、量には of を使います：a fall in sales、a fall of 10%。",
+        "ja_en": "Use in for the thing that changed and of for the amount: a fall in sales, a fall of 10%.",
+        "ms": "Gunakan \"in\" untuk apa yang berubah dan \"of\" untuk jumlah: \"a fall in sales\", \"a fall of 10%\"."
+       },
+       "fix": "In June there was a sharp fall in sales.",
+       "review": "\"A fall of sales\" is occasionally seen, but \"a fall in sales\" is the standard business collocation; \"of\" normally gives the amount."
+      }
+     ]
+    },
+    {
+     "id": "num-l15",
+     "kind": "pair",
+     "band": 3,
+     "context": "A flat line on the chart",
+     "options": [
+      {
+       "text": "Prices levelled off in the second half of the year.",
+       "meaning": {
+        "en": "levelled off = stopped rising or falling and stayed flat.",
+        "ja": "levelled off ＝ 上がりも下がりもせず横ばいになった。",
+        "ja_en": "levelled off = stopped rising or falling and became flat."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Prices levelled off in second half of the year.",
+       "meaning": {
+        "en": "the second half = an ordinal like 'second' needs 'the'.",
+        "ja": "the second half ＝ second のような序数には the が必要。",
+        "ja_en": "the second half = ordinals like second need the."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "\"First\", \"second\" and \"last\" need \"the\": \"in the second half of the year\".",
+        "ja": "first・second・last には the が必要です：in the second half of the year。",
+        "ja_en": "first, second, last need the: in the second half of the year.",
+        "ms": "\"First\", \"second\" dan \"last\" memerlukan \"the\": \"in the second half of the year\"."
+       },
+       "fix": "Prices levelled off in the second half of the year."
+      }
+     ]
+    },
+    {
+     "id": "num-l16",
+     "kind": "spot",
+     "band": 2,
+     "context": "An HR briefing on pay",
+     "options": [
+      {
+       "text": "The base up this year is 3%.",
+       "meaning": {
+        "en": "pay rise = more money for staff; 'base up' (ベースアップ) is Japanese-English.",
+        "ja": "pay rise ＝ 社員の給料が上がること。base up（ベースアップ）は和製英語。",
+        "ja_en": "pay rise = staff getting paid more. base up is Japanese-made English."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "\"Base up\" is Japanese-English. Say \"pay rise\" (British) or \"pay increase\".",
+        "ja": "base up は和製英語です。pay rise（イギリス英語）や pay increase と言いましょう。",
+        "ja_en": "base up is Japanese-made English. Say pay rise (British English) or pay increase.",
+        "ms": "\"Base up\" ialah bahasa Inggeris buatan Jepun. Sebut \"pay rise\" (British) atau \"pay increase\"."
+       },
+       "fix": "The pay rise this year is 3%."
+      },
+      {
+       "text": "The pay rise this year is 3%.",
+       "meaning": {
+        "en": "pay rise = an increase in salary (British English; American: 'raise').",
+        "ja": "pay rise ＝ 昇給（イギリス英語。アメリカ英語では raise）。",
+        "ja_en": "pay rise = an increase in salary (British English. American English: raise)."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Basic salaries will go up by 3% this year.",
+       "meaning": {
+        "en": "basic salaries = pay before overtime and bonuses.",
+        "ja": "basic salaries ＝ 残業代やボーナスを除いた基本給。",
+        "ja_en": "basic salaries = pay not counting overtime or bonuses."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "num-l17",
+     "kind": "choice",
+     "band": 3,
+     "context": "Your manager questions a number",
+     "prompt": "Which replies work?",
+     "options": [
+      {
+       "text": "Good question. Let me check and get back to you.",
+       "meaning": {
+        "en": "get back to you = reply to you later, after checking.",
+        "ja": "get back to you ＝ 確認してからあとで返事する。",
+        "ja_en": "get back to you = reply later after checking."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "That's a fair point. The figure includes the Johor orders.",
+       "meaning": {
+        "en": "That's a fair point = you accept the question is reasonable.",
+        "ja": "That's a fair point ＝ 質問がもっともだと認める。",
+        "ja_en": "That's a fair point = admit the question is reasonable."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "That's obvious. Look at the slide.",
+       "meaning": {
+        "en": "That's obvious = suggests the question is silly; too blunt to a manager.",
+        "ja": "That's obvious ＝ 質問がばかげていると言っているよう。上司にはストレートすぎる。",
+        "ja_en": "That's obvious = implies the question is silly. Too straight for a boss."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but it makes the question sound silly. Welcome it: \"That's a fair point. As you can see on this slide,...\"",
+        "ja": "文法は正しいですが、質問をばかにしているように聞こえます。歓迎しましょう：That's a fair point. As you can see on this slide,...",
+        "ja_en": "The grammar is correct, but it sounds as if you're mocking the question. Welcome it: That's a fair point. As you can see on this slide,...",
+        "ms": "Tatabahasanya betul, tetapi membuat soalan kedengaran bodoh. Alu-alukannya: \"That's a fair point. As you can see on this slide,...\""
+       },
+       "fix": "That's a fair point. As you can see on this slide, the figure includes the Johor orders."
+      }
+     ]
+    },
+    {
+     "id": "num-l18",
+     "kind": "slip",
+     "band": 3,
+     "context": "Ravi sums up a busy year",
+     "options": [
+      {
+       "text": "It's been a busy year for the plant.",
+       "meaning": {
+        "en": "It's been = the year up to now; present perfect.",
+        "ja": "It's been ＝ 今までの1年。現在完了。",
+        "ja_en": "It's been = the year up to now. Present perfect."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Orders went up in the first half.",
+       "meaning": {
+        "en": "the first half = January to June.",
+        "ja": "the first half ＝ 1月から6月。",
+        "ja_en": "the first half = January to June."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "We had a lot of up-down in the second half.",
+       "meaning": {
+        "en": "ups and downs = rises and falls; 'up-down' (アップダウン) is Japanese-English.",
+        "ja": "ups and downs ＝ 上がり下がり。up-down（アップダウン）は和製英語。",
+        "ja_en": "ups and downs = rises and falls. up-down is Japanese-made English."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "\"Up-down\" is Japanese-English. Say \"ups and downs\": \"We had a lot of ups and downs.\"",
+        "ja": "up-down は和製英語です。ups and downs と言いましょう：We had a lot of ups and downs.",
+        "ja_en": "up-down is Japanese-made English. Say ups and downs: We had a lot of ups and downs.",
+        "ms": "\"Up-down\" ialah bahasa Inggeris buatan Jepun. Sebut \"ups and downs\": \"We had a lot of ups and downs.\""
+       },
+       "fix": "We had a lot of ups and downs in the second half."
+      },
+      {
+       "text": "Overall, we finished 6% above target.",
+       "meaning": {
+        "en": "above target = better than the planned number.",
+        "ja": "above target ＝ 目標を上回る。",
+        "ja_en": "above target = beating the planned number."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "アップダウン looks like English, but English says \"ups and downs\", in the plural, for changes that go both ways.",
+      "ja": "アップダウンは英語に見えますが、上下する変化は英語で複数形の ups and downs と言います。",
+      "ja_en": "appudaun looks like English, but for changes going up and down, English says ups and downs, in the plural.",
+      "ms": "アップダウン kelihatan seperti bahasa Inggeris, tetapi bahasa Inggeris menyebut \"ups and downs\", dalam bentuk jamak, untuk perubahan naik turun."
+     }
+    },
+    {
+     "id": "num-l19",
+     "kind": "pair",
+     "band": 2,
+     "context": "Talking about last quarter",
+     "options": [
+      {
+       "text": "Last quarter, we sold 12,000 units.",
+       "meaning": {
+        "en": "last quarter = no preposition before 'last'.",
+        "ja": "last quarter ＝ last の前に前置詞はつけない。",
+        "ja_en": "last quarter = no preposition before last."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "In last quarter, we sold 12,000 units.",
+       "meaning": {
+        "en": "last quarter = 'last', 'next' and 'this' take no 'in' or 'on'.",
+        "ja": "last quarter ＝ last・next・this の前に in や on はつけない。",
+        "ja_en": "last quarter = no in or on before last, next, this."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "No \"in\" before \"last\", \"next\" or \"this\": \"Last quarter, we sold...\" (or \"In the last quarter,...\")",
+        "ja": "last・next・this の前に in はつけません：Last quarter, we sold...（または In the last quarter,...）",
+        "ja_en": "Don't put in before last, next, this: Last quarter, we sold... (or In the last quarter,...)",
+        "ms": "Tiada \"in\" sebelum \"last\", \"next\" atau \"this\": \"Last quarter, we sold...\" (atau \"In the last quarter,...\")"
+       },
+       "fix": "Last quarter, we sold 12,000 units."
+      }
+     ]
+    },
+    {
+     "id": "num-l20",
+     "kind": "choice",
+     "band": 4,
+     "context": "Explaining a rise in costs",
+     "prompt": "Which explanations work?",
+     "options": [
+      {
+       "text": "Costs went up because shipping prices went up.",
+       "meaning": {
+        "en": "because + a full clause = gives the reason.",
+        "ja": "because ＋ 文 ＝ 理由を言う。",
+        "ja_en": "because + a sentence = gives the reason."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Costs rose, mainly because of higher shipping prices.",
+       "meaning": {
+        "en": "because of + a noun = gives the reason with a noun phrase.",
+        "ja": "because of ＋ 名詞 ＝ 名詞句で理由を言う。",
+        "ja_en": "because of + noun = gives the reason with a noun phrase."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "The rise in costs was largely driven by higher shipping rates.",
+       "meaning": {
+        "en": "largely driven by = mostly caused by; formal and precise.",
+        "ja": "largely driven by ＝ おもに～が原因で。フォーマルで正確。",
+        "ja_en": "largely driven by = mainly caused by ~. Formal and precise."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Costs rose, mainly because higher shipping prices.",
+       "meaning": {
+        "en": "because of + noun = before a noun phrase, 'because' needs 'of'.",
+        "ja": "because of ＋ 名詞 ＝ 名詞句の前では because に of が必要。",
+        "ja_en": "because of + noun = before a noun phrase, because needs of."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Before a noun phrase, say \"because of\": \"mainly because of higher shipping prices\".",
+        "ja": "名詞句の前では because of と言います：mainly because of higher shipping prices。",
+        "ja_en": "Before a noun phrase, say because of: mainly because of higher shipping prices.",
+        "ms": "Sebelum frasa nama, sebut \"because of\": \"mainly because of higher shipping prices\"."
+       },
+       "fix": "Costs rose, mainly because of higher shipping prices."
+      }
+     ]
+    },
+    {
+     "id": "num-l21",
+     "kind": "spot",
+     "band": 3,
+     "context": "Giving your market share",
+     "options": [
+      {
+       "text": "Our share of the Malaysian market is about the 12%.",
+       "meaning": {
+        "en": "about 12% = a number after 'about' takes no 'the'.",
+        "ja": "about 12% ＝ about のあとの数字に the はつけない。",
+        "ja_en": "about 12% = no the before a number after about."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "No \"the\" before a plain number: \"about 12%\".",
+        "ja": "ただの数字の前に the はつけません：about 12%。",
+        "ja_en": "Don't put the before a plain number: about 12%.",
+        "ms": "Tiada \"the\" sebelum nombor biasa: \"about 12%\"."
+       },
+       "fix": "Our share of the Malaysian market is about 12%."
+      },
+      {
+       "text": "Our share of the Malaysian market is about 12%.",
+       "meaning": {
+        "en": "share of the market = the part of all sales that is ours.",
+        "ja": "share of the market ＝ 全体の売上のうち自社の割合。",
+        "ja_en": "share of the market = our part of total sales."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "We have roughly 12% of the Malaysian market.",
+       "meaning": {
+        "en": "roughly 12% of = about 12% of; 'roughly' rounds it.",
+        "ja": "roughly 12% of ＝ ～のおよそ12%。roughly で丸める。",
+        "ja_en": "roughly 12% of = about 12% of ~. roughly rounds it."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "num-l22",
+     "kind": "pair",
+     "band": 3,
+     "context": "Fewer complaints this year",
+     "options": [
+      {
+       "text": "We received fewer complaints this year.",
+       "meaning": {
+        "en": "fewer = a smaller number of; used with plural countable nouns.",
+        "ja": "fewer ＝ より少ない数の。複数の可算名詞に使う。",
+        "ja_en": "fewer = a smaller number of. Used with plural countable nouns."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "We received less complaints this year.",
+       "meaning": {
+        "en": "fewer complaints = 'complaints' can be counted, so 'fewer', not 'less'.",
+        "ja": "fewer complaints ＝ complaints は数えられるので less ではなく fewer。",
+        "ja_en": "fewer complaints = complaints can be counted, so fewer, not less."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "Use \"fewer\" with things you can count: \"fewer complaints\". Use \"less\" with uncountable nouns: \"less time\".",
+        "ja": "数えられるものには fewer を使います：fewer complaints。不可算名詞には less：less time。",
+        "ja_en": "For things you can count use fewer: fewer complaints. For uncountable nouns, less: less time.",
+        "ms": "Gunakan \"fewer\" untuk benda yang boleh dikira: \"fewer complaints\". Gunakan \"less\" untuk kata nama tidak boleh dikira: \"less time\"."
+       },
+       "fix": "We received fewer complaints this year.",
+       "review": "\"Less\" with plural nouns (\"less complaints\") is common in everyday speech; careful and written English uses \"fewer\"."
+      }
+     ]
+    },
+    {
+     "id": "num-l23",
+     "kind": "slip",
+     "band": 3,
+     "context": "Presenting next year's target",
+     "options": [
+      {
+       "text": "Our target for next year is 50,000 units.",
+       "meaning": {
+        "en": "target = the number we plan to reach.",
+        "ja": "target ＝ 達成を目指す数字。",
+        "ja_en": "target = the number we aim to reach."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "That's an increase of about 15%.",
+       "meaning": {
+        "en": "an increase of 15% = 'of' gives the size of the change.",
+        "ja": "an increase of 15% ＝ of で変化の大きさを示す。",
+        "ja_en": "an increase of 15% = of shows the size of the change."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "We hope to reach it in early of October.",
+       "meaning": {
+        "en": "in early October = no 'of' after 'early'; or 'at the beginning of October'.",
+        "ja": "in early October ＝ early のあとに of はつけない。または at the beginning of October。",
+        "ja_en": "in early October = no of after early. Or at the beginning of October."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Say \"in early October\" or \"at the beginning of October\", not \"early of\".",
+        "ja": "early of ではなく、in early October か at the beginning of October と言います。",
+        "ja_en": "Not early of, but in early October or at the beginning of October.",
+        "ms": "Sebut \"in early October\" atau \"at the beginning of October\", bukan \"early of\"."
+       },
+       "fix": "We hope to reach it in early October."
+      },
+      {
+       "text": "We'll share an update at the end of each quarter.",
+       "meaning": {
+        "en": "at the end of each quarter = every three months, on the last day.",
+        "ja": "at the end of each quarter ＝ 3か月ごとの終わりに。",
+        "ja_en": "at the end of each quarter = at the end of every three months."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "10月の初め has の, which turns into \"of\". English says \"in early October\" without \"of\", or \"at the beginning of October\".",
+      "ja": "「10月の初め」の「の」が of になりがちです。英語では of をつけずに in early October、または at the beginning of October と言います。",
+      "ja_en": "The no in 'the beginning of October' tends to become of. In English say in early October without of, or at the beginning of October.",
+      "ms": "10月の初め ada の, yang menjadi \"of\". Bahasa Inggeris menyebut \"in early October\" tanpa \"of\", atau \"at the beginning of October\"."
+     }
+    },
+    {
+     "id": "num-l24",
+     "kind": "choice",
+     "band": 2,
+     "context": "49% of customers are in Selangor",
+     "prompt": "Which ways of saying it work?",
+     "options": [
+      {
+       "text": "Almost half of our customers are in Selangor.",
+       "meaning": {
+        "en": "almost half = a little less than 50%.",
+        "ja": "almost half ＝ 50%を少し下回る。",
+        "ja_en": "almost half = a little under 50%."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Just under half of our customers are in Selangor.",
+       "meaning": {
+        "en": "just under half = slightly less than 50%.",
+        "ja": "just under half ＝ 半分をわずかに下回る。",
+        "ja_en": "just under half = slightly below half."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Getting on for half of our customers are in Selangor.",
+       "meaning": {
+        "en": "getting on for = nearly (informal British English).",
+        "ja": "getting on for ＝ ほぼ（くだけたイギリス英語）。",
+        "ja_en": "getting on for = nearly (informal British English)."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Almost half of our customer are in Selangor.",
+       "meaning": {
+        "en": "half of our customers = a part of a group needs the plural noun.",
+        "ja": "half of our customers ＝ 集団の一部を言うときは複数形の名詞。",
+        "ja_en": "half of our customers = part of a group needs a plural noun."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "\"Half of our...\" needs a plural noun here: \"half of our customers are\".",
+        "ja": "ここでは half of our... のあとに複数名詞が必要です：half of our customers are。",
+        "ja_en": "Here half of our... needs a plural noun: half of our customers are.",
+        "ms": "\"Half of our...\" memerlukan kata nama jamak di sini: \"half of our customers are\"."
+       },
+       "fix": "Almost half of our customers are in Selangor."
+      }
+     ]
+    },
+    {
+     "id": "num-l25",
+     "kind": "pair",
+     "band": 4,
+     "context": "Exports compared with last year",
+     "options": [
+      {
+       "text": "Exports to Japan were up 7% year on year.",
+       "meaning": {
+        "en": "year on year = compared with the same time last year.",
+        "ja": "year on year ＝ 前年同期比で。",
+        "ja_en": "year on year = compared with the same period last year."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Exports to Japan were up 7% year to year.",
+       "meaning": {
+        "en": "year on year = the fixed business phrase for 'compared with last year'.",
+        "ja": "year on year ＝ 「前年比」を表す決まったビジネス表現。",
+        "ja_en": "year on year = the set business phrase for 'compared with last year'."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "The fixed phrase is \"year on year\" (or \"compared with last year\").",
+        "ja": "決まった言い方は year on year（または compared with last year）です。",
+        "ja_en": "The set phrase is year on year (or compared with last year).",
+        "ms": "Frasa tetapnya ialah \"year on year\" (atau \"compared with last year\")."
+       },
+       "fix": "Exports to Japan were up 7% year on year.",
+       "review": "\"From year to year\" exists (meaning each year), and \"year-to-date\" is a different measure; \"up 7% year to year\" is non-standard but could be understood."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now speak for longer: present a chart, then explain a problem number to head office. Use the questions as a guide.",
+    "ja": "今度は長めに話します。グラフを発表し、そのあと問題のある数字を本社に説明します。質問を手がかりにしましょう。",
+    "ja_en": "Now speak longer. Present a graph, then explain a problem number to head office. Use the questions as clues.",
+    "ms": "Sekarang bercakap lebih lama: bentangkan carta, kemudian terangkan angka bermasalah kepada ibu pejabat. Gunakan soalan sebagai panduan."
+   },
+   "teacher": {
+    "en": "Pairs: one presents, one plays the manager and asks one hard question. Swap for the second task.",
+    "ja": "ペアで、1人が発表し、1人が上司役になって難しい質問を1つします。2つ目の課題では交代します。",
+    "ja_en": "In pairs, one presents, and one plays the boss and asks one difficult question. Switch for the second task.",
+    "ms": "Berpasangan: seorang membentang, seorang lagi menjadi pengurus dan bertanya satu soalan sukar. Bertukar untuk tugasan kedua."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "num-f1",
+     "band": 3,
+     "task": {
+      "en": "Present this chart. Monthly sales (RM, thousands): Jan 420, Feb 430, Mar 510, Apr 505, May 500, Jun 460. Describe the trend, give one comparison and round one number.",
+      "ja": "このグラフを発表しましょう。月別売上（千リンギット）：1月420、2月430、3月510、4月505、5月500、6月460。傾向を説明し、比較を1つ、丸めた数字を1つ使いましょう。",
+      "ja_en": "Present this graph. Monthly sales (thousand ringgit): January 420, February 430, March 510, April 505, May 500, June 460. Explain the trend, use one comparison and one rounded number.",
+      "ms": "Bentangkan carta ini. Jualan bulanan (RM, ribu): Jan 420, Feb 430, Mac 510, Apr 505, Mei 500, Jun 460. Terangkan trend, beri satu perbandingan dan bundarkan satu nombor."
+     },
+     "questions": [
+      "What happened between February and March?",
+      "What happened from March to May, and then in June?",
+      "How does June compare with January?"
+     ],
+     "phrases": [
+      "rose sharply / fell slightly",
+      "levelled off",
+      "compared with...",
+      "roughly / just under / just over",
+      "Overall,..."
+     ],
+     "models": {
+      "2": "Sales went up a lot in March. Then they stayed the same until May. In June they went down. June was higher than January, about RM40,000 more.",
+      "3": "Sales rose slightly in February and then sharply in March, to RM510,000. They levelled off at around RM500,000 in April and May, and fell in June to RM460,000. Compared with January, June was up roughly 10%.",
+      "4": "After a slow start, sales jumped in March, by almost a fifth, to RM510,000. They then levelled off at about half a million for April and May before dropping back in June to RM460,000, mainly because of the long holiday. Overall, though, June was still around 10% up on January."
+     }
+    },
+    {
+     "id": "num-f2",
+     "kind": "spot",
+     "band": 3,
+     "context": "Describing growth in ringgit",
+     "options": [
+      {
+       "text": "Sales increased from RM2 million to RM2.5 millions.",
+       "meaning": {
+        "en": "RM2.5 million = 'million' stays singular after any number, even with a decimal.",
+        "ja": "RM2.5 million ＝ 小数でも、数のあとの million は単数のまま。",
+        "ja_en": "RM2.5 million = million stays singular after any number, even decimals."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "\"Million\" stays singular after a number, even a decimal: \"RM2.5 million\".",
+        "ja": "小数でも、数のあとの million は単数のままです：RM2.5 million。",
+        "ja_en": "Even with decimals, million after a number stays singular: RM2.5 million.",
+        "ms": "\"Million\" kekal tunggal selepas nombor, walaupun perpuluhan: \"RM2.5 million\"."
+       },
+       "fix": "Sales increased from RM2 million to RM2.5 million."
+      },
+      {
+       "text": "Sales increased from RM2 million to RM2.5 million.",
+       "meaning": {
+        "en": "from … to = the start and end of the change.",
+        "ja": "from … to ＝ 変化の始まりと終わり。",
+        "ja_en": "from … to = the start and end of the change."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Sales grew from RM2 million to RM2.5 million, a rise of 25%.",
+       "meaning": {
+        "en": "a rise of 25% = 'of' gives the size of the change.",
+        "ja": "a rise of 25% ＝ of で変化の大きさを示す。",
+        "ja_en": "a rise of 25% = of shows the size of the change."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "num-f3",
+     "band": 4,
+     "task": {
+      "en": "Head office in Tokyo asks why costs are 10% over budget. Explain the trend, compare with last year, and give a rough estimate for next quarter.",
+      "ja": "東京本社から、なぜコストが予算を10%上回っているのかと聞かれました。傾向を説明し、前年と比べ、次の四半期のおおよその見込みを言いましょう。",
+      "ja_en": "The Tokyo head office asks why costs are 10% over budget. Explain the trend, compare with the previous year, and give a rough forecast for the next quarter.",
+      "ms": "Ibu pejabat di Tokyo bertanya mengapa kos 10% melebihi bajet. Terangkan trend, bandingkan dengan tahun lepas, dan beri anggaran kasar untuk suku tahun hadapan."
+     },
+     "questions": [
+      "When did costs start to rise, and why?",
+      "How do they compare with last year?",
+      "What do you expect next quarter?"
+     ],
+     "phrases": [
+      "Costs have risen since...",
+      "mainly because of...",
+      "Compared with last year,...",
+      "We expect... to...",
+      "in the region of..."
+     ],
+     "models": {
+      "2": "Costs went up in May because shipping prices went up. They are higher than last year. Next quarter, we expect costs to go down a little.",
+      "3": "Costs have risen since May, mainly because of higher shipping prices from Port Klang. Compared with last year, they're up about 12%. We've changed to a new shipping company, so next quarter we expect costs to fall slightly, to roughly 5% over budget.",
+      "4": "That's a fair point. Costs have risen steadily since May, and the rise has been largely driven by shipping rates, which are up nearly 30% year on year. Compared with last year, total costs are around 12% higher. We've now signed with a new forwarder, so we expect the gap to narrow next quarter, to somewhere in the region of 4 to 5% over budget."
+     }
+    },
+    {
+     "id": "num-f4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Answering a question after your talk",
+     "options": [
+      {
+       "text": "Sorry, I don't know the exact number, but is about 300.",
+       "meaning": {
+        "en": "it's about 300 = after 'but', the new clause still needs 'it'.",
+        "ja": "it's about 300 ＝ but のあとの節にも主語 it が必要。",
+        "ja_en": "it's about 300 = the clause after but also needs it."
+       },
+       "verdict": "wrong",
+       "error": "dropped_subject",
+       "note": {
+        "en": "The second part needs its own subject: \"but it's about 300\".",
+        "ja": "後半にも主語が必要です：but it's about 300。",
+        "ja_en": "The second part needs a subject too: but it's about 300.",
+        "ms": "Bahagian kedua memerlukan subjeknya sendiri: \"but it's about 300\"."
+       },
+       "fix": "Sorry, I don't know the exact number, but it's about 300."
+      },
+      {
+       "text": "Sorry, I don't know the exact number, but it's about 300.",
+       "meaning": {
+        "en": "the exact number = the precise figure; 'about' gives an estimate.",
+        "ja": "the exact number ＝ 正確な数字。about で見込みを言う。",
+        "ja_en": "the exact number = the precise figure. about gives an estimate."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I don't have the exact figure to hand, but it's roughly 300.",
+       "meaning": {
+        "en": "to hand = with me now, ready to use.",
+        "ja": "to hand ＝ 今手元にある。",
+        "ja_en": "to hand = available right now."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "Look back at today's phrases, then do the five-item exit check.",
+    "ja": "今日の表現をふり返ってから、5問の確認テストをしましょう。",
+    "ja_en": "Look back at today's expressions, then do the five-question check test.",
+    "ms": "Lihat semula frasa hari ini, kemudian buat semakan keluar lima soalan."
+   },
+   "teacher": {
+    "en": "Go back to the two numbers from the warm-up. Ask the room to describe them with \"roughly\" and \"compared with\".",
+    "ja": "ウォームアップの2つの数字に戻り、roughly と compared with を使って説明してもらいましょう。",
+    "ja_en": "Go back to the two numbers from the warm-up and have the class explain them with roughly and compared with.",
+    "ms": "Kembali kepada dua angka daripada sesi memanaskan badan. Minta kelas menerangkannya dengan \"roughly\" dan \"compared with\"."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "num-m2",
+     "title": {
+      "en": "Today's five rules",
+      "ja": "今日の5つのルール",
+      "ja_en": "Today's five rules",
+      "ms": "Lima peraturan hari ini"
+     },
+     "points": [
+      {
+       "en": "\"By\" for the change, \"to\" for the new level: \"rose by 8%\", \"rose to RM5 million\".",
+       "ja": "変化には by、新しい水準には to：rose by 8%、rose to RM5 million。",
+       "ja_en": "by for the change, to for the new level: rose by 8%, rose to RM5 million.",
+       "ms": "\"By\" untuk perubahan, \"to\" untuk paras baharu: \"rose by 8%\", \"rose to RM5 million\"."
+      },
+      {
+       "en": "No \"-s\" after a number: \"five million\", \"two hundred\". But \"every month\", \"many units\".",
+       "ja": "数のあとは -s なし：five million、two hundred。ただし every month、many units。",
+       "ja_en": "No -s after a number: five million, two hundred. But every month, many units.",
+       "ms": "Tiada \"-s\" selepas nombor: \"five million\", \"two hundred\". Tetapi \"every month\", \"many units\"."
+      },
+      {
+       "en": "Finished time, past simple (\"last quarter\"); up to now, present perfect (\"since April\").",
+       "ja": "終わった時は過去形（last quarter）、今までは現在完了（since April）。",
+       "ja_en": "Finished time: past simple (last quarter). Up to now: present perfect (since April).",
+       "ms": "Masa yang sudah tamat, past simple (\"last quarter\"); hingga kini, present perfect (\"since April\")."
+      },
+      {
+       "en": "Round before the number: \"roughly 10,000\", \"just under half\".",
+       "ja": "丸めることばは数の前：roughly 10,000、just under half。",
+       "ja_en": "Rounding words before the number: roughly 10,000, just under half.",
+       "ms": "Perkataan pembundaran sebelum nombor: \"roughly 10,000\", \"just under half\"."
+      },
+      {
+       "en": "Not Japanese-English: \"ups and downs\", \"pay rise\".",
+       "ja": "和製英語は使わない：ups and downs、pay rise。",
+       "ja_en": "Don't use Japanese-made English: ups and downs, pay rise.",
+       "ms": "Bukan bahasa Inggeris buatan Jepun: \"ups and downs\", \"pay rise\"."
+      }
+     ]
+    },
+    {
+     "id": "num-e1",
+     "kind": "pair",
+     "band": 2,
+     "context": "A rise in orders",
+     "options": [
+      {
+       "text": "Orders went up by 6% in May.",
+       "meaning": {
+        "en": "went up by 6% = 'by' gives the size of the rise.",
+        "ja": "went up by 6% ＝ by で上昇の大きさを示す。",
+        "ja_en": "went up by 6% = by shows the size of the rise."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Orders went up at 6% in May.",
+       "meaning": {
+        "en": "went up by 6% = the amount of change takes 'by'.",
+        "ja": "went up by 6% ＝ 変化の量には by。",
+        "ja_en": "went up by 6% = the amount of change takes by."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "The amount of a change takes \"by\": \"Orders went up by 6%.\"",
+        "ja": "変化の量には by を使います：Orders went up by 6%.",
+        "ja_en": "The amount of change takes by: Orders went up by 6%.",
+        "ms": "Jumlah perubahan menggunakan \"by\": \"Orders went up by 6%.\""
+       },
+       "fix": "Orders went up by 6% in May."
+      }
+     ]
+    },
+    {
+     "id": "num-e2",
+     "kind": "pair",
+     "band": 2,
+     "context": "The cost of a new line",
+     "options": [
+      {
+       "text": "The new line cost three million ringgit.",
+       "meaning": {
+        "en": "three million = no '-s' on 'million' after a number.",
+        "ja": "three million ＝ 数のあとの million に -s はつけない。",
+        "ja_en": "three million = no -s on million after a number."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "The new line cost three millions ringgit.",
+       "meaning": {
+        "en": "three million = 'million' stays singular after a number.",
+        "ja": "three million ＝ 数のあとの million は単数のまま。",
+        "ja_en": "three million = million stays singular after a number."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "After a number, \"million\" takes no \"-s\": \"three million ringgit\".",
+        "ja": "数のあとの million に -s はつけません：three million ringgit。",
+        "ja_en": "After a number, million takes no -s: three million ringgit.",
+        "ms": "Selepas nombor, \"million\" tiada \"-s\": \"three million ringgit\"."
+       },
+       "fix": "The new line cost three million ringgit."
+      }
+     ]
+    },
+    {
+     "id": "num-e3",
+     "kind": "choice",
+     "band": 3,
+     "context": "Sales since January",
+     "prompt": "Which ones work?",
+     "options": [
+      {
+       "text": "Sales have gone up since January.",
+       "meaning": {
+        "en": "have gone up since = rising from January up to now.",
+        "ja": "have gone up since ＝ 1月から今まで上がっている。",
+        "ja_en": "have gone up since = has been rising from January until now."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Sales have risen steadily since January.",
+       "meaning": {
+        "en": "risen steadily = gone up at an even speed.",
+        "ja": "risen steadily ＝ 一定のペースで上がった。",
+        "ja_en": "risen steadily = rose at a steady pace."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Sales went up since January.",
+       "meaning": {
+        "en": "since January = up to now, so 'have gone up'.",
+        "ja": "since January ＝ 今までのことなので have gone up。",
+        "ja_en": "since January = up to now, so have gone up."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "\"Since\" means up to now: use the present perfect, \"have gone up\".",
+        "ja": "since は「今まで」なので現在完了を使います：have gone up。",
+        "ja_en": "since means 'up to now', so use present perfect: have gone up.",
+        "ms": "\"Since\" bermaksud hingga kini: gunakan present perfect, \"have gone up\"."
+       },
+       "fix": "Sales have gone up since January."
+      }
+     ]
+    },
+    {
+     "id": "num-e4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Rounding your customer numbers",
+     "options": [
+      {
+       "text": "We have 1,000 roughly customers.",
+       "meaning": {
+        "en": "roughly 1,000 = 'roughly' goes before the number.",
+        "ja": "roughly 1,000 ＝ roughly は数の前。",
+        "ja_en": "roughly 1,000 = roughly goes before the number."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "Put \"roughly\" before the number: \"roughly 1,000 customers\".",
+        "ja": "roughly は数の前に置きます：roughly 1,000 customers。",
+        "ja_en": "Put roughly before the number: roughly 1,000 customers.",
+        "ms": "Letakkan \"roughly\" sebelum nombor: \"roughly 1,000 customers\"."
+       },
+       "fix": "We have roughly 1,000 customers."
+      },
+      {
+       "text": "We have roughly 1,000 customers.",
+       "meaning": {
+        "en": "roughly = about, not exact.",
+        "ja": "roughly ＝ だいたい。正確ではない。",
+        "ja_en": "roughly = approximately. Not exact."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "We have just over 1,000 customers.",
+       "meaning": {
+        "en": "just over = a little more than.",
+        "ja": "just over ＝ ～を少し上回る。",
+        "ja_en": "just over = a little more than ~."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "num-e5",
+     "kind": "slip",
+     "band": 3,
+     "context": "A short monthly report",
+     "options": [
+      {
+       "text": "Let's look at the figures for May.",
+       "meaning": {
+        "en": "the figures for May = May's numbers.",
+        "ja": "the figures for May ＝ 5月の数字。",
+        "ja_en": "the figures for May = May's numbers."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Compared with April, costs were up slightly.",
+       "meaning": {
+        "en": "compared with April = April is the point of comparison.",
+        "ja": "compared with April ＝ 4月と比べて。",
+        "ja_en": "compared with April = compared to April."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "There was big drop in returns.",
+       "meaning": {
+        "en": "a big drop = one drop; a singular countable noun needs 'a'.",
+        "ja": "a big drop ＝ 1つの減少。単数の可算名詞には a。",
+        "ja_en": "a big drop = one drop. A singular countable noun takes a."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "\"Drop\" here is one countable thing: \"There was a big drop in returns.\"",
+        "ja": "ここでの drop は数えられる1つのものです：There was a big drop in returns.",
+        "ja_en": "Here drop is one countable thing: There was a big drop in returns.",
+        "ms": "\"Drop\" di sini satu benda boleh dikira: \"There was a big drop in returns.\""
+       },
+       "fix": "There was a big drop in returns."
+      },
+      {
+       "text": "Overall, it was a good month.",
+       "meaning": {
+        "en": "Overall = looking at everything together.",
+        "ja": "Overall ＝ 全体として。",
+        "ja_en": "Overall = taken as a whole."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese has no \"a\", so it is easy to drop before a phrase like \"big drop\". A single countable noun needs \"a\" or \"the\".",
+      "ja": "日本語には a がないので、「大きな減少」 のような語句の前で落としがちです。単数の可算名詞には a か the が必要です。",
+      "ja_en": "Japanese has no a, so it tends to be dropped before phrases like big drop. A singular countable noun needs a or the.",
+      "ms": "Bahasa Jepun tiada \"a\", jadi ia mudah tertinggal sebelum frasa seperti \"big drop\". Kata nama tunggal boleh dikira memerlukan \"a\" atau \"the\"."
+     }
+    }
+   ]
+  }
+ ]
+}
