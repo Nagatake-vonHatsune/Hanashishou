@@ -12,7 +12,7 @@ import type { PackData, SentenceBuilderData } from '../content/types';
 import { fixDisplay, itemScore, parseFix, tx, txIn } from './logic';
 import type { BuildItem, ChooseItem, FixItem, GrammarItem, GrammarPack, Option } from './types';
 import { useFocusKeys } from './keys';
-import { bandLabel } from './ui';
+import { bandLabel, Meaning } from './ui';
 
 function shuffledIdx(n: number, seed: string) {
   // Stable per item, so options do not jump on re-render.
@@ -45,7 +45,7 @@ function Rule({ item }: { item: GrammarItem }) {
   );
 }
 
-/** Every option with its one-line explanation, the right one first. */
+/** Every option with its meaning and one-line explanation, the right one first (whatever the learner picked). */
 function AllWhys({ options, label }: { options: Option[]; label: (o: Option) => string }) {
   const profile = useProfile();
   return (
@@ -53,6 +53,7 @@ function AllWhys({ options, label }: { options: Option[]; label: (o: Option) => 
       {options.map((o, i) => (
         <li key={i} class={i === 0 ? 'right' : 'wrong'}>
           <strong>{i === 0 ? '✓' : '✗'} {label(o)}</strong>
+          <Meaning value={o.meaning} />
           <BilingualText value={tx(o.why, profile.settings.supportLang)} />
         </li>
       ))}

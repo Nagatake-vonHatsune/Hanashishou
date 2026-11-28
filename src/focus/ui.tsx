@@ -6,7 +6,9 @@ import { update } from '../store';
 import { pickRound, type RoundMode } from './logic';
 import { recordsFor, unitRecord } from './record';
 import { cl, t } from '../i18n';
-import type { FocusBand, FocusPack, FocusPackMeta } from './types';
+import { BilingualText } from '../nodes/BilingualText';
+import { tx } from './logic';
+import type { FocusBand, FocusPack, FocusPackMeta, Text3 } from './types';
 
 export const ICON_FOCUS = '🎯';
 
@@ -20,6 +22,18 @@ export function BandChips({ bands }: { bands: FocusBand[] }) {
         <span key={b} class={`focus-band b${b}`}>{bandLabel(b)}</span>
       ))}
     </span>
+  );
+}
+
+/** An option's meaning: the key word or phrase, what it means here, and why it works or does not fit. Shown for
+ *  every option once the answer is in (lessons, grammar packs, emails), whatever the learner picked. */
+export function Meaning({ value }: { value?: Text3 }) {
+  const profile = useProfile();
+  if (!value?.en) return null;
+  return (
+    <div class="lesson-meaning" data-testid="option-meaning">
+      <BilingualText value={tx(value, profile.settings.supportLang)} class="small" />
+    </div>
   );
 }
 

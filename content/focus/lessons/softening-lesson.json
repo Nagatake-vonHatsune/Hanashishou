@@ -73,11 +73,21 @@
      "options": [
       {
        "text": "Would it be possible to move the meeting to Friday?",
+       "meaning": {
+        "en": "Would it be possible to…? = a polite request; 'it' is the needed subject.",
+        "ja": "Would it be possible to…? ＝ 丁寧な依頼。主語 it が必要。",
+        "ja_en": "Would it be possible to…? = a polite request. The subject it is needed."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "Would be possible to move the meeting to Friday?",
+       "meaning": {
+        "en": "would it be possible = is it possible (polite); English needs the subject 'it'.",
+        "ja": "would it be possible ＝ 可能でしょうか（丁寧）。英語には主語 it が必要。",
+        "ja_en": "would it be possible = would it be possible (polite). English needs the subject it."
+       },
        "verdict": "wrong",
        "error": "dropped_subject",
        "note": {
@@ -97,11 +107,21 @@
      "options": [
       {
        "text": "If the parts arrive late again, we'll need another supplier.",
+       "meaning": {
+        "en": "if … arrive = a real possible future; present tense after 'if'.",
+        "ja": "if … arrive ＝ 実際にあり得る未来。if の後は現在形。",
+        "ja_en": "if … arrive = a future that could really happen. Present tense after if."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "If the parts will arrive late again, we'll need another supplier.",
+       "meaning": {
+        "en": "will = the future; after 'if' for a condition, use the present: 'If the parts arrive'.",
+        "ja": "will ＝ 未来。条件の if の後は現在形：If the parts arrive。",
+        "ja_en": "will = future. After a conditional if, present tense: If the parts arrive."
+       },
        "verdict": "wrong",
        "error": "tense",
        "note": {
@@ -121,13 +141,22 @@
      "options": [
       {
        "text": "Hi Ms Tan,",
+       "meaning": {
+        "en": "Hi Ms Tan = a friendly but respectful greeting for your manager.",
+        "ja": "Hi Ms Tan ＝ 上司への親しみがありつつ礼儀正しいあいさつ。",
+        "ja_en": "Hi Ms Tan = a friendly yet polite greeting to a boss."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "I want Friday off.",
-       "verdict": "wrong",
-       "error": "too_direct",
+       "meaning": {
+        "en": "I want = a demand; good English, but too blunt when asking your manager.",
+        "ja": "I want ＝ 要求。英語としては正しいが、上司へのお願いにはストレートすぎる。",
+        "ja_en": "I want = a demand. Correct as English, but too straight for a request to your boss."
+       },
+       "verdict": "blunt",
        "note": {
         "en": "Grammatical, but \"I want\" sounds like a demand to a manager. Ask: \"I was wondering if I could take Friday off.\"",
         "ja": "文法は正しいですが、上司に I want と言うと要求に聞こえます。I was wondering if I could take Friday off. と頼みましょう。",
@@ -138,11 +167,21 @@
       },
       {
        "text": "My sister is getting married in Ipoh.",
+       "meaning": {
+        "en": "is getting married = a wedding already planned; gives a good reason.",
+        "ja": "is getting married ＝ すでに決まっている結婚式。きちんとした理由になる。",
+        "ja_en": "is getting married = a wedding already set. A proper reason."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "I've already finished the monthly report.",
+       "meaning": {
+        "en": "have already finished = done before now; shows the work is covered.",
+        "ja": "have already finished ＝ もう終わっている。仕事に支障がないことを示す。",
+        "ja_en": "have already finished = already done. Shows the work won't be affected."
+       },
        "verdict": "correct",
        "band": 2
       }
@@ -253,29 +292,49 @@
      "options": [
       {
        "text": "Could you send the samples by Friday?",
+       "meaning": {
+        "en": "Could you…? = a polite request; 'by Friday' gives the deadline.",
+        "ja": "Could you…? ＝ 丁寧な依頼。by Friday で締め切りを示す。",
+        "ja_en": "Could you…? = a polite request. by Friday shows the deadline."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "Would it be possible to send the samples by Friday? We'd like to test them before the meeting.",
+       "meaning": {
+        "en": "Would it be possible…? = a softer request; the reason makes it easier to say yes.",
+        "ja": "Would it be possible…? ＝ よりやわらかい依頼。理由があると相手は応じやすい。",
+        "ja_en": "Would it be possible…? = a softer request. With a reason, the other person finds it easier to agree."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "I was wondering if you might be able to send the samples by Friday, as we'd like to test them first.",
+       "meaning": {
+        "en": "I was wondering if = a very gentle way to ask; 'might be able to' softens it further.",
+        "ja": "I was wondering if ＝ とても控えめな頼み方。might be able to でさらにやわらげる。",
+        "ja_en": "I was wondering if = a very modest way of asking. might be able to softens it further."
+       },
        "verdict": "correct",
        "band": 4
       },
       {
        "text": "Send the samples by Friday.",
-       "verdict": "wrong",
-       "error": "too_direct",
+       "meaning": {
+        "en": "Send … by Friday = a bare order; good English, but too blunt for a supplier.",
+        "ja": "Send … by Friday ＝ むき出しの命令。英語としては正しいが、取引先にはストレートすぎる。",
+        "ja_en": "Send … by Friday = a bare order. Correct as English, but too straight for a business partner."
+       },
+       "verdict": "blunt",
        "note": {
         "en": "Grammatical, but a bare order to a business partner sounds rude. Ask: \"Could you...?\" or \"Would it be possible to...?\"",
         "ja": "文法は正しいですが、取引先へのむき出しの命令は失礼に聞こえます。Could you...? や Would it be possible to...? と頼みましょう。",
         "ja_en": "The grammar is correct, but a bare order to a business partner sounds rude. Ask with Could you...? or Would it be possible to...?",
         "ms": "Tatabahasanya betul, tetapi arahan terus kepada rakan niaga kedengaran kasar. Minta: \"Could you...?\" atau \"Would it be possible to...?\""
-       }
+       },
+       "fix": "Could you send the samples by Friday?"
       }
      ]
     },
@@ -287,11 +346,21 @@
      "options": [
       {
        "text": "I was wondering if you could give us a small discount.",
+       "meaning": {
+        "en": "if you could = inside 'I was wondering if', subject before verb; soft and polite.",
+        "ja": "if you could ＝ I was wondering if の中なので主語→動詞。やわらかく丁寧。",
+        "ja_en": "if you could = inside I was wondering if, so subject → verb. Soft and polite."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "I was wondering if could you give us a small discount.",
+       "meaning": {
+        "en": "if you could = the order inside 'I was wondering if…'; not question order 'could you'.",
+        "ja": "if you could ＝ I was wondering if… の中の語順。疑問文の語順 could you にしない。",
+        "ja_en": "if you could = the word order inside I was wondering if…. Don't use the question order could you."
+       },
        "verdict": "wrong",
        "error": "word_order",
        "note": {
@@ -311,6 +380,11 @@
      "options": [
       {
        "text": "If we will move the launch to May, we will have more time to test.",
+       "meaning": {
+        "en": "if you will = if you are willing (a request); for a plan, say 'If we move…'.",
+        "ja": "if you will ＝ もし～してくださるなら（依頼）。計画なら If we move… と言う。",
+        "ja_en": "if you will = if you would be willing to ~ (a request). For a plan, say If we move…."
+       },
        "verdict": "wrong",
        "error": "tense",
        "note": {
@@ -318,15 +392,26 @@
         "ja": "計画を言う if のあとに will は使いません：If we move...、やわらかい提案なら If we moved...",
         "ja_en": "Don't use will after if for a plan: If we move..., and for a soft proposal If we moved...",
         "ms": "Jangan gunakan \"will\" selepas \"if\" untuk rancangan: \"If we move...\" atau, sebagai cadangan lebih lembut, \"If we moved...\""
-       }
+       },
+       "decision": "Keep as it is (Sam, 28 Nov 2026). The meaning note says \"if you will = if you are willing\"."
       },
       {
        "text": "If we move the launch to May, we'll have more time to test.",
+       "meaning": {
+        "en": "if we move = a real option; present after 'if', 'will' in the result.",
+        "ja": "if we move ＝ 実際にあり得る選択肢。if の後は現在形、結果に will。",
+        "ja_en": "if we move = an option that could really happen. Present tense after if, will in the result."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "If we moved the launch to May, we'd have more time to test.",
+       "meaning": {
+        "en": "if we moved … we'd = a less certain idea; sounds softer as a proposal.",
+        "ja": "if we moved … we'd ＝ 確実ではない考え。提案としてやわらかく聞こえる。",
+        "ja_en": "if we moved … we'd = an idea that isn't certain. Sounds softer as a proposal."
+       },
        "verdict": "correct",
        "band": 3
       }
@@ -340,21 +425,41 @@
      "options": [
       {
        "text": "Thank you for the invitation.",
+       "meaning": {
+        "en": "invitation = a request to come; thanking first is polite.",
+        "ja": "invitation ＝ 招待。まずお礼を言うのが丁寧。",
+        "ja_en": "invitation = invitation. Saying thanks first is polite."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "I'm afraid 2 p.m. would be difficult for us.",
+       "meaning": {
+        "en": "I'm afraid … would be difficult = a polite 'no'; softer than 'we can't'.",
+        "ja": "I'm afraid … would be difficult ＝ 丁寧な断り。we can't よりやわらかい。",
+        "ja_en": "I'm afraid … would be difficult = a polite refusal. Softer than we can't."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "Could we make it 4 p.m. instead?",
+       "meaning": {
+        "en": "make it = change the time to; 'instead' offers another option.",
+        "ja": "make it ＝ （時間を）～にする。instead で代わりの案を示す。",
+        "ja_en": "make it = make it (the time) ~. instead shows an alternative."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "Could you tell me what time are you free on Thursday?",
+       "meaning": {
+        "en": "what time you are free = the order inside 'Could you tell me'; not 'are you'.",
+        "ja": "what time you are free ＝ Could you tell me の中の語順。are you にしない。",
+        "ja_en": "what time you are free = the word order inside Could you tell me. Not are you."
+       },
        "verdict": "wrong",
        "error": "word_order",
        "note": {
@@ -400,24 +505,39 @@
      "options": [
       {
        "text": "Sorry, I can't today. Maybe tomorrow?",
+       "meaning": {
+        "en": "Maybe tomorrow? = offering another time; a short 'sorry' keeps it friendly.",
+        "ja": "Maybe tomorrow? ＝ 別の時間の提案。短い sorry で感じよく保つ。",
+        "ja_en": "Maybe tomorrow? = suggesting another time. A short sorry keeps it pleasant."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "I'm afraid I can't today, but I could help you with it tomorrow morning.",
+       "meaning": {
+        "en": "I'm afraid = a polite way to say no; 'I could help' offers something instead.",
+        "ja": "I'm afraid ＝ 丁寧な断り方。I could help で代わりの手助けを申し出る。",
+        "ja_en": "I'm afraid = a polite way to refuse. I could help offers help instead."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "No. I am busy.",
-       "verdict": "wrong",
-       "error": "too_direct",
+       "meaning": {
+        "en": "No. I am busy. = a flat refusal; good English, but cold to a colleague.",
+        "ja": "No. I am busy. ＝ そっけない断り。英語としては正しいが、同僚には冷たい。",
+        "ja_en": "No. I am busy. = a curt refusal. Correct as English, but cold to a colleague."
+       },
+       "verdict": "blunt",
        "note": {
         "en": "Grammatical, but cold. Say sorry, give a short reason and offer something: \"I'm afraid I can't today, but...\"",
         "ja": "文法は正しいですが、冷たく聞こえます。おわび、短い理由、代わりの提案をしましょう：I'm afraid I can't today, but...",
         "ja_en": "The grammar is correct, but it sounds cold. Apologise, give a short reason and an alternative: I'm afraid I can't today, but...",
         "ms": "Tatabahasanya betul, tetapi dingin. Minta maaf, beri sebab ringkas dan tawarkan sesuatu: \"I'm afraid I can't today, but...\""
-       }
+       },
+       "fix": "I'm afraid I can't today, but I could help you tomorrow."
       }
      ]
     },
@@ -429,11 +549,21 @@
      "options": [
       {
        "text": "Would you like a copy of the contract?",
+       "meaning": {
+        "en": "a copy = one copy; 'Would you like…?' is a polite offer.",
+        "ja": "a copy ＝ 1部。Would you like…? は丁寧な申し出。",
+        "ja_en": "a copy = one copy. Would you like…? is a polite offer."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "Would you like copy of the contract?",
+       "meaning": {
+        "en": "copy = one printed or digital version; countable, so 'a copy'.",
+        "ja": "copy ＝ 写し、1部。数えられる名詞なので a copy。",
+        "ja_en": "copy = a copy, one copy. A countable noun, so a copy."
+       },
        "verdict": "wrong",
        "error": "article",
        "note": {
@@ -453,6 +583,11 @@
      "options": [
       {
        "text": "If is possible, could you send the samples today?",
+       "meaning": {
+        "en": "if it is possible = if it can be done; it needs 'it', or just 'If possible'.",
+        "ja": "if it is possible ＝ もし可能なら。it が必要、または If possible だけにする。",
+        "ja_en": "if it is possible = if it is possible. It needs it, or just If possible."
+       },
        "verdict": "wrong",
        "error": "dropped_subject",
        "note": {
@@ -464,11 +599,21 @@
       },
       {
        "text": "If possible, could you send the samples today?",
+       "meaning": {
+        "en": "If possible = if it can be done; a short, fixed phrase with no subject.",
+        "ja": "If possible ＝ 可能なら。主語なしで使える短い決まり文句。",
+        "ja_en": "If possible = if possible. A short set phrase usable with no subject."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "Would it be possible to send the samples today?",
+       "meaning": {
+        "en": "Would it be possible…? = a polite request; 'it' is the subject.",
+        "ja": "Would it be possible…? ＝ 丁寧な依頼。it が主語。",
+        "ja_en": "Would it be possible…? = a polite request. it is the subject."
+       },
        "verdict": "correct",
        "band": 3
       }
@@ -483,16 +628,31 @@
      "options": [
       {
        "text": "Could you check the contract before Friday?",
+       "meaning": {
+        "en": "Could you…? = a polite request; fine for a senior colleague.",
+        "ja": "Could you…? ＝ 丁寧な依頼。先輩にも使える。",
+        "ja_en": "Could you…? = a polite request. Can be used with a senior colleague too."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "Would you mind checking the contract before Friday?",
+       "meaning": {
+        "en": "Would you mind + -ing = would it trouble you to…; very polite.",
+        "ja": "Would you mind + -ing ＝ ～していただけますか。とても丁寧。",
+        "ja_en": "Would you mind + -ing = would you be so kind as to ~. Very polite."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "Would you mind checking contract before Friday?",
+       "meaning": {
+        "en": "contract = a written agreement; countable, so 'the contract' (the one you mean).",
+        "ja": "contract ＝ 契約書。数えられる名詞なので（その）the contract。",
+        "ja_en": "contract = contract document. A countable noun, so the contract (that one)."
+       },
        "verdict": "wrong",
        "error": "article",
        "note": {
@@ -512,11 +672,21 @@
      "options": [
       {
        "text": "Would you mind if I opened the window?",
+       "meaning": {
+        "en": "Would you mind if I opened = may I… (polite); past tense after 'if'.",
+        "ja": "Would you mind if I opened ＝ ～してもいいですか（丁寧）。if の後は過去形。",
+        "ja_en": "Would you mind if I opened = may I ~ (polite). Past tense after if."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "Would you mind if I would open the window?",
+       "meaning": {
+        "en": "if I would open = not used here; after 'Would you mind if I…', use the past 'opened'.",
+        "ja": "if I would open ＝ ここでは使わない。Would you mind if I… の後は過去形 opened。",
+        "ja_en": "if I would open = not used here. After Would you mind if I…, the past tense opened."
+       },
        "verdict": "wrong",
        "error": "tense",
        "note": {
@@ -536,11 +706,21 @@
      "options": [
       {
        "text": "We'd like to order 500 units this month.",
+       "meaning": {
+        "en": "We'd like to = we want to (polite); a clear, polite opening.",
+        "ja": "We'd like to ＝ ～したい（丁寧）。明確で丁寧な切り出し。",
+        "ja_en": "We'd like to = want to ~ (polite). A clear, polite opener."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "If we order 500, can you give us some service?",
+       "meaning": {
+        "en": "service ≠ something free; it means the work a company does. Name the extra, like 'free delivery'.",
+        "ja": "service ≠ 無料のおまけ。会社が行う業務のこと。free delivery などおまけの中身を言う。",
+        "ja_en": "service ≠ a free extra. It means the work a company does. Say what the extra is, like free delivery."
+       },
        "verdict": "wrong",
        "error": "false_friend",
        "note": {
@@ -550,15 +730,26 @@
         "ms": "サービス dalam bahasa Jepun boleh bermaksud tambahan percuma. Dalam bahasa Inggeris, \"service\" ialah kerja yang dibuat oleh syarikat, jadi namakan tambahan itu."
        },
        "fix": "If we order 500, could you include free delivery?",
-       "review": "Grammatical if it means 'attend to us' or 'give us after-sales service'; wrong only as a translation of サービス (a free extra)."
+       "review": "Grammatical if it means 'attend to us' or 'give us after-sales service'; wrong only as a translation of サービス (a free extra).",
+       "decision": "Keep as it is (Sam, 28 Nov 2026). The meaning note says \"service ≠ something free\"."
       },
       {
        "text": "We could also sign a one-year contract.",
+       "meaning": {
+        "en": "could = a possible offer; makes the deal attractive without pushing.",
+        "ja": "could ＝ 可能性のある提案。押しつけずに取引を魅力的にする。",
+        "ja_en": "could = a possible offer. Makes the deal attractive without pushing."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "Let me know what you think.",
+       "meaning": {
+        "en": "Let me know what you think = please tell me your view; an open, friendly close.",
+        "ja": "Let me know what you think ＝ ご意見を聞かせてください。開かれた親しみのある結び。",
+        "ja_en": "Let me know what you think = please tell me your opinion. An open, friendly ending."
+       },
        "verdict": "correct",
        "band": 2
       }
@@ -579,16 +770,31 @@
      "options": [
       {
        "text": "If you reduce the price by 5%, we'll double the order.",
+       "meaning": {
+        "en": "by 5% = the size of the change; 'by' shows how much.",
+        "ja": "by 5% ＝ 変化の大きさ。by でどれだけかを示す。",
+        "ja_en": "by 5% = the size of the change. by shows how much."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "If you reduced the price by 5%, we could double the order.",
+       "meaning": {
+        "en": "if you reduced … we could = a softer, less certain offer; good in negotiation.",
+        "ja": "if you reduced … we could ＝ よりやわらかく、確定的でない提案。交渉に向く。",
+        "ja_en": "if you reduced … we could = a softer, less definite proposal. Good for negotiation."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "If you reduced the price for 5%, we could double the order.",
+       "meaning": {
+        "en": "by = shows the amount of change; 'reduce by 5%', not 'for 5%'.",
+        "ja": "by ＝ 変化の量を示す。reduce by 5% で、for 5% ではない。",
+        "ja_en": "by = shows the amount of change. reduce by 5%, not for 5%."
+       },
        "verdict": "wrong",
        "error": "preposition",
        "note": {
@@ -608,11 +814,21 @@
      "options": [
       {
        "text": "Could you give us some advice on the new tax rules?",
+       "meaning": {
+        "en": "advice = suggestions; uncountable, so 'some advice' with no -s.",
+        "ja": "advice ＝ 助言。数えられないので some advice で -s なし。",
+        "ja_en": "advice = advice. Can't be counted, so some advice without -s."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "Could you give us some advices on the new tax rules?",
+       "meaning": {
+        "en": "advice = suggestions; uncountable, so never 'advices' (say 'a piece of advice').",
+        "ja": "advice ＝ 助言。数えられないので advices とは言わない（a piece of advice）。",
+        "ja_en": "advice = advice. Can't be counted, so you don't say advices (a piece of advice)."
+       },
        "verdict": "wrong",
        "error": "plural",
        "note": {
@@ -632,22 +848,37 @@
      "options": [
       {
        "text": "Your price is too high. Change it.",
-       "verdict": "wrong",
-       "error": "too_direct",
+       "meaning": {
+        "en": "Change it = a bare order; good English, but too blunt for a new supplier.",
+        "ja": "Change it ＝ むき出しの命令。英語としては正しいが、新しい取引先にはストレートすぎる。",
+        "ja_en": "Change it = a bare order. Correct as English, but too straight for a new business partner."
+       },
+       "verdict": "blunt",
        "note": {
         "en": "Grammatical, but a bare order to a business partner sounds rude. Ask: \"Could you...?\" or \"Would it be possible to...?\"",
         "ja": "文法は正しいですが、取引先へのむき出しの命令は失礼に聞こえます。Could you...? や Would it be possible to...? と頼みましょう。",
         "ja_en": "The grammar is correct, but a bare order to a business partner sounds rude. Ask with Could you...? or Would it be possible to...?",
         "ms": "Tatabahasanya betul, tetapi arahan terus kepada rakan niaga kedengaran kasar. Minta: \"Could you...?\" atau \"Would it be possible to...?\""
-       }
+       },
+       "fix": "The price is higher than we expected. Could you lower it a little?"
       },
       {
        "text": "The price is higher than we expected. Could you lower it a little?",
+       "meaning": {
+        "en": "higher than we expected = states the problem as a fact; 'a little' softens the ask.",
+        "ja": "higher than we expected ＝ 問題を事実として伝える。a little で頼み方をやわらげる。",
+        "ja_en": "higher than we expected = conveys the problem as a fact. a little softens the request."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "I'm afraid the price is a little higher than we expected. Is there any flexibility?",
+       "meaning": {
+        "en": "flexibility = room to change; asking about it is a soft way to negotiate.",
+        "ja": "flexibility ＝ 変更の余地。それを尋ねるのはやわらかい交渉の仕方。",
+        "ja_en": "flexibility = room for change. Asking about it is a soft way of negotiating."
+       },
        "verdict": "correct",
        "band": 3
       }
@@ -662,21 +893,41 @@
      "options": [
       {
        "text": "If you need any more information, please let me know.",
+       "meaning": {
+        "en": "let me know = tell me; a simple, polite closing line.",
+        "ja": "let me know ＝ 知らせてください。簡単で丁寧な結び。",
+        "ja_en": "let me know = please tell me. A simple, polite ending."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "If you have any questions, please feel free to contact me.",
+       "meaning": {
+        "en": "feel free to = don't hesitate to; friendly and polite.",
+        "ja": "feel free to ＝ 遠慮なく～してください。親しみがあり丁寧。",
+        "ja_en": "feel free to = please ~ without hesitation. Friendly and polite."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "Should you need any further information, please do not hesitate to contact me.",
+       "meaning": {
+        "en": "Should you need = if you need (formal); suits a formal client email.",
+        "ja": "Should you need ＝ もし必要なら（改まった言い方）。改まった顧客メールに合う。",
+        "ja_en": "Should you need = if you need (formal). Suits a formal customer email."
+       },
        "verdict": "correct",
        "band": 4
       },
       {
        "text": "Should you need any further informations, please contact me.",
+       "meaning": {
+        "en": "information = facts or details; uncountable, so 'further information', never 'informations'.",
+        "ja": "information ＝ 情報。数えられないので further information で、informations とは言わない。",
+        "ja_en": "information = information. Can't be counted, so further information; you don't say informations."
+       },
        "verdict": "wrong",
        "error": "plural",
        "note": {
@@ -696,11 +947,21 @@
      "options": [
       {
        "text": "Had we known about the strike, we would have shipped earlier.",
+       "meaning": {
+        "en": "Had we known = if we had known (formal); past participle 'known'.",
+        "ja": "Had we known ＝ もし知っていたら（改まった言い方）。過去分詞 known。",
+        "ja_en": "Had we known = if we had known (formal). The past participle known."
+       },
        "verdict": "correct",
        "band": 4
       },
       {
        "text": "Had we know about the strike, we would have shipped earlier.",
+       "meaning": {
+        "en": "had known = past perfect; after 'had', use the past participle 'known'.",
+        "ja": "had known ＝ 過去完了。had の後は過去分詞 known。",
+        "ja_en": "had known = past perfect. After had, the past participle known."
+       },
        "verdict": "wrong",
        "error": "tense",
        "note": {
@@ -720,16 +981,31 @@
      "options": [
       {
        "text": "Good morning, Ms Ng.",
+       "meaning": {
+        "en": "Good morning = a polite greeting; title plus family name for a client's assistant.",
+        "ja": "Good morning ＝ 丁寧なあいさつ。顧客の秘書には敬称＋姓。",
+        "ja_en": "Good morning = a polite greeting. Title + family name for a customer's assistant."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "Mr Lim asked for a copy of our prices.",
+       "meaning": {
+        "en": "asked for = requested; past simple, because it happened earlier.",
+        "ja": "asked for ＝ 求めた、依頼した。前に起きたことなので過去形。",
+        "ja_en": "asked for = requested. It happened before, so past tense."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "I've attached price list and the order form.",
+       "meaning": {
+        "en": "price list = a list of prices; countable, so 'the price list' (the one he asked for).",
+        "ja": "price list ＝ 価格表。数えられる名詞なので（頼まれた）the price list。",
+        "ja_en": "price list = price list. A countable noun, so the price list (the one asked for)."
+       },
        "verdict": "wrong",
        "error": "article",
        "note": {
@@ -742,6 +1018,11 @@
       },
       {
        "text": "Please let me know if you need anything else.",
+       "meaning": {
+        "en": "anything else = any other thing; an open, helpful close.",
+        "ja": "anything else ＝ ほかに何か。開かれた、親切な結び。",
+        "ja_en": "anything else = anything else. An open, kind ending."
+       },
        "verdict": "correct",
        "band": 2
       }
@@ -762,21 +1043,41 @@
      "options": [
       {
        "text": "Can I bring a colleague to the meeting?",
+       "meaning": {
+        "en": "Can I…? = asking permission simply; fine, if a little plain.",
+        "ja": "Can I…? ＝ 簡単に許可を求める。少し素っ気ないが問題ない。",
+        "ja_en": "Can I…? = asking permission simply. A little plain, but fine."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "Would it be all right if I brought a colleague to the meeting?",
+       "meaning": {
+        "en": "Would it be all right if I + past = a polite way to ask permission.",
+        "ja": "Would it be all right if I＋過去形 ＝ 許可を求める丁寧な言い方。",
+        "ja_en": "Would it be all right if I + past tense = a polite way to ask permission."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "I was wondering whether I might bring a colleague along to the meeting.",
+       "meaning": {
+        "en": "I was wondering whether I might = a very gentle request; 'along' = with me.",
+        "ja": "I was wondering whether I might ＝ とても控えめなお願い。along ＝ 一緒に。",
+        "ja_en": "I was wondering whether I might = a very modest request. along = together."
+       },
        "verdict": "correct",
        "band": 4
       },
       {
        "text": "Can I bring colleague to the meeting?",
+       "meaning": {
+        "en": "colleague = a person you work with; countable, so 'a colleague'.",
+        "ja": "colleague ＝ 同僚。数えられる名詞なので a colleague。",
+        "ja_en": "colleague = colleague. A countable noun, so a colleague."
+       },
        "verdict": "wrong",
        "error": "article",
        "note": {
@@ -796,6 +1097,11 @@
      "options": [
       {
        "text": "Should need any help, please let me know.",
+       "meaning": {
+        "en": "Should you need = if you need (formal); it still needs the subject 'you'.",
+        "ja": "Should you need ＝ もし必要なら（改まった言い方）。主語 you はやはり必要。",
+        "ja_en": "Should you need = if you need (formal). The subject you is still needed."
+       },
        "verdict": "wrong",
        "error": "dropped_subject",
        "note": {
@@ -807,11 +1113,21 @@
       },
       {
        "text": "If you need any help, please let me know.",
+       "meaning": {
+        "en": "If you need = a simple, real condition; clear and polite.",
+        "ja": "If you need ＝ 簡単な現実的な条件。明確で丁寧。",
+        "ja_en": "If you need = a simple realistic condition. Clear and polite."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "Should you need any help, please let me know.",
+       "meaning": {
+        "en": "Should you need = if you need (formal); 'should' moves before 'you'.",
+        "ja": "Should you need ＝ もし必要なら（改まった言い方）。should が you の前に出る。",
+        "ja_en": "Should you need = if you need (formal). should comes before you."
+       },
        "verdict": "correct",
        "band": 4
       }
@@ -825,11 +1141,21 @@
      "options": [
       {
        "text": "Could you call me back this afternoon?",
+       "meaning": {
+        "en": "call me back = return my call; 'me' goes between 'call' and 'back'.",
+        "ja": "call me back ＝ 折り返し電話する。me は call と back の間に入る。",
+        "ja_en": "call me back = call back. me goes between call and back."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "Could you call back me this afternoon?",
+       "meaning": {
+        "en": "call back = return a call; a pronoun like 'me' goes in the middle: 'call me back'.",
+        "ja": "call back ＝ 折り返し電話する。me のような代名詞は真ん中：call me back。",
+        "ja_en": "call back = call back. A pronoun like me goes in the middle: call me back."
+       },
        "verdict": "wrong",
        "error": "word_order",
        "note": {
@@ -849,16 +1175,31 @@
      "options": [
       {
        "text": "Thank you for considering our proposal.",
+       "meaning": {
+        "en": "considering = thinking carefully about; a polite, formal opening.",
+        "ja": "considering ＝ よく検討すること。丁寧で改まった書き出し。",
+        "ja_en": "considering = considering carefully. A polite, formal opening."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "If we opened a branch in Kuching, we could reach new customers in Sarawak.",
+       "meaning": {
+        "en": "if we opened … we could = a possible idea, not yet decided; soft for a proposal.",
+        "ja": "if we opened … we could ＝ まだ決まっていない可能性の話。提案としてやわらかい。",
+        "ja_en": "if we opened … we could = talk of a possibility not yet decided. Soft as a proposal."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "My image is that the first year would be difficult.",
+       "meaning": {
+        "en": "image = a picture or reputation; for イメージ (what you expect), say 'My feeling is'.",
+        "ja": "image ＝ 絵や評判。イメージ（予想）なら My feeling is と言う。",
+        "ja_en": "image = picture or reputation. For an image (expectation), say My feeling is."
+       },
        "verdict": "wrong",
        "error": "false_friend",
        "note": {
@@ -871,6 +1212,11 @@
       },
       {
        "text": "Should the first year go well, we could open a second branch.",
+       "meaning": {
+        "en": "Should … go well = if it goes well (formal); fits a proposal to a senior manager.",
+        "ja": "Should … go well ＝ もしうまくいけば（改まった言い方）。上の立場への提案に合う。",
+        "ja_en": "Should … go well = if it goes well (formal). Suits a proposal to someone senior."
+       },
        "verdict": "correct",
        "band": 4
       }
@@ -891,16 +1237,31 @@
      "options": [
       {
        "text": "It might be late. I'll check.",
+       "meaning": {
+        "en": "might = possibly; honest about the risk without promising.",
+        "ja": "might ＝ ～かもしれない。約束せずにリスクを正直に伝える。",
+        "ja_en": "might = may ~. Honestly conveys the risk without promising."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "It might be a day late, so I'll check with the warehouse and confirm by three.",
+       "meaning": {
+        "en": "confirm by three = give a sure answer no later than 3; adds a clear next step.",
+        "ja": "confirm by three ＝ 3時までに確かな答えを出す。はっきりした次の行動を加えている。",
+        "ja_en": "confirm by three = give a definite answer by 3. Adds a clear next action."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "Maybe is late. I'll check.",
+       "meaning": {
+        "en": "it might be late = possibly late; English needs the subject: 'It might be late'.",
+        "ja": "it might be late ＝ 遅れるかもしれない。英語には主語が必要：It might be late。",
+        "ja_en": "it might be late = may be late. English needs a subject: It might be late."
+       },
        "verdict": "wrong",
        "error": "dropped_subject",
        "note": {
@@ -920,11 +1281,21 @@
      "options": [
       {
        "text": "Do you know when the samples will arrive?",
+       "meaning": {
+        "en": "when the samples will arrive = a question inside a question; statement order.",
+        "ja": "when the samples will arrive ＝ 疑問文の中の疑問。平叙文の語順。",
+        "ja_en": "when the samples will arrive = a question inside a question. Statement word order."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "Do you know when will the samples arrive?",
+       "meaning": {
+        "en": "when will the samples arrive = direct-question order; after 'Do you know', use 'when the samples will arrive'.",
+        "ja": "when will the samples arrive ＝ 直接疑問の語順。Do you know の後は when the samples will arrive。",
+        "ja_en": "when will the samples arrive = direct question order. After Do you know, when the samples will arrive."
+       },
        "verdict": "wrong",
        "error": "word_order",
        "note": {
@@ -990,6 +1361,11 @@
      "options": [
       {
        "text": "We need two more informations before we can confirm.",
+       "meaning": {
+        "en": "information = facts or details; uncountable, so 'two more pieces of information'.",
+        "ja": "information ＝ 情報。数えられないので two more pieces of information。",
+        "ja_en": "information = information. Can't be counted, so two more pieces of information."
+       },
        "verdict": "wrong",
        "error": "plural",
        "note": {
@@ -1001,11 +1377,21 @@
       },
       {
        "text": "We need a little more information before we can confirm.",
+       "meaning": {
+        "en": "a little more information = some extra details; 'a little' fits an uncountable noun.",
+        "ja": "a little more information ＝ もう少し情報。a little は数えられない名詞に合う。",
+        "ja_en": "a little more information = a bit more information. a little fits an uncountable noun."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "We need two more pieces of information before we can confirm.",
+       "meaning": {
+        "en": "pieces of information = items of information; the way to count it.",
+        "ja": "pieces of information ＝ 情報の個数。information の数え方。",
+        "ja_en": "pieces of information = units of information. How to count information."
+       },
        "verdict": "correct",
        "band": 3
       }
@@ -1047,6 +1433,11 @@
      "options": [
       {
        "text": "We'd be happy to offer discount of 5% if you sign today.",
+       "meaning": {
+        "en": "discount = a lower price; countable, so 'a discount of 5%'.",
+        "ja": "discount ＝ 値引き。数えられる名詞なので a discount of 5%。",
+        "ja_en": "discount = discount. A countable noun, so a discount of 5%."
+       },
        "verdict": "wrong",
        "error": "article",
        "note": {
@@ -1058,11 +1449,21 @@
       },
       {
        "text": "We'd be happy to offer a discount of 5% if you sign today.",
+       "meaning": {
+        "en": "We'd be happy to = we are willing to (polite); a warm way to make an offer.",
+        "ja": "We'd be happy to ＝ 喜んで～します（丁寧）。温かい申し出の仕方。",
+        "ja_en": "We'd be happy to = we'll gladly ~ (polite). A warm way of offering."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "We could offer a 5% discount, provided you sign today.",
+       "meaning": {
+        "en": "provided = only if; sets a clear condition in a formal way.",
+        "ja": "provided ＝ ～という条件で。改まった形ではっきり条件を示す。",
+        "ja_en": "provided = on the condition that ~. Shows the condition clearly in a formal form."
+       },
        "verdict": "correct",
        "band": 4
       }
@@ -1135,11 +1536,21 @@
      "options": [
       {
        "text": "Would it be OK to send it on Monday?",
+       "meaning": {
+        "en": "Would it be OK to…? = a friendly, polite request; 'it' is the subject.",
+        "ja": "Would it be OK to…? ＝ 親しみのある丁寧な依頼。it が主語。",
+        "ja_en": "Would it be OK to…? = a friendly polite request. it is the subject."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "Would be OK to send it on Monday?",
+       "meaning": {
+        "en": "would it be OK = is it all right; English needs the subject 'it'.",
+        "ja": "would it be OK ＝ 大丈夫でしょうか。英語には主語 it が必要。",
+        "ja_en": "would it be OK = would it be all right. English needs the subject it."
+       },
        "verdict": "wrong",
        "error": "dropped_subject",
        "note": {
@@ -1158,11 +1569,21 @@
      "options": [
       {
        "text": "If we moved the launch, we'd have more time.",
+       "meaning": {
+        "en": "if we moved … we'd = a possible idea; past tense after 'if', 'would' in the result.",
+        "ja": "if we moved … we'd ＝ 可能性の話。if の後は過去形、結果に would。",
+        "ja_en": "if we moved … we'd = talk of a possibility. Past tense after if, would in the result."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "If we would move the launch, we'd have more time.",
+       "meaning": {
+        "en": "would move = not used after this 'if'; use the past: 'If we moved'.",
+        "ja": "would move ＝ この if の後には使わない。過去形：If we moved。",
+        "ja_en": "would move = not used after this if. Past tense: If we moved."
+       },
        "verdict": "wrong",
        "error": "tense",
        "note": {
@@ -1183,24 +1604,39 @@
      "options": [
       {
        "text": "Sorry, I can't make Tuesday. Could we do Wednesday?",
+       "meaning": {
+        "en": "can't make = can't attend on that day; 'Could we…?' offers another day.",
+        "ja": "can't make ＝ （その日に）行けない。Could we…? で別の日を提案。",
+        "ja_en": "can't make = can't come (on that day). Could we…? suggests another day."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "I'm afraid Tuesday would be difficult. Would Wednesday morning work for you?",
+       "meaning": {
+        "en": "work for you = suit you; asks what the client prefers.",
+        "ja": "work for you ＝ ご都合がよい。相手の希望を尋ねている。",
+        "ja_en": "work for you = suits you. Asks what the other person prefers."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "Tuesday is impossible. Change it to Wednesday.",
-       "verdict": "wrong",
-       "error": "too_direct",
+       "meaning": {
+        "en": "Change it = a bare order; good English, but too blunt for a client.",
+        "ja": "Change it ＝ むき出しの命令。英語としては正しいが、顧客にはストレートすぎる。",
+        "ja_en": "Change it = a bare order. Correct as English, but too straight for a customer."
+       },
+       "verdict": "blunt",
        "note": {
         "en": "Grammatical, but a bare order to a business partner sounds rude. Ask: \"Could you...?\" or \"Would it be possible to...?\"",
         "ja": "文法は正しいですが、取引先へのむき出しの命令は失礼に聞こえます。Could you...? や Would it be possible to...? と頼みましょう。",
         "ja_en": "The grammar is correct, but a bare order to a business partner sounds rude. Ask with Could you...? or Would it be possible to...?",
         "ms": "Tatabahasanya betul, tetapi arahan terus kepada rakan niaga kedengaran kasar. Minta: \"Could you...?\" atau \"Would it be possible to...?\""
-       }
+       },
+       "fix": "I'm afraid Tuesday would be difficult. Could we do Wednesday?"
       }
      ]
     },
@@ -1211,6 +1647,11 @@
      "options": [
       {
        "text": "I was wondering if could we meet a bit earlier.",
+       "meaning": {
+        "en": "if we could = the order inside 'I was wondering if…'; not 'could we'.",
+        "ja": "if we could ＝ I was wondering if… の中の語順。could we にしない。",
+        "ja_en": "if we could = the order inside I was wondering if…. Not could we."
+       },
        "verdict": "wrong",
        "error": "word_order",
        "note": {
@@ -1222,11 +1663,21 @@
       },
       {
        "text": "Could we meet a bit earlier?",
+       "meaning": {
+        "en": "Could we…? = a polite suggestion; 'a bit' makes the change sound small.",
+        "ja": "Could we…? ＝ 丁寧な提案。a bit で変更が小さく聞こえる。",
+        "ja_en": "Could we…? = a polite suggestion. a bit makes the change sound small."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "I was wondering if we could meet a bit earlier.",
+       "meaning": {
+        "en": "I was wondering if = a gentle request; statement order after 'if'.",
+        "ja": "I was wondering if ＝ 控えめなお願い。if の後は平叙文の語順。",
+        "ja_en": "I was wondering if = a modest request. Statement order after if."
+       },
        "verdict": "correct",
        "band": 3
       }
@@ -1240,16 +1691,31 @@
      "options": [
       {
        "text": "Thank you again for your time today.",
+       "meaning": {
+        "en": "your time = the time you gave us; thanking for it is polite.",
+        "ja": "your time ＝ 割いてくれた時間。それへのお礼は丁寧。",
+        "ja_en": "your time = the time you spared. Thanks for it are polite."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "If you could send the revised quotation by Friday, we would be very grateful.",
+       "meaning": {
+        "en": "we would be very grateful = thank you very much (formal); a soft way to ask.",
+        "ja": "we would be very grateful ＝ 大変ありがたい（改まった言い方）。やわらかい頼み方。",
+        "ja_en": "we would be very grateful = we'd be very thankful (formal). A soft way to ask."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "Should you have any questions, please do not hesitate to contact with me.",
+       "meaning": {
+        "en": "contact = get in touch with; as a verb it takes no 'with': 'contact me'.",
+        "ja": "contact ＝ 連絡する。動詞のときは with をとらない：contact me。",
+        "ja_en": "contact = contact. As a verb, it doesn't take with: contact me."
+       },
        "verdict": "wrong",
        "error": "preposition",
        "note": {
@@ -1262,6 +1728,11 @@
       },
       {
        "text": "I look forward to hearing from you.",
+       "meaning": {
+        "en": "look forward to hearing = wait happily for your reply; -ing after 'to'.",
+        "ja": "look forward to hearing ＝ お返事を楽しみにしています。to の後は -ing。",
+        "ja_en": "look forward to hearing = I'm looking forward to your reply. -ing after to."
+       },
        "verdict": "correct",
        "band": 3
       }

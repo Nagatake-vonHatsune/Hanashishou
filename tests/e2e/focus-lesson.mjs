@@ -2,6 +2,9 @@
 // lesson teacher-led in class view (keyboard / presenter-clicker keys only), on top of the built app.
 //   Solo: the five timed parts, every format (a) to (d), verdicts with levels and error types, a summary with the exit
 //         check, results saved for the learner, and no wrong sentence ever read aloud.
+//   Flow (Sam, 28 Nov 2026): a "too blunt" pick shows in amber with its softer version, every option shows its meaning,
+//         wrong and blunt picks go to Redo my mistakes (and are played again there), and a reload mid-lesson resumes
+//         at the start of the current part.
 //   Class: "Record for this learner" off by default, Next reveals then moves on through the whole lesson, Back shows a
 //          done item answered, a part can be jumped to, the teacher tip shows, nothing fits wider than the screen, and
 //          the learner's data is unchanged at the end.
@@ -18,12 +21,12 @@ const URL = `http://localhost:${PORT}/`;
 const SHOTS = process.env.SHOTS_DIR ?? 'test-results';
 fs.mkdirSync(SHOTS, { recursive: true });
 
-// Every wrong sentence in the lessons, so the test can prove none of them is ever spoken.
+// Every wrong or blunt sentence in the lessons, so the test can prove none of them is ever spoken.
 const LESSONS = path.resolve(import.meta.dirname, '../../content/focus/lessons');
 const wrongTexts = new Set();
 for (const f of fs.readdirSync(LESSONS).filter((x) => x.endsWith('.json'))) {
   const l = JSON.parse(fs.readFileSync(path.join(LESSONS, f), 'utf8'));
-  for (const st of l.stages) for (const s of st.steps) for (const o of s.options ?? []) if (o.verdict === 'wrong') wrongTexts.add(o.text);
+  for (const st of l.stages) for (const s of st.steps) for (const o of s.options ?? []) if (o.verdict === 'wrong' || o.verdict === 'blunt') wrongTexts.add(o.text);
 }
 
 const server = spawn(process.execPath, ['node_modules/vite/bin/vite.js', 'preview', '--port', String(PORT), '--strictPort'], { stdio: 'pipe' });
@@ -81,6 +84,14 @@ const check = (cond, msg) => {
 };
 const vis = (loc) => loc.isVisible().catch(() => false);
 
+/** After an answer: every option (or line) of the item shows its verdict with a meaning, whatever was picked. */
+async function meaningsShown(page, kind) {
+  const verdicts = await page.locator('[data-testid^=lesson-item-] [data-testid=lesson-verdict]').count();
+  const meanings = await page.locator('[data-testid^=lesson-item-] [data-testid=lesson-verdict] [data-testid=option-meaning]').count();
+  const options = kind === 'slip' ? await page.getByTestId('lesson-line').count() : kind === 'spot' ? verdicts : await page.getByTestId('lesson-option').count();
+  return { ok: verdicts >= 2 && verdicts === options && meanings === verdicts, verdicts, meanings, options };
+}
+
 async function newPage(browser, opts) {
   const context = await browser.newContext({ serviceWorkers: 'block', ...opts });
   await context.addInitScript(initScript);
@@ -116,6 +127,8 @@ async function solo(browser) {
   const formats = new Set();
   const stages = new Set();
   let firstSlip = true;
+  let meaningItems = 0;
+  let missedOnPurpose = ''; // the first slip: a fine line tapped first, so it scores 0 and goes to Redo my mistakes
   let shots = new Set();
   for (let n = 0; n < 80; n++) {
     if (await vis(page.getByTestId('lesson-summary'))) break;
@@ -149,19 +162,26 @@ async function solo(browser) {
     } else if (kind === 'spot') {
       await page.getByTestId('lesson-show').click();
       check((await page.getByTestId('lesson-level').count()) >= 1, 'spot the error shows the model answer with its level');
+      const ms = await meaningsShown(page, kind);
+      check(ms.ok, `(spot) every sentence shows its meaning (${ms.meanings} of ${ms.verdicts})`);
+      meaningItems++;
       if (!shots.has(kind) && process.env.SHOTS_DIR) await page.screenshot({ path: path.join(SHOTS, `phone-${kind}.png`), fullPage: true });
       shots.add(kind);
       await page.getByTestId('lesson-rate-right').click();
       continue;
     } else if (kind === 'slip') {
       if (firstSlip) {
+        missedOnPurpose = await item.getAttribute('data-item');
         await page.locator('[data-testid=lesson-line][data-verdict=correct]').first().click();
         check(await vis(page.locator('.lesson-line.fine')), 'tapping a fine line says it is fine');
         firstSlip = false;
       }
-      await page.locator('[data-testid=lesson-line][data-verdict=wrong]').click();
+      await page.locator('[data-testid=lesson-line][data-verdict=wrong], [data-testid=lesson-line][data-verdict=blunt]').click();
       check(await vis(page.getByTestId('lesson-l1')), 'find the slip explains why Japanese speakers make it');
     }
+    const ms = await meaningsShown(page, kind);
+    check(ms.ok, `(${kind}) every option shows its meaning after the answer (${ms.meanings} meanings, ${ms.verdicts} verdicts, ${ms.options} options)`);
+    meaningItems++;
     // Hear the right answers (never a wrong one).
     const sayBtns = page.locator('.lesson-verdict.right .lesson-say button:first-child');
     if (await sayBtns.count()) await sayBtns.first().click();
@@ -181,7 +201,10 @@ async function solo(browser) {
   check(spoken.length > 0, 'speech played from the taps');
   check(!spoken.some((s) => wrongTexts.has(s)), 'no wrong sentence was read aloud');
   check(!errors.length, `no page errors (${errors.join(' | ')})`);
-  console.log(`  ✓ solo: ${formats.size} formats, ${stages.size} parts, ${saved.length} results saved, exit check "${exit}"`);
+  check(meaningItems >= 30, `meanings checked on every item (${meaningItems})`);
+  const mistakes = (data.mistakes ?? []).filter((m) => m.focusPack === 'tenses-lesson').map((m) => m.unitId);
+  check(mistakes.length === 1 && mistakes[0] === missedOnPurpose, `only the item missed on purpose went to Redo my mistakes (${mistakes.join(', ')}; expected ${missedOnPurpose})`);
+  console.log(`  ✓ solo: ${formats.size} formats, ${stages.size} parts, ${saved.length} results saved, meanings on ${meaningItems} items, exit check "${exit}"`);
   await page.context().close();
 }
 
@@ -249,9 +272,100 @@ async function classView(browser) {
   await page.context().close();
 }
 
+// ---------- flow: blunt in amber, meanings, Redo my mistakes, resume after a reload ----------
+async function flow(browser) {
+  console.log('flow (phone): blunt, meanings, Redo my mistakes, reload');
+  const { page, errors } = await newPage(browser, { ...devices['iPhone 13'] });
+  await page.evaluate(() => (location.hash = '#/focus/lesson/softening-lesson'));
+  await page.getByTestId('lesson-intro').waitFor();
+  await page.getByTestId('lesson-start').click();
+  // Warm-up: a talk step, then sof-l01 (picked wrong on purpose), sof-l02 (right), sof-l03 (the blunt line).
+  await page.getByTestId('lesson-talk-start').click();
+  await page.getByTestId('lesson-talk-done').click();
+  await page.getByTestId('lesson-talk-smooth').click();
+  await page.getByTestId('lesson-next').click();
+  await page.locator('[data-item=sof-l01] [data-testid=lesson-option][data-verdict=wrong]').click();
+  check(await vis(page.locator('[data-item=sof-l01] .quiz-feedback.miss')), 'a wrong pick in a pair shows as a miss (red)');
+  check((await meaningsShown(page, 'pair')).ok, 'a wrong pick still shows the meaning of both options');
+  await page.getByTestId('lesson-next').click();
+  await page.locator('[data-item=sof-l02] [data-testid=lesson-option][data-verdict=correct]').click();
+  await page.getByTestId('lesson-next').click();
+  await page.locator('[data-item=sof-l03] [data-testid=lesson-line][data-verdict=blunt]').click();
+  check(await vis(page.locator('.lesson-line.found.blunt')), 'the blunt line is marked amber, not red');
+  check(await vis(page.locator('[data-item=sof-l03] [data-testid=lesson-blunt]').first()), 'the blunt line shows "Too blunt"');
+  const colours = await page.evaluate(() => {
+    const el = document.querySelector('.lesson-verdict.blunt');
+    const probe = document.createElement('span');
+    probe.style.color = 'var(--miss)';
+    document.body.append(probe);
+    const miss = getComputedStyle(probe).color;
+    probe.style.color = 'var(--blunt)';
+    const blunt = getComputedStyle(probe).color;
+    probe.remove();
+    return { border: el ? getComputedStyle(el).borderLeftColor : '', miss, blunt };
+  });
+  check(colours.border === colours.blunt && colours.blunt !== colours.miss, `the blunt verdict uses the amber colour, not the red one (${JSON.stringify(colours)})`);
+  check(/Could I|wondering/i.test(await page.locator('.lesson-fix-inline').innerText()), 'the softer version shows as the fix');
+  check((await meaningsShown(page, 'slip')).ok, 'every line of the slip shows its meaning');
+  if (process.env.SHOTS_DIR) await page.screenshot({ path: path.join(SHOTS, 'phone-slip-blunt.png'), fullPage: true });
+  await page.getByTestId('lesson-next').click();
+  // Input: the model, then sof-l04 (a choice with a blunt option, which we tick too).
+  await page.getByTestId('lesson-intro').waitFor();
+  check((await page.getByTestId('lesson-intro').getAttribute('data-stage')) === 'input', 'the next part is model and input');
+  await page.getByTestId('lesson-start').click();
+  await page.getByTestId('lesson-next').click(); // the model step
+  const opts = page.locator('[data-item=sof-l04] [data-testid=lesson-option]');
+  for (let k = 0; k < (await opts.count()); k++) await opts.nth(k).click(); // every option, the blunt one included
+  await page.getByTestId('lesson-check').click();
+  check(await vis(page.locator('[data-item=sof-l04] .quiz-option.blunt')), 'a ticked blunt option turns amber');
+  check(!/All right/i.test(await page.getByTestId('lesson-result').innerText()), 'ticking a blunt option is not scored right');
+  check((await meaningsShown(page, 'choice')).ok, 'every choice option shows its meaning');
+  await page.getByTestId('lesson-next').click();
+  await page.locator('[data-item=sof-l05]').waitFor();
+  // The profile is written to IndexedDB in the background: wait until both mistakes are saved before reloading.
+  for (let k = 0; k < 30; k++) {
+    const d = JSON.parse(await learnerData(page));
+    if ((d.mistakes ?? []).filter((m) => m.focusPack === 'softening-lesson').length >= 2) break;
+    await page.waitForTimeout(100);
+  }
+  // Reload mid-part: back at the start of the part we were in.
+  await page.reload();
+  await page.getByTestId('lesson').waitFor({ timeout: 10000 });
+  await page.getByTestId('lesson-intro').waitFor();
+  check((await page.getByTestId('lesson-intro').getAttribute('data-stage')) === 'input', 'a reload resumes at the start of the current part');
+  check((await page.locator('.lesson-timeline li.past').count()) === 1, 'the warm-up still shows as done after the reload');
+  // Redo my mistakes: sof-l01 (wrong) and sof-l04 (blunt), played again in place.
+  const data = JSON.parse(await learnerData(page));
+  const mine = (data.mistakes ?? []).filter((m) => m.focusPack === 'softening-lesson').map((m) => m.unitId).sort();
+  check(JSON.stringify(mine) === JSON.stringify(['sof-l01', 'sof-l04']), `wrong and blunt picks went to Redo my mistakes (${mine.join(', ')})`);
+  await page.evaluate(() => (location.hash = '#/games/mistakes'));
+  await page.getByTestId('lesson-redo').waitFor({ timeout: 10000 });
+  for (let k = 0; k < 2; k++) {
+    const item = page.locator('[data-testid=lesson-redo] [data-testid^=lesson-item-]');
+    const kind = (await item.getAttribute('data-testid')).slice('lesson-item-'.length);
+    if (kind === 'pair') await page.locator('[data-testid=lesson-redo] [data-testid=lesson-option][data-verdict=correct]').click();
+    else {
+      const right = page.locator('[data-testid=lesson-redo] [data-testid=lesson-option][data-verdict=correct]');
+      for (let j = 0; j < (await right.count()); j++) await right.nth(j).click();
+      await page.getByTestId('lesson-check').click();
+    }
+    await page.getByTestId('lesson-next').click();
+  }
+  await page.getByTestId('game-score').waitFor();
+  check(/2/.test(await page.getByTestId('game-score').innerText()), 'both lesson mistakes were redone');
+  const after = JSON.parse(await learnerData(page));
+  check(!(after.mistakes ?? []).some((m) => m.focusPack === 'softening-lesson'), 'a clean redo clears the lesson mistakes');
+  check(!errors.length, `no page errors (${errors.join(' | ')})`);
+  const spoken = await page.evaluate(() => window.__spoken);
+  check(!spoken.some((s) => wrongTexts.has(s)), 'no wrong or blunt sentence was read aloud');
+  console.log('  ✓ flow: blunt in amber, meanings on every option, 2 mistakes redone, resumed at the part start');
+  await page.context().close();
+}
+
 const browser = await chromium.launch();
 try {
   await solo(browser);
+  await flow(browser);
   await classView(browser);
 } catch (e) {
   failures.push(String(e?.stack ?? e));

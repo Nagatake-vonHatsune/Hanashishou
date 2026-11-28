@@ -3,7 +3,7 @@
 // checker), so the build script and the unit tests use exactly the same code as the app.
 
 import {
-  ERROR_TYPES, FOCUS_BANDS, LESSON_FORMATS, STAGE_IDS,
+  ERROR_TYPES, FOCUS_BANDS, LESSON_FORMATS, MEANING_MAX_WORDS, STAGE_IDS, VERDICTS,
   type ErrorType, type FocusBand, type Lesson, type LessonFormat, type LessonItem, type LessonStep, type StageId, type Text3, type VerdictFields,
 } from './types';
 
@@ -24,6 +24,7 @@ export const FORMAT_LETTER: Record<LessonFormat, string> = { choice: 'a', spot: 
 
 export interface Verdict {
   ok: boolean;
+  blunt?: boolean; // good English, too direct for the situation (scored as not right)
   band?: FocusBand;
   error?: ErrorType;
   note?: Text3;
@@ -37,7 +38,25 @@ export interface Verdict {
 export function optionVerdict(o: VerdictFields, index: number, itemBand: FocusBand): Verdict {
   if (o.verdict === 'correct') return { ok: true, band: o.band ?? itemBand };
   if (o.verdict === 'wrong') return { ok: false, error: o.error, note: o.note, fix: o.fix };
+  if (o.verdict === 'blunt') return { ok: false, blunt: true, note: o.note, fix: o.fix };
   return index === 0 ? { ok: true, band: itemBand } : { ok: false };
+}
+
+/** Not right for this item: wrong, or blunt (both score as a miss). */
+export const notRight = (o: { verdict?: string }) => o.verdict === 'wrong' || o.verdict === 'blunt';
+
+/**
+ * The meaning rule (every option in a lesson, grammar pack or email, right or wrong): English text of 20 words or fewer
+ * that names the key word or phrase with " = " ("until = continuing up to a time; for a deadline use 'by'").
+ * Returns the problem, or undefined when the meaning is fine.
+ */
+export function meaningProblem(m: Text3 | undefined): string | undefined {
+  const en = m?.en?.trim();
+  if (!en) return 'has no meaning (the key word and what it means here)';
+  const n = wordCount(en);
+  if (n > MEANING_MAX_WORDS) return `the meaning has ${n} words (${MEANING_MAX_WORDS} at most)`;
+  if (!/\S\s*(=|≠)\s*\S/.test(en)) return 'the meaning must name the key word: "word = what it means here; why"';
+  return undefined;
 }
 
 export const isItem = (s: LessonStep): s is LessonItem => (LESSON_FORMATS as readonly string[]).includes(s.kind);
@@ -67,6 +86,7 @@ export interface LessonStats {
   items: number;
   options: number;
   wrong: number;
+  blunt: number;
   minutes: number;
   formats: Record<LessonFormat, number>;
   bands: FocusBand[];
@@ -79,6 +99,7 @@ export function lessonStats(lesson: Lesson): LessonStats {
   const bands = new Set<FocusBand>();
   let options = 0;
   let wrong = 0;
+  let blunt = 0;
   for (const { item } of lessonItems(lesson)) {
     formats[item.kind] = (formats[item.kind] ?? 0) + 1;
     bands.add(item.band);
@@ -88,12 +109,14 @@ export function lessonStats(lesson: Lesson): LessonStats {
         wrong++;
         if (o.error) errors[o.error] = (errors[o.error] ?? 0) + 1;
       }
+      if (o.verdict === 'blunt') blunt++;
     }
   }
   return {
     items: lessonItems(lesson).length,
     options,
     wrong,
+    blunt,
     minutes: lesson.stages.reduce((n, s) => n + (s.minutes || 0), 0),
     formats,
     bands: FOCUS_BANDS.filter((b) => bands.has(b)),
@@ -126,6 +149,7 @@ export interface ReviewRow {
   note: string;
   reason: string;
   source: 'author' | 'auto';
+  decision?: string; // Sam's decision, from the option's "decision" field
 }
 
 /** Wrong wordings that are standard in some variety of English or have an acceptable reading. A wrong option that
@@ -227,21 +251,31 @@ export function checkLesson(lesson: Lesson, opts: CheckOpts = {}): { errors: str
     if (opts2.length < 2 || opts2.length > 4) err(w, 'needs 2 to 4 options (keys 1 to 4)');
     if (new Set(opts2.map((o) => normalise(o.text))).size !== opts2.length) err(w, 'options must differ');
     const right = opts2.filter((o) => o.verdict === 'correct');
-    const wrong = opts2.filter((o) => o.verdict === 'wrong');
+    const wrong = opts2.filter(notRight); // wrong or blunt: scored as not right
     opts2.forEach((o, i) => {
       const ow = `${w} option ${i + 1} "${o.text}"`;
       english.push([ow, o.text]);
-      if (o.verdict !== 'correct' && o.verdict !== 'wrong') return err(ow, 'needs a verdict: "correct" or "wrong"');
+      if (!(VERDICTS as readonly string[]).includes(o.verdict)) return err(ow, `needs a verdict: ${VERDICTS.map((v) => `"${v}"`).join(', ')}`);
+      opts.onText?.(o.meaning);
+      const mp = meaningProblem(o.meaning);
+      if (mp) err(ow, mp);
+      else english.push([ow, o.meaning!.en]);
       if (o.verdict === 'correct') {
         if (!(FOCUS_BANDS as number[]).includes(o.band as number)) err(ow, 'a correct option needs a level tag (band 2, 3 or 4)');
         if (o.error || o.note) err(ow, 'a correct option cannot have an error type or a note');
         if (o.why) text(ow, o.why, 'why');
         return;
       }
-      if (!o.error) err(ow, 'a wrong option has no error type');
+      const kind = o.verdict === 'blunt' ? 'a blunt option' : 'a wrong option';
+      if (o.verdict === 'blunt') {
+        // Grammatical but too direct here: the verdict says why, so no error type; the fix is the softer version.
+        if (o.error) err(ow, 'a blunt option has no error type (the verdict "blunt" is the reason)');
+        if (!o.fix?.trim()) err(ow, 'a blunt option needs its fix (the softer version)');
+      } else if (!o.error) err(ow, 'a wrong option has no error type');
+      else if ((o.error as string) === 'too_direct') err(ow, '"too_direct" is now the verdict "blunt" (give the softer version as the fix)');
       else if (!(ERROR_TYPES as readonly string[]).includes(o.error)) err(ow, `unknown error type "${o.error}" (use ${ERROR_TYPES.join(', ')})`);
       opts.onText?.(o.note);
-      if (!o.note?.en?.trim()) err(ow, 'a wrong option has no note');
+      if (!o.note?.en?.trim()) err(ow, `${kind} has no note`);
       else {
         english.push([ow, o.note.en]);
         const n = wordCount(o.note.en);
@@ -251,12 +285,13 @@ export function checkLesson(lesson: Lesson, opts: CheckOpts = {}): { errors: str
         english.push([ow, o.fix]);
         if (normalise(o.fix) === normalise(o.text)) err(ow, 'the fix is the same as the wrong sentence');
       }
-      if (o.band !== undefined) err(ow, 'a wrong option has no level tag');
-      // Arguably acceptable English goes to the review list, never silently away.
+      if (o.band !== undefined) err(ow, `${kind} has no level tag`);
+      // Arguably acceptable English goes to the review list, never silently away. A blunt option is good English by
+      // definition (the verdict is about the situation), so only the author's own review reasons send it there.
       const row = (reason: string, source: ReviewRow['source']) =>
-        reviews.push({ lesson: lesson.id, stage, item: item.id, format: `${FORMAT_LETTER[item.kind]} ${item.kind}`, option: o.text, error: o.error ?? '', note: o.note?.en ?? '', reason, source });
+        reviews.push({ lesson: lesson.id, stage, item: item.id, format: `${FORMAT_LETTER[item.kind]} ${item.kind}`, option: o.text, error: o.verdict === 'blunt' ? 'blunt' : (o.error ?? ''), note: o.note?.en ?? '', reason, source, decision: o.decision });
       if (o.review?.trim()) row(o.review.trim(), 'author');
-      if (o.error === 'too_direct') row('Grammatical English: wrong only for the relationship and register in this context', 'auto');
+      if (o.verdict === 'blunt') return;
       for (const [re, why] of VARIANT_PATTERNS) if (re.test(o.text)) row(why, 'auto');
       const known = opts.knownCorrect?.get(normalise(o.text));
       if (known) row(`The same sentence is marked right in ${known}`, 'auto');
@@ -270,15 +305,15 @@ export function checkLesson(lesson: Lesson, opts: CheckOpts = {}): { errors: str
         break;
       }
       case 'spot':
-        if (wrong.length !== 1) err(w, 'a spot-the-error item needs exactly one wrong sentence');
+        if (wrong.length !== 1) err(w, 'a spot-the-error item needs exactly one wrong (or blunt) sentence');
         if (right.length < 1) err(w, 'a spot-the-error item needs at least one model answer');
         break;
       case 'pair':
-        if (opts2.length !== 2 || right.length !== 1 || wrong.length !== 1) err(w, 'a near-miss pair needs exactly two options, one correct and one wrong');
+        if (opts2.length !== 2 || right.length !== 1 || wrong.length !== 1) err(w, 'a near-miss pair needs exactly two options, one correct and one wrong (or blunt)');
         break;
       case 'slip':
         if (opts2.length < 3) err(w, 'a find-the-slip item needs 3 or 4 lines');
-        if (wrong.length !== 1) err(w, 'a find-the-slip item needs exactly one line with the slip');
+        if (wrong.length !== 1) err(w, 'a find-the-slip item needs exactly one line with the slip (wrong or blunt)');
         if (wrong[0] && !wrong[0].fix?.trim()) err(w, 'the slip needs its fix (the corrected line)');
         text(w, item.l1, 'note on why Japanese speakers make this slip (l1)');
         break;
@@ -289,7 +324,8 @@ export function checkLesson(lesson: Lesson, opts: CheckOpts = {}): { errors: str
   const stats = lessonStats(lesson);
   if (stats.items < MIN_ITEMS) err(L, `needs at least ${MIN_ITEMS} items (has ${stats.items})`);
   for (const f of LESSON_FORMATS) if (!stats.formats[f]) err(L, `is missing format (${FORMAT_LETTER[f]}) ${f}`);
-  if (stats.options && stats.wrong / stats.options < MIN_WRONG_SHARE) err(L, `only ${stats.wrong} of ${stats.options} options are wrong (needs at least ${MIN_WRONG_SHARE * 100}%)`);
+  const notRightN = stats.wrong + stats.blunt;
+  if (stats.options && notRightN / stats.options < MIN_WRONG_SHARE) err(L, `only ${notRightN} of ${stats.options} options are wrong or blunt (needs at least ${MIN_WRONG_SHARE * 100}%)`);
   const exit = exitCheck(lesson).length;
   if (exit < EXIT_CHECK[0] || exit > EXIT_CHECK[1]) err(`${L} wrapup`, `the exit check needs ${EXIT_CHECK[0]} to ${EXIT_CHECK[1]} items (has ${exit})`);
   for (const [where, s] of english) {
@@ -304,5 +340,5 @@ export function reviewCsv(rows: ReviewRow[]): string {
   const cols: (keyof ReviewRow)[] = ['lesson', 'stage', 'item', 'format', 'option', 'error', 'note', 'reason', 'source'];
   const q = (v: string) => (/[",\n]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v);
   const sorted = [...rows].sort((a, b) => a.lesson.localeCompare(b.lesson) || a.item.localeCompare(b.item) || a.option.localeCompare(b.option) || a.reason.localeCompare(b.reason));
-  return [[...cols, 'decision'].join(','), ...sorted.map((r) => [...cols.map((c) => q(r[c])), ''].join(','))].join('\n') + '\n';
+  return [[...cols, 'decision'].join(','), ...sorted.map((r) => [...cols.map((c) => q(r[c] ?? '')), q(r.decision ?? '')].join(','))].join('\n') + '\n';
 }

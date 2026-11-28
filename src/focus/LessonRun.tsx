@@ -2,6 +2,8 @@
 // practice, freer speaking, wrap-up with an exit check). Self-paced on a phone or PC, or teacher-led in class view,
 // where the teacher moves through it with a presenter clicker: Next reveals first and then moves on, Back goes back.
 // Recording follows the Focus rule: phone view records; class view records nothing unless the Record switch is on.
+// An item that did not go perfectly (a wrong or blunt pick) goes to Redo my mistakes. Reloading mid-lesson resumes at
+// the start of the part the learner was in (see lessonPos in record.ts).
 
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
@@ -11,8 +13,8 @@ import { update } from '../store';
 import { BilingualText } from '../nodes/BilingualText';
 import type { SpeakRating } from '../level';
 import { DEFAULT_TIMER, TALK_TIMERS, tx, txIn } from './logic';
-import { exitCheck, flatten, isItem, stageStarts } from './lesson';
-import { recordScored, recordTalk } from './record';
+import { exitCheck, flatten, isItem, notRight, stageStarts } from './lesson';
+import { clearLessonPos, lessonPos, recordScored, recordTalk, saveLessonPos } from './record';
 import { useFocusKeys } from './keys';
 import { BandChips, FocusHeader, LevelUp, useFocusView } from './ui';
 import { cefr, ErrorChip, LessonItemView, Say } from './LessonItem';
@@ -212,8 +214,12 @@ export function LessonRun({ lesson, meta }: { lesson: Lesson; meta: LessonMeta }
   const flat = useMemo(() => flatten(lesson), [lesson]);
   const starts = useMemo(() => stageStarts(flat), [flat]);
   const [run, setRun] = useState(0);
-  const [i, setI] = useState(0);
-  const [scores, setScores] = useState<Record<string, number>>({});
+  // A reload resumes at the start of the part the learner was in, with the earlier parts' scores kept.
+  const [resumed] = useState(() => lessonPos(lesson.id, { record }));
+  const [i, setI] = useState(() => (resumed ? (starts[Math.min(resumed.stage, starts.length - 1)] ?? 0) : 0));
+  const [scores, setScores] = useState<Record<string, number>>(() => resumed?.scores ?? {});
+  // Items already recorded in this run (kept across a reload, so redoing the current part does not record twice).
+  const [recorded, setRecorded] = useState<string[]>(() => resumed?.recorded ?? []);
   const [levelUp, setLevelUp] = useState<number | undefined>();
   // When each part was first opened, for its clock. Ticks once a second; nothing is spoken or sounded.
   const [opened, setOpened] = useState<Record<number, number>>({ 0: Date.now() });
@@ -221,6 +227,12 @@ export function LessonRun({ lesson, meta }: { lesson: Lesson; meta: LessonMeta }
   const done = i >= flat.length;
   const cur = done ? undefined : flat[i];
   const stage = cur?.stage ?? lesson.stages.length;
+  // Save where we are: the current part, the scores of the parts before it, and what has been recorded.
+  useEffect(() => {
+    if (done) return clearLessonPos(lesson.id, { record });
+    const before = new Set(lesson.stages.slice(0, stage).flatMap((st) => st.steps.map((x) => x.id)));
+    saveLessonPos(lesson.id, { stage, scores: Object.fromEntries(Object.entries(scores).filter(([id]) => before.has(id))), recorded }, { record });
+  }, [stage, done, scores, recorded]);
   useEffect(() => {
     if (cur && opened[cur.stage] === undefined) setOpened({ ...opened, [cur.stage]: Date.now() });
   }, [cur?.stage]);
@@ -235,14 +247,18 @@ export function LessonRun({ lesson, meta }: { lesson: Lesson; meta: LessonMeta }
   /** An item or talk step finished. Recorded once (going back shows it answered and does not record again). */
   const finish = (id: string, band: number, score: number) => {
     if (scores[id] === undefined) {
-      // Lesson items feed the level as minigame accuracy; they do not go to Redo my mistakes (the lesson is the redo).
-      const r = recordScored(lesson.id, id, band as never, score, { record, mistakes: false });
-      if (r.levelUp) setLevelUp(r.levelUp);
+      // Lesson items feed the level as minigame accuracy, and one that did not go perfectly (a wrong or a blunt pick)
+      // goes to Redo my mistakes. After a reload, an item recorded before it is scored again but not recorded twice.
+      if (!recorded.includes(id)) {
+        const r = recordScored(lesson.id, id, band as never, score, { record, lesson: true });
+        if (r.levelUp) setLevelUp(r.levelUp);
+        setRecorded([...recorded, id]);
+      }
       setScores({ ...scores, [id]: score });
     }
     next();
   };
-  const again = () => { setRun(run + 1); setScores({}); setLevelUp(undefined); setOpened({ 0: Date.now() }); go(0); };
+  const again = () => { setRun(run + 1); setScores({}); setRecorded([]); setLevelUp(undefined); setOpened({ 0: Date.now() }); go(0); };
 
   const step = cur?.step;
   const parentNext = step && (step.kind === 'intro' || step.kind === 'model');
@@ -278,8 +294,11 @@ export function LessonRun({ lesson, meta }: { lesson: Lesson; meta: LessonMeta }
           onRate={(r) => {
             const s = step as TalkStep;
             if (scores[s.id] !== undefined) return;
-            const res = recordTalk(lesson.id, s.id, s.band, r, { record });
-            if (res.levelUp) setLevelUp(res.levelUp);
+            if (!recorded.includes(s.id)) {
+              const res = recordTalk(lesson.id, s.id, s.band, r, { record });
+              if (res.levelUp) setLevelUp(res.levelUp);
+              setRecorded([...recorded, s.id]);
+            }
             setScores({ ...scores, [s.id]: -1 }); // a talk step: done, not part of the item score
           }}
           onDone={() => {
@@ -307,7 +326,8 @@ function Summary({ lesson, meta, scores, items, exit, onAgain }: { lesson: Lesso
   const exitRight = exit.filter((it) => (scores[it.id] ?? 0) >= 1).length;
   const tried = items.filter((it) => scores[it.id] !== undefined).length;
   // The error types in items that did not go perfectly: what to watch next time.
-  const watch = [...new Set(items.filter((it) => scores[it.id] !== undefined && scores[it.id] < 1).flatMap((it) => it.options.filter((o) => o.verdict === 'wrong').map((o) => o.error!)))].filter(Boolean);
+  // A blunt option shows as "Too blunt" (amber), not as an error type.
+  const watch = [...new Set(items.filter((it) => scores[it.id] !== undefined && scores[it.id] < 1).flatMap((it) => it.options.filter(notRight).map((o) => (o.verdict === 'blunt' ? 'blunt' : o.error!))))].filter(Boolean);
   return (
     <section class="card game-score lesson-summary" data-testid="lesson-summary">
       <p class="big">🦁 {t('lesson.done')}</p>
@@ -318,7 +338,7 @@ function Summary({ lesson, meta, scores, items, exit, onAgain }: { lesson: Lesso
         <div>
           <span class="card-kicker">{t('lesson.watch')}</span>
           <ul class="lesson-watch">
-            {watch.map((e) => <li key={e}><ErrorChip error={e} /> <span class="small">{t(`lesson.error.${e}.why`)}</span></li>)}
+            {watch.map((e) => <li key={e}><ErrorChip error={e} /> <span class="small">{t(e === 'blunt' ? 'lesson.blunt.why' : `lesson.error.${e}.why`)}</span></li>)}
           </ul>
         </div>
       )}

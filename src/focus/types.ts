@@ -28,22 +28,33 @@ interface PackBase {
 
 // ---------- grammar ----------
 
-/** The eight error types for wrong options (typical slips of Japanese speakers; see src/focus/lesson.ts). */
-export const ERROR_TYPES = ['article', 'plural', 'tense', 'preposition', 'word_order', 'dropped_subject', 'too_direct', 'false_friend'] as const;
+/** The seven error types for wrong options (typical slips of Japanese speakers; see src/focus/lesson.ts). A sentence
+ *  that is grammatical but too direct for the situation is not an error type: it has the verdict "blunt". */
+export const ERROR_TYPES = ['article', 'plural', 'tense', 'preposition', 'word_order', 'dropped_subject', 'false_friend'] as const;
 export type ErrorType = (typeof ERROR_TYPES)[number];
+
+/** The three verdicts: right; wrong (not good English); blunt (grammatical, but wrong for the situation: too direct). */
+export const VERDICTS = ['correct', 'wrong', 'blunt'] as const;
+export type VerdictKind = (typeof VERDICTS)[number];
+export const MEANING_MAX_WORDS = 20;
 
 /**
  * An option's verdict (Lesson mode, 28 Nov 2026). Correct options carry the band they show (the level ladder: 2 ≈ B1,
- * 3 ≈ B2, 4 ≈ C1); wrong ones carry an error type and a note of 25 words or fewer on why they fail. Optional, so the
- * grammar packs written before it still load unchanged: without a verdict, the first option is right (see optionVerdict).
+ * 3 ≈ B2, 4 ≈ C1); wrong ones carry an error type and a note of 25 words or fewer on why they fail; blunt ones (good
+ * English, too direct for the situation) carry a note and the softer version as their fix. Optional, so the grammar
+ * packs written before it still load unchanged: without a verdict, the first option is right (see optionVerdict).
  */
 export interface VerdictFields {
-  verdict?: 'correct' | 'wrong';
+  verdict?: VerdictKind;
   band?: FocusBand; // correct options: the level this wording shows
   error?: ErrorType; // wrong options
-  note?: Text3; // wrong options: why it fails (English: 25 words or fewer)
-  fix?: string; // wrong options: the corrected sentence (needed in a "find the slip" item)
+  note?: Text3; // wrong and blunt options: why it fails (English: 25 words or fewer)
+  fix?: string; // wrong options: the corrected sentence (needed in a "find the slip" item); blunt options: the softer version
+  /** Every option, right or wrong: the key word or phrase and what it means as used here, then why it works or does not
+   *  fit ("until = continuing up to a time; for a deadline use 'by'"). English: 20 words or fewer, with " = ". */
+  meaning?: Text3;
   review?: string; // wrong options the author thinks are arguably acceptable: why. Goes to docs/lesson-review.csv for Sam.
+  decision?: string; // Sam's decision on a review row (written to the CSV's decision column; reviewer-only)
 }
 
 export interface Option extends VerdictFields {
@@ -101,6 +112,7 @@ export interface GapOption {
   text: string;
   register: Register;
   why: Text3;
+  meaning?: Text3; // as for VerdictFields.meaning
 }
 
 export interface EmailGap {
@@ -174,7 +186,7 @@ export type LessonFormat = (typeof LESSON_FORMATS)[number];
 
 export interface LessonOption extends VerdictFields {
   text: string;
-  verdict: 'correct' | 'wrong';
+  verdict: VerdictKind;
   why?: Text3; // correct options: optional note on what this level adds
 }
 
@@ -251,6 +263,7 @@ export interface LessonMeta {
   items: number;
   options: number;
   wrong: number;
+  blunt?: number; // absent in builds before the "blunt" verdict
 }
 
 /** Something to practise in a round: a grammar item, an email or a talk card. */

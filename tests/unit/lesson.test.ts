@@ -39,7 +39,7 @@ describe('scoring and steps', () => {
     const it = firstItem(l, 'choice');
     const right = it.options.map((o, i) => (o.verdict === 'correct' ? i : -1)).filter((i) => i >= 0);
     expect(choiceScore(it, right)).toBe(1);
-    expect(choiceScore(it, [])).toBeCloseTo(it.options.filter((o) => o.verdict === 'wrong').length / it.options.length);
+    expect(choiceScore(it, [])).toBeCloseTo(it.options.filter((o) => o.verdict !== 'correct').length / it.options.length);
   });
   it('each part opens with its intro card', () => {
     const flat = flatten(l);
@@ -60,7 +60,7 @@ describe('the three lessons', () => {
       const s = lessonStats(l);
       expect(s.items).toBeGreaterThanOrEqual(MIN_ITEMS);
       for (const fm of LESSON_FORMATS) expect(s.formats[fm]).toBeGreaterThan(0);
-      expect(s.wrong / s.options).toBeGreaterThanOrEqual(0.25);
+      expect((s.wrong + s.blunt) / s.options).toBeGreaterThanOrEqual(0.25);
       expect(s.minutes).toBeGreaterThanOrEqual(25);
       expect(s.minutes).toBeLessThanOrEqual(30);
       for (const st of l.stages)
@@ -121,13 +121,13 @@ describe('the checker fails broken lessons', () => {
 });
 
 describe('the review list', () => {
-  it('keeps arguable wrong options (too direct, flagged by the author, variant patterns) and lists them for Sam', () => {
+  it('keeps arguable wrong options (flagged by the author, variant patterns) and lists them for Sam; blunt ones are not sent automatically', () => {
     const l = clone(read('tenses-lesson.json'));
     const it = firstItem(l, 'pair');
     it.options.find((o) => o.verdict === 'wrong')!.text = "I'll see you on the weekend.";
     const rows = checkLesson(l).reviews;
     expect(rows.some((r) => r.source === 'author')).toBe(true);
-    expect(rows.some((r) => r.error === 'too_direct')).toBe(true);
+    expect(rows.some((r) => r.error === 'blunt' || r.error === 'too_direct')).toBe(false);
     expect(rows.some((r) => /on the weekend/.test(r.reason))).toBe(true);
     const csv = reviewCsv(rows);
     expect(csv.split('\n')[0]).toBe('lesson,stage,item,format,option,error,note,reason,source,decision');

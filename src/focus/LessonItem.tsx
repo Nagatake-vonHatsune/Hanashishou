@@ -1,6 +1,8 @@
 // Lesson mode items, one component per format: (a) choice, (b) spot the error, (c) near-miss pair, (d) find the slip.
-// Every option carries a verdict: correct ones show their level (≈ B1, B2, C1), wrong ones their error type and a
-// short note. Wrong sentences are never read aloud. No fail state: a wrong pick explains and the item goes on.
+// Every option carries a verdict: correct ones show their level (≈ B1, B2, C1), wrong ones (red) their error type and a
+// short note, blunt ones (amber: good English, too direct for the situation) a note and the softer version. Once the
+// answer is in, every option shows its meaning (the key word, what it means here, why it fits or not), whatever the
+// learner picked. Wrong and blunt sentences are never read aloud. No fail state: a wrong pick explains and goes on.
 // Keys (class view and keyboards): 1 to 4 choose, Next reveals first and then moves on, R reveals, P plays.
 
 import { useMemo, useState } from 'preact/hooks';
@@ -9,8 +11,9 @@ import { say } from '../app/say';
 import { useProfile } from '../app/hooks';
 import { BilingualText } from '../nodes/BilingualText';
 import { tx } from './logic';
-import { choiceScore, SPOT_VALUES, type SpotRating } from './lesson';
+import { choiceScore, notRight, SPOT_VALUES, type SpotRating } from './lesson';
 import { useFocusKeys } from './keys';
+import { Meaning } from './ui';
 import type { FocusBand, LessonItem, LessonOption } from './types';
 
 /** A stable shuffle per item, so options do not jump on re-render (the same idea as GrammarItem). */
@@ -37,27 +40,41 @@ export function Say({ text }: { text: string }) {
 }
 
 export function ErrorChip({ error }: { error?: string }) {
+  if (error === 'blunt') return <BluntChip />;
   if (!error) return null;
   return <span class="lesson-error" data-testid="lesson-error-type" data-error={error} title={t(`lesson.error.${error}.why`)}>⚠ {t(`lesson.error.${error}`)}</span>;
 }
 
-/** One option after the answer: ✓ with its level, or ✗ with the error type, the note and the fix. */
+/** Good English, but too direct for this situation (amber, not red). */
+export function BluntChip() {
+  return <span class="lesson-blunt" data-testid="lesson-blunt" title={t('lesson.blunt.why')}>◐ {t('lesson.blunt')}</span>;
+}
+
+/** The class for an option's verdict: right (green), wrong (red) or blunt (amber). */
+export const verdictClass = (o: { verdict?: string }) => (o.verdict === 'correct' ? 'right' : o.verdict === 'blunt' ? 'blunt' : 'wrong');
+const MARK = { right: '✓', wrong: '✗', blunt: '◐' } as const;
+const textClass = { right: '', wrong: 'lesson-wrong-text', blunt: 'lesson-blunt-text' } as const;
+
+/** One option after the answer: ✓ with its level, ✗ with the error type, or ◐ too blunt; then its meaning, the
+ *  note and the fix (for a blunt option, the softer version). */
 function Verdict({ o, mine, hideFix }: { o: LessonOption; mine?: 'ok' | 'miss'; hideFix?: boolean }) {
   const profile = useProfile();
   const sl = profile.settings.supportLang;
   const ok = o.verdict === 'correct';
+  const v = verdictClass(o);
   return (
-    <li class={`lesson-verdict ${ok ? 'right' : 'wrong'}${mine ? ` judged-${mine}` : ''}`} data-testid="lesson-verdict" data-verdict={o.verdict}>
+    <li class={`lesson-verdict ${v}${mine ? ` judged-${mine}` : ''}`} data-testid="lesson-verdict" data-verdict={o.verdict}>
       <div class="lesson-verdict-head">
-        <strong lang="en" class={ok ? '' : 'lesson-wrong-text'}>{ok ? '✓' : '✗'} {o.text}</strong>
-        {ok ? <span class={`focus-band b${o.band}`} data-testid="lesson-level">{cefr(o.band as number)}</span> : <ErrorChip error={o.error} />}
+        <strong lang="en" class={textClass[v]}>{MARK[v]} {o.text}</strong>
+        {ok ? <span class={`focus-band b${o.band}`} data-testid="lesson-level">{cefr(o.band as number)}</span> : v === 'blunt' ? <BluntChip /> : <ErrorChip error={o.error} />}
         {ok && <Say text={o.text} />}
         {mine && <span class="lesson-mine muted small">{t(mine === 'ok' ? 'lesson.mine.ok' : 'lesson.mine.miss')}</span>}
       </div>
+      <Meaning value={o.meaning} />
       {ok && o.why && <BilingualText value={tx(o.why, sl)} />}
       {!ok && o.note && <BilingualText value={tx(o.note, sl)} />}
       {!ok && o.fix && !hideFix && (
-        <p class="lesson-fix" lang="en"><strong>→ {o.fix}</strong> <Say text={o.fix} /></p>
+        <p class="lesson-fix" lang="en"><strong>→ {v === 'blunt' ? `${t('lesson.blunt.softer')} ` : ''}{o.fix}</strong> <Say text={o.fix} /></p>
       )}
     </li>
   );
@@ -127,10 +144,10 @@ function Choice({ item, onDone, review }: LessonItemProps) {
         {order.map((i, n) => {
           const o = item.options[i];
           const on = sel.includes(i);
-          const cls = checked ? (o.verdict === 'correct' ? ' right' : ' wrong') : on ? ' picked' : '';
+          const cls = checked ? ` ${verdictClass(o)}` : on ? ' picked' : '';
           return (
             <button key={i} type="button" class={`quiz-option lesson-option${cls}`} aria-pressed={on} disabled={checked} onClick={() => toggle(i)} data-testid="lesson-option" data-verdict={o.verdict}>
-              <span class="focus-key" aria-hidden="true">{n + 1}</span> {checked ? (o.verdict === 'correct' ? '✓ ' : '✗ ') : on ? '☑ ' : '☐ '}{o.text}
+              <span class="focus-key" aria-hidden="true">{n + 1}</span> {checked ? `${MARK[verdictClass(o)]} ` : on ? '☑ ' : '☐ '}{o.text}
             </button>
           );
         })}
@@ -160,6 +177,7 @@ function Pair({ item, onDone, review }: LessonItemProps) {
   const [revealed, setRevealed] = useState(!!review);
   const done = pick !== null || revealed;
   const good = pick !== null && item.options[pick].verdict === 'correct' && !revealed;
+  const blunt = pick !== null && item.options[pick].verdict === 'blunt' && !revealed;
   const finish = () => done && onDone(good ? 1 : 0);
   const play = usePlayer(byBand(item.options).map((o) => o.text));
   useFocusKeys({
@@ -175,7 +193,7 @@ function Pair({ item, onDone, review }: LessonItemProps) {
       <div class="quiz-options lesson-pair" lang="en">
         {order.map((i, n) => {
           const o = item.options[i];
-          const cls = done ? (o.verdict === 'correct' ? ' right' : ' wrong') : '';
+          const cls = done ? ` ${verdictClass(o)}` : '';
           return (
             <button key={i} type="button" class={`quiz-option lesson-option${cls}${pick === i ? ' picked' : ''}`} disabled={done} onClick={() => setPick(i)} data-testid="lesson-option" data-verdict={o.verdict}>
               <span class="focus-key" aria-hidden="true">{n + 1}</span> {o.text}
@@ -184,10 +202,10 @@ function Pair({ item, onDone, review }: LessonItemProps) {
         })}
       </div>
       {done && (
-        <div class={`quiz-feedback ${good || revealed ? 'good' : 'miss'}`} aria-live="polite">
-          <span class="verdict" data-testid="lesson-result">{revealed ? `👁 ${t('focus.revealed')}` : good ? `✓ ${t('focus.right')}` : `✗ ${t('lesson.pair.miss')}`}</span>
+        <div class={`quiz-feedback ${good || revealed ? 'good' : blunt ? 'blunt' : 'miss'}`} aria-live="polite">
+          <span class="verdict" data-testid="lesson-result">{revealed ? `👁 ${t('focus.revealed')}` : good ? `✓ ${t('focus.right')}` : blunt ? `◐ ${t('lesson.pair.blunt')}` : `✗ ${t('lesson.pair.miss')}`}</span>
           <ul class="lesson-verdicts">
-            {byBand(item.options).concat(item.options.filter((o) => o.verdict === 'wrong')).map((o) => <Verdict key={o.text} o={o} />)}
+            {byBand(item.options).concat(item.options.filter(notRight)).map((o) => <Verdict key={o.text} o={o} />)}
           </ul>
           <Rule item={item} />
           <NextBtn onClick={finish} />
@@ -202,7 +220,8 @@ function Pair({ item, onDone, review }: LessonItemProps) {
 const SPOT_RATINGS: SpotRating[] = ['right', 'nearly', 'notYet'];
 
 function Spot({ item, onDone, review }: LessonItemProps) {
-  const wrong = item.options.find((o) => o.verdict === 'wrong');
+  const wrong = item.options.find(notRight);
+  const blunt = wrong?.verdict === 'blunt';
   const models = byBand(item.options);
   const [shown, setShown] = useState(!!review);
   const play = usePlayer(models.map((o) => o.text));
@@ -218,8 +237,8 @@ function Spot({ item, onDone, review }: LessonItemProps) {
   return (
     <>
       {item.prompt && <p class="muted" lang="en">{item.prompt}</p>}
-      <p class="lesson-spot-sentence" lang="en" data-testid="lesson-spot-sentence">{wrong?.text}</p>
-      <p class="lesson-say-aloud">🗣️ {t('lesson.spot.how')}</p>
+      <p class={`lesson-spot-sentence${blunt ? ' blunt' : ''}`} lang="en" data-testid="lesson-spot-sentence">{wrong?.text}</p>
+      <p class="lesson-say-aloud">🗣️ {t(blunt ? 'lesson.spot.howBlunt' : 'lesson.spot.how')}</p>
       {!shown ? (
         <button type="button" class="btn primary" onClick={() => setShown(true)} data-testid="lesson-show">👁 {t('lesson.spot.show')}</button>
       ) : (
@@ -255,13 +274,14 @@ function Spot({ item, onDone, review }: LessonItemProps) {
 function Slip({ item, onDone, review }: LessonItemProps) {
   const profile = useProfile();
   const l1 = item.kind === 'slip' ? item.l1 : undefined;
-  const wrongAt = item.options.findIndex((o) => o.verdict === 'wrong');
+  const wrongAt = item.options.findIndex(notRight);
+  const blunt = item.options[wrongAt]?.verdict === 'blunt';
   const [taps, setTaps] = useState<number[]>([]);
   const [revealed, setRevealed] = useState(!!review);
   const found = taps.includes(wrongAt) || revealed;
   const tap = (i: number) => !found && !taps.includes(i) && setTaps([...taps, i]);
   const finish = () => found && onDone(!revealed && taps[0] === wrongAt ? 1 : 0);
-  const fixed = item.options.map((o) => (o.verdict === 'wrong' ? (o.fix ?? '') : o.text)).join(' ');
+  const fixed = item.options.map((o) => (notRight(o) ? (o.fix ?? '') : o.text)).join(' ');
   useFocusKeys({
     choose: (n) => n < item.options.length && tap(n),
     enter: finish,
@@ -276,11 +296,11 @@ function Slip({ item, onDone, review }: LessonItemProps) {
       <ol class="lesson-lines" lang="en">
         {item.options.map((o, i) => {
           const isWrong = i === wrongAt;
-          const cls = found && isWrong ? ' found' : taps.includes(i) ? ' fine' : '';
+          const cls = found && isWrong ? ` found${blunt ? ' blunt' : ''}` : taps.includes(i) ? ' fine' : '';
           return (
             <li key={i}>
               <button type="button" class={`lesson-line${cls}`} disabled={found || taps.includes(i)} onClick={() => tap(i)} data-testid="lesson-line" data-verdict={o.verdict}>
-                <span class="focus-key" aria-hidden="true">{i + 1}</span> <span class={found && isWrong ? 'lesson-wrong-text' : ''}>{o.text}</span>
+                <span class="focus-key" aria-hidden="true">{i + 1}</span> <span class={found && isWrong ? textClass[verdictClass(o)] : ''}>{o.text}</span>
                 {found && isWrong && <span class="lesson-fix-inline"> → <strong>{o.fix}</strong></span>}
               </button>
             </li>
@@ -291,7 +311,11 @@ function Slip({ item, onDone, review }: LessonItemProps) {
       {found && (
         <div class="quiz-feedback good" aria-live="polite">
           <span class="verdict" data-testid="lesson-result">{revealed ? `👁 ${t('focus.revealed')}` : taps[0] === wrongAt ? `✓ ${t('focus.right')}` : `✓ ${t('focus.gotIt')}`}</span>
-          <ul class="lesson-verdicts"><Verdict o={item.options[wrongAt]} hideFix /></ul>
+          {/* The slip first, then every other line with its meaning (format d shows them all, as the others do). */}
+          <ul class="lesson-verdicts">
+            <Verdict o={item.options[wrongAt]} hideFix />
+            {item.options.map((o, i) => (i === wrongAt ? null : <Verdict key={i} o={o} />))}
+          </ul>
           {l1 && (
             <div class="lesson-l1" data-testid="lesson-l1">
               <span class="card-kicker">🇯🇵 {t('lesson.slip.l1')}</span>

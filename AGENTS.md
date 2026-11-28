@@ -15,8 +15,8 @@ Kept for the record; Phase 1 is finished.
 
 ## Git workflow
 
-- **Claude Code sessions commit and push straight to `main`.** Sam decided on 11 Nov 2026 that Claude's work goes to
-  `main`, not to feature branches. Do not create a branch unless Sam asks for one in that conversation.
+- **Structural changes (format, engine, routes) go on a branch with a PR; content-only changes may go straight to
+  `main`.** (Sam, 28 Nov 2026. This replaces the 11 Nov rule that all of Claude's work goes straight to `main`.)
 - **Codex delivers a pull request into `main`**, which Sam merges.
 - Either way, a brief from Sam in the conversation can say otherwise for that task; follow it.
 - Before committing: `npm run build` and `npm test` must pass; run `npm run test:e2e` for changes to the scene

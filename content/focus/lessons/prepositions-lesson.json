@@ -73,11 +73,21 @@
      "options": [
       {
        "text": "The training starts at 9 a.m. on Monday.",
+       "meaning": {
+        "en": "at 9 a.m. = at that clock time; 'at' for times, 'on' for days.",
+        "ja": "at 9 a.m. ＝ 午前9時に。時刻には at、曜日には on。",
+        "ja_en": "at 9 a.m. = at 9 a.m. at for times, on for days."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "The training starts on 9 a.m. on Monday.",
+       "meaning": {
+        "en": "on = for days and dates; a clock time takes 'at': 'at 9 a.m.'.",
+        "ja": "on ＝ 曜日や日付に使う。時刻には at：at 9 a.m.。",
+        "ja_en": "on = used for days and dates. For a time, at: at 9 a.m."
+       },
        "verdict": "wrong",
        "error": "preposition",
        "note": {
@@ -97,11 +107,21 @@
      "options": [
       {
        "text": "Let's discuss the budget tomorrow.",
+       "meaning": {
+        "en": "discuss = talk about; it takes its object directly, with no 'about'.",
+        "ja": "discuss ＝ ～について話し合う。目的語を直接とり、about は不要。",
+        "ja_en": "discuss = talk about ~. Takes the object directly; about not needed."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "Let's discuss about the budget tomorrow.",
+       "meaning": {
+        "en": "discuss = talk about already; 'discuss about' says 'about' twice.",
+        "ja": "discuss ＝ それだけで「～について話す」。discuss about だと about が重複する。",
+        "ja_en": "discuss = by itself means 'talk about ~'. With discuss about, about is doubled."
+       },
        "verdict": "wrong",
        "error": "preposition",
        "note": {
@@ -121,16 +141,31 @@
      "options": [
       {
        "text": "Our office is in Menara Aozora on Jalan Sultan Ismail.",
+       "meaning": {
+        "en": "in Menara Aozora = inside the building; 'on' goes with a road name.",
+        "ja": "in Menara Aozora ＝ ビルの中に。通りの名前には on。",
+        "ja_en": "in Menara Aozora = inside the building. on for the name of a street."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "We're on the 12th floor.",
+       "meaning": {
+        "en": "on the 12th floor = at that level of the building; floors take 'on'.",
+        "ja": "on the 12th floor ＝ 建物の12階に。階には on を使う。",
+        "ja_en": "on the 12th floor = on the 12th floor of the building. Use on for floors."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "Please call me when you arrive to the lobby.",
+       "meaning": {
+        "en": "arrive at = reach a place; 'arrive' never takes 'to': 'arrive at the lobby'.",
+        "ja": "arrive at ＝ （場所に）着く。arrive に to は使わない：arrive at the lobby。",
+        "ja_en": "arrive at = arrive (at a place). Don't use to with arrive: arrive at the lobby."
+       },
        "verdict": "wrong",
        "error": "preposition",
        "note": {
@@ -143,6 +178,11 @@
       },
       {
        "text": "I'll come down and meet you.",
+       "meaning": {
+        "en": "come down = go down from upstairs to you; 'I'll' for a promise made now.",
+        "ja": "come down ＝ （上の階から）降りていく。今の約束には I'll。",
+        "ja_en": "come down = go down (from upstairs). I'll for a promise made now."
+       },
        "verdict": "correct",
        "band": 2
       }
@@ -253,16 +293,31 @@
      "options": [
       {
        "text": "I can send it by Tuesday.",
+       "meaning": {
+        "en": "by Tuesday = no later than Tuesday; the word for a deadline.",
+        "ja": "by Tuesday ＝ 遅くとも火曜までに。締め切りを表す言葉。",
+        "ja_en": "by Tuesday = by Tuesday at the latest. A word expressing a deadline."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "I'll send it by noon on Tuesday, so security can print the passes.",
+       "meaning": {
+        "en": "by noon on Tuesday = no later than 12 that day; a precise deadline with a reason.",
+        "ja": "by noon on Tuesday ＝ 火曜の正午までに。理由つきの正確な締め切り。",
+        "ja_en": "by noon on Tuesday = by noon on Tuesday. A precise deadline with a reason."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "I'll send it until Tuesday.",
+       "meaning": {
+        "en": "until = continuing up to a time; for a deadline use 'by'.",
+        "ja": "until ＝ ある時まで続く。締め切りには by を使う。",
+        "ja_en": "until = continues until a certain time. For a deadline use by."
+       },
        "verdict": "wrong",
        "error": "preposition",
        "note": {
@@ -274,6 +329,11 @@
       },
       {
        "text": "I can send it in Tuesday.",
+       "meaning": {
+        "en": "in = for months and years; days take 'on', and a deadline takes 'by'.",
+        "ja": "in ＝ 月や年に使う。曜日には on、締め切りには by。",
+        "ja_en": "in = used for months and years. on for days of the week, by for deadlines."
+       },
        "verdict": "wrong",
        "error": "preposition",
        "note": {
@@ -293,11 +353,21 @@
      "options": [
       {
        "text": "Encik Hafiz is in charge of the tour.",
+       "meaning": {
+        "en": "in charge of = responsible for and leading; the fixed phrase takes 'of'.",
+        "ja": "in charge of ＝ ～の責任者、担当。決まった言い方で of をとる。",
+        "ja_en": "in charge of = the person responsible for ~. A fixed expression that takes of."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "Encik Hafiz is in charge for the tour.",
+       "meaning": {
+        "en": "in charge of = responsible for; the phrase is always 'in charge of', never 'for'.",
+        "ja": "in charge of ＝ ～を担当している。必ず in charge of で、for は使わない。",
+        "ja_en": "in charge of = in charge of ~. Always in charge of; don't use for."
+       },
        "verdict": "wrong",
        "error": "preposition",
        "note": {
@@ -317,6 +387,11 @@
      "options": [
       {
        "text": "I will contact to Encik Hafiz today.",
+       "meaning": {
+        "en": "contact = get in touch with; it takes its object directly, with no 'to'.",
+        "ja": "contact ＝ 連絡する。目的語を直接とり、to は不要。",
+        "ja_en": "contact = contact. Takes the object directly; to isn't needed."
+       },
        "verdict": "wrong",
        "error": "preposition",
        "note": {
@@ -328,11 +403,21 @@
       },
       {
        "text": "I'll contact Encik Hafiz today.",
+       "meaning": {
+        "en": "contact = phone, email or message someone; no preposition before the person.",
+        "ja": "contact ＝ 電話・メールなどで連絡する。人の前に前置詞はいらない。",
+        "ja_en": "contact = get in touch by phone, email, etc. No preposition needed before the person."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "I'll get in touch with Encik Hafiz today about the safety rules.",
+       "meaning": {
+        "en": "get in touch with = contact; this phrase does take 'with', and 'about' adds the topic.",
+        "ja": "get in touch with ＝ 連絡をとる。この言い方には with が必要で、about で話題を加える。",
+        "ja_en": "get in touch with = make contact. This expression needs with, and about adds the topic."
+       },
        "verdict": "correct",
        "band": 3
       }
@@ -346,16 +431,31 @@
      "options": [
       {
        "text": "Dear all,",
+       "meaning": {
+        "en": "Dear all = a greeting to a whole team; fine for an internal email.",
+        "ja": "Dear all ＝ チーム全員へのあいさつ。社内メールに合う。",
+        "ja_en": "Dear all = a greeting to the whole team. Suits an internal email."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "Mr Sato from our KL office will visit the plant on Thursday.",
+       "meaning": {
+        "en": "visit = go to see; it takes the place directly, and 'on' goes with Thursday.",
+        "ja": "visit ＝ 訪問する。場所を直接とり、Thursday には on。",
+        "ja_en": "visit = visit. Takes the place directly, and on with Thursday."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "Please explain him the safety rules before the tour.",
+       "meaning": {
+        "en": "explain = make clear; it is 'explain something to someone', never 'explain him'.",
+        "ja": "explain ＝ 説明する。explain something to someone の形で、explain him とは言わない。",
+        "ja_en": "explain = explain. The form is explain something to someone; you don't say explain him."
+       },
        "verdict": "wrong",
        "error": "preposition",
        "note": {
@@ -368,6 +468,11 @@
       },
       {
        "text": "The tour will finish at about twelve.",
+       "meaning": {
+        "en": "at about twelve = around 12 o'clock; 'at' for a time, 'about' makes it approximate.",
+        "ja": "at about twelve ＝ 12時ごろに。時刻には at、about で「だいたい」。",
+        "ja_en": "at about twelve = around 12. at for a time, about for 'roughly'."
+       },
        "verdict": "correct",
        "band": 2
       }
@@ -406,16 +511,31 @@
      "options": [
       {
        "text": "No, it's closed on Monday.",
+       "meaning": {
+        "en": "on Monday = on that day; days take 'on'.",
+        "ja": "on Monday ＝ 月曜日に。曜日には on を使う。",
+        "ja_en": "on Monday = on Monday. Use on for days of the week."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "No, it's closed on Monday for the holiday, but we're back on Tuesday morning.",
+       "meaning": {
+        "en": "for the holiday = because of the holiday; adds the reason and when the office reopens.",
+        "ja": "for the holiday ＝ 祝日のため。理由と再開日を加えている。",
+        "ja_en": "for the holiday = because of the public holiday. Adds the reason and the reopening day."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "No, it's closed in next Monday.",
+       "meaning": {
+        "en": "next Monday = the coming Monday; 'next' and 'last' take no preposition.",
+        "ja": "next Monday ＝ 次の月曜日。next や last の前に前置詞はつけない。",
+        "ja_en": "next Monday = next Monday. Don't put a preposition before next or last."
+       },
        "verdict": "wrong",
        "error": "preposition",
        "note": {
@@ -435,11 +555,21 @@
      "options": [
       {
        "text": "Our Johor plant opened in 2021.",
+       "meaning": {
+        "en": "in 2021 = during that year; years take 'in'.",
+        "ja": "in 2021 ＝ 2021年に。年には in を使う。",
+        "ja_en": "in 2021 = in 2021. Use in for years."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "Our Johor plant opened on 2021.",
+       "meaning": {
+        "en": "on = for days and dates; a year takes 'in': 'in 2021'.",
+        "ja": "on ＝ 曜日や日付に使う。年には in：in 2021。",
+        "ja_en": "on = used for days and dates. For a year, in: in 2021."
+       },
        "verdict": "wrong",
        "error": "preposition",
        "note": {
@@ -459,6 +589,11 @@
      "options": [
       {
        "text": "Please send me the informations about the tour.",
+       "meaning": {
+        "en": "information = facts or details; uncountable, so never 'informations'.",
+        "ja": "information ＝ 情報。数えられないので informations とは言わない。",
+        "ja_en": "information = information. It can't be counted, so you don't say informations."
+       },
        "verdict": "wrong",
        "error": "plural",
        "note": {
@@ -470,11 +605,21 @@
       },
       {
        "text": "Please send me the information about the tour.",
+       "meaning": {
+        "en": "information = facts or details; uncountable, so no -s, and 'about' gives the topic.",
+        "ja": "information ＝ 情報。数えられないので -s なし、about で話題を示す。",
+        "ja_en": "information = information. Can't be counted, so no -s; about shows the topic."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "Could you send me some information about the tour?",
+       "meaning": {
+        "en": "some information = an amount of details; 'Could you…?' makes the request softer.",
+        "ja": "some information ＝ いくらかの情報。Could you…? で依頼がやわらかくなる。",
+        "ja_en": "some information = some information. Could you…? makes the request softer."
+       },
        "verdict": "correct",
        "band": 3
       }
@@ -489,16 +634,31 @@
      "options": [
       {
        "text": "The lift is out of service until Friday.",
+       "meaning": {
+        "en": "until Friday = continuing up to Friday; right for a state that lasts.",
+        "ja": "until Friday ＝ 金曜まで続く。続く状態に合う。",
+        "ja_en": "until Friday = continuing until Friday. Fits a state that lasts."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "The lift will be out of service until Friday. Please use the stairs during the repairs.",
+       "meaning": {
+        "en": "during the repairs = while the repairs go on; 'during' plus a noun.",
+        "ja": "during the repairs ＝ 修理の間。during の後は名詞。",
+        "ja_en": "during the repairs = during the repairs. After during, a noun."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "The lift is out of service by Friday.",
+       "meaning": {
+        "en": "by = no later than (a deadline); for a state lasting up to Friday, use 'until'.",
+        "ja": "by ＝ ～までに（締め切り）。金曜まで続く状態には until を使う。",
+        "ja_en": "by = by ~ (deadline). For a state continuing until Friday, use until."
+       },
        "verdict": "wrong",
        "error": "preposition",
        "note": {
@@ -510,6 +670,11 @@
       },
       {
        "text": "Please use the stairs during the lift is repaired.",
+       "meaning": {
+        "en": "during = through a period; it takes a noun, so before a clause use 'while'.",
+        "ja": "during ＝ ～の間。名詞をとるので、主語＋動詞の前には while を使う。",
+        "ja_en": "during = during ~. It takes a noun, so before subject + verb use while."
+       },
        "verdict": "wrong",
        "error": "preposition",
        "note": {
@@ -529,11 +694,21 @@
      "options": [
       {
        "text": "We've been negotiating with them for six months.",
+       "meaning": {
+        "en": "for six months = a length of time; 'for' plus a period.",
+        "ja": "for six months ＝ 6か月間。期間には for。",
+        "ja_en": "for six months = for six months. for with a period."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "We've been negotiating with them since six months.",
+       "meaning": {
+        "en": "since = from a starting point; with a length like 'six months', use 'for'.",
+        "ja": "since ＝ ある時点から。six months のような期間には for を使う。",
+        "ja_en": "since = from a certain point. For a length like six months, use for."
+       },
        "verdict": "wrong",
        "error": "preposition",
        "note": {
@@ -553,16 +728,31 @@
      "options": [
       {
        "text": "Welcome to the team, Mei Ling!",
+       "meaning": {
+        "en": "Welcome to the team = a warm greeting for a new member; friendly and natural.",
+        "ja": "Welcome to the team ＝ 新しい仲間への温かい歓迎。親しみやすく自然。",
+        "ja_en": "Welcome to the team = a warm welcome to a new member. Friendly and natural."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "Your desk is next to the window.",
+       "meaning": {
+        "en": "next to = beside; 'the window' because there is one she can see.",
+        "ja": "next to ＝ ～の隣に。見て分かる窓なので the window。",
+        "ja_en": "next to = next to ~. A window you can see, so the window."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "Lunch is usually at 12.30 in canteen on level 3.",
+       "meaning": {
+        "en": "canteen = the staff dining room; a countable noun, so 'the canteen'.",
+        "ja": "canteen ＝ 社員食堂。数えられる名詞なので the canteen。",
+        "ja_en": "canteen = staff cafeteria. A countable noun, so the canteen."
+       },
        "verdict": "wrong",
        "error": "article",
        "note": {
@@ -575,6 +765,11 @@
       },
       {
        "text": "Let me know if you need anything.",
+       "meaning": {
+        "en": "Let me know = tell me; a friendly offer of help.",
+        "ja": "Let me know ＝ 知らせてね。親しみのある手助けの申し出。",
+        "ja_en": "Let me know = let me know. A friendly offer of help."
+       },
        "verdict": "correct",
        "band": 2
       }
@@ -595,16 +790,31 @@
      "options": [
       {
        "text": "This is Puan Aisyah. She's responsible for staff training.",
+       "meaning": {
+        "en": "responsible for = in charge of; the phrase takes 'for'.",
+        "ja": "responsible for ＝ ～を担当している。この言い方は for をとる。",
+        "ja_en": "responsible for = in charge of ~. This expression takes for."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "This is Puan Aisyah, who's in charge of training across all three plants.",
+       "meaning": {
+        "en": "in charge of = responsible for; 'across all three plants' shows how big her role is.",
+        "ja": "in charge of ＝ ～の責任者。across all three plants で役割の大きさを示す。",
+        "ja_en": "in charge of = the person responsible for ~. across all three plants shows the size of her role."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "This is Puan Aisyah. She's responsible of staff training.",
+       "meaning": {
+        "en": "responsible for = in charge of; it takes 'for', never 'of'.",
+        "ja": "responsible for ＝ ～を担当している。for をとり、of は使わない。",
+        "ja_en": "responsible for = in charge of ~. Takes for; don't use of."
+       },
        "verdict": "wrong",
        "error": "preposition",
        "note": {
@@ -624,6 +834,11 @@
      "options": [
       {
        "text": "Our delivery times depend from the weather at the port.",
+       "meaning": {
+        "en": "depend on = change according to; it always takes 'on'.",
+        "ja": "depend on ＝ ～によって変わる。必ず on をとる。",
+        "ja_en": "depend on = changes according to ~. Always takes on."
+       },
        "verdict": "wrong",
        "error": "preposition",
        "note": {
@@ -635,11 +850,21 @@
       },
       {
        "text": "Our delivery times depend on the weather at the port.",
+       "meaning": {
+        "en": "depend on = change according to; the right preposition is 'on'.",
+        "ja": "depend on ＝ ～によって変わる。前置詞 on が正しい。",
+        "ja_en": "depend on = changes according to ~. The preposition on is correct."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "Delivery times depend on the weather at the port, so we always build in an extra day.",
+       "meaning": {
+        "en": "build in = plan in from the start; shows how you manage the risk.",
+        "ja": "build in ＝ 最初から組み込む。リスクへの対応を示している。",
+        "ja_en": "build in = include from the start. Shows how you deal with the risk."
+       },
        "verdict": "correct",
        "band": 4
       }
@@ -653,11 +878,21 @@
      "options": [
       {
        "text": "Please enter the meeting room quietly.",
+       "meaning": {
+        "en": "enter = go into; it takes the place directly, with no 'into'.",
+        "ja": "enter ＝ 入る。場所を直接とり、into は不要。",
+        "ja_en": "enter = go in. Takes the place directly; into isn't needed."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "Please enter into the meeting room quietly.",
+       "meaning": {
+        "en": "enter = go into already; 'enter into' means start an agreement, not walk in.",
+        "ja": "enter ＝ それだけで「入る」。enter into は「（契約などを）結ぶ」の意味。",
+        "ja_en": "enter = by itself 'go in'. enter into means 'enter into (a contract etc.)'."
+       },
        "verdict": "wrong",
        "error": "preposition",
        "note": {
@@ -678,16 +913,31 @@
      "options": [
       {
        "text": "It's in Meeting Room 3, on the fifth floor.",
+       "meaning": {
+        "en": "on the fifth floor = at that level; floors take 'on'.",
+        "ja": "on the fifth floor ＝ 5階に。階には on を使う。",
+        "ja_en": "on the fifth floor = on the fifth floor. Use on for floors."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "It's in Meeting Room 3 on the fifth floor, just opposite the lift.",
+       "meaning": {
+        "en": "opposite = facing, across from; helps the visitor find the room fast.",
+        "ja": "opposite ＝ ～の向かいに。訪問者がすぐ部屋を見つけられる。",
+        "ja_en": "opposite = across from ~. The visitor can find the room right away."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "It's in Meeting Room 3, in the fifth floor.",
+       "meaning": {
+        "en": "on the fifth floor = at that level; floors take 'on', not 'in'.",
+        "ja": "on the fifth floor ＝ 5階に。階には in ではなく on。",
+        "ja_en": "on the fifth floor = on the fifth floor. on, not in, for floors."
+       },
        "verdict": "wrong",
        "error": "preposition",
        "note": {
@@ -707,11 +957,21 @@
      "options": [
       {
        "text": "Hi Ravi, the air conditioning in Room 2 still isn't working.",
+       "meaning": {
+        "en": "still isn't working = the problem goes on; a clear, neutral start.",
+        "ja": "still isn't working ＝ まだ直っていない。分かりやすく中立的な書き出し。",
+        "ja_en": "still isn't working = it still isn't fixed. A clear, neutral opening."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
-       "text": "Several visitors made a claim about the heat yesterday.",
+       "text": "Several visitors made a claim to the front desk because the room was too hot.",
+       "meaning": {
+        "en": "claim = a demand for money or a statement; for クレーム (a complaint), say 'complained'.",
+        "ja": "claim ＝ 金銭の要求や主張。クレーム（苦情）なら complained と言う。",
+        "ja_en": "claim = a demand for money or an assertion. For a complaint, say complained."
+       },
        "verdict": "wrong",
        "error": "false_friend",
        "note": {
@@ -720,16 +980,27 @@
         "ja_en": "English claim means a request for money or an assertion. For kureemu, use complained or made a complaint.",
         "ms": "Dalam bahasa Inggeris, \"claim\" ialah tuntutan wang atau kenyataan. Untuk クレーム, sebut \"complained\" atau \"made a complaint\"."
        },
-       "fix": "Several visitors complained about the heat yesterday.",
-       "review": "Grammatical English if it means visitors stated something about the heat; wrong only as a translation of クレーム (a complaint)."
+       "fix": "Several visitors complained to the front desk because the room was too hot.",
+       "review": "Was \"made a claim about the heat yesterday\", which is grammatical if the visitors stated something. Reworded so it can only mean a complaint (クレーム).",
+       "decision": "Reworded (Sam, 28 Nov 2026). Stays wrong: a false friend."
       },
       {
        "text": "Could someone check it before 2 p.m.?",
+       "meaning": {
+        "en": "Could someone…? = a polite request to anyone free; 'before 2 p.m.' sets the time.",
+        "ja": "Could someone…? ＝ 手の空いた人への丁寧な依頼。before 2 p.m. で時間を示す。",
+        "ja_en": "Could someone…? = a polite request to whoever is free. before 2 p.m. shows the time."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "Thanks for your help.",
+       "meaning": {
+        "en": "Thanks for your help = thanks for the help to come; a friendly close.",
+        "ja": "Thanks for your help ＝ これからの助けへのお礼。親しみのある結び。",
+        "ja_en": "Thanks for your help = thanks for the help to come. A friendly ending."
+       },
        "verdict": "correct",
        "band": 2
       }
@@ -749,6 +1020,11 @@
      "options": [
       {
        "text": "We look forward to hear from you.",
+       "meaning": {
+        "en": "look forward to = wait happily for; 'to' is a preposition here, so add -ing: 'hearing'.",
+        "ja": "look forward to ＝ ～を楽しみにする。この to は前置詞なので -ing：hearing。",
+        "ja_en": "look forward to = look forward to ~. This to is a preposition, so -ing: hearing."
+       },
        "verdict": "wrong",
        "error": "preposition",
        "note": {
@@ -760,11 +1036,21 @@
       },
       {
        "text": "We look forward to hearing from you.",
+       "meaning": {
+        "en": "hear from = get a message from; after 'look forward to', use -ing.",
+        "ja": "hear from ＝ ～から連絡をもらう。look forward to の後は -ing 形。",
+        "ja_en": "hear from = receive contact from ~. After look forward to, the -ing form."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "We look forward to hearing from you and to welcoming you to the plant.",
+       "meaning": {
+        "en": "welcome someone to = greet a guest at a place; two -ing forms after 'look forward to'.",
+        "ja": "welcome someone to ＝ ～に迎える。look forward to の後に -ing を2つ並べている。",
+        "ja_en": "welcome someone to = welcome someone to ~. Two -ing forms lined up after look forward to."
+       },
        "verdict": "correct",
        "band": 4
       }
@@ -779,16 +1065,31 @@
      "options": [
       {
        "text": "The new prices match the rates we agreed in January.",
+       "meaning": {
+        "en": "match = are the same as; a simple verb with no preposition.",
+        "ja": "match ＝ ～と一致する。前置詞のいらない簡単な動詞。",
+        "ja_en": "match = matches ~. A simple verb that needs no preposition."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "The new prices are in line with the rates we agreed in January.",
+       "meaning": {
+        "en": "in line with = consistent with; a formal phrase that takes 'with'.",
+        "ja": "in line with ＝ ～と一致している。with をとる改まった言い方。",
+        "ja_en": "in line with = consistent with ~. A formal expression that takes with."
+       },
        "verdict": "correct",
        "band": 4
       },
       {
        "text": "The new prices are in line to the rates we agreed in January.",
+       "meaning": {
+        "en": "in line with = consistent with; the phrase always takes 'with'.",
+        "ja": "in line with ＝ ～と一致している。この言い方は必ず with をとる。",
+        "ja_en": "in line with = consistent with ~. This expression always takes with."
+       },
        "verdict": "wrong",
        "error": "preposition",
        "note": {
@@ -808,11 +1109,21 @@
      "options": [
       {
        "text": "The launch was delayed because of the strike at the port.",
+       "meaning": {
+        "en": "because of = due to; it goes before a noun phrase like 'the strike'.",
+        "ja": "because of ＝ ～のせいで。the strike のような名詞句の前に置く。",
+        "ja_en": "because of = because of ~. Placed before a noun phrase like the strike."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "The launch was delayed because the strike at the port.",
+       "meaning": {
+        "en": "because = for the reason that; it needs a clause, so before a noun use 'because of'.",
+        "ja": "because ＝ ～なので。主語＋動詞が続くので、名詞の前では because of を使う。",
+        "ja_en": "because = since ~. Subject + verb follows, so before a noun use because of."
+       },
        "verdict": "wrong",
        "error": "preposition",
        "note": {
@@ -832,18 +1143,32 @@
      "options": [
       {
        "text": "Dear Mr Lim,",
+       "meaning": {
+        "en": "Dear Mr Lim = a formal email greeting; title plus family name suits a client.",
+        "ja": "Dear Mr Lim ＝ 改まったメールの書き出し。敬称＋姓で顧客に合う。",
+        "ja_en": "Dear Mr Lim = the opening of a formal email. Title + family name suits a customer."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "I am writing about invoice 2231, which was due on 15 October.",
+       "meaning": {
+        "en": "was due on = had to be paid by; 'on' goes with a date.",
+        "ja": "was due on ＝ ～に支払期限だった。日付には on。",
+        "ja_en": "was due on = the payment deadline was ~. on for dates."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "You have not paid it. Pay by Friday.",
-       "verdict": "wrong",
-       "error": "too_direct",
+       "meaning": {
+        "en": "Pay by Friday = a bare order; good English, but too blunt for a client.",
+        "ja": "Pay by Friday ＝ むき出しの命令。英語としては正しいが、顧客にはストレートすぎる。",
+        "ja_en": "Pay by Friday = a bare order. Correct as English, but too straight for a customer."
+       },
+       "verdict": "blunt",
        "note": {
         "en": "Grammatical, but far too blunt for a client. State the fact, then ask with \"Could you...?\"",
         "ja": "文法は正しいですが、顧客にはあまりに失礼です。事実を述べてから Could you...? で頼みましょう。",
@@ -854,6 +1179,11 @@
       },
       {
        "text": "Thank you in advance for your help.",
+       "meaning": {
+        "en": "in advance = before it happens; a polite close that expects cooperation.",
+        "ja": "in advance ＝ 前もって。協力を期待する丁寧な結び。",
+        "ja_en": "in advance = beforehand. A polite ending that expects cooperation."
+       },
        "verdict": "correct",
        "band": 3
       }
@@ -874,16 +1204,31 @@
      "options": [
       {
        "text": "I live in a condo in Mont Kiara.",
+       "meaning": {
+        "en": "condo = a flat in a building with shared facilities; what Malaysians say for マンション.",
+        "ja": "condo ＝ 共用施設のある集合住宅の一室。マレーシアでマンションを指す言葉。",
+        "ja_en": "condo = a unit in a housing complex with shared facilities. The word for 'mansion' in Malaysia."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "I live in an apartment in Mont Kiara, about twenty minutes from the office.",
+       "meaning": {
+        "en": "apartment = a flat; 'about twenty minutes from the office' adds useful small-talk detail.",
+        "ja": "apartment ＝ 集合住宅の一室。about twenty minutes from the office で雑談らしい情報を加えている。",
+        "ja_en": "apartment = a unit in an apartment block. about twenty minutes from the office adds small-talk-like information."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
-       "text": "I live in a mansion in Mont Kiara.",
+       "text": "I live in a mansion on the 14th floor in Mont Kiara.",
+       "meaning": {
+        "en": "mansion = a very large, grand house; for マンション, say 'condo' or 'apartment'.",
+        "ja": "mansion ＝ とても大きな豪邸。マンションなら condo や apartment と言う。",
+        "ja_en": "mansion = a very big luxury house. For an apartment, say condo or apartment."
+       },
        "verdict": "wrong",
        "error": "false_friend",
        "note": {
@@ -892,7 +1237,8 @@
         "ja_en": "English mansion means a very large luxurious house. For manshon you say condo or apartment.",
         "ms": "Dalam bahasa Inggeris, \"mansion\" ialah rumah yang sangat besar dan mewah. Untuk マンション, sebut \"condo\" atau \"apartment\"."
        },
-       "review": "Correct English if you really live in a mansion; wrong only as a translation of マンション (a flat or condo)."
+       "review": "Was \"I live in a mansion in Mont Kiara\", correct English if you really live in a mansion. \"On the 14th floor\" makes it a flat, so it can only be the false friend マンション.",
+       "decision": "Reworded (Sam, 28 Nov 2026). Stays wrong: a false friend."
       }
      ]
     },
@@ -904,11 +1250,21 @@
      "options": [
       {
        "text": "All managers must attend the safety briefing.",
+       "meaning": {
+        "en": "attend = be present at; it takes the event directly, with no 'to'.",
+        "ja": "attend ＝ 出席する。行事を直接とり、to は不要。",
+        "ja_en": "attend = attend. Takes the event directly; to isn't needed."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "All managers must attend to the safety briefing.",
+       "meaning": {
+        "en": "attend to = deal with; to be present at it, say 'attend the briefing'.",
+        "ja": "attend to ＝ 対応する、処理する。出席するなら attend the briefing。",
+        "ja_en": "attend to = deal with, handle. If you mean be present, attend the briefing."
+       },
        "verdict": "wrong",
        "error": "preposition",
        "note": {
@@ -917,7 +1273,8 @@
         "ja_en": "Being present at a meeting is attend the briefing. attend to means 'deal with, handle'.",
         "ms": "Hadir di mesyuarat ialah \"attend the briefing\". \"Attend to\" bermaksud menguruskan sesuatu."
        },
-       "review": "Grammatical if it means the managers must deal with (organise) the briefing; wrong for being present at it."
+       "review": "Grammatical if it means the managers must deal with (organise) the briefing; wrong for being present at it.",
+       "decision": "Keep as it is (Sam, 28 Nov 2026). The meaning note says \"attend to = deal with\"."
       }
      ]
     },
@@ -929,6 +1286,11 @@
      "options": [
       {
        "text": "Please mention about the new price when you call the client.",
+       "meaning": {
+        "en": "mention = say briefly; it takes its object directly, with no 'about'.",
+        "ja": "mention ＝ 軽く触れる、言及する。目的語を直接とり、about は不要。",
+        "ja_en": "mention = touch on briefly. Takes the object directly; about isn't needed."
+       },
        "verdict": "wrong",
        "error": "preposition",
        "note": {
@@ -940,11 +1302,21 @@
       },
       {
        "text": "Please mention the new price when you call the client.",
+       "meaning": {
+        "en": "mention = say briefly; correct with no preposition.",
+        "ja": "mention ＝ 軽く触れる。前置詞なしで正しい。",
+        "ja_en": "mention = touch on briefly. Correct with no preposition."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "When you call the client, could you mention the new price?",
+       "meaning": {
+        "en": "could you = a polite request; softer than 'please' to a colleague.",
+        "ja": "could you ＝ 丁寧な依頼。同僚には please よりやわらかい。",
+        "ja_en": "could you = a polite request. Softer than please toward a colleague."
+       },
        "verdict": "correct",
        "band": 3
       }
@@ -1004,6 +1376,11 @@
      "options": [
       {
        "text": "What time you will arrive?",
+       "meaning": {
+        "en": "will you arrive = question order; in a direct question, 'will' comes before 'you'.",
+        "ja": "will you arrive ＝ 疑問文の語順。直接の質問では will が you の前。",
+        "ja_en": "will you arrive = question word order. In a direct question, will comes before you."
+       },
        "verdict": "wrong",
        "error": "word_order",
        "note": {
@@ -1015,11 +1392,21 @@
       },
       {
        "text": "What time will you arrive?",
+       "meaning": {
+        "en": "will you = question order, the helping verb before the subject; correct here.",
+        "ja": "will you ＝ 助動詞が主語の前にくる疑問文の語順。ここでは正しい。",
+        "ja_en": "will you = question order with the auxiliary before the subject. Correct here."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "What time do you expect to arrive?",
+       "meaning": {
+        "en": "expect to = think you will; a softer, less direct question.",
+        "ja": "expect to ＝ ～する予定だと思う。やわらかく、直接的でない質問。",
+        "ja_en": "expect to = think you will ~. A soft, less direct question."
+       },
        "verdict": "correct",
        "band": 3
       }
@@ -1061,6 +1448,11 @@
      "options": [
       {
        "text": "I'll meet you at entrance.",
+       "meaning": {
+        "en": "entrance = the way in; countable, so 'the entrance' (the one you both know).",
+        "ja": "entrance ＝ 入口。数えられる名詞なので（互いに分かる）the entrance。",
+        "ja_en": "entrance = entrance. A countable noun, so the entrance (that both know)."
+       },
        "verdict": "wrong",
        "error": "article",
        "note": {
@@ -1072,11 +1464,21 @@
       },
       {
        "text": "I'll meet you at the main entrance.",
+       "meaning": {
+        "en": "the main entrance = the building's front door; 'at' for a meeting point.",
+        "ja": "the main entrance ＝ 正面玄関。待ち合わせ地点には at。",
+        "ja_en": "the main entrance = the main entrance. at for a meeting point."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "I'll meet you at the main entrance, next to the security desk.",
+       "meaning": {
+        "en": "next to = beside; pins down the exact meeting spot.",
+        "ja": "next to ＝ ～の隣に。待ち合わせ場所を正確に示す。",
+        "ja_en": "next to = next to ~. Shows the meeting place exactly."
+       },
        "verdict": "correct",
        "band": 3
       }
@@ -1149,11 +1551,21 @@
      "options": [
       {
        "text": "Let's meet at 8.30 at the main entrance.",
+       "meaning": {
+        "en": "at 8.30 = at that clock time; 'at' for times and meeting points.",
+        "ja": "at 8.30 ＝ 8時半に。時刻と待ち合わせ地点には at。",
+        "ja_en": "at 8.30 = at 8:30. at for times and meeting points."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "Let's meet on 8.30 at the main entrance.",
+       "meaning": {
+        "en": "on = for days and dates; a clock time takes 'at'.",
+        "ja": "on ＝ 曜日や日付に使う。時刻には at。",
+        "ja_en": "on = used for days and dates. at for times."
+       },
        "verdict": "wrong",
        "error": "preposition",
        "note": {
@@ -1172,11 +1584,21 @@
      "options": [
       {
        "text": "Please send the slides by Thursday.",
+       "meaning": {
+        "en": "by Thursday = no later than Thursday; the word for a deadline.",
+        "ja": "by Thursday ＝ 遅くとも木曜までに。締め切りを表す言葉。",
+        "ja_en": "by Thursday = by Thursday at the latest. A word expressing a deadline."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "Please send the slides until Thursday.",
+       "meaning": {
+        "en": "until = continuing up to a time; for a deadline use 'by'.",
+        "ja": "until ＝ ある時まで続く。締め切りには by を使う。",
+        "ja_en": "until = continues until a certain time. For a deadline use by."
+       },
        "verdict": "wrong",
        "error": "preposition",
        "note": {
@@ -1196,16 +1618,31 @@
      "options": [
       {
        "text": "Could you contact the supplier today?",
+       "meaning": {
+        "en": "contact = get in touch with; no preposition before the person or company.",
+        "ja": "contact ＝ 連絡する。人や会社の前に前置詞はいらない。",
+        "ja_en": "contact = contact. No preposition before a person or company."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "Could you get in touch with the supplier today about the new delivery dates?",
+       "meaning": {
+        "en": "get in touch with = contact; this phrase takes 'with', and 'about' adds the topic.",
+        "ja": "get in touch with ＝ 連絡をとる。この言い方は with をとり、about で話題を加える。",
+        "ja_en": "get in touch with = make contact. This expression takes with, and about adds the topic."
+       },
        "verdict": "correct",
        "band": 3
       },
       {
        "text": "Could you contact with the supplier today?",
+       "meaning": {
+        "en": "contact = get in touch with; as a verb it takes no 'with'.",
+        "ja": "contact ＝ 連絡する。動詞のときは with をとらない。",
+        "ja_en": "contact = contact. As a verb, it doesn't take with."
+       },
        "verdict": "wrong",
        "error": "preposition",
        "note": {
@@ -1224,6 +1661,11 @@
      "options": [
       {
        "text": "The new prices depend of the exchange rate.",
+       "meaning": {
+        "en": "depend on = change according to; it always takes 'on'.",
+        "ja": "depend on ＝ ～によって変わる。必ず on をとる。",
+        "ja_en": "depend on = changes according to ~. Always takes on."
+       },
        "verdict": "wrong",
        "error": "preposition",
        "note": {
@@ -1235,11 +1677,21 @@
       },
       {
        "text": "The new prices depend on the exchange rate.",
+       "meaning": {
+        "en": "depend on = change according to; the right preposition is 'on'.",
+        "ja": "depend on ＝ ～によって変わる。前置詞 on が正しい。",
+        "ja_en": "depend on = changes according to ~. The preposition on is correct."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "The new prices will depend on the exchange rate in March.",
+       "meaning": {
+        "en": "will depend on = will change according to; adds when it matters.",
+        "ja": "will depend on ＝ ～によって変わるだろう。いつ関係するかを加えている。",
+        "ja_en": "will depend on = will change according to ~. Adds when it matters."
+       },
        "verdict": "correct",
        "band": 3
       }
@@ -1253,16 +1705,31 @@
      "options": [
       {
        "text": "Welcome to Aozora Electronics.",
+       "meaning": {
+        "en": "Welcome to = a greeting for a guest arriving; warm and standard.",
+        "ja": "Welcome to ＝ 到着した客へのあいさつ。温かく標準的。",
+        "ja_en": "Welcome to = a greeting to an arriving guest. Warm and standard."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "Your tour starts at ten in the morning.",
+       "meaning": {
+        "en": "at ten in the morning = at 10 a.m.; 'at' for a time, 'in' for the part of the day.",
+        "ja": "at ten in the morning ＝ 午前10時に。時刻には at、一日の時間帯には in。",
+        "ja_en": "at ten in the morning = at 10 a.m. at for a time, in for a part of the day."
+       },
        "verdict": "correct",
        "band": 2
       },
       {
        "text": "Please wear the safety shoes during you are on the factory floor.",
+       "meaning": {
+        "en": "during = through a period; it takes a noun, so before a clause use 'while'.",
+        "ja": "during ＝ ～の間。名詞をとるので、主語＋動詞の前には while を使う。",
+        "ja_en": "during = during ~. It takes a noun, so before subject + verb use while."
+       },
        "verdict": "wrong",
        "error": "preposition",
        "note": {
@@ -1275,6 +1742,11 @@
       },
       {
        "text": "Lunch is at one in the canteen.",
+       "meaning": {
+        "en": "in the canteen = inside the staff dining room; 'at one' gives the time.",
+        "ja": "in the canteen ＝ 社員食堂で。at one で時間を示す。",
+        "ja_en": "in the canteen = in the staff cafeteria. at one shows the time."
+       },
        "verdict": "correct",
        "band": 2
       }

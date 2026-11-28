@@ -9,6 +9,7 @@
   --font: system-ui, -apple-system, 'Segoe UI', Roboto, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic UI', Meiryo, sans-serif;
   --good: #2f7d4f;
   --miss: #b0503c;
+  --blunt: #a86400; /* amber: good English, too direct for the situation (Lesson mode) */
   --them: #ffffff;
   --me-ink: #ffffff;
   color-scheme: light dark;
@@ -35,7 +36,7 @@
 }
 
 @media (prefers-color-scheme: dark) {
-  :root { --shadow: none; --them: var(--surface-2); }
+  :root { --shadow: none; --them: var(--surface-2); --blunt: #f0b44c; }
   :root, :root[data-theme='lion'] {
     --bg: #1d1a16; --surface: #27231e; --surface-2: #322c25; --text: #f3ece2; --muted: #b3a593; --line: #3d362e;
     --accent: #e3a33b; --accent-ink: #1d1a16; --accent-soft: #4a3a20;
@@ -511,13 +512,13 @@ table.compare th, table.compare td { text-align: left; padding: 6px 4px; border-
 :root[data-contrast='high'] {
   --bg: #ffffff; --surface: #ffffff; --surface-2: #ececec; --text: #000000; --muted: #1f1f1f; --line: #000000;
   --accent: #0033b3; --accent-ink: #ffffff; --accent-soft: #dce4ff; --accent-2: #a3001b; --accent-3: #0033b3;
-  --me: #00315c; --me-ink: #ffffff; --them: #ffffff; --mark: #ffee00; --good: #005c1f; --miss: #a3001b; --shadow: none;
+  --me: #00315c; --me-ink: #ffffff; --them: #ffffff; --mark: #ffee00; --good: #005c1f; --miss: #a3001b; --blunt: #7a4a00; --shadow: none;
 }
 @media (prefers-color-scheme: dark) {
   :root[data-contrast='high'] {
     --bg: #000000; --surface: #000000; --surface-2: #1c1c1c; --text: #ffffff; --muted: #e6e6e6; --line: #ffffff;
     --accent: #ffd400; --accent-ink: #000000; --accent-soft: #3a3000; --accent-2: #ff8fa3; --accent-3: #8fc1ff;
-    --me: #003a66; --me-ink: #ffffff; --them: #000000; --mark: #7a5c00; --good: #7dff9e; --miss: #ff8f8f;
+    --me: #003a66; --me-ink: #ffffff; --them: #000000; --mark: #7a5c00; --good: #7dff9e; --miss: #ff8f8f; --blunt: #ffc95c;
   }
 }
 :root[data-contrast='high'] a { text-decoration: underline; }
@@ -902,6 +903,17 @@ ruby rt { font-size: 0.55em; font-weight: 400; color: var(--muted); } ruby { rub
 .lesson-verdict { border-left: 3px solid var(--line); padding-left: 8px; }
 .lesson-verdict.right { border-left-color: var(--good); }
 .lesson-verdict.wrong { border-left-color: var(--miss); }
+.lesson-verdict.blunt { border-left-color: var(--blunt); }
+.lesson-meaning { margin: 2px 0; }
+.lesson-meaning .bilingual p { margin: 1px 0; }
+.lesson-meaning-key { font-weight: 700; }
+.quiz-option.blunt { border-color: var(--blunt); background: color-mix(in srgb, var(--blunt) 14%, var(--surface)); }
+.quiz-feedback.blunt .verdict { color: var(--blunt); }
+.lesson-blunt-text { text-decoration: underline wavy; text-decoration-color: var(--blunt); text-underline-offset: 3px; }
+.lesson-blunt { display: inline-block; font-size: 0.75rem; font-weight: 700; border-radius: 999px; padding: 1px 8px; border: 1px solid var(--blunt); color: var(--blunt); background: color-mix(in srgb, var(--blunt) 10%, var(--surface)); }
+.lesson-spot-sentence.blunt { border-color: var(--blunt); }
+.lesson-line.found.blunt { border-color: var(--blunt); background: color-mix(in srgb, var(--blunt) 12%, var(--surface)); }
+.focus-whys .lesson-meaning, .focus-meaning { color: var(--muted); }
 .lesson-verdict .bilingual p { margin: 2px 0; }
 .lesson-verdict-head { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .lesson-mine { font-style: italic; }
@@ -925,7 +937,7 @@ ruby rt { font-size: 0.55em; font-weight: 400; color: var(--muted); } ruby { rub
 .screen.focus-class .lesson-prompt { font-size: 1.3em; line-height: 1.4; }
 .screen.focus-class .lesson-spot-sentence { font-size: 1.35em; padding: 0.3em 0.6em; border-radius: 0.6em; }
 .screen.focus-class .lesson-line { font-size: 1.1em; padding: 0.3em 0.6em; border-radius: 0.6em; min-height: max(44px, 2.2em); }
-.screen.focus-class .lesson-error { font-size: 0.7em; }
+.screen.focus-class .lesson-error, .screen.focus-class .lesson-blunt { font-size: 0.7em; }
 .screen.focus-class .lesson-speaker { font-size: 0.8em; }
 .screen.focus-class .lesson-dialogue li { gap: 0.4em; }
 .screen.focus-class .lesson-goal, .screen.focus-class .lesson-teacher, .screen.focus-class .lesson-l1 { padding: 0.35em 0.7em; }
@@ -938,3 +950,4 @@ ruby rt { font-size: 0.55em; font-weight: 400; color: var(--muted); } ruby { rub
 @media (max-width: 420px) {
   .lesson-timeline button { font-size: 0.68rem; padding: 3px 4px; }
 }
+.lesson-meaning .en::before { content: '🔎 '; }

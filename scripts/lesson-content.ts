@@ -4,8 +4,8 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
-import { checkLesson, lessonStats, normalise, reviewCsv, type LessonStats, type ReviewRow } from '../src/focus/lesson';
-import type { GrammarPack, Lesson, LessonMeta, Text3 } from '../src/focus/types';
+import { checkLesson, lessonItems, lessonStats, meaningProblem, normalise, reviewCsv, type LessonStats, type ReviewRow } from '../src/focus/lesson';
+import type { EmailPack, FocusPack, GrammarPack, Lesson, LessonMeta, Text3 } from '../src/focus/types';
 
 export interface LessonCheck {
   lessons: Lesson[];
@@ -70,12 +70,28 @@ export function checkAllLessons(src: string, supportLangs: string[]): LessonChec
   return res;
 }
 
+/** Options with a meaning that passes the rule, per lesson and per Focus pack (grammar: choose and fix items; email:
+ *  gap options). For the report in npm run check:lessons; the build fails on any option without one. */
+export function meaningCounts(src: string, lessons: Lesson[]): { where: string; options: number; withMeaning: number }[] {
+  const out: { where: string; options: number; withMeaning: number }[] = [];
+  const count = (where: string, opts: { meaning?: Text3 }[]) =>
+    out.push({ where, options: opts.length, withMeaning: opts.filter((o) => !meaningProblem(o.meaning)).length });
+  for (const l of lessons) count(l.id, lessonItems(l).flatMap(({ item }) => item.options));
+  const focusDir = path.join(src, 'focus');
+  for (const f of fs.readdirSync(focusDir).filter((x) => x.endsWith('.json') && x !== 'self-check.json').sort()) {
+    const p = JSON.parse(fs.readFileSync(path.join(focusDir, f), 'utf8')) as FocusPack;
+    if (p.kind === 'grammar') count(`${p.id} (pack)`, (p as GrammarPack).items.flatMap((it) => (it.type === 'build' ? [] : it.options)));
+    if (p.kind === 'email') count(`${p.id} (pack)`, (p as EmailPack).emails.flatMap((e) => e.gaps.flatMap((g) => g.options)));
+  }
+  return out;
+}
+
 /** Remove reviewer-only fields (ja_en, and the author's review reasons) from the shipped lesson. */
 function strip(v: unknown): unknown {
   if (Array.isArray(v)) return v.map(strip);
   if (v && typeof v === 'object') {
     const o: Record<string, unknown> = {};
-    for (const [k, x] of Object.entries(v)) if (k !== 'ja_en' && k !== 'review') o[k] = strip(x);
+    for (const [k, x] of Object.entries(v)) if (k !== 'ja_en' && k !== 'review' && k !== 'decision') o[k] = strip(x);
     return o;
   }
   return v;
@@ -107,7 +123,7 @@ export function buildLessons(ctx: Ctx): LessonMeta[] {
     const s = res.stats[l.id];
     metas.push({
       id: l.id, pack: l.pack, icon: l.icon, order: l.order, title: l.title, summary: l.summary, bands: s.bands, minutes: s.minutes,
-      stages: l.stages.map((st) => ({ id: st.id, minutes: st.minutes })), items: s.items, options: s.options, wrong: s.wrong,
+      stages: l.stages.map((st) => ({ id: st.id, minutes: st.minutes })), items: s.items, options: s.options, wrong: s.wrong, blunt: s.blunt,
     });
     const outFile = path.join(ctx.out, 'focus', 'lessons', `${l.id}.json`);
     fs.mkdirSync(path.dirname(outFile), { recursive: true });

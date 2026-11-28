@@ -7,7 +7,8 @@ import { lengthBias, MAX_LONGEST_SHARE } from '../src/levelcheck';
 import { applyFix, parseFix } from '../src/focus/logic';
 import { tiles } from '../src/i18n/text';
 import { buildLessons } from './lesson-content';
-import { ERROR_TYPES } from '../src/focus/types';
+import { ERROR_TYPES, VERDICTS } from '../src/focus/types';
+import { meaningProblem } from '../src/focus/lesson';
 import {
   FOCUS_BANDS, GAP_PARTS, type Email, type FocusBand, type FocusIndex, type FocusPack, type FocusPackMeta, type GrammarPack, type Text3,
 } from '../src/focus/types';
@@ -94,11 +95,16 @@ export function buildFocus(ctx: Ctx): { packs: number; units: number; lessons: n
           if (new Set(it.options.map((o) => o.text)).size !== it.options.length) err(w, 'options must differ');
           it.options.forEach((o, i) => {
             text(`${w} option ${i + 1}`, o.why, 'explanation');
+            // Every option, right or wrong: the key word and what it means here (the same rule as in lessons).
+            const mp = meaningProblem(o.meaning);
+            if (mp) err(`${w} option ${i + 1} "${o.text}"`, mp);
+            else text(`${w} option ${i + 1}`, o.meaning, 'meaning');
             // Optional verdicts (Lesson mode format): the same rules as in lessons. Items without them load unchanged.
             if (o.verdict === 'correct' && ![2, 3, 4].includes(o.band as number)) err(`${w} option ${i + 1}`, 'a correct option needs a level tag (band 2, 3 or 4)');
             if (o.verdict === 'wrong' && !(ERROR_TYPES as readonly string[]).includes(o.error as string)) err(`${w} option ${i + 1}`, 'a wrong option has no (known) error type');
             if (o.verdict === 'wrong' && !o.note?.en?.trim()) err(`${w} option ${i + 1}`, 'a wrong option has no note');
-            if (o.verdict !== undefined && !['correct', 'wrong'].includes(o.verdict)) err(`${w} option ${i + 1}`, 'verdict must be "correct" or "wrong"');
+            if (o.verdict === 'blunt' && (!o.note?.en?.trim() || !o.fix?.trim())) err(`${w} option ${i + 1}`, 'a blunt option needs a note and its fix (the softer version)');
+            if (o.verdict !== undefined && !(VERDICTS as readonly string[]).includes(o.verdict)) err(`${w} option ${i + 1}`, `verdict must be ${VERDICTS.map((v) => `"${v}"`).join(', ')}`);
           });
           if (it.options.some((o) => o.verdict) && it.options[0].verdict !== 'correct') err(w, 'with verdicts, the first option must still be the correct one (the screen marks it)');
         }
@@ -140,7 +146,12 @@ export function buildFocus(ctx: Ctx): { packs: number; units: number; lessons: n
           if (!(GAP_PARTS as readonly string[]).includes(gap.part)) err(gw, `unknown part "${gap.part}"`);
           const regs = gap.options.map((o) => o.register).sort().join(',');
           if (regs !== 'casual,right,stiff') err(gw, 'needs three options: one casual, one right, one stiff');
-          gap.options.forEach((o) => text(`${gw} ${o.register}`, o.why, 'note'));
+          gap.options.forEach((o) => {
+            text(`${gw} ${o.register}`, o.why, 'note');
+            const mp = meaningProblem(o.meaning);
+            if (mp) err(`${gw} ${o.register} "${o.text}"`, mp);
+            else text(`${gw} ${o.register}`, o.meaning, 'meaning');
+          });
         }
         for (const id of inBody) if (!e.gaps.some((g) => g.id === id)) err(w, `body has {{${id}}} but no gap with that id`);
         if (!(GAP_PARTS as readonly string[]).includes(e.write?.part)) err(w, 'write-your-own needs a part');
