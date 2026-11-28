@@ -28,7 +28,25 @@ interface PackBase {
 
 // ---------- grammar ----------
 
-export interface Option {
+/** The eight error types for wrong options (typical slips of Japanese speakers; see src/focus/lesson.ts). */
+export const ERROR_TYPES = ['article', 'plural', 'tense', 'preposition', 'word_order', 'dropped_subject', 'too_direct', 'false_friend'] as const;
+export type ErrorType = (typeof ERROR_TYPES)[number];
+
+/**
+ * An option's verdict (Lesson mode, 28 Nov 2026). Correct options carry the band they show (the level ladder: 2 ≈ B1,
+ * 3 ≈ B2, 4 ≈ C1); wrong ones carry an error type and a note of 25 words or fewer on why they fail. Optional, so the
+ * grammar packs written before it still load unchanged: without a verdict, the first option is right (see optionVerdict).
+ */
+export interface VerdictFields {
+  verdict?: 'correct' | 'wrong';
+  band?: FocusBand; // correct options: the level this wording shows
+  error?: ErrorType; // wrong options
+  note?: Text3; // wrong options: why it fails (English: 25 words or fewer)
+  fix?: string; // wrong options: the corrected sentence (needed in a "find the slip" item)
+  review?: string; // wrong options the author thinks are arguably acceptable: why. Goes to docs/lesson-review.csv for Sam.
+}
+
+export interface Option extends VerdictFields {
   text: string; // "" in a fix item means "delete the word"
   why: Text3;
 }
@@ -142,6 +160,97 @@ export interface FocusPackMeta {
 export interface FocusIndex {
   packs: FocusPackMeta[];
   selfCheck: Text3[]; // the email self-check list
+  lessons?: LessonMeta[]; // Lesson mode (absent in builds before it)
+}
+
+// ---------- lessons (Lesson mode: a 25 to 30 minute lesson, teacher-led in class view or self-paced) ----------
+
+export const STAGE_IDS = ['warmup', 'input', 'controlled', 'freer', 'wrapup'] as const;
+export type StageId = (typeof STAGE_IDS)[number];
+
+/** The four item formats: (a) choice, (b) spot the error, (c) near-miss pair, (d) find the Japanese-speaker slip. */
+export const LESSON_FORMATS = ['choice', 'spot', 'pair', 'slip'] as const;
+export type LessonFormat = (typeof LESSON_FORMATS)[number];
+
+export interface LessonOption extends VerdictFields {
+  text: string;
+  verdict: 'correct' | 'wrong';
+  why?: Text3; // correct options: optional note on what this level adds
+}
+
+interface LessonItemBase {
+  id: string;
+  band: FocusBand; // the level the item practises
+  context?: string; // the situation (Malaysia), in English
+  prompt?: string; // English: the question or situation
+  options: LessonOption[];
+  rule?: Text3;
+}
+/** (a) Tap every sentence that works: correct answers at two or three levels plus one or two wrong ones. */
+export interface ChoiceItem extends LessonItemBase { kind: 'choice' }
+/** (b) Spot the error: one wrong sentence; the learner says the fixed sentence aloud, then sees the model answers. */
+export interface SpotItem extends LessonItemBase { kind: 'spot' }
+/** (c) Near-miss pair: two almost identical sentences, one right, one wrong. */
+export interface PairItem extends LessonItemBase { kind: 'pair' }
+/** (d) Find the slip: a short message of 3 or 4 lines, one with a typical Japanese-speaker mistake (with its fix). */
+export interface SlipItem extends LessonItemBase { kind: 'slip'; l1: Text3 }
+export type LessonItem = ChoiceItem | SpotItem | PairItem | SlipItem;
+
+/** A model text for noticing (lines with **target forms**), or a recap of points (no lines). */
+export interface ModelStep {
+  kind: 'model';
+  id: string;
+  title: Text3;
+  lines?: { speaker: string; text: string }[];
+  points: Text3[];
+}
+
+/** A speaking task: questions, phrases, an optional timer, a self-rating, then model answers at bands 2 to 4. */
+export interface TalkStep {
+  kind: 'talk';
+  id: string;
+  band: FocusBand;
+  task: Text3;
+  questions: string[];
+  phrases: string[];
+  models: Record<FocusBand, string>;
+}
+
+export type LessonStep = ModelStep | TalkStep | LessonItem;
+
+export interface LessonStage {
+  id: StageId;
+  minutes: number;
+  intro: Text3; // what to do in this part (shown on the part's opening card)
+  teacher?: Text3; // a tip for the teacher, shown in class view only
+  steps: LessonStep[];
+}
+
+export interface Lesson {
+  id: string;
+  pack?: string; // the Focus pack it deepens
+  icon: string;
+  order: number;
+  title: Text3;
+  summary: Text3;
+  goal: Text3;
+  stages: LessonStage[];
+}
+
+/** One entry in index.json's lessons. */
+export interface LessonMeta {
+  id: string;
+  pack?: string;
+  icon: string;
+  order: number;
+  title: Text3;
+  summary: Text3;
+  bands: FocusBand[];
+  minutes: number;
+  stages: { id: StageId; minutes: number }[];
+  items: number;
+  options: number;
+  wrong: number;
 }
 
 /** Something to practise in a round: a grammar item, an email or a talk card. */

@@ -283,6 +283,50 @@ accuracy; a talk card counts as a speak-aloud self-rating (first attempt only). 
 counts, and work above it that goes well counts double (a stretch). Grammar items and emails that were not perfect go
 to Redo my mistakes.
 
+### Lessons (`content/focus/lessons/`, Lesson mode)
+
+A lesson is a 25 to 30 minute plan built on a Focus pack (Sam's brief of 28 November 2026), played self-paced on a
+phone or PC, or teacher-led in class view with the clicker. One JSON file per lesson; the file name is its `id`
+(`tenses-lesson`, ...). `pack` names the pack it deepens; the pack's screen then offers "Start the lesson". The build
+runs `npm run check:lessons`'s rules and fails on any error; run that command on its own for the counts per lesson.
+
+**Five parts, in this order, with these minutes:** `warmup` 3, `input` 5, `controlled` 8 to 10, `freer` 8 to 10,
+`wrapup` 3. Each part has an `intro` (what to do), an optional `teacher` tip (shown in class view only) and `steps`.
+The items in `wrapup` are the exit check: 3 to 5 of them.
+
+**Steps:** `model` (a `title`, optional `lines` of `{ speaker, text }` with target forms in `**bold**`, and `points`;
+without lines it is a recap), `talk` (`band`, `task`, three `questions`, 4 to 6 `phrases`, `models` at bands 2 to 4),
+or an item in one of four formats:
+
+| `kind` | Format | Options |
+|---|---|---|
+| `choice` | (a) Tap every sentence that works | 3 or 4: correct answers at two or more levels plus 1 or 2 wrong ones. |
+| `spot` | (b) Spot the error: say the fixed sentence aloud, then see the model answer | exactly 1 wrong (shown), 1 or more correct (the model answers). |
+| `pair` | (c) Near-miss pair | exactly 2: one correct, one wrong. |
+| `slip` | (d) Find the slip a Japanese speaker makes | 3 or 4 lines, exactly 1 wrong with its `fix`; plus `l1`, why Japanese speakers say it. |
+
+**Every option has a verdict.** `{ "text", "verdict": "correct", "band": 2|3|4 }` (the level ladder: ≈ B1, B2, C1;
+optional `why`) or `{ "text", "verdict": "wrong", "error", "note" }`. `error` is one of `article`, `plural` (plurals and
+countable nouns), `tense` (tense and aspect), `preposition`, `word_order`, `dropped_subject`, `too_direct`,
+`false_friend` (wasei-eigo and false friends). `note` is a `{ en, ja, ja_en, ms }` text; the English is 25 words or
+fewer. Optional on wrong options: `fix` (the corrected sentence) and `review` (see below). The same verdict fields may
+be added to grammar-pack options; items without them load as before (the first option is right).
+
+**Rules the build checks:** at least 30 items per lesson, all four formats present, at least 25% of all options wrong,
+every wrong option with an error type and a note, every correct option with a level, British spelling (-ise, -our, -re)
+in the English.
+
+**Wrong must be clearly wrong in standard English**, not a matter of style. Keep one error per wrong sentence. Wrong
+sentences are never read aloud. If a wrong option is arguably acceptable (another variety, another meaning, a register
+choice), keep it and add `"review": "why"`; it goes to `docs/lesson-review.csv` for Sam with a blank `decision` column.
+The checker adds rows by itself for every `too_direct` option (grammatical by definition), for wordings standard in
+another variety (`on the weekend`, `if you will...`, ...) and for any wrong sentence marked right elsewhere. It never
+removes anything.
+
+**What it records:** in phone view, items feed the level as minigame accuracy and talk steps as a speak-aloud rating
+(results saved as `<lesson id>/<step id>`); lesson items do not go to Redo my mistakes. In class view nothing is recorded
+unless "Record for this learner" is on.
+
 ## Support languages (Japanese, Malay)
 
 Never put support-language text in English `.ink` files. Support-language text lives only in `lang/` files

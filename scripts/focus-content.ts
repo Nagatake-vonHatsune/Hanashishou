@@ -6,6 +6,8 @@ import path from 'node:path';
 import { lengthBias, MAX_LONGEST_SHARE } from '../src/levelcheck';
 import { applyFix, parseFix } from '../src/focus/logic';
 import { tiles } from '../src/i18n/text';
+import { buildLessons } from './lesson-content';
+import { ERROR_TYPES } from '../src/focus/types';
 import {
   FOCUS_BANDS, GAP_PARTS, type Email, type FocusBand, type FocusIndex, type FocusPack, type FocusPackMeta, type GrammarPack, type Text3,
 } from '../src/focus/types';
@@ -32,9 +34,9 @@ function strip(v: unknown): unknown {
   return v;
 }
 
-export function buildFocus(ctx: Ctx): { packs: number; units: number } {
+export function buildFocus(ctx: Ctx): { packs: number; units: number; lessons: number } {
   const dir = path.join(ctx.src, 'focus');
-  if (!fs.existsSync(dir)) return { packs: 0, units: 0 };
+  if (!fs.existsSync(dir)) return { packs: 0, units: 0, lessons: 0 };
   const { err, warn } = ctx;
   const missing: Record<string, number> = {};
   const text = (where: string, t: Text3 | undefined, what: string, needed = true) => {
@@ -64,6 +66,7 @@ export function buildFocus(ctx: Ctx): { packs: number; units: number } {
     const pack = JSON.parse(fs.readFileSync(path.join(dir, file), 'utf8')) as FocusPack;
     if (`${pack.id}.json` !== file) err(where, `id "${pack.id}" does not match the file name`);
     if (ids.has(pack.id)) err(where, 'duplicate pack id');
+    if (pack.id === 'lesson') err(where, 'the id "lesson" is reserved for the #/focus/lesson/<id> route');
     ids.add(pack.id);
     if (!KINDS.includes(pack.kind)) err(where, `unknown kind "${pack.kind}"`);
     text(where, pack.title, 'title');
@@ -89,7 +92,15 @@ export function buildFocus(ctx: Ctx): { packs: number; units: number } {
         if (it.type === 'choose' || it.type === 'fix') {
           if (it.options.length < 3 || it.options.length > 4) err(w, 'needs 3 or 4 options');
           if (new Set(it.options.map((o) => o.text)).size !== it.options.length) err(w, 'options must differ');
-          it.options.forEach((o, i) => text(`${w} option ${i + 1}`, o.why, 'explanation'));
+          it.options.forEach((o, i) => {
+            text(`${w} option ${i + 1}`, o.why, 'explanation');
+            // Optional verdicts (Lesson mode format): the same rules as in lessons. Items without them load unchanged.
+            if (o.verdict === 'correct' && ![2, 3, 4].includes(o.band as number)) err(`${w} option ${i + 1}`, 'a correct option needs a level tag (band 2, 3 or 4)');
+            if (o.verdict === 'wrong' && !(ERROR_TYPES as readonly string[]).includes(o.error as string)) err(`${w} option ${i + 1}`, 'a wrong option has no (known) error type');
+            if (o.verdict === 'wrong' && !o.note?.en?.trim()) err(`${w} option ${i + 1}`, 'a wrong option has no note');
+            if (o.verdict !== undefined && !['correct', 'wrong'].includes(o.verdict)) err(`${w} option ${i + 1}`, 'verdict must be "correct" or "wrong"');
+          });
+          if (it.options.some((o) => o.verdict) && it.options[0].verdict !== 'correct') err(w, 'with verdicts, the first option must still be the correct one (the screen marks it)');
         }
         if (it.type === 'choose' && (it.prompt.match(/___/g) ?? []).length !== 1) err(w, 'prompt needs exactly one ___');
         if (it.type === 'fix') {
@@ -165,7 +176,9 @@ export function buildFocus(ctx: Ctx): { packs: number; units: number } {
   if (!selfCheck.length && metas.some((m) => m.kind === 'email')) err('focus/self-check.json', 'the email packs need a self-check list');
   for (const [l, n] of Object.entries(missing)) warn('focus', `${n} text(s) without ${l === 'ja_en' ? 'a JA → EN back-translation' : `a "${l}" translation`}`);
   metas.sort((a, b) => a.order - b.order);
-  const index: FocusIndex = { packs: strip(metas) as FocusPackMeta[], selfCheck: strip(selfCheck) as Text3[] };
+  // Lesson mode: content/focus/lessons/ (checked by the same rules as npm run check:lessons).
+  const lessons = buildLessons({ src: ctx.src, out: ctx.out, packIds: metas.map((m) => m.id), supportLangs: ctx.supportLangs, err, warn });
+  const index: FocusIndex = { packs: strip(metas) as FocusPackMeta[], selfCheck: strip(selfCheck) as Text3[], lessons: strip(lessons) as never };
   fs.writeFileSync(path.join(ctx.out, 'focus', 'index.json'), JSON.stringify(index));
-  return { packs: metas.length, units };
+  return { packs: metas.length, units, lessons: lessons.length };
 }

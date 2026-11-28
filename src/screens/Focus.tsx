@@ -3,12 +3,13 @@
 
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
-import { loadFocusIndex, loadFocusPack } from '../content/loader';
+import { loadFocusIndex, loadFocusLesson, loadFocusPack } from '../content/loader';
 import { cl, t } from '../i18n';
 import { update, currentTarget } from '../store';
 import { pickRound, txIn, type RoundMode } from '../focus/logic';
 import { unitRecord } from '../focus/record';
-import { FOCUS_BANDS, type FocusBand, type FocusIndex, type FocusPack, type FocusPackMeta, type GrammarPack, type Text3 } from '../focus/types';
+import { FOCUS_BANDS, type FocusBand, type FocusIndex, type FocusPack, type FocusPackMeta, type GrammarPack, type Lesson, type LessonMeta, type Text3 } from '../focus/types';
+import { LessonRun } from '../focus/LessonRun';
 import { GrammarRound } from '../focus/GrammarRound';
 import { EmailRun } from '../focus/EmailRun';
 import { TalkRun } from '../focus/TalkRun';
@@ -29,11 +30,15 @@ function ViewToggle() {
 export function Focus({ pack, unit, mode }: { pack?: string; unit?: string; mode?: string }) {
   const [index, setIndex] = useState<FocusIndex | null>(null);
   const [data, setData] = useState<FocusPack | null>(null);
+  const [lesson, setLesson] = useState<Lesson | null>(null);
   const [error, setError] = useState(false);
+  // #/focus/lesson/<id> is a lesson ("lesson" is never a pack id).
+  const isLesson = pack === 'lesson';
   useEffect(() => {
     void loadFocusIndex().then(setIndex).catch(() => setError(true));
-    if (pack) void loadFocusPack(pack).then(setData).catch(() => setError(true));
-  }, [pack]);
+    if (isLesson && unit) void loadFocusLesson(unit).then(setLesson).catch(() => setError(true));
+    else if (pack && !isLesson) void loadFocusPack(pack).then(setData).catch(() => setError(true));
+  }, [pack, unit]);
   const { cls, view } = useFocusView();
   // Class view: presenter-clicker keys (H hides the support text here; the screens add the rest) and a screen that stays awake.
   useFocusKeyListener(view === 'class', toggleSupport);
@@ -46,6 +51,12 @@ export function Focus({ pack, unit, mode }: { pack?: string; unit?: string; mode
       </div>
     );
   if (error) return <div class="screen center"><p>{t('error.load')}</p></div>;
+  if (isLesson) {
+    const lm = index?.lessons?.find((l) => l.id === unit);
+    if (index && !lm) return <FocusHome index={index} />;
+    if (!lesson || !lm || lesson.id !== unit) return <div class="screen center">{t('common.loading')}</div>;
+    return <LessonRun key={lesson.id} lesson={lesson} meta={lm} />;
+  }
   if (!index || (pack && !data)) return <div class="screen center">{t('common.loading')}</div>;
   const meta = index.packs.find((p) => p.id === pack);
   if (!pack || !data || !meta) return <FocusHome index={index} />;
@@ -59,7 +70,7 @@ export function Focus({ pack, unit, mode }: { pack?: string; unit?: string; mode
     const c = data.cards.find((x) => x.id === unit);
     if (c) return <TalkRun pack={data} meta={meta} card={c} mode={parsed} />;
   }
-  return <PackScreen meta={meta} data={data} />;
+  return <PackScreen meta={meta} data={data} lessons={(index.lessons ?? []).filter((l) => l.pack === meta.id)} />;
 }
 
 function FocusHome({ index }: { index: FocusIndex }) {
@@ -72,6 +83,15 @@ function FocusHome({ index }: { index: FocusIndex }) {
       <p class="muted">{t('focus.intro')}</p>
       <ViewToggle />
       <p class="muted small">{t(profile.settings.focusView === 'class' ? 'focus.view.class.hint' : 'focus.view.personal.hint')}</p>
+      {!!index.lessons?.length && (
+        <section class="focus-lessons" data-testid="focus-lessons">
+          <h2 class="card-kicker">📚 {t('lesson.title')}</h2>
+          <p class="muted small">{t('lesson.intro')}</p>
+          <div class="focus-packs">
+            {index.lessons.map((l) => <LessonCard key={l.id} l={l} />)}
+          </div>
+        </section>
+      )}
       <div class="focus-packs">
         {index.packs.map((p) => (
           <a key={p.id} class="card focus-pack" href={href.focus(p.id)} data-testid="focus-pack">
@@ -88,6 +108,28 @@ function FocusHome({ index }: { index: FocusIndex }) {
       </div>
       <p class="footnote muted">{t('focus.privacy')}</p>
     </div>
+  );
+}
+
+/** A lesson on Focus home and on its pack's screen: what it covers and the five timed parts. */
+function LessonCard({ l }: { l: LessonMeta }) {
+  const profile = useProfile();
+  const ui = profile.settings.uiLang;
+  const tried = Object.keys(profile.focus?.units ?? {}).filter((k) => k.startsWith(`${l.id}/`)).length;
+  return (
+    <a class="card focus-pack focus-lesson" href={href.lesson(l.id)} data-testid="focus-lesson">
+      <span class="focus-pack-icon" aria-hidden="true">{l.icon}</span>
+      <span class="focus-pack-body">
+        <span class="card-kicker">{t('lesson.kind', { n: l.minutes })}</span>
+        <strong>{txIn(l.title, ui)}</strong>
+        <span class="muted small">{txIn(l.summary, ui)}</span>
+        <BandChips bands={l.bands} />
+        <span class="lesson-strip" aria-label={t('lesson.parts')}>
+          {l.stages.map((s) => <span key={s.id}>{t(`lesson.stage.${s.id}`)} {t('lesson.minutes', { n: s.minutes })}</span>)}
+        </span>
+        <span class="muted small">{t('lesson.count', { n: l.items })}{tried ? ` · ${t('focus.done', { n: tried })}` : ''}</span>
+      </span>
+    </a>
   );
 }
 
@@ -114,7 +156,7 @@ function ModeButtons({ meta }: { meta: FocusPackMeta }) {
   );
 }
 
-function PackScreen({ meta, data }: { meta: FocusPackMeta; data: FocusPack }) {
+function PackScreen({ meta, data, lessons }: { meta: FocusPackMeta; data: FocusPack; lessons: LessonMeta[] }) {
   const profile = useProfile();
   const { cls } = useFocusView();
   const ui = profile.settings.uiLang;
@@ -123,16 +165,22 @@ function PackScreen({ meta, data }: { meta: FocusPackMeta; data: FocusPack }) {
       <FocusHeader title={`${meta.icon} ${txIn(meta.title, ui)}`} back={href.focus()} />
       <p class="muted">{txIn(meta.summary, ui)}</p>
       <BandChips bands={meta.bands} />
-      {data.kind === 'grammar' ? <GrammarIntro pack={data} meta={meta} /> : <UnitList meta={meta} data={data} />}
+      {data.kind === 'grammar' ? <GrammarIntro pack={data} meta={meta} lessons={lessons} /> : <UnitList meta={meta} data={data} />}
     </div>
   );
 }
 
-function GrammarIntro({ pack, meta }: { pack: GrammarPack; meta: FocusPackMeta }) {
+function GrammarIntro({ pack, meta, lessons }: { pack: GrammarPack; meta: FocusPackMeta; lessons: LessonMeta[] }) {
   const profile = useProfile();
   const ui = profile.settings.uiLang;
   return (
     <>
+      {lessons.map((l) => (
+        <a key={l.id} class="btn primary wide" href={href.lesson(l.id)} data-testid="focus-lesson-start">
+          📚 {t('lesson.start')}
+          <span class="sub">{txIn(l.title, ui)} · {t('lesson.minutes', { n: l.minutes })} · {t('lesson.count', { n: l.items })}</span>
+        </a>
+      ))}
       <ModeButtons meta={meta} />
       <section class="card">
         <h2 class="card-kicker">{t('focus.topics')}</h2>

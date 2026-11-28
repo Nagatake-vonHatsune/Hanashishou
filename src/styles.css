@@ -873,3 +873,68 @@ ruby rt { font-size: 0.55em; font-weight: 400; color: var(--muted); } ruby { rub
 .class-rotate { display: none; flex: 1 1 100%; margin: 0; align-items: center; gap: 0.4em; font-size: 0.85em; color: var(--muted); background: var(--surface); border: 1px dashed var(--line); border-radius: 0.8em; padding: 0.3em 0.7em; }
 @media (orientation: portrait) and (max-width: 600px) { .class-rotate { display: flex; } }
 .focus-prompt, .focus-full { white-space: pre-line; }
+
+/* Lesson mode (Focus): five timed parts, the four item formats, verdicts with levels and error types */
+.lesson-timeline { display: flex; flex-direction: column; gap: 4px; }
+.lesson-timeline ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
+.lesson-timeline button { width: 100%; height: 100%; font: inherit; font-size: 0.75rem; text-align: left; display: flex; flex-direction: column; gap: 1px; padding: 4px 6px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--text); cursor: pointer; min-height: 44px; }
+.lesson-timeline li.on button { border: 2px solid var(--accent); background: var(--accent-soft); font-weight: 700; }
+.lesson-timeline li.past button { color: var(--muted); }
+.lesson-stage-name { line-height: 1.2; overflow-wrap: anywhere; }
+.lesson-stage-min { color: var(--muted); font-variant-numeric: tabular-nums; }
+.lesson-clock { margin: 0; font-size: 0.85rem; color: var(--muted); font-variant-numeric: tabular-nums; text-align: right; }
+.lesson-clock.over { color: var(--accent-2); font-weight: 700; }
+.lesson-strip { display: flex; flex-wrap: wrap; gap: 2px 8px; font-size: 0.75rem; color: var(--muted); }
+.lesson-intro h2 { margin: 0; }
+.lesson-intro, .lesson-model, .lesson-talk, .lesson-summary { display: flex; flex-direction: column; gap: 8px; }
+.lesson-goal, .lesson-teacher, .lesson-l1 { background: var(--accent-soft); border-radius: 12px; padding: 8px 12px; }
+.lesson-teacher { border-left: 4px solid var(--accent-2); }
+.lesson-goal .bilingual p, .lesson-teacher .bilingual p, .lesson-l1 .bilingual p { margin: 2px 0; }
+.lesson-dialogue { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.lesson-dialogue li { display: grid; grid-template-columns: minmax(4.5em, max-content) 1fr auto; gap: 8px; align-items: center; }
+.lesson-speaker { font-weight: 700; color: var(--muted); font-size: 0.85rem; }
+.lesson-dialogue mark { background: color-mix(in srgb, var(--accent) 25%, transparent); color: inherit; border-radius: 4px; padding: 0 2px; font-weight: 700; }
+.lesson-points { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; }
+.lesson-points .bilingual p { margin: 1px 0; }
+.lesson-prompt { font-size: 1.1rem; margin: 0; line-height: 1.5; }
+.lesson-option.picked { border: 2px solid var(--accent); background: var(--accent-soft); }
+.lesson-verdicts { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.lesson-verdict { border-left: 3px solid var(--line); padding-left: 8px; }
+.lesson-verdict.right { border-left-color: var(--good); }
+.lesson-verdict.wrong { border-left-color: var(--miss); }
+.lesson-verdict .bilingual p { margin: 2px 0; }
+.lesson-verdict-head { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.lesson-mine { font-style: italic; }
+.lesson-verdict.judged-miss .lesson-mine { color: var(--miss); font-weight: 700; }
+.lesson-wrong-text { text-decoration: line-through; text-decoration-color: var(--miss); }
+.lesson-error { display: inline-block; font-size: 0.75rem; font-weight: 700; border-radius: 999px; padding: 1px 8px; border: 1px solid var(--miss); color: var(--miss); background: color-mix(in srgb, var(--miss) 8%, var(--surface)); }
+.lesson-fix, .lesson-fixed { margin: 2px 0; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.lesson-fixed { font-weight: 600; }
+.lesson-spot-sentence { font-size: 1.15rem; margin: 0; padding: 8px 12px; border-radius: 12px; border: 2px dashed var(--miss); }
+.lesson-say-aloud { margin: 0; font-weight: 700; }
+.lesson-lines { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.lesson-line { width: 100%; text-align: left; font: inherit; min-height: 44px; padding: 8px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--text); cursor: pointer; }
+.lesson-line.fine { color: var(--muted); border-style: dashed; }
+.lesson-line.found { border: 2px solid var(--miss); background: color-mix(in srgb, var(--miss) 10%, var(--surface)); }
+.lesson-line:disabled { cursor: default; opacity: 1; }
+.lesson-fix-inline { color: var(--good); }
+.lesson-watch { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 6px; }
+.lesson-pos { margin: 0; }
+.screen.focus-class .lesson-timeline button { font-size: 0.7em; padding: 0.25em 0.45em; border-radius: 0.5em; min-height: max(44px, 2.4em); }
+.screen.focus-class .lesson-clock { font-size: 0.8em; }
+.screen.focus-class .lesson-prompt { font-size: 1.3em; line-height: 1.4; }
+.screen.focus-class .lesson-spot-sentence { font-size: 1.35em; padding: 0.3em 0.6em; border-radius: 0.6em; }
+.screen.focus-class .lesson-line { font-size: 1.1em; padding: 0.3em 0.6em; border-radius: 0.6em; min-height: max(44px, 2.2em); }
+.screen.focus-class .lesson-error { font-size: 0.7em; }
+.screen.focus-class .lesson-speaker { font-size: 0.8em; }
+.screen.focus-class .lesson-dialogue li { gap: 0.4em; }
+.screen.focus-class .lesson-goal, .screen.focus-class .lesson-teacher, .screen.focus-class .lesson-l1 { padding: 0.35em 0.7em; }
+@media (min-width: 600px) and (orientation: landscape) {
+  .screen.focus-class .lesson-verdicts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .screen.focus-class .lesson-dialogue { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1.2em; }
+  .screen.focus-class .lesson-item > .lesson-lines { grid-column: 2; grid-row: 1 / span 5; }
+  .screen.focus-class .lesson-item > .quiz-options.lesson-pair { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 420px) {
+  .lesson-timeline button { font-size: 0.68rem; padding: 3px 4px; }
+}

@@ -1,0 +1,1279 @@
+{
+ "id": "softening-lesson",
+ "pack": "softening",
+ "icon": "🪶",
+ "order": 3,
+ "title": {
+  "en": "Asking for changes politely",
+  "ja": "変更をていねいに頼む",
+  "ja_en": "Asking politely for changes",
+  "ms": "Meminta perubahan dengan sopan"
+ },
+ "summary": {
+  "en": "Softening and conditionals in one lesson: would, could and might; polite requests; proposals with if; and, for C1, \"Should you...\" and \"Had we...\".",
+  "ja": "やわらげ表現と条件文を1回のレッスンで：would・could・might、ていねいな依頼、if を使った提案、そしてC1の Should you... と Had we...。",
+  "ja_en": "Softening expressions and conditionals in one lesson: would, could, might, polite requests, proposals using if, and C1 Should you... and Had we...",
+  "ms": "Melembutkan bahasa dan ayat bersyarat dalam satu pelajaran: would, could dan might; permintaan sopan; cadangan dengan if; dan, untuk C1, \"Should you...\" dan \"Had we...\"."
+ },
+ "goal": {
+  "en": "Ask a supplier or a client for a change, offer something in return with \"if\", and say no without sounding rude.",
+  "ja": "取引先や顧客に変更を頼み、if を使って見返りを提案し、失礼に聞こえずに断ることができる。",
+  "ja_en": "You can ask a business partner or customer for a change, propose something in return using if, and refuse without sounding rude.",
+  "ms": "Meminta perubahan daripada pembekal atau pelanggan, menawarkan sesuatu sebagai balasan dengan \"if\", dan menolak tanpa kedengaran kasar."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Think about how you ask for things at work. Then two quick pairs and a message with one slip.",
+    "ja": "仕事でどう頼みごとをしているか考えましょう。そのあと短い2択2問と、ミスが1つあるメッセージです。",
+    "ja_en": "Let's think about how you make requests at work. After that, two short two-choice questions and a message with one mistake.",
+    "ms": "Fikirkan bagaimana anda meminta sesuatu di tempat kerja. Kemudian dua pasangan pantas dan satu mesej yang ada kesilapan."
+   },
+   "teacher": {
+    "en": "Collect two or three real examples from the room and write them up. You will come back to them in the wrap-up.",
+    "ja": "クラスから実際の例を2〜3個集めて書いておきましょう。まとめでもう一度使います。",
+    "ja_en": "Let's collect two or three real examples from the class and write them down. They'll be used again in the summary.",
+    "ms": "Kumpul dua atau tiga contoh sebenar daripada kelas dan tulis. Anda akan kembali kepadanya semasa rumusan."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "sof-w1",
+     "band": 2,
+     "task": {
+      "en": "Asking nicely. Answer the three questions with an example of what you would say.",
+      "ja": "ていねいに頼む。3つの質問に、実際に言う文の例で答えましょう。",
+      "ja_en": "Asking politely. Let's answer the three questions with examples of sentences you would actually say.",
+      "ms": "Meminta dengan baik. Jawab tiga soalan dengan contoh apa yang anda akan sebut."
+     },
+     "questions": [
+      "How do you ask a colleague for help in English?",
+      "How do you ask your manager for a day off?",
+      "What do you say when you can't do something?"
+     ],
+     "phrases": [
+      "Could you...?",
+      "Would it be possible to...?",
+      "I was wondering if...",
+      "I'm afraid I can't..."
+     ],
+     "models": {
+      "2": "I say, \"Could you help me with this?\" To my manager I say, \"Could I take Friday off?\" When I can't, I say, \"Sorry, I can't today.\"",
+      "3": "With a colleague I say, \"Could you give me a hand with this?\" With my manager it's more careful: \"Would it be possible to take Friday off?\" And when I can't, I say, \"I'm afraid I can't today, but I could do it tomorrow.\"",
+      "4": "With colleagues I keep it light: \"Could you give me a hand with this when you've got a minute?\" With my manager I'd say, \"I was wondering if I might take Friday off.\" And if I have to say no, I soften it and offer something: \"I'm afraid today would be difficult, but I could look at it first thing tomorrow.\""
+     }
+    },
+    {
+     "id": "sof-l01",
+     "kind": "pair",
+     "band": 2,
+     "context": "An email to a client",
+     "options": [
+      {
+       "text": "Would it be possible to move the meeting to Friday?",
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Would be possible to move the meeting to Friday?",
+       "verdict": "wrong",
+       "error": "dropped_subject",
+       "note": {
+        "en": "A question needs its subject after \"would\": \"Would it be possible...?\"",
+        "ja": "疑問文では would のあとに主語が必要です：Would it be possible...?",
+        "ja_en": "In a question, a subject is needed after would: Would it be possible...?",
+        "ms": "Soalan memerlukan subjek selepas \"would\": \"Would it be possible...?\""
+       }
+      }
+     ]
+    },
+    {
+     "id": "sof-l02",
+     "kind": "pair",
+     "band": 2,
+     "context": "A team meeting about a supplier",
+     "options": [
+      {
+       "text": "If the parts arrive late again, we'll need another supplier.",
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "If the parts will arrive late again, we'll need another supplier.",
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "After \"if\" for a future plan or event, use the present, not \"will\": \"If the parts arrive late...\"",
+        "ja": "未来の予定や出来事でも、if のあとは will ではなく現在形です：If the parts arrive late...",
+        "ja_en": "Even for future plans or events, after if it's the present tense, not will: If the parts arrive late...",
+        "ms": "Selepas \"if\" untuk rancangan atau peristiwa akan datang, gunakan present, bukan \"will\": \"If the parts arrive late...\""
+       }
+      }
+     ]
+    },
+    {
+     "id": "sof-l03",
+     "kind": "slip",
+     "band": 2,
+     "context": "A message to your manager",
+     "options": [
+      {
+       "text": "Hi Ms Tan,",
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I want Friday off.",
+       "verdict": "wrong",
+       "error": "too_direct",
+       "note": {
+        "en": "Grammatical, but \"I want\" sounds like a demand to a manager. Ask: \"I was wondering if I could take Friday off.\"",
+        "ja": "文法は正しいですが、上司に I want と言うと要求に聞こえます。I was wondering if I could take Friday off. と頼みましょう。",
+        "ja_en": "The grammar is correct, but saying I want to your boss sounds like a demand. Ask with I was wondering if I could take Friday off.",
+        "ms": "Tatabahasanya betul, tetapi \"I want\" kedengaran seperti tuntutan kepada pengurus. Minta: \"I was wondering if I could take Friday off.\""
+       },
+       "fix": "I was wondering if I could take Friday off."
+      },
+      {
+       "text": "My sister is getting married in Ipoh.",
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I've already finished the monthly report.",
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "休みが欲しいです is polite in Japanese, but \"I want\" sounds like a demand in English. Make it a question instead.",
+      "ja": "日本語の「休みが欲しいです」はていねいですが、英語の I want は要求に聞こえます。質問の形にしましょう。",
+      "ja_en": "Japanese 'I want a day off (desu)' is polite, but English I want sounds like a demand. Let's make it a question form.",
+      "ms": "休みが欲しいです sopan dalam bahasa Jepun, tetapi \"I want\" kedengaran seperti tuntutan dalam bahasa Inggeris. Jadikan ia soalan."
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Listen to a call with a supplier. Notice the highlighted words, then check what you noticed.",
+    "ja": "取引先との電話を聞きましょう。色のついた語に注目してから、気づいたことを確認します。",
+    "ja_en": "Let's listen to a phone call with a business partner. Pay attention to the coloured words, then check what you noticed.",
+    "ms": "Dengar panggilan dengan pembekal. Perhatikan perkataan yang ditonjolkan, kemudian semak apa yang anda perasan."
+   },
+   "teacher": {
+    "en": "Play the call (P). Ask: where does Kenji make the request softer, and where does he offer something? Then go through the points.",
+    "ja": "電話を再生（P）して「Kenji はどこで依頼をやわらげ、どこで見返りを提案している？」と聞きます。そのあとポイントを確認しましょう。",
+    "ja_en": "Play the call (P) and ask 'Where does Kenji soften the request, and where does he propose something in return?' After that, let's check the points.",
+    "ms": "Mainkan panggilan (P). Tanya: di mana Kenji melembutkan permintaan, dan di mana dia menawarkan sesuatu? Kemudian lihat poin-poinnya."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "sof-m1",
+     "title": {
+      "en": "Asking a supplier for an earlier delivery",
+      "ja": "取引先に納期の前倒しを頼む",
+      "ja_en": "Asking a business partner to bring the delivery date forward",
+      "ms": "Meminta pembekal menghantar lebih awal"
+     },
+     "lines": [
+      {
+       "speaker": "Kenji",
+       "text": "Hi Mr Wong. I **was wondering if** you **could** help us with the March order."
+      },
+      {
+       "speaker": "Mr Wong",
+       "text": "Of course. What do you need?"
+      },
+      {
+       "speaker": "Kenji",
+       "text": "**Would it be possible to** deliver a week earlier?"
+      },
+      {
+       "speaker": "Mr Wong",
+       "text": "That **might** be difficult. Our factory is very busy."
+      },
+      {
+       "speaker": "Kenji",
+       "text": "I understand. **If** we **paid** for express shipping, **would** that help?"
+      },
+      {
+       "speaker": "Mr Wong",
+       "text": "Yes, it would. **If** you **confirm** today, I**'ll** book it."
+      },
+      {
+       "speaker": "Kenji",
+       "text": "Great. **Should** you **need** anything else from us, just let me know."
+      }
+     ],
+     "points": [
+      {
+       "en": "would, could and might make a request or a \"no\" softer: \"That might be difficult.\"",
+       "ja": "would・could・might は依頼や断りをやわらげます：That might be difficult.",
+       "ja_en": "would, could, might soften requests and refusals: That might be difficult.",
+       "ms": "would, could dan might melembutkan permintaan atau penolakan: \"That might be difficult.\""
+      },
+      {
+       "en": "Ask in steps: \"I was wondering if...\", then \"Would it be possible to...?\"",
+       "ja": "段階をふんで頼みます：I was wondering if...、そして Would it be possible to...?",
+       "ja_en": "Ask in stages: I was wondering if..., then Would it be possible to...?",
+       "ms": "Minta secara berperingkat: \"I was wondering if...\", kemudian \"Would it be possible to...?\""
+      },
+      {
+       "en": "First conditional for a real plan: \"If you confirm today, I'll book it.\"",
+       "ja": "現実の予定には第一条件文：If you confirm today, I'll book it.",
+       "ja_en": "For real plans, the first conditional: If you confirm today, I'll book it.",
+       "ms": "Syarat pertama untuk rancangan sebenar: \"If you confirm today, I'll book it.\""
+      },
+      {
+       "en": "Second conditional for a proposal, less certain and softer: \"If we paid for express shipping, would that help?\"",
+       "ja": "提案には第二条件文。確実さが低く、よりやわらかい：If we paid for express shipping, would that help?",
+       "ja_en": "For proposals, the second conditional. Less certain and softer: If we paid for express shipping, would that help?",
+       "ms": "Syarat kedua untuk cadangan, kurang pasti dan lebih lembut: \"If we paid for express shipping, would that help?\""
+      },
+      {
+       "en": "C1 stretch: \"Should you need...\" means \"If you need...\", in a more formal register.",
+       "ja": "C1への挑戦：Should you need... は If you need... と同じ意味で、よりフォーマルです。",
+       "ja_en": "Challenge towards C1: Should you need... has the same meaning as If you need... and is more formal.",
+       "ms": "Cabaran C1: \"Should you need...\" bermaksud \"If you need...\", dalam laras yang lebih formal."
+      }
+     ]
+    },
+    {
+     "id": "sof-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "You need samples from a supplier",
+     "prompt": "Which requests to the supplier work?",
+     "options": [
+      {
+       "text": "Could you send the samples by Friday?",
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Would it be possible to send the samples by Friday? We'd like to test them before the meeting.",
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "I was wondering if you might be able to send the samples by Friday, as we'd like to test them first.",
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Send the samples by Friday.",
+       "verdict": "wrong",
+       "error": "too_direct",
+       "note": {
+        "en": "Grammatical, but a bare order to a business partner sounds rude. Ask: \"Could you...?\" or \"Would it be possible to...?\"",
+        "ja": "文法は正しいですが、取引先へのむき出しの命令は失礼に聞こえます。Could you...? や Would it be possible to...? と頼みましょう。",
+        "ja_en": "The grammar is correct, but a bare order to a business partner sounds rude. Ask with Could you...? or Would it be possible to...?",
+        "ms": "Tatabahasanya betul, tetapi arahan terus kepada rakan niaga kedengaran kasar. Minta: \"Could you...?\" atau \"Would it be possible to...?\""
+       }
+      }
+     ]
+    },
+    {
+     "id": "sof-l05",
+     "kind": "pair",
+     "band": 3,
+     "context": "Negotiating with a supplier",
+     "options": [
+      {
+       "text": "I was wondering if you could give us a small discount.",
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "I was wondering if could you give us a small discount.",
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "After \"I was wondering if\" or \"Could you tell me\", use statement order: \"if you could\", \"what time you are\".",
+        "ja": "I was wondering if や Could you tell me のあとは平叙文の語順です：if you could、what time you are。",
+        "ja_en": "After I was wondering if or Could you tell me, it's statement word order: if you could, what time you are.",
+        "ms": "Selepas \"I was wondering if\" atau \"Could you tell me\", gunakan susunan penyata: \"if you could\", \"what time you are\"."
+       }
+      }
+     ]
+    },
+    {
+     "id": "sof-l06",
+     "kind": "spot",
+     "band": 3,
+     "context": "A proposal in a project meeting",
+     "options": [
+      {
+       "text": "If we will move the launch to May, we will have more time to test.",
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "Do not use \"will\" after \"if\" for a plan: \"If we move...\" or, as a softer proposal, \"If we moved...\"",
+        "ja": "計画を言う if のあとに will は使いません：If we move...、やわらかい提案なら If we moved...",
+        "ja_en": "Don't use will after if for a plan: If we move..., and for a soft proposal If we moved...",
+        "ms": "Jangan gunakan \"will\" selepas \"if\" untuk rancangan: \"If we move...\" atau, sebagai cadangan lebih lembut, \"If we moved...\""
+       }
+      },
+      {
+       "text": "If we move the launch to May, we'll have more time to test.",
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "If we moved the launch to May, we'd have more time to test.",
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "sof-l07",
+     "kind": "slip",
+     "band": 3,
+     "context": "An email to a client about a meeting time",
+     "options": [
+      {
+       "text": "Thank you for the invitation.",
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'm afraid 2 p.m. would be difficult for us.",
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Could we make it 4 p.m. instead?",
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Could you tell me what time are you free on Thursday?",
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "After \"I was wondering if\" or \"Could you tell me\", use statement order: \"if you could\", \"what time you are\".",
+        "ja": "I was wondering if や Could you tell me のあとは平叙文の語順です：if you could、what time you are。",
+        "ja_en": "After I was wondering if or Could you tell me, it's statement word order: if you could, what time you are.",
+        "ms": "Selepas \"I was wondering if\" atau \"Could you tell me\", gunakan susunan penyata: \"if you could\", \"what time you are\"."
+       },
+       "fix": "Could you tell me what time you are free on Thursday?"
+      }
+     ],
+     "l1": {
+      "en": "Japanese questions keep the same word order, so learners copy the English question form everywhere. After \"Could you tell me\", English goes back to statement order.",
+      "ja": "日本語の疑問文は語順が変わらないので、英語の疑問文の形をどこでも使ってしまいがちです。Could you tell me のあとは平叙文の語順に戻ります。",
+      "ja_en": "Since Japanese questions don't change word order, people tend to use the English question form everywhere. After Could you tell me, it goes back to statement word order.",
+      "ms": "Soalan bahasa Jepun mengekalkan susunan yang sama, jadi pelajar meniru bentuk soalan Inggeris di mana-mana. Selepas \"Could you tell me\", bahasa Inggeris kembali kepada susunan penyata."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Short items, one after another. Say each sentence aloud with a friendly voice: tone is part of being polite.",
+    "ja": "短い問題を次々に解きます。文は感じのよい声で言いましょう。声の調子もていねいさの一部です。",
+    "ja_en": "Solve short questions one after another. Let's say the sentences in a pleasant voice. The tone of voice is also part of politeness.",
+    "ms": "Item pendek, satu demi satu. Sebut setiap ayat dengan suara yang mesra: nada juga sebahagian daripada kesopanan."
+   },
+   "teacher": {
+    "en": "Ten seconds per item, a show of fingers, then Next to reveal. For each wrong one, ask the room how they would soften or fix it.",
+    "ja": "1問10秒、指で番号を出してもらい、Next で答えを出します。間違いの文ごとに、どうやわらげるか・直すかをクラスに聞きましょう。",
+    "ja_en": "10 seconds per question, have them show the number with fingers, and show the answer with Next. For each wrong sentence, ask the class how to soften or correct it.",
+    "ms": "Sepuluh saat bagi setiap item, tunjuk jari, kemudian Next untuk jawapan. Bagi setiap ayat yang salah, tanya kelas bagaimana mereka akan melembutkan atau membetulkannya."
+   },
+   "steps": [
+    {
+     "id": "sof-l08",
+     "kind": "choice",
+     "band": 2,
+     "context": "A colleague asks you to finish their report today",
+     "prompt": "You can't help today. Which replies work?",
+     "options": [
+      {
+       "text": "Sorry, I can't today. Maybe tomorrow?",
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'm afraid I can't today, but I could help you with it tomorrow morning.",
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "No. I am busy.",
+       "verdict": "wrong",
+       "error": "too_direct",
+       "note": {
+        "en": "Grammatical, but cold. Say sorry, give a short reason and offer something: \"I'm afraid I can't today, but...\"",
+        "ja": "文法は正しいですが、冷たく聞こえます。おわび、短い理由、代わりの提案をしましょう：I'm afraid I can't today, but...",
+        "ja_en": "The grammar is correct, but it sounds cold. Apologise, give a short reason and an alternative: I'm afraid I can't today, but...",
+        "ms": "Tatabahasanya betul, tetapi dingin. Minta maaf, beri sebab ringkas dan tawarkan sesuatu: \"I'm afraid I can't today, but...\""
+       }
+      }
+     ]
+    },
+    {
+     "id": "sof-l09",
+     "kind": "pair",
+     "band": 2,
+     "context": "At the end of a meeting with a client",
+     "options": [
+      {
+       "text": "Would you like a copy of the contract?",
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Would you like copy of the contract?",
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "\"Copy\" is countable here, so it needs \"a\": \"a copy of the contract\".",
+        "ja": "ここでの copy は数えられる名詞なので a が必要です：a copy of the contract。",
+        "ja_en": "copy here is a countable noun, so a is needed: a copy of the contract.",
+        "ms": "\"Copy\" boleh dikira di sini, jadi ia memerlukan \"a\": \"a copy of the contract\"."
+       }
+      }
+     ]
+    },
+    {
+     "id": "sof-l10",
+     "kind": "spot",
+     "band": 2,
+     "context": "A message to a supplier",
+     "options": [
+      {
+       "text": "If is possible, could you send the samples today?",
+       "verdict": "wrong",
+       "error": "dropped_subject",
+       "note": {
+        "en": "After \"if\", English needs a subject: \"if it's possible\". Or shorten it to \"if possible\".",
+        "ja": "if のあとには主語が必要です：if it's possible。または短く if possible と言います。",
+        "ja_en": "After if, a subject is needed: if it's possible. Or say it shortly: if possible.",
+        "ms": "Selepas \"if\", bahasa Inggeris memerlukan subjek: \"if it's possible\". Atau ringkaskan menjadi \"if possible\"."
+       }
+      },
+      {
+       "text": "If possible, could you send the samples today?",
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Would it be possible to send the samples today?",
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "sof-l11",
+     "kind": "choice",
+     "band": 3,
+     "context": "You need a senior colleague to check a contract",
+     "prompt": "Which requests work?",
+     "options": [
+      {
+       "text": "Could you check the contract before Friday?",
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Would you mind checking the contract before Friday?",
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Would you mind checking contract before Friday?",
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "A singular countable noun needs an article. It is a known contract, so \"the contract\".",
+        "ja": "数えられる名詞の単数形には冠詞が必要です。決まった契約書なので the contract です。",
+        "ja_en": "A singular countable noun needs an article. Since it's a specific contract, it's the contract.",
+        "ms": "Kata nama tunggal yang boleh dikira memerlukan artikel. Kontrak ini sudah diketahui, jadi \"the contract\"."
+       }
+      }
+     ]
+    },
+    {
+     "id": "sof-l12",
+     "kind": "pair",
+     "band": 3,
+     "context": "In a warm meeting room",
+     "options": [
+      {
+       "text": "Would you mind if I opened the window?",
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Would you mind if I would open the window?",
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "After \"Would you mind if\", use the past simple, not \"would\": \"if I opened\".",
+        "ja": "Would you mind if のあとは would ではなく過去形です：if I opened。",
+        "ja_en": "After Would you mind if, it's the past tense, not would: if I opened.",
+        "ms": "Selepas \"Would you mind if\", gunakan past simple, bukan \"would\": \"if I opened\"."
+       }
+      }
+     ]
+    },
+    {
+     "id": "sof-l13",
+     "kind": "slip",
+     "band": 2,
+     "context": "Talking to a supplier about an order",
+     "options": [
+      {
+       "text": "We'd like to order 500 units this month.",
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "If we order 500, can you give us some service?",
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "Japanese サービス can mean a free extra. In English, \"service\" is the work a company does, so name the extra.",
+        "ja": "日本語のサービスは「おまけ、無料」の意味にもなります。英語の service は会社の仕事そのものなので、何がほしいかを言いましょう。",
+        "ja_en": "Japanese saabisu can also mean 'bonus, free'. English service is the company's work itself, so say what you want.",
+        "ms": "サービス dalam bahasa Jepun boleh bermaksud tambahan percuma. Dalam bahasa Inggeris, \"service\" ialah kerja yang dibuat oleh syarikat, jadi namakan tambahan itu."
+       },
+       "fix": "If we order 500, could you include free delivery?",
+       "review": "Grammatical if it means 'attend to us' or 'give us after-sales service'; wrong only as a translation of サービス (a free extra)."
+      },
+      {
+       "text": "We could also sign a one-year contract.",
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Let me know what you think.",
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "In Japanese shops サービス means something free. In English, ask for \"a discount\", \"free delivery\" or \"something extra\".",
+      "ja": "日本のお店のサービスは「無料のもの」です。英語では a discount、free delivery、something extra と頼みます。",
+      "ja_en": "Saabisu in Japanese shops means 'something free'. In English you ask with a discount, free delivery, something extra.",
+      "ms": "Di kedai Jepun, サービス bermaksud sesuatu yang percuma. Dalam bahasa Inggeris, minta \"a discount\", \"free delivery\" atau \"something extra\"."
+     }
+    },
+    {
+     "id": "sof-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "You want a supplier to lower the price",
+     "prompt": "Which proposals work?",
+     "options": [
+      {
+       "text": "If you reduce the price by 5%, we'll double the order.",
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "If you reduced the price by 5%, we could double the order.",
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "If you reduced the price for 5%, we could double the order.",
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Use \"by\" for the size of a change: \"reduce the price by 5%\".",
+        "ja": "変化の大きさには by を使います：reduce the price by 5%。",
+        "ja_en": "For the size of a change, use by: reduce the price by 5%.",
+        "ms": "Gunakan \"by\" untuk saiz perubahan: \"reduce the price by 5%\"."
+       }
+      }
+     ]
+    },
+    {
+     "id": "sof-l15",
+     "kind": "pair",
+     "band": 3,
+     "context": "A call to your accountant",
+     "options": [
+      {
+       "text": "Could you give us some advice on the new tax rules?",
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Could you give us some advices on the new tax rules?",
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "\"Advice\" is uncountable: no -s. For one, say \"a piece of advice\".",
+        "ja": "advice は数えられない名詞で -s はつきません。1つなら a piece of advice です。",
+        "ja_en": "advice is an uncountable noun and doesn't take -s. For one, it's a piece of advice.",
+        "ms": "\"Advice\" tidak boleh dikira: tiada -s. Untuk satu, sebut \"a piece of advice\"."
+       }
+      }
+     ]
+    },
+    {
+     "id": "sof-l16",
+     "kind": "spot",
+     "band": 3,
+     "context": "Negotiating with a new supplier",
+     "options": [
+      {
+       "text": "Your price is too high. Change it.",
+       "verdict": "wrong",
+       "error": "too_direct",
+       "note": {
+        "en": "Grammatical, but a bare order to a business partner sounds rude. Ask: \"Could you...?\" or \"Would it be possible to...?\"",
+        "ja": "文法は正しいですが、取引先へのむき出しの命令は失礼に聞こえます。Could you...? や Would it be possible to...? と頼みましょう。",
+        "ja_en": "The grammar is correct, but a bare order to a business partner sounds rude. Ask with Could you...? or Would it be possible to...?",
+        "ms": "Tatabahasanya betul, tetapi arahan terus kepada rakan niaga kedengaran kasar. Minta: \"Could you...?\" atau \"Would it be possible to...?\""
+       }
+      },
+      {
+       "text": "The price is higher than we expected. Could you lower it a little?",
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'm afraid the price is a little higher than we expected. Is there any flexibility?",
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "sof-l17",
+     "kind": "choice",
+     "band": 4,
+     "context": "The end of an email to a client",
+     "prompt": "Which closing lines work?",
+     "options": [
+      {
+       "text": "If you need any more information, please let me know.",
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "If you have any questions, please feel free to contact me.",
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Should you need any further information, please do not hesitate to contact me.",
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Should you need any further informations, please contact me.",
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "\"Information\" is uncountable: \"further information\", no -s.",
+        "ja": "information は数えられない名詞です：further information。-s はつきません。",
+        "ja_en": "information is an uncountable noun: further information. -s isn't added.",
+        "ms": "\"Information\" tidak boleh dikira: \"further information\", tiada -s."
+       }
+      }
+     ]
+    },
+    {
+     "id": "sof-l18",
+     "kind": "pair",
+     "band": 4,
+     "context": "A formal apology to a client",
+     "options": [
+      {
+       "text": "Had we known about the strike, we would have shipped earlier.",
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Had we know about the strike, we would have shipped earlier.",
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "\"Had\" + the past participle: \"Had we known\", not \"Had we know\".",
+        "ja": "had＋過去分詞です：Had we know ではなく Had we known。",
+        "ja_en": "It's had + past participle: Had we known, not Had we know.",
+        "ms": "\"Had\" + past participle: \"Had we known\", bukan \"Had we know\"."
+       }
+      }
+     ]
+    },
+    {
+     "id": "sof-l19",
+     "kind": "slip",
+     "band": 3,
+     "context": "A message to a client's assistant",
+     "options": [
+      {
+       "text": "Good morning, Ms Ng.",
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Mr Lim asked for a copy of our prices.",
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I've attached price list and the order form.",
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "A specific document needs \"the\": \"the price list\". Each singular noun in a list needs its own article.",
+        "ja": "特定の書類には the が必要です：the price list。並べるときも、単数名詞それぞれに冠詞が必要です。",
+        "ja_en": "A specific document needs the: the price list. Even when listing, each singular noun needs an article.",
+        "ms": "Dokumen khusus memerlukan \"the\": \"the price list\". Setiap kata nama tunggal dalam senarai memerlukan artikelnya sendiri."
+       },
+       "fix": "I've attached the price list and the order form."
+      },
+      {
+       "text": "Please let me know if you need anything else.",
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese doesn't mark \"the\" or \"a\", so in a list the first article is often dropped. Each singular noun needs one.",
+      "ja": "日本語には the や a がないので、並べるときに最初の冠詞が抜けがちです。単数名詞にはそれぞれ必要です。",
+      "ja_en": "Since Japanese has no the or a, the first article tends to be dropped when listing. Each singular noun needs one.",
+      "ms": "Bahasa Jepun tidak menandakan \"the\" atau \"a\", jadi dalam senarai artikel pertama sering tertinggal. Setiap kata nama tunggal memerlukannya."
+     }
+    },
+    {
+     "id": "sof-l20",
+     "kind": "choice",
+     "band": 3,
+     "context": "You would like to bring someone to a client meeting",
+     "prompt": "Which questions to the client work?",
+     "options": [
+      {
+       "text": "Can I bring a colleague to the meeting?",
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Would it be all right if I brought a colleague to the meeting?",
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "I was wondering whether I might bring a colleague along to the meeting.",
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Can I bring colleague to the meeting?",
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "\"Colleague\" is a singular countable noun: \"a colleague\".",
+        "ja": "colleague は数えられる名詞の単数形です：a colleague。",
+        "ja_en": "colleague is a singular countable noun: a colleague.",
+        "ms": "\"Colleague\" ialah kata nama tunggal yang boleh dikira: \"a colleague\"."
+       }
+      }
+     ]
+    },
+    {
+     "id": "sof-l21",
+     "kind": "spot",
+     "band": 4,
+     "context": "The last line of an email",
+     "options": [
+      {
+       "text": "Should need any help, please let me know.",
+       "verdict": "wrong",
+       "error": "dropped_subject",
+       "note": {
+        "en": "Inversion keeps the subject: \"Should you need any help...\". Without \"you\", the sentence has no subject.",
+        "ja": "倒置でも主語は残ります：Should you need any help...。you がないと文に主語がありません。",
+        "ja_en": "Even with inversion the subject remains: Should you need any help... Without you, the sentence has no subject.",
+        "ms": "Inversi mengekalkan subjek: \"Should you need any help...\". Tanpa \"you\", ayat itu tiada subjek."
+       }
+      },
+      {
+       "text": "If you need any help, please let me know.",
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Should you need any help, please let me know.",
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "id": "sof-l22",
+     "kind": "pair",
+     "band": 2,
+     "context": "A voicemail to a client",
+     "options": [
+      {
+       "text": "Could you call me back this afternoon?",
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Could you call back me this afternoon?",
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "With a pronoun, it goes between the verb and \"back\": \"call me back\", not \"call back me\".",
+        "ja": "代名詞は動詞と back の間に入れます：call back me ではなく call me back。",
+        "ja_en": "A pronoun goes between the verb and back: call me back, not call back me.",
+        "ms": "Kata ganti nama diletakkan antara kata kerja dan \"back\": \"call me back\", bukan \"call back me\"."
+       }
+      }
+     ]
+    },
+    {
+     "id": "sof-l23",
+     "kind": "slip",
+     "band": 4,
+     "context": "A proposal to the regional manager",
+     "options": [
+      {
+       "text": "Thank you for considering our proposal.",
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "If we opened a branch in Kuching, we could reach new customers in Sarawak.",
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "My image is that the first year would be difficult.",
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "In English an \"image\" is a picture or a reputation. For イメージ meaning \"idea\", say \"My feeling is\" or \"I imagine\".",
+        "ja": "英語の image は絵や評判のことです。「考え」という意味のイメージには My feeling is や I imagine を使います。",
+        "ja_en": "English image means a picture or reputation. For imeeji meaning 'idea', use My feeling is or I imagine.",
+        "ms": "Dalam bahasa Inggeris, \"image\" ialah gambar atau reputasi. Untuk イメージ yang bermaksud \"idea\", sebut \"My feeling is\" atau \"I imagine\"."
+       },
+       "fix": "My feeling is that the first year would be difficult."
+      },
+      {
+       "text": "Should the first year go well, we could open a second branch.",
+       "verdict": "correct",
+       "band": 4
+      }
+     ],
+     "l1": {
+      "en": "イメージ is used for \"idea\" or \"expectation\". English \"image\" means a picture, or how people see a brand.",
+      "ja": "イメージは「考え」や「予想」の意味で使われます。英語の image は絵や、ブランドの見られ方のことです。",
+      "ja_en": "imeeji is used to mean 'idea' or 'expectation'. English image is a picture, or how a brand is seen.",
+      "ms": "イメージ digunakan untuk \"idea\" atau \"jangkaan\". \"Image\" dalam bahasa Inggeris bermaksud gambar, atau cara orang melihat sesuatu jenama."
+     }
+    },
+    {
+     "id": "sof-l24",
+     "kind": "choice",
+     "band": 2,
+     "context": "You are not sure the delivery will be on time",
+     "prompt": "Your manager: \"Will the delivery be on time?\" Which replies work?",
+     "options": [
+      {
+       "text": "It might be late. I'll check.",
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "It might be a day late, so I'll check with the warehouse and confirm by three.",
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Maybe is late. I'll check.",
+       "verdict": "wrong",
+       "error": "dropped_subject",
+       "note": {
+        "en": "English needs a subject and a verb: \"It might be late\" or \"Maybe it'll be late\".",
+        "ja": "英語には主語と動詞が必要です：It might be late または Maybe it'll be late。",
+        "ja_en": "English needs a subject and verb: It might be late or Maybe it'll be late.",
+        "ms": "Bahasa Inggeris memerlukan subjek dan kata kerja: \"It might be late\" atau \"Maybe it'll be late\"."
+       }
+      }
+     ]
+    },
+    {
+     "id": "sof-l25",
+     "kind": "pair",
+     "band": 3,
+     "context": "Asking a colleague",
+     "options": [
+      {
+       "text": "Do you know when the samples will arrive?",
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Do you know when will the samples arrive?",
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "After \"Do you know\", use statement order: \"when the samples will arrive\".",
+        "ja": "Do you know のあとは平叙文の語順です：when the samples will arrive。",
+        "ja_en": "After Do you know, it's statement word order: when the samples will arrive.",
+        "ms": "Selepas \"Do you know\", gunakan susunan penyata: \"when the samples will arrive\"."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now speak for longer: two short negotiations. Use the questions as a guide and try one \"if\" sentence in each.",
+    "ja": "今度は長めに話します。短い交渉を2つ。質問を手がかりに、それぞれで if の文を1つ使ってみましょう。",
+    "ja_en": "Now speak longer. Two short negotiations. Using the questions as clues, let's try using one if sentence in each.",
+    "ms": "Sekarang bercakap lebih lama: dua rundingan ringkas. Gunakan soalan sebagai panduan dan cuba satu ayat \"if\" dalam setiap satu."
+   },
+   "teacher": {
+    "en": "Pairs, one plays the supplier or client and pushes back once. Swap roles for the second task. Listen for one good \"if\" sentence to share.",
+    "ja": "ペアで、1人が取引先か顧客の役になり、1回は反対します。2つ目の課題では役を交代します。よい if の文を1つ見つけて、みんなに紹介しましょう。",
+    "ja_en": "In pairs, one person plays the business partner or customer and objects once. For the second task, switch roles. Find one good if sentence and introduce it to everyone.",
+    "ms": "Berpasangan, seorang menjadi pembekal atau pelanggan dan membantah sekali. Bertukar peranan untuk tugasan kedua. Dengar satu ayat \"if\" yang baik untuk dikongsi."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "sof-f1",
+     "band": 3,
+     "task": {
+      "en": "You need a supplier to deliver one week earlier. Make the request, offer something if they agree, and handle a \"maybe\".",
+      "ja": "取引先に1週間早く納品してほしいと頼みます。依頼をして、受けてくれたら見返りを提案し、「たぶん」という返事にも対応しましょう。",
+      "ja_en": "Ask the business partner to deliver one week early. Make the request, propose something in return if they accept, and also respond to a 'maybe' reply.",
+      "ms": "Anda perlukan pembekal menghantar seminggu lebih awal. Buat permintaan, tawarkan sesuatu jika mereka setuju, dan tangani jawapan \"mungkin\"."
+     },
+     "questions": [
+      "How will you open and make the request politely?",
+      "What could you offer if they agree? (If you..., we could...)",
+      "What will you say if they say it might be difficult?"
+     ],
+     "phrases": [
+      "I was wondering if you could...",
+      "Would it be possible to...?",
+      "If you could..., we would...",
+      "I understand. What if we...?",
+      "Should that work for you, ..."
+     ],
+     "models": {
+      "2": "Hi, could you deliver the order one week earlier? If you can, we will pay for the shipping. I understand it is difficult. Can you check and tell me?",
+      "3": "Hi Mr Wong. I was wondering if you could deliver the March order a week earlier. If you could do that, we'd be happy to pay for express shipping. I understand it might be difficult, so could you check with the factory and let me know by Friday?",
+      "4": "Hi Mr Wong, I was wondering if you might be able to help us with the March order. Would it be possible to bring delivery forward by a week? If you could manage that, we'd cover the cost of express shipping. I appreciate it might be tight for the factory, so what if we split the order and took half early? Should that work for you, I can confirm today."
+     }
+    },
+    {
+     "id": "sof-f2",
+     "kind": "spot",
+     "band": 2,
+     "context": "Replying to a supplier's offer",
+     "options": [
+      {
+       "text": "We need two more informations before we can confirm.",
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "\"Information\" is uncountable: say \"two more pieces of information\" or \"a little more information\".",
+        "ja": "information は数えられない名詞です：two more pieces of information や a little more information と言います。",
+        "ja_en": "information is an uncountable noun: you say two more pieces of information or a little more information.",
+        "ms": "\"Information\" tidak boleh dikira: sebut \"two more pieces of information\" atau \"a little more information\"."
+       }
+      },
+      {
+       "text": "We need a little more information before we can confirm.",
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "We need two more pieces of information before we can confirm.",
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "sof-f2t",
+     "band": 4,
+     "task": {
+      "en": "A client asks for a 15% discount. You cannot agree. Say no politely, explain, and propose a deal with a condition.",
+      "ja": "顧客が15%の値引きを求めています。受けられません。ていねいに断り、理由を説明して、条件つきの提案をしましょう。",
+      "ja_en": "The customer is asking for a 15% discount. You can't accept. Refuse politely, explain the reason, and make a proposal with conditions.",
+      "ms": "Pelanggan meminta diskaun 15%. Anda tidak boleh bersetuju. Tolak dengan sopan, terangkan, dan cadangkan tawaran bersyarat."
+     },
+     "questions": [
+      "How will you soften the \"no\"?",
+      "What would you need from them to offer something smaller? (If you were to..., we could...)",
+      "How will you close in a formal way? (Should you...)"
+     ],
+     "phrases": [
+      "I'm afraid that would be difficult.",
+      "What we could do is...",
+      "If you were to..., we could...",
+      "Had we known earlier, we might have...",
+      "Should you wish to discuss this further, ..."
+     ],
+     "models": {
+      "2": "I'm sorry, 15% is difficult for us. Our costs went up this year. If you order more, we can give you 5%. Please tell me if you have questions.",
+      "3": "I'm afraid 15% would be difficult, because our material costs have gone up this year. What we could do is offer 5% if you increased the order to 2,000 units. If you have any questions, please feel free to contact me.",
+      "4": "I'm afraid a 15% discount wouldn't be possible at this stage; our material costs have risen sharply this year. What we could do, if you were to commit to 2,000 units over twelve months, is offer 6%. Had we known about the volume earlier, we might have been able to do a little more. Should you wish to discuss this further, I'd be happy to set up a call."
+     }
+    },
+    {
+     "id": "sof-f4",
+     "kind": "spot",
+     "band": 3,
+     "context": "Closing a deal",
+     "options": [
+      {
+       "text": "We'd be happy to offer discount of 5% if you sign today.",
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "\"Discount\" is countable here: \"a discount of 5%\" (or \"a 5% discount\").",
+        "ja": "ここでの discount は数えられる名詞です：a discount of 5%（または a 5% discount）。",
+        "ja_en": "discount here is a countable noun: a discount of 5% (or a 5% discount).",
+        "ms": "\"Discount\" boleh dikira di sini: \"a discount of 5%\" (atau \"a 5% discount\")."
+       }
+      },
+      {
+       "text": "We'd be happy to offer a discount of 5% if you sign today.",
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "We could offer a 5% discount, provided you sign today.",
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "A quick recap, then the exit check. Answer on your own.",
+    "ja": "簡単なふり返りのあと、確認テストです。自分の力で答えましょう。",
+    "ja_en": "After a short review, it's the check test. Let's answer on your own.",
+    "ms": "Imbas kembali ringkas, kemudian semakan akhir. Jawab sendiri."
+   },
+   "teacher": {
+    "en": "Go back to the examples from the warm-up and soften one together. Then let each learner answer the exit check silently.",
+    "ja": "ウォームアップで集めた例にもどり、1つを一緒にやわらげましょう。そのあと確認テストは各自が黙って答えます。",
+    "ja_en": "Go back to the examples collected in the warm-up and soften one together. After that, each person answers the check test silently.",
+    "ms": "Kembali kepada contoh daripada sesi memanaskan badan dan lembutkan satu bersama-sama. Kemudian biar setiap pelajar menjawab semakan akhir secara senyap."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "sof-m2",
+     "title": {
+      "en": "Today's five rules",
+      "ja": "今日の5つのルール",
+      "ja_en": "Today's five rules",
+      "ms": "Lima peraturan hari ini"
+     },
+     "points": [
+      {
+       "en": "Soften with would, could and might, and ask instead of telling.",
+       "ja": "would・could・might でやわらげ、命令ではなく質問で頼む。",
+       "ja_en": "Soften with would, could, might, and ask with questions, not orders.",
+       "ms": "Lembutkan dengan would, could dan might, dan minta, bukan arah."
+      },
+      {
+       "en": "Keep the subject: \"Would it be possible...?\", \"if it's possible\".",
+       "ja": "主語を落とさない：Would it be possible...?、if it's possible。",
+       "ja_en": "Don't drop the subject: Would it be possible...?, if it's possible.",
+       "ms": "Kekalkan subjek: \"Would it be possible...?\", \"if it's possible\"."
+      },
+      {
+       "en": "After \"I was wondering if\" and \"Could you tell me\": statement order.",
+       "ja": "I was wondering if や Could you tell me のあと：平叙文の語順。",
+       "ja_en": "After I was wondering if and Could you tell me: statement word order.",
+       "ms": "Selepas \"I was wondering if\" dan \"Could you tell me\": susunan penyata."
+      },
+      {
+       "en": "No \"will\" or \"would\" after \"if\": \"If we move...\", \"If we moved...\".",
+       "ja": "if のあとに will や would は使わない：If we move...、If we moved...。",
+       "ja_en": "Don't use will or would after if: If we move..., If we moved...",
+       "ms": "Tiada \"will\" atau \"would\" selepas \"if\": \"If we move...\", \"If we moved...\"."
+      },
+      {
+       "en": "C1: \"Should you need...\", \"Had we known...\".",
+       "ja": "C1：Should you need...、Had we known...。",
+       "ja_en": "C1: Should you need..., Had we known...",
+       "ms": "C1: \"Should you need...\", \"Had we known...\"."
+      }
+     ]
+    },
+    {
+     "id": "sof-e1",
+     "kind": "pair",
+     "band": 2,
+     "options": [
+      {
+       "text": "Would it be OK to send it on Monday?",
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Would be OK to send it on Monday?",
+       "verdict": "wrong",
+       "error": "dropped_subject",
+       "note": {
+        "en": "A question needs its subject: \"Would it be OK...?\"",
+        "ja": "疑問文には主語が必要です：Would it be OK...?",
+        "ja_en": "A question needs a subject: Would it be OK...?",
+        "ms": "Soalan memerlukan subjek: \"Would it be OK...?\""
+       }
+      }
+     ]
+    },
+    {
+     "id": "sof-e2",
+     "kind": "pair",
+     "band": 3,
+     "options": [
+      {
+       "text": "If we moved the launch, we'd have more time.",
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "If we would move the launch, we'd have more time.",
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "In the \"if\" part of a proposal, use the past simple, not \"would\": \"If we moved...\".",
+        "ja": "提案の if の部分では would ではなく過去形を使います：If we moved...。",
+        "ja_en": "In the if part of a proposal, use the past tense, not would: If we moved...",
+        "ms": "Dalam bahagian \"if\" sesuatu cadangan, gunakan past simple, bukan \"would\": \"If we moved...\"."
+       }
+      }
+     ]
+    },
+    {
+     "id": "sof-e3",
+     "kind": "choice",
+     "band": 3,
+     "context": "You can't attend a client's meeting on Tuesday",
+     "prompt": "Which replies to the client work?",
+     "options": [
+      {
+       "text": "Sorry, I can't make Tuesday. Could we do Wednesday?",
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'm afraid Tuesday would be difficult. Would Wednesday morning work for you?",
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Tuesday is impossible. Change it to Wednesday.",
+       "verdict": "wrong",
+       "error": "too_direct",
+       "note": {
+        "en": "Grammatical, but a bare order to a business partner sounds rude. Ask: \"Could you...?\" or \"Would it be possible to...?\"",
+        "ja": "文法は正しいですが、取引先へのむき出しの命令は失礼に聞こえます。Could you...? や Would it be possible to...? と頼みましょう。",
+        "ja_en": "The grammar is correct, but a bare order to a business partner sounds rude. Ask with Could you...? or Would it be possible to...?",
+        "ms": "Tatabahasanya betul, tetapi arahan terus kepada rakan niaga kedengaran kasar. Minta: \"Could you...?\" atau \"Would it be possible to...?\""
+       }
+      }
+     ]
+    },
+    {
+     "id": "sof-e4",
+     "kind": "spot",
+     "band": 3,
+     "options": [
+      {
+       "text": "I was wondering if could we meet a bit earlier.",
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "After \"I was wondering if\" or \"Could you tell me\", use statement order: \"if you could\", \"what time you are\".",
+        "ja": "I was wondering if や Could you tell me のあとは平叙文の語順です：if you could、what time you are。",
+        "ja_en": "After I was wondering if or Could you tell me, it's statement word order: if you could, what time you are.",
+        "ms": "Selepas \"I was wondering if\" atau \"Could you tell me\", gunakan susunan penyata: \"if you could\", \"what time you are\"."
+       }
+      },
+      {
+       "text": "Could we meet a bit earlier?",
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I was wondering if we could meet a bit earlier.",
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "sof-e5",
+     "kind": "slip",
+     "band": 4,
+     "context": "The end of a formal email",
+     "options": [
+      {
+       "text": "Thank you again for your time today.",
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "If you could send the revised quotation by Friday, we would be very grateful.",
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Should you have any questions, please do not hesitate to contact with me.",
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "The verb \"contact\" takes the person directly: \"contact me\", with no \"with\".",
+        "ja": "動詞の contact は相手を直接とります：contact me。with はつけません。",
+        "ja_en": "The verb contact takes the other person directly: contact me. Don't add with.",
+        "ms": "Kata kerja \"contact\" mengambil orang secara terus: \"contact me\", tanpa \"with\"."
+       },
+       "fix": "Should you have any questions, please do not hesitate to contact me."
+      },
+      {
+       "text": "I look forward to hearing from you.",
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "〜と連絡を取る uses と (\"with\"), so \"contact with\" feels natural. The English verb takes the person directly.",
+      "ja": "「〜と連絡を取る」は「と」（with）を使うので、contact with が自然に感じられます。英語の動詞 contact は相手を直接とります。",
+      "ja_en": "Since '-to renraku wo toru' uses to (with), contact with feels natural. The English verb contact takes the other person directly.",
+      "ms": "〜と連絡を取る menggunakan と (\"with\"), jadi \"contact with\" terasa biasa. Kata kerja Inggeris mengambil orang secara terus."
+     }
+    }
+   ]
+  }
+ ]
+}
