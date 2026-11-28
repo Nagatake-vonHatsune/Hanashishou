@@ -771,7 +771,7 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `focus.view.personal` | Phone | スマホ | Smartphone | Telefon |
 | `focus.view.class` | Class view | 授業ビュー | Class view | Paparan kelas |
 | `focus.view.personal.hint` | Phone view: compact, with the speaking timer on by default. | スマホ表示：コンパクトで、スピーキングのタイマーは最初からオンです。 | Smartphone display: compact, and the speaking timer is on from the start. | Paparan telefon: padat, dengan pemasa bercakap dihidupkan secara lalai. |
-| `focus.view.class.hint` | Class view: big text and a wide layout for a laptop or TV. The speaking timer starts off. Number keys 1 to 4 pick an answer. | 授業ビュー：ノートPCやテレビ向けに、文字が大きく横に広い表示です。スピーキングのタイマーは最初はオフです。数字キーの1〜4で答えを選べます。 | Class view: for laptops and TVs, the text is large and the display is wide. The speaking timer is off at first. You can choose answers with number keys 1-4. | Paparan kelas: tulisan besar dan susun atur lebar untuk komputer riba atau TV. Pemasa bercakap bermula dalam keadaan tutup. Kekunci nombor 1 hingga 4 memilih jawapan. |
+| `focus.view.class.hint` | Class view: big text and a wide layout for a laptop or TV. The speaking timer starts off. Nothing is recorded for this device's learner unless the Record switch is on. Keys: → or Space next, ← back, 1 to 4 choose, R reveal, P play, H hide the support text. | 授業ビュー：ノートPCやテレビ向けに、文字が大きく横に広い表示です。スピーキングのタイマーは最初はオフです。「この学習者として記録する」をオンにしない限り、この端末の学習者には何も記録されません。キー：→またはスペースで次へ、←で戻る、1〜4で選択、Rで答えを表示、Pで音声再生、Hでサポート言語の文を隠します。 | Class view: for laptops and TVs, the text is large and the display is wide. The speaking timer is off at first. Unless you turn on “Record as this learner”, nothing is recorded for this device's learner. Keys: → or Space for next, ← to go back, 1-4 to choose, R to show the answer, P to play audio, H to hide the support-language text. | Paparan kelas: tulisan besar dan susun atur lebar untuk komputer riba atau TV. Pemasa bercakap bermula dalam keadaan tutup. Tiada apa-apa direkodkan untuk pelajar pada peranti ini melainkan suis “Rekod untuk pelajar ini” dihidupkan. Kekunci: → atau Space seterusnya, ← kembali, 1 hingga 4 pilih, R tunjuk jawapan, P main audio, H sembunyi teks bahasa sokongan. |
 | `focus.kind.grammar` | Grammar | 文法 | Grammar | Tatabahasa |
 | `focus.kind.email` | Finish the email | メールを仕上げる | Finish the email | Lengkapkan e-mel |
 | `focus.kind.talk` | Free talk | フリートーク | Free talk | Bual bebas |
@@ -856,6 +856,27 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `focus.talk.next` | Next card | 次のカード | Next card | Kad seterusnya |
 | `focus.redo.open` | Open the email | メールを開く | Open the email | Buka e-mel |
 | `focus.redo.gone` | This item is no longer in the pack. | この問題はもうパックにありません。 | This question is no longer in the pack. | Item ini tiada lagi dalam pek. |
+| `focus.class.record` | Record for this learner | この学習者として記録する | Record as this learner | Rekod untuk pelajar ini |
+| `focus.class.record.on` | on | オン | On | hidup |
+| `focus.class.record.off` | off | オフ | Off | mati |
+| `focus.class.record.help.off` | Off: this class run leaves the learner's level, mistakes, results and saved email text on this device untouched. | オフ：この授業での実施は、この端末の学習者のレベル、間違い、結果、保存したメール文に影響しません。 | Off: running this lesson does not affect this device's learner's level, mistakes, results or saved email text. | Mati: sesi kelas ini tidak mengubah tahap, kesilapan, keputusan atau teks e-mel yang disimpan bagi pelajar pada peranti ini. |
+| `focus.class.record.help.on` | On: results, mistakes, the level and saved email text are recorded as in the phone view. | オン：結果、間違い、レベル、保存したメール文が、スマホ表示と同じように記録されます。 | On: results, mistakes, level and saved email text are recorded in the same way as in the smartphone display. | Hidup: keputusan, kesilapan, tahap dan teks e-mel yang disimpan direkodkan seperti dalam paparan telefon. |
+| `focus.class.menu` | Class view menu | 授業ビューのメニュー | Class view menu | Menu paparan kelas |
+| `focus.class.keys` | Keyboard and presenter clicker | キーボードとプレゼン用リモコン | Keyboard and presentation remote | Papan kekunci dan alat kawalan pembentang |
+| `focus.class.key.next` | Next (shows the answer first) | 次へ（先に答えを表示） | Next (answer shown first) | Seterusnya (tunjuk jawapan dahulu) |
+| `focus.class.key.back` | Back | 戻る | Back | Kembali |
+| `focus.class.key.choose` | Choose an answer | 答えを選ぶ | Choose the answer | Pilih jawapan |
+| `focus.class.key.reveal` | Reveal the answer | 答えを表示 | Show the answer | Tunjuk jawapan |
+| `focus.class.key.play` | Play the audio | 音声を再生 | Play the audio | Mainkan audio |
+| `focus.class.key.support` | Hide or show the support-language text | サポート言語の文を隠す／表示 | Hide / show the support-language text | Sembunyi atau tunjuk teks bahasa sokongan |
+| `focus.class.support.hide` | Hide support text | サポート言語を隠す | Hide the support language | Sembunyi bahasa sokongan |
+| `focus.class.support.show` | Show support text | サポート言語を表示 | Show the support language | Tunjuk bahasa sokongan |
+| `focus.class.fullscreen` | Fullscreen | 全画面 | Full screen | Skrin penuh |
+| `focus.class.fullscreen.exit` | Exit fullscreen | 全画面を終了 | Exit full screen | Keluar skrin penuh |
+| `focus.class.rotate` | Turn your phone sideways for the TV. | テレビに映すときは、スマホを横向きにしてください。 | When you show it on a TV, please turn your smartphone sideways. | Pusingkan telefon secara mendatar untuk TV. |
+| `focus.class.a2hs` | On iPhone: tap Share, then “Add to Home Screen”, and open Hanashishou from there for a full-screen class view. | iPhone：共有ボタンから「ホーム画面に追加」を選び、そこから Hanashishou を開くと、アプリのように全画面で授業ビューを使えます。 | iPhone: from the Share button choose “Add to Home Screen”, then open Hanashishou from there and you can use class view full screen like an app. | Pada iPhone: ketik Kongsi, kemudian “Tambah ke Skrin Utama”, dan buka Hanashishou dari situ untuk paparan kelas skrin penuh seperti aplikasi. |
+| `focus.revealed` | Answer revealed | 答えを表示しました | The answer has been shown | Jawapan ditunjukkan |
+| `focus.email.private.class` | Class view: this text is not saved. | 授業ビューでは、この文は保存されません。 | In class view, this text is not saved. | Paparan kelas: teks ini tidak disimpan. |
 
 ## shared
 

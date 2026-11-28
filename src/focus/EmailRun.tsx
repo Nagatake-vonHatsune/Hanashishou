@@ -2,13 +2,14 @@
 // too stiff, each with a note), write one part yourself, compare with model answers at bands 2, 3 and 4, and tick
 // the self-check list. The typed text is saved on this device only and never sent anywhere.
 
-import { useMemo, useState } from 'preact/hooks';
+import { useMemo, useRef, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { t } from '../i18n';
 import { say } from '../app/say';
 import { BilingualText } from '../nodes/BilingualText';
 import { tx, txIn, type RoundMode } from './logic';
 import { draftFor, recordScored, saveDraft } from './record';
+import { useFocusKeys } from './keys';
 import { bandLabel, FocusHeader, LevelUp, nextUnitHref, useFocusView } from './ui';
 import { FOCUS_BANDS, type Email, type EmailPack, type FocusPackMeta, type Text3 } from './types';
 
@@ -25,9 +26,20 @@ function order(id: string, n: number) {
   return a;
 }
 
+function BriefList({ email, sl }: { email: Email; sl: string }) {
+  return (
+    <dl>
+      <dt>{t('focus.email.who')}</dt><dd><BilingualText value={tx(email.brief.who, sl)} /></dd>
+      <dt>{t('focus.email.why')}</dt><dd><BilingualText value={tx(email.brief.why, sl)} /></dd>
+      <dt>{t('focus.email.relationship')}</dt><dd><BilingualText value={tx(email.brief.relationship, sl)} /></dd>
+    </dl>
+  );
+}
+
 export function EmailRun({ pack, meta, email, selfCheck, mode }: { pack: EmailPack; meta: FocusPackMeta; email: Email; selfCheck: Text3[]; mode?: RoundMode }) {
   const profile = useProfile();
-  const { cls } = useFocusView();
+  const { cls, record, view } = useFocusView();
+  const isClass = view === 'class';
   const sl = profile.settings.supportLang;
   const ui = profile.settings.uiLang;
   const [step, setStep] = useState<Step>('brief');
@@ -37,24 +49,36 @@ export function EmailRun({ pack, meta, email, selfCheck, mode }: { pack: EmailPa
   const [tries, setTries] = useState<Record<string, number[]>>({});
   const [levelUp, setLevelUp] = useState<number | undefined>();
   const active = gapOrder.find((g) => filled[g.id] === undefined);
-  const [draft, setDraft] = useState(() => draftFor(email.id));
+  // Class view without Record: the learner's saved draft is neither shown on the screen nor changed.
+  const [draft, setDraft] = useState(() => draftFor(email.id, { record }));
   const [ticks, setTicks] = useState<boolean[]>(() => selfCheck.map(() => false));
 
-  const pick = (gapId: string, i: number) => {
+  const [revealed, setRevealed] = useState<Record<string, boolean>>({}); // gaps whose answer the teacher showed
+  const [shown, setShown] = useState<string | null>(null); // the gap whose right option is highlighted (R, then Next)
+  const recorded = useRef(false); // the email counts once, even if the class steps back and fills a gap again
+
+  const fill = (gapId: string, i: number, reveal = false) => {
     const gap = email.gaps.find((g) => g.id === gapId)!;
-    const tried = [...(tries[gapId] ?? []), i];
-    setTries({ ...tries, [gapId]: tried });
+    const tried = reveal ? (tries[gapId] ?? []) : [...(tries[gapId] ?? []), i];
+    const nextTries = { ...tries, [gapId]: tried };
+    const nextRevealed = reveal ? { ...revealed, [gapId]: true } : revealed;
+    if (!reveal) setTries(nextTries);
+    if (reveal) setRevealed(nextRevealed);
     if (gap.options[i].register !== 'right') return;
     const nextFilled = { ...filled, [gapId]: i };
     setFilled(nextFilled);
-    if (gapOrder.every((g) => nextFilled[g.id] !== undefined)) {
-      // Right register first time, per gap: minigame accuracy for the level, and a redo if any slipped.
-      const all = { ...tries, [gapId]: tried };
-      const score = gapOrder.filter((g) => g.options[all[g.id][0]].register === 'right').length / gapOrder.length;
-      const r = recordScored(pack.id, email.id, email.band, score);
+    setShown(null);
+    if (gapOrder.every((g) => nextFilled[g.id] !== undefined) && !recorded.current) {
+      recorded.current = true;
+      // Right register first time, per gap (a revealed gap does not count): minigame accuracy for the level, and a
+      // redo if any slipped. A class run saves nothing unless the Record switch is on.
+      const score = gapOrder.filter((g) => !nextRevealed[g.id] && g.options[nextTries[g.id]?.[0] ?? -1]?.register === 'right').length / gapOrder.length;
+      const r = recordScored(pack.id, email.id, email.band, score, { record });
       if (r.levelUp) setLevelUp(r.levelUp);
     }
   };
+  const pick = (gapId: string, i: number) => fill(gapId, i);
+  const rightIndex = (g: (typeof email.gaps)[number]) => g.options.findIndex((o) => o.register === 'right');
 
   const bodyText = (withGaps: boolean) =>
     email.body.replace(/\{\{(\w+)\}\}/g, (_, id: string) => {
@@ -63,20 +87,69 @@ export function EmailRun({ pack, meta, email, selfCheck, mode }: { pack: EmailPa
     });
 
   const back = href.focus(pack.id);
+  const models = FOCUS_BANDS.map((b) => email.write.models[b]);
+  const [played, setPlayed] = useState(-1);
+  const nextHref = nextUnitHref(meta, pack, email.id, mode, profile.level.band);
+  // Class view keys. Next reveals first, then moves on: a gap's right option is highlighted, then filled.
+  useFocusKeys({
+    choose: (n) => {
+      if (step === 'gaps' && active) {
+        const i = order(`${email.id}-${active.id}`, active.options.length)[n];
+        // As the buttons: a wrong option picked before is spent; the right one can always be picked.
+        if (i !== undefined && (active.options[i].register === 'right' || !(tries[active.id] ?? []).includes(i))) pick(active.id, i);
+      }
+    },
+    reveal: () => {
+      if (step === 'gaps' && active) setShown(active.id);
+      else if (step === 'write') setStep('models');
+    },
+    next: () => {
+      if (step === 'brief') setStep('gaps');
+      else if (step === 'gaps') {
+        if (!active) setStep('write');
+        else if (shown === active.id) fill(active.id, rightIndex(active), true);
+        else setShown(active.id);
+      } else if (step === 'write') setStep('models');
+      else location.hash = nextHref;
+    },
+    back: () => {
+      if (step === 'models') setStep('write');
+      else if (step === 'write') setStep('gaps');
+      else if (step === 'gaps') {
+        const last = [...gapOrder].reverse().find((g) => filled[g.id] !== undefined);
+        if (last) {
+          setFilled(Object.fromEntries(Object.entries(filled).filter(([k]) => k !== last.id)));
+          setShown(null);
+        } else setStep('brief');
+      } else location.hash = back;
+    },
+    play: () => {
+      if (step === 'models') {
+        const n = (played + 1) % models.length;
+        setPlayed(n);
+        say(models[n]);
+      } else if (step !== 'brief') say(bodyText(false));
+    },
+  });
   return (
     <div class={cls} data-testid="focus-email">
       <FocusHeader title={`${meta.icon} ${txIn(email.topic, ui)}`} back={back} />
       <span class={`focus-band b${email.band}`}>{bandLabel(email.band)}</span>
-      <section class="card focus-brief" data-testid="email-brief">
-        <h2 class="card-kicker">📋 {t('focus.email.brief')}</h2>
-        <dl>
-          <dt>{t('focus.email.who')}</dt><dd><BilingualText value={tx(email.brief.who, sl)} /></dd>
-          <dt>{t('focus.email.why')}</dt><dd><BilingualText value={tx(email.brief.why, sl)} /></dd>
-          <dt>{t('focus.email.relationship')}</dt><dd><BilingualText value={tx(email.brief.relationship, sl)} /></dd>
-        </dl>
-        {step === 'brief' && <button type="button" class="btn primary" onClick={() => setStep('gaps')} data-testid="email-start">✉️ {t('focus.email.start')}</button>}
-      </section>
+      {/* Class view: once the class has started, the brief folds away so the email and its gap fit the screen. */}
+      {isClass && step !== 'brief' ? (
+        <details class="card focus-brief" data-testid="email-brief">
+          <summary class="card-kicker">📋 {t('focus.email.brief')}</summary>
+          <BriefList email={email} sl={sl} />
+        </details>
+      ) : (
+        <section class="card focus-brief" data-testid="email-brief">
+          <h2 class="card-kicker">📋 {t('focus.email.brief')}</h2>
+          <BriefList email={email} sl={sl} />
+          {step === 'brief' && <button type="button" class="btn primary" onClick={() => setStep('gaps')} data-testid="email-start">✉️ {t('focus.email.start')}</button>}
+        </section>
+      )}
 
+      <div class="focus-email-stage">
       {step !== 'brief' && (
         <section class="card focus-mail" aria-label={t('focus.email.title')}>
           <p class="focus-mail-subject"><span class="muted small">{t('focus.email.subject')}</span> {email.subject}</p>
@@ -105,26 +178,36 @@ export function EmailRun({ pack, meta, email, selfCheck, mode }: { pack: EmailPa
         <section class="card" data-testid="email-gap">
           <p class="card-kicker">{t('focus.email.gap', { n: gapOrder.indexOf(active) + 1, total: gapOrder.length, part: t(`focus.part.${active.part}`) })}</p>
           <div class="quiz-options" lang="en">
-            {order(`${email.id}-${active.id}`, active.options.length).map((i) => {
+            {order(`${email.id}-${active.id}`, active.options.length).map((i, n) => {
               const o = active.options[i];
-              const tried = (tries[active.id] ?? []).includes(i);
+              // After stepping back the right option may already have been picked once: it stays pickable.
+              const tried = (tries[active.id] ?? []).includes(i) && o.register !== 'right';
+              const showRight = shown === active.id && o.register === 'right';
               return (
-                <button key={i} type="button" class={`quiz-option${tried ? ' wrong' : ''}`} disabled={tried} onClick={() => pick(active.id, i)} data-testid="email-option" data-right={o.register === 'right' ? '1' : undefined}>
-                  {o.text}
+                <button key={i} type="button" class={`quiz-option${tried ? ' wrong' : showRight ? ' right' : ''}`} disabled={tried} onClick={() => pick(active.id, i)} data-testid="email-option" data-right={o.register === 'right' ? '1' : undefined}>
+                  <span class="focus-key" aria-hidden="true">{n + 1}</span> {o.text}
                   {tried && <span class="focus-register"> · {t(`focus.register.${o.register}`)}</span>}
+                  {showRight && <span class="focus-register good"> · {t(`focus.register.${o.register}`)}</span>}
                 </button>
               );
             })}
           </div>
-          {(tries[active.id] ?? []).length > 0 && (() => {
-            const last = active.options[tries[active.id].at(-1)!];
-            return (
-              <div class="quiz-feedback miss" aria-live="polite">
-                <span class="verdict">{t(`focus.register.${last.register}`)}</span>
-                <BilingualText value={tx(last.why, sl)} />
-              </div>
-            );
-          })()}
+          {shown === active.id ? (
+            <div class="quiz-feedback good" aria-live="polite">
+              <span class="verdict">👁 {t('focus.revealed')}</span>
+              <BilingualText value={tx(active.options[rightIndex(active)].why, sl)} />
+            </div>
+          ) : (
+            (tries[active.id] ?? []).length > 0 && (() => {
+              const last = active.options[tries[active.id].at(-1)!];
+              return (
+                <div class="quiz-feedback miss" aria-live="polite">
+                  <span class="verdict">{t(`focus.register.${last.register}`)}</span>
+                  <BilingualText value={tx(last.why, sl)} />
+                </div>
+              );
+            })()
+          )}
         </section>
       )}
 
@@ -133,7 +216,7 @@ export function EmailRun({ pack, meta, email, selfCheck, mode }: { pack: EmailPa
           <h2 class="card-kicker">🦁 {t('focus.email.notes')}</h2>
           {gapOrder.filter((g) => filled[g.id] !== undefined).map((g) => {
             const o = g.options[filled[g.id]];
-            const first = (tries[g.id] ?? [])[0] === filled[g.id];
+            const first = (tries[g.id] ?? [])[0] === filled[g.id] && !revealed[g.id];
             return (
               <div key={g.id} class="focus-note">
                 <strong>{first ? '✓' : '↻'} {t(`focus.part.${g.part}`)}: “{o.text}”</strong>
@@ -153,6 +236,8 @@ export function EmailRun({ pack, meta, email, selfCheck, mode }: { pack: EmailPa
         </section>
       )}
 
+      </div>
+
       {(step === 'write' || step === 'models') && (
         <section class="card" data-testid="email-own">
           <h2 class="card-kicker">✍️ {t('focus.email.writeOwn')} · {t(`focus.part.${email.write.part}`)}</h2>
@@ -168,10 +253,10 @@ export function EmailRun({ pack, meta, email, selfCheck, mode }: { pack: EmailPa
             onInput={(e) => {
               const v = (e.target as HTMLTextAreaElement).value;
               setDraft(v);
-              saveDraft(email.id, v);
+              saveDraft(email.id, v, { record });
             }}
           />
-          <p class="muted small">🔒 {t('focus.email.private')}</p>
+          <p class="muted small">🔒 {t(record ? 'focus.email.private' : 'focus.email.private.class')}</p>
           {step === 'write' && <button type="button" class="btn primary" onClick={() => setStep('models')} data-testid="email-models">👀 {t('focus.models.show')}</button>}
         </section>
       )}
@@ -181,7 +266,7 @@ export function EmailRun({ pack, meta, email, selfCheck, mode }: { pack: EmailPa
           <section class="card" data-testid="email-model-answers">
             <h2 class="card-kicker">📝 {t('focus.models')}</h2>
             {FOCUS_BANDS.map((b) => (
-              <div key={b} class="focus-model">
+              <div key={b} class={`focus-model${played === FOCUS_BANDS.indexOf(b) ? ' playing' : ''}`}>
                 <span class={`focus-band b${b}`}>{bandLabel(b)}</span>
                 <p lang="en">{email.write.models[b]}</p>
                 <button type="button" class="icon-btn" aria-label={t('speech.replay')} onClick={() => say(email.write.models[b])}>🔊</button>

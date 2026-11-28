@@ -42,6 +42,8 @@ export interface Settings {
   tutorialSkipped?: boolean; // the student chose to skip the tutorial (it stays available from Home)
   focusView?: 'personal' | 'class'; // Focus packs: phone layout, or big text for a laptop or TV in class
   focusTimer?: { personal: number; class: number }; // free-talk speaking timer per view, in seconds (0 = off)
+  focusRecord?: boolean; // Class view: "Record for this learner". Off (absent) by default: class runs save nothing.
+  focusHideSupport?: boolean; // Class view: hide the support-language text (key H)
 }
 
 export interface SceneProgress {

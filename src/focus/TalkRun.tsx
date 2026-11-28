@@ -13,6 +13,7 @@ import type { SpeakRating } from '../level';
 import type { BuyTimePhrase } from '../content/types';
 import { DEFAULT_TIMER, TALK_TIMERS, txIn, type RoundMode } from './logic';
 import { recordTalk } from './record';
+import { useFocusKeys } from './keys';
 import { bandLabel, FocusHeader, LevelUp, nextUnitHref, useFocusView } from './ui';
 import { FOCUS_BANDS, type FocusPackMeta, type TalkCard, type TalkPack } from './types';
 
@@ -29,7 +30,7 @@ function useTimer() {
 
 export function TalkRun({ pack, meta, card, mode }: { pack: TalkPack; meta: FocusPackMeta; card: TalkCard; mode?: RoundMode }) {
   const profile = useProfile();
-  const { cls } = useFocusView();
+  const { cls, record } = useFocusView();
   const sl = profile.settings.supportLang;
   const ui = profile.settings.uiLang;
   const timer = useTimer();
@@ -62,13 +63,48 @@ export function TalkRun({ pack, meta, card, mode }: { pack: TalkPack; meta: Focu
   const rate = (r: SpeakRating) => {
     // Only the first attempt at a card counts towards the level; tries after the models are practice.
     if (!rated) {
-      const res = recordTalk(pack.id, card.id, card.band, r);
+      // Class view saves no attempt for the device's learner unless the Record switch is on.
+      const res = recordTalk(pack.id, card.id, card.band, r, { record });
       if (res.levelUp) setLevelUp(res.levelUp);
     }
     setRated(r);
     setStep('models');
   };
   const fwName = useMemo(() => cs(`framework.${card.framework}.name`), [card.framework]);
+
+  // Class view keys: Next starts, stops, then shows the models; 1 to 3 rate the talk; P reads the questions, then the
+  // models one band at a time. Speech starts inside the key handler (a user gesture), never on a timer.
+  const [played, setPlayed] = useState(-1);
+  const models = FOCUS_BANDS.map((b) => card.models[b]);
+  const nextHref = nextUnitHref(meta, pack, card.id, mode, profile.level.band);
+  useFocusKeys({
+    choose: (n) => {
+      if (step === 'rate') {
+        const r = (['smooth', 'hesitated', 'skipped'] as const)[n];
+        if (r) rate(r);
+      }
+    },
+    next: () => {
+      if (step === 'prepare') setStep('speaking');
+      else if (step === 'speaking') setStep('rate');
+      else if (step === 'rate') setStep('models'); // no rating given: nothing is recorded
+      else location.hash = nextHref;
+    },
+    reveal: () => setStep('models'),
+    back: () => {
+      if (step === 'models') setStep(rated ? 'prepare' : 'rate');
+      else if (step === 'rate') setStep('speaking');
+      else if (step === 'speaking') setStep('prepare');
+      else location.hash = href.focus(pack.id);
+    },
+    play: () => {
+      if (step === 'models') {
+        const n = (played + 1) % models.length;
+        setPlayed(n);
+        say(models[n]);
+      } else say(card.questions.join(' '));
+    },
+  });
 
   return (
     <div class={cls} data-testid="focus-talk">
@@ -154,7 +190,7 @@ export function TalkRun({ pack, meta, card, mode }: { pack: TalkPack; meta: Focu
           <h2 class="card-kicker">📝 {t('focus.models')}</h2>
           <p class="muted small">{t('focus.talk.modelsHint')}</p>
           {FOCUS_BANDS.map((b) => (
-            <div key={b} class="focus-model">
+            <div key={b} class={`focus-model${played === FOCUS_BANDS.indexOf(b) ? ' playing' : ''}`}>
               <span class={`focus-band b${b}`}>{bandLabel(b)}</span>
               <p lang="en">{card.models[b]}</p>
               <span class="row">

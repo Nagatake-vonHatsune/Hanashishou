@@ -271,6 +271,13 @@ device only (it goes into a backup file only if the learner makes one).
 `content/shared/frameworks.json`), 4 to 6 `phrases` and `models` at bands 2, 3 and 4. Buy-time phrases come from
 `content/buytime/en.json`. A framework used only by talk cards shows in the Framework Library with links to the cards.
 
+**Class view and the keys** (SPEC 8.2): nothing to author, but items must work with the clicker. Every grammar item,
+email gap and talk card is reachable with next (→ / Space / PageDown), back, 1 to 4, R, P and H. Number the options
+mentally 1 to 4: a `choose` or `fix` item has 3 or 4 options, a gap has exactly 3. Keep a prompt to about two lines at
+class size; the screen scales with the viewport and the question and its answers must fit above the fold, from a phone
+held sideways (844×390) to a TV (1920×1080). `H` hides the support language (`ja` / `ms`), so the English alone must make
+sense without it. Class runs record nothing for the device's learner unless "Record for this learner" is on.
+
 **What feeds the level:** a grammar item or an email (gap choices, right register first time) counts as minigame
 accuracy; a talk card counts as a speak-aloud self-rating (first attempt only). Only work at or above the learner's band
 counts, and work above it that goes well counts double (a stretch). Grammar items and emails that were not perfect go

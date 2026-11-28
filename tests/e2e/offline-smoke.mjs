@@ -176,7 +176,10 @@ try {
         await page.getByTestId('lc-order-done').click();
         continue;
       }
-      const prompt = (await q.locator('.lc-prompt').innerText()).replace('🔊', '').trim();
+      // The result can replace the question between the visibility check and this read: look again instead of waiting 30 s.
+      const promptText = await q.locator('.lc-prompt').innerText({ timeout: 2000 }).catch(() => null);
+      if (promptText === null) continue;
+      const prompt = promptText.replace('🔊', '').trim();
       const item = bank.items.find((it) => it.prompt.trim() === prompt);
       if (!item) throw new Error(`level check: question not found in the ${target} bank: ${prompt}`);
       if (i === 2 && !taken.has(`lc-${target}`)) { taken.add(`lc-${target}`); await shot(`14-levelcheck-${target}`); }

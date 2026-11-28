@@ -8,12 +8,13 @@ import { BilingualText } from '../nodes/BilingualText';
 import { pickRound, tx, txIn, type RoundMode } from './logic';
 import { recordScored, unitRecord } from './record';
 import { GrammarItemView } from './GrammarItem';
+import { useFocusKeys } from './keys';
 import { bandLabel, FocusHeader, LevelUp, useFocusView } from './ui';
 import type { FocusPackMeta, GrammarItem, GrammarPack } from './types';
 
 export function GrammarRound({ pack, meta, mode }: { pack: GrammarPack; meta: FocusPackMeta; mode: RoundMode }) {
   const profile = useProfile();
-  const { cls } = useFocusView();
+  const { cls, record } = useFocusView();
   const [round, setRound] = useState(0);
   // The learner's band when the round started: a level-up mid-round does not reshuffle the items.
   const [band] = useState(profile.level.band);
@@ -26,13 +27,22 @@ export function GrammarRound({ pack, meta, mode }: { pack: GrammarPack; meta: Fo
   const modeLabel = mode === 'mix' ? t('focus.mix') : bandLabel(mode);
 
   const done = (score: number) => {
+    window.scrollTo(0, 0);
+    // An item stepped back to (← in class view) is shown again with its answer and is not recorded twice.
+    if (i < scores.length) return setI(i + 1);
     const item = items[i];
-    const r = recordScored(pack.id, item.id, item.band, score);
+    // Class view records nothing for the device's learner unless the Record switch is on.
+    const r = recordScored(pack.id, item.id, item.band, score, { record });
     if (r.levelUp) setLevelUp(r.levelUp);
     setScores([...scores, score]);
     setI(i + 1);
-    window.scrollTo(0, 0);
   };
+  const again = () => { setRound(round + 1); setI(0); setScores([]); setLevelUp(undefined); };
+  // ← goes back one item (shown with its answer). On the score card, Next plays another round.
+  useFocusKeys({
+    back: () => { if (i > 0) { setI(i - 1); window.scrollTo(0, 0); } },
+    ...(items.length && i >= items.length ? { next: again, enter: again } : {}),
+  });
 
   if (!items.length) return <div class={cls}><FocusHeader title={title} back={href.focus(pack.id)} /><p class="card muted">{t('focus.empty')}</p></div>;
   if (i >= items.length) {
@@ -47,7 +57,7 @@ export function GrammarRound({ pack, meta, mode }: { pack: GrammarPack; meta: Fo
           <LevelUp band={levelUp} />
           {review.length > 0 && <RuleReview items={review} pack={pack} />}
           <div class="row">
-            <button type="button" class="btn primary" data-testid="focus-again" onClick={() => { setRound(round + 1); setI(0); setScores([]); setLevelUp(undefined); }}>🔁 {t('focus.again')}</button>
+            <button type="button" class="btn primary" data-testid="focus-again" onClick={again}>🔁 {t('focus.again')}</button>
             <a class="btn" href={href.focus(pack.id)}>{t('focus.otherMode')}</a>
             <a class="btn ghost" href={href.focus()}>{t('focus.allPacks')}</a>
           </div>
@@ -61,7 +71,7 @@ export function GrammarRound({ pack, meta, mode }: { pack: GrammarPack; meta: Fo
       <p class="muted small" aria-live="polite">{modeLabel} · {t('games.progress', { n: i + 1, total: items.length })}</p>
       <progress class="focus-progress" max={items.length} value={i} />
       {levelUp && <LevelUp band={levelUp} />}
-      <GrammarItemView key={`${round}-${items[i].id}`} item={items[i]} pack={pack} onDone={done} />
+      <GrammarItemView key={`${round}-${items[i].id}`} item={items[i]} pack={pack} onDone={done} review={i < scores.length} />
     </div>
   );
 }

@@ -12,7 +12,8 @@ import { FOCUS_BANDS, type FocusBand, type FocusIndex, type FocusPack, type Focu
 import { GrammarRound } from '../focus/GrammarRound';
 import { EmailRun } from '../focus/EmailRun';
 import { TalkRun } from '../focus/TalkRun';
-import { BandChips, bandLabel, FocusHeader, ICON_FOCUS, useFocusView } from '../focus/ui';
+import { BandChips, bandLabel, FocusHeader, ICON_FOCUS, toggleSupport, useFocusView, useWakeLock } from '../focus/ui';
+import { useFocusKeyListener } from '../focus/keys';
 
 function ViewToggle() {
   const { view } = useFocusView();
@@ -33,7 +34,10 @@ export function Focus({ pack, unit, mode }: { pack?: string; unit?: string; mode
     void loadFocusIndex().then(setIndex).catch(() => setError(true));
     if (pack) void loadFocusPack(pack).then(setData).catch(() => setError(true));
   }, [pack]);
-  const { cls } = useFocusView();
+  const { cls, view } = useFocusView();
+  // Class view: presenter-clicker keys (H hides the support text here; the screens add the rest) and a screen that stays awake.
+  useFocusKeyListener(view === 'class', toggleSupport);
+  useWakeLock(view === 'class');
   if (currentTarget() !== 'en')
     return (
       <div class={cls}>

@@ -20,6 +20,7 @@ import { cl } from '../i18n';
 import { loadFocusPack } from '../content/loader';
 import { GrammarItemView } from '../focus/GrammarItem';
 import { recordScored } from '../focus/record';
+import { useFocusKeyListener } from '../focus/keys';
 import { isClean, txIn } from '../focus/logic';
 import type { FocusPack, GrammarPack } from '../focus/types';
 
@@ -300,6 +301,7 @@ function MistakeRun({ packs }: { packs: PackData[] }) {
 /** A Focus grammar item, played again in place; an email opens in Focus (finishing it cleanly clears it). */
 function FocusRedo({ m, onDone }: { m: Extract<Mistake, { kind: 'focus' }>; onDone: (clean: boolean) => void }) {
   const profile = useProfile();
+  useFocusKeyListener(false, () => undefined); // keys 1 to 4 and Enter, as in Focus; Redo my mistakes is the learner's own practice (recorded as usual)
   const [pack, setPack] = useState<FocusPack | null | undefined>(undefined);
   useEffect(() => void loadFocusPack(m.focusPack).then(setPack).catch(() => setPack(null)), [m.id]);
   if (pack === undefined) return <p class="muted">{t('common.loading')}</p>;

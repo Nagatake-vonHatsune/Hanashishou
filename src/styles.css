@@ -770,15 +770,106 @@ ruby rt { font-size: 0.55em; font-weight: 400; color: var(--muted); } ruby { rub
 .focus-timer { font-size: 3rem; font-weight: 800; margin: 8px 0; font-variant-numeric: tabular-nums; }
 .focus-timer.up { color: var(--accent-2); font-size: 1.6rem; }
 
-/* Class view: a laptop or a TV across the room. Big text, wide layout, the help cards side by side. */
-.screen.focus-class { max-width: 1200px; font-size: 1.3rem; }
-.screen.focus-class .quiz-option, .screen.focus-class .focus-token { min-height: 60px; font-size: 1.25rem; }
-.screen.focus-class .focus-prompt { font-size: 1.6rem; }
-.screen.focus-class .focus-questions { font-size: 1.45rem; }
-.screen.focus-class .focus-timer { font-size: 5rem; }
-@media (min-width: 900px) {
-  .screen.focus-class .focus-packs { grid-template-columns: repeat(2, 1fr); }
-  .screen.focus-class .focus-talk-help { grid-template-columns: repeat(3, 1fr); }
-  .screen.focus-class .quiz-options { display: grid; grid-template-columns: repeat(2, 1fr); }
+/* Class view (SPEC 8.2): a laptop, a TV or a projector, an iPad, or a phone held sideways. Nothing is a fixed pixel size:
+   --cu is the base size and everything inside is in em, so the whole screen scales with the viewport.
+   About 15px at 844x390, 16px at 932x430, 24px at 1180x820 and at 1280x720, 34px (the top) at 1920x1080. */
+.screen.focus-class {
+  --cu: clamp(14px, calc(1.15vw + 1.3vh), 34px);
+  font-size: var(--cu);
+  max-width: none;
+  gap: 0.6em;
+  padding:
+    calc(var(--cu) * 0.45 + env(safe-area-inset-top))
+    calc(var(--cu) * 1.1 + env(safe-area-inset-right))
+    calc(var(--cu) * 0.8 + env(safe-area-inset-bottom))
+    calc(var(--cu) * 1.1 + env(safe-area-inset-left));
 }
+.screen.focus-class h1 { font-size: 1.35em; }
+.screen.focus-class h2 { font-size: 1.1em; }
+.screen.focus-class .small, .screen.focus-class .footnote { font-size: 0.8em; }
+.screen.focus-class .card-kicker, .screen.focus-class .focus-band { font-size: 0.7em; }
+.screen.focus-class .card { padding: 0.65em 0.95em; border-radius: 0.8em; }
+.screen.focus-class .btn { min-height: max(44px, 2.4em); padding: 0.35em 1em; font-size: 1em; border-radius: 0.8em; }
+.screen.focus-class .btn.small { min-height: max(44px, 2em); font-size: 0.85em; }
+.screen.focus-class .btn .sub { font-size: 0.8em; }
+.screen.focus-class .icon-btn { min-width: max(44px, 2em); min-height: max(44px, 2em); font-size: 1.1em; }
+.screen.focus-class .chip { font-size: 0.8em; min-height: max(36px, 1.8em); padding: 0.2em 0.8em; }
+.screen.focus-class .quiz-option, .screen.focus-class .focus-token { min-height: max(44px, 2.4em); font-size: 1em; padding: 0.35em 0.8em; border-radius: 0.7em; }
+.screen.focus-class .quiz-options { gap: 0.5em; }
+.screen.focus-class .focus-item { gap: 0.5em; }
+.screen.focus-class .focus-prompt { font-size: 1.4em; line-height: 1.45; }
+.screen.focus-class .focus-tokens { font-size: 1.25em; gap: 0.4em; }
+.screen.focus-class .focus-context, .screen.focus-class .focus-key { font-size: 0.8em; }
+.screen.focus-class .focus-questions { font-size: 1.25em; }
+.screen.focus-class .focus-timer { font-size: 3.5em; }
+.screen.focus-class .focus-mail-body p { line-height: 1.5; }
+.screen.focus-class .focus-draft { font-size: 1em; }
+.screen.focus-class .focus-checks input { width: 1.2em; height: 1.2em; }
+.screen.focus-class .focus-slot { font-size: 0.8em; }
+.screen.focus-class .focus-rule { padding: 0.4em 0.7em; }
+.screen.focus-class .bilingual p, .screen.focus-class p { margin: 0.15em 0; }
+.screen.focus-class .focus-progress { height: 0.4em; }
+/* H hides the support-language line under each English text */
+.screen.focus-nosupport .bilingual .support { display: none; }
+@media (min-width: 600px) and (orientation: landscape) {
+  .screen.focus-class .quiz-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .screen.focus-class .focus-packs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .screen.focus-class .focus-talk-help { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .screen.focus-class .focus-whys { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .screen.focus-class .focus-modes .row { flex-wrap: nowrap; }
+  /* a grammar item: the sentence on the left, the answers beside it, the explanation across the bottom */
+  .screen.focus-class .focus-item { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); column-gap: 1.2em; align-items: start; }
+  .screen.focus-class .focus-item > * { grid-column: 1; min-width: 0; }
+  .screen.focus-class .focus-item > .quiz-options { grid-column: 2; grid-row: 1 / span 5; grid-template-columns: minmax(0, 1fr); align-self: start; }
+  .screen.focus-class .focus-item > .quiz-feedback { grid-column: 1 / -1; }
+  .screen.focus-class .focus-item > .quiz-feedback.miss { grid-column: 1; }
+}
+@media (min-width: 600px) and (orientation: landscape) and (max-height: 500px) {
+  /* a phone held sideways: tighter, so the question and the answers fit above the fold */
+  .screen.focus-class { gap: 0.4em; }
+  .screen.focus-class .screen-head h1 { font-size: 1.15em; }
+  .screen.focus-class .card { padding: 0.45em 0.8em; }
+  .screen.focus-class .focus-item { gap: 0.3em; }
+  .screen.focus-class .focus-prompt { font-size: 1.25em; }
+  .screen.focus-class .focus-context { display: none; }
+  .screen.focus-class .focus-questions { font-size: 1.05em; }
+  .screen.focus-class .focus-brief dl { gap: 0.1em 0.6em; }
+}
+/* the email: the mail on the left, the open gap beside it (sticky, so it stays in view), the notes under it */
+.focus-email-stage { display: flex; flex-direction: column; gap: 14px; }
+.focus-brief summary { cursor: pointer; }
+@media (min-width: 600px) and (orientation: landscape) {
+  .screen.focus-class .focus-email-stage { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 0.6em 1.2em; align-items: start; }
+  .screen.focus-class .focus-email-stage > .focus-mail { grid-column: 1; grid-row: 1 / span 3; }
+  .screen.focus-class .focus-email-stage > [data-testid=email-gap] { grid-column: 2; grid-row: 1; position: sticky; top: 0.4em; }
+  .screen.focus-class .focus-email-stage > .focus-notes { grid-column: 2; grid-row: 2; }
+  /* the three model answers side by side */
+  .screen.focus-class [data-testid=email-model-answers], .screen.focus-class [data-testid=talk-models] { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.4em 1em; align-items: start; }
+  .screen.focus-class [data-testid=email-model-answers] > :not(.focus-model), .screen.focus-class [data-testid=talk-models] > :not(.focus-model) { grid-column: 1 / -1; }
+  .screen.focus-class .focus-model { border-top: 0; margin-top: 0; padding-top: 0; }
+}
+.focus-model.playing { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+.focus-register.good { color: var(--good); }
+
+/* the class-view bar: the Record switch, hide support text, and the menu (keys, fullscreen, Home Screen tip) */
+.class-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4em 0.8em; position: relative; }
+.class-switch { display: inline-flex; align-items: center; gap: 0.5em; padding: 0 0.9em 0 0.5em; min-height: max(44px, 2.2em); border: 1px solid var(--line); border-radius: 999px; background: var(--surface); cursor: pointer; font-size: 0.85em; }
+.class-switch.on { border-color: var(--good); background: color-mix(in srgb, var(--good) 12%, var(--surface)); }
+.class-switch input { appearance: none; -webkit-appearance: none; flex: none; width: 2.6em; height: 1.45em; margin: 0; border-radius: 999px; background: var(--line); position: relative; cursor: pointer; transition: background 0.15s; }
+.class-switch input::after { content: ''; position: absolute; top: 0.15em; left: 0.15em; width: 1.15em; height: 1.15em; border-radius: 50%; background: var(--surface); box-shadow: 0 1px 2px rgba(0, 0, 0, 0.35); transition: transform 0.15s; }
+.class-switch input:checked { background: var(--good); }
+.class-switch input:checked::after { transform: translateX(1.15em); }
+.class-switch input:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.class-state { min-width: 2em; text-transform: uppercase; font-size: 0.8em; letter-spacing: 0.05em; }
+.class-switch.on .class-state { color: var(--good); }
+.class-bar .chip { min-height: max(44px, 2.2em); }
+.class-bar kbd, .class-keys kbd { font: inherit; font-size: 0.75em; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 0.35em; padding: 0 0.4em; background: var(--surface-2); margin-right: 0.25em; }
+.class-menu summary { list-style: none; display: inline-flex; align-items: center; justify-content: center; min-width: max(44px, 2.2em); min-height: max(44px, 2.2em); border: 1px solid var(--line); border-radius: 999px; background: var(--surface); cursor: pointer; font-weight: 800; }
+.class-menu summary::-webkit-details-marker { display: none; }
+.class-menu[open] .class-menu-body { position: absolute; right: 0; top: calc(100% + 0.3em); z-index: 20; width: min(26em, 92vw); max-height: 70dvh; overflow: auto; display: grid; gap: 0.5em; }
+.class-keys { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.3em; }
+.class-keys li { display: flex; gap: 0.5em; align-items: baseline; }
+.class-keys li > span { flex: none; min-width: 8em; }
+.class-rotate { display: none; flex: 1 1 100%; margin: 0; align-items: center; gap: 0.4em; font-size: 0.85em; color: var(--muted); background: var(--surface); border: 1px dashed var(--line); border-radius: 0.8em; padding: 0.3em 0.7em; }
+@media (orientation: portrait) and (max-width: 600px) { .class-rotate { display: flex; } }
 .focus-prompt, .focus-full { white-space: pre-line; }
