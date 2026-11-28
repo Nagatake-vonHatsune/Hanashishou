@@ -38,7 +38,7 @@ Dalam babak ini, nama keluarga anda Tanaka. Anda sebut sekali.
   -> booked
 
 = booked
-Klinik Gigi: Terima kasih. Selasa, 4 haribulan, pukul 11 pagi, okey? Sila datang 10 minit lebih awal. #note: appt=Selasa, 4 haribulan, pukul 11 pagi #note: early=10 minit
+Klinik Gigi: Terima kasih. Selasa, 4 hari bulan, pukul 11 pagi, okey? Sila datang 10 minit lebih awal. #note: appt=Selasa, 4 hari bulan, pukul 11 pagi #note: early=10 minit
 Latih ayat tempahan ini. Bina ayat satu demi satu perkataan. #game: sentence_builder:dental_book_front
 Anda cakap apa yang anda perlu, eja nama dengan jelas, dan dapat masa. #pattern: clarification #framework: spell_it_out
 -> DONE
@@ -53,13 +53,13 @@ Klinik Gigi: Smile Dental, selamat petang. Boleh saya bantu?
 
 = appt_check
 Klinik Gigi: Baik. Bila temu janji anda sekarang? #recall: appt
-* [Khamis, 4 haribulan, pukul 11 pagi]
-  Klinik Gigi: Hmm, tiada. 4 haribulan ialah hari Selasa. #explain: check_notes
+* [Khamis, 4 hari bulan, pukul 11 pagi]
+  Klinik Gigi: Hmm, tiada. 4 hari bulan ialah hari Selasa. #explain: check_notes
   -> appt_check
-* [Selasa, 14 haribulan, pukul 11 pagi]
-  Klinik Gigi: 14 haribulan? Saya tak jumpa... #explain: check_notes
+* [Selasa, 14 hari bulan, pukul 11 pagi]
+  Klinik Gigi: 14 hari bulan? Saya tak jumpa... #explain: check_notes
   -> appt_check
-+ [Selasa, 4 haribulan, pukul 11 pagi #correct]
++ [Selasa, 4 hari bulan, pukul 11 pagi #correct]
   Klinik Gigi: Ya, ada.
   -> change
 

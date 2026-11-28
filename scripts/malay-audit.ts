@@ -8,13 +8,17 @@
 //   npx tsx scripts/malay-audit.ts --ledger <csv> --write                         rewrite every course.json (plannedChapter is kept)
 //   npx tsx scripts/malay-audit.ts --ledger <csv> --words-out <file.json>         dump the per-word data (used for the bridge batch)
 //   npx tsx scripts/malay-audit.ts --ledger <csv> --rule old                      the step 6a-2 rule (practice-pool rows count as placed)
-// The ledger defaults to $KATAKATA_LEDGER, then ../katakata/content/ledger/malay-ledger.csv, then
-// ../nagatake-vonhatsune/katakata/... (the cloud session's read-only clone). Nothing outside this repo is written.
+//   npx tsx scripts/malay-audit.ts --status-out <file.csv>                       write the firstMet word status table (docs/STAGE-3-alignment-words.csv)
+// The ledger defaults to docs/katakata-malay-ledger.csv (Sam's copy of the Kata-Kata ledger, refreshed by Sam), then
+// $KATAKATA_LEDGER, then ../katakata/content/ledger/malay-ledger.csv, then ../nagatake-vonhatsune/katakata/... (a read-only
+// clone). Ledger rules (⚡ "ChN (extension)" and practice-pool rows are unplaced): scripts/malay-ledger.ts. Nothing outside
+// this repo is written.
 
 import fs from 'node:fs';
 import path from 'node:path';
 import { StoryRunner, type StepResult } from '../src/engine/runner';
 import type { Band } from '../src/content/types';
+import { readLedger, route, type LedgerRow } from './malay-ledger';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const PACKS = path.join(ROOT, 'content', 'packs');
@@ -23,59 +27,15 @@ const OUT = path.join(ROOT, 'public', 'content', 'ms', 'packs');
 const args = process.argv.slice(2);
 const flag = (n: string) => args.includes(`--${n}`);
 const opt = (n: string) => (args.includes(`--${n}`) ? args[args.indexOf(`--${n}`) + 1] : undefined);
-const RULE = opt('rule') ?? 'new'; // 'old' = step 6a-2, 'new' = step 6a-3 (Sam, 14 Nov 2026: practice-pool rows are unplaced)
+const RULE = opt('rule') ?? 'new'; // 'old' = step 6a-2, 'new' = step 6a-3 (Sam, 14 Nov 2026: practice-pool rows are unplaced); ⚡ rows are unplaced in both
 
 // ---------- ledger ----------
-const ledgerPath = [opt('ledger'), process.env.KATAKATA_LEDGER, path.join(ROOT, '..', 'katakata', 'content', 'ledger', 'malay-ledger.csv'), path.join(ROOT, '..', 'nagatake-vonhatsune', 'katakata', 'content', 'ledger', 'malay-ledger.csv')].find(
+const ledgerPath = [opt('ledger'), path.join(ROOT, 'docs', 'katakata-malay-ledger.csv'), process.env.KATAKATA_LEDGER, path.join(ROOT, '..', 'katakata', 'content', 'ledger', 'malay-ledger.csv'), path.join(ROOT, '..', 'nagatake-vonhatsune', 'katakata', 'content', 'ledger', 'malay-ledger.csv')].find(
   (p) => p && fs.existsSync(p),
 );
 if (!ledgerPath) throw new Error('ledger not found: pass --ledger <path to malay-ledger.csv>');
 
-function parseCsv(text: string): string[][] {
-  const rows: string[][] = [];
-  let row: string[] = [];
-  let cell = '';
-  let q = false;
-  for (let i = 0; i < text.length; i++) {
-    const ch = text[i];
-    if (q) {
-      if (ch === '"' && text[i + 1] === '"') { cell += '"'; i++; }
-      else if (ch === '"') q = false;
-      else cell += ch;
-    } else if (ch === '"') q = true;
-    else if (ch === ',') { row.push(cell); cell = ''; }
-    else if (ch === '\n' || ch === '\r') {
-      if (ch === '\r' && text[i + 1] === '\n') i++;
-      row.push(cell); cell = '';
-      if (row.length > 1 || row[0] !== '') rows.push(row);
-      row = [];
-    } else cell += ch;
-  }
-  if (cell || row.length) { row.push(cell); rows.push(row); }
-  return rows;
-}
-
-interface LedgerRow { id: string; malay: string; place: string; cards: string; status: string; chapter: number | null; jambatan: boolean; practice: boolean }
-const rawRows = parseCsv(fs.readFileSync(ledgerPath, 'utf8'));
-const head = rawRows[0];
-const col = (n: string) => head.indexOf(n);
-const C = { id: col('ID'), malay: col('Malay'), place: col('Kata-Kata place'), cards: col('Kata-Kata (card IDs)'), status: col('Review status') };
-
-/** Lowest explicit ChN in a place string. "(moved from", "reviewed in", "reused" notes are ignored; "(primes ChN)" counts. */
-export function placeChapter(place: string): number | null {
-  let s = place.replace(/\(([^()]*)\)/g, (m, inner: string) => (/^primes\s/.test(inner) ? m : ' '));
-  s = s.replace(/(reused|reviewed in|moved from)\s+Ch\d+/gi, ' ');
-  const ns = [...s.matchAll(/\bCh(\d+)\b/g)].map((m) => Number(m[1]));
-  return ns.length ? Math.min(...ns) : null;
-}
-
-const ledger: LedgerRow[] = rawRows.slice(1).map((r) => {
-  const place = r[C.place] ?? '';
-  const practice = /practice pool \(not core\)/i.test(place);
-  let chapter = placeChapter(place);
-  if (RULE === 'new' && practice) chapter = null; // Sam, 14 Nov 2026: practice-pool rows are not course core
-  return { id: r[C.id], malay: r[C.malay], place, cards: r[C.cards] ?? '', status: r[C.status], chapter, jambatan: /\bms-j-/.test(r[C.cards] ?? ''), practice };
-});
+const ledger: LedgerRow[] = readLedger(fs.readFileSync(ledgerPath, 'utf8'), RULE === 'old' ? 'old' : 'new');
 const live = ledger.filter((r) => r.status !== 'Retired');
 
 /** Tokens of a headword: slash alternatives each match, brackets ignored. */
@@ -202,8 +162,9 @@ const tagOf = (epId: string) => {
   const placed = [...seen.values()].filter((h) => h.chapter !== null);
   const need = Math.max(planned.get(epId) ?? 1, ...placed.map((h) => h.chapter!));
   const driver = placed.filter((h) => h.chapter === need).map((h) => h.word).sort();
-  const firstMet = [...seen.values()].filter((h) => h.chapter === null).map((h) => h.word).sort();
-  return { chapter: need, firstMet, driver };
+  const unplaced = [...seen.values()].filter((h) => h.chapter === null);
+  const firstMet = unplaced.map((h) => h.word).sort();
+  return { chapter: need, firstMet, driver, unplaced };
 };
 
 const fmt = (o: unknown) => JSON.stringify(o, null, 2) + '\n';
@@ -262,4 +223,32 @@ if (out) {
   const rows = [...words.values()].sort((x, y) => x.word.localeCompare(y.word)).map((w) => ({ ...w, eps: [...w.eps].sort(), packs: [...w.packs].sort(), kinds: [...w.kinds].sort() }));
   fs.writeFileSync(out, JSON.stringify(rows, null, 1));
   console.log(`wrote ${out}`);
+}
+
+// ---------- the firstMet word status table (Stage 3 alignment, task 3) ----------
+const statusOut = opt('status-out');
+if (statusOut) {
+  const esc = (v: string) => (/[",\n]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v);
+  const table = new Map<string, { row: LedgerRow | null; eps: Set<string> }>();
+  for (const [packId, course] of courseFiles) {
+    for (const epId of Object.keys(course)) {
+      for (const h of tagOf(epId).unplaced) {
+        const t = table.get(h.word) ?? { row: h.row, eps: new Set<string>() };
+        t.eps.add(`${packId}/${epId}`);
+        table.set(h.word, t);
+      }
+    }
+  }
+  const lines = ['word,episodes,band,ledger ID,Kata-Kata place,card ID,route'];
+  for (const [word, t] of [...table].sort((a, b) => a[0].localeCompare(b[0]))) {
+    const band = String(words.get(word)?.band ?? 1);
+    lines.push([word, [...t.eps].sort().join('; '), band, t.row?.id ?? '', t.row?.place ?? '', t.row?.cards ?? '', route(t.row)].map(esc).join(','));
+  }
+  fs.writeFileSync(statusOut, lines.join('\n') + '\n');
+  const routes: Record<string, number> = {};
+  for (const t of table.values()) {
+    const r = route(t.row).replace(/ Ch\d+$/, ' ChN');
+    routes[r] = (routes[r] ?? 0) + 1;
+  }
+  console.log(`wrote ${statusOut}: ${table.size} firstMet words; routes ${JSON.stringify(routes)}`);
 }
