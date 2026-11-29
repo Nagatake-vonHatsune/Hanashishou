@@ -1,0 +1,1736 @@
+{
+ "id": "daily-health",
+ "group": "daily",
+ "icon": "🩺",
+ "order": 10,
+ "title": {
+  "en": "Health",
+  "ja": "健康",
+  "ja_en": "Health",
+  "ms": "Kesihatan"
+ },
+ "summary": {
+  "en": "Book at a clinic, describe your symptoms and how long you've had them, get medicine at the pharmacy and sort out insurance, in Klang Valley.",
+  "ja": "クリニックを予約し、症状といつからかを説明し、薬局で薬をもらい、保険の手続きをする。クランバレーでの場面です。",
+  "ja_en": "Book a clinic, explain your symptoms and since when, get medicine at the pharmacy, and handle insurance. Scenes in the Klang Valley.",
+  "ms": "Buat temujanji di klinik, terangkan simptom dan sudah berapa lama, dapatkan ubat di farmasi dan uruskan insurans, di Lembah Klang."
+ },
+ "goal": {
+  "en": "Tell a doctor what is wrong and how long it has lasted, follow the pharmacist's instructions, and ask about insurance clearly and politely.",
+  "ja": "医者に何が悪くいつから続いているかを伝え、薬剤師の指示を理解し、保険についてはっきりていねいに質問できる。",
+  "ja_en": "You can tell the doctor what's wrong and how long it has lasted, understand the pharmacist's instructions, and ask clearly and politely about insurance.",
+  "ms": "Beritahu doktor apa yang tidak kena dan sudah berapa lama, ikut arahan ahli farmasi, dan tanya tentang insurans dengan jelas dan sopan."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Talk about going to the doctor in Malaysia. Then two quick pairs and a visit to the doctor with one slip.",
+    "ja": "マレーシアで医者に行くことについて話しましょう。そのあと短い2択2問と、ミスが1つある診察の場面です。",
+    "ja_en": "Let's talk about going to the doctor in Malaysia. After that, two short two-choice questions and a doctor's visit with one mistake.",
+    "ms": "Bercakap tentang berjumpa doktor di Malaysia. Kemudian dua pasangan pantas dan satu lawatan ke doktor yang ada satu kesilapan."
+   },
+   "teacher": {
+    "en": "Ask: what is hardest to say at a clinic in English: the symptoms, how long, or the medicine? Note the answers and come back to them at the end.",
+    "ja": "「クリニックで英語で言うのが一番難しいのは？症状、期間、薬？」と聞きましょう。答えをメモし、最後にまた取り上げます。",
+    "ja_en": "Ask 'What's hardest to say in English at a clinic: symptoms, how long, or medicine?' Note the answers and return to them at the end.",
+    "ms": "Tanya: apa yang paling sukar disebut di klinik dalam bahasa Inggeris: simptom, berapa lama, atau ubat? Catat jawapan dan kembali kepadanya di akhir."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "hlt-w1",
+     "band": 2,
+     "task": {
+      "en": "Going to the doctor. Answer the three questions with examples.",
+      "ja": "医者に行くこと。3つの質問に例を挙げて答えましょう。",
+      "ja_en": "Going to the doctor. Let's answer the three questions with examples.",
+      "ms": "Berjumpa doktor. Jawab tiga soalan dengan contoh."
+     },
+     "questions": [
+      "Where do you go when you are ill here: a clinic or a hospital?",
+      "How is it different from Japan?",
+      "What do you find hard to explain to a doctor in English?"
+     ],
+     "phrases": [
+      "I usually go to a clinic near...",
+      "It's different from Japan because...",
+      "In Japan, we...",
+      "It's hard to explain..."
+     ],
+     "models": {
+      "2": "I usually go to a clinic near my condo. It's different from Japan because the wait is short. It's hard to explain the pain in English.",
+      "3": "When I'm ill, I usually go to a panel clinic near the office, because my company's insurance covers it. It's different from Japan because I don't need to bring a health insurance card from the government. The hardest thing is explaining what kind of pain I have.",
+      "4": "For anything minor I go to the panel clinic near the office, since our insurance covers it and the wait is rarely long. The big difference from Japan is the paperwork: here it's the company card and a claim form, not a national insurance card. What I still struggle with is describing pain precisely, whether it's sharp, dull or throbbing, and saying how long it has lasted."
+     }
+    },
+    {
+     "id": "hlt-l01",
+     "kind": "pair",
+     "band": 2,
+     "context": "At the clinic reception",
+     "options": [
+      {
+       "text": "I'd like to make an appointment with Dr Kumar.",
+       "meaning": {
+        "en": "an appointment = a fixed time to see someone; a countable noun.",
+        "ja": "an appointment ＝ 人に会う約束の時間。可算名詞。",
+        "ja_en": "an appointment = a set time to see someone. A countable noun."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'd like to make appointment with Dr Kumar.",
+       "meaning": {
+        "en": "an appointment = one booking, so it needs 'an'.",
+        "ja": "an appointment ＝ 1つの予約なので an が必要。",
+        "ja_en": "an appointment = one booking, so an is needed."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "One booking needs \"an\": \"make an appointment\".",
+        "ja": "予約1つには an をつけます：make an appointment。",
+        "ja_en": "One booking takes an: make an appointment.",
+        "ms": "Satu temujanji memerlukan \"an\": \"make an appointment\"."
+       },
+       "fix": "I'd like to make an appointment with Dr Kumar."
+      }
+     ]
+    },
+    {
+     "id": "hlt-l02",
+     "kind": "pair",
+     "band": 2,
+     "context": "The receptionist says the wait is one hour",
+     "options": [
+      {
+       "text": "Is there any chance I could be seen a bit sooner? I have a high fever.",
+       "meaning": {
+        "en": "Is there any chance…? = a soft request; the reason helps them decide.",
+        "ja": "Is there any chance…? ＝ やわらかい依頼。理由があると判断しやすい。",
+        "ja_en": "Is there any chance…? = a soft request. A reason helps them decide."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "One hour? I want to see the doctor now.",
+       "meaning": {
+        "en": "I want … now = a demand; good English, but it pressures the receptionist.",
+        "ja": "I want … now ＝ 要求。英語は正しいが、受付に圧力をかける。",
+        "ja_en": "I want … now = a demand. Correct English, but it pressures the receptionist."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but a demand. Give your reason and ask: \"Is there any chance I could be seen sooner?\"",
+        "ja": "正しいですが要求です。理由を言って頼みましょう：Is there any chance I could be seen sooner?",
+        "ja_en": "It's correct but it's a demand. Give your reason and ask: Is there any chance I could be seen sooner?",
+        "ms": "Betul, tetapi ia tuntutan. Beri sebab dan minta: \"Is there any chance I could be seen sooner?\""
+       },
+       "fix": "Is there any chance I could be seen a bit sooner? I have a high fever."
+      }
+     ]
+    },
+    {
+     "id": "hlt-l03",
+     "kind": "slip",
+     "band": 2,
+     "context": "Emi tells the doctor how she feels",
+     "options": [
+      {
+       "text": "I've had a fever since Sunday.",
+       "meaning": {
+        "en": "I've had … since = from Sunday until now.",
+        "ja": "I've had … since ＝ 日曜日から今まで。",
+        "ja_en": "I've had … since = from Sunday up to now."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I also have a bad cough.",
+       "meaning": {
+        "en": "a bad cough = a strong cough; 'bad' means serious here.",
+        "ja": "a bad cough ＝ ひどいせき。ここでの bad は「ひどい」。",
+        "ja_en": "a bad cough = a severe cough. bad means severe here."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "It hurt here when I cough.",
+       "meaning": {
+        "en": "hurts = 'it' takes -s in the present: 'it hurts'.",
+        "ja": "hurts ＝ 現在形の it には -s：it hurts。",
+        "ja_en": "hurts = present tense it takes -s: it hurts."
+       },
+       "verdict": "wrong",
+       "error": "agreement",
+       "note": {
+        "en": "In the present, \"it\" takes -s: \"It hurts here when I cough.\"",
+        "ja": "現在形の it には -s がつきます：It hurts here when I cough.",
+        "ja_en": "In the present, it takes -s: It hurts here when I cough.",
+        "ms": "Dalam kala kini, \"it\" menerima -s: \"It hurts here when I cough.\""
+       },
+       "fix": "It hurts here when I cough."
+      },
+      {
+       "text": "And I can't sleep well at night.",
+       "meaning": {
+        "en": "can't sleep well = sleep badly.",
+        "ja": "can't sleep well ＝ よく眠れない。",
+        "ja_en": "can't sleep well = can't sleep properly."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "\"Hurt\" is the same in the past, so \"It hurt\" sounds fine. For now, Japanese 痛い has no ending, but English needs \"It hurts\".",
+      "ja": "hurt は過去形も同じ形なので It hurt でも正しく聞こえます。今のことなら、日本語の「痛い」に語尾の変化はありませんが、英語は It hurts です。",
+      "ja_en": "hurt has the same past form, so It hurt sounds correct. For now, Japanese 'itai' has no ending change, but English is It hurts.",
+      "ms": "\"Hurt\" sama dalam kala lampau, jadi \"It hurt\" kedengaran betul. Untuk sekarang, 痛い dalam bahasa Jepun tiada akhiran, tetapi bahasa Inggeris memerlukan \"It hurts\"."
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Listen to Emi seeing the doctor. Notice the highlighted phrases, then check what you noticed.",
+    "ja": "Emi が医者に診てもらいます。色のついた表現に注目してから、気づいたことを確認しましょう。",
+    "ja_en": "Emi sees the doctor. Pay attention to the coloured expressions, then check what you noticed.",
+    "ms": "Dengar Emi berjumpa doktor. Perhatikan frasa yang ditonjolkan, kemudian semak apa yang anda perasan."
+   },
+   "teacher": {
+    "en": "Play the visit (P). Ask: how does Emi say how long she has been ill? What does she ask for at the end?",
+    "ja": "診察を再生（P）して「Emi はどのくらい具合が悪いかをどう言った？最後に何を頼んだ？」と聞きましょう。",
+    "ja_en": "Play the visit (P) and ask 'How did Emi say how long she's been unwell? What did she ask for at the end?'",
+    "ms": "Mainkan lawatan (P). Tanya: bagaimana Emi menyatakan berapa lama dia sakit? Apa yang dia minta di akhir?"
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "hlt-m1",
+     "title": {
+      "en": "At the doctor's",
+      "ja": "診察で",
+      "ja_en": "At the doctor's",
+      "ms": "Di klinik doktor"
+     },
+     "lines": [
+      {
+       "speaker": "Dr Kumar",
+       "text": "So, what seems to be the problem?"
+      },
+      {
+       "speaker": "Emi",
+       "text": "**I've had** a sore throat **since** Monday, and **I've got a temperature**."
+      },
+      {
+       "speaker": "Dr Kumar",
+       "text": "Any cough?"
+      },
+      {
+       "speaker": "Emi",
+       "text": "Yes, a dry cough. **It gets worse at night**, and **it hurts when I swallow**."
+      },
+      {
+       "speaker": "Dr Kumar",
+       "text": "Are you allergic to any medicine?"
+      },
+      {
+       "speaker": "Emi",
+       "text": "Yes, **I'm allergic to** penicillin."
+      },
+      {
+       "speaker": "Dr Kumar",
+       "text": "OK. I'll give you something else. **Take** one tablet three times a day **after meals**."
+      },
+      {
+       "speaker": "Emi",
+       "text": "Thank you. **Could I have an MC** for today and tomorrow?"
+      }
+     ],
+     "points": [
+      {
+       "en": "How long: \"I've had a sore throat since Monday.\" \"I've had it for three days.\"",
+       "ja": "期間：I've had a sore throat since Monday. I've had it for three days.",
+       "ja_en": "How long: I've had a sore throat since Monday. I've had it for three days.",
+       "ms": "Berapa lama: \"I've had a sore throat since Monday.\" \"I've had it for three days.\""
+      },
+      {
+       "en": "Symptoms: \"I've got a temperature.\" \"It gets worse at night.\" \"It hurts when I swallow.\"",
+       "ja": "症状：I've got a temperature. It gets worse at night. It hurts when I swallow.",
+       "ja_en": "Symptoms: I've got a temperature. It gets worse at night. It hurts when I swallow.",
+       "ms": "Simptom: \"I've got a temperature.\" \"It gets worse at night.\" \"It hurts when I swallow.\""
+      },
+      {
+       "en": "Allergies: \"I'm allergic to penicillin.\"",
+       "ja": "アレルギー：I'm allergic to penicillin.",
+       "ja_en": "Allergies: I'm allergic to penicillin.",
+       "ms": "Alahan: \"I'm allergic to penicillin.\""
+      },
+      {
+       "en": "You \"take\" medicine (not drink): \"Take one tablet three times a day after meals.\"",
+       "ja": "薬は take する（drink ではない）：Take one tablet three times a day after meals.",
+       "ja_en": "You take medicine (not drink): Take one tablet three times a day after meals.",
+       "ms": "Anda \"take\" ubat (bukan drink): \"Take one tablet three times a day after meals.\""
+      },
+      {
+       "en": "For work, ask for a medical certificate (an \"MC\" in Malaysia).",
+       "ja": "仕事のために診断書を頼む（マレーシアでは MC と言う）。",
+       "ja_en": "For work, ask for a medical certificate (called an MC in Malaysia).",
+       "ms": "Untuk kerja, minta sijil cuti sakit (\"MC\" di Malaysia)."
+      }
+     ]
+    },
+    {
+     "id": "hlt-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "Describing a stomach pain",
+     "prompt": "Which ones work?",
+     "options": [
+      {
+       "text": "I have a stomach ache.",
+       "meaning": {
+        "en": "stomach ache = a pain in your stomach.",
+        "ja": "stomach ache ＝ 腹痛。",
+        "ja_en": "stomach ache = a pain in the stomach."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I've had a sharp pain in my stomach since last night.",
+       "meaning": {
+        "en": "sharp pain = a sudden, strong pain, not a dull one.",
+        "ja": "sharp pain ＝ 鈍くない、鋭く強い痛み。",
+        "ja_en": "sharp pain = a sudden, strong pain, not a dull one."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "I have a pain in my stomach since last night.",
+       "meaning": {
+        "en": "I've had … since = the pain started then and goes on now.",
+        "ja": "I've had … since ＝ その時に始まり今も続く痛み。",
+        "ja_en": "I've had … since = started then and continues now."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "With \"since\", use the present perfect: \"I've had a pain since last night.\"",
+        "ja": "since と一緒には現在完了を使います：I've had a pain since last night.",
+        "ja_en": "With since, use the present perfect: I've had a pain since last night.",
+        "ms": "Dengan \"since\", gunakan present perfect: \"I've had a pain since last night.\""
+       },
+       "fix": "I've had a pain in my stomach since last night."
+      }
+     ]
+    },
+    {
+     "id": "hlt-l05",
+     "kind": "pair",
+     "band": 2,
+     "context": "At the pharmacy",
+     "options": [
+      {
+       "text": "How many times a day should I take these tablets?",
+       "meaning": {
+        "en": "take = the verb for swallowing medicine, of any kind.",
+        "ja": "take ＝ 薬を飲むときの動詞。種類を問わない。",
+        "ja_en": "take = the verb for taking medicine, of any kind."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "How many times a day should I drink these tablets?",
+       "meaning": {
+        "en": "take = the verb for tablets; you 'drink' only liquids.",
+        "ja": "take ＝ 錠剤に使う動詞。drink は液体だけ。",
+        "ja_en": "take = the verb for tablets. You drink only liquids."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "For 薬を飲む, English says \"take\": \"take these tablets\". You \"drink\" only liquids.",
+        "ja": "「薬を飲む」は英語では take です：take these tablets。drink は液体にだけ使います。",
+        "ja_en": "For 'drink medicine', English says take: take these tablets. drink is only for liquids.",
+        "ms": "Untuk 薬を飲む, bahasa Inggeris menyebut \"take\": \"take these tablets\". \"Drink\" hanya untuk cecair."
+       },
+       "fix": "How many times a day should I take these tablets?"
+      }
+     ]
+    },
+    {
+     "id": "hlt-l06",
+     "kind": "spot",
+     "band": 2,
+     "context": "Telling the doctor about a food allergy",
+     "options": [
+      {
+       "text": "I'm allergic for prawns.",
+       "meaning": {
+        "en": "allergic to = the fixed preposition is 'to'.",
+        "ja": "allergic to ＝ 前置詞は決まって to。",
+        "ja_en": "allergic to = the fixed preposition is to."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "\"Allergic\" always takes \"to\": \"I'm allergic to prawns.\"",
+        "ja": "allergic には必ず to を使います：I'm allergic to prawns.",
+        "ja_en": "allergic always takes to: I'm allergic to prawns.",
+        "ms": "\"Allergic\" sentiasa menggunakan \"to\": \"I'm allergic to prawns.\""
+       },
+       "fix": "I'm allergic to prawns."
+      },
+      {
+       "text": "I'm allergic to prawns.",
+       "meaning": {
+        "en": "prawns = the seafood called ebi; British for 'shrimp'.",
+        "ja": "prawns ＝ えび。イギリス英語の言い方。",
+        "ja_en": "prawns = ebi. The British English word for shrimp."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I have an allergy to shellfish, so I avoid prawns.",
+       "meaning": {
+        "en": "shellfish = sea animals with shells, such as prawns and crabs.",
+        "ja": "shellfish ＝ えびやかになど殻のある海の生き物。",
+        "ja_en": "shellfish = sea creatures with shells, like prawns and crabs."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "hlt-l07",
+     "kind": "slip",
+     "band": 3,
+     "context": "Emi calls the clinic",
+     "options": [
+      {
+       "text": "Hi, I'd like to book an appointment for tomorrow.",
+       "meaning": {
+        "en": "book an appointment = arrange a time to see the doctor.",
+        "ja": "book an appointment ＝ 診察の予約をとる。",
+        "ja_en": "book an appointment = arrange a time to see the doctor."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Is Dr Kumar available in the morning?",
+       "meaning": {
+        "en": "available = free to see you.",
+        "ja": "available ＝ 対応できる、空いている。",
+        "ja_en": "available = free to see you."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Also, I need to have a rentogen of my knee.",
+       "meaning": {
+        "en": "X-ray = a picture of the inside of your body; レントゲン is not English.",
+        "ja": "X-ray ＝ 体の中の写真。レントゲンは英語ではない。",
+        "ja_en": "X-ray = a picture of the inside of the body. rentogen is not English."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "レントゲン is the scientist's name. In English say \"an X-ray\": \"I need to have an X-ray.\"",
+        "ja": "レントゲンは科学者の名前です。英語では an X-ray と言います：I need to have an X-ray.",
+        "ja_en": "Rentogen is a scientist's name. In English say an X-ray: I need to have an X-ray.",
+        "ms": "レントゲン ialah nama saintis. Dalam bahasa Inggeris sebut \"an X-ray\": \"I need to have an X-ray.\""
+       },
+       "fix": "Also, I need to have an X-ray of my knee."
+      },
+      {
+       "text": "Can I use my company's insurance card?",
+       "meaning": {
+        "en": "insurance card = the card that shows your employer's insurer will pay.",
+        "ja": "insurance card ＝ 会社の保険が支払うことを示すカード。",
+        "ja_en": "insurance card = a card showing the company insurance will pay."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "レントゲン comes from Röntgen, the German scientist who discovered X-rays. English uses \"X-ray\" for the scan and the picture.",
+      "ja": "レントゲンは X 線を発見したドイツの科学者 Röntgen の名前から来ています。英語では検査も写真も X-ray と言います。",
+      "ja_en": "Rentogen comes from Röntgen, the German scientist who discovered X-rays. In English, both the test and the picture are X-ray.",
+      "ms": "レントゲン berasal daripada Röntgen, saintis Jerman yang menemui sinar-X. Bahasa Inggeris menggunakan \"X-ray\" untuk imbasan dan gambarnya."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Eighteen short items: the reception desk, the doctor, the pharmacy and insurance. Read every explanation, even when you are right.",
+    "ja": "短い問題が18問：受付、医者、薬局、保険。正解のときも、説明は全部読みましょう。",
+    "ja_en": "18 short questions: reception, the doctor, the pharmacy, insurance. Even when you're right, read all the explanations.",
+    "ms": "Lapan belas soalan ringkas: kaunter pendaftaran, doktor, farmasi dan insurans. Baca setiap penerangan, walaupun anda betul."
+   },
+   "teacher": {
+    "en": "Before the items, ask learners to point and say: \"It hurts here.\" \"I've had it since...\" Short, clear sentences help most when you are ill.",
+    "ja": "問題の前に、指さしながら It hurts here. I've had it since... と言ってもらいましょう。具合が悪いときは短くはっきりした文がいちばん役立ちます。",
+    "ja_en": "Before the questions, have learners point and say It hurts here. I've had it since... When you're ill, short clear sentences help most.",
+    "ms": "Sebelum soalan, minta pelajar menunjuk dan berkata: \"It hurts here.\" \"I've had it since...\" Ayat yang pendek dan jelas paling membantu ketika sakit."
+   },
+   "steps": [
+    {
+     "id": "hlt-l08",
+     "kind": "pair",
+     "band": 2,
+     "context": "The nurse asks how you are",
+     "options": [
+      {
+       "text": "I'm not feeling well.",
+       "meaning": {
+        "en": "not feeling well = ill, but not saying exactly how.",
+        "ja": "not feeling well ＝ 具合が悪い（詳しくは言っていない）。",
+        "ja_en": "not feeling well = unwell, without saying exactly how."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "My condition is bad.",
+       "meaning": {
+        "en": "not feeling well = 体調が悪い; 'my condition' sounds like a serious illness.",
+        "ja": "not feeling well ＝ 体調が悪い。my condition は重い持病に聞こえる。",
+        "ja_en": "not feeling well = taichou ga warui. my condition sounds like a serious illness."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "For 体調が悪い, say \"I'm not feeling well\". A \"condition\" is a long-term illness, so it sounds serious.",
+        "ja": "体調が悪いは I'm not feeling well と言います。condition は長く続く病気のことなので、深刻に聞こえます。",
+        "ja_en": "For 'my physical condition is bad', say I'm not feeling well. A condition is a long-term illness, so it sounds serious.",
+        "ms": "Untuk 体調が悪い, sebut \"I'm not feeling well\". \"Condition\" ialah penyakit jangka panjang, jadi ia kedengaran serius."
+       },
+       "fix": "I'm not feeling well.",
+       "review": "\"Condition\" is correct for a known illness (\"my heart condition\"), so a patient with one could say \"my condition is bad\"; as a translation of 体調が悪い it is the false friend."
+      }
+     ]
+    },
+    {
+     "id": "hlt-l09",
+     "kind": "choice",
+     "band": 3,
+     "context": "Saying how long you've been ill",
+     "prompt": "Which ones work?",
+     "options": [
+      {
+       "text": "I've been sick for three days.",
+       "meaning": {
+        "en": "for three days = the length of time, up to now.",
+        "ja": "for three days ＝ 今までの期間、3日間。",
+        "ja_en": "for three days = a length of time up to now, 3 days."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I've been feeling unwell since Friday, and it's not getting any better.",
+       "meaning": {
+        "en": "not getting any better = not improving at all.",
+        "ja": "not getting any better ＝ 少しも良くならない。",
+        "ja_en": "not getting any better = not improving at all."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "I've been sick since three days.",
+       "meaning": {
+        "en": "for three days = 'for' with a length of time; 'since' with a starting point.",
+        "ja": "for three days ＝ 期間には for。since は始まりの時点に。",
+        "ja_en": "for three days = for with a length of time. since with a start point."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Use \"for\" with a length of time and \"since\" with a start: \"for three days\", \"since Friday\".",
+        "ja": "期間には for、始まりには since を使います：for three days、since Friday。",
+        "ja_en": "Use for with a length of time, since with a start: for three days, since Friday.",
+        "ms": "Gunakan \"for\" dengan tempoh dan \"since\" dengan titik mula: \"for three days\", \"since Friday\"."
+       },
+       "fix": "I've been sick for three days."
+      }
+     ]
+    },
+    {
+     "id": "hlt-l10",
+     "kind": "pair",
+     "band": 2,
+     "context": "Telling the pharmacist about a side effect",
+     "options": [
+      {
+       "text": "This medicine makes me sleepy.",
+       "meaning": {
+        "en": "makes me sleepy = causes me to feel tired and want to sleep.",
+        "ja": "makes me sleepy ＝ 眠くさせる。",
+        "ja_en": "makes me sleepy = causes me to feel sleepy."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "This medicine make me sleepy.",
+       "meaning": {
+        "en": "makes = 'this medicine' is one thing, so add -s.",
+        "ja": "makes ＝ this medicine は1つなので -s をつける。",
+        "ja_en": "makes = this medicine is one thing, so add -s."
+       },
+       "verdict": "wrong",
+       "error": "agreement",
+       "note": {
+        "en": "\"This medicine\" is singular, so add -s: \"This medicine makes me sleepy.\"",
+        "ja": "this medicine は単数なので -s をつけます：This medicine makes me sleepy.",
+        "ja_en": "this medicine is singular, so add -s: This medicine makes me sleepy.",
+        "ms": "\"This medicine\" tunggal, jadi tambah -s: \"This medicine makes me sleepy.\""
+       },
+       "fix": "This medicine makes me sleepy."
+      }
+     ]
+    },
+    {
+     "id": "hlt-l11",
+     "kind": "spot",
+     "band": 3,
+     "context": "The doctor asks about your symptoms",
+     "options": [
+      {
+       "text": "I feel dizzy since this morning.",
+       "meaning": {
+        "en": "I've felt … since = started this morning and still true now.",
+        "ja": "I've felt … since ＝ 今朝始まり今も続いている。",
+        "ja_en": "I've felt … since = began this morning and still true now."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "With \"since\", use the present perfect: \"I've felt dizzy since this morning.\"",
+        "ja": "since と一緒には現在完了を使います：I've felt dizzy since this morning.",
+        "ja_en": "With since, use the present perfect: I've felt dizzy since this morning.",
+        "ms": "Dengan \"since\", gunakan present perfect: \"I've felt dizzy since this morning.\""
+       },
+       "fix": "I've felt dizzy since this morning."
+      },
+      {
+       "text": "I've felt dizzy since this morning.",
+       "meaning": {
+        "en": "dizzy = feeling that everything is spinning.",
+        "ja": "dizzy ＝ めまいがする。",
+        "ja_en": "dizzy = feeling like everything is spinning."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I've been feeling dizzy on and off since this morning.",
+       "meaning": {
+        "en": "on and off = sometimes, not all the time.",
+        "ja": "on and off ＝ ときどき、断続的に。",
+        "ja_en": "on and off = sometimes, not constantly."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "hlt-l12",
+     "kind": "pair",
+     "band": 3,
+     "context": "Asking the clinic about your insurance",
+     "options": [
+      {
+       "text": "Can I claim this on my insurance?",
+       "meaning": {
+        "en": "claim … on my insurance = ask the insurer to pay; 'claim' is right here.",
+        "ja": "claim … on my insurance ＝ 保険会社に支払いを求める。ここでは claim が正しい。",
+        "ja_en": "claim … on my insurance = ask the insurer to pay. Here claim is correct."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Can I claim this to my insurance?",
+       "meaning": {
+        "en": "claim … on = the preposition with insurance is 'on' (or 'claim from the insurer').",
+        "ja": "claim … on ＝ 保険には on（または claim from the insurer）。",
+        "ja_en": "claim … on = with insurance, the preposition is on (or claim from the insurer)."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "You claim \"on\" your insurance, or \"from\" the insurer: \"Can I claim this on my insurance?\"",
+        "ja": "保険には on、保険会社には from を使います：Can I claim this on my insurance?",
+        "ja_en": "You claim on your insurance, or from the insurer: Can I claim this on my insurance?",
+        "ms": "Anda membuat tuntutan \"on\" insurans, atau \"from\" syarikat insurans: \"Can I claim this on my insurance?\""
+       },
+       "fix": "Can I claim this on my insurance?"
+      }
+     ]
+    },
+    {
+     "id": "hlt-l13",
+     "kind": "slip",
+     "band": 2,
+     "context": "Emi messages her manager, Priya",
+     "options": [
+      {
+       "text": "Hi Priya, sorry, I'm not well today.",
+       "meaning": {
+        "en": "not well = ill; short and clear for a message.",
+        "ja": "not well ＝ 具合が悪い。メッセージ向きの短くはっきりした言い方。",
+        "ja_en": "not well = unwell. Short and clear for a message."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "The doctor gave me an MC for two days.",
+       "meaning": {
+        "en": "MC = medical certificate, the doctor's note for sick leave in Malaysia.",
+        "ja": "MC ＝ medical certificate。マレーシアの病欠用の診断書。",
+        "ja_en": "MC = medical certificate. Malaysia's doctor's note for sick leave."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'll send you a photo of MC later.",
+       "meaning": {
+        "en": "the MC = the one the doctor gave you, so 'the'.",
+        "ja": "the MC ＝ 医者がくれたその診断書なので the。",
+        "ja_en": "the MC = the one the doctor gave, so the."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "You mean the one the doctor gave you, so \"the MC\": \"a photo of the MC\".",
+        "ja": "医者がくれたその診断書のことなので the MC です：a photo of the MC。",
+        "ja_en": "You mean the one the doctor gave you, so the MC: a photo of the MC.",
+        "ms": "Anda maksudkan yang diberi oleh doktor, jadi \"the MC\": \"a photo of the MC\"."
+       },
+       "fix": "I'll send you a photo of the MC later."
+      },
+      {
+       "text": "I'll check my email in the afternoon.",
+       "meaning": {
+        "en": "in the afternoon = some time after twelve today.",
+        "ja": "in the afternoon ＝ 今日の午後に。",
+        "ja_en": "in the afternoon = sometime this afternoon."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese has no \"the\", so 診断書の写真 becomes \"a photo of MC\". A thing you both know about takes \"the\".",
+      "ja": "日本語には the がないので「診断書の写真」が a photo of MC になりがちです。お互いに分かっているものには the をつけます。",
+      "ja_en": "Japanese has no the, so 'photo of the medical certificate' becomes a photo of MC. Something you both know about takes the.",
+      "ms": "Bahasa Jepun tiada \"the\", jadi 診断書の写真 menjadi \"a photo of MC\". Benda yang kedua-dua pihak tahu menerima \"the\"."
+     }
+    },
+    {
+     "id": "hlt-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "Asking to see a skin specialist",
+     "prompt": "Which ones work?",
+     "options": [
+      {
+       "text": "Can I see a skin doctor this week?",
+       "meaning": {
+        "en": "this week = some time in the present week; no preposition.",
+        "ja": "this week ＝ 今週のうちに。前置詞なし。",
+        "ja_en": "this week = sometime this week. No preposition."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'd like to see a dermatologist. Do I need a referral letter from my GP?",
+       "meaning": {
+        "en": "referral letter = a note from your GP sending you to a specialist.",
+        "ja": "referral letter ＝ かかりつけ医から専門医への紹介状。",
+        "ja_en": "referral letter = a letter from your GP to a specialist."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Can I see a skin doctor in this week?",
+       "meaning": {
+        "en": "this week = 'this', 'next' and 'last' take no preposition.",
+        "ja": "this week ＝ this・next・last には前置詞をつけない。",
+        "ja_en": "this week = this, next and last take no preposition."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "No preposition before \"this\", \"next\" or \"last\": \"this week\", not \"in this week\".",
+        "ja": "this・next・last の前に前置詞はつけません：in this week ではなく this week。",
+        "ja_en": "No preposition before this, next or last: this week, not in this week.",
+        "ms": "Tiada kata sendi sebelum \"this\", \"next\" atau \"last\": \"this week\", bukan \"in this week\"."
+       },
+       "fix": "Can I see a skin doctor this week?"
+      }
+     ]
+    },
+    {
+     "id": "hlt-l15",
+     "kind": "pair",
+     "band": 2,
+     "context": "Asking the pharmacist when to take it",
+     "options": [
+      {
+       "text": "Should I take it before or after meals?",
+       "meaning": {
+        "en": "meals = breakfast, lunch and dinner; plural because it's every meal.",
+        "ja": "meals ＝ 朝食・昼食・夕食。毎食のことなので複数。",
+        "ja_en": "meals = breakfast, lunch and dinner. Plural because it's every meal."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Should I take it before or after meal?",
+       "meaning": {
+        "en": "meals = every meal, so plural; or 'a meal' for one.",
+        "ja": "meals ＝ 毎食なので複数。1回なら a meal。",
+        "ja_en": "meals = every meal, so plural. For one, a meal."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "\"Meal\" is countable: say \"after meals\" (every time) or \"after a meal\".",
+        "ja": "meal は可算名詞です：after meals（毎回）か after a meal と言いましょう。",
+        "ja_en": "meal is countable: say after meals (every time) or after a meal.",
+        "ms": "\"Meal\" boleh dikira: sebut \"after meals\" (setiap kali) atau \"after a meal\"."
+       },
+       "fix": "Should I take it before or after meals?"
+      }
+     ]
+    },
+    {
+     "id": "hlt-l16",
+     "kind": "spot",
+     "band": 3,
+     "context": "Telling the doctor about your nights",
+     "options": [
+      {
+       "text": "Because of the cough, can't sleep at night.",
+       "meaning": {
+        "en": "I can't sleep = English needs 'I' before the verb.",
+        "ja": "I can't sleep ＝ 英語では動詞の前に I が必要。",
+        "ja_en": "I can't sleep = English needs I before the verb."
+       },
+       "verdict": "wrong",
+       "error": "dropped_subject",
+       "note": {
+        "en": "Add the subject: \"Because of the cough, I can't sleep at night.\"",
+        "ja": "主語を入れましょう：Because of the cough, I can't sleep at night.",
+        "ja_en": "Put in the subject: Because of the cough, I can't sleep at night.",
+        "ms": "Tambah subjek: \"Because of the cough, I can't sleep at night.\""
+       },
+       "fix": "Because of the cough, I can't sleep at night."
+      },
+      {
+       "text": "Because of the cough, I can't sleep at night.",
+       "meaning": {
+        "en": "because of = caused by.",
+        "ja": "because of ＝ ～のせいで。",
+        "ja_en": "because of = caused by."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "The cough keeps me awake at night.",
+       "meaning": {
+        "en": "keeps me awake = stops me from sleeping.",
+        "ja": "keeps me awake ＝ 眠らせない。",
+        "ja_en": "keeps me awake = stops me from sleeping."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "hlt-l17",
+     "kind": "pair",
+     "band": 3,
+     "context": "The doctor suggests antibiotics, but you'd rather not",
+     "options": [
+      {
+       "text": "Do I really need antibiotics? I'd prefer not to take them unless it's necessary.",
+       "meaning": {
+        "en": "I'd prefer not to = a polite way to say you don't want to.",
+        "ja": "I'd prefer not to ＝ したくないことのていねいな言い方。",
+        "ja_en": "I'd prefer not to = a polite way to say you don't want to."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "I don't want antibiotics. Give me something else.",
+       "meaning": {
+        "en": "Give me = a bare order; good English, but too sharp with a doctor.",
+        "ja": "Give me ＝ むき出しの命令。英語は正しいが、医者にはきつすぎる。",
+        "ja_en": "Give me = a bare order. Correct English, but too sharp with a doctor."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but an order to the doctor. Ask a question and say what you'd prefer.",
+        "ja": "正しいですが、医者への命令です。質問して、希望を伝えましょう。",
+        "ja_en": "It's correct, but it's an order to the doctor. Ask a question and say what you'd prefer.",
+        "ms": "Betul, tetapi ia arahan kepada doktor. Tanya soalan dan sebut pilihan anda."
+       },
+       "fix": "Do I really need antibiotics? I'd prefer not to take them unless it's necessary."
+      }
+     ]
+    },
+    {
+     "id": "hlt-l18",
+     "kind": "slip",
+     "band": 3,
+     "context": "Emi tells a colleague about her son",
+     "options": [
+      {
+       "text": "My son fell off his bike on Sunday.",
+       "meaning": {
+        "en": "fell off = came down from the bike to the ground.",
+        "ja": "fell off ＝ 自転車から落ちた。",
+        "ja_en": "fell off = fell from the bike to the ground."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "He broke his arm.",
+       "meaning": {
+        "en": "broke his arm = the bone in his arm cracked.",
+        "ja": "broke his arm ＝ 腕を骨折した。",
+        "ja_en": "broke his arm = fractured the bone in his arm."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "He has to wear a gips for six weeks.",
+       "meaning": {
+        "en": "cast = the hard cover that holds a broken bone; ギプス is German.",
+        "ja": "cast ＝ 折れた骨を固定する硬いもの。ギプスはドイツ語。",
+        "ja_en": "cast = a hard cover that holds a broken bone. gipusu is German."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "For ギプス, English says \"a cast\" (British: \"a plaster cast\").",
+        "ja": "ギプスは英語で a cast と言います（イギリス英語では a plaster cast）。",
+        "ja_en": "For gipusu, English says a cast (British: a plaster cast).",
+        "ms": "Untuk ギプス, bahasa Inggeris menyebut \"a cast\" (British: \"a plaster cast\")."
+       },
+       "fix": "He has to wear a cast for six weeks."
+      },
+      {
+       "text": "He's fine, but he's a bit bored.",
+       "meaning": {
+        "en": "bored = tired of having nothing interesting to do.",
+        "ja": "bored ＝ 退屈している。",
+        "ja_en": "bored = tired because there's nothing interesting to do."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Many Japanese medical words come from German: ギプス (Gips), カルテ (Karte). English uses its own words: \"cast\", \"medical record\".",
+      "ja": "日本語の医療用語にはドイツ語から来たものが多くあります：ギプス（Gips）、カルテ（Karte）。英語では cast、medical record と言います。",
+      "ja_en": "Many Japanese medical words come from German: gipusu (Gips), karute (Karte). In English they are cast and medical record.",
+      "ms": "Banyak perkataan perubatan Jepun berasal daripada bahasa Jerman: ギプス (Gips), カルテ (Karte). Bahasa Inggeris menggunakan perkataannya sendiri: \"cast\", \"medical record\"."
+     }
+    },
+    {
+     "id": "hlt-l19",
+     "kind": "choice",
+     "band": 4,
+     "context": "Calling the insurer about a hospital bill",
+     "prompt": "Which ones work?",
+     "options": [
+      {
+       "text": "How do I make a claim for this bill?",
+       "meaning": {
+        "en": "make a claim = ask the insurer to pay.",
+        "ja": "make a claim ＝ 保険会社に支払いを請求する。",
+        "ja_en": "make a claim = ask the insurer for payment."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Could you tell me what documents I need to submit for the claim?",
+       "meaning": {
+        "en": "what documents I need = inside a question, keep the normal order.",
+        "ja": "what documents I need ＝ 疑問文の中では普通の語順。",
+        "ja_en": "what documents I need = inside a question, normal word order."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Before I go ahead with the treatment, could you confirm whether it's covered, and up to what amount?",
+       "meaning": {
+        "en": "covered = paid for by the insurance; 'up to' = the most it will pay.",
+        "ja": "covered ＝ 保険で支払われる。up to ＝ 上限額まで。",
+        "ja_en": "covered = paid by insurance. up to = up to the maximum."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Could you tell me which documents do I need to submit?",
+       "meaning": {
+        "en": "which documents I need = no 'do' and no question order inside a question.",
+        "ja": "which documents I need ＝ 疑問文の中では do も疑問の語順も使わない。",
+        "ja_en": "which documents I need = no do and no question order inside a question."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "After \"Could you tell me\", use normal order: \"which documents I need to submit\".",
+        "ja": "Could you tell me のあとは普通の語順にします：which documents I need to submit。",
+        "ja_en": "After Could you tell me, use normal word order: which documents I need to submit.",
+        "ms": "Selepas \"Could you tell me\", gunakan susunan biasa: \"which documents I need to submit\"."
+       },
+       "fix": "Could you tell me which documents I need to submit?"
+      }
+     ]
+    },
+    {
+     "id": "hlt-l20",
+     "kind": "pair",
+     "band": 2,
+     "context": "The nurse takes your temperature",
+     "options": [
+      {
+       "text": "I have a temperature of 38.5 degrees.",
+       "meaning": {
+        "en": "degrees = the unit for temperature; plural after 38.5.",
+        "ja": "degrees ＝ 温度の単位。38.5 のあとは複数。",
+        "ja_en": "degrees = the unit of temperature. Plural after 38.5."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I have a temperature of 38.5 degree.",
+       "meaning": {
+        "en": "degrees = any number except exactly one takes the plural.",
+        "ja": "degrees ＝ ちょうど1以外の数は複数になる。",
+        "ja_en": "degrees = any number except exactly one is plural."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "Numbers other than one take a plural: \"38.5 degrees\".",
+        "ja": "1以外の数のあとは複数形です：38.5 degrees。",
+        "ja_en": "After numbers other than one, use the plural: 38.5 degrees.",
+        "ms": "Nombor selain satu menerima jamak: \"38.5 degrees\"."
+       },
+       "fix": "I have a temperature of 38.5 degrees."
+      }
+     ]
+    },
+    {
+     "id": "hlt-l21",
+     "kind": "spot",
+     "band": 3,
+     "context": "The pharmacist asks if you take anything else",
+     "options": [
+      {
+       "text": "I take every morning a vitamin supplement.",
+       "meaning": {
+        "en": "every morning = time words usually go at the end in English.",
+        "ja": "every morning ＝ 英語ではふつう時を表す言葉は文末。",
+        "ja_en": "every morning = in English time words usually go at the end."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "Put the object right after the verb and the time at the end: \"I take a vitamin supplement every morning.\"",
+        "ja": "目的語は動詞のすぐあと、時は文末に置きます：I take a vitamin supplement every morning.",
+        "ja_en": "Put the object right after the verb and the time at the end: I take a vitamin supplement every morning.",
+        "ms": "Letakkan objek terus selepas kata kerja dan masa di akhir: \"I take a vitamin supplement every morning.\""
+       },
+       "fix": "I take a vitamin supplement every morning."
+      },
+      {
+       "text": "I take a vitamin supplement every morning.",
+       "meaning": {
+        "en": "supplement = a tablet that adds vitamins to your diet.",
+        "ja": "supplement ＝ ビタミンなどを補う錠剤、サプリメント。",
+        "ja_en": "supplement = a tablet adding vitamins to your diet."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Just a vitamin D supplement in the morning, nothing else.",
+       "meaning": {
+        "en": "nothing else = no other medicine.",
+        "ja": "nothing else ＝ ほかには何も飲んでいない。",
+        "ja_en": "nothing else = no other medicine."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "hlt-l22",
+     "kind": "pair",
+     "band": 3,
+     "context": "Telling HR you'll be away",
+     "options": [
+      {
+       "text": "I'm on medical leave until Wednesday.",
+       "meaning": {
+        "en": "on medical leave = away from work because you are ill.",
+        "ja": "on medical leave ＝ 病気で休暇中。",
+        "ja_en": "on medical leave = off work because of illness."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "I'm taking a medical leave until Wednesday.",
+       "meaning": {
+        "en": "leave = time off work; uncountable in British English, so no 'a'.",
+        "ja": "leave ＝ 休暇。イギリス英語では不可算なので a はつけない。",
+        "ja_en": "leave = time off. Uncountable in British English, so no a."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "In British English \"leave\" is uncountable: \"I'm on medical leave\" or \"I'm taking medical leave\".",
+        "ja": "イギリス英語では leave は不可算です：I'm on medical leave か I'm taking medical leave と言います。",
+        "ja_en": "In British English, leave is uncountable: I'm on medical leave or I'm taking medical leave.",
+        "ms": "Dalam bahasa Inggeris British, \"leave\" tidak boleh dikira: \"I'm on medical leave\" atau \"I'm taking medical leave\"."
+       },
+       "fix": "I'm taking medical leave until Wednesday.",
+       "review": "\"A leave\" is common in Malaysian, Indian and some American English (\"a leave of absence\"), so HR may not notice; British English treats \"leave\" as uncountable."
+      }
+     ]
+    },
+    {
+     "id": "hlt-l23",
+     "kind": "slip",
+     "band": 2,
+     "context": "Emi asks the pharmacist for cough medicine",
+     "options": [
+      {
+       "text": "Hi, I need something for a dry cough.",
+       "meaning": {
+        "en": "dry cough = a cough with no phlegm.",
+        "ja": "dry cough ＝ たんの出ないせき。",
+        "ja_en": "dry cough = a cough without phlegm."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "It's for me and my husband.",
+       "meaning": {
+        "en": "It's for = who will use it.",
+        "ja": "It's for ＝ だれが使うか。",
+        "ja_en": "It's for = who will use it."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "My husband have the same cough.",
+       "meaning": {
+        "en": "has = 'my husband' is he, so 'has', not 'have'.",
+        "ja": "has ＝ my husband は he なので have ではなく has。",
+        "ja_en": "has = my husband is he, so has, not have."
+       },
+       "verdict": "wrong",
+       "error": "agreement",
+       "note": {
+        "en": "\"My husband\" is \"he\", so the verb is \"has\": \"My husband has the same cough.\"",
+        "ja": "my husband は he なので動詞は has です：My husband has the same cough.",
+        "ja_en": "my husband is he, so the verb is has: My husband has the same cough.",
+        "ms": "\"My husband\" ialah \"he\", jadi kata kerjanya \"has\": \"My husband has the same cough.\""
+       },
+       "fix": "My husband has the same cough."
+      },
+      {
+       "text": "Is it safe to take with other medicine?",
+       "meaning": {
+        "en": "safe to take with = no problem taking both together.",
+        "ja": "safe to take with ＝ 一緒に飲んでも問題ない。",
+        "ja_en": "safe to take with = no problem taking them together."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Japanese 持っている never changes, so \"have\" is easy to use for everyone. He, she and it take \"has\".",
+      "ja": "日本語の「持っている」は形が変わらないので、だれにでも have を使いがちです。he・she・it には has を使います。",
+      "ja_en": "Japanese 'motte iru' never changes, so it's easy to use have for everyone. He, she and it take has.",
+      "ms": "持っている dalam bahasa Jepun tidak berubah, jadi \"have\" mudah digunakan untuk semua orang. He, she dan it menerima \"has\"."
+     }
+    },
+    {
+     "id": "hlt-l24",
+     "kind": "choice",
+     "band": 3,
+     "context": "The clinic calls to move your appointment",
+     "prompt": "Which replies work?",
+     "options": [
+      {
+       "text": "OK, no problem. What time is free?",
+       "meaning": {
+        "en": "What time is free? = asks for another available time.",
+        "ja": "What time is free? ＝ 空いている別の時間を聞く。",
+        "ja_en": "What time is free? = asks for another open time."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "That's fine. Could we make it later in the afternoon, after four?",
+       "meaning": {
+        "en": "make it later = change it to a later time.",
+        "ja": "make it later ＝ もっと遅い時間にする。",
+        "ja_en": "make it later = change to a later time."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "No, I can't. You should keep the time you gave me.",
+       "meaning": {
+        "en": "You should keep = tells the clinic what to do; good English, but sharp.",
+        "ja": "You should keep ＝ クリニックに指図する。英語は正しいが、きつい。",
+        "ja_en": "You should keep = tells the clinic what to do. Correct English, but sharp."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it tells the clinic off. Say what works for you: \"Could we make it after four?\"",
+        "ja": "正しいですが、クリニックを叱っています。自分の都合を伝えましょう：Could we make it after four?",
+        "ja_en": "It's correct, but it scolds the clinic. Say what works for you: Could we make it after four?",
+        "ms": "Betul, tetapi ia memarahi klinik. Sebut apa yang sesuai untuk anda: \"Could we make it after four?\""
+       },
+       "fix": "I'm afraid I can't make that time. Could we make it after four?"
+      }
+     ]
+    },
+    {
+     "id": "hlt-l25",
+     "kind": "pair",
+     "band": 4,
+     "context": "The doctor explains your blood test results",
+     "options": [
+      {
+       "text": "Sorry, could you put that in simpler terms? I'd like to be sure I understand what it means.",
+       "meaning": {
+        "en": "put that in simpler terms = explain it with easier words.",
+        "ja": "put that in simpler terms ＝ もっと簡単な言葉で説明する。",
+        "ja_en": "put that in simpler terms = explain using easier words."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "I don't understand. Speak simple English.",
+       "meaning": {
+        "en": "Speak simple English = a bare order; good English, but it sounds like a criticism.",
+        "ja": "Speak simple English ＝ むき出しの命令。英語は正しいが、批判に聞こえる。",
+        "ja_en": "Speak simple English = a bare order. Correct English, but sounds like criticism."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it sounds like you blame the doctor. Ask: \"Could you put that in simpler terms?\"",
+        "ja": "正しいですが、医者を責めているように聞こえます。こう頼みましょう：Could you put that in simpler terms?",
+        "ja_en": "It's correct, but it sounds like you're blaming the doctor. Ask: Could you put that in simpler terms?",
+        "ms": "Betul, tetapi kedengaran seperti menyalahkan doktor. Minta: \"Could you put that in simpler terms?\""
+       },
+       "fix": "Sorry, could you put that in simpler terms? I'd like to be sure I understand."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now speak for longer: a visit to the doctor and a call to your insurer. Use the questions as a guide.",
+    "ja": "今度は長めに話します。医者の診察と、保険会社への電話です。質問を手がかりにしましょう。",
+    "ja_en": "Now speak longer. A doctor's visit and a call to the insurance company. Use the questions as clues.",
+    "ms": "Sekarang bercakap lebih lama: lawatan ke doktor dan panggilan kepada syarikat insurans. Gunakan soalan sebagai panduan."
+   },
+   "teacher": {
+    "en": "Pairs: the doctor asks \"How long?\" and \"Any allergies?\" every time. The patient must answer with \"since\" or \"for\".",
+    "ja": "ペアで、医者役は毎回「How long?」と「Any allergies?」と聞きます。患者役は since か for を使って答えます。",
+    "ja_en": "In pairs, the doctor role always asks 'How long?' and 'Any allergies?' The patient must answer using since or for.",
+    "ms": "Berpasangan: doktor sentiasa bertanya \"How long?\" dan \"Any allergies?\". Pesakit mesti menjawab dengan \"since\" atau \"for\"."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "hlt-f1",
+     "band": 3,
+     "task": {
+      "en": "See the doctor: you have a headache, a sore throat and a fever. Describe them, say how long, mention an allergy and ask for an MC.",
+      "ja": "医者に診てもらいます。頭痛、のどの痛み、熱があります。症状と期間を言い、アレルギーを伝え、MC を頼みましょう。",
+      "ja_en": "See the doctor. You have a headache, a sore throat and a fever. Describe them, say how long, mention an allergy, and ask for an MC.",
+      "ms": "Berjumpa doktor: anda sakit kepala, sakit tekak dan demam. Terangkan, sebut berapa lama, nyatakan alahan dan minta MC."
+     },
+     "questions": [
+      "How will you describe each symptom?",
+      "How will you say how long you've had them?",
+      "What will you say about allergies and work?"
+     ],
+     "phrases": [
+      "I've had... since...",
+      "It hurts when I...",
+      "It gets worse...",
+      "I'm allergic to...",
+      "Could I have an MC for...?"
+     ],
+     "models": {
+      "2": "I have a headache and a sore throat. I've had a fever since Tuesday. It hurts when I swallow. I'm allergic to penicillin. Can I have an MC for today?",
+      "3": "I've had a headache and a sore throat since Tuesday, and last night I had a temperature of 38 degrees. It hurts when I swallow, and the headache gets worse in the evening. I'm allergic to penicillin. Could I have an MC for today and tomorrow, please?",
+      "4": "It started on Tuesday with a sore throat, and since yesterday I've had a pounding headache and a temperature, 38.5 at its highest. Swallowing is painful, and the headache gets noticeably worse in the evening. I should mention I'm allergic to penicillin. I'd rather not take anything too strong unless it's necessary. And could I have an MC for two days? I've got a big meeting on Friday, so I'd like to be back by then if possible."
+     }
+    },
+    {
+     "id": "hlt-f2",
+     "kind": "spot",
+     "band": 3,
+     "context": "Telling the doctor about your stomach",
+     "options": [
+      {
+       "text": "Everything I eat make my stomach hurt.",
+       "meaning": {
+        "en": "makes = 'everything' is singular, so the verb takes -s.",
+        "ja": "makes ＝ everything は単数なので動詞に -s。",
+        "ja_en": "makes = everything is singular, so the verb takes -s."
+       },
+       "verdict": "wrong",
+       "error": "agreement",
+       "note": {
+        "en": "\"Everything\" is singular: \"Everything I eat makes my stomach hurt.\"",
+        "ja": "everything は単数です：Everything I eat makes my stomach hurt.",
+        "ja_en": "everything is singular: Everything I eat makes my stomach hurt.",
+        "ms": "\"Everything\" tunggal: \"Everything I eat makes my stomach hurt.\""
+       },
+       "fix": "Everything I eat makes my stomach hurt."
+      },
+      {
+       "text": "Everything I eat makes my stomach hurt.",
+       "meaning": {
+        "en": "makes my stomach hurt = causes pain in my stomach.",
+        "ja": "makes my stomach hurt ＝ おなかを痛くさせる。",
+        "ja_en": "makes my stomach hurt = causes stomach pain."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Whatever I eat, my stomach starts hurting soon afterwards.",
+       "meaning": {
+        "en": "whatever = it doesn't matter what; 'soon afterwards' = a short time later.",
+        "ja": "whatever ＝ 何を～しても。soon afterwards ＝ そのすぐあと。",
+        "ja_en": "whatever = no matter what. soon afterwards = a short time after."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "hlt-f3",
+     "band": 4,
+     "task": {
+      "en": "Call your insurer: a hospital stay cost RM4,800 and you're not sure what is covered. Find out what is covered, how to claim and by when.",
+      "ja": "保険会社に電話します。入院費が RM4,800 かかり、どこまで保険がきくか分かりません。補償範囲、請求の方法、期限を確認しましょう。",
+      "ja_en": "Phone your insurance company. A hospital stay cost RM4,800 and you don't know what's covered. Find out what's covered, how to claim, and the deadline.",
+      "ms": "Telefon syarikat insurans anda: penginapan di hospital berharga RM4,800 dan anda tidak pasti apa yang dilindungi. Ketahui apa yang dilindungi, cara membuat tuntutan dan tarikh akhir."
+     },
+     "questions": [
+      "How will you explain what happened and what you paid?",
+      "What will you ask about what is covered?",
+      "How will you check the steps and the deadline?"
+     ],
+     "phrases": [
+      "I'm calling about a claim for...",
+      "Could you tell me whether... is covered?",
+      "Up to what amount...?",
+      "What documents do I need to...?",
+      "Just to check, I need to... by..."
+     ],
+     "models": {
+      "2": "Hello, I'm calling about a hospital bill. I stayed two nights and paid RM4,800. Is it covered? What documents do I need? When is the deadline?",
+      "3": "Hi, I'm calling about a claim for a hospital stay. I was in for two nights last week, and the bill was RM4,800. Could you tell me whether the room and the tests are covered? And what documents do I need to send? Just to check, I need to submit everything within thirty days?",
+      "4": "Good morning. I'd like some advice on a claim. I was admitted for two nights last week with dengue, and the final bill came to RM4,800, which I paid by card. Could you tell me whether the whole amount is covered, or only the room up to a certain limit? Also, which documents do you need: the itemised bill, the discharge summary, anything from my employer? And just so I'm clear on the timing, what's the deadline for submitting it?"
+     }
+    },
+    {
+     "id": "hlt-f4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Looking for the pharmacy in a mall",
+     "options": [
+      {
+       "text": "Excuse me, where is pharmacy?",
+       "meaning": {
+        "en": "the pharmacy = the one in this mall, so 'the'.",
+        "ja": "the pharmacy ＝ このモールの薬局なので the。",
+        "ja_en": "the pharmacy = the one in this mall, so the."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "The one in this building needs \"the\": \"Where's the pharmacy?\"",
+        "ja": "この建物の中の薬局には the をつけます：Where's the pharmacy?",
+        "ja_en": "The one in this building takes the: Where's the pharmacy?",
+        "ms": "Farmasi dalam bangunan ini memerlukan \"the\": \"Where's the pharmacy?\""
+       },
+       "fix": "Excuse me, where's the pharmacy?"
+      },
+      {
+       "text": "Excuse me, where's the pharmacy?",
+       "meaning": {
+        "en": "pharmacy = a shop that sells medicine.",
+        "ja": "pharmacy ＝ 薬局。",
+        "ja_en": "pharmacy = a shop selling medicine."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Excuse me, is there a pharmacy in this mall?",
+       "meaning": {
+        "en": "is there a … ? = asks if one exists here.",
+        "ja": "is there a … ? ＝ ここにあるかどうかを聞く。",
+        "ja_en": "is there a … ? = asks whether one exists here."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "Look back at today's rules, then do the five-item exit check.",
+    "ja": "今日のルールをふり返ってから、5問の確認テストをしましょう。",
+    "ja_en": "Look back at today's rules, then do the five-question check test.",
+    "ms": "Lihat semula peraturan hari ini, kemudian buat semakan keluar lima soalan."
+   },
+   "teacher": {
+    "en": "Go back to the answers from the warm-up. Ask each learner for one sentence that solves their problem: a symptom, how long, or the medicine.",
+    "ja": "ウォームアップの答えに戻り、それぞれに自分の問題を解決する1文を言ってもらいましょう：症状、期間、薬のどれか。",
+    "ja_en": "Go back to the warm-up answers and have each person say one sentence that solves their problem: symptoms, how long, or medicine.",
+    "ms": "Kembali kepada jawapan daripada sesi memanaskan badan. Minta setiap pelajar satu ayat yang menyelesaikan masalah mereka: simptom, berapa lama, atau ubat."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "hlt-m2",
+     "title": {
+      "en": "Today's five rules",
+      "ja": "今日の5つのルール",
+      "ja_en": "Today's five rules",
+      "ms": "Lima peraturan hari ini"
+     },
+     "points": [
+      {
+       "en": "How long: \"I've had it since Monday\", \"for three days\" (not \"since three days\").",
+       "ja": "期間：I've had it since Monday、for three days（since three days ではない）。",
+       "ja_en": "How long: I've had it since Monday, for three days (not since three days).",
+       "ms": "Berapa lama: \"I've had it since Monday\", \"for three days\" (bukan \"since three days\")."
+      },
+      {
+       "en": "He, she and it take -s: \"It hurts.\" \"He has a cough.\" \"This medicine makes me sleepy.\"",
+       "ja": "he・she・it には -s：It hurts. He has a cough. This medicine makes me sleepy.",
+       "ja_en": "He, she and it take -s: It hurts. He has a cough. This medicine makes me sleepy.",
+       "ms": "He, she dan it menerima -s: \"It hurts.\" \"He has a cough.\" \"This medicine makes me sleepy.\""
+      },
+      {
+       "en": "Medicine is \"taken\", not drunk; \"allergic to\"; \"claim on your insurance\".",
+       "ja": "薬は take（drink ではない）。allergic to。claim on your insurance。",
+       "ja_en": "Medicine is taken, not drunk. allergic to. claim on your insurance.",
+       "ms": "Untuk ubat, sebut \"take\", bukan \"drink\"; \"allergic to\"; \"claim on your insurance\"."
+      },
+      {
+       "en": "Clinic words: X-ray (not rentogen), cast (not gips), \"I'm not feeling well\" (not \"my condition is bad\").",
+       "ja": "クリニックの言葉：X-ray（レントゲンではない）、cast（ギプスではない）、I'm not feeling well（my condition is bad ではない）。",
+       "ja_en": "Clinic words: X-ray (not rentogen), cast (not gipusu), I'm not feeling well (not my condition is bad).",
+       "ms": "Perkataan klinik: X-ray (bukan rentogen), cast (bukan gips), \"I'm not feeling well\" (bukan \"my condition is bad\")."
+      },
+      {
+       "en": "Ask, don't order: \"Is there any chance I could be seen sooner?\" \"Could you put that in simpler terms?\"",
+       "ja": "命令せずに頼む：Is there any chance I could be seen sooner? Could you put that in simpler terms?",
+       "ja_en": "Ask, don't order: Is there any chance I could be seen sooner? Could you put that in simpler terms?",
+       "ms": "Minta, jangan arah: \"Is there any chance I could be seen sooner?\" \"Could you put that in simpler terms?\""
+      }
+     ]
+    },
+    {
+     "id": "hlt-e1",
+     "kind": "pair",
+     "band": 2,
+     "context": "Describing a sore throat",
+     "options": [
+      {
+       "text": "It hurts when I swallow.",
+       "meaning": {
+        "en": "swallow = make food or drink go down your throat.",
+        "ja": "swallow ＝ 飲み込む。",
+        "ja_en": "swallow = make food or drink go down the throat."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "It hurt when I swallow.",
+       "meaning": {
+        "en": "hurts = for now, 'it' takes -s.",
+        "ja": "hurts ＝ 今のことなら it に -s。",
+        "ja_en": "hurts = for the present, it takes -s."
+       },
+       "verdict": "wrong",
+       "error": "agreement",
+       "note": {
+        "en": "For now, \"it\" takes -s: \"It hurts when I swallow.\"",
+        "ja": "今のことなら it に -s がつきます：It hurts when I swallow.",
+        "ja_en": "For the present, it takes -s: It hurts when I swallow.",
+        "ms": "Untuk sekarang, \"it\" menerima -s: \"It hurts when I swallow.\""
+       },
+       "fix": "It hurts when I swallow."
+      }
+     ]
+    },
+    {
+     "id": "hlt-e2",
+     "kind": "pair",
+     "band": 2,
+     "context": "Repeating the pharmacist's instructions",
+     "options": [
+      {
+       "text": "So I take two tablets after dinner?",
+       "meaning": {
+        "en": "take = the verb for medicine.",
+        "ja": "take ＝ 薬に使う動詞。",
+        "ja_en": "take = the verb used for medicine."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "So I drink two tablets after dinner?",
+       "meaning": {
+        "en": "take = for tablets; 'drink' is only for liquids.",
+        "ja": "take ＝ 錠剤には take。drink は液体だけ。",
+        "ja_en": "take = for tablets. drink is only for liquids."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "For 薬を飲む, say \"take\": \"I take two tablets.\"",
+        "ja": "「薬を飲む」は take と言います：I take two tablets.",
+        "ja_en": "For 'drink medicine', say take: I take two tablets.",
+        "ms": "Untuk 薬を飲む, sebut \"take\": \"I take two tablets.\""
+       },
+       "fix": "So I take two tablets after dinner?"
+      }
+     ]
+    },
+    {
+     "id": "hlt-e3",
+     "kind": "choice",
+     "band": 3,
+     "context": "Telling the doctor about a headache",
+     "prompt": "Which ones work?",
+     "options": [
+      {
+       "text": "I've had a headache since this morning.",
+       "meaning": {
+        "en": "headache = a pain in your head.",
+        "ja": "headache ＝ 頭痛。",
+        "ja_en": "headache = a pain in the head."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I've had a bad headache since this morning, and painkillers aren't helping.",
+       "meaning": {
+        "en": "painkillers = medicine that stops pain.",
+        "ja": "painkillers ＝ 痛み止め。",
+        "ja_en": "painkillers = medicine that stops pain."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "I have a headache since this morning.",
+       "meaning": {
+        "en": "I've had … since = from this morning until now.",
+        "ja": "I've had … since ＝ 今朝から今まで。",
+        "ja_en": "I've had … since = from this morning up to now."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "With \"since\", use the present perfect: \"I've had a headache since this morning.\"",
+        "ja": "since と一緒には現在完了を使います：I've had a headache since this morning.",
+        "ja_en": "With since, use the present perfect: I've had a headache since this morning.",
+        "ms": "Dengan \"since\", gunakan present perfect: \"I've had a headache since this morning.\""
+       },
+       "fix": "I've had a headache since this morning."
+      }
+     ]
+    },
+    {
+     "id": "hlt-e4",
+     "kind": "spot",
+     "band": 3,
+     "context": "The medicine isn't working",
+     "options": [
+      {
+       "text": "Give me something stronger. This medicine is useless.",
+       "meaning": {
+        "en": "useless = no good at all; good English, but rude to a pharmacist.",
+        "ja": "useless ＝ まったく役に立たない。英語は正しいが、薬剤師に失礼。",
+        "ja_en": "useless = no good at all. Correct English, but rude to a pharmacist."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but an order and a criticism. Describe the effect, then ask.",
+        "ja": "正しいですが、命令と批判です。効き目を説明してから頼みましょう。",
+        "ja_en": "It's correct, but it's an order and a criticism. Describe the effect, then ask.",
+        "ms": "Betul, tetapi ia arahan dan kritikan. Terangkan kesannya, kemudian minta."
+       },
+       "fix": "This medicine doesn't seem to be helping. Is there anything stronger I could try?"
+      },
+      {
+       "text": "This medicine isn't helping. Is there something stronger?",
+       "meaning": {
+        "en": "isn't helping = doesn't make me better.",
+        "ja": "isn't helping ＝ 効いていない。",
+        "ja_en": "isn't helping = isn't making me better."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "This medicine doesn't seem to be helping. Is there anything stronger I could try?",
+       "meaning": {
+        "en": "doesn't seem to = softens it: it looks that way to me.",
+        "ja": "doesn't seem to ＝ 「～ないようだ」とやわらげる。",
+        "ja_en": "doesn't seem to = softens it: it appears that way."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "hlt-e5",
+     "kind": "slip",
+     "band": 2,
+     "context": "Emi arrives at a new clinic",
+     "options": [
+      {
+       "text": "Good morning, I have an appointment at ten.",
+       "meaning": {
+        "en": "have an appointment = a time is booked for you.",
+        "ja": "have an appointment ＝ 予約がある。",
+        "ja_en": "have an appointment = a time is booked."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "My name is Emi Sato.",
+       "meaning": {
+        "en": "My name is = how you give your name at a desk.",
+        "ja": "My name is ＝ 受付で名前を言う言い方。",
+        "ja_en": "My name is = how you give your name at a desk."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Is my first time here.",
+       "meaning": {
+        "en": "It's my first time = English needs 'it' as the subject.",
+        "ja": "It's my first time ＝ 英語では主語の it が必要。",
+        "ja_en": "It's my first time = English needs it as the subject."
+       },
+       "verdict": "wrong",
+       "error": "dropped_subject",
+       "note": {
+        "en": "Add \"it\": \"It's my first time here.\"",
+        "ja": "it を入れましょう：It's my first time here.",
+        "ja_en": "Put in it: It's my first time here.",
+        "ms": "Tambah \"it\": \"It's my first time here.\""
+       },
+       "fix": "It's my first time here."
+      },
+      {
+       "text": "Here's my insurance card.",
+       "meaning": {
+        "en": "Here's = handing something to someone.",
+        "ja": "Here's ＝ 物を渡すときの言い方。",
+        "ja_en": "Here's = said when handing something over."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese 初めてです needs no subject. English needs \"it\": \"It's my first time.\"",
+      "ja": "日本語の「初めてです」に主語はいりませんが、英語では it が必要です：It's my first time.",
+      "ja_en": "Japanese 'hajimete desu' needs no subject, but English needs it: It's my first time.",
+      "ms": "Bahasa Jepun 初めてです tidak memerlukan subjek. Bahasa Inggeris memerlukan \"it\": \"It's my first time.\""
+     }
+    }
+   ]
+  }
+ ]
+}

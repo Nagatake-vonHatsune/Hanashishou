@@ -289,9 +289,12 @@ A lesson is a 25 to 30 minute plan built on a Focus pack (Sam's brief of 28 Nove
 phone or PC, or teacher-led in class view with the clicker. One JSON file per lesson; the file name is its `id`
 (`tenses-lesson`, ...). `pack` names the pack it deepens; the pack's screen then offers "Start the lesson". The build
 runs `npm run check:lessons`'s rules and fails on any error; run that command on its own for the counts per lesson.
-A lesson with `"group": "business"` (and no `pack`) is listed on Focus home under a "Business" heading, after the
-Focus lessons; `order` sets the order within the list. The four Business lessons (`biz-meetings`, `biz-calls`,
-`biz-numbers`, `biz-negotiating`; Sam's brief of 28 November 2026) are set in a Japanese company's office in Malaysia.
+A lesson with `"group": "business"` or `"group": "daily"` (and no `pack`) is listed on Focus home under a "Business"
+or "Daily life" heading, in that order, after the Focus lessons; `order` sets the order within the list. The four
+Business lessons (`biz-meetings`, `biz-calls`, `biz-numbers`, `biz-negotiating`; Sam's brief of 28 November 2026) are
+set in a Japanese company's office in Malaysia. The four Daily life lessons (`daily-home`, `daily-services`,
+`daily-health`, `daily-social`; Sam's brief of 28 November 2026) follow a Japanese professional living in Klang Valley:
+the condo, services and complaints, health, and socialising with colleagues.
 
 **Five parts, in this order, with these minutes:** `warmup` 3, `input` 5, `controlled` 8 to 10, `freer` 8 to 10,
 `wrapup` 3. Each part has an `intro` (what to do), an optional `teacher` tip (shown in class view only) and `steps`.
@@ -312,8 +315,9 @@ or an item in one of four formats:
 
 - `{ "text", "verdict": "correct", "band": 2|3|4 }`: right (the level ladder: ≈ B1, B2, C1; optional `why`). Green.
 - `{ "text", "verdict": "wrong", "error", "note" }`: not good English. `error` is one of `article`, `plural` (plurals
-  and countable nouns), `tense` (tense and aspect), `preposition`, `word_order`, `dropped_subject`, `false_friend`
-  (wasei-eigo and false friends). Red.
+  and countable nouns), `tense` (tense and aspect), `preposition`, `word_order`, `dropped_subject`, `agreement`
+  (subject–verb agreement: "costs is", "the toilet don't", "it hurt"; added 28 Nov 2026), `false_friend` (wasei-eigo
+  and false friends). Red.
 - `{ "text", "verdict": "blunt", "note", "fix" }`: good English, but wrong for the situation (too direct for this person).
   No error type; `fix` is the softer version and is required. Amber, and it scores as not right for the item. (This
   replaces the old `too_direct` error type, which the checker now rejects.)

@@ -1,0 +1,1744 @@
+{
+ "id": "daily-social",
+ "group": "daily",
+ "icon": "☕",
+ "order": 11,
+ "title": {
+  "en": "Socialising",
+  "ja": "人づきあい",
+  "ja_en": "Social interaction",
+  "ms": "Bersosial"
+ },
+ "summary": {
+  "en": "Small talk with colleagues, invitations, saying yes and saying no kindly, and keeping a conversation going, in Klang Valley.",
+  "ja": "同僚との雑談、誘い、受けることとやさしく断ること、会話を続けること。クランバレーでの場面です。",
+  "ja_en": "Small talk with colleagues, invitations, accepting and declining kindly, and keeping a conversation going. Scenes in the Klang Valley.",
+  "ms": "Perbualan ringan dengan rakan sekerja, jemputan, menerima dan menolak dengan baik, dan meneruskan perbualan, di Lembah Klang."
+ },
+ "goal": {
+  "en": "Keep a friendly chat going with questions and details, accept warmly, decline without sounding cold, and avoid katakana traps.",
+  "ja": "質問と詳しい話で気さくな会話を続け、温かく誘いを受け、冷たく聞こえずに断り、カタカナ語の落とし穴を避けられる。",
+  "ja_en": "You can keep a friendly conversation going with questions and details, accept warmly, decline without sounding cold, and avoid katakana traps.",
+  "ms": "Teruskan perbualan mesra dengan soalan dan butiran, terima dengan mesra, tolak tanpa kedengaran dingin, dan elakkan perangkap katakana."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Talk about small talk with colleagues. Then two quick pairs and a chat in the office pantry with one slip.",
+    "ja": "同僚との雑談について話しましょう。そのあと短い2択2問と、ミスが1つある給湯室での会話です。",
+    "ja_en": "Let's talk about small talk with colleagues. After that, two short two-choice questions and a chat in the office pantry with one mistake.",
+    "ms": "Bercakap tentang perbualan ringan dengan rakan sekerja. Kemudian dua pasangan pantas dan satu perbualan di pantri pejabat yang ada satu kesilapan."
+   },
+   "teacher": {
+    "en": "Ask: what do Malaysian colleagues talk about at lunch? What topics would you avoid? List three safe topics on the board.",
+    "ja": "「マレーシアの同僚は昼食時に何を話す？避ける話題は？」と聞きましょう。安全な話題を3つ板書します。",
+    "ja_en": "Ask 'What do Malaysian colleagues talk about at lunch? Which topics would you avoid?' Write three safe topics on the board.",
+    "ms": "Tanya: apa yang rakan sekerja Malaysia bualkan semasa makan tengah hari? Topik apa yang anda elakkan? Senaraikan tiga topik selamat di papan."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "soc-w1",
+     "band": 2,
+     "task": {
+      "en": "Small talk at work. Answer the three questions with examples.",
+      "ja": "職場での雑談。3つの質問に例を挙げて答えましょう。",
+      "ja_en": "Small talk at work. Let's answer the three questions with examples.",
+      "ms": "Perbualan ringan di tempat kerja. Jawab tiga soalan dengan contoh."
+     },
+     "questions": [
+      "What do you usually talk about with colleagues?",
+      "Is small talk easier in Japanese or in English? Why?",
+      "What do you do after work or at the weekend?"
+     ],
+     "phrases": [
+      "We usually talk about...",
+      "It's easier in... because...",
+      "After work, I sometimes...",
+      "At the weekend, I like to..."
+     ],
+     "models": {
+      "2": "We usually talk about food and the weekend. It's easier in Japanese, because I know what to say. At the weekend, I like to play golf.",
+      "3": "We usually talk about food, the traffic and our weekends. Small talk is easier in Japanese, because I know what topics are safe. After work I sometimes go for dinner with colleagues, and at the weekend I like to play golf or take the kids to the park.",
+      "4": "Mostly food, honestly, and what everyone did at the weekend; the traffic on the Federal Highway comes up a lot too. I'd say small talk is harder in English, not because of the grammar, but because I'm never sure how personal to get. At weekends I try to get out of the city, so I've been exploring places like Kuala Selangor and Fraser's Hill."
+     }
+    },
+    {
+     "id": "soc-l01",
+     "kind": "pair",
+     "band": 2,
+     "context": "Telling a colleague about a party",
+     "options": [
+      {
+       "text": "Everyone was really excited at the party.",
+       "meaning": {
+        "en": "excited = happy and full of energy.",
+        "ja": "excited ＝ 楽しくて盛り上がっている。",
+        "ja_en": "excited = happy and full of energy."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Everyone's tension was really high at the party.",
+       "meaning": {
+        "en": "excited = テンションが高い; 'tension' in English means stress or worry.",
+        "ja": "excited ＝ テンションが高い。英語の tension は緊張やストレス。",
+        "ja_en": "excited = tenshon ga takai. English tension means stress or worry."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "In English \"tension\" means stress. For テンションが高い, say \"excited\" or \"in high spirits\".",
+        "ja": "英語の tension は緊張やストレスのことです。テンションが高いは excited や in high spirits と言いましょう。",
+        "ja_en": "In English, tension means stress. For 'high tension', say excited or in high spirits.",
+        "ms": "Dalam bahasa Inggeris, \"tension\" bermaksud tekanan. Untuk テンションが高い, sebut \"excited\" atau \"in high spirits\"."
+       },
+       "fix": "Everyone was really excited at the party."
+      }
+     ]
+    },
+    {
+     "id": "soc-l02",
+     "kind": "pair",
+     "band": 2,
+     "context": "Priya invites you to dinner on Friday, but you can't go",
+     "options": [
+      {
+       "text": "Oh, thanks for asking! I'm afraid I can't make it this Friday. Maybe next time?",
+       "meaning": {
+        "en": "can't make it = can't come; thanks first, then 'next time' keeps it warm.",
+        "ja": "can't make it ＝ 行けない。先にお礼、next time で温かく保つ。",
+        "ja_en": "can't make it = can't come. Thanks first, and next time keeps it warm."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "No, I can't go.",
+       "meaning": {
+        "en": "No, I can't go = a flat no; good English, but cold to a friendly invitation.",
+        "ja": "No, I can't go ＝ そっけない断り。英語は正しいが、親しい誘いには冷たい。",
+        "ja_en": "No, I can't go = a flat no. Correct English, but cold for a friendly invitation."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it sounds cold. Thank them, say sorry and suggest another time.",
+        "ja": "正しいですが冷たく聞こえます。お礼を言い、謝って、別の機会を提案しましょう。",
+        "ja_en": "It's correct but sounds cold. Thank them, apologise, and suggest another time.",
+        "ms": "Betul, tetapi kedengaran dingin. Ucap terima kasih, minta maaf dan cadangkan masa lain."
+       },
+       "fix": "Thanks for asking! I'm afraid I can't make it this Friday. Maybe next time?"
+      }
+     ]
+    },
+    {
+     "id": "soc-l03",
+     "kind": "slip",
+     "band": 2,
+     "context": "Ryo chats with Aiman in the pantry",
+     "options": [
+      {
+       "text": "Not bad, thanks. I went to Melaka.",
+       "meaning": {
+        "en": "Not bad = OK, fairly good; a usual reply to 'How was your weekend?'.",
+        "ja": "Not bad ＝ まあまあ良かった。How was your weekend? へのよくある返事。",
+        "ja_en": "Not bad = fairly good. A common reply to How was your weekend?"
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Was very hot, but the food was great.",
+       "meaning": {
+        "en": "It was = English needs a subject, even for the weather.",
+        "ja": "It was ＝ 天気のことでも英語には主語が必要。",
+        "ja_en": "It was = English needs a subject, even for weather."
+       },
+       "verdict": "wrong",
+       "error": "dropped_subject",
+       "note": {
+        "en": "Weather needs \"it\": \"It was very hot, but the food was great.\"",
+        "ja": "天気には it を使います：It was very hot, but the food was great.",
+        "ja_en": "Weather takes it: It was very hot, but the food was great.",
+        "ms": "Cuaca memerlukan \"it\": \"It was very hot, but the food was great.\""
+       },
+       "fix": "It was very hot, but the food was great."
+      },
+      {
+       "text": "We had chicken rice balls by the river.",
+       "meaning": {
+        "en": "chicken rice balls = a Melaka dish: chicken with rice shaped into balls.",
+        "ja": "chicken rice balls ＝ マラッカの料理。ボール状のご飯と鶏肉。",
+        "ja_en": "chicken rice balls = a Melaka dish. Chicken with rice in balls."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Have you been there?",
+       "meaning": {
+        "en": "Have you been there? = asks back, so the chat keeps going.",
+        "ja": "Have you been there? ＝ 聞き返して会話を続ける。",
+        "ja_en": "Have you been there? = asking back keeps the chat going."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese 暑かった needs no subject. English needs \"it\" for weather and time: \"It was hot.\" \"It's late.\"",
+      "ja": "日本語の「暑かった」に主語はいりませんが、英語では天気や時間に it が必要です：It was hot. It's late.",
+      "ja_en": "Japanese 'atsukatta' needs no subject, but English needs it for weather and time: It was hot. It's late.",
+      "ms": "Bahasa Jepun 暑かった tidak memerlukan subjek. Bahasa Inggeris memerlukan \"it\" untuk cuaca dan masa: \"It was hot.\" \"It's late.\""
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Listen to Ryo chatting with Priya at lunch. Notice the highlighted phrases, then check what you noticed.",
+    "ja": "Ryo が昼食時に Priya と話します。色のついた表現に注目してから、気づいたことを確認しましょう。",
+    "ja_en": "Ryo chats with Priya at lunch. Pay attention to the coloured expressions, then check what you noticed.",
+    "ms": "Dengar Ryo berbual dengan Priya semasa makan tengah hari. Perhatikan frasa yang ditonjolkan, kemudian semak apa yang anda perasan."
+   },
+   "teacher": {
+    "en": "Play the chat (P). Ask: how does Ryo keep the conversation going? Count his questions. How does he accept the invitation?",
+    "ja": "会話を再生（P）して「Ryo はどうやって会話を続けた？質問を数えよう。誘いはどう受けた？」と聞きましょう。",
+    "ja_en": "Play the conversation (P) and ask 'How did Ryo keep the conversation going? Count his questions. How did he accept the invitation?'",
+    "ms": "Mainkan perbualan (P). Tanya: bagaimana Ryo meneruskan perbualan? Kira soalannya. Bagaimana dia menerima jemputan?"
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "soc-m1",
+     "title": {
+      "en": "Lunch with a colleague",
+      "ja": "同僚とのランチ",
+      "ja_en": "Lunch with a colleague",
+      "ms": "Makan tengah hari dengan rakan sekerja"
+     },
+     "lines": [
+      {
+       "speaker": "Priya",
+       "text": "So, Ryo, how are you finding KL?"
+      },
+      {
+       "speaker": "Ryo",
+       "text": "**I'm really enjoying it.** The food is amazing. **What about you?** Are you from KL?"
+      },
+      {
+       "speaker": "Priya",
+       "text": "No, I'm from Ipoh, originally."
+      },
+      {
+       "speaker": "Ryo",
+       "text": "Oh, really? **I've heard** Ipoh is famous for its white coffee. **Is that right?**"
+      },
+      {
+       "speaker": "Priya",
+       "text": "Yes! You have to try it. Actually, a few of us are having dinner on Friday. **Would you like to join us?**"
+      },
+      {
+       "speaker": "Ryo",
+       "text": "**I'd love to.** What time?"
+      },
+      {
+       "speaker": "Priya",
+       "text": "Around eight, in Bangsar."
+      },
+      {
+       "speaker": "Ryo",
+       "text": "Great. **Count me in.**"
+      }
+     ],
+     "points": [
+      {
+       "en": "Answer and add one detail: \"I'm really enjoying it. The food is amazing.\"",
+       "ja": "答えて、詳しいことを1つ足す：I'm really enjoying it. The food is amazing.",
+       "ja_en": "Answer and add one detail: I'm really enjoying it. The food is amazing.",
+       "ms": "Jawab dan tambah satu butiran: \"I'm really enjoying it. The food is amazing.\""
+      },
+      {
+       "en": "Ask back: \"What about you?\"",
+       "ja": "聞き返す：What about you?",
+       "ja_en": "Ask back: What about you?",
+       "ms": "Tanya semula: \"What about you?\""
+      },
+      {
+       "en": "Build on what they say: \"I've heard Ipoh is famous for... Is that right?\"",
+       "ja": "相手の話を広げる：I've heard Ipoh is famous for... Is that right?",
+       "ja_en": "Build on what they say: I've heard Ipoh is famous for... Is that right?",
+       "ms": "Kembangkan apa yang mereka katakan: \"I've heard Ipoh is famous for... Is that right?\""
+      },
+      {
+       "en": "Accept warmly: \"I'd love to.\" \"Count me in.\"",
+       "ja": "温かく受ける：I'd love to. Count me in.",
+       "ja_en": "Accept warmly: I'd love to. Count me in.",
+       "ms": "Terima dengan mesra: \"I'd love to.\" \"Count me in.\""
+      },
+      {
+       "en": "Decline softly: thanks, sorry, a reason, another time: \"Thanks, but I can't make it. Maybe next time?\"",
+       "ja": "やわらかく断る：お礼、おわび、理由、次の機会：Thanks, but I can't make it. Maybe next time?",
+       "ja_en": "Decline softly: thanks, apology, reason, next time: Thanks, but I can't make it. Maybe next time?",
+       "ms": "Tolak dengan lembut: terima kasih, maaf, sebab, masa lain: \"Thanks, but I can't make it. Maybe next time?\""
+      }
+     ]
+    },
+    {
+     "id": "soc-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "Priya asks: \"Do you like Malaysian food?\"",
+     "prompt": "Which answers keep the conversation going?",
+     "options": [
+      {
+       "text": "Yes, I love it! Especially nasi lemak. What about you?",
+       "meaning": {
+        "en": "What about you? = asks the same question back.",
+        "ja": "What about you? ＝ 同じ質問を相手に返す。",
+        "ja_en": "What about you? = returns the same question."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I really do. I'm slowly getting used to the spice. What would you recommend I try next?",
+       "meaning": {
+        "en": "getting used to = becoming comfortable with something new.",
+        "ja": "getting used to ＝ 新しいものに慣れてきている。",
+        "ja_en": "getting used to = becoming comfortable with something new."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Yes.",
+       "meaning": {
+        "en": "Yes. = a one-word answer; correct, but it ends the chat and can sound cold.",
+        "ja": "Yes. ＝ 一語だけの返事。正しいが、会話が終わり冷たく聞こえることも。",
+        "ja_en": "Yes. = a one-word reply. Correct, but it ends the chat and can sound cold."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but a one-word answer can sound cold and ends the chat. Add a detail and ask back.",
+        "ja": "正しいですが、一語だけだと冷たく聞こえ、会話が終わってしまいます。詳しいことを足して聞き返しましょう。",
+        "ja_en": "It's correct, but one word can sound cold and ends the conversation. Add a detail and ask back.",
+        "ms": "Betul, tetapi jawapan satu perkataan boleh kedengaran dingin dan menamatkan perbualan. Tambah butiran dan tanya semula."
+       },
+       "fix": "Yes, I love it! Especially nasi lemak. What about you?"
+      }
+     ]
+    },
+    {
+     "id": "soc-l05",
+     "kind": "pair",
+     "band": 2,
+     "context": "Talking about how you like to work",
+     "options": [
+      {
+       "text": "I like to do things at my own pace.",
+       "meaning": {
+        "en": "at my own pace = at the speed that suits me.",
+        "ja": "at my own pace ＝ 自分に合った速さで。",
+        "ja_en": "at my own pace = at a speed that suits me."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'm a my-pace person.",
+       "meaning": {
+        "en": "at my own pace = マイペース; 'my-pace' is not an English word.",
+        "ja": "at my own pace ＝ マイペース。my-pace は英語ではない。",
+        "ja_en": "at my own pace = maipeesu. my-pace is not an English word."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "マイペース is Japanese English. Say \"I like to do things at my own pace.\"",
+        "ja": "マイペースは和製英語です。I like to do things at my own pace. と言いましょう。",
+        "ja_en": "Maipeesu is Japanese-made English. Say I like to do things at my own pace.",
+        "ms": "マイペース ialah bahasa Inggeris buatan Jepun. Sebut \"I like to do things at my own pace.\""
+       },
+       "fix": "I like to do things at my own pace."
+      }
+     ]
+    },
+    {
+     "id": "soc-l06",
+     "kind": "spot",
+     "band": 2,
+     "context": "Inviting a colleague to dinner",
+     "options": [
+      {
+       "text": "Mei Ling and Aiman is coming too.",
+       "meaning": {
+        "en": "are = two people ('Mei Ling and Aiman') take 'are'.",
+        "ja": "are ＝ 2人（Mei Ling and Aiman）なので are。",
+        "ja_en": "are = two people (Mei Ling and Aiman) take are."
+       },
+       "verdict": "wrong",
+       "error": "agreement",
+       "note": {
+        "en": "Two people joined by \"and\" are plural: \"Mei Ling and Aiman are coming too.\"",
+        "ja": "and でつないだ2人は複数です：Mei Ling and Aiman are coming too.",
+        "ja_en": "Two people joined by and are plural: Mei Ling and Aiman are coming too.",
+        "ms": "Dua orang yang disambung dengan \"and\" ialah jamak: \"Mei Ling and Aiman are coming too.\""
+       },
+       "fix": "Mei Ling and Aiman are coming too."
+      },
+      {
+       "text": "Mei Ling and Aiman are coming too.",
+       "meaning": {
+        "en": "coming too = also joining.",
+        "ja": "coming too ＝ 一緒に来る。",
+        "ja_en": "coming too = also joining."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Mei Ling and Aiman are coming too, so it'll be a nice small group.",
+       "meaning": {
+        "en": "a nice small group = a few people, relaxed and easy.",
+        "ja": "a nice small group ＝ 少人数で気楽。",
+        "ja_en": "a nice small group = a few people, relaxed."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "soc-l07",
+     "kind": "slip",
+     "band": 3,
+     "context": "Ryo talks about his family",
+     "options": [
+      {
+       "text": "I have two kids.",
+       "meaning": {
+        "en": "kids = children (informal).",
+        "ja": "kids ＝ 子ども（くだけた言い方）。",
+        "ja_en": "kids = children (informal)."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "My daughter is six and my son is three.",
+       "meaning": {
+        "en": "is six = is six years old.",
+        "ja": "is six ＝ 6歳。",
+        "ja_en": "is six = is six years old."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "We are married for eight years.",
+       "meaning": {
+        "en": "have been married for = from the wedding until now: present perfect.",
+        "ja": "have been married for ＝ 結婚してから今まで。現在完了。",
+        "ja_en": "have been married for = from the wedding to now. Present perfect."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "For \"how long up to now\", use the present perfect: \"We've been married for eight years.\"",
+        "ja": "「今までどのくらい」は現在完了を使います：We've been married for eight years.",
+        "ja_en": "For 'how long up to now', use the present perfect: We've been married for eight years.",
+        "ms": "Untuk \"berapa lama sehingga sekarang\", gunakan present perfect: \"We've been married for eight years.\""
+       },
+       "fix": "We've been married for eight years."
+      },
+      {
+       "text": "They're back in Osaka for the school holidays.",
+       "meaning": {
+        "en": "school holidays = the weeks when schools are closed.",
+        "ja": "school holidays ＝ 学校の長期休み。",
+        "ja_en": "school holidays = the weeks when schools are closed."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Japanese 結婚して8年です uses the present. English \"We are married for eight years\" sounds like a future plan, so use \"We've been married\".",
+      "ja": "日本語の「結婚して8年です」は現在形ですが、英語の We are married for eight years は将来の予定のように聞こえます。We've been married を使いましょう。",
+      "ja_en": "Japanese 'It's 8 years since we married' uses the present, but English We are married for eight years sounds like a future plan. Use We've been married.",
+      "ms": "Bahasa Jepun 結婚して8年です menggunakan kala kini. \"We are married for eight years\" dalam bahasa Inggeris kedengaran seperti rancangan, jadi gunakan \"We've been married\"."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Eighteen short items: small talk, invitations, saying yes and no, and keeping a chat going. Read every explanation, even when you are right.",
+    "ja": "短い問題が18問：雑談、誘い、受けることと断ること、会話を続けること。正解のときも、説明は全部読みましょう。",
+    "ja_en": "18 short questions: small talk, invitations, accepting and declining, keeping a conversation going. Even when you're right, read all the explanations.",
+    "ms": "Lapan belas soalan ringkas: perbualan ringan, jemputan, menerima dan menolak, dan meneruskan perbualan. Baca setiap penerangan, walaupun anda betul."
+   },
+   "teacher": {
+    "en": "After each blunt item, ask the room to rate it from 1 (fine) to 5 (very rude) for a Malaysian colleague. Talk about any big differences.",
+    "ja": "ぶっきらぼうな文の問題のあとに、マレーシア人の同僚に対してどのくらい失礼か、1（問題なし）から5（とても失礼）で評価してもらい、差が大きいものを話し合いましょう。",
+    "ja_en": "After each blunt question, have the class rate it from 1 (fine) to 5 (very rude) for a Malaysian colleague, and discuss any big differences.",
+    "ms": "Selepas setiap soalan kasar, minta kelas menilainya dari 1 (baik) hingga 5 (sangat kasar) untuk rakan sekerja Malaysia. Bincangkan perbezaan yang besar."
+   },
+   "steps": [
+    {
+     "id": "soc-l08",
+     "kind": "pair",
+     "band": 2,
+     "context": "A colleague has a big presentation today",
+     "options": [
+      {
+       "text": "Good luck with your presentation! You'll be great.",
+       "meaning": {
+        "en": "Good luck = I hope it goes well for you.",
+        "ja": "Good luck ＝ うまくいくといいね。",
+        "ja_en": "Good luck = I hope it goes well."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Fight! You'll be great.",
+       "meaning": {
+        "en": "Good luck = ファイト!; 'fight' in English means hit or argue.",
+        "ja": "Good luck ＝ ファイト！英語の fight はなぐり合いや口げんか。",
+        "ja_en": "Good luck = faito! In English fight means hitting or arguing."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "For ファイト!, say \"Good luck!\" or \"You can do it!\" \"Fight!\" sounds like a call to start fighting.",
+        "ja": "ファイト！は Good luck! か You can do it! と言いましょう。Fight! はけんかを始める合図に聞こえます。",
+        "ja_en": "For faito!, say Good luck! or You can do it! Fight! sounds like a signal to start a fight.",
+        "ms": "Untuk ファイト!, sebut \"Good luck!\" atau \"You can do it!\" \"Fight!\" kedengaran seperti ajakan bergaduh."
+       },
+       "fix": "Good luck! You'll be great."
+      }
+     ]
+    },
+    {
+     "id": "soc-l09",
+     "kind": "choice",
+     "band": 3,
+     "context": "Aiman invites you to his housewarming",
+     "prompt": "Which ones accept warmly?",
+     "options": [
+      {
+       "text": "Sure, I'd love to come.",
+       "meaning": {
+        "en": "I'd love to = yes, happily.",
+        "ja": "I'd love to ＝ ぜひ、喜んで。",
+        "ja_en": "I'd love to = yes, gladly."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "That sounds great. Count me in! Should I bring anything?",
+       "meaning": {
+        "en": "Count me in = include me; I'm coming.",
+        "ja": "Count me in ＝ 私も入れて、行きます。",
+        "ja_en": "Count me in = include me, I'm coming."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Sounds great. Will bring some dessert.",
+       "meaning": {
+        "en": "I'll bring = 'will' needs a subject before it.",
+        "ja": "I'll bring ＝ will の前に主語が必要。",
+        "ja_en": "I'll bring = will needs a subject before it."
+       },
+       "verdict": "wrong",
+       "error": "dropped_subject",
+       "note": {
+        "en": "\"Will\" needs a subject: \"I'll bring some dessert.\" (\"Sounds great\" alone is fine.)",
+        "ja": "will には主語が必要です：I'll bring some dessert.（Sounds great だけなら問題ありません。）",
+        "ja_en": "will needs a subject: I'll bring some dessert. (Sounds great on its own is fine.)",
+        "ms": "\"Will\" memerlukan subjek: \"I'll bring some dessert.\" (\"Sounds great\" sahaja tidak mengapa.)"
+       },
+       "fix": "Sounds great. I'll bring some dessert."
+      }
+     ]
+    },
+    {
+     "id": "soc-l10",
+     "kind": "pair",
+     "band": 2,
+     "context": "Asking a colleague about the weekend",
+     "options": [
+      {
+       "text": "What did you do at the weekend?",
+       "meaning": {
+        "en": "at the weekend = British for Saturday and Sunday.",
+        "ja": "at the weekend ＝ イギリス英語で土日に。",
+        "ja_en": "at the weekend = British English for on Saturday and Sunday."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "What you did at the weekend?",
+       "meaning": {
+        "en": "What did you do = a past question needs 'did' before the subject.",
+        "ja": "What did you do ＝ 過去の疑問文は主語の前に did。",
+        "ja_en": "What did you do = past questions need did before the subject."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "A question needs \"did\" before the subject: \"What did you do?\"",
+        "ja": "疑問文では主語の前に did が必要です：What did you do?",
+        "ja_en": "A question needs did before the subject: What did you do?",
+        "ms": "Soalan memerlukan \"did\" sebelum subjek: \"What did you do?\""
+       },
+       "fix": "What did you do at the weekend?"
+      }
+     ]
+    },
+    {
+     "id": "soc-l11",
+     "kind": "spot",
+     "band": 3,
+     "context": "Turning down a drink at a team dinner",
+     "options": [
+      {
+       "text": "Sorry, I'm not good at alcohol.",
+       "meaning": {
+        "en": "good at = skilled at; for drinking, say 'I'm not much of a drinker'.",
+        "ja": "good at ＝ ～が上手。お酒なら I'm not much of a drinker。",
+        "ja_en": "good at = skilled at. For drinking, say I'm not much of a drinker."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "\"Good at\" is for skills. Say \"I'm not much of a drinker\" or \"I'm not good with alcohol\".",
+        "ja": "good at は技能に使います。I'm not much of a drinker か I'm not good with alcohol と言いましょう。",
+        "ja_en": "good at is used for skills. Say I'm not much of a drinker or I'm not good with alcohol.",
+        "ms": "\"Good at\" untuk kemahiran. Sebut \"I'm not much of a drinker\" atau \"I'm not good with alcohol\"."
+       },
+       "fix": "Sorry, I'm not much of a drinker.",
+       "review": "Listeners will understand it as お酒に弱い, and \"not good with alcohol\" is standard; \"good at\" is the slip, a literal translation of お酒が得意じゃない."
+      },
+      {
+       "text": "Sorry, I don't drink much. I'll have a juice.",
+       "meaning": {
+        "en": "I'll have = I'll order; a light way to say what you want.",
+        "ja": "I'll have ＝ ～にします。軽く希望を言う。",
+        "ja_en": "I'll have = I'll order. A light way to say what you'll take."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'm not much of a drinker, so I'll stick to lime juice, thanks.",
+       "meaning": {
+        "en": "stick to = keep having the same thing.",
+        "ja": "stick to ＝ 同じものを続ける。",
+        "ja_en": "stick to = keep having the same thing."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "soc-l12",
+     "kind": "pair",
+     "band": 3,
+     "context": "Getting to know a colleague you've just met",
+     "options": [
+      {
+       "text": "So, how long have you been with the company?",
+       "meaning": {
+        "en": "been with the company = worked there, up to now.",
+        "ja": "been with the company ＝ 今までその会社で働いている。",
+        "ja_en": "been with the company = has worked there up to now."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "How old are you? Are you married?",
+       "meaning": {
+        "en": "How old are you? = too personal so soon; good English, but awkward at work.",
+        "ja": "How old are you? ＝ 会ったばかりでは個人的すぎる。英語は正しいが、職場では気まずい。",
+        "ja_en": "How old are you? = too personal so soon. Correct English, but awkward at work."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but age and marriage feel too personal on first meeting. Start with work, home town or food.",
+        "ja": "正しいですが、初対面で年齢や結婚は個人的すぎます。仕事、出身地、食べ物から始めましょう。",
+        "ja_en": "It's correct, but age and marriage are too personal for a first meeting. Start with work, home town or food.",
+        "ms": "Betul, tetapi umur dan perkahwinan terlalu peribadi untuk pertemuan pertama. Mulakan dengan kerja, kampung halaman atau makanan."
+       },
+       "fix": "So, how long have you been with the company?"
+      }
+     ]
+    },
+    {
+     "id": "soc-l13",
+     "kind": "slip",
+     "band": 2,
+     "context": "Ryo chats about a new restaurant",
+     "options": [
+      {
+       "text": "Have you tried the new ramen place near the office?",
+       "meaning": {
+        "en": "Have you tried = have you eaten there yet.",
+        "ja": "Have you tried ＝ もう行って食べてみた？",
+        "ja_en": "Have you tried = have you eaten there yet?"
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I went there on Monday.",
+       "meaning": {
+        "en": "on Monday = 'on' with a day.",
+        "ja": "on Monday ＝ 曜日には on。",
+        "ja_en": "on Monday = on with a day."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "They have three kind of ramen.",
+       "meaning": {
+        "en": "kinds = after 'three', the noun needs -s.",
+        "ja": "kinds ＝ three のあとの名詞には -s。",
+        "ja_en": "kinds = after three, the noun needs -s."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "After \"three\", add -s: \"three kinds of ramen\".",
+        "ja": "three のあとは -s をつけます：three kinds of ramen。",
+        "ja_en": "After three, add -s: three kinds of ramen.",
+        "ms": "Selepas \"three\", tambah -s: \"three kinds of ramen\"."
+       },
+       "fix": "They have three kinds of ramen."
+      },
+      {
+       "text": "Shall we go together one day?",
+       "meaning": {
+        "en": "Shall we…? = a friendly suggestion to do something together.",
+        "ja": "Shall we…? ＝ 一緒に何かしようという気さくな提案。",
+        "ja_en": "Shall we…? = a friendly suggestion to do something together."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese 3種類 has no plural ending, so \"kind\" stays the same. In English, \"three kinds\".",
+      "ja": "日本語の「3種類」には複数の語尾がないので kind のままになりがちです。英語では three kinds です。",
+      "ja_en": "Japanese 'san shurui' has no plural ending, so kind tends to stay the same. In English, three kinds.",
+      "ms": "Bahasa Jepun 3種類 tiada akhiran jamak, jadi \"kind\" kekal sama. Dalam bahasa Inggeris, \"three kinds\"."
+     }
+    },
+    {
+     "id": "soc-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "Aiman says he went hiking at the weekend",
+     "prompt": "Which follow-ups keep it going?",
+     "options": [
+      {
+       "text": "Oh, nice! Where did you go?",
+       "meaning": {
+        "en": "Where did you go? = a simple follow-up question.",
+        "ja": "Where did you go? ＝ 簡単な追加の質問。",
+        "ja_en": "Where did you go? = a simple follow-up question."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "That sounds amazing. Do you go hiking often?",
+       "meaning": {
+        "en": "go hiking = no 'to' before an -ing activity: go swimming, go hiking.",
+        "ja": "go hiking ＝ -ing の活動の前に to はつけない：go swimming、go hiking。",
+        "ja_en": "go hiking = no to before an -ing activity: go swimming, go hiking."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "I've been meaning to try that. Is there a trail you'd recommend for beginners?",
+       "meaning": {
+        "en": "been meaning to = wanted to for a while but haven't yet.",
+        "ja": "been meaning to ＝ しばらく前からしたいと思っていた。",
+        "ja_en": "been meaning to = have wanted to for a while but haven't."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "That sounds amazing. Do you often go to hiking?",
+       "meaning": {
+        "en": "go hiking = 'go' plus an -ing activity takes no 'to'.",
+        "ja": "go hiking ＝ go のあとの -ing の活動に to はつけない。",
+        "ja_en": "go hiking = go plus an -ing activity takes no to."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "With an -ing activity, no \"to\": \"go hiking\", \"go shopping\".",
+        "ja": "-ing の活動には to をつけません：go hiking、go shopping。",
+        "ja_en": "With an -ing activity, no to: go hiking, go shopping.",
+        "ms": "Dengan aktiviti -ing, tiada \"to\": \"go hiking\", \"go shopping\"."
+       },
+       "fix": "That sounds amazing. Do you often go hiking?"
+      }
+     ]
+    },
+    {
+     "id": "soc-l15",
+     "kind": "pair",
+     "band": 2,
+     "context": "Complimenting a colleague after a talk",
+     "options": [
+      {
+       "text": "Your slides were really clear.",
+       "meaning": {
+        "en": "were = 'your slides' is plural.",
+        "ja": "were ＝ your slides は複数。",
+        "ja_en": "were = your slides is plural."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Your slides was really clear.",
+       "meaning": {
+        "en": "were = a plural subject takes 'were', not 'was'.",
+        "ja": "were ＝ 複数の主語には was ではなく were。",
+        "ja_en": "were = a plural subject takes were, not was."
+       },
+       "verdict": "wrong",
+       "error": "agreement",
+       "note": {
+        "en": "\"Your slides\" is plural: \"Your slides were really clear.\"",
+        "ja": "your slides は複数です：Your slides were really clear.",
+        "ja_en": "your slides is plural: Your slides were really clear.",
+        "ms": "\"Your slides\" jamak: \"Your slides were really clear.\""
+       },
+       "fix": "Your slides were really clear."
+      }
+     ]
+    },
+    {
+     "id": "soc-l16",
+     "kind": "spot",
+     "band": 3,
+     "context": "Telling colleagues about last night",
+     "options": [
+      {
+       "text": "Last night I have watched the match with some friends.",
+       "meaning": {
+        "en": "watched = 'last night' is finished, so the past simple.",
+        "ja": "watched ＝ last night は終わった時なので過去形。",
+        "ja_en": "watched = last night is a finished time, so past simple."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "\"Last night\" is finished, so use the past simple: \"Last night I watched the match.\"",
+        "ja": "last night は終わった時なので過去形を使います：Last night I watched the match.",
+        "ja_en": "last night is finished, so use the past simple: Last night I watched the match.",
+        "ms": "\"Last night\" sudah berlalu, jadi gunakan past simple: \"Last night I watched the match.\""
+       },
+       "fix": "Last night I watched the match with some friends."
+      },
+      {
+       "text": "Last night I watched the match with some friends.",
+       "meaning": {
+        "en": "the match = the football game.",
+        "ja": "the match ＝ サッカーの試合。",
+        "ja_en": "the match = the football game."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I stayed up late last night watching the match with some friends.",
+       "meaning": {
+        "en": "stayed up late = went to bed later than usual.",
+        "ja": "stayed up late ＝ いつもより遅くまで起きていた。",
+        "ja_en": "stayed up late = went to bed later than usual."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "soc-l17",
+     "kind": "pair",
+     "band": 3,
+     "context": "Colleagues invite you to karaoke on Saturday",
+     "options": [
+      {
+       "text": "That's really kind of you, but I've already got plans on Saturday. Have fun, though!",
+       "meaning": {
+        "en": "already got plans = something else is booked; a kind, clear no.",
+        "ja": "already got plans ＝ もう予定がある。親切ではっきりした断り。",
+        "ja_en": "already got plans = already have other plans. A kind, clear no."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "I don't like karaoke.",
+       "meaning": {
+        "en": "I don't like karaoke = a flat reason; good English, but it rejects their idea.",
+        "ja": "I don't like karaoke ＝ そっけない理由。英語は正しいが、相手の案を否定する。",
+        "ja_en": "I don't like karaoke = a flat reason. Correct English, but it rejects their idea."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it rejects their plan. Thank them, give a gentle reason and wish them fun.",
+        "ja": "正しいですが、相手の計画を否定しています。お礼を言い、やわらかい理由を言って、楽しんでと伝えましょう。",
+        "ja_en": "It's correct, but it rejects their plan. Thank them, give a gentle reason, and wish them fun.",
+        "ms": "Betul, tetapi ia menolak rancangan mereka. Ucap terima kasih, beri sebab yang lembut dan doakan mereka seronok."
+       },
+       "fix": "That's really kind of you, but I've already got plans on Saturday. Have fun, though!"
+      }
+     ]
+    },
+    {
+     "id": "soc-l18",
+     "kind": "slip",
+     "band": 3,
+     "context": "Ryo writes in the team chat",
+     "options": [
+      {
+       "text": "Hi all! I'm thinking of organising a team lunch on Friday.",
+       "meaning": {
+        "en": "organising = arranging; British spelling with -ise.",
+        "ja": "organising ＝ 手配する。イギリス式の -ise のつづり。",
+        "ja_en": "organising = arranging. British spelling with -ise."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Is anyone free around 12.30?",
+       "meaning": {
+        "en": "around 12.30 = about half past twelve.",
+        "ja": "around 12.30 ＝ 12時半ごろ。",
+        "ja_en": "around 12.30 = about half past twelve."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'll book a table for ten person.",
+       "meaning": {
+        "en": "ten people = the plural of 'person' is 'people'.",
+        "ja": "ten people ＝ person の複数は people。",
+        "ja_en": "ten people = the plural of person is people."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "The plural of \"person\" is \"people\": \"a table for ten people\".",
+        "ja": "person の複数形は people です：a table for ten people。",
+        "ja_en": "The plural of person is people: a table for ten people.",
+        "ms": "Jamak bagi \"person\" ialah \"people\": \"a table for ten people\"."
+       },
+       "fix": "I'll book a table for ten people."
+      },
+      {
+       "text": "Let me know by Thursday!",
+       "meaning": {
+        "en": "by Thursday = no later than Thursday.",
+        "ja": "by Thursday ＝ 木曜日までに。",
+        "ja_en": "by Thursday = no later than Thursday."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese 10人 counts people with 人, and the noun never changes. In English \"person\" becomes \"people\".",
+      "ja": "日本語の「10人」は「人」で数え、名詞の形は変わりません。英語では person が people になります。",
+      "ja_en": "Japanese '10-nin' counts people with nin and the noun doesn't change. In English, person becomes people.",
+      "ms": "Bahasa Jepun 10人 mengira orang dengan 人, dan kata nama tidak berubah. Dalam bahasa Inggeris \"person\" menjadi \"people\"."
+     }
+    },
+    {
+     "id": "soc-l19",
+     "kind": "choice",
+     "band": 4,
+     "context": "A colleague offers you another drink",
+     "prompt": "Which ones work?",
+     "options": [
+      {
+       "text": "No more for me, thanks. I'm driving.",
+       "meaning": {
+        "en": "No more for me = I don't want another one.",
+        "ja": "No more for me ＝ もう結構です。",
+        "ja_en": "No more for me = I don't want another."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'd better not, thanks. I have an early start tomorrow.",
+       "meaning": {
+        "en": "I'd better not = it's wiser not to; 'early start' = must get up early.",
+        "ja": "I'd better not ＝ やめておく。early start ＝ 朝が早い。",
+        "ja_en": "I'd better not = wiser not to. early start = must start early."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "I'll pass on another one, if that's OK. It's been a lovely evening, but I should head off soon.",
+       "meaning": {
+        "en": "pass on = politely say no to; 'head off' = leave.",
+        "ja": "pass on ＝ ていねいに断る。head off ＝ 帰る。",
+        "ja_en": "pass on = politely decline. head off = leave."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "No more for me, thanks. I'm drive tonight.",
+       "meaning": {
+        "en": "I'm driving = 'am' needs the -ing form for a plan tonight.",
+        "ja": "I'm driving ＝ 今夜の予定なら am のあとは -ing 形。",
+        "ja_en": "I'm driving = for tonight's plan, am needs the -ing form."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "After \"I'm\", use the -ing form: \"I'm driving tonight.\"",
+        "ja": "I'm のあとは -ing 形を使います：I'm driving tonight.",
+        "ja_en": "After I'm, use the -ing form: I'm driving tonight.",
+        "ms": "Selepas \"I'm\", gunakan bentuk -ing: \"I'm driving tonight.\""
+       },
+       "fix": "No more for me, thanks. I'm driving tonight."
+      }
+     ]
+    },
+    {
+     "id": "soc-l20",
+     "kind": "pair",
+     "band": 2,
+     "context": "Asking a new colleague where she is from",
+     "options": [
+      {
+       "text": "Where are you from?",
+       "meaning": {
+        "en": "Where are you from? = asks about someone's home town or country.",
+        "ja": "Where are you from? ＝ 出身地や出身国を聞く。",
+        "ja_en": "Where are you from? = asks about home town or country."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Where you are from?",
+       "meaning": {
+        "en": "are you = in a question, 'are' comes before 'you'.",
+        "ja": "are you ＝ 疑問文では are が you の前。",
+        "ja_en": "are you = in a question, are comes before you."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "In a question, put \"are\" before the subject: \"Where are you from?\"",
+        "ja": "疑問文では are を主語の前に置きます：Where are you from?",
+        "ja_en": "In a question, put are before the subject: Where are you from?",
+        "ms": "Dalam soalan, letakkan \"are\" sebelum subjek: \"Where are you from?\""
+       },
+       "fix": "Where are you from?"
+      }
+     ]
+    },
+    {
+     "id": "soc-l21",
+     "kind": "spot",
+     "band": 3,
+     "context": "Talking about working life in Japan",
+     "options": [
+      {
+       "text": "In Japan, the most people work very long hours.",
+       "meaning": {
+        "en": "most people = 'most' meaning 'nearly all' takes no 'the'.",
+        "ja": "most people ＝ 「ほとんどの」の most には the をつけない。",
+        "ja_en": "most people = most meaning 'nearly all' takes no the."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "\"Most\" meaning \"nearly all\" has no \"the\": \"most people\".",
+        "ja": "「ほとんどの」の意味の most には the をつけません：most people。",
+        "ja_en": "most meaning 'nearly all' has no the: most people.",
+        "ms": "\"Most\" yang bermaksud \"hampir semua\" tiada \"the\": \"most people\"."
+       },
+       "fix": "In Japan, most people work very long hours."
+      },
+      {
+       "text": "In Japan, most people work very long hours.",
+       "meaning": {
+        "en": "long hours = many hours at work each day.",
+        "ja": "long hours ＝ 長時間労働。",
+        "ja_en": "long hours = many working hours a day."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "In Japan, a lot of people still work very long hours, though it's changing.",
+       "meaning": {
+        "en": "though it's changing = but things are slowly becoming different.",
+        "ja": "though it's changing ＝ でも少しずつ変わってきている。",
+        "ja_en": "though it's changing = but it's gradually changing."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "soc-l22",
+     "kind": "pair",
+     "band": 3,
+     "context": "Describing a colleague kindly",
+     "options": [
+      {
+       "text": "He's quite sensitive, so I try to give him advice gently.",
+       "meaning": {
+        "en": "sensitive = easily hurt or upset by criticism.",
+        "ja": "sensitive ＝ 批判に傷つきやすい。",
+        "ja_en": "sensitive = easily hurt by criticism."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "He's quite naive, so I try to give him advice gently.",
+       "meaning": {
+        "en": "sensitive = ナイーブ; English 'naive' means too trusting, lacking experience.",
+        "ja": "sensitive ＝ ナイーブ。英語の naive は人を信じすぎる、世間知らず。",
+        "ja_en": "sensitive = naiibu. English naive means too trusting, inexperienced."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "For ナイーブ, say \"sensitive\". In English \"naive\" means too trusting, which is not a compliment.",
+        "ja": "ナイーブは sensitive と言います。英語の naive は「人を信じすぎる」で、ほめ言葉ではありません。",
+        "ja_en": "For naiibu, say sensitive. In English, naive means too trusting, and it's not a compliment.",
+        "ms": "Untuk ナイーブ, sebut \"sensitive\". Dalam bahasa Inggeris \"naive\" bermaksud terlalu mudah percaya, dan bukan pujian."
+       },
+       "fix": "He's quite sensitive, so I try to give him advice gently.",
+       "review": "\"Naive\" is a real English word and the sentence is grammatical; it is wrong only as a translation of ナイーブ (sensitive), where it changes the meaning."
+      }
+     ]
+    },
+    {
+     "id": "soc-l23",
+     "kind": "slip",
+     "band": 2,
+     "context": "Ryo replies to a party invitation",
+     "options": [
+      {
+       "text": "Thanks for the invite!",
+       "meaning": {
+        "en": "invite = an invitation (informal noun).",
+        "ja": "invite ＝ 招待（くだけた名詞）。",
+        "ja_en": "invite = an invitation (informal noun)."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'd love to come.",
+       "meaning": {
+        "en": "I'd love to = yes, happily.",
+        "ja": "I'd love to ＝ ぜひ、喜んで。",
+        "ja_en": "I'd love to = yes, gladly."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "But I will be late a little.",
+       "meaning": {
+        "en": "a little late = 'a little' goes before the adjective.",
+        "ja": "a little late ＝ a little は形容詞の前。",
+        "ja_en": "a little late = a little goes before the adjective."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "\"A little\" goes before \"late\": \"I'll be a little late.\"",
+        "ja": "a little は late の前に置きます：I'll be a little late.",
+        "ja_en": "a little goes before late: I'll be a little late.",
+        "ms": "\"A little\" diletakkan sebelum \"late\": \"I'll be a little late.\""
+       },
+       "fix": "But I'll be a little late."
+      },
+      {
+       "text": "See you there!",
+       "meaning": {
+        "en": "See you there = I'll meet you at the place.",
+        "ja": "See you there ＝ 会場で会いましょう。",
+        "ja_en": "See you there = I'll see you at the place."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese 少し遅れます puts 少し first, but in English \"a little\" goes right before the adjective: \"a little late\".",
+      "ja": "日本語の「少し遅れます」では「少し」が前にありますが、英語では a little を形容詞の直前に置きます：a little late。",
+      "ja_en": "In Japanese 'sukoshi okuremasu', 'a little' comes first, but in English a little goes right before the adjective: a little late.",
+      "ms": "Bahasa Jepun 少し遅れます meletakkan 少し dahulu, tetapi dalam bahasa Inggeris \"a little\" diletakkan terus sebelum kata sifat: \"a little late\"."
+     }
+    },
+    {
+     "id": "soc-l24",
+     "kind": "choice",
+     "band": 3,
+     "context": "Ending a chat at the coffee machine",
+     "prompt": "Which ones end the chat politely?",
+     "options": [
+      {
+       "text": "Anyway, I'd better get back to work. See you later!",
+       "meaning": {
+        "en": "I'd better get back = I should return; a soft reason to leave.",
+        "ja": "I'd better get back ＝ 戻らなきゃ。立ち去るやわらかい理由。",
+        "ja_en": "I'd better get back = I should go back. A soft reason to leave."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "It's been great chatting. Let's grab lunch sometime this week.",
+       "meaning": {
+        "en": "grab lunch = have a quick, casual lunch.",
+        "ja": "grab lunch ＝ 気軽にランチする。",
+        "ja_en": "grab lunch = have a quick casual lunch."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "OK, I'm busy. Bye.",
+       "meaning": {
+        "en": "I'm busy. Bye. = ends it suddenly; good English, but it sounds like you're bored.",
+        "ja": "I'm busy. Bye. ＝ 突然終わる。英語は正しいが、退屈しているように聞こえる。",
+        "ja_en": "I'm busy. Bye. = ends it suddenly. Correct English, but sounds like you're bored."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it ends the chat too suddenly. Give a soft reason and a friendly close.",
+        "ja": "正しいですが、会話の終わり方が急すぎます。やわらかい理由と、親しみのある締めを言いましょう。",
+        "ja_en": "It's correct, but it ends the chat too suddenly. Give a soft reason and a friendly close.",
+        "ms": "Betul, tetapi ia menamatkan perbualan terlalu tiba-tiba. Beri sebab yang lembut dan penutup yang mesra."
+       },
+       "fix": "Anyway, I'd better get back to work. See you later!"
+      }
+     ]
+    },
+    {
+     "id": "soc-l25",
+     "kind": "pair",
+     "band": 4,
+     "context": "A colleague says your favourite team is overrated",
+     "options": [
+      {
+       "text": "I can see why you'd say that, but I'm not sure I agree. They've been brilliant since January.",
+       "meaning": {
+        "en": "I can see why you'd say that = accepts their view before disagreeing.",
+        "ja": "I can see why you'd say that ＝ 反対する前に相手の考えを認める。",
+        "ja_en": "I can see why you'd say that = accepts their view before disagreeing."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "You're wrong. They're the best team in the league.",
+       "meaning": {
+        "en": "You're wrong = a flat contradiction; good English, but it can start an argument.",
+        "ja": "You're wrong ＝ 真っ向からの否定。英語は正しいが、言い争いになりうる。",
+        "ja_en": "You're wrong = a flat contradiction. Correct English, but it can start an argument."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but \"You're wrong\" turns banter into an argument. Accept their view first, then disagree.",
+        "ja": "正しいですが、You're wrong だと冗談が言い争いになります。まず相手の考えを認めてから反対しましょう。",
+        "ja_en": "It's correct, but You're wrong turns joking into an argument. Accept their view first, then disagree.",
+        "ms": "Betul, tetapi \"You're wrong\" menukar gurauan menjadi pertengkaran. Terima pandangan mereka dahulu, kemudian tidak bersetuju."
+       },
+       "fix": "I can see why you'd say that, but I'm not sure I agree."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now speak for longer: lunch with a new colleague and a colleague's open house. Use the questions as a guide.",
+    "ja": "今度は長めに話します。新しい同僚とのランチと、同僚のオープンハウスです。質問を手がかりにしましょう。",
+    "ja_en": "Now speak longer. Lunch with a new colleague and a colleague's open house. Use the questions as clues.",
+    "ms": "Sekarang bercakap lebih lama: makan tengah hari dengan rakan sekerja baharu dan rumah terbuka rakan sekerja. Gunakan soalan sebagai panduan."
+   },
+   "teacher": {
+    "en": "Pairs: keep the chat going for two minutes. Every answer must add one detail and end with a question. Stop if there is a silence of five seconds.",
+    "ja": "ペアで2分間会話を続けます。答えには毎回詳しいことを1つ足し、最後に質問をします。5秒沈黙したら止めます。",
+    "ja_en": "In pairs, keep the conversation going for 2 minutes. Every answer adds one detail and ends with a question. Stop if there's 5 seconds of silence.",
+    "ms": "Berpasangan: teruskan perbualan selama dua minit. Setiap jawapan mesti menambah satu butiran dan berakhir dengan soalan. Berhenti jika senyap lima saat."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "soc-f1",
+     "band": 3,
+     "task": {
+      "en": "Lunch with a new colleague. Keep the chat going for two minutes, find two things you have in common, and suggest doing something together.",
+      "ja": "新しい同僚とランチです。2分間会話を続け、共通点を2つ見つけ、一緒に何かしようと提案しましょう。",
+      "ja_en": "Lunch with a new colleague. Keep the conversation going for 2 minutes, find two things in common, and suggest doing something together.",
+      "ms": "Makan tengah hari dengan rakan sekerja baharu. Teruskan perbualan selama dua minit, cari dua persamaan dan cadangkan melakukan sesuatu bersama."
+     },
+     "questions": [
+      "How will you start, and what safe topics will you choose?",
+      "How will you keep the chat going after each answer?",
+      "What will you suggest doing together?"
+     ],
+     "phrases": [
+      "So, how are you finding...?",
+      "Oh, really? I've heard...",
+      "What about you?",
+      "Me too!",
+      "Shall we... sometime?"
+     ],
+     "models": {
+      "2": "So, how are you finding the new office? I like it. Where are you from? Oh, really? I like Penang too. Do you like hiking? Me too! Shall we go hiking sometime?",
+      "3": "So, how are you finding the new office? I think the view is great. Where are you from originally? Oh, Penang! I've heard the food there is amazing. What do you do at the weekend? Really? I love hiking too. Shall we try a trail together one Saturday?",
+      "4": "So, how are you settling in? It takes a while to learn where everything is, doesn't it? You mentioned you're from Penang. I went last year for the food, and I'm still dreaming about the char kway teow. What do you usually get up to at weekends? Oh, you hike as well? I've done Bukit Tabur once, but I'd love to find something a bit gentler. Shall we get a small group together one Saturday?"
+     }
+    },
+    {
+     "id": "soc-f2",
+     "kind": "spot",
+     "band": 3,
+     "context": "Telling a colleague what you like about KL",
+     "options": [
+      {
+       "text": "My favourite thing about KL are the night markets.",
+       "meaning": {
+        "en": "is = the subject is 'my favourite thing', which is singular.",
+        "ja": "is ＝ 主語は my favourite thing で単数。",
+        "ja_en": "is = the subject is my favourite thing, singular."
+       },
+       "verdict": "wrong",
+       "error": "agreement",
+       "note": {
+        "en": "The subject is \"my favourite thing\", so the verb is \"is\": \"My favourite thing about KL is...\"",
+        "ja": "主語は my favourite thing なので動詞は is です：My favourite thing about KL is...",
+        "ja_en": "The subject is my favourite thing, so the verb is is: My favourite thing about KL is...",
+        "ms": "Subjeknya \"my favourite thing\", jadi kata kerjanya \"is\": \"My favourite thing about KL is...\""
+       },
+       "fix": "My favourite thing about KL is the night markets."
+      },
+      {
+       "text": "My favourite thing about KL is the night markets.",
+       "meaning": {
+        "en": "night markets = street markets that open in the evening.",
+        "ja": "night markets ＝ 夜に開く屋台の市場、ナイトマーケット。",
+        "ja_en": "night markets = street markets that open in the evening."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "What I like most about KL is the night markets.",
+       "meaning": {
+        "en": "What I like most = puts the focus on your favourite.",
+        "ja": "What I like most ＝ いちばん好きなものを強調する。",
+        "ja_en": "What I like most = puts the focus on your favourite."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "soc-f3",
+     "band": 4,
+     "task": {
+      "en": "A colleague invites you to their family's open house during the festive season. Greet the family, compliment the food, keep the conversation going and leave gracefully.",
+      "ja": "祝祭シーズンに同僚の家族のオープンハウスに招かれました。家族にあいさつし、料理をほめ、会話を続けて、上手に帰りましょう。",
+      "ja_en": "You're invited to a colleague's family open house in the festive season. Greet the family, praise the food, keep the conversation going, and leave gracefully.",
+      "ms": "Rakan sekerja menjemput anda ke rumah terbuka keluarganya semasa musim perayaan. Sapa keluarga, puji makanan, teruskan perbualan dan beredar dengan sopan."
+     },
+     "questions": [
+      "How will you greet your colleague's parents?",
+      "What will you say about the food, and what will you ask?",
+      "How will you leave without seeming in a hurry?"
+     ],
+     "phrases": [
+      "Thank you so much for having me.",
+      "This is delicious. What's it called?",
+      "Did you make it yourself?",
+      "I'd better be going, but...",
+      "Thank you again for a lovely afternoon."
+     ],
+     "models": {
+      "2": "Hello, thank you for having me. This food is delicious. What's it called? Did you make it? I'd better go now. Thank you very much.",
+      "3": "Hello, thank you so much for having me. Your home is beautiful. This is delicious. What's it called? Did you make it yourself? Wow, it must take hours. I'd better be going soon, but thank you again for a lovely afternoon.",
+      "4": "Hello, it's so kind of you to have me; Aiman has told me a lot about you. This is absolutely delicious. Is it a family recipe? I'd love to know how it's made, though I suspect mine wouldn't come close. I'm afraid I'd better be making a move, as I promised to drop by another colleague's house, but thank you again. It's been a really special afternoon."
+     }
+    },
+    {
+     "id": "soc-f4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Thanking your host",
+     "options": [
+      {
+       "text": "Thank you so much for invitation.",
+       "meaning": {
+        "en": "the invitation = the one they gave you, so 'the'.",
+        "ja": "the invitation ＝ 相手からのその招待なので the。",
+        "ja_en": "the invitation = the one they gave you, so the."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "Their invitation needs \"the\": \"Thank you so much for the invitation.\" Or: \"Thanks for inviting me.\"",
+        "ja": "相手からの招待には the をつけます：Thank you for the invitation. または Thanks for inviting me.",
+        "ja_en": "Their invitation takes the: Thank you for the invitation. Or: Thanks for inviting me.",
+        "ms": "Jemputan mereka memerlukan \"the\": \"Thank you for the invitation.\" Atau: \"Thanks for inviting me.\""
+       },
+       "fix": "Thank you so much for the invitation."
+      },
+      {
+       "text": "Thank you so much for the invitation.",
+       "meaning": {
+        "en": "invitation = the request to come to an event.",
+        "ja": "invitation ＝ 招待。",
+        "ja_en": "invitation = being asked to come to an event."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Thanks so much for inviting me. I had a wonderful time.",
+       "meaning": {
+        "en": "had a wonderful time = really enjoyed it.",
+        "ja": "had a wonderful time ＝ とても楽しかった。",
+        "ja_en": "had a wonderful time = really enjoyed it."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "Look back at today's rules, then do the five-item exit check.",
+    "ja": "今日のルールをふり返ってから、5問の確認テストをしましょう。",
+    "ja_en": "Look back at today's rules, then do the five-question check test.",
+    "ms": "Lihat semula peraturan hari ini, kemudian buat semakan keluar lima soalan."
+   },
+   "teacher": {
+    "en": "Go back to the safe topics on the board. Ask each learner for one question on a topic that would keep a chat going.",
+    "ja": "板書した安全な話題に戻り、それぞれに会話が続く質問を1つずつ言ってもらいましょう。",
+    "ja_en": "Go back to the safe topics on the board, and have each person say one question on a topic that would keep a chat going.",
+    "ms": "Kembali kepada topik selamat di papan. Minta setiap pelajar satu soalan tentang topik yang dapat meneruskan perbualan."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "soc-m2",
+     "title": {
+      "en": "Today's five rules",
+      "ja": "今日の5つのルール",
+      "ja_en": "Today's five rules",
+      "ms": "Lima peraturan hari ini"
+     },
+     "points": [
+      {
+       "en": "Answer, add one detail, ask back: \"Yes, I love it! What about you?\"",
+       "ja": "答えて、詳しいことを1つ足し、聞き返す：Yes, I love it! What about you?",
+       "ja_en": "Answer, add one detail, ask back: Yes, I love it! What about you?",
+       "ms": "Jawab, tambah satu butiran, tanya semula: \"Yes, I love it! What about you?\""
+      },
+      {
+       "en": "Say no softly: thanks, sorry, a reason, another time.",
+       "ja": "やわらかく断る：お礼、おわび、理由、次の機会。",
+       "ja_en": "Decline softly: thanks, apology, reason, another time.",
+       "ms": "Tolak dengan lembut: terima kasih, maaf, sebab, masa lain."
+      },
+      {
+       "en": "Keep subjects: \"It was hot.\" \"I'll bring dessert.\" Questions need \"did\" and \"are\": \"What did you do?\" \"Where are you from?\"",
+       "ja": "主語を落とさない：It was hot. I'll bring dessert. 疑問文には did や are：What did you do? Where are you from?",
+       "ja_en": "Don't drop subjects: It was hot. I'll bring dessert. Questions need did and are: What did you do? Where are you from?",
+       "ms": "Kekalkan subjek: \"It was hot.\" \"I'll bring dessert.\" Soalan memerlukan \"did\" dan \"are\": \"What did you do?\" \"Where are you from?\""
+      },
+      {
+       "en": "Katakana traps: excited (not tension), good luck (not fight), at my own pace (not my-pace), sensitive (not naive).",
+       "ja": "カタカナの落とし穴：excited（tension ではない）、good luck（fight ではない）、at my own pace（my-pace ではない）、sensitive（naive ではない）。",
+       "ja_en": "Katakana traps: excited (not tension), good luck (not fight), at my own pace (not my-pace), sensitive (not naive).",
+       "ms": "Perangkap katakana: excited (bukan tension), good luck (bukan fight), at my own pace (bukan my-pace), sensitive (bukan naive)."
+      },
+      {
+       "en": "Avoid very personal questions at first: start with work, home towns, food and weekends.",
+       "ja": "最初はとても個人的な質問を避ける：仕事、出身地、食べ物、週末から始める。",
+       "ja_en": "At first, avoid very personal questions. Start with work, home towns, food and weekends.",
+       "ms": "Elakkan soalan yang sangat peribadi pada mulanya: mulakan dengan kerja, kampung halaman, makanan dan hujung minggu."
+      }
+     ]
+    },
+    {
+     "id": "soc-e1",
+     "kind": "pair",
+     "band": 2,
+     "context": "Talking about a trip next week",
+     "options": [
+      {
+       "text": "I'm so excited about the trip!",
+       "meaning": {
+        "en": "excited about = looking forward to it with energy.",
+        "ja": "excited about ＝ わくわくしている。",
+        "ja_en": "excited about = looking forward to it eagerly."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "My tension is so high about the trip!",
+       "meaning": {
+        "en": "excited = テンションが高い; 'tension' means stress.",
+        "ja": "excited ＝ テンションが高い。tension はストレス。",
+        "ja_en": "excited = tenshon ga takai. tension means stress."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "For テンションが高い, say \"I'm so excited\". \"Tension\" means stress.",
+        "ja": "テンションが高いは I'm so excited と言います。tension はストレスのことです。",
+        "ja_en": "For 'high tension', say I'm so excited. tension means stress.",
+        "ms": "Untuk テンションが高い, sebut \"I'm so excited\". \"Tension\" bermaksud tekanan."
+       },
+       "fix": "I'm so excited about the trip!"
+      }
+     ]
+    },
+    {
+     "id": "soc-e2",
+     "kind": "pair",
+     "band": 2,
+     "context": "Declining an invitation for tonight",
+     "options": [
+      {
+       "text": "Thanks so much, but I can't make it tonight. Next time!",
+       "meaning": {
+        "en": "can't make it = can't come; thanks and 'next time' keep it warm.",
+        "ja": "can't make it ＝ 行けない。お礼と next time で温かく。",
+        "ja_en": "can't make it = can't come. Thanks and next time keep it warm."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I can't. I'm busy.",
+       "meaning": {
+        "en": "I'm busy = a bare reason; good English, but cold to a friend.",
+        "ja": "I'm busy ＝ そっけない理由。英語は正しいが、友人には冷たい。",
+        "ja_en": "I'm busy = a curt reason. Correct English, but cold to a friend."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but cold. Add thanks and another time: \"Thanks so much, but I can't make it. Next time!\"",
+        "ja": "正しいですが冷たいです。お礼と次の機会を足しましょう：Thanks so much, but I can't make it. Next time!",
+        "ja_en": "It's correct but cold. Add thanks and another time: Thanks so much, but I can't make it. Next time!",
+        "ms": "Betul, tetapi dingin. Tambah terima kasih dan masa lain: \"Thanks so much, but I can't make it. Next time!\""
+       },
+       "fix": "Thanks so much, but I can't make it tonight. Next time!"
+      }
+     ]
+    },
+    {
+     "id": "soc-e3",
+     "kind": "choice",
+     "band": 3,
+     "context": "A colleague asks: \"How long have you lived here?\"",
+     "prompt": "Which answers work?",
+     "options": [
+      {
+       "text": "About two years.",
+       "meaning": {
+        "en": "About two years = a short, natural answer.",
+        "ja": "About two years ＝ 短く自然な答え。",
+        "ja_en": "About two years = a short natural answer."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I've been here for about two years now, and I love it.",
+       "meaning": {
+        "en": "I've been here for = from my arrival until now.",
+        "ja": "I've been here for ＝ 来てから今まで。",
+        "ja_en": "I've been here for = from arrival up to now."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "I live here for two years.",
+       "meaning": {
+        "en": "I've lived here for = up to now, so the present perfect.",
+        "ja": "I've lived here for ＝ 今までなので現在完了。",
+        "ja_en": "I've lived here for = up to now, so present perfect."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "For \"how long up to now\", use the present perfect: \"I've lived here for two years.\"",
+        "ja": "「今までどのくらい」は現在完了を使います：I've lived here for two years.",
+        "ja_en": "For 'how long up to now', use the present perfect: I've lived here for two years.",
+        "ms": "Untuk \"berapa lama sehingga sekarang\", gunakan present perfect: \"I've lived here for two years.\""
+       },
+       "fix": "I've lived here for two years."
+      }
+     ]
+    },
+    {
+     "id": "soc-e4",
+     "kind": "spot",
+     "band": 3,
+     "context": "Inviting a new colleague to karaoke",
+     "options": [
+      {
+       "text": "Come to karaoke with us! Is really fun.",
+       "meaning": {
+        "en": "It's = English needs a subject: 'It's really fun.'",
+        "ja": "It's ＝ 英語には主語が必要：It's really fun。",
+        "ja_en": "It's = English needs a subject: It's really fun."
+       },
+       "verdict": "wrong",
+       "error": "dropped_subject",
+       "note": {
+        "en": "Add \"it\": \"It's really fun.\"",
+        "ja": "it を入れましょう：It's really fun.",
+        "ja_en": "Put in it: It's really fun.",
+        "ms": "Tambah \"it\": \"It's really fun.\""
+       },
+       "fix": "Come to karaoke with us! It's really fun."
+      },
+      {
+       "text": "Come to karaoke with us! It's really fun.",
+       "meaning": {
+        "en": "really fun = very enjoyable.",
+        "ja": "really fun ＝ とても楽しい。",
+        "ja_en": "really fun = very enjoyable."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Why don't you come to karaoke with us? It's really fun, and nobody minds if you can't sing.",
+       "meaning": {
+        "en": "Why don't you…? = a friendly invitation; 'nobody minds' = it's not a problem.",
+        "ja": "Why don't you…? ＝ 気さくな誘い。nobody minds ＝ だれも気にしない。",
+        "ja_en": "Why don't you…? = a friendly invitation. nobody minds = no one cares."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "soc-e5",
+     "kind": "slip",
+     "band": 2,
+     "context": "Ryo invites Mei Ling for dim sum",
+     "options": [
+      {
+       "text": "Hi Mei Ling, are you free on Saturday?",
+       "meaning": {
+        "en": "free = not busy, with time.",
+        "ja": "free ＝ 空いている、暇。",
+        "ja_en": "free = not busy, available."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "A few of us are going for dim sum.",
+       "meaning": {
+        "en": "going for dim sum = going out to eat dim sum.",
+        "ja": "going for dim sum ＝ 飲茶を食べに行く。",
+        "ja_en": "going for dim sum = going out to eat dim sum."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "The restaurant open at ten.",
+       "meaning": {
+        "en": "opens = 'the restaurant' is one place, so add -s.",
+        "ja": "opens ＝ the restaurant は1つなので -s をつける。",
+        "ja_en": "opens = the restaurant is one place, so add -s."
+       },
+       "verdict": "wrong",
+       "error": "agreement",
+       "note": {
+        "en": "\"The restaurant\" is singular, so add -s: \"The restaurant opens at ten.\"",
+        "ja": "the restaurant は単数なので -s をつけます：The restaurant opens at ten.",
+        "ja_en": "the restaurant is singular, so add -s: The restaurant opens at ten.",
+        "ms": "\"The restaurant\" tunggal, jadi tambah -s: \"The restaurant opens at ten.\""
+       },
+       "fix": "The restaurant opens at ten."
+      },
+      {
+       "text": "Let me know if you'd like to come!",
+       "meaning": {
+        "en": "Let me know = tell me your answer.",
+        "ja": "Let me know ＝ 返事を教えて。",
+        "ja_en": "Let me know = tell me your answer."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese 開きます is the same for one shop or many. In English, one restaurant \"opens\"; two restaurants \"open\".",
+      "ja": "日本語の「開きます」は店が1つでも複数でも同じです。英語では1軒なら opens、2軒なら open です。",
+      "ja_en": "Japanese 'hirakimasu' is the same for one shop or many. In English, one restaurant opens, two restaurants open.",
+      "ms": "開きます dalam bahasa Jepun sama untuk satu kedai atau banyak. Dalam bahasa Inggeris, satu restoran \"opens\"; dua restoran \"open\"."
+     }
+    }
+   ]
+  }
+ ]
+}

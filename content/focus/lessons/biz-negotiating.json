@@ -758,7 +758,7 @@
         "ja_en": "costs have = costs is plural, so have, not has."
        },
        "verdict": "wrong",
-       "error": "plural",
+       "error": "agreement",
        "note": {
         "en": "\"Costs\" is plural, so the verb is \"have\": \"our costs have increased\".",
         "ja": "costs は複数なので動詞は have です：our costs have increased。",
@@ -1134,13 +1134,14 @@
        "verdict": "wrong",
        "error": "preposition",
        "note": {
-        "en": "\"Reply\" needs \"to\" before a person: \"reply to you\". Or say \"We'll get back to you by Friday.\"",
-        "ja": "人の前の reply には to が必要です：reply to you。または We'll get back to you by Friday. と言います。",
-        "ja_en": "reply needs to before a person: reply to you. Or say We'll get back to you by Friday.",
-        "ms": "\"Reply\" memerlukan \"to\" sebelum orang: \"reply to you\". Atau sebut \"We'll get back to you by Friday.\""
+        "en": "\"Reply you\" is heard in Malaysia and around Asia. Standard English says \"reply to you\", or \"We'll get back to you by Friday.\"",
+        "ja": "「reply you」はマレーシアやアジア各地で耳にしますが、標準的な英語では reply to you、または We'll get back to you by Friday. と言います。",
+        "ja_en": "\"reply you\" is heard in Malaysia and around Asia, but standard English says reply to you, or We'll get back to you by Friday.",
+        "ms": "\"Reply you\" kedengaran di Malaysia dan di seluruh Asia. Bahasa Inggeris standard menyebut \"reply to you\", atau \"We'll get back to you by Friday.\""
        },
        "fix": "We'll get back to you by Friday.",
-       "review": "\"Reply you\" is common in Malaysian English, so local colleagues may not see it as an error; standard British English needs \"reply to you\"."
+       "review": "\"Reply you\" is common in Malaysian English, so local colleagues may not see it as an error; standard British English needs \"reply to you\".",
+       "decision": "Keep wrong (Sam, 28 Nov 2026)."
       },
       {
        "text": "We'll reply by Friday.",
