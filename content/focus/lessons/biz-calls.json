@@ -1,0 +1,1807 @@
+{
+ "id": "biz-calls",
+ "group": "business",
+ "icon": "📞",
+ "order": 5,
+ "title": {
+  "en": "Phone and online calls",
+  "ja": "電話とオンライン通話",
+  "ja_en": "Phone and online calls",
+  "ms": "Panggilan telefon dan dalam talian"
+ },
+ "summary": {
+  "en": "Start a call, check you have understood, ask someone to repeat, deal with a bad connection and close politely, with colleagues, clients and suppliers.",
+  "ja": "電話を始め、理解を確認し、くり返しを頼み、つながりが悪いときに対応し、ていねいに終える。同僚・顧客・取引先との通話です。",
+  "ja_en": "Start a call, check understanding, ask for repetition, handle a bad connection, and finish politely. Calls with colleagues, customers and business partners.",
+  "ms": "Mulakan panggilan, semak kefahaman, minta ulang, tangani sambungan yang lemah dan tutup dengan sopan, bersama rakan sekerja, pelanggan dan pembekal."
+ },
+ "goal": {
+  "en": "Make and take a work call: say who you are and why you are calling, check the details, cope when you can't hear, and close it well.",
+  "ja": "仕事の電話をかけたり受けたりできる。名乗って用件を言い、詳細を確認し、聞こえないときに対応し、上手に終えられる。",
+  "ja_en": "You can make and take work calls. You can give your name and purpose, check details, deal with not being able to hear, and finish well.",
+  "ms": "Membuat dan menjawab panggilan kerja: sebut siapa anda dan sebab menelefon, semak butiran, atasi apabila tidak dapat mendengar, dan tutup dengan baik."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Talk about the calls you make at work. Then two quick pairs and a call opening with one slip.",
+    "ja": "仕事でかける電話について話しましょう。そのあと短い2択2問と、ミスが1つある通話の始め方です。",
+    "ja_en": "Let's talk about the calls you make at work. After that, two short two-choice questions and a call opening with one mistake.",
+    "ms": "Bercakap tentang panggilan yang anda buat di tempat kerja. Kemudian dua pasangan pantas dan satu pembukaan panggilan yang ada kesilapan."
+   },
+   "teacher": {
+    "en": "Ask: which is harder, a phone call or a video call? Why? Collect one problem to solve by the end of the lesson.",
+    "ja": "「電話とビデオ通話、どちらが難しい？なぜ？」と聞きましょう。レッスンの最後までに解決する問題を1つ集めます。",
+    "ja_en": "Ask 'Which is harder, phone calls or video calls? Why?' Collect one problem to solve by the end of the lesson.",
+    "ms": "Tanya: mana lebih sukar, panggilan telefon atau panggilan video? Mengapa? Kumpul satu masalah untuk diselesaikan sebelum pelajaran tamat."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "cal-w1",
+     "band": 2,
+     "task": {
+      "en": "Calls at work. Answer the three questions with examples.",
+      "ja": "仕事での通話。3つの質問に例を挙げて答えましょう。",
+      "ja_en": "Calls at work. Let's answer the three questions with examples.",
+      "ms": "Panggilan di tempat kerja. Jawab tiga soalan dengan contoh."
+     },
+     "questions": [
+      "Who do you call in English at work?",
+      "Do you prefer phone calls or video calls? Why?",
+      "What is the hardest part of a call in English for you?"
+     ],
+     "phrases": [
+      "I usually call...",
+      "I prefer... because...",
+      "The hardest part is...",
+      "I sometimes can't catch..."
+     ],
+     "models": {
+      "2": "I call our supplier in Penang and my manager in Osaka. I prefer video calls, because I can see the person. The hardest part is numbers. I sometimes can't catch them.",
+      "3": "I usually call our suppliers in Penang and Johor, and I join a video call with Osaka every week. I prefer video calls because I can see people's faces, so it's easier to follow. The hardest part is when the line is bad and I miss a number or a date.",
+      "4": "Most of my calls are with suppliers in Penang and Johor, plus a weekly video call with head office in Osaka. On balance I prefer video, because faces make it easier to follow, but phone calls are quicker. What I find hardest is a poor connection: if I miss a date or a quantity, I have to find a polite way to ask again without slowing everyone down."
+     }
+    },
+    {
+     "id": "cal-l01",
+     "kind": "pair",
+     "band": 2,
+     "context": "Calling a supplier's office",
+     "options": [
+      {
+       "text": "Could I speak to Mr Lim, please?",
+       "meaning": {
+        "en": "speak to = talk with someone; 'to' comes before the person.",
+        "ja": "speak to ＝ 人と話す。人の前に to。",
+        "ja_en": "speak to = talk with a person. to before the person."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Could I speak Mr Lim, please?",
+       "meaning": {
+        "en": "speak to = talk with; 'speak' needs 'to' before a person.",
+        "ja": "speak to ＝ ～と話す。人の前には to が必要。",
+        "ja_en": "speak to = talk with ~. to is needed before a person."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "To talk with a person, say \"speak to\": \"Could I speak to Mr Lim, please?\"",
+        "ja": "人と話すときは speak to と言います：Could I speak to Mr Lim, please?",
+        "ja_en": "When talking with a person, say speak to: Could I speak to Mr Lim, please?",
+        "ms": "Untuk bercakap dengan seseorang, sebut \"speak to\": \"Could I speak to Mr Lim, please?\""
+       },
+       "fix": "Could I speak to Mr Lim, please?"
+      }
+     ]
+    },
+    {
+     "id": "cal-l02",
+     "kind": "pair",
+     "band": 2,
+     "context": "The line is bad",
+     "options": [
+      {
+       "text": "Sorry, you're breaking up. Could you say that again?",
+       "meaning": {
+        "en": "you're breaking up = your voice keeps cutting out on the line.",
+        "ja": "you're breaking up ＝ 声がとぎれている。",
+        "ja_en": "you're breaking up = your voice keeps cutting out."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "What? Say again.",
+       "meaning": {
+        "en": "What? Say again. = a bare order; understood, but rude on a work call.",
+        "ja": "What? Say again. ＝ むき出しの命令。意味は通じるが、仕事の電話では失礼。",
+        "ja_en": "What? Say again. = a bare order. Understood, but rude on a work call."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "\"What?\" and a bare order sound rude at work. Explain and ask: \"Sorry, you're breaking up. Could you say that again?\"",
+        "ja": "仕事で What? やむき出しの命令は失礼に聞こえます。説明して頼みましょう：Sorry, you're breaking up. Could you say that again?",
+        "ja_en": "At work, What? and bare orders sound rude. Explain and ask: Sorry, you're breaking up. Could you say that again?",
+        "ms": "\"What?\" dan arahan terus kedengaran kasar di tempat kerja. Terangkan dan minta: \"Sorry, you're breaking up. Could you say that again?\""
+       },
+       "fix": "Sorry, you're breaking up. Could you say that again?",
+       "review": "\"Say again\" is standard radio and aviation English; here the issue is register on a business call, not grammar."
+      }
+     ]
+    },
+    {
+     "id": "cal-l03",
+     "kind": "slip",
+     "band": 2,
+     "context": "Yuki calls a supplier back",
+     "options": [
+      {
+       "text": "Hi Mr Chong, it's Yuki from Sakura Electronics.",
+       "meaning": {
+        "en": "it's Yuki = how you say who you are on the phone ('it's' or 'this is').",
+        "ja": "it's Yuki ＝ 電話で名乗る言い方（it's または this is）。",
+        "ja_en": "it's Yuki = how you give your name on the phone (it's or this is)."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I call you yesterday, but you were out.",
+       "meaning": {
+        "en": "yesterday = a finished time, so use the past: 'I called you yesterday'.",
+        "ja": "yesterday ＝ 終わった時なので過去形：I called you yesterday。",
+        "ja_en": "yesterday = a time that's over, so past: I called you yesterday."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "\"Yesterday\" needs the past simple: \"I called you yesterday.\" Say the \"-ed\" clearly.",
+        "ja": "yesterday には過去形が必要です：I called you yesterday. -ed をはっきり発音しましょう。",
+        "ja_en": "yesterday needs the past simple: I called you yesterday. Pronounce the -ed clearly.",
+        "ms": "\"Yesterday\" memerlukan past simple: \"I called you yesterday.\" Sebut \"-ed\" dengan jelas."
+       },
+       "fix": "I called you yesterday, but you were out."
+      },
+      {
+       "text": "Is now a good time to talk?",
+       "meaning": {
+        "en": "Is now a good time = a polite check before you start.",
+        "ja": "Is now a good time ＝ 話し始める前のていねいな確認。",
+        "ja_en": "Is now a good time = a polite check before starting."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "It's about the samples you sent last week.",
+       "meaning": {
+        "en": "It's about = says why you are calling.",
+        "ja": "It's about ＝ 電話の用件を言う。",
+        "ja_en": "It's about = says the reason for the call."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese adds a vowel after most consonants, so the short \"-ed\" in \"called\" is easy to lose in fast speech. Say it: \"I called\".",
+      "ja": "日本語ではほとんどの子音のあとに母音が入るため、速く話すと called の短い -ed が消えやすくなります。I called とはっきり言いましょう。",
+      "ja_en": "In Japanese a vowel comes after most consonants, so when speaking fast the short -ed of called tends to disappear. Say I called clearly.",
+      "ms": "Bahasa Jepun menambah vokal selepas kebanyakan konsonan, jadi \"-ed\" yang pendek dalam \"called\" mudah hilang apabila bercakap laju. Sebut: \"I called\"."
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Listen to a call with a supplier. Notice the highlighted phrases, then check what you noticed.",
+    "ja": "取引先との電話を聞きましょう。色のついた表現に注目してから、気づいたことを確認します。",
+    "ja_en": "Let's listen to a phone call with a business partner. Pay attention to the coloured expressions, then check what you noticed.",
+    "ms": "Dengar panggilan dengan pembekal. Perhatikan frasa yang ditonjolkan, kemudian semak apa yang anda perasan."
+   },
+   "teacher": {
+    "en": "Play the call (P). Ask: what does Kenji do when he misses the date? How does he close the call?",
+    "ja": "電話を再生（P）して「Kenji は日付を聞き逃したときどうした？どうやって電話を終えた？」と聞きましょう。",
+    "ja_en": "Play the call (P) and ask 'What did Kenji do when he missed the date? How did he end the call?'",
+    "ms": "Mainkan panggilan (P). Tanya: apa yang Kenji buat apabila dia terlepas tarikh? Bagaimana dia menutup panggilan?"
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "cal-m1",
+     "title": {
+      "en": "Checking a delivery date by phone",
+      "ja": "電話で納品日を確認する",
+      "ja_en": "Confirming a delivery date by phone",
+      "ms": "Menyemak tarikh penghantaran melalui telefon"
+     },
+     "lines": [
+      {
+       "speaker": "Kenji",
+       "text": "Hello, **this is** Kenji Sato from Sakura Electronics. **Could I speak to** Mr Lim, please?"
+      },
+      {
+       "speaker": "Mr Lim",
+       "text": "**Speaking.** Hi, Kenji."
+      },
+      {
+       "speaker": "Kenji",
+       "text": "Hi, Mr Lim. **I'm calling about** the April order."
+      },
+      {
+       "speaker": "Mr Lim",
+       "text": "Sure. We can ship it on the... sorry... the..."
+      },
+      {
+       "speaker": "Kenji",
+       "text": "**Sorry, you're breaking up.** **Did you say** the 12th **or** the 20th?"
+      },
+      {
+       "speaker": "Mr Lim",
+       "text": "The 12th. One, two."
+      },
+      {
+       "speaker": "Kenji",
+       "text": "**Just to check**, that's Monday the 12th of April. Great. **Thanks for your help.** **I'll send you an email to confirm.**"
+      },
+      {
+       "speaker": "Mr Lim",
+       "text": "Perfect. **Speak soon.**"
+      }
+     ],
+     "points": [
+      {
+       "en": "Start: say who you are and why you are calling: \"This is Kenji from... I'm calling about...\"",
+       "ja": "始め：名乗って用件を言う：This is Kenji from... I'm calling about...",
+       "ja_en": "Start: give your name and purpose: This is Kenji from... I'm calling about...",
+       "ms": "Mula: sebut siapa anda dan sebab menelefon: \"This is Kenji from... I'm calling about...\""
+      },
+      {
+       "en": "When you miss something, say why and ask: \"Sorry, you're breaking up. Could you say that again?\"",
+       "ja": "聞き逃したら理由を言って頼む：Sorry, you're breaking up. Could you say that again?",
+       "ja_en": "If you miss something, say why and ask: Sorry, you're breaking up. Could you say that again?",
+       "ms": "Apabila terlepas sesuatu, beri sebab dan minta: \"Sorry, you're breaking up. Could you say that again?\""
+      },
+      {
+       "en": "Give two choices to check a number: \"Did you say the 12th or the 20th?\"",
+       "ja": "数字は2択で確認する：Did you say the 12th or the 20th?",
+       "ja_en": "Check numbers with two choices: Did you say the 12th or the 20th?",
+       "ms": "Beri dua pilihan untuk menyemak nombor: \"Did you say the 12th or the 20th?\""
+      },
+      {
+       "en": "Read it back: \"Just to check, that's Monday the 12th of April.\"",
+       "ja": "復唱する：Just to check, that's Monday the 12th of April.",
+       "ja_en": "Repeat it back: Just to check, that's Monday the 12th of April.",
+       "ms": "Ulang semula: \"Just to check, that's Monday the 12th of April.\""
+      },
+      {
+       "en": "Close with thanks and the next step: \"Thanks for your help. I'll send you an email to confirm.\"",
+       "ja": "お礼と次の行動で終える：Thanks for your help. I'll send you an email to confirm.",
+       "ja_en": "Finish with thanks and the next action: Thanks for your help. I'll send you an email to confirm.",
+       "ms": "Tutup dengan terima kasih dan langkah seterusnya: \"Thanks for your help. I'll send you an email to confirm.\""
+      }
+     ]
+    },
+    {
+     "id": "cal-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "You didn't hear a number",
+     "prompt": "Which ways of asking again work?",
+     "options": [
+      {
+       "text": "Sorry, could you repeat the number?",
+       "meaning": {
+        "en": "repeat = say again; a clear, polite request.",
+        "ja": "repeat ＝ もう一度言う。はっきりしたていねいな依頼。",
+        "ja_en": "repeat = say again. A clear, polite request."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Sorry, I didn't catch that. Was it 15 or 50?",
+       "meaning": {
+        "en": "didn't catch that = didn't hear it; two choices make checking quick.",
+        "ja": "didn't catch that ＝ 聞き取れなかった。2択にすると確認が早い。",
+        "ja_en": "didn't catch that = couldn't hear it. Two choices make checking quick."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Sorry, I missed the last part. Could you go over the quantity again?",
+       "meaning": {
+        "en": "go over … again = repeat or explain it once more.",
+        "ja": "go over … again ＝ もう一度くり返す、説明する。",
+        "ja_en": "go over … again = repeat or explain once more."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Again, please.",
+       "meaning": {
+        "en": "Again, please = a bare request; too short and sharp on a client call.",
+        "ja": "Again, please ＝ むき出しの依頼。顧客との電話では短すぎてきつい。",
+        "ja_en": "Again, please = a bare request. Too short and sharp on a customer call."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Understood, but it sounds abrupt. Apologise and ask: \"Sorry, could you repeat the number?\"",
+        "ja": "意味は通じますが、ぶっきらぼうに聞こえます。謝ってから頼みましょう：Sorry, could you repeat the number?",
+        "ja_en": "It's understood, but sounds abrupt. Apologise and then ask: Sorry, could you repeat the number?",
+        "ms": "Difahami, tetapi kedengaran kasar. Minta maaf dan minta: \"Sorry, could you repeat the number?\""
+       },
+       "fix": "Sorry, could you repeat the number?"
+      }
+     ]
+    },
+    {
+     "id": "cal-l05",
+     "kind": "pair",
+     "band": 2,
+     "context": "Saying why you are calling",
+     "options": [
+      {
+       "text": "I'm calling about the April order.",
+       "meaning": {
+        "en": "calling about = the topic of your call.",
+        "ja": "calling about ＝ 電話の用件。",
+        "ja_en": "calling about = the topic of the call."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'm calling for the April order.",
+       "meaning": {
+        "en": "calling for = asking for or demanding; for the topic, say 'calling about'.",
+        "ja": "calling for ＝ 求める、要求する。用件なら calling about。",
+        "ja_en": "calling for = ask for, demand. For the topic, calling about."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "For the topic of a call, say \"calling about\". \"Calling for\" means asking for something.",
+        "ja": "電話の用件には calling about を使います。calling for は「～を求める」という意味です。",
+        "ja_en": "For the topic of a call, use calling about. calling for means 'ask for ~'.",
+        "ms": "Untuk topik panggilan, sebut \"calling about\". \"Calling for\" bermaksud meminta sesuatu."
+       },
+       "fix": "I'm calling about the April order."
+      }
+     ]
+    },
+    {
+     "id": "cal-l06",
+     "kind": "spot",
+     "band": 2,
+     "context": "Leaving a message for Mr Lim",
+     "options": [
+      {
+       "text": "Could you tell him to call back me?",
+       "meaning": {
+        "en": "call me back = with 'me', 'you' or 'him', the pronoun goes in the middle.",
+        "ja": "call me back ＝ me・you・him などの代名詞は間に入れる。",
+        "ja_en": "call me back = pronouns like me, you, him go in the middle."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "With a pronoun, put it inside the phrasal verb: \"call me back\", not \"call back me\".",
+        "ja": "代名詞は句動詞の間に入れます：call back me ではなく call me back。",
+        "ja_en": "Put a pronoun inside the phrasal verb: not call back me but call me back.",
+        "ms": "Dengan kata ganti nama, letakkan di tengah kata kerja frasa: \"call me back\", bukan \"call back me\"."
+       },
+       "fix": "Could you ask him to call me back?"
+      },
+      {
+       "text": "Could you ask him to call me back?",
+       "meaning": {
+        "en": "call me back = phone me again later.",
+        "ja": "call me back ＝ あとで折り返し電話する。",
+        "ja_en": "call me back = phone me again later."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Could you let him know I called, and ask him to call me back when he's free?",
+       "meaning": {
+        "en": "let him know = tell him; 'when he's free' gives him time.",
+        "ja": "let him know ＝ 伝える。when he's free で相手に余裕を与える。",
+        "ja_en": "let him know = tell him. when he's free gives him time."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "cal-l07",
+     "kind": "slip",
+     "band": 3,
+     "context": "Closing a call with a client",
+     "options": [
+      {
+       "text": "Thanks for your time today, Ms Lee.",
+       "meaning": {
+        "en": "Thanks for your time = a polite thank-you at the end of a call.",
+        "ja": "Thanks for your time ＝ 通話の終わりのていねいなお礼。",
+        "ja_en": "Thanks for your time = a polite thank-you at the end of a call."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'll send you a short summary this afternoon.",
+       "meaning": {
+        "en": "send you a summary = the next step, with a time.",
+        "ja": "send you a summary ＝ 次の行動を、時間とともに言う。",
+        "ja_en": "send you a summary = the next action, with a time."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "If you have any questions, please feel free to ask to me.",
+       "meaning": {
+        "en": "ask me = 'ask' takes the person directly, with no 'to'.",
+        "ja": "ask me ＝ ask は人を直接とり、to は不要。",
+        "ja_en": "ask me = ask takes the person directly. No to."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "\"Ask\" takes the person directly: \"please feel free to ask me\".",
+        "ja": "ask は人を直接目的語にとります：please feel free to ask me。",
+        "ja_en": "ask takes the person directly as its object: please feel free to ask me.",
+        "ms": "\"Ask\" terus diikuti orang: \"please feel free to ask me\"."
+       },
+       "fix": "If you have any questions, please feel free to ask me."
+      },
+      {
+       "text": "Have a good afternoon.",
+       "meaning": {
+        "en": "Have a good afternoon = a friendly way to end the call.",
+        "ja": "Have a good afternoon ＝ 電話を終える親しみのある言い方。",
+        "ja_en": "Have a good afternoon = a friendly way to end a call."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "In 私に聞いてください the particle に feels like \"to\", so \"ask to me\" slips out. English \"ask\" takes the person directly.",
+      "ja": "「私に聞いてください」の「に」が to のように感じられ、ask to me と言いがちです。英語の ask は人を直接とります。",
+      "ja_en": "The ni in 'please ask me' feels like to, so people tend to say ask to me. English ask takes the person directly.",
+      "ms": "Dalam 私に聞いてください, partikel に terasa seperti \"to\", jadi \"ask to me\" terkeluar. \"Ask\" dalam bahasa Inggeris terus diikuti orang."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Eighteen short items: starting a call, asking again, bad lines, checking details and closing. Read every explanation, even when you are right.",
+    "ja": "短い問題が18問：通話の始め方、聞き返し、つながりの悪さ、詳細の確認、終わり方。正解のときも、説明は全部読みましょう。",
+    "ja_en": "18 short questions: starting a call, asking again, bad connections, checking details, finishing. Even when you're right, read all the explanations.",
+    "ms": "Lapan belas soalan ringkas: memulakan panggilan, minta ulang, talian lemah, menyemak butiran dan menutup. Baca setiap penerangan, walaupun anda betul."
+   },
+   "teacher": {
+    "en": "Do two items as a \"phone call\": learners sit back to back and read the options aloud. It makes the listening problems real.",
+    "ja": "2問は「電話」形式で：背中合わせに座り、選択肢を声に出して読みます。聞き取りの難しさが実感できます。",
+    "ja_en": "Do two questions as a 'phone call'. Sit back to back and read the choices aloud. You can really feel how hard listening is.",
+    "ms": "Buat dua soalan sebagai \"panggilan telefon\": pelajar duduk membelakangi satu sama lain dan membaca pilihan dengan kuat. Masalah mendengar terasa nyata."
+   },
+   "steps": [
+    {
+     "id": "cal-l08",
+     "kind": "choice",
+     "band": 2,
+     "context": "Calling someone you haven't met",
+     "prompt": "Which openings work?",
+     "options": [
+      {
+       "text": "Hello, this is Kenji Sato from Sakura Electronics.",
+       "meaning": {
+        "en": "this is = how you say your name on the phone.",
+        "ja": "this is ＝ 電話で名乗る言い方。",
+        "ja_en": "this is = how you give your name on the phone."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Good morning. My name's Kenji Sato, and I'm calling from Sakura Electronics about your quote.",
+       "meaning": {
+        "en": "calling from … about = says where you are and why you are calling.",
+        "ja": "calling from … about ＝ どこからなぜ電話しているかを言う。",
+        "ja_en": "calling from … about = says where you're calling from and why."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Hi, Kenji Sato here, from Sakura Electronics. Ms Tan suggested I give you a call.",
+       "meaning": {
+        "en": "… suggested I give you a call = names who sent you; a warm start.",
+        "ja": "… suggested I give you a call ＝ 紹介者の名前を出す。温かい始め方。",
+        "ja_en": "… suggested I give you a call = mentions who introduced you. A warm start."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Hello, this is Kenji Sato from Sakura Electronics. I call about your quote.",
+       "meaning": {
+        "en": "I'm calling about = happening now, so the present continuous.",
+        "ja": "I'm calling about ＝ 今していることなので現在進行形。",
+        "ja_en": "I'm calling about = something happening now, so present continuous."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "For what you are doing right now, use \"I'm calling about...\", not \"I call\".",
+        "ja": "今していることには I call ではなく I'm calling about... を使います。",
+        "ja_en": "For something you're doing right now, use I'm calling about..., not I call.",
+        "ms": "Untuk apa yang sedang anda buat sekarang, gunakan \"I'm calling about...\", bukan \"I call\"."
+       },
+       "fix": "Hello, this is Kenji Sato from Sakura Electronics. I'm calling about your quote."
+      }
+     ]
+    },
+    {
+     "id": "cal-l09",
+     "kind": "pair",
+     "band": 2,
+     "context": "The connection is bad",
+     "options": [
+      {
+       "text": "I think the connection is bad. I'll call you back in five minutes.",
+       "meaning": {
+        "en": "in five minutes = five minutes from now.",
+        "ja": "in five minutes ＝ 今から5分後。",
+        "ja_en": "in five minutes = five minutes from now."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I think the connection is bad. I'll call you back after five minutes.",
+       "meaning": {
+        "en": "in five minutes = five minutes from now; 'after' needs another event.",
+        "ja": "in five minutes ＝ 今から5分後。after は別の出来事のあと。",
+        "ja_en": "in five minutes = five minutes from now. after needs another event."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "For time from now, say \"in\": \"I'll call you back in five minutes.\" (5分後に → in five minutes)",
+        "ja": "今からの時間には in を使います：I'll call you back in five minutes.（5分後に → in five minutes）",
+        "ja_en": "For time from now, use in: I'll call you back in five minutes. (5 minutes later → in five minutes)",
+        "ms": "Untuk masa dari sekarang, sebut \"in\": \"I'll call you back in five minutes.\" (5分後に → in five minutes)"
+       },
+       "fix": "I think the connection is bad. I'll call you back in five minutes."
+      }
+     ]
+    },
+    {
+     "id": "cal-l10",
+     "kind": "spot",
+     "band": 3,
+     "context": "Checking the day of a meeting",
+     "options": [
+      {
+       "text": "Just to check: you said the meeting will be in Monday?",
+       "meaning": {
+        "en": "on Monday = days take 'on'; 'in' is for months and years.",
+        "ja": "on Monday ＝ 曜日には on。in は月や年に使う。",
+        "ja_en": "on Monday = days take on. in is for months and years."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Days take \"on\": \"on Monday\". Use \"in\" for months and years.",
+        "ja": "曜日には on を使います：on Monday。in は月や年に使います。",
+        "ja_en": "Days take on: on Monday. Use in for months and years.",
+        "ms": "Hari menggunakan \"on\": \"on Monday\". Gunakan \"in\" untuk bulan dan tahun."
+       },
+       "fix": "Just to check: you said the meeting will be on Monday?"
+      },
+      {
+       "text": "Just to check: did you say the meeting is on Monday?",
+       "meaning": {
+        "en": "Just to check = a polite way to make sure you heard right.",
+        "ja": "Just to check ＝ 聞き間違いがないかていねいに確かめる。",
+        "ja_en": "Just to check = a polite way to make sure you heard correctly."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Can I just check I've got that right? The meeting's on Monday.",
+       "meaning": {
+        "en": "got that right = understood it correctly.",
+        "ja": "got that right ＝ 正しく理解した。",
+        "ja_en": "got that right = understood correctly."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "cal-l11",
+     "kind": "choice",
+     "band": 3,
+     "context": "You can hardly hear the other person",
+     "prompt": "Which ones work?",
+     "options": [
+      {
+       "text": "Sorry, could you speak up a little?",
+       "meaning": {
+        "en": "speak up = speak more loudly.",
+        "ja": "speak up ＝ もっと大きな声で話す。",
+        "ja_en": "speak up = speak in a louder voice."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Sorry, you're a bit quiet. Could you move closer to the mic?",
+       "meaning": {
+        "en": "a bit quiet = not loud enough; mic = microphone.",
+        "ja": "a bit quiet ＝ 声が少し小さい。mic ＝ マイク。",
+        "ja_en": "a bit quiet = voice is a little low. mic = microphone."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "You've gone a bit faint on my end. Could you check your mic?",
+       "meaning": {
+        "en": "faint = very quiet; 'on my end' = on my side of the call.",
+        "ja": "faint ＝ とても小さい（音）。on my end ＝ こちら側では。",
+        "ja_en": "faint = very quiet (sound). on my end = on this side."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Sorry, your voice is small. Could you speak up?",
+       "meaning": {
+        "en": "quiet = not loud; 'small' (from 声が小さい) is not used for a voice's volume.",
+        "ja": "quiet ＝ 音が小さい。「声が小さい」の small は音量には使わない。",
+        "ja_en": "quiet = not loud. The small from 'voice is small' isn't used for volume."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "English doesn't call a quiet voice \"small\". Say \"you're a bit quiet\" or \"I can't hear you very well\".",
+        "ja": "英語では小さな声を small とは言いません。you're a bit quiet や I can't hear you very well と言いましょう。",
+        "ja_en": "In English a low voice isn't called small. Say you're a bit quiet or I can't hear you very well.",
+        "ms": "Bahasa Inggeris tidak menyebut suara perlahan sebagai \"small\". Sebut \"you're a bit quiet\" atau \"I can't hear you very well\"."
+       },
+       "fix": "Sorry, you're a bit quiet. Could you speak up?",
+       "review": "\"Your voice is small\" is a literal translation of 声が小さい rather than a grammar error; listeners will understand it, though it is not idiomatic."
+      }
+     ]
+    },
+    {
+     "id": "cal-l12",
+     "kind": "pair",
+     "band": 2,
+     "context": "A client speaks quickly",
+     "options": [
+      {
+       "text": "Could you speak a bit more slowly, please?",
+       "meaning": {
+        "en": "a bit more slowly = a little slower; 'a bit' softens it.",
+        "ja": "a bit more slowly ＝ もう少しゆっくり。a bit でやわらげる。",
+        "ja_en": "a bit more slowly = a little slower. a bit softens it."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Speak slowly.",
+       "meaning": {
+        "en": "Speak slowly = a bare order; good English, but rude to a client.",
+        "ja": "Speak slowly ＝ むき出しの命令。英語としては正しいが、顧客には失礼。",
+        "ja_en": "Speak slowly = a bare order. Correct as English, but rude to a customer."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but a bare order sounds rude to a client. Ask: \"Could you speak a bit more slowly, please?\"",
+        "ja": "文法は正しいですが、顧客にむき出しの命令は失礼です。Could you speak a bit more slowly, please? と頼みましょう。",
+        "ja_en": "The grammar is correct, but a bare order to a customer is rude. Ask with Could you speak a bit more slowly, please?",
+        "ms": "Tatabahasanya betul, tetapi arahan terus kedengaran kasar kepada pelanggan. Minta: \"Could you speak a bit more slowly, please?\""
+       },
+       "fix": "Could you speak a bit more slowly, please?"
+      }
+     ]
+    },
+    {
+     "id": "cal-l13",
+     "kind": "slip",
+     "band": 2,
+     "context": "Aisyah leaves a voicemail",
+     "options": [
+      {
+       "text": "Hi Mr Wong, it's Aisyah from Sakura Electronics.",
+       "meaning": {
+        "en": "it's Aisyah = says who is calling on a voicemail.",
+        "ja": "it's Aisyah ＝ 留守電で誰からかを言う。",
+        "ja_en": "it's Aisyah = says who's calling on voicemail."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'm calling about the March invoice.",
+       "meaning": {
+        "en": "calling about = the reason for the call.",
+        "ja": "calling about ＝ 電話の用件。",
+        "ja_en": "calling about = the purpose of the call."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Please call me back when you have a time.",
+       "meaning": {
+        "en": "have time = be free; 'time' meaning free time has no 'a'.",
+        "ja": "have time ＝ 時間がある。「空き時間」の time に a はつけない。",
+        "ja_en": "have time = have free time. time meaning free time takes no a."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "\"Time\" meaning free time is uncountable: \"when you have time\". \"Have a time\" means something else.",
+        "ja": "「空き時間」の意味の time は不可算です：when you have time。have a time は別の意味になります。",
+        "ja_en": "time meaning free time is uncountable: when you have time. have a time has a different meaning.",
+        "ms": "\"Time\" bermaksud masa lapang tidak boleh dikira: \"when you have time\". \"Have a time\" bermaksud lain."
+       },
+       "fix": "Please call me back when you have time."
+      },
+      {
+       "text": "My number is 012 345 6789. Thanks!",
+       "meaning": {
+        "en": "My number is = gives your phone number; say the digits slowly.",
+        "ja": "My number is ＝ 電話番号を伝える。数字はゆっくり言う。",
+        "ja_en": "My number is = gives your phone number. Say the digits slowly."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese has no articles, so it is hard to know when a noun takes \"a\". \"Time\" meaning free time never does.",
+      "ja": "日本語には冠詞がないので、名詞に a がつくかどうか判断しにくいものです。「空き時間」の time には a をつけません。",
+      "ja_en": "Japanese has no articles, so it's hard to judge whether a noun takes a. time meaning free time doesn't take a.",
+      "ms": "Bahasa Jepun tiada artikel, jadi sukar tahu bila kata nama perlu \"a\". \"Time\" bermaksud masa lapang tidak pernah menggunakannya."
+     }
+    },
+    {
+     "id": "cal-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "Checking you understood a request",
+     "prompt": "Which ways of checking work?",
+     "options": [
+      {
+       "text": "So, you need the report by Friday. Is that right?",
+       "meaning": {
+        "en": "Is that right? = asks the other person to confirm.",
+        "ja": "Is that right? ＝ 相手に確認してもらう。",
+        "ja_en": "Is that right? = asks the other person to confirm."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Just to make sure I've understood: you need the report by Friday?",
+       "meaning": {
+        "en": "make sure I've understood = check before you act.",
+        "ja": "make sure I've understood ＝ 行動する前に確かめる。",
+        "ja_en": "make sure I've understood = check before acting."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Let me read that back to you: the report, in English and Japanese, by Friday.",
+       "meaning": {
+        "en": "read that back = repeat the details so the other person can check them.",
+        "ja": "read that back ＝ 相手が確認できるよう詳細を復唱する。",
+        "ja_en": "read that back = repeat the details so the other person can check."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "So, you need report by Friday. Is that right?",
+       "meaning": {
+        "en": "the report = the one you both know about; it needs 'the'.",
+        "ja": "the report ＝ 2人とも知っている報告書。the が必要。",
+        "ja_en": "the report = the report you both know. the is needed."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "A singular noun you both know needs \"the\": \"you need the report by Friday\".",
+        "ja": "2人とも知っている単数名詞には the が必要です：you need the report by Friday。",
+        "ja_en": "A singular noun you both know needs the: you need the report by Friday.",
+        "ms": "Kata nama tunggal yang kedua-dua pihak tahu memerlukan \"the\": \"you need the report by Friday\"."
+       },
+       "fix": "So, you need the report by Friday. Is that right?"
+      }
+     ]
+    },
+    {
+     "id": "cal-l15",
+     "kind": "pair",
+     "band": 3,
+     "context": "Ravi joins a video call late",
+     "options": [
+      {
+       "text": "Hi Ravi, we've just started. We're looking at the budget.",
+       "meaning": {
+        "en": "we've just started = started a moment ago; 'just' goes after 'have'.",
+        "ja": "we've just started ＝ たった今始めた。just は have のあと。",
+        "ja_en": "we've just started = started just now. just comes after have."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Hi Ravi, we just have started. We're looking at the budget.",
+       "meaning": {
+        "en": "have just started = 'just' goes between 'have' and the verb.",
+        "ja": "have just started ＝ just は have と動詞の間。",
+        "ja_en": "have just started = just goes between have and the verb."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "\"Just\" goes between \"have\" and the verb: \"we've just started\".",
+        "ja": "just は have と動詞の間に置きます：we've just started。",
+        "ja_en": "Put just between have and the verb: we've just started.",
+        "ms": "\"Just\" diletakkan antara \"have\" dan kata kerja: \"we've just started\"."
+       },
+       "fix": "Hi Ravi, we've just started. We're looking at the budget."
+      }
+     ]
+    },
+    {
+     "id": "cal-l16",
+     "kind": "spot",
+     "band": 2,
+     "context": "Mr Lim is not in the office",
+     "options": [
+      {
+       "text": "Sorry, Mr Lim is out now. Can I take message?",
+       "meaning": {
+        "en": "take a message = write down what the caller wants to say; it needs 'a'.",
+        "ja": "take a message ＝ 伝言を受ける。a が必要。",
+        "ja_en": "take a message = take a message. a is needed."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "\"Message\" is countable: \"Can I take a message?\"",
+        "ja": "message は可算名詞です：Can I take a message?",
+        "ja_en": "message is a countable noun: Can I take a message?",
+        "ms": "\"Message\" boleh dikira: \"Can I take a message?\""
+       },
+       "fix": "Sorry, Mr Lim is out at the moment. Can I take a message?"
+      },
+      {
+       "text": "Sorry, Mr Lim is out at the moment. Can I take a message?",
+       "meaning": {
+        "en": "out at the moment = not in the office now.",
+        "ja": "out at the moment ＝ 今は外出中。",
+        "ja_en": "out at the moment = out of the office right now."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'm afraid Mr Lim's away from his desk. Would you like to leave a message?",
+       "meaning": {
+        "en": "away from his desk = not at his place right now; 'I'm afraid' is polite.",
+        "ja": "away from his desk ＝ 今は席にいない。I'm afraid はていねい。",
+        "ja_en": "away from his desk = not at his seat right now. I'm afraid is polite."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "cal-l17",
+     "kind": "choice",
+     "band": 2,
+     "context": "Ending a call with a supplier",
+     "prompt": "Which ways of closing work?",
+     "options": [
+      {
+       "text": "Thanks for calling. Bye for now.",
+       "meaning": {
+        "en": "Bye for now = a friendly goodbye; we will speak again.",
+        "ja": "Bye for now ＝ 親しみのあるさようなら。また話す前提。",
+        "ja_en": "Bye for now = a friendly goodbye. Assumes you'll speak again."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Thanks for your help, Mr Lim. Speak soon.",
+       "meaning": {
+        "en": "Speak soon = we will talk again soon; warm and natural.",
+        "ja": "Speak soon ＝ またすぐ話しましょう。温かく自然。",
+        "ja_en": "Speak soon = let's talk again soon. Warm and natural."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Great, I think that covers everything. I'll let you get on.",
+       "meaning": {
+        "en": "let you get on = let you go back to your work; a polite way to close.",
+        "ja": "let you get on ＝ 相手を仕事に戻らせる。ていねいな締め方。",
+        "ja_en": "let you get on = let the other person get back to work. A polite way to close."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "OK, finished. Bye.",
+       "meaning": {
+        "en": "OK, finished = a bare end; good English, but cold to a supplier.",
+        "ja": "OK, finished ＝ そっけない終わり方。英語としては正しいが、取引先には冷たい。",
+        "ja_en": "OK, finished = a curt ending. Correct as English, but cold to a business partner."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but it sounds cold. Thank them first: \"Thanks for your help, Mr Lim. Speak soon.\"",
+        "ja": "文法は正しいですが、冷たく聞こえます。まずお礼を言いましょう：Thanks for your help, Mr Lim. Speak soon.",
+        "ja_en": "The grammar is correct, but it sounds cold. First say thanks: Thanks for your help, Mr Lim. Speak soon.",
+        "ms": "Tatabahasanya betul, tetapi kedengaran dingin. Ucap terima kasih dahulu: \"Thanks for your help, Mr Lim. Speak soon.\""
+       },
+       "fix": "Thanks for your help, Mr Lim. Speak soon."
+      }
+     ]
+    },
+    {
+     "id": "cal-l18",
+     "kind": "slip",
+     "band": 3,
+     "context": "Kenji calls a client about a problem",
+     "options": [
+      {
+       "text": "Hi Ms Lee, thanks for picking up.",
+       "meaning": {
+        "en": "picking up = answering the phone.",
+        "ja": "picking up ＝ 電話に出る。",
+        "ja_en": "picking up = answering the phone."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'm afraid there's a problem with your shipment.",
+       "meaning": {
+        "en": "I'm afraid there's = a gentle way to give bad news.",
+        "ja": "I'm afraid there's ＝ 悪い知らせをやわらかく伝える。",
+        "ja_en": "I'm afraid there's = a soft way to give bad news."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "The container arrived to Port Klang yesterday.",
+       "meaning": {
+        "en": "arrive at / in = reach a place; 'arrive' never takes 'to'.",
+        "ja": "arrive at / in ＝ 場所に着く。arrive に to はつかない。",
+        "ja_en": "arrive at / in = reach a place. arrive never takes to."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "\"Arrive\" takes \"at\" or \"in\", not \"to\": \"The container arrived at Port Klang yesterday.\"",
+        "ja": "arrive は to ではなく at や in をとります：The container arrived at Port Klang yesterday.",
+        "ja_en": "arrive takes at or in, not to: The container arrived at Port Klang yesterday.",
+        "ms": "\"Arrive\" menggunakan \"at\" atau \"in\", bukan \"to\": \"The container arrived at Port Klang yesterday.\""
+       },
+       "fix": "The container arrived at Port Klang yesterday."
+      },
+      {
+       "text": "We're checking the paperwork now.",
+       "meaning": {
+        "en": "paperwork = the documents, such as the customs forms.",
+        "ja": "paperwork ＝ 税関の書類などの書類。",
+        "ja_en": "paperwork = documents such as customs forms."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "In 港に着いた the particle に feels like \"to\", but \"arrive\" takes \"at\" (or \"in\" for a city or country).",
+      "ja": "「港に着いた」の「に」は to のように感じますが、arrive は at（都市や国なら in）をとります。",
+      "ja_en": "The ni in 'arrived at the port' feels like to, but arrive takes at (in for a city or country).",
+      "ms": "Dalam 港に着いた, partikel に terasa seperti \"to\", tetapi \"arrive\" menggunakan \"at\" (atau \"in\" untuk bandar atau negara)."
+     }
+    },
+    {
+     "id": "cal-l19",
+     "kind": "pair",
+     "band": 3,
+     "context": "A video call freezes",
+     "options": [
+      {
+       "text": "Sorry, you froze for a moment. Could you go back to the last slide?",
+       "meaning": {
+        "en": "froze = the picture stopped moving; past simple of 'freeze'.",
+        "ja": "froze ＝ 画面が止まった。freeze の過去形。",
+        "ja_en": "froze = the picture stopped. Past tense of freeze."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Sorry, you were freezing for a moment. Could you go back to the last slide?",
+       "meaning": {
+        "en": "you were freezing = you felt very cold; for the screen, 'you froze'.",
+        "ja": "you were freezing ＝ とても寒かった。画面なら you froze。",
+        "ja_en": "you were freezing = you were very cold. For the screen, you froze."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "\"You were freezing\" means you felt very cold. For a stuck screen, use the past simple: \"you froze\".",
+        "ja": "you were freezing は「とても寒かった」の意味です。画面が止まったなら過去形 you froze を使います。",
+        "ja_en": "you were freezing means 'you were very cold'. If the screen stopped, use past simple you froze.",
+        "ms": "\"You were freezing\" bermaksud anda rasa sangat sejuk. Untuk skrin tersekat, gunakan past simple: \"you froze\"."
+       },
+       "fix": "Sorry, you froze for a moment. Could you go back to the last slide?"
+      }
+     ]
+    },
+    {
+     "id": "cal-l20",
+     "kind": "choice",
+     "band": 4,
+     "context": "You miss the price on a client call",
+     "prompt": "Which requests work?",
+     "options": [
+      {
+       "text": "Sorry? Could you say the price again?",
+       "meaning": {
+        "en": "Sorry? = a short, polite 'I didn't hear'; then the request.",
+        "ja": "Sorry? ＝ 「聞こえませんでした」の短くていねいな言い方。そのあと依頼。",
+        "ja_en": "Sorry? = a short polite 'I didn't hear'. Then the request."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Sorry, I missed the last part. Could you repeat the price?",
+       "meaning": {
+        "en": "missed the last part = didn't hear the end.",
+        "ja": "missed the last part ＝ 最後の部分を聞き逃した。",
+        "ja_en": "missed the last part = didn't hear the end."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Sorry, you cut out just as you mentioned the price. Could you run through that again?",
+       "meaning": {
+        "en": "cut out = the sound stopped; run through = go over it again.",
+        "ja": "cut out ＝ 音がとぎれた。run through ＝ もう一度説明する。",
+        "ja_en": "cut out = the sound broke off. run through = explain once more."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Sorry, could you once more say the price?",
+       "meaning": {
+        "en": "say the price once more = 'once more' goes at the end.",
+        "ja": "say the price once more ＝ once more は最後に置く。",
+        "ja_en": "say the price once more = once more goes at the end."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "Put \"once more\" or \"again\" at the end: \"Could you say the price once more?\"",
+        "ja": "once more や again は最後に置きます：Could you say the price once more?",
+        "ja_en": "Put once more or again at the end: Could you say the price once more?",
+        "ms": "Letakkan \"once more\" atau \"again\" di akhir: \"Could you say the price once more?\""
+       },
+       "fix": "Sorry, could you say the price once more?"
+      }
+     ]
+    },
+    {
+     "id": "cal-l21",
+     "kind": "spot",
+     "band": 3,
+     "context": "Arranging to talk again",
+     "options": [
+      {
+       "text": "Can we talk again on tomorrow morning?",
+       "meaning": {
+        "en": "tomorrow morning = no preposition before 'tomorrow', 'next' or 'this'.",
+        "ja": "tomorrow morning ＝ tomorrow・next・this の前に前置詞はつけない。",
+        "ja_en": "tomorrow morning = no preposition before tomorrow, next, this."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "No \"on\" before \"tomorrow\", \"next\" or \"this\": \"Can we talk again tomorrow morning?\"",
+        "ja": "tomorrow・next・this の前に on はつけません：Can we talk again tomorrow morning?",
+        "ja_en": "Don't put on before tomorrow, next, this: Can we talk again tomorrow morning?",
+        "ms": "Tiada \"on\" sebelum \"tomorrow\", \"next\" atau \"this\": \"Can we talk again tomorrow morning?\""
+       },
+       "fix": "Can we talk again tomorrow morning?"
+      },
+      {
+       "text": "Can we talk again tomorrow morning?",
+       "meaning": {
+        "en": "tomorrow morning = the morning of the next day; no preposition.",
+        "ja": "tomorrow morning ＝ 明日の朝。前置詞なし。",
+        "ja_en": "tomorrow morning = tomorrow morning. No preposition."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Shall we pick this up again tomorrow morning?",
+       "meaning": {
+        "en": "pick this up again = continue the discussion later.",
+        "ja": "pick this up again ＝ あとで話の続きをする。",
+        "ja_en": "pick this up again = continue the discussion later."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "cal-l22",
+     "kind": "pair",
+     "band": 2,
+     "context": "Answering a call from head office",
+     "options": [
+      {
+       "text": "Hello, Sakura Electronics, Aisyah speaking. How can I help?",
+       "meaning": {
+        "en": "Aisyah speaking = says who answered; 'How can I help?' invites the caller in.",
+        "ja": "Aisyah speaking ＝ 誰が出たかを言う。How can I help? で用件を促す。",
+        "ja_en": "Aisyah speaking = says who answered. How can I help? asks the purpose."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Hello. What do you want?",
+       "meaning": {
+        "en": "What do you want? = sounds annoyed; good English, but rude when answering.",
+        "ja": "What do you want? ＝ 迷惑そうに聞こえる。英語としては正しいが、電話に出るとき失礼。",
+        "ja_en": "What do you want? = sounds annoyed. Correct as English, but rude when answering."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but it sounds annoyed. Give your name and offer help: \"Aisyah speaking. How can I help?\"",
+        "ja": "文法は正しいですが、迷惑そうに聞こえます。名乗って手助けを申し出ましょう：Aisyah speaking. How can I help?",
+        "ja_en": "The grammar is correct, but it sounds annoyed. Give your name and offer help: Aisyah speaking. How can I help?",
+        "ms": "Tatabahasanya betul, tetapi kedengaran marah. Sebut nama dan tawarkan bantuan: \"Aisyah speaking. How can I help?\""
+       },
+       "fix": "Hello, Sakura Electronics, Aisyah speaking. How can I help?"
+      }
+     ]
+    },
+    {
+     "id": "cal-l23",
+     "kind": "slip",
+     "band": 2,
+     "context": "Kenji has a problem in an online meeting",
+     "options": [
+      {
+       "text": "Can everyone see my screen?",
+       "meaning": {
+        "en": "see my screen = check that screen sharing works.",
+        "ja": "see my screen ＝ 画面共有ができているか確認する。",
+        "ja_en": "see my screen = check screen sharing works."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Sorry, my laptop battery is nearly flat.",
+       "meaning": {
+        "en": "nearly flat = almost empty (a British way to talk about batteries).",
+        "ja": "nearly flat ＝ ほぼ空（電池についてのイギリス英語の言い方）。",
+        "ja_en": "nearly flat = almost empty (a British way of talking about batteries)."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Give me a minute. I need to find a consent.",
+       "meaning": {
+        "en": "socket = where you plug things in; 'consent' means permission.",
+        "ja": "socket ＝ プラグを差しこむところ。consent は「同意」の意味。",
+        "ja_en": "socket = where you plug in. consent means 'agreement'."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "In English \"consent\" means permission. For コンセント, say \"socket\" or \"power point\".",
+        "ja": "英語の consent は「同意・許可」です。コンセントは socket や power point と言います。",
+        "ja_en": "English consent means 'agreement, permission'. For an electrical outlet, say socket or power point.",
+        "ms": "Dalam bahasa Inggeris, \"consent\" bermaksud kebenaran. Untuk コンセント, sebut \"socket\" atau \"power point\"."
+       },
+       "fix": "Give me a minute. I need to find a socket."
+      },
+      {
+       "text": "OK, I'm back. Can you all hear me?",
+       "meaning": {
+        "en": "I'm back = I have returned to the call.",
+        "ja": "I'm back ＝ 通話に戻った。",
+        "ja_en": "I'm back = I've returned to the call."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "コンセント looks like an English word, but \"consent\" means permission. Say \"socket\" or \"power point\" (American English: \"outlet\").",
+      "ja": "コンセントは英語に見えますが、consent は「同意」という意味です。socket や power point（アメリカ英語では outlet）と言いましょう。",
+      "ja_en": "konsento looks like English, but consent means 'agreement'. Say socket or power point (in American English, outlet).",
+      "ms": "コンセント kelihatan seperti perkataan Inggeris, tetapi \"consent\" bermaksud kebenaran. Sebut \"socket\" atau \"power point\" (Inggeris Amerika: \"outlet\")."
+     }
+    },
+    {
+     "id": "cal-l24",
+     "kind": "choice",
+     "band": 3,
+     "context": "Someone calls and doesn't give a name",
+     "prompt": "Which questions work?",
+     "options": [
+      {
+       "text": "Sorry, who's calling, please?",
+       "meaning": {
+        "en": "who's calling = asks the caller's name politely.",
+        "ja": "who's calling ＝ 電話の相手の名前をていねいに聞く。",
+        "ja_en": "who's calling = politely asks the caller's name."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "May I ask who's calling?",
+       "meaning": {
+        "en": "May I ask = a more formal, very polite way to ask.",
+        "ja": "May I ask ＝ よりフォーマルでとてもていねいな聞き方。",
+        "ja_en": "May I ask = a more formal, very polite way to ask."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Who are you?",
+       "meaning": {
+        "en": "Who are you? = sounds suspicious; good English, but rude on a work phone.",
+        "ja": "Who are you? ＝ 疑っているように聞こえる。英語としては正しいが、仕事の電話では失礼。",
+        "ja_en": "Who are you? = sounds suspicious. Correct as English, but rude on a work phone."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but it sounds suspicious. On a work phone ask: \"May I ask who's calling?\"",
+        "ja": "文法は正しいですが、疑っているように聞こえます。仕事の電話では May I ask who's calling? と聞きましょう。",
+        "ja_en": "The grammar is correct, but it sounds suspicious. On a work phone, ask May I ask who's calling?",
+        "ms": "Tatabahasanya betul, tetapi kedengaran curiga. Di telefon kerja, tanya: \"May I ask who's calling?\""
+       },
+       "fix": "May I ask who's calling?"
+      }
+     ]
+    },
+    {
+     "id": "cal-l25",
+     "kind": "pair",
+     "band": 4,
+     "context": "Wrapping up a long online meeting",
+     "options": [
+      {
+       "text": "I'm conscious of the time, so let's wrap it up there.",
+       "meaning": {
+        "en": "I'm conscious of the time = I know we are near the end; 'wrap it up' = finish.",
+        "ja": "I'm conscious of the time ＝ 時間が迫っていると気づいている。wrap it up ＝ 終える。",
+        "ja_en": "I'm conscious of the time = I'm aware time is short. wrap it up = finish."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "I'm conscious of the time, so let's wrap up it there.",
+       "meaning": {
+        "en": "wrap it up = with 'it', the pronoun goes inside the phrasal verb.",
+        "ja": "wrap it up ＝ it は句動詞の間に入れる。",
+        "ja_en": "wrap it up = it goes inside the phrasal verb."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "A pronoun goes inside a phrasal verb: \"wrap it up\", not \"wrap up it\".",
+        "ja": "代名詞は句動詞の間に入れます：wrap up it ではなく wrap it up。",
+        "ja_en": "Pronouns go inside phrasal verbs: not wrap up it but wrap it up.",
+        "ms": "Kata ganti nama diletakkan di tengah kata kerja frasa: \"wrap it up\", bukan \"wrap up it\"."
+       },
+       "fix": "I'm conscious of the time, so let's wrap it up there."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now speak for longer: two calls. Use the questions as a guide and check one detail in each call.",
+    "ja": "今度は長めに話します。通話を2つ。質問を手がかりに、それぞれの通話で詳細を1つ確認しましょう。",
+    "ja_en": "Now speak longer. Two calls. Use the questions as clues, and check one detail in each call.",
+    "ms": "Sekarang bercakap lebih lama: dua panggilan. Gunakan soalan sebagai panduan dan semak satu butiran dalam setiap panggilan."
+   },
+   "teacher": {
+    "en": "Pairs sit back to back. The listener plays a bad line once (mumble a number). Swap roles for the second call.",
+    "ja": "ペアで背中合わせに座ります。聞き手は1回、つながりの悪い役をします（数字をもごもご言う）。2つ目の通話で役を交代します。",
+    "ja_en": "Pairs sit back to back. The listener once plays a bad connection (mumble a number). Switch roles for the second call.",
+    "ms": "Berpasangan, duduk membelakangi satu sama lain. Pendengar berlakon talian lemah sekali (sebut nombor dengan tidak jelas). Bertukar peranan untuk panggilan kedua."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "cal-f1",
+     "band": 3,
+     "task": {
+      "en": "Call a supplier: some parts are late. Start the call, explain the problem, check the new delivery date and close politely.",
+      "ja": "取引先に電話します。部品が遅れています。電話を始め、問題を説明し、新しい納品日を確認して、ていねいに終えましょう。",
+      "ja_en": "Phone a business partner. Some parts are late. Start the call, explain the problem, check the new delivery date, and finish politely.",
+      "ms": "Telefon pembekal: beberapa alat ganti lewat. Mulakan panggilan, terangkan masalah, semak tarikh penghantaran baharu dan tutup dengan sopan."
+     },
+     "questions": [
+      "How will you say who you are and why you are calling?",
+      "How will you check the new date?",
+      "How will you close the call?"
+     ],
+     "phrases": [
+      "This is... from...",
+      "I'm calling about...",
+      "Did you say... or...?",
+      "Just to check, that's...",
+      "Thanks for your help. Speak soon."
+     ],
+     "models": {
+      "2": "Hello, this is Aisyah from Sakura Electronics. I'm calling about the parts for May. They are late. When can you send them? Did you say the 15th? OK, thank you. Bye.",
+      "3": "Hello, this is Aisyah from Sakura Electronics. I'm calling about the May order: the parts haven't arrived yet. Could you tell me when you can send them? Sorry, you're breaking up. Did you say the 15th or the 16th? Just to check, that's Thursday the 15th. Thanks for your help. I'll send you an email to confirm.",
+      "4": "Hi Mr Chong, it's Aisyah from Sakura Electronics. Is now a good time? I'm calling about the May parts, which are a few days late, and our line needs them by the 18th. Sorry, you cut out just as you gave the date. Was that the 15th or the 16th? Right, let me read that back: all 400 units, Thursday the 15th, to the Shah Alam plant. Great, I think that covers everything. I'll put it in an email and let you get on."
+     }
+    },
+    {
+     "id": "cal-f2",
+     "kind": "spot",
+     "band": 3,
+     "context": "Checking the new date",
+     "options": [
+      {
+       "text": "So the parts will arrive on 15th of May?",
+       "meaning": {
+        "en": "the 15th of May = a date said with 'of' needs 'the' before the number.",
+        "ja": "the 15th of May ＝ of を使う日付は数字の前に the が必要。",
+        "ja_en": "the 15th of May = dates with of need the before the number."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "When you say a date with \"of\", put \"the\" before the number: \"on the 15th of May\".",
+        "ja": "of を使って日付を言うときは、数字の前に the を置きます：on the 15th of May。",
+        "ja_en": "When saying a date with of, put the before the number: on the 15th of May.",
+        "ms": "Apabila menyebut tarikh dengan \"of\", letakkan \"the\" sebelum nombor: \"on the 15th of May\"."
+       },
+       "fix": "So the parts will arrive on the 15th of May?",
+       "review": "In writing and quick speech \"15th of May\" without \"the\" is common; the standard spoken form is \"the 15th of May\"."
+      },
+      {
+       "text": "So the parts will arrive on the 15th of May?",
+       "meaning": {
+        "en": "on the 15th of May = how British speakers often say a date aloud.",
+        "ja": "on the 15th of May ＝ イギリス英語でよく使う日付の言い方。",
+        "ja_en": "on the 15th of May = a common British way to say a date aloud."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "So we're looking at the 15th of May for the parts?",
+       "meaning": {
+        "en": "we're looking at = the date we are expecting; a natural way to check.",
+        "ja": "we're looking at ＝ 見込んでいる日付。自然な確認の言い方。",
+        "ja_en": "we're looking at = the expected date. A natural way to check."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "cal-f3",
+     "band": 4,
+     "task": {
+      "en": "A video call with head office in Osaka. The connection is poor and you miss an important number. Ask for it again, check it, and sum up before you close.",
+      "ja": "大阪本社とのビデオ通話です。つながりが悪く、大事な数字を聞き逃しました。もう一度頼み、確認し、終える前にまとめましょう。",
+      "ja_en": "A video call with the Osaka head office. The connection is bad and you missed an important number. Ask again, confirm it, and summarise before finishing.",
+      "ms": "Panggilan video dengan ibu pejabat di Osaka. Sambungan lemah dan anda terlepas satu nombor penting. Minta sekali lagi, semak, dan rumuskan sebelum menutup."
+     },
+     "questions": [
+      "What will you say when the picture freezes?",
+      "How will you check the number?",
+      "How will you sum up and close?"
+     ],
+     "phrases": [
+      "Sorry, you froze for a moment.",
+      "You cut out just as you...",
+      "Let me read that back:...",
+      "I'm conscious of the time, so...",
+      "I'll let you get on."
+     ],
+     "models": {
+      "2": "Sorry, you froze. Can you say the number again? 3,000 or 30,000? OK, 3,000. So, we need 3,000 units by June. Thank you. Bye.",
+      "3": "Sorry, you froze for a moment. Could you say the number again? Did you say 3,000 or 30,000? Just to make sure I've understood: you need 3,000 units by the end of June. I'll check with the factory and send you an update on Friday. Thanks, everyone.",
+      "4": "Sorry, you cut out just as you gave the target. Could you run through that again? Was it 3,000 or 30,000 units? Thanks. Let me read that back: 3,000 units, delivered in two batches, the first by the 15th of June. I'm conscious of the time, so I'll confirm with the factory and circulate an update by Friday. I'll let you all get on."
+     }
+    },
+    {
+     "id": "cal-f4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Closing a call",
+     "options": [
+      {
+       "text": "Talk to you on next week.",
+       "meaning": {
+        "en": "next week = no preposition before 'next'.",
+        "ja": "next week ＝ next の前に前置詞はつけない。",
+        "ja_en": "next week = no preposition before next."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "No \"on\" before \"next\": \"Talk to you next week.\"",
+        "ja": "next の前に on はつけません：Talk to you next week.",
+        "ja_en": "Don't put on before next: Talk to you next week.",
+        "ms": "Tiada \"on\" sebelum \"next\": \"Talk to you next week.\""
+       },
+       "fix": "Talk to you next week."
+      },
+      {
+       "text": "Talk to you next week.",
+       "meaning": {
+        "en": "Talk to you next week = a friendly goodbye with the next contact.",
+        "ja": "Talk to you next week ＝ 次の連絡を含んだ親しみのあるあいさつ。",
+        "ja_en": "Talk to you next week = a friendly goodbye mentioning the next contact."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Let's speak again next week. Have a good weekend.",
+       "meaning": {
+        "en": "Have a good weekend = a warm close before Saturday.",
+        "ja": "Have a good weekend ＝ 週末前の温かい締めのことば。",
+        "ja_en": "Have a good weekend = a warm closing before the weekend."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "Look back at today's phrases, then do the five-item exit check.",
+    "ja": "今日の表現をふり返ってから、5問の確認テストをしましょう。",
+    "ja_en": "Look back at today's expressions, then do the five-question check test.",
+    "ms": "Lihat semula frasa hari ini, kemudian buat semakan keluar lima soalan."
+   },
+   "teacher": {
+    "en": "Go back to the problem from the warm-up. Ask the room which phrase from today solves it.",
+    "ja": "ウォームアップで出た問題に戻り、今日のどの表現で解決できるかクラスに聞きましょう。",
+    "ja_en": "Go back to the problem from the warm-up and ask the class which of today's expressions solves it.",
+    "ms": "Kembali kepada masalah daripada sesi memanaskan badan. Tanya kelas frasa mana hari ini yang menyelesaikannya."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "cal-m2",
+     "title": {
+      "en": "Today's five rules",
+      "ja": "今日の5つのルール",
+      "ja_en": "Today's five rules",
+      "ms": "Lima peraturan hari ini"
+     },
+     "points": [
+      {
+       "en": "Start: \"This is... from... I'm calling about...\"",
+       "ja": "始め：This is... from... I'm calling about...",
+       "ja_en": "Start: This is... from... I'm calling about...",
+       "ms": "Mula: \"This is... from... I'm calling about...\""
+      },
+      {
+       "en": "Say why you missed it, then ask: \"Sorry, you're breaking up. Could you say that again?\"",
+       "ja": "聞き逃した理由を言ってから頼む：Sorry, you're breaking up. Could you say that again?",
+       "ja_en": "Say why you missed it, then ask: Sorry, you're breaking up. Could you say that again?",
+       "ms": "Sebut sebab terlepas, kemudian minta: \"Sorry, you're breaking up. Could you say that again?\""
+      },
+      {
+       "en": "Check numbers with two choices and read them back: \"Did you say 15 or 50?\"",
+       "ja": "数字は2択で確認して復唱する：Did you say 15 or 50?",
+       "ja_en": "Check numbers with two choices and repeat them back: Did you say 15 or 50?",
+       "ms": "Semak nombor dengan dua pilihan dan ulang semula: \"Did you say 15 or 50?\""
+      },
+      {
+       "en": "Pronouns go inside: \"call me back\", \"wrap it up\". Ask the person directly: \"ask me\".",
+       "ja": "代名詞は間に：call me back、wrap it up。人は直接：ask me。",
+       "ja_en": "Pronouns go in the middle: call me back, wrap it up. People directly: ask me.",
+       "ms": "Kata ganti nama di tengah: \"call me back\", \"wrap it up\". Tanya orang secara terus: \"ask me\"."
+      },
+      {
+       "en": "No bare orders: not \"Speak slowly\", but \"Could you speak a bit more slowly?\"",
+       "ja": "むき出しの命令はしない：Speak slowly ではなく Could you speak a bit more slowly?",
+       "ja_en": "No bare orders. Not Speak slowly, but Could you speak a bit more slowly?",
+       "ms": "Tiada arahan terus: bukan \"Speak slowly\", tetapi \"Could you speak a bit more slowly?\""
+      }
+     ]
+    },
+    {
+     "id": "cal-e1",
+     "kind": "pair",
+     "band": 2,
+     "context": "The line is bad",
+     "options": [
+      {
+       "text": "Sorry, could you say that again? The line is bad.",
+       "meaning": {
+        "en": "say that again = repeat what you just said.",
+        "ja": "say that again ＝ 今言ったことをもう一度言う。",
+        "ja_en": "say that again = repeat what you just said."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Sorry, could you say again that? The line is bad.",
+       "meaning": {
+        "en": "say that again = the object 'that' comes before 'again'.",
+        "ja": "say that again ＝ 目的語 that は again の前。",
+        "ja_en": "say that again = the object that comes before again."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "Put the object before \"again\": \"Could you say that again?\"",
+        "ja": "目的語は again の前に置きます：Could you say that again?",
+        "ja_en": "Put the object before again: Could you say that again?",
+        "ms": "Letakkan objek sebelum \"again\": \"Could you say that again?\""
+       },
+       "fix": "Sorry, could you say that again? The line is bad."
+      }
+     ]
+    },
+    {
+     "id": "cal-e2",
+     "kind": "pair",
+     "band": 3,
+     "context": "A client is speaking very fast",
+     "options": [
+      {
+       "text": "Sorry, could you slow down a little? I want to get the details right.",
+       "meaning": {
+        "en": "slow down a little = speak a bit more slowly; the reason makes it polite.",
+        "ja": "slow down a little ＝ 少しゆっくり話す。理由があるとていねいになる。",
+        "ja_en": "slow down a little = speak a little slower. Giving a reason makes it polite."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "You're speaking too fast.",
+       "meaning": {
+        "en": "You're speaking too fast = blames the speaker; good English, but rude to a client.",
+        "ja": "You're speaking too fast ＝ 相手を責めている。英語としては正しいが、顧客には失礼。",
+        "ja_en": "You're speaking too fast = blames the speaker. Correct as English, but rude to a customer."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but it blames the client. Ask and give a reason: \"Could you slow down a little? I want to get the details right.\"",
+        "ja": "文法は正しいですが、顧客を責めています。理由を添えて頼みましょう：Could you slow down a little? I want to get the details right.",
+        "ja_en": "The grammar is correct, but it blames the customer. Ask with a reason: Could you slow down a little? I want to get the details right.",
+        "ms": "Tatabahasanya betul, tetapi menyalahkan pelanggan. Minta dan beri sebab: \"Could you slow down a little? I want to get the details right.\""
+       },
+       "fix": "Sorry, could you slow down a little? I want to get the details right."
+      }
+     ]
+    },
+    {
+     "id": "cal-e3",
+     "kind": "choice",
+     "band": 3,
+     "context": "Checking a quantity",
+     "prompt": "Which ways of checking work?",
+     "options": [
+      {
+       "text": "Did you say fifteen or fifty?",
+       "meaning": {
+        "en": "fifteen or fifty = two choices that sound alike; easy to confirm.",
+        "ja": "fifteen or fifty ＝ 似た音の2択。確認しやすい。",
+        "ja_en": "fifteen or fifty = two similar-sounding choices. Easy to confirm."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Just to check, that's one-five, fifteen?",
+       "meaning": {
+        "en": "one-five = saying the digits makes the number clear.",
+        "ja": "one-five ＝ 数字を1つずつ言うと、はっきりする。",
+        "ja_en": "one-five = saying digits one by one makes it clear."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Just to check, you need fifteen box?",
+       "meaning": {
+        "en": "fifteen boxes = a number above one needs the plural ('-es' after 'x').",
+        "ja": "fifteen boxes ＝ 2以上の数には複数形（x のあとは -es）。",
+        "ja_en": "fifteen boxes = two or more needs the plural (-es after x)."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "After a number above one, the noun is plural: \"fifteen boxes\".",
+        "ja": "2以上の数のあとの名詞は複数形です：fifteen boxes。",
+        "ja_en": "After numbers of two or more, the noun is plural: fifteen boxes.",
+        "ms": "Selepas nombor lebih daripada satu, kata nama mesti jamak: \"fifteen boxes\"."
+       },
+       "fix": "Just to check, you need fifteen boxes?"
+      }
+     ]
+    },
+    {
+     "id": "cal-e4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Leaving a message",
+     "options": [
+      {
+       "text": "Please ask him to call back me this afternoon.",
+       "meaning": {
+        "en": "call me back = the pronoun 'me' goes inside the phrasal verb.",
+        "ja": "call me back ＝ 代名詞 me は句動詞の間。",
+        "ja_en": "call me back = the pronoun me goes inside the phrasal verb."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "The pronoun goes inside: \"call me back\".",
+        "ja": "代名詞は間に入れます：call me back。",
+        "ja_en": "Put the pronoun in the middle: call me back.",
+        "ms": "Kata ganti nama diletakkan di tengah: \"call me back\"."
+       },
+       "fix": "Please ask him to call me back this afternoon."
+      },
+      {
+       "text": "Please ask him to call me back this afternoon.",
+       "meaning": {
+        "en": "call me back = phone me again; 'this afternoon' gives the time.",
+        "ja": "call me back ＝ 折り返し電話する。this afternoon で時間を示す。",
+        "ja_en": "call me back = phone me again. this afternoon shows the time."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Could you ask him to give me a call back this afternoon?",
+       "meaning": {
+        "en": "give me a call back = a softer way to say 'call me back'.",
+        "ja": "give me a call back ＝ call me back のやわらかい言い方。",
+        "ja_en": "give me a call back = a softer way of saying call me back."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "cal-e5",
+     "kind": "slip",
+     "band": 3,
+     "context": "Ending a call with a supplier",
+     "options": [
+      {
+       "text": "Thanks for your help, Mr Lim.",
+       "meaning": {
+        "en": "Thanks for your help = a warm thank-you to close.",
+        "ja": "Thanks for your help ＝ 締めの温かいお礼。",
+        "ja_en": "Thanks for your help = a warm thank-you for closing."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'll send you an email to confirm the date.",
+       "meaning": {
+        "en": "to confirm = so there is a written record of it.",
+        "ja": "to confirm ＝ 書面で記録を残すため。",
+        "ja_en": "to confirm = so there's a written record."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "If anything changes, please tell to me.",
+       "meaning": {
+        "en": "tell me = 'tell' takes the person directly, with no 'to'.",
+        "ja": "tell me ＝ tell は人を直接とり、to は不要。",
+        "ja_en": "tell me = tell takes the person directly. No to."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "\"Tell\" takes the person directly: \"please tell me\" or \"please let me know\".",
+        "ja": "tell は人を直接目的語にとります：please tell me や please let me know。",
+        "ja_en": "tell takes the person directly: please tell me or please let me know.",
+        "ms": "\"Tell\" terus diikuti orang: \"please tell me\" atau \"please let me know\"."
+       },
+       "fix": "If anything changes, please let me know."
+      },
+      {
+       "text": "Speak soon. Bye.",
+       "meaning": {
+        "en": "Speak soon = we will talk again soon.",
+        "ja": "Speak soon ＝ またすぐ話しましょう。",
+        "ja_en": "Speak soon = let's talk again soon."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "As with \"ask\", the に in 私に伝えて feels like \"to\", so \"tell to me\" slips out. \"Tell\" takes the person directly.",
+      "ja": "ask と同じく、「私に伝えて」の「に」が to のように感じられ、tell to me と言いがちです。tell は人を直接とります。",
+      "ja_en": "Like ask, the ni in 'tell me' feels like to, so people tend to say tell to me. tell takes the person directly.",
+      "ms": "Sama seperti \"ask\", に dalam 私に伝えて terasa seperti \"to\", jadi \"tell to me\" terkeluar. \"Tell\" terus diikuti orang."
+     }
+    }
+   ]
+  }
+ ]
+}

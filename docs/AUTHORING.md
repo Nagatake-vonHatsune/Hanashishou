@@ -289,6 +289,9 @@ A lesson is a 25 to 30 minute plan built on a Focus pack (Sam's brief of 28 Nove
 phone or PC, or teacher-led in class view with the clicker. One JSON file per lesson; the file name is its `id`
 (`tenses-lesson`, ...). `pack` names the pack it deepens; the pack's screen then offers "Start the lesson". The build
 runs `npm run check:lessons`'s rules and fails on any error; run that command on its own for the counts per lesson.
+A lesson with `"group": "business"` (and no `pack`) is listed on Focus home under a "Business" heading, after the
+Focus lessons; `order` sets the order within the list. The four Business lessons (`biz-meetings`, `biz-calls`,
+`biz-numbers`, `biz-negotiating`; Sam's brief of 28 November 2026) are set in a Japanese company's office in Malaysia.
 
 **Five parts, in this order, with these minutes:** `warmup` 3, `input` 5, `controlled` 8 to 10, `freer` 8 to 10,
 `wrapup` 3. Each part has an `intro` (what to do), an optional `teacher` tip (shown in class view only) and `steps`.

@@ -122,7 +122,7 @@ export function buildLessons(ctx: Ctx): LessonMeta[] {
     if (l.pack && !ctx.packIds.includes(l.pack)) ctx.err(`focus/lessons/${l.id}.json`, `pack "${l.pack}" is not a Focus pack`);
     const s = res.stats[l.id];
     metas.push({
-      id: l.id, pack: l.pack, icon: l.icon, order: l.order, title: l.title, summary: l.summary, bands: s.bands, minutes: s.minutes,
+      id: l.id, pack: l.pack, ...(l.group ? { group: l.group } : {}), icon: l.icon, order: l.order, title: l.title, summary: l.summary, bands: s.bands, minutes: s.minutes,
       stages: l.stages.map((st) => ({ id: st.id, minutes: st.minutes })), items: s.items, options: s.options, wrong: s.wrong, blunt: s.blunt,
     });
     const outFile = path.join(ctx.out, 'focus', 'lessons', `${l.id}.json`);

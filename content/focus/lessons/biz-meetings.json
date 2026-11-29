@@ -1,0 +1,1787 @@
+{
+ "id": "biz-meetings",
+ "group": "business",
+ "icon": "👥",
+ "order": 4,
+ "title": {
+  "en": "Meetings: opinions and actions",
+  "ja": "会議：意見とアクション",
+  "ja_en": "Meetings: opinions and actions",
+  "ms": "Mesyuarat: pendapat dan tindakan"
+ },
+ "summary": {
+  "en": "Open a meeting, give your view, agree and disagree politely, and close with clear actions. Set in a Japanese company's office in Malaysia.",
+  "ja": "会議を始め、意見を言い、ていねいに賛成・反対し、はっきりしたアクションで締めくくります。舞台はマレーシアにある日系企業のオフィスです。",
+  "ja_en": "Start a meeting, say your opinion, politely agree and disagree, and close with clear actions. The setting is the office of a Japanese company in Malaysia.",
+  "ms": "Buka mesyuarat, beri pandangan, setuju dan tidak setuju dengan sopan, dan tutup dengan tindakan yang jelas. Latarnya pejabat syarikat Jepun di Malaysia."
+ },
+ "goal": {
+  "en": "Take part in a team meeting: give your view, disagree without sounding rude, and sum up who will do what by when.",
+  "ja": "チーム会議に参加し、意見を言い、失礼に聞こえずに反対し、誰が何をいつまでにするかをまとめられる。",
+  "ja_en": "You can take part in a team meeting, say your opinion, disagree without sounding rude, and summarise who does what by when.",
+  "ms": "Mengambil bahagian dalam mesyuarat pasukan: beri pandangan, tidak setuju tanpa kedengaran kasar, dan rumuskan siapa buat apa dan bila."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Talk about the meetings you have at work. Then two quick pairs and one opening with a slip.",
+    "ja": "仕事での会議について話しましょう。そのあと短い2択2問と、ミスが1つある会議の始め方です。",
+    "ja_en": "Let's talk about meetings at work. After that, two short two-choice questions and a meeting opening with one mistake.",
+    "ms": "Bercakap tentang mesyuarat di tempat kerja anda. Kemudian dua pasangan pantas dan satu pembukaan yang ada kesilapan."
+   },
+   "teacher": {
+    "en": "Ask two or three learners who leads their meetings and how they start. Note one real opening line to come back to.",
+    "ja": "2〜3人に、会議を誰が進めるか、どう始まるかを聞きましょう。実際の始め方を1つメモして、あとで使います。",
+    "ja_en": "Ask two or three people who runs their meetings and how they start. Note down one real way of starting and use it later.",
+    "ms": "Tanya dua atau tiga pelajar siapa yang mempengerusikan mesyuarat mereka dan bagaimana ia bermula. Catat satu ayat pembukaan sebenar untuk digunakan semula."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "mtg-w1",
+     "band": 2,
+     "task": {
+      "en": "Meetings at work. Answer the three questions with examples.",
+      "ja": "仕事での会議。3つの質問に例を挙げて答えましょう。",
+      "ja_en": "Meetings at work. Let's answer the three questions with examples.",
+      "ms": "Mesyuarat di tempat kerja. Jawab tiga soalan dengan contoh."
+     },
+     "questions": [
+      "What meetings do you have in a normal week?",
+      "Who usually leads them, and how do they start?",
+      "Is it easy for you to give your opinion in English? Why or why not?"
+     ],
+     "phrases": [
+      "We usually have...",
+      "It's led by...",
+      "It normally starts with...",
+      "I find it hard to..."
+     ],
+     "models": {
+      "2": "We have a team meeting every Monday. My manager leads it. It starts with last week's results. It is not easy for me to give my opinion, because people speak fast.",
+      "3": "We usually have a production meeting on Monday and a call with Osaka on Thursday. My manager leads them, and they normally start with the numbers from last week. I find it hard to give my opinion when everyone speaks quickly, so I prepare one or two points first.",
+      "4": "Most weeks there's a production meeting on Monday and a call with head office in Osaka on Thursday. My manager chairs both, and they open with a quick look at last week's figures. Giving my view in English is getting easier, but I still find it hard to jump in when the discussion moves fast, so I tend to prepare a point or two beforehand."
+     }
+    },
+    {
+     "id": "mtg-l01",
+     "kind": "pair",
+     "band": 2,
+     "context": "Opening the weekly meeting",
+     "options": [
+      {
+       "text": "Shall we get started? First, let's look at the agenda.",
+       "meaning": {
+        "en": "the agenda = the list of topics for this meeting; 'the' because everyone knows which one.",
+        "ja": "the agenda ＝ この会議の議題の一覧。どれのことか全員わかるので the。",
+        "ja_en": "the agenda = the list of topics for this meeting. Everyone knows which one, so the."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Shall we get started? First, let's look at agenda.",
+       "meaning": {
+        "en": "agenda = the list of topics; a singular countable noun, so it needs 'the' here.",
+        "ja": "agenda ＝ 議題の一覧。単数の可算名詞なので、ここでは the が必要。",
+        "ja_en": "agenda = the list of topics. A singular countable noun, so the is needed here."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "\"Agenda\" is a countable noun. Everyone knows which agenda, so say \"the agenda\".",
+        "ja": "agenda は可算名詞です。どの議題か全員わかっているので the agenda と言います。",
+        "ja_en": "agenda is a countable noun. Everyone knows which agenda, so you say the agenda.",
+        "ms": "\"Agenda\" ialah kata nama boleh dikira. Semua orang tahu agenda yang mana, jadi sebut \"the agenda\"."
+       },
+       "fix": "Shall we get started? First, let's look at the agenda."
+      }
+     ]
+    },
+    {
+     "id": "mtg-l02",
+     "kind": "pair",
+     "band": 2,
+     "context": "Giving your view on a delay",
+     "options": [
+      {
+       "text": "In my opinion, we should wait for the test results.",
+       "meaning": {
+        "en": "wait for = stay until something comes; 'wait' needs 'for' before the thing.",
+        "ja": "wait for ＝ 何かが来るまで待つ。待つ対象の前に for が必要。",
+        "ja_en": "wait for = wait until something comes. for is needed before the thing waited for."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "In my opinion, we should wait the test results.",
+       "meaning": {
+        "en": "wait = stay until something happens; it takes 'for' before what you wait for.",
+        "ja": "wait ＝ 何かが起きるまで待つ。待つものの前に for をつける。",
+        "ja_en": "wait = wait until something happens. Put for before the thing you wait for."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "\"Wait\" needs \"for\" before what you are waiting for: \"wait for the test results\".",
+        "ja": "wait のあと、待つ対象の前には for が必要です：wait for the test results。",
+        "ja_en": "After wait, for is needed before the thing you wait for: wait for the test results.",
+        "ms": "\"Wait\" memerlukan \"for\" sebelum perkara yang ditunggu: \"wait for the test results\"."
+       },
+       "fix": "In my opinion, we should wait for the test results."
+      }
+     ]
+    },
+    {
+     "id": "mtg-l03",
+     "kind": "slip",
+     "band": 2,
+     "context": "Kenji opens a project meeting",
+     "options": [
+      {
+       "text": "Good morning, everyone. Thanks for joining.",
+       "meaning": {
+        "en": "Thanks for joining = a friendly thank-you at the start of a meeting or call.",
+        "ja": "Thanks for joining ＝ 会議や通話の始めの親しみのあるお礼。",
+        "ja_en": "Thanks for joining = a friendly thank-you at the start of a meeting or call."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Today is our first review of the Penang project.",
+       "meaning": {
+        "en": "review = a meeting to check progress; 'our first' says which one.",
+        "ja": "review ＝ 進み具合を確認する会議。our first でどれかを示す。",
+        "ja_en": "review = a meeting to check progress. our first shows which one."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Is important to agree on the budget today.",
+       "meaning": {
+        "en": "It's important to… = English needs the subject 'it' at the start.",
+        "ja": "It's important to… ＝ 英語では文頭に主語 it が必要。",
+        "ja_en": "It's important to… = English needs the subject it at the start."
+       },
+       "verdict": "wrong",
+       "error": "dropped_subject",
+       "note": {
+        "en": "English needs a subject here: \"It's important to agree on the budget today.\"",
+        "ja": "英語ではここに主語が必要です：It's important to agree on the budget today.",
+        "ja_en": "In English a subject is needed here: It's important to agree on the budget today.",
+        "ms": "Bahasa Inggeris memerlukan subjek di sini: \"It's important to agree on the budget today.\""
+       },
+       "fix": "It's important to agree on the budget today."
+      },
+      {
+       "text": "Aisyah, could you start with the timeline?",
+       "meaning": {
+        "en": "could you start with = a polite way to hand over to the first speaker.",
+        "ja": "could you start with ＝ 最初の話し手にていねいに話を振る言い方。",
+        "ja_en": "could you start with = a polite way to pass to the first speaker."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "\"今日予算を決めることが大切です\" has no subject in Japanese, so \"it\" gets left out. English needs it: \"It's important to...\"",
+      "ja": "「今日予算を決めることが大切です」には主語がないので、it が抜けがちです。英語では It's important to... と主語を入れます。",
+      "ja_en": "'It is important to decide the budget today' has no subject in Japanese, so it tends to be dropped. In English, you put in the subject: It's important to...",
+      "ms": "\"今日予算を決めることが大切です\" tiada subjek dalam bahasa Jepun, jadi \"it\" sering tertinggal. Bahasa Inggeris memerlukannya: \"It's important to...\""
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Listen to a production meeting. Notice the highlighted phrases, then check what you noticed.",
+    "ja": "生産会議を聞きましょう。色のついた表現に注目してから、気づいたことを確認します。",
+    "ja_en": "Let's listen to a production meeting. Pay attention to the coloured expressions, then check what you noticed.",
+    "ms": "Dengar mesyuarat pengeluaran. Perhatikan frasa yang ditonjolkan, kemudian semak apa yang anda perasan."
+   },
+   "teacher": {
+    "en": "Play the meeting (P). Ask: how does Ravi disagree without sounding rude? What are the two actions at the end?",
+    "ja": "会議を再生（P）して「Ravi は失礼にならずにどう反対している？最後の2つのアクションは？」と聞きましょう。",
+    "ja_en": "Play the meeting (P) and ask 'How does Ravi disagree without being rude? What are the two actions at the end?'",
+    "ms": "Mainkan mesyuarat (P). Tanya: bagaimana Ravi tidak bersetuju tanpa kedengaran kasar? Apakah dua tindakan di akhir?"
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "mtg-m1",
+     "title": {
+      "en": "A weekly production meeting",
+      "ja": "週1回の生産会議",
+      "ja_en": "A once-a-week production meeting",
+      "ms": "Mesyuarat pengeluaran mingguan"
+     },
+     "lines": [
+      {
+       "speaker": "Ms Tan",
+       "text": "**Shall we get started?** **The main aim today is to** agree on the new shift plan."
+      },
+      {
+       "speaker": "Ms Tan",
+       "text": "Kenji, **what's your view**?"
+      },
+      {
+       "speaker": "Kenji",
+       "text": "**As I see it**, two shifts are enough until March."
+      },
+      {
+       "speaker": "Ravi",
+       "text": "**I see your point, but** the orders from Osaka are going up."
+      },
+      {
+       "speaker": "Yuki",
+       "text": "**I agree with** Ravi. **Could we** look at the order figures again?"
+      },
+      {
+       "speaker": "Ms Tan",
+       "text": "Good idea. **So, to sum up:** Ravi **will** send the figures **by** Thursday, and we'll decide on Friday."
+      }
+     ],
+     "points": [
+      {
+       "en": "Open and give the aim: \"Shall we get started? The main aim today is to...\"",
+       "ja": "始めて目的を言う：Shall we get started? The main aim today is to...",
+       "ja_en": "Start and say the purpose: Shall we get started? The main aim today is to...",
+       "ms": "Buka dan nyatakan tujuan: \"Shall we get started? The main aim today is to...\""
+      },
+      {
+       "en": "Ask for a view: \"What's your view?\", \"What do you think, Kenji?\"",
+       "ja": "意見を求める：What's your view?、What do you think, Kenji?",
+       "ja_en": "Ask for opinions: What's your view?, What do you think, Kenji?",
+       "ms": "Minta pandangan: \"What's your view?\", \"What do you think, Kenji?\""
+      },
+      {
+       "en": "Give a view: \"As I see it,...\", \"In my opinion,...\", \"I think we should...\"",
+       "ja": "意見を言う：As I see it,...、In my opinion,...、I think we should...",
+       "ja_en": "Say your opinion: As I see it,..., In my opinion,..., I think we should...",
+       "ms": "Beri pandangan: \"As I see it,...\", \"In my opinion,...\", \"I think we should...\""
+      },
+      {
+       "en": "Disagree politely: show you listened, then add \"but\": \"I see your point, but...\"",
+       "ja": "ていねいに反対する：聞いたことを示してから but を続ける：I see your point, but...",
+       "ja_en": "Disagree politely: show you listened, then continue with but: I see your point, but...",
+       "ms": "Tidak setuju dengan sopan: tunjukkan anda mendengar, kemudian tambah \"but\": \"I see your point, but...\""
+      },
+      {
+       "en": "Close with actions: who will do what, and by when: \"Ravi will send the figures by Thursday.\"",
+       "ja": "アクションで締める：誰が、何を、いつまでに：Ravi will send the figures by Thursday.",
+       "ja_en": "Close with actions: who, what, by when: Ravi will send the figures by Thursday.",
+       "ms": "Tutup dengan tindakan: siapa buat apa, dan bila: \"Ravi will send the figures by Thursday.\""
+      }
+     ]
+    },
+    {
+     "id": "mtg-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "Ms Tan asks what you think of her plan",
+     "prompt": "Which ways of disagreeing with your manager work?",
+     "options": [
+      {
+       "text": "I'm not sure I agree. Could we look at the costs first?",
+       "meaning": {
+        "en": "I'm not sure I agree = a soft 'no'; the question keeps the discussion open.",
+        "ja": "I'm not sure I agree ＝ やわらかい反対。質問で話し合いを続けられる。",
+        "ja_en": "I'm not sure I agree = a soft no. The question keeps the discussion going."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I see your point, but I think the costs might be too high.",
+       "meaning": {
+        "en": "I see your point, but = show you listened, then give your own view.",
+        "ja": "I see your point, but ＝ 聞いたことを示してから自分の意見を言う。",
+        "ja_en": "I see your point, but = show you listened, then say your own opinion."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "I take your point, although I'd question whether we can afford it this year.",
+       "meaning": {
+        "en": "I'd question whether = a polite, formal way to raise a doubt.",
+        "ja": "I'd question whether ＝ 疑問をていねいでフォーマルに示す言い方。",
+        "ja_en": "I'd question whether = a polite, formal way of showing a doubt."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "No, that's wrong. The costs are too high.",
+       "meaning": {
+        "en": "That's wrong = a flat 'no'; good English, but too blunt to say to your manager.",
+        "ja": "That's wrong ＝ きっぱりした否定。英語としては正しいが、上司にはストレートすぎる。",
+        "ja_en": "That's wrong = a flat denial. Correct as English, but too straight for your boss."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but \"That's wrong\" sounds rude to a manager. Show you listened first: \"I see your point, but...\"",
+        "ja": "文法は正しいですが、上司に That's wrong は失礼に聞こえます。まず聞いたことを示しましょう：I see your point, but...",
+        "ja_en": "The grammar is correct, but That's wrong sounds rude to a boss. First show you listened: I see your point, but...",
+        "ms": "Tatabahasanya betul, tetapi \"That's wrong\" kedengaran kasar kepada pengurus. Tunjukkan anda mendengar dahulu: \"I see your point, but...\""
+       },
+       "fix": "I see your point, but I think the costs are too high."
+      }
+     ]
+    },
+    {
+     "id": "mtg-l05",
+     "kind": "pair",
+     "band": 2,
+     "context": "Agreeing with a colleague",
+     "options": [
+      {
+       "text": "I agree with Ravi. The orders are going up.",
+       "meaning": {
+        "en": "agree with = share someone's view; use 'with' before a person.",
+        "ja": "agree with ＝ 人と同じ意見である。人の前には with。",
+        "ja_en": "agree with = have the same opinion as someone. with before a person."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I agree to Ravi. The orders are going up.",
+       "meaning": {
+        "en": "agree to = accept a plan or request; for a person, say 'agree with'.",
+        "ja": "agree to ＝ 計画や依頼を受け入れる。人には agree with。",
+        "ja_en": "agree to = accept a plan or request. For a person, agree with."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "You agree \"with\" a person and \"to\" a plan or request: \"I agree with Ravi.\"",
+        "ja": "人には agree with、計画や依頼には agree to を使います：I agree with Ravi.",
+        "ja_en": "For a person use agree with, for a plan or request agree to: I agree with Ravi.",
+        "ms": "Anda \"agree with\" seseorang dan \"agree to\" sesuatu rancangan atau permintaan: \"I agree with Ravi.\""
+       },
+       "fix": "I agree with Ravi."
+      }
+     ]
+    },
+    {
+     "id": "mtg-l06",
+     "kind": "spot",
+     "band": 2,
+     "context": "Asking a colleague for an opinion",
+     "options": [
+      {
+       "text": "Kenji, what do you think of new shift plan?",
+       "meaning": {
+        "en": "the new shift plan = the plan everyone is discussing; it needs 'the'.",
+        "ja": "the new shift plan ＝ 全員が話している計画。the が必要。",
+        "ja_en": "the new shift plan = the plan everyone is talking about. the is needed."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "A singular noun everyone knows needs \"the\": \"the new shift plan\".",
+        "ja": "全員が知っている単数名詞には the が必要です：the new shift plan。",
+        "ja_en": "A singular noun everyone knows needs the: the new shift plan.",
+        "ms": "Kata nama tunggal yang semua orang tahu memerlukan \"the\": \"the new shift plan\"."
+       },
+       "fix": "Kenji, what do you think of the new shift plan?"
+      },
+      {
+       "text": "Kenji, what do you think of the new shift plan?",
+       "meaning": {
+        "en": "what do you think of = asking for someone's opinion.",
+        "ja": "what do you think of ＝ 相手の意見を聞く。",
+        "ja_en": "what do you think of = asking for the other person's opinion."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Kenji, what's your view on the new shift plan?",
+       "meaning": {
+        "en": "your view on = your opinion about; a little more formal.",
+        "ja": "your view on ＝ ～についての意見。少しフォーマル。",
+        "ja_en": "your view on = your opinion about ~. A little more formal."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mtg-l07",
+     "kind": "slip",
+     "band": 3,
+     "context": "Ms Tan closes the meeting",
+     "options": [
+      {
+       "text": "So, to sum up, we're keeping two shifts until March.",
+       "meaning": {
+        "en": "to sum up = to give a short summary at the end.",
+        "ja": "to sum up ＝ 最後に短くまとめる。",
+        "ja_en": "to sum up = give a short summary at the end."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Ravi will send the order figures by Thursday.",
+       "meaning": {
+        "en": "will send … by Thursday = an action with an owner and a deadline.",
+        "ja": "will send … by Thursday ＝ 担当者と期限があるアクション。",
+        "ja_en": "will send … by Thursday = an action with a person in charge and a deadline."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "We'll need two more meeting before we decide.",
+       "meaning": {
+        "en": "two more meetings = a number above one needs the plural '-s'.",
+        "ja": "two more meetings ＝ 2以上の数には複数形 -s が必要。",
+        "ja_en": "two more meetings = numbers of two or more need the plural -s."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "After \"two more\", the noun is plural: \"two more meetings\".",
+        "ja": "two more のあとの名詞は複数形です：two more meetings。",
+        "ja_en": "The noun after two more is plural: two more meetings.",
+        "ms": "Selepas \"two more\", kata nama mesti jamak: \"two more meetings\"."
+       },
+       "fix": "We'll need two more meetings before we decide."
+      },
+      {
+       "text": "Thanks, everyone. Let's meet again next Friday.",
+       "meaning": {
+        "en": "Let's meet again = a friendly way to set the next meeting.",
+        "ja": "Let's meet again ＝ 次の会議を決める親しみのある言い方。",
+        "ja_en": "Let's meet again = a friendly way to set the next meeting."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese nouns do not change for one or many (会議 is the same), so the plural \"-s\" is easy to drop after numbers.",
+      "ja": "日本語の名詞は1つでも複数でも形が変わらない（「会議」は同じ）ので、数のあとで複数の -s が落ちやすくなります。",
+      "ja_en": "Japanese nouns don't change shape whether there is one or several ('meeting' is the same), so the plural -s tends to drop after numbers.",
+      "ms": "Kata nama Jepun tidak berubah untuk satu atau banyak (会議 tetap sama), jadi \"-s\" jamak mudah tertinggal selepas nombor."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Eighteen short items: opening, giving your view, agreeing, disagreeing, keeping on track and summing up. Read every explanation, even when you are right.",
+    "ja": "短い問題が18問：始め方、意見、賛成、反対、話を戻す、まとめる。正解のときも、説明は全部読みましょう。",
+    "ja_en": "18 short questions: opening, opinions, agreeing, disagreeing, getting back on track, summarising. Even when you're right, read all the explanations.",
+    "ms": "Lapan belas soalan ringkas: membuka, memberi pandangan, bersetuju, tidak bersetuju, kembali ke topik dan merumus. Baca setiap penerangan, walaupun anda betul."
+   },
+   "teacher": {
+    "en": "After each \"too blunt\" answer, ask the room for a softer version before you reveal the fix.",
+    "ja": "「ストレートすぎる」答えのあとは、修正を見せる前に、もっとやわらかい言い方をクラスに考えてもらいましょう。",
+    "ja_en": "After each 'too straight' answer, before showing the correction, have the class think of a softer way to say it.",
+    "ms": "Selepas setiap jawapan \"terlalu terus terang\", minta kelas cadangkan versi yang lebih lembut sebelum menunjukkan pembetulan."
+   },
+   "steps": [
+    {
+     "id": "mtg-l08",
+     "kind": "choice",
+     "band": 2,
+     "context": "Starting a meeting with a client",
+     "prompt": "Which openings work?",
+     "options": [
+      {
+       "text": "Good morning, everyone. Let's begin.",
+       "meaning": {
+        "en": "Let's begin = a short, clear way to start a meeting.",
+        "ja": "Let's begin ＝ 会議を始める短くはっきりした言い方。",
+        "ja_en": "Let's begin = a short, clear way to start a meeting."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Thank you all for coming. The purpose of today's meeting is to review the schedule.",
+       "meaning": {
+        "en": "The purpose of … is to = says why the meeting is happening.",
+        "ja": "The purpose of … is to ＝ 会議の目的を言う。",
+        "ja_en": "The purpose of … is to = says the purpose of the meeting."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Thanks for making the time. What I'd like us to come away with today is an agreed schedule.",
+       "meaning": {
+        "en": "come away with = leave having got something; a C1 way to state the aim.",
+        "ja": "come away with ＝ 何かを得て帰る。目的を言うC1の言い方。",
+        "ja_en": "come away with = leave having gained something. A C1 way of saying the aim."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Thank you all for coming. The purpose of today's meeting is to review schedule.",
+       "meaning": {
+        "en": "the schedule = the one this project has; a singular countable noun needs 'the'.",
+        "ja": "the schedule ＝ このプロジェクトのスケジュール。単数の可算名詞には the。",
+        "ja_en": "the schedule = this project's schedule. A singular countable noun takes the."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "\"Schedule\" is countable, and everyone knows which one: \"to review the schedule\".",
+        "ja": "schedule は可算名詞で、どれのことか全員わかっています：to review the schedule。",
+        "ja_en": "schedule is countable, and everyone knows which one: to review the schedule.",
+        "ms": "\"Schedule\" boleh dikira, dan semua orang tahu yang mana: \"to review the schedule\"."
+       },
+       "fix": "The purpose of today's meeting is to review the schedule."
+      }
+     ]
+    },
+    {
+     "id": "mtg-l09",
+     "kind": "pair",
+     "band": 2,
+     "context": "Interrupting in a meeting with a client",
+     "options": [
+      {
+       "text": "Sorry to interrupt, but could I add something?",
+       "meaning": {
+        "en": "Sorry to interrupt = a polite way to break in while someone is speaking.",
+        "ja": "Sorry to interrupt ＝ 話の途中でていねいに割り込む言い方。",
+        "ja_en": "Sorry to interrupt = a polite way to cut in while someone is talking."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Wait. I want to say something.",
+       "meaning": {
+        "en": "Wait. I want to = an order and a demand; too blunt in a client meeting.",
+        "ja": "Wait. I want to ＝ 命令と要求。顧客との会議ではストレートすぎる。",
+        "ja_en": "Wait. I want to = an order and a demand. Too straight for a meeting with a customer."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but \"Wait\" and \"I want to\" sound rude in a meeting. Say: \"Sorry to interrupt, but could I add something?\"",
+        "ja": "文法は正しいですが、会議で Wait や I want to は失礼に聞こえます。Sorry to interrupt, but could I add something? と言いましょう。",
+        "ja_en": "The grammar is correct, but in a meeting Wait and I want to sound rude. Say Sorry to interrupt, but could I add something?",
+        "ms": "Tatabahasanya betul, tetapi \"Wait\" dan \"I want to\" kedengaran kasar dalam mesyuarat. Sebut: \"Sorry to interrupt, but could I add something?\""
+       },
+       "fix": "Sorry to interrupt, but could I add something?"
+      }
+     ]
+    },
+    {
+     "id": "mtg-l10",
+     "kind": "spot",
+     "band": 3,
+     "context": "Giving your view on a new supplier",
+     "options": [
+      {
+       "text": "In my view, we should choose the Johor supplier. Last month they have delivered on time every week.",
+       "meaning": {
+        "en": "last month = a finished time, so use the past simple: 'they delivered'.",
+        "ja": "last month ＝ 終わった時間なので過去形：they delivered。",
+        "ja_en": "last month = a time that's over, so past simple: they delivered."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "With a finished time like \"last month\", use the past simple: \"Last month they delivered on time every week.\"",
+        "ja": "last month のような終わった時には過去形を使います：Last month they delivered on time every week.",
+        "ja_en": "With a finished time like last month, use the past simple: Last month they delivered on time every week.",
+        "ms": "Dengan masa yang sudah tamat seperti \"last month\", gunakan past simple: \"Last month they delivered on time every week.\""
+       },
+       "fix": "In my view, we should choose the Johor supplier. Last month they delivered on time every week."
+      },
+      {
+       "text": "In my view, we should choose the Johor supplier. Last month they delivered on time every week.",
+       "meaning": {
+        "en": "In my view = a simple way to give an opinion; 'delivered' fits 'last month'.",
+        "ja": "In my view ＝ 意見を言う簡単な言い方。last month には delivered。",
+        "ja_en": "In my view = a simple way to give your opinion. delivered matches last month."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'd go with the Johor supplier. They've delivered on time every week since June.",
+       "meaning": {
+        "en": "I'd go with = I would choose; 'since June' goes with 'they've delivered'.",
+        "ja": "I'd go with ＝ ～を選ぶ。since June には they've delivered。",
+        "ja_en": "I'd go with = I'd choose ~. since June goes with they've delivered."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mtg-l11",
+     "kind": "choice",
+     "band": 2,
+     "context": "Agreeing in a meeting",
+     "prompt": "Which ways of agreeing work?",
+     "options": [
+      {
+       "text": "I agree. It's a good idea.",
+       "meaning": {
+        "en": "It's a good idea = 'it' is the subject; a simple, clear yes.",
+        "ja": "It's a good idea ＝ it が主語。シンプルではっきりした賛成。",
+        "ja_en": "It's a good idea = it is the subject. A simple, clear yes."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I couldn't agree more.",
+       "meaning": {
+        "en": "I couldn't agree more = I agree completely; it is a strong 'yes', not a 'no'.",
+        "ja": "I couldn't agree more ＝ 完全に賛成。否定ではなく強い賛成。",
+        "ja_en": "I couldn't agree more = I agree completely. Not a no, but a strong yes."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "I'm with Yuki on this one.",
+       "meaning": {
+        "en": "I'm with … on this = I share …'s view; natural and friendly.",
+        "ja": "I'm with … on this ＝ ～と同じ意見。自然で親しみのある言い方。",
+        "ja_en": "I'm with … on this = I have the same opinion as ~. Natural and friendly."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "I agree. Is a good idea.",
+       "meaning": {
+        "en": "It's a good idea = English needs 'it' as the subject.",
+        "ja": "It's a good idea ＝ 英語には主語 it が必要。",
+        "ja_en": "It's a good idea = English needs it as the subject."
+       },
+       "verdict": "wrong",
+       "error": "dropped_subject",
+       "note": {
+        "en": "English needs a subject: \"It's a good idea.\"",
+        "ja": "英語には主語が必要です：It's a good idea.",
+        "ja_en": "English needs a subject: It's a good idea.",
+        "ms": "Bahasa Inggeris memerlukan subjek: \"It's a good idea.\""
+       },
+       "fix": "I agree. It's a good idea."
+      }
+     ]
+    },
+    {
+     "id": "mtg-l12",
+     "kind": "pair",
+     "band": 3,
+     "context": "Partly agreeing with a colleague",
+     "options": [
+      {
+       "text": "I agree up to a point, but the timing worries me.",
+       "meaning": {
+        "en": "up to a point = partly, not completely.",
+        "ja": "up to a point ＝ ある程度は。完全にではない。",
+        "ja_en": "up to a point = to some extent. Not completely."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "I agree until a point, but the timing worries me.",
+       "meaning": {
+        "en": "up to a point = partly; a fixed phrase, always with 'up to'.",
+        "ja": "up to a point ＝ ある程度は。決まった言い方で、いつも up to。",
+        "ja_en": "up to a point = to some extent. A set phrase, always up to."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "The fixed phrase is \"up to a point\", meaning \"partly\".",
+        "ja": "決まった言い方は up to a point で、「ある程度は」という意味です。",
+        "ja_en": "The set phrase is up to a point, and means 'to some extent'.",
+        "ms": "Frasa tetapnya ialah \"up to a point\", bermaksud \"sebahagiannya\"."
+       },
+       "fix": "I agree up to a point, but the timing worries me."
+      }
+     ]
+    },
+    {
+     "id": "mtg-l13",
+     "kind": "slip",
+     "band": 3,
+     "context": "Ravi disagrees with the plan",
+     "options": [
+      {
+       "text": "That's an interesting idea, Kenji.",
+       "meaning": {
+        "en": "That's an interesting idea = a kind start before you disagree.",
+        "ja": "That's an interesting idea ＝ 反対する前のやさしい前置き。",
+        "ja_en": "That's an interesting idea = a kind opening before disagreeing."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'm just not sure it works for the Osaka orders.",
+       "meaning": {
+        "en": "I'm just not sure = a soft way to disagree; 'just' makes it gentler.",
+        "ja": "I'm just not sure ＝ やわらかい反対。just でさらにやさしくなる。",
+        "ja_en": "I'm just not sure = a soft disagreement. just makes it even gentler."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Can I explain the reason of my concern?",
+       "meaning": {
+        "en": "the reason for = why something happens; English uses 'for', not 'of'.",
+        "ja": "the reason for ＝ 何かの理由。英語では of ではなく for。",
+        "ja_en": "the reason for = the reason for something. In English, for, not of."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "English says \"the reason for\": \"Can I explain the reason for my concern?\"",
+        "ja": "英語では the reason for と言います：Can I explain the reason for my concern?",
+        "ja_en": "In English you say the reason for: Can I explain the reason for my concern?",
+        "ms": "Bahasa Inggeris menyebut \"the reason for\": \"Can I explain the reason for my concern?\""
+       },
+       "fix": "Can I explain the reason for my concern?"
+      },
+      {
+       "text": "We had three urgent orders from them last week.",
+       "meaning": {
+        "en": "urgent orders = orders needed very soon; 'last week' takes the past 'had'.",
+        "ja": "urgent orders ＝ 急ぎの注文。last week なので過去形 had。",
+        "ja_en": "urgent orders = rush orders. last week, so past tense had."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "The の in 懸念の理由 (\"the reason of my concern\") is easy to turn into \"of\". English says \"the reason for\".",
+      "ja": "「懸念の理由」の「の」をそのまま of にしてしまいがちです。英語では the reason for です。",
+      "ja_en": "People tend to turn the no in 'reason of concern' straight into of. In English it's the reason for.",
+      "ms": "の dalam 懸念の理由 mudah diterjemah terus sebagai \"of\". Bahasa Inggeris menyebut \"the reason for\"."
+     }
+    },
+    {
+     "id": "mtg-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "You don't understand a word in the meeting",
+     "prompt": "Which questions work?",
+     "options": [
+      {
+       "text": "Sorry, what do you mean by \"flexible shifts\"?",
+       "meaning": {
+        "en": "what do you mean by = asking someone to explain a word they used.",
+        "ja": "what do you mean by ＝ 相手が使った言葉の説明を求める。",
+        "ja_en": "what do you mean by = asking the other person to explain a word they used."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Could you say a little more about how that would work?",
+       "meaning": {
+        "en": "say a little more about = ask for more detail, politely.",
+        "ja": "say a little more about ＝ ていねいに詳しい説明を求める。",
+        "ja_en": "say a little more about = politely ask for more detail."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Could you unpack that a little? I'm not sure I follow.",
+       "meaning": {
+        "en": "unpack = explain in more detail; I'm not sure I follow = I don't quite understand.",
+        "ja": "unpack ＝ もっと詳しく説明する。I'm not sure I follow ＝ よくわからない。",
+        "ja_en": "unpack = explain in more detail. I'm not sure I follow = I don't quite understand."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Sorry, what means \"flexible shifts\"?",
+       "meaning": {
+        "en": "what does … mean = a question with 'mean' needs 'does' before the subject.",
+        "ja": "what does … mean ＝ mean の疑問文には主語の前に does が必要。",
+        "ja_en": "what does … mean = a question with mean needs does before the subject."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "A question with \"mean\" needs \"does\" and this order: \"What does 'flexible shifts' mean?\"",
+        "ja": "mean の疑問文には does とこの語順が必要です：What does 'flexible shifts' mean?",
+        "ja_en": "A question with mean needs does and this word order: What does 'flexible shifts' mean?",
+        "ms": "Soalan dengan \"mean\" memerlukan \"does\" dan susunan ini: \"What does 'flexible shifts' mean?\""
+       },
+       "fix": "Sorry, what does \"flexible shifts\" mean?"
+      }
+     ]
+    },
+    {
+     "id": "mtg-l15",
+     "kind": "pair",
+     "band": 2,
+     "context": "The discussion goes off topic",
+     "options": [
+      {
+       "text": "Sorry, can we come back to that later? Let's get back to the main point.",
+       "meaning": {
+        "en": "get back to = return to; 'come back to that later' keeps the other topic for later.",
+        "ja": "get back to ＝ ～に戻る。come back to that later で別の話題をあとに回す。",
+        "ja_en": "get back to = return to ~. come back to that later puts the other topic off till later."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Stop. That's not on the agenda.",
+       "meaning": {
+        "en": "Stop = a bare order; good English, but it cuts a colleague off rudely.",
+        "ja": "Stop ＝ むき出しの命令。英語としては正しいが、同僚の話を失礼にさえぎる。",
+        "ja_en": "Stop = a bare order. Correct as English, but it rudely cuts off a colleague."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but \"Stop\" shuts a colleague down. Park the topic kindly: \"Can we come back to that later?\"",
+        "ja": "文法は正しいですが、Stop は同僚の話を打ち切ってしまいます。やさしく話題を保留しましょう：Can we come back to that later?",
+        "ja_en": "The grammar is correct, but Stop shuts down a colleague's talk. Put the topic aside kindly: Can we come back to that later?",
+        "ms": "Tatabahasanya betul, tetapi \"Stop\" memotong rakan sekerja. Tangguhkan topik dengan baik: \"Can we come back to that later?\""
+       },
+       "fix": "Sorry, can we come back to that later? Let's get back to the main point."
+      }
+     ]
+    },
+    {
+     "id": "mtg-l16",
+     "kind": "spot",
+     "band": 3,
+     "context": "Giving your view in a budget meeting",
+     "options": [
+      {
+       "text": "In my opinion, we need a cost down on packaging.",
+       "meaning": {
+        "en": "cost down = Japanese-English (wasei-eigo); say 'cut costs' or 'a cost reduction'.",
+        "ja": "cost down ＝ 和製英語。cut costs や a cost reduction と言う。",
+        "ja_en": "cost down = Japanese-made English. Say cut costs or a cost reduction."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "\"Cost down\" is Japanese-English. Say \"we need to cut packaging costs\" or \"we need a cost reduction\".",
+        "ja": "cost down は和製英語です。we need to cut packaging costs や we need a cost reduction と言いましょう。",
+        "ja_en": "cost down is Japanese-made English. Say we need to cut packaging costs or we need a cost reduction.",
+        "ms": "\"Cost down\" ialah bahasa Inggeris buatan Jepun. Sebut \"we need to cut packaging costs\" atau \"we need a cost reduction\"."
+       },
+       "fix": "In my opinion, we need to cut packaging costs."
+      },
+      {
+       "text": "In my opinion, we need to cut packaging costs.",
+       "meaning": {
+        "en": "cut costs = spend less money; the usual business verb.",
+        "ja": "cut costs ＝ 費用を減らす。ビジネスでふつうに使う動詞。",
+        "ja_en": "cut costs = reduce expenses. The verb normally used in business."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "As I see it, we need to bring packaging costs down.",
+       "meaning": {
+        "en": "bring … down = make lower; 'As I see it' gives your view.",
+        "ja": "bring … down ＝ 下げる。As I see it で自分の意見を示す。",
+        "ja_en": "bring … down = lower. As I see it shows your opinion."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mtg-l17",
+     "kind": "choice",
+     "band": 2,
+     "context": "Checking that everyone agrees",
+     "prompt": "Which questions work?",
+     "options": [
+      {
+       "text": "Is everyone happy with that?",
+       "meaning": {
+        "en": "happy with = OK with; a friendly check that people agree.",
+        "ja": "happy with ＝ ～でよい。賛成かどうかの親しみのある確認。",
+        "ja_en": "happy with = fine with ~. A friendly check that people agree."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Does anyone have any concerns before we move on?",
+       "meaning": {
+        "en": "concerns = worries; move on = go to the next topic.",
+        "ja": "concerns ＝ 心配なこと。move on ＝ 次の話題に進む。",
+        "ja_en": "concerns = worries. move on = go to the next topic."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Does anyone have any question before we move on?",
+       "meaning": {
+        "en": "any questions = in a question to a group, 'any' takes a plural countable noun.",
+        "ja": "any questions ＝ グループへの質問では any のあとは可算名詞の複数形。",
+        "ja_en": "any questions = in a question to a group, a plural countable noun comes after any."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "With \"any\" in a question to a group, use the plural: \"Does anyone have any questions?\"",
+        "ja": "グループに聞くとき any のあとは複数形です：Does anyone have any questions?",
+        "ja_en": "When asking a group, after any use the plural: Does anyone have any questions?",
+        "ms": "Dengan \"any\" dalam soalan kepada kumpulan, gunakan jamak: \"Does anyone have any questions?\""
+       },
+       "fix": "Does anyone have any questions before we move on?"
+      }
+     ]
+    },
+    {
+     "id": "mtg-l18",
+     "kind": "slip",
+     "band": 2,
+     "context": "Yuki gives her view on a new layout",
+     "options": [
+      {
+       "text": "I think the new layout is a good idea.",
+       "meaning": {
+        "en": "layout = how the machines are placed on the floor.",
+        "ja": "layout ＝ 工場の床での機械の配置。",
+        "ja_en": "layout = how the machines are arranged on the factory floor."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "It will save time on the line.",
+       "meaning": {
+        "en": "the line = the production line; 'save time' = make work faster.",
+        "ja": "the line ＝ 生産ライン。save time ＝ 時間を節約する。",
+        "ja_en": "the line = the production line. save time = save time."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "But we need more trainings for the operators.",
+       "meaning": {
+        "en": "training = teaching people skills; uncountable, so 'more training'.",
+        "ja": "training ＝ 技能を教えること。不可算なので more training。",
+        "ja_en": "training = teaching skills. Uncountable, so more training."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "\"Training\" has no plural in standard English: \"more training\" or \"more training sessions\".",
+        "ja": "標準的な英語では training に複数形はありません：more training や more training sessions と言います。",
+        "ja_en": "In standard English, training has no plural. Say more training or more training sessions.",
+        "ms": "\"Training\" tiada bentuk jamak dalam bahasa Inggeris standard: \"more training\" atau \"more training sessions\"."
+       },
+       "fix": "But we need more training for the operators.",
+       "review": "\"Trainings\" (meaning training sessions) is heard in some international and Asian business English, though standard British English treats \"training\" as uncountable."
+      },
+      {
+       "text": "Could we plan that before we start?",
+       "meaning": {
+        "en": "Could we…? = a polite suggestion to the group.",
+        "ja": "Could we…? ＝ グループへのていねいな提案。",
+        "ja_en": "Could we…? = a polite suggestion to the group."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "トレーニング feels countable in Japanese, and Japanese never marks plurals, so \"-s\" lands on nouns like \"training\". In English it stays uncountable.",
+      "ja": "カタカナの「トレーニング」は数えられるように感じ、日本語には複数の区別もないため、training に -s をつけがちです。英語の training は不可算名詞です。",
+      "ja_en": "Katakana 'training' feels countable, and Japanese has no plural distinction, so people tend to add -s to training. English training is an uncountable noun.",
+      "ms": "トレーニング terasa boleh dikira dalam bahasa Jepun, dan bahasa Jepun tidak menanda jamak, jadi \"-s\" ditambah pada \"training\". Dalam bahasa Inggeris ia tidak boleh dikira."
+     }
+    },
+    {
+     "id": "mtg-l19",
+     "kind": "pair",
+     "band": 3,
+     "context": "Disagreeing with a client's idea",
+     "options": [
+      {
+       "text": "I'm afraid I see it a little differently.",
+       "meaning": {
+        "en": "see it differently = have another view; 'I'm afraid' softens it.",
+        "ja": "see it differently ＝ 別の見方をする。I'm afraid でやわらげる。",
+        "ja_en": "see it differently = have a different view. I'm afraid softens it."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "I disagree with you.",
+       "meaning": {
+        "en": "I disagree = a direct 'no'; good English, but hard with a client.",
+        "ja": "I disagree ＝ 直接的な反対。英語としては正しいが、顧客にはきつい。",
+        "ja_en": "I disagree = direct disagreement. Correct as English, but harsh with a customer."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but a bare \"I disagree\" sounds hard with a client. Soften it: \"I'm afraid I see it a little differently.\"",
+        "ja": "文法は正しいですが、顧客にむき出しの I disagree はきつく聞こえます。I'm afraid I see it a little differently. とやわらげましょう。",
+        "ja_en": "The grammar is correct, but a bare I disagree sounds harsh to a customer. Soften it with I'm afraid I see it a little differently.",
+        "ms": "Tatabahasanya betul, tetapi \"I disagree\" sahaja kedengaran keras kepada pelanggan. Lembutkan: \"I'm afraid I see it a little differently.\""
+       },
+       "fix": "I'm afraid I see it a little differently."
+      }
+     ]
+    },
+    {
+     "id": "mtg-l20",
+     "kind": "choice",
+     "band": 4,
+     "context": "Summing up the decision",
+     "prompt": "Which summaries work?",
+     "options": [
+      {
+       "text": "So, we agreed on two things today.",
+       "meaning": {
+        "en": "agreed on = decided together; 'today' with the past simple.",
+        "ja": "agreed on ＝ 一緒に決めた。today と過去形。",
+        "ja_en": "agreed on = decided together. today with past tense."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "To sum up, we've agreed to delay the launch by two weeks.",
+       "meaning": {
+        "en": "delay … by two weeks = move it two weeks later; 'by' gives the amount.",
+        "ja": "delay … by two weeks ＝ 2週間遅らせる。by で量を示す。",
+        "ja_en": "delay … by two weeks = put it back two weeks. by shows the amount."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Just to recap where we've landed: the launch moves back two weeks.",
+       "meaning": {
+        "en": "where we've landed = the decision we have reached; recap = summarise.",
+        "ja": "where we've landed ＝ たどり着いた結論。recap ＝ まとめる。",
+        "ja_en": "where we've landed = the conclusion reached. recap = summarise."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "To sum up, we've agreed to delay by two weeks the launch.",
+       "meaning": {
+        "en": "delay the launch by two weeks = the object comes straight after the verb.",
+        "ja": "delay the launch by two weeks ＝ 目的語は動詞のすぐあと。",
+        "ja_en": "delay the launch by two weeks = the object comes right after the verb."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "Put the object straight after the verb: \"delay the launch by two weeks\".",
+        "ja": "目的語は動詞のすぐあとに置きます：delay the launch by two weeks。",
+        "ja_en": "Put the object right after the verb: delay the launch by two weeks.",
+        "ms": "Letakkan objek terus selepas kata kerja: \"delay the launch by two weeks\"."
+       },
+       "fix": "To sum up, we've agreed to delay the launch by two weeks."
+      }
+     ]
+    },
+    {
+     "id": "mtg-l21",
+     "kind": "spot",
+     "band": 2,
+     "context": "Giving an action at the end",
+     "options": [
+      {
+       "text": "Ravi, can you send to me the figures by Thursday?",
+       "meaning": {
+        "en": "send me the figures = person, then thing; or 'send the figures to me'.",
+        "ja": "send me the figures ＝ 人、次にもの。または send the figures to me。",
+        "ja_en": "send me the figures = person then thing. Or send the figures to me."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "Say \"send me the figures\" or \"send the figures to me\", not \"send to me the figures\".",
+        "ja": "send to me the figures ではなく、send me the figures か send the figures to me と言います。",
+        "ja_en": "Not send to me the figures, but send me the figures or send the figures to me.",
+        "ms": "Sebut \"send me the figures\" atau \"send the figures to me\", bukan \"send to me the figures\"."
+       },
+       "fix": "Ravi, can you send me the figures by Thursday?"
+      },
+      {
+       "text": "Ravi, can you send me the figures by Thursday?",
+       "meaning": {
+        "en": "send me the figures = the person, then the thing; 'by' gives the deadline.",
+        "ja": "send me the figures ＝ 人、次にもの。by で期限を示す。",
+        "ja_en": "send me the figures = person, then thing. by shows the deadline."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Ravi, could you circulate the figures before Thursday's meeting?",
+       "meaning": {
+        "en": "circulate = send to everyone in the group.",
+        "ja": "circulate ＝ グループ全員に回す。",
+        "ja_en": "circulate = send around to everyone in the group."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mtg-l22",
+     "kind": "pair",
+     "band": 2,
+     "context": "Suggesting the next meeting",
+     "options": [
+      {
+       "text": "Is it OK if we meet again on Friday?",
+       "meaning": {
+        "en": "Is it OK if…? = a polite check; 'it' is the needed subject.",
+        "ja": "Is it OK if…? ＝ ていねいな確認。主語 it が必要。",
+        "ja_en": "Is it OK if…? = a polite check. The subject it is needed."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Is OK if we meet again on Friday?",
+       "meaning": {
+        "en": "Is it OK if…? = English needs 'it' after 'Is'.",
+        "ja": "Is it OK if…? ＝ 英語では Is のあとに it が必要。",
+        "ja_en": "Is it OK if…? = English needs it after Is."
+       },
+       "verdict": "wrong",
+       "error": "dropped_subject",
+       "note": {
+        "en": "The question needs its subject: \"Is it OK if we meet again on Friday?\"",
+        "ja": "疑問文に主語が必要です：Is it OK if we meet again on Friday?",
+        "ja_en": "The question needs a subject: Is it OK if we meet again on Friday?",
+        "ms": "Soalan ini memerlukan subjek: \"Is it OK if we meet again on Friday?\""
+       },
+       "fix": "Is it OK if we meet again on Friday?"
+      }
+     ]
+    },
+    {
+     "id": "mtg-l23",
+     "kind": "slip",
+     "band": 3,
+     "context": "Kenji reads out the action points",
+     "options": [
+      {
+       "text": "Here are the action points from today's meeting.",
+       "meaning": {
+        "en": "action points = the jobs people agreed to do after a meeting.",
+        "ja": "action points ＝ 会議のあとにやると決めた作業。",
+        "ja_en": "action points = tasks agreed to be done after the meeting."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Aisyah will confirm the shift plan with HR by Monday.",
+       "meaning": {
+        "en": "confirm … with HR = check and agree it with the HR team.",
+        "ja": "confirm … with HR ＝ 人事部と確認して決める。",
+        "ja_en": "confirm … with HR = check and settle with HR."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Yuki will send the report after she will check the numbers.",
+       "meaning": {
+        "en": "after she checks = after 'after', 'when' or 'before', use the present for the future.",
+        "ja": "after she checks ＝ after・when・before のあとは、未来でも現在形。",
+        "ja_en": "after she checks = after after, when, before, use present tense even for the future."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "After \"after\", \"when\" or \"before\", use the present for the future: \"after she checks the numbers\".",
+        "ja": "after・when・before のあとは、未来のことでも現在形を使います：after she checks the numbers。",
+        "ja_en": "After after, when, before, even for future things use the present tense: after she checks the numbers.",
+        "ms": "Selepas \"after\", \"when\" atau \"before\", gunakan present untuk masa depan: \"after she checks the numbers\"."
+       },
+       "fix": "Yuki will send the report after she checks the numbers."
+      },
+      {
+       "text": "Our next meeting is on Friday at 10 a.m.",
+       "meaning": {
+        "en": "is on Friday = a fixed plan, so the present simple works.",
+        "ja": "is on Friday ＝ 決まった予定なので現在形でよい。",
+        "ja_en": "is on Friday = a fixed plan, so present tense is fine."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese speakers often mark the future in every part of the sentence. In English, a time clause with \"after\", \"when\" or \"before\" takes the present.",
+      "ja": "日本語話者は文のどの部分にも未来を表しがちです。英語では after・when・before の時の節は現在形にします。",
+      "ja_en": "Japanese speakers tend to show the future in every part of the sentence. In English, time clauses with after, when, before are in the present tense.",
+      "ms": "Penutur Jepun sering menanda masa depan dalam setiap bahagian ayat. Dalam bahasa Inggeris, klausa masa dengan \"after\", \"when\" atau \"before\" menggunakan present."
+     }
+    },
+    {
+     "id": "mtg-l24",
+     "kind": "choice",
+     "band": 3,
+     "context": "The meeting is running late",
+     "prompt": "Which ways of moving on work?",
+     "options": [
+      {
+       "text": "We're running out of time, so let's move on.",
+       "meaning": {
+        "en": "running out of time = little time is left; move on = go to the next item.",
+        "ja": "running out of time ＝ 時間がなくなってきた。move on ＝ 次の項目へ進む。",
+        "ja_en": "running out of time = time is running out. move on = go to the next item."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "In the interest of time, shall we move on to the next item?",
+       "meaning": {
+        "en": "In the interest of time = to save time; polite and a little formal.",
+        "ja": "In the interest of time ＝ 時間を節約するために。ていねいで少しフォーマル。",
+        "ja_en": "In the interest of time = to save time. Polite and a little formal."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "We have no time. Next topic.",
+       "meaning": {
+        "en": "Next topic = a bare command; good English, but sharp from the chair.",
+        "ja": "Next topic ＝ むき出しの指示。英語としては正しいが、司会者が言うときつい。",
+        "ja_en": "Next topic = a bare instruction. Correct as English, but harsh from the person running the meeting."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but it sounds abrupt. Give the reason and ask: \"We're running out of time, so shall we move on?\"",
+        "ja": "文法は正しいですが、ぶっきらぼうに聞こえます。理由を言って聞きましょう：We're running out of time, so shall we move on?",
+        "ja_en": "The grammar is correct, but it sounds abrupt. Say the reason and ask: We're running out of time, so shall we move on?",
+        "ms": "Tatabahasanya betul, tetapi kedengaran kasar. Beri sebab dan tanya: \"We're running out of time, so shall we move on?\""
+       },
+       "fix": "We're running out of time, so shall we move on to the next topic?"
+      }
+     ]
+    },
+    {
+     "id": "mtg-l25",
+     "kind": "pair",
+     "band": 4,
+     "context": "Questioning a senior colleague's idea",
+     "options": [
+      {
+       "text": "I'd like to push back on that a little, if I may.",
+       "meaning": {
+        "en": "push back on = politely question or resist an idea; 'if I may' adds respect.",
+        "ja": "push back on ＝ 考えにていねいに異を唱える。if I may で敬意を加える。",
+        "ja_en": "push back on = politely object to an idea. if I may adds respect."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "That idea won't work.",
+       "meaning": {
+        "en": "won't work = a flat prediction of failure; too blunt for a senior colleague.",
+        "ja": "won't work ＝ うまくいかないという断定。先輩にはストレートすぎる。",
+        "ja_en": "won't work = a firm statement that it will fail. Too straight for a senior."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but a flat \"won't work\" can offend a senior colleague. Try: \"I'd like to push back on that a little.\"",
+        "ja": "文法は正しいですが、きっぱりした won't work は先輩の気分を害しかねません。I'd like to push back on that a little. を使いましょう。",
+        "ja_en": "The grammar is correct, but a firm won't work may offend a senior. Use I'd like to push back on that a little.",
+        "ms": "Tatabahasanya betul, tetapi \"won't work\" sahaja boleh menyinggung rakan sekerja yang lebih kanan. Cuba: \"I'd like to push back on that a little.\""
+       },
+       "fix": "I'd like to push back on that a little: I'm not sure it will work."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now speak for longer: chair a short meeting, then give a balanced view. Use the questions as a guide.",
+    "ja": "今度は長めに話します。短い会議の司会をして、そのあとバランスのとれた意見を言います。質問を手がかりにしましょう。",
+    "ja_en": "Now speak longer. Chair a short meeting, then give a balanced opinion. Use the questions as clues.",
+    "ms": "Sekarang bercakap lebih lama: pengerusikan mesyuarat ringkas, kemudian beri pandangan yang seimbang. Gunakan soalan sebagai panduan."
+   },
+   "teacher": {
+    "en": "Groups of three: one chairs, two give views. Rotate the chair for the second task. Listen for one good summary to share.",
+    "ja": "3人1組で、1人が司会、2人が意見を言います。2つ目の課題では司会を交代します。よいまとめを1つ見つけて紹介しましょう。",
+    "ja_en": "Groups of three. One person chairs, two give opinions. For the second task, change the chair. Find one good summary and share it.",
+    "ms": "Kumpulan bertiga: seorang menjadi pengerusi, dua memberi pandangan. Tukar pengerusi untuk tugasan kedua. Dengar satu rumusan yang baik untuk dikongsi."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "mtg-f1",
+     "band": 3,
+     "task": {
+      "en": "Chair a short meeting: should the year-end staff dinner move to January? Open it, ask two people for their view, and sum up the actions.",
+      "ja": "短い会議の司会をします。年末の社員食事会を1月に移すべきか？会議を始め、2人に意見を聞き、アクションをまとめましょう。",
+      "ja_en": "Chair a short meeting. Should the year-end staff dinner be moved to January? Start the meeting, ask two people's opinions, and summarise the actions.",
+      "ms": "Pengerusikan mesyuarat ringkas: patutkah makan malam kakitangan akhir tahun dipindahkan ke Januari? Buka mesyuarat, minta pandangan dua orang, dan rumuskan tindakan."
+     },
+     "questions": [
+      "How will you open the meeting and give its aim?",
+      "How will you ask each person for their view?",
+      "Who will do what, and by when?"
+     ],
+     "phrases": [
+      "Shall we get started?",
+      "The main aim today is to...",
+      "What's your view, ...?",
+      "I see your point, but...",
+      "So, to sum up:..."
+     ],
+     "models": {
+      "2": "Shall we get started? Today we need to decide about the staff dinner. Aisyah, what do you think? Kenji, what about you? OK. So, Aisyah will call the hotel by Friday.",
+      "3": "Shall we get started? The main aim today is to decide whether to move the staff dinner to January. Aisyah, what's your view? And Kenji, how do you feel about it? I see your point, Kenji, but December is very busy for the factory. So, to sum up: we'll move it to January, and Aisyah will check prices with two hotels by Friday.",
+      "4": "Thanks for making the time. What I'd like us to come away with today is a decision on the staff dinner: December or January. Aisyah, could you start us off? ... Kenji, I take your point about tradition, although with year-end orders I'd question whether December is realistic. So, just to recap where we've landed: we're moving it to the second week of January, Aisyah will get quotes from two hotels by Friday, and I'll let head office know."
+     }
+    },
+    {
+     "id": "mtg-f2",
+     "kind": "spot",
+     "band": 3,
+     "context": "After the discussion",
+     "options": [
+      {
+       "text": "We'll make a final decision on the next meeting.",
+       "meaning": {
+        "en": "at the next meeting = during that event; meetings take 'at', not 'on'.",
+        "ja": "at the next meeting ＝ その会議の場で。会議には on ではなく at。",
+        "ja_en": "at the next meeting = at that meeting. Meetings take at, not on."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Use \"at\" for an event like a meeting: \"at the next meeting\".",
+        "ja": "会議のような出来事には at を使います：at the next meeting。",
+        "ja_en": "For events like meetings, use at: at the next meeting.",
+        "ms": "Gunakan \"at\" untuk acara seperti mesyuarat: \"at the next meeting\"."
+       },
+       "fix": "We'll make a final decision at the next meeting."
+      },
+      {
+       "text": "We'll make a final decision at the next meeting.",
+       "meaning": {
+        "en": "at the next meeting = during that meeting; 'make a decision' = decide.",
+        "ja": "at the next meeting ＝ 次の会議で。make a decision ＝ 決める。",
+        "ja_en": "at the next meeting = at the next meeting. make a decision = decide."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Let's hold off on a final decision until the next meeting.",
+       "meaning": {
+        "en": "hold off on = wait before doing; 'until' = up to that time.",
+        "ja": "hold off on ＝ ～を控えて待つ。until ＝ その時まで。",
+        "ja_en": "hold off on = hold back from ~ and wait. until = up to that time."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "mtg-f3",
+     "band": 4,
+     "task": {
+      "en": "A manager from head office in Tokyo proposes moving all Malaysian orders to a new system in March. Give your view: agree with part of it and disagree politely with the rest.",
+      "ja": "東京本社のマネージャーが、3月にマレーシアの注文をすべて新システムに移すことを提案しています。意見を言いましょう。一部に賛成し、残りにはていねいに反対します。",
+      "ja_en": "A manager from the Tokyo head office is proposing moving all the Malaysian orders to a new system in March. Say your opinion. Agree with part of it and politely disagree with the rest.",
+      "ms": "Seorang pengurus dari ibu pejabat di Tokyo mencadangkan semua pesanan Malaysia dipindahkan ke sistem baharu pada bulan Mac. Beri pandangan anda: setuju dengan sebahagiannya dan tidak setuju dengan sopan dengan yang selebihnya."
+     },
+     "questions": [
+      "Which part of the idea do you agree with, and why?",
+      "What worries you about March?",
+      "What would you suggest instead?"
+     ],
+     "phrases": [
+      "I agree up to a point, but...",
+      "As I see it,...",
+      "I'm not sure March works because...",
+      "Could we...?",
+      "I'd like to push back on... a little."
+     ],
+     "models": {
+      "2": "I agree that the new system is a good idea. But March is very busy for us. Could we start in May? Then we will have more time for training.",
+      "3": "I agree up to a point. The new system will save time, and we need it. But I'm not sure March works, because that's our busiest month for orders. As I see it, it would be safer to start with one customer in March and move everyone else in May.",
+      "4": "I take your point about the new system; it should save us a lot of time, and I'm fully behind the idea. I'd like to push back a little on the timing, though. March is our peak month, and I'd question whether the team can learn a new system while orders are at their highest. Could we pilot it with one customer first and roll it out to everyone in May?"
+     }
+    },
+    {
+     "id": "mtg-f4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Giving your view on overtime",
+     "options": [
+      {
+       "text": "I think the team needs more break during the busy season.",
+       "meaning": {
+        "en": "more breaks = 'break' (a short rest) is countable, so plural after 'more'.",
+        "ja": "more breaks ＝ break（短い休憩）は可算名詞なので more のあとは複数形。",
+        "ja_en": "more breaks = break (short rest) is countable, so plural after more."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "\"Break\" (a short rest) is countable: \"more breaks\".",
+        "ja": "break（短い休憩）は可算名詞です：more breaks。",
+        "ja_en": "break (a short rest) is countable: more breaks.",
+        "ms": "\"Break\" (rehat sekejap) boleh dikira: \"more breaks\"."
+       },
+       "fix": "I think the team needs more breaks during the busy season."
+      },
+      {
+       "text": "I think the team needs more breaks during the busy season.",
+       "meaning": {
+        "en": "breaks = short rests from work; plural after 'more'.",
+        "ja": "breaks ＝ 仕事の短い休憩。more のあとは複数形。",
+        "ja_en": "breaks = short rests from work. Plural after more."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "In my view, the team needs longer breaks when orders peak.",
+       "meaning": {
+        "en": "when orders peak = when orders are at their highest.",
+        "ja": "when orders peak ＝ 注文が最も多いとき。",
+        "ja_en": "when orders peak = when orders are at their highest."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "Look back at today's phrases, then do the five-item exit check.",
+    "ja": "今日の表現をふり返ってから、5問の確認テストをしましょう。",
+    "ja_en": "Look back at today's expressions, then do the five-question check test.",
+    "ms": "Lihat semula frasa hari ini, kemudian buat semakan keluar lima soalan."
+   },
+   "teacher": {
+    "en": "Go back to the opening line from the warm-up. Ask the room to improve it with today's phrases.",
+    "ja": "ウォームアップで出た会議の始め方に戻り、今日の表現でよりよくしてもらいましょう。",
+    "ja_en": "Go back to the meeting opening from the warm-up and have the class improve it with today's expressions.",
+    "ms": "Kembali kepada ayat pembukaan daripada sesi memanaskan badan. Minta kelas memperbaikinya dengan frasa hari ini."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "mtg-m2",
+     "title": {
+      "en": "Today's five rules",
+      "ja": "今日の5つのルール",
+      "ja_en": "Today's five rules",
+      "ms": "Lima peraturan hari ini"
+     },
+     "points": [
+      {
+       "en": "Open with the aim: \"The main aim today is to...\"",
+       "ja": "目的を言って始める：The main aim today is to...",
+       "ja_en": "Start by saying the purpose: The main aim today is to...",
+       "ms": "Buka dengan tujuan: \"The main aim today is to...\""
+      },
+      {
+       "en": "Agree \"with\" a person; keep the subject: \"It's a good idea.\"",
+       "ja": "人には agree with。主語を落とさない：It's a good idea.",
+       "ja_en": "With a person, agree with. Don't drop the subject: It's a good idea.",
+       "ms": "\"Agree with\" seseorang; kekalkan subjek: \"It's a good idea.\""
+      },
+      {
+       "en": "Disagree in two steps: \"I see your point, but...\"",
+       "ja": "2段階で反対する：I see your point, but...",
+       "ja_en": "Disagree in two steps: I see your point, but...",
+       "ms": "Tidak setuju dalam dua langkah: \"I see your point, but...\""
+      },
+      {
+       "en": "No bare orders in a meeting: not \"Stop\" or \"Next topic\", but \"Shall we move on?\"",
+       "ja": "会議でむき出しの命令はしない：Stop や Next topic ではなく Shall we move on?",
+       "ja_en": "No bare orders in meetings. Not Stop or Next topic, but Shall we move on?",
+       "ms": "Tiada arahan terus dalam mesyuarat: bukan \"Stop\" atau \"Next topic\", tetapi \"Shall we move on?\""
+      },
+      {
+       "en": "End with who, what and by when: \"Ravi will send the figures by Thursday.\"",
+       "ja": "誰が・何を・いつまでにで締める：Ravi will send the figures by Thursday.",
+       "ja_en": "Finish with who, what, by when: Ravi will send the figures by Thursday.",
+       "ms": "Akhiri dengan siapa, apa dan bila: \"Ravi will send the figures by Thursday.\""
+      }
+     ]
+    },
+    {
+     "id": "mtg-e1",
+     "kind": "pair",
+     "band": 2,
+     "context": "Opening a meeting",
+     "options": [
+      {
+       "text": "Let's get started. The main aim today is to agree on the budget.",
+       "meaning": {
+        "en": "The main aim = the most important goal; 'the' because it is the only one.",
+        "ja": "The main aim ＝ いちばんの目的。1つだけなので the。",
+        "ja_en": "The main aim = the most important goal. Only one, so the."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Let's get started. Main aim today is to agree on the budget.",
+       "meaning": {
+        "en": "the main aim = the one most important goal; 'main' needs 'the'.",
+        "ja": "the main aim ＝ ただ1つの最重要の目的。main には the が必要。",
+        "ja_en": "the main aim = the single most important goal. main needs the."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "\"Main\" picks out one thing, so it needs \"the\": \"The main aim today is to...\"",
+        "ja": "main は1つのものを指すので the が必要です：The main aim today is to...",
+        "ja_en": "main points to one thing, so it needs the: The main aim today is to...",
+        "ms": "\"Main\" merujuk kepada satu perkara, jadi perlu \"the\": \"The main aim today is to...\""
+       },
+       "fix": "Let's get started. The main aim today is to agree on the budget."
+      }
+     ]
+    },
+    {
+     "id": "mtg-e2",
+     "kind": "pair",
+     "band": 3,
+     "context": "Disagreeing with your manager",
+     "options": [
+      {
+       "text": "I see what you mean, but I'm worried about the cost.",
+       "meaning": {
+        "en": "I see what you mean, but = show you understood, then disagree gently.",
+        "ja": "I see what you mean, but ＝ 理解したことを示してから、やさしく反対する。",
+        "ja_en": "I see what you mean, but = show you understood, then gently disagree."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "You don't understand. The cost is too high.",
+       "meaning": {
+        "en": "You don't understand = blames the listener; good English, but rude to a manager.",
+        "ja": "You don't understand ＝ 相手を責める言い方。英語としては正しいが、上司には失礼。",
+        "ja_en": "You don't understand = blames the listener. Correct as English, but rude to a boss."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but \"You don't understand\" blames your manager. Say: \"I see what you mean, but I'm worried about the cost.\"",
+        "ja": "文法は正しいですが、You don't understand は上司を責めています。I see what you mean, but I'm worried about the cost. と言いましょう。",
+        "ja_en": "The grammar is correct, but You don't understand blames your boss. Say I see what you mean, but I'm worried about the cost.",
+        "ms": "Tatabahasanya betul, tetapi \"You don't understand\" menyalahkan pengurus anda. Sebut: \"I see what you mean, but I'm worried about the cost.\""
+       },
+       "fix": "I see what you mean, but I'm worried about the cost."
+      }
+     ]
+    },
+    {
+     "id": "mtg-e3",
+     "kind": "choice",
+     "band": 3,
+     "context": "Asking a colleague for a view",
+     "prompt": "Which questions work?",
+     "options": [
+      {
+       "text": "What do you think, Ravi?",
+       "meaning": {
+        "en": "What do you think = the simplest way to ask for an opinion.",
+        "ja": "What do you think ＝ 意見を聞くいちばん簡単な言い方。",
+        "ja_en": "What do you think = the simplest way to ask for an opinion."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Ravi, how do you feel about this?",
+       "meaning": {
+        "en": "how do you feel about = what is your opinion of; 'how' goes with 'feel'.",
+        "ja": "how do you feel about ＝ ～をどう思うか。how は feel と使う。",
+        "ja_en": "how do you feel about = what you think of ~. how goes with feel."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Ravi, what do think about this?",
+       "meaning": {
+        "en": "what do you think = the question needs 'you' after 'do'.",
+        "ja": "what do you think ＝ do のあとに you が必要。",
+        "ja_en": "what do you think = you is needed after do."
+       },
+       "verdict": "wrong",
+       "error": "dropped_subject",
+       "note": {
+        "en": "The question needs its subject after \"do\": \"What do you think about this?\"",
+        "ja": "疑問文の do のあとに主語が必要です：What do you think about this?",
+        "ja_en": "The subject is needed after do in the question: What do you think about this?",
+        "ms": "Soalan ini memerlukan subjek selepas \"do\": \"What do you think about this?\""
+       },
+       "fix": "Ravi, what do you think about this?"
+      }
+     ]
+    },
+    {
+     "id": "mtg-e4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Giving an action",
+     "options": [
+      {
+       "text": "Kenji will call the supplier when he will be back.",
+       "meaning": {
+        "en": "when he's back = after 'when', use the present for the future.",
+        "ja": "when he's back ＝ when のあとは、未来でも現在形。",
+        "ja_en": "when he's back = after when, present tense even for the future."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "After \"when\", use the present for the future: \"when he's back\" or \"when he gets back\".",
+        "ja": "when のあとは未来でも現在形です：when he's back や when he gets back。",
+        "ja_en": "After when, even for the future, use present tense: when he's back or when he gets back.",
+        "ms": "Selepas \"when\", gunakan present untuk masa depan: \"when he's back\" atau \"when he gets back\"."
+       },
+       "fix": "Kenji will call the supplier when he gets back."
+      },
+      {
+       "text": "Kenji will call the supplier when he gets back.",
+       "meaning": {
+        "en": "when he gets back = when he returns; present after 'when'.",
+        "ja": "when he gets back ＝ 戻ったら。when のあとは現在形。",
+        "ja_en": "when he gets back = when he returns. Present after when."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Kenji will call the supplier as soon as he's back in the office.",
+       "meaning": {
+        "en": "as soon as = immediately when; present tense after it.",
+        "ja": "as soon as ＝ ～したらすぐ。そのあとは現在形。",
+        "ja_en": "as soon as = straight after ~. Present tense after it."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mtg-e5",
+     "kind": "slip",
+     "band": 3,
+     "context": "A short meeting",
+     "options": [
+      {
+       "text": "Shall we get started?",
+       "meaning": {
+        "en": "Shall we get started? = a friendly way to open a meeting.",
+        "ja": "Shall we get started? ＝ 会議を始める親しみのある言い方。",
+        "ja_en": "Shall we get started? = a friendly way to start a meeting."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'd like to hear everyone's view on the new layout.",
+       "meaning": {
+        "en": "everyone's view on = what each person thinks about.",
+        "ja": "everyone's view on ＝ 一人ひとりの考え。",
+        "ja_en": "everyone's view on = what each person thinks."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "The reason of the delay is the new system.",
+       "meaning": {
+        "en": "the reason for = why something happens; 'for', not 'of'.",
+        "ja": "the reason for ＝ 何かの理由。of ではなく for。",
+        "ja_en": "the reason for = the reason for something. for, not of."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "English says \"the reason for\": \"The reason for the delay is the new system.\"",
+        "ja": "英語では the reason for と言います：The reason for the delay is the new system.",
+        "ja_en": "In English you say the reason for: The reason for the delay is the new system.",
+        "ms": "Bahasa Inggeris menyebut \"the reason for\": \"The reason for the delay is the new system.\""
+       },
+       "fix": "The reason for the delay is the new system."
+      },
+      {
+       "text": "So, to sum up: Ravi will check the figures by Thursday.",
+       "meaning": {
+        "en": "to sum up = in short; then who, what and by when.",
+        "ja": "to sum up ＝ まとめると。そのあと誰が・何を・いつまでに。",
+        "ja_en": "to sum up = to summarise. Then who, what, by when."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "The の in 遅れの理由 is easy to carry over as \"of\". English says \"the reason for\".",
+      "ja": "「遅れの理由」の「の」を of にしてしまいがちです。英語では the reason for です。",
+      "ja_en": "People tend to make the no in 'reason of the delay' into of. In English it's the reason for.",
+      "ms": "の dalam 遅れの理由 mudah dibawa sebagai \"of\". Bahasa Inggeris menyebut \"the reason for\"."
+     }
+    }
+   ]
+  }
+ ]
+}

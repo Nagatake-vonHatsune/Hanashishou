@@ -8,7 +8,7 @@ import { cl, t } from '../i18n';
 import { update, currentTarget } from '../store';
 import { pickRound, txIn, type RoundMode } from '../focus/logic';
 import { unitRecord } from '../focus/record';
-import { FOCUS_BANDS, type FocusBand, type FocusIndex, type FocusPack, type FocusPackMeta, type GrammarPack, type Lesson, type LessonMeta, type Text3 } from '../focus/types';
+import { FOCUS_BANDS, LESSON_GROUPS, type FocusBand, type FocusIndex, type FocusPack, type FocusPackMeta, type GrammarPack, type Lesson, type LessonMeta, type Text3 } from '../focus/types';
 import { LessonRun } from '../focus/LessonRun';
 import { GrammarRound } from '../focus/GrammarRound';
 import { EmailRun } from '../focus/EmailRun';
@@ -88,8 +88,20 @@ function FocusHome({ index }: { index: FocusIndex }) {
           <h2 class="card-kicker">📚 {t('lesson.title')}</h2>
           <p class="muted small">{t('lesson.intro')}</p>
           <div class="focus-packs">
-            {index.lessons.map((l) => <LessonCard key={l.id} l={l} />)}
+            {index.lessons.filter((l) => !l.group).map((l) => <LessonCard key={l.id} l={l} />)}
           </div>
+          {LESSON_GROUPS.map((g) => {
+            const ls = index.lessons!.filter((l) => l.group === g);
+            if (!ls.length) return null;
+            return (
+              <div key={g} class="focus-lesson-group" data-testid={`lesson-group-${g}`}>
+                <h3 class="card-kicker">{t(`lesson.group.${g}`)}</h3>
+                <div class="focus-packs">
+                  {ls.map((l) => <LessonCard key={l.id} l={l} />)}
+                </div>
+              </div>
+            );
+          })}
         </section>
       )}
       <div class="focus-packs">

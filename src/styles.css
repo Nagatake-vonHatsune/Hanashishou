@@ -704,6 +704,8 @@ ruby rt { font-size: 0.55em; font-weight: 400; color: var(--muted); } ruby { rub
 
 /* ---------- Focus packs (集中練習) ---------- */
 .focus-packs { display: grid; gap: 10px; }
+.focus-lesson-group { margin-top: 14px; }
+.focus-lesson-group > h3 { margin: 0 0 8px; }
 .focus-pack { display: flex; gap: 12px; align-items: flex-start; color: inherit; text-decoration: none; }
 .focus-pack-icon { font-size: 2rem; line-height: 1; }
 .focus-pack-body { display: flex; flex-direction: column; gap: 4px; }
