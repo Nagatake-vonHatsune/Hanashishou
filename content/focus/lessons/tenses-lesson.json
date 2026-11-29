@@ -1,0 +1,1721 @@
+{
+ "id": "tenses-lesson",
+ "pack": "tenses",
+ "icon": "⏳",
+ "order": 1,
+ "title": {
+  "en": "Giving a project update",
+  "ja": "プロジェクトの進捗を報告する",
+  "ja_en": "Reporting the progress of a project",
+  "ms": "Memberi maklumat terkini projek"
+ },
+ "summary": {
+  "en": "Tenses at work in one lesson: what you have done, what happened, what you are going to do and what will be finished by the deadline.",
+  "ja": "仕事で使う時制を1回のレッスンで：やったこと、起きたこと、これからやること、締め切りまでに終わっていること。",
+  "ja_en": "Tenses used at work in one lesson: what you did, what happened, what you will do from now, and what will be finished by the deadline.",
+  "ms": "Kala dalam kerja dalam satu pelajaran: apa yang sudah anda buat, apa yang berlaku, apa yang akan anda buat dan apa yang akan siap sebelum tarikh akhir."
+ },
+ "goal": {
+  "en": "Give a clear spoken update at a meeting: results so far, a problem and when it happened, the next steps and the deadline.",
+  "ja": "会議で分かりやすく口頭報告ができる：ここまでの成果、問題とそれが起きた時、次のステップと締め切り。",
+  "ja_en": "You can give an easy-to-understand oral report at a meeting: the results so far, the problem and when it happened, the next steps and the deadline.",
+  "ms": "Memberi laporan lisan yang jelas dalam mesyuarat: hasil setakat ini, masalah dan bila ia berlaku, langkah seterusnya dan tarikh akhir."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Talk about your own week first. Then two quick checks and one message with a slip in it.",
+    "ja": "まず自分の1週間について話しましょう。そのあと短い確認問題2問と、ミスが1つあるメッセージです。",
+    "ja_en": "First, let's talk about your own week. After that, two short check questions and a message with one mistake.",
+    "ms": "Mula-mula, bercakap tentang minggu anda sendiri. Kemudian dua semakan pantas dan satu mesej yang ada kesilapan."
+   },
+   "teacher": {
+    "en": "Pairs talk for one minute, then take two answers from the room. Keep it quick: the items are a warm-up, not a test.",
+    "ja": "ペアで1分話してもらい、クラスから2人に答えてもらいます。手早く進めましょう。問題はウォームアップで、テストではありません。",
+    "ja_en": "Have pairs talk for one minute, and have two people from the class answer. Let's proceed quickly. The questions are a warm-up, not a test.",
+    "ms": "Pasangan bercakap selama seminit, kemudian ambil dua jawapan daripada kelas. Teruskan dengan pantas: item ini untuk memanaskan badan, bukan ujian."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "ten-w1",
+     "band": 2,
+     "task": {
+      "en": "Your week so far. Say three sentences: one thing you have finished, one thing you did yesterday and one plan.",
+      "ja": "今週ここまでのこと。3文で話しましょう：終わったこと1つ、昨日やったこと1つ、予定1つ。",
+      "ja_en": "This week up to now. Let's talk in three sentences: one thing that is finished, one thing you did yesterday, one plan.",
+      "ms": "Minggu anda setakat ini. Sebut tiga ayat: satu perkara yang sudah siap, satu perkara yang anda buat semalam dan satu rancangan."
+     },
+     "questions": [
+      "What have you finished this week?",
+      "What did you do yesterday at work?",
+      "What are you going to do tomorrow?"
+     ],
+     "phrases": [
+      "So far this week, I've...",
+      "I haven't ... yet.",
+      "Yesterday I...",
+      "Tomorrow I'm going to..."
+     ],
+     "models": {
+      "2": "This week I've finished the stock report. Yesterday I visited a customer in Klang. Tomorrow I'm going to prepare the slides.",
+      "3": "So far this week I've finished the stock report and sent it to Ms Tan. Yesterday I spent most of the day with a customer in Klang. Tomorrow I'm going to start on the slides for Friday.",
+      "4": "It's been a busy week. I've wrapped up the stock report, which went to Ms Tan on Tuesday, and yesterday I was out in Klang with a customer. Tomorrow I'm going to make a start on Friday's slides, so they'll be ready in good time."
+     }
+    },
+    {
+     "id": "ten-l01",
+     "kind": "pair",
+     "band": 2,
+     "context": "Telling your manager what you did",
+     "options": [
+      {
+       "text": "I sent the quotation to the supplier yesterday.",
+       "meaning": {
+        "en": "sent = past simple for a finished action; 'yesterday' is a finished time, so it fits.",
+        "ja": "sent ＝ 終わった動作を表す過去形。yesterday は終わった時なので合う。",
+        "ja_en": "sent = the past tense showing a finished action. yesterday is a finished time, so it fits."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I have sent the quotation to the supplier yesterday.",
+       "meaning": {
+        "en": "have sent = present perfect, linked to now; it can't take a finished time like 'yesterday'.",
+        "ja": "have sent ＝ 今とつながる現在完了。yesterday のような終わった時とは使えない。",
+        "ja_en": "have sent = the present perfect connected to now. It can't be used with a finished time like yesterday."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "\"Yesterday\" is a finished time, so English needs the past simple: \"I sent\", not \"I have sent\".",
+        "ja": "yesterday は終わった時なので、英語では過去形が必要です。I have sent ではなく I sent です。",
+        "ja_en": "Since yesterday is a finished time, English needs the past tense. It is I sent, not I have sent.",
+        "ms": "\"Yesterday\" ialah masa yang sudah tamat, jadi bahasa Inggeris memerlukan past simple: \"I sent\", bukan \"I have sent\"."
+       }
+      }
+     ]
+    },
+    {
+     "id": "ten-l02",
+     "kind": "pair",
+     "band": 2,
+     "context": "Introducing yourself to a new client in KL",
+     "options": [
+      {
+       "text": "I've worked at Tsubame Components since 2019.",
+       "meaning": {
+        "en": "have worked … since = from 2019 up to now; the present perfect is right with 'since'.",
+        "ja": "have worked … since ＝ 2019年から今まで。since には現在完了が正しい。",
+        "ja_en": "have worked … since = from 2019 until now. The present perfect is correct with since."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I work at Tsubame Components since 2019.",
+       "meaning": {
+        "en": "work = present simple, a general fact; with 'since 2019' English needs 'have worked'.",
+        "ja": "work ＝ 一般的な事実を表す現在形。since 2019 があると have worked が必要。",
+        "ja_en": "work = the present tense for a general fact. With since 2019, have worked is needed."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "With \"since\" and something still true now, use the present perfect: \"I've worked\".",
+        "ja": "since があり、今も続いていることには現在完了形を使います：I've worked。",
+        "ja_en": "When there is since and it is something still continuing now, use the present perfect: I've worked.",
+        "ms": "Dengan \"since\" dan sesuatu yang masih benar sekarang, gunakan present perfect: \"I've worked\"."
+       }
+      }
+     ]
+    },
+    {
+     "id": "ten-l03",
+     "kind": "slip",
+     "band": 2,
+     "context": "An email to your manager about a delivery",
+     "options": [
+      {
+       "text": "Dear Ms Tan,",
+       "meaning": {
+        "en": "Dear Ms Tan = a formal email greeting; title plus family name suits your manager.",
+        "ja": "Dear Ms Tan ＝ 改まったメールの書き出し。敬称＋姓で上司に合う。",
+        "ja_en": "Dear Ms Tan = the opening of a formal email. Title + family name suits a boss."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "The lorry from Johor arrived at 11 this morning.",
+       "meaning": {
+        "en": "arrived at 11 = past simple with a clock time; a finished time takes the past.",
+        "ja": "arrived at 11 ＝ 時刻と一緒の過去形。終わった時には過去形を使う。",
+        "ja_en": "arrived at 11 = the past tense with a time of day. For a finished time, use the past tense."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "It was late because was raining heavily on the highway.",
+       "meaning": {
+        "en": "was raining = it was raining; English weather sentences need the subject 'it'.",
+        "ja": "was raining ＝ 雨が降っていた。英語の天気の文には主語 it が必要。",
+        "ja_en": "was raining = it was raining. English weather sentences need the subject it."
+       },
+       "verdict": "wrong",
+       "error": "dropped_subject",
+       "note": {
+        "en": "After \"because\", English still needs a subject. For weather, the subject is \"it\": \"because it was raining\".",
+        "ja": "because のあとにも主語が必要です。天気の主語は it です：because it was raining。",
+        "ja_en": "Even after because, a subject is needed. The subject for weather is it: because it was raining.",
+        "ms": "Selepas \"because\", bahasa Inggeris masih memerlukan subjek. Untuk cuaca, subjeknya \"it\": \"because it was raining\"."
+       },
+       "fix": "It was late because it was raining heavily on the highway."
+      },
+      {
+       "text": "We have unloaded all the boxes now.",
+       "meaning": {
+        "en": "have unloaded … now = the job is done and the result is here now; present perfect fits.",
+        "ja": "have unloaded … now ＝ 作業が終わり、今その結果がある。現在完了が合う。",
+        "ja_en": "have unloaded … now = the work is finished and the result is there now. The present perfect fits."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "In Japanese, 雨が降っていたので needs no subject. English needs one in every clause, and weather and time take \"it\".",
+      "ja": "日本語の「雨が降っていたので」には主語がいりません。英語ではどの節にも主語が必要で、天気や時間には it を使います。",
+      "ja_en": "Japanese 'because it was raining' needs no subject. In English every clause needs a subject, and it is used for weather and time.",
+      "ms": "Dalam bahasa Jepun, 雨が降っていたので tidak memerlukan subjek. Bahasa Inggeris memerlukannya dalam setiap klausa, dan cuaca serta masa menggunakan \"it\"."
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Read and listen to a stand-up meeting. Notice the highlighted verbs, then check what you noticed.",
+    "ja": "朝会の会話を読んで聞きましょう。色のついた動詞に注目してから、気づいたことを確認します。",
+    "ja_en": "Let's read and listen to the morning meeting conversation. Pay attention to the coloured verbs, then check what you noticed.",
+    "ms": "Baca dan dengar satu mesyuarat ringkas pagi. Perhatikan kata kerja yang ditonjolkan, kemudian semak apa yang anda perasan."
+   },
+   "teacher": {
+    "en": "Play the dialogue (P), then ask: which verbs talk about now, the past, the plan and the deadline? Only then show the points.",
+    "ja": "会話を再生（P）してから「今・過去・予定・締め切りを表す動詞はどれ？」と聞きます。そのあとでポイントを見せましょう。",
+    "ja_en": "After playing the conversation (P), ask 'Which verbs express now, past, plan, deadline?' After that, let's show the points.",
+    "ms": "Mainkan dialog (P), kemudian tanya: kata kerja mana tentang sekarang, masa lalu, rancangan dan tarikh akhir? Barulah tunjukkan poin-poinnya."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "ten-m1",
+     "title": {
+      "en": "A Monday stand-up at Aozora Electronics, Penang",
+      "ja": "月曜の朝会（アオゾラ電子、ペナン）",
+      "ja_en": "Monday morning meeting (Aozora Electronics, Penang)",
+      "ms": "Mesyuarat ringkas hari Isnin di Aozora Electronics, Pulau Pinang"
+     },
+     "lines": [
+      {
+       "speaker": "Ms Tan",
+       "text": "Morning, everyone. Kenji, where are we with the Penang order?"
+      },
+      {
+       "speaker": "Kenji",
+       "text": "We've **packed** 400 units so far. We **started** on Monday."
+      },
+      {
+       "speaker": "Ms Tan",
+       "text": "Any problems?"
+      },
+      {
+       "speaker": "Kenji",
+       "text": "Yes. While we **were testing** batch 3, one of the machines **stopped**."
+      },
+      {
+       "speaker": "Ms Tan",
+       "text": "What's the plan?"
+      },
+      {
+       "speaker": "Kenji",
+       "text": "The technician **is coming** at ten. I**'ll send** you an update after lunch."
+      },
+      {
+       "speaker": "Kenji",
+       "text": "By Friday we**'ll have shipped** the whole order."
+      }
+     ],
+     "points": [
+      {
+       "en": "Present perfect for results so far, with no finished time: \"We've packed 400 units.\"",
+       "ja": "終わった時を言わない「ここまでの成果」には現在完了形：We've packed 400 units.",
+       "ja_en": "For 'results up to here' without saying a finished time, the present perfect: We've packed 400 units.",
+       "ms": "Present perfect untuk hasil setakat ini, tanpa masa yang tamat: \"We've packed 400 units.\""
+      },
+      {
+       "en": "Past simple with a finished time: \"We started on Monday.\"",
+       "ja": "終わった時と一緒なら過去形：We started on Monday.",
+       "ja_en": "With a finished time, the past tense: We started on Monday.",
+       "ms": "Past simple dengan masa yang tamat: \"We started on Monday.\""
+      },
+      {
+       "en": "Past continuous for the background, past simple for the event that interrupted it.",
+       "ja": "背景には過去進行形、それをさえぎった出来事には過去形を使います。",
+       "ja_en": "Use the past continuous for the background, and the past tense for the event that interrupted it.",
+       "ms": "Past continuous untuk latar belakang, past simple untuk peristiwa yang mengganggunya."
+      },
+      {
+       "en": "Present continuous for an arranged plan; \"will\" for an offer or a decision made now.",
+       "ja": "決まっている予定には現在進行形、その場の申し出や決定には will を使います。",
+       "ja_en": "For a fixed plan use the present continuous; for an offer or decision on the spot use will.",
+       "ms": "Present continuous untuk rancangan yang sudah diatur; \"will\" untuk tawaran atau keputusan yang dibuat sekarang."
+      },
+      {
+       "en": "C1 stretch: the future perfect for something finished before a deadline: \"By Friday we'll have shipped it.\"",
+       "ja": "C1への挑戦：締め切りまでに終わっていることには未来完了形：By Friday we'll have shipped it.",
+       "ja_en": "Challenge towards C1: for things finished by the deadline, the future perfect: By Friday we'll have shipped it.",
+       "ms": "Cabaran C1: future perfect untuk sesuatu yang siap sebelum tarikh akhir: \"By Friday we'll have shipped it.\""
+      }
+     ]
+    },
+    {
+     "id": "ten-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "Ms Tan asks how the Penang order is going",
+     "prompt": "Ms Tan: \"How's the Penang order going?\" Which replies work?",
+     "options": [
+      {
+       "text": "We've packed 400 units so far.",
+       "meaning": {
+        "en": "so far = up to now; the present perfect fits a running total.",
+        "ja": "so far ＝ 今までのところ。途中経過の合計には現在完了が合う。",
+        "ja_en": "so far = up to now. The present perfect fits a running total."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "So far we've packed 400 units, and the rest will be ready by Thursday.",
+       "meaning": {
+        "en": "will be ready by Thursday = finished no later than Thursday; adds a clear forecast.",
+        "ja": "will be ready by Thursday ＝ 遅くとも木曜までに終わる。はっきりした見通しを加えている。",
+        "ja_en": "will be ready by Thursday = finished by Thursday at the latest. It adds a clear forecast."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "We have packed 400 units on Monday.",
+       "meaning": {
+        "en": "on Monday = a finished day; it needs the past simple: 'We packed'.",
+        "ja": "on Monday ＝ 終わった日。過去形 We packed が必要。",
+        "ja_en": "on Monday = a finished day. The past tense We packed is needed."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "\"On Monday\" is a finished time, so use the past simple: \"We packed 400 units on Monday.\"",
+        "ja": "on Monday は終わった時なので過去形にします：We packed 400 units on Monday.",
+        "ja_en": "Since on Monday is a finished time, make it past tense: We packed 400 units on Monday.",
+        "ms": "\"On Monday\" ialah masa yang sudah tamat, jadi gunakan past simple: \"We packed 400 units on Monday.\""
+       }
+      },
+      {
+       "text": "We are packing the units since Monday.",
+       "meaning": {
+        "en": "are packing = in progress now; with 'since Monday' use 'have been packing'.",
+        "ja": "are packing ＝ 今進行中。since Monday があれば have been packing を使う。",
+        "ja_en": "are packing = in progress now. If there is since Monday, use have been packing."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "With \"since\", the present continuous is wrong. Use the present perfect continuous: \"We've been packing since Monday.\"",
+        "ja": "since と一緒に現在進行形は使えません。現在完了進行形にします：We've been packing since Monday.",
+        "ja_en": "The present continuous can't be used with since. Make it the present perfect continuous: We've been packing since Monday.",
+        "ms": "Dengan \"since\", present continuous salah. Gunakan present perfect continuous: \"We've been packing since Monday.\""
+       }
+      }
+     ]
+    },
+    {
+     "id": "ten-l05",
+     "kind": "pair",
+     "band": 3,
+     "context": "Reporting a problem on the production line",
+     "options": [
+      {
+       "text": "The machine broke down while we were testing it.",
+       "meaning": {
+        "en": "broke down = stopped working (past simple); 'while we were testing' is the longer background action.",
+        "ja": "broke down ＝ 故障した（過去形）。while we were testing は背景の長い動作。",
+        "ja_en": "broke down = broke (past tense). while we were testing is the long background action."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "The machine was broke down while we were testing it.",
+       "meaning": {
+        "en": "broke down = stopped working; it is already past, so no 'was' before it.",
+        "ja": "broke down ＝ 故障した。これだけで過去形なので was は不要。",
+        "ja_en": "broke down = broke. This alone is the past tense, so was is not needed."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "\"Broke down\" is already the past simple. Do not add \"was\": \"The machine broke down.\"",
+        "ja": "broke down はすでに過去形です。was をつけません：The machine broke down.",
+        "ja_en": "broke down is already past tense. Don't add was: The machine broke down.",
+        "ms": "\"Broke down\" sudah pun past simple. Jangan tambah \"was\": \"The machine broke down.\""
+       }
+      }
+     ]
+    },
+    {
+     "id": "ten-l06",
+     "kind": "spot",
+     "band": 2,
+     "context": "A visitor asks about the new line",
+     "options": [
+      {
+       "text": "We started production in last month.",
+       "meaning": {
+        "en": "last month = the month before this one; 'last' and 'next' take no preposition.",
+        "ja": "last month ＝ 先月。last や next の前に前置詞はつけない。",
+        "ja_en": "last month = last month. Don't put a preposition before last or next."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "No preposition before \"last\", \"next\" or \"this\" with a time: \"last month\", not \"in last month\".",
+        "ja": "時を表す last・next・this の前に前置詞はつけません。in last month ではなく last month です。",
+        "ja_en": "Don't put a preposition before last, next, this that express time. It's last month, not in last month.",
+        "ms": "Tiada kata sendi sebelum \"last\", \"next\" atau \"this\" untuk masa: \"last month\", bukan \"in last month\"."
+       }
+      },
+      {
+       "text": "We started production last month.",
+       "meaning": {
+        "en": "last month = the month before this one; no 'in', and past simple for a finished time.",
+        "ja": "last month ＝ 先月。in はつけず、終わった時なので過去形。",
+        "ja_en": "last month = last month. No in, and past tense because it's a finished time."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Production started last month and has been running smoothly since then.",
+       "meaning": {
+        "en": "has been running … since then = going on from then until now; links the past start to now.",
+        "ja": "has been running … since then ＝ その時から今まで続いている。過去の開始と今をつなぐ。",
+        "ja_en": "has been running … since then = continuing from that time until now. Connects the past start and now."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "ten-l07",
+     "kind": "slip",
+     "band": 3,
+     "context": "Introducing yourself to a new client (I joined the Penang office in 2021)",
+     "options": [
+      {
+       "text": "Nice to meet you, Mr Lim. I'm Kenji Sato from Tsubame Components.",
+       "meaning": {
+        "en": "Nice to meet you = a greeting on first meeting; name plus company is a clear introduction.",
+        "ja": "Nice to meet you ＝ 初対面のあいさつ。名前と会社名で分かりやすい自己紹介。",
+        "ja_en": "Nice to meet you = a greeting on first meeting. Name and company name make a clear self-introduction."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'm working in the Penang office for five years.",
+       "meaning": {
+        "en": "am working = in progress now; for five years up to now (since 2021), say 'I've been working'.",
+        "ja": "am working ＝ 今進行中。2021年から今までの5年間なら I've been working と言う。",
+        "ja_en": "am working = in progress now. For the five years from 2021 until now, say I've been working."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "For a length of time up to now, use the present perfect continuous: \"I've been working here for five years.\"",
+        "ja": "今までの期間を言うときは現在完了進行形：I've been working here for five years.",
+        "ja_en": "When saying a period up to now, the present perfect continuous: I've been working here for five years.",
+        "ms": "Untuk tempoh masa sehingga sekarang, gunakan present perfect continuous: \"I've been working here for five years.\""
+       },
+       "fix": "I've been working in the Penang office for five years.",
+       "review": "Grammatical if it meant a planned five-year posting starting now. The context now says \"I joined the Penang office in 2021\", so it can only mean five years up to now.",
+       "decision": "Context added (Sam, 28 Nov 2026): \"I joined the Penang office in 2021\", so the fix is \"I've been working…\". Stays wrong."
+      },
+      {
+       "text": "Before that, I was in our Osaka office.",
+       "meaning": {
+        "en": "Before that = earlier than the Penang job; past simple for a finished period.",
+        "ja": "Before that ＝ ペナンの仕事より前。終わった期間なので過去形。",
+        "ja_en": "Before that = before the Penang job. A finished period, so past tense."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "From now on, I'll be looking after your account.",
+       "meaning": {
+        "en": "look after = take care of; 'I'll be looking after' describes an ongoing future role politely.",
+        "ja": "look after ＝ 担当する、面倒を見る。I'll be looking after は今後続く役割を丁寧に伝える。",
+        "ja_en": "look after = be in charge of, take care of. I'll be looking after politely conveys a role that will continue."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "〜ている can mean \"am doing\" or \"have been doing\". With \"for five years\", English needs \"have been doing\".",
+      "ja": "「〜ている」は am doing にも have been doing にもなります。for five years があれば英語では have been doing です。",
+      "ja_en": "-te iru can be both am doing and have been doing. If there is for five years, in English it is have been doing.",
+      "ms": "〜ている boleh bermaksud \"am doing\" atau \"have been doing\". Dengan \"for five years\", bahasa Inggeris memerlukan \"have been doing\"."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Short items, one after another. Say each sentence before you answer: speed comes from saying it, not from reading it.",
+    "ja": "短い問題を次々に解きます。答える前に文を声に出しましょう。速さは読むことではなく、言うことから身につきます。",
+    "ja_en": "Solve short questions one after another. Let's say the sentence aloud before answering. Speed is gained from saying, not reading.",
+    "ms": "Item pendek, satu demi satu. Sebut setiap ayat sebelum menjawab: kelajuan datang daripada menyebut, bukan membaca."
+   },
+   "teacher": {
+    "en": "Give the room ten seconds per item, ask for a show of fingers (1 to 4), then press Next to reveal. Have one learner say the right sentence aloud.",
+    "ja": "1問10秒で考えてもらい、指で番号（1〜4）を出してもらってから Next で答えを出します。1人に正しい文を声に出して言ってもらいましょう。",
+    "ja_en": "Have them think for 10 seconds per question and show the number with fingers (1 to 4), then show the answer with Next. Have one person say the correct sentence aloud.",
+    "ms": "Beri kelas sepuluh saat bagi setiap item, minta mereka tunjuk jari (1 hingga 4), kemudian tekan Next untuk jawapan. Minta seorang pelajar menyebut ayat yang betul."
+   },
+   "steps": [
+    {
+     "id": "ten-l08",
+     "kind": "choice",
+     "band": 2,
+     "context": "It is 3 p.m. Ms Tan checks on an invoice.",
+     "prompt": "Ms Tan: \"Have you sent the invoice to Mr Lim?\" Which replies work?",
+     "options": [
+      {
+       "text": "Yes, I've just sent it.",
+       "meaning": {
+        "en": "just = a very short time ago; present perfect with 'just' answers a 'Have you…?' question.",
+        "ja": "just ＝ ついさっき。just と現在完了で Have you…? の質問に答えている。",
+        "ja_en": "just = a moment ago. With just and the present perfect, it answers the Have you…? question."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Yes, I sent it at nine, and he's already replied to confirm.",
+       "meaning": {
+        "en": "at nine = a finished clock time (past simple); 'has already replied' = a reply has come by now.",
+        "ja": "at nine ＝ 終わった時刻（過去形）。has already replied ＝ もう返事が来ている。",
+        "ja_en": "at nine = a finished time (past tense). has already replied = a reply has already come."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Yes, I have sent it at nine.",
+       "meaning": {
+        "en": "at nine = a finished clock time; with it, use 'I sent', not 'I have sent'.",
+        "ja": "at nine ＝ 終わった時刻。この場合は I have sent ではなく I sent を使う。",
+        "ja_en": "at nine = a finished time. In this case use I sent, not I have sent."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "A clock time is a finished time: \"I sent it at nine.\"",
+        "ja": "時刻は終わった時です：I sent it at nine.",
+        "ja_en": "A time of day is a finished time: I sent it at nine.",
+        "ms": "Waktu jam ialah masa yang sudah tamat: \"I sent it at nine.\""
+       }
+      }
+     ]
+    },
+    {
+     "id": "ten-l09",
+     "kind": "pair",
+     "band": 2,
+     "context": "Weekly team meeting",
+     "options": [
+      {
+       "text": "We've received a lot of information from the supplier.",
+       "meaning": {
+        "en": "information = facts or details; uncountable, so 'a lot of information' with no -s.",
+        "ja": "information ＝ 情報。数えられない名詞なので a lot of information で -s なし。",
+        "ja_en": "information = information. An uncountable noun, so a lot of information without -s."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "We've received a lot of informations from the supplier.",
+       "meaning": {
+        "en": "information = facts or details; it is uncountable, so 'informations' is never used.",
+        "ja": "information ＝ 情報。数えられないので informations とは言わない。",
+        "ja_en": "information = information. It can't be counted, so you don't say informations."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "\"Information\" is uncountable: no -s. Say \"a lot of information\" or \"a piece of information\".",
+        "ja": "information は数えられない名詞なので -s はつきません。a lot of information や a piece of information と言います。",
+        "ja_en": "information is an uncountable noun, so -s isn't added. You say a lot of information or a piece of information.",
+        "ms": "\"Information\" tidak boleh dikira: tiada -s. Sebut \"a lot of information\" atau \"a piece of information\"."
+       }
+      }
+     ]
+    },
+    {
+     "id": "ten-l10",
+     "kind": "spot",
+     "band": 2,
+     "context": "A colleague asks if you know a client",
+     "options": [
+      {
+       "text": "I know Mr Lim since 2020.",
+       "meaning": {
+        "en": "know … since = known from 2020 until now; 'since' needs 'I've known'.",
+        "ja": "know … since ＝ 2020年から今まで知っている。since には I've known が必要。",
+        "ja_en": "know … since = have known from 2020 until now. since needs I've known."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "With \"since\", use the present perfect: \"I've known Mr Lim since 2020.\"",
+        "ja": "since があるときは現在完了形：I've known Mr Lim since 2020.",
+        "ja_en": "When there is since, the present perfect: I've known Mr Lim since 2020.",
+        "ms": "Dengan \"since\", gunakan present perfect: \"I've known Mr Lim since 2020.\""
+       }
+      },
+      {
+       "text": "I've known Mr Lim since 2020.",
+       "meaning": {
+        "en": "have known … since 2020 = from 2020 up to now; the present perfect fits 'since'.",
+        "ja": "have known … since 2020 ＝ 2020年から今まで。since には現在完了が合う。",
+        "ja_en": "have known … since 2020 = from 2020 until now. The present perfect fits since."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I've known Mr Lim since 2020, so I'm happy to introduce you.",
+       "meaning": {
+        "en": "I'm happy to introduce you = I'd gladly connect you; the offer follows from knowing him.",
+        "ja": "I'm happy to introduce you ＝ 喜んで紹介します。知り合いだからこその申し出。",
+        "ja_en": "I'm happy to introduce you = I'll gladly introduce you. An offer that comes from knowing him."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "ten-l11",
+     "kind": "choice",
+     "band": 3,
+     "context": "The client visit next week is already booked",
+     "prompt": "Your manager: \"Are you seeing the client next week?\" Which replies work?",
+     "options": [
+      {
+       "text": "Yes, I'm meeting them on Tuesday.",
+       "meaning": {
+        "en": "am meeting = a fixed plan already arranged; 'on' goes with days.",
+        "ja": "am meeting ＝ すでに決まっている予定。曜日には on を使う。",
+        "ja_en": "am meeting = a plan already decided. Use on for days of the week."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Yes, I'm meeting them on Tuesday at their office in Shah Alam, and I'm going to bring the new samples.",
+       "meaning": {
+        "en": "am going to bring = something you intend to do; adds place and purpose to the plan.",
+        "ja": "am going to bring ＝ するつもりのこと。予定に場所と目的を加えている。",
+        "ja_en": "am going to bring = something you intend to do. It adds place and purpose to the plan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Yes, I'm meeting them in Tuesday.",
+       "meaning": {
+        "en": "on Tuesday = on that day; days take 'on', not 'in'.",
+        "ja": "on Tuesday ＝ 火曜日に。曜日には in ではなく on を使う。",
+        "ja_en": "on Tuesday = on Tuesday. Use on, not in, for days of the week."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Days take \"on\": \"on Tuesday\".",
+        "ja": "曜日には on を使います：on Tuesday。",
+        "ja_en": "For days of the week, use on: on Tuesday.",
+        "ms": "Hari menggunakan \"on\": \"on Tuesday\"."
+       }
+      }
+     ]
+    },
+    {
+     "id": "ten-l12",
+     "kind": "pair",
+     "band": 3,
+     "context": "A call to a supplier",
+     "options": [
+      {
+       "text": "Could you tell me when the parts will arrive?",
+       "meaning": {
+        "en": "tell me when the parts will arrive = a question inside a sentence; normal order, subject before verb.",
+        "ja": "tell me when the parts will arrive ＝ 文の中の疑問。主語→動詞のふつうの語順。",
+        "ja_en": "tell me when the parts will arrive = a question inside a sentence. Normal order: subject → verb."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Could you tell me when will the parts arrive?",
+       "meaning": {
+        "en": "when will the parts arrive = direct-question order; after 'Could you tell me', use 'when the parts will arrive'.",
+        "ja": "when will the parts arrive ＝ 直接疑問の語順。Could you tell me の後は when the parts will arrive。",
+        "ja_en": "when will the parts arrive = direct question word order. After Could you tell me, when the parts will arrive."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "After \"Could you tell me\", use statement order: \"when the parts will arrive\".",
+        "ja": "Could you tell me のあとは平叙文の語順にします：when the parts will arrive。",
+        "ja_en": "After Could you tell me, use the word order of a statement: when the parts will arrive.",
+        "ms": "Selepas \"Could you tell me\", gunakan susunan ayat penyata: \"when the parts will arrive\"."
+       }
+      }
+     ]
+    },
+    {
+     "id": "ten-l13",
+     "kind": "slip",
+     "band": 2,
+     "context": "A message to your colleague, Encik Hafiz",
+     "options": [
+      {
+       "text": "Hi Hafiz, the meeting room is booked for 2 p.m.",
+       "meaning": {
+        "en": "is booked = reserved; a friendly, clear start to a message to a colleague.",
+        "ja": "is booked ＝ 予約されている。同僚へのメッセージの親しみやすく明確な書き出し。",
+        "ja_en": "is booked = is reserved. A friendly, clear opening of a message to a colleague."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I've brought my note PC for the presentation.",
+       "meaning": {
+        "en": "note PC = Japanese-made English (ノートパソコン); in English say 'laptop'.",
+        "ja": "note PC ＝ 和製英語（ノートパソコン）。英語では laptop と言う。",
+        "ja_en": "note PC = Japanese-made English (notebook computer). In English say laptop."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "\"Note PC\" is Japanese English. In English, say \"laptop\".",
+        "ja": "ノートPCは和製英語です。英語では laptop と言います。",
+        "ja_en": "Note PC is Japanese-made English. In English, you say laptop.",
+        "ms": "\"Note PC\" ialah bahasa Inggeris buatan Jepun. Dalam bahasa Inggeris, sebut \"laptop\"."
+       },
+       "fix": "I've brought my laptop for the presentation."
+      },
+      {
+       "text": "Can you bring the projector cable?",
+       "meaning": {
+        "en": "Can you…? = a simple request; fine between colleagues.",
+        "ja": "Can you…? ＝ 簡単な依頼。同僚同士なら問題ない。",
+        "ja_en": "Can you…? = a simple request. Fine between colleagues."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Thanks!",
+       "meaning": {
+        "en": "Thanks! = a short, friendly thank-you; right for a quick message to a colleague.",
+        "ja": "Thanks! ＝ 短く親しみのあるお礼。同僚への短いメッセージに合う。",
+        "ja_en": "Thanks! = a short, friendly thanks. Suits a short message to a colleague."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "ノートPC was made in Japan from English words. English speakers say \"laptop\".",
+      "ja": "ノートPCは英語の単語から日本で作られた言葉です。英語話者は laptop と言います。",
+      "ja_en": "Note PC is a word made in Japan from English words. English speakers say laptop.",
+      "ms": "ノートPC dicipta di Jepun daripada perkataan Inggeris. Penutur bahasa Inggeris menyebut \"laptop\"."
+     }
+    },
+    {
+     "id": "ten-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "Reporting an incident to the plant manager",
+     "prompt": "The plant manager asks what happened. Which reports work?",
+     "options": [
+      {
+       "text": "A forklift hit a shelf this morning.",
+       "meaning": {
+        "en": "hit = struck (the past is also 'hit'); a short, clear report of what happened.",
+        "ja": "hit ＝ ぶつかった（過去形も hit）。何が起きたかの短く明確な報告。",
+        "ja_en": "hit = crashed into (the past tense is also hit). A short, clear report of what happened."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "A forklift hit a shelf while it was reversing out of bay 4.",
+       "meaning": {
+        "en": "was reversing = was moving backwards at that moment; the past continuous gives the background.",
+        "ja": "was reversing ＝ その時バックしていた。過去進行形が背景を説明する。",
+        "ja_en": "was reversing = was backing up at that time. The past progressive explains the background."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "A forklift hit the shelf while it reversing out of bay 4.",
+       "meaning": {
+        "en": "was reversing = was moving backwards then; the past continuous needs 'was': 'while it was reversing'.",
+        "ja": "was reversing ＝ その時バックしていた。過去進行形には was が必要：while it was reversing。",
+        "ja_en": "was reversing = was backing up then. The past progressive needs was: while it was reversing."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "The past continuous needs \"was\": \"while it was reversing\".",
+        "ja": "過去進行形には was が必要です：while it was reversing。",
+        "ja_en": "The past continuous needs was: while it was reversing.",
+        "ms": "Past continuous memerlukan \"was\": \"while it was reversing\"."
+       }
+      }
+     ]
+    },
+    {
+     "id": "ten-l15",
+     "kind": "spot",
+     "band": 3,
+     "context": "An update to the production manager",
+     "options": [
+      {
+       "text": "The parts were arrived yesterday afternoon.",
+       "meaning": {
+        "en": "arrive = reach a place; it takes no object, so it has no passive: 'The parts arrived'.",
+        "ja": "arrive ＝ 到着する。目的語をとらないので受け身にならない：The parts arrived。",
+        "ja_en": "arrive = to arrive. It takes no object, so it doesn't become passive: The parts arrived."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "\"Arrive\" has no object, so it has no passive: \"The parts arrived\", not \"were arrived\".",
+        "ja": "arrive は目的語をとらないので受け身になりません。were arrived ではなく arrived です。",
+        "ja_en": "arrive doesn't take an object, so it can't be passive. It's arrived, not were arrived.",
+        "ms": "\"Arrive\" tiada objek, jadi ia tiada bentuk pasif: \"The parts arrived\", bukan \"were arrived\"."
+       }
+      },
+      {
+       "text": "The parts arrived yesterday afternoon.",
+       "meaning": {
+        "en": "arrived = reached us; past simple, active, with the finished time 'yesterday afternoon'.",
+        "ja": "arrived ＝ 届いた。終わった時 yesterday afternoon と一緒の能動態の過去形。",
+        "ja_en": "arrived = arrived. An active past tense with the finished time yesterday afternoon."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "The parts arrived yesterday afternoon, so we can start the tests today.",
+       "meaning": {
+        "en": "so = as a result; links the arrival to today's next step.",
+        "ja": "so ＝ その結果。到着と今日の次の作業をつなげている。",
+        "ja_en": "so = as a result. Connects the arrival and today's next task."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "ten-l16",
+     "kind": "pair",
+     "band": 3,
+     "context": "A message to the meeting organiser",
+     "options": [
+      {
+       "text": "Could you send me the agenda for tomorrow's meeting?",
+       "meaning": {
+        "en": "the agenda = the list of topics for that meeting; 'the' because both people know which one.",
+        "ja": "the agenda ＝ その会議の議題一覧。どれか相手も分かるので the。",
+        "ja_en": "the agenda = the list of topics for that meeting. The other person knows which one too, so the."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Could you send me agenda for tomorrow's meeting?",
+       "meaning": {
+        "en": "agenda = the list of meeting topics; a countable noun, so it needs 'the' (or 'an').",
+        "ja": "agenda ＝ 会議の議題一覧。数えられる名詞なので the（または an）が必要。",
+        "ja_en": "agenda = the list of meeting topics. It's a countable noun, so it needs the (or an)."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "A singular countable noun needs an article. Here it is a known meeting, so \"the agenda\".",
+        "ja": "数えられる名詞の単数形には冠詞が必要です。決まった会議なので the agenda です。",
+        "ja_en": "A singular countable noun needs an article. Since it's a specific meeting, it's the agenda.",
+        "ms": "Kata nama tunggal yang boleh dikira memerlukan artikel. Mesyuarat ini sudah diketahui, jadi \"the agenda\"."
+       }
+      }
+     ]
+    },
+    {
+     "id": "ten-l17",
+     "kind": "choice",
+     "band": 2,
+     "context": "In a meeting, the client says the price is too high",
+     "prompt": "You decide on the spot what to do. Which replies work?",
+     "options": [
+      {
+       "text": "OK, I'll talk to my manager and call you back today.",
+       "meaning": {
+        "en": "I'll = a decision made right now; 'will' fits an on-the-spot promise.",
+        "ja": "I'll ＝ その場で決めたこと。その場の約束には will が合う。",
+        "ja_en": "I'll = something decided on the spot. will fits an on-the-spot promise."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Let me take that back to my manager. I'll call you back with an answer this afternoon.",
+       "meaning": {
+        "en": "take that back to = bring the question to (my manager); polite, and gives a clear time.",
+        "ja": "take that back to ＝ その件を（上司に）持ち帰る。丁寧で、時間もはっきりしている。",
+        "ja_en": "take that back to = take that matter back (to my boss). Polite, and the time is clear too."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "OK, I talk to my manager and call you back.",
+       "meaning": {
+        "en": "talk = present simple, for habits; for a decision made now, say 'I'll talk'.",
+        "ja": "talk ＝ 習慣を表す現在形。今決めたことなら I'll talk と言う。",
+        "ja_en": "talk = the present tense for habits. If it's something decided now, say I'll talk."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "A decision made now needs \"will\": \"I'll talk to my manager.\" The present simple sounds unfinished.",
+        "ja": "その場で決めたことには will が必要です：I'll talk to my manager. 現在形では未完成に聞こえます。",
+        "ja_en": "Something decided on the spot needs will: I'll talk to my manager. The present tense sounds unfinished.",
+        "ms": "Keputusan yang dibuat sekarang memerlukan \"will\": \"I'll talk to my manager.\" Present simple kedengaran tidak lengkap."
+       }
+      }
+     ]
+    },
+    {
+     "id": "ten-l18",
+     "kind": "slip",
+     "band": 3,
+     "context": "A weekly report to head office in Japan",
+     "options": [
+      {
+       "text": "This week we installed the new packing line.",
+       "meaning": {
+        "en": "installed = set up for use (past simple); a job finished within this week.",
+        "ja": "installed ＝ 設置した（過去形）。今週のうちに終わった作業。",
+        "ja_en": "installed = installed (past tense). A job finished within this week."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "All the equipments arrived from Osaka on Tuesday.",
+       "meaning": {
+        "en": "equipment = machines and tools; uncountable, so never 'equipments'.",
+        "ja": "equipment ＝ 機械や道具類。数えられないので equipments とは言わない。",
+        "ja_en": "equipment = machines and tools. Can't be counted, so you don't say equipments."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "\"Equipment\" is uncountable: no -s. For one item, say \"a piece of equipment\".",
+        "ja": "equipment は数えられない名詞で -s はつきません。1つなら a piece of equipment です。",
+        "ja_en": "equipment is an uncountable noun and doesn't take -s. For one, it's a piece of equipment.",
+        "ms": "\"Equipment\" tidak boleh dikira: tiada -s. Untuk satu barang, sebut \"a piece of equipment\"."
+       },
+       "fix": "All the equipment arrived from Osaka on Tuesday."
+      },
+      {
+       "text": "The engineers have already tested two of the machines.",
+       "meaning": {
+        "en": "have already tested = done before now, sooner than expected; the present perfect fits 'already'.",
+        "ja": "have already tested ＝ もうテストした（予想より早く）。already には現在完了が合う。",
+        "ja_en": "have already tested = have already tested (earlier than expected). The present perfect fits already."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "We're going to start production next Monday.",
+       "meaning": {
+        "en": "are going to start = a plan already decided; right for next Monday's start.",
+        "ja": "are going to start ＝ すでに決めた計画。来週月曜の開始に合う。",
+        "ja_en": "are going to start = a plan already decided. Fits the start next Monday."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese nouns have no plural form, so learners add -s by rule. \"Equipment\", \"information\" and \"advice\" never take -s.",
+      "ja": "日本語の名詞には複数形がないので、規則どおり -s をつけてしまいがちです。equipment・information・advice には -s をつけません。",
+      "ja_en": "Since Japanese nouns have no plural, people tend to add -s by the rule. -s isn't added to equipment, information, advice.",
+      "ms": "Kata nama bahasa Jepun tiada bentuk jamak, jadi pelajar menambah -s mengikut peraturan. \"Equipment\", \"information\" dan \"advice\" tidak pernah menerima -s."
+     }
+    },
+    {
+     "id": "ten-l19",
+     "kind": "spot",
+     "band": 2,
+     "context": "Explaining your routine to a new colleague",
+     "options": [
+      {
+       "text": "Always I check the orders before lunch.",
+       "meaning": {
+        "en": "always = every time; it goes before the main verb: 'I always check'.",
+        "ja": "always ＝ いつも。一般動詞の前に置く：I always check。",
+        "ja_en": "always = always. Put it before the general verb: I always check."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "Frequency words (always, usually, never) go before the main verb: \"I always check\".",
+        "ja": "頻度を表す語（always, usually, never）は一般動詞の前に置きます：I always check。",
+        "ja_en": "Words for frequency (always, usually, never) are placed before the main verb: I always check.",
+        "ms": "Perkataan kekerapan (always, usually, never) diletakkan sebelum kata kerja utama: \"I always check\"."
+       }
+      },
+      {
+       "text": "I always check the orders before lunch.",
+       "meaning": {
+        "en": "always = every time; the right place, between the subject and the verb.",
+        "ja": "always ＝ いつも。主語と動詞の間という正しい位置。",
+        "ja_en": "always = always. The correct position, between the subject and the verb."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I always check the orders before lunch, so anything that comes in later waits until the next morning.",
+       "meaning": {
+        "en": "waits until = is left until (the next morning); explains what the routine means for others.",
+        "ja": "waits until ＝（翌朝）まで待つ。この習慣が周りにとって何を意味するか説明している。",
+        "ja_en": "waits until = waits until (the next morning). Explains what this routine means for those around you."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "ten-l20",
+     "kind": "choice",
+     "band": 4,
+     "context": "It is Wednesday. The launch is on Monday.",
+     "prompt": "The client: \"Will everything be ready for the launch?\" Which replies work?",
+     "options": [
+      {
+       "text": "Yes, we'll finish everything by Friday.",
+       "meaning": {
+        "en": "by Friday = no later than Friday; the right word for a deadline.",
+        "ja": "by Friday ＝ 遅くとも金曜までに。締め切りに合う言葉。",
+        "ja_en": "by Friday = by Friday at the latest. The word that fits a deadline."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Yes, everything should be ready by Friday, so Monday is safe.",
+       "meaning": {
+        "en": "should be ready = expected to be ready; a careful promise that still reassures.",
+        "ja": "should be ready ＝ 準備ができているはず。慎重だが安心させる約束。",
+        "ja_en": "should be ready = should be ready. A careful promise that still reassures."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Yes, by Friday we'll have finished everything.",
+       "meaning": {
+        "en": "will have finished = done before a future point (Friday); the future perfect sounds confident.",
+        "ja": "will have finished ＝ 未来のある時（金曜）より前に終わっている。未来完了で自信が伝わる。",
+        "ja_en": "will have finished = finished before a certain future time (Friday). The future perfect conveys confidence."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Yes, we will have finished everything until Friday.",
+       "meaning": {
+        "en": "until = continuing up to a time; for a deadline use 'by'.",
+        "ja": "until ＝ ある時まで続く。締め切りには by を使う。",
+        "ja_en": "until = continues until a certain time. For a deadline use by."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "For a deadline, use \"by Friday\". \"Until\" is for something that continues up to that time.",
+        "ja": "締め切りには by Friday を使います。until はその時までずっと続くことに使います。",
+        "ja_en": "For a deadline use by Friday. until is used for something continuing all the way until that time.",
+        "ms": "Untuk tarikh akhir, gunakan \"by Friday\". \"Until\" untuk sesuatu yang berterusan sehingga masa itu."
+       }
+      }
+     ]
+    },
+    {
+     "id": "ten-l21",
+     "kind": "pair",
+     "band": 4,
+     "context": "Telling a client how to reach you",
+     "options": [
+      {
+       "text": "I'll be working from home on Friday, so please call my mobile.",
+       "meaning": {
+        "en": "will be working = in progress at a future time; good for an arrangement on Friday.",
+        "ja": "will be working ＝ 未来のある時に進行中。金曜の予定を伝えるのに合う。",
+        "ja_en": "will be working = in progress at a certain future time. Fits telling a plan for Friday."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "I'll be work from home on Friday, so please call my mobile.",
+       "meaning": {
+        "en": "will be working = in progress then; after 'will be', the verb needs -ing.",
+        "ja": "will be working ＝ その時に進行中。will be の後の動詞は -ing 形が必要。",
+        "ja_en": "will be working = in progress at that time. The verb after will be needs the -ing form."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "The future continuous is \"will be\" + -ing: \"I'll be working\".",
+        "ja": "未来進行形は will be＋-ing です：I'll be working。",
+        "ja_en": "The future continuous is will be + -ing: I'll be working.",
+        "ms": "Future continuous ialah \"will be\" + -ing: \"I'll be working\"."
+       }
+      }
+     ]
+    },
+    {
+     "id": "ten-l22",
+     "kind": "spot",
+     "band": 4,
+     "context": "A speech at a team dinner",
+     "options": [
+      {
+       "text": "By next March, I will work here for ten years.",
+       "meaning": {
+        "en": "will work = a future action; to count years up to next March, use 'will have worked'.",
+        "ja": "will work ＝ 未来の動作。来年3月までの年数を数えるなら will have worked を使う。",
+        "ja_en": "will work = a future action. If you count the years until next March, use will have worked."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "\"By\" a future time plus a length of time needs the future perfect: \"I'll have worked here for ten years.\"",
+        "ja": "by＋未来の時点に期間が加わると未来完了形が必要です：I'll have worked here for ten years.",
+        "ja_en": "When a period is added to by + a future point, the future perfect is needed: I'll have worked here for ten years.",
+        "ms": "\"By\" + masa depan dengan tempoh masa memerlukan future perfect: \"I'll have worked here for ten years.\""
+       }
+      },
+      {
+       "text": "Next March will be my tenth year here.",
+       "meaning": {
+        "en": "my tenth year = year number ten here; a simpler way, without the future perfect.",
+        "ja": "my tenth year ＝ ここで10年目。未来完了を使わない簡単な言い方。",
+        "ja_en": "my tenth year = the tenth year here. A simple way of saying it that doesn't use the future perfect."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "By next March, I'll have worked here for ten years.",
+       "meaning": {
+        "en": "will have worked = complete by a future point; 'by next March' plus a length of time.",
+        "ja": "will have worked ＝ 未来のある時までに完了している。by next March と期間と一緒に使う。",
+        "ja_en": "will have worked = will be completed by a certain future time. Used with by next March and a length of time."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "id": "ten-l23",
+     "kind": "slip",
+     "band": 3,
+     "context": "A WhatsApp message to an important supplier",
+     "options": [
+      {
+       "text": "Hi Mr Wong, I hope you're well.",
+       "meaning": {
+        "en": "I hope you're well = a polite, warm opening; right for an important supplier.",
+        "ja": "I hope you're well ＝ 丁寧で温かい書き出し。大事な取引先に合う。",
+        "ja_en": "I hope you're well = a polite, warm opening. Suits an important supplier."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "The parts for order 5521 haven't arrived yet.",
+       "meaning": {
+        "en": "haven't arrived yet = not here up to now; states the problem as a neutral fact.",
+        "ja": "haven't arrived yet ＝ 今のところまだ届いていない。問題を中立的な事実として伝える。",
+        "ja_en": "haven't arrived yet = still hasn't arrived for now. Conveys the problem as a neutral fact."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "You promised Monday. Send them today.",
+       "meaning": {
+        "en": "Send them today = a bare order; good English, but too blunt for an important supplier.",
+        "ja": "Send them today ＝ むき出しの命令。英語としては正しいが、大事な取引先にはストレートすぎる。",
+        "ja_en": "Send them today = a bare order. Correct as English, but too straight for an important supplier."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but it sounds like an order to a partner. State the fact, then ask: \"Could you let me know...?\"",
+        "ja": "文法は正しいですが、取引先への命令に聞こえます。事実を述べてから Could you let me know...? と頼みましょう。",
+        "ja_en": "The grammar is correct, but it sounds like an order to a business partner. State the fact, then ask with Could you let me know...?",
+        "ms": "Tatabahasanya betul, tetapi kedengaran seperti arahan kepada rakan niaga. Nyatakan fakta, kemudian minta: \"Could you let me know...?\""
+       },
+       "fix": "We were expecting them on Monday, so could you let me know when they'll arrive?"
+      },
+      {
+       "text": "Thanks, and have a good day.",
+       "meaning": {
+        "en": "have a good day = a friendly closing wish; ends the message on a warm note.",
+        "ja": "have a good day ＝ 親しみのある結びのあいさつ。温かい印象で終われる。",
+        "ja_en": "have a good day = a friendly closing greeting. You can end with a warm impression."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "A word-for-word ～してください gives a bare order in English. English business messages ask instead: \"Could you...?\"",
+      "ja": "「～してください」を直訳すると、英語では命令文になります。英語のビジネスメッセージでは Could you...? と尋ねる形にします。",
+      "ja_en": "If you translate -shite kudasai literally, it becomes an imperative sentence in English. In English business messages, make it the asking form Could you...?",
+      "ms": "～してください yang diterjemah kata demi kata menjadi arahan dalam bahasa Inggeris. Mesej perniagaan Inggeris bertanya: \"Could you...?\""
+     }
+    },
+    {
+     "id": "ten-l24",
+     "kind": "choice",
+     "band": 2,
+     "context": "A colleague says you look tired",
+     "prompt": "Your colleague: \"Are you OK?\" Which replies work?",
+     "options": [
+      {
+       "text": "I'm fine, thanks. I stayed late last night.",
+       "meaning": {
+        "en": "stayed late = worked after normal hours; past simple with 'last night'.",
+        "ja": "stayed late ＝ 遅くまで残った。last night と一緒の過去形。",
+        "ja_en": "stayed late = stayed until late. Past tense with last night."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'm fine, just a bit tired. We were working on the audit until ten last night.",
+       "meaning": {
+        "en": "were working … until ten = in progress up to ten o'clock; explains why you are tired.",
+        "ja": "were working … until ten ＝ 10時まで作業を続けていた。疲れている理由を説明している。",
+        "ja_en": "were working … until ten = were continuing work until 10. Explains the reason for being tired."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "I'm OK. Is very busy this week.",
+       "meaning": {
+        "en": "it is very busy = there is a lot of work; English needs the subject: 'It's very busy'.",
+        "ja": "it is very busy ＝ とても忙しい。英語には主語が必要：It's very busy。",
+        "ja_en": "it is very busy = very busy. English needs a subject: It's very busy."
+       },
+       "verdict": "wrong",
+       "error": "dropped_subject",
+       "note": {
+        "en": "English needs a subject before \"is\": \"It's very busy this week.\"",
+        "ja": "is の前には主語が必要です：It's very busy this week.",
+        "ja_en": "A subject is needed before is: It's very busy this week.",
+        "ms": "Bahasa Inggeris memerlukan subjek sebelum \"is\": \"It's very busy this week.\""
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now speak for longer. Use the questions as a guide and try at least one sentence from each tense you met today.",
+    "ja": "今度は長めに話します。質問を手がかりに、今日の時制をそれぞれ1文以上使ってみましょう。",
+    "ja_en": "Now speak a little longer. Using the questions as clues, let's try using each of today's tenses in at least one sentence.",
+    "ms": "Sekarang bercakap lebih lama. Gunakan soalan sebagai panduan dan cuba sekurang-kurangnya satu ayat bagi setiap kala yang dipelajari hari ini."
+   },
+   "teacher": {
+    "en": "Pairs: one speaks, one listens for the tenses and counts them. Swap. Use the models afterwards, not before.",
+    "ja": "ペアで、1人が話し、もう1人が時制を聞いて数えます。交代しましょう。モデルは話したあとで見せます。",
+    "ja_en": "In pairs, one person speaks and the other listens for tenses and counts them. Let's switch. Show the models after speaking.",
+    "ms": "Berpasangan: seorang bercakap, seorang mendengar kala dan mengiranya. Bertukar. Gunakan model selepas itu, bukan sebelum."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "ten-f1",
+     "band": 3,
+     "task": {
+      "en": "Give your stand-up update: about 60 seconds on a real or invented project.",
+      "ja": "朝会での報告をしましょう：実際の、または架空のプロジェクトについて60秒ほど。",
+      "ja_en": "Let's give a morning meeting report: about 60 seconds on a real or fictional project.",
+      "ms": "Beri laporan mesyuarat ringkas anda: kira-kira 60 saat tentang projek sebenar atau rekaan."
+     },
+     "questions": [
+      "What have you done so far?",
+      "Did anything go wrong last week? What were you doing when it happened?",
+      "What are you going to do this week, and what will be finished by Friday?"
+     ],
+     "phrases": [
+      "So far, we've...",
+      "Last week, while we were ..., ...",
+      "This week I'm going to...",
+      "By Friday we'll have...",
+      "The main risk is..."
+     ],
+     "models": {
+      "2": "So far we've finished the design. Last week the server stopped while we were testing. This week I'm going to fix the last bugs. We'll finish by Friday.",
+      "3": "So far we've finished the design and two of the three screens. Last week, while we were testing the payment screen, the server went down for an hour. This week I'm going to fix the remaining bugs, and the app will be ready for the client by Friday.",
+      "4": "We've completed the design and most of the build. The one setback came last week: while we were running the payment tests, the server went down, which cost us half a day. This week I'm going to close off the remaining bugs, and by Friday we'll have handed the app over to the client for testing."
+     }
+    },
+    {
+     "id": "ten-f2",
+     "kind": "spot",
+     "band": 2,
+     "context": "Telling your team your plan",
+     "options": [
+      {
+       "text": "I'm going to visit customer in Ipoh tomorrow.",
+       "meaning": {
+        "en": "customer = a person or company that buys from you; countable, so 'a customer'.",
+        "ja": "customer ＝ 顧客。数えられる名詞なので a customer。",
+        "ja_en": "customer = customer. A countable noun, so a customer."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "A singular countable noun needs an article: \"a customer\".",
+        "ja": "数えられる名詞の単数形には冠詞が必要です：a customer。",
+        "ja_en": "A singular countable noun needs an article: a customer.",
+        "ms": "Kata nama tunggal yang boleh dikira memerlukan artikel: \"a customer\"."
+       }
+      },
+      {
+       "text": "I'm going to visit a customer in Ipoh tomorrow.",
+       "meaning": {
+        "en": "a customer = one customer, not named; 'am going to' for a decided plan.",
+        "ja": "a customer ＝ （名前を出さない）1人の顧客。決めた予定には am going to。",
+        "ja_en": "a customer = one customer (not naming them). am going to for a decided plan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'm visiting a customer in Ipoh tomorrow, so I'll be offline in the afternoon.",
+       "meaning": {
+        "en": "be offline = not reachable online; tells the team what the plan means for them.",
+        "ja": "be offline ＝ オンラインで連絡がつかない。予定がチームにどう影響するか伝えている。",
+        "ja_en": "be offline = can't be contacted online. Tells how the plan affects the team."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "ten-f2t",
+     "band": 4,
+     "task": {
+      "en": "Report a problem and the recovery plan to your manager, as if in a short call.",
+      "ja": "上司に、問題と立て直しの計画を短い電話のつもりで報告しましょう。",
+      "ja_en": "Report the problem and the recovery plan to your boss, as if it were a short phone call.",
+      "ms": "Laporkan satu masalah dan pelan pemulihan kepada pengurus anda, seolah-olah dalam panggilan ringkas."
+     },
+     "questions": [
+      "What happened, and what were people doing at the time?",
+      "What have you done about it so far?",
+      "What will have been fixed by the end of the week?"
+     ],
+     "phrases": [
+      "I'm calling about...",
+      "While we were ..., ...",
+      "So far we've...",
+      "By the end of the week, we'll have...",
+      "I'll keep you updated."
+     ],
+     "models": {
+      "2": "I'm calling about the delivery. The lorry broke down while it was driving to Johor. We've found another lorry. The goods will arrive tomorrow.",
+      "3": "I'm calling about the Johor delivery. The lorry broke down on the highway while it was driving south. So far we've booked another lorry and told the customer. The goods will arrive tomorrow morning, and I'll keep you updated.",
+      "4": "I'm calling about the Johor delivery. The lorry broke down near Seremban while the driver was on his way south. So far we've arranged a replacement and spoken to the customer, who's been very understanding. By the end of the week we'll have reviewed the haulier's maintenance records, so this shouldn't happen again."
+     }
+    },
+    {
+     "id": "ten-f4",
+     "kind": "spot",
+     "band": 4,
+     "context": "A formal email to a client",
+     "options": [
+      {
+       "text": "Once the audit will be completed, we'll send you the report.",
+       "meaning": {
+        "en": "once = as soon as; after 'once' and 'when', use the present for the future: 'is completed'.",
+        "ja": "once ＝ ～したらすぐ。once や when の後は未来でも現在形：is completed。",
+        "ja_en": "once = as soon as ~. After once and when, present tense even for the future: is completed."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "After \"once\", \"when\" or \"as soon as\", do not use \"will\": \"Once the audit has been completed...\"",
+        "ja": "once・when・as soon as のあとには will を使いません：Once the audit has been completed...",
+        "ja_en": "After once, when, as soon as, don't use will: Once the audit has been completed...",
+        "ms": "Selepas \"once\", \"when\" atau \"as soon as\", jangan gunakan \"will\": \"Once the audit has been completed...\""
+       }
+      },
+      {
+       "text": "When the audit is finished, we'll send you the report.",
+       "meaning": {
+        "en": "when the audit is finished = at the time it ends; present tense after 'when' for the future.",
+        "ja": "when the audit is finished ＝ 監査が終わったら。未来のことでも when の後は現在形。",
+        "ja_en": "when the audit is finished = when the audit ends. Even for the future, present tense after when."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Once the audit has been completed, we'll send you the report.",
+       "meaning": {
+        "en": "has been completed = fully done first; formal, and stresses the audit ends before sending.",
+        "ja": "has been completed ＝ 先に完全に終わる。改まった言い方で、送付の前に監査が終わることを強調。",
+        "ja_en": "has been completed = fully finished first. A formal expression, stressing that the audit finishes before sending."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "A quick recap, then the exit check. Answer on your own: this shows what stayed with you.",
+    "ja": "簡単なふり返りのあと、確認テストです。自分の力で答えましょう。身についたことが分かります。",
+    "ja_en": "After a short review, it's the check test. Let's answer on your own. You'll see what you've learnt.",
+    "ms": "Imbas kembali ringkas, kemudian semakan akhir. Jawab sendiri: ini menunjukkan apa yang anda ingat."
+   },
+   "teacher": {
+    "en": "Read the five rules together, then let each learner answer the exit check silently before you reveal.",
+    "ja": "5つのルールを一緒に読んでから、確認テストは各自が黙って答え、そのあとで答えを出します。",
+    "ja_en": "Read the five rules together, then each person answers the check test silently, and after that show the answers.",
+    "ms": "Baca lima peraturan bersama-sama, kemudian biar setiap pelajar menjawab semakan akhir secara senyap sebelum anda tunjukkan jawapan."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "ten-m2",
+     "title": {
+      "en": "Today's five rules",
+      "ja": "今日の5つのルール",
+      "ja_en": "Today's five rules",
+      "ms": "Lima peraturan hari ini"
+     },
+     "points": [
+      {
+       "en": "Finished time (yesterday, on Monday, at nine): past simple.",
+       "ja": "終わった時（yesterday, on Monday, at nine）：過去形。",
+       "ja_en": "Finished time (yesterday, on Monday, at nine): past tense.",
+       "ms": "Masa yang tamat (yesterday, on Monday, at nine): past simple."
+      },
+      {
+       "en": "Since or for, still true now: present perfect (continuous).",
+       "ja": "since・for で今も続く：現在完了（進行）形。",
+       "ja_en": "since or for, continuing now: present perfect (continuous).",
+       "ms": "Since atau for, masih benar sekarang: present perfect (continuous)."
+      },
+      {
+       "en": "Background and interruption: past continuous, then past simple.",
+       "ja": "背景とさえぎる出来事：過去進行形、そして過去形。",
+       "ja_en": "Background and interrupting event: past continuous, then past tense.",
+       "ms": "Latar belakang dan gangguan: past continuous, kemudian past simple."
+      },
+      {
+       "en": "After when, once or as soon as: no \"will\".",
+       "ja": "when・once・as soon as のあと：will は使わない。",
+       "ja_en": "After when, once, as soon as: don't use will.",
+       "ms": "Selepas when, once atau as soon as: tiada \"will\"."
+      },
+      {
+       "en": "Deadline: \"by Friday\" (not \"until\"), and the future perfect for C1.",
+       "ja": "締め切り：by Friday（until ではない）、C1なら未来完了形。",
+       "ja_en": "Deadline: by Friday (not until), and for C1 the future perfect.",
+       "ms": "Tarikh akhir: \"by Friday\" (bukan \"until\"), dan future perfect untuk C1."
+      }
+     ]
+    },
+    {
+     "id": "ten-e1",
+     "kind": "pair",
+     "band": 2,
+     "options": [
+      {
+       "text": "I've lived in KL since 2021.",
+       "meaning": {
+        "en": "have lived … since = from 2021 up to now; the present perfect with 'since'.",
+        "ja": "have lived … since ＝ 2021年から今まで住んでいる。since と現在完了。",
+        "ja_en": "have lived … since = have lived from 2021 until now. since and the present perfect."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I live in KL since 2021.",
+       "meaning": {
+        "en": "live = present simple, a general fact; with 'since 2021' say 'I've lived'.",
+        "ja": "live ＝ 一般的な事実の現在形。since 2021 があれば I've lived と言う。",
+        "ja_en": "live = the present tense for a general fact. If there's since 2021, say I've lived."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "\"Since 2021\" and still true now: \"I've lived in KL since 2021.\"",
+        "ja": "since 2021 で今も続いているので：I've lived in KL since 2021.",
+        "ja_en": "Since it's since 2021 and continuing now: I've lived in KL since 2021.",
+        "ms": "\"Since 2021\" dan masih benar sekarang: \"I've lived in KL since 2021.\""
+       }
+      }
+     ]
+    },
+    {
+     "id": "ten-e2",
+     "kind": "pair",
+     "band": 2,
+     "options": [
+      {
+       "text": "We met the client last Friday.",
+       "meaning": {
+        "en": "last Friday = a finished time; the past simple 'met' fits.",
+        "ja": "last Friday ＝ 終わった時。過去形 met が合う。",
+        "ja_en": "last Friday = a finished time. The past tense met fits."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "We have met the client last Friday.",
+       "meaning": {
+        "en": "have met = present perfect, linked to now; it can't take 'last Friday'.",
+        "ja": "have met ＝ 今とつながる現在完了。last Friday とは一緒に使えない。",
+        "ja_en": "have met = the present perfect connected to now. Can't be used with last Friday."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "\"Last Friday\" is a finished time: past simple, \"We met\".",
+        "ja": "last Friday は終わった時なので過去形：We met。",
+        "ja_en": "Since last Friday is a finished time, past tense: We met.",
+        "ms": "\"Last Friday\" ialah masa yang sudah tamat: past simple, \"We met\"."
+       }
+      }
+     ]
+    },
+    {
+     "id": "ten-e3",
+     "kind": "choice",
+     "band": 3,
+     "context": "You already have an appointment at four",
+     "prompt": "Your manager: \"Can you join the call at four?\" Which replies work?",
+     "options": [
+      {
+       "text": "Sorry, I can't. I'm seeing the dentist at four.",
+       "meaning": {
+        "en": "am seeing the dentist = a fixed appointment; the present continuous for arranged plans.",
+        "ja": "am seeing the dentist ＝ 決まっている予約。決まった予定には現在進行形。",
+        "ja_en": "am seeing the dentist = a fixed appointment. Present progressive for fixed plans."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'm afraid I can't. I'm seeing the dentist at four, but I'll be back by five.",
+       "meaning": {
+        "en": "I'm afraid = a polite way to give bad news; 'back by five' offers a later time.",
+        "ja": "I'm afraid ＝ 悪い知らせを丁寧に伝える言い方。back by five で後の時間を示している。",
+        "ja_en": "I'm afraid = a way to politely convey bad news. back by five shows a later time."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Sorry, I can't. I'm seeing dentist at four.",
+       "meaning": {
+        "en": "the dentist = your usual dentist; English says 'the dentist', not bare 'dentist'.",
+        "ja": "the dentist ＝ （いつもの）歯医者。英語では dentist だけでなく the dentist と言う。",
+        "ja_en": "the dentist = the (usual) dentist. In English you say the dentist, not just dentist."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "Use \"the dentist\" (or \"my dentist\"): a singular noun like this needs an article.",
+        "ja": "the dentist（または my dentist）と言います。このような単数名詞には冠詞が必要です。",
+        "ja_en": "You say the dentist (or my dentist). A singular noun like this needs an article.",
+        "ms": "Gunakan \"the dentist\" (atau \"my dentist\"): kata nama tunggal seperti ini memerlukan artikel."
+       }
+      }
+     ]
+    },
+    {
+     "id": "ten-e4",
+     "kind": "spot",
+     "band": 3,
+     "options": [
+      {
+       "text": "I'll call you when I will arrive at the airport.",
+       "meaning": {
+        "en": "when = at the time that; after 'when', use the present for the future: 'when I arrive'.",
+        "ja": "when ＝ ～する時。when の後は未来でも現在形：when I arrive。",
+        "ja_en": "when = at the time ~. After when, present tense even for the future: when I arrive."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "After \"when\" for the future, use the present: \"when I arrive\".",
+        "ja": "未来のことでも when のあとは現在形です：when I arrive。",
+        "ja_en": "Even for the future, after when it's the present tense: when I arrive.",
+        "ms": "Selepas \"when\" untuk masa depan, gunakan present: \"when I arrive\"."
+       }
+      },
+      {
+       "text": "I'll call you when I arrive at the airport.",
+       "meaning": {
+        "en": "arrive at = reach a place; present tense after 'when', and 'at' for a point like an airport.",
+        "ja": "arrive at ＝ （場所に）着く。when の後は現在形、空港のような地点には at。",
+        "ja_en": "arrive at = arrive (at a place). Present tense after when, at for a point like an airport."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'll call you as soon as I've landed.",
+       "meaning": {
+        "en": "as soon as I've landed = right after the plane lands; stresses 'land first, then call'.",
+        "ja": "as soon as I've landed ＝ 着陸したらすぐに。「先に着陸、それから電話」を強調。",
+        "ja_en": "as soon as I've landed = right after landing. Stresses 'first land, then call'."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "ten-e5",
+     "kind": "slip",
+     "band": 3,
+     "context": "A reply to a client",
+     "options": [
+      {
+       "text": "Dear Ms Lee,",
+       "meaning": {
+        "en": "Dear Ms Lee = a formal email greeting; title plus family name suits a client.",
+        "ja": "Dear Ms Lee ＝ 改まったメールの書き出し。敬称＋姓で顧客に合う。",
+        "ja_en": "Dear Ms Lee = the opening of a formal email. Title + family name suits a customer."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Thank you for your patience.",
+       "meaning": {
+        "en": "patience = waiting calmly; thanking a client for waiting is polite and warm.",
+        "ja": "patience ＝ 辛抱強く待つこと。待ってくれた顧客へのお礼は丁寧で温かい。",
+        "ja_en": "patience = waiting patiently. Thanking a customer who waited is polite and warm."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "We are processing your order since Monday.",
+       "meaning": {
+        "en": "are processing = in progress now; with 'since Monday' use 'have been processing'.",
+        "ja": "are processing ＝ 今処理中。since Monday があれば have been processing を使う。",
+        "ja_en": "are processing = processing now. If there is since Monday, use have been processing."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "With \"since\", use the present perfect continuous: \"We've been processing your order since Monday.\"",
+        "ja": "since があるときは現在完了進行形：We've been processing your order since Monday.",
+        "ja_en": "When there is since, the present perfect continuous: We've been processing your order since Monday.",
+        "ms": "Dengan \"since\", gunakan present perfect continuous: \"We've been processing your order since Monday.\""
+       },
+       "fix": "We've been processing your order since Monday."
+      },
+      {
+       "text": "It will be ready by Thursday.",
+       "meaning": {
+        "en": "by Thursday = no later than Thursday; a clear deadline for the client.",
+        "ja": "by Thursday ＝ 遅くとも木曜までに。顧客にとって明確な期限。",
+        "ja_en": "by Thursday = by Thursday at the latest. A clear deadline for the customer."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "〜している can mean \"have been doing\". With \"since\", English needs the present perfect continuous, not \"are doing\".",
+      "ja": "「〜している」は have been doing の意味にもなります。since があれば、英語では are doing ではなく現在完了進行形です。",
+      "ja_en": "-shite iru can also mean have been doing. If there is since, in English it's the present perfect continuous, not are doing.",
+      "ms": "〜している boleh bermaksud \"have been doing\". Dengan \"since\", bahasa Inggeris memerlukan present perfect continuous, bukan \"are doing\"."
+     }
+    }
+   ]
+  }
+ ]
+}

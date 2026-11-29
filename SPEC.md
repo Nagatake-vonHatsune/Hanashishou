@@ -201,6 +201,12 @@ Focused activity packs outside the scene mode, for targeted practice in class (o
 
 Authoring rules: docs/AUTHORING.md, "Focus packs".
 
+**Lesson mode** (Sam's brief of 28 November 2026; Focus packs first, then business, then daily life). A 25 to 30 minute lesson alongside the short packs, which stay as they are. One lesson per grammar pack: tenses ("Giving a project update"), prepositions ("Arranging a visit"), softening and conditionals ("Asking for changes politely"). Route `#/focus/lesson/<id>`; listed on Focus home and on its pack's screen.
+- **Five timed parts:** warm-up 3 min, model and input 5, controlled practice 8 to 10, freer speaking 8 to 10, wrap-up 3 with a 3 to 5 item exit check. A timeline shows every part's minutes and a clock for the current part (counting only; no sound). Tapping a part jumps to it.
+- **Two ways, one lesson:** self-paced in phone view (records as Focus does); teacher-led in class view, where Next reveals and then moves on, Back goes back (a done item is shown answered and not recorded again), 1 to 4 choose, R reveals, P plays a right answer, and each part's opening card shows a teacher tip. "Record for this learner" stays off by default.
+- **Right, wrong and too blunt:** every option has a verdict. Correct ones keep the level ladder (≈ B1, B2, C1); wrong ones have an error type (articles; plurals and countable nouns; tense and aspect; prepositions; word order; dropped subjects; wasei-eigo and false friends) and a note of 25 words or fewer; blunt ones (good English, wrong for the situation) show in amber, not red, with the softer version as their fix, and score as not right. Every option also has a meaning (the key word, what it means here, why it fits or not; 20 words or fewer), shown for all options after the answer. Wrong and blunt picks go to Redo my mistakes; a reload resumes at the start of the current part. Four formats in every lesson: (a) tap every sentence that works, (b) spot the error and say the fix aloud, (c) near-miss pairs, (d) find the slip a Japanese speaker makes, with why. Wrong sentences are never read aloud. Arguable wrong options go to `docs/lesson-review.csv` for Sam.
+- **Checks:** at least 30 items per lesson, all four formats, at least 25% of options wrong; the build fails otherwise (`npm run check:lessons`). Authoring rules: docs/AUTHORING.md, "Lessons".
+
 # 9. Pattern cards and Framework Library
 
 - Every scene is tagged with its exchange type: request, refusal, complaint, small talk, negotiation, apology, clarification, and so on.

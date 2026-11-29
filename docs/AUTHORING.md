@@ -283,6 +283,69 @@ accuracy; a talk card counts as a speak-aloud self-rating (first attempt only). 
 counts, and work above it that goes well counts double (a stretch). Grammar items and emails that were not perfect go
 to Redo my mistakes.
 
+### Lessons (`content/focus/lessons/`, Lesson mode)
+
+A lesson is a 25 to 30 minute plan built on a Focus pack (Sam's brief of 28 November 2026), played self-paced on a
+phone or PC, or teacher-led in class view with the clicker. One JSON file per lesson; the file name is its `id`
+(`tenses-lesson`, ...). `pack` names the pack it deepens; the pack's screen then offers "Start the lesson". The build
+runs `npm run check:lessons`'s rules and fails on any error; run that command on its own for the counts per lesson.
+
+**Five parts, in this order, with these minutes:** `warmup` 3, `input` 5, `controlled` 8 to 10, `freer` 8 to 10,
+`wrapup` 3. Each part has an `intro` (what to do), an optional `teacher` tip (shown in class view only) and `steps`.
+The items in `wrapup` are the exit check: 3 to 5 of them.
+
+**Steps:** `model` (a `title`, optional `lines` of `{ speaker, text }` with target forms in `**bold**`, and `points`;
+without lines it is a recap), `talk` (`band`, `task`, three `questions`, 4 to 6 `phrases`, `models` at bands 2 to 4),
+or an item in one of four formats:
+
+| `kind` | Format | Options |
+|---|---|---|
+| `choice` | (a) Tap every sentence that works | 3 or 4: correct answers at two or more levels plus 1 or 2 wrong ones. |
+| `spot` | (b) Spot the error: say the fixed sentence aloud, then see the model answer | exactly 1 wrong or blunt (shown), 1 or more correct (the model answers). |
+| `pair` | (c) Near-miss pair | exactly 2: one correct, one wrong or blunt. |
+| `slip` | (d) Find the slip a Japanese speaker makes | 3 or 4 lines, exactly 1 wrong or blunt with its `fix`; plus `l1`, why Japanese speakers say it. |
+
+**Every option has a verdict**, one of three (Sam, 28 Nov 2026):
+
+- `{ "text", "verdict": "correct", "band": 2|3|4 }`: right (the level ladder: ≈ B1, B2, C1; optional `why`). Green.
+- `{ "text", "verdict": "wrong", "error", "note" }`: not good English. `error` is one of `article`, `plural` (plurals
+  and countable nouns), `tense` (tense and aspect), `preposition`, `word_order`, `dropped_subject`, `false_friend`
+  (wasei-eigo and false friends). Red.
+- `{ "text", "verdict": "blunt", "note", "fix" }`: good English, but wrong for the situation (too direct for this person).
+  No error type; `fix` is the softer version and is required. Amber, and it scores as not right for the item. (This
+  replaces the old `too_direct` error type, which the checker now rejects.)
+
+`note` is a `{ en, ja, ja_en, ms }` text; the English is 25 words or fewer. Optional on wrong options: `fix` (the
+corrected sentence) and `review` (see below). The same verdict fields may be added to grammar-pack options; items
+without them load as before (the first option is right).
+
+**Every option has a meaning** (lessons, grammar packs and email gaps, right or wrong): `"meaning": { en, ja, ja_en }`,
+the key word or phrase and what it means as used in this sentence, then why it works or does not fit, in 20 English
+words or fewer, written `key = what it means here; why` (`≠` is fine too). Examples:
+`until = continuing up to a time; for a deadline use 'by'.` · `attend to = deal with; to be present at it, say 'attend
+the briefing'.` · `Send them today = a bare order; good English, but too blunt for an important supplier.` After an
+answer, the screen shows the meaning and the explanation of every option, whatever the learner picked, in all four
+formats, the grammar packs and the emails. (Malay drafts of the meanings are still to come.)
+
+**Rules the build checks:** at least 30 items per lesson, all four formats present, at least 25% of all options wrong or
+blunt, every wrong option with an error type and a note, every blunt option with a note and a softer fix, every correct
+option with a level, every option (lessons, grammar packs, emails) with a meaning that passes the rule above, British
+spelling (-ise, -our, -re) in the English.
+
+**Wrong must be clearly wrong in standard English**, not a matter of style. Keep one error per wrong sentence. Wrong
+sentences are never read aloud. If a wrong option is arguably acceptable (another variety, another meaning, a register
+choice), keep it and add `"review": "why"`; it goes to `docs/lesson-review.csv` for Sam. Sam's answer goes in the
+option's `"decision"` field (reviewer-only, never shipped), which the checker writes to the CSV's `decision` column, so
+the CSV can be regenerated without losing it. The checker adds rows by itself for wordings standard in another variety
+(`on the weekend`, `if you will...`, ...) and for any wrong sentence marked right elsewhere; a `blunt` option goes there
+only with the author's own `review`. It never removes anything.
+
+**What it records:** in phone view, items feed the level as minigame accuracy and talk steps as a speak-aloud rating
+(results saved as `<lesson id>/<step id>`). A lesson item that did not go perfectly (a wrong or a blunt pick) goes to
+Redo my mistakes, where it is played again in place. Reloading mid-lesson resumes at the start of the current part (the
+earlier parts' scores are kept). In class view nothing is recorded unless "Record for this learner" is on; the place in
+the lesson is then kept for that browser tab only.
+
 ## Support languages (Japanese, Malay)
 
 Never put support-language text in English `.ink` files. Support-language text lives only in `lang/` files

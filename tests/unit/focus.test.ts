@@ -108,12 +108,13 @@ describe('fix the mistake', () => {
   });
 });
 
-const texts = (v: unknown): Text3[] => {
-  if (Array.isArray(v)) return v.flatMap(texts);
+/** Every Text3 in a content file. `meanings`: only the option meanings (true), or everything else (false). */
+const texts = (v: unknown, meanings?: boolean, key = ''): Text3[] => {
+  if (Array.isArray(v)) return v.flatMap((x) => texts(x, meanings, key));
   if (v && typeof v === 'object') {
     const o = v as Record<string, unknown>;
-    if (typeof o.en === 'string' && ('ja' in o || 'ms' in o)) return [o as unknown as Text3];
-    return Object.values(o).flatMap(texts);
+    if (typeof o.en === 'string' && ('ja' in o || 'ms' in o)) return meanings === undefined || meanings === (key === 'meaning') ? [o as unknown as Text3] : [];
+    return Object.entries(o).flatMap(([k, x]) => texts(x, meanings, k));
   }
   return [];
 };
@@ -166,7 +167,7 @@ describe('Focus content (Sam, 15 Nov 2026 brief)', () => {
   });
 
   it('every explanation has a Japanese and a Malay draft, and the Japanese has a back-translation', () => {
-    const all = fs.readdirSync(FOCUS).filter((f) => f.endsWith('.json')).flatMap((f) => texts(read(f)));
+    const all = fs.readdirSync(FOCUS).filter((f) => f.endsWith('.json')).flatMap((f) => texts(read(f), false));
     expect(all.length).toBeGreaterThan(400);
     for (const t of all) {
       expect(t.ja, t.en).toBeTruthy();
@@ -176,6 +177,17 @@ describe('Focus content (Sam, 15 Nov 2026 brief)', () => {
     // Malaysian Malay, not Indonesian (AGENTS.md).
     const ms = all.map((t) => t.ms).join(' ');
     for (const w of [' nol ', 'Maret', 'Agustus', 'Desember', 'persen']) expect(ms).not.toContain(w);
+  });
+
+  // Option meanings (Sam's brief of 28 Nov 2026): English first, with Japanese drafts and back-translations.
+  // Malay drafts for them are still to come, so only the Japanese is required here.
+  it('every option meaning has a Japanese draft and a back-translation', () => {
+    const all = fs.readdirSync(FOCUS).filter((f) => f.endsWith('.json')).flatMap((f) => texts(read(f), true));
+    expect(all.length).toBeGreaterThanOrEqual(336);
+    for (const t of all) {
+      expect(t.ja, t.en).toBeTruthy();
+      expect(t.ja_en, t.en).toBeTruthy();
+    }
   });
 
   it('shows the support language under the English', () => {

@@ -10,7 +10,7 @@ import { BilingualText } from '../nodes/BilingualText';
 import { tx, txIn, type RoundMode } from './logic';
 import { draftFor, recordScored, saveDraft } from './record';
 import { useFocusKeys } from './keys';
-import { bandLabel, FocusHeader, LevelUp, nextUnitHref, useFocusView } from './ui';
+import { bandLabel, FocusHeader, LevelUp, Meaning, nextUnitHref, useFocusView } from './ui';
 import { FOCUS_BANDS, type Email, type EmailPack, type FocusPackMeta, type Text3 } from './types';
 
 type Step = 'brief' | 'gaps' | 'write' | 'models';
@@ -220,7 +220,16 @@ export function EmailRun({ pack, meta, email, selfCheck, mode }: { pack: EmailPa
             return (
               <div key={g.id} class="focus-note">
                 <strong>{first ? '✓' : '↻'} {t(`focus.part.${g.part}`)}: “{o.text}”</strong>
-                <BilingualText value={tx(o.why, sl)} />
+                {/* Every option of the gap, the right one first: its register, its meaning and why. */}
+                <ul class="focus-whys">
+                  {[o, ...g.options.filter((x) => x !== o)].map((x) => (
+                    <li key={x.text} class={x.register === 'right' ? 'right' : 'wrong'} data-testid="email-why">
+                      <span class="small"><strong>{x.register === 'right' ? '✓' : '✗'} {t(`focus.register.${x.register}`)}</strong>{x === o ? '' : `: “${x.text}”`}</span>
+                      <Meaning value={x.meaning} />
+                      <BilingualText value={tx(x.why, sl)} />
+                    </li>
+                  ))}
+                </ul>
               </div>
             );
           })}

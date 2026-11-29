@@ -473,4 +473,4 @@ const summary = TARGETS.map((t) => {
   const eps = packs.reduce((n, p) => n + p.chapters.reduce((m, c) => m + c.episodes.length, 0), 0);
   return `${t}: ${eps} episode(s)`;
 }).join(', ');
-console.log(`Content built: ${summary}; ${vocabTotal} vocabulary card(s) in total; ${focus.packs} Focus pack(s) with ${focus.units} item(s); support languages: ${languages.join(', ')}.`);
+console.log(`Content built: ${summary}; ${vocabTotal} vocabulary card(s) in total; ${focus.packs} Focus pack(s) with ${focus.units} item(s) and ${focus.lessons} lesson(s); support languages: ${languages.join(', ')}.`);

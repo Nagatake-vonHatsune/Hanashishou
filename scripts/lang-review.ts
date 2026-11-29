@@ -47,7 +47,13 @@ if (fs.existsSync(focusDir)) {
     }
   };
   md += `# Focus packs\n\nEnglish learners only (content/focus/). The English sentences learners practise are not translated; the tables cover the explanations, notes, briefs and labels. The JA → EN column is stored inline as \`ja_en\`.\n\n`;
-  for (const f of fs.readdirSync(focusDir).filter((x) => x.endsWith('.json')).sort()) {
+  // Packs, then the Lesson mode lessons (content/focus/lessons/).
+  const lessonDir = path.join(focusDir, 'lessons');
+  const focusFiles = [
+    ...fs.readdirSync(focusDir).filter((x) => x.endsWith('.json')).sort(),
+    ...(fs.existsSync(lessonDir) ? fs.readdirSync(lessonDir).filter((x) => x.endsWith('.json')).sort().map((x) => `lessons/${x}`) : []),
+  ];
+  for (const f of focusFiles) {
     const rows: [string, T3][] = [];
     walk(JSON.parse(fs.readFileSync(path.join(focusDir, f), 'utf8')), '', rows);
     md += `## focus: ${f.replace('.json', '')}\n\n| Key | English | 日本語 | JA → EN | Bahasa Melayu |\n|---|---|---|---|---|\n`;

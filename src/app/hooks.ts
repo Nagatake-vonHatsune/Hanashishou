@@ -95,6 +95,8 @@ export const href = {
   warmup: () => '#/warmup',
   katakata: () => '#/katakata',
   progress: (report = false) => `#/progress${report ? '/report' : ''}`,
+  /** Lesson mode: #/focus/lesson/<id> ("lesson" is a reserved pack id). */
+  lesson: (id: string) => `#/focus/lesson/${encodeURIComponent(id)}`,
   focus: (pack?: string, opts: { unit?: string; mode?: string } = {}) =>
     `#/focus${pack ? `/${encodeURIComponent(pack)}` : ''}${pack && opts.unit ? `/${encodeURIComponent(opts.unit)}` : ''}${opts.mode ? `?mode=${encodeURIComponent(opts.mode)}` : ''}`,
   games: (game?: string) => `#/games${game ? `/${encodeURIComponent(game)}` : ''}`,

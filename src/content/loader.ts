@@ -33,4 +33,5 @@ export const loadBuyTime = (target: string = currentTarget()) => fetchJson<{ phr
 
 // Focus packs (English only): public/content/focus/index.json and focus/<pack>.json.
 export const loadFocusIndex = () => fetchJson<import('../focus/types').FocusIndex>('focus/index.json');
+export const loadFocusLesson = (id: string) => fetchJson<import('../focus/types').Lesson>(`focus/lessons/${encodeURIComponent(id)}.json`);
 export const loadFocusPack = <P extends import('../focus/types').FocusPack = import('../focus/types').FocusPack>(id: string) => fetchJson<P>(`focus/${encodeURIComponent(id)}.json`);

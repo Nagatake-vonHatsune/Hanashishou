@@ -31,6 +31,7 @@ function saveUnit(pack: string, unit: string, score: number) {
     const cur = f?.units?.[unitKey(pack, unit)] ?? { tries: 0, right: 0, last: 0, lastRight: false };
     const clean = isClean(score);
     return {
+      ...f,
       units: { ...(f?.units ?? {}), [unitKey(pack, unit)]: { tries: cur.tries + 1, right: cur.right + (clean ? 1 : 0), last: Date.now(), lastRight: clean } },
       drafts: f?.drafts ?? {},
     };
@@ -44,14 +45,15 @@ function signal(kind: 'minigame' | 'speak', band: FocusBand, value: number): Rec
   return change === 'up' ? { levelUp: state.band } : {};
 }
 
-/** A grammar item or an email (gap choices): minigame accuracy, and a mistake unless it went perfectly. */
-export function recordScored(pack: string, unit: string, band: FocusBand, score: number, opts: { mistakes?: boolean; signal?: boolean } & RecordOpts = {}): Recorded {
+/** A grammar item, an email (gap choices) or a lesson item (`lesson`: `pack` is then the lesson id): minigame
+ *  accuracy, and a mistake unless it went perfectly (for a lesson item, a wrong or a blunt pick). */
+export function recordScored(pack: string, unit: string, band: FocusBand, score: number, opts: { mistakes?: boolean; signal?: boolean; lesson?: boolean } & RecordOpts = {}): Recorded {
   if (opts.record === false) return {};
   saveUnit(pack, unit, score);
   const target = currentTarget();
   if (opts.mistakes !== false) {
     if (isClean(score)) clearFocus(target, pack, unit);
-    else missFocus({ target, focusPack: pack, unitId: unit });
+    else missFocus({ target, focusPack: pack, unitId: unit, ...(opts.lesson ? { lesson: true } : {}) });
   }
   // Redo my mistakes does not feed the level (as in scenes): it is practice of something already scored.
   return opts.signal === false ? {} : signal('minigame', band, score);
@@ -72,5 +74,63 @@ export const unitRecord = (pack: string, unit: string) => getProfile().focus?.un
 export const draftFor = (emailId: string, opts: RecordOpts = {}) => (opts.record === false ? '' : (getProfile().focus?.drafts?.[emailId] ?? ''));
 export const saveDraft = (emailId: string, text: string, opts: RecordOpts = {}) => {
   if (opts.record === false) return;
-  update('focus', (f) => ({ units: f?.units ?? {}, drafts: { ...(f?.drafts ?? {}), [emailId]: text } }));
+  update('focus', (f) => ({ ...f, units: f?.units ?? {}, drafts: { ...(f?.drafts ?? {}), [emailId]: text } }));
 };
+
+// ---------- where the learner is in a lesson (a reload resumes at the start of the current part) ----------
+
+export interface LessonPos {
+  stage: number; // the part the learner was in (resume at its intro card)
+  scores: Record<string, number>; // scores of the parts before it
+  recorded: string[]; // item and talk-step ids already recorded in this run (never recorded twice)
+  at: number;
+}
+
+/** A position older than this is a new lesson, not a reload. */
+export const LESSON_POS_MAX_AGE = 12 * 60 * 60 * 1000;
+// A class run that records nothing keeps its place in this tab only (sessionStorage), never in the learner's profile.
+const sessionKey = (lessonId: string) => `hanashishou.lessonPos.${lessonId}`;
+
+export function lessonPos(lessonId: string, opts: RecordOpts = {}, now = Date.now()): LessonPos | undefined {
+  let pos: LessonPos | undefined;
+  if (opts.record === false) {
+    try {
+      const raw = sessionStorage.getItem(sessionKey(lessonId));
+      pos = raw ? (JSON.parse(raw) as LessonPos) : undefined;
+    } catch {
+      pos = undefined;
+    }
+  } else pos = getProfile().focus?.lessons?.[lessonId];
+  if (!pos || typeof pos.stage !== 'number' || now - (pos.at ?? 0) > LESSON_POS_MAX_AGE) return undefined;
+  return { stage: pos.stage, scores: pos.scores ?? {}, recorded: pos.recorded ?? [], at: pos.at };
+}
+
+export function saveLessonPos(lessonId: string, pos: Omit<LessonPos, 'at'>, opts: RecordOpts = {}) {
+  const full: LessonPos = { ...pos, at: Date.now() };
+  if (opts.record === false) {
+    try {
+      sessionStorage.setItem(sessionKey(lessonId), JSON.stringify(full));
+    } catch {
+      /* private mode or storage blocked: no resume */
+    }
+    return;
+  }
+  update('focus', (f) => ({ ...f, units: f?.units ?? {}, drafts: f?.drafts ?? {}, lessons: { ...(f?.lessons ?? {}), [lessonId]: full } }));
+}
+
+export function clearLessonPos(lessonId: string, opts: RecordOpts = {}) {
+  if (opts.record === false) {
+    try {
+      sessionStorage.removeItem(sessionKey(lessonId));
+    } catch {
+      /* nothing to clear */
+    }
+    return;
+  }
+  if (!getProfile().focus?.lessons?.[lessonId]) return;
+  update('focus', (f) => {
+    const lessons = { ...(f?.lessons ?? {}) };
+    delete lessons[lessonId];
+    return { ...f, units: f?.units ?? {}, drafts: f?.drafts ?? {}, lessons };
+  });
+}

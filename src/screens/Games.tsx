@@ -17,12 +17,14 @@ import { phrasePuzzle, phrasesFor } from '../phrases';
 import { clearMistake, mistakesFor } from '../mistakes';
 import type { Mistake, SavedPhrase } from '../store';
 import { cl } from '../i18n';
-import { loadFocusPack } from '../content/loader';
+import { loadFocusLesson, loadFocusPack } from '../content/loader';
 import { GrammarItemView } from '../focus/GrammarItem';
+import { LessonItemView } from '../focus/LessonItem';
+import { isItem } from '../focus/lesson';
 import { recordScored } from '../focus/record';
 import { useFocusKeyListener } from '../focus/keys';
 import { isClean, txIn } from '../focus/logic';
-import type { FocusPack, GrammarPack } from '../focus/types';
+import type { FocusPack, GrammarPack, Lesson, LessonItem } from '../focus/types';
 
 export const ROUND = 10;
 const TILE_GAMES = ['sentence_builder', 'phrase_fit'] as const;
@@ -298,8 +300,40 @@ function MistakeRun({ packs }: { packs: PackData[] }) {
   );
 }
 
+/** A lesson item (a wrong or blunt pick in Lesson mode), played again in place; a clean answer clears it. */
+function LessonRedo({ m, onDone }: { m: Extract<Mistake, { kind: 'focus' }>; onDone: (clean: boolean) => void }) {
+  useFocusKeyListener(false, () => undefined);
+  const [lesson, setLesson] = useState<Lesson | null | undefined>(undefined);
+  useEffect(() => void loadFocusLesson(m.focusPack).then(setLesson).catch(() => setLesson(null)), [m.id]);
+  if (lesson === undefined) return <p class="muted">{t('common.loading')}</p>;
+  const item = lesson?.stages.flatMap((st) => st.steps).find((s): s is LessonItem => isItem(s) && s.id === m.unitId);
+  if (lesson && item)
+    return (
+      <div data-testid="lesson-redo">
+        <LessonItemView
+          item={item}
+          onDone={(score) => {
+            recordScored(lesson.id, item.id, item.band, score, { signal: false, lesson: true });
+            onDone(isClean(score));
+          }}
+        />
+      </div>
+    );
+  return (
+    <div class="card">
+      <p>{t('focus.redo.gone')}</p>
+      <button type="button" class="btn" data-testid="redo-next" onClick={() => (clearMistake(m.id), onDone(false))}>{t('games.next')}</button>
+    </div>
+  );
+}
+
 /** A Focus grammar item, played again in place; an email opens in Focus (finishing it cleanly clears it). */
 function FocusRedo({ m, onDone }: { m: Extract<Mistake, { kind: 'focus' }>; onDone: (clean: boolean) => void }) {
+  if (m.lesson) return <LessonRedo m={m} onDone={onDone} />;
+  return <PackRedo m={m} onDone={onDone} />;
+}
+
+function PackRedo({ m, onDone }: { m: Extract<Mistake, { kind: 'focus' }>; onDone: (clean: boolean) => void }) {
   const profile = useProfile();
   useFocusKeyListener(false, () => undefined); // keys 1 to 4 and Enter, as in Focus; Redo my mistakes is the learner's own practice (recorded as usual)
   const [pack, setPack] = useState<FocusPack | null | undefined>(undefined);

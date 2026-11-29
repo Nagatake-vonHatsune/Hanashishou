@@ -54,6 +54,11 @@
      "options": [
       {
        "text": "Dear Ms Lee,",
+       "meaning": {
+        "en": "Dear + title + family name = the standard polite greeting; safe for a first email.",
+        "ja": "Dear＋敬称＋姓 ＝ 標準的な丁寧なあいさつ。初めてのメールに安全。",
+        "ja_en": "Dear + title + family name = the standard polite greeting. Safe for a first email."
+       },
        "register": "right",
        "why": {
         "en": "Dear + title + family name is the safe choice for a first email.",
@@ -64,6 +69,11 @@
       },
       {
        "text": "Hi Lee!",
+       "meaning": {
+        "en": "Hi + name + ! = a cheerful greeting for friends; too casual for someone you have never met.",
+        "ja": "Hi＋名前＋! ＝ 友人向けの明るいあいさつ。会ったことのない相手にはくだけすぎ。",
+        "ja_en": "Hi + name + ! = a cheerful greeting for friends. Too casual for someone you've never met."
+       },
        "register": "casual",
        "why": {
         "en": "Too casual for a first contact, and \"Lee\" without a title can sound abrupt.",
@@ -74,6 +84,11 @@
       },
       {
        "text": "Dear Respected Madam Lee,",
+       "meaning": {
+        "en": "Respected Madam = very old-fashioned respect; over the top in a modern email.",
+        "ja": "Respected Madam ＝ とても古風な敬意の表し方。今のメールでは大げさ。",
+        "ja_en": "Respected Madam = a very old-fashioned way of showing respect. Exaggerated in a modern email."
+       },
        "register": "stiff",
        "why": {
         "en": "\"Respected\" and \"Madam\" together sound old-fashioned and over the top in a modern email.",
@@ -90,6 +105,11 @@
      "options": [
       {
        "text": "I am writing to ask about your shipping services.",
+       "meaning": {
+        "en": "I am writing to ask about = the reason for this email; clear and polite.",
+        "ja": "I am writing to ask about ＝ メールの目的。明確で丁寧。",
+        "ja_en": "I am writing to ask about = the purpose of the email. Clear and polite."
+       },
        "register": "right",
        "why": {
         "en": "Says why you are writing in the first line, politely.",
@@ -100,6 +120,11 @@
       },
       {
        "text": "Just wanna ask about shipping.",
+       "meaning": {
+        "en": "wanna = want to (spoken slang); fine in chat, not to a new supplier.",
+        "ja": "wanna ＝ want to（話し言葉のくだけた形）。チャットなら良いが新しい取引先には不向き。",
+        "ja_en": "wanna = want to (casual spoken form). Fine in chat, but not suited to a new business partner."
+       },
        "register": "casual",
        "why": {
         "en": "\"Wanna\" is chat language. Fine with a friend, not with a new supplier.",
@@ -110,6 +135,11 @@
       },
       {
        "text": "I am writing herewith to humbly enquire regarding the matter of your esteemed shipping services.",
+       "meaning": {
+        "en": "herewith, humbly, esteemed = old formal words; they bury a simple question.",
+        "ja": "herewith, humbly, esteemed ＝ 古い改まった語。簡単な質問が埋もれる。",
+        "ja_en": "herewith, humbly, esteemed = old formal words. A simple question gets buried."
+       },
        "register": "stiff",
        "why": {
         "en": "Herewith, humbly and esteemed pile up. The reader has to dig for the point.",
@@ -126,6 +156,11 @@
      "options": [
       {
        "text": "Could you let me know the price and the transit time?",
+       "meaning": {
+        "en": "let me know = tell me; a clear, polite question about exactly what you need.",
+        "ja": "let me know ＝ 教えてください。必要なことをはっきり尋ねる丁寧な質問。",
+        "ja_en": "let me know = please tell me. A polite question that clearly asks what you need."
+       },
        "register": "right",
        "why": {
         "en": "A clear, polite question that says exactly what you need.",
@@ -136,6 +171,11 @@
       },
       {
        "text": "Pls tell me price n time.",
+       "meaning": {
+        "en": "pls, n = 'please', 'and' in text shorthand; looks careless in business email.",
+        "ja": "pls, n ＝ please, and のメッセージ略語。ビジネスメールではいい加減に見える。",
+        "ja_en": "pls, n = text abbreviations for please, and. Look careless in a business email."
+       },
        "register": "casual",
        "why": {
         "en": "Text-message shortcuts (pls, n) look careless in a business email.",
@@ -146,6 +186,11 @@
       },
       {
        "text": "We would be most grateful should you be so kind as to furnish us with the relevant tariff and transit duration.",
+       "meaning": {
+        "en": "furnish = provide; 'tariff' = price list. Formal words make a simple question hard to read.",
+        "ja": "furnish ＝ 提供する、tariff ＝ 料金表。堅い語で簡単な質問が読みにくくなる。",
+        "ja_en": "furnish = provide, tariff = price list. Stiff words make a simple question hard to read."
+       },
        "register": "stiff",
        "why": {
         "en": "Very formal and long. \"Furnish\" and \"tariff\" make a simple question hard to read.",
@@ -162,6 +207,11 @@
      "options": [
       {
        "text": "Thank you in advance. I look forward to hearing from you.",
+       "meaning": {
+        "en": "Thank you in advance = thanks before the help; a standard, friendly close.",
+        "ja": "Thank you in advance ＝ 前もってのお礼。標準的で感じのよい結び。",
+        "ja_en": "Thank you in advance = thanks beforehand. A standard, pleasant ending."
+       },
        "register": "right",
        "why": {
         "en": "A standard, friendly close for a first enquiry.",
@@ -172,6 +222,11 @@
       },
       {
        "text": "Thx!! Waiting ur reply.",
+       "meaning": {
+        "en": "Thx, ur = 'thanks', 'your' in chat shorthand; 'Waiting ur reply' sounds impatient.",
+        "ja": "Thx, ur ＝ thanks, your のチャット略語。Waiting ur reply はせっかちに聞こえる。",
+        "ja_en": "Thx, ur = chat abbreviations for thanks, your. Waiting ur reply sounds impatient."
+       },
        "register": "casual",
        "why": {
         "en": "Thx, ur and double exclamation marks are for chat. \"Waiting ur reply\" also sounds impatient.",
@@ -182,6 +237,11 @@
       },
       {
        "text": "Your favourable reply at your earliest convenience is most humbly awaited.",
+       "meaning": {
+        "en": "is most humbly awaited = we wait very humbly; sounds like an old letter.",
+        "ja": "is most humbly awaited ＝ 謹んでお待ちしております。古い手紙のように聞こえる。",
+        "ja_en": "is most humbly awaited = we humbly await. Sounds like an old letter."
+       },
        "register": "stiff",
        "why": {
         "en": "The passive and \"most humbly\" sound like an old letter, not a modern email.",
@@ -246,6 +306,11 @@
      "options": [
       {
        "text": "Dear Mr Rahman,",
+       "meaning": {
+        "en": "Dear Mr Rahman = title plus family name; friendly enough for a client you know.",
+        "ja": "Dear Mr Rahman ＝ 敬称＋姓。知っている顧客にちょうどよい親しさ。",
+        "ja_en": "Dear Mr Rahman = title + family name. Just friendly enough for a client you know."
+       },
        "register": "right",
        "why": {
         "en": "Title and family name: friendly enough for a client you know.",
@@ -256,6 +321,11 @@
       },
       {
        "text": "Hey Rahman,",
+       "meaning": {
+        "en": "Hey = a very casual hello; with no title, too casual for a client.",
+        "ja": "Hey ＝ とてもくだけたあいさつ。敬称なしでは顧客にくだけすぎ。",
+        "ja_en": "Hey = a very casual hello. With no title, too casual for a client."
+       },
        "register": "casual",
        "why": {
         "en": "\"Hey\" and no title are too casual for a client.",
@@ -266,6 +336,11 @@
       },
       {
        "text": "Respected Sir,",
+       "meaning": {
+        "en": "Respected Sir = formal and nameless; sounds as if you don't know him.",
+        "ja": "Respected Sir ＝ 改まっていて名前がない。知らない相手のように聞こえる。",
+        "ja_en": "Respected Sir = formal and without a name. Sounds as if you don't know him."
+       },
        "register": "stiff",
        "why": {
         "en": "Very formal and impersonal: it sounds as if you don't know him.",
@@ -282,6 +357,11 @@
      "options": [
       {
        "text": "I'm writing about our meeting on Thursday at 10 a.m.",
+       "meaning": {
+        "en": "I'm writing about = this email is on the topic of; names the meeting at once.",
+        "ja": "I'm writing about ＝ ～の件でご連絡します。すぐに会議を特定している。",
+        "ja_en": "I'm writing about = I'm contacting you about ~. Identifies the meeting right away."
+       },
        "register": "right",
        "why": {
         "en": "Names the meeting at once, so he knows what the email is about.",
@@ -292,6 +372,11 @@
       },
       {
        "text": "About Thursday ah, cannot make it.",
+       "meaning": {
+        "en": "cannot make it = can't attend; 'ah' is chat style, too casual for a client.",
+        "ja": "cannot make it ＝ 行けない。ah はチャット調で、顧客にはくだけすぎ。",
+        "ja_en": "cannot make it = can't come. ah is chat style, too casual for a client."
+       },
        "register": "casual",
        "why": {
         "en": "Malaysian chat style. Friendly between colleagues, but too casual for a client email.",
@@ -302,6 +387,11 @@
       },
       {
        "text": "Kindly be informed that the meeting scheduled on Thursday is hereby postponed.",
+       "meaning": {
+        "en": "hereby postponed = officially moved later; decides for the client instead of asking.",
+        "ja": "hereby postponed ＝ 本状をもって延期する。顧客に尋ねずに決めてしまう。",
+        "ja_en": "hereby postponed = postponed by this notice. Decides without asking the client."
+       },
        "register": "stiff",
        "why": {
         "en": "Sounds like an official notice, and it decides for the client instead of asking.",
@@ -318,6 +408,11 @@
      "options": [
       {
        "text": "I'm sorry for the short notice.",
+       "meaning": {
+        "en": "short notice = little warning before a change; one short apology is enough.",
+        "ja": "short notice ＝ 直前の知らせ。短い一言のおわびで十分。",
+        "ja_en": "short notice = notice just before. A short single apology is enough."
+       },
        "register": "right",
        "why": {
         "en": "One short apology is enough for a small change.",
@@ -328,6 +423,11 @@
       },
       {
        "text": "Sorry ya.",
+       "meaning": {
+        "en": "Sorry ya = a light, chatty sorry; too light for moving a client's meeting.",
+        "ja": "Sorry ya ＝ 軽いチャット調のおわび。顧客の会議変更には軽すぎる。",
+        "ja_en": "Sorry ya = a light, chat-style apology. Too light for changing a client's meeting."
+       },
        "register": "casual",
        "why": {
         "en": "Friendly, but too light for changing a client's meeting.",
@@ -338,6 +438,11 @@
       },
       {
        "text": "Please accept our deepest and most sincere apologies for any inconvenience caused.",
+       "meaning": {
+        "en": "deepest and most sincere apologies = a very strong apology; too heavy for a date change.",
+        "ja": "deepest and most sincere apologies ＝ とても強いおわび。日程変更には重すぎる。",
+        "ja_en": "deepest and most sincere apologies = a very strong apology. Too heavy for a date change."
+       },
        "register": "stiff",
        "why": {
         "en": "Too heavy for a simple date change. Save this for serious problems.",
@@ -354,6 +459,11 @@
      "options": [
       {
        "text": "Would Friday at 10 a.m. or Monday afternoon work for you?",
+       "meaning": {
+        "en": "work for you = suit you; offers two clear options and lets him choose.",
+        "ja": "work for you ＝ ご都合がよい。2つの選択肢を示し、相手に選ばせる。",
+        "ja_en": "work for you = suits you. Shows two options and lets him choose."
+       },
        "register": "right",
        "why": {
         "en": "Offers two clear options and lets him choose.",
@@ -364,6 +474,11 @@
       },
       {
        "text": "Fri can?",
+       "meaning": {
+        "en": "Fri can? = 'Is Friday OK?' in text style; reads like a text message.",
+        "ja": "Fri can? ＝ 金曜でいい？のメッセージ調。ショートメッセージのように読める。",
+        "ja_en": "Fri can? = 'Is Friday OK?' in text style. Reads like a text message."
+       },
        "register": "casual",
        "why": {
         "en": "Too short and too casual: it reads like a text message.",
@@ -374,6 +489,11 @@
       },
       {
        "text": "We request that you confirm your availability for an alternative date at your earliest convenience.",
+       "meaning": {
+        "en": "at your earliest convenience = as soon as you can; stiff, and no dates are offered.",
+        "ja": "at your earliest convenience ＝ できるだけ早く。堅く、日程も示していない。",
+        "ja_en": "at your earliest convenience = as soon as possible. Stiff, and no dates are given."
+       },
        "register": "stiff",
        "why": {
         "en": "Stiff and vague: no dates are offered, so he has to do the work.",
@@ -390,6 +510,11 @@
      "options": [
       {
        "text": "Thank you, and sorry again for the change.",
+       "meaning": {
+        "en": "sorry again for the change = a short second apology; warm and fits a known client.",
+        "ja": "sorry again for the change ＝ 短い2度目のおわび。温かく、知っている顧客に合う。",
+        "ja_en": "sorry again for the change = a short second apology. Warm and fits a client you know."
+       },
        "register": "right",
        "why": {
         "en": "Warm and short. Fits a client you know.",
@@ -400,6 +525,11 @@
       },
       {
        "text": "TQ!",
+       "meaning": {
+        "en": "TQ = 'thank you' in Malaysian chat shorthand; too casual for a client email.",
+        "ja": "TQ ＝ thank you のマレーシアのチャット略語。顧客メールにはくだけすぎ。",
+        "ja_en": "TQ = Malaysian chat abbreviation for thank you. Too casual for a client email."
+       },
        "register": "casual",
        "why": {
         "en": "Malaysian chat shorthand. Too casual for a client email.",
@@ -410,6 +540,11 @@
       },
       {
        "text": "Thank you for your kind attention to this matter. We remain at your disposal.",
+       "meaning": {
+        "en": "We remain at your disposal = we are ready to serve you; cold letter style here.",
+        "ja": "We remain at your disposal ＝ いつでもお役に立ちます。ここでは冷たい手紙調。",
+        "ja_en": "We remain at your disposal = we're always at your service. Cold letter style here."
+       },
        "register": "stiff",
        "why": {
         "en": "Stiff, letter-style phrases that sound cold after a friendly year of work.",
@@ -474,6 +609,11 @@
      "options": [
       {
        "text": "Dear Tanaka-san,",
+       "meaning": {
+        "en": "Tanaka-san = Mr or Ms Tanaka, Japanese style; normal and polite in Japanese companies.",
+        "ja": "Tanaka-san ＝ 田中さん（日本式）。日本企業では普通で丁寧。",
+        "ja_en": "Tanaka-san = Mr/Ms Tanaka (Japanese style). Normal and polite in Japanese companies."
+       },
        "register": "right",
        "why": {
         "en": "In Japanese companies, \"Tanaka-san\" in English emails is normal and polite.",
@@ -484,6 +624,11 @@
       },
       {
        "text": "Hi Tanaka!",
+       "meaning": {
+        "en": "Hi Tanaka! = a cheery hello, no title; too casual for a senior manager.",
+        "ja": "Hi Tanaka! ＝ 敬称なしの明るいあいさつ。上の立場の人にはくだけすぎ。",
+        "ja_en": "Hi Tanaka! = a cheerful hello without a title. Too casual for a senior manager."
+       },
        "register": "casual",
        "why": {
         "en": "Family name with no title and an exclamation mark: too casual for a senior manager.",
@@ -494,6 +639,11 @@
       },
       {
        "text": "Dear Esteemed Mr Tanaka-san,",
+       "meaning": {
+        "en": "Mr + -san = the title twice; 'Esteemed' adds too much.",
+        "ja": "Mr＋-san ＝ 敬称が2回。Esteemed は大げさ。",
+        "ja_en": "Mr + -san = the title twice. Esteemed is too much."
+       },
        "register": "stiff",
        "why": {
         "en": "Mr and -san together say the title twice, and \"Esteemed\" is over the top.",
@@ -510,6 +660,11 @@
      "options": [
       {
        "text": "I'm writing to confirm the arrangements for your visit next week.",
+       "meaning": {
+        "en": "confirm the arrangements = check that the plans are fixed; a clear first line.",
+        "ja": "confirm the arrangements ＝ 手配が決まっていることを確認する。明確な一行目。",
+        "ja_en": "confirm the arrangements = confirm the plans are set. A clear first line."
+       },
        "register": "right",
        "why": {
         "en": "Clear purpose in the first line; the list below then makes sense.",
@@ -520,6 +675,11 @@
       },
       {
        "text": "Here's the plan for next week k.",
+       "meaning": {
+        "en": "k = 'OK' in chat shorthand; too casual for a senior visitor.",
+        "ja": "k ＝ OK のチャット略語。上の立場の訪問者にはくだけすぎ。",
+        "ja_en": "k = chat abbreviation for OK. Too casual for a senior visitor."
+       },
        "register": "casual",
        "why": {
         "en": "\"k\" is chat shorthand. Too casual for a senior visitor.",
@@ -530,6 +690,11 @@
       },
       {
        "text": "Herewith please find the confirmation of the itinerary pertaining to your esteemed visit.",
+       "meaning": {
+        "en": "pertaining to = about (very formal); with 'herewith' and 'esteemed', far too heavy.",
+        "ja": "pertaining to ＝ ～に関する（とても堅い）。herewith, esteemed と合わせて重すぎる。",
+        "ja_en": "pertaining to = relating to ~ (very stiff). With herewith and esteemed, far too heavy."
+       },
        "register": "stiff",
        "why": {
         "en": "\"Herewith\", \"pertaining to\" and \"esteemed\" make a simple message heavy.",
@@ -546,6 +711,11 @@
      "options": [
       {
        "text": "Could you let me know if anything needs to change?",
+       "meaning": {
+        "en": "needs to change = has to be changed; invites changes politely and briefly.",
+        "ja": "needs to change ＝ 変更が必要。丁寧に短く変更の希望を聞いている。",
+        "ja_en": "needs to change = needs changing. Politely and briefly asks if changes are wanted."
+       },
        "register": "right",
        "why": {
         "en": "Invites changes politely and keeps it short.",
@@ -556,6 +726,11 @@
       },
       {
        "text": "Anything change just tell me.",
+       "meaning": {
+        "en": "just tell me = simply say it; sounds like a quick chat, not to a senior manager.",
+        "ja": "just tell me ＝ 言ってくれればいい。上司ではなく気軽なチャットのよう。",
+        "ja_en": "just tell me = just say so. Sounds like a quick chat, not to a senior manager."
+       },
        "register": "casual",
        "why": {
         "en": "Sounds like a quick chat message, not a note to a senior manager.",
@@ -566,6 +741,11 @@
       },
       {
        "text": "Should any amendment be required, you are requested to notify the undersigned forthwith.",
+       "meaning": {
+        "en": "the undersigned, forthwith = 'me' and 'at once' in legal style; far too stiff.",
+        "ja": "the undersigned, forthwith ＝ 「私」「直ちに」の法律調。堅すぎる。",
+        "ja_en": "the undersigned, forthwith = 'me' and 'immediately' in legal style. Far too stiff."
+       },
        "register": "stiff",
        "why": {
         "en": "Sounds like a legal notice. \"The undersigned\" and \"forthwith\" are far too stiff.",
@@ -582,6 +762,11 @@
      "options": [
       {
        "text": "We look forward to seeing you in Penang.",
+       "meaning": {
+        "en": "look forward to seeing you = be happy to meet you soon; warm for a welcome.",
+        "ja": "look forward to seeing you ＝ お会いするのを楽しみにしています。歓迎に温かい。",
+        "ja_en": "look forward to seeing you = looking forward to meeting you. Warm for a welcome."
+       },
        "register": "right",
        "why": {
         "en": "Warm and polite; it fits a welcome email.",
@@ -592,6 +777,11 @@
       },
       {
        "text": "See ya!",
+       "meaning": {
+        "en": "See ya = see you (very casual); too casual for a senior manager.",
+        "ja": "See ya ＝ またね（とてもくだけた）。上の立場の人にはくだけすぎ。",
+        "ja_en": "See ya = see you (very casual). Too casual for a senior manager."
+       },
        "register": "casual",
        "why": {
         "en": "Too casual for a senior manager.",
@@ -602,6 +792,11 @@
       },
       {
        "text": "We eagerly await the honour of your presence.",
+       "meaning": {
+        "en": "the honour of your presence = you coming (ceremony words); sounds like a wedding invitation.",
+        "ja": "the honour of your presence ＝ ご臨席（式典の言葉）。結婚式の招待状のよう。",
+        "ja_en": "the honour of your presence = your attendance (ceremony words). Sounds like a wedding invitation."
+       },
        "register": "stiff",
        "why": {
         "en": "Sounds like a wedding invitation, not a work visit.",
@@ -666,6 +861,11 @@
      "options": [
       {
        "text": "Hi Mr Wong,",
+       "meaning": {
+        "en": "Hi + title + name = friendly but professional; right for a regular contact.",
+        "ja": "Hi＋敬称＋名前 ＝ 親しみがありつつ仕事らしい。よくやり取りする相手に合う。",
+        "ja_en": "Hi + title + name = friendly yet professional. Fits a regular contact."
+       },
        "register": "right",
        "why": {
         "en": "Hi + title + name: friendly and still professional for a regular contact.",
@@ -676,6 +876,11 @@
       },
       {
        "text": "Wong!!",
+       "meaning": {
+        "en": "Wong!! = name only, two exclamation marks; sounds like shouting.",
+        "ja": "Wong!! ＝ 名前だけで感嘆符2つ。叫んでいるように聞こえる。",
+        "ja_en": "Wong!! = name only with two exclamation marks. Sounds like shouting."
+       },
        "register": "casual",
        "why": {
         "en": "Just the name with two exclamation marks sounds like shouting.",
@@ -686,6 +891,11 @@
       },
       {
        "text": "Dear Sir/Madam,",
+       "meaning": {
+        "en": "Dear Sir/Madam = for an unknown reader; odd for someone you work with often.",
+        "ja": "Dear Sir/Madam ＝ 知らない相手向け。よく仕事をする相手には不自然。",
+        "ja_en": "Dear Sir/Madam = for an unknown reader. Unnatural for someone you often work with."
+       },
        "register": "stiff",
        "why": {
         "en": "For someone you work with often, this sounds as if you don't know him.",
@@ -702,6 +912,11 @@
      "options": [
       {
        "text": "I'm following up on the artwork approval.",
+       "meaning": {
+        "en": "following up on = checking again about; reminds without blaming.",
+        "ja": "following up on ＝ ～について改めて確認する。責めずに思い出させる。",
+        "ja_en": "following up on = checking again about ~. Reminds without blaming."
+       },
        "register": "right",
        "why": {
         "en": "Neutral and clear: it reminds without blaming.",
@@ -712,6 +927,11 @@
       },
       {
        "text": "Eh, any news ah?",
+       "meaning": {
+        "en": "any news ah? = anything new?, chat style; too vague for an email that needs action.",
+        "ja": "any news ah? ＝ 何か進展ある？（チャット調）。対応が必要なメールにはあいまいすぎる。",
+        "ja_en": "any news ah? = any progress? (chat style). Too vague for an email that needs action."
+       },
        "register": "casual",
        "why": {
         "en": "Friendly chat style, but too vague and casual for an email that needs action.",
@@ -722,6 +942,11 @@
       },
       {
        "text": "This is to bring to your attention that no response has been received to date.",
+       "meaning": {
+        "en": "to date = until now; 'no response has been received' sounds like a complaint.",
+        "ja": "to date ＝ 今まで。no response has been received は苦情のように聞こえる。",
+        "ja_en": "to date = until now. no response has been received sounds like a complaint."
+       },
        "register": "stiff",
        "why": {
         "en": "Cold and formal: it sounds like a complaint, which can hurt a good relationship.",
@@ -738,6 +963,11 @@
      "options": [
       {
        "text": "I know you're busy, but we're getting close to the print date.",
+       "meaning": {
+        "en": "getting close to = nearly at; shows understanding, then the reason for urgency.",
+        "ja": "getting close to ＝ ～が近づいている。理解を示してから急ぐ理由を伝える。",
+        "ja_en": "getting close to = ~ is approaching. Shows understanding, then the reason for urgency."
+       },
        "register": "right",
        "why": {
         "en": "Shows understanding, then gives the reason for urgency.",
@@ -748,6 +978,11 @@
       },
       {
        "text": "Hurry up la.",
+       "meaning": {
+        "en": "Hurry up la = be quick; sounds impatient and rude in writing.",
+        "ja": "Hurry up la ＝ 早くして。書き言葉ではせっかちで失礼に聞こえる。",
+        "ja_en": "Hurry up la = be quick. Sounds impatient and rude in writing."
+       },
        "register": "casual",
        "why": {
         "en": "Sounds impatient and rude in writing, even with \"la\".",
@@ -758,6 +993,11 @@
       },
       {
        "text": "We trust that you are cognisant of the gravity of the situation.",
+       "meaning": {
+        "en": "cognisant of the gravity = aware how serious it is; stiff and slightly threatening.",
+        "ja": "cognisant of the gravity ＝ 事の重大さを承知している。堅く、少し脅すよう。",
+        "ja_en": "cognisant of the gravity = aware of how serious it is. Stiff and slightly threatening."
+       },
        "register": "stiff",
        "why": {
         "en": "Stiff and slightly threatening. It puts pressure on him instead of helping.",
@@ -774,6 +1014,11 @@
      "options": [
       {
        "text": "Could you let me know by Wednesday if the artwork is approved, so we can keep our production slot?",
+       "meaning": {
+        "en": "keep our production slot = not lose our booked time; gives the reason for the deadline.",
+        "ja": "keep our production slot ＝ 予約した生産枠を失わない。締め切りの理由を示す。",
+        "ja_en": "keep our production slot = not lose the booked production slot. Shows the reason for the deadline."
+       },
        "register": "right",
        "why": {
         "en": "Specific request, clear deadline and the reason for it.",
@@ -784,6 +1029,11 @@
       },
       {
        "text": "Reply me by Wed ok.",
+       "meaning": {
+        "en": "reply me = chat style for 'reply to me'; too blunt with 'ok'.",
+        "ja": "reply me ＝ reply to me のチャット調。ok と合わせてぶっきらぼう。",
+        "ja_en": "reply me = chat style for reply to me. Curt together with ok."
+       },
        "register": "casual",
        "why": {
         "en": "Too blunt, and \"reply me\" is chat style (standard: reply to me).",
@@ -794,6 +1044,11 @@
       },
       {
        "text": "You are hereby requested to furnish your approval no later than Wednesday, failing which production shall be delayed.",
+       "meaning": {
+        "en": "failing which = if you don't; sounds like a legal warning to a friendly supplier.",
+        "ja": "failing which ＝ さもなければ。親しい取引先への法的な警告のよう。",
+        "ja_en": "failing which = otherwise. Sounds like a legal warning to a friendly supplier."
+       },
        "register": "stiff",
        "why": {
         "en": "Sounds like a legal warning to a supplier you get on well with.",
@@ -810,6 +1065,11 @@
      "options": [
       {
        "text": "Thanks very much for your help.",
+       "meaning": {
+        "en": "Thanks very much for your help = warm thanks; keeps the relationship good.",
+        "ja": "Thanks very much for your help ＝ 温かいお礼。関係を良く保つ。",
+        "ja_en": "Thanks very much for your help = warm thanks. Keeps the relationship good."
+       },
        "register": "right",
        "why": {
         "en": "Friendly thanks that keeps the relationship good.",
@@ -820,6 +1080,11 @@
       },
       {
        "text": "Tq.",
+       "meaning": {
+        "en": "Tq = 'thank you' in chat shorthand; too casual in an email.",
+        "ja": "Tq ＝ thank you のチャット略語。メールにはくだけすぎ。",
+        "ja_en": "Tq = chat abbreviation for thank you. Too casual in an email."
+       },
        "register": "casual",
        "why": {
         "en": "Chat shorthand: too casual in an email.",
@@ -830,6 +1095,11 @@
       },
       {
        "text": "Your immediate attention to this matter is expected.",
+       "meaning": {
+        "en": "immediate attention … is expected = do it now; sounds like a boss's order, not thanks.",
+        "ja": "immediate attention … is expected ＝ すぐ対応せよ。お礼ではなく上司の命令のよう。",
+        "ja_en": "immediate attention … is expected = deal with it now. Sounds like a boss's order, not thanks."
+       },
        "register": "stiff",
        "why": {
         "en": "Sounds like an order from a boss, not a thank-you.",
@@ -894,6 +1164,11 @@
      "options": [
       {
        "text": "Dear Ms Kaur,",
+       "meaning": {
+        "en": "Dear Ms Kaur = title plus family name; polite and warm for an outside contact.",
+        "ja": "Dear Ms Kaur ＝ 敬称＋姓。社外の相手に丁寧で温かい。",
+        "ja_en": "Dear Ms Kaur = title + family name. Polite and warm for an outside contact."
+       },
        "register": "right",
        "why": {
         "en": "Polite and warm enough for an outside contact.",
@@ -904,6 +1179,11 @@
       },
       {
        "text": "Hiya Kaur,",
+       "meaning": {
+        "en": "Hiya = a very casual hello; with no title, too casual for an outside organisation.",
+        "ja": "Hiya ＝ とてもくだけたあいさつ。敬称なしでは社外の団体にくだけすぎ。",
+        "ja_en": "Hiya = a very casual hello. Without a title, too casual for an outside organisation."
+       },
        "register": "casual",
        "why": {
         "en": "\"Hiya\" with no title is too casual for an outside organisation.",
@@ -914,6 +1194,11 @@
       },
       {
        "text": "To the Honourable Events Manager,",
+       "meaning": {
+        "en": "To the Honourable Events Manager = a job title, not her name; distant and stiff.",
+        "ja": "To the Honourable Events Manager ＝ 名前でなく役職名。よそよそしく堅い。",
+        "ja_en": "To the Honourable Events Manager = a job title, not her name. Distant and stiff."
+       },
        "register": "stiff",
        "why": {
         "en": "Using her job title instead of her name sounds distant and stiff.",
@@ -930,6 +1215,11 @@
      "options": [
       {
        "text": "Thank you very much for inviting our company to speak at your seminar.",
+       "meaning": {
+        "en": "Thank you for inviting = thanks for the invitation; softens the 'no' that follows.",
+        "ja": "Thank you for inviting ＝ ご招待へのお礼。後に続く断りをやわらげる。",
+        "ja_en": "Thank you for inviting = thanks for the invitation. Softens the refusal that follows."
+       },
        "register": "right",
        "why": {
         "en": "Thank first: it softens the \"no\" that follows.",
@@ -940,6 +1230,11 @@
       },
       {
        "text": "Tq for the invite!",
+       "meaning": {
+        "en": "Tq for the invite = thanks, in chat shorthand; too light before saying no.",
+        "ja": "Tq for the invite ＝ チャット略語のお礼。断る前には軽すぎる。",
+        "ja_en": "Tq for the invite = thanks in chat abbreviations. Too light before refusing."
+       },
        "register": "casual",
        "why": {
         "en": "Chat shorthand. Too light before saying no.",
@@ -950,6 +1245,11 @@
       },
       {
        "text": "We acknowledge receipt of your letter of invitation dated 2 April.",
+       "meaning": {
+        "en": "acknowledge receipt = confirm we got it; like filing a document, with no thanks.",
+        "ja": "acknowledge receipt ＝ 受領を確認する。お礼のない書類処理のよう。",
+        "ja_en": "acknowledge receipt = confirm receipt. Like processing a document, with no thanks."
+       },
        "register": "stiff",
        "why": {
         "en": "Sounds like an office filing a document, with no thanks.",
@@ -966,6 +1266,11 @@
      "options": [
       {
        "text": "Unfortunately,",
+       "meaning": {
+        "en": "Unfortunately = sadly, I have bad news; one word signals it gently.",
+        "ja": "Unfortunately ＝ 残念ながら。一語でやさしく悪い知らせを予告する。",
+        "ja_en": "Unfortunately = regrettably. One word gently signals bad news."
+       },
        "register": "right",
        "why": {
         "en": "One word signals the bad news gently.",
@@ -976,6 +1281,11 @@
       },
       {
        "text": "Bad news ya,",
+       "meaning": {
+        "en": "Bad news ya = I have bad news, chat style; casual and a bit abrupt.",
+        "ja": "Bad news ya ＝ 悪い知らせだよ（チャット調）。くだけていて少し唐突。",
+        "ja_en": "Bad news ya = bad news (chat style). Casual and a bit abrupt."
+       },
        "register": "casual",
        "why": {
         "en": "Too casual and a bit abrupt for declining an invitation.",
@@ -986,6 +1296,11 @@
       },
       {
        "text": "It is with profound regret that we must inform you that",
+       "meaning": {
+        "en": "profound regret = very deep sorrow; far too heavy for missing one seminar.",
+        "ja": "profound regret ＝ 深い遺憾。セミナー1回の欠席には重すぎる。",
+        "ja_en": "profound regret = deep regret. Far too heavy for missing one seminar."
+       },
        "register": "stiff",
        "why": {
         "en": "Far too heavy for missing one seminar.",
@@ -1002,6 +1317,11 @@
      "options": [
       {
        "text": "Would it be possible for our deputy manager, Ms Lim, to speak instead? We would also be happy to join a later event.",
+       "meaning": {
+        "en": "speak instead = give the talk in my place; turns the 'no' into a 'yes, but'.",
+        "ja": "speak instead ＝ 代わりに講演する。断りを「いいえ、でも」にする。",
+        "ja_en": "speak instead = give the talk in my place. Turns the refusal into 'no, but'."
+       },
        "register": "right",
        "why": {
         "en": "Offers two alternatives, so the \"no\" becomes a \"yes, but\".",
@@ -1012,6 +1332,11 @@
       },
       {
        "text": "Can send Ms Lim instead or not?",
+       "meaning": {
+        "en": "or not? = 'is that OK?' in Malaysian spoken style; too casual for this email.",
+        "ja": "or not? ＝ いい？のマレーシア口語調。このメールにはくだけすぎ。",
+        "ja_en": "or not? = 'is that OK?' in Malaysian spoken style. Too casual for this email."
+       },
        "register": "casual",
        "why": {
         "en": "Malaysian spoken style. Fine in a chat, too casual for this email.",
@@ -1022,6 +1347,11 @@
       },
       {
        "text": "We hereby nominate Ms Lim as substitute speaker and await your formal acceptance thereof.",
+       "meaning": {
+        "en": "hereby, thereof = legal words (by this, of it); make a friendly offer sound cold.",
+        "ja": "hereby, thereof ＝ 法律用語（本状により、それの）。親切な申し出が冷たく聞こえる。",
+        "ja_en": "hereby, thereof = legal words (by this letter, of it). Make a kind offer sound cold."
+       },
        "register": "stiff",
        "why": {
         "en": "Legal-style words (hereby, thereof) make a friendly offer sound cold.",
@@ -1038,6 +1368,11 @@
      "options": [
       {
        "text": "Thank you again for thinking of us, and I hope we can work together soon.",
+       "meaning": {
+        "en": "thinking of us = considering us for this; ends on the relationship, not the refusal.",
+        "ja": "thinking of us ＝ 私たちを思い浮かべてくれたこと。断りでなく関係で締めくくる。",
+        "ja_en": "thinking of us = thinking of us for this. Ends on the relationship, not the refusal."
+       },
        "register": "right",
        "why": {
         "en": "Ends on the relationship, not on the refusal.",
@@ -1048,6 +1383,11 @@
       },
       {
        "text": "Sorry ah, next time!",
+       "meaning": {
+        "en": "next time! = maybe another time; friendly but vague for an outside organisation.",
+        "ja": "next time! ＝ また今度ね。親しみはあるが社外の団体にはあいまい。",
+        "ja_en": "next time! = another time. Friendly but vague for an outside organisation."
+       },
        "register": "casual",
        "why": {
         "en": "Friendly, but too casual and vague for an outside organisation.",
@@ -1058,6 +1398,11 @@
       },
       {
        "text": "Assuring you of our highest consideration at all times.",
+       "meaning": {
+        "en": "our highest consideration = a diplomatic-letter formula; too stiff for someone you know.",
+        "ja": "our highest consideration ＝ 外交文書の決まり文句。知っている相手には堅すぎる。",
+        "ja_en": "our highest consideration = a set phrase from diplomatic letters. Too stiff for someone you know."
+       },
        "register": "stiff",
        "why": {
         "en": "A diplomatic-letter formula. Too stiff for an email to someone you know.",
@@ -1122,6 +1467,11 @@
      "options": [
       {
        "text": "Hi Mr Ong,",
+       "meaning": {
+        "en": "Hi Mr Ong = Hi plus title and name; warm and respectful for a long-time customer.",
+        "ja": "Hi Mr Ong ＝ Hi＋敬称＋名前。長年の顧客に温かく礼儀正しい。",
+        "ja_en": "Hi Mr Ong = Hi + title + name. Warm and respectful for a long-time customer."
+       },
        "register": "right",
        "why": {
         "en": "Warm and respectful for a long-standing customer.",
@@ -1132,6 +1482,11 @@
       },
       {
        "text": "Ong bro,",
+       "meaning": {
+        "en": "bro = brother, said to a friend; too casual for a customer.",
+        "ja": "bro ＝ 友達への呼びかけ。顧客にはくだけすぎ。",
+        "ja_en": "bro = what you call a friend. Too casual for a customer."
+       },
        "register": "casual",
        "why": {
         "en": "Too casual for a customer, even one you know well.",
@@ -1142,6 +1497,11 @@
       },
       {
        "text": "Dear Valued Customer,",
+       "meaning": {
+        "en": "Valued Customer = a greeting for everyone; sounds like a mass mailing.",
+        "ja": "Valued Customer ＝ 誰にでも使うあいさつ。一斉送信のメールのよう。",
+        "ja_en": "Valued Customer = a greeting for anyone. Sounds like a mass email."
+       },
        "register": "stiff",
        "why": {
         "en": "Sounds like a mass mailing. It ignores years of relationship.",
@@ -1158,6 +1518,11 @@
      "options": [
       {
        "text": "I'd like to introduce my colleague, Nurul Huda, who will look after your account from 1 July.",
+       "meaning": {
+        "en": "look after your account = take care of your business with us; who, what and when.",
+        "ja": "look after your account ＝ 御社との取引を担当する。誰が・何を・いつ。",
+        "ja_en": "look after your account = handle your business with us. Who, what and when."
+       },
        "register": "right",
        "why": {
         "en": "Says who, what and when in one clear sentence.",
@@ -1168,6 +1533,11 @@
       },
       {
        "text": "This is Nurul, she takes over k.",
+       "meaning": {
+        "en": "takes over = becomes responsible instead of me; 'k' and no date are too casual.",
+        "ja": "takes over ＝ 引き継ぐ。k と日付なしではくだけすぎ。",
+        "ja_en": "takes over = takes over. With k and no date, too casual."
+       },
        "register": "casual",
        "why": {
         "en": "Too casual, and it leaves out when and why.",
@@ -1178,6 +1548,11 @@
       },
       {
        "text": "Please be informed that the undersigned shall be relieved of duties and replaced by Puan Nurul Huda with effect from 1 July.",
+       "meaning": {
+        "en": "relieved of duties = removed from the job; sounds like an HR notice.",
+        "ja": "relieved of duties ＝ 職務を解かれる。人事の通知のよう。",
+        "ja_en": "relieved of duties = relieved of one's duties. Sounds like an HR notice."
+       },
        "register": "stiff",
        "why": {
         "en": "Sounds like an HR notice, not a personal introduction.",
@@ -1194,6 +1569,11 @@
      "options": [
       {
        "text": "I'm sure you'll be in very good hands.",
+       "meaning": {
+        "en": "in very good hands = well looked after; reassures the customer warmly.",
+        "ja": "in very good hands ＝ 安心して任せられる。温かく顧客を安心させる。",
+        "ja_en": "in very good hands = in safe hands. Warmly reassures the customer."
+       },
        "register": "right",
        "why": {
         "en": "Reassures the customer warmly.",
@@ -1204,6 +1584,11 @@
       },
       {
        "text": "Confirm she better than me lol.",
+       "meaning": {
+        "en": "Confirm … lol = for sure, joking chat style; doesn't reassure in business.",
+        "ja": "Confirm … lol ＝ 絶対（冗談のチャット調）。仕事では安心させない。",
+        "ja_en": "Confirm … lol = for sure (joking chat style). Doesn't reassure in business."
+       },
        "register": "casual",
        "why": {
         "en": "Joking chat style; it does not reassure in a business email.",
@@ -1214,6 +1599,11 @@
       },
       {
        "text": "We have every confidence that she shall discharge her duties to your utmost satisfaction.",
+       "meaning": {
+        "en": "discharge her duties = do her job (formal); stiff for a warm relationship.",
+        "ja": "discharge her duties ＝ 職務を果たす（堅い）。温かい関係には堅すぎる。",
+        "ja_en": "discharge her duties = carry out her duties (formal). Too stiff for a warm relationship."
+       },
        "register": "stiff",
        "why": {
         "en": "Stiff and impersonal for a warm, long relationship.",
@@ -1230,6 +1620,11 @@
      "options": [
       {
        "text": "Would you be free for a short call next week so I can introduce you both?",
+       "meaning": {
+        "en": "introduce you both = help you meet each other; a specific, easy next step.",
+        "ja": "introduce you both ＝ お二人を引き合わせる。具体的で簡単な次の一歩。",
+        "ja_en": "introduce you both = introduce you to each other. A specific, easy next step."
+       },
        "register": "right",
        "why": {
         "en": "A specific, easy next step.",
@@ -1240,6 +1635,11 @@
       },
       {
        "text": "Can call next week?",
+       "meaning": {
+        "en": "Can call? = can we phone?, text style; unclear who calls whom.",
+        "ja": "Can call? ＝ 電話できる？（メッセージ調）。誰が誰に電話するか不明。",
+        "ja_en": "Can call? = can we phone? (text style). Unclear who calls whom."
+       },
        "register": "casual",
        "why": {
         "en": "Too short and casual; it is not clear who calls whom.",
@@ -1250,6 +1650,11 @@
       },
       {
        "text": "Kindly indicate a convenient date for an introductory teleconference.",
+       "meaning": {
+        "en": "Kindly indicate = please tell us; with 'teleconference', it reads like a form letter.",
+        "ja": "Kindly indicate ＝ お知らせください。teleconference と合わせて定型文のよう。",
+        "ja_en": "Kindly indicate = please let us know. With teleconference, it reads like a form letter."
+       },
        "register": "stiff",
        "why": {
         "en": "\"Kindly\" is common in Malaysian offices, but with \"teleconference\" and no warmth it reads like a form letter.",
@@ -1266,6 +1671,11 @@
      "options": [
       {
        "text": "It has been a real pleasure working with you. Thank you for everything.",
+       "meaning": {
+        "en": "a real pleasure = something I truly enjoyed; a warm goodbye after years together.",
+        "ja": "a real pleasure ＝ 本当にうれしかったこと。長年の付き合いへの温かい別れ。",
+        "ja_en": "a real pleasure = something truly enjoyable. A warm farewell after many years."
+       },
        "register": "right",
        "why": {
         "en": "A warm goodbye that fits years of working together.",
@@ -1276,6 +1686,11 @@
       },
       {
        "text": "Bye bye!",
+       "meaning": {
+        "en": "Bye bye = goodbye (childlike, casual); too short for a farewell to a customer.",
+        "ja": "Bye bye ＝ バイバイ（幼い感じでくだけた）。顧客への別れには短すぎる。",
+        "ja_en": "Bye bye = bye-bye (childlike, casual). Too short for a farewell to a customer."
+       },
        "register": "casual",
        "why": {
         "en": "Too casual and too short for a farewell to a customer.",
@@ -1286,6 +1701,11 @@
       },
       {
        "text": "We thank you for your continued patronage.",
+       "meaning": {
+        "en": "continued patronage = your ongoing custom; a stock phrase that misses the personal goodbye.",
+        "ja": "continued patronage ＝ 引き続きのご愛顧。個人的な別れのない決まり文句。",
+        "ja_en": "continued patronage = your continued custom. A set phrase without a personal farewell."
+       },
        "register": "stiff",
        "why": {
         "en": "A stock phrase for any customer. It misses the personal goodbye.",
@@ -1350,6 +1770,11 @@
      "options": [
       {
        "text": "Dear Mr Hashimoto,",
+       "meaning": {
+        "en": "Dear Mr Hashimoto = title plus family name; formal and correct for a senior client.",
+        "ja": "Dear Mr Hashimoto ＝ 敬称＋姓。目上の顧客に改まっていて正しい。",
+        "ja_en": "Dear Mr Hashimoto = title + family name. Formal and correct for a senior client."
+       },
        "register": "right",
        "why": {
         "en": "Formal and correct for a senior client.",
@@ -1360,6 +1785,11 @@
       },
       {
        "text": "Hi Hashimoto-san!",
+       "meaning": {
+        "en": "Hi … ! = a cheerful hello; too light for bad news to a director.",
+        "ja": "Hi … ! ＝ 明るいあいさつ。役員への悪い知らせには軽すぎる。",
+        "ja_en": "Hi … ! = a cheerful greeting. Too light for bad news to a director."
+       },
        "register": "casual",
        "why": {
         "en": "Friendly, but \"Hi\" and \"!\" are too light for bad news to a director.",
@@ -1370,6 +1800,11 @@
       },
       {
        "text": "Most Honourable Mr Hashimoto,",
+       "meaning": {
+        "en": "Most Honourable = ceremony-style respect; over the top in a business email.",
+        "ja": "Most Honourable ＝ 式典のような敬意。ビジネスメールでは大げさ。",
+        "ja_en": "Most Honourable = ceremony-like respect. Exaggerated in a business email."
+       },
        "register": "stiff",
        "why": {
         "en": "Over the top; it sounds like a ceremony, not a business email.",
@@ -1386,6 +1821,11 @@
      "options": [
       {
        "text": "I am writing to let you know that your order of 500 control units will be delayed by one week, and I sincerely apologise.",
+       "meaning": {
+        "en": "delayed by one week = one week late; states the problem and one clear apology.",
+        "ja": "delayed by one week ＝ 1週間遅れる。問題とはっきりした一度のおわびを伝える。",
+        "ja_en": "delayed by one week = one week late. States the problem and one clear apology."
+       },
        "register": "right",
        "why": {
         "en": "The problem, the size of the delay and one clear apology, all in the first lines.",
@@ -1396,6 +1836,11 @@
       },
       {
        "text": "Sorry, your stuff will be late one week.",
+       "meaning": {
+        "en": "your stuff = your things (slang); far too casual for an important order.",
+        "ja": "your stuff ＝ あなたのもの（くだけた語）。大事な注文にはくだけすぎ。",
+        "ja_en": "your stuff = your things (casual word). Far too casual for an important order."
+       },
        "register": "casual",
        "why": {
         "en": "\"Your stuff\" is far too casual for an important order.",
@@ -1406,6 +1851,11 @@
       },
       {
        "text": "It is with the deepest regret and profoundest shame that we must humbly report a delay.",
+       "meaning": {
+        "en": "profoundest shame = very deep embarrassment; over-apologising hides the facts.",
+        "ja": "profoundest shame ＝ 深い恥。謝りすぎて事実が隠れる。",
+        "ja_en": "profoundest shame = deep shame. Over-apologising hides the facts."
+       },
        "register": "stiff",
        "why": {
         "en": "Over-apologising hides the facts: how long, how many, what now.",
@@ -1422,6 +1872,11 @@
      "options": [
       {
        "text": "We fully understand the difficulty this may cause your production team.",
+       "meaning": {
+        "en": "fully understand the difficulty = see the trouble it causes; empathy, no excuses.",
+        "ja": "fully understand the difficulty ＝ ご迷惑をよく理解している。言い訳なしの共感。",
+        "ja_en": "fully understand the difficulty = fully understand the trouble. Empathy without excuses."
+       },
        "register": "right",
        "why": {
         "en": "Shows you understand the impact on them, without excuses.",
@@ -1432,6 +1887,11 @@
       },
       {
        "text": "Hope it's ok la.",
+       "meaning": {
+        "en": "Hope it's ok la = hope that's fine; makes light of a real problem.",
+        "ja": "Hope it's ok la ＝ 大丈夫だといいな。本当の問題を軽く扱っている。",
+        "ja_en": "Hope it's ok la = hope it's fine. Treats a real problem lightly."
+       },
        "register": "casual",
        "why": {
         "en": "Makes light of a real problem for the client.",
@@ -1442,6 +1902,11 @@
       },
       {
        "text": "We are aware that no words can adequately express the magnitude of our failure.",
+       "meaning": {
+        "en": "magnitude of our failure = how huge our mistake is; dramatic, with no plan.",
+        "ja": "magnitude of our failure ＝ 失敗の大きさ。大げさで、対策がない。",
+        "ja_en": "magnitude of our failure = the size of our failure. Dramatic, with no plan."
+       },
        "register": "stiff",
        "why": {
         "en": "Dramatic and heavy. A senior reader wants facts and a plan.",
@@ -1458,6 +1923,11 @@
      "options": [
       {
        "text": "Could you let us know by Friday whether this partial delivery would work for you?",
+       "meaning": {
+        "en": "partial delivery = sending part of the order first; a clear question with a date.",
+        "ja": "partial delivery ＝ 注文の一部を先に届けること。日付のある明確な質問。",
+        "ja_en": "partial delivery = delivering part of the order first. A clear question with a date."
+       },
        "register": "right",
        "why": {
         "en": "A clear question with a date, so the client can decide.",
@@ -1468,6 +1938,11 @@
       },
       {
        "text": "Ok or not, tell me by Fri.",
+       "meaning": {
+        "en": "Ok or not = is it fine or not; sounds like an order to a client.",
+        "ja": "Ok or not ＝ いいか悪いか。顧客への命令のように聞こえる。",
+        "ja_en": "Ok or not = OK or not. Sounds like an order to a client."
+       },
        "register": "casual",
        "why": {
         "en": "Blunt and casual: it sounds like an order to the client.",
@@ -1478,6 +1953,11 @@
       },
       {
        "text": "We would humbly beg you to grant us the favour of your decision at your earliest possible convenience.",
+       "meaning": {
+        "en": "humbly beg = ask very humbly; weak and vague, and it gives no date.",
+        "ja": "humbly beg ＝ 謹んでお願いする。弱々しくあいまいで、日付がない。",
+        "ja_en": "humbly beg = humbly ask. Weak and vague, with no date."
+       },
        "register": "stiff",
        "why": {
         "en": "Begging and \"at your earliest convenience\" make it weak and vague: no date.",
@@ -1494,6 +1974,11 @@
      "options": [
       {
        "text": "Once again, please accept our apologies. I will update you as soon as the part is back in production.",
+       "meaning": {
+        "en": "update you = tell you what's new; a final apology plus a promise builds trust.",
+        "ja": "update you ＝ 最新情報を知らせる。最後のおわびと約束で信頼を築く。",
+        "ja_en": "update you = give you the latest information. A final apology and a promise build trust."
+       },
        "register": "right",
        "why": {
         "en": "A final apology plus a promise of follow-up: it builds trust.",
@@ -1504,6 +1989,11 @@
       },
       {
        "text": "Sorry again!",
+       "meaning": {
+        "en": "Sorry again! = a quick second sorry; too light, and no next step.",
+        "ja": "Sorry again! ＝ 軽い2度目のおわび。軽すぎて、次の行動もない。",
+        "ja_en": "Sorry again! = a quick second apology. Too light, and no next step."
+       },
        "register": "casual",
        "why": {
         "en": "Too light for a director, and it gives no next step.",
@@ -1514,6 +2004,11 @@
       },
       {
        "text": "We once again tender our most profound apologies and remain at your entire disposal.",
+       "meaning": {
+        "en": "tender our most profound apologies = formally offer deep apologies; a third big one weakens it.",
+        "ja": "tender our most profound apologies ＝ 深いおわびを正式に申し上げる。3度目の大げさなおわびは逆効果。",
+        "ja_en": "tender our most profound apologies = formally offer deep apologies. A third big apology weakens the message."
+       },
        "register": "stiff",
        "why": {
         "en": "Old-fashioned and heavy; a third big apology weakens the message.",
@@ -1578,6 +2073,11 @@
      "options": [
       {
        "text": "Dear Ms Chandran,",
+       "meaning": {
+        "en": "Dear Ms Chandran = title plus family name; she knows a real person is answering.",
+        "ja": "Dear Ms Chandran ＝ 敬称＋姓。実際の人が対応していると伝わる。",
+        "ja_en": "Dear Ms Chandran = title + family name. Shows that a real person is answering."
+       },
        "register": "right",
        "why": {
         "en": "Polite and personal: she knows a real person is answering.",
@@ -1588,6 +2088,11 @@
       },
       {
        "text": "Hi there!",
+       "meaning": {
+        "en": "Hi there! = a cheerful hello with no name; wrong for someone who is upset.",
+        "ja": "Hi there! ＝ 名前のない明るいあいさつ。怒っている相手には不適切。",
+        "ja_en": "Hi there! = a cheerful greeting without a name. Inappropriate for someone upset."
+       },
        "register": "casual",
        "why": {
         "en": "Too cheerful for someone who is upset, and it has no name.",
@@ -1598,6 +2103,11 @@
       },
       {
        "text": "Dear Complainant,",
+       "meaning": {
+        "en": "Complainant = the person who complained (official word); treats her as a case.",
+        "ja": "Complainant ＝ 苦情申立人（公的な語）。彼女を案件扱いしている。",
+        "ja_en": "Complainant = the person who complained (official word). Treats her as a case."
+       },
        "register": "stiff",
        "why": {
         "en": "Cold and bureaucratic: it treats her as a case number.",
@@ -1614,6 +2124,11 @@
      "options": [
       {
        "text": "Thank you for letting us know about the damaged cartons, and I am very sorry for the trouble this has caused.",
+       "meaning": {
+        "en": "letting us know = telling us; thanks her and apologises once, clearly.",
+        "ja": "letting us know ＝ 知らせてくれたこと。お礼と一度のはっきりしたおわび。",
+        "ja_en": "letting us know = telling us. Thanks her and apologises once, clearly."
+       },
        "register": "right",
        "why": {
         "en": "Thanks her for telling you and apologises once, clearly.",
@@ -1624,6 +2139,11 @@
       },
       {
        "text": "Oops, sorry about the boxes!",
+       "meaning": {
+        "en": "Oops = a small 'my mistake'; makes the problem sound funny.",
+        "ja": "Oops ＝「おっと」。問題をおかしなことのように聞こえさせる。",
+        "ja_en": "Oops = 'oops'. Makes the problem sound funny."
+       },
        "register": "casual",
        "why": {
         "en": "\"Oops\" makes the problem sound small and funny.",
@@ -1634,6 +2154,11 @@
       },
       {
        "text": "We acknowledge receipt of your complaint, reference no. 2026/114, which has been duly noted.",
+       "meaning": {
+        "en": "duly noted = properly recorded; a form letter with no thanks or apology.",
+        "ja": "duly noted ＝ 確かに記録した。お礼もおわびもない定型文。",
+        "ja_en": "duly noted = duly recorded. A form letter with no thanks or apology."
+       },
        "register": "stiff",
        "why": {
         "en": "Reads like a form letter: no thanks, no apology, no person.",
@@ -1650,6 +2175,11 @@
      "options": [
       {
        "text": "I understand how frustrating this must be, especially during your busy season.",
+       "meaning": {
+        "en": "frustrating = annoying because things went wrong; shows empathy with her situation.",
+        "ja": "frustrating ＝ うまくいかずいらいらする。彼女の状況への共感を示す。",
+        "ja_en": "frustrating = irritating because things went wrong. Shows empathy with her situation."
+       },
        "register": "right",
        "why": {
         "en": "Shows empathy with her real situation before the solution.",
@@ -1660,6 +2190,11 @@
       },
       {
        "text": "Chill, it happens.",
+       "meaning": {
+        "en": "Chill = calm down (slang); tells an upset customer her feelings don't matter.",
+        "ja": "Chill ＝ 落ち着いて（俗語）。怒っている顧客の気持ちを軽んじる。",
+        "ja_en": "Chill = calm down (slang). Dismisses an upset customer's feelings."
+       },
        "register": "casual",
        "why": {
         "en": "Dismissive. It tells an upset customer her feelings do not matter.",
@@ -1670,6 +2205,11 @@
       },
       {
        "text": "We regret any inconvenience that may or may not have been caused.",
+       "meaning": {
+        "en": "may or may not have been caused = maybe there was trouble; sounds as if you doubt her.",
+        "ja": "may or may not have been caused ＝ 迷惑があったかどうか。彼女を疑っているように聞こえる。",
+        "ja_en": "may or may not have been caused = whether or not there was trouble. Sounds as if you doubt her."
+       },
        "register": "stiff",
        "why": {
         "en": "Stiff and defensive: \"may or may not\" sounds as if you doubt her.",
@@ -1686,6 +2226,11 @@
      "options": [
       {
        "text": "Could you let me know if Thursday morning suits your team for the delivery?",
+       "meaning": {
+        "en": "suits your team = is convenient for them; she stays in control.",
+        "ja": "suits your team ＝ チームにとって都合がよい。主導権は彼女にある。",
+        "ja_en": "suits your team = is convenient for the team. She stays in control."
+       },
        "register": "right",
        "why": {
         "en": "Checks her convenience: she stays in control.",
@@ -1696,6 +2241,11 @@
       },
       {
        "text": "Thursday ok right?",
+       "meaning": {
+        "en": "Thursday ok right? = assumes the answer; sounds careless.",
+        "ja": "Thursday ok right? ＝ 答えを決めつけている。いい加減に聞こえる。",
+        "ja_en": "Thursday ok right? = assumes the answer. Sounds careless."
+       },
        "register": "casual",
        "why": {
         "en": "Assumes the answer and sounds careless.",
@@ -1706,6 +2256,11 @@
       },
       {
        "text": "Kindly confirm receiving hours forthwith.",
+       "meaning": {
+        "en": "forthwith = at once (legal word); an order to an upset customer.",
+        "ja": "forthwith ＝ 直ちに（法律用語）。怒っている顧客への命令。",
+        "ja_en": "forthwith = immediately (legal word). An order to an upset customer."
+       },
        "register": "stiff",
        "why": {
         "en": "An order to an upset customer. \"Forthwith\" is legal language.",
@@ -1722,6 +2277,11 @@
      "options": [
       {
        "text": "Thank you for your patience. Please call me directly if there is anything else.",
+       "meaning": {
+        "en": "call me directly = phone me, not a general line; she has a person to reach.",
+        "ja": "call me directly ＝ 代表番号でなく私に直接電話を。連絡できる人がいる。",
+        "ja_en": "call me directly = call me directly, not the general line. She has a person to contact."
+       },
        "register": "right",
        "why": {
         "en": "Thanks her and gives a direct line: a person she can reach.",
@@ -1732,6 +2292,11 @@
       },
       {
        "text": "Cheers!",
+       "meaning": {
+        "en": "Cheers = thanks or bye (casual); too light after a complaint.",
+        "ja": "Cheers ＝ ありがとう・じゃあね（くだけた）。苦情の後には軽すぎる。",
+        "ja_en": "Cheers = thanks / bye (casual). Too light after a complaint."
+       },
        "register": "casual",
        "why": {
         "en": "Too light after a complaint.",
@@ -1742,6 +2307,11 @@
       },
       {
        "text": "Assuring you of our best attention at all times, we remain, yours faithfully.",
+       "meaning": {
+        "en": "yours faithfully = a letter close for an unnamed reader; old formula, wrong here.",
+        "ja": "yours faithfully ＝ 宛名のない手紙の結び。古い決まり文句で、ここでは不適切。",
+        "ja_en": "yours faithfully = a letter ending for an unnamed reader. An old set phrase, wrong here."
+       },
        "register": "stiff",
        "why": {
         "en": "Old letter formula. (In British usage, \"Yours faithfully\" is for letters to an unnamed reader.)",

@@ -88,13 +88,15 @@ export interface SavedPhrase {
 export type Mistake =
   | { id: string; kind: 'recall'; target: TargetLang; packId: string; episodeId: string; sceneId: string; label: string; prompt: string; options: string[]; answer: number; at: number }
   | { id: string; kind: 'game'; target: TargetLang; packId: string; episodeId: string; gameId: string; at: number }
-  | { id: string; kind: 'focus'; target: TargetLang; focusPack: string; unitId: string; at: number };
+  | { id: string; kind: 'focus'; target: TargetLang; focusPack: string; unitId: string; at: number; lesson?: boolean }; // lesson: focusPack is a lesson id
 
 /** Focus packs (src/focus): how each grammar item, email and talk card went, and the learner's own email drafts.
  *  Key: "<focus pack>/<unit id>". Drafts never leave the device (only in a backup file the student makes). */
 export interface FocusProgress {
   units: Record<string, { tries: number; right: number; last: number; lastRight: boolean }>;
   drafts: Record<string, string>;
+  /** Lesson mode: where the learner is in each lesson, so a reload resumes at the start of the current part. */
+  lessons?: Record<string, { stage: number; scores: Record<string, number>; recorded: string[]; at: number }>;
 }
 
 export const MAX_MISTAKES = 40;
