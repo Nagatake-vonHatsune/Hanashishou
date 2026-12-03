@@ -31,7 +31,7 @@ for (const f of fs.readdirSync(LESSONS).filter((x) => x.endsWith('.json'))) {
 }
 
 // Played through by keys in class view: the Focus lesson from PR #5, then every Business and every Daily life lesson.
-const CLASS_LESSONS = ['prepositions-lesson', 'biz-meetings', 'biz-calls', 'biz-numbers', 'biz-negotiating', 'daily-home', 'daily-services', 'daily-health', 'daily-social'];
+const CLASS_LESSONS = ['prepositions-lesson', 'biz-meetings', 'biz-calls', 'biz-numbers', 'biz-negotiating', 'biz-team-presentation', 'biz-workshop-change', 'biz-uncertain-finding', 'daily-home', 'daily-services', 'daily-health', 'daily-social'];
 
 const server = spawn(process.execPath, ['node_modules/vite/bin/vite.js', 'preview', '--port', String(PORT), '--strictPort'], { stdio: 'pipe' });
 await new Promise((resolve, reject) => {
@@ -119,14 +119,14 @@ async function solo(browser) {
   const { page, errors } = await newPage(browser, { ...devices['iPhone 13'] });
   check(await page.getByTestId('focus-view-personal').getAttribute('aria-pressed') === 'true', 'phone view is the default');
   const cards = page.getByTestId('focus-lesson');
-  check((await cards.count()) === 11, `eleven lessons on Focus home (got ${await cards.count()})`);
+  check((await cards.count()) === 14, `fourteen lessons on Focus home (got ${await cards.count()})`);
   const biz = page.locator('[data-testid=lesson-group-business] [data-testid=focus-lesson]');
-  check((await biz.count()) === 4 && /business/i.test(await page.locator('[data-testid=lesson-group-business] h3').innerText()), `four lessons under the "Business" heading (got ${await biz.count()})`);
+  check((await biz.count()) === 7 && /business/i.test(await page.locator('[data-testid=lesson-group-business] h3').innerText()), `seven lessons under the "Business" heading (got ${await biz.count()})`);
   const order = await page.locator('[data-testid=focus-lessons] [data-testid=focus-lesson]').evaluateAll((els) => els.map((e) => e.getAttribute('href')));
-  check(order.slice(3, 7).every((h) => /biz-/.test(h ?? '')) && order.slice(0, 3).every((h) => !/biz-|daily-/.test(h ?? '')), `the Business lessons come after the Focus lessons (${order.join(', ')})`);
+  check(order.slice(3, 10).every((h) => /biz-/.test(h ?? '')) && order.slice(0, 3).every((h) => !/biz-|daily-/.test(h ?? '')), `the Business lessons come after the Focus lessons (${order.join(', ')})`);
   const daily = page.locator('[data-testid=lesson-group-daily] [data-testid=focus-lesson]');
   check((await daily.count()) === 4 && /daily life/i.test(await page.locator('[data-testid=lesson-group-daily] h3').innerText()), `four lessons under the "Daily life" heading (got ${await daily.count()})`);
-  check(order.slice(7).every((h) => /daily-/.test(h ?? '')), `the Daily life lessons come after the Business lessons (${order.join(', ')})`);
+  check(order.slice(10).every((h) => /daily-/.test(h ?? '')), `the Daily life lessons come after the Business lessons (${order.join(', ')})`);
   await cards.first().click();
   await page.getByTestId('lesson').waitFor();
   const mins = await page.getByTestId('lesson-stage-min').allInnerTexts();
