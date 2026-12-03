@@ -104,34 +104,35 @@
      "id": "wks-l02",
      "kind": "pair",
      "band": 2,
-     "context": "Reporting what two participants asked for",
+     "context": "Asking the venue about the entrance for two participants",
      "options": [
       {
-       "text": "Two participants have asked for step-free access.",
+       "text": "Is there a ramp at the main entrance?",
        "meaning": {
-        "en": "step-free access = a way in without stairs; the usual British and Malaysian term.",
-        "ja": "step-free access ＝ 階段なしで入れること。英国やマレーシアで一般的な言い方。",
-        "ja_en": "step-free access = a way in without stairs. The usual term in Britain and Malaysia."
+        "en": "ramp = a built slope for wheelchairs and trolleys; the usual word.",
+        "ja": "ramp ＝ 車いすや台車のためにつくられた傾斜路。普通の言い方。",
+        "ja_en": "ramp = a built slope for wheelchairs and trolleys. The usual word."
        },
        "verdict": "correct",
        "band": 2
       },
       {
-       "text": "Two participants have asked for barrier-free access.",
+       "text": "Is there a slope at the main entrance?",
        "meaning": {
-        "en": "step-free access = 'barrier-free' is Japanese English (バリアフリー); English says 'step-free' or 'accessible'.",
-        "ja": "step-free access ＝ barrier-free は和製英語（バリアフリー）。英語では step-free か accessible。",
-        "ja_en": "step-free access = barrier-free is Japanese English (バリアフリー). English says step-free or accessible."
+        "en": "ramp = 'slope' is any incline, like a hillside; a wheelchair スロープ is a 'ramp'.",
+        "ja": "ramp ＝ slope は坂や傾斜一般。車いす用のスロープは ramp。",
+        "ja_en": "ramp = slope is any incline, like a hill. A wheelchair suroopu is a ramp."
        },
        "verdict": "wrong",
        "error": "false_friend",
        "note": {
-        "en": "\"Barrier-free\" is Japanese English (バリアフリー). Say \"step-free access\", or \"an accessible room\".",
-        "ja": "barrier-free は和製英語（バリアフリー）です。step-free access または an accessible room と言います。",
-        "ja_en": "barrier-free is Japanese English (バリアフリー). Say step-free access or an accessible room.",
-        "ms": "\"Barrier-free\" ialah Inggeris buatan Jepun (バリアフリー). Sebut \"step-free access\" atau \"an accessible room\"."
+        "en": "\"Slope\" is any incline, like a hillside. For スロープ (a built way up for wheelchairs), say \"ramp\".",
+        "ja": "slope は坂や傾斜一般のことです。車いす用のスロープは ramp と言います。",
+        "ja_en": "slope means any incline, like a hill. For a wheelchair suroopu, say ramp.",
+        "ms": "\"Slope\" ialah sebarang cerun. Untuk スロープ (laluan landai untuk kerusi roda), sebut \"ramp\"."
        },
-       "fix": "Two participants have asked for step-free access."
+       "fix": "Is there a ramp at the main entrance?",
+       "review": "Replaces 'barrier-free access' (Claude, 3 Dec): 'barrier-free' is standard in Malaysian and international accessibility English, so it is not an error."
       }
      ]
     },
@@ -303,10 +304,10 @@
        "ms": "\"Even if\" bermaksud pelan kekal walau apa berlaku: \"Even if the lift reopens, we should keep the ground-floor room.\""
       },
       {
-       "en": "Ask everyone the same question, so nobody has to explain a need. Say \"step-free access\", not \"barrier-free\".",
-       "ja": "全員に同じ質問をして、誰も理由を説明しなくて済むようにする。barrier-free ではなく step-free access。",
-       "ja_en": "Ask everyone the same question so nobody has to explain a need. Say step-free access, not barrier-free.",
-       "ms": "Tanya semua orang soalan yang sama supaya tiada sesiapa perlu menerangkan keperluan. Sebut \"step-free access\", bukan \"barrier-free\"."
+       "en": "Ask everyone the same question, so nobody has to explain a need. For スロープ, say \"ramp\", not \"slope\".",
+       "ja": "全員に同じ質問をして、誰も理由を説明しなくて済むようにする。スロープは slope ではなく ramp。",
+       "ja_en": "Ask everyone the same question so nobody has to explain a need. For suroopu, say ramp, not slope.",
+       "ms": "Tanya semua orang soalan yang sama supaya tiada sesiapa perlu menerangkan keperluan. Untuk スロープ, sebut \"ramp\", bukan \"slope\"."
       }
      ]
     },
@@ -608,10 +609,10 @@
        "verdict": "wrong",
        "error": "agreement",
        "note": {
-        "en": "\"Neither\" is singular, so the verb is \"is\": \"Neither of the rooms is step-free\". Plural \"rooms\" misleads.",
-        "ja": "neither は単数なので動詞は is：Neither of the rooms is step-free。rooms の複数形につられないように。",
-        "ja_en": "neither is singular, so the verb is is: Neither of the rooms is step-free. The plural rooms misleads.",
-        "ms": "\"Neither\" ialah tunggal, jadi kata kerja ialah \"is\": \"Neither of the rooms is step-free\". \"Rooms\" yang jamak mengelirukan."
+        "en": "In careful English \"neither\" takes a singular verb: \"Neither of the rooms is step-free\". \"Are\" is common in speech.",
+        "ja": "丁寧な英語では neither は単数扱い：Neither of the rooms is step-free。話し言葉では are もよく聞きます。",
+        "ja_en": "In careful English, neither takes a singular verb: Neither of the rooms is step-free. are is common in speech.",
+        "ms": "Dalam bahasa Inggeris yang cermat, \"neither\" mengambil kata kerja tunggal: \"Neither of the rooms is step-free\". \"Are\" biasa dalam pertuturan."
        },
        "fix": "Neither of the rooms is step-free.",
        "review": "\"Neither of the rooms are\" is common in speech and accepted by some usage guides; many British style guides still prefer the singular \"is\"."
@@ -1605,10 +1606,10 @@
        "ms": "Nyatakan apa yang disahkan dan apa yang masih terbuka: \"What we can promise today is...\""
       },
       {
-       "en": "Ask everyone the same question. Say \"step-free access\", not \"barrier-free\" or \"a step-free access\".",
-       "ja": "全員に同じ質問をする。barrier-free や a step-free access ではなく step-free access。",
-       "ja_en": "Ask everyone the same question. Say step-free access, not barrier-free or a step-free access.",
-       "ms": "Tanya semua orang soalan yang sama. Sebut \"step-free access\", bukan \"barrier-free\" atau \"a step-free access\"."
+       "en": "Ask everyone the same question. Say \"step-free access\", not \"a step-free access\", and \"ramp\", not \"slope\", for スロープ.",
+       "ja": "全員に同じ質問をする。a step-free access ではなく step-free access。スロープは slope ではなく ramp。",
+       "ja_en": "Ask everyone the same question. Say step-free access, not a step-free access, and ramp, not slope, for suroopu.",
+       "ms": "Tanya semua orang soalan yang sama. Sebut \"step-free access\", bukan \"a step-free access\", dan \"ramp\", bukan \"slope\", untuk スロープ."
       },
       {
        "en": "\"Information\", \"equipment\" and \"staff\" have no plural -s.",
