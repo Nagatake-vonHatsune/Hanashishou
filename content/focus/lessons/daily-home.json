@@ -69,7 +69,7 @@
      "id": "hom-l01",
      "kind": "pair",
      "band": 2,
-     "context": "Calling the management office",
+     "context": "Calling the management office: the air conditioner in your bedroom has stopped working",
      "options": [
       {
        "text": "The air conditioner in my bedroom isn't working.",
@@ -91,13 +91,13 @@
        "verdict": "wrong",
        "error": "false_friend",
        "note": {
-        "en": "In English a \"cooler\" is a box for cold drinks. For クーラー, say \"aircon\" or \"air conditioner\".",
-        "ja": "英語の cooler は飲み物を冷やす箱です。クーラーは aircon か air conditioner と言いましょう。",
-        "ja_en": "In English, cooler is a box for cold drinks. For kuuraa, say aircon or air conditioner.",
-        "ms": "Dalam bahasa Inggeris, \"cooler\" ialah kotak untuk minuman sejuk. Untuk クーラー, sebut \"aircon\" atau \"air conditioner\"."
+        "en": "A \"cooler\" is a box for cold drinks, and an \"air cooler\" is a different product. For クーラー, say \"aircon\".",
+        "ja": "cooler は飲み物を冷やす箱で、air cooler は別の製品です。クーラーは aircon と言いましょう。",
+        "ja_en": "A cooler is a box for cold drinks, and an air cooler is a different product. For kuuraa, say aircon.",
+        "ms": "\"Cooler\" ialah kotak untuk minuman sejuk, dan \"air cooler\" ialah produk yang berbeza. Untuk クーラー, sebut \"aircon\"."
        },
        "fix": "The aircon in my bedroom isn't working.",
-       "review": "An \"air cooler\" (a fan that blows over water) is sold in Malaysia, so \"the cooler\" could be understood; for a split-unit aircon it is the false friend クーラー."
+       "review": "The context is now the air conditioner, so \"the cooler\" is the false friend クーラー; an \"air cooler\" (a fan that blows over water) is a different product."
       }
      ]
     },
@@ -1097,7 +1097,7 @@
      "id": "hom-l22",
      "kind": "pair",
      "band": 3,
-     "context": "A parcel arrived while you were out",
+     "context": "Your condo's guardhouse also works as the reception / front desk. A parcel arrived while you were out",
      "options": [
       {
        "text": "Could you keep my parcel at the guardhouse until tonight?",
@@ -1125,7 +1125,7 @@
         "ms": "\"The front\" bermaksud bahagian hadapan sesuatu. Untuk フロント, sebut \"the guardhouse\" atau \"the front desk\"."
        },
        "fix": "Could you keep my parcel at the guardhouse until tonight?",
-       "review": "\"At the front\" could be understood as \"at the front entrance\" in a building with one gate; as a translation of フロント (the desk or guardhouse) it is the false friend."
+       "review": "The context now names the reception / front desk, so \"at the front\" can only be the false friend フロント, not \"the front entrance\"."
       }
      ]
     },
