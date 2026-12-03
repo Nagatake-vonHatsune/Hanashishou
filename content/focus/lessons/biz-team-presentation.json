@@ -1,0 +1,1826 @@
+{
+ "id": "biz-team-presentation",
+ "group": "business",
+ "icon": "🎤",
+ "order": 12,
+ "title": {
+  "en": "Team presentation: parts, timing, rehearsal",
+  "ja": "チームのプレゼン：担当・時間・リハーサル",
+  "ja_en": "Team presentation: roles, time, rehearsal",
+  "ms": "Pembentangan pasukan: bahagian, masa, latihan"
+ },
+ "summary": {
+  "en": "Plan a team presentation: divide the parts, agree the timing, arrange a rehearsal with a fall-back, and cope when a teammate drops out. Set in a Japanese company's office in Malaysia.",
+  "ja": "チームのプレゼンを計画します。担当を分け、時間を決め、代案つきでリハーサルを手配し、メンバーが抜けたときにも対応します。舞台はマレーシアにある日系企業のオフィスです。",
+  "ja_en": "Plan a team presentation. Divide the roles, decide the time, arrange a rehearsal with an alternative, and handle it when a member drops out. The setting is the office of a Japanese company in Malaysia.",
+  "ms": "Rancang pembentangan pasukan: bahagikan bahagian, tetapkan masa, atur latihan dengan pelan alternatif, dan tangani apabila seorang ahli tidak dapat hadir. Latarnya pejabat syarikat Jepun di Malaysia."
+ },
+ "goal": {
+  "en": "Plan a team presentation: divide the parts, agree the timing and a rehearsal, and make a new plan with \"if\" and \"otherwise\" when a teammate drops out.",
+  "ja": "チームのプレゼンを計画し、担当を分け、時間とリハーサルを決め、メンバーが抜けたときは if と otherwise で新しい計画を立てられる。",
+  "ja_en": "You can plan a team presentation, divide the roles, decide the time and rehearsal, and when a member drops out, make a new plan using if and otherwise.",
+  "ms": "Merancang pembentangan pasukan: bahagikan bahagian, tetapkan masa dan latihan, dan buat pelan baharu dengan \"if\" dan \"otherwise\" apabila seorang ahli tidak dapat hadir."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Talk about presentations you give with a team. Then two quick pairs and one message with a slip.",
+    "ja": "チームで行うプレゼンについて話しましょう。そのあと短い2択2問と、ミスが1つあるメッセージです。",
+    "ja_en": "Let's talk about presentations you do with a team. After that, two short two-choice questions and a message with one mistake.",
+    "ms": "Bercakap tentang pembentangan yang anda buat bersama pasukan. Kemudian dua pasangan pantas dan satu mesej yang ada kesilapan."
+   },
+   "teacher": {
+    "en": "Ask two or three learners who prepares the slides in their team. Note one real rehearsal problem to come back to in the freer part.",
+    "ja": "2〜3人に、チームで誰がスライドを作るかを聞きましょう。リハーサルでの実際の困りごとを1つメモして、フリートークで使います。",
+    "ja_en": "Ask two or three people who makes the slides in their team. Note down one real problem with rehearsals and use it in the free-speaking part.",
+    "ms": "Tanya dua atau tiga pelajar siapa yang menyediakan slaid dalam pasukan mereka. Catat satu masalah latihan sebenar untuk digunakan dalam bahagian bebas."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "pres-w1",
+     "band": 2,
+     "task": {
+      "en": "Presentations with your team. Answer the three questions with examples.",
+      "ja": "チームでのプレゼン。3つの質問に例を挙げて答えましょう。",
+      "ja_en": "Presentations with your team. Let's answer the three questions with examples.",
+      "ms": "Pembentangan bersama pasukan anda. Jawab tiga soalan dengan contoh."
+     },
+     "questions": [
+      "When did you last give a presentation with your team?",
+      "Who prepared which part?",
+      "What is the hardest part of preparing together?"
+     ],
+     "phrases": [
+      "Last month, I...",
+      "I was in charge of...",
+      "We divided it into...",
+      "The hardest part is..."
+     ],
+     "models": {
+      "2": "Last month my team gave a presentation to Osaka. I made the slides. Ravi did the figures. The hardest part was finding a time to practise.",
+      "3": "Last month our team gave a presentation to the head office in Osaka. I was in charge of the slides, and Ravi did the figures. The hardest part is finding a time to practise, because everyone finishes work at a different time.",
+      "4": "Last month our team presented the quarterly results to head office in Osaka. I was responsible for the slides and Ravi covered the figures, so we divided it into three short sections. The hardest part is always finding a rehearsal time that suits everyone, since people finish work at different times."
+     }
+    },
+    {
+     "id": "pres-l01",
+     "kind": "pair",
+     "band": 2,
+     "context": "Suggesting a rehearsal day",
+     "options": [
+      {
+       "text": "Can we practise the presentation on Thursday?",
+       "meaning": {
+        "en": "on Thursday = on a day of the week; days take 'on'.",
+        "ja": "on Thursday ＝ 曜日につく前置詞は on。",
+        "ja_en": "on Thursday = the preposition for days of the week is on."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Can we practise the presentation in Thursday?",
+       "meaning": {
+        "en": "in Thursday = 'in' is for months and years; days of the week take 'on'.",
+        "ja": "in Thursday ＝ in は月や年に使う。曜日には on。",
+        "ja_en": "in Thursday = in is for months and years. For days of the week, on."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Days of the week take \"on\": \"on Thursday\". \"In\" is for months, years and parts of the day.",
+        "ja": "曜日には on を使います：on Thursday。in は月・年・時間帯に使います。",
+        "ja_en": "For days of the week, use on: on Thursday. in is used for months, years, and parts of the day.",
+        "ms": "Hari dalam minggu menggunakan \"on\": \"on Thursday\". \"In\" untuk bulan, tahun dan waktu dalam hari."
+       },
+       "fix": "Can we practise the presentation on Thursday?"
+      }
+     ]
+    },
+    {
+     "id": "pres-l02",
+     "kind": "pair",
+     "band": 2,
+     "context": "Asking who has the slides",
+     "options": [
+      {
+       "text": "Who has the latest version?",
+       "meaning": {
+        "en": "the latest version = the newest copy of the file; 'the' because only one is newest.",
+        "ja": "the latest version ＝ ファイルの最新版。最新は1つなので the。",
+        "ja_en": "the latest version = the newest copy of the file. There is only one newest, so the."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Give me the latest version.",
+       "meaning": {
+        "en": "Give me = a bare order; good English, but too blunt to say to a colleague.",
+        "ja": "Give me ＝ むき出しの命令。英語としては正しいが、同僚にはストレートすぎる。",
+        "ja_en": "Give me = a bare order. Correct as English, but too straight for a colleague."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but a bare order to a colleague sounds abrupt. Ask a question: \"Who has the latest version?\"",
+        "ja": "文法は正しいですが、同僚へのむき出しの命令は唐突です。質問にしましょう：Who has the latest version?",
+        "ja_en": "The grammar is correct, but a bare order to a colleague sounds abrupt. Make it a question: Who has the latest version?",
+        "ms": "Tatabahasanya betul, tetapi arahan terus kepada rakan sekerja kedengaran mendadak. Jadikan soalan: \"Who has the latest version?\""
+       },
+       "fix": "Who has the latest version?"
+      }
+     ]
+    },
+    {
+     "id": "pres-l03",
+     "kind": "slip",
+     "band": 2,
+     "context": "Yuki sends a message about Thursday",
+     "options": [
+      {
+       "text": "I finish work at six.",
+       "meaning": {
+        "en": "finish work = stop working for the day; a simple fact about a routine.",
+        "ja": "finish work ＝ その日の仕事を終える。習慣の事実。",
+        "ja_en": "finish work = end work for the day. A fact about a routine."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Could we start at seven?",
+       "meaning": {
+        "en": "Could we = a polite suggestion that leaves the choice to others.",
+        "ja": "Could we ＝ 相手に決めてもらう、ていねいな提案。",
+        "ja_en": "Could we = a polite suggestion that leaves the decision to the others."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Is OK if I join online?",
+       "meaning": {
+        "en": "Is it OK if = a question about permission; English needs the subject 'it'.",
+        "ja": "Is it OK if ＝ 許可を聞く質問。英語では主語 it が必要。",
+        "ja_en": "Is it OK if = a question asking permission. English needs the subject it."
+       },
+       "verdict": "wrong",
+       "error": "dropped_subject",
+       "note": {
+        "en": "English needs a subject: \"Is it OK if I join online?\" Japanese leaves it out, English cannot.",
+        "ja": "英語には主語が必要です：Is it OK if I join online?",
+        "ja_en": "English needs a subject: Is it OK if I join online?",
+        "ms": "Bahasa Inggeris memerlukan subjek: \"Is it OK if I join online?\""
+       },
+       "fix": "Is it OK if I join online?"
+      },
+      {
+       "text": "I'll send my part tonight.",
+       "meaning": {
+        "en": "I'll send = a promise made now; 'tonight' gives the time.",
+        "ja": "I'll send ＝ 今決めた約束。tonight で時間を示す。",
+        "ja_en": "I'll send = a promise made now. tonight gives the time."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "\"オンラインでもいいですか\" has no subject in Japanese, so \"it\" gets left out. English needs it: \"Is it OK if...?\"",
+      "ja": "「オンラインでもいいですか」には主語がないので、it が抜けがちです。英語では Is it OK if...? と主語を入れます。",
+      "ja_en": "'Is online OK?' has no subject in Japanese, so it tends to be dropped. In English, you put in the subject: Is it OK if...?",
+      "ms": "\"オンラインでもいいですか\" tiada subjek dalam bahasa Jepun, jadi \"it\" sering tertinggal. Bahasa Inggeris memerlukannya: \"Is it OK if...?\""
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Listen to two colleagues plan a rehearsal. Notice the highlighted phrases, then check what you noticed.",
+    "ja": "同僚2人がリハーサルの計画を立てる会話を聞きましょう。色のついた表現に注目してから、気づいたことを確認します。",
+    "ja_en": "Let's listen to two colleagues planning a rehearsal. Pay attention to the coloured expressions, then check what you noticed.",
+    "ms": "Dengar dua rakan sekerja merancang latihan. Perhatikan frasa yang ditonjolkan, kemudian semak apa yang anda perasan."
+   },
+   "teacher": {
+    "en": "Play the conversation (P). Ask: what is Aisyah's fall-back if the room is full? What happens to Yuki's part?",
+    "ja": "会話を再生（P）して「部屋が埋まっていたらAisyahの代案は？Yukiのパートはどうなる？」と聞きましょう。",
+    "ja_en": "Play the conversation (P) and ask 'What is Aisyah's alternative if the room is full? What happens to Yuki's part?'",
+    "ms": "Mainkan perbualan (P). Tanya: apakah pelan alternatif Aisyah jika bilik penuh? Apa jadi pada bahagian Yuki?"
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "pres-m1",
+     "title": {
+      "en": "Planning a rehearsal",
+      "ja": "リハーサルの計画",
+      "ja_en": "Planning a rehearsal",
+      "ms": "Merancang latihan"
+     },
+     "lines": [
+      {
+       "speaker": "Aisyah",
+       "text": "Can we practise the presentation on Thursday?"
+      },
+      {
+       "speaker": "Ravi",
+       "text": "I finish work at six. **Could we** start at seven?"
+      },
+      {
+       "speaker": "Aisyah",
+       "text": "The room closes at seven. **Could we** meet online?"
+      },
+      {
+       "speaker": "Ravi",
+       "text": "Yes, **if** someone sends the slides in advance."
+      },
+      {
+       "speaker": "Aisyah",
+       "text": "I can check them at lunch. **What if** I can't find them?"
+      },
+      {
+       "speaker": "Ravi",
+       "text": "Use last month's figures and label the date clearly."
+      },
+      {
+       "speaker": "Aisyah",
+       "text": "How long should each person speak?"
+      },
+      {
+       "speaker": "Ravi",
+       "text": "**Two minutes each**, then a minute for questions."
+      },
+      {
+       "speaker": "Yuki",
+       "text": "Sorry, I can't join on Thursday. **If** I record my part, could someone play it?"
+      },
+      {
+       "speaker": "Aisyah",
+       "text": "Yes, **if** you send it by Wednesday. **Otherwise**, I'll read your slides."
+      }
+     ],
+     "points": [
+      {
+       "en": "Suggest a time, then a fall-back: \"Could we start at seven? Could we meet online?\"",
+       "ja": "時間を提案し、代案も出す：Could we start at seven? Could we meet online?",
+       "ja_en": "Suggest a time, then also give an alternative: Could we start at seven? Could we meet online?",
+       "ms": "Cadangkan masa, kemudian pelan alternatif: \"Could we start at seven? Could we meet online?\""
+      },
+      {
+       "en": "After \"if\", use the present simple, even for the future: \"if someone sends the slides\".",
+       "ja": "if のあとは、未来のことでも現在形：if someone sends the slides。",
+       "ja_en": "After if, use the present tense even for the future: if someone sends the slides.",
+       "ms": "Selepas \"if\", gunakan kala kini mudah walaupun untuk masa depan: \"if someone sends the slides\"."
+      },
+      {
+       "en": "\"Otherwise\" means \"if not\": it starts the second sentence. \"Send it by Wednesday. Otherwise, I'll read your slides.\"",
+       "ja": "otherwise は「そうでなければ」。2文目の頭に置く：Send it by Wednesday. Otherwise, I'll read your slides.",
+       "ja_en": "Otherwise means if not. It starts the second sentence: Send it by Wednesday. Otherwise, I'll read your slides.",
+       "ms": "\"Otherwise\" bermaksud \"jika tidak\": ia memulakan ayat kedua. \"Send it by Wednesday. Otherwise, I'll read your slides.\""
+      },
+      {
+       "en": "A deadline takes \"by\": \"I'll send a link and the slides by five.\"",
+       "ja": "締め切りには by：I'll send a link and the slides by five.",
+       "ja_en": "A deadline takes by: I'll send a link and the slides by five.",
+       "ms": "Tarikh akhir menggunakan \"by\": \"I'll send a link and the slides by five.\""
+      },
+      {
+       "en": "Share the time out: \"Two minutes each, then a minute for questions.\"",
+       "ja": "時間を割り振る：Two minutes each, then a minute for questions.",
+       "ja_en": "Divide up the time: Two minutes each, then a minute for questions.",
+       "ms": "Bahagikan masa: \"Two minutes each, then a minute for questions.\""
+      }
+     ]
+    },
+    {
+     "id": "pres-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "The room closes early and you need another plan",
+     "prompt": "Which ways of suggesting another plan work?",
+     "options": [
+      {
+       "text": "The room closes at seven. Could we meet online?",
+       "meaning": {
+        "en": "Could we meet online = a polite question that offers a different plan.",
+        "ja": "Could we meet online ＝ 別の案を出すていねいな質問。",
+        "ja_en": "Could we meet online = a polite question offering a different plan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "If the room is full, we could meet online instead.",
+       "meaning": {
+        "en": "If the room is full = a condition; 'instead' names the other plan.",
+        "ja": "If the room is full ＝ 条件。instead で別の案を示す。",
+        "ja_en": "If the room is full = a condition. instead names the other plan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Could we book the room now? Otherwise we risk having nowhere to rehearse.",
+       "meaning": {
+        "en": "Otherwise = if we don't; it names the risk of not acting.",
+        "ja": "Otherwise ＝ そうしなければ。行動しない場合のリスクを示す。",
+        "ja_en": "Otherwise = if we don't. It names the risk of not acting."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "If the room will be full, we could meet online.",
+       "meaning": {
+        "en": "If the room is full = after 'if', a present tense is used for the future.",
+        "ja": "If the room is full ＝ if のあとは、未来でも現在形を使う。",
+        "ja_en": "If the room is full = after if, the present tense is used even for the future."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "After \"if\", use the present for the future: \"If the room is full\", not \"will be full\".",
+        "ja": "if のあとは未来でも現在形：If the room is full。will be full は不可。",
+        "ja_en": "After if, use the present tense for the future: If the room is full, not will be full.",
+        "ms": "Selepas \"if\", gunakan kala kini untuk masa depan: \"If the room is full\", bukan \"will be full\"."
+       },
+       "fix": "If the room is full, we could meet online."
+      }
+     ]
+    },
+    {
+     "id": "pres-l05",
+     "kind": "pair",
+     "band": 2,
+     "context": "Agreeing, with a condition",
+     "options": [
+      {
+       "text": "Yes, if someone sends the slides in advance.",
+       "meaning": {
+        "en": "if someone sends = a condition; with 'someone' the verb takes -s.",
+        "ja": "if someone sends ＝ 条件。someone なので動詞に -s がつく。",
+        "ja_en": "if someone sends = a condition. With someone, the verb takes -s."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Yes, if someone send the slides in advance.",
+       "meaning": {
+        "en": "someone sends = 'someone' is singular, so the verb ends in -s.",
+        "ja": "someone sends ＝ someone は単数なので、動詞に -s がつく。",
+        "ja_en": "someone sends = someone is singular, so the verb ends in -s."
+       },
+       "verdict": "wrong",
+       "error": "agreement",
+       "note": {
+        "en": "\"Someone\" is singular, so the present verb needs -s: \"someone sends\".",
+        "ja": "someone は単数なので、現在形の動詞に -s が必要です：someone sends。",
+        "ja_en": "someone is singular, so the present-tense verb needs -s: someone sends.",
+        "ms": "\"Someone\" ialah tunggal, jadi kata kerja kala kini perlu \"-s\": \"someone sends\"."
+       },
+       "fix": "Yes, if someone sends the slides in advance."
+      }
+     ]
+    },
+    {
+     "id": "pres-l06",
+     "kind": "spot",
+     "band": 2,
+     "context": "Telling the group when the files will arrive",
+     "options": [
+      {
+       "text": "I'll send a link and the slides until five.",
+       "meaning": {
+        "en": "by five = no later than five; 'until' means continuing up to five.",
+        "ja": "by five ＝ 5時までに（遅くとも）。until は5時まで続くという意味。",
+        "ja_en": "by five = no later than five. until means continuing up to five."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "For a deadline use \"by\" (no later than). \"Until\" is for something that continues up to a time.",
+        "ja": "締め切りには by（それより遅くない）を使います。until はその時間まで続くことに使います。",
+        "ja_en": "For a deadline, use by (no later than). until is for something that continues up to a time.",
+        "ms": "Untuk tarikh akhir, gunakan \"by\" (tidak lewat daripada). \"Until\" untuk sesuatu yang berterusan sehingga waktu itu."
+       },
+       "fix": "I'll send a link and the slides by five."
+      },
+      {
+       "text": "I'll send a link and the slides by five.",
+       "meaning": {
+        "en": "by five = no later than five; the usual way to give a deadline.",
+        "ja": "by five ＝ 5時までに。締め切りの基本の言い方。",
+        "ja_en": "by five = no later than five. The usual way to give a deadline."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'll send you the link and the slides by five at the latest.",
+       "meaning": {
+        "en": "at the latest = not later than that time; a firm but friendly deadline.",
+        "ja": "at the latest ＝ それより遅くならない。きっぱりしつつ感じのよい期限。",
+        "ja_en": "at the latest = not later than that time. A firm but friendly deadline."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "pres-l07",
+     "kind": "slip",
+     "band": 3,
+     "context": "Aisyah closes the planning call",
+     "options": [
+      {
+       "text": "So we meet online at seven on Thursday?",
+       "meaning": {
+        "en": "So we meet = checking the plan back; the present simple here gives a fixed arrangement.",
+        "ja": "So we meet ＝ 計画の確認。現在形で決まった予定を言う。",
+        "ja_en": "So we meet = checking the plan back. The present simple gives a fixed arrangement."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'll send the invitation once the group confirms the time.",
+       "meaning": {
+        "en": "once = as soon as; after 'once', use the present simple.",
+        "ja": "once ＝ ～したらすぐ。once のあとは現在形。",
+        "ja_en": "once = as soon as. After once, use the present simple."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Please check again the slides before then.",
+       "meaning": {
+        "en": "check the slides again = the object comes straight after the verb; 'again' goes after it.",
+        "ja": "check the slides again ＝ 目的語は動詞のすぐあと。again はその後ろ。",
+        "ja_en": "check the slides again = the object comes right after the verb. again goes after it."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "Put the object straight after the verb: \"check the slides again\", not \"check again the slides\".",
+        "ja": "目的語は動詞のすぐあとに置きます：check the slides again。check again the slides は不可。",
+        "ja_en": "Put the object right after the verb: check the slides again, not check again the slides.",
+        "ms": "Letakkan objek terus selepas kata kerja: \"check the slides again\", bukan \"check again the slides\"."
+       },
+       "fix": "Please check the slides again before then."
+      },
+      {
+       "text": "Yuki, could you time my section?",
+       "meaning": {
+        "en": "time my section = measure how long I speak; 'time' is a verb here.",
+        "ja": "time my section ＝ 私の話す長さを計る。ここでは time は動詞。",
+        "ja_en": "time my section = measure how long I speak. Here, time is a verb."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "\"もう一度スライドを確認してください\" puts \"again\" before the thing checked, so \"check again the slides\" feels natural. English puts the object first.",
+      "ja": "「もう一度スライドを確認してください」では「もう一度」が先に来るので、check again the slides と言いがちです。英語では目的語が先です。",
+      "ja_en": "'Please check the slides once more' puts once more first, so check again the slides feels natural. In English the object comes first.",
+      "ms": "\"もう一度スライドを確認してください\" meletakkan \"sekali lagi\" dahulu, jadi \"check again the slides\" terasa wajar. Dalam bahasa Inggeris, objek datang dahulu."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Eighteen short items: dividing the parts, timing, rehearsing and what to do when a teammate drops out. Read every explanation, even when you are right.",
+    "ja": "短い問題が18問：担当の分け方、時間配分、リハーサル、メンバーが抜けたときの対応。正解のときも、説明は全部読みましょう。",
+    "ja_en": "18 short questions: how to divide the parts, timing, rehearsals, and what to do when a team member drops out. Even when you're right, read all the explanations.",
+    "ms": "Lapan belas soalan ringkas: membahagi bahagian, masa, latihan dan apa yang perlu dibuat apabila ahli pasukan tidak dapat hadir. Baca setiap penerangan, walaupun anda betul."
+   },
+   "teacher": {
+    "en": "After each \"too blunt\" answer, ask the room for a softer version before you reveal the fix. Pause at the \"if / otherwise\" items and ask for one real example from work.",
+    "ja": "「ストレートすぎる」答えのあとは、修正を見せる前に、もっとやわらかい言い方をクラスに考えてもらいましょう。if / otherwise の問題では、仕事での実例を1つ聞いてみましょう。",
+    "ja_en": "After each 'too straight' answer, before showing the correction, have the class think of a softer way to say it. At the if / otherwise questions, ask for one real example from work.",
+    "ms": "Selepas setiap jawapan \"terlalu terus terang\", minta kelas cadangkan versi yang lebih lembut sebelum menunjukkan pembetulan. Pada soalan \"if / otherwise\", minta satu contoh sebenar daripada tempat kerja."
+   },
+   "steps": [
+    {
+     "id": "pres-l08",
+     "kind": "choice",
+     "band": 2,
+     "context": "Dividing the parts of the presentation",
+     "prompt": "Which sentences divide the parts clearly?",
+     "options": [
+      {
+       "text": "I'll do the introduction, and Ravi will cover the figures.",
+       "meaning": {
+        "en": "I'll do ... and Ravi will cover = who takes which part; 'cover' means be responsible for.",
+        "ja": "I'll do ... and Ravi will cover ＝ 誰がどこを担当するか。cover は「担当する」。",
+        "ja_en": "I'll do ... and Ravi will cover = who takes which part. cover means be responsible for."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Yuki, could you take the customer slides?",
+       "meaning": {
+        "en": "could you take = a polite request to someone who has a choice.",
+        "ja": "could you take ＝ 選択の余地がある相手へのていねいな依頼。",
+        "ja_en": "could you take = a polite request to someone who has a choice."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Would it make sense for Yuki to take the customer section, since she knows the account?",
+       "meaning": {
+        "en": "Would it make sense = suggesting an idea and giving the reason, so it is easy to accept.",
+        "ja": "Would it make sense ＝ 案と理由を示すので受け入れやすい。",
+        "ja_en": "Would it make sense = suggesting an idea with the reason, so it is easy to accept."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Ravi and Yuki is going to present the results.",
+       "meaning": {
+        "en": "Ravi and Yuki are = two people joined by 'and' take a plural verb.",
+        "ja": "Ravi and Yuki are ＝ and でつないだ2人は複数扱いで are。",
+        "ja_en": "Ravi and Yuki are = two people joined by and take the plural are."
+       },
+       "verdict": "wrong",
+       "error": "agreement",
+       "note": {
+        "en": "Two people joined by \"and\" are plural: \"Ravi and Yuki are going to present\".",
+        "ja": "and でつないだ2人は複数なので are：Ravi and Yuki are going to present。",
+        "ja_en": "Two people joined by and are plural, so are: Ravi and Yuki are going to present.",
+        "ms": "Dua orang yang disambung dengan \"and\" ialah jamak: \"Ravi and Yuki are going to present\"."
+       },
+       "fix": "Ravi and Yuki are going to present the results."
+      }
+     ]
+    },
+    {
+     "id": "pres-l09",
+     "kind": "pair",
+     "band": 2,
+     "context": "Giving a teammate her part",
+     "options": [
+      {
+       "text": "Yuki, could you do the customer slides?",
+       "meaning": {
+        "en": "could you do = a polite request; it asks, it does not tell.",
+        "ja": "could you do ＝ ていねいな依頼。命令ではなく頼んでいる。",
+        "ja_en": "could you do = a polite request. It asks, it doesn't tell."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Yuki, you do the customer slides.",
+       "meaning": {
+        "en": "you do = a bare order; correct English, but it sounds like a boss giving a task.",
+        "ja": "you do ＝ むき出しの命令。正しい英語だが、上司が仕事を割り振るように聞こえる。",
+        "ja_en": "you do = a bare order. Correct English, but sounds like a boss assigning a task."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but a bare order sounds like a boss to a teammate. Ask instead: \"Could you do...?\"",
+        "ja": "文法は正しいですが、むき出しの命令は同僚に対して上司のように聞こえます。Could you do...? と頼みましょう。",
+        "ja_en": "The grammar is correct, but a bare order sounds like a boss to a teammate. Ask instead: Could you do...?",
+        "ms": "Tatabahasanya betul, tetapi arahan terus kedengaran seperti ketua kepada rakan sepasukan. Minta dengan: \"Could you do...?\""
+       },
+       "fix": "Yuki, could you do the customer slides?"
+      }
+     ]
+    },
+    {
+     "id": "pres-l10",
+     "kind": "spot",
+     "band": 3,
+     "context": "Telling the team how long each person speaks",
+     "options": [
+      {
+       "text": "Two minute each, then one minute for questions.",
+       "meaning": {
+        "en": "two minutes = more than one is plural, so 'minutes'.",
+        "ja": "two minutes ＝ 2つ以上なので複数形の minutes。",
+        "ja_en": "two minutes = more than one is plural, so minutes."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "After \"two\", the noun is plural: \"two minutes\". Japanese does not mark plurals.",
+        "ja": "two のあとの名詞は複数形：two minutes。日本語は複数形を示しません。",
+        "ja_en": "After two, the noun is plural: two minutes. Japanese doesn't mark plurals.",
+        "ms": "Selepas \"two\", kata nama ialah jamak: \"two minutes\". Bahasa Jepun tidak menandakan jamak."
+       },
+       "fix": "Two minutes each, then a minute for questions."
+      },
+      {
+       "text": "Two minutes each, then a minute for questions.",
+       "meaning": {
+        "en": "each = per person; 'a minute' is one minute.",
+        "ja": "each ＝ 1人ずつ。a minute は1分。",
+        "ja_en": "each = per person. a minute is one minute."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "We'll have two minutes each, followed by a minute for questions.",
+       "meaning": {
+        "en": "followed by = coming after; links the speaking time to the question time.",
+        "ja": "followed by ＝ そのあとに。話す時間と質問の時間をつなぐ。",
+        "ja_en": "followed by = coming after. Links the speaking time to the question time."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "pres-l11",
+     "kind": "choice",
+     "band": 2,
+     "context": "Asking how long the presentation can be",
+     "prompt": "Which questions work?",
+     "options": [
+      {
+       "text": "How long should each person speak?",
+       "meaning": {
+        "en": "How long should = asking for the right length; 'should' asks what is expected.",
+        "ja": "How long should ＝ 適切な長さを聞く。should は期待される長さ。",
+        "ja_en": "How long should = asking for the right length. should asks what is expected."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "How much time do we have for the whole presentation?",
+       "meaning": {
+        "en": "How much time do we have = asking for the limit; time is uncountable, so 'much'.",
+        "ja": "How much time do we have ＝ 制限時間を聞く。time は不可算なので much。",
+        "ja_en": "How much time do we have = asking for the limit. time is uncountable, so much."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Has head office given us a time limit we need to work within?",
+       "meaning": {
+        "en": "work within = keep inside a limit; a fuller way to ask about rules from head office.",
+        "ja": "work within ＝ 制限の範囲内で行う。本社のルールを丁寧に聞く言い方。",
+        "ja_en": "work within = stay inside a limit. A fuller way to ask about head office's rules."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "How much time we have for each section?",
+       "meaning": {
+        "en": "How much time do we have = a question needs 'do' before the subject.",
+        "ja": "How much time do we have ＝ 疑問文では主語の前に do が必要。",
+        "ja_en": "How much time do we have = a question needs do before the subject."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "In a question, the helper comes before the subject: \"How much time do we have...?\"",
+        "ja": "疑問文では助動詞が主語の前に来ます：How much time do we have...?",
+        "ja_en": "In a question, the auxiliary verb comes before the subject: How much time do we have...?",
+        "ms": "Dalam soalan, kata bantu datang sebelum subjek: \"How much time do we have...?\""
+       },
+       "fix": "How much time do we have for each section?"
+      }
+     ]
+    },
+    {
+     "id": "pres-l12",
+     "kind": "pair",
+     "band": 3,
+     "context": "Raising the order of the parts",
+     "options": [
+      {
+       "text": "Could we discuss the order of the parts today?",
+       "meaning": {
+        "en": "discuss the order = talk about it; 'discuss' takes its object directly.",
+        "ja": "discuss the order ＝ それについて話し合う。discuss は目的語を直接とる。",
+        "ja_en": "discuss the order = talk about it. discuss takes its object directly."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Could we discuss about the order of the parts today?",
+       "meaning": {
+        "en": "discuss the order = 'discuss' already means talk about, so no 'about'.",
+        "ja": "discuss the order ＝ discuss にはすでに「～について」の意味があるので about は不要。",
+        "ja_en": "discuss the order = discuss already means talk about, so no about."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Heard locally, standard is \"discuss the order\". \"Discuss\" already means \"talk about\", so it takes no \"about\".",
+        "ja": "現地でよく耳にしますが、標準は discuss the order。discuss は「～について話す」の意味を含むので about は不要です。",
+        "ja_en": "Often heard locally, but the standard is discuss the order. discuss already includes the meaning 'talk about', so about is not needed.",
+        "ms": "Biasa didengar di sini, piawai ialah \"discuss the order\". \"Discuss\" sudah bermaksud \"bercakap tentang\", jadi tiada \"about\"."
+       },
+       "fix": "Could we discuss the order of the parts today?",
+       "review": "\"Discuss about\" is common in Malaysian and Indian English, so local colleagues may not hear an error; standard British English has \"discuss\" with no preposition."
+      }
+     ]
+    },
+    {
+     "id": "pres-l13",
+     "kind": "slip",
+     "band": 3,
+     "context": "Ravi explains the rehearsal plan",
+     "options": [
+      {
+       "text": "The room closes at seven, so we'll start at six.",
+       "meaning": {
+        "en": "so = therefore; it links the reason to the plan.",
+        "ja": "so ＝ だから。理由と計画をつなぐ。",
+        "ja_en": "so = therefore. It links the reason to the plan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I need some informations about the online link.",
+       "meaning": {
+        "en": "information = uncountable; no -s and no 'a'. Say 'some information'.",
+        "ja": "information ＝ 不可算名詞。-s も a もつけない。some information。",
+        "ja_en": "information = uncountable; no -s and no a. Say some information."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "Heard locally, standard is \"some information\". \"Information\" is uncountable, so it has no plural.",
+        "ja": "現地でよく耳にしますが、標準は some information。information は不可算名詞で複数形がありません。",
+        "ja_en": "Often heard locally, but the standard is some information. information is uncountable, so it has no plural.",
+        "ms": "Biasa didengar di sini, piawai ialah \"some information\". \"Information\" tidak boleh dikira, jadi tiada bentuk jamak."
+       },
+       "fix": "I need some information about the online link.",
+       "review": "\"Informations\" is heard in Malaysian and other Asian business English, though standard British English treats \"information\" as uncountable."
+      },
+      {
+       "text": "Could you send me the slides in advance?",
+       "meaning": {
+        "en": "in advance = before the meeting; so people can prepare.",
+        "ja": "in advance ＝ 会議の前に。準備できるように。",
+        "ja_en": "in advance = before the meeting, so people can prepare."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I can check the figures at lunch.",
+       "meaning": {
+        "en": "I can check = I am able and willing to; 'at lunch' gives the time.",
+        "ja": "I can check ＝ できるし、やるつもり。at lunch で時間を示す。",
+        "ja_en": "I can check = I am able and willing to. at lunch gives the time."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "\"Information\" is not counted in Japanese either, but thinking \"several pieces of information\" tempts learners to add -s. In English it is uncountable: \"some information\".",
+      "ja": "日本語の「情報」も数えませんが、「いくつかの情報」と考えると -s をつけたくなります。英語の information は不可算名詞です：some information。",
+      "ja_en": "Information isn't counted in Japanese either, but thinking 'several pieces of information' makes you want to add -s. English information is uncountable: some information.",
+      "ms": "\"Maklumat\" tidak dikira dalam bahasa Jepun juga, tetapi memikirkan \"beberapa maklumat\" menggoda pelajar menambah \"-s\". Dalam bahasa Inggeris ia tidak boleh dikira: \"some information\"."
+     }
+    },
+    {
+     "id": "pres-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "Aisyah asks: \"What if I can't find the figures?\"",
+     "prompt": "Which replies work?",
+     "options": [
+      {
+       "text": "Use last month's figures and label the date clearly.",
+       "meaning": {
+        "en": "label the date = write on the slide which month the figures are from.",
+        "ja": "label the date ＝ スライドにどの月の数字か書く。",
+        "ja_en": "label the date = write on the slide which month the figures are from."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Last month's figures are fine if you label the date clearly.",
+       "meaning": {
+        "en": "are fine if = acceptable on one condition; 'figures' is plural, so 'are'.",
+        "ja": "are fine if ＝ 1つの条件つきで問題なし。figures は複数なので are。",
+        "ja_en": "are fine if = acceptable on one condition. figures is plural, so are."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "If they haven't turned up by lunchtime, fall back on last month's figures and date them clearly.",
+       "meaning": {
+        "en": "fall back on = use as a second choice; turn up = arrive.",
+        "ja": "fall back on ＝ 第二の選択肢として使う。turn up ＝ 届く。",
+        "ja_en": "fall back on = use as a second choice. turn up = arrive."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Last month's figures is fine if you label the date clearly.",
+       "meaning": {
+        "en": "figures are = 'figures' is plural, so the verb is 'are'.",
+        "ja": "figures are ＝ figures は複数なので動詞は are。",
+        "ja_en": "figures are = figures is plural, so the verb is are."
+       },
+       "verdict": "wrong",
+       "error": "agreement",
+       "note": {
+        "en": "\"Figures\" is plural, so the verb is \"are\": \"Last month's figures are fine\".",
+        "ja": "figures は複数なので動詞は are：Last month's figures are fine。",
+        "ja_en": "figures is plural, so the verb is are: Last month's figures are fine.",
+        "ms": "\"Figures\" ialah jamak, jadi kata kerja ialah \"are\": \"Last month's figures are fine\"."
+       },
+       "fix": "Last month's figures are fine if you label the date clearly."
+      }
+     ]
+    },
+    {
+     "id": "pres-l15",
+     "kind": "pair",
+     "band": 2,
+     "context": "A teammate's part is late",
+     "options": [
+      {
+       "text": "Could you send me your part when you have time?",
+       "meaning": {
+        "en": "when you have time = a gentle way to say the deadline is soon, without pressure.",
+        "ja": "when you have time ＝ 期限が近いことを、圧をかけずに伝える言い方。",
+        "ja_en": "when you have time = a gentle way to say the deadline is near, without pressure."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Your part is late. Send it now.",
+       "meaning": {
+        "en": "Your part is late = states the fault, then orders; correct English, but sounds like blame.",
+        "ja": "Your part is late ＝ 非を指摘して命令する。正しい英語だが責めて聞こえる。",
+        "ja_en": "Your part is late = states the fault, then orders. Correct English, but sounds like blame."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but it blames a colleague and gives an order. Ask: \"Could you send me your part when you have time?\"",
+        "ja": "文法は正しいですが、同僚を責めて命令しています。Could you send me your part when you have time? と頼みましょう。",
+        "ja_en": "The grammar is correct, but it blames a colleague and gives an order. Ask: Could you send me your part when you have time?",
+        "ms": "Tatabahasanya betul, tetapi ia menyalahkan rakan sekerja dan memberi arahan. Minta dengan: \"Could you send me your part when you have time?\""
+       },
+       "fix": "Could you send me your part when you have time?"
+      }
+     ]
+    },
+    {
+     "id": "pres-l16",
+     "kind": "spot",
+     "band": 3,
+     "context": "Asking a colleague to listen to you",
+     "options": [
+      {
+       "text": "Could you listen for unclear transitions and give me some advices?",
+       "meaning": {
+        "en": "advice = uncountable; no -s. Say 'some advice' or 'a piece of advice'.",
+        "ja": "advice ＝ 不可算名詞。-s なし。some advice または a piece of advice。",
+        "ja_en": "advice = uncountable; no -s. Say some advice or a piece of advice."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "\"Advice\" is uncountable: \"some advice\", never \"advices\". For one item, say \"a piece of advice\".",
+        "ja": "advice は不可算名詞：some advice で、advices とは言いません。1つなら a piece of advice。",
+        "ja_en": "advice is uncountable: some advice, never advices. For one, say a piece of advice.",
+        "ms": "\"Advice\" tidak boleh dikira: \"some advice\", bukan \"advices\". Untuk satu, sebut \"a piece of advice\"."
+       },
+       "fix": "Could you listen for unclear transitions and give me some advice?"
+      },
+      {
+       "text": "Could you listen for unclear transitions?",
+       "meaning": {
+        "en": "transitions = the links between sections; unclear ones lose the listener.",
+        "ja": "transitions ＝ 部分と部分のつなぎ。不明確だと聞き手が迷う。",
+        "ja_en": "transitions = the links between sections. Unclear ones lose the listener."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Could you listen for unclear transitions and give me some advice?",
+       "meaning": {
+        "en": "some advice = a little help; advice is uncountable, so no -s.",
+        "ja": "some advice ＝ ちょっとしたアドバイス。不可算名詞なので -s なし。",
+        "ja_en": "some advice = a little help. advice is uncountable, so no -s."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "pres-l17",
+     "kind": "choice",
+     "band": 2,
+     "context": "Asking a colleague to time you",
+     "prompt": "Which requests work?",
+     "options": [
+      {
+       "text": "Could you time my section?",
+       "meaning": {
+        "en": "time my section = measure how long I speak; 'time' is a verb here.",
+        "ja": "time my section ＝ 私の話す長さを計る。ここでは time は動詞。",
+        "ja_en": "time my section = measure how long I speak. Here, time is a verb."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Would you mind timing my section while I practise?",
+       "meaning": {
+        "en": "Would you mind + -ing = a polite request; 'while I practise' says when.",
+        "ja": "Would you mind + -ing ＝ ていねいな依頼。while I practise でいつかを示す。",
+        "ja_en": "Would you mind + -ing = a polite request. while I practise says when."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "I'd really appreciate it if you could time my section.",
+       "meaning": {
+        "en": "I'd appreciate it if you could = a formal, warm request for a favour.",
+        "ja": "I'd appreciate it if you could ＝ フォーマルで感じのよい、お願いの言い方。",
+        "ja_en": "I'd appreciate it if you could = a formal, warm way to ask a favour."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Could you measure the time of my part?",
+       "meaning": {
+        "en": "time my part = 'measure' is for length or size; for speaking time, 'time' is the verb.",
+        "ja": "time my part ＝ measure は長さや大きさ用。話す時間を計るには time を動詞で使う。",
+        "ja_en": "time my part = measure is for length or size. For speaking time, use time as a verb."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "For 時間を計る (how long someone speaks), say \"time my part\". \"Measure\" is for size and length.",
+        "ja": "話す時間を計るときは time my part と言います。measure は大きさや長さに使います。",
+        "ja_en": "To time how long someone speaks, say time my part. measure is for size and length.",
+        "ms": "\"Measure\" untuk saiz dan panjang. Untuk berapa lama seseorang bercakap, sebut \"time my part\"."
+       },
+       "fix": "Could you time my part?"
+      }
+     ]
+    },
+    {
+     "id": "pres-l18",
+     "kind": "slip",
+     "band": 2,
+     "context": "Kenji sends the plan to the team",
+     "options": [
+      {
+       "text": "Please send me your slides by Wednesday.",
+       "meaning": {
+        "en": "by Wednesday = no later than Wednesday; the deadline.",
+        "ja": "by Wednesday ＝ 水曜日までに。締め切り。",
+        "ja_en": "by Wednesday = no later than Wednesday. The deadline."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I have sent the invitation yesterday.",
+       "meaning": {
+        "en": "sent ... yesterday = a finished time in the past takes the past simple, not 'have sent'.",
+        "ja": "sent ... yesterday ＝ 過去の決まった時には過去形を使う。have sent は不可。",
+        "ja_en": "sent ... yesterday = a finished time in the past takes the past simple, not have sent."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "With a finished time such as \"yesterday\", use the past simple: \"I sent the invitation yesterday\".",
+        "ja": "yesterday のように終わった時を示すときは過去形：I sent the invitation yesterday。",
+        "ja_en": "With a finished time such as yesterday, use the past simple: I sent the invitation yesterday.",
+        "ms": "Dengan waktu yang sudah selesai seperti \"yesterday\", gunakan kala lampau mudah: \"I sent the invitation yesterday\"."
+       },
+       "fix": "I sent the invitation yesterday."
+      },
+      {
+       "text": "The rehearsal is on Thursday at seven o'clock.",
+       "meaning": {
+        "en": "on Thursday at seven = day with 'on', clock time with 'at'.",
+        "ja": "on Thursday at seven ＝ 曜日は on、時刻は at。",
+        "ja_en": "on Thursday at seven = on for the day, at for the clock time."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Could you bring a laptop?",
+       "meaning": {
+        "en": "bring = carry it with you to this place; polite as a question.",
+        "ja": "bring ＝ ここに持ってくる。疑問文にするとていねい。",
+        "ja_en": "bring = carry it here with you. Polite as a question."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "In Japanese, \"送りました\" goes happily with \"昨日\". Learners think \"it is done now\" and say \"have sent\", but English does not use the present perfect with a finished time such as \"yesterday\".",
+      "ja": "日本語の「送りました」は、「昨日」と一緒に使えます。「今は終わっている」と考えて have sent と言いがちですが、英語では yesterday のような終わった時とは現在完了を使いません。",
+      "ja_en": "In Japanese, 'I sent it' goes fine with 'yesterday'. Thinking 'it is finished now' leads to have sent, but English doesn't use the present perfect with a finished time like yesterday.",
+      "ms": "Dalam bahasa Jepun, \"送りました\" sesuai dengan \"semalam\". Pelajar berfikir \"ia sudah selesai\" dan sebut \"have sent\", tetapi bahasa Inggeris tidak menggunakan perfect kini dengan waktu yang sudah selesai seperti \"yesterday\"."
+     }
+    },
+    {
+     "id": "pres-l19",
+     "kind": "pair",
+     "band": 3,
+     "context": "Ms Tan sets the rehearsal at six, but you have a client visit",
+     "options": [
+      {
+       "text": "I'm afraid I have a client visit at six. Could we start at seven?",
+       "meaning": {
+        "en": "I'm afraid = a soft way to give bad news; then offer another time.",
+        "ja": "I'm afraid ＝ 悪い知らせをやわらげる言い方。そのあと別の時間を提案する。",
+        "ja_en": "I'm afraid = a soft way to give bad news. Then offer another time."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "No, I can't do six.",
+       "meaning": {
+        "en": "No, I can't = a flat refusal with no reason or other time; correct, but too blunt for a manager.",
+        "ja": "No, I can't ＝ 理由も代案もない、きっぱりした断り。正しいが上司には強すぎる。",
+        "ja_en": "No, I can't = a flat refusal with no reason or other time. Correct, but too strong for a manager."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but a flat \"No\" to a manager gives no reason and no other time. Explain, then suggest a new time.",
+        "ja": "文法は正しいですが、上司に理由も代案もなく No と言うのは強すぎます。理由を言い、別の時間を提案しましょう。",
+        "ja_en": "The grammar is correct, but a flat No to a manager gives no reason or other time. Explain, then suggest a new time.",
+        "ms": "Tatabahasanya betul, tetapi \"No\" sahaja kepada pengurus tanpa sebab atau masa lain terlalu keras. Terangkan, kemudian cadangkan masa baharu."
+       },
+       "fix": "I'm afraid I have a client visit at six. Could we start at seven?"
+      }
+     ]
+    },
+    {
+     "id": "pres-l20",
+     "kind": "choice",
+     "band": 4,
+     "context": "Giving a plan and a fall-back",
+     "prompt": "Which sentences give a plan and a fall-back?",
+     "options": [
+      {
+       "text": "If the room is free, we can meet there. Otherwise we can meet online.",
+       "meaning": {
+        "en": "Otherwise = if the room is not free; it starts the fall-back.",
+        "ja": "Otherwise ＝ 部屋が空いていなければ。代案を始める言葉。",
+        "ja_en": "Otherwise = if the room is not free. It starts the fall-back."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "If nobody has booked the library room, we'll use it. If not, we'll meet online.",
+       "meaning": {
+        "en": "If not = if somebody has booked it; a short way to start the fall-back.",
+        "ja": "If not ＝ もし誰かが予約していれば。代案を始める短い言い方。",
+        "ja_en": "If not = if somebody has booked it. A short way to start the fall-back."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Let's book the room today; otherwise we may lose it and have to rehearse online.",
+       "meaning": {
+        "en": "otherwise we may lose it = the risk if we do not book now.",
+        "ja": "otherwise we may lose it ＝ 今予約しない場合のリスク。",
+        "ja_en": "otherwise we may lose it = the risk if we don't book now."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "If the room is free, we can meet there. Otherwise we can meet in online.",
+       "meaning": {
+        "en": "meet online = 'online' is an adverb here; it takes no preposition.",
+        "ja": "meet online ＝ ここでの online は副詞。前置詞は不要。",
+        "ja_en": "meet online = online is an adverb here; no preposition."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "\"Online\" is an adverb here, so no preposition: \"meet online\", not \"meet in online\".",
+        "ja": "ここでの online は副詞なので前置詞は不要：meet online。meet in online は不可。",
+        "ja_en": "online is an adverb here, so no preposition: meet online, not meet in online.",
+        "ms": "\"Online\" ialah kata keterangan di sini, jadi tiada kata sendi: \"meet online\", bukan \"meet in online\"."
+       },
+       "fix": "If the room is free, we can meet there. Otherwise we can meet online."
+      }
+     ]
+    },
+    {
+     "id": "pres-l21",
+     "kind": "spot",
+     "band": 2,
+     "context": "Telling Ms Tan you can't come on Thursday",
+     "options": [
+      {
+       "text": "I can't join the rehearsal because I have a promise on Thursday.",
+       "meaning": {
+        "en": "another appointment = a fixed plan with someone; 'promise' means saying you will do something.",
+        "ja": "another appointment ＝ 誰かとの決まった予定。promise は「～すると約束する」こと。",
+        "ja_en": "another appointment = a fixed plan with someone. promise means saying you will do something."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "\"Promise\" means pledging to do something. A fixed plan with someone is an \"appointment\" or \"a prior commitment\".",
+        "ja": "promise は「するという約束」です。人との決まった予定は appointment または a prior commitment と言います。",
+        "ja_en": "promise means pledging to do something. A fixed plan with someone is an appointment or a prior commitment.",
+        "ms": "\"Promise\" bermaksud berjanji untuk melakukan sesuatu. Rancangan tetap dengan seseorang ialah \"appointment\" atau \"a prior commitment\"."
+       },
+       "fix": "I can't join the rehearsal because I have another appointment on Thursday."
+      },
+      {
+       "text": "I can't join on Thursday because I have a client meeting.",
+       "meaning": {
+        "en": "because I have = gives the reason; 'a client meeting' is a fixed plan.",
+        "ja": "because I have ＝ 理由を示す。a client meeting は決まった予定。",
+        "ja_en": "because I have = gives the reason. a client meeting is a fixed plan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'm afraid I'm already booked on Thursday, but I can send a recording.",
+       "meaning": {
+        "en": "already booked = I have a plan; 'but I can' offers another way to help.",
+        "ja": "already booked ＝ 予定が入っている。but I can で別の貢献を示す。",
+        "ja_en": "already booked = I have a plan. but I can offers another way to help."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "pres-l22",
+     "kind": "pair",
+     "band": 2,
+     "context": "Asking a teammate who can't join to send her part",
+     "options": [
+      {
+       "text": "Could you send a recording of your part?",
+       "meaning": {
+        "en": "a recording of = one audio or video file; 'a' because it is one item.",
+        "ja": "a recording of ＝ 音声や映像のファイル1つ。1つなので a。",
+        "ja_en": "a recording of = one audio or video file. a, because it is one item."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Could you send recording of your part?",
+       "meaning": {
+        "en": "a recording = a singular countable noun needs 'a' when it is not known yet.",
+        "ja": "a recording ＝ 単数の可算名詞で、まだ特定されていないので a が必要。",
+        "ja_en": "a recording = a singular countable noun needs a when it isn't specific yet."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "\"Recording\" is countable and singular, so it needs \"a\": \"a recording of your part\".",
+        "ja": "recording は数えられる単数名詞なので a が必要です：a recording of your part。",
+        "ja_en": "recording is a countable singular noun, so it needs a: a recording of your part.",
+        "ms": "\"Recording\" boleh dikira dan tunggal, jadi perlukan \"a\": \"a recording of your part\"."
+       },
+       "fix": "Could you send a recording of your part?"
+      }
+     ]
+    },
+    {
+     "id": "pres-l23",
+     "kind": "slip",
+     "band": 3,
+     "context": "Aisyah rearranges the parts after Yuki drops out",
+     "options": [
+      {
+       "text": "Yuki can't join, so I'll take her slides.",
+       "meaning": {
+        "en": "so I'll take = a decision made now; 'take' means be responsible for.",
+        "ja": "so I'll take ＝ 今決めたこと。take は「引き受ける」。",
+        "ja_en": "so I'll take = a decision made now. take means be responsible for."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'll revert to you once Yuki confirms the recording.",
+       "meaning": {
+        "en": "get back to you = reply later; 'revert' means return to an earlier state.",
+        "ja": "get back to you ＝ あとで返事をする。revert は元の状態に戻ること。",
+        "ja_en": "get back to you = reply later. revert means return to an earlier state."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "Heard locally, standard is \"get back to you\". \"Revert\" means return to an earlier state, not reply.",
+        "ja": "現地でよく耳にしますが、標準は get back to you。revert は元の状態に戻ることで、返事をする意味ではありません。",
+        "ja_en": "Often heard locally, but the standard is get back to you. revert means return to an earlier state, not reply.",
+        "ms": "Biasa didengar di sini, piawai ialah \"get back to you\". \"Revert\" bermaksud kembali ke keadaan asal, bukan membalas."
+       },
+       "fix": "I'll get back to you once Yuki confirms the recording.",
+       "review": "\"Revert\" meaning \"reply\" is common in Malaysian, Indian and Singaporean business English, so local colleagues may not see an error; standard British English uses \"get back to\"."
+      },
+      {
+       "text": "If she sends a recording, we'll play it.",
+       "meaning": {
+        "en": "If she sends ... we'll play = a condition in the present, a result with 'will'.",
+        "ja": "If she sends ... we'll play ＝ 条件は現在形、結果は will。",
+        "ja_en": "If she sends ... we'll play = the condition in the present, the result with will."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Ravi, could you cover the customer part?",
+       "meaning": {
+        "en": "cover = take responsibility for; could you = a polite request.",
+        "ja": "cover ＝ 担当する。could you ＝ ていねいな依頼。",
+        "ja_en": "cover = take responsibility for. could you = a polite request."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Many learners were taught that \"I will reply\" is \"revert\". It is heard often in Malaysia, but standard English says \"get back to you\".",
+      "ja": "「あとで返事します」は revert だと習った人も多いかもしれません。マレーシアではよく聞きますが、標準的な英語では get back to you です。",
+      "ja_en": "Many people were taught that 'I'll reply later' is revert. It is heard often in Malaysia, but standard English is get back to you.",
+      "ms": "Ramai pelajar diajar bahawa \"saya akan balas nanti\" ialah \"revert\". Ia kerap didengar di Malaysia, tetapi bahasa Inggeris piawai ialah \"get back to you\"."
+     }
+    },
+    {
+     "id": "pres-l24",
+     "kind": "choice",
+     "band": 3,
+     "context": "A teammate cannot present, so you offer a different job",
+     "prompt": "Which sentences offer a useful role?",
+     "options": [
+      {
+       "text": "You could time us and take notes.",
+       "meaning": {
+        "en": "You could = a suggestion that leaves the choice open.",
+        "ja": "You could ＝ 相手に選択を残す提案。",
+        "ja_en": "You could = a suggestion that leaves the choice open."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "If you can't present, would you like to handle the questions afterwards?",
+       "meaning": {
+        "en": "would you like to = an offer, not an order; it asks if they want the role.",
+        "ja": "would you like to ＝ 命令ではなく申し出。やりたいか尋ねている。",
+        "ja_en": "would you like to = an offer, not an order. It asks if they want the role."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "In that case, why don't you prepare the handout, and we'll cover your slides between us?",
+       "meaning": {
+        "en": "In that case = given that situation; 'we'll cover ... between us' shares the load.",
+        "ja": "In that case ＝ その状況なら。we'll cover ... between us で負担を分ける。",
+        "ja_en": "In that case = given that situation. we'll cover ... between us shares the load."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "You can't present, so you do the handout.",
+       "meaning": {
+        "en": "so you do = turns a problem into a bare order; correct English, but too blunt for a colleague.",
+        "ja": "so you do ＝ 問題を命令に変える。正しいが同僚には強すぎる。",
+        "ja_en": "so you do = turns a problem into a bare order. Correct, but too blunt for a colleague."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but it sounds like a punishment. Offer a choice instead: \"If you can't present, would you like to...?\"",
+        "ja": "文法は正しいですが、罰のように聞こえます。選択肢として示しましょう：If you can't present, would you like to...?",
+        "ja_en": "The grammar is correct, but it sounds like a punishment. Offer it as a choice: If you can't present, would you like to...?",
+        "ms": "Tatabahasanya betul, tetapi kedengaran seperti hukuman. Tawarkan sebagai pilihan: \"If you can't present, would you like to...?\""
+       },
+       "fix": "If you can't present, would you like to prepare the handout?"
+      }
+     ]
+    },
+    {
+     "id": "pres-l25",
+     "kind": "pair",
+     "band": 4,
+     "context": "Ms Tan puts the figures first, but they may arrive late",
+     "options": [
+      {
+       "text": "I wonder whether we should put the figures second, in case they arrive late.",
+       "meaning": {
+        "en": "I wonder whether = a soft way to question a plan; 'in case' gives the reason.",
+        "ja": "I wonder whether ＝ 計画をやわらかく疑問視する。in case で理由を示す。",
+        "ja_en": "I wonder whether = a soft way to question a plan. in case gives the reason."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Your order is wrong. The figures will be late.",
+       "meaning": {
+        "en": "Your order is wrong = a direct criticism of a manager's plan; correct English, but too blunt.",
+        "ja": "Your order is wrong ＝ 上司の計画への直接的な批判。正しいが強すぎる。",
+        "ja_en": "Your order is wrong = a direct criticism of a manager's plan. Correct, but too blunt."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but it tells a manager she is wrong and states the problem as fact. Ask: \"I wonder whether we should...?\"",
+        "ja": "文法は正しいですが、上司に間違いだと告げ、問題を断定しています。I wonder whether we should...? と尋ねましょう。",
+        "ja_en": "The grammar is correct, but it tells a manager she is wrong and states the problem as fact. Ask: I wonder whether we should...?",
+        "ms": "Tatabahasanya betul, tetapi ia memberitahu pengurus bahawa dia salah dan menyatakan masalah sebagai fakta. Tanya: \"I wonder whether we should...?\""
+       },
+       "fix": "I wonder whether we should put the figures second, in case they arrive late."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now speak for longer: plan a rehearsal with a fall-back, then solve a problem when a teammate cannot join. Use the questions as a guide.",
+    "ja": "今度は長めに話します。代案つきでリハーサルを計画し、そのあとメンバーが参加できないときの解決策を話します。質問を手がかりにしましょう。",
+    "ja_en": "Now speak longer. Plan a rehearsal with an alternative, then say how to solve the problem when a team member can't join. Use the questions as clues.",
+    "ms": "Sekarang bercakap lebih lama: rancang latihan dengan pelan alternatif, kemudian selesaikan masalah apabila seorang ahli tidak dapat hadir. Gunakan soalan sebagai panduan."
+   },
+   "teacher": {
+    "en": "Pairs: one is Aisyah (needs a rehearsal), one is Ravi (finishes at six, has the slides). Swap roles for the second task. Listen for one good \"if ... otherwise\" to share.",
+    "ja": "2人1組で、1人は Aisyah（リハーサルが必要）、もう1人は Ravi（6時に終わり、スライドを持っている）。2つ目の課題では役を交代します。よい if ... otherwise を1つ見つけて紹介しましょう。",
+    "ja_en": "Pairs. One is Aisyah (needs a rehearsal), the other is Ravi (finishes at six and has the slides). For the second task, swap roles. Find one good if ... otherwise and share it.",
+    "ms": "Berpasangan: seorang ialah Aisyah (perlukan latihan), seorang lagi Ravi (habis kerja pukul enam, ada slaid). Tukar peranan untuk tugasan kedua. Dengar satu \"if ... otherwise\" yang baik untuk dikongsi."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "pres-f1",
+     "band": 3,
+     "task": {
+      "en": "You organise a team rehearsal before Friday, but the room closes early and you work until six. Agree a plan with a colleague, with a fall-back, and say who sends what by when.",
+      "ja": "金曜日までにチームのリハーサルを企画しますが、部屋は早く閉まり、あなたは6時まで仕事です。同僚と計画を決め、代案を用意し、誰がいつまでに何を送るかを言いましょう。",
+      "ja_en": "You organise a team rehearsal before Friday, but the room closes early and you work until six. Agree on a plan with a colleague, prepare an alternative, and say who sends what by when.",
+      "ms": "Anda menganjurkan latihan pasukan sebelum Jumaat, tetapi bilik ditutup awal dan anda bekerja sehingga pukul enam. Putuskan pelan dengan rakan sekerja, sediakan pelan alternatif, dan nyatakan siapa menghantar apa dan bila."
+     },
+     "questions": [
+      "What time and place do you suggest for the rehearsal?",
+      "What is your fall-back if the room is full?",
+      "Who sends what, and by when?"
+     ],
+     "phrases": [
+      "Could we...?",
+      "If..., we can...",
+      "Otherwise,...",
+      "What if...?",
+      "I'll send... by..."
+     ],
+     "models": {
+      "2": "I finish work at six. Could we start at seven? If the room is free, we can use it. Otherwise we can meet online. I'll send the slides by five.",
+      "3": "I finish work at six, so could we start at seven? If the room is free, we can meet there. Otherwise we can meet online, and I'll send a link and the slides by five. What if someone is late? We could start with the introduction.",
+      "4": "I don't finish until six, so would seven suit everyone? If the library room is free, we'll use it; otherwise we'll go online, and I'll send the link and the slides by five. If anyone is running late, we could start with the introduction and bring the figures in last."
+     }
+    },
+    {
+     "id": "pres-f2",
+     "kind": "spot",
+     "band": 3,
+     "context": "Planning what to do with a member who finishes later",
+     "options": [
+      {
+       "text": "If Ken sends before we meet his part, we can listen and suggest one change.",
+       "meaning": {
+        "en": "sends his part before we meet = the object follows the verb; the time phrase comes after.",
+        "ja": "sends his part before we meet ＝ 目的語は動詞のすぐあと。時の表現はその後ろ。",
+        "ja_en": "sends his part before we meet = the object follows the verb; the time phrase comes after."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "Keep the object next to the verb: \"sends his part before we meet\", not \"sends before we meet his part\".",
+        "ja": "目的語は動詞の隣に置きます：sends his part before we meet。sends before we meet his part は不可。",
+        "ja_en": "Keep the object next to the verb: sends his part before we meet, not sends before we meet his part.",
+        "ms": "Letakkan objek di sebelah kata kerja: \"sends his part before we meet\", bukan \"sends before we meet his part\"."
+       },
+       "fix": "If Ken sends his part before we meet, we can listen and suggest one change."
+      },
+      {
+       "text": "If Ken sends his part before we meet, we can listen and suggest one change.",
+       "meaning": {
+        "en": "If Ken sends ... we can = condition in the present, then what we can do.",
+        "ja": "If Ken sends ... we can ＝ 条件は現在形、そのあとできること。",
+        "ja_en": "If Ken sends ... we can = the condition in the present, then what we can do."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Ken can send his part before we meet. Then we can listen and suggest one change.",
+       "meaning": {
+        "en": "Then = after that; two short sentences instead of one with 'if'.",
+        "ja": "Then ＝ そのあと。if を使わず短い2文で言う。",
+        "ja_en": "Then = after that. Two short sentences instead of one with if."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "pres-f3",
+     "band": 4,
+     "task": {
+      "en": "One member cannot join the online rehearsal. Give them a useful part before the rehearsal, and explain the new plan to the group, with one condition and one fall-back.",
+      "ja": "メンバーの1人がオンラインのリハーサルに参加できません。リハーサルの前に役に立つ役割を渡し、新しい計画をグループに説明しましょう。条件を1つ、代案を1つ入れます。",
+      "ja_en": "One member can't join the online rehearsal. Give them a useful role before the rehearsal and explain the new plan to the group. Include one condition and one alternative.",
+      "ms": "Seorang ahli tidak dapat menyertai latihan dalam talian. Beri dia peranan berguna sebelum latihan, dan terangkan pelan baharu kepada kumpulan, dengan satu syarat dan satu pelan alternatif."
+     },
+     "questions": [
+      "What useful part can this person do before the rehearsal?",
+      "What do the others do differently?",
+      "What happens if this person still cannot help?"
+     ],
+     "phrases": [
+      "Instead of joining,...",
+      "As long as...",
+      "That way,...",
+      "If not,...",
+      "Could you...?"
+     ],
+     "models": {
+      "2": "Ken can't join. Could you send your part before Thursday? We will listen and give you one change. If you can't, I'll read your slides.",
+      "3": "Ken can't join online, so instead of the rehearsal, could he record his part by Wednesday? We'll listen and suggest one change. If he can't, I'll read his slides, and he can check them afterwards.",
+      "4": "Since Ken can't join us on Thursday, could he record his part by Wednesday? That way we can listen beforehand and suggest a change. If he can't manage that, I'll present his slides and he can look over my notes afterwards, so he stays involved."
+     }
+    },
+    {
+     "id": "pres-f4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Writing to the group to confirm Thursday",
+     "options": [
+      {
+       "text": "We meet online at seven on Thursday. Please read first the slides.",
+       "meaning": {
+        "en": "read the slides first = the object follows the verb; 'first' goes after it.",
+        "ja": "read the slides first ＝ 目的語は動詞のすぐあと。first はそのあと。",
+        "ja_en": "read the slides first = the object follows the verb; first goes after it."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "Put the object straight after the verb: \"read the slides first\", not \"read first the slides\".",
+        "ja": "目的語は動詞のすぐあとに：read the slides first。read first the slides は不可。",
+        "ja_en": "Put the object right after the verb: read the slides first, not read first the slides.",
+        "ms": "Letakkan objek terus selepas kata kerja: \"read the slides first\", bukan \"read first the slides\"."
+       },
+       "fix": "We meet online at seven on Thursday. Please read the slides first."
+      },
+      {
+       "text": "We meet online at seven on Thursday. Please read the slides first.",
+       "meaning": {
+        "en": "Please read the slides first = a clear, polite instruction with 'please'.",
+        "ja": "Please read the slides first ＝ please のついた、明確でていねいな指示。",
+        "ja_en": "Please read the slides first = a clear, polite instruction with please."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Could everyone confirm Thursday at seven? I'll send the slides by five.",
+       "meaning": {
+        "en": "Could everyone confirm = asks for a reply; the next sentence gives your deadline.",
+        "ja": "Could everyone confirm ＝ 返事を頼む。次の文で自分の期限を示す。",
+        "ja_en": "Could everyone confirm = asks for a reply; the next sentence gives your deadline."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "Look back at today's phrases, then do the five-item exit check.",
+    "ja": "今日の表現をふり返ってから、5問の確認テストをしましょう。",
+    "ja_en": "Look back at today's expressions, then do the five-question check test.",
+    "ms": "Lihat semula frasa hari ini, kemudian buat semakan keluar lima soalan."
+   },
+   "teacher": {
+    "en": "Go back to the real rehearsal problem from the warm-up. Ask the room for a plan with \"if\" and \"otherwise\".",
+    "ja": "ウォームアップで出た実際のリハーサルの困りごとに戻り、if と otherwise を使った計画をクラスに作ってもらいましょう。",
+    "ja_en": "Go back to the real rehearsal problem from the warm-up and have the class make a plan using if and otherwise.",
+    "ms": "Kembali kepada masalah latihan sebenar daripada sesi memanaskan badan. Minta kelas membuat pelan dengan \"if\" dan \"otherwise\"."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "pres-m2",
+     "title": {
+      "en": "Today's five rules",
+      "ja": "今日の5つのルール",
+      "ja_en": "Today's five rules",
+      "ms": "Lima peraturan hari ini"
+     },
+     "points": [
+      {
+       "en": "Suggest a time and a fall-back: \"Could we start at seven? Otherwise...\"",
+       "ja": "時間と代案を出す：Could we start at seven? Otherwise...",
+       "ja_en": "Suggest a time and an alternative: Could we start at seven? Otherwise...",
+       "ms": "Cadangkan masa dan pelan alternatif: \"Could we start at seven? Otherwise...\""
+      },
+      {
+       "en": "After \"if\", use the present: \"If someone sends the slides\".",
+       "ja": "if のあとは現在形：If someone sends the slides。",
+       "ja_en": "After if, use the present tense: If someone sends the slides.",
+       "ms": "Selepas \"if\", gunakan kala kini: \"If someone sends the slides\"."
+      },
+      {
+       "en": "A deadline takes \"by\", not \"until\": \"by five\".",
+       "ja": "締め切りには until ではなく by：by five。",
+       "ja_en": "A deadline takes by, not until: by five.",
+       "ms": "Tarikh akhir menggunakan \"by\", bukan \"until\": \"by five\"."
+      },
+      {
+       "en": "\"Information\" and \"advice\" have no plural; \"two minutes\" does.",
+       "ja": "information と advice は複数形なし。two minutes は複数形。",
+       "ja_en": "information and advice have no plural; two minutes does.",
+       "ms": "\"Information\" dan \"advice\" tiada jamak; \"two minutes\" ada."
+      },
+      {
+       "en": "Ask, don't order: \"Could you time my section?\"",
+       "ja": "命令せず頼む：Could you time my section?",
+       "ja_en": "Ask, don't order: Could you time my section?",
+       "ms": "Minta, jangan arah: \"Could you time my section?\""
+      }
+     ]
+    },
+    {
+     "id": "pres-e1",
+     "kind": "pair",
+     "band": 2,
+     "context": "Confirming the rehearsal",
+     "options": [
+      {
+       "text": "Could everyone confirm Thursday at seven?",
+       "meaning": {
+        "en": "Could everyone confirm = a polite request for a reply; 'at seven' gives the time.",
+        "ja": "Could everyone confirm ＝ 返事を頼むていねいな依頼。at seven で時間。",
+        "ja_en": "Could everyone confirm = a polite request for a reply. at seven gives the time."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Could everyone confirm Thursday on seven?",
+       "meaning": {
+        "en": "at seven = clock times take 'at'; 'on' is for days and dates.",
+        "ja": "at seven ＝ 時刻には at。on は曜日や日付に使う。",
+        "ja_en": "at seven = clock times take at. on is for days and dates."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "A clock time takes \"at\": \"at seven\". Use \"on\" for days and dates.",
+        "ja": "時刻には at：at seven。on は曜日や日付に使います。",
+        "ja_en": "A clock time takes at: at seven. Use on for days and dates.",
+        "ms": "Waktu jam menggunakan \"at\": \"at seven\". Gunakan \"on\" untuk hari dan tarikh."
+       },
+       "fix": "Could everyone confirm Thursday at seven?"
+      }
+     ]
+    },
+    {
+     "id": "pres-e2",
+     "kind": "pair",
+     "band": 3,
+     "context": "Giving a plan with a condition",
+     "options": [
+      {
+       "text": "If the room is free, we can meet there.",
+       "meaning": {
+        "en": "If the room is free = a condition in the present, even though it is about the future.",
+        "ja": "If the room is free ＝ 未来のことでも条件は現在形。",
+        "ja_en": "If the room is free = the condition is in the present, though it is about the future."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "If the room will be free, we can meet there.",
+       "meaning": {
+        "en": "If the room is free = after 'if', use the present simple, not 'will be'.",
+        "ja": "If the room is free ＝ if のあとは現在形。will be は使わない。",
+        "ja_en": "If the room is free = after if, use the present simple, not will be."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "After \"if\", use the present simple for the future: \"If the room is free\", not \"will be free\".",
+        "ja": "if のあとは未来でも現在形：If the room is free。will be free は不可。",
+        "ja_en": "After if, use the present simple for the future: If the room is free, not will be free.",
+        "ms": "Selepas \"if\", gunakan kala kini mudah untuk masa depan: \"If the room is free\", bukan \"will be free\"."
+       },
+       "fix": "If the room is free, we can meet there."
+      }
+     ]
+    },
+    {
+     "id": "pres-e3",
+     "kind": "choice",
+     "band": 3,
+     "context": "Writing a message to the team",
+     "prompt": "Which messages work?",
+     "options": [
+      {
+       "text": "We meet online at seven on Thursday.",
+       "meaning": {
+        "en": "We meet = a fixed arrangement; the present simple works for a timetable.",
+        "ja": "We meet ＝ 決まった予定。時間割のような予定は現在形。",
+        "ja_en": "We meet = a fixed arrangement. The present simple works for a timetable."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'll send a link and the slides by five.",
+       "meaning": {
+        "en": "I'll send ... by five = a promise with a deadline.",
+        "ja": "I'll send ... by five ＝ 期限つきの約束。",
+        "ja_en": "I'll send ... by five = a promise with a deadline."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Please read the slides until Thursday.",
+       "meaning": {
+        "en": "by Thursday = no later than Thursday; 'until' would mean reading all the way up to Thursday.",
+        "ja": "by Thursday ＝ 木曜日までに。until だと木曜日まで読み続けることになる。",
+        "ja_en": "by Thursday = no later than Thursday. until would mean reading all the way up to Thursday."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "For a deadline use \"by\": \"by Thursday\". \"Until\" means the reading continues up to Thursday.",
+        "ja": "締め切りには by：by Thursday。until は木曜日まで読み続ける意味になります。",
+        "ja_en": "For a deadline, use by: by Thursday. until means the reading continues up to Thursday.",
+        "ms": "Untuk tarikh akhir, gunakan \"by\": \"by Thursday\". \"Until\" bermaksud pembacaan berterusan sehingga Khamis."
+       },
+       "fix": "Please read the slides by Thursday."
+      }
+     ]
+    },
+    {
+     "id": "pres-e4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Saying what is better if the room is full",
+     "options": [
+      {
+       "text": "Is better to rehearse online if the room is full.",
+       "meaning": {
+        "en": "It's better to = English needs the subject 'it' before 'is'.",
+        "ja": "It's better to ＝ 英語では is の前に主語 it が必要。",
+        "ja_en": "It's better to = English needs the subject it before is."
+       },
+       "verdict": "wrong",
+       "error": "dropped_subject",
+       "note": {
+        "en": "English needs a subject: \"It's better to rehearse online.\"",
+        "ja": "英語には主語が必要です：It's better to rehearse online。",
+        "ja_en": "English needs a subject: It's better to rehearse online.",
+        "ms": "Bahasa Inggeris memerlukan subjek: \"It's better to rehearse online.\""
+       },
+       "fix": "It's better to rehearse online if the room is full."
+      },
+      {
+       "text": "It's better to rehearse online if the room is full.",
+       "meaning": {
+        "en": "It's better to = a general opinion about what to do; 'it' is the subject.",
+        "ja": "It's better to ＝ すべきことについての一般的な意見。it が主語。",
+        "ja_en": "It's better to = a general opinion about what to do; it is the subject."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "If the room is full, it's better to rehearse online.",
+       "meaning": {
+        "en": "If the room is full, ... = putting the condition first sets the scene.",
+        "ja": "If the room is full, ... ＝ 条件を先に言うと状況がはっきりする。",
+        "ja_en": "If the room is full, ... = putting the condition first sets the scene."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "pres-e5",
+     "kind": "slip",
+     "band": 3,
+     "context": "Aisyah ends the planning message",
+     "options": [
+      {
+       "text": "Thank you, everyone. See you online on Thursday.",
+       "meaning": {
+        "en": "See you = a friendly goodbye that names when you will meet.",
+        "ja": "See you ＝ 次に会う時を示す、親しみのある別れの言葉。",
+        "ja_en": "See you = a friendly goodbye that names when you will meet."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "I'll send the invitation once the group confirms the time.",
+       "meaning": {
+        "en": "once the group confirms = as soon as everyone agrees; present simple after 'once'.",
+        "ja": "once the group confirms ＝ 全員が同意したらすぐ。once のあとは現在形。",
+        "ja_en": "once the group confirms = as soon as everyone agrees. Present simple after once."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Let's make a rehearsal on Thursday.",
+       "meaning": {
+        "en": "have a rehearsal = hold one; 'make' is for creating something.",
+        "ja": "have a rehearsal ＝ リハーサルを行う。make は何かを作るときの語。",
+        "ja_en": "have a rehearsal = hold one. make is for creating something."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "We \"have\" or \"hold\" a rehearsal; we do not \"make\" one. Japanese \"する\" becomes \"make\" by mistake.",
+        "ja": "リハーサルは have や hold で言い、make はしません。日本語の「する」を make にしがちです。",
+        "ja_en": "We have or hold a rehearsal; we don't make one. Japanese する often becomes make by mistake.",
+        "ms": "Kita \"have\" atau \"hold\" latihan, bukan \"make\". Perkataan Jepun する sering menjadi \"make\" secara silap."
+       },
+       "fix": "Let's have a rehearsal on Thursday."
+      },
+      {
+       "text": "Yuki, thank you for the recording.",
+       "meaning": {
+        "en": "thank you for + noun = thanking someone for what they did.",
+        "ja": "thank you for + 名詞 ＝ してくれたことへのお礼。",
+        "ja_en": "thank you for + noun = thanking someone for what they did."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "日本語の「リハーサルをする」の「する」は、英語に直すと make にしがちです。英語では have や hold を使います。",
+      "ja": "日本語の「リハーサルをする」の「する」は、英語に直すと make にしがちです。英語では have や hold を使います。",
+      "ja_en": "The する in 'do a rehearsal' tends to become make in English. English uses have or hold.",
+      "ms": "\"する\" dalam \"buat latihan\" sering diterjemah sebagai \"make\". Bahasa Inggeris menggunakan \"have\" atau \"hold\"."
+     }
+    }
+   ]
+  }
+ ]
+}

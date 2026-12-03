@@ -8,7 +8,7 @@ import {
   checkLesson, choiceScore, flatten, lessonItems, lessonStats, MIN_ITEMS, NOTE_MAX_WORDS, optionVerdict, reviewCsv, stageStarts, usSpellings, wordCount,
 } from '../../src/focus/lesson';
 import { checkAllLessons } from '../../scripts/lesson-content';
-import { ERROR_TYPES, LESSON_FORMATS, type GrammarPack, type Lesson, type LessonItem } from '../../src/focus/types';
+import { ERROR_TYPES, LESSON_FORMATS, LESSON_GROUPS, type GrammarPack, type Lesson, type LessonItem } from '../../src/focus/types';
 
 const CONTENT = path.resolve(import.meta.dirname, '../../content');
 const LESSONS = path.join(CONTENT, 'focus', 'lessons');
@@ -48,16 +48,16 @@ describe('scoring and steps', () => {
   });
 });
 
-describe('the lessons (three Focus, four Business, four Daily life)', () => {
+describe('the lessons (three Focus, seven Business, four Daily life)', () => {
   it('pass the checker', () => {
     const res = checkAllLessons(CONTENT, ['ja', 'ms']);
     expect(res.errors).toEqual([]);
-    expect(res.lessons).toHaveLength(11);
+    expect(res.lessons).toHaveLength(14);
   });
   it('the Business lessons are grouped, have no pack, and come after the Focus lessons', () => {
     const res = checkAllLessons(CONTENT, ['ja', 'ms']);
     const biz = res.lessons.filter((l) => l.group === 'business').sort((a, b) => a.order - b.order);
-    expect(biz.map((l) => l.id)).toEqual(['biz-meetings', 'biz-calls', 'biz-numbers', 'biz-negotiating']);
+    expect(biz.map((l) => l.id)).toEqual(['biz-meetings', 'biz-calls', 'biz-numbers', 'biz-negotiating', 'biz-team-presentation', 'biz-workshop-change', 'biz-uncertain-finding']);
     expect(biz.every((l) => !l.pack)).toBe(true);
     const lastFocus = Math.max(...res.lessons.filter((l) => !l.group).map((l) => l.order));
     expect(biz.every((l) => l.order > lastFocus)).toBe(true);
@@ -67,8 +67,8 @@ describe('the lessons (three Focus, four Business, four Daily life)', () => {
     const daily = res.lessons.filter((l) => l.group === 'daily').sort((a, b) => a.order - b.order);
     expect(daily.map((l) => l.id)).toEqual(['daily-home', 'daily-services', 'daily-health', 'daily-social']);
     expect(daily.every((l) => !l.pack)).toBe(true);
-    const lastBiz = Math.max(...res.lessons.filter((l) => l.group === 'business').map((l) => l.order));
-    expect(daily.every((l) => l.order > lastBiz)).toBe(true);
+    // The Focus screen shows the groups in LESSON_GROUPS order, so "after" is the group order, not the order numbers.
+    expect(LESSON_GROUPS.indexOf('daily')).toBeGreaterThan(LESSON_GROUPS.indexOf('business'));
   });
   it('"costs is" and "costs has" are subject–verb agreement errors', () => {
     const res = checkAllLessons(CONTENT, ['ja', 'ms']);

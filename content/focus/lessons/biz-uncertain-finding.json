@@ -1,0 +1,1833 @@
+{
+ "id": "biz-uncertain-finding",
+ "group": "business",
+ "icon": "🔍",
+ "order": 14,
+ "title": {
+  "en": "Briefing management on an uncertain finding",
+  "ja": "不確かな調査結果を管理職に報告する",
+  "ja_en": "Reporting an uncertain survey result to management",
+  "ms": "Memberi taklimat kepada pengurusan tentang dapatan yang tidak pasti"
+ },
+ "summary": {
+  "en": "A staff survey hints at a problem, but the evidence is thin. Separate what the data shows from what it suggests, represent an objection fairly, and recommend a reversible trial. Set in a Japanese company's office in Malaysia.",
+  "ja": "従業員アンケートが問題を示唆していますが、証拠は十分ではありません。データが示すことと示唆することを分け、反対意見を公平に伝え、元に戻せる試行を提案します。舞台はマレーシアにある日系企業のオフィスです。",
+  "ja_en": "A staff survey hints at a problem, but the evidence is not enough. Separate what the data shows from what it suggests, convey the opposing opinion fairly, and propose a trial that can be undone. The setting is the office of a Japanese company in Malaysia.",
+  "ms": "Tinjauan kakitangan membayangkan masalah, tetapi buktinya tipis. Asingkan apa yang ditunjukkan data daripada apa yang disarankan, wakili bantahan dengan adil, dan syorkan percubaan yang boleh dibatalkan. Latarnya pejabat syarikat Jepun di Malaysia."
+ },
+ "goal": {
+  "en": "Brief management on a survey finding that is not yet certain: separate what the data shows from what it suggests, state its limits, and recommend a reversible trial.",
+  "ja": "まだ確かでない調査結果を管理職に報告し、データが示すことと示唆することを分け、限界を述べ、元に戻せる試行を提案できる。",
+  "ja_en": "You can brief management on a survey finding that isn't yet certain, separate what the data shows from what it suggests, state its limits, and propose a trial that can be undone.",
+  "ms": "Memberi taklimat kepada pengurusan tentang dapatan tinjauan yang belum pasti: asingkan apa yang ditunjukkan data daripada apa yang disarankan, nyatakan hadnya, dan syorkan percubaan yang boleh dibatalkan."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Talk about survey results you have had to present to managers. Then two quick pairs and one briefing with a slip.",
+    "ja": "管理職に報告したことのある調査結果について話しましょう。そのあと短い2択2問と、ミスが1つあるブリーフィングです。",
+    "ja_en": "Let's talk about survey results you have had to report to managers. After that, two short two-choice questions and a briefing with one mistake.",
+    "ms": "Bercakap tentang keputusan tinjauan yang pernah anda laporkan kepada pengurus. Kemudian dua pasangan pantas dan satu taklimat yang ada kesilapan."
+   },
+   "teacher": {
+    "en": "Ask two or three learners how they show what is certain and what is not. Note one real sentence that sounds too sure and one that sounds too blunt, for the wrap-up.",
+    "ja": "2〜3人に、確かなことと不確かなことをどう区別して伝えるかを聞きましょう。言い切りすぎた文と、ストレートすぎた文を1つずつメモして、最後に使います。",
+    "ja_en": "Ask two or three people how they show what is certain and what isn't. Note one real sentence that sounds too sure and one that sounds too straight, and use them at the end.",
+    "ms": "Tanya dua atau tiga pelajar bagaimana mereka menunjukkan apa yang pasti dan apa yang tidak. Catat satu ayat sebenar yang terlalu yakin dan satu yang terlalu terus terang, untuk bahagian penutup."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "unc-w1",
+     "band": 3,
+     "task": {
+      "en": "Survey results and managers. Answer the three questions with examples.",
+      "ja": "調査結果と管理職。3つの質問に例を挙げて答えましょう。",
+      "ja_en": "Survey results and managers. Let's answer the three questions with examples.",
+      "ms": "Keputusan tinjauan dan pengurus. Jawab tiga soalan dengan contoh."
+     },
+     "questions": [
+      "What survey results have you presented to managers?",
+      "How sure were you of them?",
+      "How did you show what was certain and what was not?"
+     ],
+     "phrases": [
+      "The results suggest...",
+      "We can't be sure...",
+      "What we know is...",
+      "It may be that..."
+     ],
+     "models": {
+      "2": "I presented a staff survey about overtime. The results suggested people were tired. I was not sure how many people answered, so I said \"we can't be sure\".",
+      "3": "Last year I presented a customer survey to our managers. The results suggested that delivery times were a problem, but we couldn't be sure how many customers had actually read it. I said what we knew and what we only thought, and I kept the two apart.",
+      "4": "Last year I briefed our managers on a customer survey. The replies pointed to delivery times as a concern, but with no reliable response rate I was careful to separate what the data showed from what it merely suggested, and I recommended a small trial rather than a firm change."
+     }
+    },
+    {
+     "id": "unc-l01",
+     "kind": "pair",
+     "band": 3,
+     "context": "Reporting what respondents stressed",
+     "options": [
+      {
+       "text": "Several respondents stressed the importance of the last shuttle.",
+       "meaning": {
+        "en": "stressed the importance of = said it matters a lot; 'stress' takes its object directly.",
+        "ja": "stressed the importance of ＝ とても重要だと述べた。stress は目的語を直接とる。",
+        "ja_en": "stressed the importance of = said it matters a lot. stress takes its object directly."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Several respondents stressed on the importance of the last shuttle.",
+       "meaning": {
+        "en": "stressed the importance = 'stress' already means put emphasis on; it needs no 'on'.",
+        "ja": "stressed the importance ＝ stress にすでに「強調する」の意味があり、on は不要。",
+        "ja_en": "stressed the importance = stress already means put emphasis on, so no on."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Heard locally, standard is \"stressed the importance\". The verb \"stress\" takes its object directly, with no \"on\".",
+        "ja": "現地でよく耳にしますが、標準は stressed the importance。動詞 stress は目的語を直接とり、on は不要です。",
+        "ja_en": "Often heard locally, but the standard is stressed the importance. The verb stress takes its object directly, with no on.",
+        "ms": "Biasa didengar di sini, piawai ialah \"stressed the importance\". Kata kerja \"stress\" terus diikuti objek, tanpa \"on\"."
+       },
+       "fix": "Several respondents stressed the importance of the last shuttle.",
+       "review": "\"Stress on\" and \"emphasise on\" are common in Malaysian and Indian English, so local colleagues may not hear an error; standard British English has \"stress\" and \"emphasise\" with a direct object."
+      }
+     ]
+    },
+    {
+     "id": "unc-l02",
+     "kind": "pair",
+     "band": 3,
+     "context": "Noting who answered the survey",
+     "options": [
+      {
+       "text": "It seems that most replies came from day-shift staff.",
+       "meaning": {
+        "en": "It seems that = a hedge; it presents the point as an impression, not a proven fact.",
+        "ja": "It seems that ＝ ヘッジの表現。証明済みの事実ではなく印象として述べる。",
+        "ja_en": "It seems that = a hedge. It presents the point as an impression, not a proven fact."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Seems that most replies came from day-shift staff.",
+       "meaning": {
+        "en": "It seems that = English needs the subject 'it' before 'seems'.",
+        "ja": "It seems that ＝ 英語では seems の前に主語 it が必要。",
+        "ja_en": "It seems that = English needs the subject it before seems."
+       },
+       "verdict": "wrong",
+       "error": "dropped_subject",
+       "note": {
+        "en": "English needs a subject: \"It seems that most replies came from day-shift staff.\"",
+        "ja": "英語には主語が必要です：It seems that most replies came from day-shift staff。",
+        "ja_en": "English needs a subject: It seems that most replies came from day-shift staff.",
+        "ms": "Bahasa Inggeris memerlukan subjek: \"It seems that most replies came from day-shift staff.\""
+       },
+       "fix": "It seems that most replies came from day-shift staff."
+      }
+     ]
+    },
+    {
+     "id": "unc-l03",
+     "kind": "slip",
+     "band": 3,
+     "context": "Aisyah explains who is missing from the evidence",
+     "options": [
+      {
+       "text": "We sent it to current staff.",
+       "meaning": {
+        "en": "current staff = people employed now; it limits who the survey could reach.",
+        "ja": "current staff ＝ 現在の従業員。調査が届く範囲を限定する。",
+        "ja_en": "current staff = people employed now. It limits who the survey could reach."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "We don't know how many people opened it.",
+       "meaning": {
+        "en": "how many people opened it = the response rate is unknown; a limit on the evidence.",
+        "ja": "how many people opened it ＝ 回答率が不明。証拠の限界。",
+        "ja_en": "how many people opened it = the response rate is unknown; a limit on the evidence."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "The evidences from the survey are limited.",
+       "meaning": {
+        "en": "evidence = uncountable; no -s. Say 'the evidence ... is limited'.",
+        "ja": "evidence ＝ 不可算名詞。-s なし。the evidence ... is limited。",
+        "ja_en": "evidence = uncountable; no -s. Say the evidence ... is limited."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "Heard locally, standard is \"the evidence\". It is uncountable, so no \"-s\", and the verb is singular: \"is limited\".",
+        "ja": "現地でよく耳にしますが、標準は the evidence。不可算名詞なので -s はつかず、動詞は単数：is limited。",
+        "ja_en": "Often heard locally, but the standard is the evidence. It is uncountable, so no -s, and the verb is singular: is limited.",
+        "ms": "Biasa didengar di sini, piawai ialah \"the evidence\". Ia tidak boleh dikira, jadi tiada \"-s\", dan kata kerja tunggal: \"is limited\"."
+       },
+       "fix": "The evidence from the survey is limited.",
+       "review": "\"Evidences\" is heard in Malaysian and other Asian English, though standard British English treats \"evidence\" as uncountable."
+      },
+      {
+       "text": "So staff who have already left are missing from the evidence altogether.",
+       "meaning": {
+        "en": "missing from the evidence = not represented at all; 'altogether' means completely.",
+        "ja": "missing from the evidence ＝ 全く反映されていない。altogether は「完全に」。",
+        "ja_en": "missing from the evidence = not represented at all. altogether means completely."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ],
+     "l1": {
+      "en": "In Japanese you can say \"there are several pieces of evidence\", so \"evidences\" feels natural when you mean several items. English \"evidence\" is uncountable: \"some evidence\".",
+      "ja": "日本語では「証拠がいくつかある」と言えるので、複数のつもりで evidences と言いがちです。英語の evidence は不可算名詞で、some evidence と言います。",
+      "ja_en": "In Japanese you can say 'there are several pieces of evidence', so people say evidences intending a plural. English evidence is uncountable: some evidence.",
+      "ms": "Dalam bahasa Jepun boleh disebut \"ada beberapa bukti\", jadi \"evidences\" mudah terkeluar. \"Evidence\" dalam bahasa Inggeris tidak boleh dikira: \"some evidence\"."
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Listen to two colleagues test the wording of a draft report. Notice the highlighted phrases, then check what you noticed.",
+    "ja": "同僚2人が報告書の草案の表現を検討する会話を聞きましょう。色のついた表現に注目してから、気づいたことを確認します。",
+    "ja_en": "Let's listen to two colleagues testing the wording of a draft report. Pay attention to the coloured expressions, then check what you noticed.",
+    "ms": "Dengar dua rakan sekerja menguji perkataan dalam draf laporan. Perhatikan frasa yang ditonjolkan, kemudian semak apa yang anda perasan."
+   },
+   "teacher": {
+    "en": "Play the conversation (P). Ask: what does the survey show, and what does it only suggest? Why would \"Mr Lim opposes a trial\" misrepresent him?",
+    "ja": "会話を再生（P）して「調査が示していることと、示唆にとどまることは？『Lim さんは試行に反対』がなぜ誤解を生む？」と聞きましょう。",
+    "ja_en": "Play the conversation (P) and ask 'What does the survey show, and what does it only suggest? Why would saying Mr Lim opposes a trial misrepresent him?'",
+    "ms": "Mainkan perbualan (P). Tanya: apakah yang ditunjukkan tinjauan, dan apakah yang hanya disarankan? Mengapa \"Encik Lim menentang percubaan\" memesongkan pendiriannya?"
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "unc-m1",
+     "title": {
+      "en": "Testing the claim in the draft",
+      "ja": "草案の主張を検証する",
+      "ja_en": "Testing the claim in the draft",
+      "ms": "Menguji dakwaan dalam draf"
+     },
+     "lines": [
+      {
+       "speaker": "Ravi",
+       "text": "The draft says the shuttle timetable is a barrier for staff. What supports that wording?"
+      },
+      {
+       "speaker": "Aisyah",
+       "text": "Twelve respondents mentioned transport. Several said the last shuttle leaves before their shift ends."
+      },
+      {
+       "speaker": "Ravi",
+       "text": "How many people saw the survey?"
+      },
+      {
+       "speaker": "Aisyah",
+       "text": "We sent it to current staff. We don't know how many opened it."
+      },
+      {
+       "speaker": "Ravi",
+       "text": "So staff who have already left are missing from the evidence altogether."
+      },
+      {
+       "speaker": "Aisyah",
+       "text": "Yes. That **cuts both ways**: the problem may be larger, but we can't estimate its size."
+      },
+      {
+       "speaker": "Ravi",
+       "text": "Would it be fair to say the replies **point to** a barrier for some staff?"
+      },
+      {
+       "speaker": "Aisyah",
+       "text": "Yes, **if we also acknowledge** that others depend on the early run."
+      },
+      {
+       "speaker": "Ravi",
+       "text": "Mr Lim thinks a later last shuttle would simply transfer the difficulty to the early shift."
+      },
+      {
+       "speaker": "Aisyah",
+       "text": "Is his concern about the proposal itself, or about treating it as settled?"
+      },
+      {
+       "speaker": "Ravi",
+       "text": "Mostly the latter. He'd support a trial if we kept the early run."
+      },
+      {
+       "speaker": "Aisyah",
+       "text": "Then reporting that he opposes a trial would **misrepresent** his position. I'll phrase it as a proposal **subject to** review."
+      }
+     ],
+     "points": [
+      {
+       "en": "Keep apart what the data shows (\"Twelve respondents mentioned transport\") and what it suggests (\"The replies point to a barrier\").",
+       "ja": "データが示すこと（12人が交通に言及した）と、示唆すること（障壁を示している）を分けて言う。",
+       "ja_en": "Keep apart what the data shows (twelve people mentioned transport) and what it suggests (it points to a barrier).",
+       "ms": "Asingkan apa yang ditunjukkan data (\"Twelve respondents mentioned transport\") dan apa yang disarankan (\"The replies point to a barrier\")."
+      },
+      {
+       "en": "Hedge with the right verb and say the limit: \"suggest\", \"point to\", \"consistent with\"; \"we can't estimate its size\".",
+       "ja": "適切な動詞でヘッジし、限界も言う：suggest、point to、consistent with。we can't estimate its size。",
+       "ja_en": "Hedge with the right verb and also state the limit: suggest, point to, consistent with; we can't estimate its size.",
+       "ms": "Gunakan kata kerja yang sesuai dan nyatakan had: \"suggest\", \"point to\", \"consistent with\"; \"we can't estimate its size\"."
+      },
+      {
+       "en": "Represent an objection fairly before you qualify your claim: \"Is his concern about the proposal, or about treating it as settled?\"",
+       "ja": "主張を限定する前に、反対意見を公平に言い換える：Is his concern about the proposal, or about treating it as settled?",
+       "ja_en": "Before narrowing your claim, restate the objection fairly: Is his concern about the proposal, or about treating it as settled?",
+       "ms": "Rumuskan bantahan dengan adil sebelum mengehadkan dakwaan: \"Is his concern about the proposal, or about treating it as settled?\""
+      },
+      {
+       "en": "Use \"Had we...\" for a gap in the past: \"Had we surveyed former staff, the pattern might have differed.\"",
+       "ja": "過去の欠落には Had we...：Had we surveyed former staff, the pattern might have differed.",
+       "ja_en": "For a gap in the past, use Had we...: Had we surveyed former staff, the pattern might have differed.",
+       "ms": "Gunakan \"Had we...\" untuk jurang pada masa lalu: \"Had we surveyed former staff, the pattern might have differed.\""
+      },
+      {
+       "en": "Recommend under uncertainty: a reversible trial, \"subject to review\", and say who decides and when.",
+       "ja": "不確かなときの提案：元に戻せる試行、subject to review、誰がいつ決めるかを言う。",
+       "ja_en": "Recommending when unsure: a trial that can be undone, subject to review, and say who decides and when.",
+       "ms": "Mengesyorkan dalam ketidakpastian: percubaan yang boleh dibatalkan, \"subject to review\", dan nyatakan siapa memutuskan dan bila."
+      }
+     ]
+    },
+    {
+     "id": "unc-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "The chair asks what supports the wording",
+     "prompt": "Which sentences report the evidence without going beyond it?",
+     "options": [
+      {
+       "text": "Twelve people said the last shuttle is a problem.",
+       "meaning": {
+        "en": "Twelve people said = a plain count of what respondents reported.",
+        "ja": "Twelve people said ＝ 回答者が述べたことを数えた単純な報告。",
+        "ja_en": "Twelve people said = a plain count of what respondents reported."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "The replies point to a barrier for some staff.",
+       "meaning": {
+        "en": "point to = suggest; 'for some staff' limits who the barrier affects.",
+        "ja": "point to ＝ 示唆する。for some staff で影響を受ける人を限定。",
+        "ja_en": "point to = suggest. for some staff limits who is affected."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "The sample is small and its response rate unknown, so we can't estimate how widespread the problem is.",
+       "meaning": {
+        "en": "response rate = the share who answered; unknown, so the size of the problem can't be judged.",
+        "ja": "response rate ＝ 回答した人の割合。不明なので問題の大きさは判断できない。",
+        "ja_en": "response rate = the share who answered. Unknown, so the size of the problem can't be judged."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Not only the sample is small, but its response rate is also unknown.",
+       "meaning": {
+        "en": "Not only is the sample small = after 'not only' at the start, the verb comes first.",
+        "ja": "Not only is the sample small ＝ 文頭の not only のあとは、動詞が先に来る。",
+        "ja_en": "Not only is the sample small = after not only at the start, the verb comes first."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "After a fronted \"not only\", invert: \"Not only is the sample small, but its response rate is unknown.\"",
+        "ja": "文頭に not only を置いたら倒置：Not only is the sample small, but its response rate is unknown。",
+        "ja_en": "After a fronted not only, invert: Not only is the sample small, but its response rate is unknown.",
+        "ms": "Selepas \"not only\" di awal ayat, songsangkan: \"Not only is the sample small, but its response rate is unknown.\""
+       },
+       "fix": "Not only is the sample small, but its response rate is also unknown."
+      }
+     ]
+    },
+    {
+     "id": "unc-l05",
+     "kind": "pair",
+     "band": 3,
+     "context": "Describing how far the replies support the claim",
+     "options": [
+      {
+       "text": "The responses are consistent with a transport barrier.",
+       "meaning": {
+        "en": "consistent with = fits the idea without proving it; takes 'with'.",
+        "ja": "consistent with ＝ その考えと合うが証明はしない。with をとる。",
+        "ja_en": "consistent with = fits the idea without proving it. Takes with."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "The responses are consistent to a transport barrier.",
+       "meaning": {
+        "en": "consistent with = 'consistent' takes 'with', not 'to'.",
+        "ja": "consistent with ＝ consistent は to ではなく with をとる。",
+        "ja_en": "consistent with = consistent takes with, not to."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "\"Consistent\" takes \"with\": \"consistent with a transport barrier\". It means it fits, not that it proves.",
+        "ja": "consistent は with をとります：consistent with a transport barrier。「合う」であって「証明する」ではありません。",
+        "ja_en": "consistent takes with: consistent with a transport barrier. It means it fits, not that it proves.",
+        "ms": "\"Consistent\" diikuti \"with\": \"consistent with a transport barrier\". Ia bermaksud sepadan, bukan membuktikan."
+       },
+       "fix": "The responses are consistent with a transport barrier."
+      }
+     ]
+    },
+    {
+     "id": "unc-l06",
+     "kind": "spot",
+     "band": 3,
+     "context": "Naming a gap in the evidence",
+     "options": [
+      {
+       "text": "If we would have surveyed former staff, the pattern might have been different.",
+       "meaning": {
+        "en": "If we had surveyed = for an unreal past, use 'had' + past participle after 'if', not 'would have'.",
+        "ja": "If we had surveyed ＝ 過去の仮定は if のあとに had + 過去分詞。would have は不可。",
+        "ja_en": "If we had surveyed = for an unreal past, use had + past participle after if, not would have."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "In an unreal past \"if\" clause, use \"had\": \"If we had surveyed\", not \"would have surveyed\".",
+        "ja": "過去の仮定の if 節では had：If we had surveyed。would have surveyed は不可。",
+        "ja_en": "In an unreal past if clause, use had: If we had surveyed, not would have surveyed.",
+        "ms": "Dalam klausa \"if\" masa lalu yang tidak benar, gunakan \"had\": \"If we had surveyed\", bukan \"would have surveyed\"."
+       },
+       "fix": "If we had surveyed former staff, the pattern might have been different."
+      },
+      {
+       "text": "If we had surveyed former staff, the pattern might have been different.",
+       "meaning": {
+        "en": "If we had surveyed = a past that did not happen; 'might have been' states a possibility.",
+        "ja": "If we had surveyed ＝ 実際には起きなかった過去。might have been は可能性。",
+        "ja_en": "If we had surveyed = a past that didn't happen. might have been states a possibility."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Had we surveyed former staff, the pattern might have differed.",
+       "meaning": {
+        "en": "Had we surveyed = 'if we had surveyed' with inversion; more formal.",
+        "ja": "Had we surveyed ＝ if we had surveyed の倒置形。よりフォーマル。",
+        "ja_en": "Had we surveyed = if we had surveyed, inverted. More formal."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "id": "unc-l07",
+     "kind": "slip",
+     "band": 4,
+     "context": "Aisyah qualifies the finding",
+     "options": [
+      {
+       "text": "The data show what respondents said, not what all staff think.",
+       "meaning": {
+        "en": "not what all staff think = the limit; replies are not the same as everyone's view.",
+        "ja": "not what all staff think ＝ 限界。回答は全員の意見とは限らない。",
+        "ja_en": "not what all staff think = the limit. Replies are not the same as everyone's view."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "That cuts both ways: the problem may be larger, but we can't estimate its size.",
+       "meaning": {
+        "en": "cuts both ways = has a good and a bad side; here, possibly larger but unmeasurable.",
+        "ja": "cuts both ways ＝ 良い面と悪い面がある。ここでは大きいかもしれないが測れない。",
+        "ja_en": "cuts both ways = has a good side and a bad side. Here, perhaps larger but unmeasurable."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "The survey insists that transport is a barrier.",
+       "meaning": {
+        "en": "suggests = points towards; 'insist' means demand or refuse to back down, so it is too strong.",
+        "ja": "suggests ＝ ～を示唆する。insist は要求する・譲らないの意味で強すぎる。",
+        "ja_en": "suggests = points towards. insist means demand or refuse to back down, so it is too strong."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "\"Insist\" means to demand or refuse to give way. For 主張する from data, say \"suggests\" or \"indicates\".",
+        "ja": "insist は要求する、譲らないという意味です。データが「主張する」は suggests か indicates と言います。",
+        "ja_en": "insist means to demand or refuse to give way. For data that 主張する, say suggests or indicates.",
+        "ms": "\"Insist\" bermaksud menuntut atau enggan mengalah. Untuk data yang 主張する, sebut \"suggests\" atau \"indicates\"."
+       },
+       "fix": "The survey suggests that transport is a barrier."
+      },
+      {
+       "text": "I would describe it as an indication, not a conclusion.",
+       "meaning": {
+        "en": "an indication, not a conclusion = a sign that points one way but settles nothing.",
+        "ja": "an indication, not a conclusion ＝ ある方向を示すが決着はつけないもの。",
+        "ja_en": "an indication, not a conclusion = a sign pointing one way that settles nothing."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ],
+     "l1": {
+      "en": "Japanese speakers often translate \"the survey asserts that...\" (主張する) as \"insist\". \"Insist\" means to demand or refuse to give way, which is too strong for data. \"Suggest\" or \"indicate\" is natural.",
+      "ja": "日本語の「アンケートは～と主張している」の「主張する」を insist と訳しがちです。insist は「強く要求する・譲らない」で、データには強すぎます。suggest や indicate が自然です。",
+      "ja_en": "Japanese speakers translate 'the survey asserts that...' as insist. insist means demand or refuse to give way, which is too strong for data. suggest or indicate is natural.",
+      "ms": "Pelajar Jepun sering menterjemah \"tinjauan menegaskan...\" sebagai \"insist\". \"Insist\" bermaksud menuntut atau enggan mengalah, terlalu kuat untuk data. \"Suggest\" atau \"indicate\" lebih wajar."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Eighteen short items: what the data shows and what it suggests, limits, representing an objection, recommending under uncertainty, and wording a decision. Read every explanation, even when you are right.",
+    "ja": "短い問題が18問：データが示すことと示唆すること、限界、反対意見の言い換え、不確かなときの提案、決定の書き方。正解のときも、説明は全部読みましょう。",
+    "ja_en": "18 short questions: what the data shows and what it suggests, limits, restating an objection, making a proposal when unsure, and wording a decision. Even when you're right, read all the explanations.",
+    "ms": "Lapan belas soalan ringkas: apa yang ditunjukkan dan disarankan data, had, merumus bantahan, mencadangkan dalam ketidakpastian, dan menulis keputusan. Baca setiap penerangan, walaupun anda betul."
+   },
+   "teacher": {
+    "en": "At C1 the amber answers are good English that is too direct for senior colleagues. After each one, ask the room for a version that keeps the point but gives the reason. Ask where in their own briefings they sound too sure.",
+    "ja": "C1では、オレンジ色の答えは上級者に対して直接的すぎる、正しい英語です。見せる前に、要点は保ちつつ理由を添えた言い方をクラスに考えてもらいましょう。自分の報告で言い切りすぎていないかも聞いてみましょう。",
+    "ja_en": "At C1, the amber answers are correct English that is too direct for senior people. Before showing them, have the class think of a version that keeps the point but adds the reason. Also ask whether they sound too sure in their own briefings.",
+    "ms": "Pada tahap C1, jawapan oren ialah bahasa Inggeris yang betul tetapi terlalu terus terang untuk orang kanan. Sebelum menunjukkannya, minta kelas cadangkan versi yang mengekalkan maksud tetapi memberi sebab. Tanya juga adakah mereka terlalu yakin dalam taklimat sendiri."
+   },
+   "steps": [
+    {
+     "id": "unc-l08",
+     "kind": "choice",
+     "band": 3,
+     "context": "Keeping \"shows\" and \"suggests\" apart",
+     "prompt": "Which sentences keep what the data shows apart from what it suggests?",
+     "options": [
+      {
+       "text": "Twelve respondents mentioned transport. That suggests it may be a problem.",
+       "meaning": {
+        "en": "That suggests it may = a fact first, then a cautious reading of it.",
+        "ja": "That suggests it may ＝ まず事実、次にそれへの慎重な解釈。",
+        "ja_en": "That suggests it may = a fact first, then a cautious reading of it."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "What the survey shows is that twelve people mentioned transport; what it suggests is a possible barrier.",
+       "meaning": {
+        "en": "What it shows ... what it suggests = two separate claims, in two clauses.",
+        "ja": "What it shows ... what it suggests ＝ 2つの別の主張を、2つの節で言う。",
+        "ja_en": "What it shows ... what it suggests = two separate claims, in two clauses."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "The survey records twelve mentions of transport; whether that reflects a wider barrier it cannot tell us.",
+       "meaning": {
+        "en": "whether that reflects ... it cannot tell us = states the limit of the evidence directly.",
+        "ja": "whether that reflects ... it cannot tell us ＝ 証拠の限界を直接述べる。",
+        "ja_en": "whether that reflects ... it cannot tell us = states the limit of the evidence directly."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "The number of respondents who mentioned transport are twelve.",
+       "meaning": {
+        "en": "The number ... is = 'the number' is singular, so the verb is 'is', not 'are'.",
+        "ja": "The number ... is ＝ the number は単数なので、動詞は are ではなく is。",
+        "ja_en": "The number ... is = the number is singular, so the verb is is, not are."
+       },
+       "verdict": "wrong",
+       "error": "agreement",
+       "note": {
+        "en": "\"The number\" is singular, so the verb is \"is\": \"The number of respondents ... is twelve\". Not \"are\".",
+        "ja": "the number は単数なので動詞は is：The number of respondents ... is twelve。are は不可。",
+        "ja_en": "the number is singular, so the verb is is: The number of respondents ... is twelve. Not are.",
+        "ms": "\"The number\" ialah tunggal, jadi kata kerja ialah \"is\": \"The number of respondents ... is twelve\". Bukan \"are\"."
+       },
+       "fix": "The number of respondents who mentioned transport is twelve."
+      }
+     ]
+    },
+    {
+     "id": "unc-l09",
+     "kind": "pair",
+     "band": 3,
+     "context": "The chair asks whether the draft's wording is supported",
+     "options": [
+      {
+       "text": "I'd say the wording goes a little beyond what the evidence supports.",
+       "meaning": {
+        "en": "goes a little beyond = a mild way to say 'claims too much'; 'I'd say' softens it.",
+        "ja": "goes a little beyond ＝ 「言い過ぎ」をやわらかく言う。I'd say でさらにやわらげる。",
+        "ja_en": "goes a little beyond = a mild way to say it claims too much. I'd say softens it."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Your wording is wrong.",
+       "meaning": {
+        "en": "Your wording is wrong = a flat verdict on a senior person's text; correct English, but too blunt.",
+        "ja": "Your wording is wrong ＝ 上位者の文面への断定。正しい英語だが強すぎる。",
+        "ja_en": "Your wording is wrong = a flat verdict on a senior person's text. Correct English, but too blunt."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but it tells the chair the draft is wrong without a reason. Say what the evidence supports and where it stops.",
+        "ja": "文法は正しいですが、理由なく議長に草案が間違いだと告げています。証拠が支えること、支えきれない所を言いましょう。",
+        "ja_en": "The grammar is correct, but it tells the chair the draft is wrong with no reason. Say what the evidence supports and where it stops.",
+        "ms": "Tatabahasanya betul, tetapi ia memberitahu pengerusi bahawa draf salah tanpa sebab. Nyatakan apa yang disokong bukti dan di mana ia berhenti."
+       },
+       "fix": "I'd say the wording goes a little beyond what the evidence supports."
+      }
+     ]
+    },
+    {
+     "id": "unc-l10",
+     "kind": "spot",
+     "band": 4,
+     "context": "Hedging the main claim",
+     "options": [
+      {
+       "text": "The responses suggest us that transport is a barrier.",
+       "meaning": {
+        "en": "suggest that = 'suggest' takes the 'that' clause directly; with a person, 'suggest to us'.",
+        "ja": "suggest that ＝ suggest は that 節を直接とる。人には suggest to us。",
+        "ja_en": "suggest that = suggest takes the that clause directly. With a person, suggest to us."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "\"Suggest\" takes the clause directly: \"suggest that transport is a barrier\". With a person, add \"to\": \"suggest to us\".",
+        "ja": "suggest は節を直接とります：suggest that transport is a barrier。人を入れるなら to：suggest to us。",
+        "ja_en": "suggest takes the clause directly: suggest that transport is a barrier. With a person, add to: suggest to us.",
+        "ms": "\"Suggest\" terus diikuti klausa: \"suggest that transport is a barrier\". Dengan orang, tambah \"to\": \"suggest to us\"."
+       },
+       "fix": "The responses suggest that transport is a barrier."
+      },
+      {
+       "text": "The responses suggest that transport is a barrier for some staff.",
+       "meaning": {
+        "en": "suggest that ... for some staff = a cautious claim limited to part of the group.",
+        "ja": "suggest that ... for some staff ＝ グループの一部に限った慎重な主張。",
+        "ja_en": "suggest that ... for some staff = a cautious claim limited to part of the group."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "The responses would appear to suggest that transport is a barrier for some staff, though we cannot say how many.",
+       "meaning": {
+        "en": "would appear to suggest = a double hedge; 'though we cannot say how many' states the limit.",
+        "ja": "would appear to suggest ＝ 二重のヘッジ。though we cannot say how many で限界を示す。",
+        "ja_en": "would appear to suggest = a double hedge. though we cannot say how many states the limit."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "id": "unc-l11",
+     "kind": "choice",
+     "band": 4,
+     "context": "Stating a limitation in the evidence",
+     "prompt": "Which sentences state a limitation clearly?",
+     "options": [
+      {
+       "text": "We don't know how many people read the survey.",
+       "meaning": {
+        "en": "We don't know how many = a plain admission of a gap.",
+        "ja": "We don't know how many ＝ 欠けている情報を率直に認める。",
+        "ja_en": "We don't know how many = a plain admission of a gap."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Because we sent it only to current staff, those who have left aren't represented.",
+       "meaning": {
+        "en": "aren't represented = their views are not in the data; a precise way to name the gap.",
+        "ja": "aren't represented ＝ その人たちの意見はデータにない。欠落を正確に示す。",
+        "ja_en": "aren't represented = their views are not in the data. A precise way to name the gap."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Since the survey reached only current staff, it is silent on anyone who has already left.",
+       "meaning": {
+        "en": "is silent on = says nothing about; a formal way to mark what the data cannot address.",
+        "ja": "is silent on ＝ ～について何も言わない。データが扱えない点を示すフォーマルな言い方。",
+        "ja_en": "is silent on = says nothing about. A formal way to mark what the data can't address."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Is possible that those who left had different reasons.",
+       "meaning": {
+        "en": "It is possible that = English needs the subject 'it' before 'is'.",
+        "ja": "It is possible that ＝ 英語では is の前に主語 it が必要。",
+        "ja_en": "It is possible that = English needs the subject it before is."
+       },
+       "verdict": "wrong",
+       "error": "dropped_subject",
+       "note": {
+        "en": "English needs a subject: \"It is possible that those who left had different reasons.\"",
+        "ja": "英語には主語が必要です：It is possible that those who left had different reasons。",
+        "ja_en": "English needs a subject: It is possible that those who left had different reasons.",
+        "ms": "Bahasa Inggeris memerlukan subjek: \"It is possible that those who left had different reasons.\""
+       },
+       "fix": "It is possible that those who left had different reasons."
+      }
+     ]
+    },
+    {
+     "id": "unc-l12",
+     "kind": "pair",
+     "band": 4,
+     "context": "Challenging a strong claim in the draft",
+     "options": [
+      {
+       "text": "I'm not sure the data can carry that conclusion; could we narrow it?",
+       "meaning": {
+        "en": "carry that conclusion = be strong enough to support it; 'could we narrow it' offers a fix.",
+        "ja": "carry that conclusion ＝ その結論を支えるだけの強さがある。could we narrow it で修正案を出す。",
+        "ja_en": "carry that conclusion = be strong enough to support it. could we narrow it offers a fix."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "The data can't support that. Cut it.",
+       "meaning": {
+        "en": "Cut it = a bare order about a colleague's claim; correct English, but too blunt for senior colleagues.",
+        "ja": "Cut it ＝ 同僚の主張へのむき出しの命令。正しい英語だが上級者には強すぎる。",
+        "ja_en": "Cut it = a bare order about a colleague's claim. Correct English, but too blunt for senior colleagues."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but \"Cut it\" is an order and gives no way forward. Question it and offer to narrow the claim.",
+        "ja": "文法は正しいですが、Cut it は命令で、前向きな案がありません。疑問の形にして、主張を絞る提案をしましょう。",
+        "ja_en": "The grammar is correct, but Cut it is an order with no way forward. Question it and offer to narrow the claim.",
+        "ms": "Tatabahasanya betul, tetapi \"Cut it\" ialah arahan tanpa jalan ke hadapan. Persoalkan dan tawarkan untuk mengecilkan dakwaan."
+       },
+       "fix": "I'm not sure the data can carry that conclusion; could we narrow it?"
+      }
+     ]
+    },
+    {
+     "id": "unc-l13",
+     "kind": "slip",
+     "band": 4,
+     "context": "Aisyah states the limits of the sample",
+     "options": [
+      {
+       "text": "These replies come from people who chose to answer, so they may not be typical.",
+       "meaning": {
+        "en": "chose to answer = self-selected; such samples may not represent everyone.",
+        "ja": "chose to answer ＝ 自分で回答を選んだ。そうした標本は全体を代表しないかもしれない。",
+        "ja_en": "chose to answer = self-selected. Such samples may not represent everyone."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "We cannot rule out that former staff would have given different reasons.",
+       "meaning": {
+        "en": "rule out = exclude as a possibility; 'cannot rule out' keeps the doubt open.",
+        "ja": "rule out ＝ 可能性から除く。cannot rule out は疑いを残す。",
+        "ja_en": "rule out = exclude as a possibility. cannot rule out keeps the doubt open."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "The sample is small, so we can say nothing surely.",
+       "meaning": {
+        "en": "with certainty = 'surely' means 'I expect so'; for 'definitely', say 'with certainty'.",
+        "ja": "with certainty ＝ surely は「きっと～だろう」。「確実に」は with certainty。",
+        "ja_en": "with certainty = surely means I expect so. For definitely, say with certainty."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "\"Surely\" means \"I expect so\", not \"with certainty\". Say \"we can say nothing with certainty\".",
+        "ja": "surely は「きっと～だろう」で「確実に」ではありません。we can say nothing with certainty と言います。",
+        "ja_en": "surely means I expect so, not with certainty. Say we can say nothing with certainty.",
+        "ms": "\"Surely\" bermaksud \"saya jangka begitu\", bukan \"dengan pasti\". Sebut \"we can say nothing with certainty\"."
+       },
+       "fix": "The sample is small, so we can say nothing with certainty."
+      },
+      {
+       "text": "That is a limitation we should state openly.",
+       "meaning": {
+        "en": "state openly = say clearly in the report; a limitation is not hidden.",
+        "ja": "state openly ＝ 報告書にはっきり書く。限界を隠さない。",
+        "ja_en": "state openly = say clearly in the report. A limitation is not hidden."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Japanese 「確実には言えません」 is easily translated word for word as \"can't say surely\". In English \"surely\" signals expectation, not certainty; \"with certainty\" or \"for sure\" is needed.",
+      "ja": "「確実には言えません」の「確実に」を surely と訳しがちです。英語の surely は「きっと～だろう」という期待を表し、確実さではありません。with certainty や for sure を使います。",
+      "ja_en": "Translating 'I can't say for certain' with the 'certain' as surely is easy. English surely shows expectation, not certainty. Use with certainty or for sure.",
+      "ms": "\"確実には言えません\" mudah diterjemah perkataan demi perkataan sebagai \"can't say surely\". Dalam bahasa Inggeris \"surely\" menunjukkan jangkaan, bukan kepastian; guna \"with certainty\" atau \"for sure\"."
+     }
+    },
+    {
+     "id": "unc-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "Reporting Mr Lim's concern fairly",
+     "prompt": "Which sentences represent his view fairly?",
+     "options": [
+      {
+       "text": "Mr Lim says the early run is important to many staff.",
+       "meaning": {
+        "en": "says the early run is important = reports his view without adding to it.",
+        "ja": "says the early run is important ＝ 彼の意見をそのまま伝える。付け加えない。",
+        "ja_en": "says the early run is important = reports his view without adding to it."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Mr Lim is worried that a later last shuttle would shift the difficulty to the early shift.",
+       "meaning": {
+        "en": "is worried that = reports his concern; 'would shift' keeps it as his prediction.",
+        "ja": "is worried that ＝ 彼の懸念を伝える。would shift で彼の予測として示す。",
+        "ja_en": "is worried that = reports his concern. would shift keeps it as his prediction."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Mr Lim's concern is less about the proposal than about treating it as settled; he'd support a trial.",
+       "meaning": {
+        "en": "less about ... than about = names the real target of the worry, which is more accurate.",
+        "ja": "less about ... than about ＝ 懸念の本当の対象を示す。より正確。",
+        "ja_en": "less about ... than about = names the real target of the worry, which is more accurate."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Mr Lim is worried of losing the early run.",
+       "meaning": {
+        "en": "worried about = 'worried' takes 'about' before the thing; 'of' is not used.",
+        "ja": "worried about ＝ worried は対象の前に about。of は使わない。",
+        "ja_en": "worried about = worried takes about before the thing. of is not used."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "\"Worried\" takes \"about\": \"worried about losing the early run\". Not \"of\".",
+        "ja": "worried は about をとります：worried about losing the early run。of は不可。",
+        "ja_en": "worried takes about: worried about losing the early run. Not of.",
+        "ms": "\"Worried\" diikuti \"about\": \"worried about losing the early run\". Bukan \"of\"."
+       },
+       "fix": "Mr Lim is worried about losing the early run."
+      }
+     ]
+    },
+    {
+     "id": "unc-l15",
+     "kind": "pair",
+     "band": 3,
+     "context": "The chair asks whether a trial is justified",
+     "options": [
+      {
+       "text": "The evidence is thin, but I think it justifies a short, reversible trial.",
+       "meaning": {
+        "en": "thin but ... justifies = admits the weakness, then gives a limited recommendation.",
+        "ja": "thin but ... justifies ＝ 弱さを認めたうえで、限定的な提案をする。",
+        "ja_en": "thin but ... justifies = admits the weakness, then makes a limited recommendation."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "The evidence is thin. A trial isn't justified.",
+       "meaning": {
+        "en": "A trial isn't justified = a flat refusal to a chair; correct English, but too blunt and no way forward.",
+        "ja": "A trial isn't justified ＝ 議長へのきっぱりした拒否。正しいが強すぎ、代案もない。",
+        "ja_en": "A trial isn't justified = a flat refusal to a chair. Correct, but too blunt and no way forward."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but it closes the question for the chair. Admit the weakness, then recommend something small and reversible.",
+        "ja": "文法は正しいですが、議長に対して話を閉じています。弱さを認めたうえで、小さく元に戻せる案を提案しましょう。",
+        "ja_en": "The grammar is correct, but it closes the question for the chair. Admit the weakness, then recommend something small and reversible.",
+        "ms": "Tatabahasanya betul, tetapi ia menutup soalan untuk pengerusi. Akui kelemahan, kemudian cadangkan sesuatu yang kecil dan boleh dibatalkan."
+       },
+       "fix": "The evidence is thin, but I think it justifies a short, reversible trial."
+      }
+     ]
+    },
+    {
+     "id": "unc-l16",
+     "kind": "spot",
+     "band": 4,
+     "context": "Making a recommendation under uncertainty",
+     "options": [
+      {
+       "text": "I recommend that we will run a reversible trial first.",
+       "meaning": {
+        "en": "recommend that we run = after 'recommend that', use the base form, not 'will'.",
+        "ja": "recommend that we run ＝ recommend that のあとは原形。will は不可。",
+        "ja_en": "recommend that we run = after recommend that, use the base form, not will."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "After \"recommend that\", use the base form: \"recommend that we run\", not \"will run\".",
+        "ja": "recommend that のあとは原形：recommend that we run。will run は不可。",
+        "ja_en": "After recommend that, use the base form: recommend that we run, not will run.",
+        "ms": "Selepas \"recommend that\", gunakan bentuk dasar: \"recommend that we run\", bukan \"will run\"."
+       },
+       "fix": "I recommend that we run a reversible trial first."
+      },
+      {
+       "text": "I recommend that we run a reversible trial first.",
+       "meaning": {
+        "en": "recommend that we run = a direct proposal; 'reversible' lowers the risk.",
+        "ja": "recommend that we run ＝ 直接の提案。reversible でリスクを下げる。",
+        "ja_en": "recommend that we run = a direct proposal. reversible lowers the risk."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "I'd recommend a reversible trial first, with no permanent change until the committee has reviewed the results.",
+       "meaning": {
+        "en": "no permanent change until ... reviewed = sets a limit on what the trial can decide.",
+        "ja": "no permanent change until ... reviewed ＝ 試行で決められる範囲に歯止めをかける。",
+        "ja_en": "no permanent change until ... reviewed = sets a limit on what the trial can decide."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "id": "unc-l17",
+     "kind": "choice",
+     "band": 4,
+     "context": "Saying what would make you stop the trial",
+     "prompt": "Which sentences set a clear stopping rule?",
+     "options": [
+      {
+       "text": "We'd stop the trial if people couldn't get home.",
+       "meaning": {
+        "en": "We'd stop ... if = a condition for stopping; short and clear.",
+        "ja": "We'd stop ... if ＝ 中止の条件。短く明確。",
+        "ja_en": "We'd stop ... if = a condition for stopping. Short and clear."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "We'd stop if the new timetable repeatedly left out people who have no other way home.",
+       "meaning": {
+        "en": "repeatedly left out = it keeps happening; one case alone would not trigger it.",
+        "ja": "repeatedly left out ＝ 繰り返し起きる。1回だけでは中止にならない。",
+        "ja_en": "repeatedly left out = it keeps happening. One case alone wouldn't trigger it."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Where those affected have no alternative route home, repeated exclusion would be grounds to stop rather than extend.",
+       "meaning": {
+        "en": "grounds to stop rather than extend = a reason strong enough to end the trial.",
+        "ja": "grounds to stop rather than extend ＝ 試行を終わらせるのに十分な理由。",
+        "ja_en": "grounds to stop rather than extend = a reason strong enough to end the trial."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "We'd stop if the timetable repeatedly exclude people with no alternative.",
+       "meaning": {
+        "en": "the timetable excludes = 'the timetable' is singular, so the present verb takes -s.",
+        "ja": "the timetable excludes ＝ the timetable は単数なので、現在形の動詞に -s。",
+        "ja_en": "the timetable excludes = the timetable is singular, so the present verb takes -s."
+       },
+       "verdict": "wrong",
+       "error": "agreement",
+       "note": {
+        "en": "\"The timetable\" is singular, so the present verb needs -s: \"repeatedly excludes\".",
+        "ja": "the timetable は単数なので、現在形の動詞に -s が必要です：repeatedly excludes。",
+        "ja_en": "the timetable is singular, so the present verb needs -s: repeatedly excludes.",
+        "ms": "\"The timetable\" ialah tunggal, jadi kata kerja kala kini perlukan \"-s\": \"repeatedly excludes\"."
+       },
+       "fix": "We'd stop if the timetable repeatedly excludes people with no alternative."
+      }
+     ]
+    },
+    {
+     "id": "unc-l18",
+     "kind": "slip",
+     "band": 3,
+     "context": "Ravi describes the trial",
+     "options": [
+      {
+       "text": "We'd offer both timetables for two weeks and ask which one people could actually use.",
+       "meaning": {
+        "en": "could actually use = is realistically able to; 'actually' separates real from preferred.",
+        "ja": "could actually use ＝ 現実に使える。actually で希望と実際を分ける。",
+        "ja_en": "could actually use = realistically able to use. actually separates real from preferred."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Attendance alone won't tell us why did they choose it.",
+       "meaning": {
+        "en": "why they chose it = inside another sentence, the order is normal and the verb is past.",
+        "ja": "why they chose it ＝ 文の中では普通の語順で、動詞は過去形。",
+        "ja_en": "why they chose it = inside another sentence, the order is normal and the verb is past."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "Inside a longer sentence, use normal order: \"why they chose it\". No \"did\".",
+        "ja": "長い文の中では普通の語順：why they chose it。did は不要です。",
+        "ja_en": "Inside a longer sentence, use normal word order: why they chose it. No did.",
+        "ms": "Dalam ayat yang lebih panjang, gunakan susunan biasa: \"why they chose it\". Tiada \"did\"."
+       },
+       "fix": "Attendance alone won't tell us why they chose it."
+      },
+      {
+       "text": "A brief optional comment would help, provided we also invite people who have left.",
+       "meaning": {
+        "en": "provided we also invite = on the condition that former staff are included too.",
+        "ja": "provided we also invite ＝ 退職者も招くという条件で。",
+        "ja_en": "provided we also invite = on the condition that former staff are included too."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Who makes that call, and when?",
+       "meaning": {
+        "en": "makes that call = takes that decision; 'and when' asks for the moment.",
+        "ja": "makes that call ＝ その判断をする。and when で時期を聞く。",
+        "ja_en": "makes that call = takes that decision. and when asks for the moment."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "In Japanese, \"なぜ選んだか\" is a clause inside the sentence with no change of order. Learners carry over the question form from \"Why did they choose it?\" and say \"why did they choose it\" inside the sentence.",
+      "ja": "「なぜ選んだか」は文の中に入れても語順が変わりません。そのため、Why did they choose it? の疑問文の形をそのまま文の中に入れてしまいがちです。",
+      "ja_en": "In Japanese, 'why they chose it' doesn't change word order inside a sentence. So the question form Why did they choose it? gets carried straight into the sentence.",
+      "ms": "Dalam bahasa Jepun, \"mengapa mereka memilihnya\" tidak mengubah susunan di dalam ayat. Jadi bentuk soalan \"Why did they choose it?\" terbawa terus ke dalam ayat."
+     }
+    },
+    {
+     "id": "unc-l19",
+     "kind": "pair",
+     "band": 4,
+     "context": "The chair wants a headline saying most staff favour the new timetable",
+     "options": [
+      {
+       "text": "Could we say instead that staff have asked for more flexibility, and that we are testing an additional option?",
+       "meaning": {
+        "en": "say instead that = offers a more accurate line in place of the chair's; 'testing an option' is true.",
+        "ja": "say instead that ＝ 議長の案の代わりに、より正確な表現を出す。testing an option は事実。",
+        "ja_en": "say instead that = offers a more accurate line in place of the chair's. testing an option is true."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "The headline is wrong. Most staff have never said that.",
+       "meaning": {
+        "en": "The headline is wrong = a flat correction of the chair; correct, but too blunt.",
+        "ja": "The headline is wrong ＝ 議長へのきっぱりした訂正。正しいが議長には強すぎる。",
+        "ja_en": "The headline is wrong = a flat correction of the chair. Correct, but too blunt."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but it corrects the chair flatly. Offer a more accurate line the evidence can support.",
+        "ja": "文法は正しいですが、議長をきっぱり訂正しています。証拠が支えるより正確な言い方を提案しましょう。",
+        "ja_en": "The grammar is correct, but it corrects the chair flatly. Offer a more accurate line the evidence can support.",
+        "ms": "Tatabahasanya betul, tetapi ia membetulkan pengerusi secara langsung. Tawarkan ayat yang lebih tepat yang boleh disokong bukti."
+       },
+       "fix": "Could we say instead that staff have asked for more flexibility, and that we are testing an additional option?"
+      }
+     ]
+    },
+    {
+     "id": "unc-l20",
+     "kind": "choice",
+     "band": 4,
+     "context": "Wording the public line",
+     "prompt": "Which public lines stay within the evidence?",
+     "options": [
+      {
+       "text": "Some staff asked for a later shuttle; others asked us to keep the early run.",
+       "meaning": {
+        "en": "Some ... others = presents both views; neither is called the majority.",
+        "ja": "Some ... others ＝ 両方の意見を示す。どちらも多数派とは言わない。",
+        "ja_en": "Some ... others = presents both views. Neither is called the majority."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "We are testing an additional option in response to feedback, provided the early run stays available throughout.",
+       "meaning": {
+        "en": "in response to = as a reply to; 'provided' attaches the safeguard.",
+        "ja": "in response to ＝ ～を受けて。provided で保証の条件をつける。",
+        "ja_en": "in response to = as a reply to. provided attaches the safeguard."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "No decision has been made; the trial is subject to review.",
+       "meaning": {
+        "en": "subject to review = open to change after it is checked; a standard formal phrase.",
+        "ja": "subject to review ＝ 確認後に変更されうる。決まり文句のフォーマルな表現。",
+        "ja_en": "subject to review = open to change after being checked. A standard formal phrase."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "We are testing an additional option in response of feedback.",
+       "meaning": {
+        "en": "in response to = 'response' takes 'to' before what is answered.",
+        "ja": "in response to ＝ response は応じる対象の前に to。",
+        "ja_en": "in response to = response takes to before what is answered."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "\"Response\" takes \"to\": \"in response to feedback\". Not \"of\".",
+        "ja": "response は to をとります：in response to feedback。of は不可。",
+        "ja_en": "response takes to: in response to feedback. Not of.",
+        "ms": "\"Response\" diikuti \"to\": \"in response to feedback\". Bukan \"of\"."
+       },
+       "fix": "We are testing an additional option in response to feedback."
+      }
+     ]
+    },
+    {
+     "id": "unc-l21",
+     "kind": "spot",
+     "band": 3,
+     "context": "Wording the proposal",
+     "options": [
+      {
+       "text": "We propose a trial, subject of review.",
+       "meaning": {
+        "en": "subject to review = the fixed phrase takes 'to', meaning 'depending on a check'.",
+        "ja": "subject to review ＝ 決まった表現で to を使う。「確認次第で」の意味。",
+        "ja_en": "subject to review = the fixed phrase takes to, meaning depending on a check."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "The fixed phrase is \"subject to\": \"subject to review\", meaning it depends on a later check.",
+        "ja": "決まった表現は subject to：subject to review。あとの確認次第という意味です。",
+        "ja_en": "The fixed phrase is subject to: subject to review, meaning it depends on a later check.",
+        "ms": "Frasa tetap ialah \"subject to\": \"subject to review\", bermaksud bergantung pada semakan kemudian."
+       },
+       "fix": "We propose a trial, subject to review."
+      },
+      {
+       "text": "I'll phrase it as a proposal subject to review, with the minority concern recorded.",
+       "meaning": {
+        "en": "subject to review, with ... recorded = a firm proposal that stays open and notes the dissent.",
+        "ja": "subject to review, with ... recorded ＝ 確かな提案だが、見直しに開かれ、少数意見も記録する。",
+        "ja_en": "subject to review, with ... recorded = a firm proposal that stays open and notes the dissent."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "We propose a trial, subject to review.",
+       "meaning": {
+        "en": "subject to review = open to change after a check; a standard formal phrase.",
+        "ja": "subject to review ＝ 確認後に変更されうる。決まり文句のフォーマルな表現。",
+        "ja_en": "subject to review = open to change after a check. A standard formal phrase."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "unc-l22",
+     "kind": "pair",
+     "band": 3,
+     "context": "Describing how many mentioned the shuttle",
+     "options": [
+      {
+       "text": "A number of respondents mention the shuttle.",
+       "meaning": {
+        "en": "A number of ... mention = 'a number of' means several, so the verb is plural.",
+        "ja": "A number of ... mention ＝ a number of は「いくつかの」なので動詞は複数形。",
+        "ja_en": "A number of ... mention = a number of means several, so the verb is plural."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "A number of respondents mentions the shuttle.",
+       "meaning": {
+        "en": "A number of ... mention = 'a number of' works like 'several', so the verb is plural.",
+        "ja": "A number of ... mention ＝ a number of は several と同じ働きなので動詞は複数形。",
+        "ja_en": "A number of ... mention = a number of works like several, so the verb is plural."
+       },
+       "verdict": "wrong",
+       "error": "agreement",
+       "note": {
+        "en": "\"A number of\" means \"several\", so the verb is plural: \"mention\". Compare \"The number of ... is\".",
+        "ja": "a number of は「いくつかの」の意味なので動詞は複数形：mention。The number of ... is と区別しましょう。",
+        "ja_en": "a number of means several, so the verb is plural: mention. Contrast The number of ... is.",
+        "ms": "\"A number of\" bermaksud \"beberapa\", jadi kata kerja jamak: \"mention\". Bandingkan \"The number of ... is\"."
+       },
+       "fix": "A number of respondents mention the shuttle."
+      }
+     ]
+    },
+    {
+     "id": "unc-l23",
+     "kind": "slip",
+     "band": 4,
+     "context": "Writing the decision minute",
+     "options": [
+      {
+       "text": "The committee approved a two-week trial.",
+       "meaning": {
+        "en": "approved a two-week trial = the decision itself; 'two-week' is singular before a noun.",
+        "ja": "approved a two-week trial ＝ 決定そのもの。two-week は名詞の前では単数形。",
+        "ja_en": "approved a two-week trial = the decision itself. two-week is singular before a noun."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "A permanent change requires a further decision.",
+       "meaning": {
+        "en": "requires a further decision = approval of the trial does not cover a permanent change.",
+        "ja": "requires a further decision ＝ 試行の承認は恒久的変更を含まない。",
+        "ja_en": "requires a further decision = approving the trial doesn't cover a permanent change."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Members recognised the transport concern while recording the supervisor's reservation about early-shift staff.",
+       "meaning": {
+        "en": "while recording = at the same time noting; both views are kept in the minute.",
+        "ja": "while recording ＝ 同時に記録する。両方の意見が議事録に残る。",
+        "ja_en": "while recording = noting at the same time. Both views are kept in the minute."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "The committee will review experience of both groups.",
+       "meaning": {
+        "en": "the experience of both groups = a specific noun phrase needs 'the' before 'experience'.",
+        "ja": "the experience of both groups ＝ 特定の名詞句なので experience の前に the。",
+        "ja_en": "the experience of both groups = a specific noun phrase needs the before experience."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "A specific phrase with \"of\" needs \"the\": \"the experience of both groups\".",
+        "ja": "of で特定される名詞句には the が必要です：the experience of both groups。",
+        "ja_en": "A specific phrase with of needs the: the experience of both groups.",
+        "ms": "Frasa khusus dengan \"of\" memerlukan \"the\": \"the experience of both groups\"."
+       },
+       "fix": "The committee will review the experience of both groups."
+      }
+     ],
+     "l1": {
+      "en": "Japanese 「両方のグループの経験」 has no article, so \"experience of both groups\" feels complete. English needs \"the\" when \"of both groups\" says which experience.",
+      "ja": "日本語には冠詞がないので、experience of both groups で完結しているように感じます。英語では of both groups でどの経験か特定されるので the が必要です。",
+      "ja_en": "Japanese has no articles, so experience of both groups feels complete. In English, of both groups says which experience, so the is needed.",
+      "ms": "Bahasa Jepun tiada artikel, jadi \"experience of both groups\" terasa lengkap. Dalam bahasa Inggeris, \"of both groups\" menentukan pengalaman yang mana, jadi \"the\" diperlukan."
+     }
+    },
+    {
+     "id": "unc-l24",
+     "kind": "choice",
+     "band": 4,
+     "context": "Asking the chair to separate approval from endorsement",
+     "prompt": "Which requests to the chair work?",
+     "options": [
+      {
+       "text": "Could we ask the chair to distinguish approving the trial from endorsing its outcome?",
+       "meaning": {
+        "en": "distinguish ... from = keep two things apart; the chair is asked, not told.",
+        "ja": "distinguish ... from ＝ 2つを区別する。議長に頼んでいて、命じてはいない。",
+        "ja_en": "distinguish ... from = keep two things apart. The chair is asked, not told."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "I'd ask the chair to make clear that approving a trial is not the same as endorsing its outcome.",
+       "meaning": {
+        "en": "make clear that = state explicitly; the point is for everyone's understanding.",
+        "ja": "make clear that ＝ 明示する。全員の理解のため。",
+        "ja_en": "make clear that = state explicitly, for everyone's understanding."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Chair, don't confuse approving the trial with endorsing it.",
+       "meaning": {
+        "en": "don't confuse = a bare order that implies the chair is confused; correct English, but too blunt.",
+        "ja": "don't confuse ＝ 議長が混同していると決めつける命令。正しいが強すぎる。",
+        "ja_en": "don't confuse = a bare order implying the chair is confused. Correct English, but too blunt."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but it orders the chair and implies confusion. Ask: \"Could we ask the chair to distinguish...?\"",
+        "ja": "文法は正しいですが、議長に命令し、混乱していると示しています。Could we ask the chair to distinguish...? と頼みましょう。",
+        "ja_en": "The grammar is correct, but it orders the chair and implies confusion. Ask: Could we ask the chair to distinguish...?",
+        "ms": "Tatabahasanya betul, tetapi ia mengarah pengerusi dan membayangkan kekeliruan. Minta dengan: \"Could we ask the chair to distinguish...?\""
+       },
+       "fix": "Could we ask the chair to distinguish approving the trial from endorsing its outcome?"
+      }
+     ]
+    },
+    {
+     "id": "unc-l25",
+     "kind": "pair",
+     "band": 4,
+     "context": "Questioning a senior colleague's recommendation",
+     "options": [
+      {
+       "text": "I wonder whether the recommendation outruns the evidence; could we test it first?",
+       "meaning": {
+        "en": "outruns the evidence = goes further than the data supports; 'I wonder whether' softens it.",
+        "ja": "outruns the evidence ＝ データが支える範囲を超える。I wonder whether でやわらげる。",
+        "ja_en": "outruns the evidence = goes further than the data supports. I wonder whether softens it."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Your recommendation isn't supported by the data.",
+       "meaning": {
+        "en": "isn't supported by the data = a flat rejection of a senior colleague's view; correct English, but too blunt.",
+        "ja": "isn't supported by the data ＝ 上級者の意見のきっぱりした否定。正しいが強すぎる。",
+        "ja_en": "isn't supported by the data = a flat rejection of a senior colleague's view. Correct English, but too blunt."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but a flat rejection of a senior colleague's view. Raise it as a question and offer a next step.",
+        "ja": "文法は正しいですが、上級者の意見をきっぱり否定しています。疑問の形にして次の一歩を示しましょう。",
+        "ja_en": "The grammar is correct, but it flatly rejects a senior colleague's view. Raise it as a question and offer a next step.",
+        "ms": "Tatabahasanya betul, tetapi menolak pandangan rakan kanan secara langsung. Bangkitkan sebagai soalan dan tawarkan langkah seterusnya."
+       },
+       "fix": "I wonder whether the recommendation outruns the evidence; could we test it first?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now speak for longer: brief management on an uncertain finding, then negotiate a precise public wording. Use the questions as a guide.",
+    "ja": "今度は長めに話します。不確かな調査結果を管理職に報告し、そのあと公表用の正確な表現を交渉します。質問を手がかりにしましょう。",
+    "ja_en": "Now speak longer. Brief management on an uncertain finding, then negotiate a precise public wording. Use the questions as clues.",
+    "ms": "Sekarang bercakap lebih lama: beri taklimat kepada pengurusan tentang dapatan yang tidak pasti, kemudian runding perkataan awam yang tepat. Gunakan soalan sebagai panduan."
+   },
+   "teacher": {
+    "en": "Pairs: one wrote the report (Role A), one represents the shift supervisor (Role B). Swap roles for the second task. Listen for one sentence that keeps \"shows\" and \"suggests\" apart.",
+    "ja": "2人1組で、1人は報告書の執筆者（Role A）、もう1人はシフト監督者の立場（Role B）。2つ目の課題では役を交代します。「示す」と「示唆する」を分けた文を1つ見つけましょう。",
+    "ja_en": "Pairs. One wrote the report (Role A), the other represents the shift supervisor (Role B). For the second task, swap roles. Listen for one sentence that keeps showing and suggesting apart.",
+    "ms": "Berpasangan: seorang menulis laporan (Peranan A), seorang mewakili penyelia syif (Peranan B). Tukar peranan untuk tugasan kedua. Dengar satu ayat yang mengasingkan \"shows\" dan \"suggests\"."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "unc-f1",
+     "band": 4,
+     "task": {
+      "en": "You wrote the report. Twelve replies mention the shuttle, but there is no reliable response rate. Tell management what the data shows, what it only suggests, and what you recommend. Ask your colleague to challenge the recommendation.",
+      "ja": "あなたは報告書の執筆者です。12件の回答がシャトルバスに言及していますが、信頼できる回答率はありません。データが示すこと、示唆にとどまること、提案を管理職に伝え、同僚に提案への異論を求めましょう。",
+      "ja_en": "You wrote the report. Twelve replies mention the shuttle, but there is no reliable response rate. Tell management what the data shows, what it only suggests, and what you propose, and ask your colleague to challenge the proposal.",
+      "ms": "Anda menulis laporan. Dua belas jawapan menyebut bas ulang-alik, tetapi tiada kadar maklum balas yang boleh dipercayai. Beritahu pengurusan apa yang ditunjukkan data, apa yang hanya disarankan, dan apa cadangan anda, dan minta rakan anda mencabar cadangan itu."
+     },
+     "questions": [
+      "What does the survey show?",
+      "What does it only suggest, and what can't you say?",
+      "What do you recommend, given the uncertainty?"
+     ],
+     "phrases": [
+      "The data show...",
+      "This suggests, but doesn't prove...",
+      "What we can't say is...",
+      "On balance, I'd recommend...",
+      "subject to review"
+     ],
+     "models": {
+      "2": "Twelve respondents mentioned the shuttle. This suggests there may be a problem, but we don't know how many people answered. I recommend a short trial, subject to review.",
+      "3": "The data show that twelve respondents mentioned the last shuttle. That suggests a barrier for some staff, but it doesn't prove it, and we can't say how large it is. On balance, I'd recommend a two-week trial, subject to review.",
+      "4": "What the survey shows is that twelve respondents raised the last shuttle; what it suggests is a possible barrier for some staff. What we can't say is how widespread it is, since we don't know the response rate and former staff are absent. On balance, I'd recommend a reversible two-week trial, subject to review. Where would you challenge that?"
+     }
+    },
+    {
+     "id": "unc-f2",
+     "kind": "spot",
+     "band": 4,
+     "context": "Writing a one-sentence summary for management",
+     "options": [
+      {
+       "text": "The survey suggests that most of staff would welcome a later last shuttle.",
+       "meaning": {
+        "en": "most staff = 'most' alone means the majority; 'most of' needs 'the' after it.",
+        "ja": "most staff ＝ most だけで「大部分の」。most of のあとには the が必要。",
+        "ja_en": "most staff = most on its own means the majority. most of needs the after it."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "\"Most staff\" or \"most of the staff\", but not \"most of staff\". \"Most of\" needs \"the\".",
+        "ja": "most staff か most of the staff で、most of staff は不可。most of には the が必要です。",
+        "ja_en": "most staff or most of the staff, but not most of staff. most of needs the.",
+        "ms": "\"Most staff\" atau \"most of the staff\", bukan \"most of staff\". \"Most of\" memerlukan \"the\"."
+       },
+       "fix": "The survey suggests that most staff would welcome a later last shuttle."
+      },
+      {
+       "text": "The survey suggests that some staff would welcome a later last shuttle.",
+       "meaning": {
+        "en": "some staff = an unspecified part of the group; it avoids a claim about most.",
+        "ja": "some staff ＝ グループの一部。多数派だとは言わない。",
+        "ja_en": "some staff = an unspecified part of the group. It avoids a claim about most."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "The replies suggest that some staff would welcome a later last shuttle, though we cannot say how many.",
+       "meaning": {
+        "en": "though we cannot say how many = the limit stated right in the summary.",
+        "ja": "though we cannot say how many ＝ 要約の中に限界を明示する。",
+        "ja_en": "though we cannot say how many = the limit is stated right in the summary."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "unc-f3",
+     "band": 4,
+     "task": {
+      "en": "The chair wants a public headline saying most staff favour the new timetable. You represent the shift supervisor, who would back a reversible trial. Negotiate a precise alternative and say who decides after the trial.",
+      "ja": "議長が「大半の従業員が新しい時刻表を支持」という公表用の見出しを望んでいます。あなたは、元に戻せる試行なら支持するシフト監督者の立場です。正確な代案を交渉し、試行後に誰が決めるかを言いましょう。",
+      "ja_en": "The chair wants a public headline saying most staff favour the new timetable. You represent the shift supervisor, who would support a reversible trial. Negotiate a precise alternative and say who decides after the trial.",
+      "ms": "Pengerusi mahukan tajuk umum yang menyatakan kebanyakan kakitangan menyokong jadual baharu. Anda mewakili penyelia syif, yang akan menyokong percubaan yang boleh dibatalkan. Runding alternatif yang tepat dan nyatakan siapa memutuskan selepas percubaan."
+     },
+     "questions": [
+      "What is wrong with the headline?",
+      "What more precise wording could you offer?",
+      "Who decides after the trial, and on what?"
+     ],
+     "phrases": [
+      "That would go beyond the evidence...",
+      "What we can say is...",
+      "I'd be more comfortable with...",
+      "Who decides after the trial?",
+      "subject to"
+     ],
+     "models": {
+      "2": "That headline says too much. The survey doesn't show most staff agree. We can say some staff asked for a later shuttle. The committee decides after the trial.",
+      "3": "I'm afraid that would go beyond the evidence. What we can say is that some staff asked for a later shuttle and others asked us to keep the early run. I'd be more comfortable with \"we are testing an additional option\". The committee decides after the trial, using attendance and comments.",
+      "4": "I understand the wish for a clear message, but that headline would go beyond what the survey can support, and it would misrepresent those who want to keep the early run. What we can say is that staff have given mixed feedback and that we are testing an additional option, subject to review. I'd ask that the minute also records that approving the trial is not the same as endorsing its outcome, and that the committee decides afterwards on both attendance and comments."
+     }
+    },
+    {
+     "id": "unc-f4",
+     "kind": "spot",
+     "band": 3,
+     "context": "Writing the public summary of the decision",
+     "options": [
+      {
+       "text": "The committee approved a two-week trial, a permanent change need a further decision.",
+       "meaning": {
+        "en": "a permanent change needs = 'a permanent change' is singular, so the verb takes -s.",
+        "ja": "a permanent change needs ＝ a permanent change は単数なので動詞に -s。",
+        "ja_en": "a permanent change needs = a permanent change is singular, so the verb takes -s."
+       },
+       "verdict": "wrong",
+       "error": "agreement",
+       "note": {
+        "en": "\"A permanent change\" is singular, so the verb needs -s: \"needs a further decision\".",
+        "ja": "a permanent change は単数なので動詞に -s が必要です：needs a further decision。",
+        "ja_en": "a permanent change is singular, so the verb needs -s: needs a further decision.",
+        "ms": "\"A permanent change\" ialah tunggal, jadi kata kerja perlukan \"-s\": \"needs a further decision\"."
+       },
+       "fix": "The committee approved a two-week trial; a permanent change needs a further decision."
+      },
+      {
+       "text": "The committee approved a two-week trial. A permanent change requires a further decision.",
+       "meaning": {
+        "en": "approved ... requires = two short sentences keep the scope of approval clear.",
+        "ja": "approved ... requires ＝ 短い2文で承認の範囲を明確にする。",
+        "ja_en": "approved ... requires = two short sentences keep the scope of approval clear."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "The committee approved a two-week trial; any permanent change would require a further decision after review.",
+       "meaning": {
+        "en": "any permanent change would require = a conditional, formal statement of what is not yet approved.",
+        "ja": "any permanent change would require ＝ まだ承認されていないことを条件法で述べるフォーマルな文。",
+        "ja_en": "any permanent change would require = a formal, conditional statement of what is not yet approved."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "Look back at today's phrases, then do the five-item exit check.",
+    "ja": "今日の表現をふり返ってから、5問の確認テストをしましょう。",
+    "ja_en": "Look back at today's expressions, then do the five-question check test.",
+    "ms": "Lihat semula frasa hari ini, kemudian buat semakan keluar lima soalan."
+   },
+   "teacher": {
+    "en": "Go back to the two sentences from the warm-up, the one too sure and the one too straight. Ask the room to rewrite each with today's phrases.",
+    "ja": "ウォームアップで出た2つの文、言い切りすぎたものとストレートすぎたものに戻り、今日の表現で書き直してもらいましょう。",
+    "ja_en": "Go back to the two sentences from the warm-up, the one that is too sure and the one that is too straight, and have the class rewrite each with today's expressions.",
+    "ms": "Kembali kepada dua ayat daripada sesi memanaskan badan, yang terlalu yakin dan yang terlalu terus terang. Minta kelas menulis semula setiap satu dengan frasa hari ini."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "unc-m2",
+     "title": {
+      "en": "Today's five rules",
+      "ja": "今日の5つのルール",
+      "ja_en": "Today's five rules",
+      "ms": "Lima peraturan hari ini"
+     },
+     "points": [
+      {
+       "en": "Keep apart what the data shows and what it suggests: \"show\", \"suggest\", \"point to\", \"consistent with\".",
+       "ja": "データが示すことと示唆することを分ける：show、suggest、point to、consistent with。",
+       "ja_en": "Keep apart what the data shows and what it suggests: show, suggest, point to, consistent with.",
+       "ms": "Asingkan apa yang ditunjukkan dan disarankan data: \"show\", \"suggest\", \"point to\", \"consistent with\"."
+      },
+      {
+       "en": "Say what you can't say: \"we can't estimate its size\", \"we can't rule out\".",
+       "ja": "言えないことを言う：we can't estimate its size、we can't rule out。",
+       "ja_en": "Say what you cannot say: we can't estimate its size, we can't rule out.",
+       "ms": "Nyatakan apa yang tidak boleh dikatakan: \"we can't estimate its size\", \"we can't rule out\"."
+      },
+      {
+       "en": "Use \"Had we...\", \"unless\" and \"subject to\" accurately: \"Had we surveyed...\", \"subject to review\".",
+       "ja": "Had we...、unless、subject to を正確に：Had we surveyed...、subject to review。",
+       "ja_en": "Use Had we..., unless and subject to accurately: Had we surveyed..., subject to review.",
+       "ms": "Gunakan \"Had we...\", \"unless\" dan \"subject to\" dengan tepat: \"Had we surveyed...\", \"subject to review\"."
+      },
+      {
+       "en": "Disagree with the reason, not the person: question and offer, don't order or judge.",
+       "ja": "人ではなく理由に反対する：命令や断定ではなく、質問して代案を出す。",
+       "ja_en": "Disagree with the reasoning, not the person: ask a question and offer an alternative; don't order or judge.",
+       "ms": "Tidak bersetuju dengan sebab, bukan orang: bertanya dan menawarkan alternatif; jangan mengarah atau menilai."
+      },
+      {
+       "en": "\"Evidence\", \"feedback\" and \"information\" have no plural; \"insist\" is too strong for data.",
+       "ja": "evidence、feedback、information に複数形はなく、insist はデータには強すぎる。",
+       "ja_en": "evidence, feedback and information have no plural, and insist is too strong for data.",
+       "ms": "\"Evidence\", \"feedback\" dan \"information\" tiada jamak, dan \"insist\" terlalu kuat untuk data."
+      }
+     ]
+    },
+    {
+     "id": "unc-e1",
+     "kind": "pair",
+     "band": 3,
+     "context": "Saying the result is not yet settled",
+     "options": [
+      {
+       "text": "The result is not certain yet.",
+       "meaning": {
+        "en": "not certain = open to doubt; 'certain' describes a result, 'sure' describes a person.",
+        "ja": "not certain ＝ 疑いの余地がある。certain は結果に、sure は人に使う。",
+        "ja_en": "not certain = open to doubt. certain describes a result, sure describes a person."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "The result is not sure yet.",
+       "meaning": {
+        "en": "not certain = 'sure' describes a person's feeling; a result is 'certain' or 'clear'.",
+        "ja": "not certain ＝ sure は人の気持ちに使う。結果は certain か clear。",
+        "ja_en": "not certain = sure describes a person's feeling. A result is certain or clear."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "\"Sure\" describes a person: \"I'm not sure\". A result is \"not certain\" or \"not clear\". Japanese 確か covers both.",
+        "ja": "sure は人について使います：I'm not sure。結果は not certain か not clear。日本語の「確か」は両方に使えます。",
+        "ja_en": "sure describes a person: I'm not sure. A result is not certain or not clear. Japanese 確か covers both.",
+        "ms": "\"Sure\" menerangkan orang: \"I'm not sure\". Keputusan ialah \"not certain\" atau \"not clear\". \"確か\" dalam bahasa Jepun merangkumi kedua-duanya."
+       },
+       "fix": "The result is not certain yet."
+      }
+     ]
+    },
+    {
+     "id": "unc-e2",
+     "kind": "pair",
+     "band": 4,
+     "context": "Closing the briefing with a recommendation",
+     "options": [
+      {
+       "text": "I'd recommend a short, reversible trial, though I can't promise it will settle the question.",
+       "meaning": {
+        "en": "though I can't promise = admits the limit of what a trial can do, while still recommending.",
+        "ja": "though I can't promise ＝ 試行にできることの限界を認めつつ提案する。",
+        "ja_en": "though I can't promise = admits what a trial can't do, while still recommending."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "We have to run the trial. There's no other option.",
+       "meaning": {
+        "en": "We have to ... no other option = presents a choice as forced; correct English, but too blunt for management.",
+        "ja": "We have to ... no other option ＝ 選択肢を強制的に見せる。正しいが管理職には強すぎる。",
+        "ja_en": "We have to ... no other option = presents a choice as forced. Correct English, but too blunt for management."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but it presents a choice as forced and leaves the committee nothing to decide. Recommend, and state the limits.",
+        "ja": "文法は正しいですが、選択を強制的に見せ、委員会の決める余地を残しません。提案し、限界も述べましょう。",
+        "ja_en": "The grammar is correct, but it presents a choice as forced and leaves the committee nothing to decide. Recommend, and state the limits.",
+        "ms": "Tatabahasanya betul, tetapi ia menjadikan pilihan seperti terpaksa dan tidak meninggalkan apa-apa untuk jawatankuasa putuskan. Syorkan, dan nyatakan had."
+       },
+       "fix": "I'd recommend a short, reversible trial, though I can't promise it will settle the question."
+      }
+     ]
+    },
+    {
+     "id": "unc-e3",
+     "kind": "choice",
+     "band": 4,
+     "context": "Qualifying the finding",
+     "prompt": "Which sentences qualify the finding well?",
+     "options": [
+      {
+       "text": "The replies suggest a barrier for some staff.",
+       "meaning": {
+        "en": "suggest a barrier for some staff = a cautious claim limited to part of the group.",
+        "ja": "suggest a barrier for some staff ＝ グループの一部に限った慎重な主張。",
+        "ja_en": "suggest a barrier for some staff = a cautious claim limited to part of the group."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Had we contacted non-respondents, we might have heard different reasons.",
+       "meaning": {
+        "en": "Had we contacted = 'if we had contacted', inverted; 'might have heard' = possibly, but not known.",
+        "ja": "Had we contacted ＝ if we had contacted の倒置。might have heard ＝ かもしれないが不明。",
+        "ja_en": "Had we contacted = if we had contacted, inverted. might have heard = possibly, but not known."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "The responses are consistent with a transport barrier.",
+       "meaning": {
+        "en": "consistent with = fits the idea; it does not prove it.",
+        "ja": "consistent with ＝ その考えと合う。証明はしない。",
+        "ja_en": "consistent with = fits the idea; it doesn't prove it."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "If we contacted former staff last year, we might have heard different reasons.",
+       "meaning": {
+        "en": "If we had contacted = a past that did not happen needs 'had' + past participle in the 'if' clause.",
+        "ja": "If we had contacted ＝ 起きなかった過去の仮定では、if 節に had + 過去分詞。",
+        "ja_en": "If we had contacted = for an unreal past, the if clause takes had + past participle."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "For a past that did not happen, the \"if\" clause needs \"had\": \"If we had contacted former staff last year\".",
+        "ja": "起きなかった過去の仮定では if 節に had が必要です：If we had contacted former staff last year。",
+        "ja_en": "For an unreal past, the if clause needs had: If we had contacted former staff last year.",
+        "ms": "Untuk masa lalu yang tidak berlaku, klausa \"if\" perlukan \"had\": \"If we had contacted former staff last year\"."
+       },
+       "fix": "If we had contacted former staff last year, we might have heard different reasons."
+      }
+     ]
+    },
+    {
+     "id": "unc-e4",
+     "kind": "spot",
+     "band": 3,
+     "context": "Saying who reports after the trial",
+     "options": [
+      {
+       "text": "The supervisor should present both attendance and comments to the committee after trial.",
+       "meaning": {
+        "en": "after the trial = a specific, known event needs 'the'.",
+        "ja": "after the trial ＝ 特定の既知の出来事には the が必要。",
+        "ja_en": "after the trial = a specific, known event needs the."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "A specific, known event needs \"the\": \"after the trial\".",
+        "ja": "特定の既知の出来事には the が必要です：after the trial。",
+        "ja_en": "A specific, known event needs the: after the trial.",
+        "ms": "Peristiwa tertentu yang diketahui memerlukan \"the\": \"after the trial\"."
+       },
+       "fix": "The supervisor should present both attendance and comments to the committee after the trial."
+      },
+      {
+       "text": "The supervisor will tell the committee about attendance and comments after the trial.",
+       "meaning": {
+        "en": "will tell the committee about = reports to them; plain and clear.",
+        "ja": "will tell the committee about ＝ 委員会に報告する。単純で明確。",
+        "ja_en": "will tell the committee about = reports to them; plain and clear."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "The supervisor should present both attendance and comments to the committee after the trial.",
+       "meaning": {
+        "en": "should present both ... and ... = names the two kinds of evidence to be shown.",
+        "ja": "should present both ... and ... ＝ 示すべき2種類の証拠を挙げる。",
+        "ja_en": "should present both ... and ... = names the two kinds of evidence to be shown."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "unc-e5",
+     "kind": "slip",
+     "band": 4,
+     "context": "The closing lines of the minute",
+     "options": [
+      {
+       "text": "The trial is reversible, and nothing changes permanently until the committee has reviewed it.",
+       "meaning": {
+        "en": "until ... has reviewed = present perfect after 'until' for something finished by then.",
+        "ja": "until ... has reviewed ＝ その時までに終わっていることは until のあとで現在完了。",
+        "ja_en": "until ... has reviewed = the present perfect after until, for something finished by then."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "We will report both attendance and the feedbacks.",
+       "meaning": {
+        "en": "feedback = uncountable; no -s. Say 'the feedback' or 'the comments'.",
+        "ja": "feedback ＝ 不可算名詞。-s なし。the feedback または the comments。",
+        "ja_en": "feedback = uncountable; no -s. Say the feedback or the comments."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "Heard locally, standard is \"the feedback\" or \"the comments\". \"Feedback\" is uncountable, so no \"-s\".",
+        "ja": "現地でよく耳にしますが、標準は the feedback か the comments。feedback は不可算名詞で -s はつきません。",
+        "ja_en": "Often heard locally, but the standard is the feedback or the comments. feedback is uncountable, so no -s.",
+        "ms": "Biasa didengar di sini, piawai ialah \"the feedback\" atau \"the comments\". \"Feedback\" tidak boleh dikira, jadi tiada \"-s\"."
+       },
+       "fix": "We will report both attendance and the feedback.",
+       "review": "\"Feedbacks\" is common in Malaysian, Indian and other Asian English, so local colleagues may not hear an error; standard British English treats \"feedback\" as uncountable."
+      },
+      {
+       "text": "The supervisor's reservation is recorded in the minute.",
+       "meaning": {
+        "en": "reservation = a doubt or concern; recording it keeps the minority view visible.",
+        "ja": "reservation ＝ 疑問や懸念。記録に残すと少数意見が見える。",
+        "ja_en": "reservation = a doubt or concern. Recording it keeps the minority view visible."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Thank you all for your careful reading of the evidence.",
+       "meaning": {
+        "en": "careful reading of the evidence = thanks them for being cautious; a courteous close.",
+        "ja": "careful reading of the evidence ＝ 慎重に証拠を読んだことへの感謝。礼儀正しい締め。",
+        "ja_en": "careful reading of the evidence = thanks them for being cautious. A courteous close."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Japanese 「フィードバック」 is used as a plain noun and can be counted with 「いくつかの」, so \"feedbacks\" feels natural. English \"feedback\" is uncountable, like \"advice\".",
+      "ja": "日本語の「フィードバック」は「いくつかのフィードバック」とも言えるので、feedbacks と言いがちです。英語の feedback は advice と同じ不可算名詞です。",
+      "ja_en": "The Japanese feedback can be said as 'several feedbacks', so feedbacks comes naturally. English feedback is uncountable, like advice.",
+      "ms": "\"フィードバック\" dalam bahasa Jepun boleh disebut \"beberapa フィードバック\", jadi \"feedbacks\" mudah terkeluar. \"Feedback\" dalam bahasa Inggeris tidak boleh dikira, seperti \"advice\"."
+     }
+    }
+   ]
+  }
+ ]
+}

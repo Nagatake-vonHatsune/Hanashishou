@@ -290,8 +290,9 @@ phone or PC, or teacher-led in class view with the clicker. One JSON file per le
 (`tenses-lesson`, ...). `pack` names the pack it deepens; the pack's screen then offers "Start the lesson". The build
 runs `npm run check:lessons`'s rules and fails on any error; run that command on its own for the counts per lesson.
 A lesson with `"group": "business"` or `"group": "daily"` (and no `pack`) is listed on Focus home under a "Business"
-or "Daily life" heading, in that order, after the Focus lessons; `order` sets the order within the list. The four
-Business lessons (`biz-meetings`, `biz-calls`, `biz-numbers`, `biz-negotiating`; Sam's brief of 28 November 2026) are
+or "Daily life" heading, in that order, after the Focus lessons; `order` sets the order within the list. The seven
+Business lessons (`biz-meetings`, `biz-calls`, `biz-numbers`, `biz-negotiating`; Sam's brief of 28 November 2026, then
+`biz-team-presentation`, `biz-workshop-change`, `biz-uncertain-finding`, B1 to C1 scenarios ported from Cikgu Sensai) are
 set in a Japanese company's office in Malaysia. The four Daily life lessons (`daily-home`, `daily-services`,
 `daily-health`, `daily-social`; Sam's brief of 28 November 2026) follow a Japanese professional living in Klang Valley:
 the condo, services and complaints, health, and socialising with colleagues.

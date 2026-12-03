@@ -1,0 +1,1847 @@
+{
+ "id": "biz-workshop-change",
+ "group": "business",
+ "icon": "🛠️",
+ "order": 13,
+ "title": {
+  "en": "Moving a workshop: access, groups, conditions",
+  "ja": "研修の変更：アクセス・グループ分け・条件",
+  "ja_en": "Changing a training session: access, groups, conditions",
+  "ms": "Menukar bengkel: akses, kumpulan, syarat"
+ },
+ "summary": {
+  "en": "The lift breaks before a training session in KL. Compare options with conditions and concessions, split the group fairly, keep step-free access for everyone, and tell participants what is decided. Set in a Japanese company's office in Malaysia.",
+  "ja": "KLでの研修の前にエレベーターが故障します。条件と譲歩で案を比べ、グループを公平に分け、全員のためにステップフリーのアクセスを守り、決まったことを参加者に伝えます。舞台はマレーシアにある日系企業のオフィスです。",
+  "ja_en": "The lift breaks before a training session in KL. Compare options using conditions and concessions, split the group fairly, protect step-free access for everyone, and tell participants what has been decided. The setting is the office of a Japanese company in Malaysia.",
+  "ms": "Lif rosak sebelum sesi latihan di KL. Bandingkan pilihan dengan syarat dan konsesi, bahagikan kumpulan dengan adil, pastikan akses tanpa tangga untuk semua orang, dan maklumkan peserta apa yang telah diputuskan. Latarnya pejabat syarikat Jepun di Malaysia."
+ },
+ "goal": {
+  "en": "Move a workshop at short notice: compare options with \"provided that\", \"as long as\", \"unless\" and \"even if\", split the group fairly, and tell participants what is confirmed and what is still open.",
+  "ja": "急な研修変更に対応し、provided that、as long as、unless、even if で案を比べ、グループを公平に分け、決まったことと未定のことを参加者に伝えられる。",
+  "ja_en": "You can handle moving a workshop at short notice, compare options using provided that, as long as, unless and even if, split the group fairly, and tell participants what is decided and what is still open.",
+  "ms": "Mengendalikan pemindahan bengkel dengan notis singkat: bandingkan pilihan dengan \"provided that\", \"as long as\", \"unless\" dan \"even if\", bahagikan kumpulan dengan adil, dan maklumkan peserta apa yang disahkan dan apa yang masih terbuka."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Talk about workshops and training sessions you have organised or joined. Then two quick pairs and one update with a slip.",
+    "ja": "これまでに企画した、または参加した研修について話しましょう。そのあと短い2択2問と、ミスが1つある連絡です。",
+    "ja_en": "Let's talk about training sessions you have organised or attended. After that, two short two-choice questions and a notice with one mistake.",
+    "ms": "Bercakap tentang bengkel dan sesi latihan yang pernah anda anjurkan atau sertai. Kemudian dua pasangan pantas dan satu makluman yang ada kesilapan."
+   },
+   "teacher": {
+    "en": "Keep to venues and logistics. Do not ask anyone about their own access needs. Note one real \"room changed at the last minute\" story to come back to.",
+    "ja": "話題は会場と段取りに絞ります。参加者自身のアクセスの必要性は聞かないでください。「直前に会場が変わった」実例を1つメモして、あとで使います。",
+    "ja_en": "Keep to venues and arrangements. Do not ask anyone about their own access needs. Note down one real story of the venue changing at the last minute and use it later.",
+    "ms": "Fokus pada tempat dan logistik. Jangan tanya sesiapa tentang keperluan akses mereka sendiri. Catat satu cerita sebenar tentang bilik yang berubah pada saat akhir untuk digunakan semula."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "wks-w1",
+     "band": 2,
+     "task": {
+      "en": "Changing a room at the last minute. Answer the three questions with examples.",
+      "ja": "直前の会場変更。3つの質問に例を挙げて答えましょう。",
+      "ja_en": "Changing a room at the last minute. Let's answer the three questions with examples.",
+      "ms": "Menukar bilik pada saat akhir. Jawab tiga soalan dengan contoh."
+     },
+     "questions": [
+      "Have you ever had to change a room for a meeting or training at the last minute?",
+      "What did you do first?",
+      "How did you tell everyone?"
+     ],
+     "phrases": [
+      "At the last minute,...",
+      "First, I...",
+      "We told everyone by...",
+      "It was difficult because..."
+     ],
+     "models": {
+      "2": "Once the projector broke, so we moved to another room. First I asked the office. Then I sent an email to everyone.",
+      "3": "Last year the air conditioning broke on the morning of a training day, so we moved to a bigger room. First I called the building office, then I emailed everyone, and I put a sign on the old door.",
+      "4": "Last year the air conditioning failed on the morning of a training day, so we had to relocate at short notice. I checked with the building office first, then emailed everyone with the new room, and asked a colleague to wait by the old door in case anyone missed the message."
+     }
+    },
+    {
+     "id": "wks-l01",
+     "kind": "pair",
+     "band": 2,
+     "context": "Asking why the room has changed",
+     "options": [
+      {
+       "text": "Why are we changing rooms?",
+       "meaning": {
+        "en": "Why are we changing = a question needs 'are' before the subject 'we'.",
+        "ja": "Why are we changing ＝ 疑問文では主語 we の前に are が来る。",
+        "ja_en": "Why are we changing = in a question, are comes before the subject we."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Why we are changing rooms?",
+       "meaning": {
+        "en": "Why are we changing = in a 'why' question, the helper 'are' comes before 'we'.",
+        "ja": "Why are we changing ＝ why の疑問文では助動詞 are が we の前。",
+        "ja_en": "Why are we changing = in a why question, the helper are comes before we."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "In a question, the helper comes before the subject: \"Why are we changing rooms?\" Not \"Why we are\".",
+        "ja": "疑問文では助動詞が主語の前に来ます：Why are we changing rooms? Why we are は不可。",
+        "ja_en": "In a question, the auxiliary comes before the subject: Why are we changing rooms? Not Why we are.",
+        "ms": "Dalam soalan, kata bantu datang sebelum subjek: \"Why are we changing rooms?\" Bukan \"Why we are\"."
+       },
+       "fix": "Why are we changing rooms?"
+      }
+     ]
+    },
+    {
+     "id": "wks-l02",
+     "kind": "pair",
+     "band": 2,
+     "context": "Asking the venue about the entrance for two participants",
+     "options": [
+      {
+       "text": "Is there a ramp at the main entrance?",
+       "meaning": {
+        "en": "ramp = a built slope for wheelchairs and trolleys; the usual word.",
+        "ja": "ramp ＝ 車いすや台車のためにつくられた傾斜路。普通の言い方。",
+        "ja_en": "ramp = a built slope for wheelchairs and trolleys. The usual word."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Is there a slope at the main entrance?",
+       "meaning": {
+        "en": "ramp = 'slope' is any incline, like a hillside; a wheelchair スロープ is a 'ramp'.",
+        "ja": "ramp ＝ slope は坂や傾斜一般。車いす用のスロープは ramp。",
+        "ja_en": "ramp = slope is any incline, like a hill. A wheelchair suroopu is a ramp."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "\"Slope\" is any incline, like a hillside. For スロープ (a built way up for wheelchairs), say \"ramp\".",
+        "ja": "slope は坂や傾斜一般のことです。車いす用のスロープは ramp と言います。",
+        "ja_en": "slope means any incline, like a hill. For a wheelchair suroopu, say ramp.",
+        "ms": "\"Slope\" ialah sebarang cerun. Untuk スロープ (laluan landai untuk kerusi roda), sebut \"ramp\"."
+       },
+       "fix": "Is there a ramp at the main entrance?",
+       "review": "Replaces 'barrier-free access' (Claude, 3 Dec): 'barrier-free' is standard in Malaysian and international accessibility English, so it is not an error."
+      }
+     ]
+    },
+    {
+     "id": "wks-l03",
+     "kind": "slip",
+     "band": 2,
+     "context": "Aisyah explains why the room has to change",
+     "options": [
+      {
+       "text": "We've got eighteen people booked for the workshop.",
+       "meaning": {
+        "en": "We've got ... booked = we have that number of confirmed places; informal 'have got'.",
+        "ja": "We've got ... booked ＝ 確定している人数がいる。have got は少しくだけた言い方。",
+        "ja_en": "We've got ... booked = we have that many confirmed places. have got is a little informal."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "The lift is out of order.",
+       "meaning": {
+        "en": "out of order = broken and not working; used for lifts and machines.",
+        "ja": "out of order ＝ 壊れて動かない。エレベーターや機械に使う。",
+        "ja_en": "out of order = broken and not working. Used for lifts and machines."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Is not clear when it will be repaired.",
+       "meaning": {
+        "en": "It's not clear = English needs the subject 'it' before 'is'.",
+        "ja": "It's not clear ＝ 英語では is の前に主語 it が必要。",
+        "ja_en": "It's not clear = English needs the subject it before is."
+       },
+       "verdict": "wrong",
+       "error": "dropped_subject",
+       "note": {
+        "en": "English needs a subject: \"It's not clear when it will be repaired.\"",
+        "ja": "英語には主語が必要です：It's not clear when it will be repaired。",
+        "ja_en": "English needs a subject: It's not clear when it will be repaired.",
+        "ms": "Bahasa Inggeris memerlukan subjek: \"It's not clear when it will be repaired.\""
+       },
+       "fix": "It's not clear when it will be repaired."
+      },
+      {
+       "text": "The manager expects it back, but won't guarantee a time.",
+       "meaning": {
+        "en": "won't guarantee = refuses to promise; 'expects' is a hope, not a promise.",
+        "ja": "won't guarantee ＝ 約束はしない。expects は期待であって約束ではない。",
+        "ja_en": "won't guarantee = won't promise. expects is a hope, not a promise."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "\"いつ直るかはっきりしません\" has no subject in Japanese, so \"it\" gets left out. English needs it: \"It's not clear when...\"",
+      "ja": "「いつ直るかはっきりしません」には主語がありません。日本語では自然ですが、英語では It's not clear... のように主語 it が必要です。",
+      "ja_en": "'It's not clear when it will be repaired' has no subject in Japanese. That is natural there, but English needs the subject it: It's not clear...",
+      "ms": "\"いつ直るかはっきりしません\" tiada subjek dalam bahasa Jepun. Itu wajar di sana, tetapi bahasa Inggeris memerlukan subjek \"it\": \"It's not clear...\""
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Listen to an organiser and the venue coordinator when the lift breaks. Notice the highlighted phrases, then check what you noticed.",
+    "ja": "エレベーターが止まったときの、主催者と会場担当者の会話を聞きましょう。色のついた表現に注目してから、気づいたことを確認します。",
+    "ja_en": "Let's listen to the organiser and the venue coordinator when the lift breaks. Pay attention to the coloured expressions, then check what you noticed.",
+    "ms": "Dengar penganjur dan penyelaras tempat apabila lif rosak. Perhatikan frasa yang ditonjolkan, kemudian semak apa yang anda perasan."
+   },
+   "teacher": {
+    "en": "Play the conversation (P). Ask: what does Farid ask the trainer to do? What does Aisyah promise everyone? Why does she ask the same question of all participants?",
+    "ja": "会話を再生（P）して「Farid は研修講師に何を頼む？Aisyah は全員に何を約束する？なぜ参加者全員に同じ質問をする？」と聞きましょう。",
+    "ja_en": "Play the conversation (P) and ask 'What does Farid ask the trainer to do? What does Aisyah promise everyone? Why does she ask all participants the same question?'",
+    "ms": "Mainkan perbualan (P). Tanya: apakah yang Farid minta daripada jurulatih? Apa yang Aisyah janjikan kepada semua orang? Mengapa dia tanya soalan yang sama kepada semua peserta?"
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "wks-m1",
+     "title": {
+      "en": "The lift is out",
+      "ja": "エレベーターが止まった",
+      "ja_en": "The lift has stopped",
+      "ms": "Lif rosak"
+     },
+     "lines": [
+      {
+       "speaker": "Aisyah",
+       "text": "We've got eighteen people booked for the workshop. Why are we changing rooms?"
+      },
+      {
+       "speaker": "Farid",
+       "text": "The lift is out. Two participants asked for step-free access."
+      },
+      {
+       "speaker": "Aisyah",
+       "text": "**How certain are we that** it will be fixed by Friday?"
+      },
+      {
+       "speaker": "Farid",
+       "text": "The manager expects it back, but **won't guarantee** a time."
+      },
+      {
+       "speaker": "Aisyah",
+       "text": "So we can't promise step-free access if we keep the room. Could we move the session online?"
+      },
+      {
+       "speaker": "Farid",
+       "text": "Possibly, **provided that** everyone can practise with the kits."
+      },
+      {
+       "speaker": "Aisyah",
+       "text": "Four people share each kit. Online practice would be difficult."
+      },
+      {
+       "speaker": "Farid",
+       "text": "What about the ground-floor room across the road?"
+      },
+      {
+       "speaker": "Aisyah",
+       "text": "It seats ten. We'd have to run two groups."
+      },
+      {
+       "speaker": "Farid",
+       "text": "That costs another hour. Can the trainer stay?"
+      },
+      {
+       "speaker": "Aisyah",
+       "text": "Yes, **as long as** we finish before four."
+      },
+      {
+       "speaker": "Farid",
+       "text": "I'll ask everyone the same question about availability, so nobody has to explain why."
+      },
+      {
+       "speaker": "Aisyah",
+       "text": "**Even if** the lift reopens, we should keep the ground-floor room. People may already be on their way."
+      }
+     ],
+     "points": [
+      {
+       "en": "Say how sure you are: \"How certain are we that...?\", \"The manager won't guarantee a time.\"",
+       "ja": "どのくらい確かかを言う：How certain are we that...?、The manager won't guarantee a time.",
+       "ja_en": "Say how sure you are: How certain are we that...?, The manager won't guarantee a time.",
+       "ms": "Nyatakan tahap kepastian: \"How certain are we that...?\", \"The manager won't guarantee a time.\""
+      },
+      {
+       "en": "\"Provided that\" and \"as long as\" give a condition. Use the present, not \"will\": \"provided that everyone can practise\".",
+       "ja": "provided that と as long as は条件。will ではなく現在形：provided that everyone can practise。",
+       "ja_en": "provided that and as long as give a condition. Use the present, not will: provided that everyone can practise.",
+       "ms": "\"Provided that\" dan \"as long as\" memberi syarat. Gunakan kala kini, bukan \"will\": \"provided that everyone can practise\"."
+      },
+      {
+       "en": "\"Unless\" means \"if not\". Don't add another \"not\": \"unless they prefer a refund\".",
+       "ja": "unless は「もし～でなければ」。not を重ねない：unless they prefer a refund。",
+       "ja_en": "unless means if not. Don't add another not: unless they prefer a refund.",
+       "ms": "\"Unless\" bermaksud \"jika tidak\". Jangan tambah \"not\": \"unless they prefer a refund\"."
+      },
+      {
+       "en": "\"Even if\" says the plan stays whatever happens: \"Even if the lift reopens, we should keep the ground-floor room.\"",
+       "ja": "even if は何が起きても計画は変わらないという意味：Even if the lift reopens, we should keep the ground-floor room.",
+       "ja_en": "even if means the plan stays whatever happens: Even if the lift reopens, we should keep the ground-floor room.",
+       "ms": "\"Even if\" bermaksud pelan kekal walau apa berlaku: \"Even if the lift reopens, we should keep the ground-floor room.\""
+      },
+      {
+       "en": "Ask everyone the same question, so nobody has to explain a need. For スロープ, say \"ramp\", not \"slope\".",
+       "ja": "全員に同じ質問をして、誰も理由を説明しなくて済むようにする。スロープは slope ではなく ramp。",
+       "ja_en": "Ask everyone the same question so nobody has to explain a need. For suroopu, say ramp, not slope.",
+       "ms": "Tanya semua orang soalan yang sama supaya tiada sesiapa perlu menerangkan keperluan. Untuk スロープ, sebut \"ramp\", bukan \"slope\"."
+      }
+     ]
+    },
+    {
+     "id": "wks-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "Farid asks whether the workshop can go online",
+     "prompt": "Which replies state a condition?",
+     "options": [
+      {
+       "text": "Yes, as long as we finish before four.",
+       "meaning": {
+        "en": "as long as = only on this condition; the verb stays in the present.",
+        "ja": "as long as ＝ この条件のもとでのみ。動詞は現在形のまま。",
+        "ja_en": "as long as = only on this condition. The verb stays in the present."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Possibly, provided that everyone can practise with the kits.",
+       "meaning": {
+        "en": "provided that = on the condition that; a little more formal than 'if'.",
+        "ja": "provided that ＝ ～という条件で。if より少しフォーマル。",
+        "ja_en": "provided that = on the condition that. A little more formal than if."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "That could work, so long as we have a plan for anyone who can't connect.",
+       "meaning": {
+        "en": "so long as = as long as; 'a plan for anyone who' covers the exception.",
+        "ja": "so long as ＝ as long as と同じ。a plan for anyone who で例外にも備える。",
+        "ja_en": "so long as = the same as as long as. a plan for anyone who covers the exception."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Possibly, provided that everyone will be able to practise with the kits.",
+       "meaning": {
+        "en": "provided that everyone can = after 'provided that', use the present for the future.",
+        "ja": "provided that everyone can ＝ provided that のあとは未来でも現在形。",
+        "ja_en": "provided that everyone can = after provided that, the present is used for the future."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "After \"provided that\", use the present for the future: \"provided that everyone can practise\".",
+        "ja": "provided that のあとは未来でも現在形：provided that everyone can practise。",
+        "ja_en": "After provided that, use the present tense for the future: provided that everyone can practise.",
+        "ms": "Selepas \"provided that\", gunakan kala kini untuk masa depan: \"provided that everyone can practise\"."
+       },
+       "fix": "Possibly, provided that everyone can practise with the kits."
+      }
+     ]
+    },
+    {
+     "id": "wks-l05",
+     "kind": "pair",
+     "band": 2,
+     "context": "Telling someone who can't attend either session",
+     "options": [
+      {
+       "text": "Offer a kit session next week, unless they prefer a refund.",
+       "meaning": {
+        "en": "unless they prefer = if they do not prefer; 'unless' already carries the 'not'.",
+        "ja": "unless they prefer ＝ 好まなければ。unless にすでに not の意味がある。",
+        "ja_en": "unless they prefer = if they do not prefer. unless already carries the not."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Offer a kit session next week, unless they will prefer a refund.",
+       "meaning": {
+        "en": "unless they prefer = after 'unless', the present simple is used for the future.",
+        "ja": "unless they prefer ＝ unless のあとは未来でも現在形。",
+        "ja_en": "unless they prefer = after unless, the present simple is used for the future."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "After \"unless\", use the present for the future: \"unless they prefer\", not \"will prefer\".",
+        "ja": "unless のあとは未来でも現在形：unless they prefer。will prefer は不可。",
+        "ja_en": "After unless, use the present for the future: unless they prefer, not will prefer.",
+        "ms": "Selepas \"unless\", gunakan kala kini untuk masa depan: \"unless they prefer\", bukan \"will prefer\"."
+       },
+       "fix": "Offer a kit session next week, unless they prefer a refund."
+      }
+     ]
+    },
+    {
+     "id": "wks-l06",
+     "kind": "spot",
+     "band": 2,
+     "context": "Warning that two groups need more kit",
+     "options": [
+      {
+       "text": "We'd need more equipments for two groups.",
+       "meaning": {
+        "en": "equipment = uncountable; no -s. Say 'more equipment' or 'more kits'.",
+        "ja": "equipment ＝ 不可算名詞。-s なし。more equipment または more kits。",
+        "ja_en": "equipment = uncountable; no -s. Say more equipment or more kits."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "Heard locally, standard is \"equipment\". It is uncountable, so no \"-s\": \"more equipment\".",
+        "ja": "現地でよく耳にしますが、標準は equipment。不可算名詞なので -s はつけません：more equipment。",
+        "ja_en": "Often heard locally, but the standard is equipment. It is uncountable, so no -s: more equipment.",
+        "ms": "Biasa didengar di sini, piawai ialah \"equipment\". Ia tidak boleh dikira, jadi tiada \"-s\": \"more equipment\"."
+       },
+       "fix": "We'd need more equipment for two groups.",
+       "review": "\"Equipments\" is heard in Malaysian and other Asian business English, though standard British English treats \"equipment\" as uncountable."
+      },
+      {
+       "text": "We'd have to run two groups.",
+       "meaning": {
+        "en": "run two groups = hold two separate sessions; 'We'd have to' says it is necessary.",
+        "ja": "run two groups ＝ 2つの別々のセッションを行う。We'd have to は必要という意味。",
+        "ja_en": "run two groups = hold two separate sessions. We'd have to says it is necessary."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "We'd need more equipment, because we'd be running two groups.",
+       "meaning": {
+        "en": "because we'd be running = gives the reason; 'equipment' is uncountable.",
+        "ja": "because we'd be running ＝ 理由を示す。equipment は不可算名詞。",
+        "ja_en": "because we'd be running = gives the reason. equipment is uncountable."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "wks-l07",
+     "kind": "slip",
+     "band": 3,
+     "context": "Aisyah closes the call with Farid",
+     "options": [
+      {
+       "text": "I'll do it once people reply.",
+       "meaning": {
+        "en": "once people reply = as soon as they answer; present simple after 'once'.",
+        "ja": "once people reply ＝ 返事が来たらすぐ。once のあとは現在形。",
+        "ja_en": "once people reply = as soon as they answer. Present simple after once."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Could you hold both slots?",
+       "meaning": {
+        "en": "hold both slots = keep both times free for us; a polite request.",
+        "ja": "hold both slots ＝ 両方の時間枠を押さえておく。ていねいな依頼。",
+        "ja_en": "hold both slots = keep both times free for us. A polite request."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Please inform to everyone by noon.",
+       "meaning": {
+        "en": "inform everyone = 'inform' takes the person directly; 'inform of' the news.",
+        "ja": "inform everyone ＝ inform は人を直接目的語にとる。知らせる内容には of。",
+        "ja_en": "inform everyone = inform takes the person directly. For the news, use of."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "\"Inform\" takes the person directly: \"inform everyone\", not \"inform to everyone\".",
+        "ja": "inform は人を直接目的語にとります：inform everyone。inform to everyone は不可。",
+        "ja_en": "inform takes the person directly: inform everyone, not inform to everyone.",
+        "ms": "\"Inform\" terus diikuti orang: \"inform everyone\", bukan \"inform to everyone\"."
+       },
+       "fix": "Please inform everyone by noon."
+      },
+      {
+       "text": "Even if the lift reopens, we'll keep the ground floor.",
+       "meaning": {
+        "en": "Even if = whatever happens; the plan does not change.",
+        "ja": "Even if ＝ 何があっても。計画は変わらない。",
+        "ja_en": "Even if = whatever happens. The plan doesn't change."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Japanese links the person with に (\"皆さんに知らせる\"), so \"inform to everyone\" feels natural. In English, \"inform\" takes the person directly: \"inform everyone\".",
+      "ja": "日本語の「皆さんに知らせてください」は「に」で人をつなぐので、inform to everyone と言いがちです。英語では inform は人を直接目的語にとります。",
+      "ja_en": "The Japanese 'please let everyone know' links the person with に, so inform to everyone comes naturally. In English, inform takes the person directly as its object.",
+      "ms": "\"皆さんに知らせてください\" menyambung orang dengan \"に\", jadi \"inform to everyone\" mudah terkeluar. Dalam bahasa Inggeris, \"inform\" terus diikuti orang sebagai objek."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Eighteen short items: how sure you are, conditions and concessions, splitting groups, access wording, and telling participants. Read every explanation, even when you are right.",
+    "ja": "短い問題が18問：確かさの伝え方、条件と譲歩、グループ分け、アクセスに関する言葉づかい、参加者への連絡。正解のときも、説明は全部読みましょう。",
+    "ja_en": "18 short questions: how to say how sure you are, conditions and concessions, splitting groups, wording about access, and notifying participants. Even when you're right, read all the explanations.",
+    "ms": "Lapan belas soalan ringkas: tahap kepastian, syarat dan konsesi, membahagi kumpulan, perkataan tentang akses, dan memaklumkan peserta. Baca setiap penerangan, walaupun anda betul."
+   },
+   "teacher": {
+    "en": "Keep access items about the venue and about everyone. Never ask learners to guess who needs access or why. After each \"too blunt\" answer, ask for a softer version before you reveal the fix.",
+    "ja": "アクセスに関する問題は、会場と全員のこととして扱います。誰がなぜ必要か学習者に推測させないでください。「ストレートすぎる」答えのあとは、修正を見せる前にやわらかい言い方を考えてもらいましょう。",
+    "ja_en": "Treat the access questions as being about the venue and about everyone. Don't have learners guess who needs access or why. After each 'too straight' answer, before showing the correction, have the class think of a softer way to say it.",
+    "ms": "Anggap soalan akses sebagai tentang tempat dan tentang semua orang. Jangan minta pelajar meneka siapa yang memerlukan akses atau mengapa. Selepas setiap jawapan \"terlalu terus terang\", minta versi yang lebih lembut sebelum menunjukkan pembetulan."
+   },
+   "steps": [
+    {
+     "id": "wks-l08",
+     "kind": "choice",
+     "band": 2,
+     "context": "Asking when the lift will be fixed",
+     "prompt": "Which questions ask about certainty?",
+     "options": [
+      {
+       "text": "Will it be fixed by Friday?",
+       "meaning": {
+        "en": "Will it be fixed = a plain yes/no question about the future.",
+        "ja": "Will it be fixed ＝ 未来についての単純なはい・いいえの質問。",
+        "ja_en": "Will it be fixed = a plain yes/no question about the future."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "How certain are we that it will be fixed by Friday?",
+       "meaning": {
+        "en": "How certain are we that = asking how sure anyone is, not just yes or no.",
+        "ja": "How certain are we that ＝ はい・いいえではなく、どのくらい確かかを聞く。",
+        "ja_en": "How certain are we that = asking how sure anyone is, not just yes or no."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Can anyone give us a firm date, or is it still just an estimate?",
+       "meaning": {
+        "en": "firm date = a date that is fixed; an estimate is a rough guess.",
+        "ja": "firm date ＝ 確定した日付。estimate は大まかな見込み。",
+        "ja_en": "firm date = a fixed date. an estimate is a rough guess."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Do you know when will the lift be fixed?",
+       "meaning": {
+        "en": "when the lift will be fixed = inside another question, the order is normal: subject, then verb.",
+        "ja": "when the lift will be fixed ＝ 文の中の疑問は普通の語順（主語、動詞）。",
+        "ja_en": "when the lift will be fixed = inside another question, the order is normal: subject, then verb."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "Inside another question, use normal order: \"Do you know when the lift will be fixed?\"",
+        "ja": "別の文の中に入る疑問は普通の語順です：Do you know when the lift will be fixed?",
+        "ja_en": "A question inside another sentence uses normal word order: Do you know when the lift will be fixed?",
+        "ms": "Soalan di dalam ayat lain menggunakan susunan biasa: \"Do you know when the lift will be fixed?\""
+       },
+       "fix": "Do you know when the lift will be fixed?"
+      }
+     ]
+    },
+    {
+     "id": "wks-l09",
+     "kind": "pair",
+     "band": 3,
+     "context": "Saying that neither of the two rooms has step-free access",
+     "options": [
+      {
+       "text": "Neither of the rooms is step-free.",
+       "meaning": {
+        "en": "Neither of the rooms is = 'neither' is singular, so the verb is 'is'.",
+        "ja": "Neither of the rooms is ＝ neither は単数扱いなので動詞は is。",
+        "ja_en": "Neither of the rooms is = neither is singular, so the verb is is."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Neither of the rooms are step-free.",
+       "meaning": {
+        "en": "Neither ... is = 'neither' is singular, even though 'rooms' is plural.",
+        "ja": "Neither ... is ＝ rooms が複数でも neither は単数。",
+        "ja_en": "Neither ... is = neither is singular, even though rooms is plural."
+       },
+       "verdict": "wrong",
+       "error": "agreement",
+       "note": {
+        "en": "In careful English \"neither\" takes a singular verb: \"Neither of the rooms is step-free\". \"Are\" is common in speech.",
+        "ja": "丁寧な英語では neither は単数扱い：Neither of the rooms is step-free。話し言葉では are もよく聞きます。",
+        "ja_en": "In careful English, neither takes a singular verb: Neither of the rooms is step-free. are is common in speech.",
+        "ms": "Dalam bahasa Inggeris yang cermat, \"neither\" mengambil kata kerja tunggal: \"Neither of the rooms is step-free\". \"Are\" biasa dalam pertuturan."
+       },
+       "fix": "Neither of the rooms is step-free.",
+       "review": "\"Neither of the rooms are\" is common in speech and accepted by some usage guides; many British style guides still prefer the singular \"is\"."
+      }
+     ]
+    },
+    {
+     "id": "wks-l10",
+     "kind": "spot",
+     "band": 3,
+     "context": "Saying when you can split the group",
+     "options": [
+      {
+       "text": "We can split the group provided that the trainer will stay.",
+       "meaning": {
+        "en": "provided that the trainer stays = after 'provided that', the present is used for the future.",
+        "ja": "provided that the trainer stays ＝ provided that のあとは未来でも現在形。",
+        "ja_en": "provided that the trainer stays = after provided that, the present is used for the future."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "After \"provided that\", use the present: \"provided that the trainer stays\", not \"will stay\".",
+        "ja": "provided that のあとは現在形：provided that the trainer stays。will stay は不可。",
+        "ja_en": "After provided that, use the present: provided that the trainer stays, not will stay.",
+        "ms": "Selepas \"provided that\", gunakan kala kini: \"provided that the trainer stays\", bukan \"will stay\"."
+       },
+       "fix": "We can split the group provided that the trainer stays."
+      },
+      {
+       "text": "We can split the group provided that the trainer stays.",
+       "meaning": {
+        "en": "provided that the trainer stays = on the condition the trainer stays; present simple.",
+        "ja": "provided that the trainer stays ＝ 講師が残るという条件で。現在形。",
+        "ja_en": "provided that the trainer stays = on the condition that the trainer stays. Present simple."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "We can split the group if the trainer stays.",
+       "meaning": {
+        "en": "if = the plain, everyday way to give a condition.",
+        "ja": "if ＝ 条件を示す、普通の日常的な言い方。",
+        "ja_en": "if = the plain, everyday way to give a condition."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ]
+    },
+    {
+     "id": "wks-l11",
+     "kind": "choice",
+     "band": 2,
+     "context": "Saying when the move downstairs can happen",
+     "prompt": "Which sentences work?",
+     "options": [
+      {
+       "text": "We can move downstairs if the room is free.",
+       "meaning": {
+        "en": "if the room is free = a plain condition; present simple.",
+        "ja": "if the room is free ＝ 単純な条件。現在形。",
+        "ja_en": "if the room is free = a plain condition. Present simple."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "We can move downstairs provided that the room is free.",
+       "meaning": {
+        "en": "provided that = on the condition that; the formal version of 'if'.",
+        "ja": "provided that ＝ ～という条件で。if のフォーマルな形。",
+        "ja_en": "provided that = on the condition that. The formal version of if."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "We can move downstairs, but only if the room has step-free access and space for the kits.",
+       "meaning": {
+        "en": "only if = and not otherwise; it makes the condition strict.",
+        "ja": "only if ＝ それ以外は不可。条件を厳しくする。",
+        "ja_en": "only if = and not otherwise. It makes the condition strict."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "We can move downstairs as long as the room has a step-free access.",
+       "meaning": {
+        "en": "step-free access = uncountable, so no 'a'; say 'has step-free access'.",
+        "ja": "step-free access ＝ 不可算名詞なので a はつけない。has step-free access。",
+        "ja_en": "step-free access = uncountable, so no a. Say has step-free access."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "\"Access\" is uncountable here, so no \"a\": \"has step-free access\".",
+        "ja": "ここでの access は不可算名詞なので a は不要です：has step-free access。",
+        "ja_en": "access is uncountable here, so no a: has step-free access.",
+        "ms": "\"Access\" tidak boleh dikira di sini, jadi tiada \"a\": \"has step-free access\"."
+       },
+       "fix": "We can move downstairs as long as the room has step-free access."
+      }
+     ]
+    },
+    {
+     "id": "wks-l12",
+     "kind": "pair",
+     "band": 3,
+     "context": "A concession about the lift",
+     "options": [
+      {
+       "text": "Even if the lift opens, some participants may already be travelling.",
+       "meaning": {
+        "en": "Even if = whatever happens with the lift; some people may already be on the way.",
+        "ja": "Even if ＝ エレベーターがどうなっても。すでに移動中の人がいるかもしれない。",
+        "ja_en": "Even if = whatever happens with the lift. Some people may already be on the way."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Even if the lift open, some participants may already be travelling.",
+       "meaning": {
+        "en": "the lift opens = 'the lift' is singular, so the present verb ends in -s.",
+        "ja": "the lift opens ＝ the lift は単数なので、現在形の動詞に -s。",
+        "ja_en": "the lift opens = the lift is singular, so the present verb takes -s."
+       },
+       "verdict": "wrong",
+       "error": "agreement",
+       "note": {
+        "en": "\"The lift\" is singular, so the present verb needs -s: \"the lift opens\".",
+        "ja": "the lift は単数なので、現在形の動詞に -s が必要です：the lift opens。",
+        "ja_en": "the lift is singular, so the present verb needs -s: the lift opens.",
+        "ms": "\"The lift\" ialah tunggal, jadi kata kerja kala kini perlukan \"-s\": \"the lift opens\"."
+       },
+       "fix": "Even if the lift opens, some participants may already be travelling."
+      }
+     ]
+    },
+    {
+     "id": "wks-l13",
+     "kind": "slip",
+     "band": 3,
+     "context": "Aisyah explains the two groups",
+     "options": [
+      {
+       "text": "The ground-floor room seats ten, so we'll run two groups.",
+       "meaning": {
+        "en": "seats ten = has seats for ten people; so = because of that.",
+        "ja": "seats ten ＝ 10人分の席がある。so ＝ だから。",
+        "ja_en": "seats ten = has seats for ten people. so = because of that."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "The trainer can stay, as long as we finish before four.",
+       "meaning": {
+        "en": "as long as = on this one condition; the finish time is the condition.",
+        "ja": "as long as ＝ この1つの条件で。終了時刻が条件。",
+        "ja_en": "as long as = on this one condition. The finish time is the condition."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Three people need to leave at lunch. They could join the first group.",
+       "meaning": {
+        "en": "could join = a suggestion that is possible, not fixed.",
+        "ja": "could join ＝ 決定ではなく、可能な提案。",
+        "ja_en": "could join = a suggestion that is possible, not fixed."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "All the staffs will receive the new timetable.",
+       "meaning": {
+        "en": "staff = already means all the people who work somewhere; no -s.",
+        "ja": "staff ＝ すでに「そこで働く人たち」を指す。-s なし。",
+        "ja_en": "staff = already means all the people who work somewhere; no -s."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "Heard locally, standard is \"staff\". It already means a group of people, so it takes no \"-s\".",
+        "ja": "現地でよく耳にしますが、標準は staff。すでに人の集まりを表すので -s はつけません。",
+        "ja_en": "Often heard locally, but the standard is staff. It already means a group of people, so it takes no -s.",
+        "ms": "Biasa didengar di sini, piawai ialah \"staff\". Ia sudah bermaksud sekumpulan orang, jadi tiada \"-s\"."
+       },
+       "fix": "All the staff will receive the new timetable.",
+       "review": "\"Staffs\" is common in Malaysian and Indian English, so local colleagues may not hear an error; standard British English uses \"staff\" for the group."
+      }
+     ],
+     "l1": {
+      "en": "Japanese スタッフ can take たち, so \"staffs\" feels natural. English \"staff\" already means the group of people who work there.",
+      "ja": "日本語の「スタッフ」は「スタッフたち」とも言えるので、staffs と言いがちです。英語の staff は、働く人の集まりをすでに表しています。",
+      "ja_en": "The Japanese スタッフ can also be said as スタッフたち, so staffs comes naturally. English staff already means the group of people who work there.",
+      "ms": "\"スタッフ\" dalam bahasa Jepun boleh disebut \"スタッフたち\", jadi \"staffs\" mudah terkeluar. \"Staff\" dalam bahasa Inggeris sudah bermaksud kumpulan orang yang bekerja di situ."
+     }
+    },
+    {
+     "id": "wks-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "Deciding who gets the morning slot",
+     "prompt": "Which sentences explain how you give priority?",
+     "options": [
+      {
+       "text": "Anyone who has to leave at lunch can join the morning group.",
+       "meaning": {
+        "en": "Anyone who has to = any person with this need; a clear rule for everyone.",
+        "ja": "Anyone who has to ＝ この事情のある人は誰でも。全員に分かる明確なルール。",
+        "ja_en": "Anyone who has to = any person with this need. A clear rule for everyone."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Let's give priority to those with fixed travel plans.",
+       "meaning": {
+        "en": "give priority to = put first; 'those with' names the group by the reason, not by name.",
+        "ja": "give priority to ＝ 優先する。those with は名前ではなく理由でグループを指す。",
+        "ja_en": "give priority to = put first. those with names the group by reason, not by name."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Priority will go to those with fixed travel plans; everyone else will be placed in order of reply.",
+       "meaning": {
+        "en": "in order of reply = the first to answer is placed first; a fair rule.",
+        "ja": "in order of reply ＝ 返事が早い順。公平なルール。",
+        "ja_en": "in order of reply = whoever answers first is placed first. A fair rule."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Let's give priority for those with fixed travel plans.",
+       "meaning": {
+        "en": "give priority to = 'priority' goes with 'to' the people who get it.",
+        "ja": "give priority to ＝ 優先される人の前には to を使う。",
+        "ja_en": "give priority to = before the people who get it, priority takes to."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "\"Give priority to\" the people who get it, not \"for\": \"give priority to those with fixed plans\".",
+        "ja": "優先される人の前には to：give priority to those with fixed plans。for は不可。",
+        "ja_en": "Before the people who get priority, use to: give priority to those with fixed plans. Not for.",
+        "ms": "\"Give priority to\" orang yang mendapatnya, bukan \"for\": \"give priority to those with fixed plans\"."
+       },
+       "fix": "Let's give priority to those with fixed travel plans."
+      }
+     ]
+    },
+    {
+     "id": "wks-l15",
+     "kind": "pair",
+     "band": 3,
+     "context": "Asking about availability for the two sessions",
+     "options": [
+      {
+       "text": "I'll ask everyone which session suits them, so nobody has to explain why.",
+       "meaning": {
+        "en": "which session suits them = one question for all; 'nobody has to explain' protects privacy.",
+        "ja": "which session suits them ＝ 全員に同じ質問。nobody has to explain がプライバシーを守る。",
+        "ja_en": "which session suits them = one question for all. nobody has to explain protects privacy."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Could the two people who need step-free access tell me exactly what they need and why?",
+       "meaning": {
+        "en": "the two people who need ... and why = singles out two people and asks them to explain.",
+        "ja": "the two people who need ... and why ＝ 2人を名指しして理由の説明を求めている。",
+        "ja_en": "the two people who need ... and why = singles out two people and asks them to explain."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Good English, but it singles out two people and asks them to explain. Ask everyone the same question about availability.",
+        "ja": "英語としては正しいですが、2人を名指しして説明を求めています。全員に同じ日程の質問をしましょう。",
+        "ja_en": "The English is correct, but it singles out two people and asks them to explain. Ask everyone the same question about availability.",
+        "ms": "Bahasa Inggerisnya betul, tetapi ia menyebut dua orang secara khusus dan meminta mereka menerangkan. Tanya semua orang soalan ketersediaan yang sama."
+       },
+       "fix": "Could everyone tell me which session suits them best?"
+      }
+     ]
+    },
+    {
+     "id": "wks-l16",
+     "kind": "spot",
+     "band": 3,
+     "context": "Asking participants for their travel plans",
+     "options": [
+      {
+       "text": "Please give us an information about your travel plans.",
+       "meaning": {
+        "en": "some information = uncountable, so no 'a' or 'an'; say 'some information'.",
+        "ja": "some information ＝ 不可算名詞なので a / an はつけない。some information。",
+        "ja_en": "some information = uncountable, so no a or an. Say some information."
+       },
+       "verdict": "wrong",
+       "error": "article",
+       "note": {
+        "en": "\"Information\" is uncountable, so no \"an\": \"some information\", or \"a piece of information\".",
+        "ja": "information は不可算名詞なので an は不要です：some information、または a piece of information。",
+        "ja_en": "information is uncountable, so no an: some information, or a piece of information.",
+        "ms": "\"Information\" tidak boleh dikira, jadi tiada \"an\": \"some information\", atau \"a piece of information\"."
+       },
+       "fix": "Please give us some information about your travel plans."
+      },
+      {
+       "text": "Please tell us about your travel plans.",
+       "meaning": {
+        "en": "tell us about = share the plans; 'please' makes it polite.",
+        "ja": "tell us about ＝ 予定を教える。please でていねいに。",
+        "ja_en": "tell us about = share the plans. please makes it polite."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Could you let us know if you have any fixed travel plans?",
+       "meaning": {
+        "en": "let us know = tell us; 'any' because the answer might be no.",
+        "ja": "let us know ＝ 知らせる。答えが「ない」かもしれないので any。",
+        "ja_en": "let us know = tell us. any, because the answer might be no."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "wks-l17",
+     "kind": "choice",
+     "band": 2,
+     "context": "Telling a participant which group they are in",
+     "prompt": "Which messages work?",
+     "options": [
+      {
+       "text": "You are in the morning group.",
+       "meaning": {
+        "en": "You are in = placing someone in a group; simple and clear.",
+        "ja": "You are in ＝ グループに入れたと伝える。単純で明確。",
+        "ja_en": "You are in = telling someone which group they are in. Simple and clear."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "We've put you in the morning group, so you can leave at lunch.",
+       "meaning": {
+        "en": "so you can = the result for the person; it shows why they are in that group.",
+        "ja": "so you can ＝ その人にとっての結果。なぜそのグループか分かる。",
+        "ja_en": "so you can = the result for the person. It shows why they are in that group."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "We've put you to the morning group, so you can leave at lunch.",
+       "meaning": {
+        "en": "put you in the group = 'put' takes 'in' or 'into' a group, not 'to'.",
+        "ja": "put you in the group ＝ put はグループには in か into。to は不可。",
+        "ja_en": "put you in the group = put takes in or into a group, not to."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "We put someone \"in\" or \"into\" a group, not \"to\": \"put you in the morning group\".",
+        "ja": "グループに入れるときは in か into：put you in the morning group。to は不可。",
+        "ja_en": "We put someone in or into a group, not to: put you in the morning group.",
+        "ms": "Kita letakkan seseorang \"in\" atau \"into\" kumpulan, bukan \"to\": \"put you in the morning group\"."
+       },
+       "fix": "We've put you in the morning group, so you can leave at lunch."
+      },
+      {
+       "text": "You're in the morning group. No changes.",
+       "meaning": {
+        "en": "No changes = closes the matter; correct English, but it gives the participant no way to reply.",
+        "ja": "No changes ＝ 話を打ち切る。正しい英語だが、参加者が返事する余地がない。",
+        "ja_en": "No changes = closes the matter. Correct English, but gives the participant no way to reply."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but \"No changes\" shuts the door. Leave room to reply: \"Let us know if that doesn't work.\"",
+        "ja": "文法は正しいですが、No changes では相手が返事しにくくなります。余地を残しましょう：Let us know if that doesn't work.",
+        "ja_en": "The grammar is correct, but No changes shuts the door. Leave room to reply: Let us know if that doesn't work.",
+        "ms": "Tatabahasanya betul, tetapi \"No changes\" menutup ruang. Beri ruang untuk membalas: \"Let us know if that doesn't work.\""
+       },
+       "fix": "You're in the morning group. Let us know if that doesn't work for you."
+      }
+     ]
+    },
+    {
+     "id": "wks-l18",
+     "kind": "slip",
+     "band": 2,
+     "context": "Aisyah reports to her manager",
+     "options": [
+      {
+       "text": "What should I say to someone who can't attend either?",
+       "meaning": {
+        "en": "attend either = come to neither of the two sessions; 'attend' takes no 'to'.",
+        "ja": "attend either ＝ 2つのどちらにも出られない。attend は to をとらない。",
+        "ja_en": "attend either = cannot come to either of the two sessions. attend takes no to."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "The lift is out of order since Monday.",
+       "meaning": {
+        "en": "has been out of order since Monday = 'since' needs the present perfect, not 'is'.",
+        "ja": "has been out of order since Monday ＝ since には現在完了。is は不可。",
+        "ja_en": "has been out of order since Monday = since needs the present perfect, not is."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "With \"since\", use the present perfect: \"has been out of order since Monday\". Japanese uses the present.",
+        "ja": "since には現在完了：has been out of order since Monday。日本語では現在形で言えます。",
+        "ja_en": "With since, use the present perfect: has been out of order since Monday. In Japanese, the present tense is fine.",
+        "ms": "Dengan \"since\", gunakan perfect kini: \"has been out of order since Monday\". Bahasa Jepun menggunakan kala kini."
+       },
+       "fix": "The lift has been out of order since Monday."
+      },
+      {
+       "text": "I'll confirm the smaller room now.",
+       "meaning": {
+        "en": "I'll confirm = a decision made now; 'the smaller room' is the ground-floor one.",
+        "ja": "I'll confirm ＝ 今決めたこと。the smaller room は1階の部屋。",
+        "ja_en": "I'll confirm = a decision made now. the smaller room is the ground-floor one."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Could you hold both slots?",
+       "meaning": {
+        "en": "hold both slots = keep both times for us until we confirm.",
+        "ja": "hold both slots ＝ 確定するまで両方の時間を押さえておく。",
+        "ja_en": "hold both slots = keep both times for us until we confirm."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese says \"月曜から止まっています\" in the present, so \"is out of order since Monday\" feels natural. English uses the present perfect with \"since\".",
+      "ja": "日本語では「月曜から止まっています」と現在形で言えるので、is out of order since Monday と言いがちです。英語では since には現在完了を使います。",
+      "ja_en": "In Japanese you can say 'it has been stopped since Monday' in the present, so is out of order since Monday comes naturally. In English, since takes the present perfect.",
+      "ms": "Dalam bahasa Jepun, \"ia berhenti sejak Isnin\" boleh guna kala kini, jadi \"is out of order since Monday\" mudah terkeluar. Dalam bahasa Inggeris, \"since\" menggunakan perfect kini."
+     }
+    },
+    {
+     "id": "wks-l19",
+     "kind": "pair",
+     "band": 3,
+     "context": "Replying to a participant who can't attend either session",
+     "options": [
+      {
+       "text": "I'm sorry you can't make either session. Could we offer you a kit session next week?",
+       "meaning": {
+        "en": "make either session = be able to come to one of them; 'could we offer' is polite.",
+        "ja": "make either session ＝ どちらかに出席できる。could we offer はていねい。",
+        "ja_en": "make either session = be able to come to one of them. could we offer is polite."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "You can't attend either session? Then you miss the workshop.",
+       "meaning": {
+        "en": "Then you miss = states the loss as a fact, with no apology or other option; too blunt.",
+        "ja": "Then you miss ＝ 謝罪も代案もなく、損失を事実として述べる。強すぎる。",
+        "ja_en": "Then you miss = states the loss as fact, with no apology or other option. Too blunt."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but it states the loss with no apology or alternative. Say sorry, then offer another option.",
+        "ja": "文法は正しいですが、謝罪も代案もなく損失を告げています。謝ってから、別の選択肢を示しましょう。",
+        "ja_en": "The grammar is correct, but it states the loss with no apology or alternative. Say sorry, then offer another option.",
+        "ms": "Tatabahasanya betul, tetapi ia menyatakan kehilangan tanpa maaf atau pilihan lain. Minta maaf, kemudian tawarkan pilihan lain."
+       },
+       "fix": "I'm sorry you can't make either session. Could we offer you a kit session next week?"
+      }
+     ]
+    },
+    {
+     "id": "wks-l20",
+     "kind": "choice",
+     "band": 4,
+     "context": "Saying what is decided and what is still open",
+     "prompt": "Which sentences work in the update?",
+     "options": [
+      {
+       "text": "We'll confirm the smaller room now.",
+       "meaning": {
+        "en": "We'll confirm = a decision stated plainly; 'now' makes it final.",
+        "ja": "We'll confirm ＝ 決定をはっきり述べる。now で確定を示す。",
+        "ja_en": "We'll confirm = a decision stated plainly. now makes it final."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "The groups will be allocated once people reply.",
+       "meaning": {
+        "en": "will be allocated = a passive for a planned action; 'once people reply' is the trigger.",
+        "ja": "will be allocated ＝ 予定された作業を受け身で言う。once people reply が条件。",
+        "ja_en": "will be allocated = a passive for a planned action. once people reply is the trigger."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "The room is confirmed; who joins which group depends on who replies by noon.",
+       "meaning": {
+        "en": "depends on = the answer comes from something else; the subject here is a whole clause.",
+        "ja": "depends on ＝ 答えは別の何かで決まる。ここでは主語が節全体。",
+        "ja_en": "depends on = the answer is decided by something else. Here, the subject is a whole clause."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Depends on who replies by noon.",
+       "meaning": {
+        "en": "It depends on = English needs the subject 'it' before 'depends'.",
+        "ja": "It depends on ＝ 英語では depends の前に主語 it が必要。",
+        "ja_en": "It depends on = English needs the subject it before depends."
+       },
+       "verdict": "wrong",
+       "error": "dropped_subject",
+       "note": {
+        "en": "English needs a subject: \"It depends on who replies by noon.\"",
+        "ja": "英語には主語が必要です：It depends on who replies by noon。",
+        "ja_en": "English needs a subject: It depends on who replies by noon.",
+        "ms": "Bahasa Inggeris memerlukan subjek: \"It depends on who replies by noon.\""
+       },
+       "fix": "It depends on who replies by noon."
+      }
+     ]
+    },
+    {
+     "id": "wks-l21",
+     "kind": "spot",
+     "band": 2,
+     "context": "Reporting a participant's reaction to the late finish",
+     "options": [
+      {
+       "text": "A participant claimed about the late finish.",
+       "meaning": {
+        "en": "complained about = said they were unhappy about; 'claim' means say something is true.",
+        "ja": "complained about ＝ 不満を述べた。claim は「～だと主張する」。",
+        "ja_en": "complained about = said they were unhappy about it. claim means say something is true."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "\"Claim\" means to say something is true. For クレーム (a complaint), say \"complain about\" or \"raise a concern\".",
+        "ja": "claim は「～だと主張する」。クレーム（不満）は complain about か raise a concern と言います。",
+        "ja_en": "claim means to say something is true. For クレーム (a complaint), say complain about or raise a concern.",
+        "ms": "\"Claim\" bermaksud mendakwa sesuatu benar. Untuk クレーム (aduan), sebut \"complain about\" atau \"raise a concern\"."
+       },
+       "fix": "A participant complained about the late finish."
+      },
+      {
+       "text": "A participant complained about the late finish.",
+       "meaning": {
+        "en": "complained about = said they were unhappy; 'about' before the thing.",
+        "ja": "complained about ＝ 不満を言った。対象の前に about。",
+        "ja_en": "complained about = said they were unhappy. about goes before the thing."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "A participant has raised a concern about the late finish.",
+       "meaning": {
+        "en": "raised a concern = mentioned a worry politely; softer than 'complained'.",
+        "ja": "raised a concern ＝ 心配をていねいに伝えた。complained より穏やか。",
+        "ja_en": "raised a concern = mentioned a worry politely. Softer than complained."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "wks-l22",
+     "kind": "pair",
+     "band": 2,
+     "context": "Agreeing that the trainer can stay",
+     "options": [
+      {
+       "text": "Yes, as long as we finish before four.",
+       "meaning": {
+        "en": "as long as we finish = on this condition; 'we' is needed as the subject.",
+        "ja": "as long as we finish ＝ この条件で。主語 we が必要。",
+        "ja_en": "as long as we finish = on this condition. The subject we is needed."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Yes, as long as finish before four.",
+       "meaning": {
+        "en": "as long as we finish = every clause needs its own subject, even after 'as long as'.",
+        "ja": "as long as we finish ＝ as long as のあとでも、節ごとに主語が必要。",
+        "ja_en": "as long as we finish = every clause needs its own subject, even after as long as."
+       },
+       "verdict": "wrong",
+       "error": "dropped_subject",
+       "note": {
+        "en": "Every clause needs a subject: \"as long as we finish before four\". Japanese often leaves it out.",
+        "ja": "どの節にも主語が必要です：as long as we finish before four。日本語では省くことがよくあります。",
+        "ja_en": "Every clause needs a subject: as long as we finish before four. Japanese often leaves it out.",
+        "ms": "Setiap klausa perlukan subjek: \"as long as we finish before four\". Bahasa Jepun sering meninggalkannya."
+       },
+       "fix": "Yes, as long as we finish before four."
+      }
+     ]
+    },
+    {
+     "id": "wks-l23",
+     "kind": "slip",
+     "band": 3,
+     "context": "Aisyah updates the participants",
+     "options": [
+      {
+       "text": "We've moved the workshop to the ground-floor room.",
+       "meaning": {
+        "en": "We've moved = a change that matters now; 'to' names the new place.",
+        "ja": "We've moved ＝ 今に関わる変更。to で新しい場所を示す。",
+        "ja_en": "We've moved = a change that matters now. to names the new place."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "To give everyone ground-floor access, we're running two sessions.",
+       "meaning": {
+        "en": "To give everyone = the purpose; 'everyone' keeps it about the whole group.",
+        "ja": "To give everyone ＝ 目的。everyone で全員のための措置にする。",
+        "ja_en": "To give everyone = the purpose. everyone keeps it about the whole group."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Both sessions has the same content.",
+       "meaning": {
+        "en": "Both sessions have = 'both' is plural, so the verb is 'have'.",
+        "ja": "Both sessions have ＝ both は複数なので動詞は have。",
+        "ja_en": "Both sessions have = both is plural, so the verb is have."
+       },
+       "verdict": "wrong",
+       "error": "agreement",
+       "note": {
+        "en": "\"Both\" is plural, so the verb is \"have\": \"Both sessions have the same content\".",
+        "ja": "both は複数なので動詞は have：Both sessions have the same content。",
+        "ja_en": "both is plural, so the verb is have: Both sessions have the same content.",
+        "ms": "\"Both\" ialah jamak, jadi kata kerja ialah \"have\": \"Both sessions have the same content\"."
+       },
+       "fix": "Both sessions have the same content."
+      },
+      {
+       "text": "Could you tell us your preferred time by noon?",
+       "meaning": {
+        "en": "preferred time = the time you like best; 'by noon' is the deadline.",
+        "ja": "preferred time ＝ いちばん都合のよい時間。by noon は期限。",
+        "ja_en": "preferred time = the time you like best. by noon is the deadline."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese \"どちらのセッションも\" does not change the verb, so \"both sessions has\" slips through. In English, \"both\" is plural, so the verb is \"have\".",
+      "ja": "日本語の「どちらのセッションも」は複数のものをまとめて言うので、動詞の形が変わりません。英語では both が複数なので have になります。",
+      "ja_en": "The Japanese 'both sessions' groups several things together and the verb doesn't change. In English, both is plural, so the verb is have.",
+      "ms": "\"どちらのセッションも\" dalam bahasa Jepun menyatukan beberapa perkara dan kata kerja tidak berubah. Dalam bahasa Inggeris, \"both\" ialah jamak, jadi kata kerjanya \"have\"."
+     }
+    },
+    {
+     "id": "wks-l24",
+     "kind": "choice",
+     "band": 3,
+     "context": "Asking the venue what it can guarantee",
+     "prompt": "Which sentences ask the venue what it can guarantee?",
+     "options": [
+      {
+       "text": "Could you confirm that the ground-floor room has step-free access?",
+       "meaning": {
+        "en": "confirm that = say definitely; a clear, polite way to ask for certainty.",
+        "ja": "confirm that ＝ はっきり確認する。確かさを求めるていねいな言い方。",
+        "ja_en": "confirm that = say definitely. A clear, polite way to ask for certainty."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Can you guarantee the lift will be working by Friday, or should we plan without it?",
+       "meaning": {
+        "en": "guarantee = promise it will happen; 'or should we plan without it' gives a way forward.",
+        "ja": "guarantee ＝ 確実にすると約束する。or should we plan without it で次の手を示す。",
+        "ja_en": "guarantee = promise it will happen. or should we plan without it gives a way forward."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Would you be able to hold the room for both sessions, even if the second trainer cancels?",
+       "meaning": {
+        "en": "even if the second trainer cancels = whatever happens with the trainer, hold the room.",
+        "ja": "even if the second trainer cancels ＝ 講師がどうなっても、部屋は押さえる。",
+        "ja_en": "even if the second trainer cancels = whatever happens with the trainer, hold the room."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Tell me exactly when the lift will be fixed.",
+       "meaning": {
+        "en": "Tell me exactly = a bare order to a venue; correct English, but too blunt.",
+        "ja": "Tell me exactly ＝ 会場へのむき出しの命令。正しい英語だが強すぎる。",
+        "ja_en": "Tell me exactly = a bare order to a venue. Correct English, but too blunt."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but a bare order to the venue sounds demanding. Ask: \"Could you tell me when the lift is likely to be fixed?\"",
+        "ja": "文法は正しいですが、会場への命令は要求がましく聞こえます。Could you tell me when the lift is likely to be fixed? と尋ねましょう。",
+        "ja_en": "The grammar is correct, but a bare order to the venue sounds demanding. Ask: Could you tell me when the lift is likely to be fixed?",
+        "ms": "Tatabahasanya betul, tetapi arahan terus kepada tempat kedengaran menuntut. Tanya: \"Could you tell me when the lift is likely to be fixed?\""
+       },
+       "fix": "Could you tell me when the lift is likely to be fixed?"
+      }
+     ]
+    },
+    {
+     "id": "wks-l25",
+     "kind": "pair",
+     "band": 4,
+     "context": "Questioning the plan to announce the original room",
+     "options": [
+      {
+       "text": "I'd be wary of announcing the original room, since we can't be sure the lift will reopen in time.",
+       "meaning": {
+        "en": "I'd be wary of = I would be careful about; 'since' gives the reason.",
+        "ja": "I'd be wary of ＝ ～には慎重になる。since で理由を示す。",
+        "ja_en": "I'd be wary of = I would be careful about it. since gives the reason."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Announcing the original room is a mistake.",
+       "meaning": {
+        "en": "is a mistake = a flat judgement of a colleague's idea; correct English, but too blunt.",
+        "ja": "is a mistake ＝ 同僚の案への断定的な評価。正しい英語だが強すぎる。",
+        "ja_en": "is a mistake = a flat judgement of a colleague's idea. Correct English, but too blunt."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but it calls a colleague's idea a mistake. Give the risk and your reason: \"I'd be wary of...\".",
+        "ja": "文法は正しいですが、同僚の案を間違いと決めつけています。リスクと理由を述べましょう：I'd be wary of...。",
+        "ja_en": "The grammar is correct, but it calls a colleague's idea a mistake. State the risk and your reason: I'd be wary of...",
+        "ms": "Tatabahasanya betul, tetapi ia menyebut idea rakan sekerja sebagai kesilapan. Nyatakan risiko dan sebab anda: \"I'd be wary of...\"."
+       },
+       "fix": "I'd be wary of announcing the original room, since we can't be sure the lift will reopen in time."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now speak for longer: call the venue and agree what it can guarantee, then handle a second problem. Use the questions as a guide.",
+    "ja": "今度は長めに話します。会場に電話して保証してもらえることを決め、そのあと2つ目の問題に対応します。質問を手がかりにしましょう。",
+    "ja_en": "Now speak longer. Call the venue and agree what it can guarantee, then handle a second problem. Use the questions as clues.",
+    "ms": "Sekarang bercakap lebih lama: hubungi tempat dan sepakati apa yang boleh dijamin, kemudian tangani masalah kedua. Gunakan soalan sebagai panduan."
+   },
+   "teacher": {
+    "en": "Pairs: one is the organiser (Role A), one is the venue (Role B: the ground-floor room seats ten, a second trainer is free after lunch). Swap roles for the second task. Keep access about the room, not about people.",
+    "ja": "2人1組で、1人は主催者（Role A）、もう1人は会場（Role B：1階の部屋は10人まで、2人目の講師は昼食後なら空いている）。2つ目の課題では役を交代します。アクセスは人ではなく部屋の話にします。",
+    "ja_en": "Pairs. One is the organiser (Role A), the other is the venue (Role B: the ground-floor room holds ten, a second trainer is free after lunch). For the second task, swap roles. Keep access about the room, not about people.",
+    "ms": "Berpasangan: seorang penganjur (Peranan A), seorang tempat (Peranan B: bilik tingkat bawah muat sepuluh orang, jurulatih kedua bebas selepas makan tengah hari). Tukar peranan untuk tugasan kedua. Pastikan akses tentang bilik, bukan tentang orang."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "wks-f1",
+     "band": 3,
+     "task": {
+      "en": "You organise a workshop in KL for eighteen people. Four must leave before lunch. The lift is out, so call the venue and agree what it can guarantee and what you can tell the participants.",
+      "ja": "KLで18人の研修を企画しています。4人は昼食前に帰る必要があります。エレベーターが止まっているので、会場に電話し、保証してもらえることと参加者に伝えられることを決めましょう。",
+      "ja_en": "You are organising a workshop in KL for 18 people. Four need to leave before lunch. The lift is out, so call the venue and decide what it can guarantee and what you can tell the participants.",
+      "ms": "Anda menganjurkan bengkel di KL untuk lapan belas orang. Empat orang mesti pergi sebelum makan tengah hari. Lif rosak, jadi hubungi tempat dan putuskan apa yang boleh dijamin dan apa yang boleh diberitahu kepada peserta."
+     },
+     "questions": [
+      "What does the venue say about the lift and the ground-floor room?",
+      "What conditions can you accept?",
+      "What will you tell participants, and by when?"
+     ],
+     "phrases": [
+      "provided that...",
+      "as long as...",
+      "unless...",
+      "Even if...",
+      "Could you confirm...?"
+     ],
+     "models": {
+      "2": "The lift is out. Could you confirm the ground floor room is step-free? We can use it as long as it seats ten. Please tell everyone by noon.",
+      "3": "The lift is out, so could you confirm that the ground-floor room has step-free access? We can run two groups as long as the trainer stays until four. I'll tell everyone by noon, unless you can't guarantee the room.",
+      "4": "Since the lift is out, could you confirm that the ground-floor room has step-free access and seats ten? We can run two groups provided that the second trainer is free after lunch. Even if the lift reopens, I'd keep the ground floor, so I'll tell everyone by noon and ask which session suits them."
+     }
+    },
+    {
+     "id": "wks-f2",
+     "kind": "spot",
+     "band": 3,
+     "context": "Writing a venue update to all participants",
+     "options": [
+      {
+       "text": "We've moved downstairs. Two sessions is available, so please choose by noon.",
+       "meaning": {
+        "en": "Two sessions are = 'two sessions' is plural, so the verb is 'are'.",
+        "ja": "Two sessions are ＝ two sessions は複数なので動詞は are。",
+        "ja_en": "Two sessions are = two sessions is plural, so the verb is are."
+       },
+       "verdict": "wrong",
+       "error": "agreement",
+       "note": {
+        "en": "\"Two sessions\" is plural, so the verb is \"are\": \"Two sessions are available\".",
+        "ja": "two sessions は複数なので動詞は are：Two sessions are available。",
+        "ja_en": "two sessions is plural, so the verb is are: Two sessions are available.",
+        "ms": "\"Two sessions\" ialah jamak, jadi kata kerja ialah \"are\": \"Two sessions are available\"."
+       },
+       "fix": "We've moved downstairs. Two sessions are available, so please choose by noon."
+      },
+      {
+       "text": "We've moved downstairs. Please choose the morning or afternoon session by noon.",
+       "meaning": {
+        "en": "choose the morning or afternoon session = pick one; 'by noon' is the deadline.",
+        "ja": "choose the morning or afternoon session ＝ どちらか1つを選ぶ。by noon は期限。",
+        "ja_en": "choose the morning or afternoon session = pick one. by noon is the deadline."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "The lift is unavailable. To give everyone ground-floor access, we're running two sessions. Could you tell us your preferred time by noon?",
+       "meaning": {
+        "en": "To give everyone ground-floor access = the reason is for all; nobody is named or singled out.",
+        "ja": "To give everyone ground-floor access ＝ 理由は全員のため。誰も名指ししない。",
+        "ja_en": "To give everyone ground-floor access = the reason is for all; nobody is named or singled out."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "wks-f3",
+     "band": 4,
+     "task": {
+      "en": "The second trainer cancels. Say what the organiser can promise today, what is still open, and give one participant a two-sentence update.",
+      "ja": "2人目の講師がキャンセルしました。主催者が今日約束できること、まだ決まっていないことを言い、参加者の1人に2文で状況を伝えましょう。",
+      "ja_en": "The second trainer has cancelled. Say what the organiser can promise today and what is still open, and give one participant an update in two sentences.",
+      "ms": "Jurulatih kedua membatalkan. Nyatakan apa yang boleh dijanjikan oleh penganjur hari ini dan apa yang masih terbuka, dan berikan kemas kini dua ayat kepada seorang peserta."
+     },
+     "questions": [
+      "What can you promise today?",
+      "What is still open, and who decides?",
+      "What will you say to a participant who can only attend in the morning?"
+     ],
+     "phrases": [
+      "What we can promise today is...",
+      "What we can't confirm yet is...",
+      "provided that...",
+      "unless...",
+      "Even if..."
+     ],
+     "models": {
+      "2": "The second trainer cancelled. We can promise the morning session. We can't confirm the afternoon yet. Please reply by noon, and we will tell you the time tomorrow.",
+      "3": "What we can promise today is the morning session in the ground-floor room. We can't confirm the afternoon yet, because the second trainer has cancelled. Your place in the morning session is confirmed, unless you tell us you prefer another time.",
+      "4": "What we can promise today is the morning session in the ground-floor room, with step-free access for everyone. The afternoon depends on finding another trainer, which we can't confirm yet. Your morning place is secure, even if the afternoon session is cancelled, and we'll let you know by noon tomorrow."
+     }
+    },
+    {
+     "id": "wks-f4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Writing to a participant who can only attend in the morning",
+     "options": [
+      {
+       "text": "Your place in the morning session is confirmed. We will inform you the final time tomorrow.",
+       "meaning": {
+        "en": "tell you the time = 'tell' takes two objects; 'inform' needs 'you of the time'.",
+        "ja": "tell you the time ＝ tell は目的語を2つとる。inform は you of the time の形。",
+        "ja_en": "tell you the time = tell takes two objects. inform needs you of the time."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "\"Inform\" needs \"of\": \"inform you of the time\". Or use \"tell\": \"tell you the time\".",
+        "ja": "inform には of が必要：inform you of the time。または tell you the time。",
+        "ja_en": "inform needs of: inform you of the time. Or use tell: tell you the time.",
+        "ms": "\"Inform\" memerlukan \"of\": \"inform you of the time\". Atau guna \"tell\": \"tell you the time\"."
+       },
+       "fix": "Your place in the morning session is confirmed. We'll tell you the final time tomorrow."
+      },
+      {
+       "text": "Your place in the morning session is confirmed. We'll tell you the final time tomorrow.",
+       "meaning": {
+        "en": "We'll tell you = a plain promise to inform; 'the final time' is still open.",
+        "ja": "We'll tell you ＝ 知らせるという単純な約束。the final time はまだ未定。",
+        "ja_en": "We'll tell you = a plain promise to inform. the final time is still open."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Your place in the morning session is confirmed; the finish time depends on the trainer, and we'll let you know by tomorrow.",
+       "meaning": {
+        "en": "depends on = decided by; it says what is still open and why.",
+        "ja": "depends on ＝ ～で決まる。何が未定でなぜかを示す。",
+        "ja_en": "depends on = decided by. It says what is still open and why."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "Look back at today's phrases, then do the five-item exit check.",
+    "ja": "今日の表現をふり返ってから、5問の確認テストをしましょう。",
+    "ja_en": "Look back at today's expressions, then do the five-question check test.",
+    "ms": "Lihat semula frasa hari ini, kemudian buat semakan keluar lima soalan."
+   },
+   "teacher": {
+    "en": "Go back to the room-change story from the warm-up. Ask the room to retell it with \"provided that\", \"unless\" and \"even if\".",
+    "ja": "ウォームアップで出た会場変更の話に戻り、provided that、unless、even if を使って言い直してもらいましょう。",
+    "ja_en": "Go back to the room-change story from the warm-up and have the class retell it using provided that, unless and even if.",
+    "ms": "Kembali kepada cerita bilik berubah daripada sesi memanaskan badan. Minta kelas menceritakannya semula dengan \"provided that\", \"unless\" dan \"even if\"."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "wks-m2",
+     "title": {
+      "en": "Today's five rules",
+      "ja": "今日の5つのルール",
+      "ja_en": "Today's five rules",
+      "ms": "Lima peraturan hari ini"
+     },
+     "points": [
+      {
+       "en": "\"Provided that\", \"as long as\" and \"unless\" take the present, not \"will\".",
+       "ja": "provided that、as long as、unless のあとは will ではなく現在形。",
+       "ja_en": "After provided that, as long as and unless, use the present, not will.",
+       "ms": "\"Provided that\", \"as long as\" dan \"unless\" diikuti kala kini, bukan \"will\"."
+      },
+      {
+       "en": "\"Even if\" says the plan stays whatever happens.",
+       "ja": "even if は、何があっても計画は変わらないという意味。",
+       "ja_en": "even if means the plan stays whatever happens.",
+       "ms": "\"Even if\" bermaksud pelan kekal walau apa berlaku."
+      },
+      {
+       "en": "Say what is confirmed and what is still open: \"What we can promise today is...\"",
+       "ja": "決まったことと未定のことを分けて言う：What we can promise today is...",
+       "ja_en": "Separate what is decided from what isn't: What we can promise today is...",
+       "ms": "Nyatakan apa yang disahkan dan apa yang masih terbuka: \"What we can promise today is...\""
+      },
+      {
+       "en": "Ask everyone the same question. Say \"step-free access\", not \"a step-free access\", and \"ramp\", not \"slope\", for スロープ.",
+       "ja": "全員に同じ質問をする。a step-free access ではなく step-free access。スロープは slope ではなく ramp。",
+       "ja_en": "Ask everyone the same question. Say step-free access, not a step-free access, and ramp, not slope, for suroopu.",
+       "ms": "Tanya semua orang soalan yang sama. Sebut \"step-free access\", bukan \"a step-free access\", dan \"ramp\", bukan \"slope\", untuk スロープ."
+      },
+      {
+       "en": "\"Information\", \"equipment\" and \"staff\" have no plural -s.",
+       "ja": "information、equipment、staff には複数形の -s はつかない。",
+       "ja_en": "information, equipment and staff take no plural -s.",
+       "ms": "\"Information\", \"equipment\" dan \"staff\" tiada \"-s\" jamak."
+      }
+     ]
+    },
+    {
+     "id": "wks-e1",
+     "kind": "pair",
+     "band": 2,
+     "context": "Describing the lift problem",
+     "options": [
+      {
+       "text": "We had a problem with the lift.",
+       "meaning": {
+        "en": "a problem with = something not working; 'a problem' is the usual word.",
+        "ja": "a problem with ＝ うまく動かないこと。a problem が普通の言い方。",
+        "ja_en": "a problem with = something not working. a problem is the usual word."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "We had a trouble with the lift.",
+       "meaning": {
+        "en": "a problem = a fault to fix; 'trouble' (トラブル) is uncountable and sounds like difficulty.",
+        "ja": "a problem ＝ 直すべき不具合。trouble（トラブル）は不可算で「困難」のニュアンス。",
+        "ja_en": "a problem = a fault to fix. trouble (トラブル) is uncountable and sounds like difficulty."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "\"Trouble\" (トラブル) is uncountable, so not \"a trouble\". For a fault, say \"a problem\".",
+        "ja": "trouble（トラブル）は不可算名詞なので a trouble とは言いません。不具合は a problem と言います。",
+        "ja_en": "trouble (トラブル) is uncountable, so you don't say a trouble. For a fault, say a problem.",
+        "ms": "\"Trouble\" (トラブル) tidak boleh dikira, jadi bukan \"a trouble\". Untuk kerosakan, sebut \"a problem\"."
+       },
+       "fix": "We had a problem with the lift."
+      }
+     ]
+    },
+    {
+     "id": "wks-e2",
+     "kind": "pair",
+     "band": 3,
+     "context": "Giving a condition for keeping the room",
+     "options": [
+      {
+       "text": "We can keep the room as long as the lift reopens by Friday.",
+       "meaning": {
+        "en": "as long as = on this condition; present simple, even about Friday.",
+        "ja": "as long as ＝ この条件で。金曜日のことでも現在形。",
+        "ja_en": "as long as = on this condition. Present simple, even about Friday."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "We can keep the room as long as the lift will reopen by Friday.",
+       "meaning": {
+        "en": "as long as the lift reopens = after 'as long as', use the present for the future.",
+        "ja": "as long as the lift reopens ＝ as long as のあとは未来でも現在形。",
+        "ja_en": "as long as the lift reopens = after as long as, use the present for the future."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "After \"as long as\", use the present for the future: \"as long as the lift reopens\".",
+        "ja": "as long as のあとは未来でも現在形：as long as the lift reopens。",
+        "ja_en": "After as long as, use the present for the future: as long as the lift reopens.",
+        "ms": "Selepas \"as long as\", gunakan kala kini untuk masa depan: \"as long as the lift reopens\"."
+       },
+       "fix": "We can keep the room as long as the lift reopens by Friday."
+      }
+     ]
+    },
+    {
+     "id": "wks-e3",
+     "kind": "choice",
+     "band": 3,
+     "context": "Welcoming everyone to either session",
+     "prompt": "Which sentences work?",
+     "options": [
+      {
+       "text": "You're welcome to join either session.",
+       "meaning": {
+        "en": "You're welcome to = you are free to; an open, friendly invitation.",
+        "ja": "You're welcome to ＝ ご自由に～してください。開かれた感じのよい誘い。",
+        "ja_en": "You're welcome to = you are free to. An open, friendly invitation."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Everyone is welcome to join either session.",
+       "meaning": {
+        "en": "Everyone is = 'everyone' is singular, so the verb is 'is'.",
+        "ja": "Everyone is ＝ everyone は単数扱いなので動詞は is。",
+        "ja_en": "Everyone is = everyone is singular, so the verb is is."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Everyone are welcome to join either session.",
+       "meaning": {
+        "en": "Everyone is = it means many people, but it takes a singular verb.",
+        "ja": "Everyone is ＝ 意味は大勢だが、動詞は単数。",
+        "ja_en": "Everyone is = it means many people, but takes a singular verb."
+       },
+       "verdict": "wrong",
+       "error": "agreement",
+       "note": {
+        "en": "\"Everyone\" takes a singular verb: \"Everyone is welcome\". It feels plural, but it is singular.",
+        "ja": "everyone は単数扱いなので is：Everyone is welcome。複数の感じがしますが単数です。",
+        "ja_en": "everyone takes a singular verb: Everyone is welcome. It feels plural, but it is singular.",
+        "ms": "\"Everyone\" menggunakan kata kerja tunggal: \"Everyone is welcome\". Ia terasa jamak, tetapi tunggal."
+       },
+       "fix": "Everyone is welcome to join either session."
+      }
+     ]
+    },
+    {
+     "id": "wks-e4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Saying what you cannot promise yet",
+     "options": [
+      {
+       "text": "We can't promise anything until the manager will confirm.",
+       "meaning": {
+        "en": "until the manager confirms = after 'until', the present simple is used for the future.",
+        "ja": "until the manager confirms ＝ until のあとは未来でも現在形。",
+        "ja_en": "until the manager confirms = after until, the present simple is used for the future."
+       },
+       "verdict": "wrong",
+       "error": "tense",
+       "note": {
+        "en": "After \"until\", use the present for the future: \"until the manager confirms\".",
+        "ja": "until のあとは未来でも現在形：until the manager confirms。",
+        "ja_en": "After until, use the present for the future: until the manager confirms.",
+        "ms": "Selepas \"until\", gunakan kala kini untuk masa depan: \"until the manager confirms\"."
+       },
+       "fix": "We can't promise anything until the manager confirms."
+      },
+      {
+       "text": "We can't promise anything until the manager confirms.",
+       "meaning": {
+        "en": "can't promise anything until = no promise before that point.",
+        "ja": "can't promise anything until ＝ その時点まで約束できない。",
+        "ja_en": "can't promise anything until = no promise before that point."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "We can't promise anything until the manager has confirmed a time.",
+       "meaning": {
+        "en": "has confirmed = finished confirming; it stresses that the answer must come first.",
+        "ja": "has confirmed ＝ 確認し終えた。先に答えが必要だと強調する。",
+        "ja_en": "has confirmed = has finished confirming. It stresses that the answer must come first."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "wks-e5",
+     "kind": "slip",
+     "band": 3,
+     "context": "Aisyah sends the last message",
+     "options": [
+      {
+       "text": "Thank you for your patience.",
+       "meaning": {
+        "en": "Thank you for your patience = a polite thank-you when people have waited.",
+        "ja": "Thank you for your patience ＝ 待たせた人へのていねいなお礼。",
+        "ja_en": "Thank you for your patience = a polite thank-you when people have waited."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "The afternoon group starts at one thirty.",
+       "meaning": {
+        "en": "starts at = a timetable fact; the present simple is used.",
+        "ja": "starts at ＝ 時間割の事実。現在形を使う。",
+        "ja_en": "starts at = a timetable fact. The present simple is used."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Anyone who wishes to participate the afternoon session should reply by noon.",
+       "meaning": {
+        "en": "participate in the session = 'participate' needs 'in'; or use 'join'.",
+        "ja": "participate in the session ＝ participate には in が必要。join でもよい。",
+        "ja_en": "participate in the session = participate needs in. Or use join."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "\"Participate\" needs \"in\": \"participate in the session\". Or simply use \"join the session\".",
+        "ja": "participate には in が必要：participate in the session。または join the session。",
+        "ja_en": "participate needs in: participate in the session. Or simply use join the session.",
+        "ms": "\"Participate\" memerlukan \"in\": \"participate in the session\". Atau guna \"join the session\"."
+       },
+       "fix": "Anyone who wishes to participate in the afternoon session should reply by noon."
+      },
+      {
+       "text": "We'll send the final timetable once everyone has replied.",
+       "meaning": {
+        "en": "once everyone has replied = after all answers are in; present perfect after 'once'.",
+        "ja": "once everyone has replied ＝ 全員の返事が揃ったら。once のあとは現在完了。",
+        "ja_en": "once everyone has replied = after all the answers are in. Present perfect after once."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Japanese says \"研修に参加する\" with a particle, so learners drop the preposition: \"participate the session\". English \"participate\" needs \"in\".",
+      "ja": "「参加する」は「研修に参加する」と助詞で言うので、英語でも前置詞を落として participate the session と言いがちです。participate には in が必要です。",
+      "ja_en": "In Japanese you say 'participate in the training' with a particle, so people drop the preposition in English and say participate the session. participate needs in.",
+      "ms": "Dalam bahasa Jepun, \"menyertai sesi ini\" ada partikel objek biasa, jadi \"participate the session\" mudah terkeluar. \"Participate\" dalam bahasa Inggeris memerlukan \"in\"."
+     }
+    }
+   ]
+  }
+ ]
+}
