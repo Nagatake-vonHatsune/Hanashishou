@@ -953,3 +953,7 @@ ruby rt { font-size: 0.55em; font-weight: 400; color: var(--muted); } ruby { rub
   .lesson-timeline button { font-size: 0.68rem; padding: 3px 4px; }
 }
 .lesson-meaning .en::before { content: '🔎 '; }
+
+/* Return chip from Kata-Kata (?from=katakata&back=…): a slim bar above the linked screen. */
+.return-chip-bar { padding: 8px 16px 0; max-width: 960px; margin: 0 auto; }
+.return-chip { display: inline-flex; align-items: center; min-height: 36px; padding: 4px 12px; border: 1px solid var(--line, currentColor); border-radius: 999px; font-size: 0.9em; text-decoration: none; color: inherit; }

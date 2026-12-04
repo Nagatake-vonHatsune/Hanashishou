@@ -12,19 +12,29 @@ import { useFocusKeys } from './keys';
 import { bandLabel, FocusHeader, LevelUp, useFocusView } from './ui';
 import type { FocusPackMeta, GrammarItem, GrammarPack } from './types';
 
-export function GrammarRound({ pack, meta, mode }: { pack: GrammarPack; meta: FocusPackMeta; mode: RoundMode }) {
+export function GrammarRound({ pack, meta, mode, topic }: { pack: GrammarPack; meta: FocusPackMeta; mode: RoundMode; topic?: string }) {
   const profile = useProfile();
   const { cls, record } = useFocusView();
   const [round, setRound] = useState(0);
   // The learner's band when the round started: a level-up mid-round does not reshuffle the items.
   const [band] = useState(profile.level.band);
-  const items = useMemo(() => pickRound(pack.items, band, mode, (u) => unitRecord(pack.id, u.id)), [round]);
+  // &topic= from a link narrows the round to one topic; an unknown topic is ignored (and said so below).
+  const topicKnown = !!topic && Object.prototype.hasOwnProperty.call(pack.topics, topic);
+  const pool = useMemo(() => (topicKnown ? pack.items.filter((i) => i.topic === topic) : pack.items), [pack, topic]);
+  const items = useMemo(() => pickRound(pool, band, mode, (u) => unitRecord(pack.id, u.id)), [round]);
   const [i, setI] = useState(0);
   const [scores, setScores] = useState<number[]>([]);
   const [levelUp, setLevelUp] = useState<number | undefined>();
   const ui = profile.settings.uiLang;
   const title = `${meta.icon} ${txIn(meta.title, ui)}`;
   const modeLabel = mode === 'mix' ? t('focus.mix') : bandLabel(mode);
+  const topicNote = topic ? (
+    topicKnown ? (
+      <p class="muted small" data-testid="focus-topic">{t('link.topic.label', { topic: txIn(pack.topics[topic], profile.settings.uiLang) })}</p>
+    ) : (
+      <p class="card muted small" role="status" data-testid="focus-topic-note">{t('link.topic.unknown', { topic })}</p>
+    )
+  ) : null;
 
   const done = (score: number) => {
     window.scrollTo(0, 0);
@@ -44,7 +54,7 @@ export function GrammarRound({ pack, meta, mode }: { pack: GrammarPack; meta: Fo
     ...(items.length && i >= items.length ? { next: again, enter: again } : {}),
   });
 
-  if (!items.length) return <div class={cls}><FocusHeader title={title} back={href.focus(pack.id)} /><p class="card muted">{t('focus.empty')}</p></div>;
+  if (!items.length) return <div class={cls}><FocusHeader title={title} back={href.focus(pack.id)} />{topicNote}<p class="card muted">{t('focus.empty')}</p></div>;
   if (i >= items.length) {
     const right = scores.filter((s) => s >= 1).length;
     const review = items.filter((_, n) => scores[n] < 1);
@@ -68,6 +78,7 @@ export function GrammarRound({ pack, meta, mode }: { pack: GrammarPack; meta: Fo
   return (
     <div class={cls}>
       <FocusHeader title={title} back={href.focus(pack.id)} />
+      {topicNote}
       <p class="muted small" aria-live="polite">{modeLabel} · {t('games.progress', { n: i + 1, total: items.length })}</p>
       <progress class="focus-progress" max={items.length} value={i} />
       {levelUp && <LevelUp band={levelUp} />}

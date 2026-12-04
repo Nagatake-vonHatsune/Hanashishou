@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'preact/hooks';
 import { getProfile, subscribe, type Profile } from '../store';
+import { parseLinkParams, type LinkParams, type LinkTarget } from './links';
 
 export function useProfile(): Profile {
   const [p, setP] = useState(getProfile());
@@ -10,7 +11,7 @@ export function useProfile(): Profile {
 export type Route =
   | { name: 'home' }
   | { name: 'browse'; pack?: string }
-  | { name: 'play'; packId: string; episodeId: string; sceneId?: string; resume?: boolean; pair?: boolean }
+  | { name: 'play'; packId: string; episodeId: string; sceneId?: string; resume?: boolean; pair?: boolean; target?: LinkTarget }
   | { name: 'results'; id: string }
   | { name: 'level' }
   | { name: 'random' }
@@ -25,7 +26,16 @@ export type Route =
   | { name: 'tutorial' }
   | { name: 'warmup' }
   | { name: 'katakata'; ui?: string }
-  | { name: 'focus'; pack?: string; unit?: string; mode?: string };
+  | { name: 'focus'; pack?: string; unit?: string; mode?: string; target?: LinkTarget; topic?: string };
+
+/** The query string of a hash route (after the first "?"). */
+const hashQuery = (hash: string) => {
+  const i = hash.indexOf('?');
+  return new URLSearchParams(i < 0 ? '' : hash.slice(i + 1));
+};
+
+/** Deep-link parameters of a hash (target, topic, return chip); see links.ts. */
+export const parseLink = (hash: string): LinkParams => parseLinkParams(hashQuery(hash));
 
 export function parseRoute(hash: string): Route {
   const [path, query = ''] = hash.replace(/^#\/?/, '').split('?');
@@ -35,7 +45,7 @@ export function parseRoute(hash: string): Route {
     case 'browse':
       return { name: 'browse', pack: q.get('pack') ?? undefined };
     case 'play':
-      if (parts[1] && parts[2]) return { name: 'play', packId: parts[1], episodeId: parts[2], sceneId: q.get('scene') ?? undefined, resume: q.has('resume'), pair: q.has('pair') };
+      if (parts[1] && parts[2]) return { name: 'play', packId: parts[1], episodeId: parts[2], sceneId: q.get('scene') ?? undefined, resume: q.has('resume'), pair: q.has('pair'), target: parseLink(hash).target };
       break;
     case 'results':
       if (parts[1]) return { name: 'results', id: parts[1] };
@@ -67,7 +77,10 @@ export function parseRoute(hash: string): Route {
     case 'katakata':
       return { name: 'katakata', ui: q.get('ui') ?? undefined };
     case 'focus':
-      return { name: 'focus', pack: parts[1], unit: parts[2], mode: q.get('mode') ?? undefined };
+      {
+      const link = parseLink(hash);
+      return { name: 'focus', pack: parts[1], unit: parts[2], mode: q.get('mode') ?? undefined, target: link.target, topic: link.topic };
+    }
   }
   return { name: 'home' };
 }

@@ -10,7 +10,7 @@ A free, offline, browser-based game for practising spoken English through branch
 - **Languages:** interface and explanations in English, Japanese or Malay. All Japanese and Malay is a first draft pending native review: see [docs/translation-review.md](docs/translation-review.md).
 - **Level guide:** each level shows rough CEFR, IELTS and JLPT equivalents so learners can place themselves.
 - **Backup:** save progress to a local JSON file and restore it on any device (Settings → Backup and restore). Nothing is uploaded.
-- **Coming from Kata-Kata:** learners who studied Malay words in [Kata-Kata](https://katakata.vonhatsune.workers.dev/) (the Malay word trainer) export a word file there and bring it in here (`#/katakata`, also linked from Vocabulary and Settings). Matching words join the Malay deck with their review schedule (both apps use SM-2 with the same card state), Malay becomes the learnt language, and a starting band is suggested. Logic: `src/bridge/katakata.ts`.
+- **Coming from Kata-Kata:** learners who studied Malay words in [Kata-Kata](https://katakata.vonhatsune.workers.dev/) (the Malay word trainer) export a word file there and bring it in here (`#/katakata`, also linked from Vocabulary and Settings). Matching words join the Malay deck with their review schedule (both apps use SM-2 with the same card state), Malay becomes the learnt language, and a starting band is suggested. Logic: `src/bridge/katakata.ts`. Kata-Kata also links into lessons, rounds and episodes with `?target=en|ms` (confirm card first), `&topic=<topic>` and a `← Kata-Kata` return chip (`from=katakata&concept=<id>&back=<route>`, allowlisted): SPEC 8.2, `src/app/links.ts`.
 - **Play options** (Settings, or ⚙️ during a scene): audio (listen and speak, no speaking, no listening, or silent for trains), help in stages (full, spoilers, partial, none), conversation timer (off, relaxed, natural, quick), notepad (assist, recall, off), listen-first line text, read-aloud, text size (Aa) and four colour themes (Royal Lion Gold, Dragon Fire Blue, Loose Cannon Neon, First Sound Teal).
 - **Cost:** zero to run. Static Progressive Web App, no backend, hosted on Cloudflare (Workers static assets, free plan). See [DEPLOY.md](DEPLOY.md).
 - **Writing content:** [docs/AUTHORING.md](docs/AUTHORING.md).
@@ -50,6 +50,7 @@ src/speech    voice selection, offline check
 src/vocab     deck, seven quiz modes, swappable spaced-repetition scheduler (SM-2)
 src/focus     Focus packs (集中練習): grammar rounds, finish the email, free talk; class view for a laptop or TV
 src/bridge    import from Kata-Kata (word file → Malay deck)
+src/app/links.ts  deep-link parameters (target, topic, return chip) and the back-route allowlist
 src/levelcheck Level Check rules (adaptive ladder per skill, CEFR outcome, starting band)
 src/random    Random picker and Home's rotating suggestion (unplayed first, then least recently played; skips the tutorial)
 src/store     on-device progress (IndexedDB)
