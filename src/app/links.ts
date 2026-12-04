@@ -15,6 +15,7 @@ export const LINK_TARGETS: readonly LinkTarget[] = ['en', 'ms'];
 const SEG = '[A-Za-z0-9_-]{1,40}';
 const BACK_PATTERNS: RegExp[] = [
   new RegExp(`^#/kala(/${SEG}){0,3}$`),
+  new RegExp(`^#/banding(/${SEG}){0,3}$`),
   new RegExp(`^#/nombor(/${SEG}){0,2}$`),
   new RegExp(`^#/sedia(/${SEG}){1,2}$`),
   new RegExp(`^#/konsep(/${SEG}){1,2}$`),

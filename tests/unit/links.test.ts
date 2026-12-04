@@ -8,6 +8,8 @@ describe('safeBack (the return-chip allowlist)', () => {
   it.each([
     '#/kala/ms',
     '#/kala/ms/sudah',
+    '#/banding/ms',
+    '#/banding/ms/paling',
     '#/kala/en/past_simple',
     '#/nombor/masa',
     '#/sedia/4',
