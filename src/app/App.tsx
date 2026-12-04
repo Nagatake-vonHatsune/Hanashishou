@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'preact/hooks';
-import { useProfile, useRoute } from './hooks';
+import { go, href, parseLink, useProfile, useRoute } from './hooks';
+import { chipHref, withoutTarget, type LinkTarget, type ReturnChip } from './links';
 import { UpdateBanner } from './UpdateBanner';
 import { Home } from '../screens/Home';
 import { Browse } from '../screens/Browse';
@@ -22,7 +23,7 @@ import { Focus } from '../screens/Focus';
 import { loadIndex } from '../content/loader';
 import { loadStrings, setUiLang } from '../i18n';
 import { TEXT_SCALE } from './options';
-import { loadProfile } from '../store';
+import { loadProfile, update } from '../store';
 import { loadVoices } from '../speech';
 import { t } from '../i18n';
 
@@ -59,6 +60,14 @@ export function App() {
     })();
   }, [ready, target]);
 
+  // Return chip from Kata-Kata: set by a link that carries from/back, kept while the learner stays in that screen
+  // (any route of the same kind, e.g. Focus pack to round), dropped as soon as they leave it.
+  const [chip, setChip] = useState<{ chip: ReturnChip; scope: string } | null>(null);
+  useEffect(() => {
+    const link = parseLink(location.hash);
+    setChip((cur) => (link.chip ? { chip: link.chip, scope: route.name } : cur && cur.scope === route.name ? cur : null));
+  }, [route]);
+
   const { uiLang, theme, textSize, contrast } = profile.settings;
   setUiLang(uiLang);
   useEffect(() => {
@@ -76,9 +85,24 @@ export function App() {
   if (error) return <div class="screen center"><p>{t('error.load')}</p><p class="muted small">{error}</p></div>;
   if (!ready || loadedTarget !== target) return <div class="screen center">{t('common.loading')}</div>;
 
+  // ?target= on a lesson or an episode: the learner decides before anything changes (Focus is English only for now).
+  const isLesson = route.name === 'focus' && route.pack === 'lesson';
+  const requested: LinkTarget | undefined = route.name === 'play' || isLesson ? route.target : undefined;
+  const askTarget = requested && requested !== target && (!isLesson || requested === 'en') ? requested : undefined;
+  const cancelTarget = () => {
+    // A lesson needs English: with Malay still the learnt language, Cancel goes home instead of an "English only" page.
+    if (isLesson && target !== 'en') go(href.home());
+    else location.replace(withoutTarget(location.hash));
+  };
+  const confirmTarget = (to: LinkTarget) => {
+    update('settings', (s) => ({ ...s, targetLang: to, supportLang: s.supportLang === to ? (s.uiLang !== to ? s.uiLang : 'en') : s.supportLang }));
+    location.replace(withoutTarget(location.hash));
+  };
+
   let screen;
   // Arriving from Kata-Kata skips ahead to the import, so onboarding then starts with Malay already set.
   if (!profile.settings.firstRunDone && route.name !== 'play' && route.name !== 'katakata') screen = <VoiceCheck onboarding />;
+  else if (askTarget) screen = <TargetConfirm to={askTarget} current={target} onConfirm={() => confirmTarget(askTarget)} onCancel={cancelTarget} />;
   else
     switch (route.name) {
       case 'browse':
@@ -127,7 +151,7 @@ export function App() {
         screen = <LevelCheck resultId={route.resultId} key={route.resultId ?? 'new'} />;
         break;
       case 'focus':
-        screen = <Focus pack={route.pack} unit={route.unit} mode={route.mode} key={`${route.pack ?? ''}/${route.unit ?? ''}/${route.mode ?? ''}`} />;
+        screen = <Focus pack={route.pack} unit={route.unit} mode={route.mode} topic={route.topic} key={`${route.pack ?? ''}/${route.unit ?? ''}/${route.mode ?? ''}/${route.topic ?? ''}`} />;
         break;
       case 'katakata':
         screen = <FromKatakata ui={route.ui} />;
@@ -135,10 +159,34 @@ export function App() {
       default:
         screen = <Home />;
     }
+  const onboarding = !profile.settings.firstRunDone && route.name !== 'play' && route.name !== 'katakata';
+  const chipUrl = chip && !onboarding ? chipHref(chip.chip) : null;
   return (
     <>
+      {chipUrl && chip && (
+        <nav class="return-chip-bar">
+          <a class="return-chip" href={chipUrl} rel="noopener" aria-label={t('link.back.aria')} data-testid="return-chip" data-concept={chip.chip.concept}>{t('link.back.katakata')}</a>
+        </nav>
+      )}
       {screen}
       <UpdateBanner />
     </>
+  );
+}
+
+/** "Switch to Malay for this?": a link asked for another learnt language. Nothing changes until the learner agrees. */
+function TargetConfirm({ to, current, onConfirm, onCancel }: { to: LinkTarget; current: string; onConfirm: () => void; onCancel: () => void }) {
+  const lang = t(`lang.name.${to}`);
+  return (
+    <div class="screen center" data-testid="target-confirm" role="alertdialog" aria-labelledby="target-confirm-title">
+      <section class="card">
+        <h1 id="target-confirm-title">{t('link.target.title', { lang })}</h1>
+        <p class="muted">{t('link.target.body', { lang, current: t(`lang.name.${current}`) })}</p>
+        <div class="row">
+          <button type="button" class="btn ghost" onClick={onCancel} data-testid="target-cancel">{t('common.cancel')}</button>
+          <button type="button" class="btn primary" onClick={onConfirm} data-testid="target-switch">{t('link.target.switch', { lang })}</button>
+        </div>
+      </section>
+    </div>
   );
 }

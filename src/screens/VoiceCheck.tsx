@@ -1,7 +1,7 @@
 // First-run check (SPEC 11): can this device speak English offline? If not, how to get a voice.
 
 import { useState } from 'preact/hooks';
-import { href, go, useProfile } from '../app/hooks';
+import { href, go, parseRoute, useProfile } from '../app/hooks';
 import { t } from '../i18n';
 import { Mascot } from '../mascot/Mascot';
 import { detectPlatform, isFallbackVoice, supported, voicesFor, voiceStatus, SAMPLE_TEXTS } from '../speech';
@@ -80,7 +80,10 @@ export function VoiceCheck({ onboarding }: { onboarding: boolean }) {
   const test = () => sayCheck();
   const done = () => {
     update('settings', (s) => ({ ...s, firstRunDone: true }));
-    go(href.home());
+    // A deep link (e.g. from Kata-Kata) is still in the address bar: leave it, and the route opens now that the check is done.
+    // Only the voice screen itself and an empty address go to Home.
+    const name = parseRoute(location.hash).name;
+    if (name === 'home' || name === 'voice') go(href.home());
   };
 
   if (!comfortDone) return <ComfortCheck onDone={() => setComfortDone(true)} />;

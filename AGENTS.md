@@ -30,6 +30,7 @@ Kept for the record; Phase 1 is finished.
 - Offline-first: everything bundled and cached by the service worker. No external fonts or scripts at runtime.
 - All text stored by language from day one. Content (ink stories, language files) kept separate from code.
 - Support languages (Japanese, Malay): Sam asked on 30 Oct 2026 for full first-draft translations instead of placeholders. Keep `docs/translation-review.md` current (`npm run lang:review`, with JA back-translations in `content/review/ja.backtranslation.json`). All Japanese and Malay still needs native-speaker review before public release.
+- Link parameters from Kata-Kata (`target`, `topic`, the return chip; SPEC 8.2): `target` never changes the learner's language without the confirm card, parameters write nothing to the profile, and the chip's `back` goes only through the allowlist in `src/app/links.ts` (no other host, no `javascript:`). Any new parameter gets unit tests for hostile values and an e2e in all three interface languages.
 - Text-to-speech: follow SPEC.md section 11 exactly (prefer local voices, start speech from a tap on iOS, text-only fallback).
 - If anything in the spec is ambiguous or contradicts itself, ask Sam rather than guessing.
 

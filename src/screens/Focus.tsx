@@ -27,7 +27,7 @@ function ViewToggle() {
   );
 }
 
-export function Focus({ pack, unit, mode }: { pack?: string; unit?: string; mode?: string }) {
+export function Focus({ pack, unit, mode, topic }: { pack?: string; unit?: string; mode?: string; topic?: string }) {
   const [index, setIndex] = useState<FocusIndex | null>(null);
   const [data, setData] = useState<FocusPack | null>(null);
   const [lesson, setLesson] = useState<Lesson | null>(null);
@@ -61,7 +61,7 @@ export function Focus({ pack, unit, mode }: { pack?: string; unit?: string; mode
   const meta = index.packs.find((p) => p.id === pack);
   if (!pack || !data || !meta) return <FocusHome index={index} />;
   const parsed: RoundMode | undefined = mode === 'mix' ? 'mix' : FOCUS_BANDS.includes(Number(mode) as FocusBand) ? (Number(mode) as FocusBand) : undefined;
-  if (data.kind === 'grammar' && parsed) return <GrammarRound pack={data} meta={meta} mode={parsed} />;
+  if (data.kind === 'grammar' && parsed) return <GrammarRound pack={data} meta={meta} mode={parsed} topic={topic} />;
   if (data.kind === 'email' && unit) {
     const e = data.emails.find((x) => x.id === unit);
     if (e) return <EmailRun pack={data} meta={meta} email={e} selfCheck={index.selfCheck} mode={parsed} />;
