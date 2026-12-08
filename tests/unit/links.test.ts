@@ -12,6 +12,8 @@ describe('safeBack (the return-chip allowlist)', () => {
     '#/banding/ms/paling',
     '#/sambung/ms',
     '#/sambung/ms/kalau',
+    '#/sifat/ms',
+    '#/sifat/ms/warna',
     '#/kala/en/past_simple',
     '#/nombor/masa',
     '#/sedia/4',
