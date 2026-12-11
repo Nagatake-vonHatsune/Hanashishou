@@ -328,13 +328,13 @@ or an item in one of four formats:
 corrected sentence) and `review` (see below). The same verdict fields may be added to grammar-pack options; items
 without them load as before (the first option is right).
 
-**Every option has a meaning** (lessons, grammar packs and email gaps, right or wrong): `"meaning": { en, ja, ja_en }`,
+**Every option has a meaning** (lessons, grammar packs and email gaps, right or wrong): `"meaning": { en, ja, ja_en, ms }`,
 the key word or phrase and what it means as used in this sentence, then why it works or does not fit, in 20 English
 words or fewer, written `key = what it means here; why` (`≠` is fine too). Examples:
 `until = continuing up to a time; for a deadline use 'by'.` · `attend to = deal with; to be present at it, say 'attend
 the briefing'.` · `Send them today = a bare order; good English, but too blunt for an important supplier.` After an
 answer, the screen shows the meaning and the explanation of every option, whatever the learner picked, in all four
-formats, the grammar packs and the emails. (Malay drafts of the meanings are still to come.)
+formats, the grammar packs and the emails. Malay drafts of every meaning were added on 11 Dec 2026 (key phrase kept in English, grammar terms in English as in the notes); they need a native check like the rest of the Malay.
 
 **Rules the build checks:** at least 30 items per lesson, all four formats present, at least 25% of all options wrong or
 blunt, every wrong option with an error type and a note, every blunt option with a note and a softer fix, every correct
