@@ -304,7 +304,7 @@ function MistakeRun({ packs }: { packs: PackData[] }) {
 function LessonRedo({ m, onDone }: { m: Extract<Mistake, { kind: 'focus' }>; onDone: (clean: boolean) => void }) {
   useFocusKeyListener(false, () => undefined);
   const [lesson, setLesson] = useState<Lesson | null | undefined>(undefined);
-  useEffect(() => void loadFocusLesson(m.focusPack).then(setLesson).catch(() => setLesson(null)), [m.id]);
+  useEffect(() => void loadFocusLesson(m.focusPack, m.target ?? 'en').then(setLesson).catch(() => setLesson(null)), [m.id]);
   if (lesson === undefined) return <p class="muted">{t('common.loading')}</p>;
   const item = lesson?.stages.flatMap((st) => st.steps).find((s): s is LessonItem => isItem(s) && s.id === m.unitId);
   if (lesson && item)
@@ -337,7 +337,7 @@ function PackRedo({ m, onDone }: { m: Extract<Mistake, { kind: 'focus' }>; onDon
   const profile = useProfile();
   useFocusKeyListener(false, () => undefined); // keys 1 to 4 and Enter, as in Focus; Redo my mistakes is the learner's own practice (recorded as usual)
   const [pack, setPack] = useState<FocusPack | null | undefined>(undefined);
-  useEffect(() => void loadFocusPack(m.focusPack).then(setPack).catch(() => setPack(null)), [m.id]);
+  useEffect(() => void loadFocusPack(m.focusPack, m.target ?? 'en').then(setPack).catch(() => setPack(null)), [m.id]);
   if (pack === undefined) return <p class="muted">{t('common.loading')}</p>;
   const item = pack?.kind === 'grammar' ? pack.items.find((x) => x.id === m.unitId) : undefined;
   if (pack && item)

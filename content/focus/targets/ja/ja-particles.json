@@ -1,0 +1,1269 @@
+{
+ "id": "ja-particles",
+ "kind": "grammar",
+ "icon": "📍",
+ "order": 2,
+ "title": {
+  "en": "Particles at work",
+  "ja": "仕事で使う助詞",
+  "ms": "Partikel di tempat kerja"
+ },
+ "summary": {
+  "en": "は and が, places and actions, times and deadlines, and particles with people, with the slips Malay speakers often make.",
+  "ja": "は と が、場所と動作、時間と締め切り、人に使う助詞、そしてマレー語話者によくあるまちがいです。",
+  "ms": "は dan が, tempat dan perbuatan, masa dan tarikh akhir, partikel untuk orang, serta kesilapan biasa penutur bahasa Melayu."
+ },
+ "topics": {
+  "wa_ga": {
+   "en": "は / が: topic and subject",
+   "ja": "は／が：主題と主語",
+   "ms": "は / が: topik dan subjek"
+  },
+  "ni_de": {
+   "en": "Places and actions: に / で / へ / を",
+   "ja": "場所と動作：に／で／へ／を",
+   "ms": "Tempat dan perbuatan: に / で / へ / を"
+  },
+  "time": {
+   "en": "Time: に / から / まで / までに",
+   "ja": "時間：に／から／まで／までに",
+   "ms": "Masa: に / から / まで / までに"
+  },
+  "people": {
+   "en": "People: に / と / から, and から vs より",
+   "ja": "人：に／と／から、から と より",
+   "ms": "Orang: に / と / から, serta から dan より"
+  }
+ },
+ "items": [
+  {
+   "id": "ja-par-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "wa_ga",
+   "context": "Checking a shared file at Aozora Electronics, Penang",
+   "prompt": "誰___この資料を作りましたか。",
+   "options": [
+    {
+     "text": "が",
+     "meaning": {
+      "en": "が = marks who did it; a question word as the subject always takes が.",
+      "ms": "が = menandakan siapa yang melakukannya; kata tanya sebagai subjek sentiasa menggunakan が."
+     },
+     "why": {
+      "en": "A question word such as 誰 or 何 as the subject takes が: 誰が作りましたか。",
+      "ms": "Kata tanya seperti 誰 atau 何 sebagai subjek menggunakan が: 誰が作りましたか。"
+     }
+    },
+    {
+     "text": "は",
+     "meaning": {
+      "en": "は = marks a known topic; a question word cannot be the topic.",
+      "ms": "は = menandakan topik yang sudah diketahui; kata tanya tidak boleh menjadi topik."
+     },
+     "why": {
+      "en": "は marks something already known, so it cannot follow 誰. Malay has no such marker, so the two feel the same.",
+      "ms": "は menandakan perkara yang sudah diketahui, jadi ia tidak boleh hadir selepas 誰. Bahasa Melayu tiada penanda ini, jadi kedua-duanya terasa sama."
+     }
+    },
+    {
+     "text": "を",
+     "meaning": {
+      "en": "を = marks the object; 誰を means 'whom', but here 誰 is the maker.",
+      "ms": "を = menandakan objek; 誰を bermaksud 'siapa' sebagai objek, tetapi di sini 誰 ialah pembuatnya."
+     },
+     "why": {
+      "en": "を marks the object, and the object here is この資料.",
+      "ms": "を menandakan objek, dan objek di sini ialah この資料."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A question word as the subject takes が, and so does the answer: 誰が作りましたか。リーさんが作りました。",
+    "ms": "Kata tanya sebagai subjek menggunakan が, begitu juga jawapannya: 誰が作りましたか。リーさんが作りました。"
+   }
+  },
+  {
+   "id": "ja-par-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "wa_ga",
+   "context": "Showing a new colleague round the office at Kenari Foods",
+   "prompt": "事務所の入口の横に新しいコピー機___あります。",
+   "options": [
+    {
+     "text": "が",
+     "meaning": {
+      "en": "が = marks what exists; something new with あります takes が.",
+      "ms": "が = menandakan benda yang ada; benda baharu dengan あります menggunakan が."
+     },
+     "why": {
+      "en": "Something new that is in a place takes が: 〜に〜があります。",
+      "ms": "Benda baharu yang berada di sesuatu tempat menggunakan が: 〜に〜があります。"
+     }
+    },
+    {
+     "text": "を",
+     "meaning": {
+      "en": "を = marks the object of an action; あります has no object.",
+      "ms": "を = menandakan objek bagi sesuatu perbuatan; あります tiada objek."
+     },
+     "why": {
+      "en": "あります does not take an object. Malay 'ada mesin' looks like verb and object, but in Japanese the machine takes が.",
+      "ms": "あります tidak mengambil objek. 'Ada mesin' nampak seperti kata kerja dan objek, tetapi dalam bahasa Jepun mesin itu menggunakan が."
+     }
+    },
+    {
+     "text": "で",
+     "meaning": {
+      "en": "で = the place of an action; it cannot mark the thing that exists.",
+      "ms": "で = tempat sesuatu perbuatan; ia tidak boleh menandakan benda yang wujud."
+     },
+     "why": {
+      "en": "で marks where an action happens, not the thing that is there.",
+      "ms": "で menandakan tempat perbuatan berlaku, bukan benda yang berada di situ."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Place に + thing が + あります: 入口の横にコピー機があります。",
+    "ms": "Tempat に + benda が + あります: 入口の横にコピー機があります。"
+   }
+  },
+  {
+   "id": "ja-par-03",
+   "type": "choose",
+   "band": 2,
+   "topic": "ni_de",
+   "context": "Chatting with a colleague at Tsubame Components",
+   "prompt": "毎日、会社の食堂___昼ご飯を食べます。",
+   "options": [
+    {
+     "text": "で",
+     "meaning": {
+      "en": "で = the place where an action happens; eating is an action.",
+      "ms": "で = tempat sesuatu perbuatan berlaku; makan ialah perbuatan."
+     },
+     "why": {
+      "en": "Use で for the place where you do something: 食堂で食べます。",
+      "ms": "Gunakan で untuk tempat anda melakukan sesuatu: 食堂で食べます。"
+     }
+    },
+    {
+     "text": "に",
+     "meaning": {
+      "en": "に = where something is or goes to; not where an action takes place.",
+      "ms": "に = tempat sesuatu berada atau dituju; bukan tempat perbuatan berlaku."
+     },
+     "why": {
+      "en": "Malay 'di' covers both, but Japanese splits it: に for being there, で for doing something there.",
+      "ms": "'Di' dalam bahasa Melayu merangkumi kedua-duanya, tetapi bahasa Jepun membezakannya: に untuk berada, で untuk melakukan sesuatu."
+     }
+    },
+    {
+     "text": "を",
+     "meaning": {
+      "en": "を = marks the object; the object here is 昼ご飯, not the canteen.",
+      "ms": "を = menandakan objek; objek di sini ialah 昼ご飯, bukan kantin."
+     },
+     "why": {
+      "en": "The sentence already has its object: 昼ご飯を.",
+      "ms": "Ayat ini sudah ada objeknya: 昼ご飯を."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Place + で + an action (食べる, 働く, 会議をする); place + に + being there (いる, ある, 住む).",
+    "ms": "Tempat + で + perbuatan (食べる, 働く, 会議をする); tempat + に + berada di situ (いる, ある, 住む)."
+   }
+  },
+  {
+   "id": "ja-par-04",
+   "type": "choose",
+   "band": 2,
+   "topic": "ni_de",
+   "context": "Directions for a visitor at Mutiara Digital, Cyberjaya",
+   "prompt": "受付は一階___あります。",
+   "options": [
+    {
+     "text": "に",
+     "meaning": {
+      "en": "に = where something is; あります and います take に.",
+      "ms": "に = tempat sesuatu berada; あります dan います menggunakan に."
+     },
+     "why": {
+      "en": "The place where something is takes に: 一階にあります。",
+      "ms": "Tempat sesuatu berada menggunakan に: 一階にあります。"
+     }
+    },
+    {
+     "text": "で",
+     "meaning": {
+      "en": "で = where an action happens; being somewhere is not an action.",
+      "ms": "で = tempat perbuatan berlaku; berada di sesuatu tempat bukan perbuatan."
+     },
+     "why": {
+      "en": "With あります for location, use に, not で. Both are 'di' in Malay, so the slip is common.",
+      "ms": "Dengan あります untuk lokasi, gunakan に, bukan で. Kedua-duanya 'di' dalam bahasa Melayu, jadi kesilapan ini biasa."
+     }
+    },
+    {
+     "text": "を",
+     "meaning": {
+      "en": "を = an object or a route passed through; not where something is.",
+      "ms": "を = objek atau laluan yang dilalui; bukan tempat sesuatu berada."
+     },
+     "why": {
+      "en": "を marks an object or a route, and あります takes neither.",
+      "ms": "を menandakan objek atau laluan, dan あります tidak mengambil kedua-duanya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Thing は + place に + あります / います: 受付は一階にあります。",
+    "ms": "Benda は + tempat に + あります / います: 受付は一階にあります。"
+   }
+  },
+  {
+   "id": "ja-par-05",
+   "type": "choose",
+   "band": 2,
+   "topic": "time",
+   "context": "Meeting notice at Seri Mas Logistics",
+   "prompt": "会議は午後2時___始まります。",
+   "options": [
+    {
+     "text": "に",
+     "meaning": {
+      "en": "に = at (a clock time); times with numbers take に.",
+      "ms": "に = pada (waktu jam); masa dengan nombor menggunakan に."
+     },
+     "why": {
+      "en": "Clock times and dates take に: 2時に, 5日に.",
+      "ms": "Waktu jam dan tarikh menggunakan に: 2時に, 5日に."
+     }
+    },
+    {
+     "text": "で",
+     "meaning": {
+      "en": "で = a place or a means; not a point in time.",
+      "ms": "で = tempat atau cara; bukan satu titik masa."
+     },
+     "why": {
+      "en": "で is for places and means, not clock times.",
+      "ms": "で untuk tempat dan cara, bukan waktu jam."
+     }
+    },
+    {
+     "text": "を",
+     "meaning": {
+      "en": "を = an object; a time is not an object here.",
+      "ms": "を = objek; masa bukan objek di sini."
+     },
+     "why": {
+      "en": "を does not mark a time.",
+      "ms": "を tidak menandakan masa."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A clock time or date + に: 2時に始まります。 Words like 今日, 明日 and 来週 take no particle.",
+    "ms": "Waktu jam atau tarikh + に: 2時に始まります。 Perkataan seperti 今日, 明日 dan 来週 tidak menggunakan partikel."
+   }
+  },
+  {
+   "id": "ja-par-06",
+   "type": "choose",
+   "band": 2,
+   "topic": "time",
+   "context": "Reminder from the accounts team at Kenari Foods",
+   "prompt": "交通費の申請書は、金曜日___必ず出してください。",
+   "options": [
+    {
+     "text": "までに",
+     "meaning": {
+      "en": "までに = by (a deadline); any time up to Friday.",
+      "ms": "までに = sebelum atau pada (tarikh akhir); bila-bila masa hingga hari Jumaat."
+     },
+     "why": {
+      "en": "For a deadline, use までに: do it once, no later than that day.",
+      "ms": "Untuk tarikh akhir, gunakan までに: lakukan sekali, selewat-lewatnya pada hari itu."
+     }
+    },
+    {
+     "text": "まで",
+     "meaning": {
+      "en": "まで = until; for an action that goes on, not a deadline.",
+      "ms": "まで = sehingga; untuk perbuatan yang berterusan, bukan tarikh akhir."
+     },
+     "why": {
+      "en": "まで needs an action that goes on (待つ, 働く), and 出す happens once. Malay 'sampai Jumaat' covers both, so the slip is common.",
+      "ms": "まで memerlukan perbuatan yang berterusan (待つ, 働く), dan 出す berlaku sekali. 'Sampai Jumaat' merangkumi kedua-duanya, jadi kesilapan ini biasa."
+     }
+    },
+    {
+     "text": "で",
+     "meaning": {
+      "en": "で = a place or a means; it does not mark a deadline.",
+      "ms": "で = tempat atau cara; ia tidak menandakan tarikh akhir."
+     },
+     "why": {
+      "en": "で does not give a deadline for an action such as 出す.",
+      "ms": "で tidak memberi tarikh akhir untuk perbuatan seperti 出す."
+     }
+    }
+   ],
+   "rule": {
+    "en": "までに + a one-time action (出す, 送る, 決める); まで + an action that goes on (待つ, 働く).",
+    "ms": "までに + perbuatan sekali (出す, 送る, 決める); まで + perbuatan yang berterusan (待つ, 働く)."
+   }
+  },
+  {
+   "id": "ja-par-07",
+   "type": "choose",
+   "band": 2,
+   "topic": "people",
+   "context": "Update to your manager at Hoshizora Trading",
+   "prompt": "山田さん___見積書をメールで送りました。",
+   "options": [
+    {
+     "text": "に",
+     "meaning": {
+      "en": "に = to (a person); the person who receives it.",
+      "ms": "に = kepada (seseorang); orang yang menerimanya."
+     },
+     "why": {
+      "en": "The person who receives something takes に: 山田さんに送りました。",
+      "ms": "Orang yang menerima sesuatu menggunakan に: 山田さんに送りました。"
+     }
+    },
+    {
+     "text": "を",
+     "meaning": {
+      "en": "を = the object; it would make Yamada-san the thing sent.",
+      "ms": "を = objek; ia menjadikan Yamada-san benda yang dihantar."
+     },
+     "why": {
+      "en": "The thing sent is 見積書を. Yamada-san receives it, so use に.",
+      "ms": "Benda yang dihantar ialah 見積書を. Yamada-san menerimanya, jadi gunakan に."
+     }
+    },
+    {
+     "text": "で",
+     "meaning": {
+      "en": "で = a means or place, as in メールで; not the receiver.",
+      "ms": "で = cara atau tempat, seperti メールで; bukan penerima."
+     },
+     "why": {
+      "en": "で shows how it was sent (メールで), not who received it.",
+      "ms": "で menunjukkan cara ia dihantar (メールで), bukan siapa yang menerimanya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Person + に with 送る, 渡す, 伝える and 電話する: the person on the receiving end.",
+    "ms": "Orang + に dengan 送る, 渡す, 伝える dan 電話する: orang yang menerima."
+   }
+  },
+  {
+   "id": "ja-par-08",
+   "type": "fix",
+   "band": 2,
+   "topic": "ni_de",
+   "context": "Telling a colleague how you get to work, Midori Engineering",
+   "sentence": "毎朝 電車 [を] 乗って 会社に 来ます。",
+   "options": [
+    {
+     "text": "に",
+     "meaning": {
+      "en": "に = onto (a vehicle); 乗る takes に.",
+      "ms": "に = menaiki (kenderaan); 乗る menggunakan に."
+     },
+     "why": {
+      "en": "乗る takes に for the vehicle: 電車に乗ります。",
+      "ms": "乗る menggunakan に untuk kenderaan: 電車に乗ります。"
+     }
+    },
+    {
+     "text": "で",
+     "meaning": {
+      "en": "で = by (a means), as in 電車で来ます; not with 乗る.",
+      "ms": "で = dengan (cara), seperti 電車で来ます; bukan dengan 乗る."
+     },
+     "why": {
+      "en": "電車で来ます is fine, but 乗る itself needs に.",
+      "ms": "電車で来ます betul, tetapi 乗る sendiri memerlukan に."
+     }
+    },
+    {
+     "text": "と",
+     "meaning": {
+      "en": "と = together with (a person); not for a vehicle.",
+      "ms": "と = bersama (seseorang); bukan untuk kenderaan."
+     },
+     "why": {
+      "en": "と means 'with' a person, not getting on something.",
+      "ms": "と bermaksud 'dengan' seseorang, bukan menaiki sesuatu."
+     }
+    }
+   ],
+   "corrected": "毎朝 電車 に 乗って 会社に 来ます。",
+   "rule": {
+    "en": "乗る and 入る take に, though Malay 'naik kereta api' and 'masuk bilik' have no preposition: 電車に乗る, 部屋に入る.",
+    "ms": "乗る dan 入る menggunakan に, walaupun 'naik kereta api' dan 'masuk bilik' tiada kata sendi: 電車に乗る, 部屋に入る."
+   }
+  },
+  {
+   "id": "ja-par-09",
+   "type": "build",
+   "band": 2,
+   "topic": "time",
+   "context": "Telling a visitor from Japan about your working hours",
+   "target": "毎日 9時 から 5時半 まで 働きます。",
+   "distractors": [
+    "までに"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "から = from, まで = until: 9時から5時半まで働きます。 For a deadline, use までに instead.",
+    "ms": "から = dari, まで = sehingga: 9時から5時半まで働きます。 Untuk tarikh akhir, gunakan までに."
+   }
+  },
+  {
+   "id": "ja-par-10",
+   "type": "build",
+   "band": 2,
+   "topic": "people",
+   "context": "Reporting to your manager after a client visit",
+   "target": "昨日 取引先の 社長 に 会いました。",
+   "distractors": [
+    "を"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "会う takes に (or と) for the person, not を, though Malay says 'jumpa pelanggan' with no preposition.",
+    "ms": "会う menggunakan に (atau と) untuk orang, bukan を, walaupun bahasa Melayu menyebut 'jumpa pelanggan' tanpa kata sendi."
+   }
+  },
+  {
+   "id": "ja-par-11",
+   "type": "choose",
+   "band": 3,
+   "topic": "wa_ga",
+   "context": "A visitor from the Nagoya head office asks who is in charge",
+   "prompt": "「品質管理はどなたが担当ですか。」「リーさん___担当です。」",
+   "options": [
+    {
+     "text": "が",
+     "meaning": {
+      "en": "が = picks out the answer; it answers a どなたが question.",
+      "ms": "が = menunjukkan jawapannya; ia menjawab soalan どなたが."
+     },
+     "why": {
+      "en": "The answer to a 誰が or どなたが question keeps が: リーさんが担当です。",
+      "ms": "Jawapan kepada soalan 誰が atau どなたが mengekalkan が: リーさんが担当です。"
+     }
+    },
+    {
+     "text": "は",
+     "meaning": {
+      "en": "は = about Lee-san as a known topic; it does not answer 'who?'.",
+      "ms": "は = tentang Lee-san sebagai topik yang diketahui; ia tidak menjawab 'siapa?'."
+     },
+     "why": {
+      "en": "は would talk about Lee-san as something already known instead of giving the new answer.",
+      "ms": "は bercakap tentang Lee-san sebagai perkara yang sudah diketahui, bukan memberi jawapan baharu."
+     }
+    },
+    {
+     "text": "を",
+     "meaning": {
+      "en": "を = an object; 担当です has no object.",
+      "ms": "を = objek; 担当です tiada objek."
+     },
+     "why": {
+      "en": "担当です is a noun with です, so it takes no を.",
+      "ms": "担当です ialah kata nama dengan です, jadi ia tidak mengambil を."
+     }
+    }
+   ],
+   "rule": {
+    "en": "New information, such as the answer to 'who?', takes が; known information takes は.",
+    "ms": "Maklumat baharu, seperti jawapan kepada 'siapa?', menggunakan が; maklumat yang sudah diketahui menggunakan は."
+   }
+  },
+  {
+   "id": "ja-par-12",
+   "type": "choose",
+   "band": 3,
+   "topic": "wa_ga",
+   "context": "Asking a Japanese colleague to check your draft",
+   "prompt": "私___作った資料を、もう一度確認していただけますか。",
+   "options": [
+    {
+     "text": "が",
+     "meaning": {
+      "en": "が = the doer inside a clause; 私が作った describes 資料.",
+      "ms": "が = pelaku dalam klausa; 私が作った menerangkan 資料."
+     },
+     "why": {
+      "en": "In a clause that describes a noun, the doer takes が (or の), not は.",
+      "ms": "Dalam klausa yang menerangkan kata nama, pelaku menggunakan が (atau の), bukan は."
+     }
+    },
+    {
+     "text": "は",
+     "meaning": {
+      "en": "は = the topic of the whole sentence; it cannot sit inside 〜た資料.",
+      "ms": "は = topik seluruh ayat; ia tidak boleh berada dalam 〜た資料."
+     },
+     "why": {
+      "en": "は cannot be used inside a describing clause. Malay 'yang saya buat' has no marker, so learners reach for は.",
+      "ms": "は tidak boleh digunakan dalam klausa yang menerangkan. 'Yang saya buat' tiada penanda, jadi pelajar cenderung menggunakan は."
+     }
+    },
+    {
+     "text": "を",
+     "meaning": {
+      "en": "を = an object; 私 is the maker, not the thing made.",
+      "ms": "を = objek; 私 ialah pembuatnya, bukan benda yang dibuat."
+     },
+     "why": {
+      "en": "を would make 私 the object of 作った.",
+      "ms": "を menjadikan 私 objek bagi 作った."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Inside a clause that describes a noun, use が (or の) for the doer: 私が作った資料, 田中さんが書いたメール.",
+    "ms": "Dalam klausa yang menerangkan kata nama, gunakan が (atau の) untuk pelaku: 私が作った資料, 田中さんが書いたメール."
+   }
+  },
+  {
+   "id": "ja-par-13",
+   "type": "choose",
+   "band": 3,
+   "topic": "ni_de",
+   "context": "Announcing a product briefing at Aozora Electronics",
+   "prompt": "来週の説明会は、本社の大会議室___あります。",
+   "options": [
+    {
+     "text": "で",
+     "meaning": {
+      "en": "で = where an event takes place; 説明会があります takes で.",
+      "ms": "で = tempat sesuatu acara diadakan; 説明会があります menggunakan で."
+     },
+     "why": {
+      "en": "When あります means an event is held, its place takes で.",
+      "ms": "Apabila あります bermaksud acara diadakan, tempatnya menggunakan で."
+     }
+    },
+    {
+     "text": "に",
+     "meaning": {
+      "en": "に = where a thing is; not where an event is held.",
+      "ms": "に = tempat sesuatu benda berada; bukan tempat acara diadakan."
+     },
+     "why": {
+      "en": "に + あります is for things that are there. A briefing is held, so use で.",
+      "ms": "に + あります untuk benda yang berada di situ. Taklimat diadakan, jadi gunakan で."
+     }
+    },
+    {
+     "text": "を",
+     "meaning": {
+      "en": "を = an object or a route; not the place of an event.",
+      "ms": "を = objek atau laluan; bukan tempat acara."
+     },
+     "why": {
+      "en": "あります takes no object, so を cannot be used.",
+      "ms": "あります tidak mengambil objek, jadi を tidak boleh digunakan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Things are に: 資料は会議室にあります。 Events happen で: 説明会は会議室であります。",
+    "ms": "Benda berada dengan に: 資料は会議室にあります。 Acara berlaku dengan で: 説明会は会議室であります。"
+   }
+  },
+  {
+   "id": "ja-par-14",
+   "type": "choose",
+   "band": 3,
+   "topic": "ni_de",
+   "context": "Safety briefing on the factory floor, Midori Engineering",
+   "prompt": "工場の中では、必ずこの通路___通ってください。",
+   "options": [
+    {
+     "text": "を",
+     "meaning": {
+      "en": "を = the route you pass along; 通る takes を.",
+      "ms": "を = laluan yang dilalui; 通る menggunakan を."
+     },
+     "why": {
+      "en": "A route you move along takes を: 通路を通る, 道を歩く, 橋を渡る.",
+      "ms": "Laluan yang dilalui menggunakan を: 通路を通る, 道を歩く, 橋を渡る."
+     }
+    },
+    {
+     "text": "に",
+     "meaning": {
+      "en": "に = a destination; 通る needs the route, not a goal.",
+      "ms": "に = destinasi; 通る memerlukan laluan, bukan tujuan."
+     },
+     "why": {
+      "en": "に marks where you arrive, but 通る is about the way you go through.",
+      "ms": "に menandakan tempat sampai, tetapi 通る ialah tentang laluan yang dilalui."
+     }
+    },
+    {
+     "text": "で",
+     "meaning": {
+      "en": "で = the place of an action; for moving along a route, use を.",
+      "ms": "で = tempat perbuatan; untuk bergerak di sepanjang laluan, gunakan を."
+     },
+     "why": {
+      "en": "Malay 'lalu di laluan ini' uses 'di', but Japanese uses を for a route.",
+      "ms": "'Lalu di laluan ini' menggunakan 'di', tetapi bahasa Jepun menggunakan を untuk laluan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Moving along or through a place takes を: 通路を通る, 道を渡る. Leaving a place takes を too: 部屋を出る.",
+    "ms": "Bergerak di sepanjang atau melalui sesuatu tempat menggunakan を: 通路を通る, 道を渡る. Keluar dari tempat juga menggunakan を: 部屋を出る."
+   }
+  },
+  {
+   "id": "ja-par-15",
+   "type": "choose",
+   "band": 3,
+   "topic": "time",
+   "context": "Receptionist speaking to a visitor at Hoshizora Trading",
+   "prompt": "部長が戻る___、こちらでお待ちください。",
+   "options": [
+    {
+     "text": "まで",
+     "meaning": {
+      "en": "まで = until; the waiting goes on up to the manager's return.",
+      "ms": "まで = sehingga; menunggu berterusan hingga pengurus kembali."
+     },
+     "why": {
+      "en": "お待ちください is an action that goes on, so it takes まで.",
+      "ms": "お待ちください ialah perbuatan yang berterusan, jadi ia menggunakan まで."
+     }
+    },
+    {
+     "text": "までに",
+     "meaning": {
+      "en": "までに = by (a deadline); waiting is not a one-time action.",
+      "ms": "までに = sebelum atau pada (tarikh akhir); menunggu bukan perbuatan sekali."
+     },
+     "why": {
+      "en": "までに is for doing something once before a deadline, not for waiting.",
+      "ms": "までに untuk melakukan sesuatu sekali sebelum tarikh akhir, bukan untuk menunggu."
+     }
+    },
+    {
+     "text": "に",
+     "meaning": {
+      "en": "に = at a point in time; it cannot follow a plain verb like 戻る.",
+      "ms": "に = pada satu titik masa; ia tidak boleh hadir selepas kata kerja biasa seperti 戻る."
+     },
+     "why": {
+      "en": "A plain verb cannot take に to show a time; say 戻るまで or 戻る時に.",
+      "ms": "Kata kerja biasa tidak boleh mengambil に untuk menunjukkan masa; sebut 戻るまで atau 戻る時に."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Verb + まで = until it happens: 戻るまで待つ. Verb + までに = before it happens: 戻るまでに準備する.",
+    "ms": "Kata kerja + まで = sehingga ia berlaku: 戻るまで待つ. Kata kerja + までに = sebelum ia berlaku: 戻るまでに準備する."
+   }
+  },
+  {
+   "id": "ja-par-16",
+   "type": "choose",
+   "band": 3,
+   "topic": "people",
+   "context": "Explaining a revision to a colleague at Tsubame Components",
+   "prompt": "部長___報告書を直すように言われました。",
+   "options": [
+    {
+     "text": "に",
+     "meaning": {
+      "en": "に = by (the person who acted); a passive like 言われる takes に.",
+      "ms": "に = oleh (orang yang melakukannya); pasif seperti 言われる menggunakan に."
+     },
+     "why": {
+      "en": "In a passive sentence, the person who acts takes に: 部長に言われました。",
+      "ms": "Dalam ayat pasif, orang yang melakukan perbuatan menggunakan に: 部長に言われました。"
+     }
+    },
+    {
+     "text": "で",
+     "meaning": {
+      "en": "で = a place or means; not the person in a passive.",
+      "ms": "で = tempat atau cara; bukan orang dalam ayat pasif."
+     },
+     "why": {
+      "en": "Malay 'oleh' has no single match in Japanese, and で is not it.",
+      "ms": "'Oleh' tiada satu padanan dalam bahasa Jepun, dan で bukan padanannya."
+     }
+    },
+    {
+     "text": "を",
+     "meaning": {
+      "en": "を = an object; the manager is the speaker, not the object.",
+      "ms": "を = objek; pengurus ialah orang yang bercakap, bukan objek."
+     },
+     "why": {
+      "en": "を marks the object, and the object here is 報告書を.",
+      "ms": "を menandakan objek, dan objek di sini ialah 報告書を."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Passive: person + に + passive verb: 部長に言われた, お客様にほめられた. With 言われる, から is also possible.",
+    "ms": "Pasif: orang + に + kata kerja pasif: 部長に言われた, お客様にほめられた. Dengan 言われる, から juga boleh digunakan."
+   }
+  },
+  {
+   "id": "ja-par-17",
+   "type": "fix",
+   "band": 3,
+   "topic": "people",
+   "context": "Asking a colleague to pass on a message",
+   "sentence": "この 件を 田中さん [を] 伝えて いただけますか。",
+   "options": [
+    {
+     "text": "に",
+     "meaning": {
+      "en": "に = to (the person told); 伝える takes に for the listener.",
+      "ms": "に = kepada (orang yang diberitahu); 伝える menggunakan に untuk pendengar."
+     },
+     "why": {
+      "en": "伝える: the message takes を, the person takes に: この件を田中さんに伝える.",
+      "ms": "伝える: mesej menggunakan を, orang menggunakan に: この件を田中さんに伝える."
+     }
+    },
+    {
+     "text": "で",
+     "meaning": {
+      "en": "で = a means or place; not the person who hears it.",
+      "ms": "で = cara atau tempat; bukan orang yang mendengarnya."
+     },
+     "why": {
+      "en": "で shows how or where, not who receives the message.",
+      "ms": "で menunjukkan cara atau tempat, bukan siapa yang menerima mesej."
+     }
+    },
+    {
+     "text": "が",
+     "meaning": {
+      "en": "が = the subject; with いただけますか, the listener cannot take が.",
+      "ms": "が = subjek; dengan いただけますか, pendengar tidak boleh menggunakan が."
+     },
+     "why": {
+      "en": "が would make Tanaka-san the one who passes it on, which clashes with いただけますか.",
+      "ms": "が menjadikan Tanaka-san orang yang menyampaikan, dan ini bercanggah dengan いただけますか."
+     }
+    }
+   ],
+   "corrected": "この 件を 田中さん に 伝えて いただけますか。",
+   "rule": {
+    "en": "Malay 'beritahu Tanaka-san' has no preposition, but 伝える, 聞く, 教える and 連絡する take に for the person.",
+    "ms": "'Beritahu Tanaka-san' tiada kata sendi, tetapi 伝える, 聞く, 教える dan 連絡する menggunakan に untuk orang itu."
+   }
+  },
+  {
+   "id": "ja-par-18",
+   "type": "fix",
+   "band": 3,
+   "topic": "ni_de",
+   "context": "Telling your team about a new assignment, Mutiara Digital",
+   "sentence": "来月から 新しい プロジェクト [を] 参加する ことに なりました。",
+   "options": [
+    {
+     "text": "に",
+     "meaning": {
+      "en": "に = in (what you join); 参加する takes に.",
+      "ms": "に = dalam (perkara yang disertai); 参加する menggunakan に."
+     },
+     "why": {
+      "en": "参加する takes に for what you join: プロジェクトに参加する.",
+      "ms": "参加する menggunakan に untuk perkara yang disertai: プロジェクトに参加する."
+     }
+    },
+    {
+     "text": "が",
+     "meaning": {
+      "en": "が = the subject; a project cannot join anything.",
+      "ms": "が = subjek; projek tidak boleh menyertai apa-apa."
+     },
+     "why": {
+      "en": "が would make the project the one that joins.",
+      "ms": "が menjadikan projek itu pihak yang menyertai."
+     }
+    },
+    {
+     "text": "と",
+     "meaning": {
+      "en": "と = together with; it suggests joining alongside the project.",
+      "ms": "と = bersama; ia membawa maksud menyertai bersama projek itu."
+     },
+     "why": {
+      "en": "と is for doing something with someone, not for what you join.",
+      "ms": "と untuk melakukan sesuatu bersama seseorang, bukan untuk perkara yang disertai."
+     }
+    }
+   ],
+   "corrected": "来月から 新しい プロジェクト に 参加する ことに なりました。",
+   "rule": {
+    "en": "Malay 'sertai projek' takes a direct object, but 参加する, 出席する and 入る take に: 会議に出席する.",
+    "ms": "'Sertai projek' mengambil objek terus, tetapi 参加する, 出席する dan 入る menggunakan に: 会議に出席する."
+   }
+  },
+  {
+   "id": "ja-par-19",
+   "type": "build",
+   "band": 3,
+   "topic": "time",
+   "context": "Promising a report to the head office",
+   "target": "報告書は 来週の 水曜日 までに 提出します。",
+   "distractors": [
+    "まで"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "までに + a one-time action at a deadline: 水曜日までに提出します。 まで alone means 'until'.",
+    "ms": "までに + perbuatan sekali dengan tarikh akhir: 水曜日までに提出します。 まで sahaja bermaksud 'sehingga'."
+   }
+  },
+  {
+   "id": "ja-par-20",
+   "type": "build",
+   "band": 3,
+   "topic": "people",
+   "context": "Quarterly sales update at Kenari Foods",
+   "target": "今年の 売上は 去年 より 二割 多いです。",
+   "distractors": [
+    "から"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "より = than, for comparing: 去年より多い. から means 'from', a starting point or a source.",
+    "ms": "より = daripada, untuk perbandingan: 去年より多い. から bermaksud 'dari', iaitu titik mula atau sumber."
+   }
+  },
+  {
+   "id": "ja-par-21",
+   "type": "choose",
+   "band": 4,
+   "topic": "wa_ga",
+   "context": "Speaking to a client after your colleague Yamada has explained the schedule",
+   "prompt": "先ほど山田___申しましたとおり、納期は来月末でございます。",
+   "options": [
+    {
+     "text": "が",
+     "meaning": {
+      "en": "が = the doer inside the 〜とおり clause; 山田 without さん is your own colleague.",
+      "ms": "が = pelaku dalam klausa 〜とおり; 山田 tanpa さん ialah rakan sekerja anda sendiri."
+     },
+     "why": {
+      "en": "Inside a clause such as 〜とおり, the doer takes が, not は.",
+      "ms": "Dalam klausa seperti 〜とおり, pelaku menggunakan が, bukan は."
+     }
+    },
+    {
+     "text": "は",
+     "meaning": {
+      "en": "は = the main topic; it cannot be used inside the 〜とおり clause.",
+      "ms": "は = topik utama; ia tidak boleh digunakan dalam klausa 〜とおり."
+     },
+     "why": {
+      "en": "は belongs to the main sentence; inside 〜とおり it is wrong.",
+      "ms": "は untuk ayat utama; dalam 〜とおり ia salah."
+     }
+    },
+    {
+     "text": "を",
+     "meaning": {
+      "en": "を = an object; 山田 is the speaker, not what was said.",
+      "ms": "を = objek; 山田 ialah orang yang bercakap, bukan perkara yang dikatakan."
+     },
+     "why": {
+      "en": "を would make 山田 the thing that was said.",
+      "ms": "を menjadikan 山田 perkara yang dikatakan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "In a clause such as 〜とおり, 〜時 or 〜たら, the doer takes が. To clients, name your own colleague without さん: 山田が申しました.",
+    "ms": "Dalam klausa seperti 〜とおり, 〜時 atau 〜たら, pelaku menggunakan が. Kepada pelanggan, sebut nama rakan sekerja sendiri tanpa さん: 山田が申しました."
+   }
+  },
+  {
+   "id": "ja-par-22",
+   "type": "choose",
+   "band": 4,
+   "topic": "wa_ga",
+   "context": "Closing line of an email to a customer",
+   "prompt": "ご不明な点___ございましたら、お気軽にお問い合わせください。",
+   "options": [
+    {
+     "text": "が",
+     "meaning": {
+      "en": "が = marks what may exist; ございます, the polite ある, takes が.",
+      "ms": "が = menandakan perkara yang mungkin ada; ございます, iaitu ある yang sopan, menggunakan が."
+     },
+     "why": {
+      "en": "ある and ございます take が for what exists, also inside 〜たら.",
+      "ms": "ある dan ございます menggunakan が untuk perkara yang ada, juga dalam 〜たら."
+     }
+    },
+    {
+     "text": "を",
+     "meaning": {
+      "en": "を = an object; ございます has no object.",
+      "ms": "を = objek; ございます tiada objek."
+     },
+     "why": {
+      "en": "ございます is the polite ある, which never takes を.",
+      "ms": "ございます ialah ある yang sopan, dan ia tidak pernah mengambil を."
+     }
+    },
+    {
+     "text": "に",
+     "meaning": {
+      "en": "に = the place where something is; here the unclear point is the thing itself.",
+      "ms": "に = tempat sesuatu berada; di sini perkara yang tidak jelas itu ialah bendanya."
+     },
+     "why": {
+      "en": "に would mark a place, but ご不明な点 is what exists.",
+      "ms": "に menandakan tempat, tetapi ご不明な点 ialah perkara yang ada."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The polite ある is ございます, and it still takes が: ご質問がございましたら, 在庫がございます.",
+    "ms": "ある yang sopan ialah ございます, dan ia masih menggunakan が: ご質問がございましたら, 在庫がございます."
+   }
+  },
+  {
+   "id": "ja-par-23",
+   "type": "choose",
+   "band": 4,
+   "topic": "wa_ga",
+   "context": "Explaining support hours to a client, Mutiara Digital",
+   "prompt": "平日は対応いたしますが、土日___対応いたしかねます。",
+   "options": [
+    {
+     "text": "は",
+     "meaning": {
+      "en": "は = contrast; weekdays yes, weekends no.",
+      "ms": "は = perbandingan; hari bekerja boleh, hujung minggu tidak."
+     },
+     "why": {
+      "en": "Two things set against each other both take は: 平日は〜、土日は〜.",
+      "ms": "Dua perkara yang dibandingkan kedua-duanya menggunakan は: 平日は〜、土日は〜."
+     }
+    },
+    {
+     "text": "が",
+     "meaning": {
+      "en": "が = the subject; it makes the weekend the one unable to respond.",
+      "ms": "が = subjek; ia menjadikan hujung minggu pihak yang tidak dapat membantu."
+     },
+     "why": {
+      "en": "が would make 土日 the subject of 対応いたしかねます, which makes no sense.",
+      "ms": "が menjadikan 土日 subjek bagi 対応いたしかねます, dan ini tidak masuk akal."
+     }
+    },
+    {
+     "text": "を",
+     "meaning": {
+      "en": "を = an object; a time like 土日 is not what 対応する handles.",
+      "ms": "を = objek; masa seperti 土日 bukan perkara yang diuruskan oleh 対応する."
+     },
+     "why": {
+      "en": "A time such as 土日 cannot be the object of 対応する.",
+      "ms": "Masa seperti 土日 tidak boleh menjadi objek bagi 対応する."
+     }
+    }
+   ],
+   "rule": {
+    "en": "は shows contrast, often in a polite refusal: 平日は対応いたしますが、土日は対応いたしかねます。",
+    "ms": "は menunjukkan perbandingan, selalunya dalam penolakan yang sopan: 平日は対応いたしますが、土日は対応いたしかねます。"
+   }
+  },
+  {
+   "id": "ja-par-24",
+   "type": "choose",
+   "band": 4,
+   "topic": "ni_de",
+   "context": "Formal notice of a product briefing",
+   "prompt": "新製品の説明会は、本社三階の大会議室___開催いたします。",
+   "options": [
+    {
+     "text": "にて",
+     "meaning": {
+      "en": "にて = formal で; the place where an event is held, in notices.",
+      "ms": "にて = で yang formal; tempat acara diadakan, dalam notis."
+     },
+     "why": {
+      "en": "In formal notices and letters, にて replaces で for the place of an event.",
+      "ms": "Dalam notis dan surat formal, にて menggantikan で untuk tempat acara."
+     }
+    },
+    {
+     "text": "に",
+     "meaning": {
+      "en": "に = where something is; a place where an event is held takes で or にて.",
+      "ms": "に = tempat sesuatu berada; tempat acara diadakan menggunakan で atau にて."
+     },
+     "why": {
+      "en": "開催する is an action, so its place takes で, or にて in formal writing.",
+      "ms": "開催する ialah perbuatan, jadi tempatnya menggunakan で, atau にて dalam tulisan formal."
+     }
+    },
+    {
+     "text": "へ",
+     "meaning": {
+      "en": "へ = towards (a direction); not the place of an event.",
+      "ms": "へ = ke arah (sesuatu tempat); bukan tempat acara."
+     },
+     "why": {
+      "en": "へ shows a direction of movement, and 開催する does not move anywhere.",
+      "ms": "へ menunjukkan arah pergerakan, dan 開催する tidak bergerak ke mana-mana."
+     }
+    }
+   ],
+   "rule": {
+    "en": "にて is the formal written form of で: 大会議室にて開催いたします, メールにてご連絡いたします.",
+    "ms": "にて ialah bentuk tulisan formal bagi で: 大会議室にて開催いたします, メールにてご連絡いたします."
+   }
+  },
+  {
+   "id": "ja-par-25",
+   "type": "choose",
+   "band": 4,
+   "topic": "time",
+   "context": "Chairing the end of a meeting with a Japanese partner",
+   "prompt": "本日の会議は、これ___終了いたします。",
+   "options": [
+    {
+     "text": "をもちまして",
+     "meaning": {
+      "en": "をもちまして = formal 'with this' (= で); marks the end point in speeches.",
+      "ms": "をもちまして = 'dengan ini' yang formal (= で); menandakan titik akhir dalam ucapan."
+     },
+     "why": {
+      "en": "Formal closings use をもちまして: これをもちまして終了いたします。",
+      "ms": "Penutup formal menggunakan をもちまして: これをもちまして終了いたします。"
+     }
+    },
+    {
+     "text": "まで",
+     "meaning": {
+      "en": "まで = until; it cannot mark the moment something ends.",
+      "ms": "まで = sehingga; ia tidak boleh menandakan saat sesuatu tamat."
+     },
+     "why": {
+      "en": "まで needs an action that goes on, and 終了する happens at one point.",
+      "ms": "まで memerlukan perbuatan yang berterusan, dan 終了する berlaku pada satu titik."
+     }
+    },
+    {
+     "text": "までに",
+     "meaning": {
+      "en": "までに = by (a deadline); not 'with this, we close'.",
+      "ms": "までに = sebelum atau pada (tarikh akhir); bukan 'dengan ini, kita tamatkan'."
+     },
+     "why": {
+      "en": "までに sets a deadline, but here the meeting ends now.",
+      "ms": "までに menetapkan tarikh akhir, tetapi di sini mesyuarat tamat sekarang."
+     }
+    }
+   ],
+   "rule": {
+    "en": "これで終わります in everyday speech; これをもちまして終了いたします at formal meetings and ceremonies.",
+    "ms": "これで終わります dalam percakapan biasa; これをもちまして終了いたします dalam mesyuarat dan majlis formal."
+   }
+  },
+  {
+   "id": "ja-par-26",
+   "type": "choose",
+   "band": 4,
+   "topic": "people",
+   "context": "Email to a client's department head, Hoshizora Trading",
+   "prompt": "山本部長___ご覧いただきたい資料がございます。",
+   "options": [
+    {
+     "text": "に",
+     "meaning": {
+      "en": "に = the person who kindly does it; 〜いただく takes に.",
+      "ms": "に = orang yang sudi melakukannya; 〜いただく menggunakan に."
+     },
+     "why": {
+      "en": "With いただく, the person who does the favour takes に: 部長にご覧いただく.",
+      "ms": "Dengan いただく, orang yang melakukan sesuatu untuk anda menggunakan に: 部長にご覧いただく."
+     }
+    },
+    {
+     "text": "が",
+     "meaning": {
+      "en": "が = the subject; with いただく, the subject is you, the receiver.",
+      "ms": "が = subjek; dengan いただく, subjeknya ialah anda, si penerima."
+     },
+     "why": {
+      "en": "いただく is your action (receiving), so the department head cannot take が.",
+      "ms": "いただく ialah perbuatan anda (menerima), jadi ketua jabatan itu tidak boleh menggunakan が."
+     }
+    },
+    {
+     "text": "を",
+     "meaning": {
+      "en": "を = an object; the department head is not what is looked at.",
+      "ms": "を = objek; ketua jabatan itu bukan benda yang dilihat."
+     },
+     "why": {
+      "en": "を would make the department head the thing to be looked at.",
+      "ms": "を menjadikan ketua jabatan itu benda yang dilihat."
+     }
+    }
+   ],
+   "rule": {
+    "en": "〜ていただく and お〜いただく: the person who does it for you takes に: 部長にご確認いただく.",
+    "ms": "〜ていただく dan お〜いただく: orang yang melakukannya untuk anda menggunakan に: 部長にご確認いただく."
+   }
+  },
+  {
+   "id": "ja-par-27",
+   "type": "fix",
+   "band": 4,
+   "topic": "people",
+   "context": "Telling your department head what happens after a meeting, Midori Engineering",
+   "sentence": "会議の 結果は 私から 社長 [を] ご報告いたします。",
+   "options": [
+    {
+     "text": "に",
+     "meaning": {
+      "en": "に = to (the person reported to); 報告する takes に.",
+      "ms": "に = kepada (orang yang menerima laporan); 報告する menggunakan に."
+     },
+     "why": {
+      "en": "報告する: the content takes を or は, the person takes に: 社長にご報告いたします.",
+      "ms": "報告する: isi laporan menggunakan を atau は, orang menggunakan に: 社長にご報告いたします."
+     }
+    },
+    {
+     "text": "と",
+     "meaning": {
+      "en": "と = together with; it would mean reporting alongside the president.",
+      "ms": "と = bersama; ia bermaksud melapor bersama-sama 社長."
+     },
+     "why": {
+      "en": "と is for doing something together, not for the person who listens.",
+      "ms": "と untuk melakukan sesuatu bersama-sama, bukan untuk orang yang mendengar."
+     }
+    },
+    {
+     "text": "で",
+     "meaning": {
+      "en": "で = a place or means; not the person who hears the report.",
+      "ms": "で = tempat atau cara; bukan orang yang mendengar laporan."
+     },
+     "why": {
+      "en": "で cannot mark the person who receives a report.",
+      "ms": "で tidak boleh menandakan orang yang menerima laporan."
+     }
+    }
+   ],
+   "corrected": "会議の 結果は 私から 社長 に ご報告いたします。",
+   "rule": {
+    "en": "報告する, 説明する and 連絡する take に for the person, even where Malay says 'maklumkan pengurus' with no preposition.",
+    "ms": "報告する, 説明する dan 連絡する menggunakan に untuk orang, walaupun bahasa Melayu menyebut 'maklumkan pengurus' tanpa kata sendi."
+   }
+  },
+  {
+   "id": "ja-par-28",
+   "type": "fix",
+   "band": 4,
+   "topic": "time",
+   "context": "Formal email asking a supplier for a reply",
+   "sentence": "お見積もりの 件、 今週 金曜日 [まで] ご返信いただけますと 幸いです。",
+   "options": [
+    {
+     "text": "までに",
+     "meaning": {
+      "en": "までに = by (a deadline); one reply, no later than Friday.",
+      "ms": "までに = sebelum atau pada (tarikh akhir); satu balasan, selewat-lewatnya hari Jumaat."
+     },
+     "why": {
+      "en": "A reply is a one-time action before a deadline, so use までに.",
+      "ms": "Balasan ialah perbuatan sekali sebelum tarikh akhir, jadi gunakan までに."
+     }
+    },
+    {
+     "text": "で",
+     "meaning": {
+      "en": "で = an end point, as in 金曜日で締め切ります; not with ご返信いただく.",
+      "ms": "で = titik akhir, seperti 金曜日で締め切ります; bukan dengan ご返信いただく."
+     },
+     "why": {
+      "en": "で can say when something closes (金曜日で終了), but not the deadline for an action.",
+      "ms": "で boleh menyatakan bila sesuatu ditutup (金曜日で終了), tetapi bukan tarikh akhir untuk sesuatu perbuatan."
+     }
+    },
+    {
+     "text": "を",
+     "meaning": {
+      "en": "を = an object; Friday is a time, not the thing replied to.",
+      "ms": "を = objek; Jumaat ialah masa, bukan perkara yang dibalas."
+     },
+     "why": {
+      "en": "を cannot mark a time here.",
+      "ms": "を tidak boleh menandakan masa di sini."
+     }
+    }
+   ],
+   "corrected": "お見積もりの 件、 今週 金曜日 までに ご返信いただけますと 幸いです。",
+   "rule": {
+    "en": "A polite deadline still needs までに: 金曜日までにご返信いただけますと幸いです。 まで alone means 'until'.",
+    "ms": "Tarikh akhir yang sopan masih memerlukan までに: 金曜日までにご返信いただけますと幸いです。 まで sahaja bermaksud 'sehingga'."
+   }
+  },
+  {
+   "id": "ja-par-29",
+   "type": "build",
+   "band": 4,
+   "topic": "people",
+   "context": "Contact line at the end of a customer notice",
+   "target": "ご質問は 担当の 鈴木 まで お寄せください。",
+   "distractors": [
+    "までに"
+   ],
+   "direction": "back",
+   "rule": {
+    "en": "Person + まで = 'to (this contact)' in notices: 担当の鈴木までご連絡ください. Not までに, which marks a deadline.",
+    "ms": "Orang + まで = 'kepada (orang yang dihubungi)' dalam notis: 担当の鈴木までご連絡ください. Bukan までに, yang menandakan tarikh akhir."
+   }
+  },
+  {
+   "id": "ja-par-30",
+   "type": "build",
+   "band": 4,
+   "topic": "ni_de",
+   "context": "Directions for visitors at the Tokyo head office",
+   "target": "まず 一階の 受付 で 入館証を お受け取りください。",
+   "distractors": [
+    "に"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "受け取る is an action, so its place takes で: 受付でお受け取りください. に is for where something is or goes.",
+    "ms": "受け取る ialah perbuatan, jadi tempatnya menggunakan で: 受付でお受け取りください. に untuk tempat sesuatu berada atau dituju."
+   }
+  }
+ ]
+}

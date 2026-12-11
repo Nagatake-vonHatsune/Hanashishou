@@ -85,13 +85,13 @@ export function App() {
   if (error) return <div class="screen center"><p>{t('error.load')}</p><p class="muted small">{error}</p></div>;
   if (!ready || loadedTarget !== target) return <div class="screen center">{t('common.loading')}</div>;
 
-  // ?target= on a lesson or an episode: the learner decides before anything changes (Focus is English only for now).
+  // ?target= on a lesson or an episode: the learner decides before anything changes. Each learnt language has its own
+  // lessons, so Cancel on a lesson link goes home (the lesson is not in the current language's list).
   const isLesson = route.name === 'focus' && route.pack === 'lesson';
   const requested: LinkTarget | undefined = route.name === 'play' || isLesson ? route.target : undefined;
-  const askTarget = requested && requested !== target && (!isLesson || requested === 'en') ? requested : undefined;
+  const askTarget = requested && requested !== target ? requested : undefined;
   const cancelTarget = () => {
-    // A lesson needs English: with Malay still the learnt language, Cancel goes home instead of an "English only" page.
-    if (isLesson && target !== 'en') go(href.home());
+    if (isLesson) go(href.home());
     else location.replace(withoutTarget(location.hash));
   };
   const confirmTarget = (to: LinkTarget) => {

@@ -7,7 +7,7 @@ import { href, useProfile } from '../app/hooks';
 import { bi, cs, t } from '../i18n';
 import { say, stopAll } from '../app/say';
 import { loadBuyTime } from '../content/loader';
-import { update } from '../store';
+import { currentTarget, update } from '../store';
 import { BilingualText } from '../nodes/BilingualText';
 import type { SpeakRating } from '../level';
 import type { BuyTimePhrase } from '../content/types';
@@ -40,7 +40,7 @@ export function TalkRun({ pack, meta, card, mode }: { pack: TalkPack; meta: Focu
   const [levelUp, setLevelUp] = useState<number | undefined>();
   const [buyTime, setBuyTime] = useState<BuyTimePhrase[]>([]);
   useEffect(() => {
-    void loadBuyTime('en').then((b) => {
+    void loadBuyTime().then((b) => {
       const good = b.phrases.filter((p) => p.good);
       setBuyTime([...good].sort(() => Math.random() - 0.5).slice(0, 3));
     });
@@ -113,7 +113,7 @@ export function TalkRun({ pack, meta, card, mode }: { pack: TalkPack; meta: Focu
 
       <section class="card" data-testid="talk-card">
         <h2 class="card-kicker">❓ {t('focus.talk.questions')}</h2>
-        <ol class="focus-questions" lang="en">
+        <ol class="focus-questions" lang={currentTarget()}>
           {card.questions.map((q) => <li key={q}>{q}</li>)}
         </ol>
       </section>
@@ -127,7 +127,7 @@ export function TalkRun({ pack, meta, card, mode }: { pack: TalkPack; meta: Focu
           </section>
           <section class="card">
             <h2 class="card-kicker">💬 {t('focus.talk.phrases')}</h2>
-            <ul class="focus-phrases" lang="en">
+            <ul class="focus-phrases" lang={currentTarget()}>
               {card.phrases.map((p) => (
                 <li key={p}>
                   <button type="button" class="link-btn" onClick={() => say(p)} aria-label={`${t('speak.hear')}: ${p}`}>🔊</button> {p}
@@ -138,7 +138,7 @@ export function TalkRun({ pack, meta, card, mode }: { pack: TalkPack; meta: Focu
           {buyTime.length > 0 && (
             <section class="card">
               <h2 class="card-kicker">⏳ {t('focus.talk.buyTime')}</h2>
-              <ul class="focus-phrases" lang="en">
+              <ul class="focus-phrases" lang={currentTarget()}>
                 {buyTime.map((p) => <li key={p.text}>{p.text}</li>)}
               </ul>
             </section>
@@ -192,7 +192,7 @@ export function TalkRun({ pack, meta, card, mode }: { pack: TalkPack; meta: Focu
           {FOCUS_BANDS.map((b) => (
             <div key={b} class={`focus-model${played === FOCUS_BANDS.indexOf(b) ? ' playing' : ''}`}>
               <span class={`focus-band b${b}`}>{bandLabel(b)}</span>
-              <p lang="en">{card.models[b]}</p>
+              <p lang={currentTarget()}>{card.models[b]}</p>
               <span class="row">
                 <button type="button" class="icon-btn" aria-label={t('speech.replay')} title={t('speech.replay')} onClick={() => say(card.models[b])} data-testid="talk-model-say">🔊</button>
                 <button type="button" class="icon-btn" aria-label={t('speech.slow')} title={t('speech.slow')} onClick={() => say(card.models[b], true)}>🐢</button>

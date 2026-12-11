@@ -60,6 +60,26 @@ if (fs.existsSync(focusDir)) {
     for (const [k, t] of rows) md += `| \`${k.replace(/^\./, '')}\` | ${cell(t.en)} | ${cell(t.ja)} | ${cell(t.ja_en)} | ${cell(t.ms)} |\n`;
     md += '\n';
   }
+  // Malay and Japanese learners' Focus (content/focus/targets/<lang>/): the practised sentences are in that language and
+  // stay as written; the tables cover the explanations (English plus the other support language) and labels.
+  for (const lang of ['ms', 'ja']) {
+    const dir = path.join(focusDir, 'targets', lang);
+    if (!fs.existsSync(dir)) continue;
+    const ld = path.join(dir, 'lessons');
+    const files = [
+      ...fs.readdirSync(dir).filter((x) => x.endsWith('.json')).sort(),
+      ...(fs.existsSync(ld) ? fs.readdirSync(ld).filter((x) => x.endsWith('.json')).sort().map((x) => `lessons/${x}`) : []),
+    ];
+    if (!files.length) continue;
+    md += `# Focus for ${lang === 'ms' ? 'Malay' : 'Japanese'} learners\n\ncontent/focus/targets/${lang}/. Drafts for native review.\n\n`;
+    for (const f of files) {
+      const rows: [string, T3][] = [];
+      walk(JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')), '', rows);
+      md += `## focus (${lang}): ${f.replace('.json', '')}\n\n| Key | English | 日本語 | JA → EN | Bahasa Melayu |\n|---|---|---|---|---|\n`;
+      for (const [k, t] of rows) md += `| \`${k.replace(/^\./, '')}\` | ${cell(t.en)} | ${cell(t.ja)} | ${cell(t.ja_en)} | ${cell(t.ms)} |\n`;
+      md += '\n';
+    }
+  }
 }
 
 // ---------- Japanese and Malay as the learnt language ----------

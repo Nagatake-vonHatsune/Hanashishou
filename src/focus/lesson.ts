@@ -183,6 +183,8 @@ export interface CheckOpts {
   knownCorrect?: Map<string, string>;
   /** Called for every Text3, so the build can count missing translations. */
   onText?: (t: Text3 | undefined) => void;
+  /** The learnt language (default English). Sentences in another learnt language skip the English-only checks. */
+  target?: string;
 }
 
 /** Check one lesson. Errors fail the build; review rows go to docs/lesson-review.csv for Sam. */
@@ -192,6 +194,9 @@ export function checkLesson(lesson: Lesson, opts: CheckOpts = {}): { errors: str
   const L = `lesson ${lesson.id ?? '?'}`;
   const err = (where: string, msg: string) => errors.push(`${where}: ${msg}`);
   const english: [string, string][] = []; // [where, text] for the spelling check
+  const isEn = (opts.target ?? 'en') === 'en';
+  /** Text in the learnt language: spelling-checked only when that is English. */
+  const learnt = (where: string, s: string) => isEn && english.push([where, s]);
   const text = (where: string, t: Text3 | undefined, what: string) => {
     opts.onText?.(t);
     if (!t?.en?.trim()) err(where, `${what} needs English text`);
@@ -226,7 +231,7 @@ export function checkLesson(lesson: Lesson, opts: CheckOpts = {}): { errors: str
         step.points?.forEach((p, i) => text(`${w} point ${i + 1}`, p, 'point'));
         for (const l of step.lines ?? []) {
           if (!l.speaker?.trim() || !l.text?.trim()) err(w, 'every line needs a speaker and text');
-          english.push([w, l.text]);
+          learnt(w, l.text);
         }
       } else if (step.kind === 'talk') {
         if (!(FOCUS_BANDS as number[]).includes(step.band)) err(w, 'band must be 2, 3 or 4');
@@ -234,7 +239,7 @@ export function checkLesson(lesson: Lesson, opts: CheckOpts = {}): { errors: str
         if (step.questions?.length !== 3) err(w, 'needs 3 guiding questions');
         if (!step.phrases || step.phrases.length < 4 || step.phrases.length > 6) err(w, 'needs 4 to 6 useful phrases');
         for (const b of FOCUS_BANDS) if (!step.models?.[b]?.trim()) err(w, `needs a model answer at band ${b}`);
-        english.push(...[...(step.questions ?? []), ...(step.phrases ?? []), ...Object.values(step.models ?? {})].map((x): [string, string] => [w, x]));
+        for (const x of [...(step.questions ?? []), ...(step.phrases ?? []), ...Object.values(step.models ?? {})]) learnt(w, x);
       } else if (isItem(step)) {
         checkItem(step, st.id, w);
       } else {
@@ -246,7 +251,7 @@ export function checkLesson(lesson: Lesson, opts: CheckOpts = {}): { errors: str
   function checkItem(item: LessonItem, stage: StageId, w: string) {
     if (!(FOCUS_BANDS as number[]).includes(item.band)) err(w, `band must be 2, 3 or 4 (got ${String(item.band)})`);
     if (item.context) english.push([w, item.context]);
-    if (item.prompt) english.push([w, item.prompt]);
+    if (item.prompt) learnt(w, item.prompt);
     if (item.rule) text(w, item.rule, 'rule');
     const opts2 = item.options ?? [];
     if (opts2.length < 2 || opts2.length > 4) err(w, 'needs 2 to 4 options (keys 1 to 4)');
@@ -255,7 +260,7 @@ export function checkLesson(lesson: Lesson, opts: CheckOpts = {}): { errors: str
     const wrong = opts2.filter(notRight); // wrong or blunt: scored as not right
     opts2.forEach((o, i) => {
       const ow = `${w} option ${i + 1} "${o.text}"`;
-      english.push([ow, o.text]);
+      learnt(ow, o.text);
       if (!(VERDICTS as readonly string[]).includes(o.verdict)) return err(ow, `needs a verdict: ${VERDICTS.map((v) => `"${v}"`).join(', ')}`);
       opts.onText?.(o.meaning);
       const mp = meaningProblem(o.meaning);
@@ -283,7 +288,7 @@ export function checkLesson(lesson: Lesson, opts: CheckOpts = {}): { errors: str
         if (n > NOTE_MAX_WORDS) err(ow, `the note has ${n} words (${NOTE_MAX_WORDS} at most)`);
       }
       if (o.fix !== undefined) {
-        english.push([ow, o.fix]);
+        learnt(ow, o.fix);
         if (normalise(o.fix) === normalise(o.text)) err(ow, 'the fix is the same as the wrong sentence');
       }
       if (o.band !== undefined) err(ow, `${kind} has no level tag`);
@@ -293,7 +298,7 @@ export function checkLesson(lesson: Lesson, opts: CheckOpts = {}): { errors: str
         reviews.push({ lesson: lesson.id, stage, item: item.id, format: `${FORMAT_LETTER[item.kind]} ${item.kind}`, option: o.text, error: o.verdict === 'blunt' ? 'blunt' : (o.error ?? ''), note: o.note?.en ?? '', reason, source, decision: o.decision });
       if (o.review?.trim()) row(o.review.trim(), 'author');
       if (o.verdict === 'blunt') return;
-      for (const [re, why] of VARIANT_PATTERNS) if (re.test(o.text)) row(why, 'auto');
+      if (isEn) for (const [re, why] of VARIANT_PATTERNS) if (re.test(o.text)) row(why, 'auto');
       const known = opts.knownCorrect?.get(normalise(o.text));
       if (known) row(`The same sentence is marked right in ${known}`, 'auto');
     });

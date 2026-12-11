@@ -1,0 +1,1269 @@
+{
+ "id": "ja-aspect",
+ "kind": "grammar",
+ "icon": "⏳",
+ "order": 1,
+ "title": {
+  "en": "Tense and aspect at work",
+  "ja": "仕事で使う時制とアスペクト",
+  "ms": "Kala dan aspek di tempat kerja"
+ },
+ "summary": {
+  "en": "た or ている, もう and まだ, actions in progress, talking about plans and decisions, and results and preparation with てある, ておく and てしまう.",
+  "ja": "「た」と「ている」、もうとまだ、進行中の動作、予定と決定の言い方、そして「てある・ておく・てしまう」で結果や準備を言う練習です。",
+  "ms": "た atau ている, もう dan まだ, perbuatan yang sedang berlaku, cara bercakap tentang rancangan dan keputusan, serta hasil dan persediaan dengan てある, ておく dan てしまう."
+ },
+ "topics": {
+  "ta_teiru": {
+   "en": "た or ている (もう / まだ)",
+   "ja": "「た」か「ている」か（もう／まだ）",
+   "ms": "た atau ている (もう / まだ)"
+  },
+  "progress": {
+   "en": "In progress and just done (ていた, ところ)",
+   "ja": "進行中と直後（ていた、ところ）",
+   "ms": "Sedang berlaku dan baru selesai (ていた, ところ)"
+  },
+  "plans": {
+   "en": "Plans and decisions (つもり, 予定, ようと思う, ことにする / ことになる)",
+   "ja": "予定と決定（つもり、予定、ようと思う、ことにする／ことになる）",
+   "ms": "Rancangan dan keputusan (つもり, 予定, ようと思う, ことにする / ことになる)"
+  },
+  "state": {
+   "en": "Results and preparation (てある, ておく, てしまう)",
+   "ja": "結果と準備（てある、ておく、てしまう）",
+   "ms": "Hasil dan persediaan (てある, ておく, てしまう)"
+  }
+ },
+ "items": [
+  {
+   "id": "ja-asp-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "ta_teiru",
+   "context": "Weekly update at Aozora Electronics, Penang",
+   "prompt": "見積書は昨日、仕入先に___。",
+   "options": [
+    {
+     "text": "送りました",
+     "meaning": {
+      "en": "送りました = sent (polite past); a finished action, right with 昨日.",
+      "ms": "送りました = sudah menghantar (bentuk lampau sopan); perbuatan yang selesai, betul dengan 昨日."
+     },
+     "why": {
+      "en": "昨日 (yesterday) is a finished time, so use the past: 送りました.",
+      "ms": "昨日 (semalam) ialah masa yang sudah tamat, jadi gunakan bentuk lampau: 送りました."
+     }
+    },
+    {
+     "text": "送ります",
+     "meaning": {
+      "en": "送ります = will send, or send as a habit; it can't go with 昨日.",
+      "ms": "送ります = akan menghantar, atau tabiat; tidak boleh digunakan dengan 昨日."
+     },
+     "why": {
+      "en": "The ます form is for habits, now or the future, not for yesterday.",
+      "ms": "Bentuk ます untuk tabiat, sekarang atau masa depan, bukan untuk semalam."
+     }
+    },
+    {
+     "text": "送るところです",
+     "meaning": {
+      "en": "送るところです = about to send now; wrong for yesterday.",
+      "ms": "送るところです = baru hendak menghantar sekarang; salah untuk semalam."
+     },
+     "why": {
+      "en": "Dictionary form + ところです means you are just about to do it.",
+      "ms": "Bentuk kamus + ところです bermaksud anda baru hendak melakukannya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A finished time (昨日, 先週, 去年) takes the past: 〜ました. Malay can leave 'sudah' out, but Japanese must mark the past on the verb.",
+    "ms": "Masa yang sudah tamat (昨日, 先週, 去年) memerlukan bentuk lampau: 〜ました. Bahasa Melayu boleh meninggalkan 'sudah', tetapi dalam bahasa Jepun kata kerja mesti berubah."
+   }
+  },
+  {
+   "id": "ja-asp-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "ta_teiru",
+   "context": "A colleague in Shah Alam asks about your report",
+   "prompt": "A：報告書はもう出しましたか。\nB：いいえ、まだ___。",
+   "options": [
+    {
+     "text": "出していません",
+     "meaning": {
+      "en": "出していません = have not submitted yet; まだ + 〜ていない means 'not yet'.",
+      "ms": "出していません = belum menghantar; まだ + 〜ていない bermaksud 'belum'."
+     },
+     "why": {
+      "en": "'Not yet' is まだ + 〜ていません, because the not-done state still continues now.",
+      "ms": "'Belum' ialah まだ + 〜ていません, kerana keadaan belum dibuat itu masih berterusan sekarang."
+     }
+    },
+    {
+     "text": "出しませんでした",
+     "meaning": {
+      "en": "出しませんでした = did not submit (closed past); sounds as if you gave up.",
+      "ms": "出しませんでした = tidak menghantar (masa lampau yang tertutup); seolah-olah anda sudah tidak mahu menghantarnya."
+     },
+     "why": {
+      "en": "The past negative closes the matter. Malay 'belum' often leads learners here; with まだ, use 〜ていません.",
+      "ms": "Negatif lampau menutup perkara itu. Perkataan 'belum' sering membawa pelajar ke sini; dengan まだ, gunakan 〜ていません."
+     }
+    },
+    {
+     "text": "出しません",
+     "meaning": {
+      "en": "出しません = will not submit, or don't submit; a refusal, not 'not yet'.",
+      "ms": "出しません = tidak akan menghantar; satu penolakan, bukan 'belum'."
+     },
+     "why": {
+      "en": "The ません form sounds like a refusal or a habit.",
+      "ms": "Bentuk ません berbunyi seperti penolakan atau tabiat."
+     }
+    }
+   ],
+   "rule": {
+    "en": "もう〜ましたか？ Answer yes with はい、もう〜ました; answer no with いいえ、まだ〜ていません.",
+    "ms": "もう〜ましたか？ Jawab ya dengan はい、もう〜ました; jawab tidak dengan いいえ、まだ〜ていません."
+   }
+  },
+  {
+   "id": "ja-asp-03",
+   "type": "choose",
+   "band": 2,
+   "topic": "ta_teiru",
+   "context": "A supplier calls for your manager, Yamada-buchō",
+   "prompt": "山田部長は先週から東京本社に___。来週の月曜日に戻ります。",
+   "options": [
+    {
+     "text": "行っています",
+     "meaning": {
+      "en": "行っています = has gone and is there now; the trip continues from 先週.",
+      "ms": "行っています = sudah pergi dan masih berada di sana; lawatan itu berterusan sejak 先週."
+     },
+     "why": {
+      "en": "With 行く, 来る and 帰る, 〜ている means the person went and is still there.",
+      "ms": "Dengan 行く, 来る dan 帰る, 〜ている bermaksud orang itu sudah pergi dan masih berada di sana."
+     }
+    },
+    {
+     "text": "行きます",
+     "meaning": {
+      "en": "行きます = will go; but the trip started last week.",
+      "ms": "行きます = akan pergi; tetapi lawatan itu sudah bermula minggu lepas."
+     },
+     "why": {
+      "en": "〜から (since last week) needs a continuing state, not the future.",
+      "ms": "〜から (sejak minggu lepas) memerlukan keadaan yang berterusan, bukan masa depan."
+     }
+    },
+    {
+     "text": "行ったことがあります",
+     "meaning": {
+      "en": "行ったことがあります = has been there before (experience); not where the manager is now.",
+      "ms": "行ったことがあります = pernah pergi ke sana (pengalaman); bukan tempat pengurus itu berada sekarang."
+     },
+     "why": {
+      "en": "〜たことがある tells a life experience, not a trip going on now.",
+      "ms": "〜たことがある menceritakan pengalaman hidup, bukan lawatan yang sedang berlaku."
+     }
+    }
+   ],
+   "rule": {
+    "en": "行っています / 来ています / 帰っています = went (came, returned) and is still there. Use it for someone away on a trip.",
+    "ms": "行っています / 来ています / 帰っています = sudah pergi (datang, pulang) dan masih berada di sana. Gunakannya untuk orang yang sedang bertugas di luar."
+   }
+  },
+  {
+   "id": "ja-asp-04",
+   "type": "fix",
+   "band": 2,
+   "topic": "ta_teiru",
+   "context": "Asking a colleague about the new price list",
+   "sentence": "この 部品の 新しい 値段を [知りますか]。",
+   "options": [
+    {
+     "text": "知っていますか",
+     "meaning": {
+      "en": "知っていますか = do you know; 知る needs 〜ている for the state of knowing.",
+      "ms": "知っていますか = adakah anda tahu; 知る memerlukan 〜ている untuk keadaan 'tahu'."
+     },
+     "why": {
+      "en": "知る means 'to find out'. The state of knowing, like Malay 'tahu', is 知っている.",
+      "ms": "知る bermaksud 'mendapat tahu'. Keadaan 'tahu' ialah 知っている."
+     }
+    },
+    {
+     "text": "知ってありますか",
+     "meaning": {
+      "en": "知ってありますか = broken; てある needs a deliberate action like 書く, not 知る.",
+      "ms": "知ってありますか = salah; てある memerlukan perbuatan yang disengajakan seperti 書く, bukan 知る."
+     },
+     "why": {
+      "en": "〜てある shows the result of someone's deliberate action. 知る cannot take it.",
+      "ms": "〜てある menunjukkan hasil perbuatan yang disengajakan. 知る tidak boleh menggunakannya."
+     }
+    },
+    {
+     "text": "知るですか",
+     "meaning": {
+      "en": "知るですか = broken; です does not follow a verb's dictionary form.",
+      "ms": "知るですか = salah; です tidak digunakan selepas bentuk kamus kata kerja."
+     },
+     "why": {
+      "en": "Verbs take ます, not です: 知っていますか.",
+      "ms": "Kata kerja menggunakan ます, bukan です: 知っていますか."
+     }
+    }
+   ],
+   "corrected": "この 部品の 新しい 値段を 知っていますか。",
+   "rule": {
+    "en": "知っています = I know; 知りません = I don't know (not 知っていません). The bare 知ります means 'will find out'.",
+    "ms": "知っています = saya tahu; 知りません = saya tidak tahu (bukan 知っていません). 知ります sahaja bermaksud 'akan mendapat tahu'."
+   }
+  },
+  {
+   "id": "ja-asp-05",
+   "type": "choose",
+   "band": 2,
+   "topic": "progress",
+   "context": "A colleague rings while you are still on a call with a client",
+   "prompt": "すみません、今お客様と電話で___ので、あとでかけ直します。",
+   "options": [
+    {
+     "text": "話している",
+     "meaning": {
+      "en": "話している = am talking now; 〜ている for an action in progress.",
+      "ms": "話している = sedang bercakap; 〜ている untuk perbuatan yang sedang berlaku."
+     },
+     "why": {
+      "en": "The call is still going on, so use 〜ている (plain form before ので).",
+      "ms": "Panggilan itu masih berlangsung, jadi gunakan 〜ている (bentuk biasa sebelum ので)."
+     }
+    },
+    {
+     "text": "話した",
+     "meaning": {
+      "en": "話した = talked (finished); then you could take this call.",
+      "ms": "話した = sudah bercakap (selesai); jika begitu, anda boleh menjawab panggilan ini."
+     },
+     "why": {
+      "en": "The past means the call is over, which is not true here.",
+      "ms": "Bentuk lampau bermaksud panggilan sudah tamat, tetapi di sini ia belum tamat."
+     }
+    },
+    {
+     "text": "話しましょう",
+     "meaning": {
+      "en": "話しましょう = let's talk; an invitation can't come before ので.",
+      "ms": "話しましょう = mari bercakap; bentuk ajakan tidak boleh diletakkan sebelum ので."
+     },
+     "why": {
+      "en": "ので needs a statement, not an invitation like 〜ましょう.",
+      "ms": "ので memerlukan pernyataan, bukan ajakan seperti 〜ましょう."
+     }
+    }
+   ],
+   "rule": {
+    "en": "An action in progress now: 〜ている (like Malay 'sedang'). Before ので, the plain form 〜ている is natural.",
+    "ms": "Perbuatan yang sedang berlaku: 〜ている (seperti 'sedang'). Sebelum ので, bentuk biasa 〜ている lebih sesuai."
+   }
+  },
+  {
+   "id": "ja-asp-06",
+   "type": "build",
+   "band": 2,
+   "topic": "progress",
+   "context": "Explaining to your manager why you missed a call last night",
+   "target": "昨日の 夜 9時ごろは 事務所で 報告書を 書いていました。",
+   "distractors": [
+    "書きます。"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "What you were in the middle of at a past time: 〜ていました.",
+    "ms": "Perbuatan yang sedang berlaku pada satu masa lampau: 〜ていました."
+   }
+  },
+  {
+   "id": "ja-asp-07",
+   "type": "choose",
+   "band": 2,
+   "topic": "plans",
+   "context": "Telling your Japanese manager your goal for next year",
+   "prompt": "来年、日本語能力試験のN2を___つもりです。",
+   "options": [
+    {
+     "text": "受ける",
+     "meaning": {
+      "en": "受ける = take (dictionary form); つもり follows the plain form.",
+      "ms": "受ける = mengambil (bentuk kamus); つもり mengikuti bentuk biasa."
+     },
+     "why": {
+      "en": "Plain form + つもりです = I intend to. The politeness goes at the end (です).",
+      "ms": "Bentuk biasa + つもりです = saya berniat. Kesopanan diletakkan di hujung (です)."
+     }
+    },
+    {
+     "text": "受けます",
+     "meaning": {
+      "en": "受けます = ます form; it can't come before つもり.",
+      "ms": "受けます = bentuk ます; tidak boleh diletakkan sebelum つもり."
+     },
+     "why": {
+      "en": "ます does not go before a noun like つもり.",
+      "ms": "ます tidak digunakan sebelum kata nama seperti つもり."
+     }
+    },
+    {
+     "text": "受け",
+     "meaning": {
+      "en": "受け = verb stem only; つもり needs the full dictionary form.",
+      "ms": "受け = pangkal kata kerja sahaja; つもり memerlukan bentuk kamus yang penuh."
+     },
+     "why": {
+      "en": "The stem alone cannot join つもり.",
+      "ms": "Pangkal kata kerja sahaja tidak boleh bersambung dengan つもり."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Your own intention: dictionary form + つもりです. A plan still forming: 〜ようと思っています.",
+    "ms": "Niat sendiri: bentuk kamus + つもりです. Rancangan yang masih difikirkan: 〜ようと思っています."
+   }
+  },
+  {
+   "id": "ja-asp-08",
+   "type": "choose",
+   "band": 2,
+   "topic": "plans",
+   "context": "Confirming tomorrow's schedule with a visitor from head office",
+   "prompt": "明日の会議は午後2時からの___です。",
+   "options": [
+    {
+     "text": "予定",
+     "meaning": {
+      "en": "予定 = scheduled plan; right for a fixed event like a meeting.",
+      "ms": "予定 = jadual yang sudah ditetapkan; sesuai untuk acara seperti mesyuarat."
+     },
+     "why": {
+      "en": "A meeting is on the schedule; it is not anyone's intention: 予定.",
+      "ms": "Mesyuarat ada dalam jadual; ia bukan niat sesiapa: 予定."
+     }
+    },
+    {
+     "text": "つもり",
+     "meaning": {
+      "en": "つもり = a person's own intention; a meeting can't intend anything.",
+      "ms": "つもり = niat seseorang; mesyuarat tidak boleh berniat."
+     },
+     "why": {
+      "en": "つもり needs a person who intends something, so it does not fit a meeting.",
+      "ms": "つもり memerlukan orang yang berniat, jadi ia tidak sesuai untuk mesyuarat."
+     }
+    },
+    {
+     "text": "ところ",
+     "meaning": {
+      "en": "ところ = the moment around an action; not a timetable.",
+      "ms": "ところ = saat di sekitar sesuatu perbuatan; bukan jadual."
+     },
+     "why": {
+      "en": "〜からのところです is not Japanese; ところ goes with verbs.",
+      "ms": "〜からのところです bukan bahasa Jepun yang betul; ところ digunakan dengan kata kerja."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Fixed schedules (meetings, flights, visits): 〜予定です. Personal intentions: 〜つもりです.",
+    "ms": "Jadual tetap (mesyuarat, penerbangan, lawatan): 〜予定です. Niat peribadi: 〜つもりです."
+   }
+  },
+  {
+   "id": "ja-asp-09",
+   "type": "choose",
+   "band": 2,
+   "topic": "state",
+   "context": "Before a client meeting at Kenari Foods, Shah Alam",
+   "prompt": "会議室のエアコンはもう___から、すぐ使えますよ。",
+   "options": [
+    {
+     "text": "つけてあります",
+     "meaning": {
+      "en": "つけてあります = has been switched on (on purpose); ready to use.",
+      "ms": "つけてあります = sudah dipasang (dengan sengaja); sedia untuk digunakan."
+     },
+     "why": {
+      "en": "〜てある shows a result someone prepared on purpose: the air conditioner is on and ready.",
+      "ms": "〜てある menunjukkan hasil yang disediakan dengan sengaja: penghawa dingin sudah hidup dan sedia."
+     }
+    },
+    {
+     "text": "ついてあります",
+     "meaning": {
+      "en": "ついてあります = broken; つく is intransitive, so てある can't follow it.",
+      "ms": "ついてあります = salah; つく ialah kata kerja tak transitif, jadi てある tidak boleh digunakan."
+     },
+     "why": {
+      "en": "てある needs a transitive verb (つける). With つく, say ついています.",
+      "ms": "てある memerlukan kata kerja transitif (つける). Dengan つく, sebut ついています."
+     }
+    },
+    {
+     "text": "つけておきます",
+     "meaning": {
+      "en": "つけておきます = will switch on in advance; but もう says it's already done.",
+      "ms": "つけておきます = akan memasang lebih awal; tetapi もう menunjukkan ia sudah dibuat."
+     },
+     "why": {
+      "en": "〜ておきます is preparation still to come; もう needs the result now.",
+      "ms": "〜ておきます ialah persediaan yang belum dibuat; もう memerlukan hasil sekarang."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Transitive verb + てあります = something was done on purpose and the result remains: 資料が置いてあります.",
+    "ms": "Kata kerja transitif + てあります = sesuatu dibuat dengan sengaja dan hasilnya kekal: 資料が置いてあります."
+   }
+  },
+  {
+   "id": "ja-asp-10",
+   "type": "build",
+   "band": 2,
+   "topic": "state",
+   "context": "Telling your manager how you will prepare for the meeting",
+   "target": "会議の 前に 資料を コピーして おきます。",
+   "distractors": [
+    "コピーする"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "〜ておきます = do something in advance to be ready: 前に〜ておきます.",
+    "ms": "〜ておきます = membuat sesuatu lebih awal sebagai persediaan: 前に〜ておきます."
+   }
+  },
+  {
+   "id": "ja-asp-11",
+   "type": "choose",
+   "band": 3,
+   "topic": "ta_teiru",
+   "context": "A client asks whether the contract has arrived",
+   "prompt": "契約書は昨日の朝お送りしましたので、___先方に届いているはずです。",
+   "options": [
+    {
+     "text": "もう",
+     "meaning": {
+      "en": "もう = already; it was sent yesterday, so it should be there now.",
+      "ms": "もう = sudah; ia dihantar semalam, jadi sepatutnya sudah sampai."
+     },
+     "why": {
+      "en": "もう + 〜ている: the result (it has arrived) is already in place.",
+      "ms": "もう + 〜ている: hasilnya (sudah sampai) sudah ada."
+     }
+    },
+    {
+     "text": "まだ",
+     "meaning": {
+      "en": "まだ = still, or not yet; with the positive 届いている it makes no sense.",
+      "ms": "まだ = masih, atau belum; dengan 届いている yang positif, ayat ini tidak logik."
+     },
+     "why": {
+      "en": "まだ with a positive verb means 'still', which does not fit an arrival.",
+      "ms": "まだ dengan kata kerja positif bermaksud 'masih', yang tidak sesuai untuk ketibaan."
+     }
+    },
+    {
+     "text": "これから",
+     "meaning": {
+      "en": "これから = from now on, later; clashes with 届いている (already arrived).",
+      "ms": "これから = selepas ini; bercanggah dengan 届いている (sudah sampai)."
+     },
+     "why": {
+      "en": "これから points to the future, but 〜ている here is a result already there.",
+      "ms": "これから menunjuk ke masa depan, tetapi 〜ている di sini ialah hasil yang sudah ada."
+     }
+    }
+   ],
+   "rule": {
+    "en": "もう + 〜ている = already in that state now; まだ + 〜ていない = not yet.",
+    "ms": "もう + 〜ている = sudah berada dalam keadaan itu; まだ + 〜ていない = belum."
+   }
+  },
+  {
+   "id": "ja-asp-12",
+   "type": "choose",
+   "band": 3,
+   "topic": "ta_teiru",
+   "context": "Security round at the Tsubame Components warehouse, Johor",
+   "prompt": "もう夜11時なのに、倉庫の電気がまだ___。だれかが消し忘れたようです。",
+   "options": [
+    {
+     "text": "ついています",
+     "meaning": {
+      "en": "ついています = is on (result of つく); describes the lights now.",
+      "ms": "ついています = masih menyala (hasil つく); menerangkan keadaan lampu sekarang."
+     },
+     "why": {
+      "en": "Intransitive つく + 〜ている shows a state that remains: the lights are on.",
+      "ms": "つく (tak transitif) + 〜ている menunjukkan keadaan yang kekal: lampu masih menyala."
+     }
+    },
+    {
+     "text": "つけています",
+     "meaning": {
+      "en": "つけています = someone is switching it on; not the lights' state.",
+      "ms": "つけています = seseorang sedang memasangnya; bukan keadaan lampu."
+     },
+     "why": {
+      "en": "Transitive つける + ている is a person's action. With 電気が, use つく.",
+      "ms": "つける (transitif) + ている ialah perbuatan seseorang. Dengan 電気が, gunakan つく."
+     }
+    },
+    {
+     "text": "つきます",
+     "meaning": {
+      "en": "つきます = will come on; it can't describe lights that are on now.",
+      "ms": "つきます = akan menyala; tidak boleh menerangkan lampu yang sedang menyala."
+     },
+     "why": {
+      "en": "まだ (still) needs a continuing state, so 〜ている.",
+      "ms": "まだ (masih) memerlukan keadaan yang berterusan, iaitu 〜ている."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Change verbs (つく, 開く, 壊れる) + 〜ている = the result is still there: 電気がついている.",
+    "ms": "Kata kerja perubahan (つく, 開く, 壊れる) + 〜ている = hasilnya masih ada: 電気がついている."
+   }
+  },
+  {
+   "id": "ja-asp-13",
+   "type": "fix",
+   "band": 3,
+   "topic": "ta_teiru",
+   "context": "Notice on a machine at Midori Engineering's plant",
+   "sentence": "この 機械は 先月から [壊れます] ので、 使わないで ください。",
+   "options": [
+    {
+     "text": "壊れています",
+     "meaning": {
+      "en": "壊れています = is broken (since last month); the state continues.",
+      "ms": "壊れています = rosak (sejak bulan lepas); keadaan itu berterusan."
+     },
+     "why": {
+      "en": "先月から (since last month) + a change verb needs 〜ている for the lasting result.",
+      "ms": "先月から (sejak bulan lepas) + kata kerja perubahan memerlukan 〜ている untuk hasil yang berterusan."
+     }
+    },
+    {
+     "text": "壊しています",
+     "meaning": {
+      "en": "壊しています = someone is breaking it; the transitive verb is wrong here.",
+      "ms": "壊しています = seseorang sedang merosakkannya; kata kerja transitif salah di sini."
+     },
+     "why": {
+      "en": "壊す is what a person does. The machine itself 壊れる (breaks down).",
+      "ms": "壊す ialah perbuatan seseorang. Mesin itu sendiri 壊れる (rosak)."
+     }
+    },
+    {
+     "text": "壊れました",
+     "meaning": {
+      "en": "壊れました = broke (at one moment); it can't go with 先月から.",
+      "ms": "壊れました = rosak (pada satu saat); tidak boleh digunakan dengan 先月から."
+     },
+     "why": {
+      "en": "〜から (since) needs a lasting state, not a one-time event.",
+      "ms": "〜から (sejak) memerlukan keadaan yang berterusan, bukan peristiwa sekali."
+     }
+    }
+   ],
+   "corrected": "この 機械は 先月から 壊れています ので、 使わないで ください。",
+   "rule": {
+    "en": "Since + a change verb takes 〜ている: 先月から壊れている. Malay 'rosak' is a state; Japanese 壊れる is the moment of breaking.",
+    "ms": "Sejak + kata kerja perubahan menggunakan 〜ている: 先月から壊れている. 'Rosak' ialah keadaan; 壊れる dalam bahasa Jepun ialah saat ia menjadi rosak."
+   }
+  },
+  {
+   "id": "ja-asp-14",
+   "type": "choose",
+   "band": 3,
+   "topic": "progress",
+   "context": "Your manager asks about a quotation for Hoshizora Trading",
+   "prompt": "A：見積書、もうできましたか。\nB：すみません、今___ところです。あと10分ほどお待ちください。",
+   "options": [
+    {
+     "text": "作っている",
+     "meaning": {
+      "en": "作っているところ = in the middle of making it; needs ten more minutes.",
+      "ms": "作っているところ = sedang membuatnya; perlukan sepuluh minit lagi."
+     },
+     "why": {
+      "en": "〜ているところ = right in the middle of an action.",
+      "ms": "〜ているところ = sedang di tengah-tengah sesuatu perbuatan."
+     }
+    },
+    {
+     "text": "作った",
+     "meaning": {
+      "en": "作ったところ = have just finished it; then no need to wait.",
+      "ms": "作ったところ = baru sahaja siap; jadi tidak perlu menunggu."
+     },
+     "why": {
+      "en": "〜たところ means it is just done, which clashes with あと10分.",
+      "ms": "〜たところ bermaksud baru selesai, yang bercanggah dengan あと10分."
+     }
+    },
+    {
+     "text": "作ろう",
+     "meaning": {
+      "en": "作ろうところ = broken; ところ cannot follow the volitional form.",
+      "ms": "作ろうところ = salah; ところ tidak boleh mengikuti bentuk kehendak (volitional)."
+     },
+     "why": {
+      "en": "ところ follows the dictionary, ている or た form, not 〜よう.",
+      "ms": "ところ mengikuti bentuk kamus, ている atau た, bukan 〜よう."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Dictionary form + ところ = about to; 〜ているところ = in the middle of; 〜たところ = just finished.",
+    "ms": "Bentuk kamus + ところ = baru hendak; 〜ているところ = sedang; 〜たところ = baru sahaja selesai."
+   }
+  },
+  {
+   "id": "ja-asp-15",
+   "type": "choose",
+   "band": 3,
+   "topic": "progress",
+   "context": "Message to your manager after landing in Japan for a head office visit",
+   "prompt": "今、成田空港に___ところです。荷物を待っていますので、本社には2時ごろ着きます。",
+   "options": [
+    {
+     "text": "着いた",
+     "meaning": {
+      "en": "着いたところ = have just arrived; now waiting for the bags.",
+      "ms": "着いたところ = baru sahaja tiba; sekarang menunggu bagasi."
+     },
+     "why": {
+      "en": "〜たところ = just finished: you have landed and are waiting for your bags.",
+      "ms": "〜たところ = baru selesai: anda sudah mendarat dan sedang menunggu bagasi."
+     }
+    },
+    {
+     "text": "着く",
+     "meaning": {
+      "en": "着くところ = about to arrive; but you are already waiting for bags.",
+      "ms": "着くところ = baru hendak tiba; tetapi anda sudah menunggu bagasi."
+     },
+     "why": {
+      "en": "Dictionary form + ところ is just before the action, which clashes with 荷物を待っています.",
+      "ms": "Bentuk kamus + ところ ialah sebelum perbuatan, yang bercanggah dengan 荷物を待っています."
+     }
+    },
+    {
+     "text": "着いている",
+     "meaning": {
+      "en": "着いているところ = unnatural; 着く happens in a moment, with no 'middle'.",
+      "ms": "着いているところ = tidak asli; 着く berlaku sekelip mata, tiada tahap 'sedang'."
+     },
+     "why": {
+      "en": "An instant verb like 着く has no 'in the middle of'. Use 着いたところ.",
+      "ms": "Kata kerja seketika seperti 着く tiada tahap 'sedang'. Gunakan 着いたところ."
+     }
+    }
+   ],
+   "rule": {
+    "en": "〜たところ = just now finished: 今、着いたところです. 〜たばかり also works when the time feels short to the speaker.",
+    "ms": "〜たところ = baru sahaja selesai: 今、着いたところです. 〜たばかり juga boleh jika penutur merasakan masanya masih singkat."
+   }
+  },
+  {
+   "id": "ja-asp-16",
+   "type": "choose",
+   "band": 3,
+   "topic": "progress",
+   "context": "Apologising to a client for a missed call",
+   "prompt": "お電話をいただいたとき、ちょうどお客様に工場を___ので、出られませんでした。",
+   "options": [
+    {
+     "text": "案内していた",
+     "meaning": {
+      "en": "案内していた = was in the middle of showing visitors round at that moment.",
+      "ms": "案内していた = sedang membawa pelanggan melawat pada saat itu."
+     },
+     "why": {
+      "en": "At a past moment, an action already in progress: 〜ていた.",
+      "ms": "Pada satu saat lampau, perbuatan yang sedang berlaku: 〜ていた."
+     }
+    },
+    {
+     "text": "案内した",
+     "meaning": {
+      "en": "案内した = showed round (finished); doesn't explain missing the call.",
+      "ms": "案内した = sudah membawa melawat (selesai); tidak menjelaskan mengapa panggilan tidak dijawab."
+     },
+     "why": {
+      "en": "The simple past says the tour happened, not that you were busy when the phone rang.",
+      "ms": "Bentuk lampau biasa hanya menyatakan lawatan berlaku, bukan anda sedang sibuk ketika telefon berbunyi."
+     }
+    },
+    {
+     "text": "案内しておく",
+     "meaning": {
+      "en": "案内しておく = show round in advance (preparation); wrong meaning and wrong time.",
+      "ms": "案内しておく = membawa melawat lebih awal (persediaan); maksud dan masanya salah."
+     },
+     "why": {
+      "en": "〜ておく is for preparing ahead, and its non-past form clashes with a past event.",
+      "ms": "〜ておく untuk persediaan, dan bentuk bukan lampaunya bercanggah dengan peristiwa lampau."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Background action at a past moment: 〜ていた. The event that interrupted it: past 〜た.",
+    "ms": "Perbuatan latar pada satu saat lampau: 〜ていた. Peristiwa yang mengganggu: bentuk lampau 〜た."
+   }
+  },
+  {
+   "id": "ja-asp-17",
+   "type": "build",
+   "band": 3,
+   "topic": "plans",
+   "context": "Telling a Japanese colleague your plan for next year",
+   "target": "来年は 本社で 研修を 受けようと 思っています。",
+   "distractors": [
+    "受けたい"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "〜ようと思っています = I'm thinking of doing it (a plan you have had for a while). For other people, use 〜ようと思っている too.",
+    "ms": "〜ようと思っています = saya bercadang untuk melakukannya (rancangan yang sudah lama difikirkan). Untuk orang lain juga, gunakan 〜ようと思っている."
+   }
+  },
+  {
+   "id": "ja-asp-18",
+   "type": "choose",
+   "band": 3,
+   "topic": "plans",
+   "context": "Announcing a new training rule to your team at Mutiara Digital",
+   "prompt": "本社の方針で、来年から全員が日本語の研修を受ける___。私が決めたことではありません。",
+   "options": [
+    {
+     "text": "ことになりました",
+     "meaning": {
+      "en": "ことになりました = it has been decided (by others); right, since you didn't decide.",
+      "ms": "ことになりました = sudah diputuskan (oleh pihak lain); betul, kerana bukan anda yang memutuskan."
+     },
+     "why": {
+      "en": "〜ことになる = a decision made by others or by circumstances.",
+      "ms": "〜ことになる = keputusan oleh pihak lain atau oleh keadaan."
+     }
+    },
+    {
+     "text": "ことにしました",
+     "meaning": {
+      "en": "ことにしました = I (we) decided; clashes with 私が決めたことではありません.",
+      "ms": "ことにしました = saya (kami) yang memutuskan; bercanggah dengan 私が決めたことではありません."
+     },
+     "why": {
+      "en": "〜ことにする is your own decision, but the next sentence says it wasn't yours.",
+      "ms": "〜ことにする ialah keputusan sendiri, tetapi ayat seterusnya mengatakan ia bukan keputusan anda."
+     }
+    },
+    {
+     "text": "つもりです",
+     "meaning": {
+      "en": "つもりです = I intend to; a company policy is not your intention.",
+      "ms": "つもりです = saya berniat; dasar syarikat bukan niat anda."
+     },
+     "why": {
+      "en": "つもり is a personal intention and doesn't fit a head office policy for everyone.",
+      "ms": "つもり ialah niat peribadi dan tidak sesuai untuk dasar ibu pejabat bagi semua orang."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ことにする = I decide; ことになる = it is decided for me. Use ことになりました to announce company decisions.",
+    "ms": "ことにする = saya memutuskan; ことになる = diputuskan untuk saya. Gunakan ことになりました untuk mengumumkan keputusan syarikat."
+   }
+  },
+  {
+   "id": "ja-asp-19",
+   "type": "choose",
+   "band": 3,
+   "topic": "state",
+   "context": "On the phone with a new client at Seri Mas Logistics",
+   "prompt": "申し訳ありません、お名前を___。もう一度教えていただけますか。",
+   "options": [
+    {
+     "text": "忘れてしまいました",
+     "meaning": {
+      "en": "忘れてしまいました = I've forgotten (with regret); てしまう shows it wasn't intended.",
+      "ms": "忘れてしまいました = saya terlupa (dengan rasa kesal); てしまう menunjukkan ia tidak disengajakan."
+     },
+     "why": {
+      "en": "〜てしまう adds regret for something that went wrong without intention.",
+      "ms": "〜てしまう menambah rasa kesal atas sesuatu yang berlaku tanpa sengaja."
+     }
+    },
+    {
+     "text": "忘れておきました",
+     "meaning": {
+      "en": "忘れておきました = forgot on purpose, in advance; makes no sense.",
+      "ms": "忘れておきました = sengaja lupa sebagai persediaan; tidak logik."
+     },
+     "why": {
+      "en": "〜ておく is deliberate preparation, so it can't go with forgetting.",
+      "ms": "〜ておく ialah persediaan yang disengajakan, jadi tidak boleh digunakan dengan 'lupa'."
+     }
+    },
+    {
+     "text": "忘れてあります",
+     "meaning": {
+      "en": "忘れてあります = broken; てある needs a deliberate act, and forgetting is not one.",
+      "ms": "忘れてあります = salah; てある memerlukan perbuatan yang disengajakan, dan lupa bukan perbuatan sengaja."
+     },
+     "why": {
+      "en": "〜てある shows a result someone set up on purpose. Use 〜てしまいました.",
+      "ms": "〜てある menunjukkan hasil yang disediakan dengan sengaja. Gunakan 〜てしまいました."
+     }
+    }
+   ],
+   "rule": {
+    "en": "〜てしまいました = something unwanted happened (forgot, broke, lost); it suits an apology. Casual: 忘れちゃった.",
+    "ms": "〜てしまいました = sesuatu yang tidak diingini berlaku (terlupa, rosak, hilang); ia sesuai dalam permohonan maaf. Bentuk santai: 忘れちゃった."
+   }
+  },
+  {
+   "id": "ja-asp-20",
+   "type": "fix",
+   "band": 3,
+   "topic": "state",
+   "context": "Preparing the reception desk for a seminar at Aozora Electronics",
+   "sentence": "受付に 参加者の 名札が [並んで] あります。",
+   "options": [
+    {
+     "text": "並べて",
+     "meaning": {
+      "en": "並べて = set out in a row (transitive); てある needs this verb.",
+      "ms": "並べて = disusun (transitif); てある memerlukan kata kerja ini."
+     },
+     "why": {
+      "en": "〜てある takes a transitive verb: 名札が並べてある (someone set them out).",
+      "ms": "〜てある menggunakan kata kerja transitif: 名札が並べてある (seseorang menyusunnya)."
+     }
+    },
+    {
+     "text": "並べられて",
+     "meaning": {
+      "en": "並べられて = passive; passive + てある is not used.",
+      "ms": "並べられて = pasif; pasif + てある tidak digunakan."
+     },
+     "why": {
+      "en": "てある already has a passive feel, so don't add 〜られる.",
+      "ms": "てある sudah membawa maksud pasif, jadi jangan tambah 〜られる."
+     }
+    },
+    {
+     "text": "並べ",
+     "meaning": {
+      "en": "並べ = stem only; てある needs the て form 並べて.",
+      "ms": "並べ = pangkal sahaja; てある memerlukan bentuk て, iaitu 並べて."
+     },
+     "why": {
+      "en": "The stem cannot join ある directly.",
+      "ms": "Pangkal kata kerja tidak boleh bersambung terus dengan ある."
+     }
+    }
+   ],
+   "corrected": "受付に 参加者の 名札が 並べて あります。",
+   "rule": {
+    "en": "〜てある takes a transitive verb and thing + が. 名札が並んでいる only says they are in a row; 並べてある says someone set them out.",
+    "ms": "〜てある menggunakan kata kerja transitif dan benda + が. 名札が並んでいる hanya bermaksud ia tersusun; 並べてある bermaksud seseorang menyusunnya."
+   }
+  },
+  {
+   "id": "ja-asp-21",
+   "type": "choose",
+   "band": 4,
+   "topic": "ta_teiru",
+   "context": "Company introduction to a prospective partner in Tokyo",
+   "prompt": "弊社はこれまでに、東南アジアで五つの工場を___おります。",
+   "options": [
+    {
+     "text": "立ち上げて",
+     "meaning": {
+      "en": "立ち上げて(おります) = have set up; 〜ている (おります) for a track record.",
+      "ms": "立ち上げて(おります) = telah menubuhkan; 〜ている (おります) untuk rekod pencapaian."
+     },
+     "why": {
+      "en": "これまでに + 〜ております presents past achievements as a record that counts now.",
+      "ms": "これまでに + 〜ております menyampaikan pencapaian lalu sebagai rekod yang masih bermakna."
+     }
+    },
+    {
+     "text": "立ち上がって",
+     "meaning": {
+      "en": "立ち上がって = intransitive (start up by itself); it can't take 工場を.",
+      "ms": "立ち上がって = tak transitif (bermula sendiri); tidak boleh mengambil 工場を."
+     },
+     "why": {
+      "en": "With を you need the transitive 立ち上げる.",
+      "ms": "Dengan を anda memerlukan kata kerja transitif 立ち上げる."
+     }
+    },
+    {
+     "text": "立ち上げた",
+     "meaning": {
+      "en": "立ち上げた = plain past; おります must follow the て form.",
+      "ms": "立ち上げた = bentuk lampau biasa; おります mesti mengikuti bentuk て."
+     },
+     "why": {
+      "en": "おります attaches to the て form: 〜ております.",
+      "ms": "おります bersambung dengan bentuk て: 〜ております."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A track record (経歴) is often given as これまでに〜ております, common in company introductions.",
+    "ms": "Rekod pengalaman (経歴) sering dinyatakan dengan これまでに〜ております, lazim dalam pengenalan syarikat."
+   }
+  },
+  {
+   "id": "ja-asp-22",
+   "type": "choose",
+   "band": 4,
+   "topic": "ta_teiru",
+   "context": "Accounts follow-up with the finance team at Hoshizora Trading",
+   "prompt": "A：例の請求書の件、先方から入金はありましたか。\nB：いえ、本日の時点では___。",
+   "options": [
+    {
+     "text": "まだ入金されておりません",
+     "meaning": {
+      "en": "まだ入金されておりません = not paid yet (polite); まだ + 〜ていない keeps it open.",
+      "ms": "まだ入金されておりません = belum dibayar (sopan); まだ + 〜ていない bermaksud perkara itu masih terbuka."
+     },
+     "why": {
+      "en": "Not yet, as of today: まだ〜ておりません, the humble polite form of 〜ていません.",
+      "ms": "Belum, setakat hari ini: まだ〜ておりません, bentuk sopan merendah diri bagi 〜ていません."
+     }
+    },
+    {
+     "text": "まだ入金されませんでした",
+     "meaning": {
+      "en": "まだ入金されませんでした = closed past negative; まだ needs 〜ていない.",
+      "ms": "まだ入金されませんでした = negatif lampau yang tertutup; まだ memerlukan 〜ていない."
+     },
+     "why": {
+      "en": "The past negative suggests the chance is over. With まだ, keep it open: 〜ておりません.",
+      "ms": "Negatif lampau seolah-olah peluang sudah tamat. Dengan まだ, gunakan 〜ておりません."
+     }
+    },
+    {
+     "text": "もう入金されております",
+     "meaning": {
+      "en": "もう入金されております = already paid; contradicts いえ (no).",
+      "ms": "もう入金されております = sudah dibayar; bercanggah dengan いえ (tidak)."
+     },
+     "why": {
+      "en": "After いえ, the answer must be negative.",
+      "ms": "Selepas いえ, jawapan mesti negatif."
+     }
+    }
+   ],
+   "rule": {
+    "en": "In business, 'not yet' is まだ〜ておりません. 本日の時点では (as of today) leaves room for payment later.",
+    "ms": "Dalam urusan perniagaan, 'belum' ialah まだ〜ておりません. 本日の時点では (setakat hari ini) memberi ruang untuk bayaran kemudian."
+   }
+  },
+  {
+   "id": "ja-asp-23",
+   "type": "choose",
+   "band": 4,
+   "topic": "progress",
+   "context": "Returning a client's call at Kenari Foods",
+   "prompt": "先ほどはお電話をいただきながら、あいにく別のお客様の対応を___、大変失礼いたしました。",
+   "options": [
+    {
+     "text": "しておりまして",
+     "meaning": {
+      "en": "しておりまして = was in the middle of (humble 〜ていて); explains the missed call.",
+      "ms": "しておりまして = sedang (bentuk merendah diri bagi 〜ていて); menjelaskan panggilan yang terlepas."
+     },
+     "why": {
+      "en": "〜ておりまして gives a polite reason: you were busy at that moment.",
+      "ms": "〜ておりまして memberi sebab yang sopan: anda sedang sibuk pada saat itu."
+     }
+    },
+    {
+     "text": "しておきまして",
+     "meaning": {
+      "en": "しておきまして = did it in advance as preparation; not a reason for missing a call.",
+      "ms": "しておきまして = dibuat lebih awal sebagai persediaan; bukan sebab panggilan terlepas."
+     },
+     "why": {
+      "en": "〜ておく is preparation, so it does not explain why you couldn't answer.",
+      "ms": "〜ておく ialah persediaan, jadi ia tidak menjelaskan mengapa anda tidak dapat menjawab."
+     }
+    },
+    {
+     "text": "なさっておりまして",
+     "meaning": {
+      "en": "なさっておりまして = respectful なさる used for yourself; a keigo mix-up.",
+      "ms": "なさっておりまして = なさる (bentuk hormat) digunakan untuk diri sendiri; keigo bercampur aduk."
+     },
+     "why": {
+      "en": "なさる raises the other person. For your own action, use する or いたす with 〜ておる.",
+      "ms": "なさる meninggikan orang lain. Untuk perbuatan sendiri, gunakan する atau いたす dengan 〜ておる."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A polite reason for a past situation: 〜ておりまして、失礼いたしました (humble form of 〜ていて).",
+    "ms": "Sebab yang sopan untuk situasi lampau: 〜ておりまして、失礼いたしました (bentuk merendah diri bagi 〜ていて)."
+   }
+  },
+  {
+   "id": "ja-asp-24",
+   "type": "choose",
+   "band": 4,
+   "topic": "plans",
+   "context": "Notice to partners about a change of office",
+   "prompt": "来期より、弊社のマレーシア拠点はペナンに集約される___となりました。",
+   "options": [
+    {
+     "text": "こと",
+     "meaning": {
+      "en": "こと(となりました) = it has been decided; formal written form of ことになりました.",
+      "ms": "こと(となりました) = sudah diputuskan; bentuk tulisan formal bagi ことになりました."
+     },
+     "why": {
+      "en": "〜こととなりました is the formal announcement form of 〜ことになりました.",
+      "ms": "〜こととなりました ialah bentuk pengumuman formal bagi 〜ことになりました."
+     }
+    },
+    {
+     "text": "つもり",
+     "meaning": {
+      "en": "つもり = a person's intention; an office can't intend, and つもりとなる isn't used.",
+      "ms": "つもり = niat seseorang; pejabat tidak boleh berniat, dan つもりとなる tidak digunakan."
+     },
+     "why": {
+      "en": "つもり needs a person as subject and does not take となる.",
+      "ms": "つもり memerlukan orang sebagai subjek dan tidak digunakan dengan となる."
+     }
+    },
+    {
+     "text": "はず",
+     "meaning": {
+      "en": "はず = expected to; はずとなりました is not Japanese.",
+      "ms": "はず = dijangka; はずとなりました bukan bahasa Jepun yang betul."
+     },
+     "why": {
+      "en": "はず shows the speaker's expectation and cannot announce a decision.",
+      "ms": "はず menunjukkan jangkaan penutur dan tidak boleh mengumumkan keputusan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Formal announcements of decisions: 〜こととなりました / 〜ことになりました. Your own decision: 〜ことにいたしました.",
+    "ms": "Pengumuman formal tentang keputusan: 〜こととなりました / 〜ことになりました. Keputusan sendiri: 〜ことにいたしました."
+   }
+  },
+  {
+   "id": "ja-asp-25",
+   "type": "choose",
+   "band": 4,
+   "topic": "state",
+   "context": "Email to a visitor coming to the Aozora Electronics office",
+   "prompt": "ご来社の前に受付に入館証を___ので、お名前をおっしゃってください。",
+   "options": [
+    {
+     "text": "ご用意しておきます",
+     "meaning": {
+      "en": "ご用意しておきます = will have it ready in advance (humble); waiting when the guest arrives.",
+      "ms": "ご用意しておきます = akan menyediakannya lebih awal (merendah diri); sedia apabila tetamu tiba."
+     },
+     "why": {
+      "en": "〜ておきます = preparation before an event; ご用意する is the humble form for your own action.",
+      "ms": "〜ておきます = persediaan sebelum sesuatu acara; ご用意する ialah bentuk merendah diri untuk perbuatan sendiri."
+     }
+    },
+    {
+     "text": "ご用意されておきます",
+     "meaning": {
+      "en": "ご用意されておきます = respectful される on your own action; a keigo error.",
+      "ms": "ご用意されておきます = される (bentuk hormat) untuk perbuatan sendiri; kesilapan keigo."
+     },
+     "why": {
+      "en": "される raises the doer, so it can't describe what you yourself do.",
+      "ms": "される meninggikan pelaku, jadi tidak boleh digunakan untuk perbuatan sendiri."
+     }
+    },
+    {
+     "text": "ご用意しておいてください",
+     "meaning": {
+      "en": "ご用意しておいてください = please prepare it; but the host, not the guest, prepares the pass.",
+      "ms": "ご用意しておいてください = sila sediakan; tetapi tuan rumah yang menyediakan pas, bukan tetamu."
+     },
+     "why": {
+      "en": "This asks the guest to prepare their own pass, which doesn't fit the sentence.",
+      "ms": "Ini meminta tetamu menyediakan pas sendiri, yang tidak sesuai dengan ayat ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Telling a guest what you will prepare: お/ご〜しておきます (humble form + ておく).",
+    "ms": "Memberitahu tetamu apa yang akan anda sediakan: お/ご〜しておきます (bentuk merendah diri + ておく)."
+   }
+  },
+  {
+   "id": "ja-asp-26",
+   "type": "fix",
+   "band": 4,
+   "topic": "state",
+   "context": "Correcting an email sent to a client in Tokyo",
+   "sentence": "先ほどの メールに 誤った 添付ファイルを [お送りしておきました]。 大変 失礼いたしました。",
+   "options": [
+    {
+     "text": "お送りしてしまいました",
+     "meaning": {
+      "en": "お送りしてしまいました = sent by mistake (with regret); right for an apology.",
+      "ms": "お送りしてしまいました = terhantar secara tidak sengaja (dengan rasa kesal); sesuai untuk permohonan maaf."
+     },
+     "why": {
+      "en": "A mistake you regret takes 〜てしまいました, even in humble keigo.",
+      "ms": "Kesilapan yang dikesali menggunakan 〜てしまいました, walaupun dalam keigo merendah diri."
+     }
+    },
+    {
+     "text": "お送りしてありました",
+     "meaning": {
+      "en": "お送りしてありました = had been sent on purpose (prepared); not a mistake.",
+      "ms": "お送りしてありました = sudah dihantar dengan sengaja (disediakan); bukan kesilapan."
+     },
+     "why": {
+      "en": "〜てある shows a deliberate, prepared result, the opposite of a mistake.",
+      "ms": "〜てある menunjukkan hasil yang disengajakan, bertentangan dengan kesilapan."
+     }
+    },
+    {
+     "text": "お送りしてみました",
+     "meaning": {
+      "en": "お送りしてみました = tried sending (as a test); not an apology for an error.",
+      "ms": "お送りしてみました = cuba menghantar (sebagai ujian); bukan permohonan maaf atas kesilapan."
+     },
+     "why": {
+      "en": "〜てみる means trying something out, which does not fit a wrong attachment.",
+      "ms": "〜てみる bermaksud mencuba, yang tidak sesuai untuk lampiran yang salah."
+     }
+    }
+   ],
+   "corrected": "先ほどの メールに 誤った 添付ファイルを お送りしてしまいました。 大変 失礼いたしました。",
+   "rule": {
+    "en": "〜ておく = on purpose, to prepare; 〜てしまう = by mistake or with regret. Mixing them changes the message completely.",
+    "ms": "〜ておく = dengan sengaja, sebagai persediaan; 〜てしまう = tidak sengaja atau dengan rasa kesal. Jika tersalah guna, maksudnya berubah sama sekali."
+   }
+  },
+  {
+   "id": "ja-asp-27",
+   "type": "fix",
+   "band": 4,
+   "topic": "ta_teiru",
+   "context": "First meeting with a director at head office in Japan",
+   "sentence": "御社の ことは 以前から よく [存じます]。",
+   "options": [
+    {
+     "text": "存じております",
+     "meaning": {
+      "en": "存じております = I know (humble 〜ている); 以前から needs a lasting state.",
+      "ms": "存じております = saya tahu (bentuk merendah diri bagi 〜ている); 以前から memerlukan keadaan yang berterusan."
+     },
+     "why": {
+      "en": "知っている in humble keigo is 存じている, politely 存じております.",
+      "ms": "知っている dalam keigo merendah diri ialah 存じている, dan dengan sopan 存じております."
+     }
+    },
+    {
+     "text": "存じました",
+     "meaning": {
+      "en": "存じました = came to know (one moment); clashes with 以前から.",
+      "ms": "存じました = mendapat tahu (pada satu saat); bercanggah dengan 以前から."
+     },
+     "why": {
+      "en": "以前から (for a long time) needs a lasting state, not a past moment.",
+      "ms": "以前から (sejak dahulu) memerlukan keadaan yang berterusan, bukan satu saat lampau."
+     }
+    },
+    {
+     "text": "ご存じです",
+     "meaning": {
+      "en": "ご存じです = respectful 'you know'; it can't describe yourself.",
+      "ms": "ご存じです = bentuk hormat 'anda tahu'; tidak boleh digunakan untuk diri sendiri."
+     },
+     "why": {
+      "en": "ご存じ raises the listener. For yourself, use humble 存じております.",
+      "ms": "ご存じ meninggikan pendengar. Untuk diri sendiri, gunakan 存じております."
+     }
+    }
+   ],
+   "corrected": "御社の ことは 以前から よく 存じております。",
+   "rule": {
+    "en": "知っている → humble 存じております; respectful ご存じです. 知らない → 存じません.",
+    "ms": "知っている → merendah diri 存じております; hormat ご存じです. 知らない → 存じません."
+   }
+  },
+  {
+   "id": "ja-asp-28",
+   "type": "build",
+   "band": 4,
+   "topic": "progress",
+   "context": "Answering the phone for a colleague",
+   "target": "担当の 者は ただいま 別の 電話に 出て おります。",
+   "distractors": [
+    "出た"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "On a business call, 'is on another line' is ただいま〜ております (humble 〜ている).",
+    "ms": "Dalam panggilan perniagaan, 'sedang menjawab panggilan lain' ialah ただいま〜ております (bentuk merendah diri bagi 〜ている)."
+   }
+  },
+  {
+   "id": "ja-asp-29",
+   "type": "build",
+   "band": 4,
+   "topic": "plans",
+   "context": "Declining a supplier's proposal politely",
+   "target": "検討の 結果、 今回は 見送らせて いただく ことに なりました。",
+   "distractors": [
+    "ところ"
+   ],
+   "direction": "back",
+   "rule": {
+    "en": "A polite refusal often reports a decision: 〜させていただくことになりました (it has been decided that we will…).",
+    "ms": "Penolakan yang sopan sering melaporkan keputusan: 〜させていただくことになりました (sudah diputuskan bahawa kami akan…)."
+   }
+  },
+  {
+   "id": "ja-asp-30",
+   "type": "build",
+   "band": 4,
+   "topic": "state",
+   "context": "Telling your manager you have reserved the meeting room",
+   "target": "念のため、 会議室を 5時まで 押さえて おきました。",
+   "distractors": [
+    "押さえる"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "念のため + 〜ておきました: you did something in advance, just in case.",
+    "ms": "念のため + 〜ておきました: anda membuat sesuatu lebih awal, sekadar untuk berjaga-jaga."
+   }
+  }
+ ]
+}

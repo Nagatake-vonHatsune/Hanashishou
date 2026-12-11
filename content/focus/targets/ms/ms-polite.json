@@ -1,0 +1,1449 @@
+{
+  "id": "ms-polite",
+  "kind": "grammar",
+  "icon": "🤝",
+  "order": 3,
+  "title": {
+    "en": "Polite Malay at work",
+    "ja": "仕事で使う丁寧なマレー語",
+    "ja_en": "Polite Malay used at work",
+    "ms": "Bahasa sopan di tempat kerja"
+  },
+  "summary": {
+    "en": "Tolong, sila, minta and mohon; Encik, Puan and titles instead of 'you'; kalau, jika and sekiranya; and, for C1, the passive and fixed phrases of formal letters and emails.",
+    "ja": "tolong・sila・minta・mohon の使い分け、「あなた」の代わりに使う Encik・Puan や称号、kalau・jika・sekiranya、そして C1 向けに正式な手紙やメールの受け身と決まり文句です。",
+    "ja_en": "Using tolong/sila/minta/mohon, Encik/Puan and titles used instead of 'you', kalau/jika/sekiranya, and for C1 the passive and fixed phrases of formal letters and emails.",
+    "ms": "Tolong, sila, minta dan mohon; Encik, Puan dan gelaran sebagai ganti 'anda'; kalau, jika dan sekiranya; dan untuk C1, ayat pasif serta ungkapan tetap dalam surat dan e-mel rasmi."
+  },
+  "topics": {
+    "requests": {
+      "en": "Requests (tolong, sila, minta, boleh, mohon, harap)",
+      "ja": "依頼の言い方（tolong, sila, minta, boleh, mohon, harap）",
+      "ja_en": "Ways of requesting (tolong, sila, minta, boleh, mohon, harap)",
+      "ms": "Permintaan (tolong, sila, minta, boleh, mohon, harap)"
+    },
+    "address": {
+      "en": "Addressing people (Encik, Puan, Cik, titles; anda, awak, kamu)",
+      "ja": "人の呼び方（Encik, Puan, Cik、称号、anda, awak, kamu）",
+      "ja_en": "How to address people (Encik, Puan, Cik, titles, anda, awak, kamu)",
+      "ms": "Panggilan hormat (Encik, Puan, Cik, gelaran; anda, awak, kamu)"
+    },
+    "conditions": {
+      "en": "Polite conditions (kalau, jika, sekiranya, andai kata)",
+      "ja": "丁寧な条件の言い方（kalau, jika, sekiranya, andai kata）",
+      "ja_en": "Polite ways of stating conditions (kalau, jika, sekiranya, andai kata)",
+      "ms": "Syarat secara sopan (kalau, jika, sekiranya, andai kata)"
+    },
+    "formal": {
+      "en": "Formal emails and letters (di- passive, fixed phrases) (B2 to C1)",
+      "ja": "正式なメールと手紙（di- の受け身、決まり文句）（B2〜C1）",
+      "ja_en": "Formal emails and letters (di- passive, fixed phrases) (B2 to C1)",
+      "ms": "E-mel dan surat rasmi (ayat pasif di-, ungkapan tetap) (B2 hingga C1)"
+    }
+  },
+  "items": [
+    {
+      "id": "ms-pol-01",
+      "type": "choose",
+      "band": 2,
+      "topic": "requests",
+      "context": "Welcoming a visitor at reception, Aozora Electronics",
+      "prompt": "___ duduk, Puan Lim. Encik Tan akan datang sekejap lagi.",
+      "options": [
+        {
+          "text": "Sila",
+          "meaning": {
+            "en": "sila = please (go ahead); the polite way to invite a guest to sit.",
+            "ja": "sila＝どうぞ（〜してください）。お客様に座ってもらう時の丁寧な言い方。",
+            "ja_en": "sila = please (go ahead and do ~). The polite way to have a guest sit."
+          },
+          "why": {
+            "en": "Sila invites someone to do something for their own good: sit, come in, help themselves.",
+            "ja": "sila は相手のための行動（座る、入る、取る）をすすめる「どうぞ」です。",
+            "ja_en": "sila is a 'please' that recommends an action for the other person's sake (sit, enter, take)."
+          }
+        },
+        {
+          "text": "Tolong",
+          "meaning": {
+            "en": "tolong = please help me; it asks a favour, so it sounds odd for sitting down.",
+            "ja": "tolong＝（私のために）〜してください。頼みごとなので、座ってもらうには不自然。",
+            "ja_en": "tolong = please do ~ (for me). It is a favour, so it is unnatural for having someone sit."
+          },
+          "why": {
+            "en": "Tolong asks for a favour for you. A guest sitting down is not a favour to you.",
+            "ja": "tolong は自分のための頼みごとです。お客様が座ることは頼みごとではありません。",
+            "ja_en": "tolong is a favour for oneself. A guest sitting is not a favour."
+          }
+        },
+        {
+          "text": "Minta",
+          "meaning": {
+            "en": "minta = to ask for something; Malay does not invite someone to sit with 'Minta duduk'.",
+            "ja": "minta＝何かを求める。座るようすすめる時に Minta duduk とは言わない。",
+            "ja_en": "minta = to ask for something. When inviting someone to sit, we don't say Minta duduk."
+          },
+          "why": {
+            "en": "Minta means ask for (a thing). It does not invite someone to sit.",
+            "ja": "minta は「（物を）求める」で、座るようすすめる言葉ではありません。",
+            "ja_en": "minta is 'ask for (a thing)' and is not a word for inviting someone to sit."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Sila = please, for actions that help the listener (sila duduk, sila masuk). Tolong = please help me (tolong semak).",
+        "ja": "sila は相手のための「どうぞ」（sila duduk, sila masuk）、tolong は自分のための「〜してくれませんか」（tolong semak）です。",
+        "ja_en": "sila is a 'please' for the other person's sake; tolong is 'could you do ~' for oneself."
+      }
+    },
+    {
+      "id": "ms-pol-02",
+      "type": "choose",
+      "band": 2,
+      "topic": "requests",
+      "context": "On the phone with a supplier from Kenari Foods",
+      "prompt": "Boleh saya ___ nombor telefon Encik?",
+      "options": [
+        {
+          "text": "minta",
+          "meaning": {
+            "en": "minta = to ask for (a thing); 'Boleh saya minta...?' politely asks for something.",
+            "ja": "minta＝（物を）求める。Boleh saya minta...? は何かを丁寧にもらう言い方。",
+            "ja_en": "minta = ask for (a thing). Boleh saya minta...? is a polite way to receive something."
+          },
+          "why": {
+            "en": "Boleh saya minta + thing? = May I have...? It is polite and very common.",
+            "ja": "Boleh saya minta＋物？は「〜をいただけますか」です。丁寧で、よく使います。",
+            "ja_en": "Boleh saya minta + thing? is 'may I receive ~?'. Polite and often used."
+          }
+        },
+        {
+          "text": "tolong",
+          "meaning": {
+            "en": "tolong = to help (a person or an action); it cannot take a thing like a phone number.",
+            "ja": "tolong＝（人や動作を）助ける。電話番号のような物は目的語にできない。",
+            "ja_en": "tolong = help (a person or action). A thing like a phone number can't be its object."
+          },
+          "why": {
+            "en": "Tolong goes with a person or an action, not with a thing.",
+            "ja": "tolong の後には人や動作が来ます。物は来ません。",
+            "ja_en": "After tolong comes a person or action. A thing doesn't come."
+          }
+        },
+        {
+          "text": "sila",
+          "meaning": {
+            "en": "sila = please (go ahead); it invites the other person, so 'saya sila' does not work.",
+            "ja": "sila＝どうぞ。相手にすすめる言葉なので saya sila とは言えない。",
+            "ja_en": "sila = please go ahead. It recommends to the other person, so you can't say saya sila."
+          },
+          "why": {
+            "en": "Sila is for the other person's action, so it cannot follow saya.",
+            "ja": "sila は相手の動作に使うので、saya の後には来ません。",
+            "ja_en": "sila is used for the other person's action, so it doesn't come after saya."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Boleh saya minta...? = May I have...? Tolong + verb asks someone to do something for you.",
+        "ja": "Boleh saya minta...? は「〜をいただけますか」、tolong＋動詞は「（私のために）〜してもらえますか」です。",
+        "ja_en": "Boleh saya minta...? is 'may I receive ~?', tolong + verb is 'could you do ~ (for me)?'."
+      }
+    },
+    {
+      "id": "ms-pol-03",
+      "type": "choose",
+      "band": 2,
+      "topic": "requests",
+      "context": "Asking the accounts officer at Seri Mas Logistics",
+      "prompt": "___ Puan hantar invois itu hari ini?",
+      "options": [
+        {
+          "text": "Boleh",
+          "meaning": {
+            "en": "Boleh Puan...? = could you...?; a polite request using the person's title.",
+            "ja": "Boleh Puan...?＝〜していただけますか。相手の敬称を使った丁寧な依頼。",
+            "ja_en": "Boleh Puan...? = could you do ~? A polite request using the other person's honorific."
+          },
+          "why": {
+            "en": "Boleh + title + verb? is a polite request. With close colleagues you also hear the casual Boleh tak...?",
+            "ja": "Boleh＋敬称＋動詞？は丁寧な依頼です。親しい同僚との間では、くだけた Boleh tak...? も聞きます。",
+            "ja_en": "Boleh + honorific + verb? is a polite request. Between close colleagues you also hear the casual Boleh tak...?"
+          }
+        },
+        {
+          "text": "Mahu",
+          "meaning": {
+            "en": "Mahu...? = do you want...?; it asks about her wishes and is not a request.",
+            "ja": "Mahu...?＝〜したいですか。相手の希望を聞くだけで、依頼にならない。",
+            "ja_en": "Mahu...? = do you want to ~? It only asks the other person's wishes; it isn't a request."
+          },
+          "why": {
+            "en": "Mahu asks what someone wants. It does not ask them to do something.",
+            "ja": "mahu は相手の希望をたずねる言葉で、何かを頼む言葉ではありません。",
+            "ja_en": "mahu is a word that asks the other person's wishes, not a word for asking something of them."
+          }
+        },
+        {
+          "text": "Mestikah",
+          "meaning": {
+            "en": "Mestikah...? = must you...?; asks if it is necessary and sounds like pressure.",
+            "ja": "Mestikah...?＝〜しなければなりませんか。必要かどうかを問い、圧力に聞こえる。",
+            "ja_en": "Mestikah...? = must you ~? Asks whether it is necessary; sounds like pressure."
+          },
+          "why": {
+            "en": "Mestikah asks whether something is a must. It is not a request.",
+            "ja": "mestikah は「〜しなければならないか」を問う言葉で、依頼ではありません。",
+            "ja_en": "mestikah is a word asking 'must ~?' and is not a request."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Boleh + Encik/Puan + verb...? is the safe polite request. Boleh tak...? is casual, for people you know well.",
+        "ja": "Boleh＋Encik/Puan＋動詞...? が安心して使える丁寧な依頼です。Boleh tak...? はくだけた言い方で、親しい人に使います。",
+        "ja_en": "Boleh + Encik/Puan + verb...? is the polite request you can use safely. Boleh tak...? is casual, used with close people."
+      }
+    },
+    {
+      "id": "ms-pol-04",
+      "type": "choose",
+      "band": 2,
+      "topic": "address",
+      "context": "Thanking a manager at Seri Mas Logistics, Mr Rizal, on the phone",
+      "prompt": "Terima kasih, ___ Rizal. Saya akan hantar dokumen itu esok.",
+      "options": [
+        {
+          "text": "Encik",
+          "meaning": {
+            "en": "Encik = Mr; the polite title for a man, placed before the name.",
+            "ja": "Encik＝男性への敬称（〜さん）。名前の前に置く。",
+            "ja_en": "Encik = honorific for a man (Mr). Placed before the name."
+          },
+          "why": {
+            "en": "Encik is the polite title for a man.",
+            "ja": "Encik は男性への丁寧な敬称です。",
+            "ja_en": "Encik is a polite honorific for a man."
+          }
+        },
+        {
+          "text": "Puan",
+          "meaning": {
+            "en": "Puan = Mrs or Ms; a title for a woman, so wrong for Mr Rizal.",
+            "ja": "Puan＝女性への敬称。男性の Rizal さんには使えない。",
+            "ja_en": "Puan = honorific for a woman. Can't be used for Mr Rizal, a man."
+          },
+          "why": {
+            "en": "Puan is for a woman.",
+            "ja": "Puan は女性に使います。",
+            "ja_en": "Puan is used for women."
+          }
+        },
+        {
+          "text": "Awak",
+          "meaning": {
+            "en": "awak = you (everyday); it is not a title, so 'Awak Rizal' is wrong.",
+            "ja": "awak＝あなた（日常語）。敬称ではないので Awak Rizal とは言わない。",
+            "ja_en": "awak = you (everyday word). Not an honorific, so we don't say Awak Rizal."
+          },
+          "why": {
+            "en": "Awak means you. It is not a title and cannot go before a name.",
+            "ja": "awak は「あなた」で、名前の前に置く敬称ではありません。",
+            "ja_en": "awak is 'you' and is not an honorific placed before a name."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Encik (men), Puan (married or senior women) and Cik (young or unmarried women) go before the name.",
+        "ja": "Encik（男性）、Puan（既婚または目上の女性）、Cik（若い・未婚の女性）は名前の前に置きます。",
+        "ja_en": "Encik (men), Puan (married or senior women), Cik (young/unmarried women) are placed before the name."
+      }
+    },
+    {
+      "id": "ms-pol-05",
+      "type": "choose",
+      "band": 2,
+      "topic": "address",
+      "context": "Setting a meeting with a client, Puan Lim, from Mutiara Digital",
+      "prompt": "Puan Lim, bila ___ boleh datang ke pejabat kami?",
+      "options": [
+        {
+          "text": "Puan",
+          "meaning": {
+            "en": "Puan = you (here); Malay uses the person's title as a polite 'you'.",
+            "ja": "Puan＝（ここでは）あなた。マレー語では敬称を丁寧な「あなた」として使う。",
+            "ja_en": "Puan = you (here). In Malay the honorific is used as a polite 'you'."
+          },
+          "why": {
+            "en": "Use the title (Encik, Puan) as 'you' when you speak to a client.",
+            "ja": "顧客と話す時は、敬称（Encik, Puan）を「あなた」として使います。",
+            "ja_en": "When talking with a client, use the honorific (Encik, Puan) as 'you'."
+          }
+        },
+        {
+          "text": "engkau",
+          "meaning": {
+            "en": "engkau = you (very familiar); rude to a client.",
+            "ja": "engkau＝おまえ（ごく親しい間柄の言葉）。顧客には失礼。",
+            "ja_en": "engkau = you (word for very close relationships). Rude to a client."
+          },
+          "why": {
+            "en": "Engkau is only for very close friends or family. To a client it is rude.",
+            "ja": "engkau はごく親しい友人や家族だけに使います。顧客には失礼です。",
+            "ja_en": "engkau is used only with very close friends or family. It is rude to a client."
+          }
+        },
+        {
+          "text": "dia",
+          "meaning": {
+            "en": "dia = he or she; it talks about someone else, not the person you are speaking to.",
+            "ja": "dia＝彼・彼女。話し相手ではなく、別の人のことになる。",
+            "ja_en": "dia = he/she. It becomes about another person, not the listener."
+          },
+          "why": {
+            "en": "Dia is a third person, so the question is no longer about Puan Lim.",
+            "ja": "dia は第三者なので、Lim さん本人への質問になりません。",
+            "ja_en": "dia is a third person, so it doesn't become a question to Ms Lim herself."
+          }
+        }
+      ],
+      "rule": {
+        "en": "To clients and seniors, repeat the title (Encik, Puan) or the name instead of saying 'you'.",
+        "ja": "顧客や目上の人には「あなた」と言わず、敬称（Encik, Puan）や名前をくり返します。",
+        "ja_en": "To clients and superiors, don't say 'you'; repeat the honorific (Encik, Puan) or the name."
+      }
+    },
+    {
+      "id": "ms-pol-06",
+      "type": "choose",
+      "band": 2,
+      "topic": "address",
+      "context": "A notice in the office lift for all visitors",
+      "prompt": "Terima kasih atas kerjasama ___.",
+      "options": [
+        {
+          "text": "anda",
+          "meaning": {
+            "en": "anda = you (formal, to everyone); the usual word in notices and signs.",
+            "ja": "anda＝あなた（改まった言い方、不特定の相手に）。掲示や看板で使う普通の言葉。",
+            "ja_en": "anda = you (formal, to unspecified people). The usual word on notices and signs."
+          },
+          "why": {
+            "en": "Anda speaks to the public in notices, signs and adverts.",
+            "ja": "anda は掲示・看板・広告で、一般の人に向けて使います。",
+            "ja_en": "anda is used toward the general public on notices, signs and adverts."
+          }
+        },
+        {
+          "text": "kamu semua",
+          "meaning": {
+            "en": "kamu semua = all of you (casual); for juniors or children, not a public notice.",
+            "ja": "kamu semua＝君たちみんな（くだけた言い方）。年下や子ども向けで、掲示には使わない。",
+            "ja_en": "kamu semua = all of you guys (casual). For juniors or children; not used on notices."
+          },
+          "why": {
+            "en": "Kamu is for juniors or children. It sounds rude in a notice.",
+            "ja": "kamu は年下や子どもに使います。掲示では失礼に聞こえます。",
+            "ja_en": "kamu is used with juniors or children. On a notice it sounds rude."
+          }
+        },
+        {
+          "text": "korang",
+          "meaning": {
+            "en": "korang = you lot (casual speech, from 'kamu orang'); never in a written notice.",
+            "ja": "korang＝あんたたち（くだけた話し言葉、kamu orang から）。掲示文には書かない。",
+            "ja_en": "korang = you lot (casual spoken word, from kamu orang). Not written on notices."
+          },
+          "why": {
+            "en": "Korang is casual speech between friends.",
+            "ja": "korang は友人同士のくだけた話し言葉です。",
+            "ja_en": "korang is casual spoken language between friends."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Anda = you in notices, signs, forms and adverts. In conversation, use the title or the name instead.",
+        "ja": "anda は掲示・看板・書類・広告で使う「あなた」です。会話では代わりに敬称や名前を使います。",
+        "ja_en": "anda is the 'you' used on notices, signs, forms and adverts. In conversation, use the honorific or name instead."
+      }
+    },
+    {
+      "id": "ms-pol-07",
+      "type": "choose",
+      "band": 2,
+      "topic": "conditions",
+      "context": "Message to a supplier at Tsubame Components",
+      "prompt": "___ boleh, tolong hantar sebut harga itu sebelum hari Jumaat.",
+      "options": [
+        {
+          "text": "Kalau",
+          "meaning": {
+            "en": "kalau boleh = if possible; it softens the request that follows.",
+            "ja": "kalau boleh＝できれば。後に続く依頼をやわらげる。",
+            "ja_en": "kalau boleh = if possible. Softens the request that follows."
+          },
+          "why": {
+            "en": "Kalau boleh means if possible. It makes a request softer.",
+            "ja": "kalau boleh は「できれば」で、依頼をやわらかくします。",
+            "ja_en": "kalau boleh is 'if possible' and makes the request softer."
+          }
+        },
+        {
+          "text": "Jadi",
+          "meaning": {
+            "en": "jadi = so, then; 'Jadi boleh' is not a condition and does not soften anything.",
+            "ja": "jadi＝だから、それで。Jadi boleh は条件にならず、何もやわらげない。",
+            "ja_en": "jadi = so, then. Jadi boleh doesn't become a condition and softens nothing."
+          },
+          "why": {
+            "en": "Jadi means so. It does not make a condition.",
+            "ja": "jadi は「だから」で、条件を作りません。",
+            "ja_en": "jadi is 'so' and doesn't make a condition."
+          }
+        },
+        {
+          "text": "Selepas",
+          "meaning": {
+            "en": "selepas = after; 'Selepas boleh' has no meaning here.",
+            "ja": "selepas＝〜の後。Selepas boleh はここでは意味をなさない。",
+            "ja_en": "selepas = after ~. Selepas boleh makes no sense here."
+          },
+          "why": {
+            "en": "Selepas means after. It needs an event: selepas mesyuarat.",
+            "ja": "selepas は「〜の後」で、後に出来事が来ます：selepas mesyuarat。",
+            "ja_en": "selepas is 'after ~'; an event follows it: selepas mesyuarat."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Kalau boleh (if possible) at the start makes a request softer and more polite.",
+        "ja": "文頭の kalau boleh（できれば）は、依頼をやわらかく丁寧にします。",
+        "ja_en": "kalau boleh (if possible) at the start of the sentence makes the request soft and polite."
+      }
+    },
+    {
+      "id": "ms-pol-08",
+      "type": "fix",
+      "band": 2,
+      "topic": "requests",
+      "context": "Message to a colleague at Hoshizora Trading",
+      "sentence": "Encik Hafiz, [hantar tolong] fail itu ke e-mel saya.",
+      "options": [
+        {
+          "text": "tolong hantar",
+          "meaning": {
+            "en": "tolong hantar = please send; tolong comes before the verb.",
+            "ja": "tolong hantar＝送ってください。tolong は動詞の前に置く。",
+            "ja_en": "tolong hantar = please send. tolong is placed before the verb."
+          },
+          "why": {
+            "en": "Tolong goes before the verb: tolong hantar, tolong semak.",
+            "ja": "tolong は動詞の前に来ます：tolong hantar, tolong semak。",
+            "ja_en": "tolong comes before the verb: tolong hantar, tolong semak."
+          }
+        },
+        {
+          "text": "hantar sila",
+          "meaning": {
+            "en": "hantar sila = wrong order; Malay puts 'please' words before the verb.",
+            "ja": "hantar sila＝語順の誤り。マレー語では「どうぞ・ください」の言葉を動詞の前に置く。",
+            "ja_en": "hantar sila = word order error. In Malay, 'please' words go before the verb."
+          },
+          "why": {
+            "en": "Sila also goes before the verb, and a favour needs tolong.",
+            "ja": "sila も動詞の前に来ます。それに、頼みごとには tolong を使います。",
+            "ja_en": "sila also comes before the verb. Besides, for a favour you use tolong."
+          }
+        },
+        {
+          "text": "hantar minta",
+          "meaning": {
+            "en": "hantar minta = not Malay; minta means ask for and goes before the thing asked for.",
+            "ja": "hantar minta＝マレー語として成り立たない。minta は「求める」で、求める物の前に置く。",
+            "ja_en": "hantar minta = not valid Malay. minta is 'ask for' and goes before the thing asked for."
+          },
+          "why": {
+            "en": "Hantar minta is not Malay.",
+            "ja": "hantar minta とは言いません。",
+            "ja_en": "We don't say hantar minta."
+          }
+        }
+      ],
+      "corrected": "Encik Hafiz, tolong hantar fail itu ke e-mel saya.",
+      "rule": {
+        "en": "Tolong + verb, not verb + tolong. Japanese puts ください after the verb; Malay puts tolong before it.",
+        "ja": "tolong＋動詞の順です。日本語は動詞の後に「ください」を置きますが、マレー語は tolong を前に置きます。",
+        "ja_en": "The order is tolong + verb. Japanese puts 'kudasai' after the verb, but Malay puts tolong in front."
+      }
+    },
+    {
+      "id": "ms-pol-09",
+      "type": "build",
+      "band": 2,
+      "topic": "requests",
+      "context": "Asking a colleague to check a document",
+      "target": "Boleh Encik semak dokumen ini hari ini?",
+      "distractors": [
+        "kamu"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "Boleh + Encik/Puan + verb...? Use the title, not kamu, for 'you'.",
+        "ja": "Boleh＋Encik/Puan＋動詞...? 「あなた」は kamu ではなく敬称で言います。",
+        "ja_en": "Boleh + Encik/Puan + verb...? Say 'you' with the honorific, not kamu."
+      }
+    },
+    {
+      "id": "ms-pol-10",
+      "type": "build",
+      "band": 2,
+      "topic": "conditions",
+      "context": "Offering a client another day to meet",
+      "target": "Kalau Puan ada masa, kita boleh jumpa esok.",
+      "distractors": [
+        "walaupun"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "Kalau + the situation, then the offer. Kalau (if) comes at the start of its clause.",
+        "ja": "kalau＋状況、その後に提案です。kalau（もし）は節の初めに置きます。",
+        "ja_en": "kalau + situation, then the proposal. kalau (if) is placed at the start of the clause."
+      }
+    },
+    {
+      "id": "ms-pol-11",
+      "type": "choose",
+      "band": 3,
+      "topic": "requests",
+      "context": "Inviting a client from Mutiara Digital to the company dinner",
+      "prompt": "Kami ingin ___ Puan ke majlis makan malam syarikat pada 12 Disember.",
+      "options": [
+        {
+          "text": "menjemput",
+          "meaning": {
+            "en": "menjemput = to invite (active, standard); kami is the one inviting.",
+            "ja": "menjemput＝招待する（能動形・標準語）。招待するのは kami。",
+            "ja_en": "menjemput = invite (active form, standard). The one inviting is kami."
+          },
+          "why": {
+            "en": "Kami is the one who invites, so use the active meN- form: menjemput.",
+            "ja": "招待するのは kami なので、meN- の能動形 menjemput を使います。",
+            "ja_en": "The one inviting is kami, so use the meN- active form menjemput."
+          }
+        },
+        {
+          "text": "dijemput",
+          "meaning": {
+            "en": "dijemput = to be invited (passive); here it would mean we want to be invited.",
+            "ja": "dijemput＝招待される（受け身）。ここでは「私たちが招待されたい」の意味になる。",
+            "ja_en": "dijemput = be invited (passive). Here it would mean 'we want to be invited'."
+          },
+          "why": {
+            "en": "Dijemput is passive: we would be the guests, not the hosts.",
+            "ja": "dijemput は受け身で、私たちが招待される側になってしまいます。",
+            "ja_en": "dijemput is passive, and we end up being the invited side."
+          }
+        },
+        {
+          "text": "jemputan",
+          "meaning": {
+            "en": "jemputan = an invitation (noun); a verb is needed after ingin.",
+            "ja": "jemputan＝招待（名詞）。ingin の後には動詞が必要。",
+            "ja_en": "jemputan = invitation (noun). A verb is needed after ingin."
+          },
+          "why": {
+            "en": "Jemputan is a noun. After ingin you need a verb.",
+            "ja": "jemputan は名詞です。ingin の後には動詞が来ます。",
+            "ja_en": "jemputan is a noun. After ingin comes a verb."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Kami ingin + meN- verb is the polite, standard 'we would like to...'. In casual speech you may hear the root (jemput).",
+        "ja": "Kami ingin＋meN- 動詞は「〜させていただきたい」に近い、丁寧な標準形です。くだけた会話では語根（jemput）も聞きます。",
+        "ja_en": "Kami ingin + meN- verb is a polite standard form close to 'we would humbly like to ~'. In casual speech you also hear the root (jemput)."
+      }
+    },
+    {
+      "id": "ms-pol-12",
+      "type": "choose",
+      "band": 3,
+      "topic": "requests",
+      "context": "Notice to all staff at Aozora Electronics",
+      "prompt": "___ maklum, pejabat akan ditutup pada 1 Mei sempena Hari Pekerja.",
+      "options": [
+        {
+          "text": "Harap",
+          "meaning": {
+            "en": "harap maklum = please note; the fixed phrase in notices.",
+            "ja": "harap maklum＝ご承知おきください。掲示の決まり文句。",
+            "ja_en": "harap maklum = please be aware. A fixed phrase on notices."
+          },
+          "why": {
+            "en": "Harap maklum is the fixed phrase that opens or closes a notice.",
+            "ja": "harap maklum は、掲示の初めや終わりに使う決まり文句です。",
+            "ja_en": "harap maklum is a fixed phrase used at the start or end of a notice."
+          }
+        },
+        {
+          "text": "Tolong",
+          "meaning": {
+            "en": "tolong maklum = not the fixed phrase; tolong asks a favour, it does not ask for attention.",
+            "ja": "tolong maklum＝決まり文句ではない。tolong は頼みごとで、注意をうながす言葉ではない。",
+            "ja_en": "tolong maklum = not the fixed phrase. tolong is a favour, not a word that calls for attention."
+          },
+          "why": {
+            "en": "Notices use harap maklum, not tolong.",
+            "ja": "掲示では tolong ではなく harap maklum を使います。",
+            "ja_en": "On notices, use harap maklum, not tolong."
+          }
+        },
+        {
+          "text": "Sudi",
+          "meaning": {
+            "en": "sudi = willing (sudi datang = kindly come); 'Sudi maklum' is not Malay.",
+            "ja": "sudi＝快く〜する（sudi datang）。Sudi maklum とは言わない。",
+            "ja_en": "sudi = willingly do ~ (sudi datang). We don't say Sudi maklum."
+          },
+          "why": {
+            "en": "Sudi means willing, as in sudi datang. Sudi maklum is not used.",
+            "ja": "sudi は「快く〜する」（sudi datang）の意味で、sudi maklum とは言いません。",
+            "ja_en": "sudi means 'willingly do ~' (sudi datang); we don't say sudi maklum."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Harap maklum (please note) is the fixed phrase for notices and announcements.",
+        "ja": "harap maklum（ご承知おきください）は、掲示やお知らせの決まり文句です。",
+        "ja_en": "harap maklum (please be aware) is a fixed phrase for notices and announcements."
+      }
+    },
+    {
+      "id": "ms-pol-13",
+      "type": "choose",
+      "band": 3,
+      "topic": "formal",
+      "context": "Email to a customer with an invoice attached",
+      "prompt": "Bersama-sama ini ___ salinan invois untuk rujukan Puan.",
+      "options": [
+        {
+          "text": "dilampirkan",
+          "meaning": {
+            "en": "dilampirkan = is attached (passive); the fixed phrase for attachments in formal emails.",
+            "ja": "dilampirkan＝添付される（受け身）。正式なメールで添付を示す決まり文句。",
+            "ja_en": "dilampirkan = is attached (passive). Set phrase for showing attachments in formal emails."
+          },
+          "why": {
+            "en": "The thing attached comes after the verb and no doer is named, so use the di- passive.",
+            "ja": "添付する物が動詞の後に来て、する人は言わないので、di- の受け身を使います。",
+            "ja_en": "The attached thing comes after the verb and the doer isn't stated, so use the di- passive."
+          }
+        },
+        {
+          "text": "melampirkan",
+          "meaning": {
+            "en": "melampirkan = to attach (active); it needs a subject such as kami.",
+            "ja": "melampirkan＝添付する（能動）。kami などの主語が必要。",
+            "ja_en": "melampirkan = to attach (active). Needs a subject such as kami."
+          },
+          "why": {
+            "en": "Melampirkan needs a doer: Kami melampirkan... Here there is none.",
+            "ja": "melampirkan には主語が必要です（Kami melampirkan...）。ここにはありません。",
+            "ja_en": "melampirkan needs a subject (Kami melampirkan...). There isn't one here."
+          }
+        },
+        {
+          "text": "lampirkan",
+          "meaning": {
+            "en": "lampirkan = attach (a command); it tells someone to attach something.",
+            "ja": "lampirkan＝添付して（命令）。相手に添付するよう指示する形。",
+            "ja_en": "lampirkan = attach (command). A form instructing someone to attach."
+          },
+          "why": {
+            "en": "Lampirkan alone is a command, not a statement.",
+            "ja": "lampirkan だけだと命令になり、説明の文になりません。",
+            "ja_en": "lampirkan alone becomes a command, not an explanatory sentence."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Bersama-sama ini dilampirkan... = Please find attached... Formal emails often use the di- passive with no doer.",
+        "ja": "Bersama-sama ini dilampirkan... は「〜を添付いたします」です。正式なメールでは、する人を言わない di- の受け身がよく使われます。",
+        "ja_en": "Bersama-sama ini dilampirkan... is 'I attach ~ (humble)'. Formal emails often use the di- passive without stating the doer."
+      }
+    },
+    {
+      "id": "ms-pol-14",
+      "type": "choose",
+      "band": 3,
+      "topic": "address",
+      "context": "Meeting a new contact whose card reads 'Hafiz bin Rahman'",
+      "prompt": "Selamat pagi, Encik ___. Saya Sato, wakil Tsubame Components.",
+      "options": [
+        {
+          "text": "Hafiz",
+          "meaning": {
+            "en": "Hafiz = the person's own name; Malay names have no family name, so say Encik + given name.",
+            "ja": "Hafiz＝本人の名前。マレー系の名前には姓がないので、Encik＋本人の名前で呼ぶ。",
+            "ja_en": "Hafiz = the person's own name. Malay names have no surname, so call them Encik + own name."
+          },
+          "why": {
+            "en": "In 'Hafiz bin Rahman', Hafiz is the person's name and Rahman is the father's. Say Encik Hafiz.",
+            "ja": "Hafiz bin Rahman の Hafiz が本人の名前、Rahman は父親の名前です。Encik Hafiz と呼びます。",
+            "ja_en": "In Hafiz bin Rahman, Hafiz is the person's name and Rahman is the father's name. Call them Encik Hafiz."
+          }
+        },
+        {
+          "text": "Rahman",
+          "meaning": {
+            "en": "Rahman = the father's name; not a family name, so 'Encik Rahman' is wrong.",
+            "ja": "Rahman＝父親の名前。姓ではないので Encik Rahman は誤り。",
+            "ja_en": "Rahman = the father's name. Not a surname, so Encik Rahman is wrong."
+          },
+          "why": {
+            "en": "Rahman is the father's name, not a surname.",
+            "ja": "Rahman は父親の名前で、姓ではありません。",
+            "ja_en": "Rahman is the father's name, not a surname."
+          }
+        },
+        {
+          "text": "bin Rahman",
+          "meaning": {
+            "en": "bin Rahman = son of Rahman; part of the full name, never used alone to address someone.",
+            "ja": "bin Rahman＝Rahman の息子。フルネームの一部で、これだけで呼びかけには使わない。",
+            "ja_en": "bin Rahman = son of Rahman. Part of the full name; never used alone to address someone."
+          },
+          "why": {
+            "en": "Bin means son of. It belongs to the full name, not to what you call someone.",
+            "ja": "bin は「〜の息子」で、フルネームの一部です。呼びかけには使いません。",
+            "ja_en": "bin means 'son of' and is part of the full name. Not used when addressing someone."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Malay names: Encik/Puan + the person's own name (Encik Hafiz). Chinese names: title + surname (Puan Lim). Japanese speakers often pick the last part, thinking it is the family name.",
+        "ja": "マレー系の名前は Encik/Puan＋本人の名前（Encik Hafiz）、中華系の名前は敬称＋姓（Puan Lim）です。日本人は最後の部分を姓だと思って選びがちです。",
+        "ja_en": "Malay names: Encik/Puan + own name (Encik Hafiz); Chinese names: honorific + surname (Puan Lim). Japanese people tend to pick the last part thinking it is the surname."
+      }
+    },
+    {
+      "id": "ms-pol-15",
+      "type": "choose",
+      "band": 3,
+      "topic": "conditions",
+      "context": "Closing an email to a client at Kenari Foods",
+      "prompt": "___ Encik memerlukan maklumat lanjut, sila hubungi saya.",
+      "options": [
+        {
+          "text": "Sekiranya",
+          "meaning": {
+            "en": "sekiranya = if (formal); polite in emails and letters.",
+            "ja": "sekiranya＝もし〜なら（改まった言い方）。メールや手紙で丁寧。",
+            "ja_en": "sekiranya = if ~ (formal). Polite in emails and letters."
+          },
+          "why": {
+            "en": "Sekiranya is a formal 'if', right for an email to a client.",
+            "ja": "sekiranya は改まった「もし」で、顧客へのメールに合います。",
+            "ja_en": "sekiranya is a formal 'if' and fits an email to a client."
+          }
+        },
+        {
+          "text": "Supaya",
+          "meaning": {
+            "en": "supaya = so that; it gives a purpose, not a condition.",
+            "ja": "supaya＝〜するように。目的を表し、条件ではない。",
+            "ja_en": "supaya = so that ~. Expresses purpose, not a condition."
+          },
+          "why": {
+            "en": "Supaya gives a purpose, so the sentence makes no sense.",
+            "ja": "supaya は目的を表すので、文の意味が通りません。",
+            "ja_en": "supaya expresses purpose, so the sentence doesn't make sense."
+          }
+        },
+        {
+          "text": "Walau bagaimanapun",
+          "meaning": {
+            "en": "walau bagaimanapun = however; it links to an earlier sentence and cannot start a condition.",
+            "ja": "walau bagaimanapun＝しかしながら。前の文とつなぐ言葉で、条件節は作れない。",
+            "ja_en": "walau bagaimanapun = however. A word linking to the previous sentence; can't make a conditional clause."
+          },
+          "why": {
+            "en": "Walau bagaimanapun means however. It cannot introduce an if-clause.",
+            "ja": "walau bagaimanapun は「しかしながら」で、条件節を始められません。",
+            "ja_en": "walau bagaimanapun is 'however' and can't start a conditional clause."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Kalau is everyday; jika and sekiranya are more formal and suit emails and letters.",
+        "ja": "kalau は日常的な言い方です。jika と sekiranya はより改まっていて、メールや手紙に向いています。",
+        "ja_en": "kalau is everyday. jika and sekiranya are more formal and suit emails and letters."
+      }
+    },
+    {
+      "id": "ms-pol-16",
+      "type": "choose",
+      "band": 3,
+      "topic": "conditions",
+      "context": "Asking a client at Midori Engineering to move a meeting",
+      "prompt": "Jika Puan tidak ___, boleh kita tangguhkan mesyuarat ke hari Khamis?",
+      "options": [
+        {
+          "text": "keberatan",
+          "meaning": {
+            "en": "tidak keberatan = do not mind; a polite way to ask a favour.",
+            "ja": "tidak keberatan＝差し支えない・構わない。丁寧に頼む言い方。",
+            "ja_en": "tidak keberatan = no objection / don't mind. A polite way to ask."
+          },
+          "why": {
+            "en": "Jika Puan tidak keberatan = if you don't mind. It softens the request.",
+            "ja": "Jika Puan tidak keberatan は「差し支えなければ」で、依頼をやわらげます。",
+            "ja_en": "Jika Puan tidak keberatan is 'if it is no trouble' and softens the request."
+          }
+        },
+        {
+          "text": "berat",
+          "meaning": {
+            "en": "berat = heavy; 'tidak berat' talks about weight, not about minding.",
+            "ja": "berat＝重い。tidak berat は重さの話で、「構わない」の意味にならない。",
+            "ja_en": "berat = heavy. tidak berat is about weight; it doesn't mean 'don't mind'."
+          },
+          "why": {
+            "en": "Berat alone means heavy. The ke-...-an form keberatan means mind.",
+            "ja": "berat だけでは「重い」です。ke-...-an の形の keberatan で「気が進まない」になります。",
+            "ja_en": "berat alone is 'heavy'. The ke-...-an form keberatan becomes 'reluctant/mind'."
+          }
+        },
+        {
+          "text": "memberatkan",
+          "meaning": {
+            "en": "memberatkan = to burden (someone); it needs an object and does not mean mind.",
+            "ja": "memberatkan＝（誰かに）負担をかける。目的語が必要で、「構わない」の意味にならない。",
+            "ja_en": "memberatkan = to burden (someone). Needs an object; doesn't mean 'don't mind'."
+          },
+          "why": {
+            "en": "Memberatkan means to burden someone. It does not fit here.",
+            "ja": "memberatkan は「負担をかける」で、ここには合いません。",
+            "ja_en": "memberatkan is 'to burden' and doesn't fit here."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Jika/Kalau + Encik/Puan + tidak keberatan = if you don't mind; a polite opener for a request.",
+        "ja": "Jika/Kalau＋Encik/Puan＋tidak keberatan は「差し支えなければ」で、依頼の丁寧な前置きです。",
+        "ja_en": "Jika/Kalau + Encik/Puan + tidak keberatan is 'if it is no trouble', a polite preface to a request."
+      }
+    },
+    {
+      "id": "ms-pol-17",
+      "type": "fix",
+      "band": 3,
+      "topic": "address",
+      "context": "Greeting the Japanese manager in Malay at a meeting",
+      "sentence": "Selamat petang, [Encik Tanaka-san]. Mesyuarat kita bermula pukul tiga.",
+      "options": [
+        {
+          "text": "Encik Tanaka",
+          "meaning": {
+            "en": "Encik Tanaka = Mr Tanaka; one title, before the name.",
+            "ja": "Encik Tanaka＝田中さん。敬称は一つで、名前の前。",
+            "ja_en": "Encik Tanaka = Mr Tanaka. One honorific, before the name."
+          },
+          "why": {
+            "en": "Encik already means -san. Use one title, before the name.",
+            "ja": "Encik がすでに「さん」の意味です。敬称は一つ、名前の前に置きます。",
+            "ja_en": "Encik already means 'san'. One honorific, placed before the name."
+          }
+        },
+        {
+          "text": "Tanaka Encik",
+          "meaning": {
+            "en": "Tanaka Encik = wrong order; Malay titles go before the name.",
+            "ja": "Tanaka Encik＝語順の誤り。マレー語の敬称は名前の前。",
+            "ja_en": "Tanaka Encik = word order error. Malay honorifics go before the name."
+          },
+          "why": {
+            "en": "Malay puts the title first, unlike Japanese さん.",
+            "ja": "日本語の「さん」と違い、マレー語は敬称を前に置きます。",
+            "ja_en": "Unlike Japanese 'san', Malay puts the honorific in front."
+          }
+        },
+        {
+          "text": "Tuan Tanaka-san",
+          "meaning": {
+            "en": "Tuan Tanaka-san = still a double title; one title is enough.",
+            "ja": "Tuan Tanaka-san＝まだ敬称が二重。敬称は一つで十分。",
+            "ja_en": "Tuan Tanaka-san = still a double honorific. One honorific is enough."
+          },
+          "why": {
+            "en": "Tuan and -san together are a double title.",
+            "ja": "Tuan と -san で敬称が二重になります。",
+            "ja_en": "Tuan and -san make a double honorific."
+          }
+        }
+      ],
+      "corrected": "Selamat petang, Encik Tanaka. Mesyuarat kita bermula pukul tiga.",
+      "rule": {
+        "en": "One title, before the name: Encik Tanaka. Japanese speakers add -san out of habit, giving a double title.",
+        "ja": "敬称は一つ、名前の前に置きます：Encik Tanaka。日本人は習慣で -san を付けてしまい、敬称が二重になります。",
+        "ja_en": "One honorific, before the name: Encik Tanaka. Japanese people attach -san out of habit, and the honorific doubles."
+      }
+    },
+    {
+      "id": "ms-pol-18",
+      "type": "fix",
+      "band": 3,
+      "topic": "formal",
+      "context": "Email reply to your manager at Hoshizora Trading",
+      "sentence": "Laporan itu sudah [disemak oleh saya].",
+      "options": [
+        {
+          "text": "saya semak",
+          "meaning": {
+            "en": "saya semak = checked by me; with saya, the passive is saya + root verb.",
+            "ja": "saya semak＝私が確認した（受け身）。saya の場合、受け身は saya＋語根。",
+            "ja_en": "saya semak = checked by me (passive). With saya, the passive is saya + root."
+          },
+          "why": {
+            "en": "When the doer is saya, kami or anda, standard Malay uses pronoun + root: sudah saya semak.",
+            "ja": "する人が saya・kami・anda の時、標準マレー語は代名詞＋語根を使います：sudah saya semak。",
+            "ja_en": "When the doer is saya/kami/anda, standard Malay uses pronoun + root: sudah saya semak."
+          }
+        },
+        {
+          "text": "saya disemak",
+          "meaning": {
+            "en": "saya disemak = not standard; di- is dropped when saya is the doer.",
+            "ja": "saya disemak＝標準的ではない。saya がする人の時は di- を付けない。",
+            "ja_en": "saya disemak = not standard. When saya is the doer, di- is not attached."
+          },
+          "why": {
+            "en": "Saya + di- does not work. Keep saya and drop di-.",
+            "ja": "saya＋di- は成り立ちません。saya を残して di- を外します。",
+            "ja_en": "saya + di- doesn't work. Keep saya and remove di-."
+          }
+        },
+        {
+          "text": "menyemak saya",
+          "meaning": {
+            "en": "menyemak saya = checks me; the active verb makes saya the thing checked.",
+            "ja": "menyemak saya＝私を確認する。能動形なので saya が確認される側になる。",
+            "ja_en": "menyemak saya = checks me. Active form, so saya becomes the thing checked."
+          },
+          "why": {
+            "en": "Menyemak saya means checking me, not the report.",
+            "ja": "menyemak saya は「私を確認する」で、報告書のことになりません。",
+            "ja_en": "menyemak saya means 'check me' and isn't about the report."
+          }
+        }
+      ],
+      "corrected": "Laporan itu sudah saya semak.",
+      "rule": {
+        "en": "Passive with saya, kami or anda: pronoun + root verb (sudah saya semak). Di- + oleh is for third persons: disemak oleh Encik Lim.",
+        "ja": "saya・kami・anda の受け身は代名詞＋語根です（sudah saya semak）。di-＋oleh は第三者に使います：disemak oleh Encik Lim。",
+        "ja_en": "Passive with saya/kami/anda is pronoun + root (sudah saya semak). di- + oleh is used for third persons: disemak oleh Encik Lim."
+      }
+    },
+    {
+      "id": "ms-pol-19",
+      "type": "build",
+      "band": 3,
+      "topic": "formal",
+      "context": "Notice of a meeting at Kenari Foods",
+      "target": "Mesyuarat itu akan diadakan pada hari Isnin.",
+      "distractors": [
+        "mengadakan"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "Formal notices use the di- passive: mesyuarat akan diadakan (the meeting will be held).",
+        "ja": "正式なお知らせでは di- の受け身を使います：mesyuarat akan diadakan（会議が開かれます）。",
+        "ja_en": "Formal notices use the di- passive: mesyuarat akan diadakan (the meeting will be held)."
+      }
+    },
+    {
+      "id": "ms-pol-20",
+      "type": "build",
+      "band": 3,
+      "topic": "requests",
+      "context": "Apologising to a client for a late delivery",
+      "target": "Saya ingin memohon maaf atas kelewatan ini.",
+      "distractors": [
+        "tolong"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "Memohon maaf is more formal than minta maaf; use it in emails and with clients.",
+        "ja": "memohon maaf は minta maaf より改まったおわびで、メールや顧客に対して使います。",
+        "ja_en": "memohon maaf is a more formal apology than minta maaf, used in emails and to clients."
+      }
+    },
+    {
+      "id": "ms-pol-21",
+      "type": "choose",
+      "band": 4,
+      "topic": "formal",
+      "context": "Formal notice to all staff at Midori Engineering",
+      "prompt": "___ dimaklumkan bahawa majlis makan malam tahunan syarikat akan diadakan pada 15 Januari 2027.",
+      "options": [
+        {
+          "text": "Sukacita",
+          "meaning": {
+            "en": "sukacita dimaklumkan = we are pleased to inform; the fixed opening of a formal notice.",
+            "ja": "sukacita dimaklumkan＝謹んでお知らせします（喜ばしい知らせ）。正式なお知らせの決まった書き出し。",
+            "ja_en": "sukacita dimaklumkan = we respectfully inform (good news). The fixed opening of a formal notice."
+          },
+          "why": {
+            "en": "Sukacita dimaklumkan bahawa... is the fixed formal opening for good or neutral news.",
+            "ja": "Sukacita dimaklumkan bahawa... は、良い知らせや一般的な知らせの決まった書き出しです。",
+            "ja_en": "Sukacita dimaklumkan bahawa... is the fixed opening for good or ordinary news."
+          }
+        },
+        {
+          "text": "Gembira",
+          "meaning": {
+            "en": "gembira = happy (a feeling); not used in this fixed phrase.",
+            "ja": "gembira＝うれしい（気持ち）。この決まり文句には使わない。",
+            "ja_en": "gembira = happy (feeling). Not used in this fixed phrase."
+          },
+          "why": {
+            "en": "Gembira is everyday; the formula is sukacita dimaklumkan.",
+            "ja": "gembira は日常語です。決まり文句は sukacita dimaklumkan です。",
+            "ja_en": "gembira is an everyday word. The fixed phrase is sukacita dimaklumkan."
+          }
+        },
+        {
+          "text": "Bergembira",
+          "meaning": {
+            "en": "bergembira = to have fun, celebrate; it cannot open a notice.",
+            "ja": "bergembira＝楽しむ・喜び合う。お知らせの書き出しにはならない。",
+            "ja_en": "bergembira = have fun, rejoice together. Can't be a notice opening."
+          },
+          "why": {
+            "en": "Bergembira means to have fun. It cannot open a notice.",
+            "ja": "bergembira は「楽しむ」で、お知らせの書き出しになりません。",
+            "ja_en": "bergembira is 'have fun' and doesn't become a notice opening."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Formal notices open with Sukacita dimaklumkan bahawa... (pleased to inform). For bad news: Dukacita dimaklumkan bahawa...",
+        "ja": "正式なお知らせは Sukacita dimaklumkan bahawa...（謹んでお知らせします）で始めます。悪い知らせには Dukacita dimaklumkan bahawa... を使います。",
+        "ja_en": "Formal notices begin with Sukacita dimaklumkan bahawa... (we respectfully inform). For bad news use Dukacita dimaklumkan bahawa..."
+      }
+    },
+    {
+      "id": "ms-pol-22",
+      "type": "choose",
+      "band": 4,
+      "topic": "formal",
+      "context": "Closing line of a letter to a supplier",
+      "prompt": "Kerjasama pihak tuan amat ___.",
+      "options": [
+        {
+          "text": "kami hargai",
+          "meaning": {
+            "en": "kami hargai = appreciated by us; with kami, the passive is kami + root verb.",
+            "ja": "kami hargai＝私どもが感謝する（受け身）。kami の場合、受け身は kami＋語根。",
+            "ja_en": "kami hargai = appreciated by us (passive). With kami, the passive is kami + root."
+          },
+          "why": {
+            "en": "The object comes first, so kami + root verb makes the passive: amat kami hargai.",
+            "ja": "目的語が先に来ているので、kami＋語根で受け身になります：amat kami hargai。",
+            "ja_en": "The object comes first, so kami + root makes the passive: amat kami hargai."
+          }
+        },
+        {
+          "text": "kami menghargai",
+          "meaning": {
+            "en": "kami menghargai = active verb; after a fronted object the meN- form is wrong.",
+            "ja": "kami menghargai＝能動形。目的語が前に出ているので meN- 形は誤り。",
+            "ja_en": "kami menghargai = active form. The object is fronted, so the meN- form is wrong."
+          },
+          "why": {
+            "en": "The object is already at the front, so meN- does not fit.",
+            "ja": "目的語がすでに前にあるので、meN- 形は合いません。",
+            "ja_en": "The object is already in front, so the meN- form doesn't fit."
+          }
+        },
+        {
+          "text": "kami dihargai",
+          "meaning": {
+            "en": "kami dihargai = di- cannot follow kami as the doer; use the root verb.",
+            "ja": "kami dihargai＝する人の kami の後に di- は付けない。語根を使う。",
+            "ja_en": "kami dihargai = di- isn't attached after kami as doer. Use the root."
+          },
+          "why": {
+            "en": "Di- is not used when kami is the doer. Drop it: kami hargai.",
+            "ja": "kami がする人の時に di- は使いません。外して kami hargai にします。",
+            "ja_en": "When kami is the doer, di- isn't used. Remove it: kami hargai."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Fronted object + amat + kami/saya + root verb: Kerjasama tuan amat kami hargai. Very common in formal closings.",
+        "ja": "前に出た目的語＋amat＋kami/saya＋語根：Kerjasama tuan amat kami hargai。正式な結びでとてもよく使います。",
+        "ja_en": "Fronted object + amat + kami/saya + root: Kerjasama tuan amat kami hargai. Very often used in formal closings."
+      }
+    },
+    {
+      "id": "ms-pol-23",
+      "type": "choose",
+      "band": 4,
+      "topic": "address",
+      "context": "Thanking a guest of honour who holds the title Datuk",
+      "prompt": "Terima kasih, ___ Lee, kerana sudi merasmikan kilang baharu kami.",
+      "options": [
+        {
+          "text": "Datuk",
+          "meaning": {
+            "en": "Datuk = an honour title; once someone has one, use it instead of Encik.",
+            "ja": "Datuk＝称号。称号を持つ人には Encik ではなく称号を使う。",
+            "ja_en": "Datuk = an honorary title. For a person holding a title, use the title, not Encik."
+          },
+          "why": {
+            "en": "A titled person is addressed by the title: Datuk Lee.",
+            "ja": "称号を持つ人は称号で呼びます：Datuk Lee。",
+            "ja_en": "A person with a title is called by the title: Datuk Lee."
+          }
+        },
+        {
+          "text": "Encik",
+          "meaning": {
+            "en": "Encik = Mr; polite, but it ignores the Datuk title, which can offend.",
+            "ja": "Encik＝〜さん。丁寧だが Datuk の称号を無視し、失礼になりうる。",
+            "ja_en": "Encik = Mr. Polite, but ignores the Datuk title and can be rude."
+          },
+          "why": {
+            "en": "Encik drops the title. For a Datuk this is a slip.",
+            "ja": "Encik では称号が抜けてしまいます。Datuk の方に対しては失礼です。",
+            "ja_en": "With Encik the title drops out. To a Datuk, it is impolite."
+          }
+        },
+        {
+          "text": "Kamu",
+          "meaning": {
+            "en": "kamu = you (to juniors); far too casual for a guest of honour.",
+            "ja": "kamu＝君（年下に）。主賓にはあまりにもくだけすぎ。",
+            "ja_en": "kamu = you (to juniors). Far too casual for a guest of honour."
+          },
+          "why": {
+            "en": "Kamu is for juniors or children.",
+            "ja": "kamu は年下や子どもに使います。",
+            "ja_en": "kamu is used with juniors or children."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Use honours and titles before the name: Datuk, Tan Sri, Dr, Ir, Prof. In letters, write the full form, e.g. Yang Berbahagia Datuk.",
+        "ja": "名前の前に称号や肩書きを付けます：Datuk, Tan Sri, Dr, Ir, Prof。手紙では Yang Berbahagia Datuk のように正式な形で書きます。",
+        "ja_en": "Put honours and titles before the name: Datuk, Tan Sri, Dr, Ir, Prof. In letters write the formal form, like Yang Berbahagia Datuk."
+      }
+    },
+    {
+      "id": "ms-pol-24",
+      "type": "choose",
+      "band": 4,
+      "topic": "conditions",
+      "context": "Letter to a partner at Hoshizora Trading about a project",
+      "prompt": "___ projek ini ditangguhkan, kami akan memaklumkan pihak tuan dengan segera.",
+      "options": [
+        {
+          "text": "Andai kata",
+          "meaning": {
+            "en": "andai kata = supposing, if ever; for a possible event you do not expect.",
+            "ja": "andai kata＝仮に〜としたら。予想はしていないが、ありうる事に使う。",
+            "ja_en": "andai kata = supposing ~. Used for things that could happen though not expected."
+          },
+          "why": {
+            "en": "Andai kata introduces a supposed event: if it should ever happen.",
+            "ja": "andai kata は「仮に〜したら」という仮定を表します。",
+            "ja_en": "andai kata expresses a supposition, 'if by chance ~'."
+          }
+        },
+        {
+          "text": "Oleh itu",
+          "meaning": {
+            "en": "oleh itu = therefore; it starts a result, not a condition.",
+            "ja": "oleh itu＝したがって。結果を表し、条件にならない。",
+            "ja_en": "oleh itu = therefore. Expresses a result; doesn't become a condition."
+          },
+          "why": {
+            "en": "Oleh itu gives the result of an earlier sentence.",
+            "ja": "oleh itu は前の文の結果を表します。",
+            "ja_en": "oleh itu expresses the result of the previous sentence."
+          }
+        },
+        {
+          "text": "Tambahan pula",
+          "meaning": {
+            "en": "tambahan pula = furthermore; it adds a point and cannot make an if-clause.",
+            "ja": "tambahan pula＝さらに。付け加える言葉で、条件節を作れない。",
+            "ja_en": "tambahan pula = furthermore. A word that adds; can't make a conditional clause."
+          },
+          "why": {
+            "en": "Tambahan pula adds information; it is not a condition.",
+            "ja": "tambahan pula は情報を付け加える言葉で、条件ではありません。",
+            "ja_en": "tambahan pula is a word adding information and is not a condition."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Andai kata (supposing) stresses that the event is only a possibility; sekiranya and jika are the neutral formal 'if'.",
+        "ja": "andai kata（仮に）は、それが可能性にすぎないことを強調します。sekiranya と jika は中立的で改まった「もし」です。",
+        "ja_en": "andai kata (supposing) stresses that it is only a possibility. sekiranya and jika are the neutral formal 'if'."
+      }
+    },
+    {
+      "id": "ms-pol-25",
+      "type": "choose",
+      "band": 4,
+      "topic": "conditions",
+      "context": "Email to a customer of Seri Mas Logistics about an order",
+      "prompt": "Kami akan menghantar barangan tersebut esok, ___ bayaran diterima hari ini.",
+      "options": [
+        {
+          "text": "asalkan",
+          "meaning": {
+            "en": "asalkan = provided that, as long as; it puts a condition on the offer.",
+            "ja": "asalkan＝〜さえすれば・〜という条件で。申し出に条件を付ける。",
+            "ja_en": "asalkan = as long as ~ / on condition that ~. Attaches a condition to the offer."
+          },
+          "why": {
+            "en": "Asalkan states the condition: the delivery happens only if payment arrives.",
+            "ja": "asalkan は条件を示します：支払いがあれば配送します。",
+            "ja_en": "asalkan shows the condition: if payment comes, we deliver."
+          }
+        },
+        {
+          "text": "walaupun",
+          "meaning": {
+            "en": "walaupun = although; it gives a contrast, not a condition.",
+            "ja": "walaupun＝〜にもかかわらず。対比を表し、条件ではない。",
+            "ja_en": "walaupun = despite ~. Expresses contrast, not a condition."
+          },
+          "why": {
+            "en": "Walaupun means although, which makes no sense here.",
+            "ja": "walaupun は「〜けれども」で、ここでは意味が通りません。",
+            "ja_en": "walaupun is 'although' and doesn't make sense here."
+          }
+        },
+        {
+          "text": "supaya",
+          "meaning": {
+            "en": "supaya = so that; it gives a purpose, not a condition.",
+            "ja": "supaya＝〜するように。目的を表し、条件ではない。",
+            "ja_en": "supaya = so that ~. Expresses purpose, not a condition."
+          },
+          "why": {
+            "en": "Supaya gives a purpose, not a condition.",
+            "ja": "supaya は目的を表し、条件ではありません。",
+            "ja_en": "supaya expresses purpose and is not a condition."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Asalkan or dengan syarat (on condition that) attach a condition to an offer.",
+        "ja": "asalkan や dengan syarat（〜という条件で）は、申し出に条件を付けます。",
+        "ja_en": "asalkan and dengan syarat (on condition that ~) attach a condition to an offer."
+      }
+    },
+    {
+      "id": "ms-pol-26",
+      "type": "choose",
+      "band": 4,
+      "topic": "formal",
+      "context": "Notice of a board meeting at Midori Engineering",
+      "prompt": "Mesyuarat tersebut akan ___ oleh Pengarah Urusan, Encik Tan.",
+      "options": [
+        {
+          "text": "dipengerusikan",
+          "meaning": {
+            "en": "dipengerusikan = (will be) chaired; di- passive because the meeting is the subject.",
+            "ja": "dipengerusikan＝議長が務められる（受け身）。会議が主語なので di- の受け身。",
+            "ja_en": "dipengerusikan = be chaired (passive). The meeting is the subject, so di- passive."
+          },
+          "why": {
+            "en": "The meeting is the subject and Encik Tan, after oleh, is the doer, so use di-...-kan.",
+            "ja": "会議が主語で、する人は oleh の後の Encik Tan なので、di-...-kan を使います。",
+            "ja_en": "The meeting is the subject and the doer is Encik Tan after oleh, so use di-...-kan."
+          }
+        },
+        {
+          "text": "mempengerusikan",
+          "meaning": {
+            "en": "mempengerusikan = to chair (active); the meeting cannot chair anything.",
+            "ja": "mempengerusikan＝議長を務める（能動）。会議が議長を務めることはできない。",
+            "ja_en": "mempengerusikan = to chair (active). A meeting can't chair anything."
+          },
+          "why": {
+            "en": "The active form would make the meeting the chair.",
+            "ja": "能動形だと、会議が議長を務めることになります。",
+            "ja_en": "With the active form, the meeting would be chairing."
+          }
+        },
+        {
+          "text": "pengerusi",
+          "meaning": {
+            "en": "pengerusi = chairperson (noun); a verb is needed after akan.",
+            "ja": "pengerusi＝議長（名詞）。akan の後には動詞が必要。",
+            "ja_en": "pengerusi = chairperson (noun). A verb is needed after akan."
+          },
+          "why": {
+            "en": "Pengerusi is a noun. After akan you need a verb.",
+            "ja": "pengerusi は名詞です。akan の後には動詞が来ます。",
+            "ja_en": "pengerusi is a noun. After akan comes a verb."
+          }
+        }
+      ],
+      "rule": {
+        "en": "In formal notices the event is the subject: Mesyuarat akan dipengerusikan oleh... (di- + oleh + doer).",
+        "ja": "正式なお知らせでは行事が主語になります：Mesyuarat akan dipengerusikan oleh...（di-＋oleh＋する人）。",
+        "ja_en": "In formal notices the event becomes the subject: Mesyuarat akan dipengerusikan oleh... (di- + oleh + doer)."
+      }
+    },
+    {
+      "id": "ms-pol-27",
+      "type": "fix",
+      "band": 4,
+      "topic": "formal",
+      "context": "Apology email to customers after a system outage at Mutiara Digital",
+      "sentence": "Kami memohon maaf atas segala [ketidaknyamanan] yang timbul.",
+      "options": [
+        {
+          "text": "kesulitan",
+          "meaning": {
+            "en": "kesulitan = inconvenience, difficulty; the Malaysian word in apologies.",
+            "ja": "kesulitan＝ご不便・ご迷惑。マレーシアの謝罪文で使う言葉。",
+            "ja_en": "kesulitan = inconvenience/trouble. The word used in Malaysian apologies."
+          },
+          "why": {
+            "en": "Malaysian apologies say atas segala kesulitan.",
+            "ja": "マレーシアの謝罪では atas segala kesulitan と言います。",
+            "ja_en": "In Malaysian apologies you say atas segala kesulitan."
+          }
+        },
+        {
+          "text": "kenyamanan",
+          "meaning": {
+            "en": "kenyamanan = comfort (Indonesian usage); the opposite meaning, and not Malaysian standard.",
+            "ja": "kenyamanan＝快適さ（インドネシア語の用法）。意味が逆で、マレーシアの標準語でもない。",
+            "ja_en": "kenyamanan = comfort (Indonesian usage). Opposite meaning, and not Malaysian standard either."
+          },
+          "why": {
+            "en": "Kenyamanan means comfort, the opposite of what you mean.",
+            "ja": "kenyamanan は「快適さ」で、言いたいことの逆です。",
+            "ja_en": "kenyamanan is 'comfort', the opposite of what you want to say."
+          }
+        },
+        {
+          "text": "kesukaan",
+          "meaning": {
+            "en": "kesukaan = liking, favourite; the wrong meaning for an apology.",
+            "ja": "kesukaan＝好み・好きなもの。謝罪には意味が合わない。",
+            "ja_en": "kesukaan = liking, favourite thing. Meaning doesn't fit an apology."
+          },
+          "why": {
+            "en": "Kesukaan means a favourite thing.",
+            "ja": "kesukaan は「好きなもの」の意味です。",
+            "ja_en": "kesukaan means 'favourite thing'."
+          }
+        }
+      ],
+      "corrected": "Kami memohon maaf atas segala kesulitan yang timbul.",
+      "rule": {
+        "en": "Ketidaknyamanan is Indonesian. In Malaysia say kesulitan. Learners who studied Indonesian first often carry such words over.",
+        "ja": "ketidaknyamanan はインドネシア語です。マレーシアでは kesulitan と言います。先にインドネシア語を学んだ人は、こうした語を持ち込みがちです。",
+        "ja_en": "ketidaknyamanan is Indonesian. In Malaysia say kesulitan. People who learnt Indonesian first tend to bring in such words."
+      }
+    },
+    {
+      "id": "ms-pol-28",
+      "type": "fix",
+      "band": 4,
+      "topic": "address",
+      "context": "Formal invitation card for a factory opening",
+      "sentence": "[Kamu] dijemput hadir ke Majlis Perasmian Kilang Baharu Midori Engineering.",
+      "options": [
+        {
+          "text": "Tuan/Puan",
+          "meaning": {
+            "en": "Tuan/Puan = Sir/Madam; the formal 'you' in invitations and letters.",
+            "ja": "Tuan/Puan＝貴殿（男性／女性）。招待状や手紙で使う改まった「あなた」。",
+            "ja_en": "Tuan/Puan = you, sir/madam. The formal 'you' used in invitations and letters."
+          },
+          "why": {
+            "en": "Formal invitations address the guest as Tuan/Puan.",
+            "ja": "正式な招待状では、招待客を Tuan/Puan と呼びます。",
+            "ja_en": "In formal invitations, the guest is called Tuan/Puan."
+          }
+        },
+        {
+          "text": "Awak",
+          "meaning": {
+            "en": "awak = you (everyday speech); too casual for a printed invitation.",
+            "ja": "awak＝あなた（日常会話）。印刷された招待状にはくだけすぎ。",
+            "ja_en": "awak = you (everyday conversation). Too casual for a printed invitation."
+          },
+          "why": {
+            "en": "Awak is everyday speech, not formal writing.",
+            "ja": "awak は日常会話の言葉で、改まった文章には使いません。",
+            "ja_en": "awak is an everyday conversation word and isn't used in formal writing."
+          }
+        },
+        {
+          "text": "Engkau",
+          "meaning": {
+            "en": "engkau = you (very familiar); rude in an invitation.",
+            "ja": "engkau＝おまえ（ごく親しい間柄）。招待状では失礼。",
+            "ja_en": "engkau = you (very close relationships). Rude in an invitation."
+          },
+          "why": {
+            "en": "Engkau is for close friends only.",
+            "ja": "engkau はごく親しい友人だけに使います。",
+            "ja_en": "engkau is used only with very close friends."
+          }
+        }
+      ],
+      "corrected": "Tuan/Puan dijemput hadir ke Majlis Perasmian Kilang Baharu Midori Engineering.",
+      "rule": {
+        "en": "Formal invitations and letters use Tuan/Puan (or the guest's title) for 'you'; kamu, awak and engkau never appear.",
+        "ja": "正式な招待状や手紙では、「あなた」に Tuan/Puan（または相手の称号）を使い、kamu・awak・engkau は使いません。",
+        "ja_en": "In formal invitations and letters, use Tuan/Puan (or the person's title) for 'you'; kamu, awak, engkau are not used."
+      }
+    },
+    {
+      "id": "ms-pol-29",
+      "type": "build",
+      "band": 4,
+      "topic": "formal",
+      "context": "Closing a formal letter to a supplier",
+      "target": "Segala kerjasama daripada pihak tuan amatlah dihargai.",
+      "distractors": [
+        "menghargai"
+      ],
+      "direction": "back",
+      "rule": {
+        "en": "Segala kerjasama... amatlah dihargai (all your cooperation is much appreciated): the di- passive, with no doer named.",
+        "ja": "Segala kerjasama... amatlah dihargai（ご協力に深く感謝いたします）：する人を言わない di- の受け身です。",
+        "ja_en": "Segala kerjasama... amatlah dihargai (we deeply thank you for your cooperation): a di- passive that doesn't state the doer."
+      }
+    },
+    {
+      "id": "ms-pol-30",
+      "type": "build",
+      "band": 4,
+      "topic": "conditions",
+      "context": "Last line of a formal email to a client",
+      "target": "Sekiranya terdapat sebarang pertanyaan, sila hubungi saya.",
+      "distractors": [
+        "mendapat"
+      ],
+      "direction": "back",
+      "rule": {
+        "en": "Sekiranya terdapat sebarang pertanyaan (should there be any questions) is the standard formal closing.",
+        "ja": "Sekiranya terdapat sebarang pertanyaan（ご不明な点がございましたら）は、正式なメールの標準的な結びです。",
+        "ja_en": "Sekiranya terdapat sebarang pertanyaan (if there are any unclear points) is the standard closing of a formal email."
+      }
+    }
+  ]
+}

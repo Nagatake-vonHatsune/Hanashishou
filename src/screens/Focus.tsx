@@ -1,5 +1,5 @@
 // Focus (集中練習): targeted packs outside the scene mode, for class (laptop or TV) and for home (phone).
-// Grammar rounds, finish the email, free talk. English only; everything stays on the device.
+// Grammar rounds, finish the email, free talk, lessons. Each learnt language has its own packs; everything stays on the device.
 
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
@@ -34,22 +34,20 @@ export function Focus({ pack, unit, mode, topic }: { pack?: string; unit?: strin
   const [error, setError] = useState(false);
   // #/focus/lesson/<id> is a lesson ("lesson" is never a pack id).
   const isLesson = pack === 'lesson';
+  // Each learnt language has its own Focus (content/focus for English, content/focus/targets/<lang> for the others).
+  const target = currentTarget();
   useEffect(() => {
+    setIndex(null);
+    setData(null);
+    setLesson(null);
     void loadFocusIndex().then(setIndex).catch(() => setError(true));
     if (isLesson && unit) void loadFocusLesson(unit).then(setLesson).catch(() => setError(true));
     else if (pack && !isLesson) void loadFocusPack(pack).then(setData).catch(() => setError(true));
-  }, [pack, unit]);
-  const { cls, view } = useFocusView();
+  }, [pack, unit, target]);
+  const { view } = useFocusView();
   // Class view: presenter-clicker keys (H hides the support text here; the screens add the rest) and a screen that stays awake.
   useFocusKeyListener(view === 'class', toggleSupport);
   useWakeLock(view === 'class');
-  if (currentTarget() !== 'en')
-    return (
-      <div class={cls}>
-        <FocusHeader title={`${ICON_FOCUS} ${t('focus.title')}`} back={href.home()} />
-        <p class="card muted">{t('focus.englishOnly')}</p>
-      </div>
-    );
   if (error) return <div class="screen center"><p>{t('error.load')}</p></div>;
   if (isLesson) {
     const lm = index?.lessons?.find((l) => l.id === unit);
@@ -83,6 +81,7 @@ function FocusHome({ index }: { index: FocusIndex }) {
       <p class="muted">{t('focus.intro')}</p>
       <ViewToggle />
       <p class="muted small">{t(profile.settings.focusView === 'class' ? 'focus.view.class.hint' : 'focus.view.personal.hint')}</p>
+      {!index.packs.length && !index.lessons?.length && <p class="card muted" data-testid="focus-none">{t('focus.none')}</p>}
       {!!index.lessons?.length && (
         <section class="focus-lessons" data-testid="focus-lessons">
           <h2 class="card-kicker">📚 {t('lesson.title')}</h2>

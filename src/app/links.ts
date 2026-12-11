@@ -1,6 +1,7 @@
 // Deep-link parameters from Kata-Kata (concept ladder plan, section E). Pure parsing and the return-chip allowlist.
 // Grammar (all in the hash query, after "?" or "&"):
 //   target=en|ms        #/focus/lesson/<id> and #/play/<pack>/<episode> only. Never applied without a confirm card.
+//                       A lesson belongs to one learnt language's Focus, so the link names that language.
 //   topic=<topic id>    #/focus/<pack>?mode=2|3|4|mix. Narrows the round to one topic; an unknown topic is ignored with a note.
 //   from=katakata&concept=<id>&back=<hash route>   any route. The return chip; back must pass `safeBack`.
 // Parameters never write to the profile; the only write is the learner's confirmed target switch.

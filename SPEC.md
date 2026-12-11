@@ -180,7 +180,7 @@ A flashcard-and-quiz trainer in the style of Anki, using spaced repetition: word
 
 ## 8.2 Focus packs (集中練習; Sam's brief of 15 November 2026, phase 1 built 28 November 2026)
 
-Focused activity packs outside the scene mode, for targeted practice in class (often on a laptop or a TV) and at home on a phone. English learners only. Aim: move an intermediate (B1) working adult towards upper intermediate (B2) and business English, with C1 as a stretch. Proficient (C2) comes later.
+Focused activity packs outside the scene mode, for targeted practice in class (often on a laptop or a TV) and at home on a phone. Each learnt language has its own Focus: the English packs and lessons below, and (since 11 December 2026, Sam: "All four, and include English if possible") Malay and Japanese packs in the same formats, where the sentences practised are Malay or Japanese and the explanations are English plus the other support language (drafts for native review). Focus shows the packs of the language set in "I'm learning". Aim (English): move an intermediate (B1) working adult towards upper intermediate (B2) and business English, with C1 as a stretch. Proficient (C2) comes later.
 
 - **Where:** a Focus section on Home and its own route (`#/focus`). Labels: en "Focus", ja "集中練習", ms "Fokus".
 - **Bands:** each pack shows the bands it covers, using the internal bands (2 Developing ≈ B1, 3 Confident ≈ B2, 4 Advanced ≈ C1); CEFR labels are guides only (6.1). A pack is played by band or Mixed; Mixed favours the learner's band and the band above, as the vocabulary deck does (8.1).
