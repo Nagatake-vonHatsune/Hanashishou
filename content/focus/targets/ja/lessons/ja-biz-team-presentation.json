@@ -1,0 +1,1603 @@
+{
+ "id": "ja-biz-team-presentation",
+ "group": "business",
+ "icon": "🎤",
+ "order": 12,
+ "title": {
+  "en": "Team presentation: parts, timing, rehearsal",
+  "ja": "チームのプレゼン：担当・時間・リハーサル",
+  "ms": "Pembentangan pasukan: bahagian, masa, latihan"
+ },
+ "summary": {
+  "en": "Plan a team presentation in Japanese: divide the parts, agree the timing, arrange a rehearsal with a fall-back, and cope when a teammate drops out. Set at a Japanese company's office in Kuala Lumpur.",
+  "ja": "日本語でチームのプレゼンを計画します。担当を分け、時間を決め、代案つきでリハーサルを手配し、メンバーが抜けたときにも対応します。舞台はクアラルンプールにある日系企業のオフィスです。",
+  "ms": "Rancang pembentangan pasukan dalam bahasa Jepun: bahagikan bahagian, tetapkan masa, atur latihan dengan pelan alternatif, dan tangani apabila seorang ahli tidak dapat hadir. Latarnya pejabat syarikat Jepun di Kuala Lumpur."
+ },
+ "goal": {
+  "en": "Plan a team presentation in Japanese: divide the parts, agree the timing and a rehearsal, and make a new plan with 〜たら and そうでなければ when a teammate drops out.",
+  "ms": "Merancang pembentangan pasukan dalam bahasa Jepun: bahagikan bahagian, tetapkan masa dan latihan, dan buat pelan baharu dengan 〜たら dan そうでなければ apabila seorang ahli tidak dapat hadir."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Talk about presentations you give with a team. Then two quick pairs and one message with a slip.",
+    "ms": "Bercakap tentang pembentangan yang anda buat bersama pasukan. Kemudian dua pasangan pantas dan satu mesej yang ada kesilapan."
+   },
+   "teacher": {
+    "en": "Ask two or three learners who prepares the slides in their team. Note one real rehearsal problem to come back to in the freer part.",
+    "ms": "Tanya dua atau tiga pelajar siapa yang menyediakan slaid dalam pasukan mereka. Catat satu masalah latihan sebenar untuk digunakan dalam bahagian bebas."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "jbt-w1",
+     "band": 2,
+     "task": {
+      "en": "Presentations with your team. Answer the three questions with examples.",
+      "ms": "Pembentangan bersama pasukan anda. Jawab tiga soalan dengan contoh."
+     },
+     "questions": [
+      "最近、チームでプレゼンをしたのはいつですか。",
+      "だれがどの部分を担当しましたか。",
+      "いっしょに準備するとき、何が一番大変ですか。"
+     ],
+     "phrases": [
+      "先月、〜にプレゼンをしました。",
+      "私は〜を担当しました。",
+      "全体を〜つに分けました。",
+      "一番大変なのは〜ことです。"
+     ],
+     "models": {
+      "2": "先月、チームで大阪の本社にプレゼンをしました。私はスライドを作りました。ラヴィさんは数字を担当しました。一番大変だったのは、練習の時間を見つけることでした。",
+      "3": "先月、チームで大阪本社に向けてプレゼンをしました。私がスライドを担当して、ラヴィさんが数字を担当しました。一番大変なのは、みんなの仕事が終わる時間が違うので、練習の時間を見つけることです。",
+      "4": "先月、私たちのチームは大阪本社に四半期の結果を発表しました。私がスライドを、ラヴィさんが数字を担当し、全体を三つの短いパートに分けました。いつも一番大変なのは、全員の都合が合うリハーサルの時間を見つけることです。人によって仕事が終わる時間が違うからです。"
+     }
+    },
+    {
+     "id": "jbt-l01",
+     "kind": "pair",
+     "band": 2,
+     "context": "Suggesting a place for the rehearsal",
+     "options": [
+      {
+       "text": "木曜日、会議室Bで練習しませんか。",
+       "meaning": {
+        "en": "会議室Bで = in meeting room B; で marks the place where an action happens.",
+        "ms": "会議室Bで = di bilik mesyuarat B; で menandakan tempat sesuatu perbuatan berlaku."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "木曜日、会議室Bに練習しませんか。",
+       "meaning": {
+        "en": "会議室Bに ≠ the place of an action; に marks where something is or goes.",
+        "ms": "会議室Bに ≠ tempat perbuatan; に menandakan tempat sesuatu berada atau dituju."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "練習する is an action, so its place takes で: 会議室Bで練習します. に is for where something is or goes.",
+        "ms": "練習する ialah perbuatan, jadi tempatnya menggunakan で: 会議室Bで練習します. に untuk tempat sesuatu berada atau dituju."
+       },
+       "fix": "木曜日、会議室Bで練習しませんか。"
+      }
+     ]
+    },
+    {
+     "id": "jbt-l02",
+     "kind": "pair",
+     "band": 2,
+     "context": "Asking Tanaka, a senior colleague, for the latest slides",
+     "options": [
+      {
+       "text": "田中さん、最新版のスライドを送っていただけますか。",
+       "meaning": {
+        "en": "送っていただけますか = could you kindly send; a polite request that suits a senior colleague.",
+        "ms": "送っていただけますか = boleh tolong hantar; permintaan sopan yang sesuai untuk rakan sekerja yang lebih senior."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "田中さん、最新版のスライド、送って。",
+       "meaning": {
+        "en": "送って = send it (a casual order); fine with friends, too blunt for a senior colleague.",
+        "ms": "送って = hantar (arahan santai); sesuai dengan kawan, terlalu kasar untuk rakan sekerja senior."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Good casual Japanese, but a bare て-form order sounds rude to a senior. Ask instead: 送っていただけますか.",
+        "ms": "Bahasa Jepun santai yang betul, tetapi arahan bentuk て sahaja kedengaran biadab kepada senior. Minta: 送っていただけますか."
+       },
+       "fix": "田中さん、最新版のスライドを送っていただけますか。"
+      }
+     ]
+    },
+    {
+     "id": "jbt-l03",
+     "kind": "slip",
+     "band": 2,
+     "context": "Aisyah sends Tanaka a message about Thursday",
+     "options": [
+      {
+       "text": "木曜日は6時まで仕事があります。",
+       "meaning": {
+        "en": "6時まで = until six; まで marks how long something goes on.",
+        "ms": "6時まで = sehingga pukul enam; まで menandakan berapa lama sesuatu berterusan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "7時から始めませんか。",
+       "meaning": {
+        "en": "始めませんか = shall we start; a soft suggestion that leaves the choice to others.",
+        "ms": "始めませんか = bagaimana kalau kita mula; cadangan lembut yang membiarkan orang lain memilih."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "オンラインで参加するもいいですか。",
+       "meaning": {
+        "en": "参加してもいいですか = may I join; もいい needs the て-form before it.",
+        "ms": "参加してもいいですか = bolehkah saya sertai; もいい memerlukan bentuk て sebelumnya."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "To ask permission, use the て-form: 参加してもいいですか. The dictionary form 参加する cannot go before もいい.",
+        "ms": "Untuk meminta kebenaran, gunakan bentuk て: 参加してもいいですか. Bentuk kamus 参加する tidak boleh diletakkan sebelum もいい."
+       },
+       "fix": "オンラインで参加してもいいですか。"
+      },
+      {
+       "text": "今晩、私のパートを送ります。",
+       "meaning": {
+        "en": "送ります = I will send; the ます form also covers the future.",
+        "ms": "送ります = saya akan hantar; bentuk ます juga merangkumi masa depan."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Malay boleh goes before a verb that never changes (boleh saya sertai). Japanese changes the verb itself: 参加して + もいいですか.",
+      "ms": "Boleh dalam bahasa Melayu diletakkan sebelum kata kerja yang tidak berubah (boleh saya sertai). Bahasa Jepun mengubah kata kerja itu sendiri: 参加して + もいいですか."
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Listen to Aisyah plan a rehearsal with Tanaka and Yuki. Notice the highlighted phrases, then check what you noticed.",
+    "ms": "Dengar Aisyah merancang latihan bersama Tanaka dan Yuki. Perhatikan frasa yang ditonjolkan, kemudian semak apa yang anda perasan."
+   },
+   "teacher": {
+    "en": "Play the conversation (P). Ask: what is Aisyah's fall-back if the room is closed? What happens to Yuki's part?",
+    "ms": "Mainkan perbualan (P). Tanya: apakah pelan alternatif Aisyah jika bilik ditutup? Apa jadi pada bahagian Yuki?"
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "jbt-m1",
+     "title": {
+      "en": "Planning a rehearsal at Aozora Electronics",
+      "ja": "アオゾラ電子でリハーサルの計画",
+      "ms": "Merancang latihan di Aozora Electronics"
+     },
+     "lines": [
+      {
+       "speaker": "アイシャ",
+       "text": "木曜日に、プレゼンの練習を**しませんか**。"
+      },
+      {
+       "speaker": "田中",
+       "text": "木曜日は6時まで仕事なんです。7時から**でもいいですか**。"
+      },
+      {
+       "speaker": "アイシャ",
+       "text": "会議室は7時に**閉まります**。オンラインで**どうでしょうか**。"
+      },
+      {
+       "speaker": "田中",
+       "text": "いいですよ。だれかが前もってスライドを**送ってくれたら**。"
+      },
+      {
+       "speaker": "アイシャ",
+       "text": "お昼に確認します。**もし**見つから**なかったら**、どうしましょうか。"
+      },
+      {
+       "speaker": "田中",
+       "text": "先月の数字を使って、日付をはっきり書いてください。"
+      },
+      {
+       "speaker": "アイシャ",
+       "text": "一人何分ぐらい話しましょうか。"
+      },
+      {
+       "speaker": "田中",
+       "text": "**一人2分ずつ**、そのあと質問に1分です。"
+      },
+      {
+       "speaker": "ゆき",
+       "text": "すみません、木曜日は参加できません。私のパートを**録画したら**、だれかに流してもらえますか。"
+      },
+      {
+       "speaker": "アイシャ",
+       "text": "はい、水曜日**までに**送ってくれれば。**そうでなければ**、私がゆきさんのスライドを読みます。"
+      }
+     ],
+     "points": [
+      {
+       "en": "Suggest, then offer a fall-back: 〜しませんか, then オンラインでどうでしょうか.",
+       "ms": "Cadangkan, kemudian tawarkan pelan alternatif: 〜しませんか, kemudian オンラインでどうでしょうか."
+      },
+      {
+       "en": "〜たら means 'if': the た-form plus ら, even for the future: 録画したら, 見つからなかったら.",
+       "ms": "〜たら bermaksud 'jika': bentuk た ditambah ら, walaupun untuk masa depan: 録画したら, 見つからなかったら."
+      },
+      {
+       "en": "そうでなければ means 'otherwise' (if not). It starts the next sentence.",
+       "ms": "そうでなければ bermaksud 'jika tidak'. Ia memulakan ayat seterusnya."
+      },
+      {
+       "en": "A deadline takes までに (by); まで alone means until: 水曜日までに送る, 6時まで仕事.",
+       "ms": "Tarikh akhir menggunakan までに (selewat-lewatnya); まで sahaja bermaksud sehingga: 水曜日までに送る, 6時まで仕事."
+      },
+      {
+       "en": "Share time with a counter and ずつ: 一人2分ずつ, two minutes each.",
+       "ms": "Bahagikan masa dengan penjodoh bilangan dan ずつ: 一人2分ずつ, dua minit setiap orang."
+      },
+      {
+       "en": "The room closes by itself: 会議室が閉まる. 閉める is when someone closes it.",
+       "ms": "Bilik itu tutup dengan sendirinya: 会議室が閉まる. 閉める digunakan apabila seseorang menutupnya."
+      }
+     ]
+    },
+    {
+     "id": "jbt-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "The room closes early and you need another plan",
+     "prompt": "会議室が早く閉まります。別の案を出す言い方として、使えるものはどれですか。",
+     "options": [
+      {
+       "text": "会議室は7時に閉まります。オンラインでどうですか。",
+       "meaning": {
+        "en": "オンラインでどうですか = how about online; a simple, friendly suggestion.",
+        "ms": "オンラインでどうですか = bagaimana kalau dalam talian; cadangan yang mudah dan mesra."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "会議室が使えなかったら、代わりにオンラインでやりませんか。",
+       "meaning": {
+        "en": "代わりに = instead; it names the other plan after the たら condition.",
+        "ms": "代わりに = sebagai ganti; ia menamakan rancangan lain selepas syarat たら."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "今のうちに会議室を予約しておきませんか。そうしないと、練習する場所がなくなるかもしれません。",
+       "meaning": {
+        "en": "そうしないと = if we don't; it names the risk of not acting now.",
+        "ms": "そうしないと = jika kita tidak berbuat begitu; ia menamakan risiko jika tidak bertindak sekarang."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "会議室が7時に閉めますから、オンラインでどうですか。",
+       "meaning": {
+        "en": "閉まります = closes (by itself); 閉めます needs someone who closes it.",
+        "ms": "閉まります = tutup (dengan sendirinya); 閉めます memerlukan orang yang menutupnya."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "The room closes by itself, so use the intransitive verb: 会議室が閉まります. 閉めます means someone closes it.",
+        "ms": "Bilik itu tutup dengan sendirinya, jadi gunakan kata kerja tak transitif: 会議室が閉まります. 閉めます bermaksud seseorang menutupnya."
+       },
+       "fix": "会議室が7時に閉まりますから、オンラインでどうですか。"
+      }
+     ]
+    },
+    {
+     "id": "jbt-l05",
+     "kind": "pair",
+     "band": 2,
+     "context": "Agreeing, with a condition",
+     "options": [
+      {
+       "text": "いいですよ。だれかが前もってスライドを送ってくれたら。",
+       "meaning": {
+        "en": "送ってくれたら = if someone sends them (for us); たら joins the past form.",
+        "ms": "送ってくれたら = jika seseorang menghantarnya (untuk kita); たら disambung pada bentuk lampau."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "いいですよ。だれかが前もってスライドを送ってくれるたら。",
+       "meaning": {
+        "en": "くれたら = the た-form plus ら; くれるたら wrongly adds ら to the dictionary form.",
+        "ms": "くれたら = bentuk た ditambah ら; くれるたら salah kerana ら ditambah pada bentuk kamus."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "たら joins the た-form: 送ってくれた + ら = 送ってくれたら. The dictionary form くれる cannot take ら.",
+        "ms": "たら disambung pada bentuk た: 送ってくれた + ら = 送ってくれたら. Bentuk kamus くれる tidak boleh menerima ら."
+       },
+       "fix": "いいですよ。だれかが前もってスライドを送ってくれたら。"
+      }
+     ]
+    },
+    {
+     "id": "jbt-l06",
+     "kind": "spot",
+     "band": 2,
+     "context": "Telling the group when the files will arrive",
+     "options": [
+      {
+       "text": "5時までリンクとスライドを送ります。",
+       "meaning": {
+        "en": "5時までに = no later than five; まで alone means going on until five.",
+        "ms": "5時までに = selewat-lewatnya pukul lima; まで sahaja bermaksud berterusan sehingga pukul lima."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "For a deadline use までに (by). まで alone means the sending goes on until five.",
+        "ms": "Untuk tarikh akhir, gunakan までに (selewat-lewatnya). まで sahaja bermaksud penghantaran berterusan sehingga pukul lima."
+       },
+       "fix": "5時までにリンクとスライドを送ります。"
+      },
+      {
+       "text": "5時までにリンクとスライドを送ります。",
+       "meaning": {
+        "en": "までに = by; the usual way to give a deadline.",
+        "ms": "までに = selewat-lewatnya; cara biasa untuk memberi tarikh akhir."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "遅くとも5時までには、リンクとスライドをお送りします。",
+       "meaning": {
+        "en": "遅くとも = at the latest; a firm but polite deadline, with humble お送りします.",
+        "ms": "遅くとも = paling lewat; tarikh akhir yang tegas tetapi sopan, dengan お送りします yang merendah diri."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jbt-l07",
+     "kind": "slip",
+     "band": 3,
+     "context": "Aisyah closes the planning call",
+     "options": [
+      {
+       "text": "じゃ、木曜日の7時にオンラインですね。",
+       "meaning": {
+        "en": "〜ですね = so it's ...; checking the plan back with the group.",
+        "ms": "〜ですね = jadi ...; menyemak semula rancangan dengan kumpulan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "時間が決まり次第、会議の招待を送ります。",
+       "meaning": {
+        "en": "決まり次第 = as soon as it is decided; the ます-stem plus 次第.",
+        "ms": "決まり次第 = sebaik sahaja diputuskan; pangkal ます ditambah 次第."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "発表は本社大阪の部長たちも聞きます。",
+       "meaning": {
+        "en": "大阪本社 = the Osaka head office; the place name comes before 本社.",
+        "ms": "大阪本社 = ibu pejabat Osaka; nama tempat diletakkan sebelum 本社."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "In Japanese the describing word comes first: 大阪本社 or 大阪の本社, not 本社大阪.",
+        "ms": "Dalam bahasa Jepun, perkataan yang menerangkan diletakkan dahulu: 大阪本社 atau 大阪の本社, bukan 本社大阪."
+       },
+       "fix": "発表は大阪本社の部長たちも聞きます。"
+      },
+      {
+       "text": "ゆきさん、私のパートの時間を計ってもらえますか。",
+       "meaning": {
+        "en": "時間を計る = time it (measure how long); もらえますか asks a favour.",
+        "ms": "時間を計る = mengukur masa; もらえますか meminta pertolongan."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Malay puts the describing word after the noun: ibu pejabat Osaka. Japanese puts it first: 大阪本社.",
+      "ms": "Bahasa Melayu meletakkan perkataan yang menerangkan selepas kata nama: ibu pejabat Osaka. Bahasa Jepun meletakkannya dahulu: 大阪本社."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Eighteen short items: dividing the parts, timing, rehearsing and what to do when a teammate drops out. Read every explanation, even when you are right.",
+    "ms": "Lapan belas soalan ringkas: membahagi bahagian, masa, latihan dan apa yang perlu dibuat apabila ahli pasukan tidak dapat hadir. Baca setiap penerangan, walaupun anda betul."
+   },
+   "teacher": {
+    "en": "After each \"too blunt\" answer, ask the room for a softer version before you reveal the fix. Pause at the までに and たら items and ask for one real example from work.",
+    "ms": "Selepas setiap jawapan \"terlalu terus terang\", minta kelas cadangkan versi yang lebih lembut sebelum menunjukkan pembetulan. Pada soalan までに dan たら, minta satu contoh sebenar daripada tempat kerja."
+   },
+   "steps": [
+    {
+     "id": "jbt-l08",
+     "kind": "choice",
+     "band": 2,
+     "context": "Dividing the parts of the presentation",
+     "prompt": "発表の担当を決めています。担当をはっきり分けている文はどれですか。",
+     "options": [
+      {
+       "text": "導入は私が、数字はラヴィさんが担当します。",
+       "meaning": {
+        "en": "〜は私が = as for X, I (do it); は shows the part, が shows who.",
+        "ms": "〜は私が = bagi X, saya (yang buat); は menunjukkan bahagian, が menunjukkan siapa."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "ゆきさん、お客様のスライドをお願いできますか。",
+       "meaning": {
+        "en": "お願いできますか = could I ask you (to take it); a polite request to a colleague.",
+        "ms": "お願いできますか = bolehkah saya minta anda (ambil); permintaan sopan kepada rakan sekerja."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "ゆきさんはこのお客様の担当なので、お客様のパートをお任せしてもいいでしょうか。",
+       "meaning": {
+        "en": "お任せしてもいいでしょうか = may I leave it to you; gives a reason, then asks softly.",
+        "ms": "お任せしてもいいでしょうか = bolehkah saya serahkan kepada anda; memberi sebab, kemudian meminta dengan lembut."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "数字はラヴィさんを担当します。",
+       "meaning": {
+        "en": "ラヴィさんが = Ravi (does it); the person doing the job takes が, not を.",
+        "ms": "ラヴィさんが = Ravi (yang buat); orang yang melakukan tugas menggunakan が, bukan を."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "The person who takes the part is the subject: ラヴィさんが担当します. を marks the thing handled, not the person.",
+        "ms": "Orang yang mengambil bahagian itu ialah subjek: ラヴィさんが担当します. を menandakan perkara yang dikendalikan, bukan orangnya."
+       },
+       "fix": "数字はラヴィさんが担当します。"
+      }
+     ]
+    },
+    {
+     "id": "jbt-l09",
+     "kind": "pair",
+     "band": 2,
+     "context": "Giving Yuki, a colleague, her part",
+     "options": [
+      {
+       "text": "ゆきさん、お客様のスライドを作ってもらえますか。",
+       "meaning": {
+        "en": "作ってもらえますか = could you make; a friendly request between colleagues.",
+        "ms": "作ってもらえますか = boleh tolong buat; permintaan mesra antara rakan sekerja."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "ゆきさん、お客様のスライドを作りなさい。",
+       "meaning": {
+        "en": "作りなさい = make it (an order, like a teacher to a child); far too strong for a colleague.",
+        "ms": "作りなさい = buat (arahan, seperti guru kepada kanak-kanak); terlalu keras untuk rakan sekerja."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "なさい is how a parent or teacher gives orders. To a colleague, ask: 作ってもらえますか.",
+        "ms": "なさい ialah cara ibu bapa atau guru memberi arahan. Kepada rakan sekerja, minta: 作ってもらえますか."
+       },
+       "fix": "ゆきさん、お客様のスライドを作ってもらえますか。"
+      }
+     ]
+    },
+    {
+     "id": "jbt-l10",
+     "kind": "spot",
+     "band": 3,
+     "context": "Telling the team how long each person speaks",
+     "options": [
+      {
+       "text": "持ち時間は一人2つずつで、そのあと質問に1分です。",
+       "meaning": {
+        "en": "2分 = two minutes; time takes the counter 分, not 〜つ.",
+        "ms": "2分 = dua minit; masa menggunakan penjodoh bilangan 分, bukan 〜つ."
+       },
+       "verdict": "wrong",
+       "error": "counter",
+       "note": {
+        "en": "Minutes take the counter 分: 一人2分ずつ. 〜つ counts things, not time.",
+        "ms": "Minit menggunakan penjodoh bilangan 分: 一人2分ずつ. 〜つ membilang benda, bukan masa."
+       },
+       "fix": "持ち時間は一人2分ずつで、そのあと質問に1分です。"
+      },
+      {
+       "text": "一人2分ずつ話して、そのあと質問に1分です。",
+       "meaning": {
+        "en": "一人2分ずつ = two minutes for each person; ずつ shares the time out.",
+        "ms": "一人2分ずつ = dua minit untuk setiap orang; ずつ membahagikan masa."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "持ち時間は一人2分ずつとし、最後に質疑応答の時間を1分設けます。",
+       "meaning": {
+        "en": "設けます = we will set aside; a formal way to plan the time.",
+        "ms": "設けます = kami akan peruntukkan; cara formal merancang masa."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jbt-l11",
+     "kind": "choice",
+     "band": 3,
+     "context": "Asking how long the presentation can be",
+     "prompt": "課長に、プレゼンの時間を確認します。使える質問はどれですか。",
+     "options": [
+      {
+       "text": "一人何分ぐらい話せばいいですか。",
+       "meaning": {
+        "en": "話せばいいですか = should I speak; 〜ばいい asks what is best.",
+        "ms": "話せばいいですか = patutkah saya bercakap; 〜ばいい bertanya apa yang terbaik."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "プレゼン全体で何分ありますか。",
+       "meaning": {
+        "en": "全体で = in total; で marks the whole that the time covers.",
+        "ms": "全体で = secara keseluruhan; で menandakan keseluruhan yang diliputi masa itu."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "本社から、守らなければならない時間の制限は伝えられていますか。",
+       "meaning": {
+        "en": "伝えられていますか = have we been told; a careful question about a limit from above.",
+        "ms": "伝えられていますか = adakah kita sudah dimaklumkan; soalan berhati-hati tentang had daripada pihak atasan."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "本社の山田部長は、全体で何分と申していましたか。",
+       "meaning": {
+        "en": "おっしゃっていましたか = did he say (respectful); 申す is humble, only for your own side.",
+        "ms": "おっしゃっていましたか = adakah beliau berkata (hormat); 申す merendah diri, hanya untuk pihak sendiri."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "Raise a head-office manager's words with respectful おっしゃる. Humble 申す is for yourself and your own side.",
+        "ms": "Tinggikan kata-kata pengurus ibu pejabat dengan おっしゃる yang hormat. 申す yang merendah diri untuk diri sendiri dan pihak sendiri."
+       },
+       "fix": "本社の山田部長は、全体で何分とおっしゃっていましたか。"
+      }
+     ]
+    },
+    {
+     "id": "jbt-l12",
+     "kind": "pair",
+     "band": 3,
+     "context": "Asking Tanaka-kachō to talk about the order of the parts",
+     "options": [
+      {
+       "text": "課長、今日、発表の順番についてご相談してもよろしいでしょうか。",
+       "meaning": {
+        "en": "ご相談してもよろしいでしょうか = may I consult you; humble ご〜する for your own action.",
+        "ms": "ご相談してもよろしいでしょうか = bolehkah saya berbincang dengan tuan; ご〜する merendah diri untuk perbuatan sendiri."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "課長、今日、発表の順番についてご相談になってもいいですか。",
+       "meaning": {
+        "en": "ご相談になる = respectful, for someone else's action; for your own, say ご相談する.",
+        "ms": "ご相談になる = bentuk hormat, untuk perbuatan orang lain; untuk diri sendiri, sebut ご相談する."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "ご〜になる raises the other person, so it cannot describe your own action. Use humble ご相談してもよろしいでしょうか.",
+        "ms": "ご〜になる meninggikan orang lain, jadi tidak boleh digunakan untuk perbuatan sendiri. Gunakan ご相談してもよろしいでしょうか."
+       },
+       "fix": "課長、今日、発表の順番についてご相談してもよろしいでしょうか。"
+      }
+     ]
+    },
+    {
+     "id": "jbt-l13",
+     "kind": "slip",
+     "band": 3,
+     "context": "Ravi explains the rehearsal plan",
+     "options": [
+      {
+       "text": "会議室は7時に閉まるので、6時に始めます。",
+       "meaning": {
+        "en": "閉まるので = because it closes; ので gives a calm reason.",
+        "ms": "閉まるので = kerana ia tutup; ので memberi sebab dengan tenang."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "スライドは全部で12個あります。",
+       "meaning": {
+        "en": "12枚 = twelve (flat things); slides and sheets take 枚, not 個.",
+        "ms": "12枚 = dua belas (benda nipis); slaid dan helaian kertas menggunakan 枚, bukan 個."
+       },
+       "verdict": "wrong",
+       "error": "counter",
+       "note": {
+        "en": "Flat things such as slides and sheets of paper take 枚: 12枚. 個 is for small solid objects.",
+        "ms": "Benda nipis seperti slaid dan helaian kertas menggunakan 枚: 12枚. 個 untuk objek kecil yang padat."
+       },
+       "fix": "スライドは全部で12枚あります。"
+      },
+      {
+       "text": "前もってスライドを送ってもらえますか。",
+       "meaning": {
+        "en": "前もって = in advance; so others can check before the rehearsal.",
+        "ms": "前もって = lebih awal; supaya orang lain boleh menyemak sebelum latihan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "数字はお昼に確認できます。",
+       "meaning": {
+        "en": "確認できます = I can check; the potential form of 確認する.",
+        "ms": "確認できます = saya boleh semak; bentuk keupayaan bagi 確認する."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Malay counts most things with buah (dua buah), so 個 feels like a safe default. Japanese picks by shape: slides take 枚.",
+      "ms": "Bahasa Melayu membilang kebanyakan benda dengan buah (dua buah), jadi 個 terasa selamat. Bahasa Jepun memilih mengikut bentuk: slaid menggunakan 枚."
+     }
+    },
+    {
+     "id": "jbt-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "Aisyah asks what to do if the figures are missing",
+     "prompt": "アイシャ：「もし数字が見つからなかったら、どうしましょうか。」使える返事はどれですか。",
+     "options": [
+      {
+       "text": "先月の数字を使って、日付をはっきり書いてください。",
+       "meaning": {
+        "en": "使って、書いてください = use, then write; the て-form joins two steps in one request.",
+        "ms": "使って、書いてください = guna, kemudian tulis; bentuk て menyambung dua langkah dalam satu permintaan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "日付をはっきり書けば、先月の数字でも大丈夫です。",
+       "meaning": {
+        "en": "書けば = if you write; ば gives the condition that makes it fine.",
+        "ms": "書けば = jika anda tulis; ば memberi syarat yang menjadikannya boleh."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "お昼までに届かなければ、先月の数字で代用して、日付を明記しておきましょう。",
+       "meaning": {
+        "en": "代用して = use as a substitute; 明記 means stating it clearly in writing.",
+        "ms": "代用して = guna sebagai ganti; 明記 bermaksud menyatakannya dengan jelas secara bertulis."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "数字の先月を使って、日付をはっきり書いてください。",
+       "meaning": {
+        "en": "先月の数字 = last month's figures; the describing word comes before the noun.",
+        "ms": "先月の数字 = angka bulan lepas; perkataan yang menerangkan diletakkan sebelum kata nama."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "The describing word comes first: 先月の数字. Malay order (angka bulan lepas) gives 数字の先月, which makes no sense here.",
+        "ms": "Perkataan yang menerangkan diletakkan dahulu: 先月の数字. Susunan Melayu (angka bulan lepas) menghasilkan 数字の先月, yang tidak bermakna di sini."
+       },
+       "fix": "先月の数字を使って、日付をはっきり書いてください。"
+      }
+     ]
+    },
+    {
+     "id": "jbt-l15",
+     "kind": "pair",
+     "band": 2,
+     "context": "A teammate's part is late",
+     "options": [
+      {
+       "text": "すみません、パートを今日中に送ってもらえますか。",
+       "meaning": {
+        "en": "今日中に = some time today; a clear time, asked as a favour.",
+        "ms": "今日中に = dalam hari ini; masa yang jelas, diminta sebagai pertolongan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "パートが遅れています。今すぐ送ってください。",
+       "meaning": {
+        "en": "今すぐ送ってください = send it right now; correct, but too pushy for a colleague.",
+        "ms": "今すぐ送ってください = hantar sekarang juga; betul, tetapi terlalu mendesak untuk rakan sekerja."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but naming the delay and demanding 今すぐ sounds harsh. Start with すみません and ask: 送ってもらえますか.",
+        "ms": "Betul, tetapi menyebut kelewatan dan mendesak 今すぐ kedengaran kasar. Mulakan dengan すみません dan minta: 送ってもらえますか."
+       },
+       "fix": "すみません、パートを今日中に送ってもらえますか。"
+      }
+     ]
+    },
+    {
+     "id": "jbt-l16",
+     "kind": "spot",
+     "band": 3,
+     "context": "Asking a colleague to listen while you rehearse",
+     "options": [
+      {
+       "text": "練習を聞いて、わかりにくいところを気がついたら教えてもらえますか。",
+       "meaning": {
+        "en": "ところに気がつく = notice the parts; 気がつく takes に, not を.",
+        "ms": "ところに気がつく = perasan bahagian itu; 気がつく menggunakan に, bukan を."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "気がつく marks what you notice with に: わかりにくいところに気がついたら. It does not take を.",
+        "ms": "気がつく menandakan perkara yang diperasan dengan に: わかりにくいところに気がついたら. Ia tidak menggunakan を."
+       },
+       "fix": "練習を聞いて、わかりにくいところに気がついたら教えてもらえますか。"
+      },
+      {
+       "text": "練習を聞いて、わかりにくいところを教えてもらえますか。",
+       "meaning": {
+        "en": "教えてもらえますか = could you tell me; a simple request for feedback.",
+        "ms": "教えてもらえますか = boleh beritahu saya; permintaan mudah untuk maklum balas."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "練習を聞いて、わかりにくいところに気がついたら、アドバイスをもらえますか。",
+       "meaning": {
+        "en": "気がついたら = if you notice; に marks the thing noticed.",
+        "ms": "気がついたら = jika anda perasan; に menandakan perkara yang diperasan."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jbt-l17",
+     "kind": "choice",
+     "band": 2,
+     "context": "Asking a colleague to time you",
+     "prompt": "同僚に、練習の時間を計ってほしいです。使える頼み方はどれですか。",
+     "options": [
+      {
+       "text": "私のパートの時間を計ってもらえますか。",
+       "meaning": {
+        "en": "時間を計る = measure the time; the usual phrase for timing a talk.",
+        "ms": "時間を計る = mengukur masa; frasa biasa untuk mengukur masa ucapan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "練習するあいだ、時間を計ってもらってもいいですか。",
+       "meaning": {
+        "en": "計ってもらってもいいですか = is it OK if you time me; a softer request.",
+        "ms": "計ってもらってもいいですか = bolehkah anda ukur masa saya; permintaan yang lebih lembut."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "お手数ですが、私のパートの時間を計っていただけると助かります。",
+       "meaning": {
+        "en": "いただけると助かります = it would help if you could; a very polite request.",
+        "ms": "いただけると助かります = sangat membantu jika anda boleh; permintaan yang sangat sopan."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "私のパートの時間を計りてもらえますか。",
+       "meaning": {
+        "en": "計って = the て-form of 計る; 計りて is not a Japanese form.",
+        "ms": "計って = bentuk て bagi 計る; 計りて bukan bentuk bahasa Jepun."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "計る is a u-verb, so its て-form is 計って. Do not add て to the ます-stem 計り.",
+        "ms": "計る ialah kata kerja kumpulan u, jadi bentuk てnya 計って. Jangan tambah て pada pangkal ます 計り."
+       },
+       "fix": "私のパートの時間を計ってもらえますか。"
+      }
+     ]
+    },
+    {
+     "id": "jbt-l18",
+     "kind": "slip",
+     "band": 2,
+     "context": "Aisyah sends the plan to the team",
+     "options": [
+      {
+       "text": "水曜日までにスライドを送ってください。",
+       "meaning": {
+        "en": "水曜日までに = by Wednesday; までに gives the deadline.",
+        "ms": "水曜日までに = selewat-lewatnya hari Rabu; までに memberi tarikh akhir."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "会議の招待はまだ送りませんでした。明日送ります。",
+       "meaning": {
+        "en": "まだ送っていません = have not sent yet; 'not yet' takes 〜ていません.",
+        "ms": "まだ送っていません = belum hantar lagi; 'belum' menggunakan 〜ていません."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "For 'not yet', use まだ + 〜ていません: まだ送っていません. まだ送りませんでした sounds like a closed past event.",
+        "ms": "Untuk 'belum', gunakan まだ + 〜ていません: まだ送っていません. まだ送りませんでした kedengaran seperti peristiwa lampau yang sudah selesai."
+       },
+       "fix": "会議の招待はまだ送っていません。明日送ります。"
+      },
+      {
+       "text": "リハーサルは木曜日の7時からです。",
+       "meaning": {
+        "en": "7時から = from seven; から marks the starting time.",
+        "ms": "7時から = mulai pukul tujuh; から menandakan masa mula."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "ノートパソコンを持ってきてもらえますか。",
+       "meaning": {
+        "en": "持ってきて = bring (it here); 持ってくる means take something with you and come.",
+        "ms": "持ってきて = bawa (ke sini); 持ってくる bermaksud membawa sesuatu sambil datang."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Malay belum looks like a past negative, so speakers say まだ送りませんでした. Japanese uses まだ + 〜ていません: the state still holds.",
+      "ms": "Belum dalam bahasa Melayu kelihatan seperti nafi lampau, jadi penutur menyebut まだ送りませんでした. Bahasa Jepun menggunakan まだ + 〜ていません: keadaan itu masih berterusan."
+     }
+    },
+    {
+     "id": "jbt-l19",
+     "kind": "pair",
+     "band": 3,
+     "context": "Tanaka-kachō sets the rehearsal at six, but you have a client visit",
+     "options": [
+      {
+       "text": "申し訳ありません、6時はお客様の訪問があるので、7時からにしていただけないでしょうか。",
+       "meaning": {
+        "en": "していただけないでしょうか = could you possibly make it; a soft request to a superior.",
+        "ms": "していただけないでしょうか = bolehkah tuan jadikannya; permintaan lembut kepada orang atasan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "いいえ、6時はできません。",
+       "meaning": {
+        "en": "6時はできません = I can't do six; correct, but a bare no is too blunt for a superior.",
+        "ms": "6時はできません = saya tidak boleh pukul enam; betul, tetapi penolakan terus terlalu kasar untuk orang atasan."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but a flat いいえ to your section head sounds cold. Apologise, give the reason and suggest another time.",
+        "ms": "Betul, tetapi いいえ yang terus kepada ketua seksyen kedengaran dingin. Minta maaf, beri sebab dan cadangkan masa lain."
+       },
+       "fix": "申し訳ありません、6時はお客様の訪問があるので、7時からにしていただけないでしょうか。"
+      }
+     ]
+    },
+    {
+     "id": "jbt-l20",
+     "kind": "choice",
+     "band": 4,
+     "context": "Giving a plan and a fall-back",
+     "prompt": "リハーサルの場所について、計画と代案の両方を示している文はどれですか。",
+     "options": [
+      {
+       "text": "会議室が空いていたら、そこでやりましょう。だめなら、オンラインでやりましょう。",
+       "meaning": {
+        "en": "だめなら = if that doesn't work; a simple, spoken 'otherwise'.",
+        "ms": "だめなら = kalau tidak boleh; 'jika tidak' yang mudah dalam percakapan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "小会議室がまだ予約されていなければ、そこを使います。そうでなければ、オンラインにします。",
+       "meaning": {
+        "en": "そうでなければ = otherwise; it starts the fall-back sentence.",
+        "ms": "そうでなければ = jika tidak; ia memulakan ayat pelan alternatif."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "今日中に会議室を押さえておきましょう。さもないと、ほかの部署に取られて、オンラインで練習することになりかねません。",
+       "meaning": {
+        "en": "さもないと = or else; a formal word that names the risk of waiting.",
+        "ms": "さもないと = jika tidak; perkataan formal yang menamakan risiko menunggu."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "会議室が空けていたら、そこでやりましょう。だめなら、オンラインでやりましょう。",
+       "meaning": {
+        "en": "空いていたら = if it is free; a room being free uses intransitive 空く.",
+        "ms": "空いていたら = jika ia kosong; bilik yang kosong menggunakan 空く yang tak transitif."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "A free room is 空いている (intransitive 空く). 空ける means someone makes it free, and needs を.",
+        "ms": "Bilik yang kosong ialah 空いている (空く tak transitif). 空ける bermaksud seseorang mengosongkannya, dan memerlukan を."
+       },
+       "fix": "会議室が空いていたら、そこでやりましょう。だめなら、オンラインでやりましょう。"
+      }
+     ]
+    },
+    {
+     "id": "jbt-l21",
+     "kind": "spot",
+     "band": 2,
+     "context": "Telling Tanaka-kachō you cannot come on Thursday",
+     "options": [
+      {
+       "text": "木曜日はヘッドオフィスとの会議があるので、リハーサルに参加できません。",
+       "meaning": {
+        "en": "本社 = head office; ヘッドオフィス looks English but Japanese offices do not use it.",
+        "ms": "本社 = ibu pejabat; ヘッドオフィス nampak seperti bahasa Inggeris tetapi tidak digunakan di pejabat Jepun."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "Japanese offices say 本社 for head office. ヘッドオフィス looks like English but is not the word they use.",
+        "ms": "Pejabat Jepun menyebut 本社 untuk ibu pejabat. ヘッドオフィス kelihatan seperti bahasa Inggeris tetapi bukan perkataan yang digunakan."
+       },
+       "fix": "木曜日は本社との会議があるので、リハーサルに参加できません。",
+       "review": "ヘッドオフィス is seen in some foreign-owned firms; 本社 is the standard word in a Japanese company."
+      },
+      {
+       "text": "木曜日は本社との会議があるので、リハーサルに参加できません。",
+       "meaning": {
+        "en": "本社との会議 = a meeting with head office; との joins the partner to the noun.",
+        "ms": "本社との会議 = mesyuarat dengan ibu pejabat; との menyambung pihak lain kepada kata nama."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "あいにく木曜日は先約がありまして参加が難しいのですが、録画をお送りしてもよろしいでしょうか。",
+       "meaning": {
+        "en": "先約 = an earlier appointment; あいにく softens the refusal.",
+        "ms": "先約 = janji temu yang lebih awal; あいにく melembutkan penolakan."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jbt-l22",
+     "kind": "pair",
+     "band": 2,
+     "context": "Asking Yuki, who cannot join, to send her part",
+     "options": [
+      {
+       "text": "自分のパートを録画して送ってもらえますか。",
+       "meaning": {
+        "en": "パートを録画して = record your part; the thing recorded takes を.",
+        "ms": "パートを録画して = rakam bahagian anda; perkara yang dirakam menggunakan を."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "自分のパートに録画して送ってもらえますか。",
+       "meaning": {
+        "en": "パートを録画する = record the part; に録画 means recording onto something, like a disc.",
+        "ms": "パートを録画する = rakam bahagian itu; に録画 bermaksud merakam ke atas sesuatu, seperti cakera."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "What you record takes を: パートを録画して. に would mean the medium you record onto.",
+        "ms": "Perkara yang dirakam menggunakan を: パートを録画して. に bermaksud medium tempat rakaman dibuat."
+       },
+       "fix": "自分のパートを録画して送ってもらえますか。"
+      }
+     ]
+    },
+    {
+     "id": "jbt-l23",
+     "kind": "slip",
+     "band": 3,
+     "context": "Aisyah rearranges the parts after Yuki drops out",
+     "options": [
+      {
+       "text": "ゆきさんが参加できないので、私がゆきさんのスライドを担当します。",
+       "meaning": {
+        "en": "私が担当します = I will take it on; が shows who takes the part.",
+        "ms": "私が担当します = saya akan ambil alih; が menunjukkan siapa yang mengambil bahagian itu."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "ゆきさんが録画を送ってくれたら、それをプレイします。",
+       "meaning": {
+        "en": "再生します = play (a recording); プレイ is for games and sports, not videos.",
+        "ms": "再生します = mainkan (rakaman); プレイ untuk permainan dan sukan, bukan video."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "To play a recording, say 再生します or 流します. プレイ is used for games and sport.",
+        "ms": "Untuk memainkan rakaman, sebut 再生します atau 流します. プレイ digunakan untuk permainan dan sukan."
+       },
+       "fix": "ゆきさんが録画を送ってくれたら、それを再生します。"
+      },
+      {
+       "text": "録画が届かなかった場合は、私がスライドを読み上げます。",
+       "meaning": {
+        "en": "場合は = in the case that; a formal way to set out a fall-back.",
+        "ms": "場合は = sekiranya; cara formal untuk menyatakan pelan alternatif."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "ラヴィさん、お客様のパートをお願いできますか。",
+       "meaning": {
+        "en": "お願いできますか = could I ask you; hands over a part politely.",
+        "ms": "お願いできますか = bolehkah saya minta; menyerahkan bahagian dengan sopan."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "English play and Malay mainkan both cover videos, so プレイ feels right. Japanese uses 再生する for recordings.",
+      "ms": "Play dalam bahasa Inggeris dan mainkan dalam bahasa Melayu merangkumi video, jadi プレイ terasa betul. Bahasa Jepun menggunakan 再生する untuk rakaman."
+     }
+    },
+    {
+     "id": "jbt-l24",
+     "kind": "choice",
+     "band": 3,
+     "context": "A teammate cannot present, so you offer a different job",
+     "prompt": "同僚が発表できなくなりました。役に立つ役割を提案している文はどれですか。",
+     "options": [
+      {
+       "text": "時間を計って、メモを取ってもらえますか。",
+       "meaning": {
+        "en": "メモを取る = take notes; a useful job during the rehearsal.",
+        "ms": "メモを取る = mencatat nota; tugas berguna semasa latihan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "発表が難しければ、最後の質疑応答を担当してもらえませんか。",
+       "meaning": {
+        "en": "もらえませんか = could you possibly; the negative question makes the request softer.",
+        "ms": "もらえませんか = bolehkah anda; soalan nafi menjadikan permintaan lebih lembut."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "それなら、配布資料の準備をお願いできますか。スライドは私たちで分担しますので。",
+       "meaning": {
+        "en": "分担します = we will share it out; explains how the others cover the gap.",
+        "ms": "分担します = kami akan bahagikan; menerangkan bagaimana yang lain mengisi kekosongan."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "発表できないなら、配布資料を作って。",
+       "meaning": {
+        "en": "作って = make it (a casual order); grammatical, but it sounds like a command.",
+        "ms": "作って = buat (arahan santai); tatabahasanya betul, tetapi kedengaran seperti perintah."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct casual Japanese, but a bare て-form tells the person what to do. Offer it: 配布資料の準備をお願いできますか.",
+        "ms": "Bahasa Jepun santai yang betul, tetapi bentuk て sahaja menyuruh orang itu. Tawarkan: 配布資料の準備をお願いできますか."
+       },
+       "fix": "発表が難しければ、配布資料の準備をお願いできますか。"
+      }
+     ]
+    },
+    {
+     "id": "jbt-l25",
+     "kind": "pair",
+     "band": 4,
+     "context": "Tanaka-kachō puts the figures first, but they may arrive late",
+     "options": [
+      {
+       "text": "数字が遅れて届く可能性もありますので、2番目に回すのはいかがでしょうか。",
+       "meaning": {
+        "en": "回すのはいかがでしょうか = how about moving it; a soft suggestion to a superior.",
+        "ms": "回すのはいかがでしょうか = bagaimana kalau dipindahkan; cadangan lembut kepada orang atasan."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "その順番は間違っています。数字は遅れますから。",
+       "meaning": {
+        "en": "間違っています = is wrong; correct Japanese, but telling a superior so is too direct.",
+        "ms": "間違っています = salah; bahasa Jepun yang betul, tetapi terlalu terus terang kepada orang atasan."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but telling your section head the order is wrong sounds rude. Suggest instead: 〜のはいかがでしょうか.",
+        "ms": "Betul, tetapi memberitahu ketua seksyen bahawa susunannya salah kedengaran biadab. Cadangkan: 〜のはいかがでしょうか."
+       },
+       "fix": "数字が遅れて届く可能性もありますので、2番目に回すのはいかがでしょうか。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now speak for longer: plan a rehearsal with a fall-back, then solve a problem when a teammate cannot join. Use the questions as a guide.",
+    "ms": "Sekarang bercakap lebih lama: rancang latihan dengan pelan alternatif, kemudian selesaikan masalah apabila ahli pasukan tidak dapat hadir. Gunakan soalan sebagai panduan."
+   },
+   "teacher": {
+    "en": "Pairs: one is Aisyah (needs a rehearsal), one is Tanaka (works until six, has the slides). Swap roles for the second task. Listen for one good たら … そうでなければ to share.",
+    "ms": "Berpasangan: seorang menjadi Aisyah (perlukan latihan), seorang menjadi Tanaka (bekerja hingga pukul enam, ada slaid). Tukar peranan untuk tugasan kedua. Dengar satu contoh たら … そうでなければ yang baik untuk dikongsi."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "jbt-f1",
+     "band": 3,
+     "task": {
+      "en": "You organise a team rehearsal before Friday, but the room closes early and you work until six. Agree a plan with a Japanese colleague, with a fall-back, and say who sends what by when.",
+      "ms": "Anda mengatur latihan pasukan sebelum hari Jumaat, tetapi bilik tutup awal dan anda bekerja hingga pukul enam. Persetujui rancangan dengan rakan sekerja Jepun, dengan pelan alternatif, dan nyatakan siapa menghantar apa dan bila."
+     },
+     "questions": [
+      "リハーサルはいつ、どこでやりたいですか。",
+      "会議室が使えなかったら、代案は何ですか。",
+      "だれが何を、いつまでに送りますか。"
+     ],
+     "phrases": [
+      "〜しませんか。",
+      "〜たら、〜ましょう。",
+      "そうでなければ、〜。",
+      "もし〜なかったら、どうしましょうか。",
+      "〜までに〜を送ります。"
+     ],
+     "models": {
+      "2": "木曜日の7時に、会議室Bで練習しませんか。会議室が使えなかったら、オンラインでやりましょう。私は水曜日までにスライドを送ります。田中さんは数字を送ってもらえますか。",
+      "3": "金曜日の前に一度、練習しませんか。私は6時まで仕事があるので、7時からはどうでしょうか。会議室は7時に閉まるので、そうでなければオンラインでやりましょう。私が水曜日までにスライドを送りますから、田中さんは木曜日のお昼までに数字を送ってもらえますか。",
+      "4": "金曜日の発表の前に、一度通しで練習しておきませんか。私は6時まで仕事が入っていますし、会議室は7時に閉まってしまうので、木曜日の7時からオンラインでやるのはどうでしょうか。もし接続がうまくいかなかったら、金曜日の朝8時に会議室で15分だけ確認しましょう。スライドは私が水曜日までにお送りしますので、数字は木曜日のお昼までにいただけると助かります。"
+     }
+    },
+    {
+     "id": "jbt-f2",
+     "kind": "spot",
+     "band": 3,
+     "context": "Planning what to do with Ken's part before the rehearsal",
+     "options": [
+      {
+       "text": "練習の前にパートのケンさんが届いたら、みんなで聞いて、改善点を一つ提案できます。",
+       "meaning": {
+        "en": "ケンさんのパート = Ken's part; the owner comes before の, the reverse of Malay order.",
+        "ms": "ケンさんのパート = bahagian Ken; pemilik diletakkan sebelum の, terbalik daripada susunan Melayu."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "The owner comes first: ケンさんのパート. Malay order (bahagian Ken) gives パートのケンさん, 'Ken of the part'.",
+        "ms": "Pemilik diletakkan dahulu: ケンさんのパート. Susunan Melayu (bahagian Ken) menghasilkan パートのケンさん, 'Ken bahagian itu'."
+       },
+       "fix": "練習の前にケンさんのパートが届いたら、みんなで聞いて、改善点を一つ提案できます。"
+      },
+      {
+       "text": "練習の前にケンさんのパートが届いたら、みんなで聞いて、改善点を一つ提案できます。",
+       "meaning": {
+        "en": "届いたら = if it arrives; 改善点 means a point to improve.",
+        "ms": "届いたら = jika ia sampai; 改善点 bermaksud perkara yang boleh diperbaiki."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "ケンさんに、練習の前にパートを送ってもらいましょう。そうすれば、みんなで聞けます。",
+       "meaning": {
+        "en": "そうすれば = if we do that; it links the plan to its result.",
+        "ms": "そうすれば = jika kita berbuat begitu; ia menghubungkan rancangan dengan hasilnya."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "jbt-f3",
+     "band": 4,
+     "task": {
+      "en": "One member cannot join the online rehearsal. Give them a useful part before the rehearsal, and explain the new plan to the group, with one condition and one fall-back.",
+      "ms": "Seorang ahli tidak dapat menyertai latihan dalam talian. Beri mereka tugas berguna sebelum latihan, dan terangkan rancangan baharu kepada kumpulan, dengan satu syarat dan satu pelan alternatif."
+     },
+     "questions": [
+      "この人は、リハーサルの前に何ができますか。",
+      "ほかのメンバーは何を変えますか。",
+      "それでもこの人が手伝えなかったら、どうしますか。"
+     ],
+     "phrases": [
+      "参加する代わりに、〜。",
+      "〜てくれれば、〜。",
+      "そうすれば、〜。",
+      "もし難しければ、〜。",
+      "〜てもらえますか。"
+     ],
+     "models": {
+      "2": "ゆきさんは木曜日に参加できません。代わりに、水曜日までにパートを録画してもらえますか。録画があれば、練習で再生します。録画がなかったら、私がゆきさんのスライドを読みます。",
+      "3": "ゆきさんは木曜日のリハーサルに参加できないので、参加する代わりに、水曜日までに自分のパートを録画してもらえますか。録画を送ってくれれば、練習のときに再生して、みんなで時間を確認できます。もし録画が難しければ、私がゆきさんのスライドを読み上げます。",
+      "4": "皆さん、ゆきさんが木曜日のリハーサルに参加できなくなりました。そこで、参加する代わりに、水曜日の夕方までに担当パートを録画して共有してもらうことにしました。録画が届けば、当日はそれを再生して全体の時間を計ります。そうすれば、本番前に流れを確認できます。万一間に合わなかった場合は、私がゆきさんのスライドを読み上げ、質疑応答はラヴィさんにお願いしたいと思います。"
+     }
+    },
+    {
+     "id": "jbt-f4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Writing to the group to confirm Thursday",
+     "options": [
+      {
+       "text": "木曜日の7時に、オンラインに会いましょう。前もってスライドを読んでおいてください。",
+       "meaning": {
+        "en": "オンラインで = online (the way you meet); で marks the means, not に.",
+        "ms": "オンラインで = dalam talian (cara bertemu); で menandakan cara, bukan に."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "オンライン is the way you meet, so it takes で: オンラインで会いましょう. に would mark a place you go into.",
+        "ms": "オンライン ialah cara bertemu, jadi ia menggunakan で: オンラインで会いましょう. に menandakan tempat yang dituju."
+       },
+       "fix": "木曜日の7時に、オンラインで会いましょう。前もってスライドを読んでおいてください。"
+      },
+      {
+       "text": "木曜日の7時に、オンラインで会いましょう。前もってスライドを読んでおいてください。",
+       "meaning": {
+        "en": "読んでおいてください = please read it beforehand; 〜ておく means doing it in advance.",
+        "ms": "読んでおいてください = sila baca lebih awal; 〜ておく bermaksud melakukannya terlebih dahulu."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "皆さん、木曜日の7時で大丈夫でしょうか。スライドは5時までにお送りします。",
+       "meaning": {
+        "en": "7時で大丈夫でしょうか = is seven all right; asks everyone to confirm softly.",
+        "ms": "7時で大丈夫でしょうか = adakah pukul tujuh sesuai; meminta semua orang mengesahkan dengan lembut."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "Look back at today's rules, then do the five-item exit check.",
+    "ms": "Imbas kembali peraturan hari ini, kemudian buat semakan akhir lima soalan."
+   },
+   "teacher": {
+    "en": "Go back to the real rehearsal problem from the warm-up. Ask the room for a plan with たら and そうでなければ.",
+    "ms": "Kembali kepada masalah latihan sebenar daripada bahagian pemanasan. Minta kelas cadangkan rancangan dengan たら dan そうでなければ."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "jbt-m2",
+     "title": {
+      "en": "Today's five rules",
+      "ja": "今日の5つのルール",
+      "ms": "Lima peraturan hari ini"
+     },
+     "points": [
+      {
+       "en": "Suggest, then give a fall-back: 〜しませんか. そうでなければ / だめなら, 〜.",
+       "ms": "Cadangkan, kemudian beri pelan alternatif: 〜しませんか. そうでなければ / だめなら, 〜."
+      },
+      {
+       "en": "'If' with たら: the た-form plus ら (送ったら, 見つからなかったら).",
+       "ms": "'Jika' dengan たら: bentuk た ditambah ら (送ったら, 見つからなかったら)."
+      },
+      {
+       "en": "A deadline takes までに; まで means until: 5時までに送る, 6時まで仕事.",
+       "ms": "Tarikh akhir menggunakan までに; まで bermaksud sehingga: 5時までに送る, 6時まで仕事."
+      },
+      {
+       "en": "Action places and online take で; count slides with 枚 and minutes with 分.",
+       "ms": "Tempat perbuatan dan dalam talian menggunakan で; bilang slaid dengan 枚 dan minit dengan 分."
+      },
+      {
+       "en": "Ask, don't order: 〜てもらえますか, 〜ていただけますか, not a bare 〜て or なさい.",
+       "ms": "Minta, jangan perintah: 〜てもらえますか, 〜ていただけますか, bukan 〜て sahaja atau なさい."
+      }
+     ]
+    },
+    {
+     "id": "jbt-e1",
+     "kind": "pair",
+     "band": 2,
+     "context": "Asking Yuki to send her recording",
+     "options": [
+      {
+       "text": "水曜日までに録画を送ってください。",
+       "meaning": {
+        "en": "水曜日までに = by Wednesday; までに gives a deadline.",
+        "ms": "水曜日までに = selewat-lewatnya hari Rabu; までに memberi tarikh akhir."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "水曜日まで録画を送ってください。",
+       "meaning": {
+        "en": "水曜日までに = by Wednesday; まで alone means keep sending until Wednesday.",
+        "ms": "水曜日までに = selewat-lewatnya hari Rabu; まで sahaja bermaksud terus menghantar hingga hari Rabu."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "A deadline takes までに: 水曜日までに送ってください. まで alone means the action continues until then.",
+        "ms": "Tarikh akhir menggunakan までに: 水曜日までに送ってください. まで sahaja bermaksud perbuatan itu berterusan hingga masa itu."
+       },
+       "fix": "水曜日までに録画を送ってください。"
+      }
+     ]
+    },
+    {
+     "id": "jbt-e2",
+     "kind": "pair",
+     "band": 3,
+     "context": "Giving a plan with a condition",
+     "options": [
+      {
+       "text": "会議室が空いていたら、そこでやりましょう。",
+       "meaning": {
+        "en": "空いていたら = if it is free; the た-form of 空いている plus ら.",
+        "ms": "空いていたら = jika ia kosong; bentuk た bagi 空いている ditambah ら."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "会議室が空いているたら、そこでやりましょう。",
+       "meaning": {
+        "en": "空いていたら = if it is free; ら joins the た-form, not 空いている.",
+        "ms": "空いていたら = jika ia kosong; ら disambung pada bentuk た, bukan 空いている."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "たら joins the た-form: 空いていた + ら = 空いていたら. 空いているたら is not a form.",
+        "ms": "たら disambung pada bentuk た: 空いていた + ら = 空いていたら. 空いているたら bukan satu bentuk."
+       },
+       "fix": "会議室が空いていたら、そこでやりましょう。"
+      }
+     ]
+    },
+    {
+     "id": "jbt-e3",
+     "kind": "choice",
+     "band": 3,
+     "context": "Writing a message to the team",
+     "prompt": "チームへのメッセージです。使える文はどれですか。",
+     "options": [
+      {
+       "text": "木曜日の7時に、オンラインで会いましょう。",
+       "meaning": {
+        "en": "オンラインで = online; で marks how you meet.",
+        "ms": "オンラインで = dalam talian; で menandakan cara bertemu."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "5時までに、リンクとスライドをお送りします。",
+       "meaning": {
+        "en": "お送りします = I will send (humble); polite for a message to the team.",
+        "ms": "お送りします = saya akan hantar (merendah diri); sopan untuk mesej kepada pasukan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "リハーサルが7時に始めます。遅れないでください。",
+       "meaning": {
+        "en": "始まります = starts (by itself); 始めます needs someone who starts it.",
+        "ms": "始まります = bermula (dengan sendirinya); 始めます memerlukan orang yang memulakannya."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "The rehearsal starts by itself: リハーサルが始まります. Use 始めます with a person: 私たちが始めます.",
+        "ms": "Latihan itu bermula dengan sendirinya: リハーサルが始まります. Gunakan 始めます dengan orang: 私たちが始めます."
+       },
+       "fix": "リハーサルが7時に始まります。遅れないでください。"
+      }
+     ]
+    },
+    {
+     "id": "jbt-e4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Saying what is better if the room is full",
+     "options": [
+      {
+       "text": "会議室がいっぱいなら、オンラインに練習したほうがいいです。",
+       "meaning": {
+        "en": "オンラインで = online; the way you practise takes で, not に.",
+        "ms": "オンラインで = dalam talian; cara berlatih menggunakan で, bukan に."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "The way you practise takes で: オンラインで練習します. に marks where something is or goes.",
+        "ms": "Cara berlatih menggunakan で: オンラインで練習します. に menandakan tempat sesuatu berada atau dituju."
+       },
+       "fix": "会議室がいっぱいなら、オンラインで練習したほうがいいです。"
+      },
+      {
+       "text": "会議室がいっぱいなら、オンラインで練習したほうがいいです。",
+       "meaning": {
+        "en": "したほうがいいです = it is better to do; gives advice.",
+        "ms": "したほうがいいです = lebih baik buat; memberi nasihat."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "会議室が空いていない場合は、オンラインで練習するのがよさそうです。",
+       "meaning": {
+        "en": "よさそうです = seems best; a softer way to give advice.",
+        "ms": "よさそうです = nampaknya terbaik; cara lebih lembut memberi nasihat."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jbt-e5",
+     "kind": "slip",
+     "band": 3,
+     "context": "Aisyah ends the planning message",
+     "options": [
+      {
+       "text": "皆さん、ありがとうございました。木曜日にオンラインで会いましょう。",
+       "meaning": {
+        "en": "ありがとうございました = thank you (for what you have done); closes the message.",
+        "ms": "ありがとうございました = terima kasih (atas apa yang telah dibuat); menutup mesej."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "時間が決まり次第、会議の招待をお送りします。",
+       "meaning": {
+        "en": "決まり次第 = as soon as it is decided; humble お送りします.",
+        "ms": "決まり次第 = sebaik sahaja diputuskan; お送りします yang merendah diri."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "では、木曜日にリハーサルを作りましょう。",
+       "meaning": {
+        "en": "リハーサルをする = hold a rehearsal; 作る means make a thing, not do an event.",
+        "ms": "リハーサルをする = mengadakan latihan; 作る bermaksud membuat benda, bukan mengadakan acara."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "You do a rehearsal: リハーサルをしましょう. 作る is for making things, such as slides.",
+        "ms": "Latihan diadakan dengan する: リハーサルをしましょう. 作る untuk membuat benda, seperti slaid."
+       },
+       "fix": "では、木曜日にリハーサルをしましょう。",
+       "review": "A lexical false friend from Malay buat (make/do), not a loanword; false_friend is the closest slip type."
+      },
+      {
+       "text": "ゆきさん、録画をありがとうございました。",
+       "meaning": {
+        "en": "録画をありがとう = thank you for the recording; を names what you thank for.",
+        "ms": "録画をありがとう = terima kasih atas rakaman; を menamakan perkara yang disyukuri."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Malay buat covers both make and do (buat latihan), so 作る feels right. Japanese does a rehearsal: リハーサルをする.",
+      "ms": "Buat dalam bahasa Melayu merangkumi make dan do (buat latihan), jadi 作る terasa betul. Bahasa Jepun menggunakan する: リハーサルをする."
+     }
+    }
+   ]
+  }
+ ]
+}

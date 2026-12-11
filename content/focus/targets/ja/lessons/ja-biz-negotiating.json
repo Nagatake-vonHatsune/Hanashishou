@@ -1,0 +1,1578 @@
+{
+ "id": "ja-biz-negotiating",
+ "group": "business",
+ "icon": "🤝",
+ "order": 7,
+ "title": {
+  "en": "Negotiating: proposals and conditions",
+  "ja": "交渉：提案と条件",
+  "ms": "Rundingan: cadangan dan syarat"
+ },
+ "summary": {
+  "en": "Make a proposal, set conditions, give a little ground and say no softly in Japanese, with the Japanese suppliers and clients of a Japanese company in Malaysia.",
+  "ja": "日本語で提案し、条件をつけ、少し譲歩し、やわらかく断る。マレーシアの日系企業で、日本人の取引先や顧客と交渉します。",
+  "ms": "Buat cadangan, tetapkan syarat, beri sedikit kelonggaran dan tolak dengan lembut dalam bahasa Jepun, bersama pembekal dan pelanggan Jepun bagi syarikat Jepun di Malaysia."
+ },
+ "goal": {
+  "en": "Negotiate a price or terms in Japanese: propose, attach a condition, concede one point, say no without closing the door, and confirm the deal.",
+  "ms": "Berunding tentang harga atau terma dalam bahasa Jepun: mencadang, meletakkan syarat, mengalah pada satu perkara, menolak tanpa menutup pintu, dan mengesahkan perjanjian."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Talk about the deals you make at work. Then two quick pairs and a meeting opening with one slip.",
+    "ms": "Bercakap tentang rundingan yang anda buat di tempat kerja. Kemudian dua pasangan ayat pantas dan satu pembukaan mesyuarat yang ada satu kesilapan."
+   },
+   "teacher": {
+    "en": "Ask: when did you last negotiate something, even at a pasar malam or with a Japanese colleague? What did you say? Keep one example for the wrap-up.",
+    "ms": "Tanya: bila kali terakhir anda berunding tentang sesuatu, walaupun di pasar malam atau dengan rakan sekerja Jepun? Apa yang anda katakan? Simpan satu contoh untuk rumusan."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "jbg-w1",
+     "band": 2,
+     "task": {
+      "en": "Negotiating in Japanese. Answer the three questions with examples from your work.",
+      "ms": "Berunding dalam bahasa Jepun. Jawab tiga soalan dengan contoh daripada kerja anda."
+     },
+     "questions": [
+      "仕事で何を交渉しますか。価格ですか、納期ですか。",
+      "だれと交渉しますか。",
+      "日本語で断るとき、何が難しいですか。"
+     ],
+     "phrases": [
+      "〜を交渉します。",
+      "仕入先と／お客様と",
+      "〜のが難しいです。",
+      "〜はちょっと…。"
+     ],
+     "models": {
+      "2": "仕入先と部品の価格を交渉します。ときどき、お客様と納期も交渉します。日本語で断るのは難しいです。失礼なことを言いたくないからです。",
+      "3": "主に、ペナンとジョホールの仕入先と、価格や納期について交渉しています。お客様と支払い条件の話をすることもあります。日本語で断るのは難しいです。「できません」と言うと強すぎるので、どのくらいやわらかく言えばいいか、いつも迷います。",
+      "4": "交渉の相手はほとんどが仕入先で、価格やリードタイムについて話し合います。お客様との支払い条件の交渉に関わることもあります。一番難しいのは断り方です。はっきり「できません」と言うと角が立ちますが、遠回しに言いすぎると、本当に断っていることが相手に伝わらないこともあります。"
+     }
+    },
+    {
+     "id": "jbg-l01",
+     "kind": "pair",
+     "band": 2,
+     "context": "A sales manager from Tsubame Components gives you a price",
+     "options": [
+      {
+       "text": "そうですか…。こちらの予算より少し高いですね。",
+       "meaning": {
+        "en": "予算より少し高い = a little over our budget; soft, and it keeps the talk going.",
+        "ms": "予算より少し高い = sedikit melebihi bajet kami; lembut, dan perbincangan boleh diteruskan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "高すぎます。",
+       "meaning": {
+        "en": "高すぎます = too expensive; good Japanese, but a flat judgement that can end the talk.",
+        "ms": "高すぎます = terlalu mahal; bahasa Jepun yang betul, tetapi penilaian terus yang boleh menamatkan perbincangan."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but it sounds like a closed door. Soften it: 予算より少し高いですね.",
+        "ms": "Tatabahasanya betul, tetapi kedengaran seperti menutup pintu. Lembutkan: 予算より少し高いですね."
+       },
+       "fix": "そうですか…。こちらの予算より少し高いですね。"
+      }
+     ]
+    },
+    {
+     "id": "jbg-l02",
+     "kind": "pair",
+     "band": 2,
+     "context": "Proposing the length of a contract",
+     "options": [
+      {
+       "text": "6か月の契約をご提案したいと思います。",
+       "meaning": {
+        "en": "6か月 = six months (a length); か月 counts months.",
+        "ms": "6か月 = enam bulan (tempoh); か月 membilang bulan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "6月の契約をご提案したいと思います。",
+       "meaning": {
+        "en": "6月 = June, the month; for a length of time, say 6か月.",
+        "ms": "6月 = Jun, nama bulan; untuk tempoh masa, sebut 6か月."
+       },
+       "verdict": "wrong",
+       "error": "counter",
+       "note": {
+        "en": "6月 is the month of June. To count months, use か月: 6か月の契約, a six-month contract.",
+        "ms": "6月 ialah bulan Jun. Untuk membilang bulan, gunakan か月: 6か月の契約, kontrak enam bulan."
+       },
+       "fix": "6か月の契約をご提案したいと思います。",
+       "review": "6月の契約 is grammatical as 'a June contract'; it is wrong only for the intended six-month length."
+      }
+     ]
+    },
+    {
+     "id": "jbg-l03",
+     "kind": "slip",
+     "band": 2,
+     "context": "Aina, a buyer at Aozora Electronics, opens a price meeting with Tsubame Components",
+     "options": [
+      {
+       "text": "本日はお時間をいただき、ありがとうございます。",
+       "meaning": {
+        "en": "お時間をいただき = thank you for your time; a polite start to a negotiation.",
+        "ms": "お時間をいただき = terima kasih atas masa anda; permulaan rundingan yang sopan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "御社の部品の品質には、とても満足しております。",
+       "meaning": {
+        "en": "満足しております = we are very satisfied; something positive before you ask for more.",
+        "ms": "満足しております = kami sangat berpuas hati; sesuatu yang positif sebelum meminta lebih."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "本日は、価格新しいについてご相談したいと思います。",
+       "meaning": {
+        "en": "新しい価格 = the new price; in Japanese the describing word comes before the noun.",
+        "ms": "新しい価格 = harga baru; dalam bahasa Jepun, kata sifat diletakkan sebelum kata nama."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "The adjective goes before the noun: 新しい価格, not 価格新しい.",
+        "ms": "Kata sifat diletakkan sebelum kata nama: 新しい価格, bukan 価格新しい."
+       },
+       "fix": "本日は、新しい価格についてご相談したいと思います。"
+      },
+      {
+       "text": "来年は、注文を増やすことも考えております。",
+       "meaning": {
+        "en": "注文を増やす = increase our orders; something to offer in return.",
+        "ms": "注文を増やす = menambah pesanan; sesuatu yang boleh ditawarkan sebagai balasan."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "In Malay the adjective follows the noun (harga baru), so 価格新しい feels natural. Japanese puts it first: 新しい価格.",
+      "ms": "Dalam bahasa Melayu kata sifat datang selepas kata nama (harga baru), jadi 価格新しい terasa biasa. Bahasa Jepun meletakkannya dahulu: 新しい価格."
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Listen to a price negotiation. Notice the highlighted phrases, then check what you noticed.",
+    "ms": "Dengar satu rundingan harga. Perhatikan frasa yang ditonjolkan, kemudian semak apa yang anda perasan."
+   },
+   "teacher": {
+    "en": "Play the talk (P). Ask: what does each side give up? Where does Mr Sato say no without saying いいえ?",
+    "ms": "Mainkan perbualan (P). Tanya: apa yang setiap pihak lepaskan? Di mana Encik Sato menolak tanpa menyebut いいえ?"
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "jbg-m1",
+     "title": {
+      "en": "Agreeing a price with a supplier",
+      "ja": "仕入先と価格を決める",
+      "ms": "Bersetuju tentang harga dengan pembekal"
+     },
+     "lines": [
+      {
+       "speaker": "アイナ",
+       "text": "単価18リンギット**でいかがでしょうか**。"
+      },
+      {
+       "speaker": "佐藤さん",
+       "text": "**申し訳ないのですが、それはちょっと厳しいですね。**今年は材料費が**上がっておりまして**。"
+      },
+      {
+       "speaker": "アイナ",
+       "text": "そうですか。**では、**注文を3,000個から5,000個に**増やせば**、いかがですか。"
+      },
+      {
+       "speaker": "佐藤さん",
+       "text": "**それは助かります。**30日以内にお支払い**いただけるのでしたら**、19リンギット**まで下げられます**。"
+      },
+      {
+       "speaker": "アイナ",
+       "text": "30日は**少し難しいかもしれません**。45日**にしていただければ**、19リンギットで**お受けできます**。"
+      },
+      {
+       "speaker": "佐藤さん",
+       "text": "分かりました。**それで結構です。**"
+      },
+      {
+       "speaker": "アイナ",
+       "text": "ありがとうございます。**では、**単価19リンギット、お支払いは45日以内**ということでよろしいでしょうか**。今週中に注文書をお送りします。"
+      }
+     ],
+     "points": [
+      {
+       "en": "Propose: 〜でいかがでしょうか, 〜はどうでしょうか, 〜ば、いかがですか.",
+       "ms": "Mencadang: 〜でいかがでしょうか, 〜はどうでしょうか, 〜ば、いかがですか."
+      },
+      {
+       "en": "Conditions come first (〜ば, 〜たら, 〜でしたら, 〜いただけるのでしたら), then what you offer.",
+       "ms": "Syarat diletakkan dahulu (〜ば, 〜たら, 〜でしたら, 〜いただけるのでしたら), kemudian apa yang anda tawarkan."
+      },
+      {
+       "en": "Give ground: それは助かります, 〜まで下げられます, それで結構です.",
+       "ms": "Beri kelonggaran: それは助かります, 〜まで下げられます, それで結構です."
+      },
+      {
+       "en": "Say no softly: ちょっと厳しいですね, 少し難しいかもしれません. Trail off rather than say いいえ.",
+       "ms": "Menolak dengan lembut: ちょっと厳しいですね, 少し難しいかもしれません. Biarkan ayat tergantung, jangan sebut いいえ."
+      },
+      {
+       "en": "Close and confirm: では、〜ということでよろしいでしょうか, then the next step.",
+       "ms": "Tutup dan sahkan: では、〜ということでよろしいでしょうか, kemudian langkah seterusnya."
+      }
+     ]
+    },
+    {
+     "id": "jbg-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "The supplier asks for RM20 a unit",
+     "prompt": "佐藤さん：「単価20リンギットでお願いしたいのですが。」どの断り方が使えますか。",
+     "options": [
+      {
+       "text": "すみません、20リンギットはちょっと…。",
+       "meaning": {
+        "en": "ちょっと… = a little (trailing off); the unsaid no is clear and polite.",
+        "ms": "ちょっと… = agak (ayat tergantung); 'tidak' yang tidak diucapkan itu jelas dan sopan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "申し訳ありませんが、その価格ですと予算を超えてしまいます。",
+       "meaning": {
+        "en": "予算を超えてしまいます = it goes over our budget; てしまう shows regret.",
+        "ms": "予算を超えてしまいます = ia melebihi bajet kami; てしまう menunjukkan rasa kesal."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "大変恐縮ですが、その価格では社内の承認を得るのは難しいかと存じます。",
+       "meaning": {
+        "en": "難しいかと存じます = I fear it would be hard; humble and indirect, with internal approval as the reason.",
+        "ms": "難しいかと存じます = saya rasa agak sukar; merendah diri dan tidak langsung, dengan kelulusan dalaman sebagai sebab."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "いいえ、20リンギットは高いです。",
+       "meaning": {
+        "en": "いいえ、高いです = no, that's expensive; good Japanese, but a bare no shuts the door.",
+        "ms": "いいえ、高いです = tidak, itu mahal; bahasa Jepun yang betul, tetapi 'tidak' secara terus menutup pintu."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but いいえ plus a flat judgement can end the talk. Apologise and trail off: 20リンギットはちょっと….",
+        "ms": "Tatabahasanya betul, tetapi いいえ dengan penilaian terus boleh menamatkan perbincangan. Minta maaf dan biarkan tergantung: 20リンギットはちょっと…."
+       },
+       "fix": "申し訳ありませんが、20リンギットですと予算を超えてしまいます。"
+      }
+     ]
+    },
+    {
+     "id": "jbg-l05",
+     "kind": "pair",
+     "band": 2,
+     "context": "Adding a condition",
+     "options": [
+      {
+       "text": "5,000個注文すれば、単価を下げていただけますか。",
+       "meaning": {
+        "en": "注文すれば = if we order; する becomes すれば.",
+        "ms": "注文すれば = jika kami memesan; する menjadi すれば."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "5,000個注文するば、単価を下げていただけますか。",
+       "meaning": {
+        "en": "注文するば = a broken ば-form; ば joins すれ, not する.",
+        "ms": "注文するば = bentuk ば yang salah; ば disambung pada すれ, bukan する."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "ば changes the verb's last sound to the e-row: する→すれば, 買う→買えば, 来る→来れば.",
+        "ms": "ば menukar bunyi akhir kata kerja ke baris e: する→すれば, 買う→買えば, 来る→来れば."
+       },
+       "fix": "5,000個注文すれば、単価を下げていただけますか。"
+      }
+     ]
+    },
+    {
+     "id": "jbg-l06",
+     "kind": "spot",
+     "band": 2,
+     "context": "Asking the supplier for a revised quote",
+     "options": [
+      {
+       "text": "新しいクオテーションを送っていただけますか。",
+       "meaning": {
+        "en": "クオテーション = not used in Japanese offices; the word for a quote is 見積もり.",
+        "ms": "クオテーション = tidak digunakan di pejabat Jepun; perkataan untuk sebut harga ialah 見積もり."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "Japanese business does not use クオテーション. Say 見積もり (the document: 見積書).",
+        "ms": "Urusan perniagaan Jepun tidak menggunakan クオテーション. Sebut 見積もり (dokumennya: 見積書)."
+       },
+       "fix": "新しい見積もりを送っていただけますか。",
+       "review": "クオテーション may be understood in some international trading firms, but 見積もり is the only standard word."
+      },
+      {
+       "text": "新しい見積もりを送っていただけますか。",
+       "meaning": {
+        "en": "見積もり = a quote (price estimate); the everyday business word.",
+        "ms": "見積もり = sebut harga; perkataan perniagaan yang biasa."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "改めてお見積もりをお送りいただけますでしょうか。",
+       "meaning": {
+        "en": "改めてお見積もり = a fresh quote, asked politely; お〜いただけますでしょうか is extra soft.",
+        "ms": "改めてお見積もり = sebut harga baru, diminta dengan sopan; お〜いただけますでしょうか sangat lembut."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jbg-l07",
+     "kind": "slip",
+     "band": 3,
+     "context": "Aina replies to Tsubame Components' new offer",
+     "options": [
+      {
+       "text": "新しいご提案、ありがとうございます。",
+       "meaning": {
+        "en": "ご提案 = your proposal; ご makes the other side's offer polite.",
+        "ms": "ご提案 = cadangan anda; ご menjadikan tawaran pihak lain lebih sopan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "単価19リンギットでしたら、お受けできます。",
+       "meaning": {
+        "en": "お受けできます = we can accept (humble); でしたら sets the condition.",
+        "ms": "お受けできます = kami boleh terima (merendah diri); でしたら menetapkan syarat."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "ただ、来年は価格を上がらないでいただけますか。",
+       "meaning": {
+        "en": "上げないで = please don't raise it; a person raises a price, so 上げる, not 上がる.",
+        "ms": "上げないで = tolong jangan naikkan; orang yang menaikkan harga, jadi 上げる, bukan 上がる."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "上がる means 'it rises' and takes no を. To ask someone not to raise the price: 価格を上げないでいただけますか.",
+        "ms": "上がる bermaksud 'naik' dan tidak mengambil を. Untuk meminta seseorang tidak menaikkan harga: 価格を上げないでいただけますか."
+       },
+       "fix": "ただ、来年は価格を上げないでいただけますか。"
+      },
+      {
+       "text": "その点を契約書に入れていただけますか。",
+       "meaning": {
+        "en": "契約書に入れる = put it in the contract; write the condition into the agreement.",
+        "ms": "契約書に入れる = masukkan ke dalam kontrak; tulis syarat itu dalam perjanjian."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Malay uses one root: harga naik, menaikkan harga. Japanese needs two verbs: 価格が上がる (it rises), 価格を上げる (someone raises it).",
+      "ms": "Bahasa Melayu menggunakan satu kata dasar: harga naik, menaikkan harga. Bahasa Jepun memerlukan dua kata kerja: 価格が上がる (naik), 価格を上げる (seseorang menaikkannya)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Eighteen short items: proposing, conditions, giving ground and saying no softly. Read every explanation, even when you are right.",
+    "ms": "Lapan belas soalan ringkas: mencadang, syarat, memberi kelonggaran dan menolak dengan lembut. Baca setiap penerangan, walaupun anda betul."
+   },
+   "teacher": {
+    "en": "For each \"too blunt\" item, ask: would this work at a pasar malam? Would it work with a Japanese supplier? Talk about the difference.",
+    "ms": "Untuk setiap soalan \"terlalu terus terang\", tanya: adakah ini sesuai di pasar malam? Adakah sesuai dengan pembekal Jepun? Bincangkan perbezaannya."
+   },
+   "steps": [
+    {
+     "id": "jbg-l08",
+     "kind": "choice",
+     "band": 2,
+     "context": "Proposing a price",
+     "prompt": "価格を提案します。どの言い方が使えますか。",
+     "options": [
+      {
+       "text": "1個18リンギットでいかがでしょうか。",
+       "meaning": {
+        "en": "〜でいかがでしょうか = how about…; the standard polite way to propose a price.",
+        "ms": "〜でいかがでしょうか = bagaimana dengan…; cara sopan yang biasa untuk mencadangkan harga."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "単価18リンギットをご提案させていただきたいのですが。",
+       "meaning": {
+        "en": "ご提案させていただきたい = we would like to propose; formal and humble.",
+        "ms": "ご提案させていただきたい = kami ingin mencadangkan; formal dan merendah diri."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "単価18リンギットでご検討いただくことは可能でしょうか。",
+       "meaning": {
+        "en": "ご検討いただくことは可能でしょうか = could you consider it; invites a yes without pressure.",
+        "ms": "ご検討いただくことは可能でしょうか = bolehkah anda mempertimbangkannya; mengajak 'ya' tanpa tekanan."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "1個18リンギットにいかがでしょうか。",
+       "meaning": {
+        "en": "18リンギットで = at RM18; a proposed price takes で, not に.",
+        "ms": "18リンギットで = pada harga RM18; harga yang dicadangkan mengambil で, bukan に."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "The price you propose takes で: 18リンギットでいかがでしょうか.",
+        "ms": "Harga yang dicadangkan mengambil で: 18リンギットでいかがでしょうか."
+       },
+       "fix": "1個18リンギットでいかがでしょうか。"
+      }
+     ]
+    },
+    {
+     "id": "jbg-l09",
+     "kind": "pair",
+     "band": 2,
+     "context": "A client at Hoshizora Trading asks for a 20% discount",
+     "options": [
+      {
+       "text": "申し訳ございませんが、20%のお値引きはちょっと難しいです。",
+       "meaning": {
+        "en": "ちょっと難しい = rather difficult; the polite Japanese way of saying no.",
+        "ms": "ちょっと難しい = agak sukar; cara sopan orang Jepun untuk berkata tidak."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "20%は無理です。",
+       "meaning": {
+        "en": "無理です = impossible; good Japanese, but far too strong for a client.",
+        "ms": "無理です = mustahil; bahasa Jepun yang betul, tetapi terlalu keras untuk pelanggan."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but 無理です slams the door on a client. Apologise and say ちょっと難しいです.",
+        "ms": "Tatabahasanya betul, tetapi 無理です menutup pintu kepada pelanggan. Minta maaf dan sebut ちょっと難しいです."
+       },
+       "fix": "申し訳ございませんが、20%のお値引きはちょっと難しいです。"
+      }
+     ]
+    },
+    {
+     "id": "jbg-l10",
+     "kind": "spot",
+     "band": 3,
+     "context": "Offering a lower price for a longer contract",
+     "options": [
+      {
+       "text": "3年契約でしたら、価格を下がることができます。",
+       "meaning": {
+        "en": "下げる = lower something; with を and someone acting, not 下がる (fall).",
+        "ms": "下げる = menurunkan sesuatu; dengan を dan pelaku, bukan 下がる (turun)."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "下がる means 'it falls' and takes no を. You lower the price: 価格を下げることができます.",
+        "ms": "下がる bermaksud 'turun' dan tidak mengambil を. Anda menurunkan harga: 価格を下げることができます."
+       },
+       "fix": "3年契約でしたら、価格を下げることができます。"
+      },
+      {
+       "text": "3年契約でしたら、価格を下げることができます。",
+       "meaning": {
+        "en": "3年契約でしたら = if it is a three-year contract; でしたら is a polite condition.",
+        "ms": "3年契約でしたら = jika kontrak tiga tahun; でしたら ialah syarat yang sopan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "3年契約を結んでいただけるのでしたら、価格の引き下げを検討いたします。",
+       "meaning": {
+        "en": "引き下げを検討いたします = we will consider a reduction; humble, and careful not to over-promise.",
+        "ms": "引き下げを検討いたします = kami akan mempertimbangkan penurunan; merendah diri dan berhati-hati agar tidak terlalu berjanji."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "id": "jbg-l11",
+     "kind": "choice",
+     "band": 3,
+     "context": "Setting a condition for free delivery",
+     "prompt": "送料無料の条件を伝えます。どれが使えますか。",
+     "options": [
+      {
+       "text": "1,000個以上注文していただければ、送料は無料です。",
+       "meaning": {
+        "en": "注文していただければ = if you order (for us); a polite condition.",
+        "ms": "注文していただければ = jika anda memesan; syarat yang sopan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "1,000個以上のご注文でしたら、送料は弊社で負担いたします。",
+       "meaning": {
+        "en": "弊社で負担いたします = our company will bear the cost; humble and businesslike.",
+        "ms": "弊社で負担いたします = syarikat kami akan menanggung kos; merendah diri dan profesional."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "ご注文が1,000個を超える場合に限り、送料無料で対応させていただきます。",
+       "meaning": {
+        "en": "〜場合に限り = only when; a firm, formal limit on the offer.",
+        "ms": "〜場合に限り = hanya apabila; had yang tegas dan formal pada tawaran."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "1,000つ以上注文していただければ、送料は無料です。",
+       "meaning": {
+        "en": "1,000個 = 1,000 pieces; つ counts only up to ten, so use 個.",
+        "ms": "1,000個 = 1,000 biji; つ hanya membilang hingga sepuluh, jadi gunakan 個."
+       },
+       "verdict": "wrong",
+       "error": "counter",
+       "note": {
+        "en": "The つ counter stops at ten (とお). For more items, use 個: 1,000個.",
+        "ms": "Penjodoh bilangan つ berhenti pada sepuluh (とお). Untuk lebih banyak barang, gunakan 個: 1,000個."
+       },
+       "fix": "1,000個以上注文していただければ、送料は無料です。"
+      }
+     ]
+    },
+    {
+     "id": "jbg-l12",
+     "kind": "pair",
+     "band": 2,
+     "context": "Asking for time to think",
+     "options": [
+      {
+       "text": "社内で検討して、明日お返事してもよろしいでしょうか。",
+       "meaning": {
+        "en": "社内で検討して = after discussing it internally; asks for time politely.",
+        "ms": "社内で検討して = selepas berbincang di dalam syarikat; meminta masa dengan sopan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "考えます。待ってください。",
+       "meaning": {
+        "en": "待ってください = please wait; good Japanese, but it sounds like an order.",
+        "ms": "待ってください = sila tunggu; bahasa Jepun yang betul, tetapi kedengaran seperti arahan."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but it tells the other side what to do. Ask instead: 明日お返事してもよろしいでしょうか.",
+        "ms": "Tatabahasanya betul, tetapi ia menyuruh pihak lain. Sebaliknya, minta: 明日お返事してもよろしいでしょうか."
+       },
+       "fix": "社内で検討して、明日お返事してもよろしいでしょうか。"
+      }
+     ]
+    },
+    {
+     "id": "jbg-l13",
+     "kind": "slip",
+     "band": 2,
+     "context": "Faiz, a sales executive at Aozora Electronics, tells a Japanese client the price must go up",
+     "options": [
+      {
+       "text": "いつもご注文いただき、ありがとうございます。",
+       "meaning": {
+        "en": "いつもご注文いただき = thank you for your regular orders; a warm start.",
+        "ms": "いつもご注文いただき = terima kasih atas pesanan anda selama ini; permulaan yang mesra."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "実は、先月から材料費が上がります。",
+       "meaning": {
+        "en": "上がっています = has gone up and stays up; 先月から needs 〜ている.",
+        "ms": "上がっています = sudah naik dan kekal tinggi; 先月から memerlukan 〜ている."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "A change that started last month and still holds takes 〜ている: 先月から材料費が上がっています.",
+        "ms": "Perubahan yang bermula bulan lalu dan masih berterusan mengambil 〜ている: 先月から材料費が上がっています."
+       },
+       "fix": "実は、先月から材料費が上がっています。"
+      },
+      {
+       "text": "そのため、来月から単価を少し上げさせていただきたいのですが。",
+       "meaning": {
+        "en": "上げさせていただきたい = we would like (your leave) to raise it; soft for bad news.",
+        "ms": "上げさせていただきたい = kami ingin (dengan izin anda) menaikkannya; lembut untuk berita buruk."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "19.5リンギットでいかがでしょうか。",
+       "meaning": {
+        "en": "19.5リンギットで = at RM19.50; a modest figure to discuss.",
+        "ms": "19.5リンギットで = pada harga RM19.50; angka sederhana untuk dibincangkan."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Malay says sejak bulan lalu harga naik, and naik never changes. In Japanese, a rise that started and still holds needs 上がっている.",
+      "ms": "Bahasa Melayu menyebut 'sejak bulan lalu harga naik', dan 'naik' tidak berubah. Dalam bahasa Jepun, kenaikan yang bermula dan masih berterusan memerlukan 上がっている."
+     }
+    },
+    {
+     "id": "jbg-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "Giving a little ground on price",
+     "prompt": "少し譲歩します。どの言い方が使えますか。",
+     "options": [
+      {
+       "text": "分かりました。では、少しだけ値引きします。",
+       "meaning": {
+        "en": "少しだけ値引きします = we'll take a little off; a small, clear concession.",
+        "ms": "少しだけ値引きします = kami beri potongan sedikit; kelonggaran kecil yang jelas."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "19リンギットまででしたら下げられますが、それ以上は難しいです。",
+       "meaning": {
+        "en": "19リンギットまで = down as far as RM19; まで marks the limit of the concession.",
+        "ms": "19リンギットまで = turun hingga RM19; まで menandakan had kelonggaran."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "その代わり、送料はサービスさせていただきます。",
+       "meaning": {
+        "en": "サービス = here, free of charge; in Japanese sales talk it means 'thrown in free'.",
+        "ms": "サービス = di sini, percuma; dalam urusan jualan Jepun ia bermaksud 'diberi percuma'."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "19リンギットまでに下げられますが、それ以上は難しいです。",
+       "meaning": {
+        "en": "まで = as far as (a limit); までに means 'by' (a deadline), so it is wrong here.",
+        "ms": "まで = hingga (had); までに bermaksud 'sebelum' (tarikh akhir), jadi salah di sini."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "For a price limit, use まで: 19リンギットまで下げられます. までに is for deadlines: 金曜日までに.",
+        "ms": "Untuk had harga, gunakan まで: 19リンギットまで下げられます. までに untuk tarikh akhir: 金曜日までに."
+       },
+       "fix": "19リンギットまでなら下げられますが、それ以上は難しいです。"
+      }
+     ]
+    },
+    {
+     "id": "jbg-l15",
+     "kind": "pair",
+     "band": 3,
+     "context": "The client wants 8% off; you can give 3%, no more",
+     "options": [
+      {
+       "text": "3%までしかお値引きできません。",
+       "meaning": {
+        "en": "しか〜ません = only (and no more); しか always pairs with a negative verb.",
+        "ms": "しか〜ません = hanya (tidak lebih); しか sentiasa berpasangan dengan kata kerja negatif."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "3%までしかお値引きできます。",
+       "meaning": {
+        "en": "しか…できます = a broken pair; しか always needs a negative verb, できません.",
+        "ms": "しか…できます = pasangan yang salah; しか sentiasa memerlukan kata kerja negatif, できません."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "しか means 'only' but needs a negative verb: 3%までしかできません. Or say 3%まででしたらできます.",
+        "ms": "しか bermaksud 'hanya' tetapi memerlukan kata kerja negatif: 3%までしかできません. Atau sebut 3%まででしたらできます."
+       },
+       "fix": "3%までしかお値引きできません。"
+      }
+     ]
+    },
+    {
+     "id": "jbg-l16",
+     "kind": "spot",
+     "band": 3,
+     "context": "Inviting a supplier to bid for next year's contract",
+     "options": [
+      {
+       "text": "来年の契約のテンダーに参加していただけますか。",
+       "meaning": {
+        "en": "テンダー = not a bid in Japanese; a tender for a contract is 入札.",
+        "ms": "テンダー = bukan bidaan dalam bahasa Jepun; tender untuk kontrak ialah 入札."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "In Japanese, テンダー does not mean a bid (think テンダーロイン, tender meat). A tender is 入札.",
+        "ms": "Dalam bahasa Jepun, テンダー bukan bidaan (seperti テンダーロイン, daging lembut). Tender ialah 入札."
+       },
+       "fix": "来年の契約の入札に参加していただけますか。"
+      },
+      {
+       "text": "来年の契約の入札に参加していただけますか。",
+       "meaning": {
+        "en": "入札 = a tender (bid); the standard business word.",
+        "ms": "入札 = tender (bidaan); perkataan perniagaan yang standard."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "来年度の契約につきまして、入札へのご参加をご検討いただけますでしょうか。",
+       "meaning": {
+        "en": "ご参加をご検討いただけますでしょうか = would you consider taking part; formal and very polite.",
+        "ms": "ご参加をご検討いただけますでしょうか = sudikah anda mempertimbangkan untuk menyertai; formal dan sangat sopan."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "id": "jbg-l17",
+     "kind": "choice",
+     "band": 3,
+     "context": "The client wants delivery by Friday",
+     "prompt": "お客様：「金曜日までに納品していただけますか。」どの答えが使えますか。",
+     "options": [
+      {
+       "text": "すみません、金曜日はちょっと難しいです。",
+       "meaning": {
+        "en": "金曜日はちょっと難しい = Friday is rather difficult; a soft no.",
+        "ms": "金曜日はちょっと難しい = Jumaat agak sukar; penolakan yang lembut."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "あいにく金曜日は難しいのですが、来週の水曜日でしたら間に合います。",
+       "meaning": {
+        "en": "あいにく = unfortunately; then でしたら offers another date, so the door stays open.",
+        "ms": "あいにく = malangnya; kemudian でしたら menawarkan tarikh lain, jadi pintu masih terbuka."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "金曜日？それは無理です。",
+       "meaning": {
+        "en": "それは無理です = that's impossible; good Japanese, but cold and final to a client.",
+        "ms": "それは無理です = itu mustahil; bahasa Jepun yang betul, tetapi dingin dan muktamad kepada pelanggan."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but it sounds final. Use あいにく and offer another day: 水曜日でしたら間に合います.",
+        "ms": "Tatabahasanya betul, tetapi kedengaran muktamad. Gunakan あいにく dan tawarkan hari lain: 水曜日でしたら間に合います."
+       },
+       "fix": "あいにく金曜日は難しいのですが、来週の水曜日でしたら間に合います。"
+      }
+     ]
+    },
+    {
+     "id": "jbg-l18",
+     "kind": "slip",
+     "band": 3,
+     "context": "Hafiz closes the deal with a client from Hoshizora Trading",
+     "options": [
+      {
+       "text": "では、単価19リンギット、お支払いは45日以内ということで。",
+       "meaning": {
+        "en": "〜ということで = so we have…; sums up the agreed terms.",
+        "ms": "〜ということで = jadi kita sudah…; merumuskan syarat yang dipersetujui."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "これで合意ということでよろしいでしょうか。",
+       "meaning": {
+        "en": "合意ということでよろしいでしょうか = can we take it as agreed; a polite final check.",
+        "ms": "合意ということでよろしいでしょうか = bolehkah kita anggap sudah setuju; semakan akhir yang sopan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "契約書は来週の月曜日までにお送りになります。",
+       "meaning": {
+        "en": "お送りします = I will send (humble); お〜になる raises the doer, so not for yourself.",
+        "ms": "お送りします = saya akan hantar (merendah diri); お〜になる meninggikan pelaku, jadi bukan untuk diri sendiri."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "お〜になる is respectful, for the client's actions. For your own sending, use the humble お送りします.",
+        "ms": "お〜になる ialah bentuk hormat untuk perbuatan pelanggan. Untuk penghantaran anda sendiri, gunakan bentuk merendah diri お送りします."
+       },
+       "fix": "契約書は来週の月曜日までにお送りします。"
+      },
+      {
+       "text": "柔軟にご対応いただき、ありがとうございました。",
+       "meaning": {
+        "en": "柔軟にご対応いただき = thank you for being flexible; a gracious close.",
+        "ms": "柔軟にご対応いただき = terima kasih kerana bersikap fleksibel; penutup yang bersopan."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ],
+     "l1": {
+      "en": "Malay shows respect with words like tuan and sila, and verbs never change. お〜になる sounds polite, so it slips onto your own actions.",
+      "ms": "Bahasa Melayu menunjukkan hormat dengan perkataan seperti tuan dan sila, dan kata kerja tidak berubah. お〜になる kedengaran sopan, jadi ia tersalah digunakan untuk perbuatan sendiri."
+     }
+    },
+    {
+     "id": "jbg-l19",
+     "kind": "pair",
+     "band": 2,
+     "context": "Asking for the supplier's best price",
+     "options": [
+      {
+       "text": "いくらまで下げていただけますか。",
+       "meaning": {
+        "en": "いくらまで = down to how much; asks for their lowest price politely.",
+        "ms": "いくらまで = hingga berapa; bertanya harga terendah mereka dengan sopan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "いくらまで下げるていただけますか。",
+       "meaning": {
+        "en": "下げて = the て-form; ていただけますか follows the て-form, not the dictionary form.",
+        "ms": "下げて = bentuk て; ていただけますか mengikut bentuk て, bukan bentuk kamus."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "〜ていただけますか joins the て-form: 下げる→下げて→下げていただけますか.",
+        "ms": "〜ていただけますか disambung pada bentuk て: 下げる→下げて→下げていただけますか."
+       },
+       "fix": "いくらまで下げていただけますか。"
+      }
+     ]
+    },
+    {
+     "id": "jbg-l20",
+     "kind": "choice",
+     "band": 4,
+     "context": "The client asks for another 2% off",
+     "prompt": "お客様：「あと2%、お値引きいただけませんか。」どの断り方が使えますか。",
+     "options": [
+      {
+       "text": "すみません、これ以上は下げられません。",
+       "meaning": {
+        "en": "これ以上は下げられません = we can't go any lower; clear, with an apology.",
+        "ms": "これ以上は下げられません = kami tidak boleh turun lagi; jelas, dengan permohonan maaf."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "申し訳ございませんが、この価格が精一杯でございます。",
+       "meaning": {
+        "en": "精一杯 = the best we can do; firm but warm.",
+        "ms": "精一杯 = yang terbaik yang kami mampu; tegas tetapi mesra."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "ご期待に沿えず心苦しいのですが、これ以上のお値引きはいたしかねます。",
+       "meaning": {
+        "en": "いたしかねます = we are unable to (very formal); かねる already means 'cannot'.",
+        "ms": "いたしかねます = kami tidak dapat (sangat formal); かねる sudah bermaksud 'tidak boleh'."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "申し訳ございませんが、これ以上のお値引きはいたしかねません。",
+       "meaning": {
+        "en": "かねません = might well happen; the negative flips the meaning to the opposite.",
+        "ms": "かねません = mungkin berlaku; bentuk negatif menterbalikkan makna kepada sebaliknya."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "〜かねます already means 'cannot'. 〜かねません means 'might well', the opposite. Say いたしかねます.",
+        "ms": "〜かねます sudah bermaksud 'tidak boleh'. 〜かねません bermaksud 'mungkin sekali', iaitu sebaliknya. Sebut いたしかねます."
+       },
+       "fix": "申し訳ございませんが、これ以上のお値引きはいたしかねます。"
+      }
+     ]
+    },
+    {
+     "id": "jbg-l21",
+     "kind": "spot",
+     "band": 3,
+     "context": "Saying when you will reply",
+     "options": [
+      {
+       "text": "金曜日まで、お返事いたします。",
+       "meaning": {
+        "en": "までに = by (a deadline); まで means 'until', as if you replied all week.",
+        "ms": "までに = sebelum (tarikh akhir); まで bermaksud 'sehingga', seolah-olah anda membalas sepanjang minggu."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "A one-off action before a deadline takes までに: 金曜日までにお返事します. まで is for something that continues.",
+        "ms": "Perbuatan sekali sebelum tarikh akhir mengambil までに: 金曜日までにお返事します. まで untuk sesuatu yang berterusan."
+       },
+       "fix": "金曜日までにお返事いたします。"
+      },
+      {
+       "text": "金曜日までにお返事します。",
+       "meaning": {
+        "en": "金曜日までに = by Friday; the reply comes no later than Friday.",
+        "ms": "金曜日までに = sebelum Jumaat; jawapan diberi selewat-lewatnya pada hari Jumaat."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "社内で検討のうえ、金曜日までにご連絡いたします。",
+       "meaning": {
+        "en": "検討のうえ = after considering it; formal, and shows the decision is taken with care.",
+        "ms": "検討のうえ = selepas mempertimbangkannya; formal, dan menunjukkan keputusan dibuat dengan teliti."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "id": "jbg-l22",
+     "kind": "pair",
+     "band": 2,
+     "context": "The supplier asks for payment within 30 days",
+     "options": [
+      {
+       "text": "30日以内ですと、ちょっと厳しいかもしれません。",
+       "meaning": {
+        "en": "厳しいかもしれません = it might be tough; the 'might' softens the no.",
+        "ms": "厳しいかもしれません = mungkin agak sukar; 'mungkin' melembutkan penolakan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "30日はだめです。",
+       "meaning": {
+        "en": "だめです = no good; good Japanese, but it sounds like scolding in a negotiation.",
+        "ms": "だめです = tidak boleh; bahasa Jepun yang betul, tetapi kedengaran seperti memarahi dalam rundingan."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but だめ sounds like scolding. Say ちょっと厳しいかもしれません and give a reason.",
+        "ms": "Tatabahasanya betul, tetapi だめ kedengaran seperti memarahi. Sebut ちょっと厳しいかもしれません dan beri sebab."
+       },
+       "fix": "30日以内ですと、ちょっと厳しいかもしれません。"
+      }
+     ]
+    },
+    {
+     "id": "jbg-l23",
+     "kind": "slip",
+     "band": 3,
+     "context": "Aina asks Tsubame Components for samples of a new connector first",
+     "options": [
+      {
+       "text": "契約の前に、サンプルを送っていただけますか。",
+       "meaning": {
+        "en": "送っていただけますか = could you send; a polite request for samples.",
+        "ms": "送っていただけますか = bolehkah anda menghantar; permintaan sopan untuk sampel."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "コネクターのサンプルを3枚お願いします。",
+       "meaning": {
+        "en": "3個 = three (small objects); 枚 counts flat things like paper, not connectors.",
+        "ms": "3個 = tiga (objek kecil); 枚 membilang benda nipis seperti kertas, bukan penyambung."
+       },
+       "verdict": "wrong",
+       "error": "counter",
+       "note": {
+        "en": "枚 is for flat, thin things: paper, plates, shirts. Small solid objects like connectors take 個: 3個.",
+        "ms": "枚 untuk benda nipis dan rata: kertas, pinggan, baju. Objek kecil yang padat seperti penyambung mengambil 個: 3個."
+       },
+       "fix": "コネクターのサンプルを3個お願いします。"
+      },
+      {
+       "text": "弊社の生産ラインで1週間テストさせていただきたいのですが。",
+       "meaning": {
+        "en": "テストさせていただきたい = we would like to test (with your leave); humble and clear.",
+        "ms": "テストさせていただきたい = kami ingin menguji (dengan izin anda); merendah diri dan jelas."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "問題がなければ、すぐに発注いたします。",
+       "meaning": {
+        "en": "発注いたします = we will place the order (humble); the reward for their help.",
+        "ms": "発注いたします = kami akan membuat pesanan (merendah diri); ganjaran atas bantuan mereka."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Malay often drops the counter (tiga sampel), so the Japanese one is a guess. Japanese chooses by shape: 個 for small objects, 枚 for flat ones.",
+      "ms": "Bahasa Melayu sering menggugurkan penjodoh bilangan (tiga sampel), jadi penjodoh bilangan Jepun hanya tekaan. Bahasa Jepun memilih mengikut bentuk: 個 untuk objek kecil, 枚 untuk benda rata."
+     }
+    },
+    {
+     "id": "jbg-l24",
+     "kind": "choice",
+     "band": 3,
+     "context": "Linking a lower price to early payment",
+     "prompt": "前払いと値引きを結びつけます。どれが使えますか。",
+     "options": [
+      {
+       "text": "前払いしていただければ、値引きできます。",
+       "meaning": {
+        "en": "前払い = payment in advance; ていただければ makes the condition polite.",
+        "ms": "前払い = bayaran pendahuluan; ていただければ menjadikan syarat itu sopan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "前払いでしたら、その分お値引きいたします。",
+       "meaning": {
+        "en": "その分 = by that amount; links the discount directly to the early payment.",
+        "ms": "その分 = sebanyak itu; menghubungkan diskaun terus dengan bayaran awal."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "前払いをお約束いただけるのであれば、価格面で譲歩させていただきます。",
+       "meaning": {
+        "en": "価格面で譲歩 = give ground on price; formal, with the condition first.",
+        "ms": "価格面で譲歩 = memberi kelonggaran dari segi harga; formal, dengan syarat diletakkan dahulu."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "アドバンスで払っていただければ、値引きできます。",
+       "meaning": {
+        "en": "アドバンス = not used for paying in advance; Japanese says 前払い.",
+        "ms": "アドバンス = tidak digunakan untuk bayaran pendahuluan; bahasa Jepun menyebut 前払い."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "アドバンス is not a payment word in Japanese. Payment in advance is 前払い; a deposit is 前金 or 手付金.",
+        "ms": "アドバンス bukan perkataan pembayaran dalam bahasa Jepun. Bayaran pendahuluan ialah 前払い; deposit ialah 前金 atau 手付金."
+       },
+       "fix": "前払いしていただければ、値引きできます。",
+       "review": "アドバンス may be understood by a few people in finance, but it is not the standard word for prepayment."
+      }
+     ]
+    },
+    {
+     "id": "jbg-l25",
+     "kind": "pair",
+     "band": 4,
+     "context": "The talks are stuck",
+     "options": [
+      {
+       "text": "本日はこのあたりにして、来週改めてご相談させていただけますか。",
+       "meaning": {
+        "en": "このあたりにして = let's stop about here; ends the day without ending the deal.",
+        "ms": "このあたりにして = setakat ini dahulu; menamatkan hari itu tanpa menamatkan urusan."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "もうやめましょう。御社の要求は無理です。",
+       "meaning": {
+        "en": "もうやめましょう = let's stop now; good Japanese, but it blames them and can end the deal.",
+        "ms": "もうやめましょう = mari berhenti sekarang; bahasa Jepun yang betul, tetapi menyalahkan mereka dan boleh menamatkan urusan."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but it blames the other side. Pause instead: 本日はこのあたりにして、来週改めてご相談させていただけますか.",
+        "ms": "Tatabahasanya betul, tetapi ia menyalahkan pihak lain. Berhenti seketika: 本日はこのあたりにして、来週改めてご相談させていただけますか."
+       },
+       "fix": "本日はこのあたりにして、来週改めてご相談させていただけますか。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now speak for longer: two short negotiations. Use the questions as a guide and say no softly at least once.",
+    "ms": "Sekarang bercakap lebih lama: dua rundingan ringkas. Gunakan soalan sebagai panduan dan tolak dengan lembut sekurang-kurangnya sekali."
+   },
+   "teacher": {
+    "en": "Pairs: give each side a secret limit on a card (for example, buyer max +3%, supplier min +5%). Swap roles for the second task.",
+    "ms": "Berpasangan: beri setiap pihak had rahsia pada kad (contohnya, pembeli maksimum +3%, pembekal minimum +5%). Tukar peranan untuk tugasan kedua."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "jbg-f1",
+     "band": 3,
+     "task": {
+      "en": "You buy packaging from a Japanese supplier in Penang. They want an 8% price increase; your budget allows 3%. Propose, add a condition, give a little ground and close.",
+      "ms": "Anda membeli bahan pembungkusan daripada pembekal Jepun di Pulau Pinang. Mereka mahu kenaikan harga 8%; bajet anda membenarkan 3%. Cadangkan, letakkan syarat, beri sedikit kelonggaran dan tutup."
+     },
+     "questions": [
+      "8%の値上げに、「いいえ」と言わずにどう答えますか。",
+      "何を提案しますか。条件は何ですか。",
+      "最後に、合意をどう確認しますか。"
+     ],
+     "phrases": [
+      "〜ですと、予算を超えてしまいます。",
+      "〜ば、いかがでしょうか。",
+      "〜でしたら、",
+      "〜までなら対応できますが、それ以上は難しいです。",
+      "では、〜ということでよろしいでしょうか。"
+     ],
+     "models": {
+      "2": "ご説明ありがとうございます。すみません、8%はちょっと高いです。価格を1年間変えないでいただければ、3%までなら大丈夫です。いかがでしょうか。",
+      "3": "値上げの理由をご説明いただき、ありがとうございます。申し訳ありませんが、8%ですと予算を超えてしまいます。1年契約を結べば、いかがでしょうか。価格を12か月固定していただけるのでしたら、3%まで対応できます。では、3%で1年間ということでよろしいでしょうか。今週中に注文書をお送りします。",
+      "4": "材料費が上がっていることは十分承知しておりますし、今後もぜひお取引を続けたいと考えております。ただ、8%となりますと、弊社としては到底対応しかねる水準です。一定の発注量をお約束したうえで、1年契約を結ぶというのはいかがでしょうか。12か月間価格を据え置いていただけるのであれば、4%までは譲歩させていただきますが、それが精一杯でございます。この条件でご検討いただけますでしょうか。"
+     }
+    },
+    {
+     "id": "jbg-f2",
+     "kind": "spot",
+     "band": 3,
+     "context": "A delivery was two weeks late; you ask the supplier to cover the extra cost",
+     "options": [
+      {
+       "text": "納品の遅れで発生した費用を、御社にクレームしたいと思います。",
+       "meaning": {
+        "en": "クレーム = a complaint in Japanese, not a claim for money; use 請求 or ご負担.",
+        "ms": "クレーム = aduan dalam bahasa Jepun, bukan tuntutan wang; gunakan 請求 atau ご負担."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "In Japanese, クレーム means a complaint. To claim money, say 請求する, or ask them to bear it: ご負担いただけないでしょうか.",
+        "ms": "Dalam bahasa Jepun, クレーム bermaksud aduan. Untuk menuntut wang, sebut 請求する, atau minta mereka menanggungnya: ご負担いただけないでしょうか."
+       },
+       "fix": "納品の遅れで発生した費用を、御社に請求させていただきたいのですが。"
+      },
+      {
+       "text": "納品の遅れで発生した費用を、御社に請求させていただきたいのですが。",
+       "meaning": {
+        "en": "請求させていただきたい = we would like to charge you; firm but polite.",
+        "ms": "請求させていただきたい = kami ingin mengenakan caj kepada anda; tegas tetapi sopan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "納品の遅延により発生した追加費用につきましては、御社にご負担いただけないでしょうか。",
+       "meaning": {
+        "en": "ご負担いただけないでしょうか = could you bear the cost; a request, not a demand.",
+        "ms": "ご負担いただけないでしょうか = bolehkah anda menanggung kos; permintaan, bukan tuntutan."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "jbg-f3",
+     "band": 4,
+     "task": {
+      "en": "A client at Hoshizora Trading in Tokyo asks for a 10% discount and delivery in two weeks. You can do one, not both. Say no softly to one and offer a trade-off.",
+      "ms": "Pelanggan di Hoshizora Trading, Tokyo, meminta diskaun 10% dan penghantaran dalam masa dua minggu. Anda boleh tunaikan satu sahaja. Tolak satu dengan lembut dan tawarkan pertukaran."
+     },
+     "questions": [
+      "どちらのご要望を受けて、どちらを断りますか。",
+      "話を閉ざさずに、どう断りますか。",
+      "代わりに何をお願いしますか。"
+     ],
+     "phrases": [
+      "ご期待に沿えず心苦しいのですが、",
+      "〜はいたしかねます。",
+      "〜ていただけるのであれば、〜させていただきます。",
+      "〜という条件でしたら、",
+      "本日はこのあたりにして、"
+     ],
+     "models": {
+      "2": "ご注文ありがとうございます。2週間で納品できます。でも、10%の値引きはちょっと難しいです。すみません。3%でしたら大丈夫です。いかがでしょうか。",
+      "3": "ご要望ありがとうございます。2週間での納品は、何とか対応できます。ただ、同時に10%のお値引きとなりますと、申し訳ありませんが難しいです。納期を4週間にしていただければ、10%のお値引きも検討できます。どちらがよろしいでしょうか。",
+      "4": "この度は大口のご注文をいただき、誠にありがとうございます。2週間での納品につきましては、生産ラインを調整して対応させていただきます。ただ、ご期待に沿えず心苦しいのですが、それに加えて10%のお値引きとなりますと、弊社としてはいたしかねます。納期を1か月いただけるのであれば、10%のお値引きも可能です。社内でご検討いただき、改めてご相談させていただけますでしょうか。"
+     }
+    },
+    {
+     "id": "jbg-f4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Saying no politely to payment in 60 days",
+     "options": [
+      {
+       "text": "60日のお支払いは、御社としては難しいです。",
+       "meaning": {
+        "en": "弊社 = our company; 御社 is the other side's company, so this says it is hard for them.",
+        "ms": "弊社 = syarikat kami; 御社 ialah syarikat pihak lain, jadi ayat ini bermaksud sukar bagi mereka."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "御社 means your company; 弊社 means ours. For your own side's position, say 弊社としては.",
+        "ms": "御社 bermaksud syarikat anda; 弊社 bermaksud syarikat kami. Untuk pendirian pihak sendiri, sebut 弊社としては."
+       },
+       "fix": "60日のお支払いは、弊社としては難しいです。"
+      },
+      {
+       "text": "すみません、60日はちょっと難しいです。",
+       "meaning": {
+        "en": "ちょっと難しい = rather difficult; a short, soft no.",
+        "ms": "ちょっと難しい = agak sukar; penolakan yang ringkas dan lembut."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "申し訳ありませんが、60日のお支払いは、弊社としては難しいです。",
+       "meaning": {
+        "en": "弊社としては = for our company; the humble 'our side', so the no is about policy.",
+        "ms": "弊社としては = bagi syarikat kami; 'pihak kami' yang merendah diri, jadi penolakan itu kerana dasar."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "Look back at today's rules, then do the five-item exit check.",
+    "ms": "Lihat semula peraturan hari ini, kemudian buat semakan akhir lima soalan."
+   },
+   "teacher": {
+    "en": "Go back to the warm-up example. Ask the room how the same deal would sound with a Japanese supplier, using today's phrases.",
+    "ms": "Kembali kepada contoh semasa memanaskan badan. Tanya kelas bagaimana urusan yang sama akan kedengaran dengan pembekal Jepun, menggunakan frasa hari ini."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "jbg-m2",
+     "title": {
+      "en": "Today's five rules",
+      "ja": "今日の5つのルール",
+      "ms": "Lima peraturan hari ini"
+     },
+     "points": [
+      {
+       "en": "Propose with 〜でいかがでしょうか (a price takes で) or ご提案させていただきたいのですが.",
+       "ms": "Mencadang dengan 〜でいかがでしょうか (harga mengambil で) atau ご提案させていただきたいのですが."
+      },
+      {
+       "en": "Conditions first, in the right form: すれば, 注文していただければ, 〜でしたら.",
+       "ms": "Syarat dahulu, dalam bentuk yang betul: すれば, 注文していただければ, 〜でしたら."
+      },
+      {
+       "en": "Limits and deadlines: 19リンギットまで (as far as), 金曜日までに (by); しか takes a negative verb.",
+       "ms": "Had dan tarikh akhir: 19リンギットまで (hingga), 金曜日までに (sebelum); しか mengambil kata kerja negatif."
+      },
+      {
+       "en": "Say no without closing the door: ちょっと難しいです, あいにく, いたしかねます, not 無理です or だめです.",
+       "ms": "Menolak tanpa menutup pintu: ちょっと難しいです, あいにく, いたしかねます, bukan 無理です atau だめです."
+      },
+      {
+       "en": "Get the words right: 価格を上げる / 価格が上がる; 6か月, 1,000個; 見積もり, 入札, 請求 (not クオテーション, テンダー, クレーム).",
+       "ms": "Gunakan perkataan yang betul: 価格を上げる / 価格が上がる; 6か月, 1,000個; 見積もり, 入札, 請求 (bukan クオテーション, テンダー, クレーム)."
+      }
+     ]
+    },
+    {
+     "id": "jbg-e1",
+     "kind": "pair",
+     "band": 2,
+     "context": "Answering a high price",
+     "options": [
+      {
+       "text": "申し訳ありませんが、予算を少し超えてしまいます。",
+       "meaning": {
+        "en": "予算を少し超えてしまいます = it is a little over our budget; apologetic and soft.",
+        "ms": "予算を少し超えてしまいます = ia sedikit melebihi bajet kami; dengan maaf dan lembut."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "その価格は高すぎます。",
+       "meaning": {
+        "en": "高すぎます = too expensive; good Japanese, but it shuts the door on the supplier.",
+        "ms": "高すぎます = terlalu mahal; bahasa Jepun yang betul, tetapi menutup pintu kepada pembekal."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but too flat. Apologise and talk about your budget: 予算を少し超えてしまいます.",
+        "ms": "Tatabahasanya betul, tetapi terlalu terus. Minta maaf dan bercakap tentang bajet: 予算を少し超えてしまいます."
+       },
+       "fix": "申し訳ありませんが、予算を少し超えてしまいます。"
+      }
+     ]
+    },
+    {
+     "id": "jbg-e2",
+     "kind": "pair",
+     "band": 2,
+     "context": "The length of a trial contract",
+     "options": [
+      {
+       "text": "3か月の契約でいかがでしょうか。",
+       "meaning": {
+        "en": "3か月 = three months; か月 counts a length of months.",
+        "ms": "3か月 = tiga bulan; か月 membilang tempoh bulan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "3月の契約でいかがでしょうか。",
+       "meaning": {
+        "en": "3月 = March; for three months, say 3か月.",
+        "ms": "3月 = Mac; untuk tiga bulan, sebut 3か月."
+       },
+       "verdict": "wrong",
+       "error": "counter",
+       "note": {
+        "en": "3月 is March. For a length of three months, use か月: 3か月の契約.",
+        "ms": "3月 ialah bulan Mac. Untuk tempoh tiga bulan, gunakan か月: 3か月の契約."
+       },
+       "fix": "3か月の契約でいかがでしょうか。",
+       "review": "3月の契約 is grammatical as 'a March contract'; it is wrong only for the intended three-month length."
+      }
+     ]
+    },
+    {
+     "id": "jbg-e3",
+     "kind": "choice",
+     "band": 3,
+     "context": "Adding a condition about volume",
+     "prompt": "条件をつけます。どれが使えますか。",
+     "options": [
+      {
+       "text": "2,000個ご注文いただければ、送料は無料です。",
+       "meaning": {
+        "en": "ご注文いただければ = if you order (for us); a polite condition.",
+        "ms": "ご注文いただければ = jika anda memesan; syarat yang sopan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "2,000個以上のご注文でしたら、送料は弊社で負担いたします。",
+       "meaning": {
+        "en": "〜でしたら = if it is; a polite condition after a noun.",
+        "ms": "〜でしたら = jika ia; syarat sopan selepas kata nama."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "2,000個注文しれば、送料は無料です。",
+       "meaning": {
+        "en": "注文すれば = if you order; しれば wrongly joins the ます-stem to ば.",
+        "ms": "注文すれば = jika anda memesan; しれば tersalah menyambung pangkal ます dengan ば."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "The ば-form of する is すれば: 注文すれば. しれば does not exist.",
+        "ms": "Bentuk ば bagi する ialah すれば: 注文すれば. しれば tidak wujud."
+       },
+       "fix": "2,000個注文すれば、送料は無料です。"
+      }
+     ]
+    },
+    {
+     "id": "jbg-e4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Telling a client your costs have gone up",
+     "options": [
+      {
+       "text": "材料費が上げたので、価格を見直させていただきたいのですが。",
+       "meaning": {
+        "en": "上がった = went up (by itself); costs rise, so use 上がる with が.",
+        "ms": "上がった = sudah naik (dengan sendiri); kos naik, jadi gunakan 上がる dengan が."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "Costs rise on their own: 材料費が上がった. 上げる needs someone who raises something: 価格を上げる.",
+        "ms": "Kos naik dengan sendiri: 材料費が上がった. 上げる memerlukan pelaku yang menaikkan sesuatu: 価格を上げる."
+       },
+       "fix": "材料費が上がったので、価格を見直させていただきたいのですが。"
+      },
+      {
+       "text": "材料費が上がったので、価格を少し上げたいのですが。",
+       "meaning": {
+        "en": "上がった / 上げたい = costs went up / we want to raise; one verb from each pair.",
+        "ms": "上がった / 上げたい = kos sudah naik / kami mahu menaikkan; satu kata kerja daripada setiap pasangan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "材料費が上がったため、価格を見直させていただきたいのですが。",
+       "meaning": {
+        "en": "見直させていただきたい = we would like to review the price; softer than 'raise'.",
+        "ms": "見直させていただきたい = kami ingin menyemak semula harga; lebih lembut daripada 'menaikkan'."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jbg-e5",
+     "kind": "slip",
+     "band": 3,
+     "context": "Hafiz closes the deal",
+     "options": [
+      {
+       "text": "では、単価19リンギットで決まりですね。",
+       "meaning": {
+        "en": "決まりですね = so that's settled; a friendly way to sum up.",
+        "ms": "決まりですね = jadi sudah muktamad; cara mesra untuk merumuskan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "お支払いは45日以内ということでよろしいでしょうか。",
+       "meaning": {
+        "en": "〜ということでよろしいでしょうか = can we confirm that…; checks one term politely.",
+        "ms": "〜ということでよろしいでしょうか = bolehkah kita sahkan…; menyemak satu syarat dengan sopan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "契約書は今週の金曜日までに、こちらからお送りになります。",
+       "meaning": {
+        "en": "お送りします = we will send (humble); お〜になる is for the client's actions.",
+        "ms": "お送りします = kami akan hantar (merendah diri); お〜になる untuk perbuatan pelanggan."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "For your own action, use the humble お〜する: こちらからお送りします. お〜になる raises the doer.",
+        "ms": "Untuk perbuatan sendiri, gunakan bentuk merendah diri お〜する: こちらからお送りします. お〜になる meninggikan pelaku."
+       },
+       "fix": "契約書は今週の金曜日までに、こちらからお送りします。"
+      },
+      {
+       "text": "柔軟にご対応いただき、ありがとうございました。",
+       "meaning": {
+        "en": "ご対応いただき = for dealing with us; thanks them for meeting you halfway.",
+        "ms": "ご対応いただき = atas layanan anda; berterima kasih kerana sanggup bertolak ansur."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ],
+     "l1": {
+      "en": "Malay marks respect with titles and polite words, not verb forms. Japanese splits polite verbs: お〜になる for the client, お〜する for yourself.",
+      "ms": "Bahasa Melayu menunjukkan hormat dengan gelaran dan perkataan sopan, bukan bentuk kata kerja. Bahasa Jepun membahagikan kata kerja sopan: お〜になる untuk pelanggan, お〜する untuk diri sendiri."
+     }
+    }
+   ]
+  }
+ ]
+}
