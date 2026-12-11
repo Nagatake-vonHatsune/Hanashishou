@@ -35,6 +35,8 @@ jobs:
           fc-cache -f
       - name: axe audit (all screens, themes and languages)
         run: node tests/e2e/a11y.mjs
+        env:
+          A11Y_STRICT: '1' # serious or critical WCAG findings fail the check; best-practice findings only report
       - name: Lighthouse (start page, report only)
         run: |
           npx vite preview --port 4182 --strictPort &

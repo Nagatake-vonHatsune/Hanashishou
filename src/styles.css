@@ -8,7 +8,9 @@
   --shadow: 0 1px 2px rgb(0 0 0 / 0.06), 0 4px 14px rgb(0 0 0 / 0.05);
   --font: system-ui, -apple-system, 'Segoe UI', Roboto, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic UI', Meiryo, sans-serif;
   --good: #2f7d4f;
-  --miss: #b0503c;
+  --miss: #a64b38;
+  --warm: #955721; /* tone label: friendly */
+  --formal: #5662a4; /* tone label: formal */
   --blunt: #a86400; /* amber: good English, too direct for the situation (Lesson mode) */
   --them: #ffffff;
   --me-ink: #ffffff;
@@ -37,7 +39,7 @@
 }
 
 @media (prefers-color-scheme: dark) {
-  :root { --shadow: none; --them: var(--surface-2); --blunt: #f0b44c; --good: #41ad6d; --miss: #d18777; }
+  :root { --shadow: none; --them: var(--surface-2); --blunt: #f0b44c; --good: #41ad6d; --miss: #d18777; --warm: #d68742; --formal: #8f98c5; }
   :root, :root[data-theme='lion'] {
     --bg: #1d1a16; --surface: #27231e; --surface-2: #322c25; --text: #f3ece2; --muted: #b3a593; --line: #3d362e;
     --accent: #e3a33b; --accent-ink: #1d1a16; --accent-soft: #4a3a20; --accent-text: var(--accent);
@@ -99,6 +101,8 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
 .btn.small { min-height: 36px; padding: 6px 12px; font-size: 0.85rem; border-radius: 10px; }
 .btn.wide { width: 100%; flex-direction: column; }
 .btn .sub, .btn .soon { font-weight: 400; font-size: 0.8rem; opacity: 0.85; }
+.btn.primary .sub { opacity: 1; } /* full ink on the accent fill, for contrast */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .icon-btn {
   display: inline-flex; align-items: center; justify-content: center;
   min-width: 40px; min-height: 40px; border: 0; background: transparent; color: inherit;
@@ -174,11 +178,11 @@ select { min-height: 44px; border-radius: 10px; border: 1px solid var(--line); b
 .rating { margin-left: 8px; }
 .narration { align-self: center; text-align: center; color: var(--muted); font-style: italic; max-width: 90%; display: flex; flex-direction: column; align-items: center; gap: 4px; }
 .loop-tag { background: var(--surface-2); border-radius: 999px; padding: 0 8px; }
-.tone { border-radius: 999px; padding: 0 8px; font-size: 0.72rem; border: 1px solid currentColor; opacity: 0.9; }
-.tone-warm { color: #c0702a; }
+.tone { border-radius: 999px; padding: 0 8px; font-size: 0.72rem; border: 1px solid currentColor; }
+.tone-warm { color: var(--warm); }
 .tone-neutral { color: var(--muted); }
 .tone-blunt { color: var(--miss); }
-.tone-formal { color: #5865a8; }
+.tone-formal { color: var(--formal); }
 .msg.me .tone { color: var(--me-ink); }
 .stretch-tag { background: var(--accent-2); color: #fff; border-radius: 999px; padding: 0 8px; font-size: 0.72rem; font-weight: 700; }
 
@@ -358,7 +362,7 @@ select { min-height: 44px; border-radius: 10px; border: 1px solid var(--line); b
 .filters .field > span { font-size: 0.85rem; font-weight: 700; color: var(--muted); }
 .random-pick h2 { margin-top: 4px; }
 .framework { margin-bottom: 10px; }
-.framework.locked { opacity: 0.7; }
+.framework.locked { border-style: dashed; } /* not faded: its text and scene links stay readable */
 .framework .example { font-style: italic; }
 .scene-links { margin: 4px 0 0; padding-left: 18px; }
 
@@ -469,6 +473,7 @@ select { min-height: 44px; border-radius: 10px; border: 1px solid var(--line); b
 .game-tile { display: flex; flex-direction: column; gap: 4px; padding: 12px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--text); text-decoration: none; }
 .game-tile:active { background: var(--surface-2); }
 .game-tile.empty { opacity: 0.45; pointer-events: none; }
+.game-tile.quiet { border-style: dashed; } /* nothing to play yet, but the tile still opens the Phrasebook */
 .game-icon { font-size: 1.6rem; }
 .game-score .big { font-size: 1.4rem; font-weight: 700; text-align: center; }
 
@@ -513,13 +518,13 @@ table.compare th, table.compare td { text-align: left; padding: 6px 4px; border-
 :root[data-contrast='high'] {
   --bg: #ffffff; --surface: #ffffff; --surface-2: #ececec; --text: #000000; --muted: #1f1f1f; --line: #000000;
   --accent: #0033b3; --accent-text: #0033b3; --accent-ink: #ffffff; --accent-soft: #dce4ff; --accent-2: #a3001b; --accent-3: #0033b3;
-  --me: #00315c; --me-ink: #ffffff; --them: #ffffff; --mark: #ffee00; --good: #005c1f; --miss: #a3001b; --blunt: #7a4a00; --shadow: none;
+  --me: #00315c; --me-ink: #ffffff; --them: #ffffff; --mark: #ffee00; --good: #005c1f; --miss: #a3001b; --blunt: #7a4a00; --warm: #7a4a00; --formal: #0033b3; --shadow: none;
 }
 @media (prefers-color-scheme: dark) {
   :root[data-contrast='high'] {
     --bg: #000000; --surface: #000000; --surface-2: #1c1c1c; --text: #ffffff; --muted: #e6e6e6; --line: #ffffff;
     --accent: #ffd400; --accent-text: #ffd400; --accent-ink: #000000; --accent-soft: #3a3000; --accent-2: #ff8fa3; --accent-3: #8fc1ff;
-    --me: #003a66; --me-ink: #ffffff; --them: #000000; --mark: #7a5c00; --good: #7dff9e; --miss: #ff8f8f; --blunt: #ffc95c;
+    --me: #003a66; --me-ink: #ffffff; --them: #000000; --mark: #7a5c00; --good: #7dff9e; --miss: #ff8f8f; --blunt: #ffc95c; --warm: #ffc95c; --formal: #8fc1ff;
   }
 }
 :root[data-contrast='high'] a { text-decoration: underline; }

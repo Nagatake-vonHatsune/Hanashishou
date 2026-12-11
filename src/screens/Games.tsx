@@ -208,7 +208,7 @@ function PersonalTiles() {
         <span class="muted small">{mistakes ? t('games.mistakes.hint') : t('games.mistakes.none')}</span>
         <span class="muted small">{t('games.available', { n: mistakes })}</span>
       </a>
-      <a class={`game-tile personal${phrases ? '' : ' empty'}`} href={phrases ? href.games('phrases') : href.phrases()} data-testid="game-phrases">
+      <a class={`game-tile personal${phrases ? '' : ' quiet'}`} href={phrases ? href.games('phrases') : href.phrases()} data-testid="game-phrases">
         <span class="game-icon" aria-hidden="true">{ICON.phrases}</span>
         <strong>{t('games.phrases')}</strong>
         <span class="muted small">{phrases ? t('games.phrases.hint') : t('games.phrases.none')}</span>
