@@ -9,7 +9,7 @@ import { buildFocus, FOCUS_TARGETS } from '../../scripts/focus-content';
 import { checkLesson } from '../../src/focus/lesson';
 import { applyFix } from '../../src/focus/logic';
 import { plain } from '../../src/i18n/text';
-import type { FocusIndex, FocusPack, GrammarPack, Lesson, LessonItem } from '../../src/focus/types';
+import { errorKey, errorTypesFor, type FocusIndex, type FocusPack, type GrammarPack, type Lesson, type LessonItem } from '../../src/focus/types';
 
 const CONTENT = path.resolve(import.meta.dirname, '../../content');
 const frameworks = JSON.parse(fs.readFileSync(path.join(CONTENT, 'shared', 'frameworks.json'), 'utf8')) as Record<string, unknown>;
@@ -97,4 +97,30 @@ describe('lesson checks for another learnt language', () => {
   it('English: an American spelling in a sentence fails', () => expect(checkLesson(withColor()).errors.join('\n')).toMatch(/American spelling/));
   it('Malay or Japanese learners: the practised sentences are not checked as English', () =>
     expect(checkLesson(withColor(), { target: 'ms' }).errors.join('\n')).not.toMatch(/American spelling/));
+
+  const withError = (error: string) => {
+    const l = JSON.parse(JSON.stringify(lesson)) as Lesson;
+    const opt = l.stages.flatMap((s) => s.steps).flatMap((s) => ('options' in s ? (s as LessonItem).options : [])).find((o) => o.error);
+    opt!.error = error as never;
+    return l;
+  };
+  it('each learnt language has its own slip types', () => {
+    expect(checkLesson(withError('particle'), { target: 'ja' }).errors.join('\n')).not.toMatch(/unknown error type "particle"/);
+    expect(checkLesson(withError('particle')).errors.join('\n')).toMatch(/unknown error type "particle"/);
+    expect(checkLesson(withError('article'), { target: 'ms' }).errors.join('\n')).toMatch(/unknown error type "article"/);
+  });
+});
+
+describe('slip type labels', () => {
+  const ui = (l: string) => JSON.parse(fs.readFileSync(path.join(CONTENT, 'lang', l, 'ui.json'), 'utf8')) as Record<string, string>;
+  it('every slip type of every learnt language has a label and an explanation in each interface language', () => {
+    for (const l of ['en', 'ja', 'ms']) {
+      const strings = ui(l);
+      for (const target of ['en', ...FOCUS_TARGETS]) for (const e of errorTypesFor(target)) {
+        expect(strings[errorKey(e, target)], `${l} ${errorKey(e, target)}`).toBeTruthy();
+        expect(strings[`${errorKey(e, target)}.why`], `${l} ${errorKey(e, target)}.why`).toBeTruthy();
+      }
+      for (const k of ['lesson.slip.how.ja', 'lesson.slip.l1.ja']) expect(strings[k], `${l} ${k}`).toBeTruthy();
+    }
+  });
 });

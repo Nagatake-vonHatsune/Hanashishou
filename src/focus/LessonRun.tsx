@@ -18,7 +18,7 @@ import { clearLessonPos, lessonPos, recordScored, recordTalk, saveLessonPos } fr
 import { useFocusKeys } from './keys';
 import { BandChips, FocusHeader, LevelUp, useFocusView } from './ui';
 import { cefr, ErrorChip, LessonItemView, Say } from './LessonItem';
-import { FOCUS_BANDS, type Lesson, type LessonMeta, type ModelStep, type TalkStep } from './types';
+import { errorKey, FOCUS_BANDS, type Lesson, type LessonMeta, type ModelStep, type TalkStep } from './types';
 
 const fmtClock = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 /** "I've **finished** it." → the plain text, for speech. */
@@ -338,7 +338,7 @@ function Summary({ lesson, meta, scores, items, exit, onAgain }: { lesson: Lesso
         <div>
           <span class="card-kicker">{t('lesson.watch')}</span>
           <ul class="lesson-watch">
-            {watch.map((e) => <li key={e}><ErrorChip error={e} /> <span class="small">{t(e === 'blunt' ? 'lesson.blunt.why' : `lesson.error.${e}.why`)}</span></li>)}
+            {watch.map((e) => <li key={e}><ErrorChip error={e} /> <span class="small">{t(e === 'blunt' ? 'lesson.blunt.why' : `${errorKey(e, currentTarget())}.why`)}</span></li>)}
           </ul>
         </div>
       )}

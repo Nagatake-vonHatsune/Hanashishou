@@ -3,7 +3,7 @@
 // checker), so the build script and the unit tests use exactly the same code as the app.
 
 import {
-  ERROR_TYPES, FOCUS_BANDS, LESSON_FORMATS, LESSON_GROUPS, MEANING_MAX_WORDS, STAGE_IDS, VERDICTS,
+  errorTypesFor, FOCUS_BANDS, LESSON_FORMATS, LESSON_GROUPS, MEANING_MAX_WORDS, STAGE_IDS, VERDICTS,
   type ErrorType, type FocusBand, type Lesson, type LessonFormat, type LessonItem, type LessonStep, type StageId, type Text3, type VerdictFields,
 } from './types';
 
@@ -279,7 +279,7 @@ export function checkLesson(lesson: Lesson, opts: CheckOpts = {}): { errors: str
         if (!o.fix?.trim()) err(ow, 'a blunt option needs its fix (the softer version)');
       } else if (!o.error) err(ow, 'a wrong option has no error type');
       else if ((o.error as string) === 'too_direct') err(ow, '"too_direct" is now the verdict "blunt" (give the softer version as the fix)');
-      else if (!(ERROR_TYPES as readonly string[]).includes(o.error)) err(ow, `unknown error type "${o.error}" (use ${ERROR_TYPES.join(', ')})`);
+      else if (!errorTypesFor(opts.target ?? 'en').includes(o.error)) err(ow, `unknown error type "${o.error}" (use ${errorTypesFor(opts.target ?? 'en').join(', ')})`);
       opts.onText?.(o.note);
       if (!o.note?.en?.trim()) err(ow, `${kind} has no note`);
       else {
@@ -321,7 +321,7 @@ export function checkLesson(lesson: Lesson, opts: CheckOpts = {}): { errors: str
         if (opts2.length < 3) err(w, 'a find-the-slip item needs 3 or 4 lines');
         if (wrong.length !== 1) err(w, 'a find-the-slip item needs exactly one line with the slip (wrong or blunt)');
         if (wrong[0] && !wrong[0].fix?.trim()) err(w, 'the slip needs its fix (the corrected line)');
-        text(w, item.l1, 'note on why Japanese speakers make this slip (l1)');
+        text(w, item.l1, `note on why ${opts.target === 'ja' ? 'Malay' : 'Japanese'} speakers make this slip (l1)`);
         break;
     }
   }

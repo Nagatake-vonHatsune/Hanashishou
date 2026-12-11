@@ -9,7 +9,7 @@ import { lengthBias, MAX_LONGEST_SHARE } from '../src/levelcheck';
 import { applyFix, parseFix } from '../src/focus/logic';
 import { tiles } from '../src/i18n/text';
 import { buildLessons } from './lesson-content';
-import { ERROR_TYPES, VERDICTS } from '../src/focus/types';
+import { errorTypesFor, VERDICTS } from '../src/focus/types';
 import { meaningProblem } from '../src/focus/lesson';
 import {
   FOCUS_BANDS, GAP_PARTS, type Email, type FocusBand, type FocusIndex, type FocusPack, type FocusPackMeta, type GrammarPack, type Text3,
@@ -132,7 +132,7 @@ function buildFocusFor(base: Ctx, target: string, dir: string, outDir: string): 
             else text(`${w} option ${i + 1}`, o.meaning, 'meaning');
             // Optional verdicts (Lesson mode format): the same rules as in lessons. Items without them load unchanged.
             if (o.verdict === 'correct' && ![2, 3, 4].includes(o.band as number)) err(`${w} option ${i + 1}`, 'a correct option needs a level tag (band 2, 3 or 4)');
-            if (o.verdict === 'wrong' && !(ERROR_TYPES as readonly string[]).includes(o.error as string)) err(`${w} option ${i + 1}`, 'a wrong option has no (known) error type');
+            if (o.verdict === 'wrong' && !errorTypesFor(target).includes(o.error as string)) err(`${w} option ${i + 1}`, 'a wrong option has no (known) error type');
             if (o.verdict === 'wrong' && !o.note?.en?.trim()) err(`${w} option ${i + 1}`, 'a wrong option has no note');
             if (o.verdict === 'blunt' && (!o.note?.en?.trim() || !o.fix?.trim())) err(`${w} option ${i + 1}`, 'a blunt option needs a note and its fix (the softer version)');
             if (o.verdict !== undefined && !(VERDICTS as readonly string[]).includes(o.verdict)) err(`${w} option ${i + 1}`, `verdict must be ${VERDICTS.map((v) => `"${v}"`).join(', ')}`);

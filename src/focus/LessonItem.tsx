@@ -15,7 +15,7 @@ import { tx } from './logic';
 import { choiceScore, notRight, SPOT_VALUES, type SpotRating } from './lesson';
 import { useFocusKeys } from './keys';
 import { Meaning } from './ui';
-import type { FocusBand, LessonItem, LessonOption } from './types';
+import { errorKey, type FocusBand, type LessonItem, type LessonOption } from './types';
 
 /** A stable shuffle per item, so options do not jump on re-render (the same idea as GrammarItem). */
 export function shuffledIdx(n: number, seed: string) {
@@ -40,10 +40,15 @@ export function Say({ text }: { text: string }) {
   );
 }
 
+/** The slip format is about the learners' first language: Japanese speakers (English and Malay learners), Malay
+ *  speakers (Japanese learners). */
+const slipKey = (key: string) => (currentTarget() === 'ja' ? `${key}.ja` : key);
+
 export function ErrorChip({ error }: { error?: string }) {
   if (error === 'blunt') return <BluntChip />;
   if (!error) return null;
-  return <span class="lesson-error" data-testid="lesson-error-type" data-error={error} title={t(`lesson.error.${error}.why`)}>⚠ {t(`lesson.error.${error}`)}</span>;
+  const key = errorKey(error, currentTarget());
+  return <span class="lesson-error" data-testid="lesson-error-type" data-error={error} title={t(`${key}.why`)}>⚠ {t(key)}</span>;
 }
 
 /** Good English, but too direct for this situation (amber, not red). */
@@ -293,7 +298,7 @@ function Slip({ item, onDone, review }: LessonItemProps) {
   const lastTap = taps[taps.length - 1];
   return (
     <>
-      <p class="muted small">{t('lesson.slip.how')}</p>
+      <p class="muted small">{t(slipKey('lesson.slip.how'))}</p>
       <ol class="lesson-lines" lang={currentTarget()}>
         {item.options.map((o, i) => {
           const isWrong = i === wrongAt;
@@ -319,7 +324,7 @@ function Slip({ item, onDone, review }: LessonItemProps) {
           </ul>
           {l1 && (
             <div class="lesson-l1" data-testid="lesson-l1">
-              <span class="card-kicker">🇯🇵 {t('lesson.slip.l1')}</span>
+              <span class="card-kicker">{currentTarget() === 'ja' ? '🇲🇾' : '🇯🇵'} {t(slipKey('lesson.slip.l1'))}</span>
               <BilingualText value={tx(l1, profile.settings.supportLang)} />
             </div>
           )}
