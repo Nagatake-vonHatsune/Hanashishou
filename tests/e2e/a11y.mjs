@@ -1,0 +1,173 @@
+// Accessibility audit (RELEASE-1.0 item 12): axe-core's WCAG 2.1 A/AA rules, plus its best-practice rules, on every
+// main screen, in all four themes (light and dark), in high contrast, and in the three interface languages.
+// Prints one line per rule broken, with where it happened, and writes test-results/a11y.json.
+// A11Y_STRICT=1 makes serious or critical WCAG findings fail the run (CI sets it); best-practice findings only report.
+// Usage: npm run build && npm install --no-save playwright axe-core && node tests/e2e/a11y.mjs
+
+import { createRequire } from 'node:module';
+import { spawn } from 'node:child_process';
+import fs from 'node:fs';
+
+const require = createRequire(import.meta.url);
+const { chromium, devices } = require('playwright');
+const AXE = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
+const PORT = 4181;
+const URL = `http://localhost:${PORT}/`;
+const OUT = 'test-results';
+fs.mkdirSync(OUT, { recursive: true });
+
+const server = spawn(process.execPath, ['node_modules/vite/bin/vite.js', 'preview', '--port', String(PORT), '--strictPort'], { stdio: 'pipe' });
+await new Promise((resolve, reject) => {
+  server.stdout.on('data', (d) => String(d).includes(String(PORT)) && resolve());
+  server.on('exit', (code) => reject(new Error(`preview exited ${code}`)));
+  setTimeout(() => reject(new Error('preview did not start')), 20000);
+});
+
+/** [name, hash, how to reach the state]. 'choice' plays on until the first choice point. */
+const SCREENS = [
+  ['home', '#/'],
+  ['browse', '#/browse'],
+  ['play', '#/play/health/gym_membership'],
+  ['play-choice', '#/play/health/gym_membership', 'choice'],
+  ['tutorial', '#/tutorial'],
+  ['level', '#/level'],
+  ['random', '#/random'],
+  ['vocab', '#/vocab'],
+  ['frameworks', '#/frameworks'],
+  ['phrases', '#/phrases'],
+  ['games', '#/games'],
+  ['warmup', '#/warmup'],
+  ['level-check', '#/check'],
+  ['progress', '#/progress'],
+  ['report', '#/progress/report'],
+  ['focus', '#/focus'],
+  ['focus-tenses', '#/focus/tenses'],
+  ['focus-lesson', '#/focus/lesson/tenses-lesson'],
+  ['settings', '#/settings'],
+  ['voice', '#/voice'],
+];
+
+const CONFIGS = [];
+for (const scheme of ['light', 'dark']) for (const theme of ['lion', 'teal', 'neon', 'flame']) CONFIGS.push({ scheme, theme, uiLang: 'en', contrast: 'normal' });
+for (const scheme of ['light', 'dark']) CONFIGS.push({ scheme, theme: 'lion', uiLang: 'en', contrast: 'high' });
+for (const uiLang of ['ja', 'ms']) CONFIGS.push({ scheme: 'light', theme: 'lion', uiLang, contrast: 'normal' });
+const label = (c) => `${c.theme}-${c.scheme}${c.contrast === 'high' ? '-high' : ''}${c.uiLang !== 'en' ? `-${c.uiLang}` : ''}`;
+
+const TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'];
+const rules = new Map(); // rule id -> { impact, help, wcag, nodes, where:Set, samples:[] }
+const errors = []; // screens that could not be audited (fail the run in strict mode)
+const pageErrors = []; // script errors on the page while auditing (reported only)
+
+async function audit(page, where) {
+  if (!(await page.evaluate(() => typeof window.axe !== 'undefined'))) await page.addScriptTag({ content: AXE });
+  const res = await page.evaluate((tags) => window.axe.run(document, { runOnly: { type: 'tag', values: tags }, resultTypes: ['violations'] }), TAGS);
+  for (const v of res.violations) {
+    const wcag = v.tags.some((t) => /^wcag2\d*a+$/.test(t));
+    const r = rules.get(v.id) ?? { impact: v.impact, help: v.help, wcag, nodes: 0, where: new Set(), samples: [] };
+    r.nodes += v.nodes.length;
+    r.where.add(where);
+    for (const n of v.nodes) {
+      if (r.samples.length >= 6 || r.samples.some((s) => s.target === n.target.join(' '))) continue;
+      r.samples.push({ where, target: n.target.join(' '), html: n.html.slice(0, 160), why: (n.failureSummary ?? '').split('\n').slice(1, 3).join(' ').trim().slice(0, 200) });
+    }
+    rules.set(v.id, r);
+  }
+}
+
+/** Writes settings straight into the app's IndexedDB (the app merges them over its defaults on load). */
+const putSettings = (page, patch) =>
+  page.evaluate(
+    (patch) =>
+      new Promise((resolve, reject) => {
+        const open = indexedDB.open('hanashishou');
+        open.onerror = () => reject(open.error);
+        open.onsuccess = () => {
+          const store = open.result.transaction('profile', 'readwrite').objectStore('profile');
+          const get = store.get('settings');
+          get.onsuccess = () => {
+            const put = store.put({ ...(get.result ?? {}), ...patch }, 'settings');
+            put.onsuccess = () => resolve();
+            put.onerror = () => reject(put.error);
+          };
+        };
+      }),
+    patch,
+  );
+
+async function reach(page, hash, how) {
+  await page.evaluate((h) => (location.hash = h), hash);
+  await page.waitForTimeout(600);
+  if (how !== 'choice') return;
+  for (let i = 0; i < 60; i++) {
+    if (await page.locator('.choice').first().isVisible().catch(() => false)) return;
+    let moved = false;
+    for (const sel of ['[data-testid=continue]', '[data-testid=next-scene]']) {
+      const el = page.locator(sel).first();
+      if (await el.isVisible().catch(() => false)) {
+        await el.click();
+        moved = true;
+        break;
+      }
+    }
+    if (!moved) await page.waitForTimeout(150);
+  }
+}
+
+const browser = await chromium.launch();
+try {
+  // First run, before any setting: the comfort check (onboarding), in light and dark.
+  for (const scheme of ['light', 'dark']) {
+    const context = await browser.newContext({ ...devices['iPhone 13'], colorScheme: scheme, serviceWorkers: 'block' });
+    const page = await context.newPage();
+    await page.goto(URL);
+    await page.getByTestId('comfort').waitFor({ timeout: 10000 });
+    await audit(page, `onboarding@lion-${scheme}`);
+    await context.close();
+  }
+
+  for (const cfg of CONFIGS) {
+    const context = await browser.newContext({ ...devices['iPhone 13'], colorScheme: cfg.scheme, serviceWorkers: 'block' });
+    const page = await context.newPage();
+    page.on('pageerror', (e) => pageErrors.push(`${label(cfg)}: ${e.message}`));
+    await page.goto(URL);
+    await page.getByTestId('comfort').waitFor({ timeout: 10000 });
+    await putSettings(page, { firstRunDone: true, theme: cfg.theme, uiLang: cfg.uiLang, contrast: cfg.contrast });
+    await page.reload();
+    await page.waitForTimeout(800);
+    for (const [name, hash, how] of SCREENS) {
+      try {
+        await reach(page, hash, how);
+        await audit(page, `${name}@${label(cfg)}`);
+      } catch (e) {
+        errors.push(`${name}@${label(cfg)}: ${e.message.split('\n')[0]}`);
+      }
+    }
+    console.log(`audited ${SCREENS.length} screens: ${label(cfg)}`);
+    await context.close();
+  }
+} finally {
+  await browser.close();
+  server.kill();
+}
+
+// Report: worst first. "where" is condensed to screens and configs so a theme-only problem is easy to spot.
+const ORDER = { critical: 0, serious: 1, moderate: 2, minor: 3 };
+const list = [...rules.entries()].sort((a, b) => (ORDER[a[1].impact] ?? 9) - (ORDER[b[1].impact] ?? 9) || b[1].nodes - a[1].nodes);
+const summary = [];
+for (const [id, r] of list) {
+  const screens = [...new Set([...r.where].map((w) => w.split('@')[0]))];
+  const configs = [...new Set([...r.where].map((w) => w.split('@')[1]))];
+  summary.push({ id, impact: r.impact, wcag: r.wcag, help: r.help, nodes: r.nodes, screens, configs, samples: r.samples });
+  console.log(`\n[${r.impact}${r.wcag ? '' : ', best practice'}] ${id}: ${r.help} (${r.nodes} elements)`);
+  console.log(`  screens: ${screens.join(', ')}`);
+  console.log(`  configs: ${configs.length === CONFIGS.length ? 'all' : configs.join(', ')}`);
+  for (const s of r.samples) console.log(`  - ${s.where}: ${s.target}\n      ${s.html}\n      ${s.why}`);
+}
+fs.writeFileSync(`${OUT}/a11y.json`, JSON.stringify({ rules: summary, errors, pageErrors }, null, 2));
+if (errors.length) console.log(`\nScreens that could not be audited:\n  ${errors.join('\n  ')}`);
+if (pageErrors.length) console.log(`\nPage script errors (${pageErrors.length}):\n  ${[...new Set(pageErrors)].slice(0, 10).join('\n  ')}`);
+
+const blocking = summary.filter((r) => r.wcag && (r.impact === 'serious' || r.impact === 'critical'));
+console.log(`\n${summary.length} rules broken; ${blocking.length} serious or critical WCAG rules.`);
+if (process.env.A11Y_STRICT === '1' && (blocking.length || errors.length)) process.exit(1);
+process.exit(0);
