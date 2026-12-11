@@ -159,6 +159,13 @@ async function run(browser, ui) {
   const langs = await page.locator('.focus-prompt[lang], .focus-tokens[lang], .focus-item .quiz-options[lang]').evaluateAll((els) => [...new Set(els.map((e) => e.getAttribute('lang')))]);
   const isBuild = await vis(page.getByTestId('focus-item-build'));
   check(isBuild || (langs.length === 1 && langs[0] === 'ms'), `[${ui}] the practised sentence is marked as Malay (lang ${langs.join(', ') || 'none: a build item'})`);
+  await goHash(page, '#/focus');
+  await page.getByTestId('focus-home').waitFor({ timeout: 10000 });
+  const msLessons = await page.getByTestId('focus-lesson').count();
+  check(msLessons === 3, `[${ui}] Focus lists the three Malay learners' lessons (got ${msLessons})`);
+  await goHash(page, '#/focus/lesson/ms-aspect-lesson');
+  await page.getByTestId('lesson').waitFor({ timeout: 10000 });
+  check((await settingsOf(page)).targetLang === 'ms', `[${ui}] a Malay learners' lesson opens in Malay`);
 
   // ---- Switch opens the lesson in English ----
   await goHash(page, '#/focus/lesson/tenses-lesson?target=en');

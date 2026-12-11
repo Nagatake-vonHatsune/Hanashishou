@@ -1,0 +1,1679 @@
+{
+ "id": "ms-aspect-lesson",
+ "pack": "ms-aspect",
+ "icon": "⏳",
+ "order": 1,
+ "title": {
+  "en": "Giving a status update in Malay",
+  "ja": "マレー語で進捗を報告する",
+  "ja_en": "Reporting progress in Malay",
+  "ms": "Melaporkan kemajuan kerja"
+ },
+ "summary": {
+  "en": "Time words at work in one lesson: what is done, what is still going on, what is not done yet and what will happen next.",
+  "ja": "仕事で使う「時の言葉」を1回のレッスンで：済んだこと、まだ続いていること、まだしていないこと、次に起こること。",
+  "ja_en": "Time words used at work in one lesson: things done, things still continuing, things not yet done, and what happens next.",
+  "ms": "Penanda masa di tempat kerja dalam satu pelajaran: apa yang sudah selesai, apa yang masih berjalan, apa yang belum dibuat dan apa yang akan berlaku seterusnya."
+ },
+ "goal": {
+  "en": "Give a short spoken update in Malay: what is done, what is in progress, what is not done yet and the next step.",
+  "ja": "マレー語で短い口頭報告ができる：済んだこと、進行中のこと、まだのこと、次のステップ。",
+  "ja_en": "You can give a short oral report in Malay: what is done, what is in progress, what is not yet done, the next step.",
+  "ms": "Memberi laporan lisan ringkas dalam bahasa Melayu: apa yang sudah siap, apa yang sedang dibuat, apa yang belum dibuat dan langkah seterusnya."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Talk about your own week first, in Malay. Then two quick checks and one message with a slip in it.",
+    "ja": "まず自分の1週間についてマレー語で話しましょう。そのあと短い確認問題2問と、ミスが1つあるメッセージです。",
+    "ja_en": "First, talk about your own week in Malay. After that, two short check questions and a message with one mistake."
+   },
+   "teacher": {
+    "en": "Pairs talk for one minute, then take two answers from the room. Accept bare verbs with a time word: that is good Malay.",
+    "ja": "ペアで1分話してもらい、クラスから2人に答えてもらいます。時の言葉があれば動詞だけでも正しいマレー語なので、認めましょう。",
+    "ja_en": "Have pairs talk for one minute, and have two people from the class answer. If there is a time word, the verb alone is correct Malay, so accept it."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "msa-w1",
+     "band": 2,
+     "task": {
+      "en": "Your week so far, in Malay. Say three sentences: one thing you have done, one thing you have not done yet and one plan.",
+      "ja": "今週ここまでのことをマレー語で。3文で話しましょう：済んだこと1つ、まだしていないこと1つ、予定1つ。",
+      "ja_en": "This week up to now, in Malay. Let's say three sentences: one thing that is done, one thing not done yet, one plan."
+     },
+     "questions": [
+      "Apa yang sudah anda siapkan minggu ini?",
+      "Apa yang belum anda buat lagi?",
+      "Apa yang akan anda buat esok?"
+     ],
+     "phrases": [
+      "Minggu ini saya sudah...",
+      "Saya belum ... lagi.",
+      "Sekarang saya sedang...",
+      "Esok saya akan..."
+     ],
+     "models": {
+      "2": "Minggu ini saya sudah siapkan laporan stok. Saya belum hantar invois lagi. Esok saya akan pergi ke Klang.",
+      "3": "Setakat ini, saya sudah siapkan laporan stok dan hantar kepada Puan Lee. Invois pula belum siap lagi. Esok saya akan melawat pelanggan di Klang.",
+      "4": "Minggu ini agak sibuk. Laporan stok sudah pun siap dan telah dihantar kepada Puan Lee pada hari Selasa. Invois masih belum siap kerana saya sedang menunggu angka stok daripada pihak gudang. Esok saya akan melawat pelanggan di Klang."
+     }
+    },
+    {
+     "id": "msa-l01",
+     "kind": "pair",
+     "band": 2,
+     "context": "Telling your manager what you did this morning",
+     "options": [
+      {
+       "text": "Saya sudah hantar e-mel itu kepada pembekal pagi tadi.",
+       "meaning": {
+        "en": "sudah hantar = sent, done; 'pagi tadi' (earlier this morning) is past, so it fits.",
+        "ja": "sudah hantar＝もう送った。「pagi tadi（今朝）」は過去なので合う。",
+        "ja_en": "sudah hantar = already sent. 'pagi tadi' (this morning) is the past, so it fits."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya akan hantar e-mel itu kepada pembekal pagi tadi.",
+       "meaning": {
+        "en": "akan hantar = will send; it clashes with 'pagi tadi' (earlier this morning).",
+        "ja": "akan hantar＝これから送る。「pagi tadi（今朝）」と合わない。",
+        "ja_en": "akan hantar = will send from now. Doesn't match 'pagi tadi' (this morning)."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "Pagi tadi is already past, so akan (will) cannot go with it. Say sudah hantar, or just hantar.",
+        "ja": "pagi tadi はもう過ぎた時間なので、akan（これから〜する）とは使えません。sudah hantar、または hantar だけにします。",
+        "ja_en": "pagi tadi is a time already past, so it can't be used with akan (will do from now). Make it sudah hantar, or just hantar."
+       },
+       "fix": "Saya hantar e-mel itu kepada pembekal pagi tadi."
+      }
+     ]
+    },
+    {
+     "id": "msa-l02",
+     "kind": "pair",
+     "band": 2,
+     "context": "Encik Hafiz asks if the goods have arrived. They have not, but they are on the way.",
+     "options": [
+      {
+       "text": "Belum lagi. Mungkin petang nanti.",
+       "meaning": {
+        "en": "Belum lagi = not yet; the goods are still expected, so 'petang nanti' (later this afternoon) fits.",
+        "ja": "Belum lagi＝まだです。まだ届く見込みなので「petang nanti（午後に）」に合う。",
+        "ja_en": "Belum lagi = not yet. Since they are still expected, it fits 'petang nanti' (in the afternoon)."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Tidak. Mungkin petang nanti.",
+       "meaning": {
+        "en": "Tidak = no; to a sudah question it sounds like a flat no, not 'not yet'.",
+        "ja": "Tidak＝いいえ。sudah の質問への答えだと「まだ」ではなく、ただの否定に聞こえる。",
+        "ja_en": "Tidak = no. As an answer to a sudah question it sounds like a plain no, not 'not yet'."
+       },
+       "verdict": "wrong",
+       "error": "negation",
+       "note": {
+        "en": "Answer a sudah question with belum (not yet) when it will still happen: Belum lagi, mungkin petang nanti.",
+        "ja": "まだこれから起こることなら、sudah の質問には belum（まだ）で答えます：Belum lagi, mungkin petang nanti。",
+        "ja_en": "If it is something that will still happen, answer a sudah question with belum (not yet): Belum lagi, mungkin petang nanti."
+       },
+       "fix": "Belum. Mungkin petang nanti.",
+       "review": "Tidak alone answers a yes/no question; some speakers may accept 'Tidak, mungkin petang nanti' in casual speech. Belum is the natural answer to a sudah question."
+      }
+     ]
+    },
+    {
+     "id": "msa-l03",
+     "kind": "slip",
+     "band": 2,
+     "context": "A WhatsApp message to Encik Hafiz about the stock problem",
+     "options": [
+      {
+       "text": "Selamat pagi, Encik Hafiz.",
+       "meaning": {
+        "en": "Selamat pagi = good morning; a polite opener for a work message.",
+        "ja": "Selamat pagi＝おはようございます。仕事のメッセージの丁寧な書き出し。",
+        "ja_en": "Selamat pagi = good morning. A polite opening for a work message."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya sudah semak stok di gudang.",
+       "meaning": {
+        "en": "sudah semak = checked, done; the stock check is finished.",
+        "ja": "sudah semak＝もう確認した。在庫の確認は終わっている。",
+        "ja_en": "sudah semak = already checked. The stock check is finished."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Sekarang saya sedang tahu masalahnya.",
+       "meaning": {
+        "en": "sedang tahu = (not used); tahu (know) is a state, so it never takes sedang.",
+        "ja": "sedang tahu＝（使わない）。tahu（知っている）は状態なので sedang は付けない。",
+        "ja_en": "sedang tahu = (not used). tahu (know) is a state, so sedang is not attached."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "Tahu (know) is a state, not an action, so it never takes sedang. For 'now I know', say sudah tahu.",
+        "ja": "tahu（知っている）は動作ではなく状態なので、sedang は付けません。「もう分かった」は sudah tahu です。",
+        "ja_en": "tahu (know) is a state, not an action, so sedang is not attached. 'Now I know' is sudah tahu."
+       },
+       "fix": "Sekarang saya sudah tahu masalahnya."
+      },
+      {
+       "text": "Petang ini saya akan hantar laporan.",
+       "meaning": {
+        "en": "akan hantar = will send; a plan for 'petang ini' (this afternoon).",
+        "ja": "akan hantar＝送る予定。「petang ini（今日の午後）」の予定に合う。",
+        "ja_en": "akan hantar = plan to send. Fits a plan for 'petang ini' (this afternoon)."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese 知っている ends in 〜ている, so learners add sedang. Malay tahu and kenal are states and need no marker.",
+      "ja": "日本語の「知っている」には「〜ている」があるので、sedang を足してしまいがちです。マレー語の tahu や kenal は状態を表すので、何も付けません。",
+      "ja_en": "Since Japanese 'shitte iru' has '-te iru', learners tend to add sedang. Malay tahu and kenal express states, so nothing is attached."
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Read and listen to a Monday briefing. Notice the highlighted time words, then check what you noticed.",
+    "ja": "月曜の朝会を読んで聞きましょう。強調された時の言葉に注目し、気づいたことを確認します。",
+    "ja_en": "Read and listen to a Monday morning meeting. Pay attention to the highlighted time words, and check what you noticed."
+   },
+   "teacher": {
+    "en": "Read the dialogue twice. The second time, pause after each bold word and ask: done, now, still, not yet or later?",
+    "ja": "会話を2回読みます。2回目は太字の言葉ごとに止めて、「済んだ・今・まだ続いている・まだ・これから」のどれかを聞きましょう。",
+    "ja_en": "Read the conversation twice. The second time, stop at each bold word and ask which it is: done, now, still continuing, not yet, from now."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "msa-m1",
+     "title": {
+      "en": "Monday briefing at Kenari Foods, Klang",
+      "ja": "月曜の朝会（ケナリ・フーズ、クラン）",
+      "ja_en": "Monday morning meeting (Kenari Foods, Klang)",
+      "ms": "Taklimat pagi Isnin di Kenari Foods, Klang"
+     },
+     "lines": [
+      {
+       "speaker": "Encik Hafiz",
+       "text": "Selamat pagi, semua. Kenji, bagaimana dengan pesanan Pulau Pinang?"
+      },
+      {
+       "speaker": "Kenji",
+       "text": "Kami **sudah** bungkus 300 kotak. Baki 200 kotak **belum** siap lagi."
+      },
+      {
+       "speaker": "Encik Hafiz",
+       "text": "Ada masalah?"
+      },
+      {
+       "speaker": "Kenji",
+       "text": "Ada. Mesin pembungkus **masih** rosak. Juruteknik **sedang** membaikinya sekarang."
+      },
+      {
+       "speaker": "Encik Hafiz",
+       "text": "Pelanggan sudah tahu?"
+      },
+      {
+       "speaker": "Kenji",
+       "text": "Sudah. Saya **baru sahaja** menelefon mereka. Esok saya **akan** hantar jadual baharu."
+      },
+      {
+       "speaker": "Kenji",
+       "text": "Setelah mesin itu dibaiki, **barulah** kami boleh siapkan baki pesanan."
+      }
+     ],
+     "points": [
+      {
+       "en": "Malay verbs never change for time. A word before the verb carries it: sudah (done), sedang (now), akan (will).",
+       "ja": "マレー語の動詞は時によって形が変わりません。動詞の前の言葉が時を表します：sudah（済んだ）、sedang（今している）、akan（これから）。",
+       "ja_en": "Malay verbs don't change form by time. The word before the verb shows time: sudah (done), sedang (doing now), akan (from now)."
+      },
+      {
+       "en": "Belum = not yet (it will happen); masih = still (it goes on). Masih belum stresses a delay.",
+       "ja": "belum＝まだ〜ない（これから起こる）、masih＝まだ〜している（続いている）。masih belum は遅れを強調します。",
+       "ja_en": "belum = not yet (will happen from now), masih = still doing (continuing). masih belum emphasises a delay."
+      },
+      {
+       "en": "Baru sahaja + verb = only just did it: baru sahaja menelefon.",
+       "ja": "baru sahaja＋動詞＝〜したばかり：baru sahaja menelefon（電話したばかり）。",
+       "ja_en": "baru sahaja + verb = just did: baru sahaja menelefon (just phoned)."
+      },
+      {
+       "en": "C1 stretch: setelah X, barulah Y = Y can happen only after X.",
+       "ja": "C1への挑戦：setelah X, barulah Y＝X が済んで初めて Y ができる。",
+       "ja_en": "Challenge towards C1: setelah X, barulah Y = only after X is done can Y happen."
+      }
+     ]
+    },
+    {
+     "id": "msa-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "Encik Hafiz asks how the Penang order is going",
+     "prompt": "Encik Hafiz: \"Bagaimana dengan pesanan Pulau Pinang?\"",
+     "options": [
+      {
+       "text": "Kami sudah bungkus 300 kotak setakat ini.",
+       "meaning": {
+        "en": "setakat ini = so far; with sudah it gives a running total.",
+        "ja": "setakat ini＝今までのところ。sudah と一緒に途中経過の合計を伝える。",
+        "ja_en": "setakat ini = up to now. Together with sudah, it conveys a running total."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Setakat ini 300 kotak sudah dibungkus, dan bakinya akan siap esok.",
+       "meaning": {
+        "en": "sudah dibungkus = has been packed; the boxes come first, then akan gives the forecast.",
+        "ja": "sudah dibungkus＝もう梱包された。箱を先に言い、akan で見通しを加える。",
+        "ja_en": "sudah dibungkus = has already been packed. Say the boxes first, and add the forecast with akan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Kami akan bungkus 300 kotak setakat ini.",
+       "meaning": {
+        "en": "akan = will, later; it clashes with 'setakat ini' (so far, up to now).",
+        "ja": "akan＝これから。「setakat ini（今までのところ）」と合わない。",
+        "ja_en": "akan = from now. Doesn't match 'setakat ini' (up to now)."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "Setakat ini (so far) looks back at what is done, so use sudah, not akan (will).",
+        "ja": "setakat ini（今までのところ）は済んだことを振り返る言葉なので、akan ではなく sudah を使います。",
+        "ja_en": "setakat ini (up to now) looks back at what is done, so use sudah, not akan."
+       },
+       "fix": "Kami sudah bungkus 300 kotak setakat ini."
+      },
+      {
+       "text": "Kami sudah bungkus 300 kotak-kotak setakat ini.",
+       "meaning": {
+        "en": "300 kotak-kotak = 300 boxes, doubled; a number already shows more than one.",
+        "ja": "300 kotak-kotak＝300箱を重ねた形。数字があれば複数だと分かる。",
+        "ja_en": "300 kotak-kotak = 300 boxes in the doubled form. A number already shows it is plural."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "After a number, don't double the noun: 300 kotak, not 300 kotak-kotak.",
+        "ja": "数字の後では名詞を重ねません：300 kotak-kotak ではなく 300 kotak です。",
+        "ja_en": "After a number, don't double the noun: it's 300 kotak, not 300 kotak-kotak."
+       },
+       "fix": "Kami sudah bungkus 300 kotak setakat ini."
+      }
+     ]
+    },
+    {
+     "id": "msa-l05",
+     "kind": "pair",
+     "band": 3,
+     "context": "Reporting a problem with the packing machine",
+     "options": [
+      {
+       "text": "Mesin itu masih rosak, tetapi juruteknik sedang membaikinya.",
+       "meaning": {
+        "en": "masih rosak = still broken; sedang membaikinya = repairing it now, so help is under way.",
+        "ja": "masih rosak＝まだ壊れている。sedang membaikinya＝今修理中で、対応は進んでいる。",
+        "ja_en": "masih rosak = still broken. sedang membaikinya = repairing it now; action is under way."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Mesin itu sedang rosak, tetapi juruteknik sedang membaikinya.",
+       "meaning": {
+        "en": "sedang rosak = (not used); rosak is a state, so say masih rosak or just rosak.",
+        "ja": "sedang rosak＝（使わない）。rosak は状態なので masih rosak か rosak だけにする。",
+        "ja_en": "sedang rosak = (not used). rosak is a state, so make it masih rosak or just rosak."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "Rosak (broken) is a state, like 壊れている. Use masih rosak (still broken) or just rosak, not sedang rosak.",
+        "ja": "rosak（壊れている）は「壊れている」と同じく状態です。sedang rosak ではなく masih rosak か rosak にします。",
+        "ja_en": "rosak (broken) is a state, like 'kowarete iru'. Make it masih rosak or rosak, not sedang rosak."
+       },
+       "fix": "Mesin itu masih rosak, tetapi juruteknik sedang membaikinya."
+      }
+     ]
+    },
+    {
+     "id": "msa-l06",
+     "kind": "spot",
+     "band": 2,
+     "context": "A customer asks when you sent the goods",
+     "options": [
+      {
+       "text": "Kami sudah hantar barang itu di hari Isnin.",
+       "meaning": {
+        "en": "di = at (a place); for a day or a time, Malay uses pada.",
+        "ja": "di＝（場所）で。曜日や時間には pada を使う。",
+        "ja_en": "di = at (a place). For days of the week and times, use pada."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Di is for places. For days and times, use pada: pada hari Isnin.",
+        "ja": "di は場所に使います。曜日や時間には pada を使います：pada hari Isnin。",
+        "ja_en": "di is used for places. For days and times use pada: pada hari Isnin."
+       }
+      },
+      {
+       "text": "Kami sudah hantar barang itu pada hari Isnin.",
+       "meaning": {
+        "en": "pada hari Isnin = on Monday; pada marks a time, and sudah shows it is done.",
+        "ja": "pada hari Isnin＝月曜日に。pada は時を示し、sudah で済んだことを示す。",
+        "ja_en": "pada hari Isnin = on Monday. pada shows the time and sudah shows it is done."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Barang itu telah dihantar pada hari Isnin dan sepatutnya sampai hari ini.",
+       "meaning": {
+        "en": "sepatutnya sampai = should arrive; telah dihantar reports the sending, then the expected arrival.",
+        "ja": "sepatutnya sampai＝届くはず。telah dihantar で発送を伝え、到着の見込みを続ける。",
+        "ja_en": "sepatutnya sampai = should arrive. telah dihantar reports the shipping, then the expected arrival follows."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "msa-l07",
+     "kind": "slip",
+     "band": 3,
+     "context": "Introducing yourself to a new client (you joined Kenari Foods in 2022 and still work there)",
+     "options": [
+      {
+       "text": "Selamat berkenalan, Encik Lim. Saya Kenji dari Kenari Foods.",
+       "meaning": {
+        "en": "Selamat berkenalan = nice to meet you; name plus company is a clear introduction.",
+        "ja": "Selamat berkenalan＝はじめまして。名前と会社名で分かりやすい自己紹介。",
+        "ja_en": "Selamat berkenalan = nice to meet you. Name and company name make a clear self-introduction."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya pernah bekerja di Kenari Foods sejak 2022.",
+       "meaning": {
+        "en": "pernah = did once, now over; it can't go with 'sejak 2022' for a job still going on.",
+        "ja": "pernah＝（以前）〜したことがある、今は終わっている。今も続く「sejak 2022（2022年から）」とは合わない。",
+        "ja_en": "pernah = have done (before), now over. Doesn't match 'sejak 2022' (since 2022), which still continues."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "Pernah is a past experience that is over. For a job still going on since 2022, say sudah bekerja or just bekerja.",
+        "ja": "pernah は終わった経験です。2022年から今も続いている仕事なら sudah bekerja、または bekerja だけにします。",
+        "ja_en": "pernah is an experience that is over. For a job continuing since 2022 until now, make it sudah bekerja, or just bekerja."
+       },
+       "fix": "Saya sudah bekerja di Kenari Foods sejak 2022."
+      },
+      {
+       "text": "Sebelum itu, saya bekerja di pejabat kami di Osaka.",
+       "meaning": {
+        "en": "Sebelum itu = before that; the time phrase shows it is past, so no marker is needed.",
+        "ja": "Sebelum itu＝その前は。時の言葉で過去だと分かるので、印は要らない。",
+        "ja_en": "Sebelum itu = before that. The time words show it's the past, so no marker is needed."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Mulai hari ini, saya akan menguruskan akaun syarikat encik.",
+       "meaning": {
+        "en": "Mulai hari ini = from today; akan menguruskan gives the new role from now on.",
+        "ja": "Mulai hari ini＝今日から。akan menguruskan で今後の担当を伝える。",
+        "ja_en": "Mulai hari ini = from today. akan menguruskan conveys the role from now on."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Learners match pernah to 〜たことがある, then also use it for 〜てきた (still going on). Pernah is only for experience that is over.",
+      "ja": "pernah を「〜たことがある」と覚えると、「〜してきた」（今も続いている）にも使ってしまいがちです。pernah は終わった経験だけに使います。",
+      "ja_en": "If you learn pernah as '-ta koto ga aru', you tend to use it for '-te kita' (still continuing) too. pernah is used only for experiences that are over."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Short items, one after another. Say each sentence before you answer: speed comes from saying it, not from reading it.",
+    "ja": "短い問題が続きます。答える前に毎回文を声に出しましょう。速さは読むことではなく、言うことから身につきます。",
+    "ja_en": "Short questions continue. Say the sentence aloud every time before answering. Speed comes from saying, not from reading."
+   },
+   "teacher": {
+    "en": "Watch for sedang with states (tahu, rosak, berkahwin) and for habits. These are the slips Japanese speakers make most.",
+    "ja": "状態（tahu, rosak, berkahwin）や習慣に sedang を付けていないか注意しましょう。日本語話者に一番多いミスです。",
+    "ja_en": "Watch whether sedang is being attached to states (tahu, rosak, berkahwin) or habits. These are the most common mistakes of Japanese speakers."
+   },
+   "steps": [
+    {
+     "id": "msa-l08",
+     "kind": "choice",
+     "band": 2,
+     "context": "It is 4 p.m. Puan Lee checks on an invoice.",
+     "prompt": "Puan Lee: \"Awak sudah hantar invois kepada Encik Lim?\"",
+     "options": [
+      {
+       "text": "Sudah. Saya hantar pagi tadi.",
+       "meaning": {
+        "en": "Sudah = yes, done; the short answer to a sudah question, then the time.",
+        "ja": "Sudah＝はい、済みました。sudah の質問への短い答えで、その後に時を言う。",
+        "ja_en": "Sudah = yes, it's done. A short answer to a sudah question, then say the time."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Belum lagi, puan. Saya akan hantar sebelum pukul lima.",
+       "meaning": {
+        "en": "Belum lagi = not yet; with akan and a time, it promises when.",
+        "ja": "Belum lagi＝まだです。akan と時間で、いつ送るかを約束する。",
+        "ja_en": "Belum lagi = not yet. With akan and a time, it promises when."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Tidak lagi, puan. Saya akan hantar sebelum pukul lima.",
+       "meaning": {
+        "en": "Tidak lagi = no longer; it says you stopped, not that you haven't done it yet.",
+        "ja": "Tidak lagi＝もう〜しない。「まだしていない」ではなく、やめたという意味になる。",
+        "ja_en": "Tidak lagi = no longer do. It means you stopped, not 'haven't done yet'."
+       },
+       "verdict": "wrong",
+       "error": "negation",
+       "note": {
+        "en": "Tidak lagi means no longer (you stopped). For not yet, say belum or belum lagi.",
+        "ja": "tidak lagi は「もう〜しない（やめた）」の意味です。「まだ」は belum か belum lagi と言います。",
+        "ja_en": "tidak lagi means 'no longer do (stopped)'. For 'not yet', say belum or belum lagi."
+       },
+       "fix": "Belum lagi, puan. Saya akan hantar sebelum pukul lima."
+      }
+     ]
+    },
+    {
+     "id": "msa-l09",
+     "kind": "pair",
+     "band": 2,
+     "context": "Small talk about a colleague, Puan Wong",
+     "options": [
+      {
+       "text": "Puan Wong sudah berkahwin dan ada dua orang anak.",
+       "meaning": {
+        "en": "sudah berkahwin = is married; the wedding is done and its result goes on.",
+        "ja": "sudah berkahwin＝結婚している。結婚は済んでいて、その結果が続いている。",
+        "ja_en": "sudah berkahwin = is married. The marriage is done, and its result continues."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Puan Wong sedang berkahwin dan ada dua orang anak.",
+       "meaning": {
+        "en": "sedang berkahwin = getting married right now, in the middle of the wedding; not 'is married'.",
+        "ja": "sedang berkahwin＝今まさに結婚式の最中。「結婚している」の意味にはならない。",
+        "ja_en": "sedang berkahwin = right now in the middle of the wedding. It doesn't mean 'is married'."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "Sedang berkahwin means the wedding is happening now. For is married (結婚している), say sudah berkahwin.",
+        "ja": "sedang berkahwin は「今結婚式の最中」という意味です。「結婚している」は sudah berkahwin です。",
+        "ja_en": "sedang berkahwin means 'the wedding is happening now'. 'Is married' is sudah berkahwin."
+       },
+       "fix": "Puan Wong sudah berkahwin dan ada dua orang anak."
+      }
+     ]
+    },
+    {
+     "id": "msa-l10",
+     "kind": "spot",
+     "band": 2,
+     "context": "A colleague asks if you know the new supplier, Encik Lim",
+     "options": [
+      {
+       "text": "Saya bukan kenal Encik Lim, tetapi saya akan berjumpa dengannya esok.",
+       "meaning": {
+        "en": "bukan = is not (with nouns); kenal is a verb, so it takes tidak or belum.",
+        "ja": "bukan＝〜ではない（名詞に使う）。kenal は動詞なので tidak か belum を使う。",
+        "ja_en": "bukan = is not (used with nouns). kenal is a verb, so use tidak or belum."
+       },
+       "verdict": "wrong",
+       "error": "negation",
+       "note": {
+        "en": "Kenal is a verb, so bukan cannot negate it. Not met yet: belum kenal.",
+        "ja": "kenal は動詞なので、bukan では否定できません。まだ会ったことがないなら belum kenal です。",
+        "ja_en": "kenal is a verb, so it can't be negated with bukan. If you haven't met yet, it's belum kenal."
+       }
+      },
+      {
+       "text": "Saya belum kenal Encik Lim, tetapi saya akan berjumpa dengannya esok.",
+       "meaning": {
+        "en": "belum kenal = not acquainted yet; tomorrow's meeting will change that.",
+        "ja": "belum kenal＝まだ面識がない。明日会えば変わる。",
+        "ja_en": "belum kenal = no acquaintance yet. It will change when you meet tomorrow."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Belum lagi. Kami cuma pernah berbalas e-mel, tetapi esok kami akan berjumpa.",
+       "meaning": {
+        "en": "pernah berbalas e-mel = have exchanged emails; past experience, while akan berjumpa is the plan.",
+        "ja": "pernah berbalas e-mel＝メールをやり取りしたことがある。過去の経験で、akan berjumpa が予定。",
+        "ja_en": "pernah berbalas e-mel = have exchanged emails. A past experience; akan berjumpa is the plan."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "msa-l11",
+     "kind": "choice",
+     "band": 3,
+     "context": "Your visit to the factory in Johor next Tuesday is already booked",
+     "prompt": "Puan Lee: \"Minggu depan awak ke Johor, kan?\"",
+     "options": [
+      {
+       "text": "Ya, saya akan pergi ke Johor pada hari Selasa.",
+       "meaning": {
+        "en": "akan pergi = will go; a plan, with the day after pada.",
+        "ja": "akan pergi＝行く予定。予定で、pada の後に曜日を言う。",
+        "ja_en": "akan pergi = plan to go. A plan, with the day of the week after pada."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Ya, saya akan melawat kilang Tsubame pada hari Selasa dan pulang pada hari Rabu.",
+       "meaning": {
+        "en": "akan melawat = will visit; one akan covers both planned actions.",
+        "ja": "akan melawat＝訪問する予定。akan 1つで予定の動作2つをまとめている。",
+        "ja_en": "akan melawat = plan to visit. One akan covers both planned actions."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Ya, saya sedang pergi ke Johor pada hari Selasa.",
+       "meaning": {
+        "en": "sedang pergi = on the way now; it can't describe next Tuesday's trip.",
+        "ja": "sedang pergi＝今向かっている最中。来週火曜の出張には使えない。",
+        "ja_en": "sedang pergi = on the way right now. Can't be used for next Tuesday's trip."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "English uses 'I'm going' for plans, but Malay sedang is only for now. For next week, use akan.",
+        "ja": "英語では予定に I'm going を使いますが、マレー語の sedang は「今」だけです。来週のことには akan を使います。",
+        "ja_en": "In English you use I'm going for plans, but Malay sedang is only 'now'. For next week use akan."
+       },
+       "fix": "Ya, saya akan pergi ke Johor pada hari Selasa."
+      }
+     ]
+    },
+    {
+     "id": "msa-l12",
+     "kind": "pair",
+     "band": 3,
+     "context": "A formal email to a customer: the meeting date is fixed",
+     "options": [
+      {
+       "text": "Mesyuarat itu akan diadakan pada hari Jumaat, 18 Disember.",
+       "meaning": {
+        "en": "akan diadakan = will be held; di- because the meeting is the subject.",
+        "ja": "akan diadakan＝開かれる予定。会議が主語なので di- を使う。",
+        "ja_en": "akan diadakan = will be held. The meeting is the subject, so use di-."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Mesyuarat itu akan adakan pada hari Jumaat, 18 Disember.",
+       "meaning": {
+        "en": "akan adakan = will hold; with the meeting as subject, the verb needs di-.",
+        "ja": "akan adakan＝開く（能動）。会議が主語なら動詞に di- が必要。",
+        "ja_en": "akan adakan = will hold (active). If the meeting is the subject, the verb needs di-."
+       },
+       "verdict": "wrong",
+       "error": "passive",
+       "note": {
+        "en": "The meeting is held; it does not hold anything. So the verb takes di-: akan diadakan.",
+        "ja": "会議は「開かれる」もので、何かを「開く」のではありません。動詞は di- を付けて akan diadakan です。",
+        "ja_en": "The meeting is 'held'; it doesn't 'hold' something. The verb takes di-: akan diadakan."
+       },
+       "fix": "Mesyuarat itu akan diadakan pada hari Jumaat, 18 Disember."
+      }
+     ]
+    },
+    {
+     "id": "msa-l13",
+     "kind": "slip",
+     "band": 2,
+     "context": "A message to your colleague, Encik Hafiz, about the stock check",
+     "options": [
+      {
+       "text": "Encik Hafiz, saya sudah sampai di gudang.",
+       "meaning": {
+        "en": "sudah sampai di = have arrived at; di marks the place you are now.",
+        "ja": "sudah sampai di＝〜に着いた。di は今いる場所を示す。",
+        "ja_en": "sudah sampai di = arrived at. di shows the place you are now."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya sudah cek stok pagi ini.",
+       "meaning": {
+        "en": "cek = a bank cheque; for 'check', standard Malay says semak or periksa.",
+        "ja": "cek＝小切手。「確認する」は標準マレー語で semak か periksa。",
+        "ja_en": "cek = a cheque. 'To check' in standard Malay is semak or periksa."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "In standard Malay, cek is a bank cheque. To check stock, say semak: Saya sudah semak stok.",
+        "ja": "標準マレー語の cek は小切手のことです。在庫の確認は semak を使います：Saya sudah semak stok。",
+        "ja_en": "In standard Malay, cek means a cheque. For checking stock use semak: Saya sudah semak stok."
+       },
+       "fix": "Saya sudah semak stok pagi ini.",
+       "review": "Cek for 'check' is very common in Malaysian speech and messages; standard (DBP) Malay keeps cek for a cheque and uses semak or periksa."
+      },
+      {
+       "text": "Semua barang ada, tetapi tepung belum sampai lagi.",
+       "meaning": {
+        "en": "belum sampai lagi = has not arrived yet; the flour is still expected.",
+        "ja": "belum sampai lagi＝まだ届いていない。小麦粉はこれから届く見込み。",
+        "ja_en": "belum sampai lagi = hasn't arrived yet. The flour is still expected to come."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya akan balik ke pejabat selepas makan tengah hari.",
+       "meaning": {
+        "en": "akan balik = will go back; the plan for after lunch.",
+        "ja": "akan balik＝戻る予定。昼食後の予定。",
+        "ja_en": "akan balik = plan to return. The plan for after lunch."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese チェック comes from English 'check', so learners say cek. In standard Malay, cek is a cheque; to check is semak.",
+      "ja": "日本語の「チェック」につられて cek と言いがちです。標準マレー語の cek は小切手のことで、「確認する」は semak です。",
+      "ja_en": "Influenced by Japanese 'chekku', learners tend to say cek. In standard Malay cek is a cheque, and 'to check' is semak."
+     }
+    },
+    {
+     "id": "msa-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "The plant manager, Encik Hamid, asks why the line stopped",
+     "prompt": "Encik Hamid: \"Kenapa mesin itu berhenti?\"",
+     "options": [
+      {
+       "text": "Mesin itu rosak semasa kami sedang membungkus kotak.",
+       "meaning": {
+        "en": "semasa ... sedang = while (we) were doing; sedang also works for background in the past.",
+        "ja": "semasa … sedang＝〜している最中に。sedang は過去の背景にも使える。",
+        "ja_en": "semasa … sedang = while in the middle of doing. sedang can also be used for a past background."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Semasa kami sedang menguji kelompok ketiga, motor mesin itu tiba-tiba rosak.",
+       "meaning": {
+        "en": "tiba-tiba rosak = suddenly broke down; sedang gives the background, the breakdown interrupts it.",
+        "ja": "tiba-tiba rosak＝突然壊れた。sedang が背景を表し、故障がそれをさえぎる。",
+        "ja_en": "tiba-tiba rosak = suddenly broke. sedang expresses the background, and the breakdown interrupts it."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Mesin itu rosak semasa kami sedang membungkus banyak kotak-kotak.",
+       "meaning": {
+        "en": "banyak kotak-kotak = many boxes, said twice; banyak already shows more than one.",
+        "ja": "banyak kotak-kotak＝たくさんの箱を二重に言っている。banyak だけで複数だと分かる。",
+        "ja_en": "banyak kotak-kotak = saying 'many boxes' twice. banyak alone shows it's plural."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "Banyak already means more than one, so don't double the noun: banyak kotak, not banyak kotak-kotak.",
+        "ja": "banyak だけで複数の意味になるので、名詞は重ねません：banyak kotak-kotak ではなく banyak kotak です。",
+        "ja_en": "banyak alone means plural, so don't double the noun: it's banyak kotak, not banyak kotak-kotak."
+       },
+       "fix": "Mesin itu rosak semasa kami sedang membungkus banyak kotak."
+      }
+     ]
+    },
+    {
+     "id": "msa-l15",
+     "kind": "spot",
+     "band": 3,
+     "context": "An update to the production manager on the repair",
+     "options": [
+      {
+       "text": "Mesin itu sedang membaiki oleh juruteknik.",
+       "meaning": {
+        "en": "membaiki = repair (active); the machine is repaired, so with oleh it must be dibaiki.",
+        "ja": "membaiki＝修理する（能動）。機械は修理される側なので、oleh と一緒なら dibaiki。",
+        "ja_en": "membaiki = repair (active). The machine is the one being repaired, so with oleh it's dibaiki."
+       },
+       "verdict": "wrong",
+       "error": "passive",
+       "note": {
+        "en": "The machine does not repair anything. With oleh (by), use the di- form: sedang dibaiki oleh juruteknik.",
+        "ja": "機械が何かを修理するわけではありません。oleh（〜によって）と一緒なら di- の形にします：sedang dibaiki oleh juruteknik。",
+        "ja_en": "The machine doesn't repair anything. With oleh (by ~), use the di- form: sedang dibaiki oleh juruteknik."
+       }
+      },
+      {
+       "text": "Mesin itu sedang dibaiki.",
+       "meaning": {
+        "en": "sedang dibaiki = being repaired now; di- because the machine receives the action.",
+        "ja": "sedang dibaiki＝今修理されている。機械が動作を受けるので di- を使う。",
+        "ja_en": "sedang dibaiki = being repaired now. The machine receives the action, so use di-."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Mesin itu sedang dibaiki oleh juruteknik dan sepatutnya siap dalam masa sejam.",
+       "meaning": {
+        "en": "sepatutnya siap dalam masa sejam = should be done within an hour; adds the expected finish.",
+        "ja": "sepatutnya siap dalam masa sejam＝1時間以内に終わるはず。終わる見込みを加えている。",
+        "ja_en": "sepatutnya siap dalam masa sejam = should be finished within an hour. Adds the expected finish."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "msa-l16",
+     "kind": "pair",
+     "band": 3,
+     "context": "A message to the meeting organiser: you are still on the road",
+     "options": [
+      {
+       "text": "Maaf, saya masih dalam perjalanan. Saya akan sampai dalam sepuluh minit.",
+       "meaning": {
+        "en": "dalam sepuluh minit = in ten minutes from now; dalam counts time ahead.",
+        "ja": "dalam sepuluh minit＝今から10分後に。dalam はこれからの時間を数える。",
+        "ja_en": "dalam sepuluh minit = ten minutes from now. dalam counts time ahead."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Maaf, saya masih dalam perjalanan. Saya akan sampai pada sepuluh minit.",
+       "meaning": {
+        "en": "pada = at (a clock time or day); for 'in ten minutes', Malay uses dalam.",
+        "ja": "pada＝（時刻や日）に。「10分後に」は dalam を使う。",
+        "ja_en": "pada = at (a time or day). For 'in ten minutes', use dalam."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Pada is for a clock time or a day. For time from now, use dalam: dalam sepuluh minit.",
+        "ja": "pada は時刻や日に使います。今からの時間には dalam を使います：dalam sepuluh minit。",
+        "ja_en": "pada is used for a time or a day. For time from now use dalam: dalam sepuluh minit."
+       },
+       "fix": "Maaf, saya masih dalam perjalanan. Saya akan sampai dalam sepuluh minit."
+      }
+     ]
+    },
+    {
+     "id": "msa-l17",
+     "kind": "choice",
+     "band": 3,
+     "context": "A customer, Puan Aminah, asks about her refund",
+     "prompt": "Puan Aminah: \"Bayaran balik saya sudah dibuat?\"",
+     "options": [
+      {
+       "text": "Sudah, puan. Kami buat bayaran balik itu semalam.",
+       "meaning": {
+        "en": "Sudah = yes, done; semalam gives the finished time.",
+        "ja": "Sudah＝はい、済みました。semalam（昨日）で終わった時を伝える。",
+        "ja_en": "Sudah = yes, done. semalam (yesterday) gives the finished time."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Ya, puan. Bayaran balik itu telah dibuat semalam dan akan masuk ke akaun puan dalam dua hari bekerja.",
+       "meaning": {
+        "en": "telah dibuat = has been made; formal, then akan masuk says when it arrives.",
+        "ja": "telah dibuat＝もう行われた。改まった言い方で、akan masuk で入金の時期を伝える。",
+        "ja_en": "telah dibuat = has already been made. A formal phrasing, and akan masuk conveys when it will arrive."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Ya, puan. Bayaran balik itu telah buat semalam.",
+       "meaning": {
+        "en": "telah buat = has made (active); the refund is the subject, so it needs dibuat.",
+        "ja": "telah buat＝した（能動）。返金が主語なので dibuat が必要。",
+        "ja_en": "telah buat = did (active). The refund is the subject, so dibuat is needed."
+       },
+       "verdict": "wrong",
+       "error": "passive",
+       "note": {
+        "en": "The refund is what was made, so the verb takes di-: telah dibuat.",
+        "ja": "返金は「行われた」ものなので、動詞に di- を付けます：telah dibuat。",
+        "ja_en": "The refund is the thing 'that was made', so attach di- to the verb: telah dibuat."
+       },
+       "fix": "Ya, puan. Bayaran balik itu telah dibuat semalam.",
+       "review": "'Bayaran balik tu dah buat' is heard in casual speech; with formal telah, standard Malay needs dibuat."
+      }
+     ]
+    },
+    {
+     "id": "msa-l18",
+     "kind": "slip",
+     "band": 3,
+     "context": "A weekly report in Malay to head office",
+     "options": [
+      {
+       "text": "Minggu ini kami telah menghantar 500 kotak kepada pelanggan.",
+       "meaning": {
+        "en": "telah menghantar = have sent; the formal partner of sudah, right for a report.",
+        "ja": "telah menghantar＝送った。sudah の改まった形で、報告書に合う。",
+        "ja_en": "telah menghantar = sent. The formal form of sudah; fits a report."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Pemasangan mesin baharu masih belum selesai.",
+       "meaning": {
+        "en": "masih belum selesai = still not finished; stresses that the job is taking longer than planned.",
+        "ja": "masih belum selesai＝まだ終わっていない。予定より長くかかっていることを強調する。",
+        "ja_en": "masih belum selesai = still not finished. Emphasises it's taking longer than planned."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Semua dokumen-dokumen telah disemak oleh bahagian kewangan.",
+       "meaning": {
+        "en": "semua dokumen-dokumen = all documents, doubled; semua already shows more than one.",
+        "ja": "semua dokumen-dokumen＝すべての書類を二重に言っている。semua だけで複数だと分かる。",
+        "ja_en": "semua dokumen-dokumen = saying 'all documents' twice. semua alone shows it's plural."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "Semua (all) already shows more than one, so don't double the noun: semua dokumen.",
+        "ja": "semua（すべての）だけで複数だと分かるので、名詞は重ねません：semua dokumen。",
+        "ja_en": "semua (all) alone shows plural, so don't double the noun: semua dokumen."
+       },
+       "fix": "Semua dokumen telah disemak oleh bahagian kewangan."
+      },
+      {
+       "text": "Kami akan menghantar laporan penuh pada hari Jumaat.",
+       "meaning": {
+        "en": "akan menghantar = will send; the next step, with the day after pada.",
+        "ja": "akan menghantar＝送る予定。次のステップで、pada の後に曜日を言う。",
+        "ja_en": "akan menghantar = plan to send. The next step, with the day after pada."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese nouns have no plural form, so once learners meet doubling, they overuse it, even after semua or a number.",
+      "ja": "日本語の名詞には複数形がないため、重ねる形（dokumen-dokumen）を覚えると、semua や数字の後にまで使ってしまいがちです。",
+      "ja_en": "Since Japanese nouns have no plural form, once learners learn the doubled form, they tend to use it even after semua or numbers."
+     }
+    },
+    {
+     "id": "msa-l19",
+     "kind": "spot",
+     "band": 2,
+     "context": "Telling a new colleague about your morning routine",
+     "options": [
+      {
+       "text": "Setiap pagi saya sedang semak e-mel dahulu.",
+       "meaning": {
+        "en": "sedang = right now; a daily habit (setiap pagi) needs no marker.",
+        "ja": "sedang＝今まさに。毎日の習慣（setiap pagi）には印は要らない。",
+        "ja_en": "sedang = right now. A daily habit (setiap pagi) needs no marker."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "Sedang is for an action going on now. For a habit with setiap pagi, use the bare verb.",
+        "ja": "sedang は今進行中の動作に使います。setiap pagi（毎朝）のような習慣には、動詞だけを使います。",
+        "ja_en": "sedang is for an action in progress now. For a habit like setiap pagi (every morning), use the verb alone."
+       }
+      },
+      {
+       "text": "Setiap pagi saya semak e-mel dahulu.",
+       "meaning": {
+        "en": "setiap pagi = every morning; a habit, so the verb stands alone.",
+        "ja": "setiap pagi＝毎朝。習慣なので動詞だけでよい。",
+        "ja_en": "setiap pagi = every morning. It's a habit, so the verb alone is fine."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Biasanya saya menyemak e-mel dahulu, kemudian saya menyediakan laporan harian.",
+       "meaning": {
+        "en": "Biasanya = usually; habits take a time word, not sedang.",
+        "ja": "Biasanya＝ふだんは。習慣には sedang ではなく、時の言葉を使う。",
+        "ja_en": "Biasanya = usually. For habits, use a time word, not sedang."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "msa-l20",
+     "kind": "choice",
+     "band": 4,
+     "context": "It is Wednesday. The product launch is on Monday.",
+     "prompt": "Pelanggan: \"Adakah semuanya akan siap untuk pelancaran?\"",
+     "options": [
+      {
+       "text": "Ya, semuanya akan siap sebelum hari Isnin.",
+       "meaning": {
+        "en": "akan siap sebelum = will be ready before; a clear promise with a deadline.",
+        "ja": "akan siap sebelum＝〜までに仕上がる。締め切りのあるはっきりした約束。",
+        "ja_en": "akan siap sebelum = will be done before ~. A clear promise with a deadline."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Kebanyakan bahan sudah siap. Yang masih belum siap hanyalah risalah, dan itu akan siap esok.",
+       "meaning": {
+        "en": "masih belum siap = still not ready; names the one item left and when it will be done.",
+        "ja": "masih belum siap＝まだ仕上がっていない。残っている1つと、それが仕上がる時を伝える。",
+        "ja_en": "masih belum siap = still not finished. Conveys the one thing left and when it will be finished."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Semua persiapan dijangka selesai menjelang hari Jumaat, iaitu tiga hari sebelum pelancaran.",
+       "meaning": {
+        "en": "menjelang = by, as it nears; formal, and it gives a safe margin before Monday.",
+        "ja": "menjelang＝〜が近づく頃までに。改まった言い方で、月曜までに余裕を持たせている。",
+        "ja_en": "menjelang = by the time ~ approaches. A formal phrasing that leaves a margin before Monday."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Ya, semuanya pernah siap untuk pelancaran.",
+       "meaning": {
+        "en": "pernah = has happened before; it can't promise something for Monday.",
+        "ja": "pernah＝以前〜したことがある。月曜のことを約束するのには使えない。",
+        "ja_en": "pernah = have done before. Can't be used to promise something for Monday."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "Pernah looks back at past experience. For a promise about Monday, use akan: semuanya akan siap.",
+        "ja": "pernah は過去の経験を振り返る言葉です。月曜についての約束には akan を使います：semuanya akan siap。",
+        "ja_en": "pernah looks back at past experience. For a promise about Monday use akan: semuanya akan siap."
+       },
+       "fix": "Ya, semuanya akan siap untuk pelancaran."
+      }
+     ]
+    },
+    {
+     "id": "msa-l21",
+     "kind": "pair",
+     "band": 4,
+     "context": "A formal reply about goods held at customs",
+     "options": [
+      {
+       "text": "Barang itu masih belum dilepaskan oleh pihak kastam, walaupun semua dokumen telah dihantar.",
+       "meaning": {
+        "en": "masih belum dilepaskan = still not released; stresses a delay despite the documents.",
+        "ja": "masih belum dilepaskan＝まだ通関されていない。書類を出したのに遅れていることを強調する。",
+        "ja_en": "masih belum dilepaskan = still not cleared. Emphasises the delay even though documents were sent."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Barang itu belum masih dilepaskan oleh pihak kastam, walaupun semua dokumen telah dihantar.",
+       "meaning": {
+        "en": "belum masih = (wrong order); the fixed phrase is masih belum, still not yet.",
+        "ja": "belum masih＝（順番が逆）。決まった言い方は masih belum（まだ〜ていない）。",
+        "ja_en": "belum masih = (reversed order). The set phrase is masih belum (still not yet)."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "The order is fixed: masih belum (still not yet), never belum masih.",
+        "ja": "順番は決まっています：masih belum（まだ〜ていない）で、belum masih とは言いません。",
+        "ja_en": "The order is fixed: masih belum (still not yet); you don't say belum masih."
+       },
+       "fix": "Barang itu masih belum dilepaskan oleh pihak kastam, walaupun semua dokumen telah dihantar."
+      }
+     ]
+    },
+    {
+     "id": "msa-l22",
+     "kind": "spot",
+     "band": 4,
+     "context": "A short speech at the team's year-end dinner",
+     "options": [
+      {
+       "text": "Sepanjang tiga tahun ini, pasukan kita bukan pernah gagal mencapai sasaran.",
+       "meaning": {
+        "en": "bukan pernah = (not used); pernah is negated with tidak or belum, never bukan.",
+        "ja": "bukan pernah＝（使わない）。pernah の否定は tidak か belum で、bukan は使わない。",
+        "ja_en": "bukan pernah = (not used). pernah is negated with tidak or belum, not bukan."
+       },
+       "verdict": "wrong",
+       "error": "negation",
+       "note": {
+        "en": "Pernah is negated with tidak (never) or belum (not yet), not bukan: tidak pernah gagal.",
+        "ja": "pernah の否定は tidak（一度も〜ない）か belum（まだ〜ない）で、bukan は使いません：tidak pernah gagal。",
+        "ja_en": "pernah is negated with tidak (never) or belum (not yet), not bukan: tidak pernah gagal."
+       }
+      },
+      {
+       "text": "Sepanjang tiga tahun ini, pasukan kita tidak pernah gagal mencapai sasaran.",
+       "meaning": {
+        "en": "tidak pernah = never; a strong, proud statement for a speech.",
+        "ja": "tidak pernah＝一度も〜ない。スピーチにふさわしい、力強く誇らしい言い方。",
+        "ja_en": "tidak pernah = never once. A strong, proud phrasing fitting a speech."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Dalam tempoh tiga tahun, pasukan kita belum pernah sekali pun gagal mencapai sasaran, dan saya yakin tahun depan juga begitu.",
+       "meaning": {
+        "en": "belum pernah sekali pun = not even once so far; leaves room for the future, with confidence.",
+        "ja": "belum pernah sekali pun＝これまで一度も〜ない。今後についても自信をこめて含みを残す。",
+        "ja_en": "belum pernah sekali pun = not even once up to now. Leaves room for the future, with confidence."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "id": "msa-l23",
+     "kind": "slip",
+     "band": 3,
+     "context": "A WhatsApp message to an important supplier, Encik Lim, about a late invoice",
+     "options": [
+      {
+       "text": "Selamat petang, Encik Lim.",
+       "meaning": {
+        "en": "Selamat petang = good afternoon; a polite opener.",
+        "ja": "Selamat petang＝こんにちは（午後）。丁寧な書き出し。",
+        "ja_en": "Selamat petang = good afternoon. A polite opening."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Kami masih menunggu invois untuk pesanan bulan lepas.",
+       "meaning": {
+        "en": "masih menunggu = still waiting; states the situation without blame.",
+        "ja": "masih menunggu＝まだ待っている。相手を責めずに状況を伝える。",
+        "ja_en": "masih menunggu = still waiting. Conveys the situation without blaming."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Kenapa encik belum hantar invois itu lagi?",
+       "meaning": {
+        "en": "Kenapa ... belum = why not yet; good Malay, but it sounds like blame to an important supplier.",
+        "ja": "Kenapa … belum＝なぜまだ〜ないのか。正しいマレー語だが、大事な取引先には責めているように聞こえる。",
+        "ja_en": "Kenapa … belum = why not yet. Correct Malay, but to an important supplier it sounds like blaming."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Malay, but Kenapa ... belum asks the supplier to explain a failure. Ask when it will come instead.",
+        "ja": "正しいマレー語ですが、Kenapa … belum は相手に失敗の説明を求める言い方です。代わりに、いつ届くかを聞きましょう。",
+        "ja_en": "It's correct Malay, but Kenapa … belum asks the other side to explain a failure. Ask instead when it will arrive."
+       },
+       "fix": "Boleh saya tahu bila invois itu akan dihantar?"
+      },
+      {
+       "text": "Terima kasih atas kerjasama encik.",
+       "meaning": {
+        "en": "kerjasama = cooperation; a polite closing that thanks the supplier.",
+        "ja": "kerjasama＝協力。取引先に感謝する丁寧な結び。",
+        "ja_en": "kerjasama = cooperation. A polite closing thanking the supplier."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese まだですか can sound neutral, but Kenapa ... belum? sounds like an accusation. Ask about the next step instead.",
+      "ja": "日本語の「まだですか」は中立的に聞こえることもありますが、Kenapa … belum? は相手を責める響きになります。次の見通しを聞く形にしましょう。",
+      "ja_en": "Japanese 'mada desu ka' can sound neutral, but Kenapa … belum? sounds like blaming. Use a form that asks about the outlook."
+     }
+    },
+    {
+     "id": "msa-l24",
+     "kind": "choice",
+     "band": 2,
+     "context": "Encik Hafiz says you look tired",
+     "prompt": "Encik Hafiz: \"Awak tak apa-apa?\"",
+     "options": [
+      {
+       "text": "Saya tak apa-apa. Saya baru sahaja balik dari Johor.",
+       "meaning": {
+        "en": "baru sahaja balik = only just got back; it explains the tiredness.",
+        "ja": "baru sahaja balik＝帰ってきたばかり。疲れている理由を説明している。",
+        "ja_en": "baru sahaja balik = just got back. Explains the reason for being tired."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Penat sikit. Saya masih belum biasa dengan syif malam.",
+       "meaning": {
+        "en": "masih belum biasa = still not used to; the night shift is new to you.",
+        "ja": "masih belum biasa＝まだ慣れていない。夜勤が始まったばかり。",
+        "ja_en": "masih belum biasa = still not used to it. The night shift has just started."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Saya tak apa-apa. Saya sedang balik dari Johor semalam.",
+       "meaning": {
+        "en": "sedang balik = on the way back now; it clashes with 'semalam' (yesterday), a finished trip.",
+        "ja": "sedang balik＝今帰っている途中。終わった移動を表す「semalam（昨日）」と合わない。",
+        "ja_en": "sedang balik = on the way back now. Doesn't match 'semalam' (yesterday), a finished trip."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "The trip ended yesterday, so sedang (going on now) does not fit. Say Saya balik dari Johor semalam.",
+        "ja": "移動は昨日終わったので、sedang（今している）は合いません。Saya balik dari Johor semalam と言います。",
+        "ja_en": "The trip ended yesterday, so sedang (doing now) doesn't fit. Say Saya balik dari Johor semalam."
+       },
+       "fix": "Saya tak apa-apa. Saya balik dari Johor semalam."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now speak for longer. Use the questions as a guide and try sudah, sedang, belum and akan in one update.",
+    "ja": "今度は長めに話しましょう。質問を手がかりに、1つの報告の中で sudah・sedang・belum・akan を使ってみましょう。",
+    "ja_en": "Now let's talk a bit longer. Using the questions as clues, try using sudah, sedang, belum, akan in one report."
+   },
+   "teacher": {
+    "en": "Let pairs time each other: one minute each. Note one good time word you hear from each learner.",
+    "ja": "ペアでお互いに時間を計り、1人1分話します。各学習者から聞こえた良い「時の言葉」を1つずつメモしましょう。",
+    "ja_en": "Have pairs time each other; each person talks for one minute. Note one good 'time word' you heard from each learner."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "msa-f1",
+     "band": 3,
+     "task": {
+      "en": "Give a short update on one task at your work: what is done, what is going on now and what is not done yet.",
+      "ja": "自分の仕事の1つについて短く報告しましょう：済んだこと、今進行中のこと、まだのこと。",
+      "ja_en": "Give a short report on one of your own tasks: what is done, what is in progress now, what is not yet done."
+     },
+     "questions": [
+      "Apa yang sudah siap?",
+      "Apa yang sedang anda buat sekarang?",
+      "Apa yang belum siap, dan bila ia akan siap?"
+     ],
+     "phrases": [
+      "Setakat ini, kami sudah...",
+      "Sekarang kami sedang...",
+      "... masih belum siap kerana...",
+      "Kami akan ... sebelum hari ...",
+      "Setelah itu, barulah..."
+     ],
+     "models": {
+      "2": "Setakat ini, kami sudah siapkan 300 kotak. Sekarang kami sedang membungkus baki kotak. Label belum siap lagi. Kami akan siapkan esok.",
+      "3": "Setakat ini, kami sudah membungkus 300 kotak untuk pelanggan di Pulau Pinang. Sekarang kami sedang menguji kelompok terakhir. Label masih belum siap kerana pencetak rosak, tetapi kami akan siapkan sebelum hari Jumaat.",
+      "4": "Secara ringkas, 300 daripada 500 kotak telah pun dibungkus. Pasukan kami sedang menguji kelompok terakhir, dan setakat ini tiada masalah besar. Label masih belum siap kerana pencetak rosak semalam; setelah pencetak itu dibaiki, barulah kami boleh mencetak semuanya. Saya jangka semuanya akan siap menjelang hari Jumaat."
+     }
+    },
+    {
+     "id": "msa-f2",
+     "kind": "spot",
+     "band": 2,
+     "context": "Telling your team the plan for tomorrow",
+     "options": [
+      {
+       "text": "Esok kita akan bermula mesyuarat pada pukul sembilan.",
+       "meaning": {
+        "en": "bermula = begin (by itself); to start a meeting, the verb is memulakan.",
+        "ja": "bermula＝（自然に）始まる。会議を「始める」なら memulakan。",
+        "ja_en": "bermula = begins (by itself). To 'start' a meeting, it's memulakan."
+       },
+       "verdict": "wrong",
+       "error": "affix",
+       "note": {
+        "en": "Bermula takes no object: mesyuarat bermula. To start something, use memulakan: kita akan memulakan mesyuarat.",
+        "ja": "bermula は目的語をとりません：mesyuarat bermula（会議が始まる）。何かを始めるなら memulakan：kita akan memulakan mesyuarat。",
+        "ja_en": "bermula doesn't take an object: mesyuarat bermula (the meeting begins). To start something, memulakan: kita akan memulakan mesyuarat."
+       }
+      },
+      {
+       "text": "Esok mesyuarat akan bermula pada pukul sembilan.",
+       "meaning": {
+        "en": "akan bermula = will begin; the meeting is the subject, so bermula fits.",
+        "ja": "akan bermula＝始まる予定。会議が主語なので bermula が合う。",
+        "ja_en": "akan bermula = will begin. The meeting is the subject, so bermula fits."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Esok kita akan memulakan mesyuarat pada pukul sembilan, jadi sila datang lebih awal.",
+       "meaning": {
+        "en": "memulakan = start (something); it takes an object, mesyuarat.",
+        "ja": "memulakan＝（何かを）始める。目的語 mesyuarat をとる。",
+        "ja_en": "memulakan = start (something). Takes the object mesyuarat."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "msa-f3",
+     "band": 4,
+     "task": {
+      "en": "Report a delay to a customer, Puan Aminah, politely: what has happened, what you are doing now and when it will be ready. Do not blame anyone.",
+      "ja": "お客様の Aminah さんに、遅れを丁寧に伝えましょう：何が起きたか、今何をしているか、いつ仕上がるか。誰かを責めないようにします。",
+      "ja_en": "Politely tell the customer, Ms Aminah, about a delay: what happened, what you are doing now, when it will be finished. Don't blame anyone."
+     },
+     "questions": [
+      "Apakah yang telah berlaku?",
+      "Apakah yang sedang dilakukan sekarang?",
+      "Bilakah pesanan itu akan siap?"
+     ],
+     "phrases": [
+      "Untuk makluman puan, ...",
+      "Pihak kami sedang ...",
+      "... masih belum ... kerana ...",
+      "Kami jangka ... akan siap menjelang ...",
+      "Kami memohon maaf atas ..."
+     ],
+     "models": {
+      "2": "Maaf, puan, pesanan puan belum siap. Mesin kami rosak semalam. Sekarang juruteknik sedang membaikinya. Pesanan itu akan siap pada hari Jumaat.",
+      "3": "Untuk makluman puan, pesanan puan masih belum siap kerana mesin pembungkus kami rosak semalam. Juruteknik kami sedang membaikinya sekarang. Kami jangka pesanan itu akan siap pada hari Jumaat. Kami memohon maaf atas kelewatan ini.",
+      "4": "Untuk makluman puan, pesanan puan masih belum dapat dihantar kerana mesin pembungkus kami mengalami kerosakan semalam. Juruteknik kami sedang membaikinya, dan setakat ini 300 kotak telah pun dibungkus. Setelah mesin itu pulih, barulah baki pesanan dapat disiapkan. Kami jangka semuanya akan siap menjelang hari Jumaat. Kami memohon maaf atas kesulitan ini."
+     }
+    },
+    {
+     "id": "msa-f4",
+     "kind": "spot",
+     "band": 4,
+     "context": "A formal email to a customer about the delayed order",
+     "options": [
+      {
+       "text": "Pihak kami telah menghubung pembekal dan sedang menunggu maklum balas.",
+       "meaning": {
+        "en": "menghubung = (missing -i); contacting a person or company takes menghubungi.",
+        "ja": "menghubung＝（-i が足りない）。人や会社に連絡するなら menghubungi。",
+        "ja_en": "menghubung = (missing -i). To contact a person or company, it's menghubungi."
+       },
+       "verdict": "wrong",
+       "error": "affix",
+       "note": {
+        "en": "To contact someone is menghubungi, with -i. Without the suffix the verb is incomplete.",
+        "ja": "「連絡する」は -i の付いた menghubungi です。接尾辞がないと動詞として不完全です。",
+        "ja_en": "'To contact' is menghubungi with -i. Without the suffix, the verb is incomplete."
+       }
+      },
+      {
+       "text": "Pihak kami telah menghubungi pembekal dan sedang menunggu maklum balas.",
+       "meaning": {
+        "en": "telah menghubungi = have contacted; telah for the finished step, sedang for the wait.",
+        "ja": "telah menghubungi＝連絡した。済んだ段階は telah、待っていることは sedang。",
+        "ja_en": "telah menghubungi = contacted. telah for the finished step, sedang for the waiting."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Pihak kami telah pun menghubungi pembekal berkenaan dan kini sedang menunggu maklum balas daripada mereka.",
+       "meaning": {
+        "en": "kini sedang menunggu = now waiting; formal kini and daripada mereka sound complete and professional.",
+        "ja": "kini sedang menunggu＝現在待っている。改まった kini と daripada mereka で、整ったプロらしい文になる。",
+        "ja_en": "kini sedang menunggu = currently waiting. The formal kini and daripada mereka make it a complete, professional sentence."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "A quick recap, then the exit check. Answer on your own: this shows what stayed with you.",
+    "ja": "短いまとめのあと、確認テストです。自分の力で答えましょう。何が身についたかが分かります。",
+    "ja_en": "After a short summary, a check test. Answer on your own. It shows what you have taken in."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "msa-m2",
+     "title": {
+      "en": "Recap: time words in a status update",
+      "ja": "まとめ：進捗報告で使う時の言葉",
+      "ja_en": "Summary: words for time used in progress reports",
+      "ms": "Rumusan: penanda masa dalam laporan kemajuan"
+     },
+     "points": [
+      {
+       "en": "Sudah or telah = done; baru sahaja = only just done.",
+       "ja": "sudah・telah＝済んだ。baru sahaja＝〜したばかり。",
+       "ja_en": "sudah, telah = done. baru sahaja = just did."
+      },
+      {
+       "en": "Sedang = going on now; masih = still going on.",
+       "ja": "sedang＝今進行中。masih＝まだ続いている。",
+       "ja_en": "sedang = in progress now. masih = still continuing."
+      },
+      {
+       "en": "Belum = not yet; masih belum = still not yet (a delay); tidak lagi = no longer.",
+       "ja": "belum＝まだ〜ない。masih belum＝今になってもまだ〜ない（遅れ）。tidak lagi＝もう〜しない。",
+       "ja_en": "belum = not yet. masih belum = still not yet even now (delay). tidak lagi = no longer."
+      },
+      {
+       "en": "Akan = will. Nak, tengah and dah belong to speech; akan, sedang and sudah or telah work in writing.",
+       "ja": "akan＝これから〜する。nak・tengah・dah は話し言葉で、書くときは akan・sedang・sudah／telah を使います。",
+       "ja_en": "akan = will do from now. nak, tengah, dah are spoken; when writing, use akan, sedang, sudah/telah."
+      },
+      {
+       "en": "States (tahu, kenal, rosak, berkahwin) never take sedang, and habits (setiap pagi) need no marker.",
+       "ja": "状態（tahu, kenal, rosak, berkahwin）に sedang は付けません。習慣（setiap pagi）にも印は要りません。",
+       "ja_en": "Don't attach sedang to states (tahu, kenal, rosak, berkahwin). Habits (setiap pagi) need no marker either."
+      },
+      {
+       "en": "Tidak with verbs and adjectives, bukan with nouns. Pernah is negated with tidak or belum.",
+       "ja": "動詞・形容詞には tidak、名詞には bukan。pernah の否定は tidak か belum です。",
+       "ja_en": "tidak for verbs and adjectives, bukan for nouns. pernah is negated with tidak or belum."
+      }
+     ]
+    },
+    {
+     "id": "msa-e1",
+     "kind": "pair",
+     "band": 2,
+     "context": "Your manager asks about the report. It is not ready yet.",
+     "options": [
+      {
+       "text": "Laporan itu belum siap lagi.",
+       "meaning": {
+        "en": "belum siap lagi = not ready yet; it will be ready later.",
+        "ja": "belum siap lagi＝まだできていない。後でできる。",
+        "ja_en": "belum siap lagi = not finished yet. It will be finished later."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Laporan itu bukan siap lagi.",
+       "meaning": {
+        "en": "bukan = is not (with nouns); siap is not a noun, and 'not yet' is belum.",
+        "ja": "bukan＝〜ではない（名詞に使う）。siap は名詞ではなく、「まだ」は belum。",
+        "ja_en": "bukan = is not (used with nouns). siap is not a noun, and 'not yet' is belum."
+       },
+       "verdict": "wrong",
+       "error": "negation",
+       "note": {
+        "en": "Bukan negates nouns. Siap is an adjective, and for not yet Malay uses belum: belum siap.",
+        "ja": "bukan は名詞を否定します。siap は形容詞で、「まだ〜ない」はマレー語で belum を使います：belum siap。",
+        "ja_en": "bukan negates nouns. siap is an adjective, and for 'not yet' Malay uses belum: belum siap."
+       },
+       "fix": "Laporan itu belum siap lagi."
+      }
+     ]
+    },
+    {
+     "id": "msa-e2",
+     "kind": "pair",
+     "band": 2,
+     "context": "A visitor asks for the way. You know where the customer's office is.",
+     "options": [
+      {
+       "text": "Saya tahu di mana pejabat pelanggan itu.",
+       "meaning": {
+        "en": "tahu di mana = know where; a state, so it takes no sedang.",
+        "ja": "tahu di mana＝どこか知っている。状態なので sedang は付けない。",
+        "ja_en": "tahu di mana = know where. It's a state, so no sedang."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya sedang tahu di mana pejabat pelanggan itu.",
+       "meaning": {
+        "en": "sedang tahu = (not used); tahu is a state, like 知っている.",
+        "ja": "sedang tahu＝（使わない）。tahu は「知っている」と同じく状態。",
+        "ja_en": "sedang tahu = (not used). tahu is a state, like 'shitte iru'."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "Tahu is a state (知っている), so it takes no sedang: Saya tahu di mana pejabat itu.",
+        "ja": "tahu は「知っている」という状態なので、sedang は付けません：Saya tahu di mana pejabat itu。",
+        "ja_en": "tahu is the state 'shitte iru', so sedang is not attached: Saya tahu di mana pejabat itu."
+       },
+       "fix": "Saya tahu di mana pejabat pelanggan itu."
+      }
+     ]
+    },
+    {
+     "id": "msa-e3",
+     "kind": "choice",
+     "band": 3,
+     "context": "Puan Lee asks about a delivery to a customer in Ipoh",
+     "prompt": "Puan Lee: \"Barang untuk pelanggan di Ipoh sudah sampai?\"",
+     "options": [
+      {
+       "text": "Belum lagi, puan. Lori itu masih dalam perjalanan.",
+       "meaning": {
+        "en": "masih dalam perjalanan = still on the way; explains why it has not arrived.",
+        "ja": "masih dalam perjalanan＝まだ移動中。まだ届いていない理由を説明している。",
+        "ja_en": "masih dalam perjalanan = still on the way. Explains why it hasn't arrived yet."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Belum, puan. Barang itu baru sahaja dihantar pagi tadi, jadi ia akan sampai petang ini.",
+       "meaning": {
+        "en": "baru sahaja dihantar = only just sent; explains the timing, then akan sampai.",
+        "ja": "baru sahaja dihantar＝送ったばかり。時間の事情を説明し、akan sampai と続ける。",
+        "ja_en": "baru sahaja dihantar = just sent. Explains the timing, then continues with akan sampai."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Ya, puan. Barang itu sedang sampai di Ipoh.",
+       "meaning": {
+        "en": "sedang sampai = (not used); sampai happens in a moment, so say sudah sampai or belum sampai.",
+        "ja": "sedang sampai＝（使わない）。sampai は一瞬で起こることなので sudah sampai か belum sampai。",
+        "ja_en": "sedang sampai = (not used). sampai happens in an instant, so sudah sampai or belum sampai."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "Sampai (arrive) happens in a moment, like 届いている. Arrived: sudah sampai; not yet: belum sampai.",
+        "ja": "sampai（着く）は一瞬で起こることで、「届いている」は結果の状態です。着いたなら sudah sampai、まだなら belum sampai です。",
+        "ja_en": "sampai (arrive) happens in an instant; 'todoite iru' is a resulting state. If arrived, sudah sampai; if not yet, belum sampai."
+       },
+       "fix": "Ya, puan. Barang itu sudah sampai di Ipoh.",
+       "review": "Some speakers say 'tengah sampai' for 'arriving right now'; standard Malay uses sudah sampai or baru sampai."
+      }
+     ]
+    },
+    {
+     "id": "msa-e4",
+     "kind": "spot",
+     "band": 3,
+     "context": "Telling a colleague you stopped using the old system last month",
+     "options": [
+      {
+       "text": "Kami belum menggunakan sistem lama itu lagi sejak bulan lepas.",
+       "meaning": {
+        "en": "belum = not yet; you stopped using it, so the right phrase is tidak lagi (no longer).",
+        "ja": "belum＝まだ〜ない。使うのをやめたので、正しくは tidak lagi（もう〜しない）。",
+        "ja_en": "belum = not yet. You stopped using it, so the correct phrase is tidak lagi (no longer)."
+       },
+       "verdict": "wrong",
+       "error": "negation",
+       "note": {
+        "en": "Belum means it hasn't happened yet. You stopped using it, so say tidak lagi: Kami tidak lagi menggunakan sistem lama itu.",
+        "ja": "belum は「まだ起きていない」の意味です。使うのをやめたなら tidak lagi を使います：Kami tidak lagi menggunakan sistem lama itu。",
+        "ja_en": "belum means 'hasn't happened yet'. If you stopped using it, use tidak lagi: Kami tidak lagi menggunakan sistem lama itu."
+       }
+      },
+      {
+       "text": "Kami tidak menggunakan sistem lama itu lagi.",
+       "meaning": {
+        "en": "tidak ... lagi = no longer; the use stopped and won't come back.",
+        "ja": "tidak … lagi＝もう〜しない。使うのをやめていて、元には戻らない。",
+        "ja_en": "tidak … lagi = no longer. Stopped using it, and won't go back."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Sejak bulan lepas, kami tidak lagi menggunakan sistem lama itu; semua data kini dalam sistem baharu.",
+       "meaning": {
+        "en": "tidak lagi = no longer; sejak bulan lepas says when it stopped.",
+        "ja": "tidak lagi＝もう〜しない。sejak bulan lepas（先月から）でやめた時を伝える。",
+        "ja_en": "tidak lagi = no longer. sejak bulan lepas (since last month) conveys when it stopped."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "msa-e5",
+     "kind": "slip",
+     "band": 3,
+     "context": "A written reply to a customer, Puan Aminah, about her order",
+     "options": [
+      {
+       "text": "Terima kasih atas pertanyaan puan.",
+       "meaning": {
+        "en": "pertanyaan = question, enquiry; a polite opener for a reply.",
+        "ja": "pertanyaan＝質問、問い合わせ。返信の丁寧な書き出し。",
+        "ja_en": "pertanyaan = question, enquiry. A polite opening for a reply."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Pesanan puan telah hantar semalam.",
+       "meaning": {
+        "en": "telah hantar = has sent (active); the order is the subject, so it needs dihantar.",
+        "ja": "telah hantar＝送った（能動）。注文が主語なので dihantar が必要。",
+        "ja_en": "telah hantar = sent (active). The order is the subject, so dihantar is needed."
+       },
+       "verdict": "wrong",
+       "error": "passive",
+       "note": {
+        "en": "The order is what was sent, so the verb takes di-: Pesanan puan telah dihantar semalam.",
+        "ja": "注文は「送られた」ものなので、動詞に di- を付けます：Pesanan puan telah dihantar semalam。",
+        "ja_en": "The order is the thing 'that was sent', so attach di- to the verb: Pesanan puan telah dihantar semalam."
+       },
+       "fix": "Pesanan puan telah dihantar semalam.",
+       "review": "'Barang dah hantar semalam' is common in casual speech; in a formal written reply with telah, standard Malay needs dihantar."
+      },
+      {
+       "text": "Ia dijangka sampai di Ipoh esok.",
+       "meaning": {
+        "en": "dijangka sampai = expected to arrive; a careful forecast, not a promise.",
+        "ja": "dijangka sampai＝到着する見込み。約束ではなく慎重な見通し。",
+        "ja_en": "dijangka sampai = expected to arrive. A careful forecast, not a promise."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Jika ada sebarang pertanyaan, sila hubungi kami.",
+       "meaning": {
+        "en": "sila hubungi = please contact; a standard polite closing.",
+        "ja": "sila hubungi＝ご連絡ください。決まった丁寧な結び。",
+        "ja_en": "sila hubungi = please contact us. A standard polite closing."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese says ご注文は昨日送りました: the order is the topic and the verb stays active. In Malay, with the order as subject, the verb needs di-.",
+      "ja": "日本語では「ご注文は昨日送りました」と、注文を主題にしたまま動詞は能動形です。マレー語で注文を主語にするなら、動詞に di- が必要です。",
+      "ja_en": "In Japanese you say 'go-chuumon wa kinou okurimashita', keeping the order as topic with an active verb. In Malay, if the order is the subject, the verb needs di-."
+     }
+    }
+   ]
+  }
+ ]
+}

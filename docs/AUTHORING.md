@@ -304,6 +304,18 @@ a `lessons/` folder inside each). The formats and checks are the ones above, wit
   first, no Indonesian forms, and none of the dropped words (set, lupakan, fon; lepaskan for "let it go"; headphone and
   earphone stay in English).
 - Everything here is a **draft for native review**, like the other Malay and Japanese text.
+- **Lessons** (`content/focus/targets/<lang>/lessons/`, ids `ms-aspect-lesson`, `ja-particles-lesson`, ...) follow the
+  lesson rules below, with the learnt language's own slip types in `error`:
+  - Malay learners: `affix` (meN-, ber-, di-, -kan, -i), `aspect` (sudah, sedang, akan, pernah), `preposition`
+    (di, ke, dari, pada, kepada), `word_order`, `plural` (doubling, numbers, banyak), `passive` (di- and saya + root),
+    `negation` (tidak, bukan, belum, jangan), `false_friend` (loanwords, Indonesian forms).
+  - Japanese learners: `particle`, `conjugation`, `aspect` (〜ている and 〜た), `transitivity` (開ける / 開く),
+    `keigo`, `counter`, `word_order`, `false_friend` (katakana words).
+  - Their labels are the interface strings `lesson.error.<lang>.<type>` (and `.why`); English learners' stay
+    `lesson.error.<type>`. A `slip` in a Japanese learners' lesson is one a Malay speaker makes (🇲🇾, strings
+    `lesson.slip.how.ja` and `lesson.slip.l1.ja`); in a Malay learners' lesson, one a Japanese speaker makes.
+  - Japanese in lessons is written normally, without spaces between tiles. Arguable wrong options go to
+    `docs/lesson-review-<lang>.csv`.
 
 The app builds `public/content/focus/<lang>/` (an `index.json` is written even when a language has no packs yet, and
 Focus then says so).

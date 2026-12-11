@@ -170,7 +170,7 @@ export const VARIANT_PATTERNS: [RegExp, string][] = [
 ];
 
 /** American spellings in English text; the repo writes British English (-ise, -our, -re). */
-const US_SPELLING = /\b(colou?r(?<!colour)|favor\w*|behavior\w*|center\w*|labor\b|honor\w*|neighbor\w*|catalog\b|\w+iz(?:e|ed|es|ing|ation|ations)\b)/gi;
+const US_SPELLING = /\b(colou?r(?<!colour)|favor\w*|behavior\w*|center\w*|labor\b|honor(?!ific)\w*|neighbor\w*|catalog\b|\w+iz(?:e|ed|es|ing|ation|ations)\b)/gi;
 const IZE_OK = new Set(['size', 'sizes', 'sized', 'prize', 'prizes', 'seize', 'seized', 'capsize', 'resize', 'resized', 'downsize', 'downsized', 'oversize', 'oversized']);
 export function usSpellings(text: string): string[] {
   return [...text.matchAll(US_SPELLING)].map((m) => m[0]).filter((w) => !IZE_OK.has(w.toLowerCase()) && !/^colour/i.test(w) && !/^favour/i.test(w));
