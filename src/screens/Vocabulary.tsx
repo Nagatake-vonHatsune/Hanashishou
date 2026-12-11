@@ -6,6 +6,7 @@ import { href, useProfile } from '../app/hooks';
 import { loadIndex, loadPack } from '../content/loader';
 import { bi, t, cl } from '../i18n';
 import { BilingualText } from '../nodes/BilingualText';
+import { SharedMeanings } from '../vocab/SharedMeanings';
 import { type VocabEntry } from '../store';
 import { say } from '../app/say';
 import { addStarterDeck, deckFor, recordAnswer } from '../vocab/deck';
@@ -187,6 +188,7 @@ export function Vocabulary() {
 
 function CardView({ word, card, entry, supportLang }: { word: string; card: VocabCard; entry: VocabEntry; supportLang: string }) {
   const note = (w: string) => (card.notes?.[w] ? ` (${card.notes[w]})` : '');
+  const meaning = bi(`vocab.${word}.meaning`, supportLang, entry.packId);
   return (
     <article class="card vocab-card">
       <div class="row">
@@ -194,7 +196,8 @@ function CardView({ word, card, entry, supportLang }: { word: string; card: Voca
         <span class="muted">{card.pos}</span>
         <button type="button" class="icon-btn" aria-label={t('speech.replay')} onClick={() => say(word)}>🔊</button>
       </div>
-      <BilingualText value={bi(`vocab.${word}.meaning`, supportLang, entry.packId)} />
+      <BilingualText value={meaning} />
+      <SharedMeanings word={word} supportLang={supportLang} own={[meaning.en, meaning.support ?? '']} />
       {entry.sentence && (
         <p class="met">
           <span class="muted small">{t('vocab.metIn')}</span> “{entry.sentence}”

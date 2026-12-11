@@ -572,6 +572,11 @@ ruby rt { font-size: 0.55em; font-weight: 400; color: var(--muted); } ruby { rub
 /* Why it was wrong, and the short practice branch */
 .quiz-why { display: flex; flex-direction: column; gap: 6px; }
 .option-meaning { border-left: 3px solid var(--line); padding: 4px 0 4px 10px; }
+.shared { margin: 6px 0; font-size: 0.95em; }
+.shared-label { display: block; }
+.shared-list { list-style: none; margin: 2px 0 0; padding: 0; }
+.shared-words { margin-left: 0.5em; }
+.shared-tag { font-size: 0.75em; font-weight: 600; }
 .quiz-why .option-meaning:first-child { border-left-color: var(--miss); }
 .quiz-why .option-meaning:last-child { border-left-color: var(--good); }
 .option-meaning p { margin: 2px 0 0; }

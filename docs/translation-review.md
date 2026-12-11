@@ -602,6 +602,7 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `vocab.due` | due | 復習 |  | perlu diulang |
 | `vocab.nextIn` | in {d} day(s) | {d}日後 |  | dalam {d} hari |
 | `vocab.metIn` | Where you met it: | 出会った場面： |  | Tempat anda menemuinya: |
+| `vocab.shared` | Shared meaning | 共通の意味 |  | Makna bersama |
 | `vocab.synonyms` | Similar | 似た語 |  | Serupa |
 | `vocab.antonyms` | Opposite | 反対の語 |  | Berlawanan |
 | `vocab.collocations` | Common combinations | よく一緒に使う語 |  | Gabungan biasa |
@@ -7315,11 +7316,11 @@ Stories: `content/packs/daily-life/targets/ms/story/airport_checkin.ink`, `conte
 | `note.bill.why` | How much to pay. At a mamak you usually pay at the counter. | 支払う金額です。ママックでは、ふつうカウンターで払います。 | It is the amount to pay. At a mamak, you usually pay at the counter. |
 | `predict.mamak_first.why` | At a mamak, the waiter usually comes quickly and asks for your food and drink order together, so it helps to decide before they arrive. | ママックでは、店員がすぐに来て、食べ物と飲み物の注文を一緒に聞くことが多いので、来る前に決めておくと楽です。 | At a mamak, the staff often come right away and ask for the food and drink orders together, so it is easier if you decide before they come. |
 | `game.mamak_bill_front.hint` | A polite request: Boleh saya minta ...? | ていねいな依頼：Boleh saya minta ...? | A polite request: Boleh saya minta ...? |
-| `vocab.sampai.meaning` | To arrive; to reach. | 着く、到着する。 |  |
+| `vocab.sampai.meaning` | To arrive, reach; until. | 着く・到着する；〜まで。 |  |
 | `vocab.teka.meaning` | To guess. | 推測する、当てる。 |  |
 | `vocab.nombor plat.meaning` | Car number plate. | 車のナンバー（ナンバープレート）。 |  |
-| `vocab.papan tanda.meaning` | A sign or signboard. | 看板、標識。 |  |
-| `vocab.tengok.meaning` | To look; to watch (everyday word). | 見る（日常の言葉）。 |  |
+| `vocab.papan tanda.meaning` | Sign, signboard. | 看板・標識。 |  |
+| `vocab.tengok.meaning` | To look, watch (everyday word). | 見る（日常の言葉）。 |  |
 | `vocab.pintu masuk.meaning` | Entrance. | 入口。 |  |
 | `vocab.berlainan.meaning` | Different. | 異なる、別の。 |  |
 | `vocab.senyap.meaning` | Quiet; silent. | 静かな、黙っている。 |  |
@@ -7335,11 +7336,11 @@ Stories: `content/packs/daily-life/targets/ms/story/airport_checkin.ink`, `conte
 | `vocab.salah faham.meaning` | A misunderstanding; a mix-up. | 誤解、行き違い。 |  |
 | `vocab.menghargai.meaning` | To appreciate. | 感謝する、ありがたく思う。 |  |
 | `vocab.perjalanan.meaning` | A journey; a ride. | 移動、乗車、旅。 |  |
-| `vocab.tempah.meaning` | To book (a ride, a table, a room). | 予約する。 |  |
+| `vocab.tempah.meaning` | To book, reserve (a ride, a table, a room). | 予約する。 |  |
 | `vocab.mercu tanda.meaning` | A landmark. | 目印、ランドマーク。 |  |
 | `vocab.tunggu.meaning` | To wait (menunggu in standard Malay). | 待つ（標準語では menunggu）。 |  |
 | `vocab.pesanan.meaning` | An order (food or goods). | 注文。 |  |
-| `vocab.kurang manis.meaning` | Less sweet (when ordering drinks). | 甘さ控えめ（飲み物を注文するとき）。 |  |
+| `vocab.kurang manis.meaning` | Less sweet, less sugar (when ordering drinks). | 甘さ控えめ（飲み物を注文するとき）。 |  |
 | `vocab.asing.meaning` | Separate (food: "kuah asing" = sauce on the side). | 別々の（料理では「kuah asing」＝ソースを別添えに）。 |  |
 | `vocab.tersilap.meaning` | To be mistaken; to get something wrong (by accident). | 間違える、間違いが起きる（うっかり）。 |  |
 | `vocab.mengganggu.meaning` | To disturb; to bother. | 邪魔をする、迷惑をかける。 |  |
@@ -7350,12 +7351,12 @@ Stories: `content/packs/daily-life/targets/ms/story/airport_checkin.ink`, `conte
 | `vocab.ternyata.meaning` | It turns out; as it turned out. | （結果的に）〜だとわかった。 |  |
 | `vocab.bayaran balik.meaning` | Refund. | 返金。 |  |
 | `vocab.stok.meaning` | Stock (items available). | 在庫。 |  |
-| `vocab.cuba.meaning` | To try; to try on (mencuba in standard writing). | 試す、試着する（標準の書き言葉では mencuba）。 |  |
+| `vocab.cuba.meaning` | To try; to try on (mencuba in standard writing). | 試す・試着する（標準の書き言葉では mencuba）。 |  |
 | `vocab.bilik persalinan.meaning` | Fitting room. | 試着室。 |  |
 | `vocab.pejabat pos.meaning` | Post office. | 郵便局。 |  |
 | `vocab.makanan ringan.meaning` | Snacks. | お菓子、軽食。 |  |
-| `vocab.bungkusan.meaning` | Parcel; package. | 小包、荷物。 |  |
-| `vocab.isi.meaning` | Contents (what is inside). | 中身。 |  |
+| `vocab.bungkusan.meaning` | Parcel, package. | 小包・荷物。 |  |
+| `vocab.isi.meaning` | To fill in; contents (what is inside). | 記入する；中身。 |  |
 | `vocab.mudah pecah.meaning` | Fragile. | 壊れやすい。 |  |
 | `vocab.pos udara.meaning` | Airmail. | 航空便。 |  |
 | `vocab.pos laut.meaning` | Sea mail (cheaper, slow). | 船便。 |  |
@@ -7405,7 +7406,7 @@ Stories: `content/packs/daily-life/targets/ms/story/airport_checkin.ink`, `conte
 | `vocab.penipuan.meaning` | A scam; fraud. | 詐欺。 |  |
 | `vocab.segera.meaning` | Urgent; right away. | 急ぎの、すぐに。 |  |
 | `vocab.kod TAC.meaning` | TAC code (one-time code sent by the bank). | TACコード（銀行が送るワンタイムパスワード）。 |  |
-| `vocab.kaunter.meaning` | Counter; front desk. | カウンター、フロント。 |  |
+| `vocab.kaunter.meaning` | Counter; front desk. | 窓口・カウンター；フロント。 |  |
 | `vocab.atas nama.meaning` | Under the name (of). | 〜の名前で。 |  |
 | `vocab.dalam talian.meaning` | Online. | オンラインで。 |  |
 | `vocab.sarapan.meaning` | Breakfast. | 朝食。 |  |
@@ -7555,8 +7556,8 @@ Stories: `content/packs/daily-life/targets/ms/story/airport_checkin.ink`, `conte
 | `explain.decide_clearly` | When someone offers you an option, give a clear yes or no. "Maybe" and "Whatever" leave them waiting. If yes, say what you want next ("Can I try them?"). | 何かをすすめられたら、「はい」か「いいえ」をはっきり言いましょう。「たぶん」や「なんでもいい」だと、相手は待つしかありません。「はい」なら、次にしたいことも言いましょう（「はいてみてもいいですか」）。 | When offered something, say yes or no clearly. With "maybe" or "anything is fine", the other person can only wait. If yes, say what you want next ("Can I try them on?"). |
 | `game.shoe_request.hint` | Excuse me (Maaf), the size (ada saiz), the colour (pun boleh), can I try (boleh saya cuba) | すみません（Maaf）、サイズ（ada saiz）、色（pun boleh）、はいてもいい（boleh saya cuba） | Excuse me, size, colour is fine, may I try |
 | `vocab.tapau.meaning` | To take away (food). From Cantonese; everyone in Malaysia says it. | （食べ物を）持ち帰りにする。広東語由来で、マレーシアではだれもが使う。 | To take (food) home. From Cantonese, and in Malaysia everyone uses it. |
-| `vocab.teh tarik.meaning` | Teh tarik: sweet, frothy 'pulled' milk tea. | テ・タリッ（泡立てた甘いミルクティー）。 | Teh tarik (frothed, sweet milk tea). |
-| `vocab.boleh tahan.meaning` | Not bad, pretty good. Before an adjective: quite (boleh tahan mahal = quite expensive). | なかなかいい。形容詞の前では「かなり」（boleh tahan mahal＝けっこう高い）。 | Quite good. Before an adjective, "quite" (boleh tahan mahal = fairly expensive). |
+| `vocab.teh tarik.meaning` | Sweet, frothy 'pulled' milk tea. | テ・タリッ（泡立てた甘いミルクティー）。 | Teh tarik (frothed, sweet milk tea). |
+| `vocab.boleh tahan.meaning` | Not bad, pretty good. Before an adjective: quite (boleh tahan mahal = quite expensive). | なかなかいい・けっこういける。形容詞の前では「かなり」（boleh tahan mahal＝けっこう高い）。 | Quite good. Before an adjective, "quite" (boleh tahan mahal = fairly expensive). |
 | `vocab.panjang tangan.meaning` | Light-fingered, likely to steal (idiom: 'long hand'; Japanese says 手が長い). | 手癖が悪い（慣用句。直訳は「長い手」）。 | Has a habit of stealing (idiom; literally "long hand"). |
 
 Model sentences by band (Malay):
@@ -7669,20 +7670,20 @@ Stories: `content/packs/health/targets/ms/story/blood_test.ink`, `content/packs/
 | `vocab.menanggung.meaning` | To cover (costs); to bear. | （費用を）負担する。 |  |
 | `vocab.klinik panel.meaning` | Panel clinic (one your company has an agreement with). | パネルクリニック（会社が契約しているクリニック）。 |  |
 | `vocab.berpura-pura.meaning` | To pretend. | ふりをする。 |  |
-| `vocab.demam.meaning` | Fever; to have a fever. | 熱、熱がある。 |  |
+| `vocab.demam.meaning` | Fever; to have a fever. | 熱；熱がある。 |  |
 | `vocab.sakit tekak.meaning` | Sore throat. | のどの痛み。 |  |
 | `vocab.menelan.meaning` | To swallow. | 飲み込む。 |  |
 | `vocab.letih.meaning` | Tired; exhausted. | 疲れた、だるい。 |  |
-| `vocab.batuk.meaning` | A cough; to cough. | せき、せきをする。 |  |
+| `vocab.batuk.meaning` | Cough; to cough. | 咳；咳をする。 |  |
 | `vocab.alahan.meaning` | Allergy. | アレルギー。 |  |
 | `vocab.setahu saya.meaning` | As far as I know. | 私の知る限り。 |  |
 | `vocab.jangkitan.meaning` | An infection. | 感染、炎症。 |  |
 | `vocab.simptom.meaning` | Symptom. | 症状。 |  |
 | `vocab.larat.meaning` | Able (have the strength) to do something; usually "tidak larat". | （体力的に）できる。ふつう「tidak larat」（もう無理）の形で使う。 |  |
 | `vocab.menjangkiti.meaning` | To infect; to pass on (an illness). | （病気を）うつす、感染させる。 |  |
-| `vocab.rehat.meaning` | To rest (berehat in standard writing). | 休む、休憩する。 |  |
+| `vocab.rehat.meaning` | To rest (berehat in standard writing). | 休む・休憩する（標準の書き言葉では berehat）。 |  |
 | `vocab.antibiotik.meaning` | Antibiotics. | 抗生物質。 |  |
-| `vocab.biji.meaning` | Counter for tablets and small round things. | 錠剤など小さく丸いものを数える言葉。 |  |
+| `vocab.biji.meaning` | Counter for tablets and small round things (lit. seed). | 〜個（錠剤など小さく丸いものを数える言葉）。 |  |
 | `vocab.lepas makan.meaning` | After meals (selepas makan in standard writing). | 食後。 |  |
 | `vocab.habiskan.meaning` | To finish (all of something). | 使い切る、飲みきる。 |  |
 | `vocab.bila perlu.meaning` | When needed. | 必要なときに。 |  |
@@ -7754,7 +7755,7 @@ Stories: `content/packs/health/targets/ms/story/blood_test.ink`, `content/packs/
 | `game.clinic_wait_back.hint` | Terima kasih, + saya + verb + place. | Terima kasih, + saya + 動詞 + 場所.（ここで〜します） | Thank you, + I + verb + place. |
 | `vocab.bahu.meaning` | Shoulder. | 肩。 | Shoulder. |
 | `vocab.lutut.meaning` | Knee. | ひざ。 | Knee. |
-| `vocab.pinggang.meaning` | Waist; lower back (sakit pinggang = lower-back pain). | 腰（sakit pinggang＝腰痛）。 | Lower back (sakit pinggang = lower-back pain). |
+| `vocab.pinggang.meaning` | Waist, lower back (sakit pinggang = lower-back pain). | 腰（sakit pinggang＝腰痛）。 | Lower back (sakit pinggang = lower-back pain). |
 | `vocab.peluh.meaning` | Sweat (berpeluh = to sweat). | 汗（berpeluh＝汗をかく）。 | Sweat (berpeluh = to sweat). |
 
 Model sentences by band (Malay):
@@ -7828,7 +7829,7 @@ Stories: `content/packs/home-condo/targets/ms/story/aircon_repair.ink`, `content
 | `predict.neighbour_first.why` | With neighbours, a friendly greeting before the problem keeps the relationship good. You will live next to them for a long time. | ご近所とは、問題の話の前に感じよくあいさつすると、関係がよく保てます。長い間、隣に住むのですから。 | With neighbours, if you greet them pleasantly before talking about the problem, the relationship stays good. After all, you will live next door for a long time. |
 | `vocab.siling.meaning` | Ceiling. | 天井。 |  |
 | `vocab.menitis.meaning` | To drip. | ぽたぽた落ちる、したたる。 |  |
-| `vocab.bilik air.meaning` | Bathroom. | 浴室、トイレ・バスルーム。 |  |
+| `vocab.bilik air.meaning` | Bathroom. | 浴室・トイレ・バスルーム。 |  |
 | `vocab.pejabat pengurusan.meaning` | The (condo) management office. | 管理事務所。 |  |
 | `vocab.kebocoran.meaning` | A leak. | 水漏れ、漏れ。 |  |
 | `vocab.semakin teruk.meaning` | Getting worse. | だんだんひどくなる。 |  |
@@ -7864,7 +7865,7 @@ Stories: `content/packs/home-condo/targets/ms/story/aircon_repair.ink`, `content
 | `vocab.sampah.meaning` | Rubbish. | ごみ。 |  |
 | `vocab.kitar semula.meaning` | Recycling; to recycle. | リサイクル、資源ごみ。 |  |
 | `vocab.tong.meaning` | Bin; container. | （ごみなどの）箱、容器。 |  |
-| `vocab.jumpa lagi.meaning` | See you again; see you around. | またね、またお会いしましょう。 |  |
+| `vocab.jumpa lagi.meaning` | See you again! See you around! | またね・またお会いしましょう。 |  |
 | `episode.new_neighbour.title` | The new neighbour | 新しいご近所さん |  |
 | `episode.new_neighbour.blurb` | You've just moved in. Introduce yourself to a neighbour in Malay, then ask how the rubbish and recycling work. | 引っ越してきたばかりです。マレー語で隣の人に自己紹介をして、ごみとリサイクルの出し方を聞きましょう。 | You have only just moved in. Introduce yourself in Malay to the person next door, and ask how to put out rubbish and recycling. |
 | `scene.nb1_hello.title` | Hello! | はじめまして |  |
@@ -7892,7 +7893,7 @@ Stories: `content/packs/home-condo/targets/ms/story/aircon_repair.ink`, `content
 | `note.door` | Door in the photo | 写真のドア | The door in the photo |
 | `note.door.why` | Where the courier left your parcel. | 配達員が荷物を置いた場所です。 | It is where the delivery person left the parcel. |
 | `game.parcel_thanks_front.hint` | Terima kasih sebab + verb + ... (thanks for ...) | Terima kasih sebab + 動詞 + …（〜してくれてありがとう） | Terima kasih sebab + verb + ... (thanks for ...) |
-| `vocab.pelawat.meaning` | Visitor. | 来客、訪問者。 | Visitor. |
+| `vocab.pelawat.meaning` | Visitor. | 来客・訪問者。 | Visitor. |
 | `episode.visitor_parking.title` | Visitor parking | 来客用駐車場 | Visitors' car park |
 | `episode.visitor_parking.blurb` | Your parents are visiting. Register their car at the guardhouse, spell the plate so it can't be misheard, then check the parking rules. | 両親が遊びに来ます。管理人さんに車を登録しましょう。聞き間違えられないようにナンバーを伝えて、駐車場のルールも確認します。 | Your parents are coming to visit. Register the car with the building manager. Tell him the number so it cannot be misheard, and check the car park rules too. |
 | `scene.v1_at_the_gate.title` | At the gate | 管理人室で | At the manager's office |
@@ -7906,7 +7907,7 @@ Stories: `content/packs/home-condo/targets/ms/story/aircon_repair.ink`, `content
 | `explain.spell_plates` | Letters like B and V, or M and N, are easy to mishear. Say plates slowly, letter by letter, and use words for letters (V for Victor). Numbers can be grouped: "double eight". | BとV、MとNなどは聞き間違えやすい字です。ナンバーはゆっくり一字ずつ言い、字には例の言葉を使いましょう（V for Victor）。数字はまとめて言うこともできます（double eight＝88）。 | Letters such as B and V, or M and N, are easy to mishear. Say the plate slowly one letter at a time and use example words for letters (V for Victor). Numbers can be grouped (double eight = 88). |
 | `vocab.deposit.meaning` | Deposit (for renting). | 敷金、保証金。 | Deposit. |
 | `vocab.kesan.meaning` | A mark (on a wall); also an effect. | 跡、汚れ；効果。 | Mark; trace; effect. |
-| `vocab.baki.meaning` | The rest; the balance (of money). | 残り、残高。 | Remainder; balance. |
+| `vocab.baki.meaning` | Change; the rest, balance (of money). | おつり；残り・残高。 | Remainder; balance. |
 | `episode.moving_out.title` | Moving out | 退去の立ち会い | The move-out inspection |
 | `episode.moving_out.blurb` | Your landlord wants to keep part of your deposit for wall marks that were there before you moved in. Disagree politely, show your photos, then sum up the refund and get it in writing. | 入居前からあった壁の汚れのために、大家さんが敷金の一部を引こうとしています。ていねいに反対して写真を見せ、返金の内容をまとめて、文字で残してもらいましょう。 | The landlord is trying to deduct part of the deposit for wall marks that were there before you moved in. Disagree politely, show the photos, sum up the refund, and have it left in writing. |
 | `scene.mo1_the_inspection.title` | The inspection | 部屋の確認 | Checking the room |
@@ -7950,7 +7951,7 @@ Stories: `content/packs/home-condo/targets/ms/story/aircon_repair.ink`, `content
 | `vocab.parti.meaning` | A party. | パーティー。 | Party. |
 | `vocab.majlis.meaning` | A function, event or gathering. | 集まり、式、会。 | Gathering; event. |
 | `vocab.selewat-lewatnya.meaning` | At the latest. | 遅くとも。 | At the latest. |
-| `vocab.kemas.meaning` | To tidy up (also: tidy, neat). | 片付ける（きちんとした）。 | To tidy up. |
+| `vocab.kemas.meaning` | To tidy up; tidy, neat. | 片付ける；きちんとした。 | To tidy up. |
 | `scene.bb1_the_booking.title` | The booking | 予約 | The booking |
 | `scene.bb2_the_deposit.title` | The deposit | 保証金 | The deposit |
 | `note.bbq_deposit` | Deposit | 保証金 | Deposit |
@@ -7961,7 +7962,7 @@ Stories: `content/packs/home-condo/targets/ms/story/aircon_repair.ink`, `content
 | `episode.bbq_booking.blurb` | Book the condo BBQ pit for your birthday, with the details the office needs for its form. The day after, collect your deposit. | 誕生日に、マンションのBBQエリアを予約します。管理事務所の申込書に必要なことを伝えましょう。次の日は、保証金を返してもらいます。 | Book the condo BBQ area for your birthday. Tell them what the management office form needs. The next day, get your deposit back. |
 | `game.bbq_thanks_front.hint` | Terima kasih, + kami + akan + verb + lagi! (we will ... again) | Terima kasih, + kami + akan + 動詞 + lagi!（また〜します） | Terima kasih, + kami + akan + verb + lagi! (we will ... again) |
 | `vocab.notifikasi.meaning` | Notification. | 通知。 | Notification. |
-| `vocab.ambil.meaning` | To take; to collect. | 取る、受け取る。 | To take. |
+| `vocab.ambil.meaning` | To take; to collect. | 取る・受け取る。 | To take. |
 | `episode.guardhouse_parcel.title` | A parcel at the guardhouse | 管理人室の荷物 | Parcels at the manager's office |
 | `episode.guardhouse_parcel.blurb` | Your parcel is waiting downstairs. Give your unit number clearly, then check that you got everything. | 荷物が下で待っています。部屋の番号をはっきり伝えて、全部受け取ったか確認しましょう。 | Your parcel is waiting downstairs. Clearly say your room number and check you received everything. |
 | `scene.gp1_the_parcel.title` | The parcel | 荷物 | The parcel |
@@ -7972,7 +7973,7 @@ Stories: `content/packs/home-condo/targets/ms/story/aircon_repair.ink`, `content
 | `game.guard_goodnight_back.hint` | Terima kasih, + selamat + time of day! | Terima kasih, + selamat + 時間帯!（〜のあいさつ） | Thank you, + good + time of day! |
 | `vocab.penghala.meaning` | Router. | ルーター。 | Router. |
 | `vocab.berkelip.meaning` | To blink (a light). | 点滅する。 | To blink. |
-| `vocab.talian.meaning` | (Phone or internet) line. | 回線。 | Line. |
+| `vocab.talian.meaning` | Line, connection (phone or internet). | 回線。 | Line. |
 | `episode.wifi_down.title` | The internet is down | ネットがつながらない | The internet does not connect |
 | `episode.wifi_down.blurb` | No internet since this morning. Tell support what is wrong and since when, say what you already tried, then book a technician with one condition. | 今朝からネットがつながりません。何が、いつからおかしいかをサポートに伝え、もう試したことを言って、条件を一つつけて作業員の訪問を予約しましょう。 | No internet since this morning. Tell support what is wrong and since when, say what you already tried, and book a visit with one condition. |
 | `scene.wd1_the_problem.title` | The problem | 問題 | The problem |
@@ -8080,7 +8081,7 @@ Stories: `content/packs/office/targets/ms/story/annual_leave.ink`, `content/pack
 | `vocab.maklumkan.meaning` | To inform; to let someone know (office word). | 知らせる、連絡する（職場の言葉）。 |  |
 | `vocab.mesyuarat.meaning` | A meeting. | 会議。 |  |
 | `vocab.sibuk.meaning` | Busy. | 忙しい。 |  |
-| `vocab.pengurus.meaning` | Manager. | マネージャー、上司。 |  |
+| `vocab.pengurus.meaning` | Manager. | マネージャー・上司。 |  |
 | `vocab.kenal pasti.meaning` | To identify; to spot (issues). | 特定する、見つける（問題点など）。 |  |
 | `vocab.dengan segera.meaning` | Promptly; right away. | すぐに、早速。 |  |
 | `vocab.tepat pada masanya.meaning` | In time; on time. | 時間どおりに、間に合って。 |  |
@@ -8100,11 +8101,11 @@ Stories: `content/packs/office/targets/ms/story/annual_leave.ink`, `content/pack
 | `vocab.terikat.meaning` | Tied up; committed (to something). | 手が離せない、拘束されている。 |  |
 | `vocab.sebab.meaning` | Reason; because. | 理由、〜なので。 |  |
 | `vocab.sudi.meaning` | To be willing; glad to (polite). | 喜んで〜する（ていねい）。 |  |
-| `vocab.jemput.meaning` | To invite (menjemput in standard writing). | 招待する、誘う（標準の書き言葉では menjemput）。 |  |
+| `vocab.jemput.meaning` | To invite (menjemput in standard writing); please (help yourself). | 招く・招待する・誘う（標準の書き言葉では menjemput）；どうぞ。 |  |
 | `vocab.majlis perpisahan.meaning` | Farewell party. | 送別会。 |  |
 | `vocab.ajak.meaning` | To invite along; to ask someone to come (informal). | （気軽に）誘う。 |  |
 | `vocab.hadir.meaning` | To attend (formal). | 出席する（あらたまった言い方）。 |  |
-| `vocab.pedas.meaning` | Spicy (hot). | 辛い。 |  |
+| `vocab.pedas.meaning` | Spicy (chilli hot). | 辛い。 |  |
 | `vocab.tak tahan.meaning` | Can't handle; can't stand (informal). | 耐えられない、苦手だ（くだけた言い方）。 |  |
 | `vocab.lauk.meaning` | A dish eaten with rice. | （ご飯と一緒に食べる）おかず。 |  |
 | `vocab.sesuai dengan.meaning` | To suit; to agree with (often of food: "kurang sesuai dengan perut saya"). | 〜に合う（食べ物について「体に合わない」の意味でよく使う）。 |  |
@@ -8263,11 +8264,11 @@ Stories: `content/packs/office/targets/ms/story/annual_leave.ink`, `content/pack
 | `explain.answer_with_one_thing` | "What are you working on?" is small talk, but senior people often want a real answer. Name one main thing, add one detail (a date, a goal), and you can ask a question back. | 「どんな仕事を？」は雑談ですが、上の人はちゃんとした答えを聞きたいことが多いです。いちばん大きな仕事を一つ言い、くわしいことを一つ（日付や目的）加え、相手にも質問できます。 | "What work are you doing?" is chit-chat, but superiors often want a real answer. Name your one main job, add one detail (a date, a goal), and you may ask back. |
 | `game.azula_reply_front.hint` | Terima kasih, + saya + verb + sebelum + day. | Terima kasih, + saya + 動詞 + sebelum + 曜日.（〜までに〜します） | Thank you, + I + verb + before + day. |
 | `game.azula_update_email.hint` | Greeting (Puan), what it is (ini laporan), the date (pada), the status (mengikut jadual). | あいさつ（Puan）、何か（ini laporan）、日付（pada）、状況（mengikut jadual）。 | Greeting, what it is, date, status. |
-| `vocab.alamak.meaning` | Oh no! Oops! (everyday exclamation). | しまった！あらら！（日常の感嘆詞）。 | Oh no! Oops! (an everyday exclamation). |
-| `vocab.ringan tulang.meaning` | Hard-working, always ready to help (idiom: 'light bones'). | 働き者で、よく手伝う（慣用句。直訳は「軽い骨」）。 | Hard-working and helps a lot (idiom; literally "light bones"). |
+| `vocab.alamak.meaning` | Oh no!, oops! (everyday exclamation). | しまった！・あらら！（日常の感嘆詞）。 | Oh no! Oops! (an everyday exclamation). |
+| `vocab.ringan tulang.meaning` | Hard-working, always ready to help (idiom: 'light bones'). | 働き者・まめな（慣用句。直訳は「軽い骨」）。 | Hard-working and helps a lot (idiom; literally "light bones"). |
 | `vocab.cakar ayam.meaning` | Messy handwriting (idiom: 'chicken scratch'). | ひどく汚い字（慣用句。直訳は「鶏の引っかき跡」）。 | Very messy handwriting (idiom; literally "chicken scratch marks"). |
 | `vocab.jangan ambil hati.meaning` | Don't take it to heart. | 気を悪くしないでね。 | Please don't feel offended. |
-| `vocab.air muka.meaning` | The look on your face; face, pride (jaga air muka = to save face). | 顔色・表情；面目（jaga air muka＝面子を保つ）。 | Complexion, expression; honour (jaga air muka = keep face). |
+| `vocab.air muka.meaning` | Look on your face; face, pride (jaga air muka = to save face). | 顔色・表情；面目（jaga air muka＝面子を保つ）。 | Complexion, expression; honour (jaga air muka = keep face). |
 | `episode.pantry_banter.title` | Pantry banter | 給湯室での軽口 | Light talk in the kitchenette |
 | `episode.pantry_banter.blurb` | Monday morning, a new shirt, and a colleague who loves to tease. Brush off the compliment with "Mana ada", tease back, and laugh it off when the joke is on you. | 月曜の朝、新しいシャツを着ていると、からかうのが好きな同僚が来ます。ほめ言葉は「Mana ada」で軽くかわし、からかい返し、自分が冗談の的になっても笑って流しましょう。 | On Monday morning, when you are wearing a new shirt, a colleague who likes teasing comes. Dodge the compliment lightly with "Mana ada", tease back, and even when you become the target of a joke, laugh and let it go. |
 | `scene.pb1_the_new_shirt.title` | The new shirt | 新しいシャツ | The new shirt |
@@ -8339,7 +8340,7 @@ Stories: `content/packs/social/targets/ms/story/azula_group_project.ink`, `conte
 | `vocab.hujung minggu.meaning` | Weekend. | 週末。 |  |
 | `vocab.mendaki.meaning` | To hike; to climb (a hill). | （山を）登る、ハイキングする。 |  |
 | `vocab.ada kemungkinan.meaning` | Is there a chance; possibly. | 〜の可能性がある、もしかして〜できる？ |  |
-| `vocab.setuju.meaning` | "Agreed!" / "Deal!" (saying yes to a plan). | 「賛成！」「決まり！」（予定や提案に同意するとき）。 |  |
+| `vocab.setuju.meaning` | To agree; "Agreed!", "Deal!" (saying yes to a plan). | 賛成する；「賛成！」「決まり！」（予定や提案に同意するとき）。 |  |
 | `vocab.jalan sesak.meaning` | Traffic jam; heavy traffic. | 渋滞。 |  |
 | `vocab.tersangkut.meaning` | Stuck (in traffic or somewhere). | （渋滞などで）身動きがとれない。 |  |
 | `vocab.menyusul.meaning` | To follow on; to catch up later. | あとから追いつく、後に続く。 |  |
@@ -8358,7 +8359,7 @@ Stories: `content/packs/social/targets/ms/story/azula_group_project.ink`, `conte
 | `vocab.struktur.meaning` | Structure. | 構成。 |  |
 | `vocab.menghadam.meaning` | To digest; (of information) to take in. | （情報を）のみこむ、消化する。 |  |
 | `vocab.jeda.meaning` | A pause. | 間（ま）、休止。 |  |
-| `vocab.tolong.meaning` | To help; please (in requests). | 手伝う；（依頼で）〜してください。 |  |
+| `vocab.tolong.meaning` | To help; please (help me, in requests). | 手伝う；〜してください（依頼で）。 |  |
 | `vocab.gabungkan.meaning` | To combine. | 組み合わせる、合わせる。 |  |
 | `vocab.bunga api tangan.meaning` | Sparklers (hand-held fireworks). | 手持ち花火。 |  |
 | `vocab.bergilir-gilir.meaning` | To take turns. | 順番にする、交代でする。 |  |
@@ -8672,9 +8673,9 @@ Stories: `content/packs/social/targets/ms/story/azula_group_project.ink`, `conte
 | `vocab.lama tak jumpa.meaning` | Long time no see. | 久しぶり。 | It's been a long time. |
 | `vocab.mana ada.meaning` | Not at all, no way (brushing off a compliment, or denying). | そんなことないよ（ほめ言葉への謙遜や、否定）。 | That's not so (modesty in reply to praise, or denial). |
 | `vocab.buah tangan.meaning` | A gift you bring when visiting (idiom: 'fruit of the hand'), like 手土産. | 手土産（慣用句。直訳は「手の果実」）。 | A gift brought by hand when visiting (idiom; literally "fruit of the hand"). |
-| `vocab.kepala batu.meaning` | Stubborn (idiom: 'stone head'). | 頑固（慣用句。直訳は「石の頭」）。 | Stubborn (idiom; literally "stone head"). |
+| `vocab.kepala batu.meaning` | Stubborn, a stubborn person (idiom: 'stone head'). | 頑固・頑固な人（慣用句。直訳は「石の頭」）。 | Stubborn (idiom; literally "stone head"). |
 | `vocab.mulut murai.meaning` | Chatterbox (idiom: 'magpie-robin mouth'). | おしゃべりな人（慣用句。直訳は「シキチョウの口」）。 | A talkative person (idiom; literally "magpie-robin's mouth"). |
-| `vocab.tangan kosong.meaning` | Empty-handed. | 手ぶらで。 | Empty-handed. |
+| `vocab.tangan kosong.meaning` | Empty-handed. | 手ぶら・手ぶらで。 | Empty-handed. |
 | `episode.mamak_lepak.title` | Jom lepak! | ジョム・ルパッ！（ちょっと寄ってこう） | Jom lepak! (Let's stop by for a bit) |
 | `episode.mamak_lepak.blurb` | After futsal, your friends want to lepak at a 24-hour mamak. Join in, answer with more than one word ("Boleh tahan!"), accept a treat graciously, and don't forget your housemate's tapau. | フットサルのあと、友だちが24時間営業のママッ（食堂）で lepak（ゆっくり）しようと言います。話に乗って、一言以上で答え（「Boleh tahan!」）、おごりを気持ちよく受け、ルームメイトの tapau（持ち帰り）も忘れずに。 | After futsal, your friends say let's lepak (relax) at a 24-hour mamak (eatery). Join the conversation, answer with more than one word ("Boleh tahan!"), receive the treat pleasantly, and don't forget your roommate's tapau (takeaway) either. |
 | `scene.ml1_jom_lepak.title` | Jom lepak | ちょっと寄ってこう | Let's stop by for a bit |
