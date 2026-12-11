@@ -82,7 +82,7 @@ Arif: Eh, simpan! Hari ni aku belanja. Aku dapat bonus! #explain: belanja
 
 = takeaway
 ~ rel_arif += 1
-Arif: Set! #vocab: set
+Arif: Setuju! #vocab: setuju
 Masa bangun, anda ingat mesej Ken.
 -> tapau_check
 

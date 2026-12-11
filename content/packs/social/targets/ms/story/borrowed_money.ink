@@ -24,8 +24,8 @@ Aisyah: Tengok, telefon baharu saya! Kameranya hebat. #explain: money_with_frien
 * [Okey, tak apa. #tone: neutral #lvl: 1]
   "Nanti" sudah dua bulan. Tanya tarikh, dengan baik. #explain: pin_down_a_date
   -> later_loop
-* [Lupakan saja. #tone: neutral #lvl: 1]
-  Itu RM200. Anda sebenarnya tak mahu lupakan. #explain: money_with_friends
+* [Lepaskan saja. #tone: neutral #lvl: 1]
+  Itu RM200. Anda sebenarnya tak mahu lepaskan. #explain: money_with_friends
   -> later_loop
 + {band == 1} [Terima kasih. Boleh bayar hari Jumaat ini? #tone: warm #lvl: 1 #ladder: ask_date #speak]
   -> settled
@@ -68,6 +68,6 @@ Aisyah: Siap! Dah hantar. Terima kasih sebab sabar.
 * {band >= 3} [Dah dapat, terima kasih! Sejujurnya, itu sangat membantu bulan ini. Kopi lain kali saya belanja. #tone: warm #lvl: 3 #ladder: thank_friend #speak #vocab: belanja]
 * {band == 4} [Sudah diterima, terima kasih! Lega rasanya bulan ini. Kopi seterusnya, saya yang belanja. #tone: warm #lvl: 4 #ladder: thank_friend #speak #vocab: belanja]
 -
-Aisyah: Set!
+Aisyah: Setuju!
 Anda sahkan jumlah, beritahu cara bayar, dan kekal mesra. #pattern: thanks #framework: thank_specific_impact
 -> DONE

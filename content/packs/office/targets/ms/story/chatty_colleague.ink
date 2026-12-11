@@ -75,6 +75,6 @@ Kemudian, Mei Ling hantar mesej: "Maaf pasal cerita percutian tadi 😅". Susun 
 * {band >= 3} [Jangan minta maaf, saya memang berminat! Makan tengah hari esok? Saya nak tengok senarai ramen itu. #tone: warm #lvl: 3 #ladder: offer_later #speak]
 * {band == 4} [Tidak mengapa, saya cuma tergesa-gesa kerana HR. Makan tengah hari esok? Saya menantikan taklimat penuh tentang senarai ramen itu. #tone: warm #lvl: 4 #ladder: offer_later #speak #vocab: taklimat]
 -
-{rel_meiling >= 1: Mei Ling: Set! Saya bawa senarai itu. 😄|Mei Ling: Okey, nanti la.}
+{rel_meiling >= 1: Mei Ling: Setuju! Saya bawa senarai itu. 😄|Mei Ling: Okey, nanti la.}
 Anda kembali ke topiknya kemudian, jadi tukar topik tadi tidak rasa macam awak tak peduli. #pattern: steer_back #framework: acknowledge_bridge_return
 -> DONE

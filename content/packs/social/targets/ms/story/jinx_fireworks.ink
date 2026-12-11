@@ -38,7 +38,7 @@ Jinx: Hai! Saya Jinx, dari syarikat bunga api! Saya buat lebih untuk parti awak!
   -> deal
 
 = deal
-Jinx: Set! Taman, pukul 9, jauh dari langsir. Janji jari kelingking! #note: show=pukul 9 #note: spot=taman #vocab: set
+Jinx: Setuju! Taman, pukul 9, jauh dari langsir. Janji jari kelingking! #note: show=pukul 9 #note: spot=taman #vocab: setuju
 Latih permintaan ini. Bina ayat satu demi satu perkataan. #game: sentence_builder:jinx_outside_front
 Anda setuju dengan ideanya, dengan syarat yang jelas. #pattern: negotiation #framework: yes_with_condition
 -> DONE
