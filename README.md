@@ -34,6 +34,8 @@ npm run build        # production build into dist/
 npm run test:e2e     # after build: offline smoke test in Chromium (airplane mode: every episode in all three languages, vocab review, random, frameworks, notepad, backup and restore, reset)
 ```
 
+On GitHub, `.github/workflows/check.yml` runs the build, `npm test` and the four e2e scripts (Playwright 1.63.0, headless Chromium, added in CI only) on every pull request and every push to `main`, so a change made where no browser can run (Claude Duet) still has its screens checked.
+
 ## Layout
 
 ```
