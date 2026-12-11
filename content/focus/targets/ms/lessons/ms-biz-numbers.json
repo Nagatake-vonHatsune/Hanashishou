@@ -1,0 +1,1759 @@
+{
+ "id": "ms-biz-numbers",
+ "group": "business",
+ "icon": "📈",
+ "order": 6,
+ "title": {
+  "en": "Presenting numbers",
+  "ja": "数字を発表する",
+  "ja_en": "Presenting numbers",
+  "ms": "Membentangkan angka"
+ },
+ "summary": {
+  "en": "Describe trends, compare periods and round figures in Malay: naik sebanyak, kekal stabil, kira-kira, berbanding dengan suku lepas.",
+  "ja": "マレー語で傾向を説明し、期間を比べ、数字を丸めて言う：naik sebanyak、kekal stabil、kira-kira、berbanding dengan suku lepas。",
+  "ja_en": "Explain trends in Malay, compare periods and give rounded numbers: naik sebanyak, kekal stabil, kira-kira, berbanding dengan suku lepas.",
+  "ms": "Terangkan trend, bandingkan tempoh dan bundarkan angka: naik sebanyak, kekal stabil, kira-kira, berbanding dengan suku lepas."
+ },
+ "goal": {
+  "en": "Present a chart in Malay to your manager or directors: say what went up or down and by how much, compare it with an earlier period, and round the numbers.",
+  "ja": "上司や取締役にマレー語でグラフを発表できる。何がどれだけ上がった・下がったかを言い、前の期間と比べ、数字を丸めて言える。",
+  "ja_en": "You can present a graph in Malay to your boss or directors. You can say what rose or fell and by how much, compare it with an earlier period, and round numbers.",
+  "ms": "Bentangkan carta dalam bahasa Melayu kepada pengurus atau para pengarah: sebut apa yang naik atau turun dan sebanyak mana, bandingkan dengan tempoh sebelumnya, dan bundarkan angka."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Talk about the numbers you use at work. Then two quick pairs and a report with one slip.",
+    "ja": "仕事で使う数字について話しましょう。そのあと短い2択2問と、ミスが1つある報告です。",
+    "ja_en": "Let's talk about numbers you use at work. After that, two short two-choice questions and a report with one mistake."
+   },
+   "teacher": {
+    "en": "Write two real numbers from the room on the board (for example, staff numbers or orders). You will describe them in Malay in the wrap-up.",
+    "ja": "クラスから実際の数字を2つ（社員数や注文数など）ボードに書きましょう。まとめでマレー語で説明します。",
+    "ja_en": "Write two real numbers from the class on the board (number of employees, orders, etc.). They'll be explained in Malay in the summary."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "mbn-w1",
+     "band": 2,
+     "task": {
+      "en": "Numbers at work. Answer the three questions with examples.",
+      "ja": "仕事での数字。3つの質問に例を挙げて答えましょう。",
+      "ja_en": "Numbers at work. Let's answer the three questions with examples."
+     },
+     "questions": [
+      "Angka apakah yang anda laporkan di tempat kerja?",
+      "Kepada siapakah anda melaporkannya, dan berapa kerap?",
+      "Nombor yang manakah susah disebut dalam bahasa Melayu?"
+     ],
+     "phrases": [
+      "Saya hantar angka...",
+      "setiap minggu / setiap bulan",
+      "kepada pengurus saya / kepada ibu pejabat",
+      "Nombor besar seperti... susah untuk saya."
+     ],
+     "models": {
+      "2": "Saya hantar angka jualan setiap bulan. Saya hantar angka itu kepada pengurus saya dan kepada ibu pejabat. Nombor besar seperti 1,500,000 susah untuk saya.",
+      "3": "Saya melaporkan jualan bulanan dan bilangan barang yang dipulangkan. Saya membentangkan angka itu kepada pengurus saya setiap bulan, dan kepada ibu pejabat di Osaka setiap suku tahun. Nombor besar susah disebut dengan cepat, terutamanya juta, dan kadang-kadang saya keliru antara lima belas dengan lima puluh.",
+      "4": "Saya bertanggungjawab atas angka jualan bulanan dan kadar pemulangan barang, yang saya bentangkan kepada pengurus setiap bulan dan kepada ibu pejabat di Osaka setiap suku tahun. Yang paling mencabar bagi saya ialah menyebut nombor besar dengan lancar, terutamanya juta dan bilion, serta memastikan \"lima belas\" dan \"lima puluh\" jelas berbeza semasa panggilan telefon."
+     }
+    },
+    {
+     "id": "mbn-l01",
+     "kind": "pair",
+     "band": 2,
+     "context": "Describing a chart",
+     "options": [
+      {
+       "text": "Jualan naik sebanyak lapan peratus pada bulan Mac.",
+       "meaning": {
+        "en": "peratus = per cent; the standard Malaysian word, after the number.",
+        "ja": "peratus＝パーセント。マレーシアの標準語で、数字のあとに置く。",
+        "ja_en": "peratus = percent. The standard word in Malaysia, placed after the number."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Jualan naik sebanyak lapan persen pada bulan Mac.",
+       "meaning": {
+        "en": "persen = Indonesian for per cent; in Malaysia say peratus.",
+        "ja": "persen＝インドネシア語の「パーセント」。マレーシアでは peratus。",
+        "ja_en": "persen = Indonesian 'percent'. In Malaysia, peratus."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "Persen is Indonesian. Standard Malaysian Malay says peratus: \"lapan peratus\".",
+        "ja": "persen はインドネシア語です。マレーシアの標準マレー語では peratus と言います：lapan peratus。",
+        "ja_en": "persen is Indonesian. In Malaysia's standard Malay, say peratus: lapan peratus."
+       },
+       "fix": "Jualan naik sebanyak lapan peratus pada bulan Mac."
+      }
+     ]
+    },
+    {
+     "id": "mbn-l02",
+     "kind": "pair",
+     "band": 2,
+     "context": "Saying a big number",
+     "options": [
+      {
+       "text": "Tahun lepas, jualan kami lima juta unit.",
+       "meaning": {
+        "en": "lima juta unit = five million units; the number already shows 'many'.",
+        "ja": "lima juta unit＝500万個。数字がすでに「多数」を示している。",
+        "ja_en": "lima juta unit = 5 million units. The number already shows 'many'."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Tahun lepas, jualan kami lima juta unit-unit.",
+       "meaning": {
+        "en": "unit-unit = doubled plural; never double a noun after a number.",
+        "ja": "unit-unit＝重複による複数形。数字のあとの名詞は重ねない。",
+        "ja_en": "unit-unit = plural by repetition. Don't repeat the noun after a number."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "After a number, the noun stays single: \"lima juta unit\", not \"unit-unit\".",
+        "ja": "数字のあとの名詞は重ねません：unit-unit ではなく lima juta unit。",
+        "ja_en": "Don't repeat the noun after a number: not unit-unit but lima juta unit."
+       },
+       "fix": "Tahun lepas, jualan kami lima juta unit."
+      }
+     ]
+    },
+    {
+     "id": "mbn-l03",
+     "kind": "slip",
+     "band": 2,
+     "context": "Takeshi presents last month's results to his team",
+     "options": [
+      {
+       "text": "Selamat pagi. Ini angka bulan lepas.",
+       "meaning": {
+        "en": "bulan lepas = last month; lepas comes after the noun.",
+        "ja": "bulan lepas＝先月。lepas は名詞のあとに来る。",
+        "ja_en": "bulan lepas = last month. lepas comes after the noun."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Seperti yang kita lihat, pesanan naik.",
+       "meaning": {
+        "en": "Seperti yang kita lihat = as we can see; points everyone to the chart.",
+        "ja": "Seperti yang kita lihat＝ご覧のとおり。全員の目をグラフに向ける。",
+        "ja_en": "Seperti yang kita lihat = as you can see. Directs everyone's eyes to the graph."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Ada naik yang besar dalam pesanan dari Jepun.",
+       "meaning": {
+        "en": "kenaikan = a rise (noun); naik is the verb, so the noun needs ke-...-an.",
+        "ja": "kenaikan＝増加（名詞）。naik は動詞なので、名詞には ke-...-an が必要。",
+        "ja_en": "kenaikan = increase (noun). naik is a verb, so the noun needs ke-...-an."
+       },
+       "verdict": "wrong",
+       "error": "affix",
+       "note": {
+        "en": "After ada, you need a noun: naik becomes kenaikan. \"Ada kenaikan yang besar dalam pesanan.\"",
+        "ja": "ada のあとには名詞が必要です。naik は kenaikan になります：Ada kenaikan yang besar dalam pesanan。",
+        "ja_en": "After ada a noun is needed. naik becomes kenaikan: Ada kenaikan yang besar dalam pesanan."
+       },
+       "fix": "Ada kenaikan yang besar dalam pesanan dari Jepun."
+      },
+      {
+       "text": "Kebanyakannya untuk model baharu.",
+       "meaning": {
+        "en": "Kebanyakannya = most of them; here, most of the orders.",
+        "ja": "Kebanyakannya＝その大部分。ここでは注文の大部分。",
+        "ja_en": "Kebanyakannya = most of them. Here, most of the orders."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese 増加 is a noun and, with する, a verb, so naik slips in as a noun. Malay makes the noun with ke-...-an: kenaikan.",
+      "ja": "日本語の「増加」は名詞にも「増加する」で動詞にもなるので、naik を名詞として使いがちです。マレー語では ke-...-an で名詞を作ります：kenaikan。",
+      "ja_en": "Japanese 'zouka' is a noun and also a verb with 'suru', so naik tends to be used as a noun. In Malay, a noun is made with ke-...-an: kenaikan."
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Listen to Sato's quarterly report. Notice the highlighted words, then check what you noticed.",
+    "ja": "佐藤さんの四半期報告を聞きましょう。色のついた語に注目してから、気づいたことを確認します。",
+    "ja_en": "Let's listen to Sato's quarterly report. Pay attention to the coloured words, then check what you noticed."
+   },
+   "teacher": {
+    "en": "Play the report (P). Draw the line for July to September on the board as learners describe it in Malay.",
+    "ja": "報告を再生（P）します。学習者のマレー語の説明に合わせて、7月から9月の線をボードに描きましょう。",
+    "ja_en": "Play the report (P). As the learners explain in Malay, draw the line from July to September on the board."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "mbn-m1",
+     "title": {
+      "en": "Third-quarter results for the directors",
+      "ja": "取締役への第3四半期の報告",
+      "ja_en": "Third-quarter report to the directors",
+      "ms": "Keputusan suku ketiga untuk para pengarah"
+     },
+     "lines": [
+      {
+       "speaker": "Sato",
+       "text": "Mari kita lihat angka bagi **suku ketiga**."
+      },
+      {
+       "speaker": "Sato",
+       "text": "Jualan **meningkat dengan mendadak** **pada** bulan Julai, **sebanyak** kira-kira 15%."
+      },
+      {
+       "speaker": "Sato",
+       "text": "Pada bulan Ogos, jualan **kekal stabil**, dan **turun sedikit** pada bulan September."
+      },
+      {
+       "speaker": "Sato",
+       "text": "**Berbanding dengan** suku kedua, hasil jualan naik **lebih kurang** 9%."
+      },
+      {
+       "speaker": "Puan Rohani",
+       "text": "Kos pula bagaimana, Encik Sato?"
+      },
+      {
+       "speaker": "Sato",
+       "text": "Kos juga naik, tetapi **hanya sebanyak** 3%, **sedikit di bawah** unjuran kami."
+      },
+      {
+       "speaker": "Sato",
+       "text": "**Secara keseluruhan**, ini suku terbaik kami **sejak** 2023."
+      }
+     ],
+     "points": [
+      {
+       "en": "Up and down: naik, meningkat, bertambah; turun, menurun, jatuh. Sebanyak gives the amount: \"naik sebanyak 15%\".",
+       "ja": "上下：naik・meningkat・bertambah、turun・menurun・jatuh。sebanyak で量を示す：naik sebanyak 15%。",
+       "ja_en": "Up/down: naik, meningkat, bertambah / turun, menurun, jatuh. sebanyak shows the amount: naik sebanyak 15%."
+      },
+      {
+       "en": "How fast: dengan mendadak (sharply), secara beransur-ansur (steadily), sedikit (slightly). Kekal stabil means it stopped changing.",
+       "ja": "変化の速さ：dengan mendadak（急に）、secara beransur-ansur（少しずつ）、sedikit（わずかに）。kekal stabil は「横ばいになった」。",
+       "ja_en": "Speed of change: dengan mendadak (suddenly), secara beransur-ansur (gradually), sedikit (slightly). kekal stabil means 'became flat'."
+      },
+      {
+       "en": "Compare: \"Berbanding dengan suku kedua,...\"; \"lebih tinggi daripada tahun lepas\" (daripada, not dari).",
+       "ja": "比べる：Berbanding dengan suku kedua,...、lebih tinggi daripada tahun lepas（dari ではなく daripada）。",
+       "ja_en": "Compare: Berbanding dengan suku kedua,..., lebih tinggi daripada tahun lepas (daripada, not dari)."
+      },
+      {
+       "en": "Round before the number: kira-kira, lebih kurang, hampir, sedikit di bawah.",
+       "ja": "丸めることばは数字の前：kira-kira・lebih kurang・hampir・sedikit di bawah。",
+       "ja_en": "Rounding words before the number: kira-kira, lebih kurang, hampir, sedikit di bawah."
+      },
+      {
+       "en": "Times take pada: \"pada bulan Julai\". The noun comes first: suku ketiga, tahun lepas.",
+       "ja": "時には pada：pada bulan Julai。名詞が先：suku ketiga、tahun lepas。",
+       "ja_en": "Time takes pada: pada bulan Julai. Noun first: suku ketiga, tahun lepas."
+      }
+     ]
+    },
+    {
+     "id": "mbn-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "You sold 9,870 units",
+     "prompt": "Cara membundarkan yang manakah sesuai?",
+     "options": [
+      {
+       "text": "Kami menjual kira-kira 10,000 unit.",
+       "meaning": {
+        "en": "kira-kira = about; not exact, a little more or less.",
+        "ja": "kira-kira＝約、だいたい。正確ではない。",
+        "ja_en": "kira-kira = about, approximately. Not exact."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Kami menjual hampir 10,000 unit.",
+       "meaning": {
+        "en": "hampir = nearly; a little less than the number.",
+        "ja": "hampir＝ほぼ、〜近く。数字を少し下回る。",
+        "ja_en": "hampir = almost, close to ~. A little below the number."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Jualan kami dalam lingkungan 10,000 unit.",
+       "meaning": {
+        "en": "dalam lingkungan = in the region of; more formal than kira-kira.",
+        "ja": "dalam lingkungan＝〜前後、おおよそ。kira-kira よりフォーマル。",
+        "ja_en": "dalam lingkungan = around ~, approximately. More formal than kira-kira."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Kami menjual 10,000 kira-kira unit.",
+       "meaning": {
+        "en": "kira-kira 10,000 = kira-kira goes before the number, not after it.",
+        "ja": "kira-kira 10,000＝kira-kira は数字の後ではなく前に置く。",
+        "ja_en": "kira-kira 10,000 = kira-kira goes before the number, not after."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "Put kira-kira, lebih kurang or hampir before the number: \"kira-kira 10,000 unit\".",
+        "ja": "kira-kira・lebih kurang・hampir は数字の前に置きます：kira-kira 10,000 unit。",
+        "ja_en": "Put kira-kira, lebih kurang, hampir before the number: kira-kira 10,000 unit."
+       },
+       "fix": "Kami menjual kira-kira 10,000 unit."
+      }
+     ]
+    },
+    {
+     "id": "mbn-l05",
+     "kind": "pair",
+     "band": 2,
+     "context": "Comparing this year with last year",
+     "options": [
+      {
+       "text": "Kos tahun ini lebih tinggi daripada tahun lepas.",
+       "meaning": {
+        "en": "lebih tinggi daripada = higher than; comparisons take daripada.",
+        "ja": "lebih tinggi daripada＝〜より高い。比較には daripada。",
+        "ja_en": "lebih tinggi daripada = higher than ~. Comparisons take daripada."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Kos tahun ini lebih tinggi dari tahun lepas.",
+       "meaning": {
+        "en": "dari = from a place or time; for 'than', standard Malay uses daripada.",
+        "ja": "dari＝（場所・時間）から。「〜より」には標準語で daripada。",
+        "ja_en": "dari = from (place, time). For 'than ~', standard language uses daripada."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "In standard Malay, comparisons take daripada: \"lebih tinggi daripada tahun lepas\". Keep dari for places and times.",
+        "ja": "標準マレー語では、比較に daripada を使います：lebih tinggi daripada tahun lepas。dari は場所と時間に。",
+        "ja_en": "In standard Malay, comparisons use daripada: lebih tinggi daripada tahun lepas. dari is for places and times."
+       },
+       "fix": "Kos tahun ini lebih tinggi daripada tahun lepas.",
+       "review": "Dari for comparisons is common in Malaysian speech and is the Indonesian form; standard (DBP) Malay uses daripada."
+      }
+     ]
+    },
+    {
+     "id": "mbn-l06",
+     "kind": "spot",
+     "band": 2,
+     "context": "Online sales since April",
+     "options": [
+      {
+       "text": "Sejak April, jualan dalam talian akan naik sebanyak 20%.",
+       "meaning": {
+        "en": "akan = will; sejak April looks back to now, so use telah or sudah.",
+        "ja": "akan＝これから〜する。sejak April は今までをふり返るので telah・sudah。",
+        "ja_en": "akan = will do from now. sejak April looks back up to now, so telah/sudah."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "Sejak looks back from now, so akan (will) does not fit. Use telah or sudah: \"telah naik sebanyak 20%\".",
+        "ja": "sejak は今からふり返る表現なので、akan（これから）は合いません。telah か sudah を使います：telah naik sebanyak 20%。",
+        "ja_en": "sejak is an expression looking back from now, so akan (from now) doesn't fit. Use telah or sudah: telah naik sebanyak 20%."
+       },
+       "fix": "Sejak April, jualan dalam talian telah naik sebanyak 20%."
+      },
+      {
+       "text": "Sejak April, jualan dalam talian telah naik sebanyak 20%.",
+       "meaning": {
+        "en": "telah naik = has gone up; the rise from April up to now.",
+        "ja": "telah naik＝上がった（もう上がっている）。4月から今までの上昇。",
+        "ja_en": "telah naik = has risen (already risen). The rise from April until now."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Jualan dalam talian telah meningkat secara beransur-ansur sejak April, iaitu 20% secara keseluruhan.",
+       "meaning": {
+        "en": "secara beransur-ansur = steadily, little by little; secara keseluruhan = in total.",
+        "ja": "secara beransur-ansur＝少しずつ着実に。secara keseluruhan＝合計で。",
+        "ja_en": "secara beransur-ansur = steadily little by little. secara keseluruhan = in total."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mbn-l07",
+     "kind": "slip",
+     "band": 3,
+     "context": "Kenji explains a fall in sales",
+     "options": [
+      {
+       "text": "Jualan turun sedikit pada bulan September.",
+       "meaning": {
+        "en": "turun sedikit = went down a little; sedikit follows the verb.",
+        "ja": "turun sedikit＝少し下がった。sedikit は動詞のあと。",
+        "ja_en": "turun sedikit = went down a little. sedikit after the verb."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Ini terutamanya disebabkan oleh cuti umum.",
+       "meaning": {
+        "en": "disebabkan oleh = caused by; terutamanya marks the main reason.",
+        "ja": "disebabkan oleh＝〜が原因で。terutamanya はおもな理由を示す。",
+        "ja_en": "disebabkan oleh = caused by ~. terutamanya shows the main reason."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Daripada Ogos hingga Oktober, dua pesanan besar telah ditangguhkan.",
+       "meaning": {
+        "en": "dari Ogos = from August; a starting time takes dari, not daripada.",
+        "ja": "dari Ogos＝8月から。時の起点には daripada ではなく dari。",
+        "ja_en": "dari Ogos = from August. A starting point in time takes dari, not daripada."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "A starting time or place takes dari: \"Dari Ogos hingga Oktober\". Daripada is for people, sources, comparisons and changes in amount.",
+        "ja": "時や場所の起点には dari を使います：Dari Ogos hingga Oktober。daripada は人・出どころ・比較・数量の変化に使います。",
+        "ja_en": "Use dari for a starting point in time or place: Dari Ogos hingga Oktober. daripada is used for people, sources, comparison, change in quantity."
+       },
+       "fix": "Dari Ogos hingga Oktober, dua pesanan besar telah ditangguhkan."
+      },
+      {
+       "text": "Kami menjangkakan jualan akan pulih pada suku keempat.",
+       "meaning": {
+        "en": "pulih = recover; jualan akan pulih = sales will go back up.",
+        "ja": "pulih＝回復する。jualan akan pulih＝売上が回復する見込み。",
+        "ja_en": "pulih = recover. jualan akan pulih = sales are expected to recover."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Japanese から marks both 8月から and 田中さんから, so dari and daripada blur. Malay uses dari for times and places, daripada for people and sources.",
+      "ja": "日本語では「8月から」も「田中さんから」も「から」なので、dari と daripada が混ざりがちです。マレー語では時と場所に dari、人や出どころに daripada を使います。",
+      "ja_en": "In Japanese both 'from August' and 'from Tanaka' use 'kara', so dari and daripada tend to get mixed. In Malay, dari is for time and place, daripada for people and sources."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Eighteen short items: up and down, how much, big numbers, comparisons and rounding. Read every explanation, even when you are right.",
+    "ja": "短い問題が18問：上下、どれだけ、大きな数字、比較、丸め方。正解のときも、説明は全部読みましょう。",
+    "ja_en": "18 short questions: up and down, how much, big numbers, comparisons, rounding. Even when you're right, read all the explanations."
+   },
+   "teacher": {
+    "en": "Keep a quick sketch of each trend on the board. Learners say the sentence before you reveal. Listen for pada, daripada and kenaikan.",
+    "ja": "それぞれの傾向をボードに簡単に描いておきましょう。答えを見せる前に、学習者に文を言ってもらいます。pada・daripada・kenaikan に注意して聞きましょう。",
+    "ja_en": "Draw a quick sketch of each trend on the board. Before you show the answer, have the learners say the sentence. Listen carefully for pada, daripada, kenaikan."
+   },
+   "steps": [
+    {
+     "id": "mbn-l08",
+     "kind": "choice",
+     "band": 2,
+     "context": "A line that goes up every month",
+     "prompt": "Huraian yang manakah sesuai?",
+     "options": [
+      {
+       "text": "Jualan naik setiap bulan.",
+       "meaning": {
+        "en": "setiap bulan = every month; setiap takes a single noun.",
+        "ja": "setiap bulan＝毎月。setiap のあとの名詞は重ねない。",
+        "ja_en": "setiap bulan = every month. The noun after setiap isn't repeated."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Jualan meningkat secara berterusan sepanjang tahun.",
+       "meaning": {
+        "en": "secara berterusan = continuously; sepanjang tahun = all through the year.",
+        "ja": "secara berterusan＝継続的に。sepanjang tahun＝一年中。",
+        "ja_en": "secara berterusan = continuously. sepanjang tahun = throughout the year."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Jualan terus meningkat dari bulan ke bulan sepanjang tahun.",
+       "meaning": {
+        "en": "dari bulan ke bulan = month on month; each month higher than the last.",
+        "ja": "dari bulan ke bulan＝月を追うごとに。毎月、前の月より上。",
+        "ja_en": "dari bulan ke bulan = month by month. Each month higher than the previous."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Jualan naik setiap bulan-bulan.",
+       "meaning": {
+        "en": "setiap bulan = setiap already means each one, so the noun is never doubled.",
+        "ja": "setiap bulan＝setiap が「それぞれ」を表すので、名詞は重ねない。",
+        "ja_en": "setiap bulan = setiap expresses 'each', so the noun isn't repeated."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "Setiap takes a single noun: \"setiap bulan\", not \"setiap bulan-bulan\".",
+        "ja": "setiap のあとの名詞は重ねません：setiap bulan-bulan ではなく setiap bulan。",
+        "ja_en": "Don't repeat the noun after setiap: not setiap bulan-bulan but setiap bulan."
+       },
+       "fix": "Jualan naik setiap bulan."
+      }
+     ]
+    },
+    {
+     "id": "mbn-l09",
+     "kind": "pair",
+     "band": 2,
+     "context": "Reporting a drop last quarter",
+     "options": [
+      {
+       "text": "Suku lepas, keuntungan turun sebanyak 3%.",
+       "meaning": {
+        "en": "turun sebanyak 3% = fell by 3%; suku lepas already gives the time.",
+        "ja": "turun sebanyak 3%＝3%下がった。suku lepas が時を示すので印は不要。",
+        "ja_en": "turun sebanyak 3% = fell 3%. suku lepas shows the time, so no marker needed."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Suku lepas, keuntungan sedang turun sebanyak 3%.",
+       "meaning": {
+        "en": "sedang = in progress now; a finished quarter with a final figure is not in progress.",
+        "ja": "sedang＝今進行中。数字が出た終わった四半期は進行中ではない。",
+        "ja_en": "sedang = in progress now. A finished quarter with a fixed figure isn't in progress."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "Suku lepas is finished, so sedang (going on now) does not fit. Say \"keuntungan turun sebanyak 3%\", or use telah.",
+        "ja": "suku lepas は終わった期間なので、sedang（今進行中）は合いません。keuntungan turun sebanyak 3% と言うか、telah を使います。",
+        "ja_en": "suku lepas is a finished period, so sedang (in progress now) doesn't fit. Say keuntungan turun sebanyak 3% or use telah."
+       },
+       "fix": "Suku lepas, keuntungan turun sebanyak 3%."
+      }
+     ]
+    },
+    {
+     "id": "mbn-l10",
+     "kind": "spot",
+     "band": 3,
+     "context": "Showing draft figures",
+     "options": [
+      {
+       "text": "Angka ini tidak angka akhir.",
+       "meaning": {
+        "en": "bukan angka akhir = not the final figure; a noun takes bukan, not tidak.",
+        "ja": "bukan angka akhir＝最終の数字ではない。名詞の否定は tidak ではなく bukan。",
+        "ja_en": "bukan angka akhir = not the final figure. Negating a noun uses bukan, not tidak."
+       },
+       "verdict": "wrong",
+       "error": "negation",
+       "note": {
+        "en": "To deny a noun, use bukan: \"Angka ini bukan angka akhir.\" Tidak goes with verbs and adjectives.",
+        "ja": "名詞を否定するときは bukan を使います：Angka ini bukan angka akhir。tidak は動詞と形容詞に使います。",
+        "ja_en": "When negating a noun use bukan: Angka ini bukan angka akhir. tidak is for verbs and adjectives."
+       },
+       "fix": "Angka ini bukan angka akhir."
+      },
+      {
+       "text": "Angka ini bukan angka akhir.",
+       "meaning": {
+        "en": "bukan = not, for a noun: this is not the final figure.",
+        "ja": "bukan＝（名詞を）〜ではない。これは最終の数字ではない。",
+        "ja_en": "bukan = is not (for nouns). This is not the final figure."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Angka ini masih belum muktamad.",
+       "meaning": {
+        "en": "belum muktamad = not final yet; formal, and it suggests the final version will come.",
+        "ja": "belum muktamad＝まだ確定していない。フォーマルで、確定版が後で出ることを示す。",
+        "ja_en": "belum muktamad = not yet finalised. Formal, and suggests a final version will come later."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "id": "mbn-l11",
+     "kind": "choice",
+     "band": 3,
+     "context": "Comparing two factories",
+     "prompt": "Perbandingan yang manakah betul?",
+     "options": [
+      {
+       "text": "Pulau Pinang buat lebih banyak unit daripada Johor.",
+       "meaning": {
+        "en": "buat = make; a plain everyday verb, fine in a spoken report.",
+        "ja": "buat＝作る。日常的な動詞で、口頭の報告なら問題ない。",
+        "ja_en": "buat = make. An everyday verb, fine in a spoken report."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Kilang Pulau Pinang mengeluarkan lebih banyak unit daripada kilang Johor.",
+       "meaning": {
+        "en": "lebih banyak unit = more units; banyak already shows 'many', so unit stays single.",
+        "ja": "lebih banyak unit＝より多くの個数。banyak が「多数」を示すので unit は重ねない。",
+        "ja_en": "lebih banyak unit = more units. banyak shows 'many', so unit isn't repeated."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Pengeluaran di Pulau Pinang dua kali ganda pengeluaran di Johor.",
+       "meaning": {
+        "en": "dua kali ganda = double, twice as much; a neat way to compare totals.",
+        "ja": "dua kali ganda＝2倍。合計を比べるすっきりした言い方。",
+        "ja_en": "dua kali ganda = double. A neat way to compare totals."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Kilang Pulau Pinang mengeluarkan lebih banyak unit-unit daripada kilang Johor.",
+       "meaning": {
+        "en": "unit-unit = doubled plural; after banyak, the noun is never doubled.",
+        "ja": "unit-unit＝重複による複数形。banyak のあとの名詞は重ねない。",
+        "ja_en": "unit-unit = plural by repetition. Noun after banyak isn't repeated."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "Banyak already means \"many\", so the noun stays single: \"lebih banyak unit\".",
+        "ja": "banyak がすでに「多い」を表すので、名詞は重ねません：lebih banyak unit。",
+        "ja_en": "banyak already means 'many', so the noun isn't repeated: lebih banyak unit."
+       },
+       "fix": "Kilang Pulau Pinang mengeluarkan lebih banyak unit daripada kilang Johor."
+      }
+     ]
+    },
+    {
+     "id": "mbn-l12",
+     "kind": "pair",
+     "band": 2,
+     "context": "Giving a forecast for next quarter",
+     "options": [
+      {
+       "text": "Pada suku seterusnya, jualan akan naik semula.",
+       "meaning": {
+        "en": "akan naik semula = will go up again; akan marks the forecast.",
+        "ja": "akan naik semula＝また上がる見込み。akan で予測を示す。",
+        "ja_en": "akan naik semula = expected to rise again. akan shows the forecast."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Pada suku seterusnya, jualan sudah naik semula.",
+       "meaning": {
+        "en": "sudah = already done; a quarter that has not started cannot be done.",
+        "ja": "sudah＝もう済んだ。まだ始まっていない四半期には使えない。",
+        "ja_en": "sudah = already done. Can't be used for a quarter that hasn't started."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "Suku seterusnya is still to come, so use akan (will), not sudah (already): \"jualan akan naik semula\".",
+        "ja": "suku seterusnya はこれからなので、sudah（もう）ではなく akan（これから）を使います：jualan akan naik semula。",
+        "ja_en": "suku seterusnya is in the future, so use akan (from now), not sudah (already): jualan akan naik semula."
+       },
+       "fix": "Pada suku seterusnya, jualan akan naik semula."
+      }
+     ]
+    },
+    {
+     "id": "mbn-l13",
+     "kind": "slip",
+     "band": 2,
+     "context": "Yuki presents staff numbers",
+     "options": [
+      {
+       "text": "Sekarang kami ada 240 orang kakitangan di Shah Alam.",
+       "meaning": {
+        "en": "240 orang kakitangan = 240 staff; orang is the counting word for people.",
+        "ja": "240 orang kakitangan＝職員240人。orang は人を数えることば。",
+        "ja_en": "240 orang kakitangan = 240 staff. orang is the counting word for people."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Ini bermakna 30 orang lebih ramai daripada tahun lepas.",
+       "meaning": {
+        "en": "lebih ramai = more (people); ramai is for people, banyak for things.",
+        "ja": "lebih ramai＝（人が）より多い。人には ramai、物には banyak。",
+        "ja_en": "lebih ramai = more (people). ramai for people, banyak for things."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Tahun hadapan kami akan mengambil dua ratus operator-operator baharu.",
+       "meaning": {
+        "en": "operator-operator = doubled plural; after dua ratus, the noun stays single.",
+        "ja": "operator-operator＝重複による複数形。dua ratus のあとの名詞は重ねない。",
+        "ja_en": "operator-operator = plural by repetition. The noun after dua ratus isn't repeated."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "A number already shows more than one: \"dua ratus operator baharu\", not \"operator-operator\".",
+        "ja": "数字がすでに複数を示しています：operator-operator ではなく dua ratus operator baharu。",
+        "ja_en": "The number already shows plural: not operator-operator but dua ratus operator baharu."
+       },
+       "fix": "Tahun hadapan kami akan mengambil dua ratus operator baharu."
+      },
+      {
+       "text": "Kebanyakan mereka akan bekerja di barisan pengeluaran baharu.",
+       "meaning": {
+        "en": "barisan pengeluaran = production line; kebanyakan mereka = most of them.",
+        "ja": "barisan pengeluaran＝生産ライン。kebanyakan mereka＝彼らの大部分。",
+        "ja_en": "barisan pengeluaran = production line. kebanyakan mereka = most of them."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese rarely marks plurals, so learners who meet doubling as 'the plural' add it to be safe. Malay marks plural once: a number, banyak or doubling.",
+      "ja": "日本語はあまり複数を表さないので、重複形を「複数形」と覚えた学習者は念のため付け足しがちです。マレー語では複数は1回だけ示します：数字、banyak、重複のどれか1つです。",
+      "ja_en": "Japanese doesn't often show plurals, so learners who learnt the repeated form as 'the plural' tend to add it just in case. In Malay plural is shown once only: number, banyak or repetition, just one."
+     }
+    },
+    {
+     "id": "mbn-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "A slide with a sharp fall in June",
+     "prompt": "Huraian yang manakah sesuai?",
+     "options": [
+      {
+       "text": "Jualan turun banyak pada bulan Jun.",
+       "meaning": {
+        "en": "turun banyak = went down a lot; plain and clear.",
+        "ja": "turun banyak＝大きく下がった。シンプルで分かりやすい。",
+        "ja_en": "turun banyak = went down a lot. Simple and clear."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Jualan menurun dengan mendadak pada bulan Jun.",
+       "meaning": {
+        "en": "dengan mendadak = sharply, suddenly; a big, fast change.",
+        "ja": "dengan mendadak＝急に、急激に。大きく速い変化。",
+        "ja_en": "dengan mendadak = suddenly, sharply. Big and fast change."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Jualan jatuh mendadak pada bulan Jun sebelum pulih pada bulan Julai.",
+       "meaning": {
+        "en": "jatuh mendadak = dropped sharply; sebelum pulih adds the recovery.",
+        "ja": "jatuh mendadak＝急落した。sebelum pulih で回復も付け加える。",
+        "ja_en": "jatuh mendadak = fell sharply. sebelum pulih adds the recovery too."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Terdapat penurunan yang mendadak di bulan Jun.",
+       "meaning": {
+        "en": "pada bulan Jun = in June; times take pada, places take di.",
+        "ja": "pada bulan Jun＝6月に。時には pada、場所には di。",
+        "ja_en": "pada bulan Jun = in June. Time takes pada, place takes di."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "For a time, standard Malay uses pada, not di: \"pada bulan Jun\". Di is for places.",
+        "ja": "時には標準マレー語で di ではなく pada を使います：pada bulan Jun。di は場所に使います。",
+        "ja_en": "For time, standard Malay uses pada, not di: pada bulan Jun. di is for places."
+       },
+       "fix": "Terdapat penurunan yang mendadak pada bulan Jun.",
+       "review": "Di for a time (di bulan Jun) is very common in Malaysian speech and media; standard (DBP) Malay uses pada for times and keeps di for places."
+      }
+     ]
+    },
+    {
+     "id": "mbn-l15",
+     "kind": "pair",
+     "band": 3,
+     "context": "A flat line on the chart",
+     "options": [
+      {
+       "text": "Harga kekal stabil sepanjang suku ketiga.",
+       "meaning": {
+        "en": "suku ketiga = the third quarter; the ordinal ketiga follows the noun.",
+        "ja": "suku ketiga＝第3四半期。序数 ketiga は名詞のあと。",
+        "ja_en": "suku ketiga = third quarter. Ordinal ketiga after the noun."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Harga kekal stabil sepanjang ketiga suku.",
+       "meaning": {
+        "en": "ketiga suku = wrong order; Malay puts the noun first: suku ketiga.",
+        "ja": "ketiga suku＝語順の誤り。マレー語は名詞が先：suku ketiga。",
+        "ja_en": "ketiga suku = word order error. Malay puts the noun first: suku ketiga."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "Japanese puts 第3 first; Malay puts the noun first and the ordinal after it: \"suku ketiga\".",
+        "ja": "日本語は「第3」が先ですが、マレー語は名詞が先で序数があとです：suku ketiga。",
+        "ja_en": "Japanese puts 'dai-3' first, but in Malay the noun comes first and the ordinal after: suku ketiga."
+       },
+       "fix": "Harga kekal stabil sepanjang suku ketiga."
+      }
+     ]
+    },
+    {
+     "id": "mbn-l16",
+     "kind": "spot",
+     "band": 2,
+     "context": "An HR briefing on pay",
+     "options": [
+      {
+       "text": "Base up tahun ini ialah 3%.",
+       "meaning": {
+        "en": "base up = Japanese-made English; Malaysians say kenaikan gaji.",
+        "ja": "base up＝和製英語。マレーシアでは kenaikan gaji と言う。",
+        "ja_en": "base up = Japanese-made English. In Malaysia, they say kenaikan gaji."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "\"Base up\" (ベースアップ) is Japanese-made English and means nothing to Malaysians. Say kenaikan gaji.",
+        "ja": "ベースアップは和製英語で、マレーシアの人には通じません。kenaikan gaji と言います。",
+        "ja_en": "'Base up' is Japanese-made English and doesn't get across to Malaysians. Say kenaikan gaji."
+       },
+       "fix": "Kenaikan gaji tahun ini ialah 3%."
+      },
+      {
+       "text": "Kenaikan gaji tahun ini ialah 3%.",
+       "meaning": {
+        "en": "kenaikan gaji = pay rise; the noun kenaikan plus gaji (salary).",
+        "ja": "kenaikan gaji＝昇給。名詞 kenaikan＋gaji（給与）。",
+        "ja_en": "kenaikan gaji = pay raise. Noun kenaikan + gaji (salary)."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Gaji pokok akan dinaikkan sebanyak 3% tahun ini.",
+       "meaning": {
+        "en": "dinaikkan = will be raised; gaji pokok = basic salary.",
+        "ja": "dinaikkan＝引き上げられる。gaji pokok＝基本給。",
+        "ja_en": "dinaikkan = will be raised. gaji pokok = base salary."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mbn-l17",
+     "kind": "choice",
+     "band": 3,
+     "context": "Your manager, Puan Rohani, questions a number",
+     "prompt": "Jawapan yang manakah sesuai?",
+     "options": [
+      {
+       "text": "Soalan yang baik, Puan. Saya akan semak dan maklumkan semula.",
+       "meaning": {
+        "en": "maklumkan semula = get back to you; calm and polite.",
+        "ja": "maklumkan semula＝改めてお知らせする。落ち着いて丁寧。",
+        "ja_en": "maklumkan semula = inform again later. Calm and polite."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Betul, Puan. Angka itu termasuk pesanan dari Johor.",
+       "meaning": {
+        "en": "termasuk = includes; explains the number without arguing.",
+        "ja": "termasuk＝〜を含む。反論せずに数字を説明する。",
+        "ja_en": "termasuk = includes ~. Explains the number without arguing back."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Terima kasih kerana bertanya, Puan. Angka ini merangkumi pesanan dari Johor, sebab itu ia agak tinggi.",
+       "meaning": {
+        "en": "merangkumi = covers, includes; formal, and it answers the doubt directly.",
+        "ja": "merangkumi＝〜を含む、カバーする。フォーマルで、疑問に直接答える。",
+        "ja_en": "merangkumi = includes, covers. Formal, and answers the doubt directly."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Itu sudah jelas. Tengok slaid.",
+       "meaning": {
+        "en": "Itu sudah jelas = that's obvious; correct Malay, but rude to your manager.",
+        "ja": "Itu sudah jelas＝見れば分かる。正しいマレー語だが上司に失礼。",
+        "ja_en": "Itu sudah jelas = it's obvious. Correct Malay but rude to your boss."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Malay, but it tells your manager the question was silly. Thank them first, then explain.",
+        "ja": "マレー語としては正しいですが、上司の質問をばかにしているように聞こえます。お礼を言ってから説明しましょう。",
+        "ja_en": "Correct as Malay, but sounds like mocking the boss's question. Thank them, then explain."
+       },
+       "fix": "Soalan yang baik, Puan. Mari kita lihat slaid ini bersama-sama."
+      }
+     ]
+    },
+    {
+     "id": "mbn-l18",
+     "kind": "slip",
+     "band": 3,
+     "context": "Tanaka sums up a busy year",
+     "options": [
+      {
+       "text": "Tahun ini tahun yang sangat sibuk bagi kilang kita.",
+       "meaning": {
+        "en": "tahun yang sangat sibuk = a very busy year; yang links the description.",
+        "ja": "tahun yang sangat sibuk＝とても忙しい一年。yang で説明をつなぐ。",
+        "ja_en": "tahun yang sangat sibuk = a very busy year. yang connects the description."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Pesanan naik pada separuh pertama tahun ini.",
+       "meaning": {
+        "en": "separuh pertama = the first half; pertama follows the noun.",
+        "ja": "separuh pertama＝前半。pertama は名詞のあと。",
+        "ja_en": "separuh pertama = first half. pertama after the noun."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Pada separuh kedua, jualan banyak up-down.",
+       "meaning": {
+        "en": "up-down = Japanese-made English; Malay says turun naik for ups and downs.",
+        "ja": "up-down＝和製英語（アップダウン）。マレー語では turun naik。",
+        "ja_en": "up-down = Japanese-made English (appudaun). In Malay, turun naik."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "\"Up-down\" is Japanese-made English. Malay says turun naik, with down first: \"jualan turun naik\".",
+        "ja": "アップダウンは和製英語です。マレー語では turun naik（「下」が先）と言います：jualan turun naik。",
+        "ja_en": "'Up-down' is Japanese-made English. In Malay, turun naik ('down' first): jualan turun naik."
+       },
+       "fix": "Pada separuh kedua, jualan turun naik."
+      },
+      {
+       "text": "Secara keseluruhan, kita melepasi sasaran sebanyak 6%.",
+       "meaning": {
+        "en": "melepasi sasaran = beat the target; sebanyak 6% gives by how much.",
+        "ja": "melepasi sasaran＝目標を上回った。sebanyak 6% でどれだけかを示す。",
+        "ja_en": "melepasi sasaran = exceeded the target. sebanyak 6% shows by how much."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "アップダウン is Japanese-made English, so it feels like an international word. Malay has its own pair, turun naik, with 'down' first.",
+      "ja": "アップダウンは和製英語なので、国際的な言葉のように感じます。マレー語には独自の言い方 turun naik があり、「下」が先に来ます。",
+      "ja_en": "Appudaun is Japanese-made English, so it feels like an international word. Malay has its own expression turun naik, with 'down' coming first."
+     }
+    },
+    {
+     "id": "mbn-l19",
+     "kind": "pair",
+     "band": 2,
+     "context": "Saying one hundred",
+     "options": [
+      {
+       "text": "Bulan ini kami ada seratus pelanggan baharu.",
+       "meaning": {
+        "en": "seratus = one hundred; se- means 'one' in seratus, seribu and sejuta.",
+        "ja": "seratus＝100。seratus・seribu・sejuta の se- は「1」。",
+        "ja_en": "seratus = 100. se- in seratus, seribu, sejuta means 'one'."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Bulan ini kami ada satu ratus pelanggan baharu.",
+       "meaning": {
+        "en": "satu ratus = non-standard; 'one hundred' joins se- to ratus: seratus.",
+        "ja": "satu ratus＝非標準。「100」は se- と ratus をつなげて seratus。",
+        "ja_en": "satu ratus = non-standard. '100' joins se- with ratus: seratus."
+       },
+       "verdict": "wrong",
+       "error": "affix",
+       "note": {
+        "en": "For one hundred and one thousand, Malay uses the prefix se-: \"seratus\", \"seribu\". Satu ratus is non-standard.",
+        "ja": "100と1000には接頭辞 se- を使います：seratus、seribu。satu ratus は標準的ではありません。",
+        "ja_en": "For 100 and 1000 use the prefix se-: seratus, seribu. satu ratus isn't standard."
+       },
+       "fix": "Bulan ini kami ada seratus pelanggan baharu.",
+       "review": "Satu ratus and satu ribu are heard in casual speech (and satu juta is fine beside sejuta); standard Malay writes seratus and seribu."
+      }
+     ]
+    },
+    {
+     "id": "mbn-l20",
+     "kind": "choice",
+     "band": 4,
+     "context": "Explaining a rise in costs",
+     "prompt": "Penjelasan yang manakah sesuai?",
+     "options": [
+      {
+       "text": "Kos naik kerana harga penghantaran naik.",
+       "meaning": {
+        "en": "kerana = because; simple cause and effect.",
+        "ja": "kerana＝〜なので。シンプルな因果関係。",
+        "ja_en": "kerana = because. Simple cause and effect."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Kos meningkat, terutamanya disebabkan oleh kadar penghantaran yang lebih tinggi.",
+       "meaning": {
+        "en": "terutamanya disebabkan oleh = mainly caused by; names the main reason.",
+        "ja": "terutamanya disebabkan oleh＝主に〜が原因で。おもな理由を挙げる。",
+        "ja_en": "terutamanya disebabkan oleh = mainly caused by ~. Names the main reason."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Kenaikan kos ini didorong terutamanya oleh kadar penghantaran yang lebih tinggi.",
+       "meaning": {
+        "en": "didorong oleh = driven by; a formal passive, common in reports.",
+        "ja": "didorong oleh＝〜に押し上げられた。報告書でよく使うフォーマルな受け身。",
+        "ja_en": "didorong oleh = pushed up by ~. Formal passive often used in reports."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Kenaikan kos ini mendorong terutamanya oleh kadar penghantaran yang lebih tinggi.",
+       "meaning": {
+        "en": "didorong oleh = driven by; with oleh the verb must be passive di-, not meN-.",
+        "ja": "didorong oleh＝〜に押し上げられた。oleh があるので動詞は meN- ではなく受け身の di-。",
+        "ja_en": "didorong oleh = pushed up by ~. With oleh, the verb is passive di-, not meN-."
+       },
+       "verdict": "wrong",
+       "error": "passive",
+       "note": {
+        "en": "The rise is driven by the rates, so the verb is passive: \"didorong oleh\", not \"mendorong oleh\".",
+        "ja": "増加は運賃に押し上げられたので、動詞は受け身です：mendorong oleh ではなく didorong oleh。",
+        "ja_en": "The increase was pushed up by freight rates, so the verb is passive: not mendorong oleh but didorong oleh."
+       },
+       "fix": "Kenaikan kos ini didorong terutamanya oleh kadar penghantaran yang lebih tinggi."
+      }
+     ]
+    },
+    {
+     "id": "mbn-l21",
+     "kind": "spot",
+     "band": 3,
+     "context": "Giving your market share",
+     "options": [
+      {
+       "text": "Syer kami dalam Malaysia pasaran ialah kira-kira 12%.",
+       "meaning": {
+        "en": "pasaran Malaysia = the Malaysian market; the noun comes first, Malaysia describes it.",
+        "ja": "pasaran Malaysia＝マレーシア市場。名詞が先で、Malaysia が説明する。",
+        "ja_en": "pasaran Malaysia = Malaysian market. Noun first, Malaysia describes it."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "Malay reverses マレーシア市場: the noun comes first, \"pasaran Malaysia\".",
+        "ja": "「マレーシア市場」とは逆に、マレー語では名詞が先です：pasaran Malaysia。",
+        "ja_en": "Opposite to 'Malaysia shijou', in Malay the noun comes first: pasaran Malaysia."
+       },
+       "fix": "Syer kami dalam pasaran Malaysia ialah kira-kira 12%."
+      },
+      {
+       "text": "Syer kami dalam pasaran Malaysia ialah kira-kira 12%.",
+       "meaning": {
+        "en": "syer = share; syer pasaran is the word Malaysian business news uses.",
+        "ja": "syer＝シェア。syer pasaran（市場シェア）はマレーシアの経済ニュースで使う語。",
+        "ja_en": "syer = share. syer pasaran (market share) is the word used in Malaysian business news."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Kami menguasai lebih kurang 12% pasaran Malaysia.",
+       "meaning": {
+        "en": "menguasai = hold, command; a confident way to state market share.",
+        "ja": "menguasai＝（市場を）占める。市場シェアを自信をもって言う表現。",
+        "ja_en": "menguasai = occupy (the market). Expression stating market share confidently."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "id": "mbn-l22",
+     "kind": "pair",
+     "band": 3,
+     "context": "Writing the annual quality report",
+     "options": [
+      {
+       "text": "Semua angka dalam laporan ini telah kami semak.",
+       "meaning": {
+        "en": "telah kami semak = we have checked; kami + root verb is the polite passive.",
+        "ja": "telah kami semak＝私たちが確認済み。kami＋語根は丁寧な受け身。",
+        "ja_en": "telah kami semak = checked by us already. kami + root is the polite passive."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Semua angka dalam laporan ini telah kami menyemak.",
+       "meaning": {
+        "en": "kami menyemak = active form; in this passive, the verb after kami drops meN-.",
+        "ja": "kami menyemak＝能動形。この受け身では kami のあとの動詞に meN- は付けない。",
+        "ja_en": "kami menyemak = active form. In this passive, the verb after kami doesn't take meN-."
+       },
+       "verdict": "wrong",
+       "error": "passive",
+       "note": {
+        "en": "With the object first, the verb after kami takes the root form: \"telah kami semak\", not \"menyemak\".",
+        "ja": "目的語が先に来る受け身では、kami のあとの動詞は語根です：menyemak ではなく telah kami semak。",
+        "ja_en": "In the passive where the object comes first, the verb after kami is the root: not menyemak but telah kami semak."
+       },
+       "fix": "Semua angka dalam laporan ini telah kami semak."
+      }
+     ]
+    },
+    {
+     "id": "mbn-l23",
+     "kind": "slip",
+     "band": 3,
+     "context": "Mori presents next year's target",
+     "options": [
+      {
+       "text": "Sasaran kami untuk tahun hadapan ialah 50,000 unit.",
+       "meaning": {
+        "en": "sasaran = target; ialah links it to the number in formal speech.",
+        "ja": "sasaran＝目標。ialah でフォーマルに数字とつなぐ。",
+        "ja_en": "sasaran = target. ialah connects it to the number formally."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Ini bermakna kenaikan kira-kira 15%.",
+       "meaning": {
+        "en": "kenaikan = an increase; the noun form for stating the size of a rise.",
+        "ja": "kenaikan＝増加。上昇の大きさを言うときの名詞形。",
+        "ja_en": "kenaikan = increase. Noun form used to state the size of a rise."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Saya akan hantar pelan terperinci ke Encik Hafiz minggu ini.",
+       "meaning": {
+        "en": "kepada Encik Hafiz = to Mr Hafiz; a person takes kepada, a place takes ke.",
+        "ja": "kepada Encik Hafiz＝ハフィズさんに。人には kepada、場所には ke。",
+        "ja_en": "kepada Encik Hafiz = to Mr Hafiz. kepada for people, ke for places."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Sending something to a person takes kepada: \"hantar pelan kepada Encik Hafiz\". Ke is for places.",
+        "ja": "人に何かを送るときは kepada を使います：hantar pelan kepada Encik Hafiz。ke は場所に使います。",
+        "ja_en": "When sending something to a person use kepada: hantar pelan kepada Encik Hafiz. ke is for places."
+       },
+       "fix": "Saya akan hantar pelan terperinci kepada Encik Hafiz minggu ini."
+      },
+      {
+       "text": "Kita akan semak kemajuan pada akhir setiap suku tahun.",
+       "meaning": {
+        "en": "pada akhir setiap suku tahun = at the end of each quarter; pada for time.",
+        "ja": "pada akhir setiap suku tahun＝各四半期の終わりに。時には pada。",
+        "ja_en": "pada akhir setiap suku tahun = at the end of each quarter. Time takes pada."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Japanese に marks both 工場に行く and 部長に送る, so ke slips in for people. Malay uses ke for places and kepada for people.",
+      "ja": "日本語の「に」は「工場に行く」にも「部長に送る」にも使うので、人にも ke を使いがちです。マレー語では場所に ke、人に kepada です。",
+      "ja_en": "Japanese 'ni' is used for both 'go to the factory' and 'send to the manager', so ke tends to be used for people too. Malay: ke for places, kepada for people."
+     }
+    },
+    {
+     "id": "mbn-l24",
+     "kind": "choice",
+     "band": 2,
+     "context": "49% of customers are in Selangor",
+     "prompt": "Cara yang manakah sesuai?",
+     "options": [
+      {
+       "text": "Hampir separuh pelanggan kami berada di Selangor.",
+       "meaning": {
+        "en": "hampir separuh = almost half; hampir goes before separuh.",
+        "ja": "hampir separuh＝ほぼ半分。hampir は separuh の前。",
+        "ja_en": "hampir separuh = almost half. hampir goes before separuh."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Kurang sedikit daripada separuh pelanggan kami berada di Selangor.",
+       "meaning": {
+        "en": "kurang sedikit daripada = just under; precise and still easy to follow.",
+        "ja": "kurang sedikit daripada＝〜をわずかに下回る。正確で分かりやすい。",
+        "ja_en": "kurang sedikit daripada = slightly below ~. Accurate and easy to understand."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Hampir separuh pangkalan pelanggan kami tertumpu di Selangor.",
+       "meaning": {
+        "en": "tertumpu di = concentrated in; pangkalan pelanggan = customer base.",
+        "ja": "tertumpu di＝〜に集中している。pangkalan pelanggan＝顧客基盤。",
+        "ja_en": "tertumpu di = concentrated in ~. pangkalan pelanggan = customer base."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Separuh hampir pelanggan kami berada di Selangor.",
+       "meaning": {
+        "en": "hampir separuh = hampir comes before the amount it rounds, not after.",
+        "ja": "hampir separuh＝hampir は丸める数量の前に置き、後には置かない。",
+        "ja_en": "hampir separuh = hampir goes before the quantity it rounds, not after."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "Rounding words go before the amount: \"hampir separuh\", like \"kira-kira 10,000\".",
+        "ja": "丸めることばは数量の前に置きます：kira-kira 10,000 と同じく hampir separuh。",
+        "ja_en": "Rounding words go before the quantity: like kira-kira 10,000, hampir separuh."
+       },
+       "fix": "Hampir separuh pelanggan kami berada di Selangor."
+      }
+     ]
+    },
+    {
+     "id": "mbn-l25",
+     "kind": "pair",
+     "band": 4,
+     "context": "Exports compared with last year",
+     "options": [
+      {
+       "text": "Eksport ke Jepun naik 7% berbanding tempoh yang sama tahun lepas.",
+       "meaning": {
+        "en": "berbanding = compared with; tempoh yang sama tahun lepas = year on year.",
+        "ja": "berbanding＝〜と比べて。tempoh yang sama tahun lepas＝前年同期。",
+        "ja_en": "berbanding = compared with ~. tempoh yang sama tahun lepas = same period last year."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Eksport ke Jepun naik 7% membandingkan tempoh yang sama tahun lepas.",
+       "meaning": {
+        "en": "membandingkan = to compare (an action); 'compared with' is berbanding, with ber-.",
+        "ja": "membandingkan＝比較する（動作）。「〜と比べて」は ber- の berbanding。",
+        "ja_en": "membandingkan = to compare (action). 'compared with ~' is berbanding with ber-."
+       },
+       "verdict": "wrong",
+       "error": "affix",
+       "note": {
+        "en": "Membandingkan is someone comparing. For \"compared with\", use berbanding: \"naik 7% berbanding tahun lepas\".",
+        "ja": "membandingkan は「誰かが比べる」動作です。「〜と比べて」は berbanding を使います：naik 7% berbanding tahun lepas。",
+        "ja_en": "membandingkan is the action of someone comparing. For 'compared with ~', use berbanding: naik 7% berbanding tahun lepas."
+       },
+       "fix": "Eksport ke Jepun naik 7% berbanding tempoh yang sama tahun lepas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now speak for longer: present a chart, then explain a problem number to your finance director. Use the questions as a guide.",
+    "ja": "もっと長く話しましょう。グラフを発表し、そのあと財務部長に問題のある数字を説明します。質問を手がかりにしましょう。",
+    "ja_en": "Now let's speak longer. Present a graph, then explain a problematic number to the finance director. Use the questions as clues."
+   },
+   "teacher": {
+    "en": "Pairs: one presents, one plays the director and asks one hard question in Malay. Swap for the second task.",
+    "ja": "ペアで、1人が発表し、1人が部長役になってマレー語で難しい質問を1つします。2つ目の課題では交代します。",
+    "ja_en": "In pairs, one presents, and one plays the director and asks one difficult question in Malay. Switch for the second task."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "mbn-f1",
+     "band": 3,
+     "task": {
+      "en": "Present this chart. Monthly sales (RM, thousands): Jan 420, Feb 430, Mar 510, Apr 505, May 500, Jun 460. Describe the trend, give one comparison and round one number.",
+      "ja": "このグラフを発表しましょう。月別売上（千リンギット）：1月420、2月430、3月510、4月505、5月500、6月460。傾向を説明し、比較を1つ、丸めた数字を1つ使いましょう。",
+      "ja_en": "Present this graph. Monthly sales (thousand ringgit): January 420, February 430, March 510, April 505, May 500, June 460. Explain the trend, use one comparison and one rounded number."
+     },
+     "questions": [
+      "Apakah yang berlaku antara bulan Februari dengan bulan Mac?",
+      "Apakah yang berlaku dari bulan Mac hingga Mei, dan kemudian pada bulan Jun?",
+      "Bagaimanakah jualan bulan Jun jika dibandingkan dengan bulan Januari?"
+     ],
+     "phrases": [
+      "naik dengan mendadak / turun sedikit",
+      "kekal stabil",
+      "berbanding dengan...",
+      "kira-kira / hampir / sedikit di bawah",
+      "Secara keseluruhan,..."
+     ],
+     "models": {
+      "2": "Jualan naik banyak pada bulan Mac. Kemudian jualan tidak banyak berubah sehingga bulan Mei. Pada bulan Jun, jualan turun. Jualan bulan Jun lebih tinggi daripada bulan Januari, kira-kira RM40,000 lagi.",
+      "3": "Jualan naik sedikit pada bulan Februari, kemudian meningkat dengan mendadak pada bulan Mac kepada RM510,000. Pada bulan April dan Mei, jualan kekal stabil pada kira-kira RM500,000, dan turun kepada RM460,000 pada bulan Jun. Berbanding dengan bulan Januari, jualan bulan Jun naik lebih kurang 10%.",
+      "4": "Selepas permulaan yang perlahan, jualan melonjak pada bulan Mac, hampir satu perlima, kepada RM510,000. Jualan kemudian kekal stabil pada kira-kira setengah juta ringgit pada bulan April dan Mei, sebelum menurun semula kepada RM460,000 pada bulan Jun, terutamanya disebabkan oleh cuti panjang. Namun begitu, secara keseluruhan, jualan bulan Jun masih kira-kira 10% lebih tinggi berbanding bulan Januari."
+     }
+    },
+    {
+     "id": "mbn-f2",
+     "kind": "spot",
+     "band": 3,
+     "context": "Describing group sales in ringgit",
+     "options": [
+      {
+       "text": "Jualan kumpulan meningkat daripada RM2 miliar kepada RM2.5 miliar.",
+       "meaning": {
+        "en": "miliar = Indonesian for billion; Malaysia uses bilion.",
+        "ja": "miliar＝インドネシア語の「10億」。マレーシアでは bilion。",
+        "ja_en": "miliar = Indonesian for 'billion'. Malaysia uses bilion."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "Miliar is Indonesian. In Malaysia, a billion is bilion: \"daripada RM2 bilion kepada RM2.5 bilion\".",
+        "ja": "miliar はインドネシア語です。マレーシアでは10億を bilion と言います：daripada RM2 bilion kepada RM2.5 bilion。",
+        "ja_en": "miliar is Indonesian. In Malaysia, a billion is bilion: daripada RM2 bilion kepada RM2.5 bilion."
+       },
+       "fix": "Jualan kumpulan meningkat daripada RM2 bilion kepada RM2.5 bilion."
+      },
+      {
+       "text": "Jualan kumpulan meningkat daripada RM2 bilion kepada RM2.5 bilion.",
+       "meaning": {
+        "en": "daripada ... kepada = from ... to; marks the old and new amounts.",
+        "ja": "daripada ... kepada＝〜から〜へ。前と後の金額を示す。",
+        "ja_en": "daripada ... kepada = from ~ to ~. Shows the old and new amounts."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Jualan kumpulan meningkat daripada RM2 bilion kepada RM2.5 bilion, iaitu kenaikan sebanyak 25%.",
+       "meaning": {
+        "en": "iaitu = that is; adds the size of the rise after the figures.",
+        "ja": "iaitu＝すなわち。数字のあとに上昇の大きさを加える。",
+        "ja_en": "iaitu = namely. Adds the size of the increase after the figures."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "mbn-f3",
+     "band": 4,
+     "task": {
+      "en": "Your finance director, Puan Rohani, asks why costs are 10% over budget. Explain the trend, compare with last year, and give a rough estimate for next quarter.",
+      "ja": "財務部長のロハニさんが、なぜコストが予算を10%超えているのか尋ねています。傾向を説明し、前年と比べ、次の四半期のおおよその見通しを伝えましょう。",
+      "ja_en": "Finance director Ms Rohani is asking why costs are 10% over budget. Explain the trend, compare with the previous year, and give a rough outlook for the next quarter."
+     },
+     "questions": [
+      "Bilakah kos mula naik, dan mengapa?",
+      "Bagaimanakah kos ini jika dibandingkan dengan tahun lepas?",
+      "Apakah jangkaan anda untuk suku seterusnya?"
+     ],
+     "phrases": [
+      "Kos mula meningkat pada...",
+      "terutamanya disebabkan oleh...",
+      "berbanding tempoh yang sama tahun lepas",
+      "Kami menjangkakan...",
+      "dalam lingkungan..."
+     ],
+     "models": {
+      "2": "Kos mula naik pada bulan Mei, Puan. Harga bahan mentah naik, dan kos penghantaran juga naik. Kos tahun ini lebih tinggi daripada tahun lepas. Pada suku seterusnya, kos akan turun sedikit.",
+      "3": "Kos mula meningkat pada bulan Mei, terutamanya disebabkan oleh harga bahan mentah dan kadar penghantaran yang lebih tinggi. Berbanding dengan tahun lepas, kos naik kira-kira 12%. Kami menjangkakan kos akan turun sedikit pada suku seterusnya kerana kontrak baharu dengan pembekal.",
+      "4": "Kos mula meningkat sejak bulan Mei, didorong terutamanya oleh kenaikan harga resin dan kadar penghantaran yang lebih tinggi. Berbanding tempoh yang sama tahun lepas, kos kami naik dalam lingkungan 12%, iaitu kira-kira RM1.2 juta. Dengan kontrak baharu yang telah kami tandatangani bersama pembekal, kami menjangkakan kos akan kembali hampir mengikut bajet menjelang akhir suku seterusnya."
+     }
+    },
+    {
+     "id": "mbn-f4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Answering a question after your talk",
+     "options": [
+      {
+       "text": "Maaf, saya bukan tahu angka tepatnya, tetapi kira-kira 300.",
+       "meaning": {
+        "en": "tidak tahu = don't know; a verb takes tidak, not bukan.",
+        "ja": "tidak tahu＝知らない。動詞の否定は bukan ではなく tidak。",
+        "ja_en": "tidak tahu = don't know. Negating a verb uses tidak, not bukan."
+       },
+       "verdict": "wrong",
+       "error": "negation",
+       "note": {
+        "en": "Tahu is a verb, so it takes tidak: \"saya tidak tahu\". Bukan goes with nouns.",
+        "ja": "tahu は動詞なので tidak を使います：saya tidak tahu。bukan は名詞に使います。",
+        "ja_en": "tahu is a verb, so use tidak: saya tidak tahu. bukan is for nouns."
+       },
+       "fix": "Maaf, saya tidak tahu angka tepatnya, tetapi kira-kira 300."
+      },
+      {
+       "text": "Maaf, saya tidak tahu angka tepatnya, tetapi kira-kira 300.",
+       "meaning": {
+        "en": "angka tepatnya = the exact figure; kira-kira 300 gives a safe estimate.",
+        "ja": "angka tepatnya＝正確な数字。kira-kira 300 で無難な目安を示す。",
+        "ja_en": "angka tepatnya = the exact number. kira-kira 300 gives a safe estimate."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Maaf, angka tepatnya tiada pada saya sekarang, tetapi lebih kurang 300.",
+       "meaning": {
+        "en": "tiada pada saya = I don't have it with me; a polite way to admit it.",
+        "ja": "tiada pada saya＝手元にない。丁寧に認める言い方。",
+        "ja_en": "tiada pada saya = not at hand. A polite way to admit it."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "Look back at today's rules, then do the five-item exit check.",
+    "ja": "今日のルールをふり返ってから、5問の確認テストをしましょう。",
+    "ja_en": "Look back at today's rules, then do the five-question check test."
+   },
+   "teacher": {
+    "en": "Go back to the two numbers from the warm-up. Ask the room to describe them in Malay with kira-kira and berbanding dengan.",
+    "ja": "ウォームアップの2つの数字に戻り、kira-kira と berbanding dengan を使ってマレー語で説明してもらいましょう。",
+    "ja_en": "Go back to the two numbers from the warm-up and have the class explain them in Malay with kira-kira and berbanding dengan."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "mbn-m2",
+     "title": {
+      "en": "Today's five rules",
+      "ja": "今日の5つのルール",
+      "ja_en": "Today's five rules",
+      "ms": "Lima peraturan hari ini"
+     },
+     "points": [
+      {
+       "en": "Sebanyak gives the size of a change; the nouns take an affix: kenaikan, penurunan.",
+       "ja": "sebanyak で変化の大きさを示す。名詞には接辞が付く：kenaikan、penurunan。",
+       "ja_en": "sebanyak shows the size of the change. Nouns take affixes: kenaikan, penurunan."
+      },
+      {
+       "en": "Never double after a number, setiap or banyak: \"lima juta unit\", \"setiap bulan\". Say seratus and seribu.",
+       "ja": "数字・setiap・banyak のあとは重ねない：lima juta unit、setiap bulan。100と1000は seratus、seribu。",
+       "ja_en": "Don't repeat after a number, setiap, banyak: lima juta unit, setiap bulan. 100 and 1000 are seratus, seribu."
+      },
+      {
+       "en": "Pada for times (\"pada bulan Mac\"), daripada for comparisons (\"lebih tinggi daripada\"), kepada for people.",
+       "ja": "時には pada（pada bulan Mac）、比較には daripada（lebih tinggi daripada）、人には kepada。",
+       "ja_en": "pada for time (pada bulan Mac), daripada for comparison (lebih tinggi daripada), kepada for people."
+      },
+      {
+       "en": "The noun comes first (\"suku ketiga\", \"pasaran Malaysia\"); rounding words come before the number (\"kira-kira 10,000\").",
+       "ja": "名詞が先（suku ketiga、pasaran Malaysia）。丸めることばは数字の前（kira-kira 10,000）。",
+       "ja_en": "Noun first (suku ketiga, pasaran Malaysia). Rounding words before the number (kira-kira 10,000)."
+      },
+      {
+       "en": "Malaysian words: peratus, bilion, kenaikan gaji, turun naik; not persen, miliar, base up or up-down.",
+       "ja": "マレーシアの言葉：peratus、bilion、kenaikan gaji、turun naik。persen・miliar・base up・up-down は使わない。",
+       "ja_en": "Malaysian words: peratus, bilion, kenaikan gaji, turun naik. Don't use persen, miliar, base up, up-down."
+      }
+     ]
+    },
+    {
+     "id": "mbn-e1",
+     "kind": "pair",
+     "band": 2,
+     "context": "A rise in orders",
+     "options": [
+      {
+       "text": "Pesanan naik sebanyak 6% pada bulan Mei.",
+       "meaning": {
+        "en": "pada bulan Mei = in May; a time takes pada.",
+        "ja": "pada bulan Mei＝5月に。時には pada。",
+        "ja_en": "pada bulan Mei = in May. Time takes pada."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Pesanan naik sebanyak 6% di bulan Mei.",
+       "meaning": {
+        "en": "di bulan Mei = di is for places; a month takes pada.",
+        "ja": "di bulan Mei＝di は場所用。月には pada。",
+        "ja_en": "di bulan Mei = di is for places. Months take pada."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Times take pada in standard Malay: \"pada bulan Mei\". Keep di for places.",
+        "ja": "標準マレー語では時に pada を使います：pada bulan Mei。di は場所に使います。",
+        "ja_en": "In standard Malay time takes pada: pada bulan Mei. di is for places."
+       },
+       "fix": "Pesanan naik sebanyak 6% pada bulan Mei.",
+       "review": "Di for a time (di bulan Jun) is very common in Malaysian speech and media; standard (DBP) Malay uses pada for times and keeps di for places."
+      }
+     ]
+    },
+    {
+     "id": "mbn-e2",
+     "kind": "pair",
+     "band": 2,
+     "context": "The cost of a new line",
+     "options": [
+      {
+       "text": "Kos barisan pengeluaran baharu itu tiga juta ringgit.",
+       "meaning": {
+        "en": "tiga juta ringgit = three million ringgit; nothing is doubled after a number.",
+        "ja": "tiga juta ringgit＝300万リンギット。数字のあとは何も重ねない。",
+        "ja_en": "tiga juta ringgit = 3 million ringgit. Nothing is repeated after a number."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Kos barisan pengeluaran baharu itu tiga juta-juta ringgit.",
+       "meaning": {
+        "en": "juta-juta = doubled; after tiga, juta stays single.",
+        "ja": "juta-juta＝重複形。tiga のあとの juta は重ねない。",
+        "ja_en": "juta-juta = repeated form. juta after tiga isn't repeated."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "After a number, nothing is doubled: \"tiga juta ringgit\".",
+        "ja": "数字のあとは何も重ねません：tiga juta ringgit。",
+        "ja_en": "Nothing is repeated after a number: tiga juta ringgit."
+       },
+       "fix": "Kos barisan pengeluaran baharu itu tiga juta ringgit."
+      }
+     ]
+    },
+    {
+     "id": "mbn-e3",
+     "kind": "choice",
+     "band": 3,
+     "context": "Sales since January",
+     "prompt": "Ayat yang manakah betul?",
+     "options": [
+      {
+       "text": "Jualan sudah naik sejak bulan Januari.",
+       "meaning": {
+        "en": "sudah naik sejak = has gone up since; from January up to now.",
+        "ja": "sudah naik sejak＝〜以来上がっている。1月から今まで。",
+        "ja_en": "sudah naik sejak = has risen since ~. From January until now."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Jualan telah meningkat secara berterusan sejak bulan Januari.",
+       "meaning": {
+        "en": "telah meningkat secara berterusan = has risen steadily; formal telah suits a report.",
+        "ja": "telah meningkat secara berterusan＝継続的に上昇してきた。フォーマルな telah は報告向き。",
+        "ja_en": "telah meningkat secara berterusan = has been rising continuously. Formal telah suits reports."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Jualan akan naik sejak bulan Januari.",
+       "meaning": {
+        "en": "akan = will; sejak looks back, so use sudah or telah.",
+        "ja": "akan＝これから〜する。sejak はふり返るので sudah・telah。",
+        "ja_en": "akan = will do. sejak looks back, so sudah/telah."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "Sejak looks back to now, so akan (will) clashes with it: \"Jualan sudah naik sejak bulan Januari.\"",
+        "ja": "sejak は今までをふり返るので、akan（これから）とは合いません：Jualan sudah naik sejak bulan Januari。",
+        "ja_en": "sejak looks back up to now, so doesn't fit with akan (from now): Jualan sudah naik sejak bulan Januari."
+       },
+       "fix": "Jualan sudah naik sejak bulan Januari."
+      }
+     ]
+    },
+    {
+     "id": "mbn-e4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Rounding your customer numbers",
+     "options": [
+      {
+       "text": "Kami ada 1,000 kira-kira pelanggan.",
+       "meaning": {
+        "en": "kira-kira 1,000 = the rounding word goes before the number.",
+        "ja": "kira-kira 1,000＝丸めることばは数字の前。",
+        "ja_en": "kira-kira 1,000 = rounding word goes before the number."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "Put kira-kira before the number: \"kira-kira 1,000 pelanggan\".",
+        "ja": "kira-kira は数字の前に置きます：kira-kira 1,000 pelanggan。",
+        "ja_en": "Put kira-kira before the number: kira-kira 1,000 pelanggan."
+       },
+       "fix": "Kami ada kira-kira 1,000 pelanggan."
+      },
+      {
+       "text": "Kami ada kira-kira 1,000 pelanggan.",
+       "meaning": {
+        "en": "kira-kira 1,000 = about 1,000; the rounding word comes first.",
+        "ja": "kira-kira 1,000＝約1,000。丸めることばが先。",
+        "ja_en": "kira-kira 1,000 = about 1,000. Rounding word first."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Bilangan pelanggan kami baru sahaja melepasi 1,000.",
+       "meaning": {
+        "en": "baru sahaja melepasi = has just passed; a little over the round number.",
+        "ja": "baru sahaja melepasi＝〜を超えたばかり。切りのいい数字を少し上回る。",
+        "ja_en": "baru sahaja melepasi = has just passed ~. A little above the round number."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mbn-e5",
+     "kind": "slip",
+     "band": 3,
+     "context": "A short monthly report",
+     "options": [
+      {
+       "text": "Mari kita lihat angka bagi bulan Mei.",
+       "meaning": {
+        "en": "Mari kita lihat = let's look at; a natural way to open.",
+        "ja": "Mari kita lihat＝見てみましょう。自然な始め方。",
+        "ja_en": "Mari kita lihat = let's look. A natural way to begin."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Berbanding dengan bulan April, kos naik sedikit.",
+       "meaning": {
+        "en": "berbanding dengan = compared with; sets up the comparison first.",
+        "ja": "berbanding dengan＝〜と比べて。先に比較の基準を示す。",
+        "ja_en": "berbanding dengan = compared with ~. Shows the basis for comparison first."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Ada turun yang besar dalam pemulangan barang.",
+       "meaning": {
+        "en": "penurunan = a fall (noun); turun is the verb, so the noun needs peN-...-an.",
+        "ja": "penurunan＝減少（名詞）。turun は動詞なので名詞には peN-...-an が必要。",
+        "ja_en": "penurunan = decrease (noun). turun is a verb, so the noun needs peN-...-an."
+       },
+       "verdict": "wrong",
+       "error": "affix",
+       "note": {
+        "en": "After ada you need a noun: turun becomes penurunan. \"Ada penurunan yang besar.\"",
+        "ja": "ada のあとには名詞が必要です。turun は penurunan になります：Ada penurunan yang besar。",
+        "ja_en": "After ada a noun is needed. turun becomes penurunan: Ada penurunan yang besar."
+       },
+       "fix": "Ada penurunan yang besar dalam pemulangan barang."
+      },
+      {
+       "text": "Secara keseluruhan, bulan ini bulan yang baik.",
+       "meaning": {
+        "en": "Secara keseluruhan = overall; sums up the month.",
+        "ja": "Secara keseluruhan＝全体として。月をまとめる。",
+        "ja_en": "Secara keseluruhan = overall. Sums up the month."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese 減少 is a noun and, with する, a verb, so turun slips in as a noun. Malay makes the noun with an affix: penurunan.",
+      "ja": "日本語の「減少」は名詞にも「減少する」で動詞にもなるので、turun を名詞として使いがちです。マレー語では接辞で名詞を作ります：penurunan。",
+      "ja_en": "Japanese 'genshou' is a noun and a verb with 'suru', so turun tends to be used as a noun. Malay makes the noun with an affix: penurunan."
+     }
+    }
+   ]
+  }
+ ]
+}

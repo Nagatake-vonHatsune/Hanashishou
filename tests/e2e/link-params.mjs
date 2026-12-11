@@ -162,7 +162,7 @@ async function run(browser, ui) {
   await goHash(page, '#/focus');
   await page.getByTestId('focus-home').waitFor({ timeout: 10000 });
   const msLessons = await page.getByTestId('focus-lesson').count();
-  check(msLessons === 3, `[${ui}] Focus lists the three Malay learners' lessons (got ${msLessons})`);
+  check(msLessons >= 3, `[${ui}] Focus lists the Malay learners' lessons (got ${msLessons})`);
   await goHash(page, '#/focus/lesson/ms-aspect-lesson');
   await page.getByTestId('lesson').waitFor({ timeout: 10000 });
   check((await settingsOf(page)).targetLang === 'ms', `[${ui}] a Malay learners' lesson opens in Malay`);

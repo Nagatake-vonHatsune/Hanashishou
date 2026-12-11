@@ -1,0 +1,1759 @@
+{
+ "id": "ms-biz-calls",
+ "group": "business",
+ "icon": "📞",
+ "order": 5,
+ "title": {
+  "en": "Phone and online calls",
+  "ja": "電話とオンライン通話",
+  "ja_en": "Phone and online calls",
+  "ms": "Panggilan telefon dan dalam talian"
+ },
+ "summary": {
+  "en": "Calls in Malay: start a call, check you have understood, ask someone to repeat, deal with a bad connection and close politely, with colleagues, clients and suppliers.",
+  "ja": "マレー語での通話：電話を始め、理解を確認し、くり返しを頼み、つながりが悪いときに対応し、ていねいに終える。同僚・顧客・取引先との通話です。",
+  "ja_en": "Calls in Malay: start a call, check understanding, ask for repetition, handle a bad connection, and finish politely. Calls with colleagues, customers and business partners.",
+  "ms": "Panggilan dalam bahasa Melayu: mulakan panggilan, semak kefahaman, minta ulang, tangani talian yang lemah dan tutup dengan sopan, bersama rakan sekerja, pelanggan dan pembekal."
+ },
+ "goal": {
+  "en": "Make and take a work call in Malay: say who you are and why you are calling, check the details, cope when you can't hear, and close it well.",
+  "ja": "マレー語で仕事の電話をかけたり受けたりできる。名乗って用件を言い、詳細を確認し、聞こえないときに対応し、上手に終えられる。",
+  "ja_en": "You can make and take work calls in Malay. You can give your name and purpose, check details, deal with not being able to hear, and finish well.",
+  "ms": "Membuat dan menjawab panggilan kerja dalam bahasa Melayu: sebut siapa anda dan sebab menelefon, semak butiran, atasi apabila tidak dapat mendengar, dan tutup dengan baik."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Talk about the calls you make at work. Then two quick pairs and a call opening with one slip.",
+    "ja": "仕事でかける電話について話しましょう。そのあと短い2択2問と、ミスが1つある通話の始め方です。",
+    "ja_en": "Let's talk about the calls you make at work. After that, two short two-choice questions and a call opening with one mistake."
+   },
+   "teacher": {
+    "en": "Ask: which is harder in Malay, a phone call or a video call? Why? Collect one problem to solve by the end of the lesson.",
+    "ja": "「マレー語で電話とビデオ通話、どちらが難しい？なぜ？」と聞きましょう。レッスンの最後までに解決する問題を1つ集めます。",
+    "ja_en": "Ask 'In Malay, which is harder, phone calls or video calls? Why?' Collect one problem to solve by the end of the lesson."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "mbc-w1",
+     "band": 2,
+     "task": {
+      "en": "Calls at work. Answer the three questions in Malay, with examples.",
+      "ja": "仕事での通話。3つの質問にマレー語で、例を挙げて答えましょう。",
+      "ja_en": "Calls at work. Let's answer the three questions in Malay, giving examples."
+     },
+     "questions": [
+      "Siapakah yang selalu anda telefon di tempat kerja?",
+      "Anda lebih suka panggilan telefon atau panggilan video? Mengapa?",
+      "Apakah bahagian yang paling sukar apabila anda menelefon dalam bahasa Melayu?"
+     ],
+     "phrases": [
+      "Saya selalu menelefon...",
+      "Saya lebih suka... kerana...",
+      "Bahagian yang paling sukar ialah...",
+      "Kadang-kadang saya tidak dengar dengan jelas..."
+     ],
+     "models": {
+      "2": "Saya selalu menelefon pembekal di Pulau Pinang. Saya lebih suka panggilan video, kerana saya boleh nampak orang itu. Bahagian yang paling sukar ialah nombor.",
+      "3": "Saya selalu menelefon pembekal kami di Pulau Pinang dan Johor. Saya lebih suka panggilan video kerana saya boleh nampak muka mereka, jadi lebih mudah faham. Bahagian yang paling sukar ialah apabila talian tidak jelas dan saya terlepas nombor atau tarikh.",
+      "4": "Kebanyakan panggilan saya ialah dengan pembekal di Pulau Pinang dan Johor, selain mesyuarat video mingguan dengan pengedar kami. Secara keseluruhannya saya lebih suka panggilan video, kerana lebih mudah diikuti, tetapi panggilan telefon lebih cepat. Yang paling sukar bagi saya ialah talian yang lemah: kalau saya terlepas tarikh atau kuantiti, saya perlu cari cara yang sopan untuk bertanya semula."
+     }
+    },
+    {
+     "id": "mbc-l01",
+     "kind": "pair",
+     "band": 2,
+     "context": "Calling a supplier's office",
+     "options": [
+      {
+       "text": "Boleh saya bercakap dengan Encik Lim?",
+       "meaning": {
+        "en": "boleh saya = may I; the standard polite way to ask for someone.",
+        "ja": "boleh saya ＝ ～してもいいですか。人を呼んでもらう標準的な丁寧な言い方。",
+        "ja_en": "boleh saya = may I ~? The standard polite way to ask for a person."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Bisa saya bercakap dengan Encik Lim?",
+       "meaning": {
+        "en": "bisa = venom in Malay; 'can' is Indonesian bisa, Malaysian boleh.",
+        "ja": "bisa ＝ マレー語では「毒」。「できる」の bisa はインドネシア語で、マレーシアでは boleh。",
+        "ja_en": "bisa = 'poison' in Malay. bisa meaning 'can' is Indonesian; in Malaysia, boleh."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "In Malaysia, bisa means venom. Ask with boleh: \"Boleh saya bercakap dengan Encik Lim?\"",
+        "ja": "マレーシアでは bisa は「毒」の意味です。boleh で頼みましょう：Boleh saya bercakap dengan Encik Lim?",
+        "ja_en": "In Malaysia bisa means 'poison'. Ask with boleh: Boleh saya bercakap dengan Encik Lim?"
+       },
+       "fix": "Boleh saya bercakap dengan Encik Lim?"
+      }
+     ]
+    },
+    {
+     "id": "mbc-l02",
+     "kind": "pair",
+     "band": 2,
+     "context": "The line is bad",
+     "options": [
+      {
+       "text": "Maaf, talian tidak jelas. Boleh Encik ulang sekali lagi?",
+       "meaning": {
+        "en": "talian tidak jelas = the line is unclear; give the reason, then ask.",
+        "ja": "talian tidak jelas ＝ 回線が不明瞭。理由を言ってから頼む。",
+        "ja_en": "talian tidak jelas = the line is unclear. Say the reason, then ask."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Apa? Ulang.",
+       "meaning": {
+        "en": "Apa? Ulang. = What? Repeat.; a bare order, rude on a work call.",
+        "ja": "Apa? Ulang. ＝ 何？繰り返して。むき出しの命令で、仕事の電話では失礼。",
+        "ja_en": "Apa? Ulang. = What? Repeat. A bare order; rude on a work call."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Malay, but \"Apa?\" and a bare verb sound rude at work. Apologise, give the reason and ask with boleh.",
+        "ja": "マレー語として正しいですが、Apa? と動詞だけの命令は仕事では失礼です。謝り、理由を言い、boleh で頼みましょう。",
+        "ja_en": "It's correct Malay, but Apa? and a verb-only order are rude at work. Apologise, say the reason, and ask with boleh."
+       },
+       "fix": "Maaf, talian tidak jelas. Boleh Encik ulang sekali lagi?"
+      }
+     ]
+    },
+    {
+     "id": "mbc-l03",
+     "kind": "slip",
+     "band": 2,
+     "context": "Yuki calls a supplier, Encik Chong, back",
+     "options": [
+      {
+       "text": "Helo, Encik Chong. Saya Yuki dari Sakura Electronics.",
+       "meaning": {
+        "en": "Saya Yuki dari = I am Yuki from; how you say who you are on the phone.",
+        "ja": "Saya Yuki dari ＝ ～のユキです。電話で名乗る言い方。",
+        "ja_en": "Saya Yuki dari = I'm Yuki of ~. How to give your name on the phone."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya telefon ke Encik semalam, tetapi Encik tiada di pejabat.",
+       "meaning": {
+        "en": "telefon ke Encik = phone to you; telefon takes the person directly, ke is for places.",
+        "ja": "telefon ke Encik ＝ あなたへ電話する。telefon は人を直接とる。ke は場所用。",
+        "ja_en": "telefon ke Encik = phone to you. telefon takes the person directly; ke is for places."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Telefon takes the person directly: \"Saya telefon Encik semalam.\" Use ke only for a place: telefon ke pejabat.",
+        "ja": "telefon は人を直接とります：Saya telefon Encik semalam. ke は場所だけに使います：telefon ke pejabat。",
+        "ja_en": "telefon takes the person directly: Saya telefon Encik semalam. ke is only for places: telefon ke pejabat."
+       },
+       "fix": "Saya telefon Encik semalam, tetapi Encik tiada di pejabat."
+      },
+      {
+       "text": "Encik ada masa sebentar?",
+       "meaning": {
+        "en": "ada masa sebentar = have a moment; a polite check before you start.",
+        "ja": "ada masa sebentar ＝ 少しお時間がある。話し始める前のていねいな確認。",
+        "ja_en": "ada masa sebentar = have a little time. A polite check before starting."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Ini tentang sampel yang Encik hantar minggu lepas.",
+       "meaning": {
+        "en": "ini tentang = this is about; says why you are calling.",
+        "ja": "ini tentang ＝ ～の件です。電話の用件を言う。",
+        "ja_en": "ini tentang = it's about ~. Says the purpose of the call."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "In チョンさんに電話した the particle に feels like ke, so \"telefon ke Encik\" slips out. Malay telefon takes the person directly.",
+      "ja": "「チョンさんに電話した」の「に」が ke のように感じられ、telefon ke Encik と言いがちです。マレー語の telefon は人を直接とります。",
+      "ja_en": "The ni in 'I phoned Mr Chong' feels like ke, so people tend to say telefon ke Encik. Malay telefon takes the person directly."
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Listen to a call with a supplier. Notice the highlighted phrases, then check what you noticed.",
+    "ja": "取引先との電話を聞きましょう。色のついた表現に注目してから、気づいたことを確認します。",
+    "ja_en": "Let's listen to a phone call with a business partner. Pay attention to the coloured expressions, then check what you noticed."
+   },
+   "teacher": {
+    "en": "Play the call (P). Ask: what does Kenji do when he misses the date? How does he say 'I will send'?",
+    "ja": "電話を再生（P）して「Kenji は日付を聞き逃したときどうした？『送ります』をどう言った？」と聞きましょう。",
+    "ja_en": "Play the call (P) and ask 'What did Kenji do when he missed the date? How did he say I'll send it?'"
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "mbc-m1",
+     "title": {
+      "en": "Checking a delivery date by phone",
+      "ja": "電話で納品日を確認する",
+      "ja_en": "Confirming a delivery date by phone"
+     },
+     "lines": [
+      {
+       "speaker": "Kenji",
+       "text": "Selamat pagi. **Saya** Kenji Sato **dari** Sakura Electronics. **Boleh saya bercakap dengan** Encik Lim?"
+      },
+      {
+       "speaker": "Encik Lim",
+       "text": "**Ya, saya sendiri.** Selamat pagi, Encik Kenji."
+      },
+      {
+       "speaker": "Kenji",
+       "text": "Selamat pagi, Encik Lim. **Saya menelefon tentang** pesanan bulan April."
+      },
+      {
+       "speaker": "Encik Lim",
+       "text": "Baik. Kami boleh hantar pada... maaf... pada..."
+      },
+      {
+       "speaker": "Kenji",
+       "text": "**Maaf, suara Encik terputus-putus.** Tadi Encik sebut **dua belas atau dua puluh**?"
+      },
+      {
+       "speaker": "Encik Lim",
+       "text": "Dua belas. Satu, dua."
+      },
+      {
+       "speaker": "Kenji",
+       "text": "**Saya ulang, ya:** hari Isnin, 12 April. Baik. **Terima kasih atas bantuan Encik.** Pengesahannya **akan saya hantar** melalui e-mel."
+      },
+      {
+       "speaker": "Encik Lim",
+       "text": "Baik. **Jumpa lagi.**"
+      }
+     ],
+     "points": [
+      {
+       "en": "Start: who you are, then who you want: \"Saya Kenji dari... Boleh saya bercakap dengan...?\" Dengan for the person you speak with.",
+       "ja": "始め：名乗ってから相手を頼む：Saya Kenji dari... Boleh saya bercakap dengan...? 話す相手には dengan。",
+       "ja_en": "Start: give your name, then ask for the person: Saya Kenji dari... Boleh saya bercakap dengan...? dengan for the person you talk with."
+      },
+      {
+       "en": "Say why you are calling: \"Saya menelefon tentang...\" The describing words follow the noun: pesanan bulan April.",
+       "ja": "用件を言う：Saya menelefon tentang... 説明の語は名詞の後：pesanan bulan April。",
+       "ja_en": "Say the purpose: Saya menelefon tentang... Describing words come after the noun: pesanan bulan April."
+      },
+      {
+       "en": "When you miss something, give the reason and ask: \"Maaf, suara Encik terputus-putus. Boleh ulang sekali lagi?\"",
+       "ja": "聞き逃したら理由を言って頼む：Maaf, suara Encik terputus-putus. Boleh ulang sekali lagi?",
+       "ja_en": "If you miss something, say the reason and ask: Maaf, suara Encik terputus-putus. Boleh ulang sekali lagi?"
+      },
+      {
+       "en": "Check numbers with two choices (dua belas atau dua puluh?), then read them back: \"Saya ulang, ya: ...\"",
+       "ja": "数字は2択で確認し（dua belas atau dua puluh?）、復唱する：Saya ulang, ya: ...",
+       "ja_en": "Check numbers with two choices (dua belas atau dua puluh?), then repeat them back: Saya ulang, ya: ..."
+      },
+      {
+       "en": "Close with thanks and the next step. With saya, the polite passive is saya + root verb: \"akan saya hantar\".",
+       "ja": "お礼と次の行動で終える。saya の丁寧な受け身は saya＋語根：akan saya hantar。",
+       "ja_en": "Finish with thanks and the next action. The polite passive with saya is saya + root: akan saya hantar."
+      }
+     ]
+    },
+    {
+     "id": "mbc-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "You didn't hear a number",
+     "prompt": "Anda tidak dengar satu nombor. Ayat mana yang sesuai?",
+     "options": [
+      {
+       "text": "Maaf, boleh Encik ulang nombor itu?",
+       "meaning": {
+        "en": "ulang = repeat; boleh Encik + verb is a clear, polite request.",
+        "ja": "ulang ＝ 繰り返す。boleh Encik＋動詞は、はっきりしたていねいな依頼。",
+        "ja_en": "ulang = repeat. boleh Encik + verb is a clear, polite request."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Maaf, saya tidak dengar dengan jelas tadi. Lima belas atau lima puluh?",
+       "meaning": {
+        "en": "tidak dengar dengan jelas = didn't hear clearly; two choices make checking quick.",
+        "ja": "tidak dengar dengan jelas ＝ はっきり聞こえなかった。2択にすると確認が早い。",
+        "ja_en": "tidak dengar dengan jelas = couldn't hear clearly. Two choices make checking quick."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Maaf, saya terlepas bahagian akhir tadi. Boleh Encik sebut semula kuantitinya?",
+       "meaning": {
+        "en": "terlepas = missed (by accident); ter- shows it was not on purpose.",
+        "ja": "terlepas ＝ （うっかり）聞き逃した。ter- は意図しないことを表す。",
+        "ja_en": "terlepas = missed (by accident). ter- shows it wasn't intentional."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Ulang.",
+       "meaning": {
+        "en": "Ulang. = Repeat.; a bare order, too short and sharp for a client.",
+        "ja": "Ulang. ＝ 繰り返せ。むき出しの命令で、顧客には短すぎてきつい。",
+        "ja_en": "Ulang. = Repeat. A bare order; too short and harsh for a customer."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Understood, but it sounds like an order. Apologise and ask: \"Maaf, boleh Encik ulang nombor itu?\"",
+        "ja": "意味は通じますが、命令に聞こえます。謝ってから頼みましょう：Maaf, boleh Encik ulang nombor itu?",
+        "ja_en": "It's understood, but sounds like an order. Apologise and then ask: Maaf, boleh Encik ulang nombor itu?"
+       },
+       "fix": "Maaf, boleh Encik ulang nombor itu?"
+      }
+     ]
+    },
+    {
+     "id": "mbc-l05",
+     "kind": "pair",
+     "band": 2,
+     "context": "Saying why you are calling",
+     "options": [
+      {
+       "text": "Saya menelefon tentang pesanan bulan April.",
+       "meaning": {
+        "en": "pesanan bulan April = the April order; the main noun comes first.",
+        "ja": "pesanan bulan April ＝ 4月の注文。中心の名詞が先に来る。",
+        "ja_en": "pesanan bulan April = the April order. The main noun comes first."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya menelefon tentang April pesanan.",
+       "meaning": {
+        "en": "April pesanan = Japanese order (4月の注文); in Malay the noun comes first: pesanan bulan April.",
+        "ja": "April pesanan ＝ 日本語の語順（4月の注文）。マレー語は名詞が先：pesanan bulan April。",
+        "ja_en": "April pesanan = Japanese order ('April's order'). In Malay the noun comes first: pesanan bulan April."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "The main noun comes first, then what describes it: \"pesanan bulan April\" (the April order).",
+        "ja": "中心の名詞が先、説明する語が後です：pesanan bulan April（4月の注文）。",
+        "ja_en": "The main noun first, then the describing words: pesanan bulan April (the April order)."
+       },
+       "fix": "Saya menelefon tentang pesanan bulan April."
+      }
+     ]
+    },
+    {
+     "id": "mbc-l06",
+     "kind": "spot",
+     "band": 2,
+     "context": "Leaving a message for Encik Lim",
+     "options": [
+      {
+       "text": "Boleh saya tinggal pesanan untuk Encik Lim?",
+       "meaning": {
+        "en": "tinggal = to stay, live; to leave something, Malay needs tinggalkan.",
+        "ja": "tinggal ＝ 住む、残る。物を残すには tinggalkan が必要。",
+        "ja_en": "tinggal = to live, remain. To leave something behind you need tinggalkan."
+       },
+       "verdict": "wrong",
+       "error": "affix",
+       "note": {
+        "en": "Tinggal means to stay or live. To leave a message, add -kan: \"tinggalkan pesanan\".",
+        "ja": "tinggal は「住む・残る」です。伝言を残すには -kan を付けます：tinggalkan pesanan。",
+        "ja_en": "tinggal means 'live, remain'. To leave a message, add -kan: tinggalkan pesanan."
+       },
+       "fix": "Boleh saya tinggalkan pesanan untuk Encik Lim?"
+      },
+      {
+       "text": "Boleh saya tinggalkan pesanan untuk Encik Lim?",
+       "meaning": {
+        "en": "tinggalkan pesanan = leave a message; -kan makes 'leave something'.",
+        "ja": "tinggalkan pesanan ＝ 伝言を残す。-kan で「～を残す」になる。",
+        "ja_en": "tinggalkan pesanan = leave a message. -kan makes it 'leave something'."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Boleh tolong maklumkan kepada Encik Lim bahawa saya telefon, dan minta beliau telefon saya semula?",
+       "meaning": {
+        "en": "maklumkan kepada = let someone know; kepada before the person.",
+        "ja": "maklumkan kepada ＝ ～に知らせる。人の前に kepada。",
+        "ja_en": "maklumkan kepada = inform ~. kepada before the person."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mbc-l07",
+     "kind": "slip",
+     "band": 3,
+     "context": "Closing a call with a client, Puan Lee",
+     "options": [
+      {
+       "text": "Terima kasih atas masa Puan hari ini.",
+       "meaning": {
+        "en": "masa Puan = your time; the title stands for 'you'.",
+        "ja": "masa Puan ＝ あなたのお時間。敬称が「あなた」の代わり。",
+        "ja_en": "masa Puan = your time. The honorific replaces 'you'."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya akan hantar ringkasan petang ini.",
+       "meaning": {
+        "en": "akan hantar = will send; the next step, with a time.",
+        "ja": "akan hantar ＝ 送ります。次の行動を時間とともに言う。",
+        "ja_en": "akan hantar = will send. The next action, with a time."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Jika ada sebarang pertanyaan, sila hubungi kepada saya.",
+       "meaning": {
+        "en": "hubungi saya = contact me; -i already links the person, so no kepada.",
+        "ja": "hubungi saya ＝ 私に連絡して。-i が人をつなぐので kepada は不要。",
+        "ja_en": "hubungi saya = contact me. -i already links the person, so no kepada."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Hubungi takes the person directly: \"sila hubungi saya\". The -i ending does the work of kepada.",
+        "ja": "hubungi は人を直接とります：sila hubungi saya。語尾の -i が kepada の役目をします。",
+        "ja_en": "hubungi takes the person directly: sila hubungi saya. The -i ending does kepada's job."
+       },
+       "fix": "Jika ada sebarang pertanyaan, sila hubungi saya."
+      },
+      {
+       "text": "Selamat petang, Puan.",
+       "meaning": {
+        "en": "selamat petang = good afternoon; a polite way to end the call.",
+        "ja": "selamat petang ＝ こんにちは（午後）。電話を終えるていねいな言い方。",
+        "ja_en": "selamat petang = good afternoon. A polite way to end a call."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "In 私に連絡してください the particle に feels like kepada, so \"hubungi kepada saya\" slips out. Hubungi takes the person directly.",
+      "ja": "「私に連絡してください」の「に」が kepada のように感じられ、hubungi kepada saya と言いがちです。hubungi は人を直接とります。",
+      "ja_en": "The ni in 'please contact me' feels like kepada, so people tend to say hubungi kepada saya. hubungi takes the person directly."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Eighteen short items: starting a call, asking again, bad lines, checking details and closing. Read every explanation, even when you are right.",
+    "ja": "短い問題が18問：通話の始め方、聞き返し、つながりの悪さ、詳細の確認、終わり方。正解のときも、説明は全部読みましょう。",
+    "ja_en": "18 short questions: starting a call, asking again, bad connections, checking details, finishing. Even when you're right, read all the explanations."
+   },
+   "teacher": {
+    "en": "Do two items as a \"phone call\": learners sit back to back and read the options aloud. It makes the listening problems real.",
+    "ja": "2問は「電話」形式で：背中合わせに座り、選択肢を声に出して読みます。聞き取りの難しさが実感できます。",
+    "ja_en": "Do two questions as a 'phone call'. Sit back to back and read the choices aloud. You can really feel how hard listening is."
+   },
+   "steps": [
+    {
+     "id": "mbc-l08",
+     "kind": "choice",
+     "band": 2,
+     "context": "Calling someone you haven't met",
+     "prompt": "Anda menelefon orang yang belum pernah anda jumpa. Pembukaan mana yang sesuai?",
+     "options": [
+      {
+       "text": "Selamat pagi. Saya Kenji Sato dari Sakura Electronics.",
+       "meaning": {
+        "en": "saya ... dari = I am ... from; name, then company.",
+        "ja": "saya ... dari ＝ ～の…です。名前、次に会社名。",
+        "ja_en": "saya ... dari = I'm ... of ~. Name, then company."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Selamat pagi, Encik. Nama saya Kenji Sato dari Sakura Electronics. Saya menelefon tentang sebut harga Encik.",
+       "meaning": {
+        "en": "menelefon tentang = calling about; says why you are calling.",
+        "ja": "menelefon tentang ＝ ～の件で電話する。電話の理由を言う。",
+        "ja_en": "menelefon tentang = calling about ~. Says why you're calling."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Selamat pagi, Encik. Saya Kenji Sato dari Sakura Electronics. Puan Tan mencadangkan supaya saya menghubungi Encik.",
+       "meaning": {
+        "en": "mencadangkan supaya = suggested that; naming who sent you is a warm start.",
+        "ja": "mencadangkan supaya ＝ ～するよう勧めた。紹介者を出すと温かい始め方になる。",
+        "ja_en": "mencadangkan supaya = recommended that ~. Naming who referred you is a warm start."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Selamat pagi. Saya Kenji Sato dari Sakura Electronics. Saya menelefon tentang Encik sebut harga.",
+       "meaning": {
+        "en": "Encik sebut harga = owner first, as in Japanese; Malay puts it last: sebut harga Encik.",
+        "ja": "Encik sebut harga ＝ 日本語のように持ち主が先。マレー語は最後：sebut harga Encik。",
+        "ja_en": "Encik sebut harga = owner first, like Japanese. Malay puts it last: sebut harga Encik."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "The owner goes after the thing: \"sebut harga Encik\" (your quotation), not \"Encik sebut harga\".",
+        "ja": "持ち主は物の後に置きます：Encik sebut harga ではなく sebut harga Encik（あなたの見積もり）。",
+        "ja_en": "Put the owner after the thing: not Encik sebut harga but sebut harga Encik (your quote)."
+       },
+       "fix": "Selamat pagi. Saya Kenji Sato dari Sakura Electronics. Saya menelefon tentang sebut harga Encik."
+      }
+     ]
+    },
+    {
+     "id": "mbc-l09",
+     "kind": "pair",
+     "band": 2,
+     "context": "The connection is bad",
+     "options": [
+      {
+       "text": "Maaf, talian tidak jelas. Saya telefon Encik semula lima minit lagi.",
+       "meaning": {
+        "en": "lima minit lagi = in five minutes; lagi after a time means from now.",
+        "ja": "lima minit lagi ＝ 5分後に。時間の後の lagi は「今から」。",
+        "ja_en": "lima minit lagi = five minutes later. lagi after a time means 'from now'."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Maaf, talian tidak jelas. Saya sudah telefon Encik semula lima minit lagi.",
+       "meaning": {
+        "en": "sudah = already done; lima minit lagi is the future, so drop sudah or use akan.",
+        "ja": "sudah ＝ もう済んだ。lima minit lagi は未来なので sudah を取るか akan を使う。",
+        "ja_en": "sudah = already finished. lima minit lagi is future, so remove sudah or use akan."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "Sudah is for things already done. For a promise about the next five minutes, say \"saya telefon\" or \"saya akan telefon\".",
+        "ja": "sudah は済んだことに使います。これから5分後の約束なら saya telefon か saya akan telefon と言います。",
+        "ja_en": "sudah is for finished things. For a promise about five minutes from now, say saya telefon or saya akan telefon."
+       },
+       "fix": "Maaf, talian tidak jelas. Saya akan telefon Encik semula lima minit lagi."
+      }
+     ]
+    },
+    {
+     "id": "mbc-l10",
+     "kind": "spot",
+     "band": 3,
+     "context": "Checking the day of a meeting",
+     "options": [
+      {
+       "text": "Saya mahu pastikan: mesyuarat itu di hari Isnin, ya?",
+       "meaning": {
+        "en": "di hari Isnin = di for a day; di is for places, a day takes pada.",
+        "ja": "di hari Isnin ＝ 曜日に di。di は場所用で、日には pada。",
+        "ja_en": "di hari Isnin = di with a day. di is for places; days take pada."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Di is for places. For a day or a time, standard Malay uses pada: \"pada hari Isnin\".",
+        "ja": "di は場所に使います。日や時間には、標準マレー語では pada を使います：pada hari Isnin。",
+        "ja_en": "di is for places. For a day or time, standard Malay uses pada: pada hari Isnin."
+       },
+       "fix": "Saya mahu pastikan: mesyuarat itu pada hari Isnin, ya?",
+       "review": "'di hari Isnin' is heard in casual Malaysian speech (and is Indonesian usage); DBP standard for days and times is 'pada'."
+      },
+      {
+       "text": "Saya mahu pastikan: mesyuarat itu pada hari Isnin, ya?",
+       "meaning": {
+        "en": "pada hari Isnin = on Monday; pada for days and times.",
+        "ja": "pada hari Isnin ＝ 月曜日に。日や時間には pada。",
+        "ja_en": "pada hari Isnin = on Monday. pada for days and times."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Boleh saya semak semula? Mesyuarat itu diadakan pada hari Isnin, betul?",
+       "meaning": {
+        "en": "semak semula = check again; diadakan is the usual verb for meetings.",
+        "ja": "semak semula ＝ もう一度確認する。会議には diadakan（開かれる）がよく使われる。",
+        "ja_en": "semak semula = check once more. diadakan (is held) is the usual verb for meetings."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mbc-l11",
+     "kind": "choice",
+     "band": 3,
+     "context": "You can hardly hear the other person",
+     "prompt": "Suara orang itu terlalu perlahan. Ayat mana yang sesuai?",
+     "options": [
+      {
+       "text": "Maaf, boleh Encik cakap kuat sedikit?",
+       "meaning": {
+        "en": "cakap kuat sedikit = speak a little louder; kuat here means loud.",
+        "ja": "cakap kuat sedikit ＝ 少し大きな声で話す。ここの kuat は「声が大きい」。",
+        "ja_en": "cakap kuat sedikit = speak a bit louder. kuat here means 'loud'."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Maaf, suara Encik agak perlahan. Boleh Encik dekatkan mikrofon?",
+       "meaning": {
+        "en": "dekatkan = bring closer; -kan turns dekat (near) into a verb.",
+        "ja": "dekatkan ＝ 近づける。-kan で dekat（近い）が動詞になる。",
+        "ja_en": "dekatkan = bring closer. -kan makes dekat (near) a verb."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Maaf, suara Encik kurang jelas di sebelah sini. Boleh Encik semak mikrofon Encik?",
+       "meaning": {
+        "en": "di sebelah sini = on my end; it puts the problem on the line, not the person.",
+        "ja": "di sebelah sini ＝ こちら側では。問題を相手でなく回線のせいにする。",
+        "ja_en": "di sebelah sini = on this side. It blames the line, not the person."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Maaf, suara Encik tidak dengar. Boleh cakap kuat sedikit?",
+       "meaning": {
+        "en": "tidak dengar = cannot hear (a person hears); a voice is kedengaran, can be heard.",
+        "ja": "tidak dengar ＝ 聞かない（人が聞く）。声は kedengaran（聞こえる）。",
+        "ja_en": "tidak dengar = doesn't hear (people hear). A voice is kedengaran (audible)."
+       },
+       "verdict": "wrong",
+       "error": "affix",
+       "note": {
+        "en": "A voice does not hear. Say \"suara Encik tidak kedengaran\" (can't be heard) or \"saya tidak dapat dengar suara Encik\".",
+        "ja": "声は「聞く」主語になれません。suara Encik tidak kedengaran（聞こえない）か saya tidak dapat dengar suara Encik と言います。",
+        "ja_en": "A voice can't be the one hearing. Say suara Encik tidak kedengaran (not audible) or saya tidak dapat dengar suara Encik."
+       },
+       "fix": "Maaf, suara Encik tidak kedengaran. Boleh cakap kuat sedikit?"
+      }
+     ]
+    },
+    {
+     "id": "mbc-l12",
+     "kind": "pair",
+     "band": 2,
+     "context": "A client speaks quickly",
+     "options": [
+      {
+       "text": "Maaf, Puan, boleh cakap perlahan sedikit?",
+       "meaning": {
+        "en": "perlahan sedikit = a little slower; a soft request with boleh.",
+        "ja": "perlahan sedikit ＝ 少しゆっくり。boleh を使ったやわらかい依頼。",
+        "ja_en": "perlahan sedikit = a bit slower. A soft request using boleh."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Cakap perlahan.",
+       "meaning": {
+        "en": "Cakap perlahan. = Speak slowly.; a bare order, too direct for a client.",
+        "ja": "Cakap perlahan. ＝ ゆっくり話せ。むき出しの命令で、顧客には直接的すぎる。",
+        "ja_en": "Cakap perlahan. = Speak slowly. A bare order; too direct for a customer."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Malay, but a bare verb is an order. Add maaf, the title and boleh.",
+        "ja": "マレー語として正しいですが、動詞だけだと命令です。maaf、敬称、boleh を加えましょう。",
+        "ja_en": "It's correct Malay, but a verb alone is an order. Add maaf, the honorific and boleh."
+       },
+       "fix": "Maaf, Puan, boleh cakap perlahan sedikit?"
+      }
+     ]
+    },
+    {
+     "id": "mbc-l13",
+     "kind": "slip",
+     "band": 2,
+     "context": "Yuki leaves a voicemail for Encik Wong",
+     "options": [
+      {
+       "text": "Helo, Encik Wong. Ini Yuki dari Sakura Electronics.",
+       "meaning": {
+        "en": "ini Yuki = this is Yuki; how you name yourself in a message.",
+        "ja": "ini Yuki ＝ こちらはユキです。メッセージで名乗る言い方。",
+        "ja_en": "ini Yuki = this is Yuki. How to give your name in a message."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya menelefon tentang invois bulan Mac.",
+       "meaning": {
+        "en": "invois bulan Mac = the March invoice; noun first, month after.",
+        "ja": "invois bulan Mac ＝ 3月の請求書。名詞が先、月が後。",
+        "ja_en": "invois bulan Mac = the March invoice. Noun first, month after."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya nombor telefon ialah 012-345 6789.",
+       "meaning": {
+        "en": "saya nombor telefon = owner first; Malay says nombor telefon saya.",
+        "ja": "saya nombor telefon ＝ 持ち主が先。マレー語は nombor telefon saya。",
+        "ja_en": "saya nombor telefon = owner first. Malay says nombor telefon saya."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "The owner goes after the noun in Malay: \"nombor telefon saya\" (my phone number).",
+        "ja": "マレー語では持ち主を名詞の後に置きます：nombor telefon saya（私の電話番号）。",
+        "ja_en": "In Malay the owner is placed after the noun: nombor telefon saya (my phone number)."
+       },
+       "fix": "Nombor telefon saya ialah 012-345 6789."
+      },
+      {
+       "text": "Terima kasih, Encik.",
+       "meaning": {
+        "en": "Encik = you (to a man); the title alone is a polite 'you'.",
+        "ja": "Encik ＝ あなた（男性に）。敬称だけでていねいな「あなた」になる。",
+        "ja_en": "Encik = you (to a man). The honorific alone is a polite 'you'."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese says 私の電話番号, owner first, so \"saya nombor telefon\" slips out. Malay puts the owner last: nombor telefon saya.",
+      "ja": "日本語は「私の電話番号」と持ち主が先なので、saya nombor telefon と言いがちです。マレー語は持ち主が最後：nombor telefon saya。",
+      "ja_en": "Japanese says 'my phone number' with the owner first, so people tend to say saya nombor telefon. Malay puts the owner last: nombor telefon saya."
+     }
+    },
+    {
+     "id": "mbc-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "Checking you understood a request",
+     "prompt": "Anda mahu pastikan anda faham permintaan itu. Ayat mana yang sesuai?",
+     "options": [
+      {
+       "text": "Jadi, Encik perlukan laporan itu sebelum hari Jumaat. Betul?",
+       "meaning": {
+        "en": "jadi ... betul? = so ..., right?; a simple check.",
+        "ja": "jadi ... betul? ＝ つまり…ですね？簡単な確認。",
+        "ja_en": "jadi ... betul? = so ..., right? A simple check."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya mahu pastikan saya faham: Encik perlukan laporan itu sebelum hari Jumaat, ya?",
+       "meaning": {
+        "en": "saya mahu pastikan = I want to make sure; it shows care.",
+        "ja": "saya mahu pastikan ＝ 確かめたい。注意深さが伝わる。",
+        "ja_en": "saya mahu pastikan = I want to make sure. It shows carefulness."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Biar saya ulang: laporan itu, dalam bahasa Inggeris dan bahasa Jepun, perlu siap sebelum hari Jumaat.",
+       "meaning": {
+        "en": "biar saya ulang = let me read that back; ends the call with no doubts.",
+        "ja": "biar saya ulang ＝ 復唱させてください。疑問を残さずに確認できる。",
+        "ja_en": "biar saya ulang = let me repeat it. You can confirm with no doubts left."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Jadi, Encik perlukan dua laporan-laporan itu sebelum hari Jumaat?",
+       "meaning": {
+        "en": "dua laporan-laporan = plural twice; a number already shows more than one.",
+        "ja": "dua laporan-laporan ＝ 複数を二重に表示。数字だけで複数がわかる。",
+        "ja_en": "dua laporan-laporan = plural marked twice. A number alone shows plural."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "With a number, do not double the noun: \"dua laporan itu\".",
+        "ja": "数字があるときは名詞を重ねません：dua laporan itu。",
+        "ja_en": "When there's a number, don't double the noun: dua laporan itu."
+       },
+       "fix": "Jadi, Encik perlukan dua laporan itu sebelum hari Jumaat?"
+      }
+     ]
+    },
+    {
+     "id": "mbc-l15",
+     "kind": "pair",
+     "band": 3,
+     "context": "Ravi joins a video call late",
+     "options": [
+      {
+       "text": "Hai Ravi, kami baru sahaja mula. Sekarang kami sedang membincangkan bajet.",
+       "meaning": {
+        "en": "baru sahaja mula = have just started; baru comes before the verb.",
+        "ja": "baru sahaja mula ＝ 始めたばかり。baru は動詞の前。",
+        "ja_en": "baru sahaja mula = just started. baru comes before the verb."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Hai Ravi, kami mula baru sahaja. Sekarang kami sedang membincangkan bajet.",
+       "meaning": {
+        "en": "mula baru = verb, then 'just', as in 始めたばかり; Malay puts baru first.",
+        "ja": "mula baru ＝ 「始めたばかり」のように動詞が先。マレー語は baru が先。",
+        "ja_en": "mula baru = verb first, like 'hajimeta bakari'. Malay puts baru first."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "Baru (just) goes before the verb: \"kami baru sahaja mula\".",
+        "ja": "baru（～したばかり）は動詞の前に置きます：kami baru sahaja mula。",
+        "ja_en": "baru ('just did') goes before the verb: kami baru sahaja mula."
+       },
+       "fix": "Hai Ravi, kami baru sahaja mula. Sekarang kami sedang membincangkan bajet."
+      }
+     ]
+    },
+    {
+     "id": "mbc-l16",
+     "kind": "spot",
+     "band": 2,
+     "context": "Encik Lim is not in the office",
+     "options": [
+      {
+       "text": "Maaf, Encik Lim bukan ada di pejabat sekarang. Boleh saya ambil pesanan?",
+       "meaning": {
+        "en": "bukan ada = bukan with ada; ada takes tidak, or say tiada.",
+        "ja": "bukan ada ＝ ada に bukan。ada には tidak を使うか、tiada と言う。",
+        "ja_en": "bukan ada = bukan with ada. ada takes tidak, or say tiada."
+       },
+       "verdict": "wrong",
+       "error": "negation",
+       "note": {
+        "en": "Bukan goes with nouns. For not there, say \"tiada\" or \"tidak ada\".",
+        "ja": "bukan は名詞に使います。「いない」は tiada か tidak ada と言います。",
+        "ja_en": "bukan is used with nouns. For 'not there', say tiada or tidak ada."
+       },
+       "fix": "Maaf, Encik Lim tiada di pejabat sekarang. Boleh saya ambil pesanan?"
+      },
+      {
+       "text": "Maaf, Encik Lim tiada di pejabat sekarang. Boleh saya ambil pesanan?",
+       "meaning": {
+        "en": "tiada = is not here; ambil pesanan = take a message.",
+        "ja": "tiada ＝ いない。ambil pesanan ＝ 伝言を預かる。",
+        "ja_en": "tiada = isn't here. ambil pesanan = take a message."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Maaf, Encik Lim sedang bermesyuarat. Encik mahu tinggalkan pesanan?",
+       "meaning": {
+        "en": "sedang bermesyuarat = is in a meeting; a polite reason he can't talk.",
+        "ja": "sedang bermesyuarat ＝ 会議中。電話に出られないていねいな理由。",
+        "ja_en": "sedang bermesyuarat = in a meeting. A polite reason why he can't talk."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mbc-l17",
+     "kind": "choice",
+     "band": 2,
+     "context": "Ending a call with a supplier",
+     "prompt": "Bagaimanakah anda menamatkan panggilan dengan pembekal?",
+     "options": [
+      {
+       "text": "Terima kasih kerana menelefon. Jumpa lagi.",
+       "meaning": {
+        "en": "terima kasih kerana menelefon = thanks for calling; kerana before a verb.",
+        "ja": "terima kasih kerana menelefon ＝ お電話ありがとう。動詞の前は kerana。",
+        "ja_en": "terima kasih kerana menelefon = thanks for calling. kerana before a verb."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Terima kasih atas bantuan Encik, Encik Lim. Kita berhubung lagi nanti.",
+       "meaning": {
+        "en": "berhubung lagi = keep in touch; a friendly close with a next step.",
+        "ja": "berhubung lagi ＝ また連絡を取り合う。次につながる親しみのある締め。",
+        "ja_en": "berhubung lagi = contact each other again. A friendly close that leads on."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Baiklah, saya rasa semuanya sudah jelas. Terima kasih, dan maaf kerana mengambil masa Encik.",
+       "meaning": {
+        "en": "maaf kerana mengambil masa = sorry for taking your time; a courteous close.",
+        "ja": "maaf kerana mengambil masa ＝ お時間を取らせてすみません。礼儀正しい締め。",
+        "ja_en": "maaf kerana mengambil masa = sorry for taking your time. A courteous close."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Okey, habis. Bai.",
+       "meaning": {
+        "en": "Okey, habis. = OK, finished.; abrupt, it cuts the supplier off.",
+        "ja": "Okey, habis. ＝ はい、終わり。ぶっきらぼうで、相手を突き放す。",
+        "ja_en": "Okey, habis. = OK, done. Abrupt; it pushes the other person away."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Understood, but it sounds abrupt. Thank them first: \"Terima kasih atas bantuan Encik. Jumpa lagi.\"",
+        "ja": "意味は通じますが、ぶっきらぼうです。まずお礼を：Terima kasih atas bantuan Encik. Jumpa lagi.",
+        "ja_en": "It's understood, but abrupt. Thank them first: Terima kasih atas bantuan Encik. Jumpa lagi."
+       },
+       "fix": "Terima kasih atas bantuan Encik. Jumpa lagi."
+      }
+     ]
+    },
+    {
+     "id": "mbc-l18",
+     "kind": "slip",
+     "band": 3,
+     "context": "Kenji calls a client, Puan Lee, about a problem",
+     "options": [
+      {
+       "text": "Helo, Puan Lee. Terima kasih kerana menjawab panggilan saya.",
+       "meaning": {
+        "en": "menjawab panggilan = answer the call; a warm, polite start.",
+        "ja": "menjawab panggilan ＝ 電話に出る。温かくていねいな始め方。",
+        "ja_en": "menjawab panggilan = answer the call. A warm, polite start."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya minta maaf, ada masalah dengan penghantaran Puan.",
+       "meaning": {
+        "en": "saya minta maaf = I'm sorry; say it before the bad news.",
+        "ja": "saya minta maaf ＝ 申し訳ありません。悪い知らせの前に言う。",
+        "ja_en": "saya minta maaf = I'm sorry. Say it before bad news."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Kontena itu sudah menghantar ke Pelabuhan Klang semalam.",
+       "meaning": {
+        "en": "menghantar = sends (active); the container is sent, so dihantar.",
+        "ja": "menghantar ＝ 送る（能動）。コンテナは送られる側なので dihantar。",
+        "ja_en": "menghantar = sends (active). The container is what's sent, so dihantar."
+       },
+       "verdict": "wrong",
+       "error": "passive",
+       "note": {
+        "en": "The container does not send anything; it is sent. Use the di- passive: \"sudah dihantar\".",
+        "ja": "コンテナは送る側ではなく、送られる側です。di- の受け身を使います：sudah dihantar。",
+        "ja_en": "The container isn't sending; it's being sent. Use the di- passive: sudah dihantar."
+       },
+       "fix": "Kontena itu sudah dihantar ke Pelabuhan Klang semalam."
+      },
+      {
+       "text": "Kami sedang menyemak dokumennya sekarang.",
+       "meaning": {
+        "en": "sedang menyemak = are checking now; sedang for work in progress.",
+        "ja": "sedang menyemak ＝ 今確認しているところ。進行中には sedang。",
+        "ja_en": "sedang menyemak = checking right now. sedang for something in progress."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese says コンテナは昨日送りました with an active verb and no doer. In Malay the thing as subject needs di-: dihantar.",
+      "ja": "日本語は「コンテナは昨日送りました」と能動の動詞で言えます。マレー語では物が主語なら di- が必要です：dihantar。",
+      "ja_en": "Japanese can say 'the container, (we) sent it yesterday' with an active verb. In Malay, if the thing is the subject you need di-: dihantar."
+     }
+    },
+    {
+     "id": "mbc-l19",
+     "kind": "pair",
+     "band": 3,
+     "context": "A video call freezes",
+     "options": [
+      {
+       "text": "Maaf, video Encik tersekat sebentar. Boleh Encik kembali ke slaid tadi?",
+       "meaning": {
+        "en": "tersekat = got stuck (by itself); ter- for something that just happens.",
+        "ja": "tersekat ＝ （勝手に）止まった。ter- は自然に起こることを表す。",
+        "ja_en": "tersekat = got stuck (on its own). ter- shows something that just happens."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Maaf, video Encik sekat sebentar. Boleh Encik kembali ke slaid tadi?",
+       "meaning": {
+        "en": "sekat = to block (someone does it); for a video that froze, say tersekat.",
+        "ja": "sekat ＝ 止める（人がする）。止まった映像には tersekat。",
+        "ja_en": "sekat = to block (someone does it). For video that froze, tersekat."
+       },
+       "verdict": "wrong",
+       "error": "affix",
+       "note": {
+        "en": "Sekat means to block. For something that happens by itself, add ter-: \"video Encik tersekat\".",
+        "ja": "sekat は「止める・遮る」です。ひとりでに起こることには ter- を付けます：video Encik tersekat。",
+        "ja_en": "sekat means 'block, stop'. For something that happens by itself, add ter-: video Encik tersekat."
+       },
+       "fix": "Maaf, video Encik tersekat sebentar. Boleh Encik kembali ke slaid tadi?"
+      }
+     ]
+    },
+    {
+     "id": "mbc-l20",
+     "kind": "choice",
+     "band": 4,
+     "context": "You miss the price on a client call",
+     "prompt": "Anda terlepas harga yang disebut oleh pelanggan. Permintaan mana yang sesuai?",
+     "options": [
+      {
+       "text": "Maaf, boleh Puan sebut harga itu sekali lagi?",
+       "meaning": {
+        "en": "harga itu = that price; itu comes after the noun.",
+        "ja": "harga itu ＝ その値段。itu は名詞の後。",
+        "ja_en": "harga itu = that price. itu comes after the noun."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Maaf, saya terlepas bahagian akhir tadi. Boleh Puan ulang harganya?",
+       "meaning": {
+        "en": "harganya = the price (of it); -nya points back to the item discussed.",
+        "ja": "harganya ＝ その値段。-nya は話題の品を指す。",
+        "ja_en": "harganya = its price. -nya points to the item being discussed."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Maaf, suara Puan terputus tepat ketika Puan menyebut harga. Boleh Puan terangkan sekali lagi?",
+       "meaning": {
+        "en": "terputus tepat ketika = cut out just as; says exactly what you missed.",
+        "ja": "terputus tepat ketika ＝ ちょうど～のときに途切れた。何を聞き逃したか正確に言う。",
+        "ja_en": "terputus tepat ketika = cut off exactly when ~. Says exactly what you missed."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Maaf, boleh Puan ulang itu harga?",
+       "meaning": {
+        "en": "itu harga = like その値段; in Malay itu follows the noun: harga itu.",
+        "ja": "itu harga ＝ 「その値段」の語順。マレー語では itu は名詞の後：harga itu。",
+        "ja_en": "itu harga = the order of 'sono nedan'. In Malay itu follows the noun: harga itu."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "Ini and itu come after the noun: \"harga itu\" (that price).",
+        "ja": "ini と itu は名詞の後に来ます：harga itu（その値段）。",
+        "ja_en": "ini and itu come after the noun: harga itu (that price)."
+       },
+       "fix": "Maaf, boleh Puan ulang harga itu?"
+      }
+     ]
+    },
+    {
+     "id": "mbc-l21",
+     "kind": "spot",
+     "band": 3,
+     "context": "Arranging to talk again",
+     "options": [
+      {
+       "text": "Boleh kita bercakap lagi pada esok pagi?",
+       "meaning": {
+        "en": "pada esok = pada before esok; esok, semalam and nanti need no preposition.",
+        "ja": "pada esok ＝ esok の前に pada。esok・semalam・nanti に前置詞は不要。",
+        "ja_en": "pada esok = pada before esok. esok, semalam, nanti need no preposition."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Esok, semalam and minggu depan stand alone, with no pada: \"Boleh kita bercakap lagi esok pagi?\"",
+        "ja": "esok・semalam・minggu depan は pada なしで使います：Boleh kita bercakap lagi esok pagi?",
+        "ja_en": "esok, semalam, minggu depan are used without pada: Boleh kita bercakap lagi esok pagi?"
+       },
+       "fix": "Boleh kita bercakap lagi esok pagi?",
+       "review": "'pada esok pagi' is occasionally heard; DBP style uses 'esok pagi' alone (or 'pada keesokan harinya' in formal narrative)."
+      },
+      {
+       "text": "Boleh kita bercakap lagi esok pagi?",
+       "meaning": {
+        "en": "esok pagi = tomorrow morning; no preposition needed.",
+        "ja": "esok pagi ＝ 明日の朝。前置詞は不要。",
+        "ja_en": "esok pagi = tomorrow morning. No preposition needed."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Apa kata kita sambung perbincangan ini esok pagi?",
+       "meaning": {
+        "en": "apa kata = how about; a friendly suggestion.",
+        "ja": "apa kata ＝ ～してはどうですか。親しみのある提案。",
+        "ja_en": "apa kata = how about ~? A friendly suggestion."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mbc-l22",
+     "kind": "pair",
+     "band": 2,
+     "context": "Answering a call to the office",
+     "options": [
+      {
+       "text": "Helo, Sakura Electronics, Yuki bercakap. Boleh saya bantu?",
+       "meaning": {
+        "en": "Yuki bercakap = Yuki speaking; company, name, then an offer of help.",
+        "ja": "Yuki bercakap ＝ ユキです（電話で）。会社名、名前、手伝いの申し出。",
+        "ja_en": "Yuki bercakap = Yuki speaking. Company, name, then an offer to help."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Helo. Nak apa?",
+       "meaning": {
+        "en": "Nak apa? = What do you want?; casual and rude to a caller.",
+        "ja": "Nak apa? ＝ 何の用？くだけていて、電話をかけてきた人に失礼。",
+        "ja_en": "Nak apa? = What do you want? Casual and rude to a caller."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Understood, but it sounds rude. Give the company and your name, then offer help.",
+        "ja": "意味は通じますが、失礼に聞こえます。会社名と名前を言ってから、手伝いを申し出ましょう。",
+        "ja_en": "It's understood, but sounds rude. Say the company and your name, then offer to help."
+       },
+       "fix": "Helo, Sakura Electronics, Yuki bercakap. Boleh saya bantu?"
+      }
+     ]
+    },
+    {
+     "id": "mbc-l23",
+     "kind": "slip",
+     "band": 2,
+     "context": "Kenji has a problem in an online meeting",
+     "options": [
+      {
+       "text": "Semua boleh nampak skrin saya?",
+       "meaning": {
+        "en": "nampak = see; boleh nampak = can see.",
+        "ja": "nampak ＝ 見える。boleh nampak ＝ 見えますか。",
+        "ja_en": "nampak = can be seen. boleh nampak = can you see."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Maaf, bateri komputer riba saya hampir habis.",
+       "meaning": {
+        "en": "hampir habis = almost run out; komputer riba is the standard word for laptop.",
+        "ja": "hampir habis ＝ もうすぐ切れる。komputer riba はノートパソコンの標準語。",
+        "ja_en": "hampir habis = about to run out. komputer riba is the standard word for laptop."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Tunggu sebentar, saya perlu cari konsen.",
+       "meaning": {
+        "en": "konsen = Japanese コンセント, not Malay; the socket is soket or plag.",
+        "ja": "konsen ＝ 日本語のコンセントで、マレー語ではない。soket か plag。",
+        "ja_en": "konsen = Japanese 'konsento', not Malay. Socket is soket or plag."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "Konsen is not a Malay word. Say \"soket\" (the wall socket) or \"plag\" (the plug).",
+        "ja": "konsen はマレー語ではありません。soket（壁のコンセント）か plag（プラグ）と言います。",
+        "ja_en": "konsen isn't Malay. Say soket (wall outlet) or plag (plug)."
+       },
+       "fix": "Tunggu sebentar, saya perlu cari soket."
+      },
+      {
+       "text": "Okey, saya sudah kembali. Semua boleh dengar saya?",
+       "meaning": {
+        "en": "sudah kembali = I'm back; sudah for something done.",
+        "ja": "sudah kembali ＝ 戻りました。済んだことには sudah。",
+        "ja_en": "sudah kembali = I'm back. sudah for something done."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "コンセント feels like an English word, so it slips into Malay. It is Japanese-made; Malay says soket.",
+      "ja": "コンセントは英語のように感じられるので、マレー語にも混ざりがちです。これは和製英語で、マレー語では soket です。",
+      "ja_en": "Konsento feels like an English word, so it gets mixed into Malay. It's Japanese-made English; in Malay it's soket."
+     }
+    },
+    {
+     "id": "mbc-l24",
+     "kind": "choice",
+     "band": 3,
+     "context": "Someone calls and doesn't give a name",
+     "prompt": "Pemanggil tidak menyebut namanya. Soalan mana yang sesuai?",
+     "options": [
+      {
+       "text": "Maaf, siapa yang bercakap?",
+       "meaning": {
+        "en": "siapa yang bercakap = who is speaking; the standard phone question.",
+        "ja": "siapa yang bercakap ＝ どなたですか（電話で）。標準的な聞き方。",
+        "ja_en": "siapa yang bercakap = who is speaking. The standard phone question."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Boleh saya tahu siapa yang bercakap, dan dari syarikat mana?",
+       "meaning": {
+        "en": "boleh saya tahu = may I know; softer than a direct question.",
+        "ja": "boleh saya tahu ＝ 伺ってもよろしいですか。直接の質問よりやわらかい。",
+        "ja_en": "boleh saya tahu = may I know? Softer than a direct question."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Maaf, saya bukan tahu siapa yang bercakap.",
+       "meaning": {
+        "en": "bukan tahu = bukan with a verb; tahu is a verb, so tidak tahu.",
+        "ja": "bukan tahu ＝ 動詞に bukan。tahu は動詞なので tidak tahu。",
+        "ja_en": "bukan tahu = bukan with a verb. tahu is a verb, so tidak tahu."
+       },
+       "verdict": "wrong",
+       "error": "negation",
+       "note": {
+        "en": "Tidak goes with verbs like tahu: \"saya tidak tahu\". Bukan is for nouns.",
+        "ja": "tahu のような動詞には tidak を使います：saya tidak tahu。bukan は名詞用です。",
+        "ja_en": "Verbs like tahu take tidak: saya tidak tahu. bukan is for nouns."
+       },
+       "fix": "Maaf, saya tidak tahu siapa yang bercakap."
+      },
+      {
+       "text": "Awak siapa?",
+       "meaning": {
+        "en": "Awak siapa? = Who are you?; sounds suspicious and too familiar.",
+        "ja": "Awak siapa? ＝ あんた誰？疑っているようで、なれなれしい。",
+        "ja_en": "Awak siapa? = Who are you? Sounds suspicious and overfamiliar."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Understood, but awak and a bare question sound rude to a caller. Ask: \"Boleh saya tahu siapa yang bercakap?\"",
+        "ja": "意味は通じますが、awak と短い質問は電話の相手に失礼です。こう聞きましょう：Boleh saya tahu siapa yang bercakap?",
+        "ja_en": "It's understood, but awak and a short question are rude to a caller. Ask: Boleh saya tahu siapa yang bercakap?"
+       },
+       "fix": "Boleh saya tahu siapa yang bercakap?"
+      }
+     ]
+    },
+    {
+     "id": "mbc-l25",
+     "kind": "pair",
+     "band": 4,
+     "context": "Wrapping up a long online meeting",
+     "options": [
+      {
+       "text": "Memandangkan masa sudah suntuk, kita tamatkan mesyuarat ini di sini.",
+       "meaning": {
+        "en": "masa sudah suntuk = time is short; a formal, polite way to wrap up.",
+        "ja": "masa sudah suntuk ＝ 時間が迫っている。改まったていねいな締め方。",
+        "ja_en": "masa sudah suntuk = time is pressing. A formal, polite way to finish."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Memandangkan masa sudah suntuk, kita tamat mesyuarat ini di sini.",
+       "meaning": {
+        "en": "tamat = (it) ends; to end a meeting, it needs -kan: tamatkan.",
+        "ja": "tamat ＝ 終わる（自動詞）。会議を終えるには -kan：tamatkan。",
+        "ja_en": "tamat = ends (intransitive). To end a meeting you need -kan: tamatkan."
+       },
+       "verdict": "wrong",
+       "error": "affix",
+       "note": {
+        "en": "Tamat means it ends. With an object, add -kan: \"tamatkan mesyuarat ini\".",
+        "ja": "tamat は「終わる」です。目的語があれば -kan を付けます：tamatkan mesyuarat ini。",
+        "ja_en": "tamat means 'end' (by itself). With an object, add -kan: tamatkan mesyuarat ini."
+       },
+       "fix": "Memandangkan masa sudah suntuk, kita tamatkan mesyuarat ini di sini."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now speak for longer: two calls. Use the questions as a guide and check one detail in each call.",
+    "ja": "今度は長めに話しましょう：通話2本。質問を手がかりに、それぞれの通話で詳細を1つ確認します。",
+    "ja_en": "Now let's speak for longer: two calls. Use the questions as hints and confirm one detail in each call."
+   },
+   "teacher": {
+    "en": "Pairs sit back to back. The listener plays a bad line once (mumble a number). Swap roles for the second call.",
+    "ja": "ペアで背中合わせに座ります。聞き手は一度だけ回線が悪いふりをします（数字をもごもご言う）。2本目は役を交代します。",
+    "ja_en": "Pairs sit back to back. The listener pretends the line is bad just once (mumbles a number). Swap roles for the second call."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "mbc-f1",
+     "band": 3,
+     "task": {
+      "en": "Call a supplier, Encik Lim: some parts are late. Start the call, explain the problem, check the new delivery date and close politely.",
+      "ja": "仕入先のリムさんに電話しましょう：部品が遅れています。電話を始め、問題を説明し、新しい納品日を確認して、ていねいに終えます。",
+      "ja_en": "Let's call Mr Lim, a supplier: parts are late. Start the call, explain the problem, confirm the new delivery date, and finish politely."
+     },
+     "questions": [
+      "Bagaimanakah anda memperkenalkan diri dan menyatakan tujuan panggilan?",
+      "Bagaimanakah anda menyemak tarikh penghantaran yang baharu?",
+      "Bagaimanakah anda menamatkan panggilan itu?"
+     ],
+     "phrases": [
+      "Saya ... dari ...",
+      "Saya menelefon tentang...",
+      "Tadi Encik sebut ... atau ...?",
+      "Saya ulang, ya: ...",
+      "Terima kasih atas bantuan Encik. Jumpa lagi."
+     ],
+     "models": {
+      "2": "Selamat pagi, Encik Lim. Saya Kenji dari Sakura Electronics. Saya menelefon tentang alat ganti. Alat ganti itu belum sampai. Bila alat ganti itu akan sampai? 17 Mei? Baik. Terima kasih atas bantuan Encik. Jumpa lagi.",
+      "3": "Selamat pagi, Encik Lim. Saya Kenji dari Sakura Electronics. Saya menelefon tentang alat ganti untuk pesanan bulan April. Alat ganti itu belum sampai, dan kilang kami memerlukannya minggu ini. Tadi Encik sebut 17 atau 27 Mei? Saya ulang, ya: hari Isnin, 17 Mei. Terima kasih atas bantuan Encik. Saya akan hantar e-mel untuk pengesahan.",
+      "4": "Selamat pagi, Encik Lim. Saya Kenji Sato dari Sakura Electronics. Maaf mengganggu, Encik. Saya menelefon tentang alat ganti untuk pesanan bulan April, yang sepatutnya sampai minggu lepas. Kilang kami memerlukannya untuk pengeluaran minggu hadapan. Maaf, talian kurang jelas tadi. Encik sebut 17 atau 27 Mei? Biar saya ulang: alat ganti itu akan dihantar pada hari Isnin, 17 Mei. Terima kasih atas bantuan Encik. Pengesahannya akan saya hantar melalui e-mel petang ini."
+     }
+    },
+    {
+     "id": "mbc-f2",
+     "kind": "spot",
+     "band": 3,
+     "context": "Checking the new date",
+     "options": [
+      {
+       "text": "Jadi, alat ganti itu akan menghantar pada 17 Mei?",
+       "meaning": {
+        "en": "akan menghantar = will send (active); the parts are sent, so akan dihantar.",
+        "ja": "akan menghantar ＝ 送る（能動）。部品は送られる側なので akan dihantar。",
+        "ja_en": "akan menghantar = will send (active). The parts are being sent, so akan dihantar."
+       },
+       "verdict": "wrong",
+       "error": "passive",
+       "note": {
+        "en": "The parts are sent by someone, so use the di- passive: \"akan dihantar\".",
+        "ja": "部品は誰かに送られるので、di- の受け身を使います：akan dihantar。",
+        "ja_en": "The parts are sent by someone, so use the di- passive: akan dihantar."
+       },
+       "fix": "Jadi, alat ganti itu akan dihantar pada 17 Mei?"
+      },
+      {
+       "text": "Jadi, alat ganti itu akan dihantar pada 17 Mei?",
+       "meaning": {
+        "en": "akan dihantar = will be sent; di- because the parts are sent.",
+        "ja": "akan dihantar ＝ 送られる予定。部品は送られる側なので di-。",
+        "ja_en": "akan dihantar = will be sent. di- because the parts are what's sent."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Maksudnya, kita jangka alat ganti itu tiba pada 17 Mei, betul?",
+       "meaning": {
+        "en": "kita jangka = we expect; a careful way to read a date back.",
+        "ja": "kita jangka ＝ ～と見込む。日付を注意深く復唱する言い方。",
+        "ja_en": "kita jangka = we expect ~. A careful way to repeat a date back."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "mbc-f3",
+     "band": 4,
+     "task": {
+      "en": "A video call with your distributor in Penang. The connection is poor and you miss an important number. Ask for it again, check it, and sum up before you close.",
+      "ja": "ペナンの販売代理店とのビデオ通話。接続が悪く、大事な数字を聞き逃しました。もう一度頼み、確認し、まとめてから終えましょう。",
+      "ja_en": "A video call with a sales agent in Penang. The connection is bad and you missed an important number. Ask again, check it, and summarise before finishing."
+     },
+     "questions": [
+      "Apakah yang anda katakan apabila video tersekat?",
+      "Bagaimanakah anda menyemak nombor itu?",
+      "Bagaimanakah anda merumuskan perbincangan dan menamatkan panggilan?"
+     ],
+     "phrases": [
+      "Maaf, video Encik tersekat sebentar.",
+      "Suara Encik terputus tepat ketika...",
+      "Biar saya ulang: ...",
+      "Memandangkan masa sudah suntuk, ...",
+      "Terima kasih, dan maaf kerana mengambil masa Encik."
+     ],
+     "models": {
+      "2": "Maaf, video Encik tersekat. Boleh Encik ulang nombor itu? Lima ratus atau lima puluh? Lima ratus unit. Baik. Terima kasih, Encik. Jumpa lagi.",
+      "3": "Maaf, Encik, video Encik tersekat sebentar dan saya terlepas jumlahnya. Boleh Encik ulang? Lima ratus atau lima puluh unit? Saya ulang, ya: lima ratus unit untuk bulan Jun. Baik, terima kasih atas masa Encik. Saya akan hantar ringkasan melalui e-mel.",
+      "4": "Maaf, Encik, suara Encik terputus tepat ketika Encik menyebut jumlah pesanan. Boleh Encik terangkan sekali lagi? Lima ratus atau lima puluh unit? Biar saya ulang: lima ratus unit, untuk dihantar ke Pulau Pinang sebelum akhir bulan Jun. Memandangkan masa sudah suntuk, kita tamatkan di sini. Ringkasannya akan saya hantar petang ini. Terima kasih, dan maaf kerana mengambil masa Encik."
+     }
+    },
+    {
+     "id": "mbc-f4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Closing a call",
+     "options": [
+      {
+       "text": "Tolong bilang Encik Lim saya akan telefon lagi minggu depan.",
+       "meaning": {
+        "en": "bilang = count in Malay; 'tell' is Indonesian bilang, Malaysian beritahu.",
+        "ja": "bilang ＝ マレー語では「数える」。「言う」の bilang はインドネシア語で、マレーシアでは beritahu。",
+        "ja_en": "bilang = 'count' in Malay. bilang meaning 'tell' is Indonesian; in Malaysia, beritahu."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "In Malaysia, bilang means to count. To pass on a message, say \"beritahu\" or \"maklumkan kepada\".",
+        "ja": "マレーシアでは bilang は「数える」です。伝言を頼むときは beritahu か maklumkan kepada を使います。",
+        "ja_en": "In Malaysia bilang means 'count'. To pass on a message, use beritahu or maklumkan kepada."
+       },
+       "fix": "Tolong beritahu Encik Lim saya akan telefon lagi minggu depan."
+      },
+      {
+       "text": "Tolong beritahu Encik Lim saya akan telefon lagi minggu depan.",
+       "meaning": {
+        "en": "beritahu = tell, let someone know; takes the person directly.",
+        "ja": "beritahu ＝ 伝える、知らせる。人を直接とる。",
+        "ja_en": "beritahu = tell, let know. Takes the person directly."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Boleh tolong maklumkan kepada Encik Lim bahawa saya akan menghubungi beliau minggu hadapan?",
+       "meaning": {
+        "en": "maklumkan kepada ... bahawa = inform ... that; the office way to pass on a message.",
+        "ja": "maklumkan kepada ... bahawa ＝ ～に…と伝える。職場で伝言を頼む言い方。",
+        "ja_en": "maklumkan kepada ... bahawa = inform ~ that... The office way to pass on a message."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "Look back at today's phrases, then do the five-item exit check.",
+    "ja": "今日の表現をふり返ってから、5問の確認テストをしましょう。",
+    "ja_en": "Look back on today's expressions, then do the 5-question check test."
+   },
+   "teacher": {
+    "en": "Go back to the problem from the warm-up. Ask the room which phrase from today solves it.",
+    "ja": "ウォームアップで出た問題に戻りましょう。今日のどの表現で解決できるか、クラスに聞きます。",
+    "ja_en": "Go back to the problem from the warm-up. Ask the class which of today's expressions solves it."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "mbc-m2",
+     "title": {
+      "en": "Today's five rules",
+      "ja": "今日の5つのルール",
+      "ja_en": "Today's 5 rules"
+     },
+     "points": [
+      {
+       "en": "Start: \"Saya ... dari ... Boleh saya bercakap dengan...? Saya menelefon tentang...\" Boleh, not bisa.",
+       "ja": "始め：Saya ... dari ... Boleh saya bercakap dengan...? Saya menelefon tentang... bisa ではなく boleh。",
+       "ja_en": "Start: Saya ... dari ... Boleh saya bercakap dengan...? Saya menelefon tentang... boleh, not bisa."
+      },
+      {
+       "en": "Give the reason, then ask: \"Maaf, talian tidak jelas. Boleh Encik ulang sekali lagi?\" A voice is kedengaran.",
+       "ja": "理由を言ってから頼む：Maaf, talian tidak jelas. Boleh Encik ulang sekali lagi? 声は kedengaran。",
+       "ja_en": "Say the reason, then ask: Maaf, talian tidak jelas. Boleh Encik ulang sekali lagi? A voice is kedengaran."
+      },
+      {
+       "en": "Check numbers with two choices and read them back: \"Lima belas atau lima puluh? Saya ulang, ya: ...\"",
+       "ja": "数字は2択で確認して復唱する：Lima belas atau lima puluh? Saya ulang, ya: ...",
+       "ja_en": "Check numbers with two choices and repeat them: Lima belas atau lima puluh? Saya ulang, ya: ..."
+      },
+      {
+       "en": "No ke or kepada after telefon, hubungi or beritahu: \"telefon saya\", \"hubungi saya\". Owner and itu go last: nombor telefon saya, harga itu.",
+       "ja": "telefon・hubungi・beritahu の後に ke や kepada は不要：telefon saya、hubungi saya。持ち主と itu は最後：nombor telefon saya、harga itu。",
+       "ja_en": "No ke or kepada after telefon/hubungi/beritahu: telefon saya, hubungi saya. Owner and itu go last: nombor telefon saya, harga itu."
+      },
+      {
+       "en": "No bare orders: not \"Cakap perlahan\", but \"Maaf, Puan, boleh cakap perlahan sedikit?\"",
+       "ja": "むき出しの命令はしない：Cakap perlahan ではなく Maaf, Puan, boleh cakap perlahan sedikit?",
+       "ja_en": "No bare orders: not Cakap perlahan but Maaf, Puan, boleh cakap perlahan sedikit?"
+      }
+     ]
+    },
+    {
+     "id": "mbc-e1",
+     "kind": "pair",
+     "band": 2,
+     "context": "The line is bad",
+     "options": [
+      {
+       "text": "Maaf, boleh Encik ulang sekali lagi? Talian tidak jelas.",
+       "meaning": {
+        "en": "ulang sekali lagi = repeat once more; polite with maaf and boleh.",
+        "ja": "ulang sekali lagi ＝ もう一度繰り返す。maaf と boleh でていねいに。",
+        "ja_en": "ulang sekali lagi = repeat once more. Polite with maaf and boleh."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Maaf, bisa Encik ulang sekali lagi? Talian tidak jelas.",
+       "meaning": {
+        "en": "bisa = venom in Malay; for 'can', Malaysians say boleh.",
+        "ja": "bisa ＝ マレー語では「毒」。「できる」はマレーシアでは boleh。",
+        "ja_en": "bisa = 'poison' in Malay. For 'can', Malaysians say boleh."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "Bisa for 'can' is Indonesian; in Malaysia it means venom. Use boleh.",
+        "ja": "「できる」の bisa はインドネシア語で、マレーシアでは「毒」の意味です。boleh を使いましょう。",
+        "ja_en": "bisa for 'can' is Indonesian; in Malaysia it means 'poison'. Use boleh."
+       },
+       "fix": "Maaf, boleh Encik ulang sekali lagi? Talian tidak jelas."
+      }
+     ]
+    },
+    {
+     "id": "mbc-e2",
+     "kind": "pair",
+     "band": 3,
+     "context": "A client is speaking very fast",
+     "options": [
+      {
+       "text": "Maaf, Puan, boleh cakap perlahan sedikit? Saya mahu pastikan butirannya betul.",
+       "meaning": {
+        "en": "saya mahu pastikan = I want to make sure; a reason makes the request soft.",
+        "ja": "saya mahu pastikan ＝ 確かめたい。理由を添えると依頼がやわらぐ。",
+        "ja_en": "saya mahu pastikan = I want to make sure. Adding a reason softens the request."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Puan cakap terlalu laju.",
+       "meaning": {
+        "en": "terlalu laju = too fast; it blames the client, too direct.",
+        "ja": "terlalu laju ＝ 速すぎる。顧客を責めていて、直接的すぎる。",
+        "ja_en": "terlalu laju = too fast. It blames the customer; too direct."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Malay, but it sounds like a complaint. Ask with boleh and give your reason.",
+        "ja": "マレー語として正しいですが、文句に聞こえます。boleh で頼み、理由を添えましょう。",
+        "ja_en": "It's correct Malay, but sounds like a complaint. Ask with boleh and give your reason."
+       },
+       "fix": "Maaf, Puan, boleh cakap perlahan sedikit? Saya mahu pastikan butirannya betul."
+      }
+     ]
+    },
+    {
+     "id": "mbc-e3",
+     "kind": "choice",
+     "band": 3,
+     "context": "Checking a quantity",
+     "prompt": "Anda mahu semak kuantiti. Ayat mana yang sesuai?",
+     "options": [
+      {
+       "text": "Tadi Encik sebut lima belas atau lima puluh?",
+       "meaning": {
+        "en": "lima belas atau lima puluh = 15 or 50; two choices, quick to answer.",
+        "ja": "lima belas atau lima puluh ＝ 15か50か。2択なので答えやすい。",
+        "ja_en": "lima belas atau lima puluh = 15 or 50. Two choices; easy to answer."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya ulang, ya: satu, lima, lima belas?",
+       "meaning": {
+        "en": "saya ulang, ya = let me repeat; digit by digit avoids mistakes.",
+        "ja": "saya ulang, ya ＝ 復唱しますね。1桁ずつ言うと間違いを防げる。",
+        "ja_en": "saya ulang, ya = I'll repeat it. Saying digit by digit prevents mistakes."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Jadi, Encik perlukan lima belas kotak-kotak?",
+       "meaning": {
+        "en": "lima belas kotak-kotak = plural twice; with a number, just kotak.",
+        "ja": "lima belas kotak-kotak ＝ 複数を二重に表示。数字があれば kotak だけ。",
+        "ja_en": "lima belas kotak-kotak = plural marked twice. With a number, just kotak."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "A number already shows more than one: \"lima belas kotak\".",
+        "ja": "数字だけで複数だとわかります：lima belas kotak。",
+        "ja_en": "The number alone shows it's plural: lima belas kotak."
+       },
+       "fix": "Jadi, Encik perlukan lima belas kotak?"
+      }
+     ]
+    },
+    {
+     "id": "mbc-e4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Leaving a message",
+     "options": [
+      {
+       "text": "Tolong minta beliau telefon ke saya petang ini.",
+       "meaning": {
+        "en": "telefon ke saya = phone to me; telefon takes the person directly.",
+        "ja": "telefon ke saya ＝ 私へ電話する。telefon は人を直接とる。",
+        "ja_en": "telefon ke saya = phone to me. telefon takes the person directly."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "No ke before a person: \"telefon saya\". Ke is only for places.",
+        "ja": "人の前に ke は付けません：telefon saya。ke は場所だけです。",
+        "ja_en": "Don't put ke before a person: telefon saya. ke is only for places."
+       },
+       "fix": "Tolong minta beliau telefon saya petang ini."
+      },
+      {
+       "text": "Tolong minta beliau telefon saya petang ini.",
+       "meaning": {
+        "en": "minta beliau telefon = ask him to call; beliau is the respectful 'he'.",
+        "ja": "minta beliau telefon ＝ 電話するよう頼む。beliau は敬意のある「彼」。",
+        "ja_en": "minta beliau telefon = ask him to phone. beliau is the respectful 'he'."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Boleh minta beliau hubungi saya semula petang ini?",
+       "meaning": {
+        "en": "hubungi saya semula = get back to me; hubungi takes the person directly.",
+        "ja": "hubungi saya semula ＝ 折り返し連絡する。hubungi は人を直接とる。",
+        "ja_en": "hubungi saya semula = contact me back. hubungi takes the person directly."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mbc-e5",
+     "kind": "slip",
+     "band": 3,
+     "context": "Ending a call with a supplier, Encik Lim",
+     "options": [
+      {
+       "text": "Terima kasih atas bantuan Encik, Encik Lim.",
+       "meaning": {
+        "en": "atas bantuan = for the help; atas before a noun.",
+        "ja": "atas bantuan ＝ お手伝いに対して。名詞の前は atas。",
+        "ja_en": "atas bantuan = for the help. atas before a noun."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Tarikh itu akan saya sahkan melalui e-mel.",
+       "meaning": {
+        "en": "akan saya sahkan = I will confirm (passive); saya + root, no di-.",
+        "ja": "akan saya sahkan ＝ 私が確認します（受け身）。saya＋語根で di- は付けない。",
+        "ja_en": "akan saya sahkan = I'll confirm it (passive). saya + root; no di-."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Kalau ada perubahan, sila hubungi kepada saya.",
+       "meaning": {
+        "en": "hubungi kepada = -i plus kepada; -i already links the person: hubungi saya.",
+        "ja": "hubungi kepada ＝ -i と kepada の重複。-i が人をつなぐ：hubungi saya。",
+        "ja_en": "hubungi kepada = -i and kepada together. -i already links the person: hubungi saya."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Hubungi takes the person directly: \"sila hubungi saya\".",
+        "ja": "hubungi は人を直接とります：sila hubungi saya。",
+        "ja_en": "hubungi takes the person directly: sila hubungi saya."
+       },
+       "fix": "Kalau ada perubahan, sila hubungi saya."
+      },
+      {
+       "text": "Jumpa lagi, Encik.",
+       "meaning": {
+        "en": "jumpa lagi = see you again; a friendly goodbye on the phone.",
+        "ja": "jumpa lagi ＝ ではまた。電話での親しみのある別れのあいさつ。",
+        "ja_en": "jumpa lagi = see you again. A friendly goodbye on the phone."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "に in 私に連絡してください feels like kepada, so it slips in after hubungi. The -i ending already does that job.",
+      "ja": "「私に連絡してください」の「に」が kepada のように感じられ、hubungi の後に入りがちです。語尾の -i がすでにその役目をしています。",
+      "ja_en": "The ni in 'please contact me' feels like kepada, so it gets put after hubungi. The -i ending already does that job."
+     }
+    }
+   ]
+  }
+ ]
+}

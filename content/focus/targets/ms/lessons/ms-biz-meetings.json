@@ -1,0 +1,1735 @@
+{
+ "id": "ms-biz-meetings",
+ "group": "business",
+ "icon": "👥",
+ "order": 4,
+ "title": {
+  "en": "Meetings: opinions and actions",
+  "ja": "会議：意見とアクション",
+  "ja_en": "Meetings: opinions and actions",
+  "ms": "Mesyuarat: pendapat dan tindakan"
+ },
+ "summary": {
+  "en": "Take part in a meeting in Malay: open it, give your view, agree and disagree politely, and close with clear actions. Set in a Japanese company's office in Malaysia.",
+  "ja": "マレー語で会議に参加します：会議を始め、意見を言い、ていねいに賛成・反対し、はっきりしたアクションで締めくくります。舞台はマレーシアにある日系企業のオフィスです。",
+  "ja_en": "Take part in a meeting in Malay: start the meeting, say your opinion, politely agree and disagree, and close with clear actions. The setting is the office of a Japanese company in Malaysia.",
+  "ms": "Mengambil bahagian dalam mesyuarat dalam bahasa Melayu: buka mesyuarat, beri pandangan, setuju dan tidak setuju dengan sopan, dan tutup dengan tindakan yang jelas. Latarnya pejabat syarikat Jepun di Malaysia."
+ },
+ "goal": {
+  "en": "Take part in a team meeting in Malay: give your view, disagree without sounding rude, and sum up who will do what by when.",
+  "ja": "マレー語でチーム会議に参加し、意見を言い、失礼に聞こえずに反対し、誰が何をいつまでにするかをまとめられる。",
+  "ja_en": "You can take part in a team meeting in Malay, say your opinion, disagree without sounding rude, and summarise who does what by when.",
+  "ms": "Mengambil bahagian dalam mesyuarat pasukan dalam bahasa Melayu: beri pandangan, tidak setuju tanpa kedengaran kasar, dan rumuskan siapa buat apa dan bila."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Talk about the meetings you have at work, in Malay. Then two quick pairs and one opening with a slip.",
+    "ja": "仕事での会議についてマレー語で話しましょう。そのあと短い2択2問と、ミスが1つある会議の始め方です。",
+    "ja_en": "Let's talk in Malay about meetings at work. After that, two short two-choice questions and a meeting opening with one mistake."
+   },
+   "teacher": {
+    "en": "Ask two or three learners who chairs their meetings and how they start. Note one real opening line to come back to.",
+    "ja": "2〜3人に、会議を誰が進めるか、どう始まるかを聞きましょう。実際の始め方を1つメモして、あとで使います。",
+    "ja_en": "Ask two or three people who runs their meetings and how they start. Note down one real way of starting and use it later."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "mbm-w1",
+     "band": 2,
+     "task": {
+      "en": "Meetings at work. Answer the three questions in Malay, with examples.",
+      "ja": "仕事での会議。3つの質問にマレー語で、例を挙げて答えましょう。",
+      "ja_en": "Meetings at work. Let's answer the three questions in Malay, giving examples."
+     },
+     "questions": [
+      "Mesyuarat apa yang anda ada dalam seminggu?",
+      "Siapa yang biasanya mempengerusikan mesyuarat itu, dan bagaimana ia bermula?",
+      "Adakah mudah bagi anda memberi pendapat dalam bahasa Melayu? Kenapa?"
+     ],
+     "phrases": [
+      "Biasanya kami ada...",
+      "Mesyuarat itu dipengerusikan oleh...",
+      "Mesyuarat bermula dengan...",
+      "Saya rasa susah untuk..."
+     ],
+     "models": {
+      "2": "Kami ada mesyuarat pasukan setiap hari Isnin. Pengurus saya mempengerusikan mesyuarat itu. Mesyuarat bermula dengan keputusan minggu lepas. Saya rasa susah untuk memberi pendapat, kerana orang bercakap dengan cepat.",
+      "3": "Biasanya kami ada mesyuarat pengeluaran pada hari Isnin dan panggilan dengan Osaka pada hari Khamis. Kedua-duanya dipengerusikan oleh pengurus saya, dan selalunya bermula dengan angka minggu lepas. Saya rasa susah untuk mencelah apabila semua orang bercakap dengan cepat, jadi saya sediakan satu atau dua perkara dahulu.",
+      "4": "Hampir setiap minggu ada mesyuarat pengeluaran pada hari Isnin dan panggilan dengan ibu pejabat di Osaka pada hari Khamis. Kedua-duanya dipengerusikan oleh pengurus saya dan dimulakan dengan semakan ringkas angka minggu lepas. Memberi pandangan dalam bahasa Melayu semakin mudah bagi saya, tetapi saya masih berasa sukar untuk mencelah apabila perbincangan bergerak pantas, jadi saya biasanya menyediakan satu dua perkara terlebih dahulu."
+     }
+    },
+    {
+     "id": "mbm-l01",
+     "kind": "pair",
+     "band": 2,
+     "context": "Opening the weekly meeting",
+     "options": [
+      {
+       "text": "Boleh kita mulakan? Pertama, mari kita lihat agenda hari ini.",
+       "meaning": {
+        "en": "agenda hari ini = today's agenda; the time word comes after the noun.",
+        "ja": "agenda hari ini＝今日の議題。時を表す語は名詞の後に置く。",
+        "ja_en": "agenda hari ini = today's agenda. The word for time is placed after the noun."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Boleh kita mulakan? Pertama, mari kita lihat hari ini agenda.",
+       "meaning": {
+        "en": "hari ini agenda = Japanese order (今日の議題); Malay puts the noun first: agenda hari ini.",
+        "ja": "hari ini agenda＝日本語の語順（今日の議題）。マレー語は名詞が先：agenda hari ini。",
+        "ja_en": "hari ini agenda = Japanese word order ('today's agenda'). Malay puts the noun first: agenda hari ini."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "In Malay the describing word follows the noun: \"agenda hari ini\", the reverse of 今日の議題.",
+        "ja": "マレー語では説明する語が名詞の後に来ます：agenda hari ini。「今日の議題」とは逆です。",
+        "ja_en": "In Malay the describing word comes after the noun: agenda hari ini. The reverse of 'today's agenda'."
+       },
+       "fix": "Boleh kita mulakan? Pertama, mari kita lihat agenda hari ini."
+      }
+     ]
+    },
+    {
+     "id": "mbm-l02",
+     "kind": "pair",
+     "band": 2,
+     "context": "Giving your view on a delay",
+     "options": [
+      {
+       "text": "Pada pendapat saya, kita patut tunggu keputusan ujian.",
+       "meaning": {
+        "en": "pada pendapat saya = in my opinion; the owner saya comes after pendapat.",
+        "ja": "pada pendapat saya＝私の意見では。持ち主の saya は pendapat の後。",
+        "ja_en": "pada pendapat saya = in my opinion. The owner saya comes after pendapat."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Pada saya pendapat, kita patut tunggu keputusan ujian.",
+       "meaning": {
+        "en": "saya pendapat = owner first, as in 私の意見; Malay says pendapat saya.",
+        "ja": "saya pendapat＝「私の意見」のように持ち主が先。マレー語では pendapat saya。",
+        "ja_en": "saya pendapat = owner first, like 'my opinion'. In Malay it is pendapat saya."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "The owner goes after the noun in Malay: \"pada pendapat saya\" (in my opinion).",
+        "ja": "マレー語では持ち主を名詞の後に置きます：pada pendapat saya（私の意見では）。",
+        "ja_en": "In Malay the owner is placed after the noun: pada pendapat saya (in my opinion)."
+       },
+       "fix": "Pada pendapat saya, kita patut tunggu keputusan ujian."
+      }
+     ]
+    },
+    {
+     "id": "mbm-l03",
+     "kind": "slip",
+     "band": 2,
+     "context": "Kenji opens a project meeting",
+     "options": [
+      {
+       "text": "Selamat pagi, semua. Terima kasih kerana hadir.",
+       "meaning": {
+        "en": "terima kasih kerana hadir = thank you for coming; kerana + verb gives the reason.",
+        "ja": "terima kasih kerana hadir＝お集まりいただきありがとうございます。kerana＋動詞で理由。",
+        "ja_en": "terima kasih kerana hadir = thank you for coming. kerana + verb gives the reason."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Ini semakan pertama kita untuk projek Pulau Pinang.",
+       "meaning": {
+        "en": "semakan pertama = first review; pertama follows the noun it counts.",
+        "ja": "semakan pertama＝最初の確認会議。pertama は名詞の後に置く。",
+        "ja_en": "semakan pertama = first review. pertama is placed after the noun."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Cik Aisyah, boleh terang jadual projek dahulu?",
+       "meaning": {
+        "en": "terang = bright, clear (an adjective); to explain something, say terangkan.",
+        "ja": "terang＝明るい・はっきりした（形容詞）。何かを説明するなら terangkan。",
+        "ja_en": "terang = bright, clear (adjective). To explain something, say terangkan."
+       },
+       "verdict": "wrong",
+       "error": "affix",
+       "note": {
+        "en": "Terang alone means 'clear'. Add -kan for 'explain': \"boleh terangkan jadual projek dahulu?\"",
+        "ja": "terang だけでは「はっきりした」です。「説明する」には -kan を付けます：boleh terangkan jadual projek dahulu?",
+        "ja_en": "terang alone means 'clear'. For 'explain', add -kan: boleh terangkan jadual projek dahulu?"
+       },
+       "fix": "Cik Aisyah, boleh terangkan jadual projek dahulu?"
+      },
+      {
+       "text": "Selepas itu, kita bincangkan bajet.",
+       "meaning": {
+        "en": "bincangkan bajet = discuss the budget; -kan lets the verb take bajet directly.",
+        "ja": "bincangkan bajet＝予算について話し合う。-kan で bajet を直接目的語にとれる。",
+        "ja_en": "bincangkan bajet = discuss the budget. With -kan, bajet can be the direct object."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese 説明する is one word for 'explain'. Malay terang only means 'clear'; the verb needs -kan: terangkan.",
+      "ja": "日本語の「説明する」は1語ですが、マレー語の terang は「はっきりした」だけの意味です。動詞にするには -kan が必要です：terangkan。",
+      "ja_en": "Japanese 'setsumei suru' is one word, but Malay terang only means 'clear'. To make it a verb, -kan is needed: terangkan."
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Listen to a production meeting. Notice the highlighted phrases, then check what you noticed.",
+    "ja": "生産会議を聞きましょう。色のついた表現に注目してから、気づいたことを確認します。",
+    "ja_en": "Let's listen to a production meeting. Pay attention to the coloured expressions, then check what you noticed."
+   },
+   "teacher": {
+    "en": "Play the meeting (P). Ask: how does Encik Ravi disagree without sounding rude? What are the two actions at the end?",
+    "ja": "会議を再生（P）して「Ravi さんは失礼にならずにどう反対している？最後の2つのアクションは？」と聞きましょう。",
+    "ja_en": "Play the meeting (P) and ask 'How does Mr Ravi disagree without being rude? What are the two actions at the end?'"
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "mbm-m1",
+     "title": {
+      "en": "A weekly production meeting at Aozora Electronics",
+      "ja": "アオゾラ・エレクトロニクスの週1回の生産会議",
+      "ja_en": "A once-a-week production meeting at Aozora Electronics"
+     },
+     "lines": [
+      {
+       "speaker": "Puan Tan",
+       "text": "**Boleh kita mulakan?** **Tujuan utama mesyuarat hari ini adalah untuk** memilih pelan syif baharu."
+      },
+      {
+       "speaker": "Puan Tan",
+       "text": "Encik Kenji, **apa pandangan Encik**?"
+      },
+      {
+       "speaker": "Kenji",
+       "text": "**Pada pendapat saya**, dua syif sudah cukup sehingga bulan Mac."
+      },
+      {
+       "speaker": "Encik Ravi",
+       "text": "**Saya faham maksud Encik Kenji, tetapi** pesanan dari Osaka semakin bertambah."
+      },
+      {
+       "speaker": "Yuki",
+       "text": "**Saya setuju dengan** Encik Ravi. **Boleh kita** lihat semula angka pesanan?"
+      },
+      {
+       "speaker": "Puan Tan",
+       "text": "Cadangan yang baik. **Jadi, sebagai rumusan:** Encik Ravi **akan** menghantar angka itu **selewat-lewatnya** hari Khamis, dan kita **akan** membuat keputusan pada hari Jumaat."
+      }
+     ],
+     "points": [
+      {
+       "en": "Open and give the aim: \"Boleh kita mulakan? Tujuan utama mesyuarat hari ini adalah untuk...\"",
+       "ja": "始めて目的を言う：Boleh kita mulakan? Tujuan utama mesyuarat hari ini adalah untuk...",
+       "ja_en": "Start and say the purpose: Boleh kita mulakan? Tujuan utama mesyuarat hari ini adalah untuk..."
+      },
+      {
+       "en": "Ask for a view with the title as 'you': \"Apa pandangan Encik?\", \"Bagaimana pendapat Puan?\"",
+       "ja": "敬称を「あなた」として使い意見を求める：Apa pandangan Encik?、Bagaimana pendapat Puan?",
+       "ja_en": "Ask for opinions using the honorific as 'you': Apa pandangan Encik?, Bagaimana pendapat Puan?"
+      },
+      {
+       "en": "Give a view: \"Pada pendapat saya,...\", \"Bagi saya,...\", \"Saya rasa kita patut...\"",
+       "ja": "意見を言う：Pada pendapat saya,...、Bagi saya,...、Saya rasa kita patut...",
+       "ja_en": "Say your opinion: Pada pendapat saya,..., Bagi saya,..., Saya rasa kita patut..."
+      },
+      {
+       "en": "Disagree politely: show you listened, then add tetapi: \"Saya faham maksud Encik, tetapi...\"",
+       "ja": "ていねいに反対する：聞いたことを示してから tetapi を続ける：Saya faham maksud Encik, tetapi...",
+       "ja_en": "Disagree politely: show you listened, then continue with tetapi: Saya faham maksud Encik, tetapi..."
+      },
+      {
+       "en": "Close with actions: who, what and by when: \"Encik Ravi akan menghantar angka itu selewat-lewatnya hari Khamis.\"",
+       "ja": "アクションで締める：誰が、何を、いつまでに：Encik Ravi akan menghantar angka itu selewat-lewatnya hari Khamis.",
+       "ja_en": "Close with actions: who, what, by when: Encik Ravi akan menghantar angka itu selewat-lewatnya hari Khamis."
+      }
+     ]
+    },
+    {
+     "id": "mbm-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "Puan Tan asks what you think of her plan",
+     "prompt": "Ayat mana yang sesuai untuk tidak bersetuju dengan pengurus anda?",
+     "options": [
+      {
+       "text": "Saya kurang pasti. Boleh kita lihat kos dahulu?",
+       "meaning": {
+        "en": "kurang pasti = not quite sure; a soft 'no', and the question keeps the talk open.",
+        "ja": "kurang pasti＝あまり確かではない。やわらかい反対で、質問により話し合いが続く。",
+        "ja_en": "kurang pasti = not very sure. A soft no, and the question keeps the discussion going."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya faham maksud Puan, tetapi saya rasa kosnya mungkin terlalu tinggi.",
+       "meaning": {
+        "en": "saya faham maksud Puan, tetapi = I see your point, but; listen first, then disagree.",
+        "ja": "saya faham maksud Puan, tetapi＝おっしゃることはわかりますが。まず受け止めてから反対する。",
+        "ja_en": "saya faham maksud Puan, tetapi = I understand what you mean, but. Accept first, then disagree."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Saya menghargai cadangan Puan, namun saya kurang yakin sama ada kita mampu menanggung kosnya tahun ini.",
+       "meaning": {
+        "en": "menghargai ..., namun = I appreciate ..., however; a formal, careful way to raise a doubt.",
+        "ja": "menghargai ..., namun＝〜はありがたいのですが、しかし。疑問を慎重に示すフォーマルな言い方。",
+        "ja_en": "menghargai ..., namun = I appreciate ..., however. A formal, careful way of raising a doubt."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Tidak, itu salah. Kosnya terlalu tinggi.",
+       "meaning": {
+        "en": "itu salah = that's wrong; correct Malay, but far too blunt to say to your manager.",
+        "ja": "itu salah＝それは間違いです。正しいマレー語だが、上司にはストレートすぎる。",
+        "ja_en": "itu salah = that is wrong. Correct Malay, but too straight for your boss."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but \"Itu salah\" sounds rude to a manager. Show you listened first: \"Saya faham maksud Puan, tetapi...\"",
+        "ja": "文法は正しいですが、上司に Itu salah は失礼に聞こえます。まず受け止めましょう：Saya faham maksud Puan, tetapi...",
+        "ja_en": "The grammar is correct, but Itu salah sounds rude to a boss. First show you listened: Saya faham maksud Puan, tetapi..."
+       },
+       "fix": "Saya faham maksud Puan, tetapi saya rasa kosnya terlalu tinggi."
+      }
+     ]
+    },
+    {
+     "id": "mbm-l05",
+     "kind": "pair",
+     "band": 2,
+     "context": "Agreeing with a colleague",
+     "options": [
+      {
+       "text": "Saya setuju dengan Encik Ravi. Pesanan semakin bertambah.",
+       "meaning": {
+        "en": "setuju dengan = agree with; dengan before the person or idea you agree with.",
+        "ja": "setuju dengan＝〜に賛成する。賛成する人や考えの前に dengan。",
+        "ja_en": "setuju dengan = agree with. dengan before the person or idea you agree with."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya setuju kepada Encik Ravi. Pesanan semakin bertambah.",
+       "meaning": {
+        "en": "setuju kepada = a copy of 〜に賛成; setuju takes dengan, not kepada.",
+        "ja": "setuju kepada＝「〜に賛成」の直訳。setuju は kepada ではなく dengan をとる。",
+        "ja_en": "setuju kepada = a literal copy of 'ni sansei'. setuju takes dengan, not kepada."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Setuju takes dengan: \"setuju dengan Encik Ravi\". Kepada is for giving or saying something to someone.",
+        "ja": "setuju は dengan をとります：setuju dengan Encik Ravi。kepada は人に何かを渡す・言うときに使います。",
+        "ja_en": "setuju takes dengan: setuju dengan Encik Ravi. kepada is used when giving or saying something to a person."
+       },
+       "fix": "Saya setuju dengan Encik Ravi. Pesanan semakin bertambah."
+      }
+     ]
+    },
+    {
+     "id": "mbm-l06",
+     "kind": "spot",
+     "band": 2,
+     "context": "Asking a colleague for an opinion",
+     "options": [
+      {
+       "text": "Encik Kenji, apa pendapat Encik kepada pelan syif baharu?",
+       "meaning": {
+        "en": "pendapat kepada = 'opinion to'; an opinion is tentang (about) something.",
+        "ja": "pendapat kepada＝「〜に対する意見」の直訳。意見は tentang（〜について）を使う。",
+        "ja_en": "pendapat kepada = a literal 'opinion towards'. For opinions, use tentang (about)."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "An opinion is \"tentang\" (about) something, not \"kepada\": \"apa pendapat Encik tentang pelan syif baharu?\"",
+        "ja": "意見は kepada ではなく tentang（〜について）を使います：apa pendapat Encik tentang pelan syif baharu?",
+        "ja_en": "For an opinion use tentang (about), not kepada: apa pendapat Encik tentang pelan syif baharu?"
+       },
+       "fix": "Encik Kenji, apa pendapat Encik tentang pelan syif baharu?"
+      },
+      {
+       "text": "Encik Kenji, apa pendapat Encik tentang pelan syif baharu?",
+       "meaning": {
+        "en": "pendapat Encik tentang = your opinion about; Encik is the polite 'you'.",
+        "ja": "pendapat Encik tentang＝〜についてのあなたの意見。Encik が丁寧な「あなた」。",
+        "ja_en": "pendapat Encik tentang = your opinion about ~. Encik is the polite 'you'."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Encik Kenji, bagaimana pandangan Encik mengenai pelan syif baharu ini?",
+       "meaning": {
+        "en": "pandangan ... mengenai = view on; mengenai is a slightly more formal tentang.",
+        "ja": "pandangan ... mengenai＝〜に関する見解。mengenai は tentang より少しフォーマル。",
+        "ja_en": "pandangan ... mengenai = view concerning ~. mengenai is a little more formal than tentang."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mbm-l07",
+     "kind": "slip",
+     "band": 3,
+     "context": "Puan Tan closes the meeting",
+     "options": [
+      {
+       "text": "Jadi, sebagai rumusan, kita kekalkan dua syif sehingga bulan Mac.",
+       "meaning": {
+        "en": "sebagai rumusan = to sum up; it signals the short summary at the end.",
+        "ja": "sebagai rumusan＝まとめると。最後の短いまとめの合図。",
+        "ja_en": "sebagai rumusan = to summarise. The signal for the short summary at the end."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Encik Ravi akan menghantar angka pesanan sebelum hari Khamis.",
+       "meaning": {
+        "en": "akan ... sebelum hari Khamis = will ... before Thursday; an action with an owner and a deadline.",
+        "ja": "akan ... sebelum hari Khamis＝木曜日までに〜する。担当者と期限のあるアクション。",
+        "ja_en": "akan ... sebelum hari Khamis = will do ~ by Thursday. An action with a person in charge and a deadline."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Kita memerlukan dua mesyuarat-mesyuarat lagi sebelum membuat keputusan.",
+       "meaning": {
+        "en": "dua mesyuarat-mesyuarat = number plus doubling; after a number, keep one form: dua mesyuarat.",
+        "ja": "dua mesyuarat-mesyuarat＝数＋重ね語。数の後は1つの形のまま：dua mesyuarat。",
+        "ja_en": "dua mesyuarat-mesyuarat = number + doubled word. After a number, use the single form: dua mesyuarat."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "After a number, Malay does not double the noun: \"dua mesyuarat lagi\".",
+        "ja": "マレー語では数の後で名詞を重ねません：dua mesyuarat lagi。",
+        "ja_en": "In Malay, a noun is not doubled after a number: dua mesyuarat lagi."
+       },
+       "fix": "Kita memerlukan dua mesyuarat lagi sebelum membuat keputusan."
+      },
+      {
+       "text": "Terima kasih, semua. Kita jumpa lagi pada hari Jumaat depan.",
+       "meaning": {
+        "en": "pada hari Jumaat = on Friday; pada for days and times.",
+        "ja": "pada hari Jumaat＝金曜日に。曜日や時間には pada。",
+        "ja_en": "pada hari Jumaat = on Friday. pada for days and times."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese marks no plural, so learners treat doubling like English -s and add it after numbers. One marker is enough: dua mesyuarat.",
+      "ja": "日本語には複数形がないため、重ね語を英語の -s のように考え、数の後にも付けがちです。印は1つで十分です：dua mesyuarat。",
+      "ja_en": "Japanese has no plural form, so learners think of doubling like English -s and add it after numbers too. One marker is enough: dua mesyuarat."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Eighteen short items: opening, giving your view, agreeing, disagreeing, keeping on track and summing up. Read every explanation, even when you are right.",
+    "ja": "短い問題が18問：始め方、意見、賛成、反対、話を戻す、まとめる。正解のときも、説明は全部読みましょう。",
+    "ja_en": "18 short questions: opening, opinions, agreeing, disagreeing, getting back on track, summarising. Even when you're right, read all the explanations."
+   },
+   "teacher": {
+    "en": "After each \"too blunt\" answer, ask the room for a softer Malay version before you reveal the fix.",
+    "ja": "「ストレートすぎる」答えのあとは、修正を見せる前に、もっとやわらかいマレー語の言い方をクラスに考えてもらいましょう。",
+    "ja_en": "After each 'too straight' answer, before showing the correction, have the class think of a softer way to say it in Malay."
+   },
+   "steps": [
+    {
+     "id": "mbm-l08",
+     "kind": "choice",
+     "band": 2,
+     "context": "Starting a meeting with a client",
+     "prompt": "Pembukaan mana yang sesuai?",
+     "options": [
+      {
+       "text": "Selamat pagi, semua. Mari kita mulakan.",
+       "meaning": {
+        "en": "mari kita mulakan = let's begin; a short, clear way to start.",
+        "ja": "mari kita mulakan＝始めましょう。短くはっきりした始め方。",
+        "ja_en": "mari kita mulakan = let's start. A short, clear way to begin."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Terima kasih kerana hadir. Tujuan mesyuarat hari ini adalah untuk menyemak jadual projek.",
+       "meaning": {
+        "en": "tujuan ... adalah untuk = the purpose ... is to; it says why you are meeting.",
+        "ja": "tujuan ... adalah untuk＝〜の目的は…することです。会議の目的を言う。",
+        "ja_en": "tujuan ... adalah untuk = the purpose of ~ is to …. Says the purpose of the meeting."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Terima kasih kerana meluangkan masa. Saya berharap kita dapat mencapai persetujuan tentang jadual projek hari ini.",
+       "meaning": {
+        "en": "mencapai persetujuan = reach agreement; a formal way to state the aim.",
+        "ja": "mencapai persetujuan＝合意に達する。目的を言うフォーマルな表現。",
+        "ja_en": "mencapai persetujuan = reach an agreement. A formal expression for stating the aim."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Selamat pagi, semua. Mesyuarat ini bukan lama, hanya tiga puluh minit.",
+       "meaning": {
+        "en": "bukan lama = 'not long' with bukan; lama is an adjective, so use tidak.",
+        "ja": "bukan lama＝bukan を使った「長くない」。lama は形容詞なので tidak を使う。",
+        "ja_en": "bukan lama = 'not long' using bukan. lama is an adjective, so use tidak."
+       },
+       "verdict": "wrong",
+       "error": "negation",
+       "note": {
+        "en": "Use tidak with adjectives and verbs, bukan with nouns: \"Mesyuarat ini tidak lama.\"",
+        "ja": "形容詞と動詞には tidak、名詞には bukan を使います：Mesyuarat ini tidak lama.",
+        "ja_en": "Use tidak for adjectives and verbs, bukan for nouns: Mesyuarat ini tidak lama."
+       },
+       "fix": "Selamat pagi, semua. Mesyuarat ini tidak lama, hanya tiga puluh minit."
+      }
+     ]
+    },
+    {
+     "id": "mbm-l09",
+     "kind": "pair",
+     "band": 2,
+     "context": "Interrupting in a meeting with a client",
+     "options": [
+      {
+       "text": "Maaf mencelah, boleh saya tambah sedikit?",
+       "meaning": {
+        "en": "maaf mencelah = sorry to interrupt; apologise, then ask to speak.",
+        "ja": "maaf mencelah＝お話し中すみません。謝ってから発言を求める。",
+        "ja_en": "maaf mencelah = sorry to cut in. Apologise, then ask to speak."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Tunggu. Saya nak cakap sesuatu.",
+       "meaning": {
+        "en": "tunggu = wait; a bare order, good Malay but too blunt in front of a client.",
+        "ja": "tunggu＝待って。むき出しの命令で、正しいが顧客の前ではストレートすぎる。",
+        "ja_en": "tunggu = wait. A bare order; correct but too straight in front of a client."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Malay, but \"Tunggu\" is an order. Apologise and ask: \"Maaf mencelah, boleh saya tambah sesuatu?\"",
+        "ja": "正しいマレー語ですが、Tunggu は命令です。謝ってから頼みましょう：Maaf mencelah, boleh saya tambah sesuatu?",
+        "ja_en": "Correct Malay, but Tunggu is an order. Apologise and then ask: Maaf mencelah, boleh saya tambah sesuatu?"
+       },
+       "fix": "Maaf mencelah, boleh saya tambah sesuatu?"
+      }
+     ]
+    },
+    {
+     "id": "mbm-l10",
+     "kind": "spot",
+     "band": 3,
+     "context": "Giving your view on a new supplier",
+     "options": [
+      {
+       "text": "Pada pendapat saya, kita patut pilih pembekal dari Johor. Bulan lepas mereka akan menghantar tepat pada masanya setiap minggu.",
+       "meaning": {
+        "en": "akan menghantar = will deliver; bulan lepas is past, so drop akan.",
+        "ja": "akan menghantar＝配送する予定だ。bulan lepas は過去なので akan は付けない。",
+        "ja_en": "akan menghantar = will deliver. bulan lepas is the past, so don't add akan."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "Akan is for the future. \"Bulan lepas\" already says past: \"Bulan lepas mereka menghantar tepat pada masanya.\"",
+        "ja": "akan は未来に使います。bulan lepas が過去を示しています：Bulan lepas mereka menghantar tepat pada masanya.",
+        "ja_en": "akan is used for the future. bulan lepas already shows the past: Bulan lepas mereka menghantar tepat pada masanya."
+       },
+       "fix": "Pada pendapat saya, kita patut pilih pembekal dari Johor. Bulan lepas mereka menghantar tepat pada masanya setiap minggu."
+      },
+      {
+       "text": "Pada pendapat saya, kita patut pilih pembekal dari Johor. Bulan lepas mereka menghantar tepat pada masanya setiap minggu.",
+       "meaning": {
+        "en": "tepat pada masanya = on time; bulan lepas shows the past, so no time word is needed.",
+        "ja": "tepat pada masanya＝時間どおりに。bulan lepas で過去がわかるので時の語は不要。",
+        "ja_en": "tepat pada masanya = on time. bulan lepas shows the past, so no time word is needed."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya lebih cenderung kepada pembekal dari Johor. Sejak bulan Jun, mereka sentiasa menghantar tepat pada masanya.",
+       "meaning": {
+        "en": "lebih cenderung kepada = lean towards; a softer way to give a preference.",
+        "ja": "lebih cenderung kepada＝〜のほうに傾いている。好みをやわらかく言う表現。",
+        "ja_en": "lebih cenderung kepada = lean more towards ~. A soft way of stating a preference."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mbm-l11",
+     "kind": "choice",
+     "band": 2,
+     "context": "Agreeing in a meeting",
+     "prompt": "Cara mana yang sesuai untuk bersetuju?",
+     "options": [
+      {
+       "text": "Saya setuju. Itu idea yang baik.",
+       "meaning": {
+        "en": "idea yang baik = a good idea; yang links the noun and its adjective.",
+        "ja": "idea yang baik＝よい考え。yang が名詞と形容詞をつなぐ。",
+        "ja_en": "idea yang baik = a good idea. yang links the noun and the adjective."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya sangat bersetuju dengan cadangan itu.",
+       "meaning": {
+        "en": "sangat bersetuju = strongly agree; bersetuju is the more formal setuju.",
+        "ja": "sangat bersetuju＝大賛成です。bersetuju は setuju よりフォーマル。",
+        "ja_en": "sangat bersetuju = strongly agree. bersetuju is more formal than setuju."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Saya sependapat dengan Cik Yuki dalam hal ini.",
+       "meaning": {
+        "en": "sependapat dengan = of the same opinion as; a neat, formal way to agree.",
+        "ja": "sependapat dengan＝〜と同じ意見だ。簡潔でフォーマルな賛成の言い方。",
+        "ja_en": "sependapat dengan = of the same opinion as ~. A concise, formal way to agree."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Saya setuju. Itu tidak idea yang buruk.",
+       "meaning": {
+        "en": "tidak idea = tidak before a noun; idea is a noun, so it needs bukan.",
+        "ja": "tidak idea＝名詞の前の tidak。idea は名詞なので bukan が必要。",
+        "ja_en": "tidak idea = tidak before a noun. idea is a noun, so bukan is needed."
+       },
+       "verdict": "wrong",
+       "error": "negation",
+       "note": {
+        "en": "Idea is a noun, so use bukan: \"Itu bukan idea yang buruk.\"",
+        "ja": "idea は名詞なので bukan を使います：Itu bukan idea yang buruk.",
+        "ja_en": "idea is a noun, so use bukan: Itu bukan idea yang buruk."
+       },
+       "fix": "Saya setuju. Itu bukan idea yang buruk."
+      }
+     ]
+    },
+    {
+     "id": "mbm-l12",
+     "kind": "pair",
+     "band": 3,
+     "context": "Partly agreeing with a colleague",
+     "options": [
+      {
+       "text": "Saya bersetuju sebahagiannya, tetapi tarikhnya agak merisaukan saya.",
+       "meaning": {
+        "en": "merisaukan saya = worries me; meN-...-kan lets risau take an object.",
+        "ja": "merisaukan saya＝私を心配させる。meN-...-kan で risau が目的語をとれる。",
+        "ja_en": "merisaukan saya = makes me worry. With meN-...-kan, risau can take an object."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Saya bersetuju sebahagiannya, tetapi tarikhnya agak risau saya.",
+       "meaning": {
+        "en": "risau saya = risau is 'worried'; to say 'worries me', use merisaukan saya.",
+        "ja": "risau saya＝risau は「心配な」。「私を心配させる」は merisaukan saya。",
+        "ja_en": "risau saya = risau means 'worried'. For 'worries me', say merisaukan saya."
+       },
+       "verdict": "wrong",
+       "error": "affix",
+       "note": {
+        "en": "Risau means 'worried' and takes no object. For 'it worries me', say \"merisaukan saya\".",
+        "ja": "risau は「心配な」で、目的語をとりません。「私を心配させる」は merisaukan saya と言います。",
+        "ja_en": "risau means 'worried' and takes no object. For 'it worries me', say merisaukan saya."
+       },
+       "fix": "Saya bersetuju sebahagiannya, tetapi tarikhnya agak merisaukan saya."
+      }
+     ]
+    },
+    {
+     "id": "mbm-l13",
+     "kind": "slip",
+     "band": 3,
+     "context": "Encik Ravi disagrees with the plan",
+     "options": [
+      {
+       "text": "Itu cadangan yang menarik, Encik Kenji.",
+       "meaning": {
+        "en": "cadangan yang menarik = an interesting suggestion; praise first, then the doubt.",
+        "ja": "cadangan yang menarik＝興味深い提案。まずほめてから疑問を言う。",
+        "ja_en": "cadangan yang menarik = an interesting proposal. First praise, then raise the doubt."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Cuma saya kurang pasti ia sesuai untuk pesanan Osaka.",
+       "meaning": {
+        "en": "cuma = only, it's just that; it softens the doubt that follows.",
+        "ja": "cuma＝ただ。あとに続く疑問をやわらげる。",
+        "ja_en": "cuma = only, it's just that. Softens the doubt that follows."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Kita sudah membincangkan perkara ini dalam rapat minggu lepas.",
+       "meaning": {
+        "en": "rapat = Indonesian for 'meeting' (in Malay it means 'close'); say mesyuarat.",
+        "ja": "rapat＝インドネシア語の「会議」（マレー語では「近い」）。mesyuarat と言う。",
+        "ja_en": "rapat = Indonesian for 'meeting' (in Malay it means 'close'). Say mesyuarat."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "Rapat is the Indonesian word. In Malaysia a meeting is \"mesyuarat\": \"dalam mesyuarat minggu lepas\".",
+        "ja": "rapat はインドネシア語です。マレーシアでは会議は mesyuarat：dalam mesyuarat minggu lepas。",
+        "ja_en": "rapat is the Indonesian word. In Malaysia a meeting is mesyuarat: dalam mesyuarat minggu lepas."
+       },
+       "fix": "Kita sudah membincangkan perkara ini dalam mesyuarat minggu lepas."
+      },
+      {
+       "text": "Minggu lepas kita terima tiga pesanan segera daripada mereka.",
+       "meaning": {
+        "en": "daripada mereka = from them; daripada for a person or source.",
+        "ja": "daripada mereka＝彼らから。人や出どころには daripada。",
+        "ja_en": "daripada mereka = from them. daripada for people or sources."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Many Japanese textbooks and apps teach Indonesian, where a meeting is rapat. Malaysians say mesyuarat; rapat means 'close'.",
+      "ja": "日本の教材やアプリにはインドネシア語のものが多く、会議を rapat と教えます。マレーシアでは mesyuarat で、rapat は「近い・親しい」の意味です。",
+      "ja_en": "Many Japanese textbooks and apps are Indonesian and teach rapat for meeting. In Malaysia it is mesyuarat, and rapat means 'close, intimate'."
+     }
+    },
+    {
+     "id": "mbm-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "You don't understand a word in the meeting",
+     "prompt": "Soalan mana yang sesuai?",
+     "options": [
+      {
+       "text": "Maaf, apa maksud \"syif fleksibel\"?",
+       "meaning": {
+        "en": "apa maksud = what does ... mean; short and clear.",
+        "ja": "apa maksud＝〜はどういう意味ですか。短くはっきりしている。",
+        "ja_en": "apa maksud = what does ~ mean. Short and clear."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Boleh Encik terangkan sedikit lagi bagaimana sistem itu akan berjalan?",
+       "meaning": {
+        "en": "terangkan sedikit lagi = explain a little more; boleh + title makes it a polite request.",
+        "ja": "terangkan sedikit lagi＝もう少し説明する。boleh＋敬称でていねいな依頼。",
+        "ja_en": "terangkan sedikit lagi = explain a little more. boleh + honorific makes it a polite request."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Maaf, saya kurang jelas. Boleh Encik huraikan dengan lebih terperinci?",
+       "meaning": {
+        "en": "huraikan dengan lebih terperinci = explain in more detail; formal and precise.",
+        "ja": "huraikan dengan lebih terperinci＝もっと詳しく説明する。フォーマルで正確。",
+        "ja_en": "huraikan dengan lebih terperinci = explain in more detail. Formal and precise."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Maaf, saya bukan faham maksud \"syif fleksibel\".",
+       "meaning": {
+        "en": "bukan faham = bukan before a verb; faham is a verb, so use tidak.",
+        "ja": "bukan faham＝動詞の前の bukan。faham は動詞なので tidak を使う。",
+        "ja_en": "bukan faham = bukan before a verb. faham is a verb, so use tidak."
+       },
+       "verdict": "wrong",
+       "error": "negation",
+       "note": {
+        "en": "Faham is a verb, so the negative is tidak: \"saya tidak faham\".",
+        "ja": "faham は動詞なので、否定は tidak です：saya tidak faham。",
+        "ja_en": "faham is a verb, so the negative is tidak: saya tidak faham."
+       },
+       "fix": "Maaf, saya tidak faham maksud \"syif fleksibel\"."
+      }
+     ]
+    },
+    {
+     "id": "mbm-l15",
+     "kind": "pair",
+     "band": 2,
+     "context": "The discussion goes off topic",
+     "options": [
+      {
+       "text": "Maaf, boleh kita bincangkan perkara itu kemudian? Mari kita kembali kepada perkara utama.",
+       "meaning": {
+        "en": "kembali kepada perkara utama = get back to the main point; polite and clear.",
+        "ja": "kembali kepada perkara utama＝本題に戻る。ていねいではっきりしている。",
+        "ja_en": "kembali kepada perkara utama = return to the main topic. Polite and clear."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Berhenti. Itu tiada dalam agenda.",
+       "meaning": {
+        "en": "berhenti = stop; a bare order, too blunt for colleagues in a meeting.",
+        "ja": "berhenti＝やめて。むき出しの命令で、会議の同僚にはストレートすぎる。",
+        "ja_en": "berhenti = stop. A bare order; too straight for colleagues in a meeting."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but \"Berhenti\" is an order. Ask instead: \"Boleh kita bincangkan perkara itu kemudian?\"",
+        "ja": "正しいですが、Berhenti は命令です。代わりにたずねましょう：Boleh kita bincangkan perkara itu kemudian?",
+        "ja_en": "Correct, but Berhenti is an order. Ask instead: Boleh kita bincangkan perkara itu kemudian?"
+       },
+       "fix": "Maaf, perkara itu tiada dalam agenda. Boleh kita bincangkan kemudian?"
+      }
+     ]
+    },
+    {
+     "id": "mbm-l16",
+     "kind": "spot",
+     "band": 3,
+     "context": "Giving your view in a budget meeting",
+     "options": [
+      {
+       "text": "Pada pendapat saya, kita perlu cost down untuk pembungkusan.",
+       "meaning": {
+        "en": "cost down = Japanese-made English (コストダウン); in Malay say kurangkan kos.",
+        "ja": "cost down＝和製英語（コストダウン）。マレー語では kurangkan kos。",
+        "ja_en": "cost down = Japanese-made English ('kosuto daun'). In Malay, kurangkan kos."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "\"Cost down\" is Japanese-made English, not Malay or English. Say \"kurangkan kos pembungkusan\".",
+        "ja": "cost down は和製英語で、マレー語でも英語でもありません：kurangkan kos pembungkusan と言います。",
+        "ja_en": "cost down is Japanese-made English, neither Malay nor English. Say kurangkan kos pembungkusan."
+       },
+       "fix": "Pada pendapat saya, kita perlu mengurangkan kos pembungkusan."
+      },
+      {
+       "text": "Pada pendapat saya, kita perlu kurangkan kos pembungkusan.",
+       "meaning": {
+        "en": "kurangkan kos = cut costs; kurang + -kan turns 'less' into 'reduce'.",
+        "ja": "kurangkan kos＝コストを減らす。kurang＋-kan で「少ない」が「減らす」になる。",
+        "ja_en": "kurangkan kos = reduce costs. kurang + -kan turns 'less' into 'reduce'."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Bagi saya, kos pembungkusan perlu dikurangkan.",
+       "meaning": {
+        "en": "perlu dikurangkan = needs to be reduced; the di- passive puts the costs first.",
+        "ja": "perlu dikurangkan＝減らされる必要がある。di- の受け身でコストを先に出す。",
+        "ja_en": "perlu dikurangkan = needs to be reduced. The di- passive puts the costs first."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mbm-l17",
+     "kind": "choice",
+     "band": 2,
+     "context": "Checking that everyone agrees",
+     "prompt": "Soalan mana yang sesuai?",
+     "options": [
+      {
+       "text": "Semua setuju?",
+       "meaning": {
+        "en": "semua setuju = does everyone agree; a quick, friendly check.",
+        "ja": "semua setuju＝皆さん賛成ですか。短く親しみのある確認。",
+        "ja_en": "semua setuju = does everyone agree? A short, friendly check."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Ada apa-apa soalan sebelum kita teruskan?",
+       "meaning": {
+        "en": "apa-apa soalan = any questions; apa-apa already covers 'any', so soalan stays single.",
+        "ja": "apa-apa soalan＝何か質問。apa-apa が「何か」を表すので soalan は重ねない。",
+        "ja_en": "apa-apa soalan = any questions. apa-apa already means 'any', so soalan is not doubled."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Sebelum kita beralih kepada perkara seterusnya, adakah sesiapa yang ingin memberikan pandangan?",
+       "meaning": {
+        "en": "beralih kepada = move on to; a formal check before the next item.",
+        "ja": "beralih kepada＝〜に移る。次の議題の前のフォーマルな確認。",
+        "ja_en": "beralih kepada = move on to ~. A formal check before the next item."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Semua orang-orang setuju dengan pelan ini?",
+       "meaning": {
+        "en": "semua orang-orang = semua plus doubling; semua already means 'all', so say semua orang.",
+        "ja": "semua orang-orang＝semua＋重ね語。semua が「すべて」なので semua orang。",
+        "ja_en": "semua orang-orang = semua + doubled word. semua already means 'all', so semua orang."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "After semua or banyak, don't double the noun: \"Semua orang setuju dengan pelan ini?\"",
+        "ja": "semua や banyak の後で名詞を重ねません：Semua orang setuju dengan pelan ini?",
+        "ja_en": "Don't double the noun after semua or banyak: Semua orang setuju dengan pelan ini?"
+       },
+       "fix": "Semua orang setuju dengan pelan ini?"
+      }
+     ]
+    },
+    {
+     "id": "mbm-l18",
+     "kind": "slip",
+     "band": 2,
+     "context": "Yuki gives her view on a new layout",
+     "options": [
+      {
+       "text": "Saya rasa susun atur baharu itu idea yang baik.",
+       "meaning": {
+        "en": "saya rasa = I think; a soft way to start your view.",
+        "ja": "saya rasa＝〜と思います。意見をやわらかく始める言い方。",
+        "ja_en": "saya rasa = I think. A soft way of starting your opinion."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Ia akan menjimatkan masa di barisan pengeluaran.",
+       "meaning": {
+        "en": "menjimatkan masa = save time; meN-...-kan makes the verb take masa.",
+        "ja": "menjimatkan masa＝時間を節約する。meN-...-kan で masa を目的語にとる。",
+        "ja_en": "menjimatkan masa = save time. meN-...-kan lets the verb take masa as its object."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Tetapi kita perlu banyak latihan-latihan untuk operator.",
+       "meaning": {
+        "en": "banyak latihan-latihan = plural twice; banyak already says 'many', so banyak latihan.",
+        "ja": "banyak latihan-latihan＝複数を二重に表示。banyak が「多い」なので banyak latihan。",
+        "ja_en": "banyak latihan-latihan = plural shown twice. banyak already says 'many', so banyak latihan."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "Banyak already shows 'many', so don't double the noun: \"banyak latihan\".",
+        "ja": "banyak が「たくさん」を表すので、名詞は重ねません：banyak latihan。",
+        "ja_en": "banyak already shows 'many', so don't double the noun: banyak latihan."
+       },
+       "fix": "Tetapi kita perlu banyak latihan untuk operator."
+      },
+      {
+       "text": "Boleh kita rancang latihan itu sebelum kita mula?",
+       "meaning": {
+        "en": "boleh kita = could we; a polite suggestion as a question.",
+        "ja": "boleh kita＝〜しませんか。質問の形のていねいな提案。",
+        "ja_en": "boleh kita = shall we / could we. A polite proposal in question form."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese has no plural, so learners who meet doubling as 'the plural' add it to banyak too. One plural marker is enough.",
+      "ja": "日本語には複数形がないため、重ね語を「複数形」として覚えた人は banyak にも付けがちです。複数の印は1つで十分です。",
+      "ja_en": "Japanese has no plural, so people who learnt doubling as 'the plural form' tend to add it to banyak too. One plural marker is enough."
+     }
+    },
+    {
+     "id": "mbm-l19",
+     "kind": "pair",
+     "band": 3,
+     "context": "Disagreeing with a client's idea",
+     "options": [
+      {
+       "text": "Maaf, Encik Hafiz, saya ada pandangan yang sedikit berbeza.",
+       "meaning": {
+        "en": "pandangan yang sedikit berbeza = a slightly different view; maaf softens it further.",
+        "ja": "pandangan yang sedikit berbeza＝少し違う見方。maaf でさらにやわらげる。",
+        "ja_en": "pandangan yang sedikit berbeza = a slightly different view. maaf softens it further."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Saya tidak setuju dengan Encik.",
+       "meaning": {
+        "en": "tidak setuju = disagree; correct, but a flat 'no' is too direct for a client.",
+        "ja": "tidak setuju＝反対です。正しいが、顧客にはっきりした「いいえ」は直接的すぎる。",
+        "ja_en": "tidak setuju = disagree. Correct, but a flat no is too direct for a client."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical and polite in form, but too direct for a client. Soften it: \"Maaf, saya ada pandangan yang sedikit berbeza.\"",
+        "ja": "文法も形もていねいですが、顧客には直接的すぎます。やわらげましょう：Maaf, saya ada pandangan yang sedikit berbeza.",
+        "ja_en": "The grammar and form are polite, but too direct for a client. Soften it: Maaf, saya ada pandangan yang sedikit berbeza."
+       },
+       "fix": "Maaf, Encik Hafiz, saya ada pandangan yang sedikit berbeza."
+      }
+     ]
+    },
+    {
+     "id": "mbm-l20",
+     "kind": "choice",
+     "band": 4,
+     "context": "Summing up the decision",
+     "prompt": "Rumusan mana yang sesuai?",
+     "options": [
+      {
+       "text": "Jadi, kita sudah setuju tentang dua perkara hari ini.",
+       "meaning": {
+        "en": "sudah setuju = have agreed; sudah marks the finished agreement.",
+        "ja": "sudah setuju＝もう合意した。sudah で合意が済んだことを示す。",
+        "ja_en": "sudah setuju = have already agreed. sudah shows the agreement is done."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Sebagai rumusan, kita bersetuju untuk menangguhkan pelancaran selama dua minggu.",
+       "meaning": {
+        "en": "menangguhkan ... selama dua minggu = postpone ... for two weeks; the object follows the verb.",
+        "ja": "menangguhkan ... selama dua minggu＝〜を2週間延期する。目的語は動詞のすぐ後。",
+        "ja_en": "menangguhkan ... selama dua minggu = postpone ~ for two weeks. The object comes right after the verb."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Untuk merumuskan perbincangan kita, pelancaran akan ditangguhkan selama dua minggu.",
+       "meaning": {
+        "en": "untuk merumuskan perbincangan kita = to sum up our discussion; formal, with a passive result.",
+        "ja": "untuk merumuskan perbincangan kita＝話し合いをまとめると。受け身で結果を言うフォーマルな形。",
+        "ja_en": "untuk merumuskan perbincangan kita = to summarise our discussion. Formal, giving the result in the passive."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Sebagai rumusan, kita bersetuju untuk menangguhkan selama dua minggu pelancaran.",
+       "meaning": {
+        "en": "menangguhkan selama dua minggu pelancaran = time before the object; the object follows the verb.",
+        "ja": "menangguhkan selama dua minggu pelancaran＝期間が目的語の前。目的語は動詞の直後に置く。",
+        "ja_en": "menangguhkan selama dua minggu pelancaran = the time is before the object. The object goes right after the verb."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "The object comes straight after the verb: \"menangguhkan pelancaran selama dua minggu\".",
+        "ja": "目的語は動詞のすぐ後に置きます：menangguhkan pelancaran selama dua minggu。",
+        "ja_en": "The object is placed right after the verb: menangguhkan pelancaran selama dua minggu."
+       },
+       "fix": "Sebagai rumusan, kita bersetuju untuk menangguhkan pelancaran selama dua minggu."
+      }
+     ]
+    },
+    {
+     "id": "mbm-l21",
+     "kind": "spot",
+     "band": 2,
+     "context": "Giving an action at the end",
+     "options": [
+      {
+       "text": "Encik Ravi, boleh hantar saya angka itu sebelum hari Khamis?",
+       "meaning": {
+        "en": "hantar saya = take me somewhere; to send something to a person, use kepada.",
+        "ja": "hantar saya＝私を送っていく。人に物を送るなら kepada を使う。",
+        "ja_en": "hantar saya = take me (somewhere). To send something to a person, use kepada."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Malay needs kepada before the person: \"hantar angka itu kepada saya\". \"Hantar saya\" means 'take me somewhere'.",
+        "ja": "人の前には kepada が必要です：hantar angka itu kepada saya。hantar saya は「私を送っていく」の意味です。",
+        "ja_en": "kepada is needed before the person: hantar angka itu kepada saya. hantar saya means 'take me somewhere'."
+       },
+       "fix": "Encik Ravi, boleh hantar angka itu kepada saya sebelum hari Khamis?"
+      },
+      {
+       "text": "Encik Ravi, boleh hantar angka itu kepada saya sebelum hari Khamis?",
+       "meaning": {
+        "en": "hantar ... kepada saya = send ... to me; the thing first, then kepada and the person.",
+        "ja": "hantar ... kepada saya＝私に〜を送る。物が先、その後に kepada＋人。",
+        "ja_en": "hantar ... kepada saya = send ~ to me. The thing first, then kepada + the person."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Encik Ravi, boleh edarkan angka itu kepada semua sebelum mesyuarat hari Khamis?",
+       "meaning": {
+        "en": "edarkan = circulate; send it round to everyone before the meeting.",
+        "ja": "edarkan＝配布する。会議の前に全員に回す。",
+        "ja_en": "edarkan = distribute. Send it round to everyone before the meeting."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mbm-l22",
+     "kind": "pair",
+     "band": 2,
+     "context": "Suggesting the next meeting",
+     "options": [
+      {
+       "text": "Boleh kita berjumpa lagi pada hari Jumaat?",
+       "meaning": {
+        "en": "pada hari Jumaat = on Friday; pada for days and times.",
+        "ja": "pada hari Jumaat＝金曜日に。曜日や時間には pada。",
+        "ja_en": "pada hari Jumaat = on Friday. pada for days and times."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Boleh kita berjumpa lagi di hari Jumaat?",
+       "meaning": {
+        "en": "di hari Jumaat = di is for places; for days and times use pada.",
+        "ja": "di hari Jumaat＝di は場所に使う。曜日や時間には pada。",
+        "ja_en": "di hari Jumaat = di is for places. For days and times use pada."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Di is for places. For days and times use pada: \"pada hari Jumaat\".",
+        "ja": "di は場所に使います。曜日や時間には pada を使います：pada hari Jumaat。",
+        "ja_en": "di is used for places. For days and times use pada: pada hari Jumaat."
+       },
+       "fix": "Boleh kita berjumpa lagi pada hari Jumaat?",
+       "review": "'di hari Jumaat' is heard in casual Malaysian speech; DBP standard uses 'pada' for days and times."
+      }
+     ]
+    },
+    {
+     "id": "mbm-l23",
+     "kind": "slip",
+     "band": 3,
+     "context": "Kenji reads out the action points",
+     "options": [
+      {
+       "text": "Berikut ialah tindakan susulan daripada mesyuarat hari ini.",
+       "meaning": {
+        "en": "tindakan susulan = follow-up actions; berikut ialah introduces a list.",
+        "ja": "tindakan susulan＝フォローアップのアクション。berikut ialah で一覧を始める。",
+        "ja_en": "tindakan susulan = follow-up actions. berikut ialah introduces a list."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Cik Aisyah akan mengesahkan pelan syif dengan bahagian Sumber Manusia sebelum hari Isnin.",
+       "meaning": {
+        "en": "mengesahkan = confirm; who, what and by when in one sentence.",
+        "ja": "mengesahkan＝確認する・確定する。誰が、何を、いつまでにを1文で。",
+        "ja_en": "mengesahkan = confirm. Who, what and by when in one sentence."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Laporan itu akan dihantar oleh saya selepas saya menyemak angka.",
+       "meaning": {
+        "en": "dihantar oleh saya = di- passive with saya; Malay uses akan saya hantar.",
+        "ja": "dihantar oleh saya＝saya に di- の受け身。マレー語では akan saya hantar。",
+        "ja_en": "dihantar oleh saya = di- passive with saya. In Malay, akan saya hantar."
+       },
+       "verdict": "wrong",
+       "error": "passive",
+       "note": {
+        "en": "With saya or kami, the passive is pronoun + root, not di-...oleh: \"akan saya hantar\".",
+        "ja": "saya・kami の受け身は di-...oleh ではなく、代名詞＋語根です：akan saya hantar。",
+        "ja_en": "With saya/kami, the passive is pronoun + root, not di-...oleh: akan saya hantar."
+       },
+       "fix": "Laporan itu akan saya hantar selepas saya menyemak angka.",
+       "review": "'di- ... oleh saya' is heard in speech and some business writing; DBP grammar treats the first-person di- passive as non-standard."
+      },
+      {
+       "text": "Mesyuarat kita yang seterusnya adalah pada hari Jumaat, pukul 10 pagi.",
+       "meaning": {
+        "en": "yang seterusnya = the next; adalah before the time phrase pada hari Jumaat.",
+        "ja": "yang seterusnya＝次の。時を表す句 pada hari Jumaat の前に adalah。",
+        "ja_en": "yang seterusnya = the next one. adalah before the time phrase pada hari Jumaat."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Learners taught that di- makes the passive, like 〜によって, use it with saya too. With saya or kami, Malay uses pronoun + root: akan saya hantar.",
+      "ja": "di- を「〜によって」の受け身と覚えると saya にも使いがちです。saya・kami では代名詞＋語根を使います：akan saya hantar。",
+      "ja_en": "If you learn di- as the passive like '~ni yotte', you tend to use it with saya too. With saya/kami, use pronoun + root: akan saya hantar."
+     }
+    },
+    {
+     "id": "mbm-l24",
+     "kind": "choice",
+     "band": 3,
+     "context": "The meeting is running late",
+     "prompt": "Cara mana yang sesuai untuk beralih kepada perkara seterusnya?",
+     "options": [
+      {
+       "text": "Masa kita hampir habis, jadi mari kita teruskan.",
+       "meaning": {
+        "en": "masa kita hampir habis = we're almost out of time; gives the reason first.",
+        "ja": "masa kita hampir habis＝時間がほとんどない。先に理由を言う。",
+        "ja_en": "masa kita hampir habis = we have almost no time left. Gives the reason first."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Memandangkan masa terhad, boleh kita beralih kepada perkara seterusnya?",
+       "meaning": {
+        "en": "memandangkan masa terhad = since time is limited; a polite reason plus a question.",
+        "ja": "memandangkan masa terhad＝時間が限られているので。ていねいな理由＋質問。",
+        "ja_en": "memandangkan masa terhad = since time is limited. A polite reason + a question."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Tiada masa. Topik seterusnya.",
+       "meaning": {
+        "en": "tiada masa = no time; clipped words that sound like an order.",
+        "ja": "tiada masa＝時間がない。短く切った言葉で命令に聞こえる。",
+        "ja_en": "tiada masa = no time. Clipped words that sound like an order."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but too curt for a meeting. Give the reason and ask: \"Memandangkan masa terhad, boleh kita beralih...?\"",
+        "ja": "正しいですが、会議ではそっけなさすぎます。理由を言ってからたずねましょう：Memandangkan masa terhad, boleh kita beralih...?",
+        "ja_en": "Correct, but too curt for a meeting. Give the reason and then ask: Memandangkan masa terhad, boleh kita beralih...?"
+       },
+       "fix": "Memandangkan masa terhad, boleh kita beralih kepada topik seterusnya?"
+      }
+     ]
+    },
+    {
+     "id": "mbm-l25",
+     "kind": "pair",
+     "band": 4,
+     "context": "Questioning a senior colleague's idea",
+     "options": [
+      {
+       "text": "Sekiranya dibenarkan, saya ingin mengemukakan pandangan yang sedikit berbeza.",
+       "meaning": {
+        "en": "sekiranya dibenarkan = if I may; a formal, respectful way to disagree with a senior.",
+        "ja": "sekiranya dibenarkan＝もしよろしければ。目上の人にフォーマルに反対する言い方。",
+        "ja_en": "sekiranya dibenarkan = if permitted. A formal, respectful way of disagreeing with a superior."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Idea itu tidak akan berjaya.",
+       "meaning": {
+        "en": "tidak akan berjaya = won't work; correct, but too blunt about a senior's idea.",
+        "ja": "tidak akan berjaya＝うまくいかない。正しいが、目上の人の案にはストレートすぎる。",
+        "ja_en": "tidak akan berjaya = will not succeed. Correct, but too straight about a superior's idea."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but too blunt for a senior colleague. Ask permission first: \"Sekiranya dibenarkan, saya ingin...\"",
+        "ja": "文法は正しいですが、目上の人にはストレートすぎます。まず許可を求めましょう：Sekiranya dibenarkan, saya ingin...",
+        "ja_en": "The grammar is correct, but too straight for a superior. First ask permission: Sekiranya dibenarkan, saya ingin..."
+       },
+       "fix": "Sekiranya dibenarkan, saya ingin mengemukakan sedikit kebimbangan tentang idea itu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now speak for longer: chair a short meeting, then give a balanced view. Use the questions as a guide.",
+    "ja": "今度は長めに話しましょう。短い会議の司会をし、そのあとバランスのとれた意見を言います。質問を手がかりにしましょう。",
+    "ja_en": "Now let's speak for longer. Chair a short meeting, then give a balanced opinion. Use the questions as clues."
+   },
+   "teacher": {
+    "en": "Groups of three: one chairs, two give views. Rotate the chair for the second task. Listen for one good Malay summary to share.",
+    "ja": "3人1組で、1人が司会、2人が意見を言います。2つ目の課題では司会を交代します。よいマレー語のまとめを1つ見つけて、全体で共有しましょう。",
+    "ja_en": "Groups of three: one chairs, two give opinions. Change the chair for the second task. Find one good Malay summary and share it with everyone."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "mbm-f1",
+     "band": 3,
+     "task": {
+      "en": "Chair a short meeting in Malay: should the year-end staff dinner move to January? Open it, ask two people for their view, and sum up the actions.",
+      "ja": "マレー語で短い会議の司会をしましょう：年末の社員の夕食会を1月に移すべきか。会議を始め、2人に意見を聞き、アクションをまとめます。",
+      "ja_en": "Chair a short meeting in Malay: should the year-end staff dinner be moved to January? Start the meeting, ask two people their opinion, and summarise the actions."
+     },
+     "questions": [
+      "Bagaimana anda akan membuka mesyuarat dan menyatakan tujuannya?",
+      "Bagaimana anda akan meminta pandangan setiap orang?",
+      "Siapa akan buat apa, dan bila?"
+     ],
+     "phrases": [
+      "Boleh kita mulakan?",
+      "Tujuan utama mesyuarat hari ini adalah untuk...",
+      "Apa pandangan Encik / Puan...?",
+      "Saya faham maksud..., tetapi...",
+      "Jadi, sebagai rumusan:..."
+     ],
+     "models": {
+      "2": "Boleh kita mulakan? Tujuan mesyuarat hari ini adalah untuk memilih bulan makan malam akhir tahun. Cik Aisyah, apa pandangan Cik Aisyah? Encik Ravi, bagaimana pula dengan Encik? Jadi, sebagai rumusan: makan malam itu akan diadakan pada bulan Januari. Cik Aisyah akan menempah restoran sebelum hari Jumaat.",
+      "3": "Selamat petang, semua. Boleh kita mulakan? Tujuan utama mesyuarat hari ini adalah untuk memutuskan sama ada makan malam akhir tahun patut dipindahkan ke bulan Januari. Encik Ravi, apa pandangan Encik? Terima kasih. Cik Aisyah, bagaimana pula pendapat Cik Aisyah? Saya faham maksud Encik Ravi, tetapi bulan Disember memang sangat sibuk. Jadi, sebagai rumusan: kita pindahkan makan malam ke pertengahan bulan Januari. Cik Aisyah akan menyemak tarikh dengan restoran, dan Encik Ravi akan memaklumkan semua kakitangan selewat-lewatnya hari Jumaat.",
+      "4": "Terima kasih kerana meluangkan masa. Tujuan utama mesyuarat ringkas ini adalah untuk memutuskan sama ada makan malam akhir tahun wajar dipindahkan ke bulan Januari. Encik Ravi, boleh kita mulakan dengan pandangan Encik? Terima kasih. Cik Aisyah, adakah Cik Aisyah sependapat? Untuk merumuskan perbincangan kita: makan malam akan diadakan pada minggu kedua bulan Januari, selepas musim pesanan yang sibuk. Cik Aisyah akan mendapatkan sebut harga daripada dua restoran halal selewat-lewatnya hari Rabu, dan Encik Ravi akan menghantar pengumuman kepada semua kakitangan sebelum hujung minggu."
+     }
+    },
+    {
+     "id": "mbm-f2",
+     "kind": "spot",
+     "band": 3,
+     "context": "After the discussion",
+     "options": [
+      {
+       "text": "Kita sudah membuat keputusan muktamad dalam mesyuarat akan datang.",
+       "meaning": {
+        "en": "sudah membuat = have made; the next meeting is future, so use akan.",
+        "ja": "sudah membuat＝もう決めた。次の会議は未来なので akan を使う。",
+        "ja_en": "sudah membuat = have already made. The next meeting is in the future, so use akan."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "Sudah is for something done. The next meeting is future: \"Kita akan membuat keputusan muktamad...\"",
+        "ja": "sudah は済んだことに使います。次の会議は未来です：Kita akan membuat keputusan muktamad...",
+        "ja_en": "sudah is used for things already done. The next meeting is the future: Kita akan membuat keputusan muktamad..."
+       },
+       "fix": "Kita akan membuat keputusan muktamad dalam mesyuarat akan datang."
+      },
+      {
+       "text": "Kita akan membuat keputusan muktamad dalam mesyuarat akan datang.",
+       "meaning": {
+        "en": "keputusan muktamad = final decision; akan because the meeting is still to come.",
+        "ja": "keputusan muktamad＝最終決定。会議はこれからなので akan。",
+        "ja_en": "keputusan muktamad = final decision. The meeting is still to come, so akan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Mari kita tangguhkan keputusan muktamad sehingga mesyuarat akan datang.",
+       "meaning": {
+        "en": "tangguhkan ... sehingga = put off ... until; a polite way to delay a decision.",
+        "ja": "tangguhkan ... sehingga＝〜まで先送りする。決定をていねいに延ばす言い方。",
+        "ja_en": "tangguhkan ... sehingga = put off ~ until …. A polite way of delaying a decision."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "mbm-f3",
+     "band": 4,
+     "task": {
+      "en": "A manager from head office in Tokyo proposes moving all Malaysian orders to a new system in March. Give your view in Malay: agree with part of it and disagree politely with the rest.",
+      "ja": "東京本社のマネージャーが、マレーシアの全注文を3月に新システムへ移すことを提案しています。マレー語で意見を言いましょう：一部に賛成し、残りにはていねいに反対します。",
+      "ja_en": "A manager from the Tokyo head office proposes moving all Malaysian orders to a new system in March. Give your opinion in Malay: agree with part of it and politely disagree with the rest."
+     },
+     "questions": [
+      "Bahagian mana dalam cadangan itu yang anda setuju, dan kenapa?",
+      "Apa yang membimbangkan anda tentang bulan Mac?",
+      "Apa cadangan anda sebagai ganti?"
+     ],
+     "phrases": [
+      "Saya bersetuju sebahagiannya, tetapi...",
+      "Pada pendapat saya,...",
+      "Saya kurang pasti bulan Mac sesuai kerana...",
+      "Boleh kita...?",
+      "Sekiranya dibenarkan, saya ingin..."
+     ],
+     "models": {
+      "2": "Saya setuju dengan sistem baharu itu. Sistem itu lebih cepat. Tetapi bulan Mac terlalu awal. Pada bulan Mac kami ada banyak pesanan. Boleh kita mulakan pada bulan Mei?",
+      "3": "Saya bersetuju sebahagiannya. Sistem baharu itu akan menjimatkan masa, dan semua pesanan akan berada di satu tempat. Tetapi saya kurang pasti bulan Mac sesuai, kerana itu musim paling sibuk kami, dan pasukan belum menerima latihan. Boleh kita mulakan dengan satu pelanggan pada bulan April, kemudian pindahkan semua pesanan pada bulan Jun?",
+      "4": "Saya menyokong tujuan cadangan ini sepenuhnya: satu sistem untuk semua pesanan akan memudahkan kerja kami dan juga ibu pejabat. Namun, sekiranya dibenarkan, saya ingin mengemukakan sedikit kebimbangan tentang bulan Mac. Bulan itu ialah puncak musim pesanan kami, dan sebarang masalah dalam sistem baharu boleh menjejaskan penghantaran kepada pelanggan utama. Saya mencadangkan projek rintis dengan satu pelanggan pada bulan April, diikuti pemindahan penuh pada bulan Jun setelah pasukan menerima latihan yang mencukupi."
+     }
+    },
+    {
+     "id": "mbm-f4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Giving your view on overtime",
+     "options": [
+      {
+       "text": "Saya rasa kerja lebih masa setiap hari bukan baik untuk pasukan.",
+       "meaning": {
+        "en": "bukan baik = bukan before an adjective; baik is an adjective, so use tidak.",
+        "ja": "bukan baik＝形容詞の前の bukan。baik は形容詞なので tidak を使う。",
+        "ja_en": "bukan baik = bukan before an adjective. baik is an adjective, so use tidak."
+       },
+       "verdict": "wrong",
+       "error": "negation",
+       "note": {
+        "en": "Baik is an adjective, so the negative is tidak: \"tidak baik untuk pasukan\".",
+        "ja": "baik は形容詞なので、否定は tidak です：tidak baik untuk pasukan。",
+        "ja_en": "baik is an adjective, so the negative is tidak: tidak baik untuk pasukan."
+       },
+       "fix": "Saya rasa kerja lebih masa setiap hari tidak baik untuk pasukan."
+      },
+      {
+       "text": "Saya rasa kerja lebih masa setiap hari tidak baik untuk pasukan.",
+       "meaning": {
+        "en": "kerja lebih masa = overtime; tidak baik = not good for.",
+        "ja": "kerja lebih masa＝残業。tidak baik＝よくない。",
+        "ja_en": "kerja lebih masa = overtime. tidak baik = not good."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Pada pandangan saya, kerja lebih masa setiap hari boleh menjejaskan kesihatan pasukan.",
+       "meaning": {
+        "en": "menjejaskan = harm, affect badly; a more precise way to state the risk.",
+        "ja": "menjejaskan＝悪影響を与える。リスクをより正確に言う表現。",
+        "ja_en": "menjejaskan = have a bad effect on. A more precise way of stating the risk."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "Look back at today's phrases, then do the five-item exit check.",
+    "ja": "今日の表現をふり返ってから、5問の確認テストをしましょう。",
+    "ja_en": "Look back at today's expressions, then do the 5-question check test."
+   },
+   "teacher": {
+    "en": "Go back to the opening line from the warm-up. Ask the room to improve it with today's Malay phrases.",
+    "ja": "ウォームアップでメモした始め方に戻り、今日のマレー語の表現で良くしてもらいましょう。",
+    "ja_en": "Go back to the way of starting noted in the warm-up and have the class improve it with today's Malay expressions."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "mbm-m2",
+     "title": {
+      "en": "Today's five rules",
+      "ja": "今日の5つのルール",
+      "ja_en": "Today's 5 rules"
+     },
+     "points": [
+      {
+       "en": "Open with the aim: \"Tujuan utama mesyuarat hari ini adalah untuk...\"",
+       "ja": "目的から始める：Tujuan utama mesyuarat hari ini adalah untuk...",
+       "ja_en": "Start with the purpose: Tujuan utama mesyuarat hari ini adalah untuk..."
+      },
+      {
+       "en": "Owner and describing words after the noun: \"pendapat saya\", \"agenda hari ini\", \"tujuan utama\".",
+       "ja": "持ち主や説明する語は名詞の後：pendapat saya、agenda hari ini、tujuan utama。",
+       "ja_en": "The owner and describing words come after the noun: pendapat saya, agenda hari ini, tujuan utama."
+      },
+      {
+       "en": "Agree with dengan; disagree in two steps: \"Saya faham maksud Encik, tetapi...\"",
+       "ja": "賛成は dengan で。反対は2段階で：Saya faham maksud Encik, tetapi...",
+       "ja_en": "Agree using dengan. Disagree in two steps: Saya faham maksud Encik, tetapi..."
+      },
+      {
+       "en": "No bare orders in a meeting: not \"Berhenti\" or \"Topik seterusnya\", but \"Boleh kita beralih kepada...?\"",
+       "ja": "会議でむき出しの命令はしない：Berhenti や Topik seterusnya ではなく Boleh kita beralih kepada...?",
+       "ja_en": "No bare orders in a meeting: not Berhenti or Topik seterusnya, but Boleh kita beralih kepada...?"
+      },
+      {
+       "en": "End with who, what and by when, with kepada for the person: \"Encik Ravi akan menghantar angka itu kepada saya sebelum hari Khamis.\"",
+       "ja": "誰が、何を、いつまでにで締め、人には kepada：Encik Ravi akan menghantar angka itu kepada saya sebelum hari Khamis.",
+       "ja_en": "Close with who, what and by when, with kepada for people: Encik Ravi akan menghantar angka itu kepada saya sebelum hari Khamis."
+      }
+     ]
+    },
+    {
+     "id": "mbm-e1",
+     "kind": "pair",
+     "band": 2,
+     "context": "Opening a meeting",
+     "options": [
+      {
+       "text": "Mari kita mulakan. Tujuan utama mesyuarat hari ini adalah untuk membincangkan bajet.",
+       "meaning": {
+        "en": "tujuan utama = main aim; utama follows the noun tujuan.",
+        "ja": "tujuan utama＝主な目的。utama は名詞 tujuan の後。",
+        "ja_en": "tujuan utama = main purpose. utama comes after the noun tujuan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Mari kita mulakan. Utama tujuan mesyuarat hari ini adalah untuk membincangkan bajet.",
+       "meaning": {
+        "en": "utama tujuan = adjective first, as in 主な目的; Malay says tujuan utama.",
+        "ja": "utama tujuan＝「主な目的」のように形容詞が先。マレー語では tujuan utama。",
+        "ja_en": "utama tujuan = adjective first, like 'main purpose'. In Malay it is tujuan utama."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "The describing word follows the noun: \"Tujuan utama mesyuarat hari ini...\"",
+        "ja": "説明する語は名詞の後に来ます：Tujuan utama mesyuarat hari ini...",
+        "ja_en": "The describing word comes after the noun: Tujuan utama mesyuarat hari ini..."
+       },
+       "fix": "Mari kita mulakan. Tujuan utama mesyuarat hari ini adalah untuk membincangkan bajet."
+      }
+     ]
+    },
+    {
+     "id": "mbm-e2",
+     "kind": "pair",
+     "band": 3,
+     "context": "Disagreeing with your manager",
+     "options": [
+      {
+       "text": "Saya faham maksud Puan, tetapi saya bimbang tentang kosnya.",
+       "meaning": {
+        "en": "bimbang tentang = worried about; a soft reason after showing you listened.",
+        "ja": "bimbang tentang＝〜が心配だ。受け止めた後のやわらかい理由。",
+        "ja_en": "bimbang tentang = worried about ~. A soft reason after showing you listened."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Puan tak faham. Kosnya terlalu tinggi.",
+       "meaning": {
+        "en": "Puan tak faham = you don't understand; it blames your manager, far too blunt.",
+        "ja": "Puan tak faham＝あなたはわかっていない。上司を責める言い方で、ストレートすぎる。",
+        "ja_en": "Puan tak faham = you don't understand. It blames your boss; too straight."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Malay, but it blames your manager. Show you listened first: \"Saya faham maksud Puan, tetapi...\"",
+        "ja": "正しいマレー語ですが、上司を責めています。まず受け止めましょう：Saya faham maksud Puan, tetapi...",
+        "ja_en": "Correct Malay, but it blames your boss. First show you listened: Saya faham maksud Puan, tetapi..."
+       },
+       "fix": "Saya faham maksud Puan, tetapi saya bimbang kosnya terlalu tinggi."
+      }
+     ]
+    },
+    {
+     "id": "mbm-e3",
+     "kind": "choice",
+     "band": 3,
+     "context": "Asking a colleague for a view",
+     "prompt": "Soalan mana yang sesuai?",
+     "options": [
+      {
+       "text": "Apa pendapat Encik Ravi?",
+       "meaning": {
+        "en": "pendapat Encik Ravi = Mr Ravi's opinion; title and name as a polite 'you'.",
+        "ja": "pendapat Encik Ravi＝ラヴィさんのご意見。敬称＋名前がていねいな「あなた」。",
+        "ja_en": "pendapat Encik Ravi = Mr Ravi's opinion. Honorific + name as a polite 'you'."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Encik Ravi, bagaimana pandangan Encik tentang perkara ini?",
+       "meaning": {
+        "en": "bagaimana pandangan Encik = what's your view; an open, polite question.",
+        "ja": "bagaimana pandangan Encik＝どうお考えですか。開かれたていねいな質問。",
+        "ja_en": "bagaimana pandangan Encik = how do you see it? An open, polite question."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Encik Ravi, apa pendapat Encik kepada perkara ini?",
+       "meaning": {
+        "en": "pendapat kepada = 'opinion to'; an opinion is tentang (about) something.",
+        "ja": "pendapat kepada＝「〜に対する意見」の直訳。意見は tentang（〜について）。",
+        "ja_en": "pendapat kepada = a literal 'opinion towards'. For opinions, tentang (about)."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "An opinion is \"tentang\" something: \"apa pendapat Encik tentang perkara ini?\"",
+        "ja": "意見は tentang を使います：apa pendapat Encik tentang perkara ini?",
+        "ja_en": "For an opinion use tentang: apa pendapat Encik tentang perkara ini?"
+       },
+       "fix": "Encik Ravi, apa pendapat Encik tentang perkara ini?"
+      }
+     ]
+    },
+    {
+     "id": "mbm-e4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Giving an action",
+     "options": [
+      {
+       "text": "Encik Kenji sedang menelefon pembekal itu esok.",
+       "meaning": {
+        "en": "sedang = in the middle of doing now; esok is future, so use akan.",
+        "ja": "sedang＝今〜している最中。esok は未来なので akan を使う。",
+        "ja_en": "sedang = in the middle of doing now. esok is the future, so use akan."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "Sedang means 'right now'. For tomorrow, use akan: \"Encik Kenji akan menelefon pembekal itu esok.\"",
+        "ja": "sedang は「今まさに」です。明日のことには akan を使います：Encik Kenji akan menelefon pembekal itu esok.",
+        "ja_en": "sedang means 'right now'. For tomorrow, use akan: Encik Kenji akan menelefon pembekal itu esok."
+       },
+       "fix": "Encik Kenji akan menelefon pembekal itu esok."
+      },
+      {
+       "text": "Encik Kenji akan menelefon pembekal itu esok.",
+       "meaning": {
+        "en": "akan menelefon = will phone; akan for a planned action.",
+        "ja": "akan menelefon＝電話する予定だ。予定のアクションには akan。",
+        "ja_en": "akan menelefon = will phone. akan for a planned action."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Encik Kenji akan menghubungi pembekal itu sebaik sahaja beliau kembali ke pejabat.",
+       "meaning": {
+        "en": "sebaik sahaja = as soon as; beliau is the polite 'he/she' for a colleague.",
+        "ja": "sebaik sahaja＝〜するとすぐに。beliau は同僚を指すていねいな「その方」。",
+        "ja_en": "sebaik sahaja = as soon as. beliau is the polite third person for a colleague."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mbm-e5",
+     "kind": "slip",
+     "band": 3,
+     "context": "A short meeting",
+     "options": [
+      {
+       "text": "Boleh kita mulakan?",
+       "meaning": {
+        "en": "boleh kita mulakan = shall we start; a question sounds polite.",
+        "ja": "boleh kita mulakan＝始めましょうか。質問の形はていねいに聞こえる。",
+        "ja_en": "boleh kita mulakan = shall we start? The question form sounds polite."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya ingin mendengar pandangan semua tentang susun atur baharu.",
+       "meaning": {
+        "en": "ingin mendengar pandangan semua = would like to hear everyone's view.",
+        "ja": "ingin mendengar pandangan semua＝皆さんの意見を聞きたい。",
+        "ja_en": "ingin mendengar pandangan semua = want to hear everyone's opinion."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Saya ingin cadangan supaya kita tangguhkan pelancaran.",
+       "meaning": {
+        "en": "cadangan = a suggestion (noun); for 'to suggest', use mencadangkan.",
+        "ja": "cadangan＝提案（名詞）。「提案する」は mencadangkan。",
+        "ja_en": "cadangan = a proposal (noun). For 'to propose', mencadangkan."
+       },
+       "verdict": "wrong",
+       "error": "affix",
+       "note": {
+        "en": "Cadangan is a noun. After ingin you need the verb: \"Saya ingin mencadangkan supaya...\"",
+        "ja": "cadangan は名詞です。ingin の後には動詞が必要です：Saya ingin mencadangkan supaya...",
+        "ja_en": "cadangan is a noun. After ingin, a verb is needed: Saya ingin mencadangkan supaya..."
+       },
+       "fix": "Saya ingin mencadangkan supaya kita tangguhkan pelancaran."
+      },
+      {
+       "text": "Jadi, sebagai rumusan: Encik Ravi akan menyemak angka itu sebelum hari Khamis.",
+       "meaning": {
+        "en": "menyemak = check; who, what and by when to close the meeting.",
+        "ja": "menyemak＝確認する。誰が、何を、いつまでにで会議を締める。",
+        "ja_en": "menyemak = check. Close the meeting with who, what and by when."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese 提案 is a noun that becomes a verb with する. Malay changes the word itself: cadangan (noun), mencadangkan (verb).",
+      "ja": "日本語の「提案」は「する」を付ければ動詞になります。マレー語は語そのものが変わります：cadangan（名詞）、mencadangkan（動詞）。",
+      "ja_en": "Japanese 'teian' becomes a verb by adding 'suru'. In Malay the word itself changes: cadangan (noun), mencadangkan (verb)."
+     }
+    }
+   ]
+  }
+ ]
+}
