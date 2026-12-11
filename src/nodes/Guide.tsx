@@ -44,7 +44,7 @@ export function Guide({ kind, situation }: { kind: GuideKind; situation?: string
         <button type="button" class={`icon-btn guide-help${open ? ' on' : ''}`} aria-expanded={open} aria-label={t('guide.help')} title={t('guide.help')} data-testid="guide-help" onClick={() => setOpen(!open)}>❓</button>
       </div>
       {open && (
-        <div class="guide-more" data-testid="guide-more">
+        <div class="guide-more" data-testid="guide-more" tabIndex={0} role="region" aria-label={t('guide.help')}>
           {level === 'full' && learnt && <p class="muted small" lang={settings.targetLang}>{tIn(settings.targetLang, `guide.${kind}.do`)}</p>}
           {situation && <p class="guide-sit">📍 {situation}</p>}
           <p>{t(`guide.${kind}.more`)}</p>

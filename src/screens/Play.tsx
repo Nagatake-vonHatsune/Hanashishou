@@ -141,7 +141,7 @@ export function Play({ route }: { route: PlayRoute }) {
         <header class="play-header">
           <a class="icon-btn" href={href.home()} aria-label={t('common.home')}>←</a>
           <div class="play-title">
-            <div class="ep">{episodeTitle}</div>
+            <h1 class="ep">{episodeTitle}</h1>
             <div class="sc">
               {t('play.sceneOf', { n: player.sceneIndex + 1, total: player.sceneCount })} · {sceneTitle}
               {!canSpeak && <span class="text-only"> · {t('speech.textOnly')}</span>}
@@ -153,8 +153,11 @@ export function Play({ route }: { route: PlayRoute }) {
             </div>
           </div>
           {settings.notepad !== 'off' && (
-            <button type="button" class="icon-btn notes-toggle" aria-label={t('notepad.title')} onClick={() => setNotesOpen(!notesOpen)}>
-              📝<span class="count">{player.notes.length}</span>
+            <button type="button" class="icon-btn notes-toggle" title={t('notepad.title')} onClick={() => setNotesOpen(!notesOpen)}>
+              {/* Named from its content (the count stays part of the name): "Notepad 2" */}
+              <span aria-hidden="true">📝</span>
+              <span class="sr-only">{t('notepad.title')} </span>
+              <span class="count">{player.notes.length}</span>
             </button>
           )}
           {/* One menu for everything that is not the conversation: end and evaluate, play options, feedback. */}

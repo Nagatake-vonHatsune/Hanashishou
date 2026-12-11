@@ -1,0 +1,63 @@
+name: a11y
+
+# Accessibility audit (docs/RELEASE-1.0.md item 12). axe-core on every main screen in all themes, light and dark,
+# high contrast and the three interface languages (tests/e2e/a11y.mjs), then Lighthouse on the start page.
+# Same phone-like fonts as the check workflow, so colour contrast and text sizes are judged as on a phone.
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: a11y-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  a11y:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      # Audit tools are added here without touching package.json, as in the check workflow.
+      - run: npm install --no-save playwright@1.63.0 axe-core@4 lighthouse@12
+      - run: npx playwright install --with-deps chromium
+      - name: Phone-like fonts (Inter for the system font, see .github/fonts)
+        run: |
+          sudo apt-get install -y --no-install-recommends fonts-inter
+          sudo cp .github/fonts/56-prefer-inter.conf /etc/fonts/conf.d/
+          fc-cache -f
+      - name: axe audit (all screens, themes and languages)
+        run: node tests/e2e/a11y.mjs
+        env:
+          A11Y_STRICT: '1' # serious or critical WCAG findings fail the check; best-practice findings only report
+      - name: Lighthouse (start page, report only)
+        run: |
+          npx vite preview --port 4182 --strictPort &
+          sleep 3
+          export CHROME_PATH=$(node -e "console.log(require('playwright').chromium.executablePath())")
+          for preset in mobile desktop; do
+            flag=""; [ "$preset" = desktop ] && flag="--preset=desktop"
+            npx lighthouse http://localhost:4182/ $flag --only-categories=accessibility,best-practices,performance \
+              --chrome-flags="--headless=new --no-sandbox" --output=json --output-path=test-results/lighthouse-$preset.json --quiet
+            node -e '
+              const r = require(process.argv[1]);
+              console.log(`Lighthouse (${process.argv[2]}): ` + Object.values(r.categories).map((c) => `${c.title} ${Math.round(c.score * 100)}`).join(", "));
+              for (const c of Object.values(r.categories)) for (const ref of c.auditRefs) {
+                const a = r.audits[ref.id];
+                if (a.score !== null && a.score < 0.9 && ref.weight > 0) console.log(`  - [${c.title}] ${a.title} (${a.displayValue ?? Math.round(a.score * 100)})`);
+              }' "$PWD/test-results/lighthouse-$preset.json" $preset
+          done
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: a11y-report
+          path: test-results/
+          retention-days: 14
+          if-no-files-found: ignore

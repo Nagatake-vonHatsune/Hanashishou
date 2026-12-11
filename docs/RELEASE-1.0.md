@@ -17,9 +17,9 @@ The current version is **0.9.0** (release candidate). Bump `package.json` to 1.0
 | 7 | **Native-speaker review of all Japanese**: UI, explainers, stories, Level Check questions, mascot name 獅子王師匠 | ⏳ To do | Sam to find a reviewer; work from `docs/translation-review.md` |
 | 8 | **Native-speaker review of all Malay**: the same scope, plus the band 1-2 root-word rule | ⏳ To do | Sam to find a reviewer |
 | 9 | **Teacher review of the Level Check**: are questions pitched at the right CEFR level, and are the guides (IELTS, JLPT) worded fairly? | ⏳ To do | A language teacher |
-| 10 | **Real-phone test**: iPhone (Safari) and Android (Chrome) install to the home screen, airplane mode, voices (offline check, text-only fallback), pair mode, print/share | ⏳ To do | Sam |
+| 10 | **Real-phone test**: iPhone (Safari) and Android (Chrome) install to the home screen, airplane mode, voices (offline check, text-only fallback), pair mode, print/share | ⏳ To do: checklist in `docs/PHONE-TEST.md` | Sam |
 | 11 | **Small pilot**: about 5 learners for a week; fix what the 💬 feedback codes report | ⏳ To do | Sam collects; Claude fixes |
-| 12 | Accessibility and PWA audit (Lighthouse, screen reader spot check, contrast in all four themes) | ⏳ To do | Claude, in a session with Lighthouse available |
+| 12 | Accessibility and PWA audit (Lighthouse, screen reader spot check, contrast in all four themes) | ✅ Automated audit passes on every change (11 Dec 2026): axe finds nothing in any theme or language, Lighthouse Accessibility 100 and Best Practices 100. The screen reader spot check is in `docs/PHONE-TEST.md` (section 4) | Claude; spot check Sam |
 | 13 | Cloudflare production deploy from `main` confirmed, including service worker updates | ⏳ To confirm | Sam (dashboard) |
 | 14 | Name check: native reaction to "Hanashishou 話匠" (SPEC 16) | ⏳ To do | Sam |
 | 15 | Character cameos (Miku, Jinx, Azula as role cameos): final decision to keep for public release, given the rights note in AUTHORING.md | ⏳ Decision | Sam |
