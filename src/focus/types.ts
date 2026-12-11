@@ -1,4 +1,5 @@
-// Focus packs: targeted practice outside the scene mode (grammar, finish the email, free talk). English only.
+// Focus packs: targeted practice outside the scene mode (grammar, finish the email, free talk, lessons). English learners'
+// packs are in content/focus/, Malay and Japanese learners' in content/focus/targets/<lang>/ (the same formats).
 // Authored in content/focus/<pack>.json; the build checks them and writes public/content/focus/.
 
 import type { Band } from '../content/types';

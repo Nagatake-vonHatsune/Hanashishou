@@ -239,8 +239,9 @@ The build links them up and the student picks one in Settings ("I'm learning"). 
 
 ## Focus packs (`content/focus/`)
 
-Focus packs (集中練習) are short, targeted practice outside the scenes, for English learners only (SPEC 8.2). One JSON
-file per pack; the file name is the pack `id`. `npm run content` checks them and writes `public/content/focus/`.
+Focus packs (集中練習) are short, targeted practice outside the scenes (SPEC 8.2). One JSON file per pack; the file
+name is the pack `id`. `npm run content` checks them and writes `public/content/focus/`. This section describes the
+English learners' packs; Malay and Japanese learners have their own (see "Focus for Malay and Japanese learners" below).
 
 - **Bands:** every item, email and card has a `band` of 2, 3 or 4 (Developing ≈ B1, Confident ≈ B2, Advanced ≈ C1).
   The pack's band chips and per-band counts come from these. Aim for about 10 grammar items per band.
@@ -283,6 +284,29 @@ sense without it. Class runs record nothing for the device's learner unless "Rec
 accuracy; a talk card counts as a speak-aloud self-rating (first attempt only). Only work at or above the learner's band
 counts, and work above it that goes well counts double (a stretch). Grammar items and emails that were not perfect go
 to Redo my mistakes.
+
+### Focus for Malay and Japanese learners (`content/focus/targets/<lang>/`)
+
+Malay learners' packs are in `content/focus/targets/ms/`, Japanese learners' in `content/focus/targets/ja/` (lessons in
+a `lessons/` folder inside each). The formats and checks are the ones above, with these differences:
+
+- **The learnt language is Malay or Japanese**: prompts, options, sentences, `corrected`, build `target`s, emails,
+  questions, phrases and model answers. `context` stays a one-line English work situation.
+- **Explanations** (`why`, `rule`, `meaning`, titles, topics) are English plus the other support language: Malay
+  learners' packs carry `{ en, ja, ja_en }` (the learner is Japanese or reads English), Japanese learners' packs carry
+  `{ en, ms }` (the learner is Malaysian or reads English). Titles, summaries and topic labels carry all three
+  (`en`, `ja`, `ms`), because they follow the interface language. In a Japanese `meaning`, write ＝ (full width).
+- **Japanese sentences are written with a space between tiles** (as in the minigames): `毎朝 電車 [を] 乗って 会社に 来ます。`
+  The app joins Japanese tiles without spaces for display and speech; the build compares a fix with `corrected` the same way.
+- **Pack ids start with the language** (`ms-aspect`, `ja-particles`): progress is saved as `<pack>/<item>`, so the
+  build fails if an id is used in two languages. The ids `ms`, `ja`, `en`, `targets` and `lesson` are reserved.
+- **Malay** follows the shared ledger (`docs/katakata-malay-ledger.csv`) and Sam's decisions: standard (DBP) forms
+  first, no Indonesian forms, and none of the dropped words (set, lupakan, fon; lepaskan for "let it go"; headphone and
+  earphone stay in English).
+- Everything here is a **draft for native review**, like the other Malay and Japanese text.
+
+The app builds `public/content/focus/<lang>/` (an `index.json` is written even when a language has no packs yet, and
+Focus then says so).
 
 ### Lessons (`content/focus/lessons/`, Lesson mode)
 

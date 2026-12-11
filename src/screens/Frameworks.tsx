@@ -9,16 +9,14 @@ import { BilingualText } from '../nodes/BilingualText';
 import { sceneKey } from '../store';
 import type { ContentIndex } from '../content/types';
 import { loadFocusIndex, loadFocusPack } from '../content/loader';
-import { currentTarget } from '../store';
 import { txIn } from '../focus/logic';
 import { unitKey } from '../focus/record';
 import type { TalkPack } from '../focus/types';
 
-/** Free-talk cards in Focus (English only) that suggest a framework: they count as uses too. */
+/** Free-talk cards in the learnt language's Focus that suggest a framework: they count as uses too. */
 function useTalkCards() {
   const [cards, setCards] = useState<{ packId: string; id: string; framework: string; topic: TalkPack['cards'][number]['topic'] }[]>([]);
   useEffect(() => {
-    if (currentTarget() !== 'en') return;
     void loadFocusIndex()
       .then((idx) => Promise.all(idx.packs.filter((p) => p.kind === 'talk').map((p) => loadFocusPack<TalkPack>(p.id))))
       .then((packs) => setCards(packs.flatMap((p) => p.cards.map((c) => ({ packId: p.id, id: c.id, framework: c.framework, topic: c.topic })))))

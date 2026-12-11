@@ -21,7 +21,7 @@ export function Home() {
   const [suggestion, setSuggestion] = useState<SceneCandidate | null>(null);
   const [focus, setFocus] = useState<FocusIndex | null>(null);
   useEffect(() => {
-    if (currentTarget() === 'en') void loadFocusIndex().then(setFocus).catch(() => setFocus(null));
+    void loadFocusIndex().then(setFocus).catch(() => setFocus(null));
     void loadIndex().then((idx) => {
       setIndex(idx);
       // A fresh suggestion each time Home opens: an unplayed scene near the student's level if there is one.

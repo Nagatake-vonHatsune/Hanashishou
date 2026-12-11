@@ -2,6 +2,7 @@
 // too stiff, each with a note), write one part yourself, compare with model answers at bands 2, 3 and 4, and tick
 // the self-check list. The typed text is saved on this device only and never sent anywhere.
 
+import { currentTarget } from '../store';
 import { useMemo, useRef, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { t } from '../i18n';
@@ -153,7 +154,7 @@ export function EmailRun({ pack, meta, email, selfCheck, mode }: { pack: EmailPa
       {step !== 'brief' && (
         <section class="card focus-mail" aria-label={t('focus.email.title')}>
           <p class="focus-mail-subject"><span class="muted small">{t('focus.email.subject')}</span> {email.subject}</p>
-          <div class="focus-mail-body" lang="en">
+          <div class="focus-mail-body" lang={currentTarget()}>
             {email.body.split('\n').map((line, n) => (
               <p key={n}>
                 {line.split(/(\{\{\w+\}\})/).map((part, k) => {
@@ -177,7 +178,7 @@ export function EmailRun({ pack, meta, email, selfCheck, mode }: { pack: EmailPa
       {step === 'gaps' && active && (
         <section class="card" data-testid="email-gap">
           <p class="card-kicker">{t('focus.email.gap', { n: gapOrder.indexOf(active) + 1, total: gapOrder.length, part: t(`focus.part.${active.part}`) })}</p>
-          <div class="quiz-options" lang="en">
+          <div class="quiz-options" lang={currentTarget()}>
             {order(`${email.id}-${active.id}`, active.options.length).map((i, n) => {
               const o = active.options[i];
               // After stepping back the right option may already have been picked once: it stays pickable.
@@ -253,7 +254,7 @@ export function EmailRun({ pack, meta, email, selfCheck, mode }: { pack: EmailPa
           <BilingualText value={tx(email.write.task, sl)} />
           <textarea
             class="focus-draft"
-            lang="en"
+            lang={currentTarget()}
             rows={4}
             value={draft}
             spellcheck
@@ -277,7 +278,7 @@ export function EmailRun({ pack, meta, email, selfCheck, mode }: { pack: EmailPa
             {FOCUS_BANDS.map((b) => (
               <div key={b} class={`focus-model${played === FOCUS_BANDS.indexOf(b) ? ' playing' : ''}`}>
                 <span class={`focus-band b${b}`}>{bandLabel(b)}</span>
-                <p lang="en">{email.write.models[b]}</p>
+                <p lang={currentTarget()}>{email.write.models[b]}</p>
                 <button type="button" class="icon-btn" aria-label={t('speech.replay')} onClick={() => say(email.write.models[b])}>🔊</button>
               </div>
             ))}

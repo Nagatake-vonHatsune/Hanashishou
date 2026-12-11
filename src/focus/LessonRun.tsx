@@ -9,7 +9,7 @@ import { useEffect, useMemo, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { t } from '../i18n';
 import { say, stopAll } from '../app/say';
-import { update } from '../store';
+import { currentTarget, update } from '../store';
 import { BilingualText } from '../nodes/BilingualText';
 import type { SpeakRating } from '../level';
 import { DEFAULT_TIMER, TALK_TIMERS, tx, txIn } from './logic';
@@ -90,7 +90,7 @@ function Model({ step, onNext }: { step: ModelStep; onNext: () => void }) {
     <section class="card lesson-model" data-testid="lesson-model">
       <h2 class="card-kicker">{step.lines?.length ? '💬' : '📌'} {txIn(step.title, profile.settings.uiLang)}</h2>
       {!!step.lines?.length && (
-        <ul class="lesson-dialogue" lang="en">
+        <ul class="lesson-dialogue" lang={currentTarget()}>
           {step.lines.map((l, i) => (
             <li key={i}>
               <span class="lesson-speaker">{l.speaker}</span>
@@ -152,11 +152,11 @@ function Talk({ step, review, onRate, onDone }: { step: TalkStep; review?: boole
         <span class="card-kicker">🗣️ {t('lesson.talk')}</span>
       </div>
       <BilingualText value={tx(step.task, sl)} />
-      <ol class="focus-questions" lang="en">{step.questions.map((q) => <li key={q}>{q}</li>)}</ol>
+      <ol class="focus-questions" lang={currentTarget()}>{step.questions.map((q) => <li key={q}>{q}</li>)}</ol>
       {(phase === 'prepare' || phase === 'speaking') && (
         <div>
           <span class="card-kicker">💬 {t('focus.talk.phrases')}</span>
-          <ul class="focus-phrases" lang="en">
+          <ul class="focus-phrases" lang={currentTarget()}>
             {step.phrases.map((p) => <li key={p}><button type="button" class="link-btn" onClick={() => say(p)} aria-label={`${t('speak.hear')}: ${p}`}>🔊</button> {p}</li>)}
           </ul>
         </div>
@@ -196,7 +196,7 @@ function Talk({ step, review, onRate, onDone }: { step: TalkStep; review?: boole
           {FOCUS_BANDS.map((b, n) => (
             <div key={b} class={`focus-model${played === n ? ' playing' : ''}`}>
               <span class={`focus-band b${b}`}>{cefr(b)}</span>
-              <p lang="en">{step.models[b]}</p>
+              <p lang={currentTarget()}>{step.models[b]}</p>
               <Say text={step.models[b]} />
             </div>
           ))}

@@ -1,5 +1,7 @@
-// Focus packs: content/focus/<pack>.json → public/content/focus/<pack>.json + focus/index.json.
-// Checks every pack so writers find mistakes before learners do. Called from build-content.ts.
+// Focus packs: content/focus/<pack>.json → public/content/focus/<pack>.json + focus/index.json (English learners), and
+// content/focus/targets/<lang>/<pack>.json → public/content/focus/<lang>/... (Malay and Japanese learners, the same
+// formats with the practised sentences in that language). Checks every pack so writers find mistakes before learners
+// do. Called from build-content.ts.
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -23,6 +25,10 @@ interface Ctx {
 }
 
 const KINDS = ['grammar', 'email', 'talk'];
+/** The other learnt languages, each with its own Focus under content/focus/targets/<lang>/. */
+export const FOCUS_TARGETS = ['ms', 'ja'] as const;
+/** Pack ids that would clash with a route or an output folder. */
+const RESERVED_IDS = ['lesson', 'targets', 'en', ...FOCUS_TARGETS];
 
 /** Remove reviewer-only fields (ja_en) from every Text3 in the output. */
 function strip(v: unknown): unknown {
@@ -36,8 +42,31 @@ function strip(v: unknown): unknown {
 }
 
 export function buildFocus(ctx: Ctx): { packs: number; units: number; lessons: number } {
-  const dir = path.join(ctx.src, 'focus');
-  if (!fs.existsSync(dir)) return { packs: 0, units: 0, lessons: 0 };
+  const total = { packs: 0, units: 0, lessons: 0 };
+  allIds.clear();
+  const add = (r: typeof total) => ((total.packs += r.packs), (total.units += r.units), (total.lessons += r.lessons));
+  add(buildFocusFor(ctx, 'en', path.join(ctx.src, 'focus'), path.join(ctx.out, 'focus')));
+  // Every other learnt language gets an index, empty until it has packs, so the app can tell "none yet" from a failed load.
+  for (const t of FOCUS_TARGETS) add(buildFocusFor(ctx, t, path.join(ctx.src, 'focus', 'targets', t), path.join(ctx.out, 'focus', t)));
+  return total;
+}
+
+/** Pack ids across every learnt language: progress is saved as "<pack>/<unit>", so a pack id may be used once only. */
+const allIds = new Map<string, string>();
+
+/** One learnt language's Focus: packs in `dir`, lessons in `dir`/lessons, everything written to `outDir`. */
+function buildFocusFor(base: Ctx, target: string, dir: string, outDir: string): { packs: number; units: number; lessons: number } {
+  const label = path.relative(base.src, dir).split(path.sep).join('/');
+  // The learnt language is never a support language for its own packs.
+  const ctx = { ...base, supportLangs: base.supportLangs.filter((l) => l !== target) };
+  const empty: FocusIndex = { packs: [], selfCheck: [], lessons: [] };
+  if (!fs.existsSync(dir)) {
+    if (target !== 'en') {
+      fs.mkdirSync(outDir, { recursive: true });
+      fs.writeFileSync(path.join(outDir, 'index.json'), JSON.stringify(empty));
+    }
+    return { packs: 0, units: 0, lessons: 0 };
+  }
   const { err, warn } = ctx;
   const missing: Record<string, number> = {};
   const text = (where: string, t: Text3 | undefined, what: string, needed = true) => {
@@ -57,17 +86,19 @@ export function buildFocus(ctx: Ctx): { packs: number; units: number; lessons: n
 
   const selfCheckFile = path.join(dir, 'self-check.json');
   const selfCheck = fs.existsSync(selfCheckFile) ? (JSON.parse(fs.readFileSync(selfCheckFile, 'utf8')) as Text3[]) : [];
-  selfCheck.forEach((t, i) => text(`focus/self-check.json ${i + 1}`, t, 'self-check line'));
+  selfCheck.forEach((t, i) => text(`${label}/self-check.json ${i + 1}`, t, 'self-check line'));
 
   const metas: FocusPackMeta[] = [];
   let units = 0;
   const ids = new Set<string>();
   for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.json') && f !== 'self-check.json').sort()) {
-    const where = `focus/${file}`;
+    const where = `${label}/${file}`;
     const pack = JSON.parse(fs.readFileSync(path.join(dir, file), 'utf8')) as FocusPack;
     if (`${pack.id}.json` !== file) err(where, `id "${pack.id}" does not match the file name`);
     if (ids.has(pack.id)) err(where, 'duplicate pack id');
-    if (pack.id === 'lesson') err(where, 'the id "lesson" is reserved for the #/focus/lesson/<id> route');
+    else if (allIds.has(pack.id)) err(where, `pack id "${pack.id}" is already used in ${allIds.get(pack.id)} (ids must differ across languages)`);
+    allIds.set(pack.id, label);
+    if (RESERVED_IDS.includes(pack.id)) err(where, `the id "${pack.id}" is reserved (a route or an output folder)`);
     ids.add(pack.id);
     if (!KINDS.includes(pack.kind)) err(where, `unknown kind "${pack.kind}"`);
     text(where, pack.title, 'title');
@@ -114,7 +145,7 @@ export function buildFocus(ctx: Ctx): { packs: number; units: number; lessons: n
           if (p.wrong < 0 || (it.sentence.match(/\[/g) ?? []).length !== 1) err(w, 'sentence needs exactly one [wrong part]');
           if (!it.corrected?.trim()) err(w, 'needs the corrected sentence');
           if (it.options.some((o) => o.text === p.tokens[p.wrong])) err(w, 'an option repeats the wrong part');
-          if (applyFix(it.sentence, it.options[0].text) !== it.corrected.trim()) err(w, `the first option does not turn the sentence into "corrected" (got "${applyFix(it.sentence, it.options[0].text)}")`);
+          if (applyFix(it.sentence, it.options[0].text) !== applyFix(it.corrected, '')) err(w, `the first option does not turn the sentence into "corrected" (got "${applyFix(it.sentence, it.options[0].text)}")`);
         }
         if (it.type === 'build') {
           if (tiles(it.target).length < 4) err(w, 'build items need at least 4 tiles');
@@ -180,16 +211,17 @@ export function buildFocus(ctx: Ctx): { packs: number; units: number; lessons: n
       id: pack.id, kind: pack.kind, icon: pack.icon, order: pack.order, title: pack.title, summary: pack.summary,
       bands: FOCUS_BANDS.filter((b) => perBand[b]), count: list.length, perBand,
     });
-    const outFile = path.join(ctx.out, 'focus', `${pack.id}.json`);
+    const outFile = path.join(outDir, `${pack.id}.json`);
     fs.mkdirSync(path.dirname(outFile), { recursive: true });
     fs.writeFileSync(outFile, JSON.stringify(strip(pack)));
   }
-  if (!selfCheck.length && metas.some((m) => m.kind === 'email')) err('focus/self-check.json', 'the email packs need a self-check list');
-  for (const [l, n] of Object.entries(missing)) warn('focus', `${n} text(s) without ${l === 'ja_en' ? 'a JA → EN back-translation' : `a "${l}" translation`}`);
+  if (!selfCheck.length && metas.some((m) => m.kind === 'email')) err(`${label}/self-check.json`, 'the email packs need a self-check list');
+  for (const [l, n] of Object.entries(missing)) warn(label, `${n} text(s) without ${l === 'ja_en' ? 'a JA → EN back-translation' : `a "${l}" translation`}`);
   metas.sort((a, b) => a.order - b.order);
   // Lesson mode: content/focus/lessons/ (checked by the same rules as npm run check:lessons).
-  const lessons = buildLessons({ src: ctx.src, out: ctx.out, packIds: metas.map((m) => m.id), supportLangs: ctx.supportLangs, err, warn });
+  const lessons = buildLessons({ src: ctx.src, out: ctx.out, focusDir: dir, outDir, target, packIds: metas.map((m) => m.id), supportLangs: ctx.supportLangs, err, warn });
   const index: FocusIndex = { packs: strip(metas) as FocusPackMeta[], selfCheck: strip(selfCheck) as Text3[], lessons: strip(lessons) as never };
-  fs.writeFileSync(path.join(ctx.out, 'focus', 'index.json'), JSON.stringify(index));
+  fs.mkdirSync(outDir, { recursive: true });
+  fs.writeFileSync(path.join(outDir, 'index.json'), JSON.stringify(index));
   return { packs: metas.length, units, lessons: lessons.length };
 }

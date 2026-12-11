@@ -1,6 +1,7 @@
 // One grammar item: choose the right form, fix the mistake, or build the sentence (the Sentence Builder minigame).
 // No fail state: a wrong pick shows why and the learner tries again. The score counts the first try only.
 
+import { currentTarget } from '../store';
 import { useMemo, useState } from 'preact/hooks';
 import { t } from '../i18n';
 import { say } from '../app/say';
@@ -10,6 +11,7 @@ import { minigames } from '../minigames/registry';
 import type { MinigameResult } from '../minigames/types';
 import type { PackData, SentenceBuilderData } from '../content/types';
 import { fixDisplay, itemScore, parseFix, tx, txIn } from './logic';
+import { plain } from '../i18n/text';
 import type { BuildItem, ChooseItem, FixItem, GrammarItem, GrammarPack, Option } from './types';
 import { useFocusKeys } from './keys';
 import { bandLabel, Meaning } from './ui';
@@ -97,12 +99,12 @@ function Choose({ item, onDone, review }: ItemProps<ChooseItem>) {
   });
   return (
     <>
-      <p class="focus-prompt" lang="en">
+      <p class="focus-prompt" lang={currentTarget()}>
         {before}
         <span class={`focus-gap${solved ? ' filled' : ''}`}>{solved ? item.options[0].text : '____'}</span>
         {after}
       </p>
-      <div class="quiz-options" lang="en">
+      <div class="quiz-options" lang={currentTarget()}>
         {order.map((i, n) => (
           <button
             key={i}
@@ -127,7 +129,7 @@ function Choose({ item, onDone, review }: ItemProps<ChooseItem>) {
       {solved && (
         <div class="quiz-feedback good" aria-live="polite">
           <span class="verdict">{revealed ? '👁' : '✓'} {t(verdictKey(tried[0] === 0, revealed))}</span>
-          <p class="focus-full" lang="en">{full} <SpeakButtons text={full} /></p>
+          <p class="focus-full" lang={currentTarget()}>{full} <SpeakButtons text={full} /></p>
           <AllWhys options={item.options} label={(o) => o.text} />
           <Rule item={item} />
           <button type="button" class="btn primary" onClick={finish} data-testid="focus-next">{t('focus.next')}</button>
@@ -155,14 +157,14 @@ function Fix({ item, onDone, review }: ItemProps<FixItem>) {
     enter: finish,
     reveal: () => !solved && setRevealed(true),
     next: () => (solved ? finish() : setRevealed(true)),
-    play: () => void say(solved ? item.corrected : fixDisplay(item.sentence)),
+    play: () => void say(plain(solved ? item.corrected : fixDisplay(item.sentence))),
   });
   const lastTap = taps[taps.length - 1];
   const lastPick = tried[tried.length - 1];
   return (
     <>
       <p class="muted small">{found ? t('focus.fix.choose') : t('focus.fix.tap')}</p>
-      <p class="focus-tokens" lang="en" aria-label={fixDisplay(item.sentence)}>
+      <p class="focus-tokens" lang={currentTarget()} aria-label={plain(fixDisplay(item.sentence))}>
         {parts.tokens.map((tok, i) => (
           <button
             key={i}
@@ -179,7 +181,7 @@ function Fix({ item, onDone, review }: ItemProps<FixItem>) {
       </p>
       {!found && lastTap !== undefined && <p class="quiz-feedback miss" aria-live="polite"><span class="verdict">✗ {t('focus.fix.notThat')}</span></p>}
       {found && (
-        <div class="quiz-options" lang="en">
+        <div class="quiz-options" lang={currentTarget()}>
           {order.map((i, n) => (
             <button
               key={i}
@@ -204,7 +206,7 @@ function Fix({ item, onDone, review }: ItemProps<FixItem>) {
       {solved && (
         <div class="quiz-feedback good" aria-live="polite">
           <span class="verdict">{revealed ? '👁' : '✓'} {t(verdictKey(taps[0] === parts.wrong && tried[0] === 0, revealed))}</span>
-          <p class="focus-full" lang="en">{item.corrected} <SpeakButtons text={item.corrected} /></p>
+          <p class="focus-full" lang={currentTarget()}>{plain(item.corrected)} <SpeakButtons text={plain(item.corrected)} /></p>
           <AllWhys options={item.options} label={label} />
           <Rule item={item} />
           <button type="button" class="btn primary" onClick={finish} data-testid="focus-next">{t('focus.next')}</button>
@@ -233,14 +235,14 @@ function Build({ item, onDone, review }: ItemProps<BuildItem>) {
     enter: () => score !== null && onDone(score),
     reveal,
     next: () => (score !== null ? onDone(score) : reveal()),
-    play: () => void (score !== null && say(item.target)),
+    play: () => void (score !== null && say(plain(item.target))),
   });
   return score === null ? (
     <Game data={data} hint={hint} onDone={(r: MinigameResult) => setScore(r.score)} say={(s: string, slow?: boolean) => say(s, slow)} pack={NO_PACK} supportLang={profile.settings.supportLang} />
   ) : (
     <div class="quiz-feedback good">
       {revealed && <span class="verdict">👁 {t('focus.revealed')}</span>}
-      <p class="focus-full" lang="en">{item.target} <SpeakButtons text={item.target} /></p>
+      <p class="focus-full" lang={currentTarget()}>{plain(item.target)} <SpeakButtons text={plain(item.target)} /></p>
       <Rule item={item} />
       <button type="button" class="btn primary" onClick={() => onDone(score)} data-testid="focus-next">{t('focus.next')}</button>
     </div>

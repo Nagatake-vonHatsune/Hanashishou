@@ -5,6 +5,7 @@
 // learner picked. Wrong and blunt sentences are never read aloud. No fail state: a wrong pick explains and goes on.
 // Keys (class view and keyboards): 1 to 4 choose, Next reveals first and then moves on, R reveals, P plays.
 
+import { currentTarget } from '../store';
 import { useMemo, useState } from 'preact/hooks';
 import { t } from '../i18n';
 import { say } from '../app/say';
@@ -65,7 +66,7 @@ function Verdict({ o, mine, hideFix }: { o: LessonOption; mine?: 'ok' | 'miss'; 
   return (
     <li class={`lesson-verdict ${v}${mine ? ` judged-${mine}` : ''}`} data-testid="lesson-verdict" data-verdict={o.verdict}>
       <div class="lesson-verdict-head">
-        <strong lang="en" class={textClass[v]}>{MARK[v]} {o.text}</strong>
+        <strong lang={currentTarget()} class={textClass[v]}>{MARK[v]} {o.text}</strong>
         {ok ? <span class={`focus-band b${o.band}`} data-testid="lesson-level">{cefr(o.band as number)}</span> : v === 'blunt' ? <BluntChip /> : <ErrorChip error={o.error} />}
         {ok && <Say text={o.text} />}
         {mine && <span class="lesson-mine muted small">{t(mine === 'ok' ? 'lesson.mine.ok' : 'lesson.mine.miss')}</span>}
@@ -74,7 +75,7 @@ function Verdict({ o, mine, hideFix }: { o: LessonOption; mine?: 'ok' | 'miss'; 
       {ok && o.why && <BilingualText value={tx(o.why, sl)} />}
       {!ok && o.note && <BilingualText value={tx(o.note, sl)} />}
       {!ok && o.fix && !hideFix && (
-        <p class="lesson-fix" lang="en"><strong>→ {v === 'blunt' ? `${t('lesson.blunt.softer')} ` : ''}{o.fix}</strong> <Say text={o.fix} /></p>
+        <p class="lesson-fix" lang={currentTarget()}><strong>→ {v === 'blunt' ? `${t('lesson.blunt.softer')} ` : ''}{o.fix}</strong> <Say text={o.fix} /></p>
       )}
     </li>
   );
@@ -138,9 +139,9 @@ function Choice({ item, onDone, review }: LessonItemProps) {
   const right = item.options.filter((o, i) => (o.verdict === 'correct') === sel.includes(i)).length;
   return (
     <>
-      {item.prompt && <p class="lesson-prompt" lang="en">{item.prompt}</p>}
+      {item.prompt && <p class="lesson-prompt" lang={currentTarget()}>{item.prompt}</p>}
       <p class="muted small">{t('lesson.choice.how')}</p>
-      <div class="quiz-options" lang="en" role="group">
+      <div class="quiz-options" lang={currentTarget()} role="group">
         {order.map((i, n) => {
           const o = item.options[i];
           const on = sel.includes(i);
@@ -189,8 +190,8 @@ function Pair({ item, onDone, review }: LessonItemProps) {
   });
   return (
     <>
-      <p class="lesson-prompt">{item.prompt ? <span lang="en">{item.prompt}</span> : t('lesson.pair.how')}</p>
-      <div class="quiz-options lesson-pair" lang="en">
+      <p class="lesson-prompt">{item.prompt ? <span lang={currentTarget()}>{item.prompt}</span> : t('lesson.pair.how')}</p>
+      <div class="quiz-options lesson-pair" lang={currentTarget()}>
         {order.map((i, n) => {
           const o = item.options[i];
           const cls = done ? ` ${verdictClass(o)}` : '';
@@ -236,8 +237,8 @@ function Spot({ item, onDone, review }: LessonItemProps) {
   });
   return (
     <>
-      {item.prompt && <p class="muted" lang="en">{item.prompt}</p>}
-      <p class={`lesson-spot-sentence${blunt ? ' blunt' : ''}`} lang="en" data-testid="lesson-spot-sentence">{wrong?.text}</p>
+      {item.prompt && <p class="muted" lang={currentTarget()}>{item.prompt}</p>}
+      <p class={`lesson-spot-sentence${blunt ? ' blunt' : ''}`} lang={currentTarget()} data-testid="lesson-spot-sentence">{wrong?.text}</p>
       <p class="lesson-say-aloud">🗣️ {t(blunt ? 'lesson.spot.howBlunt' : 'lesson.spot.how')}</p>
       {!shown ? (
         <button type="button" class="btn primary" onClick={() => setShown(true)} data-testid="lesson-show">👁 {t('lesson.spot.show')}</button>
@@ -293,7 +294,7 @@ function Slip({ item, onDone, review }: LessonItemProps) {
   return (
     <>
       <p class="muted small">{t('lesson.slip.how')}</p>
-      <ol class="lesson-lines" lang="en">
+      <ol class="lesson-lines" lang={currentTarget()}>
         {item.options.map((o, i) => {
           const isWrong = i === wrongAt;
           const cls = found && isWrong ? ` found${blunt ? ' blunt' : ''}` : taps.includes(i) ? ' fine' : '';
@@ -322,7 +323,7 @@ function Slip({ item, onDone, review }: LessonItemProps) {
               <BilingualText value={tx(l1, profile.settings.supportLang)} />
             </div>
           )}
-          <p class="lesson-fixed" lang="en">{fixed} <Say text={fixed} /></p>
+          <p class="lesson-fixed" lang={currentTarget()}>{fixed} <Say text={fixed} /></p>
           <Rule item={item} />
           <NextBtn onClick={finish} />
         </div>

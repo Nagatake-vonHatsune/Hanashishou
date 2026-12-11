@@ -31,7 +31,10 @@ export const loadSharedStrings = (lang: string, target: string = currentTarget()
 export const loadCheckBank = (target: string = currentTarget()) => fetchJson<CheckBank>(`${target}/levelcheck.json`);
 export const loadBuyTime = (target: string = currentTarget()) => fetchJson<{ phrases: BuyTimePhrase[] }>(`${target}/buytime.json`).catch(() => ({ phrases: [] as BuyTimePhrase[] }));
 
-// Focus packs (English only): public/content/focus/index.json and focus/<pack>.json.
-export const loadFocusIndex = () => fetchJson<import('../focus/types').FocusIndex>('focus/index.json');
-export const loadFocusLesson = (id: string) => fetchJson<import('../focus/types').Lesson>(`focus/lessons/${encodeURIComponent(id)}.json`);
-export const loadFocusPack = <P extends import('../focus/types').FocusPack = import('../focus/types').FocusPack>(id: string) => fetchJson<P>(`focus/${encodeURIComponent(id)}.json`);
+// Focus packs: public/content/focus/index.json and focus/<pack>.json for English learners, focus/<lang>/... for the others.
+/** Each learnt language has its own Focus: English at focus/, Malay and Japanese at focus/<lang>/. */
+export const focusBase = (target: string = currentTarget()) => (target === 'en' ? 'focus' : `focus/${target}`);
+export const loadFocusIndex = (target: string = currentTarget()) => fetchJson<import('../focus/types').FocusIndex>(`${focusBase(target)}/index.json`);
+export const loadFocusLesson = (id: string, target: string = currentTarget()) => fetchJson<import('../focus/types').Lesson>(`${focusBase(target)}/lessons/${encodeURIComponent(id)}.json`);
+export const loadFocusPack = <P extends import('../focus/types').FocusPack = import('../focus/types').FocusPack>(id: string, target: string = currentTarget()) =>
+  fetchJson<P>(`${focusBase(target)}/${encodeURIComponent(id)}.json`);

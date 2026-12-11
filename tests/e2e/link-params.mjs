@@ -149,6 +149,17 @@ async function run(browser, ui) {
   check(!(await vis(page.getByTestId('lesson'))) && !(await vis(page.getByTestId('target-confirm'))), `[${ui}] Cancel on a lesson goes home (no English-only dead end)`);
   check((await settingsOf(page)).targetLang === 'ms', `[${ui}] Cancel leaves Malay`);
 
+  // ---- a Malay learner's Focus: its own packs, practised in Malay ----
+  await goHash(page, '#/focus');
+  await page.getByTestId('focus-home').waitFor({ timeout: 10000 });
+  const msPacks = await page.getByTestId('focus-pack').evaluateAll((as) => as.map((a) => a.getAttribute('href')));
+  check(msPacks.length > 0 && msPacks.every((h) => /#\/focus\/ms-/.test(h)), `[${ui}] Focus lists the Malay learners' packs (${msPacks.join(', ')})`);
+  await goHash(page, '#/focus/ms-aspect?mode=2');
+  await page.locator('[data-testid^="focus-item-"]').first().waitFor({ timeout: 10000 });
+  const langs = await page.locator('.focus-prompt[lang], .focus-tokens[lang], .focus-item .quiz-options[lang]').evaluateAll((els) => [...new Set(els.map((e) => e.getAttribute('lang')))]);
+  const isBuild = await vis(page.getByTestId('focus-item-build'));
+  check(isBuild || (langs.length === 1 && langs[0] === 'ms'), `[${ui}] the practised sentence is marked as Malay (lang ${langs.join(', ') || 'none: a build item'})`);
+
   // ---- Switch opens the lesson in English ----
   await goHash(page, '#/focus/lesson/tenses-lesson?target=en');
   await page.getByTestId('target-switch').click();
