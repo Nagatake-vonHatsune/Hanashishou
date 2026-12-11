@@ -32,7 +32,16 @@ interface PackBase {
 /** The eight error types for wrong options (typical slips of Japanese speakers; see src/focus/lesson.ts). A sentence
  *  that is grammatical but too direct for the situation is not an error type: it has the verdict "blunt". */
 export const ERROR_TYPES = ['article', 'plural', 'tense', 'preposition', 'word_order', 'dropped_subject', 'agreement', 'false_friend'] as const;
-export type ErrorType = (typeof ERROR_TYPES)[number];
+/** Malay learners' error types (typical slips of Japanese speakers learning Malay). */
+export const ERROR_TYPES_MS = ['affix', 'aspect', 'preposition', 'word_order', 'plural', 'passive', 'negation', 'false_friend'] as const;
+/** Japanese learners' error types (typical slips of Malay speakers learning Japanese). */
+export const ERROR_TYPES_JA = ['particle', 'conjugation', 'aspect', 'transitivity', 'keigo', 'counter', 'word_order', 'false_friend'] as const;
+export type ErrorType = (typeof ERROR_TYPES)[number] | (typeof ERROR_TYPES_MS)[number] | (typeof ERROR_TYPES_JA)[number];
+/** The error types of a learnt language's lessons. */
+export const errorTypesFor = (target: string): readonly string[] => (target === 'ms' ? ERROR_TYPES_MS : target === 'ja' ? ERROR_TYPES_JA : ERROR_TYPES);
+/** The interface key of an error type's label (add ".why" for its explanation): English learners' types are
+ *  lesson.error.<type>, the others lesson.error.<lang>.<type> (the same name can mean a different slip). */
+export const errorKey = (error: string, target: string) => (target === 'en' ? `lesson.error.${error}` : `lesson.error.${target}.${error}`);
 
 /** The three verdicts: right; wrong (not good English); blunt (grammatical, but wrong for the situation: too direct). */
 export const VERDICTS = ['correct', 'wrong', 'blunt'] as const;

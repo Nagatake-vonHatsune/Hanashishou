@@ -1,0 +1,1731 @@
+{
+ "id": "ms-polite-lesson",
+ "pack": "ms-polite",
+ "icon": "🤝",
+ "order": 3,
+ "title": {
+  "en": "Speaking politely to clients and seniors",
+  "ja": "顧客や目上の人に丁寧に話す",
+  "ja_en": "Speaking politely to clients and superiors",
+  "ms": "Bercakap dengan sopan kepada pelanggan dan orang atasan"
+ },
+ "summary": {
+  "en": "Polite Malay at work in one lesson: titles instead of 'you', soft requests with boleh, tolong and sila, polite conditions, and the fixed phrases of formal emails.",
+  "ja": "仕事で使う丁寧なマレー語を1回のレッスンで：「あなた」の代わりの敬称、boleh・tolong・sila を使ったやわらかい依頼、丁寧な条件、正式なメールの決まり文句。",
+  "ja_en": "Polite Malay used at work in one lesson: honorifics instead of 'you', soft requests using boleh/tolong/sila, polite conditions, and fixed phrases of formal emails.",
+  "ms": "Bahasa sopan di tempat kerja dalam satu pelajaran: gelaran sebagai ganti 'anda', permintaan lembut dengan boleh, tolong dan sila, syarat secara sopan, dan ungkapan tetap dalam e-mel rasmi."
+ },
+ "goal": {
+  "en": "Make a polite phone call to a client in Malay: greet with the right title, ask softly, suggest a new time and close politely.",
+  "ja": "マレー語で顧客に丁寧な電話ができる：正しい敬称であいさつし、やわらかく頼み、新しい時間を提案し、丁寧に締めくくる。",
+  "ja_en": "You can make a polite phone call to a client in Malay: greet with the right honorific, ask softly, propose a new time and close politely.",
+  "ms": "Membuat panggilan telefon yang sopan kepada pelanggan dalam bahasa Melayu: menyapa dengan gelaran yang betul, meminta dengan lembut, mencadangkan masa baharu dan menutup dengan sopan."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Introduce yourself to a new contact first. Then two quick checks and one message with a slip in it.",
+    "ja": "まず新しい取引先に自己紹介しましょう。そのあと短い確認問題2問と、ミスが1つあるメッセージです。",
+    "ja_en": "First, let's introduce yourself to a new business contact. After that, two short check questions and a message with one mistake."
+   },
+   "teacher": {
+    "en": "Pairs play contact and visitor for one minute, then swap. Listen for Encik and Puan before the name.",
+    "ja": "ペアで取引先と訪問者の役を1分ずつ演じ、交代します。名前の前に Encik や Puan が付いているかを聞きましょう。",
+    "ja_en": "Pairs play the business contact and visitor roles for one minute each, then swap. Listen for whether Encik or Puan is placed before the name."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "msl-w1",
+     "band": 2,
+     "task": {
+      "en": "Introduce yourself to a new Malaysian contact. Say three sentences: your name and company, your job, and one polite request.",
+      "ja": "新しいマレーシア人の取引先に自己紹介しましょう。3文で：名前と会社、仕事、丁寧なお願いを1つ。",
+      "ja_en": "Let's introduce yourself to a new Malaysian business contact. In three sentences: name and company, job, and one polite request."
+     },
+     "questions": [
+      "Siapakah nama anda, dan anda bekerja di syarikat mana?",
+      "Apakah tugas anda di tempat kerja?",
+      "Apakah satu perkara yang anda mahu minta dengan sopan?"
+     ],
+     "phrases": [
+      "Selamat pagi, Encik... / Puan...",
+      "Saya ..., dari ...",
+      "Saya bertugas di bahagian...",
+      "Boleh saya minta...?",
+      "Terima kasih, Encik / Puan."
+     ],
+     "models": {
+      "2": "Selamat pagi, Puan. Saya Sato dari Tsubame Components. Saya bertugas di bahagian jualan. Boleh saya minta kad nama Puan?",
+      "3": "Selamat pagi, Puan Lim. Nama saya Sato, dari Tsubame Components di Shah Alam. Saya menguruskan pelanggan di Lembah Klang. Kalau boleh, saya ingin minta alamat e-mel Puan supaya saya dapat menghantar katalog kami.",
+      "4": "Selamat pagi, Puan Lim. Saya Sato, wakil Tsubame Components. Saya bertanggungjawab atas akaun pelanggan di Lembah Klang. Sekiranya Puan tidak keberatan, bolehkah saya minta alamat e-mel Puan? Saya ingin menghantar katalog terbaharu kami untuk rujukan Puan."
+     }
+    },
+    {
+     "id": "msl-l01",
+     "kind": "pair",
+     "band": 2,
+     "context": "Greeting a client, Puan Lim, at her office",
+     "options": [
+      {
+       "text": "Selamat pagi, Puan Lim. Apa khabar?",
+       "meaning": {
+        "en": "Puan Lim = Ms Lim; title plus name is the safe greeting for a client.",
+        "ja": "Puan Lim＝リムさん（女性）。敬称＋名前が顧客への無難なあいさつ。",
+        "ja_en": "Puan Lim = Ms Lim (woman). Honorific + name is the safe greeting to a client."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Hai Lim, apa khabar?",
+       "meaning": {
+        "en": "Hai Lim = hi, Lim; a bare surname with hai sounds like a friend, too casual for a client.",
+        "ja": "Hai Lim＝やあ、リム。敬称なしの名字と hai は友人向けで、顧客にはくだけすぎ。",
+        "ja_en": "Hai Lim = hey, Lim. Surname without honorific and hai are for friends; too casual for a client."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Malay, but too familiar for a client. Use the title before the name: \"Puan Lim\".",
+        "ja": "マレー語として正しいですが、顧客には親しすぎます。名前の前に敬称を付けましょう：Puan Lim。",
+        "ja_en": "Correct as Malay, but too familiar for a client. Put the honorific before the name: Puan Lim."
+       },
+       "fix": "Selamat pagi, Puan Lim. Apa khabar?"
+      }
+     ]
+    },
+    {
+     "id": "msl-l02",
+     "kind": "pair",
+     "band": 2,
+     "context": "Showing a supplier, Encik Rizal, into the meeting room",
+     "options": [
+      {
+       "text": "Sila masuk, Encik Rizal.",
+       "meaning": {
+        "en": "sila masuk = please come in; sila goes before the verb.",
+        "ja": "sila masuk＝どうぞお入りください。sila は動詞の前に置く。",
+        "ja_en": "sila masuk = please come in. sila is placed before the verb."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Masuk sila, Encik Rizal.",
+       "meaning": {
+        "en": "masuk sila = wrong order; sila comes before the verb, not after it.",
+        "ja": "masuk sila＝語順の誤り。sila は動詞の後ではなく前に来る。",
+        "ja_en": "masuk sila = word order error. sila comes before the verb, not after."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "Sila goes before the verb, unlike Japanese 〜ください at the end: \"Sila masuk\".",
+        "ja": "文末の「〜ください」と違い、sila は動詞の前に置きます：Sila masuk。",
+        "ja_en": "Unlike 'kudasai' at the end of the sentence, sila goes before the verb: Sila masuk."
+       },
+       "fix": "Sila masuk, Encik Rizal."
+      }
+     ]
+    },
+    {
+     "id": "msl-l03",
+     "kind": "slip",
+     "band": 2,
+     "context": "A text message to a supplier, Encik Rizal",
+     "options": [
+      {
+       "text": "Selamat pagi, Encik Rizal.",
+       "meaning": {
+        "en": "Selamat pagi, Encik Rizal = good morning, Mr Rizal; a polite opening.",
+        "ja": "Selamat pagi, Encik Rizal＝おはようございます、リザルさん。丁寧な書き出し。",
+        "ja_en": "Selamat pagi, Encik Rizal = good morning, Mr Rizal. A polite opening."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya Sato dari Tsubame Components.",
+       "meaning": {
+        "en": "dari = from; dari + company says where you work.",
+        "ja": "dari＝〜から、〜の。dari＋会社名で所属を言う。",
+        "ja_en": "dari = from. dari + company name states where you belong."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya sudah hantar saya kad nama melalui e-mel.",
+       "meaning": {
+        "en": "saya kad nama = wrong order; the owner comes after the noun: kad nama saya.",
+        "ja": "saya kad nama＝語順の誤り。持ち主は名詞の後：kad nama saya。",
+        "ja_en": "saya kad nama = word order error. The owner comes after the noun: kad nama saya."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "The owner goes after the thing in Malay: \"kad nama saya\" (my name card).",
+        "ja": "マレー語では持ち主を物の後に置きます：kad nama saya（私の名刺）。",
+        "ja_en": "In Malay the owner is placed after the thing: kad nama saya (my name card)."
+       },
+       "fix": "Saya sudah hantar kad nama saya melalui e-mel."
+      },
+      {
+       "text": "Terima kasih, Encik.",
+       "meaning": {
+        "en": "Encik = you (to a man); the title alone is a polite 'you'.",
+        "ja": "Encik＝あなた（男性に）。敬称だけで丁寧な「あなた」になる。",
+        "ja_en": "Encik = you (to a man). The honorific alone becomes a polite 'you'."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese says 私の名刺, owner first. Malay reverses it: kad nama saya, with the owner last.",
+      "ja": "日本語は「私の名刺」と持ち主が先です。マレー語は逆で kad nama saya、持ち主が最後です。",
+      "ja_en": "Japanese says 'watashi no meishi' with the owner first. Malay is the reverse: kad nama saya, the owner last."
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Read and listen to a phone call with a client. Notice the highlighted polite words, then check what you noticed.",
+    "ja": "顧客との電話の会話を読んで聞きましょう。色のついた丁寧な言葉に注目してから、気づいたことを確認します。",
+    "ja_en": "Let's read and listen to a phone conversation with a client. Pay attention to the coloured polite words, then check what you noticed."
+   },
+   "teacher": {
+    "en": "Play the dialogue (P), then ask: how does Sato say 'you'? Which words make his requests softer? Only then show the points.",
+    "ja": "会話を再生（P）してから「佐藤さんは『あなた』をどう言っている？依頼をやわらかくしている言葉は？」と聞きます。そのあとでポイントを見せましょう。",
+    "ja_en": "After playing the conversation (P), ask 'How does Sato say you? Which words soften the requests?' After that, show the points."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "msl-m1",
+     "title": {
+      "en": "A phone call to a client, Puan Lim of Mutiara Digital",
+      "ja": "顧客への電話（ムティアラ・デジタルのリムさん）",
+      "ja_en": "A phone call to a client (Ms Lim of Mutiara Digital)"
+     },
+     "lines": [
+      {
+       "speaker": "Puan Lim",
+       "text": "Mutiara Digital, Lim bercakap."
+      },
+      {
+       "speaker": "Sato",
+       "text": "Selamat pagi, **Puan** Lim. Saya Sato dari Tsubame Components."
+      },
+      {
+       "speaker": "Puan Lim",
+       "text": "Selamat pagi, Encik Sato. Ada apa-apa yang boleh saya bantu?"
+      },
+      {
+       "speaker": "Sato",
+       "text": "**Maaf mengganggu**, Puan. **Boleh saya minta** sedikit masa **Puan**? Ini tentang mesyuarat hari Rabu."
+      },
+      {
+       "speaker": "Puan Lim",
+       "text": "Ya, silakan."
+      },
+      {
+       "speaker": "Sato",
+       "text": "**Sekiranya Puan tidak keberatan**, **bolehkah kita** adakan mesyuarat itu pada hari Jumaat?"
+      },
+      {
+       "speaker": "Puan Lim",
+       "text": "Jumaat pagi boleh."
+      },
+      {
+       "speaker": "Sato",
+       "text": "Terima kasih. Satu lagi: **kalau boleh**, **tolong** hantar senarai peserta sebelum hari Khamis."
+      },
+      {
+       "speaker": "Puan Lim",
+       "text": "Baik, saya akan hantar petang ini."
+      },
+      {
+       "speaker": "Sato",
+       "text": "Terima kasih atas kerjasama **Puan**. Pengesahan **akan saya hantar** melalui e-mel."
+      }
+     ],
+     "points": [
+      {
+       "en": "Use the title as 'you': \"sedikit masa Puan\". Not anda, awak or kamu with a client.",
+       "ja": "「あなた」には敬称を使います：sedikit masa Puan。顧客に anda・awak・kamu は使いません。",
+       "ja_en": "Use the honorific for 'you': sedikit masa Puan. Don't use anda/awak/kamu with a client."
+      },
+      {
+       "en": "Boleh saya minta + thing? asks for something; tolong + verb asks a favour; sila invites the listener.",
+       "ja": "Boleh saya minta＋物？は物をもらう時、tolong＋動詞は頼みごと、sila は相手にすすめる時です。",
+       "ja_en": "Boleh saya minta + thing? is for receiving things, tolong + verb is a favour, sila is recommending to the other person."
+      },
+      {
+       "en": "Soften with kalau boleh (if possible), sekiranya Puan tidak keberatan (if you don't mind) and maaf mengganggu.",
+       "ja": "kalau boleh（できれば）、sekiranya Puan tidak keberatan（差し支えなければ）、maaf mengganggu でやわらげます。",
+       "ja_en": "Soften with kalau boleh (if possible), sekiranya Puan tidak keberatan (if it's no trouble), maaf mengganggu."
+      },
+      {
+       "en": "A question sounds polite: \"Bolehkah kita...?\" A bare verb sounds like an order.",
+       "ja": "質問の形は丁寧に聞こえます：Bolehkah kita...? 動詞だけだと命令に聞こえます。",
+       "ja_en": "The question form sounds polite: Bolehkah kita...? A verb alone sounds like an order."
+      },
+      {
+       "en": "C1 stretch: with saya or kami, the polite passive is pronoun + root verb: \"akan saya hantar\".",
+       "ja": "C1への挑戦：saya・kami の丁寧な受け身は代名詞＋語根です：akan saya hantar。",
+       "ja_en": "Challenge towards C1: the polite passive with saya/kami is pronoun + root: akan saya hantar."
+      }
+     ]
+    },
+    {
+     "id": "msl-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "Puan Lim asks how she can help",
+     "prompt": "Puan Lim: \"Ada apa-apa yang boleh saya bantu?\" Jawapan mana yang sesuai?",
+     "options": [
+      {
+       "text": "Boleh saya minta salinan kontrak itu?",
+       "meaning": {
+        "en": "Boleh saya minta = may I have; the safe, polite way to ask for a thing.",
+        "ja": "Boleh saya minta＝〜をいただけますか。物を頼む無難で丁寧な言い方。",
+        "ja_en": "Boleh saya minta = may I receive ~? A safe, polite way to ask for a thing."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Kalau boleh, saya ingin minta salinan kontrak yang terbaharu.",
+       "meaning": {
+        "en": "kalau boleh, saya ingin = if possible, I would like; softer than mahu.",
+        "ja": "kalau boleh, saya ingin＝できれば〜したいのですが。mahu よりやわらかい。",
+        "ja_en": "kalau boleh, saya ingin = if possible, I would like to ~. Softer than mahu."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Saya mahu salinan kontrak itu sekarang.",
+       "meaning": {
+        "en": "saya mahu ... sekarang = I want it now; correct, but it sounds like a demand.",
+        "ja": "saya mahu ... sekarang＝今それがほしい。正しいが、要求に聞こえる。",
+        "ja_en": "saya mahu ... sekarang = I want it now. Correct, but sounds like a demand."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but \"saya mahu... sekarang\" sounds like a demand. Ask with \"Boleh saya minta...?\"",
+        "ja": "正しい文ですが、saya mahu... sekarang は要求に聞こえます。Boleh saya minta...? で頼みましょう。",
+        "ja_en": "A correct sentence, but saya mahu... sekarang sounds like a demand. Ask with Boleh saya minta...?"
+       },
+       "fix": "Boleh saya minta salinan kontrak itu hari ini?"
+      },
+      {
+       "text": "Boleh saya minta semua salinan-salinan kontrak itu?",
+       "meaning": {
+        "en": "semua salinan-salinan = plural twice; semua already means more than one.",
+        "ja": "semua salinan-salinan＝複数を二重に表している。semua だけで複数の意味。",
+        "ja_en": "semua salinan-salinan = plural shown twice. semua alone already means plural."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "After semua, do not double the noun: \"semua salinan kontrak itu\".",
+        "ja": "semua の後では名詞をくり返しません：semua salinan kontrak itu。",
+        "ja_en": "After semua, don't repeat the noun: semua salinan kontrak itu."
+       },
+       "fix": "Boleh saya minta semua salinan kontrak itu?"
+      }
+     ]
+    },
+    {
+     "id": "msl-l05",
+     "kind": "pair",
+     "band": 3,
+     "context": "Asking your manager, Encik Tan, to look at a draft",
+     "options": [
+      {
+       "text": "Kalau Encik ada masa, boleh Encik lihat draf ini sebelum pukul empat?",
+       "meaning": {
+        "en": "kalau Encik ada masa = if you have time; it softens the request to a senior.",
+        "ja": "kalau Encik ada masa＝お時間があれば。目上の人への依頼をやわらげる。",
+        "ja_en": "kalau Encik ada masa = if you have time. Softens a request to a superior."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Encik, lihat draf ini sebelum pukul empat.",
+       "meaning": {
+        "en": "lihat draf ini = look at this draft; a bare verb is an order, too direct for your manager.",
+        "ja": "lihat draf ini＝この案を見て。動詞だけは命令で、上司にはストレートすぎる。",
+        "ja_en": "lihat draf ini = look at this draft. A verb alone is an order; too direct for a boss."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Malay, but a bare verb orders your manager. Make it a question: \"boleh Encik lihat...?\"",
+        "ja": "マレー語として正しいですが、動詞だけでは上司に命令することになります。質問にしましょう：boleh Encik lihat...?",
+        "ja_en": "Correct as Malay, but a verb alone means ordering the boss. Make it a question: boleh Encik lihat...?"
+       },
+       "fix": "Kalau Encik ada masa, boleh Encik lihat draf ini sebelum pukul empat?"
+      }
+     ]
+    },
+    {
+     "id": "msl-l06",
+     "kind": "spot",
+     "band": 2,
+     "context": "Telling your manager about a client's email",
+     "options": [
+      {
+       "text": "Saya sudah terima e-mel dari Puan Lim pagi tadi.",
+       "meaning": {
+        "en": "dari Puan Lim = from Ms Lim; standard Malay uses daripada for a person.",
+        "ja": "dari Puan Lim＝リムさんから。標準語では人には daripada を使う。",
+        "ja_en": "dari Puan Lim = from Ms Lim. Standard language uses daripada for people."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Standard Malay: \"dari\" for places and times, \"daripada\" for people: \"daripada Puan Lim\".",
+        "ja": "標準マレー語では、場所と時は dari、人は daripada です：daripada Puan Lim。",
+        "ja_en": "In standard Malay, dari for places and times, daripada for people: daripada Puan Lim."
+       },
+       "fix": "Saya sudah terima e-mel daripada Puan Lim pagi tadi.",
+       "review": "'dari' for a person is very common in everyday Malaysian speech and informal writing; DBP standard is 'daripada'."
+      },
+      {
+       "text": "Saya sudah terima e-mel daripada Puan Lim pagi tadi.",
+       "meaning": {
+        "en": "daripada = from (a person); the standard form when the source is someone.",
+        "ja": "daripada＝（人）から。出どころが人の時の標準形。",
+        "ja_en": "daripada = from (a person). The standard form when the source is a person."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Pagi tadi saya menerima e-mel daripada Puan Lim tentang mesyuarat hari Jumaat.",
+       "meaning": {
+        "en": "menerima = to receive (full meN- form); a little more formal than terima.",
+        "ja": "menerima＝受け取る（meN- の完全形）。terima より少し改まった言い方。",
+        "ja_en": "menerima = receive (full meN- form). Slightly more formal than terima."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "msl-l07",
+     "kind": "slip",
+     "band": 3,
+     "context": "An email to a client, Puan Lim",
+     "options": [
+      {
+       "text": "Puan Lim yang dihormati,",
+       "meaning": {
+        "en": "yang dihormati = respected; the standard opening of a formal email.",
+        "ja": "yang dihormati＝敬愛する。改まったメールの標準的な書き出し。",
+        "ja_en": "yang dihormati = respected. The standard opening of a formal email."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Terima kasih atas e-mel Puan semalam.",
+       "meaning": {
+        "en": "terima kasih atas = thank you for; atas goes before the thing you thank for.",
+        "ja": "terima kasih atas＝〜をありがとうございます。atas は感謝する物事の前に置く。",
+        "ja_en": "terima kasih atas = thank you for ~. atas is placed before the thing being thanked for."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya akan hantar laporan itu ke Puan esok.",
+       "meaning": {
+        "en": "ke Puan = to you; ke is for places, a person needs kepada.",
+        "ja": "ke Puan＝あなたへ。ke は場所に使い、人には kepada が必要。",
+        "ja_en": "ke Puan = to you. ke is for places; a person needs kepada."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "\"Ke\" is for places (ke pejabat). For a person, use \"kepada\": \"kepada Puan\".",
+        "ja": "ke は場所に使います（ke pejabat）。人には kepada を使います：kepada Puan。",
+        "ja_en": "ke is used for places (ke pejabat). For people use kepada: kepada Puan."
+       },
+       "fix": "Saya akan hantar laporan itu kepada Puan esok."
+      },
+      {
+       "text": "Jika ada apa-apa pertanyaan, sila maklumkan kepada saya.",
+       "meaning": {
+        "en": "sila maklumkan = please let me know; a polite closing line.",
+        "ja": "sila maklumkan＝お知らせください。丁寧な結びの一文。",
+        "ja_en": "sila maklumkan = please inform (me). A polite closing sentence."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Japanese に covers both places and people (東京に, リムさんに). Malay splits it: ke for places, kepada for people.",
+      "ja": "日本語の「に」は場所にも人にも使います（東京に、リムさんに）。マレー語は分けて、場所は ke、人は kepada です。",
+      "ja_en": "Japanese 'ni' is used for both places and people. Malay splits them: ke for places, kepada for people."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Practise one point at a time: titles, requests, softeners and formal phrases. Say each right sentence aloud.",
+    "ja": "1つずつ練習しましょう：敬称、依頼、やわらげる言葉、正式な言い回し。正しい文は声に出して言いましょう。",
+    "ja_en": "Let's practise one at a time: honorifics, requests, softening words, formal phrasing. Say the correct sentences aloud."
+   },
+   "teacher": {
+    "en": "For each amber answer, ask the class who is listening (client, manager, colleague) and how to make it softer.",
+    "ja": "黄色の答えが出たら、聞き手は誰か（顧客・上司・同僚）、どうすればやわらかくなるかをクラスに聞きましょう。",
+    "ja_en": "When an amber answer comes up, ask the class who the listener is (client, boss, colleague) and how to make it softer."
+   },
+   "steps": [
+    {
+     "id": "msl-l08",
+     "kind": "choice",
+     "band": 2,
+     "context": "A visitor walks into the meeting room",
+     "prompt": "Anda mahu tetamu itu duduk. Ayat mana yang sesuai?",
+     "options": [
+      {
+       "text": "Sila duduk, Encik.",
+       "meaning": {
+        "en": "sila duduk = please sit down; the standard way to seat a guest.",
+        "ja": "sila duduk＝どうぞお座りください。お客様に座ってもらう標準的な言い方。",
+        "ja_en": "sila duduk = please sit down. The standard way to have a guest sit."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Silakan duduk, Encik. Encik mahu minum teh atau kopi?",
+       "meaning": {
+        "en": "silakan = please, do go ahead; warmer and more courteous than sila.",
+        "ja": "silakan＝どうぞ、ご遠慮なく。sila より温かく丁寧。",
+        "ja_en": "silakan = please go ahead, don't hesitate. Warmer and more polite than sila."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Duduk, Encik.",
+       "meaning": {
+        "en": "duduk = sit; a bare verb sounds like a command, even with Encik.",
+        "ja": "duduk＝座れ。Encik を付けても、動詞だけでは命令に聞こえる。",
+        "ja_en": "duduk = sit. Even with Encik attached, a verb alone sounds like a command."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it sounds like a command. Invite the guest with \"Sila\" or \"Silakan\".",
+        "ja": "正しい文ですが、命令に聞こえます。sila か silakan でお客様にすすめましょう。",
+        "ja_en": "A correct sentence, but sounds like a command. Invite the guest with sila or silakan."
+       },
+       "fix": "Sila duduk, Encik."
+      }
+     ]
+    },
+    {
+     "id": "msl-l09",
+     "kind": "pair",
+     "band": 2,
+     "context": "Asking a colleague at Hoshizora Trading to check figures",
+     "options": [
+      {
+       "text": "Encik Hafiz, tolong semak angka-angka ini sebelum mesyuarat.",
+       "meaning": {
+        "en": "angka-angka = figures; doubling alone shows more than one.",
+        "ja": "angka-angka＝数字（複数）。くり返しだけで複数を表す。",
+        "ja_en": "angka-angka = figures (plural). Repetition alone shows plural."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Encik Hafiz, tolong semak semua angka-angka ini sebelum mesyuarat.",
+       "meaning": {
+        "en": "semua angka-angka = plural twice; use semua angka or angka-angka, not both.",
+        "ja": "semua angka-angka＝複数を二重に表している。semua angka か angka-angka のどちらか。",
+        "ja_en": "semua angka-angka = plural shown twice. Either semua angka or angka-angka."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "Show more than one once only: \"semua angka ini\" or \"angka-angka ini\".",
+        "ja": "複数は一度だけ表します：semua angka ini か angka-angka ini。",
+        "ja_en": "Show plural only once: semua angka ini or angka-angka ini."
+       },
+       "fix": "Encik Hafiz, tolong semak semua angka ini sebelum mesyuarat."
+      }
+     ]
+    },
+    {
+     "id": "msl-l10",
+     "kind": "spot",
+     "band": 2,
+     "context": "Thanking a supplier for last week",
+     "options": [
+      {
+       "text": "Terima kasih atas bantu Encik minggu lepas.",
+       "meaning": {
+        "en": "bantu = to help (verb); after atas you need the noun bantuan.",
+        "ja": "bantu＝助ける（動詞）。atas の後には名詞 bantuan が必要。",
+        "ja_en": "bantu = help (verb). After atas the noun bantuan is needed."
+       },
+       "verdict": "wrong",
+       "error": "affix",
+       "note": {
+        "en": "After \"terima kasih atas\", use a noun: bantu (help) becomes \"bantuan\" (your help).",
+        "ja": "terima kasih atas の後には名詞を使います：bantu（助ける）は bantuan（助け）になります。",
+        "ja_en": "After terima kasih atas use a noun: bantu (to help) becomes bantuan (help)."
+       },
+       "fix": "Terima kasih atas bantuan Encik minggu lepas."
+      },
+      {
+       "text": "Terima kasih atas bantuan Encik minggu lepas.",
+       "meaning": {
+        "en": "bantuan = help (noun, from bantu + -an); fits after atas.",
+        "ja": "bantuan＝助け（名詞、bantu＋-an）。atas の後に合う。",
+        "ja_en": "bantuan = help (noun, bantu + -an). Fits after atas."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Terima kasih banyak atas bantuan Encik minggu lepas. Kami sangat menghargainya.",
+       "meaning": {
+        "en": "menghargainya = appreciate it; adds warm thanks in standard form.",
+        "ja": "menghargainya＝それに感謝する。標準的な形で温かいお礼を加えている。",
+        "ja_en": "menghargainya = appreciate it. Adds warm thanks in a standard form."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "msl-l11",
+     "kind": "choice",
+     "band": 3,
+     "context": "Moving a meeting with a client to three o'clock",
+     "prompt": "Anda perlu menukar masa mesyuarat dengan pelanggan. Ayat mana yang sesuai?",
+     "options": [
+      {
+       "text": "Boleh kita jumpa pukul tiga, Puan?",
+       "meaning": {
+        "en": "Boleh kita...? = could we...?; a question makes the change polite.",
+        "ja": "Boleh kita...?＝〜できますか。質問の形で変更を丁寧に伝える。",
+        "ja_en": "Boleh kita...? = can we ~? The question form conveys the change politely."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Jika Puan tidak keberatan, bolehkah kita mulakan mesyuarat pada pukul tiga?",
+       "meaning": {
+        "en": "jika Puan tidak keberatan = if you don't mind; a soft, formal opener.",
+        "ja": "jika Puan tidak keberatan＝差し支えなければ。やわらかく改まった前置き。",
+        "ja_en": "jika Puan tidak keberatan = if it's no trouble. A soft, formal preface."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Kita jumpa pukul tiga. Jangan lambat.",
+       "meaning": {
+        "en": "jangan lambat = don't be late; good Malay, but it lectures a client.",
+        "ja": "jangan lambat＝遅れないで。正しいマレー語だが、顧客に説教しているよう。",
+        "ja_en": "jangan lambat = don't be late. Correct Malay, but like lecturing a client."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it tells a client what to do. Ask instead: \"Boleh kita jumpa...?\"",
+        "ja": "正しい文ですが、顧客に指図しています。代わりに Boleh kita jumpa...? とたずねましょう。",
+        "ja_en": "A correct sentence, but it instructs a client. Instead, ask Boleh kita jumpa...?"
+       },
+       "fix": "Bolehkah kita berjumpa pada pukul tiga, Puan?"
+      }
+     ]
+    },
+    {
+     "id": "msl-l12",
+     "kind": "pair",
+     "band": 3,
+     "context": "Writing to a client about an invoice",
+     "options": [
+      {
+       "text": "Invois itu akan kami hantar esok.",
+       "meaning": {
+        "en": "akan kami hantar = we will send (passive); kami + root verb, no di-.",
+        "ja": "akan kami hantar＝私たちが送ります（受け身）。kami＋語根で、di- は付けない。",
+        "ja_en": "akan kami hantar = we will send (passive). kami + root, no di-."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Invois itu akan dihantar oleh kami esok.",
+       "meaning": {
+        "en": "dihantar oleh kami = sent by us; standard Malay drops di- and oleh with kami.",
+        "ja": "dihantar oleh kami＝私たちによって送られる。標準語では kami に di- と oleh を使わない。",
+        "ja_en": "dihantar oleh kami = sent by us. Standard language doesn't use di- and oleh with kami."
+       },
+       "verdict": "wrong",
+       "error": "passive",
+       "note": {
+        "en": "When the doer is saya or kami, use pronoun + root verb: \"akan kami hantar\".",
+        "ja": "する人が saya や kami の時は、代名詞＋語根にします：akan kami hantar。",
+        "ja_en": "When the doer is saya or kami, make it pronoun + root: akan kami hantar."
+       },
+       "fix": "Invois itu akan kami hantar esok.",
+       "review": "'di- ... oleh kami' is heard in speech and some business writing; DBP grammar treats it as non-standard (pasif diri pertama)."
+      }
+     ]
+    },
+    {
+     "id": "msl-l13",
+     "kind": "slip",
+     "band": 2,
+     "context": "Calling a supplier who is in a meeting",
+     "options": [
+      {
+       "text": "Selamat petang. Boleh saya bercakap dengan Encik Rizal?",
+       "meaning": {
+        "en": "bercakap dengan = to speak with; the usual way to ask for someone on the phone.",
+        "ja": "bercakap dengan＝〜と話す。電話で相手を呼んでもらう普通の言い方。",
+        "ja_en": "bercakap dengan = speak with ~. The usual way to ask for someone on the phone."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Oh, beliau sedang bermesyuarat? Tidak mengapa.",
+       "meaning": {
+        "en": "beliau = he or she (respectful); the polite way to talk about a senior.",
+        "ja": "beliau＝あの方。目上の人について話す丁寧な言い方。",
+        "ja_en": "beliau = that person (respectful). The polite way to talk about a superior."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya bukan tergesa-gesa.",
+       "meaning": {
+        "en": "bukan tergesa-gesa = not in a hurry; tergesa-gesa describes a state, so it takes tidak.",
+        "ja": "bukan tergesa-gesa＝急いでいない。tergesa-gesa は状態なので tidak を使う。",
+        "ja_en": "bukan tergesa-gesa = not in a hurry. tergesa-gesa is a state, so use tidak."
+       },
+       "verdict": "wrong",
+       "error": "negation",
+       "note": {
+        "en": "Use \"tidak\" with verbs and adjectives; \"bukan\" is for nouns: \"Saya tidak tergesa-gesa\".",
+        "ja": "動詞と形容詞には tidak、名詞には bukan を使います：Saya tidak tergesa-gesa。",
+        "ja_en": "Use tidak for verbs and adjectives, bukan for nouns: Saya tidak tergesa-gesa."
+       },
+       "fix": "Saya tidak tergesa-gesa."
+      },
+      {
+       "text": "Boleh minta beliau telefon saya semula selepas pukul empat?",
+       "meaning": {
+        "en": "minta beliau telefon = ask him to call; a polite message for a senior.",
+        "ja": "minta beliau telefon＝あの方に電話してもらうよう頼む。目上の人への丁寧な伝言。",
+        "ja_en": "minta beliau telefon = ask that person to call. A polite message for a superior."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Japanese has one ending, 〜ない, for every 'not'. Many learners meet bukan first and use it everywhere.",
+      "ja": "日本語の否定は「〜ない」一つです。最初に bukan を覚えた学習者は、どこでも bukan を使いがちです。",
+      "ja_en": "Japanese negation is just one, 'nai'. Learners who learned bukan first tend to use bukan everywhere."
+     }
+    },
+    {
+     "id": "msl-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "Closing an email to a client",
+     "prompt": "Pilih ayat penutup yang sesuai untuk e-mel kepada pelanggan.",
+     "options": [
+      {
+       "text": "Jika ada sebarang pertanyaan, sila hubungi saya.",
+       "meaning": {
+        "en": "pertanyaan = question, enquiry (noun); the standard closing phrase.",
+        "ja": "pertanyaan＝質問、問い合わせ（名詞）。標準的な結びの決まり文句。",
+        "ja_en": "pertanyaan = question, enquiry (noun). A standard closing fixed phrase."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Sekiranya Puan memerlukan penjelasan lanjut, saya sedia membantu.",
+       "meaning": {
+        "en": "saya sedia membantu = I am ready to help; a warm, formal close.",
+        "ja": "saya sedia membantu＝喜んでお手伝いします。温かく改まった結び。",
+        "ja_en": "saya sedia membantu = I'm ready to help. A warm, formal close."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Jika ada sebarang tanya, sila hubungi saya.",
+       "meaning": {
+        "en": "tanya = to ask (verb root); after sebarang you need the noun pertanyaan.",
+        "ja": "tanya＝たずねる（動詞の語根）。sebarang の後には名詞 pertanyaan が必要。",
+        "ja_en": "tanya = ask (verb root). After sebarang the noun pertanyaan is needed."
+       },
+       "verdict": "wrong",
+       "error": "affix",
+       "note": {
+        "en": "\"Sebarang\" (any) needs a noun. Tanya (ask) becomes \"pertanyaan\" (question) with per-...-an.",
+        "ja": "sebarang（何らかの）の後には名詞が必要です。tanya（たずねる）は per-...-an で pertanyaan（質問）になります。",
+        "ja_en": "After sebarang (any) a noun is needed. tanya (ask) becomes pertanyaan (question) with per-...-an."
+       },
+       "fix": "Jika ada sebarang pertanyaan, sila hubungi saya."
+      }
+     ]
+    },
+    {
+     "id": "msl-l15",
+     "kind": "spot",
+     "band": 3,
+     "context": "A client at Kenari Foods asks for a discount",
+     "options": [
+      {
+       "text": "Tidak boleh. Harga itu sudah murah.",
+       "meaning": {
+        "en": "Tidak boleh = no, you can't; correct, but a flat no to a client sounds rude.",
+        "ja": "Tidak boleh＝だめです。正しいが、顧客へのきっぱりした拒否は失礼に聞こえる。",
+        "ja_en": "Tidak boleh = no, you can't. Correct, but a flat refusal to a client sounds rude."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but too direct for a client. Apologise first and soften the no: \"Maaf, Puan... agak sukar\".",
+        "ja": "正しい文ですが、顧客にはストレートすぎます。まず謝り、断りをやわらげましょう：Maaf, Puan... agak sukar。",
+        "ja_en": "A correct sentence, but too straight for a client. Apologise first and soften the refusal: Maaf, Puan... agak sukar."
+       },
+       "fix": "Maaf, Puan. Buat masa ini, agak sukar untuk kami memberikan potongan harga."
+      },
+      {
+       "text": "Maaf, Puan. Kami tidak dapat memberikan potongan harga buat masa ini.",
+       "meaning": {
+        "en": "tidak dapat = are not able to; softer than tidak boleh, with an apology first.",
+        "ja": "tidak dapat＝〜できない（能力・状況）。謝罪を先に置き、tidak boleh よりやわらかい。",
+        "ja_en": "tidak dapat = can't (ability, circumstance). Apology first; softer than tidak boleh."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Kami memohon maaf, Puan, kerana buat masa ini kami belum dapat menawarkan potongan harga tambahan.",
+       "meaning": {
+        "en": "belum dapat = not yet able; leaves the door open, very polite.",
+        "ja": "belum dapat＝まだ〜できない。可能性を残す、とても丁寧な言い方。",
+        "ja_en": "belum dapat = can't yet. A very polite way that leaves possibility open."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "id": "msl-l16",
+     "kind": "pair",
+     "band": 3,
+     "context": "Asking a client to confirm the new date",
+     "options": [
+      {
+       "text": "Sila sahkan tarikh baharu itu sebelum hari Rabu, Puan.",
+       "meaning": {
+        "en": "tarikh baharu = new date; the describing word follows the noun.",
+        "ja": "tarikh baharu＝新しい日付。説明する言葉は名詞の後。",
+        "ja_en": "tarikh baharu = new date. The describing word comes after the noun."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Sila sahkan baharu tarikh itu sebelum hari Rabu, Puan.",
+       "meaning": {
+        "en": "baharu tarikh = wrong order; in Malay the noun comes first: tarikh baharu.",
+        "ja": "baharu tarikh＝語順の誤り。マレー語では名詞が先：tarikh baharu。",
+        "ja_en": "baharu tarikh = word order error. In Malay the noun comes first: tarikh baharu."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "Malay puts the noun first, then the describing word: \"tarikh baharu\", not \"baharu tarikh\".",
+        "ja": "マレー語は名詞が先、説明の言葉が後です：baharu tarikh ではなく tarikh baharu。",
+        "ja_en": "Malay puts the noun first, the describing word after: tarikh baharu, not baharu tarikh."
+       },
+       "fix": "Sila sahkan tarikh baharu itu sebelum hari Rabu, Puan."
+      }
+     ]
+    },
+    {
+     "id": "msl-l17",
+     "kind": "choice",
+     "band": 2,
+     "context": "Asking a senior colleague, Encik Hafiz, for help",
+     "prompt": "Anda perlukan bantuan rakan sekerja yang lebih senior. Ayat mana yang sesuai?",
+     "options": [
+      {
+       "text": "Encik Hafiz, boleh tolong saya sekejap?",
+       "meaning": {
+        "en": "boleh tolong saya sekejap = could you help me a moment; polite and friendly.",
+        "ja": "boleh tolong saya sekejap＝ちょっと手伝ってもらえますか。丁寧で親しみやすい。",
+        "ja_en": "boleh tolong saya sekejap = could you help me a little? Polite and friendly."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Maaf mengganggu, Encik Hafiz. Boleh Encik tolong saya sekejap?",
+       "meaning": {
+        "en": "maaf mengganggu = sorry to disturb you; a soft opener before a favour.",
+        "ja": "maaf mengganggu＝お邪魔してすみません。頼みごとの前のやわらかい前置き。",
+        "ja_en": "maaf mengganggu = sorry for disturbing you. A soft preface before a favour."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Hafiz, tolong saya sekarang.",
+       "meaning": {
+        "en": "Hafiz ... sekarang = Hafiz, now; no title and 'now' sound pushy to a senior.",
+        "ja": "Hafiz ... sekarang＝ハフィズ、今すぐ。敬称なしと「今すぐ」は目上の人に押しつけがましい。",
+        "ja_en": "Hafiz ... sekarang = Hafiz, right now. No honorific plus 'right now' is pushy to a senior."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but a bare name and \"sekarang\" sound pushy to a senior. Add Encik and ask: \"boleh...?\"",
+        "ja": "正しい文ですが、名前だけと sekarang は目上の人には押しつけがましく聞こえます。Encik を付けて boleh...? とたずねましょう。",
+        "ja_en": "A correct sentence, but name only and sekarang sound pushy to a senior. Add Encik and ask boleh...?"
+       },
+       "fix": "Encik Hafiz, boleh tolong saya sekejap?"
+      }
+     ]
+    },
+    {
+     "id": "msl-l18",
+     "kind": "slip",
+     "band": 3,
+     "context": "Introducing your manager to a client",
+     "options": [
+      {
+       "text": "Puan Lim, saya perkenalkan, ini Encik Tanaka, pengurus besar kami.",
+       "meaning": {
+        "en": "saya perkenalkan = let me introduce; the polite way to present someone.",
+        "ja": "saya perkenalkan＝ご紹介します。人を紹介する丁寧な言い方。",
+        "ja_en": "saya perkenalkan = let me introduce. The polite way to introduce someone."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Beliau baru tiba dari Tokyo minggu lepas.",
+       "meaning": {
+        "en": "beliau = he (respectful); use it for your manager, not dia.",
+        "ja": "beliau＝あの方。上司には dia ではなく beliau を使う。",
+        "ja_en": "beliau = that person (respectful). For a boss use beliau, not dia."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Beliau tanggungjawab atas kilang kami di Shah Alam.",
+       "meaning": {
+        "en": "tanggungjawab = responsibility (noun); as a verb it needs ber-: bertanggungjawab.",
+        "ja": "tanggungjawab＝責任（名詞）。動詞として使うには ber- が必要：bertanggungjawab。",
+        "ja_en": "tanggungjawab = responsibility (noun). To use it as a verb, ber- is needed: bertanggungjawab."
+       },
+       "verdict": "wrong",
+       "error": "affix",
+       "note": {
+        "en": "\"Tanggungjawab\" is a noun. To say \"is in charge of\", add ber-: \"bertanggungjawab atas\".",
+        "ja": "tanggungjawab は名詞です。「〜を担当している」と言うには ber- を付けます：bertanggungjawab atas。",
+        "ja_en": "tanggungjawab is a noun. To say 'is in charge of ~', attach ber-: bertanggungjawab atas."
+       },
+       "fix": "Beliau bertanggungjawab atas kilang kami di Shah Alam."
+      },
+      {
+       "text": "Encik Tanaka, ini Puan Lim dari Mutiara Digital.",
+       "meaning": {
+        "en": "ini Puan Lim = this is Ms Lim; title plus name when you introduce.",
+        "ja": "ini Puan Lim＝こちらはリムさんです。紹介する時も敬称＋名前。",
+        "ja_en": "ini Puan Lim = this is Ms Lim. When introducing, also honorific + name."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese makes verbs with する (責任がある, 担当する). Malay builds them with prefixes, so ber- is easy to drop.",
+      "ja": "日本語は「する」などで動詞を作ります（担当する）。マレー語は接頭辞で動詞を作るので、ber- を落としがちです。",
+      "ja_en": "Japanese makes verbs with 'suru' etc. Malay makes verbs with prefixes, so ber- tends to be dropped."
+     }
+    },
+    {
+     "id": "msl-l19",
+     "kind": "spot",
+     "band": 2,
+     "context": "Telling a client when the quotation will come",
+     "options": [
+      {
+       "text": "Saya sudah hantar sebut harga itu esok, Puan.",
+       "meaning": {
+        "en": "sudah ... esok = already ... tomorrow; sudah is for done things, esok needs akan.",
+        "ja": "sudah ... esok＝もう〜した…明日。sudah は済んだことで、esok には akan が必要。",
+        "ja_en": "sudah ... esok = already did ~ ... tomorrow. sudah is for finished things; esok needs akan."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "\"Esok\" is the future, so use \"akan\", not \"sudah\": \"Saya akan hantar...\".",
+        "ja": "esok は未来なので、sudah ではなく akan を使います：Saya akan hantar...。",
+        "ja_en": "esok is the future, so use akan, not sudah: Saya akan hantar...."
+       },
+       "fix": "Saya akan hantar sebut harga itu esok, Puan."
+      },
+      {
+       "text": "Saya akan hantar sebut harga itu esok, Puan.",
+       "meaning": {
+        "en": "akan = will; akan with esok for a promise about tomorrow.",
+        "ja": "akan＝〜する予定（未来）。esok と一緒に明日の約束を表す。",
+        "ja_en": "akan = will do (future). With esok it expresses a promise about tomorrow."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya akan menghantar sebut harga itu esok pagi, Puan, selepas pengurus saya menyemaknya.",
+       "meaning": {
+        "en": "selepas ... menyemaknya = after checking it; adds a reason the client can trust.",
+        "ja": "selepas ... menyemaknya＝それを確認した後で。顧客が安心できる理由を加えている。",
+        "ja_en": "selepas ... menyemaknya = after checking it. Adds a reason the client can feel safe about."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "msl-l20",
+     "kind": "choice",
+     "band": 4,
+     "context": "A formal email inviting a client to a product launch",
+     "prompt": "Pilih ayat yang sesuai untuk e-mel jemputan rasmi.",
+     "options": [
+      {
+       "text": "Kami ingin menjemput Puan ke majlis pelancaran produk baharu kami.",
+       "meaning": {
+        "en": "kami ingin menjemput = we would like to invite; polite active form.",
+        "ja": "kami ingin menjemput＝ご招待したいと思います。丁寧な能動形。",
+        "ja_en": "kami ingin menjemput = we'd like to invite you. Polite active form."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Dengan segala hormatnya, Puan dijemput hadir ke majlis pelancaran produk baharu kami.",
+       "meaning": {
+        "en": "dengan segala hormatnya = with all respect; the fixed opening of formal invitations.",
+        "ja": "dengan segala hormatnya＝謹んで。正式な招待状の決まった書き出し。",
+        "ja_en": "dengan segala hormatnya = respectfully. The fixed opening of a formal invitation."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Puan menjemput hadir ke majlis pelancaran produk baharu kami.",
+       "meaning": {
+        "en": "Puan menjemput = you invite; the guest is invited, so it needs dijemput.",
+        "ja": "Puan menjemput＝あなたが招待する。招かれるのはお客様なので dijemput が必要。",
+        "ja_en": "Puan menjemput = you invite. The guest is the one invited, so dijemput is needed."
+       },
+       "verdict": "wrong",
+       "error": "passive",
+       "note": {
+        "en": "The guest receives the invitation, so use the passive: \"Puan dijemput hadir\".",
+        "ja": "招待を受けるのはお客様なので、受け身にします：Puan dijemput hadir。",
+        "ja_en": "The guest receives the invitation, so make it passive: Puan dijemput hadir."
+       },
+       "fix": "Puan dijemput hadir ke majlis pelancaran produk baharu kami."
+      },
+      {
+       "text": "Puan mesti datang ke majlis pelancaran produk baharu kami.",
+       "meaning": {
+        "en": "mesti datang = must come; friendly in speech, but pushy in a formal invitation.",
+        "ja": "mesti datang＝必ず来なければならない。会話では親しげだが、正式な招待では押しつけがましい。",
+        "ja_en": "mesti datang = must come. Friendly in conversation, but pushy in a formal invitation."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but \"mesti\" pushes the guest. A formal invitation hopes: \"Kami amat berbesar hati sekiranya Puan dapat hadir\".",
+        "ja": "正しい文ですが、mesti はお客様に押しつけています。正式な招待では希望を伝えます：Kami amat berbesar hati sekiranya Puan dapat hadir。",
+        "ja_en": "A correct sentence, but mesti pushes the guest. A formal invitation expresses hope: Kami amat berbesar hati sekiranya Puan dapat hadir."
+       },
+       "fix": "Kami amat berbesar hati sekiranya Puan dapat hadir ke majlis pelancaran produk baharu kami."
+      }
+     ]
+    },
+    {
+     "id": "msl-l21",
+     "kind": "pair",
+     "band": 4,
+     "context": "A formal notice about the factory opening",
+     "options": [
+      {
+       "text": "Majlis itu akan dirasmikan oleh Datuk Lee.",
+       "meaning": {
+        "en": "dirasmikan oleh = officially opened by; di- passive with a third-person doer.",
+        "ja": "dirasmikan oleh＝〜によって開会される。第三者がする時の di- の受け身。",
+        "ja_en": "dirasmikan oleh = officially opened by ~. di- passive when a third person does it."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Majlis itu akan merasmikan oleh Datuk Lee.",
+       "meaning": {
+        "en": "merasmikan oleh = active verb with oleh; oleh needs the di- passive.",
+        "ja": "merasmikan oleh＝能動形に oleh。oleh には di- の受け身が必要。",
+        "ja_en": "merasmikan oleh = active form with oleh. oleh needs the di- passive."
+       },
+       "verdict": "wrong",
+       "error": "passive",
+       "note": {
+        "en": "With \"oleh\" (by), the verb must be passive: merasmikan becomes \"dirasmikan\".",
+        "ja": "oleh（〜によって）があれば受け身にします：merasmikan は dirasmikan になります。",
+        "ja_en": "If there is oleh (by ~), make it passive: merasmikan becomes dirasmikan."
+       },
+       "fix": "Majlis itu akan dirasmikan oleh Datuk Lee."
+      }
+     ]
+    },
+    {
+     "id": "msl-l22",
+     "kind": "spot",
+     "band": 3,
+     "context": "An email to a client about the next meeting",
+     "options": [
+      {
+       "text": "Rapat itu akan diadakan di pejabat kami pada hari Selasa, Puan.",
+       "meaning": {
+        "en": "rapat = close (Malay); 'meeting' is Indonesian usage, Malaysia says mesyuarat.",
+        "ja": "rapat＝（マレー語では）親しい、近い。「会議」はインドネシア語の用法で、マレーシアでは mesyuarat。",
+        "ja_en": "rapat = (in Malay) close, near. 'Meeting' is an Indonesian usage; in Malaysia it's mesyuarat."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "In Malaysia a meeting is \"mesyuarat\". \"Rapat\" means close; \"meeting\" is its Indonesian meaning.",
+        "ja": "マレーシアでは会議は mesyuarat です。rapat は「親しい・近い」で、「会議」はインドネシア語での意味です。",
+        "ja_en": "In Malaysia a meeting is mesyuarat. rapat means 'close, near'; 'meeting' is its meaning in Indonesian."
+       },
+       "fix": "Mesyuarat itu akan diadakan di pejabat kami pada hari Selasa, Puan."
+      },
+      {
+       "text": "Mesyuarat itu akan diadakan di pejabat kami pada hari Selasa, Puan.",
+       "meaning": {
+        "en": "diadakan = will be held; the usual passive for meetings and events.",
+        "ja": "diadakan＝開かれる。会議や行事に使う普通の受け身。",
+        "ja_en": "diadakan = be held. The usual passive used for meetings and events."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Untuk makluman Puan, mesyuarat tersebut akan diadakan di bilik mesyuarat utama kami pada hari Selasa.",
+       "meaning": {
+        "en": "untuk makluman Puan = for your information; a formal, courteous opener.",
+        "ja": "untuk makluman Puan＝ご参考までに。改まった丁寧な前置き。",
+        "ja_en": "untuk makluman Puan = for your reference. A formal, polite preface."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "id": "msl-l23",
+     "kind": "slip",
+     "band": 3,
+     "context": "Talking to a supplier, Encik Rizal, about late goods",
+     "options": [
+      {
+       "text": "Terima kasih kerana datang, Encik Rizal.",
+       "meaning": {
+        "en": "terima kasih kerana datang = thank you for coming; kerana before a verb.",
+        "ja": "terima kasih kerana datang＝来てくださってありがとうございます。動詞の前は kerana。",
+        "ja_en": "terima kasih kerana datang = thank you for coming. Before a verb, kerana."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Encik, kenapa barang itu lambat lagi?",
+       "meaning": {
+        "en": "kenapa ... lambat lagi = why late again; sounds like blame in Malay.",
+        "ja": "kenapa ... lambat lagi＝なぜまた遅れたのか。マレー語では責めているように聞こえる。",
+        "ja_en": "kenapa ... lambat lagi = why late again? In Malay it sounds like blaming."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but \"kenapa... lagi\" blames the supplier. Ask about the next step: \"boleh saya tahu bila...?\"",
+        "ja": "正しい文ですが、kenapa... lagi は取引先を責めています。次のことをたずねましょう：boleh saya tahu bila...?",
+        "ja_en": "A correct sentence, but kenapa... lagi blames the supplier. Ask about what's next: boleh saya tahu bila...?"
+       },
+       "fix": "Encik, boleh saya tahu bila barang itu akan sampai?"
+      },
+      {
+       "text": "Kami memerlukan barang itu sebelum akhir bulan ini.",
+       "meaning": {
+        "en": "kami memerlukan = we need; a fact stated calmly, not an order.",
+        "ja": "kami memerlukan＝私たちは〜が必要です。命令ではなく、事実を落ち着いて伝える。",
+        "ja_en": "kami memerlukan = we need ~. Not an order; calmly conveys a fact."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Kalau ada masalah, sila maklumkan kepada kami lebih awal.",
+       "meaning": {
+        "en": "sila maklumkan lebih awal = please tell us earlier; a soft request for next time.",
+        "ja": "sila maklumkan lebih awal＝早めにお知らせください。次回へのやわらかい依頼。",
+        "ja_en": "sila maklumkan lebih awal = please let us know early. A soft request for next time."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Japanese なんでまた遅れたんですか is softened by the ending and tone. Translated word for word, \"kenapa\" sounds like blame.",
+      "ja": "「なんでまた遅れたんですか」は語尾や口調でやわらぎます。そのまま訳すと、kenapa は責める言葉に聞こえます。",
+      "ja_en": "'Nande mata okureta n desu ka' is softened by the ending and tone. Translated as is, kenapa sounds like a word of blame."
+     }
+    },
+    {
+     "id": "msl-l24",
+     "kind": "choice",
+     "band": 2,
+     "context": "Thanking a client at the end of a meeting",
+     "prompt": "Mesyuarat sudah tamat. Apa yang anda katakan kepada pelanggan?",
+     "options": [
+      {
+       "text": "Terima kasih atas masa Puan hari ini.",
+       "meaning": {
+        "en": "masa Puan = your time; the title stands for 'you'.",
+        "ja": "masa Puan＝あなたのお時間。敬称が「あなた」の代わり。",
+        "ja_en": "masa Puan = your time. The honorific replaces 'you'."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Terima kasih kerana sudi meluangkan masa untuk berjumpa dengan kami hari ini, Puan.",
+       "meaning": {
+        "en": "sudi meluangkan masa = kindly made time; sudi adds warm respect.",
+        "ja": "sudi meluangkan masa＝わざわざ時間を作ってくださった。sudi が温かい敬意を加える。",
+        "ja_en": "sudi meluangkan masa = kindly took the time. sudi adds warm respect."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Terima kasih, Ibu Lim, atas masa hari ini.",
+       "meaning": {
+        "en": "Ibu Lim = Indonesian title; in Malay ibu means mother, so say Puan Lim.",
+        "ja": "Ibu Lim＝インドネシア語の敬称。マレー語の ibu は「母」なので Puan Lim と言う。",
+        "ja_en": "Ibu Lim = Indonesian honorific. In Malay ibu means 'mother', so say Puan Lim."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "\"Ibu\" + name is Indonesian. In Malaysia, use \"Puan\" + name for a woman at work.",
+        "ja": "Ibu＋名前はインドネシア語です。マレーシアの職場では女性に Puan＋名前を使います。",
+        "ja_en": "Ibu + name is Indonesian. At Malaysian workplaces, use Puan + name for women."
+       },
+       "fix": "Terima kasih, Puan Lim, atas masa hari ini."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now use it: phone a client to move a meeting, then say a formal apology email aloud.",
+    "ja": "使ってみましょう：顧客に電話して会議の日程を変え、そのあと正式なおわびのメールを声に出して言います。",
+    "ja_en": "Let's use it: phone a client to change the meeting date, then say a formal apology email aloud."
+   },
+   "teacher": {
+    "en": "One learner is Puan Lim and answers naturally. The class listens for titles, one softener and the closing thanks.",
+    "ja": "1人がリムさん役になって自然に答えます。クラスは敬称、やわらげる言葉1つ、結びのお礼を聞き取りましょう。",
+    "ja_en": "One person plays Ms Lim and answers naturally. The class listens for honorifics, one softening word and the closing thanks."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "msl-f1",
+     "band": 3,
+     "task": {
+      "en": "Phone a client, Puan Lim, to move a meeting. Greet her with her title, give the reason, suggest a new time and ask for one document.",
+      "ja": "顧客のリムさんに電話して会議の日程を変えてもらいましょう。敬称であいさつし、理由を言い、新しい時間を提案して、書類を1つ頼みます。",
+      "ja_en": "Phone the client Ms Lim and have her change the meeting date. Greet with the honorific, give the reason, propose a new time and ask for one document."
+     },
+     "questions": [
+      "Bagaimanakah anda memulakan panggilan itu?",
+      "Mengapakah mesyuarat itu perlu ditukar, dan bilakah masa yang baharu?",
+      "Apakah dokumen yang anda minta, dan bagaimanakah anda memintanya dengan sopan?"
+     ],
+     "phrases": [
+      "Selamat pagi, Puan... Saya ... dari ...",
+      "Maaf mengganggu, Puan.",
+      "Sekiranya Puan tidak keberatan, bolehkah kita...?",
+      "Kalau boleh, tolong hantar...",
+      "Boleh saya minta...?",
+      "Terima kasih atas kerjasama Puan."
+     ],
+     "models": {
+      "2": "Selamat pagi, Puan Lim. Saya Sato dari Tsubame Components. Maaf, saya ada urusan pada hari Rabu. Boleh kita jumpa pada hari Khamis? Kalau boleh, tolong hantar senarai peserta. Terima kasih, Puan.",
+      "3": "Selamat pagi, Puan Lim. Saya Sato dari Tsubame Components. Maaf mengganggu, Puan. Pengurus saya perlu ke Pulau Pinang pada hari Rabu. Sekiranya Puan tidak keberatan, boleh kita adakan mesyuarat pada hari Khamis pukul sepuluh? Kalau boleh, tolong hantar senarai peserta sebelum hari itu. Terima kasih atas kerjasama Puan.",
+      "4": "Selamat pagi, Puan Lim. Saya Sato dari Tsubame Components. Maaf mengganggu masa Puan. Pengurus besar kami, Encik Tanaka, terpaksa ke Pulau Pinang pada hari Rabu atas urusan yang tidak dapat dielakkan. Sekiranya Puan tidak keberatan, bolehkah mesyuarat itu kita tangguhkan ke hari Khamis, pukul sepuluh pagi? Di samping itu, saya ingin memohon jasa baik Puan untuk menghantar senarai peserta sebelum mesyuarat. Terima kasih atas kerjasama dan pertimbangan Puan."
+     }
+    },
+    {
+     "id": "msl-f2",
+     "kind": "spot",
+     "band": 3,
+     "context": "Leaving a voice message for a client",
+     "options": [
+      {
+       "text": "Puan Lim, ini Sato. Kalau awak ada masa, tolong telefon saya semula.",
+       "meaning": {
+        "en": "awak = you (everyday); fine with friends, too familiar for a client.",
+        "ja": "awak＝あなた（日常語）。友人にはよいが、顧客には親しすぎる。",
+        "ja_en": "awak = you (everyday word). Fine with friends, but too familiar for a client."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but \"awak\" is too familiar for a client. Use her title as 'you': \"Kalau Puan ada masa\".",
+        "ja": "正しい文ですが、awak は顧客には親しすぎます。「あなた」には敬称を使います：Kalau Puan ada masa。",
+        "ja_en": "A correct sentence, but awak is too familiar for a client. Use the honorific for 'you': Kalau Puan ada masa."
+       },
+       "fix": "Puan Lim, ini Sato. Kalau Puan ada masa, tolong telefon saya semula."
+      },
+      {
+       "text": "Puan Lim, ini Sato dari Tsubame Components. Kalau Puan ada masa, tolong telefon saya semula.",
+       "meaning": {
+        "en": "kalau Puan ada masa = if you have time; the title replaces awak.",
+        "ja": "kalau Puan ada masa＝お時間があれば。awak の代わりに敬称を使う。",
+        "ja_en": "kalau Puan ada masa = if you have time. Use the honorific instead of awak."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Puan Lim, ini Sato dari Tsubame Components. Sekiranya Puan ada masa petang ini, saya amat menghargai jika Puan dapat menelefon saya semula.",
+       "meaning": {
+        "en": "saya amat menghargai jika = I would really appreciate it if; very polite.",
+        "ja": "saya amat menghargai jika＝〜していただけるとたいへんありがたいです。とても丁寧。",
+        "ja_en": "saya amat menghargai jika = I'd be very grateful if ~. Very polite."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "msl-f3",
+     "band": 4,
+     "task": {
+      "en": "Say aloud a short formal email to Puan Lim: apologise for a late delivery, explain briefly, give the new date and close politely.",
+      "ja": "リムさんへの短い正式なメールを声に出して言いましょう：配送の遅れを謝り、簡単に説明し、新しい日付を伝えて丁寧に結びます。",
+      "ja_en": "Say aloud a short formal email to Ms Lim: apologise for the delivery delay, explain briefly, give the new date and close politely."
+     },
+     "questions": [
+      "Bagaimanakah anda memulakan e-mel rasmi kepada pelanggan?",
+      "Apakah yang berlaku, dan bilakah barangan itu akan sampai?",
+      "Bagaimanakah anda menutup e-mel itu dengan sopan?"
+     ],
+     "phrases": [
+      "Puan Lim yang dihormati,",
+      "Kami memohon maaf atas...",
+      "Untuk makluman Puan, ...",
+      "Barangan tersebut akan dihantar pada...",
+      "Sekiranya terdapat sebarang pertanyaan, ...",
+      "Kerjasama Puan amat kami hargai."
+     ],
+     "models": {
+      "2": "Puan Lim yang dihormati, kami minta maaf kerana barang itu lambat. Barang itu akan sampai pada hari Isnin. Jika ada pertanyaan, sila hubungi saya. Terima kasih.",
+      "3": "Puan Lim yang dihormati, kami memohon maaf atas kelewatan penghantaran pesanan Puan. Lori kami rosak di Seremban. Barangan tersebut akan dihantar pada hari Isnin, 18 Januari. Sekiranya ada sebarang pertanyaan, sila hubungi saya. Terima kasih atas kesabaran Puan.",
+      "4": "Puan Lim yang dihormati, kami memohon maaf atas kelewatan penghantaran pesanan Puan. Untuk makluman Puan, lori kami mengalami kerosakan di Seremban semalam. Barangan tersebut akan dihantar pada hari Isnin, 18 Januari 2027, dan pegawai kami akan menghubungi Puan sehari sebelumnya. Sekiranya terdapat sebarang pertanyaan, sila hubungi saya. Kerjasama dan kesabaran Puan amat kami hargai."
+     }
+    },
+    {
+     "id": "msl-f4",
+     "kind": "spot",
+     "band": 4,
+     "context": "A formal reply declining a meeting date",
+     "options": [
+      {
+       "text": "Dukacita dimaklumkan bahawa Encik Tanaka tidak dapat hadir pada tarikh tersebut kerana beliau perlu menghadiri beberapa mesyuarat-mesyuarat di Tokyo.",
+       "meaning": {
+        "en": "beberapa mesyuarat-mesyuarat = plural twice; beberapa already means several.",
+        "ja": "beberapa mesyuarat-mesyuarat＝複数を二重に表している。beberapa だけで「いくつかの」。",
+        "ja_en": "beberapa mesyuarat-mesyuarat = plural shown twice. beberapa alone means 'several'."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "After beberapa, banyak, semua or a number, do not double the noun: \"beberapa mesyuarat\".",
+        "ja": "beberapa・banyak・semua・数字の後では名詞をくり返しません：beberapa mesyuarat。",
+        "ja_en": "After beberapa, banyak, semua or a number, don't repeat the noun: beberapa mesyuarat."
+       },
+       "fix": "Dukacita dimaklumkan bahawa Encik Tanaka tidak dapat hadir pada tarikh tersebut kerana beliau perlu menghadiri beberapa mesyuarat di Tokyo."
+      },
+      {
+       "text": "Maaf, Puan. Encik Tanaka tidak dapat hadir pada hari itu kerana beliau ada mesyuarat di Tokyo.",
+       "meaning": {
+        "en": "tidak dapat hadir = cannot attend; a polite no with a reason.",
+        "ja": "tidak dapat hadir＝出席できない。理由を添えた丁寧な断り。",
+        "ja_en": "tidak dapat hadir = can't attend. A polite refusal with a reason."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Dukacita dimaklumkan bahawa Encik Tanaka tidak dapat hadir pada tarikh tersebut kerana beliau perlu menghadiri beberapa mesyuarat di Tokyo.",
+       "meaning": {
+        "en": "dukacita dimaklumkan = we regret to inform; the fixed opener for bad news.",
+        "ja": "dukacita dimaklumkan＝残念ながらお知らせします。悪い知らせの決まった書き出し。",
+        "ja_en": "dukacita dimaklumkan = we regret to inform you. The fixed opening for bad news."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "id": "msl-f5",
+     "kind": "pair",
+     "band": 4,
+     "context": "A formal reply accepting an invitation",
+     "options": [
+      {
+       "text": "Sukacita kami maklumkan bahawa Encik Tanaka akan hadir ke majlis perasmian tersebut.",
+       "meaning": {
+        "en": "sukacita kami maklumkan = we are pleased to inform; the formal yes.",
+        "ja": "sukacita kami maklumkan＝喜んでお知らせします。正式な承諾の言い方。",
+        "ja_en": "sukacita kami maklumkan = we're pleased to inform you. The formal way to accept."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Encik Tanaka akan datang.",
+       "meaning": {
+        "en": "akan datang = will come; correct, but too short and plain for a formal reply.",
+        "ja": "akan datang＝来ます。正しいが、正式な返信には短く素っ気なさすぎる。",
+        "ja_en": "akan datang = will come. Correct, but too short and curt for a formal reply."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but too curt for a formal letter. Open with \"Sukacita kami maklumkan bahawa...\" and use \"hadir\".",
+        "ja": "正しい文ですが、正式な手紙には素っ気なさすぎます。Sukacita kami maklumkan bahawa... で始め、hadir を使いましょう。",
+        "ja_en": "A correct sentence, but too curt for a formal letter. Start with Sukacita kami maklumkan bahawa... and use hadir."
+       },
+       "fix": "Sukacita kami maklumkan bahawa Encik Tanaka akan hadir ke majlis perasmian tersebut."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "Look back at the key points, then five quick checks.",
+    "ja": "大事なポイントをふり返ってから、短い確認問題を5問やりましょう。",
+    "ja_en": "Look back at the important points, then let's do five short check questions."
+   },
+   "teacher": {
+    "en": "Run the five checks fast with the clicker. Anyone who misses one replays it in Redo my mistakes.",
+    "ja": "5問はクリッカーで手早く進めます。間違えた人は「間違いをやり直す」でもう一度やりましょう。",
+    "ja_en": "Proceed through the five questions quickly with the clicker. Those who made mistakes, do them again in 'Redo my mistakes'."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "msl-m2",
+     "title": {
+      "en": "What to remember",
+      "ja": "覚えておくこと",
+      "ja_en": "Things to remember"
+     },
+     "points": [
+      {
+       "en": "Title, not 'you': Encik, Puan, Datuk + name. Use beliau for a senior you talk about.",
+       "ja": "「あなた」ではなく敬称：Encik・Puan・Datuk＋名前。話題にする目上の人には beliau を使います。",
+       "ja_en": "Honorific, not 'you': Encik/Puan/Datuk + name. For a superior you talk about, use beliau."
+      },
+      {
+       "en": "Ask, don't order: Boleh + title + verb? Tolong + verb for a favour; sila to invite.",
+       "ja": "命令せずにたずねる：Boleh＋敬称＋動詞？ 頼みごとは tolong＋動詞、すすめる時は sila。",
+       "ja_en": "Ask without ordering: Boleh + honorific + verb? For a favour tolong + verb, to recommend sila."
+      },
+      {
+       "en": "Soften: kalau boleh, sekiranya Puan tidak keberatan, maaf mengganggu, tidak dapat instead of tidak boleh.",
+       "ja": "やわらげる：kalau boleh、sekiranya Puan tidak keberatan、maaf mengganggu、tidak boleh の代わりに tidak dapat。",
+       "ja_en": "Soften: kalau boleh, sekiranya Puan tidak keberatan, maaf mengganggu, tidak dapat instead of tidak boleh."
+      },
+      {
+       "en": "Formal writing: saya or kami + root for the passive (akan kami hantar); di- + oleh for others (dirasmikan oleh).",
+       "ja": "正式な文書：saya・kami の受け身は代名詞＋語根（akan kami hantar）、それ以外は di-＋oleh（dirasmikan oleh）。",
+       "ja_en": "Formal documents: passive with saya/kami is pronoun + root (akan kami hantar), otherwise di- + oleh (dirasmikan oleh)."
+      },
+      {
+       "en": "Standard forms: kepada and daripada for people, Puan not Ibu, mesyuarat not rapat.",
+       "ja": "標準形：人には kepada と daripada、Ibu ではなく Puan、rapat ではなく mesyuarat。",
+       "ja_en": "Standard forms: kepada and daripada for people, Puan not Ibu, mesyuarat not rapat."
+      }
+     ]
+    },
+    {
+     "id": "msl-e1",
+     "kind": "pair",
+     "band": 2,
+     "context": "A client is waiting at reception",
+     "options": [
+      {
+       "text": "Boleh Puan tunggu sebentar?",
+       "meaning": {
+        "en": "Boleh Puan tunggu = could you wait; a question with the title is polite.",
+        "ja": "Boleh Puan tunggu＝お待ちいただけますか。敬称を使った質問は丁寧。",
+        "ja_en": "Boleh Puan tunggu = could you wait? A question using the honorific is polite."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Tunggu sekejap.",
+       "meaning": {
+        "en": "tunggu sekejap = wait a moment; a bare order, too direct for a client.",
+        "ja": "tunggu sekejap＝ちょっと待って。むき出しの命令で、顧客にはストレートすぎる。",
+        "ja_en": "tunggu sekejap = wait a bit. A bare order; too direct for a client."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but a bare order to a client. Ask with the title: \"Boleh Puan tunggu sebentar?\"",
+        "ja": "正しい文ですが、顧客へのむき出しの命令です。敬称を使ってたずねましょう：Boleh Puan tunggu sebentar?",
+        "ja_en": "A correct sentence, but a bare order to a client. Ask using the honorific: Boleh Puan tunggu sebentar?"
+       },
+       "fix": "Boleh Puan tunggu sebentar?"
+      }
+     ]
+    },
+    {
+     "id": "msl-e2",
+     "kind": "pair",
+     "band": 2,
+     "context": "Reassuring a client about a small error",
+     "options": [
+      {
+       "text": "Jangan risau, Puan. Ini bukan masalah besar.",
+       "meaning": {
+        "en": "bukan masalah = not a problem; masalah is a noun, so it takes bukan.",
+        "ja": "bukan masalah＝問題ではない。masalah は名詞なので bukan を使う。",
+        "ja_en": "bukan masalah = not a problem. masalah is a noun, so use bukan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Jangan risau, Puan. Ini tidak masalah besar.",
+       "meaning": {
+        "en": "tidak masalah = not problem; tidak goes with verbs and adjectives, not with a noun.",
+        "ja": "tidak masalah＝問題ない。tidak は動詞と形容詞に使い、名詞には使わない。",
+        "ja_en": "tidak masalah = no problem. tidak is used for verbs and adjectives, not nouns."
+       },
+       "verdict": "wrong",
+       "error": "negation",
+       "note": {
+        "en": "\"Masalah\" is a noun, so use \"bukan\": \"Ini bukan masalah besar\".",
+        "ja": "masalah は名詞なので bukan を使います：Ini bukan masalah besar。",
+        "ja_en": "masalah is a noun, so use bukan: Ini bukan masalah besar."
+       },
+       "fix": "Jangan risau, Puan. Ini bukan masalah besar.",
+       "review": "'tidak masalah' is heard in Malaysian speech (from Indonesian); standard Malay uses 'bukan masalah' or 'tiada masalah'."
+      }
+     ]
+    },
+    {
+     "id": "msl-e3",
+     "kind": "choice",
+     "band": 3,
+     "context": "Asking a client for her new office address",
+     "prompt": "Anda perlukan alamat baharu pelanggan. Ayat mana yang sesuai?",
+     "options": [
+      {
+       "text": "Boleh saya minta alamat baharu Puan?",
+       "meaning": {
+        "en": "alamat baharu Puan = your new address; noun, then describer, then owner.",
+        "ja": "alamat baharu Puan＝あなたの新しい住所。名詞→説明→持ち主の順。",
+        "ja_en": "alamat baharu Puan = your new address. Order: noun, description, owner."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Kalau Puan tidak keberatan, boleh saya minta alamat pejabat Puan yang baharu?",
+       "meaning": {
+        "en": "yang baharu = the new one; yang adds the describer after a longer noun phrase.",
+        "ja": "yang baharu＝新しいほうの。長い名詞句の後に yang で説明を加える。",
+        "ja_en": "yang baharu = the new one. Adds a description with yang after a long noun phrase."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Boleh saya minta baharu alamat Puan?",
+       "meaning": {
+        "en": "baharu alamat = wrong order; the noun comes before the describer: alamat baharu.",
+        "ja": "baharu alamat＝語順の誤り。名詞が説明の言葉より先：alamat baharu。",
+        "ja_en": "baharu alamat = word order error. The noun comes before the description: alamat baharu."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "Noun first, then the describing word, then the owner: \"alamat baharu Puan\".",
+        "ja": "名詞が先、次に説明の言葉、最後に持ち主です：alamat baharu Puan。",
+        "ja_en": "Noun first, then the description, the owner last: alamat baharu Puan."
+       },
+       "fix": "Boleh saya minta alamat baharu Puan?"
+      }
+     ]
+    },
+    {
+     "id": "msl-e4",
+     "kind": "spot",
+     "band": 3,
+     "context": "An email to your manager, Encik Tan",
+     "options": [
+      {
+       "text": "Encik Tan, sila balas e-mel saya dengan segera.",
+       "meaning": {
+        "en": "sila ... dengan segera = please reply at once; it pressures your manager.",
+        "ja": "sila ... dengan segera＝至急返信してください。上司に圧力をかけている。",
+        "ja_en": "sila ... dengan segera = please reply urgently. It puts pressure on the boss."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but \"dengan segera\" pressures your manager. Ask softly and give a time: \"boleh Encik balas... sebelum pukul lima?\"",
+        "ja": "正しい文ですが、dengan segera は上司に圧力をかけます。やわらかくたずね、時間を示しましょう：boleh Encik balas... sebelum pukul lima?",
+        "ja_en": "A correct sentence, but dengan segera pressures the boss. Ask softly and show a time: boleh Encik balas... sebelum pukul lima?"
+       },
+       "fix": "Encik Tan, kalau Encik ada masa, boleh Encik balas e-mel saya sebelum pukul lima?"
+      },
+      {
+       "text": "Encik Tan, boleh Encik balas e-mel saya hari ini?",
+       "meaning": {
+        "en": "boleh Encik balas = could you reply; a polite request with a clear day.",
+        "ja": "boleh Encik balas＝返信していただけますか。日にちがはっきりした丁寧な依頼。",
+        "ja_en": "boleh Encik balas = could you reply? A polite request with a clear day."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Encik Tan, maaf mengganggu. Kalau Encik ada masa, boleh Encik balas e-mel saya sebelum pukul lima?",
+       "meaning": {
+        "en": "maaf mengganggu ... kalau Encik ada masa = sorry to disturb, if you have time; doubly soft.",
+        "ja": "maaf mengganggu ... kalau Encik ada masa＝お邪魔してすみません、お時間があれば。二重にやわらかい。",
+        "ja_en": "maaf mengganggu ... kalau Encik ada masa = sorry to disturb, if you have time. Doubly soft."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "msl-e5",
+     "kind": "slip",
+     "band": 3,
+     "context": "A thank-you email after a supplier's factory visit",
+     "options": [
+      {
+       "text": "Encik Rizal yang dihormati,",
+       "meaning": {
+        "en": "yang dihormati = respected; title, name, then yang dihormati.",
+        "ja": "yang dihormati＝敬愛する。敬称、名前、そして yang dihormati。",
+        "ja_en": "yang dihormati = respected. Honorific, name, then yang dihormati."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Terima kasih atas lawatan Encik ke kilang kami semalam.",
+       "meaning": {
+        "en": "lawatan Encik = your visit; ke kilang for the place you visited.",
+        "ja": "lawatan Encik＝あなたのご訪問。訪問した場所は ke kilang。",
+        "ja_en": "lawatan Encik = your visit. The place visited is ke kilang."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Kami berharap dapat bertemu semula dengan Bapak Rizal tidak lama lagi.",
+       "meaning": {
+        "en": "Bapak Rizal = Indonesian title; in Malaysia, say Encik Rizal at work.",
+        "ja": "Bapak Rizal＝インドネシア語の敬称。マレーシアの職場では Encik Rizal と言う。",
+        "ja_en": "Bapak Rizal = Indonesian honorific. At Malaysian workplaces, say Encik Rizal."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "\"Bapak\" + name is Indonesian. In Malaysia, a man at work is \"Encik\" + name.",
+        "ja": "Bapak＋名前はインドネシア語です。マレーシアの職場では男性は Encik＋名前です。",
+        "ja_en": "Bapak + name is Indonesian. At Malaysian workplaces, a man is Encik + name."
+       },
+       "fix": "Kami berharap dapat bertemu semula dengan Encik Rizal tidak lama lagi."
+      },
+      {
+       "text": "Sekian, terima kasih.",
+       "meaning": {
+        "en": "sekian, terima kasih = that is all, thank you; the standard formal close.",
+        "ja": "sekian, terima kasih＝以上です、ありがとうございました。標準的な正式な結び。",
+        "ja_en": "sekian, terima kasih = that's all, thank you. The standard formal close."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Many Japanese learners start with Indonesian books or apps, where Bapak and Ibu are the usual titles.",
+      "ja": "日本人学習者の多くはインドネシア語の本やアプリから始めます。そこでは Bapak と Ibu が普通の敬称です。",
+      "ja_en": "Many Japanese learners start from Indonesian books and apps. There Bapak and Ibu are the usual honorifics."
+     }
+    }
+   ]
+  }
+ ]
+}

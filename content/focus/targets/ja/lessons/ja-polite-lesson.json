@@ -1,0 +1,1587 @@
+{
+ "id": "ja-polite-lesson",
+ "pack": "ja-polite",
+ "icon": "🙇",
+ "order": 1,
+ "title": {
+  "en": "Asking, reporting and declining politely",
+  "ja": "丁寧に頼む・伝える・断る",
+  "ms": "Meminta, melapor dan menolak dengan sopan"
+ },
+ "summary": {
+  "en": "Polite Japanese at work in one lesson: requests to superiors, respectful and humble verbs, talking about your own side to clients, and soft refusals.",
+  "ja": "仕事で使う丁寧な日本語を1回のレッスンで：上司への依頼、尊敬語と謙譲語、社外の人に自分の側の人のことを話す言い方、やわらかい断り方。",
+  "ms": "Bahasa Jepun sopan di tempat kerja dalam satu pelajaran: permintaan kepada orang atasan, kata kerja hormat dan merendah diri, cara bercakap tentang pihak sendiri kepada pelanggan, dan penolakan yang lembut."
+ },
+ "goal": {
+  "en": "Ask a superior for a favour, talk about your own boss correctly to a client, and turn down a request softly.",
+  "ms": "Meminta bantuan orang atasan, bercakap tentang ketua sendiri dengan betul kepada pelanggan, dan menolak permintaan dengan lembut."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Talk about who you use polite Japanese with at work. Then two quick pairs and one message with a slip in it.",
+    "ms": "Bercakap tentang dengan siapa anda menggunakan bahasa Jepun sopan di tempat kerja. Kemudian dua pasangan ayat pantas dan satu mesej yang ada kesilapan."
+   },
+   "teacher": {
+    "en": "Pairs talk for one minute, then take two answers from the room. Keep it quick: the items are a warm-up, not a test.",
+    "ms": "Pasangan bercakap selama seminit, kemudian ambil dua jawapan daripada kelas. Teruskan dengan pantas: item ini untuk memanaskan badan, bukan ujian."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "jal-w1",
+     "band": 2,
+     "task": {
+      "en": "Polite Japanese in your working life. Say three sentences: who you speak politely to, one request you often make, and what you find hard.",
+      "ms": "Bahasa Jepun sopan dalam kerja anda. Sebut tiga ayat: dengan siapa anda bercakap dengan sopan, satu permintaan yang selalu anda buat, dan apa yang anda rasa sukar."
+     },
+     "questions": [
+      "仕事で、だれに丁寧な日本語を使いますか。",
+      "上司によく何を頼みますか。",
+      "敬語で難しいと思うことは何ですか。"
+     ],
+     "phrases": [
+      "〜には丁寧に話すようにしています。",
+      "よく〜をお願いします。",
+      "〜ていただけますか。",
+      "〜が難しいと思います。"
+     ],
+     "models": {
+      "2": "上司とお客様には丁寧に話します。部長によく資料のチェックをお願いします。尊敬語と謙譲語の違いが難しいと思います。",
+      "3": "上司やお客様には、できるだけ丁寧に話すようにしています。部長には、よく「資料を見ていただけますか」とお願いします。電話で尊敬語と謙譲語をすぐに選ぶのが難しいと思います。",
+      "4": "社内では上司に、社外ではお客様に、場面に合わせて敬語を使い分けるようにしています。部長には「お忙しいところすみませんが」と前置きしてから、資料の確認をお願いすることが多いです。一番難しいのは、社外の方に自分の上司のことを話すとき、謙譲語に切り替えることです。"
+     }
+    },
+    {
+     "id": "jal-l01",
+     "kind": "pair",
+     "band": 2,
+     "context": "Asking your department head at Aozora Electronics to look at a quotation",
+     "options": [
+      {
+       "text": "部長、この見積書を見ていただけますか。",
+       "meaning": {
+        "en": "見ていただけますか = could you kindly look at it; a polite request that suits your department head.",
+        "ms": "見ていただけますか = sudikah anda melihatnya; permintaan sopan yang sesuai untuk ketua jabatan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "部長、この見積書を見てください。",
+       "meaning": {
+        "en": "見てください = please look; good Japanese, but it sounds like an instruction to a superior.",
+        "ms": "見てください = sila lihat; bahasa Jepun yang betul, tetapi kedengaran seperti arahan kepada orang atasan."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but 〜てください tells someone to do something. To a superior, ask instead: 見ていただけますか.",
+        "ms": "Tatabahasanya betul, tetapi 〜てください menyuruh seseorang melakukan sesuatu. Kepada orang atasan, minta: 見ていただけますか."
+       },
+       "fix": "部長、この見積書を見ていただけますか。"
+      }
+     ]
+    },
+    {
+     "id": "jal-l02",
+     "kind": "pair",
+     "band": 2,
+     "context": "A client phones and asks whether your department head, Yamamoto, is in",
+     "options": [
+      {
+       "text": "申し訳ございません。山本は今日、出張でペナンに行っております。",
+       "meaning": {
+        "en": "行っております = has gone and is there (humble); right for your own boss, spoken of to a client.",
+        "ms": "行っております = sudah pergi dan berada di sana (merendah diri); sesuai untuk ketua sendiri apabila bercakap dengan pelanggan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "申し訳ございません。山本は今日、出張でペナンに行っていらっしゃいます。",
+       "meaning": {
+        "en": "行っていらっしゃいます = has gone (respectful); it raises your own boss in front of a client.",
+        "ms": "行っていらっしゃいます = sudah pergi (hormat); ia meninggikan ketua sendiri di hadapan pelanggan."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "To a client, your own boss is on your side, so use a humble form: 行っております, not 行っていらっしゃいます.",
+        "ms": "Kepada pelanggan, ketua anda berada di pihak anda, jadi gunakan bentuk merendah diri: 行っております, bukan 行っていらっしゃいます."
+       },
+       "fix": "申し訳ございません。山本は今日、出張でペナンに行っております。"
+      }
+     ]
+    },
+    {
+     "id": "jal-l03",
+     "kind": "slip",
+     "band": 2,
+     "context": "A message to Kimura at Hoshizora Trading about tomorrow's visit",
+     "options": [
+      {
+       "text": "木村様、いつもお世話になっております。",
+       "meaning": {
+        "en": "お世話になっております = thank you for your continued support; the standard first line to a client.",
+        "ms": "お世話になっております = terima kasih atas sokongan selama ini; baris pembuka yang lazim kepada pelanggan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "明日は10時ごろ、そちらの受付に伺います。",
+       "meaning": {
+        "en": "伺います = I will visit (humble 行く); right for your own visit to a client.",
+        "ms": "伺います = saya akan datang (merendah diri 行く); sesuai untuk lawatan anda sendiri ke pelanggan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "当日は、山本部長も一緒に伺います。",
+       "meaning": {
+        "en": "山本部長 = name plus title; to a client, your own boss loses the title: 部長の山本.",
+        "ms": "山本部長 = nama dengan gelaran; kepada pelanggan, gelaran ketua sendiri digugurkan: 部長の山本."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "To someone outside the company, do not put 部長 or さん after your own boss's name. Say 部長の山本.",
+        "ms": "Kepada orang luar syarikat, jangan letak 部長 atau さん selepas nama ketua sendiri. Sebut 部長の山本."
+       },
+       "fix": "当日は、部長の山本も一緒に伺います。"
+      },
+      {
+       "text": "どうぞよろしくお願いいたします。",
+       "meaning": {
+        "en": "よろしくお願いいたします = a humble closing; asks for the client's goodwill.",
+        "ms": "よろしくお願いいたします = penutup yang merendah diri; memohon kerjasama baik pelanggan."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "In Malay you keep your boss's title (Encik, Datuk) even with outsiders. Japanese drops it: 部長の山本, then humble verbs.",
+      "ms": "Dalam bahasa Melayu, gelaran ketua (Encik, Datuk) dikekalkan walaupun dengan orang luar. Bahasa Jepun menggugurkannya: 部長の山本, kemudian kata kerja merendah diri."
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Read the office scene. Notice who gets respectful verbs, who gets humble ones, and how each request is softened.",
+    "ms": "Baca situasi di pejabat. Perhatikan siapa yang menerima kata kerja hormat, siapa yang menerima kata kerja merendah diri, dan bagaimana setiap permintaan dilembutkan."
+   },
+   "teacher": {
+    "en": "Read it aloud in pairs, then ask: why does Aina say 部長 in the office, but only 山本 on the phone? Draw out the inside and outside rule.",
+    "ms": "Baca dengan kuat secara berpasangan, kemudian tanya: mengapa Aina sebut 部長 di pejabat, tetapi hanya 山本 di telefon? Tonjolkan peraturan dalam dan luar."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "jal-m1",
+     "title": {
+      "en": "A morning at Aozora Electronics, Kuala Lumpur",
+      "ja": "アオゾラ電子クアラルンプール事務所の朝",
+      "ms": "Pagi di Aozora Electronics, Kuala Lumpur"
+     },
+     "lines": [
+      {
+       "speaker": "アイナ",
+       "text": "部長、**お忙しいところすみませんが**、今ちょっと**よろしいでしょうか**。"
+      },
+      {
+       "speaker": "山本部長",
+       "text": "いいですよ。どうしましたか。"
+      },
+      {
+       "speaker": "アイナ",
+       "text": "ほしぞら商事の見積書を作った**んですが**、一度**ご覧いただけますか**。"
+      },
+      {
+       "speaker": "山本部長",
+       "text": "分かりました。今から会議なので、午後に見ておきます。"
+      },
+      {
+       "speaker": "アイナ",
+       "text": "ありがとうございます。会議室にコーヒーを**お持ちしましょうか**。"
+      },
+      {
+       "speaker": "木村様（電話）",
+       "text": "ほしぞら商事の木村です。山本部長は**いらっしゃいますか**。"
+      },
+      {
+       "speaker": "アイナ",
+       "text": "申し訳ございません。**山本**はただいま会議に**出ております**。戻りましたら、こちらから**お電話いたします**。"
+      },
+      {
+       "speaker": "木村様（電話）",
+       "text": "では、明日の打ち合わせを午前に変えていただけますか。"
+      },
+      {
+       "speaker": "アイナ",
+       "text": "**あいにく**明日の午前は**難しいのですが**、午後2時**でしたら**可能でございます。"
+      }
+     ],
+     "points": [
+      {
+       "en": "A request to a superior: a cushion, then 〜んですが for the background, then 〜ていただけますか.",
+       "ms": "Permintaan kepada orang atasan: ungkapan pelapik, kemudian 〜んですが untuk latar belakang, kemudian 〜ていただけますか."
+      },
+      {
+       "en": "Respectful verbs (尊敬語) raise other people's actions: いらっしゃる, ご覧になる, おっしゃる.",
+       "ms": "Kata kerja hormat (尊敬語) meninggikan perbuatan orang lain: いらっしゃる, ご覧になる, おっしゃる."
+      },
+      {
+       "en": "Humble verbs (謙譲語) lower your own: お持ちする, お電話いたします, 出ております.",
+       "ms": "Kata kerja merendah diri (謙譲語) merendahkan perbuatan sendiri: お持ちする, お電話いたします, 出ております."
+      },
+      {
+       "en": "Inside and outside: to a client, Aina's boss is 'our side', so Aina says 山本, with no 部長, and humble verbs.",
+       "ms": "Dalam dan luar: kepada pelanggan, ketua Aina ialah 'pihak kami', jadi dia sebut 山本, tanpa 部長, dengan kata kerja merendah diri."
+      },
+      {
+       "en": "C1 stretch: refuse softly with あいにく and a half-finished 〜のですが, then offer another time with でしたら.",
+       "ms": "Cabaran C1: tolak dengan lembut menggunakan あいにく dan 〜のですが yang tergantung, kemudian tawarkan masa lain dengan でしたら."
+      }
+     ]
+    },
+    {
+     "id": "jal-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "Your department head asks you to stay late, but you have plans",
+     "prompt": "山本部長：「今日、7時まで残れますか。」どの答えが使えますか。",
+     "options": [
+      {
+       "text": "すみません、今日はちょっと用事があるんです。",
+       "meaning": {
+        "en": "ちょっと用事がある = I have something on; ちょっと softens the refusal without giving details.",
+        "ms": "ちょっと用事がある = saya ada urusan; ちょっと melembutkan penolakan tanpa memberi butiran."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "申し訳ありません。今日は家族との約束がありまして…。明日でしたら残れますが。",
+       "meaning": {
+        "en": "ありまして… = trailing て-form; leaves the no unsaid, then offers tomorrow instead.",
+        "ms": "ありまして… = bentuk て yang tergantung; 'tidak' tidak diucapkan, kemudian menawarkan esok sebagai ganti."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "残れません。家族と食事をします。",
+       "meaning": {
+        "en": "残れません = I can't stay; good Japanese, but a flat no to your boss.",
+        "ms": "残れません = saya tidak boleh tinggal; bahasa Jepun yang betul, tetapi penolakan yang terlalu terus kepada ketua."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but a bare 残れません sounds cold to your boss. Apologise, use ちょっと, and leave the no unsaid.",
+        "ms": "Tatabahasanya betul, tetapi 残れません sahaja kedengaran dingin kepada ketua. Minta maaf, gunakan ちょっと, dan jangan sebut 'tidak' secara terus."
+       },
+       "fix": "すみません、今日はちょっと家族との約束があるんです。"
+      },
+      {
+       "text": "すみません、今日はちょっと残りれません。",
+       "meaning": {
+        "en": "残りれません = a broken potential form; 残る becomes 残れる, so 残れません.",
+        "ms": "残りれません = bentuk keupayaan yang salah; 残る menjadi 残れる, jadi 残れません."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "残る is a group 1 verb, so its potential is 残れる (残れません), not 残りれる.",
+        "ms": "残る ialah kata kerja kumpulan 1, jadi bentuk keupayaannya 残れる (残れません), bukan 残りれる."
+       },
+       "fix": "すみません、今日はちょっと残れません。"
+      }
+     ]
+    },
+    {
+     "id": "jal-l05",
+     "kind": "pair",
+     "band": 2,
+     "context": "Offering coffee to your department head before a meeting",
+     "options": [
+      {
+       "text": "部長、コーヒーを召し上がりますか。",
+       "meaning": {
+        "en": "召し上がりますか = will you have some (respectful 食べる / 飲む); right when offering a superior a drink.",
+        "ms": "召し上がりますか = adakah anda mahu minum (hormat 食べる / 飲む); sesuai apabila mempelawa orang atasan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "部長、コーヒーをいただきますか。",
+       "meaning": {
+        "en": "いただきますか = humble 'have'; it lowers your department head instead of raising them.",
+        "ms": "いただきますか = 'minum' yang merendah diri; ia merendahkan ketua jabatan, bukan meninggikannya."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "いただく is humble, for your own eating and drinking. For your department head, use the respectful 召し上がる.",
+        "ms": "いただく ialah bentuk merendah diri, untuk makan dan minum anda sendiri. Untuk ketua jabatan, gunakan bentuk hormat 召し上がる."
+       },
+       "fix": "部長、コーヒーを召し上がりますか。"
+      }
+     ]
+    },
+    {
+     "id": "jal-l06",
+     "kind": "spot",
+     "band": 3,
+     "context": "Asking a visitor at reception to wait",
+     "options": [
+      {
+       "text": "こちらで少々お待ちしてください。",
+       "meaning": {
+        "en": "お待ちして = humble お〜する; it cannot go with ください for the visitor's action.",
+        "ms": "お待ちして = bentuk merendah diri お〜する; ia tidak boleh digabung dengan ください untuk perbuatan pelawat."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "お〜する is humble, for your own actions. To ask a visitor to wait, say お待ちください.",
+        "ms": "お〜する ialah bentuk merendah diri untuk perbuatan sendiri. Untuk meminta pelawat menunggu, sebut お待ちください."
+       },
+       "fix": "こちらで少々お待ちください。"
+      },
+      {
+       "text": "こちらで少々お待ちください。",
+       "meaning": {
+        "en": "お待ちください = please wait (respectful request); the set phrase for visitors.",
+        "ms": "お待ちください = sila tunggu (permintaan hormat); ungkapan tetap untuk pelawat."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "恐れ入りますが、こちらにお掛けになって、少々お待ちいただけますでしょうか。",
+       "meaning": {
+        "en": "お掛けになって = take a seat (respectful); a very polite request for an important visitor.",
+        "ms": "お掛けになって = sila duduk (hormat); permintaan yang sangat sopan untuk pelawat penting."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "id": "jal-l07",
+     "kind": "slip",
+     "band": 3,
+     "context": "Answering the phone for your team when a client asks for Sato",
+     "options": [
+      {
+       "text": "はい、アオゾラ電子営業部でございます。",
+       "meaning": {
+        "en": "でございます = very polite です; the standard way to answer a business phone.",
+        "ms": "でございます = です yang sangat sopan; cara lazim menjawab telefon perniagaan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "佐藤はただいま外出します。",
+       "meaning": {
+        "en": "外出します = will go out; for someone who is already out, use 〜ている: 外出しております.",
+        "ms": "外出します = akan keluar; untuk orang yang sudah keluar, gunakan 〜ている: 外出しております."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "Sato is out now, which is a state, so use 〜ている (humble おる): 外出しております. 外出します means about to go.",
+        "ms": "Sato sudah keluar, iaitu satu keadaan, jadi gunakan 〜ている (おる yang merendah diri): 外出しております. 外出します bermaksud akan pergi."
+       },
+       "fix": "佐藤はただいま外出しております。"
+      },
+      {
+       "text": "4時ごろ戻る予定でございます。",
+       "meaning": {
+        "en": "戻る予定でございます = is expected back (very polite); gives the caller a time.",
+        "ms": "戻る予定でございます = dijangka kembali (sangat sopan); memberi pemanggil anggaran masa."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "戻りましたら、こちらからお電話いたしましょうか。",
+       "meaning": {
+        "en": "お電話いたしましょうか = shall I call you (humble offer); offers a callback politely.",
+        "ms": "お電話いたしましょうか = bolehkah saya telefon anda (tawaran merendah diri); menawarkan panggilan balik dengan sopan."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Malay 'Sato keluar' can mean Sato is out or is going out. Japanese needs 〜ている for a state: 外出しております.",
+      "ms": "'Sato keluar' dalam bahasa Melayu boleh bermaksud sudah keluar atau akan keluar. Bahasa Jepun memerlukan 〜ている untuk keadaan: 外出しております."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 10,
+   "intro": {
+    "en": "Now practise the forms one at a time: requests, respectful and humble verbs, the inside and outside rule, and soft refusals.",
+    "ms": "Sekarang latih bentuk-bentuk ini satu demi satu: permintaan, kata kerja hormat dan merendah diri, peraturan dalam dan luar, serta penolakan yang lembut."
+   },
+   "teacher": {
+    "en": "Use the number keys for votes. After each item, ask one learner to say the right sentence aloud. Pause after the keigo items to recap who is raised and who is lowered.",
+    "ms": "Gunakan kekunci nombor untuk undian. Selepas setiap item, minta seorang pelajar menyebut ayat yang betul dengan kuat. Berhenti selepas item keigo untuk mengimbas siapa yang ditinggikan dan siapa yang direndahkan."
+   },
+   "steps": [
+    {
+     "id": "jal-l08",
+     "kind": "choice",
+     "band": 2,
+     "context": "Asking a senior colleague to help with a translation",
+     "prompt": "先輩に翻訳を手伝ってほしいです。どの言い方が使えますか。",
+     "options": [
+      {
+       "text": "すみません、この翻訳を手伝っていただけますか。",
+       "meaning": {
+        "en": "手伝っていただけますか = could you kindly help; polite enough for a senior colleague.",
+        "ms": "手伝っていただけますか = sudikah anda membantu; cukup sopan untuk rakan sekerja yang lebih senior."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "お忙しいところすみませんが、この翻訳を少し手伝っていただけないでしょうか。",
+       "meaning": {
+        "en": "いただけないでしょうか = could you possibly; the negative question sounds even softer.",
+        "ms": "いただけないでしょうか = bolehkah kiranya; soalan negatif kedengaran lebih lembut."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "すみません、この翻訳を手伝いていただけますか。",
+       "meaning": {
+        "en": "手伝いて = a wrong て-form; 手伝う becomes 手伝って.",
+        "ms": "手伝いて = bentuk て yang salah; 手伝う menjadi 手伝って."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "Verbs ending in う take って: 手伝う becomes 手伝って, not 手伝いて.",
+        "ms": "Kata kerja yang berakhir dengan う mengambil って: 手伝う menjadi 手伝って, bukan 手伝いて."
+       },
+       "fix": "すみません、この翻訳を手伝っていただけますか。"
+      },
+      {
+       "text": "この翻訳、手伝って。",
+       "meaning": {
+        "en": "手伝って = help me (plain request); fine with friends, too casual for a senior colleague.",
+        "ms": "手伝って = tolong (permintaan biasa); sesuai dengan kawan, terlalu santai untuk rakan senior."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but the bare て-form is for friends. To a senior colleague, add a cushion and 〜ていただけますか.",
+        "ms": "Tatabahasanya betul, tetapi bentuk て sahaja untuk kawan. Kepada rakan senior, tambah ungkapan pelapik dan 〜ていただけますか."
+       },
+       "fix": "すみません、この翻訳を手伝っていただけますか。"
+      }
+     ]
+    },
+    {
+     "id": "jal-l09",
+     "kind": "pair",
+     "band": 3,
+     "context": "Telling a client at Midori Engineering when the documents will arrive",
+     "options": [
+      {
+       "text": "資料は明日までにお送りします。",
+       "meaning": {
+        "en": "お送りします = I will send (humble お〜する); right for your own action towards a client.",
+        "ms": "お送りします = saya akan hantar (merendah diri お〜する); sesuai untuk perbuatan anda sendiri kepada pelanggan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "資料は明日までにお送るします。",
+       "meaning": {
+        "en": "お送るします = the dictionary form inside お〜する; it needs the ます-stem: お送りします.",
+        "ms": "お送るします = bentuk kamus di dalam お〜する; ia memerlukan pangkal ます: お送りします."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "お〜する takes the ます-stem: 送る, 送り, お送りします. The dictionary form cannot go inside it.",
+        "ms": "お〜する mengambil pangkal ます: 送る, 送り, お送りします. Bentuk kamus tidak boleh berada di dalamnya."
+       },
+       "fix": "資料は明日までにお送りします。"
+      }
+     ]
+    },
+    {
+     "id": "jal-l10",
+     "kind": "spot",
+     "band": 3,
+     "context": "Telling a visitor where to get more details",
+     "options": [
+      {
+       "text": "詳しいことは、受付で伺ってください。",
+       "meaning": {
+        "en": "伺って = humble 'ask'; it lowers the visitor's action.",
+        "ms": "伺って = 'bertanya' yang merendah diri; ia merendahkan perbuatan pelawat."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "伺う is humble, for your own asking. For a visitor's action, say お聞きください or お尋ねください.",
+        "ms": "伺う ialah bentuk merendah diri untuk pertanyaan anda sendiri. Untuk perbuatan pelawat, sebut お聞きください atau お尋ねください."
+       },
+       "fix": "詳しいことは、受付でお聞きください。"
+      },
+      {
+       "text": "詳しいことは、受付でお聞きください。",
+       "meaning": {
+        "en": "お聞きください = please ask (respectful request); raises the visitor's action.",
+        "ms": "お聞きください = sila tanya (permintaan hormat); meninggikan perbuatan pelawat."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "詳しいことは、受付でお尋ねいただけますか。",
+       "meaning": {
+        "en": "お尋ねいただけますか = could you kindly ask; a softer request than ください.",
+        "ms": "お尋ねいただけますか = sudikah anda bertanya; permintaan yang lebih lembut daripada ください."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jal-l11",
+     "kind": "choice",
+     "band": 3,
+     "context": "A client asks whether your department head will join the meeting",
+     "prompt": "木村様：「山本部長も会議に出られますか。」どの答えが使えますか。",
+     "options": [
+      {
+       "text": "はい、山本も出席します。",
+       "meaning": {
+        "en": "山本も出席します = Yamamoto will attend too; no title and no respectful for your own boss.",
+        "ms": "山本も出席します = Yamamoto juga akan hadir; tiada gelaran dan tiada bentuk hormat untuk ketua sendiri."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "はい、山本も出席いたします。",
+       "meaning": {
+        "en": "出席いたします = will attend (humble する); lowers your own side for the client.",
+        "ms": "出席いたします = akan hadir (する yang merendah diri); merendahkan pihak sendiri di hadapan pelanggan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "はい、山本もご出席になります。",
+       "meaning": {
+        "en": "ご出席になります = respectful 'attend'; it raises your own boss in front of a client.",
+        "ms": "ご出席になります = 'hadir' dalam bentuk hormat; ia meninggikan ketua sendiri di hadapan pelanggan."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "To a client, your boss is on your side: say 出席いたします, not the respectful ご出席になります.",
+        "ms": "Kepada pelanggan, ketua anda berada di pihak anda: sebut 出席いたします, bukan bentuk hormat ご出席になります."
+       },
+       "fix": "はい、山本も出席いたします。"
+      }
+     ]
+    },
+    {
+     "id": "jal-l12",
+     "kind": "slip",
+     "band": 3,
+     "context": "Asking your department head to approve your travel claim",
+     "options": [
+      {
+       "text": "部長、今よろしいでしょうか。",
+       "meaning": {
+        "en": "よろしいでしょうか = is now a good time (very polite); a soft way to interrupt.",
+        "ms": "よろしいでしょうか = adakah sekarang masa yang sesuai (sangat sopan); cara lembut untuk mencelah."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "先週の出張の交通費をクレームしたいんですが。",
+       "meaning": {
+        "en": "クレーム = a complaint in Japanese; for claiming back costs, say 精算.",
+        "ms": "クレーム = aduan dalam bahasa Jepun; untuk menuntut balik kos, sebut 精算."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "In Japanese, クレーム means a complaint. To claim travel costs, say 交通費を精算したいんですが.",
+        "ms": "Dalam bahasa Jepun, クレーム bermaksud aduan. Untuk menuntut kos perjalanan, sebut 交通費を精算したいんですが."
+       },
+       "fix": "先週の出張の交通費を精算したいんですが。"
+      },
+      {
+       "text": "領収書はこちらにございます。",
+       "meaning": {
+        "en": "ございます = very polite ある; tells your boss the receipts are here.",
+        "ms": "ございます = ある yang sangat sopan; memberitahu ketua bahawa resit ada di sini."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "ご確認いただけますでしょうか。",
+       "meaning": {
+        "en": "ご確認いただけますでしょうか = could you kindly check; a very polite request to your boss.",
+        "ms": "ご確認いただけますでしょうか = sudikah anda menyemaknya; permintaan yang sangat sopan kepada ketua."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Malaysians 'claim' costs (buat klaim), so クレーム seems right. In Japanese it means a complaint; use 精算 or 申請.",
+      "ms": "Di Malaysia kita 'buat klaim' kos, jadi クレーム nampak betul. Dalam bahasa Jepun ia bermaksud aduan; gunakan 精算 atau 申請."
+     }
+    },
+    {
+     "id": "jal-l13",
+     "kind": "choice",
+     "band": 4,
+     "context": "Emailing a client to say you have received their documents",
+     "prompt": "木村様へのメールです。どの文が使えますか。",
+     "options": [
+      {
+       "text": "お送りいただいた資料を、確かに受け取りました。",
+       "meaning": {
+        "en": "受け取りました = I received it; plain polite, safe in any email.",
+        "ms": "受け取りました = saya sudah menerimanya; sopan biasa, selamat dalam mana-mana e-mel."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "資料を拝見しました。ありがとうございました。",
+       "meaning": {
+        "en": "拝見しました = I have looked at it (humble 見る); right for your own reading.",
+        "ms": "拝見しました = saya sudah melihatnya (merendah diri 見る); sesuai untuk bacaan anda sendiri."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "お送りいただいた資料、確かに拝受しました。",
+       "meaning": {
+        "en": "拝受しました = I have received it (formal humble); typical of business emails at C1.",
+        "ms": "拝受しました = saya sudah menerimanya (merendah diri, formal); lazim dalam e-mel perniagaan tahap C1."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "資料をご覧になりました。ありがとうございました。",
+       "meaning": {
+        "en": "ご覧になりました = looked (respectful); it raises your own reading.",
+        "ms": "ご覧になりました = sudah melihat (hormat); ia meninggikan bacaan anda sendiri."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "ご覧になる is for the client's looking. For your own reading, use the humble 拝見しました.",
+        "ms": "ご覧になる untuk perbuatan pelanggan melihat. Untuk bacaan anda sendiri, gunakan bentuk merendah diri 拝見しました."
+       },
+       "fix": "資料を拝見しました。ありがとうございました。"
+      }
+     ]
+    },
+    {
+     "id": "jal-l14",
+     "kind": "pair",
+     "band": 2,
+     "context": "Asking a client how many people will come to tomorrow's meeting",
+     "options": [
+      {
+       "text": "明日は何名様でいらっしゃいますか。",
+       "meaning": {
+        "en": "何名様 = how many people (polite counter); 名 is the polite counter for guests.",
+        "ms": "何名様 = berapa orang (penjodoh bilangan sopan); 名 ialah penjodoh bilangan sopan untuk tetamu."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "明日は何個でいらっしゃいますか。",
+       "meaning": {
+        "en": "何個 = how many (small objects); 個 counts things, never people.",
+        "ms": "何個 = berapa (benda kecil); 個 untuk membilang benda, bukan orang."
+       },
+       "verdict": "wrong",
+       "error": "counter",
+       "note": {
+        "en": "個 counts small objects. For people, use 人, or the politer 名 for guests: 何名様.",
+        "ms": "個 untuk membilang benda kecil. Untuk orang, gunakan 人, atau 名 yang lebih sopan untuk tetamu: 何名様."
+       },
+       "fix": "明日は何名様でいらっしゃいますか。"
+      }
+     ]
+    },
+    {
+     "id": "jal-l15",
+     "kind": "spot",
+     "band": 3,
+     "context": "Telling a client you will get back to them",
+     "options": [
+      {
+       "text": "後ほどお連絡します。",
+       "meaning": {
+        "en": "お連絡 = the wrong prefix; 連絡 is a kanji compound, so it takes ご: ご連絡.",
+        "ms": "お連絡 = awalan yang salah; 連絡 ialah kata majmuk kanji, jadi ia mengambil ご: ご連絡."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "Kanji compounds such as 連絡 and 説明 usually take ご, not お: ご連絡します.",
+        "ms": "Kata majmuk kanji seperti 連絡 dan 説明 biasanya mengambil ご, bukan お: ご連絡します."
+       },
+       "fix": "後ほどご連絡します。"
+      },
+      {
+       "text": "後ほどご連絡します。",
+       "meaning": {
+        "en": "ご連絡します = I will contact you (humble ご〜する); right for your own action.",
+        "ms": "ご連絡します = saya akan menghubungi anda (merendah diri ご〜する); sesuai untuk perbuatan sendiri."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "確認ができ次第、改めてご連絡いたします。",
+       "meaning": {
+        "en": "でき次第 = as soon as it is done; ご連絡いたします is the extra-humble form.",
+        "ms": "でき次第 = sebaik sahaja selesai; ご連絡いたします ialah bentuk yang lebih merendah diri."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jal-l16",
+     "kind": "pair",
+     "band": 3,
+     "context": "Your department head invites you to dinner, but you already have plans",
+     "options": [
+      {
+       "text": "せっかくですが、今夜は先約がありまして…。",
+       "meaning": {
+        "en": "せっかくですが = it's kind of you, but; thanks them for the offer before softly declining.",
+        "ms": "せっかくですが = baik sungguh anda, tetapi; berterima kasih atas pelawaan sebelum menolak dengan lembut."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "今夜は行きません。先約があります。",
+       "meaning": {
+        "en": "行きません = I won't go; good Japanese, but a flat no to a kind invitation.",
+        "ms": "行きません = saya tidak akan pergi; bahasa Jepun yang betul, tetapi penolakan yang terlalu terus terhadap pelawaan."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but 行きません sounds as if you do not want to go. Thank them with せっかくですが and leave the no unsaid.",
+        "ms": "Tatabahasanya betul, tetapi 行きません kedengaran seperti anda tidak mahu pergi. Berterima kasih dengan せっかくですが dan jangan sebut 'tidak'."
+       },
+       "fix": "せっかくですが、今夜は先約がありまして…。"
+      }
+     ]
+    },
+    {
+     "id": "jal-l17",
+     "kind": "choice",
+     "band": 3,
+     "context": "You did not catch a client's name on the phone",
+     "prompt": "電話で、お客様の名前が聞き取れませんでした。どの言い方が使えますか。",
+     "options": [
+      {
+       "text": "すみません、もう一度お名前をお願いできますか。",
+       "meaning": {
+        "en": "お名前をお願いできますか = could I have your name; a polite set request.",
+        "ms": "お名前をお願いできますか = boleh saya dapatkan nama anda; permintaan sopan yang tetap."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "恐れ入りますが、お名前をもう一度伺ってもよろしいでしょうか。",
+       "meaning": {
+        "en": "伺ってもよろしいでしょうか = may I ask (humble 聞く); very polite permission on the phone.",
+        "ms": "伺ってもよろしいでしょうか = bolehkah saya bertanya (merendah diri 聞く); meminta izin dengan sangat sopan di telefon."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "すみません、名前は何ですか。",
+       "meaning": {
+        "en": "名前は何ですか = what is your name; good Japanese, but bare and abrupt to a client.",
+        "ms": "名前は何ですか = siapa nama anda; bahasa Jepun yang betul, tetapi ringkas dan kasar kepada pelanggan."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but a bare question sounds abrupt to a client. Use 恐れ入りますが, お名前 and a request form.",
+        "ms": "Tatabahasanya betul, tetapi soalan terus kedengaran kasar kepada pelanggan. Gunakan 恐れ入りますが, お名前 dan bentuk permintaan."
+       },
+       "fix": "恐れ入りますが、お名前をもう一度伺ってもよろしいでしょうか。"
+      },
+      {
+       "text": "すみません、もう一度お名前にお願いできますか。",
+       "meaning": {
+        "en": "お名前に = the wrong particle; the thing you ask for takes を: お名前を.",
+        "ms": "お名前に = partikel yang salah; perkara yang diminta mengambil を: お名前を."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "With お願いする, the thing you ask for takes を: お名前をお願いできますか.",
+        "ms": "Dengan お願いする, perkara yang diminta mengambil を: お名前をお願いできますか."
+       },
+       "fix": "すみません、もう一度お名前をお願いできますか。"
+      }
+     ]
+    },
+    {
+     "id": "jal-l18",
+     "kind": "slip",
+     "band": 2,
+     "context": "Introducing yourself to a new client at Midori Engineering",
+     "options": [
+      {
+       "text": "初めまして。アオゾラ電子のアイナと申します。",
+       "meaning": {
+        "en": "と申します = my name is (humble 言う); the standard self-introduction.",
+        "ms": "と申します = nama saya (merendah diri 言う); cara lazim memperkenalkan diri."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "本日はお時間をいただき、ありがとうございます。",
+       "meaning": {
+        "en": "お時間をいただき = for giving me your time (humble 'receive'); a polite opening.",
+        "ms": "お時間をいただき = kerana memberi masa anda (merendah diri 'terima'); pembuka yang sopan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "こちらが名刺の私です。",
+       "meaning": {
+        "en": "名刺の私 = 'the me of the card'; the owner comes first: 私の名刺.",
+        "ms": "名刺の私 = 'saya milik kad'; pemilik datang dahulu: 私の名刺."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "In Japanese the owner comes before the noun, joined by の: 私の名刺, not 名刺の私.",
+        "ms": "Dalam bahasa Jepun, pemilik datang sebelum kata nama, dihubungkan dengan の: 私の名刺, bukan 名刺の私."
+       },
+       "fix": "こちらが私の名刺です。"
+      },
+      {
+       "text": "これからどうぞよろしくお願いいたします。",
+       "meaning": {
+        "en": "これからどうぞよろしく = I look forward to working with you; closes a first meeting.",
+        "ms": "これからどうぞよろしく = saya berharap dapat bekerjasama; menutup pertemuan pertama."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Malay puts the owner after the noun (kad nama saya). Japanese puts it first, with の: 私の名刺.",
+      "ms": "Bahasa Melayu meletakkan pemilik selepas kata nama (kad nama saya). Bahasa Jepun meletakkannya dahulu, dengan の: 私の名刺."
+     }
+    },
+    {
+     "id": "jal-l19",
+     "kind": "choice",
+     "band": 4,
+     "context": "A Seri Mas Logistics customer asks for delivery tomorrow, which you cannot do",
+     "prompt": "お客様：「明日までに届けてもらえますか。」どの答えが使えますか。",
+     "options": [
+      {
+       "text": "申し訳ございません。あいにく明日は難しいのですが、明後日でしたらお届けできます。",
+       "meaning": {
+        "en": "あいにく = unfortunately; with でしたら it turns a no into an offer.",
+        "ms": "あいにく = malangnya; dengan でしたら ia menukar penolakan menjadi tawaran."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "大変申し訳ございませんが、明日のお届けはいたしかねます。明後日の午前中でしたら、確実にお届けできます。",
+       "meaning": {
+        "en": "いたしかねます = we are unable to (very polite); a C1 refusal with an alternative.",
+        "ms": "いたしかねます = kami tidak dapat (sangat sopan); penolakan tahap C1 dengan pilihan lain."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "明日は無理です。明後日なら届けます。",
+       "meaning": {
+        "en": "無理です = it's impossible; good Japanese, but far too direct to a customer.",
+        "ms": "無理です = mustahil; bahasa Jepun yang betul, tetapi terlalu terus terang kepada pelanggan."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but 無理です shuts the door. Say あいにく or いたしかねます, then offer another day.",
+        "ms": "Tatabahasanya betul, tetapi 無理です menutup pintu. Sebut あいにく atau いたしかねます, kemudian tawarkan hari lain."
+       },
+       "fix": "申し訳ございません。あいにく明日は難しいのですが、明後日でしたらお届けできます。"
+      }
+     ]
+    },
+    {
+     "id": "jal-l20",
+     "kind": "spot",
+     "band": 4,
+     "context": "Email thanking a Kenari Foods buyer for a new order",
+     "options": [
+      {
+       "text": "このたびはご注文していただき、誠にありがとうございます。",
+       "meaning": {
+        "en": "ご注文して = humble ご〜する; it lowers the client's ordering.",
+        "ms": "ご注文して = bentuk merendah diri ご〜する; ia merendahkan perbuatan pelanggan membuat pesanan."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "ご〜する is humble, for your own actions. For the client's order, drop して: ご注文いただき.",
+        "ms": "ご〜する ialah bentuk merendah diri untuk perbuatan sendiri. Untuk pesanan pelanggan, buang して: ご注文いただき."
+       },
+       "fix": "このたびはご注文いただき、誠にありがとうございます。",
+       "review": "ご注文していただき is common in real business emails, but style guides correct it to ご注文いただき."
+      },
+      {
+       "text": "このたびはご注文いただき、誠にありがとうございます。",
+       "meaning": {
+        "en": "ご注文いただき = thank you for ordering (humble 'receive'); the standard thanks to a client.",
+        "ms": "ご注文いただき = terima kasih kerana membuat pesanan (merendah diri 'terima'); ucapan terima kasih lazim kepada pelanggan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "このたびは弊社製品をご注文いただき、誠にありがとうございます。",
+       "meaning": {
+        "en": "弊社 = our company (humble); pairs with ご注文いただき in formal emails.",
+        "ms": "弊社 = syarikat kami (merendah diri); sepadan dengan ご注文いただき dalam e-mel formal."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "id": "jal-l21",
+     "kind": "pair",
+     "band": 4,
+     "context": "Telling a client that your company president would like to meet them",
+     "options": [
+      {
+       "text": "弊社の社長が、ぜひ一度ご挨拶したいと申しております。",
+       "meaning": {
+        "en": "申しております = is saying (humble 言う); right for your own president, spoken of to a client.",
+        "ms": "申しております = berkata (merendah diri 言う); sesuai untuk presiden syarikat sendiri apabila bercakap dengan pelanggan."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "弊社の社長が、ぜひ一度ご挨拶したいとおっしゃっています。",
+       "meaning": {
+        "en": "おっしゃっています = respectful 言う; it raises your own president in front of a client.",
+        "ms": "おっしゃっています = 言う dalam bentuk hormat; ia meninggikan presiden sendiri di hadapan pelanggan."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "Even your president is on your side when you speak to a client: use 申しております, not おっしゃっています.",
+        "ms": "Walaupun presiden syarikat, dia di pihak anda apabila bercakap dengan pelanggan: gunakan 申しております, bukan おっしゃっています."
+       },
+       "fix": "弊社の社長が、ぜひ一度ご挨拶したいと申しております。"
+      }
+     ]
+    },
+    {
+     "id": "jal-l22",
+     "kind": "spot",
+     "band": 2,
+     "context": "Offering to carry a visitor's bag to the meeting room",
+     "options": [
+      {
+       "text": "お荷物、お持ちましょうか。",
+       "meaning": {
+        "en": "お持ちましょうか = する is missing; the humble offer is お持ちしましょうか.",
+        "ms": "お持ちましょうか = する tertinggal; tawaran merendah diri ialah お持ちしましょうか."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "The humble pattern needs する: お + ます-stem + する. Say お持ちしましょうか.",
+        "ms": "Pola merendah diri memerlukan する: お + pangkal ます + する. Sebut お持ちしましょうか."
+       },
+       "fix": "お荷物、お持ちしましょうか。"
+      },
+      {
+       "text": "お荷物、お持ちしましょうか。",
+       "meaning": {
+        "en": "お持ちしましょうか = shall I carry it (humble offer); polite help for a visitor.",
+        "ms": "お持ちしましょうか = bolehkah saya bawakan (tawaran merendah diri); bantuan sopan untuk pelawat."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "よろしければ、お荷物をお持ちいたしましょうか。",
+       "meaning": {
+        "en": "よろしければ = if you like; makes the offer easy to refuse.",
+        "ms": "よろしければ = jika anda mahu; menjadikan tawaran itu mudah ditolak."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jal-l23",
+     "kind": "slip",
+     "band": 3,
+     "context": "A message to your team about a client's visit",
+     "options": [
+      {
+       "text": "木村様が10時にお見えになります。",
+       "meaning": {
+        "en": "お見えになります = will come (respectful 来る); raises the client when you tell your team.",
+        "ms": "お見えになります = akan datang (hormat 来る); meninggikan pelanggan apabila memberitahu pasukan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "会議室はもう予約してあります。",
+       "meaning": {
+        "en": "予約してあります = has been booked (〜てある); a state someone set up on purpose.",
+        "ms": "予約してあります = sudah ditempah (〜てある); keadaan yang disediakan dengan sengaja."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "会議が10時半に始めますので、資料を準備しておいてください。",
+       "meaning": {
+        "en": "会議が始めます = the meeting starts something; with が, use the intransitive 始まる.",
+        "ms": "会議が始めます = mesyuarat memulakan sesuatu; dengan が, gunakan kata kerja tak transitif 始まる."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "With 会議が as the subject, use the intransitive 始まる: 会議が10時半に始まります. 始める needs someone who starts it.",
+        "ms": "Dengan 会議が sebagai subjek, gunakan 始まる yang tak transitif: 会議が10時半に始まります. 始める memerlukan pelaku."
+       },
+       "fix": "会議が10時半に始まりますので、資料を準備しておいてください。"
+      },
+      {
+       "text": "お茶は私がお出しします。",
+       "meaning": {
+        "en": "お出しします = I will serve it (humble お〜する); your own action for the client.",
+        "ms": "お出しします = saya akan hidangkan (merendah diri お〜する); perbuatan anda sendiri untuk pelanggan."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Malay uses one root for both (mesyuarat bermula, memulakan mesyuarat). Japanese has two verbs: 始まる and 始める.",
+      "ms": "Bahasa Melayu menggunakan satu kata akar untuk kedua-duanya (mesyuarat bermula, memulakan mesyuarat). Bahasa Jepun ada dua kata kerja: 始まる dan 始める."
+     }
+    },
+    {
+     "id": "jal-l24",
+     "kind": "choice",
+     "band": 4,
+     "context": "Raising a doubt about a client's proposal in a meeting",
+     "prompt": "木村様の案には、コストの問題があると思います。どの言い方が使えますか。",
+     "options": [
+      {
+       "text": "おっしゃることはよく分かりますが、コストの面で少し難しいかもしれません。",
+       "meaning": {
+        "en": "おっしゃることは分かりますが = I see your point, but; accepts first, then softly disagrees.",
+        "ms": "おっしゃることは分かりますが = saya faham maksud anda, tetapi; menerima dahulu, kemudian tidak bersetuju dengan lembut."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "大変良いご提案だと存じますが、コストの面で懸念が残るのではないでしょうか。",
+       "meaning": {
+        "en": "のではないでしょうか = isn't it perhaps; a C1 way to raise a doubt as a question.",
+        "ms": "のではないでしょうか = bukankah mungkin; cara tahap C1 untuk menimbulkan keraguan dalam bentuk soalan."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "その案は違うと思います。コストが高すぎます。",
+       "meaning": {
+        "en": "違うと思います = I think it's wrong; good Japanese, but too direct about a client's idea.",
+        "ms": "違うと思います = saya rasa itu salah; bahasa Jepun yang betul, tetapi terlalu terus tentang idea pelanggan."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but calling a client's idea 違う is too direct. Agree first, then soften with 〜かもしれません.",
+        "ms": "Tatabahasanya betul, tetapi menyebut idea pelanggan 違う terlalu terus terang. Setuju dahulu, kemudian lembutkan dengan 〜かもしれません."
+       },
+       "fix": "おっしゃることはよく分かりますが、コストの面で少し難しいかもしれません。"
+      }
+     ]
+    },
+    {
+     "id": "jal-l25",
+     "kind": "pair",
+     "band": 4,
+     "context": "Asking a client for permission to record the meeting",
+     "options": [
+      {
+       "text": "差し支えなければ、会議を録音させていただいてもよろしいでしょうか。",
+       "meaning": {
+        "en": "録音させていただいても = may I record (humble permission); asks before doing something that affects the client.",
+        "ms": "録音させていただいても = bolehkah saya merakam (izin merendah diri); bertanya sebelum melakukan sesuatu yang melibatkan pelanggan."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "差し支えなければ、会議を録音していただいてもよろしいでしょうか。",
+       "meaning": {
+        "en": "録音していただいて = you record it for me; without させ, the client becomes the one recording.",
+        "ms": "録音していただいて = anda rakamkan untuk saya; tanpa させ, pelanggan pula yang merakam."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "To ask permission for your own action, use the causative: 録音させていただいても. Without させ, you ask the client to record.",
+        "ms": "Untuk meminta izin bagi perbuatan sendiri, gunakan bentuk kausatif: 録音させていただいても. Tanpa させ, anda meminta pelanggan merakam."
+       },
+       "fix": "差し支えなければ、会議を録音させていただいてもよろしいでしょうか。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 9,
+   "intro": {
+    "en": "Now speak for longer. Use the questions as a guide and try at least one request, one humble verb and one soft refusal.",
+    "ms": "Sekarang bercakap lebih lama. Gunakan soalan sebagai panduan dan cuba sekurang-kurangnya satu permintaan, satu kata kerja merendah diri dan satu penolakan yang lembut."
+   },
+   "teacher": {
+    "en": "Pairs role-play: one is the department head or the client, the other the staff member. Swap. Show the models after speaking, not before.",
+    "ms": "Main peranan berpasangan: seorang menjadi ketua jabatan atau pelanggan, seorang lagi menjadi pekerja. Bertukar. Tunjukkan model selepas bercakap, bukan sebelum."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "jal-f1",
+     "band": 3,
+     "task": {
+      "en": "Role-play: ask your department head for a favour (a day off, a later deadline or a check of your work). Give a reason, and react if the answer is no.",
+      "ms": "Main peranan: minta bantuan ketua jabatan (cuti sehari, tarikh akhir yang lebih lewat atau semakan kerja anda). Beri sebab, dan beri respons jika jawapannya tidak."
+     },
+     "questions": [
+      "部長に何をお願いしますか。",
+      "どうしてですか。理由を短く説明してください。",
+      "部長に「ちょっと難しいですね」と言われたら、どうしますか。"
+     ],
+     "phrases": [
+      "お忙しいところすみませんが、",
+      "〜んですが、",
+      "〜ていただけないでしょうか。",
+      "〜させていただけないでしょうか。",
+      "もし難しければ、〜でも大丈夫です。"
+     ],
+     "models": {
+      "2": "部長、すみませんが、今よろしいですか。来週の金曜日に休みを取りたいんですが、いいでしょうか。家族の結婚式があるんです。難しければ、半日だけでも大丈夫です。",
+      "3": "部長、お忙しいところすみませんが、少しよろしいでしょうか。来週の金曜日に家族の結婚式があるので、休ませていただけないでしょうか。もし金曜日が難しければ、午後だけでも大丈夫です。仕事は木曜日までに終わらせておきます。",
+      "4": "部長、お忙しいところ恐れ入りますが、一つご相談したいことがございます。来週の金曜日に、いとこの結婚式に出席することになりまして、お休みをいただけないでしょうか。報告書は木曜日までに仕上げて、佐藤さんにも引き継いでおきます。もし難しいようでしたら、午後からのお休みでも構いません。"
+     }
+    },
+    {
+     "id": "jal-f2",
+     "kind": "spot",
+     "band": 3,
+     "context": "Telling your department head that your report will be late",
+     "options": [
+      {
+       "text": "申し訳ありません。報告書は明日の朝までにお出しになります。",
+       "meaning": {
+        "en": "お出しになります = respectful 'hand in'; it raises your own action.",
+        "ms": "お出しになります = 'menyerahkan' dalam bentuk hormat; ia meninggikan perbuatan sendiri."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "お〜になる is respectful, for your department head's actions. For your own, use the humble 提出いたします.",
+        "ms": "お〜になる ialah bentuk hormat untuk perbuatan ketua jabatan. Untuk perbuatan sendiri, gunakan bentuk merendah diri 提出いたします."
+       },
+       "fix": "申し訳ありません。報告書は明日の朝までに提出いたします。"
+      },
+      {
+       "text": "すみません、報告書は明日提出します。",
+       "meaning": {
+        "en": "提出します = I will hand it in; plain polite ます is fine for your own action.",
+        "ms": "提出します = saya akan serahkan; bentuk sopan ます sesuai untuk perbuatan sendiri."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "申し訳ありません。報告書は明日の朝までに提出いたします。",
+       "meaning": {
+        "en": "提出いたします = I will hand it in (humble する); a firmer promise after an apology.",
+        "ms": "提出いたします = saya akan serahkan (する yang merendah diri); janji yang lebih tegas selepas meminta maaf."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "jal-f3",
+     "band": 4,
+     "task": {
+      "en": "Role-play a phone call: a client calls for your manager, who is out. Take a message, offer a callback, and politely turn down a request you cannot meet.",
+      "ms": "Main peranan panggilan telefon: pelanggan menelefon untuk bercakap dengan pengurus anda yang sedang keluar. Ambil pesanan, tawarkan panggilan balik, dan tolak dengan sopan permintaan yang tidak dapat dipenuhi."
+     },
+     "questions": [
+      "上司が今いないことを、お客様にどう伝えますか。",
+      "伝言を聞くとき、何と言いますか。",
+      "お客様の希望に応えられないとき、どう断りますか。"
+     ],
+     "phrases": [
+      "あいにく〜は外出しております。",
+      "よろしければ、ご伝言を承りましょうか。",
+      "戻りましたら、こちらからお電話いたします。",
+      "申し訳ございませんが、〜はいたしかねます。",
+      "〜でしたら、可能でございます。"
+     ],
+     "models": {
+      "2": "すみません、佐藤は今、外出しております。4時ごろ戻ります。戻ったら、お電話するように伝えます。明日の配達はちょっと難しいですが、明後日なら大丈夫です。",
+      "3": "申し訳ございません。佐藤はあいにく外出しておりまして、4時ごろ戻る予定です。よろしければ、ご伝言を承りましょうか。明日の配達ですね。申し訳ございませんが、明日は難しいので、明後日の午前中でしたらお届けできます。",
+      "4": "お電話ありがとうございます。あいにく佐藤は外出しておりまして、4時ごろ戻る予定でございます。よろしければ、ご伝言を承りましょうか。かしこまりました。明日のお届けにつきましては、大変申し訳ございませんが、ご希望に沿いかねます。明後日の午前中でしたら確実にお届けできますので、佐藤から改めてご連絡いたします。"
+     }
+    },
+    {
+     "id": "jal-f4",
+     "kind": "spot",
+     "band": 4,
+     "context": "Ending a phone call after taking a client's message for Sato",
+     "options": [
+      {
+       "text": "了解しました。佐藤に伝えておきます。",
+       "meaning": {
+        "en": "了解しました = understood; common, but many business guides call it too casual for clients.",
+        "ms": "了解しました = faham; biasa digunakan, tetapi banyak panduan perniagaan menganggapnya terlalu santai untuk pelanggan."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Many companies treat 了解しました as too casual for clients and superiors. Use 承知しました or かしこまりました.",
+        "ms": "Banyak syarikat menganggap 了解しました terlalu santai untuk pelanggan dan orang atasan. Gunakan 承知しました atau かしこまりました."
+       },
+       "fix": "かしこまりました。佐藤に申し伝えます。",
+       "review": "了解しました is used with clients in many offices; business-manner guides advise against it. Marked blunt as a register choice."
+      },
+      {
+       "text": "承知しました。佐藤に伝えておきます。",
+       "meaning": {
+        "en": "承知しました = understood (humble); safe with clients and superiors.",
+        "ms": "承知しました = baik, saya faham (merendah diri); selamat digunakan dengan pelanggan dan orang atasan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "かしこまりました。佐藤に申し伝えます。",
+       "meaning": {
+        "en": "申し伝えます = I will pass it on (humble); polished phone Japanese at C1.",
+        "ms": "申し伝えます = saya akan sampaikan (merendah diri); bahasa Jepun telefon yang kemas pada tahap C1."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "Five rules from today, then a quick exit check.",
+    "ms": "Lima peraturan hari ini, kemudian semakan akhir yang pantas."
+   },
+   "teacher": {
+    "en": "Read the rules aloud together, then run the exit check with no help. Note which items the room gets wrong for next time.",
+    "ms": "Baca peraturan bersama-sama dengan kuat, kemudian jalankan semakan akhir tanpa bantuan. Catat item yang banyak salah untuk kelas seterusnya."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "jal-m2",
+     "title": {
+      "en": "Today's five rules",
+      "ja": "今日の5つのルール",
+      "ms": "Lima peraturan hari ini"
+     },
+     "points": [
+      {
+       "en": "Request to a superior: cushion, 〜んですが, then 〜ていただけますか (not 〜てください).",
+       "ms": "Permintaan kepada orang atasan: ungkapan pelapik, 〜んですが, kemudian 〜ていただけますか (bukan 〜てください)."
+      },
+      {
+       "en": "Respectful (尊敬語) for other people's actions: いらっしゃる, おっしゃる, ご覧になる, 召し上がる.",
+       "ms": "Bentuk hormat (尊敬語) untuk perbuatan orang lain: いらっしゃる, おっしゃる, ご覧になる, 召し上がる."
+      },
+      {
+       "en": "Humble (謙譲語) for your own: 伺う, 申す, 拝見する, お〜する / ご〜する.",
+       "ms": "Bentuk merendah diri (謙譲語) untuk perbuatan sendiri: 伺う, 申す, 拝見する, お〜する / ご〜する."
+      },
+      {
+       "en": "To a client, your own boss is your side: 部長の山本, with humble verbs.",
+       "ms": "Kepada pelanggan, ketua sendiri ialah pihak anda: 部長の山本, dengan kata kerja merendah diri."
+      },
+      {
+       "en": "Refuse softly: せっかくですが, あいにく, ちょっと, 〜かねます, then offer something else.",
+       "ms": "Tolak dengan lembut: せっかくですが, あいにく, ちょっと, 〜かねます, kemudian tawarkan pilihan lain."
+      }
+     ]
+    },
+    {
+     "id": "jal-e1",
+     "kind": "pair",
+     "band": 2,
+     "options": [
+      {
+       "text": "部長は何時にいらっしゃいますか。",
+       "meaning": {
+        "en": "いらっしゃいますか = will you come (respectful 来る); raises your department head.",
+        "ms": "いらっしゃいますか = akan datang (hormat 来る); meninggikan ketua jabatan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "部長は何時に参りますか。",
+       "meaning": {
+        "en": "参りますか = come (humble); it lowers your department head.",
+        "ms": "参りますか = datang (merendah diri); ia merendahkan ketua jabatan."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "参る is humble, for your own coming. For your department head, use いらっしゃる.",
+        "ms": "参る ialah bentuk merendah diri untuk kedatangan sendiri. Untuk ketua jabatan, gunakan いらっしゃる."
+       },
+       "fix": "部長は何時にいらっしゃいますか。"
+      }
+     ]
+    },
+    {
+     "id": "jal-e2",
+     "kind": "pair",
+     "band": 3,
+     "options": [
+      {
+       "text": "その件は私からご説明します。",
+       "meaning": {
+        "en": "ご説明します = I will explain (humble ご〜する); right for your own action.",
+        "ms": "ご説明します = saya akan terangkan (merendah diri ご〜する); sesuai untuk perbuatan sendiri."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "その件は私からご説明になります。",
+       "meaning": {
+        "en": "ご説明になります = respectful 'explain'; it raises your own explaining.",
+        "ms": "ご説明になります = 'menerangkan' dalam bentuk hormat; ia meninggikan perbuatan sendiri."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "ご〜になる is respectful, for other people's actions. For your own explaining, say ご説明します.",
+        "ms": "ご〜になる ialah bentuk hormat untuk perbuatan orang lain. Untuk penerangan anda sendiri, sebut ご説明します."
+       },
+       "fix": "その件は私からご説明します。"
+      }
+     ]
+    },
+    {
+     "id": "jal-e3",
+     "kind": "choice",
+     "band": 3,
+     "context": "A client wants to visit on Saturday, when the office is closed",
+     "prompt": "木村様：「土曜日に伺ってもいいですか。」どの答えが使えますか。",
+     "options": [
+      {
+       "text": "すみません、土曜日はちょっと…。月曜日はいかがですか。",
+       "meaning": {
+        "en": "ちょっと… = a bit…; leaves the no unsaid and moves to another day.",
+        "ms": "ちょっと… = agak…; 'tidak' tidak diucapkan dan beralih kepada hari lain."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "あいにく土曜日は休業日でございまして…。月曜日以降でしたら、いつでもお待ちしております。",
+       "meaning": {
+        "en": "休業日でございまして… = we are closed that day, so…; a polite reason that trails off.",
+        "ms": "休業日でございまして… = kami tutup pada hari itu, jadi…; sebab yang sopan dan dibiarkan tergantung."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "土曜日はだめです。",
+       "meaning": {
+        "en": "だめです = not allowed; good Japanese, but sounds like a flat ban to a client.",
+        "ms": "だめです = tidak boleh; bahasa Jepun yang betul, tetapi kedengaran seperti larangan kepada pelanggan."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but だめです is too strong for a client. Use ちょっと… or あいにく, and offer another day.",
+        "ms": "Tatabahasanya betul, tetapi だめです terlalu keras untuk pelanggan. Gunakan ちょっと… atau あいにく, dan tawarkan hari lain."
+       },
+       "fix": "すみません、土曜日はちょっと…。月曜日はいかがですか。"
+      }
+     ]
+    },
+    {
+     "id": "jal-e4",
+     "kind": "spot",
+     "band": 3,
+     "context": "Asking a visitor to sign in at reception",
+     "options": [
+      {
+       "text": "こちらにお名前をご記入してください。",
+       "meaning": {
+        "en": "ご記入して = humble ご〜する; it cannot go with ください for a visitor.",
+        "ms": "ご記入して = bentuk merendah diri ご〜する; ia tidak boleh digabung dengan ください untuk pelawat."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "ご〜する is humble. For a visitor's action, drop して: ご記入ください.",
+        "ms": "ご〜する ialah bentuk merendah diri. Untuk perbuatan pelawat, buang して: ご記入ください."
+       },
+       "fix": "こちらにお名前をご記入ください。"
+      },
+      {
+       "text": "こちらにお名前をご記入ください。",
+       "meaning": {
+        "en": "ご記入ください = please fill in (respectful request); the set phrase on forms.",
+        "ms": "ご記入ください = sila isi (permintaan hormat); ungkapan tetap pada borang."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "恐れ入りますが、こちらにお名前とご連絡先をご記入いただけますでしょうか。",
+       "meaning": {
+        "en": "ご記入いただけますでしょうか = could you kindly fill in; very polite for an important visitor.",
+        "ms": "ご記入いただけますでしょうか = sudikah anda mengisi; sangat sopan untuk pelawat penting."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "id": "jal-e5",
+     "kind": "slip",
+     "band": 3,
+     "context": "Phoning a client to move tomorrow's meeting",
+     "options": [
+      {
+       "text": "お世話になっております。アオゾラ電子のアイナでございます。",
+       "meaning": {
+        "en": "でございます = very polite です; a formal way to give your name on the phone.",
+        "ms": "でございます = です yang sangat sopan; cara formal menyebut nama di telefon."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "木村様はいらっしゃいますか。",
+       "meaning": {
+        "en": "いらっしゃいますか = is Kimura in (respectful いる); raises the client you ask for.",
+        "ms": "いらっしゃいますか = adakah Kimura ada (hormat いる); meninggikan pelanggan yang dicari."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "明日の打ち合わせで木村様をお会いする予定でしたが、急な用事ができてしまいました。",
+       "meaning": {
+        "en": "木村様を = を marks the person; 会う takes に: 木村様にお会いする.",
+        "ms": "木村様を = を menandakan orang itu; 会う mengambil に: 木村様にお会いする."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "会う takes に for the person you meet: 木村様にお会いする, not 木村様をお会いする.",
+        "ms": "会う mengambil に untuk orang yang ditemui: 木村様にお会いする, bukan 木村様をお会いする."
+       },
+       "fix": "明日の打ち合わせで木村様にお会いする予定でしたが、急な用事ができてしまいました。"
+      },
+      {
+       "text": "申し訳ございませんが、日程を変更させていただけないでしょうか。",
+       "meaning": {
+        "en": "変更させていただけないでしょうか = could you let me change it; humbly asks permission.",
+        "ms": "変更させていただけないでしょうか = bolehkah saya mengubahnya; meminta izin dengan rendah diri."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ],
+     "l1": {
+      "en": "Malay 'jumpa pelanggan' takes a direct object, so を feels natural. Japanese 会う marks the person with に.",
+      "ms": "Dalam bahasa Melayu, 'jumpa pelanggan' mengambil objek terus, jadi を terasa betul. Dalam bahasa Jepun, 会う menandakan orang itu dengan に."
+     }
+    }
+   ]
+  }
+ ]
+}
