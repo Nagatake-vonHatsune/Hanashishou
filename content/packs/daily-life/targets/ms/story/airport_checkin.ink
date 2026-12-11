@@ -7,8 +7,8 @@ VAR rel_agent = 0
 Lapangan terbang. Syarikat penerbangan tambang murah anda benarkan 20 kilogram bagasi daftar masuk. Beg anda 23 kilogram. Di dalamnya ada tiga kilogram buku untuk sepupu anda. #note: limit=20 kilogram
 Kaunter Daftar Masuk: Beg awak 23 kilo. Hadnya 20. Caj lebihan bagasi RM150. #explain: baggage_options #vocab: lebihan bagasi
 * {band <= 2} [RM150? Mahal. Boleh saya keluarkan sikit barang? #tone: neutral #lvl: 1 #ladder: propose_move #speak]
-* {band <= 3} [Oh, maaf. Boleh saya pindah sikit barang ke beg tangan? #tone: warm #lvl: 2 #ladder: propose_move #speak #vocab: beg tangan]
-* {band >= 3} [Ah, maaf. Boleh saya pindahkan beberapa buku ke beg tangan, bukan bayar caj? #tone: warm #lvl: 3 #ladder: propose_move #speak]
+* {band <= 3} [Oh, maaf. Boleh saya pindah sikit barang ke bagasi tangan? #tone: warm #lvl: 2 #ladder: propose_move #speak #vocab: bagasi tangan]
+* {band >= 3} [Ah, maaf. Boleh saya pindahkan beberapa buku ke bagasi tangan, bukan bayar caj? #tone: warm #lvl: 3 #ladder: propose_move #speak]
 * {band == 4} [Maaf, saya tersilap anggar. Bolehkah saya memindahkan beberapa buku ke bagasi kabin dan bukannya membayar caj lebihan? #tone: warm #lvl: 4 #ladder: propose_move #speak #vocab: bagasi kabin]
 * [Mahal sangat! #tone: blunt #lvl: 1]
   ~ rel_agent -= 1
@@ -18,7 +18,7 @@ Kaunter Daftar Masuk: Beg awak 23 kilo. Hadnya 20. Caj lebihan bagasi RM150. #ex
 
 = weight_loop
 {stopping:
-- Kaunter Daftar Masuk: Boleh, tapi beg tangan maksimum 7 kilo. Berapa beratnya sekarang? #loop: weight #stretch #explain: baggage_options
+- Kaunter Daftar Masuk: Boleh, tapi bagasi tangan maksimum 7 kilo. Berapa beratnya sekarang? #loop: weight #stretch #explain: baggage_options
 - Kaunter Daftar Masuk: Cepat sikit, ya. Ramai orang beratur di belakang. #loop: weight #stretch
 }
 * [Saya tak tahu. #tone: neutral #lvl: 1]
