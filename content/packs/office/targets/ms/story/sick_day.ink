@@ -70,6 +70,6 @@ Daniel: Tak ada masalah! Saya dah buka folder itu. Rehatlah, saya uruskan.
 * {band >= 3} [Terima kasih kerana ambil alih tugas ini, Daniel. Saya terhutang budi. Saya belanja makan tengah hari bila saya balik. #tone: warm #lvl: 3 #ladder: thank_cover #speak #vocab: terhutang budi]
 * {band == 4} [Saya sangat menghargai bantuan awak, Daniel; awak telah meringankan beban fikiran saya. Makan tengah hari saya belanja apabila saya kembali. #tone: warm #lvl: 4 #ladder: thank_cover #speak]
 -
-Daniel: Set! Sembuh dulu!
+Daniel: Setuju! Sembuh dulu!
 Anda serah tugas dengan jelas: apa, bila, dan di mana semuanya. Kemudian anda ucap terima kasih dengan betul. #pattern: thanks #framework: thank_specific_impact
 -> DONE

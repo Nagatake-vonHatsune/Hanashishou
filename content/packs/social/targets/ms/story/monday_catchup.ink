@@ -79,6 +79,6 @@ Mula-mula, bina satu cadangan perkataan demi perkataan. #game: sentence_builder:
 * [Mungkin. #tone: neutral #lvl: 1]
   Aisyah: Mungkin? Susahnya nak buat rancangan dengan awak! #explain: one_word_answers
 -
-{rel_aisyah >= 2: Aisyah: Set! Saya buat senarai. Jumpa waktu makan tengah hari!|Aisyah: Okey, nanti beritahu saya. Jumpa lagi!}
+{rel_aisyah >= 2: Aisyah: Setuju! Saya buat senarai. Jumpa waktu makan tengah hari!|Aisyah: Okey, nanti beritahu saya. Jumpa lagi!}
 Anda teruskan sembang dan jadikan ia satu rancangan: jawab, tambah butiran, tanya balik. #pattern: small_talk #framework: answer_detail_askback
 -> DONE

@@ -12,7 +12,7 @@ Rina: Bosan! Peraturan baru. Peraturan saya. Satu: dapat enam, baling lagi. Dua:
 = rules_loop
 {stopping:
 - Rina: Oh, dan peraturan empat: setiap kali orang sebut "jalan", semua tepuk tangan. Faham? #loop: rules #stretch
-- Rina: Peraturan lima! Eh, tak jadi, lupakan lima. Faham ke tak? #loop: rules #stretch
+- Rina: Peraturan lima! Eh, tak jadi, tak ada peraturan lima. Faham ke tak? #loop: rules #stretch
 - Rina: Jadi? Sedia? Sebut balik peraturan itu, baru saya tahu awak dengar! #loop: rules #stretch
 }
 * [Ya, saya faham. #tone: neutral #lvl: 1]

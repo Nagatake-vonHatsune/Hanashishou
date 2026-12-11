@@ -17,10 +17,10 @@ Kedai Telefon: Hai! Cari pelan baharu?
 
 = upsell_loop
 {stopping:
-- Kedai Telefon: Pelan Unlimited kami memang hebat! RM99, dan dapat fon telinga percuma! #loop: upsell #stretch #explain: say_your_needs
-- Kedai Telefon: Fon telinga percuma, tau! Kualiti sangat bagus! #loop: upsell #stretch
+- Kedai Telefon: Pelan Unlimited kami memang hebat! RM99, dan dapat earphone percuma! #loop: upsell #stretch #explain: say_your_needs
+- Kedai Telefon: Earphone percuma, tau! Kualiti sangat bagus! #loop: upsell #stretch
 }
-* [Wah, fon telinga percuma! #tone: neutral #lvl: 1]
+* [Wah, earphone percuma! #tone: neutral #lvl: 1]
   Ingat bajet anda: RM50, bukan RM99. #explain: say_your_needs
   -> upsell_loop
 * [Hmm, mungkin. #tone: neutral #lvl: 1]
@@ -30,7 +30,7 @@ Kedai Telefon: Hai! Cari pelan baharu?
   -> chosen
 + {band <= 2} [Terima kasih, tapi itu mahal untuk saya. Ada pelan bawah RM50? #tone: warm #lvl: 2 #ladder: decline_upsell #speak]
   -> chosen
-+ {band >= 2} [Fon telinga itu menarik, tapi RM99 dua kali ganda bajet saya. Pelan data apa yang terbaik bawah RM50? #tone: warm #lvl: 3 #ladder: decline_upsell #speak]
++ {band >= 2} [Earphone itu menarik, tapi RM99 dua kali ganda bajet saya. Pelan data apa yang terbaik bawah RM50? #tone: warm #lvl: 3 #ladder: decline_upsell #speak]
   -> chosen
 + {band >= 3} [Memang menarik, tetapi jauh melebihi bajet saya. Berapa banyak data yang saya boleh dapat dengan bawah RM50? #tone: warm #lvl: 4 #ladder: decline_upsell #speak]
   -> chosen
