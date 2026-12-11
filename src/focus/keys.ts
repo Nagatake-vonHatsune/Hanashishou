@@ -11,7 +11,7 @@
 // Everything except 1 to 4 and Enter is for Class view only: on a phone, Space and the arrow keys keep their normal
 // jobs. Speech is only ever started from inside the key handler (a user gesture), so the iOS rule still holds.
 
-import { useEffect, useRef } from 'preact/hooks';
+import { useEffect, useLayoutEffect, useRef } from 'preact/hooks';
 
 export type KeyAction =
   | { type: 'next' }
@@ -77,7 +77,8 @@ export function registerKeys(ref: Ref): () => void {
 export function useFocusKeys(handlers: KeyHandlers) {
   const ref = useRef<KeyHandlers>(handlers);
   ref.current = handlers;
-  useEffect(() => registerKeys(ref), []);
+  // Registered before the screen is painted: a key pressed the moment it shows (a clicker, a fast teacher) reaches it.
+  useLayoutEffect(() => registerKeys(ref), []);
 }
 
 const isTextEntry = (el: EventTarget | null) => {

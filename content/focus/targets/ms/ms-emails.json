@@ -1,0 +1,2148 @@
+{
+ "id": "ms-emails",
+ "kind": "email",
+ "icon": "✉️",
+ "order": 4,
+ "title": {
+  "en": "Finish the email",
+  "ja": "メールを仕上げる",
+  "ja_en": "Finishing an email",
+  "ms": "Lengkapkan e-mel"
+ },
+ "summary": {
+  "en": "Eight work emails in Malay. Fill each gap with the right register, from Encik and Puan to Sekian, terima kasih; write one part yourself, then compare it with model answers.",
+  "ja": "マレー語の仕事のメール8通です。Encik・Puan から Sekian, terima kasih まで、空所をちょうどよい丁寧さの表現でうめ、一部分を自分で書き、モデル解答とくらべます。",
+  "ja_en": "Eight work emails in Malay. From Encik/Puan to Sekian, terima kasih, fill the blanks with expressions of just the right politeness, write one part yourself, and compare with model answers.",
+  "ms": "Lapan e-mel kerja dalam bahasa Melayu. Isi setiap ruang dengan laras yang betul, daripada Encik dan Puan hingga Sekian, terima kasih; tulis satu bahagian sendiri, kemudian bandingkan dengan jawapan contoh."
+ },
+ "emails": [
+  {
+   "id": "ms-ask-info",
+   "band": 2,
+   "topic": {
+    "en": "Ask for information",
+    "ja": "情報をたずねる",
+    "ja_en": "Asking for information",
+    "ms": "Meminta maklumat"
+   },
+   "brief": {
+    "who": {
+     "en": "Puan Aisyah, a sales executive at Seri Mas Logistics, a company you have never used.",
+     "ja": "Seri Mas Logistics の営業担当、Aisyah さん（Puan）。初めて利用する会社です。",
+     "ja_en": "Aisyah-san (Puan), sales representative at Seri Mas Logistics. A company you are using for the first time."
+    },
+    "why": {
+     "en": "You want the price and transit time for shipping one 20-foot container from Port Klang to Yokohama in March.",
+     "ja": "3月にポートクランから横浜へ20フィートコンテナ1本を送る料金と輸送日数を知りたいです。",
+     "ja_en": "You want to know the fee and transit days for sending one 20-foot container from Port Klang to Yokohama in March."
+    },
+    "relationship": {
+     "en": "First contact: polite and clear. You do not know Puan Aisyah yet.",
+     "ja": "初めての連絡です。ていねいに、分かりやすく。相手のことはまだ知りません。",
+     "ja_en": "This is the first contact. Polite and easy to understand. You don't know the other person yet."
+    }
+   },
+   "subject": "Pertanyaan: harga penghantaran satu kontena ke Yokohama",
+   "body": "{{open}}\n{{purpose}} Kami mahu hantar satu kontena 20 kaki dari Pelabuhan Klang ke Yokohama pada bulan Mac.\n{{request}}\n{{close}}\nYang benar,\nKenji Mori\nKenari Foods Sdn Bhd",
+   "gaps": [
+    {
+     "id": "open",
+     "part": "opening",
+     "options": [
+      {
+       "text": "Salam sejahtera Puan Aisyah,",
+       "meaning": {
+        "en": "Salam sejahtera + Puan + name = a neutral, polite greeting for anyone; safe for a first email.",
+        "ja": "Salam sejahtera＋Puan＋名前 ＝ 誰にでも使える中立で丁寧なあいさつ。初めてのメールに安全。",
+        "ja_en": "Salam sejahtera + Puan + name = a neutral, polite greeting usable for anyone. Safe for a first email."
+       },
+       "register": "right",
+       "why": {
+        "en": "Salam sejahtera with Puan and the name is polite and suits anyone. A safe first line.",
+        "ja": "Salam sejahtera に Puan と名前を付けると丁寧で、どんな相手にも合います。初めての書き出しに無難です。",
+        "ja_en": "Adding Puan and the name to Salam sejahtera is polite and suits any person. Safe as a first opening."
+       }
+      },
+      {
+       "text": "Hai Aisyah!",
+       "meaning": {
+        "en": "Hai + name + ! = a cheerful greeting for friends; without Puan, too familiar for a stranger.",
+        "ja": "Hai＋名前＋! ＝ 友人向けの明るいあいさつ。Puan がないと、知らない相手になれなれしい。",
+        "ja_en": "Hai + name + ! = a cheerful greeting for friends. Without Puan, it's overly familiar to a stranger."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Too casual for a first contact, and dropping Puan sounds over-familiar.",
+        "ja": "初めての相手にはくだけすぎです。Puan を落とすとなれなれしく聞こえます。",
+        "ja_en": "Too casual for a first-time contact. Dropping Puan sounds overly familiar."
+       }
+      },
+      {
+       "text": "Yang Berbahagia Puan Aisyah,",
+       "meaning": {
+        "en": "Yang Berbahagia = honorific for holders of state titles (Datuk etc.); far too grand for a sales executive.",
+        "ja": "Yang Berbahagia ＝ Datuk などの称号を持つ人への敬称。営業担当には大げさすぎる。",
+        "ja_en": "Yang Berbahagia = an honorific for people with titles such as Datuk. Far too grand for a sales representative."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Yang Berbahagia is reserved for people with state titles. Here it sounds odd and over the top.",
+        "ja": "Yang Berbahagia は国の称号を持つ人のための敬称です。ここでは不自然で大げさです。",
+        "ja_en": "Yang Berbahagia is an honorific for people with state titles. Here it's unnatural and exaggerated."
+       }
+      }
+     ]
+    },
+    {
+     "id": "purpose",
+     "part": "purpose",
+     "options": [
+      {
+       "text": "Saya mahu tanya tentang perkhidmatan penghantaran syarikat Puan.",
+       "meaning": {
+        "en": "mahu tanya tentang = want to ask about; states the reason for writing, clear and polite.",
+        "ja": "mahu tanya tentang ＝ 〜についてたずねたい。メールの目的をはっきり丁寧に伝える。",
+        "ja_en": "mahu tanya tentang = want to ask about ~. Conveys the purpose of the email clearly and politely."
+       },
+       "register": "right",
+       "why": {
+        "en": "Says why you are writing in the first line, with simple root verbs.",
+        "ja": "1行目で、なぜ書いているかを簡単な語根の動詞で伝えています。",
+        "ja_en": "In the first line, it says why you are writing with simple root verbs."
+       }
+      },
+      {
+       "text": "Nak tanya pasal shipping sikit.",
+       "meaning": {
+        "en": "nak, pasal, sikit = want, about, a bit (spoken forms); fine in chat, not to a new supplier.",
+        "ja": "nak, pasal, sikit ＝ 〜したい・〜について・ちょっと（話し言葉）。チャットなら良いが、新しい取引先には不向き。",
+        "ja_en": "nak, pasal, sikit = want to, about, a little (spoken). Fine in chat but not suited to a new business partner."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Nak, pasal and sikit are everyday spoken Malay, and shipping is English mixed in. Too casual here.",
+        "ja": "nak・pasal・sikit は日常の話し言葉で、shipping は英語の混ぜ込みです。ここではくだけすぎです。",
+        "ja_en": "nak, pasal, sikit are everyday spoken words, and shipping is mixed-in English. Too casual here."
+       }
+      },
+      {
+       "text": "Dengan segala hormatnya, saya memohon jasa baik pihak Puan untuk memaklumkan perihal perkhidmatan tersebut.",
+       "meaning": {
+        "en": "memohon jasa baik = humbly request your kind help; a civil-service formula that buries a simple question.",
+        "ja": "memohon jasa baik ＝ ご厚意をお願い申し上げる。役所風の決まり文句で、簡単な質問が埋もれる。",
+        "ja_en": "memohon jasa baik = humbly ask for your kindness. A government-office formula; the simple question gets buried."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Dengan segala hormatnya, memohon jasa baik and perihal pile up. The reader has to dig for the point.",
+        "ja": "Dengan segala hormatnya, memohon jasa baik, perihal が重なり、読み手は要点を探さなければなりません。",
+        "ja_en": "Dengan segala hormatnya, memohon jasa baik, perihal pile up, and the reader has to search for the point."
+       }
+      }
+     ]
+    },
+    {
+     "id": "request",
+     "part": "request",
+     "options": [
+      {
+       "text": "Boleh Puan beri harga dan tempoh penghantaran untuk kontena ini?",
+       "meaning": {
+        "en": "Boleh Puan beri = could you give; a polite question that names exactly what you need.",
+        "ja": "Boleh Puan beri ＝ いただけますか。必要なものを正確に挙げた丁寧な質問。",
+        "ja_en": "Boleh Puan beri = could you give. A polite question naming exactly what you need."
+       },
+       "register": "right",
+       "why": {
+        "en": "Polite, uses Puan instead of 'you', and asks for exactly two things.",
+        "ja": "丁寧で、「あなた」の代わりに Puan を使い、必要な2点をはっきりたずねています。",
+        "ja_en": "Polite, uses Puan instead of 'you', and clearly asks for the two needed points."
+       }
+      },
+      {
+       "text": "Bagi harga cepat sikit ye.",
+       "meaning": {
+        "en": "bagi = give (spoken); with cepat sikit ye it sounds like pushing a friend, not asking a supplier.",
+        "ja": "bagi ＝ くれる（話し言葉）。cepat sikit ye と合わせると、友達をせかすようで、取引先への依頼にならない。",
+        "ja_en": "bagi = give (spoken). With cepat sikit ye, it's like rushing a friend, not a request to a business partner."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Spoken bagi and 'a bit faster' rush someone you have never met.",
+        "ja": "話し言葉の bagi と「ちょっと急いでね」で、会ったこともない相手をせかしています。",
+        "ja_en": "With spoken bagi and 'hurry a bit, OK', it rushes someone you've never met."
+       }
+      },
+      {
+       "text": "Adalah amat diharapkan agar pihak Puan dapat mengemukakan sebut harga dengan kadar segera.",
+       "meaning": {
+        "en": "dengan kadar segera = immediately (official letters); sounds like an order to someone you have never met.",
+        "ja": "dengan kadar segera ＝ 至急（公文書の言い方）。会ったことのない相手への命令のように聞こえる。",
+        "ja_en": "dengan kadar segera = urgently (official-letter wording). Sounds like an order to someone you've never met."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Adalah amat diharapkan and dengan kadar segera are official-letter wording. Stiff, and it sounds like a demand.",
+        "ja": "Adalah amat diharapkan と dengan kadar segera は公文書の言い方です。かたく、要求のように聞こえます。",
+        "ja_en": "Adalah amat diharapkan and dengan kadar segera are official-document phrasing. Stiff, and sounds like a demand."
+       }
+      }
+     ]
+    },
+    {
+     "id": "close",
+     "part": "closing",
+     "options": [
+      {
+       "text": "Terima kasih, dan saya tunggu maklum balas Puan.",
+       "meaning": {
+        "en": "tunggu maklum balas = wait for your reply; a polite thank-you that also invites an answer.",
+        "ja": "tunggu maklum balas ＝ お返事を待つ。お礼と、返事を待っていることを丁寧に伝える。",
+        "ja_en": "tunggu maklum balas = wait for your reply. Politely conveys thanks and that you're waiting for a reply."
+       },
+       "register": "right",
+       "why": {
+        "en": "Thanks the reader and politely says you are waiting for a reply.",
+        "ja": "お礼を言い、返事を待っていることを丁寧に伝えています。",
+        "ja_en": "It says thanks and politely conveys that you are waiting for a reply."
+       }
+      },
+      {
+       "text": "TQ!",
+       "meaning": {
+        "en": "TQ = thank you, in text-message spelling; too casual for a first email.",
+        "ja": "TQ ＝ thank you の SMS 風の略。初めてのメールにはくだけすぎ。",
+        "ja_en": "TQ = SMS-style abbreviation of thank you. Too casual for a first email."
+       },
+       "register": "casual",
+       "why": {
+        "en": "TQ is chat spelling. Fine with friends, not with a new supplier.",
+        "ja": "TQ はチャットのつづりです。友だちならいいですが、新しい取引先には使いません。",
+        "ja_en": "TQ is chat spelling. Fine with friends, but not used with a new business partner."
+       }
+      },
+      {
+       "text": "Sekian, harap maklum dan sila ambil tindakan sewajarnya.",
+       "meaning": {
+        "en": "sila ambil tindakan sewajarnya = please take the necessary action; a civil-service instruction, cold for an enquiry.",
+        "ja": "sila ambil tindakan sewajarnya ＝ しかるべき対応をされたし。役所の指示文で、問い合わせには冷たい。",
+        "ja_en": "sila ambil tindakan sewajarnya = take appropriate action. A government-office instruction; cold for an enquiry."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "This is how an office instructs its staff. You are asking a favour, not giving orders.",
+        "ja": "役所が職員に指示するときの言い方です。あなたはお願いする側で、命令する側ではありません。",
+        "ja_en": "It's how an office instructs its staff. You are the one asking a favour, not giving orders."
+       }
+      }
+     ]
+    }
+   ],
+   "write": {
+    "part": "request",
+    "task": {
+     "en": "Write the request in your own words: ask for the price and the transit time, and say you need the answer by Friday.",
+     "ja": "依頼の部分を自分のことばで書きましょう。料金と輸送日数をたずね、金曜日までに返事がほしいと伝えます。",
+     "ja_en": "Let's write the request part in your own words. Ask the fee and transit days, and say you want a reply by Friday."
+    },
+    "models": {
+     "2": "Boleh Puan beri harga dan tempoh penghantaran untuk satu kontena 20 kaki? Saya perlu jawapan paling lewat hari Jumaat.",
+     "3": "Boleh Puan maklumkan harga dan tempoh penghantaran untuk satu kontena 20 kaki? Kami berharap dapat menerima sebut harga selewat-lewatnya pada hari Jumaat kerana jadual kami perlu disahkan minggu hadapan.",
+     "4": "Saya amat menghargai sekiranya pihak Puan dapat mengemukakan sebut harga bagi satu kontena 20 kaki, termasuk tempoh penghantaran, selewat-lewatnya pada hari Jumaat ini, kerana jadual bulan Mac akan dimuktamadkan awal minggu hadapan."
+    }
+   }
+  },
+  {
+   "id": "ms-confirm",
+   "band": 2,
+   "topic": {
+    "en": "Confirm a meeting",
+    "ja": "打ち合わせを確認する",
+    "ja_en": "Confirming a meeting",
+    "ms": "Mengesahkan mesyuarat"
+   },
+   "brief": {
+    "who": {
+     "en": "Encik Hafiz, an engineer at Tsubame Components, a supplier you meet every month.",
+     "ja": "Tsubame Components のエンジニア、Hafiz さん（Encik）。毎月会っている取引先です。",
+     "ja_en": "Hafiz-san (Encik), an engineer at Tsubame Components. A supplier you meet every month."
+    },
+    "why": {
+     "en": "Confirm the meeting on Thursday 17 December at 10 a.m. in meeting room 3 at your office, and ask Encik Hafiz to bring samples of the new parts.",
+     "ja": "12月17日（木）午前10時、自社の会議室3での打ち合わせを確認し、Hafiz さんに新しい部品のサンプルを持ってきてもらうよう頼みます。",
+     "ja_en": "You confirm the meeting on Thursday 17 December at 10 a.m. in your company's meeting room 3, and ask Hafiz-san to bring samples of the new parts."
+    },
+    "relationship": {
+     "en": "Friendly and regular, but still work: warm, not stiff.",
+     "ja": "親しく、定期的に会う相手ですが仕事です。あたたかく、かたくなりすぎずに。",
+     "ja_en": "Friendly and someone you meet regularly, but it's work. Warm, without getting too stiff."
+    }
+   },
+   "subject": "Mesyuarat hari Khamis, 17 Disember, jam 10 pagi",
+   "body": "{{open}}\n{{purpose}} Tempat: bilik mesyuarat 3, Aozora Electronics, Shah Alam.\n{{request}} Kita boleh bincang saiz dan harga bersama-sama.\n{{close}}\nYuki Sato\nAozora Electronics (M) Sdn Bhd",
+   "gaps": [
+    {
+     "id": "open",
+     "part": "opening",
+     "options": [
+      {
+       "text": "Hai Encik Hafiz,",
+       "meaning": {
+        "en": "Hai + Encik + name = friendly but respectful; right for a supplier you see every month.",
+        "ja": "Hai＋Encik＋名前 ＝ 親しみがありつつ敬意もある。毎月会う取引先にちょうどよい。",
+        "ja_en": "Hai + Encik + name = friendly yet respectful. Just right for a supplier you meet monthly."
+       },
+       "register": "right",
+       "why": {
+        "en": "Hai keeps it warm, and Encik keeps it respectful.",
+        "ja": "Hai であたたかさを、Encik で敬意を保っています。",
+        "ja_en": "Hai keeps it warm, and Encik keeps the respect."
+       }
+      },
+      {
+       "text": "Bro Hafiz,",
+       "meaning": {
+        "en": "bro = brother, said to a friend; too casual for a supplier, even a friendly one.",
+        "ja": "bro ＝ 友達への呼びかけ。親しくても、取引先にはくだけすぎ。",
+        "ja_en": "bro = how you address a friend. Even if friendly, too casual for a business partner."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Bro is for friends after work. In a work email it is too casual.",
+        "ja": "bro は仕事のあとに友だちに使う言葉です。仕事のメールではくだけすぎです。",
+        "ja_en": "bro is a word for friends after work. In a work email it's too casual."
+       }
+      },
+      {
+       "text": "Tuan/Puan yang dihormati,",
+       "meaning": {
+        "en": "Tuan/Puan = Sir/Madam, for unknown readers; cold and stiff for someone you meet every month.",
+        "ja": "Tuan/Puan ＝ ご担当者様（相手が分からない時）。毎月会う相手には冷たくかたい。",
+        "ja_en": "Tuan/Puan = Dear Sir/Madam (when you don't know the reader). Cold and stiff for someone you meet monthly."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "A greeting for strangers. It ignores that you know Encik Hafiz well.",
+        "ja": "知らない相手向けのあいさつです。Hafiz さんをよく知っていることを無視しています。",
+        "ja_en": "A greeting for strangers. It ignores that you know Hafiz-san well."
+       }
+      }
+     ]
+    },
+    {
+     "id": "purpose",
+     "part": "purpose",
+     "options": [
+      {
+       "text": "Saya mahu sahkan mesyuarat kita pada hari Khamis, 17 Disember, jam 10 pagi.",
+       "meaning": {
+        "en": "sahkan = confirm; with the day, date and time, nothing is left unclear.",
+        "ja": "sahkan ＝ 確認する。曜日・日付・時刻があるので、あいまいな点がない。",
+        "ja_en": "sahkan = confirm. With day, date and time, nothing is vague."
+       },
+       "register": "right",
+       "why": {
+        "en": "Says what you are confirming, with the day, date and time.",
+        "ja": "何を確認するのかを、曜日・日付・時刻と一緒に伝えています。",
+        "ja_en": "It says what you're confirming, together with day, date and time."
+       }
+      },
+      {
+       "text": "Khamis on ye, 10 pagi.",
+       "meaning": {
+        "en": "on = still happening (English slang); no date, and too casual for a work email.",
+        "ja": "on ＝ 予定どおり（英語のくだけた言い方）。日付がなく、仕事のメールにはくだけすぎ。",
+        "ja_en": "on = as planned (casual English). No date, and too casual for a work email."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Chat style: no date, English slang and ye. Fine in a message app, not here.",
+        "ja": "チャット風です。日付がなく、英語の俗語と ye を使っています。メッセージアプリならいいですが、ここでは不向きです。",
+        "ja_en": "Chat style. No date, uses English slang and ye. OK in a messaging app but not here."
+       }
+      },
+      {
+       "text": "Sukacita dimaklumkan bahawa mesyuarat tersebut akan diadakan seperti yang telah dijadualkan.",
+       "meaning": {
+        "en": "Sukacita dimaklumkan = we are pleased to inform; an official notice opening, stiff between regular contacts.",
+        "ja": "Sukacita dimaklumkan ＝ 謹んでお知らせします。公式なお知らせの書き出しで、いつもの相手にはかたい。",
+        "ja_en": "Sukacita dimaklumkan = we respectfully inform. An official notice opening; stiff for a regular contact."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Sukacita dimaklumkan opens official notices. It also leaves out the date and time.",
+        "ja": "Sukacita dimaklumkan は公式なお知らせの書き出しです。しかも日付と時刻が抜けています。",
+        "ja_en": "Sukacita dimaklumkan is the opening of official notices. Also, the date and time are missing."
+       }
+      }
+     ]
+    },
+    {
+     "id": "request",
+     "part": "request",
+     "options": [
+      {
+       "text": "Boleh Encik bawa sampel komponen baharu itu?",
+       "meaning": {
+        "en": "Boleh Encik bawa = could you bring; a polite request using Encik instead of 'you'.",
+        "ja": "Boleh Encik bawa ＝ 持ってきていただけますか。「あなた」の代わりに Encik を使った丁寧な依頼。",
+        "ja_en": "Boleh Encik bawa = could you bring. A polite request using Encik instead of 'you'."
+       },
+       "register": "right",
+       "why": {
+        "en": "A clear, polite request: Boleh + Encik + root verb.",
+        "ja": "Boleh＋Encik＋語根の動詞で、はっきりした丁寧な依頼です。",
+        "ja_en": "With Boleh + Encik + root verb, it's a clear and polite request."
+       }
+      },
+      {
+       "text": "Bawa sampel tau.",
+       "meaning": {
+        "en": "tau = you know, OK (spoken tag); a bare order with a chat tag, too casual.",
+        "ja": "tau ＝ 〜だからね（話し言葉の語尾）。命令形にチャットの語尾が付き、くだけすぎ。",
+        "ja_en": "tau = '...you know' (spoken sentence ending). Imperative plus a chat ending; too casual."
+       },
+       "register": "casual",
+       "why": {
+        "en": "A bare order with a chat tag. Even with a friendly supplier, ask, do not tell.",
+        "ja": "命令形にチャットの語尾が付いています。親しい取引先でも、命じずにお願いしましょう。",
+        "ja_en": "Imperative with a chat ending. Even with a friendly supplier, ask rather than order."
+       }
+      },
+      {
+       "text": "Pihak Encik adalah diminta membawa bersama sampel komponen tersebut tanpa gagal.",
+       "meaning": {
+        "en": "tanpa gagal = without fail; official-order wording, stiff and bossy to a friendly supplier.",
+        "ja": "tanpa gagal ＝ 必ず（公式な命令の言い方）。親しい取引先にはかたく、えらそう。",
+        "ja_en": "tanpa gagal = without fail (official-command wording). Stiff and bossy to a friendly supplier."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Adalah diminta and tanpa gagal sound like an official order, not a request between partners.",
+        "ja": "adalah diminta と tanpa gagal は公式な命令のようで、取引相手どうしのお願いに聞こえません。",
+        "ja_en": "adalah diminta and tanpa gagal sound like an official order, not a request between partners."
+       }
+      }
+     ]
+    },
+    {
+     "id": "close",
+     "part": "closing",
+     "options": [
+      {
+       "text": "Terima kasih, jumpa hari Khamis nanti.",
+       "meaning": {
+        "en": "jumpa hari Khamis nanti = see you on Thursday; warm and friendly for a regular contact.",
+        "ja": "jumpa hari Khamis nanti ＝ 木曜日に会いましょう。いつもの相手にあたたかく親しみやすい。",
+        "ja_en": "jumpa hari Khamis nanti = let's meet on Thursday. Warm and friendly for a regular contact."
+       },
+       "register": "right",
+       "why": {
+        "en": "Thanks and a friendly 'see you Thursday'. Right for someone you see every month.",
+        "ja": "お礼と「木曜日に会いましょう」の親しい一言。毎月会う相手にちょうどよいです。",
+        "ja_en": "Thanks and a friendly 'see you Thursday'. Just right for someone you meet every month."
+       }
+      },
+      {
+       "text": "Ok, roger!",
+       "meaning": {
+        "en": "roger = got it (radio slang); fine in a chat, too casual to end a work email.",
+        "ja": "roger ＝ 了解（無線の俗語）。チャットならいいが、仕事のメールの結びにはくだけすぎ。",
+        "ja_en": "roger = got it (radio slang). Fine in chat, too casual to end a work email."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Roger is chat slang. It ends a work email too casually.",
+        "ja": "roger はチャットの俗語です。仕事のメールの結びとしてはくだけすぎです。",
+        "ja_en": "roger is chat slang. As the close of a work email, too casual."
+       }
+      },
+      {
+       "text": "Segala kerjasama pihak Encik amatlah dihargai dan didahului dengan ucapan terima kasih.",
+       "meaning": {
+        "en": "didahului dengan ucapan terima kasih = thanked in advance; an old letter formula, stiff for a regular contact.",
+        "ja": "didahului dengan ucapan terima kasih ＝ 前もってお礼申し上げます。古い手紙の決まり文句で、いつもの相手にはかたい。",
+        "ja_en": "didahului dengan ucapan terima kasih = thanking you in advance. An old letter formula; stiff for a regular contact."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "A formal-letter close. For a supplier you meet monthly it sounds distant.",
+        "ja": "正式な手紙の結びです。毎月会う取引先には、よそよそしく聞こえます。",
+        "ja_en": "A formal-letter closing. To a supplier you meet monthly, it sounds distant."
+       }
+      }
+     ]
+    }
+   ],
+   "write": {
+    "part": "purpose",
+    "task": {
+     "en": "Write the purpose in your own words: say you are confirming Thursday's meeting (17 December, 10 a.m.) and what it is about (the new parts).",
+     "ja": "目的の部分を自分のことばで書きましょう。木曜日（12月17日、午前10時）の打ち合わせを確認すること、そして議題（新しい部品）を伝えます。",
+     "ja_en": "Let's write the purpose part in your own words. Convey that you're confirming Thursday's meeting (17 Dec, 10 a.m.) and the topic (the new parts)."
+    },
+    "models": {
+     "2": "Saya mahu sahkan mesyuarat kita pada hari Khamis, 17 Disember, jam 10 pagi. Kita bincang tentang komponen baharu.",
+     "3": "Saya ingin mengesahkan mesyuarat kita pada hari Khamis, 17 Disember, jam 10 pagi. Kita akan membincangkan spesifikasi komponen baharu.",
+     "4": "Saya menulis untuk mengesahkan mesyuarat kita pada hari Khamis, 17 Disember, jam 10.00 pagi. Agenda utama ialah spesifikasi komponen baharu dan jadual penghantaran pertama."
+    }
+   }
+  },
+  {
+   "id": "ms-thank",
+   "band": 2,
+   "topic": {
+    "en": "Thank a colleague",
+    "ja": "同僚にお礼を言う",
+    "ja_en": "Thanking a colleague",
+    "ms": "Berterima kasih kepada rakan sekerja"
+   },
+   "brief": {
+    "who": {
+     "en": "Nurul, a colleague in the finance department at Midori Engineering. You often work together.",
+     "ja": "Midori Engineering 経理部の同僚、Nurul さん。よくいっしょに仕事をします。",
+     "ja_en": "Nurul-san, a colleague in the accounting department at Midori Engineering. You often work together."
+    },
+    "why": {
+     "en": "Nurul checked the budget figures for your presentation yesterday, and the presentation went well. Say thank you and offer to buy coffee.",
+     "ja": "昨日、Nurul さんがあなたのプレゼン用の予算の数字をチェックしてくれ、プレゼンはうまくいきました。お礼を言い、コーヒーをごちそうしたいと伝えます。",
+     "ja_en": "Yesterday Nurul-san checked the budget figures for your presentation, and the presentation went well. Say thanks and say you'd like to treat them to coffee."
+    },
+    "relationship": {
+     "en": "A friendly colleague at the same level: warm and simple.",
+     "ja": "同じ立場の親しい同僚です。あたたかく、シンプルに。",
+     "ja_en": "A friendly colleague at the same level. Warm and simple."
+    }
+   },
+   "subject": "Terima kasih atas bantuan semalam",
+   "body": "{{open}}\n{{purpose}} Pembentangan semalam bagus, dan pengurus puas hati dengan angka bajet itu.\n{{request}}\n{{close}}\nHiroshi Nakamura",
+   "gaps": [
+    {
+     "id": "open",
+     "part": "opening",
+     "options": [
+      {
+       "text": "Hai Nurul,",
+       "meaning": {
+        "en": "Hai + first name = friendly and normal between colleagues of the same level.",
+        "ja": "Hai＋名前 ＝ 同じ立場の同僚どうしで親しく、ふつうの書き出し。",
+        "ja_en": "Hai + first name = friendly and an ordinary opening between colleagues at the same level."
+       },
+       "register": "right",
+       "why": {
+        "en": "Warm and normal for a colleague you work with often.",
+        "ja": "よくいっしょに働く同僚に、あたたかく自然な書き出しです。",
+        "ja_en": "A warm, natural opening for a colleague you often work with."
+       }
+      },
+      {
+       "text": "Weh Nurul!",
+       "meaning": {
+        "en": "weh = hey (spoken, between close friends); too rough even for a friendly colleague's email.",
+        "ja": "weh ＝ おい・ねえ（親友どうしの話し言葉）。親しい同僚へのメールでも乱暴すぎる。",
+        "ja_en": "weh = hey (spoken between close friends). Too rough even for an email to a friendly colleague."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Weh is how close friends call each other out loud. Too casual in a work email.",
+        "ja": "weh は親しい友だちどうしが声をかける言い方です。仕事のメールではくだけすぎです。",
+        "ja_en": "weh is how close friends call out to each other. Too casual in a work email."
+       }
+      },
+      {
+       "text": "Cik Nurul binti Ahmad yang dihormati,",
+       "meaning": {
+        "en": "Cik Nurul binti Ahmad yang dihormati = official-letter address with the full name; stiff and odd for a colleague.",
+        "ja": "Cik Nurul binti Ahmad yang dihormati ＝ フルネームを使った公式文書の宛名。同僚にはかたく不自然。",
+        "ja_en": "Cik Nurul binti Ahmad yang dihormati = an official-document address using the full name. Stiff and unnatural for a colleague."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Full name and yang dihormati belong on official letters, not a thank-you to a colleague.",
+        "ja": "フルネームと yang dihormati は公式な手紙のもので、同僚へのお礼には合いません。",
+        "ja_en": "Full name and yang dihormati are for official letters and don't suit thanks to a colleague."
+       }
+      }
+     ]
+    },
+    {
+     "id": "purpose",
+     "part": "purpose",
+     "options": [
+      {
+       "text": "Terima kasih kerana tolong semak angka bajet saya semalam.",
+       "meaning": {
+        "en": "tolong semak = helped check; thanks for one clear thing, with root verbs.",
+        "ja": "tolong semak ＝ チェックを手伝ってくれた。具体的な一つのことへのお礼。",
+        "ja_en": "tolong semak = helped check. Thanks for one specific thing."
+       },
+       "register": "right",
+       "why": {
+        "en": "Says exactly what you are thankful for, and when.",
+        "ja": "何に、いつのことで感謝しているかをはっきり伝えています。",
+        "ja_en": "It clearly says what you're grateful for and when."
+       }
+      },
+      {
+       "text": "Thanks banyak2 sebab tolong tengok bajet tu!",
+       "meaning": {
+        "en": "banyak2 = banyak-banyak in chat spelling; with thanks and tu, it reads like a phone message.",
+        "ja": "banyak2 ＝ banyak-banyak のチャット式つづり。thanks や tu と合わせ、携帯メッセージのよう。",
+        "ja_en": "banyak2 = chat spelling of banyak-banyak. With thanks and tu, it's like a phone message."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Mixed English, chat spelling and spoken tu. Friendly, but too casual for a work email.",
+        "ja": "英語の混ぜ込み、チャット式つづり、話し言葉の tu。親しみはありますが、仕事のメールにはくだけすぎです。",
+        "ja_en": "Mixed-in English, chat spelling, and spoken tu. Friendly, but too casual for a work email."
+       }
+      },
+      {
+       "text": "Saya ingin merakamkan setinggi-tinggi penghargaan atas segala sumbangan dan jasa baik Cik.",
+       "meaning": {
+        "en": "merakamkan setinggi-tinggi penghargaan = record my highest appreciation; speech language, far too grand for a colleague.",
+        "ja": "merakamkan setinggi-tinggi penghargaan ＝ 最大の謝意を表する。式典のスピーチの言葉で、同僚には大げさすぎる。",
+        "ja_en": "merakamkan setinggi-tinggi penghargaan = express the highest gratitude. Ceremony-speech words; too grand for a colleague."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "This is speech language for a ceremony. It is too grand, and it does not say what Nurul did.",
+        "ja": "式典のスピーチの言葉です。大げさで、Nurul さんが何をしてくれたのかも書いていません。",
+        "ja_en": "This is ceremony-speech language. It's exaggerated, and it doesn't say what Nurul-san did."
+       }
+      }
+     ]
+    },
+    {
+     "id": "request",
+     "part": "request",
+     "options": [
+      {
+       "text": "Boleh saya belanja Nurul kopi minggu ini?",
+       "meaning": {
+        "en": "belanja = treat (pay for someone); a friendly offer, using the name instead of 'you'.",
+        "ja": "belanja ＝ おごる。名前を使って「あなた」を避けた、親しい申し出。",
+        "ja_en": "belanja = treat (pay for someone). A friendly offer using the name to avoid 'you'."
+       },
+       "register": "right",
+       "why": {
+        "en": "A friendly offer, asked as a question, with the name instead of 'you'.",
+        "ja": "質問の形の親しい申し出で、「あなた」の代わりに名前を使っています。",
+        "ja_en": "A friendly offer in question form, using the name instead of 'you'."
+       }
+      },
+      {
+       "text": "Jom lepak, aku belanja!",
+       "meaning": {
+        "en": "aku = I (between close friends or family); with jom lepak, too familiar for a work email.",
+        "ja": "aku ＝ おれ・あたし（親友や家族の間）。jom lepak と合わせ、仕事のメールにはなれなれしすぎる。",
+        "ja_en": "aku = I (between close friends/family). With jom lepak, too familiar for a work email."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Aku and lepak are for close friends. In a work email, use saya.",
+        "ja": "aku と lepak は親しい友だち向けです。仕事のメールでは saya を使います。",
+        "ja_en": "aku and lepak are for close friends. In a work email, use saya."
+       }
+      },
+      {
+       "text": "Sukacita sekiranya pihak Cik dapat memaklumkan tarikh yang sesuai bagi saya membalas jasa baik tersebut.",
+       "meaning": {
+        "en": "membalas jasa baik = repay a kindness; formal and distant, it turns a coffee into an official matter.",
+        "ja": "membalas jasa baik ＝ ご恩に報いる。かたくよそよそしく、コーヒー一杯が公式な用件になってしまう。",
+        "ja_en": "membalas jasa baik = repay a kindness. Stiff and distant; a cup of coffee becomes an official matter."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Pihak Cik and membalas jasa baik make a friendly coffee sound like an official meeting.",
+        "ja": "pihak Cik と membalas jasa baik で、親しいコーヒーの誘いが公式な会合のように聞こえます。",
+        "ja_en": "With pihak Cik and membalas jasa baik, a friendly coffee invitation sounds like an official meeting."
+       }
+      }
+     ]
+    },
+    {
+     "id": "close",
+     "part": "closing",
+     "options": [
+      {
+       "text": "Terima kasih sekali lagi!",
+       "meaning": {
+        "en": "sekali lagi = once again; a warm, natural way to end a thank-you email.",
+        "ja": "sekali lagi ＝ もう一度。お礼のメールをあたたかく自然に締める。",
+        "ja_en": "sekali lagi = once again. Ends a thank-you email warmly and naturally."
+       },
+       "register": "right",
+       "why": {
+        "en": "Warm and natural: you repeat your thanks once at the end.",
+        "ja": "最後にもう一度お礼を言う、あたたかく自然な結びです。",
+        "ja_en": "A warm, natural close that says thanks once more at the end."
+       }
+      },
+      {
+       "text": "Tq, you the best!",
+       "meaning": {
+        "en": "you the best = you're the best (chat English); too casual for a work email.",
+        "ja": "you the best ＝ あなたが最高（チャットの英語）。仕事のメールにはくだけすぎ。",
+        "ja_en": "you the best = you're the best (chat English). Too casual for a work email."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Chat English and Tq. Save it for a message app.",
+        "ja": "チャットの英語と Tq です。メッセージアプリで使いましょう。",
+        "ja_en": "Chat English and Tq. Save it for a messaging app."
+       }
+      },
+      {
+       "text": "Sekian dimaklumkan.",
+       "meaning": {
+        "en": "Sekian dimaklumkan = that is all for your information; ends official notices, cold after a thank-you.",
+        "ja": "Sekian dimaklumkan ＝ 以上、お知らせまで。公式通知の結びで、お礼のあとでは冷たい。",
+        "ja_en": "Sekian dimaklumkan = that's all, for your information. Closing of official notices; cold after thanks."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "A notice ending. After warm thanks it sounds cold and official.",
+        "ja": "通知文の結びです。あたたかいお礼のあとでは、冷たく事務的に聞こえます。",
+        "ja_en": "A notice closing. After warm thanks, it sounds cold and businesslike."
+       }
+      }
+     ]
+    }
+   ],
+   "write": {
+    "part": "purpose",
+    "task": {
+     "en": "Write the thank-you in your own words: thank Nurul for checking the budget figures and say how the presentation went.",
+     "ja": "お礼の部分を自分のことばで書きましょう。予算の数字をチェックしてくれたことに感謝し、プレゼンがどうだったかを伝えます。",
+     "ja_en": "Let's write the thanks part in your own words. Thank them for checking the budget figures and say how the presentation went."
+    },
+    "models": {
+     "2": "Terima kasih kerana tolong semak angka bajet saya semalam. Pembentangan itu bagus, dan pengurus suka.",
+     "3": "Terima kasih banyak kerana membantu saya menyemak angka bajet semalam. Pembentangan berjalan lancar dan pengurus berpuas hati.",
+     "4": "Terima kasih atas bantuan Nurul menyemak angka bajet semalam. Berkat semakan yang teliti itu, pembentangan berjalan lancar dan pengurus meluluskan bajet tanpa sebarang pindaan."
+    }
+   }
+  },
+  {
+   "id": "ms-follow-up",
+   "band": 3,
+   "topic": {
+    "en": "Follow up on a late reply",
+    "ja": "返事の催促をする",
+    "ja_en": "Prompting for a reply",
+    "ms": "Membuat susulan"
+   },
+   "brief": {
+    "who": {
+     "en": "Encik Rajesh, a sales manager at Hoshizora Trading. Your company has bought from Hoshizora for two years.",
+     "ja": "Hoshizora Trading の営業マネージャー、Rajesh さん（Encik）。2年前から取引があります。",
+     "ja_en": "Rajesh-san (Encik), sales manager at Hoshizora Trading. You've been doing business for two years."
+    },
+    "why": {
+     "en": "On 2 December you asked for a quotation for 500 steel brackets. There is no reply yet, and your manager needs the price by 18 December.",
+     "ja": "12月2日にスチール製ブラケット500個の見積もりを依頼しましたが、まだ返事がありません。上司は12月18日までに価格を必要としています。",
+     "ja_en": "On 2 December you requested a quote for 500 steel brackets, but there's still no reply. Your boss needs the price by 18 December."
+    },
+    "relationship": {
+     "en": "A good working relationship: polite but firm.",
+     "ja": "良い取引関係です。丁寧に、でもはっきりと。",
+     "ja_en": "A good business relationship. Polite, but clear."
+    }
+   },
+   "subject": "Susulan: sebut harga untuk 500 unit braket keluli",
+   "body": "{{open}}\n{{purpose}}\n{{softener}} Walau bagaimanapun, pengurus saya perlu membandingkan harga sebelum mesyuarat bajet.\n{{request}}\n{{close}}\nYang benar,\nAiko Tanaka\nAozora Electronics (M) Sdn Bhd",
+   "gaps": [
+    {
+     "id": "open",
+     "part": "opening",
+     "options": [
+      {
+       "text": "Encik Rajesh,",
+       "meaning": {
+        "en": "Encik + name = the normal polite greeting for a supplier you know.",
+        "ja": "Encik＋名前 ＝ 知っている取引先へのふつうの丁寧なあいさつ。",
+        "ja_en": "Encik + name = the ordinary polite greeting to a supplier you know."
+       },
+       "register": "right",
+       "why": {
+        "en": "Title and name: polite, normal and right for a known supplier.",
+        "ja": "敬称と名前。知っている取引先に丁寧で自然です。",
+        "ja_en": "Title and name. Polite and natural for a supplier you know."
+       }
+      },
+      {
+       "text": "Hi bos,",
+       "meaning": {
+        "en": "bos = boss, a friendly shop-counter word; too casual for a sales manager in an email.",
+        "ja": "bos ＝ ボス。店先で使う気さくな呼び方で、メールで営業マネージャーに使うにはくだけすぎ。",
+        "ja_en": "bos = boss. A casual way to address someone at a shop; too casual for a sales manager in an email."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Bos is friendly street talk. In a follow-up email it sounds too casual.",
+        "ja": "bos は気さくな街の言葉です。催促のメールではくだけすぎに聞こえます。",
+        "ja_en": "bos is casual street talk. In a follow-up email it sounds too casual."
+       }
+      },
+      {
+       "text": "Kepada sesiapa yang berkenaan,",
+       "meaning": {
+        "en": "Kepada sesiapa yang berkenaan = to whom it may concern; cold and impersonal for a supplier you know.",
+        "ja": "Kepada sesiapa yang berkenaan ＝ 関係各位。知っている取引先には冷たく、他人行儀。",
+        "ja_en": "Kepada sesiapa yang berkenaan = to whom it may concern. Cold and impersonal for a supplier you know."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "You know who you are writing to. 'To whom it may concern' sounds cold.",
+        "ja": "相手が誰か分かっているのに「関係各位」では冷たく聞こえます。",
+        "ja_en": "You know who the reader is, so 'to whom it may concern' sounds cold."
+       }
+      }
+     ]
+    },
+    {
+     "id": "purpose",
+     "part": "purpose",
+     "options": [
+      {
+       "text": "Saya merujuk kepada e-mel saya pada 2 Disember tentang sebut harga untuk 500 unit braket keluli.",
+       "meaning": {
+        "en": "merujuk kepada = refer to; names the earlier email and its date, clear and polite.",
+        "ja": "merujuk kepada ＝ 〜について（参照して）。前のメールと日付を示し、明確で丁寧。",
+        "ja_en": "merujuk kepada = with reference to. Shows the earlier email and date; clear and polite."
+       },
+       "register": "right",
+       "why": {
+        "en": "Reminds Encik Rajesh of the earlier email with its date and subject, without blame.",
+        "ja": "前のメールを日付と内容つきで思い出してもらい、責める調子もありません。",
+        "ja_en": "It reminds Rajesh-san of the earlier email with the date and content, without a blaming tone."
+       }
+      },
+      {
+       "text": "Bos, quotation hari tu macam mana?",
+       "meaning": {
+        "en": "hari tu = the other day (spoken); vague, and macam mana sounds like chat.",
+        "ja": "hari tu ＝ この間（話し言葉）。あいまいで、macam mana もチャットのよう。",
+        "ja_en": "hari tu = the other day (spoken). Vague, and macam mana is chat-like too."
+       },
+       "register": "casual",
+       "why": {
+        "en": "No date, no details, chat style. Encik Rajesh may not know which quotation you mean.",
+        "ja": "日付も詳細もなく、チャット風です。Rajesh さんはどの見積もりのことか分からないかもしれません。",
+        "ja_en": "No date or details, chat style. Rajesh-san may not know which quote you mean."
+       }
+      },
+      {
+       "text": "Perkara di atas adalah dirujuk dan surat-menyurat terdahulu bertarikh 2 Disember 2026 adalah berkaitan.",
+       "meaning": {
+        "en": "Perkara di atas adalah dirujuk = the above matter is referred to; civil-service formula, stiff with a known supplier.",
+        "ja": "Perkara di atas adalah dirujuk ＝ 標記の件について。役所の決まり文句で、知っている取引先にはかたい。",
+        "ja_en": "Perkara di atas adalah dirujuk = regarding the above matter. A government formula; stiff for a known supplier."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Civil-service letter language. With a supplier you know, it sounds stiff and distant.",
+        "ja": "役所の手紙の言葉です。知っている取引先には、かたくよそよそしく聞こえます。",
+        "ja_en": "Government-letter language. To a supplier you know, it sounds stiff and distant."
+       }
+      }
+     ]
+    },
+    {
+     "id": "softener",
+     "part": "softener",
+     "options": [
+      {
+       "text": "Saya faham Encik tentu sibuk menjelang hujung tahun.",
+       "meaning": {
+        "en": "menjelang hujung tahun = as the year end approaches; shows understanding before you press.",
+        "ja": "menjelang hujung tahun ＝ 年末が近づいて。催促の前に相手への理解を示す。",
+        "ja_en": "menjelang hujung tahun = with the year-end approaching. Shows understanding before pressing."
+       },
+       "register": "right",
+       "why": {
+        "en": "Shows understanding before you press, so the follow-up feels fair, not angry.",
+        "ja": "催促の前に相手の事情への理解を示すので、怒っているのではなく公平に感じられます。",
+        "ja_en": "Shows understanding of their situation before pressing, so it feels fair, not angry."
+       }
+      },
+      {
+       "text": "Sorry kacau, tau busy.",
+       "meaning": {
+        "en": "kacau = disturb (spoken); with Sorry and busy, it is chat Manglish, too casual here.",
+        "ja": "kacau ＝ じゃまする（話し言葉）。Sorry や busy と混ぜたチャット風の言い方で、ここではくだけすぎ。",
+        "ja_en": "kacau = disturb (spoken). Mixed with Sorry and busy, it's chat-style; too casual here."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Chat style with English mixed in. Friendly, but too casual for a business follow-up.",
+        "ja": "英語まじりのチャット風です。親しみはありますが、仕事の催促にはくだけすぎです。",
+        "ja_en": "Chat style with English mixed in. Friendly but too casual for a business follow-up."
+       }
+      },
+      {
+       "text": "Saya amat memahami bahawa pihak Encik sudah tentu dihimpit oleh pelbagai urusan yang maha penting.",
+       "meaning": {
+        "en": "maha penting = supremely important; an exaggerated, almost royal phrase that sounds insincere.",
+        "ja": "maha penting ＝ この上なく重要な。大げさで王室風に近く、心がこもっていないように聞こえる。",
+        "ja_en": "maha penting = supremely important. Exaggerated, almost royal-sounding; sounds insincere."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Dihimpit and maha penting are so heavy that the sentence sounds sarcastic.",
+        "ja": "dihimpit や maha penting が重すぎて、皮肉のように聞こえます。",
+        "ja_en": "dihimpit and maha penting are so heavy that it sounds sarcastic."
+       }
+      }
+     ]
+    },
+    {
+     "id": "request",
+     "part": "request",
+     "options": [
+      {
+       "text": "Bolehkah Encik menghantar sebut harga itu selewat-lewatnya pada 18 Disember?",
+       "meaning": {
+        "en": "selewat-lewatnya = at the latest; a clear deadline inside a polite question.",
+        "ja": "selewat-lewatnya ＝ 遅くとも。丁寧な質問の中に、はっきりした締め切りがある。",
+        "ja_en": "selewat-lewatnya = at the latest. A clear deadline inside a polite question."
+       },
+       "register": "right",
+       "why": {
+        "en": "A polite question with a clear deadline. Firm, but not rude.",
+        "ja": "はっきりした締め切りを入れた丁寧な質問です。しっかりしていて、失礼ではありません。",
+        "ja_en": "A polite question with a clear deadline. Firm, but not rude."
+       }
+      },
+      {
+       "text": "Cepat sikit ye, bos tengah tanya.",
+       "meaning": {
+        "en": "tengah tanya = is asking right now (spoken); rushes the supplier with no date, too casual.",
+        "ja": "tengah tanya ＝ 今聞いている（話し言葉）。日付なしで取引先をせかしていて、くだけすぎ。",
+        "ja_en": "tengah tanya = is asking now (spoken). Rushes the supplier without a date; too casual."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Rushes Encik Rajesh but gives no date. Casual and a little rude.",
+        "ja": "Rajesh さんをせかしていますが、日付がありません。くだけていて、少し失礼です。",
+        "ja_en": "It rushes Rajesh-san but has no date. Casual and a bit rude."
+       }
+      },
+      {
+       "text": "Pihak Encik adalah diarahkan untuk mengemukakan sebut harga tersebut dengan kadar segera.",
+       "meaning": {
+        "en": "diarahkan = instructed, ordered; you cannot give orders to a supplier, and there is no date.",
+        "ja": "diarahkan ＝ 指示される・命じられる。取引先に命令はできず、日付もない。",
+        "ja_en": "diarahkan = be instructed/ordered. You can't order a supplier, and there's no date."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Diarahkan is an order from a superior. Stiff, bossy, and still no clear date.",
+        "ja": "diarahkan は上からの命令です。かたく、えらそうで、しかも日付がはっきりしません。",
+        "ja_en": "diarahkan is an order from above. Stiff, bossy, and still no clear date."
+       }
+      }
+     ]
+    },
+    {
+     "id": "close",
+     "part": "closing",
+     "options": [
+      {
+       "text": "Terima kasih atas kerjasama Encik.",
+       "meaning": {
+        "en": "kerjasama = cooperation; the usual polite thanks at the end of a request.",
+        "ja": "kerjasama ＝ ご協力。依頼の最後のふつうの丁寧なお礼。",
+        "ja_en": "kerjasama = cooperation. The usual polite thanks at the end of a request."
+       },
+       "register": "right",
+       "why": {
+        "en": "The usual polite close for a request to a business partner.",
+        "ja": "取引先への依頼を締める、ふつうの丁寧な結びです。",
+        "ja_en": "The usual polite closing for a request to a business partner."
+       }
+      },
+      {
+       "text": "Thanks ye!",
+       "meaning": {
+        "en": "ye = OK? (spoken softening tag); with Thanks, too casual for a follow-up.",
+        "ja": "ye ＝ 〜ね（話し言葉の語尾）。Thanks と合わせ、催促のメールにはくだけすぎ。",
+        "ja_en": "ye = '...OK?' (spoken sentence ending). With Thanks, too casual for a follow-up."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Chat English and a spoken tag. Too casual to close a business email.",
+        "ja": "チャットの英語と話し言葉の語尾です。仕事のメールの結びにはくだけすぎです。",
+        "ja_en": "Chat English and a spoken ending. Too casual to close a business email."
+       }
+      },
+      {
+       "text": "Kerjasama dan perhatian pihak Encik terhadap perkara ini amatlah dijunjung tinggi.",
+       "meaning": {
+        "en": "dijunjung tinggi = held high above the head (deep reverence); far too grand for a quotation.",
+        "ja": "dijunjung tinggi ＝ 頭上にいただく（深い敬意）。見積もりの件には大げさすぎる。",
+        "ja_en": "dijunjung tinggi = held up above the head (deep reverence). Far too grand for a quote."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Dijunjung tinggi is for deep respect, as for a ruler. Over the top for a quotation.",
+        "ja": "dijunjung tinggi は王などへの深い敬意に使う言葉です。見積もりの話には大げさです。",
+        "ja_en": "dijunjung tinggi is for deep respect, as to a ruler. Exaggerated for a quote."
+       }
+      }
+     ]
+    }
+   ],
+   "write": {
+    "part": "request",
+    "task": {
+     "en": "Write the request in your own words: ask Encik Rajesh to send the quotation by 18 December, and say why you need it.",
+     "ja": "依頼の部分を自分のことばで書きましょう。12月18日までに見積もりを送ってほしいと Rajesh さんに頼み、その理由も伝えます。",
+     "ja_en": "Let's write the request part in your own words. Ask Rajesh-san to send the quote by 18 December and give the reason."
+    },
+    "models": {
+     "2": "Boleh Encik hantar sebut harga itu paling lewat 18 Disember? Pengurus saya perlu harga itu untuk mesyuarat bajet.",
+     "3": "Bolehkah Encik menghantar sebut harga tersebut selewat-lewatnya pada 18 Disember? Kami perlu membandingkan harga sebelum mesyuarat bajet minggu hadapan.",
+     "4": "Saya amat menghargai sekiranya Encik dapat menghantar sebut harga tersebut selewat-lewatnya pada 18 Disember, kerana pengurus saya akan membentangkan perbandingan harga dalam mesyuarat bajet pada 21 Disember."
+    }
+   }
+  },
+  {
+   "id": "ms-change",
+   "band": 3,
+   "topic": {
+    "en": "Request a change of date",
+    "ja": "日程の変更をお願いする",
+    "ja_en": "Asking to change a date",
+    "ms": "Meminta pertukaran tarikh"
+   },
+   "brief": {
+    "who": {
+     "en": "Puan Lim, a trainer at Mutiara Digital. Your company has booked a staff training course with Mutiara Digital, and you have met Puan Lim twice.",
+     "ja": "Mutiara Digital の講師、Lim さん（Puan）。自社は Mutiara Digital に社員研修を申し込んでいて、Lim さんとは2回会ったことがあります。",
+     "ja_en": "Lim-san (Puan), a trainer at Mutiara Digital. Your company has booked staff training with Mutiara Digital, and you've met Lim-san twice."
+    },
+    "why": {
+     "en": "Ask to move the training from 15 January to 22 January, because your warehouse staff have the annual stock audit on 15 January.",
+     "ja": "1月15日は倉庫スタッフの年次棚卸しがあるため、研修を1月15日から1月22日に変更してほしいと頼みます。",
+     "ja_en": "Because the warehouse staff have the annual stocktake on 15 January, you ask to change the training from 15 January to 22 January."
+    },
+    "relationship": {
+     "en": "A business partner you have met twice: polite and clear.",
+     "ja": "2回会ったことのある取引相手です。丁寧に、分かりやすく。",
+     "ja_en": "A business partner you've met twice. Polite and easy to understand."
+    }
+   },
+   "subject": "Permohonan menukar tarikh latihan: 15 Januari ke 22 Januari",
+   "body": "{{open}}\n{{purpose}} Pada 15 Januari, semua kakitangan gudang kami terlibat dalam audit stok tahunan.\n{{softener}}\n{{request}}\n{{close}}\nYang benar,\nTakeshi Ito\nTsubame Components Sdn Bhd",
+   "gaps": [
+    {
+     "id": "open",
+     "part": "opening",
+     "options": [
+      {
+       "text": "Puan Lim yang dihormati,",
+       "meaning": {
+        "en": "yang dihormati = respected, like 'Dear'; polite and right for a partner you have met.",
+        "ja": "yang dihormati ＝ 「Dear」にあたる敬意の言葉。会ったことのある取引相手に丁寧でちょうどよい。",
+        "ja_en": "yang dihormati = respected, equivalent to 'Dear'. Polite and just right for a partner you've met."
+       },
+       "register": "right",
+       "why": {
+        "en": "Title, name and yang dihormati: polite, like 'Dear Ms Lim'.",
+        "ja": "敬称・名前・yang dihormati で、「Dear Ms Lim」のような丁寧さです。",
+        "ja_en": "Title, name and yang dihormati: polite, like 'Dear Ms Lim'."
+       }
+      },
+      {
+       "text": "Hai Lim,",
+       "meaning": {
+        "en": "Hai + family name, no Puan = how friends write; too familiar for a partner you met twice.",
+        "ja": "Hai＋姓（Puan なし） ＝ 友だちどうしの書き方。2回会っただけの相手にはなれなれしい。",
+        "ja_en": "Hai + surname (no Puan) = how friends write. Overly familiar for a partner you met twice."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Without Puan it sounds over-familiar for someone you have met only twice.",
+        "ja": "Puan がないと、2回しか会っていない相手にはなれなれしく聞こえます。",
+        "ja_en": "Without Puan, it sounds over-familiar to someone you've met only twice."
+       }
+      },
+      {
+       "text": "Puan Lim yang dihormati lagi disanjungi,",
+       "meaning": {
+        "en": "lagi disanjungi = and highly praised; flattering, old-fashioned and over the top in a business email.",
+        "ja": "lagi disanjungi ＝ さらに敬い仰がれる。へつらうようで古風、仕事のメールには大げさ。",
+        "ja_en": "lagi disanjungi = and furthermore revered. Flattering and old-fashioned; exaggerated in a business email."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Disanjungi adds flattery. It sounds old-fashioned and a little insincere.",
+        "ja": "disanjungi がお世辞を加えています。古風で、少し心がこもっていないように聞こえます。",
+        "ja_en": "disanjungi adds flattery. It sounds old-fashioned and a bit insincere."
+       }
+      }
+     ]
+    },
+    {
+     "id": "purpose",
+     "part": "purpose",
+     "options": [
+      {
+       "text": "Saya ingin memohon untuk menukar tarikh latihan kakitangan kami dari 15 Januari ke 22 Januari.",
+       "meaning": {
+        "en": "memohon untuk menukar = ask to change; polite, and gives both dates clearly.",
+        "ja": "memohon untuk menukar ＝ 変更をお願いする。丁寧で、両方の日付がはっきりしている。",
+        "ja_en": "memohon untuk menukar = request to change. Polite, with both dates clear."
+       },
+       "register": "right",
+       "why": {
+        "en": "Polite and complete: what changes, from which date, to which date.",
+        "ja": "何を、どの日からどの日に変えたいのかがそろった、丁寧な文です。",
+        "ja_en": "Polite and complete: what, from which date to which date."
+       }
+      },
+      {
+       "text": "Training 15hb tu boleh tukar tak?",
+       "meaning": {
+        "en": "15hb = 15 hari bulan, the 15th (chat short form); with tu and tak, too casual.",
+        "ja": "15hb ＝ 15 hari bulan（15日）のチャット式略記。tu や tak と合わせ、くだけすぎ。",
+        "ja_en": "15hb = chat abbreviation of 15 hari bulan (the 15th). With tu and tak, too casual."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Chat abbreviations and spoken tak. It also leaves out the new date.",
+        "ja": "チャットの略記と話し言葉の tak です。新しい日付も抜けています。",
+        "ja_en": "Chat abbreviations and spoken tak. The new date is also missing."
+       }
+      },
+      {
+       "text": "Adalah dimaklumkan bahawa pihak kami dengan ini memohon jasa baik pihak Puan agar tarikh latihan tersebut dipinda.",
+       "meaning": {
+        "en": "dengan ini = hereby; stacked civil-service formulas that hide which dates you mean.",
+        "ja": "dengan ini ＝ ここに（本状をもって）。役所の決まり文句が重なり、どの日付のことか分からない。",
+        "ja_en": "dengan ini = hereby. Government formulas pile up, and you can't tell which dates are meant."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Adalah dimaklumkan, dengan ini and jasa baik pile up, and the dates are missing.",
+        "ja": "Adalah dimaklumkan, dengan ini, jasa baik が重なり、日付も抜けています。",
+        "ja_en": "Adalah dimaklumkan, dengan ini, jasa baik pile up, and the dates are missing."
+       }
+      }
+     ]
+    },
+    {
+     "id": "softener",
+     "part": "softener",
+     "options": [
+      {
+       "text": "Kami memohon maaf atas sebarang kesulitan.",
+       "meaning": {
+        "en": "sebarang kesulitan = any inconvenience; a standard, sincere apology for the change.",
+        "ja": "sebarang kesulitan ＝ ご不便（があれば）。変更に対する標準的で誠実なおわび。",
+        "ja_en": "sebarang kesulitan = any inconvenience. A standard, sincere apology for the change."
+       },
+       "register": "right",
+       "why": {
+        "en": "The standard short apology for causing a change. Polite and enough.",
+        "ja": "変更をお願いするときの標準的な短いおわびです。丁寧で、これで十分です。",
+        "ja_en": "The standard short apology when asking for a change. Polite and sufficient."
+       }
+      },
+      {
+       "text": "Sorry tau, last minute.",
+       "meaning": {
+        "en": "last minute = at the last moment (English); chat style, and it apologises too lightly.",
+        "ja": "last minute ＝ 直前（英語）。チャット風で、おわびが軽すぎる。",
+        "ja_en": "last minute = at the last moment (English). Chat style; the apology is too light."
+       },
+       "register": "casual",
+       "why": {
+        "en": "English chat words and tau. The apology sounds too light for a business change.",
+        "ja": "英語のチャット語と tau です。仕事の変更へのおわびとしては軽すぎます。",
+        "ja_en": "English chat words and tau. Too light as an apology for a business change."
+       }
+      },
+      {
+       "text": "Pihak kami dengan rendah diri memohon ampun dan maaf yang tidak terhingga.",
+       "meaning": {
+        "en": "memohon ampun = beg forgiveness (as to a ruler); far too heavy for moving a date.",
+        "ja": "memohon ampun ＝ （王などに）お許しを請う。日付の変更には重すぎる。",
+        "ja_en": "memohon ampun = beg forgiveness (as to a king). Far too heavy for moving a date."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Ampun and tidak terhingga are for grave wrongs. Moving a training date is not one.",
+        "ja": "ampun や tidak terhingga は重大なあやまちに使う言葉です。研修日の変更はそうではありません。",
+        "ja_en": "ampun and tidak terhingga are words for serious wrongs. Changing a training date isn't one."
+       }
+      }
+     ]
+    },
+    {
+     "id": "request",
+     "part": "request",
+     "options": [
+      {
+       "text": "Bolehkah Puan maklumkan sama ada 22 Januari sesuai?",
+       "meaning": {
+        "en": "sama ada = whether; asks politely if the new date works, leaving Puan Lim free to say no.",
+        "ja": "sama ada ＝ 〜かどうか。新しい日付で大丈夫かを丁寧にたずね、断る余地も残す。",
+        "ja_en": "sama ada = whether. Politely asks if the new date is OK, also leaving room to say no."
+       },
+       "register": "right",
+       "why": {
+        "en": "A polite question that leaves room for a different answer.",
+        "ja": "別の答えの余地を残した、丁寧な質問です。",
+        "ja_en": "A polite question that leaves room for a different answer."
+       }
+      },
+      {
+       "text": "22hb ok kan? Roger ye.",
+       "meaning": {
+        "en": "ok kan = it's fine, right? (spoken); assumes a yes, too casual for a partner.",
+        "ja": "ok kan ＝ いいよね？（話し言葉）。了解を前提にしていて、取引相手にはくだけすぎ。",
+        "ja_en": "ok kan = it's fine, right? (spoken). Assumes agreement; too casual for a partner."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Assumes Puan Lim agrees, in chat style. Ask, do not assume.",
+        "ja": "Lim さんが同意する前提で、チャット風です。決めつけずにたずねましょう。",
+        "ja_en": "Assumes Lim-san agrees, in chat style. Ask rather than assume."
+       }
+      },
+      {
+       "text": "Sukacita sekiranya pihak Puan dapat memberikan maklum balas bertulis berhubung perkara ini untuk tindakan pihak kami selanjutnya.",
+       "meaning": {
+        "en": "tindakan pihak kami selanjutnya = our next action; office-file wording, stiff and heavy for a date change.",
+        "ja": "tindakan pihak kami selanjutnya ＝ 当方の今後の対応。役所の書類の言い方で、日付の変更にはかたく重い。",
+        "ja_en": "tindakan pihak kami selanjutnya = our further action. Office-document phrasing; stiff and heavy for a date change."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Bertulis, berhubung and tindakan selanjutnya make a simple question sound like paperwork.",
+        "ja": "bertulis, berhubung, tindakan selanjutnya で、簡単な質問が書類手続きのように聞こえます。",
+        "ja_en": "With bertulis, berhubung, tindakan selanjutnya, a simple question sounds like paperwork."
+       }
+      }
+     ]
+    },
+    {
+     "id": "close",
+     "part": "closing",
+     "options": [
+      {
+       "text": "Terima kasih atas pertimbangan Puan.",
+       "meaning": {
+        "en": "pertimbangan = consideration; the right thanks when you are asking for a favour.",
+        "ja": "pertimbangan ＝ ご検討。お願いをするときにちょうどよいお礼。",
+        "ja_en": "pertimbangan = consideration. Just the right thanks when asking a favour."
+       },
+       "register": "right",
+       "why": {
+        "en": "Thanks Puan Lim for considering the change. Polite and natural.",
+        "ja": "変更を検討してくれることに感謝しています。丁寧で自然です。",
+        "ja_en": "Thanks Lim-san for considering the change. Polite and natural."
+       }
+      },
+      {
+       "text": "Tenkiu, Lim!",
+       "meaning": {
+        "en": "tenkiu = thank you, in playful Malaysian spelling; too casual for a business partner.",
+        "ja": "tenkiu ＝ thank you のふざけたマレーシア式つづり。取引相手にはくだけすぎ。",
+        "ja_en": "tenkiu = playful Malaysian spelling of thank you. Too casual for a business partner."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Playful spelling and no Puan. Too casual for a request to a partner.",
+        "ja": "ふざけたつづりで Puan もありません。取引相手へのお願いにはくだけすぎです。",
+        "ja_en": "Playful spelling and no Puan. Too casual for a request to a partner."
+       }
+      },
+      {
+       "text": "Sekian untuk makluman dan tindakan pihak Puan selanjutnya.",
+       "meaning": {
+        "en": "untuk tindakan = for your action; tells Puan Lim to act, like an office memo, stiff here.",
+        "ja": "untuk tindakan ＝ ご対応のほど。社内通達のように相手に対応を求め、ここではかたい。",
+        "ja_en": "untuk tindakan = for your action. Asks the reader to act, like an office memo; stiff here."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "A memo ending that tells the reader to act. You are the one asking a favour.",
+        "ja": "相手に対応を求める通達の結びです。お願いしているのはあなたのほうです。",
+        "ja_en": "A memo closing that tells the reader to act. You are the one asking a favour."
+       }
+      }
+     ]
+    }
+   ],
+   "write": {
+    "part": "request",
+    "task": {
+     "en": "Write the request in your own words: ask whether 22 January suits Puan Lim, and offer another date if it does not.",
+     "ja": "依頼の部分を自分のことばで書きましょう。1月22日で Lim さんの都合がよいかをたずね、だめなら別の日を提案します。",
+     "ja_en": "Let's write the request part in your own words. Ask if 22 January suits Lim-san, and propose another date if not."
+    },
+    "models": {
+     "2": "Adakah 22 Januari sesuai untuk Puan? Kalau tidak, 29 Januari juga boleh.",
+     "3": "Bolehkah Puan maklumkan sama ada 22 Januari sesuai? Jika tarikh itu tidak sesuai, kami juga boleh menerima 29 Januari.",
+     "4": "Kami amat berharap 22 Januari sesuai bagi pihak Puan. Sekiranya tarikh tersebut kurang sesuai, kami boleh menerima 29 Januari atau mana-mana tarikh lain yang Puan cadangkan pada minggu itu."
+    }
+   }
+  },
+  {
+   "id": "ms-decline",
+   "band": 3,
+   "topic": {
+    "en": "Decline an invitation politely",
+    "ja": "招待を丁寧に断る",
+    "ja_en": "Politely declining an invitation",
+    "ms": "Menolak jemputan dengan sopan"
+   },
+   "brief": {
+    "who": {
+     "en": "Encik Faizal, marketing manager at Kenari Foods, an important customer you get on well with.",
+     "ja": "大切なお客さまである Kenari Foods のマーケティング・マネージャー、Faizal さん（Encik）。良い関係です。",
+     "ja_en": "Faizal-san (Encik), marketing manager at Kenari Foods, an important customer. You get along well."
+    },
+    "why": {
+     "en": "Encik Faizal invited you to the launch of a new product on 20 January. You will be in Tokyo that week. Decline, and offer to send your colleague Mei Ling.",
+     "ja": "Faizal さんから1月20日の新製品発表会に招待されました。その週は東京にいます。断って、同僚の Mei Ling さんを代わりに送ることを提案します。",
+     "ja_en": "Faizal-san invited you to a new product launch on 20 January. You'll be in Tokyo that week. Decline and propose sending your colleague Mei Ling-san instead."
+    },
+    "relationship": {
+     "en": "Important customer, friendly: warm but professional.",
+     "ja": "大切なお客さまで、親しい関係です。あたたかく、でもきちんと。",
+     "ja_en": "An important customer, friendly relationship. Warm, but proper."
+    }
+   },
+   "subject": "Re: Jemputan ke majlis pelancaran produk baharu, 20 Januari",
+   "body": "{{open}}\n{{purpose}}\n{{softener}}\n{{request}} Mei Ling sudah lama menguruskan akaun Kenari Foods dan akan berkongsi maklumat dengan pasukan saya.\n{{close}}\nYang benar,\nMika Suzuki\nAozora Electronics (M) Sdn Bhd",
+   "gaps": [
+    {
+     "id": "open",
+     "part": "opening",
+     "options": [
+      {
+       "text": "Salam sejahtera Encik Faizal,",
+       "meaning": {
+        "en": "Salam sejahtera + Encik + name = polite and warm; right for a valued customer.",
+        "ja": "Salam sejahtera＋Encik＋名前 ＝ 丁寧であたたかい。大切なお客さまにちょうどよい。",
+        "ja_en": "Salam sejahtera + Encik + name = polite and warm. Just right for a valued customer."
+       },
+       "register": "right",
+       "why": {
+        "en": "Warm and respectful, with the title. Right for a customer you know well.",
+        "ja": "敬称つきで、あたたかく敬意があります。よく知っているお客さまにぴったりです。",
+        "ja_en": "With the title, warm and respectful. Perfect for a customer you know well."
+       }
+      },
+      {
+       "text": "Faizal!",
+       "meaning": {
+        "en": "Faizal! = a bare name with no Encik, like calling a friend; too casual for a customer.",
+        "ja": "Faizal! ＝ Encik なしで名前だけ、友だちを呼ぶよう。お客さまにはくだけすぎ。",
+        "ja_en": "Faizal! = name only without Encik, like calling a friend. Too casual for a customer."
+       },
+       "register": "casual",
+       "why": {
+        "en": "A bare name with no title. Too casual for a customer, however friendly.",
+        "ja": "敬称なしの名前だけです。どれほど親しくても、お客さまにはくだけすぎです。",
+        "ja_en": "Name only without a title. However friendly, too casual for a customer."
+       }
+      },
+      {
+       "text": "Encik Faizal bin Hamzah, Pengurus Pemasaran, Kenari Foods Sdn Bhd,",
+       "meaning": {
+        "en": "Encik Faizal bin Hamzah, Pengurus Pemasaran = an official address block; stiff for replying to a friendly invitation.",
+        "ja": "Encik Faizal bin Hamzah, Pengurus Pemasaran ＝ 公式な宛名書き。親しい招待への返事にはかたい。",
+        "ja_en": "Encik Faizal bin Hamzah, Pengurus Pemasaran = an official address. Stiff for replying to a friendly invitation."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "An address block belongs on a formal letter, not at the top of a friendly reply.",
+        "ja": "宛名書きは正式な手紙のもので、親しい返信の書き出しには合いません。",
+        "ja_en": "An address block belongs to a formal letter and doesn't suit the opening of a friendly reply."
+       }
+      }
+     ]
+    },
+    {
+     "id": "purpose",
+     "part": "purpose",
+     "options": [
+      {
+       "text": "Terima kasih atas jemputan ke majlis pelancaran produk baharu Kenari Foods.",
+       "meaning": {
+        "en": "terima kasih atas jemputan = thank you for the invitation; a warm, polite start before saying no.",
+        "ja": "terima kasih atas jemputan ＝ ご招待ありがとうございます。断る前の、あたたかく丁寧な始まり。",
+        "ja_en": "terima kasih atas jemputan = thank you for the invitation. A warm, polite start before declining."
+       },
+       "register": "right",
+       "why": {
+        "en": "Thank first, then decline. It keeps the relationship warm.",
+        "ja": "まずお礼、それから断ります。関係をあたたかく保てます。",
+        "ja_en": "First thanks, then decline. It keeps the relationship warm."
+       }
+      },
+      {
+       "text": "Wah, thanks invite!",
+       "meaning": {
+        "en": "wah = wow (spoken); with English 'thanks invite', it is a chat message, not a reply to a customer.",
+        "ja": "wah ＝ わあ（話し言葉）。英語の thanks invite と合わせると、お客さまへの返事ではなくチャット。",
+        "ja_en": "wah = wow (spoken). With the English 'thanks invite', it's chat, not a reply to a customer."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Spoken and English chat style. Friendly, but too casual for a customer.",
+        "ja": "話し言葉と英語のチャット風です。親しみはありますが、お客さまにはくだけすぎです。",
+        "ja_en": "Spoken and English chat style. Friendly but too casual for a customer."
+       }
+      },
+      {
+       "text": "Dengan sukacitanya saya merakamkan setinggi-tinggi penghargaan atas jemputan yang amat berprestij ini.",
+       "meaning": {
+        "en": "amat berprestij = highly prestigious; speech-style praise, too grand just before you say no.",
+        "ja": "amat berprestij ＝ 非常に権威ある。スピーチ風のほめ言葉で、断る直前には大げさすぎる。",
+        "ja_en": "amat berprestij = extremely prestigious. Speech-style praise; too exaggerated right before declining."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Speech language. Grand praise followed by a no sounds insincere.",
+        "ja": "スピーチの言葉です。大げさにほめてから断ると、心がこもっていないように聞こえます。",
+        "ja_en": "Speech language. Praising grandly and then declining sounds insincere."
+       }
+      }
+     ]
+    },
+    {
+     "id": "softener",
+     "part": "softener",
+     "options": [
+      {
+       "text": "Malangnya, saya tidak dapat hadir kerana akan berada di Tokyo pada minggu itu.",
+       "meaning": {
+        "en": "malangnya = unfortunately; softens the no and gives a short, honest reason.",
+        "ja": "malangnya ＝ 残念ながら。断りをやわらげ、短く正直な理由を添える。",
+        "ja_en": "malangnya = unfortunately. Softens the refusal and adds a short, honest reason."
+       },
+       "register": "right",
+       "why": {
+        "en": "Malangnya softens the no, and the reason is short and honest.",
+        "ja": "malangnya で断りがやわらぎ、理由も短く正直です。",
+        "ja_en": "malangnya softens the refusal, and the reason is short and honest."
+       }
+      },
+      {
+       "text": "Tapi tak dapat pergi la, ada kat Tokyo.",
+       "meaning": {
+        "en": "tak, la, kat = not, softening tag, at (spoken forms); fine when talking, too casual in this email.",
+        "ja": "tak, la, kat ＝ 〜ない・〜よ・〜で（話し言葉）。話すときはよいが、このメールではくだけすぎ。",
+        "ja_en": "tak, la, kat = not, '...you know', at (spoken). OK when talking; too casual in this email."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Tak, la and kat are spoken forms. Write tidak and di in a customer email.",
+        "ja": "tak・la・kat は話し言葉です。お客さまへのメールでは tidak と di を使います。",
+        "ja_en": "tak, la, kat are spoken forms. In an email to a customer, use tidak and di."
+       }
+      },
+      {
+       "text": "Dukacita dimaklumkan bahawa saya tidak dapat menghadiri majlis tersebut atas urusan rasmi di luar negara.",
+       "meaning": {
+        "en": "Dukacita dimaklumkan = we regret to inform; an official-notice formula, cold in a warm reply.",
+        "ja": "Dukacita dimaklumkan ＝ 遺憾ながらお知らせします。公式通知の決まり文句で、あたたかい返事には冷たい。",
+        "ja_en": "Dukacita dimaklumkan = we regret to inform. An official-notice formula; cold in a warm reply."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Dukacita dimaklumkan opens official bad-news notices. To a friendly customer it sounds cold.",
+        "ja": "Dukacita dimaklumkan は悪い知らせの公式通知の書き出しです。親しいお客さまには冷たく聞こえます。",
+        "ja_en": "Dukacita dimaklumkan opens official bad-news notices. To a friendly customer it sounds cold."
+       }
+      }
+     ]
+    },
+    {
+     "id": "request",
+     "part": "request",
+     "options": [
+      {
+       "text": "Jika Encik tidak keberatan, rakan sekerja saya, Mei Ling, boleh hadir bagi pihak kami.",
+       "meaning": {
+        "en": "tidak keberatan = do not mind; offers a colleague politely and leaves the choice to Encik Faizal.",
+        "ja": "tidak keberatan ＝ さしつかえなければ。同僚を丁寧に提案し、決定は Faizal さんに任せる。",
+        "ja_en": "tidak keberatan = if you don't mind. Politely proposes a colleague and leaves the decision to Faizal-san."
+       },
+       "register": "right",
+       "why": {
+        "en": "Offers an alternative and leaves the decision to the customer.",
+        "ja": "代わりの案を出し、決めるのはお客さまに任せています。",
+        "ja_en": "Offers an alternative and leaves the decision to the customer."
+       }
+      },
+      {
+       "text": "Saya hantar Mei Ling ganti, ok?",
+       "meaning": {
+        "en": "ganti = in place of (spoken use); decides for the customer in chat style.",
+        "ja": "ganti ＝ 代わりに（話し言葉の使い方）。チャット風で、お客さまの代わりに決めてしまっている。",
+        "ja_en": "ganti = instead (spoken usage). Chat style; decides on the customer's behalf."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Decides for Encik Faizal and asks 'ok?' like a chat. Too casual.",
+        "ja": "Faizal さんの代わりに決めて、チャットのように「ok?」と聞いています。くだけすぎです。",
+        "ja_en": "It decides for Faizal-san and asks 'ok?' like a chat. Too casual."
+       }
+      },
+      {
+       "text": "Bersama-sama ini dicalonkan Cik Mei Ling sebagai wakil rasmi syarikat bagi menghadiri majlis tersebut.",
+       "meaning": {
+        "en": "bersama-sama ini dicalonkan = herewith nominated; official-letter wording, stiff for offering a colleague.",
+        "ja": "bersama-sama ini dicalonkan ＝ ここに推薦する。公文書の言い方で、同僚を紹介するにはかたい。",
+        "ja_en": "bersama-sama ini dicalonkan = hereby nominated. Official-document phrasing; stiff for offering a colleague."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Sounds like an official nomination form, not a friendly offer to a customer.",
+        "ja": "公式な推薦書のようで、お客さまへの親しい提案に聞こえません。",
+        "ja_en": "Sounds like an official nomination, not a friendly proposal to a customer."
+       }
+      }
+     ]
+    },
+    {
+     "id": "close",
+     "part": "closing",
+     "options": [
+      {
+       "text": "Semoga majlis itu berjalan lancar.",
+       "meaning": {
+        "en": "semoga = may it, I hope; a warm wish that ends a refusal kindly.",
+        "ja": "semoga ＝ 〜でありますように。断りのメールをやさしく締める、あたたかい願い。",
+        "ja_en": "semoga = may it be. A warm wish that kindly ends a refusal email."
+       },
+       "register": "right",
+       "why": {
+        "en": "A warm wish for the event. It ends the no on a kind note.",
+        "ja": "行事の成功を願うあたたかい一言で、断りをやさしく締めています。",
+        "ja_en": "A warm wish for the event, kindly ending the refusal."
+       }
+      },
+      {
+       "text": "All the best bro!",
+       "meaning": {
+        "en": "bro = brother, said to a friend; too casual for a customer.",
+        "ja": "bro ＝ 友達への呼びかけ。お客さまにはくだけすぎ。",
+        "ja_en": "bro = how you address a friend. Too casual for a customer."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Bro is for friends. With a customer it is too casual.",
+        "ja": "bro は友だち向けです。お客さまにはくだけすぎです。",
+        "ja_en": "bro is for friends. With a customer, too casual."
+       }
+      },
+      {
+       "text": "Dengan ini saya akhiri warkah ini dengan kata-kata hormat.",
+       "meaning": {
+        "en": "warkah = letter (literary, old); sounds like a letter from another century.",
+        "ja": "warkah ＝ 書簡（文語・古風）。別の時代の手紙のように聞こえる。",
+        "ja_en": "warkah = epistle (literary, old-fashioned). Sounds like a letter from another era."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Warkah and dengan ini are old letter-writing words. Unnaturally archaic in an email.",
+        "ja": "warkah と dengan ini は昔の手紙の言葉です。メールでは不自然に古めかしいです。",
+        "ja_en": "warkah and dengan ini are words of old letter-writing. Unnaturally archaic in an email."
+       }
+      }
+     ]
+    }
+   ],
+   "write": {
+    "part": "softener",
+    "task": {
+     "en": "Write the refusal in your own words: say kindly that you cannot attend, and why.",
+     "ja": "断りの部分を自分のことばで書きましょう。出席できないことと、その理由をやさしく伝えます。",
+     "ja_en": "Let's write the refusal part in your own words. Kindly convey that you can't attend and why."
+    },
+    "models": {
+     "2": "Malangnya, saya tidak dapat datang. Saya ada di Tokyo pada minggu itu.",
+     "3": "Malangnya, saya tidak dapat hadir kerana saya akan berada di Tokyo untuk mesyuarat ibu pejabat pada minggu tersebut.",
+     "4": "Malangnya, saya tidak dapat hadir kerana perlu berada di Tokyo untuk mesyuarat ibu pejabat pada minggu yang sama. Saya amat kesal kerana terlepas peluang menyaksikan pelancaran ini."
+    }
+   }
+  },
+  {
+   "id": "ms-apologise",
+   "band": 4,
+   "topic": {
+    "en": "Apologise for a delay",
+    "ja": "遅れをおわびする",
+    "ja_en": "Apologising for a delay",
+    "ms": "Memohon maaf atas kelewatan"
+   },
+   "brief": {
+    "who": {
+     "en": "Puan Rohana, head of procurement at Midori Engineering, an important customer.",
+     "ja": "大切なお客さまである Midori Engineering の調達部長、Rohana さん（Puan）。",
+     "ja_en": "Rohana-san (Puan), head of procurement at Midori Engineering, an important customer."
+    },
+    "why": {
+     "en": "The 2,000 sensors promised for 8 December will arrive on 15 December, because the shipment from Japan was held at Port Klang for extra customs checks. Apologise, explain and offer a solution.",
+     "ja": "12月8日に納品予定だったセンサー2,000個が、日本からの貨物がポートクランで追加の税関検査のため止められたので、12月15日の到着になります。おわびし、説明し、解決策を提案します。",
+     "ja_en": "The 2,000 sensors due on 8 December will arrive on 15 December, because the cargo from Japan was held at Port Klang for additional customs inspection. Apologise, explain, and propose a solution."
+    },
+    "relationship": {
+     "en": "Important customer, formal: a proper apology with facts and a plan.",
+     "ja": "大切なお客さまで、改まった関係です。事実と対策をそえた、きちんとしたおわびを。",
+     "ja_en": "An important customer, formal relationship. A proper apology with facts and countermeasures."
+    }
+   },
+   "subject": "Kelewatan penghantaran 2,000 unit sensor (PO 4471)",
+   "body": "{{open}}\n{{purpose}} Penghantaran dari Jepun telah tertahan di Pelabuhan Klang untuk pemeriksaan kastam tambahan, dan barang kini dijangka tiba di kilang Puan pada 15 Disember.\n{{softener}}\n{{request}}\n{{close}}\nYang benar,\nDaisuke Kato\nPengurus Akaun, Aozora Electronics (M) Sdn Bhd",
+   "gaps": [
+    {
+     "id": "open",
+     "part": "opening",
+     "options": [
+      {
+       "text": "Puan Rohana,",
+       "meaning": {
+        "en": "Puan + name = the standard, respectful greeting; serious enough for a formal apology.",
+        "ja": "Puan＋名前 ＝ 標準的で敬意のあるあいさつ。改まったおわびにも十分。",
+        "ja_en": "Puan + name = a standard, respectful greeting. Enough even for a formal apology."
+       },
+       "register": "right",
+       "why": {
+        "en": "Simple, respectful and serious. The formal tone comes in the next line.",
+        "ja": "簡潔で敬意があり、まじめです。改まった調子は次の行で出します。",
+        "ja_en": "Simple, respectful and serious. The formal tone comes in the next line."
+       }
+      },
+      {
+       "text": "Hai Kak Rohana,",
+       "meaning": {
+        "en": "Kak = big sister, a friendly title for an older woman; too familiar for a formal apology.",
+        "ja": "Kak ＝ お姉さん（年上の女性への親しい呼び方）。改まったおわびにはなれなれしい。",
+        "ja_en": "Kak = older sister (familiar address for an older woman). Over-familiar for a formal apology."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Kak is warm and familiar. In an apology to a customer it sounds too casual.",
+        "ja": "Kak はあたたかく親しい呼び方です。お客さまへのおわびではくだけすぎに聞こえます。",
+        "ja_en": "Kak is a warm, familiar address. In an apology to a customer it sounds too casual."
+       }
+      },
+      {
+       "text": "Ke hadapan Puan Rohana yang dihormati,",
+       "meaning": {
+        "en": "Ke hadapan = to the presence of (old letter opening); unnaturally archaic in a modern email.",
+        "ja": "Ke hadapan ＝ 〜の御前に（昔の手紙の書き出し）。今のメールでは不自然に古めかしい。",
+        "ja_en": "Ke hadapan = to the presence of (old letter opening). Unnaturally archaic in today's email."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Ke hadapan opens old handwritten letters. Today it sounds archaic.",
+        "ja": "Ke hadapan は昔の手書きの手紙の書き出しです。今では古めかしく聞こえます。",
+        "ja_en": "Ke hadapan is the opening of old handwritten letters. Now it sounds archaic."
+       }
+      }
+     ]
+    },
+    {
+     "id": "purpose",
+     "part": "purpose",
+     "options": [
+      {
+       "text": "Dengan hormatnya, kami memohon maaf kerana 2,000 unit sensor yang dijanjikan pada 8 Disember akan lewat seminggu.",
+       "meaning": {
+        "en": "memohon maaf = formally apologise; with the facts, a clear and sincere start.",
+        "ja": "memohon maaf ＝ 改まっておわびする。事実をそえた、明確で誠実な書き出し。",
+        "ja_en": "memohon maaf = formally apologise. With the facts, a clear and sincere opening."
+       },
+       "register": "right",
+       "why": {
+        "en": "Dengan hormatnya sets a formal tone, and the apology comes first, with the facts.",
+        "ja": "Dengan hormatnya で改まった調子にし、事実とともにまずおわびしています。",
+        "ja_en": "Dengan hormatnya sets a formal tone, and it apologises first together with the facts."
+       }
+      },
+      {
+       "text": "Sori Kak, sensor lambat sikit minggu ni.",
+       "meaning": {
+        "en": "lambat sikit = a bit late (spoken); makes a week's delay sound small, too casual.",
+        "ja": "lambat sikit ＝ ちょっと遅れる（話し言葉）。1週間の遅れを小さく見せ、くだけすぎ。",
+        "ja_en": "lambat sikit = a little late (spoken). Makes a one-week delay seem small; too casual."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Chat style, and 'a bit late' hides that it is a full week.",
+        "ja": "チャット風で、「ちょっと遅れる」では丸1週間の遅れであることが隠れてしまいます。",
+        "ja_en": "Chat style, and 'a little late' hides that it's a full week."
+       }
+      },
+      {
+       "text": "Pihak kami dengan ini merafak sembah memohon ampun atas kelewatan tersebut.",
+       "meaning": {
+        "en": "merafak sembah = humbly address a ruler (palace language); never used to a customer.",
+        "ja": "merafak sembah ＝ 王に申し上げる（宮廷の言葉）。お客さまには決して使わない。",
+        "ja_en": "merafak sembah = humbly address a king (court language). Never used to a customer."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Merafak sembah and ampun are royal court words. Unnaturally archaic here.",
+        "ja": "merafak sembah と ampun は王宮の言葉です。ここでは不自然に古めかしいです。",
+        "ja_en": "merafak sembah and ampun are royal-court words. Unnaturally archaic here."
+       }
+      }
+     ]
+    },
+    {
+     "id": "softener",
+     "part": "softener",
+     "options": [
+      {
+       "text": "Kami sedar kelewatan ini menjejaskan jadual pengeluaran Puan, dan kami amat kesal.",
+       "meaning": {
+        "en": "menjejaskan = affects badly; shows you understand the impact on the customer.",
+        "ja": "menjejaskan ＝ 悪い影響を与える。お客さまへの影響を理解していることを示す。",
+        "ja_en": "menjejaskan = negatively affects. Shows you understand the impact on the customer."
+       },
+       "register": "right",
+       "why": {
+        "en": "Names the impact on the customer and takes responsibility, without excuses.",
+        "ja": "お客さまへの影響を言葉にし、言い訳せずに責任を受け止めています。",
+        "ja_en": "It names the impact on the customer and accepts responsibility without excuses."
+       }
+      },
+      {
+       "text": "Bukan salah kami pun, kastam punya hal.",
+       "meaning": {
+        "en": "kastam punya hal = customs' business (spoken); blames others, casual and unhelpful.",
+        "ja": "kastam punya hal ＝ 税関のせい（話し言葉）。他人のせいにしていて、くだけていて役に立たない。",
+        "ja_en": "kastam punya hal = customs' problem (spoken). Blames others; casual and unhelpful."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Blames customs in spoken style. The customer wants responsibility, not excuses.",
+        "ja": "話し言葉で税関のせいにしています。お客さまが求めているのは言い訳ではなく責任です。",
+        "ja_en": "It blames customs in spoken style. The customer wants responsibility, not excuses."
+       }
+      },
+      {
+       "text": "Adalah diakui bahawa kelewatan tersebut mungkin telah mendatangkan implikasi terhadap operasi pihak Puan.",
+       "meaning": {
+        "en": "adalah diakui = it is acknowledged; passive and distant, it avoids saying sorry.",
+        "ja": "adalah diakui ＝ 〜と認められる。受け身でよそよそしく、おわびを避けている。",
+        "ja_en": "adalah diakui = it is acknowledged. Passive and distant; avoids apologising."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Passive and vague: no one takes responsibility, and mungkin weakens it further.",
+        "ja": "受け身であいまいです。誰も責任を取らず、mungkin がさらに弱めています。",
+        "ja_en": "Passive and vague. No one takes responsibility, and mungkin weakens it further."
+       }
+      }
+     ]
+    },
+    {
+     "id": "request",
+     "part": "request",
+     "options": [
+      {
+       "text": "Kami boleh menghantar 500 unit pertama melalui udara pada 10 Disember. Mohon Puan maklumkan sama ada ini membantu.",
+       "meaning": {
+        "en": "mohon Puan maklumkan = please let us know; offers a fix and asks if it helps.",
+        "ja": "mohon Puan maklumkan ＝ お知らせください。解決策を示し、役に立つかをたずねる。",
+        "ja_en": "mohon Puan maklumkan = please inform us. Offers a solution and asks whether it helps."
+       },
+       "register": "right",
+       "why": {
+        "en": "Offers a concrete solution with a date, then lets the customer decide.",
+        "ja": "日付のある具体的な解決策を示し、お客さまに判断をゆだねています。",
+        "ja_en": "Shows a concrete solution with a date and leaves the judgement to the customer."
+       }
+      },
+      {
+       "text": "Kalau urgent, roger je, nanti saya cuba hantar sikit dulu.",
+       "meaning": {
+        "en": "roger je = just say so (slang); vague, no numbers or date, too casual.",
+        "ja": "roger je ＝ 言ってくれればいい（俗語）。数も日付もなくあいまいで、くだけすぎ。",
+        "ja_en": "roger je = just tell me (slang). Vague with no number or date; too casual."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Slang, and 'a bit' with no number or date is not a real plan.",
+        "ja": "俗語で、数も日付もない「少し」では本当の対策になりません。",
+        "ja_en": "Slang, and 'a little' with no number or date isn't a real plan."
+       }
+      },
+      {
+       "text": "Pihak Puan adalah dipohon untuk mengemukakan keperluan segera secara bertulis bagi tujuan pertimbangan pihak pengurusan kami.",
+       "meaning": {
+        "en": "secara bertulis = in writing; bureaucratic, and it gives the customer extra work after your delay.",
+        "ja": "secara bertulis ＝ 書面で。お役所的で、遅れたうえにお客さまに手間をかけさせる。",
+        "ja_en": "secara bertulis = in writing. Bureaucratic; after your delay, it makes extra work for the customer."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Office wording that makes the customer do paperwork. Stiff and unhelpful.",
+        "ja": "お客さまに書類作業をさせる役所の言い方です。かたく、役に立ちません。",
+        "ja_en": "Office phrasing that makes the customer do paperwork. Stiff and unhelpful."
+       }
+      }
+     ]
+    },
+    {
+     "id": "close",
+     "part": "closing",
+     "options": [
+      {
+       "text": "Sekali lagi, kami memohon maaf atas kesulitan ini dan menghargai kesabaran Puan.",
+       "meaning": {
+        "en": "menghargai kesabaran = appreciate your patience; repeats the apology and thanks the customer.",
+        "ja": "menghargai kesabaran ＝ ご辛抱に感謝する。おわびを繰り返し、お客さまに感謝する。",
+        "ja_en": "menghargai kesabaran = appreciate your patience. Repeats the apology and thanks the customer."
+       },
+       "register": "right",
+       "why": {
+        "en": "Repeats the apology once and thanks the customer. Sincere and formal.",
+        "ja": "おわびをもう一度述べ、お客さまに感謝しています。誠実で改まっています。",
+        "ja_en": "It apologises once more and thanks the customer. Sincere and formal."
+       }
+      },
+      {
+       "text": "Sorry ye Kak, tq!",
+       "meaning": {
+        "en": "tq = thank you (chat spelling); a quick chat sign-off, too light for a formal apology.",
+        "ja": "tq ＝ thank you のチャット式つづり。軽いチャットの結びで、改まったおわびには軽すぎる。",
+        "ja_en": "tq = chat spelling of thank you. A light chat sign-off; too light for a formal apology."
+       },
+       "register": "casual",
+       "why": {
+        "en": "A light chat ending. It undoes the serious apology above.",
+        "ja": "軽いチャットの結びです。上のまじめなおわびが台なしになります。",
+        "ja_en": "A light chat closing. It ruins the serious apology above."
+       }
+      },
+      {
+       "text": "Sekian, harap maklum.",
+       "meaning": {
+        "en": "harap maklum = please take note; a notice ending, cold after an apology.",
+        "ja": "harap maklum ＝ ご承知おきください。通知文の結びで、おわびのあとでは冷たい。",
+        "ja_en": "harap maklum = please take note. A notice closing; cold after an apology."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Harap maklum tells the reader to note a fact. After an apology it sounds cold.",
+        "ja": "harap maklum は「事実を承知せよ」という言い方です。おわびのあとでは冷たく聞こえます。",
+        "ja_en": "harap maklum says 'note this fact'. After an apology it sounds cold."
+       }
+      }
+     ]
+    }
+   ],
+   "write": {
+    "part": "purpose",
+    "task": {
+     "en": "Write the apology in your own words: say sorry that the sensors will be late, and give the new date (15 December).",
+     "ja": "おわびの部分を自分のことばで書きましょう。センサーが遅れることをおわびし、新しい日付（12月15日）を伝えます。",
+     "ja_en": "Let's write the apology part in your own words. Apologise that the sensors will be late and give the new date (15 December)."
+    },
+    "models": {
+     "2": "Saya minta maaf. Sensor itu lambat. Barang akan sampai pada 15 Disember, bukan 8 Disember.",
+     "3": "Kami memohon maaf kerana 2,000 unit sensor tidak dapat dihantar pada 8 Disember seperti yang dijanjikan. Barang dijangka tiba pada 15 Disember.",
+     "4": "Dengan hormatnya, kami ingin memohon maaf kerana 2,000 unit sensor yang dijanjikan pada 8 Disember akan lewat seminggu dan kini dijangka tiba di kilang Puan pada 15 Disember. Kami amat kesal atas kelewatan ini."
+    }
+   }
+  },
+  {
+   "id": "ms-update",
+   "band": 4,
+   "topic": {
+    "en": "Give a project update",
+    "ja": "進捗を報告する",
+    "ja_en": "Reporting progress",
+    "ms": "Memberi kemas kini projek"
+   },
+   "brief": {
+    "who": {
+     "en": "Encik Kamal, Director of Operations at Seri Mas Logistics, a senior client who prefers formal letters.",
+     "ja": "Seri Mas Logistics の業務部長、Kamal さん（Encik）。改まった書面を好む上位の顧客です。",
+     "ja_en": "Kamal-san (Encik), Director of Operations at Seri Mas Logistics. A senior client who prefers formal documents."
+    },
+    "why": {
+     "en": "Report on the new warehouse system: testing finished on 9 December and about 80% of the work is done. The go-live must move from 1 February to 15 February for staff training. Ask Encik Kamal to approve the new date by 23 December.",
+     "ja": "新しい倉庫システムについて報告します。テストは12月9日に終わり、作業の約80％が完了しました。社員研修のため、稼働日を2月1日から2月15日に移す必要があります。12月23日までに新しい日付を承認してもらうよう頼みます。",
+     "ja_en": "You report on the new warehouse system. Testing ended 9 December and about 80% of the work is complete. For staff training, the go-live date must move from 1 February to 15 February. Ask Kamal-san to approve the new date by 23 December."
+    },
+    "relationship": {
+     "en": "Senior and formal: here the formal letter style is the right one.",
+     "ja": "上位の相手で、改まった関係です。ここでは正式な手紙のスタイルがちょうどよいです。",
+     "ja_en": "A senior person, formal relationship. Here the formal-letter style is just right."
+    }
+   },
+   "subject": "Kemas kini projek sistem gudang baharu: status Disember 2026",
+   "body": "{{open}}\n{{purpose}}\nUjian sistem telah selesai pada 9 Disember, dan kira-kira 80 peratus kerja kini telah siap. {{softener}}\n{{request}}\n{{close}}\nYang benar,\nNaoko Ishii\nPengurus Projek, Mutiara Digital Sdn Bhd",
+   "gaps": [
+    {
+     "id": "open",
+     "part": "opening",
+     "options": [
+      {
+       "text": "Tuan,",
+       "meaning": {
+        "en": "Tuan = Sir; the standard salutation of a formal Malay business letter to a senior reader.",
+        "ja": "Tuan ＝ 目上の相手への正式な呼びかけ。マレー語の正式なビジネスレターの標準的な書き出し。",
+        "ja_en": "Tuan = formal address to a senior reader. The standard opening of a formal Malay business letter."
+       },
+       "register": "right",
+       "why": {
+        "en": "Tuan alone is the normal salutation of a formal letter. It suits a senior client who likes formality.",
+        "ja": "Tuan だけの書き出しは正式な手紙のふつうの形です。改まった書面を好む上位の顧客に合います。",
+        "ja_en": "Opening with only Tuan is the normal form of a formal letter. Suits a senior client who likes formal documents."
+       }
+      },
+      {
+       "text": "Morning Kamal,",
+       "meaning": {
+        "en": "Morning + first name = English chat greeting; far too casual for a senior, formal client.",
+        "ja": "Morning＋名前 ＝ 英語のチャット風あいさつ。改まった上位の顧客にはくだけすぎ。",
+        "ja_en": "Morning + first name = English chat-style greeting. Far too casual for a senior, formal client."
+       },
+       "register": "casual",
+       "why": {
+        "en": "English and no title. Wrong for a senior client who expects a formal letter.",
+        "ja": "英語で敬称もありません。正式な手紙を期待する上位の顧客には合いません。",
+        "ja_en": "English and no title. Doesn't suit a senior client who expects a formal letter."
+       }
+      },
+      {
+       "text": "Tuan Pengarah Operasi yang amat dihormati dan disanjung tinggi,",
+       "meaning": {
+        "en": "disanjung tinggi = highly revered; flattery on top of the job title, over the top even here.",
+        "ja": "disanjung tinggi ＝ 高く敬い仰がれる。役職名にさらにお世辞を重ね、ここでも大げさ。",
+        "ja_en": "disanjung tinggi = highly revered. Flattery piled on the job title; exaggerated even here."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Formal is right here, but piling on praise sounds like flattery.",
+        "ja": "ここでは改まった調子が正しいですが、ほめ言葉を重ねるとお世辞に聞こえます。",
+        "ja_en": "Formality is right here, but piling on praise sounds like flattery."
+       }
+      }
+     ]
+    },
+    {
+     "id": "purpose",
+     "part": "purpose",
+     "options": [
+      {
+       "text": "Dengan hormatnya, saya merujuk kepada perkara di atas dan ingin memaklumkan kemajuan projek setakat ini.",
+       "meaning": {
+        "en": "Dengan hormatnya, saya merujuk kepada perkara di atas = respectfully, regarding the above; the right formal start here.",
+        "ja": "Dengan hormatnya, saya merujuk kepada perkara di atas ＝ 謹んで、標記の件について。ここではちょうどよい正式な書き出し。",
+        "ja_en": "Dengan hormatnya, saya merujuk kepada perkara di atas = respectfully, regarding the above matter. The right formal opening here."
+       },
+       "register": "right",
+       "why": {
+        "en": "The standard formal opening, plus a clear purpose: to report progress.",
+        "ja": "標準的な正式な書き出しに、「進捗を報告する」というはっきりした目的が続いています。",
+        "ja_en": "The standard formal opening, followed by a clear purpose: to report progress."
+       }
+      },
+      {
+       "text": "Nak update sikit pasal projek gudang.",
+       "meaning": {
+        "en": "nak update sikit = want to update a bit (spoken, mixed English); too casual for this client.",
+        "ja": "nak update sikit ＝ ちょっと報告したい（英語まじりの話し言葉）。この顧客にはくだけすぎ。",
+        "ja_en": "nak update sikit = want to update a little (spoken, mixed with English). Too casual for this client."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Spoken forms and mixed English. The client expects a formal letter.",
+        "ja": "話し言葉と英語の混ぜ込みです。この顧客は正式な手紙を期待しています。",
+        "ja_en": "Spoken forms and mixed English. This client expects a formal letter."
+       }
+      },
+      {
+       "text": "Dengan segala hormat dan takzimnya, adalah dengan ini dimaklumkan bahawa perkara di atas adalah dirujuk.",
+       "meaning": {
+        "en": "segala hormat dan takzimnya = with all respect and reverence; stacked formulas that say nothing.",
+        "ja": "segala hormat dan takzimnya ＝ あらゆる敬意と畏敬をもって。決まり文句を重ねるだけで中身がない。",
+        "ja_en": "segala hormat dan takzimnya = with all respect and reverence. Only stacked formulas, no content."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Formal is right, but these formulas are stacked twice and never say the purpose.",
+        "ja": "改まった調子は正しいですが、決まり文句を二重に重ね、目的を一度も言っていません。",
+        "ja_en": "Formality is right, but the formulas are doubled and the purpose is never stated."
+       }
+      }
+     ]
+    },
+    {
+     "id": "softener",
+     "part": "softener",
+     "options": [
+      {
+       "text": "Walau bagaimanapun, tarikh operasi sistem perlu ditangguhkan dari 1 Februari ke 15 Februari bagi memberi masa yang cukup untuk latihan kakitangan.",
+       "meaning": {
+        "en": "walau bagaimanapun = however; introduces the bad news calmly, with dates and a reason.",
+        "ja": "walau bagaimanapun ＝ しかしながら。悪い知らせを、日付と理由をそえて落ち着いて伝える。",
+        "ja_en": "walau bagaimanapun = however. Conveys the bad news calmly, with dates and a reason."
+       },
+       "register": "right",
+       "why": {
+        "en": "Gives the change, both dates and the reason, in calm formal Malay.",
+        "ja": "変更・両方の日付・理由を、落ち着いた正式なマレー語で伝えています。",
+        "ja_en": "Conveys the change, both dates and the reason in calm, formal Malay."
+       }
+      },
+      {
+       "text": "Tapi go-live kena tolak ke 15 Feb la.",
+       "meaning": {
+        "en": "kena tolak = got pushed back (spoken); chat style for serious news to a senior client.",
+        "ja": "kena tolak ＝ 後ろにずらされた（話し言葉）。上位の顧客への大事な知らせにチャット風。",
+        "ja_en": "kena tolak = got pushed back (spoken). Chat style for important news to a senior client."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Chat style and no reason. Serious news needs a formal sentence and the why.",
+        "ja": "チャット風で理由もありません。大事な知らせには正式な文と理由が必要です。",
+        "ja_en": "Chat style and no reason. Important news needs a formal sentence and the reason."
+       }
+      },
+      {
+       "text": "Namun demikian, adalah dukacita dimaklumkan bahawa tarikh pelaksanaan terpaksa ditangguhkan atas sebab-sebab yang tidak dapat dielakkan.",
+       "meaning": {
+        "en": "sebab-sebab yang tidak dapat dielakkan = unavoidable reasons; stiff and vague, it hides the real reason.",
+        "ja": "sebab-sebab yang tidak dapat dielakkan ＝ やむを得ない事情。かたくあいまいで、本当の理由を隠している。",
+        "ja_en": "sebab-sebab yang tidak dapat dielakkan = unavoidable circumstances. Stiff and vague; hides the real reason."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Stiff and vague: no new date and no real reason. A senior client will want both.",
+        "ja": "かたくてあいまいです。新しい日付も本当の理由もありません。上位の顧客は両方を求めます。",
+        "ja_en": "Stiff and vague. No new date and no real reason. A senior client will want both."
+       }
+      }
+     ]
+    },
+    {
+     "id": "request",
+     "part": "request",
+     "options": [
+      {
+       "text": "Kami amat menghargai sekiranya Tuan dapat meluluskan tarikh baharu ini selewat-lewatnya pada 23 Disember.",
+       "meaning": {
+        "en": "amat menghargai sekiranya = would greatly appreciate it if; a formal, polite request with a deadline.",
+        "ja": "amat menghargai sekiranya ＝ 〜していただければ大変ありがたい。締め切りつきの正式で丁寧な依頼。",
+        "ja_en": "amat menghargai sekiranya = would greatly appreciate if. A formal, polite request with a deadline."
+       },
+       "register": "right",
+       "why": {
+        "en": "Formal and polite, with exactly what you need and by when.",
+        "ja": "正式で丁寧で、何がいつまでに必要かがはっきりしています。",
+        "ja_en": "Formal and polite, clearly saying what is needed by when."
+       }
+      },
+      {
+       "text": "Bos ok tak? Bagi green light by 23hb ye.",
+       "meaning": {
+        "en": "green light = approval (English slang); with Bos and tak, far too casual for a senior client.",
+        "ja": "green light ＝ 承認（英語の俗語）。Bos や tak と合わせ、上位の顧客にはくだけすぎ。",
+        "ja_en": "green light = approval (English slang). With Bos and tak, far too casual for a senior client."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Slang, mixed English and Bos. Wrong for a formal request to a director.",
+        "ja": "俗語、英語の混ぜ込み、Bos。部長への正式な依頼には合いません。",
+        "ja_en": "Slang, mixed English, and Bos. Doesn't suit a formal request to a director."
+       }
+      },
+      {
+       "text": "Sehubungan dengan itu, kelulusan Tuan adalah amat dipohon dan didahului dengan jutaan terima kasih.",
+       "meaning": {
+        "en": "jutaan terima kasih = millions of thanks; flowery, and it leaves out the deadline.",
+        "ja": "jutaan terima kasih ＝ 百万の感謝。飾りすぎで、締め切りが抜けている。",
+        "ja_en": "jutaan terima kasih = a million thanks. Too flowery, and the deadline is missing."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Flowery and passive, and it never says by when you need the approval.",
+        "ja": "飾りすぎの受け身で、いつまでに承認が必要なのかを言っていません。",
+        "ja_en": "Overly flowery passive, and it never says by when approval is needed."
+       }
+      }
+     ]
+    },
+    {
+     "id": "close",
+     "part": "closing",
+     "options": [
+      {
+       "text": "Sekian, terima kasih.",
+       "meaning": {
+        "en": "Sekian, terima kasih = that is all, thank you; the standard close of a formal Malay letter.",
+        "ja": "Sekian, terima kasih ＝ 以上、よろしくお願いいたします。マレー語の正式な手紙の標準的な結び。",
+        "ja_en": "Sekian, terima kasih = that's all, thank you. The standard closing of a formal Malay letter."
+       },
+       "register": "right",
+       "why": {
+        "en": "The standard formal close. Short, polite and exactly right for this reader.",
+        "ja": "標準的な正式な結びです。短く丁寧で、この相手にぴったりです。",
+        "ja_en": "The standard formal closing. Short, polite, and perfect for this reader."
+       }
+      },
+      {
+       "text": "Ok, thanks bos!",
+       "meaning": {
+        "en": "bos = boss (friendly street word); with Ok, thanks, far too casual for a director.",
+        "ja": "bos ＝ ボス（気さくな街の言葉）。Ok, thanks と合わせ、部長にはくだけすぎ。",
+        "ja_en": "bos = boss (casual street word). With Ok, thanks, far too casual for a director."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Chat English and bos. It undoes the formal letter above.",
+        "ja": "チャットの英語と bos です。上の正式な手紙が台なしになります。",
+        "ja_en": "Chat English and bos. It ruins the formal letter above."
+       }
+      },
+      {
+       "text": "Sekian, terima kasih. BERKHIDMAT UNTUK NEGARA.",
+       "meaning": {
+        "en": "BERKHIDMAT UNTUK NEGARA = serving the nation; the civil-service motto, out of place in a company letter.",
+        "ja": "BERKHIDMAT UNTUK NEGARA ＝ 国のために奉仕する。公務員の標語で、民間企業の手紙には場違い。",
+        "ja_en": "BERKHIDMAT UNTUK NEGARA = serving the nation. A civil-service motto; out of place in a company letter."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Formal is right, but this motto belongs only to government letters.",
+        "ja": "改まった調子は正しいですが、この標語は政府の手紙だけのものです。",
+        "ja_en": "Formality is right, but this motto belongs only to government letters."
+       }
+      }
+     ]
+    }
+   ],
+   "write": {
+    "part": "request",
+    "task": {
+     "en": "Write the request in your own words: ask Encik Kamal to approve the new go-live date (15 February) by 23 December.",
+     "ja": "依頼の部分を自分のことばで書きましょう。新しい稼働日（2月15日）を12月23日までに承認してほしいと Kamal さんに頼みます。",
+     "ja_en": "Let's write the request part in your own words. Ask Kamal-san to approve the new go-live date (15 February) by 23 December."
+    },
+    "models": {
+     "2": "Boleh Tuan setuju dengan tarikh baharu, 15 Februari? Kami perlu jawapan Tuan paling lewat 23 Disember.",
+     "3": "Bolehkah Tuan meluluskan tarikh operasi baharu, iaitu 15 Februari, selewat-lewatnya pada 23 Disember? Dengan itu, kami dapat menyusun jadual latihan kakitangan.",
+     "4": "Sehubungan dengan itu, kami amat menghargai sekiranya Tuan dapat meluluskan tarikh operasi baharu, iaitu 15 Februari 2027, selewat-lewatnya pada 23 Disember 2026, bagi membolehkan jadual latihan kakitangan dimuktamadkan sebelum cuti hujung tahun."
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,365 @@
+{
+ "id": "ms-talk",
+ "kind": "talk",
+ "icon": "🎙️",
+ "order": 5,
+ "title": {
+  "en": "Free talk",
+  "ja": "フリートーク",
+  "ja_en": "Free talk",
+  "ms": "Bual bebas"
+ },
+ "summary": {
+  "en": "Twelve topic cards about work and daily life in Malaysia. Plan with a framework and useful Malay phrases, speak against the timer, rate yourself, then hear model answers at three levels.",
+  "ja": "マレーシアでの仕事と日常生活についてのお題カード12枚。型と使えるマレー語表現で準備し、タイマーに合わせて話し、自己評価してから、3つのレベルのモデル解答を聞きます。",
+  "ja_en": "12 topic cards about work and daily life in Malaysia. Prepare with a pattern and usable Malay expressions, speak with the timer, self-evaluate, then listen to model answers at three levels.",
+  "ms": "Dua belas kad topik tentang kerja dan kehidupan harian di Malaysia. Rancang dengan kerangka dan frasa bahasa Melayu yang berguna, bercakap mengikut pemasa, nilai diri anda, kemudian dengar jawapan contoh pada tiga tahap."
+ },
+ "cards": [
+  {
+   "id": "ms-talk-intro-company",
+   "band": 2,
+   "topic": {
+    "en": "Introduce your company",
+    "ja": "自分の会社を紹介する",
+    "ja_en": "Introducing your own company",
+    "ms": "Perkenalkan syarikat anda"
+   },
+   "questions": [
+    "Apakah yang syarikat anda buat, dan di manakah pejabatnya?",
+    "Sudah berapa lama anda bekerja di sana, dan apakah tugas anda?",
+    "Apakah rancangan pasukan anda seterusnya?"
+   ],
+   "framework": "present_past_future",
+   "phrases": [
+    "Syarikat kami buat...",
+    "Pejabat utama kami di...",
+    "Saya sudah kerja di sana selama... tahun.",
+    "Saya bertanggungjawab atas...",
+    "Tahun depan, kami akan..."
+   ],
+   "models": {
+    "2": "Saya kerja di Aozora Electronics. Kami buat komponen untuk penghawa dingin. Kilang kami di Pulau Pinang. Saya sudah kerja di sana selama tiga tahun. Saya dalam pasukan jualan. Tahun depan, kami akan buka pejabat baharu di Johor.",
+    "3": "Saya bekerja di Aozora Electronics, sebuah syarikat Jepun yang mengeluarkan komponen penghawa dingin. Kilang utama kami terletak di Pulau Pinang, dan kami membekalkan produk kepada pelanggan di seluruh Asia Tenggara. Saya sudah tiga tahun bekerja di sana dan bertanggungjawab atas pelanggan di Malaysia. Sekarang, kami sedang membuat persiapan untuk membuka pejabat jualan di Johor tahun depan.",
+    "4": "Saya bertugas di Aozora Electronics, pengeluar komponen penghawa dingin dari Jepun. Syarikat kami sudah beroperasi di Pulau Pinang selama kira-kira lima belas tahun, dan kebanyakan produk kami dieksport ke negara-negara serantau. Saya menyertai syarikat ini tiga tahun lalu dan kini mengendalikan akaun pelanggan utama di Malaysia. Untuk masa hadapan, tumpuan kami ialah pasaran di selatan, jadi kami akan membuka pejabat di Johor tahun depan. Saya sendiri memang tidak sabar menantikannya."
+   }
+  },
+  {
+   "id": "ms-talk-weekend",
+   "band": 2,
+   "topic": {
+    "en": "Talk about your weekend",
+    "ja": "週末について話す",
+    "ja_en": "Talking about the weekend",
+    "ms": "Cerita tentang hujung minggu anda"
+   },
+   "questions": [
+    "Apakah yang anda buat pada hujung minggu lepas?",
+    "Di manakah anda pergi, dan dengan siapa?",
+    "Apakah yang biasanya anda buat pada hujung minggu?"
+   ],
+   "framework": "answer_detail_askback",
+   "phrases": [
+    "Hujung minggu lepas, saya...",
+    "Saya pergi ke... dengan...",
+    "Sangat seronok!",
+    "Biasanya saya...",
+    "Anda pula, bagaimana?"
+   ],
+   "models": {
+    "2": "Hujung minggu lepas, saya pergi ke Bukit Kiara dengan kawan dari pejabat. Kami jalan pada waktu pagi, kemudian makan roti canai. Sangat seronok! Biasanya saya rehat di rumah sahaja. Anda pula, buat apa hujung minggu lepas?",
+    "3": "Hujung minggu lepas, saya mendaki Bukit Kiara bersama dua orang rakan sekerja. Kami bertolak pukul tujuh pagi supaya tidak terlalu panas, dan selepas itu kami bersarapan roti canai di gerai berdekatan. Biasanya saya lebih suka berehat di rumah, tetapi kali ini memang berbaloi. Bagaimana dengan anda? Ada rancangan untuk hujung minggu ini?",
+    "4": "Hujung minggu saya agak aktif, sebenarnya. Pada pagi Sabtu, saya mendaki Bukit Kiara bersama beberapa orang rakan sekerja; kami sengaja bertolak awal untuk mengelakkan cuaca panas dan orang ramai. Selepas itu, kami bersarapan di sebuah gerai roti canai yang sentiasa penuh, dan sekarang saya faham sebabnya. Hari Ahad pula saya habiskan dengan bersantai di rumah. Anda pula bagaimana? Sempat berehat, atau masih sibuk dengan kerja?"
+   }
+  },
+  {
+   "id": "ms-talk-food-stall",
+   "band": 2,
+   "topic": {
+    "en": "Your favourite food stall",
+    "ja": "お気に入りの屋台",
+    "ja_en": "Favourite food stall",
+    "ms": "Gerai makanan kegemaran anda"
+   },
+   "questions": [
+    "Gerai apakah yang anda suka, dan di manakah gerai itu?",
+    "Apakah yang patut kami pesan di sana?",
+    "Mengapakah anda suka gerai itu?"
+   ],
+   "framework": "praise_suggest_reason",
+   "phrases": [
+    "Gerai kegemaran saya ialah...",
+    "Gerai itu dekat dengan...",
+    "Anda patut cuba...",
+    "Rasanya sangat...",
+    "Harganya pun murah.",
+    "Pergi awal, kerana..."
+   ],
+   "models": {
+    "2": "Gerai kegemaran saya ialah gerai nasi lemak dekat pejabat kami di Petaling Jaya. Anda patut cuba nasi lemak ayam goreng. Sambalnya sedap dan tidak terlalu pedas. Harganya pun murah. Pergi awal, kerana pada pukul sembilan nasinya sudah habis.",
+    "3": "Gerai kegemaran saya ialah sebuah gerai nasi lemak berhampiran pejabat kami di Petaling Jaya. Kalau anda ke sana, cubalah nasi lemak dengan ayam berempah. Sambalnya manis dan pedas, dan nasinya sangat wangi. Harganya juga berpatutan, kira-kira lapan ringgit sepinggan. Saya sarankan anda datang sebelum pukul lapan, kerana gerai itu selalunya penuh dan nasinya cepat habis.",
+    "4": "Kalau ditanya tentang gerai kegemaran saya, jawapannya mudah: gerai nasi lemak di hujung jalan berhampiran pejabat kami di Petaling Jaya. Pesanlah nasi lemak ayam berempah; sambalnya seimbang antara manis dengan pedas, dan nasinya dimasak dengan santan yang cukup. Yang menyebabkan saya terus kembali bukan sahaja rasanya, tetapi juga layanan mesra pemilik gerai itu. Cuma, datanglah awal, kerana selepas pukul lapan, barisannya sudah panjang."
+   }
+  },
+  {
+   "id": "ms-talk-directions",
+   "band": 2,
+   "topic": {
+    "en": "Give directions to your office",
+    "ja": "会社までの道を説明する",
+    "ja_en": "Explaining the way to the office",
+    "ms": "Beri arah ke pejabat anda"
+   },
+   "questions": [
+    "Di manakah pejabat anda, dan apakah stesen atau jalan yang paling dekat?",
+    "Apakah mercu tanda yang mudah dilihat dalam perjalanan?",
+    "Berapa lamakah perjalanan itu, dan di manakah pelawat boleh meletakkan kereta?"
+   ],
+   "framework": "location_landmark_time",
+   "phrases": [
+    "Pejabat kami di tingkat... bangunan...",
+    "Dari stesen..., jalan terus...",
+    "Belok kiri / kanan di...",
+    "Bangunan itu di sebelah...",
+    "Kira-kira... minit.",
+    "Tempat letak kereta ada di..."
+   ],
+   "models": {
+    "2": "Pejabat kami di tingkat lima, Menara Mutiara. Dari stesen MRT Bandar Utama, jalan terus kira-kira lima minit. Belok kanan di lampu isyarat. Bangunan kami di sebelah bank. Tempat letak kereta ada di bawah bangunan.",
+    "3": "Pejabat kami terletak di tingkat lima, Menara Mutiara, di Bandar Utama. Jika anda menaiki MRT, turun di stesen Bandar Utama dan keluar melalui pintu B. Kemudian, berjalan terus kira-kira lima minit sehingga anda tiba di lampu isyarat, dan belok kanan. Menara Mutiara ialah bangunan kaca yang tinggi di sebelah bank. Jika anda memandu, tempat letak kereta pelawat terletak di tingkat bawah tanah.",
+    "4": "Pejabat kami di tingkat lima Menara Mutiara, Bandar Utama, dan cara paling mudah untuk ke sini ialah dengan MRT. Turun di stesen Bandar Utama, gunakan pintu keluar B, kemudian berjalan terus ke arah lampu isyarat yang pertama; perjalanan itu mengambil masa kira-kira lima minit. Belok kanan di situ, dan anda akan melihat sebuah bangunan kaca bersebelahan bank, iaitu Menara Mutiara. Kalau anda memandu, tempat letak kereta pelawat ada di aras B1; sila maklumkan nama syarikat kami kepada pengawal keselamatan untuk mendapatkan pas pelawat."
+   }
+  },
+  {
+   "id": "ms-talk-delay-supplier",
+   "band": 3,
+   "topic": {
+    "en": "Explain a delay to a supplier",
+    "ja": "仕入れ先に遅れを説明する",
+    "ja_en": "Explaining a delay to a supplier",
+    "ms": "Terangkan kelewatan kepada pembekal"
+   },
+   "questions": [
+    "Apakah yang lewat, dan berapa lama?",
+    "Mengapakah perkara itu lewat?",
+    "Apakah yang boleh anda tawarkan kepada pembekal?"
+   ],
+   "framework": "acknowledge_reason_alternative",
+   "phrases": [
+    "Saya minta maaf, tetapi...",
+    "...akan lewat kira-kira...",
+    "Ini kerana...",
+    "Apa yang boleh kami lakukan ialah...",
+    "Adakah cara ini sesuai untuk pihak anda?"
+   ],
+   "models": {
+    "2": "Saya minta maaf. Bayaran untuk invois bulan lepas akan lewat satu minggu. Kami baru tukar sistem akaun, jadi ada sedikit masalah. Kami boleh bayar separuh hari ini, dan baki pada minggu depan. Boleh begitu?",
+    "3": "Saya minta maaf kerana terpaksa memaklumkan bahawa bayaran untuk invois bulan lepas akan lewat kira-kira seminggu. Ini kerana jabatan kewangan kami sedang menukar sistem perakaunan, dan beberapa pembayaran tertangguh. Apa yang boleh kami lakukan ialah menjelaskan separuh daripada jumlah itu hari ini, dan bakinya pada hari Jumaat minggu depan. Adakah cadangan ini sesuai untuk pihak anda?",
+    "4": "Saya ingin memaklumkan lebih awal bahawa bayaran bagi invois bulan lepas akan lewat kira-kira seminggu, dan saya mohon maaf atas kesulitan ini. Jabatan kewangan kami sedang beralih kepada sistem perakaunan baharu, dan beberapa kelulusan pembayaran tertangguh dalam proses tersebut. Supaya aliran tunai pihak anda tidak terjejas, kami boleh menjelaskan separuh jumlah itu hari ini dan bakinya selewat-lewatnya pada hari Jumaat minggu depan. Jika ada susunan lain yang lebih sesuai, saya sedia berbincang."
+   }
+  },
+  {
+   "id": "ms-talk-delivery-problem",
+   "band": 3,
+   "topic": {
+    "en": "Describe a problem with a delivery",
+    "ja": "配送の問題を説明する",
+    "ja_en": "Explaining a problem with a delivery",
+    "ms": "Terangkan masalah penghantaran"
+   },
+   "questions": [
+    "Apakah masalah dengan penghantaran itu?",
+    "Apakah bukti yang anda ada?",
+    "Apakah yang anda mahu pembekal lakukan?"
+   ],
+   "framework": "problem_proof_request",
+   "phrases": [
+    "Kami sudah terima..., tetapi...",
+    "...kotak rosak / belum sampai.",
+    "Saya ada gambar...",
+    "Nombor pesanan ialah...",
+    "Boleh tolong hantar barang ganti...?",
+    "Bilakah barang ganti boleh sampai?"
+   ],
+   "models": {
+    "2": "Kami terima barang pagi ini, tetapi tiga kotak rosak. Dua kotak lagi belum sampai. Saya ada gambar kotak yang rosak. Nombor pesanan ialah 4471. Boleh tolong hantar barang ganti sebelum hari Jumaat?",
+    "3": "Kami telah menerima penghantaran pagi ini, tetapi terdapat dua masalah. Pertama, tiga kotak sampai dalam keadaan remuk dan beberapa komponen di dalamnya pecah. Kedua, kami hanya menerima lapan kotak, sedangkan pesanan kami sepuluh kotak. Saya sudah mengambil gambar kotak yang rosak dan akan menghantarnya melalui e-mel bersama nombor pesanan. Bolehkah pihak anda menghantar barang ganti sebelum hari Jumaat?",
+    "4": "Saya ingin melaporkan dua masalah berkaitan penghantaran pagi ini bagi pesanan nombor 4471. Tiga daripada kotak yang sampai dalam keadaan remuk, dan apabila kami membukanya, beberapa komponen di dalamnya didapati pecah. Selain itu, hanya lapan daripada sepuluh kotak yang diterima. Saya telah mengambil gambar setiap kotak yang rosak serta salinan nota penghantaran yang ditandatangani, dan akan menghantar semuanya melalui e-mel sebentar lagi. Memandangkan barisan pengeluaran kami bergantung pada komponen ini, kami amat menghargai jika barang ganti dan dua kotak yang belum sampai dapat dihantar sebelum hari Jumaat."
+   }
+  },
+  {
+   "id": "ms-talk-festival",
+   "band": 3,
+   "topic": {
+    "en": "A festival you joined",
+    "ja": "参加したお祭り",
+    "ja_en": "A festival you took part in",
+    "ms": "Perayaan yang anda sertai"
+   },
+   "questions": [
+    "Perayaan apakah yang anda sertai, dan siapakah yang mengajak anda?",
+    "Apakah yang anda buat dan lihat di sana?",
+    "Apakah yang paling bermakna bagi anda?"
+   ],
+   "framework": "thank_specific_impact",
+   "phrases": [
+    "Bulan lepas, saya ikut...",
+    "Rakan sekerja saya ajak saya ke...",
+    "Saya paling suka...",
+    "Terima kasih kerana...",
+    "Melalui pengalaman itu, saya...",
+    "Saya mahu pergi lagi tahun depan."
+   ],
+   "models": {
+    "2": "Bulan lepas, rakan sekerja saya, Cik Tan, ajak saya ke Pesta Tanglung di Petaling Jaya. Ada banyak tanglung yang cantik. Kami makan kuih bulan dan minum teh. Saya suka suasana di sana. Terima kasih, Cik Tan! Saya mahu pergi lagi tahun depan.",
+    "3": "Bulan lepas, rakan sekerja saya, Cik Tan, mengajak saya menyertai sambutan Pesta Tanglung bersama keluarganya di sebuah taman di Petaling Jaya. Taman itu dihiasi ratusan tanglung berwarna-warni, dan kanak-kanak berarak sambil membawa tanglung masing-masing. Kami berkongsi kuih bulan dan teh panas sambil berbual hingga lewat malam. Saya sangat berterima kasih kepada Cik Tan, kerana itulah kali pertama saya berasa benar-benar diterima sebagai sebahagian daripada komuniti di sini.",
+    "4": "Bulan lepas, saya berpeluang menyambut Pesta Tanglung buat pertama kali, atas jemputan rakan sekerja saya, Cik Tan, dan keluarganya. Kami ke sebuah taman di Petaling Jaya yang dipenuhi tanglung berwarna-warni, dan suasananya sungguh meriah: kanak-kanak berarak dengan tanglung, sementara orang dewasa berbual sambil menikmati kuih bulan dan teh panas. Yang paling menyentuh hati saya ialah cara keluarga Cik Tan menerangkan makna setiap tradisi kepada saya dengan penuh sabar. Pengalaman itu benar-benar mendekatkan saya dengan rakan-rakan di sini, dan saya amat menghargai jemputan tersebut."
+   }
+  },
+  {
+   "id": "ms-talk-team-lunch",
+   "band": 3,
+   "topic": {
+    "en": "Plan a team lunch",
+    "ja": "チームのランチを計画する",
+    "ja_en": "Planning a team lunch",
+    "ms": "Rancang makan tengah hari pasukan"
+   },
+   "questions": [
+    "Bilakah dan di manakah anda mahu makan bersama pasukan?",
+    "Mengapakah tempat itu sesuai untuk semua orang?",
+    "Apakah yang perlu anda sahkan dengan rakan sekerja?"
+   ],
+   "framework": "propose_reason_confirm",
+   "phrases": [
+    "Apa kata kita...?",
+    "Saya cadangkan...",
+    "Tempat itu sesuai kerana...",
+    "Ada juga pilihan untuk yang tidak makan...",
+    "Bolehkah semua orang datang pada...?",
+    "Saya akan tempah meja untuk... orang."
+   ],
+   "models": {
+    "2": "Apa kata kita makan tengah hari bersama pada hari Jumaat ini? Kita boleh pergi ke Restoran Seri Melati dekat pejabat. Restoran itu ada sijil halal, dan ada pilihan vegetarian juga. Harganya pun tidak mahal. Boleh semua orang datang pukul dua belas setengah?",
+    "3": "Saya cadangkan kita mengadakan makan tengah hari pasukan pada hari Jumaat ini, untuk meraikan projek yang baru selesai. Restoran Seri Melati di seberang jalan sesuai kerana tempatnya selesa, restoran itu mempunyai sijil halal, dan terdapat beberapa pilihan vegetarian. Saya bercadang untuk menempah meja bagi dua belas orang pada pukul dua belas setengah. Bolehkah semua orang memaklumkan kepada saya sebelum hari Rabu sama ada dapat hadir atau tidak?",
+    "4": "Memandangkan projek Kenari Foods sudah selesai, saya rasa elok kita meraikannya bersama dengan makan tengah hari pasukan pada hari Jumaat ini. Cadangan saya ialah Restoran Seri Melati di seberang jalan: kita tidak perlu memandu, restorannya mempunyai sijil halal, dan menunya cukup pelbagai untuk mereka yang tidak makan daging. Saya boleh uruskan tempahan untuk dua belas orang pada pukul dua belas setengah, dan pihak syarikat akan menanggung kosnya. Cuma, tolong maklumkan kepada saya sebelum hari Rabu jika ada yang tidak dapat hadir atau mempunyai keperluan makanan tertentu, supaya saya boleh sahkan jumlahnya dengan restoran."
+   }
+  },
+  {
+   "id": "ms-talk-project-update",
+   "band": 4,
+   "topic": {
+    "en": "Give a project update",
+    "ja": "プロジェクトの進捗を報告する",
+    "ja_en": "Reporting project progress",
+    "ms": "Beri maklumat terkini projek"
+   },
+   "questions": [
+    "Apakah yang sudah siap setakat ini?",
+    "Apakah yang sedang anda lakukan sekarang, dan adakah sebarang masalah?",
+    "Apakah langkah seterusnya, dan bilakah tarikh akhirnya?"
+   ],
+   "framework": "present_past_future",
+   "phrases": [
+    "Setakat ini, kami sudah...",
+    "Sekarang, kami sedang...",
+    "Satu perkara yang perlu diberi perhatian ialah...",
+    "Langkah seterusnya ialah...",
+    "Kami dijangka siap pada...",
+    "Ada soalan setakat ini?"
+   ],
+   "models": {
+    "2": "Fasa pertama sistem gudang sudah siap. Sekarang, kami sedang uji sistem itu dengan pasukan Seri Mas. Ada sedikit masalah dengan data lama. Langkah seterusnya ialah latihan untuk kakitangan. Kami akan siap pada 15 hari bulan Mac.",
+    "3": "Fasa pertama sistem pengurusan gudang untuk Seri Mas Logistics telah siap sepenuhnya pada minggu lepas. Kini, kami sedang menjalankan ujian bersama pengguna di gudang Shah Alam, dan setakat ini maklum balas mereka positif. Satu isu yang perlu diberi perhatian ialah data stok lama yang tidak lengkap, jadi kami sedang membersihkannya. Langkah seterusnya ialah latihan kakitangan, dan kami dijangka melancarkan sistem ini pada 15 Mac.",
+    "4": "Secara ringkas, projek ini masih di landasan yang betul. Fasa pertama sistem pengurusan gudang telah disiapkan minggu lepas, dan pengguna di gudang Shah Alam kini sedang mengujinya; maklum balas awal mereka agak positif, terutamanya tentang kelajuan imbasan. Risiko utama pada masa ini ialah kualiti data stok lama, kerana kira-kira sepuluh peratus rekod tidak lengkap. Kami sudah menugaskan dua orang untuk membersihkan data tersebut, jadi kesannya terhadap jadual sepatutnya minimum. Seterusnya, kami akan memulakan latihan kakitangan pada awal Mac, dengan sasaran pelancaran pada 15 Mac. Ada apa-apa yang ingin anda tanyakan setakat ini?"
+   }
+  },
+  {
+   "id": "ms-talk-complaint-handled",
+   "band": 4,
+   "topic": {
+    "en": "A complaint you handled well",
+    "ja": "うまく対応したクレーム",
+    "ja_en": "A complaint you dealt with well",
+    "ms": "Aduan yang anda kendalikan dengan baik"
+   },
+   "questions": [
+    "Apakah aduan pelanggan itu?",
+    "Bagaimanakah anda menangani aduan itu?",
+    "Apakah hasilnya, dan apakah yang anda pelajari?"
+   ],
+   "framework": "acknowledge_apologise_thank",
+   "phrases": [
+    "Pelanggan itu tidak puas hati kerana...",
+    "Mula-mula, saya dengar dahulu...",
+    "Saya minta maaf dan...",
+    "Saya berterima kasih kepada mereka kerana...",
+    "Akhirnya, ...",
+    "Daripada pengalaman itu, saya belajar..."
+   ],
+   "models": {
+    "2": "Pelanggan kami, Kenari Foods, tidak puas hati. Kami hantar invois yang salah dua kali. Saya telefon pengurus mereka dan dengar dahulu. Saya minta maaf dan hantar invois baharu pada hari itu juga. Saya juga ucap terima kasih kerana mereka beritahu kami. Sekarang, mereka masih pelanggan kami.",
+    "3": "Tahun lepas, Kenari Foods membuat aduan kerana kami tersilap menghantar invois dua kali berturut-turut. Mula-mula, saya menelefon pengurus kewangan mereka dan mendengar penjelasannya tanpa mencelah. Kemudian, saya memohon maaf, mengakui kesilapan kami, dan menghantar invois yang betul pada hari yang sama. Saya juga berterima kasih kerana mereka memaklumkan masalah itu dengan segera. Akhirnya, hubungan kami menjadi lebih baik, dan kami kini menyemak setiap invois dua kali sebelum menghantarnya.",
+    "4": "Salah satu aduan yang saya rasa saya kendalikan dengan baik melibatkan Kenari Foods tahun lepas. Kami telah menghantar invois yang salah kepada mereka dua kali berturut-turut, dan pengurus kewangan mereka jelas kecewa. Saya terus menelefon pihak mereka, membiarkan mereka meluahkan rasa tidak puas hati sepenuhnya, kemudian memohon maaf tanpa memberikan alasan. Pada petang itu juga, invois yang betul dihantar bersama penjelasan ringkas tentang punca kesilapan dan langkah yang kami ambil untuk mengelakkannya berulang. Saya turut berterima kasih kepada mereka kerana bersikap terus terang, kerana maklum balas itulah yang membantu kami memperbaiki proses semakan invois. Hasilnya, hubungan kami bertambah erat, malah mereka menambah pesanan pada suku tahun berikutnya."
+   }
+  },
+  {
+   "id": "ms-talk-hometown",
+   "band": 4,
+   "topic": {
+    "en": "Your hometown in Japan",
+    "ja": "日本の地元",
+    "ja_en": "Your home area in Japan",
+    "ms": "Kampung halaman anda di Jepun"
+   },
+   "questions": [
+    "Dari manakah anda berasal, dan bagaimanakah tempat itu?",
+    "Mengapakah orang patut melawat tempat itu?",
+    "Bilakah masa terbaik untuk ke sana, dan apakah yang patut dicuba?"
+   ],
+   "framework": "opinion_reason_invite",
+   "phrases": [
+    "Saya berasal dari...",
+    "Tempat itu terkenal dengan...",
+    "Pada pendapat saya, masa terbaik ialah...",
+    "Anda mesti cuba...",
+    "Berbanding dengan Kuala Lumpur, ...",
+    "Kalau anda ke sana, beritahu saya."
+   ],
+   "models": {
+    "2": "Saya dari Kanazawa. Kanazawa ialah bandar yang tidak besar, dekat laut. Bandar itu cantik dan tenang. Ada taman yang besar dan pasar ikan. Pada musim sejuk, ada salji. Anda mesti cuba sushi di sana. Kalau anda pergi ke Jepun, datanglah ke Kanazawa!",
+    "3": "Saya berasal dari Kanazawa, sebuah bandar di pantai Laut Jepun. Kanazawa terkenal dengan taman Kenrokuen, kawasan rumah lama samurai, dan kraf kerajang emas. Pada pendapat saya, orang patut melawat Kanazawa kerana bandar itu kurang sesak berbanding dengan Kyoto, tetapi suasana tradisionalnya sama menarik. Masa terbaik untuk ke sana ialah musim sejuk, apabila taman itu diliputi salji. Anda juga mesti mencuba makanan laut di Pasar Omicho. Kalau anda merancang ke Jepun, beritahu saya; saya boleh cadangkan tempat yang menarik.",
+    "4": "Saya berasal dari Kanazawa, sebuah bandar bersejarah di pantai Laut Jepun yang sering digelar 'Kyoto kecil'. Bandar ini terkenal dengan taman Kenrokuen, deretan rumah teh lama serta kraf kerajang emasnya; malah, ada aiskrim yang dihiasi kerajang emas. Pada pandangan saya, Kanazawa wajar dilawati kerana suasana tradisionalnya masih terpelihara, tetapi tanpa kesesakan pelancong seperti di Kyoto. Jika anda mahu melihat Kanazawa pada waktu paling indah, pergilah pada musim sejuk, ketika dahan-dahan pokok di Kenrokuen diikat dengan tali khas untuk menahan beban salji. Kalau anda ada rancangan ke Jepun, beritahu saya; saya dengan senang hati akan mencadangkan tempat makan yang hanya diketahui oleh orang tempatan."
+   }
+  },
+  {
+   "id": "ms-talk-change-at-work",
+   "band": 4,
+   "topic": {
+    "en": "Talk about a change at work",
+    "ja": "職場の変化について話す",
+    "ja_en": "Talking about a change in the workplace",
+    "ms": "Cerita tentang perubahan di tempat kerja"
+   },
+   "questions": [
+    "Apakah perubahan yang berlaku di tempat kerja anda baru-baru ini?",
+    "Adakah anda rasa perubahan itu baik? Mengapa?",
+    "Berikan satu contoh daripada pengalaman kerja anda sendiri."
+   ],
+   "framework": "point_reason_example_point",
+   "phrases": [
+    "Baru-baru ini, syarikat kami...",
+    "Pada pendapat saya, ...",
+    "Sebab utamanya ialah...",
+    "Sebagai contoh, ...",
+    "Walau bagaimanapun, ...",
+    "Oleh itu, saya rasa..."
+   ],
+   "models": {
+    "2": "Baru-baru ini, syarikat kami tukar ke sistem kelulusan dalam talian. Saya rasa perubahan ini baik. Kami tidak perlu cetak borang lagi. Contohnya, dahulu saya tunggu tandatangan pengurus selama tiga hari. Sekarang, sehari sahaja. Jadi, saya suka sistem baharu ini.",
+    "3": "Baru-baru ini, syarikat kami beralih kepada sistem kelulusan dalam talian untuk semua tuntutan dan pesanan pembelian. Pada pendapat saya, perubahan ini sangat positif. Sebab utamanya ialah proses kelulusan menjadi lebih cepat dan telus. Sebagai contoh, dahulu saya perlu menunggu tiga hari untuk mendapatkan tandatangan pengurus, tetapi sekarang kelulusan biasanya siap dalam sehari. Walau bagaimanapun, sesetengah rakan sekerja masih memerlukan masa untuk membiasakan diri. Secara keseluruhan, saya rasa perubahan ini berbaloi.",
+    "4": "Perubahan terbesar di tempat kerja kami tahun ini ialah peralihan kepada sistem kelulusan dalam talian, dan saya melihatnya sebagai langkah yang tepat. Sebab utamanya, sistem ini menghapuskan kelewatan yang tidak perlu: setiap permohonan boleh dijejaki, dan semua orang tahu siapa yang sedang memegangnya. Sebagai contoh, pesanan pembelian untuk pembekal kami dahulu mengambil masa sehingga tiga hari untuk diluluskan, kerana borang terpaksa dihantar dari satu meja ke satu meja; kini, kebanyakannya selesai dalam masa beberapa jam sahaja. Memang ada rakan sekerja yang kurang selesa pada mulanya, terutamanya mereka yang sudah biasa dengan borang kertas, tetapi latihan ringkas yang diadakan banyak membantu. Jadi, walaupun peralihannya tidak sempurna, saya yakin manfaatnya jauh lebih besar daripada kesulitannya."
+   }
+  }
+ ]
+}

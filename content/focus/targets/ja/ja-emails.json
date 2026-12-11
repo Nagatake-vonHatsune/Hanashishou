@@ -1,0 +1,1842 @@
+{
+ "id": "ja-emails",
+ "kind": "email",
+ "icon": "✉️",
+ "order": 4,
+ "title": {
+  "en": "Finish the email",
+  "ja": "メールを仕上げる",
+  "ms": "Lengkapkan e-mel"
+ },
+ "summary": {
+  "en": "Eight work emails in Japanese. Fill each gap with the right level of politeness, write one part yourself, then compare it with model answers.",
+  "ja": "日本語の仕事のメール8通です。空所をちょうどよい丁寧さの表現でうめ、一部分を自分で書き、モデル解答とくらべます。",
+  "ms": "Lapan e-mel kerja dalam bahasa Jepun. Isi setiap ruang dengan tahap kesopanan yang betul, tulis satu bahagian sendiri, kemudian bandingkan dengan jawapan contoh."
+ },
+ "emails": [
+  {
+   "id": "ja-ask-info",
+   "band": 2,
+   "topic": {
+    "en": "Ask for information",
+    "ja": "情報をたずねる",
+    "ms": "Meminta maklumat"
+   },
+   "brief": {
+    "who": {
+     "en": "Kobayashi-sama, a sales representative at Midori Engineering, a Japanese supplier you have never used.",
+     "ms": "Kobayashi-sama, wakil jualan di Midori Engineering, pembekal Jepun yang belum pernah anda gunakan."
+    },
+    "why": {
+     "en": "Your Shah Alam plant needs 50 temperature sensors next month. You want the price and the delivery time by Friday.",
+     "ms": "Kilang anda di Shah Alam memerlukan 50 sensor suhu bulan depan. Anda mahu tahu harga dan tempoh penghantaran sebelum Jumaat."
+    },
+    "relationship": {
+     "en": "First contact with an outside company: polite and clear. Use 様 for the reader.",
+     "ms": "Hubungan pertama dengan syarikat luar: sopan dan jelas. Gunakan 様 untuk pembaca."
+    }
+   },
+   "subject": "温度センサーの価格と納期についてのお問い合わせ",
+   "body": "Midori Engineering株式会社\n営業部　小林様\n\n{{open}}\nAozora Electronicsマレーシア購買部のヌルルと申します。\n{{purpose}}\n来月、シャーアラム工場で温度センサーを50個使う予定です。\n{{request}}\n{{close}}\n\nヌルル・フダ\nAozora Electronics Malaysia Sdn Bhd　購買部",
+   "gaps": [
+    {
+     "id": "open",
+     "part": "opening",
+     "options": [
+      {
+       "text": "突然のご連絡失礼いたします。",
+       "meaning": {
+        "en": "突然のご連絡失礼いたします = sorry to contact you out of the blue; the standard first line to a stranger.",
+        "ms": "突然のご連絡失礼いたします = maaf kerana menghubungi anda secara tiba-tiba; ayat pertama yang biasa kepada orang yang belum dikenali."
+       },
+       "register": "right",
+       "why": {
+        "en": "The usual polite first line when you write to a company for the first time.",
+        "ms": "Ayat pertama yang sopan dan biasa apabila menulis kepada syarikat buat kali pertama."
+       }
+      },
+      {
+       "text": "はじめまして！よろしくね。",
+       "meaning": {
+        "en": "よろしくね = nice to meet you (friendly); the ね and ！ suit a friend, not a new supplier.",
+        "ms": "よろしくね = selamat berkenalan (mesra); ね dan ！ sesuai untuk kawan, bukan pembekal baharu."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Friendly speech with よろしくね and an exclamation mark: too casual for a company you have never used.",
+        "ms": "Gaya mesra dengan よろしくね dan tanda seru: terlalu santai untuk syarikat yang belum pernah anda gunakan."
+       }
+      },
+      {
+       "text": "拝啓　貴社ますますご清栄のこととお慶び申し上げます。",
+       "meaning": {
+        "en": "拝啓 = 'Dear Sirs', the opening of a paper letter; too formal and heavy for an email.",
+        "ms": "拝啓 = pembuka surat bercetak; terlalu formal dan berat untuk e-mel."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "拝啓 and the set greeting belong in printed letters. In an email they feel heavy and old-fashioned.",
+        "ms": "拝啓 dan salam tetap ini untuk surat bercetak. Dalam e-mel ia terasa berat dan lapuk."
+       }
+      }
+     ]
+    },
+    {
+     "id": "purpose",
+     "part": "purpose",
+     "options": [
+      {
+       "text": "温度センサーの価格と納期についてお伺いしたく、ご連絡いたしました。",
+       "meaning": {
+        "en": "お伺いしたく、ご連絡いたしました = I am writing because I would like to ask; clear and politely humble.",
+        "ms": "お伺いしたく、ご連絡いたしました = saya menghubungi anda kerana ingin bertanya; jelas dan merendah diri dengan sopan."
+       },
+       "register": "right",
+       "why": {
+        "en": "Says the reason for the email in one polite line, with a humble verb (伺う).",
+        "ms": "Menyatakan tujuan e-mel dalam satu baris yang sopan, dengan kata kerja merendah diri (伺う)."
+       }
+      },
+      {
+       "text": "センサーの値段、ちょっと聞きたいんだけど。",
+       "meaning": {
+        "en": "聞きたいんだけど = I kind of want to ask; spoken, plain form, too casual for business.",
+        "ms": "聞きたいんだけど = saya nak tanya sikit; bentuk biasa lisan, terlalu santai untuk urusan perniagaan."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Plain form and んだけど are chat style. A new supplier expects です/ます and keigo.",
+        "ms": "Bentuk biasa dan んだけど ialah gaya sembang. Pembekal baharu menjangkakan です/ます dan keigo."
+       }
+      },
+      {
+       "text": "温度センサーの価格および納期につきまして、謹んでお伺い申し上げたく、恐れながらご連絡させていただいた次第でございます。",
+       "meaning": {
+        "en": "謹んで…恐れながら…次第でございます = humble words piled up; the simple question gets lost.",
+        "ms": "謹んで…恐れながら…次第でございます = kata merendah diri bertimbun; soalan yang mudah tenggelam."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Four humble expressions in one sentence. It sounds nervous, and the reader has to dig for the point.",
+        "ms": "Empat ungkapan merendah diri dalam satu ayat. Ia kedengaran gugup, dan pembaca terpaksa mencari maksudnya."
+       }
+      }
+     ]
+    },
+    {
+     "id": "request",
+     "part": "request",
+     "options": [
+      {
+       "text": "お手数ですが、50個の場合の価格と納期を教えていただけますでしょうか。",
+       "meaning": {
+        "en": "教えていただけますでしょうか = could you kindly tell me; a soft, polite request to an outside company.",
+        "ms": "教えていただけますでしょうか = bolehkah anda beritahu saya; permintaan lembut dan sopan kepada syarikat luar."
+       },
+       "register": "right",
+       "why": {
+        "en": "お手数ですが softens the request, and it says exactly what you need: price and delivery time for 50.",
+        "ms": "お手数ですが melembutkan permintaan, dan ia menyatakan dengan tepat apa yang anda perlukan: harga dan tempoh untuk 50 unit."
+       }
+      },
+      {
+       "text": "50個だといくら？いつ届く？",
+       "meaning": {
+        "en": "いくら？いつ届く？ = how much? when will it come?; plain questions, fine with friends only.",
+        "ms": "いくら？いつ届く？ = berapa? bila sampai?; soalan bentuk biasa, hanya sesuai dengan kawan."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Two short plain questions sound abrupt and too casual to a supplier you have never used.",
+        "ms": "Dua soalan pendek bentuk biasa kedengaran kasar dan terlalu santai kepada pembekal baharu."
+       }
+      },
+      {
+       "text": "50個の場合の価格と納期につきまして、ご教示賜りますよう伏してお願い申し上げます。",
+       "meaning": {
+        "en": "伏してお願い申し上げます = I beg you, bowing low; far too humble for a price question.",
+        "ms": "伏してお願い申し上げます = saya merayu dengan tunduk; terlalu merendah diri untuk soalan harga."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "伏して (bowing low) is for very serious requests. For a simple price enquiry it sounds over the top.",
+        "ms": "伏して (tunduk) untuk permintaan yang sangat serius. Untuk soalan harga yang mudah ia berlebihan."
+       }
+      }
+     ]
+    },
+    {
+     "id": "close",
+     "part": "closing",
+     "options": [
+      {
+       "text": "どうぞよろしくお願いいたします。",
+       "meaning": {
+        "en": "よろしくお願いいたします = thank you in advance, please treat this kindly; the standard business close.",
+        "ms": "よろしくお願いいたします = terima kasih terlebih dahulu; penutup perniagaan yang biasa."
+       },
+       "register": "right",
+       "why": {
+        "en": "The standard polite close for a business email. It fits a first contact.",
+        "ms": "Penutup sopan yang biasa untuk e-mel perniagaan. Ia sesuai untuk hubungan pertama."
+       }
+      },
+      {
+       "text": "じゃ、よろしくね！",
+       "meaning": {
+        "en": "じゃ、よろしくね = OK then, thanks; friendly chat close, too casual for a new supplier.",
+        "ms": "じゃ、よろしくね = okey, terima kasih; penutup sembang yang mesra, terlalu santai untuk pembekal baharu."
+       },
+       "register": "casual",
+       "why": {
+        "en": "じゃ and よろしくね are what you say to a friend, not to a company you are contacting for the first time.",
+        "ms": "じゃ dan よろしくね diucapkan kepada kawan, bukan kepada syarikat yang baru dihubungi."
+       }
+      },
+      {
+       "text": "末筆ながら、貴社のますますのご発展を心よりお祈り申し上げます。",
+       "meaning": {
+        "en": "末筆ながら…お祈り申し上げます = finally, I pray for your growth; a letter ending, too grand here.",
+        "ms": "末筆ながら…お祈り申し上げます = akhir kata, saya doakan syarikat anda maju; penutup surat, terlalu besar di sini."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "This formal letter ending is too grand for a short enquiry, and it leaves out よろしくお願いいたします.",
+        "ms": "Penutup surat formal ini terlalu besar untuk pertanyaan ringkas, dan ia tidak menyebut よろしくお願いいたします."
+       }
+      }
+     ]
+    }
+   ],
+   "write": {
+    "part": "request",
+    "task": {
+     "en": "Write the request yourself: ask for the price and delivery time for 50 units, and ask for a reply by Friday.",
+     "ms": "Tulis permintaan sendiri: minta harga dan tempoh penghantaran untuk 50 unit, dan minta jawapan sebelum Jumaat."
+    },
+    "models": {
+     "2": "50個の価格と納期を教えていただけますか。金曜日までに返事をいただけるとうれしいです。",
+     "3": "お手数ですが、50個の場合の価格と納期を教えていただけますでしょうか。金曜日までにご回答いただけますと助かります。",
+     "4": "恐れ入りますが、50個を発注する場合の単価と納期をお知らせいただけますでしょうか。社内の発注手続きのため、今週金曜日までにご回答いただけますと幸いです。"
+    }
+   }
+  },
+  {
+   "id": "ja-confirm",
+   "band": 2,
+   "topic": {
+    "en": "Confirm a meeting",
+    "ja": "打ち合わせを確認する",
+    "ms": "Mengesahkan mesyuarat"
+   },
+   "brief": {
+    "who": {
+     "en": "Tanaka-san, an engineer at the head office of Tsubame Components in Japan. Tanaka-san visits your Penang plant next week.",
+     "ms": "Tanaka-san, jurutera di ibu pejabat Tsubame Components di Jepun. Tanaka-san akan melawat kilang anda di Pulau Pinang minggu depan."
+    },
+    "why": {
+     "en": "You want to confirm the time, the room and the topic of next Tuesday's meeting.",
+     "ms": "Anda mahu mengesahkan masa, bilik dan topik mesyuarat pada hari Selasa depan."
+    },
+    "relationship": {
+     "en": "A colleague in the same group of companies: polite (です/ます) but not formal keigo. Use さん.",
+     "ms": "Rakan sekerja dalam kumpulan syarikat yang sama: sopan (です/ます) tetapi bukan keigo formal. Gunakan さん."
+    }
+   },
+   "subject": "来週火曜日の打ち合わせの確認",
+   "body": "田中さん\n\n{{open}}\nペナン工場のリムです。\n{{purpose}}\n・日時：来週火曜日　10:00〜11:30\n・場所：ペナン工場2階　会議室A\n・内容：新しい生産ラインのスケジュール\n{{request}}\n{{close}}\n\nリム・ウェイリン\nTsubame Components Malaysia　生産管理部",
+   "gaps": [
+    {
+     "id": "open",
+     "part": "opening",
+     "options": [
+      {
+       "text": "お疲れ様です。",
+       "meaning": {
+        "en": "お疲れ様です = hello, thanks for your work; the usual greeting between colleagues in one company.",
+        "ms": "お疲れ様です = salam, terima kasih atas usaha anda; sapaan biasa antara rakan sekerja dalam satu syarikat."
+       },
+       "register": "right",
+       "why": {
+        "en": "お疲れ様です is the normal greeting in emails inside the same company or group.",
+        "ms": "お疲れ様です ialah sapaan biasa dalam e-mel di dalam syarikat atau kumpulan yang sama."
+       }
+      },
+      {
+       "text": "やあ、元気？",
+       "meaning": {
+        "en": "やあ、元気？ = hey, how are you?; a greeting for friends, too casual in a work email.",
+        "ms": "やあ、元気？ = hai, apa khabar?; sapaan untuk kawan, terlalu santai dalam e-mel kerja."
+       },
+       "register": "casual",
+       "why": {
+        "en": "やあ and plain 元気？ are for friends. Even with a colleague, a work email needs です/ます.",
+        "ms": "やあ dan 元気？ bentuk biasa untuk kawan. Walaupun dengan rakan sekerja, e-mel kerja perlukan です/ます."
+       }
+      },
+      {
+       "text": "いつも格別のご高配を賜り、誠にありがとうございます。",
+       "meaning": {
+        "en": "格別のご高配を賜り = thank you for your special kindness; a line for outside customers, not colleagues.",
+        "ms": "格別のご高配を賜り = terima kasih atas budi baik yang istimewa; ayat untuk pelanggan luar, bukan rakan sekerja."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "This set phrase is for customers and outside companies. To a colleague in your own group it sounds distant.",
+        "ms": "Ungkapan tetap ini untuk pelanggan dan syarikat luar. Kepada rakan sekerja dalam kumpulan sendiri ia terasa jauh."
+       }
+      }
+     ]
+    },
+    {
+     "id": "purpose",
+     "part": "purpose",
+     "options": [
+      {
+       "text": "来週の打ち合わせについて、確認のためご連絡しました。",
+       "meaning": {
+        "en": "確認のためご連絡しました = I am writing to confirm; clear and polite for a colleague.",
+        "ms": "確認のためご連絡しました = saya menghubungi untuk mengesahkan; jelas dan sopan untuk rakan sekerja."
+       },
+       "register": "right",
+       "why": {
+        "en": "Says the purpose in the first line, in polite です/ます style that suits a colleague.",
+        "ms": "Menyatakan tujuan dalam baris pertama, dalam gaya sopan です/ます yang sesuai untuk rakan sekerja."
+       }
+      },
+      {
+       "text": "来週の打ち合わせのことだけど、確認ね。",
+       "meaning": {
+        "en": "だけど…確認ね = about that, just checking; spoken plain style, too casual for an email.",
+        "ms": "だけど…確認ね = tentang itu, nak sahkan saja; gaya lisan bentuk biasa, terlalu santai untuk e-mel."
+       },
+       "register": "casual",
+       "why": {
+        "en": "だけど and ね with no です/ます read like a chat message, not a work email.",
+        "ms": "だけど dan ね tanpa です/ます terbaca seperti mesej sembang, bukan e-mel kerja."
+       }
+      },
+      {
+       "text": "来週の打ち合わせの件につきまして、念のためご確認させていただきたく、ご連絡を差し上げました。",
+       "meaning": {
+        "en": "ご確認させていただきたく…差し上げました = humble forms stacked; too heavy for a quick check with a colleague.",
+        "ms": "ご確認させていただきたく…差し上げました = bentuk merendah diri bertimbun; terlalu berat untuk semakan ringkas dengan rakan sekerja."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Three humble forms for a simple check. With a colleague it sounds stiff and far too formal.",
+        "ms": "Tiga bentuk merendah diri untuk semakan yang mudah. Dengan rakan sekerja ia kedengaran kaku dan terlalu formal."
+       }
+      }
+     ]
+    },
+    {
+     "id": "request",
+     "part": "request",
+     "options": [
+      {
+       "text": "変更があれば、お知らせください。",
+       "meaning": {
+        "en": "お知らせください = please let me know; a polite, clear request between colleagues.",
+        "ms": "お知らせください = sila beritahu saya; permintaan yang sopan dan jelas antara rakan sekerja."
+       },
+       "register": "right",
+       "why": {
+        "en": "Short and polite: the reader knows to reply only if something changes.",
+        "ms": "Ringkas dan sopan: pembaca tahu perlu membalas hanya jika ada perubahan."
+       }
+      },
+      {
+       "text": "なんか変わったら言って。",
+       "meaning": {
+        "en": "言って = tell me (plain て-form order); fine with a friend, too casual at work.",
+        "ms": "言って = beritahu saya (arahan bentuk て biasa); sesuai dengan kawan, terlalu santai di tempat kerja."
+       },
+       "register": "casual",
+       "why": {
+        "en": "The plain て-form 言って is a friend's request. In a work email it sounds careless.",
+        "ms": "Bentuk て biasa 言って ialah permintaan antara kawan. Dalam e-mel kerja ia kedengaran sambil lewa."
+       }
+      },
+      {
+       "text": "万が一ご変更等ございました際には、ご一報賜れますと幸甚に存じます。",
+       "meaning": {
+        "en": "ご一報賜れますと幸甚に存じます = I would be most grateful for word; far too formal for a colleague.",
+        "ms": "ご一報賜れますと幸甚に存じます = saya amat berterima kasih jika dimaklumkan; terlalu formal untuk rakan sekerja."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "賜る and 幸甚に存じます are top-level keigo. For a colleague's possible change of plan it is too much.",
+        "ms": "賜る dan 幸甚に存じます ialah keigo tahap tertinggi. Untuk kemungkinan perubahan rancangan rakan sekerja ia berlebihan."
+       }
+      }
+     ]
+    },
+    {
+     "id": "close",
+     "part": "closing",
+     "options": [
+      {
+       "text": "よろしくお願いします。",
+       "meaning": {
+        "en": "よろしくお願いします = thanks, I'm counting on you; the usual close between colleagues.",
+        "ms": "よろしくお願いします = terima kasih, saya harap kerjasama anda; penutup biasa antara rakan sekerja."
+       },
+       "register": "right",
+       "why": {
+        "en": "The normal close inside a company. いたします is also fine, but します is enough here.",
+        "ms": "Penutup biasa di dalam syarikat. いたします juga boleh, tetapi します sudah cukup di sini."
+       }
+      },
+      {
+       "text": "じゃあね！",
+       "meaning": {
+        "en": "じゃあね = see you; a goodbye to friends, too casual to end a work email.",
+        "ms": "じゃあね = jumpa lagi; ucapan selamat tinggal kepada kawan, terlalu santai untuk menutup e-mel kerja."
+       },
+       "register": "casual",
+       "why": {
+        "en": "じゃあね is a spoken goodbye to friends. A work email still ends with よろしくお願いします.",
+        "ms": "じゃあね ialah ucapan selamat tinggal lisan kepada kawan. E-mel kerja tetap ditutup dengan よろしくお願いします."
+       }
+      },
+      {
+       "text": "ご多忙のところ誠に恐縮ではございますが、何卒よろしくお願い申し上げます。",
+       "meaning": {
+        "en": "誠に恐縮ではございますが = I am truly sorry to trouble you; too apologetic for a simple confirmation.",
+        "ms": "誠に恐縮ではございますが = saya benar-benar segan menyusahkan anda; terlalu memohon maaf untuk pengesahan mudah."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "You are not asking for a big favour, so the deep apology and 申し上げます feel stiff with a colleague.",
+        "ms": "Anda tidak meminta pertolongan besar, jadi permohonan maaf yang dalam dan 申し上げます terasa kaku dengan rakan sekerja."
+       }
+      }
+     ]
+    }
+   ],
+   "write": {
+    "part": "purpose",
+    "task": {
+     "en": "Write the opening lines yourself: greet Tanaka-san, say who you are, and say this email confirms next Tuesday's meeting.",
+     "ms": "Tulis baris pembuka sendiri: sapa Tanaka-san, nyatakan siapa anda, dan katakan e-mel ini untuk mengesahkan mesyuarat Selasa depan."
+    },
+    "models": {
+     "2": "田中さん、お疲れ様です。ペナン工場のリムです。来週火曜日の打ち合わせについて確認します。",
+     "3": "田中さん、お疲れ様です。ペナン工場のリムです。来週火曜日の打ち合わせについて、詳細を確認させてください。",
+     "4": "田中さん、お疲れ様です。ペナン工場のリムです。来週のご出張に合わせて予定している打ち合わせについて、日時と場所を下記のとおり確認させていただきます。"
+    }
+   }
+  },
+  {
+   "id": "ja-thanks",
+   "band": 2,
+   "topic": {
+    "en": "Say thank you",
+    "ja": "お礼を伝える",
+    "ms": "Mengucapkan terima kasih"
+   },
+   "brief": {
+    "who": {
+     "en": "Nakamura-san, a senior quality engineer at the Aozora Electronics head office in Osaka, who trained you last week.",
+     "ms": "Nakamura-san, jurutera kualiti kanan di ibu pejabat Aozora Electronics di Osaka, yang melatih anda minggu lepas."
+    },
+    "why": {
+     "en": "You are back in Malaysia after a one-week training in Osaka and want to thank Nakamura-san.",
+     "ms": "Anda sudah pulang ke Malaysia selepas latihan seminggu di Osaka dan mahu berterima kasih kepada Nakamura-san."
+    },
+    "relationship": {
+     "en": "A senior colleague in your own company: warm and polite. Use さん.",
+     "ms": "Rakan sekerja kanan dalam syarikat sendiri: mesra dan sopan. Gunakan さん."
+    }
+   },
+   "subject": "大阪での研修のお礼",
+   "body": "中村さん\n\n{{open}}\nAozora Electronicsマレーシアのハフィズです。\n{{purpose}}\n工場の見学や品質管理の説明は、とても分かりやすかったです。{{softener}}\nマレーシアに戻ってから、チームに研修の内容を共有しました。\n{{close}}\n\nハフィズ・ラーマン\nAozora Electronics Malaysia Sdn Bhd　品質管理部",
+   "gaps": [
+    {
+     "id": "open",
+     "part": "opening",
+     "options": [
+      {
+       "text": "お疲れ様です。",
+       "meaning": {
+        "en": "お疲れ様です = hello, thanks for your work; the standard greeting to a colleague in your company.",
+        "ms": "お疲れ様です = salam, terima kasih atas usaha anda; sapaan biasa kepada rakan sekerja dalam syarikat."
+       },
+       "register": "right",
+       "why": {
+        "en": "The usual greeting inside the company, polite enough for a senior colleague.",
+        "ms": "Sapaan biasa di dalam syarikat, cukup sopan untuk rakan sekerja kanan."
+       }
+      },
+      {
+       "text": "どうも〜！",
+       "meaning": {
+        "en": "どうも〜 = hi there; a light spoken greeting, too casual to a senior colleague.",
+        "ms": "どうも〜 = hai; sapaan lisan yang ringan, terlalu santai kepada rakan sekerja kanan."
+       },
+       "register": "casual",
+       "why": {
+        "en": "どうも with 〜 and ！ is chat style. It does not show respect to a senior colleague.",
+        "ms": "どうも dengan 〜 dan ！ ialah gaya sembang. Ia tidak menunjukkan hormat kepada rakan sekerja kanan."
+       }
+      },
+      {
+       "text": "謹啓　中村様におかれましては、ますますご健勝のこととお慶び申し上げます。",
+       "meaning": {
+        "en": "謹啓…お慶び申し上げます = a very formal letter opening; cold and distant for a colleague who trained you.",
+        "ms": "謹啓…お慶び申し上げます = pembuka surat yang sangat formal; dingin dan jauh untuk rakan sekerja yang melatih anda."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "謹啓 and におかれましては are for formal letters to important outsiders. Here they make the thanks feel cold.",
+        "ms": "謹啓 dan におかれましては untuk surat formal kepada orang luar yang penting. Di sini ia membuat ucapan terima kasih terasa dingin."
+       }
+      }
+     ]
+    },
+    {
+     "id": "purpose",
+     "part": "purpose",
+     "options": [
+      {
+       "text": "先週の研修では大変お世話になり、ありがとうございました。",
+       "meaning": {
+        "en": "大変お世話になり = you took such good care of me; the natural way to thank someone for help.",
+        "ms": "大変お世話になり = anda telah banyak membantu saya; cara biasa berterima kasih atas bantuan."
+       },
+       "register": "right",
+       "why": {
+        "en": "お世話になりました is the natural thank-you after someone helped you, and it names the training.",
+        "ms": "お世話になりました ialah ucapan terima kasih yang biasa selepas dibantu, dan ia menyebut latihan itu."
+       }
+      },
+      {
+       "text": "先週はありがとね！",
+       "meaning": {
+        "en": "ありがとね = thanks!; friendly and short, too casual for a senior colleague.",
+        "ms": "ありがとね = terima kasih!; mesra dan ringkas, terlalu santai untuk rakan sekerja kanan."
+       },
+       "register": "casual",
+       "why": {
+        "en": "ありがとね is how you thank a friend. A senior colleague expects ありがとうございました.",
+        "ms": "ありがとね cara berterima kasih kepada kawan. Rakan sekerja kanan menjangkakan ありがとうございました."
+       }
+      },
+      {
+       "text": "先週の研修におきましては、一方ならぬご厚情を賜り、感謝の念に堪えません。",
+       "meaning": {
+        "en": "感謝の念に堪えません = I cannot contain my gratitude; speech-like and too grand for a colleague.",
+        "ms": "感謝の念に堪えません = saya tidak dapat menahan rasa syukur; seperti ucapan rasmi, terlalu besar untuk rakan sekerja."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "These phrases suit a formal speech. In an email to a colleague they sound unnatural.",
+        "ms": "Ungkapan ini sesuai untuk ucapan rasmi. Dalam e-mel kepada rakan sekerja ia kedengaran tidak asli."
+       }
+      }
+     ]
+    },
+    {
+     "id": "softener",
+     "part": "softener",
+     "options": [
+      {
+       "text": "特に、毎日質問に丁寧に答えていただき、本当に助かりました。",
+       "meaning": {
+        "en": "答えていただき = you kindly answered (for me); warm, specific thanks with the right respect.",
+        "ms": "答えていただき = anda sudi menjawab (untuk saya); terima kasih yang mesra dan khusus dengan hormat yang betul."
+       },
+       "register": "right",
+       "why": {
+        "en": "A specific detail makes the thanks sincere, and ていただく shows respect for the help.",
+        "ms": "Butiran khusus membuat ucapan terima kasih ikhlas, dan ていただく menunjukkan hormat atas bantuan itu."
+       }
+      },
+      {
+       "text": "毎日いろいろ答えてくれて、マジ助かった！",
+       "meaning": {
+        "en": "マジ助かった = it really saved me (slang); マジ is young people's slang, too casual here.",
+        "ms": "マジ助かった = betul-betul membantu (slanga); マジ ialah slanga orang muda, terlalu santai di sini."
+       },
+       "register": "casual",
+       "why": {
+        "en": "マジ is slang, and the plain past 助かった is chat style. Not for a senior colleague.",
+        "ms": "マジ ialah slanga, dan bentuk lampau biasa 助かった ialah gaya sembang. Bukan untuk rakan sekerja kanan."
+       }
+      },
+      {
+       "text": "とりわけ、連日にわたり拙い質問にもご懇切丁寧にご回答賜りましたこと、衷心より御礼申し上げます。",
+       "meaning": {
+        "en": "衷心より御礼申し上げます = I thank you from the bottom of my heart; too formal for a warm note.",
+        "ms": "衷心より御礼申し上げます = saya berterima kasih dari lubuk hati; terlalu formal untuk nota yang mesra."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Stacked formal words (拙い, ご懇切丁寧, 賜る, 衷心より) make a friendly thank-you sound like a ceremony.",
+        "ms": "Kata formal yang bertimbun (拙い, ご懇切丁寧, 賜る, 衷心より) membuat terima kasih yang mesra terdengar seperti upacara."
+       }
+      }
+     ]
+    },
+    {
+     "id": "close",
+     "part": "closing",
+     "options": [
+      {
+       "text": "また何かありましたら、よろしくお願いします。",
+       "meaning": {
+        "en": "また何かありましたら = if anything comes up again; keeps the relationship open, politely.",
+        "ms": "また何かありましたら = jika ada apa-apa lagi; mengekalkan hubungan dengan sopan."
+       },
+       "register": "right",
+       "why": {
+        "en": "A polite, warm close that leaves the door open for future help.",
+        "ms": "Penutup yang sopan dan mesra, membuka ruang untuk bantuan pada masa depan."
+       }
+      },
+      {
+       "text": "またね〜！",
+       "meaning": {
+        "en": "またね〜 = see you!; a friend's goodbye, too casual to end this email.",
+        "ms": "またね〜 = jumpa lagi!; ucapan kepada kawan, terlalu santai untuk menutup e-mel ini."
+       },
+       "register": "casual",
+       "why": {
+        "en": "またね is spoken goodbye between friends, not a close for a work email to a senior.",
+        "ms": "またね ialah ucapan selamat tinggal antara kawan, bukan penutup e-mel kerja kepada orang kanan."
+       }
+      },
+      {
+       "text": "今後とも変わらぬご指導ご鞭撻のほど、伏してお願い申し上げます。",
+       "meaning": {
+        "en": "伏してお願い申し上げます = I humbly beg, bowing low; much too heavy for a colleague.",
+        "ms": "伏してお願い申し上げます = saya merayu dengan tunduk; terlalu berat untuk rakan sekerja."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "伏して is for very serious requests. Here it turns a friendly thank-you into a formal plea.",
+        "ms": "伏して untuk permintaan yang sangat serius. Di sini ia menukar terima kasih yang mesra menjadi rayuan formal."
+       }
+      }
+     ]
+    }
+   ],
+   "write": {
+    "part": "purpose",
+    "task": {
+     "en": "Write the thank-you lines yourself: thank Nakamura-san for last week's training and name one thing that helped.",
+     "ms": "Tulis ucapan terima kasih sendiri: berterima kasih kepada Nakamura-san atas latihan minggu lepas dan sebut satu perkara yang membantu."
+    },
+    "models": {
+     "2": "先週の研修、ありがとうございました。工場の見学がとても役に立ちました。",
+     "3": "先週の研修では大変お世話になり、ありがとうございました。特に工場見学で、検査の流れがよく分かりました。",
+     "4": "先週の研修では大変お世話になり、誠にありがとうございました。とりわけ検査工程を実際に拝見できたことで、マニュアルだけでは分からなかった点が理解でき、大変勉強になりました。"
+    }
+   }
+  },
+  {
+   "id": "ja-follow-up",
+   "band": 3,
+   "topic": {
+    "en": "Follow up on a late reply",
+    "ja": "返事の催促をする",
+    "ms": "Menyusul jawapan yang lewat"
+   },
+   "brief": {
+    "who": {
+     "en": "Suzuki-sama, a sales representative at Hoshizora Trading, a Japanese supplier you buy from often.",
+     "ms": "Suzuki-sama, wakil jualan di Hoshizora Trading, pembekal Jepun yang selalu anda beli barang."
+    },
+    "why": {
+     "en": "On 3 March you asked for a quotation for packaging film. There is no reply yet, and you need it for an internal meeting next Wednesday.",
+     "ms": "Pada 3 Mac anda meminta sebut harga untuk filem pembungkusan. Belum ada jawapan, dan anda perlukannya untuk mesyuarat dalaman Rabu depan."
+    },
+    "relationship": {
+     "en": "A regular outside supplier: friendly and polite, but you need action. Use 様.",
+     "ms": "Pembekal luar yang tetap: mesra dan sopan, tetapi anda perlukan tindakan. Gunakan 様."
+    }
+   },
+   "subject": "【再送】包装フィルムのお見積りについて",
+   "body": "Hoshizora Trading株式会社\n営業部　鈴木様\n\n{{open}}\nKenari Foodsのシティです。\n{{purpose}}3月3日に、お見積りをお願いするメールをお送りしました。\n{{softener}}\n{{request}}\n{{close}}\n\nシティ・ラヒム\nKenari Foods Sdn Bhd　購買部",
+   "gaps": [
+    {
+     "id": "open",
+     "part": "opening",
+     "options": [
+      {
+       "text": "いつもお世話になっております。",
+       "meaning": {
+        "en": "いつもお世話になっております = thank you for your continued support; the standard opener to outside contacts.",
+        "ms": "いつもお世話になっております = terima kasih atas sokongan berterusan; pembuka biasa kepada kenalan luar."
+       },
+       "register": "right",
+       "why": {
+        "en": "The normal first line to a company you deal with regularly.",
+        "ms": "Baris pertama yang biasa kepada syarikat yang selalu berurusan dengan anda."
+       }
+      },
+      {
+       "text": "どうも、お疲れ〜。",
+       "meaning": {
+        "en": "お疲れ〜 = hi, good work (short, spoken); for close teammates, not an outside supplier.",
+        "ms": "お疲れ〜 = hai, kerja bagus (ringkas, lisan); untuk rakan pasukan rapat, bukan pembekal luar."
+       },
+       "register": "casual",
+       "why": {
+        "en": "The short お疲れ〜 is for close colleagues inside a company. To a supplier it sounds too familiar.",
+        "ms": "お疲れ〜 yang ringkas untuk rakan sekerja rapat dalam syarikat. Kepada pembekal ia terlalu mesra."
+       }
+      },
+      {
+       "text": "平素は格別のご高配を賜り、衷心より厚く御礼申し上げます。",
+       "meaning": {
+        "en": "衷心より厚く御礼申し上げます = my deepest heartfelt thanks; too grand for a routine reminder.",
+        "ms": "衷心より厚く御礼申し上げます = terima kasih yang paling mendalam; terlalu besar untuk peringatan biasa."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Formal set phrases plus 衷心より are for ceremonies or big clients. For a quick follow-up it is too much.",
+        "ms": "Ungkapan formal ditambah 衷心より untuk majlis atau pelanggan besar. Untuk susulan ringkas ia berlebihan."
+       }
+      }
+     ]
+    },
+    {
+     "id": "purpose",
+     "part": "purpose",
+     "options": [
+      {
+       "text": "包装フィルムのお見積りの件でご連絡いたしました。",
+       "meaning": {
+        "en": "の件でご連絡いたしました = I am writing about the matter of; names the topic politely and clearly.",
+        "ms": "の件でご連絡いたしました = saya menghubungi anda tentang perkara; menyebut topik dengan sopan dan jelas."
+       },
+       "register": "right",
+       "why": {
+        "en": "Names the topic at once, in the usual polite pattern 〜の件でご連絡いたしました.",
+        "ms": "Menyebut topik dengan segera, dengan pola sopan biasa 〜の件でご連絡いたしました."
+       }
+      },
+      {
+       "text": "見積りの件なんだけど、",
+       "meaning": {
+        "en": "なんだけど = about that... (spoken); plain style, too casual for a supplier.",
+        "ms": "なんだけど = tentang itu... (lisan); gaya biasa, terlalu santai untuk pembekal."
+       },
+       "register": "casual",
+       "why": {
+        "en": "なんだけど is spoken plain style. It also mixes badly with the polite お送りしました that follows.",
+        "ms": "なんだけど ialah gaya lisan biasa. Ia juga janggal dengan お送りしました yang sopan selepasnya."
+       }
+      },
+      {
+       "text": "包装フィルムのお見積りの件につきまして、改めてご連絡を差し上げさせていただきました。",
+       "meaning": {
+        "en": "差し上げさせていただきました = two humble forms joined; awkward and over-humble.",
+        "ms": "差し上げさせていただきました = dua bentuk merendah diri digabung; janggal dan terlalu merendah diri."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "差し上げる and させていただく together pile up humility. One humble form (いたしました) is enough.",
+        "ms": "差し上げる dan させていただく bersama menimbun kerendahan diri. Satu bentuk (いたしました) sudah cukup."
+       }
+      }
+     ]
+    },
+    {
+     "id": "softener",
+     "part": "softener",
+     "options": [
+      {
+       "text": "お忙しいところ恐れ入りますが、その後いかがでしょうか。",
+       "meaning": {
+        "en": "その後いかがでしょうか = how are things going since then?; a gentle reminder without blame.",
+        "ms": "その後いかがでしょうか = bagaimana perkembangannya sejak itu?; peringatan lembut tanpa menyalahkan."
+       },
+       "register": "right",
+       "why": {
+        "en": "A cushion phrase plus a soft question reminds the reader without making them feel blamed.",
+        "ms": "Ungkapan pelapik dan soalan lembut mengingatkan pembaca tanpa membuatnya rasa disalahkan."
+       }
+      },
+      {
+       "text": "まだ返事来てないけど、どうなってる？",
+       "meaning": {
+        "en": "どうなってる？ = what's happening?; plain and impatient, sounds rude to a supplier.",
+        "ms": "どうなってる？ = apa jadi?; bentuk biasa dan tidak sabar, kedengaran kasar kepada pembekal."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Plain form plus まだ返事来てない sounds impatient, almost like a complaint.",
+        "ms": "Bentuk biasa ditambah まだ返事来てない kedengaran tidak sabar, hampir seperti aduan."
+       }
+      },
+      {
+       "text": "ご多忙の折、誠に恐縮至極に存じますが、その後のご進捗はいかがでございましょうか。",
+       "meaning": {
+        "en": "恐縮至極に存じます = I am extremely sorry to trouble you; too heavy for a routine chase.",
+        "ms": "恐縮至極に存じます = saya amat segan menyusahkan anda; terlalu berat untuk susulan biasa."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "恐縮至極 and でございましょうか are very heavy. The gentle reminder gets lost in apology.",
+        "ms": "恐縮至極 dan でございましょうか sangat berat. Peringatan yang lembut hilang dalam permohonan maaf."
+       }
+      }
+     ]
+    },
+    {
+     "id": "request",
+     "part": "request",
+     "options": [
+      {
+       "text": "来週水曜日の社内会議で使いたいので、火曜日までにお送りいただけますでしょうか。",
+       "meaning": {
+        "en": "火曜日までに = by Tuesday (deadline); までに gives the last day, and the reason makes it fair.",
+        "ms": "火曜日までに = sebelum atau pada Selasa (tarikh akhir); までに menyatakan hari terakhir, dan sebabnya munasabah."
+       },
+       "register": "right",
+       "why": {
+        "en": "Clear deadline with までに, a reason, and a polite request form.",
+        "ms": "Tarikh akhir yang jelas dengan までに, ada sebab, dan bentuk permintaan yang sopan."
+       }
+      },
+      {
+       "text": "火曜までに送ってくれる？",
+       "meaning": {
+        "en": "送ってくれる？ = can you send it?; plain request for friends, too casual for a supplier.",
+        "ms": "送ってくれる？ = boleh hantar?; permintaan bentuk biasa untuk kawan, terlalu santai untuk pembekal."
+       },
+       "register": "casual",
+       "why": {
+        "en": "てくれる？ is a friend's request, and there is no reason for the date.",
+        "ms": "てくれる？ ialah permintaan antara kawan, dan tiada sebab diberi untuk tarikh itu."
+       }
+      },
+      {
+       "text": "来週水曜日の社内会議にて使用させていただきたく、火曜日までにご送付賜れますよう、何卒お願い申し上げる次第でございます。",
+       "meaning": {
+        "en": "賜れますよう…次第でございます = top keigo stacked; the deadline is buried in the long sentence.",
+        "ms": "賜れますよう…次第でございます = keigo tertinggi bertimbun; tarikh akhir tenggelam dalam ayat panjang."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Too many formal endings in one sentence. A regular supplier would find it stiff and hard to read.",
+        "ms": "Terlalu banyak penutup formal dalam satu ayat. Pembekal tetap akan rasa ia kaku dan sukar dibaca."
+       }
+      }
+     ]
+    },
+    {
+     "id": "close",
+     "part": "closing",
+     "options": [
+      {
+       "text": "どうぞよろしくお願いいたします。",
+       "meaning": {
+        "en": "よろしくお願いいたします = thank you in advance; the standard polite close to a supplier.",
+        "ms": "よろしくお願いいたします = terima kasih terlebih dahulu; penutup sopan biasa kepada pembekal."
+       },
+       "register": "right",
+       "why": {
+        "en": "The usual business close. It keeps the tone friendly after the reminder.",
+        "ms": "Penutup perniagaan yang biasa. Ia mengekalkan nada mesra selepas peringatan."
+       }
+      },
+      {
+       "text": "よろしく！",
+       "meaning": {
+        "en": "よろしく！ = thanks! (short); the clipped form is too casual for a business email.",
+        "ms": "よろしく！ = terima kasih! (ringkas); bentuk pendek ini terlalu santai untuk e-mel perniagaan."
+       },
+       "register": "casual",
+       "why": {
+        "en": "よろしく alone, with ！, is chat style between friends.",
+        "ms": "よろしく sahaja, dengan ！, ialah gaya sembang antara kawan."
+       }
+      },
+      {
+       "text": "重ね重ね恐縮ではございますが、何卒よろしくお願い申し上げます。",
+       "meaning": {
+        "en": "重ね重ね恐縮ではございますが = sorry again and again; adds another apology the email does not need.",
+        "ms": "重ね重ね恐縮ではございますが = maaf berulang kali; menambah permohonan maaf yang tidak perlu."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "You already softened the request once. Apologising again sounds stiff and weakens the reminder.",
+        "ms": "Anda sudah melembutkan permintaan sekali. Memohon maaf lagi kedengaran kaku dan melemahkan peringatan."
+       }
+      }
+     ]
+    }
+   ],
+   "write": {
+    "part": "request",
+    "task": {
+     "en": "Write the request yourself: ask for the quotation by Tuesday and say why the date matters.",
+     "ms": "Tulis permintaan sendiri: minta sebut harga sebelum Selasa dan nyatakan kenapa tarikh itu penting."
+    },
+    "models": {
+     "2": "火曜日までにお見積りを送っていただけますか。水曜日の会議で使いたいです。",
+     "3": "お手数ですが、火曜日までにお見積りをお送りいただけますでしょうか。水曜日の社内会議で発注先を決める予定です。",
+     "4": "誠に恐れ入りますが、火曜日までにお見積りをお送りいただくことは可能でしょうか。水曜日の社内会議で発注先を決定する予定のため、それまでに内容を確認できますと大変助かります。"
+    }
+   }
+  },
+  {
+   "id": "ja-change",
+   "band": 3,
+   "topic": {
+    "en": "Request a change",
+    "ja": "変更をお願いする",
+    "ms": "Meminta perubahan"
+   },
+   "brief": {
+    "who": {
+     "en": "Ito-sama, a sales representative at Tsubame Components in Japan, who supplies parts to your plant.",
+     "ms": "Ito-sama, wakil jualan di Tsubame Components di Jepun, yang membekalkan alat ganti kepada kilang anda."
+    },
+    "why": {
+     "en": "Your new production line will be installed one week late, so you want the parts due on 15 April delivered on 22 April instead.",
+     "ms": "Barisan pengeluaran baharu anda akan dipasang seminggu lewat, jadi anda mahu alat ganti yang dijadualkan pada 15 April dihantar pada 22 April."
+    },
+    "relationship": {
+     "en": "An outside supplier: polite, and you are asking a favour that causes them work. Use 様.",
+     "ms": "Pembekal luar: sopan, dan anda meminta bantuan yang menyusahkan mereka. Gunakan 様."
+    }
+   },
+   "subject": "4月15日納品分の納期変更のお願い",
+   "body": "Tsubame Components株式会社\n営業部　伊藤様\n\n{{open}}\nAozora Electronicsマレーシアのカビタです。\n{{purpose}}\n当社の新しい生産ラインの設置が、1週間遅れることになりました。{{softener}}\n{{request}}\n{{close}}\n\nカビタ・ラージ\nAozora Electronics Malaysia Sdn Bhd　生産管理部",
+   "gaps": [
+    {
+     "id": "open",
+     "part": "opening",
+     "options": [
+      {
+       "text": "いつもお世話になっております。",
+       "meaning": {
+        "en": "いつもお世話になっております = thank you for your continued support; the standard opener to a supplier.",
+        "ms": "いつもお世話になっております = terima kasih atas sokongan berterusan; pembuka biasa kepada pembekal."
+       },
+       "register": "right",
+       "why": {
+        "en": "The standard first line to an outside company you already work with.",
+        "ms": "Baris pertama yang biasa kepada syarikat luar yang sudah berurusan dengan anda."
+       }
+      },
+      {
+       "text": "こんにちは〜。",
+       "meaning": {
+        "en": "こんにちは〜 = hello there; a spoken greeting, too light to open a business email.",
+        "ms": "こんにちは〜 = helo; sapaan lisan, terlalu ringan untuk membuka e-mel perniagaan."
+       },
+       "register": "casual",
+       "why": {
+        "en": "こんにちは with 〜 is friendly speech. Business emails to suppliers open with お世話になっております.",
+        "ms": "こんにちは dengan 〜 ialah percakapan mesra. E-mel perniagaan kepada pembekal dibuka dengan お世話になっております."
+       }
+      },
+      {
+       "text": "平素より格別のご厚情を賜り、衷心より御礼申し上げます。",
+       "meaning": {
+        "en": "格別のご厚情を賜り = you have shown us special kindness; ceremonial, too grand for a delivery change.",
+        "ms": "格別のご厚情を賜り = anda telah menunjukkan budi yang istimewa; bersifat upacara, terlalu besar untuk perubahan penghantaran."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Ceremonial thanks before a practical request feels stiff and delays the point.",
+        "ms": "Terima kasih yang bersifat upacara sebelum permintaan praktikal terasa kaku dan melambatkan maksud."
+       }
+      }
+     ]
+    },
+    {
+     "id": "purpose",
+     "part": "purpose",
+     "options": [
+      {
+       "text": "4月15日に納品予定の部品について、納期変更のお願いがあり、ご連絡いたしました。",
+       "meaning": {
+        "en": "納期変更のお願いがあり = I have a request to change the delivery date; states the purpose politely and early.",
+        "ms": "納期変更のお願いがあり = saya ada permintaan untuk menukar tarikh penghantaran; menyatakan tujuan dengan sopan dan awal."
+       },
+       "register": "right",
+       "why": {
+        "en": "The reader knows in the first line which order it is about and what you want.",
+        "ms": "Pembaca tahu dalam baris pertama pesanan mana yang dimaksudkan dan apa yang anda mahu."
+       }
+      },
+      {
+       "text": "4月15日の納品、ちょっと変えたいんだけど。",
+       "meaning": {
+        "en": "変えたいんだけど = I kind of want to change it; plain chat style, too casual for a supplier.",
+        "ms": "変えたいんだけど = saya nak tukar sikit; gaya sembang biasa, terlalu santai untuk pembekal."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Plain form with んだけど sounds like a chat with a friend, not a request to a supplier.",
+        "ms": "Bentuk biasa dengan んだけど kedengaran seperti sembang dengan kawan, bukan permintaan kepada pembekal."
+       }
+      },
+      {
+       "text": "4月15日納品予定の部品の件につきまして、誠に勝手ながら納期のご変更をお願い申し上げたく、ご連絡させていただいた次第でございます。",
+       "meaning": {
+        "en": "お願い申し上げたく…次第でございます = humble forms stacked; long and heavy before the point.",
+        "ms": "お願い申し上げたく…次第でございます = bentuk merendah diri bertimbun; panjang dan berat sebelum maksud."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Each phrase is polite, but together they make one simple purpose sound stiff and slow.",
+        "ms": "Setiap ungkapan sopan, tetapi bersama ia membuat satu tujuan mudah kedengaran kaku dan lambat."
+       }
+      }
+     ]
+    },
+    {
+     "id": "softener",
+     "part": "softener",
+     "options": [
+      {
+       "text": "こちらの都合で大変申し訳ございません。",
+       "meaning": {
+        "en": "こちらの都合で = for our own reasons; admits it is your side's problem, with a fitting apology.",
+        "ms": "こちらの都合で = atas sebab pihak kami; mengakui masalah di pihak anda, dengan permohonan maaf yang sesuai."
+       },
+       "register": "right",
+       "why": {
+        "en": "A short apology that admits the change is your side's problem. It fits the size of the favour.",
+        "ms": "Permohonan maaf ringkas yang mengakui perubahan ini masalah pihak anda. Ia sepadan dengan besarnya bantuan."
+       }
+      },
+      {
+       "text": "ごめんね〜。",
+       "meaning": {
+        "en": "ごめんね〜 = sorry!; a friend's apology, too casual for a supplier.",
+        "ms": "ごめんね〜 = maaf ya!; permohonan maaf antara kawan, terlalu santai untuk pembekal."
+       },
+       "register": "casual",
+       "why": {
+        "en": "ごめんね is how friends apologise. A supplier expects 申し訳ございません.",
+        "ms": "ごめんね cara kawan memohon maaf. Pembekal menjangkakan 申し訳ございません."
+       }
+      },
+      {
+       "text": "弊社の不手際により多大なるご迷惑をおかけいたしますこと、幾重にもお詫び申し上げます。",
+       "meaning": {
+        "en": "幾重にもお詫び申し上げます = I apologise over and over; far too heavy for a one-week change.",
+        "ms": "幾重にもお詫び申し上げます = saya memohon maaf berulang kali; terlalu berat untuk perubahan seminggu."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "This is the apology for a serious mistake. For a one-week change it sounds out of proportion.",
+        "ms": "Ini permohonan maaf untuk kesilapan besar. Untuk perubahan seminggu ia tidak seimbang."
+       }
+      }
+     ]
+    },
+    {
+     "id": "request",
+     "part": "request",
+     "options": [
+      {
+       "text": "お手数ですが、納品日を4月22日に変更していただくことは可能でしょうか。",
+       "meaning": {
+        "en": "していただくことは可能でしょうか = would it be possible for you to; a soft, polite request.",
+        "ms": "していただくことは可能でしょうか = adakah mungkin anda boleh; permintaan yang lembut dan sopan."
+       },
+       "register": "right",
+       "why": {
+        "en": "Asks if it is possible rather than telling, and gives the new date clearly.",
+        "ms": "Bertanya sama ada boleh, bukan mengarah, dan memberi tarikh baharu dengan jelas."
+       }
+      },
+      {
+       "text": "22日にしてもらえる？",
+       "meaning": {
+        "en": "してもらえる？ = can you do it for me?; plain form, too casual to an outside company.",
+        "ms": "してもらえる？ = boleh buatkan?; bentuk biasa, terlalu santai kepada syarikat luar."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Plain てもらえる？ is a friend's favour, and the month is missing, so it is unclear too.",
+        "ms": "てもらえる？ bentuk biasa ialah minta tolong kawan, dan bulan tidak disebut, jadi ia juga kurang jelas."
+       }
+      },
+      {
+       "text": "納品日を4月22日にご変更いただきたく、謹んでお願い申し上げる次第でございます。",
+       "meaning": {
+        "en": "謹んでお願い申し上げる次第でございます = I most respectfully beg; too ceremonial for a date change.",
+        "ms": "謹んでお願い申し上げる次第でございます = saya memohon dengan penuh hormat; terlalu bersifat upacara untuk perubahan tarikh."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "謹んで and 次第でございます make a practical request sound like a formal speech.",
+        "ms": "謹んで dan 次第でございます membuat permintaan praktikal kedengaran seperti ucapan rasmi."
+       }
+      }
+     ]
+    },
+    {
+     "id": "close",
+     "part": "closing",
+     "options": [
+      {
+       "text": "ご検討のほど、よろしくお願いいたします。",
+       "meaning": {
+        "en": "ご検討のほど = please consider it; the natural close when you ask a favour.",
+        "ms": "ご検討のほど = mohon pertimbangan anda; penutup biasa apabila meminta bantuan."
+       },
+       "register": "right",
+       "why": {
+        "en": "Asks the reader to consider your request, politely and without pressure.",
+        "ms": "Meminta pembaca mempertimbangkan permintaan anda, dengan sopan dan tanpa desakan."
+       }
+      },
+      {
+       "text": "よろしくね。",
+       "meaning": {
+        "en": "よろしくね = thanks, OK?; the ね makes it friendly speech, too casual here.",
+        "ms": "よろしくね = terima kasih ya; ね menjadikannya percakapan mesra, terlalu santai di sini."
+       },
+       "register": "casual",
+       "why": {
+        "en": "よろしくね is for friends. After asking a supplier for a favour, it sounds too light.",
+        "ms": "よろしくね untuk kawan. Selepas meminta bantuan pembekal, ia terlalu ringan."
+       }
+      },
+      {
+       "text": "ご多用中のところ誠に恐縮に存じますが、何卒格別のご配慮を賜りますよう、伏してお願い申し上げます。",
+       "meaning": {
+        "en": "伏してお願い申し上げます = I beg you, bowing low; far too humble for a delivery change.",
+        "ms": "伏してお願い申し上げます = saya merayu dengan tunduk; terlalu merendah diri untuk perubahan penghantaran."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Begging language for a one-week change sounds unnatural and adds pressure.",
+        "ms": "Bahasa merayu untuk perubahan seminggu kedengaran tidak asli dan menambah tekanan."
+       }
+      }
+     ]
+    }
+   ],
+   "write": {
+    "part": "request",
+    "task": {
+     "en": "Write the request yourself: ask to move the delivery from 15 April to 22 April, and ask if that is possible.",
+     "ms": "Tulis permintaan sendiri: minta penghantaran dipindahkan dari 15 April ke 22 April, dan tanya sama ada itu boleh."
+    },
+    "models": {
+     "2": "納品日を4月15日から4月22日に変えていただけますか。",
+     "3": "お手数ですが、納品日を4月15日から22日に変更していただくことは可能でしょうか。",
+     "4": "大変恐縮ですが、納品日を4月15日から22日に変更していただくことは可能でしょうか。難しい場合は、分納などの方法についてもご相談させていただければ幸いです。"
+    }
+   }
+  },
+  {
+   "id": "ja-update",
+   "band": 3,
+   "topic": {
+    "en": "Give an update",
+    "ja": "進捗を報告する",
+    "ms": "Memberi maklumat terkini"
+   },
+   "brief": {
+    "who": {
+     "en": "Yamamoto-san, the project leader at the Midori Engineering head office in Japan and your senior.",
+     "ms": "Yamamoto-san, ketua projek di ibu pejabat Midori Engineering di Jepun dan pegawai kanan anda."
+    },
+    "why": {
+     "en": "You send the weekly progress report on the new warehouse system at Seri Mas Logistics. One test found a problem.",
+     "ms": "Anda menghantar laporan kemajuan mingguan tentang sistem gudang baharu di Seri Mas Logistics. Satu ujian menemui masalah."
+    },
+    "relationship": {
+     "en": "A senior in your own company: polite and clear, no need for outside-company keigo. Use さん.",
+     "ms": "Pegawai kanan dalam syarikat sendiri: sopan dan jelas, tidak perlu keigo untuk syarikat luar. Gunakan さん."
+    }
+   },
+   "subject": "倉庫システム導入の進捗報告（第3週）",
+   "body": "山本さん\n\n{{open}}\nMidori Engineeringマレーシアのファラです。\n{{purpose}}\n・データ移行：予定どおり完了しました。\n・スタッフ研修：80%終わりました。\n・テスト：Seri Mas Logisticsとの接続テストで問題が1件見つかり、現在対応中です。\n{{softener}}\n{{request}}\n{{close}}\n\nファラ・アジズ\nMidori Engineering Malaysia Sdn Bhd　プロジェクト推進部",
+   "gaps": [
+    {
+     "id": "open",
+     "part": "opening",
+     "options": [
+      {
+       "text": "お疲れ様です。",
+       "meaning": {
+        "en": "お疲れ様です = hello, thanks for your work; the normal greeting to a senior in your company.",
+        "ms": "お疲れ様です = salam, terima kasih atas usaha anda; sapaan biasa kepada pegawai kanan dalam syarikat."
+       },
+       "register": "right",
+       "why": {
+        "en": "The standard greeting in internal emails, also to a senior.",
+        "ms": "Sapaan biasa dalam e-mel dalaman, termasuk kepada pegawai kanan."
+       }
+      },
+      {
+       "text": "お疲れ〜！",
+       "meaning": {
+        "en": "お疲れ〜 = good work! (short); between close teammates, too casual to a senior.",
+        "ms": "お疲れ〜 = kerja bagus! (ringkas); antara rakan pasukan rapat, terlalu santai kepada pegawai kanan."
+       },
+       "register": "casual",
+       "why": {
+        "en": "The clipped お疲れ〜 with ！ is for close peers. To your project leader it sounds disrespectful.",
+        "ms": "お疲れ〜 yang dipendekkan dengan ！ untuk rakan setaraf yang rapat. Kepada ketua projek ia kurang hormat."
+       }
+      },
+      {
+       "text": "平素より格別のご高配を賜り、厚く御礼申し上げます。",
+       "meaning": {
+        "en": "格別のご高配を賜り = thank you for your special kindness; a line for outside companies, not your own senior.",
+        "ms": "格別のご高配を賜り = terima kasih atas budi baik yang istimewa; ayat untuk syarikat luar, bukan pegawai kanan sendiri."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "This outside-company greeting makes a weekly internal report sound distant and stiff.",
+        "ms": "Salam untuk syarikat luar ini membuat laporan dalaman mingguan terasa jauh dan kaku."
+       }
+      }
+     ]
+    },
+    {
+     "id": "purpose",
+     "part": "purpose",
+     "options": [
+      {
+       "text": "倉庫システム導入の今週の進捗をご報告します。",
+       "meaning": {
+        "en": "ご報告します = I will report (to you); polite and clear for a weekly update.",
+        "ms": "ご報告します = saya akan melaporkan (kepada anda); sopan dan jelas untuk laporan mingguan."
+       },
+       "register": "right",
+       "why": {
+        "en": "One clear line that says what follows. ご報告します is polite enough for a senior colleague.",
+        "ms": "Satu baris jelas yang menyatakan isi seterusnya. ご報告します cukup sopan untuk pegawai kanan."
+       }
+      },
+      {
+       "text": "今週の進み具合だよ。",
+       "meaning": {
+        "en": "だよ = here it is (plain, friendly); too casual for a report to your senior.",
+        "ms": "だよ = ini dia (bentuk biasa, mesra); terlalu santai untuk laporan kepada pegawai kanan."
+       },
+       "register": "casual",
+       "why": {
+        "en": "だよ is plain friendly speech. A report to your project leader uses です/ます.",
+        "ms": "だよ ialah percakapan mesra bentuk biasa. Laporan kepada ketua projek menggunakan です/ます."
+       }
+      },
+      {
+       "text": "倉庫システム導入に係る今週の進捗状況につきまして、謹んでご報告申し上げます。",
+       "meaning": {
+        "en": "謹んでご報告申し上げます = I most respectfully report; too ceremonial for a weekly internal update.",
+        "ms": "謹んでご報告申し上げます = saya melaporkan dengan penuh hormat; terlalu bersifat upacara untuk laporan dalaman mingguan."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "謹んで and 申し上げます suit a report to a board, not a regular weekly update to your project leader.",
+        "ms": "謹んで dan 申し上げます sesuai untuk laporan kepada lembaga, bukan laporan mingguan biasa kepada ketua projek."
+       }
+      }
+     ]
+    },
+    {
+     "id": "softener",
+     "part": "softener",
+     "options": [
+      {
+       "text": "原因は分かっており、来週中には解決できる見込みです。",
+       "meaning": {
+        "en": "解決できる見込みです = it is expected to be solved; calm, factual reassurance.",
+        "ms": "解決できる見込みです = dijangka dapat diselesaikan; jaminan yang tenang dan berdasarkan fakta."
+       },
+       "register": "right",
+       "why": {
+        "en": "Calm and factual: the reader knows the problem is under control and when it will be fixed.",
+        "ms": "Tenang dan berdasarkan fakta: pembaca tahu masalah terkawal dan bila ia akan dibaiki."
+       }
+      },
+      {
+       "text": "でも、来週には直ると思うよ。",
+       "meaning": {
+        "en": "直ると思うよ = I think it'll be fixed; plain and vague, too casual for a report.",
+        "ms": "直ると思うよ = saya rasa ia akan baik; bentuk biasa dan kabur, terlalu santai untuk laporan."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Plain form plus よ is chat style, and と思う sounds less sure than a report should.",
+        "ms": "Bentuk biasa ditambah よ ialah gaya sembang, dan と思う kurang meyakinkan untuk laporan."
+       }
+      },
+      {
+       "text": "原因は既に判明しており、来週中には解決に至る見込みでございますので、何卒ご安心くださいますようお願い申し上げます。",
+       "meaning": {
+        "en": "何卒ご安心くださいますよう = I beg you to rest assured; too formal and wordy for a colleague.",
+        "ms": "何卒ご安心くださいますよう = saya mohon anda jangan risau; terlalu formal dan panjang untuk rakan sekerja."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "でございます and the long plea make a short reassurance heavy and over-formal.",
+        "ms": "でございます dan rayuan panjang membuat jaminan ringkas menjadi berat dan terlalu formal."
+       }
+      }
+     ]
+    },
+    {
+     "id": "request",
+     "part": "request",
+     "options": [
+      {
+       "text": "来週の定例会議で、詳しくご説明させてください。",
+       "meaning": {
+        "en": "ご説明させてください = please let me explain; polite and natural to a senior colleague.",
+        "ms": "ご説明させてください = izinkan saya menerangkan; sopan dan biasa kepada pegawai kanan."
+       },
+       "register": "right",
+       "why": {
+        "en": "A polite way to ask for time at the next meeting, without heavy keigo.",
+        "ms": "Cara sopan meminta masa dalam mesyuarat seterusnya, tanpa keigo yang berat."
+       }
+      },
+      {
+       "text": "来週の会議で話すね。",
+       "meaning": {
+        "en": "話すね = I'll tell you about it; plain and friendly, too casual to a senior.",
+        "ms": "話すね = saya akan cerita nanti; bentuk biasa dan mesra, terlalu santai kepada pegawai kanan."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Plain 話すね tells rather than asks. It suits a friend, not your project leader.",
+        "ms": "話すね bentuk biasa memberitahu, bukan meminta. Ia sesuai untuk kawan, bukan ketua projek."
+       }
+      },
+      {
+       "text": "来週の定例会議の場におきまして、詳細をご説明させていただきたく存じますが、お許しいただけますでしょうか。",
+       "meaning": {
+        "en": "お許しいただけますでしょうか = would you grant me permission; too humble for a routine meeting item.",
+        "ms": "お許しいただけますでしょうか = sudikah anda memberi izin; terlalu merendah diri untuk perkara mesyuarat biasa."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Asking permission so humbly for a normal agenda item sounds stiff inside your own company.",
+        "ms": "Meminta izin dengan begitu merendah diri untuk perkara biasa dalam agenda terasa kaku dalam syarikat sendiri."
+       }
+      }
+     ]
+    },
+    {
+     "id": "close",
+     "part": "closing",
+     "options": [
+      {
+       "text": "引き続きよろしくお願いいたします。",
+       "meaning": {
+        "en": "引き続き = continuing on; the natural close for a project still in progress.",
+        "ms": "引き続き = seterusnya; penutup biasa untuk projek yang masih berjalan."
+       },
+       "register": "right",
+       "why": {
+        "en": "引き続き fits an ongoing project: thanks for the support so far and from now on.",
+        "ms": "引き続き sesuai untuk projek yang sedang berjalan: terima kasih atas sokongan dahulu dan seterusnya."
+       }
+      },
+      {
+       "text": "じゃ、またね。",
+       "meaning": {
+        "en": "じゃ、またね = OK, see you; a friend's goodbye, too casual to end a report.",
+        "ms": "じゃ、またね = okey, jumpa lagi; ucapan kepada kawan, terlalu santai untuk menutup laporan."
+       },
+       "register": "casual",
+       "why": {
+        "en": "じゃ、またね is a spoken goodbye. A report to your senior ends with よろしくお願いいたします.",
+        "ms": "じゃ、またね ialah ucapan lisan. Laporan kepada pegawai kanan ditutup dengan よろしくお願いいたします."
+       }
+      },
+      {
+       "text": "末筆ではございますが、山本様のますますのご健勝をお祈り申し上げます。",
+       "meaning": {
+        "en": "ご健勝をお祈り申し上げます = I wish you good health; a letter ending, too distant for a colleague.",
+        "ms": "ご健勝をお祈り申し上げます = saya doakan anda sihat; penutup surat, terlalu jauh untuk rakan sekerja."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "A formal letter ending, and 様 for a colleague you call さん, make the weekly report sound cold.",
+        "ms": "Penutup surat formal, dan 様 untuk rakan sekerja yang dipanggil さん, membuat laporan mingguan terasa dingin."
+       }
+      }
+     ]
+    }
+   ],
+   "write": {
+    "part": "softener",
+    "task": {
+     "en": "Write one or two sentences about the test problem: say it is under control and when it will be fixed.",
+     "ms": "Tulis satu atau dua ayat tentang masalah ujian: katakan ia terkawal dan bila ia akan dibaiki."
+    },
+    "models": {
+     "2": "原因は分かっています。来週までに直します。",
+     "3": "原因はすでに分かっており、来週中に解決できる見込みです。全体のスケジュールへの影響はありません。",
+     "4": "原因はすでに特定できており、Seri Mas Logistics側とも対応方法を合意済みです。来週中には解決できる見込みのため、全体のスケジュールへの影響はございません。"
+    }
+   }
+  },
+  {
+   "id": "ja-apologise",
+   "band": 4,
+   "topic": {
+    "en": "Apologise for a delay",
+    "ja": "遅れをおわびする",
+    "ms": "Memohon maaf atas kelewatan"
+   },
+   "brief": {
+    "who": {
+     "en": "Kimura-sama, a buyer at Hoshizora Trading in Tokyo, an important customer that imports your sauces.",
+     "ms": "Kimura-sama, pegawai pembelian di Hoshizora Trading di Tokyo, pelanggan penting yang mengimport sos anda."
+    },
+    "why": {
+     "en": "Port congestion at Port Klang has delayed the ship. Order 4471 (500 cartons) will arrive on 17 June, not 10 June. You can air-freight 200 cartons for 12 June.",
+     "ms": "Kesesakan di Pelabuhan Klang telah melewatkan kapal. Pesanan 4471 (500 karton) akan tiba pada 17 Jun, bukan 10 Jun. Anda boleh menghantar 200 karton melalui udara untuk 12 Jun."
+    },
+    "relationship": {
+     "en": "An important customer, and the news is bad: formal business keigo and a sincere apology. Use 様.",
+     "ms": "Pelanggan penting, dan beritanya buruk: keigo perniagaan formal dan permohonan maaf yang ikhlas. Gunakan 様."
+    }
+   },
+   "subject": "【お詫び】ご注文番号4471の出荷遅延について",
+   "body": "Hoshizora Trading株式会社\n購買部　木村様\n\n{{open}}\nKenari Foodsのアイマンでございます。\n{{purpose}}\nポートクラン港の混雑により本船の出港が遅れ、6月10日にお届け予定の500ケースが、6月17日の到着となる見込みです。{{softener}}\nなお、影響を少しでも抑えるため、200ケースを航空便で6月12日にお届けすることも可能です。{{request}}\n{{close}}\n\nアイマン・ハキム\nKenari Foods Sdn Bhd\nカスタマーサービス部　マネージャー",
+   "gaps": [
+    {
+     "id": "open",
+     "part": "opening",
+     "options": [
+      {
+       "text": "平素より大変お世話になっております。",
+       "meaning": {
+        "en": "平素より大変お世話になっております = thank you for your constant support; a formal, fitting opener for a key customer.",
+        "ms": "平素より大変お世話になっております = terima kasih atas sokongan yang berterusan; pembuka formal yang sesuai untuk pelanggan utama."
+       },
+       "register": "right",
+       "why": {
+        "en": "Slightly more formal than いつも, which suits an important customer and bad news.",
+        "ms": "Lebih formal sedikit daripada いつも, sesuai untuk pelanggan penting dan berita buruk."
+       }
+      },
+      {
+       "text": "どうもです！",
+       "meaning": {
+        "en": "どうもです = hi! (casual); far too light for a customer receiving bad news.",
+        "ms": "どうもです = hai! (santai); terlalu ringan untuk pelanggan yang menerima berita buruk."
+       },
+       "register": "casual",
+       "why": {
+        "en": "A cheerful どうもです with ！ clashes with an apology and is too casual for a customer.",
+        "ms": "どうもです yang ceria dengan ！ bercanggah dengan permohonan maaf dan terlalu santai untuk pelanggan."
+       }
+      },
+      {
+       "text": "拝啓　貴社におかれましては益々ご清栄のこととお慶び申し上げます。",
+       "meaning": {
+        "en": "拝啓…お慶び申し上げます = a paper-letter opening that celebrates their success; odd before bad news in an email.",
+        "ms": "拝啓…お慶び申し上げます = pembuka surat yang meraikan kejayaan mereka; janggal sebelum berita buruk dalam e-mel."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "拝啓 belongs to printed letters, and 'rejoicing' at their success sounds strange right before an apology.",
+        "ms": "拝啓 untuk surat bercetak, dan 'bergembira' atas kejayaan mereka terasa pelik sebelum memohon maaf."
+       }
+      }
+     ]
+    },
+    {
+     "id": "purpose",
+     "part": "purpose",
+     "options": [
+      {
+       "text": "ご注文番号4471の出荷遅延につきまして、お詫びとご報告を申し上げます。",
+       "meaning": {
+        "en": "お詫びとご報告を申し上げます = I offer my apology and report; formal, direct and right for a customer.",
+        "ms": "お詫びとご報告を申し上げます = saya memohon maaf dan melaporkan; formal, terus dan sesuai untuk pelanggan."
+       },
+       "register": "right",
+       "why": {
+        "en": "Names the order and states at once that this is an apology and a report.",
+        "ms": "Menyebut nombor pesanan dan terus menyatakan bahawa ini permohonan maaf dan laporan."
+       }
+      },
+      {
+       "text": "4471の注文、遅れちゃいます。",
+       "meaning": {
+        "en": "遅れちゃいます = it's going to be late (oops); ちゃう sounds careless about a customer's problem.",
+        "ms": "遅れちゃいます = ia akan lewat (alamak); ちゃう kedengaran tidak serius tentang masalah pelanggan."
+       },
+       "register": "casual",
+       "why": {
+        "en": "ちゃう is casual and sounds light-hearted. A customer needs a serious, formal apology.",
+        "ms": "ちゃう santai dan kedengaran main-main. Pelanggan perlukan permohonan maaf yang serius dan formal."
+       }
+      },
+      {
+       "text": "ご注文番号4471の件につきまして、お詫びとご報告を申し上げさせていただきたく存じます。",
+       "meaning": {
+        "en": "申し上げさせていただきたく存じます = humble forms on humble forms; wordy and unnatural.",
+        "ms": "申し上げさせていただきたく存じます = bentuk merendah diri bertindih; panjang dan tidak asli."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "申し上げる is already humble. Adding させていただく and 存じます makes it clumsy, not more sincere.",
+        "ms": "申し上げる sudah merendah diri. Menambah させていただく dan 存じます membuatnya janggal, bukan lebih ikhlas."
+       }
+      }
+     ]
+    },
+    {
+     "id": "softener",
+     "part": "softener",
+     "options": [
+      {
+       "text": "多大なるご迷惑をおかけし、誠に申し訳ございません。",
+       "meaning": {
+        "en": "誠に申し訳ございません = I am truly sorry; the standard sincere apology to a customer.",
+        "ms": "誠に申し訳ございません = saya benar-benar memohon maaf; permohonan maaf ikhlas yang biasa kepada pelanggan."
+       },
+       "register": "right",
+       "why": {
+        "en": "A clear, sincere apology of the right weight for a one-week delay to a key customer.",
+        "ms": "Permohonan maaf yang jelas dan ikhlas, sepadan dengan kelewatan seminggu kepada pelanggan utama."
+       }
+      },
+      {
+       "text": "ほんとごめんなさい！",
+       "meaning": {
+        "en": "ほんとごめんなさい = really sorry!; personal and casual, not a business apology.",
+        "ms": "ほんとごめんなさい = betul-betul minta maaf!; peribadi dan santai, bukan permohonan maaf perniagaan."
+       },
+       "register": "casual",
+       "why": {
+        "en": "ごめんなさい and ほんと are personal speech. A company apologises with 申し訳ございません.",
+        "ms": "ごめんなさい dan ほんと ialah percakapan peribadi. Syarikat memohon maaf dengan 申し訳ございません."
+       }
+      },
+      {
+       "text": "衷心より深謝申し上げるとともに、伏してお詫び申し上げます。",
+       "meaning": {
+        "en": "伏してお詫び申し上げます = I apologise, bowing to the ground; over-dramatic, hides the facts.",
+        "ms": "伏してお詫び申し上げます = saya memohon maaf sambil tunduk ke tanah; terlalu dramatik, menenggelamkan fakta."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Piling 衷心より, 深謝 and 伏して sounds theatrical. A sincere, simple apology works better.",
+        "ms": "Menimbun 衷心より, 深謝 dan 伏して kedengaran seperti lakonan. Permohonan maaf yang ringkas dan ikhlas lebih berkesan."
+       }
+      }
+     ]
+    },
+    {
+     "id": "request",
+     "part": "request",
+     "options": [
+      {
+       "text": "ご希望の場合は、今週金曜日までにお知らせいただけますでしょうか。",
+       "meaning": {
+        "en": "お知らせいただけますでしょうか = could you kindly let us know; polite, with a clear deadline.",
+        "ms": "お知らせいただけますでしょうか = sudikah anda memaklumkan kami; sopan, dengan tarikh akhir yang jelas."
+       },
+       "register": "right",
+       "why": {
+        "en": "Leaves the choice to the customer and gives a clear date for the answer.",
+        "ms": "Memberi pilihan kepada pelanggan dan tarikh yang jelas untuk jawapan."
+       }
+      },
+      {
+       "text": "いるなら金曜までに言ってね。",
+       "meaning": {
+        "en": "言ってね = tell me, OK?; plain and friendly, wrong in tone for a customer.",
+        "ms": "言ってね = beritahu ya; bentuk biasa dan mesra, nada yang salah untuk pelanggan."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Plain いるなら and 言ってね talk to the customer like a friend, after causing them trouble.",
+        "ms": "いるなら dan 言ってね bentuk biasa bercakap dengan pelanggan seperti kawan, selepas menyusahkan mereka."
+       }
+      },
+      {
+       "text": "ご希望の際は、今週金曜日までにご下命賜りますよう、何卒お願い申し上げます。",
+       "meaning": {
+        "en": "ご下命賜りますよう = please grant us your command; very old-fashioned, too grand here.",
+        "ms": "ご下命賜りますよう = sudilah memberi perintah kepada kami; sangat lapuk, terlalu besar di sini."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "ご下命 (your command) is rare and old-fashioned. It makes a simple question hard to read.",
+        "ms": "ご下命 (perintah anda) jarang dan lapuk. Ia membuat soalan mudah sukar dibaca."
+       }
+      }
+     ]
+    },
+    {
+     "id": "close",
+     "part": "closing",
+     "options": [
+      {
+       "text": "今後このようなことがないよう、出荷管理を徹底してまいります。何卒よろしくお願い申し上げます。",
+       "meaning": {
+        "en": "徹底してまいります = we will make sure of it from now on; a concrete promise, formally put.",
+        "ms": "徹底してまいります = kami akan memastikannya mulai sekarang; janji yang konkrit, dinyatakan secara formal."
+       },
+       "register": "right",
+       "why": {
+        "en": "A concrete promise to prevent it again, then a formal close that suits a key customer.",
+        "ms": "Janji konkrit untuk mengelakkannya berulang, kemudian penutup formal yang sesuai untuk pelanggan utama."
+       }
+      },
+      {
+       "text": "次は気をつけます！よろしく〜。",
+       "meaning": {
+        "en": "気をつけます！よろしく〜 = I'll be careful! thanks~; sounds light, not like a company's promise.",
+        "ms": "気をつけます！よろしく〜 = saya akan berhati-hati! terima kasih~; kedengaran ringan, bukan janji syarikat."
+       },
+       "register": "casual",
+       "why": {
+        "en": "！ and よろしく〜 make the promise sound careless after a serious delay.",
+        "ms": "！ dan よろしく〜 membuat janji itu kedengaran sambil lewa selepas kelewatan yang serius."
+       }
+      },
+      {
+       "text": "今後二度とこのような不始末を起こさぬよう、全社を挙げて粉骨砕身努力する所存でございます。",
+       "meaning": {
+        "en": "粉骨砕身 = working till our bones break; dramatic and out of proportion for a shipping delay.",
+        "ms": "粉骨砕身 = bekerja hingga patah tulang; dramatik dan tidak seimbang untuk kelewatan penghantaran."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "粉骨砕身 and 全社を挙げて are speech-like and over-dramatic, and there is no polite close.",
+        "ms": "粉骨砕身 dan 全社を挙げて seperti ucapan dan terlalu dramatik, dan tiada penutup yang sopan."
+       }
+      }
+     ]
+    }
+   ],
+   "write": {
+    "part": "purpose",
+    "task": {
+     "en": "Write the opening lines yourself: the problem, the new date, and one clear apology.",
+     "ms": "Tulis baris pembuka sendiri: masalahnya, tarikh baharu, dan satu permohonan maaf yang jelas."
+    },
+    "models": {
+     "2": "ご注文番号4471の商品が遅れます。6月10日ではなく、6月17日に届きます。申し訳ありません。",
+     "3": "ご注文番号4471の出荷が遅れることになりました。お届けは6月10日の予定から6月17日になる見込みです。ご迷惑をおかけして申し訳ございません。",
+     "4": "ご注文番号4471につきまして、ポートクラン港の混雑により、お届けが6月10日から6月17日に遅れる見込みとなりました。多大なるご迷惑をおかけし、誠に申し訳ございません。"
+    }
+   }
+  },
+  {
+   "id": "ja-decline",
+   "band": 4,
+   "topic": {
+    "en": "Decline politely",
+    "ja": "ていねいに断る",
+    "ms": "Menolak dengan sopan"
+   },
+   "brief": {
+    "who": {
+     "en": "Matsumoto-sama, in the corporate planning department of Midori Engineering in Japan, an important business partner.",
+     "ms": "Matsumoto-sama, di jabatan perancangan korporat Midori Engineering di Jepun, rakan niaga yang penting."
+    },
+    "why": {
+     "en": "Matsumoto-sama invited your CEO to speak at a seminar in Osaka on 18 May. Your CEO has a government meeting in Kuala Lumpur that week.",
+     "ms": "Matsumoto-sama menjemput CEO anda berucap di seminar di Osaka pada 18 Mei. CEO anda ada mesyuarat kerajaan di Kuala Lumpur minggu itu."
+    },
+    "relationship": {
+     "en": "An important partner: formal keigo, warm thanks, a clear no, and an alternative. Use 様.",
+     "ms": "Rakan niaga penting: keigo formal, terima kasih yang mesra, penolakan yang jelas, dan pilihan lain. Gunakan 様."
+    }
+   },
+   "subject": "Re: 5月18日大阪セミナーご登壇のご依頼について",
+   "body": "Midori Engineering株式会社\n経営企画部　松本様\n\n{{open}}\nMutiara Digitalのタンでございます。\nこのたびは、5月18日に大阪で開催されるセミナーについて、弊社代表に登壇のご依頼をいただき、誠にありがとうございます。\n{{softener}}、同週は弊社代表がクアラルンプールで政府機関との会議に出席する予定のため、今回はお受けすることができません。\n{{request}}\n{{close}}\n\nダニエル・タン\nMutiara Digital Sdn Bhd　事業開発部",
+   "gaps": [
+    {
+     "id": "open",
+     "part": "opening",
+     "options": [
+      {
+       "text": "平素より大変お世話になっております。",
+       "meaning": {
+        "en": "平素より大変お世話になっております = thank you for your constant support; a formal opener that fits a key partner.",
+        "ms": "平素より大変お世話になっております = terima kasih atas sokongan yang berterusan; pembuka formal yang sesuai untuk rakan niaga utama."
+       },
+       "register": "right",
+       "why": {
+        "en": "The formal standard opener, right for an important partner.",
+        "ms": "Pembuka formal yang biasa, sesuai untuk rakan niaga yang penting."
+       }
+      },
+      {
+       "text": "お疲れさまです〜。",
+       "meaning": {
+        "en": "お疲れさまです〜 = hi, good work~; for colleagues, and the 〜 is too casual for a partner.",
+        "ms": "お疲れさまです〜 = hai, kerja bagus~; untuk rakan sekerja, dan 〜 terlalu santai untuk rakan niaga."
+       },
+       "register": "casual",
+       "why": {
+        "en": "お疲れさまです is for people inside your company, and 〜 makes it chatty. Wrong for an outside partner.",
+        "ms": "お疲れさまです untuk orang dalam syarikat sendiri, dan 〜 menjadikannya seperti sembang. Salah untuk rakan niaga luar."
+       }
+      },
+      {
+       "text": "謹啓　新緑の候、貴社ますますご盛栄のこととお慶び申し上げます。",
+       "meaning": {
+        "en": "謹啓 新緑の候 = 'Respectfully, in this season of fresh green'; a paper-letter opening, too formal for a reply email.",
+        "ms": "謹啓 新緑の候 = 'Dengan hormat, pada musim hijau segar'; pembuka surat bercetak, terlalu formal untuk e-mel balasan."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "A seasonal letter greeting is for printed letters. In a reply email it feels stiff and slow.",
+        "ms": "Salam musim untuk surat bercetak. Dalam e-mel balasan ia terasa kaku dan lambat."
+       }
+      }
+     ]
+    },
+    {
+     "id": "softener",
+     "part": "softener",
+     "options": [
+      {
+       "text": "大変ありがたいお話ではございますが",
+       "meaning": {
+        "en": "ありがたいお話ではございますが = it is a very kind offer, but; softens the no with thanks.",
+        "ms": "ありがたいお話ではございますが = ia tawaran yang sangat baik, tetapi; melembutkan penolakan dengan terima kasih."
+       },
+       "register": "right",
+       "why": {
+        "en": "Thanks for the offer comes first, then が leads gently into the refusal.",
+        "ms": "Terima kasih atas tawaran didahulukan, kemudian が membawa dengan lembut kepada penolakan."
+       }
+      },
+      {
+       "text": "せっかくなんだけど",
+       "meaning": {
+        "en": "せっかくなんだけど = it's nice of you, but; plain spoken style, too casual for a partner.",
+        "ms": "せっかくなんだけど = baiknya awak, tetapi; gaya lisan biasa, terlalu santai untuk rakan niaga."
+       },
+       "register": "casual",
+       "why": {
+        "en": "なんだけど is plain speech. With an important partner the refusal must stay in formal keigo.",
+        "ms": "なんだけど ialah percakapan biasa. Dengan rakan niaga penting penolakan mesti kekal dalam keigo formal."
+       }
+      },
+      {
+       "text": "身に余る光栄なるお話にて、誠に恐懼の至りではございますが",
+       "meaning": {
+        "en": "恐懼の至り = I am overwhelmed with awe; archaic, far too grand for an email.",
+        "ms": "恐懼の至り = saya amat gentar dan kagum; sangat lapuk, terlalu besar untuk e-mel."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "恐懼 and 身に余る光栄なる sound like an old ceremony. The reader may not even know 恐懼.",
+        "ms": "恐懼 dan 身に余る光栄なる kedengaran seperti upacara lama. Pembaca mungkin tidak tahu 恐懼."
+       }
+      }
+     ]
+    },
+    {
+     "id": "request",
+     "part": "request",
+     "options": [
+      {
+       "text": "もしよろしければ、代わりに副社長のリー・メイリンが登壇することも可能です。",
+       "meaning": {
+        "en": "もしよろしければ = if it suits you; offers the alternative without pushing it.",
+        "ms": "もしよろしければ = jika anda bersetuju; menawarkan pilihan lain tanpa mendesak."
+       },
+       "register": "right",
+       "why": {
+        "en": "Offers a clear alternative, leaves the choice to the partner, and uses no honorific for your own colleague.",
+        "ms": "Menawarkan pilihan lain yang jelas, memberi pilihan kepada rakan niaga, dan tiada kata hormat untuk rakan sekerja sendiri."
+       }
+      },
+      {
+       "text": "代わりに副社長でもいい？",
+       "meaning": {
+        "en": "副社長でもいい？ = is the vice president OK?; plain question, too casual for a partner.",
+        "ms": "副社長でもいい？ = naib presiden boleh?; soalan bentuk biasa, terlalu santai untuk rakan niaga."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Plain でもいい？ sounds offhand, as if the alternative is not worth much.",
+        "ms": "でもいい？ bentuk biasa kedengaran acuh tak acuh, seolah-olah pilihan lain itu tidak bernilai."
+       }
+      },
+      {
+       "text": "差し出がましいお願いとは存じますが、弊社副社長リー・メイリンを代わりに登壇させていただくことにつきまして、ご高配を賜れますれば幸甚の極みに存じます。",
+       "meaning": {
+        "en": "幸甚の極みに存じます = it would be the height of good fortune; so heavy the offer gets lost.",
+        "ms": "幸甚の極みに存じます = ia satu kebahagiaan yang amat besar; terlalu berat sehingga tawaran itu tenggelam."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "It turns a helpful offer into a humble plea, and the long sentence hides the simple idea.",
+        "ms": "Ia menukar tawaran yang membantu menjadi rayuan merendah diri, dan ayat panjang menyembunyikan idea yang mudah."
+       }
+      }
+     ]
+    },
+    {
+     "id": "close",
+     "part": "closing",
+     "options": [
+      {
+       "text": "またの機会がございましたら、ぜひよろしくお願いいたします。",
+       "meaning": {
+        "en": "またの機会がございましたら = if there is another chance; keeps the door open, politely.",
+        "ms": "またの機会がございましたら = jika ada peluang lain; membuka ruang untuk masa depan dengan sopan."
+       },
+       "register": "right",
+       "why": {
+        "en": "Shows you still want to work together, which matters after saying no.",
+        "ms": "Menunjukkan anda masih mahu bekerjasama, yang penting selepas menolak."
+       }
+      },
+      {
+       "text": "また誘ってね！",
+       "meaning": {
+        "en": "誘ってね = invite me again, OK?; a friend's line, too casual for a partner.",
+        "ms": "誘ってね = ajak saya lagi ya; ayat untuk kawan, terlalu santai untuk rakan niaga."
+       },
+       "register": "casual",
+       "why": {
+        "en": "誘ってね with ！ is what you say to a friend after missing a party, not to a business partner.",
+        "ms": "誘ってね dengan ！ diucapkan kepada kawan selepas terlepas majlis, bukan kepada rakan niaga."
+       }
+      },
+      {
+       "text": "今後とも変わらぬご厚誼を賜りますよう、伏して懇願申し上げる次第でございます。",
+       "meaning": {
+        "en": "伏して懇願申し上げる = I beg and plead, bowing low; far too humble for a polite decline.",
+        "ms": "伏して懇願申し上げる = saya merayu dan memohon dengan tunduk; terlalu merendah diri untuk penolakan sopan."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "懇願 (pleading) is much too strong. A polite decline does not need begging.",
+        "ms": "懇願 (merayu) terlalu kuat. Penolakan yang sopan tidak perlu merayu."
+       }
+      }
+     ]
+    }
+   ],
+   "write": {
+    "part": "request",
+    "task": {
+     "en": "Write your own alternative: offer a colleague as speaker, online participation, or help at a later event.",
+     "ms": "Tulis pilihan lain sendiri: tawarkan rakan sekerja sebagai penceramah, penyertaan dalam talian, atau bantuan pada acara akan datang."
+    },
+    "models": {
+     "2": "代わりに副社長のリーが話すことはできますか。次のイベントにも参加したいです。",
+     "3": "もしよろしければ、副社長のリーが代わりに登壇することも可能です。また、次回のイベントにはぜひ参加させてください。",
+     "4": "差し支えなければ、副社長のリー・メイリンが代わりに登壇させていただくことも可能です。また、オンラインでの参加や次回以降の機会でも、お力になれれば幸いです。"
+    }
+   }
+  }
+ ]
+}
