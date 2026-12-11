@@ -6,16 +6,16 @@ VAR rel_azula = 0
 
 === gp1_who_does_what ===
 Pengurus anda, Puan Tan, minta anda tolong sediakan satu pembentangan untuk pelanggan. Tarikh hantar: Jumaat, pukul 9 pagi. #note: deadline=Jumaat, pukul 9 pagi
-Puan Tan: Ini rancangannya. Saya buat kajian, penulisan, reka bentuk dan pembentangan. Awak boleh... pilih fon.
+Puan Tan: Ini rancangannya. Saya buat kajian, penulisan, reka bentuk dan pembentangan. Awak boleh... pilih font.
 -> split_loop
 
 = split_loop
 {stopping:
 - Puan Tan: Apa? Kalau saya buat, mesti sempurna. Lebih cepat juga. #loop: split #stretch #explain: fair_split
-- Puan Tan: Baiklah, awak boleh pilih fon DAN warna. Murah hati, kan? #loop: split #stretch
+- Puan Tan: Baiklah, awak boleh pilih font DAN warna. Murah hati, kan? #loop: split #stretch
 - Puan Tan: Awak masih tak puas hati. Jadi cakaplah, apa sebenarnya yang awak mahu? #loop: split #stretch
 }
-* [Okey, saya pilih fon. #tone: neutral #lvl: 1]
+* [Okey, saya pilih font. #tone: neutral #lvl: 1]
   Anda tak akan dapat ilmu baru, dan anda pun mahu pelanggan nampak kerja anda. #explain: fair_split
   -> split_loop
 * [Itu tak adil! #tone: blunt #lvl: 1]
