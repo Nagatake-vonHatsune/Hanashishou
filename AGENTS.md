@@ -47,5 +47,5 @@ The full authoring rules are in [docs/AUTHORING.md](docs/AUTHORING.md) ("Learnt 
 - Address people as Cik, Puan or Encik, not «saudara» / «saudari».
 - Casual forms (je, tau, kejap, takkan, mak...) are fine in casual scenes; keep formal scenes (letters, announcements,
   a manager's formal email) standard.
-- The Kata-Kata ledger copy is `docs/katakata-malay-ledger.csv`. Sam refreshes it; never edit it here.
+- The Kata-Kata ledger copy is `docs/katakata-malay-ledger.csv`, a byte copy of Kata-Kata `content/ledger/malay-ledger.csv` (Sam's decision of 11 Dec 2026). Copy it again whenever Kata-Kata's changes, with the four tab copies; never edit it by hand here.
   `npm run audit:malay` reads it by default.
