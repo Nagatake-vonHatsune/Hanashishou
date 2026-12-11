@@ -36,6 +36,8 @@ npm run test:e2e     # after build: offline smoke test in Chromium (airplane mod
 
 On GitHub, `.github/workflows/check.yml` runs the build, `npm test` and the four e2e scripts (Playwright 1.63.0, headless Chromium, added in CI only) on every pull request and every push to `main`, so a change made where no browser can run (Claude Duet) still has its screens checked. It maps the system font to Inter (`.github/fonts/56-prefer-inter.conf`, a stand-in for the phone's SF Pro), because Ubuntu's default DejaVu Sans is much wider than a phone's font and fails the sideways-phone fit checks.
 
+`.github/workflows/a11y.yml` is the accessibility audit (RELEASE-1.0 item 12). `tests/e2e/a11y.mjs` runs axe-core (WCAG 2.1 A/AA and best practices) on 20 screens plus the first-run check, in all four themes light and dark, high contrast, and the Japanese and Malay interface; any serious or critical WCAG finding fails the check, and every colour pair below the minimum is listed in the log. Lighthouse then scores the start page (mobile and desktop). Colour rules: text uses `--accent-text`, `--warm` and `--formal` rather than fixed colours, and nothing readable is faded with `opacity`.
+
 ## Layout
 
 ```
