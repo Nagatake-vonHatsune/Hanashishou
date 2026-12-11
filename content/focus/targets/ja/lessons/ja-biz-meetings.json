@@ -1,0 +1,1565 @@
+{
+ "id": "ja-biz-meetings",
+ "group": "business",
+ "icon": "👥",
+ "order": 4,
+ "title": {
+  "en": "Meetings: opinions and actions",
+  "ja": "会議：意見とアクション",
+  "ms": "Mesyuarat: pendapat dan tindakan"
+ },
+ "summary": {
+  "en": "Open a meeting, give your view, agree and disagree politely, and close with clear actions, in Japanese. Set at a Japanese company, with colleagues in Kuala Lumpur and head office in Osaka.",
+  "ja": "日本語で会議を始め、意見を言い、ていねいに賛成・反対し、はっきりしたアクションで締めくくります。舞台は日系企業で、クアラルンプールの同僚や大阪本社との会議です。",
+  "ms": "Buka mesyuarat, beri pandangan, setuju dan tidak setuju dengan sopan, dan tutup dengan tindakan yang jelas, dalam bahasa Jepun. Latarnya syarikat Jepun, bersama rakan sekerja di Kuala Lumpur dan ibu pejabat di Osaka."
+ },
+ "goal": {
+  "en": "Take part in a meeting in Japanese: give your view, disagree without sounding rude, and sum up who will do what by when.",
+  "ms": "Mengambil bahagian dalam mesyuarat dalam bahasa Jepun: beri pandangan, tidak bersetuju tanpa kedengaran kasar, dan rumuskan siapa buat apa dan bila."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Talk about the meetings you have at work. Then two quick pairs and one meeting opening with a slip in it.",
+    "ms": "Bercakap tentang mesyuarat di tempat kerja anda. Kemudian dua pasangan ayat pantas dan satu pembukaan mesyuarat yang ada kesilapan."
+   },
+   "teacher": {
+    "en": "Ask two or three learners who chairs their meetings and how they start. Note one real opening line to come back to.",
+    "ms": "Tanya dua atau tiga pelajar siapa yang mempengerusikan mesyuarat mereka dan bagaimana mesyuarat itu dimulakan. Catat satu ayat pembukaan sebenar untuk digunakan semula."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "jbm-w1",
+     "band": 2,
+     "task": {
+      "en": "Meetings at work. Answer the three questions with examples.",
+      "ms": "Mesyuarat di tempat kerja. Jawab tiga soalan dengan contoh."
+     },
+     "questions": [
+      "普段の一週間に、どんな会議がありますか。",
+      "会議はだれが進めますか。どのように始まりますか。",
+      "日本語で意見を言うのは簡単ですか。どうしてですか。"
+     ],
+     "phrases": [
+      "毎週〜に会議があります。",
+      "〜が司会をします。",
+      "まず〜から始まります。",
+      "〜のが難しいです。",
+      "〜ようにしています。"
+     ],
+     "models": {
+      "2": "毎週月曜日にチームの会議があります。課長が会議を進めます。まず先週の数字から始まります。みんな話すのが速いので、日本語で意見を言うのは難しいです。",
+      "3": "月曜日に生産会議、木曜日に大阪本社とのオンライン会議があります。どちらも課長が進めて、たいてい先週の数字の確認から始まります。話が速いと意見を言うのが難しいので、前もって言いたいことを一つか二つ準備するようにしています。",
+      "4": "たいてい月曜日に生産会議があり、木曜日には大阪本社とのオンライン会議があります。どちらも課長が司会を務め、先週の実績の確認から始まります。日本語で意見を言うことには少しずつ慣れてきましたが、議論が速く進むと、なかなか口を挟めません。そのため、事前に要点を一つか二つまとめておくようにしています。"
+     }
+    },
+    {
+     "id": "jbm-l01",
+     "kind": "pair",
+     "band": 2,
+     "context": "Opening the weekly meeting",
+     "options": [
+      {
+       "text": "それでは、会議を始めます。まず、今日の議題を確認しましょう。",
+       "meaning": {
+        "en": "会議を始めます = I'll start the meeting; 始める takes を because you start it.",
+        "ms": "会議を始めます = saya mulakan mesyuarat; 始める mengambil を kerana anda yang memulakannya."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "それでは、会議を始まります。まず、今日の議題を確認しましょう。",
+       "meaning": {
+        "en": "始まります = it starts by itself; with を and you as the doer, use 始めます.",
+        "ms": "始まります = ia bermula dengan sendirinya; dengan を dan anda sebagai pelaku, guna 始めます."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "始まる means the meeting starts by itself. You are starting it, so say 会議を始めます (or 会議が始まります).",
+        "ms": "始まる bermaksud mesyuarat bermula dengan sendirinya. Anda yang memulakannya, jadi sebut 会議を始めます (atau 会議が始まります)."
+       },
+       "fix": "それでは、会議を始めます。まず、今日の議題を確認しましょう。"
+      }
+     ]
+    },
+    {
+     "id": "jbm-l02",
+     "kind": "pair",
+     "band": 2,
+     "context": "Giving your view on a delay",
+     "options": [
+      {
+       "text": "私は、テストの結果を待ったほうがいいと思います。",
+       "meaning": {
+        "en": "待ったほうがいい = it would be better to wait; the た form + ほうがいい gives advice.",
+        "ms": "待ったほうがいい = lebih baik tunggu; bentuk た + ほうがいい memberi nasihat."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "私は、テストの結果を待ったほうがいいだと思います。",
+       "meaning": {
+        "en": "いいだと思います = だ cannot follow an い-adjective; say いいと思います.",
+        "ms": "いいだと思います = だ tidak boleh mengikuti kata sifat い; sebut いいと思います."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "Before と思います, an い-adjective stays as it is: いいと思います. Only nouns and な-adjectives take だ.",
+        "ms": "Sebelum と思います, kata sifat い kekal seperti biasa: いいと思います. Hanya kata nama dan kata sifat な mengambil だ."
+       },
+       "fix": "私は、テストの結果を待ったほうがいいと思います。"
+      }
+     ]
+    },
+    {
+     "id": "jbm-l03",
+     "kind": "slip",
+     "band": 2,
+     "context": "Aina opens a project meeting",
+     "options": [
+      {
+       "text": "皆さん、おはようございます。お集まりいただき、ありがとうございます。",
+       "meaning": {
+        "en": "お集まりいただき = thank you for gathering; a polite thanks at the start of a meeting.",
+        "ms": "お集まりいただき = terima kasih kerana berkumpul; ucapan terima kasih yang sopan pada awal mesyuarat."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "今日は、ペナン工場のプロジェクトの1回目の進捗会議です。",
+       "meaning": {
+        "en": "1回目 = the first one; 回 counts meetings and other events that happen again.",
+        "ms": "1回目 = yang pertama; 回 digunakan untuk mengira mesyuarat dan acara yang berulang."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "大阪本社の佐藤さんも、オンラインで会議を出席します。",
+       "meaning": {
+        "en": "会議を出席します = 出席する takes に for the event: 会議に出席します.",
+        "ms": "会議を出席します = 出席する mengambil に untuk acara: 会議に出席します."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "出席する takes に for the meeting you attend: 会議に出席します.",
+        "ms": "出席する mengambil に untuk mesyuarat yang dihadiri: 会議に出席します."
+       },
+       "fix": "大阪本社の佐藤さんも、オンラインで会議に出席します。"
+      },
+      {
+       "text": "では、ラヴィさん、スケジュールから説明していただけますか。",
+       "meaning": {
+        "en": "説明していただけますか = could you explain; a polite way to hand over to the first speaker.",
+        "ms": "説明していただけますか = bolehkah anda terangkan; cara sopan menyerahkan giliran kepada penutur pertama."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Malay 'menghadiri mesyuarat' takes the meeting as a direct object, so を feels natural. Japanese 出席する takes に.",
+      "ms": "Dalam bahasa Melayu, 'menghadiri mesyuarat' mengambil mesyuarat sebagai objek terus, jadi を terasa betul. 出席する dalam bahasa Jepun mengambil に."
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Listen to a production meeting. Notice the highlighted phrases, then check what you noticed.",
+    "ms": "Dengar mesyuarat pengeluaran. Perhatikan frasa yang ditonjolkan, kemudian semak apa yang anda perasan."
+   },
+   "teacher": {
+    "en": "Play the meeting (P). Ask: how does Ravi disagree without sounding rude? What are the two actions at the end?",
+    "ms": "Mainkan mesyuarat (P). Tanya: bagaimana Ravi tidak bersetuju tanpa kedengaran kasar? Apakah dua tindakan di akhir?"
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "jbm-m1",
+     "title": {
+      "en": "A weekly production meeting at Aozora Electronics",
+      "ja": "アオゾラ電子の週1回の生産会議",
+      "ms": "Mesyuarat pengeluaran mingguan di Aozora Electronics"
+     },
+     "lines": [
+      {
+       "speaker": "田中課長",
+       "text": "**それでは、始めましょうか**。**今日の目的は**、新しいシフト計画を決める**ことです**。"
+      },
+      {
+       "speaker": "田中課長",
+       "text": "アイナさん、**どう思いますか**。"
+      },
+      {
+       "speaker": "アイナ",
+       "text": "**私としては**、3月まではシフトは二つで十分**だと思います**。"
+      },
+      {
+       "speaker": "ラヴィ",
+       "text": "**アイナさんの言うことも分かるんですが**、大阪からの注文が**増えている**んです。"
+      },
+      {
+       "speaker": "佐藤（大阪本社）",
+       "text": "私も**ラヴィさんの意見に賛成です**。注文の数字を**もう一度確認してもいいでしょうか**。"
+      },
+      {
+       "speaker": "田中課長",
+       "text": "そうしましょう。**では、まとめます**。ラヴィさんが木曜日**までに**数字を送って、金曜日の会議**で**決めます。"
+      }
+     ],
+     "points": [
+      {
+       "en": "Open and give the aim: それでは、始めましょうか。今日の目的は〜ことです。",
+       "ms": "Buka dan nyatakan tujuan: それでは、始めましょうか。今日の目的は〜ことです。"
+      },
+      {
+       "en": "Ask for a view: どう思いますか, or to a superior, どうお考えですか.",
+       "ms": "Minta pandangan: どう思いますか, atau kepada orang atasan, どうお考えですか."
+      },
+      {
+       "en": "Give a view: 私としては, then the plain form + と思います. Nouns and な-adjectives take だ: 十分だと思います.",
+       "ms": "Beri pandangan: 私としては, kemudian bentuk biasa + と思います. Kata nama dan kata sifat な mengambil だ: 十分だと思います."
+      },
+      {
+       "en": "Disagree softly: show you listened (〜も分かるんですが, 確かに〜が), then give your reason.",
+       "ms": "Tidak bersetuju dengan lembut: tunjukkan anda mendengar (〜も分かるんですが, 確かに〜が), kemudian beri sebab anda."
+      },
+      {
+       "en": "Close with actions: who, what, and the deadline with までに; decide で, at the next meeting.",
+       "ms": "Tutup dengan tindakan: siapa, apa, dan tarikh akhir dengan までに; buat keputusan で, dalam mesyuarat seterusnya."
+      }
+     ]
+    },
+    {
+     "id": "jbm-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "Tanaka, your section manager, asks what you think of the plan",
+     "prompt": "課長の案に反対するとき、どの言い方が使えますか。",
+     "options": [
+      {
+       "text": "すみません、私は少し違う意見です。先にコストを確認してもいいですか。",
+       "meaning": {
+        "en": "少し違う意見です = my view is a little different; a soft way to say no.",
+        "ms": "少し違う意見です = pandangan saya sedikit berbeza; cara lembut untuk tidak bersetuju."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "おっしゃることは分かりますが、コストが少し高すぎるかもしれません。",
+       "meaning": {
+        "en": "おっしゃることは分かりますが = I understand what you say, but; listen first, then disagree.",
+        "ms": "おっしゃることは分かりますが = saya faham apa yang dikatakan, tetapi; dengar dahulu, kemudian tidak bersetuju."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "ご趣旨はよく理解しておりますが、今年度の予算で賄えるかどうか、やや懸念がございます。",
+       "meaning": {
+        "en": "懸念がございます = I have some concern; a formal, humble way to raise a doubt.",
+        "ms": "懸念がございます = saya ada sedikit kebimbangan; cara formal dan merendah diri untuk menyuarakan keraguan."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "いいえ、それは違います。コストが高すぎます。",
+       "meaning": {
+        "en": "それは違います = that's wrong; good Japanese, but too blunt to say to your manager.",
+        "ms": "それは違います = itu salah; bahasa Jepun yang betul, tetapi terlalu terus terang untuk pengurus anda."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but それは違います sounds rude to a manager. Show you listened first: おっしゃることは分かりますが…",
+        "ms": "Tatabahasanya betul, tetapi それは違います kedengaran kasar kepada pengurus. Tunjukkan anda mendengar dahulu: おっしゃることは分かりますが…"
+       },
+       "fix": "おっしゃることは分かりますが、コストが高すぎると思います。"
+      }
+     ]
+    },
+    {
+     "id": "jbm-l05",
+     "kind": "pair",
+     "band": 2,
+     "context": "Agreeing with a colleague",
+     "options": [
+      {
+       "text": "ラヴィさんの意見に賛成です。注文が増えていますから。",
+       "meaning": {
+        "en": "意見に賛成です = I agree with the view; 賛成 takes に for what you agree with.",
+        "ms": "意見に賛成です = saya bersetuju dengan pendapat itu; 賛成 mengambil に untuk perkara yang dipersetujui."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "ラヴィさんの意見を賛成です。注文が増えていますから。",
+       "meaning": {
+        "en": "意見を賛成 = 賛成です does not take を; mark what you agree with by に.",
+        "ms": "意見を賛成 = 賛成です tidak mengambil を; tandakan perkara yang dipersetujui dengan に."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "賛成 takes に for the view you agree with: ラヴィさんの意見に賛成です.",
+        "ms": "賛成 mengambil に untuk pendapat yang dipersetujui: ラヴィさんの意見に賛成です."
+       },
+       "fix": "ラヴィさんの意見に賛成です。注文が増えていますから。"
+      }
+     ]
+    },
+    {
+     "id": "jbm-l06",
+     "kind": "spot",
+     "band": 2,
+     "context": "Asking a colleague for an opinion",
+     "options": [
+      {
+       "text": "アイナさん、計画新しいシフトについてどう思いますか。",
+       "meaning": {
+        "en": "計画新しいシフト = Malay order; in Japanese the describing words come first: 新しいシフト計画.",
+        "ms": "計画新しいシフト = susunan bahasa Melayu; dalam bahasa Jepun penerang datang dahulu: 新しいシフト計画."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "In Japanese the describing words go before the noun: 新しいシフト計画, not 計画新しいシフト.",
+        "ms": "Dalam bahasa Jepun, penerang diletakkan sebelum kata nama: 新しいシフト計画, bukan 計画新しいシフト."
+       },
+       "fix": "アイナさん、新しいシフト計画についてどう思いますか。"
+      },
+      {
+       "text": "アイナさん、新しいシフト計画についてどう思いますか。",
+       "meaning": {
+        "en": "についてどう思いますか = what do you think about; asks a colleague's opinion.",
+        "ms": "についてどう思いますか = apa pendapat anda tentang; meminta pendapat rakan sekerja."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "アイナさん、新しいシフト計画について、ご意見を聞かせてもらえますか。",
+       "meaning": {
+        "en": "ご意見を聞かせてもらえますか = could you let me hear your view; a little more formal.",
+        "ms": "ご意見を聞かせてもらえますか = bolehkah saya dengar pandangan anda; sedikit lebih formal."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jbm-l07",
+     "kind": "slip",
+     "band": 3,
+     "context": "Tanaka closes the meeting",
+     "options": [
+      {
+       "text": "では、まとめます。3月までは、シフトを二つのままにします。",
+       "meaning": {
+        "en": "二つのままにします = we keep it at two; ままにする means leave it as it is.",
+        "ms": "二つのままにします = kita kekalkan dua; ままにする bermaksud biarkan seperti sedia ada."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "ラヴィさんは、木曜日までに注文の数字を送ってください。",
+       "meaning": {
+        "en": "木曜日までに = by Thursday; までに marks the deadline for one action.",
+        "ms": "木曜日までに = sebelum atau pada hari Khamis; までに menandakan tarikh akhir untuk satu tindakan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "残業の件は、まだ決めませんでした。",
+       "meaning": {
+        "en": "まだ決めませんでした = a past negative; for 'not decided yet', say まだ決めていません.",
+        "ms": "まだ決めませんでした = negatif lampau; untuk 'belum diputuskan', sebut まだ決めていません."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "For something not done yet, use まだ + 〜ていません: まだ決めていません.",
+        "ms": "Untuk perkara yang belum dibuat, guna まだ + 〜ていません: まだ決めていません."
+       },
+       "fix": "残業の件は、まだ決めていません。",
+       "review": "まだ〜なかった can appear when telling a past story (that day we still had not...); for the present state at a meeting, 〜ていません is the standard form."
+      },
+      {
+       "text": "皆さん、ありがとうございました。次回は来週の金曜日です。",
+       "meaning": {
+        "en": "次回 = next time; a short way to give the date of the next meeting.",
+        "ms": "次回 = kali seterusnya; cara ringkas untuk memberi tarikh mesyuarat seterusnya."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Malay 'belum' means 'not yet' with no tense, so speakers reach for the past negative. Japanese uses まだ〜ていません.",
+      "ms": "'Belum' dalam bahasa Melayu bermaksud 'not yet' tanpa kala, jadi penutur memilih bentuk negatif lampau. Bahasa Jepun menggunakan まだ〜ていません."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Eighteen short items: opening, giving your view, agreeing, disagreeing, keeping on track and summing up. Read every explanation, even when you are right.",
+    "ms": "Lapan belas soalan ringkas: membuka, memberi pandangan, bersetuju, tidak bersetuju, kembali ke topik dan merumus. Baca setiap penerangan, walaupun anda betul."
+   },
+   "teacher": {
+    "en": "After each \"too blunt\" answer, ask the room for a softer version before you reveal the fix.",
+    "ms": "Selepas setiap jawapan \"terlalu terus terang\", minta kelas cadangkan versi yang lebih lembut sebelum menunjukkan pembetulan."
+   },
+   "steps": [
+    {
+     "id": "jbm-l08",
+     "kind": "choice",
+     "band": 2,
+     "context": "Starting a meeting with a client",
+     "prompt": "どの始め方が使えますか。",
+     "options": [
+      {
+       "text": "皆さん、おはようございます。では、始めましょう。",
+       "meaning": {
+        "en": "始めましょう = let's start; a short, clear way to open.",
+        "ms": "始めましょう = mari kita mulakan; cara ringkas dan jelas untuk membuka mesyuarat."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "本日はお集まりいただき、ありがとうございます。本日の目的は、スケジュールの確認です。",
+       "meaning": {
+        "en": "本日の目的は = the purpose of today is; says why the meeting is held.",
+        "ms": "本日の目的は = tujuan hari ini ialah; menyatakan sebab mesyuarat diadakan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "お忙しいところお時間をいただき、ありがとうございます。本日は、スケジュールについて合意できればと存じます。",
+       "meaning": {
+        "en": "合意できればと存じます = I hope we can agree; a humble C1 way to state the aim.",
+        "ms": "合意できればと存じます = saya harap kita dapat bersetuju; cara tahap C1 yang merendah diri untuk menyatakan matlamat."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "本日はお集まりいただき、ありがとうございます。本日の目的は、スケジュールを確認するです。",
+       "meaning": {
+        "en": "確認するです = a verb cannot go straight before です here; say 確認することです.",
+        "ms": "確認するです = kata kerja tidak boleh terus diikuti です di sini; sebut 確認することです."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "After 目的は, turn the verb into a noun with こと: 目的は、スケジュールを確認することです.",
+        "ms": "Selepas 目的は, jadikan kata kerja kata nama dengan こと: 目的は、スケジュールを確認することです."
+       },
+       "fix": "本日はお集まりいただき、ありがとうございます。本日の目的は、スケジュールを確認することです。"
+      }
+     ]
+    },
+    {
+     "id": "jbm-l09",
+     "kind": "pair",
+     "band": 2,
+     "context": "Interrupting in a meeting with a client",
+     "options": [
+      {
+       "text": "お話の途中、すみません。一つよろしいでしょうか。",
+       "meaning": {
+        "en": "お話の途中、すみません = sorry to interrupt; then ask if you may speak.",
+        "ms": "お話の途中、すみません = maaf mencelah; kemudian minta izin untuk bercakap."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "ちょっと待ってください。言いたいことがあります。",
+       "meaning": {
+        "en": "ちょっと待ってください = wait a moment; good Japanese, but too abrupt to stop a client.",
+        "ms": "ちょっと待ってください = tunggu sekejap; bahasa Jepun yang betul, tetapi terlalu mendadak untuk menghentikan pelanggan."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but it stops the client sharply. Apologise and ask first: お話の途中すみません、一つよろしいでしょうか.",
+        "ms": "Tatabahasanya betul, tetapi ia menghentikan pelanggan secara mendadak. Minta maaf dan minta izin dahulu: お話の途中すみません、一つよろしいでしょうか."
+       },
+       "fix": "お話の途中、すみません。一つよろしいでしょうか。"
+      }
+     ]
+    },
+    {
+     "id": "jbm-l10",
+     "kind": "spot",
+     "band": 3,
+     "context": "Giving your view on hiring extra staff",
+     "options": [
+      {
+       "text": "私は人を増やすべきだと思います。今、注文がどんどん増えますから。",
+       "meaning": {
+        "en": "増えます = will increase, or usually does; for a change happening now, say 増えています.",
+        "ms": "増えます = akan bertambah, atau biasanya bertambah; untuk perubahan yang sedang berlaku, sebut 増えています."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "For a trend happening now, use 〜ている: 注文が増えています. 増えます sounds like the future.",
+        "ms": "Untuk aliran yang sedang berlaku, guna 〜ている: 注文が増えています. 増えます kedengaran seperti masa depan."
+       },
+       "fix": "私は人を増やすべきだと思います。今、注文がどんどん増えていますから。"
+      },
+      {
+       "text": "私は人を増やすべきだと思います。今、注文がどんどん増えていますから。",
+       "meaning": {
+        "en": "増えています = is increasing now; 〜ている shows a change in progress.",
+        "ms": "増えています = sedang bertambah; 〜ている menunjukkan perubahan yang sedang berlaku."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "人員の増強が必要だと考えます。6月以降、受注が右肩上がりで伸びていますので。",
+       "meaning": {
+        "en": "右肩上がり = rising steadily; a business phrase for a trend going up.",
+        "ms": "右肩上がり = meningkat secara berterusan; frasa perniagaan untuk aliran yang naik."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "id": "jbm-l11",
+     "kind": "choice",
+     "band": 2,
+     "context": "Agreeing in a meeting with your department head",
+     "prompt": "どの賛成の言い方が使えますか。",
+     "options": [
+      {
+       "text": "賛成です。いい考えだと思います。",
+       "meaning": {
+        "en": "いい考えだと思います = I think it's a good idea; 考え is a noun, so だ.",
+        "ms": "いい考えだと思います = saya rasa itu idea yang baik; 考え kata nama, jadi だ."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "私もまったく同じ意見です。",
+       "meaning": {
+        "en": "まったく同じ意見 = exactly the same view; strong, friendly agreement.",
+        "ms": "まったく同じ意見 = pandangan yang sama sekali; persetujuan yang kuat dan mesra."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "部長のおっしゃるとおりだと思います。",
+       "meaning": {
+        "en": "おっしゃるとおり = just as you say; respectful おっしゃる for the head's words.",
+        "ms": "おっしゃるとおり = tepat seperti yang dikatakan; おっしゃる hormat untuk kata-kata ketua."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "部長の申し上げるとおりだと思います。",
+       "meaning": {
+        "en": "申し上げる = humble 'say', for your own words; for a superior's words, use おっしゃる.",
+        "ms": "申し上げる = 'berkata' merendah diri, untuk kata-kata sendiri; untuk kata-kata orang atasan, guna おっしゃる."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "申し上げる lowers the speaker, so it is only for your own words. For your head's words: おっしゃるとおりです.",
+        "ms": "申し上げる merendahkan penutur, jadi ia hanya untuk kata-kata sendiri. Untuk kata-kata ketua: おっしゃるとおりです."
+       },
+       "fix": "部長のおっしゃるとおりだと思います。"
+      }
+     ]
+    },
+    {
+     "id": "jbm-l12",
+     "kind": "pair",
+     "band": 3,
+     "context": "Partly agreeing with a colleague",
+     "options": [
+      {
+       "text": "ある程度は賛成ですが、時期が少し心配です。",
+       "meaning": {
+        "en": "ある程度は = up to a point; agree partly, then add your worry with が.",
+        "ms": "ある程度は = sehingga tahap tertentu; setuju sebahagian, kemudian tambah kebimbangan dengan が."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "ある程度は賛成ですが、時期が少し心配なです。",
+       "meaning": {
+        "en": "心配なです = な drops before です; say 心配です.",
+        "ms": "心配なです = な digugurkan sebelum です; sebut 心配です."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "A な-adjective loses な before です: 心配です. Keep な only before a noun: 心配な点.",
+        "ms": "Kata sifat な kehilangan な sebelum です: 心配です. Kekalkan な hanya sebelum kata nama: 心配な点."
+       },
+       "fix": "ある程度は賛成ですが、時期が少し心配です。"
+      }
+     ]
+    },
+    {
+     "id": "jbm-l13",
+     "kind": "slip",
+     "band": 3,
+     "context": "Ravi disagrees with the plan",
+     "options": [
+      {
+       "text": "アイナさん、面白い案ですね。",
+       "meaning": {
+        "en": "面白い案ですね = an interesting idea; a kind start before a doubt.",
+        "ms": "面白い案ですね = idea yang menarik; permulaan yang baik sebelum menyuarakan keraguan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "ただ、大阪の注文に対応できるかどうか、少し心配です。",
+       "meaning": {
+        "en": "かどうか = whether or not; turns a yes-no question into part of the sentence.",
+        "ms": "かどうか = sama ada atau tidak; menjadikan soalan ya-tidak sebahagian daripada ayat."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "先週、大阪のお客様を会って、話を聞きました。",
+       "meaning": {
+        "en": "お客様を会って = 会う takes に for the person you meet: お客様に会って.",
+        "ms": "お客様を会って = 会う mengambil に untuk orang yang ditemui: お客様に会って."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "会う marks the person you meet with に, not を: お客様に会って.",
+        "ms": "会う menandakan orang yang ditemui dengan に, bukan を: お客様に会って."
+       },
+       "fix": "先週、大阪のお客様に会って、話を聞きました。"
+      },
+      {
+       "text": "先週は、急ぎの注文が三件ありました。",
+       "meaning": {
+        "en": "三件 = three cases; 件 counts orders, matters and cases.",
+        "ms": "三件 = tiga kes; 件 digunakan untuk mengira pesanan, perkara dan kes."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Malay 'jumpa pelanggan' puts the person straight after the verb, so を feels right. Japanese 会う takes に.",
+      "ms": "Dalam bahasa Melayu, 'jumpa pelanggan' meletakkan orang terus selepas kata kerja, jadi を terasa betul. 会う dalam bahasa Jepun mengambil に."
+     }
+    },
+    {
+     "id": "jbm-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "You don't understand a word in the meeting",
+     "prompt": "どの質問が使えますか。",
+     "options": [
+      {
+       "text": "すみません、「フレックス」というのは、どういう意味ですか。",
+       "meaning": {
+        "en": "〜というのは = the word you just used; asks what a term means.",
+        "ms": "〜というのは = perkataan yang baru digunakan; bertanya maksud sesuatu istilah."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "それがどのように進むのか、もう少し詳しく教えていただけますか。",
+       "meaning": {
+        "en": "もう少し詳しく = in a little more detail; asks politely for more.",
+        "ms": "もう少し詳しく = dengan sedikit lebih terperinci; meminta penjelasan lanjut dengan sopan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "恐れ入りますが、今の点をもう少し噛み砕いてご説明いただけますか。",
+       "meaning": {
+        "en": "噛み砕いて = break it down; a polite C1 way to ask for a simpler explanation.",
+        "ms": "噛み砕いて = huraikan dengan mudah; cara tahap C1 yang sopan untuk meminta penjelasan lebih mudah."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "すみません、「フレックス」のミーニングは何ですか。",
+       "meaning": {
+        "en": "ミーニング = not used in Japanese; say 意味 for the meaning of a word.",
+        "ms": "ミーニング = tidak digunakan dalam bahasa Jepun; sebut 意味 untuk maksud perkataan."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "ミーニング is not a Japanese word. Use 意味: 「フレックス」というのは、どういう意味ですか.",
+        "ms": "ミーニング bukan perkataan Jepun. Guna 意味: 「フレックス」というのは、どういう意味ですか."
+       },
+       "fix": "すみません、「フレックス」の意味は何ですか。"
+      }
+     ]
+    },
+    {
+     "id": "jbm-l15",
+     "kind": "pair",
+     "band": 2,
+     "context": "The discussion goes off topic",
+     "options": [
+      {
+       "text": "すみません、その件は後でもいいですか。本題に戻りましょう。",
+       "meaning": {
+        "en": "本題に戻りましょう = let's go back to the main topic; 後で puts the side topic off.",
+        "ms": "本題に戻りましょう = mari kembali ke topik utama; 後で menangguhkan topik sampingan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "やめてください。それは議題にありません。",
+       "meaning": {
+        "en": "やめてください = please stop; good Japanese, but it sounds like a telling-off in a meeting.",
+        "ms": "やめてください = tolong berhenti; bahasa Jepun yang betul, tetapi kedengaran seperti teguran dalam mesyuarat."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but やめてください is a sharp order. Put the topic off softly: その件は後でもいいですか.",
+        "ms": "Tatabahasanya betul, tetapi やめてください ialah arahan yang keras. Tangguhkan topik dengan lembut: その件は後でもいいですか."
+       },
+       "fix": "すみません、その件は後でもいいですか。本題に戻りましょう。"
+      }
+     ]
+    },
+    {
+     "id": "jbm-l16",
+     "kind": "spot",
+     "band": 3,
+     "context": "Giving your view in a budget meeting",
+     "options": [
+      {
+       "text": "出張費のクレームは、月末までに出したほうがいいと思います。",
+       "meaning": {
+        "en": "クレーム = a complaint in Japanese, not an expense claim; say 精算.",
+        "ms": "クレーム = aduan dalam bahasa Jepun, bukan tuntutan perbelanjaan; sebut 精算."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "In Japanese, クレーム means a complaint. An expense claim is 精算: 出張費の精算書.",
+        "ms": "Dalam bahasa Jepun, クレーム bermaksud aduan. Tuntutan perbelanjaan ialah 精算: 出張費の精算書."
+       },
+       "fix": "出張費の精算書は、月末までに出したほうがいいと思います。"
+      },
+      {
+       "text": "出張費の精算書は、月末までに出したほうがいいと思います。",
+       "meaning": {
+        "en": "精算書 = an expense claim form; クレーム would mean a complaint.",
+        "ms": "精算書 = borang tuntutan perbelanjaan; クレーム akan bermaksud aduan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "出張費の精算は、月末までに済ませるのが望ましいと考えます。",
+       "meaning": {
+        "en": "望ましいと考えます = I consider it desirable; a formal way to give a view.",
+        "ms": "望ましいと考えます = saya anggap ia wajar; cara formal untuk memberi pandangan."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "id": "jbm-l17",
+     "kind": "choice",
+     "band": 2,
+     "context": "Checking that everyone agrees",
+     "prompt": "どの確認の質問が使えますか。",
+     "options": [
+      {
+       "text": "皆さん、これでいいですか。",
+       "meaning": {
+        "en": "これでいいですか = is this OK; a simple check before moving on.",
+        "ms": "これでいいですか = adakah ini baik; semakan ringkas sebelum meneruskan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "次に進む前に、何か気になる点はありますか。",
+       "meaning": {
+        "en": "気になる点 = points that bother you; invites concerns gently.",
+        "ms": "気になる点 = perkara yang merisaukan anda; mengundang kebimbangan dengan lembut."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "次に進む前に、何か質問をありますか。",
+       "meaning": {
+        "en": "質問をありますか = ある takes が, not を: 質問がありますか.",
+        "ms": "質問をありますか = ある mengambil が, bukan を: 質問がありますか."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "ある means 'there is', so the thing that exists takes が: 何か質問がありますか.",
+        "ms": "ある bermaksud 'ada', jadi benda yang wujud mengambil が: 何か質問がありますか."
+       },
+       "fix": "次に進む前に、何か質問がありますか。"
+      }
+     ]
+    },
+    {
+     "id": "jbm-l18",
+     "kind": "slip",
+     "band": 2,
+     "context": "Aina gives a view on a new layout",
+     "options": [
+      {
+       "text": "新しいレイアウトは、いい案だと思います。",
+       "meaning": {
+        "en": "いい案だと思います = I think it's a good plan; 案 is a noun, so だ.",
+        "ms": "いい案だと思います = saya rasa itu rancangan yang baik; 案 kata nama, jadi だ."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "ラインの作業時間が短くなります。",
+       "meaning": {
+        "en": "短くなります = will become shorter; the く form + なる shows a change.",
+        "ms": "短くなります = akan menjadi lebih singkat; bentuk く + なる menunjukkan perubahan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "でも、作業員の研修の時間を増えなければなりません。",
+       "meaning": {
+        "en": "増えなければ = 増える happens by itself; with を, use 増やす: 増やさなければ.",
+        "ms": "増えなければ = 増える berlaku dengan sendirinya; dengan を, guna 増やす: 増やさなければ."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "増える means something increases by itself. You make it increase, so use 増やす: 時間を増やさなければなりません.",
+        "ms": "増える bermaksud sesuatu bertambah dengan sendirinya. Anda yang menambahnya, jadi guna 増やす: 時間を増やさなければなりません."
+       },
+       "fix": "でも、作業員の研修の時間を増やさなければなりません。"
+      },
+      {
+       "text": "始める前に、研修の予定を決めませんか。",
+       "meaning": {
+        "en": "決めませんか = shall we decide; a soft suggestion as a negative question.",
+        "ms": "決めませんか = apa kata kita putuskan; cadangan lembut dalam bentuk soalan negatif."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Malay uses one root, tambah, for both: menambah (add) and bertambah (increase). Japanese has two verbs: 増やす and 増える.",
+      "ms": "Bahasa Melayu menggunakan satu kata dasar, tambah, untuk kedua-duanya: menambah dan bertambah. Bahasa Jepun ada dua kata kerja: 増やす dan 増える."
+     }
+    },
+    {
+     "id": "jbm-l19",
+     "kind": "pair",
+     "band": 3,
+     "context": "Disagreeing with a client's idea",
+     "options": [
+      {
+       "text": "恐れ入りますが、私どもは少し違う見方をしております。",
+       "meaning": {
+        "en": "違う見方をしております = we see it differently; humble and soft for a client.",
+        "ms": "違う見方をしております = kami melihatnya secara berbeza; merendah diri dan lembut untuk pelanggan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "私はあなたの意見に反対です。",
+       "meaning": {
+        "en": "反対です = I'm against it; good Japanese, but too direct to a client, and あなた sounds cold.",
+        "ms": "反対です = saya menentang; bahasa Jepun yang betul, tetapi terlalu terus terang kepada pelanggan, dan あなた kedengaran dingin."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but 反対です is very direct to a client, and あなた sounds cold. Soften it: 少し違う見方をしております.",
+        "ms": "Tatabahasanya betul, tetapi 反対です sangat terus terang kepada pelanggan, dan あなた kedengaran dingin. Lembutkan: 少し違う見方をしております."
+       },
+       "fix": "恐れ入りますが、私どもは少し違う見方をしております。"
+      }
+     ]
+    },
+    {
+     "id": "jbm-l20",
+     "kind": "choice",
+     "band": 4,
+     "context": "Summing up the decision",
+     "prompt": "どのまとめ方が使えますか。",
+     "options": [
+      {
+       "text": "今日は、二つのことが決まりました。",
+       "meaning": {
+        "en": "決まりました = was decided; 決まる focuses on the result, not on who decided.",
+        "ms": "決まりました = telah diputuskan; 決まる memberi tumpuan kepada hasil, bukan siapa yang memutuskan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "まとめますと、発売を2週間遅らせることになりました。",
+       "meaning": {
+        "en": "遅らせる = delay something; transitive, so 発売を遅らせる.",
+        "ms": "遅らせる = menangguhkan sesuatu; transitif, jadi 発売を遅らせる."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "ここまでの議論を整理しますと、発売は2週間後ろ倒しということで合意いたしました。",
+       "meaning": {
+        "en": "後ろ倒し = moved later; a business word for pushing back a date.",
+        "ms": "後ろ倒し = dianjakkan ke kemudian; istilah perniagaan untuk menangguhkan tarikh."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "まとめますと、発売を2週間遅れることになりました。",
+       "meaning": {
+        "en": "遅れる = run late by itself; with を, use transitive 遅らせる.",
+        "ms": "遅れる = lewat dengan sendirinya; dengan を, guna 遅らせる yang transitif."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "遅れる means something runs late by itself. To delay it on purpose, use 遅らせる: 発売を遅らせる.",
+        "ms": "遅れる bermaksud sesuatu lewat dengan sendirinya. Untuk menangguhkannya dengan sengaja, guna 遅らせる: 発売を遅らせる."
+       },
+       "fix": "まとめますと、発売を2週間遅らせることになりました。"
+      }
+     ]
+    },
+    {
+     "id": "jbm-l21",
+     "kind": "spot",
+     "band": 2,
+     "context": "Giving an action at the end",
+     "options": [
+      {
+       "text": "ラヴィさん、木曜日まで数字を送ってもらえますか。",
+       "meaning": {
+        "en": "木曜日まで = until Thursday, for something that goes on; for a deadline, use までに.",
+        "ms": "木曜日まで = sehingga hari Khamis, untuk sesuatu yang berterusan; untuk tarikh akhir, guna までに."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "まで means 'until', for something that continues. A one-time deadline takes までに: 木曜日までに送る.",
+        "ms": "まで bermaksud 'sehingga', untuk sesuatu yang berterusan. Tarikh akhir untuk satu tindakan mengambil までに: 木曜日までに送る."
+       },
+       "fix": "ラヴィさん、木曜日までに数字を送ってもらえますか。"
+      },
+      {
+       "text": "ラヴィさん、木曜日までに数字を送ってもらえますか。",
+       "meaning": {
+        "en": "までに = by a deadline; for one action done before that time.",
+        "ms": "までに = sebelum atau pada tarikh akhir; untuk satu tindakan yang selesai sebelum masa itu."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "ラヴィさん、木曜日の会議の前に、数字を皆さんと共有していただけますか。",
+       "meaning": {
+        "en": "共有していただけますか = could you share; a polite request to send it to everyone.",
+        "ms": "共有していただけますか = bolehkah anda kongsikan; permintaan sopan untuk menghantarnya kepada semua."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jbm-l22",
+     "kind": "pair",
+     "band": 2,
+     "context": "Suggesting a time for the next meeting on Friday",
+     "options": [
+      {
+       "text": "金曜日はお祈りがあるので、次の会議は2時半からでもいいですか。",
+       "meaning": {
+        "en": "からでもいいですか = is it all right to start at; a soft request to change the time.",
+        "ms": "からでもいいですか = bolehkah bermula pada; permintaan lembut untuk menukar masa."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "金曜日はお祈りがあるだから、次の会議は2時半からでもいいですか。",
+       "meaning": {
+        "en": "あるだから = だ cannot follow a verb; say あるので or あるから.",
+        "ms": "あるだから = だ tidak boleh mengikuti kata kerja; sebut あるので atau あるから."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "だ never follows a verb. After ある, use ので or から: お祈りがあるので.",
+        "ms": "だ tidak pernah mengikuti kata kerja. Selepas ある, guna ので atau から: お祈りがあるので."
+       },
+       "fix": "金曜日はお祈りがあるので、次の会議は2時半からでもいいですか。"
+      }
+     ]
+    },
+    {
+     "id": "jbm-l23",
+     "kind": "slip",
+     "band": 3,
+     "context": "Aina reads out the action points",
+     "options": [
+      {
+       "text": "今日の会議で決まったことを確認します。",
+       "meaning": {
+        "en": "決まったこと = the things decided; a natural lead-in to the actions.",
+        "ms": "決まったこと = perkara yang telah diputuskan; pengenalan yang wajar kepada tindakan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "シフト計画は、ラヴィさんが月曜日までに人事部に確認します。",
+       "meaning": {
+        "en": "人事部に確認します = check with HR; に marks who you check with.",
+        "ms": "人事部に確認します = semak dengan bahagian sumber manusia; に menandakan pihak yang disemak."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "佐藤さんは数字を確認する後で、報告書を送ります。",
+       "meaning": {
+        "en": "確認する後で = before 後で, the verb takes the た form: 確認した後で.",
+        "ms": "確認する後で = sebelum 後で, kata kerja mengambil bentuk た: 確認した後で."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "Before 後で, the verb is always in the た form, even for the future: 確認した後で送ります.",
+        "ms": "Sebelum 後で, kata kerja sentiasa dalam bentuk た, walaupun untuk masa depan: 確認した後で送ります."
+       },
+       "fix": "佐藤さんは数字を確認した後で、報告書を送ります。"
+      },
+      {
+       "text": "次回の会議は、金曜日の10時からです。",
+       "meaning": {
+        "en": "10時から = starting at ten; から gives the start time.",
+        "ms": "10時から = bermula pukul sepuluh; から memberi masa mula."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Malay 'selepas menyemak' needs no tense on the verb, so the dictionary form feels natural. Japanese 後で always takes the た form.",
+      "ms": "'Selepas menyemak' dalam bahasa Melayu tidak memerlukan kala pada kata kerja, jadi bentuk kamus terasa betul. 後で dalam bahasa Jepun sentiasa mengambil bentuk た."
+     }
+    },
+    {
+     "id": "jbm-l24",
+     "kind": "choice",
+     "band": 3,
+     "context": "The meeting is running late",
+     "prompt": "どの言い方で次に進めますか。",
+     "options": [
+      {
+       "text": "時間がなくなってきたので、次に進みましょう。",
+       "meaning": {
+        "en": "なくなってきた = is running out; 〜てきた shows a change up to now.",
+        "ms": "なくなってきた = semakin habis; 〜てきた menunjukkan perubahan sehingga kini."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "時間の都合もありますので、次の議題に移ってもよろしいでしょうか。",
+       "meaning": {
+        "en": "時間の都合 = the time we have; a polite reason before moving on.",
+        "ms": "時間の都合 = kekangan masa; sebab yang sopan sebelum beralih."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "時間がありません。次。",
+       "meaning": {
+        "en": "次。 = next; a bare word that sounds like an order and cuts people off.",
+        "ms": "次。 = seterusnya; satu perkataan sahaja yang kedengaran seperti arahan dan memotong orang lain."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but it sounds abrupt and cuts people off. Give a reason and suggest: 次に進みましょう.",
+        "ms": "Tatabahasanya betul, tetapi kedengaran mendadak dan memotong orang lain. Beri sebab dan cadangkan: 次に進みましょう."
+       },
+       "fix": "時間がなくなってきたので、次に進みましょう。"
+      }
+     ]
+    },
+    {
+     "id": "jbm-l25",
+     "kind": "pair",
+     "band": 4,
+     "context": "Questioning a senior colleague's idea",
+     "options": [
+      {
+       "text": "差し支えなければ、別の見方を申し上げてもよろしいでしょうか。",
+       "meaning": {
+        "en": "別の見方を申し上げても = may I offer another view; humble 申し上げる for your own words.",
+        "ms": "別の見方を申し上げても = bolehkah saya kemukakan pandangan lain; 申し上げる merendah diri untuk kata-kata sendiri."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "その案は、うまくいかないと思います。",
+       "meaning": {
+        "en": "うまくいかない = won't work; good Japanese, but too flat to say to a senior colleague.",
+        "ms": "うまくいかない = tidak akan berjaya; bahasa Jepun yang betul, tetapi terlalu mendatar untuk rakan sekerja senior."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but it flatly rejects a senior's idea. Ask first: 別の見方を申し上げてもよろしいでしょうか.",
+        "ms": "Tatabahasanya betul, tetapi ia menolak idea orang senior secara mendatar. Minta izin dahulu: 別の見方を申し上げてもよろしいでしょうか."
+       },
+       "fix": "差し支えなければ、別の見方を申し上げてもよろしいでしょうか。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now speak for longer: chair a short meeting, then give a balanced view. Use the questions as a guide.",
+    "ms": "Sekarang bercakap lebih lama: pengerusikan mesyuarat ringkas, kemudian beri pandangan yang seimbang. Gunakan soalan sebagai panduan."
+   },
+   "teacher": {
+    "en": "Give each group three minutes for the meeting. Listen for と思います, が and までに, and note one good line to share.",
+    "ms": "Beri setiap kumpulan tiga minit untuk mesyuarat. Dengar と思います, が dan までに, dan catat satu ayat yang baik untuk dikongsi."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "jbm-f1",
+     "band": 3,
+     "task": {
+      "en": "Chair a short meeting: should the year-end party (忘年会) move to January? Open it, ask two people for their view, and sum up the actions.",
+      "ms": "Pengerusikan mesyuarat ringkas: patutkah majlis akhir tahun (忘年会) dipindahkan ke Januari? Buka mesyuarat, minta pandangan dua orang, dan rumuskan tindakan."
+     },
+     "questions": [
+      "どのように会議を始めて、目的を言いますか。",
+      "一人ひとりに、どのように意見を聞きますか。",
+      "だれが、何を、いつまでにしますか。"
+     ],
+     "phrases": [
+      "それでは、始めましょうか。",
+      "今日の目的は〜ことです。",
+      "〜さんはどう思いますか。",
+      "まとめますと、〜",
+      "〜さんが〜までに〜ます。"
+     ],
+     "models": {
+      "2": "それでは、始めましょう。今日の目的は、忘年会の日にちを決めることです。ラヴィさんはどう思いますか。佐藤さんはどうですか。では、まとめます。1月に変えます。アイナさんが金曜日までにお店に電話します。",
+      "3": "それでは、始めましょうか。今日の目的は、忘年会を1月に変えるかどうかを決めることです。12月は忙しい人が多いので、まずラヴィさんの意見を聞かせてください。佐藤さんはどう思いますか。では、まとめますと、1月の第2金曜日にします。アイナさんが今週中にハラールのお店を三つ探して、ラヴィさんが来週の月曜日までに皆さんの都合を確認します。",
+      "4": "お疲れさまです。時間になりましたので、始めさせていただきます。本日の目的は、忘年会を1月に移すかどうかを決めることです。年末は出張や休暇が重なりやすいので、まずはラヴィさんのご意見をお聞かせいただけますか。佐藤さんはいかがでしょうか。ありがとうございます。では、整理しますと、新年会として1月の第2金曜日に行うことで合意しました。アイナさんがハラール対応のお店の候補を今週中に三つ挙げ、ラヴィさんが来週月曜日までに出欠を取りまとめます。"
+     }
+    },
+    {
+     "id": "jbm-f2",
+     "kind": "spot",
+     "band": 3,
+     "context": "After the discussion",
+     "options": [
+      {
+       "text": "最終的な決定は、次の会議に行います。",
+       "meaning": {
+        "en": "次の会議に = に marks a point or goal; for where an action happens, use で: 次の会議で.",
+        "ms": "次の会議に = に menandakan titik atau destinasi; untuk tempat tindakan berlaku, guna で: 次の会議で."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "The decision is made at the meeting, so mark it like the place of an action, with で: 次の会議で行います.",
+        "ms": "Keputusan dibuat dalam mesyuarat, jadi tandakan seperti tempat tindakan, dengan で: 次の会議で行います."
+       },
+       "fix": "最終的な決定は、次の会議で行います。"
+      },
+      {
+       "text": "最終的な決定は、次の会議で行います。",
+       "meaning": {
+        "en": "次の会議で = at the next meeting; で marks where an action happens.",
+        "ms": "次の会議で = dalam mesyuarat seterusnya; で menandakan tempat sesuatu tindakan berlaku."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "最終判断は、次回の会議まで保留にしておきましょう。",
+       "meaning": {
+        "en": "保留にしておきましょう = let's leave it on hold; まで (until) fits here because the waiting goes on.",
+        "ms": "保留にしておきましょう = mari kita tangguhkan dahulu; まで (sehingga) sesuai kerana penangguhan berterusan."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "jbm-f3",
+     "band": 4,
+     "task": {
+      "en": "A manager from head office in Osaka proposes moving all Malaysian orders to a new system in March. Give your view: agree with part of it and disagree politely with the rest.",
+      "ms": "Seorang pengurus dari ibu pejabat di Osaka mencadangkan semua pesanan Malaysia dipindahkan ke sistem baharu pada bulan Mac. Beri pandangan anda: setuju dengan sebahagiannya dan tidak bersetuju dengan sopan dengan selebihnya."
+     },
+     "questions": [
+      "その案のどの部分に賛成ですか。それはなぜですか。",
+      "3月について、何が心配ですか。",
+      "代わりに、何を提案しますか。"
+     ],
+     "phrases": [
+      "〜という点には賛成です。",
+      "確かに〜ですが、",
+      "〜が少し心配です。",
+      "〜てはいかがでしょうか。",
+      "〜のではないでしょうか。"
+     ],
+     "models": {
+      "2": "新しいシステムはいいと思います。注文の確認が速くなります。でも、3月は少し心配です。3月は注文が多いです。5月に変えるのはどうですか。",
+      "3": "新しいシステムで注文の確認が速くなるという点には賛成です。ただ、3月は一年で一番忙しい時期なので、少し心配です。まずペナン工場で試してから、5月に全部変えてはいかがでしょうか。",
+      "4": "システムを一本化して注文処理を効率化するという方向性には、全面的に賛成です。確かに早く移行するメリットは大きいのですが、3月は年度末で受注が集中するため、現場の負担がかなり大きくなるのではないでしょうか。まずはペナン工場で1か月試験運用し、課題を洗い出したうえで、5月に全面移行するという段階的な進め方をご提案したいと存じます。"
+     }
+    },
+    {
+     "id": "jbm-f4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Asking for copies of a five-page report for ten people",
+     "options": [
+      {
+       "text": "5ページの報告書を10枚コピーしてもらえますか。",
+       "meaning": {
+        "en": "10枚 = ten sheets; for ten copies of a document, use 部: 10部.",
+        "ms": "10枚 = sepuluh helai; untuk sepuluh salinan dokumen, guna 部: 10部."
+       },
+       "verdict": "wrong",
+       "error": "counter",
+       "note": {
+        "en": "枚 counts flat sheets. Copies of a document, however many pages, are counted with 部: 10部.",
+        "ms": "枚 mengira helaian rata. Salinan dokumen, walau berapa halaman pun, dikira dengan 部: 10部."
+       },
+       "fix": "5ページの報告書を10部コピーしてもらえますか。",
+       "review": "10枚 would be right for ten single sheets; here the report has five pages, so ten copies is 10部."
+      },
+      {
+       "text": "5ページの報告書を10部コピーしてもらえますか。",
+       "meaning": {
+        "en": "10部 = ten copies; 部 counts copies of a document or booklet.",
+        "ms": "10部 = sepuluh salinan; 部 mengira salinan dokumen atau buku kecil."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "報告書を、参加者の人数分印刷していただけますか。",
+       "meaning": {
+        "en": "人数分 = one for each person; avoids the counter and sounds natural.",
+        "ms": "人数分 = satu untuk setiap orang; mengelakkan penjodoh bilangan dan kedengaran wajar."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "Look back at today's phrases, then do the five-item exit check.",
+    "ms": "Imbas kembali frasa hari ini, kemudian buat semakan akhir lima item."
+   },
+   "teacher": {
+    "en": "Read the five rules aloud with the class, then run the exit check without help. Note which items most learners miss.",
+    "ms": "Baca lima peraturan dengan kuat bersama kelas, kemudian jalankan semakan akhir tanpa bantuan. Catat item yang paling banyak disalah jawab."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "jbm-m2",
+     "title": {
+      "en": "Today's five rules",
+      "ja": "今日の5つのルール",
+      "ms": "Lima peraturan hari ini"
+     },
+     "points": [
+      {
+       "en": "Open with 始めましょう and the aim: 今日の目的は〜ことです (a verb takes こと before です).",
+       "ms": "Buka dengan 始めましょう dan tujuan: 今日の目的は〜ことです (kata kerja mengambil こと sebelum です)."
+      },
+      {
+       "en": "Give a view: plain form + と思います; だ only after nouns and な-adjectives (案だと思います, いいと思います).",
+       "ms": "Beri pandangan: bentuk biasa + と思います; だ hanya selepas kata nama dan kata sifat な (案だと思います, いいと思います)."
+      },
+      {
+       "en": "Agree with 〜に賛成です. To a superior, disagree with おっしゃることは分かりますが…, not それは違います.",
+       "ms": "Bersetuju dengan 〜に賛成です. Kepada orang atasan, tidak bersetuju dengan おっしゃることは分かりますが…, bukan それは違います."
+      },
+      {
+       "en": "Actions: までに for a deadline (木曜日までに送る), まで for 'until'; decide 会議で, at the meeting.",
+       "ms": "Tindakan: までに untuk tarikh akhir (木曜日までに送る), まで untuk 'sehingga'; buat keputusan 会議で, dalam mesyuarat."
+      },
+      {
+       "en": "Watch the verb pairs: 始める / 始まる, 増やす / 増える, 遅らせる / 遅れる. With を, use the first.",
+       "ms": "Awasi pasangan kata kerja: 始める / 始まる, 増やす / 増える, 遅らせる / 遅れる. Dengan を, guna yang pertama."
+      }
+     ]
+    },
+    {
+     "id": "jbm-e1",
+     "kind": "pair",
+     "band": 2,
+     "context": "Opening a meeting",
+     "options": [
+      {
+       "text": "それでは始めます。今日の目的は、予算を決めることです。",
+       "meaning": {
+        "en": "決めることです = to decide; こと turns the verb into a noun before です.",
+        "ms": "決めることです = untuk memutuskan; こと menjadikan kata kerja kata nama sebelum です."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "それでは始めます。今日の目的は、予算を決めるです。",
+       "meaning": {
+        "en": "決めるです = a verb cannot go straight before です here; add こと: 決めることです.",
+        "ms": "決めるです = kata kerja tidak boleh terus diikuti です di sini; tambah こと: 決めることです."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "After 目的は, the verb needs こと before です: 予算を決めることです.",
+        "ms": "Selepas 目的は, kata kerja memerlukan こと sebelum です: 予算を決めることです."
+       },
+       "fix": "それでは始めます。今日の目的は、予算を決めることです。"
+      }
+     ]
+    },
+    {
+     "id": "jbm-e2",
+     "kind": "pair",
+     "band": 3,
+     "context": "Disagreeing with your section manager",
+     "options": [
+      {
+       "text": "おっしゃることは分かりますが、コストが少し心配です。",
+       "meaning": {
+        "en": "おっしゃることは分かりますが = I see what you mean, but; then your worry.",
+        "ms": "おっしゃることは分かりますが = saya faham maksud anda, tetapi; kemudian kebimbangan anda."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "分かっていませんね。コストが高すぎます。",
+       "meaning": {
+        "en": "分かっていませんね = you don't understand; good Japanese, but insulting to a manager.",
+        "ms": "分かっていませんね = anda tidak faham; bahasa Jepun yang betul, tetapi menghina pengurus."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Grammatical, but telling a manager they don't understand is rude. Show you listened: おっしゃることは分かりますが…",
+        "ms": "Tatabahasanya betul, tetapi memberitahu pengurus bahawa dia tidak faham adalah biadab. Tunjukkan anda mendengar: おっしゃることは分かりますが…"
+       },
+       "fix": "おっしゃることは分かりますが、コストが高すぎると思います。"
+      }
+     ]
+    },
+    {
+     "id": "jbm-e3",
+     "kind": "choice",
+     "band": 3,
+     "context": "Asking a colleague for a view",
+     "prompt": "どの質問が使えますか。",
+     "options": [
+      {
+       "text": "ラヴィさんはどう思いますか。",
+       "meaning": {
+        "en": "どう思いますか = what do you think; the simplest way to ask a view.",
+        "ms": "どう思いますか = apa pendapat anda; cara paling mudah untuk meminta pandangan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "ラヴィさん、この件についてどうお考えですか。",
+       "meaning": {
+        "en": "どうお考えですか = what are your thoughts; respectful, for a formal meeting.",
+        "ms": "どうお考えですか = apakah fikiran anda; hormat, untuk mesyuarat formal."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "ラヴィさん、この件にどう思いますか。",
+       "meaning": {
+        "en": "この件に = に alone cannot mean 'about'; say この件について.",
+        "ms": "この件に = に sahaja tidak boleh bermaksud 'tentang'; sebut この件について."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "For 'about' a topic, use について: この件についてどう思いますか.",
+        "ms": "Untuk 'tentang' sesuatu topik, guna について: この件についてどう思いますか."
+       },
+       "fix": "ラヴィさん、この件についてどう思いますか。"
+      }
+     ]
+    },
+    {
+     "id": "jbm-e4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Giving an action",
+     "options": [
+      {
+       "text": "ラヴィさんが、来週の会議の時間を変わります。",
+       "meaning": {
+        "en": "変わります = changes by itself; with を, use 変えます.",
+        "ms": "変わります = berubah dengan sendirinya; dengan を, guna 変えます."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "変わる means something changes by itself. Ravi changes the time, so use 変える: 時間を変えます.",
+        "ms": "変わる bermaksud sesuatu berubah dengan sendirinya. Ravi yang menukar masa, jadi guna 変える: 時間を変えます."
+       },
+       "fix": "ラヴィさんが、来週の会議の時間を変えます。"
+      },
+      {
+       "text": "ラヴィさんが、来週の会議の時間を変えます。",
+       "meaning": {
+        "en": "時間を変えます = change the time; 変える is the verb for doing the change.",
+        "ms": "時間を変えます = tukar masa; 変える ialah kata kerja untuk melakukan perubahan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "来週の会議の時間は、ラヴィさんが調整してくれることになりました。",
+       "meaning": {
+        "en": "調整してくれる = will kindly arrange; くれる thanks Ravi for doing it.",
+        "ms": "調整してくれる = akan menguruskan; くれる menunjukkan penghargaan kepada Ravi."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jbm-e5",
+     "kind": "slip",
+     "band": 3,
+     "context": "A short meeting",
+     "options": [
+      {
+       "text": "では、始めましょうか。",
+       "meaning": {
+        "en": "始めましょうか = shall we start; a soft way to open.",
+        "ms": "始めましょうか = boleh kita mulakan; cara lembut untuk membuka mesyuarat."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "新しいレイアウトについて、皆さんのご意見を伺いたいと思います。",
+       "meaning": {
+        "en": "伺いたい = I'd like to hear (humble); right for asking everyone's views.",
+        "ms": "伺いたい = saya ingin mendengar (merendah diri); sesuai untuk meminta pandangan semua."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "昨日、ほしぞら商事の木村様を会って、遅れの理由を聞きました。",
+       "meaning": {
+        "en": "木村様を会って = 会う takes に for the person: 木村様に会って.",
+        "ms": "木村様を会って = 会う mengambil に untuk orang: 木村様に会って."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "The person you meet takes に with 会う: 木村様に会って.",
+        "ms": "Orang yang ditemui mengambil に dengan 会う: 木村様に会って."
+       },
+       "fix": "昨日、ほしぞら商事の木村様に会って、遅れの理由を聞きました。"
+      },
+      {
+       "text": "まとめますと、ラヴィさんが木曜日までに数字を確認します。",
+       "meaning": {
+        "en": "まとめますと = to sum up; then the action and its deadline.",
+        "ms": "まとめますと = sebagai rumusan; kemudian tindakan dan tarikh akhirnya."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Malay 'jumpa' takes the person straight after it, with no word between, so を slips in. Japanese 会う takes に.",
+      "ms": "'Jumpa' dalam bahasa Melayu terus diikuti orang tanpa perkataan di antaranya, jadi を tergelincir masuk. 会う dalam bahasa Jepun mengambil に."
+     }
+    }
+   ]
+  }
+ ]
+}

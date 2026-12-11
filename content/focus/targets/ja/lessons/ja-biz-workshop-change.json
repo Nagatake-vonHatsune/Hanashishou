@@ -1,0 +1,1623 @@
+{
+ "id": "ja-biz-workshop-change",
+ "group": "business",
+ "icon": "🛠️",
+ "order": 13,
+ "title": {
+  "en": "Moving a workshop: access, groups, conditions",
+  "ja": "研修の変更：アクセス・グループ分け・条件",
+  "ms": "Memindahkan bengkel: akses, kumpulan, syarat"
+ },
+ "summary": {
+  "en": "The lift breaks before a training session at head office in Tokyo. In Japanese, compare options with conditions and concessions, split the group fairly, keep step-free access for everyone, and tell participants what is decided. Set in a Japanese company.",
+  "ja": "東京本社での研修の前にエレベーターが故障します。日本語で、条件と譲歩を使って案を比べ、グループを公平に分け、全員が段差なしで移動できるようにし、決まったことを参加者に伝えます。舞台は日本企業の本社です。",
+  "ms": "Lif rosak sebelum sesi latihan di ibu pejabat di Tokyo. Dalam bahasa Jepun, bandingkan pilihan dengan syarat dan konsesi, bahagikan kumpulan dengan adil, pastikan akses tanpa tangga untuk semua orang, dan maklumkan keputusan kepada peserta. Latarnya sebuah syarikat Jepun."
+ },
+ "goal": {
+  "en": "Move a workshop at short notice in Japanese: compare options with 〜ば, 〜限り, 〜ない限り and 〜ても, split the group fairly, and tell participants what is confirmed and what is still open.",
+  "ms": "Mengendalikan pemindahan bengkel dengan notis singkat dalam bahasa Jepun: bandingkan pilihan dengan 〜ば, 〜限り, 〜ない限り dan 〜ても, bahagikan kumpulan dengan adil, dan maklumkan kepada peserta perkara yang sudah disahkan dan yang belum."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Talk about workshops and training sessions you have organised or joined. Then two quick pairs and one update with a slip.",
+    "ms": "Bercakap tentang bengkel dan sesi latihan yang pernah anda anjurkan atau sertai. Kemudian dua pasangan pantas dan satu makluman yang ada kesilapan."
+   },
+   "teacher": {
+    "en": "Keep to venues and logistics. Do not ask anyone about their own access needs. Note one real \"room changed at the last minute\" story to come back to.",
+    "ms": "Fokus pada tempat dan logistik. Jangan tanya sesiapa tentang keperluan akses mereka sendiri. Catat satu cerita sebenar tentang bilik yang berubah pada saat akhir untuk digunakan semula."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "jbw-w1",
+     "band": 2,
+     "task": {
+      "en": "Changing a room at the last minute. Answer the three questions with examples.",
+      "ms": "Menukar bilik pada saat akhir. Jawab tiga soalan dengan contoh."
+     },
+     "questions": [
+      "会議や研修の部屋を急に変えたことがありますか。",
+      "そのとき、まず何をしましたか。",
+      "みんなにどうやって知らせましたか。"
+     ],
+     "phrases": [
+      "直前に〜ことになりました。",
+      "まず〜しました。",
+      "〜で全員に連絡しました。",
+      "〜のが大変でした。"
+     ],
+     "models": {
+      "2": "前にプロジェクターが壊れて、別の部屋に移りました。まず総務に聞きました。それから全員にメールを送りました。",
+      "3": "去年、研修の日の朝にエアコンが壊れたので、広い部屋に移りました。まずビルの管理室に電話して、全員にメールで連絡して、前の部屋のドアに張り紙をしました。",
+      "4": "去年、研修当日の朝にエアコンが故障し、急きょ部屋を移ることになりました。まずビルの管理会社に確認してから、新しい部屋を全員にメールで知らせ、連絡を見ていない人のために、同僚に前の部屋の前で案内してもらいました。"
+     }
+    },
+    {
+     "id": "jbw-l01",
+     "kind": "pair",
+     "band": 2,
+     "context": "Asking why the room has changed",
+     "options": [
+      {
+       "text": "どうして部屋が変わったんですか。",
+       "meaning": {
+        "en": "部屋が変わった = the room changed; 変わる happens by itself, so the room takes が.",
+        "ms": "部屋が変わった = bilik itu berubah; 変わる berlaku dengan sendiri, jadi bilik ditanda dengan が."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "どうして部屋を変わったんですか。",
+       "meaning": {
+        "en": "部屋が変わった = 変わる takes が; with を, the doing verb 変える is needed.",
+        "ms": "部屋が変わった = 変わる mengambil が; dengan を, perlu kata kerja perbuatan 変える."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "変わる happens by itself and takes が. With を, use the doing verb: 部屋を変えた.",
+        "ms": "変わる berlaku dengan sendiri dan mengambil が. Dengan を, gunakan kata kerja perbuatan: 部屋を変えた."
+       },
+       "fix": "どうして部屋が変わったんですか。"
+      }
+     ]
+    },
+    {
+     "id": "jbw-l02",
+     "kind": "pair",
+     "band": 2,
+     "context": "Asking the venue about the entrance for two participants",
+     "options": [
+      {
+       "text": "正面入口にスロープはありますか。",
+       "meaning": {
+        "en": "スロープ = a built slope for wheelchairs and trolleys; the usual Japanese word.",
+        "ms": "スロープ = laluan landai untuk kerusi roda dan troli; perkataan Jepun yang biasa."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "正面入口にランプはありますか。",
+       "meaning": {
+        "en": "スロープ = ランプ means a lamp in Japanese; a wheelchair ramp is スロープ.",
+        "ms": "スロープ = ランプ bermaksud lampu dalam bahasa Jepun; 'ramp' untuk kerusi roda ialah スロープ."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "In Japanese ランプ is a lamp (or a motorway slip road). A built way up for wheelchairs is スロープ.",
+        "ms": "Dalam bahasa Jepun ランプ ialah lampu (atau susur keluar lebuh raya). Laluan landai untuk kerusi roda ialah スロープ."
+       },
+       "fix": "正面入口にスロープはありますか。"
+      }
+     ]
+    },
+    {
+     "id": "jbw-l03",
+     "kind": "slip",
+     "band": 2,
+     "context": "Aisyah tells a colleague why the room has to change",
+     "options": [
+      {
+       "text": "研修には18名が申し込んでいます。",
+       "meaning": {
+        "en": "申し込んでいます = have signed up; 〜ている for a state that still holds.",
+        "ms": "申し込んでいます = telah mendaftar; 〜ている untuk keadaan yang masih berterusan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "エレベーターが故障しています。",
+       "meaning": {
+        "en": "故障しています = is out of order; 〜ている shows the broken state now.",
+        "ms": "故障しています = rosak; 〜ている menunjukkan keadaan rosak sekarang."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "エレベーターは月曜日から止まります。",
+       "meaning": {
+        "en": "止まっています = has been out; a state since Monday needs 〜ている, not 止まります.",
+        "ms": "止まっています = sudah berhenti; keadaan sejak Isnin memerlukan 〜ている, bukan 止まります."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "A state since Monday needs 〜ている: 月曜日から止まっています. 止まります means it will stop.",
+        "ms": "Keadaan sejak Isnin memerlukan 〜ている: 月曜日から止まっています. 止まります bermaksud ia akan berhenti."
+       },
+       "fix": "エレベーターは月曜日から止まっています。"
+      },
+      {
+       "text": "管理会社は直ると言っていますが、時間は約束できないそうです。",
+       "meaning": {
+        "en": "約束できないそうです = they say they can't promise; そうです reports what you heard.",
+        "ms": "約束できないそうです = katanya mereka tidak dapat berjanji; そうです melaporkan apa yang didengar."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Malay 'Lif rosak sejak Isnin' needs no aspect word, so the plain form seems enough. Japanese needs 〜ている for a state: 止まっています.",
+      "ms": "'Lif rosak sejak Isnin' dalam bahasa Melayu tidak perlu penanda aspek, jadi bentuk biasa nampak cukup. Bahasa Jepun memerlukan 〜ている untuk keadaan: 止まっています."
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Listen to Aisyah, the organiser, and Tanaka, the venue coordinator, when the lift breaks. Notice the highlighted phrases, then check what you noticed.",
+    "ms": "Dengar Aisyah, penganjur, dan Tanaka, penyelaras tempat, apabila lif rosak. Perhatikan frasa yang ditonjolkan, kemudian semak apa yang anda perasan."
+   },
+   "teacher": {
+    "en": "Play the conversation (P). Ask: what does Aisyah ask the trainer to do? What does she offer people who can't come? Why does she ask everyone the same question?",
+    "ms": "Mainkan perbualan (P). Tanya: apakah yang Aisyah minta daripada jurulatih? Apa yang dia tawarkan kepada orang yang tidak dapat hadir? Mengapa dia tanya semua orang soalan yang sama?"
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "jbw-m1",
+     "title": {
+      "en": "The lift is out",
+      "ja": "エレベーターが止まった",
+      "ms": "Lif rosak"
+     },
+     "lines": [
+      {
+       "speaker": "田中",
+       "text": "申し訳ありません。エレベーターが故障していまして、3階の研修室が使えないかもしれません。"
+      },
+      {
+       "speaker": "アイシャ",
+       "text": "研修には18名が申し込んでいて、そのうち2名の方から、段差なしで移動できるようにしてほしいと言われています。"
+      },
+      {
+       "speaker": "アイシャ",
+       "text": "金曜日までに直る**かどうか**、分かりますか。"
+      },
+      {
+       "speaker": "田中",
+       "text": "管理会社は直ると言っていますが、時間は**保証できない**そうです。"
+      },
+      {
+       "speaker": "アイシャ",
+       "text": "では、今の部屋のままだと、段差のないアクセスは約束できませんね。オンラインに切り替えられますか。"
+      },
+      {
+       "speaker": "田中",
+       "text": "全員がキットで練習**できれば**、可能だと思います。"
+      },
+      {
+       "speaker": "アイシャ",
+       "text": "キットは4人で1セットなので、オンラインの練習は難しいです。"
+      },
+      {
+       "speaker": "田中",
+       "text": "向かいのビルの1階の部屋はいかがですか。"
+      },
+      {
+       "speaker": "アイシャ",
+       "text": "10人しか座れないので、2つのグループに分ける必要がありますね。"
+      },
+      {
+       "speaker": "田中",
+       "text": "そうすると1時間長くなります。講師の方は残れますか。"
+      },
+      {
+       "speaker": "アイシャ",
+       "text": "4時までに終わる**限り**、大丈夫だそうです。"
+      },
+      {
+       "speaker": "アイシャ",
+       "text": "参加できる時間は全員に同じ質問で聞きます。そうすれば、誰も理由を説明しなくて済みます。どちらにも出られない方には、返金を希望**しない限り**、来週キットの練習会をご案内します。"
+      },
+      {
+       "speaker": "田中",
+       "text": "お弁当の数も変わりますね。ハラールのお弁当は2つのままでいいですか。"
+      },
+      {
+       "speaker": "アイシャ",
+       "text": "はい、2つのままでお願いします。それから、**たとえ**エレベーターが**直っても**、1階の部屋のままにしましょう。もう移動を始めている人がいるかもしれません。"
+      }
+     ],
+     "points": [
+      {
+       "en": "Say how sure you are: 直るかどうか分かりますか (do you know whether), 保証できないそうです (they say they can't guarantee it).",
+       "ms": "Nyatakan tahap kepastian: 直るかどうか分かりますか (adakah anda tahu sama ada), 保証できないそうです (katanya mereka tidak dapat menjamin)."
+      },
+      {
+       "en": "〜ば and 〜限り give a condition: 練習できれば (if we can practise), 4時までに終わる限り (as long as we finish by four).",
+       "ms": "〜ば dan 〜限り memberi syarat: 練習できれば (jika boleh berlatih), 4時までに終わる限り (asalkan habis sebelum pukul empat)."
+      },
+      {
+       "en": "〜ない限り means 'unless': 返金を希望しない限り (unless they want a refund). The ない sits inside the condition.",
+       "ms": "〜ない限り bermaksud 'melainkan': 返金を希望しない限り (melainkan mereka mahu bayaran balik). ない berada di dalam syarat itu."
+      },
+      {
+       "en": "たとえ〜ても says the plan stays whatever happens: たとえ直っても、1階の部屋のままにしましょう.",
+       "ms": "たとえ〜ても bermaksud rancangan kekal walau apa berlaku: たとえ直っても、1階の部屋のままにしましょう."
+      },
+      {
+       "en": "Ask everyone the same question, so nobody has to explain a need. A wheelchair ramp is スロープ, and a lift is エレベーター.",
+       "ms": "Tanya semua orang soalan yang sama supaya tiada sesiapa perlu menerangkan keperluan. 'Ramp' kerusi roda ialah スロープ, dan lif ialah エレベーター."
+      }
+     ]
+    },
+    {
+     "id": "jbw-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "Tanaka asks whether the workshop can go online",
+     "prompt": "どの答えが条件を言っていますか。",
+     "options": [
+      {
+       "text": "はい、4時までに終われば大丈夫です。",
+       "meaning": {
+        "en": "終われば = if we finish; the ば form of 終わる gives the condition.",
+        "ms": "終われば = jika kita habis; bentuk ば bagi 終わる memberi syarat."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "全員がキットで練習できる限り、可能だと思います。",
+       "meaning": {
+        "en": "できる限り = as long as everyone can; 限り sets a condition that must hold.",
+        "ms": "できる限り = asalkan semua boleh; 限り menetapkan syarat yang mesti dipenuhi."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "接続できない人への対応を用意しておくことを条件に、オンラインでも実施できると思います。",
+       "meaning": {
+        "en": "ことを条件に = on condition that; formal, and it plans for anyone who can't connect.",
+        "ms": "ことを条件に = dengan syarat; formal, dan ia merancang untuk sesiapa yang tidak dapat bersambung."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "はい、全員がキットで練習できるば、可能です。",
+       "meaning": {
+        "en": "できれば = ば replaces the final る: できる becomes できれば, not できるば.",
+        "ms": "できれば = ば menggantikan る di hujung: できる menjadi できれば, bukan できるば."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "The ば form changes the verb ending: できる → できれば. できるば is not a form.",
+        "ms": "Bentuk ば mengubah hujung kata kerja: できる → できれば. できるば bukan satu bentuk."
+       },
+       "fix": "はい、全員がキットで練習できれば、可能です。"
+      }
+     ]
+    },
+    {
+     "id": "jbw-l05",
+     "kind": "pair",
+     "band": 3,
+     "context": "Telling someone who can't attend either session",
+     "options": [
+      {
+       "text": "返金を希望しない限り、来週キットの練習会をご案内します。",
+       "meaning": {
+        "en": "希望しない限り = unless they want; the plain negative しない comes before 限り.",
+        "ms": "希望しない限り = melainkan mereka mahu; bentuk nafi biasa しない datang sebelum 限り."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "返金を希望しなく限り、来週キットの練習会をご案内します。",
+       "meaning": {
+        "en": "しない限り = 限り follows the plain form しない, not the く form しなく.",
+        "ms": "しない限り = 限り mengikuti bentuk biasa しない, bukan bentuk く しなく."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "限り follows a plain form: 希望しない限り. しなく cannot come before 限り.",
+        "ms": "限り mengikuti bentuk biasa: 希望しない限り. しなく tidak boleh datang sebelum 限り."
+       },
+       "fix": "返金を希望しない限り、来週キットの練習会をご案内します。"
+      }
+     ]
+    },
+    {
+     "id": "jbw-l06",
+     "kind": "spot",
+     "band": 2,
+     "context": "Warning that two groups need more kits",
+     "options": [
+      {
+       "text": "2つのグループにすると、キットがあと3人必要です。",
+       "meaning": {
+        "en": "3セット = kits are counted with セット or つ; 人 counts people only.",
+        "ms": "3セット = kit dikira dengan セット atau つ; 人 hanya untuk mengira orang."
+       },
+       "verdict": "wrong",
+       "error": "counter",
+       "note": {
+        "en": "人 counts people. Count kits with セット or つ: キットがあと3セット必要です.",
+        "ms": "人 untuk mengira orang. Kira kit dengan セット atau つ: キットがあと3セット必要です."
+       },
+       "fix": "2つのグループにすると、キットがあと3セット必要です。"
+      },
+      {
+       "text": "2つのグループに分ける必要があります。",
+       "meaning": {
+        "en": "分ける必要がある = we need to split; 分ける is the doing verb, with に for the result.",
+        "ms": "分ける必要がある = kita perlu bahagikan; 分ける kata kerja perbuatan, に untuk hasilnya."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "2つのグループで実施するので、キットがあと3セット必要になります。",
+       "meaning": {
+        "en": "必要になります = will be needed; なる shows the result of the change.",
+        "ms": "必要になります = akan diperlukan; なる menunjukkan hasil perubahan itu."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jbw-l07",
+     "kind": "slip",
+     "band": 3,
+     "context": "Aisyah closes the call with Tanaka",
+     "options": [
+      {
+       "text": "皆さんから返事が来たら、すぐに決めます。",
+       "meaning": {
+        "en": "来たら = once the replies come; たら for one step after another.",
+        "ms": "来たら = sebaik sahaja jawapan sampai; たら untuk satu langkah selepas yang lain."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "両方の時間を押さえておいていただけますか。",
+       "meaning": {
+        "en": "押さえておいて = keep both slots reserved; 〜ていただけますか is a polite request.",
+        "ms": "押さえておいて = simpan kedua-dua slot; 〜ていただけますか ialah permintaan yang sopan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "では、私から昼までに参加者全員を連絡します。",
+       "meaning": {
+        "en": "全員に連絡する = contact everyone; 連絡する marks the person with に.",
+        "ms": "全員に連絡する = menghubungi semua orang; 連絡する menanda orang dengan に."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "連絡する marks the person with に: 全員に連絡します. を is for the news itself: 変更を連絡します.",
+        "ms": "連絡する menanda orang dengan に: 全員に連絡します. を untuk beritanya: 変更を連絡します."
+       },
+       "fix": "では、私から昼までに参加者全員に連絡します。"
+      },
+      {
+       "text": "たとえエレベーターが直っても、1階の部屋を使います。",
+       "meaning": {
+        "en": "たとえ直っても = even if it is fixed; the plan does not change.",
+        "ms": "たとえ直っても = walaupun ia dibaiki; rancangan tidak berubah."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Malay 'menghubungi semua peserta' takes a direct object, so を feels right. Japanese 連絡する marks the person with に.",
+      "ms": "'Menghubungi semua peserta' dalam bahasa Melayu mengambil objek terus, jadi を terasa betul. Dalam bahasa Jepun, 連絡する menanda orang dengan に."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Eighteen short items: how sure you are, conditions and concessions, splitting groups, access wording, and telling participants. Read every explanation, even when you are right.",
+    "ms": "Lapan belas item pendek: tahap kepastian, syarat dan konsesi, membahagikan kumpulan, perkataan tentang akses, dan memaklumkan peserta. Baca setiap penerangan, walaupun jawapan anda betul."
+   },
+   "teacher": {
+    "en": "Keep access items about the venue and about everyone. Never ask learners to guess who needs access or why. After each \"too blunt\" answer, ask for a softer version before you reveal the fix.",
+    "ms": "Pastikan item akses tentang tempat dan tentang semua orang. Jangan minta pelajar meneka siapa yang perlukan akses atau mengapa. Selepas setiap jawapan \"terlalu terus\", minta versi yang lebih lembut sebelum menunjukkan pembetulan."
+   },
+   "steps": [
+    {
+     "id": "jbw-l08",
+     "kind": "choice",
+     "band": 2,
+     "context": "Asking when the lift will be fixed",
+     "prompt": "確かさを聞いている質問はどれですか。",
+     "options": [
+      {
+       "text": "金曜日までに直りますか。",
+       "meaning": {
+        "en": "直りますか = will it be fixed; 直る is the 'gets fixed' verb, so no person is needed.",
+        "ms": "直りますか = adakah ia akan dibaiki; 直る kata kerja 'menjadi baik', jadi pelaku tidak perlu."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "金曜日までに直るかどうか、分かりますか。",
+       "meaning": {
+        "en": "直るかどうか = whether it will be fixed; the plain form comes before かどうか.",
+        "ms": "直るかどうか = sama ada ia akan dibaiki; bentuk biasa datang sebelum かどうか."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "はっきりした日にちは決まっていますか。それとも、まだ見込みですか。",
+       "meaning": {
+        "en": "見込み = an estimate; asks whether the date is firm or only expected.",
+        "ms": "見込み = anggaran; bertanya sama ada tarikh itu muktamad atau hanya jangkaan."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "いつ直りますか分かりますか。",
+       "meaning": {
+        "en": "いつ直るか = a question inside a sentence takes the plain form before か.",
+        "ms": "いつ直るか = soalan di dalam ayat mengambil bentuk biasa sebelum か."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "Inside a longer sentence, use the plain form before か: いつ直るか分かりますか.",
+        "ms": "Di dalam ayat yang lebih panjang, gunakan bentuk biasa sebelum か: いつ直るか分かりますか."
+       },
+       "fix": "いつ直るか分かりますか。",
+       "review": "A polite form before an embedded か is heard in casual speech; standard business Japanese uses the plain form."
+      }
+     ]
+    },
+    {
+     "id": "jbw-l09",
+     "kind": "pair",
+     "band": 3,
+     "context": "Saying that neither of the two rooms is step-free",
+     "options": [
+      {
+       "text": "どちらの部屋にも段差があります。",
+       "meaning": {
+        "en": "どちらの部屋にも = in both rooms; どちら + も covers both, に marks where.",
+        "ms": "どちらの部屋にも = di kedua-dua bilik; どちら + も meliputi kedua-duanya, に menanda tempat."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "どちらの部屋は段差があります。",
+       "meaning": {
+        "en": "どちらの部屋にも = for 'both', どちら needs も; どちらの部屋は asks 'which room'.",
+        "ms": "どちらの部屋にも = untuk 'kedua-dua', どちら perlu も; どちらの部屋は bertanya 'bilik mana'."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "For 'both rooms', どちら needs も: どちらの部屋にも段差があります. With は it becomes a question word.",
+        "ms": "Untuk 'kedua-dua bilik', どちら perlu も: どちらの部屋にも段差があります. Dengan は ia menjadi kata tanya."
+       },
+       "fix": "どちらの部屋にも段差があります。"
+      }
+     ]
+    },
+    {
+     "id": "jbw-l10",
+     "kind": "spot",
+     "band": 3,
+     "context": "Saying when you can split the group",
+     "options": [
+      {
+       "text": "講師が残るれば、グループを分けられます。",
+       "meaning": {
+        "en": "残れば = the ば form: 残る becomes 残れば; the る is replaced, not kept.",
+        "ms": "残れば = bentuk ば: 残る menjadi 残れば; る diganti, bukan dikekalkan."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "Make the ば form from the え sound: 残る → 残れば. 残るれば is not a form.",
+        "ms": "Bentuk ば dibuat dengan bunyi え: 残る → 残れば. 残るれば bukan satu bentuk."
+       },
+       "fix": "講師が残れば、グループを分けられます。"
+      },
+      {
+       "text": "講師が残ってくれれば、グループを分けられます。",
+       "meaning": {
+        "en": "残ってくれれば = if the trainer stays for us; くれる shows it helps us.",
+        "ms": "残ってくれれば = jika jurulatih sudi tinggal; くれる menunjukkan ia membantu kita."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "講師が残れるなら、グループを分けられます。",
+       "meaning": {
+        "en": "残れるなら = if the trainer can stay; なら follows the plain form.",
+        "ms": "残れるなら = jika jurulatih boleh tinggal; なら mengikuti bentuk biasa."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ]
+    },
+    {
+     "id": "jbw-l11",
+     "kind": "choice",
+     "band": 2,
+     "context": "Saying when the move downstairs can happen",
+     "prompt": "どの文が使えますか。",
+     "options": [
+      {
+       "text": "部屋が空いていれば、1階に移れます。",
+       "meaning": {
+        "en": "空いていれば = if the room is free; 〜ている for the state, then ば.",
+        "ms": "空いていれば = jika bilik kosong; 〜ている untuk keadaan, kemudian ば."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "部屋が空いている限り、1階に移れます。",
+       "meaning": {
+        "en": "空いている限り = as long as it stays free; 限り needs the state to hold.",
+        "ms": "空いている限り = asalkan ia kekal kosong; 限り memerlukan keadaan itu berterusan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "段差がなく、キットを置く場所もあるという条件で、1階に移ることができます。",
+       "meaning": {
+        "en": "という条件で = on the condition that; states both needs formally.",
+        "ms": "という条件で = dengan syarat; menyatakan kedua-dua keperluan secara formal."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "部屋が空いていれば、1階を移れます。",
+       "meaning": {
+        "en": "1階に移る = move to the ground floor; 移る marks where you go with に.",
+        "ms": "1階に移る = berpindah ke tingkat bawah; 移る menanda destinasi dengan に."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "移る marks the place you move to with に: 1階に移れます. を is not used with 移る here.",
+        "ms": "移る menanda tempat yang dituju dengan に: 1階に移れます. を tidak digunakan dengan 移る di sini."
+       },
+       "fix": "部屋が空いていれば、1階に移れます。"
+      }
+     ]
+    },
+    {
+     "id": "jbw-l12",
+     "kind": "pair",
+     "band": 3,
+     "context": "A concession about the lift",
+     "options": [
+      {
+       "text": "エレベーターが直っても、もう移動している参加者がいるかもしれません。",
+       "meaning": {
+        "en": "直っても = even if it is fixed; て form + も gives the concession.",
+        "ms": "直っても = walaupun ia dibaiki; bentuk て + も memberi makna konsesi."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "エレベーターが直るても、もう移動している参加者がいるかもしれません。",
+       "meaning": {
+        "en": "直っても = ても joins the て form: 直る → 直って → 直っても.",
+        "ms": "直っても = ても bersambung dengan bentuk て: 直る → 直って → 直っても."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "ても joins the て form: 直って + も = 直っても. 直るても is not a form.",
+        "ms": "ても bersambung dengan bentuk て: 直って + も = 直っても. 直るても bukan satu bentuk."
+       },
+       "fix": "エレベーターが直っても、もう移動している参加者がいるかもしれません。"
+      }
+     ]
+    },
+    {
+     "id": "jbw-l13",
+     "kind": "slip",
+     "band": 3,
+     "context": "Aisyah explains the two groups to a colleague",
+     "options": [
+      {
+       "text": "2つのグループに分けて、午前と午後に実施します。",
+       "meaning": {
+        "en": "午前と午後に実施します = run it morning and afternoon; に marks the time.",
+        "ms": "午前と午後に実施します = jalankan pada pagi dan petang; に menanda masa."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "4時までに終われば、講師は残れるそうです。",
+       "meaning": {
+        "en": "終われば = if we finish; そうです reports what the trainer said.",
+        "ms": "終われば = jika kita habis; そうです melaporkan apa yang dikatakan jurulatih."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "1階の部屋は、座れる10人です。",
+       "meaning": {
+        "en": "10人座れます = ten people can sit; the verb comes last in Japanese.",
+        "ms": "10人座れます = sepuluh orang boleh duduk; kata kerja datang di akhir dalam bahasa Jepun."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "Japanese puts the verb last: 1階の部屋は10人座れます. 座れる10人 means 'the ten people who can sit'.",
+        "ms": "Bahasa Jepun meletakkan kata kerja di akhir: 1階の部屋は10人座れます. 座れる10人 bermaksud 'sepuluh orang yang boleh duduk'."
+       },
+       "fix": "1階の部屋は、10人座れます。"
+      },
+      {
+       "text": "昼に帰る人が3名いるので、午前のグループに入ってもらいます。",
+       "meaning": {
+        "en": "入ってもらいます = we'll have them join; もらう when you ask others to act.",
+        "ms": "入ってもらいます = kami akan minta mereka masuk; もらう apabila meminta orang lain bertindak."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Malay puts the verb before the number: 'boleh muat sepuluh orang'. Japanese puts the verb last: 10人座れます.",
+      "ms": "Bahasa Melayu meletakkan kata kerja sebelum bilangan: 'boleh muat sepuluh orang'. Bahasa Jepun meletakkan kata kerja di akhir: 10人座れます."
+     }
+    },
+    {
+     "id": "jbw-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "Deciding who gets the morning slot",
+     "prompt": "優先のしかたを説明している文はどれですか。",
+     "options": [
+      {
+       "text": "昼に帰る人は、午前のグループに入ってください。",
+       "meaning": {
+        "en": "昼に帰る人 = people leaving at lunch; the describing part comes before 人.",
+        "ms": "昼に帰る人 = orang yang pulang tengah hari; bahagian penerang datang sebelum 人."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "移動の予定が決まっている人を優先しましょう。",
+       "meaning": {
+        "en": "〜を優先する = give priority to; 優先する takes を for who comes first.",
+        "ms": "〜を優先する = mengutamakan; 優先する mengambil を untuk siapa yang didahulukan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "移動の予定が決まっている方を優先し、それ以外の方は返信の早い順に振り分けます。",
+       "meaning": {
+        "en": "返信の早い順に = in order of reply; 振り分ける = allocate people to groups.",
+        "ms": "返信の早い順に = mengikut susunan jawapan; 振り分ける = mengagihkan orang ke kumpulan."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "移動の予定が決まっている人に優先しましょう。",
+       "meaning": {
+        "en": "人を優先する = 優先する takes を for who gets priority, not に.",
+        "ms": "人を優先する = 優先する mengambil を untuk siapa yang diutamakan, bukan に."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "優先する takes the person with を: 予定が決まっている人を優先しましょう.",
+        "ms": "優先する mengambil orang dengan を: 予定が決まっている人を優先しましょう."
+       },
+       "fix": "移動の予定が決まっている人を優先しましょう。",
+       "review": "〜に優先する exists, meaning 'take precedence over'; here it gives the wrong meaning rather than an impossible form."
+      }
+     ]
+    },
+    {
+     "id": "jbw-l15",
+     "kind": "pair",
+     "band": 3,
+     "context": "Asking about availability for the two sessions",
+     "options": [
+      {
+       "text": "参加できる時間を全員にお聞きします。理由を書いていただく必要はありません。",
+       "meaning": {
+        "en": "全員にお聞きします = I'll ask everyone (humble 聞く); nobody needs to give a reason.",
+        "ms": "全員にお聞きします = saya akan tanya semua (聞く merendah diri); tiada siapa perlu beri sebab."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "段差のないアクセスが必要な2名の方は、何が必要で、なぜ必要なのか詳しく教えてください。",
+       "meaning": {
+        "en": "なぜ必要なのか = why you need it; correct, but it singles people out and asks private reasons.",
+        "ms": "なぜ必要なのか = mengapa anda perlukannya; betul, tetapi ia mengasingkan orang dan bertanya sebab peribadi."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Japanese, but it singles out two people and asks why. Ask everyone the same question about times instead.",
+        "ms": "Bahasa Jepun yang betul, tetapi ia mengasingkan dua orang dan bertanya sebabnya. Tanya semua orang soalan yang sama tentang masa."
+       },
+       "fix": "参加できる時間を全員にお聞きします。理由を書いていただく必要はありません。"
+      }
+     ]
+    },
+    {
+     "id": "jbw-l16",
+     "kind": "spot",
+     "band": 3,
+     "context": "Asking participants for their travel plans",
+     "options": [
+      {
+       "text": "移動の予定がある方は、ご連絡してください。",
+       "meaning": {
+        "en": "ご連絡ください = please let us know; ご〜して mixes a humble form into a request.",
+        "ms": "ご連絡ください = sila maklumkan; ご〜して mencampurkan bentuk merendah diri ke dalam permintaan."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "ご〜する is humble, for your own actions. To ask others, say ご連絡ください.",
+        "ms": "ご〜する ialah bentuk merendah diri untuk perbuatan sendiri. Untuk meminta orang lain, sebut ご連絡ください."
+       },
+       "fix": "移動の予定がある方は、ご連絡ください。",
+       "review": "ご連絡してください is very common in speech; keigo guides treat it as a mix-up. Standard is ご連絡ください."
+      },
+      {
+       "text": "移動の予定を教えてください。",
+       "meaning": {
+        "en": "教えてください = please tell us; a plain polite request, fine among colleagues.",
+        "ms": "教えてください = sila beritahu kami; permintaan sopan biasa, sesuai antara rakan sekerja."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "決まった移動の予定がある方は、お知らせいただけますか。",
+       "meaning": {
+        "en": "お知らせいただけますか = could you let us know; いただく makes it softer.",
+        "ms": "お知らせいただけますか = bolehkah anda maklumkan; いただく menjadikannya lebih lembut."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jbw-l17",
+     "kind": "choice",
+     "band": 2,
+     "context": "Telling a participant which group they are in",
+     "prompt": "どのメッセージが使えますか。",
+     "options": [
+      {
+       "text": "佐々木さんは午前のグループです。",
+       "meaning": {
+        "en": "午前のグループです = you are in the morning group; short and clear.",
+        "ms": "午前のグループです = anda dalam kumpulan pagi; ringkas dan jelas."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "お昼に帰れるように、佐々木さんを午前のグループに入れました。",
+       "meaning": {
+        "en": "入れました = I put you in; 入れる is the doing verb of 入る, with を.",
+        "ms": "入れました = saya masukkan anda; 入れる kata kerja perbuatan bagi 入る, dengan を."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "お昼に帰れるように、佐々木さんを午前のグループに入りました。",
+       "meaning": {
+        "en": "入れました = 入る is 'go in' yourself; to put someone in, use 入れる.",
+        "ms": "入れました = 入る bermaksud 'masuk' sendiri; untuk memasukkan orang, gunakan 入れる."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "入る means you go in yourself. To put someone in a group, use 入れる: 佐々木さんを午前のグループに入れました.",
+        "ms": "入る bermaksud anda masuk sendiri. Untuk memasukkan orang ke kumpulan, gunakan 入れる: 佐々木さんを午前のグループに入れました."
+       },
+       "fix": "お昼に帰れるように、佐々木さんを午前のグループに入れました。"
+      },
+      {
+       "text": "午前のグループです。変更はできません。",
+       "meaning": {
+        "en": "変更はできません = no changes possible; correct, but cold for a participant.",
+        "ms": "変更はできません = tiada perubahan boleh dibuat; betul, tetapi dingin untuk peserta."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it sounds cold and closes the door. Say what you arranged and invite them to tell you if it doesn't suit.",
+        "ms": "Betul, tetapi kedengaran dingin dan menutup pintu. Nyatakan apa yang diatur dan jemput mereka maklumkan jika tidak sesuai."
+       },
+       "fix": "午前のグループに入っていただきました。ご都合が悪い場合は、お知らせください。"
+      }
+     ]
+    },
+    {
+     "id": "jbw-l18",
+     "kind": "slip",
+     "band": 2,
+     "context": "Aisyah reports to her manager, Yamamoto",
+     "options": [
+      {
+       "text": "どちらにも出られない人には、何と伝えればいいでしょうか。",
+       "meaning": {
+        "en": "伝えればいいでしょうか = what should I tell them; ば + いい asks for advice.",
+        "ms": "伝えればいいでしょうか = apa yang patut saya beritahu; ば + いい meminta nasihat."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "グループ分けがまだ決めていません。",
+       "meaning": {
+        "en": "決まっていません = has not been decided; with が, the 'gets decided' verb 決まる.",
+        "ms": "決まっていません = belum ditentukan; dengan が, gunakan kata kerja 'menjadi tetap' 決まる."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "With が, use the 'gets decided' verb: グループ分けがまだ決まっていません. 決める needs someone deciding and を.",
+        "ms": "Dengan が, gunakan kata kerja 'menjadi tetap': グループ分けがまだ決まっていません. 決める perlukan pelaku dan を."
+       },
+       "fix": "グループ分けがまだ決まっていません。"
+      },
+      {
+       "text": "1階の部屋を今から予約します。",
+       "meaning": {
+        "en": "予約します = I'll book; 予約する takes を for the room.",
+        "ms": "予約します = saya akan tempah; 予約する mengambil を untuk bilik."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "会場には、両方の時間を押さえてもらっています。",
+       "meaning": {
+        "en": "押さえてもらっています = the venue is holding them for us; もらう = done for us.",
+        "ms": "押さえてもらっています = pihak tempat menyimpannya untuk kita; もらう = dibuat untuk kita."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Malay says 'kumpulan belum ditentukan' with the same root as 'menentukan'. Japanese has a separate 'gets decided' verb: 決まる.",
+      "ms": "Bahasa Melayu menyebut 'kumpulan belum ditentukan' dengan kata dasar yang sama seperti 'menentukan'. Bahasa Jepun ada kata kerja lain untuk 'menjadi tetap': 決まる."
+     }
+    },
+    {
+     "id": "jbw-l19",
+     "kind": "pair",
+     "band": 3,
+     "context": "Replying to a participant who can't attend either session",
+     "options": [
+      {
+       "text": "どちらの回にもご参加いただけないとのこと、残念です。来週、キットの練習会をご用意しましょうか。",
+       "meaning": {
+        "en": "ご用意しましょうか = shall we arrange; shows regret, then offers another way.",
+        "ms": "ご用意しましょうか = bolehkah kami sediakan; menunjukkan kesal, kemudian menawarkan cara lain."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "どちらにも出られないなら、研修は受けられません。",
+       "meaning": {
+        "en": "受けられません = you can't take it; correct, but it shuts the participant out.",
+        "ms": "受けられません = anda tidak boleh mengikutinya; betul, tetapi ia menyisihkan peserta."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Japanese, but it shuts the participant out. Show regret first, then offer another way to take part.",
+        "ms": "Bahasa Jepun yang betul, tetapi ia menyisihkan peserta. Tunjukkan rasa kesal dahulu, kemudian tawarkan cara lain untuk menyertai."
+       },
+       "fix": "どちらの回にもご参加いただけないとのこと、残念です。来週、キットの練習会をご用意しましょうか。"
+      }
+     ]
+    },
+    {
+     "id": "jbw-l20",
+     "kind": "choice",
+     "band": 4,
+     "context": "Saying what is decided and what is still open",
+     "prompt": "連絡に使える文はどれですか。",
+     "options": [
+      {
+       "text": "小さい部屋を今から押さえます。",
+       "meaning": {
+        "en": "押さえます = reserve; the usual business word for holding a room.",
+        "ms": "押さえます = tempah; perkataan biasa dalam perniagaan untuk menyimpan bilik."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "グループは皆さんの返信が来てから決めます。",
+       "meaning": {
+        "en": "来てから = after the replies come; てから puts two steps in order.",
+        "ms": "来てから = selepas jawapan sampai; てから menyusun dua langkah."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "部屋は確定しました。どちらのグループに入るかは、昼までの返信によって決まります。",
+       "meaning": {
+        "en": "によって決まります = depends on; separates what is fixed from what is open.",
+        "ms": "によって決まります = bergantung pada; memisahkan apa yang tetap daripada yang belum."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "部屋は確定しました。どちらのグループに入るかは、昼までの返信をよって決まります。",
+       "meaning": {
+        "en": "返信によって = によって is a set phrase; よる takes に, not を.",
+        "ms": "返信によって = によって ungkapan tetap; よる mengambil に, bukan を."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "によって is fixed: 返信によって決まります. を cannot replace に here.",
+        "ms": "によって ungkapan tetap: 返信によって決まります. を tidak boleh menggantikan に di sini."
+       },
+       "fix": "部屋は確定しました。どちらのグループに入るかは、昼までの返信によって決まります。"
+      }
+     ]
+    },
+    {
+     "id": "jbw-l21",
+     "kind": "spot",
+     "band": 2,
+     "context": "Telling your manager about the notice on the old door",
+     "options": [
+      {
+       "text": "前の部屋のドアにサインを貼りました。",
+       "meaning": {
+        "en": "張り紙 = a paper notice; サイン in Japanese usually means a signature.",
+        "ms": "張り紙 = notis kertas; サイン dalam bahasa Jepun biasanya bermaksud tandatangan."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "In everyday Japanese サイン is a signature. A notice on a door is 張り紙 or 案内.",
+        "ms": "Dalam bahasa Jepun harian サイン ialah tandatangan. Notis di pintu ialah 張り紙 atau 案内."
+       },
+       "fix": "前の部屋のドアに張り紙をしました。",
+       "review": "サイン is used for signage in design and architecture jargon; everyday Japanese uses 張り紙 or 案内."
+      },
+      {
+       "text": "前の部屋のドアに張り紙をしました。",
+       "meaning": {
+        "en": "張り紙をする = put up a paper notice; the usual phrase.",
+        "ms": "張り紙をする = menampal notis kertas; ungkapan yang biasa."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "前の部屋のドアに、新しい部屋への案内を貼っておきました。",
+       "meaning": {
+        "en": "貼っておきました = put it up in advance; ておく for preparation.",
+        "ms": "貼っておきました = sudah tampal lebih awal; ておく untuk persediaan."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jbw-l22",
+     "kind": "pair",
+     "band": 2,
+     "context": "Agreeing that the trainer can stay",
+     "options": [
+      {
+       "text": "はい、4時までに終わるなら大丈夫です。",
+       "meaning": {
+        "en": "4時までに = by four; までに is a deadline for finishing.",
+        "ms": "4時までに = sebelum pukul empat; までに ialah had masa untuk selesai."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "はい、4時まで終わるなら大丈夫です。",
+       "meaning": {
+        "en": "4時までに = by four; まで means 'until' and does not fit 終わる.",
+        "ms": "4時までに = sebelum pukul empat; まで bermaksud 'sehingga' dan tidak sesuai dengan 終わる."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "For a deadline, use までに: 4時までに終わる. まで means 'until' and goes with ongoing actions.",
+        "ms": "Untuk had masa, gunakan までに: 4時までに終わる. まで bermaksud 'sehingga' dan digunakan untuk perbuatan berterusan."
+       },
+       "fix": "はい、4時までに終わるなら大丈夫です。"
+      }
+     ]
+    },
+    {
+     "id": "jbw-l23",
+     "kind": "slip",
+     "band": 3,
+     "context": "Aisyah writes to all participants",
+     "options": [
+      {
+       "text": "研修会場を1階の部屋に変更しました。",
+       "meaning": {
+        "en": "変更しました = we changed it; 変更する takes を for the venue.",
+        "ms": "変更しました = kami telah menukarnya; 変更する mengambil を untuk tempat."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "皆さんが1階で受講できるように、2回に分けて実施します。",
+       "meaning": {
+        "en": "2回に分けて = split into two sessions; 回 counts times.",
+        "ms": "2回に分けて = dibahagi kepada dua sesi; 回 mengira kali."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "各グループの定員は9つです。",
+       "meaning": {
+        "en": "9名 = nine people; people are counted with 名 or 人, not つ.",
+        "ms": "9名 = sembilan orang; orang dikira dengan 名 atau 人, bukan つ."
+       },
+       "verdict": "wrong",
+       "error": "counter",
+       "note": {
+        "en": "People take 人 or 名 (more formal): 定員は9名です. つ is for things.",
+        "ms": "Orang dikira dengan 人 atau 名 (lebih formal): 定員は9名です. つ untuk benda."
+       },
+       "fix": "各グループの定員は9名です。"
+      },
+      {
+       "text": "ご希望の時間を昼までにお知らせください。",
+       "meaning": {
+        "en": "お知らせください = please let us know; お〜ください is a polite request.",
+        "ms": "お知らせください = sila maklumkan; お〜ください ialah permintaan yang sopan."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Malay can drop the counting word ('sembilan peserta'), so a general counter like つ seems enough. Japanese counts people with 人 or 名.",
+      "ms": "Bahasa Melayu boleh menggugurkan penjodoh bilangan ('sembilan peserta'), jadi penjodoh umum seperti つ nampak cukup. Bahasa Jepun mengira orang dengan 人 atau 名."
+     }
+    },
+    {
+     "id": "jbw-l24",
+     "kind": "choice",
+     "band": 3,
+     "context": "Asking the venue what it can guarantee",
+     "prompt": "会場に、何を保証できるか聞いている文はどれですか。",
+     "options": [
+      {
+       "text": "1階の部屋は段差がありませんか。",
+       "meaning": {
+        "en": "段差がありませんか = is it step-free; a simple yes or no check.",
+        "ms": "段差がありませんか = adakah ia tanpa tangga; semakan ya atau tidak yang mudah."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "2人目の講師が来られなくなっても、両方の時間帯で部屋を押さえておいていただけますか。",
+       "meaning": {
+        "en": "来られなくなっても = even if they can no longer come; ても keeps the request.",
+        "ms": "来られなくなっても = walaupun mereka tidak dapat datang lagi; ても mengekalkan permintaan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "金曜日までにエレベーターが動くと保証していただけますか。それとも、使えない前提で準備したほうがいいでしょうか。",
+       "meaning": {
+        "en": "前提で = on the assumption that; offers a fallback politely.",
+        "ms": "前提で = dengan andaian bahawa; menawarkan pelan sandaran dengan sopan."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "エレベーターがいつ直るか、正確に教えてください。",
+       "meaning": {
+        "en": "正確に教えてください = tell me exactly; correct, but a demand the venue can't meet.",
+        "ms": "正確に教えてください = beritahu saya dengan tepat; betul, tetapi tuntutan yang tidak dapat dipenuhi."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but a flat demand for something the venue can't promise. Ask what they can confirm.",
+        "ms": "Betul, tetapi tuntutan terus untuk sesuatu yang pihak tempat tidak dapat janjikan. Tanya apa yang mereka boleh sahkan."
+       },
+       "fix": "エレベーターが直る見込みの日にちがあれば、教えていただけますか。"
+      }
+     ]
+    },
+    {
+     "id": "jbw-l25",
+     "kind": "pair",
+     "band": 4,
+     "context": "Questioning the plan to announce the original room",
+     "options": [
+      {
+       "text": "エレベーターが間に合うとは限らないので、元の部屋をご案内するのは少し心配です。",
+       "meaning": {
+        "en": "とは限らない = not necessarily; softly says the plan is risky.",
+        "ms": "とは限らない = tidak semestinya; menyatakan dengan lembut bahawa rancangan itu berisiko."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "元の部屋を案内するのは間違いです。",
+       "meaning": {
+        "en": "間違いです = it's a mistake; correct, but too direct to your manager.",
+        "ms": "間違いです = itu satu kesilapan; betul, tetapi terlalu terus kepada pengurus."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but too direct to say to your manager. Give the reason and soften it: 〜のは少し心配です.",
+        "ms": "Betul, tetapi terlalu terus untuk dikatakan kepada pengurus. Beri sebab dan lembutkannya: 〜のは少し心配です."
+       },
+       "fix": "エレベーターが間に合うとは限らないので、元の部屋をご案内するのは少し心配です。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now speak for longer: call the venue and agree what it can guarantee, then handle a second problem. Use the questions as a guide.",
+    "ms": "Sekarang bercakap lebih lama: telefon pihak tempat dan setuju apa yang boleh dijamin, kemudian uruskan masalah kedua. Gunakan soalan sebagai panduan."
+   },
+   "teacher": {
+    "en": "Pairs: one is the organiser (Role A), one is the venue (Role B: the ground-floor room seats ten, a second trainer is free after lunch). Swap roles for the second task. Keep access about the room, not about people.",
+    "ms": "Berpasangan: seorang penganjur (Peranan A), seorang pihak tempat (Peranan B: bilik tingkat bawah muat sepuluh orang, jurulatih kedua lapang selepas makan tengah hari). Tukar peranan untuk tugasan kedua. Akses tentang bilik, bukan tentang orang."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "jbw-f1",
+     "band": 3,
+     "task": {
+      "en": "You organise a workshop at head office for eighteen people. Four must leave before lunch. The lift is out, so call the venue and agree what it can guarantee and what you can tell the participants.",
+      "ms": "Anda menganjurkan bengkel di ibu pejabat untuk lapan belas orang. Empat orang perlu pulang sebelum makan tengah hari. Lif rosak, jadi telefon pihak tempat dan setuju apa yang boleh dijamin dan apa yang boleh anda maklumkan kepada peserta."
+     },
+     "questions": [
+      "会場はエレベーターと1階の部屋について何と言っていますか。",
+      "どんな条件なら受け入れられますか。",
+      "参加者に、いつまでに何を伝えますか。"
+     ],
+     "phrases": [
+      "〜ば、〜できます。",
+      "〜限り、大丈夫です。",
+      "〜ない限り、",
+      "たとえ〜ても、",
+      "〜ていただけますか。"
+     ],
+     "models": {
+      "2": "エレベーターは金曜日までに直るかどうか分からないそうです。1階の部屋は10人までです。2つのグループに分ければ大丈夫です。今日の5時までに参加者にメールします。",
+      "3": "会場の方によると、エレベーターがいつ直るかは保証できないそうです。1階の部屋は10人まで使えるので、講師が4時まで残れる限り、2回に分けて実施できます。今日中に全員に同じメールを送って、希望の時間を聞きます。",
+      "4": "会場からは、エレベーターの復旧時期は保証できないものの、1階の部屋なら両方の時間を押さえられると言われました。講師が4時までに終えられることを条件に、2回に分けて実施する方向で考えています。参加者には本日中に、確定していることと未定のことを分けてお知らせし、希望の時間は明日の正午までに伺う予定です。"
+     }
+    },
+    {
+     "id": "jbw-f2",
+     "kind": "spot",
+     "band": 3,
+     "context": "Writing a venue update to all participants",
+     "options": [
+      {
+       "text": "研修会場を1階の部屋に変わりました。午前か午後か、昼までにお選びください。",
+       "meaning": {
+        "en": "変えました = with を, use the doing verb 変える; 変わる takes が.",
+        "ms": "変えました = dengan を, gunakan kata kerja perbuatan 変える; 変わる mengambil が."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "With を, use the doing verb 変える: 会場を変えました. Or keep 変わる with が: 会場が変わりました.",
+        "ms": "Dengan を, gunakan kata kerja perbuatan 変える: 会場を変えました. Atau kekalkan 変わる dengan が: 会場が変わりました."
+       },
+       "fix": "研修会場を1階の部屋に変えました。午前か午後か、昼までにお選びください。"
+      },
+      {
+       "text": "研修会場が1階の部屋に変わりました。午前か午後か、昼までに選んでください。",
+       "meaning": {
+        "en": "会場が変わりました = the venue has changed; 変わる with が.",
+        "ms": "会場が変わりました = tempat telah berubah; 変わる dengan が."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "エレベーターが使えないため、全員が1階で受講できるよう、研修を2回に分けて実施します。ご希望の時間を昼までにお知らせいただけますか。",
+       "meaning": {
+        "en": "受講できるよう = so that everyone can attend; gives the reason without naming anyone.",
+        "ms": "受講できるよう = supaya semua boleh hadir; memberi sebab tanpa menyebut sesiapa."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "jbw-f3",
+     "band": 4,
+     "task": {
+      "en": "The second trainer cancels. Say what the organiser can promise today, what is still open, and give one participant a two-sentence update.",
+      "ms": "Jurulatih kedua membatalkan. Nyatakan apa yang penganjur boleh janjikan hari ini, apa yang belum diputuskan, dan beri seorang peserta makluman dua ayat."
+     },
+     "questions": [
+      "今日、何を約束できますか。",
+      "まだ決まっていないことは何ですか。誰が決めますか。",
+      "午前しか出られない参加者に何と伝えますか。"
+     ],
+     "phrases": [
+      "今日お約束できるのは〜です。",
+      "まだ確定していないのは〜です。",
+      "〜ば、",
+      "〜ない限り、",
+      "たとえ〜ても、"
+     ],
+     "models": {
+      "2": "今日約束できるのは、1階の部屋です。午後の講師はまだ決まっていません。午前のグループは大丈夫です。",
+      "3": "今日お約束できるのは、1階の部屋と午前のグループです。午後の講師はまだ決まっていなくて、明日課長が決めます。午前しか出られない方には「午前の席は確保しました。終わる時間は明日お知らせします」と伝えます。",
+      "4": "本日お約束できるのは、1階の部屋と午前の回の実施です。一方、午後の講師が確定していないため、午後の回の時間は明日、課長が判断します。午前のみ参加可能な方には、「午前の回のお席は確保いたしました。たとえ午後の予定が変わっても、午前の内容は変わりませんので、ご安心ください」とお伝えします。"
+     }
+    },
+    {
+     "id": "jbw-f4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Writing to a participant who can only attend in the morning",
+     "options": [
+      {
+       "text": "午前の回のお席は確保しました。最終的な時間は明日ご連絡なさいます。",
+       "meaning": {
+        "en": "ご連絡いたします = I'll contact you (humble); なさる raises the doer, so not for yourself.",
+        "ms": "ご連絡いたします = saya akan hubungi (merendah diri); なさる meninggikan pelaku, bukan untuk diri sendiri."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "なさる is respectful, for other people's actions. For your own, use the humble いたす: 明日ご連絡いたします.",
+        "ms": "なさる ialah bentuk hormat untuk perbuatan orang lain. Untuk perbuatan sendiri, gunakan いたす: 明日ご連絡いたします."
+       },
+       "fix": "午前の回のお席は確保しました。最終的な時間は明日ご連絡いたします。"
+      },
+      {
+       "text": "午前の回のお席は確保しました。最終的な時間は明日連絡します。",
+       "meaning": {
+        "en": "連絡します = I'll contact you; plain polite is fine here.",
+        "ms": "連絡します = saya akan hubungi; bentuk sopan biasa sesuai di sini."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "午前の回のお席は確保いたしました。終了時間は講師の都合によりますので、明日までにご連絡いたします。",
+       "meaning": {
+        "en": "講師の都合によります = depends on the trainer; names the open point.",
+        "ms": "講師の都合によります = bergantung pada jurulatih; menyebut perkara yang belum tetap."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "Look back at today's phrases, then do the five-item exit check.",
+    "ms": "Imbas kembali frasa hari ini, kemudian buat semakan akhir lima item."
+   },
+   "teacher": {
+    "en": "Go back to the room-change story from the warm-up. Ask the room to retell it with 〜ば, 〜ない限り and 〜ても.",
+    "ms": "Kembali kepada cerita pertukaran bilik dari sesi suai mula. Minta kelas menceritakannya semula dengan 〜ば, 〜ない限り dan 〜ても."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "jbw-m2",
+     "title": {
+      "en": "Today's five rules",
+      "ja": "今日の5つのルール",
+      "ms": "Lima peraturan hari ini"
+     },
+     "points": [
+      {
+       "en": "Conditions: 〜ば (終われば, できれば), なら after the plain form, and 〜限り for 'as long as'.",
+       "ms": "Syarat: 〜ば (終われば, できれば), なら selepas bentuk biasa, dan 〜限り untuk 'asalkan'."
+      },
+      {
+       "en": "〜ない限り means 'unless'; 〜ても and たとえ〜ても say the plan stays whatever happens.",
+       "ms": "〜ない限り bermaksud 'melainkan'; 〜ても dan たとえ〜ても bermaksud rancangan kekal walau apa berlaku."
+      },
+      {
+       "en": "Verb pairs: 部屋が変わる / 部屋を変える, 時間が決まる / 時間を決める. Check the particle.",
+       "ms": "Pasangan kata kerja: 部屋が変わる / 部屋を変える, 時間が決まる / 時間を決める. Semak partikelnya."
+      },
+      {
+       "en": "Ask everyone the same question. A wheelchair ramp is スロープ, and a lift is エレベーター.",
+       "ms": "Tanya semua orang soalan yang sama. 'Ramp' kerusi roda ialah スロープ, dan lif ialah エレベーター."
+      },
+      {
+       "en": "までに is a deadline (4時までに終わる). 連絡する and 参加する mark the person or the event with に.",
+       "ms": "までに ialah had masa (4時までに終わる). 連絡する dan 参加する menanda orang atau acara dengan に."
+      }
+     ]
+    },
+    {
+     "id": "jbw-e1",
+     "kind": "pair",
+     "band": 2,
+     "context": "Describing the lift problem",
+     "options": [
+      {
+       "text": "エレベーターが故障しました。",
+       "meaning": {
+        "en": "エレベーター = a lift; the standard word for a passenger lift in a building.",
+        "ms": "エレベーター = lif; perkataan biasa untuk lif penumpang di bangunan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "リフトが故障しました。",
+       "meaning": {
+        "en": "エレベーター = リフト is a ski lift or lifting machine; a building lift is エレベーター.",
+        "ms": "エレベーター = リフト ialah lif ski atau mesin angkat; lif bangunan ialah エレベーター."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "In Japanese リフト is a ski lift or a lifting machine. A passenger lift in a building is エレベーター.",
+        "ms": "Dalam bahasa Jepun リフト ialah lif ski atau mesin angkat. Lif penumpang di bangunan ialah エレベーター."
+       },
+       "fix": "エレベーターが故障しました。"
+      }
+     ]
+    },
+    {
+     "id": "jbw-e2",
+     "kind": "pair",
+     "band": 3,
+     "context": "Giving a condition for keeping the room",
+     "options": [
+      {
+       "text": "金曜日までにエレベーターが直れば、今の部屋を使えます。",
+       "meaning": {
+        "en": "直れば = if it gets fixed; the ば form of 直る, with が.",
+        "ms": "直れば = jika ia dibaiki; bentuk ば bagi 直る, dengan が."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "金曜日までにエレベーターが直せば、今の部屋を使えます。",
+       "meaning": {
+        "en": "直れば = with が the lift gets fixed: 直る; 直す needs someone fixing it.",
+        "ms": "直れば = dengan が lif itu dibaiki: 直る; 直す perlukan orang yang membaiki."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "With が, use the 'gets fixed' verb 直る: エレベーターが直れば. 直す needs a person and を.",
+        "ms": "Dengan が, gunakan kata kerja 'menjadi baik' 直る: エレベーターが直れば. 直す perlukan pelaku dan を."
+       },
+       "fix": "金曜日までにエレベーターが直れば、今の部屋を使えます。"
+      }
+     ]
+    },
+    {
+     "id": "jbw-e3",
+     "kind": "choice",
+     "band": 3,
+     "context": "Welcoming everyone to either session",
+     "prompt": "どの文が使えますか。",
+     "options": [
+      {
+       "text": "どちらの回にも参加できます。",
+       "meaning": {
+        "en": "回にも参加できます = can join either session; 参加する marks the event with に.",
+        "ms": "回にも参加できます = boleh sertai mana-mana sesi; 参加する menanda acara dengan に."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "皆さん、どちらの回にもご参加いただけます。",
+       "meaning": {
+        "en": "ご参加いただけます = you are welcome to join; polite いただける.",
+        "ms": "ご参加いただけます = anda dialu-alukan untuk sertai; いただける yang sopan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "皆さん、どちらの回にも参加することができるです。",
+       "meaning": {
+        "en": "できます = the polite form is できます; a plain verb + です is not standard.",
+        "ms": "できます = bentuk sopannya できます; kata kerja biasa + です tidak standard."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "Make a verb polite with ます: できます. です does not follow a plain verb like できる.",
+        "ms": "Jadikan kata kerja sopan dengan ます: できます. です tidak mengikuti kata kerja biasa seperti できる."
+       },
+       "fix": "皆さん、どちらの回にも参加することができます。"
+      }
+     ]
+    },
+    {
+     "id": "jbw-e4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Saying what you cannot promise yet",
+     "options": [
+      {
+       "text": "管理会社が確認したまで、何も約束できません。",
+       "meaning": {
+        "en": "確認するまで = until they confirm; まで follows the dictionary form, not 〜た.",
+        "ms": "確認するまで = sehingga mereka mengesahkan; まで mengikuti bentuk kamus, bukan 〜た."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "まで follows the dictionary form, even for the future: 確認するまで. 確認したまで is not used here.",
+        "ms": "まで mengikuti bentuk kamus, walaupun untuk masa depan: 確認するまで. 確認したまで tidak digunakan di sini."
+       },
+       "fix": "管理会社が確認するまで、何も約束できません。"
+      },
+      {
+       "text": "管理会社が確認するまで、何も約束できません。",
+       "meaning": {
+        "en": "確認するまで = until they confirm; nothing can be promised before that.",
+        "ms": "確認するまで = sehingga mereka mengesahkan; tiada apa boleh dijanjikan sebelum itu."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "管理会社から時間の確認が取れるまでは、何もお約束できません。",
+       "meaning": {
+        "en": "確認が取れるまでは = until we get confirmation; は stresses the limit.",
+        "ms": "確認が取れるまでは = sehingga kami dapat pengesahan; は menegaskan had itu."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jbw-e5",
+     "kind": "slip",
+     "band": 3,
+     "context": "Aisyah sends the last message",
+     "options": [
+      {
+       "text": "ご協力ありがとうございます。",
+       "meaning": {
+        "en": "ご協力 = cooperation; thanks people for their help and patience.",
+        "ms": "ご協力 = kerjasama; berterima kasih atas bantuan dan kesabaran mereka."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "午後の回は1時半に始まります。",
+       "meaning": {
+        "en": "始まります = starts; 始まる happens by itself, so no を.",
+        "ms": "始まります = bermula; 始まる berlaku dengan sendiri, jadi tiada を."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "午後の回を参加したい方は、昼までにご返信ください。",
+       "meaning": {
+        "en": "回に参加する = join the session; 参加する marks the event with に.",
+        "ms": "回に参加する = sertai sesi; 参加する menanda acara dengan に."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "参加する marks the event with に: 午後の回に参加したい方は. を is not used.",
+        "ms": "参加する menanda acara dengan に: 午後の回に参加したい方は. を tidak digunakan."
+       },
+       "fix": "午後の回に参加したい方は、昼までにご返信ください。"
+      },
+      {
+       "text": "全員から返信が来たら、最終的な時間割をお送りします。",
+       "meaning": {
+        "en": "来たら = once the replies come; then the next step follows.",
+        "ms": "来たら = sebaik sahaja jawapan sampai; kemudian langkah seterusnya."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Malay 'menyertai sesi petang' takes a direct object, so を feels right. Japanese 参加する marks the event with に.",
+      "ms": "'Menyertai sesi petang' dalam bahasa Melayu mengambil objek terus, jadi を terasa betul. Dalam bahasa Jepun, 参加する menanda acara dengan に."
+     }
+    }
+   ]
+  }
+ ]
+}

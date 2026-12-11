@@ -9801,6 +9801,1187 @@ content/focus/targets/ja/. Drafts for native review.
 | `jaa-e5.options[4].meaning` | 行く予定です = am scheduled to go; 予定 for a fixed plan. |  |  | 行く予定です = dijadualkan pergi; 予定 untuk rancangan tetap. |
 | `jaa-e5.l1` | Malay 'padam' means both 'switch off' and 'go off', so learners mix up transitive 消す and intransitive 消える. |  |  | 'Padam' boleh bermaksud 'memadamkan' dan 'terpadam', jadi pelajar keliru antara 消す yang transitif dan 消える yang tak transitif. |
 
+## focus (ja): lessons/ja-biz-calls
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ja-biz-calls.title` | Phone and online calls | 電話とオンライン通話 |  | Panggilan telefon dan dalam talian |
+| `ja-biz-calls.summary` | Japanese on work calls: name yourself, say why you are calling, ask again when the line is bad, check numbers and close politely, with head office, clients and suppliers. | 仕事の電話の日本語：名乗り方、用件の言い方、電波が悪いときの聞き返し、数字の確認、ていねいな終え方。本社・顧客・取引先との通話です。 |  | Bahasa Jepun dalam panggilan kerja: memperkenalkan diri, menyatakan sebab menelefon, meminta ulang apabila talian lemah, menyemak nombor dan menutup dengan sopan, bersama ibu pejabat, pelanggan dan pembekal. |
+| `ja-biz-calls.goal` | Make and take a work call in Japanese: name yourself humbly, say why you are calling, ask again politely when you can't hear, check the details and close well. |  |  | Membuat dan menjawab panggilan kerja dalam bahasa Jepun: memperkenalkan diri dengan merendah diri, menyatakan sebab menelefon, meminta ulang dengan sopan apabila tidak dapat mendengar, menyemak butiran dan menutup dengan baik. |
+| `warmup.intro` | Talk about the calls you make in Japanese at work. Then two quick pairs and a call opening with one slip. |  |  | Bercakap tentang panggilan dalam bahasa Jepun yang anda buat di tempat kerja. Kemudian dua pasangan ayat pantas dan satu pembukaan panggilan yang ada kesilapan. |
+| `warmup.teacher` | Ask: which is harder in Japanese, a phone call or a video call? Why? Collect one problem to solve by the end of the lesson. |  |  | Tanya: mana lebih sukar dalam bahasa Jepun, panggilan telefon atau panggilan video? Mengapa? Kumpul satu masalah untuk diselesaikan sebelum pelajaran tamat. |
+| `jbc-w1.task` | Calls at work. Answer the three questions with examples. |  |  | Panggilan di tempat kerja. Jawab tiga soalan dengan contoh. |
+| `jbc-l01.options[1].meaning` | いらっしゃいますか = is he there (respectful); right for someone at the client's company. |  |  | いらっしゃいますか = adakah beliau ada (hormat); sesuai untuk orang di syarikat pelanggan. |
+| `jbc-l01.options[2].meaning` | おりますか = is he there (humble); humble forms are for your own side, not the client's staff. |  |  | おりますか = adakah dia ada (merendah diri); bentuk ini untuk pihak sendiri, bukan kakitangan pelanggan. |
+| `jbc-l01.options[2].note` | おる is humble, for your own side. For someone at another company, use the respectful いらっしゃる: 木村様はいらっしゃいますか. |  |  | おる ialah bentuk merendah diri untuk pihak sendiri. Untuk orang di syarikat lain, gunakan bentuk hormat いらっしゃる: 木村様はいらっしゃいますか. |
+| `jbc-l02.options[1].meaning` | お電話が遠い = I can't hear you well; a fixed, polite phrase that blames the line. |  |  | お電話が遠い = saya tidak dapat mendengar dengan jelas; ungkapan tetap yang sopan dan menyalahkan talian. |
+| `jbc-l02.options[2].meaning` | もう一回言って = say it again (a bare order); fine with friends, rude on a work call. |  |  | もう一回言って = cakap sekali lagi (arahan terus); boleh dengan kawan, tetapi kasar dalam panggilan kerja. |
+| `jbc-l02.options[2].note` | え？ and a plain 〜て order sound rude at work. Explain and ask: お電話が少し遠いようです。もう一度お願いできますか。 |  |  | え？ dan arahan 〜て biasa kedengaran kasar di tempat kerja. Terangkan dan minta: お電話が少し遠いようです。もう一度お願いできますか。 |
+| `jbc-l03.options[1].meaning` | お世話になっております = thank you for your continued support; the usual first line on a work call. |  |  | お世話になっております = terima kasih atas sokongan selama ini; baris pertama yang lazim dalam panggilan kerja. |
+| `jbc-l03.options[2].meaning` | お電話しました = I called; 昨日 is past, so the verb needs the 〜ました form. |  |  | お電話しました = saya telah menelefon; 昨日 ialah masa lalu, jadi kata kerja perlu bentuk 〜ました. |
+| `jbc-l03.options[2].note` | With 昨日, the verb itself must be past: お電話しましたが. お電話しますが means I will call. |  |  | Dengan 昨日, kata kerja itu sendiri mesti dalam bentuk lampau: お電話しましたが. お電話しますが bermaksud saya akan menelefon. |
+| `jbc-l03.options[3].meaning` | お時間よろしいでしょうか = do you have a moment; a polite check before you start. |  |  | お時間よろしいでしょうか = adakah anda ada masa sebentar; semakan sopan sebelum anda mula. |
+| `jbc-l03.options[4].meaning` | の件で = about; says why you are calling. |  |  | の件で = berkenaan; menyatakan sebab anda menelefon. |
+| `jbc-l03.l1` | Malay verbs never change for time: semalam alone makes it past. In Japanese the verb must change too: お電話しました. |  |  | Kata kerja bahasa Melayu tidak berubah mengikut masa: semalam sahaja sudah menunjukkan masa lalu. Dalam bahasa Jepun, kata kerja juga mesti berubah: お電話しました. |
+| `input.intro` | Listen to a call with a supplier. Notice the highlighted phrases, then check what you noticed. |  |  | Dengar panggilan dengan pembekal. Perhatikan frasa yang ditonjolkan, kemudian semak apa yang anda perasan. |
+| `input.teacher` | Play the call (P). Ask: what does Hafiz do when he misses the date? How does he close the call? |  |  | Mainkan panggilan (P). Tanya: apa yang Hafiz buat apabila dia terlepas tarikh? Bagaimana dia menutup panggilan? |
+| `jbc-m1.title` | Checking a delivery date by phone | 電話で納品日を確認する |  | Menyemak tarikh penghantaran melalui telefon |
+| `jbc-m1.points[1]` | Start: greet, name yourself humbly and ask for the person: お世話になっております。〜の〜と申します。〜様はいらっしゃいますか。 |  |  | Mula: beri salam, perkenalkan diri dengan merendah diri dan minta bercakap dengan orang itu: お世話になっております。〜の〜と申します。〜様はいらっしゃいますか。 |
+| `jbc-m1.points[2]` | Say why you are calling, then check it is a good time: 〜の件でお電話しました。今、少しよろしいでしょうか。 |  |  | Nyatakan sebab menelefon, kemudian semak sama ada masanya sesuai: 〜の件でお電話しました。今、少しよろしいでしょうか。 |
+| `jbc-m1.points[3]` | When you miss something, blame the line first: お電話が少し遠いようです, then ask again. |  |  | Apabila terlepas sesuatu, salahkan talian dahulu: お電話が少し遠いようです, kemudian minta ulang. |
+| `jbc-m1.points[4]` | Give two choices to check a number: 12日でしょうか、20日でしょうか。 |  |  | Beri dua pilihan untuk menyemak nombor: 12日でしょうか、20日でしょうか。 |
+| `jbc-m1.points[5]` | Read it back, then close: 確認ですが、〜でよろしいでしょうか。お忙しいところありがとうございました。失礼いたします。 |  |  | Ulang semula, kemudian tutup: 確認ですが、〜でよろしいでしょうか。お忙しいところありがとうございました。失礼いたします。 |
+| `jbc-l04.options[1].meaning` | もう一度お願いできますか = could you say it once more; short, clear and polite. |  |  | もう一度お願いできますか = boleh sebut sekali lagi; pendek, jelas dan sopan. |
+| `jbc-l04.options[2].meaning` | 聞き取れませんでした = I couldn't catch it; two choices make checking quick. |  |  | 聞き取れませんでした = saya tidak dapat menangkapnya; dua pilihan memudahkan semakan. |
+| `jbc-l04.options[3].meaning` | おっしゃっていただけますか = could you kindly say (respectful); very polite, good for a client. |  |  | おっしゃっていただけますか = sudikah anda sebut (hormat); sangat sopan, sesuai untuk pelanggan. |
+| `jbc-l04.options[4].meaning` | もう一回 = once more (a bare fragment); too short and sharp on a client call. |  |  | もう一回 = sekali lagi (cebisan ayat); terlalu pendek dan kasar dalam panggilan dengan pelanggan. |
+| `jbc-l04.options[4].note` | Understood, but it sounds abrupt. Apologise and ask: すみません、数字をもう一度お願いできますか。 |  |  | Difahami, tetapi kedengaran kasar. Minta maaf dan minta: すみません、数字をもう一度お願いできますか。 |
+| `jbc-l05.options[1].meaning` | の件で = about the matter of; で links the topic to the call. |  |  | の件で = berkenaan perkara; で menghubungkan topik dengan panggilan. |
+| `jbc-l05.options[2].meaning` | の件を = the matter as the object; you do not 'phone' a topic, so use で. |  |  | の件を = perkara sebagai objek; topik tidak boleh 'ditelefon', jadi gunakan で. |
+| `jbc-l05.options[2].note` | The reason for a call takes で, not を: 〜の件でお電話しました. |  |  | Sebab panggilan menggunakan で, bukan を: 〜の件でお電話しました. |
+| `jbc-l06.options[1].meaning` | 小林様を = Mr Kobayashi as the object; the person you tell takes に with 伝える. |  |  | 小林様を = Encik Kobayashi sebagai objek; orang yang diberitahu menggunakan に dengan 伝える. |
+| `jbc-l06.options[1].note` | With 伝える, the person who hears the message takes に: 小林様に〜とお伝えいただけますか. |  |  | Dengan 伝える, orang yang menerima pesanan menggunakan に: 小林様に〜とお伝えいただけますか. |
+| `jbc-l06.options[2].meaning` | お伝えいただけますか = could you pass on the message; a polite request. |  |  | お伝えいただけますか = boleh tolong sampaikan pesanan; permintaan yang sopan. |
+| `jbc-l06.options[3].meaning` | 折り返し = calling back; お戻りになりましたら gives the time politely. |  |  | 折り返し = menelefon semula; お戻りになりましたら menyatakan masanya dengan sopan. |
+| `jbc-l07.options[1].meaning` | お時間をいただき = for giving me your time; a polite thank-you at the end. |  |  | お時間をいただき = kerana memberi masa anda; ucapan terima kasih yang sopan di akhir panggilan. |
+| `jbc-l07.options[2].meaning` | メールでお送りします = I'll send it by email; the next step, with a time. |  |  | メールでお送りします = saya akan menghantarnya melalui e-mel; langkah seterusnya, bersama masanya. |
+| `jbc-l07.options[3].meaning` | 私を = me as the object; 連絡 marks the person contacted with に. |  |  | 私を = saya sebagai objek; 連絡 menandakan orang yang dihubungi dengan に. |
+| `jbc-l07.options[3].note` | The person you contact takes に, not を: いつでも私にご連絡ください. |  |  | Orang yang dihubungi menggunakan に, bukan を: いつでも私にご連絡ください. |
+| `jbc-l07.options[4].meaning` | 失礼いたします = goodbye (humble); the usual last words on a work call. |  |  | 失礼いたします = selamat tinggal (merendah diri); kata-kata terakhir yang lazim dalam panggilan kerja. |
+| `jbc-l07.l1` | In Malay, hubungi saya takes saya as a direct object, so を slips in. Japanese 連絡する marks the person with に. |  |  | Dalam bahasa Melayu, hubungi saya menjadikan saya objek terus, jadi を terkeluar. 連絡する dalam bahasa Jepun menandakan orang itu dengan に. |
+| `controlled.intro` | Eighteen short items: starting a call, asking again, bad lines, checking details and closing. Read every explanation, even when you are right. |  |  | Lapan belas soalan ringkas: memulakan panggilan, minta ulang, talian lemah, menyemak butiran dan menutup. Baca setiap penerangan, walaupun anda betul. |
+| `controlled.teacher` | Do two items as a phone call: learners sit back to back and read the options aloud. It makes the listening problems real. |  |  | Buat dua soalan sebagai panggilan telefon: pelajar duduk membelakangi satu sama lain dan membaca pilihan dengan kuat. Masalah mendengar terasa nyata. |
+| `jbc-l08.options[1].meaning` | と申します = my name is (humble); the right way to name yourself on a work call. |  |  | と申します = nama saya (merendah diri); cara yang betul memperkenalkan diri dalam panggilan kerja. |
+| `jbc-l08.options[2].meaning` | 初めてお電話いたします = this is my first call to you; then name and reason. |  |  | 初めてお電話いたします = ini panggilan pertama saya kepada anda; kemudian nama dan sebab. |
+| `jbc-l08.options[3].meaning` | ご紹介いただき = I was introduced by; naming who sent you makes a warm start. |  |  | ご紹介いただき = saya diperkenalkan oleh; menyebut siapa yang memperkenalkan anda memberi permulaan yang mesra. |
+| `jbc-l08.options[4].meaning` | ハフィズさん = Mr Hafiz; さん honours others, so never put it on your own name. |  |  | ハフィズさん = Encik Hafiz; さん untuk menghormati orang lain, jadi jangan letak pada nama sendiri. |
+| `jbc-l08.options[4].note` | Never add さん to your own name. Name yourself humbly: アオゾラ電子のハフィズと申します. |  |  | Jangan tambah さん pada nama sendiri. Perkenalkan diri dengan merendah diri: アオゾラ電子のハフィズと申します. |
+| `jbc-l09.options[1].meaning` | 電波が悪い = the signal is bad; the usual words for a poor phone line. |  |  | 電波が悪い = isyarat lemah; perkataan biasa untuk talian telefon yang tidak baik. |
+| `jbc-l09.options[2].meaning` | コネクション = personal contacts or networking; for a phone line, say 電波 or 回線. |  |  | コネクション = kenalan atau rangkaian peribadi; untuk talian telefon, sebut 電波 atau 回線. |
+| `jbc-l09.options[2].note` | In Japanese, コネクション usually means personal connections. For a bad line, say 電波が悪い or 回線の状態が悪い. |  |  | Dalam bahasa Jepun, コネクション biasanya bermaksud kenalan peribadi. Untuk talian lemah, sebut 電波が悪い atau 回線の状態が悪い. |
+| `jbc-l10.options[1].meaning` | 本社に = to head office; where an event takes place needs で. |  |  | 本社に = ke ibu pejabat; tempat sesuatu acara berlangsung memerlukan で. |
+| `jbc-l10.options[1].note` | Where something happens takes で, not に: 本社で行います. に is for where something is or goes. |  |  | Tempat sesuatu berlaku menggunakan で, bukan に: 本社で行います. に untuk tempat sesuatu berada atau dituju. |
+| `jbc-l10.options[2].meaning` | 本社で = at head office; で marks where the meeting happens. |  |  | 本社で = di ibu pejabat; で menandakan tempat mesyuarat berlangsung. |
+| `jbc-l10.options[3].meaning` | 確認させてください = let me check; a careful read-back of day, time and place. |  |  | 確認させてください = izinkan saya menyemak; ulangan yang teliti tentang hari, masa dan tempat. |
+| `jbc-l11.options[1].meaning` | 大きな声で = in a louder voice; a simple, polite request. |  |  | 大きな声で = dengan suara yang lebih kuat; permintaan yang mudah dan sopan. |
+| `jbc-l11.options[2].meaning` | お声が遠い = your voice sounds far away; then a soft request about the mic. |  |  | お声が遠い = suara anda kedengaran jauh; kemudian permintaan lembut tentang mikrofon. |
+| `jbc-l11.options[3].meaning` | 途切れがち = keeps cutting out; says the problem from your side, then asks gently. |  |  | 途切れがち = asyik terputus-putus; menyatakan masalah dari pihak anda, kemudian meminta dengan lembut. |
+| `jbc-l11.options[4].meaning` | 大きいな = a mixed form; say 大きい声 or 大きな声, never 大きいな. |  |  | 大きいな = bentuk bercampur; sebut 大きい声 atau 大きな声, bukan 大きいな. |
+| `jbc-l11.options[4].note` | 大きい is an い-adjective, so it goes straight before a noun: 大きい声. 大きな声 is also fine; 大きいな is not. |  |  | 大きい ialah adjektif い, jadi ia terus diletakkan sebelum kata nama: 大きい声. 大きな声 juga betul; 大きいな tidak. |
+| `jbc-l12.options[1].meaning` | 話していただけますか = could you kindly speak; a polite request to a client. |  |  | 話していただけますか = sudikah anda bercakap; permintaan sopan kepada pelanggan. |
+| `jbc-l12.options[2].meaning` | ゆっくり話して = speak slowly (a bare order); good Japanese, but rude to a client. |  |  | ゆっくり話して = cakap perlahan-lahan (arahan terus); bahasa Jepun yang betul, tetapi kasar kepada pelanggan. |
+| `jbc-l12.options[2].note` | A plain 〜て form is an order for friends or family. To a client, ask: もう少しゆっくり話していただけますか。 |  |  | Bentuk 〜て biasa ialah arahan untuk kawan atau keluarga. Kepada pelanggan, minta: もう少しゆっくり話していただけますか。 |
+| `jbc-l13.options[1].meaning` | でございます = I am (very polite); good for naming yourself in a message. |  |  | でございます = saya ialah (sangat sopan); sesuai untuk memperkenalkan diri dalam pesanan. |
+| `jbc-l13.options[2].meaning` | 請求書の件で = about the invoice; says why you are calling. |  |  | 請求書の件で = berkenaan invois; menyatakan sebab anda menelefon. |
+| `jbc-l13.options[3].meaning` | ハンドフォン = Malaysian English 'handphone'; not Japanese, so say 携帯. |  |  | ハンドフォン = 'handphone' dalam bahasa Inggeris Malaysia; bukan bahasa Jepun, jadi sebut 携帯. |
+| `jbc-l13.options[3].note` | ハンドフォン is not a Japanese word. A mobile phone is 携帯 (携帯電話) or スマホ. |  |  | ハンドフォン bukan perkataan bahasa Jepun. Telefon bimbit ialah 携帯 (携帯電話) atau スマホ. |
+| `jbc-l13.options[4].meaning` | よろしくお願いいたします = a humble closing; ends the message politely. |  |  | よろしくお願いいたします = penutup yang merendah diri; menamatkan pesanan dengan sopan. |
+| `jbc-l13.l1` | Malaysians say handphone in English and in Malay, so it sounds like an English loanword. Japanese never borrowed it: say 携帯. |  |  | Rakyat Malaysia menyebut handphone dalam bahasa Inggeris dan bahasa Melayu, jadi ia kedengaran seperti kata pinjaman Inggeris. Bahasa Jepun tidak meminjamnya: sebut 携帯. |
+| `jbc-l14.options[1].meaning` | までに = by (a deadline); the report must arrive no later than Friday. |  |  | までに = sebelum atau pada (tarikh akhir); laporan mesti sampai selewat-lewatnya hari Jumaat. |
+| `jbc-l14.options[2].meaning` | ということですね = so what you mean is; checks your understanding politely. |  |  | ということですね = jadi maksud anda; menyemak kefahaman anda dengan sopan. |
+| `jbc-l14.options[3].meaning` | 復唱いたします = let me repeat it back (humble); then every detail. |  |  | 復唱いたします = izinkan saya ulang semula (merendah diri); kemudian setiap butiran. |
+| `jbc-l14.options[4].meaning` | まで = until (going on up to then); for a deadline use までに. |  |  | まで = sehingga (berterusan hingga masa itu); untuk tarikh akhir gunakan までに. |
+| `jbc-l14.options[4].note` | まで means an action goes on until then. A deadline needs までに: 金曜日までにお送りします. |  |  | まで bermaksud sesuatu berterusan hingga masa itu. Tarikh akhir memerlukan までに: 金曜日までにお送りします. |
+| `jbc-l15.options[1].meaning` | 見ています = we are looking at it now; 〜ている for something in progress. |  |  | 見ています = kami sedang melihatnya sekarang; 〜ている untuk sesuatu yang sedang berlaku. |
+| `jbc-l15.options[2].meaning` | 見ます = will look, or look as a habit; for right now, say 見ています. |  |  | 見ます = akan melihat, atau melihat sebagai kebiasaan; untuk sekarang, sebut 見ています. |
+| `jbc-l15.options[2].note` | For something happening now, use 〜ている: 今、資料を見ています. 見ます points to the future or a habit. |  |  | Untuk sesuatu yang sedang berlaku, gunakan 〜ている: 今、資料を見ています. 見ます merujuk masa depan atau kebiasaan. |
+| `jbc-l16.options[1].meaning` | 外出します = will go out; he is out now, so say 外出しております. |  |  | 外出します = akan keluar; dia sudah keluar sekarang, jadi sebut 外出しております. |
+| `jbc-l16.options[1].note` | He has gone out and is still out, so use 〜ている (humble おる): 外出しております. |  |  | Dia sudah keluar dan masih di luar, jadi gunakan 〜ている (merendah diri おる): 外出しております. |
+| `jbc-l16.options[2].meaning` | 外出しております = is out now (humble); right for your own colleague. |  |  | 外出しております = sedang keluar (merendah diri); sesuai untuk rakan sekerja sendiri. |
+| `jbc-l16.options[3].meaning` | 席を外しております = is away from the desk; then offers to take a message. |  |  | 席を外しております = tiada di meja; kemudian menawarkan untuk mengambil pesanan. |
+| `jbc-l17.options[1].meaning` | 失礼いたします = goodbye (humble); the standard way to end a work call. |  |  | 失礼いたします = selamat tinggal (merendah diri); cara biasa menamatkan panggilan kerja. |
+| `jbc-l17.options[2].meaning` | 改めてご連絡いたします = I will contact you again (humble); names the next step. |  |  | 改めてご連絡いたします = saya akan menghubungi anda lagi (merendah diri); menyatakan langkah seterusnya. |
+| `jbc-l17.options[3].meaning` | のちほど = later on; a summary promise, then thanks, makes a smooth close. |  |  | のちほど = sebentar lagi; janji ringkasan, kemudian terima kasih, menjadikan penutup lancar. |
+| `jbc-l17.options[4].meaning` | バイバイ = bye-bye; casual words for friends, far too blunt for a supplier. |  |  | バイバイ = bye-bye; perkataan santai untuk kawan, terlalu kasar untuk pembekal. |
+| `jbc-l17.options[4].note` | This ends the call like a chat with friends. Thank them and close: お電話ありがとうございました。失礼いたします。 |  |  | Ini menamatkan panggilan seperti berbual dengan kawan. Ucapkan terima kasih dan tutup: お電話ありがとうございました。失礼いたします。 |
+| `jbc-l18.options[1].meaning` | お忙しいところ恐れ入ります = sorry to trouble you when busy; a polite opener. |  |  | お忙しいところ恐れ入ります = maaf mengganggu ketika anda sibuk; pembuka yang sopan. |
+| `jbc-l18.options[2].meaning` | 実は = actually, to tell the truth; softens bad news before you give it. |  |  | 実は = sebenarnya; melembutkan berita buruk sebelum anda menyampaikannya. |
+| `jbc-l18.options[3].meaning` | 出荷を遅れて = 遅れる does not take an object; say 出荷が遅れて. |  |  | 出荷を遅れて = 遅れる tidak menerima objek; sebut 出荷が遅れて. |
+| `jbc-l18.options[3].note` | 遅れる means to be late, so the thing that is late takes が: 出荷が遅れてしまいました. |  |  | 遅れる bermaksud lewat, jadi benda yang lewat menggunakan が: 出荷が遅れてしまいました. |
+| `jbc-l18.options[4].meaning` | 確認しております = we are checking (humble 〜ている); work in progress now. |  |  | 確認しております = kami sedang menyemak (merendah diri 〜ている); kerja yang sedang berjalan. |
+| `jbc-l18.l1` | Malay turns lewat into a verb with an object (melewatkan penghantaran). Japanese uses a different verb: 遅れる has no object, 遅らせる has one. |  |  | Bahasa Melayu menjadikan lewat kata kerja yang ada objek (melewatkan penghantaran). Bahasa Jepun menggunakan kata kerja lain: 遅れる tiada objek, 遅らせる ada objek. |
+| `jbc-l19.options[1].meaning` | 戻っていただけますか = could you go back; the potential form makes it a request. |  |  | 戻っていただけますか = boleh tolong kembali; bentuk 'boleh' menjadikannya permintaan. |
+| `jbc-l19.options[2].meaning` | いただきますか = will I receive; not a request, so use いただけますか. |  |  | いただきますか = adakah saya akan menerima; bukan permintaan, jadi gunakan いただけますか. |
+| `jbc-l19.options[2].note` | A request needs the potential form: 〜ていただけますか. 〜ていただきますか does not ask anyone to do anything. |  |  | Permintaan memerlukan bentuk 'boleh': 〜ていただけますか. 〜ていただきますか tidak meminta sesiapa melakukan apa-apa. |
+| `jbc-l20.options[1].meaning` | お願いできますか = could I ask you for it; short and polite. |  |  | お願いできますか = boleh saya minta; pendek dan sopan. |
+| `jbc-l20.options[2].meaning` | おっしゃって = say (respectful); right for the client's words. |  |  | おっしゃって = sebut (hormat); sesuai untuk kata-kata pelanggan. |
+| `jbc-l20.options[3].meaning` | お聞かせいただけますでしょうか = could you kindly let me hear it; very polite. |  |  | お聞かせいただけますでしょうか = sudikah anda biarkan saya mendengarnya; sangat sopan. |
+| `jbc-l20.options[4].meaning` | 申して = say (humble); humble verbs are for yourself, never the client. |  |  | 申して = sebut (merendah diri); kata kerja merendah diri untuk diri sendiri, bukan pelanggan. |
+| `jbc-l20.options[4].note` | 申す is humble: you use it for your own words. For the client's words, use おっしゃる: おっしゃっていただけますか. |  |  | 申す ialah bentuk merendah diri untuk kata-kata sendiri. Untuk kata-kata pelanggan, gunakan おっしゃる: おっしゃっていただけますか. |
+| `jbc-l21.options[1].meaning` | 月曜日の来週 = Malay order (Isnin minggu depan); Japanese puts the bigger unit first: 来週の月曜日. |  |  | 月曜日の来週 = susunan Melayu (Isnin minggu depan); bahasa Jepun meletakkan unit yang lebih besar dahulu: 来週の月曜日. |
+| `jbc-l21.options[1].note` | The bigger unit comes first and modifies the smaller one: 来週の月曜日, like 来年の4月. |  |  | Unit yang lebih besar datang dahulu dan menerangkan unit yang lebih kecil: 来週の月曜日, seperti 来年の4月. |
+| `jbc-l21.options[2].meaning` | 来週の月曜日 = Monday next week; the bigger unit first, joined by の. |  |  | 来週の月曜日 = Isnin minggu depan; unit yang lebih besar dahulu, disambung dengan の. |
+| `jbc-l21.options[3].meaning` | この続き = the rest of this talk; いたしましょうか suggests it humbly. |  |  | この続き = sambungan perbincangan ini; いたしましょうか mencadangkannya dengan merendah diri. |
+| `jbc-l22.options[1].meaning` | でございます = this is (very polite); company, office and your name, in that order. |  |  | でございます = di sini (sangat sopan); syarikat, pejabat dan nama anda, mengikut susunan itu. |
+| `jbc-l22.options[2].meaning` | 何ですか = what is it; sounds annoyed, so wrong for any work call. |  |  | 何ですか = apa halnya; kedengaran tidak senang, jadi tidak sesuai untuk panggilan kerja. |
+| `jbc-l22.options[2].note` | At work, answer with the company and your name, never 何ですか: アオゾラ電子、アイナでございます. |  |  | Di tempat kerja, jawab dengan nama syarikat dan nama anda, jangan 何ですか: アオゾラ電子、アイナでございます. |
+| `jbc-l23.options[1].meaning` | 見えていますか = can you see it (now); a quick check when you share. |  |  | 見えていますか = boleh nampak (sekarang); semakan pantas apabila anda berkongsi skrin. |
+| `jbc-l23.options[2].meaning` | 充電が切れそう = the battery is about to run out; warns everyone early. |  |  | 充電が切れそう = bateri hampir habis; memberi amaran awal kepada semua. |
+| `jbc-l23.options[3].meaning` | プラグポイント = Malaysian English 'plug point'; in Japanese the socket is コンセント. |  |  | プラグポイント = 'plug point' dalam bahasa Inggeris Malaysia; dalam bahasa Jepun soket ialah コンセント. |
+| `jbc-l23.options[3].note` | プラグポイント is not used in Japanese. A wall socket is コンセント: コンセントを探してきます. |  |  | プラグポイント tidak digunakan dalam bahasa Jepun. Soket dinding ialah コンセント: コンセントを探してきます. |
+| `jbc-l23.options[4].meaning` | お待たせしました = sorry to keep you waiting; then checks the sound. |  |  | お待たせしました = maaf membuat anda menunggu; kemudian menyemak bunyi. |
+| `jbc-l23.l1` | Malaysians say plug point in English and Malay, so it feels international. Japanese calls the socket コンセント, a katakana word of its own. |  |  | Rakyat Malaysia menyebut plug point dalam bahasa Inggeris dan bahasa Melayu, jadi ia terasa antarabangsa. Bahasa Jepun memanggil soket コンセント, perkataan katakana tersendiri. |
+| `jbc-l24.options[1].meaning` | どちら様 = who (very polite); the set question for an unknown caller. |  |  | どちら様 = siapa (sangat sopan); soalan lazim untuk pemanggil yang tidak dikenali. |
+| `jbc-l24.options[2].meaning` | 伺っても = may I ask (humble 聞く); softer still, good for a possible client. |  |  | 伺っても = bolehkah saya bertanya (merendah diri 聞く); lebih lembut, sesuai untuk bakal pelanggan. |
+| `jbc-l24.options[3].meaning` | あなたは誰ですか = who are you; correct, but cold and rude on the phone. |  |  | あなたは誰ですか = siapa awak; betul, tetapi dingin dan kasar di telefon. |
+| `jbc-l24.options[3].note` | Grammatical, but あなた and 誰 sound cold to a caller. Ask: 失礼ですが、どちら様でしょうか。 |  |  | Tatabahasanya betul, tetapi あなた dan 誰 kedengaran dingin kepada pemanggil. Tanya: 失礼ですが、どちら様でしょうか。 |
+| `jbc-l25.options[1].meaning` | 締めさせていただきます = I will close the meeting (humble); you do the action. |  |  | 締めさせていただきます = saya akan menutup mesyuarat (merendah diri); anda yang melakukannya. |
+| `jbc-l25.options[2].meaning` | 締めていただきます = I will have you close it; it hands the job to others. |  |  | 締めていただきます = saya akan minta anda menutupnya; ia menyerahkan tugas kepada orang lain. |
+| `jbc-l25.options[2].note` | 〜ていただきます means someone else does it for you. For your own action, use 〜させていただきます. |  |  | 〜ていただきます bermaksud orang lain melakukannya untuk anda. Untuk perbuatan sendiri, gunakan 〜させていただきます. |
+| `freer.intro` | Now speak for longer: two calls. Use the questions as a guide and check one detail in each call. |  |  | Sekarang bercakap lebih lama: dua panggilan. Gunakan soalan sebagai panduan dan semak satu butiran dalam setiap panggilan. |
+| `freer.teacher` | Pairs sit back to back for the calls. Swap roles. Show the models after speaking, not before. |  |  | Pasangan duduk membelakangi satu sama lain untuk panggilan. Bertukar peranan. Tunjukkan model selepas bercakap, bukan sebelum. |
+| `jbc-f1.task` | Call a supplier, Tsubame Components: some parts are late. Start the call, explain the problem, check the new delivery date and close politely. |  |  | Telefon pembekal, Tsubame Components: sebahagian alat ganti lewat. Mulakan panggilan, terangkan masalah, semak tarikh penghantaran baharu dan tutup dengan sopan. |
+| `jbc-f2.options[1].meaning` | 2枚 = two flat things (paper, sheets); machines are counted with 台. |  |  | 2枚 = dua benda nipis (kertas, helaian); mesin dikira dengan 台. |
+| `jbc-f2.options[1].note` | 枚 is for flat things like paper. Machines and vehicles take 台: 検査機2台. |  |  | 枚 untuk benda nipis seperti kertas. Mesin dan kenderaan menggunakan 台: 検査機2台. |
+| `jbc-f2.options[2].meaning` | 2台 = two machines; 台 counts machines, and the date is read back. |  |  | 2台 = dua mesin; 台 mengira mesin, dan tarikhnya diulang semula. |
+| `jbc-f2.options[3].meaning` | つまり = in other words; sums up the quantity, date and day together. |  |  | つまり = dengan kata lain; merumuskan kuantiti, tarikh dan hari sekali gus. |
+| `jbc-f3.task` | A video call with head office in Nagoya. The connection is poor and you miss an important number. Ask for it again, check it, and sum up before you close. |  |  | Panggilan video dengan ibu pejabat di Nagoya. Sambungan lemah dan anda terlepas satu nombor penting. Minta ulang, semak, dan buat rumusan sebelum menutup. |
+| `jbc-f4.options[1].meaning` | ご連絡なさいます = will contact (respectful); it raises your own action, so use いたします. |  |  | ご連絡なさいます = akan menghubungi (hormat); ia meninggikan perbuatan sendiri, jadi gunakan いたします. |
+| `jbc-f4.options[1].note` | なさる is respectful, for other people's actions. For your own, use the humble いたす: ご連絡いたします. |  |  | なさる ialah bentuk hormat untuk perbuatan orang lain. Untuk perbuatan sendiri, gunakan bentuk merendah diri いたす: ご連絡いたします. |
+| `jbc-f4.options[2].meaning` | ご連絡いたします = I will contact you (humble); right for your own action. |  |  | ご連絡いたします = saya akan menghubungi anda (merendah diri); sesuai untuk perbuatan sendiri. |
+| `jbc-f4.options[3].meaning` | よい週末をお過ごしください = have a good weekend; a warm, polite last line. |  |  | よい週末をお過ごしください = selamat berhujung minggu; baris terakhir yang mesra dan sopan. |
+| `wrapup.intro` | Look back at today's phrases, then do the five-item exit check. |  |  | Imbas kembali frasa hari ini, kemudian buat semakan akhir lima soalan. |
+| `wrapup.teacher` | Read the five rules aloud together, then run the exit check with no help. Note which items the room gets wrong for next time. |  |  | Baca lima peraturan bersama-sama dengan kuat, kemudian jalankan semakan akhir tanpa bantuan. Catat item yang banyak salah untuk kelas seterusnya. |
+| `jbc-m2.title` | Today's five rules | 今日の5つのルール |  | Lima peraturan hari ini |
+| `jbc-m2.points[1]` | Open with お世話になっております and name yourself with と申します (never さん on your own name). Ask for someone with いらっしゃいますか. |  |  | Buka dengan お世話になっております dan perkenalkan diri dengan と申します (jangan さん pada nama sendiri). Minta bercakap dengan seseorang dengan いらっしゃいますか. |
+| `jbc-m2.points[2]` | Say why with 〜の件でお電話しました. A deadline takes までに, not まで. |  |  | Nyatakan sebab dengan 〜の件でお電話しました. Tarikh akhir menggunakan までに, bukan まで. |
+| `jbc-m2.points[3]` | Can't hear? Blame the line first (お電話が遠いようです), then ask: もう一度おっしゃっていただけますか (not 申して). |  |  | Tidak dapat mendengar? Salahkan talian dahulu (お電話が遠いようです), kemudian minta: もう一度おっしゃっていただけますか (bukan 申して). |
+| `jbc-m2.points[4]` | Check numbers with two choices, then read them back: 確認ですが、〜でよろしいでしょうか. |  |  | Semak nombor dengan dua pilihan, kemudian ulang semula: 確認ですが、〜でよろしいでしょうか. |
+| `jbc-m2.points[5]` | Your own side is humble (山田は外出しております). Close with お忙しいところありがとうございました。失礼いたします. |  |  | Pihak sendiri menggunakan bentuk merendah diri (山田は外出しております). Tutup dengan お忙しいところありがとうございました。失礼いたします. |
+| `jbc-e1.options[1].meaning` | 電話が切れて = the call got cut off; 切れる is what happens by itself. |  |  | 電話が切れて = panggilan terputus; 切れる untuk sesuatu yang berlaku dengan sendirinya. |
+| `jbc-e1.options[2].meaning` | 電話を切れて = 切れる takes no object; use 電話が切れて (or 切って if you hung up). |  |  | 電話を切れて = 切れる tidak menerima objek; gunakan 電話が切れて (atau 切って jika anda yang meletak). |
+| `jbc-e1.options[2].note` | 切れる (got cut off) takes が; 切る (hang up) takes を. The line dropped by itself: 電話が切れてしまいました. |  |  | 切れる (terputus) menggunakan が; 切る (meletak telefon) menggunakan を. Talian terputus sendiri: 電話が切れてしまいました. |
+| `jbc-e2.options[1].meaning` | お話しいただけますか = could you kindly speak; the reason makes the request easy to accept. |  |  | お話しいただけますか = sudikah anda bercakap; sebab yang diberi memudahkan permintaan diterima. |
+| `jbc-e2.options[2].meaning` | 速すぎます = too fast; a complaint about the client, so it sounds rude. |  |  | 速すぎます = terlalu laju; aduan tentang pelanggan, jadi kedengaran kasar. |
+| `jbc-e2.options[2].note` | Correct Japanese, but it criticises the client. Apologise, ask and give a reason: もう少しゆっくりお話しいただけますか。 |  |  | Bahasa Jepun yang betul, tetapi ia mengkritik pelanggan. Minta maaf, minta dan beri sebab: もう少しゆっくりお話しいただけますか。 |
+| `jbc-e3.options[1].meaning` | 15名様 = fifteen people (polite counter 名); two choices make it quick. |  |  | 15名様 = lima belas orang (penjodoh bilangan sopan 名); dua pilihan memudahkan semakan. |
+| `jbc-e3.options[2].meaning` | 念のため = just to be sure; a polite read-back of the number. |  |  | 念のため = untuk kepastian; ulangan nombor yang sopan. |
+| `jbc-e3.options[3].meaning` | 15個 = fifteen small things; people are counted with 人 or, politely, 名. |  |  | 15個 = lima belas benda kecil; orang dikira dengan 人 atau, secara sopan, 名. |
+| `jbc-e3.options[3].note` | 個 is for small objects. Count people with 人, or 名様 for visitors: 15名様. |  |  | 個 untuk benda kecil. Kira orang dengan 人, atau 名様 untuk tetamu: 15名様. |
+| `jbc-e4.options[1].meaning` | 山本部長 = name plus title; to a client, drop your own boss's title: 山本. |  |  | 山本部長 = nama dengan gelaran; kepada pelanggan, gugurkan gelaran ketua sendiri: 山本. |
+| `jbc-e4.options[1].note` | To someone outside the company, your boss is your side: no 部長 or さん after the name. Say 山本が戻りましたら. |  |  | Kepada orang luar syarikat, ketua anda ialah pihak anda: tiada 部長 atau さん selepas nama. Sebut 山本が戻りましたら. |
+| `jbc-e4.options[2].meaning` | 山本が戻ったら = when Yamamoto is back; plain name for your own boss. |  |  | 山本が戻ったら = apabila Yamamoto kembali; nama sahaja untuk ketua sendiri. |
+| `jbc-e4.options[3].meaning` | 申し伝えます = I will pass it on (humble); the formal way to take a message. |  |  | 申し伝えます = saya akan sampaikan (merendah diri); cara rasmi mengambil pesanan. |
+| `jbc-e5.options[1].meaning` | ご協力 = your help and cooperation; a polite thank-you to a supplier. |  |  | ご協力 = bantuan dan kerjasama anda; ucapan terima kasih yang sopan kepada pembekal. |
+| `jbc-e5.options[2].meaning` | メールでも = by email as well; で marks the means. |  |  | メールでも = melalui e-mel juga; で menandakan cara. |
+| `jbc-e5.options[3].meaning` | メールに = to the email; the means of telling takes で: メールで. |  |  | メールに = kepada e-mel; cara memberitahu menggunakan で: メールで. |
+| `jbc-e5.options[3].note` | The way you send or tell takes で: メールでお知らせください. メールに sounds as if you tell the email. |  |  | Cara menghantar atau memberitahu menggunakan で: メールでお知らせください. メールに seolah-olah anda memberitahu e-mel itu. |
+| `jbc-e5.options[4].meaning` | 失礼いたします = goodbye (humble); the usual last words on a work call. |  |  | 失礼いたします = selamat tinggal (merendah diri); kata-kata terakhir yang lazim dalam panggilan kerja. |
+| `jbc-e5.l1` | Malay says beritahu dalam e-mel, and に feels like dalam or ke. Japanese marks the means with で: メールで. |  |  | Bahasa Melayu menyebut beritahu dalam e-mel, dan に terasa seperti dalam atau ke. Bahasa Jepun menandakan cara dengan で: メールで. |
+
+## focus (ja): lessons/ja-biz-meetings
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ja-biz-meetings.title` | Meetings: opinions and actions | 会議：意見とアクション |  | Mesyuarat: pendapat dan tindakan |
+| `ja-biz-meetings.summary` | Open a meeting, give your view, agree and disagree politely, and close with clear actions, in Japanese. Set at a Japanese company, with colleagues in Kuala Lumpur and head office in Osaka. | 日本語で会議を始め、意見を言い、ていねいに賛成・反対し、はっきりしたアクションで締めくくります。舞台は日系企業で、クアラルンプールの同僚や大阪本社との会議です。 |  | Buka mesyuarat, beri pandangan, setuju dan tidak setuju dengan sopan, dan tutup dengan tindakan yang jelas, dalam bahasa Jepun. Latarnya syarikat Jepun, bersama rakan sekerja di Kuala Lumpur dan ibu pejabat di Osaka. |
+| `ja-biz-meetings.goal` | Take part in a meeting in Japanese: give your view, disagree without sounding rude, and sum up who will do what by when. |  |  | Mengambil bahagian dalam mesyuarat dalam bahasa Jepun: beri pandangan, tidak bersetuju tanpa kedengaran kasar, dan rumuskan siapa buat apa dan bila. |
+| `warmup.intro` | Talk about the meetings you have at work. Then two quick pairs and one meeting opening with a slip in it. |  |  | Bercakap tentang mesyuarat di tempat kerja anda. Kemudian dua pasangan ayat pantas dan satu pembukaan mesyuarat yang ada kesilapan. |
+| `warmup.teacher` | Ask two or three learners who chairs their meetings and how they start. Note one real opening line to come back to. |  |  | Tanya dua atau tiga pelajar siapa yang mempengerusikan mesyuarat mereka dan bagaimana mesyuarat itu dimulakan. Catat satu ayat pembukaan sebenar untuk digunakan semula. |
+| `jbm-w1.task` | Meetings at work. Answer the three questions with examples. |  |  | Mesyuarat di tempat kerja. Jawab tiga soalan dengan contoh. |
+| `jbm-l01.options[1].meaning` | 会議を始めます = I'll start the meeting; 始める takes を because you start it. |  |  | 会議を始めます = saya mulakan mesyuarat; 始める mengambil を kerana anda yang memulakannya. |
+| `jbm-l01.options[2].meaning` | 始まります = it starts by itself; with を and you as the doer, use 始めます. |  |  | 始まります = ia bermula dengan sendirinya; dengan を dan anda sebagai pelaku, guna 始めます. |
+| `jbm-l01.options[2].note` | 始まる means the meeting starts by itself. You are starting it, so say 会議を始めます (or 会議が始まります). |  |  | 始まる bermaksud mesyuarat bermula dengan sendirinya. Anda yang memulakannya, jadi sebut 会議を始めます (atau 会議が始まります). |
+| `jbm-l02.options[1].meaning` | 待ったほうがいい = it would be better to wait; the た form + ほうがいい gives advice. |  |  | 待ったほうがいい = lebih baik tunggu; bentuk た + ほうがいい memberi nasihat. |
+| `jbm-l02.options[2].meaning` | いいだと思います = だ cannot follow an い-adjective; say いいと思います. |  |  | いいだと思います = だ tidak boleh mengikuti kata sifat い; sebut いいと思います. |
+| `jbm-l02.options[2].note` | Before と思います, an い-adjective stays as it is: いいと思います. Only nouns and な-adjectives take だ. |  |  | Sebelum と思います, kata sifat い kekal seperti biasa: いいと思います. Hanya kata nama dan kata sifat な mengambil だ. |
+| `jbm-l03.options[1].meaning` | お集まりいただき = thank you for gathering; a polite thanks at the start of a meeting. |  |  | お集まりいただき = terima kasih kerana berkumpul; ucapan terima kasih yang sopan pada awal mesyuarat. |
+| `jbm-l03.options[2].meaning` | 1回目 = the first one; 回 counts meetings and other events that happen again. |  |  | 1回目 = yang pertama; 回 digunakan untuk mengira mesyuarat dan acara yang berulang. |
+| `jbm-l03.options[3].meaning` | 会議を出席します = 出席する takes に for the event: 会議に出席します. |  |  | 会議を出席します = 出席する mengambil に untuk acara: 会議に出席します. |
+| `jbm-l03.options[3].note` | 出席する takes に for the meeting you attend: 会議に出席します. |  |  | 出席する mengambil に untuk mesyuarat yang dihadiri: 会議に出席します. |
+| `jbm-l03.options[4].meaning` | 説明していただけますか = could you explain; a polite way to hand over to the first speaker. |  |  | 説明していただけますか = bolehkah anda terangkan; cara sopan menyerahkan giliran kepada penutur pertama. |
+| `jbm-l03.l1` | Malay 'menghadiri mesyuarat' takes the meeting as a direct object, so を feels natural. Japanese 出席する takes に. |  |  | Dalam bahasa Melayu, 'menghadiri mesyuarat' mengambil mesyuarat sebagai objek terus, jadi を terasa betul. 出席する dalam bahasa Jepun mengambil に. |
+| `input.intro` | Listen to a production meeting. Notice the highlighted phrases, then check what you noticed. |  |  | Dengar mesyuarat pengeluaran. Perhatikan frasa yang ditonjolkan, kemudian semak apa yang anda perasan. |
+| `input.teacher` | Play the meeting (P). Ask: how does Ravi disagree without sounding rude? What are the two actions at the end? |  |  | Mainkan mesyuarat (P). Tanya: bagaimana Ravi tidak bersetuju tanpa kedengaran kasar? Apakah dua tindakan di akhir? |
+| `jbm-m1.title` | A weekly production meeting at Aozora Electronics | アオゾラ電子の週1回の生産会議 |  | Mesyuarat pengeluaran mingguan di Aozora Electronics |
+| `jbm-m1.points[1]` | Open and give the aim: それでは、始めましょうか。今日の目的は〜ことです。 |  |  | Buka dan nyatakan tujuan: それでは、始めましょうか。今日の目的は〜ことです。 |
+| `jbm-m1.points[2]` | Ask for a view: どう思いますか, or to a superior, どうお考えですか. |  |  | Minta pandangan: どう思いますか, atau kepada orang atasan, どうお考えですか. |
+| `jbm-m1.points[3]` | Give a view: 私としては, then the plain form + と思います. Nouns and な-adjectives take だ: 十分だと思います. |  |  | Beri pandangan: 私としては, kemudian bentuk biasa + と思います. Kata nama dan kata sifat な mengambil だ: 十分だと思います. |
+| `jbm-m1.points[4]` | Disagree softly: show you listened (〜も分かるんですが, 確かに〜が), then give your reason. |  |  | Tidak bersetuju dengan lembut: tunjukkan anda mendengar (〜も分かるんですが, 確かに〜が), kemudian beri sebab anda. |
+| `jbm-m1.points[5]` | Close with actions: who, what, and the deadline with までに; decide で, at the next meeting. |  |  | Tutup dengan tindakan: siapa, apa, dan tarikh akhir dengan までに; buat keputusan で, dalam mesyuarat seterusnya. |
+| `jbm-l04.options[1].meaning` | 少し違う意見です = my view is a little different; a soft way to say no. |  |  | 少し違う意見です = pandangan saya sedikit berbeza; cara lembut untuk tidak bersetuju. |
+| `jbm-l04.options[2].meaning` | おっしゃることは分かりますが = I understand what you say, but; listen first, then disagree. |  |  | おっしゃることは分かりますが = saya faham apa yang dikatakan, tetapi; dengar dahulu, kemudian tidak bersetuju. |
+| `jbm-l04.options[3].meaning` | 懸念がございます = I have some concern; a formal, humble way to raise a doubt. |  |  | 懸念がございます = saya ada sedikit kebimbangan; cara formal dan merendah diri untuk menyuarakan keraguan. |
+| `jbm-l04.options[4].meaning` | それは違います = that's wrong; good Japanese, but too blunt to say to your manager. |  |  | それは違います = itu salah; bahasa Jepun yang betul, tetapi terlalu terus terang untuk pengurus anda. |
+| `jbm-l04.options[4].note` | Grammatical, but それは違います sounds rude to a manager. Show you listened first: おっしゃることは分かりますが… |  |  | Tatabahasanya betul, tetapi それは違います kedengaran kasar kepada pengurus. Tunjukkan anda mendengar dahulu: おっしゃることは分かりますが… |
+| `jbm-l05.options[1].meaning` | 意見に賛成です = I agree with the view; 賛成 takes に for what you agree with. |  |  | 意見に賛成です = saya bersetuju dengan pendapat itu; 賛成 mengambil に untuk perkara yang dipersetujui. |
+| `jbm-l05.options[2].meaning` | 意見を賛成 = 賛成です does not take を; mark what you agree with by に. |  |  | 意見を賛成 = 賛成です tidak mengambil を; tandakan perkara yang dipersetujui dengan に. |
+| `jbm-l05.options[2].note` | 賛成 takes に for the view you agree with: ラヴィさんの意見に賛成です. |  |  | 賛成 mengambil に untuk pendapat yang dipersetujui: ラヴィさんの意見に賛成です. |
+| `jbm-l06.options[1].meaning` | 計画新しいシフト = Malay order; in Japanese the describing words come first: 新しいシフト計画. |  |  | 計画新しいシフト = susunan bahasa Melayu; dalam bahasa Jepun penerang datang dahulu: 新しいシフト計画. |
+| `jbm-l06.options[1].note` | In Japanese the describing words go before the noun: 新しいシフト計画, not 計画新しいシフト. |  |  | Dalam bahasa Jepun, penerang diletakkan sebelum kata nama: 新しいシフト計画, bukan 計画新しいシフト. |
+| `jbm-l06.options[2].meaning` | についてどう思いますか = what do you think about; asks a colleague's opinion. |  |  | についてどう思いますか = apa pendapat anda tentang; meminta pendapat rakan sekerja. |
+| `jbm-l06.options[3].meaning` | ご意見を聞かせてもらえますか = could you let me hear your view; a little more formal. |  |  | ご意見を聞かせてもらえますか = bolehkah saya dengar pandangan anda; sedikit lebih formal. |
+| `jbm-l07.options[1].meaning` | 二つのままにします = we keep it at two; ままにする means leave it as it is. |  |  | 二つのままにします = kita kekalkan dua; ままにする bermaksud biarkan seperti sedia ada. |
+| `jbm-l07.options[2].meaning` | 木曜日までに = by Thursday; までに marks the deadline for one action. |  |  | 木曜日までに = sebelum atau pada hari Khamis; までに menandakan tarikh akhir untuk satu tindakan. |
+| `jbm-l07.options[3].meaning` | まだ決めませんでした = a past negative; for 'not decided yet', say まだ決めていません. |  |  | まだ決めませんでした = negatif lampau; untuk 'belum diputuskan', sebut まだ決めていません. |
+| `jbm-l07.options[3].note` | For something not done yet, use まだ + 〜ていません: まだ決めていません. |  |  | Untuk perkara yang belum dibuat, guna まだ + 〜ていません: まだ決めていません. |
+| `jbm-l07.options[4].meaning` | 次回 = next time; a short way to give the date of the next meeting. |  |  | 次回 = kali seterusnya; cara ringkas untuk memberi tarikh mesyuarat seterusnya. |
+| `jbm-l07.l1` | Malay 'belum' means 'not yet' with no tense, so speakers reach for the past negative. Japanese uses まだ〜ていません. |  |  | 'Belum' dalam bahasa Melayu bermaksud 'not yet' tanpa kala, jadi penutur memilih bentuk negatif lampau. Bahasa Jepun menggunakan まだ〜ていません. |
+| `controlled.intro` | Eighteen short items: opening, giving your view, agreeing, disagreeing, keeping on track and summing up. Read every explanation, even when you are right. |  |  | Lapan belas soalan ringkas: membuka, memberi pandangan, bersetuju, tidak bersetuju, kembali ke topik dan merumus. Baca setiap penerangan, walaupun anda betul. |
+| `controlled.teacher` | After each "too blunt" answer, ask the room for a softer version before you reveal the fix. |  |  | Selepas setiap jawapan "terlalu terus terang", minta kelas cadangkan versi yang lebih lembut sebelum menunjukkan pembetulan. |
+| `jbm-l08.options[1].meaning` | 始めましょう = let's start; a short, clear way to open. |  |  | 始めましょう = mari kita mulakan; cara ringkas dan jelas untuk membuka mesyuarat. |
+| `jbm-l08.options[2].meaning` | 本日の目的は = the purpose of today is; says why the meeting is held. |  |  | 本日の目的は = tujuan hari ini ialah; menyatakan sebab mesyuarat diadakan. |
+| `jbm-l08.options[3].meaning` | 合意できればと存じます = I hope we can agree; a humble C1 way to state the aim. |  |  | 合意できればと存じます = saya harap kita dapat bersetuju; cara tahap C1 yang merendah diri untuk menyatakan matlamat. |
+| `jbm-l08.options[4].meaning` | 確認するです = a verb cannot go straight before です here; say 確認することです. |  |  | 確認するです = kata kerja tidak boleh terus diikuti です di sini; sebut 確認することです. |
+| `jbm-l08.options[4].note` | After 目的は, turn the verb into a noun with こと: 目的は、スケジュールを確認することです. |  |  | Selepas 目的は, jadikan kata kerja kata nama dengan こと: 目的は、スケジュールを確認することです. |
+| `jbm-l09.options[1].meaning` | お話の途中、すみません = sorry to interrupt; then ask if you may speak. |  |  | お話の途中、すみません = maaf mencelah; kemudian minta izin untuk bercakap. |
+| `jbm-l09.options[2].meaning` | ちょっと待ってください = wait a moment; good Japanese, but too abrupt to stop a client. |  |  | ちょっと待ってください = tunggu sekejap; bahasa Jepun yang betul, tetapi terlalu mendadak untuk menghentikan pelanggan. |
+| `jbm-l09.options[2].note` | Grammatical, but it stops the client sharply. Apologise and ask first: お話の途中すみません、一つよろしいでしょうか. |  |  | Tatabahasanya betul, tetapi ia menghentikan pelanggan secara mendadak. Minta maaf dan minta izin dahulu: お話の途中すみません、一つよろしいでしょうか. |
+| `jbm-l10.options[1].meaning` | 増えます = will increase, or usually does; for a change happening now, say 増えています. |  |  | 増えます = akan bertambah, atau biasanya bertambah; untuk perubahan yang sedang berlaku, sebut 増えています. |
+| `jbm-l10.options[1].note` | For a trend happening now, use 〜ている: 注文が増えています. 増えます sounds like the future. |  |  | Untuk aliran yang sedang berlaku, guna 〜ている: 注文が増えています. 増えます kedengaran seperti masa depan. |
+| `jbm-l10.options[2].meaning` | 増えています = is increasing now; 〜ている shows a change in progress. |  |  | 増えています = sedang bertambah; 〜ている menunjukkan perubahan yang sedang berlaku. |
+| `jbm-l10.options[3].meaning` | 右肩上がり = rising steadily; a business phrase for a trend going up. |  |  | 右肩上がり = meningkat secara berterusan; frasa perniagaan untuk aliran yang naik. |
+| `jbm-l11.options[1].meaning` | いい考えだと思います = I think it's a good idea; 考え is a noun, so だ. |  |  | いい考えだと思います = saya rasa itu idea yang baik; 考え kata nama, jadi だ. |
+| `jbm-l11.options[2].meaning` | まったく同じ意見 = exactly the same view; strong, friendly agreement. |  |  | まったく同じ意見 = pandangan yang sama sekali; persetujuan yang kuat dan mesra. |
+| `jbm-l11.options[3].meaning` | おっしゃるとおり = just as you say; respectful おっしゃる for the head's words. |  |  | おっしゃるとおり = tepat seperti yang dikatakan; おっしゃる hormat untuk kata-kata ketua. |
+| `jbm-l11.options[4].meaning` | 申し上げる = humble 'say', for your own words; for a superior's words, use おっしゃる. |  |  | 申し上げる = 'berkata' merendah diri, untuk kata-kata sendiri; untuk kata-kata orang atasan, guna おっしゃる. |
+| `jbm-l11.options[4].note` | 申し上げる lowers the speaker, so it is only for your own words. For your head's words: おっしゃるとおりです. |  |  | 申し上げる merendahkan penutur, jadi ia hanya untuk kata-kata sendiri. Untuk kata-kata ketua: おっしゃるとおりです. |
+| `jbm-l12.options[1].meaning` | ある程度は = up to a point; agree partly, then add your worry with が. |  |  | ある程度は = sehingga tahap tertentu; setuju sebahagian, kemudian tambah kebimbangan dengan が. |
+| `jbm-l12.options[2].meaning` | 心配なです = な drops before です; say 心配です. |  |  | 心配なです = な digugurkan sebelum です; sebut 心配です. |
+| `jbm-l12.options[2].note` | A な-adjective loses な before です: 心配です. Keep な only before a noun: 心配な点. |  |  | Kata sifat な kehilangan な sebelum です: 心配です. Kekalkan な hanya sebelum kata nama: 心配な点. |
+| `jbm-l13.options[1].meaning` | 面白い案ですね = an interesting idea; a kind start before a doubt. |  |  | 面白い案ですね = idea yang menarik; permulaan yang baik sebelum menyuarakan keraguan. |
+| `jbm-l13.options[2].meaning` | かどうか = whether or not; turns a yes-no question into part of the sentence. |  |  | かどうか = sama ada atau tidak; menjadikan soalan ya-tidak sebahagian daripada ayat. |
+| `jbm-l13.options[3].meaning` | お客様を会って = 会う takes に for the person you meet: お客様に会って. |  |  | お客様を会って = 会う mengambil に untuk orang yang ditemui: お客様に会って. |
+| `jbm-l13.options[3].note` | 会う marks the person you meet with に, not を: お客様に会って. |  |  | 会う menandakan orang yang ditemui dengan に, bukan を: お客様に会って. |
+| `jbm-l13.options[4].meaning` | 三件 = three cases; 件 counts orders, matters and cases. |  |  | 三件 = tiga kes; 件 digunakan untuk mengira pesanan, perkara dan kes. |
+| `jbm-l13.l1` | Malay 'jumpa pelanggan' puts the person straight after the verb, so を feels right. Japanese 会う takes に. |  |  | Dalam bahasa Melayu, 'jumpa pelanggan' meletakkan orang terus selepas kata kerja, jadi を terasa betul. 会う dalam bahasa Jepun mengambil に. |
+| `jbm-l14.options[1].meaning` | 〜というのは = the word you just used; asks what a term means. |  |  | 〜というのは = perkataan yang baru digunakan; bertanya maksud sesuatu istilah. |
+| `jbm-l14.options[2].meaning` | もう少し詳しく = in a little more detail; asks politely for more. |  |  | もう少し詳しく = dengan sedikit lebih terperinci; meminta penjelasan lanjut dengan sopan. |
+| `jbm-l14.options[3].meaning` | 噛み砕いて = break it down; a polite C1 way to ask for a simpler explanation. |  |  | 噛み砕いて = huraikan dengan mudah; cara tahap C1 yang sopan untuk meminta penjelasan lebih mudah. |
+| `jbm-l14.options[4].meaning` | ミーニング = not used in Japanese; say 意味 for the meaning of a word. |  |  | ミーニング = tidak digunakan dalam bahasa Jepun; sebut 意味 untuk maksud perkataan. |
+| `jbm-l14.options[4].note` | ミーニング is not a Japanese word. Use 意味: 「フレックス」というのは、どういう意味ですか. |  |  | ミーニング bukan perkataan Jepun. Guna 意味: 「フレックス」というのは、どういう意味ですか. |
+| `jbm-l15.options[1].meaning` | 本題に戻りましょう = let's go back to the main topic; 後で puts the side topic off. |  |  | 本題に戻りましょう = mari kembali ke topik utama; 後で menangguhkan topik sampingan. |
+| `jbm-l15.options[2].meaning` | やめてください = please stop; good Japanese, but it sounds like a telling-off in a meeting. |  |  | やめてください = tolong berhenti; bahasa Jepun yang betul, tetapi kedengaran seperti teguran dalam mesyuarat. |
+| `jbm-l15.options[2].note` | Grammatical, but やめてください is a sharp order. Put the topic off softly: その件は後でもいいですか. |  |  | Tatabahasanya betul, tetapi やめてください ialah arahan yang keras. Tangguhkan topik dengan lembut: その件は後でもいいですか. |
+| `jbm-l16.options[1].meaning` | クレーム = a complaint in Japanese, not an expense claim; say 精算. |  |  | クレーム = aduan dalam bahasa Jepun, bukan tuntutan perbelanjaan; sebut 精算. |
+| `jbm-l16.options[1].note` | In Japanese, クレーム means a complaint. An expense claim is 精算: 出張費の精算書. |  |  | Dalam bahasa Jepun, クレーム bermaksud aduan. Tuntutan perbelanjaan ialah 精算: 出張費の精算書. |
+| `jbm-l16.options[2].meaning` | 精算書 = an expense claim form; クレーム would mean a complaint. |  |  | 精算書 = borang tuntutan perbelanjaan; クレーム akan bermaksud aduan. |
+| `jbm-l16.options[3].meaning` | 望ましいと考えます = I consider it desirable; a formal way to give a view. |  |  | 望ましいと考えます = saya anggap ia wajar; cara formal untuk memberi pandangan. |
+| `jbm-l17.options[1].meaning` | これでいいですか = is this OK; a simple check before moving on. |  |  | これでいいですか = adakah ini baik; semakan ringkas sebelum meneruskan. |
+| `jbm-l17.options[2].meaning` | 気になる点 = points that bother you; invites concerns gently. |  |  | 気になる点 = perkara yang merisaukan anda; mengundang kebimbangan dengan lembut. |
+| `jbm-l17.options[3].meaning` | 質問をありますか = ある takes が, not を: 質問がありますか. |  |  | 質問をありますか = ある mengambil が, bukan を: 質問がありますか. |
+| `jbm-l17.options[3].note` | ある means 'there is', so the thing that exists takes が: 何か質問がありますか. |  |  | ある bermaksud 'ada', jadi benda yang wujud mengambil が: 何か質問がありますか. |
+| `jbm-l18.options[1].meaning` | いい案だと思います = I think it's a good plan; 案 is a noun, so だ. |  |  | いい案だと思います = saya rasa itu rancangan yang baik; 案 kata nama, jadi だ. |
+| `jbm-l18.options[2].meaning` | 短くなります = will become shorter; the く form + なる shows a change. |  |  | 短くなります = akan menjadi lebih singkat; bentuk く + なる menunjukkan perubahan. |
+| `jbm-l18.options[3].meaning` | 増えなければ = 増える happens by itself; with を, use 増やす: 増やさなければ. |  |  | 増えなければ = 増える berlaku dengan sendirinya; dengan を, guna 増やす: 増やさなければ. |
+| `jbm-l18.options[3].note` | 増える means something increases by itself. You make it increase, so use 増やす: 時間を増やさなければなりません. |  |  | 増える bermaksud sesuatu bertambah dengan sendirinya. Anda yang menambahnya, jadi guna 増やす: 時間を増やさなければなりません. |
+| `jbm-l18.options[4].meaning` | 決めませんか = shall we decide; a soft suggestion as a negative question. |  |  | 決めませんか = apa kata kita putuskan; cadangan lembut dalam bentuk soalan negatif. |
+| `jbm-l18.l1` | Malay uses one root, tambah, for both: menambah (add) and bertambah (increase). Japanese has two verbs: 増やす and 増える. |  |  | Bahasa Melayu menggunakan satu kata dasar, tambah, untuk kedua-duanya: menambah dan bertambah. Bahasa Jepun ada dua kata kerja: 増やす dan 増える. |
+| `jbm-l19.options[1].meaning` | 違う見方をしております = we see it differently; humble and soft for a client. |  |  | 違う見方をしております = kami melihatnya secara berbeza; merendah diri dan lembut untuk pelanggan. |
+| `jbm-l19.options[2].meaning` | 反対です = I'm against it; good Japanese, but too direct to a client, and あなた sounds cold. |  |  | 反対です = saya menentang; bahasa Jepun yang betul, tetapi terlalu terus terang kepada pelanggan, dan あなた kedengaran dingin. |
+| `jbm-l19.options[2].note` | Grammatical, but 反対です is very direct to a client, and あなた sounds cold. Soften it: 少し違う見方をしております. |  |  | Tatabahasanya betul, tetapi 反対です sangat terus terang kepada pelanggan, dan あなた kedengaran dingin. Lembutkan: 少し違う見方をしております. |
+| `jbm-l20.options[1].meaning` | 決まりました = was decided; 決まる focuses on the result, not on who decided. |  |  | 決まりました = telah diputuskan; 決まる memberi tumpuan kepada hasil, bukan siapa yang memutuskan. |
+| `jbm-l20.options[2].meaning` | 遅らせる = delay something; transitive, so 発売を遅らせる. |  |  | 遅らせる = menangguhkan sesuatu; transitif, jadi 発売を遅らせる. |
+| `jbm-l20.options[3].meaning` | 後ろ倒し = moved later; a business word for pushing back a date. |  |  | 後ろ倒し = dianjakkan ke kemudian; istilah perniagaan untuk menangguhkan tarikh. |
+| `jbm-l20.options[4].meaning` | 遅れる = run late by itself; with を, use transitive 遅らせる. |  |  | 遅れる = lewat dengan sendirinya; dengan を, guna 遅らせる yang transitif. |
+| `jbm-l20.options[4].note` | 遅れる means something runs late by itself. To delay it on purpose, use 遅らせる: 発売を遅らせる. |  |  | 遅れる bermaksud sesuatu lewat dengan sendirinya. Untuk menangguhkannya dengan sengaja, guna 遅らせる: 発売を遅らせる. |
+| `jbm-l21.options[1].meaning` | 木曜日まで = until Thursday, for something that goes on; for a deadline, use までに. |  |  | 木曜日まで = sehingga hari Khamis, untuk sesuatu yang berterusan; untuk tarikh akhir, guna までに. |
+| `jbm-l21.options[1].note` | まで means 'until', for something that continues. A one-time deadline takes までに: 木曜日までに送る. |  |  | まで bermaksud 'sehingga', untuk sesuatu yang berterusan. Tarikh akhir untuk satu tindakan mengambil までに: 木曜日までに送る. |
+| `jbm-l21.options[2].meaning` | までに = by a deadline; for one action done before that time. |  |  | までに = sebelum atau pada tarikh akhir; untuk satu tindakan yang selesai sebelum masa itu. |
+| `jbm-l21.options[3].meaning` | 共有していただけますか = could you share; a polite request to send it to everyone. |  |  | 共有していただけますか = bolehkah anda kongsikan; permintaan sopan untuk menghantarnya kepada semua. |
+| `jbm-l22.options[1].meaning` | からでもいいですか = is it all right to start at; a soft request to change the time. |  |  | からでもいいですか = bolehkah bermula pada; permintaan lembut untuk menukar masa. |
+| `jbm-l22.options[2].meaning` | あるだから = だ cannot follow a verb; say あるので or あるから. |  |  | あるだから = だ tidak boleh mengikuti kata kerja; sebut あるので atau あるから. |
+| `jbm-l22.options[2].note` | だ never follows a verb. After ある, use ので or から: お祈りがあるので. |  |  | だ tidak pernah mengikuti kata kerja. Selepas ある, guna ので atau から: お祈りがあるので. |
+| `jbm-l23.options[1].meaning` | 決まったこと = the things decided; a natural lead-in to the actions. |  |  | 決まったこと = perkara yang telah diputuskan; pengenalan yang wajar kepada tindakan. |
+| `jbm-l23.options[2].meaning` | 人事部に確認します = check with HR; に marks who you check with. |  |  | 人事部に確認します = semak dengan bahagian sumber manusia; に menandakan pihak yang disemak. |
+| `jbm-l23.options[3].meaning` | 確認する後で = before 後で, the verb takes the た form: 確認した後で. |  |  | 確認する後で = sebelum 後で, kata kerja mengambil bentuk た: 確認した後で. |
+| `jbm-l23.options[3].note` | Before 後で, the verb is always in the た form, even for the future: 確認した後で送ります. |  |  | Sebelum 後で, kata kerja sentiasa dalam bentuk た, walaupun untuk masa depan: 確認した後で送ります. |
+| `jbm-l23.options[4].meaning` | 10時から = starting at ten; から gives the start time. |  |  | 10時から = bermula pukul sepuluh; から memberi masa mula. |
+| `jbm-l23.l1` | Malay 'selepas menyemak' needs no tense on the verb, so the dictionary form feels natural. Japanese 後で always takes the た form. |  |  | 'Selepas menyemak' dalam bahasa Melayu tidak memerlukan kala pada kata kerja, jadi bentuk kamus terasa betul. 後で dalam bahasa Jepun sentiasa mengambil bentuk た. |
+| `jbm-l24.options[1].meaning` | なくなってきた = is running out; 〜てきた shows a change up to now. |  |  | なくなってきた = semakin habis; 〜てきた menunjukkan perubahan sehingga kini. |
+| `jbm-l24.options[2].meaning` | 時間の都合 = the time we have; a polite reason before moving on. |  |  | 時間の都合 = kekangan masa; sebab yang sopan sebelum beralih. |
+| `jbm-l24.options[3].meaning` | 次。 = next; a bare word that sounds like an order and cuts people off. |  |  | 次。 = seterusnya; satu perkataan sahaja yang kedengaran seperti arahan dan memotong orang lain. |
+| `jbm-l24.options[3].note` | Grammatical, but it sounds abrupt and cuts people off. Give a reason and suggest: 次に進みましょう. |  |  | Tatabahasanya betul, tetapi kedengaran mendadak dan memotong orang lain. Beri sebab dan cadangkan: 次に進みましょう. |
+| `jbm-l25.options[1].meaning` | 別の見方を申し上げても = may I offer another view; humble 申し上げる for your own words. |  |  | 別の見方を申し上げても = bolehkah saya kemukakan pandangan lain; 申し上げる merendah diri untuk kata-kata sendiri. |
+| `jbm-l25.options[2].meaning` | うまくいかない = won't work; good Japanese, but too flat to say to a senior colleague. |  |  | うまくいかない = tidak akan berjaya; bahasa Jepun yang betul, tetapi terlalu mendatar untuk rakan sekerja senior. |
+| `jbm-l25.options[2].note` | Grammatical, but it flatly rejects a senior's idea. Ask first: 別の見方を申し上げてもよろしいでしょうか. |  |  | Tatabahasanya betul, tetapi ia menolak idea orang senior secara mendatar. Minta izin dahulu: 別の見方を申し上げてもよろしいでしょうか. |
+| `freer.intro` | Now speak for longer: chair a short meeting, then give a balanced view. Use the questions as a guide. |  |  | Sekarang bercakap lebih lama: pengerusikan mesyuarat ringkas, kemudian beri pandangan yang seimbang. Gunakan soalan sebagai panduan. |
+| `freer.teacher` | Give each group three minutes for the meeting. Listen for と思います, が and までに, and note one good line to share. |  |  | Beri setiap kumpulan tiga minit untuk mesyuarat. Dengar と思います, が dan までに, dan catat satu ayat yang baik untuk dikongsi. |
+| `jbm-f1.task` | Chair a short meeting: should the year-end party (忘年会) move to January? Open it, ask two people for their view, and sum up the actions. |  |  | Pengerusikan mesyuarat ringkas: patutkah majlis akhir tahun (忘年会) dipindahkan ke Januari? Buka mesyuarat, minta pandangan dua orang, dan rumuskan tindakan. |
+| `jbm-f2.options[1].meaning` | 次の会議に = に marks a point or goal; for where an action happens, use で: 次の会議で. |  |  | 次の会議に = に menandakan titik atau destinasi; untuk tempat tindakan berlaku, guna で: 次の会議で. |
+| `jbm-f2.options[1].note` | The decision is made at the meeting, so mark it like the place of an action, with で: 次の会議で行います. |  |  | Keputusan dibuat dalam mesyuarat, jadi tandakan seperti tempat tindakan, dengan で: 次の会議で行います. |
+| `jbm-f2.options[2].meaning` | 次の会議で = at the next meeting; で marks where an action happens. |  |  | 次の会議で = dalam mesyuarat seterusnya; で menandakan tempat sesuatu tindakan berlaku. |
+| `jbm-f2.options[3].meaning` | 保留にしておきましょう = let's leave it on hold; まで (until) fits here because the waiting goes on. |  |  | 保留にしておきましょう = mari kita tangguhkan dahulu; まで (sehingga) sesuai kerana penangguhan berterusan. |
+| `jbm-f3.task` | A manager from head office in Osaka proposes moving all Malaysian orders to a new system in March. Give your view: agree with part of it and disagree politely with the rest. |  |  | Seorang pengurus dari ibu pejabat di Osaka mencadangkan semua pesanan Malaysia dipindahkan ke sistem baharu pada bulan Mac. Beri pandangan anda: setuju dengan sebahagiannya dan tidak bersetuju dengan sopan dengan selebihnya. |
+| `jbm-f4.options[1].meaning` | 10枚 = ten sheets; for ten copies of a document, use 部: 10部. |  |  | 10枚 = sepuluh helai; untuk sepuluh salinan dokumen, guna 部: 10部. |
+| `jbm-f4.options[1].note` | 枚 counts flat sheets. Copies of a document, however many pages, are counted with 部: 10部. |  |  | 枚 mengira helaian rata. Salinan dokumen, walau berapa halaman pun, dikira dengan 部: 10部. |
+| `jbm-f4.options[2].meaning` | 10部 = ten copies; 部 counts copies of a document or booklet. |  |  | 10部 = sepuluh salinan; 部 mengira salinan dokumen atau buku kecil. |
+| `jbm-f4.options[3].meaning` | 人数分 = one for each person; avoids the counter and sounds natural. |  |  | 人数分 = satu untuk setiap orang; mengelakkan penjodoh bilangan dan kedengaran wajar. |
+| `wrapup.intro` | Look back at today's phrases, then do the five-item exit check. |  |  | Imbas kembali frasa hari ini, kemudian buat semakan akhir lima item. |
+| `wrapup.teacher` | Read the five rules aloud with the class, then run the exit check without help. Note which items most learners miss. |  |  | Baca lima peraturan dengan kuat bersama kelas, kemudian jalankan semakan akhir tanpa bantuan. Catat item yang paling banyak disalah jawab. |
+| `jbm-m2.title` | Today's five rules | 今日の5つのルール |  | Lima peraturan hari ini |
+| `jbm-m2.points[1]` | Open with 始めましょう and the aim: 今日の目的は〜ことです (a verb takes こと before です). |  |  | Buka dengan 始めましょう dan tujuan: 今日の目的は〜ことです (kata kerja mengambil こと sebelum です). |
+| `jbm-m2.points[2]` | Give a view: plain form + と思います; だ only after nouns and な-adjectives (案だと思います, いいと思います). |  |  | Beri pandangan: bentuk biasa + と思います; だ hanya selepas kata nama dan kata sifat な (案だと思います, いいと思います). |
+| `jbm-m2.points[3]` | Agree with 〜に賛成です. To a superior, disagree with おっしゃることは分かりますが…, not それは違います. |  |  | Bersetuju dengan 〜に賛成です. Kepada orang atasan, tidak bersetuju dengan おっしゃることは分かりますが…, bukan それは違います. |
+| `jbm-m2.points[4]` | Actions: までに for a deadline (木曜日までに送る), まで for 'until'; decide 会議で, at the meeting. |  |  | Tindakan: までに untuk tarikh akhir (木曜日までに送る), まで untuk 'sehingga'; buat keputusan 会議で, dalam mesyuarat. |
+| `jbm-m2.points[5]` | Watch the verb pairs: 始める / 始まる, 増やす / 増える, 遅らせる / 遅れる. With を, use the first. |  |  | Awasi pasangan kata kerja: 始める / 始まる, 増やす / 増える, 遅らせる / 遅れる. Dengan を, guna yang pertama. |
+| `jbm-e1.options[1].meaning` | 決めることです = to decide; こと turns the verb into a noun before です. |  |  | 決めることです = untuk memutuskan; こと menjadikan kata kerja kata nama sebelum です. |
+| `jbm-e1.options[2].meaning` | 決めるです = a verb cannot go straight before です here; add こと: 決めることです. |  |  | 決めるです = kata kerja tidak boleh terus diikuti です di sini; tambah こと: 決めることです. |
+| `jbm-e1.options[2].note` | After 目的は, the verb needs こと before です: 予算を決めることです. |  |  | Selepas 目的は, kata kerja memerlukan こと sebelum です: 予算を決めることです. |
+| `jbm-e2.options[1].meaning` | おっしゃることは分かりますが = I see what you mean, but; then your worry. |  |  | おっしゃることは分かりますが = saya faham maksud anda, tetapi; kemudian kebimbangan anda. |
+| `jbm-e2.options[2].meaning` | 分かっていませんね = you don't understand; good Japanese, but insulting to a manager. |  |  | 分かっていませんね = anda tidak faham; bahasa Jepun yang betul, tetapi menghina pengurus. |
+| `jbm-e2.options[2].note` | Grammatical, but telling a manager they don't understand is rude. Show you listened: おっしゃることは分かりますが… |  |  | Tatabahasanya betul, tetapi memberitahu pengurus bahawa dia tidak faham adalah biadab. Tunjukkan anda mendengar: おっしゃることは分かりますが… |
+| `jbm-e3.options[1].meaning` | どう思いますか = what do you think; the simplest way to ask a view. |  |  | どう思いますか = apa pendapat anda; cara paling mudah untuk meminta pandangan. |
+| `jbm-e3.options[2].meaning` | どうお考えですか = what are your thoughts; respectful, for a formal meeting. |  |  | どうお考えですか = apakah fikiran anda; hormat, untuk mesyuarat formal. |
+| `jbm-e3.options[3].meaning` | この件に = に alone cannot mean 'about'; say この件について. |  |  | この件に = に sahaja tidak boleh bermaksud 'tentang'; sebut この件について. |
+| `jbm-e3.options[3].note` | For 'about' a topic, use について: この件についてどう思いますか. |  |  | Untuk 'tentang' sesuatu topik, guna について: この件についてどう思いますか. |
+| `jbm-e4.options[1].meaning` | 変わります = changes by itself; with を, use 変えます. |  |  | 変わります = berubah dengan sendirinya; dengan を, guna 変えます. |
+| `jbm-e4.options[1].note` | 変わる means something changes by itself. Ravi changes the time, so use 変える: 時間を変えます. |  |  | 変わる bermaksud sesuatu berubah dengan sendirinya. Ravi yang menukar masa, jadi guna 変える: 時間を変えます. |
+| `jbm-e4.options[2].meaning` | 時間を変えます = change the time; 変える is the verb for doing the change. |  |  | 時間を変えます = tukar masa; 変える ialah kata kerja untuk melakukan perubahan. |
+| `jbm-e4.options[3].meaning` | 調整してくれる = will kindly arrange; くれる thanks Ravi for doing it. |  |  | 調整してくれる = akan menguruskan; くれる menunjukkan penghargaan kepada Ravi. |
+| `jbm-e5.options[1].meaning` | 始めましょうか = shall we start; a soft way to open. |  |  | 始めましょうか = boleh kita mulakan; cara lembut untuk membuka mesyuarat. |
+| `jbm-e5.options[2].meaning` | 伺いたい = I'd like to hear (humble); right for asking everyone's views. |  |  | 伺いたい = saya ingin mendengar (merendah diri); sesuai untuk meminta pandangan semua. |
+| `jbm-e5.options[3].meaning` | 木村様を会って = 会う takes に for the person: 木村様に会って. |  |  | 木村様を会って = 会う mengambil に untuk orang: 木村様に会って. |
+| `jbm-e5.options[3].note` | The person you meet takes に with 会う: 木村様に会って. |  |  | Orang yang ditemui mengambil に dengan 会う: 木村様に会って. |
+| `jbm-e5.options[4].meaning` | まとめますと = to sum up; then the action and its deadline. |  |  | まとめますと = sebagai rumusan; kemudian tindakan dan tarikh akhirnya. |
+| `jbm-e5.l1` | Malay 'jumpa' takes the person straight after it, with no word between, so を slips in. Japanese 会う takes に. |  |  | 'Jumpa' dalam bahasa Melayu terus diikuti orang tanpa perkataan di antaranya, jadi を tergelincir masuk. 会う dalam bahasa Jepun mengambil に. |
+
+## focus (ja): lessons/ja-biz-negotiating
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ja-biz-negotiating.title` | Negotiating: proposals and conditions | 交渉：提案と条件 |  | Rundingan: cadangan dan syarat |
+| `ja-biz-negotiating.summary` | Make a proposal, set conditions, give a little ground and say no softly in Japanese, with the Japanese suppliers and clients of a Japanese company in Malaysia. | 日本語で提案し、条件をつけ、少し譲歩し、やわらかく断る。マレーシアの日系企業で、日本人の取引先や顧客と交渉します。 |  | Buat cadangan, tetapkan syarat, beri sedikit kelonggaran dan tolak dengan lembut dalam bahasa Jepun, bersama pembekal dan pelanggan Jepun bagi syarikat Jepun di Malaysia. |
+| `ja-biz-negotiating.goal` | Negotiate a price or terms in Japanese: propose, attach a condition, concede one point, say no without closing the door, and confirm the deal. |  |  | Berunding tentang harga atau terma dalam bahasa Jepun: mencadang, meletakkan syarat, mengalah pada satu perkara, menolak tanpa menutup pintu, dan mengesahkan perjanjian. |
+| `warmup.intro` | Talk about the deals you make at work. Then two quick pairs and a meeting opening with one slip. |  |  | Bercakap tentang rundingan yang anda buat di tempat kerja. Kemudian dua pasangan ayat pantas dan satu pembukaan mesyuarat yang ada satu kesilapan. |
+| `warmup.teacher` | Ask: when did you last negotiate something, even at a pasar malam or with a Japanese colleague? What did you say? Keep one example for the wrap-up. |  |  | Tanya: bila kali terakhir anda berunding tentang sesuatu, walaupun di pasar malam atau dengan rakan sekerja Jepun? Apa yang anda katakan? Simpan satu contoh untuk rumusan. |
+| `jbg-w1.task` | Negotiating in Japanese. Answer the three questions with examples from your work. |  |  | Berunding dalam bahasa Jepun. Jawab tiga soalan dengan contoh daripada kerja anda. |
+| `jbg-l01.options[1].meaning` | 予算より少し高い = a little over our budget; soft, and it keeps the talk going. |  |  | 予算より少し高い = sedikit melebihi bajet kami; lembut, dan perbincangan boleh diteruskan. |
+| `jbg-l01.options[2].meaning` | 高すぎます = too expensive; good Japanese, but a flat judgement that can end the talk. |  |  | 高すぎます = terlalu mahal; bahasa Jepun yang betul, tetapi penilaian terus yang boleh menamatkan perbincangan. |
+| `jbg-l01.options[2].note` | Grammatical, but it sounds like a closed door. Soften it: 予算より少し高いですね. |  |  | Tatabahasanya betul, tetapi kedengaran seperti menutup pintu. Lembutkan: 予算より少し高いですね. |
+| `jbg-l02.options[1].meaning` | 6か月 = six months (a length); か月 counts months. |  |  | 6か月 = enam bulan (tempoh); か月 membilang bulan. |
+| `jbg-l02.options[2].meaning` | 6月 = June, the month; for a length of time, say 6か月. |  |  | 6月 = Jun, nama bulan; untuk tempoh masa, sebut 6か月. |
+| `jbg-l02.options[2].note` | 6月 is the month of June. To count months, use か月: 6か月の契約, a six-month contract. |  |  | 6月 ialah bulan Jun. Untuk membilang bulan, gunakan か月: 6か月の契約, kontrak enam bulan. |
+| `jbg-l03.options[1].meaning` | お時間をいただき = thank you for your time; a polite start to a negotiation. |  |  | お時間をいただき = terima kasih atas masa anda; permulaan rundingan yang sopan. |
+| `jbg-l03.options[2].meaning` | 満足しております = we are very satisfied; something positive before you ask for more. |  |  | 満足しております = kami sangat berpuas hati; sesuatu yang positif sebelum meminta lebih. |
+| `jbg-l03.options[3].meaning` | 新しい価格 = the new price; in Japanese the describing word comes before the noun. |  |  | 新しい価格 = harga baru; dalam bahasa Jepun, kata sifat diletakkan sebelum kata nama. |
+| `jbg-l03.options[3].note` | The adjective goes before the noun: 新しい価格, not 価格新しい. |  |  | Kata sifat diletakkan sebelum kata nama: 新しい価格, bukan 価格新しい. |
+| `jbg-l03.options[4].meaning` | 注文を増やす = increase our orders; something to offer in return. |  |  | 注文を増やす = menambah pesanan; sesuatu yang boleh ditawarkan sebagai balasan. |
+| `jbg-l03.l1` | In Malay the adjective follows the noun (harga baru), so 価格新しい feels natural. Japanese puts it first: 新しい価格. |  |  | Dalam bahasa Melayu kata sifat datang selepas kata nama (harga baru), jadi 価格新しい terasa biasa. Bahasa Jepun meletakkannya dahulu: 新しい価格. |
+| `input.intro` | Listen to a price negotiation. Notice the highlighted phrases, then check what you noticed. |  |  | Dengar satu rundingan harga. Perhatikan frasa yang ditonjolkan, kemudian semak apa yang anda perasan. |
+| `input.teacher` | Play the talk (P). Ask: what does each side give up? Where does Mr Sato say no without saying いいえ? |  |  | Mainkan perbualan (P). Tanya: apa yang setiap pihak lepaskan? Di mana Encik Sato menolak tanpa menyebut いいえ? |
+| `jbg-m1.title` | Agreeing a price with a supplier | 仕入先と価格を決める |  | Bersetuju tentang harga dengan pembekal |
+| `jbg-m1.points[1]` | Propose: 〜でいかがでしょうか, 〜はどうでしょうか, 〜ば、いかがですか. |  |  | Mencadang: 〜でいかがでしょうか, 〜はどうでしょうか, 〜ば、いかがですか. |
+| `jbg-m1.points[2]` | Conditions come first (〜ば, 〜たら, 〜でしたら, 〜いただけるのでしたら), then what you offer. |  |  | Syarat diletakkan dahulu (〜ば, 〜たら, 〜でしたら, 〜いただけるのでしたら), kemudian apa yang anda tawarkan. |
+| `jbg-m1.points[3]` | Give ground: それは助かります, 〜まで下げられます, それで結構です. |  |  | Beri kelonggaran: それは助かります, 〜まで下げられます, それで結構です. |
+| `jbg-m1.points[4]` | Say no softly: ちょっと厳しいですね, 少し難しいかもしれません. Trail off rather than say いいえ. |  |  | Menolak dengan lembut: ちょっと厳しいですね, 少し難しいかもしれません. Biarkan ayat tergantung, jangan sebut いいえ. |
+| `jbg-m1.points[5]` | Close and confirm: では、〜ということでよろしいでしょうか, then the next step. |  |  | Tutup dan sahkan: では、〜ということでよろしいでしょうか, kemudian langkah seterusnya. |
+| `jbg-l04.options[1].meaning` | ちょっと… = a little (trailing off); the unsaid no is clear and polite. |  |  | ちょっと… = agak (ayat tergantung); 'tidak' yang tidak diucapkan itu jelas dan sopan. |
+| `jbg-l04.options[2].meaning` | 予算を超えてしまいます = it goes over our budget; てしまう shows regret. |  |  | 予算を超えてしまいます = ia melebihi bajet kami; てしまう menunjukkan rasa kesal. |
+| `jbg-l04.options[3].meaning` | 難しいかと存じます = I fear it would be hard; humble and indirect, with internal approval as the reason. |  |  | 難しいかと存じます = saya rasa agak sukar; merendah diri dan tidak langsung, dengan kelulusan dalaman sebagai sebab. |
+| `jbg-l04.options[4].meaning` | いいえ、高いです = no, that's expensive; good Japanese, but a bare no shuts the door. |  |  | いいえ、高いです = tidak, itu mahal; bahasa Jepun yang betul, tetapi 'tidak' secara terus menutup pintu. |
+| `jbg-l04.options[4].note` | Grammatical, but いいえ plus a flat judgement can end the talk. Apologise and trail off: 20リンギットはちょっと…. |  |  | Tatabahasanya betul, tetapi いいえ dengan penilaian terus boleh menamatkan perbincangan. Minta maaf dan biarkan tergantung: 20リンギットはちょっと…. |
+| `jbg-l05.options[1].meaning` | 注文すれば = if we order; する becomes すれば. |  |  | 注文すれば = jika kami memesan; する menjadi すれば. |
+| `jbg-l05.options[2].meaning` | 注文するば = a broken ば-form; ば joins すれ, not する. |  |  | 注文するば = bentuk ば yang salah; ば disambung pada すれ, bukan する. |
+| `jbg-l05.options[2].note` | ば changes the verb's last sound to the e-row: する→すれば, 買う→買えば, 来る→来れば. |  |  | ば menukar bunyi akhir kata kerja ke baris e: する→すれば, 買う→買えば, 来る→来れば. |
+| `jbg-l06.options[1].meaning` | クオテーション = not used in Japanese offices; the word for a quote is 見積もり. |  |  | クオテーション = tidak digunakan di pejabat Jepun; perkataan untuk sebut harga ialah 見積もり. |
+| `jbg-l06.options[1].note` | Japanese business does not use クオテーション. Say 見積もり (the document: 見積書). |  |  | Urusan perniagaan Jepun tidak menggunakan クオテーション. Sebut 見積もり (dokumennya: 見積書). |
+| `jbg-l06.options[2].meaning` | 見積もり = a quote (price estimate); the everyday business word. |  |  | 見積もり = sebut harga; perkataan perniagaan yang biasa. |
+| `jbg-l06.options[3].meaning` | 改めてお見積もり = a fresh quote, asked politely; お〜いただけますでしょうか is extra soft. |  |  | 改めてお見積もり = sebut harga baru, diminta dengan sopan; お〜いただけますでしょうか sangat lembut. |
+| `jbg-l07.options[1].meaning` | ご提案 = your proposal; ご makes the other side's offer polite. |  |  | ご提案 = cadangan anda; ご menjadikan tawaran pihak lain lebih sopan. |
+| `jbg-l07.options[2].meaning` | お受けできます = we can accept (humble); でしたら sets the condition. |  |  | お受けできます = kami boleh terima (merendah diri); でしたら menetapkan syarat. |
+| `jbg-l07.options[3].meaning` | 上げないで = please don't raise it; a person raises a price, so 上げる, not 上がる. |  |  | 上げないで = tolong jangan naikkan; orang yang menaikkan harga, jadi 上げる, bukan 上がる. |
+| `jbg-l07.options[3].note` | 上がる means 'it rises' and takes no を. To ask someone not to raise the price: 価格を上げないでいただけますか. |  |  | 上がる bermaksud 'naik' dan tidak mengambil を. Untuk meminta seseorang tidak menaikkan harga: 価格を上げないでいただけますか. |
+| `jbg-l07.options[4].meaning` | 契約書に入れる = put it in the contract; write the condition into the agreement. |  |  | 契約書に入れる = masukkan ke dalam kontrak; tulis syarat itu dalam perjanjian. |
+| `jbg-l07.l1` | Malay uses one root: harga naik, menaikkan harga. Japanese needs two verbs: 価格が上がる (it rises), 価格を上げる (someone raises it). |  |  | Bahasa Melayu menggunakan satu kata dasar: harga naik, menaikkan harga. Bahasa Jepun memerlukan dua kata kerja: 価格が上がる (naik), 価格を上げる (seseorang menaikkannya). |
+| `controlled.intro` | Eighteen short items: proposing, conditions, giving ground and saying no softly. Read every explanation, even when you are right. |  |  | Lapan belas soalan ringkas: mencadang, syarat, memberi kelonggaran dan menolak dengan lembut. Baca setiap penerangan, walaupun anda betul. |
+| `controlled.teacher` | For each "too blunt" item, ask: would this work at a pasar malam? Would it work with a Japanese supplier? Talk about the difference. |  |  | Untuk setiap soalan "terlalu terus terang", tanya: adakah ini sesuai di pasar malam? Adakah sesuai dengan pembekal Jepun? Bincangkan perbezaannya. |
+| `jbg-l08.options[1].meaning` | 〜でいかがでしょうか = how about…; the standard polite way to propose a price. |  |  | 〜でいかがでしょうか = bagaimana dengan…; cara sopan yang biasa untuk mencadangkan harga. |
+| `jbg-l08.options[2].meaning` | ご提案させていただきたい = we would like to propose; formal and humble. |  |  | ご提案させていただきたい = kami ingin mencadangkan; formal dan merendah diri. |
+| `jbg-l08.options[3].meaning` | ご検討いただくことは可能でしょうか = could you consider it; invites a yes without pressure. |  |  | ご検討いただくことは可能でしょうか = bolehkah anda mempertimbangkannya; mengajak 'ya' tanpa tekanan. |
+| `jbg-l08.options[4].meaning` | 18リンギットで = at RM18; a proposed price takes で, not に. |  |  | 18リンギットで = pada harga RM18; harga yang dicadangkan mengambil で, bukan に. |
+| `jbg-l08.options[4].note` | The price you propose takes で: 18リンギットでいかがでしょうか. |  |  | Harga yang dicadangkan mengambil で: 18リンギットでいかがでしょうか. |
+| `jbg-l09.options[1].meaning` | ちょっと難しい = rather difficult; the polite Japanese way of saying no. |  |  | ちょっと難しい = agak sukar; cara sopan orang Jepun untuk berkata tidak. |
+| `jbg-l09.options[2].meaning` | 無理です = impossible; good Japanese, but far too strong for a client. |  |  | 無理です = mustahil; bahasa Jepun yang betul, tetapi terlalu keras untuk pelanggan. |
+| `jbg-l09.options[2].note` | Grammatical, but 無理です slams the door on a client. Apologise and say ちょっと難しいです. |  |  | Tatabahasanya betul, tetapi 無理です menutup pintu kepada pelanggan. Minta maaf dan sebut ちょっと難しいです. |
+| `jbg-l10.options[1].meaning` | 下げる = lower something; with を and someone acting, not 下がる (fall). |  |  | 下げる = menurunkan sesuatu; dengan を dan pelaku, bukan 下がる (turun). |
+| `jbg-l10.options[1].note` | 下がる means 'it falls' and takes no を. You lower the price: 価格を下げることができます. |  |  | 下がる bermaksud 'turun' dan tidak mengambil を. Anda menurunkan harga: 価格を下げることができます. |
+| `jbg-l10.options[2].meaning` | 3年契約でしたら = if it is a three-year contract; でしたら is a polite condition. |  |  | 3年契約でしたら = jika kontrak tiga tahun; でしたら ialah syarat yang sopan. |
+| `jbg-l10.options[3].meaning` | 引き下げを検討いたします = we will consider a reduction; humble, and careful not to over-promise. |  |  | 引き下げを検討いたします = kami akan mempertimbangkan penurunan; merendah diri dan berhati-hati agar tidak terlalu berjanji. |
+| `jbg-l11.options[1].meaning` | 注文していただければ = if you order (for us); a polite condition. |  |  | 注文していただければ = jika anda memesan; syarat yang sopan. |
+| `jbg-l11.options[2].meaning` | 弊社で負担いたします = our company will bear the cost; humble and businesslike. |  |  | 弊社で負担いたします = syarikat kami akan menanggung kos; merendah diri dan profesional. |
+| `jbg-l11.options[3].meaning` | 〜場合に限り = only when; a firm, formal limit on the offer. |  |  | 〜場合に限り = hanya apabila; had yang tegas dan formal pada tawaran. |
+| `jbg-l11.options[4].meaning` | 1,000個 = 1,000 pieces; つ counts only up to ten, so use 個. |  |  | 1,000個 = 1,000 biji; つ hanya membilang hingga sepuluh, jadi gunakan 個. |
+| `jbg-l11.options[4].note` | The つ counter stops at ten (とお). For more items, use 個: 1,000個. |  |  | Penjodoh bilangan つ berhenti pada sepuluh (とお). Untuk lebih banyak barang, gunakan 個: 1,000個. |
+| `jbg-l12.options[1].meaning` | 社内で検討して = after discussing it internally; asks for time politely. |  |  | 社内で検討して = selepas berbincang di dalam syarikat; meminta masa dengan sopan. |
+| `jbg-l12.options[2].meaning` | 待ってください = please wait; good Japanese, but it sounds like an order. |  |  | 待ってください = sila tunggu; bahasa Jepun yang betul, tetapi kedengaran seperti arahan. |
+| `jbg-l12.options[2].note` | Grammatical, but it tells the other side what to do. Ask instead: 明日お返事してもよろしいでしょうか. |  |  | Tatabahasanya betul, tetapi ia menyuruh pihak lain. Sebaliknya, minta: 明日お返事してもよろしいでしょうか. |
+| `jbg-l13.options[1].meaning` | いつもご注文いただき = thank you for your regular orders; a warm start. |  |  | いつもご注文いただき = terima kasih atas pesanan anda selama ini; permulaan yang mesra. |
+| `jbg-l13.options[2].meaning` | 上がっています = has gone up and stays up; 先月から needs 〜ている. |  |  | 上がっています = sudah naik dan kekal tinggi; 先月から memerlukan 〜ている. |
+| `jbg-l13.options[2].note` | A change that started last month and still holds takes 〜ている: 先月から材料費が上がっています. |  |  | Perubahan yang bermula bulan lalu dan masih berterusan mengambil 〜ている: 先月から材料費が上がっています. |
+| `jbg-l13.options[3].meaning` | 上げさせていただきたい = we would like (your leave) to raise it; soft for bad news. |  |  | 上げさせていただきたい = kami ingin (dengan izin anda) menaikkannya; lembut untuk berita buruk. |
+| `jbg-l13.options[4].meaning` | 19.5リンギットで = at RM19.50; a modest figure to discuss. |  |  | 19.5リンギットで = pada harga RM19.50; angka sederhana untuk dibincangkan. |
+| `jbg-l13.l1` | Malay says sejak bulan lalu harga naik, and naik never changes. In Japanese, a rise that started and still holds needs 上がっている. |  |  | Bahasa Melayu menyebut 'sejak bulan lalu harga naik', dan 'naik' tidak berubah. Dalam bahasa Jepun, kenaikan yang bermula dan masih berterusan memerlukan 上がっている. |
+| `jbg-l14.options[1].meaning` | 少しだけ値引きします = we'll take a little off; a small, clear concession. |  |  | 少しだけ値引きします = kami beri potongan sedikit; kelonggaran kecil yang jelas. |
+| `jbg-l14.options[2].meaning` | 19リンギットまで = down as far as RM19; まで marks the limit of the concession. |  |  | 19リンギットまで = turun hingga RM19; まで menandakan had kelonggaran. |
+| `jbg-l14.options[3].meaning` | サービス = here, free of charge; in Japanese sales talk it means 'thrown in free'. |  |  | サービス = di sini, percuma; dalam urusan jualan Jepun ia bermaksud 'diberi percuma'. |
+| `jbg-l14.options[4].meaning` | まで = as far as (a limit); までに means 'by' (a deadline), so it is wrong here. |  |  | まで = hingga (had); までに bermaksud 'sebelum' (tarikh akhir), jadi salah di sini. |
+| `jbg-l14.options[4].note` | For a price limit, use まで: 19リンギットまで下げられます. までに is for deadlines: 金曜日までに. |  |  | Untuk had harga, gunakan まで: 19リンギットまで下げられます. までに untuk tarikh akhir: 金曜日までに. |
+| `jbg-l15.options[1].meaning` | しか〜ません = only (and no more); しか always pairs with a negative verb. |  |  | しか〜ません = hanya (tidak lebih); しか sentiasa berpasangan dengan kata kerja negatif. |
+| `jbg-l15.options[2].meaning` | しか…できます = a broken pair; しか always needs a negative verb, できません. |  |  | しか…できます = pasangan yang salah; しか sentiasa memerlukan kata kerja negatif, できません. |
+| `jbg-l15.options[2].note` | しか means 'only' but needs a negative verb: 3%までしかできません. Or say 3%まででしたらできます. |  |  | しか bermaksud 'hanya' tetapi memerlukan kata kerja negatif: 3%までしかできません. Atau sebut 3%まででしたらできます. |
+| `jbg-l16.options[1].meaning` | テンダー = not a bid in Japanese; a tender for a contract is 入札. |  |  | テンダー = bukan bidaan dalam bahasa Jepun; tender untuk kontrak ialah 入札. |
+| `jbg-l16.options[1].note` | In Japanese, テンダー does not mean a bid (think テンダーロイン, tender meat). A tender is 入札. |  |  | Dalam bahasa Jepun, テンダー bukan bidaan (seperti テンダーロイン, daging lembut). Tender ialah 入札. |
+| `jbg-l16.options[2].meaning` | 入札 = a tender (bid); the standard business word. |  |  | 入札 = tender (bidaan); perkataan perniagaan yang standard. |
+| `jbg-l16.options[3].meaning` | ご参加をご検討いただけますでしょうか = would you consider taking part; formal and very polite. |  |  | ご参加をご検討いただけますでしょうか = sudikah anda mempertimbangkan untuk menyertai; formal dan sangat sopan. |
+| `jbg-l17.options[1].meaning` | 金曜日はちょっと難しい = Friday is rather difficult; a soft no. |  |  | 金曜日はちょっと難しい = Jumaat agak sukar; penolakan yang lembut. |
+| `jbg-l17.options[2].meaning` | あいにく = unfortunately; then でしたら offers another date, so the door stays open. |  |  | あいにく = malangnya; kemudian でしたら menawarkan tarikh lain, jadi pintu masih terbuka. |
+| `jbg-l17.options[3].meaning` | それは無理です = that's impossible; good Japanese, but cold and final to a client. |  |  | それは無理です = itu mustahil; bahasa Jepun yang betul, tetapi dingin dan muktamad kepada pelanggan. |
+| `jbg-l17.options[3].note` | Grammatical, but it sounds final. Use あいにく and offer another day: 水曜日でしたら間に合います. |  |  | Tatabahasanya betul, tetapi kedengaran muktamad. Gunakan あいにく dan tawarkan hari lain: 水曜日でしたら間に合います. |
+| `jbg-l18.options[1].meaning` | 〜ということで = so we have…; sums up the agreed terms. |  |  | 〜ということで = jadi kita sudah…; merumuskan syarat yang dipersetujui. |
+| `jbg-l18.options[2].meaning` | 合意ということでよろしいでしょうか = can we take it as agreed; a polite final check. |  |  | 合意ということでよろしいでしょうか = bolehkah kita anggap sudah setuju; semakan akhir yang sopan. |
+| `jbg-l18.options[3].meaning` | お送りします = I will send (humble); お〜になる raises the doer, so not for yourself. |  |  | お送りします = saya akan hantar (merendah diri); お〜になる meninggikan pelaku, jadi bukan untuk diri sendiri. |
+| `jbg-l18.options[3].note` | お〜になる is respectful, for the client's actions. For your own sending, use the humble お送りします. |  |  | お〜になる ialah bentuk hormat untuk perbuatan pelanggan. Untuk penghantaran anda sendiri, gunakan bentuk merendah diri お送りします. |
+| `jbg-l18.options[4].meaning` | 柔軟にご対応いただき = thank you for being flexible; a gracious close. |  |  | 柔軟にご対応いただき = terima kasih kerana bersikap fleksibel; penutup yang bersopan. |
+| `jbg-l18.l1` | Malay shows respect with words like tuan and sila, and verbs never change. お〜になる sounds polite, so it slips onto your own actions. |  |  | Bahasa Melayu menunjukkan hormat dengan perkataan seperti tuan dan sila, dan kata kerja tidak berubah. お〜になる kedengaran sopan, jadi ia tersalah digunakan untuk perbuatan sendiri. |
+| `jbg-l19.options[1].meaning` | いくらまで = down to how much; asks for their lowest price politely. |  |  | いくらまで = hingga berapa; bertanya harga terendah mereka dengan sopan. |
+| `jbg-l19.options[2].meaning` | 下げて = the て-form; ていただけますか follows the て-form, not the dictionary form. |  |  | 下げて = bentuk て; ていただけますか mengikut bentuk て, bukan bentuk kamus. |
+| `jbg-l19.options[2].note` | 〜ていただけますか joins the て-form: 下げる→下げて→下げていただけますか. |  |  | 〜ていただけますか disambung pada bentuk て: 下げる→下げて→下げていただけますか. |
+| `jbg-l20.options[1].meaning` | これ以上は下げられません = we can't go any lower; clear, with an apology. |  |  | これ以上は下げられません = kami tidak boleh turun lagi; jelas, dengan permohonan maaf. |
+| `jbg-l20.options[2].meaning` | 精一杯 = the best we can do; firm but warm. |  |  | 精一杯 = yang terbaik yang kami mampu; tegas tetapi mesra. |
+| `jbg-l20.options[3].meaning` | いたしかねます = we are unable to (very formal); かねる already means 'cannot'. |  |  | いたしかねます = kami tidak dapat (sangat formal); かねる sudah bermaksud 'tidak boleh'. |
+| `jbg-l20.options[4].meaning` | かねません = might well happen; the negative flips the meaning to the opposite. |  |  | かねません = mungkin berlaku; bentuk negatif menterbalikkan makna kepada sebaliknya. |
+| `jbg-l20.options[4].note` | 〜かねます already means 'cannot'. 〜かねません means 'might well', the opposite. Say いたしかねます. |  |  | 〜かねます sudah bermaksud 'tidak boleh'. 〜かねません bermaksud 'mungkin sekali', iaitu sebaliknya. Sebut いたしかねます. |
+| `jbg-l21.options[1].meaning` | までに = by (a deadline); まで means 'until', as if you replied all week. |  |  | までに = sebelum (tarikh akhir); まで bermaksud 'sehingga', seolah-olah anda membalas sepanjang minggu. |
+| `jbg-l21.options[1].note` | A one-off action before a deadline takes までに: 金曜日までにお返事します. まで is for something that continues. |  |  | Perbuatan sekali sebelum tarikh akhir mengambil までに: 金曜日までにお返事します. まで untuk sesuatu yang berterusan. |
+| `jbg-l21.options[2].meaning` | 金曜日までに = by Friday; the reply comes no later than Friday. |  |  | 金曜日までに = sebelum Jumaat; jawapan diberi selewat-lewatnya pada hari Jumaat. |
+| `jbg-l21.options[3].meaning` | 検討のうえ = after considering it; formal, and shows the decision is taken with care. |  |  | 検討のうえ = selepas mempertimbangkannya; formal, dan menunjukkan keputusan dibuat dengan teliti. |
+| `jbg-l22.options[1].meaning` | 厳しいかもしれません = it might be tough; the 'might' softens the no. |  |  | 厳しいかもしれません = mungkin agak sukar; 'mungkin' melembutkan penolakan. |
+| `jbg-l22.options[2].meaning` | だめです = no good; good Japanese, but it sounds like scolding in a negotiation. |  |  | だめです = tidak boleh; bahasa Jepun yang betul, tetapi kedengaran seperti memarahi dalam rundingan. |
+| `jbg-l22.options[2].note` | Grammatical, but だめ sounds like scolding. Say ちょっと厳しいかもしれません and give a reason. |  |  | Tatabahasanya betul, tetapi だめ kedengaran seperti memarahi. Sebut ちょっと厳しいかもしれません dan beri sebab. |
+| `jbg-l23.options[1].meaning` | 送っていただけますか = could you send; a polite request for samples. |  |  | 送っていただけますか = bolehkah anda menghantar; permintaan sopan untuk sampel. |
+| `jbg-l23.options[2].meaning` | 3個 = three (small objects); 枚 counts flat things like paper, not connectors. |  |  | 3個 = tiga (objek kecil); 枚 membilang benda nipis seperti kertas, bukan penyambung. |
+| `jbg-l23.options[2].note` | 枚 is for flat, thin things: paper, plates, shirts. Small solid objects like connectors take 個: 3個. |  |  | 枚 untuk benda nipis dan rata: kertas, pinggan, baju. Objek kecil yang padat seperti penyambung mengambil 個: 3個. |
+| `jbg-l23.options[3].meaning` | テストさせていただきたい = we would like to test (with your leave); humble and clear. |  |  | テストさせていただきたい = kami ingin menguji (dengan izin anda); merendah diri dan jelas. |
+| `jbg-l23.options[4].meaning` | 発注いたします = we will place the order (humble); the reward for their help. |  |  | 発注いたします = kami akan membuat pesanan (merendah diri); ganjaran atas bantuan mereka. |
+| `jbg-l23.l1` | Malay often drops the counter (tiga sampel), so the Japanese one is a guess. Japanese chooses by shape: 個 for small objects, 枚 for flat ones. |  |  | Bahasa Melayu sering menggugurkan penjodoh bilangan (tiga sampel), jadi penjodoh bilangan Jepun hanya tekaan. Bahasa Jepun memilih mengikut bentuk: 個 untuk objek kecil, 枚 untuk benda rata. |
+| `jbg-l24.options[1].meaning` | 前払い = payment in advance; ていただければ makes the condition polite. |  |  | 前払い = bayaran pendahuluan; ていただければ menjadikan syarat itu sopan. |
+| `jbg-l24.options[2].meaning` | その分 = by that amount; links the discount directly to the early payment. |  |  | その分 = sebanyak itu; menghubungkan diskaun terus dengan bayaran awal. |
+| `jbg-l24.options[3].meaning` | 価格面で譲歩 = give ground on price; formal, with the condition first. |  |  | 価格面で譲歩 = memberi kelonggaran dari segi harga; formal, dengan syarat diletakkan dahulu. |
+| `jbg-l24.options[4].meaning` | アドバンス = not used for paying in advance; Japanese says 前払い. |  |  | アドバンス = tidak digunakan untuk bayaran pendahuluan; bahasa Jepun menyebut 前払い. |
+| `jbg-l24.options[4].note` | アドバンス is not a payment word in Japanese. Payment in advance is 前払い; a deposit is 前金 or 手付金. |  |  | アドバンス bukan perkataan pembayaran dalam bahasa Jepun. Bayaran pendahuluan ialah 前払い; deposit ialah 前金 atau 手付金. |
+| `jbg-l25.options[1].meaning` | このあたりにして = let's stop about here; ends the day without ending the deal. |  |  | このあたりにして = setakat ini dahulu; menamatkan hari itu tanpa menamatkan urusan. |
+| `jbg-l25.options[2].meaning` | もうやめましょう = let's stop now; good Japanese, but it blames them and can end the deal. |  |  | もうやめましょう = mari berhenti sekarang; bahasa Jepun yang betul, tetapi menyalahkan mereka dan boleh menamatkan urusan. |
+| `jbg-l25.options[2].note` | Grammatical, but it blames the other side. Pause instead: 本日はこのあたりにして、来週改めてご相談させていただけますか. |  |  | Tatabahasanya betul, tetapi ia menyalahkan pihak lain. Berhenti seketika: 本日はこのあたりにして、来週改めてご相談させていただけますか. |
+| `freer.intro` | Now speak for longer: two short negotiations. Use the questions as a guide and say no softly at least once. |  |  | Sekarang bercakap lebih lama: dua rundingan ringkas. Gunakan soalan sebagai panduan dan tolak dengan lembut sekurang-kurangnya sekali. |
+| `freer.teacher` | Pairs: give each side a secret limit on a card (for example, buyer max +3%, supplier min +5%). Swap roles for the second task. |  |  | Berpasangan: beri setiap pihak had rahsia pada kad (contohnya, pembeli maksimum +3%, pembekal minimum +5%). Tukar peranan untuk tugasan kedua. |
+| `jbg-f1.task` | You buy packaging from a Japanese supplier in Penang. They want an 8% price increase; your budget allows 3%. Propose, add a condition, give a little ground and close. |  |  | Anda membeli bahan pembungkusan daripada pembekal Jepun di Pulau Pinang. Mereka mahu kenaikan harga 8%; bajet anda membenarkan 3%. Cadangkan, letakkan syarat, beri sedikit kelonggaran dan tutup. |
+| `jbg-f2.options[1].meaning` | クレーム = a complaint in Japanese, not a claim for money; use 請求 or ご負担. |  |  | クレーム = aduan dalam bahasa Jepun, bukan tuntutan wang; gunakan 請求 atau ご負担. |
+| `jbg-f2.options[1].note` | In Japanese, クレーム means a complaint. To claim money, say 請求する, or ask them to bear it: ご負担いただけないでしょうか. |  |  | Dalam bahasa Jepun, クレーム bermaksud aduan. Untuk menuntut wang, sebut 請求する, atau minta mereka menanggungnya: ご負担いただけないでしょうか. |
+| `jbg-f2.options[2].meaning` | 請求させていただきたい = we would like to charge you; firm but polite. |  |  | 請求させていただきたい = kami ingin mengenakan caj kepada anda; tegas tetapi sopan. |
+| `jbg-f2.options[3].meaning` | ご負担いただけないでしょうか = could you bear the cost; a request, not a demand. |  |  | ご負担いただけないでしょうか = bolehkah anda menanggung kos; permintaan, bukan tuntutan. |
+| `jbg-f3.task` | A client at Hoshizora Trading in Tokyo asks for a 10% discount and delivery in two weeks. You can do one, not both. Say no softly to one and offer a trade-off. |  |  | Pelanggan di Hoshizora Trading, Tokyo, meminta diskaun 10% dan penghantaran dalam masa dua minggu. Anda boleh tunaikan satu sahaja. Tolak satu dengan lembut dan tawarkan pertukaran. |
+| `jbg-f4.options[1].meaning` | 弊社 = our company; 御社 is the other side's company, so this says it is hard for them. |  |  | 弊社 = syarikat kami; 御社 ialah syarikat pihak lain, jadi ayat ini bermaksud sukar bagi mereka. |
+| `jbg-f4.options[1].note` | 御社 means your company; 弊社 means ours. For your own side's position, say 弊社としては. |  |  | 御社 bermaksud syarikat anda; 弊社 bermaksud syarikat kami. Untuk pendirian pihak sendiri, sebut 弊社としては. |
+| `jbg-f4.options[2].meaning` | ちょっと難しい = rather difficult; a short, soft no. |  |  | ちょっと難しい = agak sukar; penolakan yang ringkas dan lembut. |
+| `jbg-f4.options[3].meaning` | 弊社としては = for our company; the humble 'our side', so the no is about policy. |  |  | 弊社としては = bagi syarikat kami; 'pihak kami' yang merendah diri, jadi penolakan itu kerana dasar. |
+| `wrapup.intro` | Look back at today's rules, then do the five-item exit check. |  |  | Lihat semula peraturan hari ini, kemudian buat semakan akhir lima soalan. |
+| `wrapup.teacher` | Go back to the warm-up example. Ask the room how the same deal would sound with a Japanese supplier, using today's phrases. |  |  | Kembali kepada contoh semasa memanaskan badan. Tanya kelas bagaimana urusan yang sama akan kedengaran dengan pembekal Jepun, menggunakan frasa hari ini. |
+| `jbg-m2.title` | Today's five rules | 今日の5つのルール |  | Lima peraturan hari ini |
+| `jbg-m2.points[1]` | Propose with 〜でいかがでしょうか (a price takes で) or ご提案させていただきたいのですが. |  |  | Mencadang dengan 〜でいかがでしょうか (harga mengambil で) atau ご提案させていただきたいのですが. |
+| `jbg-m2.points[2]` | Conditions first, in the right form: すれば, 注文していただければ, 〜でしたら. |  |  | Syarat dahulu, dalam bentuk yang betul: すれば, 注文していただければ, 〜でしたら. |
+| `jbg-m2.points[3]` | Limits and deadlines: 19リンギットまで (as far as), 金曜日までに (by); しか takes a negative verb. |  |  | Had dan tarikh akhir: 19リンギットまで (hingga), 金曜日までに (sebelum); しか mengambil kata kerja negatif. |
+| `jbg-m2.points[4]` | Say no without closing the door: ちょっと難しいです, あいにく, いたしかねます, not 無理です or だめです. |  |  | Menolak tanpa menutup pintu: ちょっと難しいです, あいにく, いたしかねます, bukan 無理です atau だめです. |
+| `jbg-m2.points[5]` | Get the words right: 価格を上げる / 価格が上がる; 6か月, 1,000個; 見積もり, 入札, 請求 (not クオテーション, テンダー, クレーム). |  |  | Gunakan perkataan yang betul: 価格を上げる / 価格が上がる; 6か月, 1,000個; 見積もり, 入札, 請求 (bukan クオテーション, テンダー, クレーム). |
+| `jbg-e1.options[1].meaning` | 予算を少し超えてしまいます = it is a little over our budget; apologetic and soft. |  |  | 予算を少し超えてしまいます = ia sedikit melebihi bajet kami; dengan maaf dan lembut. |
+| `jbg-e1.options[2].meaning` | 高すぎます = too expensive; good Japanese, but it shuts the door on the supplier. |  |  | 高すぎます = terlalu mahal; bahasa Jepun yang betul, tetapi menutup pintu kepada pembekal. |
+| `jbg-e1.options[2].note` | Grammatical, but too flat. Apologise and talk about your budget: 予算を少し超えてしまいます. |  |  | Tatabahasanya betul, tetapi terlalu terus. Minta maaf dan bercakap tentang bajet: 予算を少し超えてしまいます. |
+| `jbg-e2.options[1].meaning` | 3か月 = three months; か月 counts a length of months. |  |  | 3か月 = tiga bulan; か月 membilang tempoh bulan. |
+| `jbg-e2.options[2].meaning` | 3月 = March; for three months, say 3か月. |  |  | 3月 = Mac; untuk tiga bulan, sebut 3か月. |
+| `jbg-e2.options[2].note` | 3月 is March. For a length of three months, use か月: 3か月の契約. |  |  | 3月 ialah bulan Mac. Untuk tempoh tiga bulan, gunakan か月: 3か月の契約. |
+| `jbg-e3.options[1].meaning` | ご注文いただければ = if you order (for us); a polite condition. |  |  | ご注文いただければ = jika anda memesan; syarat yang sopan. |
+| `jbg-e3.options[2].meaning` | 〜でしたら = if it is; a polite condition after a noun. |  |  | 〜でしたら = jika ia; syarat sopan selepas kata nama. |
+| `jbg-e3.options[3].meaning` | 注文すれば = if you order; しれば wrongly joins the ます-stem to ば. |  |  | 注文すれば = jika anda memesan; しれば tersalah menyambung pangkal ます dengan ば. |
+| `jbg-e3.options[3].note` | The ば-form of する is すれば: 注文すれば. しれば does not exist. |  |  | Bentuk ば bagi する ialah すれば: 注文すれば. しれば tidak wujud. |
+| `jbg-e4.options[1].meaning` | 上がった = went up (by itself); costs rise, so use 上がる with が. |  |  | 上がった = sudah naik (dengan sendiri); kos naik, jadi gunakan 上がる dengan が. |
+| `jbg-e4.options[1].note` | Costs rise on their own: 材料費が上がった. 上げる needs someone who raises something: 価格を上げる. |  |  | Kos naik dengan sendiri: 材料費が上がった. 上げる memerlukan pelaku yang menaikkan sesuatu: 価格を上げる. |
+| `jbg-e4.options[2].meaning` | 上がった / 上げたい = costs went up / we want to raise; one verb from each pair. |  |  | 上がった / 上げたい = kos sudah naik / kami mahu menaikkan; satu kata kerja daripada setiap pasangan. |
+| `jbg-e4.options[3].meaning` | 見直させていただきたい = we would like to review the price; softer than 'raise'. |  |  | 見直させていただきたい = kami ingin menyemak semula harga; lebih lembut daripada 'menaikkan'. |
+| `jbg-e5.options[1].meaning` | 決まりですね = so that's settled; a friendly way to sum up. |  |  | 決まりですね = jadi sudah muktamad; cara mesra untuk merumuskan. |
+| `jbg-e5.options[2].meaning` | 〜ということでよろしいでしょうか = can we confirm that…; checks one term politely. |  |  | 〜ということでよろしいでしょうか = bolehkah kita sahkan…; menyemak satu syarat dengan sopan. |
+| `jbg-e5.options[3].meaning` | お送りします = we will send (humble); お〜になる is for the client's actions. |  |  | お送りします = kami akan hantar (merendah diri); お〜になる untuk perbuatan pelanggan. |
+| `jbg-e5.options[3].note` | For your own action, use the humble お〜する: こちらからお送りします. お〜になる raises the doer. |  |  | Untuk perbuatan sendiri, gunakan bentuk merendah diri お〜する: こちらからお送りします. お〜になる meninggikan pelaku. |
+| `jbg-e5.options[4].meaning` | ご対応いただき = for dealing with us; thanks them for meeting you halfway. |  |  | ご対応いただき = atas layanan anda; berterima kasih kerana sanggup bertolak ansur. |
+| `jbg-e5.l1` | Malay marks respect with titles and polite words, not verb forms. Japanese splits polite verbs: お〜になる for the client, お〜する for yourself. |  |  | Bahasa Melayu menunjukkan hormat dengan gelaran dan perkataan sopan, bukan bentuk kata kerja. Bahasa Jepun membahagikan kata kerja sopan: お〜になる untuk pelanggan, お〜する untuk diri sendiri. |
+
+## focus (ja): lessons/ja-biz-numbers
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ja-biz-numbers.title` | Presenting numbers | 数字を発表する |  | Membentangkan angka |
+| `ja-biz-numbers.summary` | Describe trends, compare periods and round figures in Japanese: 増える and 増やす, 万 and 億, 約 and 弱, より. | 日本語で傾向を説明し、期間を比べ、数字を丸めて言う：増える・増やす、万・億、約・弱、より。 |  | Terangkan trend, bandingkan tempoh dan bundarkan angka dalam bahasa Jepun: 増える dan 増やす, 万 dan 億, 約 dan 弱, より. |
+| `ja-biz-numbers.goal` | Present a chart to your manager or head office in Japanese: say what went up or down and by how much, compare it with an earlier period, and round the numbers. |  |  | Bentangkan carta kepada pengurus atau ibu pejabat dalam bahasa Jepun: sebut apa yang naik atau turun dan sebanyak mana, bandingkan dengan tempoh sebelumnya, dan bundarkan angka. |
+| `warmup.intro` | Talk about the numbers you use at work. Then two quick pairs and a report with one slip. |  |  | Bercakap tentang angka yang anda gunakan di tempat kerja. Kemudian dua pasangan pantas dan satu laporan yang ada kesilapan. |
+| `warmup.teacher` | Write two real numbers from the room on the board (staff numbers, orders). Ask how to say them in Japanese; you will use them again in the wrap-up. |  |  | Tulis dua angka sebenar daripada kelas di papan (bilangan kakitangan, pesanan). Tanya cara menyebutnya dalam bahasa Jepun; anda akan menggunakannya semula semasa rumusan. |
+| `jbn-w1.task` | Numbers at work. Answer the three questions with examples. |  |  | Angka di tempat kerja. Jawab tiga soalan dengan contoh. |
+| `jbn-l01.options[1].meaning` | 8%増えました = rose by 8%; the amount of a change takes no particle. |  |  | 8%増えました = naik sebanyak 8%; jumlah perubahan tidak menggunakan partikel. |
+| `jbn-l01.options[2].meaning` | 8%で = at or by means of 8%; the amount of a change takes no particle. |  |  | 8%で = pada atau dengan 8%; jumlah perubahan tidak menggunakan partikel. |
+| `jbn-l01.options[2].note` | Put the amount of a change straight before the verb: 8%増えました. 8%に増えました means it rose to 8%. |  |  | Letakkan jumlah perubahan terus sebelum kata kerja: 8%増えました. 8%に増えました bermaksud naik menjadi 8%. |
+| `jbn-l02.options[1].meaning` | 500万台 = five million units; Japanese counts in 万 (10,000), so five million is 500万. |  |  | 500万台 = lima juta unit; bahasa Jepun mengira dalam 万 (10,000), jadi lima juta ialah 500万. |
+| `jbn-l02.options[2].meaning` | ミリオン = million, only in set words like ミリオンセラー; figures use 万 and 億. |  |  | ミリオン = juta, hanya dalam perkataan tetap seperti ミリオンセラー; angka menggunakan 万 dan 億. |
+| `jbn-l02.options[2].note` | Japanese does not say ミリオン for figures. Count in 万 (10,000): five million is 500万. |  |  | Bahasa Jepun tidak menyebut ミリオン untuk angka. Kira dalam 万 (10,000): lima juta ialah 500万. |
+| `jbn-l03.options[1].meaning` | ご報告します = I will report; the humble ご〜します for your own action. |  |  | ご報告します = saya akan melaporkan; bentuk merendah diri ご〜します untuk perbuatan sendiri. |
+| `jbn-l03.options[2].meaning` | グラフのとおり = as the graph shows; points the audience to the chart. |  |  | グラフのとおり = seperti yang ditunjukkan graf; mengarahkan hadirin kepada carta. |
+| `jbn-l03.options[3].meaning` | 増やしました = we increased something; with が and no doer, use 増えました. |  |  | 増やしました = kami menambah sesuatu; dengan が dan tanpa pelaku, gunakan 増えました. |
+| `jbn-l03.options[3].note` | The orders rose by themselves, so use 増える: 注文が大きく増えました. 増やす needs a doer: 注文を増やす. |  |  | Pesanan naik dengan sendirinya, jadi gunakan 増える: 注文が大きく増えました. 増やす memerlukan pelaku: 注文を増やす. |
+| `jbn-l03.options[4].meaning` | その多く = most of them; the greater part of the orders. |  |  | その多く = kebanyakannya; sebahagian besar daripada pesanan itu. |
+| `jbn-l03.l1` | Malay builds both from one root, meningkat and meningkatkan, so 増える and 増やす feel the same. Japanese uses two verbs. |  |  | Bahasa Melayu membina kedua-duanya daripada satu kata dasar, meningkat dan meningkatkan, jadi 増える dan 増やす terasa sama. Bahasa Jepun menggunakan dua kata kerja. |
+| `input.intro` | Listen to Lee's quarterly report to head office. Notice the highlighted words, then check what you noticed. |  |  | Dengar laporan suku tahunan Lee kepada ibu pejabat. Perhatikan perkataan yang ditonjolkan, kemudian semak apa yang anda perasan. |
+| `input.teacher` | Play the report (P). Draw the line for July to September on the board as learners describe it in Japanese. |  |  | Mainkan laporan (P). Lukis garis Julai hingga September di papan semasa pelajar menerangkannya dalam bahasa Jepun. |
+| `jbn-m1.title` | Third-quarter results for the Osaka head office, Aozora Electronics, Penang | 大阪本社への第3四半期の報告（アオゾラ電子、ペナン） |  | Keputusan suku ketiga untuk ibu pejabat Osaka, Aozora Electronics, Pulau Pinang |
+| `jbn-m1.points[1]` | Rise by itself: 増える, 上がる, 伸びる. Raise it: 増やす, 上げる. The amount takes no particle: 15%増えました. |  |  | Naik dengan sendiri: 増える, 上がる, 伸びる. Menaikkan: 増やす, 上げる. Jumlah tanpa partikel: 15%増えました. |
+| `jbn-m1.points[2]` | From and to: 450件から520件に増えました. The new level takes に, as in 1億2千万円に達しました. |  |  | Dari dan menjadi: 450件から520件に増えました. Paras baharu menggunakan に, seperti 1億2千万円に達しました. |
+| `jbn-m1.points[3]` | How much: 大幅に, 少し, わずかに. No change: 横ばい. Before a verb, a な word takes に. |  |  | Sebanyak mana: 大幅に, 少し, わずかに. Tiada perubahan: 横ばい. Sebelum kata kerja, perkataan な menggunakan に. |
+| `jbn-m1.points[4]` | Compare: 〜と比べると, 〜より. Round: 約 before the number; ほど, ぐらい, 弱, 強 after it. |  |  | Bandingkan: 〜と比べると, 〜より. Bundarkan: 約 sebelum nombor; ほど, ぐらい, 弱, 強 selepasnya. |
+| `jbn-m1.points[5]` | A change that continues up to now: 〜ています. For head office: ご報告いたします, ご覧ください. |  |  | Perubahan yang berterusan hingga kini: 〜ています. Untuk ibu pejabat: ご報告いたします, ご覧ください. |
+| `jbn-l04.options[1].meaning` | 約1万台 = about 10,000 units; 約 goes before the number. |  |  | 約1万台 = kira-kira 10,000 unit; 約 diletakkan sebelum nombor. |
+| `jbn-l04.options[2].meaning` | 1万台弱 = just under 10,000; 弱 after the number means a little less. |  |  | 1万台弱 = kurang sedikit daripada 10,000; 弱 selepas nombor bermaksud kurang sedikit. |
+| `jbn-l04.options[3].meaning` | 1万台に迫る = came close to 10,000; formal report style. |  |  | 1万台に迫る = hampir mencecah 10,000; gaya laporan formal. |
+| `jbn-l04.options[4].meaning` | 約 = about; it always goes before the number, never after it. |  |  | 約 = kira-kira; ia sentiasa sebelum nombor, bukan selepasnya. |
+| `jbn-l04.options[4].note` | 約 goes before the number: 約1万台. ぐらい and ほど go after it: 1万台ぐらい. |  |  | 約 diletakkan sebelum nombor: 約1万台. ぐらい dan ほど selepasnya: 1万台ぐらい. |
+| `jbn-l05.options[1].meaning` | 〜と比べて = compared with; the thing you compare against takes と. |  |  | 〜と比べて = berbanding dengan; perkara yang dibandingkan menggunakan と. |
+| `jbn-l05.options[2].meaning` | 〜を比べて = comparing things yourself; 'compared with X' is Xと比べて. |  |  | 〜を比べて = membandingkan beberapa perkara; 'berbanding dengan X' ialah Xと比べて. |
+| `jbn-l05.options[2].note` | 'Compared with' is 〜と比べて or 〜に比べて. を marks the things you compare: AとBを比べる. |  |  | 'Berbanding dengan' ialah 〜と比べて atau 〜に比べて. を menandakan perkara yang dibandingkan: AとBを比べる. |
+| `jbn-l06.options[1].meaning` | 増えます = will rise; a change from April up to now needs 増えています. |  |  | 増えます = akan naik; perubahan dari April hingga kini memerlukan 増えています. |
+| `jbn-l06.options[1].note` | For a change from a past point up to now, use 〜ている: 4月から20%増えています. |  |  | Untuk perubahan dari satu masa lalu hingga kini, gunakan 〜ている: 4月から20%増えています. |
+| `jbn-l06.options[2].meaning` | 増えています = has risen and is still higher; the rise from April up to now. |  |  | 増えています = sudah naik dan masih tinggi; kenaikan dari April hingga sekarang. |
+| `jbn-l06.options[3].meaning` | 着実に伸び = grew steadily; 合計で = in total. |  |  | 着実に伸び = berkembang dengan stabil; 合計で = secara keseluruhan. |
+| `jbn-l07.options[1].meaning` | わずかに減りました = fell slightly; わずか takes に before a verb. |  |  | わずかに減りました = turun sedikit; わずか menggunakan に sebelum kata kerja. |
+| `jbn-l07.options[2].meaning` | 主な原因 = the main cause; 〜ことです turns the reason into a noun. |  |  | 主な原因 = punca utama; 〜ことです menjadikan sebab itu kata nama. |
+| `jbn-l07.options[3].meaning` | 連休ので = a noun cannot take ので directly; say 連休だったので. |  |  | 連休ので = kata nama tidak boleh terus diikuti ので; sebut 連休だったので. |
+| `jbn-l07.options[3].note` | A noun needs な or だった before ので: 連休だったので. |  |  | Kata nama memerlukan な atau だった sebelum ので: 連休だったので. |
+| `jbn-l07.options[4].meaning` | 回復する見込み = expected to recover; the verb links straight to 見込み. |  |  | 回復する見込み = dijangka pulih; kata kerja terus bersambung dengan 見込み. |
+| `jbn-l07.l1` | Malay puts a noun straight after 'kerana' or 'sebab' (kerana cuti), so ので goes straight after the noun. Japanese needs な or だった. |  |  | Bahasa Melayu meletakkan kata nama terus selepas 'kerana' atau 'sebab' (kerana cuti), jadi ので terus selepas kata nama. Bahasa Jepun memerlukan な atau だった. |
+| `controlled.intro` | Eighteen short items: up and down, how much, how fast, comparisons, counting and rounding. Read every explanation, even when you are right. |  |  | Lapan belas soalan ringkas: naik dan turun, sebanyak mana, berapa cepat, perbandingan, pengiraan dan pembundaran. Baca setiap penerangan, walaupun anda betul. |
+| `controlled.teacher` | Keep a quick sketch of each trend on the board. Learners say the Japanese sentence before you reveal. |  |  | Lakar setiap trend dengan cepat di papan. Pelajar sebut ayat bahasa Jepun sebelum anda menunjukkan jawapan. |
+| `jbn-l08.options[1].meaning` | 増えました = went up; sales rise by themselves, so 増える. |  |  | 増えました = naik; jualan naik dengan sendiri, jadi 増える. |
+| `jbn-l08.options[2].meaning` | 1年を通して = throughout the year; 着実に = steadily. |  |  | 1年を通して = sepanjang tahun; 着実に = dengan stabil. |
+| `jbn-l08.options[3].meaning` | 前月比で = compared with the month before; report style for 'month on month'. |  |  | 前月比で = berbanding bulan sebelumnya; gaya laporan untuk 'bulan ke bulan'. |
+| `jbn-l08.options[4].meaning` | 増やしました = increased something; 売上が needs the verb for rising by itself. |  |  | 増やしました = menambah sesuatu; 売上が memerlukan kata kerja untuk naik dengan sendiri. |
+| `jbn-l08.options[4].note` | Sales is what rises, so use 増える: 売上が増えました. 増やす needs a doer: 当社は売上を増やしました. |  |  | Jualan yang naik, jadi gunakan 増える: 売上が増えました. 増やす memerlukan pelaku: 当社は売上を増やしました. |
+| `jbn-l09.options[1].meaning` | 減りました = went down; 減る is a u-verb, so 減ります, 減りました. |  |  | 減りました = turun; 減る ialah kata kerja u, jadi 減ります, 減りました. |
+| `jbn-l09.options[2].meaning` | 減るました = not a form; ます joins the stem 減り, not the dictionary form. |  |  | 減るました = bukan bentuk yang betul; ます bersambung dengan 減り, bukan bentuk kamus. |
+| `jbn-l09.options[2].note` | ます joins the verb stem: 減る becomes 減ります, 減りました. |  |  | ます bersambung dengan pangkal kata kerja: 減る menjadi 減ります, 減りました. |
+| `jbn-l10.options[1].meaning` | 去年から = from or since last year; 'than' in a comparison is より. |  |  | 去年から = dari atau sejak tahun lepas; 'daripada' dalam perbandingan ialah より. |
+| `jbn-l10.options[1].note` | 'Than' is より: 去年より約20%高いです. から means 'from' or 'since'. |  |  | 'Daripada' (perbandingan) ialah より: 去年より約20%高いです. から bermaksud 'dari' atau 'sejak'. |
+| `jbn-l10.options[2].meaning` | 去年より = than last year; より marks what you compare with. |  |  | 去年より = daripada tahun lepas; より menandakan perkara yang dibandingkan. |
+| `jbn-l10.options[3].meaning` | 2割 = 20%; 割 counts tenths, common in reports and speech. |  |  | 2割 = 20%; 割 mengira persepuluh, biasa dalam laporan dan percakapan. |
+| `jbn-l11.options[1].meaning` | 多く生産しました = produced more; 多い becomes 多く before a verb. |  |  | 多く生産しました = mengeluarkan lebih banyak; 多い menjadi 多く sebelum kata kerja. |
+| `jbn-l11.options[2].meaning` | 2倍 = twice as much; Xの2倍 = double X. |  |  | 2倍 = dua kali ganda; Xの2倍 = dua kali X. |
+| `jbn-l11.options[3].meaning` | 倍に上りました = reached double; 上る here means a total reaches a level. |  |  | 倍に上りました = mencecah dua kali ganda; 上る di sini bermaksud jumlah mencapai satu paras. |
+| `jbn-l11.options[4].meaning` | 多い生産 = 多い describes a noun; before a verb use 多く. |  |  | 多い生産 = 多い menerangkan kata nama; sebelum kata kerja gunakan 多く. |
+| `jbn-l11.options[4].note` | Before a verb, an い adjective takes its く form: 多く生産しました. |  |  | Sebelum kata kerja, kata adjektif い menggunakan bentuk く: 多く生産しました. |
+| `jbn-l12.options[1].meaning` | 増える見込み = expected to rise; a verb links straight to a noun. |  |  | 増える見込み = dijangka naik; kata kerja terus bersambung dengan kata nama. |
+| `jbn-l12.options[2].meaning` | 増えるの見込み = の joins two nouns; a verb takes no の before a noun. |  |  | 増えるの見込み = の menyambung dua kata nama; kata kerja tidak memerlukan の sebelum kata nama. |
+| `jbn-l12.options[2].note` | A verb links straight to the noun: 増える見込みです. の joins two nouns: 来期の見込み. |  |  | Kata kerja terus bersambung dengan kata nama: 増える見込みです. の menyambung dua kata nama: 来期の見込み. |
+| `jbn-l13.options[1].meaning` | 240人 = 240 people; people take the counter 人. |  |  | 240人 = 240 orang; manusia menggunakan penjodoh bilangan 人. |
+| `jbn-l13.options[2].meaning` | 30人多い = 30 more people; the number goes before 多い. |  |  | 30人多い = 30 orang lebih ramai; nombor diletakkan sebelum 多い. |
+| `jbn-l13.options[3].meaning` | 200個 = 200 small things; people take 人, or 名 in formal reports. |  |  | 200個 = 200 benda kecil; manusia menggunakan 人, atau 名 dalam laporan formal. |
+| `jbn-l13.options[3].note` | People are counted with 人 (or 名 in formal reports): オペレーターを200人採用します. 個 is for small objects. |  |  | Manusia dikira dengan 人 (atau 名 dalam laporan formal): オペレーターを200人採用します. 個 untuk benda kecil. |
+| `jbn-l13.options[4].meaning` | ラインで働きます = work on the line; the place of work takes で. |  |  | ラインで働きます = bekerja di barisan pengeluaran; tempat bekerja menggunakan で. |
+| `jbn-l13.l1` | Malay uses 'buah' as a general counter for many things, so 個 feels safe everywhere. People always take 人. |  |  | Bahasa Melayu menggunakan 'buah' sebagai penjodoh bilangan umum, jadi 個 terasa selamat di mana-mana. Manusia sentiasa menggunakan 人. |
+| `jbn-l14.options[1].meaning` | かなり下がりました = went down a lot; かなり = quite a lot. |  |  | かなり下がりました = turun banyak; かなり = agak banyak. |
+| `jbn-l14.options[2].meaning` | 大幅に落ち込みました = fell sharply; 落ち込む is a strong 'drop'. |  |  | 大幅に落ち込みました = jatuh mendadak; 落ち込む ialah 'jatuh' yang kuat. |
+| `jbn-l14.options[3].meaning` | 急落 = a sudden sharp fall; 持ち直す = recover. |  |  | 急落 = kejatuhan mendadak; 持ち直す = pulih semula. |
+| `jbn-l14.options[4].meaning` | 大幅下がりました = 大幅 needs に before a verb: 大幅に. |  |  | 大幅下がりました = 大幅 memerlukan に sebelum kata kerja: 大幅に. |
+| `jbn-l14.options[4].note` | 大幅 needs に before a verb: 大幅に下がりました. Before a noun: 大幅な減少. |  |  | 大幅 memerlukan に sebelum kata kerja: 大幅に下がりました. Sebelum kata nama: 大幅な減少. |
+| `jbn-l15.options[1].meaning` | 高くなりました = became higher; an い adjective takes く before なる. |  |  | 高くなりました = menjadi lebih tinggi; kata adjektif い menggunakan く sebelum なる. |
+| `jbn-l15.options[2].meaning` | 高いになりました = に follows nouns and な words; 高い becomes 高く before なる. |  |  | 高いになりました = に mengikuti kata nama dan perkataan な; 高い menjadi 高く sebelum なる. |
+| `jbn-l15.options[2].note` | An い adjective takes its く form before なる: 高くなりました. に is for nouns: 横ばいになりました. |  |  | Kata adjektif い menggunakan bentuk く sebelum なる: 高くなりました. に untuk kata nama: 横ばいになりました. |
+| `jbn-l16.options[1].meaning` | 上げます = someone raises it; with 基本給が, use 上がります. |  |  | 上げます = seseorang menaikkannya; dengan 基本給が, gunakan 上がります. |
+| `jbn-l16.options[1].note` | Basic pay rises, so use 上がる: 基本給が上がります. 上げる needs a doer: 会社が基本給を上げます. |  |  | Gaji pokok naik, jadi gunakan 上がる: 基本給が上がります. 上げる memerlukan pelaku: 会社が基本給を上げます. |
+| `jbn-l16.options[2].meaning` | 上がります = will go up; the pay rises, so 上がる. |  |  | 上がります = akan naik; gaji yang naik, jadi 上がる. |
+| `jbn-l16.options[3].meaning` | ベースアップ = a rise in basic pay; made in Japan, standard in Japanese HR. |  |  | ベースアップ = kenaikan gaji pokok; dicipta di Jepun, standard dalam HR Jepun. |
+| `jbn-l17.options[1].meaning` | 後でお知らせします = I will let you know later; polite and safe. |  |  | 後でお知らせします = saya akan maklumkan nanti; sopan dan selamat. |
+| `jbn-l17.options[2].meaning` | ご指摘ありがとうございます = thank you for pointing that out; welcomes the question. |  |  | ご指摘ありがとうございます = terima kasih kerana menegur; menyambut soalan dengan baik. |
+| `jbn-l17.options[3].meaning` | 確認のうえ = after checking; 改めて = again, properly, at a later time. |  |  | 確認のうえ = selepas menyemak; 改めて = sekali lagi, dengan sewajarnya, kemudian. |
+| `jbn-l17.options[4].meaning` | 見れば分かります = you would know if you looked; correct Japanese, but rude to a manager. |  |  | 見れば分かります = anda akan tahu jika melihat; betul, tetapi biadab kepada pengurus. |
+| `jbn-l17.options[4].note` | Correct Japanese, but it tells your manager the question was unnecessary. Thank them and point to the detail. |  |  | Bahasa Jepun yang betul, tetapi seolah-olah soalan pengurus tidak perlu. Ucap terima kasih dan tunjukkan butirannya. |
+| `jbn-l18.options[1].meaning` | 〜にとって = for, from the point of view of; here, for the factory. |  |  | 〜にとって = bagi, dari sudut pandangan; di sini, bagi kilang. |
+| `jbn-l18.options[2].meaning` | 順調に = smoothly, as planned; a positive word for a trend. |  |  | 順調に = dengan lancar, seperti dirancang; perkataan positif untuk trend. |
+| `jbn-l18.options[3].meaning` | プロフィット = not used for a company's profit in Japanese; say 利益. |  |  | プロフィット = tidak digunakan untuk keuntungan syarikat dalam bahasa Jepun; sebut 利益. |
+| `jbn-l18.options[3].note` | Japanese does not use プロフィット for profit. Say 利益: 利益が少し減りました. |  |  | Bahasa Jepun tidak menggunakan プロフィット untuk keuntungan. Sebut 利益: 利益が少し減りました. |
+| `jbn-l18.options[4].meaning` | 目標を上回りました = beat the target; 上回る = go above. |  |  | 目標を上回りました = melepasi sasaran; 上回る = melebihi. |
+| `jbn-l18.l1` | Malaysian offices mix English words into Malay (profit, sales, target), so they slip into Japanese as katakana. Japanese says 利益. |  |  | Pejabat di Malaysia mencampurkan perkataan Inggeris ke dalam bahasa Melayu (profit, sales, target), jadi ia terbawa ke dalam bahasa Jepun sebagai katakana. Bahasa Jepun menyebut 利益. |
+| `jbn-l19.options[1].meaning` | 1万2千 = 12,000; Japanese counts one 万 and two 千. |  |  | 1万2千 = 12,000; bahasa Jepun mengira satu 万 dan dua 千. |
+| `jbn-l19.options[2].meaning` | 12千 = 'twelve thousand' copied from Malay or English; Japanese groups by 万. |  |  | 12千 = 'dua belas ribu' disalin daripada bahasa Melayu atau Inggeris; bahasa Jepun mengumpul ikut 万. |
+| `jbn-l19.options[2].note` | Japanese counts in 万 (10,000): 12,000 is 1万2千, read いちまんにせん. |  |  | Bahasa Jepun mengira dalam 万 (10,000): 12,000 ialah 1万2千, dibaca いちまんにせん. |
+| `jbn-l20.options[1].meaning` | 上がったので = because it went up; plain past + ので gives the reason. |  |  | 上がったので = kerana ia naik; bentuk lampau biasa + ので memberi sebab. |
+| `jbn-l20.options[2].meaning` | 主に〜のためです = mainly because of; a noun takes の before ため. |  |  | 主に〜のためです = terutamanya kerana; kata nama menggunakan の sebelum ため. |
+| `jbn-l20.options[3].meaning` | 〜によるものです = is due to; 高騰 = a steep rise in prices. |  |  | 〜によるものです = disebabkan oleh; 高騰 = kenaikan harga yang mendadak. |
+| `jbn-l20.options[4].meaning` | 値上がりため = a noun needs の before ため: 値上がりのため. |  |  | 値上がりため = kata nama memerlukan の sebelum ため: 値上がりのため. |
+| `jbn-l20.options[4].note` | A noun links to ため with の: 値上がりのためです. After a verb, no の: 上がったためです. |  |  | Kata nama bersambung dengan ため melalui の: 値上がりのためです. Selepas kata kerja, tiada の: 上がったためです. |
+| `jbn-l21.options[1].meaning` | 市場マレーシア = Malay order (pasaran Malaysia); in Japanese the describing word comes first. |  |  | 市場マレーシア = susunan Melayu (pasaran Malaysia); dalam bahasa Jepun penerang di hadapan. |
+| `jbn-l21.options[1].note` | The describing word comes first in Japanese: マレーシア市場, not 市場マレーシア. |  |  | Dalam bahasa Jepun, penerang di hadapan: マレーシア市場, bukan 市場マレーシア. |
+| `jbn-l21.options[2].meaning` | マレーシア市場での = in the Malaysian market; での joins a place to a noun. |  |  | マレーシア市場での = dalam pasaran Malaysia; での menyambung tempat dengan kata nama. |
+| `jbn-l21.options[3].meaning` | 1割強を占める = holds just over 10%; 強 after a number means a little more. |  |  | 1割強を占める = memegang lebih sedikit daripada 10%; 強 selepas nombor bermaksud lebih sedikit. |
+| `jbn-l22.options[1].meaning` | 15件 = 15 cases; complaints, orders and enquiries take the counter 件. |  |  | 15件 = 15 kes; aduan, pesanan dan pertanyaan menggunakan penjodoh bilangan 件. |
+| `jbn-l22.options[2].meaning` | 15個 = 15 small objects; complaints are cases, counted with 件. |  |  | 15個 = 15 benda kecil; aduan ialah kes, dikira dengan 件. |
+| `jbn-l22.options[2].note` | Complaints, orders and cases are counted with 件: 苦情が15件減りました. 個 is for small objects. |  |  | Aduan, pesanan dan kes dikira dengan 件: 苦情が15件減りました. 個 untuk benda kecil. |
+| `jbn-l23.options[1].meaning` | 5万台 = 50,000 units; five 万. |  |  | 5万台 = 50,000 unit; lima 万. |
+| `jbn-l23.options[2].meaning` | 〜の増加になります = it means an increase of; 約 before the number. |  |  | 〜の増加になります = bermakna kenaikan sebanyak; 約 sebelum nombor. |
+| `jbn-l23.options[3].meaning` | 数字を達する = 達する takes に for the level you reach: 数字に達する. |  |  | 数字を達する = 達する menggunakan に untuk paras yang dicapai: 数字に達する. |
+| `jbn-l23.options[3].note` | 達する takes に: その数字に達したい. With を, use 達成する: 目標を達成したい. |  |  | 達する menggunakan に: その数字に達したい. Dengan を, gunakan 達成する: 目標を達成したい. |
+| `jbn-l23.options[4].meaning` | 進捗 = progress on the work; ご報告します is humble. |  |  | 進捗 = kemajuan kerja; ご報告します ialah bentuk merendah diri. |
+| `jbn-l23.l1` | Malay 'mencapai sasaran' takes a direct object, so を feels natural. 達する takes に; 達成する takes を. |  |  | Bahasa Melayu 'mencapai sasaran' mengambil objek langsung, jadi を terasa betul. 達する menggunakan に; 達成する menggunakan を. |
+| `jbn-l24.options[1].meaning` | ほぼ半分 = almost half; 州にいます = are in the state. |  |  | ほぼ半分 = hampir separuh; 州にいます = berada di negeri itu. |
+| `jbn-l24.options[2].meaning` | 半数近く = close to half; 半数 is the report word for 'half'. |  |  | 半数近く = hampir separuh; 半数 ialah perkataan laporan untuk 'separuh'. |
+| `jbn-l24.options[3].meaning` | 半数弱 = just under half; 集中する = be concentrated. |  |  | 半数弱 = kurang sedikit daripada separuh; 集中する = tertumpu. |
+| `jbn-l24.options[4].meaning` | 州で = the place of an action; where people are takes に. |  |  | 州で = tempat perbuatan; tempat orang berada menggunakan に. |
+| `jbn-l24.options[4].note` | Where someone is takes に: セランゴール州にいます. Malay 'di' covers both, but で is for actions. |  |  | Tempat seseorang berada menggunakan に: セランゴール州にいます. 'Di' merangkumi kedua-duanya, tetapi で untuk perbuatan. |
+| `jbn-l25.options[1].meaning` | 7%増 = a 7% rise, as a noun; report style, so でした follows. |  |  | 7%増 = kenaikan 7%, sebagai kata nama; gaya laporan, jadi でした mengikutinya. |
+| `jbn-l25.options[2].meaning` | 増えるでした = でした follows a noun; with the verb, say 増えました. |  |  | 増えるでした = でした mengikuti kata nama; dengan kata kerja, sebut 増えました. |
+| `jbn-l25.options[2].note` | でした follows a noun: 7%増でした. With the verb, use its past form: 7%増えました. |  |  | でした mengikuti kata nama: 7%増でした. Dengan kata kerja, gunakan bentuk lampau: 7%増えました. |
+| `freer.intro` | Now speak for longer: present a chart, then explain a problem number to head office. Use the questions as a guide. |  |  | Sekarang bercakap lebih lama: bentangkan carta, kemudian terangkan angka yang bermasalah kepada ibu pejabat. Gunakan soalan sebagai panduan. |
+| `freer.teacher` | Sketch the chart on the board. One learner presents; the others ask one question each, in Japanese. |  |  | Lakar carta di papan. Seorang pelajar membentang; yang lain bertanya satu soalan setiap orang, dalam bahasa Jepun. |
+| `jbn-f1.task` | Present this chart. Monthly sales (RM thousand): Jan 420, Feb 430, Mar 510, Apr 505, May 500, Jun 460. Describe the trend, give one comparison and round one number. |  |  | Bentangkan carta ini. Jualan bulanan (RM ribu): Jan 420, Feb 430, Mac 510, Apr 505, Mei 500, Jun 460. Terangkan trend, beri satu perbandingan dan bundarkan satu nombor. |
+| `jbn-f2.options[1].meaning` | 250万リンギットを = を marks an object; the new level takes に. |  |  | 250万リンギットを = を menandakan objek; paras baharu menggunakan に. |
+| `jbn-f2.options[1].note` | The new level takes に: 250万リンギットに増えました. 増える has no object, so no を. |  |  | Paras baharu menggunakan に: 250万リンギットに増えました. 増える tiada objek, jadi tiada を. |
+| `jbn-f2.options[2].meaning` | 〜から〜に = from one level to another; に marks the new level. |  |  | 〜から〜に = dari satu paras ke paras lain; に menandakan paras baharu. |
+| `jbn-f2.options[3].meaning` | 〜へと伸びました = grew to; へと stresses the movement towards the new level. |  |  | 〜へと伸びました = berkembang hingga; へと menekankan pergerakan ke paras baharu. |
+| `jbn-f3.task` | Head office in Tokyo asks why costs are 10% over budget. Explain the trend, compare with last year, and give a rough estimate for next quarter. |  |  | Ibu pejabat di Tokyo bertanya mengapa kos 10% melebihi bajet. Terangkan trend, bandingkan dengan tahun lepas, dan beri anggaran kasar untuk suku tahun hadapan. |
+| `jbn-f4.options[1].meaning` | 拝見して = humble, for your own looking; the listener's action needs ご覧ください. |  |  | 拝見して = merendah diri, untuk perbuatan melihat sendiri; perbuatan pendengar memerlukan ご覧ください. |
+| `jbn-f4.options[1].note` | 拝見する is humble, for your own action. For the listener, use the respectful ご覧ください. |  |  | 拝見する ialah bentuk merendah diri, untuk perbuatan sendiri. Untuk pendengar, gunakan bentuk hormat ご覧ください. |
+| `jbn-f4.options[2].meaning` | ご覧ください = please look; the respectful form for the listener's action. |  |  | ご覧ください = sila lihat; bentuk hormat untuk perbuatan pendengar. |
+| `jbn-f4.options[3].meaning` | 〜につきましては = as for, very polite; ご参照ください = please refer to. |  |  | 〜につきましては = mengenai, sangat sopan; ご参照ください = sila rujuk. |
+| `wrapup.intro` | Look back at today's rules, then do the five-item exit check. |  |  | Imbas kembali peraturan hari ini, kemudian buat semakan akhir lima soalan. |
+| `wrapup.teacher` | Go back to the two numbers from the warm-up. Learners describe each one in Japanese with a trend word and a rounding word. |  |  | Kembali kepada dua angka daripada sesi memanaskan badan. Pelajar menerangkan setiap satu dalam bahasa Jepun dengan perkataan trend dan perkataan pembundaran. |
+| `jbn-m2.title` | Today's five rules | 今日の5つのルール |  | Lima peraturan hari ini |
+| `jbn-m2.points[1]` | The amount takes no particle: 8%増えました. The new level takes に: 520件に増えました. |  |  | Jumlah tanpa partikel: 8%増えました. Paras baharu menggunakan に: 520件に増えました. |
+| `jbn-m2.points[2]` | Sales rise by themselves: 売上が増える, 上がる. We raise them: 売上を増やす, 上げる. |  |  | Jualan naik dengan sendiri: 売上が増える, 上がる. Kita menaikkannya: 売上を増やす, 上げる. |
+| `jbn-m2.points[3]` | Count in 万 and 億: 500万台, 1万2千台. People 人, orders and complaints 件, machines 台. |  |  | Kira dalam 万 dan 億: 500万台, 1万2千台. Orang 人, pesanan dan aduan 件, mesin 台. |
+| `jbn-m2.points[4]` | Up to now, 〜ています: 4月から増えています. 'Than' is より, not から. |  |  | Hingga kini, 〜ています: 4月から増えています. 'Daripada' (perbandingan) ialah より, bukan から. |
+| `jbn-m2.points[5]` | 約 before the number, ほど and 弱 after it. Before a verb: 大幅に, 多く, 高くなる. |  |  | 約 sebelum nombor, ほど dan 弱 selepasnya. Sebelum kata kerja: 大幅に, 多く, 高くなる. |
+| `jbn-e1.options[1].meaning` | 6%増えました = rose by 6%; no particle on the amount. |  |  | 6%増えました = naik sebanyak 6%; tiada partikel pada jumlah. |
+| `jbn-e1.options[2].meaning` | 6%で = at or by means of 6%; the amount of a change takes no particle. |  |  | 6%で = pada atau dengan 6%; jumlah perubahan tidak menggunakan partikel. |
+| `jbn-e1.options[2].note` | Put the amount straight before the verb: 6%増えました. |  |  | Letakkan jumlah terus sebelum kata kerja: 6%増えました. |
+| `jbn-e2.options[1].meaning` | 300万 = three million; three hundred 万. |  |  | 300万 = tiga juta; tiga ratus 万. |
+| `jbn-e2.options[2].meaning` | ミリオン = not used for figures in Japanese; three million is 300万. |  |  | ミリオン = tidak digunakan untuk angka dalam bahasa Jepun; tiga juta ialah 300万. |
+| `jbn-e2.options[2].note` | Count in 万, not ミリオン: three million ringgit is 300万リンギット. |  |  | Kira dalam 万, bukan ミリオン: tiga juta ringgit ialah 300万リンギット. |
+| `jbn-e3.options[1].meaning` | 増えています = has risen up to now; the change is still in effect. |  |  | 増えています = sudah naik hingga kini; perubahan itu masih berkesan. |
+| `jbn-e3.options[2].meaning` | 1月以降 = since January; 着実に伸びています = has grown steadily. |  |  | 1月以降 = sejak Januari; 着実に伸びています = berkembang dengan stabil. |
+| `jbn-e3.options[3].meaning` | 増えます = will rise; from January up to now needs 増えています. |  |  | 増えます = akan naik; dari Januari hingga kini memerlukan 増えています. |
+| `jbn-e3.options[3].note` | For a change up to now, use 〜ている: 1月から売上が増えています. |  |  | Untuk perubahan hingga kini, gunakan 〜ている: 1月から売上が増えています. |
+| `jbn-e4.options[1].meaning` | 約 = about; it goes before the number: 約1,000人. |  |  | 約 = kira-kira; ia diletakkan sebelum nombor: 約1,000人. |
+| `jbn-e4.options[1].note` | 約 goes before the number: 約1,000人. ほど or ぐらい go after it. |  |  | 約 diletakkan sebelum nombor: 約1,000人. ほど atau ぐらい selepasnya. |
+| `jbn-e4.options[2].meaning` | 約1,000人 = about 1,000 people; 約 before the number. |  |  | 約1,000人 = kira-kira 1,000 orang; 約 sebelum nombor. |
+| `jbn-e4.options[3].meaning` | 1,000人強 = just over 1,000; 強 after the number means a little more. |  |  | 1,000人強 = lebih sedikit daripada 1,000; 強 selepas nombor bermaksud lebih sedikit. |
+| `jbn-e5.options[1].meaning` | 実績 = actual results; the word for real figures in a report. |  |  | 実績 = keputusan sebenar; perkataan untuk angka sebenar dalam laporan. |
+| `jbn-e5.options[2].meaning` | 4月と比べて = compared with April; と marks what you compare with. |  |  | 4月と比べて = berbanding April; と menandakan perkara yang dibandingkan. |
+| `jbn-e5.options[3].meaning` | 減らしました = reduced something; with が and no doer, use 減りました. |  |  | 減らしました = mengurangkan sesuatu; dengan が dan tanpa pelaku, gunakan 減りました. |
+| `jbn-e5.options[3].note` | The number fell by itself, so use 減る: 返品の数が大きく減りました. 減らす needs a doer. |  |  | Bilangan itu turun dengan sendiri, jadi gunakan 減る: 返品の数が大きく減りました. 減らす memerlukan pelaku. |
+| `jbn-e5.options[4].meaning` | 全体として = overall; sums up the whole month. |  |  | 全体として = secara keseluruhan; merumuskan sebulan itu. |
+| `jbn-e5.l1` | Malay turun and menurunkan share one root, so 減る and 減らす are easy to swap. With が and no doer, use 減る. |  |  | Bahasa Melayu turun dan menurunkan berkongsi satu kata dasar, jadi 減る dan 減らす mudah tertukar. Dengan が dan tanpa pelaku, gunakan 減る. |
+
+## focus (ja): lessons/ja-biz-team-presentation
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ja-biz-team-presentation.title` | Team presentation: parts, timing, rehearsal | チームのプレゼン：担当・時間・リハーサル |  | Pembentangan pasukan: bahagian, masa, latihan |
+| `ja-biz-team-presentation.summary` | Plan a team presentation in Japanese: divide the parts, agree the timing, arrange a rehearsal with a fall-back, and cope when a teammate drops out. Set at a Japanese company's office in Kuala Lumpur. | 日本語でチームのプレゼンを計画します。担当を分け、時間を決め、代案つきでリハーサルを手配し、メンバーが抜けたときにも対応します。舞台はクアラルンプールにある日系企業のオフィスです。 |  | Rancang pembentangan pasukan dalam bahasa Jepun: bahagikan bahagian, tetapkan masa, atur latihan dengan pelan alternatif, dan tangani apabila seorang ahli tidak dapat hadir. Latarnya pejabat syarikat Jepun di Kuala Lumpur. |
+| `ja-biz-team-presentation.goal` | Plan a team presentation in Japanese: divide the parts, agree the timing and a rehearsal, and make a new plan with 〜たら and そうでなければ when a teammate drops out. |  |  | Merancang pembentangan pasukan dalam bahasa Jepun: bahagikan bahagian, tetapkan masa dan latihan, dan buat pelan baharu dengan 〜たら dan そうでなければ apabila seorang ahli tidak dapat hadir. |
+| `warmup.intro` | Talk about presentations you give with a team. Then two quick pairs and one message with a slip. |  |  | Bercakap tentang pembentangan yang anda buat bersama pasukan. Kemudian dua pasangan pantas dan satu mesej yang ada kesilapan. |
+| `warmup.teacher` | Ask two or three learners who prepares the slides in their team. Note one real rehearsal problem to come back to in the freer part. |  |  | Tanya dua atau tiga pelajar siapa yang menyediakan slaid dalam pasukan mereka. Catat satu masalah latihan sebenar untuk digunakan dalam bahagian bebas. |
+| `jbt-w1.task` | Presentations with your team. Answer the three questions with examples. |  |  | Pembentangan bersama pasukan anda. Jawab tiga soalan dengan contoh. |
+| `jbt-l01.options[1].meaning` | 会議室Bで = in meeting room B; で marks the place where an action happens. |  |  | 会議室Bで = di bilik mesyuarat B; で menandakan tempat sesuatu perbuatan berlaku. |
+| `jbt-l01.options[2].meaning` | 会議室Bに ≠ the place of an action; に marks where something is or goes. |  |  | 会議室Bに ≠ tempat perbuatan; に menandakan tempat sesuatu berada atau dituju. |
+| `jbt-l01.options[2].note` | 練習する is an action, so its place takes で: 会議室Bで練習します. に is for where something is or goes. |  |  | 練習する ialah perbuatan, jadi tempatnya menggunakan で: 会議室Bで練習します. に untuk tempat sesuatu berada atau dituju. |
+| `jbt-l02.options[1].meaning` | 送っていただけますか = could you kindly send; a polite request that suits a senior colleague. |  |  | 送っていただけますか = boleh tolong hantar; permintaan sopan yang sesuai untuk rakan sekerja yang lebih senior. |
+| `jbt-l02.options[2].meaning` | 送って = send it (a casual order); fine with friends, too blunt for a senior colleague. |  |  | 送って = hantar (arahan santai); sesuai dengan kawan, terlalu kasar untuk rakan sekerja senior. |
+| `jbt-l02.options[2].note` | Good casual Japanese, but a bare て-form order sounds rude to a senior. Ask instead: 送っていただけますか. |  |  | Bahasa Jepun santai yang betul, tetapi arahan bentuk て sahaja kedengaran biadab kepada senior. Minta: 送っていただけますか. |
+| `jbt-l03.options[1].meaning` | 6時まで = until six; まで marks how long something goes on. |  |  | 6時まで = sehingga pukul enam; まで menandakan berapa lama sesuatu berterusan. |
+| `jbt-l03.options[2].meaning` | 始めませんか = shall we start; a soft suggestion that leaves the choice to others. |  |  | 始めませんか = bagaimana kalau kita mula; cadangan lembut yang membiarkan orang lain memilih. |
+| `jbt-l03.options[3].meaning` | 参加してもいいですか = may I join; もいい needs the て-form before it. |  |  | 参加してもいいですか = bolehkah saya sertai; もいい memerlukan bentuk て sebelumnya. |
+| `jbt-l03.options[3].note` | To ask permission, use the て-form: 参加してもいいですか. The dictionary form 参加する cannot go before もいい. |  |  | Untuk meminta kebenaran, gunakan bentuk て: 参加してもいいですか. Bentuk kamus 参加する tidak boleh diletakkan sebelum もいい. |
+| `jbt-l03.options[4].meaning` | 送ります = I will send; the ます form also covers the future. |  |  | 送ります = saya akan hantar; bentuk ます juga merangkumi masa depan. |
+| `jbt-l03.l1` | Malay boleh goes before a verb that never changes (boleh saya sertai). Japanese changes the verb itself: 参加して + もいいですか. |  |  | Boleh dalam bahasa Melayu diletakkan sebelum kata kerja yang tidak berubah (boleh saya sertai). Bahasa Jepun mengubah kata kerja itu sendiri: 参加して + もいいですか. |
+| `input.intro` | Listen to Aisyah plan a rehearsal with Tanaka and Yuki. Notice the highlighted phrases, then check what you noticed. |  |  | Dengar Aisyah merancang latihan bersama Tanaka dan Yuki. Perhatikan frasa yang ditonjolkan, kemudian semak apa yang anda perasan. |
+| `input.teacher` | Play the conversation (P). Ask: what is Aisyah's fall-back if the room is closed? What happens to Yuki's part? |  |  | Mainkan perbualan (P). Tanya: apakah pelan alternatif Aisyah jika bilik ditutup? Apa jadi pada bahagian Yuki? |
+| `jbt-m1.title` | Planning a rehearsal at Aozora Electronics | アオゾラ電子でリハーサルの計画 |  | Merancang latihan di Aozora Electronics |
+| `jbt-m1.points[1]` | Suggest, then offer a fall-back: 〜しませんか, then オンラインでどうでしょうか. |  |  | Cadangkan, kemudian tawarkan pelan alternatif: 〜しませんか, kemudian オンラインでどうでしょうか. |
+| `jbt-m1.points[2]` | 〜たら means 'if': the た-form plus ら, even for the future: 録画したら, 見つからなかったら. |  |  | 〜たら bermaksud 'jika': bentuk た ditambah ら, walaupun untuk masa depan: 録画したら, 見つからなかったら. |
+| `jbt-m1.points[3]` | そうでなければ means 'otherwise' (if not). It starts the next sentence. |  |  | そうでなければ bermaksud 'jika tidak'. Ia memulakan ayat seterusnya. |
+| `jbt-m1.points[4]` | A deadline takes までに (by); まで alone means until: 水曜日までに送る, 6時まで仕事. |  |  | Tarikh akhir menggunakan までに (selewat-lewatnya); まで sahaja bermaksud sehingga: 水曜日までに送る, 6時まで仕事. |
+| `jbt-m1.points[5]` | Share time with a counter and ずつ: 一人2分ずつ, two minutes each. |  |  | Bahagikan masa dengan penjodoh bilangan dan ずつ: 一人2分ずつ, dua minit setiap orang. |
+| `jbt-m1.points[6]` | The room closes by itself: 会議室が閉まる. 閉める is when someone closes it. |  |  | Bilik itu tutup dengan sendirinya: 会議室が閉まる. 閉める digunakan apabila seseorang menutupnya. |
+| `jbt-l04.options[1].meaning` | オンラインでどうですか = how about online; a simple, friendly suggestion. |  |  | オンラインでどうですか = bagaimana kalau dalam talian; cadangan yang mudah dan mesra. |
+| `jbt-l04.options[2].meaning` | 代わりに = instead; it names the other plan after the たら condition. |  |  | 代わりに = sebagai ganti; ia menamakan rancangan lain selepas syarat たら. |
+| `jbt-l04.options[3].meaning` | そうしないと = if we don't; it names the risk of not acting now. |  |  | そうしないと = jika kita tidak berbuat begitu; ia menamakan risiko jika tidak bertindak sekarang. |
+| `jbt-l04.options[4].meaning` | 閉まります = closes (by itself); 閉めます needs someone who closes it. |  |  | 閉まります = tutup (dengan sendirinya); 閉めます memerlukan orang yang menutupnya. |
+| `jbt-l04.options[4].note` | The room closes by itself, so use the intransitive verb: 会議室が閉まります. 閉めます means someone closes it. |  |  | Bilik itu tutup dengan sendirinya, jadi gunakan kata kerja tak transitif: 会議室が閉まります. 閉めます bermaksud seseorang menutupnya. |
+| `jbt-l05.options[1].meaning` | 送ってくれたら = if someone sends them (for us); たら joins the past form. |  |  | 送ってくれたら = jika seseorang menghantarnya (untuk kita); たら disambung pada bentuk lampau. |
+| `jbt-l05.options[2].meaning` | くれたら = the た-form plus ら; くれるたら wrongly adds ら to the dictionary form. |  |  | くれたら = bentuk た ditambah ら; くれるたら salah kerana ら ditambah pada bentuk kamus. |
+| `jbt-l05.options[2].note` | たら joins the た-form: 送ってくれた + ら = 送ってくれたら. The dictionary form くれる cannot take ら. |  |  | たら disambung pada bentuk た: 送ってくれた + ら = 送ってくれたら. Bentuk kamus くれる tidak boleh menerima ら. |
+| `jbt-l06.options[1].meaning` | 5時までに = no later than five; まで alone means going on until five. |  |  | 5時までに = selewat-lewatnya pukul lima; まで sahaja bermaksud berterusan sehingga pukul lima. |
+| `jbt-l06.options[1].note` | For a deadline use までに (by). まで alone means the sending goes on until five. |  |  | Untuk tarikh akhir, gunakan までに (selewat-lewatnya). まで sahaja bermaksud penghantaran berterusan sehingga pukul lima. |
+| `jbt-l06.options[2].meaning` | までに = by; the usual way to give a deadline. |  |  | までに = selewat-lewatnya; cara biasa untuk memberi tarikh akhir. |
+| `jbt-l06.options[3].meaning` | 遅くとも = at the latest; a firm but polite deadline, with humble お送りします. |  |  | 遅くとも = paling lewat; tarikh akhir yang tegas tetapi sopan, dengan お送りします yang merendah diri. |
+| `jbt-l07.options[1].meaning` | 〜ですね = so it's ...; checking the plan back with the group. |  |  | 〜ですね = jadi ...; menyemak semula rancangan dengan kumpulan. |
+| `jbt-l07.options[2].meaning` | 決まり次第 = as soon as it is decided; the ます-stem plus 次第. |  |  | 決まり次第 = sebaik sahaja diputuskan; pangkal ます ditambah 次第. |
+| `jbt-l07.options[3].meaning` | 大阪本社 = the Osaka head office; the place name comes before 本社. |  |  | 大阪本社 = ibu pejabat Osaka; nama tempat diletakkan sebelum 本社. |
+| `jbt-l07.options[3].note` | In Japanese the describing word comes first: 大阪本社 or 大阪の本社, not 本社大阪. |  |  | Dalam bahasa Jepun, perkataan yang menerangkan diletakkan dahulu: 大阪本社 atau 大阪の本社, bukan 本社大阪. |
+| `jbt-l07.options[4].meaning` | 時間を計る = time it (measure how long); もらえますか asks a favour. |  |  | 時間を計る = mengukur masa; もらえますか meminta pertolongan. |
+| `jbt-l07.l1` | Malay puts the describing word after the noun: ibu pejabat Osaka. Japanese puts it first: 大阪本社. |  |  | Bahasa Melayu meletakkan perkataan yang menerangkan selepas kata nama: ibu pejabat Osaka. Bahasa Jepun meletakkannya dahulu: 大阪本社. |
+| `controlled.intro` | Eighteen short items: dividing the parts, timing, rehearsing and what to do when a teammate drops out. Read every explanation, even when you are right. |  |  | Lapan belas soalan ringkas: membahagi bahagian, masa, latihan dan apa yang perlu dibuat apabila ahli pasukan tidak dapat hadir. Baca setiap penerangan, walaupun anda betul. |
+| `controlled.teacher` | After each "too blunt" answer, ask the room for a softer version before you reveal the fix. Pause at the までに and たら items and ask for one real example from work. |  |  | Selepas setiap jawapan "terlalu terus terang", minta kelas cadangkan versi yang lebih lembut sebelum menunjukkan pembetulan. Pada soalan までに dan たら, minta satu contoh sebenar daripada tempat kerja. |
+| `jbt-l08.options[1].meaning` | 〜は私が = as for X, I (do it); は shows the part, が shows who. |  |  | 〜は私が = bagi X, saya (yang buat); は menunjukkan bahagian, が menunjukkan siapa. |
+| `jbt-l08.options[2].meaning` | お願いできますか = could I ask you (to take it); a polite request to a colleague. |  |  | お願いできますか = bolehkah saya minta anda (ambil); permintaan sopan kepada rakan sekerja. |
+| `jbt-l08.options[3].meaning` | お任せしてもいいでしょうか = may I leave it to you; gives a reason, then asks softly. |  |  | お任せしてもいいでしょうか = bolehkah saya serahkan kepada anda; memberi sebab, kemudian meminta dengan lembut. |
+| `jbt-l08.options[4].meaning` | ラヴィさんが = Ravi (does it); the person doing the job takes が, not を. |  |  | ラヴィさんが = Ravi (yang buat); orang yang melakukan tugas menggunakan が, bukan を. |
+| `jbt-l08.options[4].note` | The person who takes the part is the subject: ラヴィさんが担当します. を marks the thing handled, not the person. |  |  | Orang yang mengambil bahagian itu ialah subjek: ラヴィさんが担当します. を menandakan perkara yang dikendalikan, bukan orangnya. |
+| `jbt-l09.options[1].meaning` | 作ってもらえますか = could you make; a friendly request between colleagues. |  |  | 作ってもらえますか = boleh tolong buat; permintaan mesra antara rakan sekerja. |
+| `jbt-l09.options[2].meaning` | 作りなさい = make it (an order, like a teacher to a child); far too strong for a colleague. |  |  | 作りなさい = buat (arahan, seperti guru kepada kanak-kanak); terlalu keras untuk rakan sekerja. |
+| `jbt-l09.options[2].note` | なさい is how a parent or teacher gives orders. To a colleague, ask: 作ってもらえますか. |  |  | なさい ialah cara ibu bapa atau guru memberi arahan. Kepada rakan sekerja, minta: 作ってもらえますか. |
+| `jbt-l10.options[1].meaning` | 2分 = two minutes; time takes the counter 分, not 〜つ. |  |  | 2分 = dua minit; masa menggunakan penjodoh bilangan 分, bukan 〜つ. |
+| `jbt-l10.options[1].note` | Minutes take the counter 分: 一人2分ずつ. 〜つ counts things, not time. |  |  | Minit menggunakan penjodoh bilangan 分: 一人2分ずつ. 〜つ membilang benda, bukan masa. |
+| `jbt-l10.options[2].meaning` | 一人2分ずつ = two minutes for each person; ずつ shares the time out. |  |  | 一人2分ずつ = dua minit untuk setiap orang; ずつ membahagikan masa. |
+| `jbt-l10.options[3].meaning` | 設けます = we will set aside; a formal way to plan the time. |  |  | 設けます = kami akan peruntukkan; cara formal merancang masa. |
+| `jbt-l11.options[1].meaning` | 話せばいいですか = should I speak; 〜ばいい asks what is best. |  |  | 話せばいいですか = patutkah saya bercakap; 〜ばいい bertanya apa yang terbaik. |
+| `jbt-l11.options[2].meaning` | 全体で = in total; で marks the whole that the time covers. |  |  | 全体で = secara keseluruhan; で menandakan keseluruhan yang diliputi masa itu. |
+| `jbt-l11.options[3].meaning` | 伝えられていますか = have we been told; a careful question about a limit from above. |  |  | 伝えられていますか = adakah kita sudah dimaklumkan; soalan berhati-hati tentang had daripada pihak atasan. |
+| `jbt-l11.options[4].meaning` | おっしゃっていましたか = did he say (respectful); 申す is humble, only for your own side. |  |  | おっしゃっていましたか = adakah beliau berkata (hormat); 申す merendah diri, hanya untuk pihak sendiri. |
+| `jbt-l11.options[4].note` | Raise a head-office manager's words with respectful おっしゃる. Humble 申す is for yourself and your own side. |  |  | Tinggikan kata-kata pengurus ibu pejabat dengan おっしゃる yang hormat. 申す yang merendah diri untuk diri sendiri dan pihak sendiri. |
+| `jbt-l12.options[1].meaning` | ご相談してもよろしいでしょうか = may I consult you; humble ご〜する for your own action. |  |  | ご相談してもよろしいでしょうか = bolehkah saya berbincang dengan tuan; ご〜する merendah diri untuk perbuatan sendiri. |
+| `jbt-l12.options[2].meaning` | ご相談になる = respectful, for someone else's action; for your own, say ご相談する. |  |  | ご相談になる = bentuk hormat, untuk perbuatan orang lain; untuk diri sendiri, sebut ご相談する. |
+| `jbt-l12.options[2].note` | ご〜になる raises the other person, so it cannot describe your own action. Use humble ご相談してもよろしいでしょうか. |  |  | ご〜になる meninggikan orang lain, jadi tidak boleh digunakan untuk perbuatan sendiri. Gunakan ご相談してもよろしいでしょうか. |
+| `jbt-l13.options[1].meaning` | 閉まるので = because it closes; ので gives a calm reason. |  |  | 閉まるので = kerana ia tutup; ので memberi sebab dengan tenang. |
+| `jbt-l13.options[2].meaning` | 12枚 = twelve (flat things); slides and sheets take 枚, not 個. |  |  | 12枚 = dua belas (benda nipis); slaid dan helaian kertas menggunakan 枚, bukan 個. |
+| `jbt-l13.options[2].note` | Flat things such as slides and sheets of paper take 枚: 12枚. 個 is for small solid objects. |  |  | Benda nipis seperti slaid dan helaian kertas menggunakan 枚: 12枚. 個 untuk objek kecil yang padat. |
+| `jbt-l13.options[3].meaning` | 前もって = in advance; so others can check before the rehearsal. |  |  | 前もって = lebih awal; supaya orang lain boleh menyemak sebelum latihan. |
+| `jbt-l13.options[4].meaning` | 確認できます = I can check; the potential form of 確認する. |  |  | 確認できます = saya boleh semak; bentuk keupayaan bagi 確認する. |
+| `jbt-l13.l1` | Malay counts most things with buah (dua buah), so 個 feels like a safe default. Japanese picks by shape: slides take 枚. |  |  | Bahasa Melayu membilang kebanyakan benda dengan buah (dua buah), jadi 個 terasa selamat. Bahasa Jepun memilih mengikut bentuk: slaid menggunakan 枚. |
+| `jbt-l14.options[1].meaning` | 使って、書いてください = use, then write; the て-form joins two steps in one request. |  |  | 使って、書いてください = guna, kemudian tulis; bentuk て menyambung dua langkah dalam satu permintaan. |
+| `jbt-l14.options[2].meaning` | 書けば = if you write; ば gives the condition that makes it fine. |  |  | 書けば = jika anda tulis; ば memberi syarat yang menjadikannya boleh. |
+| `jbt-l14.options[3].meaning` | 代用して = use as a substitute; 明記 means stating it clearly in writing. |  |  | 代用して = guna sebagai ganti; 明記 bermaksud menyatakannya dengan jelas secara bertulis. |
+| `jbt-l14.options[4].meaning` | 先月の数字 = last month's figures; the describing word comes before the noun. |  |  | 先月の数字 = angka bulan lepas; perkataan yang menerangkan diletakkan sebelum kata nama. |
+| `jbt-l14.options[4].note` | The describing word comes first: 先月の数字. Malay order (angka bulan lepas) gives 数字の先月, which makes no sense here. |  |  | Perkataan yang menerangkan diletakkan dahulu: 先月の数字. Susunan Melayu (angka bulan lepas) menghasilkan 数字の先月, yang tidak bermakna di sini. |
+| `jbt-l15.options[1].meaning` | 今日中に = some time today; a clear time, asked as a favour. |  |  | 今日中に = dalam hari ini; masa yang jelas, diminta sebagai pertolongan. |
+| `jbt-l15.options[2].meaning` | 今すぐ送ってください = send it right now; correct, but too pushy for a colleague. |  |  | 今すぐ送ってください = hantar sekarang juga; betul, tetapi terlalu mendesak untuk rakan sekerja. |
+| `jbt-l15.options[2].note` | Correct, but naming the delay and demanding 今すぐ sounds harsh. Start with すみません and ask: 送ってもらえますか. |  |  | Betul, tetapi menyebut kelewatan dan mendesak 今すぐ kedengaran kasar. Mulakan dengan すみません dan minta: 送ってもらえますか. |
+| `jbt-l16.options[1].meaning` | ところに気がつく = notice the parts; 気がつく takes に, not を. |  |  | ところに気がつく = perasan bahagian itu; 気がつく menggunakan に, bukan を. |
+| `jbt-l16.options[1].note` | 気がつく marks what you notice with に: わかりにくいところに気がついたら. It does not take を. |  |  | 気がつく menandakan perkara yang diperasan dengan に: わかりにくいところに気がついたら. Ia tidak menggunakan を. |
+| `jbt-l16.options[2].meaning` | 教えてもらえますか = could you tell me; a simple request for feedback. |  |  | 教えてもらえますか = boleh beritahu saya; permintaan mudah untuk maklum balas. |
+| `jbt-l16.options[3].meaning` | 気がついたら = if you notice; に marks the thing noticed. |  |  | 気がついたら = jika anda perasan; に menandakan perkara yang diperasan. |
+| `jbt-l17.options[1].meaning` | 時間を計る = measure the time; the usual phrase for timing a talk. |  |  | 時間を計る = mengukur masa; frasa biasa untuk mengukur masa ucapan. |
+| `jbt-l17.options[2].meaning` | 計ってもらってもいいですか = is it OK if you time me; a softer request. |  |  | 計ってもらってもいいですか = bolehkah anda ukur masa saya; permintaan yang lebih lembut. |
+| `jbt-l17.options[3].meaning` | いただけると助かります = it would help if you could; a very polite request. |  |  | いただけると助かります = sangat membantu jika anda boleh; permintaan yang sangat sopan. |
+| `jbt-l17.options[4].meaning` | 計って = the て-form of 計る; 計りて is not a Japanese form. |  |  | 計って = bentuk て bagi 計る; 計りて bukan bentuk bahasa Jepun. |
+| `jbt-l17.options[4].note` | 計る is a u-verb, so its て-form is 計って. Do not add て to the ます-stem 計り. |  |  | 計る ialah kata kerja kumpulan u, jadi bentuk てnya 計って. Jangan tambah て pada pangkal ます 計り. |
+| `jbt-l18.options[1].meaning` | 水曜日までに = by Wednesday; までに gives the deadline. |  |  | 水曜日までに = selewat-lewatnya hari Rabu; までに memberi tarikh akhir. |
+| `jbt-l18.options[2].meaning` | まだ送っていません = have not sent yet; 'not yet' takes 〜ていません. |  |  | まだ送っていません = belum hantar lagi; 'belum' menggunakan 〜ていません. |
+| `jbt-l18.options[2].note` | For 'not yet', use まだ + 〜ていません: まだ送っていません. まだ送りませんでした sounds like a closed past event. |  |  | Untuk 'belum', gunakan まだ + 〜ていません: まだ送っていません. まだ送りませんでした kedengaran seperti peristiwa lampau yang sudah selesai. |
+| `jbt-l18.options[3].meaning` | 7時から = from seven; から marks the starting time. |  |  | 7時から = mulai pukul tujuh; から menandakan masa mula. |
+| `jbt-l18.options[4].meaning` | 持ってきて = bring (it here); 持ってくる means take something with you and come. |  |  | 持ってきて = bawa (ke sini); 持ってくる bermaksud membawa sesuatu sambil datang. |
+| `jbt-l18.l1` | Malay belum looks like a past negative, so speakers say まだ送りませんでした. Japanese uses まだ + 〜ていません: the state still holds. |  |  | Belum dalam bahasa Melayu kelihatan seperti nafi lampau, jadi penutur menyebut まだ送りませんでした. Bahasa Jepun menggunakan まだ + 〜ていません: keadaan itu masih berterusan. |
+| `jbt-l19.options[1].meaning` | していただけないでしょうか = could you possibly make it; a soft request to a superior. |  |  | していただけないでしょうか = bolehkah tuan jadikannya; permintaan lembut kepada orang atasan. |
+| `jbt-l19.options[2].meaning` | 6時はできません = I can't do six; correct, but a bare no is too blunt for a superior. |  |  | 6時はできません = saya tidak boleh pukul enam; betul, tetapi penolakan terus terlalu kasar untuk orang atasan. |
+| `jbt-l19.options[2].note` | Correct, but a flat いいえ to your section head sounds cold. Apologise, give the reason and suggest another time. |  |  | Betul, tetapi いいえ yang terus kepada ketua seksyen kedengaran dingin. Minta maaf, beri sebab dan cadangkan masa lain. |
+| `jbt-l20.options[1].meaning` | だめなら = if that doesn't work; a simple, spoken 'otherwise'. |  |  | だめなら = kalau tidak boleh; 'jika tidak' yang mudah dalam percakapan. |
+| `jbt-l20.options[2].meaning` | そうでなければ = otherwise; it starts the fall-back sentence. |  |  | そうでなければ = jika tidak; ia memulakan ayat pelan alternatif. |
+| `jbt-l20.options[3].meaning` | さもないと = or else; a formal word that names the risk of waiting. |  |  | さもないと = jika tidak; perkataan formal yang menamakan risiko menunggu. |
+| `jbt-l20.options[4].meaning` | 空いていたら = if it is free; a room being free uses intransitive 空く. |  |  | 空いていたら = jika ia kosong; bilik yang kosong menggunakan 空く yang tak transitif. |
+| `jbt-l20.options[4].note` | A free room is 空いている (intransitive 空く). 空ける means someone makes it free, and needs を. |  |  | Bilik yang kosong ialah 空いている (空く tak transitif). 空ける bermaksud seseorang mengosongkannya, dan memerlukan を. |
+| `jbt-l21.options[1].meaning` | 本社 = head office; ヘッドオフィス looks English but Japanese offices do not use it. |  |  | 本社 = ibu pejabat; ヘッドオフィス nampak seperti bahasa Inggeris tetapi tidak digunakan di pejabat Jepun. |
+| `jbt-l21.options[1].note` | Japanese offices say 本社 for head office. ヘッドオフィス looks like English but is not the word they use. |  |  | Pejabat Jepun menyebut 本社 untuk ibu pejabat. ヘッドオフィス kelihatan seperti bahasa Inggeris tetapi bukan perkataan yang digunakan. |
+| `jbt-l21.options[2].meaning` | 本社との会議 = a meeting with head office; との joins the partner to the noun. |  |  | 本社との会議 = mesyuarat dengan ibu pejabat; との menyambung pihak lain kepada kata nama. |
+| `jbt-l21.options[3].meaning` | 先約 = an earlier appointment; あいにく softens the refusal. |  |  | 先約 = janji temu yang lebih awal; あいにく melembutkan penolakan. |
+| `jbt-l22.options[1].meaning` | パートを録画して = record your part; the thing recorded takes を. |  |  | パートを録画して = rakam bahagian anda; perkara yang dirakam menggunakan を. |
+| `jbt-l22.options[2].meaning` | パートを録画する = record the part; に録画 means recording onto something, like a disc. |  |  | パートを録画する = rakam bahagian itu; に録画 bermaksud merakam ke atas sesuatu, seperti cakera. |
+| `jbt-l22.options[2].note` | What you record takes を: パートを録画して. に would mean the medium you record onto. |  |  | Perkara yang dirakam menggunakan を: パートを録画して. に bermaksud medium tempat rakaman dibuat. |
+| `jbt-l23.options[1].meaning` | 私が担当します = I will take it on; が shows who takes the part. |  |  | 私が担当します = saya akan ambil alih; が menunjukkan siapa yang mengambil bahagian itu. |
+| `jbt-l23.options[2].meaning` | 再生します = play (a recording); プレイ is for games and sports, not videos. |  |  | 再生します = mainkan (rakaman); プレイ untuk permainan dan sukan, bukan video. |
+| `jbt-l23.options[2].note` | To play a recording, say 再生します or 流します. プレイ is used for games and sport. |  |  | Untuk memainkan rakaman, sebut 再生します atau 流します. プレイ digunakan untuk permainan dan sukan. |
+| `jbt-l23.options[3].meaning` | 場合は = in the case that; a formal way to set out a fall-back. |  |  | 場合は = sekiranya; cara formal untuk menyatakan pelan alternatif. |
+| `jbt-l23.options[4].meaning` | お願いできますか = could I ask you; hands over a part politely. |  |  | お願いできますか = bolehkah saya minta; menyerahkan bahagian dengan sopan. |
+| `jbt-l23.l1` | English play and Malay mainkan both cover videos, so プレイ feels right. Japanese uses 再生する for recordings. |  |  | Play dalam bahasa Inggeris dan mainkan dalam bahasa Melayu merangkumi video, jadi プレイ terasa betul. Bahasa Jepun menggunakan 再生する untuk rakaman. |
+| `jbt-l24.options[1].meaning` | メモを取る = take notes; a useful job during the rehearsal. |  |  | メモを取る = mencatat nota; tugas berguna semasa latihan. |
+| `jbt-l24.options[2].meaning` | もらえませんか = could you possibly; the negative question makes the request softer. |  |  | もらえませんか = bolehkah anda; soalan nafi menjadikan permintaan lebih lembut. |
+| `jbt-l24.options[3].meaning` | 分担します = we will share it out; explains how the others cover the gap. |  |  | 分担します = kami akan bahagikan; menerangkan bagaimana yang lain mengisi kekosongan. |
+| `jbt-l24.options[4].meaning` | 作って = make it (a casual order); grammatical, but it sounds like a command. |  |  | 作って = buat (arahan santai); tatabahasanya betul, tetapi kedengaran seperti perintah. |
+| `jbt-l24.options[4].note` | Correct casual Japanese, but a bare て-form tells the person what to do. Offer it: 配布資料の準備をお願いできますか. |  |  | Bahasa Jepun santai yang betul, tetapi bentuk て sahaja menyuruh orang itu. Tawarkan: 配布資料の準備をお願いできますか. |
+| `jbt-l25.options[1].meaning` | 回すのはいかがでしょうか = how about moving it; a soft suggestion to a superior. |  |  | 回すのはいかがでしょうか = bagaimana kalau dipindahkan; cadangan lembut kepada orang atasan. |
+| `jbt-l25.options[2].meaning` | 間違っています = is wrong; correct Japanese, but telling a superior so is too direct. |  |  | 間違っています = salah; bahasa Jepun yang betul, tetapi terlalu terus terang kepada orang atasan. |
+| `jbt-l25.options[2].note` | Correct, but telling your section head the order is wrong sounds rude. Suggest instead: 〜のはいかがでしょうか. |  |  | Betul, tetapi memberitahu ketua seksyen bahawa susunannya salah kedengaran biadab. Cadangkan: 〜のはいかがでしょうか. |
+| `freer.intro` | Now speak for longer: plan a rehearsal with a fall-back, then solve a problem when a teammate cannot join. Use the questions as a guide. |  |  | Sekarang bercakap lebih lama: rancang latihan dengan pelan alternatif, kemudian selesaikan masalah apabila ahli pasukan tidak dapat hadir. Gunakan soalan sebagai panduan. |
+| `freer.teacher` | Pairs: one is Aisyah (needs a rehearsal), one is Tanaka (works until six, has the slides). Swap roles for the second task. Listen for one good たら … そうでなければ to share. |  |  | Berpasangan: seorang menjadi Aisyah (perlukan latihan), seorang menjadi Tanaka (bekerja hingga pukul enam, ada slaid). Tukar peranan untuk tugasan kedua. Dengar satu contoh たら … そうでなければ yang baik untuk dikongsi. |
+| `jbt-f1.task` | You organise a team rehearsal before Friday, but the room closes early and you work until six. Agree a plan with a Japanese colleague, with a fall-back, and say who sends what by when. |  |  | Anda mengatur latihan pasukan sebelum hari Jumaat, tetapi bilik tutup awal dan anda bekerja hingga pukul enam. Persetujui rancangan dengan rakan sekerja Jepun, dengan pelan alternatif, dan nyatakan siapa menghantar apa dan bila. |
+| `jbt-f2.options[1].meaning` | ケンさんのパート = Ken's part; the owner comes before の, the reverse of Malay order. |  |  | ケンさんのパート = bahagian Ken; pemilik diletakkan sebelum の, terbalik daripada susunan Melayu. |
+| `jbt-f2.options[1].note` | The owner comes first: ケンさんのパート. Malay order (bahagian Ken) gives パートのケンさん, 'Ken of the part'. |  |  | Pemilik diletakkan dahulu: ケンさんのパート. Susunan Melayu (bahagian Ken) menghasilkan パートのケンさん, 'Ken bahagian itu'. |
+| `jbt-f2.options[2].meaning` | 届いたら = if it arrives; 改善点 means a point to improve. |  |  | 届いたら = jika ia sampai; 改善点 bermaksud perkara yang boleh diperbaiki. |
+| `jbt-f2.options[3].meaning` | そうすれば = if we do that; it links the plan to its result. |  |  | そうすれば = jika kita berbuat begitu; ia menghubungkan rancangan dengan hasilnya. |
+| `jbt-f3.task` | One member cannot join the online rehearsal. Give them a useful part before the rehearsal, and explain the new plan to the group, with one condition and one fall-back. |  |  | Seorang ahli tidak dapat menyertai latihan dalam talian. Beri mereka tugas berguna sebelum latihan, dan terangkan rancangan baharu kepada kumpulan, dengan satu syarat dan satu pelan alternatif. |
+| `jbt-f4.options[1].meaning` | オンラインで = online (the way you meet); で marks the means, not に. |  |  | オンラインで = dalam talian (cara bertemu); で menandakan cara, bukan に. |
+| `jbt-f4.options[1].note` | オンライン is the way you meet, so it takes で: オンラインで会いましょう. に would mark a place you go into. |  |  | オンライン ialah cara bertemu, jadi ia menggunakan で: オンラインで会いましょう. に menandakan tempat yang dituju. |
+| `jbt-f4.options[2].meaning` | 読んでおいてください = please read it beforehand; 〜ておく means doing it in advance. |  |  | 読んでおいてください = sila baca lebih awal; 〜ておく bermaksud melakukannya terlebih dahulu. |
+| `jbt-f4.options[3].meaning` | 7時で大丈夫でしょうか = is seven all right; asks everyone to confirm softly. |  |  | 7時で大丈夫でしょうか = adakah pukul tujuh sesuai; meminta semua orang mengesahkan dengan lembut. |
+| `wrapup.intro` | Look back at today's rules, then do the five-item exit check. |  |  | Imbas kembali peraturan hari ini, kemudian buat semakan akhir lima soalan. |
+| `wrapup.teacher` | Go back to the real rehearsal problem from the warm-up. Ask the room for a plan with たら and そうでなければ. |  |  | Kembali kepada masalah latihan sebenar daripada bahagian pemanasan. Minta kelas cadangkan rancangan dengan たら dan そうでなければ. |
+| `jbt-m2.title` | Today's five rules | 今日の5つのルール |  | Lima peraturan hari ini |
+| `jbt-m2.points[1]` | Suggest, then give a fall-back: 〜しませんか. そうでなければ / だめなら, 〜. |  |  | Cadangkan, kemudian beri pelan alternatif: 〜しませんか. そうでなければ / だめなら, 〜. |
+| `jbt-m2.points[2]` | 'If' with たら: the た-form plus ら (送ったら, 見つからなかったら). |  |  | 'Jika' dengan たら: bentuk た ditambah ら (送ったら, 見つからなかったら). |
+| `jbt-m2.points[3]` | A deadline takes までに; まで means until: 5時までに送る, 6時まで仕事. |  |  | Tarikh akhir menggunakan までに; まで bermaksud sehingga: 5時までに送る, 6時まで仕事. |
+| `jbt-m2.points[4]` | Action places and online take で; count slides with 枚 and minutes with 分. |  |  | Tempat perbuatan dan dalam talian menggunakan で; bilang slaid dengan 枚 dan minit dengan 分. |
+| `jbt-m2.points[5]` | Ask, don't order: 〜てもらえますか, 〜ていただけますか, not a bare 〜て or なさい. |  |  | Minta, jangan perintah: 〜てもらえますか, 〜ていただけますか, bukan 〜て sahaja atau なさい. |
+| `jbt-e1.options[1].meaning` | 水曜日までに = by Wednesday; までに gives a deadline. |  |  | 水曜日までに = selewat-lewatnya hari Rabu; までに memberi tarikh akhir. |
+| `jbt-e1.options[2].meaning` | 水曜日までに = by Wednesday; まで alone means keep sending until Wednesday. |  |  | 水曜日までに = selewat-lewatnya hari Rabu; まで sahaja bermaksud terus menghantar hingga hari Rabu. |
+| `jbt-e1.options[2].note` | A deadline takes までに: 水曜日までに送ってください. まで alone means the action continues until then. |  |  | Tarikh akhir menggunakan までに: 水曜日までに送ってください. まで sahaja bermaksud perbuatan itu berterusan hingga masa itu. |
+| `jbt-e2.options[1].meaning` | 空いていたら = if it is free; the た-form of 空いている plus ら. |  |  | 空いていたら = jika ia kosong; bentuk た bagi 空いている ditambah ら. |
+| `jbt-e2.options[2].meaning` | 空いていたら = if it is free; ら joins the た-form, not 空いている. |  |  | 空いていたら = jika ia kosong; ら disambung pada bentuk た, bukan 空いている. |
+| `jbt-e2.options[2].note` | たら joins the た-form: 空いていた + ら = 空いていたら. 空いているたら is not a form. |  |  | たら disambung pada bentuk た: 空いていた + ら = 空いていたら. 空いているたら bukan satu bentuk. |
+| `jbt-e3.options[1].meaning` | オンラインで = online; で marks how you meet. |  |  | オンラインで = dalam talian; で menandakan cara bertemu. |
+| `jbt-e3.options[2].meaning` | お送りします = I will send (humble); polite for a message to the team. |  |  | お送りします = saya akan hantar (merendah diri); sopan untuk mesej kepada pasukan. |
+| `jbt-e3.options[3].meaning` | 始まります = starts (by itself); 始めます needs someone who starts it. |  |  | 始まります = bermula (dengan sendirinya); 始めます memerlukan orang yang memulakannya. |
+| `jbt-e3.options[3].note` | The rehearsal starts by itself: リハーサルが始まります. Use 始めます with a person: 私たちが始めます. |  |  | Latihan itu bermula dengan sendirinya: リハーサルが始まります. Gunakan 始めます dengan orang: 私たちが始めます. |
+| `jbt-e4.options[1].meaning` | オンラインで = online; the way you practise takes で, not に. |  |  | オンラインで = dalam talian; cara berlatih menggunakan で, bukan に. |
+| `jbt-e4.options[1].note` | The way you practise takes で: オンラインで練習します. に marks where something is or goes. |  |  | Cara berlatih menggunakan で: オンラインで練習します. に menandakan tempat sesuatu berada atau dituju. |
+| `jbt-e4.options[2].meaning` | したほうがいいです = it is better to do; gives advice. |  |  | したほうがいいです = lebih baik buat; memberi nasihat. |
+| `jbt-e4.options[3].meaning` | よさそうです = seems best; a softer way to give advice. |  |  | よさそうです = nampaknya terbaik; cara lebih lembut memberi nasihat. |
+| `jbt-e5.options[1].meaning` | ありがとうございました = thank you (for what you have done); closes the message. |  |  | ありがとうございました = terima kasih (atas apa yang telah dibuat); menutup mesej. |
+| `jbt-e5.options[2].meaning` | 決まり次第 = as soon as it is decided; humble お送りします. |  |  | 決まり次第 = sebaik sahaja diputuskan; お送りします yang merendah diri. |
+| `jbt-e5.options[3].meaning` | リハーサルをする = hold a rehearsal; 作る means make a thing, not do an event. |  |  | リハーサルをする = mengadakan latihan; 作る bermaksud membuat benda, bukan mengadakan acara. |
+| `jbt-e5.options[3].note` | You do a rehearsal: リハーサルをしましょう. 作る is for making things, such as slides. |  |  | Latihan diadakan dengan する: リハーサルをしましょう. 作る untuk membuat benda, seperti slaid. |
+| `jbt-e5.options[4].meaning` | 録画をありがとう = thank you for the recording; を names what you thank for. |  |  | 録画をありがとう = terima kasih atas rakaman; を menamakan perkara yang disyukuri. |
+| `jbt-e5.l1` | Malay buat covers both make and do (buat latihan), so 作る feels right. Japanese does a rehearsal: リハーサルをする. |  |  | Buat dalam bahasa Melayu merangkumi make dan do (buat latihan), jadi 作る terasa betul. Bahasa Jepun menggunakan する: リハーサルをする. |
+
+## focus (ja): lessons/ja-biz-uncertain-finding
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ja-biz-uncertain-finding.title` | Briefing management on an uncertain finding | 不確かな調査結果を上司に報告する |  | Memberi taklimat kepada pengurusan tentang dapatan yang tidak pasti |
+| `ja-biz-uncertain-finding.summary` | A staff survey at a Japanese plant hints at a problem with the shuttle bus, but the evidence is thin. In Japanese, separate what the data shows from what it suggests, report an objection fairly, and recommend a reversible trial. Set in a Japanese company. | 日本の工場で行った従業員アンケートが送迎バスの問題を示唆していますが、根拠は十分ではありません。日本語で、データが示すことと示唆することを分け、反対意見を公平に伝え、元に戻せる試行を提案します。舞台は日本企業です。 |  | Tinjauan kakitangan di sebuah kilang Jepun membayangkan masalah bas ulang-alik, tetapi buktinya tipis. Dalam bahasa Jepun, asingkan apa yang ditunjukkan data daripada apa yang disarankan, laporkan bantahan dengan adil, dan syorkan percubaan yang boleh dibatalkan. Latarnya sebuah syarikat Jepun. |
+| `ja-biz-uncertain-finding.goal` | Brief a Japanese manager on a survey finding that is not yet certain: separate facts from inferences with 〜そうです, 〜ようです, 〜かもしれません and 〜可能性があります, state the limits, and recommend a reversible trial politely. |  |  | Memberi taklimat kepada pengurus Jepun tentang dapatan tinjauan yang belum pasti: asingkan fakta daripada inferens dengan 〜そうです, 〜ようです, 〜かもしれません dan 〜可能性があります, nyatakan hadnya, dan syorkan percubaan yang boleh dibatalkan dengan sopan. |
+| `warmup.intro` | Talk about survey results you have had to report to managers. Then two quick pairs and one explanation with a slip. |  |  | Bercakap tentang keputusan tinjauan yang pernah anda laporkan kepada pengurus. Kemudian dua pasangan pantas dan satu penerangan yang ada kesilapan. |
+| `warmup.teacher` | Ask two or three learners how they show in Japanese what is certain and what is not. Note one real sentence that sounds too sure and one that sounds too blunt, for the wrap-up. |  |  | Tanya dua atau tiga pelajar bagaimana mereka menunjukkan dalam bahasa Jepun apa yang pasti dan apa yang tidak. Catat satu ayat sebenar yang terlalu yakin dan satu yang terlalu terus terang, untuk bahagian penutup. |
+| `jbu-w1.task` | Survey results and managers. Answer the three questions with examples. |  |  | Keputusan tinjauan dan pengurus. Jawab tiga soalan dengan contoh. |
+| `jbu-l01.options[1].meaning` | 問題だそうです = they say it is a problem; hearsay そうです needs だ after a noun. |  |  | 問題だそうです = katanya ia masalah; そうです (khabar) memerlukan だ selepas kata nama. |
+| `jbu-l01.options[2].meaning` | 問題だそうです = hearsay そうです follows a plain form; after a noun add だ. 問題そう is not a form. |  |  | 問題だそうです = そうです (khabar) mengikut bentuk biasa; selepas kata nama tambah だ. 問題そう bukan bentuk yang betul. |
+| `jbu-l01.options[2].note` | Hearsay そうです follows the plain form, so a noun needs だ: 問題だそうです. 問題そうです is not a form. |  |  | そうです (khabar) mengikut bentuk biasa, jadi kata nama memerlukan だ: 問題だそうです. 問題そうです bukan bentuk yang betul. |
+| `jbu-l02.options[1].meaning` | 多いようです = it seems there are many; ようです presents an impression, not a proven fact. |  |  | 多いようです = nampaknya ramai; ようです memberi tanggapan, bukan fakta yang terbukti. |
+| `jbu-l02.options[2].meaning` | 多いようです = an い-adjective joins ようです directly; の is only for nouns. |  |  | 多いようです = kata sifat い terus disambung dengan ようです; の hanya untuk kata nama. |
+| `jbu-l02.options[2].note` | An い-adjective joins ようです directly: 多いようです. The の is only for nouns: 日勤のようです. |  |  | Kata sifat い terus disambung dengan ようです: 多いようです. の hanya untuk kata nama: 日勤のようです. |
+| `jbu-l03.options[1].meaning` | 今いる社員に = to staff employed now; に marks who it was sent to. |  |  | 今いる社員に = kepada kakitangan yang ada sekarang; に menanda penerimanya. |
+| `jbu-l03.options[2].meaning` | 何人が開いたか = how many opened it; 〜か puts a question inside the sentence. |  |  | 何人が開いたか = berapa orang yang membukanya; 〜か meletakkan soalan di dalam ayat. |
+| `jbu-l03.options[3].meaning` | データにはありません = isn't in the data; ある takes に for where something is, not で. |  |  | データにはありません = tiada dalam data; ある mengambil に untuk tempat sesuatu wujud, bukan で. |
+| `jbu-l03.options[3].note` | With ある, the place where something is takes に: このデータにはありません. で marks where an action happens. |  |  | Dengan ある, tempat sesuatu wujud ditanda dengan に: このデータにはありません. で menanda tempat sesuatu perbuatan berlaku. |
+| `jbu-l03.options[4].meaning` | 反映されていない = not reflected; 〜ている shows the state, まったく makes it 'not at all'. |  |  | 反映されていない = tidak tergambar; 〜ている menunjukkan keadaan, まったく bermaksud 'langsung tidak'. |
+| `jbu-l03.l1` | Malay 'di' marks both where something is and where something happens, so で feels right. With ある and いる, Japanese uses に. |  |  | 'Di' dalam bahasa Melayu menanda tempat sesuatu wujud dan tempat sesuatu berlaku, jadi で nampak betul. Dengan ある dan いる, bahasa Jepun menggunakan に. |
+| `input.intro` | Listen to Aisyah, who wrote the survey report, and her senior colleague Nakamura test the wording of the draft. Notice the highlighted phrases, then check what you noticed. |  |  | Dengar Aisyah, yang menulis laporan tinjauan, dan rakan sekerja kanannya Nakamura menguji perkataan dalam draf. Perhatikan frasa yang ditonjolkan, kemudian semak apa yang anda perasan. |
+| `input.teacher` | Play the conversation (P). Ask: what does the survey show, and what does it only suggest? Why would 「林さんは試行に反対」 misrepresent Hayashi? |  |  | Mainkan perbualan (P). Tanya: apakah yang ditunjukkan tinjauan, dan apakah yang hanya disarankan? Mengapa 「林さんは試行に反対」 memesongkan pendirian Hayashi? |
+| `jbu-m1.title` | Testing the claim in the draft | 報告書案の主張を確かめる |  | Menguji dakwaan dalam draf |
+| `jbu-m1.points[1]` | Keep apart what the data shows (交通について書いた人が12人いました) and what it suggests (負担になっている可能性がうかがえます). |  |  | Asingkan apa yang ditunjukkan data (交通について書いた人が12人いました) dan apa yang disarankan (負担になっている可能性がうかがえます). |
+| `jbu-m1.points[2]` | Hedge with the right ending and state the limit: 〜かもしれません, 〜可能性があります, 〜ようです; 規模は推定できません. |  |  | Gunakan penutup ayat yang sesuai dan nyatakan hadnya: 〜かもしれません, 〜可能性があります, 〜ようです; 規模は推定できません. |
+| `jbu-m1.points[3]` | Report what others said with 〜そうです or 〜と言っていました, and restate an objection fairly before you narrow your claim. |  |  | Laporkan kata orang lain dengan 〜そうです atau 〜と言っていました, dan rumuskan bantahan dengan adil sebelum mengehadkan dakwaan anda. |
+| `jbu-m1.points[4]` | For a gap in the past, use 〜ていれば…かもしれません: 退職者にも聞いていれば、結果は違っていたかもしれません. |  |  | Untuk jurang pada masa lalu, gunakan 〜ていれば…かもしれません: 退職者にも聞いていれば、結果は違っていたかもしれません. |
+| `jbu-m1.points[5]` | Recommend under uncertainty: a reversible trial (元に戻せる試行), 見直しを前提に, and say who decides and when. |  |  | Mengesyorkan dalam ketidakpastian: percubaan yang boleh dibatalkan (元に戻せる試行), 見直しを前提に, dan nyatakan siapa memutuskan dan bila. |
+| `jbu-l04.options[1].meaning` | 書いていました = they had written; a plain report of what respondents said. |  |  | 書いていました = mereka menulis; laporan mudah tentang kata responden. |
+| `jbu-l04.options[2].meaning` | 可能性がうかがえます = a possibility can be seen; 一部の limits who is affected. |  |  | 可能性がうかがえます = satu kemungkinan dapat dilihat; 一部の mengehadkan siapa yang terjejas. |
+| `jbu-l04.options[3].meaning` | 推定できません = can't estimate; 回答率も不明なため gives the reason for the limit. |  |  | 推定できません = tidak dapat dianggarkan; 回答率も不明なため memberi sebab had itu. |
+| `jbu-l04.options[4].meaning` | 12件 = replies and cases are counted with 件; 個 counts small objects. |  |  | 12件 = jawapan dan kes dikira dengan 件; 個 untuk mengira benda kecil. |
+| `jbu-l04.options[4].note` | Count replies, cases and enquiries with 件: 回答は12件ありました. 個 is for small objects. |  |  | Kira jawapan, kes dan pertanyaan dengan 件: 回答は12件ありました. 個 untuk benda kecil. |
+| `jbu-l05.options[1].meaning` | 見方と合っています = fits that view without proving it; 合う takes と or に. |  |  | 見方と合っています = sepadan dengan pandangan itu tanpa membuktikannya; 合う mengambil と atau に. |
+| `jbu-l05.options[2].meaning` | 見方と合っています = 合う happens by itself and takes と or に, never を. |  |  | 見方と合っています = 合う tidak mengambil objek; ia mengambil と atau に, bukan を. |
+| `jbu-l05.options[2].note` | 合う takes と or に, not を: 見方と合っています. It means the replies fit the view, not that they prove it. |  |  | 合う mengambil と atau に, bukan を: 見方と合っています. Maksudnya jawapan sepadan dengan pandangan itu, bukan membuktikannya. |
+| `jbu-l06.options[1].meaning` | 違っていたかもしれません = the past goes on the verb; かもしれません itself stays present. |  |  | 違っていたかもしれません = bentuk lampau pada kata kerja; かもしれません kekal bentuk kini. |
+| `jbu-l06.options[1].note` | Put the past on the verb, not on かもしれません: 結果は違っていたかもしれません. |  |  | Letakkan bentuk lampau pada kata kerja, bukan pada かもしれません: 結果は違っていたかもしれません. |
+| `jbu-l06.options[2].meaning` | 聞いていたら = if we had asked; a past that did not happen, with かもしれません for possibility. |  |  | 聞いていたら = jika kita telah bertanya; masa lalu yang tidak berlaku, かもしれません untuk kemungkinan. |
+| `jbu-l06.options[3].meaning` | 調査していれば = had we surveyed; 異なっていた可能性 is the formal written version. |  |  | 調査していれば = jika kita telah meninjau; 異なっていた可能性 ialah versi tulisan yang formal. |
+| `jbu-l07.options[1].meaning` | 示しているのは〜で = what it shows is…; the second half states the limit. |  |  | 示しているのは〜で = apa yang ditunjukkan ialah…; bahagian kedua menyatakan hadnya. |
+| `jbu-l07.options[2].meaning` | 推定する方法がありません = no way to estimate; admits the size is unknown. |  |  | 推定する方法がありません = tiada cara untuk menganggar; mengakui saiznya tidak diketahui. |
+| `jbu-l07.options[3].meaning` | 示しています = indicates; クレーム in Japanese is a complaint to a company, not 'claim'. |  |  | 示しています = menunjukkan; クレーム dalam bahasa Jepun ialah aduan kepada syarikat, bukan 'claim'. |
+| `jbu-l07.options[3].note` | In Japanese クレーム means a complaint to a company. For what data indicates, say 示しています or 示唆しています. |  |  | Dalam bahasa Jepun クレーム bermaksud aduan kepada syarikat. Untuk apa yang ditunjukkan data, sebut 示しています atau 示唆しています. |
+| `jbu-l07.options[4].meaning` | 兆候 = a sign or indication; clearly less than a conclusion (結論). |  |  | 兆候 = tanda atau petunjuk; jelas kurang daripada kesimpulan (結論). |
+| `jbu-l07.l1` | Malay 'klaim' and English 'claim' mean stating that something is true, so クレームする seems to fit. In Japanese クレーム is a customer complaint. |  |  | 'Klaim' dalam bahasa Melayu dan 'claim' dalam bahasa Inggeris bermaksud menyatakan sesuatu itu benar, jadi クレームする nampak sesuai. Dalam bahasa Jepun クレーム ialah aduan pelanggan. |
+| `controlled.intro` | Eighteen short items: what the data shows and what it suggests, limits, reporting an objection, recommending under uncertainty, and wording a decision. Read every explanation, even when you are right. |  |  | Lapan belas item pendek: apa yang ditunjukkan data dan apa yang disarankan, had, melaporkan bantahan, mengesyorkan dalam ketidakpastian, dan perkataan keputusan. Baca setiap penerangan, walaupun jawapan anda betul. |
+| `controlled.teacher` | The amber answers are correct Japanese that is too direct for a 部長. After each one, ask the room for a version that keeps the point but adds a reason and 〜ように思います or 〜てはいかがでしょうか. |  |  | Jawapan ambar ialah bahasa Jepun yang betul tetapi terlalu terus untuk seorang 部長. Selepas setiap satu, minta kelas memberi versi yang mengekalkan maksud tetapi menambah sebab dan 〜ように思います atau 〜てはいかがでしょうか. |
+| `jbu-l08.options[1].meaning` | かもしれません = may be; the fact comes first, the guess is marked as a guess. |  |  | かもしれません = mungkin; fakta dahulu, kemudian tekaan ditanda sebagai tekaan. |
+| `jbu-l08.options[2].meaning` | そこから考えられる = what can be inferred from it; keeps the finding and the inference apart. |  |  | そこから考えられる = apa yang boleh disimpulkan daripadanya; mengasingkan dapatan dan inferens. |
+| `jbu-l08.options[3].meaning` | 〜かどうかまでは分かりません = can't tell as far as whether…; marks where the evidence stops. |  |  | 〜かどうかまでは分かりません = tidak dapat dipastikan sama ada…; menanda di mana bukti berhenti. |
+| `jbu-l08.options[4].meaning` | 交通に触れる = to mention transport; 触れる takes に for the topic touched on. |  |  | 交通に触れる = menyebut tentang pengangkutan; 触れる mengambil に untuk perkara yang disebut. |
+| `jbu-l08.options[4].note` | 触れる (mention) takes に: 12人が交通に触れていました. Or say 交通について書いていました. |  |  | 触れる (menyebut) mengambil に: 12人が交通に触れていました. Atau sebut 交通について書いていました. |
+| `jbu-l09.options[1].meaning` | 少し超えているように思います = seems to go a little beyond; says where the evidence stops. |  |  | 少し超えているように思います = nampaknya melampaui sedikit; menyatakan di mana bukti berhenti. |
+| `jbu-l09.options[2].meaning` | 間違っています = is wrong; correct Japanese, but a flat verdict on a manager's draft. |  |  | 間違っています = salah; bahasa Jepun yang betul, tetapi keputusan yang terlalu terus terhadap draf pengurus. |
+| `jbu-l09.options[2].note` | Correct Japanese, but it calls the manager's draft wrong without a reason. Say how far the evidence goes. |  |  | Bahasa Jepun yang betul, tetapi ia mengatakan draf pengurus salah tanpa sebab. Nyatakan sejauh mana bukti menyokongnya. |
+| `jbu-l10.options[1].meaning` | 負担かもしれません = かもしれません follows a noun directly, with no だ. |  |  | 負担かもしれません = かもしれません terus mengikut kata nama, tanpa だ. |
+| `jbu-l10.options[1].note` | かもしれません follows a noun directly, with no だ: 負担かもしれません. Compare 負担だそうです. |  |  | かもしれません terus mengikut kata nama, tanpa だ: 負担かもしれません. Bandingkan 負担だそうです. |
+| `jbu-l10.options[2].meaning` | 負担になっている = has become a burden; かもしれません keeps it a possibility. |  |  | 負担になっている = telah menjadi beban; かもしれません mengekalkannya sebagai kemungkinan. |
+| `jbu-l10.options[3].meaning` | 否定できません = can't be ruled out; a careful hedge, followed by the limit. |  |  | 否定できません = tidak dapat dinafikan; lapik yang berhati-hati, diikuti hadnya. |
+| `jbu-l11.options[1].meaning` | 読んだか分かりません = don't know whether/how many read it; a plain limit. |  |  | 読んだか分かりません = tidak tahu berapa orang membacanya; had yang mudah. |
+| `jbu-l11.options[2].meaning` | 〜にしか送っていない = sent only to; 〜ていない for what has not been done. |  |  | 〜にしか送っていない = hanya dihantar kepada; 〜ていない untuk perkara yang belum dibuat. |
+| `jbu-l11.options[3].meaning` | 在籍者に限られている = limited to current staff; formal, and says what we cannot claim. |  |  | 在籍者に限られている = terhad kepada kakitangan semasa; formal, dan menyatakan apa yang tidak boleh didakwa. |
+| `jbu-l11.options[4].meaning` | まだ聞いていません = haven't asked yet; 'not yet' needs 〜ていない. |  |  | まだ聞いていません = belum bertanya; 'belum' memerlukan 〜ていない. |
+| `jbu-l11.options[4].note` | 'Not yet' needs 〜ていない: まだ聞いていません. まだ聞きません sounds like you still refuse to ask. |  |  | 'Belum' memerlukan 〜ていない: まだ聞いていません. まだ聞きません berbunyi seperti anda masih enggan bertanya. |
+| `jbu-l12.options[1].meaning` | 表現を絞っては = narrowing the wording; raised as a concern, then a suggestion. |  |  | 表現を絞っては = menyempitkan perkataan; dibangkitkan sebagai kebimbangan, kemudian cadangan. |
+| `jbu-l12.options[2].meaning` | 削除してください = please delete it; correct, but an order with no way forward. |  |  | 削除してください = sila padamkan; betul, tetapi satu arahan tanpa jalan keluar. |
+| `jbu-l12.options[2].note` | Correct Japanese, but 削除してください is an order. Raise the doubt and offer to narrow the claim. |  |  | Bahasa Jepun yang betul, tetapi 削除してください ialah arahan. Bangkitkan keraguan dan tawarkan untuk mengehadkan dakwaan. |
+| `jbu-l13.options[1].meaning` | 〜とは限りません = not necessarily; the replies may not be typical. |  |  | 〜とは限りません = tidak semestinya; jawapan itu mungkin tidak mewakili semua. |
+| `jbu-l13.options[2].meaning` | 可能性も否定できません = can't rule out either; a fair, careful limit. |  |  | 可能性も否定できません = juga tidak dapat dinafikan; had yang adil dan berhati-hati. |
+| `jbu-l13.options[3].meaning` | ご覧になりましたか = have you seen; 拝見する is humble, for your own action only. |  |  | ご覧になりましたか = sudahkah tuan melihat; 拝見する merendah diri, hanya untuk perbuatan sendiri. |
+| `jbu-l13.options[3].note` | 拝見する is humble, for your own action. For the manager's action use the respectful form: ご覧になりましたか. |  |  | 拝見する merendah diri, untuk perbuatan sendiri. Untuk perbuatan pengurus, gunakan bentuk hormat: ご覧になりましたか. |
+| `jbu-l13.options[4].meaning` | 書くべきだと思います = I think we should write; a firm view, softened by と思います. |  |  | 書くべきだと思います = saya rasa patut ditulis; pandangan tegas, dilembutkan dengan と思います. |
+| `jbu-l13.l1` | Malay shows respect with titles and words like Tuan or sila, not by changing the verb, so any polite-sounding verb seems fine. Japanese separates humble and respectful verbs. |  |  | Bahasa Melayu menunjukkan hormat dengan gelaran dan perkataan seperti Tuan atau sila, bukan dengan menukar kata kerja, jadi mana-mana kata kerja sopan nampak sesuai. Bahasa Jepun membezakan kata kerja merendah diri dan hormat. |
+| `jbu-l14.options[1].meaning` | 〜と言っています = he/she says; reports the view without adding to it. |  |  | 〜と言っています = dia berkata; melaporkan pandangan tanpa menambah apa-apa. |
+| `jbu-l14.options[2].meaning` | 〜のではないかと心配しています = is worried that…might; states the concern exactly. |  |  | 〜のではないかと心配しています = bimbang bahawa…mungkin; menyatakan kebimbangan dengan tepat. |
+| `jbu-l14.options[3].meaning` | 提案そのものより = more than the proposal itself; separates the objection from the trial. |  |  | 提案そのものより = lebih daripada cadangan itu sendiri; memisahkan bantahan daripada percubaan. |
+| `jbu-l14.options[4].meaning` | 〜を心配しています = is worried about; 心配する takes を for what you worry about. |  |  | 〜を心配しています = bimbang tentang; 心配する mengambil を untuk perkara yang dibimbangkan. |
+| `jbu-l14.options[4].note` | 心配する takes を: 早い便がなくなることを心配しています. Or use 〜について心配しています. |  |  | 心配する mengambil を: 早い便がなくなることを心配しています. Atau gunakan 〜について心配しています. |
+| `jbu-l15.options[1].meaning` | 元に戻せる試行なら = if it is a reversible trial; admits the weakness, then recommends. |  |  | 元に戻せる試行なら = jika percubaan boleh dibatalkan; mengakui kelemahan, kemudian mengesyorkan. |
+| `jbu-l15.options[2].meaning` | 意味はありません = there is no point; correct, but it closes the question for the manager. |  |  | 意味はありません = tiada gunanya; betul, tetapi ia menutup soalan untuk pengurus. |
+| `jbu-l15.options[2].note` | Correct Japanese, but it closes the question for the manager. Admit the weakness, then recommend something small and reversible. |  |  | Bahasa Jepun yang betul, tetapi ia menutup soalan untuk pengurus. Akui kelemahan, kemudian syorkan sesuatu yang kecil dan boleh dibatalkan. |
+| `jbu-l16.options[1].meaning` | 試行を始める = to start the trial; 始める is the doing verb and takes を. |  |  | 試行を始める = memulakan percubaan; 始める kata kerja perbuatan dan mengambil を. |
+| `jbu-l16.options[1].note` | 始まる happens by itself; 始める is what you do. For your proposal: 試行を始めることを提案します. |  |  | 始まる berlaku dengan sendiri; 始める ialah perbuatan anda. Untuk cadangan anda: 試行を始めることを提案します. |
+| `jbu-l16.options[2].meaning` | 〜ことを提案します = I propose that…; 元に戻せる means it can be undone. |  |  | 〜ことを提案します = saya cadangkan…; 元に戻せる bermaksud ia boleh dibatalkan. |
+| `jbu-l16.options[3].meaning` | 確認するまで = until it has checked; no permanent change before the committee's review. |  |  | 確認するまで = sehingga menyemak; tiada perubahan kekal sebelum jawatankuasa menyemak. |
+| `jbu-l17.options[1].meaning` | 出たら = if there turn out to be; a simple stopping rule. |  |  | 出たら = jika ada; peraturan berhenti yang mudah. |
+| `jbu-l17.options[2].meaning` | 何度も乗れなくなったら = if they repeatedly can't board; says exactly when to stop. |  |  | 何度も乗れなくなったら = jika berulang kali tidak dapat menaiki; menyatakan bila perlu berhenti. |
+| `jbu-l17.options[3].meaning` | 〜場合は = in the case that; formal, and rules out extending the trial. |  |  | 〜場合は = sekiranya; formal, dan menolak pelanjutan percubaan. |
+| `jbu-l17.options[4].meaning` | 乗れない場合 = a verb joins 場合 directly; の is only after a noun (雨の場合). |  |  | 乗れない場合 = kata kerja terus disambung dengan 場合; の hanya selepas kata nama (雨の場合). |
+| `jbu-l17.options[4].note` | A verb joins 場合 directly: 乗れない場合は. The の is only after a noun: 雨の場合. |  |  | Kata kerja terus disambung dengan 場合: 乗れない場合は. の hanya selepas kata nama: 雨の場合. |
+| `jbu-l18.options[1].meaning` | どちらを使えるか = which one they can use; asks about real use, not preference. |  |  | どちらを使えるか = yang mana boleh digunakan; bertanya tentang penggunaan sebenar, bukan pilihan. |
+| `jbu-l18.options[2].meaning` | 2週間、 = for two weeks; a length of time takes no particle. 2週間に means 'per two weeks'. |  |  | 2週間、 = selama dua minggu; tempoh masa tidak mengambil partikel. 2週間に bermaksud 'setiap dua minggu'. |
+| `jbu-l18.options[2].note` | A length of time takes no particle: 2週間、両方の時刻表を試します. に is for a point in time (5時に). |  |  | Tempoh masa tidak mengambil partikel: 2週間、両方の時刻表を試します. に untuk titik masa (5時に). |
+| `jbu-l18.options[3].meaning` | ただし〜が条件です = provided that…; adds a condition to the suggestion. |  |  | ただし〜が条件です = dengan syarat…; menambah syarat kepada cadangan itu. |
+| `jbu-l18.options[4].meaning` | 誰がいつ = who and when; asks for the decision-maker and the date. |  |  | 誰がいつ = siapa dan bila; bertanya siapa yang memutuskan dan bila. |
+| `jbu-l18.l1` | Malay 'dalam dua minggu' or 'selama dua minggu' needs a word for the period, so に seems needed. A Japanese length of time takes no particle. |  |  | 'Dalam dua minggu' atau 'selama dua minggu' dalam bahasa Melayu memerlukan perkataan untuk tempoh, jadi に nampak perlu. Tempoh masa dalam bahasa Jepun tidak mengambil partikel. |
+| `jbu-l19.options[1].meaning` | 代わりに〜てはいかがでしょうか = how about…instead; offers a line the evidence supports. |  |  | 代わりに〜てはいかがでしょうか = bagaimana jika…sebaliknya; menawarkan ayat yang disokong bukti. |
+| `jbu-l19.options[2].meaning` | 違います = that's wrong; correct, but it corrects the manager flatly. |  |  | 違います = itu salah; betul, tetapi ia membetulkan pengurus secara terus. |
+| `jbu-l19.options[2].note` | Correct Japanese, but it corrects the manager flatly. Offer a more accurate line the evidence can support. |  |  | Bahasa Jepun yang betul, tetapi ia membetulkan pengurus secara terus. Tawarkan ayat yang lebih tepat yang disokong bukti. |
+| `jbu-l20.options[1].meaning` | 〜一方 = while on the other hand; gives both sides of the feedback. |  |  | 〜一方 = manakala; memberi kedua-dua pihak maklum balas. |
+| `jbu-l20.options[2].meaning` | 運行いたします = we will run (humble); the company's own action takes いたす. |  |  | 運行いたします = kami akan menjalankan (merendah diri); perbuatan syarikat sendiri menggunakan いたす. |
+| `jbu-l20.options[3].meaning` | まだ決定ではありません = not yet decided; says the trial is subject to review. |  |  | まだ決定ではありません = belum diputuskan; menyatakan percubaan itu tertakluk kepada semakan. |
+| `jbu-l20.options[4].meaning` | 運行いたします = for your own company's action use humble いたす; なさる is respectful. |  |  | 運行いたします = untuk perbuatan syarikat sendiri gunakan いたす (merendah diri); なさる untuk menghormati orang lain. |
+| `jbu-l20.options[4].note` | なさる raises the doer, so it can't describe your own company. Use humble いたす: 運行いたします. |  |  | なさる meninggikan pelaku, jadi tidak boleh untuk syarikat sendiri. Gunakan いたす yang merendah diri: 運行いたします. |
+| `jbu-l21.options[1].meaning` | 見直しを前提として = subject to review; this set phrase takes を. |  |  | 見直しを前提として = tertakluk kepada semakan; frasa tetap ini mengambil を. |
+| `jbu-l21.options[1].note` | The set phrase takes を: 見直しを前提として (subject to review). に is wrong here. |  |  | Frasa tetap ini mengambil を: 見直しを前提として (tertakluk kepada semakan). に salah di sini. |
+| `jbu-l21.options[2].meaning` | 記録したうえで = after recording; the minority view is kept in the proposal. |  |  | 記録したうえで = setelah merekodkan; pandangan minoriti dikekalkan dalam cadangan. |
+| `jbu-l21.options[3].meaning` | 見直しを前提に = on the basis that it will be reviewed; nothing is final yet. |  |  | 見直しを前提に = dengan andaian ia akan disemak; belum ada yang muktamad. |
+| `jbu-l22.options[1].meaning` | 集まりました = came in, were collected; 集まる happens by itself and takes が. |  |  | 集まりました = terkumpul; 集まる berlaku dengan sendiri dan mengambil が. |
+| `jbu-l22.options[2].meaning` | 集まりました = with 回答が, use 集まる; 集める needs a person collecting something (を). |  |  | 集まりました = dengan 回答が, gunakan 集まる; 集める perlu orang yang mengumpul sesuatu (を). |
+| `jbu-l22.options[2].note` | With 回答が, use 集まる: 回答が45件集まりました. 集める needs a person: 私たちが回答を集めました. |  |  | Dengan 回答が, gunakan 集まる: 回答が45件集まりました. 集める perlu pelaku: 私たちが回答を集めました. |
+| `jbu-l23.options[1].meaning` | 承認した = approved; plain past form, the usual style for minutes. |  |  | 承認した = meluluskan; bentuk lampau biasa, gaya biasa untuk minit. |
+| `jbu-l23.options[2].meaning` | 改めて決定が必要 = a further decision is needed; である is written style. |  |  | 改めて決定が必要 = keputusan lanjut diperlukan; である gaya tulisan. |
+| `jbu-l23.options[3].meaning` | 認めつつ = while acknowledging; records the concern and the reservation together. |  |  | 認めつつ = sambil mengakui; merekodkan kebimbangan dan keraguan bersama-sama. |
+| `jbu-l23.options[4].meaning` | 両方のグループの状況を確認する = the object comes before the verb; the verb ends the sentence. |  |  | 両方のグループの状況を確認する = objek sebelum kata kerja; kata kerja di akhir ayat. |
+| `jbu-l23.options[4].note` | In Japanese the verb comes last: 委員会は両方のグループの状況を確認する. |  |  | Dalam bahasa Jepun kata kerja di akhir ayat: 委員会は両方のグループの状況を確認する. |
+| `jbu-l23.l1` | Malay puts the object after the verb ('Jawatankuasa akan menyemak keadaan kedua-dua kumpulan'), so it follows the verb here too. Japanese ends with the verb. |  |  | Bahasa Melayu meletakkan objek selepas kata kerja ('Jawatankuasa akan menyemak keadaan kedua-dua kumpulan'), jadi ia diletakkan selepas kata kerja di sini juga. Ayat Jepun berakhir dengan kata kerja. |
+| `jbu-l24.options[1].meaning` | 〜ていただけますか = could you please; a polite request to a superior. |  |  | 〜ていただけますか = bolehkah tuan; permintaan sopan kepada orang atasan. |
+| `jbu-l24.options[2].meaning` | 〜わけではない = it does not follow that; 〜ていただけないでしょうか is even softer. |  |  | 〜わけではない = tidak bermakna; 〜ていただけないでしょうか lebih lembut lagi. |
+| `jbu-l24.options[3].meaning` | 混同しないでください = don't confuse them; correct, but it orders the manager and implies confusion. |  |  | 混同しないでください = jangan keliru; betul, tetapi ia mengarahkan pengurus dan menyiratkan dia keliru. |
+| `jbu-l24.options[3].note` | Correct Japanese, but it orders the manager and implies confusion. Ask instead: はっきりさせていただけますか. |  |  | Bahasa Jepun yang betul, tetapi ia mengarahkan pengurus dan menyiratkan kekeliruan. Sebaliknya minta: はっきりさせていただけますか. |
+| `jbu-l25.options[1].meaning` | 〜ようにも思えます = it could also seem that; a doubt raised gently, then a next step. |  |  | 〜ようにも思えます = mungkin juga nampak bahawa; keraguan dibangkitkan dengan lembut, kemudian langkah seterusnya. |
+| `jbu-l25.options[2].meaning` | 裏付けられていません = isn't backed up; correct, but a flat rejection of a senior's view. |  |  | 裏付けられていません = tidak disokong; betul, tetapi penolakan terus terhadap pandangan orang atasan. |
+| `jbu-l25.options[2].note` | Correct Japanese, but a flat rejection of the manager's view. Raise it as a doubt and offer a next step. |  |  | Bahasa Jepun yang betul, tetapi penolakan terus terhadap pandangan pengurus. Bangkitkan sebagai keraguan dan tawarkan langkah seterusnya. |
+| `freer.intro` | Now speak for longer: brief the manager on an uncertain finding, then negotiate a precise wording for the staff notice. Use the questions as a guide. |  |  | Sekarang bercakap lebih lama: beri taklimat kepada pengurus tentang dapatan yang tidak pasti, kemudian rundingkan perkataan yang tepat untuk notis kakitangan. Gunakan soalan sebagai panduan. |
+| `freer.teacher` | Pairs: one wrote the report (Role A), one represents the shift supervisor (Role B). Swap roles for the second task. Listen for one sentence that keeps 示している and 可能性がある apart. |  |  | Berpasangan: seorang menulis laporan (Peranan A), seorang mewakili penyelia syif (Peranan B). Tukar peranan untuk tugasan kedua. Dengar satu ayat yang mengasingkan 示している dan 可能性がある. |
+| `jbu-f1.task` | You wrote the report. Twelve replies mention the shuttle bus, but there is no reliable response rate. Tell the manager what the data shows, what it only suggests, and what you recommend. Ask your colleague to challenge the recommendation. |  |  | Anda menulis laporan itu. Dua belas jawapan menyebut bas ulang-alik, tetapi tiada kadar respons yang boleh dipercayai. Beritahu pengurus apa yang ditunjukkan data, apa yang hanya disarankan, dan apa yang anda syorkan. Minta rakan sekerja mencabar syor anda. |
+| `jbu-f2.options[1].meaning` | 思っています = for other people's thoughts use 〜ている; 思います is your own opinion. |  |  | 思っています = untuk fikiran orang lain gunakan 〜ている; 思います ialah pendapat sendiri. |
+| `jbu-f2.options[1].note` | For someone else's thoughts use 〜ている: 思っています. Plain 思います states your own opinion. |  |  | Untuk fikiran orang lain gunakan 〜ている: 思っています. 思います biasa menyatakan pendapat anda sendiri. |
+| `jbu-f2.options[2].meaning` | 思っているようです = seem to think; 一部の keeps it to some staff. |  |  | 思っているようです = nampaknya berfikir; 一部の mengehadkannya kepada sebahagian kakitangan. |
+| `jbu-f2.options[3].meaning` | 人数までは分かりません = we can't tell how many; the limit closes the summary. |  |  | 人数までは分かりません = bilangannya tidak diketahui; had itu menutup ringkasan. |
+| `jbu-f3.task` | The manager wants a notice saying most staff want the new timetable. You represent the shift supervisor, who would back a reversible trial. Negotiate a precise alternative wording and say who decides after the trial. |  |  | Pengurus mahu notis yang menyatakan kebanyakan kakitangan mahukan jadual waktu baharu. Anda mewakili penyelia syif, yang menyokong percubaan yang boleh dibatalkan. Rundingkan perkataan lain yang tepat dan nyatakan siapa yang memutuskan selepas percubaan. |
+| `jbu-f4.options[1].meaning` | 試行を決めました = 決める is what the committee does, with を; 決まる happens by itself. |  |  | 試行を決めました = 決める ialah perbuatan jawatankuasa, dengan を; 決まる berlaku dengan sendiri. |
+| `jbu-f4.options[1].note` | 決まる happens by itself (試行が決まりました). With the committee as subject, use 決める: 試行を決めました. |  |  | 決まる berlaku dengan sendiri (試行が決まりました). Dengan jawatankuasa sebagai subjek, gunakan 決める: 試行を決めました. |
+| `jbu-f4.options[2].meaning` | 改めて決定が必要です = a further decision is needed; the trial is not the final change. |  |  | 改めて決定が必要です = keputusan lanjut diperlukan; percubaan bukan perubahan muktamad. |
+| `jbu-f4.options[3].meaning` | 見直したうえで = after reviewing; says when the next decision comes. |  |  | 見直したうえで = setelah menyemak; menyatakan bila keputusan seterusnya dibuat. |
+| `wrapup.intro` | Look back at today's phrases, then do the five-item exit check. |  |  | Imbas kembali frasa hari ini, kemudian buat semakan akhir lima item. |
+| `wrapup.teacher` | Go back to the two sentences from the warm-up, the one too sure and the one too blunt. Ask the room to rewrite each with today's phrases. |  |  | Kembali kepada dua ayat daripada bahagian pemanasan, satu yang terlalu yakin dan satu yang terlalu terus terang. Minta kelas menulis semula setiap satu dengan frasa hari ini. |
+| `jbu-m2.title` | Today's five rules | 今日の5つのルール |  | Lima peraturan hari ini |
+| `jbu-m2.points[1]` | Keep facts and inferences apart: 12人が書いていました for what the data shows, 可能性があります or ようです for what it suggests. |  |  | Asingkan fakta dan inferens: 12人が書いていました untuk apa yang ditunjukkan data, 可能性があります atau ようです untuk apa yang disarankan. |
+| `jbu-m2.points[2]` | Endings: 問題だそうです (hearsay), 問題のようです, 問題かもしれません (no だ). The past goes on the verb: 違っていたかもしれません. |  |  | Penutup ayat: 問題だそうです (khabar), 問題のようです, 問題かもしれません (tanpa だ). Bentuk lampau pada kata kerja: 違っていたかもしれません. |
+| `jbu-m2.points[3]` | Other people's thoughts take 〜ている (思っています, 心配しています); 'not yet' is まだ〜ていません. |  |  | Fikiran orang lain menggunakan 〜ている (思っています, 心配しています); 'belum' ialah まだ〜ていません. |
+| `jbu-m2.points[4]` | Verb pairs and particles: 試行を始める / 試行が始まる, 試行を決める / 試行が決まる; 〜を心配する, 〜に触れる, 見直しを前提に. |  |  | Pasangan kata kerja dan partikel: 試行を始める / 試行が始まる, 試行を決める / 試行が決まる; 〜を心配する, 〜に触れる, 見直しを前提に. |
+| `jbu-m2.points[5]` | To a manager, give the reason and soften: 〜ように思います, 〜てはいかがでしょうか. In Japanese クレーム is a complaint, not a claim. |  |  | Kepada pengurus, beri sebab dan lembutkan: 〜ように思います, 〜てはいかがでしょうか. Dalam bahasa Jepun クレーム ialah aduan, bukan dakwaan. |
+| `jbu-e1.options[1].meaning` | 確実ではありません = is not certain; 確実 is a な-adjective, negated with ではない. |  |  | 確実ではありません = tidak pasti; 確実 kata sifat な, dinafikan dengan ではない. |
+| `jbu-e1.options[2].meaning` | 確実ではありません = 確実 is a な-adjective, not a する verb. |  |  | 確実ではありません = 確実 kata sifat な, bukan kata kerja する. |
+| `jbu-e1.options[2].note` | 確実 is a な-adjective, not a verb: まだ確実ではありません. 確実しません is not a form. |  |  | 確実 ialah kata sifat な, bukan kata kerja: まだ確実ではありません. 確実しません bukan bentuk yang betul. |
+| `jbu-e2.options[1].meaning` | お約束できません = I can't promise (humble); recommends, then states the limit. |  |  | お約束できません = saya tidak dapat berjanji (merendah diri); mengesyorkan, kemudian menyatakan hadnya. |
+| `jbu-e2.options[2].meaning` | 〜しかありません = there is no choice but; correct, but it leaves the committee nothing to decide. |  |  | 〜しかありません = tiada pilihan lain; betul, tetapi tiada apa-apa lagi untuk diputuskan jawatankuasa. |
+| `jbu-e2.options[2].note` | Correct Japanese, but it presents the choice as forced and leaves nothing to decide. Recommend, and state the limits. |  |  | Bahasa Jepun yang betul, tetapi ia menunjukkan pilihan sebagai paksaan dan tiada apa untuk diputuskan. Syorkan, dan nyatakan hadnya. |
+| `jbu-e3.options[1].meaning` | 可能性がうかがえます = a possibility can be seen; suggests without claiming. |  |  | 可能性がうかがえます = satu kemungkinan dapat dilihat; membayangkan tanpa mendakwa. |
+| `jbu-e3.options[2].meaning` | 聞いていれば = had we asked; names a gap in the past. |  |  | 聞いていれば = jika kita telah bertanya; menyatakan jurang pada masa lalu. |
+| `jbu-e3.options[3].meaning` | 見方と合っています = fits the view; consistent with it, not proof. |  |  | 見方と合っています = sepadan dengan pandangan itu; selaras, bukan bukti. |
+| `jbu-e3.options[4].meaning` | 妥当 = reasonable, sound; リーズナブル in Japanese usually means inexpensive. |  |  | 妥当 = munasabah; リーズナブル dalam bahasa Jepun biasanya bermaksud murah. |
+| `jbu-e3.options[4].note` | In Japanese リーズナブル usually means good value or inexpensive. For a sound conclusion, say 妥当だと思います. |  |  | Dalam bahasa Jepun リーズナブル biasanya bermaksud berpatutan atau murah. Untuk kesimpulan yang munasabah, sebut 妥当だと思います. |
+| `jbu-e4.options[1].meaning` | ご報告します = for your own action use humble ご〜する; ご〜になる is respectful, for others. |  |  | ご報告します = untuk perbuatan sendiri gunakan ご〜する (merendah diri); ご〜になる untuk orang lain. |
+| `jbu-e4.options[1].note` | ご〜になる raises the doer, so never use it for yourself. Use humble ご〜する: 私がご報告します. |  |  | ご〜になる meninggikan pelaku, jadi jangan gunakan untuk diri sendiri. Gunakan ご〜する: 私がご報告します. |
+| `jbu-e4.options[2].meaning` | 私が報告します = I will report; plain polite form, always safe. |  |  | 私が報告します = saya akan melaporkan; bentuk sopan biasa, sentiasa selamat. |
+| `jbu-e4.options[3].meaning` | 私からご報告します = I will report (humble); 両方 covers both kinds of evidence. |  |  | 私からご報告します = saya akan melaporkan (merendah diri); 両方 merangkumi kedua-dua jenis bukti. |
+| `jbu-e5.options[1].meaning` | 見直すまで = until it reviews; nothing permanent before then. |  |  | 見直すまで = sehingga disemak; tiada yang kekal sebelum itu. |
+| `jbu-e5.options[2].meaning` | 12件 = replies are counted with 件; 個 is for small objects. |  |  | 12件 = jawapan dikira dengan 件; 個 untuk benda kecil. |
+| `jbu-e5.options[2].note` | Count replies and cases with 件: 回答が12件あった. 個 is for small objects. |  |  | Kira jawapan dan kes dengan 件: 回答が12件あった. 個 untuk benda kecil. |
+| `jbu-e5.options[3].meaning` | 記録しました = has been recorded; the minority view is kept on file. |  |  | 記録しました = telah direkodkan; pandangan minoriti disimpan dalam rekod. |
+| `jbu-e5.options[4].meaning` | 読んでいただき = for reading (humble request form); a polite closing thanks. |  |  | 読んでいただき = kerana membaca (bentuk sopan); ucapan terima kasih penutup yang sopan. |
+| `jbu-e5.l1` | Malay counts most things with one general word like 'buah', or none, so the general 個 seems safe. Japanese counts replies and cases with 件. |  |  | Bahasa Melayu mengira kebanyakan benda dengan satu penjodoh umum seperti 'buah', atau tanpa penjodoh, jadi 個 yang umum nampak selamat. Bahasa Jepun mengira jawapan dan kes dengan 件. |
+
+## focus (ja): lessons/ja-biz-workshop-change
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ja-biz-workshop-change.title` | Moving a workshop: access, groups, conditions | 研修の変更：アクセス・グループ分け・条件 |  | Memindahkan bengkel: akses, kumpulan, syarat |
+| `ja-biz-workshop-change.summary` | The lift breaks before a training session at head office in Tokyo. In Japanese, compare options with conditions and concessions, split the group fairly, keep step-free access for everyone, and tell participants what is decided. Set in a Japanese company. | 東京本社での研修の前にエレベーターが故障します。日本語で、条件と譲歩を使って案を比べ、グループを公平に分け、全員が段差なしで移動できるようにし、決まったことを参加者に伝えます。舞台は日本企業の本社です。 |  | Lif rosak sebelum sesi latihan di ibu pejabat di Tokyo. Dalam bahasa Jepun, bandingkan pilihan dengan syarat dan konsesi, bahagikan kumpulan dengan adil, pastikan akses tanpa tangga untuk semua orang, dan maklumkan keputusan kepada peserta. Latarnya sebuah syarikat Jepun. |
+| `ja-biz-workshop-change.goal` | Move a workshop at short notice in Japanese: compare options with 〜ば, 〜限り, 〜ない限り and 〜ても, split the group fairly, and tell participants what is confirmed and what is still open. |  |  | Mengendalikan pemindahan bengkel dengan notis singkat dalam bahasa Jepun: bandingkan pilihan dengan 〜ば, 〜限り, 〜ない限り dan 〜ても, bahagikan kumpulan dengan adil, dan maklumkan kepada peserta perkara yang sudah disahkan dan yang belum. |
+| `warmup.intro` | Talk about workshops and training sessions you have organised or joined. Then two quick pairs and one update with a slip. |  |  | Bercakap tentang bengkel dan sesi latihan yang pernah anda anjurkan atau sertai. Kemudian dua pasangan pantas dan satu makluman yang ada kesilapan. |
+| `warmup.teacher` | Keep to venues and logistics. Do not ask anyone about their own access needs. Note one real "room changed at the last minute" story to come back to. |  |  | Fokus pada tempat dan logistik. Jangan tanya sesiapa tentang keperluan akses mereka sendiri. Catat satu cerita sebenar tentang bilik yang berubah pada saat akhir untuk digunakan semula. |
+| `jbw-w1.task` | Changing a room at the last minute. Answer the three questions with examples. |  |  | Menukar bilik pada saat akhir. Jawab tiga soalan dengan contoh. |
+| `jbw-l01.options[1].meaning` | 部屋が変わった = the room changed; 変わる happens by itself, so the room takes が. |  |  | 部屋が変わった = bilik itu berubah; 変わる berlaku dengan sendiri, jadi bilik ditanda dengan が. |
+| `jbw-l01.options[2].meaning` | 部屋が変わった = 変わる takes が; with を, the doing verb 変える is needed. |  |  | 部屋が変わった = 変わる mengambil が; dengan を, perlu kata kerja perbuatan 変える. |
+| `jbw-l01.options[2].note` | 変わる happens by itself and takes が. With を, use the doing verb: 部屋を変えた. |  |  | 変わる berlaku dengan sendiri dan mengambil が. Dengan を, gunakan kata kerja perbuatan: 部屋を変えた. |
+| `jbw-l02.options[1].meaning` | スロープ = a built slope for wheelchairs and trolleys; the usual Japanese word. |  |  | スロープ = laluan landai untuk kerusi roda dan troli; perkataan Jepun yang biasa. |
+| `jbw-l02.options[2].meaning` | スロープ = ランプ means a lamp in Japanese; a wheelchair ramp is スロープ. |  |  | スロープ = ランプ bermaksud lampu dalam bahasa Jepun; 'ramp' untuk kerusi roda ialah スロープ. |
+| `jbw-l02.options[2].note` | In Japanese ランプ is a lamp (or a motorway slip road). A built way up for wheelchairs is スロープ. |  |  | Dalam bahasa Jepun ランプ ialah lampu (atau susur keluar lebuh raya). Laluan landai untuk kerusi roda ialah スロープ. |
+| `jbw-l03.options[1].meaning` | 申し込んでいます = have signed up; 〜ている for a state that still holds. |  |  | 申し込んでいます = telah mendaftar; 〜ている untuk keadaan yang masih berterusan. |
+| `jbw-l03.options[2].meaning` | 故障しています = is out of order; 〜ている shows the broken state now. |  |  | 故障しています = rosak; 〜ている menunjukkan keadaan rosak sekarang. |
+| `jbw-l03.options[3].meaning` | 止まっています = has been out; a state since Monday needs 〜ている, not 止まります. |  |  | 止まっています = sudah berhenti; keadaan sejak Isnin memerlukan 〜ている, bukan 止まります. |
+| `jbw-l03.options[3].note` | A state since Monday needs 〜ている: 月曜日から止まっています. 止まります means it will stop. |  |  | Keadaan sejak Isnin memerlukan 〜ている: 月曜日から止まっています. 止まります bermaksud ia akan berhenti. |
+| `jbw-l03.options[4].meaning` | 約束できないそうです = they say they can't promise; そうです reports what you heard. |  |  | 約束できないそうです = katanya mereka tidak dapat berjanji; そうです melaporkan apa yang didengar. |
+| `jbw-l03.l1` | Malay 'Lif rosak sejak Isnin' needs no aspect word, so the plain form seems enough. Japanese needs 〜ている for a state: 止まっています. |  |  | 'Lif rosak sejak Isnin' dalam bahasa Melayu tidak perlu penanda aspek, jadi bentuk biasa nampak cukup. Bahasa Jepun memerlukan 〜ている untuk keadaan: 止まっています. |
+| `input.intro` | Listen to Aisyah, the organiser, and Tanaka, the venue coordinator, when the lift breaks. Notice the highlighted phrases, then check what you noticed. |  |  | Dengar Aisyah, penganjur, dan Tanaka, penyelaras tempat, apabila lif rosak. Perhatikan frasa yang ditonjolkan, kemudian semak apa yang anda perasan. |
+| `input.teacher` | Play the conversation (P). Ask: what does Aisyah ask the trainer to do? What does she offer people who can't come? Why does she ask everyone the same question? |  |  | Mainkan perbualan (P). Tanya: apakah yang Aisyah minta daripada jurulatih? Apa yang dia tawarkan kepada orang yang tidak dapat hadir? Mengapa dia tanya semua orang soalan yang sama? |
+| `jbw-m1.title` | The lift is out | エレベーターが止まった |  | Lif rosak |
+| `jbw-m1.points[1]` | Say how sure you are: 直るかどうか分かりますか (do you know whether), 保証できないそうです (they say they can't guarantee it). |  |  | Nyatakan tahap kepastian: 直るかどうか分かりますか (adakah anda tahu sama ada), 保証できないそうです (katanya mereka tidak dapat menjamin). |
+| `jbw-m1.points[2]` | 〜ば and 〜限り give a condition: 練習できれば (if we can practise), 4時までに終わる限り (as long as we finish by four). |  |  | 〜ば dan 〜限り memberi syarat: 練習できれば (jika boleh berlatih), 4時までに終わる限り (asalkan habis sebelum pukul empat). |
+| `jbw-m1.points[3]` | 〜ない限り means 'unless': 返金を希望しない限り (unless they want a refund). The ない sits inside the condition. |  |  | 〜ない限り bermaksud 'melainkan': 返金を希望しない限り (melainkan mereka mahu bayaran balik). ない berada di dalam syarat itu. |
+| `jbw-m1.points[4]` | たとえ〜ても says the plan stays whatever happens: たとえ直っても、1階の部屋のままにしましょう. |  |  | たとえ〜ても bermaksud rancangan kekal walau apa berlaku: たとえ直っても、1階の部屋のままにしましょう. |
+| `jbw-m1.points[5]` | Ask everyone the same question, so nobody has to explain a need. A wheelchair ramp is スロープ, and a lift is エレベーター. |  |  | Tanya semua orang soalan yang sama supaya tiada sesiapa perlu menerangkan keperluan. 'Ramp' kerusi roda ialah スロープ, dan lif ialah エレベーター. |
+| `jbw-l04.options[1].meaning` | 終われば = if we finish; the ば form of 終わる gives the condition. |  |  | 終われば = jika kita habis; bentuk ば bagi 終わる memberi syarat. |
+| `jbw-l04.options[2].meaning` | できる限り = as long as everyone can; 限り sets a condition that must hold. |  |  | できる限り = asalkan semua boleh; 限り menetapkan syarat yang mesti dipenuhi. |
+| `jbw-l04.options[3].meaning` | ことを条件に = on condition that; formal, and it plans for anyone who can't connect. |  |  | ことを条件に = dengan syarat; formal, dan ia merancang untuk sesiapa yang tidak dapat bersambung. |
+| `jbw-l04.options[4].meaning` | できれば = ば replaces the final る: できる becomes できれば, not できるば. |  |  | できれば = ば menggantikan る di hujung: できる menjadi できれば, bukan できるば. |
+| `jbw-l04.options[4].note` | The ば form changes the verb ending: できる → できれば. できるば is not a form. |  |  | Bentuk ば mengubah hujung kata kerja: できる → できれば. できるば bukan satu bentuk. |
+| `jbw-l05.options[1].meaning` | 希望しない限り = unless they want; the plain negative しない comes before 限り. |  |  | 希望しない限り = melainkan mereka mahu; bentuk nafi biasa しない datang sebelum 限り. |
+| `jbw-l05.options[2].meaning` | しない限り = 限り follows the plain form しない, not the く form しなく. |  |  | しない限り = 限り mengikuti bentuk biasa しない, bukan bentuk く しなく. |
+| `jbw-l05.options[2].note` | 限り follows a plain form: 希望しない限り. しなく cannot come before 限り. |  |  | 限り mengikuti bentuk biasa: 希望しない限り. しなく tidak boleh datang sebelum 限り. |
+| `jbw-l06.options[1].meaning` | 3セット = kits are counted with セット or つ; 人 counts people only. |  |  | 3セット = kit dikira dengan セット atau つ; 人 hanya untuk mengira orang. |
+| `jbw-l06.options[1].note` | 人 counts people. Count kits with セット or つ: キットがあと3セット必要です. |  |  | 人 untuk mengira orang. Kira kit dengan セット atau つ: キットがあと3セット必要です. |
+| `jbw-l06.options[2].meaning` | 分ける必要がある = we need to split; 分ける is the doing verb, with に for the result. |  |  | 分ける必要がある = kita perlu bahagikan; 分ける kata kerja perbuatan, に untuk hasilnya. |
+| `jbw-l06.options[3].meaning` | 必要になります = will be needed; なる shows the result of the change. |  |  | 必要になります = akan diperlukan; なる menunjukkan hasil perubahan itu. |
+| `jbw-l07.options[1].meaning` | 来たら = once the replies come; たら for one step after another. |  |  | 来たら = sebaik sahaja jawapan sampai; たら untuk satu langkah selepas yang lain. |
+| `jbw-l07.options[2].meaning` | 押さえておいて = keep both slots reserved; 〜ていただけますか is a polite request. |  |  | 押さえておいて = simpan kedua-dua slot; 〜ていただけますか ialah permintaan yang sopan. |
+| `jbw-l07.options[3].meaning` | 全員に連絡する = contact everyone; 連絡する marks the person with に. |  |  | 全員に連絡する = menghubungi semua orang; 連絡する menanda orang dengan に. |
+| `jbw-l07.options[3].note` | 連絡する marks the person with に: 全員に連絡します. を is for the news itself: 変更を連絡します. |  |  | 連絡する menanda orang dengan に: 全員に連絡します. を untuk beritanya: 変更を連絡します. |
+| `jbw-l07.options[4].meaning` | たとえ直っても = even if it is fixed; the plan does not change. |  |  | たとえ直っても = walaupun ia dibaiki; rancangan tidak berubah. |
+| `jbw-l07.l1` | Malay 'menghubungi semua peserta' takes a direct object, so を feels right. Japanese 連絡する marks the person with に. |  |  | 'Menghubungi semua peserta' dalam bahasa Melayu mengambil objek terus, jadi を terasa betul. Dalam bahasa Jepun, 連絡する menanda orang dengan に. |
+| `controlled.intro` | Eighteen short items: how sure you are, conditions and concessions, splitting groups, access wording, and telling participants. Read every explanation, even when you are right. |  |  | Lapan belas item pendek: tahap kepastian, syarat dan konsesi, membahagikan kumpulan, perkataan tentang akses, dan memaklumkan peserta. Baca setiap penerangan, walaupun jawapan anda betul. |
+| `controlled.teacher` | Keep access items about the venue and about everyone. Never ask learners to guess who needs access or why. After each "too blunt" answer, ask for a softer version before you reveal the fix. |  |  | Pastikan item akses tentang tempat dan tentang semua orang. Jangan minta pelajar meneka siapa yang perlukan akses atau mengapa. Selepas setiap jawapan "terlalu terus", minta versi yang lebih lembut sebelum menunjukkan pembetulan. |
+| `jbw-l08.options[1].meaning` | 直りますか = will it be fixed; 直る is the 'gets fixed' verb, so no person is needed. |  |  | 直りますか = adakah ia akan dibaiki; 直る kata kerja 'menjadi baik', jadi pelaku tidak perlu. |
+| `jbw-l08.options[2].meaning` | 直るかどうか = whether it will be fixed; the plain form comes before かどうか. |  |  | 直るかどうか = sama ada ia akan dibaiki; bentuk biasa datang sebelum かどうか. |
+| `jbw-l08.options[3].meaning` | 見込み = an estimate; asks whether the date is firm or only expected. |  |  | 見込み = anggaran; bertanya sama ada tarikh itu muktamad atau hanya jangkaan. |
+| `jbw-l08.options[4].meaning` | いつ直るか = a question inside a sentence takes the plain form before か. |  |  | いつ直るか = soalan di dalam ayat mengambil bentuk biasa sebelum か. |
+| `jbw-l08.options[4].note` | Inside a longer sentence, use the plain form before か: いつ直るか分かりますか. |  |  | Di dalam ayat yang lebih panjang, gunakan bentuk biasa sebelum か: いつ直るか分かりますか. |
+| `jbw-l09.options[1].meaning` | どちらの部屋にも = in both rooms; どちら + も covers both, に marks where. |  |  | どちらの部屋にも = di kedua-dua bilik; どちら + も meliputi kedua-duanya, に menanda tempat. |
+| `jbw-l09.options[2].meaning` | どちらの部屋にも = for 'both', どちら needs も; どちらの部屋は asks 'which room'. |  |  | どちらの部屋にも = untuk 'kedua-dua', どちら perlu も; どちらの部屋は bertanya 'bilik mana'. |
+| `jbw-l09.options[2].note` | For 'both rooms', どちら needs も: どちらの部屋にも段差があります. With は it becomes a question word. |  |  | Untuk 'kedua-dua bilik', どちら perlu も: どちらの部屋にも段差があります. Dengan は ia menjadi kata tanya. |
+| `jbw-l10.options[1].meaning` | 残れば = the ば form: 残る becomes 残れば; the る is replaced, not kept. |  |  | 残れば = bentuk ば: 残る menjadi 残れば; る diganti, bukan dikekalkan. |
+| `jbw-l10.options[1].note` | Make the ば form from the え sound: 残る → 残れば. 残るれば is not a form. |  |  | Bentuk ば dibuat dengan bunyi え: 残る → 残れば. 残るれば bukan satu bentuk. |
+| `jbw-l10.options[2].meaning` | 残ってくれれば = if the trainer stays for us; くれる shows it helps us. |  |  | 残ってくれれば = jika jurulatih sudi tinggal; くれる menunjukkan ia membantu kita. |
+| `jbw-l10.options[3].meaning` | 残れるなら = if the trainer can stay; なら follows the plain form. |  |  | 残れるなら = jika jurulatih boleh tinggal; なら mengikuti bentuk biasa. |
+| `jbw-l11.options[1].meaning` | 空いていれば = if the room is free; 〜ている for the state, then ば. |  |  | 空いていれば = jika bilik kosong; 〜ている untuk keadaan, kemudian ば. |
+| `jbw-l11.options[2].meaning` | 空いている限り = as long as it stays free; 限り needs the state to hold. |  |  | 空いている限り = asalkan ia kekal kosong; 限り memerlukan keadaan itu berterusan. |
+| `jbw-l11.options[3].meaning` | という条件で = on the condition that; states both needs formally. |  |  | という条件で = dengan syarat; menyatakan kedua-dua keperluan secara formal. |
+| `jbw-l11.options[4].meaning` | 1階に移る = move to the ground floor; 移る marks where you go with に. |  |  | 1階に移る = berpindah ke tingkat bawah; 移る menanda destinasi dengan に. |
+| `jbw-l11.options[4].note` | 移る marks the place you move to with に: 1階に移れます. を is not used with 移る here. |  |  | 移る menanda tempat yang dituju dengan に: 1階に移れます. を tidak digunakan dengan 移る di sini. |
+| `jbw-l12.options[1].meaning` | 直っても = even if it is fixed; て form + も gives the concession. |  |  | 直っても = walaupun ia dibaiki; bentuk て + も memberi makna konsesi. |
+| `jbw-l12.options[2].meaning` | 直っても = ても joins the て form: 直る → 直って → 直っても. |  |  | 直っても = ても bersambung dengan bentuk て: 直る → 直って → 直っても. |
+| `jbw-l12.options[2].note` | ても joins the て form: 直って + も = 直っても. 直るても is not a form. |  |  | ても bersambung dengan bentuk て: 直って + も = 直っても. 直るても bukan satu bentuk. |
+| `jbw-l13.options[1].meaning` | 午前と午後に実施します = run it morning and afternoon; に marks the time. |  |  | 午前と午後に実施します = jalankan pada pagi dan petang; に menanda masa. |
+| `jbw-l13.options[2].meaning` | 終われば = if we finish; そうです reports what the trainer said. |  |  | 終われば = jika kita habis; そうです melaporkan apa yang dikatakan jurulatih. |
+| `jbw-l13.options[3].meaning` | 10人座れます = ten people can sit; the verb comes last in Japanese. |  |  | 10人座れます = sepuluh orang boleh duduk; kata kerja datang di akhir dalam bahasa Jepun. |
+| `jbw-l13.options[3].note` | Japanese puts the verb last: 1階の部屋は10人座れます. 座れる10人 means 'the ten people who can sit'. |  |  | Bahasa Jepun meletakkan kata kerja di akhir: 1階の部屋は10人座れます. 座れる10人 bermaksud 'sepuluh orang yang boleh duduk'. |
+| `jbw-l13.options[4].meaning` | 入ってもらいます = we'll have them join; もらう when you ask others to act. |  |  | 入ってもらいます = kami akan minta mereka masuk; もらう apabila meminta orang lain bertindak. |
+| `jbw-l13.l1` | Malay puts the verb before the number: 'boleh muat sepuluh orang'. Japanese puts the verb last: 10人座れます. |  |  | Bahasa Melayu meletakkan kata kerja sebelum bilangan: 'boleh muat sepuluh orang'. Bahasa Jepun meletakkan kata kerja di akhir: 10人座れます. |
+| `jbw-l14.options[1].meaning` | 昼に帰る人 = people leaving at lunch; the describing part comes before 人. |  |  | 昼に帰る人 = orang yang pulang tengah hari; bahagian penerang datang sebelum 人. |
+| `jbw-l14.options[2].meaning` | 〜を優先する = give priority to; 優先する takes を for who comes first. |  |  | 〜を優先する = mengutamakan; 優先する mengambil を untuk siapa yang didahulukan. |
+| `jbw-l14.options[3].meaning` | 返信の早い順に = in order of reply; 振り分ける = allocate people to groups. |  |  | 返信の早い順に = mengikut susunan jawapan; 振り分ける = mengagihkan orang ke kumpulan. |
+| `jbw-l14.options[4].meaning` | 人を優先する = 優先する takes を for who gets priority, not に. |  |  | 人を優先する = 優先する mengambil を untuk siapa yang diutamakan, bukan に. |
+| `jbw-l14.options[4].note` | 優先する takes the person with を: 予定が決まっている人を優先しましょう. |  |  | 優先する mengambil orang dengan を: 予定が決まっている人を優先しましょう. |
+| `jbw-l15.options[1].meaning` | 全員にお聞きします = I'll ask everyone (humble 聞く); nobody needs to give a reason. |  |  | 全員にお聞きします = saya akan tanya semua (聞く merendah diri); tiada siapa perlu beri sebab. |
+| `jbw-l15.options[2].meaning` | なぜ必要なのか = why you need it; correct, but it singles people out and asks private reasons. |  |  | なぜ必要なのか = mengapa anda perlukannya; betul, tetapi ia mengasingkan orang dan bertanya sebab peribadi. |
+| `jbw-l15.options[2].note` | Correct Japanese, but it singles out two people and asks why. Ask everyone the same question about times instead. |  |  | Bahasa Jepun yang betul, tetapi ia mengasingkan dua orang dan bertanya sebabnya. Tanya semua orang soalan yang sama tentang masa. |
+| `jbw-l16.options[1].meaning` | ご連絡ください = please let us know; ご〜して mixes a humble form into a request. |  |  | ご連絡ください = sila maklumkan; ご〜して mencampurkan bentuk merendah diri ke dalam permintaan. |
+| `jbw-l16.options[1].note` | ご〜する is humble, for your own actions. To ask others, say ご連絡ください. |  |  | ご〜する ialah bentuk merendah diri untuk perbuatan sendiri. Untuk meminta orang lain, sebut ご連絡ください. |
+| `jbw-l16.options[2].meaning` | 教えてください = please tell us; a plain polite request, fine among colleagues. |  |  | 教えてください = sila beritahu kami; permintaan sopan biasa, sesuai antara rakan sekerja. |
+| `jbw-l16.options[3].meaning` | お知らせいただけますか = could you let us know; いただく makes it softer. |  |  | お知らせいただけますか = bolehkah anda maklumkan; いただく menjadikannya lebih lembut. |
+| `jbw-l17.options[1].meaning` | 午前のグループです = you are in the morning group; short and clear. |  |  | 午前のグループです = anda dalam kumpulan pagi; ringkas dan jelas. |
+| `jbw-l17.options[2].meaning` | 入れました = I put you in; 入れる is the doing verb of 入る, with を. |  |  | 入れました = saya masukkan anda; 入れる kata kerja perbuatan bagi 入る, dengan を. |
+| `jbw-l17.options[3].meaning` | 入れました = 入る is 'go in' yourself; to put someone in, use 入れる. |  |  | 入れました = 入る bermaksud 'masuk' sendiri; untuk memasukkan orang, gunakan 入れる. |
+| `jbw-l17.options[3].note` | 入る means you go in yourself. To put someone in a group, use 入れる: 佐々木さんを午前のグループに入れました. |  |  | 入る bermaksud anda masuk sendiri. Untuk memasukkan orang ke kumpulan, gunakan 入れる: 佐々木さんを午前のグループに入れました. |
+| `jbw-l17.options[4].meaning` | 変更はできません = no changes possible; correct, but cold for a participant. |  |  | 変更はできません = tiada perubahan boleh dibuat; betul, tetapi dingin untuk peserta. |
+| `jbw-l17.options[4].note` | Correct, but it sounds cold and closes the door. Say what you arranged and invite them to tell you if it doesn't suit. |  |  | Betul, tetapi kedengaran dingin dan menutup pintu. Nyatakan apa yang diatur dan jemput mereka maklumkan jika tidak sesuai. |
+| `jbw-l18.options[1].meaning` | 伝えればいいでしょうか = what should I tell them; ば + いい asks for advice. |  |  | 伝えればいいでしょうか = apa yang patut saya beritahu; ば + いい meminta nasihat. |
+| `jbw-l18.options[2].meaning` | 決まっていません = has not been decided; with が, the 'gets decided' verb 決まる. |  |  | 決まっていません = belum ditentukan; dengan が, gunakan kata kerja 'menjadi tetap' 決まる. |
+| `jbw-l18.options[2].note` | With が, use the 'gets decided' verb: グループ分けがまだ決まっていません. 決める needs someone deciding and を. |  |  | Dengan が, gunakan kata kerja 'menjadi tetap': グループ分けがまだ決まっていません. 決める perlukan pelaku dan を. |
+| `jbw-l18.options[3].meaning` | 予約します = I'll book; 予約する takes を for the room. |  |  | 予約します = saya akan tempah; 予約する mengambil を untuk bilik. |
+| `jbw-l18.options[4].meaning` | 押さえてもらっています = the venue is holding them for us; もらう = done for us. |  |  | 押さえてもらっています = pihak tempat menyimpannya untuk kita; もらう = dibuat untuk kita. |
+| `jbw-l18.l1` | Malay says 'kumpulan belum ditentukan' with the same root as 'menentukan'. Japanese has a separate 'gets decided' verb: 決まる. |  |  | Bahasa Melayu menyebut 'kumpulan belum ditentukan' dengan kata dasar yang sama seperti 'menentukan'. Bahasa Jepun ada kata kerja lain untuk 'menjadi tetap': 決まる. |
+| `jbw-l19.options[1].meaning` | ご用意しましょうか = shall we arrange; shows regret, then offers another way. |  |  | ご用意しましょうか = bolehkah kami sediakan; menunjukkan kesal, kemudian menawarkan cara lain. |
+| `jbw-l19.options[2].meaning` | 受けられません = you can't take it; correct, but it shuts the participant out. |  |  | 受けられません = anda tidak boleh mengikutinya; betul, tetapi ia menyisihkan peserta. |
+| `jbw-l19.options[2].note` | Correct Japanese, but it shuts the participant out. Show regret first, then offer another way to take part. |  |  | Bahasa Jepun yang betul, tetapi ia menyisihkan peserta. Tunjukkan rasa kesal dahulu, kemudian tawarkan cara lain untuk menyertai. |
+| `jbw-l20.options[1].meaning` | 押さえます = reserve; the usual business word for holding a room. |  |  | 押さえます = tempah; perkataan biasa dalam perniagaan untuk menyimpan bilik. |
+| `jbw-l20.options[2].meaning` | 来てから = after the replies come; てから puts two steps in order. |  |  | 来てから = selepas jawapan sampai; てから menyusun dua langkah. |
+| `jbw-l20.options[3].meaning` | によって決まります = depends on; separates what is fixed from what is open. |  |  | によって決まります = bergantung pada; memisahkan apa yang tetap daripada yang belum. |
+| `jbw-l20.options[4].meaning` | 返信によって = によって is a set phrase; よる takes に, not を. |  |  | 返信によって = によって ungkapan tetap; よる mengambil に, bukan を. |
+| `jbw-l20.options[4].note` | によって is fixed: 返信によって決まります. を cannot replace に here. |  |  | によって ungkapan tetap: 返信によって決まります. を tidak boleh menggantikan に di sini. |
+| `jbw-l21.options[1].meaning` | 張り紙 = a paper notice; サイン in Japanese usually means a signature. |  |  | 張り紙 = notis kertas; サイン dalam bahasa Jepun biasanya bermaksud tandatangan. |
+| `jbw-l21.options[1].note` | In everyday Japanese サイン is a signature. A notice on a door is 張り紙 or 案内. |  |  | Dalam bahasa Jepun harian サイン ialah tandatangan. Notis di pintu ialah 張り紙 atau 案内. |
+| `jbw-l21.options[2].meaning` | 張り紙をする = put up a paper notice; the usual phrase. |  |  | 張り紙をする = menampal notis kertas; ungkapan yang biasa. |
+| `jbw-l21.options[3].meaning` | 貼っておきました = put it up in advance; ておく for preparation. |  |  | 貼っておきました = sudah tampal lebih awal; ておく untuk persediaan. |
+| `jbw-l22.options[1].meaning` | 4時までに = by four; までに is a deadline for finishing. |  |  | 4時までに = sebelum pukul empat; までに ialah had masa untuk selesai. |
+| `jbw-l22.options[2].meaning` | 4時までに = by four; まで means 'until' and does not fit 終わる. |  |  | 4時までに = sebelum pukul empat; まで bermaksud 'sehingga' dan tidak sesuai dengan 終わる. |
+| `jbw-l22.options[2].note` | For a deadline, use までに: 4時までに終わる. まで means 'until' and goes with ongoing actions. |  |  | Untuk had masa, gunakan までに: 4時までに終わる. まで bermaksud 'sehingga' dan digunakan untuk perbuatan berterusan. |
+| `jbw-l23.options[1].meaning` | 変更しました = we changed it; 変更する takes を for the venue. |  |  | 変更しました = kami telah menukarnya; 変更する mengambil を untuk tempat. |
+| `jbw-l23.options[2].meaning` | 2回に分けて = split into two sessions; 回 counts times. |  |  | 2回に分けて = dibahagi kepada dua sesi; 回 mengira kali. |
+| `jbw-l23.options[3].meaning` | 9名 = nine people; people are counted with 名 or 人, not つ. |  |  | 9名 = sembilan orang; orang dikira dengan 名 atau 人, bukan つ. |
+| `jbw-l23.options[3].note` | People take 人 or 名 (more formal): 定員は9名です. つ is for things. |  |  | Orang dikira dengan 人 atau 名 (lebih formal): 定員は9名です. つ untuk benda. |
+| `jbw-l23.options[4].meaning` | お知らせください = please let us know; お〜ください is a polite request. |  |  | お知らせください = sila maklumkan; お〜ください ialah permintaan yang sopan. |
+| `jbw-l23.l1` | Malay can drop the counting word ('sembilan peserta'), so a general counter like つ seems enough. Japanese counts people with 人 or 名. |  |  | Bahasa Melayu boleh menggugurkan penjodoh bilangan ('sembilan peserta'), jadi penjodoh umum seperti つ nampak cukup. Bahasa Jepun mengira orang dengan 人 atau 名. |
+| `jbw-l24.options[1].meaning` | 段差がありませんか = is it step-free; a simple yes or no check. |  |  | 段差がありませんか = adakah ia tanpa tangga; semakan ya atau tidak yang mudah. |
+| `jbw-l24.options[2].meaning` | 来られなくなっても = even if they can no longer come; ても keeps the request. |  |  | 来られなくなっても = walaupun mereka tidak dapat datang lagi; ても mengekalkan permintaan. |
+| `jbw-l24.options[3].meaning` | 前提で = on the assumption that; offers a fallback politely. |  |  | 前提で = dengan andaian bahawa; menawarkan pelan sandaran dengan sopan. |
+| `jbw-l24.options[4].meaning` | 正確に教えてください = tell me exactly; correct, but a demand the venue can't meet. |  |  | 正確に教えてください = beritahu saya dengan tepat; betul, tetapi tuntutan yang tidak dapat dipenuhi. |
+| `jbw-l24.options[4].note` | Correct, but a flat demand for something the venue can't promise. Ask what they can confirm. |  |  | Betul, tetapi tuntutan terus untuk sesuatu yang pihak tempat tidak dapat janjikan. Tanya apa yang mereka boleh sahkan. |
+| `jbw-l25.options[1].meaning` | とは限らない = not necessarily; softly says the plan is risky. |  |  | とは限らない = tidak semestinya; menyatakan dengan lembut bahawa rancangan itu berisiko. |
+| `jbw-l25.options[2].meaning` | 間違いです = it's a mistake; correct, but too direct to your manager. |  |  | 間違いです = itu satu kesilapan; betul, tetapi terlalu terus kepada pengurus. |
+| `jbw-l25.options[2].note` | Correct, but too direct to say to your manager. Give the reason and soften it: 〜のは少し心配です. |  |  | Betul, tetapi terlalu terus untuk dikatakan kepada pengurus. Beri sebab dan lembutkannya: 〜のは少し心配です. |
+| `freer.intro` | Now speak for longer: call the venue and agree what it can guarantee, then handle a second problem. Use the questions as a guide. |  |  | Sekarang bercakap lebih lama: telefon pihak tempat dan setuju apa yang boleh dijamin, kemudian uruskan masalah kedua. Gunakan soalan sebagai panduan. |
+| `freer.teacher` | Pairs: one is the organiser (Role A), one is the venue (Role B: the ground-floor room seats ten, a second trainer is free after lunch). Swap roles for the second task. Keep access about the room, not about people. |  |  | Berpasangan: seorang penganjur (Peranan A), seorang pihak tempat (Peranan B: bilik tingkat bawah muat sepuluh orang, jurulatih kedua lapang selepas makan tengah hari). Tukar peranan untuk tugasan kedua. Akses tentang bilik, bukan tentang orang. |
+| `jbw-f1.task` | You organise a workshop at head office for eighteen people. Four must leave before lunch. The lift is out, so call the venue and agree what it can guarantee and what you can tell the participants. |  |  | Anda menganjurkan bengkel di ibu pejabat untuk lapan belas orang. Empat orang perlu pulang sebelum makan tengah hari. Lif rosak, jadi telefon pihak tempat dan setuju apa yang boleh dijamin dan apa yang boleh anda maklumkan kepada peserta. |
+| `jbw-f2.options[1].meaning` | 変えました = with を, use the doing verb 変える; 変わる takes が. |  |  | 変えました = dengan を, gunakan kata kerja perbuatan 変える; 変わる mengambil が. |
+| `jbw-f2.options[1].note` | With を, use the doing verb 変える: 会場を変えました. Or keep 変わる with が: 会場が変わりました. |  |  | Dengan を, gunakan kata kerja perbuatan 変える: 会場を変えました. Atau kekalkan 変わる dengan が: 会場が変わりました. |
+| `jbw-f2.options[2].meaning` | 会場が変わりました = the venue has changed; 変わる with が. |  |  | 会場が変わりました = tempat telah berubah; 変わる dengan が. |
+| `jbw-f2.options[3].meaning` | 受講できるよう = so that everyone can attend; gives the reason without naming anyone. |  |  | 受講できるよう = supaya semua boleh hadir; memberi sebab tanpa menyebut sesiapa. |
+| `jbw-f3.task` | The second trainer cancels. Say what the organiser can promise today, what is still open, and give one participant a two-sentence update. |  |  | Jurulatih kedua membatalkan. Nyatakan apa yang penganjur boleh janjikan hari ini, apa yang belum diputuskan, dan beri seorang peserta makluman dua ayat. |
+| `jbw-f4.options[1].meaning` | ご連絡いたします = I'll contact you (humble); なさる raises the doer, so not for yourself. |  |  | ご連絡いたします = saya akan hubungi (merendah diri); なさる meninggikan pelaku, bukan untuk diri sendiri. |
+| `jbw-f4.options[1].note` | なさる is respectful, for other people's actions. For your own, use the humble いたす: 明日ご連絡いたします. |  |  | なさる ialah bentuk hormat untuk perbuatan orang lain. Untuk perbuatan sendiri, gunakan いたす: 明日ご連絡いたします. |
+| `jbw-f4.options[2].meaning` | 連絡します = I'll contact you; plain polite is fine here. |  |  | 連絡します = saya akan hubungi; bentuk sopan biasa sesuai di sini. |
+| `jbw-f4.options[3].meaning` | 講師の都合によります = depends on the trainer; names the open point. |  |  | 講師の都合によります = bergantung pada jurulatih; menyebut perkara yang belum tetap. |
+| `wrapup.intro` | Look back at today's phrases, then do the five-item exit check. |  |  | Imbas kembali frasa hari ini, kemudian buat semakan akhir lima item. |
+| `wrapup.teacher` | Go back to the room-change story from the warm-up. Ask the room to retell it with 〜ば, 〜ない限り and 〜ても. |  |  | Kembali kepada cerita pertukaran bilik dari sesi suai mula. Minta kelas menceritakannya semula dengan 〜ば, 〜ない限り dan 〜ても. |
+| `jbw-m2.title` | Today's five rules | 今日の5つのルール |  | Lima peraturan hari ini |
+| `jbw-m2.points[1]` | Conditions: 〜ば (終われば, できれば), なら after the plain form, and 〜限り for 'as long as'. |  |  | Syarat: 〜ば (終われば, できれば), なら selepas bentuk biasa, dan 〜限り untuk 'asalkan'. |
+| `jbw-m2.points[2]` | 〜ない限り means 'unless'; 〜ても and たとえ〜ても say the plan stays whatever happens. |  |  | 〜ない限り bermaksud 'melainkan'; 〜ても dan たとえ〜ても bermaksud rancangan kekal walau apa berlaku. |
+| `jbw-m2.points[3]` | Verb pairs: 部屋が変わる / 部屋を変える, 時間が決まる / 時間を決める. Check the particle. |  |  | Pasangan kata kerja: 部屋が変わる / 部屋を変える, 時間が決まる / 時間を決める. Semak partikelnya. |
+| `jbw-m2.points[4]` | Ask everyone the same question. A wheelchair ramp is スロープ, and a lift is エレベーター. |  |  | Tanya semua orang soalan yang sama. 'Ramp' kerusi roda ialah スロープ, dan lif ialah エレベーター. |
+| `jbw-m2.points[5]` | までに is a deadline (4時までに終わる). 連絡する and 参加する mark the person or the event with に. |  |  | までに ialah had masa (4時までに終わる). 連絡する dan 参加する menanda orang atau acara dengan に. |
+| `jbw-e1.options[1].meaning` | エレベーター = a lift; the standard word for a passenger lift in a building. |  |  | エレベーター = lif; perkataan biasa untuk lif penumpang di bangunan. |
+| `jbw-e1.options[2].meaning` | エレベーター = リフト is a ski lift or lifting machine; a building lift is エレベーター. |  |  | エレベーター = リフト ialah lif ski atau mesin angkat; lif bangunan ialah エレベーター. |
+| `jbw-e1.options[2].note` | In Japanese リフト is a ski lift or a lifting machine. A passenger lift in a building is エレベーター. |  |  | Dalam bahasa Jepun リフト ialah lif ski atau mesin angkat. Lif penumpang di bangunan ialah エレベーター. |
+| `jbw-e2.options[1].meaning` | 直れば = if it gets fixed; the ば form of 直る, with が. |  |  | 直れば = jika ia dibaiki; bentuk ば bagi 直る, dengan が. |
+| `jbw-e2.options[2].meaning` | 直れば = with が the lift gets fixed: 直る; 直す needs someone fixing it. |  |  | 直れば = dengan が lif itu dibaiki: 直る; 直す perlukan orang yang membaiki. |
+| `jbw-e2.options[2].note` | With が, use the 'gets fixed' verb 直る: エレベーターが直れば. 直す needs a person and を. |  |  | Dengan が, gunakan kata kerja 'menjadi baik' 直る: エレベーターが直れば. 直す perlukan pelaku dan を. |
+| `jbw-e3.options[1].meaning` | 回にも参加できます = can join either session; 参加する marks the event with に. |  |  | 回にも参加できます = boleh sertai mana-mana sesi; 参加する menanda acara dengan に. |
+| `jbw-e3.options[2].meaning` | ご参加いただけます = you are welcome to join; polite いただける. |  |  | ご参加いただけます = anda dialu-alukan untuk sertai; いただける yang sopan. |
+| `jbw-e3.options[3].meaning` | できます = the polite form is できます; a plain verb + です is not standard. |  |  | できます = bentuk sopannya できます; kata kerja biasa + です tidak standard. |
+| `jbw-e3.options[3].note` | Make a verb polite with ます: できます. です does not follow a plain verb like できる. |  |  | Jadikan kata kerja sopan dengan ます: できます. です tidak mengikuti kata kerja biasa seperti できる. |
+| `jbw-e4.options[1].meaning` | 確認するまで = until they confirm; まで follows the dictionary form, not 〜た. |  |  | 確認するまで = sehingga mereka mengesahkan; まで mengikuti bentuk kamus, bukan 〜た. |
+| `jbw-e4.options[1].note` | まで follows the dictionary form, even for the future: 確認するまで. 確認したまで is not used here. |  |  | まで mengikuti bentuk kamus, walaupun untuk masa depan: 確認するまで. 確認したまで tidak digunakan di sini. |
+| `jbw-e4.options[2].meaning` | 確認するまで = until they confirm; nothing can be promised before that. |  |  | 確認するまで = sehingga mereka mengesahkan; tiada apa boleh dijanjikan sebelum itu. |
+| `jbw-e4.options[3].meaning` | 確認が取れるまでは = until we get confirmation; は stresses the limit. |  |  | 確認が取れるまでは = sehingga kami dapat pengesahan; は menegaskan had itu. |
+| `jbw-e5.options[1].meaning` | ご協力 = cooperation; thanks people for their help and patience. |  |  | ご協力 = kerjasama; berterima kasih atas bantuan dan kesabaran mereka. |
+| `jbw-e5.options[2].meaning` | 始まります = starts; 始まる happens by itself, so no を. |  |  | 始まります = bermula; 始まる berlaku dengan sendiri, jadi tiada を. |
+| `jbw-e5.options[3].meaning` | 回に参加する = join the session; 参加する marks the event with に. |  |  | 回に参加する = sertai sesi; 参加する menanda acara dengan に. |
+| `jbw-e5.options[3].note` | 参加する marks the event with に: 午後の回に参加したい方は. を is not used. |  |  | 参加する menanda acara dengan に: 午後の回に参加したい方は. を tidak digunakan. |
+| `jbw-e5.options[4].meaning` | 来たら = once the replies come; then the next step follows. |  |  | 来たら = sebaik sahaja jawapan sampai; kemudian langkah seterusnya. |
+| `jbw-e5.l1` | Malay 'menyertai sesi petang' takes a direct object, so を feels right. Japanese 参加する marks the event with に. |  |  | 'Menyertai sesi petang' dalam bahasa Melayu mengambil objek terus, jadi を terasa betul. Dalam bahasa Jepun, 参加する menanda acara dengan に. |
+
 ## focus (ja): lessons/ja-particles-lesson
 
 | Key | English | 日本語 | JA → EN | Bahasa Melayu |

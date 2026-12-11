@@ -1,0 +1,1592 @@
+{
+ "id": "ja-biz-numbers",
+ "group": "business",
+ "icon": "📈",
+ "order": 6,
+ "title": {
+  "en": "Presenting numbers",
+  "ja": "数字を発表する",
+  "ms": "Membentangkan angka"
+ },
+ "summary": {
+  "en": "Describe trends, compare periods and round figures in Japanese: 増える and 増やす, 万 and 億, 約 and 弱, より.",
+  "ja": "日本語で傾向を説明し、期間を比べ、数字を丸めて言う：増える・増やす、万・億、約・弱、より。",
+  "ms": "Terangkan trend, bandingkan tempoh dan bundarkan angka dalam bahasa Jepun: 増える dan 増やす, 万 dan 億, 約 dan 弱, より."
+ },
+ "goal": {
+  "en": "Present a chart to your manager or head office in Japanese: say what went up or down and by how much, compare it with an earlier period, and round the numbers.",
+  "ms": "Bentangkan carta kepada pengurus atau ibu pejabat dalam bahasa Jepun: sebut apa yang naik atau turun dan sebanyak mana, bandingkan dengan tempoh sebelumnya, dan bundarkan angka."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Talk about the numbers you use at work. Then two quick pairs and a report with one slip.",
+    "ms": "Bercakap tentang angka yang anda gunakan di tempat kerja. Kemudian dua pasangan pantas dan satu laporan yang ada kesilapan."
+   },
+   "teacher": {
+    "en": "Write two real numbers from the room on the board (staff numbers, orders). Ask how to say them in Japanese; you will use them again in the wrap-up.",
+    "ms": "Tulis dua angka sebenar daripada kelas di papan (bilangan kakitangan, pesanan). Tanya cara menyebutnya dalam bahasa Jepun; anda akan menggunakannya semula semasa rumusan."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "jbn-w1",
+     "band": 2,
+     "task": {
+      "en": "Numbers at work. Answer the three questions with examples.",
+      "ms": "Angka di tempat kerja. Jawab tiga soalan dengan contoh."
+     },
+     "questions": [
+      "仕事でどんな数字を報告しますか。",
+      "だれに、どのくらいの頻度で報告しますか。",
+      "日本語で言いにくい数字はどれですか。"
+     ],
+     "phrases": [
+      "〜を報告しています。",
+      "毎週・毎月",
+      "上司に・本社に",
+      "〜のような大きい数字は難しいです。"
+     ],
+     "models": {
+      "2": "毎月、売上の数字を報告しています。上司と本社にメールで送ります。150万のような大きい数字は難しいです。",
+      "3": "毎月の売上と返品の数を報告しています。上司には毎月、大阪の本社には四半期ごとに発表します。大きい数字、特に「万」や「億」を速く言うのは難しいです。",
+      "4": "私は月次の売上と返品率を担当していて、上司には毎月、大阪本社には四半期ごとに報告しています。難しいのは大きな数字をすらすら言うことで、特に「1.5ミリオン」を頭の中で「150万」に直すのに時間がかかります。"
+     }
+    },
+    {
+     "id": "jbn-l01",
+     "kind": "pair",
+     "band": 2,
+     "context": "Describing a chart",
+     "options": [
+      {
+       "text": "3月は売上が8%増えました。",
+       "meaning": {
+        "en": "8%増えました = rose by 8%; the amount of a change takes no particle.",
+        "ms": "8%増えました = naik sebanyak 8%; jumlah perubahan tidak menggunakan partikel."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "3月は売上が8%で増えました。",
+       "meaning": {
+        "en": "8%で = at or by means of 8%; the amount of a change takes no particle.",
+        "ms": "8%で = pada atau dengan 8%; jumlah perubahan tidak menggunakan partikel."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "Put the amount of a change straight before the verb: 8%増えました. 8%に増えました means it rose to 8%.",
+        "ms": "Letakkan jumlah perubahan terus sebelum kata kerja: 8%増えました. 8%に増えました bermaksud naik menjadi 8%."
+       },
+       "fix": "3月は売上が8%増えました。"
+      }
+     ]
+    },
+    {
+     "id": "jbn-l02",
+     "kind": "pair",
+     "band": 2,
+     "context": "Saying a big number",
+     "options": [
+      {
+       "text": "昨年は500万台を販売しました。",
+       "meaning": {
+        "en": "500万台 = five million units; Japanese counts in 万 (10,000), so five million is 500万.",
+        "ms": "500万台 = lima juta unit; bahasa Jepun mengira dalam 万 (10,000), jadi lima juta ialah 500万."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "昨年は5ミリオン台を販売しました。",
+       "meaning": {
+        "en": "ミリオン = million, only in set words like ミリオンセラー; figures use 万 and 億.",
+        "ms": "ミリオン = juta, hanya dalam perkataan tetap seperti ミリオンセラー; angka menggunakan 万 dan 億."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "Japanese does not say ミリオン for figures. Count in 万 (10,000): five million is 500万.",
+        "ms": "Bahasa Jepun tidak menyebut ミリオン untuk angka. Kira dalam 万 (10,000): lima juta ialah 500万."
+       },
+       "fix": "昨年は500万台を販売しました。"
+      }
+     ]
+    },
+    {
+     "id": "jbn-l03",
+     "kind": "slip",
+     "band": 2,
+     "context": "Aisyah presents last month's results",
+     "options": [
+      {
+       "text": "おはようございます。先月の実績をご報告します。",
+       "meaning": {
+        "en": "ご報告します = I will report; the humble ご〜します for your own action.",
+        "ms": "ご報告します = saya akan melaporkan; bentuk merendah diri ご〜します untuk perbuatan sendiri."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "グラフのとおり、注文が増えました。",
+       "meaning": {
+        "en": "グラフのとおり = as the graph shows; points the audience to the chart.",
+        "ms": "グラフのとおり = seperti yang ditunjukkan graf; mengarahkan hadirin kepada carta."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "日本からの注文が大きく増やしました。",
+       "meaning": {
+        "en": "増やしました = we increased something; with が and no doer, use 増えました.",
+        "ms": "増やしました = kami menambah sesuatu; dengan が dan tanpa pelaku, gunakan 増えました."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "The orders rose by themselves, so use 増える: 注文が大きく増えました. 増やす needs a doer: 注文を増やす.",
+        "ms": "Pesanan naik dengan sendirinya, jadi gunakan 増える: 注文が大きく増えました. 増やす memerlukan pelaku: 注文を増やす."
+       },
+       "fix": "日本からの注文が大きく増えました。"
+      },
+      {
+       "text": "その多くは新モデルの注文でした。",
+       "meaning": {
+        "en": "その多く = most of them; the greater part of the orders.",
+        "ms": "その多く = kebanyakannya; sebahagian besar daripada pesanan itu."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Malay builds both from one root, meningkat and meningkatkan, so 増える and 増やす feel the same. Japanese uses two verbs.",
+      "ms": "Bahasa Melayu membina kedua-duanya daripada satu kata dasar, meningkat dan meningkatkan, jadi 増える dan 増やす terasa sama. Bahasa Jepun menggunakan dua kata kerja."
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Listen to Lee's quarterly report to head office. Notice the highlighted words, then check what you noticed.",
+    "ms": "Dengar laporan suku tahunan Lee kepada ibu pejabat. Perhatikan perkataan yang ditonjolkan, kemudian semak apa yang anda perasan."
+   },
+   "teacher": {
+    "en": "Play the report (P). Draw the line for July to September on the board as learners describe it in Japanese.",
+    "ms": "Mainkan laporan (P). Lukis garis Julai hingga September di papan semasa pelajar menerangkannya dalam bahasa Jepun."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "jbn-m1",
+     "title": {
+      "en": "Third-quarter results for the Osaka head office, Aozora Electronics, Penang",
+      "ja": "大阪本社への第3四半期の報告（アオゾラ電子、ペナン）",
+      "ms": "Keputusan suku ketiga untuk ibu pejabat Osaka, Aozora Electronics, Pulau Pinang"
+     },
+     "lines": [
+      {
+       "speaker": "リー",
+       "text": "それでは、第3四半期の実績を**ご報告いたします**。こちらのグラフを**ご覧ください**。"
+      },
+      {
+       "speaker": "リー",
+       "text": "7月は、売上が前の月より**約15%増えました**。"
+      },
+      {
+       "speaker": "リー",
+       "text": "8月は**横ばい**で、9月は**わずかに減りました**。"
+      },
+      {
+       "speaker": "リー",
+       "text": "第2四半期**と比べると**、売上高は**9%ほど**伸びています。"
+      },
+      {
+       "speaker": "佐藤",
+       "text": "受注件数はどうですか。"
+      },
+      {
+       "speaker": "リー",
+       "text": "受注件数も、450件**から**520件**に増えています**。"
+      },
+      {
+       "speaker": "リー",
+       "text": "全体として、売上高は初めて1億2千万円**に達しました**。"
+      }
+     ],
+     "points": [
+      {
+       "en": "Rise by itself: 増える, 上がる, 伸びる. Raise it: 増やす, 上げる. The amount takes no particle: 15%増えました.",
+       "ms": "Naik dengan sendiri: 増える, 上がる, 伸びる. Menaikkan: 増やす, 上げる. Jumlah tanpa partikel: 15%増えました."
+      },
+      {
+       "en": "From and to: 450件から520件に増えました. The new level takes に, as in 1億2千万円に達しました.",
+       "ms": "Dari dan menjadi: 450件から520件に増えました. Paras baharu menggunakan に, seperti 1億2千万円に達しました."
+      },
+      {
+       "en": "How much: 大幅に, 少し, わずかに. No change: 横ばい. Before a verb, a な word takes に.",
+       "ms": "Sebanyak mana: 大幅に, 少し, わずかに. Tiada perubahan: 横ばい. Sebelum kata kerja, perkataan な menggunakan に."
+      },
+      {
+       "en": "Compare: 〜と比べると, 〜より. Round: 約 before the number; ほど, ぐらい, 弱, 強 after it.",
+       "ms": "Bandingkan: 〜と比べると, 〜より. Bundarkan: 約 sebelum nombor; ほど, ぐらい, 弱, 強 selepasnya."
+      },
+      {
+       "en": "A change that continues up to now: 〜ています. For head office: ご報告いたします, ご覧ください.",
+       "ms": "Perubahan yang berterusan hingga kini: 〜ています. Untuk ibu pejabat: ご報告いたします, ご覧ください."
+      }
+     ]
+    },
+    {
+     "id": "jbn-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "You sold 9,870 units",
+     "prompt": "どの丸め方が使えますか。",
+     "options": [
+      {
+       "text": "約1万台を販売しました。",
+       "meaning": {
+        "en": "約1万台 = about 10,000 units; 約 goes before the number.",
+        "ms": "約1万台 = kira-kira 10,000 unit; 約 diletakkan sebelum nombor."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "1万台弱を販売しました。",
+       "meaning": {
+        "en": "1万台弱 = just under 10,000; 弱 after the number means a little less.",
+        "ms": "1万台弱 = kurang sedikit daripada 10,000; 弱 selepas nombor bermaksud kurang sedikit."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "販売台数は1万台に迫りました。",
+       "meaning": {
+        "en": "1万台に迫る = came close to 10,000; formal report style.",
+        "ms": "1万台に迫る = hampir mencecah 10,000; gaya laporan formal."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "1万台約を販売しました。",
+       "meaning": {
+        "en": "約 = about; it always goes before the number, never after it.",
+        "ms": "約 = kira-kira; ia sentiasa sebelum nombor, bukan selepasnya."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "約 goes before the number: 約1万台. ぐらい and ほど go after it: 1万台ぐらい.",
+        "ms": "約 diletakkan sebelum nombor: 約1万台. ぐらい dan ほど selepasnya: 1万台ぐらい."
+       },
+       "fix": "約1万台を販売しました。"
+      }
+     ]
+    },
+    {
+     "id": "jbn-l05",
+     "kind": "pair",
+     "band": 2,
+     "context": "Comparing two quarters",
+     "options": [
+      {
+       "text": "前の四半期と比べて、コストは4%増えています。",
+       "meaning": {
+        "en": "〜と比べて = compared with; the thing you compare against takes と.",
+        "ms": "〜と比べて = berbanding dengan; perkara yang dibandingkan menggunakan と."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "前の四半期を比べて、コストは4%増えています。",
+       "meaning": {
+        "en": "〜を比べて = comparing things yourself; 'compared with X' is Xと比べて.",
+        "ms": "〜を比べて = membandingkan beberapa perkara; 'berbanding dengan X' ialah Xと比べて."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "'Compared with' is 〜と比べて or 〜に比べて. を marks the things you compare: AとBを比べる.",
+        "ms": "'Berbanding dengan' ialah 〜と比べて atau 〜に比べて. を menandakan perkara yang dibandingkan: AとBを比べる."
+       },
+       "fix": "前の四半期と比べて、コストは4%増えています。"
+      }
+     ]
+    },
+    {
+     "id": "jbn-l06",
+     "kind": "spot",
+     "band": 2,
+     "context": "Online sales since April",
+     "options": [
+      {
+       "text": "4月から、オンライン売上は20%増えます。",
+       "meaning": {
+        "en": "増えます = will rise; a change from April up to now needs 増えています.",
+        "ms": "増えます = akan naik; perubahan dari April hingga kini memerlukan 増えています."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "For a change from a past point up to now, use 〜ている: 4月から20%増えています.",
+        "ms": "Untuk perubahan dari satu masa lalu hingga kini, gunakan 〜ている: 4月から20%増えています."
+       },
+       "fix": "4月から、オンライン売上は20%増えています。"
+      },
+      {
+       "text": "4月から、オンライン売上は20%増えています。",
+       "meaning": {
+        "en": "増えています = has risen and is still higher; the rise from April up to now.",
+        "ms": "増えています = sudah naik dan masih tinggi; kenaikan dari April hingga sekarang."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "4月以降、オンライン売上は着実に伸び、合計で20%増加しています。",
+       "meaning": {
+        "en": "着実に伸び = grew steadily; 合計で = in total.",
+        "ms": "着実に伸び = berkembang dengan stabil; 合計で = secara keseluruhan."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jbn-l07",
+     "kind": "slip",
+     "band": 3,
+     "context": "Lee explains a fall in sales",
+     "options": [
+      {
+       "text": "9月は売上がわずかに減りました。",
+       "meaning": {
+        "en": "わずかに減りました = fell slightly; わずか takes に before a verb.",
+        "ms": "わずかに減りました = turun sedikit; わずか menggunakan に sebelum kata kerja."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "主な原因は、祝日が多かったことです。",
+       "meaning": {
+        "en": "主な原因 = the main cause; 〜ことです turns the reason into a noun.",
+        "ms": "主な原因 = punca utama; 〜ことです menjadikan sebab itu kata nama."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "8月末は連休ので、工場が5日間止まりました。",
+       "meaning": {
+        "en": "連休ので = a noun cannot take ので directly; say 連休だったので.",
+        "ms": "連休ので = kata nama tidak boleh terus diikuti ので; sebut 連休だったので."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "A noun needs な or だった before ので: 連休だったので.",
+        "ms": "Kata nama memerlukan な atau だった sebelum ので: 連休だったので."
+       },
+       "fix": "8月末は連休だったので、工場が5日間止まりました。"
+      },
+      {
+       "text": "第4四半期には回復する見込みです。",
+       "meaning": {
+        "en": "回復する見込み = expected to recover; the verb links straight to 見込み.",
+        "ms": "回復する見込み = dijangka pulih; kata kerja terus bersambung dengan 見込み."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Malay puts a noun straight after 'kerana' or 'sebab' (kerana cuti), so ので goes straight after the noun. Japanese needs な or だった.",
+      "ms": "Bahasa Melayu meletakkan kata nama terus selepas 'kerana' atau 'sebab' (kerana cuti), jadi ので terus selepas kata nama. Bahasa Jepun memerlukan な atau だった."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Eighteen short items: up and down, how much, how fast, comparisons, counting and rounding. Read every explanation, even when you are right.",
+    "ms": "Lapan belas soalan ringkas: naik dan turun, sebanyak mana, berapa cepat, perbandingan, pengiraan dan pembundaran. Baca setiap penerangan, walaupun anda betul."
+   },
+   "teacher": {
+    "en": "Keep a quick sketch of each trend on the board. Learners say the Japanese sentence before you reveal.",
+    "ms": "Lakar setiap trend dengan cepat di papan. Pelajar sebut ayat bahasa Jepun sebelum anda menunjukkan jawapan."
+   },
+   "steps": [
+    {
+     "id": "jbn-l08",
+     "kind": "choice",
+     "band": 2,
+     "context": "A line that goes up every month",
+     "prompt": "どの説明が使えますか。",
+     "options": [
+      {
+       "text": "売上が毎月増えました。",
+       "meaning": {
+        "en": "増えました = went up; sales rise by themselves, so 増える.",
+        "ms": "増えました = naik; jualan naik dengan sendiri, jadi 増える."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "売上は1年を通して着実に伸びました。",
+       "meaning": {
+        "en": "1年を通して = throughout the year; 着実に = steadily.",
+        "ms": "1年を通して = sepanjang tahun; 着実に = dengan stabil."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "売上は前月比で毎月増加を続けました。",
+       "meaning": {
+        "en": "前月比で = compared with the month before; report style for 'month on month'.",
+        "ms": "前月比で = berbanding bulan sebelumnya; gaya laporan untuk 'bulan ke bulan'."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "売上が毎月増やしました。",
+       "meaning": {
+        "en": "増やしました = increased something; 売上が needs the verb for rising by itself.",
+        "ms": "増やしました = menambah sesuatu; 売上が memerlukan kata kerja untuk naik dengan sendiri."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "Sales is what rises, so use 増える: 売上が増えました. 増やす needs a doer: 当社は売上を増やしました.",
+        "ms": "Jualan yang naik, jadi gunakan 増える: 売上が増えました. 増やす memerlukan pelaku: 当社は売上を増やしました."
+       },
+       "fix": "売上が毎月増えました。"
+      }
+     ]
+    },
+    {
+     "id": "jbn-l09",
+     "kind": "pair",
+     "band": 2,
+     "context": "Reporting a drop",
+     "options": [
+      {
+       "text": "前の四半期、利益は3%減りました。",
+       "meaning": {
+        "en": "減りました = went down; 減る is a u-verb, so 減ります, 減りました.",
+        "ms": "減りました = turun; 減る ialah kata kerja u, jadi 減ります, 減りました."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "前の四半期、利益は3%減るました。",
+       "meaning": {
+        "en": "減るました = not a form; ます joins the stem 減り, not the dictionary form.",
+        "ms": "減るました = bukan bentuk yang betul; ます bersambung dengan 減り, bukan bentuk kamus."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "ます joins the verb stem: 減る becomes 減ります, 減りました.",
+        "ms": "ます bersambung dengan pangkal kata kerja: 減る menjadi 減ります, 減りました."
+       },
+       "fix": "前の四半期、利益は3%減りました。"
+      }
+     ]
+    },
+    {
+     "id": "jbn-l10",
+     "kind": "spot",
+     "band": 3,
+     "context": "Presenting this year's result",
+     "options": [
+      {
+       "text": "今年の売上は、去年から約20%高いです。",
+       "meaning": {
+        "en": "去年から = from or since last year; 'than' in a comparison is より.",
+        "ms": "去年から = dari atau sejak tahun lepas; 'daripada' dalam perbandingan ialah より."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "'Than' is より: 去年より約20%高いです. から means 'from' or 'since'.",
+        "ms": "'Daripada' (perbandingan) ialah より: 去年より約20%高いです. から bermaksud 'dari' atau 'sejak'."
+       },
+       "fix": "今年の売上は、去年より約20%高いです。",
+       "review": "去年から20%高くなっています ('up 20% since last year') is fine; with the plain 高いです, から for 'than' is wrong."
+      },
+      {
+       "text": "今年の売上は、去年より約20%高いです。",
+       "meaning": {
+        "en": "去年より = than last year; より marks what you compare with.",
+        "ms": "去年より = daripada tahun lepas; より menandakan perkara yang dibandingkan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "今年の売上は、前年比で2割ほど増えています。",
+       "meaning": {
+        "en": "2割 = 20%; 割 counts tenths, common in reports and speech.",
+        "ms": "2割 = 20%; 割 mengira persepuluh, biasa dalam laporan dan percakapan."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jbn-l11",
+     "kind": "choice",
+     "band": 3,
+     "context": "Comparing two factories",
+     "prompt": "どの比べ方が使えますか。",
+     "options": [
+      {
+       "text": "ペナン工場はジョホール工場より多く生産しました。",
+       "meaning": {
+        "en": "多く生産しました = produced more; 多い becomes 多く before a verb.",
+        "ms": "多く生産しました = mengeluarkan lebih banyak; 多い menjadi 多く sebelum kata kerja."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "ペナン工場の生産台数は、ジョホール工場の2倍でした。",
+       "meaning": {
+        "en": "2倍 = twice as much; Xの2倍 = double X.",
+        "ms": "2倍 = dua kali ganda; Xの2倍 = dua kali X."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "ペナン工場の生産量は、ジョホール工場の倍に上りました。",
+       "meaning": {
+        "en": "倍に上りました = reached double; 上る here means a total reaches a level.",
+        "ms": "倍に上りました = mencecah dua kali ganda; 上る di sini bermaksud jumlah mencapai satu paras."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "ペナン工場はジョホール工場より多い生産しました。",
+       "meaning": {
+        "en": "多い生産 = 多い describes a noun; before a verb use 多く.",
+        "ms": "多い生産 = 多い menerangkan kata nama; sebelum kata kerja gunakan 多く."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "Before a verb, an い adjective takes its く form: 多く生産しました.",
+        "ms": "Sebelum kata kerja, kata adjektif い menggunakan bentuk く: 多く生産しました."
+       },
+       "fix": "ペナン工場はジョホール工場より多く生産しました。"
+      }
+     ]
+    },
+    {
+     "id": "jbn-l12",
+     "kind": "pair",
+     "band": 2,
+     "context": "Giving a forecast",
+     "options": [
+      {
+       "text": "来期は、売上が再び増える見込みです。",
+       "meaning": {
+        "en": "増える見込み = expected to rise; a verb links straight to a noun.",
+        "ms": "増える見込み = dijangka naik; kata kerja terus bersambung dengan kata nama."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "来期は、売上が再び増えるの見込みです。",
+       "meaning": {
+        "en": "増えるの見込み = の joins two nouns; a verb takes no の before a noun.",
+        "ms": "増えるの見込み = の menyambung dua kata nama; kata kerja tidak memerlukan の sebelum kata nama."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "A verb links straight to the noun: 増える見込みです. の joins two nouns: 来期の見込み.",
+        "ms": "Kata kerja terus bersambung dengan kata nama: 増える見込みです. の menyambung dua kata nama: 来期の見込み."
+       },
+       "fix": "来期は、売上が再び増える見込みです。"
+      }
+     ]
+    },
+    {
+     "id": "jbn-l13",
+     "kind": "slip",
+     "band": 2,
+     "context": "Siti presents staff numbers",
+     "options": [
+      {
+       "text": "現在、シャーアラム工場の社員は240人です。",
+       "meaning": {
+        "en": "240人 = 240 people; people take the counter 人.",
+        "ms": "240人 = 240 orang; manusia menggunakan penjodoh bilangan 人."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "去年より30人多いです。",
+       "meaning": {
+        "en": "30人多い = 30 more people; the number goes before 多い.",
+        "ms": "30人多い = 30 orang lebih ramai; nombor diletakkan sebelum 多い."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "来年はオペレーターを200個採用する予定です。",
+       "meaning": {
+        "en": "200個 = 200 small things; people take 人, or 名 in formal reports.",
+        "ms": "200個 = 200 benda kecil; manusia menggunakan 人, atau 名 dalam laporan formal."
+       },
+       "verdict": "wrong",
+       "error": "counter",
+       "note": {
+        "en": "People are counted with 人 (or 名 in formal reports): オペレーターを200人採用します. 個 is for small objects.",
+        "ms": "Manusia dikira dengan 人 (atau 名 dalam laporan formal): オペレーターを200人採用します. 個 untuk benda kecil."
+       },
+       "fix": "来年はオペレーターを200人採用する予定です。"
+      },
+      {
+       "text": "その多くは新しいラインで働きます。",
+       "meaning": {
+        "en": "ラインで働きます = work on the line; the place of work takes で.",
+        "ms": "ラインで働きます = bekerja di barisan pengeluaran; tempat bekerja menggunakan で."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Malay uses 'buah' as a general counter for many things, so 個 feels safe everywhere. People always take 人.",
+      "ms": "Bahasa Melayu menggunakan 'buah' sebagai penjodoh bilangan umum, jadi 個 terasa selamat di mana-mana. Manusia sentiasa menggunakan 人."
+     }
+    },
+    {
+     "id": "jbn-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "A slide with a sharp fall in June",
+     "prompt": "どの説明が使えますか。",
+     "options": [
+      {
+       "text": "6月は売上がかなり下がりました。",
+       "meaning": {
+        "en": "かなり下がりました = went down a lot; かなり = quite a lot.",
+        "ms": "かなり下がりました = turun banyak; かなり = agak banyak."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "6月は売上が大幅に落ち込みました。",
+       "meaning": {
+        "en": "大幅に落ち込みました = fell sharply; 落ち込む is a strong 'drop'.",
+        "ms": "大幅に落ち込みました = jatuh mendadak; 落ち込む ialah 'jatuh' yang kuat."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "6月に売上が急落しましたが、7月には持ち直しました。",
+       "meaning": {
+        "en": "急落 = a sudden sharp fall; 持ち直す = recover.",
+        "ms": "急落 = kejatuhan mendadak; 持ち直す = pulih semula."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "6月は売上が大幅下がりました。",
+       "meaning": {
+        "en": "大幅下がりました = 大幅 needs に before a verb: 大幅に.",
+        "ms": "大幅下がりました = 大幅 memerlukan に sebelum kata kerja: 大幅に."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "大幅 needs に before a verb: 大幅に下がりました. Before a noun: 大幅な減少.",
+        "ms": "大幅 memerlukan に sebelum kata kerja: 大幅に下がりました. Sebelum kata nama: 大幅な減少."
+       },
+       "fix": "6月は売上が大幅に下がりました。"
+      }
+     ]
+    },
+    {
+     "id": "jbn-l15",
+     "kind": "pair",
+     "band": 3,
+     "context": "Prices crept up in the second half",
+     "options": [
+      {
+       "text": "下半期は、価格が少し高くなりました。",
+       "meaning": {
+        "en": "高くなりました = became higher; an い adjective takes く before なる.",
+        "ms": "高くなりました = menjadi lebih tinggi; kata adjektif い menggunakan く sebelum なる."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "下半期は、価格が少し高いになりました。",
+       "meaning": {
+        "en": "高いになりました = に follows nouns and な words; 高い becomes 高く before なる.",
+        "ms": "高いになりました = に mengikuti kata nama dan perkataan な; 高い menjadi 高く sebelum なる."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "An い adjective takes its く form before なる: 高くなりました. に is for nouns: 横ばいになりました.",
+        "ms": "Kata adjektif い menggunakan bentuk く sebelum なる: 高くなりました. に untuk kata nama: 横ばいになりました."
+       },
+       "fix": "下半期は、価格が少し高くなりました。"
+      }
+     ]
+    },
+    {
+     "id": "jbn-l16",
+     "kind": "spot",
+     "band": 2,
+     "context": "An HR briefing on pay",
+     "options": [
+      {
+       "text": "今年は、基本給が3%上げます。",
+       "meaning": {
+        "en": "上げます = someone raises it; with 基本給が, use 上がります.",
+        "ms": "上げます = seseorang menaikkannya; dengan 基本給が, gunakan 上がります."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "Basic pay rises, so use 上がる: 基本給が上がります. 上げる needs a doer: 会社が基本給を上げます.",
+        "ms": "Gaji pokok naik, jadi gunakan 上がる: 基本給が上がります. 上げる memerlukan pelaku: 会社が基本給を上げます."
+       },
+       "fix": "今年は、基本給が3%上がります。"
+      },
+      {
+       "text": "今年は、基本給が3%上がります。",
+       "meaning": {
+        "en": "上がります = will go up; the pay rises, so 上がる.",
+        "ms": "上がります = akan naik; gaji yang naik, jadi 上がる."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "今年のベースアップは3%です。",
+       "meaning": {
+        "en": "ベースアップ = a rise in basic pay; made in Japan, standard in Japanese HR.",
+        "ms": "ベースアップ = kenaikan gaji pokok; dicipta di Jepun, standard dalam HR Jepun."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jbn-l17",
+     "kind": "choice",
+     "band": 3,
+     "context": "Your manager questions a number",
+     "prompt": "どの返事が使えますか。",
+     "options": [
+      {
+       "text": "すみません、確認して、後でお知らせします。",
+       "meaning": {
+        "en": "後でお知らせします = I will let you know later; polite and safe.",
+        "ms": "後でお知らせします = saya akan maklumkan nanti; sopan dan selamat."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "ご指摘ありがとうございます。この数字にはジョホールの注文も含まれています。",
+       "meaning": {
+        "en": "ご指摘ありがとうございます = thank you for pointing that out; welcomes the question.",
+        "ms": "ご指摘ありがとうございます = terima kasih kerana menegur; menyambut soalan dengan baik."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "恐れ入りますが、確認のうえ、改めてご報告いたします。",
+       "meaning": {
+        "en": "確認のうえ = after checking; 改めて = again, properly, at a later time.",
+        "ms": "確認のうえ = selepas menyemak; 改めて = sekali lagi, dengan sewajarnya, kemudian."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "それはスライドを見れば分かります。",
+       "meaning": {
+        "en": "見れば分かります = you would know if you looked; correct Japanese, but rude to a manager.",
+        "ms": "見れば分かります = anda akan tahu jika melihat; betul, tetapi biadab kepada pengurus."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Japanese, but it tells your manager the question was unnecessary. Thank them and point to the detail.",
+        "ms": "Bahasa Jepun yang betul, tetapi seolah-olah soalan pengurus tidak perlu. Ucap terima kasih dan tunjukkan butirannya."
+       },
+       "fix": "ご質問ありがとうございます。内訳はこちらのスライドにございます。"
+      }
+     ]
+    },
+    {
+     "id": "jbn-l18",
+     "kind": "slip",
+     "band": 3,
+     "context": "Ravi sums up a busy year",
+     "options": [
+      {
+       "text": "今年は工場にとって忙しい1年でした。",
+       "meaning": {
+        "en": "〜にとって = for, from the point of view of; here, for the factory.",
+        "ms": "〜にとって = bagi, dari sudut pandangan; di sini, bagi kilang."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "上半期は注文が順調に増えました。",
+       "meaning": {
+        "en": "順調に = smoothly, as planned; a positive word for a trend.",
+        "ms": "順調に = dengan lancar, seperti dirancang; perkataan positif untuk trend."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "下半期は、プロフィットが少し減りました。",
+       "meaning": {
+        "en": "プロフィット = not used for a company's profit in Japanese; say 利益.",
+        "ms": "プロフィット = tidak digunakan untuk keuntungan syarikat dalam bahasa Jepun; sebut 利益."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "Japanese does not use プロフィット for profit. Say 利益: 利益が少し減りました.",
+        "ms": "Bahasa Jepun tidak menggunakan プロフィット untuk keuntungan. Sebut 利益: 利益が少し減りました."
+       },
+       "fix": "下半期は、利益が少し減りました。"
+      },
+      {
+       "text": "全体として、目標を6%上回りました。",
+       "meaning": {
+        "en": "目標を上回りました = beat the target; 上回る = go above.",
+        "ms": "目標を上回りました = melepasi sasaran; 上回る = melebihi."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Malaysian offices mix English words into Malay (profit, sales, target), so they slip into Japanese as katakana. Japanese says 利益.",
+      "ms": "Pejabat di Malaysia mencampurkan perkataan Inggeris ke dalam bahasa Melayu (profit, sales, target), jadi ia terbawa ke dalam bahasa Jepun sebagai katakana. Bahasa Jepun menyebut 利益."
+     }
+    },
+    {
+     "id": "jbn-l19",
+     "kind": "pair",
+     "band": 2,
+     "context": "Talking about last quarter",
+     "options": [
+      {
+       "text": "先期は1万2千台を販売しました。",
+       "meaning": {
+        "en": "1万2千 = 12,000; Japanese counts one 万 and two 千.",
+        "ms": "1万2千 = 12,000; bahasa Jepun mengira satu 万 dan dua 千."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "先期は12千台を販売しました。",
+       "meaning": {
+        "en": "12千 = 'twelve thousand' copied from Malay or English; Japanese groups by 万.",
+        "ms": "12千 = 'dua belas ribu' disalin daripada bahasa Melayu atau Inggeris; bahasa Jepun mengumpul ikut 万."
+       },
+       "verdict": "wrong",
+       "error": "counter",
+       "note": {
+        "en": "Japanese counts in 万 (10,000): 12,000 is 1万2千, read いちまんにせん.",
+        "ms": "Bahasa Jepun mengira dalam 万 (10,000): 12,000 ialah 1万2千, dibaca いちまんにせん."
+       },
+       "fix": "先期は1万2千台を販売しました。",
+       "review": "Number units (万/千) filed under counter, the nearest slip type; 千 as a table unit (単位：千円) is a separate, written use."
+      }
+     ]
+    },
+    {
+     "id": "jbn-l20",
+     "kind": "choice",
+     "band": 4,
+     "context": "Explaining a rise in costs",
+     "prompt": "どの説明が使えますか。",
+     "options": [
+      {
+       "text": "輸送費が上がったので、コストが上がりました。",
+       "meaning": {
+        "en": "上がったので = because it went up; plain past + ので gives the reason.",
+        "ms": "上がったので = kerana ia naik; bentuk lampau biasa + ので memberi sebab."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "コストが上がったのは、主に輸送費の値上がりのためです。",
+       "meaning": {
+        "en": "主に〜のためです = mainly because of; a noun takes の before ため.",
+        "ms": "主に〜のためです = terutamanya kerana; kata nama menggunakan の sebelum ため."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "コストの増加は、主として輸送費の高騰によるものです。",
+       "meaning": {
+        "en": "〜によるものです = is due to; 高騰 = a steep rise in prices.",
+        "ms": "〜によるものです = disebabkan oleh; 高騰 = kenaikan harga yang mendadak."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "コストが上がったのは、主に輸送費の値上がりためです。",
+       "meaning": {
+        "en": "値上がりため = a noun needs の before ため: 値上がりのため.",
+        "ms": "値上がりため = kata nama memerlukan の sebelum ため: 値上がりのため."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "A noun links to ため with の: 値上がりのためです. After a verb, no の: 上がったためです.",
+        "ms": "Kata nama bersambung dengan ため melalui の: 値上がりのためです. Selepas kata kerja, tiada の: 上がったためです."
+       },
+       "fix": "コストが上がったのは、主に輸送費の値上がりのためです。"
+      }
+     ]
+    },
+    {
+     "id": "jbn-l21",
+     "kind": "spot",
+     "band": 3,
+     "context": "Giving your market share",
+     "options": [
+      {
+       "text": "当社の市場マレーシアのシェアは約12%です。",
+       "meaning": {
+        "en": "市場マレーシア = Malay order (pasaran Malaysia); in Japanese the describing word comes first.",
+        "ms": "市場マレーシア = susunan Melayu (pasaran Malaysia); dalam bahasa Jepun penerang di hadapan."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "The describing word comes first in Japanese: マレーシア市場, not 市場マレーシア.",
+        "ms": "Dalam bahasa Jepun, penerang di hadapan: マレーシア市場, bukan 市場マレーシア."
+       },
+       "fix": "当社のマレーシア市場のシェアは約12%です。"
+      },
+      {
+       "text": "マレーシア市場での当社のシェアは約12%です。",
+       "meaning": {
+        "en": "マレーシア市場での = in the Malaysian market; での joins a place to a noun.",
+        "ms": "マレーシア市場での = dalam pasaran Malaysia; での menyambung tempat dengan kata nama."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "当社はマレーシア市場の1割強を占めています。",
+       "meaning": {
+        "en": "1割強を占める = holds just over 10%; 強 after a number means a little more.",
+        "ms": "1割強を占める = memegang lebih sedikit daripada 10%; 強 selepas nombor bermaksud lebih sedikit."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "id": "jbn-l22",
+     "kind": "pair",
+     "band": 3,
+     "context": "Writing the annual quality report for head office",
+     "options": [
+      {
+       "text": "今年は、苦情が昨年より15件減りました。",
+       "meaning": {
+        "en": "15件 = 15 cases; complaints, orders and enquiries take the counter 件.",
+        "ms": "15件 = 15 kes; aduan, pesanan dan pertanyaan menggunakan penjodoh bilangan 件."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "今年は、苦情が昨年より15個減りました。",
+       "meaning": {
+        "en": "15個 = 15 small objects; complaints are cases, counted with 件.",
+        "ms": "15個 = 15 benda kecil; aduan ialah kes, dikira dengan 件."
+       },
+       "verdict": "wrong",
+       "error": "counter",
+       "note": {
+        "en": "Complaints, orders and cases are counted with 件: 苦情が15件減りました. 個 is for small objects.",
+        "ms": "Aduan, pesanan dan kes dikira dengan 件: 苦情が15件減りました. 個 untuk benda kecil."
+       },
+       "fix": "今年は、苦情が昨年より15件減りました。"
+      }
+     ]
+    },
+    {
+     "id": "jbn-l23",
+     "kind": "slip",
+     "band": 3,
+     "context": "Presenting next year's target",
+     "options": [
+      {
+       "text": "来年の目標は5万台です。",
+       "meaning": {
+        "en": "5万台 = 50,000 units; five 万.",
+        "ms": "5万台 = 50,000 unit; lima 万."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "今年より約15%の増加になります。",
+       "meaning": {
+        "en": "〜の増加になります = it means an increase of; 約 before the number.",
+        "ms": "〜の増加になります = bermakna kenaikan sebanyak; 約 sebelum nombor."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "10月の初めまでに、その数字を達したいと考えています。",
+       "meaning": {
+        "en": "数字を達する = 達する takes に for the level you reach: 数字に達する.",
+        "ms": "数字を達する = 達する menggunakan に untuk paras yang dicapai: 数字に達する."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "達する takes に: その数字に達したい. With を, use 達成する: 目標を達成したい.",
+        "ms": "達する menggunakan に: その数字に達したい. Dengan を, gunakan 達成する: 目標を達成したい."
+       },
+       "fix": "10月の初めまでに、その数字に達したいと考えています。"
+      },
+      {
+       "text": "各四半期の終わりに、進捗をご報告します。",
+       "meaning": {
+        "en": "進捗 = progress on the work; ご報告します is humble.",
+        "ms": "進捗 = kemajuan kerja; ご報告します ialah bentuk merendah diri."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Malay 'mencapai sasaran' takes a direct object, so を feels natural. 達する takes に; 達成する takes を.",
+      "ms": "Bahasa Melayu 'mencapai sasaran' mengambil objek langsung, jadi を terasa betul. 達する menggunakan に; 達成する menggunakan を."
+     }
+    },
+    {
+     "id": "jbn-l24",
+     "kind": "choice",
+     "band": 2,
+     "context": "49% of customers are in Selangor",
+     "prompt": "どの言い方が使えますか。",
+     "options": [
+      {
+       "text": "お客様のほぼ半分はセランゴール州にいます。",
+       "meaning": {
+        "en": "ほぼ半分 = almost half; 州にいます = are in the state.",
+        "ms": "ほぼ半分 = hampir separuh; 州にいます = berada di negeri itu."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "顧客の半数近くはセランゴール州です。",
+       "meaning": {
+        "en": "半数近く = close to half; 半数 is the report word for 'half'.",
+        "ms": "半数近く = hampir separuh; 半数 ialah perkataan laporan untuk 'separuh'."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "顧客の半数弱がセランゴール州に集中しています。",
+       "meaning": {
+        "en": "半数弱 = just under half; 集中する = be concentrated.",
+        "ms": "半数弱 = kurang sedikit daripada separuh; 集中する = tertumpu."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "お客様のほぼ半分はセランゴール州でいます。",
+       "meaning": {
+        "en": "州で = the place of an action; where people are takes に.",
+        "ms": "州で = tempat perbuatan; tempat orang berada menggunakan に."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "Where someone is takes に: セランゴール州にいます. Malay 'di' covers both, but で is for actions.",
+        "ms": "Tempat seseorang berada menggunakan に: セランゴール州にいます. 'Di' merangkumi kedua-duanya, tetapi で untuk perbuatan."
+       },
+       "fix": "お客様のほぼ半分はセランゴール州にいます。"
+      }
+     ]
+    },
+    {
+     "id": "jbn-l25",
+     "kind": "pair",
+     "band": 4,
+     "context": "Exports compared with last year",
+     "options": [
+      {
+       "text": "日本向けの輸出は前年比7%増でした。",
+       "meaning": {
+        "en": "7%増 = a 7% rise, as a noun; report style, so でした follows.",
+        "ms": "7%増 = kenaikan 7%, sebagai kata nama; gaya laporan, jadi でした mengikutinya."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "日本向けの輸出は前年比7%増えるでした。",
+       "meaning": {
+        "en": "増えるでした = でした follows a noun; with the verb, say 増えました.",
+        "ms": "増えるでした = でした mengikuti kata nama; dengan kata kerja, sebut 増えました."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "でした follows a noun: 7%増でした. With the verb, use its past form: 7%増えました.",
+        "ms": "でした mengikuti kata nama: 7%増でした. Dengan kata kerja, gunakan bentuk lampau: 7%増えました."
+       },
+       "fix": "日本向けの輸出は前年比7%増でした。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now speak for longer: present a chart, then explain a problem number to head office. Use the questions as a guide.",
+    "ms": "Sekarang bercakap lebih lama: bentangkan carta, kemudian terangkan angka yang bermasalah kepada ibu pejabat. Gunakan soalan sebagai panduan."
+   },
+   "teacher": {
+    "en": "Sketch the chart on the board. One learner presents; the others ask one question each, in Japanese.",
+    "ms": "Lakar carta di papan. Seorang pelajar membentang; yang lain bertanya satu soalan setiap orang, dalam bahasa Jepun."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "jbn-f1",
+     "band": 3,
+     "task": {
+      "en": "Present this chart. Monthly sales (RM thousand): Jan 420, Feb 430, Mar 510, Apr 505, May 500, Jun 460. Describe the trend, give one comparison and round one number.",
+      "ms": "Bentangkan carta ini. Jualan bulanan (RM ribu): Jan 420, Feb 430, Mac 510, Apr 505, Mei 500, Jun 460. Terangkan trend, beri satu perbandingan dan bundarkan satu nombor."
+     },
+     "questions": [
+      "2月から3月にかけて、何がありましたか。",
+      "3月から5月まで、そして6月はどうでしたか。",
+      "6月は1月と比べてどうですか。"
+     ],
+     "phrases": [
+      "大幅に増えました・わずかに減りました",
+      "横ばいでした",
+      "〜と比べると、",
+      "約〜・〜弱・〜強",
+      "全体として、"
+     ],
+     "models": {
+      "2": "3月に売上が大きく増えました。そのあと、5月まで同じぐらいでした。6月は下がりました。でも、6月は1月より高くて、4万リンギットぐらい多いです。",
+      "3": "2月は売上が少し増え、3月には51万リンギットまで大幅に増えました。4月と5月は約50万リンギットで横ばいになり、6月は46万リンギットに減りました。1月と比べると、6月は約10%増えています。",
+      "4": "出だしは緩やかでしたが、3月には売上が前月比で2割近く伸び、51万リンギットに達しました。4月と5月は50万リンギット前後で横ばいとなり、6月は長期休暇の影響で46万リンギットまで落ち込みました。とはいえ、1月と比べると、6月も1割ほど上回っています。"
+     }
+    },
+    {
+     "id": "jbn-f2",
+     "kind": "spot",
+     "band": 3,
+     "context": "Describing growth in ringgit",
+     "options": [
+      {
+       "text": "売上は200万リンギットから250万リンギットを増えました。",
+       "meaning": {
+        "en": "250万リンギットを = を marks an object; the new level takes に.",
+        "ms": "250万リンギットを = を menandakan objek; paras baharu menggunakan に."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "The new level takes に: 250万リンギットに増えました. 増える has no object, so no を.",
+        "ms": "Paras baharu menggunakan に: 250万リンギットに増えました. 増える tiada objek, jadi tiada を."
+       },
+       "fix": "売上は200万リンギットから250万リンギットに増えました。"
+      },
+      {
+       "text": "売上は200万リンギットから250万リンギットに増えました。",
+       "meaning": {
+        "en": "〜から〜に = from one level to another; に marks the new level.",
+        "ms": "〜から〜に = dari satu paras ke paras lain; に menandakan paras baharu."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "売上は200万リンギットから250万リンギットへと、25%伸びました。",
+       "meaning": {
+        "en": "〜へと伸びました = grew to; へと stresses the movement towards the new level.",
+        "ms": "〜へと伸びました = berkembang hingga; へと menekankan pergerakan ke paras baharu."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "jbn-f3",
+     "band": 4,
+     "task": {
+      "en": "Head office in Tokyo asks why costs are 10% over budget. Explain the trend, compare with last year, and give a rough estimate for next quarter.",
+      "ms": "Ibu pejabat di Tokyo bertanya mengapa kos 10% melebihi bajet. Terangkan trend, bandingkan dengan tahun lepas, dan beri anggaran kasar untuk suku tahun hadapan."
+     },
+     "questions": [
+      "コストはいつから、なぜ上がり始めましたか。",
+      "前年と比べてどうですか。",
+      "来期はどうなる見込みですか。"
+     ],
+     "phrases": [
+      "〜から上がっています",
+      "主に〜のためです",
+      "前年と比べると、",
+      "〜見込みです",
+      "〜程度"
+     ],
+     "models": {
+      "2": "5月から輸送費が上がったので、コストが上がりました。去年より高いです。来期は少し下がると思います。",
+      "3": "コストは5月から上がっています。主な原因は、ポートクランからの輸送費の値上がりです。前年と比べると、約12%高くなっています。新しい運送会社に変えたので、来期は予算を5%ほど上回る程度まで下がる見込みです。",
+      "4": "ご指摘ありがとうございます。コストは5月以降、着実に増加しておりまして、主な要因は輸送費の高騰でございます。輸送費は前年比で3割近く上昇しており、総コストも前年より約12%高くなっております。新しいフォワーダーと契約いたしましたので、来期は予算超過が4〜5%程度まで縮小する見込みです。"
+     }
+    },
+    {
+     "id": "jbn-f4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Answering a question after your talk",
+     "options": [
+      {
+       "text": "詳しい数字は、配布資料を拝見してください。",
+       "meaning": {
+        "en": "拝見して = humble, for your own looking; the listener's action needs ご覧ください.",
+        "ms": "拝見して = merendah diri, untuk perbuatan melihat sendiri; perbuatan pendengar memerlukan ご覧ください."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "拝見する is humble, for your own action. For the listener, use the respectful ご覧ください.",
+        "ms": "拝見する ialah bentuk merendah diri, untuk perbuatan sendiri. Untuk pendengar, gunakan bentuk hormat ご覧ください."
+       },
+       "fix": "詳しい数字は、配布資料をご覧ください。"
+      },
+      {
+       "text": "詳しい数字は、配布資料をご覧ください。",
+       "meaning": {
+        "en": "ご覧ください = please look; the respectful form for the listener's action.",
+        "ms": "ご覧ください = sila lihat; bentuk hormat untuk perbuatan pendengar."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "詳細な数字につきましては、お手元の資料をご参照ください。",
+       "meaning": {
+        "en": "〜につきましては = as for, very polite; ご参照ください = please refer to.",
+        "ms": "〜につきましては = mengenai, sangat sopan; ご参照ください = sila rujuk."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "Look back at today's rules, then do the five-item exit check.",
+    "ms": "Imbas kembali peraturan hari ini, kemudian buat semakan akhir lima soalan."
+   },
+   "teacher": {
+    "en": "Go back to the two numbers from the warm-up. Learners describe each one in Japanese with a trend word and a rounding word.",
+    "ms": "Kembali kepada dua angka daripada sesi memanaskan badan. Pelajar menerangkan setiap satu dalam bahasa Jepun dengan perkataan trend dan perkataan pembundaran."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "jbn-m2",
+     "title": {
+      "en": "Today's five rules",
+      "ja": "今日の5つのルール",
+      "ms": "Lima peraturan hari ini"
+     },
+     "points": [
+      {
+       "en": "The amount takes no particle: 8%増えました. The new level takes に: 520件に増えました.",
+       "ms": "Jumlah tanpa partikel: 8%増えました. Paras baharu menggunakan に: 520件に増えました."
+      },
+      {
+       "en": "Sales rise by themselves: 売上が増える, 上がる. We raise them: 売上を増やす, 上げる.",
+       "ms": "Jualan naik dengan sendiri: 売上が増える, 上がる. Kita menaikkannya: 売上を増やす, 上げる."
+      },
+      {
+       "en": "Count in 万 and 億: 500万台, 1万2千台. People 人, orders and complaints 件, machines 台.",
+       "ms": "Kira dalam 万 dan 億: 500万台, 1万2千台. Orang 人, pesanan dan aduan 件, mesin 台."
+      },
+      {
+       "en": "Up to now, 〜ています: 4月から増えています. 'Than' is より, not から.",
+       "ms": "Hingga kini, 〜ています: 4月から増えています. 'Daripada' (perbandingan) ialah より, bukan から."
+      },
+      {
+       "en": "約 before the number, ほど and 弱 after it. Before a verb: 大幅に, 多く, 高くなる.",
+       "ms": "約 sebelum nombor, ほど dan 弱 selepasnya. Sebelum kata kerja: 大幅に, 多く, 高くなる."
+      }
+     ]
+    },
+    {
+     "id": "jbn-e1",
+     "kind": "pair",
+     "band": 2,
+     "context": "A rise in orders",
+     "options": [
+      {
+       "text": "5月は注文が6%増えました。",
+       "meaning": {
+        "en": "6%増えました = rose by 6%; no particle on the amount.",
+        "ms": "6%増えました = naik sebanyak 6%; tiada partikel pada jumlah."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "5月は注文が6%で増えました。",
+       "meaning": {
+        "en": "6%で = at or by means of 6%; the amount of a change takes no particle.",
+        "ms": "6%で = pada atau dengan 6%; jumlah perubahan tidak menggunakan partikel."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "Put the amount straight before the verb: 6%増えました.",
+        "ms": "Letakkan jumlah terus sebelum kata kerja: 6%増えました."
+       },
+       "fix": "5月は注文が6%増えました。"
+      }
+     ]
+    },
+    {
+     "id": "jbn-e2",
+     "kind": "pair",
+     "band": 2,
+     "context": "The cost of a new line",
+     "options": [
+      {
+       "text": "新ラインの費用は300万リンギットでした。",
+       "meaning": {
+        "en": "300万 = three million; three hundred 万.",
+        "ms": "300万 = tiga juta; tiga ratus 万."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "新ラインの費用は3ミリオンリンギットでした。",
+       "meaning": {
+        "en": "ミリオン = not used for figures in Japanese; three million is 300万.",
+        "ms": "ミリオン = tidak digunakan untuk angka dalam bahasa Jepun; tiga juta ialah 300万."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "Count in 万, not ミリオン: three million ringgit is 300万リンギット.",
+        "ms": "Kira dalam 万, bukan ミリオン: tiga juta ringgit ialah 300万リンギット."
+       },
+       "fix": "新ラインの費用は300万リンギットでした。"
+      }
+     ]
+    },
+    {
+     "id": "jbn-e3",
+     "kind": "choice",
+     "band": 3,
+     "context": "Sales since January",
+     "prompt": "どれが使えますか。",
+     "options": [
+      {
+       "text": "1月から売上が増えています。",
+       "meaning": {
+        "en": "増えています = has risen up to now; the change is still in effect.",
+        "ms": "増えています = sudah naik hingga kini; perubahan itu masih berkesan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "1月以降、売上は着実に伸びています。",
+       "meaning": {
+        "en": "1月以降 = since January; 着実に伸びています = has grown steadily.",
+        "ms": "1月以降 = sejak Januari; 着実に伸びています = berkembang dengan stabil."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "1月から売上が増えます。",
+       "meaning": {
+        "en": "増えます = will rise; from January up to now needs 増えています.",
+        "ms": "増えます = akan naik; dari Januari hingga kini memerlukan 増えています."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "For a change up to now, use 〜ている: 1月から売上が増えています.",
+        "ms": "Untuk perubahan hingga kini, gunakan 〜ている: 1月から売上が増えています."
+       },
+       "fix": "1月から売上が増えています。"
+      }
+     ]
+    },
+    {
+     "id": "jbn-e4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Rounding your customer numbers",
+     "options": [
+      {
+       "text": "お客様は1,000人約です。",
+       "meaning": {
+        "en": "約 = about; it goes before the number: 約1,000人.",
+        "ms": "約 = kira-kira; ia diletakkan sebelum nombor: 約1,000人."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "約 goes before the number: 約1,000人. ほど or ぐらい go after it.",
+        "ms": "約 diletakkan sebelum nombor: 約1,000人. ほど atau ぐらい selepasnya."
+       },
+       "fix": "お客様は約1,000人です。"
+      },
+      {
+       "text": "お客様は約1,000人です。",
+       "meaning": {
+        "en": "約1,000人 = about 1,000 people; 約 before the number.",
+        "ms": "約1,000人 = kira-kira 1,000 orang; 約 sebelum nombor."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "お客様は1,000人強です。",
+       "meaning": {
+        "en": "1,000人強 = just over 1,000; 強 after the number means a little more.",
+        "ms": "1,000人強 = lebih sedikit daripada 1,000; 強 selepas nombor bermaksud lebih sedikit."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jbn-e5",
+     "kind": "slip",
+     "band": 3,
+     "context": "A short monthly report",
+     "options": [
+      {
+       "text": "5月の実績をご報告します。",
+       "meaning": {
+        "en": "実績 = actual results; the word for real figures in a report.",
+        "ms": "実績 = keputusan sebenar; perkataan untuk angka sebenar dalam laporan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "4月と比べて、コストは少し上がりました。",
+       "meaning": {
+        "en": "4月と比べて = compared with April; と marks what you compare with.",
+        "ms": "4月と比べて = berbanding April; と menandakan perkara yang dibandingkan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "返品の数が大きく減らしました。",
+       "meaning": {
+        "en": "減らしました = reduced something; with が and no doer, use 減りました.",
+        "ms": "減らしました = mengurangkan sesuatu; dengan が dan tanpa pelaku, gunakan 減りました."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "The number fell by itself, so use 減る: 返品の数が大きく減りました. 減らす needs a doer.",
+        "ms": "Bilangan itu turun dengan sendiri, jadi gunakan 減る: 返品の数が大きく減りました. 減らす memerlukan pelaku."
+       },
+       "fix": "返品の数が大きく減りました。"
+      },
+      {
+       "text": "全体として、良い1か月でした。",
+       "meaning": {
+        "en": "全体として = overall; sums up the whole month.",
+        "ms": "全体として = secara keseluruhan; merumuskan sebulan itu."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Malay turun and menurunkan share one root, so 減る and 減らす are easy to swap. With が and no doer, use 減る.",
+      "ms": "Bahasa Melayu turun dan menurunkan berkongsi satu kata dasar, jadi 減る dan 減らす mudah tertukar. Dengan が dan tanpa pelaku, gunakan 減る."
+     }
+    }
+   ]
+  }
+ ]
+}

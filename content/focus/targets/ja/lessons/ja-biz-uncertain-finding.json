@@ -1,0 +1,1606 @@
+{
+ "id": "ja-biz-uncertain-finding",
+ "group": "business",
+ "icon": "🔍",
+ "order": 14,
+ "title": {
+  "en": "Briefing management on an uncertain finding",
+  "ja": "不確かな調査結果を上司に報告する",
+  "ms": "Memberi taklimat kepada pengurusan tentang dapatan yang tidak pasti"
+ },
+ "summary": {
+  "en": "A staff survey at a Japanese plant hints at a problem with the shuttle bus, but the evidence is thin. In Japanese, separate what the data shows from what it suggests, report an objection fairly, and recommend a reversible trial. Set in a Japanese company.",
+  "ja": "日本の工場で行った従業員アンケートが送迎バスの問題を示唆していますが、根拠は十分ではありません。日本語で、データが示すことと示唆することを分け、反対意見を公平に伝え、元に戻せる試行を提案します。舞台は日本企業です。",
+  "ms": "Tinjauan kakitangan di sebuah kilang Jepun membayangkan masalah bas ulang-alik, tetapi buktinya tipis. Dalam bahasa Jepun, asingkan apa yang ditunjukkan data daripada apa yang disarankan, laporkan bantahan dengan adil, dan syorkan percubaan yang boleh dibatalkan. Latarnya sebuah syarikat Jepun."
+ },
+ "goal": {
+  "en": "Brief a Japanese manager on a survey finding that is not yet certain: separate facts from inferences with 〜そうです, 〜ようです, 〜かもしれません and 〜可能性があります, state the limits, and recommend a reversible trial politely.",
+  "ms": "Memberi taklimat kepada pengurus Jepun tentang dapatan tinjauan yang belum pasti: asingkan fakta daripada inferens dengan 〜そうです, 〜ようです, 〜かもしれません dan 〜可能性があります, nyatakan hadnya, dan syorkan percubaan yang boleh dibatalkan dengan sopan."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Talk about survey results you have had to report to managers. Then two quick pairs and one explanation with a slip.",
+    "ms": "Bercakap tentang keputusan tinjauan yang pernah anda laporkan kepada pengurus. Kemudian dua pasangan pantas dan satu penerangan yang ada kesilapan."
+   },
+   "teacher": {
+    "en": "Ask two or three learners how they show in Japanese what is certain and what is not. Note one real sentence that sounds too sure and one that sounds too blunt, for the wrap-up.",
+    "ms": "Tanya dua atau tiga pelajar bagaimana mereka menunjukkan dalam bahasa Jepun apa yang pasti dan apa yang tidak. Catat satu ayat sebenar yang terlalu yakin dan satu yang terlalu terus terang, untuk bahagian penutup."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "jbu-w1",
+     "band": 3,
+     "task": {
+      "en": "Survey results and managers. Answer the three questions with examples.",
+      "ms": "Keputusan tinjauan dan pengurus. Jawab tiga soalan dengan contoh."
+     },
+     "questions": [
+      "上司にアンケートや調査の結果を報告したことがありますか。",
+      "その結果に、どのくらい自信がありましたか。",
+      "確かなことと、まだ分からないことを、どうやって分けて伝えましたか。"
+     ],
+     "phrases": [
+      "結果から〜ことが分かります。",
+      "〜可能性があります。",
+      "〜とは言い切れません。",
+      "今の段階で分かっているのは〜です。",
+      "〜かもしれません。"
+     ],
+     "models": {
+      "2": "前に、残業についての社内アンケートを上司に報告しました。みんな疲れているようでした。でも、何人が答えたか分からなかったので、「はっきりとは言えません」と言いました。",
+      "3": "去年、お客様アンケートの結果を部長に報告しました。配送の遅れが問題になっている可能性がありましたが、実際に何人のお客様が回答したかは分かりませんでした。それで、分かっていることと、推測にすぎないことを分けて説明しました。",
+      "4": "昨年、顧客アンケートの結果を経営陣に報告しました。回答からは配送時間への不満がうかがえましたが、信頼できる回答率が分からなかったため、データが示していることと示唆にとどまることを慎重に分け、全面的な変更ではなく小規模な試行を提案しました。"
+     }
+    },
+    {
+     "id": "jbu-l01",
+     "kind": "pair",
+     "band": 3,
+     "context": "Reporting what several respondents wrote",
+     "options": [
+      {
+       "text": "何人かの回答者によると、最終便の時間が問題だそうです。",
+       "meaning": {
+        "en": "問題だそうです = they say it is a problem; hearsay そうです needs だ after a noun.",
+        "ms": "問題だそうです = katanya ia masalah; そうです (khabar) memerlukan だ selepas kata nama."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "何人かの回答者によると、最終便の時間が問題そうです。",
+       "meaning": {
+        "en": "問題だそうです = hearsay そうです follows a plain form; after a noun add だ. 問題そう is not a form.",
+        "ms": "問題だそうです = そうです (khabar) mengikut bentuk biasa; selepas kata nama tambah だ. 問題そう bukan bentuk yang betul."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "Hearsay そうです follows the plain form, so a noun needs だ: 問題だそうです. 問題そうです is not a form.",
+        "ms": "そうです (khabar) mengikut bentuk biasa, jadi kata nama memerlukan だ: 問題だそうです. 問題そうです bukan bentuk yang betul."
+       },
+       "fix": "何人かの回答者によると、最終便の時間が問題だそうです。"
+      }
+     ]
+    },
+    {
+     "id": "jbu-l02",
+     "kind": "pair",
+     "band": 3,
+     "context": "Noting who answered the survey",
+     "options": [
+      {
+       "text": "どうやら、回答したのは日勤の人が多いようです。",
+       "meaning": {
+        "en": "多いようです = it seems there are many; ようです presents an impression, not a proven fact.",
+        "ms": "多いようです = nampaknya ramai; ようです memberi tanggapan, bukan fakta yang terbukti."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "どうやら、回答したのは日勤の人が多いのようです。",
+       "meaning": {
+        "en": "多いようです = an い-adjective joins ようです directly; の is only for nouns.",
+        "ms": "多いようです = kata sifat い terus disambung dengan ようです; の hanya untuk kata nama."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "An い-adjective joins ようです directly: 多いようです. The の is only for nouns: 日勤のようです.",
+        "ms": "Kata sifat い terus disambung dengan ようです: 多いようです. の hanya untuk kata nama: 日勤のようです."
+       },
+       "fix": "どうやら、回答したのは日勤の人が多いようです。"
+      }
+     ]
+    },
+    {
+     "id": "jbu-l03",
+     "kind": "slip",
+     "band": 3,
+     "context": "Aisyah explains who is missing from the evidence",
+     "options": [
+      {
+       "text": "アンケートは今いる社員に送りました。",
+       "meaning": {
+        "en": "今いる社員に = to staff employed now; に marks who it was sent to.",
+        "ms": "今いる社員に = kepada kakitangan yang ada sekarang; に menanda penerimanya."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "何人が開いたかは分かりません。",
+       "meaning": {
+        "en": "何人が開いたか = how many opened it; 〜か puts a question inside the sentence.",
+        "ms": "何人が開いたか = berapa orang yang membukanya; 〜か meletakkan soalan di dalam ayat."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "退職した人の意見は、このデータでありません。",
+       "meaning": {
+        "en": "データにはありません = isn't in the data; ある takes に for where something is, not で.",
+        "ms": "データにはありません = tiada dalam data; ある mengambil に untuk tempat sesuatu wujud, bukan で."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "With ある, the place where something is takes に: このデータにはありません. で marks where an action happens.",
+        "ms": "Dengan ある, tempat sesuatu wujud ditanda dengan に: このデータにはありません. で menanda tempat sesuatu perbuatan berlaku."
+       },
+       "fix": "退職した人の意見は、このデータにはありません。"
+      },
+      {
+       "text": "つまり、すでに退職した人の声は、この調査にはまったく反映されていないということです。",
+       "meaning": {
+        "en": "反映されていない = not reflected; 〜ている shows the state, まったく makes it 'not at all'.",
+        "ms": "反映されていない = tidak tergambar; 〜ている menunjukkan keadaan, まったく bermaksud 'langsung tidak'."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ],
+     "l1": {
+      "en": "Malay 'di' marks both where something is and where something happens, so で feels right. With ある and いる, Japanese uses に.",
+      "ms": "'Di' dalam bahasa Melayu menanda tempat sesuatu wujud dan tempat sesuatu berlaku, jadi で nampak betul. Dengan ある dan いる, bahasa Jepun menggunakan に."
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Listen to Aisyah, who wrote the survey report, and her senior colleague Nakamura test the wording of the draft. Notice the highlighted phrases, then check what you noticed.",
+    "ms": "Dengar Aisyah, yang menulis laporan tinjauan, dan rakan sekerja kanannya Nakamura menguji perkataan dalam draf. Perhatikan frasa yang ditonjolkan, kemudian semak apa yang anda perasan."
+   },
+   "teacher": {
+    "en": "Play the conversation (P). Ask: what does the survey show, and what does it only suggest? Why would 「林さんは試行に反対」 misrepresent Hayashi?",
+    "ms": "Mainkan perbualan (P). Tanya: apakah yang ditunjukkan tinjauan, dan apakah yang hanya disarankan? Mengapa 「林さんは試行に反対」 memesongkan pendirian Hayashi?"
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "jbu-m1",
+     "title": {
+      "en": "Testing the claim in the draft",
+      "ja": "報告書案の主張を確かめる",
+      "ms": "Menguji dakwaan dalam draf"
+     },
+     "lines": [
+      {
+       "speaker": "中村",
+       "text": "報告書の案に「送迎バスの時刻表が社員の負担になっている」とありますが、何を根拠にそう書いたんですか。"
+      },
+      {
+       "speaker": "アイシャ",
+       "text": "交通について書いた回答者が12人いました。そのうち数人は、シフトが終わる前に最終便が出てしまうと書いています。"
+      },
+      {
+       "speaker": "中村",
+       "text": "アンケートは何人に届いたんですか。"
+      },
+      {
+       "speaker": "アイシャ",
+       "text": "今いる社員全員に送りましたが、何人が開いたかは分かりません。"
+      },
+      {
+       "speaker": "中村",
+       "text": "じゃあ、すでに辞めた人の声は、まったく入っていないわけですね。"
+      },
+      {
+       "speaker": "アイシャ",
+       "text": "はい。そこが難しいところで、問題はもっと大きい**かもしれません**が、どのくらいの規模かは**推定できません**。"
+      },
+      {
+       "speaker": "中村",
+       "text": "「回答からは、一部の社員にとって負担になっている**可能性がうかがえる**」なら、言い過ぎではないですか。"
+      },
+      {
+       "speaker": "アイシャ",
+       "text": "はい。早い便に頼っている人がいる**ことも併せて書けば**、大丈夫だと思います。"
+      },
+      {
+       "speaker": "中村",
+       "text": "林班長は、最終便を遅くすると、早番の人に負担が移るだけだと言っていました。"
+      },
+      {
+       "speaker": "アイシャ",
+       "text": "林さんが心配しているのは、提案そのものですか。それとも、もう決まったことのように扱うことですか。"
+      },
+      {
+       "speaker": "中村",
+       "text": "どちらかと言うと後者ですね。早い便を残すなら、試行には**賛成だそうです**。"
+      },
+      {
+       "speaker": "アイシャ",
+       "text": "それなら、「林さんは試行に反対」と書くと、林さんの考えを**正しく伝えていない**ことになりますね。**見直しを前提とした**提案として書きます。"
+      }
+     ],
+     "points": [
+      {
+       "en": "Keep apart what the data shows (交通について書いた人が12人いました) and what it suggests (負担になっている可能性がうかがえます).",
+       "ms": "Asingkan apa yang ditunjukkan data (交通について書いた人が12人いました) dan apa yang disarankan (負担になっている可能性がうかがえます)."
+      },
+      {
+       "en": "Hedge with the right ending and state the limit: 〜かもしれません, 〜可能性があります, 〜ようです; 規模は推定できません.",
+       "ms": "Gunakan penutup ayat yang sesuai dan nyatakan hadnya: 〜かもしれません, 〜可能性があります, 〜ようです; 規模は推定できません."
+      },
+      {
+       "en": "Report what others said with 〜そうです or 〜と言っていました, and restate an objection fairly before you narrow your claim.",
+       "ms": "Laporkan kata orang lain dengan 〜そうです atau 〜と言っていました, dan rumuskan bantahan dengan adil sebelum mengehadkan dakwaan anda."
+      },
+      {
+       "en": "For a gap in the past, use 〜ていれば…かもしれません: 退職者にも聞いていれば、結果は違っていたかもしれません.",
+       "ms": "Untuk jurang pada masa lalu, gunakan 〜ていれば…かもしれません: 退職者にも聞いていれば、結果は違っていたかもしれません."
+      },
+      {
+       "en": "Recommend under uncertainty: a reversible trial (元に戻せる試行), 見直しを前提に, and say who decides and when.",
+       "ms": "Mengesyorkan dalam ketidakpastian: percubaan yang boleh dibatalkan (元に戻せる試行), 見直しを前提に, dan nyatakan siapa memutuskan dan bila."
+      }
+     ]
+    },
+    {
+     "id": "jbu-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "The manager asks what supports the wording",
+     "prompt": "根拠を超えずに結果を伝えている文はどれですか。",
+     "options": [
+      {
+       "text": "12人が、最終便が問題だと書いていました。",
+       "meaning": {
+        "en": "書いていました = they had written; a plain report of what respondents said.",
+        "ms": "書いていました = mereka menulis; laporan mudah tentang kata responden."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "回答からは、一部の社員にとって負担になっている可能性がうかがえます。",
+       "meaning": {
+        "en": "可能性がうかがえます = a possibility can be seen; 一部の limits who is affected.",
+        "ms": "可能性がうかがえます = satu kemungkinan dapat dilihat; 一部の mengehadkan siapa yang terjejas."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "回答数が少なく回答率も不明なため、問題がどの程度広がっているかは推定できません。",
+       "meaning": {
+        "en": "推定できません = can't estimate; 回答率も不明なため gives the reason for the limit.",
+        "ms": "推定できません = tidak dapat dianggarkan; 回答率も不明なため memberi sebab had itu."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "交通についての回答は12個ありました。",
+       "meaning": {
+        "en": "12件 = replies and cases are counted with 件; 個 counts small objects.",
+        "ms": "12件 = jawapan dan kes dikira dengan 件; 個 untuk mengira benda kecil."
+       },
+       "verdict": "wrong",
+       "error": "counter",
+       "note": {
+        "en": "Count replies, cases and enquiries with 件: 回答は12件ありました. 個 is for small objects.",
+        "ms": "Kira jawapan, kes dan pertanyaan dengan 件: 回答は12件ありました. 個 untuk benda kecil."
+       },
+       "fix": "交通についての回答は12件ありました。"
+      }
+     ]
+    },
+    {
+     "id": "jbu-l05",
+     "kind": "pair",
+     "band": 3,
+     "context": "Describing how far the replies support the claim",
+     "options": [
+      {
+       "text": "回答の内容は、交通の負担があるという見方と合っています。",
+       "meaning": {
+        "en": "見方と合っています = fits that view without proving it; 合う takes と or に.",
+        "ms": "見方と合っています = sepadan dengan pandangan itu tanpa membuktikannya; 合う mengambil と atau に."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "回答の内容は、交通の負担があるという見方を合っています。",
+       "meaning": {
+        "en": "見方と合っています = 合う happens by itself and takes と or に, never を.",
+        "ms": "見方と合っています = 合う tidak mengambil objek; ia mengambil と atau に, bukan を."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "合う takes と or に, not を: 見方と合っています. It means the replies fit the view, not that they prove it.",
+        "ms": "合う mengambil と atau に, bukan を: 見方と合っています. Maksudnya jawapan sepadan dengan pandangan itu, bukan membuktikannya."
+       },
+       "fix": "回答の内容は、交通の負担があるという見方と合っています。"
+      }
+     ]
+    },
+    {
+     "id": "jbu-l06",
+     "kind": "spot",
+     "band": 3,
+     "context": "Naming a gap in the evidence",
+     "options": [
+      {
+       "text": "もし退職した人にも聞いていれば、結果は違うかもしれませんでした。",
+       "meaning": {
+        "en": "違っていたかもしれません = the past goes on the verb; かもしれません itself stays present.",
+        "ms": "違っていたかもしれません = bentuk lampau pada kata kerja; かもしれません kekal bentuk kini."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "Put the past on the verb, not on かもしれません: 結果は違っていたかもしれません.",
+        "ms": "Letakkan bentuk lampau pada kata kerja, bukan pada かもしれません: 結果は違っていたかもしれません."
+       },
+       "fix": "もし退職した人にも聞いていれば、結果は違っていたかもしれません。"
+      },
+      {
+       "text": "もし退職した人にも聞いていたら、結果は違っていたかもしれません。",
+       "meaning": {
+        "en": "聞いていたら = if we had asked; a past that did not happen, with かもしれません for possibility.",
+        "ms": "聞いていたら = jika kita telah bertanya; masa lalu yang tidak berlaku, かもしれません untuk kemungkinan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "退職者にも調査していれば、傾向は異なっていた可能性があります。",
+       "meaning": {
+        "en": "調査していれば = had we surveyed; 異なっていた可能性 is the formal written version.",
+        "ms": "調査していれば = jika kita telah meninjau; 異なっていた可能性 ialah versi tulisan yang formal."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "id": "jbu-l07",
+     "kind": "slip",
+     "band": 4,
+     "context": "Aisyah qualifies the finding",
+     "options": [
+      {
+       "text": "データが示しているのは回答者の意見で、社員全員の考えではありません。",
+       "meaning": {
+        "en": "示しているのは〜で = what it shows is…; the second half states the limit.",
+        "ms": "示しているのは〜で = apa yang ditunjukkan ialah…; bahagian kedua menyatakan hadnya."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "問題はもっと大きいかもしれませんが、規模を推定する方法がありません。",
+       "meaning": {
+        "en": "推定する方法がありません = no way to estimate; admits the size is unknown.",
+        "ms": "推定する方法がありません = tiada cara untuk menganggar; mengakui saiznya tidak diketahui."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "このアンケートは、交通が問題だとクレームしています。",
+       "meaning": {
+        "en": "示しています = indicates; クレーム in Japanese is a complaint to a company, not 'claim'.",
+        "ms": "示しています = menunjukkan; クレーム dalam bahasa Jepun ialah aduan kepada syarikat, bukan 'claim'."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "In Japanese クレーム means a complaint to a company. For what data indicates, say 示しています or 示唆しています.",
+        "ms": "Dalam bahasa Jepun クレーム bermaksud aduan kepada syarikat. Untuk apa yang ditunjukkan data, sebut 示しています atau 示唆しています."
+       },
+       "fix": "このアンケートは、交通が問題である可能性を示しています。"
+      },
+      {
+       "text": "結論ではなく、一つの兆候だと考えています。",
+       "meaning": {
+        "en": "兆候 = a sign or indication; clearly less than a conclusion (結論).",
+        "ms": "兆候 = tanda atau petunjuk; jelas kurang daripada kesimpulan (結論)."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Malay 'klaim' and English 'claim' mean stating that something is true, so クレームする seems to fit. In Japanese クレーム is a customer complaint.",
+      "ms": "'Klaim' dalam bahasa Melayu dan 'claim' dalam bahasa Inggeris bermaksud menyatakan sesuatu itu benar, jadi クレームする nampak sesuai. Dalam bahasa Jepun クレーム ialah aduan pelanggan."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Eighteen short items: what the data shows and what it suggests, limits, reporting an objection, recommending under uncertainty, and wording a decision. Read every explanation, even when you are right.",
+    "ms": "Lapan belas item pendek: apa yang ditunjukkan data dan apa yang disarankan, had, melaporkan bantahan, mengesyorkan dalam ketidakpastian, dan perkataan keputusan. Baca setiap penerangan, walaupun jawapan anda betul."
+   },
+   "teacher": {
+    "en": "The amber answers are correct Japanese that is too direct for a 部長. After each one, ask the room for a version that keeps the point but adds a reason and 〜ように思います or 〜てはいかがでしょうか.",
+    "ms": "Jawapan ambar ialah bahasa Jepun yang betul tetapi terlalu terus untuk seorang 部長. Selepas setiap satu, minta kelas memberi versi yang mengekalkan maksud tetapi menambah sebab dan 〜ように思います atau 〜てはいかがでしょうか."
+   },
+   "steps": [
+    {
+     "id": "jbu-l08",
+     "kind": "choice",
+     "band": 3,
+     "context": "Keeping what the data shows apart from what it suggests",
+     "prompt": "データが示すことと、示唆することを分けている文はどれですか。",
+     "options": [
+      {
+       "text": "12人が交通について書きました。問題があるかもしれません。",
+       "meaning": {
+        "en": "かもしれません = may be; the fact comes first, the guess is marked as a guess.",
+        "ms": "かもしれません = mungkin; fakta dahulu, kemudian tekaan ditanda sebagai tekaan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "調査で分かったのは、12人が交通に触れていることです。そこから考えられるのは、負担がある可能性です。",
+       "meaning": {
+        "en": "そこから考えられる = what can be inferred from it; keeps the finding and the inference apart.",
+        "ms": "そこから考えられる = apa yang boleh disimpulkan daripadanya; mengasingkan dapatan dan inferens."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "調査から読み取れるのは交通への言及が12件あったという事実であり、より広い負担を反映しているかどうかまでは分かりません。",
+       "meaning": {
+        "en": "〜かどうかまでは分かりません = can't tell as far as whether…; marks where the evidence stops.",
+        "ms": "〜かどうかまでは分かりません = tidak dapat dipastikan sama ada…; menanda di mana bukti berhenti."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "12人が交通を触れていました。",
+       "meaning": {
+        "en": "交通に触れる = to mention transport; 触れる takes に for the topic touched on.",
+        "ms": "交通に触れる = menyebut tentang pengangkutan; 触れる mengambil に untuk perkara yang disebut."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "触れる (mention) takes に: 12人が交通に触れていました. Or say 交通について書いていました.",
+        "ms": "触れる (menyebut) mengambil に: 12人が交通に触れていました. Atau sebut 交通について書いていました."
+       },
+       "fix": "12人が交通に触れていました。"
+      }
+     ]
+    },
+    {
+     "id": "jbu-l09",
+     "kind": "pair",
+     "band": 3,
+     "context": "The manager asks whether the draft's wording is supported",
+     "options": [
+      {
+       "text": "今の表現は、データが示している範囲を少し超えているように思います。",
+       "meaning": {
+        "en": "少し超えているように思います = seems to go a little beyond; says where the evidence stops.",
+        "ms": "少し超えているように思います = nampaknya melampaui sedikit; menyatakan di mana bukti berhenti."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "その表現は間違っています。",
+       "meaning": {
+        "en": "間違っています = is wrong; correct Japanese, but a flat verdict on a manager's draft.",
+        "ms": "間違っています = salah; bahasa Jepun yang betul, tetapi keputusan yang terlalu terus terhadap draf pengurus."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Japanese, but it calls the manager's draft wrong without a reason. Say how far the evidence goes.",
+        "ms": "Bahasa Jepun yang betul, tetapi ia mengatakan draf pengurus salah tanpa sebab. Nyatakan sejauh mana bukti menyokongnya."
+       },
+       "fix": "今の表現は、データが示している範囲を少し超えているように思います。"
+      }
+     ]
+    },
+    {
+     "id": "jbu-l10",
+     "kind": "spot",
+     "band": 4,
+     "context": "Hedging the main claim",
+     "options": [
+      {
+       "text": "交通が一部の社員にとって負担だかもしれません。",
+       "meaning": {
+        "en": "負担かもしれません = かもしれません follows a noun directly, with no だ.",
+        "ms": "負担かもしれません = かもしれません terus mengikut kata nama, tanpa だ."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "かもしれません follows a noun directly, with no だ: 負担かもしれません. Compare 負担だそうです.",
+        "ms": "かもしれません terus mengikut kata nama, tanpa だ: 負担かもしれません. Bandingkan 負担だそうです."
+       },
+       "fix": "交通が一部の社員にとって負担かもしれません。"
+      },
+      {
+       "text": "交通が一部の社員にとって負担になっているかもしれません。",
+       "meaning": {
+        "en": "負担になっている = has become a burden; かもしれません keeps it a possibility.",
+        "ms": "負担になっている = telah menjadi beban; かもしれません mengekalkannya sebagai kemungkinan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "回答を見る限り、交通が一部の社員の負担になっている可能性は否定できませんが、何人に当てはまるかは分かりません。",
+       "meaning": {
+        "en": "否定できません = can't be ruled out; a careful hedge, followed by the limit.",
+        "ms": "否定できません = tidak dapat dinafikan; lapik yang berhati-hati, diikuti hadnya."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "id": "jbu-l11",
+     "kind": "choice",
+     "band": 4,
+     "context": "Stating a limitation in the evidence",
+     "prompt": "限界をはっきり述べている文はどれですか。",
+     "options": [
+      {
+       "text": "何人がアンケートを読んだか分かりません。",
+       "meaning": {
+        "en": "読んだか分かりません = don't know whether/how many read it; a plain limit.",
+        "ms": "読んだか分かりません = tidak tahu berapa orang membacanya; had yang mudah."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "今いる社員にしか送っていないので、辞めた人の意見は入っていません。",
+       "meaning": {
+        "en": "〜にしか送っていない = sent only to; 〜ていない for what has not been done.",
+        "ms": "〜にしか送っていない = hanya dihantar kepada; 〜ていない untuk perkara yang belum dibuat."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "調査対象が在籍者に限られているため、すでに退職した人については何も言えません。",
+       "meaning": {
+        "en": "在籍者に限られている = limited to current staff; formal, and says what we cannot claim.",
+        "ms": "在籍者に限られている = terhad kepada kakitangan semasa; formal, dan menyatakan apa yang tidak boleh didakwa."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "退職した人には、まだ聞きません。",
+       "meaning": {
+        "en": "まだ聞いていません = haven't asked yet; 'not yet' needs 〜ていない.",
+        "ms": "まだ聞いていません = belum bertanya; 'belum' memerlukan 〜ていない."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "'Not yet' needs 〜ていない: まだ聞いていません. まだ聞きません sounds like you still refuse to ask.",
+        "ms": "'Belum' memerlukan 〜ていない: まだ聞いていません. まだ聞きません berbunyi seperti anda masih enggan bertanya."
+       },
+       "fix": "退職した人には、まだ聞いていません。"
+      }
+     ]
+    },
+    {
+     "id": "jbu-l12",
+     "kind": "pair",
+     "band": 4,
+     "context": "Challenging a strong claim in the draft",
+     "options": [
+      {
+       "text": "データだけでそこまで言えるかどうか、少し気になります。表現を絞ってはいかがでしょうか。",
+       "meaning": {
+        "en": "表現を絞っては = narrowing the wording; raised as a concern, then a suggestion.",
+        "ms": "表現を絞っては = menyempitkan perkataan; dibangkitkan sebagai kebimbangan, kemudian cadangan."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "データではそこまで言えません。削除してください。",
+       "meaning": {
+        "en": "削除してください = please delete it; correct, but an order with no way forward.",
+        "ms": "削除してください = sila padamkan; betul, tetapi satu arahan tanpa jalan keluar."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Japanese, but 削除してください is an order. Raise the doubt and offer to narrow the claim.",
+        "ms": "Bahasa Jepun yang betul, tetapi 削除してください ialah arahan. Bangkitkan keraguan dan tawarkan untuk mengehadkan dakwaan."
+       },
+       "fix": "データだけでそこまで言えるかどうか、少し気になります。表現を絞ってはいかがでしょうか。"
+      }
+     ]
+    },
+    {
+     "id": "jbu-l13",
+     "kind": "slip",
+     "band": 4,
+     "context": "Aisyah states the limits of the sample to the manager",
+     "options": [
+      {
+       "text": "回答したのは答えることを選んだ人たちなので、全体を代表しているとは限りません。",
+       "meaning": {
+        "en": "〜とは限りません = not necessarily; the replies may not be typical.",
+        "ms": "〜とは限りません = tidak semestinya; jawapan itu mungkin tidak mewakili semua."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "退職者なら違う理由を挙げた可能性も否定できません。",
+       "meaning": {
+        "en": "可能性も否定できません = can't rule out either; a fair, careful limit.",
+        "ms": "可能性も否定できません = juga tidak dapat dinafikan; had yang adil dan berhati-hati."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "部長は、もう回答の一覧を拝見しましたか。",
+       "meaning": {
+        "en": "ご覧になりましたか = have you seen; 拝見する is humble, for your own action only.",
+        "ms": "ご覧になりましたか = sudahkah tuan melihat; 拝見する merendah diri, hanya untuk perbuatan sendiri."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "拝見する is humble, for your own action. For the manager's action use the respectful form: ご覧になりましたか.",
+        "ms": "拝見する merendah diri, untuk perbuatan sendiri. Untuk perbuatan pengurus, gunakan bentuk hormat: ご覧になりましたか."
+       },
+       "fix": "部長は、もう回答の一覧をご覧になりましたか。"
+      },
+      {
+       "text": "この限界は、報告書にはっきり書くべきだと思います。",
+       "meaning": {
+        "en": "書くべきだと思います = I think we should write; a firm view, softened by と思います.",
+        "ms": "書くべきだと思います = saya rasa patut ditulis; pandangan tegas, dilembutkan dengan と思います."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Malay shows respect with titles and words like Tuan or sila, not by changing the verb, so any polite-sounding verb seems fine. Japanese separates humble and respectful verbs.",
+      "ms": "Bahasa Melayu menunjukkan hormat dengan gelaran dan perkataan seperti Tuan atau sila, bukan dengan menukar kata kerja, jadi mana-mana kata kerja sopan nampak sesuai. Bahasa Jepun membezakan kata kerja merendah diri dan hormat."
+     }
+    },
+    {
+     "id": "jbu-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "Reporting Hayashi's concern fairly",
+     "prompt": "林さんの考えを公平に伝えている文はどれですか。",
+     "options": [
+      {
+       "text": "林さんは、早い便が多くの人にとって大切だと言っています。",
+       "meaning": {
+        "en": "〜と言っています = he/she says; reports the view without adding to it.",
+        "ms": "〜と言っています = dia berkata; melaporkan pandangan tanpa menambah apa-apa."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "林さんは、最終便を遅くすると、早番の人が困るのではないかと心配しています。",
+       "meaning": {
+        "en": "〜のではないかと心配しています = is worried that…might; states the concern exactly.",
+        "ms": "〜のではないかと心配しています = bimbang bahawa…mungkin; menyatakan kebimbangan dengan tepat."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "林さんが懸念しているのは提案そのものより、それを決定事項として扱うことで、試行には賛成だそうです。",
+       "meaning": {
+        "en": "提案そのものより = more than the proposal itself; separates the objection from the trial.",
+        "ms": "提案そのものより = lebih daripada cadangan itu sendiri; memisahkan bantahan daripada percubaan."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "林さんは、早い便がなくなることに心配しています。",
+       "meaning": {
+        "en": "〜を心配しています = is worried about; 心配する takes を for what you worry about.",
+        "ms": "〜を心配しています = bimbang tentang; 心配する mengambil を untuk perkara yang dibimbangkan."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "心配する takes を: 早い便がなくなることを心配しています. Or use 〜について心配しています.",
+        "ms": "心配する mengambil を: 早い便がなくなることを心配しています. Atau gunakan 〜について心配しています."
+       },
+       "fix": "林さんは、早い便がなくなることを心配しています。"
+      }
+     ]
+    },
+    {
+     "id": "jbu-l15",
+     "kind": "pair",
+     "band": 3,
+     "context": "The manager asks whether a trial is justified",
+     "options": [
+      {
+       "text": "根拠はまだ十分ではありませんが、短期間で元に戻せる試行なら、やる価値はあると思います。",
+       "meaning": {
+        "en": "元に戻せる試行なら = if it is a reversible trial; admits the weakness, then recommends.",
+        "ms": "元に戻せる試行なら = jika percubaan boleh dibatalkan; mengakui kelemahan, kemudian mengesyorkan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "根拠が足りません。試行する意味はありません。",
+       "meaning": {
+        "en": "意味はありません = there is no point; correct, but it closes the question for the manager.",
+        "ms": "意味はありません = tiada gunanya; betul, tetapi ia menutup soalan untuk pengurus."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Japanese, but it closes the question for the manager. Admit the weakness, then recommend something small and reversible.",
+        "ms": "Bahasa Jepun yang betul, tetapi ia menutup soalan untuk pengurus. Akui kelemahan, kemudian syorkan sesuatu yang kecil dan boleh dibatalkan."
+       },
+       "fix": "根拠はまだ十分ではありませんが、短期間で元に戻せる試行なら、やる価値はあると思います。"
+      }
+     ]
+    },
+    {
+     "id": "jbu-l16",
+     "kind": "spot",
+     "band": 4,
+     "context": "Making a recommendation under uncertainty",
+     "options": [
+      {
+       "text": "まず、元に戻せる試行が始めることを提案します。",
+       "meaning": {
+        "en": "試行を始める = to start the trial; 始める is the doing verb and takes を.",
+        "ms": "試行を始める = memulakan percubaan; 始める kata kerja perbuatan dan mengambil を."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "始まる happens by itself; 始める is what you do. For your proposal: 試行を始めることを提案します.",
+        "ms": "始まる berlaku dengan sendiri; 始める ialah perbuatan anda. Untuk cadangan anda: 試行を始めることを提案します."
+       },
+       "fix": "まず、元に戻せる試行を始めることを提案します。"
+      },
+      {
+       "text": "まず、元に戻せる試行を始めることを提案します。",
+       "meaning": {
+        "en": "〜ことを提案します = I propose that…; 元に戻せる means it can be undone.",
+        "ms": "〜ことを提案します = saya cadangkan…; 元に戻せる bermaksud ia boleh dibatalkan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "まずは元に戻せる形で試行し、委員会が結果を確認するまで恒久的な変更は行わないことをお勧めします。",
+       "meaning": {
+        "en": "確認するまで = until it has checked; no permanent change before the committee's review.",
+        "ms": "確認するまで = sehingga menyemak; tiada perubahan kekal sebelum jawatankuasa menyemak."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "id": "jbu-l17",
+     "kind": "choice",
+     "band": 4,
+     "context": "Saying what would make you stop the trial",
+     "prompt": "試行をやめる条件をはっきり決めている文はどれですか。",
+     "options": [
+      {
+       "text": "家に帰れない人が出たら、試行をやめます。",
+       "meaning": {
+        "en": "出たら = if there turn out to be; a simple stopping rule.",
+        "ms": "出たら = jika ada; peraturan berhenti yang mudah."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "新しい時刻表のせいで、ほかに帰る方法がない人が何度も乗れなくなったら、中止します。",
+       "meaning": {
+        "en": "何度も乗れなくなったら = if they repeatedly can't board; says exactly when to stop.",
+        "ms": "何度も乗れなくなったら = jika berulang kali tidak dapat menaiki; menyatakan bila perlu berhenti."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "代わりの交通手段がない人が繰り返し乗れない状況が続いた場合は、延長せずに中止します。",
+       "meaning": {
+        "en": "〜場合は = in the case that; formal, and rules out extending the trial.",
+        "ms": "〜場合は = sekiranya; formal, dan menolak pelanjutan percubaan."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "ほかに帰る方法がない人が乗れないの場合は、中止します。",
+       "meaning": {
+        "en": "乗れない場合 = a verb joins 場合 directly; の is only after a noun (雨の場合).",
+        "ms": "乗れない場合 = kata kerja terus disambung dengan 場合; の hanya selepas kata nama (雨の場合)."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "A verb joins 場合 directly: 乗れない場合は. The の is only after a noun: 雨の場合.",
+        "ms": "Kata kerja terus disambung dengan 場合: 乗れない場合は. の hanya selepas kata nama: 雨の場合."
+       },
+       "fix": "ほかに帰る方法がない人が乗れない場合は、中止します。"
+      }
+     ]
+    },
+    {
+     "id": "jbu-l18",
+     "kind": "slip",
+     "band": 3,
+     "context": "Nakamura describes the trial",
+     "options": [
+      {
+       "text": "両方の時刻表を用意して、実際にどちらを使えるか聞きます。",
+       "meaning": {
+        "en": "どちらを使えるか = which one they can use; asks about real use, not preference.",
+        "ms": "どちらを使えるか = yang mana boleh digunakan; bertanya tentang penggunaan sebenar, bukan pilihan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "2週間に、両方の時刻表を試します。",
+       "meaning": {
+        "en": "2週間、 = for two weeks; a length of time takes no particle. 2週間に means 'per two weeks'.",
+        "ms": "2週間、 = selama dua minggu; tempoh masa tidak mengambil partikel. 2週間に bermaksud 'setiap dua minggu'."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "A length of time takes no particle: 2週間、両方の時刻表を試します. に is for a point in time (5時に).",
+        "ms": "Tempoh masa tidak mengambil partikel: 2週間、両方の時刻表を試します. に untuk titik masa (5時に)."
+       },
+       "fix": "2週間、両方の時刻表を試します。"
+      },
+      {
+       "text": "選んだ理由も知りたいので、任意の短いコメント欄を付けてはどうでしょう。ただし、退職した人にも声をかけることが条件です。",
+       "meaning": {
+        "en": "ただし〜が条件です = provided that…; adds a condition to the suggestion.",
+        "ms": "ただし〜が条件です = dengan syarat…; menambah syarat kepada cadangan itu."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "その判断は、誰がいつするんですか。",
+       "meaning": {
+        "en": "誰がいつ = who and when; asks for the decision-maker and the date.",
+        "ms": "誰がいつ = siapa dan bila; bertanya siapa yang memutuskan dan bila."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Malay 'dalam dua minggu' or 'selama dua minggu' needs a word for the period, so に seems needed. A Japanese length of time takes no particle.",
+      "ms": "'Dalam dua minggu' atau 'selama dua minggu' dalam bahasa Melayu memerlukan perkataan untuk tempoh, jadi に nampak perlu. Tempoh masa dalam bahasa Jepun tidak mengambil partikel."
+     }
+    },
+    {
+     "id": "jbu-l19",
+     "kind": "pair",
+     "band": 4,
+     "context": "The manager wants a notice saying most staff want the new timetable",
+     "options": [
+      {
+       "text": "代わりに、「より柔軟な時間を求める声があり、追加の便を試行する」という表現にしてはいかがでしょうか。",
+       "meaning": {
+        "en": "代わりに〜てはいかがでしょうか = how about…instead; offers a line the evidence supports.",
+        "ms": "代わりに〜てはいかがでしょうか = bagaimana jika…sebaliknya; menawarkan ayat yang disokong bukti."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "その見出しは違います。ほとんどの社員はそんなことを言っていません。",
+       "meaning": {
+        "en": "違います = that's wrong; correct, but it corrects the manager flatly.",
+        "ms": "違います = itu salah; betul, tetapi ia membetulkan pengurus secara terus."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Japanese, but it corrects the manager flatly. Offer a more accurate line the evidence can support.",
+        "ms": "Bahasa Jepun yang betul, tetapi ia membetulkan pengurus secara terus. Tawarkan ayat yang lebih tepat yang disokong bukti."
+       },
+       "fix": "代わりに、「より柔軟な時間を求める声があり、追加の便を試行する」という表現にしてはいかがでしょうか。"
+      }
+     ]
+    },
+    {
+     "id": "jbu-l20",
+     "kind": "choice",
+     "band": 4,
+     "context": "Wording the notice to all staff",
+     "prompt": "根拠の範囲にとどまっているお知らせの文はどれですか。",
+     "options": [
+      {
+       "text": "最終便を遅くしてほしいという声がある一方、早い便を残してほしいという声もありました。",
+       "meaning": {
+        "en": "〜一方 = while on the other hand; gives both sides of the feedback.",
+        "ms": "〜一方 = manakala; memberi kedua-dua pihak maklum balas."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "皆様のご意見を受けて、早い便を残したうえで、追加の便を試験的に運行いたします。",
+       "meaning": {
+        "en": "運行いたします = we will run (humble); the company's own action takes いたす.",
+        "ms": "運行いたします = kami akan menjalankan (merendah diri); perbuatan syarikat sendiri menggunakan いたす."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "まだ決定ではありません。試行の結果をもとに見直します。",
+       "meaning": {
+        "en": "まだ決定ではありません = not yet decided; says the trial is subject to review.",
+        "ms": "まだ決定ではありません = belum diputuskan; menyatakan percubaan itu tertakluk kepada semakan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "皆様のご意見を受けて、追加の便を試験的に運行なさいます。",
+       "meaning": {
+        "en": "運行いたします = for your own company's action use humble いたす; なさる is respectful.",
+        "ms": "運行いたします = untuk perbuatan syarikat sendiri gunakan いたす (merendah diri); なさる untuk menghormati orang lain."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "なさる raises the doer, so it can't describe your own company. Use humble いたす: 運行いたします.",
+        "ms": "なさる meninggikan pelaku, jadi tidak boleh untuk syarikat sendiri. Gunakan いたす yang merendah diri: 運行いたします."
+       },
+       "fix": "皆様のご意見を受けて、追加の便を試験的に運行いたします。"
+      }
+     ]
+    },
+    {
+     "id": "jbu-l21",
+     "kind": "spot",
+     "band": 3,
+     "context": "Wording the proposal",
+     "options": [
+      {
+       "text": "見直しに前提として、試行を提案します。",
+       "meaning": {
+        "en": "見直しを前提として = subject to review; this set phrase takes を.",
+        "ms": "見直しを前提として = tertakluk kepada semakan; frasa tetap ini mengambil を."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "The set phrase takes を: 見直しを前提として (subject to review). に is wrong here.",
+        "ms": "Frasa tetap ini mengambil を: 見直しを前提として (tertakluk kepada semakan). に salah di sini."
+       },
+       "fix": "見直しを前提として、試行を提案します。"
+      },
+      {
+       "text": "林さんの懸念も記録したうえで、見直しを前提とした提案としてまとめます。",
+       "meaning": {
+        "en": "記録したうえで = after recording; the minority view is kept in the proposal.",
+        "ms": "記録したうえで = setelah merekodkan; pandangan minoriti dikekalkan dalam cadangan."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "見直しを前提に、試行を提案します。",
+       "meaning": {
+        "en": "見直しを前提に = on the basis that it will be reviewed; nothing is final yet.",
+        "ms": "見直しを前提に = dengan andaian ia akan disemak; belum ada yang muktamad."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jbu-l22",
+     "kind": "pair",
+     "band": 3,
+     "context": "Saying how many replies came in",
+     "options": [
+      {
+       "text": "回答は全部で45件集まりました。",
+       "meaning": {
+        "en": "集まりました = came in, were collected; 集まる happens by itself and takes が.",
+        "ms": "集まりました = terkumpul; 集まる berlaku dengan sendiri dan mengambil が."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "回答が全部で45件集めました。",
+       "meaning": {
+        "en": "集まりました = with 回答が, use 集まる; 集める needs a person collecting something (を).",
+        "ms": "集まりました = dengan 回答が, gunakan 集まる; 集める perlu orang yang mengumpul sesuatu (を)."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "With 回答が, use 集まる: 回答が45件集まりました. 集める needs a person: 私たちが回答を集めました.",
+        "ms": "Dengan 回答が, gunakan 集まる: 回答が45件集まりました. 集める perlu pelaku: 私たちが回答を集めました."
+       },
+       "fix": "回答が全部で45件集まりました。"
+      }
+     ]
+    },
+    {
+     "id": "jbu-l23",
+     "kind": "slip",
+     "band": 4,
+     "context": "Writing the decision minute",
+     "options": [
+      {
+       "text": "委員会は2週間の試行を承認した。",
+       "meaning": {
+        "en": "承認した = approved; plain past form, the usual style for minutes.",
+        "ms": "承認した = meluluskan; bentuk lampau biasa, gaya biasa untuk minit."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "恒久的な変更には、改めて決定が必要である。",
+       "meaning": {
+        "en": "改めて決定が必要 = a further decision is needed; である is written style.",
+        "ms": "改めて決定が必要 = keputusan lanjut diperlukan; である gaya tulisan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "委員は交通面の懸念を認めつつ、早番の社員に関する班長の留保も記録した。",
+       "meaning": {
+        "en": "認めつつ = while acknowledging; records the concern and the reservation together.",
+        "ms": "認めつつ = sambil mengakui; merekodkan kebimbangan dan keraguan bersama-sama."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "委員会は確認する、両方のグループの状況を。",
+       "meaning": {
+        "en": "両方のグループの状況を確認する = the object comes before the verb; the verb ends the sentence.",
+        "ms": "両方のグループの状況を確認する = objek sebelum kata kerja; kata kerja di akhir ayat."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "In Japanese the verb comes last: 委員会は両方のグループの状況を確認する.",
+        "ms": "Dalam bahasa Jepun kata kerja di akhir ayat: 委員会は両方のグループの状況を確認する."
+       },
+       "fix": "委員会は両方のグループの状況を確認する。"
+      }
+     ],
+     "l1": {
+      "en": "Malay puts the object after the verb ('Jawatankuasa akan menyemak keadaan kedua-dua kumpulan'), so it follows the verb here too. Japanese ends with the verb.",
+      "ms": "Bahasa Melayu meletakkan objek selepas kata kerja ('Jawatankuasa akan menyemak keadaan kedua-dua kumpulan'), jadi ia diletakkan selepas kata kerja di sini juga. Ayat Jepun berakhir dengan kata kerja."
+     }
+    },
+    {
+     "id": "jbu-l24",
+     "kind": "choice",
+     "band": 4,
+     "context": "Asking the manager to separate approval from endorsement",
+     "prompt": "部長へのお願いとして適切な文はどれですか。",
+     "options": [
+      {
+       "text": "試行を承認することと、その結果を支持することは別だと、はっきりさせていただけますか。",
+       "meaning": {
+        "en": "〜ていただけますか = could you please; a polite request to a superior.",
+        "ms": "〜ていただけますか = bolehkah tuan; permintaan sopan kepada orang atasan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "試行の承認が結果の支持を意味するわけではないことを、議事録に明記していただけないでしょうか。",
+       "meaning": {
+        "en": "〜わけではない = it does not follow that; 〜ていただけないでしょうか is even softer.",
+        "ms": "〜わけではない = tidak bermakna; 〜ていただけないでしょうか lebih lembut lagi."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "部長、試行の承認と結果の支持を混同しないでください。",
+       "meaning": {
+        "en": "混同しないでください = don't confuse them; correct, but it orders the manager and implies confusion.",
+        "ms": "混同しないでください = jangan keliru; betul, tetapi ia mengarahkan pengurus dan menyiratkan dia keliru."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Japanese, but it orders the manager and implies confusion. Ask instead: はっきりさせていただけますか.",
+        "ms": "Bahasa Jepun yang betul, tetapi ia mengarahkan pengurus dan menyiratkan kekeliruan. Sebaliknya minta: はっきりさせていただけますか."
+       },
+       "fix": "試行を承認することと、その結果を支持することは別だと、はっきりさせていただけますか。"
+      }
+     ]
+    },
+    {
+     "id": "jbu-l25",
+     "kind": "pair",
+     "band": 4,
+     "context": "Questioning the manager's recommendation",
+     "options": [
+      {
+       "text": "その提案は、データが示す範囲より少し先に進んでいるようにも思えます。まず試してみてはいかがでしょうか。",
+       "meaning": {
+        "en": "〜ようにも思えます = it could also seem that; a doubt raised gently, then a next step.",
+        "ms": "〜ようにも思えます = mungkin juga nampak bahawa; keraguan dibangkitkan dengan lembut, kemudian langkah seterusnya."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "部長の提案はデータに裏付けられていません。",
+       "meaning": {
+        "en": "裏付けられていません = isn't backed up; correct, but a flat rejection of a senior's view.",
+        "ms": "裏付けられていません = tidak disokong; betul, tetapi penolakan terus terhadap pandangan orang atasan."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Japanese, but a flat rejection of the manager's view. Raise it as a doubt and offer a next step.",
+        "ms": "Bahasa Jepun yang betul, tetapi penolakan terus terhadap pandangan pengurus. Bangkitkan sebagai keraguan dan tawarkan langkah seterusnya."
+       },
+       "fix": "その提案は、データが示す範囲より少し先に進んでいるようにも思えます。まず試してみてはいかがでしょうか。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now speak for longer: brief the manager on an uncertain finding, then negotiate a precise wording for the staff notice. Use the questions as a guide.",
+    "ms": "Sekarang bercakap lebih lama: beri taklimat kepada pengurus tentang dapatan yang tidak pasti, kemudian rundingkan perkataan yang tepat untuk notis kakitangan. Gunakan soalan sebagai panduan."
+   },
+   "teacher": {
+    "en": "Pairs: one wrote the report (Role A), one represents the shift supervisor (Role B). Swap roles for the second task. Listen for one sentence that keeps 示している and 可能性がある apart.",
+    "ms": "Berpasangan: seorang menulis laporan (Peranan A), seorang mewakili penyelia syif (Peranan B). Tukar peranan untuk tugasan kedua. Dengar satu ayat yang mengasingkan 示している dan 可能性がある."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "jbu-f1",
+     "band": 4,
+     "task": {
+      "en": "You wrote the report. Twelve replies mention the shuttle bus, but there is no reliable response rate. Tell the manager what the data shows, what it only suggests, and what you recommend. Ask your colleague to challenge the recommendation.",
+      "ms": "Anda menulis laporan itu. Dua belas jawapan menyebut bas ulang-alik, tetapi tiada kadar respons yang boleh dipercayai. Beritahu pengurus apa yang ditunjukkan data, apa yang hanya disarankan, dan apa yang anda syorkan. Minta rakan sekerja mencabar syor anda."
+     },
+     "questions": [
+      "データが示していることは何ですか。",
+      "データが示唆しているだけのことは何ですか。限界は何ですか。",
+      "何を提案しますか。誰がいつ判断しますか。"
+     ],
+     "phrases": [
+      "データから分かるのは〜です。",
+      "〜可能性があります。",
+      "〜とは言い切れません。",
+      "〜ていれば、〜かもしれません。",
+      "〜を前提に、〜を提案します。"
+     ],
+     "models": {
+      "2": "12人が送迎バスについて書きました。最終便が早すぎると書いた人もいます。でも、何人がアンケートを読んだかは分かりません。それで、2週間の試行を提案します。",
+      "3": "データから分かるのは、12人が送迎バスに触れていることです。一部の社員にとって負担になっている可能性がありますが、回答率が分からないので、規模ははっきり言えません。早い便を残したまま、2週間試してみることを提案します。結果は林さんが委員会に報告します。",
+      "4": "データが示しているのは、交通に関する回答が12件あったという事実にとどまります。一部の社員にとって負担になっている可能性はうかがえますが、回答率が不明で退職者の声も含まれていないため、どの程度の広がりがあるかは推定できません。そこで、早い便を残したうえで2週間の試行を行い、委員会が結果を見直してから恒久的な変更を判断することを提案します。"
+     }
+    },
+    {
+     "id": "jbu-f2",
+     "kind": "spot",
+     "band": 4,
+     "context": "Writing a one-sentence summary for the manager",
+     "options": [
+      {
+       "text": "回答によると、一部の社員は最終便を遅くしてほしいと思います。",
+       "meaning": {
+        "en": "思っています = for other people's thoughts use 〜ている; 思います is your own opinion.",
+        "ms": "思っています = untuk fikiran orang lain gunakan 〜ている; 思います ialah pendapat sendiri."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "For someone else's thoughts use 〜ている: 思っています. Plain 思います states your own opinion.",
+        "ms": "Untuk fikiran orang lain gunakan 〜ている: 思っています. 思います biasa menyatakan pendapat anda sendiri."
+       },
+       "fix": "回答によると、一部の社員は最終便を遅くしてほしいと思っています。"
+      },
+      {
+       "text": "回答によると、一部の社員は最終便を遅くしてほしいと思っているようです。",
+       "meaning": {
+        "en": "思っているようです = seem to think; 一部の keeps it to some staff.",
+        "ms": "思っているようです = nampaknya berfikir; 一部の mengehadkannya kepada sebahagian kakitangan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "回答からは、最終便の延長を望む社員が一部にいることがうかがえますが、その人数までは分かりません。",
+       "meaning": {
+        "en": "人数までは分かりません = we can't tell how many; the limit closes the summary.",
+        "ms": "人数までは分かりません = bilangannya tidak diketahui; had itu menutup ringkasan."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "jbu-f3",
+     "band": 4,
+     "task": {
+      "en": "The manager wants a notice saying most staff want the new timetable. You represent the shift supervisor, who would back a reversible trial. Negotiate a precise alternative wording and say who decides after the trial.",
+      "ms": "Pengurus mahu notis yang menyatakan kebanyakan kakitangan mahukan jadual waktu baharu. Anda mewakili penyelia syif, yang menyokong percubaan yang boleh dibatalkan. Rundingkan perkataan lain yang tepat dan nyatakan siapa yang memutuskan selepas percubaan."
+     },
+     "questions": [
+      "部長の案のどこが根拠を超えていますか。",
+      "代わりに、どんな表現を提案しますか。",
+      "試行のあと、誰がいつ判断しますか。"
+     ],
+     "phrases": [
+      "〜という表現はいかがでしょうか。",
+      "〜とまでは言えないと思います。",
+      "〜を前提に",
+      "〜した場合は",
+      "〜ていただけないでしょうか。"
+     ],
+     "models": {
+      "2": "「ほとんどの社員」とは言えないと思います。「遅い便がほしい人がいます」と書いてはいかがでしょうか。早い便は残します。2週間後に委員会が決めます。",
+      "3": "「ほとんどの社員が希望」とまでは言えないと思います。「遅い時間の便を希望する声があり、追加の便を試行します」という表現はいかがでしょうか。早い便を残すことが前提です。試行のあと、林さんが利用状況を報告して、委員会が判断します。",
+      "4": "恐れ入りますが、今のデータからは「大多数の社員が新しい時刻表を支持」とまでは言えないと思います。「より柔軟な時間を求める声を受け、早い便を残したうえで追加の便を試行します」という表現にしていただけないでしょうか。2週間の試行後、林班長が利用状況とコメントを委員会に報告し、恒久的な変更はその場で改めて判断する形にできればと思います。"
+     }
+    },
+    {
+     "id": "jbu-f4",
+     "kind": "spot",
+     "band": 3,
+     "context": "Writing the summary of the decision for staff",
+     "options": [
+      {
+       "text": "委員会は2週間の試行を決まりました。恒久的な変更には、改めて決定が必要です。",
+       "meaning": {
+        "en": "試行を決めました = 決める is what the committee does, with を; 決まる happens by itself.",
+        "ms": "試行を決めました = 決める ialah perbuatan jawatankuasa, dengan を; 決まる berlaku dengan sendiri."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "決まる happens by itself (試行が決まりました). With the committee as subject, use 決める: 試行を決めました.",
+        "ms": "決まる berlaku dengan sendiri (試行が決まりました). Dengan jawatankuasa sebagai subjek, gunakan 決める: 試行を決めました."
+       },
+       "fix": "委員会は2週間の試行を決めました。恒久的な変更には、改めて決定が必要です。"
+      },
+      {
+       "text": "委員会は2週間の試行を決めました。恒久的な変更には、改めて決定が必要です。",
+       "meaning": {
+        "en": "改めて決定が必要です = a further decision is needed; the trial is not the final change.",
+        "ms": "改めて決定が必要です = keputusan lanjut diperlukan; percubaan bukan perubahan muktamad."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "委員会は2週間の試行を承認しました。恒久的な変更については、結果を見直したうえで改めて判断します。",
+       "meaning": {
+        "en": "見直したうえで = after reviewing; says when the next decision comes.",
+        "ms": "見直したうえで = setelah menyemak; menyatakan bila keputusan seterusnya dibuat."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "Look back at today's phrases, then do the five-item exit check.",
+    "ms": "Imbas kembali frasa hari ini, kemudian buat semakan akhir lima item."
+   },
+   "teacher": {
+    "en": "Go back to the two sentences from the warm-up, the one too sure and the one too blunt. Ask the room to rewrite each with today's phrases.",
+    "ms": "Kembali kepada dua ayat daripada bahagian pemanasan, satu yang terlalu yakin dan satu yang terlalu terus terang. Minta kelas menulis semula setiap satu dengan frasa hari ini."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "jbu-m2",
+     "title": {
+      "en": "Today's five rules",
+      "ja": "今日の5つのルール",
+      "ms": "Lima peraturan hari ini"
+     },
+     "points": [
+      {
+       "en": "Keep facts and inferences apart: 12人が書いていました for what the data shows, 可能性があります or ようです for what it suggests.",
+       "ms": "Asingkan fakta dan inferens: 12人が書いていました untuk apa yang ditunjukkan data, 可能性があります atau ようです untuk apa yang disarankan."
+      },
+      {
+       "en": "Endings: 問題だそうです (hearsay), 問題のようです, 問題かもしれません (no だ). The past goes on the verb: 違っていたかもしれません.",
+       "ms": "Penutup ayat: 問題だそうです (khabar), 問題のようです, 問題かもしれません (tanpa だ). Bentuk lampau pada kata kerja: 違っていたかもしれません."
+      },
+      {
+       "en": "Other people's thoughts take 〜ている (思っています, 心配しています); 'not yet' is まだ〜ていません.",
+       "ms": "Fikiran orang lain menggunakan 〜ている (思っています, 心配しています); 'belum' ialah まだ〜ていません."
+      },
+      {
+       "en": "Verb pairs and particles: 試行を始める / 試行が始まる, 試行を決める / 試行が決まる; 〜を心配する, 〜に触れる, 見直しを前提に.",
+       "ms": "Pasangan kata kerja dan partikel: 試行を始める / 試行が始まる, 試行を決める / 試行が決まる; 〜を心配する, 〜に触れる, 見直しを前提に."
+      },
+      {
+       "en": "To a manager, give the reason and soften: 〜ように思います, 〜てはいかがでしょうか. In Japanese クレーム is a complaint, not a claim.",
+       "ms": "Kepada pengurus, beri sebab dan lembutkan: 〜ように思います, 〜てはいかがでしょうか. Dalam bahasa Jepun クレーム ialah aduan, bukan dakwaan."
+      }
+     ]
+    },
+    {
+     "id": "jbu-e1",
+     "kind": "pair",
+     "band": 3,
+     "context": "Saying the result is not yet settled",
+     "options": [
+      {
+       "text": "結果はまだ確実ではありません。",
+       "meaning": {
+        "en": "確実ではありません = is not certain; 確実 is a な-adjective, negated with ではない.",
+        "ms": "確実ではありません = tidak pasti; 確実 kata sifat な, dinafikan dengan ではない."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "結果はまだ確実しません。",
+       "meaning": {
+        "en": "確実ではありません = 確実 is a な-adjective, not a する verb.",
+        "ms": "確実ではありません = 確実 kata sifat な, bukan kata kerja する."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "確実 is a な-adjective, not a verb: まだ確実ではありません. 確実しません is not a form.",
+        "ms": "確実 ialah kata sifat な, bukan kata kerja: まだ確実ではありません. 確実しません bukan bentuk yang betul."
+       },
+       "fix": "結果はまだ確実ではありません。"
+      }
+     ]
+    },
+    {
+     "id": "jbu-e2",
+     "kind": "pair",
+     "band": 4,
+     "context": "Closing the briefing with a recommendation",
+     "options": [
+      {
+       "text": "短期間で元に戻せる試行をお勧めします。ただ、それで結論が出るとはお約束できません。",
+       "meaning": {
+        "en": "お約束できません = I can't promise (humble); recommends, then states the limit.",
+        "ms": "お約束できません = saya tidak dapat berjanji (merendah diri); mengesyorkan, kemudian menyatakan hadnya."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "試行をやるしかありません。ほかに方法はありません。",
+       "meaning": {
+        "en": "〜しかありません = there is no choice but; correct, but it leaves the committee nothing to decide.",
+        "ms": "〜しかありません = tiada pilihan lain; betul, tetapi tiada apa-apa lagi untuk diputuskan jawatankuasa."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Japanese, but it presents the choice as forced and leaves nothing to decide. Recommend, and state the limits.",
+        "ms": "Bahasa Jepun yang betul, tetapi ia menunjukkan pilihan sebagai paksaan dan tiada apa untuk diputuskan. Syorkan, dan nyatakan hadnya."
+       },
+       "fix": "短期間で元に戻せる試行をお勧めします。ただ、それで結論が出るとはお約束できません。"
+      }
+     ]
+    },
+    {
+     "id": "jbu-e3",
+     "kind": "choice",
+     "band": 4,
+     "context": "Qualifying the finding",
+     "prompt": "結果を適切に限定している文はどれですか。",
+     "options": [
+      {
+       "text": "回答からは、一部の社員に負担がある可能性がうかがえます。",
+       "meaning": {
+        "en": "可能性がうかがえます = a possibility can be seen; suggests without claiming.",
+        "ms": "可能性がうかがえます = satu kemungkinan dapat dilihat; membayangkan tanpa mendakwa."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "回答しなかった人にも聞いていれば、違う理由が出ていたかもしれません。",
+       "meaning": {
+        "en": "聞いていれば = had we asked; names a gap in the past.",
+        "ms": "聞いていれば = jika kita telah bertanya; menyatakan jurang pada masa lalu."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "回答の内容は、交通の負担があるという見方と合っています。",
+       "meaning": {
+        "en": "見方と合っています = fits the view; consistent with it, not proof.",
+        "ms": "見方と合っています = sepadan dengan pandangan itu; selaras, bukan bukti."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "この結論はリーズナブルだと思います。",
+       "meaning": {
+        "en": "妥当 = reasonable, sound; リーズナブル in Japanese usually means inexpensive.",
+        "ms": "妥当 = munasabah; リーズナブル dalam bahasa Jepun biasanya bermaksud murah."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "In Japanese リーズナブル usually means good value or inexpensive. For a sound conclusion, say 妥当だと思います.",
+        "ms": "Dalam bahasa Jepun リーズナブル biasanya bermaksud berpatutan atau murah. Untuk kesimpulan yang munasabah, sebut 妥当だと思います."
+       },
+       "fix": "この結論は妥当だと思います。",
+       "review": "Some Japanese business writers use リーズナブル for 'sensible', but its usual meaning is 'inexpensive', and 妥当 is the standard word for a sound conclusion."
+      }
+     ]
+    },
+    {
+     "id": "jbu-e4",
+     "kind": "spot",
+     "band": 3,
+     "context": "Saying who reports after the trial",
+     "options": [
+      {
+       "text": "試行のあと、私が委員会に結果をご報告になります。",
+       "meaning": {
+        "en": "ご報告します = for your own action use humble ご〜する; ご〜になる is respectful, for others.",
+        "ms": "ご報告します = untuk perbuatan sendiri gunakan ご〜する (merendah diri); ご〜になる untuk orang lain."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "ご〜になる raises the doer, so never use it for yourself. Use humble ご〜する: 私がご報告します.",
+        "ms": "ご〜になる meninggikan pelaku, jadi jangan gunakan untuk diri sendiri. Gunakan ご〜する: 私がご報告します."
+       },
+       "fix": "試行のあと、私が委員会に結果をご報告します。"
+      },
+      {
+       "text": "試行のあと、私が委員会に結果を報告します。",
+       "meaning": {
+        "en": "私が報告します = I will report; plain polite form, always safe.",
+        "ms": "私が報告します = saya akan melaporkan; bentuk sopan biasa, sentiasa selamat."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "試行のあと、利用状況とコメントの両方を、私から委員会にご報告します。",
+       "meaning": {
+        "en": "私からご報告します = I will report (humble); 両方 covers both kinds of evidence.",
+        "ms": "私からご報告します = saya akan melaporkan (merendah diri); 両方 merangkumi kedua-dua jenis bukti."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jbu-e5",
+     "kind": "slip",
+     "band": 4,
+     "context": "Aisyah's closing lines at the meeting",
+     "options": [
+      {
+       "text": "試行は元に戻せるもので、委員会が見直すまで恒久的な変更は行いません。",
+       "meaning": {
+        "en": "見直すまで = until it reviews; nothing permanent before then.",
+        "ms": "見直すまで = sehingga disemak; tiada yang kekal sebelum itu."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "交通に触れた回答が12個あったことも報告します。",
+       "meaning": {
+        "en": "12件 = replies are counted with 件; 個 is for small objects.",
+        "ms": "12件 = jawapan dikira dengan 件; 個 untuk benda kecil."
+       },
+       "verdict": "wrong",
+       "error": "counter",
+       "note": {
+        "en": "Count replies and cases with 件: 回答が12件あった. 個 is for small objects.",
+        "ms": "Kira jawapan dan kes dengan 件: 回答が12件あった. 個 untuk benda kecil."
+       },
+       "fix": "交通に触れた回答が12件あったことも報告します。"
+      },
+      {
+       "text": "林班長の留保は、議事録に記録しました。",
+       "meaning": {
+        "en": "記録しました = has been recorded; the minority view is kept on file.",
+        "ms": "記録しました = telah direkodkan; pandangan minoriti disimpan dalam rekod."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "皆様、データを丁寧に読んでいただき、ありがとうございました。",
+       "meaning": {
+        "en": "読んでいただき = for reading (humble request form); a polite closing thanks.",
+        "ms": "読んでいただき = kerana membaca (bentuk sopan); ucapan terima kasih penutup yang sopan."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Malay counts most things with one general word like 'buah', or none, so the general 個 seems safe. Japanese counts replies and cases with 件.",
+      "ms": "Bahasa Melayu mengira kebanyakan benda dengan satu penjodoh umum seperti 'buah', atau tanpa penjodoh, jadi 個 yang umum nampak selamat. Bahasa Jepun mengira jawapan dan kes dengan 件."
+     }
+    }
+   ]
+  }
+ ]
+}
