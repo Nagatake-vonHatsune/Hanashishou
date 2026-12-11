@@ -1,0 +1,1699 @@
+{
+ "id": "ms-daily-social",
+ "group": "daily",
+ "icon": "☕",
+ "order": 11,
+ "title": {
+  "en": "Socialising",
+  "ja": "人づきあい",
+  "ja_en": "Social interaction",
+  "ms": "Bersosial"
+ },
+ "summary": {
+  "en": "Small talk with colleagues in Malay, invitations, saying yes and saying no kindly, and keeping a conversation going, in the Klang Valley.",
+  "ja": "マレー語での同僚との雑談、誘い、受けることとやさしく断ること、会話を続けること。クランバレーでの場面です。",
+  "ja_en": "Small talk with colleagues in Malay, invitations, accepting and declining kindly, and keeping a conversation going. Scenes in the Klang Valley.",
+  "ms": "Perbualan ringan dengan rakan sekerja dalam bahasa Melayu, jemputan, menerima dan menolak dengan baik, dan meneruskan perbualan, di Lembah Klang."
+ },
+ "goal": {
+  "en": "Keep a friendly chat going in Malay with questions and details, accept warmly, decline without sounding cold, and avoid loanword and Indonesian traps.",
+  "ja": "マレー語で質問と詳しい話で気さくな会話を続け、温かく誘いを受け、冷たく聞こえずに断り、外来語やインドネシア語の落とし穴を避けられる。",
+  "ja_en": "You can keep a friendly conversation going in Malay with questions and details, accept warmly, decline without sounding cold, and avoid traps of loanwords and Indonesian.",
+  "ms": "Teruskan perbualan mesra dalam bahasa Melayu dengan soalan dan butiran, terima dengan mesra, tolak tanpa kedengaran dingin, dan elakkan perangkap kata pinjaman dan bahasa Indonesia."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Talk about small talk with colleagues, in Malay. Then two quick pairs and a chat in the office pantry with one slip.",
+    "ja": "同僚との雑談について、マレー語で話しましょう。そのあと短い2択2問と、ミスが1つある給湯室での会話です。",
+    "ja_en": "Let's talk about small talk with colleagues in Malay. After that, two short two-choice questions and a chat in the office pantry with one mistake."
+   },
+   "teacher": {
+    "en": "Ask: what do Malaysian colleagues talk about at lunch? Which topics would you avoid? List three safe topics on the board, in Malay.",
+    "ja": "「マレーシアの同僚は昼食時に何を話す？避ける話題は？」と聞きましょう。安全な話題を3つ、マレー語で板書します。",
+    "ja_en": "Ask 'What do Malaysian colleagues talk about at lunch? Which topics would you avoid?' Write three safe topics on the board in Malay."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "mdx-w1",
+     "band": 2,
+     "task": {
+      "en": "Small talk at work. Answer the three questions in Malay, with examples.",
+      "ja": "職場での雑談。3つの質問に、例を挙げてマレー語で答えましょう。",
+      "ja_en": "Small talk at work. Let's answer the three questions in Malay with examples."
+     },
+     "questions": [
+      "Biasanya awak berbual tentang apa dengan rakan sekerja?",
+      "Berbual santai lebih mudah dalam bahasa Jepun atau bahasa Melayu? Kenapa?",
+      "Apa yang awak buat selepas kerja atau pada hujung minggu?"
+     ],
+     "phrases": [
+      "Biasanya kami berbual tentang...",
+      "Lebih mudah dalam bahasa... sebab...",
+      "Selepas kerja, kadang-kadang saya...",
+      "Pada hujung minggu, saya suka..."
+     ],
+     "models": {
+      "2": "Biasanya kami berbual tentang makanan dan hujung minggu. Lebih mudah dalam bahasa Jepun, sebab saya tahu apa yang perlu saya cakap. Pada hujung minggu, saya suka main golf.",
+      "3": "Biasanya kami berbual tentang makanan, kesesakan jalan raya dan hujung minggu. Berbual santai lebih mudah dalam bahasa Jepun, sebab saya tahu topik mana yang selamat. Selepas kerja, kadang-kadang saya makan malam dengan rakan sekerja, dan pada hujung minggu saya suka main golf atau bawa anak-anak ke taman.",
+      "4": "Kebanyakannya tentang makanan, sebenarnya, dan apa yang semua orang buat pada hujung minggu; kesesakan lalu lintas ke Petaling Jaya pun selalu jadi topik. Bagi saya, berbual santai dalam bahasa Melayu lebih sukar, bukan kerana tatabahasanya, tetapi kerana saya kurang pasti sejauh mana saya boleh bertanya tentang hal peribadi. Pada hujung minggu, saya cuba keluar dari bandar, jadi saya sudah menjelajah tempat seperti Kuala Selangor dan Bukit Fraser."
+     }
+    },
+    {
+     "id": "mdx-l01",
+     "kind": "pair",
+     "band": 2,
+     "context": "Telling a colleague about a party",
+     "options": [
+      {
+       "text": "Semua orang sangat seronok di parti itu.",
+       "meaning": {
+        "en": "seronok = having fun, enjoying it; the everyday word for a lively, happy mood.",
+        "ja": "seronok＝楽しい、盛り上がっている。楽しい雰囲気を表す日常的な言葉。",
+        "ja_en": "seronok = fun, lively. An everyday word expressing a fun atmosphere."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Semua orang sangat tension di parti itu.",
+       "meaning": {
+        "en": "tension = stressed or annoyed in Malaysian speech; it is not テンションが高い.",
+        "ja": "tension＝マレーシアの話し言葉では「ストレスがたまった、イライラした」。テンションが高いではない。",
+        "ja_en": "tension = in Malaysian speech, 'stressed, irritated'. Not 'high tension'."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "In Malaysia, \"tension\" means stressed or annoyed. For テンションが高い, say \"seronok\" or \"bersemangat\".",
+        "ja": "マレーシアで tension は「ストレスがたまった、イライラした」という意味です。テンションが高いは seronok か bersemangat と言いましょう。",
+        "ja_en": "In Malaysia, tension means 'stressed, irritated'. For 'high tension', say seronok or bersemangat."
+       },
+       "fix": "Semua orang sangat seronok di parti itu."
+      }
+     ]
+    },
+    {
+     "id": "mdx-l02",
+     "kind": "pair",
+     "band": 2,
+     "context": "Priya invites you to dinner on Friday, but you can't go",
+     "options": [
+      {
+       "text": "Terima kasih kerana mengajak saya! Maaf, Jumaat ini saya tak dapat datang. Lain kali, ya?",
+       "meaning": {
+        "en": "tak dapat datang = can't make it (tak = spoken tidak); thanks first, then lain kali keeps it warm.",
+        "ja": "tak dapat datang＝行けない（tak は tidak の話し言葉）。先にお礼、lain kali（また今度）で温かく保つ。",
+        "ja_en": "tak dapat datang = can't go (tak is spoken tidak). Thanks first, and lain kali (next time) keeps it warm."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Tak, saya tak boleh pergi.",
+       "meaning": {
+        "en": "Tak, saya tak boleh pergi = no, I can't go; correct Malay, but a flat no to a friendly invitation.",
+        "ja": "Tak, saya tak boleh pergi＝いいえ、行けません。マレー語は正しいが、親しい誘いにはそっけない断り。",
+        "ja_en": "Tak, saya tak boleh pergi = no, I can't go. Correct Malay, but a curt refusal to a friendly invitation."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it sounds cold. Thank her, say sorry and suggest another time. Tak dapat sounds softer than tak boleh.",
+        "ja": "正しいですが冷たく聞こえます。お礼を言い、謝って、別の機会を提案しましょう。tak boleh より tak dapat のほうがやわらかいです。",
+        "ja_en": "It's correct but sounds cold. Thank her, apologise, and suggest another time. tak dapat is softer than tak boleh."
+       },
+       "fix": "Terima kasih kerana mengajak saya! Maaf, Jumaat ini saya tak dapat datang. Lain kali, ya?"
+      }
+     ]
+    },
+    {
+     "id": "mdx-l03",
+     "kind": "slip",
+     "band": 2,
+     "context": "Aiman asks Ryo about his weekend in the pantry",
+     "options": [
+      {
+       "text": "Seronok, terima kasih. Saya pergi ke Melaka.",
+       "meaning": {
+        "en": "Seronok = it was fun; a usual short reply to 'Hujung minggu macam mana?'.",
+        "ja": "Seronok＝楽しかった。「週末どうだった？」へのよくある短い返事。",
+        "ja_en": "Seronok = it was fun. A common short reply to 'How was the weekend?'"
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Panas sangat, tapi makanannya sedap.",
+       "meaning": {
+        "en": "Panas sangat = it was very hot; like Japanese, Malay needs no 'it' for the weather.",
+        "ja": "Panas sangat＝とても暑かった。日本語と同じく、天気に主語はいらない。",
+        "ja_en": "Panas sangat = it was very hot. Like Japanese, no subject is needed for weather."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Kami cuba Melaka makanan di Jonker Street.",
+       "meaning": {
+        "en": "makanan Melaka = Melaka food; the noun comes first, the place after it.",
+        "ja": "makanan Melaka＝マラッカの料理。名詞が先、地名はその後。",
+        "ja_en": "makanan Melaka = Melaka food. The noun first, then the place name."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "The noun comes first in Malay: \"makanan Melaka\", like \"kopi Ipoh\" and \"nasi lemak\".",
+        "ja": "マレー語では名詞が先です：makanan Melaka。kopi Ipoh や nasi lemak と同じです。",
+        "ja_en": "In Malay the noun comes first: makanan Melaka. Same as kopi Ipoh and nasi lemak."
+       },
+       "fix": "Kami cuba makanan Melaka di Jonker Street."
+      },
+      {
+       "text": "Awak pernah pergi ke sana?",
+       "meaning": {
+        "en": "pernah = ever, at some time; asking back keeps the chat going.",
+        "ja": "pernah＝〜したことがある。聞き返して会話を続ける。",
+        "ja_en": "pernah = have ever done. Asking back keeps the conversation going."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese says マラッカ料理, with the place first. Malay turns it round: makanan Melaka, with the noun first.",
+      "ja": "日本語は「マラッカ料理」と地名が先です。マレー語は逆で makanan Melaka、名詞が先です。",
+      "ja_en": "Japanese says 'Malacca cuisine' with the place name first. Malay is the reverse: makanan Melaka, the noun first."
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Listen to Ryo chatting with Priya at lunch, in Malay. Notice the highlighted phrases, then check what you noticed.",
+    "ja": "Ryo が昼食時に Priya とマレー語で話します。色のついた表現に注目してから、気づいたことを確認しましょう。",
+    "ja_en": "Ryo chats with Priya in Malay at lunch. Pay attention to the coloured expressions, then check what you noticed."
+   },
+   "teacher": {
+    "en": "Play the chat (P). Ask: how does Ryo keep the conversation going? Count his questions. How does he accept the invitation?",
+    "ja": "会話を再生（P）して「Ryo はどうやって会話を続けた？質問を数えよう。誘いはどう受けた？」と聞きましょう。",
+    "ja_en": "Play the conversation (P) and ask 'How did Ryo keep the conversation going? Count his questions. How did he accept the invitation?'"
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "mdx-m1",
+     "title": {
+      "en": "Lunch with a colleague",
+      "ja": "同僚とのランチ",
+      "ja_en": "Lunch with a colleague"
+     },
+     "lines": [
+      {
+       "speaker": "Priya",
+       "text": "Jadi Ryo, seronok tak tinggal di KL?"
+      },
+      {
+       "speaker": "Ryo",
+       "text": "**Seronok sangat.** Makanan di sini sedap. **Awak pula?** Awak orang KL?"
+      },
+      {
+       "speaker": "Priya",
+       "text": "Bukan, saya berasal dari Ipoh."
+      },
+      {
+       "speaker": "Ryo",
+       "text": "Oh, ya ke? **Saya dengar** Ipoh terkenal dengan kopi putihnya. **Betul ke?**"
+      },
+      {
+       "speaker": "Priya",
+       "text": "Betul! Awak mesti cuba. Sebenarnya, kami beberapa orang nak makan malam hari Jumaat ini. **Awak mahu ikut sekali?**"
+      },
+      {
+       "speaker": "Ryo",
+       "text": "**Dengan senang hati!** Pukul berapa?"
+      },
+      {
+       "speaker": "Priya",
+       "text": "Lebih kurang pukul lapan, di Bangsar."
+      },
+      {
+       "speaker": "Ryo",
+       "text": "Bagus. **Saya ikut!** Jumpa hari Jumaat nanti."
+      }
+     ],
+     "points": [
+      {
+       "en": "Answer and add one detail: \"Seronok sangat. Makanan di sini sedap.\"",
+       "ja": "答えて、詳しいことを1つ足す：Seronok sangat. Makanan di sini sedap.",
+       "ja_en": "Answer and add one detail: Seronok sangat. Makanan di sini sedap."
+      },
+      {
+       "en": "Ask back: \"Awak pula?\" (and you?). Bukan answers a noun question: \"Awak orang KL?\" \"Bukan...\"",
+       "ja": "聞き返す：Awak pula?（あなたは？）。名詞の質問には bukan で答えます：Awak orang KL? – Bukan...",
+       "ja_en": "Ask back: Awak pula? (and you?). Answer a noun question with bukan: Awak orang KL? – Bukan..."
+      },
+      {
+       "en": "Build on what they say: \"Saya dengar Ipoh terkenal dengan... Betul ke?\"",
+       "ja": "相手の話を広げる：Saya dengar Ipoh terkenal dengan... Betul ke?",
+       "ja_en": "Build on the other person's story: Saya dengar Ipoh terkenal dengan... Betul ke?"
+      },
+      {
+       "en": "Accept warmly: \"Dengan senang hati!\" \"Saya ikut!\"",
+       "ja": "温かく受ける：Dengan senang hati!（喜んで）Saya ikut!（行きます）",
+       "ja_en": "Accept warmly: Dengan senang hati! (gladly) Saya ikut! (I'll come)"
+      },
+      {
+       "en": "Decline softly: thanks, sorry, a reason, another time: \"Terima kasih, tapi saya tak dapat datang. Lain kali, ya?\"",
+       "ja": "やわらかく断る：お礼、おわび、理由、次の機会：Terima kasih, tapi saya tak dapat datang. Lain kali, ya?",
+       "ja_en": "Decline softly: thanks, apology, reason, next time: Terima kasih, tapi saya tak dapat datang. Lain kali, ya?"
+      }
+     ]
+    },
+    {
+     "id": "mdx-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "Priya asks if you like Malaysian food",
+     "prompt": "Priya: \"Awak suka makanan Malaysia?\" Jawapan mana yang meneruskan perbualan?",
+     "options": [
+      {
+       "text": "Ya, saya suka sangat! Terutamanya nasi lemak. Awak pula?",
+       "meaning": {
+        "en": "Awak pula? = and you?; asks the same question back.",
+        "ja": "Awak pula?＝あなたは？ 同じ質問を相手に返す。",
+        "ja_en": "Awak pula? = and you? Returns the same question."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Memang suka. Saya makin biasa dengan makanan pedas. Apa yang patut saya cuba selepas ini?",
+       "meaning": {
+        "en": "makin biasa dengan = getting used to; adds a detail, then asks for advice.",
+        "ja": "makin biasa dengan＝〜にだんだん慣れてきた。詳しい話を足して、おすすめを聞く。",
+        "ja_en": "makin biasa dengan = gradually getting used to. Adds a detail, then asks for a recommendation."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Ya.",
+       "meaning": {
+        "en": "Ya. = yes; correct, but a one-word answer ends the chat and can sound cold.",
+        "ja": "Ya.＝はい。正しいが、一語だけの返事は会話が終わり冷たく聞こえることも。",
+        "ja_en": "Ya. = yes. Correct, but a one-word reply ends the chat and can sound cold."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but one word can sound cold and ends the chat. Add a detail and ask back.",
+        "ja": "正しいですが、一語だけだと冷たく聞こえ、会話が終わってしまいます。詳しいことを足して聞き返しましょう。",
+        "ja_en": "It's correct, but one word can sound cold and ends the conversation. Add a detail and ask back."
+       },
+       "fix": "Ya, saya suka sangat! Terutamanya nasi lemak. Awak pula?"
+      }
+     ]
+    },
+    {
+     "id": "mdx-l05",
+     "kind": "pair",
+     "band": 2,
+     "context": "Talking about how you like to work",
+     "options": [
+      {
+       "text": "Saya suka buat kerja ikut rentak sendiri.",
+       "meaning": {
+        "en": "ikut rentak sendiri = at my own pace, in my own way.",
+        "ja": "ikut rentak sendiri＝自分のペースで、自分のやり方で。",
+        "ja_en": "ikut rentak sendiri = at one's own pace, in one's own way."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya seorang yang my pace.",
+       "meaning": {
+        "en": "ikut rentak sendiri = マイペース; 'my pace' is Japanese-made English, not Malay or English.",
+        "ja": "ikut rentak sendiri＝マイペース。my pace は和製英語で、マレー語でも英語でもない。",
+        "ja_en": "ikut rentak sendiri = maipeesu. my pace is Japanese-made English, neither Malay nor English."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "マイペース is Japanese-made English, so Malaysians won't understand \"my pace\". Say \"Saya suka buat kerja ikut rentak sendiri.\"",
+        "ja": "マイペースは和製英語なので、my pace はマレーシア人に通じません。Saya suka buat kerja ikut rentak sendiri. と言いましょう。",
+        "ja_en": "Maipeesu is Japanese-made English, so my pace won't be understood by Malaysians. Say Saya suka buat kerja ikut rentak sendiri."
+       },
+       "fix": "Saya suka buat kerja ikut rentak sendiri."
+      }
+     ]
+    },
+    {
+     "id": "mdx-l06",
+     "kind": "spot",
+     "band": 2,
+     "context": "Inviting a colleague to dinner: who else is going",
+     "options": [
+      {
+       "text": "Mei Ling dan Aiman pun akan pergi di sana.",
+       "meaning": {
+        "en": "pergi ke sana = go there; going somewhere takes ke, not di.",
+        "ja": "pergi ke sana＝そこへ行く。行き先には di ではなく ke を使う。",
+        "ja_en": "pergi ke sana = go there. For a destination use ke, not di."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Pergi takes ke for where you go: \"pergi ke sana\". Di is where you are.",
+        "ja": "pergi の行き先には ke を使います：pergi ke sana。di はいる場所です。",
+        "ja_en": "For the destination of pergi, use ke: pergi ke sana. di is the place where you are."
+       },
+       "fix": "Mei Ling dan Aiman pun akan pergi ke sana."
+      },
+      {
+       "text": "Mei Ling dan Aiman pun akan pergi ke sana.",
+       "meaning": {
+        "en": "pun = too, also; it comes right after the people it adds.",
+        "ja": "pun＝〜も。付け加える人のすぐ後に置く。",
+        "ja_en": "pun = also. Placed right after the people being added."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Mei Ling dan Aiman pun ikut sekali, jadi kumpulan kita kecil dan santai.",
+       "meaning": {
+        "en": "ikut sekali = come along too; kecil dan santai paints a relaxed small group.",
+        "ja": "ikut sekali＝一緒に来る。kecil dan santai で少人数で気楽な様子を表す。",
+        "ja_en": "ikut sekali = come together. kecil dan santai describes a small, relaxed group."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mdx-l07",
+     "kind": "slip",
+     "band": 3,
+     "context": "Ryo talks about his family",
+     "options": [
+      {
+       "text": "Saya ada dua orang anak.",
+       "meaning": {
+        "en": "dua orang anak = two children; orang is the counting word for people.",
+        "ja": "dua orang anak＝子ども2人。orang は人を数える言葉。",
+        "ja_en": "dua orang anak = two children. orang is the counter for people."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Anak perempuan saya berumur enam tahun, dan anak lelaki saya tiga tahun.",
+       "meaning": {
+        "en": "berumur enam tahun = is six years old.",
+        "ja": "berumur enam tahun＝6歳である。",
+        "ja_en": "berumur enam tahun = is six years old."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Kami sedang berkahwin selama lapan tahun.",
+       "meaning": {
+        "en": "sudah berkahwin = married (a state since the wedding); sedang means in the middle of doing.",
+        "ja": "sudah berkahwin＝結婚している（結婚してからの状態）。sedang は「〜している最中」。",
+        "ja_en": "sudah berkahwin = married (the state since the wedding). sedang means 'in the middle of'."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "For a state up to now, use sudah: \"Kami sudah berkahwin selama lapan tahun.\" Sedang berkahwin sounds like the wedding is happening now.",
+        "ja": "今まで続く状態には sudah を使います：Kami sudah berkahwin selama lapan tahun. sedang berkahwin は今まさに結婚式の最中に聞こえます。",
+        "ja_en": "For a state continuing until now, use sudah: Kami sudah berkahwin selama lapan tahun. sedang berkahwin sounds like the wedding is in progress."
+       },
+       "fix": "Kami sudah berkahwin selama lapan tahun."
+      },
+      {
+       "text": "Sekarang mereka pulang ke Osaka untuk cuti sekolah.",
+       "meaning": {
+        "en": "cuti sekolah = the school holidays; pulang ke = go back home to.",
+        "ja": "cuti sekolah＝学校の長期休み。pulang ke＝〜へ帰る。",
+        "ja_en": "cuti sekolah = school holidays. pulang ke = return home to."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Japanese 結婚している uses 〜ている for a state, so learners reach for sedang. Malay sedang is only for actions in progress; use sudah.",
+      "ja": "日本語の「結婚している」は状態の「〜ている」なので、sedang を使いがちです。マレー語の sedang は進行中の動作だけ。sudah を使いましょう。",
+      "ja_en": "Japanese 'kekkon shite iru' uses -te iru for a state, so learners tend to use sedang. Malay sedang is only for actions in progress. Use sudah."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Eighteen short items: small talk, invitations, saying yes and no, and keeping a chat going. Read every explanation, even when you are right.",
+    "ja": "短い問題が18問：雑談、誘い、受けることと断ること、会話を続けること。正解のときも、説明は全部読みましょう。",
+    "ja_en": "18 short questions: small talk, invitations, accepting and declining, keeping a conversation going. Even when you're right, read all the explanations."
+   },
+   "teacher": {
+    "en": "After each blunt item, ask the room to rate it from 1 (fine) to 5 (very rude) for a Malaysian colleague. Talk about any big differences.",
+    "ja": "ぶっきらぼうな文の問題のあとに、マレーシア人の同僚に対してどのくらい失礼か、1（問題なし）から5（とても失礼）で評価してもらい、差が大きいものを話し合いましょう。",
+    "ja_en": "After each blunt question, have the class rate it from 1 (fine) to 5 (very rude) for a Malaysian colleague, and discuss any big differences."
+   },
+   "steps": [
+    {
+     "id": "mdx-l08",
+     "kind": "pair",
+     "band": 2,
+     "context": "A colleague has a big presentation today",
+     "options": [
+      {
+       "text": "Semoga berjaya dengan pembentangan awak! Awak pasti boleh.",
+       "meaning": {
+        "en": "Semoga berjaya = good luck, I hope it goes well; the usual wish before a task.",
+        "ja": "Semoga berjaya＝うまくいきますように。何かの前のふつうの励まし。",
+        "ja_en": "Semoga berjaya = may it go well. The usual encouragement before something."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Fight! Awak pasti boleh.",
+       "meaning": {
+        "en": "Semoga berjaya = ファイト!; 'fight' means to hit or argue, not a wish.",
+        "ja": "Semoga berjaya＝ファイト！ fight は「けんかする」で、励ましではない。",
+        "ja_en": "Semoga berjaya = faito! fight means 'to quarrel', not encouragement."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "For ファイト!, say \"Semoga berjaya!\" or \"Awak boleh!\" \"Fight!\" sounds like a call to start fighting.",
+        "ja": "ファイト！は Semoga berjaya! か Awak boleh! と言いましょう。Fight! はけんかを始める合図に聞こえます。",
+        "ja_en": "For faito!, say Semoga berjaya! or Awak boleh! Fight! sounds like a signal to start a fight."
+       },
+       "fix": "Semoga berjaya! Awak pasti boleh.",
+       "review": "Some young Malaysians know 'Fighting!' from Korean dramas as a cheer; it is not Malay, and 'Fight!' alone reads as a call to fight."
+      }
+     ]
+    },
+    {
+     "id": "mdx-l09",
+     "kind": "choice",
+     "band": 3,
+     "context": "Aiman invites you to his housewarming",
+     "prompt": "Aiman: \"Sabtu ini datanglah ke rumah baru saya!\" Ayat mana yang menerima jemputan dengan mesra?",
+     "options": [
+      {
+       "text": "Boleh! Dengan senang hati.",
+       "meaning": {
+        "en": "Dengan senang hati = gladly, with pleasure; a warm yes.",
+        "ja": "Dengan senang hati＝喜んで。温かい「はい」。",
+        "ja_en": "Dengan senang hati = gladly. A warm 'yes'."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Wah, bagus! Saya pasti datang. Perlu saya bawa apa-apa?",
+       "meaning": {
+        "en": "Perlu saya bawa apa-apa? = should I bring anything?; a kind offer to a host.",
+        "ja": "Perlu saya bawa apa-apa?＝何か持って行きましょうか。招く人への気づかい。",
+        "ja_en": "Perlu saya bawa apa-apa? = shall I bring something? Consideration for the host."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Bagus! Saya akan berbawa pencuci mulut.",
+       "meaning": {
+        "en": "bawa = bring; it takes meN- (membawa) or the bare root, never ber-.",
+        "ja": "bawa＝持って行く。meN-（membawa）か語根のままで、ber- は付かない。",
+        "ja_en": "bawa = bring. Use meN- (membawa) or the bare root; ber- is not attached."
+       },
+       "verdict": "wrong",
+       "error": "affix",
+       "note": {
+        "en": "Bawa never takes ber-. Say \"Saya akan bawa pencuci mulut\" or, more formally, \"membawa\".",
+        "ja": "bawa に ber- は付きません。Saya akan bawa pencuci mulut か、より改まって membawa と言いましょう。",
+        "ja_en": "ber- is not attached to bawa. Say Saya akan bawa pencuci mulut, or more formally membawa."
+       },
+       "fix": "Bagus! Saya akan bawa pencuci mulut."
+      },
+      {
+       "text": "Bagus! Saya bisa datang.",
+       "meaning": {
+        "en": "boleh datang = can come; bisa is Indonesian for 'can', but in Malay bisa means venom.",
+        "ja": "boleh datang＝行ける。bisa はインドネシア語の「できる」で、マレー語では「毒」。",
+        "ja_en": "boleh datang = can go. bisa is Indonesian for 'can'; in Malay it means 'venom'."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "In Malay, bisa means venom. For \"can\", use boleh or dapat: \"Saya boleh datang.\"",
+        "ja": "マレー語の bisa は「毒」です。「できる」は boleh か dapat を使いましょう：Saya boleh datang.",
+        "ja_en": "In Malay, bisa means 'venom'. For 'can', use boleh or dapat: Saya boleh datang."
+       },
+       "fix": "Bagus! Saya boleh datang."
+      }
+     ]
+    },
+    {
+     "id": "mdx-l10",
+     "kind": "pair",
+     "band": 2,
+     "context": "Asking a colleague about the weekend",
+     "options": [
+      {
+       "text": "Awak pergi ke mana pada hujung minggu lepas?",
+       "meaning": {
+        "en": "pergi ke mana = where did you go; ke asks about the place you went to.",
+        "ja": "pergi ke mana＝どこへ行った？ ke は行き先をたずねる。",
+        "ja_en": "pergi ke mana = where did you go? ke asks about the destination."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Awak pergi di mana pada hujung minggu lepas?",
+       "meaning": {
+        "en": "pergi ke mana = where did you go; pergi needs ke, not di.",
+        "ja": "pergi ke mana＝どこへ行った？ pergi には di ではなく ke が必要。",
+        "ja_en": "pergi ke mana = where did you go? pergi needs ke, not di."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Japanese どこに行った uses に, but Malay pergi takes ke: \"Awak pergi ke mana?\"",
+        "ja": "日本語は「どこに行った」と「に」ですが、マレー語の pergi には ke を使います：Awak pergi ke mana?",
+        "ja_en": "Japanese uses 'ni' in 'doko ni itta', but Malay pergi takes ke: Awak pergi ke mana?"
+       },
+       "fix": "Awak pergi ke mana pada hujung minggu lepas?"
+      }
+     ]
+    },
+    {
+     "id": "mdx-l11",
+     "kind": "spot",
+     "band": 3,
+     "context": "Turning down a drink at a team dinner",
+     "options": [
+      {
+       "text": "Maaf, saya bukan minum alkohol.",
+       "meaning": {
+        "en": "tidak minum = don't drink; verbs take tidak, nouns take bukan.",
+        "ja": "tidak minum＝飲まない。動詞には tidak、名詞には bukan。",
+        "ja_en": "tidak minum = don't drink. Use tidak with verbs and bukan with nouns."
+       },
+       "verdict": "wrong",
+       "error": "negation",
+       "note": {
+        "en": "Minum is a verb, so it takes tidak: \"Saya tidak minum alkohol.\"",
+        "ja": "minum は動詞なので tidak を使います：Saya tidak minum alkohol.",
+        "ja_en": "minum is a verb, so use tidak: Saya tidak minum alkohol."
+       },
+       "fix": "Maaf, saya tidak minum alkohol."
+      },
+      {
+       "text": "Maaf, saya tidak minum alkohol. Saya minum jus sahaja.",
+       "meaning": {
+        "en": "sahaja = only, just; a simple, friendly way to say what you will have.",
+        "ja": "sahaja＝〜だけ。何を飲むかを簡単に感じよく伝える。",
+        "ja_en": "sahaja = only. Simply and pleasantly says what you will drink."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya memang tidak minum alkohol, jadi saya minum jus limau sahaja, terima kasih.",
+       "meaning": {
+        "en": "memang = really, as a rule; shows it is a habit, not about this dinner.",
+        "ja": "memang＝もともと、本当に。今日だけではなく習慣だと伝える。",
+        "ja_en": "memang = originally, truly. Conveys that it's a habit, not just today."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mdx-l12",
+     "kind": "pair",
+     "band": 3,
+     "context": "Getting to know a colleague you've just met",
+     "options": [
+      {
+       "text": "Jadi, sudah berapa lama awak bekerja di syarikat ini?",
+       "meaning": {
+        "en": "sudah berapa lama = how long (so far); a safe work question for someone new.",
+        "ja": "sudah berapa lama＝（今まで）どのくらい。初対面の人に無難な仕事の質問。",
+        "ja_en": "sudah berapa lama = how long (until now). A safe work question for someone you've just met."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Berapa umur awak? Awak sudah kahwin?",
+       "meaning": {
+        "en": "Berapa umur awak? = how old are you?; correct, but too personal for someone you've just met.",
+        "ja": "Berapa umur awak?＝何歳ですか。正しいが、初対面の人には個人的すぎる。",
+        "ja_en": "Berapa umur awak? = how old are you? Correct, but too personal for someone you've just met."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but too personal for someone you've just met. Start with work, home towns, food or weekends.",
+        "ja": "正しいですが、初対面の人には個人的すぎます。仕事、出身地、食べ物、週末の話から始めましょう。",
+        "ja_en": "It's correct, but too personal for someone you've just met. Start with work, hometown, food or the weekend."
+       },
+       "fix": "Jadi, sudah berapa lama awak bekerja di syarikat ini?"
+      }
+     ]
+    },
+    {
+     "id": "mdx-l13",
+     "kind": "slip",
+     "band": 2,
+     "context": "Ryo chats about a new restaurant",
+     "options": [
+      {
+       "text": "Awak sudah cuba kedai ramen baru dekat pejabat?",
+       "meaning": {
+        "en": "sudah cuba = have you tried; sudah asks if it has happened yet.",
+        "ja": "sudah cuba＝もう試した？ sudah は「もう〜したか」をたずねる。",
+        "ja_en": "sudah cuba = have you tried it already? sudah asks whether something has happened yet."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya pergi ke sana pada hari Isnin.",
+       "meaning": {
+        "en": "pada hari Isnin = on Monday; pada marks the day.",
+        "ja": "pada hari Isnin＝月曜日に。pada は日を表す。",
+        "ja_en": "pada hari Isnin = on Monday. pada marks the day."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Mereka ada banyak jenis-jenis ramen.",
+       "meaning": {
+        "en": "banyak jenis = many kinds; banyak already shows plural, so no doubling.",
+        "ja": "banyak jenis＝たくさんの種類。banyak だけで複数なので、くり返さない。",
+        "ja_en": "banyak jenis = many kinds. banyak alone shows plural, so don't double."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "After banyak, do not double the noun: \"banyak jenis ramen\".",
+        "ja": "banyak の後では名詞をくり返しません：banyak jenis ramen。",
+        "ja_en": "After banyak, don't repeat the noun: banyak jenis ramen."
+       },
+       "fix": "Mereka ada banyak jenis ramen."
+      },
+      {
+       "text": "Jom kita pergi sama-sama nanti!",
+       "meaning": {
+        "en": "Jom = let's (friendly, spoken); a natural way to suggest going together.",
+        "ja": "Jom＝〜しよう（親しい話し言葉）。一緒に行こうと誘う自然な言い方。",
+        "ja_en": "Jom = let's (friendly spoken language). A natural way to invite someone to go together."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese 色々な種類 marks 'many' once. Learners who know doubling add it after banyak too; Malay marks plural only once.",
+      "ja": "日本語の「色々な種類」は「多い」を一度だけ表します。重ね言葉を知ると banyak の後にも重ねがちですが、マレー語で複数は一度だけです。",
+      "ja_en": "Japanese 'iroiro na shurui' shows 'many' only once. Knowing reduplication, learners tend to double after banyak too, but Malay marks plural only once."
+     }
+    },
+    {
+     "id": "mdx-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "Aiman says he went hiking at the weekend",
+     "prompt": "Aiman: \"Hujung minggu lepas saya pergi mendaki bukit.\" Soalan mana yang meneruskan perbualan?",
+     "options": [
+      {
+       "text": "Oh, bagus! Awak pergi ke mana?",
+       "meaning": {
+        "en": "Awak pergi ke mana? = where did you go?; a simple follow-up question.",
+        "ja": "Awak pergi ke mana?＝どこへ行ったの？ 簡単な追加の質問。",
+        "ja_en": "Awak pergi ke mana? = where did you go? A simple follow-up question."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Seronoknya! Awak selalu pergi mendaki?",
+       "meaning": {
+        "en": "Seronoknya = how fun!; -nya turns seronok into an exclamation.",
+        "ja": "Seronoknya＝楽しそう！ -nya で seronok が感嘆の言葉になる。",
+        "ja_en": "Seronoknya = sounds fun! -nya turns seronok into an exclamation."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya pun dah lama nak cuba. Ada laluan yang sesuai untuk orang baru?",
+       "meaning": {
+        "en": "dah lama nak cuba = have long wanted to try (dah = spoken sudah); invites advice.",
+        "ja": "dah lama nak cuba＝前からやってみたかった（dah は sudah の話し言葉）。助言を求める。",
+        "ja_en": "dah lama nak cuba = have wanted to try for a while (dah is spoken sudah). Asks for advice."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Seronoknya! Awak selalu pergi ke mendaki?",
+       "meaning": {
+        "en": "pergi mendaki = go hiking; ke goes before places, not before verbs like mendaki.",
+        "ja": "pergi mendaki＝登山に行く。ke は場所の前に置き、mendaki のような動詞の前には置かない。",
+        "ja_en": "pergi mendaki = go hiking. ke goes before places, not before verbs like mendaki."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Ke is for places. Before an activity, use the verb alone: \"pergi mendaki\", \"pergi berenang\".",
+        "ja": "ke は場所に使います。活動の前では動詞だけ：pergi mendaki、pergi berenang。",
+        "ja_en": "ke is used for places. Before an activity, just the verb: pergi mendaki, pergi berenang."
+       },
+       "fix": "Seronoknya! Awak selalu pergi mendaki?"
+      }
+     ]
+    },
+    {
+     "id": "mdx-l15",
+     "kind": "pair",
+     "band": 2,
+     "context": "Complimenting a colleague after a talk",
+     "options": [
+      {
+       "text": "Slaid awak tadi sangat jelas.",
+       "meaning": {
+        "en": "slaid awak = your slides; the owner comes after the thing.",
+        "ja": "slaid awak＝あなたのスライド。持ち主は物の後。",
+        "ja_en": "slaid awak = your slides. The owner comes after the thing."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Awak slaid tadi sangat jelas.",
+       "meaning": {
+        "en": "slaid awak = your slides; awak before the noun is the Japanese order, not Malay.",
+        "ja": "slaid awak＝あなたのスライド。awak を名詞の前に置くのは日本語の語順。",
+        "ja_en": "slaid awak = your slides. Putting awak before the noun is Japanese word order."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "The owner goes after the thing: \"slaid awak\", like \"kad nama saya\".",
+        "ja": "持ち主は物の後に置きます：slaid awak。kad nama saya と同じです。",
+        "ja_en": "The owner is placed after the thing: slaid awak. Same as kad nama saya."
+       },
+       "fix": "Slaid awak tadi sangat jelas."
+      }
+     ]
+    },
+    {
+     "id": "mdx-l16",
+     "kind": "spot",
+     "band": 3,
+     "context": "Telling colleagues about last night",
+     "options": [
+      {
+       "text": "Malam tadi saya pernah menonton perlawanan bola dengan kawan-kawan.",
+       "meaning": {
+        "en": "pernah = have ever, some time; with a fixed time like malam tadi, leave it out.",
+        "ja": "pernah＝〜したことがある。malam tadi のような決まった時には使わない。",
+        "ja_en": "pernah = have ever done. Don't use it with a fixed time like malam tadi."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "Pernah is for experience at some time. For one event last night, the time word is enough: \"Malam tadi saya menonton...\"",
+        "ja": "pernah は「いつか〜したことがある」という経験です。昨夜の1回の出来事なら時の言葉だけで十分：Malam tadi saya menonton...",
+        "ja_en": "pernah is experience 'at some time'. For one event last night, the time word alone is enough: Malam tadi saya menonton..."
+       },
+       "fix": "Malam tadi saya menonton perlawanan bola dengan kawan-kawan.",
+       "review": "Some speakers use pernah loosely for a single past event; in standard Malay pernah marks experience at an unspecified time, so it clashes with malam tadi."
+      },
+      {
+       "text": "Malam tadi saya menonton perlawanan bola dengan kawan-kawan.",
+       "meaning": {
+        "en": "Malam tadi = last night; the time word alone shows the past.",
+        "ja": "Malam tadi＝昨夜。時の言葉だけで過去がわかる。",
+        "ja_en": "Malam tadi = last night. The time word alone shows it's past."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Malam tadi saya tidur lewat sebab menonton perlawanan bola dengan kawan-kawan.",
+       "meaning": {
+        "en": "tidur lewat = go to bed late; sebab gives the reason.",
+        "ja": "tidur lewat＝夜ふかしする。sebab で理由を言う。",
+        "ja_en": "tidur lewat = stay up late. sebab gives the reason."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mdx-l17",
+     "kind": "pair",
+     "band": 3,
+     "context": "Colleagues invite you to karaoke on Saturday",
+     "options": [
+      {
+       "text": "Terima kasih kerana mengajak saya, tapi hari Sabtu saya sudah ada rancangan. Selamat berseronok, ya!",
+       "meaning": {
+        "en": "Selamat berseronok = have fun; it ends a no on a warm note.",
+        "ja": "Selamat berseronok＝楽しんでね。断りを温かく締めくくる。",
+        "ja_en": "Selamat berseronok = have fun. Ends a refusal warmly."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Saya tak suka karaoke.",
+       "meaning": {
+        "en": "Saya tak suka karaoke = I don't like karaoke; correct, but it shuts the door on the group.",
+        "ja": "Saya tak suka karaoke＝カラオケは好きじゃない。正しいが、誘ってくれた人たちを突き放す。",
+        "ja_en": "Saya tak suka karaoke = I don't like karaoke. Correct, but it pushes away the people who invited you."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it sounds cold. Thank them, give a gentle reason and wish them fun.",
+        "ja": "正しいですが冷たく聞こえます。お礼を言い、やわらかい理由を言って、楽しんでねと伝えましょう。",
+        "ja_en": "It's correct but sounds cold. Thank them, give a gentle reason, and tell them to have fun."
+       },
+       "fix": "Terima kasih kerana mengajak saya, tapi hari Sabtu saya sudah ada rancangan. Selamat berseronok!"
+      }
+     ]
+    },
+    {
+     "id": "mdx-l18",
+     "kind": "slip",
+     "band": 3,
+     "context": "Ryo writes in the team chat",
+     "options": [
+      {
+       "text": "Hai semua! Saya bercadang untuk mengadakan makan tengah hari bersama pada hari Jumaat.",
+       "meaning": {
+        "en": "bercadang untuk = am thinking of, plan to; a soft way to suggest.",
+        "ja": "bercadang untuk＝〜しようと考えている。やわらかい提案の言い方。",
+        "ja_en": "bercadang untuk = thinking of doing. A soft way to suggest."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Ada sesiapa yang lapang sekitar pukul 12.30?",
+       "meaning": {
+        "en": "lapang = free, not busy; sesiapa = anyone.",
+        "ja": "lapang＝空いている、ひま。sesiapa＝誰か。",
+        "ja_en": "lapang = free, not busy. sesiapa = anyone."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya akan tempah meja untuk sepuluh orang-orang.",
+       "meaning": {
+        "en": "sepuluh orang = ten people; after a number, Malay never doubles the noun.",
+        "ja": "sepuluh orang＝10人。数の後では名詞をくり返さない。",
+        "ja_en": "sepuluh orang = 10 people. After a number, the noun is not repeated."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "A number already shows plural: \"sepuluh orang\", not \"orang-orang\".",
+        "ja": "数だけで複数がわかります：orang-orang ではなく sepuluh orang。",
+        "ja_en": "The number alone shows plural: sepuluh orang, not orang-orang."
+       },
+       "fix": "Saya akan tempah meja untuk sepuluh orang."
+      },
+      {
+       "text": "Beritahu saya sebelum hari Khamis, ya!",
+       "meaning": {
+        "en": "sebelum = before, by; sebelum hari Khamis gives the deadline.",
+        "ja": "sebelum＝〜の前に、〜までに。sebelum hari Khamis で締め切りを示す。",
+        "ja_en": "sebelum = before, by. sebelum hari Khamis shows the deadline."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese 10人 adds 人 to the number and stops. Learners who know orang-orang for 'people' add doubling; after a number, Malay never doubles.",
+      "ja": "日本語の「10人」は数に「人」を付けるだけです。orang-orang を「人々」と覚えると重ねがちですが、マレー語は数の後で重ねません。",
+      "ja_en": "Japanese '10-nin' just adds 'nin' to the number. Having learnt orang-orang as 'people', learners tend to double, but Malay never doubles after a number."
+     }
+    },
+    {
+     "id": "mdx-l19",
+     "kind": "choice",
+     "band": 4,
+     "context": "At dinner at Aiman's home, he offers you more food",
+     "prompt": "Aiman: \"Tambah lagi, Ryo?\" Jawapan mana yang sesuai?",
+     "options": [
+      {
+       "text": "Cukuplah, terima kasih. Saya dah kenyang sangat.",
+       "meaning": {
+        "en": "kenyang = full (after eating); cukuplah with thanks is a polite no.",
+        "ja": "kenyang＝おなかがいっぱい。cukuplah とお礼で丁寧に断る。",
+        "ja_en": "kenyang = full. cukuplah with thanks politely declines."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Sedap sangat, tapi saya dah tak larat. Terima kasih, ya.",
+       "meaning": {
+        "en": "tak larat = can't manage any more; praising the food first keeps it warm.",
+        "ja": "tak larat＝もう無理。先に料理をほめると温かい。",
+        "ja_en": "tak larat = can't manage any more. Praising the food first keeps it warm."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Kalau ikutkan hati, saya nak tambah lagi, tapi perut dah tak muat. Masakan ini memang istimewa.",
+       "meaning": {
+        "en": "Kalau ikutkan hati = if it were up to my heart; a warm, playful no.",
+        "ja": "Kalau ikutkan hati＝気持ちとしては〜したいけれど。温かくユーモアのある断り。",
+        "ja_en": "Kalau ikutkan hati = in my heart I'd like to. A warm, humorous refusal."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Terima kasih, tapi saya bukan lapar lagi.",
+       "meaning": {
+        "en": "tidak lapar = not hungry; adjectives like lapar take tidak, not bukan.",
+        "ja": "tidak lapar＝おなかがすいていない。lapar のような形容詞には bukan ではなく tidak。",
+        "ja_en": "tidak lapar = not hungry. Adjectives like lapar take tidak, not bukan."
+       },
+       "verdict": "wrong",
+       "error": "negation",
+       "note": {
+        "en": "Lapar is an adjective, so it takes tidak: \"Saya tidak lapar lagi.\" Bukan is for nouns.",
+        "ja": "lapar は形容詞なので tidak を使います：Saya tidak lapar lagi. bukan は名詞に使います。",
+        "ja_en": "lapar is an adjective, so use tidak: Saya tidak lapar lagi. bukan is used for nouns."
+       },
+       "fix": "Terima kasih, tapi saya tidak lapar lagi."
+      }
+     ]
+    },
+    {
+     "id": "mdx-l20",
+     "kind": "pair",
+     "band": 2,
+     "context": "Asking a new colleague where she is from",
+     "options": [
+      {
+       "text": "Awak berasal dari mana?",
+       "meaning": {
+        "en": "berasal dari = come from; dari marks the starting point.",
+        "ja": "berasal dari＝〜の出身である。dari は起点を表す。",
+        "ja_en": "berasal dari = be from. dari marks the starting point."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Awak berasal di mana?",
+       "meaning": {
+        "en": "berasal dari = come from; berasal always takes dari, not di.",
+        "ja": "berasal dari＝〜の出身。berasal にはいつも di ではなく dari。",
+        "ja_en": "berasal dari = be from. berasal always takes dari, not di."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Berasal always takes dari: \"Awak berasal dari mana?\"",
+        "ja": "berasal にはいつも dari を使います：Awak berasal dari mana?",
+        "ja_en": "berasal always uses dari: Awak berasal dari mana?"
+       },
+       "fix": "Awak berasal dari mana?"
+      }
+     ]
+    },
+    {
+     "id": "mdx-l21",
+     "kind": "spot",
+     "band": 3,
+     "context": "Talking about working life in Japan",
+     "options": [
+      {
+       "text": "Di Jepun, kerja lebih masa anggap perkara biasa.",
+       "meaning": {
+        "en": "dianggap = is seen as; the thing is not doing the seeing, so it needs di-.",
+        "ja": "dianggap＝〜と見なされる。残業自身が見なすのではないので di- が必要。",
+        "ja_en": "dianggap = is regarded as. Overtime itself doesn't do the regarding, so di- is needed."
+       },
+       "verdict": "wrong",
+       "error": "passive",
+       "note": {
+        "en": "Overtime is what people regard, so use the passive: \"kerja lebih masa dianggap perkara biasa\".",
+        "ja": "残業は人が「見なす」ものなので、受け身を使います：kerja lebih masa dianggap perkara biasa。",
+        "ja_en": "Overtime is what people regard, so use the passive: kerja lebih masa dianggap perkara biasa."
+       },
+       "fix": "Di Jepun, kerja lebih masa dianggap perkara biasa."
+      },
+      {
+       "text": "Di Jepun, ramai orang bekerja sampai lewat malam.",
+       "meaning": {
+        "en": "ramai orang = many people; ramai counts people.",
+        "ja": "ramai orang＝たくさんの人。ramai は人の多さに使う。",
+        "ja_en": "ramai orang = many people. ramai is used for a large number of people."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Di Jepun, kerja lebih masa dianggap perkara biasa, walaupun keadaannya semakin berubah.",
+       "meaning": {
+        "en": "walaupun = although; semakin berubah = is changing more and more.",
+        "ja": "walaupun＝〜けれども。semakin berubah＝だんだん変わってきている。",
+        "ja_en": "walaupun = although. semakin berubah = gradually changing."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mdx-l22",
+     "kind": "pair",
+     "band": 3,
+     "context": "Describing a colleague who is easily hurt by criticism, kindly",
+     "options": [
+      {
+       "text": "Dia agak sensitif, jadi saya beri nasihat kepadanya dengan lembut.",
+       "meaning": {
+        "en": "sensitif = easily hurt; with lembut it describes the colleague kindly.",
+        "ja": "sensitif＝傷つきやすい。lembut と合わせて同僚をやさしく表す。",
+        "ja_en": "sensitif = easily hurt. Together with lembut, it describes the colleague kindly."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Dia agak naif, jadi saya beri nasihat kepadanya dengan lembut.",
+       "meaning": {
+        "en": "sensitif = ナイーブ (easily hurt); naif in Malay means innocent and easily fooled.",
+        "ja": "sensitif＝ナイーブ（傷つきやすい）。マレー語の naif は「世間知らず、だまされやすい」。",
+        "ja_en": "sensitif = naiibu (easily hurt). Malay naif means 'unworldly, easily deceived'."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "Japanese ナイーブ means sensitive, but Malay \"naif\" means easily fooled. Say \"sensitif\".",
+        "ja": "日本語のナイーブは「繊細」ですが、マレー語の naif は「だまされやすい」です。sensitif と言いましょう。",
+        "ja_en": "Japanese naiibu means 'delicate', but Malay naif means 'easily deceived'. Say sensitif."
+       },
+       "fix": "Dia agak sensitif, jadi saya beri nasihat kepadanya dengan lembut."
+      }
+     ]
+    },
+    {
+     "id": "mdx-l23",
+     "kind": "slip",
+     "band": 2,
+     "context": "Ryo replies to a party invitation",
+     "options": [
+      {
+       "text": "Terima kasih atas jemputan!",
+       "meaning": {
+        "en": "terima kasih atas = thanks for; atas goes before the thing you thank for.",
+        "ja": "terima kasih atas＝〜をありがとう。お礼の対象の前に atas。",
+        "ja_en": "terima kasih atas = thank you for. atas goes before the thing being thanked for."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya pasti datang.",
+       "meaning": {
+        "en": "pasti = surely, definitely; a clear, warm yes.",
+        "ja": "pasti＝きっと、必ず。はっきりした温かい「行きます」。",
+        "ja_en": "pasti = surely. A clear, warm 'I'll come'."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya pernah makan di itu restoran!",
+       "meaning": {
+        "en": "restoran itu = that restaurant; itu comes after the noun.",
+        "ja": "restoran itu＝あのレストラン。itu は名詞の後。",
+        "ja_en": "restoran itu = that restaurant. itu comes after the noun."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "Itu and ini go after the noun: \"di restoran itu\".",
+        "ja": "itu と ini は名詞の後に置きます：di restoran itu。",
+        "ja_en": "itu and ini are placed after the noun: di restoran itu."
+       },
+       "fix": "Saya pernah makan di restoran itu!"
+      },
+      {
+       "text": "Jumpa di sana nanti!",
+       "meaning": {
+        "en": "Jumpa di sana nanti = see you there; a friendly close.",
+        "ja": "Jumpa di sana nanti＝じゃあ、そこで会おう。親しい締めくくり。",
+        "ja_en": "Jumpa di sana nanti = see you there then. A friendly close."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese puts あの before the noun: あのレストラン. Malay puts itu and ini after it: restoran itu.",
+      "ja": "日本語は「あのレストラン」と「あの」を名詞の前に置きます。マレー語の itu と ini は後ろ：restoran itu。",
+      "ja_en": "Japanese puts 'ano' before the noun: 'ano resutoran'. Malay itu and ini go after: restoran itu."
+     }
+    },
+    {
+     "id": "mdx-l24",
+     "kind": "choice",
+     "band": 3,
+     "context": "Ending a chat at the coffee machine",
+     "prompt": "Ayat mana yang menamatkan perbualan dengan sopan?",
+     "options": [
+      {
+       "text": "Okey, saya kena sambung kerja dulu. Jumpa nanti!",
+       "meaning": {
+        "en": "kena sambung kerja = have to get back to work (spoken); dulu softens leaving.",
+        "ja": "kena sambung kerja＝仕事に戻らなきゃ（話し言葉）。dulu で去り方がやわらかくなる。",
+        "ja_en": "kena sambung kerja = I have to get back to work (spoken). dulu softens the leaving."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Seronok berbual dengan awak. Jom makan tengah hari sama-sama minggu ini.",
+       "meaning": {
+        "en": "Seronok berbual dengan awak = it was nice chatting; a warm close with a plan.",
+        "ja": "Seronok berbual dengan awak＝話せて楽しかった。次の約束を添えた温かい締めくくり。",
+        "ja_en": "Seronok berbual dengan awak = it was fun talking. A warm close with a next plan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Okey, saya sibuk. Bye.",
+       "meaning": {
+        "en": "saya sibuk = I'm busy; correct, but it sounds as if the chat was a bother.",
+        "ja": "saya sibuk＝忙しい。正しいが、話がじゃまだったように聞こえる。",
+        "ja_en": "saya sibuk = I'm busy. Correct, but it sounds like the chat was a nuisance."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it sounds like the chat bothered you. Give a soft reason and a friendly goodbye.",
+        "ja": "正しいですが、話がじゃまだったように聞こえます。やわらかい理由と親しいあいさつで終えましょう。",
+        "ja_en": "It's correct, but it sounds like the chat was a nuisance. End with a gentle reason and a friendly goodbye."
+       },
+       "fix": "Okey, saya kena sambung kerja dulu. Jumpa nanti!"
+      }
+     ]
+    },
+    {
+     "id": "mdx-l25",
+     "kind": "pair",
+     "band": 4,
+     "context": "A colleague says your favourite team is overrated",
+     "options": [
+      {
+       "text": "Saya faham kenapa awak kata begitu, tapi saya kurang setuju. Sejak Januari mereka bermain dengan cemerlang.",
+       "meaning": {
+        "en": "kurang setuju = don't quite agree; kurang softens the disagreement.",
+        "ja": "kurang setuju＝あまり賛成できない。kurang で反対をやわらげる。",
+        "ja_en": "kurang setuju = can't quite agree. kurang softens the disagreement."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Awak salah. Pasukan itu yang terbaik dalam liga.",
+       "meaning": {
+        "en": "Awak salah = you're wrong; correct Malay, but a flat attack on a friendly chat.",
+        "ja": "Awak salah＝あなたは間違っている。正しいマレー語だが、気軽な雑談には攻撃的。",
+        "ja_en": "Awak salah = you are wrong. Correct Malay, but aggressive for a casual chat."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it sounds like a fight. Show you understand first, then disagree softly with kurang setuju.",
+        "ja": "正しいですが、けんかのように聞こえます。まず理解を示してから、kurang setuju でやわらかく反対しましょう。",
+        "ja_en": "It's correct but sounds like a quarrel. Show understanding first, then disagree softly with kurang setuju."
+       },
+       "fix": "Saya faham kenapa awak kata begitu, tapi saya kurang setuju. Mereka bermain dengan cemerlang sejak Januari."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now speak for longer: lunch with a new colleague and a colleague's Hari Raya open house. Use the questions as a guide.",
+    "ja": "今度は長めに話しましょう：新しい同僚とのランチと、同僚のハリラヤのオープンハウス。質問を手がかりにしましょう。",
+    "ja_en": "Now let's speak for longer: lunch with a new colleague, and a colleague's Hari Raya open house. Use the questions as clues."
+   },
+   "teacher": {
+    "en": "Pairs: keep the chat going for two minutes. Every answer must add one detail and end with a question. Stop if there is a silence of five seconds.",
+    "ja": "ペアで2分間会話を続けます。答えには毎回詳しいことを1つ足し、質問で終えます。5秒沈黙したら終わりです。",
+    "ja_en": "In pairs, keep the conversation going for two minutes. Every answer adds one detail and ends with a question. If there's five seconds of silence, stop."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "mdx-f1",
+     "band": 3,
+     "task": {
+      "en": "Lunch with a new colleague. Keep the chat going for two minutes, find two things you have in common, and suggest doing something together.",
+      "ja": "新しい同僚とのランチ。2分間会話を続け、共通点を2つ見つけて、一緒に何かしようと提案しましょう。",
+      "ja_en": "Lunch with a new colleague. Keep the conversation going for two minutes, find two things in common, and propose doing something together."
+     },
+     "questions": [
+      "Bagaimanakah anda memulakan perbualan, dan topik selamat apakah yang anda pilih?",
+      "Bagaimanakah anda meneruskan perbualan selepas setiap jawapan?",
+      "Apakah yang anda cadangkan untuk dibuat bersama?"
+     ],
+     "phrases": [
+      "Dah lama awak kerja di sini?",
+      "Awak berasal dari mana?",
+      "Oh, ya ke? Saya pun...",
+      "Saya dengar... Betul ke?",
+      "Awak pula?",
+      "Apa kata kita... sama-sama?"
+     ],
+     "models": {
+      "2": "Hai, saya Ryo. Awak baru masuk syarikat ini, kan? Awak berasal dari mana? Oh, saya pun suka badminton! Jom kita main sama-sama hari Sabtu.",
+      "3": "Hai, saya Ryo dari bahagian jualan. Awak baru mula bekerja di sini minggu ini, kan? Awak berasal dari mana? Oh, Pulau Pinang! Saya dengar makanan di sana sangat sedap. Betul ke? Awak pun suka badminton? Saya juga! Apa kata kita main sama-sama hari Sabtu ini?",
+      "4": "Hai, saya Ryo, dari bahagian jualan. Bagaimana minggu pertama awak setakat ini? Oh, awak berasal dari Pulau Pinang? Saya pernah ke sana sekali, dan sejak itu saya asyik teringat char kuey teow di Gurney Drive. Rupa-rupanya kita berdua suka badminton dan sama-sama tinggal di Petaling Jaya. Apa kata kita main bersama hujung minggu ini? Saya boleh tempah gelanggang."
+     }
+    },
+    {
+     "id": "mdx-f2",
+     "kind": "spot",
+     "band": 3,
+     "context": "Telling a colleague what you like about KL",
+     "options": [
+      {
+       "text": "Yang paling saya suka tentang KL ialah malam pasar.",
+       "meaning": {
+        "en": "pasar malam = night market; the noun pasar comes first, malam describes it.",
+        "ja": "pasar malam＝夜市。名詞 pasar が先で、malam が後から説明する。",
+        "ja_en": "pasar malam = night market. The noun pasar comes first, and malam describes it after."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "The describing word comes after the noun: \"pasar malam\", not \"malam pasar\".",
+        "ja": "説明する言葉は名詞の後に来ます：malam pasar ではなく pasar malam。",
+        "ja_en": "The describing word comes after the noun: pasar malam, not malam pasar."
+       },
+       "fix": "Yang paling saya suka tentang KL ialah pasar malam."
+      },
+      {
+       "text": "Saya paling suka pasar malam di KL.",
+       "meaning": {
+        "en": "paling suka = like most; paling makes 'most'.",
+        "ja": "paling suka＝いちばん好き。paling で「いちばん」。",
+        "ja_en": "paling suka = like the most. paling means 'most'."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Yang paling saya suka tentang KL ialah pasar malamnya, terutamanya pada hujung minggu.",
+       "meaning": {
+        "en": "Yang paling saya suka ... ialah = what I like most is; it puts the answer last for effect.",
+        "ja": "Yang paling saya suka ... ialah＝いちばん好きなのは〜だ。答えを最後に置いて引き立てる。",
+        "ja_en": "Yang paling saya suka ... ialah = what I like most is ~. Puts the answer last to highlight it."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "mdx-f3",
+     "band": 4,
+     "task": {
+      "en": "A colleague invites you to their family's Hari Raya open house. Greet the family, compliment the food, keep the conversation going and leave gracefully.",
+      "ja": "同僚から家族のハリラヤのオープンハウスに招かれました。家族にあいさつし、料理をほめ、会話を続け、感じよく帰りましょう。",
+      "ja_en": "A colleague invited you to their family's Hari Raya open house. Greet the family, praise the food, keep the conversation going, and leave pleasantly."
+     },
+     "questions": [
+      "Bagaimanakah anda menyapa ibu bapa rakan sekerja anda?",
+      "Apakah yang anda katakan tentang makanan, dan apakah soalan anda?",
+      "Bagaimanakah anda meminta diri tanpa kelihatan tergesa-gesa?"
+     ],
+     "phrases": [
+      "Selamat Hari Raya, pak cik, mak cik.",
+      "Maaf zahir dan batin.",
+      "Sedapnya rendang ini! Mak cik masak sendiri?",
+      "Ini resipi keluarga ke?",
+      "Terima kasih banyak atas jemputan.",
+      "Saya minta diri dulu, ya."
+     ],
+     "models": {
+      "2": "Selamat Hari Raya, pak cik, mak cik. Maaf zahir dan batin. Terima kasih kerana jemput saya. Rendang ini sedap sangat! Mak cik masak sendiri? Saya minta diri dulu, ya. Terima kasih banyak.",
+      "3": "Selamat Hari Raya, pak cik, mak cik. Maaf zahir dan batin. Terima kasih kerana menjemput saya ke rumah. Sedapnya rendang ini! Mak cik masak sendiri? Ini resipi keluarga ke? Saya rasa saya patut minta diri dulu, sebab esok saya kerja awal. Terima kasih sekali lagi, semuanya sangat sedap.",
+      "4": "Selamat Hari Raya Aidilfitri, pak cik, mak cik. Maaf zahir dan batin. Terima kasih kerana sudi menjemput saya; ini Hari Raya pertama saya di rumah keluarga Malaysia. Rendang ini memang luar biasa. Mak cik belajar memasak daripada siapa? Di Jepun pun kami ada makanan istimewa untuk Tahun Baharu, jadi saya faham betapa pentingnya resipi keluarga. Sebenarnya saya belum mahu pulang, tetapi saya perlu minta diri dulu. Terima kasih banyak atas layanan pak cik dan mak cik sekeluarga."
+     }
+    },
+    {
+     "id": "mdx-f4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Thanking your colleague's mother as you leave the open house",
+     "options": [
+      {
+       "text": "Terima kasih. Kamu masak sangat sedap.",
+       "meaning": {
+        "en": "kamu = you, to a child or close friend; to an older person it sounds rude.",
+        "ja": "kamu＝きみ、おまえ（子どもや親しい友人に）。年上の人には失礼に聞こえる。",
+        "ja_en": "kamu = you (to a child or close friend). To an older person it sounds rude."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Kamu to a colleague's mother sounds rude. Use mak cik as \"you\": \"Masakan mak cik sangat sedap.\"",
+        "ja": "同僚のお母さんに kamu は失礼に聞こえます。「あなた」には mak cik を使いましょう：Masakan mak cik sangat sedap.",
+        "ja_en": "kamu sounds rude to a colleague's mother. Use mak cik for 'you': Masakan mak cik sangat sedap."
+       },
+       "fix": "Terima kasih, mak cik. Masakan mak cik sangat sedap."
+      },
+      {
+       "text": "Terima kasih, mak cik. Masakan mak cik sangat sedap.",
+       "meaning": {
+        "en": "mak cik = auntie; the polite 'you' for an older woman you are not related to.",
+        "ja": "mak cik＝おばさん。親戚でない年上の女性への丁寧な「あなた」。",
+        "ja_en": "mak cik = auntie. A polite 'you' for an older woman who is not a relative."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Terima kasih banyak atas jemputan, mak cik. Rendang mak cik memang yang paling sedap pernah saya rasa.",
+       "meaning": {
+        "en": "pernah saya rasa = I have ever tasted; a warm, generous compliment.",
+        "ja": "pernah saya rasa＝今まで味わった中で。温かく惜しみないほめ言葉。",
+        "ja_en": "pernah saya rasa = of all I have ever tasted. A warm, generous compliment."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "Look back at today's rules, then do the five-item exit check.",
+    "ja": "今日のルールをふり返ってから、5問の確認テストをしましょう。",
+    "ja_en": "Look back on today's rules, then do the 5-question check test."
+   },
+   "teacher": {
+    "en": "Go back to the safe topics on the board. Ask each learner for one Malay question on a topic that would keep a chat going.",
+    "ja": "板書した安全な話題に戻りましょう。一人ずつ、会話が続くマレー語の質問を1つ言ってもらいます。",
+    "ja_en": "Return to the safe topics on the board. Have each learner say one Malay question that keeps a conversation going."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "mdx-m2",
+     "title": {
+      "en": "What to remember",
+      "ja": "覚えておくこと",
+      "ja_en": "Things to remember"
+     },
+     "points": [
+      {
+       "en": "Answer, add one detail, ask back: \"Ya, saya suka sangat! Terutamanya nasi lemak. Awak pula?\"",
+       "ja": "答えて、詳しいことを足し、聞き返す：Ya, saya suka sangat! Terutamanya nasi lemak. Awak pula?",
+       "ja_en": "Answer, add a detail, ask back: Ya, saya suka sangat! Terutamanya nasi lemak. Awak pula?"
+      },
+      {
+       "en": "Say no softly: thanks, sorry, a reason, another time. Tak dapat sounds softer than tak boleh.",
+       "ja": "やわらかく断る：お礼、おわび、理由、次の機会。tak boleh より tak dapat のほうがやわらかい。",
+       "ja_en": "Decline softly: thanks, apology, reason, next time. tak dapat is softer than tak boleh."
+      },
+      {
+       "en": "Noun first: makanan Melaka, pasar malam, slaid awak, restoran itu. Plural once: sepuluh orang, banyak jenis.",
+       "ja": "名詞が先：makanan Melaka、pasar malam、slaid awak、restoran itu。複数は一度だけ：sepuluh orang、banyak jenis。",
+       "ja_en": "Noun first: makanan Melaka, pasar malam, slaid awak, restoran itu. Plural only once: sepuluh orang, banyak jenis."
+      },
+      {
+       "en": "Time and negation: sudah berkahwin (not sedang), belum for not yet, tidak with verbs and adjectives, bukan with nouns.",
+       "ja": "時と否定：sudah berkahwin（sedang ではない）、「まだ」は belum、動詞と形容詞には tidak、名詞には bukan。",
+       "ja_en": "Time and negation: sudah berkahwin (not sedang), belum for 'not yet', tidak with verbs and adjectives, bukan with nouns."
+      },
+      {
+       "en": "Traps: seronok (not tension), semoga berjaya (not fight), sensitif (not naif), boleh (not bisa). Call older people pak cik or mak cik, not kamu.",
+       "ja": "落とし穴：seronok（tension ではない）、semoga berjaya（fight ではない）、sensitif（naif ではない）、boleh（bisa ではない）。年上の人は kamu でなく pak cik・mak cik と呼ぶ。",
+       "ja_en": "Traps: seronok (not tension), semoga berjaya (not fight), sensitif (not naif), boleh (not bisa). Call older people pak cik/mak cik, not kamu."
+      }
+     ]
+    },
+    {
+     "id": "mdx-e1",
+     "kind": "pair",
+     "band": 2,
+     "context": "Talking about a trip next week",
+     "options": [
+      {
+       "text": "Saya sangat teruja dengan percutian itu!",
+       "meaning": {
+        "en": "teruja = excited, looking forward to it.",
+        "ja": "teruja＝わくわくしている、楽しみにしている。",
+        "ja_en": "teruja = excited, looking forward to it."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya sangat tension dengan percutian itu!",
+       "meaning": {
+        "en": "teruja = テンションが高い; 'tension' in Malaysia means stressed or annoyed.",
+        "ja": "teruja＝テンションが高い。マレーシアの tension は「ストレスがたまった」。",
+        "ja_en": "teruja = high tension (excited). In Malaysia tension means 'stressed'."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "\"Tension\" sounds as if the trip stresses you. For テンションが高い, say \"teruja\" or \"seronok\".",
+        "ja": "tension だと旅行がストレスのように聞こえます。テンションが高いは teruja か seronok と言いましょう。",
+        "ja_en": "With tension, the trip sounds stressful. For 'high tension', say teruja or seronok."
+       },
+       "fix": "Saya sangat teruja dengan percutian itu!"
+      }
+     ]
+    },
+    {
+     "id": "mdx-e2",
+     "kind": "pair",
+     "band": 2,
+     "context": "Declining an invitation for tonight",
+     "options": [
+      {
+       "text": "Terima kasih banyak, tapi saya tak dapat datang malam ini. Lain kali, ya!",
+       "meaning": {
+        "en": "tak dapat datang = can't make it; thanks and lain kali keep it warm.",
+        "ja": "tak dapat datang＝行けない。お礼と lain kali で温かく保つ。",
+        "ja_en": "tak dapat datang = can't go. Thanks and lain kali keep it warm."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Tak boleh. Saya sibuk.",
+       "meaning": {
+        "en": "Tak boleh. Saya sibuk. = no, I'm busy; correct, but short and cold.",
+        "ja": "Tak boleh. Saya sibuk.＝無理、忙しい。正しいが、短くて冷たい。",
+        "ja_en": "Tak boleh. Saya sibuk. = no way, I'm busy. Correct, but short and cold."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but short and cold. Thank them, say tak dapat, and offer another time.",
+        "ja": "正しいですが、短くて冷たいです。お礼を言い、tak dapat を使い、次の機会を提案しましょう。",
+        "ja_en": "It's correct, but short and cold. Thank them, use tak dapat, and suggest another time."
+       },
+       "fix": "Terima kasih banyak, tapi saya tak dapat datang malam ini. Lain kali, ya!"
+      }
+     ]
+    },
+    {
+     "id": "mdx-e3",
+     "kind": "choice",
+     "band": 3,
+     "context": "You have not had lunch yet; a colleague asks if you have eaten",
+     "prompt": "Rakan sekerja: \"Dah makan?\" (Anda belum makan tengah hari.) Jawapan mana yang sesuai?",
+     "options": [
+      {
+       "text": "Belum lagi. Awak pula?",
+       "meaning": {
+        "en": "Belum lagi = not yet; the answer to a dah or sudah question.",
+        "ja": "Belum lagi＝まだです。dah・sudah の質問への答え。",
+        "ja_en": "Belum lagi = not yet. The answer to a dah/sudah question."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Belum, saya baru habis mesyuarat. Jom makan sama-sama?",
+       "meaning": {
+        "en": "baru habis = have just finished; a reason, then an invitation.",
+        "ja": "baru habis＝終わったばかり。理由を言ってから誘う。",
+        "ja_en": "baru habis = just finished. Gives the reason, then invites."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Saya tidak makan lagi.",
+       "meaning": {
+        "en": "belum makan = haven't eaten yet; tidak ... lagi means no longer, so it says you stopped eating.",
+        "ja": "belum makan＝まだ食べていない。tidak ... lagi は「もう〜しない」で、食べるのをやめた意味になる。",
+        "ja_en": "belum makan = haven't eaten yet. tidak ... lagi means 'no longer', so it means you've stopped eating."
+       },
+       "verdict": "wrong",
+       "error": "negation",
+       "note": {
+        "en": "For \"not yet\", use belum: \"Saya belum makan lagi.\" \"Tidak... lagi\" means you no longer eat.",
+        "ja": "「まだ」は belum を使います：Saya belum makan lagi. tidak... lagi は「もう食べない」という意味です。",
+        "ja_en": "For 'not yet' use belum: Saya belum makan lagi. tidak... lagi means 'I don't eat any more'."
+       },
+       "fix": "Saya belum makan lagi.",
+       "review": "'Tak makan lagi' is widely heard in casual Malaysian speech for 'haven't eaten yet'; standard Malay uses belum, and tidak ... lagi means 'no longer'."
+      }
+     ]
+    },
+    {
+     "id": "mdx-e4",
+     "kind": "spot",
+     "band": 3,
+     "context": "Inviting a new colleague to karaoke",
+     "options": [
+      {
+       "text": "Jom ikut kami karaoke! Kita menjumpai di Sunway pukul lapan.",
+       "meaning": {
+        "en": "berjumpa = meet each other; menjumpai means to find or come across something.",
+        "ja": "berjumpa＝（互いに）会う。menjumpai は「〜を見つける、〜に出くわす」。",
+        "ja_en": "berjumpa = meet (each other). menjumpai means 'find, come across'."
+       },
+       "verdict": "wrong",
+       "error": "affix",
+       "note": {
+        "en": "Meeting each other takes ber-: \"Kita berjumpa di Sunway.\" Menjumpai needs an object and means find.",
+        "ja": "互いに会うには ber- を使います：Kita berjumpa di Sunway. menjumpai は目的語が必要で「見つける」の意味です。",
+        "ja_en": "Meeting each other uses ber-: Kita berjumpa di Sunway. menjumpai needs an object and means 'find'."
+       },
+       "fix": "Jom ikut kami karaoke! Kita berjumpa di Sunway pukul lapan."
+      },
+      {
+       "text": "Jom ikut kami karaoke! Kita berjumpa di Sunway pukul lapan.",
+       "meaning": {
+        "en": "berjumpa = meet; ber- shows two sides meeting each other.",
+        "ja": "berjumpa＝会う。ber- で双方が会うことを表す。",
+        "ja_en": "berjumpa = meet. ber- shows both sides meeting."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Apa kata awak ikut kami karaoke malam Jumaat ini? Seronok, dan tak ada siapa kisah kalau awak tak pandai menyanyi.",
+       "meaning": {
+        "en": "Apa kata = how about; tak ada siapa kisah = nobody minds.",
+        "ja": "Apa kata＝〜はどう？ tak ada siapa kisah＝誰も気にしない。",
+        "ja_en": "Apa kata = how about ~? tak ada siapa kisah = no one cares."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mdx-e5",
+     "kind": "slip",
+     "band": 2,
+     "context": "Ryo invites Mei Ling for dim sum",
+     "options": [
+      {
+       "text": "Hai Mei Ling, awak lapang hari Sabtu ini?",
+       "meaning": {
+        "en": "lapang = free (not busy); a friendly way to check first.",
+        "ja": "lapang＝空いている。まず予定を聞く親しい言い方。",
+        "ja_en": "lapang = free. A friendly way to check plans first."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Kami beberapa orang nak pergi makan dim sum.",
+       "meaning": {
+        "en": "kami beberapa orang = a few of us; nak = spoken form of hendak (want to).",
+        "ja": "kami beberapa orang＝私たち数人。nak は hendak（〜したい）の話し言葉。",
+        "ja_en": "kami beberapa orang = a few of us. nak is spoken hendak (want to)."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Restoran itu buka di pukul sepuluh.",
+       "meaning": {
+        "en": "pada pukul sepuluh = at ten o'clock; a time takes pada, not di.",
+        "ja": "pada pukul sepuluh＝10時に。時間には di ではなく pada。",
+        "ja_en": "pada pukul sepuluh = at 10 o'clock. Time takes pada, not di."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Use pada for a time: \"buka pada pukul sepuluh\". Di is for a place.",
+        "ja": "時間には pada を使います：buka pada pukul sepuluh。di は場所に使います。",
+        "ja_en": "Use pada for time: buka pada pukul sepuluh. di is used for places."
+       },
+       "fix": "Restoran itu buka pada pukul sepuluh."
+      },
+      {
+       "text": "Beritahu saya kalau awak nak ikut, ya!",
+       "meaning": {
+        "en": "Beritahu saya = let me know; ya at the end makes it friendly.",
+        "ja": "Beritahu saya＝知らせてね。文末の ya で親しみが出る。",
+        "ja_en": "Beritahu saya = let me know. ya at the end adds friendliness."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese 10時に and 店に both use に. Malay splits them: pada for a time, di for a place.",
+      "ja": "日本語は「10時に」も「店に」も「に」です。マレー語は分けます：時間は pada、場所は di。",
+      "ja_en": "Japanese uses 'ni' for both '10-ji ni' and 'mise ni'. Malay separates them: pada for time, di for place."
+     }
+    }
+   ]
+  }
+ ]
+}

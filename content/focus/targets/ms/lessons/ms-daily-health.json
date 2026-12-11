@@ -1,0 +1,1677 @@
+{
+ "id": "ms-daily-health",
+ "group": "daily",
+ "icon": "🩺",
+ "order": 10,
+ "title": {
+  "en": "Health",
+  "ja": "健康",
+  "ja_en": "Health",
+  "ms": "Kesihatan"
+ },
+ "summary": {
+  "en": "Book at a clinic in Malay, say what is wrong and since when, follow the pharmacist and ask about insurance, in Klang Valley.",
+  "ja": "マレー語でクリニックを予約し、どこが悪くいつからかを伝え、薬剤師の説明を理解し、保険について質問する。クランバレーでの場面です。",
+  "ja_en": "In Malay, book a clinic, say what is wrong and since when, understand the pharmacist, and ask about insurance. Scenes in the Klang Valley.",
+  "ms": "Buat temujanji di klinik, terangkan apa yang tidak kena dan sejak bila, ikut arahan ahli farmasi dan tanya tentang insurans, di Lembah Klang."
+ },
+ "goal": {
+  "en": "Tell a doctor in Malay what is wrong and how long it has lasted, follow the pharmacist, and ask about insurance politely.",
+  "ja": "マレー語で医者にどこが悪くいつから続いているかを伝え、薬剤師の指示を理解し、保険についてていねいに質問できる。",
+  "ja_en": "In Malay you can tell the doctor what is wrong and how long it has lasted, understand the pharmacist, and ask politely about insurance.",
+  "ms": "Beritahu doktor apa yang tidak kena dan sudah berapa lama, ikut arahan ahli farmasi, dan tanya tentang insurans dengan sopan."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Talk about going to the doctor in Malaysia. Then two quick pairs and a visit to the doctor with one slip.",
+    "ja": "マレーシアで医者に行くことについて話しましょう。そのあと短い2択2問と、ミスが1つある診察の場面です。",
+    "ja_en": "Let's talk about going to the doctor in Malaysia. After that, two short two-choice questions and a doctor's visit with one mistake."
+   },
+   "teacher": {
+    "en": "Ask: what is hardest to say at a clinic in Malay: the symptoms, how long, or the medicine? Note the answers and come back to them at the end.",
+    "ja": "「クリニックでマレー語で言うのが一番難しいのは？症状、期間、薬？」と聞きましょう。答えをメモし、最後にまた取り上げます。",
+    "ja_en": "Ask 'What's hardest to say in Malay at a clinic: symptoms, how long, or medicine?' Note the answers and return to them at the end."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "mdc-w1",
+     "band": 2,
+     "task": {
+      "en": "Going to the doctor. Answer the three questions with examples.",
+      "ja": "医者に行くこと。3つの質問に例を挙げて答えましょう。",
+      "ja_en": "Going to the doctor. Let's answer the three questions with examples."
+     },
+     "questions": [
+      "Bila anda sakit di sini, anda pergi ke klinik atau ke hospital?",
+      "Apakah bezanya dengan di Jepun?",
+      "Apakah yang sukar diterangkan kepada doktor dalam bahasa Melayu?"
+     ],
+     "phrases": [
+      "Biasanya saya pergi ke klinik dekat...",
+      "Bezanya dengan Jepun ialah...",
+      "Di Jepun, kami...",
+      "Saya susah hendak menerangkan..."
+     ],
+     "models": {
+      "2": "Biasanya saya pergi ke klinik dekat kondo saya. Bezanya dengan Jepun ialah masa menunggu di sini pendek. Saya susah hendak menerangkan sakit saya dalam bahasa Melayu.",
+      "3": "Kalau sakit, biasanya saya pergi ke klinik panel dekat pejabat, kerana insurans syarikat menanggung kosnya. Bezanya dengan Jepun ialah saya tidak perlu membawa kad insurans kesihatan kerajaan. Perkara yang paling sukar ialah menerangkan jenis sakit yang saya alami.",
+      "4": "Untuk sakit biasa, saya pergi ke klinik panel berhampiran pejabat kerana insurans kami menanggungnya dan masa menunggu jarang lama. Perbezaan besar dengan Jepun ialah urusan dokumennya: di sini kami menggunakan kad syarikat dan borang tuntutan, bukan kad insurans nasional. Yang masih sukar bagi saya ialah menerangkan sakit dengan tepat, sama ada sakit tajam atau sakit tumpul, dan sudah berapa lama saya mengalaminya."
+     }
+    },
+    {
+     "id": "mdc-l01",
+     "kind": "pair",
+     "band": 2,
+     "context": "At the clinic reception",
+     "options": [
+      {
+       "text": "Saya hendak buat temujanji dengan Dr Kumar.",
+       "meaning": {
+        "en": "buat temujanji = make an appointment; dengan + the doctor comes after it.",
+        "ja": "buat temujanji＝予約をする。dengan＋医者の名前はその後に来る。",
+        "ja_en": "buat temujanji = make an appointment. dengan + the doctor's name comes after it."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya hendak dengan Dr Kumar buat temujanji.",
+       "meaning": {
+        "en": "dengan Dr Kumar = with Dr Kumar; it follows the verb phrase, not before it.",
+        "ja": "dengan Dr Kumar＝クマール先生と。動詞句の前ではなく後に置く。",
+        "ja_en": "dengan Dr Kumar = with Dr Kumar. Placed after the verb phrase, not before."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "Japanese order (先生と予約) puts \"with\" first. In Malay the verb comes first: \"buat temujanji dengan Dr Kumar\".",
+        "ja": "日本語の「先生と予約をする」の順ではなく、マレー語は動詞が先です：buat temujanji dengan Dr Kumar。",
+        "ja_en": "Not the Japanese order 'sensei to yoyaku'; in Malay the verb comes first: buat temujanji dengan Dr Kumar."
+       },
+       "fix": "Saya hendak buat temujanji dengan Dr Kumar."
+      }
+     ]
+    },
+    {
+     "id": "mdc-l02",
+     "kind": "pair",
+     "band": 2,
+     "context": "The receptionist says the wait is one hour",
+     "options": [
+      {
+       "text": "Boleh saya jumpa doktor lebih awal sedikit? Saya demam panas.",
+       "meaning": {
+        "en": "lebih awal sedikit = a little earlier; a soft request, and the reason helps them decide.",
+        "ja": "lebih awal sedikit＝少し早く。やわらかい依頼で、理由があると判断しやすい。",
+        "ja_en": "lebih awal sedikit = a little earlier. A soft request; giving a reason helps them decide."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Satu jam? Saya mahu jumpa doktor sekarang.",
+       "meaning": {
+        "en": "mahu … sekarang = want … now; correct Malay, but it pressures the receptionist.",
+        "ja": "mahu … sekarang＝今〜したい。マレー語は正しいが、受付に圧力をかける。",
+        "ja_en": "mahu … sekarang = want … now. Correct Malay, but it pressures the receptionist."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but a demand. Give your reason and ask: \"Boleh saya jumpa doktor lebih awal sedikit?\"",
+        "ja": "正しいですが要求です。理由を言って頼みましょう：Boleh saya jumpa doktor lebih awal sedikit?",
+        "ja_en": "Correct but a demand. Give your reason and ask: Boleh saya jumpa doktor lebih awal sedikit?"
+       },
+       "fix": "Boleh saya jumpa doktor lebih awal sedikit? Saya demam panas."
+      }
+     ]
+    },
+    {
+     "id": "mdc-l03",
+     "kind": "slip",
+     "band": 2,
+     "context": "Emi tells the doctor how she feels",
+     "l1": {
+      "en": "Japanese puts the describing word first (ひどいせき), so \"teruk batuk\" feels natural. Malay puts the noun first: \"batuk teruk\".",
+      "ja": "日本語は「ひどいせき」と形容する語が先なので、teruk batuk が自然に感じられます。マレー語は名詞が先：batuk teruk。",
+      "ja_en": "In Japanese the describing word comes first ('hidoi seki'), so teruk batuk feels natural. In Malay the noun comes first: batuk teruk."
+     },
+     "options": [
+      {
+       "text": "Selamat pagi, Doktor. Saya kurang sihat.",
+       "meaning": {
+        "en": "kurang sihat = not very well; the usual, polite way to say you are unwell.",
+        "ja": "kurang sihat＝体調があまりよくない。具合が悪いと言うふつうのていねいな言い方。",
+        "ja_en": "kurang sihat = not very well. The usual polite way to say you feel unwell."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya demam sejak hari Ahad.",
+       "meaning": {
+        "en": "sejak = since; from Sunday until now.",
+        "ja": "sejak＝〜から（今まで）。日曜日から今まで。",
+        "ja_en": "sejak = since (up to now). From Sunday until now."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya juga ada teruk batuk.",
+       "meaning": {
+        "en": "batuk teruk = a bad cough; the describing word comes after the noun.",
+        "ja": "batuk teruk＝ひどいせき。形容する語は名詞の後に来る。",
+        "ja_en": "batuk teruk = a severe cough. The describing word comes after the noun."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "The describing word goes after the noun: \"batuk teruk\", not \"teruk batuk\".",
+        "ja": "形容する語は名詞の後に置きます：teruk batuk ではなく batuk teruk。",
+        "ja_en": "The describing word goes after the noun: batuk teruk, not teruk batuk."
+       },
+       "fix": "Saya juga ada batuk teruk."
+      },
+      {
+       "text": "Saya tidak boleh tidur pada waktu malam.",
+       "meaning": {
+        "en": "tidak boleh tidur = cannot sleep; tidak goes before the verb.",
+        "ja": "tidak boleh tidur＝眠れない。tidak は動詞の前に置く。",
+        "ja_en": "tidak boleh tidur = cannot sleep. tidak is placed before the verb."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Listen to Emi seeing the doctor. Notice the highlighted phrases, then check what you noticed.",
+    "ja": "Emi が医者に診てもらいます。色のついた表現に注目してから、気づいたことを確認しましょう。",
+    "ja_en": "Emi sees the doctor. Pay attention to the coloured expressions, then check what you noticed."
+   },
+   "teacher": {
+    "en": "Play the visit (P). Ask: how does Emi say how long she has been ill? What does she ask for at the end?",
+    "ja": "診察を再生（P）して「Emi はいつから具合が悪いかをどう言った？最後に何を頼んだ？」と聞きましょう。",
+    "ja_en": "Play the visit (P) and ask 'How did Emi say since when she's been unwell? What did she ask for at the end?'"
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "mdc-m1",
+     "title": {
+      "en": "At the doctor's",
+      "ja": "診察で",
+      "ja_en": "At the doctor's"
+     },
+     "lines": [
+      {
+       "speaker": "Dr Kumar",
+       "text": "Baik, apa masalahnya?"
+      },
+      {
+       "speaker": "Emi",
+       "text": "Tekak saya sakit **sejak** hari Isnin, dan saya **demam**."
+      },
+      {
+       "speaker": "Dr Kumar",
+       "text": "Ada batuk?"
+      },
+      {
+       "speaker": "Emi",
+       "text": "Ada, batuk kering. Batuk saya **semakin teruk pada waktu malam**, dan tekak saya **sakit bila saya menelan**."
+      },
+      {
+       "speaker": "Dr Kumar",
+       "text": "Ada alahan terhadap apa-apa ubat?"
+      },
+      {
+       "speaker": "Emi",
+       "text": "Ada. **Saya ada alahan terhadap** penisilin."
+      },
+      {
+       "speaker": "Dr Kumar",
+       "text": "Baiklah. Saya beri ubat lain. **Makan satu biji tiga kali sehari, selepas makan**."
+      },
+      {
+       "speaker": "Emi",
+       "text": "Terima kasih, Doktor. **Boleh saya dapatkan MC** untuk hari ini dan esok?"
+      }
+     ],
+     "points": [
+      {
+       "en": "How long: sejak + a starting point (\"sejak hari Isnin\"); sudah + a length (\"sudah tiga hari\").",
+       "ja": "期間：sejak＋始まりの時点（sejak hari Isnin）、sudah＋長さ（sudah tiga hari）。",
+       "ja_en": "How long: sejak + starting point (sejak hari Isnin), sudah + length (sudah tiga hari)."
+      },
+      {
+       "en": "Symptoms: \"Saya demam.\" \"Batuk saya semakin teruk.\" \"Tekak saya sakit bila saya menelan.\"",
+       "ja": "症状：Saya demam. Batuk saya semakin teruk. Tekak saya sakit bila saya menelan.",
+       "ja_en": "Symptoms: Saya demam. Batuk saya semakin teruk. Tekak saya sakit bila saya menelan."
+      },
+      {
+       "en": "Allergies: \"Saya ada alahan terhadap penisilin.\"",
+       "ja": "アレルギー：Saya ada alahan terhadap penisilin.",
+       "ja_en": "Allergies: Saya ada alahan terhadap penisilin."
+      },
+      {
+       "en": "Medicine is \"eaten\" in Malay: \"makan ubat\". Count tablets with biji: \"satu biji tiga kali sehari\".",
+       "ja": "マレー語では薬は「食べる」：makan ubat。錠剤は biji で数える：satu biji tiga kali sehari。",
+       "ja_en": "In Malay medicine is 'eaten': makan ubat. Tablets are counted with biji: satu biji tiga kali sehari."
+      },
+      {
+       "en": "For work, ask for a medical certificate: an \"MC\" (standard: \"sijil cuti sakit\").",
+       "ja": "仕事のために診断書を頼む：MC（標準語では sijil cuti sakit）。",
+       "ja_en": "For work, ask for a medical certificate: MC (standard: sijil cuti sakit)."
+      }
+     ]
+    },
+    {
+     "id": "mdc-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "Describing a stomach pain",
+     "prompt": "Doktor: \"Sakit di mana?\" Ayat mana yang sesuai?",
+     "options": [
+      {
+       "text": "Saya sakit perut.",
+       "meaning": {
+        "en": "sakit perut = stomach ache; sakit + the body part.",
+        "ja": "sakit perut＝腹痛。sakit＋体の部分。",
+        "ja_en": "sakit perut = stomach ache. sakit + body part."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Sejak malam tadi saya rasa sakit yang tajam di bahagian perut.",
+       "meaning": {
+        "en": "sakit yang tajam = a sharp pain; sudden and strong, not dull.",
+        "ja": "sakit yang tajam＝鋭い痛み。鈍くなく、急で強い。",
+        "ja_en": "sakit yang tajam = sharp pain. Sudden and strong, not dull."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Saya pernah sakit perut sejak malam tadi.",
+       "meaning": {
+        "en": "pernah = have ever; for a pain that is still going on, leave it out.",
+        "ja": "pernah＝〜したことがある。今も続く痛みには使わない。",
+        "ja_en": "pernah = have ever (experienced). Not used for a pain that is still continuing."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "\"Pernah\" means \"have ever\". For a pain that started and goes on, use \"sejak\" alone: \"Saya sakit perut sejak malam tadi.\"",
+        "ja": "pernah は「〜したことがある」です。始まって今も続く痛みには sejak だけ：Saya sakit perut sejak malam tadi.",
+        "ja_en": "pernah means 'have ever'. For a pain that started and continues, sejak alone: Saya sakit perut sejak malam tadi."
+       },
+       "fix": "Saya sakit perut sejak malam tadi."
+      }
+     ]
+    },
+    {
+     "id": "mdc-l05",
+     "kind": "pair",
+     "band": 2,
+     "context": "At the pharmacy",
+     "options": [
+      {
+       "text": "Berapa kali sehari saya perlu makan tablet ini?",
+       "meaning": {
+        "en": "makan ubat = take medicine; Malay \"eats\" tablets and pills.",
+        "ja": "makan ubat＝薬を飲む。マレー語では錠剤は「食べる」。",
+        "ja_en": "makan ubat = take medicine. In Malay you 'eat' tablets."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Berapa kali sehari saya perlu minum tablet ini?",
+       "meaning": {
+        "en": "makan ubat = the idiom for tablets; minum is for liquid medicine.",
+        "ja": "makan ubat＝錠剤に使う決まった言い方。minum は液体の薬に。",
+        "ja_en": "makan ubat = the set expression for tablets. minum is for liquid medicine."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "For 薬を飲む, Malay says \"makan ubat\". Use \"minum\" only for liquid medicine, such as cough syrup.",
+        "ja": "「薬を飲む」はマレー語では makan ubat です。minum はせき止めシロップなど液体の薬にだけ使います。",
+        "ja_en": "For 'kusuri wo nomu', Malay says makan ubat. Use minum only for liquid medicine, such as cough syrup."
+       },
+       "fix": "Berapa kali sehari saya perlu makan tablet ini?",
+       "review": "Minum ubat is normal for liquid medicine and some Malaysians say it loosely of any medicine; for tablets makan ubat is the standard idiom."
+      }
+     ]
+    },
+    {
+     "id": "mdc-l06",
+     "kind": "spot",
+     "band": 2,
+     "context": "Telling the doctor about a food allergy",
+     "options": [
+      {
+       "text": "Saya ada alahan di udang.",
+       "meaning": {
+        "en": "alahan terhadap = allergy to; di is only for places.",
+        "ja": "alahan terhadap＝〜へのアレルギー。di は場所だけに使う。",
+        "ja_en": "alahan terhadap = allergy to. di is used only for places."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "\"Di\" is for places. For what you react to, use \"terhadap\": \"Saya ada alahan terhadap udang.\"",
+        "ja": "di は場所に使います。反応する相手には terhadap：Saya ada alahan terhadap udang.",
+        "ja_en": "di is for places. For what you react to, use terhadap: Saya ada alahan terhadap udang."
+       },
+       "fix": "Saya ada alahan terhadap udang."
+      },
+      {
+       "text": "Saya ada alahan terhadap udang.",
+       "meaning": {
+        "en": "udang = prawns; ada alahan terhadap is the clear clinic phrase.",
+        "ja": "udang＝えび。ada alahan terhadap はクリニックで通じる明確な言い方。",
+        "ja_en": "udang = prawns. ada alahan terhadap is the clear expression at a clinic."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya ada alahan terhadap makanan laut bercangkerang, jadi saya tidak makan udang.",
+       "meaning": {
+        "en": "makanan laut bercangkerang = shellfish; seafood with shells, such as prawns and crabs.",
+        "ja": "makanan laut bercangkerang＝甲殻類・貝類。えびやかになど殻のある海産物。",
+        "ja_en": "makanan laut bercangkerang = shellfish. Seafood with shells, such as prawns and crabs."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mdc-l07",
+     "kind": "slip",
+     "band": 3,
+     "context": "Emi calls the clinic",
+     "l1": {
+      "en": "レントゲン comes from Röntgen, who discovered X-rays. Malaysians say \"X-ray\" for the scan and the picture (standard: \"sinar-X\").",
+      "ja": "レントゲンは X 線を発見した Röntgen の名前から来ています。マレーシアでは検査も写真も X-ray と言います（標準語は sinar-X）。",
+      "ja_en": "Rentogen comes from Röntgen, who discovered X-rays. In Malaysia both the test and the picture are X-ray (standard: sinar-X)."
+     },
+     "options": [
+      {
+       "text": "Helo, saya hendak buat temujanji untuk esok.",
+       "meaning": {
+        "en": "untuk esok = for tomorrow; the day the appointment is for.",
+        "ja": "untuk esok＝明日の。予約する日。",
+        "ja_en": "untuk esok = for tomorrow. The day of the appointment."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Adakah Dr Kumar bertugas pada waktu pagi?",
+       "meaning": {
+        "en": "bertugas = on duty, working; the polite way to ask if a doctor is in.",
+        "ja": "bertugas＝勤務している。医者がいるかをていねいに聞く言い方。",
+        "ja_en": "bertugas = on duty. A polite way to ask whether the doctor is in."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Saya juga perlu buat rentogen untuk lutut saya.",
+       "meaning": {
+        "en": "X-ray = a scan of the inside of the body; レントゲン is not Malay.",
+        "ja": "X-ray＝体の中を写す検査。レントゲンはマレー語ではない。",
+        "ja_en": "X-ray = an image of the inside of the body. rentogen is not Malay."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "レントゲン is a scientist's name. Malaysians say \"X-ray\": \"Saya perlu buat X-ray untuk lutut saya.\"",
+        "ja": "レントゲンは科学者の名前です。マレーシアでは X-ray と言います：Saya perlu buat X-ray untuk lutut saya.",
+        "ja_en": "Rentogen is a scientist's name. Malaysians say X-ray: Saya perlu buat X-ray untuk lutut saya."
+       },
+       "fix": "Saya juga perlu buat X-ray untuk lutut saya."
+      },
+      {
+       "text": "Boleh saya guna kad insurans syarikat saya?",
+       "meaning": {
+        "en": "kad insurans = the insurance card; it shows your company's insurer will pay.",
+        "ja": "kad insurans＝保険カード。会社の保険が支払うことを示す。",
+        "ja_en": "kad insurans = insurance card. It shows the company insurance will pay."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Eighteen short items: the reception desk, the doctor, the pharmacy and insurance. Read every explanation, even when you are right.",
+    "ja": "短い問題が18問：受付、医者、薬局、保険。正解のときも、説明は全部読みましょう。",
+    "ja_en": "18 short questions: reception, the doctor, the pharmacy, insurance. Even when you're right, read all the explanations."
+   },
+   "teacher": {
+    "en": "Before the items, ask learners to point and say: \"Sakit di sini.\" \"Saya demam sejak...\" Short, clear sentences help most when you are ill.",
+    "ja": "問題の前に、指さしながら Sakit di sini. Saya demam sejak... と言ってもらいましょう。具合が悪いときは短くはっきりした文がいちばん役立ちます。",
+    "ja_en": "Before the questions, have learners point and say Sakit di sini. Saya demam sejak... When you're ill, short clear sentences help most."
+   },
+   "steps": [
+    {
+     "id": "mdc-l08",
+     "kind": "pair",
+     "band": 2,
+     "context": "The nurse asks how you are",
+     "options": [
+      {
+       "text": "Saya kurang sihat.",
+       "meaning": {
+        "en": "kurang sihat = not very well; ill, without saying exactly how.",
+        "ja": "kurang sihat＝体調がよくない。詳しくは言っていない。",
+        "ja_en": "kurang sihat = not very well. Unwell, without saying exactly how."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya bukan sihat.",
+       "meaning": {
+        "en": "tidak sihat = not well; sihat is an adjective, so it takes tidak.",
+        "ja": "tidak sihat＝元気でない。sihat は形容詞なので tidak を使う。",
+        "ja_en": "tidak sihat = not well. sihat is an adjective, so it takes tidak."
+       },
+       "verdict": "wrong",
+       "error": "negation",
+       "note": {
+        "en": "\"Bukan\" is for nouns. \"Sihat\" is an adjective, so use \"tidak\": \"Saya tidak sihat.\"",
+        "ja": "bukan は名詞に使います。sihat は形容詞なので tidak：Saya tidak sihat.",
+        "ja_en": "bukan is for nouns. sihat is an adjective, so use tidak: Saya tidak sihat."
+       },
+       "fix": "Saya tidak sihat."
+      }
+     ]
+    },
+    {
+     "id": "mdc-l09",
+     "kind": "choice",
+     "band": 3,
+     "context": "Saying how long you've been ill",
+     "prompt": "Doktor: \"Sudah berapa lama?\" Ayat mana yang sesuai?",
+     "options": [
+      {
+       "text": "Sudah tiga hari, Doktor.",
+       "meaning": {
+        "en": "sudah tiga hari = for three days now; sudah + a length of time.",
+        "ja": "sudah tiga hari＝もう3日になる。sudah＋期間。",
+        "ja_en": "sudah tiga hari = it's been 3 days. sudah + length of time."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya kurang sihat sejak hari Jumaat, dan keadaan saya belum bertambah baik.",
+       "meaning": {
+        "en": "belum bertambah baik = has not got better yet; belum means not yet.",
+        "ja": "belum bertambah baik＝まだよくならない。belum は「まだ〜ない」。",
+        "ja_en": "belum bertambah baik = hasn't got better yet. belum means not yet."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Saya sakit pada tiga hari.",
+       "meaning": {
+        "en": "sudah tiga hari = for three days; pada marks a point in time, not a length.",
+        "ja": "sudah tiga hari＝3日間。pada は時点に使い、期間には使わない。",
+        "ja_en": "sudah tiga hari = for 3 days. pada marks a point in time, not a length."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "\"Pada\" marks a point in time (\"pada hari Jumaat\"). For a length, use \"sudah\": \"Saya sudah sakit tiga hari.\"",
+        "ja": "pada は時点に使います（pada hari Jumaat）。期間には sudah：Saya sudah sakit tiga hari.",
+        "ja_en": "pada is for a point in time (pada hari Jumaat). For a length, sudah: Saya sudah sakit tiga hari."
+       },
+       "fix": "Saya sudah sakit tiga hari."
+      }
+     ]
+    },
+    {
+     "id": "mdc-l10",
+     "kind": "pair",
+     "band": 2,
+     "context": "Telling the pharmacist about a side effect",
+     "options": [
+      {
+       "text": "Ubat ini menyebabkan saya mengantuk.",
+       "meaning": {
+        "en": "menyebabkan = causes; meN- + sebab + -kan makes the verb.",
+        "ja": "menyebabkan＝〜を引き起こす。meN-＋sebab＋-kan で動詞になる。",
+        "ja_en": "menyebabkan = to cause. meN- + sebab + -kan makes the verb."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Ubat ini menyebab saya mengantuk.",
+       "meaning": {
+        "en": "menyebabkan = causes; the verb needs -kan at the end.",
+        "ja": "menyebabkan＝引き起こす。動詞には最後に -kan が必要。",
+        "ja_en": "menyebabkan = to cause. The verb needs -kan at the end."
+       },
+       "verdict": "wrong",
+       "error": "affix",
+       "note": {
+        "en": "The verb is \"menyebabkan\", with -kan: \"Ubat ini menyebabkan saya mengantuk.\"",
+        "ja": "動詞は -kan のついた menyebabkan です：Ubat ini menyebabkan saya mengantuk.",
+        "ja_en": "The verb is menyebabkan, with -kan: Ubat ini menyebabkan saya mengantuk."
+       },
+       "fix": "Ubat ini menyebabkan saya mengantuk."
+      }
+     ]
+    },
+    {
+     "id": "mdc-l11",
+     "kind": "spot",
+     "band": 3,
+     "context": "The doctor asks if you have taken anything",
+     "options": [
+      {
+       "text": "Saya akan makan ubat penahan sakit pagi tadi.",
+       "meaning": {
+        "en": "sudah = already, in the past; akan is only for the future.",
+        "ja": "sudah＝もう（過去）。akan は未来だけに使う。",
+        "ja_en": "sudah = already (past). akan is used only for the future."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "\"Akan\" is for the future, but \"pagi tadi\" is past. Use \"sudah\": \"Saya sudah makan ubat penahan sakit pagi tadi.\"",
+        "ja": "akan は未来ですが pagi tadi は過去です。sudah を使います：Saya sudah makan ubat penahan sakit pagi tadi.",
+        "ja_en": "akan is future, but pagi tadi is past. Use sudah: Saya sudah makan ubat penahan sakit pagi tadi."
+       },
+       "fix": "Saya sudah makan ubat penahan sakit pagi tadi."
+      },
+      {
+       "text": "Saya sudah makan ubat penahan sakit pagi tadi.",
+       "meaning": {
+        "en": "ubat penahan sakit = painkiller; sudah shows it is done.",
+        "ja": "ubat penahan sakit＝痛み止め。sudah で済んだことを示す。",
+        "ja_en": "ubat penahan sakit = painkiller. sudah shows it is done."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Pagi tadi saya sudah makan dua biji ubat penahan sakit, tetapi kepala saya masih pening.",
+       "meaning": {
+        "en": "masih pening = still dizzy; masih means still, going on now.",
+        "ja": "masih pening＝まだめまいがする。masih は「まだ（続いている）」。",
+        "ja_en": "masih pening = still dizzy. masih means still (continuing)."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mdc-l12",
+     "kind": "pair",
+     "band": 3,
+     "context": "Asking the clinic about your insurance",
+     "options": [
+      {
+       "text": "Boleh saya buat tuntutan insurans untuk bil ini?",
+       "meaning": {
+        "en": "buat tuntutan = make a claim; tuntutan is the noun.",
+        "ja": "buat tuntutan＝請求をする。tuntutan は名詞。",
+        "ja_en": "buat tuntutan = make a claim. tuntutan is the noun."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Boleh saya buat tuntut insurans untuk bil ini?",
+       "meaning": {
+        "en": "tuntutan = a claim; after buat you need the noun with -an.",
+        "ja": "tuntutan＝請求。buat の後には -an のついた名詞が必要。",
+        "ja_en": "tuntutan = a claim. After buat you need the noun with -an."
+       },
+       "verdict": "wrong",
+       "error": "affix",
+       "note": {
+        "en": "\"Tuntut\" is the verb root. After \"buat\", use the noun: \"buat tuntutan\" (or the verb \"menuntut\").",
+        "ja": "tuntut は動詞の語根です。buat の後は名詞：buat tuntutan（または動詞 menuntut）。",
+        "ja_en": "tuntut is the verb root. After buat, the noun: buat tuntutan (or the verb menuntut)."
+       },
+       "fix": "Boleh saya buat tuntutan insurans untuk bil ini?"
+      }
+     ]
+    },
+    {
+     "id": "mdc-l13",
+     "kind": "slip",
+     "band": 2,
+     "context": "Emi messages her manager, Puan Priya",
+     "l1": {
+      "en": "Japanese に covers both places and people (病院に行く, 課長に送る). Malay splits it: \"ke\" for places, \"kepada\" for people.",
+      "ja": "日本語の「に」は場所にも人にも使います（病院に行く、課長に送る）。マレー語では分かれます：場所は ke、人は kepada。",
+      "ja_en": "Japanese 'ni' is used for both places and people (go to hospital, send to manager). Malay splits it: ke for places, kepada for people."
+     },
+     "options": [
+      {
+       "text": "Selamat pagi, Puan Priya. Maaf, saya kurang sihat hari ini.",
+       "meaning": {
+        "en": "Maaf = sorry; a polite way to open bad news to a manager.",
+        "ja": "Maaf＝すみません。上司に悪い知らせを伝えるていねいな始め方。",
+        "ja_en": "Maaf = sorry. A polite way to begin bad news to a manager."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Doktor beri saya MC selama dua hari.",
+       "meaning": {
+        "en": "MC = a medical certificate; selama dua hari = for two days.",
+        "ja": "MC＝診断書（病欠証明）。selama dua hari＝2日間。",
+        "ja_en": "MC = medical certificate (sick leave proof). selama dua hari = for 2 days."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Nanti saya hantar gambar MC ke Puan.",
+       "meaning": {
+        "en": "kepada Puan = to you (a person); ke is for places.",
+        "ja": "kepada Puan＝あなた（人）に。ke は場所に使う。",
+        "ja_en": "kepada Puan = to you (a person). ke is for places."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "\"Ke\" is for places. To a person, use \"kepada\": \"Nanti saya hantar gambar MC kepada Puan.\"",
+        "ja": "ke は場所に使います。人には kepada：Nanti saya hantar gambar MC kepada Puan.",
+        "ja_en": "ke is for places. To a person, kepada: Nanti saya hantar gambar MC kepada Puan."
+       },
+       "fix": "Nanti saya hantar gambar MC kepada Puan.",
+       "review": "Ke (or kat) before a person is common in casual speech; standard Malay uses kepada for people."
+      },
+      {
+       "text": "Saya akan semak e-mel pada waktu petang.",
+       "meaning": {
+        "en": "akan semak = will check; akan for what you plan to do.",
+        "ja": "akan semak＝確認するつもり。akan はこれからすることに。",
+        "ja_en": "akan semak = will check. akan is for what you will do."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ]
+    },
+    {
+     "id": "mdc-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "Asking to see a skin specialist",
+     "prompt": "Anda mahu berjumpa doktor kulit. Ayat mana yang sesuai?",
+     "options": [
+      {
+       "text": "Boleh saya jumpa doktor kulit minggu ini?",
+       "meaning": {
+        "en": "doktor kulit = a skin doctor; the main noun comes first.",
+        "ja": "doktor kulit＝皮膚科の医者。中心の名詞が先に来る。",
+        "ja_en": "doktor kulit = skin doctor. The main noun comes first."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya hendak berjumpa pakar kulit. Adakah saya perlukan surat rujukan daripada doktor klinik?",
+       "meaning": {
+        "en": "surat rujukan = a referral letter; specialists often ask for one.",
+        "ja": "surat rujukan＝紹介状。専門医はよく求める。",
+        "ja_en": "surat rujukan = referral letter. Specialists often ask for one."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Boleh saya jumpa kulit doktor minggu ini?",
+       "meaning": {
+        "en": "doktor kulit = skin doctor; kulit doktor means the doctor's skin.",
+        "ja": "doktor kulit＝皮膚科医。kulit doktor は「医者の皮膚」になる。",
+        "ja_en": "doktor kulit = dermatologist. kulit doktor means 'the doctor's skin'."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "The main noun comes first: \"doktor kulit\". \"Kulit doktor\" means the doctor's skin.",
+        "ja": "中心の名詞が先です：doktor kulit。kulit doktor は「医者の皮膚」という意味になります。",
+        "ja_en": "The main noun comes first: doktor kulit. kulit doktor means 'the doctor's skin'."
+       },
+       "fix": "Boleh saya jumpa doktor kulit minggu ini?"
+      }
+     ]
+    },
+    {
+     "id": "mdc-l15",
+     "kind": "pair",
+     "band": 2,
+     "context": "Checking the dose with the pharmacist",
+     "options": [
+      {
+       "text": "Saya perlu makan dua biji tablet setiap kali?",
+       "meaning": {
+        "en": "dua biji tablet = two tablets; number + biji + noun, no doubling.",
+        "ja": "dua biji tablet＝錠剤2錠。数＋biji＋名詞で、重ねない。",
+        "ja_en": "dua biji tablet = 2 tablets. Number + biji + noun, no doubling."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya perlu makan dua biji tablet-tablet setiap kali?",
+       "meaning": {
+        "en": "dua biji tablet = two tablets; the number already shows more than one.",
+        "ja": "dua biji tablet＝錠剤2錠。数がすでに複数を示している。",
+        "ja_en": "dua biji tablet = 2 tablets. The number already shows it's more than one."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "With a number, don't double the noun: \"dua biji tablet\", not \"tablet-tablet\".",
+        "ja": "数があるときは名詞を重ねません：tablet-tablet ではなく dua biji tablet。",
+        "ja_en": "With a number, don't double the noun: dua biji tablet, not tablet-tablet."
+       },
+       "fix": "Saya perlu makan dua biji tablet setiap kali?"
+      }
+     ]
+    },
+    {
+     "id": "mdc-l16",
+     "kind": "spot",
+     "band": 3,
+     "context": "Telling the doctor about a blood test at another clinic",
+     "options": [
+      {
+       "text": "Darah saya sudah ambil semalam di klinik lain.",
+       "meaning": {
+        "en": "sudah diambil = has been taken; the blood is taken, so di- is needed.",
+        "ja": "sudah diambil＝もう採られた。血は「採られる」側なので di- が必要。",
+        "ja_en": "sudah diambil = has already been taken. Blood is the one taken, so di- is needed."
+       },
+       "verdict": "wrong",
+       "error": "passive",
+       "note": {
+        "en": "The blood does not take; it is taken. Use the passive: \"Darah saya sudah diambil semalam.\"",
+        "ja": "血が採るのではなく、採られます。受け身にします：Darah saya sudah diambil semalam.",
+        "ja_en": "The blood doesn't take, it is taken. Use the passive: Darah saya sudah diambil semalam."
+       },
+       "fix": "Darah saya sudah diambil semalam di klinik lain.",
+       "review": "Casual speech sometimes drops di- (barang dah hantar); standard Malay needs diambil."
+      },
+      {
+       "text": "Darah saya sudah diambil semalam di klinik lain.",
+       "meaning": {
+        "en": "diambil = was taken; di- + ambil for the passive.",
+        "ja": "diambil＝採られた。di-＋ambil で受け身。",
+        "ja_en": "diambil = was taken. di- + ambil makes the passive."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Semalam klinik lain sudah mengambil sampel darah saya.",
+       "meaning": {
+        "en": "mengambil = took; the active verb, with the clinic as the doer.",
+        "ja": "mengambil＝採った。クリニックを主語にした能動の動詞。",
+        "ja_en": "mengambil = took. Active verb with the clinic as the subject."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mdc-l17",
+     "kind": "pair",
+     "band": 3,
+     "context": "The doctor suggests antibiotics, but you'd rather not",
+     "options": [
+      {
+       "text": "Adakah saya betul-betul perlukan antibiotik? Kalau tidak perlu, saya lebih suka tidak mengambilnya.",
+       "meaning": {
+        "en": "lebih suka tidak = would rather not; a question first keeps it polite.",
+        "ja": "lebih suka tidak＝できれば〜したくない。先に質問するとていねい。",
+        "ja_en": "lebih suka tidak = would rather not. Asking a question first keeps it polite."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Saya tidak mahu antibiotik. Beri saya ubat lain.",
+       "meaning": {
+        "en": "Beri saya = give me; correct Malay, but an order to a doctor.",
+        "ja": "Beri saya＝ください（命令）。正しいが、医者への命令になる。",
+        "ja_en": "Beri saya = give me. Correct Malay, but an order to the doctor."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but an order. Ask first: \"Adakah saya betul-betul perlukan antibiotik?\"",
+        "ja": "正しいですが命令です。まず聞きましょう：Adakah saya betul-betul perlukan antibiotik?",
+        "ja_en": "Correct but an order. Ask first: Adakah saya betul-betul perlukan antibiotik?"
+       },
+       "fix": "Adakah saya betul-betul perlukan antibiotik? Kalau tidak perlu, saya lebih suka tidak mengambilnya."
+      }
+     ]
+    },
+    {
+     "id": "mdc-l18",
+     "kind": "slip",
+     "band": 3,
+     "context": "Emi tells a colleague about her son",
+     "l1": {
+      "en": "Japanese marks every passive on the verb (〜られる), so learners add di- and oleh saya. With saya, Malay keeps the root: \"Dia saya bawa.\"",
+      "ja": "日本語は受け身をいつも動詞（〜られる）で表すので、di- と oleh saya をつけがちです。saya のときマレー語は語根のまま：Dia saya bawa。",
+      "ja_en": "Japanese always marks the passive on the verb (-rareru), so learners add di- and oleh saya. With saya, Malay keeps the root: Dia saya bawa."
+     },
+     "options": [
+      {
+       "text": "Anak lelaki saya jatuh dari basikal pada hari Ahad.",
+       "meaning": {
+        "en": "jatuh dari basikal = fell off his bike; dari marks where from.",
+        "ja": "jatuh dari basikal＝自転車から落ちた。dari は「〜から」。",
+        "ja_en": "jatuh dari basikal = fell off the bike. dari marks where from."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Tangannya patah.",
+       "meaning": {
+        "en": "patah = broken (of a bone); -nya = his.",
+        "ja": "patah＝（骨が）折れた。-nya＝彼の。",
+        "ja_en": "patah = broken (bone). -nya = his."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Dia dibawa oleh saya ke hospital.",
+       "meaning": {
+        "en": "Dia saya bawa = I took him; with saya, the passive verb stays root.",
+        "ja": "Dia saya bawa＝彼を私が連れて行った。saya の受け身は動詞が語根のまま。",
+        "ja_en": "Dia saya bawa = I took him. In a passive with saya, the verb stays as the root."
+       },
+       "verdict": "wrong",
+       "error": "passive",
+       "note": {
+        "en": "With saya, don't use di- … oleh saya. Say \"Dia saya bawa ke hospital\" or simply \"Saya bawa dia ke hospital.\"",
+        "ja": "saya のときは di-…oleh saya を使いません。Dia saya bawa ke hospital、または Saya bawa dia ke hospital と言います。",
+        "ja_en": "With saya, don't use di-…oleh saya. Say Dia saya bawa ke hospital, or Saya bawa dia ke hospital."
+       },
+       "fix": "Saya bawa dia ke hospital.",
+       "review": "Tatabahasa Dewan rejects di- + oleh saya, but some speakers use it."
+      },
+      {
+       "text": "Dia tidak apa-apa, tetapi dia agak bosan.",
+       "meaning": {
+        "en": "tidak apa-apa = fine, nothing serious; agak bosan = rather bored.",
+        "ja": "tidak apa-apa＝大丈夫、大したことない。agak bosan＝ちょっと退屈。",
+        "ja_en": "tidak apa-apa = fine, nothing serious. agak bosan = a bit bored."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ]
+    },
+    {
+     "id": "mdc-l19",
+     "kind": "choice",
+     "band": 4,
+     "context": "Calling the insurer about a hospital bill",
+     "prompt": "Anda menelefon syarikat insurans tentang bil hospital. Ayat mana yang sesuai?",
+     "options": [
+      {
+       "text": "Bagaimana saya boleh buat tuntutan untuk bil ini?",
+       "meaning": {
+        "en": "buat tuntutan = make a claim; a plain, clear question.",
+        "ja": "buat tuntutan＝請求をする。シンプルで明確な質問。",
+        "ja_en": "buat tuntutan = make a claim. A plain, clear question."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Boleh Puan beritahu dokumen apa yang perlu saya hantar untuk tuntutan ini?",
+       "meaning": {
+        "en": "perlu saya hantar = I need to send; saya + root in the passive.",
+        "ja": "perlu saya hantar＝私が送る必要がある。受け身で saya＋語根。",
+        "ja_en": "perlu saya hantar = I need to send. Passive with saya + root."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Sebelum saya meneruskan rawatan ini, bolehkah Puan sahkan sama ada ia dilindungi, dan berapakah had perlindungannya?",
+       "meaning": {
+        "en": "had perlindungan = the coverage limit; asking before treatment avoids a surprise bill.",
+        "ja": "had perlindungan＝補償限度額。治療前に聞けば想定外の請求を避けられる。",
+        "ja_en": "had perlindungan = coverage limit. Asking before treatment avoids an unexpected bill."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Bagaimana saya boleh buat tuntutan asuransi untuk bil ini?",
+       "meaning": {
+        "en": "insurans = insurance in Malaysia; asuransi is the Indonesian word.",
+        "ja": "insurans＝マレーシアでの「保険」。asuransi はインドネシア語。",
+        "ja_en": "insurans = insurance in Malaysia. asuransi is Indonesian."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "\"Asuransi\" is Indonesian. In Malaysia say \"insurans\": \"buat tuntutan insurans\".",
+        "ja": "asuransi はインドネシア語です。マレーシアでは insurans：buat tuntutan insurans。",
+        "ja_en": "asuransi is Indonesian. In Malaysia say insurans: buat tuntutan insurans."
+       },
+       "fix": "Bagaimana saya boleh buat tuntutan insurans untuk bil ini?"
+      }
+     ]
+    },
+    {
+     "id": "mdc-l20",
+     "kind": "pair",
+     "band": 2,
+     "context": "The nurse asks if you have medicine at home",
+     "options": [
+      {
+       "text": "Saya ada banyak ubat selsema di rumah.",
+       "meaning": {
+        "en": "banyak ubat = a lot of medicine; banyak already means many, so no doubling.",
+        "ja": "banyak ubat＝たくさんの薬。banyak が「多い」を表すので重ねない。",
+        "ja_en": "banyak ubat = lots of medicine. banyak already means many, so no doubling."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya ada banyak ubat-ubat selsema di rumah.",
+       "meaning": {
+        "en": "banyak ubat = a lot of medicine; don't double after banyak.",
+        "ja": "banyak ubat＝たくさんの薬。banyak の後は重ねない。",
+        "ja_en": "banyak ubat = lots of medicine. Don't double after banyak."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "After \"banyak\", don't double the noun: \"banyak ubat\", not \"banyak ubat-ubat\".",
+        "ja": "banyak の後は名詞を重ねません：banyak ubat-ubat ではなく banyak ubat。",
+        "ja_en": "After banyak, don't double the noun: banyak ubat, not banyak ubat-ubat."
+       },
+       "fix": "Saya ada banyak ubat selsema di rumah."
+      }
+     ]
+    },
+    {
+     "id": "mdc-l21",
+     "kind": "spot",
+     "band": 3,
+     "context": "The pharmacist asks if you take anything else",
+     "options": [
+      {
+       "text": "Saya setiap pagi vitamin makan.",
+       "meaning": {
+        "en": "makan vitamin = take vitamins; in Malay the verb comes before the object.",
+        "ja": "makan vitamin＝ビタミンを飲む。マレー語では動詞が目的語の前。",
+        "ja_en": "makan vitamin = take vitamins. In Malay the verb comes before the object."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "The verb goes before the object, not at the end: \"Saya makan vitamin setiap pagi.\"",
+        "ja": "動詞は文末ではなく目的語の前に置きます：Saya makan vitamin setiap pagi.",
+        "ja_en": "The verb goes before the object, not at the end: Saya makan vitamin setiap pagi."
+       },
+       "fix": "Saya makan vitamin setiap pagi."
+      },
+      {
+       "text": "Saya makan vitamin setiap pagi.",
+       "meaning": {
+        "en": "setiap pagi = every morning; it can go at the end or the start.",
+        "ja": "setiap pagi＝毎朝。文末にも文頭にも置ける。",
+        "ja_en": "setiap pagi = every morning. Can go at the end or the start."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Cuma sebiji vitamin D setiap pagi, itu sahaja.",
+       "meaning": {
+        "en": "itu sahaja = that's all; a short, natural answer to the pharmacist.",
+        "ja": "itu sahaja＝それだけです。薬剤師への短く自然な答え。",
+        "ja_en": "itu sahaja = that's all. A short, natural answer to the pharmacist."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mdc-l22",
+     "kind": "pair",
+     "band": 3,
+     "context": "Telling HR when you'll be back (today is Monday)",
+     "options": [
+      {
+       "text": "Saya akan masuk kerja semula pada hari Khamis.",
+       "meaning": {
+        "en": "akan masuk kerja semula = will be back at work; akan for the future.",
+        "ja": "akan masuk kerja semula＝仕事に戻る予定。未来には akan。",
+        "ja_en": "akan masuk kerja semula = will return to work. akan for the future."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya sudah masuk kerja semula pada hari Khamis.",
+       "meaning": {
+        "en": "akan = will; Thursday is still ahead, so sudah does not fit.",
+        "ja": "akan＝〜する予定。木曜はまだ先なので sudah は合わない。",
+        "ja_en": "akan = will. Thursday is still ahead, so sudah doesn't fit."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "Thursday is in the future, so use \"akan\", not \"sudah\": \"Saya akan masuk kerja semula pada hari Khamis.\"",
+        "ja": "木曜日は未来なので sudah ではなく akan：Saya akan masuk kerja semula pada hari Khamis.",
+        "ja_en": "Thursday is future, so akan not sudah: Saya akan masuk kerja semula pada hari Khamis."
+       },
+       "fix": "Saya akan masuk kerja semula pada hari Khamis."
+      }
+     ]
+    },
+    {
+     "id": "mdc-l23",
+     "kind": "slip",
+     "band": 2,
+     "context": "Emi asks the pharmacist for cough medicine",
+     "l1": {
+      "en": "Many Japanese apps and books teach Indonesian, where 薬局 is \"apotek\". Malaysian Malay uses \"farmasi\".",
+      "ja": "日本のアプリや本の多くはインドネシア語を教えており、「薬局」は apotek です。マレーシアのマレー語では farmasi を使います。",
+      "ja_en": "Many Japanese apps and books teach Indonesian, where 'pharmacy' is apotek. Malaysian Malay uses farmasi."
+     },
+     "options": [
+      {
+       "text": "Helo, saya perlukan ubat untuk batuk kering.",
+       "meaning": {
+        "en": "batuk kering = a dry cough; untuk = for.",
+        "ja": "batuk kering＝から咳。untuk＝〜のための。",
+        "ja_en": "batuk kering = dry cough. untuk = for."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Ubat ini untuk saya dan suami saya.",
+       "meaning": {
+        "en": "untuk saya dan suami saya = for me and my husband.",
+        "ja": "untuk saya dan suami saya＝私と夫のため。",
+        "ja_en": "untuk saya dan suami saya = for me and my husband."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya sudah pergi ke apotek lain, tetapi ubat itu habis.",
+       "meaning": {
+        "en": "farmasi = pharmacy in Malaysia; apotek is the Indonesian word.",
+        "ja": "farmasi＝マレーシアでの「薬局」。apotek はインドネシア語。",
+        "ja_en": "farmasi = pharmacy in Malaysia. apotek is Indonesian."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "\"Apotek\" is Indonesian. In Malaysia say \"farmasi\": \"Saya sudah pergi ke farmasi lain.\"",
+        "ja": "apotek はインドネシア語です。マレーシアでは farmasi：Saya sudah pergi ke farmasi lain.",
+        "ja_en": "apotek is Indonesian. In Malaysia say farmasi: Saya sudah pergi ke farmasi lain."
+       },
+       "fix": "Saya sudah pergi ke farmasi lain, tetapi ubat itu habis."
+      },
+      {
+       "text": "Adakah ubat ini selamat dimakan bersama ubat lain?",
+       "meaning": {
+        "en": "selamat dimakan = safe to take; dimakan is the passive of makan.",
+        "ja": "selamat dimakan＝飲んでも安全。dimakan は makan の受け身。",
+        "ja_en": "selamat dimakan = safe to take. dimakan is the passive of makan."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mdc-l24",
+     "kind": "choice",
+     "band": 3,
+     "context": "The clinic calls to move your appointment",
+     "prompt": "Klinik mahu menukar masa temujanji anda. Ayat mana yang sesuai?",
+     "options": [
+      {
+       "text": "Baik, tidak apa. Pukul berapa yang kosong?",
+       "meaning": {
+        "en": "yang kosong = that is free; asking for another slot.",
+        "ja": "yang kosong＝空いている。別の時間を聞いている。",
+        "ja_en": "yang kosong = that is free. Asking for another time slot."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Tidak mengapa. Boleh kita tukar ke lewat petang, selepas pukul empat?",
+       "meaning": {
+        "en": "Boleh kita tukar = could we change; you accept and suggest a time.",
+        "ja": "Boleh kita tukar＝変えてもいいですか。受け入れて時間を提案する。",
+        "ja_en": "Boleh kita tukar = could we change. You accept and propose a time."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Tidak boleh. Awak patut ikut masa yang awak beri kepada saya.",
+       "meaning": {
+        "en": "Awak patut = you should; correct Malay, but it blames the clinic.",
+        "ja": "Awak patut＝あなたは〜すべき。正しいが、クリニックを責めている。",
+        "ja_en": "Awak patut = you should. Correct Malay, but it blames the clinic."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it blames them. Accept and suggest a time: \"Boleh kita tukar ke lewat petang?\"",
+        "ja": "正しいですが相手を責めています。受け入れて時間を提案しましょう：Boleh kita tukar ke lewat petang?",
+        "ja_en": "Correct but it blames them. Accept and propose a time: Boleh kita tukar ke lewat petang?"
+       },
+       "fix": "Tidak mengapa. Boleh kita tukar ke lewat petang, selepas pukul empat?"
+      }
+     ]
+    },
+    {
+     "id": "mdc-l25",
+     "kind": "pair",
+     "band": 4,
+     "context": "The doctor explains your blood test results",
+     "options": [
+      {
+       "text": "Maaf, Doktor, boleh terangkan dengan lebih mudah? Saya mahu pastikan saya faham maksudnya.",
+       "meaning": {
+        "en": "dengan lebih mudah = more simply; the reason makes the request warm.",
+        "ja": "dengan lebih mudah＝もっとわかりやすく。理由を添えると感じのよい依頼になる。",
+        "ja_en": "dengan lebih mudah = more simply. Adding a reason makes it a warm request."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Saya tidak faham. Cakap dengan bahasa yang senang.",
+       "meaning": {
+        "en": "Cakap … = speak …; correct Malay, but a bare order to the doctor.",
+        "ja": "Cakap …＝〜で話して。正しいが、医者へのむき出しの命令。",
+        "ja_en": "Cakap … = speak … Correct Malay, but a bare order to the doctor."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but a bare order. Ask: \"Maaf, Doktor, boleh terangkan dengan lebih mudah?\"",
+        "ja": "正しいですが命令です。頼みましょう：Maaf, Doktor, boleh terangkan dengan lebih mudah?",
+        "ja_en": "Correct but a bare order. Ask: Maaf, Doktor, boleh terangkan dengan lebih mudah?"
+       },
+       "fix": "Maaf, Doktor, boleh terangkan dengan lebih mudah? Saya mahu pastikan saya faham maksudnya."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now speak for longer: a visit to the doctor and a call to your insurer. Use the questions as a guide.",
+    "ja": "今度は長めに話しましょう：医者の診察と保険会社への電話です。質問を手がかりにしましょう。",
+    "ja_en": "Now speak longer. A doctor's visit and a call to the insurance company. Use the questions as clues."
+   },
+   "teacher": {
+    "en": "Pairs: the doctor asks \"Sudah berapa lama?\" and \"Ada alahan?\" every time. The patient must answer with \"sejak\" or \"sudah\".",
+    "ja": "ペアで、医者役は毎回 Sudah berapa lama? と Ada alahan? を聞きます。患者役は sejak か sudah を使って答えます。",
+    "ja_en": "In pairs, the doctor role always asks Sudah berapa lama? and Ada alahan? The patient must answer using sejak or sudah."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "mdc-f1",
+     "band": 3,
+     "task": {
+      "en": "See the doctor: you have a headache, a sore throat and a fever. Describe them, say how long, mention an allergy and ask for an MC.",
+      "ja": "医者に診てもらいましょう。頭痛、のどの痛み、熱があります。症状と期間を説明し、アレルギーを伝え、MC を頼みます。",
+      "ja_en": "See the doctor. You have a headache, a sore throat and a fever. Describe them, say how long, mention an allergy, and ask for an MC."
+     },
+     "questions": [
+      "Bagaimanakah anda menerangkan setiap simptom?",
+      "Bagaimanakah anda memberitahu sudah berapa lama anda sakit?",
+      "Apakah yang anda katakan tentang alahan dan kerja?"
+     ],
+     "phrases": [
+      "Saya ... sejak ...",
+      "Sudah ... hari.",
+      "... sakit bila saya ...",
+      "... semakin teruk pada ...",
+      "Saya ada alahan terhadap ...",
+      "Boleh saya dapatkan MC untuk ...?"
+     ],
+     "models": {
+      "2": "Saya sakit kepala dan sakit tekak. Saya demam sejak hari Selasa. Tekak saya sakit bila saya menelan. Saya ada alahan terhadap penisilin. Boleh saya dapatkan MC untuk hari ini?",
+      "3": "Saya sakit kepala dan sakit tekak sejak hari Selasa, dan malam tadi suhu badan saya 38 darjah. Tekak saya sakit bila saya menelan, dan sakit kepala saya semakin teruk pada waktu petang. Saya ada alahan terhadap penisilin. Boleh saya dapatkan MC untuk hari ini dan esok?",
+      "4": "Mula-mula tekak saya sakit pada hari Selasa, dan sejak semalam kepala saya berdenyut-denyut dan saya demam, paling tinggi 38.5 darjah. Sakit bila saya menelan, dan sakit kepala saya bertambah teruk pada waktu petang. Untuk makluman Doktor, saya ada alahan terhadap penisilin. Kalau tidak perlu, saya lebih suka tidak mengambil ubat yang terlalu kuat. Boleh saya dapatkan MC selama dua hari? Saya ada mesyuarat penting pada hari Jumaat, jadi saya harap dapat kembali bekerja sebelum itu."
+     }
+    },
+    {
+     "id": "mdc-f2",
+     "kind": "spot",
+     "band": 3,
+     "context": "Asking the pharmacist to explain the label",
+     "options": [
+      {
+       "text": "Boleh Puan terang cara makan ubat ini?",
+       "meaning": {
+        "en": "terangkan = explain; terang alone is an adjective (bright, clear).",
+        "ja": "terangkan＝説明する。terang だけでは形容詞（明るい、はっきりした）。",
+        "ja_en": "terangkan = to explain. terang alone is an adjective (bright, clear)."
+       },
+       "verdict": "wrong",
+       "error": "affix",
+       "note": {
+        "en": "\"Terang\" is an adjective. The verb needs -kan: \"Boleh Puan terangkan cara makan ubat ini?\"",
+        "ja": "terang は形容詞です。動詞には -kan が必要：Boleh Puan terangkan cara makan ubat ini?",
+        "ja_en": "terang is an adjective. The verb needs -kan: Boleh Puan terangkan cara makan ubat ini?"
+       },
+       "fix": "Boleh Puan terangkan cara makan ubat ini?"
+      },
+      {
+       "text": "Boleh Puan terangkan cara makan ubat ini?",
+       "meaning": {
+        "en": "cara makan ubat = how to take the medicine; terangkan = explain it.",
+        "ja": "cara makan ubat＝薬の飲み方。terangkan＝説明する。",
+        "ja_en": "cara makan ubat = how to take the medicine. terangkan = explain."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Maaf, boleh Puan terangkan sekali lagi bila saya perlu makan ubat ini?",
+       "meaning": {
+        "en": "sekali lagi = once more; maaf softens asking twice.",
+        "ja": "sekali lagi＝もう一度。maaf で二度聞くことをやわらげる。",
+        "ja_en": "sekali lagi = once more. maaf softens asking a second time."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "mdc-f3",
+     "band": 4,
+     "task": {
+      "en": "Call your insurer: a hospital stay cost RM4,800 and you're not sure what is covered. Find out what is covered, how to claim and by when.",
+      "ja": "保険会社に電話しましょう。入院費が RM4,800 かかり、何が補償されるかわかりません。補償範囲、請求方法、期限を確認します。",
+      "ja_en": "Phone your insurance company. A hospital stay cost RM4,800 and you don't know what's covered. Find out what's covered, how to claim, and the deadline."
+     },
+     "questions": [
+      "Bagaimanakah anda menerangkan apa yang berlaku dan berapa yang anda bayar?",
+      "Apakah yang anda tanya tentang perlindungan insurans?",
+      "Bagaimanakah anda menyemak langkah-langkahnya dan tarikh akhir?"
+     ],
+     "phrases": [
+      "Saya menelefon tentang tuntutan untuk...",
+      "Boleh Puan beritahu sama ada ... dilindungi?",
+      "Sehingga berapa jumlahnya?",
+      "Apakah dokumen yang perlu saya hantar?",
+      "Untuk kepastian, saya perlu ... sebelum ..."
+     ],
+     "models": {
+      "2": "Helo, saya menelefon tentang bil hospital. Saya duduk di hospital dua malam dan bayar RM4,800. Adakah bil ini dilindungi? Apakah dokumen yang perlu saya hantar? Bila tarikh akhirnya?",
+      "3": "Helo, saya menelefon tentang tuntutan untuk rawatan di hospital. Minggu lepas saya dimasukkan ke wad selama dua malam, dan bilnya RM4,800. Boleh Puan beritahu sama ada bilik dan ujian dilindungi? Apakah dokumen yang perlu saya hantar? Untuk kepastian, saya perlu hantar semuanya dalam masa tiga puluh hari, betul?",
+      "4": "Selamat pagi. Saya ingin mendapatkan nasihat tentang satu tuntutan. Minggu lepas saya dimasukkan ke wad selama dua malam kerana denggi, dan jumlah bil akhir ialah RM4,800, yang sudah saya bayar dengan kad. Boleh Puan beritahu sama ada keseluruhan jumlah itu dilindungi, atau hanya bilik sehingga had tertentu? Selain itu, apakah dokumen yang diperlukan: bil terperinci, laporan perubatan daripada hospital, atau surat daripada majikan saya? Akhir sekali, untuk kepastian, bilakah tarikh akhir untuk menghantar tuntutan ini?"
+     }
+    },
+    {
+     "id": "mdc-f4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Looking for the pharmacy in a mall",
+     "options": [
+      {
+       "text": "Maaf, saya hendak pergi di farmasi.",
+       "meaning": {
+        "en": "ke farmasi = to the pharmacy; ke for going somewhere, di for being there.",
+        "ja": "ke farmasi＝薬局へ。行き先は ke、いる場所は di。",
+        "ja_en": "ke farmasi = to the pharmacy. ke for going somewhere, di for being there."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Going somewhere takes \"ke\", not \"di\": \"Saya hendak pergi ke farmasi.\"",
+        "ja": "行き先には di ではなく ke を使います：Saya hendak pergi ke farmasi.",
+        "ja_en": "A destination takes ke, not di: Saya hendak pergi ke farmasi."
+       },
+       "fix": "Maaf, saya hendak pergi ke farmasi."
+      },
+      {
+       "text": "Maaf, saya hendak pergi ke farmasi.",
+       "meaning": {
+        "en": "pergi ke = go to; ke marks where you are going.",
+        "ja": "pergi ke＝〜へ行く。ke は行き先を示す。",
+        "ja_en": "pergi ke = go to. ke marks the destination."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Maaf, ada farmasi di pusat beli-belah ini?",
+       "meaning": {
+        "en": "ada … di = is there … in; di marks where it is.",
+        "ja": "ada … di＝〜に…がありますか。di はある場所を示す。",
+        "ja_en": "ada … di = is there … in. di marks where it is."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "Look back at today's rules, then do the five-item exit check.",
+    "ja": "今日のルールを振り返り、5問の確認テストをしましょう。",
+    "ja_en": "Look back at today's rules, then do the five-question check test."
+   },
+   "teacher": {
+    "en": "Go back to the answers from the warm-up. Ask each learner for one sentence that solves their problem: a symptom, how long, or the medicine.",
+    "ja": "ウォームアップの答えに戻り、一人ずつ自分の課題を解決する文を1つ言ってもらいましょう：症状、期間、または薬。",
+    "ja_en": "Go back to the warm-up answers and have each person say one sentence that solves their problem: symptoms, how long, or medicine."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "mdc-m2",
+     "title": {
+      "en": "Today's five rules",
+      "ja": "今日の5つのルール",
+      "ja_en": "Today's five rules"
+     },
+     "points": [
+      {
+       "en": "How long: \"sejak hari Isnin\" (a start), \"sudah tiga hari\" (a length), not \"pada tiga hari\".",
+       "ja": "期間：sejak hari Isnin（始まり）、sudah tiga hari（長さ）。pada tiga hari ではない。",
+       "ja_en": "How long: sejak hari Isnin (start), sudah tiga hari (length). Not pada tiga hari."
+      },
+      {
+       "en": "Time and \"not\": sudah for the past, akan for the future, pernah only for \"ever\"; tidak with adjectives, bukan with nouns.",
+       "ja": "時と否定：過去は sudah、未来は akan、pernah は「〜したことがある」だけ。形容詞には tidak、名詞には bukan。",
+       "ja_en": "Time and negation: sudah past, akan future, pernah only for 'have ever'. tidak with adjectives, bukan with nouns."
+      },
+      {
+       "en": "Medicine: \"makan ubat\", \"dua biji tablet\" (no doubling after a number or banyak), \"alahan terhadap\".",
+       "ja": "薬：makan ubat、dua biji tablet（数や banyak の後は重ねない）、alahan terhadap。",
+       "ja_en": "Medicine: makan ubat, dua biji tablet (no doubling after a number or banyak), alahan terhadap."
+      },
+      {
+       "en": "Order and small words: \"batuk teruk\", \"doktor kulit\"; \"ke\" for places, \"kepada\" for people; \"terangkan\", \"tuntutan\".",
+       "ja": "語順と小さな語：batuk teruk、doktor kulit。場所は ke、人は kepada。terangkan、tuntutan。",
+       "ja_en": "Word order and small words: batuk teruk, doktor kulit. ke for places, kepada for people. terangkan, tuntutan."
+      },
+      {
+       "en": "Malaysian words: farmasi, insurans, X-ray. Ask, don't order: \"Boleh saya jumpa doktor lebih awal sedikit?\"",
+       "ja": "マレーシアの言葉：farmasi、insurans、X-ray。命令せずに頼む：Boleh saya jumpa doktor lebih awal sedikit?",
+       "ja_en": "Malaysian words: farmasi, insurans, X-ray. Ask, don't order: Boleh saya jumpa doktor lebih awal sedikit?"
+      }
+     ]
+    },
+    {
+     "id": "mdc-e1",
+     "kind": "pair",
+     "band": 2,
+     "context": "The doctor asks if you still have a fever",
+     "options": [
+      {
+       "text": "Tidak, saya tidak demam lagi.",
+       "meaning": {
+        "en": "tidak … lagi = no longer; tidak goes with the verb demam.",
+        "ja": "tidak … lagi＝もう〜ない。動詞 demam には tidak。",
+        "ja_en": "tidak … lagi = no longer. The verb demam takes tidak."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Tidak, saya bukan demam lagi.",
+       "meaning": {
+        "en": "tidak demam = no fever; demam is used as a verb here, so it takes tidak.",
+        "ja": "tidak demam＝熱がない。ここで demam は動詞なので tidak。",
+        "ja_en": "tidak demam = no fever. demam is a verb here, so it takes tidak."
+       },
+       "verdict": "wrong",
+       "error": "negation",
+       "note": {
+        "en": "Here \"demam\" means \"have a fever\", a verb, so use \"tidak\": \"Saya tidak demam lagi.\"",
+        "ja": "ここの demam は「熱がある」という動詞なので tidak：Saya tidak demam lagi.",
+        "ja_en": "Here demam means 'have a fever', a verb, so tidak: Saya tidak demam lagi."
+       },
+       "fix": "Tidak, saya tidak demam lagi."
+      }
+     ]
+    },
+    {
+     "id": "mdc-e2",
+     "kind": "pair",
+     "band": 2,
+     "context": "Repeating the pharmacist's instructions",
+     "options": [
+      {
+       "text": "Jadi, saya makan dua biji selepas makan malam?",
+       "meaning": {
+        "en": "makan dua biji = take two (tablets); biji counts tablets.",
+        "ja": "makan dua biji＝2錠飲む。biji は錠剤を数える。",
+        "ja_en": "makan dua biji = take 2 (tablets). biji counts tablets."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Jadi, saya minum dua biji selepas makan malam?",
+       "meaning": {
+        "en": "makan = the verb for tablets; minum is for liquids.",
+        "ja": "makan＝錠剤に使う動詞。minum は液体に。",
+        "ja_en": "makan = the verb for tablets. minum is for liquids."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "Tablets are \"eaten\" in Malay: \"saya makan dua biji\". Keep \"minum\" for liquid medicine.",
+        "ja": "マレー語では錠剤は「食べる」：saya makan dua biji。minum は液体の薬に使います。",
+        "ja_en": "In Malay tablets are 'eaten': saya makan dua biji. minum is for liquid medicine."
+       },
+       "fix": "Jadi, saya makan dua biji selepas makan malam?",
+       "review": "Minum ubat is heard loosely in speech; with biji (tablets) makan is the standard verb."
+      }
+     ]
+    },
+    {
+     "id": "mdc-e3",
+     "kind": "choice",
+     "band": 3,
+     "context": "Telling the doctor about a headache",
+     "prompt": "Doktor: \"Apa masalahnya?\" Ayat mana yang sesuai?",
+     "options": [
+      {
+       "text": "Saya sakit kepala sejak pagi tadi.",
+       "meaning": {
+        "en": "sejak pagi tadi = since this morning; the pain goes on now.",
+        "ja": "sejak pagi tadi＝今朝から。痛みは今も続いている。",
+        "ja_en": "sejak pagi tadi = since this morning. The pain continues now."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya sakit kepala sejak pagi tadi, dan ubat penahan sakit tidak membantu.",
+       "meaning": {
+        "en": "tidak membantu = not helping; tidak goes before the verb.",
+        "ja": "tidak membantu＝効かない。tidak は動詞の前。",
+        "ja_en": "tidak membantu = not helping. tidak goes before the verb."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Saya pernah sakit kepala sejak pagi tadi.",
+       "meaning": {
+        "en": "pernah = have ever; not for a pain that is still going on.",
+        "ja": "pernah＝〜したことがある。今も続く痛みには使わない。",
+        "ja_en": "pernah = have ever. Not for a pain that is still continuing."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "\"Pernah\" means \"have ever\". With \"sejak\", leave it out: \"Saya sakit kepala sejak pagi tadi.\"",
+        "ja": "pernah は「〜したことがある」です。sejak と一緒なら外します：Saya sakit kepala sejak pagi tadi.",
+        "ja_en": "pernah means 'have ever'. With sejak, drop it: Saya sakit kepala sejak pagi tadi."
+       },
+       "fix": "Saya sakit kepala sejak pagi tadi."
+      }
+     ]
+    },
+    {
+     "id": "mdc-e4",
+     "kind": "spot",
+     "band": 3,
+     "context": "The medicine isn't working",
+     "options": [
+      {
+       "text": "Ubat ini tidak berguna. Beri saya ubat yang lebih kuat.",
+       "meaning": {
+        "en": "tidak berguna = useless; correct Malay, but rude about the doctor's choice.",
+        "ja": "tidak berguna＝役に立たない。正しいが、医者の処方に失礼。",
+        "ja_en": "tidak berguna = useless. Correct Malay, but rude about the doctor's choice."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but rude and an order. Say what happens and ask: \"Ubat ini tidak membantu. Ada ubat yang lebih kuat?\"",
+        "ja": "正しいですが失礼で命令です。状況を言って聞きましょう：Ubat ini tidak membantu. Ada ubat yang lebih kuat?",
+        "ja_en": "Correct but rude and an order. Say what's happening and ask: Ubat ini tidak membantu. Ada ubat yang lebih kuat?"
+       },
+       "fix": "Ubat ini tidak membantu. Ada ubat yang lebih kuat?"
+      },
+      {
+       "text": "Ubat ini tidak membantu. Ada ubat yang lebih kuat?",
+       "meaning": {
+        "en": "tidak membantu = not helping; a fact, then a question.",
+        "ja": "tidak membantu＝効かない。事実を言ってから質問する。",
+        "ja_en": "tidak membantu = not helping. A fact, then a question."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Nampaknya ubat ini kurang berkesan. Adakah ubat lain yang lebih kuat yang boleh saya cuba?",
+       "meaning": {
+        "en": "kurang berkesan = not very effective; nampaknya softens it.",
+        "ja": "kurang berkesan＝あまり効かない。nampaknya でやわらげる。",
+        "ja_en": "kurang berkesan = not very effective. nampaknya softens it."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mdc-e5",
+     "kind": "slip",
+     "band": 2,
+     "context": "Emi arrives at a new clinic",
+     "l1": {
+      "en": "Japanese uses に for both \"come to\" and \"be at\" (クリニックに来る, クリニックにいる). Malay: \"ke\" for moving to, \"di\" for being there.",
+      "ja": "日本語は「来る先」にも「いる場所」にも「に」を使います（クリニックに来る、クリニックにいる）。マレー語は移動先が ke、いる場所が di。",
+      "ja_en": "Japanese uses 'ni' for both 'come to' and 'be at' (come to the clinic, be at the clinic). Malay: ke for moving to, di for being there."
+     },
+     "options": [
+      {
+       "text": "Selamat pagi, saya ada temujanji pukul sepuluh.",
+       "meaning": {
+        "en": "ada temujanji = have an appointment; pukul sepuluh = at ten.",
+        "ja": "ada temujanji＝予約がある。pukul sepuluh＝10時。",
+        "ja_en": "ada temujanji = have an appointment. pukul sepuluh = at 10."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Nama saya Emi Sato.",
+       "meaning": {
+        "en": "Nama saya = my name is; the owner comes after the noun.",
+        "ja": "Nama saya＝私の名前は。持ち主は名詞の後。",
+        "ja_en": "Nama saya = my name is. The owner comes after the noun."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Ini kali pertama saya datang di klinik ini.",
+       "meaning": {
+        "en": "datang ke = come to; ke marks where you arrive, di where you are.",
+        "ja": "datang ke＝〜に来る。ke は来る先、di はいる場所。",
+        "ja_en": "datang ke = come to. ke marks where you arrive, di where you are."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Coming to a place takes \"ke\": \"Ini kali pertama saya datang ke klinik ini.\"",
+        "ja": "場所に来るときは ke：Ini kali pertama saya datang ke klinik ini.",
+        "ja_en": "Coming to a place takes ke: Ini kali pertama saya datang ke klinik ini."
+       },
+       "fix": "Ini kali pertama saya datang ke klinik ini."
+      },
+      {
+       "text": "Ini kad insurans saya.",
+       "meaning": {
+        "en": "kad insurans saya = my insurance card; saya follows the noun.",
+        "ja": "kad insurans saya＝私の保険カード。saya は名詞の後。",
+        "ja_en": "kad insurans saya = my insurance card. saya follows the noun."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1713 @@
+{
+ "id": "ms-daily-services",
+ "group": "daily",
+ "icon": "🧾",
+ "order": 9,
+ "title": {
+  "en": "Services and complaints",
+  "ja": "サービスと苦情",
+  "ja_en": "Services and complaints",
+  "ms": "Perkhidmatan dan aduan"
+ },
+ "summary": {
+  "en": "A restaurant, food delivery, the bank and the telco, in Malay: say what went wrong, ask for a refund politely and get the details, in Klang Valley.",
+  "ja": "レストラン、デリバリー、銀行、携帯会社をマレー語で。何があったかを伝え、ていねいに返金を頼み、詳細を確認する。クランバレーでの場面です。",
+  "ja_en": "Restaurants, delivery, banks and mobile companies in Malay. Say what happened, ask for a refund politely, and confirm the details. Scenes in the Klang Valley.",
+  "ms": "Restoran, penghantaran makanan, bank dan syarikat telekomunikasi dalam bahasa Melayu: sebut apa yang salah, minta bayaran balik dengan sopan dan dapatkan butiran, di Lembah Klang."
+ },
+ "goal": {
+  "en": "Complain about a service in Malay as facts, not blame, ask for a refund or a fix politely, and leave with a reference number and a date.",
+  "ja": "マレー語で、人を責めずに事実としてサービスの苦情を言い、ていねいに返金や対応を頼み、受付番号と日付を確認して終えられる。",
+  "ja_en": "In Malay, you can complain about a service as facts without blaming anyone, ask politely for a refund or a fix, and finish with a reference number and date.",
+  "ms": "Membuat aduan tentang perkhidmatan dalam bahasa Melayu sebagai fakta, bukan menyalahkan, meminta bayaran balik atau pembetulan dengan sopan, dan pulang dengan nombor rujukan dan tarikh."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Talk about shops and services in Malaysia. Then two quick pairs and an order at a mamak restaurant with one slip.",
+    "ja": "マレーシアのお店やサービスについて話しましょう。そのあと短い2択2問と、ミスが1つあるママック食堂での注文です。",
+    "ja_en": "Let's talk about shops and services in Malaysia. After that, two short two-choice questions and an order at a mamak eatery with one mistake."
+   },
+   "teacher": {
+    "en": "Ask: when did a service go wrong for you here? Did you complain, and in which language? Keep one story for the freer part.",
+    "ja": "「こちらでサービスに困ったことは？苦情を言った？何語で？」と聞きましょう。後半の会話で使う話を1つ集めます。",
+    "ja_en": "Ask 'When did a service go wrong for you here? Did you complain? In which language?' Collect one story to use in the later speaking."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "mds-w1",
+     "band": 2,
+     "task": {
+      "en": "Services in Malaysia. Answer the three questions in Malay, with examples.",
+      "ja": "マレーシアのサービス。3つの質問に、例を挙げてマレー語で答えましょう。",
+      "ja_en": "Services in Malaysia. Let's answer the three questions in Malay, giving examples."
+     },
+     "questions": [
+      "Adakah anda memesan makanan melalui aplikasi penghantaran? Berapa kerap?",
+      "Perkhidmatan apakah yang lebih baik di sini berbanding di Jepun, dan yang mana lebih teruk?",
+      "Bilakah kali terakhir anda membuat aduan?"
+     ],
+     "phrases": [
+      "Saya pesan makanan kira-kira ... kali seminggu.",
+      "Saya rasa ... lebih baik di sini, kerana...",
+      "... lebih lambat daripada di Jepun.",
+      "Bulan lepas, saya membuat aduan tentang..."
+     ],
+     "models": {
+      "2": "Saya pesan makanan melalui aplikasi kira-kira tiga kali seminggu. Saya rasa penghantaran makanan lebih baik di sini, kerana murah. Bank lebih lambat daripada di Jepun. Bulan lepas, saya membuat aduan tentang internet saya.",
+      "3": "Saya memesan makanan kira-kira tiga kali seminggu, biasanya pada hari bekerja apabila saya pulang lewat. Saya rasa penghantaran makanan lebih baik di sini kerana cepat dan murah, tetapi urusan bank lebih lambat daripada di Jepun. Bulan lepas, saya membuat aduan kepada syarikat telekomunikasi kerana bil saya salah.",
+      "4": "Di sini saya lebih kerap menggunakan aplikasi penghantaran berbanding semasa di Jepun, terutamanya untuk makan malam pada hari yang sibuk. Sejujurnya, penghantaran dan makan di luar lebih berbaloi di sini, tetapi apa-apa urusan yang melibatkan dokumen, seperti di bank, mengambil masa yang jauh lebih lama. Kali terakhir saya membuat aduan ialah tentang caj dua kali pada kad saya; saya terpaksa menelefon tiga kali, tetapi akhirnya wang itu dikembalikan."
+     }
+    },
+    {
+     "id": "mds-l01",
+     "kind": "pair",
+     "band": 2,
+     "context": "At a restaurant: the food hasn't come",
+     "options": [
+      {
+       "text": "Maaf, kami sudah pesan kira-kira empat puluh minit yang lalu. Boleh tolong semak makanan kami?",
+       "meaning": {
+        "en": "yang lalu = ago; 'empat puluh minit yang lalu' counts back forty minutes from now.",
+        "ja": "yang lalu＝〜前。empat puluh minit yang lalu＝今から40分前。",
+        "ja_en": "yang lalu = ago. empat puluh minit yang lalu = 40 minutes before now."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Maaf, kami sudah pesan sebelum empat puluh minit. Boleh tolong semak makanan kami?",
+       "meaning": {
+        "en": "sebelum = before a time or event; for 40分前 say 'empat puluh minit yang lalu'.",
+        "ja": "sebelum＝ある時刻や出来事の前。40分前は empat puluh minit yang lalu。",
+        "ja_en": "sebelum = before a time or event. For 40 minutes before (now), empat puluh minit yang lalu."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "For 40分前, say \"empat puluh minit yang lalu\". Sebelum needs a time or event after it: \"sebelum pukul tujuh\".",
+        "ja": "40分前は empat puluh minit yang lalu と言います。sebelum は時刻や出来事と使います：sebelum pukul tujuh。",
+        "ja_en": "For '40 minutes before', say empat puluh minit yang lalu. sebelum is used with a time or event: sebelum pukul tujuh."
+       },
+       "fix": "Maaf, kami sudah pesan kira-kira empat puluh minit yang lalu. Boleh tolong semak makanan kami?"
+      }
+     ]
+    },
+    {
+     "id": "mds-l02",
+     "kind": "pair",
+     "band": 2,
+     "context": "The waiter brings the wrong dish",
+     "options": [
+      {
+       "text": "Maaf, saya rasa ini bukan yang saya pesan. Saya minta nasi ayam.",
+       "meaning": {
+        "en": "saya rasa ini bukan = I think this isn't; states the problem softly, without blame.",
+        "ja": "saya rasa ini bukan＝これは違うと思う。責めずにやわらかく問題を伝える。",
+        "ja_en": "saya rasa ini bukan = I think this is not it. States the problem softly without blaming."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Ini salah. Tukar.",
+       "meaning": {
+        "en": "Tukar = change it; a bare order. Correct Malay, but rude to a waiter.",
+        "ja": "Tukar＝取り替えて。むき出しの命令。マレー語は正しいが、店員に失礼。",
+        "ja_en": "Tukar = change it. A bare order. Correct Malay, but rude to a waiter."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it sounds rude, and the waiter may not have made the mistake. Say what you ordered.",
+        "ja": "正しいですが失礼に聞こえ、ミスをしたのはその店員ではないかもしれません。何を注文したかを言いましょう。",
+        "ja_en": "It's correct but sounds rude, and the waiter may not be the one who made the mistake. Say what you ordered."
+       },
+       "fix": "Maaf, saya rasa ini bukan yang saya pesan. Saya minta nasi ayam."
+      }
+     ]
+    },
+    {
+     "id": "mds-l03",
+     "kind": "slip",
+     "band": 2,
+     "context": "Daisuke orders at a mamak restaurant",
+     "options": [
+      {
+       "text": "Boleh saya pesan satu mi goreng?",
+       "meaning": {
+        "en": "boleh saya pesan = can I order; the usual polite way to order food.",
+        "ja": "boleh saya pesan＝注文してもいいですか。食べ物を頼むふつうのていねいな言い方。",
+        "ja_en": "boleh saya pesan = may I order. The usual polite way to order food."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Kurang pedas, ya.",
+       "meaning": {
+        "en": "kurang pedas = less spicy; the usual way to ask for a milder dish.",
+        "ja": "kurang pedas＝辛さ控えめ。辛さを抑えてもらうふつうの言い方。",
+        "ja_en": "kurang pedas = less spicy. The usual way to ask for it milder."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Dan satu ais teh.",
+       "meaning": {
+        "en": "teh ais = iced tea; the main noun teh comes first, then ais.",
+        "ja": "teh ais＝アイスティー。中心の名詞 teh が先、ais は後。",
+        "ja_en": "teh ais = iced tea. The main noun teh first, ais after."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "The noun comes first, then what describes it: \"teh ais\" (iced tea), \"kopi panas\" (hot coffee).",
+        "ja": "名詞が先、説明する語は後です：teh ais（アイスティー）、kopi panas（ホットコーヒー）。",
+        "ja_en": "The noun first, the describing word after: teh ais (iced tea), kopi panas (hot coffee)."
+       },
+       "fix": "Dan satu teh ais."
+      },
+      {
+       "text": "Semuanya berapa?",
+       "meaning": {
+        "en": "semuanya berapa = how much altogether; asks for the total.",
+        "ja": "semuanya berapa＝全部でいくら。合計を聞く。",
+        "ja_en": "semuanya berapa = how much in total. Asks for the total."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese アイスティー puts ice first, as English does. Malay puts the main noun first: teh ais, kopi panas.",
+      "ja": "日本語の「アイスティー」は英語と同じく「アイス」が先です。マレー語は中心の名詞が先：teh ais、kopi panas。",
+      "ja_en": "Japanese 'aisu tii' puts 'ice' first, like English. Malay puts the main noun first: teh ais, kopi panas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Listen to Daisuke calling his telco about a wrong charge. Notice the highlighted phrases, then check what you noticed.",
+    "ja": "Daisuke が間違った請求について携帯会社に電話します。色のついた表現に注目してから、気づいたことを確認しましょう。",
+    "ja_en": "Daisuke phones his mobile company about a wrong charge. Pay attention to the coloured expressions, then check what you noticed."
+   },
+   "teacher": {
+    "en": "Play the call (P). Ask: does Daisuke say \"Awak buat silap\"? What does he say instead? Why \"dikenakan caj\", not \"mengenakan caj\"?",
+    "ja": "電話を再生（P）して「Daisuke は Awak buat silap と言った？代わりに何と言った？なぜ mengenakan caj ではなく dikenakan caj？」と聞きましょう。",
+    "ja_en": "Play the call (P) and ask 'Did Daisuke say Awak buat silap? What did he say instead? Why dikenakan caj, not mengenakan caj?'"
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "mds-m1",
+     "title": {
+      "en": "A wrong charge on the phone bill",
+      "ja": "携帯料金の間違った請求",
+      "ja_en": "A wrong charge on the mobile bill"
+     },
+     "lines": [
+      {
+       "speaker": "Aina",
+       "text": "Selamat petang, ada apa-apa yang boleh saya bantu?"
+      },
+      {
+       "speaker": "Daisuke",
+       "text": "Selamat petang. **Saya menelefon tentang** bil saya. **Saya dikenakan caj** RM80 untuk perayauan, tetapi saya **tidak** ke luar negara bulan lepas."
+      },
+      {
+       "speaker": "Aina",
+       "text": "Sebentar, saya semak... Ya, saya nampak caj itu."
+      },
+      {
+       "speaker": "Daisuke",
+       "text": "**Saya rasa ada kesilapan.** **Bolehkah** caj itu **dibatalkan**?"
+      },
+      {
+       "speaker": "Aina",
+       "text": "Saya perlu buka tiket aduan. Prosesnya mengambil masa kira-kira lima hari bekerja."
+      },
+      {
+       "speaker": "Daisuke",
+       "text": "Baik. **Boleh saya minta nombor rujukan?** Dan adakah wang itu **akan dikembalikan ke** kad saya?"
+      },
+      {
+       "speaker": "Aina",
+       "text": "Jumlah itu akan dikreditkan ke dalam bil Encik yang seterusnya."
+      },
+      {
+       "speaker": "Daisuke",
+       "text": "Baik. **Terima kasih kerana membantu** menyelesaikannya."
+      }
+     ],
+     "points": [
+      {
+       "en": "Say why you are calling: \"Saya menelefon tentang bil saya.\"",
+       "ja": "電話の用件を言う：Saya menelefon tentang bil saya.",
+       "ja_en": "Say the reason for the call: Saya menelefon tentang bil saya."
+      },
+      {
+       "en": "You were charged, so use the passive: \"Saya dikenakan caj RM80\". \"Saya mengenakan caj\" means you charged someone.",
+       "ja": "請求されたのは自分なので受け身：Saya dikenakan caj RM80。Saya mengenakan caj だと自分が請求したことになります。",
+       "ja_en": "You were the one charged, so passive: Saya dikenakan caj RM80. Saya mengenakan caj means you charged someone."
+      },
+      {
+       "en": "Blame the situation, not the person: \"Saya rasa ada kesilapan\", not \"Awak buat silap\".",
+       "ja": "人ではなく状況のせいにする：Awak buat silap ではなく Saya rasa ada kesilapan。",
+       "ja_en": "Blame the situation, not the person: not Awak buat silap but Saya rasa ada kesilapan."
+      },
+      {
+       "en": "Ask with a passive to keep it soft: \"Bolehkah caj itu dibatalkan?\" (Could the charge be cancelled?)",
+       "ja": "受け身でたずねるとやわらかい：Bolehkah caj itu dibatalkan?（請求を取り消していただけますか）",
+       "ja_en": "Asking with a passive is soft: Bolehkah caj itu dibatalkan? (Could the charge be cancelled?)"
+      },
+      {
+       "en": "Before you hang up, get the details: nombor rujukan (the reference number), when, and how the money comes back.",
+       "ja": "電話を切る前に詳細をもらう：nombor rujukan（受付番号）、いつか、どう返金されるか。",
+       "ja_en": "Before hanging up, get the details: nombor rujukan (reference number), when, and how the money comes back."
+      }
+     ]
+    },
+    {
+     "id": "mds-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "The headphones you bought stopped working",
+     "prompt": "Ayat yang mana sesuai?",
+     "options": [
+      {
+       "text": "Boleh saya dapatkan bayaran balik? Headphone ini tidak berfungsi.",
+       "meaning": {
+        "en": "bayaran balik = a refund, money paid back to you.",
+        "ja": "bayaran balik＝返金。",
+        "ja_en": "bayaran balik = refund, money that is paid back."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Headphone ini rosak selepas dua hari. Bolehkah saya mendapat bayaran balik atau barang gantian?",
+       "meaning": {
+        "en": "barang gantian = a replacement; a new one instead of the faulty one.",
+        "ja": "barang gantian＝代わりの品。不良品の代わりの新しいもの。",
+        "ja_en": "barang gantian = replacement item. A new one instead of the faulty one."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Saya mahu duit saya balik sekarang.",
+       "meaning": {
+        "en": "mahu ... sekarang = want ... now; a demand. Correct Malay, but staff get defensive.",
+        "ja": "mahu ... sekarang＝今すぐ〜してほしい。要求。マレー語は正しいが、店員が身構える。",
+        "ja_en": "mahu ... sekarang = want ... right now. A demand. Correct Malay, but the staff get defensive."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it sounds like a demand. Say what happened, then ask: \"Bolehkah saya mendapat bayaran balik?\"",
+        "ja": "正しいですが、要求に聞こえます。何があったかを言ってから頼みましょう：Bolehkah saya mendapat bayaran balik?",
+        "ja_en": "It's correct but sounds like a demand. Say what happened, then ask: Bolehkah saya mendapat bayaran balik?"
+       },
+       "fix": "Headphone ini rosak selepas dua hari. Bolehkah saya mendapat bayaran balik?",
+       "review": "Asking firmly for a refund for a faulty item is normal; this is direct rather than wrong, and some shop staff would accept it without offence."
+      },
+      {
+       "text": "Headphone ini tidak berfungsi. Saya mahu membuat klaim.",
+       "meaning": {
+        "en": "klaim = a claim (insurance, expenses); for クレーム (a complaint) say 'aduan'.",
+        "ja": "klaim＝保険や経費の請求。苦情の意味の「クレーム」は aduan。",
+        "ja_en": "klaim = a claim for insurance or expenses. For 'kureemu' meaning complaint, aduan."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "Klaim is an insurance or expense claim, not a complaint. For クレーム, say \"membuat aduan\".",
+        "ja": "klaim は保険や経費の請求で、苦情ではありません。「クレーム」は membuat aduan と言います。",
+        "ja_en": "klaim is a claim for insurance or expenses, not a complaint. For 'kureemu', say membuat aduan."
+       },
+       "fix": "Headphone ini tidak berfungsi. Saya mahu membuat aduan."
+      }
+     ]
+    },
+    {
+     "id": "mds-l05",
+     "kind": "pair",
+     "band": 2,
+     "context": "At a convenience store counter",
+     "options": [
+      {
+       "text": "Saya hendak tambah nilai e-dompet saya sebanyak RM50.",
+       "meaning": {
+        "en": "tambah nilai = top up; add money to a card, phone or e-wallet.",
+        "ja": "tambah nilai＝チャージ。カード・携帯・電子マネーにお金を足す。",
+        "ja_en": "tambah nilai = top up. Add money to a card, phone or e-wallet."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya hendak caj e-dompet saya sebanyak RM50.",
+       "meaning": {
+        "en": "caj = a fee you are charged; to add money, say 'tambah nilai'.",
+        "ja": "caj＝請求される料金。お金を足すのは tambah nilai。",
+        "ja_en": "caj = a fee you are charged. To add money, tambah nilai."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "For チャージ, say \"tambah nilai\" (many people say top up). Caj is a fee: \"caj perkhidmatan\".",
+        "ja": "「チャージ」は tambah nilai と言います（top up と言う人も多い）。caj は料金です：caj perkhidmatan。",
+        "ja_en": "For 'chaaji', say tambah nilai (many people say top up). caj is a fee: caj perkhidmatan."
+       },
+       "fix": "Saya hendak tambah nilai e-dompet saya sebanyak RM50."
+      }
+     ]
+    },
+    {
+     "id": "mds-l06",
+     "kind": "spot",
+     "band": 2,
+     "context": "At the bank counter",
+     "options": [
+      {
+       "text": "Saya ingin terbuka akaun bank.",
+       "meaning": {
+        "en": "membuka = open on purpose; terbuka means 'open' or 'opened by itself'.",
+        "ja": "membuka＝（意図して）開く。terbuka は「開いている、ひとりでに開いた」。",
+        "ja_en": "membuka = open (on purpose). terbuka means 'is open, opened by itself'."
+       },
+       "verdict": "wrong",
+       "error": "affix",
+       "note": {
+        "en": "Ter- is a state or an accident. To open something on purpose, use meN-: \"membuka akaun\".",
+        "ja": "ter- は状態や偶然を表します。意図して開くときは meN-：membuka akaun。",
+        "ja_en": "ter- shows a state or an accident. When you open it on purpose, meN-: membuka akaun."
+       },
+       "fix": "Saya ingin membuka akaun bank."
+      },
+      {
+       "text": "Saya ingin membuka akaun bank.",
+       "meaning": {
+        "en": "saya ingin = I would like to; a polite way to say what you want.",
+        "ja": "saya ingin＝〜したいのですが。したいことを言うていねいな言い方。",
+        "ja_en": "saya ingin = I would like to. A polite way to say what you want."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya ingin membuka akaun simpanan. Apakah dokumen yang perlu saya bawa?",
+       "meaning": {
+        "en": "akaun simpanan = a savings account; 'yang perlu saya bawa' = that I need to bring.",
+        "ja": "akaun simpanan＝普通預金口座。yang perlu saya bawa＝持って来るべき。",
+        "ja_en": "akaun simpanan = savings account. yang perlu saya bawa = that I should bring."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mds-l07",
+     "kind": "slip",
+     "band": 3,
+     "context": "Daisuke chats with the delivery app's help desk",
+     "options": [
+      {
+       "text": "Hai, pesanan saya belum sampai lagi.",
+       "meaning": {
+        "en": "belum ... lagi = not yet; it should be here by now, but it isn't.",
+        "ja": "belum ... lagi＝まだ〜ない。もう着くはずなのに、まだ着いていない。",
+        "ja_en": "belum ... lagi = not yet. Should have come by now but hasn't."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Aplikasi menunjukkan pesanan itu dihantar pada pukul 7.15, tetapi saya tidak menerimanya.",
+       "meaning": {
+        "en": "menerimanya = receive it; -nya stands for the order.",
+        "ja": "menerimanya＝それを受け取る。-nya は注文品を指す。",
+        "ja_en": "menerimanya = receive it. -nya points to the order."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Mungkin penghantar pergi di blok yang salah.",
+       "meaning": {
+        "en": "pergi ke = go to; ke for movement towards a place, di for where something is.",
+        "ja": "pergi ke＝〜へ行く。移動先は ke、いる場所は di。",
+        "ja_en": "pergi ke = go to. Destination is ke, location where something is, di."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Movement to a place takes ke: \"pergi ke blok yang salah\". Di is for where something is.",
+        "ja": "場所への移動には ke を使います：pergi ke blok yang salah。di は何かがある場所です。",
+        "ja_en": "Movement to a place takes ke: pergi ke blok yang salah. di is the place where something is."
+       },
+       "fix": "Mungkin penghantar pergi ke blok yang salah."
+      },
+      {
+       "text": "Boleh tolong semak dengan penghantar itu?",
+       "meaning": {
+        "en": "semak dengan = check with; ask the rider to find out.",
+        "ja": "semak dengan＝〜に確認する。配達員に聞いて確かめてもらう。",
+        "ja_en": "semak dengan = check with. Ask the delivery person and confirm."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese に works for both 'at' and 'to' (ブロックにいる, ブロックに行く). Malay splits them: di for being somewhere, ke for going there.",
+      "ja": "日本語の「に」は「いる」にも「行く」にも使えます（ブロックにいる、ブロックに行く）。マレー語は分けて、いる場所は di、行き先は ke です。",
+      "ja_en": "Japanese 'ni' works for both 'be at' and 'go to'. Malay splits them: di for the place you are, ke for where you go."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Eighteen short items: restaurants, delivery, the bank, the telco and shops. Read every explanation, even when you are right.",
+    "ja": "短い問題が18問：レストラン、デリバリー、銀行、携帯会社、お店。正解のときも、説明は全部読みましょう。",
+    "ja_en": "18 short questions: restaurants, delivery, the bank, the mobile company, shops. Even when you're right, read all the explanations."
+   },
+   "teacher": {
+    "en": "For the blunt items, ask: how would the staff member feel? Would they help you more, or less? Then say the softer line together.",
+    "ja": "ぶっきらぼうな文の問題では「店員はどう感じる？もっと助けてくれる？それとも逆？」と聞き、やわらかい文をみんなで言いましょう。",
+    "ja_en": "For the blunt questions, ask 'How would the staff member feel? Would they help more or less?' Then say the soft line together."
+   },
+   "steps": [
+    {
+     "id": "mds-l08",
+     "kind": "pair",
+     "band": 2,
+     "context": "A waiter brings a drink you didn't order",
+     "options": [
+      {
+       "text": "Teh ini percuma, ya?",
+       "meaning": {
+        "en": "percuma = free of charge; the word for サービス meaning 'on the house'.",
+        "ja": "percuma＝無料。「サービス（おまけ）」の意味ならこの語。",
+        "ja_en": "percuma = free of charge. The word for 'saabisu' meaning a freebie."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Teh ini servis, ya?",
+       "meaning": {
+        "en": "servis = service, or servicing a car; it does not mean free.",
+        "ja": "servis＝サービス業務、車の点検。「無料」の意味はない。",
+        "ja_en": "servis = service work, or car servicing. Does not mean 'free'."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "Servis means service or a car's servicing, not free. For サービス (on the house), say \"percuma\".",
+        "ja": "servis はサービス業務や車の点検のことで、「無料」ではありません。おまけのサービスは percuma と言います。",
+        "ja_en": "servis means service work or car servicing, not 'free'. For a freebie 'saabisu', say percuma."
+       },
+       "fix": "Teh ini percuma, ya?"
+      }
+     ]
+    },
+    {
+     "id": "mds-l09",
+     "kind": "choice",
+     "band": 3,
+     "context": "Your soup has gone cold",
+     "prompt": "Ayat yang mana memberitahu pelayan dengan sopan?",
+     "options": [
+      {
+       "text": "Maaf, sup ini kurang panas.",
+       "meaning": {
+        "en": "kurang panas = not very hot; says 'cold' gently.",
+        "ja": "kurang panas＝あまり熱くない。「冷たい」をやわらかく言う。",
+        "ja_en": "kurang panas = not very hot. Says cold gently."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Maaf, sup ini sudah agak sejuk. Boleh tolong panaskan semula?",
+       "meaning": {
+        "en": "panaskan semula = heat it up again; -kan turns 'hot' into 'make hot'.",
+        "ja": "panaskan semula＝温め直す。-kan で「熱い」が「熱くする」になる。",
+        "ja_en": "panaskan semula = heat again. -kan changes 'hot' into 'make hot'."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Maaf, sup ini sudah sejuk. Boleh tolong panas semula?",
+       "meaning": {
+        "en": "panaskan = make hot; panas alone is the adjective 'hot', not a verb.",
+        "ja": "panaskan＝熱くする。panas だけでは形容詞「熱い」で、動詞にならない。",
+        "ja_en": "panaskan = make hot. panas alone is the adjective 'hot', not a verb."
+       },
+       "verdict": "wrong",
+       "error": "affix",
+       "note": {
+        "en": "Panas means hot. To make it hot, add -kan: \"panaskan semula\".",
+        "ja": "panas は「熱い」です。「熱くする」には -kan をつけます：panaskan semula。",
+        "ja_en": "panas means 'hot'. For 'make hot', add -kan: panaskan semula."
+       },
+       "fix": "Maaf, sup ini sudah sejuk. Boleh tolong panaskan semula?"
+      }
+     ]
+    },
+    {
+     "id": "mds-l10",
+     "kind": "pair",
+     "band": 2,
+     "context": "Sending bags at a courier counter",
+     "options": [
+      {
+       "text": "Saya ada dua beg untuk dihantar ke Pulau Pinang.",
+       "meaning": {
+        "en": "dua beg = two bags; the number already shows there is more than one.",
+        "ja": "dua beg＝かばん2つ。数字だけで複数がわかる。",
+        "ja_en": "dua beg = two bags. The number alone shows it is plural."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya ada dua beg-beg untuk dihantar ke Pulau Pinang.",
+       "meaning": {
+        "en": "dua beg = two bags; with a number, the noun is not doubled.",
+        "ja": "dua beg＝かばん2つ。数字があるときは名詞を重ねない。",
+        "ja_en": "dua beg = two bags. With a number, don't double the noun."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "With a number, don't double the noun: \"dua beg\", not \"dua beg-beg\".",
+        "ja": "数字があるときは名詞を重ねません：dua beg-beg ではなく dua beg。",
+        "ja_en": "When there is a number, don't double the noun: not dua beg-beg but dua beg."
+       },
+       "fix": "Saya ada dua beg untuk dihantar ke Pulau Pinang."
+      }
+     ]
+    },
+    {
+     "id": "mds-l11",
+     "kind": "spot",
+     "band": 3,
+     "context": "Calling the bank: the ATM kept your card",
+     "options": [
+      {
+       "text": "Kad saya telan oleh mesin ATM semalam.",
+       "meaning": {
+        "en": "ditelan oleh = swallowed by; with oleh the verb needs di-.",
+        "ja": "ditelan oleh＝〜に飲み込まれた。oleh を使うなら動詞に di- が必要。",
+        "ja_en": "ditelan oleh = was swallowed by. With oleh, the verb needs di-."
+       },
+       "verdict": "wrong",
+       "error": "passive",
+       "note": {
+        "en": "With oleh, the verb takes di-: \"Kad saya ditelan oleh mesin ATM.\"",
+        "ja": "oleh を使うときは動詞に di- をつけます：Kad saya ditelan oleh mesin ATM.",
+        "ja_en": "When you use oleh, add di- to the verb: Kad saya ditelan oleh mesin ATM."
+       },
+       "fix": "Kad saya ditelan oleh mesin ATM semalam."
+      },
+      {
+       "text": "Kad saya ditelan oleh mesin ATM semalam.",
+       "meaning": {
+        "en": "ditelan = was swallowed; di- puts the card, the thing it happened to, first.",
+        "ja": "ditelan＝飲み込まれた。di- で、被害を受けたカードを主語にする。",
+        "ja_en": "ditelan = was swallowed. With di-, the card that it happened to becomes the subject."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Mesin ATM menelan kad saya semalam. Boleh tolong terangkan cara untuk mendapatkannya semula?",
+       "meaning": {
+        "en": "mendapatkannya semula = get it back; -nya is the card.",
+        "ja": "mendapatkannya semula＝それを取り戻す。-nya はカード。",
+        "ja_en": "mendapatkannya semula = get it back again. -nya is the card."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mds-l12",
+     "kind": "pair",
+     "band": 3,
+     "context": "The telco wants you to sign a two-year contract",
+     "options": [
+      {
+       "text": "Terima kasih, tetapi saya lebih suka tidak terikat selama dua tahun. Adakah pelan bulanan?",
+       "meaning": {
+        "en": "lebih suka tidak = would rather not; a soft way to say no.",
+        "ja": "lebih suka tidak＝できれば〜したくない。やわらかい断り方。",
+        "ja_en": "lebih suka tidak = would prefer not to. A soft way of refusing."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Tak nak. Dua tahun terlalu lama. Bagi saya pelan bulanan.",
+       "meaning": {
+        "en": "Bagi saya = give me; a casual order, too rough for a salesperson.",
+        "ja": "Bagi saya＝ちょうだい。くだけた命令で、販売員には乱暴。",
+        "ja_en": "Bagi saya = give me. A casual order, rough towards a salesperson."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it sounds rude. Thank them, say what you'd prefer, then ask: \"Adakah pelan bulanan?\"",
+        "ja": "正しいですが、失礼に聞こえます。お礼を言い、希望を伝えてからたずねましょう：Adakah pelan bulanan?",
+        "ja_en": "It's correct but sounds rude. Thank them, say what you prefer, then ask: Adakah pelan bulanan?"
+       },
+       "fix": "Terima kasih, tetapi saya lebih suka tidak terikat selama dua tahun. Adakah pelan bulanan?"
+      }
+     ]
+    },
+    {
+     "id": "mds-l13",
+     "kind": "slip",
+     "band": 2,
+     "context": "Daisuke calls about his home internet",
+     "options": [
+      {
+       "text": "Hai, saya menelefon tentang internet di rumah saya.",
+       "meaning": {
+        "en": "menelefon tentang = calling about; says why you are calling.",
+        "ja": "menelefon tentang＝〜のことで電話している。電話の用件を言う。",
+        "ja_en": "menelefon tentang = phoning about. States the purpose of the call."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Sambungan internet bukan stabil sejak semalam.",
+       "meaning": {
+        "en": "tidak stabil = not stable; tidak goes with adjectives and verbs.",
+        "ja": "tidak stabil＝安定していない。形容詞と動詞には tidak。",
+        "ja_en": "tidak stabil = not stable. Adjectives and verbs take tidak."
+       },
+       "verdict": "wrong",
+       "error": "negation",
+       "note": {
+        "en": "Use tidak with adjectives and verbs: \"tidak stabil\". Bukan goes with nouns: \"bukan router saya\".",
+        "ja": "形容詞と動詞には tidak を使います：tidak stabil。bukan は名詞と使います：bukan router saya。",
+        "ja_en": "Adjectives and verbs take tidak: tidak stabil. bukan is used with nouns: bukan router saya."
+       },
+       "fix": "Sambungan internet tidak stabil sejak semalam."
+      },
+      {
+       "text": "Saya sudah hidupkan semula penghala dua kali.",
+       "meaning": {
+        "en": "hidupkan semula = restart; turn it on again. Penghala is a router.",
+        "ja": "hidupkan semula＝再起動する。penghala はルーター。",
+        "ja_en": "hidupkan semula = restart, turn on again. penghala is a router."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Boleh hantar juruteknik untuk memeriksanya?",
+       "meaning": {
+        "en": "juruteknik = a technician; memeriksanya = to check it.",
+        "ja": "juruteknik＝技術者。memeriksanya＝それを点検する。",
+        "ja_en": "juruteknik = technician. memeriksanya = to check it."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese 〜ない works with any word (安定していない, 私のではない). Malay chooses: tidak for adjectives and verbs, bukan for nouns.",
+      "ja": "日本語の「〜ない」はどんな語にも使えます（安定していない、私のではない）。マレー語は使い分け、形容詞と動詞は tidak、名詞は bukan です。",
+      "ja_en": "Japanese '-nai' can be used with any word. Malay chooses: tidak for adjectives and verbs, bukan for nouns."
+     }
+    },
+    {
+     "id": "mds-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "Booking a table by phone",
+     "prompt": "Ayat yang mana sesuai?",
+     "options": [
+      {
+       "text": "Boleh saya tempah meja untuk empat orang pukul lapan malam ini?",
+       "meaning": {
+        "en": "tempah = book; 'untuk empat orang' = for four people.",
+        "ja": "tempah＝予約する。untuk empat orang＝4人で。",
+        "ja_en": "tempah = reserve. untuk empat orang = for four people."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya ingin menempah meja untuk empat orang malam ini, sekitar pukul lapan, jika boleh.",
+       "meaning": {
+        "en": "menempah = book (standard form); 'jika boleh' softens the request.",
+        "ja": "menempah＝予約する（標準形）。jika boleh で頼みをやわらげる。",
+        "ja_en": "menempah = reserve (standard form). jika boleh softens the request."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Adakah meja kosong untuk empat orang sekitar pukul lapan malam ini? Kalau boleh, di bahagian yang agak tenang.",
+       "meaning": {
+        "en": "meja kosong = a free table; 'bahagian yang agak tenang' = a quieter area.",
+        "ja": "meja kosong＝空いている席。bahagian yang agak tenang＝少し静かな場所。",
+        "ja_en": "meja kosong = an empty table. bahagian yang agak tenang = a somewhat quiet area."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Boleh saya tempah meja untuk empat orang-orang pukul lapan malam ini?",
+       "meaning": {
+        "en": "empat orang = four people; after a number, don't double the noun.",
+        "ja": "empat orang＝4人。数字のあとは名詞を重ねない。",
+        "ja_en": "empat orang = four people. After a number, the noun isn't doubled."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "After a number, don't double: \"empat orang\", not \"empat orang-orang\".",
+        "ja": "数字のあとは重ねません：empat orang-orang ではなく empat orang。",
+        "ja_en": "After a number, don't double: not empat orang-orang but empat orang."
+       },
+       "fix": "Boleh saya tempah meja untuk empat orang pukul lapan malam ini?"
+      }
+     ]
+    },
+    {
+     "id": "mds-l15",
+     "kind": "pair",
+     "band": 2,
+     "context": "The bank officer needs your signature",
+     "options": [
+      {
+       "text": "Di mana saya perlu menandatangani borang ini?",
+       "meaning": {
+        "en": "menandatangani = to sign (something); tandatangan is the signature itself.",
+        "ja": "menandatangani＝（書類に）署名する。tandatangan は署名そのもの。",
+        "ja_en": "menandatangani = to sign (a document). tandatangan is the signature itself."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Di mana saya perlu buat sain?",
+       "meaning": {
+        "en": "tandatangan = signature; 'sain' is English 'sign', not standard Malay.",
+        "ja": "tandatangan＝署名。sain は英語 sign からで、標準マレー語ではない。",
+        "ja_en": "tandatangan = signature. sain is from English sign, not standard Malay."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "For サイン, standard Malay says \"tandatangan\": \"Di mana saya perlu menandatangani?\"",
+        "ja": "「サイン」は標準マレー語で tandatangan です：Di mana saya perlu menandatangani?",
+        "ja_en": "For 'sain', standard Malay says tandatangan: Di mana saya perlu menandatangani?"
+       },
+       "fix": "Di mana saya perlu menandatangani borang ini?",
+       "review": "'sain' (from English 'sign') is common in Malaysian speech, e.g. 'sain di sini'; standard Malay uses tandatangan / menandatangani."
+      }
+     ]
+    },
+    {
+     "id": "mds-l16",
+     "kind": "spot",
+     "band": 3,
+     "context": "Checking the delivery charge with the app",
+     "options": [
+      {
+       "text": "Saya mengenakan caj lebih tinggi daripada yang ditunjukkan dalam aplikasi.",
+       "meaning": {
+        "en": "dikenakan caj = was charged; mengenakan caj means you charged someone.",
+        "ja": "dikenakan caj＝請求された。mengenakan caj だと自分が請求したことになる。",
+        "ja_en": "dikenakan caj = was charged. mengenakan caj means you charged someone."
+       },
+       "verdict": "wrong",
+       "error": "passive",
+       "note": {
+        "en": "Mengenakan caj means you charged someone. You paid, so use the passive: \"Saya dikenakan caj\".",
+        "ja": "mengenakan caj は「自分が請求した」です。払ったのは自分なので受け身：Saya dikenakan caj。",
+        "ja_en": "mengenakan caj means 'I charged'. You are the one who paid, so passive: Saya dikenakan caj."
+       },
+       "fix": "Saya dikenakan caj lebih tinggi daripada yang ditunjukkan dalam aplikasi."
+      },
+      {
+       "text": "Caj penghantaran lebih tinggi daripada yang ditunjukkan dalam aplikasi.",
+       "meaning": {
+        "en": "lebih tinggi daripada = higher than; daripada is used for comparisons.",
+        "ja": "lebih tinggi daripada＝〜より高い。比較には daripada。",
+        "ja_en": "lebih tinggi daripada = higher than. daripada is used for comparing."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya dikenakan caj penghantaran yang lebih tinggi daripada harga dalam aplikasi.",
+       "meaning": {
+        "en": "dikenakan caj = was charged; di- because the charge was put on you.",
+        "ja": "dikenakan caj＝請求された。料金をかけられたのは自分なので di-。",
+        "ja_en": "dikenakan caj = was charged. di- because the charge was put on you."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mds-l17",
+     "kind": "pair",
+     "band": 3,
+     "context": "Customer service answers after a long wait",
+     "options": [
+      {
+       "text": "Hai, terima kasih kerana menjawab panggilan saya. Saya sudah menunggu agak lama, jadi saya harap perkara ini dapat diselesaikan dengan cepat.",
+       "meaning": {
+        "en": "saya harap ... dapat diselesaikan = I hope ... can be sorted out; firm but friendly.",
+        "ja": "saya harap ... dapat diselesaikan＝〜が解決できるといい。はっきり、でも感じよく。",
+        "ja_en": "saya harap ... dapat diselesaikan = I hope it can be solved. Clear but friendly."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Akhirnya! Saya sudah tunggu empat puluh minit. Perkhidmatan kamu sangat teruk.",
+       "meaning": {
+        "en": "kamu ... teruk = your ... terrible; blames the agent, and kamu is too familiar.",
+        "ja": "kamu ... teruk＝あんたの〜は最悪。担当者を責め、kamu もなれなれしい。",
+        "ja_en": "kamu ... teruk = your ... is the worst. Blames the agent, and kamu is too familiar."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but the agent didn't cause the wait. Thank them first; they will help you more.",
+        "ja": "正しいですが、待たせたのはその担当者ではありません。まずお礼を言えば、もっと助けてくれます。",
+        "ja_en": "It's correct, but that agent didn't make you wait. Thank them first and they'll help you more."
+       },
+       "fix": "Hai, terima kasih kerana menjawab panggilan saya. Saya sudah menunggu agak lama, jadi saya harap perkara ini dapat diselesaikan dengan cepat."
+      }
+     ]
+    },
+    {
+     "id": "mds-l18",
+     "kind": "slip",
+     "band": 3,
+     "context": "Daisuke emails the bank about a double charge",
+     "options": [
+      {
+       "text": "Tuan/Puan,",
+       "meaning": {
+        "en": "Tuan/Puan = Dear Sir or Madam; the standard opening of a formal letter.",
+        "ja": "Tuan/Puan＝拝啓（ご担当者様）。正式な手紙の標準的な書き出し。",
+        "ja_en": "Tuan/Puan = Dear Sir/Madam. The standard opening of a formal letter."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya menulis berkenaan dengan satu transaksi pada kad kredit saya.",
+       "meaning": {
+        "en": "berkenaan dengan = regarding; a formal way to name the subject.",
+        "ja": "berkenaan dengan＝〜に関して。用件を示す改まった言い方。",
+        "ja_en": "berkenaan dengan = concerning. A formal way to state the matter."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Saya dikenakan caj dua kali untuk makanan yang sama di 3 November.",
+       "meaning": {
+        "en": "pada 3 November = on 3 November; pada for dates and times, di for places.",
+        "ja": "pada 3 November＝11月3日に。日付・時刻は pada、場所は di。",
+        "ja_en": "pada 3 November = on 3 November. Dates and times take pada, places di."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Dates and times take pada: \"pada 3 November\". Di is for places: \"di restoran\".",
+        "ja": "日付や時刻には pada を使います：pada 3 November。di は場所です：di restoran。",
+        "ja_en": "Dates and times take pada: pada 3 November. di is for places: di restoran."
+       },
+       "fix": "Saya dikenakan caj dua kali untuk makanan yang sama pada 3 November."
+      },
+      {
+       "text": "Mohon pihak tuan memulangkan bayaran yang kedua.",
+       "meaning": {
+        "en": "mohon pihak tuan = I kindly ask you; polite and formal in letters.",
+        "ja": "mohon pihak tuan＝貴行にお願い申し上げます。手紙でのていねいで改まった言い方。",
+        "ja_en": "mohon pihak tuan = I respectfully ask your side. Polite and formal in letters."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Japanese に marks both dates and places (3日に, 店に). Malay splits it: pada for dates and times, di for places.",
+      "ja": "日本語の「に」は日付にも場所にも使います（3日に、店に）。マレー語は分けて、日付や時刻は pada、場所は di です。",
+      "ja_en": "Japanese 'ni' is used for both dates and places. Malay splits it: pada for dates and times, di for places."
+     }
+    },
+    {
+     "id": "mds-l19",
+     "kind": "choice",
+     "band": 4,
+     "context": "Asking the telco to drop a late fee",
+     "prompt": "Ayat yang mana sesuai?",
+     "options": [
+      {
+       "text": "Boleh batalkan caj lewat bayar itu? Saya lewat satu hari sahaja.",
+       "meaning": {
+        "en": "batalkan = cancel; 'satu hari sahaja' = only one day.",
+        "ja": "batalkan＝取り消す。satu hari sahaja＝1日だけ。",
+        "ja_en": "batalkan = cancel. satu hari sahaja = only one day."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya terlewat bayar satu hari kerana cuti umum. Bolehkah caj lewat bayar itu dibatalkan?",
+       "meaning": {
+        "en": "terlewat = ended up late; ter- for something that happened without intent.",
+        "ja": "terlewat＝（つい）遅れてしまった。ter- は意図せず起きたこと。",
+        "ja_en": "terlewat = ended up late. ter- for something that happened unintentionally."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Saya sudah lima tahun menjadi pelanggan dan sentiasa membayar tepat pada masanya. Adakah caj itu boleh dikecualikan untuk kali ini sahaja?",
+       "meaning": {
+        "en": "dikecualikan = waived; a formal passive that asks a favour, not a demand.",
+        "ja": "dikecualikan＝免除される。要求ではなく好意をお願いする改まった受け身。",
+        "ja_en": "dikecualikan = be exempted. A formal passive that asks a favour, not a demand."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Saya sudah menjadi pelanggan selama banyak tahun-tahun. Adakah caj itu boleh dikecualikan?",
+       "meaning": {
+        "en": "bertahun-tahun = for many years; use banyak or doubling, never both.",
+        "ja": "bertahun-tahun＝何年も。banyak か重ねるかのどちらか一方だけ。",
+        "ja_en": "bertahun-tahun = for many years. Either banyak or doubling, never both."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "Use banyak or doubling, not both. For 'many years', say \"bertahun-tahun\".",
+        "ja": "banyak と重ねる形は一緒に使いません。「何年も」は bertahun-tahun と言います。",
+        "ja_en": "Don't use banyak and doubling together. For 'many years', say bertahun-tahun."
+       },
+       "fix": "Saya sudah menjadi pelanggan selama bertahun-tahun. Adakah caj itu boleh dikecualikan?"
+      }
+     ]
+    },
+    {
+     "id": "mds-l20",
+     "kind": "pair",
+     "band": 2,
+     "context": "At a hotel restaurant",
+     "options": [
+      {
+       "text": "Berapa harga bufet untuk seorang?",
+       "meaning": {
+        "en": "bufet = buffet (often written 'buffet'); 'untuk seorang' = per person.",
+        "ja": "bufet＝ビュッフェ（buffet と書くことも多い）。untuk seorang＝1人あたり。",
+        "ja_en": "bufet = buffet (often written buffet). untuk seorang = per person."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Berapa harga viking untuk seorang?",
+       "meaning": {
+        "en": "bufet = buffet; 'viking' for a buffet is Japanese only.",
+        "ja": "bufet＝ビュッフェ。「バイキング」は日本だけの言い方。",
+        "ja_en": "bufet = buffet. 'Viking' for a buffet is only Japanese."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "バイキング is Japanese only. In Malaysia say \"bufet\" (often written buffet).",
+        "ja": "「バイキング」は日本だけの言い方です。マレーシアでは bufet と言います（buffet と書くことも多い）。",
+        "ja_en": "'Baikingu' is only used in Japan. In Malaysia say bufet (often written buffet)."
+       },
+       "fix": "Berapa harga bufet untuk seorang?"
+      }
+     ]
+    },
+    {
+     "id": "mds-l21",
+     "kind": "spot",
+     "band": 3,
+     "context": "Calling the bank: you've lost your card",
+     "options": [
+      {
+       "text": "Saya rasa kad saya hilang dengan LRT pagi tadi.",
+       "meaning": {
+        "en": "di dalam LRT = on the LRT; dengan means 'with' or 'by', not where.",
+        "ja": "di dalam LRT＝LRTの中で。dengan は「〜と、〜で（手段）」で、場所ではない。",
+        "ja_en": "di dalam LRT = inside the LRT. dengan is 'with / by means of', not a place."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Dengan means with or by. For where it happened, say \"di dalam LRT\".",
+        "ja": "dengan は「〜と一緒に、〜を使って」です。起きた場所は di dalam LRT と言います。",
+        "ja_en": "dengan means 'together with, using'. For the place where it happened, say di dalam LRT."
+       },
+       "fix": "Saya rasa kad saya hilang di dalam LRT pagi tadi."
+      },
+      {
+       "text": "Saya rasa kad saya hilang di dalam LRT pagi tadi.",
+       "meaning": {
+        "en": "di dalam = inside; di for where something happens.",
+        "ja": "di dalam＝〜の中で。出来事の場所は di。",
+        "ja_en": "di dalam = inside. The place where something happens is di."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya rasa kad saya dicuri di dalam LRT pagi tadi. Boleh tolong sekat kad itu dengan segera?",
+       "meaning": {
+        "en": "sekat = block (a card); 'dengan segera' = straight away.",
+        "ja": "sekat＝（カードを）止める。dengan segera＝すぐに。",
+        "ja_en": "sekat = block (a card). dengan segera = immediately."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mds-l22",
+     "kind": "pair",
+     "band": 3,
+     "context": "You want to call the company for free",
+     "options": [
+      {
+       "text": "Adakah nombor bebas tol yang boleh saya hubungi?",
+       "meaning": {
+        "en": "nombor bebas tol = a toll-free number; the call costs you nothing.",
+        "ja": "nombor bebas tol＝フリーダイヤル。通話料がかからない。",
+        "ja_en": "nombor bebas tol = toll-free number. The call costs nothing."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Adakah nombor free dial yang boleh saya hubungi?",
+       "meaning": {
+        "en": "bebas tol = toll-free; 'free dial' is Japanese-made English.",
+        "ja": "bebas tol＝通話無料。free dial は和製英語。",
+        "ja_en": "bebas tol = free of call charges. free dial is Japanese-made English."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "フリーダイヤル is Japanese-made English. In Malaysia say \"nombor bebas tol\" or toll-free number.",
+        "ja": "「フリーダイヤル」は和製英語です。マレーシアでは nombor bebas tol か toll-free number と言います。",
+        "ja_en": "'Furii daiyaru' is Japanese-made English. In Malaysia say nombor bebas tol or toll-free number."
+       },
+       "fix": "Adakah nombor bebas tol yang boleh saya hubungi?"
+      }
+     ]
+    },
+    {
+     "id": "mds-l23",
+     "kind": "slip",
+     "band": 3,
+     "context": "Daisuke takes a kettle back to the shop",
+     "options": [
+      {
+       "text": "Selamat pagi, Cik.",
+       "meaning": {
+        "en": "Cik = Miss; a polite way to address a young woman serving you.",
+        "ja": "Cik＝（若い女性に）〜さん。接客する女性へのていねいな呼びかけ。",
+        "ja_en": "Cik = Miss. A polite way to address a young woman serving you."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Cerek ini saya membeli di sini minggu lepas.",
+       "meaning": {
+        "en": "saya beli = I bought; with the object first, saya takes the root verb.",
+        "ja": "saya beli＝私が買った。目的語が先なら saya のあとは語根の動詞。",
+        "ja_en": "saya beli = I bought. When the object comes first, saya + root verb."
+       },
+       "verdict": "wrong",
+       "error": "passive",
+       "note": {
+        "en": "With the thing first, saya takes the root, no meN-: \"Cerek ini saya beli di sini.\"",
+        "ja": "物を先に言うとき、saya のあとは meN- のない語根です：Cerek ini saya beli di sini.",
+        "ja_en": "When you put the thing first, after saya use the root with no meN-: Cerek ini saya beli di sini."
+       },
+       "fix": "Cerek ini saya beli di sini minggu lepas."
+      },
+      {
+       "text": "Ini resitnya.",
+       "meaning": {
+        "en": "resitnya = the receipt for it; -nya links it to the kettle.",
+        "ja": "resitnya＝その領収書。-nya でやかんのものだと示す。",
+        "ja_en": "resitnya = its receipt. -nya shows it belongs to the kettle."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Boleh saya tukar dengan yang baharu?",
+       "meaning": {
+        "en": "tukar dengan = exchange for; 'yang baharu' = a new one.",
+        "ja": "tukar dengan＝〜と交換する。yang baharu＝新しいもの。",
+        "ja_en": "tukar dengan = exchange for. yang baharu = a new one."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese puts the topic first with は (このやかんは…買いました). Malay can too, but then saya takes the root verb: saya beli.",
+      "ja": "日本語は「は」で話題を先に出します（このやかんは〜で買いました）。マレー語でもできますが、その場合 saya のあとは語根：saya beli。",
+      "ja_en": "Japanese puts the topic first with 'wa'. Malay can do this too, but then after saya comes the root: saya beli."
+     }
+    },
+    {
+     "id": "mds-l24",
+     "kind": "choice",
+     "band": 3,
+     "context": "Cancelling your gym membership",
+     "prompt": "Ayat yang mana sesuai?",
+     "options": [
+      {
+       "text": "Saya ingin membatalkan keahlian saya.",
+       "meaning": {
+        "en": "membatalkan = cancel; keahlian = membership.",
+        "ja": "membatalkan＝解約する。keahlian＝会員資格。",
+        "ja_en": "membatalkan = cancel. keahlian = membership."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya akan berpindah ke Pulau Pinang bulan depan, jadi saya perlu membatalkan keahlian saya. Apa yang perlu saya lakukan?",
+       "meaning": {
+        "en": "akan berpindah = will move; akan marks a future plan.",
+        "ja": "akan berpindah＝引っ越す予定。akan は今後の予定を表す。",
+        "ja_en": "akan berpindah = will move. akan shows a future plan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Saya sudah berpindah ke Pulau Pinang bulan depan, jadi saya perlu membatalkan keahlian saya.",
+       "meaning": {
+        "en": "akan = will; sudah is for what has already happened, not next month.",
+        "ja": "akan＝〜する予定。sudah はもう起きたことで、来月には使わない。",
+        "ja_en": "akan = will. sudah is for things that already happened, not next month."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "Sudah is for what has happened. A plan for next month takes akan: \"akan berpindah\".",
+        "ja": "sudah はすでに起きたことに使います。来月の予定には akan：akan berpindah。",
+        "ja_en": "sudah is used for what already happened. A plan for next month takes akan: akan berpindah."
+       },
+       "fix": "Saya akan berpindah ke Pulau Pinang bulan depan, jadi saya perlu membatalkan keahlian saya."
+      },
+      {
+       "text": "Saya berhenti. Jangan potong duit dari kad saya lagi.",
+       "meaning": {
+        "en": "Jangan potong = don't deduct; a bare order to staff who must process it.",
+        "ja": "Jangan potong＝引き落とすな。手続きをする店員へのむき出しの命令。",
+        "ja_en": "Jangan potong = don't deduct. A bare order to the staff who will handle it."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it sounds like an order. Say you'd like to cancel and ask what to do.",
+        "ja": "正しいですが、命令に聞こえます。解約したいと伝えて、手続きをたずねましょう。",
+        "ja_en": "It's correct but sounds like an order. Say you'd like to cancel and ask about the procedure."
+       },
+       "fix": "Saya ingin membatalkan keahlian saya. Apa yang perlu saya lakukan?"
+      }
+     ]
+    },
+    {
+     "id": "mds-l25",
+     "kind": "pair",
+     "band": 4,
+     "context": "The bank says you must come to the branch in person",
+     "options": [
+      {
+       "text": "Saya faham ini peraturan bank, tetapi saya berada di luar negara sehingga 20 Disember. Adakah cara lain untuk melakukannya dalam talian?",
+       "meaning": {
+        "en": "saya faham ... tetapi = I understand ... but; accepts the rule before asking.",
+        "ja": "saya faham ... tetapi＝〜は理解しますが。規則を認めてから頼む。",
+        "ja_en": "saya faham ... tetapi = I understand ... but. Accepts the rule, then asks."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Peraturan itu mengarut. Saya tidak boleh datang.",
+       "meaning": {
+        "en": "mengarut = nonsense; insults the rule and the officer who follows it.",
+        "ja": "mengarut＝ばかげている。規則も、それに従う行員も見下すことになる。",
+        "ja_en": "mengarut = ridiculous. Looks down on the rule and the officer following it."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it insults the officer's rule. Accept it first, then ask for another way.",
+        "ja": "正しいですが、行員の規則をけなしています。まず受け入れてから、別の方法をたずねましょう。",
+        "ja_en": "It's correct but disparages the officer's rule. Accept it first, then ask about another way."
+       },
+       "fix": "Saya faham ini peraturan bank, tetapi saya berada di luar negara sehingga 20 Disember. Adakah cara lain untuk melakukannya dalam talian?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now speak for longer in Malay: a call to your telco and a problem at a restaurant. Use the questions as a guide.",
+    "ja": "今度はマレー語で長めに話しましょう：携帯会社への電話と、レストランでのトラブル。質問を手がかりにしてください。",
+    "ja_en": "Now let's speak for longer in Malay: a call to your mobile company and a problem at a restaurant. Use the questions as a guide."
+   },
+   "teacher": {
+    "en": "Pairs: the staff member says \"Maaf, saya tidak dapat buat begitu\" once. The customer stays polite and asks for another option.",
+    "ja": "ペアで：店員役は一度だけ「Maaf, saya tidak dapat buat begitu」と言います。客役はていねいなまま、別の方法を頼みます。",
+    "ja_en": "In pairs: the staff role says 'Maaf, saya tidak dapat buat begitu' once. The customer stays polite and asks for another option."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "mds-f1",
+     "band": 3,
+     "task": {
+      "en": "Call your telco: you have been charged for a music service you never ordered. Explain, ask for a refund and get the details before you hang up.",
+      "ja": "携帯会社に電話します。申し込んでいない音楽サービスの料金を請求されました。説明して返金を頼み、電話を切る前に詳細を聞きましょう。",
+      "ja_en": "Phone your mobile company. You were charged for a music service you never signed up for. Explain, ask for a refund and get the details before hanging up."
+     },
+     "questions": [
+      "Bagaimanakah anda menerangkan masalah itu sebagai fakta, bukan menyalahkan?",
+      "Bagaimanakah anda meminta wang itu dikembalikan?",
+      "Butiran apakah yang anda minta pada akhir panggilan?"
+     ],
+     "phrases": [
+      "Saya menelefon tentang...",
+      "Saya dikenakan caj untuk..., tetapi saya tidak pernah...",
+      "Saya rasa ada kesilapan.",
+      "Bolehkah ... dibatalkan?",
+      "Boleh saya minta nombor rujukan?"
+     ],
+     "models": {
+      "2": "Helo, saya menelefon tentang bil saya. Ada caj RM15 untuk perkhidmatan muzik. Saya tidak pernah pesan perkhidmatan itu. Boleh batalkan caj itu? Boleh saya minta nombor rujukan? Terima kasih.",
+      "3": "Selamat petang. Saya menelefon tentang bil bulan Oktober saya. Saya dikenakan caj RM15 untuk perkhidmatan muzik, tetapi saya tidak pernah melanggannya. Saya rasa ada kesilapan. Bolehkah langganan itu dibatalkan dan caj itu dikembalikan? Boleh saya minta nombor rujukan? Dan bilakah wang itu akan dikembalikan? Terima kasih atas bantuan Cik.",
+      "4": "Selamat petang, Cik. Saya menelefon tentang bil bulan Oktober saya. Saya dapati saya dikenakan caj RM15 untuk perkhidmatan muzik yang tidak pernah saya langgan, dan saya juga tidak menerima apa-apa mesej pengesahan. Saya rasa mungkin ada kesilapan dalam sistem. Sekiranya boleh, saya ingin langganan itu dibatalkan dan caj itu dikembalikan sepenuhnya. Sebelum saya letak telefon, boleh saya minta nombor rujukan aduan ini, dan bilakah jumlah itu akan dikreditkan semula ke akaun saya? Terima kasih kerana membantu."
+     }
+    },
+    {
+     "id": "mds-f2",
+     "kind": "spot",
+     "band": 3,
+     "context": "On the call to the telco",
+     "options": [
+      {
+       "text": "Saya mahu aduan tentang caj ini.",
+       "meaning": {
+        "en": "mengadu = to complain; aduan is the noun, 'a complaint'.",
+        "ja": "mengadu＝苦情を言う。aduan は名詞「苦情」。",
+        "ja_en": "mengadu = to complain. aduan is the noun 'a complaint'."
+       },
+       "verdict": "wrong",
+       "error": "affix",
+       "note": {
+        "en": "Aduan is the noun. Use the verb \"mengadu\", or say \"membuat aduan\" (make a complaint).",
+        "ja": "aduan は名詞です。動詞の mengadu を使うか、membuat aduan（苦情を申し立てる）と言います。",
+        "ja_en": "aduan is a noun. Use the verb mengadu, or say membuat aduan (file a complaint)."
+       },
+       "fix": "Saya mahu membuat aduan tentang caj ini."
+      },
+      {
+       "text": "Saya mahu membuat aduan tentang caj ini.",
+       "meaning": {
+        "en": "membuat aduan = make a complaint; the usual phrase with the noun aduan.",
+        "ja": "membuat aduan＝苦情を申し立てる。名詞 aduan を使うふつうの言い方。",
+        "ja_en": "membuat aduan = make a complaint. The usual phrase using the noun aduan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya dikenakan caj untuk perkhidmatan muzik yang tidak pernah saya langgan.",
+       "meaning": {
+        "en": "tidak pernah saya langgan = I never subscribed to; saya + root after yang.",
+        "ja": "tidak pernah saya langgan＝一度も申し込んでいない。yang のあとは saya＋語根。",
+        "ja_en": "tidak pernah saya langgan = have never subscribed. After yang, saya + root."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "mds-f3",
+     "band": 4,
+     "task": {
+      "en": "At a restaurant with a client: the food is very late and one dish is wrong. Tell the staff, ask for a fix, and keep the evening pleasant.",
+      "ja": "顧客とレストランにいます。料理がとても遅く、1品は間違っています。店員に伝え、対応を頼み、楽しい雰囲気を保ちましょう。",
+      "ja_en": "You're at a restaurant with a client. The food is very late and one dish is wrong. Tell the staff, ask them to fix it, and keep the evening pleasant."
+     },
+     "questions": [
+      "Bagaimanakah anda memanggil pelayan dengan sopan?",
+      "Bagaimanakah anda menerangkan dua masalah itu?",
+      "Apakah yang anda minta, dan apakah yang anda katakan kepada pelanggan anda?"
+     ],
+     "phrases": [
+      "Maaf mengganggu, Cik.",
+      "Kami sudah pesan kira-kira ... yang lalu.",
+      "Saya rasa ini bukan yang kami pesan.",
+      "Bolehkah ...?",
+      "Maaf, Encik Lim. Biasanya makanan di sini sangat sedap."
+     ],
+     "models": {
+      "2": "Maaf, Cik. Kami sudah pesan empat puluh minit yang lalu. Dan ini bukan makanan saya. Saya pesan ikan. Boleh tolong semak? Maaf, Encik Lim.",
+      "3": "Maaf mengganggu, Cik. Kami sudah pesan kira-kira empat puluh minit yang lalu, dan satu hidangan utama kami belum sampai lagi. Selain itu, saya rasa ini bukan yang saya pesan: saya minta ikan bakar. Bolehkah Cik semak kedua-duanya? Terima kasih. Maaf, Encik Lim. Biasanya makanan di sini sangat sedap.",
+      "4": "Maaf mengganggu, Cik. Kami sudah pesan kira-kira empat puluh minit yang lalu dan masih menunggu satu hidangan utama. Satu lagi, saya rasa hidangan ini bukan yang saya pesan; saya minta ikan bakar, bukan ayam. Bolehkah Cik semak dengan dapur dan beritahu kami berapa lama lagi? Terima kasih banyak. Encik Lim, maaf sangat tentang hal ini. Selalunya restoran ini sangat cepat, dan saya pilih tempat ini kerana ikan bakarnya memang terkenal."
+     }
+    },
+    {
+     "id": "mds-f4",
+     "kind": "spot",
+     "band": 2,
+     "context": "At the restaurant: you need more water",
+     "options": [
+      {
+       "text": "Maaf, boleh kami minta sejuk air lagi?",
+       "meaning": {
+        "en": "air sejuk = cold water; the noun air comes first, then sejuk.",
+        "ja": "air sejuk＝冷たい水。名詞 air が先、sejuk は後。",
+        "ja_en": "air sejuk = cold water. The noun air first, sejuk after."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "The noun comes first, then the describing word: \"air sejuk\", not \"sejuk air\".",
+        "ja": "名詞が先、説明する語は後です：sejuk air ではなく air sejuk。",
+        "ja_en": "The noun first, the describing word after: not sejuk air but air sejuk."
+       },
+       "fix": "Maaf, boleh kami minta air sejuk lagi?"
+      },
+      {
+       "text": "Maaf, boleh kami minta air sejuk lagi?",
+       "meaning": {
+        "en": "boleh kami minta = could we have; a polite request for more.",
+        "ja": "boleh kami minta＝いただけますか。おかわりのていねいな頼み方。",
+        "ja_en": "boleh kami minta = may we have. A polite way to ask for more."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Maaf, boleh tambah air sejuk untuk meja ini? Kami juga ingin melihat menu pencuci mulut.",
+       "meaning": {
+        "en": "pencuci mulut = dessert; 'ingin melihat' = would like to see.",
+        "ja": "pencuci mulut＝デザート。ingin melihat＝見たい。",
+        "ja_en": "pencuci mulut = dessert. ingin melihat = would like to see."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "Look back at today's rules, then do the five-item exit check.",
+    "ja": "今日のルールをふり返ってから、5問の確認テストをしましょう。",
+    "ja_en": "Look back on today's rules, then do the five-question check."
+   },
+   "teacher": {
+    "en": "Go back to the story from the warm-up. Ask the room for the first two sentences of a polite complaint about it, in Malay.",
+    "ja": "ウォームアップの話に戻り、それについてのていねいな苦情の最初の2文をマレー語でクラスに聞きましょう。",
+    "ja_en": "Return to the warm-up story and ask the class for the first two sentences of a polite complaint about it, in Malay."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "mds-m2",
+     "title": {
+      "en": "Today's five rules",
+      "ja": "今日の5つのルール",
+      "ja_en": "Today's five rules"
+     },
+     "points": [
+      {
+       "en": "Give the facts, then ask softly: \"Saya dikenakan caj dua kali. Bolehkah satu daripadanya dibatalkan?\"",
+       "ja": "事実を伝えてからやわらかく頼む：Saya dikenakan caj dua kali. Bolehkah satu daripadanya dibatalkan?",
+       "ja_en": "State the facts, then ask softly: Saya dikenakan caj dua kali. Bolehkah satu daripadanya dibatalkan?"
+      },
+      {
+       "en": "Blame the situation, not the person: \"Saya rasa ada kesilapan\". Use Encik or Cik, not kamu.",
+       "ja": "人ではなく状況のせいにする：Saya rasa ada kesilapan。kamu ではなく Encik や Cik を使う。",
+       "ja_en": "Blame the situation, not the person: Saya rasa ada kesilapan. Use Encik or Cik, not kamu."
+      },
+      {
+       "en": "Passive: \"saya dikenakan caj\" (I was charged); with the thing first, the root: \"cerek ini saya beli\".",
+       "ja": "受け身：saya dikenakan caj（請求された）。物を先に言うときは語根：cerek ini saya beli。",
+       "ja_en": "Passive: saya dikenakan caj (I was charged). With the thing first, the root: cerek ini saya beli."
+      },
+      {
+       "en": "Small words: \"empat puluh minit yang lalu\"; pada for dates, di for places, ke for going; tidak, bukan, belum.",
+       "ja": "小さな言葉：empat puluh minit yang lalu。日付は pada、場所は di、行き先は ke。tidak・bukan・belum の使い分け。",
+       "ja_en": "Small words: empat puluh minit yang lalu. pada for dates, di for places, ke for destination; tidak/bukan/belum."
+      },
+      {
+       "en": "Service words: tambah nilai (not caj), percuma (not servis), aduan (not klaim), bufet, nombor bebas tol.",
+       "ja": "サービスの言葉：tambah nilai（caj ではない）、percuma（servis ではない）、aduan（klaim ではない）、bufet、nombor bebas tol。",
+       "ja_en": "Service words: tambah nilai (not caj), percuma (not servis), aduan (not klaim), bufet, nombor bebas tol."
+      }
+     ]
+    },
+    {
+     "id": "mds-e1",
+     "kind": "pair",
+     "band": 2,
+     "context": "At the bank counter: a double charge",
+     "options": [
+      {
+       "text": "Saya dikenakan caj dua kali.",
+       "meaning": {
+        "en": "dikenakan caj = was charged; di- because the charge was put on you.",
+        "ja": "dikenakan caj＝請求された。料金をかけられたのは自分なので di-。",
+        "ja_en": "dikenakan caj = was charged. di- because the charge was put on you."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya mengenakan caj dua kali.",
+       "meaning": {
+        "en": "dikenakan caj = was charged; mengenakan caj means you charged someone.",
+        "ja": "dikenakan caj＝請求された。mengenakan caj だと自分が請求したことになる。",
+        "ja_en": "dikenakan caj = was charged. mengenakan caj means you charged someone."
+       },
+       "verdict": "wrong",
+       "error": "passive",
+       "note": {
+        "en": "You were charged, so use the passive: \"Saya dikenakan caj dua kali.\"",
+        "ja": "請求されたのは自分なので受け身にします：Saya dikenakan caj dua kali.",
+        "ja_en": "You were the one charged, so use the passive: Saya dikenakan caj dua kali."
+       },
+       "fix": "Saya dikenakan caj dua kali."
+      }
+     ]
+    },
+    {
+     "id": "mds-e2",
+     "kind": "pair",
+     "band": 2,
+     "context": "A charge you don't understand at the bank",
+     "options": [
+      {
+       "text": "Maaf, boleh terangkan caj ini sekali lagi?",
+       "meaning": {
+        "en": "boleh terangkan = could you explain; a polite question, not an order.",
+        "ja": "boleh terangkan＝説明していただけますか。命令ではなくていねいな質問。",
+        "ja_en": "boleh terangkan = could you explain. A polite question, not an order."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Terangkan caj ini.",
+       "meaning": {
+        "en": "Terangkan = explain; a bare order, too direct for a bank officer.",
+        "ja": "Terangkan＝説明しろ。むき出しの命令で、銀行員には直接的すぎる。",
+        "ja_en": "Terangkan = explain. A bare order, too direct for a bank officer."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it is an order. Add maaf and boleh: \"Maaf, boleh terangkan caj ini?\"",
+        "ja": "正しいですが、命令です。maaf と boleh を加えましょう：Maaf, boleh terangkan caj ini?",
+        "ja_en": "It's correct but an order. Add maaf and boleh: Maaf, boleh terangkan caj ini?"
+       },
+       "fix": "Maaf, boleh terangkan caj ini sekali lagi?"
+      }
+     ]
+    },
+    {
+     "id": "mds-e3",
+     "kind": "choice",
+     "band": 3,
+     "context": "Returning a faulty fan",
+     "prompt": "Ayat yang mana sesuai?",
+     "options": [
+      {
+       "text": "Kipas ini tidak berfungsi. Boleh saya dapatkan bayaran balik?",
+       "meaning": {
+        "en": "tidak berfungsi = doesn't work; tidak goes with verbs.",
+        "ja": "tidak berfungsi＝動かない。動詞には tidak。",
+        "ja_en": "tidak berfungsi = does not work. Verbs take tidak."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Maaf, kipas ini rosak selepas sehari. Boleh saya dapatkan bayaran balik, atau tukar dengan yang lain?",
+       "meaning": {
+        "en": "rosak selepas sehari = broke after a day; then two options to choose from.",
+        "ja": "rosak selepas sehari＝1日で壊れた。そのあと選べる2つの案を出す。",
+        "ja_en": "rosak selepas sehari = broke after one day. Then offers two options."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Kipas ini bukan berfungsi sejak semalam. Boleh saya dapatkan bayaran balik?",
+       "meaning": {
+        "en": "tidak berfungsi = doesn't work; bukan goes with nouns, not verbs.",
+        "ja": "tidak berfungsi＝動かない。bukan は名詞用で、動詞には使わない。",
+        "ja_en": "tidak berfungsi = does not work. bukan is for nouns, not verbs."
+       },
+       "verdict": "wrong",
+       "error": "negation",
+       "note": {
+        "en": "Verbs take tidak: \"tidak berfungsi\". Bukan is for nouns: \"bukan kipas saya\".",
+        "ja": "動詞には tidak を使います：tidak berfungsi。bukan は名詞です：bukan kipas saya。",
+        "ja_en": "Verbs take tidak: tidak berfungsi. bukan is for nouns: bukan kipas saya."
+       },
+       "fix": "Kipas ini tidak berfungsi sejak semalam. Boleh saya dapatkan bayaran balik?"
+      }
+     ]
+    },
+    {
+     "id": "mds-e4",
+     "kind": "spot",
+     "band": 3,
+     "context": "Calling the bus company's lost property office",
+     "options": [
+      {
+       "text": "Saya tertinggal payung ke dalam bas pagi tadi.",
+       "meaning": {
+        "en": "di dalam bas = on the bus; ke is for movement, di for where it is.",
+        "ja": "di dalam bas＝バスの中に。ke は移動、di はある場所。",
+        "ja_en": "di dalam bas = inside the bus. ke is for movement, di for where it is."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "The umbrella stayed on the bus, so use di: \"di dalam bas\". Ke is for going somewhere.",
+        "ja": "傘はバスに残っているので di を使います：di dalam bas。ke はどこかへ行くときです。",
+        "ja_en": "The umbrella stayed in the bus, so di: di dalam bas. ke is for going somewhere."
+       },
+       "fix": "Saya tertinggal payung di dalam bas pagi tadi."
+      },
+      {
+       "text": "Saya tertinggal payung di dalam bas pagi tadi.",
+       "meaning": {
+        "en": "tertinggal = left behind by accident; ter- for something not done on purpose.",
+        "ja": "tertinggal＝うっかり置き忘れた。ter- は意図しないこと。",
+        "ja_en": "tertinggal = accidentally left behind. ter- for something not intended."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya rasa saya tertinggal payung di dalam bas pukul 8.15 dari Bangsar. Adakah sesiapa telah menyerahkannya?",
+       "meaning": {
+        "en": "menyerahkannya = hand it in; -nya stands for the umbrella.",
+        "ja": "menyerahkannya＝それを届ける。-nya は傘を指す。",
+        "ja_en": "menyerahkannya = hand it over. -nya points to the umbrella."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mds-e5",
+     "kind": "slip",
+     "band": 2,
+     "context": "Daisuke at a busy restaurant",
+     "options": [
+      {
+       "text": "Maaf, Cik.",
+       "meaning": {
+        "en": "Maaf, Cik = excuse me, Miss; a polite way to call a waitress.",
+        "ja": "Maaf, Cik＝すみません。女性の店員を呼ぶていねいな言い方。",
+        "ja_en": "Maaf, Cik = excuse me (Miss). A polite way to call a female server."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Kami sudah pesan tiga puluh minit yang lalu.",
+       "meaning": {
+        "en": "tiga puluh minit yang lalu = thirty minutes ago.",
+        "ja": "tiga puluh minit yang lalu＝30分前。",
+        "ja_en": "tiga puluh minit yang lalu = 30 minutes ago."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Makanan kami bukan sampai lagi.",
+       "meaning": {
+        "en": "belum = not yet; bukan never goes before a verb like sampai.",
+        "ja": "belum＝まだ〜ない。bukan は sampai のような動詞の前には来ない。",
+        "ja_en": "belum = not yet. bukan never comes before a verb like sampai."
+       },
+       "verdict": "wrong",
+       "error": "negation",
+       "note": {
+        "en": "For 'not yet', say \"belum\": \"Makanan kami belum sampai lagi.\"",
+        "ja": "「まだ〜ない」は belum を使います：Makanan kami belum sampai lagi.",
+        "ja_en": "For 'not yet', use belum: Makanan kami belum sampai lagi."
+       },
+       "fix": "Makanan kami belum sampai lagi."
+      },
+      {
+       "text": "Boleh tolong semak?",
+       "meaning": {
+        "en": "boleh tolong semak = could you check; a polite request.",
+        "ja": "boleh tolong semak＝確認していただけますか。ていねいな頼み方。",
+        "ja_en": "boleh tolong semak = could you please check. A polite request."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese まだ来ていない uses one ない. Malay has its own word for 'not yet', belum, and bukan never goes with a verb.",
+      "ja": "日本語の「まだ来ていない」は「ない」一つです。マレー語には「まだ〜ない」専用の belum があり、bukan は動詞と使いません。",
+      "ja_en": "Japanese 'mada kite inai' uses a single 'nai'. Malay has belum just for 'not yet', and bukan is not used with verbs."
+     }
+    }
+   ]
+  }
+ ]
+}

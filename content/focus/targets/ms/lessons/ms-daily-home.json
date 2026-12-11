@@ -1,0 +1,1677 @@
+{
+ "id": "ms-daily-home",
+ "group": "daily",
+ "icon": "🏢",
+ "order": 8,
+ "title": {
+  "en": "Home and condo",
+  "ja": "住まいとコンドミニアム",
+  "ja_en": "Home and condominium",
+  "ms": "Rumah dan kondominium"
+ },
+ "summary": {
+  "en": "In Malay: report a problem to the management office, book and brief a contractor, and sort things out with the neighbours, in a condo in Klang Valley.",
+  "ja": "マレー語で、管理事務所に不具合を伝え、業者を手配して説明し、隣人とうまく話をつける。クランバレーのコンドミニアムでの場面です。",
+  "ja_en": "In Malay, report problems to the management office, arrange and explain things to contractors, and work things out with neighbours. Scenes in a condominium in the Klang Valley.",
+  "ms": "Dalam bahasa Melayu: laporkan masalah kepada pejabat pengurusan, tempah dan terangkan kepada kontraktor, dan selesaikan hal dengan jiran, di sebuah kondo di Lembah Klang."
+ },
+ "goal": {
+  "en": "Explain in Malay what is wrong at home and since when, ask for a visit politely, and raise a problem with a neighbour without starting a quarrel.",
+  "ja": "家で何が問題で、いつからそうなのかをマレー語で説明し、ていねいに来てもらうよう頼み、けんかにならずに隣人に問題を伝えられる。",
+  "ja_en": "You can explain in Malay what's wrong at home and since when, ask politely for someone to come, and bring up a problem with a neighbour without a fight.",
+  "ms": "Menerangkan apa yang rosak di rumah dan sejak bila, meminta lawatan dengan sopan, dan membangkitkan masalah dengan jiran tanpa bertengkar."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Talk about your home in Malaysia, in Malay. Then two quick pairs and a message to the guardhouse with one slip.",
+    "ja": "マレーシアでの住まいについて、マレー語で話しましょう。そのあと短い2択2問と、ミスが1つある守衛所へのメッセージです。",
+    "ja_en": "Let's talk in Malay about where you live in Malaysia. After that, two short two-choice questions and a message to the guardhouse with one mistake."
+   },
+   "teacher": {
+    "en": "Ask in Malay: Apa yang rosak di rumah anda tahun ini? Write two or three problems on the board in Malay for later.",
+    "ja": "マレー語で「Apa yang rosak di rumah anda tahun ini?」と聞きましょう。問題を2〜3個マレー語で板書しておき、あとで使います。",
+    "ja_en": "Ask in Malay 'Apa yang rosak di rumah anda tahun ini?' Write two or three problems on the board in Malay and use them later."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "mdh-w1",
+     "band": 2,
+     "task": {
+      "en": "Your home in Malaysia. Answer the three questions with examples.",
+      "ja": "マレーシアでの住まい。3つの質問に例を挙げて答えましょう。",
+      "ja_en": "Your home in Malaysia. Let's answer the three questions with examples."
+     },
+     "questions": [
+      "Anda tinggal di mana: kondominium, pangsapuri atau rumah teres?",
+      "Apa yang anda suka tentang rumah anda?",
+      "Apa yang pernah rosak di rumah anda, dan siapa yang membaikinya?"
+     ],
+     "phrases": [
+      "Saya tinggal di sebuah kondo di ...",
+      "Yang saya suka ialah ...",
+      "Bulan lepas, ... saya rosak.",
+      "Pejabat pengurusan menghantar ..."
+     ],
+     "models": {
+      "2": "Saya tinggal di sebuah kondo di Mont Kiara. Saya suka kolam renang dan gim. Bulan lepas, penghawa dingin saya rosak. Pejabat pengurusan menghantar juruteknik.",
+      "3": "Saya tinggal di sebuah kondo di Mont Kiara, di tingkat 12. Yang saya suka ialah pemandangannya dan kolam renangnya. Bulan lepas, penghawa dingin di bilik tidur saya rosak, jadi saya menelefon pejabat pengurusan, dan mereka menghantar juruteknik keesokan harinya.",
+      "4": "Saya menyewa sebuah kondo dua bilik di Mont Kiara, terutamanya kerana dekat dengan sekolah antarabangsa dan pejabat. Yang paling saya suka ialah kawalan keselamatannya dan kolam renangnya. Setakat ini, hanya ada satu masalah besar: air bocor dari unit di atas. Pejabat pengurusan mengambil masa kira-kira seminggu untuk menyelesaikannya, kerana pemiliknya berada di luar negara."
+     }
+    },
+    {
+     "id": "mdh-l01",
+     "kind": "pair",
+     "band": 2,
+     "context": "A new neighbour in the lift asks where you live",
+     "options": [
+      {
+       "text": "Saya tinggal di sebuah kondominium di Mont Kiara.",
+       "meaning": {
+        "en": "kondominium = a condo, a flat in a block with shared facilities; the word for Japanese マンション.",
+        "ja": "kondominium＝共用施設のある集合住宅の1戸。日本語の「マンション」にあたる語。",
+        "ja_en": "kondominium = one unit of a multi-unit building with shared facilities. The word corresponding to Japanese 'manshon'."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya tinggal di sebuah mansion di Mont Kiara.",
+       "meaning": {
+        "en": "mansion = a very large private house; for マンション say kondominium or kondo.",
+        "ja": "mansion＝とても大きな邸宅。「マンション」は kondominium か kondo。",
+        "ja_en": "mansion = a very large mansion. 'Manshon' is kondominium or kondo."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "A mansion is a huge private house (rumah agam). For マンション, say kondominium, or kondo in everyday talk.",
+        "ja": "mansion は大邸宅（rumah agam）のことです。「マンション」は kondominium、ふだんの会話なら kondo と言いましょう。",
+        "ja_en": "A mansion is a large mansion (rumah agam). 'Manshon' should be kondominium, or kondo in daily conversation."
+       },
+       "fix": "Saya tinggal di sebuah kondominium di Mont Kiara."
+      }
+     ]
+    },
+    {
+     "id": "mdh-l02",
+     "kind": "pair",
+     "band": 2,
+     "context": "Your neighbour's renovation starts at 8 a.m. on Sunday",
+     "options": [
+      {
+       "text": "Maaf mengganggu, Puan Lee. Boleh tak kontraktor mula menggerudi lewat sedikit pada hari Ahad?",
+       "meaning": {
+        "en": "Boleh tak …? = could they …?; a soft question that leaves the neighbour room to agree.",
+        "ja": "Boleh tak …?＝〜してもらえますか。相手が受け入れやすいやわらかい質問。",
+        "ja_en": "Boleh tak …? = could you have them ~? A soft question that's easy for the other person to accept."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Awak terlalu bising. Hentikan kerja menggerudi pada hari Ahad.",
+       "meaning": {
+        "en": "Hentikan = stop it; a bare order, correct Malay, but it starts a quarrel with a neighbour.",
+        "ja": "Hentikan＝やめなさい。むき出しの命令。マレー語は正しいが、隣人とけんかになる。",
+        "ja_en": "Hentikan = stop it. A bare order. Correct Malay, but it causes a fight with the neighbour."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Malay, but an order to a neighbour sounds hostile. Apologise first, then ask: Maaf mengganggu, boleh tak …?",
+        "ja": "マレー語は正しいですが、隣人への命令は敵意があるように聞こえます。まず謝ってから頼みましょう：Maaf mengganggu, boleh tak …?",
+        "ja_en": "The Malay is correct, but an order to a neighbour sounds hostile. Apologise first, then ask: Maaf mengganggu, boleh tak …?"
+       },
+       "fix": "Maaf mengganggu, Puan Lee. Boleh tak kontraktor mula menggerudi lewat sedikit pada hari Ahad?"
+      }
+     ]
+    },
+    {
+     "id": "mdh-l03",
+     "kind": "slip",
+     "band": 2,
+     "context": "Haruka messages the guardhouse at night",
+     "options": [
+      {
+       "text": "Selamat malam, Encik. Ini Haruka dari unit 12-3A.",
+       "meaning": {
+        "en": "Ini Haruka = this is Haruka; the usual way to say who you are in a message.",
+        "ja": "Ini Haruka＝こちらハルカです。メッセージで名乗るふつうの言い方。",
+        "ja_en": "Ini Haruka = this is Haruka. The usual way to give your name in a message."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Air menitis dari dapur siling.",
+       "meaning": {
+        "en": "siling dapur = the kitchen ceiling; the main noun (siling) comes first, then dapur.",
+        "ja": "siling dapur＝台所の天井。主な名詞 siling が先、dapur が後。",
+        "ja_en": "siling dapur = the kitchen's ceiling. The main noun siling comes first, dapur after."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "In Malay the main noun comes first: siling dapur (the ceiling of the kitchen). Dapur siling would mean a ceiling kitchen.",
+        "ja": "マレー語では主な名詞が先です：siling dapur（台所の天井）。dapur siling だと「天井の台所」のように聞こえます。",
+        "ja_en": "In Malay the main noun comes first: siling dapur (the kitchen's ceiling). dapur siling sounds like 'the ceiling's kitchen'."
+       },
+       "fix": "Air menitis dari siling dapur."
+      },
+      {
+       "text": "Boleh tak Encik hantar seseorang untuk memeriksanya malam ini?",
+       "meaning": {
+        "en": "hantar seseorang = send someone; memeriksanya = check it, the leak.",
+        "ja": "hantar seseorang＝だれかを送る。memeriksanya＝それ（水漏れ）を調べる。",
+        "ja_en": "hantar seseorang = send someone. memeriksanya = examine it (the leak)."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese puts the describing noun first: 台所の天井 (kitchen's ceiling). Malay reverses it: siling dapur, ceiling first, kitchen after.",
+      "ja": "日本語は説明する名詞が先です：台所の天井。マレー語は逆で、siling dapur と天井が先、台所が後です。",
+      "ja_en": "In Japanese the describing noun comes first: 'daidokoro no tenjou'. Malay is the reverse: siling dapur, ceiling first, kitchen after."
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Listen to Haruka calling the management office about a leak. Notice the highlighted phrases, then check what you noticed.",
+    "ja": "Haruka が水漏れについて管理事務所に電話します。色のついた表現に注目してから、気づいたことを確認しましょう。",
+    "ja_en": "Haruka phones the management office about a water leak. Pay attention to the coloured expressions, then check what you noticed."
+   },
+   "teacher": {
+    "en": "Play the call (P). Ask: how does Haruka say how long the leak has been going on? Which words carry the time?",
+    "ja": "電話を再生（P）して「Haruka は水漏れがどのくらい続いているかをどう言った？時を表しているのはどの語？」と聞きましょう。",
+    "ja_en": "Play the call (P) and ask 'How did Haruka say how long the leak has continued? Which words show the time?'"
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "mdh-m1",
+     "title": {
+      "en": "Reporting a leak to the management office",
+      "ja": "管理事務所に水漏れを伝える",
+      "ja_en": "Reporting a water leak to the management office",
+      "ms": "Melaporkan kebocoran kepada pejabat pengurusan"
+     },
+     "lines": [
+      {
+       "speaker": "Haruka",
+       "text": "Helo, Encik Farid. **Saya telefon dari unit 12-3A.** **Ada kebocoran** di siling bilik air saya."
+      },
+      {
+       "speaker": "Encik Farid",
+       "text": "Alamak. Sejak bila?"
+      },
+      {
+       "speaker": "Haruka",
+       "text": "Air **sudah menitis sejak** semalam, dan **semakin teruk**."
+      },
+      {
+       "speaker": "Encik Farid",
+       "text": "Mungkin dari unit di atas. Saya hantar juruteknik kami."
+      },
+      {
+       "speaker": "Haruka",
+       "text": "Terima kasih. **Bolehkah dia datang** sebelum pukul 12? **Saya bekerja dari rumah** hari ini."
+      },
+      {
+       "speaker": "Encik Farid",
+       "text": "Boleh. Dia datang pukul 11."
+      },
+      {
+       "speaker": "Haruka",
+       "text": "Baik. **Tolong beritahu saya** kalau air itu datang dari unit di atas, ya? **Terima kasih banyak-banyak.**"
+      },
+      {
+       "speaker": "Encik Farid",
+       "text": "Sama-sama. Nanti saya maklumkan."
+      }
+     ],
+     "points": [
+      {
+       "en": "Say where you live and what is wrong: Saya telefon dari unit 12-3A. Ada kebocoran di ...",
+       "ja": "どこに住んでいて何が問題かを言う：Saya telefon dari unit 12-3A. Ada kebocoran di ...",
+       "ja_en": "Say where you live and what the problem is: Saya telefon dari unit 12-3A. Ada kebocoran di ..."
+      },
+      {
+       "en": "Still going on: sudah or masih with sejak. The verb never changes: Air sudah menitis sejak semalam.",
+       "ja": "今も続いていること：sudah か masih に sejak。動詞の形は変わらない：Air sudah menitis sejak semalam.",
+       "ja_en": "Still continuing: sudah or masih with sejak. The verb's form doesn't change: Air sudah menitis sejak semalam."
+      },
+      {
+       "en": "Ask politely and give a reason: Bolehkah dia datang sebelum pukul 12? Saya bekerja dari rumah hari ini.",
+       "ja": "理由を添えて、ていねいに頼む：Bolehkah dia datang sebelum pukul 12? Saya bekerja dari rumah hari ini.",
+       "ja_en": "Ask politely with a reason: Bolehkah dia datang sebelum pukul 12? Saya bekerja dari rumah hari ini."
+      },
+      {
+       "en": "Close by asking for news: Tolong beritahu saya ..., ya? Terima kasih banyak-banyak.",
+       "ja": "知らせを頼んで終える：Tolong beritahu saya ..., ya? Terima kasih banyak-banyak.",
+       "ja_en": "Finish by asking to be told: Tolong beritahu saya ..., ya? Terima kasih banyak-banyak."
+      }
+     ]
+    },
+    {
+     "id": "mdh-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "Telling the office how long the washing machine has been broken",
+     "prompt": "Encik Farid: \"Sejak bila mesin basuh itu rosak?\" Pilih semua jawapan yang betul.",
+     "options": [
+      {
+       "text": "Mesin basuh itu sudah rosak sejak hari Isnin.",
+       "meaning": {
+        "en": "sudah rosak sejak = has been broken since; sudah plus sejak covers 'from then until now'.",
+        "ja": "sudah rosak sejak＝〜からずっと壊れている。sudah と sejak で「その時から今まで」。",
+        "ja_en": "sudah rosak sejak = has been broken since ~. sudah and sejak give 'from then until now'."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Mesin basuh itu berhenti berfungsi pada hari Isnin, dan sampai sekarang masih belum dibaiki.",
+       "meaning": {
+        "en": "masih belum dibaiki = still not repaired; when it started, then the situation now.",
+        "ja": "masih belum dibaiki＝まだ修理されていない。始まった時と、今の状況。",
+        "ja_en": "masih belum dibaiki = still not repaired. When it began, and the situation now."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Mesin basuh itu sedang rosak sejak hari Isnin.",
+       "meaning": {
+        "en": "sedang rosak = 'is in the middle of breaking'; sedang is for actions, so sudah or masih rosak.",
+        "ja": "sedang rosak＝「壊れている最中」。sedang は動作用なので sudah か masih rosak。",
+        "ja_en": "sedang rosak = 'in the middle of breaking'. sedang is for actions, so sudah or masih rosak."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "Rosak is a state, not an action, so it does not take sedang. Say sudah rosak sejak or masih rosak.",
+        "ja": "rosak は動作ではなく状態なので sedang は使いません。sudah rosak sejak か masih rosak と言いましょう。",
+        "ja_en": "rosak is a state, not an action, so sedang isn't used. Say sudah rosak sejak or masih rosak."
+       },
+       "fix": "Mesin basuh itu sudah rosak sejak hari Isnin."
+      }
+     ]
+    },
+    {
+     "id": "mdh-l05",
+     "kind": "pair",
+     "band": 2,
+     "context": "Booking the contractor",
+     "options": [
+      {
+       "text": "Boleh Encik datang pada pagi Sabtu?",
+       "meaning": {
+        "en": "pada pagi Sabtu = on Saturday morning; pada goes before a day or a time.",
+        "ja": "pada pagi Sabtu＝土曜日の朝に。曜日や時の前には pada。",
+        "ja_en": "pada pagi Sabtu = on Saturday morning. Before a day or time, pada."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Boleh Encik datang di pagi Sabtu?",
+       "meaning": {
+        "en": "di pagi Sabtu = 'at' Saturday morning; di is for places, a time takes pada.",
+        "ja": "di pagi Sabtu＝土曜の朝「で」。di は場所用、時には pada。",
+        "ja_en": "di pagi Sabtu = 'at' Saturday morning. di is for places; for time, pada."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Di is for places. Before a day or a time of day, standard Malay uses pada: pada pagi Sabtu.",
+        "ja": "di は場所に使います。曜日や時間帯の前には、標準マレー語では pada を使います：pada pagi Sabtu。",
+        "ja_en": "di is used for places. Before a day or time of day, standard Malay uses pada: pada pagi Sabtu."
+       },
+       "fix": "Boleh Encik datang pada pagi Sabtu?",
+       "review": "'Di hari Sabtu' and 'di pagi Sabtu' are heard in casual speech (often from Indonesian influence); DBP standard uses pada."
+      }
+     ]
+    },
+    {
+     "id": "mdh-l06",
+     "kind": "spot",
+     "band": 2,
+     "context": "Telling the contractor what is wrong with the toilet",
+     "options": [
+      {
+       "text": "Pam tandas bukan berfungsi dengan baik.",
+       "meaning": {
+        "en": "tidak berfungsi = does not work; bukan is for nouns, a verb takes tidak.",
+        "ja": "tidak berfungsi＝作動しない。bukan は名詞用、動詞には tidak。",
+        "ja_en": "tidak berfungsi = doesn't work. bukan is for nouns; verbs take tidak."
+       },
+       "verdict": "wrong",
+       "error": "negation",
+       "note": {
+        "en": "Berfungsi is a verb, so use tidak: Pam tandas tidak berfungsi. Bukan goes with nouns: bukan tandas saya.",
+        "ja": "berfungsi は動詞なので tidak を使います：Pam tandas tidak berfungsi。bukan は名詞と使います：bukan tandas saya。",
+        "ja_en": "berfungsi is a verb, so use tidak: Pam tandas tidak berfungsi. bukan is used with nouns: bukan tandas saya."
+       },
+       "fix": "Pam tandas tidak berfungsi dengan baik."
+      },
+      {
+       "text": "Pam tandas tidak berfungsi dengan baik.",
+       "meaning": {
+        "en": "pam tandas = the toilet flush; tidak berfungsi = does not work properly.",
+        "ja": "pam tandas＝トイレの水を流す装置。tidak berfungsi＝うまく動かない。",
+        "ja_en": "pam tandas = the device that flushes the toilet. tidak berfungsi = doesn't work properly."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Tandas itu tidak boleh dipam dengan betul, dan airnya mengalir tanpa henti.",
+       "meaning": {
+        "en": "mengalir tanpa henti = keeps running; the water does not stop after you flush.",
+        "ja": "mengalir tanpa henti＝流れ続ける。流したあと水が止まらない。",
+        "ja_en": "mengalir tanpa henti = keeps flowing. The water doesn't stop after flushing."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mdh-l07",
+     "kind": "slip",
+     "band": 3,
+     "context": "Haruka explains the problems to Encik Tan, the contractor",
+     "options": [
+      {
+       "text": "Paip air di sinki dapur asyik menitis.",
+       "meaning": {
+        "en": "asyik menitis = keeps dripping; asyik means something happens again and again.",
+        "ja": "asyik menitis＝しずくが止まらない。asyik は何度も続くこと。",
+        "ja_en": "asyik menitis = keeps dripping. asyik means it continues again and again."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya sudah cuba tutup ketat-ketat, tetapi airnya masih menitis.",
+       "meaning": {
+        "en": "sudah cuba = have already tried; masih menitis = still drips, so it did not help.",
+        "ja": "sudah cuba＝もう試した。masih menitis＝まだ漏れるので、効果がなかった。",
+        "ja_en": "sudah cuba = already tried. masih menitis = still dripping, so it didn't work."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Satu lagi, tahun depan saya mahu membuat reformasi bilik air.",
+       "meaning": {
+        "en": "ubah suai = renovate; reformasi means political or social reform, not building work.",
+        "ja": "ubah suai＝改装する。reformasi は政治・社会の改革で、工事ではない。",
+        "ja_en": "ubah suai = renovate. reformasi is political or social reform, not construction work."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "Reformasi is reform of a system or a government. For リフォーム, say mengubah suai bilik air.",
+        "ja": "reformasi は制度や政治の改革です。「リフォーム」は mengubah suai bilik air と言いましょう。",
+        "ja_en": "reformasi is reform of a system or politics. For 'rifoomu', say mengubah suai bilik air."
+       },
+       "fix": "Satu lagi, tahun depan saya mahu mengubah suai bilik air."
+      },
+      {
+       "text": "Boleh Encik berikan sebut harga untuk kerja itu juga?",
+       "meaning": {
+        "en": "sebut harga = a quotation, the price given before the work starts.",
+        "ja": "sebut harga＝見積もり。作業の前に出す値段。",
+        "ja_en": "sebut harga = an estimate. The price given before the work."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "リフォーム comes from English 'reform', so learners reach for reformasi. In Malay that is political reform; homes are diubah suai.",
+      "ja": "リフォームは英語の reform から来ているので reformasi を使いがちです。マレー語では政治改革の意味で、家は diubah suai と言います。",
+      "ja_en": "'Rifoomu' comes from English reform, so people tend to use reformasi. In Malay it means political reform; for a home, say diubah suai."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Eighteen short items: the guardhouse, the office, the contractor and the neighbours. Read every explanation, even when you are right.",
+    "ja": "短い問題が18問：守衛所、管理事務所、業者、隣人。正解のときも、説明は全部読みましょう。",
+    "ja_en": "18 short questions: the guardhouse, the management office, contractors, neighbours. Even when you're right, read all the explanations."
+   },
+   "teacher": {
+    "en": "For the neighbour items, ask two learners to act them out in Malay: one says the blunt line, the other reacts honestly. Then try the softer line.",
+    "ja": "隣人の問題では2人にマレー語で演じてもらいましょう。1人がぶっきらぼうな文を言い、もう1人は正直に反応します。そのあとやわらかい文を試します。",
+    "ja_en": "For the neighbour questions, have two people act them out in Malay. One says the blunt line and the other reacts honestly. Then try the soft line."
+   },
+   "steps": [
+    {
+     "id": "mdh-l08",
+     "kind": "pair",
+     "band": 2,
+     "context": "At the guardhouse at 5 p.m.: a friend is visiting tonight",
+     "options": [
+      {
+       "text": "Kawan saya akan datang pukul tujuh malam ini. Tolong benarkan dia masuk, ya?",
+       "meaning": {
+        "en": "akan datang = will come; the visit is still ahead, so akan.",
+        "ja": "akan datang＝来る予定。訪問はまだ先なので akan。",
+        "ja_en": "akan datang = will come. The visit is still in the future, so akan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Kawan saya sudah datang pukul tujuh malam ini. Tolong benarkan dia masuk, ya?",
+       "meaning": {
+        "en": "sudah datang = has already come; the friend has not arrived yet, so akan datang.",
+        "ja": "sudah datang＝もう来た。友人はまだ来ていないので akan datang。",
+        "ja_en": "sudah datang = already came. The friend hasn't come yet, so akan datang."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "It is 5 p.m., so seven o'clock is still ahead. Use akan for what will happen: akan datang.",
+        "ja": "今は午後5時なので、7時はまだ先です。これから起こることには akan を使います：akan datang。",
+        "ja_en": "It's 5 p.m. now, so 7 o'clock is still ahead. For things that will happen, use akan: akan datang."
+       },
+       "fix": "Kawan saya akan datang pukul tujuh malam ini. Tolong benarkan dia masuk, ya?"
+      }
+     ]
+    },
+    {
+     "id": "mdh-l09",
+     "kind": "choice",
+     "band": 3,
+     "context": "Asking the management office about the rules",
+     "prompt": "Pilih semua soalan yang betul.",
+     "options": [
+      {
+       "text": "Boleh saya letak basikal di tempat letak kereta?",
+       "meaning": {
+        "en": "tempat letak kereta = the car park; boleh saya …? asks if you may do something.",
+        "ja": "tempat letak kereta＝駐車場。boleh saya …? で自分がしてよいかを聞く。",
+        "ja_en": "tempat letak kereta = car park. boleh saya …? asks whether you may do it."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Adakah penghuni dibenarkan menyimpan basikal di tempat letak kereta?",
+       "meaning": {
+        "en": "dibenarkan = allowed; the di- form asks what the rules permit.",
+        "ja": "dibenarkan＝許されている。di- の形で規則が許しているかを聞く。",
+        "ja_en": "dibenarkan = is permitted. The di- form asks whether the rules permit it."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Adakah penghuni membenarkan menyimpan basikal di tempat letak kereta?",
+       "meaning": {
+        "en": "membenarkan = to allow (someone); residents are the ones allowed, so dibenarkan.",
+        "ja": "membenarkan＝（人に）許す。住人は許される側なので dibenarkan。",
+        "ja_en": "membenarkan = to allow (someone). The residents are the ones being allowed, so dibenarkan."
+       },
+       "verdict": "wrong",
+       "error": "passive",
+       "note": {
+        "en": "With membenarkan, the residents are the ones giving permission. They receive it, so use the di- form: penghuni dibenarkan.",
+        "ja": "membenarkan だと住人が許可を出す側になります。住人は許可を受ける側なので di- の形：penghuni dibenarkan。",
+        "ja_en": "With membenarkan the residents become the ones giving permission. They receive it, so the di- form: penghuni dibenarkan."
+       },
+       "fix": "Adakah penghuni dibenarkan menyimpan basikal di tempat letak kereta?"
+      }
+     ]
+    },
+    {
+     "id": "mdh-l10",
+     "kind": "pair",
+     "band": 2,
+     "context": "Chatting with your new neighbour in the lift",
+     "options": [
+      {
+       "text": "Perabot saya dari Jepun belum sampai lagi.",
+       "meaning": {
+        "en": "belum sampai lagi = has not arrived yet; belum means not yet, but it will come.",
+        "ja": "belum sampai lagi＝まだ届いていない。belum は「まだ〜ない（いずれ来る）」。",
+        "ja_en": "belum sampai lagi = hasn't arrived yet. belum means 'not yet (but will come)'."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Perabot saya dari Jepun tidak sampai lagi.",
+       "meaning": {
+        "en": "tidak … lagi = no longer; for 'not yet' standard Malay uses belum.",
+        "ja": "tidak … lagi＝もう〜ない。「まだ〜ない」は標準マレー語で belum。",
+        "ja_en": "tidak … lagi = no longer ~. 'Not yet' in standard Malay is belum."
+       },
+       "verdict": "wrong",
+       "error": "negation",
+       "note": {
+        "en": "For something that has not happened yet but will, use belum: belum sampai lagi. Tidak … lagi means no longer.",
+        "ja": "まだ起きていないがいずれ起きることには belum を使います：belum sampai lagi。tidak … lagi は「もう〜ない」です。",
+        "ja_en": "For something that hasn't happened yet but will, use belum: belum sampai lagi. tidak … lagi means 'no longer'."
+       },
+       "fix": "Perabot saya dari Jepun belum sampai lagi.",
+       "review": "'Tak sampai lagi' is very common in Malaysian speech for 'not here yet'; standard (DBP) Malay uses belum."
+      }
+     ]
+    },
+    {
+     "id": "mdh-l11",
+     "kind": "spot",
+     "band": 3,
+     "context": "Writing to the management office about noise",
+     "options": [
+      {
+       "text": "Saya ingin membuat aduan kepada bunyi bising dari unit di atas.",
+       "meaning": {
+        "en": "aduan tentang = a complaint about; kepada is for the person who receives it.",
+        "ja": "aduan tentang＝〜についての苦情。kepada は受け取る人に使う。",
+        "ja_en": "aduan tentang = a complaint about ~. kepada is used for the person who receives it."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "A complaint is about something: aduan tentang (or mengenai). Kepada names who receives it: aduan kepada pejabat pengurusan.",
+        "ja": "苦情の内容には tentang（mengenai）を使います。kepada は受け取る相手です：aduan kepada pejabat pengurusan。",
+        "ja_en": "For the content of a complaint, use tentang (mengenai). kepada is the receiver: aduan kepada pejabat pengurusan."
+       },
+       "fix": "Saya ingin membuat aduan tentang bunyi bising dari unit di atas."
+      },
+      {
+       "text": "Saya ingin membuat aduan tentang bunyi bising dari unit di atas.",
+       "meaning": {
+        "en": "membuat aduan = make a complaint; ingin makes it polite and formal.",
+        "ja": "membuat aduan＝苦情を申し立てる。ingin でていねいで改まった言い方になる。",
+        "ja_en": "membuat aduan = file a complaint. ingin makes it polite and formal."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Sejak minggu lepas, ada bunyi bising dari unit di atas setiap malam selepas tengah malam.",
+       "meaning": {
+        "en": "selepas tengah malam = after midnight; sejak minggu lepas says how long it has gone on.",
+        "ja": "selepas tengah malam＝夜中の12時すぎ。sejak minggu lepas で続いている期間を言う。",
+        "ja_en": "selepas tengah malam = after midnight. sejak minggu lepas says how long it has continued."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mdh-l12",
+     "kind": "pair",
+     "band": 3,
+     "context": "The guard can't reach you",
+     "options": [
+      {
+       "text": "Interkom di unit saya rosak, jadi pengawal tidak dapat menghubungi saya.",
+       "meaning": {
+        "en": "interkom = the door phone that links the unit to the guardhouse.",
+        "ja": "interkom＝部屋と守衛所をつなぐインターホン。",
+        "ja_en": "interkom = the intercom connecting the unit and the guardhouse."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Interphone di unit saya rosak, jadi pengawal tidak dapat menghubungi saya.",
+       "meaning": {
+        "en": "interkom = door phone; interphone comes from Japanese インターホン, not Malay.",
+        "ja": "interkom＝インターホン。interphone は日本語「インターホン」から来た語で、マレー語ではない。",
+        "ja_en": "interkom = intercom. interphone comes from the Japanese 'intaahon', not Malay."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "インターホン is Japanese-made English. In Malay the door phone to the guardhouse is the interkom.",
+        "ja": "「インターホン」は和製英語です。マレー語では守衛所とつながる機器は interkom です。",
+        "ja_en": "'Intaahon' is Japanese-made English. In Malay the device connected to the guardhouse is interkom."
+       },
+       "fix": "Interkom di unit saya rosak, jadi pengawal tidak dapat menghubungi saya.",
+       "review": "Interkom is the DBP form; check that no Malaysian condos label this device 'interphone' in everyday use."
+      }
+     ]
+    },
+    {
+     "id": "mdh-l13",
+     "kind": "slip",
+     "band": 2,
+     "context": "Haruka messages her landlord, Encik Wong",
+     "options": [
+      {
+       "text": "Selamat pagi, Encik Wong. Maaf mengganggu awal pagi.",
+       "meaning": {
+        "en": "Maaf mengganggu = sorry to bother you; the usual polite opening.",
+        "ja": "Maaf mengganggu＝お邪魔してすみません。ふつうのていねいな書き出し。",
+        "ja_en": "Maaf mengganggu = sorry to bother you. The usual polite opening."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Kulkas di dapur tiba-tiba rosak pagi tadi.",
+       "meaning": {
+        "en": "peti sejuk = fridge; kulkas is the Indonesian word, not used in Malaysia.",
+        "ja": "peti sejuk＝冷蔵庫。kulkas はインドネシア語で、マレーシアでは使わない。",
+        "ja_en": "peti sejuk = refrigerator. kulkas is Indonesian, not used in Malaysia."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "Kulkas is Indonesian. In Malaysia a fridge is a peti sejuk.",
+        "ja": "kulkas はインドネシア語です。マレーシアでは冷蔵庫は peti sejuk です。",
+        "ja_en": "kulkas is Indonesian. In Malaysia a refrigerator is peti sejuk."
+       },
+       "fix": "Peti sejuk di dapur tiba-tiba rosak pagi tadi."
+      },
+      {
+       "text": "Makanan di dalamnya sudah tidak sejuk lagi.",
+       "meaning": {
+        "en": "sudah tidak … lagi = no longer; the food was cold before, now it is not.",
+        "ja": "sudah tidak … lagi＝もう〜ない。前は冷えていたが、今は冷えていない。",
+        "ja_en": "sudah tidak … lagi = no longer ~. It was cold before, but not now."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Boleh Encik hantar seseorang untuk memeriksanya hari ini?",
+       "meaning": {
+        "en": "memeriksanya = check it; -nya points back to the fridge.",
+        "ja": "memeriksanya＝それを調べる。-nya は冷蔵庫を指す。",
+        "ja_en": "memeriksanya = examine it. -nya refers to the refrigerator."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Many Japanese learners start with Indonesian books and apps, where a fridge is kulkas. Malaysians say peti sejuk.",
+      "ja": "日本の学習者の多くはインドネシア語の本やアプリから始めます。そこでは冷蔵庫は kulkas ですが、マレーシアでは peti sejuk と言います。",
+      "ja_en": "Many Japanese learners start with Indonesian books and apps, where refrigerator is kulkas, but in Malaysia people say peti sejuk."
+     }
+    },
+    {
+     "id": "mdh-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "Someone has parked in your bay",
+     "prompt": "Pilih semua ayat yang cukup sopan untuk jiran.",
+     "options": [
+      {
+       "text": "Maaf, ini kereta Encik? Rasanya kereta ini berada di tempat letak kereta saya.",
+       "meaning": {
+        "en": "Rasanya = I think; it softens the point so it is not an accusation.",
+        "ja": "Rasanya＝〜だと思うのですが。言い方をやわらげ、責める感じをなくす。",
+        "ja_en": "Rasanya = I think it's ~. Softens the wording so it doesn't sound like blame."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Maaf mengganggu, Encik. Rasanya kereta Encik diletakkan di tempat letak kereta saya. Boleh Encik tolong alihkan?",
+       "meaning": {
+        "en": "tolong alihkan = please move it; boleh … tolong makes the request gentle.",
+        "ja": "tolong alihkan＝動かしてください。boleh … tolong で依頼がやわらかくなる。",
+        "ja_en": "tolong alihkan = please move it. boleh … tolong makes the request soft."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Ini tempat letak kereta saya. Alihkan kereta awak.",
+       "meaning": {
+        "en": "Alihkan = move it; a bare order, correct Malay, but rude to a neighbour.",
+        "ja": "Alihkan＝動かせ。むき出しの命令。マレー語は正しいが、隣人には失礼。",
+        "ja_en": "Alihkan = move it. A bare order. Correct Malay, but rude to a neighbour."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Malay, but an order with awak sounds angry. Say sorry, use Encik and ask: Boleh Encik tolong alihkan?",
+        "ja": "マレー語は正しいですが、awak を使った命令は怒っているように聞こえます。謝って Encik を使い、頼みましょう：Boleh Encik tolong alihkan?",
+        "ja_en": "The Malay is correct, but an order using awak sounds angry. Apologise, use Encik and ask: Boleh Encik tolong alihkan?"
+       },
+       "fix": "Maaf mengganggu, Encik. Rasanya kereta Encik diletakkan di tempat letak kereta saya. Boleh Encik tolong alihkan?"
+      }
+     ]
+    },
+    {
+     "id": "mdh-l15",
+     "kind": "pair",
+     "band": 2,
+     "context": "Telling your neighbour about the condo",
+     "options": [
+      {
+       "text": "Kondo ini ada kolam renang yang besar. Saya suka sekali.",
+       "meaning": {
+        "en": "kolam renang yang besar = a big pool; the describing word comes after the noun.",
+        "ja": "kolam renang yang besar＝大きいプール。形容詞は名詞の後。",
+        "ja_en": "kolam renang yang besar = a big pool. The adjective comes after the noun."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Kondo ini ada besar kolam renang. Saya suka sekali.",
+       "meaning": {
+        "en": "besar kolam renang = Japanese order; in Malay the noun comes first, then besar.",
+        "ja": "besar kolam renang＝日本語の語順。マレー語では名詞が先、besar は後。",
+        "ja_en": "besar kolam renang = Japanese word order. In Malay the noun comes first, besar after."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "In Malay the describing word follows the noun: kolam renang yang besar (or kolam renang besar), not besar kolam renang.",
+        "ja": "マレー語では説明する語は名詞の後です：kolam renang yang besar（kolam renang besar）。besar kolam renang ではありません。",
+        "ja_en": "In Malay the describing word comes after the noun: kolam renang yang besar (kolam renang besar). Not besar kolam renang."
+       },
+       "fix": "Kondo ini ada kolam renang yang besar. Saya suka sekali."
+      }
+     ]
+    },
+    {
+     "id": "mdh-l16",
+     "kind": "spot",
+     "band": 3,
+     "context": "A notice in the lift: the water will be off on Thursday",
+     "options": [
+      {
+       "text": "Bekalan air akan menghentikan sementara pada hari Khamis, dari pukul 9 pagi hingga 5 petang.",
+       "meaning": {
+        "en": "dihentikan = be stopped; the water supply does not stop something, someone stops it.",
+        "ja": "dihentikan＝止められる。給水が何かを止めるのではなく、給水が止められる。",
+        "ja_en": "dihentikan = is stopped. The water supply doesn't stop something; it is stopped."
+       },
+       "verdict": "wrong",
+       "error": "passive",
+       "note": {
+        "en": "The water supply is stopped by someone, so use the di- form: Bekalan air akan dihentikan sementara.",
+        "ja": "給水はだれかによって止められるので di- の形を使います：Bekalan air akan dihentikan sementara。",
+        "ja_en": "The water supply is stopped by someone, so use the di- form: Bekalan air akan dihentikan sementara."
+       },
+       "fix": "Bekalan air akan dihentikan sementara pada hari Khamis, dari pukul 9 pagi hingga 5 petang."
+      },
+      {
+       "text": "Bekalan air akan dihentikan sementara pada hari Khamis, dari pukul 9 pagi hingga 5 petang.",
+       "meaning": {
+        "en": "dihentikan sementara = stopped for a while; the usual wording of a building notice.",
+        "ja": "dihentikan sementara＝一時的に止められる。建物の告知でよく使う言い方。",
+        "ja_en": "dihentikan sementara = temporarily stopped. The usual wording in building notices."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Tiada air pada hari Khamis, dari pukul sembilan pagi hingga lima petang.",
+       "meaning": {
+        "en": "Tiada air = there is no water; the short everyday way to say it.",
+        "ja": "Tiada air＝水が出ない。日常の短い言い方。",
+        "ja_en": "Tiada air = there's no water. The short everyday way to say it."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ]
+    },
+    {
+     "id": "mdh-l17",
+     "kind": "pair",
+     "band": 3,
+     "context": "The bathroom still smells after the technician's visit",
+     "options": [
+      {
+       "text": "Maaf, bau busuk di bilik air masih ada. Bolehkah juruteknik datang memeriksanya sekali lagi?",
+       "meaning": {
+        "en": "sekali lagi = once more; asking for a second visit instead of blaming anyone.",
+        "ja": "sekali lagi＝もう一度。だれかを責めずに、もう一度来てもらうよう頼む。",
+        "ja_en": "sekali lagi = one more time. Ask for another visit without blaming anyone."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Bau busuk itu masih ada. Juruteknik Encik tidak membaiki apa-apa pun.",
+       "meaning": {
+        "en": "tidak membaiki apa-apa pun = didn't fix anything at all; correct Malay, but an accusation.",
+        "ja": "tidak membaiki apa-apa pun＝何ひとつ直していない。マレー語は正しいが、非難になる。",
+        "ja_en": "tidak membaiki apa-apa pun = didn't fix a single thing. Correct Malay, but it's an accusation."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Malay, but it blames the office's technician. Say the smell is still there and ask for another look.",
+        "ja": "マレー語は正しいですが、事務所の技術者を責めています。においがまだあることを伝え、もう一度見てもらうよう頼みましょう。",
+        "ja_en": "The Malay is correct, but it blames the office's technician. Say the smell is still there and ask them to look again."
+       },
+       "fix": "Maaf, bau busuk di bilik air masih ada. Bolehkah juruteknik datang memeriksanya sekali lagi?"
+      }
+     ]
+    },
+    {
+     "id": "mdh-l18",
+     "kind": "slip",
+     "band": 3,
+     "context": "Haruka writes to the management office about the gym",
+     "options": [
+      {
+       "text": "Salam sejahtera, Encik Farid.",
+       "meaning": {
+        "en": "Salam sejahtera = greetings; a polite opening for anyone, in writing or speech.",
+        "ja": "Salam sejahtera＝こんにちは（ていねい）。だれにでも使える改まった書き出し。",
+        "ja_en": "Salam sejahtera = hello (polite). A formal opening usable for anyone."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya ingin melaporkan masalah di gim penghuni.",
+       "meaning": {
+        "en": "melaporkan = report (something); -kan because it takes an object, masalah.",
+        "ja": "melaporkan＝（何かを）報告する。目的語 masalah をとるので -kan。",
+        "ja_en": "melaporkan = report (something). -kan because it takes the object masalah."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Dua buah mesin-mesin treadmill di gim itu rosak.",
+       "meaning": {
+        "en": "dua buah mesin = two machines; after a number, no doubling.",
+        "ja": "dua buah mesin＝機械2台。数のあとは重ねない。",
+        "ja_en": "dua buah mesin = two machines. After a number, no doubling."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "The number already says more than one, so do not double the noun: dua buah mesin treadmill.",
+        "ja": "数がすでに複数を表しているので、名詞を重ねません：dua buah mesin treadmill。",
+        "ja_en": "The number already shows plural, so don't double the noun: dua buah mesin treadmill."
+       },
+       "fix": "Dua buah mesin treadmill di gim itu rosak."
+      },
+      {
+       "text": "Bolehkah pihak pengurusan memaklumkan bila mesin itu akan dibaiki?",
+       "meaning": {
+        "en": "memaklumkan = inform, let someone know; formal and polite in a written complaint.",
+        "ja": "memaklumkan＝知らせる。書面の苦情で使う、改まったていねいな語。",
+        "ja_en": "memaklumkan = inform. A formal, polite word used in written complaints."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Japanese rarely marks plurals, so learners double Malay nouns to be safe. After a number (dua buah) Malay needs no doubling.",
+      "ja": "日本語はふつう複数を表さないので、念のためマレー語の名詞を重ねがちです。数（dua buah）のあとは重ねる必要がありません。",
+      "ja_en": "Japanese usually doesn't mark plural, so learners tend to double Malay nouns just in case. After a number (dua buah) no doubling is needed."
+     }
+    },
+    {
+     "id": "mdh-l19",
+     "kind": "choice",
+     "band": 4,
+     "context": "Asking the contractor for a price",
+     "prompt": "Pilih semua ayat yang betul.",
+     "options": [
+      {
+       "text": "Boleh Encik beritahu harganya sebelum mula?",
+       "meaning": {
+        "en": "harganya = the price (of this job); -nya ties it to the work you are discussing.",
+        "ja": "harganya＝その値段。-nya で話している作業の値段だとわかる。",
+        "ja_en": "harganya = that price. -nya shows it's the price of the work being discussed."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Boleh Encik berikan sebut harga bertulis sebelum memulakan kerja?",
+       "meaning": {
+        "en": "memulakan kerja = start the work; meN-…-kan because kerja is its object.",
+        "ja": "memulakan kerja＝作業を始める。kerja が目的語なので meN-…-kan。",
+        "ja_en": "memulakan kerja = start the work. Because kerja is the object, meN-…-kan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Sebelum kerja dimulakan, bolehkah Encik hantar sebut harga beserta pecahan kos, supaya saya boleh menyemaknya dengan tuan rumah saya dahulu?",
+       "meaning": {
+        "en": "pecahan kos = cost breakdown; tuan rumah here = your landlord.",
+        "ja": "pecahan kos＝費用の内訳。tuan rumah＝ここでは家主。",
+        "ja_en": "pecahan kos = breakdown of costs. tuan rumah = here, the landlord."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Boleh Encik berikan sebut harga bertulis sebelum bermula kerja?",
+       "meaning": {
+        "en": "memulakan kerja = start the work; bermula takes no object (kerja bermula).",
+        "ja": "memulakan kerja＝作業を始める。bermula は目的語をとらない（kerja bermula）。",
+        "ja_en": "memulakan kerja = start the work. bermula takes no object (kerja bermula)."
+       },
+       "verdict": "wrong",
+       "error": "affix",
+       "note": {
+        "en": "Bermula means 'begins' and takes no object: kerja bermula. To start something, use memulakan: memulakan kerja.",
+        "ja": "bermula は「始まる」で目的語をとりません：kerja bermula。何かを始めるときは memulakan：memulakan kerja。",
+        "ja_en": "bermula means 'to begin (intransitive)' and takes no object: kerja bermula. To start something, use memulakan: memulakan kerja."
+       },
+       "fix": "Boleh Encik berikan sebut harga bertulis sebelum memulakan kerja?"
+      }
+     ]
+    },
+    {
+     "id": "mdh-l20",
+     "kind": "pair",
+     "band": 2,
+     "context": "Asking the guard where the rubbish goes",
+     "options": [
+      {
+       "text": "Di mana saya boleh buang sampah?",
+       "meaning": {
+        "en": "di mana = where; a place takes di.",
+        "ja": "di mana＝どこで・どこに。場所には di。",
+        "ja_en": "di mana = where. For a place, di."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Pada mana saya boleh buang sampah?",
+       "meaning": {
+        "en": "pada = for a time or a person; asking about a place, so di mana.",
+        "ja": "pada＝時や人に使う。場所を聞くので di mana。",
+        "ja_en": "pada = used for time or person. Asking about a place, so di mana."
+       },
+       "verdict": "wrong",
+       "error": "preposition",
+       "note": {
+        "en": "Japanese に covers both, but Malay splits them: pada for times and people, di for places. Ask di mana.",
+        "ja": "日本語の「に」は両方に使えますが、マレー語では分けます：時や人には pada、場所には di。di mana と聞きましょう。",
+        "ja_en": "Japanese 'ni' covers both, but Malay separates them: pada for time and people, di for places. Ask di mana."
+       },
+       "fix": "Di mana saya boleh buang sampah?"
+      }
+     ]
+    },
+    {
+     "id": "mdh-l21",
+     "kind": "spot",
+     "band": 3,
+     "context": "Telling a neighbour about the lift",
+     "options": [
+      {
+       "text": "Juruteknik sedang membaik Lif B, jadi kita kena guna Lif A.",
+       "meaning": {
+        "en": "membaiki = repair (something); membaik means 'get better', with no object.",
+        "ja": "membaiki＝（何かを）修理する。membaik は「良くなる」で目的語をとらない。",
+        "ja_en": "membaiki = repair (something). membaik means 'to get better' and takes no object."
+       },
+       "verdict": "wrong",
+       "error": "affix",
+       "note": {
+        "en": "To repair something, baik takes meN- and -i: membaiki Lif B. Membaik means 'get better', as the weather does.",
+        "ja": "何かを修理するときは baik に meN- と -i をつけます：membaiki Lif B。membaik は天気などが「良くなる」です。",
+        "ja_en": "To repair something, baik takes meN- and -i: membaiki Lif B. membaik is 'to get better', as with weather."
+       },
+       "fix": "Juruteknik sedang membaiki Lif B, jadi kita kena guna Lif A."
+      },
+      {
+       "text": "Juruteknik sedang membaiki Lif B, jadi kita kena guna Lif A.",
+       "meaning": {
+        "en": "kena guna = have to use; kena is everyday Malay for 'must'.",
+        "ja": "kena guna＝使わなければならない。kena は日常語の「〜しなければ」。",
+        "ja_en": "kena guna = have to use. kena is everyday Malay for 'have to'."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Lif B ditutup untuk kerja penyelenggaraan sehingga hari Jumaat, jadi buat sementara waktu kita perlu guna Lif A.",
+       "meaning": {
+        "en": "buat sementara waktu = for the time being; until the lift reopens.",
+        "ja": "buat sementara waktu＝当分の間。エレベーターが再開するまで。",
+        "ja_en": "buat sementara waktu = for the time being. Until the lift reopens."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "mdh-l22",
+     "kind": "pair",
+     "band": 3,
+     "context": "A parcel arrived at the guardhouse while you were out",
+     "options": [
+      {
+       "text": "Boleh Encik simpan bungkusan saya di pondok pengawal sampai malam ini?",
+       "meaning": {
+        "en": "bungkusan = a parcel; simpan = keep it for you.",
+        "ja": "bungkusan＝小包。simpan＝預かっておく。",
+        "ja_en": "bungkusan = a parcel. simpan = keep it for you."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Boleh Encik simpan paket saya di pondok pengawal sampai malam ini?",
+       "meaning": {
+        "en": "bungkusan = parcel; paket is the Indonesian word, and Malay pakej means a package deal.",
+        "ja": "bungkusan＝小包。paket はインドネシア語。マレー語の pakej はセット商品のこと。",
+        "ja_en": "bungkusan = parcel. paket is Indonesian. Malay pakej means a package deal."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "Paket is Indonesian for a parcel. In Malay say bungkusan; pakej means a package deal, like a holiday package.",
+        "ja": "paket はインドネシア語の「小包」です。マレー語では bungkusan と言います。pakej は旅行パックのような「セット」です。",
+        "ja_en": "paket is Indonesian for parcel. In Malay say bungkusan. pakej means a 'set', like a travel package."
+       },
+       "fix": "Boleh Encik simpan bungkusan saya di pondok pengawal sampai malam ini?",
+       "review": "Many Malaysians also say 'parcel' (English) in speech; bungkusan is the standard Malay word, and paket is the Indonesian form."
+      }
+     ]
+    },
+    {
+     "id": "mdh-l23",
+     "kind": "slip",
+     "band": 2,
+     "context": "Haruka asks Puan Lee about recycling",
+     "options": [
+      {
+       "text": "Selamat pagi, Puan Lee! Boleh saya tanya sesuatu?",
+       "meaning": {
+        "en": "Boleh saya tanya sesuatu? = may I ask you something?; a friendly opener.",
+        "ja": "Boleh saya tanya sesuatu?＝ちょっと聞いてもいいですか。親しみのある切り出し。",
+        "ja_en": "Boleh saya tanya sesuatu? = may I ask something? A friendly opener."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Puan tahu di mana tong kitar semula?",
+       "meaning": {
+        "en": "tong kitar semula = recycling bin; Puan is a polite 'you' for a woman.",
+        "ja": "tong kitar semula＝リサイクル用のごみ箱。Puan は女性への丁寧な「あなた」。",
+        "ja_en": "tong kitar semula = recycling bin. Puan is a polite 'you' for a woman."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Saya ada banyak botol-botol plastik untuk dibuang.",
+       "meaning": {
+        "en": "banyak botol = many bottles; banyak already means more than one, so no doubling.",
+        "ja": "banyak botol＝たくさんのボトル。banyak が複数を表すので重ねない。",
+        "ja_en": "banyak botol = many bottles. banyak already shows plural, so no doubling."
+       },
+       "verdict": "wrong",
+       "error": "plural",
+       "note": {
+        "en": "Banyak already shows there are many, so the noun stays single: banyak botol plastik.",
+        "ja": "banyak がすでに「たくさん」を表しているので、名詞は重ねません：banyak botol plastik。",
+        "ja_en": "banyak already shows 'many', so the noun isn't doubled: banyak botol plastik."
+       },
+       "fix": "Saya ada banyak botol plastik untuk dibuang."
+      },
+      {
+       "text": "Terima kasih! Itu sangat membantu.",
+       "meaning": {
+        "en": "membantu = helpful here; Itu sangat membantu = that really helps.",
+        "ja": "membantu＝ここでは「助かる」。Itu sangat membantu＝とても助かります。",
+        "ja_en": "membantu = here, helpful. Itu sangat membantu = that helps a lot."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese marks plurals only now and then (人々), so learners add doubling for safety. With banyak or a number, Malay never doubles.",
+      "ja": "日本語では複数を表すのはときどき（人々など）なので、念のため重ねがちです。banyak や数があれば、マレー語では重ねません。",
+      "ja_en": "Japanese only sometimes marks plural (like hitobito), so learners double just in case. With banyak or a number, Malay doesn't double."
+     }
+    },
+    {
+     "id": "mdh-l24",
+     "kind": "choice",
+     "band": 3,
+     "context": "Puan Lee asks if her son can use your parking bay all month",
+     "prompt": "Puan Lee: \"Boleh anak saya guna tempat letak kereta awak bulan ini?\" Pilih semua jawapan yang menolak dengan sopan.",
+     "options": [
+      {
+       "text": "Maaf, Puan. Saya guna tempat itu setiap hari untuk kereta saya.",
+       "meaning": {
+        "en": "Maaf, Puan = sorry; an apology plus a reason is a polite no.",
+        "ja": "Maaf, Puan＝すみません。謝罪と理由でていねいに断る。",
+        "ja_en": "Maaf, Puan = sorry. An apology plus a reason makes a polite refusal."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Maaf sangat, Puan. Saya memang ingin membantu, tetapi saya guna tempat itu setiap hari. Mungkin pejabat pengurusan ada tempat kosong?",
+       "meaning": {
+        "en": "memang ingin membantu = really want to help; it softens the no and offers another way.",
+        "ja": "memang ingin membantu＝本当に力になりたい。断りをやわらげ、別の方法を示す。",
+        "ja_en": "memang ingin membantu = I really want to help. Softens the refusal and offers another way."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Maaf, Puan. Saya bukan boleh, sebab saya guna tempat itu setiap hari.",
+       "meaning": {
+        "en": "tidak boleh = cannot; boleh is a verb, so tidak, not bukan.",
+        "ja": "tidak boleh＝できない。boleh は動詞なので bukan ではなく tidak。",
+        "ja_en": "tidak boleh = can't. boleh is a verb, so tidak, not bukan."
+       },
+       "verdict": "wrong",
+       "error": "negation",
+       "note": {
+        "en": "Boleh is a verb, so it takes tidak: tidak boleh. Bukan negates nouns: bukan tempat saya.",
+        "ja": "boleh は動詞なので tidak を使います：tidak boleh。bukan は名詞を否定します：bukan tempat saya。",
+        "ja_en": "boleh is a verb, so it takes tidak: tidak boleh. bukan negates nouns: bukan tempat saya."
+       },
+       "fix": "Maaf, Puan. Saya tidak boleh, sebab saya guna tempat itu setiap hari."
+      },
+      {
+       "text": "Tak boleh. Itu tempat saya.",
+       "meaning": {
+        "en": "Tak boleh = no, you can't; correct, but a flat no to a neighbour.",
+        "ja": "Tak boleh＝だめです。正しいが、隣人へのそっけない拒否。",
+        "ja_en": "Tak boleh = no. Correct, but a curt refusal to a neighbour."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Malay, but a flat no sounds cold. Apologise and give a reason: Maaf, Puan. Saya guna tempat itu setiap hari.",
+        "ja": "マレー語は正しいですが、そっけない拒否は冷たく聞こえます。謝って理由を言いましょう：Maaf, Puan. Saya guna tempat itu setiap hari.",
+        "ja_en": "The Malay is correct, but a curt refusal sounds cold. Apologise and give a reason: Maaf, Puan. Saya guna tempat itu setiap hari."
+       },
+       "fix": "Maaf, Puan. Saya guna tempat itu setiap hari untuk kereta saya."
+      }
+     ]
+    },
+    {
+     "id": "mdh-l25",
+     "kind": "pair",
+     "band": 4,
+     "context": "Following up with the office a week later",
+     "options": [
+      {
+       "text": "Saya ingin bertanya tentang status aduan kebocoran yang saya buat minggu lepas. Ada sebarang perkembangan?",
+       "meaning": {
+        "en": "Ada sebarang perkembangan? = is there any update?; a neutral follow-up that blames nobody.",
+        "ja": "Ada sebarang perkembangan?＝何か進展はありますか。だれも責めない中立的な確認。",
+        "ja_en": "Ada sebarang perkembangan? = is there any progress? A neutral check that doesn't blame anyone."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "Kenapa kebocoran itu belum dibaiki lagi? Sudah seminggu.",
+       "meaning": {
+        "en": "Kenapa … belum …? = why hasn't …?; correct Malay, but it sounds like a complaint.",
+        "ja": "Kenapa … belum …?＝なぜまだ〜なの？マレー語は正しいが、文句に聞こえる。",
+        "ja_en": "Kenapa … belum …? = why hasn't it ~ yet? Correct Malay, but it sounds like a complaint."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Malay, but 'why not yet?' sounds like an accusation. Ask about the status of your complaint instead.",
+        "ja": "マレー語は正しいですが、「なぜまだ？」は非難に聞こえます。代わりに苦情の状況を聞きましょう。",
+        "ja_en": "The Malay is correct, but 'why not yet?' sounds like blame. Instead, ask about the status of the complaint."
+       },
+       "fix": "Saya ingin bertanya tentang status aduan kebocoran yang saya buat minggu lepas. Ada sebarang perkembangan?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now speak for longer: a call to the office and a talk with a neighbour. Use the questions as a guide.",
+    "ja": "今度は長めに話します：管理事務所への電話と、隣人との会話。質問を手がかりにしましょう。",
+    "ja_en": "Now speak a little longer: a phone call to the management office and a talk with a neighbour. Use the questions as clues."
+   },
+   "teacher": {
+    "en": "Pairs: one is Haruka, one is Encik Farid or Puan Lee. The listener says \"Hmm\" and waits; the speaker must give a reason and ask softly.",
+    "ja": "ペアで1人が Haruka、もう1人が Encik Farid か Puan Lee になります。聞き手は「Hmm」と言って待ち、話し手は理由を言ってやわらかく頼みます。",
+    "ja_en": "In pairs, one is Haruka and the other is Encik Farid or Puan Lee. The listener says 'Hmm' and waits; the speaker gives a reason and asks softly."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "mdh-f1",
+     "band": 3,
+     "task": {
+      "en": "Call the management office: your air conditioner is leaking water onto the floor. Explain the problem, say how long it has been happening, ask for a time and close politely.",
+      "ja": "管理事務所に電話します。エアコンから床に水が漏れています。問題を説明し、いつから続いているかを言い、時間を頼んで、ていねいに終えましょう。",
+      "ja_en": "Phone the management office. Water is leaking from the air conditioner onto the floor. Explain the problem, say since when it has continued, ask for a time, and finish politely."
+     },
+     "questions": [
+      "Bagaimanakah anda akan menyebut di mana anda tinggal dan apa masalahnya?",
+      "Bagaimanakah anda akan menyebut sudah berapa lama masalah itu berlaku?",
+      "Bagaimanakah anda akan meminta masa yang sesuai untuk anda?"
+     ],
+     "phrases": [
+      "Saya telefon dari unit ...",
+      "... sudah ... sejak ...",
+      "Bolehkah juruteknik datang ...?",
+      "Saya bekerja dari rumah, jadi ...",
+      "Tolong beritahu saya ..."
+     ],
+     "models": {
+      "2": "Helo, saya telefon dari unit 12-3A. Penghawa dingin saya bocor. Air jatuh ke lantai. Masalah ini bermula pada hari Isnin. Boleh juruteknik datang esok pagi? Terima kasih.",
+      "3": "Helo, saya telefon dari unit 12-3A. Penghawa dingin di bilik tidur saya bocor, dan air menitis ke lantai. Masalah ini sudah berlaku sejak hari Isnin, dan semakin teruk. Bolehkah juruteknik datang esok pagi? Saya bekerja dari rumah, jadi bila-bila masa sebelum pukul 12 pun boleh. Terima kasih banyak-banyak.",
+      "4": "Helo, Encik Farid, ini Haruka dari 12-3A. Maaf mengganggu lagi. Penghawa dingin di bilik tidur saya sudah bocor sejak hari Isnin, dan semalam karpet saya basah. Saya rasa paip salirannya tersumbat. Bolehkah juruteknik datang esok pagi? Saya bekerja dari rumah, jadi saya ada di rumah. Tolong beritahu saya juga sama ada kos pembaikan ini ditanggung oleh pemilik unit. Terima kasih, saya amat menghargainya."
+     }
+    },
+    {
+     "id": "mdh-f2",
+     "kind": "spot",
+     "band": 3,
+     "context": "Explaining the leak",
+     "options": [
+      {
+       "text": "Setiap kali saya hidup penghawa dingin, air menitis ke lantai.",
+       "meaning": {
+        "en": "hidupkan = switch on; hidup alone means 'live, be alive', so add -kan.",
+        "ja": "hidupkan＝（スイッチを）つける。hidup だけだと「生きる」なので -kan をつける。",
+        "ja_en": "hidupkan = switch on. hidup alone means 'to live', so add -kan."
+       },
+       "verdict": "wrong",
+       "error": "affix",
+       "note": {
+        "en": "Hidup means 'be alive'. To switch something on, add -kan: hidupkan penghawa dingin (or menghidupkan).",
+        "ja": "hidup は「生きている」です。何かをつけるときは -kan をつけます：hidupkan penghawa dingin（menghidupkan）。",
+        "ja_en": "hidup is 'to be alive'. To switch something on, add -kan: hidupkan penghawa dingin (menghidupkan)."
+       },
+       "fix": "Setiap kali saya hidupkan penghawa dingin, air menitis ke lantai."
+      },
+      {
+       "text": "Setiap kali saya hidupkan penghawa dingin, air menitis ke lantai.",
+       "meaning": {
+        "en": "hidupkan = switch on; -kan makes 'alive' into 'make it run'.",
+        "ja": "hidupkan＝つける。-kan で「生きる」が「動かす」になる。",
+        "ja_en": "hidupkan = switch on. -kan turns 'live' into 'make it run'."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Air asyik menitis dari penghawa dingin setiap kali saya menghidupkannya.",
+       "meaning": {
+        "en": "menghidupkannya = switch it on; -nya points back to the air conditioner.",
+        "ja": "menghidupkannya＝それをつける。-nya はエアコンを指す。",
+        "ja_en": "menghidupkannya = switch it on. -nya refers to the air conditioner."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "mdh-f3",
+     "band": 4,
+     "task": {
+      "en": "Talk to your neighbour, Puan Lee: her renovation starts early and dust comes onto your balcony. Raise it kindly, suggest a fix and keep the relationship good.",
+      "ja": "隣人のリーさんと話します。改装工事が朝早く始まり、ほこりがバルコニーに入ってきます。やさしく伝えて解決策を提案し、良い関係を保ちましょう。",
+      "ja_en": "Talk with your neighbour Mrs Lee. The renovation starts early in the morning and dust comes onto your balcony. Raise it gently, suggest a solution, and keep a good relationship."
+     },
+     "questions": [
+      "Bagaimanakah anda akan memulakan perbualan dengan mesra?",
+      "Bagaimanakah anda akan menerangkan masalah itu tanpa menyalahkan sesiapa?",
+      "Apakah cadangan anda, dan bagaimanakah anda akan berterima kasih?"
+     ],
+     "phrases": [
+      "Maaf mengganggu, tetapi ...",
+      "Saya tidak pasti sama ada Puan sedar, tetapi ...",
+      "Bolehkah ...?",
+      "Mungkin pekerja boleh ...",
+      "Saya sangat menghargainya."
+     ],
+     "models": {
+      "2": "Selamat pagi, Puan Lee. Maaf mengganggu. Kerja ubah suai mula awal sangat, pukul lapan. Ada habuk di balkoni saya. Boleh pekerja mula pukul sepuluh? Terima kasih.",
+      "3": "Selamat pagi, Puan Lee. Maaf mengganggu. Saya tidak pasti sama ada Puan sedar, tetapi kerja menggerudi bermula agak awal, kira-kira pukul lapan, dan ada habuk masuk ke balkoni saya. Bolehkah pekerja mula lewat sedikit, mungkin pukul sembilan? Mungkin mereka juga boleh tutup tingkap di sebelah saya? Saya sangat menghargainya.",
+      "4": "Selamat pagi, Puan Lee. Maaf mengganggu, dan tahniah atas dapur baharu Puan! Saya tidak pasti sama ada Puan sedar, tetapi kerja menggerudi biasanya bermula sekitar pukul lapan, dan agak banyak habuk ditiup masuk ke balkoni saya. Saya faham kerja ini perlu dibuat. Cuma, bolehkah pekerja mula pada pukul sembilan, dan mungkin pasang kain penutup di tingkap sebelah saya? Itu sangat membantu. Terima kasih banyak kerana memahami."
+     }
+    },
+    {
+     "id": "mdh-f4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Talking to your neighbour about the drilling",
+     "options": [
+      {
+       "text": "Maaf, tetapi bunyinya sangat berisik pada waktu pagi.",
+       "meaning": {
+        "en": "bising = noisy; berisik is the Indonesian word.",
+        "ja": "bising＝うるさい。berisik はインドネシア語。",
+        "ja_en": "bising = noisy. berisik is Indonesian."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "Berisik is Indonesian. In Malaysia, noisy is bising.",
+        "ja": "berisik はインドネシア語です。マレーシアでは「うるさい」は bising です。",
+        "ja_en": "berisik is Indonesian. In Malaysia, 'noisy' is bising."
+       },
+       "fix": "Maaf, tetapi bunyinya agak bising pada waktu pagi."
+      },
+      {
+       "text": "Maaf, tetapi bunyinya agak bising pada waktu pagi.",
+       "meaning": {
+        "en": "agak bising = rather noisy; agak softens the complaint.",
+        "ja": "agak bising＝ちょっとうるさい。agak で苦情をやわらげる。",
+        "ja_en": "agak bising = a bit noisy. agak softens the complaint."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Maaf kerana menyebutnya, tetapi bunyi gerudi itu agak kuat pada awal pagi.",
+       "meaning": {
+        "en": "Maaf kerana menyebutnya = sorry to mention it; a gentle way to raise a problem.",
+        "ja": "Maaf kerana menyebutnya＝言いにくいのですが。問題をやんわり切り出す言い方。",
+        "ja_en": "Maaf kerana menyebutnya = sorry to bring it up. A gentle way to raise a problem."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "Look back at today's rules, then do the five-item exit check.",
+    "ja": "今日のルールをふり返ってから、5問の確認テストをしましょう。",
+    "ja_en": "Look back on today's rules, then do the five-question check test."
+   },
+   "teacher": {
+    "en": "Go back to the problems on the board from the warm-up. Ask the room to report one of them in one Malay sentence, politely.",
+    "ja": "ウォームアップで板書した問題に戻りましょう。そのうち1つを、マレー語1文でていねいに報告してもらいます。",
+    "ja_en": "Go back to the problems written on the board in the warm-up. Have people report one of them politely in one Malay sentence."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "mdh-m2",
+     "title": {
+      "en": "Today's five rules",
+      "ja": "今日の5つのルール",
+      "ja_en": "Today's five rules",
+      "ms": "Lima peraturan hari ini"
+     },
+     "points": [
+      {
+       "en": "Say who and where first: Saya telefon dari unit 12-3A.",
+       "ja": "まずだれでどこかを言う：Saya telefon dari unit 12-3A.",
+       "ja_en": "First say who and where: Saya telefon dari unit 12-3A."
+      },
+      {
+       "en": "Still going on: sudah or masih with sejak (sudah rosak sejak hari Isnin); never sedang with a state like rosak.",
+       "ja": "今も続いている：sudah か masih に sejak（sudah rosak sejak hari Isnin）。rosak のような状態に sedang は使わない。",
+       "ja_en": "Still continuing: sudah or masih with sejak (sudah rosak sejak hari Isnin). Never sedang for a state like rosak."
+      },
+      {
+       "en": "Main noun first: siling dapur, kolam renang yang besar, lori perabot.",
+       "ja": "主な名詞が先：siling dapur, kolam renang yang besar, lori perabot。",
+       "ja_en": "Main noun first: siling dapur, kolam renang yang besar, lori perabot."
+      },
+      {
+       "en": "Home words: kondominium (not mansion), ubah suai (not reformasi), interkom; Malaysian, not Indonesian: peti sejuk, bungkusan, bising.",
+       "ja": "家の言葉：kondominium（mansion ではない）、ubah suai（reformasi ではない）、interkom。インドネシア語ではなくマレーシアの語：peti sejuk, bungkusan, bising。",
+       "ja_en": "Home words: kondominium (not mansion), ubah suai (not reformasi), interkom. Malaysian words, not Indonesian: peti sejuk, bungkusan, bising."
+      },
+      {
+       "en": "No orders to neighbours or the office: Maaf mengganggu, bolehkah …?",
+       "ja": "隣人や事務所には命令しない：Maaf mengganggu, bolehkah …?",
+       "ja_en": "No orders to neighbours or the office: Maaf mengganggu, bolehkah …?"
+      }
+     ]
+    },
+    {
+     "id": "mdh-e1",
+     "kind": "pair",
+     "band": 2,
+     "context": "Calling the office about the lift",
+     "options": [
+      {
+       "text": "Lif di blok kami sudah rosak sejak pagi tadi.",
+       "meaning": {
+        "en": "sudah rosak sejak = has been broken since; from this morning until now.",
+        "ja": "sudah rosak sejak＝〜からずっと壊れている。今朝から今まで。",
+        "ja_en": "sudah rosak sejak = has been broken since ~. From this morning until now."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Lif di blok kami sedang rosak sejak pagi tadi.",
+       "meaning": {
+        "en": "sedang = in the middle of an action; rosak is a state, so sudah rosak.",
+        "ja": "sedang＝動作の最中。rosak は状態なので sudah rosak。",
+        "ja_en": "sedang = in the middle of an action. rosak is a state, so sudah rosak."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "Rosak is a state, so not sedang. Use sudah rosak sejak, or masih rosak.",
+        "ja": "rosak は状態なので sedang は使いません。sudah rosak sejak か masih rosak を使いましょう。",
+        "ja_en": "rosak is a state, so sedang isn't used. Use sudah rosak sejak, or masih rosak."
+       },
+       "fix": "Lif di blok kami sudah rosak sejak pagi tadi."
+      }
+     ]
+    },
+    {
+     "id": "mdh-e2",
+     "kind": "pair",
+     "band": 2,
+     "context": "Telling the contractor about the water heater",
+     "options": [
+      {
+       "text": "Pemanas air di bilik air tidak berfungsi.",
+       "meaning": {
+        "en": "pemanas air = water heater; tidak berfungsi = does not work.",
+        "ja": "pemanas air＝給湯器。tidak berfungsi＝動かない。",
+        "ja_en": "pemanas air = water heater. tidak berfungsi = doesn't work."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Pemanas air di bilik air bukan berfungsi.",
+       "meaning": {
+        "en": "tidak berfungsi = does not work; berfungsi is a verb, so tidak, not bukan.",
+        "ja": "tidak berfungsi＝動かない。berfungsi は動詞なので bukan ではなく tidak。",
+        "ja_en": "tidak berfungsi = doesn't work. berfungsi is a verb, so tidak, not bukan."
+       },
+       "verdict": "wrong",
+       "error": "negation",
+       "note": {
+        "en": "A verb takes tidak: tidak berfungsi. Keep bukan for nouns.",
+        "ja": "動詞には tidak を使います：tidak berfungsi。bukan は名詞に使いましょう。",
+        "ja_en": "Verbs take tidak: tidak berfungsi. Use bukan for nouns."
+       },
+       "fix": "Pemanas air di bilik air tidak berfungsi."
+      }
+     ]
+    },
+    {
+     "id": "mdh-e3",
+     "kind": "choice",
+     "band": 3,
+     "context": "Asking a contractor about the kitchen",
+     "prompt": "Pilih semua ayat yang betul.",
+     "options": [
+      {
+       "text": "Saya mahu tukar dapur saya. Berapa kosnya?",
+       "meaning": {
+        "en": "tukar dapur = change the kitchen; plain and clear.",
+        "ja": "tukar dapur＝台所を変える。シンプルでわかりやすい。",
+        "ja_en": "tukar dapur = change the kitchen. Simple and clear."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Kami bercadang untuk mengubah suai dapur. Boleh Encik berikan anggaran kos kasar?",
+       "meaning": {
+        "en": "mengubah suai = renovate; anggaran kos kasar = a rough idea of the cost.",
+        "ja": "mengubah suai＝改装する。anggaran kos kasar＝費用のおおまかな見積もり。",
+        "ja_en": "mengubah suai = renovate. anggaran kos kasar = a rough estimate of cost."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "Kami bercadang untuk membuat reformasi dapur. Boleh Encik berikan anggaran kos kasar?",
+       "meaning": {
+        "en": "reformasi = political or social reform; for building work, say mengubah suai.",
+        "ja": "reformasi＝政治・社会の改革。工事なら mengubah suai。",
+        "ja_en": "reformasi = political or social reform. For construction, mengubah suai."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "Reformasi is for governments and systems. For リフォーム, say mengubah suai dapur.",
+        "ja": "reformasi は政治や制度に使います。「リフォーム」は mengubah suai dapur と言いましょう。",
+        "ja_en": "reformasi is used for politics and systems. For 'rifoomu', say mengubah suai dapur."
+       },
+       "fix": "Kami bercadang untuk mengubah suai dapur. Boleh Encik berikan anggaran kos kasar?"
+      }
+     ]
+    },
+    {
+     "id": "mdh-e4",
+     "kind": "spot",
+     "band": 3,
+     "context": "Your neighbour Puan Lee's dog barks at night",
+     "options": [
+      {
+       "text": "Anjing awak menyalak sepanjang malam. Buat sesuatu.",
+       "meaning": {
+        "en": "Buat sesuatu = do something; a bare order, correct Malay, but hostile.",
+        "ja": "Buat sesuatu＝なんとかして。むき出しの命令。マレー語は正しいが、敵意がある。",
+        "ja_en": "Buat sesuatu = do something about it. A bare order. Correct Malay, but hostile."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Malay, but an order with awak sounds hostile. Apologise, use Puan and ask if anything might help.",
+        "ja": "マレー語は正しいですが、awak を使った命令は敵意があるように聞こえます。謝って Puan を使い、何か方法はないか聞きましょう。",
+        "ja_en": "The Malay is correct, but an order with awak sounds hostile. Apologise, use Puan and ask if anything would help."
+       },
+       "fix": "Maaf kerana menyebutnya, Puan Lee, tetapi anjing Puan agak kerap menyalak pada waktu malam. Ada apa-apa cara yang boleh membantu?"
+      },
+      {
+       "text": "Maaf, Puan Lee, saya terdengar anjing Puan menyalak pada waktu malam.",
+       "meaning": {
+        "en": "terdengar = happened to hear; it reports what you noticed without blaming.",
+        "ja": "terdengar＝耳に入った。責めずに気づいたことを伝える。",
+        "ja_en": "terdengar = happened to hear. Reports what you noticed without blaming."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Maaf kerana menyebutnya, Puan Lee, tetapi anjing Puan agak kerap menyalak pada waktu malam. Ada apa-apa cara yang boleh membantu?",
+       "meaning": {
+        "en": "Ada apa-apa cara …? = is there anything that might help?; it invites a joint solution.",
+        "ja": "Ada apa-apa cara …?＝何か方法はありますか。一緒に解決しようと誘う。",
+        "ja_en": "Ada apa-apa cara …? = is there any way? Invites solving it together."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "id": "mdh-e5",
+     "kind": "slip",
+     "band": 2,
+     "context": "Haruka messages the guardhouse about a delivery",
+     "options": [
+      {
+       "text": "Helo, Encik. Ini Haruka dari 12-3A.",
+       "meaning": {
+        "en": "dari 12-3A = from unit 12-3A; your unit number tells the guard who you are.",
+        "ja": "dari 12-3A＝12-3A号室の。部屋番号で守衛にだれかが伝わる。",
+        "ja_en": "dari 12-3A = from unit 12-3A. The unit number tells the guard who you are."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Perabot lori akan datang pukul dua petang ini.",
+       "meaning": {
+        "en": "lori perabot = furniture lorry; the main noun lori comes first.",
+        "ja": "lori perabot＝家具のトラック。主な名詞 lori が先。",
+        "ja_en": "lori perabot = furniture truck. The main noun lori comes first."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "The main noun comes first: lori perabot (a lorry for furniture). Perabot lori would be furniture for a lorry.",
+        "ja": "主な名詞が先です：lori perabot（家具を運ぶトラック）。perabot lori だと「トラック用の家具」になります。",
+        "ja_en": "The main noun comes first: lori perabot (a truck carrying furniture). perabot lori would be 'furniture for a truck'."
+       },
+       "fix": "Lori perabot akan datang pukul dua petang ini."
+      },
+      {
+       "text": "Boleh Encik benarkan mereka guna lif barang?",
+       "meaning": {
+        "en": "lif barang = the goods lift, used for furniture and deliveries.",
+        "ja": "lif barang＝荷物用エレベーター。家具や配達に使う。",
+        "ja_en": "lif barang = freight elevator. Used for furniture and deliveries."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "Terima kasih banyak-banyak.",
+       "meaning": {
+        "en": "banyak-banyak = very much; a warm thank-you in messages.",
+        "ja": "banyak-banyak＝本当に。メッセージでの心のこもったお礼。",
+        "ja_en": "banyak-banyak = very much. A heartfelt thanks in messages."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Japanese puts the describing noun first: 家具のトラック. Malay puts the main noun first: lori perabot.",
+      "ja": "日本語は説明する名詞が先です：家具のトラック。マレー語は主な名詞が先です：lori perabot。",
+      "ja_en": "Japanese puts the describing noun first: 'kagu no torakku'. Malay puts the main noun first: lori perabot."
+     }
+    }
+   ]
+  }
+ ]
+}
