@@ -37,9 +37,6 @@ export function Focus({ pack, unit, mode, topic }: { pack?: string; unit?: strin
   // Each learnt language has its own Focus (content/focus for English, content/focus/targets/<lang> for the others).
   const target = currentTarget();
   useEffect(() => {
-    setIndex(null);
-    setData(null);
-    setLesson(null);
     void loadFocusIndex().then(setIndex).catch(() => setError(true));
     if (isLesson && unit) void loadFocusLesson(unit).then(setLesson).catch(() => setError(true));
     else if (pack && !isLesson) void loadFocusPack(pack).then(setData).catch(() => setError(true));
