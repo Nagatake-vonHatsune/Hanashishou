@@ -3,6 +3,7 @@
 import { useMemo, useState } from 'preact/hooks';
 import { bi, packOfKey, t } from '../i18n';
 import { BilingualText } from '../nodes/BilingualText';
+import { SharedMeanings } from './SharedMeanings';
 import { getProfile } from '../store';
 import { questionFor, seededRng, type ModeChoice, type Question } from './quiz';
 import type { VocabCard } from '../content/types';
@@ -152,7 +153,15 @@ export function VocabQuiz({
               <button type="button" class="icon-btn" aria-label={t('speech.replay')} onClick={() => say(item.word)}>🔊</button>
             )}
           </div>
-          <BilingualText value={bi(`vocab.${item.word}.meaning`, supportLang, item.packId)} />
+          {(() => {
+            const m = bi(`vocab.${item.word}.meaning`, supportLang, item.packId);
+            return (
+              <>
+                <BilingualText value={m} />
+                <SharedMeanings word={item.word} supportLang={supportLang} own={[m.en, m.support ?? '']} />
+              </>
+            );
+          })()}
           <button type="button" class="btn primary wide" onClick={next} data-testid="quiz-next">
             {i + 1 >= items.length && !single ? t('vocab.finish') : t('common.next')}
           </button>
