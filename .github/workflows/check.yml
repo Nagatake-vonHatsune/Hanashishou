@@ -1,0 +1,55 @@
+name: check
+
+# Build, unit tests and the e2e screen tests (tests/e2e/*.mjs, Playwright + headless Chromium; the same four scripts
+# as `npm run test:e2e`) on every pull request and every push to main. Each script starts its own `vite preview`;
+# SHOTS_DIR is left unset, so only failure screenshots are taken (in test-results/, uploaded if a script fails).
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npm test
+      # The scripts load `playwright`; it is not a devDependency, so it is added here without touching package.json.
+      - run: npm install --no-save playwright@1.63.0
+      - run: npx playwright install --with-deps chromium
+      - name: Phone-like fonts (Inter for the system font, see .github/fonts)
+        run: |
+          sudo apt-get install -y --no-install-recommends fonts-inter
+          sudo cp .github/fonts/56-prefer-inter.conf /etc/fonts/conf.d/
+          fc-cache -f
+          echo "system-ui -> $(fc-match system-ui)"; echo "sans-serif -> $(fc-match sans-serif)"
+      - name: Run the e2e scripts
+        run: |
+          failed=""
+          for s in focus-class focus-lesson link-params offline-smoke; do
+            echo "::group::$s"
+            start=$(date +%s)
+            if node "tests/e2e/$s.mjs"; then echo "passed: $s ($(( $(date +%s) - start )) s)"; else echo "::error::e2e failed: $s"; failed="$failed $s"; fi
+            echo "::endgroup::"
+          done
+          if [ -n "$failed" ]; then echo "Failed:$failed"; exit 1; fi
+          echo "All four e2e scripts passed."
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: e2e-screenshots
+          path: test-results/
+          retention-days: 7
+          if-no-files-found: ignore
