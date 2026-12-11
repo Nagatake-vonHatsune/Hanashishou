@@ -22,7 +22,7 @@ The current version is **0.9.0** (release candidate). Bump `package.json` to 1.0
 | 12 | Accessibility and PWA audit (Lighthouse, screen reader spot check, contrast in all four themes) | ✅ Automated audit passes on every change (11 Dec 2026): axe finds nothing in any theme or language, Lighthouse Accessibility 100 and Best Practices 100. The screen reader spot check is in `docs/PHONE-TEST.md` (section 4) | Claude; spot check Sam |
 | 13 | Cloudflare production deploy from `main` confirmed, including service worker updates | ⏳ To confirm | Sam (dashboard) |
 | 14 | Name check: native reaction to "Hanashishou 話匠" (SPEC 16) | ⏳ To do | Sam |
-| 15 | Character cameos (Miku, Jinx, Azula as role cameos): final decision to keep for public release, given the rights note in AUTHORING.md | ⏳ Decision | Sam |
+| 15 | Character cameos (Miku, Jinx, Azula as role cameos): decided 2026-12-11 to keep them while the app is for Sam's own class use only; revisit before any public release, given the rights note in AUTHORING.md | ✅ Decided (class use) | Sam |
 | 16 | Changelog and 1.0.0 version bump | ⏳ Last step | Claude |
 
 ## After 1.0 (1.x)
