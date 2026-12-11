@@ -144,6 +144,8 @@ async function run(browser, ui) {
   check((await page.getByTestId('target-confirm').locator('h1').innerText()) === s.askEn, `[${ui}] the lesson card asks "${s.askEn}"`);
   await page.getByTestId('target-cancel').click();
   await page.waitForFunction(() => location.hash === '#/' || location.hash === '#');
+  // The hash changes before the home screen renders, so give the old screen a moment to go.
+  await page.getByTestId('target-confirm').waitFor({ state: 'hidden', timeout: 5000 }).catch(() => {});
   check(!(await vis(page.getByTestId('lesson'))) && !(await vis(page.getByTestId('target-confirm'))), `[${ui}] Cancel on a lesson goes home (no English-only dead end)`);
   check((await settingsOf(page)).targetLang === 'ms', `[${ui}] Cancel leaves Malay`);
 
