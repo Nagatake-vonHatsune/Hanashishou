@@ -29,6 +29,12 @@ jobs:
       # The scripts load `playwright`; it is not a devDependency, so it is added here without touching package.json.
       - run: npm install --no-save playwright@1.63.0
       - run: npx playwright install --with-deps chromium
+      - name: Phone-like fonts (Inter for the system font, see .github/fonts)
+        run: |
+          sudo apt-get install -y --no-install-recommends fonts-inter
+          sudo cp .github/fonts/56-prefer-inter.conf /etc/fonts/conf.d/
+          fc-cache -f
+          echo "system-ui -> $(fc-match system-ui)"; echo "sans-serif -> $(fc-match sans-serif)"
       - name: Run the e2e scripts
         run: |
           failed=""
