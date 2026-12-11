@@ -168,7 +168,7 @@ export function App() {
           <a class="return-chip" href={chipUrl} rel="noopener" aria-label={t('link.back.aria')} data-testid="return-chip" data-concept={chip.chip.concept}>{t('link.back.katakata')}</a>
         </nav>
       )}
-      {screen}
+      {route.name === 'play' && !askTarget ? screen : <main class="app-main">{screen}</main>}
       <UpdateBanner />
     </>
   );

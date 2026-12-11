@@ -55,6 +55,7 @@ const label = (c) => `${c.theme}-${c.scheme}${c.contrast === 'high' ? '-high' : 
 
 const TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'];
 const rules = new Map(); // rule id -> { impact, help, wcag, nodes, where:Set, samples:[] }
+const contrast = new Map(); // 'fg on bg' -> { ratio, need, where:Set, targets:Set } (every colour pair axe found too faint)
 const errors = []; // screens that could not be audited (fail the run in strict mode)
 const pageErrors = []; // script errors on the page while auditing (reported only)
 
@@ -67,6 +68,14 @@ async function audit(page, where) {
     r.nodes += v.nodes.length;
     r.where.add(where);
     for (const n of v.nodes) {
+      const d = v.id === 'color-contrast' ? n.any?.[0]?.data : null;
+      if (d?.fgColor) {
+        const key = `${d.fgColor} on ${d.bgColor}`;
+        const c = contrast.get(key) ?? { ratio: d.contrastRatio, need: d.expectedContrastRatio, where: new Set(), targets: new Set() };
+        c.where.add(where);
+        if (c.targets.size < 4) c.targets.add(n.target.join(' '));
+        contrast.set(key, c);
+      }
       if (r.samples.length >= 6 || r.samples.some((s) => s.target === n.target.join(' '))) continue;
       r.samples.push({ where, target: n.target.join(' '), html: n.html.slice(0, 160), why: (n.failureSummary ?? '').split('\n').slice(1, 3).join(' ').trim().slice(0, 200) });
     }
@@ -162,6 +171,13 @@ for (const [id, r] of list) {
   console.log(`  screens: ${screens.join(', ')}`);
   console.log(`  configs: ${configs.length === CONFIGS.length ? 'all' : configs.join(', ')}`);
   for (const s of r.samples) console.log(`  - ${s.where}: ${s.target}\n      ${s.html}\n      ${s.why}`);
+}
+if (contrast.size) {
+  console.log(`\nColour pairs below the contrast minimum (${contrast.size}):`);
+  for (const [key, c] of [...contrast.entries()].sort((a, b) => a[1].ratio - b[1].ratio)) {
+    const configs = [...new Set([...c.where].map((w) => w.split('@')[1]))];
+    console.log(`  ${key}: ${c.ratio} (needs ${c.need}) in ${configs.join(', ')}; e.g. ${[...c.targets].join(' | ')}`);
+  }
 }
 fs.writeFileSync(`${OUT}/a11y.json`, JSON.stringify({ rules: summary, errors, pageErrors }, null, 2));
 if (errors.length) console.log(`\nScreens that could not be audited:\n  ${errors.join('\n  ')}`);

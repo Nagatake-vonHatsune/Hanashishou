@@ -141,7 +141,7 @@ export function Play({ route }: { route: PlayRoute }) {
         <header class="play-header">
           <a class="icon-btn" href={href.home()} aria-label={t('common.home')}>←</a>
           <div class="play-title">
-            <div class="ep">{episodeTitle}</div>
+            <h1 class="ep">{episodeTitle}</h1>
             <div class="sc">
               {t('play.sceneOf', { n: player.sceneIndex + 1, total: player.sceneCount })} · {sceneTitle}
               {!canSpeak && <span class="text-only"> · {t('speech.textOnly')}</span>}
@@ -153,7 +153,7 @@ export function Play({ route }: { route: PlayRoute }) {
             </div>
           </div>
           {settings.notepad !== 'off' && (
-            <button type="button" class="icon-btn notes-toggle" aria-label={t('notepad.title')} onClick={() => setNotesOpen(!notesOpen)}>
+            <button type="button" class="icon-btn notes-toggle" aria-label={`${t('notepad.title')} (${player.notes.length})`} onClick={() => setNotesOpen(!notesOpen)}>
               📝<span class="count">{player.notes.length}</span>
             </button>
           )}
