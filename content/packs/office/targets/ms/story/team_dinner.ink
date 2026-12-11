@@ -27,7 +27,7 @@ Mei Ling: Jumaat, pukul 7.30 malam, di Restoran Seri Melayu, lima minit dari pej
 = spicy_loop
 {stopping:
 - Mei Ling: Oh ya, makanan di sana agak pedas. Awak boleh makan pedas? #loop: food #stretch #vocab: pedas
-- Mei Ling: Jadi, pedas okey ke tak? Saya nak order set untuk semua. #loop: food #stretch #explain: ms_okey_ke_tak
+- Mei Ling: Jadi, pedas okey ke tak? Saya nak order makanan untuk semua. #loop: food #stretch #explain: ms_okey_ke_tak
 }
 * [Ya, ya. #tone: neutral #lvl: 1]
   Anda ingat: makanan yang sangat pedas buat anda sakit perut. Lebih baik cakap sekarang. #explain: dont_agree_if_you_cant

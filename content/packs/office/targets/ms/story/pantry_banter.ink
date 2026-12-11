@@ -84,7 +84,7 @@ Daniel masih senyum lebar.
   Daniel: Alah, maaflah. Jangan ambil hati.
 -
 {rel_daniel >= 1:
-  Daniel: Hahaha, set! 😄
+  Daniel: Hahaha, setuju! 😄
 - else:
   Daniel: Okeylah, jumpa nanti.
 }
