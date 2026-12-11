@@ -9,7 +9,7 @@ import { buildFocus, FOCUS_TARGETS } from '../../scripts/focus-content';
 import { checkLesson } from '../../src/focus/lesson';
 import { applyFix } from '../../src/focus/logic';
 import { plain } from '../../src/i18n/text';
-import type { FocusIndex, GrammarPack, Lesson, LessonItem } from '../../src/focus/types';
+import type { FocusIndex, FocusPack, GrammarPack, Lesson, LessonItem } from '../../src/focus/types';
 
 const CONTENT = path.resolve(import.meta.dirname, '../../content');
 const frameworks = JSON.parse(fs.readFileSync(path.join(CONTENT, 'shared', 'frameworks.json'), 'utf8')) as Record<string, unknown>;
@@ -53,8 +53,12 @@ describe('Focus for each learnt language', () => {
     for (const t of FOCUS_TARGETS)
       for (const m of index(t).packs) {
         expect(m.title.en && m.title.ja && m.title.ms).toBeTruthy();
-        const p = JSON.parse(fs.readFileSync(path.join(out, 'focus', t, `${m.id}.json`), 'utf8')) as GrammarPack;
+        const pk = JSON.parse(fs.readFileSync(path.join(out, 'focus', t, `${m.id}.json`), 'utf8')) as FocusPack;
         const other = t === 'ms' ? 'ja' : 'ms';
+        const has = (x: unknown) => expect((x as Record<string, string> | undefined)?.[other]).toBeTruthy();
+        if (pk.kind === 'email') for (const e of pk.emails) for (const g of e.gaps) for (const o of g.options) (has(o.why), has(o.meaning));
+        if (pk.kind !== 'grammar') continue;
+        const p = pk;
         for (const it of p.items) {
           expect((it.rule as unknown as Record<string, string>)[other]).toBeTruthy();
           if (it.type !== 'build') for (const o of it.options) expect((o.meaning as unknown as Record<string, string>)[other]).toBeTruthy();
