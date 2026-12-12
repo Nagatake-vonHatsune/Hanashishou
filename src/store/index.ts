@@ -131,6 +131,7 @@ export interface LevelCheckRecord {
   guessed?: number; // right answers the student said were guesses (absent in older records)
   length?: 'quick' | 'standard' | 'thorough';
   start?: number; // the level the climb started at (from the warm-up)
+  ids?: string[]; // the questions asked, so the next check starts with others (absent in older records)
 }
 
 export interface Profile {

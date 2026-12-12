@@ -12,20 +12,11 @@ import { tx, txIn, type RoundMode } from './logic';
 import { draftFor, recordScored, saveDraft } from './record';
 import { useFocusKeys } from './keys';
 import { bandLabel, FocusHeader, LevelUp, Meaning, nextUnitHref, useFocusView } from './ui';
+import { newSalt, shuffledIdx } from './shuffle';
 import { FOCUS_BANDS, type Email, type EmailPack, type FocusPackMeta, type Text3 } from './types';
 
 type Step = 'brief' | 'gaps' | 'write' | 'models';
 
-function order(id: string, n: number) {
-  let s = [...id].reduce((a, c) => (a * 33 + c.charCodeAt(0)) % 2147483647, 11) || 1;
-  const a = [...Array(n).keys()];
-  for (let i = a.length - 1; i > 0; i--) {
-    s = (s * 16807) % 2147483647;
-    const j = s % (i + 1);
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
-}
 
 function BriefList({ email, sl }: { email: Email; sl: string }) {
   return (
@@ -44,6 +35,9 @@ export function EmailRun({ pack, meta, email, selfCheck, mode }: { pack: EmailPa
   const sl = profile.settings.supportLang;
   const ui = profile.settings.uiLang;
   const [step, setStep] = useState<Step>('brief');
+  // Option order: fixed while this email is open, new the next time it is opened.
+  const [salt] = useState(newSalt);
+  const order = (id: string, n: number) => shuffledIdx(n, `${id}#${salt}`);
   // Gaps in the order they appear in the body.
   const gapOrder = useMemo(() => [...email.body.matchAll(/\{\{(\w+)\}\}/g)].map((m) => email.gaps.find((g) => g.id === m[1])!), [email.id]);
   const [filled, setFilled] = useState<Record<string, number>>({}); // gap id → chosen option (the right one)

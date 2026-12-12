@@ -13,7 +13,7 @@ import { currentTarget, update } from '../store';
 import { BilingualText } from '../nodes/BilingualText';
 import type { SpeakRating } from '../level';
 import { DEFAULT_TIMER, TALK_TIMERS, tx, txIn } from './logic';
-import { exitCheck, flatten, isItem, notRight, stageStarts } from './lesson';
+import { exitCheck, flatten, isItem, notRight, reorderPractice, stageStarts } from './lesson';
 import { clearLessonPos, lessonPos, recordScored, recordTalk, saveLessonPos } from './record';
 import { useFocusKeys } from './keys';
 import { BandChips, FocusHeader, LevelUp, useFocusView } from './ui';
@@ -211,9 +211,10 @@ export function LessonRun({ lesson, meta }: { lesson: Lesson; meta: LessonMeta }
   const profile = useProfile();
   const { cls, record, view } = useFocusView();
   const ui = profile.settings.uiLang;
-  const flat = useMemo(() => flatten(lesson), [lesson]);
-  const starts = useMemo(() => stageStarts(flat), [flat]);
   const [run, setRun] = useState(0);
+  // The first run follows the lesson plan; Again (self-paced) reorders the controlled-practice drills.
+  const flat = useMemo(() => flatten(run > 0 && view === 'personal' ? reorderPractice(lesson) : lesson), [lesson, run]);
+  const starts = useMemo(() => stageStarts(flat), [flat]);
   // A reload resumes at the start of the part the learner was in, with the earlier parts' scores kept.
   const [resumed] = useState(() => lessonPos(lesson.id, { record }));
   const [i, setI] = useState(() => (resumed ? (starts[Math.min(resumed.stage, starts.length - 1)] ?? 0) : 0));

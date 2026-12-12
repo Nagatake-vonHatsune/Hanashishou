@@ -14,19 +14,9 @@ import { fixDisplay, itemScore, parseFix, tx, txIn } from './logic';
 import { plain } from '../i18n/text';
 import type { BuildItem, ChooseItem, FixItem, GrammarItem, GrammarPack, Option } from './types';
 import { useFocusKeys } from './keys';
+import { useRunOrder } from './shuffle';
 import { bandLabel, Meaning } from './ui';
 
-function shuffledIdx(n: number, seed: string) {
-  // Stable per item, so options do not jump on re-render.
-  let s = [...seed].reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 2147483647, 7) || 1;
-  const a = [...Array(n).keys()];
-  for (let i = a.length - 1; i > 0; i--) {
-    s = (s * 16807) % 2147483647;
-    const j = s % (i + 1);
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
-}
 
 function SpeakButtons({ text }: { text: string }) {
   return (
@@ -76,7 +66,7 @@ const verdictKey = (firstTry: boolean, revealed: boolean) => (revealed ? 'focus.
 
 function Choose({ item, onDone, review }: ItemProps<ChooseItem>) {
   const profile = useProfile();
-  const order = useMemo(() => shuffledIdx(item.options.length, item.id), [item.id]);
+  const order = useRunOrder(item.options.length, item.id);
   const [tried, setTried] = useState<number[]>([]);
   // R (or Next before an answer) shows the answer: it scores 0, as a wrong first pick would.
   const [revealed, setRevealed] = useState(!!review);
@@ -142,7 +132,7 @@ function Choose({ item, onDone, review }: ItemProps<ChooseItem>) {
 function Fix({ item, onDone, review }: ItemProps<FixItem>) {
   const profile = useProfile();
   const parts = useMemo(() => parseFix(item.sentence), [item.sentence]);
-  const order = useMemo(() => shuffledIdx(item.options.length, item.id), [item.id]);
+  const order = useRunOrder(item.options.length, item.id);
   const [taps, setTaps] = useState<number[]>([]);
   const [revealed, setRevealed] = useState(!!review);
   const found = taps.includes(parts.wrong) || revealed;

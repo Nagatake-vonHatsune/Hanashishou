@@ -11,10 +11,14 @@ import type { Opener, OpenerCheck } from '../content/types';
 
 const KIND_ICON = { scene: '📖', message: '💬', notice: '📋', email: '✉️', announcement: '📢' } as const;
 
-/** The version for the student's band: bands 1 and 2 get the easy text and question when there is one. */
-export function openerFor(o: Opener, band: number): { text: string; check: OpenerCheck } {
+/**
+ * The version for the student's band: bands 1 and 2 get the easy text and question when there is one. The question
+ * is drawn from that one and the opener's alternatives (`alts`), so a replayed episode can ask something else.
+ */
+export function openerFor(o: Opener, band: number, rng: () => number = Math.random): { text: string; check: OpenerCheck } {
   const easy = band <= 2;
-  return { text: (easy && o.easy) || o.text, check: (easy && o.easyCheck) || o.check };
+  const pool = [(easy && o.easyCheck) || o.check, ...(o.alts ?? [])];
+  return { text: (easy && o.easy) || o.text, check: pool[Math.min(pool.length - 1, Math.floor(rng() * pool.length))] };
 }
 
 /** What text-to-speech reads: the heading (subject, notice title), then the passage. */
@@ -24,7 +28,9 @@ export function openerSpeech(o: Opener, text: string): string {
 
 export function OpenerCard({ opener, onAnswer }: { opener: Opener; onAnswer: (correct: boolean) => void }) {
   const ctx = useContext(PlayContext);
-  const { text, check } = openerFor(opener, getProfile().level.band);
+  // One draw per showing: the question stays put while the card is open.
+  const [draw] = useState(Math.random);
+  const { text, check } = openerFor(opener, getProfile().level.band, () => draw);
   const options = useMemo(() => check.options.map((o, i) => ({ o, i })).sort(() => Math.random() - 0.5), [check]);
   const [listenOnly, setListenOnly] = useState(false);
   const [picked, setPicked] = useState<number | null>(null);

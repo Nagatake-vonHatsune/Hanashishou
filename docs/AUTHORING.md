@@ -84,6 +84,8 @@ Writing good questions:
 - Wrong options should be clearly wrong to someone at that level. In situations, they can be grammatical but rude, off-topic or the wrong register.
 - Avoid options that are substrings of each other where you can.
 - Keep prompts unique within a bank (the e2e test finds questions by prompt).
+- A new check starts with the questions the student did not meet in their last check (Sam, 12 Dec 2026), so the
+  questions at one skill and level must be of matching difficulty: any of them can stand in for another.
 
 ## Emoji strips
 
@@ -122,6 +124,10 @@ The opener shows only when the episode starts at its first scene (not on resume 
 - Fields: `kind` (`scene`, `message`, `notice`, `email`, `announcement`), optional `title` and `from`, `easy` (bands 1
   and 2) and `text` (bands 3 and 4), `check` (`q` and three or four `options`, the right one first; the screen shuffles
   them) and optional `easyCheck`. A `\n` starts a new paragraph (email lines, a notice's points).
+- `alts` (Sam, 12 Dec 2026): more questions on the same passage, in the same shape as `check`. Each time the opener
+  shows, one question is drawn from `check` (or `easyCheck` for bands 1 and 2) and the `alts`, so a replayed episode asks
+  something new. Every alt must be answerable from both `easy` and `text`, ask about a different detail from the other
+  questions, and keep the right option first.
 - Keep the check answerable from both versions. Add context the scene doesn't give (why you are there, a rule that
   matters) without answering the scene's own prediction or recall questions, and never contradict a later scene.
 - Shape some openers like exam texts (TOEIC Part 4 talks and announcements, Part 7 notices and emails; SKBMW reading)
