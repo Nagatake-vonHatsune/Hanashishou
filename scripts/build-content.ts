@@ -454,7 +454,7 @@ for (const target of TARGETS) {
     for (const skill of CHECK_SKILLS)
       for (const level of CEFR_LEVELS) {
         const n = bank.items.filter((i) => i.skill === skill && i.level === level).length;
-        if (n < 4) err(`levelcheck/${target}.json`, `${skill} ${level}: ${n} question(s), needs at least 4 (guesses score half, so a level can take four)`);
+        if (n < 8) err(`levelcheck/${target}.json`, `${skill} ${level}: ${n} question(s), needs at least 8 (a level can take four, and the next check avoids the last one's)`);
       }
     // Warm-up: at least two real words per level (verbs and phrases) and a few made-up ones to catch over-claiming.
     const warm = bank.warmup ?? [];
