@@ -4,13 +4,21 @@
     "title": "New patients",
     "easy": "Is this your first visit? Please bring your IC or passport. Fill in a form at the counter. Then take a number and wait.",
     "text": "Welcome to our clinic. If this is your first visit, please bring your IC or passport to the counter and fill in a registration form. You will be given a queue number. Please wait until your number is called.",
-    "check": { "q": "What do new patients need to bring?", "options": ["An IC or a passport", "A letter from their doctor", "Their last medicine"] }
+    "check": { "q": "What do new patients need to bring?", "options": ["An IC or a passport", "A letter from their doctor", "Their last medicine"] },
+    "alts": [
+      { "q": "Where do you fill in the form?", "options": ["At the counter", "At home", "In the doctor's room"] },
+      { "q": "What happens after you register?", "options": ["You get a queue number", "You see the doctor at once", "You pay for your medicine"] }
+    ]
   },
   "clinic_visit": {
     "kind": "scene",
     "easy": "You feel sick today. You cannot work. If you stay home, your company needs a letter from a doctor, called an MC. You go to a clinic near your office.",
     "text": "You woke up feeling awful, and by mid-morning you can't concentrate at all. At your company, staff who take a sick day need a medical certificate, or MC, from a doctor. So you head to a clinic near the office.",
-    "check": { "q": "What does your company need if you take a sick day?", "options": ["A medical certificate (MC)", "A photo of your medicine", "A message from a colleague"] }
+    "check": { "q": "What does your company need if you take a sick day?", "options": ["A medical certificate (MC)", "A photo of your medicine", "A message from a colleague"] },
+    "alts": [
+      { "q": "Where is the clinic?", "options": ["Near your office", "Near your home", "In a shopping mall"] },
+      { "q": "Why can't you work today?", "options": ["You feel sick", "Your office is closed", "You are on holiday"] }
+    ]
   },
   "dentist_booking": {
     "kind": "notice",
@@ -18,20 +26,32 @@
     "title": "Book a check-up",
     "easy": "Call us to book a check-up. We are open Monday to Saturday, 9am to 6pm. Please tell us your name and phone number.",
     "text": "To book a check-up, please call us during opening hours: Monday to Saturday, 9am to 6pm. Our receptionist will take your name and phone number, so have them ready. If you need to change your appointment, please call at least one day before.",
-    "check": { "q": "How can you book a check-up?", "options": ["By calling the clinic", "By sending a letter", "By walking in on Sunday"] }
+    "check": { "q": "How can you book a check-up?", "options": ["By calling the clinic", "By sending a letter", "By walking in on Sunday"] },
+    "alts": [
+      { "q": "Which days is the clinic open?", "options": ["Monday to Saturday", "Monday to Friday", "Every day of the week"] },
+      { "q": "What will the clinic ask you for?", "options": ["Your name and phone number", "Your home address and date of birth", "Your IC"] }
+    ]
   },
   "pharmacy_advice": {
     "kind": "notice",
     "title": "Cold and flu medicine",
     "easy": "Some cold medicine can make you sleepy. Do not drive after you take it. Ask the pharmacist.",
     "text": "Some cold and flu medicines can make you drowsy. If you need to drive or operate machinery, ask our pharmacist for a non-drowsy option, and always check the dose on the label.",
-    "check": { "q": "What should drivers ask the pharmacist for?", "options": ["Medicine that does not make them sleepy", "The cheapest medicine", "A bigger bottle"] }
+    "check": { "q": "What should drivers ask the pharmacist for?", "options": ["Medicine that does not make them sleepy", "The cheapest medicine", "A bigger bottle"] },
+    "alts": [
+      { "q": "What can some cold medicine do to you?", "options": ["Make you sleepy", "Make you hungry", "Give you a headache"] },
+      { "q": "What kind of medicine is this notice about?", "options": ["Cold and flu medicine", "Medicine for back pain", "Medicine for children only"] }
+    ]
   },
   "gym_membership": {
     "kind": "scene",
     "easy": "You sit at a desk all day. You want to get fit. There is a gym near your office. You can only go in the evening, after 7pm.",
     "text": "After months of sitting at a desk all day, you've decided to get fit. There's a gym a few minutes from your office, but with your working hours you can only go in the evenings, after 7pm.",
-    "check": { "q": "When can you go to the gym?", "options": ["In the evenings, after 7pm", "Early in the morning", "At lunchtime"] }
+    "check": { "q": "When can you go to the gym?", "options": ["In the evenings, after 7pm", "Early in the morning", "At lunchtime"] },
+    "alts": [
+      { "q": "Where is the gym?", "options": ["Near your office", "Near your home", "Inside your condo"] },
+      { "q": "Why do you want to go to a gym?", "options": ["To get fit", "To meet new friends", "To learn to swim"] }
+    ]
   },
   "blood_test": {
     "kind": "email",
@@ -39,7 +59,11 @@
     "title": "Your yearly health screening",
     "easy": "Dear all,\nYour yearly health screening is this week. The company pays for it.\nBefore the blood test, do not eat or drink for 10 hours. You can drink water.",
     "text": "Dear all,\nThis year's health screening, paid for by the company, takes place this week.\nPlease do not eat or drink anything except water for 10 hours before your blood test, or the results may not be accurate.\nThank you.",
-    "check": { "q": "What can you drink before the blood test?", "options": ["Only water", "Coffee without sugar", "Tea or water"] }
+    "check": { "q": "What can you drink before the blood test?", "options": ["Only water", "Coffee without sugar", "Tea or water"] },
+    "alts": [
+      { "q": "Who pays for the health screening?", "options": ["The company", "Each staff member", "The clinic", "You pay half"] },
+      { "q": "How long must you not eat before the blood test?", "options": ["10 hours", "2 hours", "24 hours"] }
+    ]
   },
   "physio_session": {
     "kind": "email",
@@ -47,6 +71,10 @@
     "title": "Your first appointment",
     "easy": "Thank you for booking. Please wear comfortable clothes. The physio will ask about your pain: where it hurts and since when.",
     "text": "Thank you for booking your first session with us. Please wear comfortable clothes you can move in. At the start, your physiotherapist will ask you to describe your pain: where it hurts, since when, and what makes it better or worse.",
-    "check": { "q": "What should you wear to the appointment?", "options": ["Comfortable clothes", "Office clothes", "Sports shoes only"] }
+    "check": { "q": "What should you wear to the appointment?", "options": ["Comfortable clothes", "Office clothes", "Sports shoes only"] },
+    "alts": [
+      { "q": "What will the physio want to know?", "options": ["Where it hurts and since when", "How much you weigh", "Which gym you go to and how often"] },
+      { "q": "Which appointment is this?", "options": ["Your first one", "Your second one", "Your last one"] }
+    ]
   }
 }

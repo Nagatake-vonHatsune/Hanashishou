@@ -4,13 +4,15 @@
     "title": "Pesakit baharu",
     "easy": "Ini kali pertama anda datang? Sila bawa IC atau pasport. Isi borang di kaunter. Kemudian ambil nombor dan tunggu.",
     "text": "Selamat datang ke klinik kami. Jika ini kali pertama anda datang, sila bawa IC atau pasport ke kaunter dan isi borang pendaftaran. Anda akan diberi nombor giliran. Sila tunggu sehingga nombor anda dipanggil.",
-    "check": { "q": "Apa yang perlu dibawa oleh pesakit baharu?", "options": ["IC atau pasport", "Surat daripada doktor mereka", "Ubat mereka yang terakhir"] }
+    "check": { "q": "Apa yang perlu dibawa oleh pesakit baharu?", "options": ["IC atau pasport", "Surat daripada doktor mereka", "Ubat mereka yang terakhir"] },
+    "alts": [{ "q": "Di mana anda isi borang?", "options": ["Di kaunter", "Di bilik doktor", "Di rumah"] }, { "q": "Apa yang anda buat selepas dapat nombor?", "options": ["Tunggu", "Bayar dahulu", "Pergi ke farmasi"] }]
   },
   "clinic_visit": {
     "kind": "scene",
     "easy": "Hari ini anda rasa tidak sihat. Anda tidak boleh bekerja. Kalau anda duduk di rumah, syarikat anda perlukan surat daripada doktor, iaitu MC. Anda pergi ke klinik dekat pejabat.",
     "text": "Anda bangun pagi ini dengan badan yang sangat tidak sihat, dan menjelang tengah hari anda langsung tidak boleh fokus. Di syarikat anda, pekerja yang ambil cuti sakit perlukan sijil cuti sakit, atau MC, daripada doktor. Jadi anda pergi ke klinik dekat pejabat.",
-    "check": { "q": "Apa yang syarikat anda perlukan jika anda ambil cuti sakit?", "options": ["Sijil cuti sakit (MC)", "Gambar ubat anda", "Mesej daripada rakan sekerja"] }
+    "check": { "q": "Apa yang syarikat anda perlukan jika anda ambil cuti sakit?", "options": ["Sijil cuti sakit (MC)", "Gambar ubat anda", "Mesej daripada rakan sekerja"] },
+    "alts": [{ "q": "Ke mana anda pergi?", "options": ["Ke klinik dekat pejabat", "Ke hospital besar", "Ke farmasi dekat rumah"] }, { "q": "Kenapa anda tidak boleh bekerja hari ini?", "options": ["Anda tidak sihat", "Anda perlu jaga anak", "Pejabat anda tutup"] }]
   },
   "dentist_booking": {
     "kind": "notice",
@@ -18,20 +20,23 @@
     "title": "Tempah pemeriksaan",
     "easy": "Telefon kami untuk tempah pemeriksaan. Kami buka Isnin hingga Sabtu, 9 pagi hingga 6 petang. Sila beritahu nama dan nombor telefon anda.",
     "text": "Untuk menempah pemeriksaan, sila telefon kami pada waktu operasi: Isnin hingga Sabtu, 9 pagi hingga 6 petang. Penyambut tetamu kami akan mengambil nama dan nombor telefon anda, jadi sila sediakan maklumat itu. Jika anda perlu menukar janji temu, sila telefon sekurang-kurangnya sehari sebelumnya.",
-    "check": { "q": "Bagaimana anda boleh tempah pemeriksaan?", "options": ["Dengan menelefon klinik", "Dengan menghantar surat", "Dengan datang terus pada hari Ahad"] }
+    "check": { "q": "Bagaimana anda boleh tempah pemeriksaan?", "options": ["Dengan menelefon klinik", "Dengan menghantar surat", "Dengan datang terus pada hari Ahad"] },
+    "alts": [{ "q": "Bila klinik itu buka?", "options": ["Isnin hingga Sabtu", "Isnin hingga Jumaat", "Setiap hari"] }, { "q": "Apa yang anda perlu beritahu semasa menelefon?", "options": ["Nama dan nombor telefon anda", "Alamat dan umur anda", "Nama doktor anda"] }]
   },
   "pharmacy_advice": {
     "kind": "notice",
     "title": "Ubat selesema dan demam",
     "easy": "Sesetengah ubat selesema boleh buat anda mengantuk. Jangan memandu selepas makan ubat itu. Tanya ahli farmasi.",
     "text": "Sesetengah ubat selesema dan demam boleh menyebabkan rasa mengantuk. Jika anda perlu memandu atau mengendalikan mesin, minta ahli farmasi kami ubat yang tidak menyebabkan mengantuk, dan sentiasa semak dos pada label.",
-    "check": { "q": "Apa yang patut diminta oleh pemandu daripada ahli farmasi?", "options": ["Ubat yang tidak membuat mereka mengantuk", "Ubat yang paling murah", "Botol yang lebih besar"] }
+    "check": { "q": "Apa yang patut diminta oleh pemandu daripada ahli farmasi?", "options": ["Ubat yang tidak membuat mereka mengantuk", "Ubat yang paling murah", "Botol yang lebih besar"] },
+    "alts": [{ "q": "Apa yang sesetengah ubat selesema boleh buat?", "options": ["Buat anda mengantuk", "Buat anda lapar", "Buat anda batuk"] }, { "q": "Siapa yang patut anda tanya?", "options": ["Ahli farmasi", "Doktor gigi", "Rakan sekerja"] }]
   },
   "gym_membership": {
     "kind": "scene",
     "easy": "Anda duduk di meja sepanjang hari. Anda mahu jadi lebih cergas. Ada gim dekat pejabat anda. Anda cuma boleh pergi waktu malam, selepas pukul 7.",
     "text": "Selepas berbulan-bulan duduk di meja sepanjang hari, anda membuat keputusan untuk jadi lebih cergas. Ada sebuah gim beberapa minit dari pejabat anda, tetapi dengan waktu kerja anda, anda cuma boleh pergi waktu malam, selepas pukul 7.",
-    "check": { "q": "Bila anda boleh pergi ke gim?", "options": ["Waktu malam, selepas pukul 7", "Awal pagi", "Waktu makan tengah hari"] }
+    "check": { "q": "Bila anda boleh pergi ke gim?", "options": ["Waktu malam, selepas pukul 7", "Awal pagi", "Waktu makan tengah hari"] },
+    "alts": [{ "q": "Di mana gim itu?", "options": ["Dekat pejabat anda", "Dekat rumah anda", "Di pusat beli-belah"] }, { "q": "Kenapa anda mahu pergi ke gim?", "options": ["Anda mahu jadi lebih cergas", "Kawan anda ajak", "Doktor suruh anda"] }]
   },
   "blood_test": {
     "kind": "email",
@@ -39,7 +44,8 @@
     "title": "Saringan kesihatan tahunan anda",
     "easy": "Kepada semua,\nSaringan kesihatan tahunan diadakan minggu ini. Syarikat akan bayar.\nSebelum ujian darah, jangan makan atau minum selama 10 jam. Anda boleh minum air.",
     "text": "Kepada semua,\nSaringan kesihatan tahun ini, yang dibayar oleh syarikat, akan diadakan minggu ini.\nSila jangan makan atau minum apa-apa kecuali air selama 10 jam sebelum ujian darah anda, kerana keputusannya mungkin tidak tepat.\nTerima kasih.",
-    "check": { "q": "Apa yang boleh anda minum sebelum ujian darah?", "options": ["Air sahaja", "Kopi tanpa gula", "Teh atau air"] }
+    "check": { "q": "Apa yang boleh anda minum sebelum ujian darah?", "options": ["Air sahaja", "Kopi tanpa gula", "Teh atau air"] },
+    "alts": [{ "q": "Siapa yang bayar untuk saringan kesihatan?", "options": ["Syarikat", "Setiap pekerja", "Klinik"] }, { "q": "Berapa lama anda tidak boleh makan sebelum ujian darah?", "options": ["10 jam", "2 jam", "12 jam", "24 jam"] }]
   },
   "physio_session": {
     "kind": "email",
@@ -47,6 +53,7 @@
     "title": "Janji temu pertama anda",
     "easy": "Terima kasih kerana membuat tempahan. Sila pakai pakaian yang selesa. Ahli fisioterapi akan tanya tentang sakit anda: di mana dan sejak bila.",
     "text": "Terima kasih kerana menempah sesi pertama anda dengan kami. Sila pakai pakaian yang selesa dan mudah untuk bergerak. Pada awal sesi, ahli fisioterapi akan meminta anda menerangkan sakit anda: di mana, sejak bila, dan apa yang membuatnya lebih baik atau lebih teruk.",
-    "check": { "q": "Apa yang patut anda pakai ke janji temu itu?", "options": ["Pakaian yang selesa", "Pakaian pejabat", "Kasut sukan sahaja"] }
+    "check": { "q": "Apa yang patut anda pakai ke janji temu itu?", "options": ["Pakaian yang selesa", "Pakaian pejabat", "Kasut sukan sahaja"] },
+    "alts": [{ "q": "Apa yang ahli fisioterapi akan tanya?", "options": ["Di mana sakit anda dan sejak bila", "Berapa banyak ubat yang anda makan setiap hari", "Siapa doktor anda sebelum ini"] }, { "q": "Ini sesi yang keberapa untuk anda?", "options": ["Sesi pertama", "Sesi kedua", "Sesi terakhir"] }]
   }
 }

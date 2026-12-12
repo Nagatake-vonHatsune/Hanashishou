@@ -5,13 +5,21 @@
     "title": "Welcome, Farah",
     "easy": "Hi team,\nFarah joins our team today. Please say hello and help her. Thanks!",
     "text": "Hi team,\nPlease give a warm welcome to Farah, who joins us today. It's her first day, so please help her settle in.\nThanks,\nLim",
-    "check": { "q": "When does Farah start?", "options": ["Today", "Next week", "Tomorrow"] }
+    "check": { "q": "When does Farah start?", "options": ["Today", "Next week", "Tomorrow"] },
+    "alts": [
+      { "q": "What does Mr Lim ask the team to do?", "options": ["Welcome Farah and help her", "Take Farah out for lunch", "Give Farah a short test"] },
+      { "q": "Who is Farah?", "options": ["A new team member", "A client", "Mr Lim's manager from head office"] }
+    ]
   },
   "pantry_banter": {
     "kind": "scene",
     "easy": "In your office, people often make friendly jokes. A joke about your clothes or your lunch usually means they like you.",
     "text": "In your office, colleagues often tease each other in a friendly way. A joke about your clothes or your lunch usually means they like you, and the best answer is a smile and a light joke back.",
-    "check": { "q": "What does a friendly joke usually mean here?", "options": ["They like you", "They are angry", "They want something"] }
+    "check": { "q": "What does a friendly joke usually mean here?", "options": ["They like you", "They are angry", "They want something"] },
+    "alts": [
+      { "q": "What might colleagues make a joke about?", "options": ["Your clothes or your lunch", "Your family", "How much you earn each month"] },
+      { "q": "What kind of jokes do people make here?", "options": ["Friendly ones", "Unkind ones", "Jokes about the news"] }
+    ]
   },
   "standup_update": {
     "kind": "notice",
@@ -19,7 +27,11 @@
     "title": "Monday stand-up",
     "easy": "Every Monday we have a short meeting. Each person talks for one minute. Say what you finished, what you are doing now, and what is next.",
     "text": "Every Monday morning the team meets for a quick stand-up. Each person has one minute. Please say what you finished last week, what you're working on now, and what comes next.",
-    "check": { "q": "How long does each person speak?", "options": ["One minute", "Five minutes", "As long as they like"] }
+    "check": { "q": "How long does each person speak?", "options": ["One minute", "Five minutes", "As long as they like"] },
+    "alts": [
+      { "q": "When is the stand-up meeting?", "options": ["Every Monday", "Every Friday", "Once a month"] },
+      { "q": "What is one thing you should say?", "options": ["What you are working on now", "What you did at the weekend", "What you think of your manager"] }
+    ]
   },
   "meeting_room": {
     "kind": "notice",
@@ -27,25 +39,41 @@
     "title": "Meeting rooms",
     "easy": "Please book a meeting room before you use it. Please leave on time. The next people may be waiting.",
     "text": "Please book meeting rooms on the system before you use them, and leave on time at the end of your booking. The next group may be waiting outside.",
-    "check": { "q": "What does the notice ask people to do?", "options": ["Leave the room on time", "Clean the room", "Book a week ahead"] }
+    "check": { "q": "What does the notice ask people to do?", "options": ["Leave the room on time", "Clean the room", "Book a week ahead"] },
+    "alts": [
+      { "q": "What must you do before you use a meeting room?", "options": ["Book it", "Get your manager's OK", "Pay a small fee"] },
+      { "q": "Why should you leave on time?", "options": ["The next group may be waiting", "The room gets locked at 6pm", "The aircon turns off by itself"] }
+    ]
   },
   "report_deadline": {
     "kind": "scene",
     "easy": "On Thursday there is a big meeting with the managers. You are making the slides. But you need some numbers from the Finance team.",
     "text": "Thursday's meeting with the managers is an important one. You're preparing the slides, and most of them are ready, but you still need some numbers from the Finance team.",
-    "check": { "q": "What do you still need for your slides?", "options": ["Numbers from Finance", "A new laptop", "A meeting room"] }
+    "check": { "q": "What do you still need for your slides?", "options": ["Numbers from Finance", "A new laptop", "A meeting room"] },
+    "alts": [
+      { "q": "When is the meeting?", "options": ["On Thursday", "On Tuesday", "On Friday"] },
+      { "q": "Who is the meeting with?", "options": ["The managers", "A new client", "The Finance team"] }
+    ]
   },
   "extra_task": {
     "kind": "scene",
     "easy": "This week is very busy. You have a report to finish. Your manager is waiting for it.",
     "text": "It's been a very busy week. You still have a report to finish, and your manager is waiting for it. You don't have much time for anything else.",
-    "check": { "q": "Why are you busy this week?", "options": ["You have a report to finish", "You are moving house", "You are on leave"] }
+    "check": { "q": "Why are you busy this week?", "options": ["You have a report to finish", "You are moving house", "You are on leave"] },
+    "alts": [
+      { "q": "Who is waiting for the report?", "options": ["Your manager", "A client", "HR"] },
+      { "q": "Is the report finished?", "options": ["No, not yet", "Yes, it was finished yesterday", "Yes, your manager finished it"] }
+    ]
   },
   "sick_day": {
     "kind": "scene",
     "easy": "Last night you felt cold and very tired. You went to bed early. You hoped to feel better in the morning.",
     "text": "Last night you felt cold and very tired, so you went to bed early. You hoped a good night's sleep would make you feel better by the morning.",
-    "check": { "q": "How did you feel last night?", "options": ["Cold and very tired", "Happy and hungry", "Fine"] }
+    "check": { "q": "How did you feel last night?", "options": ["Cold and very tired", "Happy and hungry", "Fine"] },
+    "alts": [
+      { "q": "What did you do last night?", "options": ["Went to bed early", "Went out with friends", "Worked late"] },
+      { "q": "What did you hope?", "options": ["To feel better by the morning", "To sleep until lunch", "That a colleague would call you back"] }
+    ]
   },
   "chatty_colleague": {
     "kind": "notice",
@@ -53,20 +81,32 @@
     "title": "Leave forms",
     "easy": "Your team lead must sign your leave form. Then give it to HR. We will give back forms with no signature.",
     "text": "Before you hand in a leave form, please make sure your team lead has signed it. Forms without a signature will be returned to you.",
-    "check": { "q": "Who must sign your leave form?", "options": ["Your team lead", "Your colleague", "HR"] }
+    "check": { "q": "Who must sign your leave form?", "options": ["Your team lead", "Your colleague", "HR"] },
+    "alts": [
+      { "q": "What happens to forms with no signature?", "options": ["They are given back", "They go in the bin", "HR signs them for you instead"] },
+      { "q": "When must your team lead sign the form?", "options": ["Before you hand it in", "After HR checks it", "On the last day of your leave"] }
+    ]
   },
   "team_dinner": {
     "kind": "scene",
     "easy": "Your colleague Arif is leaving the company. This is his last week. Everyone liked working with him.",
     "text": "Your colleague Arif is leaving the company, and this is his last week. Everyone enjoyed working with him, so the team wants to give him a good send-off.",
-    "check": { "q": "What is happening this week?", "options": ["Arif is leaving the company", "Arif is getting married", "Arif is starting a new project"] }
+    "check": { "q": "What is happening this week?", "options": ["Arif is leaving the company", "Arif is getting married", "Arif is starting a new project"] },
+    "alts": [
+      { "q": "How did people feel about working with Arif?", "options": ["They liked it", "They found it hard", "They did not know him"] },
+      { "q": "Who is Arif?", "options": ["Your colleague", "Your manager", "A client from another company"] }
+    ]
   },
   "feedback_junior": {
     "kind": "message",
     "from": "Farah",
     "easy": "Hi! I made my first slides for the client meeting. Can you look at them? Please tell me what you think!",
     "text": "Hi! I've finished my first slide deck for the client meeting. Could you have a look and tell me what you think? Please be honest, I want to get it right.",
-    "check": { "q": "What does Farah ask you to do?", "options": ["Look at her slides and give feedback", "Make the slides for her", "Go to the meeting for her"] }
+    "check": { "q": "What does Farah ask you to do?", "options": ["Look at her slides and give feedback", "Make the slides for her", "Go to the meeting for her"] },
+    "alts": [
+      { "q": "What are the slides for?", "options": ["A client meeting", "A training day", "A team party"] },
+      { "q": "Is this Farah's first slide deck?", "options": ["Yes, it is her first", "No, she makes them every week", "No, it is her second"] }
+    ]
   },
   "handover_notes": {
     "kind": "email",
@@ -74,7 +114,11 @@
     "title": "Cover while I'm away",
     "easy": "Hi,\nI am on leave for two weeks from tomorrow. You will look after my clients. I will give you my notes today.",
     "text": "Hi,\nJust a reminder that I'm on leave for two weeks from tomorrow. Thanks again for covering my clients. I'll go through my notes with you this afternoon.\nFarah",
-    "check": { "q": "How long will Farah be away?", "options": ["Two weeks", "Two days", "One month"] }
+    "check": { "q": "How long will Farah be away?", "options": ["Two weeks", "Two days", "One month"] },
+    "alts": [
+      { "q": "When does Farah's leave start?", "options": ["Tomorrow", "Today", "Next Monday"] },
+      { "q": "What will you look after?", "options": ["Farah's clients", "Farah's team", "Farah's emails and phone calls"] }
+    ]
   },
   "annual_leave": {
     "kind": "email",
@@ -82,7 +126,11 @@
     "title": "Annual leave",
     "easy": "Before you book a trip, ask your manager. Your manager must say yes to your leave first.",
     "text": "A reminder to all staff: annual leave must be approved by your manager before you book any travel. If your team is busy, your manager may ask you to change your dates.",
-    "check": { "q": "What must you do before you book travel?", "options": ["Get your manager's approval", "Tell your clients", "Pay a fee"] }
+    "check": { "q": "What must you do before you book travel?", "options": ["Get your manager's approval", "Tell your clients", "Pay a fee"] },
+    "alts": [
+      { "q": "Who sent this email?", "options": ["HR", "Your manager", "A travel agent"] },
+      { "q": "What kind of leave is the email about?", "options": ["Annual leave", "Sick leave", "Unpaid leave"] }
+    ]
   },
   "meeting_disagree": {
     "kind": "email",
@@ -90,13 +138,21 @@
     "title": "Monday team meeting",
     "easy": "Hi team,\nSee you at the meeting on Monday.\n1. The app launch date\n2. Testing",
     "text": "Hi team,\nHere is the agenda for Monday's meeting:\n1. The new app's launch date\n2. Testing update\n3. Any other business\nSee you there.",
-    "check": { "q": "What is the first thing on the agenda?", "options": ["The app's launch date", "The testing update", "A team lunch"] }
+    "check": { "q": "What is the first thing on the agenda?", "options": ["The app's launch date", "The testing update", "A team lunch"] },
+    "alts": [
+      { "q": "When is the meeting?", "options": ["On Monday", "On Friday", "Tomorrow"] },
+      { "q": "What is the second thing on the agenda?", "options": ["Testing", "The app's launch date", "A team lunch"] }
+    ]
   },
   "azula_coffee": {
     "kind": "scene",
     "easy": "Most people only see the chairperson, Ms Azula, at big events. Today you are in the office pantry. You want a coffee.",
     "text": "Most staff only ever see the chairperson, Ms Azula, at big company events. This afternoon you need a coffee, so you walk to the office pantry.",
-    "check": { "q": "Where do most staff usually see Ms Azula?", "options": ["At big company events", "In the pantry", "In team meetings"] }
+    "check": { "q": "Where do most staff usually see Ms Azula?", "options": ["At big company events", "In the pantry", "In team meetings"] },
+    "alts": [
+      { "q": "What is Ms Azula's job?", "options": ["Chairperson", "Receptionist", "Team lead"] },
+      { "q": "What do you want?", "options": ["A coffee", "Some lunch", "A cup of tea"] }
+    ]
   },
   "azula_town_hall": {
     "kind": "announcement",
@@ -104,6 +160,10 @@
     "title": "Yearly town hall",
     "easy": "The yearly town hall is this week in the main hall. Ms Azula will speak. You can ask questions at the end.",
     "text": "This year's town hall takes place this week in the main hall. The chairperson, Ms Azula, will share the company's plans for next year. There will be time for questions at the end.",
-    "check": { "q": "When can staff ask questions?", "options": ["At the end", "Before the speech", "By email only"] }
+    "check": { "q": "When can staff ask questions?", "options": ["At the end", "Before the speech", "By email only"] },
+    "alts": [
+      { "q": "Where is the town hall?", "options": ["In the main hall", "In the pantry", "Online, by video call"] },
+      { "q": "Who will speak at the town hall?", "options": ["Ms Azula", "Mr Lim", "Someone from HR"] }
+    ]
   }
 }

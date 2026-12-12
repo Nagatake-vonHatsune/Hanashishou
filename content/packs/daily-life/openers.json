@@ -5,34 +5,54 @@
     "title": "Your driver is arriving",
     "easy": "Your driver is coming in 2 minutes.\nCar: Silver Myvi. Plate: VBK 2391.\nPlease wait at the pickup point.",
     "text": "Your driver is arriving in about 2 minutes.\nCar: Silver Myvi · Plate: VBK 2391\nPlease be ready at the pickup point. This mall has more than one entrance, so check the signs around you.",
-    "check": { "q": "Which car is coming to pick you up?", "options": ["A silver Myvi", "A white Myvi", "A silver taxi"] }
+    "check": { "q": "Which car is coming to pick you up?", "options": ["A silver Myvi", "A white Myvi", "A silver taxi"] },
+    "alts": [
+      { "q": "When will the driver arrive?", "options": ["In about 2 minutes", "In about 20 minutes", "In about 12 minutes"] },
+      { "q": "What is the car's plate number?", "options": ["VBK 2391", "VBK 2193", "VKB 2391"] }
+    ]
   },
   "grab_ride_chat": {
     "kind": "message",
     "from": "Mei Ling (colleague)",
     "easy": "See you at 10! Our office is the tall blue building. It is right after the petrol station. Tell the driver early!",
     "text": "See you at 10! Just so you know, our office is the tall blue building right after the petrol station. The turn comes up quickly, so give the driver a heads-up before you reach it.",
-    "check": { "q": "Where is the office?", "options": ["Right after the petrol station", "Right before the petrol station", "Next to the train station"] }
+    "check": { "q": "Where is the office?", "options": ["Right after the petrol station", "Right before the petrol station", "Next to the train station"] },
+    "alts": [
+      { "q": "What time will Mei Ling see you?", "options": ["At 10", "At 9", "At 11"] },
+      { "q": "What does the office building look like?", "options": ["Tall and blue", "Small and white", "Tall and grey", "Old and red"] }
+    ]
   },
   "ask_directions": {
     "kind": "scene",
     "easy": "You moved to this area last week. You want to go to the LRT station. Your phone has no battery, so you cannot use the map. You need to ask someone.",
     "text": "You moved to this neighbourhood last week and you still don't know the streets. You're heading to the LRT station, but your phone battery has just died, so the map app is no help. The only person nearby is an aunty waiting at the bus stop.",
-    "check": { "q": "Why can't you use the map on your phone?", "options": ["The battery is dead", "There is no signal", "You don't have the app"] }
+    "check": { "q": "Why can't you use the map on your phone?", "options": ["The battery is dead", "There is no signal", "You don't have the app"] },
+    "alts": [
+      { "q": "When did you move to this area?", "options": ["Last week", "Last month", "Last year", "Yesterday"] },
+      { "q": "Where are you going?", "options": ["To the LRT station", "To the bus station", "To the shopping mall"] }
+    ]
   },
   "airport_checkin": {
     "kind": "announcement",
     "from": "Airport announcement",
     "easy": "Good morning. Checked bags can weigh up to 20 kilograms. If your bag is heavier, you must pay extra. Gates can change, so please check the screens.",
     "text": "Good morning, passengers. Please note that each passenger may check in one bag of up to 20 kilograms. Bags over the limit will be charged at the check-in counter. Gate numbers may change at short notice, so please keep an eye on the departure screens.",
-    "check": { "q": "How heavy can a checked bag be?", "options": ["20 kilograms", "23 kilograms", "30 kilograms"] }
+    "check": { "q": "How heavy can a checked bag be?", "options": ["20 kilograms", "23 kilograms", "30 kilograms"] },
+    "alts": [
+      { "q": "What happens if your bag is too heavy?", "options": ["You have to pay extra", "You must leave the bag behind", "You get a free bag tag"] },
+      { "q": "Why should passengers watch the screens?", "options": ["Gate numbers can change", "Flights are often cancelled", "The bag limit can change"] }
+    ]
   },
   "missed_bus": {
     "kind": "notice",
     "title": "Express bus passengers",
     "easy": "Please come 30 minutes before your bus leaves. Buses leave on time. You cannot get your money back for a missed bus.",
     "text": "Please arrive at least 30 minutes before departure. All buses leave on time and will not wait for late passengers. Tickets for missed buses are not refundable. For any other help, please speak to the staff at the ticket counter.",
-    "check": { "q": "How early should passengers arrive?", "options": ["30 minutes before the bus leaves", "5 minutes before the bus leaves", "One hour before the bus leaves"] }
+    "check": { "q": "How early should passengers arrive?", "options": ["30 minutes before the bus leaves", "5 minutes before the bus leaves", "One hour before the bus leaves"] },
+    "alts": [
+      { "q": "What happens if you miss your bus?", "options": ["You don't get your money back", "You can take the next bus for free", "The staff will call you"] },
+      { "q": "When do the buses leave?", "options": ["On time", "A little late", "When they are full"] }
+    ]
   },
   "hotel_checkin": {
     "kind": "email",
@@ -40,32 +60,52 @@
     "title": "Your booking is confirmed",
     "easy": "Dear Mr Tanaka,\nThank you for your booking. You are staying with us for two nights.\nCheck-in is from 3pm. Check-out is at 12 noon.\nSee you soon!",
     "text": "Dear Mr Tanaka,\nThank you for booking with us. Your room is reserved for two nights this weekend.\nCheck-in is from 3pm, and check-out is at 12 noon. If you need anything during your stay, our front desk is open 24 hours.\nWe look forward to welcoming you to Penang.",
-    "check": { "q": "What time is check-out?", "options": ["12 noon", "3pm", "10.30am"] }
+    "check": { "q": "What time is check-out?", "options": ["12 noon", "3pm", "10.30am"] },
+    "alts": [
+      { "q": "How many nights is Mr Tanaka staying?", "options": ["Two nights", "One night", "Three nights", "A week"] },
+      { "q": "When can Mr Tanaka check in?", "options": ["From 3pm", "From 12 noon", "From 10am"] }
+    ]
   },
   "lost_wallet": {
     "kind": "notice",
     "title": "Lost something on the train?",
     "easy": "Go to the station office. Tell the staff what your item looks like and when you lost it.",
     "text": "Items left on trains are taken to the station office. To help us find yours, please tell our staff when and where you lost it, and describe it clearly: the colour, the material and anything inside.",
-    "check": { "q": "What should you tell the station staff?", "options": ["What the item looks like and when you lost it", "Your home address and phone number", "How much the item cost"] }
+    "check": { "q": "What should you tell the station staff?", "options": ["What the item looks like and when you lost it", "Your home address and phone number", "How much the item cost"] },
+    "alts": [
+      { "q": "Where should you go to find a lost item?", "options": ["The station office", "The police station", "The ticket machine"] },
+      { "q": "Who is this notice for?", "options": ["People who lost something on a train", "People who want to buy a monthly train pass", "Staff who work at the station"] }
+    ]
   },
   "mamak_order": {
     "kind": "scene",
     "easy": "It is late, but the mamak restaurant is busy. You sit at table 12 with a friend. At a mamak, the waiter comes to your table and you order there.",
     "text": "It's late, but the mamak restaurant is still full of people watching football. You and a friend grab table 12. At a mamak there's no menu on the table: the waiter comes over, asks quickly, and you order on the spot.",
-    "check": { "q": "Which table are you at?", "options": ["Table 12", "Table 10", "Table 2"] }
+    "check": { "q": "Which table are you at?", "options": ["Table 12", "Table 10", "Table 2"] },
+    "alts": [
+      { "q": "Who are you with?", "options": ["A friend", "Your manager", "Your parents"] },
+      { "q": "How do you order at a mamak?", "options": ["The waiter comes to your table", "You queue and order at the counter", "You scan a code on the table"] }
+    ]
   },
   "wrong_order": {
     "kind": "scene",
     "easy": "It is lunchtime. You have only 30 minutes. You cannot eat spicy food, so you order carefully.",
     "text": "It's your lunch break and you only have half an hour. The mamak is packed and the waiters are rushing between tables. You can't eat spicy food, so you take care to say exactly what you want.",
-    "check": { "q": "Why do you order carefully?", "options": ["You can't eat spicy food", "You don't have much money", "The waiter doesn't speak English"] }
+    "check": { "q": "Why do you order carefully?", "options": ["You can't eat spicy food", "You don't have much money", "The waiter doesn't speak English"] },
+    "alts": [
+      { "q": "How much time do you have for lunch?", "options": ["30 minutes", "One hour", "15 minutes"] },
+      { "q": "What time of day is it?", "options": ["Lunchtime", "Breakfast time", "Late at night"] }
+    ]
   },
   "food_allergy": {
     "kind": "scene",
     "easy": "Your team is having lunch at a Thai restaurant. You are allergic to peanuts. Many Thai dishes have peanuts in them.",
     "text": "Your team is taking a new colleague out to lunch at a Thai restaurant. You have a serious peanut allergy, and many Thai dishes use peanuts in the sauce or sprinkle them on top, so you need to speak up before you order.",
-    "check": { "q": "Why do you need to speak up before ordering?", "options": ["Many Thai dishes have peanuts", "The restaurant is very noisy", "You want to pay for everyone"] }
+    "check": { "q": "Why do you need to speak up before ordering?", "options": ["Many Thai dishes have peanuts", "The restaurant is very noisy", "You want to pay for everyone"] },
+    "alts": [
+      { "q": "What are you allergic to?", "options": ["Peanuts", "Seafood", "Eggs", "Milk"] },
+      { "q": "What kind of restaurant is the team going to?", "options": ["A Thai restaurant", "A Japanese restaurant", "An Indian restaurant"] }
+    ]
   },
   "card_blocked": {
     "kind": "notice",
@@ -73,38 +113,62 @@
     "title": "Stay safe from scams",
     "easy": "Our bank will never ask for your PIN on the phone. If someone asks for it, end the call.",
     "text": "Our staff will never ask for your PIN or a one-time code (TAC) over the phone, by text or by email. If anyone asks you for these, end the call and phone the number on the back of your card.",
-    "check": { "q": "What will the bank never ask for on the phone?", "options": ["Your PIN", "Your name", "The reason for your call"] }
+    "check": { "q": "What will the bank never ask for on the phone?", "options": ["Your PIN", "Your name", "The reason for your call"] },
+    "alts": [
+      { "q": "What should you do if someone asks for your PIN?", "options": ["End the call", "Ask for their name first", "Send it by text message instead"] },
+      { "q": "What is this notice about?", "options": ["Staying safe from scams", "Opening a new bank account", "Paying bills online"] }
+    ]
   },
   "phone_plan": {
     "kind": "scene",
     "easy": "You want a new prepaid phone plan. You watch many videos on the train, so you need a lot of data. You can pay about 50 ringgit a month.",
     "text": "Your old phone plan keeps running out of data, because you watch videos on the train every day. Today you're at the mall to find a prepaid plan with plenty of data, and you don't want to spend more than about 50 ringgit a month.",
-    "check": { "q": "What do you need most in a new plan?", "options": ["A lot of data", "Free phone calls", "Free headphones"] }
+    "check": { "q": "What do you need most in a new plan?", "options": ["A lot of data", "Free phone calls", "Free headphones"] },
+    "alts": [
+      { "q": "How much can you pay each month?", "options": ["About 50 ringgit", "About 15 ringgit", "About 150 ringgit"] },
+      { "q": "Where do you watch videos?", "options": ["On the train", "At the office", "In bed at night"] }
+    ]
   },
   "post_parcel": {
     "kind": "notice",
     "title": "Sending a parcel overseas?",
     "easy": "Parcels to other countries need a customs form. Write what is inside the box.",
     "text": "All parcels going overseas need a customs form. List everything inside the box and its value. Some items, such as fresh food, cannot be sent abroad. Ask the clerk if you are not sure.",
-    "check": { "q": "What must you write on the customs form?", "options": ["What is inside the box", "Your job", "Why you are sending it"] }
+    "check": { "q": "What must you write on the customs form?", "options": ["What is inside the box", "Your job", "Why you are sending it"] },
+    "alts": [
+      { "q": "Which parcels need a customs form?", "options": ["Parcels going to other countries", "Only very heavy parcels", "Parcels sent anywhere in Malaysia by express post"] },
+      { "q": "What is this notice about?", "options": ["Sending parcels overseas", "Post office opening hours", "Buying stamps online"] }
+    ]
   },
   "price_haggle": {
     "kind": "scene",
     "easy": "You are at a night market. Many things have no price. At a night market, you can ask for a lower price. You want to spend about 60 ringgit.",
     "text": "The night market is busy, and most stalls don't show prices. Bargaining is normal here, as long as you stay friendly. You've spotted a canvas bag you like, and you'd rather not pay more than about 60 ringgit.",
-    "check": { "q": "How much do you want to spend?", "options": ["About 60 ringgit", "About 16 ringgit", "About 100 ringgit"] }
+    "check": { "q": "How much do you want to spend?", "options": ["About 60 ringgit", "About 16 ringgit", "About 100 ringgit"] },
+    "alts": [
+      { "q": "Where are you?", "options": ["At a night market", "At a shopping mall", "At a department store"] },
+      { "q": "Is it OK to ask for a lower price here?", "options": ["Yes, it is normal", "No, prices are fixed", "Only after 10pm"] }
+    ]
   },
   "return_item": {
     "kind": "notice",
     "title": "Returns and exchanges",
     "easy": "You can change an item within 7 days. Bring the receipt. We do not give money back.",
     "text": "Items may be exchanged within 7 days of purchase, with the original receipt. Please keep the tags on. We are sorry, but we cannot give refunds.",
-    "check": { "q": "What do you need to bring to change an item?", "options": ["The receipt", "Your IC", "The shopping bag"] }
+    "check": { "q": "What do you need to bring to change an item?", "options": ["The receipt", "Your IC", "The shopping bag"] },
+    "alts": [
+      { "q": "How long do you have to change an item?", "options": ["7 days", "14 days", "30 days", "1 day"] },
+      { "q": "Can you get your money back?", "options": ["No, never", "Yes, within 7 days", "Yes, if you have the receipt"] }
+    ]
   },
   "shoe_size": {
     "kind": "scene",
     "easy": "The shop has a sale today. You like a pair of white trainers. You try size 41, but they are too small.",
     "text": "There's a weekend sale at the shoe shop, and you've found a pair of white trainers you really like. You try them in size 41, your usual size, but this brand runs small and they pinch your toes.",
-    "check": { "q": "What is wrong with the trainers?", "options": ["They are too small", "They are too expensive", "They are the wrong colour"] }
+    "check": { "q": "What is wrong with the trainers?", "options": ["They are too small", "They are too expensive", "They are the wrong colour"] },
+    "alts": [
+      { "q": "What size did you try?", "options": ["Size 41", "Size 40", "Size 42", "Size 44"] },
+      { "q": "What colour are the trainers?", "options": ["White", "Black", "Blue"] }
+    ]
   }
 }

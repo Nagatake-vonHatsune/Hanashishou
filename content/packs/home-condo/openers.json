@@ -3,13 +3,21 @@
     "kind": "scene",
     "easy": "You moved into a condo last week. You don't know anyone on your floor yet. Your neighbours can tell you about the condo rules.",
     "text": "You moved into a new condo last week, and you still don't know anyone on your floor. Neighbours are useful to know: they can tell you how things work in the building, from rubbish to parking.",
-    "check": { "q": "Why is it useful to know your neighbours?", "options": ["They can tell you how things work in the building", "They can lend you money", "They can fix your aircon"] }
+    "check": { "q": "Why is it useful to know your neighbours?", "options": ["They can tell you how things work in the building", "They can lend you money", "They can fix your aircon"] },
+    "alts": [
+      { "q": "When did you move in?", "options": ["Last week", "Last month", "Yesterday", "Last year"] },
+      { "q": "How many people on your floor do you know?", "options": ["Nobody yet", "Only one", "Everyone on the floor"] }
+    ]
   },
   "lift_chat": {
     "kind": "scene",
     "easy": "You live in a condo. You often see your neighbours in the lift. People here like to chat in the lift. They ask: are you OK? Do you like it here?",
     "text": "You've been living in the condo for a few weeks now. You often bump into neighbours in the lift, and small talk there is normal: people ask how you are and whether you're settling in.",
-    "check": { "q": "What do people often do in the lift here?", "options": ["Make small talk", "Stay silent", "Talk about work"] }
+    "check": { "q": "What do people often do in the lift here?", "options": ["Make small talk", "Stay silent", "Talk about work"] },
+    "alts": [
+      { "q": "Where do you often see your neighbours?", "options": ["In the lift", "At the pool", "In the car park"] },
+      { "q": "What do your neighbours ask you about?", "options": ["How you are", "How much you earn", "Where you parked your car"] }
+    ]
   },
   "guardhouse_parcel": {
     "kind": "notice",
@@ -17,14 +25,22 @@
     "title": "Parcels",
     "easy": "Are you out when a parcel comes? The guard keeps it at the guardhouse. Please collect it soon.",
     "text": "If a courier delivers a parcel while you are out, the guards will keep it for you at the guardhouse. You will get a message on your phone. Please collect your parcels as soon as you can, as space is limited.",
-    "check": { "q": "Where are parcels kept when you are out?", "options": ["At the guardhouse", "At the management office", "Outside your door"] }
+    "check": { "q": "Where are parcels kept when you are out?", "options": ["At the guardhouse", "At the management office", "Outside your door"] },
+    "alts": [
+      { "q": "When should you collect your parcel?", "options": ["As soon as you can", "Only at the weekend", "After one week"] },
+      { "q": "When does the guard keep your parcel?", "options": ["When you are out", "When it is very big", "When it rains"] }
+    ]
   },
   "visitor_parking": {
     "kind": "message",
     "from": "Dad",
     "easy": "Hi! We will come on Saturday. Our car is WVA 8812. Where can we park?",
     "text": "Hi! Mum and I are coming to see you on Saturday. Our car plate is WVA 8812, in case you need it. Where can we park at your condo?",
-    "check": { "q": "What does Dad want to know?", "options": ["Where they can park", "What time to come", "What to bring"] }
+    "check": { "q": "What does Dad want to know?", "options": ["Where they can park", "What time to come", "What to bring"] },
+    "alts": [
+      { "q": "When are they coming?", "options": ["On Saturday", "On Sunday", "On Friday night"] },
+      { "q": "What is their car plate number?", "options": ["WVA 8812", "WVA 8821", "WAV 8812"] }
+    ]
   },
   "bbq_booking": {
     "kind": "notice",
@@ -32,7 +48,11 @@
     "title": "Facilities",
     "easy": "You can use the BBQ pit at the condo. Please book it first at the management office.",
     "text": "Residents may use the BBQ pit by the pool for small gatherings. Bookings must be made in person at the management office. Please keep the area clean for the next residents.",
-    "check": { "q": "Where do you book the BBQ pit?", "options": ["At the management office", "At the guardhouse", "On the phone with a guard"] }
+    "check": { "q": "Where do you book the BBQ pit?", "options": ["At the management office", "At the guardhouse", "On the phone with a guard"] },
+    "alts": [
+      { "q": "Which facility is this notice about?", "options": ["The BBQ pit", "The tennis court", "The gym"] },
+      { "q": "Who can use the BBQ pit?", "options": ["People who live in the condo", "Only the guards", "Anyone from outside who pays a fee"] }
+    ]
   },
   "blocked_car": {
     "kind": "notice",
@@ -40,37 +60,61 @@
     "title": "Reminder to all residents",
     "easy": "Please do not double-park in the car park. Not even for a few minutes. Other people may need to leave.",
     "text": "Please do not double-park in the residents' car park, even for a few minutes. Other residents may need to leave in a hurry. Thank you for your understanding.",
-    "check": { "q": "What does the notice ask residents not to do?", "options": ["Double-park", "Park at night", "Wash their cars"] }
+    "check": { "q": "What does the notice ask residents not to do?", "options": ["Double-park", "Park at night", "Wash their cars"] },
+    "alts": [
+      { "q": "Why should you not double-park?", "options": ["Other people may need to leave", "It costs a lot of money", "The guards will take your car away"] },
+      { "q": "Is it OK to double-park for a few minutes?", "options": ["No, never", "Yes, for up to ten minutes", "Yes, if you leave your phone number"] }
+    ]
   },
   "noisy_renovation": {
     "kind": "scene",
     "easy": "Your neighbours are making their home new. It is very noisy. On Saturdays, you work from home. You need a quiet morning.",
     "text": "Your neighbours next door are renovating their unit. Most days it doesn't bother you, but on Saturdays you work from home, and you need a quiet morning to get things done.",
-    "check": { "q": "Why do you need a quiet morning on Saturdays?", "options": ["You work from home", "You sleep late", "You have guests"] }
+    "check": { "q": "Why do you need a quiet morning on Saturdays?", "options": ["You work from home", "You sleep late", "You have guests"] },
+    "alts": [
+      { "q": "What are your neighbours doing?", "options": ["Doing work on their home", "Having a big party", "Packing to move out of the condo"] },
+      { "q": "Who is making the noise?", "options": ["Your neighbours", "Workers on the road outside", "Children in the playground"] }
+    ]
   },
   "barking_dog": {
     "kind": "scene",
     "easy": "You work from home. The dog next door barks all day. You can't think. Your boss heard it in a video call. You want to talk to your neighbour.",
     "text": "You work from home, and for the past few weeks the dog next door has been barking for most of the day. Yesterday your manager heard it during a video call. You decide it's time to talk to your neighbour, nicely.",
-    "check": { "q": "Who heard the dog yesterday?", "options": ["Your manager, on a video call", "The guard", "Your parents"] }
+    "check": { "q": "Who heard the dog yesterday?", "options": ["Your manager, on a video call", "The guard", "Your parents"] },
+    "alts": [
+      { "q": "Whose dog is barking?", "options": ["The dog next door", "A dog in the street", "Your own dog"] },
+      { "q": "What do you want to do?", "options": ["Talk to your neighbour", "Call the guardhouse", "Move to a new unit in another block"] }
+    ]
   },
   "ceiling_leak": {
     "kind": "scene",
     "easy": "You come home. Water is falling from the bathroom ceiling. In a condo, this water often comes from the home upstairs.",
     "text": "You get home from work and hear dripping in the bathroom. There's a wet patch on the ceiling, and water is falling into the sink. In a condo, a leak like this usually comes from the unit upstairs.",
-    "check": { "q": "Where is the water coming from?", "options": ["The bathroom ceiling", "The kitchen tap", "The window"] }
+    "check": { "q": "Where is the water coming from?", "options": ["The bathroom ceiling", "The kitchen tap", "The window"] },
+    "alts": [
+      { "q": "In a condo, where does a leak like this usually come from?", "options": ["The home upstairs", "Rain through the window", "The water tank on the roof"] },
+      { "q": "When do you find the leak?", "options": ["When you come home", "In the middle of the night", "Before you go to work"] }
+    ]
   },
   "aircon_repair": {
     "kind": "scene",
     "easy": "It is very hot. Your bedroom aircon drips water on the floor. You call a technician. Before he starts, you want to know the price.",
     "text": "It's the hottest week of the year, and your bedroom aircon has started dripping water onto the floor. You called a technician. Before he does any work, you want to know exactly what you'll pay for.",
-    "check": { "q": "What do you want to know before the work starts?", "options": ["What you will pay for", "His phone number", "How old the aircon is"] }
+    "check": { "q": "What do you want to know before the work starts?", "options": ["What you will pay for", "His phone number", "How old the aircon is"] },
+    "alts": [
+      { "q": "Which aircon has a problem?", "options": ["The one in your bedroom", "The one in the living room", "The one at your office"] },
+      { "q": "What is wrong with the aircon?", "options": ["It drips water on the floor", "It is noisy", "It blows hot air instead of cold air"] }
+    ]
   },
   "wifi_down": {
     "kind": "scene",
     "easy": "You work from home. This morning, the internet stopped. You turned the router off and on. It still does not work.",
     "text": "You work from home, and this morning the internet stopped working. You've already turned the router off and on again, but the light is still red, so you decide to call your internet provider.",
-    "check": { "q": "What have you already tried?", "options": ["Turning the router off and on", "Buying a new router", "Calling a neighbour"] }
+    "check": { "q": "What have you already tried?", "options": ["Turning the router off and on", "Buying a new router", "Calling a neighbour"] },
+    "alts": [
+      { "q": "When did the internet stop working?", "options": ["This morning", "Last night", "Over the weekend"] },
+      { "q": "Where do you work?", "options": ["At home", "In a café", "At the office"] }
+    ]
   },
   "moving_out": {
     "kind": "email",
@@ -78,6 +122,10 @@
     "title": "Moving day",
     "easy": "Hi! On moving day, I will check the flat. Then I will give back your deposit. Please take all your things out.",
     "text": "Hi, just a reminder about moving day. I'll come and check the unit before I return your deposit, so please make sure all your things are out by then. See you soon.",
-    "check": { "q": "What will Mrs Ong do before she returns your deposit?", "options": ["Check the unit", "Paint the walls", "Change the locks"] }
+    "check": { "q": "What will Mrs Ong do before she returns your deposit?", "options": ["Check the unit", "Paint the walls", "Change the locks"] },
+    "alts": [
+      { "q": "What must you do by moving day?", "options": ["Take all your things out", "Clean the windows", "Pay the last month's rent"] },
+      { "q": "When will Mrs Ong check the unit?", "options": ["On moving day", "Next month", "Tomorrow morning"] }
+    ]
   }
 }
