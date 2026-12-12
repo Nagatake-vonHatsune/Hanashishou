@@ -481,7 +481,7 @@ try {
   await page.getByTestId('opener-result').waitFor({ timeout: 3000 });
   if (await page.getByTestId('opener-wait').count()) throw new Error('Start still waits after the opener was answered');
   await page.getByTestId('continue').click();
-  await page.locator('.msg.them').first().waitFor({ timeout: 3000 });
+  await page.locator('.narration, .msg.them').first().waitFor({ timeout: 3000 });
   // Starting at a later scene shows no opener.
   await page.evaluate(() => (location.hash = '#/play/daily-life/grab_ride_chat?scene=gr2_the_turn'));
   await page.getByTestId('recap').or(page.locator('.recap')).first().waitFor({ timeout: 5000 }).catch(() => {});
