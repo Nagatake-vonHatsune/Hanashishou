@@ -1,0 +1,1533 @@
+{
+ "id": "ja-daily-social",
+ "group": "daily",
+ "icon": "☕",
+ "order": 11,
+ "title": {
+  "en": "Socialising",
+  "ja": "人づきあい",
+  "ms": "Bersosial"
+ },
+ "summary": {
+  "en": "Japanese with colleagues in Japan: small talk, invitations, saying yes and saying no kindly, and keeping a conversation going.",
+  "ja": "日本で同僚と使う日本語：雑談、誘い、受けることとやさしく断ること、会話を続けること。",
+  "ms": "Bahasa Jepun bersama rakan sekerja di Jepun: perbualan ringan, jemputan, menerima dan menolak dengan baik, dan meneruskan perbualan."
+ },
+ "goal": {
+  "en": "Keep a friendly chat going in Japanese with questions and reactions, accept warmly, decline without sounding cold, and avoid katakana traps.",
+  "ms": "Teruskan perbualan mesra dalam bahasa Jepun dengan soalan dan reaksi, terima dengan mesra, tolak tanpa kedengaran dingin, dan elakkan perangkap katakana."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Talk about small talk with Japanese colleagues. Then two quick pairs and a chat in the break room with one slip.",
+    "ms": "Bercakap tentang perbualan ringan dengan rakan sekerja Jepun. Kemudian dua pasangan ayat pantas dan satu perbualan di bilik rehat yang ada satu kesilapan."
+   },
+   "teacher": {
+    "en": "Ask: what do Japanese colleagues talk about at lunch? Which topics do they avoid? List three safe topics on the board.",
+    "ms": "Tanya: apa yang rakan sekerja Jepun bualkan semasa makan tengah hari? Topik apa yang mereka elakkan? Senaraikan tiga topik selamat di papan."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "jdx-w1",
+     "band": 2,
+     "task": {
+      "en": "Small talk at work in Japan. Answer the three questions with examples.",
+      "ms": "Perbualan ringan di tempat kerja di Jepun. Jawab tiga soalan dengan contoh."
+     },
+     "questions": [
+      "会社の人とは、ふだんどんな話をしますか。",
+      "雑談は、日本語と英語とマレー語では、どれがいちばん楽ですか。どうしてですか。",
+      "仕事のあとや週末は、何をしていますか。"
+     ],
+     "phrases": [
+      "〜の話をよくします。",
+      "〜のほうが楽です。〜からです。",
+      "仕事のあと、ときどき〜ます。",
+      "週末は、〜のが好きです。"
+     ],
+     "models": {
+      "2": "会社の人とは、食べ物と週末の話をよくします。雑談は英語のほうが楽です。言いたいことがすぐ言えるからです。週末は、公園を散歩するのが好きです。",
+      "3": "同僚とは、食べ物や天気、週末に何をしたかという話をよくします。雑談はマレー語か英語のほうが楽です。日本語だと、どこまで個人的な話をしていいか、まだよく分からないからです。仕事のあとはときどき同僚と晩ご飯を食べに行きますし、週末は友達と鎌倉や箱根に出かけるのが好きです。",
+      "4": "正直に言うと、ほとんど食べ物の話ですね。あとは天気と、週末に何をしたか。雑談は、文法よりも、相手との距離の取り方が難しいと感じます。日本では家族のことをあまり聞かないので、最初は少し寂しかったです。週末はなるべく出かけるようにしていて、最近は秩父のほうまで電車で行ってみました。"
+     }
+    },
+    {
+     "id": "jdx-l01",
+     "kind": "pair",
+     "band": 2,
+     "context": "Telling a colleague you have been stressed by work lately",
+     "options": [
+      {
+       "text": "最近、仕事が忙しくて、ストレスがたまっています。",
+       "meaning": {
+        "en": "ストレスがたまる = stress builds up; the usual way to say you feel stressed.",
+        "ms": "ストレスがたまる = tekanan bertambah; cara biasa untuk berkata anda rasa tertekan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "最近、仕事が忙しくて、テンションが高いです。",
+       "meaning": {
+        "en": "テンションが高い = excited and lively in Japanese; it never means stressed.",
+        "ms": "テンションが高い = teruja dan bersemangat dalam bahasa Jepun; ia tidak pernah bermaksud tertekan."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "In Malaysian English 'tension' means stressed, but テンションが高い means excited. For stress, say ストレスがたまっています.",
+        "ms": "Dalam bahasa Inggeris Malaysia, 'tension' bermaksud tertekan, tetapi テンションが高い bermaksud teruja. Untuk tekanan, sebut ストレスがたまっています."
+       },
+       "fix": "最近、仕事が忙しくて、ストレスがたまっています。"
+      }
+     ]
+    },
+    {
+     "id": "jdx-l02",
+     "kind": "pair",
+     "band": 2,
+     "context": "Sasaki-san invites you to dinner on Friday, but you can't go",
+     "options": [
+      {
+       "text": "誘ってくれてありがとうございます。すみません、金曜日はちょっと都合が悪くて…。また誘ってください。",
+       "meaning": {
+        "en": "ちょっと都合が悪くて… = it doesn't quite suit me; trailing off softens the no.",
+        "ms": "ちょっと都合が悪くて… = masa itu kurang sesuai; ayat yang tergantung melembutkan penolakan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "金曜日は行けません。",
+       "meaning": {
+        "en": "行けません = I can't go; correct, but a flat no sounds cold after a friendly invitation.",
+        "ms": "行けません = saya tidak dapat pergi; betul, tetapi penolakan mendatar kedengaran dingin selepas jemputan mesra."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it sounds cold. Thank them, say ちょっと…, and ask them to invite you again: また誘ってください.",
+        "ms": "Betul, tetapi kedengaran dingin. Ucap terima kasih, sebut ちょっと…, dan minta mereka menjemput anda lagi: また誘ってください."
+       },
+       "fix": "ありがとうございます。すみません、金曜日はちょっと…。また誘ってください。"
+      }
+     ]
+    },
+    {
+     "id": "jdx-l03",
+     "kind": "slip",
+     "band": 2,
+     "context": "Nadia chats with Mori-san in the break room",
+     "options": [
+      {
+       "text": "週末は、友達と鎌倉に行きました。",
+       "meaning": {
+        "en": "鎌倉に行きました = went to Kamakura; に marks the place you went to.",
+        "ms": "鎌倉に行きました = pergi ke Kamakura; に menandakan tempat yang dituju."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "すごく暑いでしたけど、楽しかったです。",
+       "meaning": {
+        "en": "暑かったです = it was hot; い-adjectives make the past with かった, not でした.",
+        "ms": "暑かったです = cuaca panas; kata sifat い membentuk kala lampau dengan かった, bukan でした."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "い-adjectives change for the past: 暑い → 暑かったです. Adding でした to 暑い is wrong.",
+        "ms": "Kata sifat い berubah untuk kala lampau: 暑い → 暑かったです. Menambah でした pada 暑い adalah salah."
+       },
+       "fix": "すごく暑かったですけど、楽しかったです。"
+      },
+      {
+       "text": "大仏も見ましたし、海の近くでおいしい魚も食べました。",
+       "meaning": {
+        "en": "〜し = and also; lists one thing among others you did.",
+        "ms": "〜し = dan juga; menyenaraikan satu daripada beberapa perkara yang anda buat."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "森さんは、鎌倉に行ったことがありますか。",
+       "meaning": {
+        "en": "行ったことがありますか = have you ever been; asking back keeps the chat going.",
+        "ms": "行ったことがありますか = pernahkah anda pergi; bertanya semula meneruskan perbualan."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Malay adjectives never change: panas, sudah panas. So Malay speakers add でした to 暑い. Japanese い-adjectives change themselves: 暑かったです.",
+      "ms": "Kata sifat bahasa Melayu tidak berubah: panas, sudah panas. Jadi penutur Melayu menambah でした pada 暑い. Kata sifat い bahasa Jepun berubah sendiri: 暑かったです."
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Listen to Nadia chatting with Sasaki-san at lunch. Notice the highlighted phrases, then check what you noticed.",
+    "ms": "Dengar Nadia berbual dengan Sasaki-san semasa makan tengah hari. Perhatikan frasa yang ditonjolkan, kemudian semak apa yang anda perasan."
+   },
+   "teacher": {
+    "en": "Play the chat (P). Ask: how does Nadia keep the conversation going? Count her questions and reactions. How does she accept the invitation?",
+    "ms": "Mainkan perbualan (P). Tanya: bagaimana Nadia meneruskan perbualan? Kira soalan dan reaksinya. Bagaimana dia menerima jemputan?"
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "jdx-m1",
+     "title": {
+      "en": "Lunch with a colleague",
+      "ja": "同僚とのランチ",
+      "ms": "Makan tengah hari dengan rakan sekerja"
+     },
+     "lines": [
+      {
+       "speaker": "佐々木さん",
+       "text": "ナディアさん、日本の生活にはもう慣れましたか。"
+      },
+      {
+       "speaker": "ナディア",
+       "text": "**はい、だいぶ慣れました**。**電車が時間どおりなので、とても便利です**。**佐々木さんは**、ずっと横浜ですか。"
+      },
+      {
+       "speaker": "佐々木さん",
+       "text": "いえ、出身は仙台なんですよ。"
+      },
+      {
+       "speaker": "ナディア",
+       "text": "**そうなんですか**。仙台は、牛タンが有名**だそうですね**。"
+      },
+      {
+       "speaker": "佐々木さん",
+       "text": "よく知ってますね。ところで、金曜日に何人かで食事に行くんですけど、**ナディアさんも一緒にどうですか**。"
+      },
+      {
+       "speaker": "ナディア",
+       "text": "**ぜひ行きたいです**。あ、でも、お酒は飲めないので、ウーロン茶でもいいですか。"
+      },
+      {
+       "speaker": "佐々木さん",
+       "text": "もちろん。お店も、ナディアさんが食べられるものが多いところにしましょう。"
+      },
+      {
+       "speaker": "ナディア",
+       "text": "**ありがとうございます。楽しみにしています**。"
+      }
+     ],
+     "points": [
+      {
+       "en": "Answer and add one detail: だいぶ慣れました。電車が時間どおりなので、とても便利です。",
+       "ms": "Jawab dan tambah satu butiran: だいぶ慣れました。電車が時間どおりなので、とても便利です。"
+      },
+      {
+       "en": "Ask back with their name: 佐々木さんは？ Japanese avoids あなた.",
+       "ms": "Tanya semula dengan nama mereka: 佐々木さんは？ Bahasa Jepun mengelakkan あなた."
+      },
+      {
+       "en": "React and build on what they say: そうなんですか。〜が有名だそうですね。",
+       "ms": "Beri reaksi dan kembangkan apa yang mereka katakan: そうなんですか。〜が有名だそうですね。"
+      },
+      {
+       "en": "Accept warmly: ぜひ行きたいです。楽しみにしています。",
+       "ms": "Terima dengan mesra: ぜひ行きたいです。楽しみにしています。"
+      },
+      {
+       "en": "Decline softly: thanks, sorry, ちょっと…, another time: すみません、その日はちょっと…。また誘ってください。",
+       "ms": "Tolak dengan lembut: terima kasih, maaf, ちょっと…, masa lain: すみません、その日はちょっと…。また誘ってください。"
+      }
+     ]
+    },
+    {
+     "id": "jdx-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "Sasaki-san asks: \"Do you like Japanese food?\"",
+     "prompt": "佐々木さんに「日本の料理は好きですか」と聞かれました。会話が続く答えはどれですか。",
+     "options": [
+      {
+       "text": "はい、大好きです！特にお寿司が好きです。佐々木さんは？",
+       "meaning": {
+        "en": "佐々木さんは？ = and you?; asking back with their name keeps the chat going.",
+        "ms": "佐々木さんは？ = bagaimana dengan anda?; bertanya semula dengan nama mereka meneruskan perbualan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "ええ、とても。最初は生の魚が苦手でしたが、だんだん好きになってきました。おすすめのお店はありますか。",
+       "meaning": {
+        "en": "好きになってきました = I have come to like it; shows a change up to now.",
+        "ms": "好きになってきました = saya semakin suka; menunjukkan perubahan sehingga sekarang."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "はい。",
+       "meaning": {
+        "en": "はい = yes; correct, but one word ends the chat and can sound cold.",
+        "ms": "はい = ya; betul, tetapi satu perkataan menamatkan perbualan dan boleh kedengaran dingin."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but one word ends the chat. Add a detail and ask back: 特にお寿司が好きです。佐々木さんは？",
+        "ms": "Betul, tetapi satu perkataan menamatkan perbualan. Tambah butiran dan tanya semula: 特にお寿司が好きです。佐々木さんは？"
+       },
+       "fix": "はい、大好きです！特にお寿司が好きです。佐々木さんは？"
+      }
+     ]
+    },
+    {
+     "id": "jdx-l05",
+     "kind": "pair",
+     "band": 2,
+     "context": "A new colleague asks whether you speak Japanese",
+     "options": [
+      {
+       "text": "日本語が少し分かります。",
+       "meaning": {
+        "en": "日本語が分かる = understand Japanese; 分かる takes が for what you understand.",
+        "ms": "日本語が分かる = faham bahasa Jepun; 分かる menggunakan が untuk perkara yang difahami."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "日本語を少し分かります。",
+       "meaning": {
+        "en": "日本語を分かる ≠ standard; 分かる describes a state and takes が, not を.",
+        "ms": "日本語を分かる ≠ bentuk standard; 分かる menerangkan keadaan dan menggunakan が, bukan を."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "分かる takes が, not を: 日本語が少し分かります. できる and 好き work the same way.",
+        "ms": "分かる menggunakan が, bukan を: 日本語が少し分かります. できる dan 好き juga begitu."
+       },
+       "fix": "日本語が少し分かります。",
+       "review": "を分かる is heard in casual speech; standard Japanese and textbooks use が分かる."
+      }
+     ]
+    },
+    {
+     "id": "jdx-l06",
+     "kind": "spot",
+     "band": 2,
+     "context": "Telling a colleague about a new restaurant near the office",
+     "options": [
+      {
+       "text": "駅の近くに、店新しいができました。",
+       "meaning": {
+        "en": "新しい店 = a new shop; the describing word comes before the noun in Japanese.",
+        "ms": "新しい店 = kedai baharu; kata sifat datang sebelum kata nama dalam bahasa Jepun."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "In Japanese the adjective goes before the noun: 新しい店, not 店新しい (as in Malay kedai baharu).",
+        "ms": "Dalam bahasa Jepun, kata sifat diletakkan sebelum kata nama: 新しい店, bukan 店新しい (seperti kedai baharu)."
+       },
+       "fix": "駅の近くに、新しい店ができました。"
+      },
+      {
+       "text": "駅の近くに、新しい店ができました。",
+       "meaning": {
+        "en": "できました = has opened; できる here means a new place appears.",
+        "ms": "できました = sudah dibuka; できる di sini bermaksud tempat baharu muncul."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "駅の近くに、ハラールのラーメン屋さんができたんですよ。今度一緒に行きませんか。",
+       "meaning": {
+        "en": "〜んですよ = you know, …; shares news, and 行きませんか turns it into an invitation.",
+        "ms": "〜んですよ = tahu tak, …; berkongsi berita, dan 行きませんか menjadikannya jemputan."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jdx-l07",
+     "kind": "slip",
+     "band": 3,
+     "context": "Nadia tells Sasaki-san about her family",
+     "options": [
+      {
+       "text": "兄が2人と、妹が1人います。",
+       "meaning": {
+        "en": "2人 = two (people); 〜人 counts people.",
+        "ms": "2人 = dua orang; 〜人 digunakan untuk membilang orang."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "両親は、クアラルンプールに住んでいます。",
+       "meaning": {
+        "en": "住んでいます = live (now); where someone lives takes に and 〜ている.",
+        "ms": "住んでいます = tinggal (sekarang); tempat seseorang tinggal menggunakan に dan 〜ている."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "日本には、もう3年住みます。",
+       "meaning": {
+        "en": "住んでいます = have been living; 住みます alone sounds like a plan for the future.",
+        "ms": "住んでいます = sudah lama tinggal; 住みます sahaja kedengaran seperti rancangan masa depan."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "For 'up to now', use 〜ている: もう3年住んでいます. 住みます sounds like 'I will live'.",
+        "ms": "Untuk 'sehingga sekarang', gunakan 〜ている: もう3年住んでいます. 住みます kedengaran seperti 'saya akan tinggal'."
+       },
+       "fix": "日本には、もう3年住んでいます。"
+      },
+      {
+       "text": "家族とは、毎晩ビデオ通話で話しています。",
+       "meaning": {
+        "en": "毎晩〜ています = every night (a habit now); ビデオ通話 = a video call.",
+        "ms": "毎晩〜ています = setiap malam (tabiat sekarang); ビデオ通話 = panggilan video."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Malay tinggal works for now and for plans: Saya tinggal di Jepun tiga tahun. Japanese 住みます is a plan; for up to now, say 住んでいます.",
+      "ms": "Tinggal dalam bahasa Melayu boleh digunakan untuk sekarang dan untuk rancangan: Saya tinggal di Jepun tiga tahun. 住みます ialah rancangan; untuk sehingga sekarang, sebut 住んでいます."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Eighteen short items: small talk, invitations, saying yes and no, and keeping a chat going. Read every explanation, even when you are right.",
+    "ms": "Lapan belas soalan ringkas: perbualan ringan, jemputan, menerima dan menolak, dan meneruskan perbualan. Baca setiap penerangan, walaupun anda betul."
+   },
+   "teacher": {
+    "en": "After each blunt item, ask the room to rate it from 1 (fine) to 5 (very rude) for a Japanese colleague. Talk about any big differences from Malaysia.",
+    "ms": "Selepas setiap soalan kasar, minta kelas menilainya dari 1 (baik) hingga 5 (sangat kasar) untuk rakan sekerja Jepun. Bincangkan perbezaan besar dengan Malaysia."
+   },
+   "steps": [
+    {
+     "id": "jdx-l08",
+     "kind": "pair",
+     "band": 2,
+     "context": "A colleague has a big presentation today",
+     "options": [
+      {
+       "text": "今日のプレゼン、頑張ってください。応援しています。",
+       "meaning": {
+        "en": "頑張ってください = do your best; the usual Japanese way to wish someone luck.",
+        "ms": "頑張ってください = buat yang terbaik; cara biasa dalam bahasa Jepun untuk mendoakan kejayaan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "今日のプレゼン、頑張りてください。応援しています。",
+       "meaning": {
+        "en": "頑張って = the て-form of 頑張る; 頑張りて is not a Japanese form.",
+        "ms": "頑張って = bentuk て bagi 頑張る; 頑張りて bukan bentuk bahasa Jepun."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "頑張る is a group 1 verb, so its て-form is 頑張って (る → って). 頑張りて does not exist.",
+        "ms": "頑張る ialah kata kerja kumpulan 1, jadi bentuk て ialah 頑張って (る → って). 頑張りて tidak wujud."
+       },
+       "fix": "今日のプレゼン、頑張ってください。応援しています。"
+      }
+     ]
+    },
+    {
+     "id": "jdx-l09",
+     "kind": "choice",
+     "band": 3,
+     "context": "Sasaki-san, a senior colleague, invites you to a barbecue at the weekend",
+     "prompt": "先輩の佐々木さんに、週末のバーベキューに誘われました。どの受け方が使えますか。",
+     "options": [
+      {
+       "text": "ぜひ行きたいです。",
+       "meaning": {
+        "en": "ぜひ = definitely; shows you are glad to go.",
+        "ms": "ぜひ = pasti; menunjukkan anda gembira untuk pergi."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "ありがとうございます。喜んで伺います。何か持っていきましょうか。",
+       "meaning": {
+        "en": "伺います = I will come (humble); right for a senior colleague's invitation.",
+        "ms": "伺います = saya akan datang (merendah diri); sesuai untuk jemputan rakan sekerja senior."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "ありがとうございます、喜んで。ハラールのお肉を持っていくので、別の網で焼かせてもらってもいいですか。",
+       "meaning": {
+        "en": "焼かせてもらってもいいですか = may I grill it; asks permission softly, without making a fuss.",
+        "ms": "焼かせてもらってもいいですか = bolehkah saya memanggangnya; meminta izin dengan lembut tanpa menyusahkan."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "ありがとうございます。喜んでいらっしゃいます。",
+       "meaning": {
+        "en": "伺います = I will come (humble); いらっしゃる shows respect for others, never for yourself.",
+        "ms": "伺います = saya akan datang (merendah diri); いらっしゃる menghormati orang lain, bukan diri sendiri."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "いらっしゃる raises the other person, so you can't use it for yourself. Lower yourself instead: 喜んで伺います.",
+        "ms": "いらっしゃる meninggikan orang lain, jadi tidak boleh digunakan untuk diri sendiri. Rendahkan diri: 喜んで伺います."
+       },
+       "fix": "ありがとうございます。喜んで伺います。"
+      }
+     ]
+    },
+    {
+     "id": "jdx-l10",
+     "kind": "pair",
+     "band": 2,
+     "context": "Inviting Japanese colleagues to your Hari Raya open house",
+     "options": [
+      {
+       "text": "ハリラヤのお祝いに、うちで食事会をするんですが、来ませんか。",
+       "meaning": {
+        "en": "うちで食事会 = a meal at my home; how to say a Raya open house in Japanese.",
+        "ms": "うちで食事会 = jamuan makan di rumah saya; cara menyebut rumah terbuka Raya dalam bahasa Jepun."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "ハリラヤのオープンハウスをするんですが、来ませんか。",
+       "meaning": {
+        "en": "オープンハウス = a viewing of a house for sale in Japanese; not a festive gathering.",
+        "ms": "オープンハウス = lawatan melihat rumah untuk dijual dalam bahasa Jepun; bukan majlis perayaan."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "In Japanese オープンハウス is a house viewing for buyers. For a Raya open house, say うちで食事会をする.",
+        "ms": "Dalam bahasa Jepun, オープンハウス ialah lawatan rumah untuk pembeli. Untuk rumah terbuka Raya, sebut うちで食事会をする."
+       },
+       "fix": "ハリラヤのお祝いに、うちで食事会をするんですが、来ませんか。"
+      }
+     ]
+    },
+    {
+     "id": "jdx-l11",
+     "kind": "spot",
+     "band": 3,
+     "context": "Turning down alcohol at a team dinner",
+     "options": [
+      {
+       "text": "すみません、お酒が飲まないので、ウーロン茶にします。",
+       "meaning": {
+        "en": "お酒は飲まない = I don't drink alcohol; 飲む takes を, or は for contrast, never が.",
+        "ms": "お酒は飲まない = saya tidak minum arak; 飲む menggunakan を, atau は untuk perbandingan, bukan が."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "飲む is an action verb, so the drink takes を, or は when you contrast: お酒は飲まないので.",
+        "ms": "飲む ialah kata kerja perbuatan, jadi minuman menggunakan を, atau は untuk perbandingan: お酒は飲まないので."
+       },
+       "fix": "すみません、お酒は飲まないので、ウーロン茶にします。"
+      },
+      {
+       "text": "すみません、お酒は飲まないので、ウーロン茶にします。",
+       "meaning": {
+        "en": "〜にします = I'll have…; the usual way to choose a drink or a dish.",
+        "ms": "〜にします = saya pilih…; cara biasa untuk memilih minuman atau hidangan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "宗教上の理由でお酒は飲めないんです。でも、こういう場は好きなので、ソフトドリンクで乾杯させてください。",
+       "meaning": {
+        "en": "乾杯させてください = let me join the toast; keeps you part of the group.",
+        "ms": "乾杯させてください = izinkan saya turut bersulang; anda kekal sebahagian daripada kumpulan."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "id": "jdx-l12",
+     "kind": "pair",
+     "band": 3,
+     "context": "Getting to know a colleague who has just joined",
+     "options": [
+      {
+       "text": "田村さんは、前はどんなお仕事をされていたんですか。",
+       "meaning": {
+        "en": "されていた = were doing (respectful); polite interest in their work.",
+        "ms": "されていた = pernah melakukan (hormat); menunjukkan minat yang sopan terhadap kerja mereka."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "何歳ですか。結婚していますか。",
+       "meaning": {
+        "en": "何歳ですか = how old are you; correct, but age and marriage are too personal at first.",
+        "ms": "何歳ですか = berapa umur anda; betul, tetapi umur dan perkahwinan terlalu peribadi pada mulanya."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Japanese, but age and marriage are too personal for a first chat in Japan. Ask about work or hobbies first.",
+        "ms": "Bahasa Jepun yang betul, tetapi umur dan perkahwinan terlalu peribadi untuk perbualan pertama di Jepun. Tanya tentang kerja atau hobi dahulu."
+       },
+       "fix": "前はどんなお仕事をされていたんですか。"
+      }
+     ]
+    },
+    {
+     "id": "jdx-l13",
+     "kind": "slip",
+     "band": 2,
+     "context": "Nadia tells Mori-san about a halal ramen shop",
+     "options": [
+      {
+       "text": "会社の近くのハラールのラーメン屋さん、行ったことがありますか。",
+       "meaning": {
+        "en": "行ったことがありますか = have you been; asks about their experience.",
+        "ms": "行ったことがありますか = pernahkah anda pergi; bertanya tentang pengalaman mereka."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "私は、月曜日に行きました。",
+       "meaning": {
+        "en": "月曜日に = on Monday; days of the week take に.",
+        "ms": "月曜日に = pada hari Isnin; hari dalam minggu menggunakan に."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "田村さんと2人で、ラーメンを2本注文しました。",
+       "meaning": {
+        "en": "2杯 = two bowls; 〜本 counts long thin things, so 2本 sounds like two noodles.",
+        "ms": "2杯 = dua mangkuk; 〜本 untuk benda panjang dan nipis, jadi 2本 kedengaran seperti dua helai mi."
+       },
+       "verdict": "wrong",
+       "error": "counter",
+       "note": {
+        "en": "Bowls and cups take 〜杯: ラーメンを2杯. 〜本 is for long, thin things such as pens and bottles.",
+        "ms": "Mangkuk dan cawan menggunakan 〜杯: ラーメンを2杯. 〜本 untuk benda panjang dan nipis seperti pen dan botol."
+       },
+       "fix": "田村さんと2人で、ラーメンを2杯注文しました。"
+      },
+      {
+       "text": "今度、一緒に行きませんか。",
+       "meaning": {
+        "en": "行きませんか = shall we go; the negative question is a friendly invitation.",
+        "ms": "行きませんか = jom pergi; soalan negatif ialah jemputan yang mesra."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Malay counts most things with buah, or with no counter at all. Japanese chooses by shape: bowls and cups take 〜杯, long thin things 〜本.",
+      "ms": "Bahasa Melayu membilang kebanyakan benda dengan buah, atau tanpa penjodoh bilangan. Bahasa Jepun memilih mengikut bentuk: mangkuk dan cawan 〜杯, benda panjang dan nipis 〜本."
+     }
+    },
+    {
+     "id": "jdx-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "Mori-san mentions climbing Mount Takao at the weekend",
+     "prompt": "森さんが「週末、高尾山に登ったんです」と言いました。会話が続く返事はどれですか。",
+     "options": [
+      {
+       "text": "へえ、いいですね！どうでしたか。",
+       "meaning": {
+        "en": "へえ = oh, really; a reaction that shows interest.",
+        "ms": "へえ = oh, ya ke; reaksi yang menunjukkan minat."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "そうなんですか。よく山に登るんですか。",
+       "meaning": {
+        "en": "〜んですか = so do you…?; asks for more about what they said.",
+        "ms": "〜んですか = jadi, adakah anda…?; meminta cerita lanjut tentang apa yang mereka katakan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "前から行ってみたいと思っていたんです。初心者でも登りやすいコースはありますか。",
+       "meaning": {
+        "en": "行ってみたいと思っていた = I've been wanting to try; builds on their news.",
+        "ms": "行ってみたいと思っていた = saya sudah lama mahu mencuba; mengembangkan berita mereka."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "いいですね。山には月に何個ぐらい行くんですか。",
+       "meaning": {
+        "en": "何回 = how many times; 〜回 counts times, 〜個 counts small objects.",
+        "ms": "何回 = berapa kali; 〜回 membilang kekerapan, 〜個 membilang benda kecil."
+       },
+       "verdict": "wrong",
+       "error": "counter",
+       "note": {
+        "en": "Times take 〜回: 月に何回ぐらい行くんですか. 〜個 is for small things such as eggs or sweets.",
+        "ms": "Kekerapan menggunakan 〜回: 月に何回ぐらい行くんですか. 〜個 untuk benda kecil seperti telur atau gula-gula."
+       },
+       "fix": "いいですね。山には月に何回ぐらい行くんですか。"
+      }
+     ]
+    },
+    {
+     "id": "jdx-l15",
+     "kind": "pair",
+     "band": 2,
+     "context": "Complimenting a colleague after a talk",
+     "options": [
+      {
+       "text": "説明がとても丁寧でした。",
+       "meaning": {
+        "en": "丁寧でした = was careful and clear; 丁寧 is a な-adjective, so its past is でした.",
+        "ms": "丁寧でした = teliti dan jelas; 丁寧 ialah kata sifat な, jadi kala lampaunya でした."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "説明がとても丁寧かったです。",
+       "meaning": {
+        "en": "丁寧でした = was careful; かった is only for い-adjectives like 楽しい.",
+        "ms": "丁寧でした = teliti; かった hanya untuk kata sifat い seperti 楽しい."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "丁寧 is a な-adjective: its past is 丁寧でした. Only い-adjectives take かった (楽しかった).",
+        "ms": "丁寧 ialah kata sifat な: kala lampaunya 丁寧でした. Hanya kata sifat い menggunakan かった (楽しかった)."
+       },
+       "fix": "説明がとても丁寧でした。"
+      }
+     ]
+    },
+    {
+     "id": "jdx-l16",
+     "kind": "spot",
+     "band": 3,
+     "context": "Telling colleagues about last night",
+     "options": [
+      {
+       "text": "昨日の夜は、友達とサッカーの試合を見ています。",
+       "meaning": {
+        "en": "見ました = watched; a finished event last night takes 〜た, not 〜ている.",
+        "ms": "見ました = sudah menonton; peristiwa yang selesai semalam menggunakan 〜た, bukan 〜ている."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "Last night is over, so use the past: 見ました. 見ています means you are watching now.",
+        "ms": "Semalam sudah berlalu, jadi gunakan kala lampau: 見ました. 見ています bermaksud sedang menonton sekarang."
+       },
+       "fix": "昨日の夜は、友達とサッカーの試合を見ました。"
+      },
+      {
+       "text": "昨日の夜は、友達とサッカーの試合を見ました。",
+       "meaning": {
+        "en": "試合を見ました = watched the match; ました for a finished event.",
+        "ms": "試合を見ました = menonton perlawanan; ました untuk peristiwa yang sudah selesai."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "昨日の夜、友達とサッカーの試合を見ていて、寝るのが遅くなってしまいました。",
+       "meaning": {
+        "en": "見ていて = was watching at the time; 〜てしまいました adds a little regret.",
+        "ms": "見ていて = sedang menonton ketika itu; 〜てしまいました menambah sedikit rasa kesal."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jdx-l17",
+     "kind": "pair",
+     "band": 3,
+     "context": "Colleagues invite you to karaoke on Saturday",
+     "options": [
+      {
+       "text": "誘ってもらえてうれしいです。でも、土曜日はもう予定が入っていて…。楽しんできてください！",
+       "meaning": {
+        "en": "予定が入っていて… = I already have plans; the reason, left unfinished, softens the no.",
+        "ms": "予定が入っていて… = saya sudah ada rancangan; sebab yang tergantung melembutkan penolakan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "カラオケは好きじゃないです。",
+       "meaning": {
+        "en": "好きじゃない = I don't like it; correct, but it rejects their idea, not just the day.",
+        "ms": "好きじゃない = saya tidak suka; betul, tetapi ia menolak cadangan mereka, bukan hanya hari itu."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it rejects their idea. Give a reason about the day and wish them fun: 楽しんできてください.",
+        "ms": "Betul, tetapi ia menolak cadangan mereka. Beri sebab tentang hari itu dan doakan mereka seronok: 楽しんできてください."
+       },
+       "fix": "誘ってもらえてうれしいです。でも、土曜日は予定があって…。楽しんできてください！"
+      }
+     ]
+    },
+    {
+     "id": "jdx-l18",
+     "kind": "slip",
+     "band": 3,
+     "context": "Nadia writes in the team chat",
+     "options": [
+      {
+       "text": "皆さん、お疲れさまです。金曜日にチームでランチをしようと思っています。",
+       "meaning": {
+        "en": "〜ようと思っています = I'm thinking of…; announces a plan softly.",
+        "ms": "〜ようと思っています = saya bercadang…; mengumumkan rancangan dengan lembut."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "12時半ごろ、都合のいい方はいますか。",
+       "meaning": {
+        "en": "都合のいい方 = anyone who is free; 方 is the polite word for 人.",
+        "ms": "都合のいい方 = sesiapa yang lapang; 方 ialah perkataan sopan untuk 人."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "人数が決めたら、お店を予約します。",
+       "meaning": {
+        "en": "決まったら = once it is decided; 決める needs someone deciding something, with を.",
+        "ms": "決まったら = apabila sudah ditetapkan; 決める memerlukan orang yang menetapkan sesuatu, dengan を."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "With が, the number is what gets decided, so use 決まる: 人数が決まったら. 決める takes を: 人数を決めたら.",
+        "ms": "Dengan が, bilangan itulah yang ditetapkan, jadi gunakan 決まる: 人数が決まったら. 決める menggunakan を: 人数を決めたら."
+       },
+       "fix": "人数が決まったら、お店を予約します。"
+      },
+      {
+       "text": "木曜日までに返事をください！",
+       "meaning": {
+        "en": "までに = by; a deadline takes までに, not まで.",
+        "ms": "までに = sebelum; tarikh akhir menggunakan までに, bukan まで."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Malay uses one root for both: menetapkan and ditetapkan. Japanese has two verbs: 決める (decide something) and 決まる (get decided).",
+      "ms": "Bahasa Melayu menggunakan satu kata dasar untuk kedua-duanya: menetapkan dan ditetapkan. Bahasa Jepun ada dua kata kerja: 決める (menetapkan sesuatu) dan 決まる (ditetapkan)."
+     }
+    },
+    {
+     "id": "jdx-l19",
+     "kind": "choice",
+     "band": 4,
+     "context": "At a team dinner, a colleague offers you another drink",
+     "prompt": "同僚に「もう一杯どうですか」とすすめられました。どの断り方が使えますか。",
+     "options": [
+      {
+       "text": "ありがとうございます。でも、もうおなかいっぱいです。",
+       "meaning": {
+        "en": "おなかいっぱい = I'm full; a simple, friendly reason.",
+        "ms": "おなかいっぱい = saya sudah kenyang; sebab yang mudah dan mesra."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "もう十分いただきました。明日も朝が早いので、そろそろ失礼しようと思います。",
+       "meaning": {
+        "en": "そろそろ失礼しよう = I'm thinking of leaving soon; signals the end politely.",
+        "ms": "そろそろ失礼しよう = saya bercadang untuk pulang tidak lama lagi; tanda sopan untuk menamatkan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "せっかくですが、私はこのへんで。今日は誘っていただいて、本当に楽しかったです。",
+       "meaning": {
+        "en": "せっかくですが = it's kind of you, but; a warm opener for a no.",
+        "ms": "せっかくですが = baik sungguh anda, tetapi; pembuka yang mesra untuk menolak."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "ありがとうございます。でも、明日も朝を早いので、これで十分です。",
+       "meaning": {
+        "en": "朝が早い = I start early; 早い is an adjective, so its subject takes が, not を.",
+        "ms": "朝が早い = saya mula awal pagi; 早い ialah kata sifat, jadi subjeknya menggunakan が, bukan を."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "Adjectives never take を. Say 朝が早いので: the morning is early.",
+        "ms": "Kata sifat tidak pernah menggunakan を. Sebut 朝が早いので: pagi itu awal."
+       },
+       "fix": "ありがとうございます。でも、明日も朝が早いので、これで十分です。"
+      }
+     ]
+    },
+    {
+     "id": "jdx-l20",
+     "kind": "pair",
+     "band": 2,
+     "context": "Asking a new colleague where they are from",
+     "options": [
+      {
+       "text": "田村さんは、ご出身はどちらですか。",
+       "meaning": {
+        "en": "ご出身はどちら = where are you from (polite); どちら is the polite どこ.",
+        "ms": "ご出身はどちら = anda berasal dari mana (sopan); どちら ialah bentuk sopan bagi どこ."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "あなたは、どこから来ましたか。",
+       "meaning": {
+        "en": "あなた = you; correct, but it sounds distant, even rude, to a colleague you can name.",
+        "ms": "あなた = anda; betul, tetapi kedengaran jauh, malah kasar, kepada rakan sekerja yang anda tahu namanya."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but あなた sounds distant or rude to a colleague. Use their name and ask ご出身はどちらですか.",
+        "ms": "Betul, tetapi あなた kedengaran jauh atau kasar kepada rakan sekerja. Gunakan nama mereka dan tanya ご出身はどちらですか."
+       },
+       "fix": "田村さんは、ご出身はどちらですか。"
+      }
+     ]
+    },
+    {
+     "id": "jdx-l21",
+     "kind": "spot",
+     "band": 3,
+     "context": "Talking about working life in Malaysia",
+     "options": [
+      {
+       "text": "マレーシアに、多くの会社は5時半に終わります。",
+       "meaning": {
+        "en": "マレーシアでは = in Malaysia (as for); the place you are talking about takes では here.",
+        "ms": "マレーシアでは = di Malaysia (berkenaan); tempat yang dibincangkan menggunakan では di sini."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "に marks where something is or goes. To talk about life in a place, use では: マレーシアでは.",
+        "ms": "に menandakan tempat sesuatu berada atau dituju. Untuk bercakap tentang kehidupan di sesuatu tempat, gunakan では: マレーシアでは."
+       },
+       "fix": "マレーシアでは、多くの会社は5時半に終わります。"
+      },
+      {
+       "text": "マレーシアでは、多くの会社は5時半に終わります。",
+       "meaning": {
+        "en": "多くの会社 = many companies; 終わります here means the working day ends.",
+        "ms": "多くの会社 = banyak syarikat; 終わります di sini bermaksud hari bekerja tamat."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "マレーシアでは、定時に帰る人が多いですね。ただ、KLだと最近は残業も増えているようです。",
+       "meaning": {
+        "en": "〜ようです = it seems; softens a claim you can't prove.",
+        "ms": "〜ようです = nampaknya; melembutkan kenyataan yang tidak dapat dibuktikan."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "id": "jdx-l22",
+     "kind": "pair",
+     "band": 3,
+     "context": "Praising a colleague who is very clever",
+     "options": [
+      {
+       "text": "田村さんは、本当に頭がいいですね。",
+       "meaning": {
+        "en": "頭がいい = clever; the usual way to praise someone's mind.",
+        "ms": "頭がいい = bijak; cara biasa untuk memuji kepandaian seseorang."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "田村さんは、本当にスマートですね。",
+       "meaning": {
+        "en": "スマート = slim and stylish when said of a person in Japanese; for clever, say 頭がいい.",
+        "ms": "スマート = langsing dan bergaya apabila merujuk kepada orang dalam bahasa Jepun; untuk bijak, sebut 頭がいい."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "Said of a person, スマート usually means slim and stylish, not clever. For clever, say 頭がいい.",
+        "ms": "Apabila merujuk kepada orang, スマート biasanya bermaksud langsing dan bergaya, bukan bijak. Untuk bijak, sebut 頭がいい."
+       },
+       "fix": "田村さんは、本当に頭がいいですね。",
+       "review": "スマート can also mean sharp or sophisticated (スマートな対応), so a listener may understand; of a person it usually means slim."
+      }
+     ]
+    },
+    {
+     "id": "jdx-l23",
+     "kind": "slip",
+     "band": 2,
+     "context": "Nadia replies to a party invitation",
+     "options": [
+      {
+       "text": "お誘いありがとうございます！",
+       "meaning": {
+        "en": "お誘い = your invitation; お makes it polite.",
+        "ms": "お誘い = jemputan anda; お menjadikannya sopan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "ぜひ参加したいです。",
+       "meaning": {
+        "en": "参加したい = I want to take part; ぜひ shows you mean it.",
+        "ms": "参加したい = saya mahu menyertai; ぜひ menunjukkan anda bersungguh-sungguh."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "でも、仕事で遅れるかもしれません少し。",
+       "meaning": {
+        "en": "少し遅れる = be a little late; 少し comes before the verb, and the verb comes last.",
+        "ms": "少し遅れる = lewat sedikit; 少し datang sebelum kata kerja, dan kata kerja di hujung."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "In Japanese the verb comes last, with 少し before it: 仕事で少し遅れるかもしれません.",
+        "ms": "Dalam bahasa Jepun, kata kerja di hujung, dengan 少し sebelumnya: 仕事で少し遅れるかもしれません."
+       },
+       "fix": "でも、仕事で少し遅れるかもしれません。"
+      },
+      {
+       "text": "では、当日よろしくお願いします！",
+       "meaning": {
+        "en": "当日 = on the day; よろしくお願いします closes the message warmly.",
+        "ms": "当日 = pada hari itu; よろしくお願いします menutup mesej dengan mesra."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Malay can put a word after the verb: lambat sedikit. Japanese puts it before the verb and the verb at the very end: 少し遅れます.",
+      "ms": "Bahasa Melayu boleh meletakkan perkataan selepas kata kerja: lambat sedikit. Bahasa Jepun meletakkannya sebelum kata kerja, dan kata kerja di hujung sekali: 少し遅れます."
+     }
+    },
+    {
+     "id": "jdx-l24",
+     "kind": "choice",
+     "band": 3,
+     "context": "Ending a chat at the coffee machine",
+     "prompt": "コーヒーマシンの前での雑談を終わらせます。ていねいな終わり方はどれですか。",
+     "options": [
+      {
+       "text": "あ、そろそろ戻らないと。じゃ、また後で！",
+       "meaning": {
+        "en": "そろそろ戻らないと = I'd better get back now; a soft, common way to leave.",
+        "ms": "そろそろ戻らないと = saya patut kembali sekarang; cara biasa dan lembut untuk beredar."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "お話しできて楽しかったです。今度、お昼でも一緒にどうですか。",
+       "meaning": {
+        "en": "〜でも一緒にどうですか = how about … sometime; a light invitation that ends warmly.",
+        "ms": "〜でも一緒にどうですか = bagaimana kalau … nanti; jemputan ringan yang menamatkan dengan mesra."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "忙しいので、じゃ。",
+       "meaning": {
+        "en": "忙しいので = because I'm busy; correct, but it sounds as if the chat wasted your time.",
+        "ms": "忙しいので = kerana saya sibuk; betul, tetapi kedengaran seolah-olah perbualan itu membuang masa."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it sounds as if you want to escape. Use そろそろ戻らないと and a warm goodbye.",
+        "ms": "Betul, tetapi kedengaran seolah-olah anda mahu melarikan diri. Gunakan そろそろ戻らないと dan ucapan selamat yang mesra."
+       },
+       "fix": "そろそろ戻らないと。じゃ、また後で！"
+      }
+     ]
+    },
+    {
+     "id": "jdx-l25",
+     "kind": "pair",
+     "band": 4,
+     "context": "A colleague says your favourite football team is overrated",
+     "options": [
+      {
+       "text": "確かに、そういう見方もありますね。でも、私はそうは思わないんです。最近はずっと調子がいいですし。",
+       "meaning": {
+        "en": "そういう見方もありますね = that's one way to see it; agree a little before disagreeing.",
+        "ms": "そういう見方もありますね = itu salah satu pandangan; bersetuju sedikit sebelum tidak bersetuju."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "それは違います。一番強いチームです。",
+       "meaning": {
+        "en": "それは違います = that's wrong; correct, but a flat contradiction sounds aggressive in a chat.",
+        "ms": "それは違います = itu salah; betul, tetapi bantahan terus kedengaran agresif dalam perbualan."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it sounds like an argument. Accept their view first, then disagree softly: 私はそうは思わないんです.",
+        "ms": "Betul, tetapi kedengaran seperti bertengkar. Terima pandangan mereka dahulu, kemudian bantah dengan lembut: 私はそうは思わないんです."
+       },
+       "fix": "確かにそういう見方もありますね。でも、私はそうは思わないんです。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now speak for longer: lunch with a new colleague, and a visit to a colleague's family. Use the questions as a guide.",
+    "ms": "Sekarang bercakap lebih lama: makan tengah hari dengan rakan sekerja baharu, dan lawatan ke rumah keluarga rakan sekerja. Gunakan soalan sebagai panduan."
+   },
+   "teacher": {
+    "en": "Pair learners: one speaks, the other plays the colleague or the host and asks follow-up questions. Swap roles for the second task.",
+    "ms": "Pasangkan pelajar: seorang bercakap, seorang lagi berlakon sebagai rakan sekerja atau tuan rumah dan bertanya soalan susulan. Bertukar peranan untuk tugasan kedua."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "jdx-f1",
+     "band": 3,
+     "task": {
+      "en": "Lunch with a new colleague. Keep the chat going for two minutes, find two things you have in common, and suggest doing something together.",
+      "ms": "Makan tengah hari dengan rakan sekerja baharu. Teruskan perbualan selama dua minit, cari dua persamaan, dan cadangkan untuk melakukan sesuatu bersama."
+     },
+     "questions": [
+      "どんな質問をして、相手のことを知りますか。",
+      "相手の答えに、どう反応して話を広げますか。",
+      "一緒に何をしようと誘いますか。"
+     ],
+     "phrases": [
+      "〜さんは、〜ですか。",
+      "そうなんですか。私も〜です。",
+      "〜って、どんな感じですか。",
+      "今度、一緒に〜ませんか。",
+      "もしよかったら、〜"
+     ],
+     "models": {
+      "2": "田村さんは、週末何をしていますか。そうなんですか。私もテニスが好きです。カレーも好きですか。私もです！今度、一緒にテニスをしませんか。",
+      "3": "田村さんは、横浜に住んでどのくらいですか。へえ、2年なんですね。私もちょうど2年ぐらいです。休みの日は何をしているんですか。テニスですか！私も大学のときにやっていました。それに、二人ともカレーが好きなんですね。駅の近くにハラールのカレー屋さんがあるので、今度のお昼に一緒に行きませんか。",
+      "4": "田村さん、こちらに来てどのくらいになるんですか。そうなんですか、実は私も去年の春に来たので、同じぐらいですね。休みの日はどう過ごしていらっしゃるんですか。テニスですか、いいですね。私も学生時代に少しやっていたんですけど、最近は全然で…。それから、さっきカレーが好きっておっしゃっていましたよね。駅の裏にハラール対応のスパイスカレーの店があって、私のお気に入りなんです。もしよかったら、来週あたりお昼にご一緒しませんか。天気がよければ、週末にテニスもどうですか。"
+     }
+    },
+    {
+     "id": "jdx-f2",
+     "kind": "spot",
+     "band": 3,
+     "context": "Telling a colleague what you like about Yokohama",
+     "options": [
+      {
+       "text": "横浜で一番好きなのは、夜景がきれいのところです。",
+       "meaning": {
+        "en": "きれいなところ = a place where it is beautiful; な-adjectives take な before a noun.",
+        "ms": "きれいなところ = tempat yang indah; kata sifat な menggunakan な sebelum kata nama."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "きれい is a な-adjective, so before a noun it takes な, not の: きれいなところ.",
+        "ms": "きれい ialah kata sifat な, jadi sebelum kata nama ia menggunakan な, bukan の: きれいなところ."
+       },
+       "fix": "横浜で一番好きなのは、夜景がきれいなところです。"
+      },
+      {
+       "text": "横浜で一番好きなのは、夜景がきれいなところです。",
+       "meaning": {
+        "en": "一番好きなのは = what I like most is; puts the main point at the end.",
+        "ms": "一番好きなのは = perkara yang paling saya suka ialah; meletakkan perkara utama di hujung."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "横浜のいいところは、海が近くて、仕事帰りに港の夜景を見ながら散歩できることですね。",
+       "meaning": {
+        "en": "〜ながら = while doing; two actions at the same time.",
+        "ms": "〜ながら = sambil; dua perbuatan pada masa yang sama."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "jdx-f3",
+     "band": 4,
+     "task": {
+      "en": "A colleague invites you to their family's home for a New Year meal. Greet the family, compliment the food, keep the conversation going and leave gracefully.",
+      "ms": "Rakan sekerja menjemput anda ke rumah keluarganya untuk makan sempena Tahun Baharu. Beri salam kepada keluarga, puji makanan, teruskan perbualan dan minta diri dengan sopan."
+     },
+     "questions": [
+      "家に着いたとき、ご家族にどうあいさつしますか。",
+      "料理をどうほめて、どんな話をしますか。",
+      "どうやって帰る話を切り出して、お礼を言いますか。"
+     ],
+     "phrases": [
+      "本日はお招きいただき、ありがとうございます。",
+      "マレーシアのお菓子なんですが、よかったら皆さんで。",
+      "とてもおいしいです。これは何という料理ですか。",
+      "すっかり長居してしまって…。",
+      "今日は本当にありがとうございました。"
+     ],
+     "models": {
+      "2": "こんにちは。今日はありがとうございます。これ、マレーシアのお菓子です。よかったら皆さんで食べてください。このお料理、とてもおいしいです。何という料理ですか。今日は本当にありがとうございました。そろそろ失礼します。",
+      "3": "はじめまして、森さんの同僚のナディアと申します。本日はお招きいただき、ありがとうございます。マレーシアのお菓子なんですが、よかったら皆さんで召し上がってください。わあ、このお料理、きれいですね。どれもとてもおいしいです。これは何という料理ですか。マレーシアでもお正月には親戚がみんな集まるので、なんだか懐かしいです。すっかり長居してしまいました。今日は本当にありがとうございました。",
+      "4": "はじめまして、森さんにいつもお世話になっております、ナディアと申します。本日はお招きいただき、ありがとうございます。ささやかですが、マレーシアのお菓子をお持ちしました。わあ、こんなにたくさん、私のために豚肉を使わないお料理まで用意してくださって、本当に恐縮です。この黒豆、甘さがちょうどよくて、とてもおいしいです。お正月に食べるのには、何か意味があるんですか。マレーシアでもハリラヤには家族や親戚が集まって、一日中食べたり話したりするので、雰囲気が似ていて懐かしいです。あ、もうこんな時間ですね。すっかり長居してしまって、申し訳ありません。今日は温かく迎えていただいて、本当にありがとうございました。"
+     }
+    },
+    {
+     "id": "jdx-f4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Thanking your host as you leave",
+     "options": [
+      {
+       "text": "今日はお招きして、ありがとうございました。",
+       "meaning": {
+        "en": "お招きいただき = (you) kindly invited me; お招きする is the humble form for your own inviting.",
+        "ms": "お招きいただき = (anda) sudi menjemput saya; お招きする ialah bentuk merendah diri apabila anda yang menjemput."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "お招きして means 'I invited you'. Thank the host for their invitation: お招きいただき、ありがとうございました.",
+        "ms": "お招きして bermaksud 'saya menjemput anda'. Ucapkan terima kasih atas jemputan tuan rumah: お招きいただき、ありがとうございました."
+       },
+       "fix": "今日はお招きいただき、ありがとうございました。"
+      },
+      {
+       "text": "今日は本当にありがとうございました。とても楽しかったです。",
+       "meaning": {
+        "en": "楽しかったです = I had a great time; い-adjective past with かった.",
+        "ms": "楽しかったです = saya sangat seronok; kala lampau kata sifat い dengan かった."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "今日はお招きいただき、ありがとうございました。お料理、どれも本当においしかったです。",
+       "meaning": {
+        "en": "お招きいただき = thank you for inviting me; the polite set phrase for a host.",
+        "ms": "お招きいただき = terima kasih kerana menjemput saya; ungkapan sopan untuk tuan rumah."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "Look back at today's rules, then do the five-item exit check.",
+    "ms": "Imbas kembali peraturan hari ini, kemudian buat semakan akhir lima soalan."
+   },
+   "teacher": {
+    "en": "Read the five rules aloud together, then run the exit check with no help. Note which items the room gets wrong for next time.",
+    "ms": "Baca lima peraturan bersama-sama dengan kuat, kemudian jalankan semakan akhir tanpa bantuan. Catat item yang banyak salah untuk kelas seterusnya."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "jdx-m2",
+     "title": {
+      "en": "Today's five rules",
+      "ja": "今日の5つのルール",
+      "ms": "Lima peraturan hari ini"
+     },
+     "points": [
+      {
+       "en": "Keep it going: answer, add one detail, ask back with the person's name (佐々木さんは？), and react: そうなんですか, へえ, 〜んですか.",
+       "ms": "Teruskan perbualan: jawab, tambah satu butiran, tanya semula dengan nama orang itu (佐々木さんは？), dan beri reaksi: そうなんですか, へえ, 〜んですか."
+      },
+      {
+       "en": "Invite with 〜ませんか or 一緒にどうですか; accept with ぜひ, 喜んで伺います, 楽しみにしています.",
+       "ms": "Jemput dengan 〜ませんか atau 一緒にどうですか; terima dengan ぜひ, 喜んで伺います, 楽しみにしています."
+      },
+      {
+       "en": "Decline softly: thanks, sorry, ちょっと…, また誘ってください. Avoid a flat 行けません, and personal questions at first.",
+       "ms": "Tolak dengan lembut: terima kasih, maaf, ちょっと…, また誘ってください. Elakkan 行けません yang mendatar, dan soalan peribadi pada mulanya."
+      },
+      {
+       "en": "Forms: 暑かった (い-adjective), 丁寧でした and きれいな店 (な-adjective), 住んでいます for up to now, 日本語が分かります.",
+       "ms": "Bentuk: 暑かった (kata sifat い), 丁寧でした dan きれいな店 (kata sifat な), 住んでいます untuk sehingga sekarang, 日本語が分かります."
+      },
+      {
+       "en": "Katakana traps: テンションが高い is excited (stressed is ストレス), スマート is slim (clever is 頭がいい), オープンハウス is a house viewing.",
+       "ms": "Perangkap katakana: テンションが高い bermaksud teruja (tertekan ialah ストレス), スマート bermaksud langsing (bijak ialah 頭がいい), オープンハウス ialah lawatan rumah untuk dijual."
+      }
+     ]
+    },
+    {
+     "id": "jdx-e1",
+     "kind": "pair",
+     "band": 2,
+     "context": "Telling a colleague you are stressed before a deadline",
+     "options": [
+      {
+       "text": "締め切り前で、ちょっとストレスがたまっています。",
+       "meaning": {
+        "en": "締め切り前 = just before the deadline; ストレスがたまる = feel stressed.",
+        "ms": "締め切り前 = sebelum tarikh akhir; ストレスがたまる = rasa tertekan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "締め切り前で、ちょっとテンションが高いです。",
+       "meaning": {
+        "en": "テンションが高い = excited and lively; it does not mean stressed in Japanese.",
+        "ms": "テンションが高い = teruja dan bersemangat; ia tidak bermaksud tertekan dalam bahasa Jepun."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "テンションが高い means excited, not stressed. Say ストレスがたまっています.",
+        "ms": "テンションが高い bermaksud teruja, bukan tertekan. Sebut ストレスがたまっています."
+       },
+       "fix": "締め切り前で、ちょっとストレスがたまっています。"
+      }
+     ]
+    },
+    {
+     "id": "jdx-e2",
+     "kind": "pair",
+     "band": 2,
+     "context": "Declining an invitation for tonight",
+     "options": [
+      {
+       "text": "ありがとうございます。でも、今夜はちょっと…。また今度ぜひ！",
+       "meaning": {
+        "en": "また今度ぜひ = next time, for sure; keeps the door open after a no.",
+        "ms": "また今度ぜひ = lain kali, pasti; memastikan peluang masih terbuka selepas menolak."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "今夜は無理です。忙しいです。",
+       "meaning": {
+        "en": "無理です = impossible; correct, but it sounds cold and final to a friendly invitation.",
+        "ms": "無理です = tidak boleh; betul, tetapi kedengaran dingin dan muktamad terhadap jemputan mesra."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct, but it sounds cold. Thank them, trail off with ちょっと…, and add また今度ぜひ.",
+        "ms": "Betul, tetapi kedengaran dingin. Ucap terima kasih, biarkan tergantung dengan ちょっと…, dan tambah また今度ぜひ."
+       },
+       "fix": "ありがとうございます。でも、今夜はちょっと…。また今度ぜひ！"
+      }
+     ]
+    },
+    {
+     "id": "jdx-e3",
+     "kind": "choice",
+     "band": 3,
+     "context": "A colleague asks how long you have lived in Japan",
+     "prompt": "「日本に住んでどのくらいですか」と聞かれました。どの答えが使えますか。",
+     "options": [
+      {
+       "text": "2年ぐらいです。",
+       "meaning": {
+        "en": "2年ぐらい = about two years; a short answer is fine here.",
+        "ms": "2年ぐらい = kira-kira dua tahun; jawapan ringkas sesuai di sini."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "もう2年ぐらい住んでいます。だいぶ慣れました。",
+       "meaning": {
+        "en": "住んでいます = have been living; 〜ている for up to now, plus a detail.",
+        "ms": "住んでいます = sudah tinggal; 〜ている untuk sehingga sekarang, dengan satu butiran."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "2年ぐらい住みます。",
+       "meaning": {
+        "en": "住んでいます = have been living; 住みます sounds like a plan for the future.",
+        "ms": "住んでいます = sudah tinggal; 住みます kedengaran seperti rancangan masa depan."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "For 'up to now', use 〜ている: 2年ぐらい住んでいます.",
+        "ms": "Untuk 'sehingga sekarang', gunakan 〜ている: 2年ぐらい住んでいます."
+       },
+       "fix": "2年ぐらい住んでいます。"
+      }
+     ]
+    },
+    {
+     "id": "jdx-e4",
+     "kind": "spot",
+     "band": 3,
+     "context": "Thanking Sasaki-san the day after the barbecue",
+     "options": [
+      {
+       "text": "昨日のバーベキュー、すごく楽しいでした。",
+       "meaning": {
+        "en": "楽しかったです = I had fun; い-adjectives make the past with かった, not でした.",
+        "ms": "楽しかったです = saya seronok; kata sifat い membentuk kala lampau dengan かった, bukan でした."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "楽しい is an い-adjective: its past is 楽しかったです.",
+        "ms": "楽しい ialah kata sifat い: kala lampaunya 楽しかったです."
+       },
+       "fix": "昨日のバーベキュー、すごく楽しかったです。"
+      },
+      {
+       "text": "昨日のバーベキュー、すごく楽しかったです。",
+       "meaning": {
+        "en": "すごく楽しかった = was great fun; すごく is casual but fine with a friendly senior.",
+        "ms": "すごく楽しかった = sangat seronok; すごく agak santai tetapi sesuai dengan senior yang mesra."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "昨日はありがとうございました。本当に楽しかったです。また誘ってくださいね。",
+       "meaning": {
+        "en": "また誘ってくださいね = please invite me again; a warm thank-you the next day.",
+        "ms": "また誘ってくださいね = sila jemput saya lagi; ucapan terima kasih yang mesra keesokan harinya."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jdx-e5",
+     "kind": "slip",
+     "band": 2,
+     "context": "Nadia invites Mori-san to a Malaysian restaurant",
+     "options": [
+      {
+       "text": "森さん、土曜日は空いていますか。",
+       "meaning": {
+        "en": "空いていますか = are you free; 〜ている for a state.",
+        "ms": "空いていますか = adakah anda lapang; 〜ている untuk keadaan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "何人かで、マレーシア料理を食べに行くんです。",
+       "meaning": {
+        "en": "食べに行く = go to eat; に shows the purpose of going.",
+        "ms": "食べに行く = pergi makan; に menunjukkan tujuan pergi."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "お店が11時に開けます。",
+       "meaning": {
+        "en": "開きます = opens (by itself); 開ける needs someone opening something, with を.",
+        "ms": "開きます = dibuka (sendiri); 開ける memerlukan orang yang membuka sesuatu, dengan を."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "The shop opens by itself here, so use 開く with が: お店が11時に開きます.",
+        "ms": "Di sini kedai itu dibuka, jadi gunakan 開く dengan が: お店が11時に開きます."
+       },
+       "fix": "お店が11時に開きます。"
+      },
+      {
+       "text": "よかったら、一緒にどうですか。",
+       "meaning": {
+        "en": "一緒にどうですか = would you like to join; a light, friendly invitation.",
+        "ms": "一緒にどうですか = mahu ikut sekali; jemputan ringan dan mesra."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Malay uses one root: buka and dibuka (or kedai buka pukul 11). Japanese has two verbs: 開ける (open something) and 開く (open by itself).",
+      "ms": "Bahasa Melayu menggunakan satu kata dasar: buka dan dibuka (atau kedai buka pukul 11). Bahasa Jepun ada dua kata kerja: 開ける (membuka sesuatu) dan 開く (terbuka sendiri)."
+     }
+    }
+   ]
+  }
+ ]
+}

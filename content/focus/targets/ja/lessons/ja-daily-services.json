@@ -1,0 +1,1523 @@
+{
+ "id": "ja-daily-services",
+ "group": "daily",
+ "icon": "🧾",
+ "order": 9,
+ "title": {
+  "en": "Services and complaints",
+  "ja": "サービスと苦情",
+  "ms": "Perkhidmatan dan aduan"
+ },
+ "summary": {
+  "en": "Japanese for services in Japan: restaurants, delivery, the bank and the phone company. Say what went wrong, ask for a refund politely and get the details.",
+  "ja": "日本のサービスで使う日本語：レストラン、デリバリー、銀行、携帯会社。何があったかを伝え、ていねいに返金を頼み、詳細を確認する。",
+  "ms": "Bahasa Jepun untuk perkhidmatan di Jepun: restoran, penghantaran, bank dan syarikat telefon. Sebut apa yang salah, minta bayaran balik dengan sopan dan dapatkan butiran."
+ },
+ "goal": {
+  "en": "Complain in Japanese about a service as facts, not blame, ask for a refund or a fix politely, and leave with a reference number and a date.",
+  "ms": "Buat aduan dalam bahasa Jepun tentang perkhidmatan sebagai fakta, bukan menyalahkan, minta bayaran balik atau pembetulan dengan sopan, dan pulang dengan nombor rujukan dan tarikh."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Talk about shops and services in Japan. Then two quick pairs and an order at a ramen shop with one slip.",
+    "ms": "Bercakap tentang kedai dan perkhidmatan di Jepun. Kemudian dua pasangan ayat pantas dan satu pesanan di kedai ramen yang ada satu kesilapan."
+   },
+   "teacher": {
+    "en": "Ask: when did a service go wrong for you in Japan? Did you say anything? Collect one story to use in the freer part.",
+    "ms": "Tanya: bila perkhidmatan di Jepun mengecewakan anda? Adakah anda berkata apa-apa? Kumpul satu cerita untuk bahagian bercakap bebas."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "jds-w1",
+     "band": 2,
+     "task": {
+      "en": "Services in Japan. Answer the three questions with examples.",
+      "ms": "Perkhidmatan di Jepun. Jawab tiga soalan dengan contoh."
+     },
+     "questions": [
+      "日本で、よくデリバリーを頼みますか。どのくらい頼みますか。",
+      "日本のサービスで、マレーシアよりいいところと、よくないところは何ですか。",
+      "最近、何かのサービスで困ったことがありますか。"
+     ],
+     "phrases": [
+      "週に〜回ぐらい、〜を頼みます。",
+      "〜はマレーシアよりいいと思います。〜からです。",
+      "〜はマレーシアより時間がかかります。",
+      "先月、〜のことで問い合わせました。"
+     ],
+     "models": {
+      "2": "週に一回ぐらい、デリバリーを頼みます。日本のお店はていねいなところがいいと思います。でも、デリバリーはマレーシアより高いです。先月、携帯の料金のことで問い合わせました。",
+      "3": "デリバリーは月に二、三回ぐらいで、たいていハラールの店を探して頼んでいます。日本はお店の人がとてもていねいで、時間も正確なのがいいところですが、銀行の手続きはマレーシアより時間がかかると思います。先月、ネットの料金が間違っていたので、プロバイダーに問い合わせました。",
+      "4": "日本に来てから、デリバリーはマレーシアにいたころほど使わなくなりました。値段が高いうえに、ハラール対応の店が限られているからです。その代わり、店員さんの対応や配達の時間の正確さは本当にすばらしいと思います。逆に、銀行や役所の手続きは書類が多く、印鑑が必要なこともあって、かなり時間がかかります。この前は、カードの二重請求で何度か電話をしましたが、最終的にはきちんと返金してもらえました。"
+     }
+    },
+    {
+     "id": "jds-l01",
+     "kind": "pair",
+     "band": 2,
+     "context": "At a restaurant: the food hasn't come",
+     "options": [
+      {
+       "text": "すみません、40分前に注文したんですが、確認していただけますか。",
+       "meaning": {
+        "en": "40分前 = forty minutes ago; a length of time plus 前 needs no particle.",
+        "ms": "40分前 = empat puluh minit yang lalu; tempoh masa dengan 前 tidak memerlukan partikel."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "すみません、40分の前に注文したんですが、確認していただけますか。",
+       "meaning": {
+        "en": "40分前 = forty minutes ago; 〜の前に means before an event, like 食事の前に.",
+        "ms": "40分前 = empat puluh minit yang lalu; 〜の前に bermaksud sebelum sesuatu peristiwa, seperti 食事の前に."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "For a time back from now, put 前 straight after the number: 40分前. 〜の前に is 'before something': 食事の前に.",
+        "ms": "Untuk masa yang dikira ke belakang dari sekarang, letakkan 前 terus selepas nombor: 40分前. 〜の前に bermaksud 'sebelum sesuatu': 食事の前に."
+       },
+       "fix": "すみません、40分前に注文したんですが、確認していただけますか。"
+      }
+     ]
+    },
+    {
+     "id": "jds-l02",
+     "kind": "pair",
+     "band": 2,
+     "context": "The waiter brings the wrong dish",
+     "options": [
+      {
+       "text": "すみません、これ、注文したものと違うみたいなんですが。チキンライスを頼みました。",
+       "meaning": {
+        "en": "違うみたいなんですが = it seems to be different; it states the problem softly, without blaming.",
+        "ms": "違うみたいなんですが = nampaknya berbeza; ia menyatakan masalah dengan lembut, tanpa menyalahkan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "これ、違います。替えてください。",
+       "meaning": {
+        "en": "替えてください = change it; correct, but a flat order that sounds cross to a waiter.",
+        "ms": "替えてください = tukarkan; betul, tetapi arahan terus yang kedengaran marah kepada pelayan."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Japanese, but it sounds angry, and the waiter may not have made the mistake. Say softly what you ordered.",
+        "ms": "Bahasa Jepun yang betul, tetapi kedengaran marah, dan mungkin bukan pelayan itu yang tersilap. Sebut dengan lembut apa yang anda pesan."
+       },
+       "fix": "すみません、これ、注文したものと違うみたいなんですが。チキンライスを頼みました。"
+      }
+     ]
+    },
+    {
+     "id": "jds-l03",
+     "kind": "slip",
+     "band": 2,
+     "context": "Nadia orders at a ramen shop",
+     "options": [
+      {
+       "text": "すみません、注文をお願いします。",
+       "meaning": {
+        "en": "注文をお願いします = I'd like to order; the usual way to call staff over.",
+        "ms": "注文をお願いします = saya mahu memesan; cara biasa memanggil pelayan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "豚肉やお酒を使っていないメニューはありますか。",
+       "meaning": {
+        "en": "使っていない = made without; 〜ていない describes how the dish is made.",
+        "ms": "使っていない = dibuat tanpa; 〜ていない menerangkan cara hidangan itu dibuat."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "じゃあ、ラーメン辛いを一つください。",
+       "meaning": {
+        "en": "辛いラーメン = spicy ramen; the describing word goes before the noun.",
+        "ms": "辛いラーメン = ramen pedas; kata yang menerangkan diletakkan sebelum kata nama."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "In Japanese the describing word comes first: 辛いラーメン. Malay puts it after: mi pedas.",
+        "ms": "Dalam bahasa Jepun, kata yang menerangkan datang dahulu: 辛いラーメン. Bahasa Melayu meletakkannya selepas: mi pedas."
+       },
+       "fix": "じゃあ、辛いラーメンを一つください。"
+      },
+      {
+       "text": "それと、お水を二つお願いします。",
+       "meaning": {
+        "en": "二つ = two (things); the general counter is fine for glasses of water.",
+        "ms": "二つ = dua (benda); penjodoh bilangan umum sesuai untuk gelas air."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Malay puts the describing word after the noun: mi pedas. Japanese puts it before: 辛いラーメン.",
+      "ms": "Bahasa Melayu meletakkan kata yang menerangkan selepas kata nama: mi pedas. Bahasa Jepun meletakkannya sebelum: 辛いラーメン."
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Listen to Nadia calling her phone company about a wrong charge. Notice the highlighted phrases, then check what you noticed.",
+    "ms": "Dengar Nadia menelefon syarikat telefonnya tentang caj yang salah. Perhatikan frasa yang ditonjolkan, kemudian semak apa yang anda perasan."
+   },
+   "teacher": {
+    "en": "Play the call (P). Ask: does Nadia say そちらのミスです? What does she say instead? What details does she ask for at the end?",
+    "ms": "Mainkan panggilan (P). Tanya: adakah Nadia berkata そちらのミスです? Apa yang dia katakan? Butiran apa yang dia minta di akhir?"
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "jds-m1",
+     "title": {
+      "en": "A wrong charge on the phone bill",
+      "ja": "携帯料金の間違った請求",
+      "ms": "Caj yang salah pada bil telefon"
+     },
+     "lines": [
+      {
+       "speaker": "木村さん",
+       "text": "お電話ありがとうございます。担当の木村でございます。"
+      },
+      {
+       "speaker": "ナディア",
+       "text": "もしもし、**先月の請求の件でお電話したんですが**。海外での通信料が8,000円**請求されているんですが**、先月は**一度も日本を出ていないんです**。"
+      },
+      {
+       "speaker": "木村さん",
+       "text": "確認いたします…。はい、たしかにその料金が入っておりますね。"
+      },
+      {
+       "speaker": "ナディア",
+       "text": "**何かの間違いだと思うんですが**、**取り消していただくことはできますか**。"
+      },
+      {
+       "speaker": "木村さん",
+       "text": "調査が必要ですので、5営業日ほどお時間をいただきます。"
+      },
+      {
+       "speaker": "ナディア",
+       "text": "分かりました。**受付番号を教えていただけますか**。それと、**返金はカードに戻るんでしょうか**。"
+      },
+      {
+       "speaker": "木村さん",
+       "text": "次回のご請求から差し引かせていただきます。"
+      },
+      {
+       "speaker": "ナディア",
+       "text": "そうですか。**ご対応ありがとうございます**。"
+      }
+     ],
+     "points": [
+      {
+       "en": "Say why you are calling: 〜の件でお電話したんですが。",
+       "ms": "Sebut sebab anda menelefon: 〜の件でお電話したんですが。"
+      },
+      {
+       "en": "Give the facts. What you did not do up to now takes 〜ていない: 一度も日本を出ていないんです。",
+       "ms": "Beri fakta. Perkara yang anda tidak lakukan hingga sekarang menggunakan 〜ていない: 一度も日本を出ていないんです。"
+      },
+      {
+       "en": "Blame the situation, not the person: 何かの間違いだと思うんですが, not そちらのミスです.",
+       "ms": "Salahkan keadaan, bukan orang: 何かの間違いだと思うんですが, bukan そちらのミスです."
+      },
+      {
+       "en": "Ask softly: 〜ていただくことはできますか. Then get the details: the 受付番号, when, and how the money comes back.",
+       "ms": "Minta dengan lembut: 〜ていただくことはできますか. Kemudian dapatkan butiran: 受付番号, bila, dan bagaimana wang dikembalikan."
+      },
+      {
+       "en": "Thank them for dealing with it: ご対応ありがとうございます。",
+       "ms": "Ucap terima kasih kerana menguruskannya: ご対応ありがとうございます。"
+      }
+     ]
+    },
+    {
+     "id": "jds-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "The earphones you bought stopped working",
+     "prompt": "買ったイヤホンが使えなくなりました。店員に伝えます。どの言い方が使えますか。",
+     "options": [
+      {
+       "text": "このイヤホン、使えないんです。返金できますか。",
+       "meaning": {
+        "en": "返金 = money paid back; できますか asks if it is possible.",
+        "ms": "返金 = wang dipulangkan; できますか bertanya sama ada ia boleh dilakukan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "二日前に買ったんですが、音が出なくなってしまって。返金か交換をお願いできますか。",
+       "meaning": {
+        "en": "交換 = swapping for a new one; 〜てしまって gives the problem with regret.",
+        "ms": "交換 = menukar dengan yang baharu; 〜てしまって menyatakan masalah dengan rasa kesal."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "お金を今すぐ返してください。",
+       "meaning": {
+        "en": "今すぐ返してください = give it back right now; a demand that puts staff on the defensive.",
+        "ms": "今すぐ返してください = pulangkan sekarang juga; tuntutan yang membuat kakitangan bersikap defensif."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Japanese, but it sounds like a demand. Say what happened first, then ask: 返金をお願いできますか。",
+        "ms": "Bahasa Jepun yang betul, tetapi kedengaran seperti tuntutan. Sebut apa yang berlaku dahulu, kemudian minta: 返金をお願いできますか。"
+       },
+       "fix": "二日前に買ったんですが、音が出なくなってしまって。返金をお願いできますか。"
+      }
+     ]
+    },
+    {
+     "id": "jds-l05",
+     "kind": "pair",
+     "band": 2,
+     "context": "At a convenience store counter",
+     "options": [
+      {
+       "text": "ICカードに3,000円チャージしたいんですが。",
+       "meaning": {
+        "en": "チャージ = add money to a travel card or e-money; the Japanese word for 'top up'.",
+        "ms": "チャージ = menambah wang ke dalam kad perjalanan atau e-wang; perkataan Jepun untuk 'top up'."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "ICカードに3,000円トップアップしたいんですが。",
+       "meaning": {
+        "en": "チャージ = add money; トップアップ is Malaysian English, not used in Japan.",
+        "ms": "チャージ = menambah wang; トップアップ ialah bahasa Inggeris Malaysia, tidak digunakan di Jepun."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "In Japan you チャージ a card: ICカードにチャージしたいんですが. トップアップ is not used.",
+        "ms": "Di Jepun, anda チャージ kad: ICカードにチャージしたいんですが. トップアップ tidak digunakan."
+       },
+       "fix": "ICカードに3,000円チャージしたいんですが。"
+      }
+     ]
+    },
+    {
+     "id": "jds-l06",
+     "kind": "spot",
+     "band": 2,
+     "context": "At the bank counter",
+     "options": [
+      {
+       "text": "口座を作るたいんですが。",
+       "meaning": {
+        "en": "作りたい = want to make; たい joins the ます-stem (作り), not the dictionary form.",
+        "ms": "作りたい = mahu membuat; たい disambung pada pangkal ます (作り), bukan bentuk kamus."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "たい joins the ます-stem: 作ります → 作りたい. So: 口座を作りたいんですが。",
+        "ms": "たい disambung pada pangkal ます: 作ります → 作りたい. Jadi: 口座を作りたいんですが。"
+       },
+       "fix": "口座を作りたいんですが。"
+      },
+      {
+       "text": "口座を作りたいんですが。",
+       "meaning": {
+        "en": "〜たいんですが = I'd like to…; the unfinished ending politely invites help.",
+        "ms": "〜たいんですが = saya ingin…; ayat tergantung itu menjemput bantuan dengan sopan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "普通預金の口座を開きたいんですが、何が必要ですか。",
+       "meaning": {
+        "en": "口座を開く = open an account; 普通預金 is an ordinary savings account.",
+        "ms": "口座を開く = membuka akaun; 普通預金 ialah akaun simpanan biasa."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jds-l07",
+     "kind": "slip",
+     "band": 3,
+     "context": "Nadia chats with the delivery app's help desk",
+     "options": [
+      {
+       "text": "注文した料理が、まだ届いていません。",
+       "meaning": {
+        "en": "まだ届いていません = has not arrived yet; まだ goes with 〜ていない.",
+        "ms": "まだ届いていません = belum sampai lagi; まだ digunakan dengan 〜ていない."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "アプリでは19時15分に配達済みになっていますが、受け取っていません。",
+       "meaning": {
+        "en": "配達済みになっています = shows as delivered; then the fact that is different.",
+        "ms": "配達済みになっています = tertera sudah dihantar; kemudian fakta yang berbeza."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "配達員さんが、違う建物に届いたかもしれません。",
+       "meaning": {
+        "en": "届けた = delivered it (someone does it); 届いた means it arrived by itself.",
+        "ms": "届けた = menghantarnya (seseorang melakukannya); 届いた bermaksud ia sampai dengan sendiri."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "The rider is the doer, so use 届ける: 配達員さんが届けた. 届く is for the thing that arrives: 荷物が届く.",
+        "ms": "Penghantar ialah pelaku, jadi gunakan 届ける: 配達員さんが届けた. 届く untuk benda yang sampai: 荷物が届く."
+       },
+       "fix": "配達員さんが、違う建物に届けたかもしれません。"
+      },
+      {
+       "text": "確認していただけますか。",
+       "meaning": {
+        "en": "確認していただけますか = could you check; a polite request.",
+        "ms": "確認していただけますか = bolehkah anda semak; permintaan yang sopan."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Malay uses different words, hantar and sampai, so the doer is clear. Japanese 届ける and 届く look alike and are easy to mix.",
+      "ms": "Bahasa Melayu menggunakan perkataan berbeza, hantar dan sampai, jadi pelakunya jelas. 届ける dan 届く dalam bahasa Jepun hampir sama dan mudah tertukar."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Eighteen short items: restaurants, delivery, the bank, the phone company and shops. Read every explanation, even when you are right.",
+    "ms": "Lapan belas soalan ringkas: restoran, penghantaran, bank, syarikat telefon dan kedai. Baca setiap penerangan, walaupun anda betul."
+   },
+   "teacher": {
+    "en": "For the blunt items, ask: how would the staff member feel? Would they help you more, or less? Then say the softer line together.",
+    "ms": "Untuk soalan yang terlalu terus, tanya: bagaimana perasaan kakitangan itu? Adakah mereka akan lebih membantu, atau kurang? Kemudian sebut ayat yang lebih lembut bersama-sama."
+   },
+   "steps": [
+    {
+     "id": "jds-l08",
+     "kind": "pair",
+     "band": 2,
+     "context": "Entering a restaurant: the staff ask 何名様ですか",
+     "options": [
+      {
+       "text": "二人です。",
+       "meaning": {
+        "en": "二人 = two people; people are counted with 〜人.",
+        "ms": "二人 = dua orang; manusia dibilang dengan 〜人."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "二つです。",
+       "meaning": {
+        "en": "二人 = two people; 二つ counts things, not people.",
+        "ms": "二人 = dua orang; 二つ membilang benda, bukan orang."
+       },
+       "verdict": "wrong",
+       "error": "counter",
+       "note": {
+        "en": "People take the counter 〜人: 一人, 二人, 三人. 二つ is for things.",
+        "ms": "Manusia menggunakan penjodoh bilangan 〜人: 一人, 二人, 三人. 二つ untuk benda."
+       },
+       "fix": "二人です。"
+      }
+     ]
+    },
+    {
+     "id": "jds-l09",
+     "kind": "choice",
+     "band": 3,
+     "context": "Your soup has gone cold",
+     "prompt": "スープが冷めています。店員にていねいに伝えます。どの言い方が使えますか。",
+     "options": [
+      {
+       "text": "すみません、スープがちょっとぬるいんですが。",
+       "meaning": {
+        "en": "ぬるい = lukewarm; ちょっと and the unfinished ending keep it soft.",
+        "ms": "ぬるい = suam; ちょっと dan ayat tergantung mengekalkannya lembut."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "すみません、スープが少し冷めてしまったので、温め直していただけますか。",
+       "meaning": {
+        "en": "温め直す = heat again; 冷めてしまった says it has gone cold, without blame.",
+        "ms": "温め直す = panaskan semula; 冷めてしまった menyatakan ia sudah sejuk, tanpa menyalahkan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "すみません、このスープ、あまり温かいじゃないです。",
+       "meaning": {
+        "en": "温かくない = not warm; an い-adjective changes 〜い to 〜くない, never 〜いじゃない.",
+        "ms": "温かくない = tidak suam; kata sifat い menukar 〜い kepada 〜くない, bukan 〜いじゃない."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "An い-adjective makes its negative with 〜くない: 温かくないです. じゃない is for nouns and な-adjectives.",
+        "ms": "Kata sifat い membentuk nafi dengan 〜くない: 温かくないです. じゃない untuk kata nama dan kata sifat な."
+       },
+       "fix": "すみません、このスープ、あまり温かくないです。"
+      }
+     ]
+    },
+    {
+     "id": "jds-l10",
+     "kind": "pair",
+     "band": 2,
+     "context": "Sending suitcases at a courier counter",
+     "options": [
+      {
+       "text": "スーツケースを2個、大阪に送りたいんですが。",
+       "meaning": {
+        "en": "2個 = two (items); 〜個 counts bags and boxes.",
+        "ms": "2個 = dua (barang); 〜個 membilang beg dan kotak."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "スーツケースを2枚、大阪に送りたいんですが。",
+       "meaning": {
+        "en": "2個 = two items; 〜枚 is only for flat things like paper or tickets.",
+        "ms": "2個 = dua barang; 〜枚 hanya untuk benda nipis seperti kertas atau tiket."
+       },
+       "verdict": "wrong",
+       "error": "counter",
+       "note": {
+        "en": "〜枚 counts flat things: paper, tickets, shirts. For suitcases use 〜個 or 〜つ: 2個.",
+        "ms": "〜枚 membilang benda nipis: kertas, tiket, baju. Untuk beg pakaian gunakan 〜個 atau 〜つ: 2個."
+       },
+       "fix": "スーツケースを2個、大阪に送りたいんですが。"
+      }
+     ]
+    },
+    {
+     "id": "jds-l11",
+     "kind": "spot",
+     "band": 3,
+     "context": "Calling the bank: the ATM kept your card",
+     "options": [
+      {
+       "text": "昨日、ATMからカードが出てこなくて、まだ返してもらいません。",
+       "meaning": {
+        "en": "まだ返してもらっていません = haven't got it back yet; 'not yet' needs 〜ていない.",
+        "ms": "まだ返してもらっていません = belum mendapatnya semula; 'belum' memerlukan 〜ていない."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "'Not yet' is まだ + 〜ていません: まだ返してもらっていません. まだ〜ません sounds like 'I won't yet'.",
+        "ms": "'Belum' ialah まだ + 〜ていません: まだ返してもらっていません. まだ〜ません kedengaran seperti 'saya belum mahu'."
+       },
+       "fix": "昨日、ATMからカードが出てこなくて、まだ返してもらっていません。"
+      },
+      {
+       "text": "昨日、ATMからカードが出てこなくて、まだ返してもらっていません。",
+       "meaning": {
+        "en": "出てこなくて = it didn't come out, and so; links the cause to the problem now.",
+        "ms": "出てこなくて = ia tidak keluar, jadi; menghubungkan sebab dengan masalah sekarang."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "昨日、ATMにカードが吸い込まれてしまったんですが、どうすれば返してもらえますか。",
+       "meaning": {
+        "en": "吸い込まれてしまった = got swallowed; どうすれば asks what you should do.",
+        "ms": "吸い込まれてしまった = tertelan; どうすれば bertanya apa yang perlu dilakukan."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "id": "jds-l12",
+     "kind": "pair",
+     "band": 3,
+     "context": "The phone company wants you to sign a two-year contract",
+     "options": [
+      {
+       "text": "ありがとうございます。でも、2年契約はちょっと…。月ごとのプランはありますか。",
+       "meaning": {
+        "en": "ちょっと… = it's a bit…; the usual soft way to say no in Japanese.",
+        "ms": "ちょっと… = agak…; cara lembut yang biasa untuk menolak dalam bahasa Jepun."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "いいえ。2年は長すぎます。月ごとのプランにしてください。",
+       "meaning": {
+        "en": "長すぎます = far too long; correct, but a flat no plus an order.",
+        "ms": "長すぎます = terlalu lama; betul, tetapi penolakan terus disertai arahan."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Japanese, but a direct いいえ and an order sound cold. Thank them, trail off with ちょっと…, then ask.",
+        "ms": "Bahasa Jepun yang betul, tetapi いいえ secara terus dan arahan kedengaran dingin. Ucap terima kasih, gunakan ちょっと…, kemudian bertanya."
+       },
+       "fix": "ありがとうございます。でも、2年契約はちょっと…。月ごとのプランはありますか。"
+      }
+     ]
+    },
+    {
+     "id": "jds-l13",
+     "kind": "slip",
+     "band": 2,
+     "context": "Nadia calls about her home internet",
+     "options": [
+      {
+       "text": "家のインターネットのことでお電話しました。",
+       "meaning": {
+        "en": "〜のことでお電話しました = I'm calling about…; says the reason first.",
+        "ms": "〜のことでお電話しました = saya menelefon tentang…; menyebut sebab dahulu."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "数分ごとに、ネットが切ります。",
+       "meaning": {
+        "en": "切れます = cuts out by itself; 切る means someone cuts something.",
+        "ms": "切れます = terputus dengan sendiri; 切る bermaksud seseorang memotong sesuatu."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "The connection drops by itself, so use 切れる with が: ネットが切れます. 切る needs a doer: 電話を切る.",
+        "ms": "Sambungan terputus dengan sendiri, jadi gunakan 切れる dengan が: ネットが切れます. 切る memerlukan pelaku: 電話を切る."
+       },
+       "fix": "数分ごとに、ネットが切れます。"
+      },
+      {
+       "text": "ルーターはもう2回再起動しました。",
+       "meaning": {
+        "en": "もう2回 = already twice; shows what you have tried.",
+        "ms": "もう2回 = sudah dua kali; menunjukkan apa yang telah anda cuba."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "一度、見に来ていただけますか。",
+       "meaning": {
+        "en": "見に来ていただけますか = could you come and look; a polite request.",
+        "ms": "見に来ていただけますか = bolehkah anda datang melihat; permintaan yang sopan."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Malay uses one root with affixes: terputus, memutuskan. Japanese uses two verbs: 切れる happens by itself, 切る needs a doer.",
+      "ms": "Bahasa Melayu menggunakan satu kata dasar dengan imbuhan: terputus, memutuskan. Bahasa Jepun menggunakan dua kata kerja: 切れる berlaku sendiri, 切る memerlukan pelaku."
+     }
+    },
+    {
+     "id": "jds-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "Booking a table by phone",
+     "prompt": "電話でレストランを予約します。どの言い方が使えますか。",
+     "options": [
+      {
+       "text": "今晩8時に、4人で予約できますか。",
+       "meaning": {
+        "en": "8時に = at eight; a clock time takes に.",
+        "ms": "8時に = pada pukul lapan; waktu jam menggunakan に."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "今晩8時ごろ、4名で予約をお願いしたいんですが、空いていますか。",
+       "meaning": {
+        "en": "4名 = four people (polite); 空いていますか asks if there is room.",
+        "ms": "4名 = empat orang (sopan); 空いていますか bertanya sama ada ada tempat."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "今晩8時ごろ、4名で伺いたいのですが、できれば少し静かなお席だと助かります。",
+       "meaning": {
+        "en": "伺いたい = humble 'visit'; だと助かります asks for a preference softly.",
+        "ms": "伺いたい = 'berkunjung' bentuk merendah diri; だと助かります meminta pilihan dengan lembut."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "今晩8時を、4人で予約できますか。",
+       "meaning": {
+        "en": "8時に = at eight; を marks an object, not a point in time.",
+        "ms": "8時に = pada pukul lapan; を menandakan objek, bukan titik masa."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "A clock time takes に: 今晩8時に予約できますか. を marks the thing you book: 席を予約する.",
+        "ms": "Waktu jam menggunakan に: 今晩8時に予約できますか. を menandakan benda yang ditempah: 席を予約する."
+       },
+       "fix": "今晩8時に、4人で予約できますか。"
+      }
+     ]
+    },
+    {
+     "id": "jds-l15",
+     "kind": "pair",
+     "band": 2,
+     "context": "At the phone shop: your monthly bill looks too high",
+     "options": [
+      {
+       "text": "今月の携帯の請求書が、いつもより高いんですが。",
+       "meaning": {
+        "en": "請求書 = the bill; the paper or page showing what you owe.",
+        "ms": "請求書 = bil; kertas atau halaman yang menunjukkan jumlah yang perlu dibayar."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "今月の携帯のビルが、いつもより高いんですが。",
+       "meaning": {
+        "en": "請求書 = the bill; ビル in Japanese means a building.",
+        "ms": "請求書 = bil; ビル dalam bahasa Jepun bermaksud bangunan."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "In Japanese ビル means a building. A bill is 請求書, or say 料金: 携帯の料金が高いんですが.",
+        "ms": "Dalam bahasa Jepun ビル bermaksud bangunan. Bil ialah 請求書, atau sebut 料金: 携帯の料金が高いんですが."
+       },
+       "fix": "今月の携帯の請求書が、いつもより高いんですが。"
+      }
+     ]
+    },
+    {
+     "id": "jds-l16",
+     "kind": "spot",
+     "band": 3,
+     "context": "Calling the delivery app about the fee",
+     "options": [
+      {
+       "text": "さっきアプリでご注文になったんですが、配達料が表示より高かったんです。",
+       "meaning": {
+        "en": "注文した = I ordered; ご注文になる is respectful, for others, never yourself.",
+        "ms": "注文した = saya memesan; ご注文になる ialah bentuk hormat untuk orang lain, bukan diri sendiri."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "Respectful forms like ご注文になる raise the other person. For your own action, simply say 注文した.",
+        "ms": "Bentuk hormat seperti ご注文になる meninggikan orang lain. Untuk perbuatan sendiri, sebut sahaja 注文した."
+       },
+       "fix": "さっきアプリで注文したんですが、配達料が表示より高かったんです。"
+      },
+      {
+       "text": "さっきアプリで注文したんですが、配達料が表示より高かったんです。",
+       "meaning": {
+        "en": "表示より = than what was shown; compares the screen with what you paid.",
+        "ms": "表示より = berbanding yang dipaparkan; membandingkan skrin dengan apa yang dibayar."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "配達料が、アプリに表示されていた金額より多く請求されているようなんですが。",
+       "meaning": {
+        "en": "請求されているようなんですが = it seems I've been charged; states facts, not blame.",
+        "ms": "請求されているようなんですが = nampaknya saya dicaj; menyatakan fakta, bukan menyalahkan."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "id": "jds-l17",
+     "kind": "pair",
+     "band": 3,
+     "context": "Customer service answers after a long wait",
+     "options": [
+      {
+       "text": "つながってよかったです。少し待ちましたが、今日中に解決できると助かります。",
+       "meaning": {
+        "en": "解決できると助かります = it would help if we could solve it; firm but friendly.",
+        "ms": "解決できると助かります = sangat membantu jika dapat diselesaikan; tegas tetapi mesra."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "やっとですか。40分も待ちましたよ。サービスが悪いですね。",
+       "meaning": {
+        "en": "サービスが悪い = your service is bad; correct, but it attacks the person who can help.",
+        "ms": "サービスが悪い = perkhidmatan anda teruk; betul, tetapi menyerang orang yang boleh membantu."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Japanese, but the operator did not cause the wait. Mention it calmly and move to the problem.",
+        "ms": "Bahasa Jepun yang betul, tetapi operator itu tidak menyebabkan masa menunggu. Sebut dengan tenang dan terus kepada masalah."
+       },
+       "fix": "つながってよかったです。少し待ちましたが、今日中に解決できると助かります。"
+      }
+     ]
+    },
+    {
+     "id": "jds-l18",
+     "kind": "slip",
+     "band": 3,
+     "context": "Nadia emails the bank about a double charge",
+     "options": [
+      {
+       "text": "いつもお世話になっております。",
+       "meaning": {
+        "en": "お世話になっております = thank you for your support; the usual email opening.",
+        "ms": "お世話になっております = terima kasih atas sokongan anda; pembukaan e-mel yang lazim."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "クレジットカードの請求について、お問い合わせいたします。",
+       "meaning": {
+        "en": "お問い合わせいたします = I am writing to ask; humble and formal.",
+        "ms": "お問い合わせいたします = saya menulis untuk bertanya; merendah diri dan formal."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "同じ食事の代金が二回請求されています、11月3日に。",
+       "meaning": {
+        "en": "11月3日に = on 3 November; in Japanese the time comes early and the verb last.",
+        "ms": "11月3日に = pada 3 November; dalam bahasa Jepun masa datang awal dan kata kerja di akhir."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "Put the date near the start and the verb at the end: 11月3日に、同じ食事の代金が二回請求されています。",
+        "ms": "Letakkan tarikh di awal dan kata kerja di akhir: 11月3日に、同じ食事の代金が二回請求されています。"
+       },
+       "fix": "11月3日に、同じ食事の代金が二回請求されています。"
+      },
+      {
+       "text": "二回目の代金を返金していただけますでしょうか。",
+       "meaning": {
+        "en": "返金していただけますでしょうか = could you kindly refund; very polite for an email.",
+        "ms": "返金していただけますでしょうか = sudikah anda memulangkan wang; sangat sopan untuk e-mel."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Malay often adds the time at the end: dicaj dua kali pada 3 November. Japanese puts the time early and the verb last.",
+      "ms": "Bahasa Melayu sering menambah masa di hujung: dicaj dua kali pada 3 November. Bahasa Jepun meletakkan masa di awal dan kata kerja di akhir."
+     }
+    },
+    {
+     "id": "jds-l19",
+     "kind": "choice",
+     "band": 4,
+     "context": "Asking the phone company to drop a late fee",
+     "prompt": "携帯会社に延滞料をなくしてほしいと頼みます。どの言い方が使えますか。",
+     "options": [
+      {
+       "text": "延滞料をなくしてもらえますか。1日遅れただけなんです。",
+       "meaning": {
+        "en": "遅れただけ = was only late; だけ shows how small the problem is.",
+        "ms": "遅れただけ = hanya lewat; だけ menunjukkan betapa kecil masalah itu."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "祝日で支払いが1日遅れてしまったんですが、延滞料を取り消していただくことはできますか。",
+       "meaning": {
+        "en": "遅れてしまった = ended up late; gives the reason without excuses.",
+        "ms": "遅れてしまった = terlewat; memberi sebab tanpa berdalih."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "5年間ずっと期日どおりに払ってきたので、今回だけ延滞料を免除していただくことは難しいでしょうか。",
+       "meaning": {
+        "en": "免除 = waive; 難しいでしょうか asks very softly, leaving room to say no.",
+        "ms": "免除 = mengecualikan; 難しいでしょうか bertanya dengan sangat lembut, memberi ruang untuk menolak."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "祝日だったので、支払いが1日遅れるんですが、今回だけ延滞料を免除していただけませんか。",
+       "meaning": {
+        "en": "遅れたんですが = I was late; it already happened, so 〜た, not the non-past.",
+        "ms": "遅れたんですが = saya sudah terlewat; ia sudah berlaku, jadi 〜た, bukan bentuk bukan lampau."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "The late payment already happened, so use 〜た: 1日遅れたんですが. 遅れるんですが sounds like it will happen.",
+        "ms": "Bayaran lewat itu sudah berlaku, jadi gunakan 〜た: 1日遅れたんですが. 遅れるんですが kedengaran seperti akan berlaku."
+       },
+       "fix": "祝日だったので、支払いが1日遅れたんですが、今回だけ延滞料を免除していただけませんか。"
+      }
+     ]
+    },
+    {
+     "id": "jds-l20",
+     "kind": "pair",
+     "band": 2,
+     "context": "At an izakaya with colleagues",
+     "options": [
+      {
+       "text": "ソフトドリンクの飲み放題は、一人いくらですか。",
+       "meaning": {
+        "en": "飲み放題 = drink as much as you like for a set price; soft-drink plans exist too.",
+        "ms": "飲み放題 = minum sebanyak mana yang anda mahu dengan harga tetap; ada juga pakej minuman ringan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "ソフトドリンクのフリーフローは、一人いくらですか。",
+       "meaning": {
+        "en": "飲み放題 = free-flow drinks; フリーフロー is Malaysian English, not Japanese.",
+        "ms": "飲み放題 = minuman free flow; フリーフロー ialah bahasa Inggeris Malaysia, bukan bahasa Jepun."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "フリーフロー is not used in Japan. Drinks for a set price are 飲み放題; food is 食べ放題.",
+        "ms": "フリーフロー tidak digunakan di Jepun. Minuman dengan harga tetap ialah 飲み放題; makanan ialah 食べ放題."
+       },
+       "fix": "ソフトドリンクの飲み放題は、一人いくらですか。"
+      }
+     ]
+    },
+    {
+     "id": "jds-l21",
+     "kind": "spot",
+     "band": 3,
+     "context": "Calling the bank: you've lost your card",
+     "options": [
+      {
+       "text": "カードをなくしてしまったので、すぐに止まっていただけますか。",
+       "meaning": {
+        "en": "止めて = stop it (someone acts); 止まる means it stops by itself.",
+        "ms": "止めて = hentikannya (seseorang bertindak); 止まる bermaksud ia berhenti dengan sendiri."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "The bank stops the card, so use 止める with を: カードを止めていただけますか. 止まる is for the thing that stops.",
+        "ms": "Bank yang menghentikan kad, jadi gunakan 止める dengan を: カードを止めていただけますか. 止まる untuk benda yang berhenti."
+       },
+       "fix": "カードをなくしてしまったので、すぐに止めていただけますか。"
+      },
+      {
+       "text": "カードをなくしてしまったので、すぐに止めていただけますか。",
+       "meaning": {
+        "en": "止めていただけますか = could you stop (block) it; the bank is the doer.",
+        "ms": "止めていただけますか = bolehkah anda menghentikannya (menyekat); bank ialah pelakunya."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "今朝、電車の中でカードをなくしたようです。不正利用が心配なので、すぐに利用を止めていただけますか。",
+       "meaning": {
+        "en": "不正利用 = someone else using your card; gives the reason for hurrying.",
+        "ms": "不正利用 = orang lain menggunakan kad anda; memberi sebab untuk bersegera."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jds-l22",
+     "kind": "pair",
+     "band": 3,
+     "context": "You want to call the shop for free",
+     "options": [
+      {
+       "text": "フリーダイヤルの番号はありますか。",
+       "meaning": {
+        "en": "フリーダイヤル = a free phone number; the Japanese word for 'toll-free'.",
+        "ms": "フリーダイヤル = nombor telefon percuma; perkataan Jepun untuk 'toll-free'."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "トールフリーの番号はありますか。",
+       "meaning": {
+        "en": "フリーダイヤル = toll-free number; トールフリー is not used in Japanese.",
+        "ms": "フリーダイヤル = nombor bebas tol; トールフリー tidak digunakan dalam bahasa Jepun."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "Japan calls a free number フリーダイヤル, a Japanese-made word. トールフリー is not understood.",
+        "ms": "Jepun memanggil nombor percuma フリーダイヤル, perkataan ciptaan Jepun. トールフリー tidak difahami."
+       },
+       "fix": "フリーダイヤルの番号はありますか。"
+      }
+     ]
+    },
+    {
+     "id": "jds-l23",
+     "kind": "slip",
+     "band": 2,
+     "context": "Nadia takes a kettle back to the shop",
+     "options": [
+      {
+       "text": "すみません、先週ここでこの電気ケトルを買ったんですが。",
+       "meaning": {
+        "en": "買ったんですが = I bought…, and; opens the problem gently.",
+        "ms": "買ったんですが = saya membeli…, dan; membuka masalah dengan lembut."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "これがレシートです。",
+       "meaning": {
+        "en": "レシート = receipt; same as in English.",
+        "ms": "レシート = resit; sama seperti dalam bahasa Inggeris."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "土曜日から壊れました。",
+       "meaning": {
+        "en": "壊れています = is broken and still is; 壊れました only tells the moment.",
+        "ms": "壊れています = rosak dan masih rosak; 壊れました hanya menyatakan saatnya."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "From Saturday until now is a state: 土曜日から壊れています. 壊れました only says when it broke.",
+        "ms": "Dari Sabtu hingga sekarang ialah keadaan: 土曜日から壊れています. 壊れました hanya menyatakan bila ia rosak."
+       },
+       "fix": "土曜日から壊れています。"
+      },
+      {
+       "text": "新しいものと交換していただけますか。",
+       "meaning": {
+        "en": "交換 = exchange; 新しいものと交換 = swap it for a new one.",
+        "ms": "交換 = tukar; 新しいものと交換 = tukar dengan yang baharu."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Malay rosak sejak Sabtu has no time marking. Japanese marks a state that is still true with 〜ている: 壊れています.",
+      "ms": "Rosak sejak Sabtu dalam bahasa Melayu tidak menandakan masa. Bahasa Jepun menandakan keadaan yang masih berlaku dengan 〜ている: 壊れています."
+     }
+    },
+    {
+     "id": "jds-l24",
+     "kind": "choice",
+     "band": 3,
+     "context": "Cancelling your gym membership",
+     "prompt": "ジムをやめたいです。受付で何と言いますか。どの言い方が使えますか。",
+     "options": [
+      {
+       "text": "退会したいんですが。",
+       "meaning": {
+        "en": "退会 = leaving a club or gym; the word for cancelling a membership.",
+        "ms": "退会 = keluar daripada kelab atau gim; perkataan untuk membatalkan keahlian."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "来月大阪に引っ越すことになったので、退会の手続きをしたいんですが、何が必要ですか。",
+       "meaning": {
+        "en": "手続き = the steps or paperwork; a reason with ので sounds considerate.",
+        "ms": "手続き = langkah atau urusan dokumen; sebab dengan ので kedengaran bertimbang rasa."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "もうやめます。カードからお金を取らないでください。",
+       "meaning": {
+        "en": "取らないでください = don't take money; correct, but sounds like an accusation.",
+        "ms": "取らないでください = jangan ambil wang; betul, tetapi kedengaran seperti tuduhan."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Japanese, but it sounds hostile. Give a reason and ask about the steps: 退会の手続きをしたいんですが。",
+        "ms": "Bahasa Jepun yang betul, tetapi kedengaran bermusuhan. Beri sebab dan tanya tentang langkahnya: 退会の手続きをしたいんですが。"
+       },
+       "fix": "来月引っ越すので、退会の手続きをしたいんですが、何が必要ですか。"
+      }
+     ]
+    },
+    {
+     "id": "jds-l25",
+     "kind": "pair",
+     "band": 4,
+     "context": "The bank says you must come to the branch in person",
+     "options": [
+      {
+       "text": "規則だということは承知しておりますが、20日まで海外におりまして。オンラインで手続きする方法はないでしょうか。",
+       "meaning": {
+        "en": "承知しております = I fully understand; accept the rule first, then ask.",
+        "ms": "承知しております = saya faham sepenuhnya; terima peraturan dahulu, kemudian bertanya."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "そんな規則、おかしいですよ。行けません。",
+       "meaning": {
+        "en": "おかしい = ridiculous; correct, but it attacks the rule and the clerk.",
+        "ms": "おかしい = tidak masuk akal; betul, tetapi menyerang peraturan dan kerani itu."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Japanese, but the clerk cannot change the rule. Accept it, explain why, and ask for another way.",
+        "ms": "Bahasa Jepun yang betul, tetapi kerani tidak boleh mengubah peraturan. Terima, terangkan sebabnya, dan minta cara lain."
+       },
+       "fix": "規則だということは承知しておりますが、20日まで海外におりまして。オンラインで手続きする方法はないでしょうか。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now speak for longer: a call to your phone company and a problem at a restaurant with a client. Use the questions as a guide.",
+    "ms": "Sekarang bercakap lebih lama: panggilan kepada syarikat telefon anda dan masalah di restoran bersama pelanggan. Gunakan soalan sebagai panduan."
+   },
+   "teacher": {
+    "en": "Pair learners: one speaks, the other plays the operator or the waiter and asks follow-up questions. Swap roles for the second task.",
+    "ms": "Pasangkan pelajar: seorang bercakap, seorang lagi berlakon sebagai operator atau pelayan dan bertanya soalan susulan. Bertukar peranan untuk tugasan kedua."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "jds-f1",
+     "band": 3,
+     "task": {
+      "en": "Call your phone company: you have been charged for a music service you never signed up for. Explain, ask for a refund and get the details before you hang up.",
+      "ms": "Telefon syarikat telefon anda: anda dicaj untuk perkhidmatan muzik yang tidak pernah anda langgan. Terangkan, minta bayaran balik dan dapatkan butiran sebelum meletak telefon."
+     },
+     "questions": [
+      "何の件で電話していますか。何が問題ですか。",
+      "相手を責めずに、どうお願いしますか。",
+      "電話を切る前に、何を確認しますか。"
+     ],
+     "phrases": [
+      "〜の件でお電話したんですが。",
+      "〜に登録していないのに、〜の料金がかかっています。",
+      "何かの間違いだと思うんですが、",
+      "〜ていただくことはできますか。",
+      "受付番号を教えていただけますか。"
+     ],
+     "models": {
+      "2": "もしもし、今月の請求の件でお電話しました。音楽サービスの料金が500円かかっています。でも、登録していません。返金していただけますか。受付番号を教えてください。",
+      "3": "もしもし、ナディアと申します。今月の請求の件でお電話したんですが、音楽配信サービスに登録していないのに、月額980円の料金がかかっています。何かの間違いだと思うんですが、返金していただくことはできますか。それと、受付番号と、いつごろ返金されるかを教えていただけますか。",
+      "4": "お世話になっております。契約者のナディアと申します。今月のご請求について確認させていただきたくお電話しました。明細を見たところ、申し込んだ覚えのない音楽配信サービスの月額料金が含まれていました。アプリで確認しましたが、登録した記録も見当たりません。おそらく何かの手違いだと思いますので、今月分の返金と、サービスの解約をお願いできますでしょうか。念のため、受付番号と、返金の方法と時期も教えていただけると助かります。"
+     }
+    },
+    {
+     "id": "jds-f2",
+     "kind": "spot",
+     "band": 3,
+     "context": "On the call to the phone company",
+     "options": [
+      {
+       "text": "音楽サービスに登録しないのに、料金がかかっています。",
+       "meaning": {
+        "en": "登録していない = have not signed up (up to now); 登録しない means 'don't' or 'won't'.",
+        "ms": "登録していない = tidak pernah melanggan (hingga sekarang); 登録しない bermaksud 'tidak' atau 'tidak akan'."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "Something you have not done up to now takes 〜ていない: 登録していないのに. 登録しない sounds like a habit or a plan.",
+        "ms": "Perkara yang anda belum lakukan hingga sekarang menggunakan 〜ていない: 登録していないのに. 登録しない kedengaran seperti tabiat atau rancangan."
+       },
+       "fix": "音楽サービスに登録していないのに、料金がかかっています。"
+      },
+      {
+       "text": "音楽サービスに登録していないのに、料金がかかっています。",
+       "meaning": {
+        "en": "〜のに = even though; shows the charge doesn't make sense.",
+        "ms": "〜のに = walaupun; menunjukkan caj itu tidak masuk akal."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "申し込んだ覚えのない音楽配信サービスの料金が、請求に含まれているんですが。",
+       "meaning": {
+        "en": "申し込んだ覚えのない = that I don't remember signing up for; polite and not accusing.",
+        "ms": "申し込んだ覚えのない = yang saya tidak ingat pernah langgan; sopan dan tidak menuduh."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "jds-f3",
+     "band": 4,
+     "task": {
+      "en": "At a restaurant with a Japanese client: the food is very late and one dish is wrong. Tell the staff, ask for a fix, and keep the evening pleasant.",
+      "ms": "Di restoran bersama pelanggan Jepun: makanan sangat lewat dan satu hidangan salah. Beritahu kakitangan, minta pembetulan, dan pastikan malam itu tetap menyenangkan."
+     },
+     "questions": [
+      "店員に、どうやって声をかけますか。",
+      "何が問題かを、責めずにどう伝えますか。",
+      "お客さんに、どんな言葉をかけますか。"
+     ],
+     "phrases": [
+      "すみません、ちょっとよろしいですか。",
+      "〜分ほど前に注文したんですが、",
+      "これ、頼んだものと違うみたいなんですが。",
+      "〜ていただけると助かります。",
+      "お待たせしてすみません。"
+     ],
+     "models": {
+      "2": "すみません。30分前に注文しました。まだ来ていません。それから、これは注文したものと違います。確認していただけますか。田中さん、すみません。",
+      "3": "すみません、ちょっとよろしいですか。30分ほど前に注文したんですが、まだ料理が来ていないんです。それと、これは頼んだものと違うみたいなんですが、確認していただけますか。田中さん、お待たせしてすみません。もう少しで来ると思います。",
+      "4": "すみません、お忙しいところ申し訳ないんですが、30分ほど前に注文した料理がまだ届いていないようで、確認していただけますか。それから、こちらのお皿は、私たちが頼んだものとは違うみたいなんです。鶏の照り焼きをお願いしていたんですが。急いでいただけると助かります。田中さん、せっかくお時間をいただいたのに、お待たせしてしまって申し訳ありません。その間、もう一杯いかがですか。"
+     }
+    },
+    {
+     "id": "jds-f4",
+     "kind": "spot",
+     "band": 3,
+     "context": "At the restaurant: asking your client about dessert",
+     "options": [
+      {
+       "text": "田中さん、デザートは何をいただきますか。",
+       "meaning": {
+        "en": "召し上がります = respectful 'eat'; いただく is humble, for your own eating.",
+        "ms": "召し上がります = 'makan' bentuk hormat; いただく merendah diri, untuk anda sendiri makan."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "いただく lowers the speaker, so it is for you. For your client, use 召し上がる or なさる: 何になさいますか。",
+        "ms": "いただく merendahkan penutur, jadi untuk diri anda. Untuk pelanggan, gunakan 召し上がる atau なさる: 何になさいますか。"
+       },
+       "fix": "田中さん、デザートは何になさいますか。"
+      },
+      {
+       "text": "田中さん、デザートはどうされますか。",
+       "meaning": {
+        "en": "どうされますか = what would you like to do; polite and simple.",
+        "ms": "どうされますか = apa yang anda mahu; sopan dan mudah."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "田中さん、デザートも何か召し上がりますか。",
+       "meaning": {
+        "en": "召し上がりますか = would you like to eat; the respectful verb for a client.",
+        "ms": "召し上がりますか = adakah anda mahu makan; kata kerja hormat untuk pelanggan."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "Look back at today's rules, then do the five-item exit check.",
+    "ms": "Imbas kembali peraturan hari ini, kemudian buat semakan akhir lima soalan."
+   },
+   "teacher": {
+    "en": "Read the five rules aloud together, then run the exit check with no help. Note which items the room gets wrong for next time.",
+    "ms": "Baca lima peraturan bersama-sama dengan kuat, kemudian jalankan semakan akhir tanpa bantuan. Catat item yang banyak salah untuk kelas seterusnya."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "jds-m2",
+     "title": {
+      "en": "Today's five rules",
+      "ja": "今日の5つのルール",
+      "ms": "Lima peraturan hari ini"
+     },
+     "points": [
+      {
+       "en": "A problem still going on takes 〜ている with から: 土曜日から壊れています. 'Not yet' is まだ〜ていない: まだ届いていません.",
+       "ms": "Masalah yang masih berterusan menggunakan 〜ている dengan から: 土曜日から壊れています. 'Belum' ialah まだ〜ていない: まだ届いていません."
+      },
+      {
+       "en": "Happens by itself or someone does it: 届く / 届ける, 切れる / 切る, 止まる / 止める. The thing that happens takes が.",
+       "ms": "Berlaku sendiri atau seseorang melakukannya: 届く / 届ける, 切れる / 切る, 止まる / 止める. Benda yang berlaku menggunakan が."
+      },
+      {
+       "en": "Small words: people are 〜人, flat things 〜枚, bags 〜個; a clock time takes に; 40分前 has no の.",
+       "ms": "Perkataan kecil: manusia 〜人, benda nipis 〜枚, beg 〜個; waktu jam menggunakan に; 40分前 tiada の."
+      },
+      {
+       "en": "Katakana traps: チャージ (not トップアップ), 請求書 (ビル is a building), 飲み放題, フリーダイヤル.",
+       "ms": "Perangkap katakana: チャージ (bukan トップアップ), 請求書 (ビル ialah bangunan), 飲み放題, フリーダイヤル."
+      },
+      {
+       "en": "Complain about the situation, not the person: 〜みたいなんですが, 何かの間違いだと思うんですが. Respectful forms are for them, never for you.",
+       "ms": "Buat aduan tentang keadaan, bukan orang: 〜みたいなんですが, 何かの間違いだと思うんですが. Bentuk hormat untuk mereka, bukan untuk diri sendiri."
+      }
+     ]
+    },
+    {
+     "id": "jds-e1",
+     "kind": "pair",
+     "band": 2,
+     "context": "Buying stamps at the post office",
+     "options": [
+      {
+       "text": "110円切手を3枚ください。",
+       "meaning": {
+        "en": "3枚 = three (flat things); stamps are counted with 〜枚.",
+        "ms": "3枚 = tiga (benda nipis); setem dibilang dengan 〜枚."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "110円切手を3本ください。",
+       "meaning": {
+        "en": "3枚 = three flat things; 〜本 is for long, thin things like pens and bottles.",
+        "ms": "3枚 = tiga benda nipis; 〜本 untuk benda panjang dan halus seperti pen dan botol."
+       },
+       "verdict": "wrong",
+       "error": "counter",
+       "note": {
+        "en": "Stamps are flat, so use 〜枚: 3枚. 〜本 counts long, thin things: pens, bottles, umbrellas.",
+        "ms": "Setem nipis, jadi gunakan 〜枚: 3枚. 〜本 membilang benda panjang dan halus: pen, botol, payung."
+       },
+       "fix": "110円切手を3枚ください。"
+      }
+     ]
+    },
+    {
+     "id": "jds-e2",
+     "kind": "pair",
+     "band": 2,
+     "context": "A charge you don't understand at the bank",
+     "options": [
+      {
+       "text": "すみません、この手数料について、もう一度説明していただけますか。",
+       "meaning": {
+        "en": "手数料 = a fee for a service; もう一度 asks again without blame.",
+        "ms": "手数料 = yuran perkhidmatan; もう一度 meminta sekali lagi tanpa menyalahkan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "この手数料は何ですか。おかしいですよ。",
+       "meaning": {
+        "en": "おかしいですよ = this is wrong; correct, but it accuses the clerk before you know.",
+        "ms": "おかしいですよ = ini salah; betul, tetapi menuduh kerani sebelum anda tahu."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Japanese, but it accuses the clerk. Ask them to explain: もう一度説明していただけますか。",
+        "ms": "Bahasa Jepun yang betul, tetapi menuduh kerani. Minta mereka menerangkan: もう一度説明していただけますか。"
+       },
+       "fix": "すみません、この手数料について、もう一度説明していただけますか。"
+      }
+     ]
+    },
+    {
+     "id": "jds-e3",
+     "kind": "choice",
+     "band": 3,
+     "context": "Returning a faulty fan",
+     "prompt": "買った扇風機が動きません。お店で何と言いますか。どの言い方が使えますか。",
+     "options": [
+      {
+       "text": "これ、動かないんです。返金できますか。",
+       "meaning": {
+        "en": "動かないんです = it won't work; 〜んです explains the problem.",
+        "ms": "動かないんです = ia tidak berfungsi; 〜んです menerangkan masalah."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "申し訳ないんですが、買って一日で動かなくなってしまって。返金か、別のものと交換していただけますか。",
+       "meaning": {
+        "en": "一日で = after just one day; 動かなくなる = stop working.",
+        "ms": "一日で = selepas satu hari sahaja; 動かなくなる = berhenti berfungsi."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "昨日使ってみたら、動かないでした。返金できますか。",
+       "meaning": {
+        "en": "動かなかった = didn't work; the ない-form's past is 〜なかった, not 〜ないでした.",
+        "ms": "動かなかった = tidak berfungsi; bentuk lampau ない ialah 〜なかった, bukan 〜ないでした."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "The past of 動かない is 動かなかった (polite: 動きませんでした). Never add でした to a ない-form.",
+        "ms": "Bentuk lampau 動かない ialah 動かなかった (sopan: 動きませんでした). Jangan tambah でした pada bentuk ない."
+       },
+       "fix": "昨日使ってみたら、動きませんでした。返金できますか。"
+      }
+     ]
+    },
+    {
+     "id": "jds-e4",
+     "kind": "spot",
+     "band": 3,
+     "context": "Calling the bus company's lost property office",
+     "options": [
+      {
+       "text": "今朝、バスに傘を忘れたんですが、届けていませんか。",
+       "meaning": {
+        "en": "届いていませんか = has it been handed in; 届ける needs a doer, the umbrella just arrives.",
+        "ms": "届いていませんか = adakah ia sudah diserahkan; 届ける memerlukan pelaku, payung itu cuma sampai."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "The umbrella is what arrives, so use 届く: 届いていませんか. 届ける is what a person does.",
+        "ms": "Payung itu yang sampai, jadi gunakan 届く: 届いていませんか. 届ける ialah perbuatan seseorang."
+       },
+       "fix": "今朝、バスに傘を忘れたんですが、届いていませんか。"
+      },
+      {
+       "text": "今朝、バスに傘を忘れたんですが、届いていませんか。",
+       "meaning": {
+        "en": "忘れた = left it behind; バスに marks where it was left.",
+        "ms": "忘れた = tertinggal; バスに menandakan tempat ia tertinggal."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "今朝8時15分の駅前行きのバスに、黒い傘を忘れてしまったんですが、届いていないでしょうか。",
+       "meaning": {
+        "en": "届いていないでしょうか = I wonder if it has been handed in; soft and polite.",
+        "ms": "届いていないでしょうか = adakah ia mungkin sudah diserahkan; lembut dan sopan."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jds-e5",
+     "kind": "slip",
+     "band": 2,
+     "context": "Nadia at a busy restaurant",
+     "options": [
+      {
+       "text": "すみません。",
+       "meaning": {
+        "en": "すみません = excuse me; the usual way to call staff.",
+        "ms": "すみません = maafkan saya; cara biasa memanggil pelayan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "30分前に注文したんですが。",
+       "meaning": {
+        "en": "30分前 = thirty minutes ago; 〜んですが opens the problem.",
+        "ms": "30分前 = tiga puluh minit yang lalu; 〜んですが membuka masalah."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "料理を、まだ来ていません。",
+       "meaning": {
+        "en": "料理が = the food (the thing that comes); 来る takes が, never を.",
+        "ms": "料理が = makanan (benda yang datang); 来る menggunakan が, bukan を."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "来る has no object, so the food takes が: 料理が、まだ来ていません. を marks what someone acts on.",
+        "ms": "来る tiada objek, jadi makanan menggunakan が: 料理が、まだ来ていません. を menandakan benda yang dikenakan perbuatan."
+       },
+       "fix": "料理が、まだ来ていません。"
+      },
+      {
+       "text": "確認していただけますか。",
+       "meaning": {
+        "en": "確認していただけますか = could you check; polite, not pushy.",
+        "ms": "確認していただけますか = bolehkah anda semak; sopan, tidak mendesak."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Malay has no particles: makanan belum sampai. Learners often add を to the first noun, but 来る takes が.",
+      "ms": "Bahasa Melayu tiada partikel: makanan belum sampai. Pelajar sering menambah を pada kata nama pertama, tetapi 来る menggunakan が."
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1530 @@
+{
+ "id": "ja-daily-home",
+ "group": "daily",
+ "icon": "🏢",
+ "order": 8,
+ "title": {
+  "en": "Home and apartment",
+  "ja": "住まいとアパート",
+  "ms": "Rumah dan pangsapuri"
+ },
+ "summary": {
+  "en": "Japanese at home in Japan: report a problem to the management company, book and brief a contractor, and sort things out with the neighbours.",
+  "ja": "日本の住まいで使う日本語：管理会社に不具合を伝え、業者を手配して説明し、隣人とうまく話をつける。",
+  "ms": "Bahasa Jepun di rumah di Jepun: laporkan masalah kepada syarikat pengurusan, tempah dan terangkan kepada kontraktor, dan selesaikan hal dengan jiran."
+ },
+ "goal": {
+  "en": "Explain in Japanese what is wrong at home and since when, ask for a visit politely, and raise a problem with a neighbour without starting a quarrel.",
+  "ms": "Terangkan dalam bahasa Jepun apa yang rosak di rumah dan sejak bila, minta lawatan dengan sopan, dan bangkitkan masalah dengan jiran tanpa bertengkar."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Talk about your home in Japan. Then two quick pairs and a message to the management company with one slip.",
+    "ms": "Bercakap tentang rumah anda di Jepun. Kemudian dua pasangan ayat pantas dan satu mesej kepada syarikat pengurusan yang ada satu kesilapan."
+   },
+   "teacher": {
+    "en": "Ask: what has broken in your home this year, and who fixed it? Write two or three problems on the board for later.",
+    "ms": "Tanya: apa yang rosak di rumah anda tahun ini, dan siapa yang membaikinya? Tulis dua atau tiga masalah di papan untuk digunakan kemudian."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "jdh-w1",
+     "band": 2,
+     "task": {
+      "en": "Your home in Japan. Answer the three questions with examples.",
+      "ms": "Rumah anda di Jepun. Jawab tiga soalan dengan contoh."
+     },
+     "questions": [
+      "どこに住んでいますか。アパートですか、マンションですか。",
+      "今の家の、どんなところが好きですか。",
+      "家で何か壊れたことがありますか。だれが直しましたか。"
+     ],
+     "phrases": [
+      "〜にあるアパートに住んでいます。",
+      "〜ところが好きです。",
+      "先月、〜が壊れました。",
+      "管理会社が〜を呼んでくれました。"
+     ],
+     "models": {
+      "2": "横浜のアパートに住んでいます。駅に近いところが好きです。先月、エアコンが壊れました。管理会社が業者を呼んでくれました。",
+      "3": "横浜にあるマンションの3階に住んでいます。駅から歩いて5分で、近くにハラールの食料品店もあるところが気に入っています。先月、寝室のエアコンが動かなくなったので、管理会社に電話したら、次の日に業者の人が来てくれました。",
+      "4": "横浜で2DKのマンションを借りています。決め手は、会社まで電車一本で行けることと、近くにモスクがあることでした。今のところ大きな問題は一度だけで、上の階からの水漏れでした。上の部屋の方が長期出張中で連絡がつかず、管理会社が解決するまで1週間ほどかかりました。"
+     }
+    },
+    {
+     "id": "jdh-l01",
+     "kind": "pair",
+     "band": 2,
+     "context": "Calling the management company: the gas cooker in your kitchen won't light",
+     "options": [
+      {
+       "text": "キッチンのコンロの火がつきません。",
+       "meaning": {
+        "en": "コンロ = the gas or electric cooker you cook on; 火がつかない = it won't light.",
+        "ms": "コンロ = dapur gas atau elektrik untuk memasak; 火がつかない = api tidak menyala."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "キッチンのストーブの火がつきません。",
+       "meaning": {
+        "en": "ストーブ = a room heater in Japanese; the cooker you cook on is コンロ.",
+        "ms": "ストーブ = alat pemanas bilik dalam bahasa Jepun; dapur untuk memasak ialah コンロ."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "In Japanese ストーブ is a heater for warming a room. For the cooker, say コンロ (or ガスコンロ).",
+        "ms": "Dalam bahasa Jepun, ストーブ ialah pemanas untuk memanaskan bilik. Untuk dapur memasak, sebut コンロ (atau ガスコンロ)."
+       },
+       "fix": "キッチンのコンロの火がつきません。"
+      }
+     ]
+    },
+    {
+     "id": "jdh-l02",
+     "kind": "pair",
+     "band": 2,
+     "context": "Your neighbour plays loud music late at night",
+     "options": [
+      {
+       "text": "夜遅くにすみません。申し訳ないんですが、音楽の音を少し小さくしていただけませんか。",
+       "meaning": {
+        "en": "〜ていただけませんか = could you kindly…; a soft request that is easy to say yes to.",
+        "ms": "〜ていただけませんか = sudikah anda…; permintaan lembut yang mudah dipersetujui."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "うるさいです。音を小さくしてください。",
+       "meaning": {
+        "en": "うるさいです = you are noisy; a bare complaint and order, so it starts a quarrel.",
+        "ms": "うるさいです = anda bising; aduan dan arahan terus, jadi ia boleh mencetuskan pertengkaran."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Japanese, but blaming a neighbour directly sounds hostile. Apologise first, then ask: 申し訳ないんですが、少し小さくしていただけませんか。",
+        "ms": "Bahasa Jepun yang betul, tetapi menyalahkan jiran secara terus kedengaran bermusuhan. Minta maaf dahulu, kemudian minta: 申し訳ないんですが、少し小さくしていただけませんか。"
+       },
+       "fix": "夜遅くにすみません。申し訳ないんですが、音楽の音を少し小さくしていただけませんか。"
+      }
+     ]
+    },
+    {
+     "id": "jdh-l03",
+     "kind": "slip",
+     "band": 2,
+     "context": "Nadia messages the management company's night line",
+     "options": [
+      {
+       "text": "夜分に失礼します。グリーンハイツ305号室のナディアです。",
+       "meaning": {
+        "en": "夜分に失礼します = sorry to contact you so late; a polite opening at night.",
+        "ms": "夜分に失礼します = maaf menghubungi lewat malam; pembukaan yang sopan pada waktu malam."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "今、台所の天井から水が漏れます。",
+       "meaning": {
+        "en": "漏れています = is leaking right now; 漏れます alone means it leaks in general, or will.",
+        "ms": "漏れています = sedang bocor sekarang; 漏れます sahaja bermaksud selalu bocor atau akan bocor."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "For something happening now, use 〜ている: 今、天井から水が漏れています。漏れます sounds like a habit or the future.",
+        "ms": "Untuk sesuatu yang sedang berlaku, gunakan 〜ている: 今、天井から水が漏れています。漏れます kedengaran seperti tabiat atau masa depan."
+       },
+       "fix": "今、台所の天井から水が漏れています。"
+      },
+      {
+       "text": "今夜、どなたかに見に来ていただけないでしょうか。",
+       "meaning": {
+        "en": "見に来ていただけないでしょうか = could someone come and look; very polite, right for an urgent favour.",
+        "ms": "見に来ていただけないでしょうか = bolehkah seseorang datang melihat; sangat sopan, sesuai untuk pertolongan segera."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Malay often leaves the time unmarked: air bocor can mean now or usually. Japanese marks it: 漏れています is now, 漏れます a habit.",
+      "ms": "Bahasa Melayu selalunya tidak menandakan masa: air bocor boleh bermaksud sekarang atau selalunya. Bahasa Jepun menandakannya: 漏れています untuk sekarang, 漏れます untuk tabiat."
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Listen to Nadia calling the management company about a leak. Notice the highlighted phrases, then check what you noticed.",
+    "ms": "Dengar Nadia menelefon syarikat pengurusan tentang kebocoran. Perhatikan frasa yang ditonjolkan, kemudian semak apa yang anda perasan."
+   },
+   "teacher": {
+    "en": "Play the call (P). Ask: how does Nadia say how long the leak has been going on? How does she ask for a time?",
+    "ms": "Mainkan panggilan (P). Tanya: bagaimana Nadia menyatakan berapa lama kebocoran berlaku? Bagaimana dia meminta masa?"
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "jdh-m1",
+     "title": {
+      "en": "Reporting a leak to the management company",
+      "ja": "管理会社に水漏れを伝える",
+      "ms": "Melaporkan kebocoran kepada syarikat pengurusan"
+     },
+     "lines": [
+      {
+       "speaker": "ナディア",
+       "text": "もしもし、**グリーンハイツ305号室のナディアと申します**。お風呂場の天井から**水が漏れているんですが**。"
+      },
+      {
+       "speaker": "佐藤さん",
+       "text": "それは大変ですね。いつからですか。"
+      },
+      {
+       "speaker": "ナディア",
+       "text": "**昨日の夜から**ずっと**ぽたぽた落ちていて**、**だんだんひどくなっています**。"
+      },
+      {
+       "speaker": "佐藤さん",
+       "text": "上の階からかもしれませんね。すぐに業者を手配します。"
+      },
+      {
+       "speaker": "ナディア",
+       "text": "ありがとうございます。**できれば午前中に来ていただけないでしょうか**。**今日は在宅勤務なので**。"
+      },
+      {
+       "speaker": "佐藤さん",
+       "text": "11時でしたら伺えるそうです。"
+      },
+      {
+       "speaker": "ナディア",
+       "text": "**助かります**。上の階が原因かどうか、**分かったら教えていただけますか**。"
+      },
+      {
+       "speaker": "佐藤さん",
+       "text": "はい、分かり次第ご連絡します。"
+      },
+      {
+       "speaker": "ナディア",
+       "text": "**よろしくお願いします**。"
+      }
+     ],
+     "points": [
+      {
+       "en": "Say who you are and what is wrong: 〜号室の〜と申します。〜から水が漏れているんですが。",
+       "ms": "Sebut siapa anda dan apa masalahnya: 〜号室の〜と申します。〜から水が漏れているんですが。"
+      },
+      {
+       "en": "Something that started earlier and is still going on takes から and 〜ている: 昨日の夜から落ちていて、ひどくなっています。",
+       "ms": "Sesuatu yang bermula dahulu dan masih berterusan menggunakan から dan 〜ている: 昨日の夜から落ちていて、ひどくなっています。"
+      },
+      {
+       "en": "Ask for a time softly and give a reason with ので: 午前中に来ていただけないでしょうか。在宅勤務なので。",
+       "ms": "Minta masa dengan lembut dan beri sebab dengan ので: 午前中に来ていただけないでしょうか。在宅勤務なので。"
+      },
+      {
+       "en": "Close by asking for news: 分かったら教えていただけますか。よろしくお願いします。",
+       "ms": "Tutup dengan meminta berita: 分かったら教えていただけますか。よろしくお願いします。"
+      }
+     ]
+    },
+    {
+     "id": "jdh-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "Telling the management company how long the washing machine has been broken",
+     "prompt": "洗濯機がいつから壊れているか伝えます。どの言い方が使えますか。",
+     "options": [
+      {
+       "text": "月曜日から洗濯機が壊れています。",
+       "meaning": {
+        "en": "壊れています = is broken and still is; with から it means from Monday until now.",
+        "ms": "壊れています = rosak dan masih rosak; dengan から ia bermaksud dari Isnin hingga sekarang."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "月曜日に洗濯機が止まって、まだ直っていません。",
+       "meaning": {
+        "en": "まだ直っていません = still not fixed; first when it stopped, then how it is now.",
+        "ms": "まだ直っていません = masih belum dibaiki; mula-mula bila ia berhenti, kemudian keadaan sekarang."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "洗濯機が、月曜日からずっと動かないんです。",
+       "meaning": {
+        "en": "ずっと動かない = has not worked the whole time; 〜んです explains the problem.",
+        "ms": "ずっと動かない = tidak berfungsi sepanjang masa itu; 〜んです menerangkan masalah."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "月曜日から洗濯機が壊れました。",
+       "meaning": {
+        "en": "壊れています = the state until now; 壊れました only tells the moment it broke.",
+        "ms": "壊れています = keadaan hingga sekarang; 壊れました hanya menyatakan saat ia rosak."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "壊れました tells only the moment it broke. From Monday until now is a state: 月曜日から壊れています.",
+        "ms": "壊れました hanya menyatakan saat ia rosak. Dari Isnin hingga sekarang ialah keadaan: 月曜日から壊れています."
+       },
+       "fix": "月曜日から洗濯機が壊れています。"
+      }
+     ]
+    },
+    {
+     "id": "jdh-l05",
+     "kind": "pair",
+     "band": 2,
+     "context": "Telling the contractor where you will wait",
+     "options": [
+      {
+       "text": "11時に、マンションの入り口で待っています。",
+       "meaning": {
+        "en": "入り口で = at the entrance; で marks where an action, here waiting, happens.",
+        "ms": "入り口で = di pintu masuk; で menandakan tempat sesuatu perbuatan, di sini menunggu, berlaku."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "11時に、マンションの入り口に待っています。",
+       "meaning": {
+        "en": "入り口で = waiting is an action, so its place takes で; に is where things are or go.",
+        "ms": "入り口で = menunggu ialah perbuatan, jadi tempatnya menggunakan で; に untuk tempat sesuatu berada atau dituju."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "待つ is an action, so its place takes で: 入り口で待っています. に is for where things are or go.",
+        "ms": "待つ ialah perbuatan, jadi tempatnya menggunakan で: 入り口で待っています. に untuk tempat sesuatu berada atau dituju."
+       },
+       "fix": "11時に、マンションの入り口で待っています。"
+      }
+     ]
+    },
+    {
+     "id": "jdh-l06",
+     "kind": "spot",
+     "band": 2,
+     "context": "Telling the contractor what is wrong with the toilet",
+     "options": [
+      {
+       "text": "トイレの水を止まりません。",
+       "meaning": {
+        "en": "水が止まりません = the water won't stop; 止まる happens by itself and takes が, not を.",
+        "ms": "水が止まりません = air tidak berhenti; 止まる berlaku dengan sendiri dan menggunakan が, bukan を."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "止まる (stop by itself) takes が; 止める (stop something) takes を. The water won't stop: トイレの水が止まりません。",
+        "ms": "止まる (berhenti sendiri) menggunakan が; 止める (memberhentikan sesuatu) menggunakan を. Air tidak berhenti: トイレの水が止まりません。"
+       },
+       "fix": "トイレの水が止まりません。"
+      },
+      {
+       "text": "トイレの水が止まりません。",
+       "meaning": {
+        "en": "水が止まらない = the water keeps running; the problem as it happens by itself.",
+        "ms": "水が止まらない = air terus mengalir; masalah itu berlaku dengan sendiri."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "トイレを流したあと、水がずっと流れたままなんです。",
+       "meaning": {
+        "en": "流れたまま = keeps running; 流した is what you did, 流れた is what the water does.",
+        "ms": "流れたまま = terus mengalir; 流した ialah perbuatan anda, 流れた ialah apa yang air lakukan."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jdh-l07",
+     "kind": "slip",
+     "band": 3,
+     "context": "Nadia explains the problems to Mr Yamamoto, the contractor",
+     "options": [
+      {
+       "text": "台所の蛇口から、ずっと水がぽたぽた落ちています。",
+       "meaning": {
+        "en": "蛇口 = the tap; ぽたぽた落ちる = drips, drop by drop.",
+        "ms": "蛇口 = paip; ぽたぽた落ちる = menitis setitik demi setitik."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "強く閉めてみたんですが、まだ止まりません。",
+       "meaning": {
+        "en": "閉めてみた = I tried closing it; it did not solve the problem.",
+        "ms": "閉めてみた = saya sudah cuba menutupnya; ia tidak menyelesaikan masalah."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "それから、居間のプラグも一つ使えないんです。",
+       "meaning": {
+        "en": "コンセント = the socket in the wall; プラグ is only the plug on the cable.",
+        "ms": "コンセント = soket di dinding; プラグ hanya palam pada kabel."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "In Japanese プラグ is the plug on the cable. The socket in the wall is コンセント: 居間のコンセントも一つ使えないんです.",
+        "ms": "Dalam bahasa Jepun, プラグ ialah palam pada kabel. Soket di dinding ialah コンセント: 居間のコンセントも一つ使えないんです."
+       },
+       "fix": "それから、居間のコンセントも一つ使えないんです。"
+      },
+      {
+       "text": "そちらの見積もりもお願いできますか。",
+       "meaning": {
+        "en": "見積もり = a quote: the price they will charge, given before the work.",
+        "ms": "見積もり = sebut harga: harga yang akan dikenakan, diberi sebelum kerja dimulakan."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "In Malaysia, 'plug' often means the wall socket. Japanese プラグ is only the plug itself; the socket is コンセント.",
+      "ms": "Di Malaysia, 'plug' selalunya bermaksud soket dinding. プラグ dalam bahasa Jepun hanya palam itu sendiri; soketnya ialah コンセント."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Eighteen short items: the management company, the landlord, the contractor and the neighbours. Read every explanation, even when you are right.",
+    "ms": "Lapan belas soalan ringkas: syarikat pengurusan, tuan rumah, kontraktor dan jiran. Baca setiap penerangan, walaupun anda betul."
+   },
+   "teacher": {
+    "en": "For the neighbour items, ask two learners to act them out: one says the blunt line, the other reacts honestly. Then try the softer line.",
+    "ms": "Untuk soalan jiran, minta dua pelajar berlakon: seorang menyebut ayat yang kasar, seorang lagi bertindak balas dengan jujur. Kemudian cuba ayat yang lebih lembut."
+   },
+   "steps": [
+    {
+     "id": "jdh-l08",
+     "kind": "pair",
+     "band": 2,
+     "context": "Asking the management company when the contractor will come",
+     "options": [
+      {
+       "text": "業者の方は、何時ごろいらっしゃいますか。",
+       "meaning": {
+        "en": "いらっしゃいます = will come (respectful); right for someone else's visit.",
+        "ms": "いらっしゃいます = akan datang (hormat); sesuai untuk kedatangan orang lain."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "業者の方は、何時ごろ参りますか。",
+       "meaning": {
+        "en": "参ります = come (humble); only for yourself or your own side, never for the contractor.",
+        "ms": "参ります = datang (merendah diri); hanya untuk diri atau pihak sendiri, bukan untuk kontraktor."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "参る lowers the one who comes, so it is for you, not the contractor. Use いらっしゃいますか or 来られますか.",
+        "ms": "参る merendahkan orang yang datang, jadi ia untuk anda, bukan kontraktor. Gunakan いらっしゃいますか atau 来られますか."
+       },
+       "fix": "業者の方は、何時ごろいらっしゃいますか。"
+      }
+     ]
+    },
+    {
+     "id": "jdh-l09",
+     "kind": "choice",
+     "band": 3,
+     "context": "Asking the management company about the bicycle rules",
+     "prompt": "駐輪場のルールを聞きます。どの聞き方が使えますか。",
+     "options": [
+      {
+       "text": "駐輪場に自転車を置いてもいいですか。",
+       "meaning": {
+        "en": "駐輪場に置く = leave it in the bike park; に marks where it ends up.",
+        "ms": "駐輪場に置く = letak di tempat letak basikal; に menandakan tempat ia diletakkan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "一部屋につき、自転車は何台まで置けますか。",
+       "meaning": {
+        "en": "何台まで = up to how many; bicycles are counted with 台.",
+        "ms": "何台まで = sehingga berapa buah; basikal dikira dengan 台."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "駐輪場に自転車を2個置いてもいいですか。",
+       "meaning": {
+        "en": "2台 = two bicycles; 個 is for small objects, and machines take 台.",
+        "ms": "2台 = dua buah basikal; 個 untuk benda kecil, dan mesin menggunakan 台."
+       },
+       "verdict": "wrong",
+       "error": "counter",
+       "note": {
+        "en": "Bicycles, cars and machines are counted with 台: 自転車を2台. 個 is for small things like apples or boxes.",
+        "ms": "Basikal, kereta dan mesin dikira dengan 台: 自転車を2台. 個 untuk benda kecil seperti epal atau kotak."
+       },
+       "fix": "駐輪場に自転車を2台置いてもいいですか。"
+      },
+      {
+       "text": "駐輪場で自転車を置いてもいいですか。",
+       "meaning": {
+        "en": "駐輪場に = 置く needs the place where the thing stays, so に, not で.",
+        "ms": "駐輪場に = 置く memerlukan tempat benda itu diletakkan, jadi に, bukan で."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "With 置く, the place where the thing stays takes に: 駐輪場に置いてもいいですか.",
+        "ms": "Dengan 置く, tempat benda itu diletakkan menggunakan に: 駐輪場に置いてもいいですか."
+       },
+       "fix": "駐輪場に自転車を置いてもいいですか。"
+      }
+     ]
+    },
+    {
+     "id": "jdh-l10",
+     "kind": "pair",
+     "band": 2,
+     "context": "Chatting with your new neighbour at the rubbish point",
+     "options": [
+      {
+       "text": "マレーシアからの荷物が、まだ届いていないんです。",
+       "meaning": {
+        "en": "まだ届いていない = has not arrived yet; まだ + 〜ていない means 'not yet'.",
+        "ms": "まだ届いていない = belum sampai lagi; まだ + 〜ていない bermaksud 'belum'."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "マレーシアからの荷物が、まだ届きませんでした。",
+       "meaning": {
+        "en": "まだ届いていません = not yet; 届きませんでした means it didn't come, a finished past.",
+        "ms": "まだ届いていません = belum; 届きませんでした bermaksud ia tidak sampai, masa lampau yang selesai."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "'Not yet' is まだ + 〜ていない: まだ届いていません. まだ届きませんでした mixes 'not yet' with a finished past.",
+        "ms": "'Belum' ialah まだ + 〜ていない: まだ届いていません. まだ届きませんでした mencampurkan 'belum' dengan masa lampau yang selesai."
+       },
+       "fix": "マレーシアからの荷物が、まだ届いていないんです。"
+      }
+     ]
+    },
+    {
+     "id": "jdh-l11",
+     "kind": "spot",
+     "band": 3,
+     "context": "Writing to the management company about noise",
+     "options": [
+      {
+       "text": "上の部屋が毎晩12時過ぎまでうるさいだので、眠れません。",
+       "meaning": {
+        "en": "うるさいので = because it is noisy; い-adjectives join ので directly, with no だ.",
+        "ms": "うるさいので = kerana bising; kata sifat い disambung terus dengan ので, tanpa だ."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "い-adjectives take ので directly: うるさいので. Only な-adjectives and nouns add な: 静かなので, 雨なので.",
+        "ms": "Kata sifat い menggunakan ので secara terus: うるさいので. Hanya kata sifat な dan kata nama menambah な: 静かなので, 雨なので."
+       },
+       "fix": "上の部屋が毎晩12時過ぎまでうるさいので、眠れません。"
+      },
+      {
+       "text": "上の部屋が毎晩12時過ぎまでうるさいので、眠れません。",
+       "meaning": {
+        "en": "うるさいので眠れません = it is noisy, so I can't sleep; ので gives the reason.",
+        "ms": "うるさいので眠れません = bising, jadi saya tidak dapat tidur; ので memberi sebab."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "ここ1週間、夜中に上の部屋から大きな音がして、よく眠れていません。",
+       "meaning": {
+        "en": "眠れていません = I haven't been sleeping well; 〜ている for a problem still going on.",
+        "ms": "眠れていません = saya tidak dapat tidur lena kebelakangan ini; 〜ている untuk masalah yang masih berterusan."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jdh-l12",
+     "kind": "pair",
+     "band": 3,
+     "context": "Telling the landlord the microwave that came with the flat has stopped working",
+     "options": [
+      {
+       "text": "備え付けの電子レンジが動かなくなりました。",
+       "meaning": {
+        "en": "電子レンジ = a microwave oven; 備え付け = it came with the flat.",
+        "ms": "電子レンジ = ketuhar gelombang mikro; 備え付け = disediakan bersama rumah."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "備え付けのマイクロウェーブが動かなくなりました。",
+       "meaning": {
+        "en": "電子レンジ = the microwave oven; マイクロウェーブ means the waves themselves, not the appliance.",
+        "ms": "電子レンジ = ketuhar gelombang mikro; マイクロウェーブ bermaksud gelombang itu sendiri, bukan alatnya."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "In Japanese the oven is 電子レンジ, or just レンジ. マイクロウェーブ means the waves themselves, not the appliance.",
+        "ms": "Dalam bahasa Jepun, ketuhar itu ialah 電子レンジ, atau レンジ sahaja. マイクロウェーブ bermaksud gelombang itu sendiri, bukan alatnya."
+       },
+       "fix": "備え付けの電子レンジが動かなくなりました。"
+      }
+     ]
+    },
+    {
+     "id": "jdh-l13",
+     "kind": "slip",
+     "band": 2,
+     "context": "Nadia messages her landlord, Mr Tanaka, early in the morning",
+     "options": [
+      {
+       "text": "田中さん、朝早くにすみません。",
+       "meaning": {
+        "en": "朝早くにすみません = sorry to message so early; a polite first line.",
+        "ms": "朝早くにすみません = maaf menghantar mesej terlalu awal; baris pertama yang sopan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "今朝から、冷蔵庫が動いていないみたいです。",
+       "meaning": {
+        "en": "動いていないみたい = it seems not to be working; みたい softens what you are not sure of.",
+        "ms": "動いていないみたい = nampaknya tidak berfungsi; みたい melembutkan perkara yang anda kurang pasti."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "中の食べ物が、もうぬるいになっています。",
+       "meaning": {
+        "en": "ぬるくなる = become lukewarm; い-adjectives change to 〜く before なる.",
+        "ms": "ぬるくなる = menjadi suam; kata sifat い berubah kepada 〜く sebelum なる."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "Before なる, an い-adjective changes 〜い to 〜く: ぬるくなっています. Only な-adjectives and nouns take に: 静かになる.",
+        "ms": "Sebelum なる, kata sifat い menukar 〜い kepada 〜く: ぬるくなっています. Hanya kata sifat な dan kata nama menggunakan に: 静かになる."
+       },
+       "fix": "中の食べ物が、もうぬるくなっています。"
+      },
+      {
+       "text": "今日、どなたかに見ていただけないでしょうか。",
+       "meaning": {
+        "en": "どなたか = someone (polite); 見ていただけないでしょうか = could someone kindly check it.",
+        "ms": "どなたか = seseorang (sopan); 見ていただけないでしょうか = sudikah seseorang memeriksanya."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Malay menjadi joins any word unchanged: menjadi suam. Japanese い-adjectives change form first: ぬるい → ぬるくなる.",
+      "ms": "Menjadi dalam bahasa Melayu digabung dengan apa-apa perkataan tanpa berubah: menjadi suam. Kata sifat い dalam bahasa Jepun berubah dahulu: ぬるい → ぬるくなる."
+     }
+    },
+    {
+     "id": "jdh-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "Another car is parked in your parking space",
+     "prompt": "自分の駐車スペースに、ほかの車が止まっています。隣の人にどう言いますか。",
+     "options": [
+      {
+       "text": "すみません、この車はお宅のですか。ここ、私のスペースなんですが…。",
+       "meaning": {
+        "en": "なんですが… = it is my space, but…; leaving it unfinished makes it softer.",
+        "ms": "なんですが… = ini tempat saya, tetapi…; membiarkan ayat tergantung menjadikannya lebih lembut."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "お休みのところすみません。お車が私のスペースに止まっているようなので、移動していただけると助かります。",
+       "meaning": {
+        "en": "〜ていただけると助かります = it would help me if you…; a request with no order in it.",
+        "ms": "〜ていただけると助かります = ia akan membantu saya jika anda…; permintaan tanpa nada arahan."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "ここは私のスペースです。車を動かしてください。",
+       "meaning": {
+        "en": "動かしてください = move it (an order); correct, but too direct for a neighbour.",
+        "ms": "動かしてください = alihkan (arahan); betul, tetapi terlalu terus untuk jiran."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Japanese, but it orders a neighbour about. Open with すみません and say it would help: 移動していただけると助かります.",
+        "ms": "Bahasa Jepun yang betul, tetapi ia mengarahkan jiran. Mulakan dengan すみません dan katakan ia membantu: 移動していただけると助かります."
+       },
+       "fix": "すみません、お車が私のスペースに止まっているようなので、移動していただけると助かります。"
+      }
+     ]
+    },
+    {
+     "id": "jdh-l15",
+     "kind": "pair",
+     "band": 2,
+     "context": "Telling a colleague about Suzuki-san, your neighbour",
+     "options": [
+      {
+       "text": "隣に住んでいる鈴木さんは、とても親切です。",
+       "meaning": {
+        "en": "隣に住んでいる鈴木さん = Suzuki-san, who lives next door; the describing part comes before the person.",
+        "ms": "隣に住んでいる鈴木さん = Suzuki-san, yang tinggal di sebelah; bahagian yang menerangkan diletakkan sebelum orang itu."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "鈴木さん隣に住んでいるは、とても親切です。",
+       "meaning": {
+        "en": "隣に住んでいる鈴木さん = in Japanese, 'who lives next door' comes first, then the name.",
+        "ms": "隣に住んでいる鈴木さん = dalam bahasa Jepun, 'yang tinggal di sebelah' datang dahulu, kemudian nama."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "In Japanese the describing part goes before the person: 隣に住んでいる鈴木さん. Malay puts it after: Suzuki-san yang tinggal di sebelah.",
+        "ms": "Dalam bahasa Jepun, bahagian yang menerangkan diletakkan sebelum orang itu: 隣に住んでいる鈴木さん. Bahasa Melayu meletakkannya selepas: Suzuki-san yang tinggal di sebelah."
+       },
+       "fix": "隣に住んでいる鈴木さんは、とても親切です。"
+      }
+     ]
+    },
+    {
+     "id": "jdh-l16",
+     "kind": "spot",
+     "band": 3,
+     "context": "A notice in the lift: the water will be off",
+     "options": [
+      {
+       "text": "木曜日は、9時から5時までに断水します。",
+       "meaning": {
+        "en": "5時まで = until five, the whole time; までに means by five, a deadline.",
+        "ms": "5時まで = sehingga pukul lima, sepanjang masa itu; までに bermaksud sebelum pukul lima, iaitu tarikh akhir."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "For something lasting until a time, use まで: 9時から5時まで断水します. までに is a deadline: 5時までに出してください.",
+        "ms": "Untuk sesuatu yang berterusan hingga satu masa, gunakan まで: 9時から5時まで断水します. までに ialah tarikh akhir: 5時までに出してください."
+       },
+       "fix": "木曜日は、9時から5時まで断水します。"
+      },
+      {
+       "text": "木曜日は、9時から5時まで断水です。",
+       "meaning": {
+        "en": "断水 = the water is cut off; 〜から〜まで = from… until….",
+        "ms": "断水 = bekalan air dipotong; 〜から〜まで = dari… hingga…."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "木曜日は、9時から5時まで水が使えないそうです。",
+       "meaning": {
+        "en": "〜そうです = I hear that…; you pass on what the notice says.",
+        "ms": "〜そうです = dengarnya…; anda menyampaikan apa yang dinyatakan dalam notis."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jdh-l17",
+     "kind": "pair",
+     "band": 3,
+     "context": "The drain still smells after the contractor's visit",
+     "options": [
+      {
+       "text": "申し訳ないんですが、排水口のにおいがまだ取れないんです。もう一度見ていただけないでしょうか。",
+       "meaning": {
+        "en": "まだ取れない = still hasn't gone; 申し訳ないんですが softens the complaint.",
+        "ms": "まだ取れない = masih belum hilang; 申し訳ないんですが melembutkan aduan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "においがまだあります。業者さんは何も直していません。",
+       "meaning": {
+        "en": "何も直していません = fixed nothing; correct, but it blames the contractor.",
+        "ms": "何も直していません = tiada apa yang dibaiki; betul, tetapi ia menyalahkan kontraktor."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Japanese, but it accuses them. Apologise, describe the problem and ask: もう一度見ていただけないでしょうか.",
+        "ms": "Bahasa Jepun yang betul, tetapi ia menuduh mereka. Minta maaf, terangkan masalah dan minta: もう一度見ていただけないでしょうか."
+       },
+       "fix": "申し訳ないんですが、においがまだ取れないので、もう一度見ていただけないでしょうか。"
+      }
+     ]
+    },
+    {
+     "id": "jdh-l18",
+     "kind": "slip",
+     "band": 3,
+     "context": "Nadia writes to the management company about the entrance lights",
+     "options": [
+      {
+       "text": "グリーンハイツ管理会社 ご担当者様",
+       "meaning": {
+        "en": "ご担当者様 = to the person in charge; the opening when you don't know a name.",
+        "ms": "ご担当者様 = kepada pegawai yang bertanggungjawab; pembukaan apabila anda tidak tahu nama."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "エントランスの照明の件でご連絡いたします。",
+       "meaning": {
+        "en": "〜の件でご連絡いたします = I am writing about…; humble and right for an email.",
+        "ms": "〜の件でご連絡いたします = saya menulis berkenaan…; merendah diri dan sesuai untuk e-mel."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "入り口の蛍光灯が2個切れていて、夜はかなり暗いです。",
+       "meaning": {
+        "en": "2本 = two tubes; long, thin things like tubes and pens take 本.",
+        "ms": "2本 = dua batang; benda panjang dan nipis seperti tiub dan pen menggunakan 本."
+       },
+       "verdict": "wrong",
+       "error": "counter",
+       "note": {
+        "en": "Fluorescent tubes are long and thin, so count them with 本: 蛍光灯が2本切れています.",
+        "ms": "Lampu kalimantang panjang dan nipis, jadi kira dengan 本: 蛍光灯が2本切れています."
+       },
+       "fix": "入り口の蛍光灯が2本切れていて、夜はかなり暗いです。",
+       "review": "個 is sometimes heard for light bulbs; for fluorescent tubes 本 is the standard counter, so 2個 is marked wrong here."
+      },
+      {
+       "text": "いつごろ交換していただけるか、教えていただけますか。",
+       "meaning": {
+        "en": "交換していただける = you will kindly replace them; いつごろ asks for a rough time.",
+        "ms": "交換していただける = anda sudi menggantikannya; いつごろ bertanya anggaran masa."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Malay speakers often reach for buah for any object, so 個 gets used for everything. Japanese counts by shape: long, thin things take 本.",
+      "ms": "Penutur Melayu sering menggunakan buah untuk apa-apa benda, jadi 個 digunakan untuk semuanya. Bahasa Jepun mengira mengikut bentuk: benda panjang dan nipis menggunakan 本."
+     }
+    },
+    {
+     "id": "jdh-l19",
+     "kind": "choice",
+     "band": 4,
+     "context": "Asking the contractor for a price",
+     "prompt": "作業の前に料金を聞きます。どの聞き方が使えますか。",
+     "options": [
+      {
+       "text": "始める前に、値段を教えてもらえますか。",
+       "meaning": {
+        "en": "教えてもらえますか = could you tell me; simple and polite enough.",
+        "ms": "教えてもらえますか = boleh beritahu saya; mudah dan cukup sopan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "作業の前に、見積もりを出していただけますか。",
+       "meaning": {
+        "en": "見積もりを出していただけますか = could you give me a quote; politer than 教えてもらえますか.",
+        "ms": "見積もりを出していただけますか = sudikah anda memberi sebut harga; lebih sopan daripada 教えてもらえますか."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "大家さんにも確認したいので、作業に入る前に、内訳の分かる見積もりをいただけないでしょうか。",
+       "meaning": {
+        "en": "内訳の分かる見積もり = an itemised quote; the reason makes the request easy to accept.",
+        "ms": "内訳の分かる見積もり = sebut harga yang terperinci; sebab yang diberi memudahkan permintaan diterima."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "作業の前に、見積もりを出していただきますか。",
+       "meaning": {
+        "en": "いただけますか = could you (can-form); いただきますか asks if you will receive it.",
+        "ms": "いただけますか = bolehkah (bentuk boleh); いただきますか bertanya sama ada anda akan menerimanya."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "Requests use the can-form: 出していただけますか. いただきますか is not a request and sounds strange.",
+        "ms": "Permintaan menggunakan bentuk boleh: 出していただけますか. いただきますか bukan permintaan dan kedengaran pelik."
+       },
+       "fix": "作業の前に、見積もりを出していただけますか。"
+      }
+     ]
+    },
+    {
+     "id": "jdh-l20",
+     "kind": "pair",
+     "band": 2,
+     "context": "Asking which day burnable rubbish goes out",
+     "options": [
+      {
+       "text": "燃えるゴミは、何曜日に出せばいいですか。",
+       "meaning": {
+        "en": "何曜日に = on which day; days and times take に.",
+        "ms": "何曜日に = pada hari apa; hari dan masa menggunakan に."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "燃えるゴミは、何曜日で出せばいいですか。",
+       "meaning": {
+        "en": "何曜日に = a point in time takes に; で marks a place or a means.",
+        "ms": "何曜日に = titik masa menggunakan に; で menandakan tempat atau cara."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "A day of the week takes に: 何曜日に出せばいいですか. で is for places and means, not times.",
+        "ms": "Hari dalam minggu menggunakan に: 何曜日に出せばいいですか. で untuk tempat dan cara, bukan masa."
+       },
+       "fix": "燃えるゴミは、何曜日に出せばいいですか。"
+      }
+     ]
+    },
+    {
+     "id": "jdh-l21",
+     "kind": "spot",
+     "band": 3,
+     "context": "Telling a neighbour about the lift",
+     "options": [
+      {
+       "text": "点検で、エレベーターが金曜日まで使えるません。",
+       "meaning": {
+        "en": "使えません = can't be used; ません joins the stem 使え-, not 使える.",
+        "ms": "使えません = tidak boleh digunakan; ません disambung pada pangkal 使え-, bukan 使える."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "ません joins the verb stem: 使える → 使えません. Never put ません after the dictionary form.",
+        "ms": "ません disambung pada pangkal kata kerja: 使える → 使えません. Jangan letak ません selepas bentuk kamus."
+       },
+       "fix": "点検で、エレベーターが金曜日まで使えません。"
+      },
+      {
+       "text": "点検で、エレベーターが金曜日まで使えません。",
+       "meaning": {
+        "en": "点検で = because of an inspection; で here gives the reason.",
+        "ms": "点検で = kerana pemeriksaan; で di sini memberi sebab."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "金曜日までエレベーターが点検中なので、しばらく階段を使うしかないですね。",
+       "meaning": {
+        "en": "〜しかない = have no choice but…; 〜ですね invites the neighbour to agree.",
+        "ms": "〜しかない = tiada pilihan selain…; 〜ですね mengajak jiran bersetuju."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jdh-l22",
+     "kind": "pair",
+     "band": 3,
+     "context": "A delivery came while you were out; there is a missed-delivery slip in your letterbox",
+     "options": [
+      {
+       "text": "不在票が入っていたので、荷物の再配達をお願いしたいんですが。",
+       "meaning": {
+        "en": "荷物 = a parcel or package; 再配達 = delivering it again.",
+        "ms": "荷物 = bungkusan atau kiriman; 再配達 = penghantaran semula."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "不在票が入っていたので、パーセルの再配達をお願いしたいんですが。",
+       "meaning": {
+        "en": "荷物 = a parcel; パーセル is not an everyday Japanese word.",
+        "ms": "荷物 = bungkusan; パーセル bukan perkataan harian dalam bahasa Jepun."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "パーセル is not used in everyday Japanese. A parcel is 荷物 (or 小包): 荷物の再配達をお願いしたいんですが.",
+        "ms": "パーセル tidak digunakan dalam bahasa Jepun harian. Bungkusan ialah 荷物 (atau 小包): 荷物の再配達をお願いしたいんですが."
+       },
+       "fix": "不在票が入っていたので、荷物の再配達をお願いしたいんですが。"
+      }
+     ]
+    },
+    {
+     "id": "jdh-l23",
+     "kind": "slip",
+     "band": 2,
+     "context": "Nadia asks Suzuki-san, the neighbour, about recycling",
+     "options": [
+      {
+       "text": "おはようございます。305号室で住んでいるナディアです。",
+       "meaning": {
+        "en": "305号室に住んでいる = live in room 305; 住む takes に, not で.",
+        "ms": "305号室に住んでいる = tinggal di bilik 305; 住む menggunakan に, bukan で."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "住む takes に for where you live: 305号室に住んでいるナディアです.",
+        "ms": "住む menggunakan に untuk tempat anda tinggal: 305号室に住んでいるナディアです."
+       },
+       "fix": "おはようございます。305号室に住んでいるナディアです。"
+      },
+      {
+       "text": "ちょっと聞いてもいいですか。",
+       "meaning": {
+        "en": "聞いてもいいですか = may I ask; a friendly, polite way to start.",
+        "ms": "聞いてもいいですか = boleh saya tanya; cara mesra dan sopan untuk bermula."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "ペットボトルは、何曜日に出せばいいですか。",
+       "meaning": {
+        "en": "出せばいいですか = when should I put them out; asks for advice.",
+        "ms": "出せばいいですか = bila patut saya keluarkan; meminta nasihat."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "ありがとうございます。とても助かります。",
+       "meaning": {
+        "en": "助かります = that really helps; warm thanks for advice.",
+        "ms": "助かります = itu sangat membantu; ucapan terima kasih yang mesra atas nasihat."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Malay di covers both に and で: tinggal di, menunggu di. In Japanese 住む takes に, while actions like 待つ take で.",
+      "ms": "Di dalam bahasa Melayu merangkumi に dan で: tinggal di, menunggu di. Dalam bahasa Jepun, 住む menggunakan に, manakala perbuatan seperti 待つ menggunakan で."
+     }
+    },
+    {
+     "id": "jdh-l24",
+     "kind": "choice",
+     "band": 3,
+     "context": "Suzuki-san asks if a relative can use your parking space for a month",
+     "prompt": "鈴木さんに、駐車スペースを1か月貸してほしいと頼まれました。どの断り方がていねいですか。",
+     "options": [
+      {
+       "text": "すみません、毎日車を使うので、ちょっと難しいです。",
+       "meaning": {
+        "en": "ちょっと難しいです = it's a bit difficult; the usual soft way to say no.",
+        "ms": "ちょっと難しいです = agak sukar; cara biasa yang lembut untuk menolak."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "お役に立ちたいんですが、毎日使っているので…。管理会社に空きがないか聞いてみてはどうでしょうか。",
+       "meaning": {
+        "en": "聞いてみてはどうでしょうか = how about asking; offering another way softens the no.",
+        "ms": "聞いてみてはどうでしょうか = bagaimana kalau bertanya; menawarkan cara lain melembutkan penolakan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "だめです。私のスペースですから。",
+       "meaning": {
+        "en": "だめです = no, not allowed; correct, but too sharp for a neighbour.",
+        "ms": "だめです = tidak boleh; betul, tetapi terlalu tajam untuk jiran."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Japanese, but だめです is a flat refusal. Say sorry, give a reason and soften: すみません、ちょっと難しいです.",
+        "ms": "Bahasa Jepun yang betul, tetapi だめです ialah penolakan mendatar. Minta maaf, beri sebab dan lembutkan: すみません、ちょっと難しいです."
+       },
+       "fix": "すみません、毎日車を使うので、ちょっと難しいです。"
+      }
+     ]
+    },
+    {
+     "id": "jdh-l25",
+     "kind": "pair",
+     "band": 4,
+     "context": "Following up with the management company a week later",
+     "options": [
+      {
+       "text": "先日ご連絡した水漏れの件ですが、その後いかがでしょうか。",
+       "meaning": {
+        "en": "その後いかがでしょうか = how are things since then; a polite chaser that blames no one.",
+        "ms": "その後いかがでしょうか = bagaimana perkembangannya; susulan sopan yang tidak menyalahkan sesiapa."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "なぜまだ水漏れが直っていないんですか。もう1週間です。",
+       "meaning": {
+        "en": "なぜ…んですか = why hasn't…; correct, but it sounds like an accusation.",
+        "ms": "なぜ…んですか = mengapa belum…; betul, tetapi kedengaran seperti tuduhan."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Japanese, but なぜ…んですか sounds like an accusation. Refer to your report and ask: その後いかがでしょうか.",
+        "ms": "Bahasa Jepun yang betul, tetapi なぜ…んですか kedengaran seperti tuduhan. Rujuk laporan anda dan tanya: その後いかがでしょうか."
+       },
+       "fix": "先日ご連絡した水漏れの件ですが、その後いかがでしょうか。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now speak for longer: a call to the management company and a talk with a neighbour. Use the questions as a guide.",
+    "ms": "Sekarang bercakap lebih lama: panggilan kepada syarikat pengurusan dan perbualan dengan jiran. Gunakan soalan sebagai panduan."
+   },
+   "teacher": {
+    "en": "Pair learners: one speaks, the other plays the management company or the neighbour and asks follow-up questions. Swap roles for the second task.",
+    "ms": "Pasangkan pelajar: seorang bercakap, seorang lagi berlakon sebagai syarikat pengurusan atau jiran dan bertanya soalan susulan. Bertukar peranan untuk tugasan kedua."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "jdh-f1",
+     "band": 3,
+     "task": {
+      "en": "Call the management company: your aircon is dripping water onto the floor. Say who you are and what is wrong, say since when, ask for a time and close politely.",
+      "ms": "Telefon syarikat pengurusan: aircon anda menitiskan air ke lantai. Sebut siapa anda dan apa masalahnya, sejak bila, minta masa dan tutup dengan sopan."
+     },
+     "questions": [
+      "どこのだれだと名乗りますか。何が問題ですか。",
+      "いつから、どのくらい続いていますか。",
+      "都合のいい時間を、どう頼みますか。"
+     ],
+     "phrases": [
+      "〜号室の〜と申します。",
+      "〜から水が漏れているんですが。",
+      "〜からずっと〜ています。",
+      "〜ので、〜に来ていただけないでしょうか。",
+      "分かったら教えていただけますか。"
+     ],
+     "models": {
+      "2": "グリーンハイツ305号室のナディアと申します。エアコンから水が漏れているんですが。昨日から床に水が落ちています。明日の午前中に来ていただけますか。よろしくお願いします。",
+      "3": "もしもし、グリーンハイツ305号室のナディアと申します。寝室のエアコンから水が漏れているんですが。おとといからずっと、つけるたびに床に水が落ちていて、だんだん量も増えています。明日は在宅勤務なので、できれば午前中に来ていただけないでしょうか。時間が決まったら教えていただけますか。よろしくお願いします。",
+      "4": "お世話になっております。グリーンハイツ305号室のナディアと申します。寝室のエアコンの件でお電話しました。おとといから、運転するたびに本体から水が垂れてきて、今朝は床に小さな水たまりができていました。念のため、今は使わないようにしています。木曜日でしたら一日在宅しておりますので、その日に業者の方に来ていただくことは可能でしょうか。日時が決まりましたら、メールでご連絡いただけると助かります。お手数をおかけしますが、よろしくお願いいたします。"
+     }
+    },
+    {
+     "id": "jdh-f2",
+     "kind": "spot",
+     "band": 3,
+     "context": "Explaining the aircon leak",
+     "options": [
+      {
+       "text": "エアコンをつけるたびに、床に水がこぼします。",
+       "meaning": {
+        "en": "水がこぼれます = water spills; こぼす needs someone spilling something, with を.",
+        "ms": "水がこぼれます = air tertumpah; こぼす memerlukan orang yang menumpahkan sesuatu, dengan を."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "こぼれる (spill by itself) takes が; こぼす (spill something) takes を. The water spills by itself: 水がこぼれます.",
+        "ms": "こぼれる (tertumpah sendiri) menggunakan が; こぼす (menumpahkan sesuatu) menggunakan を. Air tertumpah sendiri: 水がこぼれます."
+       },
+       "fix": "エアコンをつけるたびに、床に水がこぼれます。"
+      },
+      {
+       "text": "エアコンをつけるたびに、床に水がこぼれます。",
+       "meaning": {
+        "en": "つけるたびに = every time I switch it on; the problem happens each time.",
+        "ms": "つけるたびに = setiap kali saya menghidupkannya; masalah berlaku setiap kali."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "エアコンを使うと、毎回本体から水が垂れてくるんです。",
+       "meaning": {
+        "en": "垂れてくる = drips down towards you; 〜んです explains the problem.",
+        "ms": "垂れてくる = menitis ke bawah; 〜んです menerangkan masalah."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "jdh-f3",
+     "band": 4,
+     "task": {
+      "en": "Talk to your neighbour: smoke from their balcony comes into your flat and onto your washing. Raise it kindly, suggest a fix and keep the relationship good.",
+      "ms": "Bercakap dengan jiran anda: asap dari balkoni mereka masuk ke rumah anda dan ke pakaian yang dijemur. Bangkitkan dengan baik, cadangkan penyelesaian dan kekalkan hubungan baik."
+     },
+     "questions": [
+      "どうやって話を始めますか。",
+      "相手を責めずに、問題をどう伝えますか。",
+      "何を提案して、どうお礼を言いますか。"
+     ],
+     "phrases": [
+      "いつもお世話になっております。",
+      "ちょっと言いにくいんですが、",
+      "〜ので、〜ていただけると助かります。",
+      "もしよろしければ、〜",
+      "お気遣いありがとうございます。"
+     ],
+     "models": {
+      "2": "こんにちは。305号室のナディアです。ちょっと言いにくいんですが、ベランダのタバコの煙が部屋に入ってきます。洗濯物を干しているときは、少し気をつけていただけますか。ありがとうございます。",
+      "3": "こんにちは、隣のナディアです。いつもお世話になっております。ちょっと言いにくいんですが、ベランダでタバコを吸われると、煙がうちの部屋や洗濯物のほうに来てしまうんです。午前中は洗濯物を干していることが多いので、その時間だけでも気をつけていただけると助かります。お願いばかりですみません。",
+      "4": "お休みのところすみません、隣のナディアです。いつもお世話になっております。実は少しご相談がありまして。風向きのせいだと思うんですが、ベランダの煙がうちの寝室や洗濯物のほうに流れてきてしまうことがあるんです。ご自宅でのことなので本当に言いにくいんですが、もしよろしければ、午前中の洗濯物を干している時間だけ、換気扇の下で吸っていただくことは難しいでしょうか。もちろん、私もベランダに出る時間を工夫します。お気を悪くされたら申し訳ありません。"
+     }
+    },
+    {
+     "id": "jdh-f4",
+     "kind": "spot",
+     "band": 2,
+     "context": "You bring your neighbour some Malaysian snacks to say thank you",
+     "options": [
+      {
+       "text": "マレーシアのお菓子です。よかったら、いただいてください。",
+       "meaning": {
+        "en": "召し上がってください = please eat (respectful); いただく is humble, for your own eating.",
+        "ms": "召し上がってください = silakan makan (hormat); いただく merendah diri, untuk anda sendiri makan."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "いただく is humble, for when you eat. For the neighbour's eating, use 召し上がってください, or simply 食べてください.",
+        "ms": "いただく merendah diri, untuk apabila anda makan. Untuk jiran makan, gunakan 召し上がってください, atau 食べてください sahaja."
+       },
+       "fix": "マレーシアのお菓子です。よかったら、召し上がってください。"
+      },
+      {
+       "text": "マレーシアのお菓子です。よかったら、食べてください。",
+       "meaning": {
+        "en": "よかったら = if you like; 食べてください is friendly and fine with a neighbour.",
+        "ms": "よかったら = jika anda suka; 食べてください mesra dan sesuai dengan jiran."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "マレーシアのお菓子なんですが、お口に合えば、召し上がってください。",
+       "meaning": {
+        "en": "お口に合えば = if it suits your taste; 召し上がる is the respectful 'eat'.",
+        "ms": "お口に合えば = jika sesuai dengan selera anda; 召し上がる ialah 'makan' dalam bentuk hormat."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "Look back at today's rules, then do the five-item exit check.",
+    "ms": "Imbas kembali peraturan hari ini, kemudian buat semakan akhir lima soalan."
+   },
+   "teacher": {
+    "en": "Read the five rules aloud together, then run the exit check with no help. Note which items the room gets wrong for next time.",
+    "ms": "Baca lima peraturan bersama-sama dengan kuat, kemudian jalankan semakan akhir tanpa bantuan. Catat item yang banyak salah untuk kelas seterusnya."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "jdh-m2",
+     "title": {
+      "en": "Today's five rules",
+      "ja": "今日の5つのルール",
+      "ms": "Lima peraturan hari ini"
+     },
+     "points": [
+      {
+       "en": "A problem still going on takes 〜ている, and from when takes から: 昨日から漏れています. 'Not yet' is まだ〜ていない.",
+       "ms": "Masalah yang masih berterusan menggunakan 〜ている, dan sejak bila menggunakan から: 昨日から漏れています. 'Belum' ialah まだ〜ていない."
+      },
+      {
+       "en": "Things that happen by themselves take が and the 'happen' verb: 水が止まらない, 水がこぼれる. い-adjectives change: ぬるくなる, うるさいので.",
+       "ms": "Perkara yang berlaku sendiri menggunakan が dan kata kerja 'berlaku': 水が止まらない, 水がこぼれる. Kata sifat い berubah: ぬるくなる, うるさいので."
+      },
+      {
+       "en": "Place and time: 住む and 置く take に, actions like 待つ take で, days take に, and まで is until (までに is by).",
+       "ms": "Tempat dan masa: 住む dan 置く menggunakan に, perbuatan seperti 待つ menggunakan で, hari menggunakan に, dan まで bermaksud hingga (までに bermaksud sebelum)."
+      },
+      {
+       "en": "Katakana traps: a cooker is コンロ (ストーブ is a heater), a socket is コンセント, a microwave is 電子レンジ, a parcel is 荷物.",
+       "ms": "Perangkap katakana: dapur memasak ialah コンロ (ストーブ ialah pemanas), soket ialah コンセント, ketuhar gelombang mikro ialah 電子レンジ, bungkusan ialah 荷物."
+      },
+      {
+       "en": "Ask softly: 〜ていただけないでしょうか, 〜ていただけると助かります. With neighbours, apologise first and give a reason with ので.",
+       "ms": "Minta dengan lembut: 〜ていただけないでしょうか, 〜ていただけると助かります. Dengan jiran, minta maaf dahulu dan beri sebab dengan ので."
+      }
+     ]
+    },
+    {
+     "id": "jdh-e1",
+     "kind": "pair",
+     "band": 2,
+     "context": "Calling the management company about the lift",
+     "options": [
+      {
+       "text": "今朝から、エレベーターが止まっています。",
+       "meaning": {
+        "en": "止まっています = has stopped and still is; from this morning until now.",
+        "ms": "止まっています = sudah berhenti dan masih berhenti; dari pagi tadi hingga sekarang."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "今朝から、エレベーターが止まります。",
+       "meaning": {
+        "en": "止まっています = still stopped now; 止まります means it stops regularly, or will stop.",
+        "ms": "止まっています = masih berhenti sekarang; 止まります bermaksud selalu berhenti, atau akan berhenti."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "From this morning until now is a state: 今朝から止まっています. 止まります sounds like a habit or the future.",
+        "ms": "Dari pagi tadi hingga sekarang ialah keadaan: 今朝から止まっています. 止まります kedengaran seperti tabiat atau masa depan."
+       },
+       "fix": "今朝から、エレベーターが止まっています。"
+      }
+     ]
+    },
+    {
+     "id": "jdh-e2",
+     "kind": "pair",
+     "band": 2,
+     "context": "Telling the contractor about the shower",
+     "options": [
+      {
+       "text": "シャワーのお湯が、なかなか熱くなりません。",
+       "meaning": {
+        "en": "熱くなりません = doesn't get hot; 熱い changes to 熱く before なる.",
+        "ms": "熱くなりません = tidak menjadi panas; 熱い berubah kepada 熱く sebelum なる."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "シャワーのお湯が、なかなか熱いになりません。",
+       "meaning": {
+        "en": "熱くなりません = い-adjectives take 〜く before なる, never 〜いに.",
+        "ms": "熱くなりません = kata sifat い menjadi 〜く sebelum なる, bukan 〜いに."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "An い-adjective changes 〜い to 〜く before なる: 熱くなりません.",
+        "ms": "Kata sifat い menukar 〜い kepada 〜く sebelum なる: 熱くなりません."
+       },
+       "fix": "シャワーのお湯が、なかなか熱くなりません。"
+      }
+     ]
+    },
+    {
+     "id": "jdh-e3",
+     "kind": "choice",
+     "band": 3,
+     "context": "Asking a contractor about the kitchen cooker",
+     "prompt": "業者にキッチンのことを相談します。どの言い方が使えますか。",
+     "options": [
+      {
+       "text": "コンロを新しくしたいです。いくらぐらいかかりますか。",
+       "meaning": {
+        "en": "いくらぐらい = about how much; simple and polite enough.",
+        "ms": "いくらぐらい = kira-kira berapa; mudah dan cukup sopan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "コンロの交換を考えているんですが、だいたいの費用を教えていただけますか。",
+       "meaning": {
+        "en": "考えているんですが = I'm thinking of…; it softly opens the question.",
+        "ms": "考えているんですが = saya sedang memikirkan…; ia membuka soalan dengan lembut."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "ストーブの交換を考えているんですが、だいたいの費用を教えていただけますか。",
+       "meaning": {
+        "en": "コンロ = the cooker; ストーブ is a room heater, so this asks about the wrong thing.",
+        "ms": "コンロ = dapur memasak; ストーブ ialah pemanas bilik, jadi ini bertanya tentang benda yang salah."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "ストーブ is a heater for a room. The cooker in the kitchen is コンロ: コンロの交換を考えているんですが.",
+        "ms": "ストーブ ialah pemanas bilik. Dapur memasak di dapur ialah コンロ: コンロの交換を考えているんですが."
+       },
+       "fix": "コンロの交換を考えているんですが、だいたいの費用を教えていただけますか。"
+      }
+     ]
+    },
+    {
+     "id": "jdh-e4",
+     "kind": "spot",
+     "band": 3,
+     "context": "Your neighbour's dog barks at night",
+     "options": [
+      {
+       "text": "お宅の犬、夜ずっと吠えていますよ。何とかしてください。",
+       "meaning": {
+        "en": "何とかしてください = do something about it; correct, but an order that blames the neighbour.",
+        "ms": "何とかしてください = buatlah sesuatu; betul, tetapi arahan yang menyalahkan jiran."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Japanese, but it blames and orders. Mention it gently and ask: 何かいい方法があれば….",
+        "ms": "Bahasa Jepun yang betul, tetapi ia menyalahkan dan mengarah. Sebut dengan lembut dan tanya: 何かいい方法があれば…."
+       },
+       "fix": "言いにくいんですが、夜、犬の鳴き声がよく聞こえるんです。何かいい方法があれば…。"
+      },
+      {
+       "text": "すみません、夜、犬の鳴き声がよく聞こえるんですが…。",
+       "meaning": {
+        "en": "聞こえるんですが… = I can hear…; saying what you hear blames no one.",
+        "ms": "聞こえるんですが… = saya dapat mendengar…; menyebut apa yang didengar tidak menyalahkan sesiapa."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "言いにくいんですが、夜になるとワンちゃんがよく鳴いているようで…。何かいい方法があればと思いまして。",
+       "meaning": {
+        "en": "ようで… = it seems that…; ワンちゃん is friendly, and the unfinished sentence softens it.",
+        "ms": "ようで… = nampaknya…; ワンちゃん perkataan mesra, dan ayat tergantung melembutkannya."
+       },
+       "verdict": "correct",
+       "band": 4
+      }
+     ]
+    },
+    {
+     "id": "jdh-e5",
+     "kind": "slip",
+     "band": 2,
+     "context": "Nadia messages the management company about a delivery",
+     "options": [
+      {
+       "text": "305号室のナディアです。",
+       "meaning": {
+        "en": "〜号室の〜です = the room number, then your name.",
+        "ms": "〜号室の〜です = nombor bilik, kemudian nama anda."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "明日の2時に、洗濯機新しいが届きます。",
+       "meaning": {
+        "en": "新しい洗濯機 = a new washing machine; the describing word goes before the noun.",
+        "ms": "新しい洗濯機 = mesin basuh baharu; kata yang menerangkan diletakkan sebelum kata nama."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "In Japanese the describing word comes first: 新しい洗濯機が届きます. Malay puts it after: mesin basuh baharu.",
+        "ms": "Dalam bahasa Jepun, kata yang menerangkan datang dahulu: 新しい洗濯機が届きます. Bahasa Melayu meletakkannya selepas: mesin basuh baharu."
+       },
+       "fix": "明日の2時に、新しい洗濯機が届きます。"
+      },
+      {
+       "text": "搬入のとき、エレベーターを使わせていただいてもよろしいでしょうか。",
+       "meaning": {
+        "en": "使わせていただいても = may I be allowed to use; very polite for asking permission.",
+        "ms": "使わせていただいても = bolehkah saya dibenarkan menggunakan; sangat sopan untuk meminta izin."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "よろしくお願いします。",
+       "meaning": {
+        "en": "よろしくお願いします = thank you in advance; the usual closing line.",
+        "ms": "よろしくお願いします = terima kasih terlebih dahulu; baris penutup yang lazim."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Malay puts the describing word after the noun: mesin basuh baharu. Japanese puts it before: 新しい洗濯機.",
+      "ms": "Bahasa Melayu meletakkan kata yang menerangkan selepas kata nama: mesin basuh baharu. Bahasa Jepun meletakkannya sebelum: 新しい洗濯機."
+     }
+    }
+   ]
+  }
+ ]
+}

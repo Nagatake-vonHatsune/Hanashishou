@@ -1,0 +1,1518 @@
+{
+ "id": "ja-daily-health",
+ "group": "daily",
+ "icon": "🩺",
+ "order": 10,
+ "title": {
+  "en": "Health",
+  "ja": "健康",
+  "ms": "Kesihatan"
+ },
+ "summary": {
+  "en": "Japanese at the doctor's in Japan: book at a clinic, describe your symptoms and since when, get medicine at the pharmacy and sort out insurance and sick leave.",
+  "ja": "日本の病院で使う日本語：クリニックを予約し、症状といつからかを説明し、薬局で薬をもらい、保険と病気の休みの手続きをする。",
+  "ms": "Bahasa Jepun di klinik di Jepun: buat temujanji, terangkan simptom dan sejak bila, dapatkan ubat di farmasi dan uruskan insurans serta cuti sakit."
+ },
+ "goal": {
+  "en": "Tell a doctor in Japanese what is wrong and since when, follow the pharmacist's instructions, and ask about insurance and time off clearly and politely.",
+  "ms": "Beritahu doktor dalam bahasa Jepun apa yang tidak kena dan sejak bila, ikut arahan ahli farmasi, dan tanya tentang insurans dan cuti dengan jelas dan sopan."
+ },
+ "stages": [
+  {
+   "id": "warmup",
+   "minutes": 3,
+   "intro": {
+    "en": "Talk about seeing a doctor in Japan. Then two quick pairs and a visit to the doctor with one slip.",
+    "ms": "Bercakap tentang berjumpa doktor di Jepun. Kemudian dua pasangan ayat pantas dan satu lawatan ke doktor yang ada satu kesilapan."
+   },
+   "teacher": {
+    "en": "Ask: what is hardest to say at a Japanese clinic: the symptoms, since when, or the medicine? Note the answers and come back to them at the end.",
+    "ms": "Tanya: apa yang paling sukar disebut di klinik di Jepun: simptom, sejak bila, atau ubat? Catat jawapan dan kembali kepadanya di akhir."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "jdc-w1",
+     "band": 2,
+     "task": {
+      "en": "Seeing a doctor in Japan. Answer the three questions with examples.",
+      "ms": "Berjumpa doktor di Jepun. Jawab tiga soalan dengan contoh."
+     },
+     "questions": [
+      "体の具合が悪いとき、どこに行きますか。クリニックですか、病院ですか。",
+      "マレーシアの病院と、どんなところが違いますか。",
+      "医者に日本語で説明するとき、何が難しいですか。"
+     ],
+     "phrases": [
+      "いつも〜の近くのクリニックに行きます。",
+      "マレーシアと違って、〜。",
+      "マレーシアでは〜。",
+      "〜を説明するのが難しいです。"
+     ],
+     "models": {
+      "2": "いつも駅の近くのクリニックに行きます。マレーシアと違って、保険証が必要です。痛みを日本語で説明するのが難しいです。",
+      "3": "具合が悪いときは、たいてい家の近くの内科に行きます。マレーシアでは会社のパネルクリニックに行っていましたが、日本では保険証を出して、3割だけ払います。一番難しいのは、どんな痛みかを説明することです。",
+      "4": "ちょっとした風邪なら近所の内科で済ませますが、検査が必要なときは紹介状をもらって大きい病院に行きます。マレーシアとの一番の違いは、会社のカードではなく健康保険の仕組みで、窓口では3割を払えばいいことです。今でも苦労するのは、ずきずきするのか、しくしくするのか、痛みの種類を正確に伝えることと、いつから続いているかを言うことです。"
+     }
+    },
+    {
+     "id": "jdc-l01",
+     "kind": "pair",
+     "band": 2,
+     "context": "At the clinic reception: you want to see Dr Hayashi",
+     "options": [
+      {
+       "text": "林先生の診察を予約したいんですが。",
+       "meaning": {
+        "en": "予約したいんですが = I'd like to book; 〜んですが opens a request softly.",
+        "ms": "予約したいんですが = saya ingin membuat temujanji; 〜んですが membuka permintaan dengan lembut."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "林先生のアポを取りたいんですが。",
+       "meaning": {
+        "en": "予約 = a booking at a clinic; アポ is office slang for business meetings.",
+        "ms": "予約 = temujanji di klinik; アポ ialah slanga pejabat untuk mesyuarat perniagaan."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "アポ is for business meetings. At a clinic, a salon or a restaurant, say 予約: 診察を予約したいんですが.",
+        "ms": "アポ untuk mesyuarat perniagaan. Di klinik, salun atau restoran, sebut 予約: 診察を予約したいんですが."
+       },
+       "fix": "林先生の診察を予約したいんですが。",
+       "review": "アポ for a doctor's appointment is heard in very casual speech; at the clinic desk 予約 is the standard, natural word."
+      }
+     ]
+    },
+    {
+     "id": "jdc-l02",
+     "kind": "pair",
+     "band": 2,
+     "context": "The receptionist says the wait is about an hour",
+     "options": [
+      {
+       "text": "すみません、熱が39度あるんですが、少し早く診ていただくことはできませんか。",
+       "meaning": {
+        "en": "診ていただくことはできませんか = could I possibly be seen; a soft request, and the fever is the reason.",
+        "ms": "診ていただくことはできませんか = bolehkah saya diperiksa; permintaan lembut, dan demam itu sebabnya."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "1時間？今すぐ先生に診てほしいです。",
+       "meaning": {
+        "en": "今すぐ診てほしい = I want to be seen now; correct, but a demand on the receptionist.",
+        "ms": "今すぐ診てほしい = saya mahu diperiksa sekarang; betul, tetapi ia mendesak penyambut tetamu."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Japanese, but a demand. Give the reason and ask: 少し早く診ていただくことはできませんか.",
+        "ms": "Bahasa Jepun yang betul, tetapi ia satu tuntutan. Beri sebab dan minta: 少し早く診ていただくことはできませんか."
+       },
+       "fix": "すみません、熱が39度あるんですが、少し早く診ていただくことはできませんか。"
+      }
+     ]
+    },
+    {
+     "id": "jdc-l03",
+     "kind": "slip",
+     "band": 2,
+     "context": "Nadia tells the doctor how she feels",
+     "options": [
+      {
+       "text": "日曜日から熱があります。",
+       "meaning": {
+        "en": "日曜日から熱があります = I've had a fever since Sunday; から marks when it started.",
+        "ms": "日曜日から熱があります = saya demam sejak hari Ahad; から menandakan bila ia bermula."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "せきもひどいです。",
+       "meaning": {
+        "en": "せきもひどい = the cough is bad too; ひどい means severe here.",
+        "ms": "せきもひどい = batuk juga teruk; ひどい bermaksud teruk di sini."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "のどが痛いとてもです。",
+       "meaning": {
+        "en": "とても痛い = very painful; とても goes before the word it makes stronger.",
+        "ms": "とても痛い = sangat sakit; とても diletakkan sebelum perkataan yang dikuatkannya."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "とても comes before the adjective: のどがとても痛いです. Malay can say sakit sangat; Japanese cannot put とても after.",
+        "ms": "とても diletakkan sebelum kata sifat: のどがとても痛いです. Bahasa Melayu boleh menyebut sakit sangat; bahasa Jepun tidak boleh meletakkan とても selepasnya."
+       },
+       "fix": "のどがとても痛いです。"
+      },
+      {
+       "text": "それに、夜よく眠れません。",
+       "meaning": {
+        "en": "よく眠れません = I can't sleep well; 眠れる means 'can sleep'.",
+        "ms": "よく眠れません = saya tidak dapat tidur lena; 眠れる bermaksud 'boleh tidur'."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Malay can put the intensifier after the word: sakit sangat. Japanese とても always comes first: とても痛い.",
+      "ms": "Bahasa Melayu boleh meletakkan penguat selepas perkataan: sakit sangat. とても dalam bahasa Jepun sentiasa datang dahulu: とても痛い."
+     }
+    }
+   ]
+  },
+  {
+   "id": "input",
+   "minutes": 5,
+   "intro": {
+    "en": "Listen to Nadia seeing the doctor. Notice the highlighted phrases, then check what you noticed.",
+    "ms": "Dengar Nadia berjumpa doktor. Perhatikan frasa yang ditonjolkan, kemudian semak apa yang anda perasan."
+   },
+   "teacher": {
+    "en": "Play the visit (P). Ask: how does Nadia say since when she has been ill? What does she ask for at the end?",
+    "ms": "Mainkan lawatan (P). Tanya: bagaimana Nadia menyatakan sejak bila dia sakit? Apa yang dia minta di akhir?"
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "jdc-m1",
+     "title": {
+      "en": "At the doctor's",
+      "ja": "診察で",
+      "ms": "Di klinik doktor"
+     },
+     "lines": [
+      {
+       "speaker": "林先生",
+       "text": "今日はどうされましたか。"
+      },
+      {
+       "speaker": "ナディア",
+       "text": "**月曜日から**のどが**痛くて**、**熱もあります**。"
+      },
+      {
+       "speaker": "林先生",
+       "text": "せきは出ますか。"
+      },
+      {
+       "speaker": "ナディア",
+       "text": "はい、乾いたせきです。**夜になるとひどくなって**、**飲み込むときに痛いんです**。"
+      },
+      {
+       "speaker": "林先生",
+       "text": "薬のアレルギーはありますか。"
+      },
+      {
+       "speaker": "ナディア",
+       "text": "はい、**ペニシリンにアレルギーがあります**。"
+      },
+      {
+       "speaker": "林先生",
+       "text": "分かりました。では、別の薬を出しますね。**1日3回、食後に1錠ずつ飲んでください**。"
+      },
+      {
+       "speaker": "ナディア",
+       "text": "ありがとうございます。あの、**会社に出す診断書を書いていただけますか**。"
+      }
+     ],
+     "points": [
+      {
+       "en": "Since when: から with a state or 〜ている: 月曜日からのどが痛いです。3日前から熱が続いています。",
+       "ms": "Sejak bila: から dengan keadaan atau 〜ている: 月曜日からのどが痛いです。3日前から熱が続いています。"
+      },
+      {
+       "en": "Symptoms: body part + が + adjective: のどが痛い, 熱がある. Join them with 〜くて: 痛くて、熱もあります。",
+       "ms": "Simptom: bahagian badan + が + kata sifat: のどが痛い, 熱がある. Sambungkan dengan 〜くて: 痛くて、熱もあります。"
+      },
+      {
+       "en": "Getting worse: 夜になるとひどくなります。Allergies: ペニシリンにアレルギーがあります。",
+       "ms": "Bertambah teruk: 夜になるとひどくなります。Alahan: ペニシリンにアレルギーがあります。"
+      },
+      {
+       "en": "Instructions: 1日3回、食後に1錠ずつ. Tablets are counted with 錠, times with 回, and medicine is 飲む.",
+       "ms": "Arahan: 1日3回、食後に1錠ずつ. Tablet dikira dengan 錠, kekerapan dengan 回, dan ubat menggunakan 飲む."
+      },
+      {
+       "en": "For work, ask for a 診断書 (medical certificate); Japanese has no 'MC' for this.",
+       "ms": "Untuk kerja, minta 診断書 (sijil perubatan); bahasa Jepun tiada 'MC' untuk ini."
+      }
+     ]
+    },
+    {
+     "id": "jdc-l04",
+     "kind": "choice",
+     "band": 3,
+     "context": "Describing a stomach pain",
+     "prompt": "おなかの痛みを説明します。どの言い方が使えますか。",
+     "options": [
+      {
+       "text": "おなかが痛いです。",
+       "meaning": {
+        "en": "おなかが痛い = my stomach hurts; the part that hurts takes が.",
+        "ms": "おなかが痛い = perut saya sakit; bahagian yang sakit menggunakan が."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "昨日の夜から、おなかがきりきり痛むんです。",
+       "meaning": {
+        "en": "きりきり痛む = a sharp, stabbing pain; 〜んです explains your problem.",
+        "ms": "きりきり痛む = sakit yang tajam dan mencucuk; 〜んです menerangkan masalah anda."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "昨日の夜から、おなかを痛いです。",
+       "meaning": {
+        "en": "おなかが痛い = 痛い is an adjective, so the part that hurts takes が, not を.",
+        "ms": "おなかが痛い = 痛い ialah kata sifat, jadi bahagian yang sakit menggunakan が, bukan を."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "痛い is an adjective, not a verb, so it takes が: おなかが痛いです. を needs an action verb.",
+        "ms": "痛い ialah kata sifat, bukan kata kerja, jadi ia menggunakan が: おなかが痛いです. を memerlukan kata kerja perbuatan."
+       },
+       "fix": "昨日の夜から、おなかが痛いです。"
+      }
+     ]
+    },
+    {
+     "id": "jdc-l05",
+     "kind": "pair",
+     "band": 2,
+     "context": "At the pharmacy",
+     "options": [
+      {
+       "text": "この薬は、1日に何回飲めばいいですか。",
+       "meaning": {
+        "en": "飲む = the verb for taking any medicine, even tablets and powders.",
+        "ms": "飲む = kata kerja untuk mengambil apa-apa ubat, termasuk tablet dan serbuk."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "この薬は、1日に何回食べればいいですか。",
+       "meaning": {
+        "en": "飲む = take (medicine); Malay makan ubat gives 食べる, which sounds like chewing food.",
+        "ms": "飲む = mengambil ubat; makan ubat dalam bahasa Melayu menjadi 食べる, yang kedengaran seperti mengunyah makanan."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "Japanese takes medicine with 飲む, even tablets: 薬を飲む. 食べる is only for food, so 薬を食べる sounds odd.",
+        "ms": "Bahasa Jepun menggunakan 飲む untuk ubat, termasuk tablet: 薬を飲む. 食べる hanya untuk makanan, jadi 薬を食べる kedengaran pelik."
+       },
+       "fix": "この薬は、1日に何回飲めばいいですか。"
+      }
+     ]
+    },
+    {
+     "id": "jdc-l06",
+     "kind": "spot",
+     "band": 2,
+     "context": "Telling the doctor about a food allergy",
+     "options": [
+      {
+       "text": "えびをアレルギーがあります。",
+       "meaning": {
+        "en": "えびに = the thing you react to takes に: えびにアレルギーがある.",
+        "ms": "えびに = benda yang menyebabkan alahan menggunakan に: えびにアレルギーがある."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "The thing you are allergic to takes に: えびにアレルギーがあります. Or join them: えびアレルギーです.",
+        "ms": "Benda yang menyebabkan alahan menggunakan に: えびにアレルギーがあります. Atau gabungkan: えびアレルギーです."
+       },
+       "fix": "えびにアレルギーがあります。"
+      },
+      {
+       "text": "えびにアレルギーがあります。",
+       "meaning": {
+        "en": "アレルギーがある = I have an allergy; に marks what causes it.",
+        "ms": "アレルギーがある = saya ada alahan; に menandakan puncanya."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "甲殻類アレルギーがあるので、えびやかには食べられません。",
+       "meaning": {
+        "en": "甲殻類 = shellfish such as prawns and crabs; the medical word for the group.",
+        "ms": "甲殻類 = krustasea seperti udang dan ketam; istilah perubatan untuk kumpulan itu."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jdc-l07",
+     "kind": "slip",
+     "band": 3,
+     "context": "Nadia calls the clinic",
+     "options": [
+      {
+       "text": "もしもし、明日の診察を予約したいんですが。",
+       "meaning": {
+        "en": "診察 = a doctor's examination; 予約したい = I'd like to book one.",
+        "ms": "診察 = pemeriksaan doktor; 予約したい = saya ingin menempahnya."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "午前中、林先生はいらっしゃいますか。",
+       "meaning": {
+        "en": "いらっしゃいますか = is the doctor in (respectful); right when asking about the doctor.",
+        "ms": "いらっしゃいますか = adakah doktor ada (hormat); sesuai apabila bertanya tentang doktor."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "それから、ひざのエックスレイも撮ってもらいたいんですが。",
+       "meaning": {
+        "en": "レントゲン = an X-ray in Japanese; エックスレイ is not used.",
+        "ms": "レントゲン = X-ray dalam bahasa Jepun; エックスレイ tidak digunakan."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "Japanese calls an X-ray レントゲン (or X線写真). Say: ひざのレントゲンも撮ってもらいたいんですが.",
+        "ms": "Bahasa Jepun memanggil X-ray レントゲン (atau X線写真). Sebut: ひざのレントゲンも撮ってもらいたいんですが."
+       },
+       "fix": "それから、ひざのレントゲンも撮ってもらいたいんですが。"
+      },
+      {
+       "text": "保険証を持っていけばいいですか。",
+       "meaning": {
+        "en": "保険証 = health insurance card; 〜ばいいですか = is that what I should do.",
+        "ms": "保険証 = kad insurans kesihatan; 〜ばいいですか = adakah itu yang perlu saya buat."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Malaysian English says X-ray, so エックスレイ seems natural. Japanese uses the scientist's name instead: レントゲン.",
+      "ms": "Bahasa Inggeris Malaysia menyebut X-ray, jadi エックスレイ kelihatan semula jadi. Bahasa Jepun menggunakan nama saintis itu: レントゲン."
+     }
+    }
+   ]
+  },
+  {
+   "id": "controlled",
+   "minutes": 9,
+   "intro": {
+    "en": "Eighteen short items: the reception desk, the doctor, the pharmacy, insurance and work. Read every explanation, even when you are right.",
+    "ms": "Lapan belas soalan ringkas: kaunter pendaftaran, doktor, farmasi, insurans dan kerja. Baca setiap penerangan, walaupun anda betul."
+   },
+   "teacher": {
+    "en": "Before the items, ask learners to point and say: ここが痛いです。〜から熱があります。Short, clear sentences help most when you are ill.",
+    "ms": "Sebelum soalan, minta pelajar menunjuk dan berkata: ここが痛いです。〜から熱があります。Ayat yang pendek dan jelas paling membantu ketika sakit."
+   },
+   "steps": [
+    {
+     "id": "jdc-l08",
+     "kind": "pair",
+     "band": 2,
+     "context": "The nurse asks how you are",
+     "options": [
+      {
+       "text": "頭が痛くて、何も食べられません。",
+       "meaning": {
+        "en": "痛くて = it hurts, and so…; 〜くて joins a cause to its result.",
+        "ms": "痛くて = sakit, jadi…; 〜くて menyambung sebab dengan akibatnya."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "頭が痛いで、何も食べられません。",
+       "meaning": {
+        "en": "痛くて = the て-form of 痛い; い-adjectives change 〜い to 〜くて.",
+        "ms": "痛くて = bentuk て bagi 痛い; kata sifat い menukar 〜い kepada 〜くて."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "To join an い-adjective to the next part, change 〜い to 〜くて: 頭が痛くて、食べられません. 痛いで is not a form.",
+        "ms": "Untuk menyambung kata sifat い dengan bahagian seterusnya, tukar 〜い kepada 〜くて: 頭が痛くて、食べられません. 痛いで bukan satu bentuk."
+       },
+       "fix": "頭が痛くて、何も食べられません。"
+      }
+     ]
+    },
+    {
+     "id": "jdc-l09",
+     "kind": "choice",
+     "band": 3,
+     "context": "Saying how long it has gone on",
+     "prompt": "いつから具合が悪いか伝えます。どの言い方が使えますか。",
+     "options": [
+      {
+       "text": "3日前から熱があります。",
+       "meaning": {
+        "en": "3日前から = since three days ago; Japanese counts back from today with 前から.",
+        "ms": "3日前から = sejak tiga hari lalu; bahasa Jepun mengira ke belakang dari hari ini dengan 前から."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "金曜日からずっと熱が続いていて、なかなか下がらないんです。",
+       "meaning": {
+        "en": "なかなか下がらない = just won't come down; なかなか + negative means 'not easily'.",
+        "ms": "なかなか下がらない = tidak mahu turun; なかなか + bentuk negatif bermaksud 'tidak mudah'."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "先週から薬を飲みますが、まだ治りません。",
+       "meaning": {
+        "en": "飲んでいます = have been taking it; from last week until now needs 〜ている.",
+        "ms": "飲んでいます = sudah mengambilnya sejak itu; dari minggu lalu hingga sekarang memerlukan 〜ている."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "Something you started earlier and still do takes 〜ている: 先週から薬を飲んでいます. 飲みます sounds like the future.",
+        "ms": "Sesuatu yang bermula dahulu dan masih dilakukan menggunakan 〜ている: 先週から薬を飲んでいます. 飲みます kedengaran seperti masa depan."
+       },
+       "fix": "先週から薬を飲んでいますが、まだ治りません。"
+      }
+     ]
+    },
+    {
+     "id": "jdc-l10",
+     "kind": "pair",
+     "band": 2,
+     "context": "Asking the pharmacist about a side effect",
+     "options": [
+      {
+       "text": "この薬を飲むと、眠くなりますか。",
+       "meaning": {
+        "en": "眠くなる = become sleepy; 眠い changes to 眠く before なる.",
+        "ms": "眠くなる = menjadi mengantuk; 眠い berubah kepada 眠く sebelum なる."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "この薬を飲むと、眠いになりますか。",
+       "meaning": {
+        "en": "眠くなる = い-adjectives change 〜い to 〜く before なる; に is for nouns and な-adjectives.",
+        "ms": "眠くなる = kata sifat い menukar 〜い kepada 〜く sebelum なる; に untuk kata nama dan kata sifat な."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "Before なる, an い-adjective changes 〜い to 〜く: 眠くなります. Only nouns and な-adjectives take に: 元気になる.",
+        "ms": "Sebelum なる, kata sifat い menukar 〜い kepada 〜く: 眠くなります. Hanya kata nama dan kata sifat な menggunakan に: 元気になる."
+       },
+       "fix": "この薬を飲むと、眠くなりますか。"
+      }
+     ]
+    },
+    {
+     "id": "jdc-l11",
+     "kind": "spot",
+     "band": 3,
+     "context": "The doctor asks if the medicine has helped",
+     "options": [
+      {
+       "text": "薬を飲んでも、熱を下がりません。",
+       "meaning": {
+        "en": "熱が下がる = the fever goes down by itself; 下がる takes が, 下げる takes を.",
+        "ms": "熱が下がる = demam turun dengan sendiri; 下がる menggunakan が, 下げる menggunakan を."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "下がる (go down by itself) takes が; 下げる (bring something down) takes を: 熱が下がりません, or 薬で熱を下げる.",
+        "ms": "下がる (turun sendiri) menggunakan が; 下げる (menurunkan sesuatu) menggunakan を: 熱が下がりません, atau 薬で熱を下げる."
+       },
+       "fix": "薬を飲んでも、熱が下がりません。"
+      },
+      {
+       "text": "薬を飲んでも、熱が下がりません。",
+       "meaning": {
+        "en": "〜ても = even though; 熱が下がらない = the fever won't come down.",
+        "ms": "〜ても = walaupun; 熱が下がらない = demam tidak mahu turun."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "解熱剤を飲むと一度は下がるんですが、夜になるとまた上がってしまいます。",
+       "meaning": {
+        "en": "解熱剤 = fever medicine; また上がってしまう = goes up again, which you didn't want.",
+        "ms": "解熱剤 = ubat demam; また上がってしまう = naik semula, sesuatu yang tidak diingini."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jdc-l12",
+     "kind": "pair",
+     "band": 3,
+     "context": "Asking the clinic about your insurance",
+     "options": [
+      {
+       "text": "この治療は、保険がききますか。",
+       "meaning": {
+        "en": "保険がきく = insurance covers it; the usual phrase at a Japanese clinic.",
+        "ms": "保険がきく = insurans menanggungnya; frasa biasa di klinik di Jepun."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "この治療は、保険をききますか。",
+       "meaning": {
+        "en": "保険がきく = the insurance is what works, so it takes が, not を.",
+        "ms": "保険がきく = insurans itu yang berkesan, jadi ia menggunakan が, bukan を."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "In 保険がきく the insurance is the subject, so it takes が: この治療は保険がききますか.",
+        "ms": "Dalam 保険がきく, insurans ialah subjek, jadi ia menggunakan が: この治療は保険がききますか."
+       },
+       "fix": "この治療は、保険がききますか。"
+      }
+     ]
+    },
+    {
+     "id": "jdc-l13",
+     "kind": "slip",
+     "band": 2,
+     "context": "Nadia messages her manager, Mori-kachō",
+     "options": [
+      {
+       "text": "森課長、おはようございます。ナディアです。",
+       "meaning": {
+        "en": "課長 = section manager; with the name, it is how you address your manager.",
+        "ms": "課長 = pengurus bahagian; bersama nama, ia cara memanggil pengurus anda."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "熱が下がらないので、今日はお休みをいただけないでしょうか。",
+       "meaning": {
+        "en": "お休みをいただけないでしょうか = could I take the day off; very polite, right for a manager.",
+        "ms": "お休みをいただけないでしょうか = bolehkah saya bercuti hari ini; sangat sopan, sesuai untuk pengurus."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "病院でMCをもらったら、写真を送ります。",
+       "meaning": {
+        "en": "診断書 = a medical certificate; in Japan, MC means a show's host.",
+        "ms": "診断書 = sijil perubatan; di Jepun, MC bermaksud pengacara rancangan."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "In Japan, MC means a host or emcee. A doctor's certificate is 診断書: 診断書をもらったら、写真を送ります.",
+        "ms": "Di Jepun, MC bermaksud pengacara. Sijil doktor ialah 診断書: 診断書をもらったら、写真を送ります."
+       },
+       "fix": "病院で診断書をもらったら、写真を送ります。"
+      },
+      {
+       "text": "午後は、メールを確認するようにします。",
+       "meaning": {
+        "en": "〜ようにします = I'll make sure to; a promise to try.",
+        "ms": "〜ようにします = saya akan pastikan; janji untuk berusaha."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "In Malaysia, MC is the everyday word for sick leave. In Japan, MC (エムシー) is the host of a show or event.",
+      "ms": "Di Malaysia, MC ialah perkataan harian untuk cuti sakit. Di Jepun, MC (エムシー) ialah pengacara rancangan atau majlis."
+     }
+    },
+    {
+     "id": "jdc-l14",
+     "kind": "choice",
+     "band": 3,
+     "context": "Asking to see a skin specialist",
+     "prompt": "皮膚科で診てもらいたいです。どの聞き方が使えますか。",
+     "options": [
+      {
+       "text": "今週、皮膚科で診てもらえますか。",
+       "meaning": {
+        "en": "皮膚科 = dermatology, the skin clinic; 診てもらえますか = can I be seen.",
+        "ms": "皮膚科 = dermatologi, klinik kulit; 診てもらえますか = bolehkah saya diperiksa."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "皮膚科の先生に診ていただきたいんですが、紹介状は必要ですか。",
+       "meaning": {
+        "en": "紹介状 = a referral letter; some specialists and big hospitals ask for one.",
+        "ms": "紹介状 = surat rujukan; sesetengah pakar dan hospital besar memintanya."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "今週に皮膚科で診てもらえますか。",
+       "meaning": {
+        "en": "今週 = this week; relative times like 今週 and 明日 take no に.",
+        "ms": "今週 = minggu ini; masa relatif seperti 今週 dan 明日 tidak menggunakan に."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "Relative times (今日, 明日, 今週) take no に: 今週、皮膚科で診てもらえますか. Dates and clock times do: 5日に, 3時に.",
+        "ms": "Masa relatif (今日, 明日, 今週) tidak menggunakan に: 今週、皮膚科で診てもらえますか. Tarikh dan waktu jam menggunakannya: 5日に, 3時に."
+       },
+       "fix": "今週、皮膚科で診てもらえますか。",
+       "review": "今週に is sometimes heard in speech (and 今週中に is fine); the standard form drops に after relative times."
+      }
+     ]
+    },
+    {
+     "id": "jdc-l15",
+     "kind": "pair",
+     "band": 2,
+     "context": "Checking the pharmacist's instructions",
+     "options": [
+      {
+       "text": "1回に2錠ですね。",
+       "meaning": {
+        "en": "2錠 = two tablets; tablets are counted with 錠.",
+        "ms": "2錠 = dua biji tablet; tablet dikira dengan 錠."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "1回に2枚ですね。",
+       "meaning": {
+        "en": "2錠 = tablets take 錠; 枚 is for flat things like plasters and masks.",
+        "ms": "2錠 = tablet menggunakan 錠; 枚 untuk benda nipis seperti plaster dan pelitup muka."
+       },
+       "verdict": "wrong",
+       "error": "counter",
+       "note": {
+        "en": "Tablets are counted with 錠 (or つ): 1回に2錠. 枚 is for flat things such as 湿布 and masks.",
+        "ms": "Tablet dikira dengan 錠 (atau つ): 1回に2錠. 枚 untuk benda nipis seperti 湿布 dan pelitup muka."
+       },
+       "fix": "1回に2錠ですね。"
+      }
+     ]
+    },
+    {
+     "id": "jdc-l16",
+     "kind": "spot",
+     "band": 3,
+     "context": "Telling the doctor you have finished the medicine",
+     "options": [
+      {
+       "text": "薬先週もらったは、もう全部飲みました。",
+       "meaning": {
+        "en": "先週もらった薬 = the medicine I got last week; the describing part goes before 薬.",
+        "ms": "先週もらった薬 = ubat yang saya dapat minggu lalu; bahagian yang menerangkan diletakkan sebelum 薬."
+       },
+       "verdict": "wrong",
+       "error": "word_order",
+       "note": {
+        "en": "The describing part comes first: 先週もらった薬は、もう全部飲みました. Malay puts it after: ubat yang saya dapat minggu lalu.",
+        "ms": "Bahagian yang menerangkan datang dahulu: 先週もらった薬は、もう全部飲みました. Bahasa Melayu meletakkannya selepas: ubat yang saya dapat minggu lalu."
+       },
+       "fix": "先週もらった薬は、もう全部飲みました。"
+      },
+      {
+       "text": "先週もらった薬は、もう全部飲みました。",
+       "meaning": {
+        "en": "全部飲みました = I've taken all of it; there is none left.",
+        "ms": "全部飲みました = saya sudah makan semuanya; tiada lagi yang tinggal."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "前回出していただいた薬は飲み切ったんですが、まだせきが残っています。",
+       "meaning": {
+        "en": "飲み切った = finished every dose; 〜切る means to the end.",
+        "ms": "飲み切った = sudah habis semua dos; 〜切る bermaksud hingga habis."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jdc-l17",
+     "kind": "pair",
+     "band": 3,
+     "context": "The doctor suggests antibiotics, but you'd rather not",
+     "options": [
+      {
+       "text": "抗生物質は必要でしょうか。できれば、必要なとき以外は飲みたくないんですが。",
+       "meaning": {
+        "en": "必要でしょうか = is it really needed; asking, not refusing, keeps it polite.",
+        "ms": "必要でしょうか = adakah ia benar-benar perlu; bertanya, bukan menolak, mengekalkan kesopanan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "抗生物質はいりません。ほかの薬をください。",
+       "meaning": {
+        "en": "いりません = I don't want it; correct, but it flatly rejects the doctor's advice.",
+        "ms": "いりません = saya tidak mahu; betul, tetapi ia menolak nasihat doktor secara terus."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Japanese, but it rejects the doctor's advice. Ask first: 抗生物質は必要でしょうか, then give your wish softly.",
+        "ms": "Bahasa Jepun yang betul, tetapi ia menolak nasihat doktor. Tanya dahulu: 抗生物質は必要でしょうか, kemudian nyatakan hasrat anda dengan lembut."
+       },
+       "fix": "抗生物質は必要でしょうか。できれば、必要なとき以外は飲みたくないんですが。"
+      }
+     ]
+    },
+    {
+     "id": "jdc-l18",
+     "kind": "slip",
+     "band": 3,
+     "context": "Nadia's son broke his arm; Nadia tells a colleague",
+     "options": [
+      {
+       "text": "日曜日に、息子が自転車で転んだんです。",
+       "meaning": {
+        "en": "転んだ = fell over; 〜んです gives the background to your news.",
+        "ms": "転んだ = terjatuh; 〜んです memberi latar belakang berita anda."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "それで、腕の骨が折りました。",
+       "meaning": {
+        "en": "骨が折れる = the bone breaks; 折る needs someone doing it, with を.",
+        "ms": "骨が折れる = tulang patah; 折る memerlukan pelaku, dengan を."
+       },
+       "verdict": "wrong",
+       "error": "transitivity",
+       "note": {
+        "en": "折れる (break) takes が; 折る (break something) takes を: 腕の骨が折れました, or 腕の骨を折りました.",
+        "ms": "折れる (patah) menggunakan が; 折る (mematahkan sesuatu) menggunakan を: 腕の骨が折れました, atau 腕の骨を折りました."
+       },
+       "fix": "それで、腕の骨が折れました。"
+      },
+      {
+       "text": "6週間、ギプスをしなければなりません。",
+       "meaning": {
+        "en": "ギプス = a plaster cast; the Japanese word comes from German Gips.",
+        "ms": "ギプス = simen pembalut tulang; perkataan Jepun ini berasal daripada Gips dalam bahasa Jerman."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "元気なんですが、ちょっと退屈しています。",
+       "meaning": {
+        "en": "退屈している = is bored; 〜ている for how he feels these days.",
+        "ms": "退屈している = berasa bosan; 〜ている untuk perasaannya sekarang."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Malay patah works for both: tulang patah and mematahkan. Japanese splits them: 骨が折れる happens, 骨を折る is done.",
+      "ms": "Patah dalam bahasa Melayu boleh untuk kedua-duanya: tulang patah dan mematahkan. Bahasa Jepun memisahkannya: 骨が折れる berlaku sendiri, 骨を折る dilakukan."
+     }
+    },
+    {
+     "id": "jdc-l19",
+     "kind": "choice",
+     "band": 4,
+     "context": "Calling the insurance company about a hospital bill",
+     "prompt": "入院費のことで、保険会社に電話します。どの言い方が使えますか。",
+     "options": [
+      {
+       "text": "この入院費の保険金を請求したいんですが。",
+       "meaning": {
+        "en": "請求する = to claim; 保険金 = the money the insurer pays out.",
+        "ms": "請求する = membuat tuntutan; 保険金 = wang yang dibayar oleh syarikat insurans."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "請求には、どんな書類を提出すればよろしいでしょうか。",
+       "meaning": {
+        "en": "提出すればよろしいでしょうか = what should I submit; よろしい adds politeness.",
+        "ms": "提出すればよろしいでしょうか = apakah yang perlu saya serahkan; よろしい menambah kesopanan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "手術を受ける前に、保険の対象になるかどうか、また上限がいくらか確認させていただけますか。",
+       "meaning": {
+        "en": "対象になるかどうか = whether it is covered; 確認させていただけますか = may I check.",
+        "ms": "対象になるかどうか = sama ada ia ditanggung; 確認させていただけますか = bolehkah saya menyemak."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "請求には、どんな書類を提出なさればいいですか。",
+       "meaning": {
+        "en": "提出すれば = your own action, so no なさる; なさる raises the person acting.",
+        "ms": "提出すれば = perbuatan anda sendiri, jadi tiada なさる; なさる meninggikan pelaku."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "なさる shows respect to the person acting, so never use it for yourself: どんな書類を提出すればいいですか.",
+        "ms": "なさる menunjukkan hormat kepada pelaku, jadi jangan gunakannya untuk diri sendiri: どんな書類を提出すればいいですか."
+       },
+       "fix": "請求には、どんな書類を提出すればいいですか。"
+      }
+     ]
+    },
+    {
+     "id": "jdc-l20",
+     "kind": "pair",
+     "band": 2,
+     "context": "The nurse asks if you have taken anything yet",
+     "options": [
+      {
+       "text": "いいえ、まだ何も飲んでいません。",
+       "meaning": {
+        "en": "まだ飲んでいません = I haven't taken anything yet; 'not yet' is まだ + 〜ていない.",
+        "ms": "まだ飲んでいません = saya belum makan apa-apa ubat; 'belum' ialah まだ + 〜ていない."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "いいえ、まだ何も飲みませんでした。",
+       "meaning": {
+        "en": "まだ飲んでいません = not yet; 飲みませんでした is a finished past, which clashes with まだ.",
+        "ms": "まだ飲んでいません = belum; 飲みませんでした ialah masa lampau yang selesai, bercanggah dengan まだ."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "'Not yet' is まだ + 〜ていない: まだ飲んでいません. Malay belum is not a past tense, so don't use 〜ませんでした.",
+        "ms": "'Belum' ialah まだ + 〜ていない: まだ飲んでいません. Belum dalam bahasa Melayu bukan kala lampau, jadi jangan gunakan 〜ませんでした."
+       },
+       "fix": "いいえ、まだ何も飲んでいません。"
+      }
+     ]
+    },
+    {
+     "id": "jdc-l21",
+     "kind": "spot",
+     "band": 3,
+     "context": "The pharmacist asks if you take any other medicine",
+     "options": [
+      {
+       "text": "今、血圧の薬を飲みます。",
+       "meaning": {
+        "en": "飲んでいます = take regularly these days; 今 + 飲みます sounds like 'I'll take it now'.",
+        "ms": "飲んでいます = mengambilnya secara tetap sekarang; 今 + 飲みます kedengaran seperti 'saya akan makan sekarang'."
+       },
+       "verdict": "wrong",
+       "error": "aspect",
+       "note": {
+        "en": "For medicine you take these days, use 〜ている: 今、血圧の薬を飲んでいます. 今、飲みます means you are about to take it.",
+        "ms": "Untuk ubat yang anda ambil kebelakangan ini, gunakan 〜ている: 今、血圧の薬を飲んでいます. 今、飲みます bermaksud anda akan mengambilnya."
+       },
+       "fix": "今、血圧の薬を飲んでいます。"
+      },
+      {
+       "text": "今、血圧の薬を飲んでいます。",
+       "meaning": {
+        "en": "血圧の薬 = blood pressure medicine; 飲んでいる = take regularly at present.",
+        "ms": "血圧の薬 = ubat darah tinggi; 飲んでいる = mengambilnya secara tetap sekarang."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "ビタミンDのサプリを毎朝飲んでいるくらいで、ほかには特にありません。",
+       "meaning": {
+        "en": "〜くらいで = only that, nothing more; サプリ = a supplement, short for サプリメント.",
+        "ms": "〜くらいで = hanya itu, tiada yang lain; サプリ = makanan tambahan, singkatan サプリメント."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jdc-l22",
+     "kind": "pair",
+     "band": 3,
+     "context": "Telling HR when you will bring the certificate",
+     "options": [
+      {
+       "text": "診断書は、明日お持ちします。",
+       "meaning": {
+        "en": "お持ちします = I'll bring it (humble); right for your own action.",
+        "ms": "お持ちします = saya akan membawanya (merendah diri); sesuai untuk perbuatan sendiri."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "診断書は、明日持っていらっしゃいます。",
+       "meaning": {
+        "en": "お持ちします = I'll bring it; いらっしゃる is respect for others, so it can't describe you.",
+        "ms": "お持ちします = saya akan membawanya; いらっしゃる ialah hormat untuk orang lain, jadi tidak boleh untuk diri sendiri."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "For your own action, use humble forms: お持ちします or 持って参ります. 持っていらっしゃる is respect for someone else.",
+        "ms": "Untuk perbuatan sendiri, gunakan bentuk merendah diri: お持ちします atau 持って参ります. 持っていらっしゃる ialah hormat untuk orang lain."
+       },
+       "fix": "診断書は、明日お持ちします。"
+      }
+     ]
+    },
+    {
+     "id": "jdc-l23",
+     "kind": "slip",
+     "band": 2,
+     "context": "Nadia asks the pharmacist for cough medicine",
+     "options": [
+      {
+       "text": "すみません、せき止めを探しているんですが。",
+       "meaning": {
+        "en": "せき止め = cough medicine; 探しているんですが opens the question softly.",
+        "ms": "せき止め = ubat batuk; 探しているんですが membuka soalan dengan lembut."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "乾いたせきを効く薬はありますか。",
+       "meaning": {
+        "en": "せきに効く = works for a cough; 効く marks what it treats with に.",
+        "ms": "せきに効く = berkesan untuk batuk; 効く menandakan apa yang dirawat dengan に."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "効く takes に for what it treats: 乾いたせきに効く薬はありますか. を needs a verb that acts on something.",
+        "ms": "効く menggunakan に untuk apa yang dirawat: 乾いたせきに効く薬はありますか. を memerlukan kata kerja yang bertindak ke atas sesuatu."
+       },
+       "fix": "乾いたせきに効く薬はありますか。"
+      },
+      {
+       "text": "私と夫の分です。",
+       "meaning": {
+        "en": "〜の分 = the share for someone; enough for me and my husband.",
+        "ms": "〜の分 = bahagian untuk seseorang; cukup untuk saya dan suami."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "豚由来の成分が入っていないものはありますか。",
+       "meaning": {
+        "en": "豚由来 = made from pork; useful when you need halal medicine.",
+        "ms": "豚由来 = berasal daripada babi; berguna apabila anda memerlukan ubat halal."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ],
+     "l1": {
+      "en": "Malay says ubat untuk batuk, with one preposition for everything. Japanese 効く marks what it treats with に: せきに効く.",
+      "ms": "Bahasa Melayu menyebut ubat untuk batuk, dengan satu kata sendi untuk semua. 効く dalam bahasa Jepun menandakan apa yang dirawat dengan に: せきに効く."
+     }
+    },
+    {
+     "id": "jdc-l24",
+     "kind": "choice",
+     "band": 3,
+     "context": "The clinic calls to move your appointment",
+     "prompt": "クリニックから、予約を変えたいという電話です。どの返事が使えますか。",
+     "options": [
+      {
+       "text": "はい、大丈夫です。何時が空いていますか。",
+       "meaning": {
+        "en": "空いています = is free; asks which times are open.",
+        "ms": "空いています = kosong; bertanya waktu yang ada."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "承知しました。できれば、夕方4時以降にしていただけると助かります。",
+       "meaning": {
+        "en": "〜ていただけると助かります = it would help if…; a wish, not a demand.",
+        "ms": "〜ていただけると助かります = ia akan membantu jika…; hasrat, bukan tuntutan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "困ります。予約した時間を守ってください。",
+       "meaning": {
+        "en": "守ってください = keep to it (an order); correct, but it scolds the clinic.",
+        "ms": "守ってください = patuhi (arahan); betul, tetapi ia memarahi klinik."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Japanese, but it scolds the clinic. Accept, then state your wish: 夕方4時以降にしていただけると助かります.",
+        "ms": "Bahasa Jepun yang betul, tetapi ia memarahi klinik. Terima dahulu, kemudian nyatakan hasrat: 夕方4時以降にしていただけると助かります."
+       },
+       "fix": "承知しました。できれば、夕方4時以降にしていただけると助かります。"
+      }
+     ]
+    },
+    {
+     "id": "jdc-l25",
+     "kind": "pair",
+     "band": 4,
+     "context": "The doctor explains your blood test results",
+     "options": [
+      {
+       "text": "すみません、もう少し分かりやすい言葉で説明していただけますか。きちんと理解しておきたいので。",
+       "meaning": {
+        "en": "分かりやすい言葉で = in simpler words; 〜ておきたいので gives your reason.",
+        "ms": "分かりやすい言葉で = dengan perkataan yang lebih mudah; 〜ておきたいので memberi sebab anda."
+       },
+       "verdict": "correct",
+       "band": 4
+      },
+      {
+       "text": "分かりません。簡単な日本語で話してください。",
+       "meaning": {
+        "en": "話してください = an order; correct, but it sounds as if the doctor is at fault.",
+        "ms": "話してください = arahan; betul, tetapi ia seolah-olah menyalahkan doktor."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Japanese, but it blames the doctor. Ask for simpler words and give a reason: きちんと理解しておきたいので.",
+        "ms": "Bahasa Jepun yang betul, tetapi ia menyalahkan doktor. Minta perkataan yang lebih mudah dan beri sebab: きちんと理解しておきたいので."
+       },
+       "fix": "すみません、もう少し分かりやすい言葉で説明していただけますか。きちんと理解しておきたいので。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freer",
+   "minutes": 8,
+   "intro": {
+    "en": "Now speak for longer: a visit to the doctor and a call to your insurance company. Use the questions as a guide.",
+    "ms": "Sekarang bercakap lebih lama: lawatan ke doktor dan panggilan kepada syarikat insurans. Gunakan soalan sebagai panduan."
+   },
+   "teacher": {
+    "en": "Pairs: the doctor asks いつからですか and アレルギーはありますか every time. The patient must answer with から and 〜ている.",
+    "ms": "Berpasangan: doktor bertanya いつからですか dan アレルギーはありますか setiap kali. Pesakit mesti menjawab dengan から dan 〜ている."
+   },
+   "steps": [
+    {
+     "kind": "talk",
+     "id": "jdc-f1",
+     "band": 3,
+     "task": {
+      "en": "See the doctor: you have a headache, a sore throat and a fever. Describe them, say since when, mention an allergy and ask for a 診断書.",
+      "ms": "Berjumpa doktor: anda sakit kepala, sakit tekak dan demam. Terangkan, sebut sejak bila, nyatakan alahan dan minta 診断書."
+     },
+     "questions": [
+      "それぞれの症状を、どう説明しますか。",
+      "いつからかを、どう言いますか。",
+      "アレルギーと仕事のことは、どう伝えますか。"
+     ],
+     "phrases": [
+      "〜から頭が痛くて…",
+      "〜日前から熱が続いています。",
+      "〜にアレルギーがあります。",
+      "夜になるとひどくなります。",
+      "会社に出す診断書をお願いできますか。"
+     ],
+     "models": {
+      "2": "おとといから頭が痛くて、のども痛いです。熱も38度あります。ペニシリンにアレルギーがあります。会社に出す診断書をお願いできますか。",
+      "3": "おとといの夜から頭がずきずき痛くて、昨日からはのども痛くなってきました。熱は38度5分で、なかなか下がりません。ペニシリンにアレルギーがあるので、別の薬をお願いします。それから、会社を2日休むので、診断書を書いていただけますか。",
+      "4": "おとといの夜から頭痛が続いていて、昨日からはつばを飲み込むのもつらいほどのどが痛みます。熱は38度台で、解熱剤を飲むと一時的に下がるものの、夜になるとまた上がってしまいます。ペニシリンにアレルギーがあるので、それ以外の薬でお願いできますか。また、会社に提出する必要があるので、今日と明日の2日分の診断書をいただけると助かります。"
+     }
+    },
+    {
+     "id": "jdc-f2",
+     "kind": "spot",
+     "band": 3,
+     "context": "You didn't catch what the doctor said",
+     "options": [
+      {
+       "text": "すみません、先生、もう一度申していただけますか。",
+       "meaning": {
+        "en": "おっしゃって = say (respectful); 申す is humble, only for your own words.",
+        "ms": "おっしゃって = berkata (hormat); 申す merendah diri, hanya untuk kata-kata sendiri."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "申す lowers the speaker, so it is for your own words. For the doctor, use おっしゃる: もう一度おっしゃっていただけますか.",
+        "ms": "申す merendahkan penutur, jadi ia untuk kata-kata sendiri. Untuk doktor, gunakan おっしゃる: もう一度おっしゃっていただけますか."
+       },
+       "fix": "すみません、先生、もう一度おっしゃっていただけますか。"
+      },
+      {
+       "text": "すみません、もう一度言っていただけますか。",
+       "meaning": {
+        "en": "言っていただけますか = could you say it; 〜ていただけますか is polite enough.",
+        "ms": "言っていただけますか = bolehkah anda sebut; 〜ていただけますか sudah cukup sopan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "すみません、最後のところをもう一度おっしゃっていただけますか。",
+       "meaning": {
+        "en": "最後のところ = the last part; asking for just that part is precise and polite.",
+        "ms": "最後のところ = bahagian akhir; meminta bahagian itu sahaja tepat dan sopan."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "kind": "talk",
+     "id": "jdc-f3",
+     "band": 4,
+     "task": {
+      "en": "Call your insurance company: a hospital stay cost 150,000 yen and you are not sure what is covered. Find out what is covered, how to claim and by when.",
+      "ms": "Telefon syarikat insurans anda: kos tinggal di hospital ialah 150,000 yen dan anda tidak pasti apa yang ditanggung. Ketahui apa yang ditanggung, cara membuat tuntutan dan tarikh akhirnya."
+     },
+     "questions": [
+      "何があって、いくら払ったかを、どう説明しますか。",
+      "何が保障の対象になるか、どう聞きますか。",
+      "手続きと期限を、どう確認しますか。"
+     ],
+     "phrases": [
+      "先日、〜で入院しまして…",
+      "〜は保障の対象になりますか。",
+      "請求には何が必要でしょうか。",
+      "いつまでに提出すればよろしいでしょうか。",
+      "念のため確認させてください。"
+     ],
+     "models": {
+      "2": "先週、5日間入院しました。15万円払いました。これは保険の対象になりますか。請求には何が必要ですか。いつまでに出せばいいですか。",
+      "3": "先週、肺炎で5日間入院しまして、病院に15万円ほど払いました。この入院費は保険の対象になるでしょうか。請求するには、どんな書類が必要ですか。それから、いつまでに提出すればよろしいでしょうか。",
+      "4": "お世話になっております。契約者のナディアと申します。先週、肺炎で5日間入院し、窓口で約15万円を支払いました。入院給付金の対象になるかどうか、また、対象になる場合は1日あたりいくら出るのか教えていただけますか。必要書類と提出期限についても、念のため確認させてください。診断書は病院で書いてもらう必要がありますか。"
+     }
+    },
+    {
+     "id": "jdc-f4",
+     "kind": "spot",
+     "band": 2,
+     "context": "Telling a colleague why you were off yesterday",
+     "options": [
+      {
+       "text": "昨日、病院でドリップをしてもらいました。",
+       "meaning": {
+        "en": "点滴 = an IV drip; ドリップ in Japanese means drip coffee.",
+        "ms": "点滴 = drip (IV); ドリップ dalam bahasa Jepun bermaksud kopi titis."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "In Japanese, ドリップ is drip coffee. A drip at the hospital is 点滴: 病院で点滴を打ってもらいました.",
+        "ms": "Dalam bahasa Jepun, ドリップ ialah kopi titis. Drip di hospital ialah 点滴: 病院で点滴を打ってもらいました."
+       },
+       "fix": "昨日、病院で点滴を打ってもらいました。"
+      },
+      {
+       "text": "昨日、病院で点滴を打ってもらいました。",
+       "meaning": {
+        "en": "点滴を打つ = be put on a drip; 〜てもらう = had it done for me.",
+        "ms": "点滴を打つ = dimasukkan drip; 〜てもらう = dilakukan untuk saya."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "脱水気味だったので、病院で点滴をしてもらったら、だいぶ楽になりました。",
+       "meaning": {
+        "en": "脱水気味 = a bit dehydrated; 〜気味 means slightly, tending to.",
+        "ms": "脱水気味 = agak kekurangan air; 〜気味 bermaksud sedikit, cenderung kepada."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrapup",
+   "minutes": 3,
+   "intro": {
+    "en": "Look back at today's rules, then do the five-item exit check.",
+    "ms": "Lihat semula peraturan hari ini, kemudian buat semakan akhir lima soalan."
+   },
+   "teacher": {
+    "en": "Go back to the answers from the warm-up. Ask each learner for one sentence that solves their problem: a symptom, since when, or the medicine.",
+    "ms": "Kembali kepada jawapan semasa memanaskan badan. Minta setiap pelajar memberi satu ayat yang menyelesaikan masalah mereka: simptom, sejak bila, atau ubat."
+   },
+   "steps": [
+    {
+     "kind": "model",
+     "id": "jdc-m2",
+     "title": {
+      "en": "Today's five rules",
+      "ja": "今日の5つのルール",
+      "ms": "Lima peraturan hari ini"
+     },
+     "points": [
+      {
+       "en": "Since when: から + a state or 〜ている: 月曜日から熱があります, 先週から薬を飲んでいます. 'Not yet' is まだ〜ていません.",
+       "ms": "Sejak bila: から + keadaan atau 〜ている: 月曜日から熱があります, 先週から薬を飲んでいます. 'Belum' ialah まだ〜ていません."
+      },
+      {
+       "en": "Symptoms take が: のどが痛い, 熱が下がらない, 骨が折れた. Allergies and remedies take に: えびにアレルギー, せきに効く.",
+       "ms": "Simptom menggunakan が: のどが痛い, 熱が下がらない, 骨が折れた. Alahan dan ubat menggunakan に: えびにアレルギー, せきに効く."
+      },
+      {
+       "en": "Forms: 痛くて (not 痛いで), 眠くなる (not 眠いになる); とても comes before the adjective: とても痛い.",
+       "ms": "Bentuk: 痛くて (bukan 痛いで), 眠くなる (bukan 眠いになる); とても datang sebelum kata sifat: とても痛い."
+      },
+      {
+       "en": "Medicine is 飲む, never 食べる; tablets are 錠. Clinic words: 予約, 診断書 (not MC), レントゲン, 点滴, ギプス.",
+       "ms": "Ubat ialah 飲む, bukan 食べる; tablet ialah 錠. Perkataan klinik: 予約, 診断書 (bukan MC), レントゲン, 点滴, ギプス."
+      },
+      {
+       "en": "Ask, don't order: 少し早く診ていただくことはできませんか. For the doctor, いらっしゃる and おっしゃる; for yourself, お持ちします.",
+       "ms": "Minta, jangan mengarah: 少し早く診ていただくことはできませんか. Untuk doktor, いらっしゃる dan おっしゃる; untuk diri sendiri, お持ちします."
+      }
+     ]
+    },
+    {
+     "id": "jdc-e1",
+     "kind": "pair",
+     "band": 2,
+     "context": "Describing a sore throat",
+     "options": [
+      {
+       "text": "飲み込むときに、のどが痛いです。",
+       "meaning": {
+        "en": "のどが痛い = my throat hurts; 飲み込むとき = when I swallow.",
+        "ms": "のどが痛い = tekak saya sakit; 飲み込むとき = semasa menelan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "飲み込むときに、のどを痛いです。",
+       "meaning": {
+        "en": "のどが痛い = 痛い is an adjective, so the throat takes が, not を.",
+        "ms": "のどが痛い = 痛い ialah kata sifat, jadi tekak menggunakan が, bukan を."
+       },
+       "verdict": "wrong",
+       "error": "particle",
+       "note": {
+        "en": "痛い is an adjective, so the part that hurts takes が: のどが痛いです.",
+        "ms": "痛い ialah kata sifat, jadi bahagian yang sakit menggunakan が: のどが痛いです."
+       },
+       "fix": "飲み込むときに、のどが痛いです。"
+      }
+     ]
+    },
+    {
+     "id": "jdc-e2",
+     "kind": "pair",
+     "band": 2,
+     "context": "Repeating the pharmacist's instructions",
+     "options": [
+      {
+       "text": "夕食のあとに、2錠飲むんですね。",
+       "meaning": {
+        "en": "飲むんですね = so I take them, right; checking what you heard.",
+        "ms": "飲むんですね = jadi saya perlu makan, betul; menyemak apa yang didengar."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "夕食のあとに、2錠食べるんですね。",
+       "meaning": {
+        "en": "飲む = take (medicine); 食べる is for food, even when the medicine is a tablet.",
+        "ms": "飲む = mengambil ubat; 食べる untuk makanan, walaupun ubat itu tablet."
+       },
+       "verdict": "wrong",
+       "error": "false_friend",
+       "note": {
+        "en": "Medicine always takes 飲む in Japanese, never 食べる (Malay makan ubat): 2錠飲むんですね.",
+        "ms": "Ubat sentiasa menggunakan 飲む dalam bahasa Jepun, bukan 食べる (makan ubat dalam bahasa Melayu): 2錠飲むんですね."
+       },
+       "fix": "夕食のあとに、2錠飲むんですね。"
+      }
+     ]
+    },
+    {
+     "id": "jdc-e3",
+     "kind": "choice",
+     "band": 3,
+     "context": "Telling the doctor about a headache",
+     "prompt": "頭痛について医者に伝えます。どの言い方が使えますか。",
+     "options": [
+      {
+       "text": "今朝から頭が痛いです。",
+       "meaning": {
+        "en": "今朝から = since this morning; the pain started then and goes on now.",
+        "ms": "今朝から = sejak pagi tadi; sakit bermula ketika itu dan masih berterusan."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "今朝から頭痛がひどくて、痛み止めを飲んでも効かないんです。",
+       "meaning": {
+        "en": "痛み止め = a painkiller; 効かない = it doesn't work.",
+        "ms": "痛み止め = ubat tahan sakit; 効かない = tidak berkesan."
+       },
+       "verdict": "correct",
+       "band": 3
+      },
+      {
+       "text": "今朝から頭が痛いで、仕事ができません。",
+       "meaning": {
+        "en": "痛くて = い-adjectives join the next part with 〜くて, not 〜いで.",
+        "ms": "痛くて = kata sifat い disambung dengan 〜くて, bukan 〜いで."
+       },
+       "verdict": "wrong",
+       "error": "conjugation",
+       "note": {
+        "en": "Change 〜い to 〜くて to join an い-adjective: 頭が痛くて、仕事ができません.",
+        "ms": "Tukar 〜い kepada 〜くて untuk menyambung kata sifat い: 頭が痛くて、仕事ができません."
+       },
+       "fix": "今朝から頭が痛くて、仕事ができません。"
+      }
+     ]
+    },
+    {
+     "id": "jdc-e4",
+     "kind": "spot",
+     "band": 3,
+     "context": "The medicine isn't working",
+     "options": [
+      {
+       "text": "この薬は全然効きません。もっと強いのをください。",
+       "meaning": {
+        "en": "全然効きません = it doesn't work at all; correct, but it sounds like a complaint and an order.",
+        "ms": "全然効きません = langsung tidak berkesan; betul, tetapi kedengaran seperti aduan dan arahan."
+       },
+       "verdict": "blunt",
+       "note": {
+        "en": "Correct Japanese, but it complains and orders. Say it softly and ask: ほかの薬はありますか.",
+        "ms": "Bahasa Jepun yang betul, tetapi ia mengadu dan mengarah. Sebut dengan lembut dan tanya: ほかの薬はありますか."
+       },
+       "fix": "この薬があまり効かないんですが、ほかの薬はありますか。"
+      },
+      {
+       "text": "この薬があまり効かないんですが、ほかの薬はありますか。",
+       "meaning": {
+        "en": "あまり効かない = doesn't work very well; softer than 全然.",
+        "ms": "あまり効かない = kurang berkesan; lebih lembut daripada 全然."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "この薬はあまり効いていないようなので、もう少し強いものを試すことはできますか。",
+       "meaning": {
+        "en": "効いていないようなので = it doesn't seem to be working, so; ようだ softens it.",
+        "ms": "効いていないようなので = nampaknya tidak berkesan, jadi; ようだ melembutkannya."
+       },
+       "verdict": "correct",
+       "band": 3
+      }
+     ]
+    },
+    {
+     "id": "jdc-e5",
+     "kind": "slip",
+     "band": 2,
+     "context": "Nadia arrives at a new clinic",
+     "options": [
+      {
+       "text": "おはようございます。10時に予約しているナディアです。",
+       "meaning": {
+        "en": "予約している = have a booking; 〜ている because the booking still stands.",
+        "ms": "予約している = sudah membuat temujanji; 〜ている kerana temujanji itu masih ada."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "こちらは初めてです。",
+       "meaning": {
+        "en": "初めて = the first time; tells the desk you are a new patient.",
+        "ms": "初めて = kali pertama; memberitahu kaunter anda pesakit baharu."
+       },
+       "verdict": "correct",
+       "band": 2
+      },
+      {
+       "text": "林先生は、今日おりますか。",
+       "meaning": {
+        "en": "いらっしゃいますか = is the doctor in (respectful); おる is humble, for your own side only.",
+        "ms": "いらっしゃいますか = adakah doktor ada (hormat); おる merendah diri, hanya untuk pihak sendiri."
+       },
+       "verdict": "wrong",
+       "error": "keigo",
+       "note": {
+        "en": "おる lowers the person, so it is for you or your own side. For the doctor, use いらっしゃる: 林先生は今日いらっしゃいますか.",
+        "ms": "おる merendahkan orang itu, jadi ia untuk anda atau pihak sendiri. Untuk doktor, gunakan いらっしゃる: 林先生は今日いらっしゃいますか."
+       },
+       "fix": "林先生は、今日いらっしゃいますか。"
+      },
+      {
+       "text": "これが保険証です。",
+       "meaning": {
+        "en": "保険証 = health insurance card; hand it over at the desk.",
+        "ms": "保険証 = kad insurans kesihatan; serahkan di kaunter."
+       },
+       "verdict": "correct",
+       "band": 2
+      }
+     ],
+     "l1": {
+      "en": "Malay shows respect with titles like Doktor, and ada stays the same. Japanese changes the verb: the doctor いらっしゃる, you おる.",
+      "ms": "Bahasa Melayu menunjukkan hormat dengan gelaran seperti Doktor, dan ada tidak berubah. Bahasa Jepun menukar kata kerja: doktor いらっしゃる, anda おる."
+     }
+    }
+   ]
+  }
+ ]
+}

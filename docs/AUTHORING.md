@@ -316,6 +316,10 @@ a `lessons/` folder inside each). The formats and checks are the ones above, wit
     `lesson.slip.how.ja` and `lesson.slip.l1.ja`); in a Malay learners' lesson, one a Japanese speaker makes.
   - Japanese in lessons is written normally, without spaces between tiles. Arguable wrong options go to
     `docs/lesson-review-<lang>.csv`.
+  - The Business and Daily life lessons are ported too, as `<lang>-<English id>` (`ms-biz-calls`, `ja-daily-home`,
+    ...), keeping the English lesson's `group` and `order` and no `pack`. Malay learners are a Japanese professional
+    in Malaysia; Japanese learners are a Malaysian at or with a Japanese company (Business) or living in Japan
+    (Daily life), with halal and prayer realities where natural.
 
 The app builds `public/content/focus/<lang>/` (an `index.json` is written even when a language has no packs yet, and
 Focus then says so).
