@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { checkLesson, lessonItems, lessonStats, meaningProblem, normalise, reviewCsv, type LessonStats, type ReviewRow } from '../src/focus/lesson';
 import type { EmailPack, FocusPack, GrammarPack, Lesson, LessonMeta, Text3 } from '../src/focus/types';
+import { hasOptions } from '../src/focus/types';
 
 export interface LessonCheck {
   lessons: Lesson[];
@@ -81,7 +82,7 @@ export function meaningCounts(src: string, lessons: Lesson[]): { where: string; 
   const focusDir = path.join(src, 'focus');
   for (const f of fs.readdirSync(focusDir).filter((x) => x.endsWith('.json') && x !== 'self-check.json').sort()) {
     const p = JSON.parse(fs.readFileSync(path.join(focusDir, f), 'utf8')) as FocusPack;
-    if (p.kind === 'grammar') count(`${p.id} (pack)`, (p as GrammarPack).items.flatMap((it) => (it.type === 'build' ? [] : it.options)));
+    if (p.kind === 'grammar') count(`${p.id} (pack)`, (p as GrammarPack).items.flatMap((it) => (hasOptions(it) ? it.options : [])));
     if (p.kind === 'email') count(`${p.id} (pack)`, (p as EmailPack).emails.flatMap((e) => e.gaps.flatMap((g) => g.options)));
   }
   return out;

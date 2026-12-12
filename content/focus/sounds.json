@@ -1,0 +1,1708 @@
+{
+ "id": "sounds",
+ "kind": "grammar",
+ "icon": "👂",
+ "order": 10,
+ "group": "trouble",
+ "practice": true,
+ "title": {
+  "en": "L, R and TH sounds",
+  "ja": "L・R・THの発音",
+  "ja_en": "Pronunciation of L, R, TH",
+  "ms": "Bunyi L, R dan TH"
+ },
+ "summary": {
+  "en": "Hear the difference (light or right, think or sink) with your device's voice, then say it yourself. Practice only.",
+  "ja": "端末の音声で違い（light か right か、think か sink か）を聞き分け、自分でも言ってみます。練習専用です。",
+  "ja_en": "Hear the difference (light or right, think or sink) with the device's voice, and also try saying it yourself. Practice only.",
+  "ms": "Dengar beza (light atau right, think atau sink) dengan suara peranti, kemudian sebut sendiri. Latihan sahaja."
+ },
+ "topics": {
+  "lr": {
+   "en": "L and R",
+   "ja": "LとR",
+   "ja_en": "L and R",
+   "ms": "L dan R"
+  },
+  "th": {
+   "en": "TH as in think (not S, T or F)",
+   "ja": "think の TH（S・T・Fではなく）",
+   "ja_en": "TH of think (not S, T, F)",
+   "ms": "TH seperti think (bukan S, T atau F)"
+  },
+  "th_voiced": {
+   "en": "TH as in they (not D or Z)",
+   "ja": "they の TH（D・Zではなく）",
+   "ja_en": "TH of they (not D, Z)",
+   "ms": "TH seperti they (bukan D atau Z)"
+  },
+  "mixed": {
+   "en": "L, R and TH in one sentence",
+   "ja": "1つの文でL・R・TH",
+   "ja_en": "L, R, TH in one sentence",
+   "ms": "L, R dan TH dalam satu ayat"
+  }
+ },
+ "items": [
+  {
+   "id": "snd-01",
+   "type": "listen",
+   "band": 2,
+   "topic": "lr",
+   "context": "Spelling a word to a colleague",
+   "options": [
+    {
+     "text": "light",
+     "meaning": {
+      "en": "light = brightness, a lamp, or not heavy",
+      "ja": "light ＝ 光・明かり、または軽い",
+      "ja_en": "light = light/illumination, or light (not heavy)",
+      "ms": "light = cahaya, lampu, atau ringan"
+     },
+     "why": {
+      "en": "L: press the tongue tip on the ridge behind your top teeth and let the sound flow around the sides.",
+      "ja": "L：舌先を上の歯の裏の歯ぐきにしっかりつけ、舌の両側から声を流します。",
+      "ja_en": "L: firmly attach the tongue tip to the gums behind the upper teeth, and let the voice flow from both sides of the tongue.",
+      "ms": "L: tekan hujung lidah pada gusi di belakang gigi atas dan biarkan bunyi mengalir di tepi lidah."
+     }
+    },
+    {
+     "text": "right",
+     "meaning": {
+      "en": "right = correct, or the opposite of left",
+      "ja": "right ＝ 正しい、または右",
+      "ja_en": "right = correct, or right (side)",
+      "ms": "right = betul, atau kanan"
+     },
+     "why": {
+      "en": "R: pull the tongue back so it touches nothing, and round the lips a little. Not the tap of Japanese ら.",
+      "ja": "R：舌をどこにもつけずに奥へ引き、唇を少し丸めます。日本語の「ら」のように弾きません。",
+      "ja_en": "R: pull the tongue back without touching anywhere, and round the lips slightly. Don't flick it like Japanese 'ra'.",
+      "ms": "R: tarik lidah ke belakang tanpa menyentuh apa-apa, dan bulatkan bibir sedikit. Bukan seperti ら dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese has one sound between L and R, so English listeners hear the wrong word. L: tongue tip touches behind the top teeth. R: tongue touches nothing.",
+    "ja": "日本語にはLとRの区別がないため、英語では別の単語に聞こえてしまいます。L は舌先を上の歯の裏につけ、R は舌をどこにもつけません。",
+    "ja_en": "Because Japanese has no distinction between L and R, in English it sounds like a different word. For L, attach the tongue tip behind the upper teeth; for R, the tongue touches nowhere.",
+    "ms": "Bahasa Jepun ada satu bunyi antara L dan R, jadi pendengar Inggeris mendengar perkataan lain. L: hujung lidah menyentuh belakang gigi atas. R: lidah tidak menyentuh apa-apa."
+   }
+  },
+  {
+   "id": "snd-02",
+   "type": "listen",
+   "band": 2,
+   "topic": "lr",
+   "context": "Spelling a word to a colleague",
+   "options": [
+    {
+     "text": "lead",
+     "meaning": {
+      "en": "lead = to guide or be in charge of (a team)",
+      "ja": "lead ＝ 率いる・先導する",
+      "ja_en": "lead = to lead, to guide",
+      "ms": "lead = memimpin atau mengetuai"
+     },
+     "why": {
+      "en": "L: press the tongue tip on the ridge behind your top teeth and let the sound flow around the sides.",
+      "ja": "L：舌先を上の歯の裏の歯ぐきにしっかりつけ、舌の両側から声を流します。",
+      "ja_en": "L: firmly attach the tongue tip to the gums behind the upper teeth, and let the voice flow from both sides of the tongue.",
+      "ms": "L: tekan hujung lidah pada gusi di belakang gigi atas dan biarkan bunyi mengalir di tepi lidah."
+     }
+    },
+    {
+     "text": "read",
+     "meaning": {
+      "en": "read = to look at words and understand them",
+      "ja": "read ＝ 読む",
+      "ja_en": "read = to read",
+      "ms": "read = membaca"
+     },
+     "why": {
+      "en": "R: pull the tongue back so it touches nothing, and round the lips a little. Not the tap of Japanese ら.",
+      "ja": "R：舌をどこにもつけずに奥へ引き、唇を少し丸めます。日本語の「ら」のように弾きません。",
+      "ja_en": "R: pull the tongue back without touching anywhere, and round the lips slightly. Don't flick it like Japanese 'ra'.",
+      "ms": "R: tarik lidah ke belakang tanpa menyentuh apa-apa, dan bulatkan bibir sedikit. Bukan seperti ら dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese has one sound between L and R, so English listeners hear the wrong word. L: tongue tip touches behind the top teeth. R: tongue touches nothing.",
+    "ja": "日本語にはLとRの区別がないため、英語では別の単語に聞こえてしまいます。L は舌先を上の歯の裏につけ、R は舌をどこにもつけません。",
+    "ja_en": "Because Japanese has no distinction between L and R, in English it sounds like a different word. For L, attach the tongue tip behind the upper teeth; for R, the tongue touches nowhere.",
+    "ms": "Bahasa Jepun ada satu bunyi antara L dan R, jadi pendengar Inggeris mendengar perkataan lain. L: hujung lidah menyentuh belakang gigi atas. R: lidah tidak menyentuh apa-apa."
+   }
+  },
+  {
+   "id": "snd-03",
+   "type": "listen",
+   "band": 2,
+   "topic": "lr",
+   "context": "Phone call to a supplier",
+   "options": [
+    {
+     "text": "long",
+     "meaning": {
+      "en": "long = not short, in length or time",
+      "ja": "long ＝ 長い",
+      "ja_en": "long = long",
+      "ms": "long = panjang atau lama"
+     },
+     "why": {
+      "en": "L: press the tongue tip on the ridge behind your top teeth and let the sound flow around the sides.",
+      "ja": "L：舌先を上の歯の裏の歯ぐきにしっかりつけ、舌の両側から声を流します。",
+      "ja_en": "L: firmly attach the tongue tip to the gums behind the upper teeth, and let the voice flow from both sides of the tongue.",
+      "ms": "L: tekan hujung lidah pada gusi di belakang gigi atas dan biarkan bunyi mengalir di tepi lidah."
+     }
+    },
+    {
+     "text": "wrong",
+     "meaning": {
+      "en": "wrong = not correct",
+      "ja": "wrong ＝ まちがった",
+      "ja_en": "wrong = mistaken",
+      "ms": "wrong = salah"
+     },
+     "why": {
+      "en": "R: pull the tongue back so it touches nothing, and round the lips a little. Not the tap of Japanese ら.",
+      "ja": "R：舌をどこにもつけずに奥へ引き、唇を少し丸めます。日本語の「ら」のように弾きません。",
+      "ja_en": "R: pull the tongue back without touching anywhere, and round the lips slightly. Don't flick it like Japanese 'ra'.",
+      "ms": "R: tarik lidah ke belakang tanpa menyentuh apa-apa, dan bulatkan bibir sedikit. Bukan seperti ら dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese has one sound between L and R, so English listeners hear the wrong word. L: tongue tip touches behind the top teeth. R: tongue touches nothing.",
+    "ja": "日本語にはLとRの区別がないため、英語では別の単語に聞こえてしまいます。L は舌先を上の歯の裏につけ、R は舌をどこにもつけません。",
+    "ja_en": "Because Japanese has no distinction between L and R, in English it sounds like a different word. For L, attach the tongue tip behind the upper teeth; for R, the tongue touches nowhere.",
+    "ms": "Bahasa Jepun ada satu bunyi antara L dan R, jadi pendengar Inggeris mendengar perkataan lain. L: hujung lidah menyentuh belakang gigi atas. R: lidah tidak menyentuh apa-apa."
+   }
+  },
+  {
+   "id": "snd-04",
+   "type": "listen",
+   "band": 2,
+   "topic": "lr",
+   "context": "At the office door",
+   "options": [
+    {
+     "text": "lock",
+     "meaning": {
+      "en": "lock = something that keeps a door shut; to shut it with a key",
+      "ja": "lock ＝ 鍵・錠、鍵をかける",
+      "ja_en": "lock = key/lock, to lock",
+      "ms": "lock = kunci, atau mengunci"
+     },
+     "why": {
+      "en": "L: press the tongue tip on the ridge behind your top teeth and let the sound flow around the sides.",
+      "ja": "L：舌先を上の歯の裏の歯ぐきにしっかりつけ、舌の両側から声を流します。",
+      "ja_en": "L: firmly attach the tongue tip to the gums behind the upper teeth, and let the voice flow from both sides of the tongue.",
+      "ms": "L: tekan hujung lidah pada gusi di belakang gigi atas dan biarkan bunyi mengalir di tepi lidah."
+     }
+    },
+    {
+     "text": "rock",
+     "meaning": {
+      "en": "rock = a stone, or a kind of music",
+      "ja": "rock ＝ 岩・石、またはロック音楽",
+      "ja_en": "rock = rock/stone, or rock music",
+      "ms": "rock = batu, atau muzik rock"
+     },
+     "why": {
+      "en": "R: pull the tongue back so it touches nothing, and round the lips a little. Not the tap of Japanese ら.",
+      "ja": "R：舌をどこにもつけずに奥へ引き、唇を少し丸めます。日本語の「ら」のように弾きません。",
+      "ja_en": "R: pull the tongue back without touching anywhere, and round the lips slightly. Don't flick it like Japanese 'ra'.",
+      "ms": "R: tarik lidah ke belakang tanpa menyentuh apa-apa, dan bulatkan bibir sedikit. Bukan seperti ら dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese has one sound between L and R, so English listeners hear the wrong word. L: tongue tip touches behind the top teeth. R: tongue touches nothing.",
+    "ja": "日本語にはLとRの区別がないため、英語では別の単語に聞こえてしまいます。L は舌先を上の歯の裏につけ、R は舌をどこにもつけません。",
+    "ja_en": "Because Japanese has no distinction between L and R, in English it sounds like a different word. For L, attach the tongue tip behind the upper teeth; for R, the tongue touches nowhere.",
+    "ms": "Bahasa Jepun ada satu bunyi antara L dan R, jadi pendengar Inggeris mendengar perkataan lain. L: hujung lidah menyentuh belakang gigi atas. R: lidah tidak menyentuh apa-apa."
+   }
+  },
+  {
+   "id": "snd-05",
+   "type": "listen",
+   "band": 2,
+   "topic": "lr",
+   "context": "Front desk message",
+   "options": [
+    {
+     "text": "collect",
+     "meaning": {
+      "en": "collect = to pick up or gather things",
+      "ja": "collect ＝ 集める・受け取りに行く",
+      "ja_en": "collect = to gather, to go to receive",
+      "ms": "collect = mengumpul atau mengambil"
+     },
+     "why": {
+      "en": "L: press the tongue tip on the ridge behind your top teeth and let the sound flow around the sides.",
+      "ja": "L：舌先を上の歯の裏の歯ぐきにしっかりつけ、舌の両側から声を流します。",
+      "ja_en": "L: firmly attach the tongue tip to the gums behind the upper teeth, and let the voice flow from both sides of the tongue.",
+      "ms": "L: tekan hujung lidah pada gusi di belakang gigi atas dan biarkan bunyi mengalir di tepi lidah."
+     }
+    },
+    {
+     "text": "correct",
+     "meaning": {
+      "en": "correct = right, or to fix mistakes",
+      "ja": "correct ＝ 正しい、まちがいを直す",
+      "ja_en": "correct = correct, to fix mistakes",
+      "ms": "correct = betul, atau membetulkan"
+     },
+     "why": {
+      "en": "R: pull the tongue back so it touches nothing, and round the lips a little. Not the tap of Japanese ら.",
+      "ja": "R：舌をどこにもつけずに奥へ引き、唇を少し丸めます。日本語の「ら」のように弾きません。",
+      "ja_en": "R: pull the tongue back without touching anywhere, and round the lips slightly. Don't flick it like Japanese 'ra'.",
+      "ms": "R: tarik lidah ke belakang tanpa menyentuh apa-apa, dan bulatkan bibir sedikit. Bukan seperti ら dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese has one sound between L and R, so English listeners hear the wrong word. L: tongue tip touches behind the top teeth. R: tongue touches nothing.",
+    "ja": "日本語にはLとRの区別がないため、英語では別の単語に聞こえてしまいます。L は舌先を上の歯の裏につけ、R は舌をどこにもつけません。",
+    "ja_en": "Because Japanese has no distinction between L and R, in English it sounds like a different word. For L, attach the tongue tip behind the upper teeth; for R, the tongue touches nowhere.",
+    "ms": "Bahasa Jepun ada satu bunyi antara L dan R, jadi pendengar Inggeris mendengar perkataan lain. L: hujung lidah menyentuh belakang gigi atas. R: lidah tidak menyentuh apa-apa."
+   }
+  },
+  {
+   "id": "snd-06",
+   "type": "listen",
+   "band": 2,
+   "topic": "th",
+   "context": "Weekly meeting",
+   "options": [
+    {
+     "text": "think",
+     "meaning": {
+      "en": "think = to have an idea or opinion",
+      "ja": "think ＝ 思う・考える",
+      "ja_en": "think = to think, to consider",
+      "ms": "think = berfikir atau rasa"
+     },
+     "why": {
+      "en": "TH as in think: put the tongue tip lightly between your teeth and blow. It is not サ or タ.",
+      "ja": "TH（think）：舌先を軽く上下の歯ではさみ、息を出します。「サ」でも「タ」でもありません。",
+      "ja_en": "TH (think): lightly hold the tongue tip between the upper and lower teeth and let out breath. It is neither 'sa' nor 'ta'.",
+      "ms": "TH seperti think: letak hujung lidah perlahan di antara gigi dan hembus. Bukan サ atau タ."
+     }
+    },
+    {
+     "text": "sink",
+     "meaning": {
+      "en": "sink = to go under water; a basin with a tap",
+      "ja": "sink ＝ 沈む、流し台",
+      "ja_en": "sink = to sink, a sink (basin)",
+      "ms": "sink = tenggelam, atau sinki"
+     },
+     "why": {
+      "en": "S as in sink: tongue behind the teeth, a hiss through closed teeth. The tongue stays out of sight.",
+      "ja": "S（sink）：舌は歯の後ろ。歯を閉じたまま「スー」と息を出し、舌は見えません。",
+      "ja_en": "S (sink): the tongue is behind the teeth. With teeth closed, let out a 'suu' breath; the tongue isn't visible.",
+      "ms": "S seperti sink: lidah di belakang gigi, desis melalui gigi yang rapat. Lidah tidak kelihatan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Katakana writes think as シンク and three as スリー, so TH often comes out as S, T or F. Show the tongue tip between your teeth and blow.",
+    "ja": "カタカナでは think を「シンク」、three を「スリー」と書くので、TH が S・T・F になりがちです。舌先を歯の間に少し出して息を出しましょう。",
+    "ja_en": "In katakana, think is written 'shinku' and three 'surii', so TH tends to become S, T or F. Put the tongue tip out slightly between the teeth and let out breath.",
+    "ms": "Katakana menulis think sebagai シンク dan three sebagai スリー, jadi TH selalu jadi S, T atau F. Tunjukkan hujung lidah di antara gigi dan hembus."
+   }
+  },
+  {
+   "id": "snd-07",
+   "type": "listen",
+   "band": 2,
+   "topic": "th",
+   "context": "Counting boxes in the store room",
+   "options": [
+    {
+     "text": "three",
+     "meaning": {
+      "en": "three = the number 3",
+      "ja": "three ＝ 3（数字）",
+      "ja_en": "three = 3 (number)",
+      "ms": "three = nombor 3"
+     },
+     "why": {
+      "en": "TH as in think: put the tongue tip lightly between your teeth and blow. It is not サ or タ.",
+      "ja": "TH（think）：舌先を軽く上下の歯ではさみ、息を出します。「サ」でも「タ」でもありません。",
+      "ja_en": "TH (think): lightly hold the tongue tip between the upper and lower teeth and let out breath. It is neither 'sa' nor 'ta'.",
+      "ms": "TH seperti think: letak hujung lidah perlahan di antara gigi dan hembus. Bukan サ atau タ."
+     }
+    },
+    {
+     "text": "tree",
+     "meaning": {
+      "en": "tree = a tall plant with a trunk",
+      "ja": "tree ＝ 木",
+      "ja_en": "tree = tree",
+      "ms": "tree = pokok"
+     },
+     "why": {
+      "en": "T as in tree: the tongue taps the ridge behind the top teeth and lets go. No tongue between the teeth.",
+      "ja": "T（tree）：舌先で上の歯ぐきを一瞬はじきます。舌は歯の間に出しません。",
+      "ja_en": "T (tree): flick the upper gums with the tongue tip for an instant. Don't put the tongue between the teeth.",
+      "ms": "T seperti tree: lidah mengetuk gusi di belakang gigi atas lalu dilepaskan. Lidah tidak di antara gigi."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Katakana writes think as シンク and three as スリー, so TH often comes out as S, T or F. Show the tongue tip between your teeth and blow.",
+    "ja": "カタカナでは think を「シンク」、three を「スリー」と書くので、TH が S・T・F になりがちです。舌先を歯の間に少し出して息を出しましょう。",
+    "ja_en": "In katakana, think is written 'shinku' and three 'surii', so TH tends to become S, T or F. Put the tongue tip out slightly between the teeth and let out breath.",
+    "ms": "Katakana menulis think sebagai シンク dan three sebagai スリー, jadi TH selalu jadi S, T atau F. Tunjukkan hujung lidah di antara gigi dan hembus."
+   }
+  },
+  {
+   "id": "snd-08",
+   "type": "listen",
+   "band": 2,
+   "topic": "th",
+   "context": "After a client visit",
+   "options": [
+    {
+     "text": "thank",
+     "meaning": {
+      "en": "thank = to say you are grateful",
+      "ja": "thank ＝ 感謝する",
+      "ja_en": "thank = to be grateful",
+      "ms": "thank = berterima kasih"
+     },
+     "why": {
+      "en": "TH as in think: put the tongue tip lightly between your teeth and blow. It is not サ or タ.",
+      "ja": "TH（think）：舌先を軽く上下の歯ではさみ、息を出します。「サ」でも「タ」でもありません。",
+      "ja_en": "TH (think): lightly hold the tongue tip between the upper and lower teeth and let out breath. It is neither 'sa' nor 'ta'.",
+      "ms": "TH seperti think: letak hujung lidah perlahan di antara gigi dan hembus. Bukan サ atau タ."
+     }
+    },
+    {
+     "text": "sank",
+     "meaning": {
+      "en": "sank = went under water (past of sink)",
+      "ja": "sank ＝ 沈んだ（sink の過去形）",
+      "ja_en": "sank = sank (past of sink)",
+      "ms": "sank = tenggelam (lampau sink)"
+     },
+     "why": {
+      "en": "S as in sink: tongue behind the teeth, a hiss through closed teeth. The tongue stays out of sight.",
+      "ja": "S（sink）：舌は歯の後ろ。歯を閉じたまま「スー」と息を出し、舌は見えません。",
+      "ja_en": "S (sink): the tongue is behind the teeth. With teeth closed, let out a 'suu' breath; the tongue isn't visible.",
+      "ms": "S seperti sink: lidah di belakang gigi, desis melalui gigi yang rapat. Lidah tidak kelihatan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Katakana writes think as シンク and three as スリー, so TH often comes out as S, T or F. Show the tongue tip between your teeth and blow.",
+    "ja": "カタカナでは think を「シンク」、three を「スリー」と書くので、TH が S・T・F になりがちです。舌先を歯の間に少し出して息を出しましょう。",
+    "ja_en": "In katakana, think is written 'shinku' and three 'surii', so TH tends to become S, T or F. Put the tongue tip out slightly between the teeth and let out breath.",
+    "ms": "Katakana menulis think sebagai シンク dan three sebagai スリー, jadi TH selalu jadi S, T atau F. Tunjukkan hujung lidah di antara gigi dan hembus."
+   }
+  },
+  {
+   "id": "snd-09",
+   "type": "listen",
+   "band": 2,
+   "topic": "th_voiced",
+   "context": "Listening to a voicemail",
+   "options": [
+    {
+     "text": "they",
+     "meaning": {
+      "en": "they = those people or things",
+      "ja": "they ＝ 彼ら・それら",
+      "ja_en": "they = they, those",
+      "ms": "they = mereka"
+     },
+     "why": {
+      "en": "TH as in they: tongue tip between the teeth, with voice, so it buzzes. Not ダ or ザ.",
+      "ja": "TH（they）：舌先を歯ではさみ、声を出して震わせます。「ダ」でも「ザ」でもありません。",
+      "ja_en": "TH (they): hold the tongue tip with the teeth, use the voice and make it vibrate. It is neither 'da' nor 'za'.",
+      "ms": "TH seperti they: hujung lidah di antara gigi, dengan suara sehingga berdengung. Bukan ダ atau ザ."
+     }
+    },
+    {
+     "text": "day",
+     "meaning": {
+      "en": "day = 24 hours, or the time when it is light",
+      "ja": "day ＝ 日・昼間",
+      "ja_en": "day = day, daytime",
+      "ms": "day = hari atau siang"
+     },
+     "why": {
+      "en": "D as in day: the tongue taps the ridge behind the top teeth, with voice. No tongue between the teeth.",
+      "ja": "D（day）：声を出しながら舌先で上の歯ぐきをはじきます。舌は歯の間に出しません。",
+      "ja_en": "D (day): while using the voice, flick the upper gums with the tongue tip. Don't put the tongue between the teeth.",
+      "ms": "D seperti day: lidah mengetuk gusi di belakang gigi atas, dengan suara. Lidah tidak di antara gigi."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The TH in they, then and breathe has voice. Katakana gives it ザ or ダ, which English hears as Z or D. Tongue between the teeth, and let it buzz.",
+    "ja": "they, then, breathe の TH は声を出す音です。カタカナでは「ザ」や「ダ」になり、英語では Z や D に聞こえます。舌を歯の間に出して震わせましょう。",
+    "ja_en": "The TH of they, then, breathe is a voiced sound. In katakana it becomes 'za' or 'da', and in English it sounds like Z or D. Put the tongue between the teeth and vibrate.",
+    "ms": "TH dalam they, then dan breathe bersuara. Katakana menulisnya ザ atau ダ, yang didengar sebagai Z atau D. Lidah di antara gigi, dan biar ia berdengung."
+   }
+  },
+  {
+   "id": "snd-10",
+   "type": "listen",
+   "band": 2,
+   "topic": "th_voiced",
+   "context": "Listening to a voicemail",
+   "options": [
+    {
+     "text": "then",
+     "meaning": {
+      "en": "then = at that time, or next",
+      "ja": "then ＝ そのとき、それから",
+      "ja_en": "then = at that time, after that",
+      "ms": "then = ketika itu, atau kemudian"
+     },
+     "why": {
+      "en": "TH as in they: tongue tip between the teeth, with voice, so it buzzes. Not ダ or ザ.",
+      "ja": "TH（they）：舌先を歯ではさみ、声を出して震わせます。「ダ」でも「ザ」でもありません。",
+      "ja_en": "TH (they): hold the tongue tip with the teeth, use the voice and make it vibrate. It is neither 'da' nor 'za'.",
+      "ms": "TH seperti they: hujung lidah di antara gigi, dengan suara sehingga berdengung. Bukan ダ atau ザ."
+     }
+    },
+    {
+     "text": "den",
+     "meaning": {
+      "en": "den = an animal's home, or a small quiet room",
+      "ja": "den ＝ 動物の巣穴、小さな部屋",
+      "ja_en": "den = an animal's den, a small room",
+      "ms": "den = sarang haiwan, atau bilik kecil"
+     },
+     "why": {
+      "en": "D as in day: the tongue taps the ridge behind the top teeth, with voice. No tongue between the teeth.",
+      "ja": "D（day）：声を出しながら舌先で上の歯ぐきをはじきます。舌は歯の間に出しません。",
+      "ja_en": "D (day): while using the voice, flick the upper gums with the tongue tip. Don't put the tongue between the teeth.",
+      "ms": "D seperti day: lidah mengetuk gusi di belakang gigi atas, dengan suara. Lidah tidak di antara gigi."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The TH in they, then and breathe has voice. Katakana gives it ザ or ダ, which English hears as Z or D. Tongue between the teeth, and let it buzz.",
+    "ja": "they, then, breathe の TH は声を出す音です。カタカナでは「ザ」や「ダ」になり、英語では Z や D に聞こえます。舌を歯の間に出して震わせましょう。",
+    "ja_en": "The TH of they, then, breathe is a voiced sound. In katakana it becomes 'za' or 'da', and in English it sounds like Z or D. Put the tongue between the teeth and vibrate.",
+    "ms": "TH dalam they, then dan breathe bersuara. Katakana menulisnya ザ atau ダ, yang didengar sebagai Z atau D. Lidah di antara gigi, dan biar ia berdengung."
+   }
+  },
+  {
+   "id": "snd-11",
+   "type": "say",
+   "band": 2,
+   "topic": "th",
+   "context": "Ending a call with a client",
+   "text": "Thank you very much.",
+   "focus": [
+    "Thank"
+   ],
+   "rule": {
+    "en": "Katakana writes think as シンク and three as スリー, so TH often comes out as S, T or F. Show the tongue tip between your teeth and blow.",
+    "ja": "カタカナでは think を「シンク」、three を「スリー」と書くので、TH が S・T・F になりがちです。舌先を歯の間に少し出して息を出しましょう。",
+    "ja_en": "In katakana, think is written 'shinku' and three 'surii', so TH tends to become S, T or F. Put the tongue tip out slightly between the teeth and let out breath.",
+    "ms": "Katakana menulis think sebagai シンク dan three sebagai スリー, jadi TH selalu jadi S, T atau F. Tunjukkan hujung lidah di antara gigi dan hembus."
+   }
+  },
+  {
+   "id": "snd-12",
+   "type": "say",
+   "band": 2,
+   "topic": "lr",
+   "context": "Giving directions to a visitor",
+   "text": "Turn right at the lights.",
+   "focus": [
+    "right",
+    "lights"
+   ],
+   "rule": {
+    "en": "Japanese has one sound between L and R, so English listeners hear the wrong word. L: tongue tip touches behind the top teeth. R: tongue touches nothing.",
+    "ja": "日本語にはLとRの区別がないため、英語では別の単語に聞こえてしまいます。L は舌先を上の歯の裏につけ、R は舌をどこにもつけません。",
+    "ja_en": "Because Japanese has no distinction between L and R, in English it sounds like a different word. For L, attach the tongue tip behind the upper teeth; for R, the tongue touches nowhere.",
+    "ms": "Bahasa Jepun ada satu bunyi antara L dan R, jadi pendengar Inggeris mendengar perkataan lain. L: hujung lidah menyentuh belakang gigi atas. R: lidah tidak menyentuh apa-apa."
+   }
+  },
+  {
+   "id": "snd-13",
+   "type": "say",
+   "band": 2,
+   "topic": "th",
+   "context": "Agreeing in a meeting",
+   "text": "I think so too.",
+   "focus": [
+    "think"
+   ],
+   "rule": {
+    "en": "Katakana writes think as シンク and three as スリー, so TH often comes out as S, T or F. Show the tongue tip between your teeth and blow.",
+    "ja": "カタカナでは think を「シンク」、three を「スリー」と書くので、TH が S・T・F になりがちです。舌先を歯の間に少し出して息を出しましょう。",
+    "ja_en": "In katakana, think is written 'shinku' and three 'surii', so TH tends to become S, T or F. Put the tongue tip out slightly between the teeth and let out breath.",
+    "ms": "Katakana menulis think sebagai シンク dan three sebagai スリー, jadi TH selalu jadi S, T atau F. Tunjukkan hujung lidah di antara gigi dan hembus."
+   }
+  },
+  {
+   "id": "snd-14",
+   "type": "say",
+   "band": 2,
+   "topic": "mixed",
+   "context": "Lift at the office tower",
+   "text": "This is the third floor.",
+   "focus": [
+    "This",
+    "third",
+    "floor"
+   ],
+   "rule": {
+    "en": "Slow down for the marked words: L with the tongue tip up, R with the tongue touching nothing, TH with the tongue between the teeth. Then say the whole sentence at normal speed.",
+    "ja": "印のついた単語はゆっくり：L は舌先を上に、R は舌をどこにもつけず、TH は舌を歯の間に。そのあと文全体をふつうの速さで言いましょう。",
+    "ja_en": "Slowly for the marked words: L with the tongue tip up, R with the tongue touching nowhere, TH with the tongue between the teeth. After that, say the whole sentence at normal speed.",
+    "ms": "Perlahankan perkataan yang ditanda: L dengan hujung lidah ke atas, R tanpa lidah menyentuh apa-apa, TH dengan lidah di antara gigi. Kemudian sebut seluruh ayat pada kelajuan biasa."
+   }
+  },
+  {
+   "id": "snd-15",
+   "type": "say",
+   "band": 2,
+   "topic": "lr",
+   "context": "Morning briefing",
+   "text": "Please read the list.",
+   "focus": [
+    "read",
+    "list"
+   ],
+   "rule": {
+    "en": "Japanese has one sound between L and R, so English listeners hear the wrong word. L: tongue tip touches behind the top teeth. R: tongue touches nothing.",
+    "ja": "日本語にはLとRの区別がないため、英語では別の単語に聞こえてしまいます。L は舌先を上の歯の裏につけ、R は舌をどこにもつけません。",
+    "ja_en": "Because Japanese has no distinction between L and R, in English it sounds like a different word. For L, attach the tongue tip behind the upper teeth; for R, the tongue touches nowhere.",
+    "ms": "Bahasa Jepun ada satu bunyi antara L dan R, jadi pendengar Inggeris mendengar perkataan lain. L: hujung lidah menyentuh belakang gigi atas. R: lidah tidak menyentuh apa-apa."
+   }
+  },
+  {
+   "id": "snd-16",
+   "type": "listen",
+   "band": 3,
+   "topic": "lr",
+   "context": "Asking the receptionist for help",
+   "frame": "Could you ___ the forms from the front desk?",
+   "options": [
+    {
+     "text": "collect",
+     "meaning": {
+      "en": "collect = to pick up or gather things",
+      "ja": "collect ＝ 集める・受け取りに行く",
+      "ja_en": "collect = to gather, to go to receive",
+      "ms": "collect = mengumpul atau mengambil"
+     },
+     "why": {
+      "en": "L: press the tongue tip on the ridge behind your top teeth and let the sound flow around the sides.",
+      "ja": "L：舌先を上の歯の裏の歯ぐきにしっかりつけ、舌の両側から声を流します。",
+      "ja_en": "L: firmly attach the tongue tip to the gums behind the upper teeth, and let the voice flow from both sides of the tongue.",
+      "ms": "L: tekan hujung lidah pada gusi di belakang gigi atas dan biarkan bunyi mengalir di tepi lidah."
+     }
+    },
+    {
+     "text": "correct",
+     "meaning": {
+      "en": "correct = right, or to fix mistakes",
+      "ja": "correct ＝ 正しい、まちがいを直す",
+      "ja_en": "correct = correct, to fix mistakes",
+      "ms": "correct = betul, atau membetulkan"
+     },
+     "why": {
+      "en": "R: pull the tongue back so it touches nothing, and round the lips a little. Not the tap of Japanese ら.",
+      "ja": "R：舌をどこにもつけずに奥へ引き、唇を少し丸めます。日本語の「ら」のように弾きません。",
+      "ja_en": "R: pull the tongue back without touching anywhere, and round the lips slightly. Don't flick it like Japanese 'ra'.",
+      "ms": "R: tarik lidah ke belakang tanpa menyentuh apa-apa, dan bulatkan bibir sedikit. Bukan seperti ら dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese has one sound between L and R, so English listeners hear the wrong word. L: tongue tip touches behind the top teeth. R: tongue touches nothing.",
+    "ja": "日本語にはLとRの区別がないため、英語では別の単語に聞こえてしまいます。L は舌先を上の歯の裏につけ、R は舌をどこにもつけません。",
+    "ja_en": "Because Japanese has no distinction between L and R, in English it sounds like a different word. For L, attach the tongue tip behind the upper teeth; for R, the tongue touches nowhere.",
+    "ms": "Bahasa Jepun ada satu bunyi antara L dan R, jadi pendengar Inggeris mendengar perkataan lain. L: hujung lidah menyentuh belakang gigi atas. R: lidah tidak menyentuh apa-apa."
+   }
+  },
+  {
+   "id": "snd-17",
+   "type": "listen",
+   "band": 3,
+   "topic": "lr",
+   "context": "Setting up the meeting room",
+   "frame": "There's a ___ by the door.",
+   "options": [
+    {
+     "text": "lamp",
+     "meaning": {
+      "en": "lamp = a light you switch on",
+      "ja": "lamp ＝ 電気スタンド・ランプ",
+      "ja_en": "lamp = desk light, lamp",
+      "ms": "lamp = lampu"
+     },
+     "why": {
+      "en": "L: press the tongue tip on the ridge behind your top teeth and let the sound flow around the sides.",
+      "ja": "L：舌先を上の歯の裏の歯ぐきにしっかりつけ、舌の両側から声を流します。",
+      "ja_en": "L: firmly attach the tongue tip to the gums behind the upper teeth, and let the voice flow from both sides of the tongue.",
+      "ms": "L: tekan hujung lidah pada gusi di belakang gigi atas dan biarkan bunyi mengalir di tepi lidah."
+     }
+    },
+    {
+     "text": "ramp",
+     "meaning": {
+      "en": "ramp = a slope, for example for wheelchairs",
+      "ja": "ramp ＝ スロープ（車いす用など）",
+      "ja_en": "ramp = slope (for wheelchairs etc.)",
+      "ms": "ramp = tanjakan, contohnya untuk kerusi roda"
+     },
+     "why": {
+      "en": "R: pull the tongue back so it touches nothing, and round the lips a little. Not the tap of Japanese ら.",
+      "ja": "R：舌をどこにもつけずに奥へ引き、唇を少し丸めます。日本語の「ら」のように弾きません。",
+      "ja_en": "R: pull the tongue back without touching anywhere, and round the lips slightly. Don't flick it like Japanese 'ra'.",
+      "ms": "R: tarik lidah ke belakang tanpa menyentuh apa-apa, dan bulatkan bibir sedikit. Bukan seperti ら dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese has one sound between L and R, so English listeners hear the wrong word. L: tongue tip touches behind the top teeth. R: tongue touches nothing.",
+    "ja": "日本語にはLとRの区別がないため、英語では別の単語に聞こえてしまいます。L は舌先を上の歯の裏につけ、R は舌をどこにもつけません。",
+    "ja_en": "Because Japanese has no distinction between L and R, in English it sounds like a different word. For L, attach the tongue tip behind the upper teeth; for R, the tongue touches nowhere.",
+    "ms": "Bahasa Jepun ada satu bunyi antara L dan R, jadi pendengar Inggeris mendengar perkataan lain. L: hujung lidah menyentuh belakang gigi atas. R: lidah tidak menyentuh apa-apa."
+   }
+  },
+  {
+   "id": "snd-18",
+   "type": "listen",
+   "band": 3,
+   "topic": "lr",
+   "context": "Checking a parcel with a colleague",
+   "frame": "Is this ___?",
+   "options": [
+    {
+     "text": "right",
+     "meaning": {
+      "en": "right = correct, or the opposite of left",
+      "ja": "right ＝ 正しい、または右",
+      "ja_en": "right = correct, or right (side)",
+      "ms": "right = betul, atau kanan"
+     },
+     "why": {
+      "en": "R: pull the tongue back so it touches nothing, and round the lips a little. Not the tap of Japanese ら.",
+      "ja": "R：舌をどこにもつけずに奥へ引き、唇を少し丸めます。日本語の「ら」のように弾きません。",
+      "ja_en": "R: pull the tongue back without touching anywhere, and round the lips slightly. Don't flick it like Japanese 'ra'.",
+      "ms": "R: tarik lidah ke belakang tanpa menyentuh apa-apa, dan bulatkan bibir sedikit. Bukan seperti ら dalam bahasa Jepun."
+     }
+    },
+    {
+     "text": "light",
+     "meaning": {
+      "en": "light = brightness, a lamp, or not heavy",
+      "ja": "light ＝ 光・明かり、または軽い",
+      "ja_en": "light = light/illumination, or light (not heavy)",
+      "ms": "light = cahaya, lampu, atau ringan"
+     },
+     "why": {
+      "en": "L: press the tongue tip on the ridge behind your top teeth and let the sound flow around the sides.",
+      "ja": "L：舌先を上の歯の裏の歯ぐきにしっかりつけ、舌の両側から声を流します。",
+      "ja_en": "L: firmly attach the tongue tip to the gums behind the upper teeth, and let the voice flow from both sides of the tongue.",
+      "ms": "L: tekan hujung lidah pada gusi di belakang gigi atas dan biarkan bunyi mengalir di tepi lidah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese has one sound between L and R, so English listeners hear the wrong word. L: tongue tip touches behind the top teeth. R: tongue touches nothing.",
+    "ja": "日本語にはLとRの区別がないため、英語では別の単語に聞こえてしまいます。L は舌先を上の歯の裏につけ、R は舌をどこにもつけません。",
+    "ja_en": "Because Japanese has no distinction between L and R, in English it sounds like a different word. For L, attach the tongue tip behind the upper teeth; for R, the tongue touches nowhere.",
+    "ms": "Bahasa Jepun ada satu bunyi antara L dan R, jadi pendengar Inggeris mendengar perkataan lain. L: hujung lidah menyentuh belakang gigi atas. R: lidah tidak menyentuh apa-apa."
+   }
+  },
+  {
+   "id": "snd-19",
+   "type": "listen",
+   "band": 3,
+   "topic": "lr",
+   "context": "Notice outside the building",
+   "frame": "Don't walk on the ___.",
+   "options": [
+    {
+     "text": "glass",
+     "meaning": {
+      "en": "glass = the clear material in windows; a cup for drinks",
+      "ja": "glass ＝ ガラス、コップ",
+      "ja_en": "glass = glass (material), a cup",
+      "ms": "glass = kaca, atau gelas"
+     },
+     "why": {
+      "en": "L: press the tongue tip on the ridge behind your top teeth and let the sound flow around the sides.",
+      "ja": "L：舌先を上の歯の裏の歯ぐきにしっかりつけ、舌の両側から声を流します。",
+      "ja_en": "L: firmly attach the tongue tip to the gums behind the upper teeth, and let the voice flow from both sides of the tongue.",
+      "ms": "L: tekan hujung lidah pada gusi di belakang gigi atas dan biarkan bunyi mengalir di tepi lidah."
+     }
+    },
+    {
+     "text": "grass",
+     "meaning": {
+      "en": "grass = the green plant on lawns",
+      "ja": "grass ＝ 草・芝生",
+      "ja_en": "grass = grass, lawn",
+      "ms": "grass = rumput"
+     },
+     "why": {
+      "en": "R: pull the tongue back so it touches nothing, and round the lips a little. Not the tap of Japanese ら.",
+      "ja": "R：舌をどこにもつけずに奥へ引き、唇を少し丸めます。日本語の「ら」のように弾きません。",
+      "ja_en": "R: pull the tongue back without touching anywhere, and round the lips slightly. Don't flick it like Japanese 'ra'.",
+      "ms": "R: tarik lidah ke belakang tanpa menyentuh apa-apa, dan bulatkan bibir sedikit. Bukan seperti ら dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese has one sound between L and R, so English listeners hear the wrong word. L: tongue tip touches behind the top teeth. R: tongue touches nothing.",
+    "ja": "日本語にはLとRの区別がないため、英語では別の単語に聞こえてしまいます。L は舌先を上の歯の裏につけ、R は舌をどこにもつけません。",
+    "ja_en": "Because Japanese has no distinction between L and R, in English it sounds like a different word. For L, attach the tongue tip behind the upper teeth; for R, the tongue touches nowhere.",
+    "ms": "Bahasa Jepun ada satu bunyi antara L dan R, jadi pendengar Inggeris mendengar perkataan lain. L: hujung lidah menyentuh belakang gigi atas. R: lidah tidak menyentuh apa-apa."
+   }
+  },
+  {
+   "id": "snd-20",
+   "type": "listen",
+   "band": 3,
+   "topic": "lr",
+   "context": "Talking about an outdoor event",
+   "frame": "The ___ was huge.",
+   "options": [
+    {
+     "text": "cloud",
+     "meaning": {
+      "en": "cloud = white or grey shape in the sky",
+      "ja": "cloud ＝ 雲",
+      "ja_en": "cloud = cloud",
+      "ms": "cloud = awan"
+     },
+     "why": {
+      "en": "L: press the tongue tip on the ridge behind your top teeth and let the sound flow around the sides.",
+      "ja": "L：舌先を上の歯の裏の歯ぐきにしっかりつけ、舌の両側から声を流します。",
+      "ja_en": "L: firmly attach the tongue tip to the gums behind the upper teeth, and let the voice flow from both sides of the tongue.",
+      "ms": "L: tekan hujung lidah pada gusi di belakang gigi atas dan biarkan bunyi mengalir di tepi lidah."
+     }
+    },
+    {
+     "text": "crowd",
+     "meaning": {
+      "en": "crowd = a large group of people",
+      "ja": "crowd ＝ 人だかり・群衆",
+      "ja_en": "crowd = a crowd of people",
+      "ms": "crowd = orang ramai"
+     },
+     "why": {
+      "en": "R: pull the tongue back so it touches nothing, and round the lips a little. Not the tap of Japanese ら.",
+      "ja": "R：舌をどこにもつけずに奥へ引き、唇を少し丸めます。日本語の「ら」のように弾きません。",
+      "ja_en": "R: pull the tongue back without touching anywhere, and round the lips slightly. Don't flick it like Japanese 'ra'.",
+      "ms": "R: tarik lidah ke belakang tanpa menyentuh apa-apa, dan bulatkan bibir sedikit. Bukan seperti ら dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese has one sound between L and R, so English listeners hear the wrong word. L: tongue tip touches behind the top teeth. R: tongue touches nothing.",
+    "ja": "日本語にはLとRの区別がないため、英語では別の単語に聞こえてしまいます。L は舌先を上の歯の裏につけ、R は舌をどこにもつけません。",
+    "ja_en": "Because Japanese has no distinction between L and R, in English it sounds like a different word. For L, attach the tongue tip behind the upper teeth; for R, the tongue touches nowhere.",
+    "ms": "Bahasa Jepun ada satu bunyi antara L dan R, jadi pendengar Inggeris mendengar perkataan lain. L: hujung lidah menyentuh belakang gigi atas. R: lidah tidak menyentuh apa-apa."
+   }
+  },
+  {
+   "id": "snd-21",
+   "type": "listen",
+   "band": 3,
+   "topic": "th",
+   "context": "Security briefing for visitors",
+   "frame": "Check the ___ first.",
+   "options": [
+    {
+     "text": "path",
+     "meaning": {
+      "en": "path = a narrow way to walk along",
+      "ja": "path ＝ 小道・通り道",
+      "ja_en": "path = a narrow road, a passage",
+      "ms": "path = laluan atau lorong pejalan kaki"
+     },
+     "why": {
+      "en": "TH as in think: put the tongue tip lightly between your teeth and blow. It is not サ or タ.",
+      "ja": "TH（think）：舌先を軽く上下の歯ではさみ、息を出します。「サ」でも「タ」でもありません。",
+      "ja_en": "TH (think): lightly hold the tongue tip between the upper and lower teeth and let out breath. It is neither 'sa' nor 'ta'.",
+      "ms": "TH seperti think: letak hujung lidah perlahan di antara gigi dan hembus. Bukan サ atau タ."
+     }
+    },
+    {
+     "text": "pass",
+     "meaning": {
+      "en": "pass = a card that lets you in",
+      "ja": "pass ＝ 通行証・入館証",
+      "ja_en": "pass = pass, entry permit",
+      "ms": "pass = pas masuk"
+     },
+     "why": {
+      "en": "S as in sink: tongue behind the teeth, a hiss through closed teeth. The tongue stays out of sight.",
+      "ja": "S（sink）：舌は歯の後ろ。歯を閉じたまま「スー」と息を出し、舌は見えません。",
+      "ja_en": "S (sink): the tongue is behind the teeth. With teeth closed, let out a 'suu' breath; the tongue isn't visible.",
+      "ms": "S seperti sink: lidah di belakang gigi, desis melalui gigi yang rapat. Lidah tidak kelihatan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Katakana writes think as シンク and three as スリー, so TH often comes out as S, T or F. Show the tongue tip between your teeth and blow.",
+    "ja": "カタカナでは think を「シンク」、three を「スリー」と書くので、TH が S・T・F になりがちです。舌先を歯の間に少し出して息を出しましょう。",
+    "ja_en": "In katakana, think is written 'shinku' and three 'surii', so TH tends to become S, T or F. Put the tongue tip out slightly between the teeth and let out breath.",
+    "ms": "Katakana menulis think sebagai シンク dan three sebagai スリー, jadi TH selalu jadi S, T atau F. Tunjukkan hujung lidah di antara gigi dan hembus."
+   }
+  },
+  {
+   "id": "snd-22",
+   "type": "listen",
+   "band": 3,
+   "topic": "th",
+   "context": "Choosing a software plan",
+   "frame": "We have ___ options.",
+   "options": [
+    {
+     "text": "three",
+     "meaning": {
+      "en": "three = the number 3",
+      "ja": "three ＝ 3（数字）",
+      "ja_en": "three = 3 (number)",
+      "ms": "three = nombor 3"
+     },
+     "why": {
+      "en": "TH as in think: put the tongue tip lightly between your teeth and blow. It is not サ or タ.",
+      "ja": "TH（think）：舌先を軽く上下の歯ではさみ、息を出します。「サ」でも「タ」でもありません。",
+      "ja_en": "TH (think): lightly hold the tongue tip between the upper and lower teeth and let out breath. It is neither 'sa' nor 'ta'.",
+      "ms": "TH seperti think: letak hujung lidah perlahan di antara gigi dan hembus. Bukan サ atau タ."
+     }
+    },
+    {
+     "text": "free",
+     "meaning": {
+      "en": "free = costing nothing, or not busy",
+      "ja": "free ＝ 無料の、ひまな",
+      "ja_en": "free = free of charge, free (not busy)",
+      "ms": "free = percuma, atau lapang"
+     },
+     "why": {
+      "en": "F as in free: top teeth rest on the lower lip and you blow. The tongue isn't used.",
+      "ja": "F（free）：上の歯を下唇に軽く当てて息を出します。舌は使いません。",
+      "ja_en": "F (free): lightly touch the lower lip with the upper teeth and let out breath. The tongue isn't used.",
+      "ms": "F seperti free: gigi atas di bibir bawah dan hembus. Lidah tidak digunakan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Katakana writes think as シンク and three as スリー, so TH often comes out as S, T or F. Show the tongue tip between your teeth and blow.",
+    "ja": "カタカナでは think を「シンク」、three を「スリー」と書くので、TH が S・T・F になりがちです。舌先を歯の間に少し出して息を出しましょう。",
+    "ja_en": "In katakana, think is written 'shinku' and three 'surii', so TH tends to become S, T or F. Put the tongue tip out slightly between the teeth and let out breath.",
+    "ms": "Katakana menulis think sebagai シンク dan three sebagai スリー, jadi TH selalu jadi S, T atau F. Tunjukkan hujung lidah di antara gigi dan hembus."
+   }
+  },
+  {
+   "id": "snd-23",
+   "type": "listen",
+   "band": 3,
+   "topic": "lr",
+   "context": "Call with the logistics team",
+   "frame": "Can you check the ___?",
+   "options": [
+    {
+     "text": "load",
+     "meaning": {
+      "en": "load = the goods a truck carries",
+      "ja": "load ＝ 積み荷",
+      "ja_en": "load = cargo",
+      "ms": "load = muatan"
+     },
+     "why": {
+      "en": "L: press the tongue tip on the ridge behind your top teeth and let the sound flow around the sides.",
+      "ja": "L：舌先を上の歯の裏の歯ぐきにしっかりつけ、舌の両側から声を流します。",
+      "ja_en": "L: firmly attach the tongue tip to the gums behind the upper teeth, and let the voice flow from both sides of the tongue.",
+      "ms": "L: tekan hujung lidah pada gusi di belakang gigi atas dan biarkan bunyi mengalir di tepi lidah."
+     }
+    },
+    {
+     "text": "road",
+     "meaning": {
+      "en": "road = the way cars drive on",
+      "ja": "road ＝ 道路",
+      "ja_en": "road = road",
+      "ms": "road = jalan raya"
+     },
+     "why": {
+      "en": "R: pull the tongue back so it touches nothing, and round the lips a little. Not the tap of Japanese ら.",
+      "ja": "R：舌をどこにもつけずに奥へ引き、唇を少し丸めます。日本語の「ら」のように弾きません。",
+      "ja_en": "R: pull the tongue back without touching anywhere, and round the lips slightly. Don't flick it like Japanese 'ra'.",
+      "ms": "R: tarik lidah ke belakang tanpa menyentuh apa-apa, dan bulatkan bibir sedikit. Bukan seperti ら dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese has one sound between L and R, so English listeners hear the wrong word. L: tongue tip touches behind the top teeth. R: tongue touches nothing.",
+    "ja": "日本語にはLとRの区別がないため、英語では別の単語に聞こえてしまいます。L は舌先を上の歯の裏につけ、R は舌をどこにもつけません。",
+    "ja_en": "Because Japanese has no distinction between L and R, in English it sounds like a different word. For L, attach the tongue tip behind the upper teeth; for R, the tongue touches nowhere.",
+    "ms": "Bahasa Jepun ada satu bunyi antara L dan R, jadi pendengar Inggeris mendengar perkataan lain. L: hujung lidah menyentuh belakang gigi atas. R: lidah tidak menyentuh apa-apa."
+   }
+  },
+  {
+   "id": "snd-24",
+   "type": "listen",
+   "band": 3,
+   "topic": "lr",
+   "context": "Returning a delivery",
+   "frame": "It was the ___ one.",
+   "options": [
+    {
+     "text": "long",
+     "meaning": {
+      "en": "long = not short, in length or time",
+      "ja": "long ＝ 長い",
+      "ja_en": "long = long",
+      "ms": "long = panjang atau lama"
+     },
+     "why": {
+      "en": "L: press the tongue tip on the ridge behind your top teeth and let the sound flow around the sides.",
+      "ja": "L：舌先を上の歯の裏の歯ぐきにしっかりつけ、舌の両側から声を流します。",
+      "ja_en": "L: firmly attach the tongue tip to the gums behind the upper teeth, and let the voice flow from both sides of the tongue.",
+      "ms": "L: tekan hujung lidah pada gusi di belakang gigi atas dan biarkan bunyi mengalir di tepi lidah."
+     }
+    },
+    {
+     "text": "wrong",
+     "meaning": {
+      "en": "wrong = not correct",
+      "ja": "wrong ＝ まちがった",
+      "ja_en": "wrong = mistaken",
+      "ms": "wrong = salah"
+     },
+     "why": {
+      "en": "R: pull the tongue back so it touches nothing, and round the lips a little. Not the tap of Japanese ら.",
+      "ja": "R：舌をどこにもつけずに奥へ引き、唇を少し丸めます。日本語の「ら」のように弾きません。",
+      "ja_en": "R: pull the tongue back without touching anywhere, and round the lips slightly. Don't flick it like Japanese 'ra'.",
+      "ms": "R: tarik lidah ke belakang tanpa menyentuh apa-apa, dan bulatkan bibir sedikit. Bukan seperti ら dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese has one sound between L and R, so English listeners hear the wrong word. L: tongue tip touches behind the top teeth. R: tongue touches nothing.",
+    "ja": "日本語にはLとRの区別がないため、英語では別の単語に聞こえてしまいます。L は舌先を上の歯の裏につけ、R は舌をどこにもつけません。",
+    "ja_en": "Because Japanese has no distinction between L and R, in English it sounds like a different word. For L, attach the tongue tip behind the upper teeth; for R, the tongue touches nowhere.",
+    "ms": "Bahasa Jepun ada satu bunyi antara L dan R, jadi pendengar Inggeris mendengar perkataan lain. L: hujung lidah menyentuh belakang gigi atas. R: lidah tidak menyentuh apa-apa."
+   }
+  },
+  {
+   "id": "snd-25",
+   "type": "listen",
+   "band": 3,
+   "topic": "th",
+   "context": "Talking about a hard meeting",
+   "frame": "We ___ about it for an hour.",
+   "options": [
+    {
+     "text": "thought",
+     "meaning": {
+      "en": "thought = past of think",
+      "ja": "thought ＝ 思った（think の過去形）",
+      "ja_en": "thought = thought (past of think)",
+      "ms": "thought = lampau think"
+     },
+     "why": {
+      "en": "TH as in think: put the tongue tip lightly between your teeth and blow. It is not サ or タ.",
+      "ja": "TH（think）：舌先を軽く上下の歯ではさみ、息を出します。「サ」でも「タ」でもありません。",
+      "ja_en": "TH (think): lightly hold the tongue tip between the upper and lower teeth and let out breath. It is neither 'sa' nor 'ta'.",
+      "ms": "TH seperti think: letak hujung lidah perlahan di antara gigi dan hembus. Bukan サ atau タ."
+     }
+    },
+    {
+     "text": "fought",
+     "meaning": {
+      "en": "fought = past of fight; argued",
+      "ja": "fought ＝ 戦った・言い争った（fight の過去形）",
+      "ja_en": "fought = fought, argued (past of fight)",
+      "ms": "fought = lampau fight; bertengkar"
+     },
+     "why": {
+      "en": "F as in free: top teeth rest on the lower lip and you blow. The tongue isn't used.",
+      "ja": "F（free）：上の歯を下唇に軽く当てて息を出します。舌は使いません。",
+      "ja_en": "F (free): lightly touch the lower lip with the upper teeth and let out breath. The tongue isn't used.",
+      "ms": "F seperti free: gigi atas di bibir bawah dan hembus. Lidah tidak digunakan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Katakana writes think as シンク and three as スリー, so TH often comes out as S, T or F. Show the tongue tip between your teeth and blow.",
+    "ja": "カタカナでは think を「シンク」、three を「スリー」と書くので、TH が S・T・F になりがちです。舌先を歯の間に少し出して息を出しましょう。",
+    "ja_en": "In katakana, think is written 'shinku' and three 'surii', so TH tends to become S, T or F. Put the tongue tip out slightly between the teeth and let out breath.",
+    "ms": "Katakana menulis think sebagai シンク dan three sebagai スリー, jadi TH selalu jadi S, T atau F. Tunjukkan hujung lidah di antara gigi dan hembus."
+   }
+  },
+  {
+   "id": "snd-26",
+   "type": "say",
+   "band": 3,
+   "topic": "lr",
+   "context": "Email follow-up by phone",
+   "text": "Could you correct the price list?",
+   "focus": [
+    "correct",
+    "price",
+    "list"
+   ],
+   "rule": {
+    "en": "Japanese has one sound between L and R, so English listeners hear the wrong word. L: tongue tip touches behind the top teeth. R: tongue touches nothing.",
+    "ja": "日本語にはLとRの区別がないため、英語では別の単語に聞こえてしまいます。L は舌先を上の歯の裏につけ、R は舌をどこにもつけません。",
+    "ja_en": "Because Japanese has no distinction between L and R, in English it sounds like a different word. For L, attach the tongue tip behind the upper teeth; for R, the tongue touches nowhere.",
+    "ms": "Bahasa Jepun ada satu bunyi antara L dan R, jadi pendengar Inggeris mendengar perkataan lain. L: hujung lidah menyentuh belakang gigi atas. R: lidah tidak menyentuh apa-apa."
+   }
+  },
+  {
+   "id": "snd-27",
+   "type": "say",
+   "band": 3,
+   "topic": "th",
+   "context": "Thanking a colleague",
+   "text": "Thank you for the three reports.",
+   "focus": [
+    "Thank",
+    "three"
+   ],
+   "rule": {
+    "en": "Katakana writes think as シンク and three as スリー, so TH often comes out as S, T or F. Show the tongue tip between your teeth and blow.",
+    "ja": "カタカナでは think を「シンク」、three を「スリー」と書くので、TH が S・T・F になりがちです。舌先を歯の間に少し出して息を出しましょう。",
+    "ja_en": "In katakana, think is written 'shinku' and three 'surii', so TH tends to become S, T or F. Put the tongue tip out slightly between the teeth and let out breath.",
+    "ms": "Katakana menulis think sebagai シンク dan three sebagai スリー, jadi TH selalu jadi S, T atau F. Tunjukkan hujung lidah di antara gigi dan hembus."
+   }
+  },
+  {
+   "id": "snd-28",
+   "type": "say",
+   "band": 3,
+   "topic": "lr",
+   "context": "Talking to the landlord",
+   "text": "The rent is late this month.",
+   "focus": [
+    "rent",
+    "late"
+   ],
+   "rule": {
+    "en": "Japanese has one sound between L and R, so English listeners hear the wrong word. L: tongue tip touches behind the top teeth. R: tongue touches nothing.",
+    "ja": "日本語にはLとRの区別がないため、英語では別の単語に聞こえてしまいます。L は舌先を上の歯の裏につけ、R は舌をどこにもつけません。",
+    "ja_en": "Because Japanese has no distinction between L and R, in English it sounds like a different word. For L, attach the tongue tip behind the upper teeth; for R, the tongue touches nowhere.",
+    "ms": "Bahasa Jepun ada satu bunyi antara L dan R, jadi pendengar Inggeris mendengar perkataan lain. L: hujung lidah menyentuh belakang gigi atas. R: lidah tidak menyentuh apa-apa."
+   }
+  },
+  {
+   "id": "snd-29",
+   "type": "say",
+   "band": 3,
+   "topic": "mixed",
+   "context": "Rehearsing a presentation",
+   "text": "Let's play it through one more time.",
+   "focus": [
+    "Let's",
+    "play",
+    "through"
+   ],
+   "rule": {
+    "en": "Slow down for the marked words: L with the tongue tip up, R with the tongue touching nothing, TH with the tongue between the teeth. Then say the whole sentence at normal speed.",
+    "ja": "印のついた単語はゆっくり：L は舌先を上に、R は舌をどこにもつけず、TH は舌を歯の間に。そのあと文全体をふつうの速さで言いましょう。",
+    "ja_en": "Slowly for the marked words: L with the tongue tip up, R with the tongue touching nowhere, TH with the tongue between the teeth. After that, say the whole sentence at normal speed.",
+    "ms": "Perlahankan perkataan yang ditanda: L dengan hujung lidah ke atas, R tanpa lidah menyentuh apa-apa, TH dengan lidah di antara gigi. Kemudian sebut seluruh ayat pada kelajuan biasa."
+   }
+  },
+  {
+   "id": "snd-30",
+   "type": "say",
+   "band": 3,
+   "topic": "mixed",
+   "context": "Call from the warehouse",
+   "text": "I think the lorry is on the road.",
+   "focus": [
+    "think",
+    "lorry",
+    "road"
+   ],
+   "rule": {
+    "en": "Slow down for the marked words: L with the tongue tip up, R with the tongue touching nothing, TH with the tongue between the teeth. Then say the whole sentence at normal speed.",
+    "ja": "印のついた単語はゆっくり：L は舌先を上に、R は舌をどこにもつけず、TH は舌を歯の間に。そのあと文全体をふつうの速さで言いましょう。",
+    "ja_en": "Slowly for the marked words: L with the tongue tip up, R with the tongue touching nowhere, TH with the tongue between the teeth. After that, say the whole sentence at normal speed.",
+    "ms": "Perlahankan perkataan yang ditanda: L dengan hujung lidah ke atas, R tanpa lidah menyentuh apa-apa, TH dengan lidah di antara gigi. Kemudian sebut seluruh ayat pada kelajuan biasa."
+   }
+  },
+  {
+   "id": "snd-31",
+   "type": "listen",
+   "band": 4,
+   "topic": "lr",
+   "context": "Discussing a report with your manager",
+   "frame": "Did you ___ it?",
+   "options": [
+    {
+     "text": "read",
+     "meaning": {
+      "en": "read = to look at words and understand them",
+      "ja": "read ＝ 読む",
+      "ja_en": "read = to read",
+      "ms": "read = membaca"
+     },
+     "why": {
+      "en": "R: pull the tongue back so it touches nothing, and round the lips a little. Not the tap of Japanese ら.",
+      "ja": "R：舌をどこにもつけずに奥へ引き、唇を少し丸めます。日本語の「ら」のように弾きません。",
+      "ja_en": "R: pull the tongue back without touching anywhere, and round the lips slightly. Don't flick it like Japanese 'ra'.",
+      "ms": "R: tarik lidah ke belakang tanpa menyentuh apa-apa, dan bulatkan bibir sedikit. Bukan seperti ら dalam bahasa Jepun."
+     }
+    },
+    {
+     "text": "lead",
+     "meaning": {
+      "en": "lead = to guide or be in charge of (a team)",
+      "ja": "lead ＝ 率いる・先導する",
+      "ja_en": "lead = to lead, to guide",
+      "ms": "lead = memimpin atau mengetuai"
+     },
+     "why": {
+      "en": "L: press the tongue tip on the ridge behind your top teeth and let the sound flow around the sides.",
+      "ja": "L：舌先を上の歯の裏の歯ぐきにしっかりつけ、舌の両側から声を流します。",
+      "ja_en": "L: firmly attach the tongue tip to the gums behind the upper teeth, and let the voice flow from both sides of the tongue.",
+      "ms": "L: tekan hujung lidah pada gusi di belakang gigi atas dan biarkan bunyi mengalir di tepi lidah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese has one sound between L and R, so English listeners hear the wrong word. L: tongue tip touches behind the top teeth. R: tongue touches nothing.",
+    "ja": "日本語にはLとRの区別がないため、英語では別の単語に聞こえてしまいます。L は舌先を上の歯の裏につけ、R は舌をどこにもつけません。",
+    "ja_en": "Because Japanese has no distinction between L and R, in English it sounds like a different word. For L, attach the tongue tip behind the upper teeth; for R, the tongue touches nowhere.",
+    "ms": "Bahasa Jepun ada satu bunyi antara L dan R, jadi pendengar Inggeris mendengar perkataan lain. L: hujung lidah menyentuh belakang gigi atas. R: lidah tidak menyentuh apa-apa."
+   }
+  },
+  {
+   "id": "snd-32",
+   "type": "listen",
+   "band": 4,
+   "topic": "lr",
+   "context": "Looking at a product photo",
+   "frame": "It's a big ___.",
+   "options": [
+    {
+     "text": "flame",
+     "meaning": {
+      "en": "flame = the bright part of a fire",
+      "ja": "flame ＝ 炎",
+      "ja_en": "flame = flame",
+      "ms": "flame = nyalaan api"
+     },
+     "why": {
+      "en": "L: press the tongue tip on the ridge behind your top teeth and let the sound flow around the sides.",
+      "ja": "L：舌先を上の歯の裏の歯ぐきにしっかりつけ、舌の両側から声を流します。",
+      "ja_en": "L: firmly attach the tongue tip to the gums behind the upper teeth, and let the voice flow from both sides of the tongue.",
+      "ms": "L: tekan hujung lidah pada gusi di belakang gigi atas dan biarkan bunyi mengalir di tepi lidah."
+     }
+    },
+    {
+     "text": "frame",
+     "meaning": {
+      "en": "frame = the border around a picture or window",
+      "ja": "frame ＝ 枠・額縁",
+      "ja_en": "frame = frame, picture frame",
+      "ms": "frame = bingkai"
+     },
+     "why": {
+      "en": "R: pull the tongue back so it touches nothing, and round the lips a little. Not the tap of Japanese ら.",
+      "ja": "R：舌をどこにもつけずに奥へ引き、唇を少し丸めます。日本語の「ら」のように弾きません。",
+      "ja_en": "R: pull the tongue back without touching anywhere, and round the lips slightly. Don't flick it like Japanese 'ra'.",
+      "ms": "R: tarik lidah ke belakang tanpa menyentuh apa-apa, dan bulatkan bibir sedikit. Bukan seperti ら dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese has one sound between L and R, so English listeners hear the wrong word. L: tongue tip touches behind the top teeth. R: tongue touches nothing.",
+    "ja": "日本語にはLとRの区別がないため、英語では別の単語に聞こえてしまいます。L は舌先を上の歯の裏につけ、R は舌をどこにもつけません。",
+    "ja_en": "Because Japanese has no distinction between L and R, in English it sounds like a different word. For L, attach the tongue tip behind the upper teeth; for R, the tongue touches nowhere.",
+    "ms": "Bahasa Jepun ada satu bunyi antara L dan R, jadi pendengar Inggeris mendengar perkataan lain. L: hujung lidah menyentuh belakang gigi atas. R: lidah tidak menyentuh apa-apa."
+   }
+  },
+  {
+   "id": "snd-33",
+   "type": "listen",
+   "band": 4,
+   "topic": "lr",
+   "context": "News at a team lunch",
+   "options": [
+    {
+     "text": "climb",
+     "meaning": {
+      "en": "climb = to go up, using hands and feet",
+      "ja": "climb ＝ 登る",
+      "ja_en": "climb = to climb",
+      "ms": "climb = memanjat"
+     },
+     "why": {
+      "en": "L: press the tongue tip on the ridge behind your top teeth and let the sound flow around the sides.",
+      "ja": "L：舌先を上の歯の裏の歯ぐきにしっかりつけ、舌の両側から声を流します。",
+      "ja_en": "L: firmly attach the tongue tip to the gums behind the upper teeth, and let the voice flow from both sides of the tongue.",
+      "ms": "L: tekan hujung lidah pada gusi di belakang gigi atas dan biarkan bunyi mengalir di tepi lidah."
+     }
+    },
+    {
+     "text": "crime",
+     "meaning": {
+      "en": "crime = an act that breaks the law",
+      "ja": "crime ＝ 犯罪",
+      "ja_en": "crime = crime",
+      "ms": "crime = jenayah"
+     },
+     "why": {
+      "en": "R: pull the tongue back so it touches nothing, and round the lips a little. Not the tap of Japanese ら.",
+      "ja": "R：舌をどこにもつけずに奥へ引き、唇を少し丸めます。日本語の「ら」のように弾きません。",
+      "ja_en": "R: pull the tongue back without touching anywhere, and round the lips slightly. Don't flick it like Japanese 'ra'.",
+      "ms": "R: tarik lidah ke belakang tanpa menyentuh apa-apa, dan bulatkan bibir sedikit. Bukan seperti ら dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese has one sound between L and R, so English listeners hear the wrong word. L: tongue tip touches behind the top teeth. R: tongue touches nothing.",
+    "ja": "日本語にはLとRの区別がないため、英語では別の単語に聞こえてしまいます。L は舌先を上の歯の裏につけ、R は舌をどこにもつけません。",
+    "ja_en": "Because Japanese has no distinction between L and R, in English it sounds like a different word. For L, attach the tongue tip behind the upper teeth; for R, the tongue touches nowhere.",
+    "ms": "Bahasa Jepun ada satu bunyi antara L dan R, jadi pendengar Inggeris mendengar perkataan lain. L: hujung lidah menyentuh belakang gigi atas. R: lidah tidak menyentuh apa-apa."
+   }
+  },
+  {
+   "id": "snd-34",
+   "type": "listen",
+   "band": 4,
+   "topic": "lr",
+   "context": "Updating a client on a delivery",
+   "options": [
+    {
+     "text": "arrive",
+     "meaning": {
+      "en": "arrive = to reach a place",
+      "ja": "arrive ＝ 到着する",
+      "ja_en": "arrive = to arrive",
+      "ms": "arrive = tiba"
+     },
+     "why": {
+      "en": "R: pull the tongue back so it touches nothing, and round the lips a little. Not the tap of Japanese ら.",
+      "ja": "R：舌をどこにもつけずに奥へ引き、唇を少し丸めます。日本語の「ら」のように弾きません。",
+      "ja_en": "R: pull the tongue back without touching anywhere, and round the lips slightly. Don't flick it like Japanese 'ra'.",
+      "ms": "R: tarik lidah ke belakang tanpa menyentuh apa-apa, dan bulatkan bibir sedikit. Bukan seperti ら dalam bahasa Jepun."
+     }
+    },
+    {
+     "text": "alive",
+     "meaning": {
+      "en": "alive = living, not dead",
+      "ja": "alive ＝ 生きている",
+      "ja_en": "alive = living",
+      "ms": "alive = hidup"
+     },
+     "why": {
+      "en": "L: press the tongue tip on the ridge behind your top teeth and let the sound flow around the sides.",
+      "ja": "L：舌先を上の歯の裏の歯ぐきにしっかりつけ、舌の両側から声を流します。",
+      "ja_en": "L: firmly attach the tongue tip to the gums behind the upper teeth, and let the voice flow from both sides of the tongue.",
+      "ms": "L: tekan hujung lidah pada gusi di belakang gigi atas dan biarkan bunyi mengalir di tepi lidah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese has one sound between L and R, so English listeners hear the wrong word. L: tongue tip touches behind the top teeth. R: tongue touches nothing.",
+    "ja": "日本語にはLとRの区別がないため、英語では別の単語に聞こえてしまいます。L は舌先を上の歯の裏につけ、R は舌をどこにもつけません。",
+    "ja_en": "Because Japanese has no distinction between L and R, in English it sounds like a different word. For L, attach the tongue tip behind the upper teeth; for R, the tongue touches nowhere.",
+    "ms": "Bahasa Jepun ada satu bunyi antara L dan R, jadi pendengar Inggeris mendengar perkataan lain. L: hujung lidah menyentuh belakang gigi atas. R: lidah tidak menyentuh apa-apa."
+   }
+  },
+  {
+   "id": "snd-35",
+   "type": "listen",
+   "band": 4,
+   "topic": "lr",
+   "context": "Customer rewards meeting",
+   "options": [
+    {
+     "text": "loyal",
+     "meaning": {
+      "en": "loyal = always supporting someone (a loyal customer)",
+      "ja": "loyal ＝ 忠実な（loyal customer＝常連客）",
+      "ja_en": "loyal = faithful (loyal customer = regular customer)",
+      "ms": "loyal = setia (loyal customer = pelanggan setia)"
+     },
+     "why": {
+      "en": "L: press the tongue tip on the ridge behind your top teeth and let the sound flow around the sides.",
+      "ja": "L：舌先を上の歯の裏の歯ぐきにしっかりつけ、舌の両側から声を流します。",
+      "ja_en": "L: firmly attach the tongue tip to the gums behind the upper teeth, and let the voice flow from both sides of the tongue.",
+      "ms": "L: tekan hujung lidah pada gusi di belakang gigi atas dan biarkan bunyi mengalir di tepi lidah."
+     }
+    },
+    {
+     "text": "royal",
+     "meaning": {
+      "en": "royal = of a king or queen",
+      "ja": "royal ＝ 王室の",
+      "ja_en": "royal = of the royal family",
+      "ms": "royal = diraja"
+     },
+     "why": {
+      "en": "R: pull the tongue back so it touches nothing, and round the lips a little. Not the tap of Japanese ら.",
+      "ja": "R：舌をどこにもつけずに奥へ引き、唇を少し丸めます。日本語の「ら」のように弾きません。",
+      "ja_en": "R: pull the tongue back without touching anywhere, and round the lips slightly. Don't flick it like Japanese 'ra'.",
+      "ms": "R: tarik lidah ke belakang tanpa menyentuh apa-apa, dan bulatkan bibir sedikit. Bukan seperti ら dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese has one sound between L and R, so English listeners hear the wrong word. L: tongue tip touches behind the top teeth. R: tongue touches nothing.",
+    "ja": "日本語にはLとRの区別がないため、英語では別の単語に聞こえてしまいます。L は舌先を上の歯の裏につけ、R は舌をどこにもつけません。",
+    "ja_en": "Because Japanese has no distinction between L and R, in English it sounds like a different word. For L, attach the tongue tip behind the upper teeth; for R, the tongue touches nowhere.",
+    "ms": "Bahasa Jepun ada satu bunyi antara L dan R, jadi pendengar Inggeris mendengar perkataan lain. L: hujung lidah menyentuh belakang gigi atas. R: lidah tidak menyentuh apa-apa."
+   }
+  },
+  {
+   "id": "snd-36",
+   "type": "listen",
+   "band": 4,
+   "topic": "th",
+   "context": "Health and safety talk",
+   "options": [
+    {
+     "text": "mouth",
+     "meaning": {
+      "en": "mouth = the part of the face you speak with",
+      "ja": "mouth ＝ 口",
+      "ja_en": "mouth = mouth",
+      "ms": "mouth = mulut"
+     },
+     "why": {
+      "en": "TH as in think: put the tongue tip lightly between your teeth and blow. It is not サ or タ.",
+      "ja": "TH（think）：舌先を軽く上下の歯ではさみ、息を出します。「サ」でも「タ」でもありません。",
+      "ja_en": "TH (think): lightly hold the tongue tip between the upper and lower teeth and let out breath. It is neither 'sa' nor 'ta'.",
+      "ms": "TH seperti think: letak hujung lidah perlahan di antara gigi dan hembus. Bukan サ atau タ."
+     }
+    },
+    {
+     "text": "mouse",
+     "meaning": {
+      "en": "mouse = a small animal, or a computer mouse",
+      "ja": "mouse ＝ ネズミ、パソコンのマウス",
+      "ja_en": "mouse = mouse (animal), computer mouse",
+      "ms": "mouse = tikus, atau tetikus komputer"
+     },
+     "why": {
+      "en": "S as in sink: tongue behind the teeth, a hiss through closed teeth. The tongue stays out of sight.",
+      "ja": "S（sink）：舌は歯の後ろ。歯を閉じたまま「スー」と息を出し、舌は見えません。",
+      "ja_en": "S (sink): the tongue is behind the teeth. With teeth closed, let out a 'suu' breath; the tongue isn't visible.",
+      "ms": "S seperti sink: lidah di belakang gigi, desis melalui gigi yang rapat. Lidah tidak kelihatan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Katakana writes think as シンク and three as スリー, so TH often comes out as S, T or F. Show the tongue tip between your teeth and blow.",
+    "ja": "カタカナでは think を「シンク」、three を「スリー」と書くので、TH が S・T・F になりがちです。舌先を歯の間に少し出して息を出しましょう。",
+    "ja_en": "In katakana, think is written 'shinku' and three 'surii', so TH tends to become S, T or F. Put the tongue tip out slightly between the teeth and let out breath.",
+    "ms": "Katakana menulis think sebagai シンク dan three sebagai スリー, jadi TH selalu jadi S, T atau F. Tunjukkan hujung lidah di antara gigi dan hembus."
+   }
+  },
+  {
+   "id": "snd-37",
+   "type": "listen",
+   "band": 4,
+   "topic": "th",
+   "context": "Client relations",
+   "options": [
+    {
+     "text": "faith",
+     "meaning": {
+      "en": "faith = strong trust or belief",
+      "ja": "faith ＝ 信頼・信念",
+      "ja_en": "faith = trust, belief",
+      "ms": "faith = kepercayaan"
+     },
+     "why": {
+      "en": "TH as in think: put the tongue tip lightly between your teeth and blow. It is not サ or タ.",
+      "ja": "TH（think）：舌先を軽く上下の歯ではさみ、息を出します。「サ」でも「タ」でもありません。",
+      "ja_en": "TH (think): lightly hold the tongue tip between the upper and lower teeth and let out breath. It is neither 'sa' nor 'ta'.",
+      "ms": "TH seperti think: letak hujung lidah perlahan di antara gigi dan hembus. Bukan サ atau タ."
+     }
+    },
+    {
+     "text": "face",
+     "meaning": {
+      "en": "face = the front of the head",
+      "ja": "face ＝ 顔",
+      "ja_en": "face = face",
+      "ms": "face = muka"
+     },
+     "why": {
+      "en": "S as in sink: tongue behind the teeth, a hiss through closed teeth. The tongue stays out of sight.",
+      "ja": "S（sink）：舌は歯の後ろ。歯を閉じたまま「スー」と息を出し、舌は見えません。",
+      "ja_en": "S (sink): the tongue is behind the teeth. With teeth closed, let out a 'suu' breath; the tongue isn't visible.",
+      "ms": "S seperti sink: lidah di belakang gigi, desis melalui gigi yang rapat. Lidah tidak kelihatan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Katakana writes think as シンク and three as スリー, so TH often comes out as S, T or F. Show the tongue tip between your teeth and blow.",
+    "ja": "カタカナでは think を「シンク」、three を「スリー」と書くので、TH が S・T・F になりがちです。舌先を歯の間に少し出して息を出しましょう。",
+    "ja_en": "In katakana, think is written 'shinku' and three 'surii', so TH tends to become S, T or F. Put the tongue tip out slightly between the teeth and let out breath.",
+    "ms": "Katakana menulis think sebagai シンク dan three sebagai スリー, jadi TH selalu jadi S, T atau F. Tunjukkan hujung lidah di antara gigi dan hembus."
+   }
+  },
+  {
+   "id": "snd-38",
+   "type": "listen",
+   "band": 4,
+   "topic": "th_voiced",
+   "context": "Yoga break at the office",
+   "options": [
+    {
+     "text": "breathe",
+     "meaning": {
+      "en": "breathe = to take air in and out",
+      "ja": "breathe ＝ 呼吸する",
+      "ja_en": "breathe = to breathe",
+      "ms": "breathe = bernafas"
+     },
+     "why": {
+      "en": "TH as in they: tongue tip between the teeth, with voice, so it buzzes. Not ダ or ザ.",
+      "ja": "TH（they）：舌先を歯ではさみ、声を出して震わせます。「ダ」でも「ザ」でもありません。",
+      "ja_en": "TH (they): hold the tongue tip with the teeth, use the voice and make it vibrate. It is neither 'da' nor 'za'.",
+      "ms": "TH seperti they: hujung lidah di antara gigi, dengan suara sehingga berdengung. Bukan ダ atau ザ."
+     }
+    },
+    {
+     "text": "breeze",
+     "meaning": {
+      "en": "breeze = a light, gentle wind",
+      "ja": "breeze ＝ そよ風",
+      "ja_en": "breeze = gentle wind",
+      "ms": "breeze = angin sepoi-sepoi"
+     },
+     "why": {
+      "en": "Z as in breeze: tongue behind the teeth, a buzzing hiss. The tongue stays out of sight.",
+      "ja": "Z（breeze）：舌は歯の後ろ。声を出して「ズー」と震わせ、舌は見えません。",
+      "ja_en": "Z (breeze): the tongue is behind the teeth. Use the voice and vibrate 'zuu'; the tongue isn't visible.",
+      "ms": "Z seperti breeze: lidah di belakang gigi, desis yang berdengung. Lidah tidak kelihatan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The TH in they, then and breathe has voice. Katakana gives it ザ or ダ, which English hears as Z or D. Tongue between the teeth, and let it buzz.",
+    "ja": "they, then, breathe の TH は声を出す音です。カタカナでは「ザ」や「ダ」になり、英語では Z や D に聞こえます。舌を歯の間に出して震わせましょう。",
+    "ja_en": "The TH of they, then, breathe is a voiced sound. In katakana it becomes 'za' or 'da', and in English it sounds like Z or D. Put the tongue between the teeth and vibrate.",
+    "ms": "TH dalam they, then dan breathe bersuara. Katakana menulisnya ザ atau ダ, yang didengar sebagai Z atau D. Lidah di antara gigi, dan biar ia berdengung."
+   }
+  },
+  {
+   "id": "snd-39",
+   "type": "listen",
+   "band": 4,
+   "topic": "th_voiced",
+   "context": "Retail store visit",
+   "options": [
+    {
+     "text": "clothing",
+     "meaning": {
+      "en": "clothing = clothes in general",
+      "ja": "clothing ＝ 衣類",
+      "ja_en": "clothing = clothes",
+      "ms": "clothing = pakaian"
+     },
+     "why": {
+      "en": "TH as in they: tongue tip between the teeth, with voice, so it buzzes. Not ダ or ザ.",
+      "ja": "TH（they）：舌先を歯ではさみ、声を出して震わせます。「ダ」でも「ザ」でもありません。",
+      "ja_en": "TH (they): hold the tongue tip with the teeth, use the voice and make it vibrate. It is neither 'da' nor 'za'.",
+      "ms": "TH seperti they: hujung lidah di antara gigi, dengan suara sehingga berdengung. Bukan ダ atau ザ."
+     }
+    },
+    {
+     "text": "closing",
+     "meaning": {
+      "en": "closing = shutting; the end",
+      "ja": "closing ＝ 閉めること・閉店・終わり",
+      "ja_en": "closing = closing, closing time, the end",
+      "ms": "closing = menutup; penutup"
+     },
+     "why": {
+      "en": "Z as in breeze: tongue behind the teeth, a buzzing hiss. The tongue stays out of sight.",
+      "ja": "Z（breeze）：舌は歯の後ろ。声を出して「ズー」と震わせ、舌は見えません。",
+      "ja_en": "Z (breeze): the tongue is behind the teeth. Use the voice and vibrate 'zuu'; the tongue isn't visible.",
+      "ms": "Z seperti breeze: lidah di belakang gigi, desis yang berdengung. Lidah tidak kelihatan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The TH in they, then and breathe has voice. Katakana gives it ザ or ダ, which English hears as Z or D. Tongue between the teeth, and let it buzz.",
+    "ja": "they, then, breathe の TH は声を出す音です。カタカナでは「ザ」や「ダ」になり、英語では Z や D に聞こえます。舌を歯の間に出して震わせましょう。",
+    "ja_en": "The TH of they, then, breathe is a voiced sound. In katakana it becomes 'za' or 'da', and in English it sounds like Z or D. Put the tongue between the teeth and vibrate.",
+    "ms": "TH dalam they, then dan breathe bersuara. Katakana menulisnya ザ atau ダ, yang didengar sebagai Z atau D. Lidah di antara gigi, dan biar ia berdengung."
+   }
+  },
+  {
+   "id": "snd-40",
+   "type": "listen",
+   "band": 4,
+   "topic": "th",
+   "context": "Training on teaching",
+   "options": [
+    {
+     "text": "thought",
+     "meaning": {
+      "en": "thought = past of think",
+      "ja": "thought ＝ 思った（think の過去形）",
+      "ja_en": "thought = thought (past of think)",
+      "ms": "thought = lampau think"
+     },
+     "why": {
+      "en": "TH as in think: put the tongue tip lightly between your teeth and blow. It is not サ or タ.",
+      "ja": "TH（think）：舌先を軽く上下の歯ではさみ、息を出します。「サ」でも「タ」でもありません。",
+      "ja_en": "TH (think): lightly hold the tongue tip between the upper and lower teeth and let out breath. It is neither 'sa' nor 'ta'.",
+      "ms": "TH seperti think: letak hujung lidah perlahan di antara gigi dan hembus. Bukan サ atau タ."
+     }
+    },
+    {
+     "text": "taught",
+     "meaning": {
+      "en": "taught = past of teach",
+      "ja": "taught ＝ 教えた（teach の過去形）",
+      "ja_en": "taught = taught (past of teach)",
+      "ms": "taught = lampau teach"
+     },
+     "why": {
+      "en": "T as in tree: the tongue taps the ridge behind the top teeth and lets go. No tongue between the teeth.",
+      "ja": "T（tree）：舌先で上の歯ぐきを一瞬はじきます。舌は歯の間に出しません。",
+      "ja_en": "T (tree): flick the upper gums with the tongue tip for an instant. Don't put the tongue between the teeth.",
+      "ms": "T seperti tree: lidah mengetuk gusi di belakang gigi atas lalu dilepaskan. Lidah tidak di antara gigi."
+     }
+    },
+    {
+     "text": "fought",
+     "meaning": {
+      "en": "fought = past of fight; argued",
+      "ja": "fought ＝ 戦った・言い争った（fight の過去形）",
+      "ja_en": "fought = fought, argued (past of fight)",
+      "ms": "fought = lampau fight; bertengkar"
+     },
+     "why": {
+      "en": "F as in free: top teeth rest on the lower lip and you blow. The tongue isn't used.",
+      "ja": "F（free）：上の歯を下唇に軽く当てて息を出します。舌は使いません。",
+      "ja_en": "F (free): lightly touch the lower lip with the upper teeth and let out breath. The tongue isn't used.",
+      "ms": "F seperti free: gigi atas di bibir bawah dan hembus. Lidah tidak digunakan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Katakana writes think as シンク and three as スリー, so TH often comes out as S, T or F. Show the tongue tip between your teeth and blow.",
+    "ja": "カタカナでは think を「シンク」、three を「スリー」と書くので、TH が S・T・F になりがちです。舌先を歯の間に少し出して息を出しましょう。",
+    "ja_en": "In katakana, think is written 'shinku' and three 'surii', so TH tends to become S, T or F. Put the tongue tip out slightly between the teeth and let out breath.",
+    "ms": "Katakana menulis think sebagai シンク dan three sebagai スリー, jadi TH selalu jadi S, T atau F. Tunjukkan hujung lidah di antara gigi dan hembus."
+   }
+  },
+  {
+   "id": "snd-41",
+   "type": "say",
+   "band": 4,
+   "topic": "mixed",
+   "context": "Quarterly review",
+   "text": "Our third-quarter growth was worth the long hours.",
+   "focus": [
+    "third",
+    "growth",
+    "worth",
+    "long"
+   ],
+   "rule": {
+    "en": "Slow down for the marked words: L with the tongue tip up, R with the tongue touching nothing, TH with the tongue between the teeth. Then say the whole sentence at normal speed.",
+    "ja": "印のついた単語はゆっくり：L は舌先を上に、R は舌をどこにもつけず、TH は舌を歯の間に。そのあと文全体をふつうの速さで言いましょう。",
+    "ja_en": "Slowly for the marked words: L with the tongue tip up, R with the tongue touching nowhere, TH with the tongue between the teeth. After that, say the whole sentence at normal speed.",
+    "ms": "Perlahankan perkataan yang ditanda: L dengan hujung lidah ke atas, R tanpa lidah menyentuh apa-apa, TH dengan lidah di antara gigi. Kemudian sebut seluruh ayat pada kelajuan biasa."
+   }
+  },
+  {
+   "id": "snd-42",
+   "type": "say",
+   "band": 4,
+   "topic": "mixed",
+   "context": "Instructions to the warehouse team",
+   "text": "Please collect the clothing samples from the loading bay.",
+   "focus": [
+    "collect",
+    "clothing",
+    "loading"
+   ],
+   "rule": {
+    "en": "Slow down for the marked words: L with the tongue tip up, R with the tongue touching nothing, TH with the tongue between the teeth. Then say the whole sentence at normal speed.",
+    "ja": "印のついた単語はゆっくり：L は舌先を上に、R は舌をどこにもつけず、TH は舌を歯の間に。そのあと文全体をふつうの速さで言いましょう。",
+    "ja_en": "Slowly for the marked words: L with the tongue tip up, R with the tongue touching nowhere, TH with the tongue between the teeth. After that, say the whole sentence at normal speed.",
+    "ms": "Perlahankan perkataan yang ditanda: L dengan hujung lidah ke atas, R tanpa lidah menyentuh apa-apa, TH dengan lidah di antara gigi. Kemudian sebut seluruh ayat pada kelajuan biasa."
+   }
+  },
+  {
+   "id": "snd-43",
+   "type": "say",
+   "band": 4,
+   "topic": "mixed",
+   "context": "Market update",
+   "text": "They thought the rates would rise, but they fell.",
+   "focus": [
+    "They",
+    "thought",
+    "rates",
+    "rise",
+    "fell"
+   ],
+   "rule": {
+    "en": "Slow down for the marked words: L with the tongue tip up, R with the tongue touching nothing, TH with the tongue between the teeth. Then say the whole sentence at normal speed.",
+    "ja": "印のついた単語はゆっくり：L は舌先を上に、R は舌をどこにもつけず、TH は舌を歯の間に。そのあと文全体をふつうの速さで言いましょう。",
+    "ja_en": "Slowly for the marked words: L with the tongue tip up, R with the tongue touching nowhere, TH with the tongue between the teeth. After that, say the whole sentence at normal speed.",
+    "ms": "Perlahankan perkataan yang ditanda: L dengan hujung lidah ke atas, R tanpa lidah menyentuh apa-apa, TH dengan lidah di antara gigi. Kemudian sebut seluruh ayat pada kelajuan biasa."
+   }
+  },
+  {
+   "id": "snd-44",
+   "type": "say",
+   "band": 4,
+   "topic": "mixed",
+   "context": "Team meeting",
+   "text": "Let me run through the results with the whole team.",
+   "focus": [
+    "run",
+    "through",
+    "results"
+   ],
+   "rule": {
+    "en": "Slow down for the marked words: L with the tongue tip up, R with the tongue touching nothing, TH with the tongue between the teeth. Then say the whole sentence at normal speed.",
+    "ja": "印のついた単語はゆっくり：L は舌先を上に、R は舌をどこにもつけず、TH は舌を歯の間に。そのあと文全体をふつうの速さで言いましょう。",
+    "ja_en": "Slowly for the marked words: L with the tongue tip up, R with the tongue touching nowhere, TH with the tongue between the teeth. After that, say the whole sentence at normal speed.",
+    "ms": "Perlahankan perkataan yang ditanda: L dengan hujung lidah ke atas, R tanpa lidah menyentuh apa-apa, TH dengan lidah di antara gigi. Kemudian sebut seluruh ayat pada kelajuan biasa."
+   }
+  },
+  {
+   "id": "snd-45",
+   "type": "say",
+   "band": 4,
+   "topic": "mixed",
+   "context": "Explaining a delay",
+   "text": "The truck arrived late, so the delivery reached the client on Thursday.",
+   "focus": [
+    "truck",
+    "arrived",
+    "late",
+    "delivery",
+    "reached",
+    "Thursday"
+   ],
+   "rule": {
+    "en": "Slow down for the marked words: L with the tongue tip up, R with the tongue touching nothing, TH with the tongue between the teeth. Then say the whole sentence at normal speed.",
+    "ja": "印のついた単語はゆっくり：L は舌先を上に、R は舌をどこにもつけず、TH は舌を歯の間に。そのあと文全体をふつうの速さで言いましょう。",
+    "ja_en": "Slowly for the marked words: L with the tongue tip up, R with the tongue touching nowhere, TH with the tongue between the teeth. After that, say the whole sentence at normal speed.",
+    "ms": "Perlahankan perkataan yang ditanda: L dengan hujung lidah ke atas, R tanpa lidah menyentuh apa-apa, TH dengan lidah di antara gigi. Kemudian sebut seluruh ayat pada kelajuan biasa."
+   }
+  }
+ ]
+}
