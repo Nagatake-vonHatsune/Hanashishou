@@ -118,9 +118,9 @@ describe('the meaning rule', () => {
   it('every option in every lesson, grammar pack and email has a meaning that passes', () => {
     const res = checkAllLessons(CONTENT, ['ja', 'ms']);
     const counts = meaningCounts(CONTENT, res.lessons);
-    expect(counts.map((c) => c.where).sort()).toEqual(['biz-calls', 'biz-meetings', 'biz-negotiating', 'biz-numbers', 'biz-team-presentation', 'biz-uncertain-finding', 'biz-workshop-change', 'daily-health', 'daily-home', 'daily-services', 'daily-social', 'emails (pack)', 'prepositions (pack)', 'prepositions-lesson', 'softening (pack)', 'softening-lesson', 'tenses (pack)', 'tenses-lesson']);
+    expect(counts.map((c) => c.where).sort()).toEqual(['articles (pack)', 'biz-calls', 'biz-meetings', 'biz-negotiating', 'biz-numbers', 'biz-team-presentation', 'biz-uncertain-finding', 'biz-workshop-change', 'countables (pack)', 'daily-health', 'daily-home', 'daily-services', 'daily-social', 'emails (pack)', 'prepositions (pack)', 'prepositions-lesson', 'softening (pack)', 'softening-lesson', 'tenses (pack)', 'tenses-lesson']);
     for (const c of counts) expect(c.withMeaning, c.where).toBe(c.options);
-    expect(counts.reduce((n, c) => n + c.options, 0)).toBe(1771);
+    expect(counts.reduce((n, c) => n + c.options, 0)).toBe(2005);
   });
 
   it('the lesson checker fails a right, a wrong or a blunt option without a meaning', () => {

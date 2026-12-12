@@ -18,11 +18,17 @@ export const FOCUS_BANDS: FocusBand[] = [2, 3, 4];
 
 export type FocusKind = 'grammar' | 'email' | 'talk';
 
+/** Optional shelf on Focus home: packs in a group are listed under its own heading after the other packs.
+ *  'trouble' = trouble spots for Japanese speakers (articles, plurals, in/on/at, present perfect, sounds). */
+export const PACK_GROUPS = ['trouble'] as const;
+export type PackGroup = (typeof PACK_GROUPS)[number];
+
 interface PackBase {
   id: string;
   kind: FocusKind;
   icon: string;
   order: number;
+  group?: PackGroup;
   title: Text3;
   summary: Text3;
 }
@@ -172,6 +178,7 @@ export interface FocusPackMeta {
   kind: FocusKind;
   icon: string;
   order: number;
+  group?: PackGroup;
   title: Text3;
   summary: Text3;
   bands: FocusBand[];

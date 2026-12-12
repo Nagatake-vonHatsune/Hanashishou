@@ -8,7 +8,7 @@ import { cl, t } from '../i18n';
 import { update, currentTarget } from '../store';
 import { pickRound, txIn, type RoundMode } from '../focus/logic';
 import { unitRecord } from '../focus/record';
-import { FOCUS_BANDS, LESSON_GROUPS, type FocusBand, type FocusIndex, type FocusPack, type FocusPackMeta, type GrammarPack, type Lesson, type LessonMeta, type Text3 } from '../focus/types';
+import { FOCUS_BANDS, LESSON_GROUPS, PACK_GROUPS, type FocusBand, type FocusIndex, type FocusPack, type FocusPackMeta, type GrammarPack, type Lesson, type LessonMeta, type Text3 } from '../focus/types';
 import { LessonRun } from '../focus/LessonRun';
 import { GrammarRound } from '../focus/GrammarRound';
 import { EmailRun } from '../focus/EmailRun';
@@ -71,7 +71,6 @@ export function Focus({ pack, unit, mode, topic }: { pack?: string; unit?: strin
 function FocusHome({ index }: { index: FocusIndex }) {
   const profile = useProfile();
   const { cls } = useFocusView();
-  const ui = profile.settings.uiLang;
   return (
     <div class={cls} data-testid="focus-home">
       <FocusHeader title={`${ICON_FOCUS} ${t('focus.title')}`} back={href.home()} />
@@ -101,21 +100,41 @@ function FocusHome({ index }: { index: FocusIndex }) {
         </section>
       )}
       <div class="focus-packs">
-        {index.packs.map((p) => (
-          <a key={p.id} class="card focus-pack" href={href.focus(p.id)} data-testid="focus-pack">
-            <span class="focus-pack-icon" aria-hidden="true">{p.icon}</span>
-            <span class="focus-pack-body">
-              <span class="card-kicker">{t(`focus.kind.${p.kind}`)}</span>
-              <strong>{txIn(p.title, ui)}</strong>
-              <span class="muted small">{txIn(p.summary, ui)}</span>
-              <BandChips bands={p.bands} />
-              <span class="muted small">{t(`focus.count.${p.kind}`, { n: p.count })} · {t('focus.done', { n: doneCount(p, profile.focus?.units) })}</span>
-            </span>
-          </a>
-        ))}
+        {index.packs.filter((p) => !p.group).map((p) => <PackCard key={p.id} p={p} />)}
       </div>
+      {PACK_GROUPS.map((g) => {
+        const ps = index.packs.filter((p) => p.group === g);
+        if (!ps.length) return null;
+        return (
+          <section key={g} class="focus-pack-group" data-testid={`pack-group-${g}`}>
+            <h2 class="card-kicker">{t(`focus.group.${g}`)}</h2>
+            <p class="muted small">{t(`focus.group.${g}.intro`)}</p>
+            <div class="focus-packs">
+              {ps.map((p) => <PackCard key={p.id} p={p} />)}
+            </div>
+          </section>
+        );
+      })}
       <p class="footnote muted">{t('focus.privacy')}</p>
     </div>
+  );
+}
+
+/** A practice pack on Focus home: kind, title, summary, levels and how many units are done. */
+function PackCard({ p }: { p: FocusPackMeta }) {
+  const profile = useProfile();
+  const ui = profile.settings.uiLang;
+  return (
+    <a class="card focus-pack" href={href.focus(p.id)} data-testid="focus-pack">
+      <span class="focus-pack-icon" aria-hidden="true">{p.icon}</span>
+      <span class="focus-pack-body">
+        <span class="card-kicker">{t(`focus.kind.${p.kind}`)}</span>
+        <strong>{txIn(p.title, ui)}</strong>
+        <span class="muted small">{txIn(p.summary, ui)}</span>
+        <BandChips bands={p.bands} />
+        <span class="muted small">{t(`focus.count.${p.kind}`, { n: p.count })} · {t('focus.done', { n: doneCount(p, profile.focus?.units) })}</span>
+      </span>
+    </a>
   );
 }
 

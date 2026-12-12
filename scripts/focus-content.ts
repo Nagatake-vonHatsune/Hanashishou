@@ -12,7 +12,7 @@ import { buildLessons } from './lesson-content';
 import { errorTypesFor, VERDICTS } from '../src/focus/types';
 import { meaningProblem } from '../src/focus/lesson';
 import {
-  FOCUS_BANDS, GAP_PARTS, type Email, type FocusBand, type FocusIndex, type FocusPack, type FocusPackMeta, type GrammarPack, type Text3,
+  FOCUS_BANDS, GAP_PARTS, PACK_GROUPS, type Email, type FocusBand, type FocusIndex, type FocusPack, type FocusPackMeta, type GrammarPack, type Text3,
 } from '../src/focus/types';
 
 interface Ctx {
@@ -101,6 +101,7 @@ function buildFocusFor(base: Ctx, target: string, dir: string, outDir: string): 
     if (RESERVED_IDS.includes(pack.id)) err(where, `the id "${pack.id}" is reserved (a route or an output folder)`);
     ids.add(pack.id);
     if (!KINDS.includes(pack.kind)) err(where, `unknown kind "${pack.kind}"`);
+    if (pack.group !== undefined && !(PACK_GROUPS as readonly string[]).includes(pack.group)) err(where, `unknown group "${pack.group}"`);
     text(where, pack.title, 'title');
     text(where, pack.summary, 'summary');
     const unitIds = new Set<string>();
@@ -208,7 +209,7 @@ function buildFocusFor(base: Ctx, target: string, dir: string, outDir: string): 
     for (const u of list) perBand[u.band] = (perBand[u.band] ?? 0) + 1;
     units += list.length;
     metas.push({
-      id: pack.id, kind: pack.kind, icon: pack.icon, order: pack.order, title: pack.title, summary: pack.summary,
+      id: pack.id, kind: pack.kind, icon: pack.icon, order: pack.order, ...(pack.group ? { group: pack.group } : {}), title: pack.title, summary: pack.summary,
       bands: FOCUS_BANDS.filter((b) => perBand[b]), count: list.length, perBand,
     });
     const outFile = path.join(outDir, `${pack.id}.json`);

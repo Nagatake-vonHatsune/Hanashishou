@@ -195,6 +195,8 @@ Focused activity packs outside the scene mode, for targeted practice in class (o
 
 **Pack A, grammar** (three packs of 30 items, 10 per band): tenses at work; prepositions; softening and conditionals. Item types: choose the right form (3 or 4 options, a one-line explanation for every option), fix the mistake (tap the wrong word, then choose the correction), build the sentence (the Sentence Builder). Every item has a band, a short rule note and a work context set in Malaysia.
 
+**Trouble spots for Japanese speakers** (Sam, 12 Dec 2026): grammar packs on their own shelf on Focus home, after the other packs, in the same formats as Pack A: a, an and the (45 items); plurals and countable nouns (45 items). Each rule note says why the slip is common for Japanese speakers.
+
 **Pack B, finish the email** (8 emails): ask for information, reschedule a meeting, chase a late reply, apologise for a delay, decline politely, confirm arrangements, introduce a colleague, reply to a complaint. Each has a brief (who, why, relationship), 3 to 5 gaps whose options differ in register (too casual / right / too stiff) with a note on each, a "write your own" step, model answers at bands 2, 3 and 4, and a self-check list the learner ticks.
 
 **Pack C, free talk** (12 prompt cards, B1 to C1, mostly business): topic, 3 guiding questions, a framework from `content/shared/frameworks.json`, 4 to 6 useful phrases and buy-time phrases. Flow: optional speaking timer (30, 60, 90 or 120 s), self-rating, then model answers at bands 2, 3 and 4 read aloud with text-to-speech (replay and slow).
