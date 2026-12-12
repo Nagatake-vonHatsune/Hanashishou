@@ -1444,6 +1444,708 @@
         "ja": "telah pun＝確かにもう〜された。pun が強調を加えます。改まった報告書でよく使います。",
         "ja_en": "telah pun = certainly already done. pun adds emphasis. Often used in formal reports."
       }
+    },
+    {
+      "id": "ms-asp-31",
+      "type": "choose",
+      "band": 2,
+      "topic": "done",
+      "context": "Handing travel papers to Puan Kavitha, Tsubame Components, Seremban",
+      "prompt": "Tiket kapal terbang Encik Tanaka? Saya ___ cetak tadi. Ini dia.",
+      "options": [
+        {
+          "text": "sudah",
+          "meaning": {
+            "en": "sudah = already, done; you printed the tickets 'tadi' (earlier today) and hand them over.",
+            "ja": "sudah＝もう〜した。「tadi（さっき）」印刷して、今渡している。",
+            "ja_en": "sudah = already did ~. Printed 'tadi' (a while ago) and handing over now."
+          },
+          "why": {
+            "en": "Sudah before the verb shows the printing is finished; 'Ini dia' (Here it is) proves it.",
+            "ja": "動詞の前の sudah で印刷が終わったことを示します。「Ini dia（はい、どうぞ）」がその証拠です。",
+            "ja_en": "With sudah before the verb you show the printing finished. 'Ini dia (here you are)' is the proof."
+          }
+        },
+        {
+          "text": "belum",
+          "meaning": {
+            "en": "belum = not yet; but you are handing the tickets over, so they are printed.",
+            "ja": "belum＝まだ〜していない。でもチケットを渡しているので、もう印刷済み。",
+            "ja_en": "belum = haven't done yet. But you are handing over the tickets, so already printed."
+          },
+          "why": {
+            "en": "Belum cetak means nothing is printed yet, which clashes with 'tadi' and 'Ini dia'.",
+            "ja": "belum cetak だと「まだ印刷していない」になり、「tadi」や「Ini dia」と合いません。",
+            "ja_en": "With belum cetak it becomes 'haven't printed yet', which doesn't match 'tadi' or 'Ini dia'."
+          }
+        },
+        {
+          "text": "masih",
+          "meaning": {
+            "en": "masih = still (it goes on); the printing is over, since the tickets are in your hand.",
+            "ja": "masih＝まだ（続いている）。チケットは手元にあるので、印刷はもう終わっている。",
+            "ja_en": "masih = still (continuing). The tickets are at hand, so printing is already over."
+          },
+          "why": {
+            "en": "Masih cetak would mean you are still printing, not that the tickets are ready.",
+            "ja": "masih cetak だと「まだ印刷している」の意味になり、チケットができている状況に合いません。",
+            "ja_en": "masih cetak would mean 'still printing', not fitting a situation where the tickets are ready."
+          }
+        }
+      ],
+      "rule": {
+        "en": "sudah + verb = already done. The verb stays the same (cetak); a time word such as tadi or semalam can go with it.",
+        "ja": "sudah＋動詞＝もう〜した。動詞（cetak）の形は変わりません。tadi や semalam のような時の言葉と一緒に使えます。",
+        "ja_en": "sudah + verb = already did ~. The verb (cetak) doesn't change form. It can be used together with time words like tadi or semalam."
+      }
+    },
+    {
+      "id": "ms-asp-32",
+      "type": "choose",
+      "band": 2,
+      "topic": "not_yet",
+      "context": "Telling a visitor about the pantry, Mutiara Digital, Cyberjaya",
+      "prompt": "Maaf, mesin kopi di pantri ___ boleh guna hari ini. Mesin itu rosak.",
+      "options": [
+        {
+          "text": "tidak",
+          "meaning": {
+            "en": "tidak = not; it negates 'boleh guna' (can use), a verb phrase, not a noun.",
+            "ja": "tidak＝〜ない。名詞ではなく、動詞句「boleh guna（使える）」を否定する。",
+            "ja_en": "tidak = not. Negates the verb phrase 'boleh guna' (can use), not a noun."
+          },
+          "why": {
+            "en": "Tidak goes before verbs and adjectives: tidak boleh guna means 'cannot be used'.",
+            "ja": "tidak は動詞や形容詞の前に置きます。tidak boleh guna で「使えない」です。",
+            "ja_en": "tidak is placed before verbs and adjectives. tidak boleh guna is 'can't use'."
+          }
+        },
+        {
+          "text": "bukan",
+          "meaning": {
+            "en": "bukan = not (for nouns); 'boleh guna' is not a noun, so use tidak.",
+            "ja": "bukan＝〜ではない（名詞の否定）。「boleh guna」は名詞ではないので tidak を使う。",
+            "ja_en": "bukan = is not ~ (negating nouns). 'boleh guna' is not a noun, so use tidak."
+          },
+          "why": {
+            "en": "Bukan is for 'this is not X' with a noun, such as bukan mesin kopi.",
+            "ja": "bukan は bukan mesin kopi のように、名詞で「〜ではない」と言うときに使います。",
+            "ja_en": "bukan is used when saying 'is not ~' with a noun, like bukan mesin kopi."
+          }
+        },
+        {
+          "text": "masih",
+          "meaning": {
+            "en": "masih = still (it goes on); 'masih boleh guna' clashes with 'rosak' (broken).",
+            "ja": "masih＝まだ（続いている）。「masih boleh guna（まだ使える）」は「rosak（壊れた）」と矛盾する。",
+            "ja_en": "masih = still (continuing). 'masih boleh guna' (can still use) contradicts 'rosak' (broken)."
+          },
+          "why": {
+            "en": "Masih boleh guna means the machine still works, but it is broken.",
+            "ja": "masih boleh guna だと「まだ使える」になりますが、機械は壊れています。",
+            "ja_en": "With masih boleh guna it becomes 'can still use', but the machine is broken."
+          }
+        }
+      ],
+      "rule": {
+        "en": "tidak + verb or adjective (tidak boleh, tidak sejuk); bukan + noun (bukan mesin kopi). Japanese 'nai' covers both.",
+        "ja": "tidak＋動詞・形容詞（tidak boleh, tidak sejuk）、bukan＋名詞（bukan mesin kopi）。日本語の「ない」は両方に当たります。",
+        "ja_en": "tidak + verb/adjective (tidak boleh, tidak sejuk), bukan + noun (bukan mesin kopi). Japanese 'nai' corresponds to both."
+      }
+    },
+    {
+      "id": "ms-asp-33",
+      "type": "choose",
+      "band": 2,
+      "topic": "future",
+      "context": "Briefing reception about tomorrow's visitor, Hoshizora Trading, Kuala Lumpur",
+      "prompt": "Esok pukul sepuluh, Encik Gopal ___ datang ambil kotak itu di kaunter.",
+      "options": [
+        {
+          "text": "akan",
+          "meaning": {
+            "en": "akan = will; Encik Gopal comes 'esok' (tomorrow), so it is a plan.",
+            "ja": "akan＝〜する予定。Gopal さんは「esok（明日）」来るので予定の話。",
+            "ja_en": "akan = plan to do. Mr Gopal comes 'esok' (tomorrow), so it is talk of a plan."
+          },
+          "why": {
+            "en": "Akan before the verb shows a future action, such as a visit tomorrow at ten.",
+            "ja": "動詞の前の akan は、明日10時の来訪のような未来の動作を表します。",
+            "ja_en": "akan before the verb shows a future action like a visit at 10 tomorrow."
+          }
+        },
+        {
+          "text": "sudah",
+          "meaning": {
+            "en": "sudah = already, done; it can't go with 'esok' (tomorrow).",
+            "ja": "sudah＝もう〜した。「esok（明日）」とは使えない。",
+            "ja_en": "sudah = already did. Can't be used with 'esok' (tomorrow)."
+          },
+          "why": {
+            "en": "Sudah says the pickup has happened, but tomorrow has not come yet.",
+            "ja": "sudah だと受け取りがもう済んだことになりますが、明日はまだ来ていません。",
+            "ja_en": "With sudah the pickup becomes already done, but tomorrow hasn't come yet."
+          }
+        },
+        {
+          "text": "masih",
+          "meaning": {
+            "en": "masih = still (it goes on); a visit tomorrow has not started, so it can't go on.",
+            "ja": "masih＝まだ（続いている）。明日の来訪はまだ始まっていないので、続いていることはない。",
+            "ja_en": "masih = still (continuing). Tomorrow's visit hasn't started, so it can't be continuing."
+          },
+          "why": {
+            "en": "Masih is for something going on now, not for a plan.",
+            "ja": "masih は今続いていることに使い、予定には使いません。",
+            "ja_en": "masih is used for things continuing now, not for plans."
+          }
+        }
+      ],
+      "rule": {
+        "en": "akan + verb = will, for plans: Esok dia akan datang. The verb itself does not change for the future.",
+        "ja": "akan＋動詞＝〜する（予定）：Esok dia akan datang。未来でも動詞の形は変わりません。",
+        "ja_en": "akan + verb = will do (plan): Esok dia akan datang. Even for the future, the verb's form doesn't change."
+      }
+    },
+    {
+      "id": "ms-asp-34",
+      "type": "fix",
+      "band": 2,
+      "topic": "progress",
+      "context": "A client calls for your colleague, Midori Engineering, Bangi",
+      "sentence": "Puan Mei Ling [belum] cuti. Dia masuk pejabat semula hari Isnin.",
+      "options": [
+        {
+          "text": "masih",
+          "meaning": {
+            "en": "masih = still; her leave has begun and goes on until Monday.",
+            "ja": "masih＝まだ（続いている）。休暇はもう始まっていて、月曜まで続く。",
+            "ja_en": "masih = still (continuing). The leave has already started and continues until Monday."
+          },
+          "why": {
+            "en": "Masih cuti means she is still on leave. Belum cuti would mean her leave has not started.",
+            "ja": "masih cuti は「まだ休暇中」です。belum cuti だと「まだ休暇に入っていない」の意味になります。",
+            "ja_en": "masih cuti is 'still on leave'. belum cuti would mean 'hasn't gone on leave yet'."
+          }
+        },
+        {
+          "text": "pernah",
+          "meaning": {
+            "en": "pernah = ever, have done before; it doesn't say she is away now.",
+            "ja": "pernah＝〜したことがある。今いないことは表せない。",
+            "ja_en": "pernah = have done before. Can't express that she is away now."
+          },
+          "why": {
+            "en": "Pernah cuti is about past experience, not leave that is going on now.",
+            "ja": "pernah cuti は過去の経験の話で、今続いている休暇ではありません。",
+            "ja_en": "pernah cuti is talk of past experience, not leave continuing now."
+          }
+        },
+        {
+          "text": "tidak",
+          "meaning": {
+            "en": "tidak = not; but she returns 'hari Isnin' (Monday), so she is away now.",
+            "ja": "tidak＝〜ない。でも「hari Isnin（月曜）」に戻るので、今は休んでいる。",
+            "ja_en": "tidak = not. But she comes back 'hari Isnin' (Monday), so she is off now."
+          },
+          "why": {
+            "en": "Tidak cuti says she is not on leave, which clashes with coming back on Monday.",
+            "ja": "tidak cuti だと「休暇ではない」になり、月曜に戻ることと合いません。",
+            "ja_en": "With tidak cuti it becomes 'not on leave', not matching coming back on Monday."
+          }
+        }
+      ],
+      "corrected": "Puan Mei Ling masih cuti. Dia masuk pejabat semula hari Isnin.",
+      "rule": {
+        "en": "masih = still (it goes on): masih cuti, masih tunggu. belum = not yet (it has not started): belum siap.",
+        "ja": "masih＝まだ（続いている）：masih cuti, masih tunggu。belum＝まだ〜ていない（始まっていない）：belum siap。",
+        "ja_en": "masih = still (continuing): masih cuti, masih tunggu. belum = not yet ~ (hasn't started): belum siap."
+      }
+    },
+    {
+      "id": "ms-asp-35",
+      "type": "build",
+      "band": 2,
+      "topic": "progress",
+      "context": "Warning visitors about a wet floor, Kenari Foods, Klang",
+      "target": "Pekerja kami sedang cuci lantai di lobi.",
+      "distractors": [
+        "akan"
+      ],
+      "direction": "back",
+      "rule": {
+        "en": "sedang + verb = doing it right now: sedang cuci, sedang tulis. Put sedang straight before the verb.",
+        "ja": "sedang＋動詞＝今まさに〜している：sedang cuci, sedang tulis。sedang は動詞のすぐ前に置きます。",
+        "ja_en": "sedang + verb = doing right now: sedang cuci, sedang tulis. Put sedang right before the verb."
+      }
+    },
+    {
+      "id": "ms-asp-36",
+      "type": "choose",
+      "band": 3,
+      "topic": "done",
+      "context": "A colleague offers to send a document for you, Aozora Electronics, Penang",
+      "prompt": "A: Perlukah saya hantar dokumen itu kepada Puan Aini?\nB: Tidak perlu, saya ___ menghantarnya pagi tadi.",
+      "options": [
+        {
+          "text": "sudah",
+          "meaning": {
+            "en": "sudah = already, done; the document went 'pagi tadi' (earlier this morning), so no help is needed.",
+            "ja": "sudah＝もう〜した。書類は「pagi tadi（今朝）」送ったので、手伝いは要らない。",
+            "ja_en": "sudah = already did ~. Sent the document 'pagi tadi' (this morning), so help isn't needed."
+          },
+          "why": {
+            "en": "Sudah shows the sending is finished, which is why you say Tidak perlu (no need).",
+            "ja": "sudah で送付が済んだことを示します。だから Tidak perlu（必要ない）と言えます。",
+            "ja_en": "With sudah you show the sending finished. That is why you can say Tidak perlu (not needed)."
+          }
+        },
+        {
+          "text": "belum",
+          "meaning": {
+            "en": "belum = not yet; then you would accept the offer, not say 'Tidak perlu'.",
+            "ja": "belum＝まだ〜していない。それなら申し出を断らず、受けるはず。",
+            "ja_en": "belum = haven't done yet. Then you'd accept the offer, not refuse it."
+          },
+          "why": {
+            "en": "Belum menghantarnya means it has not gone yet, which clashes with 'pagi tadi'.",
+            "ja": "belum menghantarnya だと「まだ送っていない」になり、「pagi tadi（今朝）」と合いません。",
+            "ja_en": "With belum menghantarnya it becomes 'haven't sent yet', not matching 'pagi tadi' (this morning)."
+          }
+        },
+        {
+          "text": "akan",
+          "meaning": {
+            "en": "akan = will; it can't go with 'pagi tadi' (earlier this morning).",
+            "ja": "akan＝〜する予定。「pagi tadi（今朝）」とは使えない。",
+            "ja_en": "akan = plan to do. Can't be used with 'pagi tadi' (this morning)."
+          },
+          "why": {
+            "en": "Akan points to the future, but this morning is already over.",
+            "ja": "akan は未来を表しますが、今朝はもう過ぎています。",
+            "ja_en": "akan shows the future, but this morning has already passed."
+          }
+        }
+      ],
+      "rule": {
+        "en": "sudah + verb = already done; in writing and formal speech, telah means the same. Tadi, pagi tadi and semalam mark the past.",
+        "ja": "sudah＋動詞＝もう〜した。書き言葉や改まった場面では telah も同じ意味です。tadi、pagi tadi、semalam は過去を表します。",
+        "ja_en": "sudah + verb = already did ~. In written or formal situations telah has the same meaning too. tadi, pagi tadi, semalam show the past."
+      }
+    },
+    {
+      "id": "ms-asp-37",
+      "type": "choose",
+      "band": 3,
+      "topic": "progress",
+      "context": "Leaving the office late, Hoshizora Trading, Kuala Lumpur",
+      "prompt": "Walaupun sudah pukul lapan malam, Encik Kumar ___ bekerja di mejanya.",
+      "options": [
+        {
+          "text": "masih",
+          "meaning": {
+            "en": "masih = still; Encik Kumar keeps working although it is already eight at night.",
+            "ja": "masih＝まだ（続いている）。夜8時なのに Kumar さんはまだ働いている。",
+            "ja_en": "masih = still (continuing). Even though it's 8 at night, Mr Kumar is still working."
+          },
+          "why": {
+            "en": "Masih shows work that started earlier and goes on later than expected, as 'Walaupun' (although) suggests.",
+            "ja": "masih は前に始まった仕事が予想より遅くまで続いていることを表します。「Walaupun（〜なのに）」に合います。",
+            "ja_en": "masih shows work that started earlier continuing later than expected. Fits 'Walaupun' (even though)."
+          }
+        },
+        {
+          "text": "belum",
+          "meaning": {
+            "en": "belum = not yet; 'belum bekerja' would mean he has not started work.",
+            "ja": "belum＝まだ〜していない。「belum bekerja」だと仕事を始めていない意味になる。",
+            "ja_en": "belum = haven't done yet. 'belum bekerja' becomes the meaning of not having started work."
+          },
+          "why": {
+            "en": "Belum bekerja says he has not begun work, which makes no sense at eight at night.",
+            "ja": "belum bekerja だと「まだ働き始めていない」になり、夜8時の状況として不自然です。",
+            "ja_en": "With belum bekerja it becomes 'hasn't started working yet', unnatural as a situation at 8 at night."
+          }
+        },
+        {
+          "text": "pernah",
+          "meaning": {
+            "en": "pernah = ever, have done before; it tells of experience, not work going on now.",
+            "ja": "pernah＝〜したことがある。経験を表し、今続いている仕事は表さない。",
+            "ja_en": "pernah = have done before. Shows experience, not work continuing now."
+          },
+          "why": {
+            "en": "Pernah bekerja means he has worked there at some time, not that he is at his desk now.",
+            "ja": "pernah bekerja は「以前働いたことがある」で、今机で働いているという意味になりません。",
+            "ja_en": "pernah bekerja is 'have worked before'; it doesn't mean he is working at his desk now."
+          }
+        }
+      ],
+      "rule": {
+        "en": "masih + verb = still doing it, often later or longer than expected. Japanese 'mada' here is masih, not belum.",
+        "ja": "masih＋動詞＝まだ〜している（予想より遅く・長く続くことが多い）。ここでの「まだ」は belum ではなく masih です。",
+        "ja_en": "masih + verb = still doing ~ (often continuing later or longer than expected). 'Mada' here is masih, not belum."
+      }
+    },
+    {
+      "id": "ms-asp-38",
+      "type": "choose",
+      "band": 3,
+      "topic": "future",
+      "context": "Asking your manager for a day off, Midori Engineering, Bangi",
+      "prompt": "Puan Rosnah, saya ___ memohon cuti pada hari Jumaat ini. Boleh?",
+      "options": [
+        {
+          "text": "hendak",
+          "meaning": {
+            "en": "hendak = to want, wish (standard); you say what you plan to ask for, politely.",
+            "ja": "hendak＝〜したい（標準語・丁寧）。これからお願いしたいことを丁寧に伝える。",
+            "ja_en": "hendak = want to (standard, polite). Politely conveys what you want to ask for from now."
+          },
+          "why": {
+            "en": "Hendak + verb gives a plan or wish. It is the standard, polite form of nak.",
+            "ja": "hendak＋動詞で予定や希望を表します。nak の標準的で丁寧な形です。",
+            "ja_en": "hendak + verb shows a plan or wish. It's the standard, polite form of nak."
+          }
+        },
+        {
+          "text": "sudah",
+          "meaning": {
+            "en": "sudah = already, done; then you wouldn't still ask 'Boleh?' (May I?).",
+            "ja": "sudah＝もう〜した。それなら「Boleh?（いいですか）」と聞く必要はない。",
+            "ja_en": "sudah = already did ~. Then there'd be no need to ask 'Boleh?' (Is it OK?)."
+          },
+          "why": {
+            "en": "Sudah memohon says the request is made already, so asking permission comes too late.",
+            "ja": "sudah memohon だと申請はもう済んだことになり、許可を求めるのは順番が逆です。",
+            "ja_en": "With sudah memohon the application is already done, so asking permission is in the wrong order."
+          }
+        },
+        {
+          "text": "sedang",
+          "meaning": {
+            "en": "sedang = in the middle of (-ing); you ask before the request, not in the middle of it.",
+            "ja": "sedang＝〜しているところ。申請の最中ではなく、申請の前に聞いている。",
+            "ja_en": "sedang = in the middle of doing. You're asking before the application, not in the middle of it."
+          },
+          "why": {
+            "en": "Sedang memohon means the request is under way now, which does not fit asking 'Boleh?' first.",
+            "ja": "sedang memohon だと「今申請している最中」になり、先に「Boleh?」と聞く流れに合いません。",
+            "ja_en": "sedang memohon becomes 'in the middle of applying now', not fitting the flow of first asking 'Boleh?'."
+          }
+        }
+      ],
+      "rule": {
+        "en": "hendak (spoken nak) + verb = want to, intend to. Use hendak with a manager or in writing; mahu also works.",
+        "ja": "hendak（話し言葉は nak）＋動詞＝〜したい・〜するつもり。上司や書き言葉には hendak を使います。mahu も使えます。",
+        "ja_en": "hendak (spoken: nak) + verb = want to, intend to. Use hendak with a boss or in writing. mahu can also be used."
+      }
+    },
+    {
+      "id": "ms-asp-39",
+      "type": "fix",
+      "band": 3,
+      "topic": "not_yet",
+      "context": "Chatting about getting to work in Kuala Lumpur, Hoshizora Trading",
+      "sentence": "Encik Takahashi [tidak lagi] menaiki LRT kerana dia baru tiba di Malaysia minggu lalu.",
+      "options": [
+        {
+          "text": "belum pernah",
+          "meaning": {
+            "en": "belum pernah = never yet; he arrived last week, so he may still try the LRT.",
+            "ja": "belum pernah＝まだ〜したことがない。先週来たばかりなので、これから乗るかもしれない。",
+            "ja_en": "belum pernah = haven't done yet. Just came last week, so may ride it from now."
+          },
+          "why": {
+            "en": "Belum pernah fits a first time still to come. Tidak lagi would mean he rode it before and stopped.",
+            "ja": "belum pernah は、まだ初めてが来ていないことに合います。tidak lagi だと「前は乗ったがやめた」の意味になります。",
+            "ja_en": "belum pernah fits a first time that hasn't come yet. tidak lagi becomes 'rode before but stopped'."
+          }
+        },
+        {
+          "text": "masih",
+          "meaning": {
+            "en": "masih = still (it goes on); it says he keeps riding the LRT, not a first time.",
+            "ja": "masih＝まだ（続いている）。乗り続けている意味になり、初めての話にならない。",
+            "ja_en": "masih = still (continuing). Becomes the meaning of continuing to ride, not talk of a first time."
+          },
+          "why": {
+            "en": "Masih menaiki LRT means he still rides it, but he has only just arrived.",
+            "ja": "masih menaiki LRT は「今も乗っている」ですが、彼は来たばかりです。",
+            "ja_en": "masih menaiki LRT is 'still rides now', but he has just arrived."
+          }
+        },
+        {
+          "text": "sudah pernah",
+          "meaning": {
+            "en": "sudah pernah = has already done before; it clashes with arriving only last week.",
+            "ja": "sudah pernah＝もう〜したことがある。先週来たばかりという話と合わない。",
+            "ja_en": "sudah pernah = already have done ~. Doesn't match the talk of just having come last week."
+          },
+          "why": {
+            "en": "Sudah pernah says he has ridden it, so 'kerana' (because) he just arrived makes no sense.",
+            "ja": "sudah pernah だと「乗ったことがある」になり、「来たばかりだから（kerana）」の理由とつながりません。",
+            "ja_en": "With sudah pernah it becomes 'has ridden', and it doesn't connect to the reason 'because (kerana) he just came'."
+          }
+        }
+      ],
+      "corrected": "Encik Takahashi belum pernah menaiki LRT kerana dia baru tiba di Malaysia minggu lalu.",
+      "rule": {
+        "en": "belum pernah = never yet (it may still happen). tidak lagi = no longer (you did it before, then stopped).",
+        "ja": "belum pernah＝まだ〜したことがない（これからあり得る）。tidak lagi＝もう〜しない（前はしていたがやめた）。",
+        "ja_en": "belum pernah = haven't done ~ yet (could happen from now). tidak lagi = no longer do (did before but stopped)."
+      }
+    },
+    {
+      "id": "ms-asp-40",
+      "type": "build",
+      "band": 3,
+      "topic": "done",
+      "context": "Telling your manager about a new order, Kenari Foods, Klang",
+      "target": "Kami baru sahaja menerima pesanan daripada pelanggan di Melaka.",
+      "distractors": [
+        "pernah"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "baru sahaja + verb = have just done it, a moment ago. Use daripada with people: daripada pelanggan.",
+        "ja": "baru sahaja＋動詞＝たった今〜したところ。人「から」には daripada を使います：daripada pelanggan。",
+        "ja_en": "baru sahaja + verb = have just done ~ right now. For 'from' people use daripada: daripada pelanggan."
+      }
+    },
+    {
+      "id": "ms-asp-41",
+      "type": "choose",
+      "band": 4,
+      "topic": "done",
+      "context": "Minutes of a management meeting, Tsubame Components",
+      "prompt": "Mesyuarat pengurusan semalam ___ meluluskan bajet latihan kakitangan bagi tahun 2027.",
+      "options": [
+        {
+          "text": "telah",
+          "meaning": {
+            "en": "telah = already, done (formal sudah); it reports a decision completed at yesterday's meeting.",
+            "ja": "telah＝もう〜した（sudah の改まった形）。昨日の会議で決まったことを報告する。",
+            "ja_en": "telah = already did (formal form of sudah). Reports what was decided at yesterday's meeting."
+          },
+          "why": {
+            "en": "Telah suits minutes: it records one finished action at a known time (semalam).",
+            "ja": "telah は議事録に合います。決まった時（semalam）に終わった一つの行為を記録します。",
+            "ja_en": "telah fits minutes. Records one action finished at a known time (semalam)."
+          }
+        },
+        {
+          "text": "pernah",
+          "meaning": {
+            "en": "pernah = ever, have done before; it gives experience, not one decision made yesterday.",
+            "ja": "pernah＝〜したことがある。経験を表し、昨日の一回の決定は表さない。",
+            "ja_en": "pernah = have done before. Shows experience, not one decision yesterday."
+          },
+          "why": {
+            "en": "Pernah means 'at some time before'. It cannot report a specific decision at a known meeting.",
+            "ja": "pernah は「以前いつか」の意味で、特定の会議での決定の報告には使えません。",
+            "ja_en": "pernah means 'sometime before' and can't be used to report a decision at a specific meeting."
+          }
+        },
+        {
+          "text": "akan",
+          "meaning": {
+            "en": "akan = will; it clashes with 'semalam' (yesterday).",
+            "ja": "akan＝〜する予定。「semalam（昨日）」と矛盾する。",
+            "ja_en": "akan = plan to do. Contradicts 'semalam' (yesterday)."
+          },
+          "why": {
+            "en": "Akan points to the future, but the meeting was yesterday.",
+            "ja": "akan は未来を表しますが、会議は昨日でした。",
+            "ja_en": "akan shows the future, but the meeting was yesterday."
+          }
+        }
+      ],
+      "rule": {
+        "en": "telah = sudah in formal writing, for a finished action at a known time. pernah = at some time before (experience).",
+        "ja": "telah は書き言葉の sudah で、決まった時に終わった行為に使います。pernah は「以前いつか（経験）」です。",
+        "ja_en": "telah is written-language sudah, used for an action finished at a fixed time. pernah is 'sometime before (experience)'."
+      }
+    },
+    {
+      "id": "ms-asp-42",
+      "type": "choose",
+      "band": 4,
+      "topic": "not_yet",
+      "context": "Formal letter to a customer about a late shipment, Seri Mas Logistics",
+      "prompt": "Kelewatan ini ___ disebabkan oleh pihak kami, tetapi oleh cuaca buruk di Pelabuhan Klang.",
+      "options": [
+        {
+          "text": "bukan",
+          "meaning": {
+            "en": "bukan = not (for nouns), also in 'bukan ... tetapi', which sets one cause against another.",
+            "ja": "bukan＝〜ではない。「bukan ... tetapi（〜ではなく〜）」で原因を対比させる。",
+            "ja_en": "bukan = is not ~. With 'bukan ... tetapi' (not ~ but ~) contrasts causes."
+          },
+          "why": {
+            "en": "Bukan ... tetapi ... corrects one idea with another, even before a verb such as disebabkan.",
+            "ja": "bukan ... tetapi ... は、disebabkan のような動詞の前でも、一つの考えを別の考えで訂正します。",
+            "ja_en": "bukan ... tetapi ... corrects one idea with another, even before a verb like disebabkan."
+          }
+        },
+        {
+          "text": "tidak",
+          "meaning": {
+            "en": "tidak = not, for plain negation; with 'tetapi oleh' (but by) the contrast needs bukan.",
+            "ja": "tidak＝〜ない（単純な否定）。「tetapi oleh（〜によってだ）」との対比には bukan が要る。",
+            "ja_en": "tidak = not (simple negation). For contrast with 'tetapi oleh' (but by ~) bukan is needed."
+          },
+          "why": {
+            "en": "Tidak simply denies. Here you deny one cause and name the real one, so standard Malay uses bukan.",
+            "ja": "tidak は単に否定します。ここでは一つの原因を否定して本当の原因を示すので、標準語では bukan を使います。",
+            "ja_en": "tidak simply negates. Here you negate one cause and show the real cause, so standard language uses bukan."
+          }
+        },
+        {
+          "text": "belum",
+          "meaning": {
+            "en": "belum = not yet; the delay has happened, so its cause is not 'still to come'.",
+            "ja": "belum＝まだ〜していない。遅れはもう起きたので、原因が「これから」ということはない。",
+            "ja_en": "belum = haven't yet. The delay already happened, so the cause isn't 'from now'."
+          },
+          "why": {
+            "en": "Belum disebabkan would mean the cause has not happened yet, which makes no sense.",
+            "ja": "belum disebabkan だと「原因がまだ起きていない」となり、意味が通りません。",
+            "ja_en": "belum disebabkan becomes 'the cause hasn't happened yet', and doesn't make sense."
+          }
+        }
+      ],
+      "rule": {
+        "en": "bukan ... tetapi ... = not X but Y, even with verbs. For a plain 'not' before a verb or adjective, use tidak.",
+        "ja": "bukan ... tetapi ...＝X ではなく Y（動詞にも使う）。動詞や形容詞の単純な否定には tidak を使います。",
+        "ja_en": "bukan ... tetapi ... = not X but Y (also used with verbs). For simple negation of verbs and adjectives use tidak."
+      }
+    },
+    {
+      "id": "ms-asp-43",
+      "type": "choose",
+      "band": 4,
+      "topic": "progress",
+      "context": "Internal IT report on branch systems, Mutiara Digital",
+      "prompt": "Walaupun cawangan lain telah beralih kepada sistem baharu, sistem lama itu ___ digunakan di cawangan Kuantan.",
+      "options": [
+        {
+          "text": "masih",
+          "meaning": {
+            "en": "masih = still; Kuantan goes on using the old system while other branches have moved on.",
+            "ja": "masih＝まだ（続いている）。他の支店は移行したが、Kuantan では古いシステムを使い続けている。",
+            "ja_en": "masih = still (continuing). Other branches moved over, but Kuantan continues using the old system."
+          },
+          "why": {
+            "en": "Masih digunakan means 'still in use', the contrast that 'Walaupun' (although) sets up.",
+            "ja": "masih digunakan は「今も使われている」で、「Walaupun（〜にもかかわらず）」が作る対比に合います。",
+            "ja_en": "masih digunakan is 'still being used now', fitting the contrast that 'Walaupun' (despite ~) makes."
+          }
+        },
+        {
+          "text": "tidak lagi",
+          "meaning": {
+            "en": "tidak lagi = no longer; then Kuantan has moved too, and 'Walaupun' (although) loses its point.",
+            "ja": "tidak lagi＝もう〜しない。それなら Kuantan も移行済みで、「Walaupun」の対比が成り立たない。",
+            "ja_en": "tidak lagi = no longer. Then Kuantan has also moved over, and the contrast of 'Walaupun' doesn't hold."
+          },
+          "why": {
+            "en": "Tidak lagi digunakan says the old system has stopped, so there is no contrast with the other branches.",
+            "ja": "tidak lagi digunakan だと古いシステムはもう使われていないことになり、他の支店との対比がなくなります。",
+            "ja_en": "With tidak lagi digunakan the old system is no longer used, and the contrast with other branches disappears."
+          }
+        },
+        {
+          "text": "belum",
+          "meaning": {
+            "en": "belum = not yet; an old system can't be 'not yet used'.",
+            "ja": "belum＝まだ〜していない。古いシステムが「まだ使われていない」ことはない。",
+            "ja_en": "belum = not yet. An old system can't be 'not yet used'."
+          },
+          "why": {
+            "en": "Belum digunakan means it has never been used so far, which contradicts 'sistem lama' (old system).",
+            "ja": "belum digunakan は「まだ使われたことがない」で、「sistem lama（古いシステム）」と矛盾します。",
+            "ja_en": "belum digunakan is 'hasn't been used yet', contradicting 'sistem lama' (old system)."
+          }
+        }
+      ],
+      "rule": {
+        "en": "masih + di- verb = still being done: masih digunakan. tidak lagi = no longer; belum = not yet.",
+        "ja": "masih＋di- 動詞＝まだ〜されている：masih digunakan。tidak lagi＝もう〜しない、belum＝まだ〜していない。",
+        "ja_en": "masih + di- verb = still being ~: masih digunakan. tidak lagi = no longer; belum = not yet."
+      }
+    },
+    {
+      "id": "ms-asp-44",
+      "type": "fix",
+      "band": 4,
+      "topic": "future",
+      "context": "Building notice to all staff, Kenari Foods, Klang",
+      "sentence": "Dimaklumkan bahawa bekalan elektrik [hendak] diputuskan pada hari Sabtu, 9 Januari 2027, dari pukul 8.00 pagi hingga 12.00 tengah hari.",
+      "options": [
+        {
+          "text": "akan",
+          "meaning": {
+            "en": "akan = will; right for a scheduled event in a formal notice.",
+            "ja": "akan＝〜する予定。正式なお知らせで、予定された出来事に合う。",
+            "ja_en": "akan = plan to do. Fits a scheduled event in a formal notice."
+          },
+          "why": {
+            "en": "A power cut is scheduled, not wanted. Akan gives the plan; hendak needs someone who wishes it.",
+            "ja": "停電は予定であって、誰かの希望ではありません。akan は予定を表し、hendak には望む人が必要です。",
+            "ja_en": "A power cut is a schedule, not someone's wish. akan shows a plan; hendak needs a person who wishes."
+          }
+        },
+        {
+          "text": "sedang",
+          "meaning": {
+            "en": "sedang = in the middle of (-ing); the cut is on Saturday, not happening now.",
+            "ja": "sedang＝〜しているところ。停電は土曜で、今起きているのではない。",
+            "ja_en": "sedang = in the middle of doing. The power cut is Saturday, not happening now."
+          },
+          "why": {
+            "en": "Sedang diputuskan would mean the supply is being cut right now, not on 9 January.",
+            "ja": "sedang diputuskan だと「今まさに停止中」になり、1月9日の予定ではなくなります。",
+            "ja_en": "sedang diputuskan becomes 'being cut right now', no longer the 9 January plan."
+          }
+        },
+        {
+          "text": "telah",
+          "meaning": {
+            "en": "telah = already, done; a cut on a coming Saturday hasn't happened.",
+            "ja": "telah＝もう〜した。これからの土曜の停電はまだ起きていない。",
+            "ja_en": "telah = already did. The power cut on the coming Saturday hasn't happened yet."
+          },
+          "why": {
+            "en": "Telah diputuskan says the supply was cut already, which clashes with the future date.",
+            "ja": "telah diputuskan だと「もう停止された」になり、未来の日付と矛盾します。",
+            "ja_en": "telah diputuskan becomes 'was already cut', contradicting the future date."
+          }
+        }
+      ],
+      "corrected": "Dimaklumkan bahawa bekalan elektrik akan diputuskan pada hari Sabtu, 9 Januari 2027, dari pukul 8.00 pagi hingga 12.00 tengah hari.",
+      "rule": {
+        "en": "akan = will, for schedules and forecasts, also with di- verbs. hendak = want, intend: it needs a person who wishes it.",
+        "ja": "akan＝〜する予定（予定・予測、di- 動詞にも使う）。hendak＝〜したい・〜するつもりで、望む人が主語に必要です。",
+        "ja_en": "akan = plan to do (schedule, forecast; also used with di- verbs). hendak = want to, intend to; a person who wishes is needed as subject."
+      }
+    },
+    {
+      "id": "ms-asp-45",
+      "type": "build",
+      "band": 4,
+      "topic": "not_yet",
+      "context": "Formal reminder to a customer about an unpaid invoice, Aozora Electronics",
+      "target": "Bayaran bagi invois tersebut masih belum diterima oleh pihak kami.",
+      "distractors": [
+        "sudah"
+      ],
+      "direction": "back",
+      "rule": {
+        "en": "masih belum + verb = still not done, later than expected. Keep the order masih belum, never belum masih.",
+        "ja": "masih belum＋動詞＝（予想より遅れて）今もまだ〜していない。語順は masih belum で、belum masih にはしません。",
+        "ja_en": "masih belum + verb = still haven't done ~ now (later than expected). The order is masih belum, not belum masih."
+      }
     }
   ]
 }

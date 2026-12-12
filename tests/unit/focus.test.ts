@@ -122,14 +122,16 @@ const texts = (v: unknown, meanings?: boolean, key = ''): Text3[] => {
 describe('Focus content (Sam, 15 Nov 2026 brief)', () => {
   const grammar = ['tenses', 'prepositions', 'softening'].map((id) => read<GrammarPack>(`${id}.json`));
 
-  it('three grammar packs of about 30 items, about 10 per band, all three item types', () => {
+  // Grown from about 30 to about 45 items (Sam, 12 Dec 2026: more alternative
+  // questions so repeated rounds of 10 don't become a memory trick).
+  it('three grammar packs of about 45 items, about 15 per band, all three item types', () => {
     for (const g of grammar) {
-      expect(g.items.length).toBeGreaterThanOrEqual(27);
-      expect(g.items.length).toBeLessThanOrEqual(33);
+      expect(g.items.length).toBeGreaterThanOrEqual(42);
+      expect(g.items.length).toBeLessThanOrEqual(48);
       for (const b of FOCUS_BANDS) {
         const n = g.items.filter((i) => i.band === b).length;
-        expect(n, `${g.id} band ${b}`).toBeGreaterThanOrEqual(8);
-        expect(n, `${g.id} band ${b}`).toBeLessThanOrEqual(12);
+        expect(n, `${g.id} band ${b}`).toBeGreaterThanOrEqual(13);
+        expect(n, `${g.id} band ${b}`).toBeLessThanOrEqual(17);
       }
       expect(new Set(g.items.map((i) => i.type))).toEqual(new Set(['choose', 'fix', 'build']));
       for (const i of g.items) {

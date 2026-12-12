@@ -78,7 +78,7 @@ Other fields:
 - `passage` (required for reading).
 - `who` (optional for situations: who is speaking).
 
-The build needs at least three questions per skill and level. Pitch Japanese questions at JLPT N5 (A1) to N1 (C1) grammar and vocabulary.
+The build needs at least eight questions per skill and level (a level can take four, and the next check avoids the last one's). Pitch Japanese questions at JLPT N5 (A1) to N1 (C1) grammar and vocabulary.
 
 Writing good questions:
 - Wrong options should be clearly wrong to someone at that level. In situations, they can be grammatical but rude, off-topic or the wrong register.
@@ -274,7 +274,7 @@ name is the pack `id`. `npm run content` checks them and writes `public/content/
 English learners' packs; Malay and Japanese learners have their own (see "Focus for Malay and Japanese learners" below).
 
 - **Bands:** every item, email and card has a `band` of 2, 3 or 4 (Developing ≈ B1, Confident ≈ B2, Advanced ≈ C1).
-  The pack's band chips and per-band counts come from these. Aim for about 10 grammar items per band.
+  The pack's band chips and per-band counts come from these. Aim for about 15 grammar items per band (rounds draw 10, so a repeat round mostly differs; Sam, 12 Dec 2026).
 - **Explanations are inline**, as `{ "en": "...", "ja": "...", "ja_en": "...", "ms": "..." }`: the English, the
   Japanese and Malay drafts, and a literal back-translation of the Japanese (`ja_en`, for reviewers; the build removes
   it). `npm run lang:review` lists them all under "Focus packs". The English the learner practises (prompts, options,

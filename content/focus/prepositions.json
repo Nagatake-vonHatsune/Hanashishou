@@ -1706,6 +1706,795 @@
     "ja_en": "on behalf of + person you represent.",
     "ms": "on behalf of + orang yang anda wakili."
    }
+  },
+  {
+   "id": "pre-31",
+   "type": "choose",
+   "band": 2,
+   "topic": "time",
+   "context": "Events calendar at Midori Engineering, Shah Alam",
+   "prompt": "This year the company dinner is ___ December, not January.",
+   "options": [
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = during a month; months take 'in'.",
+      "ja": "in ＝ その月に。月には in。",
+      "ja_en": "in = in that month. in for months.",
+      "ms": "in = dalam satu bulan; bulan menggunakan 'in'."
+     },
+     "why": {
+      "en": "Months take in: in December.",
+      "ja": "月には in を使います：in December.",
+      "ja_en": "For months, use in.",
+      "ms": "Bulan menggunakan in: in December."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = on a day or date (on 12 December); not a whole month.",
+      "ja": "on ＝ 曜日や日付に（on 12 December）。丸1か月には使わない。",
+      "ja_en": "on = on a day or date (on 12 December). Not used for a whole month.",
+      "ms": "on = pada hari atau tarikh (on 12 December); bukan untuk sebulan penuh."
+     },
+     "why": {
+      "en": "On needs a day or a date, not a whole month.",
+      "ja": "on には曜日か日付が必要です。月全体には使いません。",
+      "ja_en": "On needs a day of the week or a date. Not used for a whole month.",
+      "ms": "On memerlukan hari atau tarikh, bukan sebulan penuh."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = at a clock time (at 7 p.m.); not for a month.",
+      "ja": "at ＝ 時刻に（at 7 p.m.）。月には使わない。",
+      "ja_en": "at = at a clock time (at 7 p.m.). Not used for a month.",
+      "ms": "at = pada waktu jam (at 7 p.m.); bukan untuk bulan."
+     },
+     "why": {
+      "en": "At is for clock times, not months.",
+      "ja": "at は時刻に使います。月には使いません。",
+      "ja_en": "At is used for clock times. Not for months.",
+      "ms": "At untuk waktu jam, bukan bulan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "in + a month or year (in December); on + a date (on 12 December); at + a clock time (at 7 p.m.).",
+    "ja": "in＋月・年（in December）、on＋日付（on 12 December）、at＋時刻（at 7 p.m.）。",
+    "ja_en": "in + month/year, on + date, at + clock time.",
+    "ms": "in + bulan atau tahun (in December); on + tarikh (on 12 December); at + waktu jam (at 7 p.m.)."
+   }
+  },
+  {
+   "id": "pre-32",
+   "type": "choose",
+   "band": 2,
+   "topic": "place",
+   "context": "Reception handover note at Kenari Foods, Johor Bahru",
+   "prompt": "The spare visitor passes are ___ the top drawer of the reception desk.",
+   "options": [
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = inside a closed space; a drawer is a space, so 'in the drawer'.",
+      "ja": "in ＝ 囲まれた空間の中に。引き出しは空間なので in the drawer。",
+      "ja_en": "in = inside an enclosed space. A drawer is a space, so in the drawer.",
+      "ms": "in = di dalam ruang tertutup; laci ialah ruang, jadi 'in the drawer'."
+     },
+     "why": {
+      "en": "Inside a drawer, box or room takes in: in the top drawer.",
+      "ja": "引き出し・箱・部屋の中には in を使います：in the top drawer.",
+      "ja_en": "For inside a drawer, box, or room, use in.",
+      "ms": "Di dalam laci, kotak atau bilik menggunakan in: in the top drawer."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = on top of a surface; the passes are inside the drawer, not on it.",
+      "ja": "on ＝ 表面の上に。パスは引き出しの上ではなく中にある。",
+      "ja_en": "on = on top of a surface. The passes are not on the drawer but inside it.",
+      "ms": "on = di atas permukaan; pas itu di dalam laci, bukan di atasnya."
+     },
+     "why": {
+      "en": "On means on top of a surface, not inside it.",
+      "ja": "on は表面の上という意味で、中ではありません。",
+      "ja_en": "On means on top of a surface, not inside.",
+      "ms": "On bermaksud di atas permukaan, bukan di dalamnya."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = at a point (at reception); not inside a drawer.",
+      "ja": "at ＝ ある地点に（at reception）。引き出しの中には使わない。",
+      "ja_en": "at = at a point (at reception). Not used for inside a drawer.",
+      "ms": "at = pada satu titik (at reception); bukan di dalam laci."
+     },
+     "why": {
+      "en": "At is for a point (at reception), not for inside something.",
+      "ja": "at は地点（at reception）に使います。何かの中には使いません。",
+      "ja_en": "At is used for a point. Not for inside something.",
+      "ms": "At untuk satu titik (at reception), bukan di dalam sesuatu."
+     }
+    }
+   ],
+   "rule": {
+    "en": "in + inside a space (in the drawer, in the box); on + a surface (on the desk); at + a point (at reception).",
+    "ja": "in＋空間の中（in the drawer, in the box）、on＋表面（on the desk）、at＋地点（at reception）。",
+    "ja_en": "in + inside a space, on + surface, at + point.",
+    "ms": "in + di dalam ruang (in the drawer, in the box); on + permukaan (on the desk); at + titik (at reception)."
+   }
+  },
+  {
+   "id": "pre-33",
+   "type": "choose",
+   "band": 2,
+   "topic": "dependent",
+   "context": "New-staff handbook at Seri Mas Logistics, Klang",
+   "prompt": "Mr Wong is responsible ___ ordering stationery for the whole floor.",
+   "options": [
+    {
+     "text": "for",
+     "meaning": {
+      "en": "responsible for = has the duty of; it always takes 'for'.",
+      "ja": "responsible for ＝ ～の担当である。必ず for をとる。",
+      "ja_en": "responsible for = is in charge of ~. Always takes for.",
+      "ms": "responsible for = bertanggungjawab atas sesuatu tugas; ia sentiasa diikuti 'for'."
+     },
+     "why": {
+      "en": "Responsible + a duty always takes for: responsible for ordering.",
+      "ja": "担当する仕事には必ず for を使います：responsible for ordering.",
+      "ja_en": "For the task in charge, always use for.",
+      "ms": "Responsible + tugas sentiasa diikuti for: responsible for ordering."
+     }
+    },
+    {
+     "text": "to",
+     "meaning": {
+      "en": "responsible to = answerable to a person (responsible to the manager); not before a task.",
+      "ja": "responsible to ＝ 人に対して責任を負う（responsible to the manager）。仕事の前には使わない。",
+      "ja_en": "responsible to = answerable to a person (responsible to the manager). Not used before a task.",
+      "ms": "responsible to = bertanggungjawab kepada seseorang (responsible to the manager); bukan sebelum tugas."
+     },
+     "why": {
+      "en": "Responsible to + a person names your boss, not your duty.",
+      "ja": "responsible to＋人 は上司を表します。担当の仕事ではありません。",
+      "ja_en": "responsible to + person expresses the boss. Not the task in charge.",
+      "ms": "Responsible to + orang menyebut ketua anda, bukan tugas anda."
+     }
+    },
+    {
+     "text": "about",
+     "meaning": {
+      "en": "about = on the topic of (talk about); not for a duty.",
+      "ja": "about ＝ ～について（talk about）。担当には使わない。",
+      "ja_en": "about = about ~ (talk about). Not used for a task in charge.",
+      "ms": "about = tentang sesuatu topik (talk about); bukan untuk tugas."
+     },
+     "why": {
+      "en": "About is for topics, not duties.",
+      "ja": "about は話題に使います。担当には使いません。",
+      "ja_en": "About is used for topics. Not for responsibilities.",
+      "ms": "About untuk topik, bukan tugas."
+     }
+    }
+   ],
+   "rule": {
+    "en": "be responsible for + a task (often an -ing form): responsible for ordering. be responsible to + your boss.",
+    "ja": "be responsible for＋仕事（-ing 形が多い）：responsible for ordering. be responsible to＋上司。",
+    "ja_en": "be responsible for + task (often -ing form). be responsible to + boss.",
+    "ms": "be responsible for + tugas (selalunya bentuk -ing): responsible for ordering. be responsible to + ketua anda."
+   }
+  },
+  {
+   "id": "pre-34",
+   "type": "fix",
+   "band": 2,
+   "topic": "jp_errors",
+   "context": "Agenda note for the Penang team leaders",
+   "sentence": "The team leaders will discuss [about] the new shift roster on Wednesday.",
+   "options": [
+    {
+     "text": "",
+     "meaning": {
+      "en": "no preposition = 'discuss' takes its object directly; delete the extra word.",
+      "ja": "前置詞なし ＝ discuss は目的語を直接とる（～について話し合う）。余分な語を消す。",
+      "ja_en": "no preposition = discuss takes the object directly (talk about ~). Delete the extra word.",
+      "ms": "no preposition = 'discuss' terus diikuti objeknya; buang perkataan tambahan itu."
+     },
+     "why": {
+      "en": "Discuss goes straight to its object, so delete the preposition.",
+      "ja": "discuss は直接目的語をとるので、前置詞を消します。",
+      "ja_en": "Because Discuss takes an object directly, delete the preposition.",
+      "ms": "Discuss terus diikuti objeknya, jadi buang kata sendi itu."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "discuss on = not used; you 'discuss the roster' with no preposition.",
+      "ja": "discuss on ＝ 使わない。前置詞なしで discuss the roster と言う。",
+      "ja_en": "discuss on = not used. Say discuss the roster without a preposition.",
+      "ms": "discuss on = tidak digunakan; sebut 'discuss the roster' tanpa kata sendi."
+     },
+     "why": {
+      "en": "\"Discuss on\" is not used. Discuss needs no preposition.",
+      "ja": "discuss on とは言いません。discuss に前置詞はいりません。",
+      "ja_en": "We don't say discuss on. Discuss doesn't need a preposition.",
+      "ms": "\"Discuss on\" tidak digunakan. Discuss tidak memerlukan kata sendi."
+     }
+    },
+    {
+     "text": "with",
+     "meaning": {
+      "en": "discuss with = goes before people (discuss it with Ravi); not before the topic.",
+      "ja": "discuss with ＝ 人の前に使う（discuss it with Ravi）。話題の前には使わない。",
+      "ja_en": "discuss with = used before a person (discuss it with Ravi). Not used before the topic.",
+      "ms": "discuss with = digunakan sebelum orang (discuss it with Ravi); bukan sebelum topik."
+     },
+     "why": {
+      "en": "Discuss with is for the people you talk to, not the topic.",
+      "ja": "discuss with は話す相手に使います。話題には使いません。",
+      "ja_en": "Discuss with is used for the person you talk to. Not for the topic.",
+      "ms": "Discuss with untuk orang yang terlibat dalam perbincangan, bukan topik."
+     }
+    }
+   ],
+   "corrected": "The team leaders will discuss the new shift roster on Wednesday.",
+   "rule": {
+    "en": "Discuss, contact, enter, attend and mention take a direct object, with no preposition: discuss the budget, contact Ms Tan. (Talk about is fine.)",
+    "ja": "discuss, contact, enter, attend, mention は前置詞なしで目的語をとります：discuss the budget, contact Ms Tan.（talk about は正しい形です。）",
+    "ja_en": "Discuss, contact, enter, attend, mention take an object without a preposition. (Talk about is a correct form.)",
+    "ms": "Discuss, contact, enter, attend dan mention mengambil objek terus, tanpa kata sendi: discuss the budget, contact Ms Tan. (Talk about betul.)"
+   }
+  },
+  {
+   "id": "pre-35",
+   "type": "build",
+   "band": 2,
+   "topic": "time",
+   "context": "Shift notice at the Penang plant",
+   "target": "The late shift starts at ten in the evening.",
+   "distractors": [
+    "on"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "at + a clock time; in + a part of the day: at ten in the evening.",
+    "ja": "at＋時刻、in＋一日の時間帯：at ten in the evening.",
+    "ja_en": "at + clock time, in + time of day.",
+    "ms": "at + waktu jam; in + bahagian hari: at ten in the evening."
+   }
+  },
+  {
+   "id": "pre-36",
+   "type": "choose",
+   "band": 3,
+   "topic": "time",
+   "context": "Facilities notice at Mutiara Digital, Cyberjaya",
+   "prompt": "Car park B2 will remain closed ___ the end of June while the floor is repainted.",
+   "options": [
+    {
+     "text": "until",
+     "meaning": {
+      "en": "until = continuing up to a time; the closure lasts up to the end of June.",
+      "ja": "until ＝ ある時まで続く。閉鎖は6月末まで続く。",
+      "ja_en": "until = continues until a certain time. The closure continues until the end of June.",
+      "ms": "until = berterusan hingga satu masa; penutupan itu berlangsung hingga akhir Jun."
+     },
+     "why": {
+      "en": "Remain closed is a state that continues, so use until.",
+      "ja": "remain closed は続く状態なので、until を使います。",
+      "ja_en": "Remain closed is a continuing state, so use until.",
+      "ms": "Remain closed ialah keadaan yang berterusan, jadi gunakan until."
+     }
+    },
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = no later than; a deadline, but 'remain closed' continues, so use 'until'.",
+      "ja": "by ＝ 遅くとも～までに。締め切りを表すが、remain closed は続く状態なので until。",
+      "ja_en": "by = by ~ at the latest. Expresses a deadline, but remain closed is a continuing state, so until.",
+      "ms": "by = tidak lewat daripada; tarikh akhir, tetapi 'remain closed' berterusan, jadi gunakan 'until'."
+     },
+     "why": {
+      "en": "By sets a deadline for one action; it can't show how long a state lasts.",
+      "ja": "by は一回の動作の締め切りを表します。状態が続く期間は表せません。",
+      "ja_en": "By expresses the deadline of a single action. It can't express how long a state continues.",
+      "ms": "By menetapkan tarikh akhir untuk satu tindakan; ia tidak menunjukkan berapa lama sesuatu keadaan berterusan."
+     }
+    },
+    {
+     "text": "since",
+     "meaning": {
+      "en": "since = from a past starting point; the end of June is a future end point.",
+      "ja": "since ＝ 過去の開始時点から。6月末は未来の終わりの時点。",
+      "ja_en": "since = from a past starting point. The end of June is a future end point.",
+      "ms": "since = dari titik mula pada masa lampau; akhir Jun ialah titik akhir pada masa depan."
+     },
+     "why": {
+      "en": "Since needs a past starting point, not a future end.",
+      "ja": "since には過去の始まりの時点が必要です。未来の終わりには使いません。",
+      "ja_en": "Since needs a past starting point. Not used for a future end.",
+      "ms": "Since memerlukan titik mula pada masa lampau, bukan titik akhir pada masa depan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "until + the end of a state that continues (remain closed until June); by + a deadline for one action (finish it by June).",
+    "ja": "until＋続く状態の終わり（remain closed until June）、by＋一回の動作の締め切り（finish it by June）。",
+    "ja_en": "until + end of a continuing state; by + deadline of a single action.",
+    "ms": "until + akhir keadaan yang berterusan (remain closed until June); by + tarikh akhir untuk satu tindakan (finish it by June)."
+   }
+  },
+  {
+   "id": "pre-37",
+   "type": "choose",
+   "band": 3,
+   "topic": "time",
+   "context": "Introducing a colleague at a client lunch in Ipoh",
+   "prompt": "Ms Chong has worked in our Shah Alam office ___ 2019, so she knows the clients well.",
+   "options": [
+    {
+     "text": "since",
+     "meaning": {
+      "en": "since = from a starting point until now; used with 'has worked' and a year.",
+      "ja": "since ＝ 開始時点から今まで。has worked＋年と使う。",
+      "ja_en": "since = from a starting point until now. Used with has worked + year.",
+      "ms": "since = dari titik mula hingga sekarang; digunakan dengan 'has worked' dan tahun."
+     },
+     "why": {
+      "en": "Present perfect + a starting point takes since: since 2019.",
+      "ja": "現在完了形＋始まりの時点には since を使います：since 2019.",
+      "ja_en": "For present perfect + starting point, use since.",
+      "ms": "Present perfect + titik mula menggunakan since: since 2019."
+     }
+    },
+    {
+     "text": "for",
+     "meaning": {
+      "en": "for = a length of time (for five years); 2019 is a point, not a length.",
+      "ja": "for ＝ 時間の長さ（for five years）。2019 は長さではなく時点。",
+      "ja_en": "for = length of time (for five years). 2019 is not a length but a point.",
+      "ms": "for = tempoh masa (for five years); 2019 ialah titik, bukan tempoh."
+     },
+     "why": {
+      "en": "For needs a length (for five years), not a year.",
+      "ja": "for には長さ（for five years）が必要です。年号には使いません。",
+      "ja_en": "For needs a length. Not used with a year number.",
+      "ms": "For memerlukan tempoh (for five years), bukan tahun."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = in that year; a finished year doesn't fit 'has worked'.",
+      "ja": "in ＝ その年に。終わった年は has worked と合わない。",
+      "ja_en": "in = in that year. A finished year doesn't fit has worked.",
+      "ms": "in = dalam tahun itu; tahun yang sudah berlalu tidak sesuai dengan 'has worked'."
+     },
+     "why": {
+      "en": "In 2019 needs the past simple (Ms Chong joined in 2019), not \"has worked\".",
+      "ja": "in 2019 には過去形が必要です（Ms Chong joined in 2019）。has worked とは使いません。",
+      "ja_en": "in 2019 needs the past tense. Not used with has worked.",
+      "ms": "In 2019 memerlukan past simple (Ms Chong joined in 2019), bukan \"has worked\"."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Present perfect + since + a starting point (since 2019); for + a length (for five years); past simple + in (joined in 2019).",
+    "ja": "現在完了形＋since＋始まりの時点（since 2019）、for＋長さ（for five years）、過去形＋in（joined in 2019）。",
+    "ja_en": "present perfect + since + starting point; for + length; past tense + in.",
+    "ms": "Present perfect + since + titik mula (since 2019); for + tempoh (for five years); past simple + in (joined in 2019)."
+   }
+  },
+  {
+   "id": "pre-38",
+   "type": "choose",
+   "band": 3,
+   "topic": "dependent",
+   "context": "Planning meeting at Seri Mas Logistics, Port Klang",
+   "prompt": "Whether we hire two more drivers depends ___ the orders we get in March.",
+   "options": [
+    {
+     "text": "on",
+     "meaning": {
+      "en": "depends on = is decided by; it always takes 'on'.",
+      "ja": "depend on ＝ ～次第で決まる。必ず on をとる。",
+      "ja_en": "depend on = is decided depending on ~. Always takes on.",
+      "ms": "depends on = ditentukan oleh sesuatu; ia sentiasa diikuti 'on'."
+     },
+     "why": {
+      "en": "Depend always takes on, even after a long subject.",
+      "ja": "主語が長くても、depend はいつも on をとります。",
+      "ja_en": "Even if the subject is long, depend always takes on.",
+      "ms": "Depend sentiasa diikuti on, walaupun subjeknya panjang."
+     }
+    },
+    {
+     "text": "from",
+     "meaning": {
+      "en": "depends from = a common mistake; use 'depends on'.",
+      "ja": "depend from ＝ よくある間違い。depend on を使う。",
+      "ja_en": "depend from = a common mistake. Use depend on.",
+      "ms": "depends from = kesilapan biasa; gunakan 'depends on'."
+     },
+     "why": {
+      "en": "Depend from is a common mistake. Use on.",
+      "ja": "depend from はよくあるまちがいです。on を使います。",
+      "ja_en": "Depend from is a common mistake. Use on.",
+      "ms": "Depend from ialah kesilapan biasa. Gunakan on."
+     }
+    },
+    {
+     "text": "to",
+     "meaning": {
+      "en": "depends to = not used in English; use 'depends on'.",
+      "ja": "depend to ＝ 英語では使わない。depend on を使う。",
+      "ja_en": "depend to = not used in English. Use depend on.",
+      "ms": "depends to = tidak digunakan dalam bahasa Inggeris; gunakan 'depends on'."
+     },
+     "why": {
+      "en": "Depend to is not used in English.",
+      "ja": "depend to は英語では使いません。",
+      "ja_en": "Depend to is not used in English.",
+      "ms": "Depend to tidak digunakan dalam bahasa Inggeris."
+     }
+    }
+   ],
+   "rule": {
+    "en": "depend on + what decides it: It depends on the orders. (It depends on whether... works too.)",
+    "ja": "depend on＋決め手になるもの：It depends on the orders.（It depends on whether... も使えます。）",
+    "ja_en": "depend on + the deciding thing. (It depends on whether... can also be used.)",
+    "ms": "depend on + perkara yang menentukannya: It depends on the orders. (It depends on whether... juga betul.)"
+   }
+  },
+  {
+   "id": "pre-39",
+   "type": "fix",
+   "band": 3,
+   "topic": "jp_errors",
+   "context": "Querying a bill from a courier company",
+   "sentence": "Could you [explain me] what this extra charge on the invoice is for?",
+   "options": [
+    {
+     "text": "explain to me",
+     "meaning": {
+      "en": "explain to me = make it clear to me; 'explain something to someone'.",
+      "ja": "explain to me ＝ 私に分かるように説明する。explain something to someone。",
+      "ja_en": "explain to me = explain so I understand. explain something to someone.",
+      "ms": "explain to me = jelaskan kepada saya; 'explain something to someone'."
+     },
+     "why": {
+      "en": "Explain takes to before the listener: explain to me what it is for.",
+      "ja": "explain は聞き手の前に to をつけます：explain to me what it is for.",
+      "ja_en": "Explain puts to before the listener.",
+      "ms": "Explain memerlukan to sebelum pendengar: explain to me what it is for."
+     }
+    },
+    {
+     "text": "explain about me",
+     "meaning": {
+      "en": "explain about me = give facts about me; not to me as the listener.",
+      "ja": "explain about me ＝ 私についての事実を説明する。聞き手の私に、ではない。",
+      "ja_en": "explain about me = explain facts about me. Not to me as the listener.",
+      "ms": "explain about me = beri penjelasan tentang diri saya; bukan kepada saya sebagai pendengar."
+     },
+     "why": {
+      "en": "About me makes you the topic, not the listener.",
+      "ja": "about me だと私が話題になり、聞き手にはなりません。",
+      "ja_en": "With about me, I become the topic, not the listener.",
+      "ms": "About me menjadikan saya topik, bukan pendengar."
+     }
+    },
+    {
+     "text": "explain at me",
+     "meaning": {
+      "en": "explain at me = not used; say 'explain to me'.",
+      "ja": "explain at me ＝ 使わない。explain to me と言う。",
+      "ja_en": "explain at me = not used. Say explain to me.",
+      "ms": "explain at me = tidak digunakan; sebut 'explain to me'."
+     },
+     "why": {
+      "en": "Explain at is not used for the listener.",
+      "ja": "聞き手に explain at とは言いません。",
+      "ja_en": "We don't say explain at about the listener.",
+      "ms": "Explain at tidak digunakan untuk pendengar."
+     }
+    }
+   ],
+   "corrected": "Could you explain to me what this extra charge on the invoice is for?",
+   "rule": {
+    "en": "Explain takes to before the person: explain it to me, explain to me how... Not explain me.",
+    "ja": "explain は人の前に to をつけます：explain it to me, explain to me how... explain me とは言いません。",
+    "ja_en": "Explain puts to before the person. We don't say explain me.",
+    "ms": "Explain memerlukan to sebelum orang: explain it to me, explain to me how... Bukan explain me."
+   }
+  },
+  {
+   "id": "pre-40",
+   "type": "build",
+   "band": 3,
+   "topic": "dependent",
+   "context": "Shift handover at the Johor Bahru warehouse",
+   "target": "Mr Kumar is in charge of the loading bay.",
+   "distractors": [
+    "for"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "be in charge of + a team, task or place: in charge of the loading bay.",
+    "ja": "be in charge of＋チーム・仕事・場所：in charge of the loading bay.",
+    "ja_en": "be in charge of + team / task / place.",
+    "ms": "be in charge of + pasukan, tugas atau tempat: in charge of the loading bay."
+   }
+  },
+  {
+   "id": "pre-41",
+   "type": "choose",
+   "band": 4,
+   "topic": "dependent",
+   "context": "Export report for the Tsubame Components board",
+   "prompt": "Last quarter we saw a 12% fall ___ export orders to Japan.",
+   "options": [
+    {
+     "text": "in",
+     "meaning": {
+      "en": "a fall in = names what went down; 'a fall in orders'.",
+      "ja": "a fall in ＝ 何が減ったかを示す。a fall in orders。",
+      "ja_en": "a fall in = shows what decreased. a fall in orders.",
+      "ms": "a fall in = menyebut apa yang menurun; 'a fall in orders'."
+     },
+     "why": {
+      "en": "Fall, rise and increase take in before the thing that changes.",
+      "ja": "fall, rise, increase は変化するものの前に in をとります。",
+      "ja_en": "Fall, rise, increase take in before the thing that changes.",
+      "ms": "Fall, rise dan increase diikuti in sebelum perkara yang berubah."
+     }
+    },
+    {
+     "text": "of",
+     "meaning": {
+      "en": "a fall of = gives the size (a fall of 12%); not what fell.",
+      "ja": "a fall of ＝ 減った幅を示す（a fall of 12%）。減ったものではない。",
+      "ja_en": "a fall of = shows the size of the decrease (a fall of 12%). Not the thing that decreased.",
+      "ms": "a fall of = memberi saiz penurunan (a fall of 12%); bukan apa yang menurun."
+     },
+     "why": {
+      "en": "Of gives the size (a fall of 12%), and the size is already there.",
+      "ja": "of は幅（a fall of 12%）を示しますが、幅はもう文にあります。",
+      "ja_en": "Of shows the size, but the size is already in the sentence.",
+      "ms": "Of memberi saiz (a fall of 12%), dan saiznya sudah ada."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "a fall on = not used for what decreased; say 'a fall in'.",
+      "ja": "a fall on ＝ 減ったものには使わない。a fall in と言う。",
+      "ja_en": "a fall on = not used for the thing that decreased. Say a fall in.",
+      "ms": "a fall on = tidak digunakan untuk apa yang menurun; sebut 'a fall in'."
+     },
+     "why": {
+      "en": "On is not used after fall for the thing that changes.",
+      "ja": "変化するものを表すとき、fall の後に on は使いません。",
+      "ja_en": "When expressing the thing that changes, on is not used after fall.",
+      "ms": "On tidak digunakan selepas fall untuk perkara yang berubah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "a rise / fall / increase in + what changes (in orders); of + the size (of 12%): a fall of 12% in orders.",
+    "ja": "a rise / fall / increase in＋変化するもの（in orders）、of＋幅（of 12%）：a fall of 12% in orders.",
+    "ja_en": "a rise/fall/increase in + the thing that changes; of + the size.",
+    "ms": "a rise / fall / increase in + perkara yang berubah (in orders); of + saiz (of 12%): a fall of 12% in orders."
+   }
+  },
+  {
+   "id": "pre-42",
+   "type": "choose",
+   "band": 4,
+   "topic": "dependent",
+   "context": "Audit summary from the Penang plant",
+   "prompt": "The auditor confirmed that our wastewater system fully complies ___ the state's environmental rules.",
+   "options": [
+    {
+     "text": "with",
+     "meaning": {
+      "en": "comply with = obey a rule or standard; it always takes 'with'.",
+      "ja": "comply with ＝ 規則や基準に従う。必ず with をとる。",
+      "ja_en": "comply with = follow a rule or standard. Always takes with.",
+      "ms": "comply with = mematuhi peraturan atau standard; ia sentiasa diikuti 'with'."
+     },
+     "why": {
+      "en": "Comply always takes with: comply with the rules.",
+      "ja": "comply はいつも with をとります：comply with the rules.",
+      "ja_en": "Comply always takes with.",
+      "ms": "Comply sentiasa diikuti with: comply with the rules."
+     }
+    },
+    {
+     "text": "to",
+     "meaning": {
+      "en": "comply to = a common mistake, perhaps from 'conform to'; use 'comply with'.",
+      "ja": "comply to ＝ よくある間違い（conform to との混同）。comply with を使う。",
+      "ja_en": "comply to = a common mistake (confusion with conform to). Use comply with.",
+      "ms": "comply to = kesilapan biasa, mungkin terkeliru dengan 'conform to'; gunakan 'comply with'."
+     },
+     "why": {
+      "en": "Comply to is a common mistake. Use with.",
+      "ja": "comply to はよくあるまちがいです。with を使います。",
+      "ja_en": "Comply to is a common mistake. Use with.",
+      "ms": "Comply to ialah kesilapan biasa. Gunakan with."
+     }
+    },
+    {
+     "text": "under",
+     "meaning": {
+      "en": "comply under = not used; say 'comply with the rules'.",
+      "ja": "comply under ＝ 使わない。comply with the rules と言う。",
+      "ja_en": "comply under = not used. Say comply with the rules.",
+      "ms": "comply under = tidak digunakan; sebut 'comply with the rules'."
+     },
+     "why": {
+      "en": "Comply under is not used.",
+      "ja": "comply under とは言いません。",
+      "ja_en": "We don't say comply under.",
+      "ms": "Comply under tidak digunakan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "comply with / be in compliance with + a rule, law or standard.",
+    "ja": "comply with / be in compliance with＋規則・法律・基準。",
+    "ja_en": "comply with / be in compliance with + rule / law / standard.",
+    "ms": "comply with / be in compliance with + peraturan, undang-undang atau standard."
+   }
+  },
+  {
+   "id": "pre-43",
+   "type": "choose",
+   "band": 4,
+   "topic": "dependent",
+   "context": "Update to a customer in Kuching",
+   "prompt": "Your shipment is being held at customs ___ a missing import permit.",
+   "options": [
+    {
+     "text": "because of",
+     "meaning": {
+      "en": "because of = for the reason of; plus a noun, it gives the cause.",
+      "ja": "because of ＝ ～のせいで。名詞と一緒に原因を示す。",
+      "ja_en": "because of = due to ~. With a noun, shows the cause.",
+      "ms": "because of = disebabkan oleh; diikuti kata nama, ia memberi sebab."
+     },
+     "why": {
+      "en": "Because of + a noun phrase gives the cause: because of a missing permit.",
+      "ja": "because of＋名詞句で原因を表します：because of a missing permit.",
+      "ja_en": "because of + noun phrase expresses the cause.",
+      "ms": "Because of + frasa nama memberi sebab: because of a missing permit."
+     }
+    },
+    {
+     "text": "because",
+     "meaning": {
+      "en": "because = for the reason that; it needs a clause (because a permit is missing).",
+      "ja": "because ＝ ～なので。節が必要（because a permit is missing）。",
+      "ja_en": "because = since ~. Needs a clause (because a permit is missing).",
+      "ms": "because = kerana; ia memerlukan klausa (because a permit is missing)."
+     },
+     "why": {
+      "en": "Because needs a clause with a verb; here a noun phrase follows.",
+      "ja": "because の後には動詞のある節が必要です。ここでは名詞句が続いています。",
+      "ja_en": "After because you need a clause with a verb. Here a noun phrase follows.",
+      "ms": "Because memerlukan klausa dengan kata kerja; di sini yang menyusul ialah frasa nama."
+     }
+    },
+    {
+     "text": "in spite of",
+     "meaning": {
+      "en": "in spite of = even though; the missing permit is the cause, not a contrast.",
+      "ja": "in spite of ＝ ～にもかかわらず。許可証がないのは原因で、対比ではない。",
+      "ja_en": "in spite of = despite ~. The missing permit is the cause, not a contrast.",
+      "ms": "in spite of = walaupun; permit yang tiada itu ialah sebab, bukan pertentangan."
+     },
+     "why": {
+      "en": "In spite of shows a contrast, but the permit caused the hold-up.",
+      "ja": "in spite of は対比を表しますが、止められた原因は許可証です。",
+      "ja_en": "In spite of expresses contrast, but the cause of the hold is the permit.",
+      "ms": "In spite of menunjukkan pertentangan, tetapi permit itulah punca penahanan itu."
+     }
+    }
+   ],
+   "rule": {
+    "en": "because of / due to / owing to + a noun phrase; because + a clause; in spite of + a contrast.",
+    "ja": "because of / due to / owing to＋名詞句、because＋節、in spite of＋対比。",
+    "ja_en": "because of / due to / owing to + noun phrase, because + clause, in spite of + contrast.",
+    "ms": "because of / due to / owing to + frasa nama; because + klausa; in spite of + pertentangan."
+   }
+  },
+  {
+   "id": "pre-44",
+   "type": "fix",
+   "band": 4,
+   "topic": "jp_errors",
+   "context": "Feedback from the sales manager after a client visit",
+   "sentence": "The client didn't mention [about] any problems with the last delivery.",
+   "options": [
+    {
+     "text": "",
+     "meaning": {
+      "en": "no preposition = 'mention' takes its object directly; delete the extra word.",
+      "ja": "前置詞なし ＝ mention は目的語を直接とる（～に触れる）。余分な語を消す。",
+      "ja_en": "no preposition = mention takes the object directly (touch on ~). Delete the extra word.",
+      "ms": "no preposition = 'mention' terus diikuti objeknya; buang perkataan tambahan itu."
+     },
+     "why": {
+      "en": "Mention goes straight to its object, so delete the preposition.",
+      "ja": "mention は直接目的語をとるので、前置詞を消します。",
+      "ja_en": "Because Mention takes an object directly, delete the preposition.",
+      "ms": "Mention terus diikuti objeknya, jadi buang kata sendi itu."
+     }
+    },
+    {
+     "text": "to",
+     "meaning": {
+      "en": "mention to = goes before the person told (mention it to Ali); not before the topic.",
+      "ja": "mention to ＝ 伝える相手の前に使う（mention it to Ali）。話題の前には使わない。",
+      "ja_en": "mention to = used before the person told (mention it to Ali). Not used before the topic.",
+      "ms": "mention to = digunakan sebelum orang yang diberitahu (mention it to Ali); bukan sebelum topik."
+     },
+     "why": {
+      "en": "To goes before the person you tell, not before the topic.",
+      "ja": "to は伝える相手の前に置きます。話題の前には置きません。",
+      "ja_en": "To is put before the person you tell. Not before the topic.",
+      "ms": "To diletakkan sebelum orang yang diberitahu, bukan sebelum topik."
+     }
+    },
+    {
+     "text": "regarding",
+     "meaning": {
+      "en": "mention regarding = not used; 'mention' already takes the topic directly.",
+      "ja": "mention regarding ＝ 使わない。mention は話題を直接とる。",
+      "ja_en": "mention regarding = not used. mention takes the topic directly.",
+      "ms": "mention regarding = tidak digunakan; 'mention' terus diikuti topiknya."
+     },
+     "why": {
+      "en": "Regarding means about, so it repeats the same mistake.",
+      "ja": "regarding は about と同じ意味なので、同じまちがいになります。",
+      "ja_en": "Regarding has the same meaning as about, so it becomes the same mistake.",
+      "ms": "Regarding bermaksud about, jadi ia mengulangi kesilapan yang sama."
+     }
+    }
+   ],
+   "corrected": "The client didn't mention any problems with the last delivery.",
+   "rule": {
+    "en": "The verb mention takes a direct object: mention the problems. Mention something to someone. The noun takes of: no mention of problems.",
+    "ja": "動詞の mention は目的語を直接とります：mention the problems. 人には to：mention something to someone. 名詞は of：no mention of problems.",
+    "ja_en": "The verb mention takes the object directly. For the person, to. The noun takes of.",
+    "ms": "Kata kerja mention mengambil objek terus: mention the problems. Mention sesuatu to seseorang. Kata nama menggunakan of: no mention of problems."
+   }
+  },
+  {
+   "id": "pre-45",
+   "type": "build",
+   "band": 4,
+   "topic": "time",
+   "context": "Tender notice from the purchasing department",
+   "target": "All tenders must reach our office by 5 p.m. on Friday.",
+   "distractors": [
+    "until"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "by + a deadline (by 5 p.m. on Friday); until is for something that continues up to that time.",
+    "ja": "by＋締め切り（by 5 p.m. on Friday）。until はその時まで続くことに使います。",
+    "ja_en": "by + deadline. until is used for something that continues up to that time.",
+    "ms": "by + tarikh akhir (by 5 p.m. on Friday); until untuk sesuatu yang berterusan hingga masa itu."
+   }
   }
  ]
 }
