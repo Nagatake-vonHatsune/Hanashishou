@@ -508,7 +508,8 @@
         "ms": "Di dalam ayat yang lebih panjang, gunakan bentuk biasa sebelum か: いつ直るか分かりますか."
        },
        "fix": "いつ直るか分かりますか。",
-       "review": "A polite form before an embedded か is heard in casual speech; standard business Japanese uses the plain form."
+       "review": "A polite form before an embedded か is heard in casual speech; standard business Japanese uses the plain form.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): business Japanese uses the plain form before an embedded か."
       }
      ]
     },
@@ -764,7 +765,8 @@
         "ms": "優先する mengambil orang dengan を: 予定が決まっている人を優先しましょう."
        },
        "fix": "移動の予定が決まっている人を優先しましょう。",
-       "review": "〜に優先する exists, meaning 'take precedence over'; here it gives the wrong meaning rather than an impossible form."
+       "review": "〜に優先する exists, meaning 'take precedence over'; here it gives the wrong meaning rather than an impossible form.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): 優先する takes the person with を."
       }
      ]
     },
@@ -817,7 +819,8 @@
         "ms": "ご〜する ialah bentuk merendah diri untuk perbuatan sendiri. Untuk meminta orang lain, sebut ご連絡ください."
        },
        "fix": "移動の予定がある方は、ご連絡ください。",
-       "review": "ご連絡してください is very common in speech; keigo guides treat it as a mix-up. Standard is ご連絡ください."
+       "review": "ご連絡してください is very common in speech; keigo guides treat it as a mix-up. Standard is ご連絡ください.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): keigo guides treat ご連絡してください as a mix-up; standard is ご連絡ください."
       },
       {
        "text": "移動の予定を教えてください。",
@@ -1045,7 +1048,8 @@
         "ms": "Dalam bahasa Jepun harian サイン ialah tandatangan. Notis di pintu ialah 張り紙 atau 案内."
        },
        "fix": "前の部屋のドアに張り紙をしました。",
-       "review": "サイン is used for signage in design and architecture jargon; everyday Japanese uses 張り紙 or 案内."
+       "review": "サイン is used for signage in design and architecture jargon; everyday Japanese uses 張り紙 or 案内.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): a notice on a door is 張り紙 or 案内 in everyday Japanese."
       },
       {
        "text": "前の部屋のドアに張り紙をしました。",

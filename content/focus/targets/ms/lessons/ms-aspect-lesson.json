@@ -127,7 +127,8 @@
         "ja_en": "If it is something that will still happen, answer a sudah question with belum (not yet): Belum lagi, mungkin petang nanti."
        },
        "fix": "Belum. Mungkin petang nanti.",
-       "review": "Tidak alone answers a yes/no question; some speakers may accept 'Tidak, mungkin petang nanti' in casual speech. Belum is the natural answer to a sudah question."
+       "review": "Tidak alone answers a yes/no question; some speakers may accept 'Tidak, mungkin petang nanti' in casual speech. Belum is the natural answer to a sudah question.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): belum is the natural answer to a sudah question."
       }
      ]
     },
@@ -906,7 +907,8 @@
         "ja_en": "The refund is the thing 'that was made', so attach di- to the verb: telah dibuat."
        },
        "fix": "Ya, puan. Bayaran balik itu telah dibuat semalam.",
-       "review": "'Bayaran balik tu dah buat' is heard in casual speech; with formal telah, standard Malay needs dibuat."
+       "review": "'Bayaran balik tu dah buat' is heard in casual speech; with formal telah, standard Malay needs dibuat.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): with a thing as subject, standard Malay needs the di- passive."
       }
      ]
     },
@@ -1566,7 +1568,8 @@
         "ja_en": "sampai (arrive) happens in an instant; 'todoite iru' is a resulting state. If arrived, sudah sampai; if not yet, belum sampai."
        },
        "fix": "Ya, puan. Barang itu sudah sampai di Ipoh.",
-       "review": "Some speakers say 'tengah sampai' for 'arriving right now'; standard Malay uses sudah sampai or baru sampai."
+       "review": "Some speakers say 'tengah sampai' for 'arriving right now'; standard Malay uses sudah sampai or baru sampai.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): sampai is a moment; standard is sudah or baru sampai."
       }
      ]
     },
@@ -1644,7 +1647,8 @@
         "ja_en": "The order is the thing 'that was sent', so attach di- to the verb: Pesanan puan telah dihantar semalam."
        },
        "fix": "Pesanan puan telah dihantar semalam.",
-       "review": "'Barang dah hantar semalam' is common in casual speech; in a formal written reply with telah, standard Malay needs dihantar."
+       "review": "'Barang dah hantar semalam' is common in casual speech; in a formal written reply with telah, standard Malay needs dihantar.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): with a thing as subject, standard Malay needs the di- passive."
       },
       {
        "text": "Ia dijangka sampai di Ipoh esok.",

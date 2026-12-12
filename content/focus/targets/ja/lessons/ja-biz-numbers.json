@@ -533,7 +533,8 @@
         "ms": "'Daripada' (perbandingan) ialah より: 去年より約20%高いです. から bermaksud 'dari' atau 'sejak'."
        },
        "fix": "今年の売上は、去年より約20%高いです。",
-       "review": "去年から20%高くなっています ('up 20% since last year') is fine; with the plain 高いです, から for 'than' is wrong."
+       "review": "去年から20%高くなっています ('up 20% since last year') is fine; with the plain 高いです, から for 'than' is wrong.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): 'than' is より."
       },
       {
        "text": "今年の売上は、去年より約20%高いです。",
@@ -940,7 +941,8 @@
         "ms": "Bahasa Jepun mengira dalam 万 (10,000): 12,000 ialah 1万2千, dibaca いちまんにせん."
        },
        "fix": "先期は1万2千台を販売しました。",
-       "review": "Number units (万/千) filed under counter, the nearest slip type; 千 as a table unit (単位：千円) is a separate, written use."
+       "review": "Number units (万/千) filed under counter, the nearest slip type; 千 as a table unit (単位：千円) is a separate, written use.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): spoken numbers count in 万: 1万2千."
       }
      ]
     },

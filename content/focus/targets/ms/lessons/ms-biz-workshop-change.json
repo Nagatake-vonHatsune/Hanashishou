@@ -127,7 +127,8 @@
         "ja_en": "lokakarya is the Indonesian word. Malaysian colleagues call a workshop bengkel."
        },
        "fix": "Bengkel hari Jumaat ada lapan belas orang peserta.",
-       "review": "Kamus Dewan may list 'lokakarya' (marked as Indonesian usage); Malaysian offices say 'bengkel'."
+       "review": "Kamus Dewan may list 'lokakarya' (marked as Indonesian usage); Malaysian offices say 'bengkel'.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): Indonesian form; Malay here follows Sam's rule of no Indonesian forms."
       }
      ]
     },
@@ -564,7 +565,8 @@
         "ja_en": "di is used for places. For days and times, use pada: pada hari Jumaat."
        },
        "fix": "Adakah lif itu boleh digunakan semula pada hari Jumaat?",
-       "review": "'di hari Jumaat' is common in everyday Malaysian speech; DBP standard is 'pada hari Jumaat'."
+       "review": "'di hari Jumaat' is common in everyday Malaysian speech; DBP standard is 'pada hari Jumaat'.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): DBP standard is pada for days and times; the note already says di is heard in speech."
       }
      ]
     },
@@ -1154,7 +1156,8 @@
         "ja_en": "komplen is heard in speech but isn't standard. In a report, write membuat aduan."
        },
        "fix": "Seorang peserta membuat aduan tentang masa tamat yang lewat.",
-       "review": "'komplen' is very common in Malaysian speech and informal writing; it is wrong only for a standard written report."
+       "review": "'komplen' is very common in Malaysian speech and informal writing; it is wrong only for a standard written report.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): wrong for a written report only, matching the shared word list (komplen spoken, aduan standard)."
       },
       {
        "text": "Seorang peserta membuat aduan tentang masa tamat yang lewat.",
@@ -1599,7 +1602,8 @@
         "ja_en": "sedang is for actions in progress now. A state like rosak doesn't take it: Lif itu rosak sejak hari Isnin."
        },
        "fix": "Lif itu rosak sejak hari Isnin.",
-       "review": "'sedang rosak' is heard in speech; standard grammar keeps sedang for ongoing actions, so a state like 'rosak' takes none."
+       "review": "'sedang rosak' is heard in speech; standard grammar keeps sedang for ongoing actions, so a state like 'rosak' takes none.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): sedang is for ongoing actions, not a state like rosak."
       }
      ]
     },
@@ -1634,7 +1638,8 @@
         "ja_en": "melainkan alone means 'if not'. Adding tidak makes the opposite meaning: melainkan lif itu dibaiki."
        },
        "fix": "Kita guna bilik di tingkat bawah, melainkan lif itu dibaiki sebelum hari Khamis.",
-       "review": "Grammatical Malay; it is wrong here only because it says the opposite of the plan in the context."
+       "review": "Grammatical Malay; it is wrong here only because it says the opposite of the plan in the context.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): grammatical, but it says the opposite of the plan."
       }
      ]
     },

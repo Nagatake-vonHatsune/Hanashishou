@@ -350,7 +350,8 @@
         "ja_en": "For 'kusuri wo nomu', Malay says makan ubat. Use minum only for liquid medicine, such as cough syrup."
        },
        "fix": "Berapa kali sehari saya perlu makan tablet ini?",
-       "review": "Minum ubat is normal for liquid medicine and some Malaysians say it loosely of any medicine; for tablets makan ubat is the standard idiom."
+       "review": "Minum ubat is normal for liquid medicine and some Malaysians say it loosely of any medicine; for tablets makan ubat is the standard idiom.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): tablets take makan ubat; minum is for liquid medicine."
       }
      ]
     },
@@ -710,7 +711,8 @@
         "ja_en": "ke is for places. To a person, kepada: Nanti saya hantar gambar MC kepada Puan."
        },
        "fix": "Nanti saya hantar gambar MC kepada Puan.",
-       "review": "Ke (or kat) before a person is common in casual speech; standard Malay uses kepada for people."
+       "review": "Ke (or kat) before a person is common in casual speech; standard Malay uses kepada for people.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): DBP standard is kepada for a person."
       },
       {
        "text": "Saya akan semak e-mel pada waktu petang.",
@@ -824,7 +826,8 @@
         "ja_en": "The blood doesn't take, it is taken. Use the passive: Darah saya sudah diambil semalam."
        },
        "fix": "Darah saya sudah diambil semalam di klinik lain.",
-       "review": "Casual speech sometimes drops di- (barang dah hantar); standard Malay needs diambil."
+       "review": "Casual speech sometimes drops di- (barang dah hantar); standard Malay needs diambil.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): with a thing as subject, standard Malay needs the di- passive."
       },
       {
        "text": "Darah saya sudah diambil semalam di klinik lain.",
@@ -927,7 +930,8 @@
         "ja_en": "With saya, don't use di-…oleh saya. Say Dia saya bawa ke hospital, or Saya bawa dia ke hospital."
        },
        "fix": "Saya bawa dia ke hospital.",
-       "review": "Tatabahasa Dewan rejects di- + oleh saya, but some speakers use it."
+       "review": "Tatabahasa Dewan rejects di- + oleh saya, but some speakers use it.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): Tatabahasa Dewan uses pronoun + root (saya/kami hantar) for a first-person passive."
       },
       {
        "text": "Dia tidak apa-apa, tetapi dia agak bosan.",
@@ -1520,7 +1524,8 @@
         "ja_en": "In Malay tablets are 'eaten': saya makan dua biji. minum is for liquid medicine."
        },
        "fix": "Jadi, saya makan dua biji selepas makan malam?",
-       "review": "Minum ubat is heard loosely in speech; with biji (tablets) makan is the standard verb."
+       "review": "Minum ubat is heard loosely in speech; with biji (tablets) makan is the standard verb.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): tablets take makan ubat; minum is for liquid medicine."
       }
      ]
     },
