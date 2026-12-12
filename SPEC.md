@@ -215,6 +215,16 @@ Authoring rules: docs/AUTHORING.md, "Focus packs".
 - First run: a deep link survives the first-run voice check (the check no longer sends the learner Home); the chip appears once the check is done.
 - Class view and teacher views are unchanged.
 
+## 8.3 Exam practice (試験対策; Sam's request of 12 December 2026)
+
+English learners get TOEIC-style reading practice at `#/exam` (Home tile "Exam practice", shown when the learnt language is English; other languages see a note). Original items in the layout of the TOEIC Listening & Reading test, Parts 5 (incomplete sentences), 6 (text completion, with one sentence-insertion question per text) and 7 (single and multiple texts), set in Malaysian workplaces, bands 2 to 4.
+
+- Sessions: one part (Part 5: 10 questions; Part 6: 2 texts; Part 7: 3 sets) or a mini test with all three. Unseen sets first, then those seen longest ago.
+- Practice mode: feedback and the reason after each answer (English, with Japanese where written). Timed mode: 45 seconds a question, back and next allowed, ends itself at zero; feedback at the end.
+- Results: right answers, percentage, a plain guide, a by-part line for the mini test, and a review of every miss with its reason. Never a 10 to 990 number; the screen says it is practice, not an official score, and that the feature is not affiliated with or endorsed by ETS (TOEIC is ETS's trademark).
+- Runs stay on the device (profile section `exam`, last 30). Class view: not yet.
+- Authoring rules and the build checks: `docs/EXAM.md`. Logic and tests: `src/exam`, `tests/unit/exam.test.ts`, `tests/e2e/offline-smoke.mjs` (step 10c).
+
 # 9. Pattern cards and Framework Library
 
 - Every scene is tagged with its exchange type: request, refusal, complaint, small talk, negotiation, apology, clarification, and so on.

@@ -1,0 +1,281 @@
+// Exam practice (試験対策): TOEIC-style reading for English learners. Original items only (content/exam/en), in the
+// layout of the test's Parts 5, 6 and 7, in practice mode (feedback after each answer) or timed mode (the test's pace,
+// feedback at the end). Results stay on the device. Nothing here is an official score, and the screen says so.
+
+import { useEffect, useMemo, useState } from 'preact/hooks';
+import { href, useProfile } from '../app/hooks';
+import { loadExamBank } from '../content/loader';
+import { t } from '../i18n';
+import { currentTarget, type ExamRun } from '../store';
+import { tx } from '../focus/logic';
+import { BilingualText } from '../nodes/BilingualText';
+import { clock, guideFor, LETTERS, percent, pickSession, questionsOf, scoreSession, splitBlanks, timeLimit, type ExamScore } from '../exam/logic';
+import { examRuns, examSeen, saveRun } from '../exam/record';
+import { EXAM_KINDS, EXAM_PARTS, type ExamBank, type ExamDoc, type ExamKind, type ExamMode, type ExamQuestion, type ExamSet } from '../exam/types';
+
+const parseKind = (k?: string): ExamKind | undefined => (k === 'mini' ? 'mini' : EXAM_PARTS.find((p) => String(p) === k));
+const parseMode = (m?: string): ExamMode => (m === 'timed' ? 'timed' : 'practice');
+
+function Head({ title, back }: { title: string; back: string }) {
+  return (
+    <header class="screen-head">
+      <a class="icon-btn" href={back} aria-label={t('common.back')}>←</a>
+      <h1>{title}</h1>
+    </header>
+  );
+}
+
+export function Exam({ kind, mode }: { kind?: string; mode?: string }) {
+  const [bank, setBank] = useState<ExamBank | null>(null);
+  const [error, setError] = useState(false);
+  const [run, setRun] = useState(0);
+  const english = currentTarget() === 'en';
+  useEffect(() => {
+    if (english) void loadExamBank().then(setBank).catch(() => setError(true));
+  }, [english]);
+  if (!english)
+    return (
+      <div class="screen" data-testid="exam-home">
+        <Head title={`📝 ${t('exam.title')}`} back={href.home()} />
+        <p class="card muted" data-testid="exam-english-only">{t('exam.englishOnly')}</p>
+      </div>
+    );
+  if (error) return <div class="screen center"><p>{t('error.load')}</p></div>;
+  if (!bank) return <div class="screen center">{t('common.loading')}</div>;
+  const k = parseKind(kind);
+  if (k === undefined) return <ExamHome bank={bank} />;
+  return <ExamRunScreen key={`${k}/${mode}/${run}`} bank={bank} kind={k} mode={parseMode(mode)} onAgain={() => setRun((n) => n + 1)} />;
+}
+
+function ExamHome({ bank }: { bank: ExamBank }) {
+  const [mode, setMode] = useState<ExamMode>('practice');
+  const runs = examRuns().slice(0, 5);
+  const count = (k: ExamKind) => (k === 'mini' ? bank.sets.length : bank.sets.filter((s) => s.part === k).reduce((n, s) => n + s.questions.length, 0));
+  return (
+    <div class="screen" data-testid="exam-home">
+      <Head title={`📝 ${t('exam.title')}`} back={href.home()} />
+      <p class="muted">{t('exam.intro')}</p>
+      <div class="chips" role="group" aria-label={t('exam.mode')}>
+        {(['practice', 'timed'] as ExamMode[]).map((m) => (
+          <button key={m} type="button" class={`chip${mode === m ? ' on' : ''}`} aria-pressed={mode === m} onClick={() => setMode(m)} data-testid={`exam-mode-${m}`}>
+            {t(`exam.mode.${m}`)}
+          </button>
+        ))}
+      </div>
+      <p class="muted small">{t(`exam.mode.${mode}.hint`)}</p>
+      <div class="tiles">
+        {EXAM_KINDS.map((k) => (
+          <a key={k} class="btn tile" href={href.exam(k, mode)} data-testid={`exam-kind-${k}`}>
+            {t(`exam.kind.${k}`)}
+            <span class="sub">{k === 'mini' ? t('exam.kind.mini.sub') : t('exam.kind.sub', { n: count(k) })}</span>
+          </a>
+        ))}
+      </div>
+      {runs.length > 0 && (
+        <section class="card" aria-labelledby="exam-history">
+          <h2 id="exam-history" class="card-kicker">{t('exam.history')}</h2>
+          <ul class="exam-history">
+            {runs.map((r) => (
+              <li key={r.at}>
+                {t(`exam.kind.${r.kind}`)} · {t(`exam.mode.${r.mode}`)} · {r.right}/{r.total} ({percent(r)}%) · <span class="muted">{new Date(r.at).toLocaleDateString()}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+      <p class="muted small" data-testid="exam-disclaimer">{t('exam.disclaimer')}</p>
+    </div>
+  );
+}
+
+function ExamRunScreen({ bank, kind, mode, onAgain }: { bank: ExamBank; kind: ExamKind; mode: ExamMode; onAgain: () => void }) {
+  const sets = useMemo(() => pickSession(bank, kind, examSeen()), [bank, kind]);
+  const limit = timeLimit(sets);
+  const [idx, setIdx] = useState(0);
+  const [answers, setAnswers] = useState<Record<string, number>>({});
+  const [started] = useState(() => Date.now());
+  const [now, setNow] = useState(() => Date.now());
+  const [result, setResult] = useState<{ score: ExamScore; seconds: number } | null>(null);
+  const elapsed = (now - started) / 1000;
+  const left = limit - elapsed;
+
+  const finish = () => {
+    if (result) return;
+    const score = scoreSession(sets, answers);
+    const seconds = Math.round((Date.now() - started) / 1000);
+    const run: ExamRun = { at: Date.now(), kind, mode, right: score.right, total: score.total, seconds, byPart: score.byPart };
+    saveRun(run, sets.map((s) => s.id));
+    setResult({ score, seconds });
+    window.scrollTo(0, 0);
+  };
+  useEffect(() => {
+    if (result) return;
+    const id = setInterval(() => setNow(Date.now()), 1000);
+    return () => clearInterval(id);
+  }, [result]);
+  useEffect(() => {
+    if (mode === 'timed' && !result && left <= 0) finish();
+  }, [left]);
+
+  if (!sets.length) return <div class="screen center"><p>{t('exam.empty')}</p></div>;
+  if (result) return <ExamResults sets={sets} answers={answers} score={result.score} seconds={result.seconds} kind={kind} mode={mode} onAgain={onAgain} />;
+
+  const set = sets[idx];
+  const firstNumber = questionsOf(sets.slice(0, idx)).length + 1;
+  const total = questionsOf(sets).length;
+  const setDone = set.questions.every((q) => answers[q.id] !== undefined);
+  const last = idx === sets.length - 1;
+  const pick = (q: ExamQuestion, i: number) => {
+    if (mode === 'practice' && answers[q.id] !== undefined) return;
+    setAnswers((a) => ({ ...a, [q.id]: i }));
+  };
+  const move = (to: number) => {
+    setIdx(to);
+    window.scrollTo(0, 0);
+  };
+  return (
+    <div class="screen" data-testid="exam-run" data-mode={mode}>
+      <Head title={`📝 ${t(`exam.kind.${kind}`)}`} back={href.exam()} />
+      <div class="exam-bar">
+        <span class="muted small">{t('exam.progress', { from: firstNumber, to: firstNumber + set.questions.length - 1, total })}</span>
+        {mode === 'timed' ? (
+          <span class={`exam-timer${left < 60 ? ' low' : ''}`} role="timer" aria-label={t('exam.timeLeft')} data-testid="exam-timer">⏱ {clock(left)}</span>
+        ) : (
+          <span class="muted small">⏱ {clock(elapsed)}</span>
+        )}
+      </div>
+      <SetView set={set} first={firstNumber} answers={answers} mode={mode} onPick={pick} />
+      <div class="row exam-nav">
+        {mode === 'timed' && idx > 0 && <button type="button" class="btn ghost" onClick={() => move(idx - 1)} data-testid="exam-back">{t('exam.prev')}</button>}
+        {!last && (
+          <button type="button" class="btn primary" disabled={mode === 'practice' && !setDone} onClick={() => move(idx + 1)} data-testid="exam-next">{t('exam.next')}</button>
+        )}
+        {last && (
+          <button type="button" class="btn primary" disabled={mode === 'practice' && !setDone} onClick={finish} data-testid="exam-finish">{t('exam.finish')}</button>
+        )}
+      </div>
+      {mode === 'practice' && !setDone && <p class="muted small">{t('exam.answerAll')}</p>}
+    </div>
+  );
+}
+
+function DocView({ doc, set, first, answers, reveal }: { doc: ExamDoc; set: ExamSet; first: number; answers: Record<string, number>; reveal: boolean }) {
+  const paragraphs = doc.body.split(/\n\s*\n/);
+  const blank = (n: number) => {
+    const q = set.questions[n - 1];
+    const shown = q && reveal && answers[q.id] !== undefined;
+    return (
+      <mark key={`b${n}`} class={`exam-blank${shown ? ' filled' : ''}`}>
+        {shown ? q.options[q.answer] : `(${first + n - 1})`}
+      </mark>
+    );
+  };
+  return (
+    <article class={`card exam-doc exam-doc-${doc.kind}`} lang="en">
+      <span class="card-kicker">{t(`exam.doc.${doc.kind}`)}</span>
+      {doc.title && <h2 class="exam-doc-title">{doc.title}</h2>}
+      {doc.head && doc.head.length > 0 && (
+        <div class="exam-doc-head">
+          {doc.head.map((h, i) => <div key={i}>{h}</div>)}
+        </div>
+      )}
+      {paragraphs.map((p, i) => (
+        <p key={i}>{splitBlanks(p).map((x, j) => (typeof x === 'string' ? <span key={j}>{x}</span> : blank(x.blank)))}</p>
+      ))}
+    </article>
+  );
+}
+
+function SetView({ set, first, answers, mode, onPick }: { set: ExamSet; first: number; answers: Record<string, number>; mode: ExamMode; onPick: (q: ExamQuestion, i: number) => void }) {
+  const { settings } = useProfile();
+  return (
+    <div class="exam-set" data-testid="exam-set" data-part={set.part}>
+      {(set.docs ?? []).map((d, i) => <DocView key={i} doc={d} set={set} first={first} answers={answers} reveal={mode === 'practice'} />)}
+      {set.questions.map((q, qi) => {
+        const n = first + qi;
+        const chosen = answers[q.id];
+        const answered = chosen !== undefined;
+        const shown = mode === 'practice' && answered;
+        return (
+          <section key={q.id} class="exam-q" aria-labelledby={`q-${q.id}`} data-testid="exam-question">
+            <p class="exam-q-prompt" id={`q-${q.id}`} lang="en">
+              <strong>{n}.</strong> {set.part === 6 ? t('exam.blank', { n }) : (q.prompt ?? '').replace('___', '_______')}
+            </p>
+            <div class="quiz-options" lang="en">
+              {q.options.map((o, i) => (
+                <button
+                  key={i}
+                  type="button"
+                  class={`quiz-option${shown ? (i === q.answer ? ' right' : i === chosen ? ' wrong' : '') : chosen === i ? ' chosen' : ''}`}
+                  aria-pressed={chosen === i}
+                  disabled={shown}
+                  onClick={() => onPick(q, i)}
+                  data-testid="exam-option"
+                  data-right={i === q.answer ? '' : undefined}
+                >
+                  <span class="focus-key" aria-hidden="true">({LETTERS[i]})</span> {o}
+                </button>
+              ))}
+            </div>
+            {shown && (
+              <div class={`quiz-feedback ${chosen === q.answer ? 'good' : 'miss'}`} aria-live="polite" data-testid="exam-feedback">
+                <span class="verdict">{chosen === q.answer ? `✓ ${t('exam.right')}` : `✗ ${t('exam.wrong', { letter: LETTERS[q.answer] })}`}</span>
+                <BilingualText value={tx(q.why, settings.supportLang)} />
+              </div>
+            )}
+          </section>
+        );
+      })}
+    </div>
+  );
+}
+
+function ExamResults({ sets, answers, score, seconds, kind, mode, onAgain }: { sets: ExamSet[]; answers: Record<string, number>; score: ExamScore; seconds: number; kind: ExamKind; mode: ExamMode; onAgain: () => void }) {
+  const { settings } = useProfile();
+  const pct = percent(score);
+  const misses: { n: number; set: ExamSet; q: ExamQuestion }[] = [];
+  let n = 0;
+  for (const set of sets) for (const q of set.questions) {
+    n++;
+    if (answers[q.id] !== q.answer) misses.push({ n, set, q });
+  }
+  return (
+    <div class="screen" data-testid="exam-results">
+      <Head title={`📝 ${t(`exam.kind.${kind}`)}`} back={href.exam()} />
+      <section class="card">
+        <p class="exam-score" data-testid="exam-score">{t('exam.score', { right: score.right, total: score.total, pct })}</p>
+        <p><strong>{t(`exam.guide.${guideFor(pct)}`)}</strong></p>
+        <p class="muted small">{t('exam.time', { time: clock(seconds) })}{score.unanswered ? ` · ${t('exam.unanswered', { n: score.unanswered })}` : ''}</p>
+        {Object.keys(score.byPart).length > 1 && (
+          <ul class="exam-parts">
+            {EXAM_PARTS.filter((p) => score.byPart[p]).map((p) => (
+              <li key={p}>{t(`exam.kind.${p}`)}: {score.byPart[p]!.right}/{score.byPart[p]!.total}</li>
+            ))}
+          </ul>
+        )}
+        <p class="muted small">{t('exam.notScore')}</p>
+      </section>
+      {misses.length > 0 && (
+        <section class="card" aria-labelledby="exam-review">
+          <h2 id="exam-review" class="card-kicker">{t('exam.review')}</h2>
+          {misses.map(({ n: num, set, q }) => (
+            <div key={q.id} class="exam-miss" data-testid="exam-miss">
+              <p lang="en"><strong>{num}.</strong> {set.part === 6 ? t('exam.blank', { n: num }) : q.prompt}</p>
+              <p class="small">
+                {answers[q.id] === undefined ? t('exam.noAnswer') : t('exam.yours', { letter: LETTERS[answers[q.id]], text: q.options[answers[q.id]] })}
+                {' · '}
+                <strong>{t('exam.answer', { letter: LETTERS[q.answer], text: q.options[q.answer] })}</strong>
+              </p>
+              <BilingualText value={tx(q.why, settings.supportLang)} />
+            </div>
+          ))}
+        </section>
+      )}
+      <div class="row">
+        <a class="btn ghost" href={href.exam()} data-testid="exam-home-link">{t('exam.home')}</a>
+        <button type="button" class="btn primary" onClick={onAgain} data-testid="exam-again">{t('exam.again')}</button>
+      </div>
+      <p class="muted small">{t('exam.disclaimer')} {mode === 'timed' ? '' : t('exam.tryTimed')}</p>
+    </div>
+  );
+}

@@ -20,6 +20,7 @@ import { WarmupGame } from '../screens/WarmupGame';
 import { Progress } from '../screens/Progress';
 import { FromKatakata } from '../screens/FromKatakata';
 import { Focus } from '../screens/Focus';
+import { Exam } from '../screens/Exam';
 import { loadIndex } from '../content/loader';
 import { loadStrings, setUiLang } from '../i18n';
 import { TEXT_SCALE } from './options';
@@ -152,6 +153,9 @@ export function App() {
         break;
       case 'focus':
         screen = <Focus pack={route.pack} unit={route.unit} mode={route.mode} topic={route.topic} key={`${route.pack ?? ''}/${route.unit ?? ''}/${route.mode ?? ''}/${route.topic ?? ''}`} />;
+        break;
+      case 'exam':
+        screen = <Exam kind={route.kind} mode={route.mode} />;
         break;
       case 'katakata':
         screen = <FromKatakata ui={route.ui} />;

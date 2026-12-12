@@ -1006,6 +1006,60 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `opener.ready` | Now start the conversation below. | 下から会話を始めましょう。 | Let's start the conversation from below. | Sekarang mulakan perbualan di bawah. |
 | `opener.answerFirst` | Read or listen to the passage above, then answer its question. | 上の文章を読むか聞いて、質問に答えてください。 | Read or listen to the passage above and answer the question. | Baca atau dengar petikan di atas, kemudian jawab soalannya. |
 | `opener.skip` | Start without answering | 答えずに始める | Start without answering | Mula tanpa menjawab |
+| `exam.title` | Exam practice | 試験対策 |  | Latihan peperiksaan |
+| `exam.home.sub` | TOEIC-style reading | TOEIC形式のリーディング |  | Bacaan gaya TOEIC |
+| `exam.englishOnly` | Exam practice is for English for now. Switch the language you are learning to English to use it. | 試験対策は今のところ英語のみです。使うには、学習する言語を英語に切り替えてください。 |  | Latihan peperiksaan hanya untuk bahasa Inggeris buat masa ini. Tukar bahasa yang anda pelajari kepada bahasa Inggeris untuk menggunakannya. |
+| `exam.intro` | Original reading questions in the layout of the TOEIC Listening & Reading test, Parts 5 to 7. Practise one part, or try a mini test. | TOEIC Listening & Readingテストのパート5〜7と同じ形式の、オリジナルのリーディング問題です。パートごとに練習するか、ミニテストに挑戦しましょう。 |  | Soalan bacaan asli mengikut susun atur ujian TOEIC Listening & Reading, Bahagian 5 hingga 7. Berlatih satu bahagian, atau cuba ujian mini. |
+| `exam.mode` | Mode | モード |  | Mod |
+| `exam.mode.practice` | Practice | 練習 |  | Latihan |
+| `exam.mode.timed` | Timed | 時間制限 |  | Bermasa |
+| `exam.mode.practice.hint` | See the answer and why after each question. No time limit. | 1問ごとに答えと解説が出ます。時間制限はありません。 |  | Lihat jawapan dan sebabnya selepas setiap soalan. Tiada had masa. |
+| `exam.mode.timed.hint` | The test's pace: about 45 seconds a question. Answers and reasons come at the end. | 本番のペース（1問約45秒）で解きます。答えと解説は最後に出ます。 |  | Rentak ujian sebenar: kira-kira 45 saat satu soalan. Jawapan dan sebabnya diberi pada akhir. |
+| `exam.kind.5` | Part 5: Sentences | パート5：短文穴埋め |  | Bahagian 5: Ayat |
+| `exam.kind.6` | Part 6: Texts | パート6：長文穴埋め |  | Bahagian 6: Teks |
+| `exam.kind.7` | Part 7: Reading | パート7：読解 |  | Bahagian 7: Bacaan |
+| `exam.kind.mini` | Mini test | ミニテスト |  | Ujian mini |
+| `exam.kind.mini.sub` | Parts 5, 6 and 7 together | パート5・6・7をまとめて |  | Bahagian 5, 6 dan 7 sekali gus |
+| `exam.kind.sub` | {n} questions in the bank | 問題数 {n} |  | {n} soalan dalam bank |
+| `exam.history` | Recent results | 最近の結果 |  | Keputusan terkini |
+| `exam.disclaimer` | TOEIC-style practice written for Hanashishou. Not affiliated with or endorsed by ETS. TOEIC is a registered trademark of ETS. | Hanashishouのために作成したTOEIC形式の練習問題です。ETSとは関係がなく、ETSの承認も受けていません。TOEICはETSの登録商標です。 |  | Latihan gaya TOEIC yang ditulis untuk Hanashishou. Tidak bergabung dengan atau disokong oleh ETS. TOEIC ialah tanda dagangan berdaftar ETS. |
+| `exam.empty` | No questions are ready for this part yet. | このパートの問題はまだありません。 |  | Belum ada soalan untuk bahagian ini. |
+| `exam.progress` | Questions {from}–{to} of {total} | 問題 {from}〜{to}（全{total}問） |  | Soalan {from}–{to} daripada {total} |
+| `exam.timeLeft` | Time left | 残り時間 |  | Masa berbaki |
+| `exam.prev` | Back | 前へ |  | Sebelum |
+| `exam.next` | Next | 次へ |  | Seterusnya |
+| `exam.finish` | Finish | 終了 |  | Selesai |
+| `exam.answerAll` | Answer every question on this page to go on. | このページの問題にすべて答えると次へ進めます。 |  | Jawab semua soalan di halaman ini untuk teruskan. |
+| `exam.doc.email` | Email | Eメール |  | E-mel |
+| `exam.doc.notice` | Notice | お知らせ |  | Notis |
+| `exam.doc.ad` | Advertisement | 広告 |  | Iklan |
+| `exam.doc.article` | Article | 記事 |  | Artikel |
+| `exam.doc.chat` | Text messages | チャット |  | Mesej teks |
+| `exam.doc.schedule` | Schedule | 予定表 |  | Jadual |
+| `exam.doc.form` | Form | フォーム |  | Borang |
+| `exam.doc.letter` | Letter | 手紙 |  | Surat |
+| `exam.doc.memo` | Memo | 社内メモ |  | Memo |
+| `exam.doc.review` | Review | レビュー |  | Ulasan |
+| `exam.doc.invoice` | Invoice | 請求書 |  | Invois |
+| `exam.doc.web` | Web page | ウェブページ |  | Laman web |
+| `exam.blank` | Choose the best answer for blank ({n}). | 空所（{n}）に入る最も適切なものを選んでください。 |  | Pilih jawapan terbaik untuk tempat kosong ({n}). |
+| `exam.right` | Right | 正解 |  | Betul |
+| `exam.wrong` | Not quite. The answer is ({letter}). | 不正解。正解は（{letter}）です。 |  | Belum tepat. Jawapannya ialah ({letter}). |
+| `exam.score` | {right} of {total} right ({pct}%) | {total}問中{right}問正解（{pct}%） |  | {right} daripada {total} betul ({pct}%) |
+| `exam.guide.strong` | Strong: you are reading at a high level on these parts. | とても良い：このパートでは高いレベルで読めています。 |  | Cemerlang: bacaan anda di tahap tinggi untuk bahagian ini. |
+| `exam.guide.solid` | Solid: a good base. Review the misses below. | 良い：しっかりした土台があります。下の間違いを見直しましょう。 |  | Baik: asas yang kukuh. Semak kesilapan di bawah. |
+| `exam.guide.developing` | Developing: keep practising, one part at a time. | 伸びている途中：パートごとに練習を続けましょう。 |  | Sedang berkembang: teruskan berlatih, satu bahagian pada satu masa. |
+| `exam.guide.building` | Building up: start with Part 5 in practice mode. | これから：まずは練習モードでパート5から始めましょう。 |  | Sedang membina: mula dengan Bahagian 5 dalam mod latihan. |
+| `exam.time` | Time: {time} | 所要時間：{time} |  | Masa: {time} |
+| `exam.unanswered` | {n} left blank | 未回答 {n}問 |  | {n} tidak dijawab |
+| `exam.notScore` | This is a practice result, not an official TOEIC score. | これは練習の結果で、公式のTOEICスコアではありません。 |  | Ini keputusan latihan, bukan skor TOEIC rasmi. |
+| `exam.review` | Review your misses | 間違えた問題の見直し |  | Semak kesilapan anda |
+| `exam.noAnswer` | No answer | 未回答 |  | Tiada jawapan |
+| `exam.yours` | Yours: ({letter}) {text} | あなたの答え：（{letter}）{text} |  | Jawapan anda: ({letter}) {text} |
+| `exam.answer` | Answer: ({letter}) {text} | 正解：（{letter}）{text} |  | Jawapan: ({letter}) {text} |
+| `exam.home` | Exam practice | 試験対策へ |  | Latihan peperiksaan |
+| `exam.again` | Try another set | 別の問題に挑戦 |  | Cuba set lain |
+| `exam.tryTimed` | When you feel ready, try timed mode. | 慣れてきたら、時間制限モードに挑戦しましょう。 |  | Apabila sudah bersedia, cuba mod bermasa. |
 
 ## shared
 

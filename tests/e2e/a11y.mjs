@@ -43,6 +43,9 @@ const SCREENS = [
   ['focus', '#/focus'],
   ['focus-tenses', '#/focus/tenses'],
   ['focus-lesson', '#/focus/lesson/tenses-lesson'],
+  ['exam', '#/exam'],
+  ['exam-reading', '#/exam/7?mode=practice'],
+  ['exam-timed', '#/exam/6?mode=timed'],
   ['settings', '#/settings'],
   ['voice', '#/voice'],
 ];

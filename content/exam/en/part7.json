@@ -1,0 +1,592 @@
+{
+  "sets": [
+    {
+      "id": "p7-001",
+      "part": 7,
+      "band": 2,
+      "docs": [
+        {
+          "kind": "ad",
+          "title": "Bayu Fitness: Corporate Membership",
+          "body": "Keep your team healthy and energised! Bayu Fitness in Shah Alam now offers corporate membership for companies with 10 or more staff.\n\nMembers can use the gym, pool and group classes from 6 a.m. to 11 p.m., seven days a week. Personal training is available at 20 percent off the usual price.\n\nCompanies that sign up before 31 January will also receive a free health check for every member, including blood pressure and body fat tests.\n\nTo arrange a visit, call Farah at 03-5510 2288 or email corporate@bayufitness.example."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-001-q1",
+          "prompt": "What is being advertised?",
+          "options": [
+            "A new range of running shoes for adults",
+            "A fun run in Shah Alam",
+            "A job at a fitness centre",
+            "A gym membership for company staff"
+          ],
+          "answer": 3,
+          "skill": "main-idea",
+          "why": {
+            "en": "The ad offers \"corporate membership for companies with 10 or more staff\".",
+            "ja": "広告は「10人以上の企業向けの法人会員」を案内しています。"
+          }
+        },
+        {
+          "id": "p7-001-q2",
+          "prompt": "What will companies receive if they sign up before 31 January?",
+          "options": [
+            "One month of free membership",
+            "A free health check for each member",
+            "A free personal trainer",
+            "Free group classes on Sundays"
+          ],
+          "answer": 1,
+          "skill": "detail",
+          "why": {
+            "en": "Paragraph 3 says early sign-ups receive \"a free health check for every member\".",
+            "ja": "第3段落に、早期申込で「会員全員に無料の健康チェック」とあります。"
+          }
+        },
+        {
+          "id": "p7-001-q3",
+          "prompt": "What is NOT mentioned as part of the membership?",
+          "options": [
+            "Free parking",
+            "Use of the pool",
+            "Group classes",
+            "Cheaper personal training"
+          ],
+          "answer": 0,
+          "skill": "not-true",
+          "why": {
+            "en": "The pool, group classes and 20 percent off personal training are all listed. Parking is never mentioned.",
+            "ja": "プール、グループレッスン、パーソナルトレーニング20%引きは記載がありますが、駐車場については書かれていません。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p7-002",
+      "part": 7,
+      "band": 2,
+      "docs": [
+        {
+          "kind": "chat",
+          "body": "Nurul Huda (9:12 a.m.): Hi Kevin, are you still at the printer's?\n\nKevin Teo (9:14 a.m.): Yes. The brochures are ready, but they printed 500 instead of 1,000.\n\nNurul Huda (9:15 a.m.): Hmm. The trade fair starts tomorrow. Can they print the rest today?\n\nKevin Teo (9:17 a.m.): They say they can finish by 4 p.m. if we approve it now.\n\nNurul Huda (9:18 a.m.): Go ahead. I'll tell Mr. Lau we'll bring the second box tomorrow morning."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-002-q1",
+          "prompt": "What problem does Mr. Teo mention?",
+          "options": [
+            "The brochures contain several spelling mistakes",
+            "The print shop is closed today",
+            "Fewer brochures were printed than ordered",
+            "The trade fair has been moved"
+          ],
+          "answer": 2,
+          "skill": "detail",
+          "why": {
+            "en": "He says \"they printed 500 instead of 1,000\".",
+            "ja": "テオ氏は「1,000部ではなく500部しか刷られていない」と言っています。"
+          }
+        },
+        {
+          "id": "p7-002-q2",
+          "prompt": "At 9:18 a.m., what does Ms. Huda most likely mean when she writes, \"Go ahead\"?",
+          "options": [
+            "She wants Mr. Teo to leave for the fair.",
+            "She approves the extra printing.",
+            "She is cancelling the order.",
+            "She will call the printer herself."
+          ],
+          "answer": 1,
+          "skill": "inference",
+          "why": {
+            "en": "Mr. Teo has just said the shop needs approval now. \"Go ahead\" gives that approval.",
+            "ja": "直前にテオ氏が「今承認すれば」と言っているので、「Go ahead」は追加印刷の承認です。"
+          }
+        },
+        {
+          "id": "p7-002-q3",
+          "prompt": "When will the rest of the brochures most likely reach the trade fair?",
+          "options": [
+            "This afternoon at 4 p.m.",
+            "Today at 9 a.m.",
+            "Tomorrow morning",
+            "Next week"
+          ],
+          "answer": 2,
+          "skill": "inference",
+          "why": {
+            "en": "They will be printed by 4 p.m. today, and Ms. Huda says the second box will come \"tomorrow morning\".",
+            "ja": "今日の午後4時までに刷り上がり、フダ氏は2箱目を「明日の朝」持って行くと言っています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p7-003",
+      "part": 7,
+      "band": 2,
+      "docs": [
+        {
+          "kind": "notice",
+          "title": "Bukit Indah Community Library: New opening hours",
+          "body": "From 1 July, the library will open later on weekdays so that it can stay open in the evenings, when most residents finish work.\n\nNew hours: Monday to Friday, 11 a.m. to 9 p.m.; Saturday, 9 a.m. to 5 p.m.; closed on Sundays and public holidays.\n\nThe children's section will continue to run storytelling sessions every Saturday at 10 a.m. Members can now also return books at any time using the new drop box beside the main entrance.\n\nThe library thanks residents who gave their views in last month's survey. Most of the changes were based on their suggestions."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-003-q1",
+          "prompt": "Why is the library changing its hours?",
+          "options": [
+            "To save on electricity",
+            "To train new staff",
+            "To prepare for repairs to the building next month",
+            "To serve people after they finish work"
+          ],
+          "answer": 3,
+          "skill": "purpose",
+          "why": {
+            "en": "Paragraph 1 says it will stay open in the evenings, \"when most residents finish work\".",
+            "ja": "第1段落に「多くの住民が仕事を終える夕方」に開館するためとあります。"
+          }
+        },
+        {
+          "id": "p7-003-q2",
+          "prompt": "What time does the library close on Wednesdays?",
+          "options": [
+            "9 p.m.",
+            "5 p.m.",
+            "11 a.m.",
+            "10 p.m."
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "why": {
+            "en": "Wednesday is a weekday, and weekday hours are 11 a.m. to 9 p.m.",
+            "ja": "水曜日は平日で、平日の開館時間は午前11時から午後9時です。"
+          }
+        },
+        {
+          "id": "p7-003-q3",
+          "prompt": "What is suggested about the drop box?",
+          "options": [
+            "It is inside the children's section.",
+            "It can be used when the library is closed.",
+            "It was the staff's idea.",
+            "It is only for book donations."
+          ],
+          "answer": 1,
+          "skill": "inference",
+          "why": {
+            "en": "Members can return books \"at any time\", so the box works outside opening hours too.",
+            "ja": "「いつでも」返却できるので、開館時間外にも使えると分かります。"
+          }
+        },
+        {
+          "id": "p7-003-q4",
+          "prompt": "The word \"views\" in paragraph 4, line 1, is closest in meaning to",
+          "options": [
+            "opinions",
+            "scenes",
+            "visits",
+            "surroundings"
+          ],
+          "answer": 0,
+          "skill": "synonym",
+          "why": {
+            "en": "Residents \"gave their views in a survey\", which means they gave their opinions.",
+            "ja": "住民が「アンケートでviewsを述べた」とは、意見を述べたということです。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p7-004",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "email",
+          "head": [
+            "From: Rajesh Kumar, Lintas Freight",
+            "To: Siti Mariam, Orkid Homes",
+            "Date: 14 August",
+            "Subject: Your shipment LF-20931"
+          ],
+          "body": "Dear Ms. Mariam,\n\nThank you for choosing Lintas Freight. I am writing about your shipment of 120 dining chairs from Klang to Kota Kinabalu.\n\nBecause of bad weather at sea, the vessel carrying your goods left Port Klang two days later than planned. We now expect it to arrive in Kota Kinabalu on 21 August instead of 19 August.\n\nAs an apology, we will not charge the usual delivery fee from the port to your warehouse. If you would like the chairs delivered on a particular day, please reply to this email by 18 August.\n\nSincerely,\nRajesh Kumar\nCustomer Service, Lintas Freight"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-004-q1",
+          "prompt": "Why did Mr. Kumar write to Ms. Mariam?",
+          "options": [
+            "To ask her for payment",
+            "To offer her a new product",
+            "To confirm a cancelled order",
+            "To tell her about a delay"
+          ],
+          "answer": 3,
+          "skill": "purpose",
+          "why": {
+            "en": "He explains that the ship left two days late and will now arrive on 21 August.",
+            "ja": "船の出港が2日遅れ、到着が8月21日になると説明しています。"
+          }
+        },
+        {
+          "id": "p7-004-q2",
+          "prompt": "What does Lintas Freight offer Ms. Mariam?",
+          "options": [
+            "A refund for the chairs",
+            "A space on a faster ship",
+            "Free delivery to her warehouse",
+            "A discount on her next shipment with them"
+          ],
+          "answer": 2,
+          "skill": "detail",
+          "why": {
+            "en": "Paragraph 3 says they \"will not charge the usual delivery fee from the port to your warehouse\".",
+            "ja": "第3段落に「港から倉庫までの配送料を請求しない」とあります。"
+          }
+        },
+        {
+          "id": "p7-004-q3",
+          "prompt": "What is Ms. Mariam asked to do by 18 August?",
+          "options": [
+            "Call the port office",
+            "Pay an extra fee",
+            "Collect the chairs herself",
+            "Choose a delivery day"
+          ],
+          "answer": 3,
+          "skill": "detail",
+          "why": {
+            "en": "She should reply by 18 August if she wants the chairs \"delivered on a particular day\".",
+            "ja": "特定の日に配送してほしい場合は8月18日までに返信するよう求められています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p7-005",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "article",
+          "title": "Melaka river cruise adds evening trips",
+          "body": "The Melaka River Cruise will add evening trips from next month, following strong demand from tourists and local families.\n\nThe new trips will run every 30 minutes from 7 p.m. to 11 p.m. Each 45-minute ride passes colourful murals and restored shophouses, which are lit up after dark.\n\nTickets for the evening trips will cost RM30 for adults, the same as daytime trips, while children under 12 will pay RM15. Tickets can be bought at the jetty or online.\n\nOperations manager Faizal Osman said the company had tested a small number of evening rides during the school holidays. \"Almost every trip was full,\" he said. The company also plans to add two electric boats by the end of the year to reduce noise on the river."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-005-q1",
+          "prompt": "What is the article mainly about?",
+          "options": [
+            "The opening of a new museum",
+            "A festival on the river",
+            "A tour service adding later trips",
+            "A drop in tourist numbers"
+          ],
+          "answer": 2,
+          "skill": "main-idea",
+          "why": {
+            "en": "The headline and first paragraph say the river cruise will add evening trips.",
+            "ja": "見出しと第1段落から、リバークルーズが夜の便を追加する話だと分かります。"
+          }
+        },
+        {
+          "id": "p7-005-q2",
+          "prompt": "How much will an adult pay for an evening trip?",
+          "options": [
+            "The same as for a daytime trip",
+            "Twice the price of a daytime trip",
+            "RM15",
+            "Nothing on weekends"
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "why": {
+            "en": "Paragraph 3: adults pay RM30, \"the same as daytime trips\". RM15 is the children's price.",
+            "ja": "第3段落：大人はRM30で「昼の便と同じ」。RM15は子どもの料金です。"
+          }
+        },
+        {
+          "id": "p7-005-q3",
+          "prompt": "What is suggested about the evening rides tested during the school holidays?",
+          "options": [
+            "They were cancelled because of rain.",
+            "They were popular.",
+            "They used electric boats.",
+            "They were only for children."
+          ],
+          "answer": 1,
+          "skill": "inference",
+          "why": {
+            "en": "Mr. Osman says \"Almost every trip was full\".",
+            "ja": "オスマン氏は「ほぼ全便が満席だった」と言っています。"
+          }
+        },
+        {
+          "id": "p7-005-q4",
+          "prompt": "According to the article, why will electric boats be added?",
+          "options": [
+            "To carry more passengers",
+            "To lower ticket prices",
+            "To make the river quieter",
+            "To shorten each ride"
+          ],
+          "answer": 2,
+          "skill": "detail",
+          "why": {
+            "en": "The last sentence says the boats will \"reduce noise on the river\".",
+            "ja": "最後の文に「川の騒音を減らすため」とあります。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p7-006",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "schedule",
+          "title": "Annual Sales Conference, Kota Bharu: Day 1",
+          "body": "8:30 a.m. Registration and breakfast (Lobby)\n\n9:00 a.m. Welcome address, Ms. Rozita Ismail, CEO (Hall A)\n\n9:30 a.m. Market outlook for the East Coast, Mr. Arif Zain (Hall A)\n\n11:00 a.m. Workshop: Handling difficult customers (Room 3). Places are limited to 30; sign up at registration.\n\n12:30 p.m. Lunch (Garden Terrace)\n\n2:00 p.m. Panel: Selling online in small towns (Hall A)\n\nNote: The workshop has moved from Room 2 to Room 3."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-006-q1",
+          "prompt": "Where will participants have lunch?",
+          "options": [
+            "On the Garden Terrace",
+            "In the lobby near registration",
+            "In Hall A",
+            "In Room 2"
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "why": {
+            "en": "The 12:30 p.m. line says \"Lunch (Garden Terrace)\".",
+            "ja": "午後12時30分の欄に「昼食（ガーデンテラス）」とあります。"
+          }
+        },
+        {
+          "id": "p7-006-q2",
+          "prompt": "What is indicated about the workshop?",
+          "options": [
+            "Ms. Ismail will lead it.",
+            "Participants need to sign up for it.",
+            "It begins after lunch.",
+            "It is still in Room 2."
+          ],
+          "answer": 1,
+          "skill": "inference",
+          "why": {
+            "en": "Places are limited to 30, and people should \"sign up at registration\". It has moved to Room 3.",
+            "ja": "定員は30人で「受付で申し込む」必要があります。会場はRoom 3に変更されています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p7-007",
+      "part": 7,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "ad",
+          "title": "Sri Cempaka Hall: Meeting rooms for hire",
+          "body": "Sri Cempaka Hall in Petaling Jaya has three meeting rooms for half-day or full-day hire.\n\nOrkid Room: up to 20 people, RM400 a half day\n\nMelati Room: up to 50 people, RM750 a half day\n\nTeratai Room: up to 120 people, RM1,500 a half day\n\nAll prices include a projector, Wi-Fi and drinking water. Lunch packages start from RM25 per person. Book at least 14 days ahead and receive 10 percent off."
+        },
+        {
+          "kind": "email",
+          "head": [
+            "From: Melissa Chan, Cahaya Logistics",
+            "To: Bookings, Sri Cempaka Hall",
+            "Date: 2 May",
+            "Subject: Booking for 16 May"
+          ],
+          "body": "Hello,\n\nI would like to book a room for our company's half-day training on 16 May. We expect about 45 participants, and we will need lunch for everyone.\n\nCould you also tell me whether there is parking for a bus? Some of our staff will travel together from Klang.\n\nThank you,\nMelissa Chan\nTraining Coordinator, Cahaya Logistics"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-007-q1",
+          "prompt": "What is the purpose of the advertisement?",
+          "options": [
+            "To announce a training course",
+            "To sell projectors",
+            "To hire hall staff",
+            "To promote rooms for hire"
+          ],
+          "answer": 3,
+          "skill": "purpose",
+          "why": {
+            "en": "The ad lists three meeting rooms and their prices for hire.",
+            "ja": "広告は3つの会議室とレンタル料金を紹介しています。"
+          }
+        },
+        {
+          "id": "p7-007-q2",
+          "prompt": "Which room will Ms. Chan most likely book?",
+          "options": [
+            "The Orkid Room",
+            "The Teratai Room",
+            "The Melati Room",
+            "The Garden Room"
+          ],
+          "answer": 2,
+          "skill": "cross-reference",
+          "why": {
+            "en": "She expects about 45 people. The Orkid Room holds only 20, and the Melati Room holds up to 50.",
+            "ja": "参加者は約45人です。Orkid Roomは20人まで、Melati Roomは50人まで入れます。"
+          }
+        },
+        {
+          "id": "p7-007-q3",
+          "prompt": "Why will Ms. Chan probably receive a discount?",
+          "options": [
+            "Her group has more than 40 people.",
+            "She works for a logistics company.",
+            "She is booking a full day.",
+            "She is booking 14 days ahead."
+          ],
+          "answer": 3,
+          "skill": "cross-reference",
+          "why": {
+            "en": "She writes on 2 May for a booking on 16 May, which is 14 days ahead. The ad gives 10 percent off for that.",
+            "ja": "5月2日に5月16日の予約をしているので14日前です。広告では14日前の予約で10%引きです。"
+          }
+        },
+        {
+          "id": "p7-007-q4",
+          "prompt": "What does Ms. Chan ask about?",
+          "options": [
+            "Parking for a bus",
+            "The price of the projector",
+            "The Wi-Fi speed",
+            "The hall's exact address"
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "why": {
+            "en": "She asks \"whether there is parking for a bus\".",
+            "ja": "「バスの駐車場があるか」を尋ねています。"
+          }
+        },
+        {
+          "id": "p7-007-q5",
+          "prompt": "In the email, the word \"expect\" in paragraph 1 is closest in meaning to",
+          "options": [
+            "demand",
+            "anticipate",
+            "wait",
+            "hope"
+          ],
+          "answer": 1,
+          "skill": "synonym",
+          "why": {
+            "en": "\"We expect about 45 participants\" means they think about 45 people will come, so \"anticipate\" is closest.",
+            "ja": "「約45人をexpectする」は「約45人来る見込みだ」という意味なので「anticipate」が最も近いです。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p7-008",
+      "part": 7,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "invoice",
+          "title": "Invoice no. 4471: Tropika Office Supplies",
+          "head": [
+            "Bill to: Harmoni Dental Clinic, Ipoh",
+            "Date: 8 September"
+          ],
+          "body": "Printer paper (A4), 10 boxes: RM350\n\nToner cartridges, 4: RM520\n\nDesk chairs, 2: RM600\n\nDelivery: RM40\n\nTotal: RM1,510\n\nPayment is due within 30 days. Questions about this invoice? Email our accounts team."
+        },
+        {
+          "kind": "email",
+          "head": [
+            "From: Lee Mei Ling, Harmoni Dental Clinic",
+            "To: Accounts, Tropika Office Supplies",
+            "Date: 10 September",
+            "Subject: Invoice no. 4471"
+          ],
+          "body": "Dear Sir or Madam,\n\nThank you for the quick delivery. However, we received only one desk chair, not two. All the other items were correct.\n\nCould you please send the second chair, or send us a corrected invoice? We will pay as soon as this is settled.\n\nRegards,\nLee Mei Ling\nOffice Manager"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-008-q1",
+          "prompt": "What is the purpose of the email?",
+          "options": [
+            "To place a new order",
+            "To point out a problem with an order",
+            "To ask for a delivery date",
+            "To complain that a delivery arrived late"
+          ],
+          "answer": 1,
+          "skill": "purpose",
+          "why": {
+            "en": "Ms. Lee says the clinic received one chair instead of two.",
+            "ja": "リー氏は椅子が2脚ではなく1脚しか届かなかったと伝えています。"
+          }
+        },
+        {
+          "id": "p7-008-q2",
+          "prompt": "By how much does the invoice probably overcharge the clinic?",
+          "options": [
+            "RM600",
+            "RM40",
+            "RM520",
+            "RM300"
+          ],
+          "answer": 3,
+          "skill": "cross-reference",
+          "why": {
+            "en": "Two chairs cost RM600, so one chair costs RM300, and only one arrived.",
+            "ja": "椅子2脚でRM600なので1脚RM300です。届いたのは1脚だけです。"
+          }
+        },
+        {
+          "id": "p7-008-q3",
+          "prompt": "What is indicated about Harmoni Dental Clinic?",
+          "options": [
+            "It received the paper late.",
+            "It wants to cancel the order.",
+            "It has not paid the invoice yet.",
+            "It ordered four chairs."
+          ],
+          "answer": 2,
+          "skill": "inference",
+          "why": {
+            "en": "Ms. Lee writes, \"We will pay as soon as this is settled\", so payment has not been made.",
+            "ja": "「解決したらすぐに支払う」とあるので、まだ支払っていません。"
+          }
+        },
+        {
+          "id": "p7-008-q4",
+          "prompt": "What is NOT listed on the invoice?",
+          "options": [
+            "A printer",
+            "Toner cartridges",
+            "Paper",
+            "Delivery"
+          ],
+          "answer": 0,
+          "skill": "not-true",
+          "why": {
+            "en": "Paper, toner and delivery are listed. There is printer paper, but no printer.",
+            "ja": "用紙、トナー、配送料は記載されています。プリンター用紙はありますが、プリンター本体はありません。"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+# Exam practice (試験対策): authoring guide
+
+Exam practice gives English learners TOEIC-style reading practice in the layout of the TOEIC Listening & Reading test, Parts 5, 6 and 7. It is reached from Home (the "Exam practice" tile, English learners only) and from `#/exam`.
+
+## Ground rules
+
+- **Original items only.** Every passage, question and option is written for Hanashishou. Never copy, adapt or paraphrase questions from ETS, IIBC, official guides, prep books or websites, and never type in items from a past paper.
+- **Trademark.** TOEIC is a registered trademark of ETS. Call the feature "TOEIC-style practice", and keep the line "Not affiliated with or endorsed by ETS" on the screen (`exam.disclaimer`). The items themselves never name the test, ETS or IIBC (a unit test checks this).
+- **Not a score.** Results show right answers, a percentage and a plain guide (strong, solid, developing, building). They never show a number on the 10 to 990 scale, and the results card says "not an official TOEIC score".
+- **On the device.** Runs are saved in the profile's `exam` section (the last 30) and nowhere else.
+- **Settings.** Use Malaysian workplaces, towns and names, in the voice of ordinary office life.
+
+## Files
+
+- `content/exam/en/part5.json`, `part6.json`, `part7.json`: each `{ "sets": [...] }`. The build (`scripts/exam-content.ts`, called by `npm run build:content`) checks them and writes `public/content/exam/en/reading.json`.
+- Types: `src/exam/types.ts`. Logic (picking, timing, scoring): `src/exam/logic.ts`. Records: `src/exam/record.ts`. Screen: `src/screens/Exam.tsx`.
+
+## A set
+
+```json
+{ "id": "p7-009", "part": 7, "band": 3,
+  "docs": [{ "kind": "email", "title": "…", "head": ["From: …", "To: …"], "body": "Paragraph one.\n\nParagraph two." }],
+  "questions": [{ "id": "p7-009-q1", "prompt": "Why did …?", "options": ["…", "…", "…", "…"], "answer": 2,
+                  "skill": "purpose", "why": { "en": "…", "ja": "…" } }] }
+```
+
+- `band` 2 to 4 (about B1 to C1), as elsewhere in the app.
+- `docs[].kind`: email, notice, ad, article, chat, schedule, form, letter, memo, review, invoice, web. Paragraphs are split by a blank line.
+- `skill`: word-form, tense, agreement, preposition, conjunction, pronoun, vocabulary, comparison, insert, main-idea, detail, inference, not-true, synonym, purpose, cross-reference.
+- `why`: English is required; add Japanese (Malay falls back to English). Explain the rule or point to the line in the text, in a sentence or two.
+
+## Rules the build checks
+
+- **Part 5:** one question, no docs, a prompt with exactly one `___`.
+- **Part 6:** one doc with blanks `{{1}}` to `{{4}}` in order, four questions with no prompt, and at least one `insert` question (a whole sentence that fits the gap).
+- **Part 7:** one to three docs, two to five questions, each with a prompt. A set with two or more docs needs at least one `cross-reference` question that can only be answered from both texts.
+- Four different options; `answer` 0 to 3; unique set and question ids.
+- **Spread:** in each part, each answer letter is right in 15 to 35 percent of questions, and the right option is the single longest option in at most 40 percent. Shuffle options or lengthen wrong ones to stay inside.
+
+## Sessions
+
+Practice one part (Part 5: 10 questions; Part 6: 2 texts; Part 7: 3 sets) or a mini test with all three. Sets the learner has not seen come first, then the ones seen longest ago. Practice mode shows the answer and the why after each question; timed mode allows 45 seconds a question (the reading section's pace), lets the learner move back and forward, and finishes by itself when time runs out.
+
+## Next steps
+
+More items per part, then the listening parts (1 to 4) with device voices and SVG scenes in place of photos, then Malay (SKBMW) and Japanese (JLPT, BJT) after their formats are checked against official pages.

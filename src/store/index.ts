@@ -99,6 +99,23 @@ export interface FocusProgress {
   lessons?: Record<string, { stage: number; scores: Record<string, number>; recorded: string[]; at: number }>;
 }
 
+/** Exam practice (src/exam): finished sessions, newest first (at most MAX_EXAM_RUNS), and when each set was last
+ *  played, so a session takes sets the learner has not seen first. English only for now. */
+export interface ExamRun {
+  at: number;
+  kind: 5 | 6 | 7 | 'mini';
+  mode: 'practice' | 'timed';
+  right: number;
+  total: number;
+  seconds: number;
+  byPart: Partial<Record<5 | 6 | 7, { right: number; total: number }>>;
+}
+export interface ExamProgress {
+  runs: ExamRun[];
+  seen: Record<string, number>;
+}
+export const MAX_EXAM_RUNS = 30;
+
 export const MAX_MISTAKES = 40;
 
 /** One Level Check result (see src/levelcheck). Levels are CEFR indexes: -1 below A1, 0 = A1 ... 4 = C1. */
@@ -130,6 +147,7 @@ export interface Profile {
   phrases: Record<string, SavedPhrase>;
   mistakes: Mistake[];
   focus: FocusProgress;
+  exam: ExamProgress;
 }
 
 export const defaultSettings: Settings = {
@@ -166,9 +184,10 @@ const fresh = (): Profile => ({
   phrases: {},
   mistakes: [],
   focus: { units: {}, drafts: {} },
+  exam: { runs: [], seen: {} },
 });
 
-const SECTIONS = ['settings', 'levels', 'scenes', 'save', 'history', 'vocab', 'vocabStats', 'levelChecks', 'memory', 'phrases', 'mistakes', 'focus'] as const;
+const SECTIONS = ['settings', 'levels', 'scenes', 'save', 'history', 'vocab', 'vocabStats', 'levelChecks', 'memory', 'phrases', 'mistakes', 'focus', 'exam'] as const;
 type Section = (typeof SECTIONS)[number] | 'level';
 
 const db = typeof indexedDB !== 'undefined' ? createStore('hanashishou', 'profile') : null;
@@ -265,6 +284,7 @@ export async function importBackup(b: Backup): Promise<void> {
   if (!merged.phrases) merged.phrases = {};
   if (!merged.mistakes) merged.mistakes = [];
   if (!merged.focus) merged.focus = { units: {}, drafts: {} };
+  if (!merged.exam) merged.exam = { runs: [], seen: {} };
   if (db) {
     await clear(db);
     await Promise.all(SECTIONS.map((s) => set(s, (merged as unknown as Record<string, unknown>)[s], db)));

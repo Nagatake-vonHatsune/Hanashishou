@@ -129,6 +129,9 @@ export function Home() {
           <a class={`btn tile${!save && (tutorialDone || !tutorial) && profile.history.every((r) => (r.target ?? 'en') !== profile.settings.targetLang) ? ' primary' : ''}`} href={href.warmup()} data-testid="home-warmup">
             🔥 {t('warmup.title')} <span class="sub">{t('warmup.home.sub')}</span>
           </a>
+          {profile.settings.targetLang === 'en' && (
+            <a class="btn tile" href={href.exam()} data-testid="home-exam">📝 {t('exam.title')} <span class="sub">{t('exam.home.sub')}</span></a>
+          )}
           <a class="btn tile" href={href.games()} data-testid="home-games">🎮 {t('games.title')} <span class="sub">{t('games.home.sub')}</span></a>
           <a class="btn tile" href={href.vocab()} data-testid="home-vocab">
             🃏 {t('home.vocab')} <span class="sub">{t('home.vocab.count', { n: deckSize, due: dueToday(myDeck) })}</span>
