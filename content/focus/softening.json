@@ -1618,6 +1618,871 @@
     "ja_en": "A way of putting out an idea without promising.",
     "ms": "If we were to + kata kerja, would you...? mencadangkan idea tanpa berjanji."
    }
+  },
+  {
+   "id": "sof-31",
+   "type": "choose",
+   "band": 2,
+   "topic": "requests",
+   "context": "Asking the IT helpdesk at Seri Mas Logistics",
+   "prompt": "___ you help me reset my password, please?",
+   "options": [
+    {
+     "text": "Could",
+     "meaning": {
+      "en": "Could you…? = a polite request; right for asking the helpdesk.",
+      "ja": "Could you…? ＝ 丁寧な依頼。ヘルプデスクへのお願いに合う。",
+      "ja_en": "Could you…? = a polite request. Fits asking the helpdesk.",
+      "ms": "Could you…? = permintaan yang sopan; sesuai untuk meminta bantuan daripada meja bantuan."
+     },
+     "why": {
+      "en": "Could makes a polite request.",
+      "ja": "could はていねいな依頼になります。",
+      "ja_en": "Could makes a polite request.",
+      "ms": "Could menjadikan permintaan sopan."
+     }
+    },
+    {
+     "text": "May",
+     "meaning": {
+      "en": "May = asks permission for yourself (May I…?); 'May you' is not used.",
+      "ja": "May ＝ 自分の許可を求める（May I…?）。May you とは言わない。",
+      "ja_en": "May = asks permission for oneself (May I…?). We don't say May you.",
+      "ms": "May = meminta izin untuk diri sendiri (May I…?); 'May you' tidak digunakan."
+     },
+     "why": {
+      "en": "May asks permission for yourself: May I...? \"May you\" is not a request.",
+      "ja": "may は自分が許可を求めるときに使います（May I...?）。May you は依頼になりません。",
+      "ja_en": "May is used when you ask permission yourself (May I...?). May you doesn't become a request.",
+      "ms": "May meminta izin untuk diri sendiri: May I...? \"May you\" bukan permintaan."
+     }
+    },
+    {
+     "text": "Should",
+     "meaning": {
+      "en": "Should you…? = asks about someone's duty; it is advice, not a request.",
+      "ja": "Should you…? ＝ 相手の義務を問う。依頼ではなく助言の形。",
+      "ja_en": "Should you…? = asks about the other person's duty. The form of advice, not a request.",
+      "ms": "Should you…? = bertanya tentang tanggungjawab seseorang; ia nasihat, bukan permintaan."
+     },
+     "why": {
+      "en": "Should is for advice or duty, so \"Should you help me\" is not a request.",
+      "ja": "should は助言や義務を表すので、Should you help me は依頼になりません。",
+      "ja_en": "Should expresses advice or duty, so Should you help me doesn't become a request.",
+      "ms": "Should untuk nasihat atau tanggungjawab, jadi \"Should you help me\" bukan permintaan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Could you...? and Would you...? are polite requests. May is for asking permission for yourself: May I...?",
+    "ja": "Could you...? や Would you...? はていねいな依頼です。may は自分が許可を求めるときの語です：May I...?",
+    "ja_en": "Could you...? and Would you...? are polite requests. May is the word for when you ask permission yourself: May I...?",
+    "ms": "Could you...? dan Would you...? ialah permintaan sopan. May untuk meminta izin bagi diri sendiri: May I...?"
+   }
+  },
+  {
+   "id": "sof-32",
+   "type": "choose",
+   "band": 2,
+   "topic": "modals",
+   "context": "Answering a customer's question about stock in Penang",
+   "prompt": "The new model ___ arrive next week, but I need to confirm with our supplier.",
+   "options": [
+    {
+     "text": "might",
+     "meaning": {
+      "en": "might = possibly, not sure yet; fits 'I need to confirm'.",
+      "ja": "might ＝ ～かもしれない、まだ確かではない。I need to confirm に合う。",
+      "ja_en": "might = may ~, not yet certain. Fits I need to confirm.",
+      "ms": "might = mungkin, belum pasti lagi; sesuai dengan 'I need to confirm'."
+     },
+     "why": {
+      "en": "Might = possible, not sure. It matches \"I need to confirm\".",
+      "ja": "might は「そうかもしれない」で、I need to confirm と合います。",
+      "ja_en": "Might is 'it may be so', and matches I need to confirm.",
+      "ms": "Might = mungkin, belum pasti. Ia sepadan dengan \"I need to confirm\"."
+     }
+    },
+    {
+     "text": "will",
+     "meaning": {
+      "en": "will = certainly; too sure when you still need to confirm.",
+      "ja": "will ＝ 確実に。まだ確認が必要なのに確信しすぎ。",
+      "ja_en": "will = certainly. Too sure when you still need to confirm.",
+      "ms": "will = pasti; terlalu yakin sedangkan anda masih perlu mengesahkannya."
+     },
+     "why": {
+      "en": "Will sounds like a promise, but you have not confirmed yet.",
+      "ja": "will は約束のように聞こえますが、まだ確認していません。",
+      "ja_en": "Will sounds like a promise, but you haven't confirmed yet.",
+      "ms": "Will kedengaran seperti janji, tetapi anda belum mengesahkannya."
+     }
+    },
+    {
+     "text": "has to",
+     "meaning": {
+      "en": "has to = it is required; wrong meaning for a delivery you are unsure about.",
+      "ja": "has to ＝ ～しなければならない。不確かな入荷の話には意味が合わない。",
+      "ja_en": "has to = must do ~. The meaning doesn't fit talk of an uncertain delivery.",
+      "ms": "has to = wajib; maksud yang salah untuk penghantaran yang belum pasti."
+     },
+     "why": {
+      "en": "Has to means it is required, not that it is possible.",
+      "ja": "has to は「必要がある」で、「かもしれない」ではありません。",
+      "ja_en": "Has to is 'it is necessary', not 'it may be'.",
+      "ms": "Has to bermaksud wajib, bukan mungkin."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Might, may and could soften a statement: That might be a problem.",
+    "ja": "might, may, could で言い方をやわらげます：That might be a problem.",
+    "ja_en": "You soften your wording with might, may, could.",
+    "ms": "Might, may dan could melembutkan kenyataan: That might be a problem."
+   }
+  },
+  {
+   "id": "sof-33",
+   "type": "choose",
+   "band": 2,
+   "topic": "conditionals",
+   "context": "Planning the staff family day in Ipoh",
+   "prompt": "If it ___ on Saturday, we will move the games into the hall.",
+   "options": [
+    {
+     "text": "rains",
+     "meaning": {
+      "en": "rains = present tense after 'if' for a real plan; 'it' takes -s.",
+      "ja": "rains ＝ 現実の予定なので if の後は現在形。it なので -s がつく。",
+      "ja_en": "rains = a real plan, so present tense after if. It takes -s.",
+      "ms": "rains = present selepas 'if' untuk rancangan sebenar; 'it' memerlukan -s."
+     },
+     "why": {
+      "en": "A real condition: if + present simple (it rains).",
+      "ja": "現実的な条件なので if＋現在形（it rains）です。",
+      "ja_en": "Because it's a realistic condition, it's if + present (it rains).",
+      "ms": "Syarat yang nyata: if + present simple (it rains)."
+     }
+    },
+    {
+     "text": "will rain",
+     "meaning": {
+      "en": "will rain = future; a real 'if' condition takes the present, not 'will'.",
+      "ja": "will rain ＝ 未来。現実の条件の if の後は will ではなく現在形。",
+      "ja_en": "will rain = future. After a real conditional if, present tense, not will.",
+      "ms": "will rain = future; syarat 'if' yang nyata menggunakan present, bukan 'will'."
+     },
+     "why": {
+      "en": "No will after if in a real condition.",
+      "ja": "現実的な条件の if の後には will を入れません。",
+      "ja_en": "Don't put will after if in a realistic condition.",
+      "ms": "Tiada will selepas if dalam syarat yang nyata."
+     }
+    },
+    {
+     "text": "rained",
+     "meaning": {
+      "en": "rained = past; it makes the plan sound imaginary, not real.",
+      "ja": "rained ＝ 過去形。予定が仮の話に聞こえる。",
+      "ja_en": "rained = past tense. Makes the plan sound hypothetical.",
+      "ms": "rained = past; ia menjadikan rancangan itu kedengaran khayalan, bukan sebenar."
+     },
+     "why": {
+      "en": "The past here would make it sound imaginary, and the result uses will.",
+      "ja": "ここで過去形を使うと仮の話に聞こえます。結果の部分も will です。",
+      "ja_en": "Using the past here makes it sound hypothetical. The result part is also will.",
+      "ms": "Past di sini menjadikannya kedengaran khayalan, dan hasilnya menggunakan will."
+     }
+    },
+    {
+     "text": "rain",
+     "meaning": {
+      "en": "rain = base verb; with 'it' the present needs -s: 'it rains'.",
+      "ja": "rain ＝ 動詞の原形。it が主語の現在形は -s が必要：it rains。",
+      "ja_en": "rain = base form. Present with it as subject needs -s: it rains.",
+      "ms": "rain = kata kerja dasar; dengan 'it', present memerlukan -s: 'it rains'."
+     },
+     "why": {
+      "en": "With it, the present simple needs -s: it rains.",
+      "ja": "it が主語なら、現在形に -s をつけます：it rains.",
+      "ja_en": "If it is the subject, add -s to the present: it rains.",
+      "ms": "Dengan it, present simple memerlukan -s: it rains."
+     }
+    }
+   ],
+   "rule": {
+    "en": "First conditional for a real offer or condition: If + present simple, will + verb. No will after if.",
+    "ja": "現実的な申し出や条件には第一条件文：If＋現在形, will＋動詞。if の後に will は入れません。",
+    "ja_en": "For realistic offers and conditions, first conditional: If + present, will + verb. Don't put will after if.",
+    "ms": "First conditional untuk tawaran atau syarat yang nyata: If + present simple, will + kata kerja. Tiada will selepas if."
+   }
+  },
+  {
+   "id": "sof-34",
+   "type": "fix",
+   "band": 2,
+   "topic": "requests",
+   "context": "Message to a colleague at Tsubame Components",
+   "sentence": "Could you [to check] the delivery address for me?",
+   "options": [
+    {
+     "text": "check",
+     "meaning": {
+      "en": "check = base verb; 'could' takes it directly: 'Could you check…?'.",
+      "ja": "check ＝ 動詞の原形。could の後に直接来る：Could you check…?",
+      "ja_en": "check = base form. Comes directly after could: Could you check…?",
+      "ms": "check = kata kerja dasar; 'could' terus diikutinya: 'Could you check…?'."
+     },
+     "why": {
+      "en": "Could takes the base verb directly, with no to.",
+      "ja": "could の後は to なしで動詞の原形が直接来ます。",
+      "ja_en": "After could, the base form comes directly, without to.",
+      "ms": "Could terus diikuti kata kerja dasar, tanpa to."
+     }
+    },
+    {
+     "text": "checking",
+     "meaning": {
+      "en": "could checking = not English; -ing does not follow a modal verb.",
+      "ja": "could checking ＝ 英語ではない。助動詞の後に -ing は来ない。",
+      "ja_en": "could checking = not English. -ing doesn't come after a modal verb.",
+      "ms": "could checking = bukan bahasa Inggeris; -ing tidak mengikuti modal verb."
+     },
+     "why": {
+      "en": "A modal verb is never followed by -ing.",
+      "ja": "助動詞の後に -ing 形は来ません。",
+      "ja_en": "The -ing form doesn't come after a modal verb.",
+      "ms": "Modal verb tidak pernah diikuti -ing."
+     }
+    },
+    {
+     "text": "to checking",
+     "meaning": {
+      "en": "could to checking = two mistakes; just the base verb: 'could check'.",
+      "ja": "could to checking ＝ 誤りが二つ。原形だけ：could check。",
+      "ja_en": "could to checking = two mistakes. Only the base form: could check.",
+      "ms": "could to checking = dua kesilapan; hanya kata kerja dasar: 'could check'."
+     },
+     "why": {
+      "en": "No to and no -ing after could.",
+      "ja": "could の後には to も -ing もつけません。",
+      "ja_en": "After could, put neither to nor -ing.",
+      "ms": "Tiada to dan tiada -ing selepas could."
+     }
+    }
+   ],
+   "corrected": "Could you check the delivery address for me?",
+   "rule": {
+    "en": "Could you + base verb...? No to after could.",
+    "ja": "Could you＋動詞の原形...? could の後に to は入れません。",
+    "ja_en": "Could you + base form...? Don't put to after could.",
+    "ms": "Could you + kata kerja dasar...? Tiada to selepas could."
+   }
+  },
+  {
+   "id": "sof-35",
+   "type": "build",
+   "band": 2,
+   "topic": "conditionals",
+   "context": "Telling a client in Kota Kinabalu about the next step",
+   "target": "If the client agrees, we will start the project in March.",
+   "distractors": [
+    "would"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "First conditional for a real offer or condition: If + present simple, will + verb. No will after if.",
+    "ja": "現実的な申し出や条件には第一条件文：If＋現在形, will＋動詞。if の後に will は入れません。",
+    "ja_en": "For realistic offers and conditions, first conditional: If + present, will + verb. Don't put will after if.",
+    "ms": "First conditional untuk tawaran atau syarat yang nyata: If + present simple, will + kata kerja. Tiada will selepas if."
+   }
+  },
+  {
+   "id": "sof-36",
+   "type": "choose",
+   "band": 3,
+   "topic": "requests",
+   "context": "Phoning a colleague on the way to the Penang office",
+   "prompt": "Would you mind ___ the visitors at reception? I'm stuck in traffic.",
+   "options": [
+    {
+     "text": "meeting",
+     "meaning": {
+      "en": "Would you mind + -ing = would it trouble you to; polite for a favour.",
+      "ja": "Would you mind + -ing ＝ ～してもらえますか。頼み事に丁寧。",
+      "ja_en": "Would you mind + -ing = could you do ~ for me. Polite for a favour.",
+      "ms": "Would you mind + -ing = adakah ia menyusahkan anda untuk; sopan untuk meminta pertolongan."
+     },
+     "why": {
+      "en": "Would you mind takes -ing.",
+      "ja": "would you mind の後は -ing 形です。",
+      "ja_en": "After would you mind comes the -ing form.",
+      "ms": "Would you mind diikuti -ing."
+     }
+    },
+    {
+     "text": "to meet",
+     "meaning": {
+      "en": "mind + to = not used; 'mind' takes -ing: 'mind meeting'.",
+      "ja": "mind + to ＝ 使わない。mind の後は -ing：mind meeting。",
+      "ja_en": "mind + to = not used. After mind, -ing: mind meeting.",
+      "ms": "mind + to = tidak digunakan; 'mind' diikuti -ing: 'mind meeting'."
+     },
+     "why": {
+      "en": "Mind is not followed by to.",
+      "ja": "mind の後に to は来ません。",
+      "ja_en": "To does not come after mind.",
+      "ms": "Mind tidak diikuti to."
+     }
+    },
+    {
+     "text": "meet",
+     "meaning": {
+      "en": "meet (base verb) = wrong after 'mind'; it needs -ing: 'meeting'.",
+      "ja": "meet（原形）＝ mind の後には誤り。-ing が必要：meeting。",
+      "ja_en": "meet (base form) = wrong after mind. Needs -ing: meeting.",
+      "ms": "meet (base verb) = salah selepas 'mind'; ia memerlukan -ing: 'meeting'."
+     },
+     "why": {
+      "en": "After mind, the verb needs -ing.",
+      "ja": "mind の後の動詞は -ing にします。",
+      "ja_en": "Make the verb after mind -ing.",
+      "ms": "Selepas mind, kata kerja memerlukan -ing."
+     }
+    },
+    {
+     "text": "met",
+     "meaning": {
+      "en": "met = past tense; after 'mind' the verb takes -ing, not the past.",
+      "ja": "met ＝ 過去形。mind の後は過去形ではなく -ing。",
+      "ja_en": "met = past tense. After mind, -ing, not the past.",
+      "ms": "met = past; selepas 'mind' kata kerja diikuti -ing, bukan past."
+     },
+     "why": {
+      "en": "The past form does not follow mind; use -ing.",
+      "ja": "mind の後に過去形は来ません。-ing を使います。",
+      "ja_en": "The past form doesn't come after mind. Use -ing.",
+      "ms": "Bentuk past tidak mengikuti mind; gunakan -ing."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Would you mind + -ing? To say yes, answer \"Not at all\" or \"No problem\" (you don't mind).",
+    "ja": "Would you mind＋-ing? 引き受けるときは Not at all / No problem と答えます（いやではない、の意味）。",
+    "ja_en": "Would you mind + -ing? When accepting, answer Not at all / No problem (meaning 'I don't mind').",
+    "ms": "Would you mind + -ing? Untuk bersetuju, jawab \"Not at all\" atau \"No problem\" (anda tidak kisah)."
+   }
+  },
+  {
+   "id": "sof-37",
+   "type": "choose",
+   "band": 3,
+   "topic": "conditionals",
+   "context": "Sales strategy meeting at Hoshizora Trading",
+   "prompt": "If we offered a two-year warranty, customers ___ more confident about the price.",
+   "options": [
+    {
+     "text": "would feel",
+     "meaning": {
+      "en": "would feel = the imagined result of 'offered'; a soft proposal.",
+      "ja": "would feel ＝ offered（仮定）の想像上の結果。やわらかい提案。",
+      "ja_en": "would feel = the imagined result of offered (a supposition). A soft suggestion.",
+      "ms": "would feel = hasil yang dibayangkan daripada 'offered'; cadangan yang lembut."
+     },
+     "why": {
+      "en": "Second conditional: if + past (offered), would + verb (would feel).",
+      "ja": "第二条件文：if＋過去形（offered）, would＋動詞（would feel）です。",
+      "ja_en": "Second conditional: if + past, would + verb.",
+      "ms": "Second conditional: if + past (offered), would + kata kerja (would feel)."
+     }
+    },
+    {
+     "text": "will feel",
+     "meaning": {
+      "en": "will feel = a real future result; it does not match the past 'offered'.",
+      "ja": "will feel ＝ 現実の未来の結果。過去形の offered と合わない。",
+      "ja_en": "will feel = a real future result. Doesn't match the past-tense offered.",
+      "ms": "will feel = hasil masa depan yang nyata; tidak sepadan dengan 'offered' (past)."
+     },
+     "why": {
+      "en": "With if + past, the result needs would, not will.",
+      "ja": "if＋過去形のときは、結果に will ではなく would を使います。",
+      "ja_en": "When it's if + past, use would, not will, in the result.",
+      "ms": "Dengan if + past, hasilnya memerlukan would, bukan will."
+     }
+    },
+    {
+     "text": "had felt",
+     "meaning": {
+      "en": "had felt = something earlier in the past; it is not a result form.",
+      "ja": "had felt ＝ 過去のさらに前のこと。結果を表す形ではない。",
+      "ja_en": "had felt = something even before the past. Not a form that expresses a result.",
+      "ms": "had felt = sesuatu yang lebih awal pada masa lampau; ia bukan bentuk hasil."
+     },
+     "why": {
+      "en": "Had felt describes an earlier past, not the result of an idea.",
+      "ja": "had felt は過去より前のことを表し、提案の結果にはなりません。",
+      "ja_en": "Had felt expresses something before the past, and doesn't become the result of a proposal.",
+      "ms": "Had felt menerangkan masa lampau yang lebih awal, bukan hasil sesuatu idea."
+     }
+    },
+    {
+     "text": "would have felt",
+     "meaning": {
+      "en": "would have felt = an imagined past result; this proposal is about the future.",
+      "ja": "would have felt ＝ 過去についての想像上の結果。この提案は今後の話。",
+      "ja_en": "would have felt = an imagined result about the past. This proposal is about the future.",
+      "ms": "would have felt = hasil lampau yang dibayangkan; cadangan ini tentang masa depan."
+     },
+     "why": {
+      "en": "Would have is for the past. The warranty idea is about the future.",
+      "ja": "would have は過去のことに使います。保証の案はこれからの話です。",
+      "ja_en": "Would have is used for the past. The warranty idea is about the future.",
+      "ms": "Would have untuk masa lampau. Idea jaminan ini tentang masa depan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Second conditional for a softer proposal: If we moved..., we would... It sounds less pushy than will.",
+    "ja": "やわらかい提案には第二条件文：If we moved..., we would... will より押しつけがましくありません。",
+    "ja_en": "For a soft suggestion, second conditional. Less pushy than will.",
+    "ms": "Second conditional untuk cadangan yang lebih lembut: If we moved..., we would... Ia kurang mendesak berbanding will."
+   }
+  },
+  {
+   "id": "sof-38",
+   "type": "choose",
+   "band": 3,
+   "topic": "modals",
+   "context": "Advising the finance manager about a bank loan",
+   "prompt": "It ___ be worth asking the bank for a lower interest rate.",
+   "options": [
+    {
+     "text": "might",
+     "meaning": {
+      "en": "might = perhaps; makes your advice soft, so the manager can decide.",
+      "ja": "might ＝ もしかすると。助言がやわらかくなり、判断を相手に任せられる。",
+      "ja_en": "might = perhaps. The advice becomes soft, and you can leave the decision to the other person.",
+      "ms": "might = mungkin; ia melembutkan nasihat anda, jadi pengurus boleh membuat keputusan."
+     },
+     "why": {
+      "en": "Might softens advice: It might be worth asking...",
+      "ja": "might で助言をやわらげます：It might be worth asking...",
+      "ja_en": "You soften advice with might.",
+      "ms": "Might melembutkan nasihat: It might be worth asking..."
+     }
+    },
+    {
+     "text": "must",
+     "meaning": {
+      "en": "must = I'm certain that; too strong for advice to a manager.",
+      "ja": "must ＝ ～に違いない。上司への助言には強すぎる。",
+      "ja_en": "must = must be ~. Too strong for advice to a superior.",
+      "ms": "must = saya pasti bahawa; terlalu kuat untuk nasihat kepada pengurus."
+     },
+     "why": {
+      "en": "Must sounds certain and pushy here.",
+      "ja": "ここの must は断定的で押しつけがましく聞こえます。",
+      "ja_en": "The must here sounds definite and pushy.",
+      "ms": "Must kedengaran terlalu pasti dan mendesak di sini."
+     }
+    },
+    {
+     "text": "ought",
+     "meaning": {
+      "en": "ought = should; it always needs 'to': 'ought to be'.",
+      "ja": "ought ＝ ～すべき。必ず to が必要：ought to be。",
+      "ja_en": "ought = should. Always needs to: ought to be.",
+      "ms": "ought = sama maksud dengan 'should'; ia sentiasa memerlukan 'to': 'ought to be'."
+     },
+     "why": {
+      "en": "Ought needs to: ought to be.",
+      "ja": "ought には to が必要です：ought to be.",
+      "ja_en": "Ought needs to.",
+      "ms": "Ought memerlukan to: ought to be."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Soften advice with might: It might be worth + -ing... (Ought always needs to.)",
+    "ja": "助言は might でやわらげます：It might be worth＋-ing...（ought には必ず to が必要です。）",
+    "ja_en": "Soften advice with might. (Ought always needs to.)",
+    "ms": "Lembutkan nasihat dengan might: It might be worth + -ing... (Ought sentiasa memerlukan to.)"
+   }
+  },
+  {
+   "id": "sof-39",
+   "type": "fix",
+   "band": 3,
+   "topic": "modals",
+   "context": "Email to a hotel in Melaka",
+   "sentence": "We [will be] grateful if you could confirm the booking by Wednesday.",
+   "options": [
+    {
+     "text": "would be",
+     "meaning": {
+      "en": "would be grateful if you could = please, very politely; 'would' matches 'could'.",
+      "ja": "would be grateful if you could ＝ とても丁寧な「お願いします」。would と could が対応。",
+      "ja_en": "would be grateful if you could = a very polite 'please'. would and could match.",
+      "ms": "would be grateful if you could = tolong, dengan sangat sopan; 'would' sepadan dengan 'could'."
+     },
+     "why": {
+      "en": "Would be grateful if you could... is the polite pattern; would and could match.",
+      "ja": "would be grateful if you could... がていねいな決まった形で、would と could がそろいます。",
+      "ja_en": "Would be grateful if you could... is the polite fixed form, and would and could match.",
+      "ms": "Would be grateful if you could... ialah pola sopan; would dan could sepadan."
+     }
+    },
+    {
+     "text": "are being",
+     "meaning": {
+      "en": "are being grateful = continuous; 'grateful' describes a feeling, so it doesn't fit here.",
+      "ja": "are being grateful ＝ 進行形。grateful は気持ちなので、ここでは合わない。",
+      "ja_en": "are being grateful = progressive. Grateful is a feeling, so it doesn't fit here.",
+      "ms": "are being grateful = continuous; 'grateful' ialah perasaan, jadi ia tidak sesuai di sini."
+     },
+     "why": {
+      "en": "Are being does not fit the polite would... could pattern.",
+      "ja": "are being はこのていねいな would... could の形に合いません。",
+      "ja_en": "Are being doesn't fit this polite would... could form.",
+      "ms": "Are being tidak sesuai dengan pola sopan would... could."
+     }
+    },
+    {
+     "text": "should to be",
+     "meaning": {
+      "en": "should to be = 'to' after a modal verb is never used.",
+      "ja": "should to be ＝ 助動詞の後に to は使わない。",
+      "ja_en": "should to be = to is never used after a modal verb.",
+      "ms": "should to be = 'to' tidak pernah digunakan selepas modal verb."
+     },
+     "why": {
+      "en": "A modal verb is never followed by to.",
+      "ja": "助動詞の後に to は来ません。",
+      "ja_en": "To doesn't come after a modal verb.",
+      "ms": "Modal verb tidak pernah diikuti to."
+     }
+    }
+   ],
+   "corrected": "We would be grateful if you could confirm the booking by Wednesday.",
+   "rule": {
+    "en": "We would be grateful if you could... is a fixed, polite way to ask in writing.",
+    "ja": "We would be grateful if you could... は書き言葉でていねいに頼む決まった言い方です。",
+    "ja_en": "We would be grateful if you could... is a fixed way of asking politely in writing.",
+    "ms": "We would be grateful if you could... ialah cara sopan yang tetap untuk meminta secara bertulis."
+   }
+  },
+  {
+   "id": "sof-40",
+   "type": "build",
+   "band": 3,
+   "topic": "requests",
+   "context": "Email to the training coordinator at Mutiara Digital",
+   "target": "Would it be possible to change the workshop to Friday?",
+   "distractors": [
+    "changing"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Would it be possible to + base verb...? (but Would you mind + -ing?)",
+    "ja": "Would it be possible to＋原形...?（Would you mind は＋-ing）",
+    "ja_en": "Would it be possible to + base form...? (Would you mind is + -ing.)",
+    "ms": "Would it be possible to + kata kerja dasar...? (tetapi Would you mind + -ing?)"
+   }
+  },
+  {
+   "id": "sof-41",
+   "type": "choose",
+   "band": 4,
+   "topic": "advanced",
+   "context": "Debrief after a design project in Johor Bahru",
+   "prompt": "Had the client ___ us about the change earlier, we could have adjusted the design.",
+   "options": [
+    {
+     "text": "told",
+     "meaning": {
+      "en": "told = past participle after 'Had the client'; means 'If the client had told'.",
+      "ja": "told ＝ Had the client の後の過去分詞。If the client had told の意味。",
+      "ja_en": "told = the past participle after Had the client. Means If the client had told.",
+      "ms": "told = past participle selepas 'Had the client'; bermaksud 'If the client had told'."
+     },
+     "why": {
+      "en": "Inversion: Had + subject + past participle = If + subject + had + past participle.",
+      "ja": "倒置：Had＋主語＋過去分詞＝If＋主語＋had＋過去分詞 です。",
+      "ja_en": "Inversion: Had + subject + past participle = If + subject + had + past participle.",
+      "ms": "Inversi: Had + subjek + past participle = If + subjek + had + past participle."
+     }
+    },
+    {
+     "text": "tell",
+     "meaning": {
+      "en": "tell = base verb; after 'Had' you need the past participle 'told'.",
+      "ja": "tell ＝ 動詞の原形。Had の後は過去分詞 told が必要。",
+      "ja_en": "tell = base form. After Had, you need the past participle told.",
+      "ms": "tell = kata kerja dasar; selepas 'Had' anda memerlukan past participle 'told'."
+     },
+     "why": {
+      "en": "Had needs a past participle (told), not the base verb.",
+      "ja": "had の後は原形ではなく過去分詞（told）です。",
+      "ja_en": "After had comes the past participle (told), not the base form.",
+      "ms": "Had memerlukan past participle (told), bukan kata kerja dasar."
+     }
+    },
+    {
+     "text": "telling",
+     "meaning": {
+      "en": "had telling = not English; 'had' takes the past participle: 'had told'.",
+      "ja": "had telling ＝ 英語ではない。had の後は過去分詞：had told。",
+      "ja_en": "had telling = not English. After had, the past participle: had told.",
+      "ms": "had telling = bukan bahasa Inggeris; 'had' diikuti past participle: 'had told'."
+     },
+     "why": {
+      "en": "Had is not followed by -ing in this pattern.",
+      "ja": "この形では had の後に -ing は来ません。",
+      "ja_en": "In this form, -ing doesn't come after had.",
+      "ms": "Dalam pola ini, had tidak diikuti -ing."
+     }
+    },
+    {
+     "text": "had told",
+     "meaning": {
+      "en": "Had… had told = 'had' twice; the first 'Had' already does that job.",
+      "ja": "Had… had told ＝ had が2回。最初の Had がその役割をしている。",
+      "ja_en": "Had… had told = had twice. The first Had already plays that role.",
+      "ms": "Had… had told = 'had' dua kali; 'Had' yang pertama sudah memainkan peranan itu."
+     },
+     "why": {
+      "en": "The opening Had replaces if + had, so do not repeat had.",
+      "ja": "文頭の Had が if＋had の代わりなので、had をくり返しません。",
+      "ja_en": "The sentence-initial Had replaces if + had, so don't repeat had.",
+      "ms": "Had di awal ayat menggantikan if + had, jadi jangan ulang had."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Had + subject + past participle = If + subject + had + past participle: Had we known, we would have...",
+    "ja": "Had＋主語＋過去分詞＝If＋主語＋had＋過去分詞：Had we known, we would have...",
+    "ja_en": "Had + subject + past participle = If + subject + had + past participle.",
+    "ms": "Had + subjek + past participle = If + subjek + had + past participle: Had we known, we would have..."
+   }
+  },
+  {
+   "id": "sof-42",
+   "type": "choose",
+   "band": 4,
+   "topic": "advanced",
+   "context": "Budget meeting at Tsubame Components",
+   "prompt": "If we had signed the contract in March, we ___ the old, lower price now.",
+   "options": [
+    {
+     "text": "would be paying",
+     "meaning": {
+      "en": "would be paying = the present result of a past change; fits 'now'.",
+      "ja": "would be paying ＝ 過去が違っていた場合の今の結果。now に合う。",
+      "ja_en": "would be paying = the present result if the past had been different. Fits now.",
+      "ms": "would be paying = hasil sekarang daripada perubahan pada masa lampau; sesuai dengan 'now'."
+     },
+     "why": {
+      "en": "Mixed conditional: a past condition (had signed) with a present result (now).",
+      "ja": "混合条件文：過去の条件（had signed）と今の結果（now）です。",
+      "ja_en": "Mixed conditional: a past condition and a present result.",
+      "ms": "Mixed conditional: syarat lampau (had signed) dengan hasil sekarang (now)."
+     }
+    },
+    {
+     "text": "would have been paying",
+     "meaning": {
+      "en": "would have been paying = a past result; 'now' shows the result is present.",
+      "ja": "would have been paying ＝ 過去の結果。now があるので結果は現在。",
+      "ja_en": "would have been paying = a past result. With now, the result is in the present.",
+      "ms": "would have been paying = hasil pada masa lampau; 'now' menunjukkan hasilnya pada masa kini."
+     },
+     "why": {
+      "en": "This is a past result, but \"now\" shows the result is in the present.",
+      "ja": "これは過去の結果の形ですが、now があるので結果は今のことです。",
+      "ja_en": "This is a past-result form, but because of now, the result is about now.",
+      "ms": "Ini hasil lampau, tetapi \"now\" menunjukkan hasilnya pada masa kini."
+     }
+    },
+    {
+     "text": "will be paying",
+     "meaning": {
+      "en": "will be paying = a real future plan; not for an imagined change to the past.",
+      "ja": "will be paying ＝ 現実の未来の予定。過去を変えた仮定には使わない。",
+      "ja_en": "will be paying = a real future plan. Not used for supposing a changed past.",
+      "ms": "will be paying = rancangan masa depan yang nyata; bukan untuk perubahan khayalan pada masa lampau."
+     },
+     "why": {
+      "en": "Will is for real future events, not for an imagined change to the past.",
+      "ja": "will は現実の未来に使います。過去が違っていたらという想像には使いません。",
+      "ja_en": "Will is used for the real future. It isn't used for imagining the past being different.",
+      "ms": "Will untuk peristiwa masa depan yang nyata, bukan perubahan khayalan pada masa lampau."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Mixed conditional: If + had + past participle (past), would + verb (now).",
+    "ja": "混合条件文：If＋had＋過去分詞（過去）, would＋動詞（今）。",
+    "ja_en": "Mixed conditional: If + had + past participle (past), would + verb (now).",
+    "ms": "Mixed conditional: If + had + past participle (lampau), would + kata kerja (sekarang)."
+   }
+  },
+  {
+   "id": "sof-43",
+   "type": "choose",
+   "band": 4,
+   "topic": "requests",
+   "context": "Request to a senior director at the Tokyo head office",
+   "prompt": "I was hoping you ___ be able to spare half an hour to go through our proposal.",
+   "options": [
+    {
+     "text": "might",
+     "meaning": {
+      "en": "might be able to = could perhaps; very tentative, no pressure on a busy director.",
+      "ja": "might be able to ＝ もしかしたらできる。とても控えめで、忙しい役員に圧力をかけない。",
+      "ja_en": "might be able to = might possibly be able to. Very modest; no pressure on a busy executive.",
+      "ms": "might be able to = mungkin boleh; sangat berhati-hati, tiada tekanan pada pengarah yang sibuk."
+     },
+     "why": {
+      "en": "Might be able to makes the request very tentative: right for a senior person.",
+      "ja": "might be able to で、とても控えめな依頼になります。目上の人に合います。",
+      "ja_en": "Might be able to makes a very modest request. It suits a senior person.",
+      "ms": "Might be able to menjadikan permintaan sangat berhati-hati: sesuai untuk orang yang lebih senior."
+     }
+    },
+    {
+     "text": "can",
+     "meaning": {
+      "en": "can be able to = says 'can' twice; use one or the other.",
+      "ja": "can be able to ＝「できる」を2回言っている。どちらか一方を使う。",
+      "ja_en": "can be able to = says 'can' twice. Use one or the other.",
+      "ms": "can be able to = menyebut 'can' dua kali; gunakan salah satu sahaja."
+     },
+     "why": {
+      "en": "Can and be able to mean the same, so they cannot go together.",
+      "ja": "can と be able to は同じ意味なので、いっしょには使えません。",
+      "ja_en": "Can and be able to have the same meaning, so they can't be used together.",
+      "ms": "Can dan be able to bermaksud sama, jadi tidak boleh digunakan bersama."
+     }
+    },
+    {
+     "text": "must",
+     "meaning": {
+      "en": "must = you have to; it turns a hope into a demand.",
+      "ja": "must ＝ ～しなければならない。希望が要求になる。",
+      "ja_en": "must = have to. A hope turns into a demand.",
+      "ms": "must = anda wajib; ia menjadikan harapan itu satu tuntutan."
+     },
+     "why": {
+      "en": "Must turns the request into a demand.",
+      "ja": "must を使うと依頼が要求になってしまいます。",
+      "ja_en": "Using must turns the request into a demand.",
+      "ms": "Must menjadikan permintaan itu satu tuntutan."
+     }
+    },
+    {
+     "text": "should",
+     "meaning": {
+      "en": "should be able to = is expected to; sounds like you expect it, not hope.",
+      "ja": "should be able to ＝ できるはずだ。期待を押しつけているように聞こえ、お願いにならない。",
+      "ja_en": "should be able to = ought to be able to. Sounds like you are pressing your expectation, not asking.",
+      "ms": "should be able to = sepatutnya boleh; kedengaran seperti anda mengharapkannya, bukan berharap."
+     },
+     "why": {
+      "en": "Should here means you expect it, which is not soft enough for a senior person.",
+      "ja": "ここの should は「できるはず」という期待になり、目上の人には十分やわらかくありません。",
+      "ja_en": "The should here becomes the expectation 'should be able to', which is not soft enough for a senior person.",
+      "ms": "Should di sini bermaksud anda menjangkakannya, dan ia tidak cukup lembut untuk orang yang lebih senior."
+     }
+    }
+   ],
+   "rule": {
+    "en": "For a senior person, stack softeners: I was hoping + might be able to.",
+    "ja": "目上の人には、やわらげる表現を重ねます：I was hoping＋might be able to.",
+    "ja_en": "For a senior person, layer softening expressions.",
+    "ms": "Untuk orang yang lebih senior, gabungkan pelembut: I was hoping + might be able to."
+   }
+  },
+  {
+   "id": "sof-44",
+   "type": "fix",
+   "band": 4,
+   "topic": "advanced",
+   "context": "Notice for visitors at the Cyberjaya office",
+   "sentence": "Should the lift [is] out of order, please use the stairs beside the pantry.",
+   "options": [
+    {
+     "text": "be",
+     "meaning": {
+      "en": "be = base verb after 'Should the lift'; means 'If the lift is'.",
+      "ja": "be ＝ Should the lift の後の動詞の原形。If the lift is の意味。",
+      "ja_en": "be = the base form after Should the lift. Means If the lift is.",
+      "ms": "be = kata kerja dasar selepas 'Should the lift'; bermaksud 'If the lift is'."
+     },
+     "why": {
+      "en": "Inverted should takes the base verb: Should the lift be...",
+      "ja": "倒置の should の後は動詞の原形です：Should the lift be...",
+      "ja_en": "After inverted should comes the base form.",
+      "ms": "Should dalam inversi diikuti kata kerja dasar: Should the lift be..."
+     }
+    },
+    {
+     "text": "being",
+     "meaning": {
+      "en": "should being = not English; a modal verb takes the base verb.",
+      "ja": "should being ＝ 英語ではない。助動詞の後は動詞の原形。",
+      "ja_en": "should being = not English. After a modal verb, the base form.",
+      "ms": "should being = bukan bahasa Inggeris; modal verb diikuti kata kerja dasar."
+     },
+     "why": {
+      "en": "Should is not followed by -ing.",
+      "ja": "should の後に -ing 形は来ません。",
+      "ja_en": "The -ing form doesn't come after should.",
+      "ms": "Should tidak diikuti -ing."
+     }
+    },
+    {
+     "text": "been",
+     "meaning": {
+      "en": "should been = not English; 'been' needs 'have': 'should have been'.",
+      "ja": "should been ＝ 英語ではない。been には have が必要：should have been。",
+      "ja_en": "should been = not English. been needs have: should have been.",
+      "ms": "should been = bukan bahasa Inggeris; 'been' memerlukan 'have': 'should have been'."
+     },
+     "why": {
+      "en": "Been cannot follow should directly, and this notice is about the present.",
+      "ja": "been は should の直後に来られません。また、この案内は今のことです。",
+      "ja_en": "been can't come right after should. Also, this notice is about now.",
+      "ms": "Been tidak boleh terus mengikuti should, dan notis ini tentang masa kini."
+     }
+    }
+   ],
+   "corrected": "Should the lift be out of order, please use the stairs beside the pantry.",
+   "rule": {
+    "en": "Should + subject + base verb: Should you need..., Should the shipment arrive late...",
+    "ja": "Should＋主語＋原形：Should you need..., Should the shipment arrive late...",
+    "ja_en": "Should + subject + base form.",
+    "ms": "Should + subjek + kata kerja dasar: Should you need..., Should the shipment arrive late..."
+   }
+  },
+  {
+   "id": "sof-45",
+   "type": "build",
+   "band": 4,
+   "topic": "advanced",
+   "context": "Explaining the team's workload to the regional manager",
+   "target": "If we had hired more staff last year, we would not be this busy now.",
+   "distractors": [
+    "have",
+    "been"
+   ],
+   "direction": "back",
+   "rule": {
+    "en": "Mixed conditional: If + had + past participle (past), would + verb (now).",
+    "ja": "混合条件文：If＋had＋過去分詞（過去）, would＋動詞（今）。",
+    "ja_en": "Mixed conditional: If + had + past participle (past), would + verb (now).",
+    "ms": "Mixed conditional: If + had + past participle (lampau), would + kata kerja (sekarang)."
+   }
   }
  ]
 }

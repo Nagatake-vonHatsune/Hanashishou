@@ -1265,6 +1265,635 @@
     "en": "ございましたら is the formal 'if there is' for things; いらっしゃる is only for people.",
     "ms": "ございましたら ialah 'jika ada' yang formal untuk benda; いらっしゃる hanya untuk orang."
    }
+  },
+  {
+   "id": "ja-pol-31",
+   "type": "choose",
+   "band": 2,
+   "topic": "requests",
+   "context": "Asking Section Chief Kimura, visiting from Osaka, to email you the meeting slides",
+   "prompt": "木村課長、会議のスライドをメールで送って___か。",
+   "options": [
+    {
+     "text": "いただけます",
+     "meaning": {
+      "en": "送っていただけますか = could you kindly send it; polite enough for a visiting section chief.",
+      "ms": "送っていただけますか = sudikah anda hantarkan; cukup sopan untuk ketua seksyen yang melawat."
+     },
+     "why": {
+      "en": "ていただけますか asks a favour humbly, so it suits someone senior to you.",
+      "ms": "ていただけますか meminta bantuan dengan rendah diri, jadi ia sesuai untuk orang yang lebih kanan."
+     }
+    },
+    {
+     "text": "あげられます",
+     "meaning": {
+      "en": "送ってあげられますか = can you send it for someone else; wrong direction, the favour is for you.",
+      "ms": "送ってあげられますか = bolehkah anda hantar untuk orang lain; arahnya salah, bantuan itu untuk anda."
+     },
+     "why": {
+      "en": "てあげる gives a favour to a third person. Here the section chief does something for you.",
+      "ms": "てあげる memberi bantuan kepada orang ketiga. Di sini ketua seksyen yang membuat sesuatu untuk anda."
+     }
+    },
+    {
+     "text": "おきます",
+     "meaning": {
+      "en": "送っておきますか = will you send it in advance; a question about plans, not a request.",
+      "ms": "送っておきますか = adakah anda akan hantar lebih awal; soalan tentang rancangan, bukan permintaan."
+     },
+     "why": {
+      "en": "ておく means doing something beforehand. It asks about plans and does not ask a favour.",
+      "ms": "ておく bermaksud membuat sesuatu lebih awal. Ia bertanya tentang rancangan, bukan meminta bantuan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "To ask someone senior for a favour, use 〜ていただけますか: 送っていただけますか, 見ていただけますか.",
+    "ms": "Untuk meminta bantuan daripada orang yang lebih kanan, gunakan 〜ていただけますか: 送っていただけますか, 見ていただけますか."
+   }
+  },
+  {
+   "id": "ja-pol-32",
+   "type": "choose",
+   "band": 2,
+   "topic": "keigo",
+   "context": "Telling your team at the Penang office that the company president is coming from Tokyo",
+   "prompt": "来週、東京から社長が___。",
+   "options": [
+    {
+     "text": "いらっしゃいます",
+     "meaning": {
+      "en": "いらっしゃいます = will come (honorific 来る); raises the president when talking to your own team.",
+      "ms": "いらっしゃいます = akan datang (hormat 来る); meninggikan presiden apabila bercakap dengan pasukan sendiri."
+     },
+     "why": {
+      "en": "Inside the company, a superior's coming takes the honorific いらっしゃる.",
+      "ms": "Di dalam syarikat, kedatangan orang atasan menggunakan bentuk hormat いらっしゃる."
+     }
+    },
+    {
+     "text": "参ります",
+     "meaning": {
+      "en": "参ります = will come (humble); lowers the president, which only fits when speaking to outsiders.",
+      "ms": "参ります = akan datang (merendah diri); merendahkan presiden, hanya sesuai apabila bercakap dengan orang luar."
+     },
+     "why": {
+      "en": "参る is humble. To your own colleagues, the president should be raised, not lowered.",
+      "ms": "参る ialah bentuk merendah diri. Kepada rakan sekerja sendiri, presiden patut ditinggikan, bukan direndahkan."
+     }
+    },
+    {
+     "text": "いらっしゃります",
+     "meaning": {
+      "en": "いらっしゃります = a wrong conjugation; the ます form of いらっしゃる is いらっしゃいます.",
+      "ms": "いらっしゃります = konjugasi yang salah; bentuk ます bagi いらっしゃる ialah いらっしゃいます."
+     },
+     "why": {
+      "en": "いらっしゃる is a special verb: its ます form drops the り and becomes いらっしゃいます.",
+      "ms": "いらっしゃる ialah kata kerja khas: dalam bentuk ます, り digugurkan menjadi いらっしゃいます."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A superior's coming or going takes いらっしゃる (ます form: いらっしゃいます). 参る is humble, for your own side.",
+    "ms": "Kedatangan atau pemergian orang atasan menggunakan いらっしゃる (bentuk ます: いらっしゃいます). 参る ialah bentuk merendah diri, untuk pihak sendiri."
+   }
+  },
+  {
+   "id": "ja-pol-33",
+   "type": "choose",
+   "band": 2,
+   "topic": "soft",
+   "context": "Warning your Japanese manager at Seri Mas Logistics that a delivery may run late",
+   "prompt": "このままだと、納品が少し遅れる___。",
+   "options": [
+    {
+     "text": "と思います",
+     "meaning": {
+      "en": "遅れると思います = I think it will be late; a soft warning, not a firm prediction.",
+      "ms": "遅れると思います = saya rasa ia akan lewat; amaran yang lembut, bukan ramalan yang tegas."
+     },
+     "why": {
+      "en": "と思います after the plain verb gives your view gently, which suits bad news.",
+      "ms": "と思います selepas kata kerja bentuk biasa memberi pendapat dengan lembut, sesuai untuk berita buruk."
+     }
+    },
+    {
+     "text": "だと思います",
+     "meaning": {
+      "en": "遅れるだと思います = だ after a verb; say 遅れると思います without だ.",
+      "ms": "遅れるだと思います = だ selepas kata kerja; sebut 遅れると思います tanpa だ."
+     },
+     "why": {
+      "en": "Verbs take と思います directly. だ is only for nouns and な-adjectives.",
+      "ms": "Kata kerja terus diikuti と思います. だ hanya untuk kata nama dan kata sifat な."
+     }
+    },
+    {
+     "text": "はずです",
+     "meaning": {
+      "en": "遅れるはずです = it is bound to be late; grammatical, but sounds certain rather than soft.",
+      "ms": "遅れるはずです = pasti akan lewat; betul dari segi bahasa, tetapi kedengaran pasti, bukan lembut."
+     },
+     "why": {
+      "en": "はずです is good Japanese, but it states a strong expectation. と思います is softer here.",
+      "ms": "はずです betul dari segi bahasa, tetapi ia menyatakan jangkaan yang kuat. と思います lebih lembut di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Soften a view or a warning with plain form + と思います: 遅れると思います, 難しいと思います, 必要だと思います.",
+    "ms": "Lembutkan pendapat atau amaran dengan bentuk biasa + と思います: 遅れると思います, 難しいと思います, 必要だと思います."
+   }
+  },
+  {
+   "id": "ja-pol-34",
+   "type": "fix",
+   "band": 2,
+   "topic": "requests",
+   "context": "Asking a customer at the Kenari Foods reception to wait a moment",
+   "sentence": "お客様、 こちらで 少し 待って [くれませんか]。",
+   "options": [
+    {
+     "text": "いただけませんか",
+     "meaning": {
+      "en": "待っていただけませんか = could you kindly wait; a soft, polite request to a customer.",
+      "ms": "待っていただけませんか = sudikah anda menunggu; permintaan yang lembut dan sopan kepada pelanggan."
+     },
+     "why": {
+      "en": "てくれませんか is for colleagues you know well. To a customer, use ていただけませんか.",
+      "ms": "てくれませんか untuk rakan sekerja yang rapat. Kepada pelanggan, gunakan ていただけませんか."
+     }
+    },
+    {
+     "text": "あげませんか",
+     "meaning": {
+      "en": "待ってあげませんか = shall we wait for someone else; an invitation, not a request.",
+      "ms": "待ってあげませんか = mahukah kita tunggu untuk orang lain; ajakan, bukan permintaan."
+     },
+     "why": {
+      "en": "てあげませんか suggests doing a favour for a third person. It does not ask the customer.",
+      "ms": "てあげませんか mencadangkan bantuan untuk orang ketiga. Ia tidak meminta daripada pelanggan."
+     }
+    },
+    {
+     "text": "おきませんか",
+     "meaning": {
+      "en": "待っておきませんか = shall we wait in advance; an odd suggestion, not a request.",
+      "ms": "待っておきませんか = mahukah kita tunggu lebih awal; cadangan yang janggal, bukan permintaan."
+     },
+     "why": {
+      "en": "ておく is for doing something beforehand. It does not ask the customer to wait.",
+      "ms": "ておく untuk membuat sesuatu lebih awal. Ia tidak meminta pelanggan menunggu."
+     }
+    }
+   ],
+   "corrected": "お客様、 こちらで 少し 待って いただけませんか。",
+   "rule": {
+    "en": "To a customer or a superior, use 〜ていただけませんか or 〜ていただけますか. 〜てくれませんか is for colleagues you know well.",
+    "ms": "Kepada pelanggan atau orang atasan, gunakan 〜ていただけませんか atau 〜ていただけますか. 〜てくれませんか untuk rakan sekerja yang rapat."
+   }
+  },
+  {
+   "id": "ja-pol-35",
+   "type": "build",
+   "band": 2,
+   "topic": "soft",
+   "context": "Telling a Malaysian intern on a Shah Alam site to call you if anything goes wrong",
+   "target": "何か あったら、 すぐ 連絡して ください。",
+   "distractors": [
+    "あると、"
+   ],
+   "direction": "back",
+   "rule": {
+    "en": "Before a request, use たら for 'if': 何かあったら、連絡してください. と cannot come before a request.",
+    "ms": "Sebelum permintaan, gunakan たら untuk 'jika': 何かあったら、連絡してください. と tidak boleh diikuti permintaan."
+   }
+  },
+  {
+   "id": "ja-pol-36",
+   "type": "choose",
+   "band": 3,
+   "topic": "keigo",
+   "context": "Offering Malaysian kuih to your department head from Tokyo during a break",
+   "prompt": "部長、マレーシアのお菓子です。どうぞ___ください。",
+   "options": [
+    {
+     "text": "召し上がって",
+     "meaning": {
+      "en": "召し上がってください = please eat (honorific 食べる); right for your department head.",
+      "ms": "召し上がってください = silakan makan (hormat 食べる); sesuai untuk ketua jabatan."
+     },
+     "why": {
+      "en": "食べる has a special honorific, 召し上がる. Use it when offering food to a superior or a guest.",
+      "ms": "食べる mempunyai bentuk hormat khas, 召し上がる. Gunakan apabila menjemput orang atasan atau tetamu makan."
+     }
+    },
+    {
+     "text": "いただいて",
+     "meaning": {
+      "en": "いただいてください = humble 'eat' for the department head; humble verbs are for yourself.",
+      "ms": "いただいてください = 'makan' merendah diri untuk ketua jabatan; bentuk merendah diri untuk diri sendiri."
+     },
+     "why": {
+      "en": "いただく is the humble verb for your own eating. It lowers the department head.",
+      "ms": "いただく ialah kata kerja merendah diri untuk anda sendiri makan. Ia merendahkan ketua jabatan."
+     }
+    },
+    {
+     "text": "お食べになって",
+     "meaning": {
+      "en": "お食べになって = お + 食べ + になる; 食べる normally uses its own form, 召し上がる.",
+      "ms": "お食べになって = お + 食べ + になる; 食べる biasanya menggunakan bentuk khasnya, 召し上がる."
+     },
+     "why": {
+      "en": "Most verbs take お〜になる, but 食べる has a special honorific verb.",
+      "ms": "Kebanyakan kata kerja menggunakan お〜になる, tetapi 食べる mempunyai kata kerja hormat khas."
+     },
+     "review": "お食べになる is listed as acceptable in some keigo guides; 召し上がる is the standard choice, so it is marked wrong here."
+    }
+   ],
+   "rule": {
+    "en": "食べる / 飲む: honorific 召し上がる (others), humble いただく (yourself). どうぞ召し上がってください.",
+    "ms": "食べる / 飲む: bentuk hormat 召し上がる (orang lain), bentuk merendah diri いただく (diri sendiri). どうぞ召し上がってください."
+   }
+  },
+  {
+   "id": "ja-pol-37",
+   "type": "choose",
+   "band": 3,
+   "topic": "soft",
+   "context": "Phoning building management in Cyberjaya about the meeting room air conditioner",
+   "prompt": "会議室のエアコンが壊れている___、修理をお願いできますか。",
+   "options": [
+    {
+     "text": "んですが",
+     "meaning": {
+      "en": "壊れているんですが = it's broken, you see; gives the background, then the request follows softly.",
+      "ms": "壊れているんですが = sebenarnya ia rosak; memberi latar belakang, kemudian permintaan menyusul dengan lembut."
+     },
+     "why": {
+      "en": "〜んですが explains the situation first and signals that a request is coming.",
+      "ms": "〜んですが menerangkan keadaan dahulu dan menandakan permintaan akan menyusul."
+     }
+    },
+    {
+     "text": "からですが",
+     "meaning": {
+      "en": "壊れているからですが = 'it is because it is broken, but'; answers 'why', not background.",
+      "ms": "壊れているからですが = 'ia kerana rosak, tetapi'; menjawab 'mengapa', bukan latar belakang."
+     },
+     "why": {
+      "en": "からです explains a reason after the fact. It does not lead into a request.",
+      "ms": "からです menerangkan sebab selepas sesuatu berlaku. Ia tidak membawa kepada permintaan."
+     }
+    },
+    {
+     "text": "ことで",
+     "meaning": {
+      "en": "壊れていることで = by the fact that it is broken; describes a cause, not background.",
+      "ms": "壊れていることで = dengan keadaan ia rosak; menerangkan punca, bukan latar belakang."
+     },
+     "why": {
+      "en": "ことで names a means or cause. Use 〜んですが to set up a request.",
+      "ms": "ことで menyatakan cara atau punca. Gunakan 〜んですが untuk menyediakan permintaan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Plain form + んですが gives your situation before a request: 壊れているんですが、修理をお願いできますか.",
+    "ms": "Bentuk biasa + んですが memberi keadaan anda sebelum permintaan: 壊れているんですが、修理をお願いできますか."
+   }
+  },
+  {
+   "id": "ja-pol-38",
+   "type": "choose",
+   "band": 3,
+   "topic": "cushion",
+   "context": "Asking a client on the phone to hold while you find their file",
+   "prompt": "___、少々お待ちいただけますでしょうか。",
+   "options": [
+    {
+     "text": "恐れ入りますが",
+     "meaning": {
+      "en": "恐れ入りますが = I am sorry to trouble you, but; a formal cushion for a client.",
+      "ms": "恐れ入りますが = maaf menyusahkan, tetapi; ungkapan pelapik formal untuk pelanggan."
+     },
+     "why": {
+      "en": "恐れ入りますが softens a request to an outsider and suits a formal phone call.",
+      "ms": "恐れ入りますが melembutkan permintaan kepada orang luar dan sesuai untuk panggilan telefon formal."
+     }
+    },
+    {
+     "text": "恐れ入りましたが",
+     "meaning": {
+      "en": "恐れ入りましたが = past tense; the cushion is about asking now, so it stays present.",
+      "ms": "恐れ入りましたが = kala lampau; ungkapan pelapik ini tentang permintaan sekarang, jadi kekal kala kini."
+     },
+     "why": {
+      "en": "恐れ入りました means 'I was impressed' or 'I was sorry'. Before a request, use the present.",
+      "ms": "恐れ入りました bermaksud 'saya kagum' atau 'saya terkilan'. Sebelum permintaan, gunakan kala kini."
+     }
+    },
+    {
+     "text": "おかげさまで",
+     "meaning": {
+      "en": "おかげさまで = thanks to you; a reply to good wishes, not a cushion before a request.",
+      "ms": "おかげさまで = berkat bantuan anda; jawapan kepada ucapan baik, bukan ungkapan pelapik sebelum permintaan."
+     },
+     "why": {
+      "en": "おかげさまで thanks people for their support. It does not soften a request.",
+      "ms": "おかげさまで berterima kasih atas sokongan orang. Ia tidak melembutkan permintaan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "恐れ入りますが is the formal cushion before asking a client or visitor: 恐れ入りますが、少々お待ちいただけますか.",
+    "ms": "恐れ入りますが ialah ungkapan pelapik formal sebelum meminta daripada pelanggan atau pelawat: 恐れ入りますが、少々お待ちいただけますか."
+   }
+  },
+  {
+   "id": "ja-pol-39",
+   "type": "fix",
+   "band": 3,
+   "topic": "keigo",
+   "context": "Telling a client at Midori Engineering that you will bring the samples tomorrow",
+   "sentence": "では、 明日 私が サンプルを [お持ちになります]。",
+   "options": [
+    {
+     "text": "お持ちします",
+     "meaning": {
+      "en": "お持ちします = I will bring it (humble お + stem + する); right for your own action.",
+      "ms": "お持ちします = saya akan bawa (merendah diri お + pangkal + する); sesuai untuk perbuatan sendiri."
+     },
+     "why": {
+      "en": "お〜になる is honorific, for others. Your own bringing takes humble お持ちします.",
+      "ms": "お〜になる ialah bentuk hormat, untuk orang lain. Perbuatan anda sendiri menggunakan お持ちします (merendah diri)."
+     }
+    },
+    {
+     "text": "お持ちされます",
+     "meaning": {
+      "en": "お持ちされます = humble お〜する mixed with honorific される; a common but wrong form.",
+      "ms": "お持ちされます = お〜する (merendah diri) bercampur される (hormat); bentuk yang sering didengar tetapi salah."
+     },
+     "why": {
+      "en": "Do not mix the two patterns. For yourself, use お持ちします.",
+      "ms": "Jangan campurkan dua pola itu. Untuk diri sendiri, gunakan お持ちします."
+     }
+    },
+    {
+     "text": "持たれます",
+     "meaning": {
+      "en": "持たれます = bring (honorific られる); raises your own action, which keigo never does.",
+      "ms": "持たれます = bawa (hormat られる); meninggikan perbuatan sendiri, sesuatu yang tidak dilakukan dalam keigo."
+     },
+     "why": {
+      "en": "〜れる/〜られる is honorific here. Your own action needs a humble form.",
+      "ms": "〜れる/〜られる di sini ialah bentuk hormat. Perbuatan anda sendiri memerlukan bentuk merendah diri."
+     }
+    }
+   ],
+   "corrected": "では、 明日 私が サンプルを お持ちします。",
+   "rule": {
+    "en": "Humble お + verb stem + する is for your own actions (お持ちします, お送りします). お〜になる is honorific, for others.",
+    "ms": "お + pangkal kata kerja + する (merendah diri) untuk perbuatan sendiri (お持ちします, お送りします). お〜になる ialah bentuk hormat, untuk orang lain."
+   }
+  },
+  {
+   "id": "ja-pol-40",
+   "type": "build",
+   "band": 3,
+   "topic": "requests",
+   "context": "Asking your manager for a day to think over a transfer to the Johor Bahru branch",
+   "target": "この 件は 一日 考えさせて いただけないでしょうか。",
+   "distractors": [
+    "いただかないでしょうか。"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Ask permission politely with causative て-form + いただけないでしょうか: 考えさせていただけないでしょうか.",
+    "ms": "Minta izin dengan sopan menggunakan bentuk て kausatif + いただけないでしょうか: 考えさせていただけないでしょうか."
+   }
+  },
+  {
+   "id": "ja-pol-41",
+   "type": "choose",
+   "band": 4,
+   "topic": "keigo",
+   "context": "A client asks whether you know about the new customs rule for imports into Port Klang",
+   "prompt": "はい、その規則については私も___。",
+   "options": [
+    {
+     "text": "存じております",
+     "meaning": {
+      "en": "存じております = I know (humble 知る); right for your own knowledge of a thing.",
+      "ms": "存じております = saya tahu (merendah diri 知る); sesuai untuk pengetahuan sendiri tentang sesuatu perkara."
+     },
+     "why": {
+      "en": "存じる is the humble verb for knowing a fact or a thing. Use it for yourself.",
+      "ms": "存じる ialah kata kerja merendah diri untuk mengetahui fakta atau perkara. Gunakan untuk diri sendiri."
+     }
+    },
+    {
+     "text": "存じ上げております",
+     "meaning": {
+      "en": "存じ上げております = I know (humble, for people); used for knowing a person, not a rule.",
+      "ms": "存じ上げております = saya kenal (merendah diri, untuk orang); untuk mengenali seseorang, bukan peraturan."
+     },
+     "why": {
+      "en": "存じ上げる shows respect to the person you know. For a rule or fact, use 存じております.",
+      "ms": "存じ上げる menunjukkan hormat kepada orang yang dikenali. Untuk peraturan atau fakta, gunakan 存じております."
+     },
+     "review": "Some speakers use 存じ上げる for things too; standard keigo guides keep it for people, so it is marked wrong here."
+    },
+    {
+     "text": "ご存じしております",
+     "meaning": {
+      "en": "ご存じしております = honorific ご存じ + humble する; mixes two kinds of keigo.",
+      "ms": "ご存じしております = ご存じ (hormat) + する (merendah diri); mencampurkan dua jenis keigo."
+     },
+     "why": {
+      "en": "ご存じ is honorific and cannot take humble しております.",
+      "ms": "ご存じ ialah bentuk hormat dan tidak boleh digabungkan dengan しております (merendah diri)."
+     }
+    },
+    {
+     "text": "ご存じです",
+     "meaning": {
+      "en": "ご存じです = you know (honorific); raises your own knowledge, which keigo never does.",
+      "ms": "ご存じです = anda tahu (hormat); meninggikan pengetahuan sendiri, sesuatu yang tidak dilakukan dalam keigo."
+     },
+     "why": {
+      "en": "ご存じ is for the client's knowledge: ご存じですか. For yourself, use 存じております.",
+      "ms": "ご存じ untuk pengetahuan pelanggan: ご存じですか. Untuk diri sendiri, gunakan 存じております."
+     }
+    }
+   ],
+   "rule": {
+    "en": "知る: honorific ご存じ (others), humble 存じる for things and 存じ上げる for people (yourself).",
+    "ms": "知る: bentuk hormat ご存じ (orang lain), bentuk merendah diri 存じる untuk perkara dan 存じ上げる untuk orang (diri sendiri)."
+   }
+  },
+  {
+   "id": "ja-pol-42",
+   "type": "choose",
+   "band": 4,
+   "topic": "keigo",
+   "context": "A client phones for their colleague, Mr Lim, who visited your office and has already left",
+   "prompt": "林様は先ほど___。",
+   "options": [
+    {
+     "text": "お帰りになりました",
+     "meaning": {
+      "en": "お帰りになりました = has left (honorific お〜になる); one honorific, right for the client's colleague.",
+      "ms": "お帰りになりました = sudah pulang (hormat お〜になる); satu bentuk hormat, sesuai untuk rakan sekerja pelanggan."
+     },
+     "why": {
+      "en": "Mr Lim is on the client's side, so raise him once with お帰りになる.",
+      "ms": "Encik Lim ialah pihak pelanggan, jadi tinggikan dia sekali dengan お帰りになる."
+     }
+    },
+    {
+     "text": "お帰りになられました",
+     "meaning": {
+      "en": "お帰りになられました = お〜になる + られる; double honorific, avoided in business Japanese.",
+      "ms": "お帰りになられました = お〜になる + られる; bentuk hormat berganda, dielakkan dalam bahasa Jepun perniagaan."
+     },
+     "why": {
+      "en": "お帰りになる is already honorific. Adding られる makes 二重敬語, double keigo.",
+      "ms": "お帰りになる sudah pun bentuk hormat. Menambah られる menjadikannya 二重敬語, keigo berganda."
+     },
+     "review": "お帰りになられる is common in speech; keigo guides call it double keigo (二重敬語), so it is marked wrong here."
+    },
+    {
+     "text": "お帰りしました",
+     "meaning": {
+      "en": "お帰りしました = humble お〜する; lowers the client's colleague, which is rude.",
+      "ms": "お帰りしました = お〜する (merendah diri); merendahkan rakan sekerja pelanggan, dan itu biadab."
+     },
+     "why": {
+      "en": "お〜する is humble, for your own side. Mr Lim should be raised, not lowered.",
+      "ms": "お〜する ialah bentuk merendah diri, untuk pihak sendiri. Encik Lim patut ditinggikan, bukan direndahkan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Use one honorific, not two: お帰りになる, not お帰りになられる. お〜する is humble, never for the client's side.",
+    "ms": "Gunakan satu bentuk hormat, bukan dua: お帰りになる, bukan お帰りになられる. お〜する ialah bentuk merendah diri, bukan untuk pihak pelanggan."
+   }
+  },
+  {
+   "id": "ja-pol-43",
+   "type": "choose",
+   "band": 4,
+   "topic": "cushion",
+   "context": "Email asking a client at short notice to move a meeting",
+   "prompt": "___、打ち合わせの日程を変更していただけないでしょうか。",
+   "options": [
+    {
+     "text": "勝手を申し上げて恐縮ですが",
+     "meaning": {
+      "en": "勝手を申し上げて恐縮ですが = sorry for asking something selfish, but; a formal cushion before an awkward request.",
+      "ms": "勝手を申し上げて恐縮ですが = maaf kerana permintaan yang mementingkan diri, tetapi; ungkapan pelapik formal sebelum permintaan yang sukar."
+     },
+     "why": {
+      "en": "It apologises for the inconvenience and links to the request with が.",
+      "ms": "Ia memohon maaf atas kesulitan itu dan disambung kepada permintaan dengan が."
+     }
+    },
+    {
+     "text": "勝手を申し上げて恐縮ですから",
+     "meaning": {
+      "en": "恐縮ですから = から gives a reason; being sorry is not why you ask.",
+      "ms": "恐縮ですから = から memberi sebab; rasa segan bukan sebab anda meminta."
+     },
+     "why": {
+      "en": "A cushion ends in が. から would make your apology the reason for the request.",
+      "ms": "Ungkapan pelapik berakhir dengan が. から menjadikan permohonan maaf itu sebab permintaan."
+     }
+    },
+    {
+     "text": "勝手を申されて恐縮ですが",
+     "meaning": {
+      "en": "申されて = humble 申す + honorific れる; a mixed form for your own words.",
+      "ms": "申されて = 申す (merendah diri) + れる (hormat); bentuk campuran untuk kata-kata sendiri."
+     },
+     "why": {
+      "en": "申す is humble; adding れる raises it again. For your own words, use 申し上げて.",
+      "ms": "申す ialah bentuk merendah diri; menambah れる meninggikannya semula. Untuk kata-kata sendiri, gunakan 申し上げて."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Formal cushions end in が and keep your own words humble: 勝手を申し上げて恐縮ですが, then the request.",
+    "ms": "Ungkapan pelapik formal berakhir dengan が dan kata-kata sendiri kekal merendah diri: 勝手を申し上げて恐縮ですが, kemudian permintaan."
+   }
+  },
+  {
+   "id": "ja-pol-44",
+   "type": "fix",
+   "band": 4,
+   "topic": "keigo",
+   "context": "Telling a client on the phone that your department head, Nakamura, is off today",
+   "sentence": "[中村部長は] 本日 休みを いただいて おります。",
+   "options": [
+    {
+     "text": "部長の 中村は",
+     "meaning": {
+      "en": "部長の中村 = your department head, Nakamura; the title goes first, so the name stands humbly.",
+      "ms": "部長の中村 = ketua jabatan kami, Nakamura; jawatan disebut dahulu, jadi nama itu merendah diri."
+     },
+     "why": {
+      "en": "To a client, your own boss is your side: say 部長の中村, not 中村部長, which adds respect.",
+      "ms": "Kepada pelanggan, ketua anda ialah pihak sendiri: sebut 部長の中村, bukan 中村部長, yang menambah hormat."
+     }
+    },
+    {
+     "text": "中村部長様は",
+     "meaning": {
+      "en": "中村部長様 = title plus 様; double respect, and wrong for your own side.",
+      "ms": "中村部長様 = jawatan serta 様; hormat berganda, dan salah untuk pihak sendiri."
+     },
+     "why": {
+      "en": "部長 already shows respect, and 様 adds more. Neither fits your own colleague to a client.",
+      "ms": "部長 sudah menunjukkan hormat, dan 様 menambahnya lagi. Kedua-duanya tidak sesuai untuk rakan sekerja sendiri kepada pelanggan."
+     }
+    },
+    {
+     "text": "中村さんは",
+     "meaning": {
+      "en": "中村さん = Ms or Mr Nakamura; さん raises your own colleague in front of a client.",
+      "ms": "中村さん = Cik atau Encik Nakamura; さん meninggikan rakan sekerja sendiri di hadapan pelanggan."
+     },
+     "why": {
+      "en": "To an outsider, drop さん for your own colleagues: 中村は.",
+      "ms": "Kepada orang luar, gugurkan さん untuk rakan sekerja sendiri: 中村は."
+     }
+    }
+   ],
+   "corrected": "部長の 中村は 本日 休みを いただいて おります。",
+   "rule": {
+    "en": "To a client, name your own colleagues without さん or a title after the name: 部長の中村, 担当の林.",
+    "ms": "Kepada pelanggan, sebut rakan sekerja sendiri tanpa さん atau jawatan selepas nama: 部長の中村, 担当の林."
+   }
+  },
+  {
+   "id": "ja-pol-45",
+   "type": "build",
+   "band": 4,
+   "topic": "requests",
+   "context": "Closing an email to a client that has a quotation attached",
+   "target": "添付の 資料を ご確認 くださいますよう お願い 申し上げます。",
+   "distractors": [
+    "されますよう"
+   ],
+   "direction": "back",
+   "rule": {
+    "en": "ご + noun + くださいますようお願い申し上げます is a formal written request. ご〜される mixes humble and honorific.",
+    "ms": "ご + kata nama + くださいますようお願い申し上げます ialah permintaan bertulis yang formal. ご〜される mencampurkan bentuk merendah diri dan hormat."
+   }
   }
  ]
 }

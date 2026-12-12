@@ -1457,6 +1457,799 @@
         "ja": "締め切りには sebelum か selewat-lewatnya pada を使います：sebelum akhir bulan。hingga は「まで」で、「までに」ではありません。",
         "ja_en": "For a deadline, use sebelum or selewat-lewatnya pada. hingga is 'made', not 'made ni'."
       }
+    },
+    {
+      "id": "ms-pre-31",
+      "type": "choose",
+      "band": 2,
+      "topic": "place",
+      "context": "Arranging dinner with a client visiting Penang",
+      "prompt": "Kita jumpa ___ lobi hotel pukul 7 malam, ya?",
+      "options": [
+        {
+          "text": "di",
+          "meaning": {
+            "en": "di = at, in; the hotel lobby is where you meet.",
+            "ja": "di＝～に・～で。ホテルのロビーは会う場所。",
+            "ja_en": "di = at / in. The hotel lobby is the place where you meet."
+          },
+          "why": {
+            "en": "The place where you meet takes di: jumpa di lobi hotel.",
+            "ja": "会う場所には di を使います：jumpa di lobi hotel。",
+            "ja_en": "For the place where you meet, use di."
+          }
+        },
+        {
+          "text": "ke",
+          "meaning": {
+            "en": "ke = to (direction); jumpa needs a meeting place, not a direction.",
+            "ja": "ke＝～へ（方向）。jumpa には方向ではなく会う場所が必要。",
+            "ja_en": "ke = to (direction). jumpa needs a meeting place, not a direction."
+          },
+          "why": {
+            "en": "Ke shows movement to a place (pergi ke). Here you say where you meet.",
+            "ja": "ke は場所への移動（pergi ke）を表します。ここでは会う場所を言います。",
+            "ja_en": "ke expresses movement to a place. Here we say the place where we meet."
+          }
+        },
+        {
+          "text": "pada",
+          "meaning": {
+            "en": "pada = at, on (time); pukul 7 is the time, the lobby is a place.",
+            "ja": "pada＝～に（時間）。pukul 7 が時間で、ロビーは場所。",
+            "ja_en": "pada = at (time). pukul 7 is the time; the lobby is a place."
+          },
+          "why": {
+            "en": "Pada is for times (pada pukul 7). A lobby is a place, so di.",
+            "ja": "pada は時間（pada pukul 7）に使います。ロビーは場所なので di です。",
+            "ja_en": "pada is used for time. A lobby is a place, so di."
+          }
+        }
+      ],
+      "rule": {
+        "en": "di + the place where you meet or wait: jumpa di lobi. pada + a time: pada pukul 7.",
+        "ja": "di＋会う場所・待つ場所：jumpa di lobi。pada＋時間：pada pukul 7。",
+        "ja_en": "di + place where you meet / wait. pada + time."
+      }
+    },
+    {
+      "id": "ms-pre-32",
+      "type": "choose",
+      "band": 2,
+      "topic": "people",
+      "context": "Asking the receptionist at Midori Engineering, Shah Alam, for help",
+      "prompt": "Boleh tolong tunjuk jalan ___ tetamu dari Osaka ini?",
+      "options": [
+        {
+          "text": "kepada",
+          "meaning": {
+            "en": "kepada = to (a person); the guests receive the directions.",
+            "ja": "kepada＝（人）に。道案内を受けるのはお客様。",
+            "ja_en": "kepada = to (a person). The guests are the ones who receive the directions."
+          },
+          "why": {
+            "en": "The person who receives something takes kepada: tunjuk jalan kepada tetamu.",
+            "ja": "何かを受け取る人には kepada を使います：tunjuk jalan kepada tetamu。",
+            "ja_en": "For the person who receives something, use kepada."
+          }
+        },
+        {
+          "text": "ke",
+          "meaning": {
+            "en": "ke = to (direction); for places, and tetamu are people.",
+            "ja": "ke＝～へ（方向）。場所に使い、tetamu は人。",
+            "ja_en": "ke = to (direction). Used for places, and tetamu are people."
+          },
+          "why": {
+            "en": "Ke is for places (pergi ke Osaka). Guests are people, so kepada.",
+            "ja": "ke は場所（pergi ke Osaka）に使います。お客様は人なので kepada です。",
+            "ja_en": "ke is used for places. Guests are people, so kepada."
+          }
+        },
+        {
+          "text": "daripada",
+          "meaning": {
+            "en": "daripada = from (a person); the directions go to the guests, not from them.",
+            "ja": "daripada＝（人）から。道案内はお客様へ行き、お客様からではない。",
+            "ja_en": "daripada = from (a person). The directions go to the guests, not from them."
+          },
+          "why": {
+            "en": "Daripada means from a person. The guests receive the directions, so kepada.",
+            "ja": "daripada は「人から」です。道案内を受けるのはお客様なので kepada です。",
+            "ja_en": "daripada is 'from a person'. The guests receive the directions, so kepada."
+          }
+        },
+        {
+          "text": "di",
+          "meaning": {
+            "en": "di = at, in; for places, not the person who receives.",
+            "ja": "di＝～に・～で。場所に使い、受け取る人には使わない。",
+            "ja_en": "di = at / in. Used for places, not for the person who receives."
+          },
+          "why": {
+            "en": "Di marks where something is. A person who receives takes kepada.",
+            "ja": "di は物がある場所を表します。受け取る人には kepada を使います。",
+            "ja_en": "di expresses where something is. For a person who receives, use kepada."
+          }
+        }
+      ],
+      "rule": {
+        "en": "kepada + the person who receives: tunjuk jalan kepada, hantar kepada, beri kepada. ke + a place.",
+        "ja": "kepada＋受け取る人：tunjuk jalan kepada, hantar kepada, beri kepada。ke＋場所。",
+        "ja_en": "kepada + person who receives. ke + place."
+      }
+    },
+    {
+      "id": "ms-pre-33",
+      "type": "choose",
+      "band": 2,
+      "topic": "time",
+      "context": "Telling a new colleague about the panel clinic downstairs, Bangsar South",
+      "prompt": "Klinik panel di tingkat bawah tutup ___ hari Ahad.",
+      "options": [
+        {
+          "text": "pada",
+          "meaning": {
+            "en": "pada = at, on (time); days such as hari Ahad take pada.",
+            "ja": "pada＝～に（時間）。hari Ahad のような曜日には pada。",
+            "ja_en": "pada = at / on (time). Days like hari Ahad take pada."
+          },
+          "why": {
+            "en": "Days take pada: pada hari Ahad. Japanese に for a day is pada.",
+            "ja": "曜日には pada を使います：pada hari Ahad。曜日を表す「に」は pada です。",
+            "ja_en": "For days, use pada. The 'ni' for a day is pada."
+          }
+        },
+        {
+          "text": "di",
+          "meaning": {
+            "en": "di = at, in; for places such as di tingkat bawah, not days.",
+            "ja": "di＝～に・～で。di tingkat bawah のような場所に使い、曜日には使わない。",
+            "ja_en": "di = at / in. Used for places like di tingkat bawah, not days."
+          },
+          "why": {
+            "en": "Di is only for places, as in di tingkat bawah. A day takes pada.",
+            "ja": "di は di tingkat bawah のように場所だけに使います。曜日には pada です。",
+            "ja_en": "di is used only for places. For a day, it's pada."
+          }
+        },
+        {
+          "text": "kepada",
+          "meaning": {
+            "en": "kepada = to (a person); hari Ahad is a day, not a person.",
+            "ja": "kepada＝（人）に。hari Ahad は曜日で、人ではない。",
+            "ja_en": "kepada = to (a person). hari Ahad is a day, not a person."
+          },
+          "why": {
+            "en": "Kepada is for people who receive something, not for days.",
+            "ja": "kepada は何かを受け取る人に使います。曜日には使いません。",
+            "ja_en": "kepada is used for people who receive something. Not used for days."
+          }
+        }
+      ],
+      "rule": {
+        "en": "pada + a day or date: pada hari Ahad, pada 1 Mei. di + a place: di tingkat bawah.",
+        "ja": "pada＋曜日・日付：pada hari Ahad, pada 1 Mei。di＋場所：di tingkat bawah。",
+        "ja_en": "pada + day / date. di + place."
+      }
+    },
+    {
+      "id": "ms-pre-34",
+      "type": "fix",
+      "band": 2,
+      "topic": "time",
+      "context": "Holiday notice on the office door at Hoshizora Trading, Johor Bahru",
+      "sentence": "Pejabat kami tutup [di] 31 Ogos, Hari Kebangsaan.",
+      "options": [
+        {
+          "text": "pada",
+          "meaning": {
+            "en": "pada = at, on (time); dates such as 31 Ogos take pada.",
+            "ja": "pada＝～に（時間）。31 Ogos のような日付には pada。",
+            "ja_en": "pada = at / on (time). Dates like 31 Ogos take pada."
+          },
+          "why": {
+            "en": "Dates take pada: pada 31 Ogos. Di is only for places.",
+            "ja": "日付には pada を使います：pada 31 Ogos。di は場所だけに使います。",
+            "ja_en": "For dates, use pada. di is used only for places."
+          }
+        },
+        {
+          "text": "ke",
+          "meaning": {
+            "en": "ke = to (direction); not for a date.",
+            "ja": "ke＝～へ（方向）。日付には使わない。",
+            "ja_en": "ke = to (direction). Not used for a date."
+          },
+          "why": {
+            "en": "Ke shows movement to a place, not a date.",
+            "ja": "ke は場所への移動を表します。日付には使いません。",
+            "ja_en": "ke expresses movement to a place. Not used for a date."
+          }
+        },
+        {
+          "text": "kepada",
+          "meaning": {
+            "en": "kepada = to (a person); not for a date.",
+            "ja": "kepada＝（人）に。日付には使わない。",
+            "ja_en": "kepada = to (a person). Not used for a date."
+          },
+          "why": {
+            "en": "Kepada is for a person who receives something, not a date.",
+            "ja": "kepada は何かを受け取る人に使います。日付には使いません。",
+            "ja_en": "kepada is used for a person who receives something. Not for a date."
+          }
+        }
+      ],
+      "corrected": "Pejabat kami tutup pada 31 Ogos, Hari Kebangsaan.",
+      "rule": {
+        "en": "pada + a date, day or clock time: pada 31 Ogos, pada hari Jumaat, pada pukul 9. Japanese に for a date is pada, not di.",
+        "ja": "pada＋日付・曜日・時刻：pada 31 Ogos, pada hari Jumaat, pada pukul 9。日付を表す「に」は di ではなく pada です。",
+        "ja_en": "pada + date / day / clock time. The 'ni' that expresses a date is pada, not di."
+      }
+    },
+    {
+      "id": "ms-pre-35",
+      "type": "build",
+      "band": 2,
+      "topic": "place",
+      "context": "Telling a colleague how you get to the office this week",
+      "target": "Kami naik teksi dari hotel ke pejabat setiap pagi.",
+      "distractors": [
+        "daripada"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "dari + the place you start from, ke + where you go: dari hotel ke pejabat. daripada is for people.",
+        "ja": "dari＋出発する場所、ke＋行き先：dari hotel ke pejabat。daripada は人に使います。",
+        "ja_en": "dari + place you start from, ke + destination. daripada is used for people."
+      }
+    },
+    {
+      "id": "ms-pre-36",
+      "type": "choose",
+      "band": 3,
+      "topic": "people",
+      "context": "Arranging transport for a conference at a hotel in Putrajaya",
+      "prompt": "Bas kecil di pintu utama itu ___ tetamu VIP sahaja.",
+      "options": [
+        {
+          "text": "untuk",
+          "meaning": {
+            "en": "untuk = for; the guests the bus is meant for.",
+            "ja": "untuk＝～のために・～用。バスが用意されている相手。",
+            "ja_en": "untuk = for ~ / for use by. The guests the bus is prepared for."
+          },
+          "why": {
+            "en": "Who something is for takes untuk: bas untuk tetamu VIP.",
+            "ja": "何かが誰のためのものかには untuk を使います：bas untuk tetamu VIP。",
+            "ja_en": "For who something is for, use untuk."
+          }
+        },
+        {
+          "text": "kepada",
+          "meaning": {
+            "en": "kepada = to (a person); for someone who receives, not who something is for.",
+            "ja": "kepada＝（人）に。受け取る人に使い、「～用」には使わない。",
+            "ja_en": "kepada = to (a person). Used for someone who receives, not for who something is for."
+          },
+          "why": {
+            "en": "Kepada needs a verb of giving or sending (beri kepada). Here the bus is for the guests.",
+            "ja": "kepada には渡す・送る動詞（beri kepada）が必要です。ここではバスがお客様用です。",
+            "ja_en": "kepada needs a verb of giving / sending. Here the bus is for the guests."
+          }
+        },
+        {
+          "text": "pada",
+          "meaning": {
+            "en": "pada = at, on (time); not who something is for.",
+            "ja": "pada＝～に（時間）。誰のためかには使わない。",
+            "ja_en": "pada = at (time). Not used for who something is for."
+          },
+          "why": {
+            "en": "Pada is for times, or for something a person holds. It does not mean for.",
+            "ja": "pada は時間や、人が持っている物に使います。「～のために」の意味はありません。",
+            "ja_en": "pada is used for time, or for something a person holds. It doesn't mean 'for'."
+          }
+        },
+        {
+          "text": "oleh",
+          "meaning": {
+            "en": "oleh = by (agent); there is no di- verb or doer here.",
+            "ja": "oleh＝～によって（行為者）。ここには di- 動詞も行為者もない。",
+            "ja_en": "oleh = by (agent). There is no di- verb or doer here."
+          },
+          "why": {
+            "en": "Oleh names the doer after a di- verb. This sentence has no di- verb.",
+            "ja": "oleh は di- 動詞のあとで行為者を示します。この文に di- 動詞はありません。",
+            "ja_en": "oleh shows the doer after a di- verb. This sentence has no di- verb."
+          }
+        }
+      ],
+      "rule": {
+        "en": "untuk + who or what something is for: bas untuk tetamu VIP, bilik untuk pasukan jualan. kepada + who receives.",
+        "ja": "untuk＋誰・何のためのものか：bas untuk tetamu VIP, bilik untuk pasukan jualan。kepada＋受け取る人。",
+        "ja_en": "untuk + who / what something is for. kepada + who receives."
+      }
+    },
+    {
+      "id": "ms-pre-37",
+      "type": "choose",
+      "band": 3,
+      "topic": "time",
+      "context": "Instructions for a safety quiz at a factory in Senai",
+      "prompt": "Peserta perlu menjawab semua soalan ___ masa 30 minit.",
+      "options": [
+        {
+          "text": "dalam",
+          "meaning": {
+            "en": "dalam masa = within; 30 minutes at most.",
+            "ja": "dalam masa＝～以内に。最大 30 分。",
+            "ja_en": "dalam masa = within ~. 30 minutes at most."
+          },
+          "why": {
+            "en": "A length of time you must not go over takes dalam masa: dalam masa 30 minit.",
+            "ja": "超えてはいけない時間の長さには dalam masa を使います：dalam masa 30 minit。",
+            "ja_en": "For a length of time you must not exceed, use dalam masa."
+          }
+        },
+        {
+          "text": "pada",
+          "meaning": {
+            "en": "pada = at, on (time); for a point in time, not a length.",
+            "ja": "pada＝～に（時間）。時点に使い、時間の長さには使わない。",
+            "ja_en": "pada = at (time). Used for a point in time, not a length."
+          },
+          "why": {
+            "en": "Pada marks a point in time (pada pukul 3). Thirty minutes is a length of time.",
+            "ja": "pada は時点（pada pukul 3）を表します。30 分は時間の長さです。",
+            "ja_en": "pada expresses a point in time. 30 minutes is a length of time."
+          }
+        },
+        {
+          "text": "sejak",
+          "meaning": {
+            "en": "sejak = since; it needs a past start, not a length of time.",
+            "ja": "sejak＝～以来。過去の始まりが必要で、時間の長さには使わない。",
+            "ja_en": "sejak = since ~. Needs a past starting point, not a length of time."
+          },
+          "why": {
+            "en": "Sejak marks a past start that continues now (sejak tahun 2019), not a time limit.",
+            "ja": "sejak は今まで続く過去の始まり（sejak tahun 2019）を表します。時間の制限には使いません。",
+            "ja_en": "sejak expresses a past start continuing now. Not used for a time limit."
+          }
+        },
+        {
+          "text": "kepada",
+          "meaning": {
+            "en": "kepada = to (a person); not for time.",
+            "ja": "kepada＝（人）に。時間には使わない。",
+            "ja_en": "kepada = to (a person). Not used for time."
+          },
+          "why": {
+            "en": "Kepada is for people who receive something, never for time.",
+            "ja": "kepada は何かを受け取る人に使います。時間には使いません。",
+            "ja_en": "kepada is used for people who receive something. Never for time."
+          }
+        }
+      ],
+      "rule": {
+        "en": "dalam masa + a length of time = within: dalam masa 30 minit, dalam masa seminggu. pada + a point in time.",
+        "ja": "dalam masa＋時間の長さ＝～以内に：dalam masa 30 minit, dalam masa seminggu。pada＋時点。",
+        "ja_en": "dalam masa + length of time = within ~. pada + point in time."
+      }
+    },
+    {
+      "id": "ms-pre-38",
+      "type": "choose",
+      "band": 3,
+      "topic": "about",
+      "context": "Agenda note for Monday's meeting at Aozora Electronics, Penang",
+      "prompt": "Encik Lee akan memberi taklimat ___ peraturan keselamatan yang baharu.",
+      "options": [
+        {
+          "text": "tentang",
+          "meaning": {
+            "en": "tentang = about, concerning; taklimat tentang + the topic.",
+            "ja": "tentang＝～について。taklimat tentang＋話題。",
+            "ja_en": "tentang = about ~. taklimat tentang + topic."
+          },
+          "why": {
+            "en": "The topic of a briefing takes tentang: taklimat tentang peraturan keselamatan.",
+            "ja": "説明の話題には tentang を使います：taklimat tentang peraturan keselamatan。",
+            "ja_en": "For the topic of a briefing, use tentang."
+          }
+        },
+        {
+          "text": "kepada",
+          "meaning": {
+            "en": "kepada = to (a person); it names the audience, not the topic.",
+            "ja": "kepada＝（人）に。聞き手を示し、話題は示さない。",
+            "ja_en": "kepada = to (a person). Shows the audience, not the topic."
+          },
+          "why": {
+            "en": "Kepada names who hears the briefing (kepada semua kakitangan). Rules are the topic.",
+            "ja": "kepada は説明を聞く人（kepada semua kakitangan）を示します。規則は話題です。",
+            "ja_en": "kepada shows who hears the briefing. The rules are the topic."
+          }
+        },
+        {
+          "text": "oleh",
+          "meaning": {
+            "en": "oleh = by (agent); Encik Lee is already the doer, and there is no di- verb.",
+            "ja": "oleh＝～によって（行為者）。行為者はすでに Encik Lee で、di- 動詞もない。",
+            "ja_en": "oleh = by (agent). The doer is already Encik Lee, and there is no di- verb."
+          },
+          "why": {
+            "en": "Oleh names the doer after a di- verb. Here the sentence is active.",
+            "ja": "oleh は di- 動詞のあとで行為者を示します。この文は能動態です。",
+            "ja_en": "oleh shows the doer after a di- verb. This sentence is active."
+          }
+        },
+        {
+          "text": "terhadap",
+          "meaning": {
+            "en": "terhadap = towards, against; for attitudes or actions, not a topic.",
+            "ja": "terhadap＝～に対して。態度や行動に使い、話題には使わない。",
+            "ja_en": "terhadap = towards ~. Used for attitudes or actions, not a topic."
+          },
+          "why": {
+            "en": "Terhadap is for an attitude or action aimed at something. A briefing's topic takes tentang.",
+            "ja": "terhadap は何かに向けた態度や行動に使います。説明の話題には tentang です。",
+            "ja_en": "terhadap is used for attitudes or actions aimed at something. A briefing's topic takes tentang."
+          }
+        }
+      ],
+      "rule": {
+        "en": "tentang or mengenai + the topic: taklimat tentang, tanya tentang. kepada names the audience: taklimat kepada semua kakitangan.",
+        "ja": "tentang・mengenai＋話題：taklimat tentang, tanya tentang。kepada は聞き手を示します：taklimat kepada semua kakitangan。",
+        "ja_en": "tentang / mengenai + topic. kepada shows the audience."
+      }
+    },
+    {
+      "id": "ms-pre-39",
+      "type": "fix",
+      "band": 3,
+      "topic": "about",
+      "context": "Rule in the travel claims guide at Kenari Foods",
+      "sentence": "Semua tuntutan perjalanan mesti disahkan [daripada] ketua jabatan anda.",
+      "options": [
+        {
+          "text": "oleh",
+          "meaning": {
+            "en": "oleh = by (agent); it names the doer after a di- verb.",
+            "ja": "oleh＝～によって（行為者）。di- 動詞のあとで行為者を示す。",
+            "ja_en": "oleh = by (agent). Shows the doer after a di- verb."
+          },
+          "why": {
+            "en": "A di- passive names the doer with oleh: disahkan oleh ketua jabatan.",
+            "ja": "di- の受身では行為者を oleh で表します：disahkan oleh ketua jabatan。",
+            "ja_en": "In the di- passive, the doer is expressed with oleh."
+          }
+        },
+        {
+          "text": "dari",
+          "meaning": {
+            "en": "dari = from (places, times); not for the doer of an action.",
+            "ja": "dari＝（場所・時）から。行為者には使わない。",
+            "ja_en": "dari = from (place / time). Not used for the doer."
+          },
+          "why": {
+            "en": "Dari is for places and times. The doer of a di- verb takes oleh.",
+            "ja": "dari は場所や時に使います。di- 動詞の行為者には oleh を使います。",
+            "ja_en": "dari is used for places and time. For the doer of a di- verb, use oleh."
+          }
+        },
+        {
+          "text": "kepada",
+          "meaning": {
+            "en": "kepada = to (a person); the head of department is the doer, so oleh.",
+            "ja": "kepada＝（人）に。部長は行為者なので oleh。",
+            "ja_en": "kepada = to (a person). The department head is the doer, so oleh."
+          },
+          "why": {
+            "en": "Kepada is for someone who receives. The head approves the claims, so oleh.",
+            "ja": "kepada は受け取る人に使います。精算を承認するのは部長なので oleh です。",
+            "ja_en": "kepada is used for someone who receives. The head approves the claims, so oleh."
+          }
+        }
+      ],
+      "corrected": "Semua tuntutan perjalanan mesti disahkan oleh ketua jabatan anda.",
+      "rule": {
+        "en": "di- verb + oleh + the doer: disahkan oleh, disemak oleh. Japanese から for the doer is oleh, not daripada.",
+        "ja": "di- 動詞＋oleh＋行為者：disahkan oleh, disemak oleh。行為者を表す「から」は daripada ではなく oleh です。",
+        "ja_en": "di- verb + oleh + doer. The 'kara' that expresses the doer is oleh, not daripada."
+      }
+    },
+    {
+      "id": "ms-pre-40",
+      "type": "build",
+      "band": 3,
+      "topic": "time",
+      "context": "Notice at a customer service centre in Ipoh",
+      "target": "Kaunter khidmat pelanggan dibuka dari pukul 9 pagi hingga pukul 5 petang.",
+      "distractors": [
+        "daripada"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "dari + the start time ... hingga + the end time: dari pukul 9 hingga pukul 5. daripada is for people, not times.",
+        "ja": "dari＋始まりの時刻 … hingga＋終わりの時刻：dari pukul 9 hingga pukul 5。daripada は人に使い、時には使いません。",
+        "ja_en": "dari + start time ... hingga + end time. daripada is used for people, not time."
+      }
+    },
+    {
+      "id": "ms-pre-41",
+      "type": "choose",
+      "band": 4,
+      "topic": "people",
+      "context": "Update to a client on a shipment held at Port Klang",
+      "prompt": "Kami masih menunggu maklum balas ___ Jabatan Kastam tentang penghantaran itu.",
+      "options": [
+        {
+          "text": "daripada",
+          "meaning": {
+            "en": "daripada = from (an organisation); the customs department sends the feedback.",
+            "ja": "daripada＝（組織）から。フィードバックを送るのは税関。",
+            "ja_en": "daripada = from (an organisation). The customs department sends the feedback."
+          },
+          "why": {
+            "en": "Feedback from an organisation takes daripada: maklum balas daripada Jabatan Kastam.",
+            "ja": "組織からのフィードバックには daripada を使います：maklum balas daripada Jabatan Kastam。",
+            "ja_en": "For feedback from an organisation, use daripada."
+          }
+        },
+        {
+          "text": "dari",
+          "meaning": {
+            "en": "dari = from (places, times); Jabatan Kastam is an organisation.",
+            "ja": "dari＝（場所・時）から。Jabatan Kastam は組織。",
+            "ja_en": "dari = from (place / time). Jabatan Kastam is an organisation."
+          },
+          "why": {
+            "en": "In standard Malay, dari is for places and times; organisations take daripada.",
+            "ja": "標準マレー語では dari は場所と時に使い、組織には daripada を使います。",
+            "ja_en": "In standard Malay, dari is for places and time. Organisations take daripada."
+          }
+        },
+        {
+          "text": "oleh",
+          "meaning": {
+            "en": "oleh = by (agent), after a di- verb; menunggu is active.",
+            "ja": "oleh＝～によって（行為者）、di- 動詞のあと。menunggu は能動。",
+            "ja_en": "oleh = by (agent), after a di- verb. menunggu is active."
+          },
+          "why": {
+            "en": "Oleh names the doer of a di- verb. Here the feedback simply comes from the department.",
+            "ja": "oleh は di- 動詞の行為者を示します。ここではフィードバックが税関から来るだけです。",
+            "ja_en": "oleh shows the doer of a di- verb. Here the feedback simply comes from the department."
+          }
+        },
+        {
+          "text": "kepada",
+          "meaning": {
+            "en": "kepada = to (a person); the feedback comes from the department, not to it.",
+            "ja": "kepada＝（人）に。フィードバックは税関から来るもので、税関へではない。",
+            "ja_en": "kepada = to (a person). The feedback comes from the department, not to it."
+          },
+          "why": {
+            "en": "Kepada marks who receives. Here the department is the source, so daripada.",
+            "ja": "kepada は受け取る側を示します。ここでは税関が送り手なので daripada です。",
+            "ja_en": "kepada shows who receives. Here the department is the sender, so daripada."
+          }
+        }
+      ],
+      "rule": {
+        "en": "daripada + a person or organisation something comes from: maklum balas daripada Jabatan Kastam. dari only for places and times.",
+        "ja": "daripada＋物事の出どころとなる人・組織：maklum balas daripada Jabatan Kastam。dari は場所と時だけ。",
+        "ja_en": "daripada + person / organisation something comes from. dari only for places and time."
+      }
+    },
+    {
+      "id": "ms-pre-42",
+      "type": "choose",
+      "band": 4,
+      "topic": "people",
+      "context": "Reply to a distributor asking about delivery dates",
+      "prompt": "Tarikh penghantaran bergantung ___ jumlah stok di gudang kami.",
+      "options": [
+        {
+          "text": "kepada",
+          "meaning": {
+            "en": "bergantung kepada = depends on; a fixed pair.",
+            "ja": "bergantung kepada＝～による・～次第。決まった組み合わせ。",
+            "ja_en": "bergantung kepada = depends on ~. A fixed combination."
+          },
+          "why": {
+            "en": "Bergantung takes kepada (or pada): bergantung kepada jumlah stok.",
+            "ja": "bergantung は kepada（または pada）をとります：bergantung kepada jumlah stok。",
+            "ja_en": "bergantung takes kepada (or pada)."
+          }
+        },
+        {
+          "text": "dengan",
+          "meaning": {
+            "en": "bergantung dengan = not used; dengan means with.",
+            "ja": "bergantung dengan＝使わない。dengan は「～と」。",
+            "ja_en": "bergantung dengan = not used. dengan means 'with'."
+          },
+          "why": {
+            "en": "Dengan means with. The fixed phrase is bergantung kepada.",
+            "ja": "dengan は「～と」です。決まった言い方は bergantung kepada です。",
+            "ja_en": "dengan is 'with'. The fixed expression is bergantung kepada."
+          }
+        },
+        {
+          "text": "untuk",
+          "meaning": {
+            "en": "bergantung untuk = not used; untuk means for.",
+            "ja": "bergantung untuk＝使わない。untuk は「～のために」。",
+            "ja_en": "bergantung untuk = not used. untuk means 'for'."
+          },
+          "why": {
+            "en": "Untuk means for. Bergantung takes kepada or pada.",
+            "ja": "untuk は「～のために」です。bergantung には kepada か pada です。",
+            "ja_en": "untuk is 'for'. bergantung takes kepada or pada."
+          }
+        },
+        {
+          "text": "terhadap",
+          "meaning": {
+            "en": "bergantung terhadap = not used; terhadap is for attitudes or actions towards something.",
+            "ja": "bergantung terhadap＝使わない。terhadap は何かに対する態度や行動に使う。",
+            "ja_en": "bergantung terhadap = not used. terhadap is for attitudes or actions towards something."
+          },
+          "why": {
+            "en": "Terhadap is for attitudes or actions aimed at something. Bergantung takes kepada.",
+            "ja": "terhadap は何かに向けた態度や行動に使います。bergantung には kepada です。",
+            "ja_en": "terhadap is used for attitudes or actions aimed at something. bergantung takes kepada."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Some words take a fixed preposition: bergantung kepada (or pada), tertakluk kepada, selaras dengan. Learn them as pairs.",
+        "ja": "決まった前置詞をとる語があります：bergantung kepada（または pada）, tertakluk kepada, selaras dengan。組み合わせで覚えましょう。",
+        "ja_en": "Some words take a fixed preposition. Let's memorise them as combinations."
+      }
+    },
+    {
+      "id": "ms-pre-43",
+      "type": "choose",
+      "band": 4,
+      "topic": "about",
+      "context": "Footnote on an invoice from Tsubame Components",
+      "prompt": "Sebarang pertanyaan ___ invois ini boleh dikemukakan kepada bahagian kewangan.",
+      "options": [
+        {
+          "text": "mengenai",
+          "meaning": {
+            "en": "mengenai = about, concerning; formal, suits a note on an invoice.",
+            "ja": "mengenai＝～について・～に関して。あらたまった語で、請求書の注記に合う。",
+            "ja_en": "mengenai = about / concerning ~. A formal word that suits a note on an invoice."
+          },
+          "why": {
+            "en": "The topic of a question takes mengenai or tentang; mengenai suits formal writing.",
+            "ja": "質問の話題には mengenai か tentang を使います。書き言葉には mengenai が合います。",
+            "ja_en": "For the topic of a question, use mengenai or tentang. mengenai suits written language."
+          }
+        },
+        {
+          "text": "oleh",
+          "meaning": {
+            "en": "oleh = by (agent); an invoice cannot be the doer of a question.",
+            "ja": "oleh＝～によって（行為者）。請求書は質問の行為者になれない。",
+            "ja_en": "oleh = by (agent). An invoice can't be the doer of a question."
+          },
+          "why": {
+            "en": "Oleh names the doer of a di- verb. The invoice is the topic of the questions.",
+            "ja": "oleh は di- 動詞の行為者を示します。請求書は質問の話題です。",
+            "ja_en": "oleh shows the doer of a di- verb. The invoice is the topic of the questions."
+          }
+        },
+        {
+          "text": "terhadap",
+          "meaning": {
+            "en": "terhadap = towards, against; for attitudes or actions, not a topic.",
+            "ja": "terhadap＝～に対して。態度や行動に使い、話題には使わない。",
+            "ja_en": "terhadap = towards ~. Used for attitudes or actions, not a topic."
+          },
+          "why": {
+            "en": "Terhadap is for an attitude or action aimed at something, such as aduan terhadap. A question's topic takes mengenai.",
+            "ja": "terhadap は aduan terhadap のように何かに向けた態度や行動に使います。質問の話題には mengenai です。",
+            "ja_en": "terhadap is used for attitudes or actions aimed at something. A question's topic takes mengenai."
+          }
+        },
+        {
+          "text": "kepada",
+          "meaning": {
+            "en": "kepada = to (a person); the invoice is the topic, not who receives.",
+            "ja": "kepada＝（人）に。請求書は話題で、受け取る人ではない。",
+            "ja_en": "kepada = to (a person). The invoice is the topic, not who receives."
+          },
+          "why": {
+            "en": "Kepada names who receives, as in kepada bahagian kewangan later in the sentence.",
+            "ja": "kepada は文の後半の kepada bahagian kewangan のように受け取る側を示します。",
+            "ja_en": "kepada shows who receives, like kepada bahagian kewangan later in the sentence."
+          }
+        }
+      ],
+      "rule": {
+        "en": "mengenai or tentang + the topic: pertanyaan mengenai invois ini. mengenai is the usual choice in formal notices.",
+        "ja": "mengenai・tentang＋話題：pertanyaan mengenai invois ini。あらたまったお知らせでは mengenai がふつうです。",
+        "ja_en": "mengenai / tentang + topic. In formal notices, mengenai is usual."
+      }
+    },
+    {
+      "id": "ms-pre-44",
+      "type": "fix",
+      "band": 4,
+      "topic": "place",
+      "context": "Plan for a supplier visit, Johor",
+      "sentence": "Pasukan kami akan melawat [ke] kilang pembekal di Senai minggu depan.",
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "no preposition = melawat takes the place directly; delete ke.",
+            "ja": "no preposition＝melawat は場所を直接とる。ke を消す。",
+            "ja_en": "no preposition = melawat takes the place directly. Delete ke."
+          },
+          "why": {
+            "en": "Melawat already means visit, so it takes the place directly. Pergi ke kilang pembekal is also right.",
+            "ja": "melawat はすでに「～を訪問する」という意味なので、場所を直接とります。pergi ke kilang pembekal も正しい形です。",
+            "ja_en": "melawat already means 'visit ~', so it takes the place directly. pergi ke kilang pembekal is also a correct form."
+          }
+        },
+        {
+          "text": "di",
+          "meaning": {
+            "en": "melawat di = wrong; di marks where something is, and melawat needs no preposition.",
+            "ja": "melawat di＝誤り。di は物がある場所を表し、melawat に前置詞はいらない。",
+            "ja_en": "melawat di = wrong. di expresses where something is, and melawat doesn't need a preposition."
+          },
+          "why": {
+            "en": "Di is for where something is, as in di Senai. Melawat takes the factory directly.",
+            "ja": "di は di Senai のように物がある場所に使います。melawat は工場を直接とります。",
+            "ja_en": "di is used for where something is. melawat takes the factory directly."
+          }
+        },
+        {
+          "text": "dari",
+          "meaning": {
+            "en": "melawat dari = wrong; dari marks a starting point, not the place you visit.",
+            "ja": "melawat dari＝誤り。dari は出発点を表し、訪問先は表さない。",
+            "ja_en": "melawat dari = wrong. dari expresses a starting point, not the place you visit."
+          },
+          "why": {
+            "en": "Dari marks where you start. The factory is the place you visit, with no preposition.",
+            "ja": "dari は出発点を表します。工場は訪問先なので、前置詞はいりません。",
+            "ja_en": "dari expresses where you start. The factory is the place you visit, so no preposition."
+          }
+        }
+      ],
+      "corrected": "Pasukan kami akan melawat kilang pembekal di Senai minggu depan.",
+      "rule": {
+        "en": "Verbs such as melawat, memasuki and menghadiri take the place directly: melawat kilang, memasuki bilik. ke follows pergi, datang and masuk.",
+        "ja": "melawat, memasuki, menghadiri のような動詞は場所を直接とります：melawat kilang, memasuki bilik。ke は pergi, datang, masuk のあとに使います。日本語の「～に行く」の「に」は訳しません。",
+        "ja_en": "Verbs like melawat, memasuki, menghadiri take the place directly. ke is used after pergi, datang, masuk. Don't translate the 'ni' of 'ni iku'."
+      }
+    },
+    {
+      "id": "ms-pre-45",
+      "type": "build",
+      "band": 4,
+      "topic": "people",
+      "context": "Customer notice from Seri Mas Logistics after a delay",
+      "target": "Kami memohon maaf kepada semua pelanggan atas kelewatan penghantaran.",
+      "distractors": [
+        "dengan"
+      ],
+      "direction": "back",
+      "rule": {
+        "en": "memohon maaf + kepada + the person you apologise to, atas + the reason: memohon maaf kepada pelanggan atas kelewatan.",
+        "ja": "memohon maaf＋kepada＋謝る相手、atas＋理由：memohon maaf kepada pelanggan atas kelewatan。",
+        "ja_en": "memohon maaf + kepada + person you apologise to, atas + reason."
+      }
     }
   ]
 }

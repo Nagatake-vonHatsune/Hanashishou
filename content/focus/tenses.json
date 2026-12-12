@@ -1618,6 +1618,795 @@
     "ja_en": "Future continuous: will be + -ing for something continuing over a future period. In British spelling, l is doubled: travelling.",
     "ms": "Future continuous: will be + -ing untuk sesuatu yang berlaku sepanjang tempoh masa depan. Ejaan British menggandakan l: travelling."
    }
+  },
+  {
+   "id": "ten-31",
+   "type": "choose",
+   "band": 2,
+   "topic": "pp_ps",
+   "context": "Preparing for a client visit at Hoshizora Trading, Johor Bahru",
+   "prompt": "Mei Ling ___ the meeting room two hours ago, so it's ready for the visitors.",
+   "options": [
+    {
+     "text": "booked",
+     "meaning": {
+      "en": "booked = reserved (past simple); 'two hours ago' is a finished time.",
+      "ja": "booked ＝ 予約した（過去形）。two hours ago は終わった時。",
+      "ja_en": "booked = reserved (past tense). two hours ago is a finished time.",
+      "ms": "booked = menempah (past simple); 'two hours ago' ialah masa yang sudah tamat."
+     },
+     "why": {
+      "en": "\"Two hours ago\" is a finished time, so the past simple fits, even though the room is ready now.",
+      "ja": "two hours ago は終わった時なので、今準備ができていても過去形を使います。",
+      "ja_en": "Since two hours ago is a finished time, use the past tense even though it is ready now.",
+      "ms": "\"Two hours ago\" ialah masa yang sudah tamat, jadi past simple sesuai, walaupun bilik itu sudah sedia sekarang."
+     }
+    },
+    {
+     "text": "has booked",
+     "meaning": {
+      "en": "has booked = done, with a result now; it can't go with 'ago'.",
+      "ja": "has booked ＝ 済んでいて今に結果がある。ago とは使えない。",
+      "ja_en": "has booked = done with a result now. Can't be used with ago.",
+      "ms": "has booked = sudah dibuat, dengan hasil sekarang; ia tidak boleh digunakan dengan 'ago'."
+     },
+     "why": {
+      "en": "The present perfect does not go with \"ago\", which always points to a finished time.",
+      "ja": "現在完了形は ago とはいっしょに使いません。ago はいつも終わった時を指します。",
+      "ja_en": "The present perfect is not used with ago. ago always points to a finished time.",
+      "ms": "Present perfect tidak digunakan bersama \"ago\", yang sentiasa merujuk kepada masa yang sudah tamat."
+     }
+    },
+    {
+     "text": "books",
+     "meaning": {
+      "en": "books = a habit (she books it every week); not one past booking.",
+      "ja": "books ＝ 習慣（毎週予約する）。過去の1回の予約ではない。",
+      "ja_en": "books = a habit (reserves every week). Not one past reservation.",
+      "ms": "books = tabiat (she books it every week); bukan satu tempahan pada masa lampau."
+     },
+     "why": {
+      "en": "The present simple is for habits, not for one booking two hours ago.",
+      "ja": "現在形は習慣に使います。2時間前の一回の予約には使いません。",
+      "ja_en": "The present tense is for habits. It is not used for one booking two hours ago.",
+      "ms": "Present simple untuk tabiat, bukan untuk satu tempahan dua jam yang lalu."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Ago always points to a finished time, so it takes the past simple, even when the result is still there now.",
+    "ja": "ago はいつも終わった時を指すので、今も結果が残っていても過去形を使います。",
+    "ja_en": "Because ago always points to a finished time, use the past tense even if the result still remains now.",
+    "ms": "Ago sentiasa merujuk kepada masa yang sudah tamat, jadi ia menggunakan past simple, walaupun hasilnya masih ada sekarang."
+   }
+  },
+  {
+   "id": "ten-32",
+   "type": "choose",
+   "band": 2,
+   "topic": "plans",
+   "context": "Packing samples for a trade fair at Kenari Foods, Shah Alam",
+   "prompt": "A: These boxes are too heavy for one person.\nB: Wait, ___ you carry them to the van.",
+   "options": [
+    {
+     "text": "I'll help",
+     "meaning": {
+      "en": "I'll help = an offer you make now; 'will' fits offers decided on the spot.",
+      "ja": "I'll help ＝ その場でする申し出。その場で決めた申し出には will。",
+      "ja_en": "I'll help = an offer made on the spot. will for offers decided on the spot.",
+      "ms": "I'll help = tawaran yang anda buat sekarang; 'will' sesuai untuk tawaran yang diputuskan pada saat itu."
+     },
+     "why": {
+      "en": "You see the problem and offer at the moment of speaking: will.",
+      "ja": "その場で困っている様子を見て申し出ているので will です。",
+      "ja_en": "Because you see them in trouble on the spot and offer, it is will.",
+      "ms": "Anda nampak masalah itu dan menawarkan bantuan semasa bercakap: will."
+     }
+    },
+    {
+     "text": "I help",
+     "meaning": {
+      "en": "I help = a habit (I help every Monday); not an offer for right now.",
+      "ja": "I help ＝ 習慣（毎週月曜に手伝う）。今すぐの申し出ではない。",
+      "ja_en": "I help = a habit (help every Monday). Not an offer for right now.",
+      "ms": "I help = tabiat (I help every Monday); bukan tawaran untuk sekarang juga."
+     },
+     "why": {
+      "en": "The present simple is for habits, so it does not work as an offer.",
+      "ja": "現在形は習慣を表すので、申し出にはなりません。",
+      "ja_en": "Since the present tense shows habits, it doesn't become an offer.",
+      "ms": "Present simple untuk tabiat, jadi ia tidak boleh menjadi tawaran."
+     }
+    },
+    {
+     "text": "I'm helping",
+     "meaning": {
+      "en": "I'm helping = already in progress, or arranged; but you're offering now.",
+      "ja": "I'm helping ＝ すでに進行中、または手配ずみ。でもここは今の申し出。",
+      "ja_en": "I'm helping = already in progress, or arranged. But here it's an offer now.",
+      "ms": "I'm helping = sudah sedang berlaku, atau sudah diatur; tetapi anda menawarkan bantuan sekarang."
+     },
+     "why": {
+      "en": "The present continuous is for things in progress or already arranged, not a new offer.",
+      "ja": "現在進行形は進行中のことや手配ずみの予定に使います。今思いついた申し出には使いません。",
+      "ja_en": "The present continuous is for things in progress or plans already arranged. It is not used for an offer you just thought of.",
+      "ms": "Present continuous untuk perkara yang sedang berlaku atau sudah diatur, bukan tawaran baharu."
+     }
+    }
+   ],
+   "rule": {
+    "en": "An offer you decide on while you speak takes will ('ll): I'll help you.",
+    "ja": "話しながらその場で決めた申し出には will（'ll）を使います：I'll help you.",
+    "ja_en": "For an offer decided on the spot while talking, use will ('ll): I'll help you.",
+    "ms": "Tawaran yang anda putuskan semasa bercakap menggunakan will ('ll): I'll help you."
+   }
+  },
+  {
+   "id": "ten-33",
+   "type": "choose",
+   "band": 2,
+   "topic": "plans",
+   "context": "Checking the calendar with a colleague at Midori Engineering, Kulim",
+   "prompt": "Encik Faisal ___ the new interns at 9 a.m. tomorrow. It's already in his calendar.",
+   "options": [
+    {
+     "text": "is meeting",
+     "meaning": {
+      "en": "is meeting = an arranged appointment with a time; the present continuous fits.",
+      "ja": "is meeting ＝ 時間の決まった約束。現在進行形が合う。",
+      "ja_en": "is meeting = an appointment with a fixed time. The present progressive fits.",
+      "ms": "is meeting = temu janji yang sudah diatur dengan masa tertentu; present continuous sesuai."
+     },
+     "why": {
+      "en": "An appointment with a time, already in the calendar: present continuous.",
+      "ja": "時間が決まっていて、もう予定表に入っている約束なので現在進行形です。",
+      "ja_en": "Because it is an appointment with a fixed time and already in the schedule, it is the present continuous.",
+      "ms": "Temu janji yang sudah tetap masanya dan sudah ada dalam kalendar: present continuous."
+     }
+    },
+    {
+     "text": "has met",
+     "meaning": {
+      "en": "has met = already happened, with a result now; wrong with 'tomorrow'.",
+      "ja": "has met ＝ もう会った（今に結果がある）。tomorrow とは合わない。",
+      "ja_en": "has met = already met (result now). Doesn't match tomorrow.",
+      "ms": "has met = sudah berlaku, dengan hasil sekarang; salah dengan 'tomorrow'."
+     },
+     "why": {
+      "en": "The present perfect is about the past up to now, but the meeting is tomorrow.",
+      "ja": "現在完了形は過去から今までのことです。会うのは明日です。",
+      "ja_en": "The present perfect is about from the past until now. The meeting is tomorrow.",
+      "ms": "Present perfect tentang masa lampau hingga sekarang, tetapi pertemuan itu esok."
+     }
+    },
+    {
+     "text": "would be meeting",
+     "meaning": {
+      "en": "would be meeting = imagined or reported; not an appointment in the calendar.",
+      "ja": "would be meeting ＝ 仮定や伝聞。予定表にある約束ではない。",
+      "ja_en": "would be meeting = supposition or hearsay. Not an appointment in the schedule.",
+      "ms": "would be meeting = dibayangkan atau dilaporkan; bukan temu janji dalam kalendar."
+     },
+     "why": {
+      "en": "Would makes it sound imagined or reported, but the meeting is really in his calendar.",
+      "ja": "would を使うと想像や伝聞のように聞こえます。この約束は実際に予定表に入っています。",
+      "ja_en": "Using would makes it sound like imagination or hearsay. This appointment is actually in the schedule.",
+      "ms": "Would membuatkan ia kedengaran seperti dibayangkan atau dilaporkan, tetapi pertemuan itu memang ada dalam kalendarnya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "An arrangement already fixed (a time, a place, people) takes the present continuous: He's meeting them at 9.",
+    "ja": "時間・場所・相手が決まっている予定には現在進行形を使います：He's meeting them at 9.",
+    "ja_en": "For a plan whose time, place and people are decided, use the present continuous: He's meeting them at 9.",
+    "ms": "Aturan yang sudah tetap (masa, tempat, orang) menggunakan present continuous: He's meeting them at 9."
+   }
+  },
+  {
+   "id": "ten-34",
+   "type": "fix",
+   "band": 2,
+   "topic": "pp_ps",
+   "context": "Reply to the building manager in Petaling Jaya",
+   "sentence": "The technician [has repaired] the air-conditioner in our meeting room on Monday.",
+   "options": [
+    {
+     "text": "repaired",
+     "meaning": {
+      "en": "repaired = fixed (past simple); right with 'on Monday', a finished time.",
+      "ja": "repaired ＝ 修理した（過去形）。終わった時の on Monday に合う。",
+      "ja_en": "repaired = repaired (past tense). Fits on Monday, a finished time.",
+      "ms": "repaired = membaiki (past simple); betul dengan 'on Monday', masa yang sudah tamat."
+     },
+     "why": {
+      "en": "\"On Monday\" names a finished time, so use the past simple.",
+      "ja": "on Monday は終わった時を指すので、過去形にします。",
+      "ja_en": "Since on Monday points to a finished time, make it the past tense.",
+      "ms": "\"On Monday\" menyebut masa yang sudah tamat, jadi gunakan past simple."
+     }
+    },
+    {
+     "text": "was repairing",
+     "meaning": {
+      "en": "was repairing = in the middle of repairing then; it doesn't say the job was done.",
+      "ja": "was repairing ＝ その時修理の途中。修理が終わったことは言っていない。",
+      "ja_en": "was repairing = in the middle of repairing then. It doesn't say the repair finished.",
+      "ms": "was repairing = sedang membaiki pada masa itu; ia tidak menyatakan kerja itu sudah siap."
+     },
+     "why": {
+      "en": "The past continuous is for something in progress at a past moment, not a finished repair.",
+      "ja": "過去進行形は過去のある時点で進行中だったことに使います。終わった修理の話には合いません。",
+      "ja_en": "The past continuous is used for something in progress at a past point. It doesn't fit a story of a finished repair.",
+      "ms": "Past continuous untuk sesuatu yang sedang berlaku pada satu masa lampau, bukan kerja baiki yang sudah siap."
+     }
+    },
+    {
+     "text": "repairs",
+     "meaning": {
+      "en": "repairs = a habit (he repairs it every month); not one past repair.",
+      "ja": "repairs ＝ 習慣（毎月修理する）。過去の1回の修理ではない。",
+      "ja_en": "repairs = a habit (repairs every month). Not one past repair.",
+      "ms": "repairs = tabiat (he repairs it every month); bukan satu kerja baiki pada masa lampau."
+     },
+     "why": {
+      "en": "The present simple is for habits, not for one repair on Monday.",
+      "ja": "現在形は習慣に使います。月曜日の一回の修理には使いません。",
+      "ja_en": "The present tense is for habits. It is not used for one repair on Monday.",
+      "ms": "Present simple untuk tabiat, bukan untuk satu kerja baiki pada hari Isnin."
+     }
+    }
+   ],
+   "corrected": "The technician repaired the air-conditioner in our meeting room on Monday.",
+   "rule": {
+    "en": "A finished time (yesterday, last week, in 2023) needs the past simple. With no finished time and a result now, use the present perfect.",
+    "ja": "終わった時（yesterday, last week, in 2023）には過去形を使います。時を言わず、今に結果があるときは現在完了形です。",
+    "ja_en": "For a finished time (yesterday, last week, in 2023), use the past tense. When you don't say the time and there is a result now, it is the present perfect.",
+    "ms": "Masa yang sudah tamat (yesterday, last week, in 2023) memerlukan past simple. Tanpa masa yang tamat dan ada hasil sekarang, gunakan present perfect."
+   }
+  },
+  {
+   "id": "ten-35",
+   "type": "build",
+   "band": 2,
+   "topic": "report",
+   "context": "Explaining to your manager why you were late",
+   "target": "While I was driving to Klang, my car broke down.",
+   "distractors": [
+    "drove"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "While + the action in progress (past continuous); the short event that cuts in is past simple.",
+    "ja": "while の後は進行中の動作（過去進行形）、割り込む短い出来事は過去形です。",
+    "ja_en": "After while comes the action in progress (past continuous); the short event that cuts in is past tense.",
+    "ms": "While + tindakan yang sedang berlaku (past continuous); peristiwa pendek yang mengganggu dalam past simple."
+   }
+  },
+  {
+   "id": "ten-36",
+   "type": "choose",
+   "band": 3,
+   "topic": "pp_ps",
+   "context": "Monthly sales meeting at Mutiara Digital, Cyberjaya",
+   "prompt": "We ___ forty new orders so far this week, which is a record for us.",
+   "options": [
+    {
+     "text": "have received",
+     "meaning": {
+      "en": "have received = got so far; 'so far this week' is a period not over.",
+      "ja": "have received ＝ これまでに受けた。so far this week はまだ終わっていない期間。",
+      "ja_en": "have received = received up to now. so far this week is a period not yet over.",
+      "ms": "have received = diterima setakat ini; 'so far this week' ialah tempoh yang belum tamat."
+     },
+     "why": {
+      "en": "A total so far in a period that is not over: present perfect.",
+      "ja": "まだ終わっていない期間のこれまでの合計なので、現在完了形です。",
+      "ja_en": "Because it is the total so far in a period not yet over, it is the present perfect.",
+      "ms": "Jumlah setakat ini dalam tempoh yang belum tamat: present perfect."
+     }
+    },
+    {
+     "text": "were receiving",
+     "meaning": {
+      "en": "were receiving = in progress at a past moment; it can't give a total so far.",
+      "ja": "were receiving ＝ 過去のある時点で進行中。これまでの合計は言えない。",
+      "ja_en": "were receiving = in progress at a past point. Can't state a total so far.",
+      "ms": "were receiving = sedang berlaku pada satu masa lampau; ia tidak boleh memberi jumlah setakat ini."
+     },
+     "why": {
+      "en": "The past continuous is for an action in progress then, not a count up to now.",
+      "ja": "過去進行形はその時進行中だった動作に使います。今までの数を数えるのには使いません。",
+      "ja_en": "The past continuous is used for an action in progress at that time. It is not used for counting up to now.",
+      "ms": "Past continuous untuk tindakan yang sedang berlaku pada masa itu, bukan kiraan hingga sekarang."
+     }
+    },
+    {
+     "text": "receive",
+     "meaning": {
+      "en": "receive = a habit or general fact; it can't count orders up to now.",
+      "ja": "receive ＝ 習慣や一般的な事実。今までの注文数は数えられない。",
+      "ja_en": "receive = a habit or general fact. Can't count orders up to now.",
+      "ms": "receive = tabiat atau fakta umum; ia tidak boleh mengira pesanan hingga sekarang."
+     },
+     "why": {
+      "en": "The present simple is for habits, not for how many you have had so far.",
+      "ja": "現在形は習慣に使います。これまでにいくつあったかを言うのには使いません。",
+      "ja_en": "The present tense is for habits. It is not used to say how many there have been so far.",
+      "ms": "Present simple untuk tabiat, bukan untuk berapa banyak yang anda terima setakat ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A total so far in a period that is not over (this year, this month, so far) takes the present perfect.",
+    "ja": "終わっていない期間（this year, this month, so far）のこれまでの合計には現在完了形を使います。",
+    "ja_en": "For a total so far in a period that hasn't ended (this year, this month, so far), use the present perfect.",
+    "ms": "Jumlah setakat ini dalam tempoh yang belum tamat (this year, this month, so far) menggunakan present perfect."
+   }
+  },
+  {
+   "id": "ten-37",
+   "type": "choose",
+   "band": 3,
+   "topic": "plans",
+   "context": "Driving to a client meeting in Bangsar with a colleague",
+   "prompt": "Look at this traffic on the Federal Highway. We ___ late for the meeting.",
+   "options": [
+    {
+     "text": "are going to be",
+     "meaning": {
+      "en": "are going to be = a prediction from what you see now (the traffic).",
+      "ja": "are going to be ＝ 今見えていること（渋滞）からの予測。",
+      "ja_en": "are going to be = a prediction from what you can see now (the traffic jam).",
+      "ms": "are going to be = ramalan berdasarkan apa yang anda nampak sekarang (kesesakan lalu lintas)."
+     },
+     "why": {
+      "en": "You can see the evidence right now, so predict with be going to.",
+      "ja": "根拠が今目の前に見えているので、be going to で予測します。",
+      "ja_en": "Because the evidence is visible in front of you now, predict with be going to.",
+      "ms": "Anda boleh nampak buktinya sekarang, jadi buat ramalan dengan be going to."
+     }
+    },
+    {
+     "text": "were going to be",
+     "meaning": {
+      "en": "were going to be = a past prediction; the traffic is in front of you now.",
+      "ja": "were going to be ＝ 過去の予測。渋滞は今目の前にある。",
+      "ja_en": "were going to be = a past prediction. The traffic jam is in front of you now.",
+      "ms": "were going to be = ramalan pada masa lampau; kesesakan itu ada di depan anda sekarang."
+     },
+     "why": {
+      "en": "Were going to looks back at a past plan or prediction, but you are predicting now.",
+      "ja": "were going to は過去の予定や予測を振り返る形です。ここでは今予測しています。",
+      "ja_en": "were going to is a form looking back on a past plan or prediction. Here you are predicting now.",
+      "ms": "Were going to melihat kembali rancangan atau ramalan lampau, tetapi anda membuat ramalan sekarang."
+     }
+    },
+    {
+     "text": "are being",
+     "meaning": {
+      "en": "are being = behaving a certain way now (you are being rude); not a prediction.",
+      "ja": "are being ＝ 今一時的にそうふるまっている（you are being rude）。予測ではない。",
+      "ja_en": "are being = behaving that way temporarily now (you are being rude). Not a prediction.",
+      "ms": "are being = berkelakuan begitu sekarang (you are being rude); bukan ramalan."
+     },
+     "why": {
+      "en": "Are being describes how someone is behaving at the moment; it cannot predict the future.",
+      "ja": "are being は今の一時的なふるまいを表します。未来の予測はできません。",
+      "ja_en": "are being expresses temporary behaviour now. It cannot predict the future.",
+      "ms": "Are being menerangkan kelakuan seseorang pada masa ini; ia tidak boleh meramal masa depan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A prediction based on what you can see now (this traffic, these figures) takes be going to.",
+    "ja": "今見えていること（この渋滞、この数字）に基づく予測には be going to を使います。",
+    "ja_en": "For a prediction based on what you can see now (this traffic jam, these figures), use be going to.",
+    "ms": "Ramalan berdasarkan apa yang anda nampak sekarang (this traffic, these figures) menggunakan be going to."
+   }
+  },
+  {
+   "id": "ten-38",
+   "type": "choose",
+   "band": 3,
+   "topic": "report",
+   "context": "Returning a call from a customer in Ipoh",
+   "prompt": "Sorry I missed your call earlier. I ___ a safety briefing in the warehouse when you rang.",
+   "options": [
+    {
+     "text": "was giving",
+     "meaning": {
+      "en": "was giving = in the middle of the briefing when the call came; explains the missed call.",
+      "ja": "was giving ＝ 電話が来た時、説明会の途中だった。出られなかった理由になる。",
+      "ja_en": "was giving = in the middle of the briefing when the call came. Becomes the reason you couldn't answer.",
+      "ms": "was giving = sedang memberi taklimat ketika panggilan masuk; menjelaskan kenapa panggilan itu terlepas."
+     },
+     "why": {
+      "en": "What you were in the middle of when the call came: past continuous.",
+      "ja": "電話が来た時に進行中だったことなので、過去進行形です。",
+      "ja_en": "Because it is what was in progress when the call came, it is the past continuous.",
+      "ms": "Perkara yang sedang anda lakukan ketika panggilan masuk: past continuous."
+     }
+    },
+    {
+     "text": "am giving",
+     "meaning": {
+      "en": "am giving = happening now; but the call came earlier.",
+      "ja": "am giving ＝ 今行っている。でも電話があったのは先ほど。",
+      "ja_en": "am giving = doing it now. But the call was earlier.",
+      "ms": "am giving = sedang berlaku sekarang; tetapi panggilan itu masuk tadi."
+     },
+     "why": {
+      "en": "The present continuous is about now, but the call and the briefing were earlier.",
+      "ja": "現在進行形は今のことです。電話も説明会も先ほどのことです。",
+      "ja_en": "The present continuous is about now. Both the call and the briefing were earlier.",
+      "ms": "Present continuous tentang sekarang, tetapi panggilan dan taklimat itu berlaku tadi."
+     }
+    },
+    {
+     "text": "have been giving",
+     "meaning": {
+      "en": "have been giving = going on up to now; but 'when you rang' is a finished past moment.",
+      "ja": "have been giving ＝ 今まで続いている。でも when you rang は終わった過去の時点。",
+      "ja_en": "have been giving = continuing until now. But when you rang is a finished past point.",
+      "ms": "have been giving = berterusan hingga sekarang; tetapi 'when you rang' ialah masa lampau yang sudah tamat."
+     },
+     "why": {
+      "en": "The present perfect continuous links to now, so it cannot go with a past when clause.",
+      "ja": "現在完了進行形は今につながる形なので、過去の when 節とはいっしょに使えません。",
+      "ja_en": "Because the present perfect continuous is a form connected to now, it can't be used together with a past when clause.",
+      "ms": "Present perfect continuous berkait dengan sekarang, jadi ia tidak boleh digunakan dengan klausa when tentang masa lampau."
+     }
+    }
+   ],
+   "rule": {
+    "en": "To explain why something went wrong, say what was in progress (past continuous) when the event happened (past simple).",
+    "ja": "うまくいかなかった理由を説明するときは、出来事（過去形）が起きた時に進行中だったこと（過去進行形）を言います。",
+    "ja_en": "When explaining the reason something didn't go well, say what was in progress (past continuous) when the event (past tense) happened.",
+    "ms": "Untuk menerangkan kenapa sesuatu tidak berjalan lancar, sebut apa yang sedang berlaku (past continuous) ketika peristiwa itu berlaku (past simple)."
+   }
+  },
+  {
+   "id": "ten-39",
+   "type": "fix",
+   "band": 3,
+   "topic": "pp_ps",
+   "context": "Small talk with a new colleague at Tsubame Components, Seremban",
+   "sentence": "When [have you joined] Tsubame Components?",
+   "options": [
+    {
+     "text": "did you join",
+     "meaning": {
+      "en": "did you join = asks about one finished past time; 'When' needs the past simple.",
+      "ja": "did you join ＝ 過去の終わった時をたずねる。When には過去形が必要。",
+      "ja_en": "did you join = asks about a finished past time. When needs the past tense.",
+      "ms": "did you join = bertanya tentang satu masa lampau yang sudah tamat; 'When' memerlukan past simple."
+     },
+     "why": {
+      "en": "A question with When asks for a finished time, so use the past simple.",
+      "ja": "When の疑問文は終わった時をたずねるので、過去形を使います。",
+      "ja_en": "Because a When question asks about a finished time, use the past tense.",
+      "ms": "Soalan dengan When bertanya tentang masa yang sudah tamat, jadi gunakan past simple."
+     }
+    },
+    {
+     "text": "were you joining",
+     "meaning": {
+      "en": "were you joining = in progress at a past moment; joining a company happens at one point.",
+      "ja": "were you joining ＝ 過去のある時点で進行中。入社は一時点の出来事。",
+      "ja_en": "were you joining = in progress at a past point. Joining a company is a one-point event.",
+      "ms": "were you joining = sedang berlaku pada satu masa lampau; menyertai syarikat berlaku pada satu titik masa."
+     },
+     "why": {
+      "en": "The past continuous is for something in progress, but joining a company happens at one moment.",
+      "ja": "過去進行形は進行中のことに使いますが、入社はある一時点の出来事です。",
+      "ja_en": "The past continuous is used for things in progress, but joining a company is an event at one point.",
+      "ms": "Past continuous untuk sesuatu yang sedang berlaku, tetapi menyertai syarikat berlaku pada satu saat."
+     }
+    },
+    {
+     "text": "had you joined",
+     "meaning": {
+      "en": "had you joined = before another past moment; here there is no other past event.",
+      "ja": "had you joined ＝ 別の過去の時点より前。ここには別の過去の出来事がない。",
+      "ja_en": "had you joined = before another past point. Here there is no other past event.",
+      "ms": "had you joined = sebelum satu masa lampau yang lain; di sini tiada peristiwa lampau yang lain."
+     },
+     "why": {
+      "en": "The past perfect needs an earlier past moment to look back from. This question has none.",
+      "ja": "過去完了形には、振り返る基準となる過去の時点が必要です。この質問にはそれがありません。",
+      "ja_en": "The past perfect needs a past point as the base for looking back. This question doesn't have that.",
+      "ms": "Past perfect memerlukan satu masa lampau sebagai titik untuk melihat ke belakang. Soalan ini tidak ada."
+     }
+    }
+   ],
+   "corrected": "When did you join Tsubame Components?",
+   "rule": {
+    "en": "A when clause about the past (when I was..., when did...?) points to a finished time, so use the past simple.",
+    "ja": "過去についての when の節（when I was..., when did...?）は終わった時を示すので、過去形を使います。",
+    "ja_en": "A when clause about the past shows a finished time, so use the past tense.",
+    "ms": "Klausa when tentang masa lampau (when I was..., when did...?) menunjukkan masa yang tamat, jadi gunakan past simple."
+   }
+  },
+  {
+   "id": "ten-40",
+   "type": "build",
+   "band": 3,
+   "topic": "plans",
+   "context": "Telling the team about Ms Kaur's trip",
+   "target": "Ms Kaur is flying to Singapore on Thursday morning.",
+   "distractors": [
+    "fly"
+   ],
+   "direction": "back",
+   "rule": {
+    "en": "A travel arrangement with a day takes the present continuous: She's flying on Thursday.",
+    "ja": "日にちの決まった出張などの手配ずみの予定には現在進行形を使います：She's flying on Thursday.",
+    "ja_en": "For an arranged plan with a fixed date, such as a business trip, use the present continuous: She's flying on Thursday.",
+    "ms": "Aturan perjalanan dengan hari tertentu menggunakan present continuous: She's flying on Thursday."
+   }
+  },
+  {
+   "id": "ten-41",
+   "type": "choose",
+   "band": 4,
+   "topic": "future",
+   "context": "Preparing for the year-end audit at Kenari Foods",
+   "prompt": "The auditors arrive on 15 March, and by then we ___ all the missing receipts.",
+   "options": [
+    {
+     "text": "will have found",
+     "meaning": {
+      "en": "will have found = done before a future deadline ('by then' = by 15 March).",
+      "ja": "will have found ＝ 未来の期限（by then＝3月15日まで）より前に済んでいる。",
+      "ja_en": "will have found = done before a future deadline (by then = by 15 March).",
+      "ms": "will have found = siap sebelum tarikh akhir pada masa depan ('by then' = by 15 March)."
+     },
+     "why": {
+      "en": "By then + something finished before that future moment: future perfect.",
+      "ja": "by then＋その未来の時点より前に終わっていることなので、未来完了形です。",
+      "ja_en": "Because it is by then + something finished before that future point, it is the future perfect.",
+      "ms": "By then + sesuatu yang selesai sebelum masa depan itu: future perfect."
+     }
+    },
+    {
+     "text": "will be finding",
+     "meaning": {
+      "en": "will be finding = still in progress then; 'by then' needs it finished.",
+      "ja": "will be finding ＝ その時まだ進行中。by then は完了が必要。",
+      "ja_en": "will be finding = still in progress then. by then needs completion.",
+      "ms": "will be finding = masih sedang berlaku pada masa itu; 'by then' memerlukan ia sudah selesai."
+     },
+     "why": {
+      "en": "The future continuous means still in progress at that time, but by then asks for it to be done.",
+      "ja": "未来進行形はその時まだ進行中という意味ですが、by then は完了していることを求めます。",
+      "ja_en": "The future continuous means still in progress at that time, but by then requires that it be completed.",
+      "ms": "Future continuous bermaksud masih berlaku pada masa itu, tetapi by then memerlukan ia sudah siap."
+     }
+    },
+    {
+     "text": "have found",
+     "meaning": {
+      "en": "have found = done up to now; it can't look back from 15 March.",
+      "ja": "have found ＝ 今までに済んでいる。3月15日の時点から振り返れない。",
+      "ja_en": "have found = done up to now. Can't look back from the 15 March point.",
+      "ms": "have found = sudah dibuat hingga sekarang; ia tidak boleh melihat ke belakang dari 15 March."
+     },
+     "why": {
+      "en": "The present perfect looks back from now, not from a future date.",
+      "ja": "現在完了形は今から振り返る形です。未来の日付から振り返ることはできません。",
+      "ja_en": "The present perfect is a form looking back from now. It can't look back from a future date.",
+      "ms": "Present perfect melihat ke belakang dari sekarang, bukan dari tarikh pada masa depan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "By + a future time (by then, by Friday), for something finished before it: will have + past participle.",
+    "ja": "by＋未来の時（by then, by Friday）で、それより前に終わることには will have＋過去分詞を使います。",
+    "ja_en": "With by + future time (by then, by Friday), for something that finishes before it, use will have + past participle.",
+    "ms": "By + masa depan (by then, by Friday), untuk sesuatu yang selesai sebelum itu: will have + past participle."
+   }
+  },
+  {
+   "id": "ten-42",
+   "type": "choose",
+   "band": 4,
+   "topic": "future",
+   "context": "Arranging a call with a supplier in Penang",
+   "prompt": "Please call me before ten tomorrow. From ten to twelve, I ___ the new engineers around the plant.",
+   "options": [
+    {
+     "text": "will be showing",
+     "meaning": {
+      "en": "will be showing = in the middle of the plant tour during that time; you're busy.",
+      "ja": "will be showing ＝ その時間は工場案内の最中。手が離せない。",
+      "ja_en": "will be showing = in the middle of the factory tour during that time. Can't get away.",
+      "ms": "will be showing = sedang membawa lawatan kilang dalam tempoh itu; anda sibuk."
+     },
+     "why": {
+      "en": "In the middle of something over a future period: future continuous.",
+      "ja": "未来のある時間帯に何かの最中であることなので、未来進行形です。",
+      "ja_en": "Because it is being in the middle of something during a future time period, it is the future continuous.",
+      "ms": "Sedang melakukan sesuatu dalam satu tempoh pada masa depan: future continuous."
+     }
+    },
+    {
+     "text": "will have shown",
+     "meaning": {
+      "en": "will have shown = the tour already over; then you could take the call.",
+      "ja": "will have shown ＝ 案内はもう終わっている。それなら電話に出られる。",
+      "ja_en": "will have shown = the tour is already over. Then you can take the call.",
+      "ms": "will have shown = lawatan itu sudah tamat; jadi anda boleh menjawab panggilan."
+     },
+     "why": {
+      "en": "The future perfect means it is already finished, so it gives no reason to call before ten.",
+      "ja": "未来完了形だと「もう終わっている」ことになり、10時前に電話してほしい理由になりません。",
+      "ja_en": "With the future perfect it becomes 'already finished', so it isn't a reason to want a call before 10.",
+      "ms": "Future perfect bermaksud ia sudah selesai, jadi tiada sebab untuk menelefon sebelum pukul sepuluh."
+     }
+    },
+    {
+     "text": "would show",
+     "meaning": {
+      "en": "would show = only if something happened; the tour is really planned.",
+      "ja": "would show ＝ 何かが起きた場合だけ。案内は実際に予定されている。",
+      "ja_en": "would show = only if something happens. The tour is actually scheduled.",
+      "ms": "would show = hanya jika sesuatu berlaku; lawatan itu memang sudah dirancang."
+     },
+     "why": {
+      "en": "Would needs a condition (if...). Your tour is planned, not imagined.",
+      "ja": "would には条件（if...）が必要です。この案内は想像ではなく予定です。",
+      "ja_en": "would needs a condition (if...). This tour is not imagination but a plan.",
+      "ms": "Would memerlukan syarat (if...). Lawatan anda sudah dirancang, bukan dibayangkan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "For being in the middle of something at a future time or over a future period, use will be + -ing: I'll be showing them around from ten to twelve.",
+    "ja": "未来のある時点や時間帯に何かの最中であることは will be＋-ing で表します：I'll be showing them around from ten to twelve.",
+    "ja_en": "Being in the middle of something at a future point or time period is expressed with will be + -ing.",
+    "ms": "Untuk sedang melakukan sesuatu pada satu masa atau tempoh pada masa depan, gunakan will be + -ing: I'll be showing them around from ten to twelve."
+   }
+  },
+  {
+   "id": "ten-43",
+   "type": "choose",
+   "band": 4,
+   "topic": "pp_ps",
+   "context": "Small talk with a visiting engineer from Nagoya in Kota Kinabalu",
+   "prompt": "Is this the first time you ___ to Sabah, Kobayashi-san?",
+   "options": [
+    {
+     "text": "have been",
+     "meaning": {
+      "en": "have been = visited up to now; 'the first time' counts with the present perfect.",
+      "ja": "have been ＝ 今までに来たことがある。the first time は現在完了で数える。",
+      "ja_en": "have been = have come up to now. the first time is counted with the present perfect.",
+      "ms": "have been = pernah datang hingga sekarang; 'the first time' dikira dengan present perfect."
+     },
+     "why": {
+      "en": "Is this the first time... takes the present perfect, because you count visits up to now.",
+      "ja": "Is this the first time... は今までの回数を数えるので、現在完了形にします。",
+      "ja_en": "Since Is this the first time... counts the number of times up to now, make it the present perfect.",
+      "ms": "Is this the first time... menggunakan present perfect, kerana anda mengira lawatan hingga sekarang."
+     }
+    },
+    {
+     "text": "went",
+     "meaning": {
+      "en": "went = past simple; after 'Is this the first time', standard English uses 'have been'.",
+      "ja": "went ＝ 過去形。Is this the first time の後は、標準英語では have been。",
+      "ja_en": "went = past tense. After Is this the first time, standard English uses have been.",
+      "ms": "went = past simple; selepas 'Is this the first time', bahasa Inggeris standard menggunakan 'have been'."
+     },
+     "why": {
+      "en": "With \"Is this the first time\", standard English counts up to now with the present perfect.",
+      "ja": "Is this the first time では、標準英語は現在完了形で今までを数えます。",
+      "ja_en": "With Is this the first time, standard English counts until now with the present perfect.",
+      "ms": "Dengan \"Is this the first time\", bahasa Inggeris standard mengira hingga sekarang dengan present perfect."
+     }
+    },
+    {
+     "text": "were going",
+     "meaning": {
+      "en": "were going = in progress at a past moment, or a past plan; not a count of visits.",
+      "ja": "were going ＝ 過去のある時点で進行中、または過去の予定。訪問の回数ではない。",
+      "ja_en": "were going = in progress at a past point, or a past plan. Not a count of visits.",
+      "ms": "were going = sedang berlaku pada satu masa lampau, atau rancangan lampau; bukan kiraan lawatan."
+     },
+     "why": {
+      "en": "The past continuous is for something in progress. Here you are counting visits up to now.",
+      "ja": "過去進行形は進行中のことに使います。ここでは今までの訪問回数を数えています。",
+      "ja_en": "The past continuous is used for things in progress. Here you are counting the number of visits up to now.",
+      "ms": "Past continuous untuk sesuatu yang sedang berlaku. Di sini anda mengira lawatan hingga sekarang."
+     }
+    }
+   ],
+   "rule": {
+    "en": "It's / Is this the first (second, third) time + present perfect: Is this the first time you've been here?",
+    "ja": "It's / Is this the first (second, third) time の後は現在完了形です：Is this the first time you've been here?",
+    "ja_en": "After It's / Is this the first (second, third) time comes the present perfect: Is this the first time you've been here?",
+    "ms": "It's / Is this the first (second, third) time + present perfect: Is this the first time you've been here?"
+   }
+  },
+  {
+   "id": "ten-44",
+   "type": "fix",
+   "band": 4,
+   "topic": "future",
+   "context": "Chatting with a colleague in KL about your career",
+   "sentence": "By next June, I [will work] at Midori Engineering for ten years.",
+   "options": [
+    {
+     "text": "will have worked",
+     "meaning": {
+      "en": "will have worked = a total up to a future moment (next June).",
+      "ja": "will have worked ＝ 未来の時点（来年6月）までの合計。",
+      "ja_en": "will have worked = total up to a future point (next June).",
+      "ms": "will have worked = jumlah hingga satu masa pada masa depan (next June)."
+     },
+     "why": {
+      "en": "By + a future time + for ten years: a total up to that moment needs the future perfect.",
+      "ja": "by＋未来の時＋for ten years で、その時点までの合計なので未来完了形が必要です。",
+      "ja_en": "With by + future time + for ten years, it's a total up to that point, so the future perfect is needed.",
+      "ms": "By + masa depan + for ten years: jumlah hingga masa itu memerlukan future perfect."
+     }
+    },
+    {
+     "text": "am working",
+     "meaning": {
+      "en": "am working = in progress now; it can't count up to next June.",
+      "ja": "am working ＝ 今進行中。来年6月までの合計は数えられない。",
+      "ja_en": "am working = in progress now. Can't count the total up to next June.",
+      "ms": "am working = sedang berlaku sekarang; ia tidak boleh mengira hingga next June."
+     },
+     "why": {
+      "en": "The present continuous is about now, not a total that reaches a future date.",
+      "ja": "現在進行形は今のことで、未来の日付までの合計は表せません。",
+      "ja_en": "The present continuous is about now and can't express a total up to a future date.",
+      "ms": "Present continuous tentang sekarang, bukan jumlah yang sampai ke tarikh pada masa depan."
+     }
+    },
+    {
+     "text": "would have worked",
+     "meaning": {
+      "en": "would have worked = an imagined past; your ten years next June are real.",
+      "ja": "would have worked ＝ 過去についての仮定。来年6月で10年になるのは事実。",
+      "ja_en": "would have worked = supposition about the past. Being 10 years next June is fact.",
+      "ms": "would have worked = masa lampau yang dibayangkan; sepuluh tahun anda pada Jun tahun depan itu benar."
+     },
+     "why": {
+      "en": "Would have is for an imagined past, but you are stating a real future total.",
+      "ja": "would have は過去の想像に使います。ここでは実際の未来の合計を言っています。",
+      "ja_en": "would have is used for imagining the past. Here you are stating an actual future total.",
+      "ms": "Would have untuk masa lampau yang dibayangkan, tetapi anda menyatakan jumlah sebenar pada masa depan."
+     }
+    }
+   ],
+   "corrected": "By next June, I will have worked at Midori Engineering for ten years.",
+   "rule": {
+    "en": "For a total up to a future point (by next month, for twenty years), use will have + past participle.",
+    "ja": "未来の時点までの合計（by next month, for twenty years）には will have＋過去分詞を使います。",
+    "ja_en": "For a total up to a future point, use will have + past participle.",
+    "ms": "Untuk jumlah sehingga satu masa depan (by next month, for twenty years), gunakan will have + past participle."
+   }
+  },
+  {
+   "id": "ten-45",
+   "type": "build",
+   "band": 4,
+   "topic": "future",
+   "context": "Email to all staff about the new security passes",
+   "target": "All staff will have received their new passes by Friday.",
+   "distractors": [
+    "receive"
+   ],
+   "direction": "back",
+   "rule": {
+    "en": "Future perfect: will have + past participle (will have received) for something done before a future deadline.",
+    "ja": "未来完了形：未来の期限より前に終わることには will have＋過去分詞（will have received）を使います。",
+    "ja_en": "Future perfect: for something finished before a future deadline, use will have + past participle (will have received).",
+    "ms": "Future perfect: will have + past participle (will have received) untuk sesuatu yang siap sebelum tarikh akhir pada masa depan."
+   }
   }
  ]
 }

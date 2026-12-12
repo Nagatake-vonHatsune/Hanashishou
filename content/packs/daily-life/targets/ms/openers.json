@@ -5,34 +5,39 @@
     "title": "Pemandu anda hampir sampai",
     "easy": "Pemandu anda akan sampai dalam 2 minit.\nKereta: Myvi warna perak. Nombor plat: VBK 2391.\nSila tunggu di tempat menunggu.",
     "text": "Pemandu anda akan sampai dalam lebih kurang 2 minit.\nKereta: Myvi warna perak · Nombor plat: VBK 2391\nSila tunggu di tempat menunggu. Pusat beli-belah ini ada lebih daripada satu pintu masuk, jadi tengok papan tanda di sekeliling anda.",
-    "check": { "q": "Kereta apa yang datang untuk ambil anda?", "options": ["Myvi warna perak", "Myvi warna putih", "Teksi warna perak"] }
+    "check": { "q": "Kereta apa yang datang untuk ambil anda?", "options": ["Myvi warna perak", "Myvi warna putih", "Teksi warna perak"] },
+    "alts": [{ "q": "Bila pemandu akan sampai?", "options": ["Dalam 2 minit", "Dalam 12 minit", "Dalam 20 minit"] }, { "q": "Apakah nombor plat kereta itu?", "options": ["VBK 2391", "VBK 2319", "WBK 2391"] }]
   },
   "grab_ride_chat": {
     "kind": "message",
     "from": "Mei Ling (rakan sekerja)",
     "easy": "Jumpa pukul 10! Pejabat kita ialah bangunan biru yang tinggi. Bangunan itu betul-betul selepas stesen minyak. Beritahu pemandu awal-awal!",
     "text": "Jumpa pukul 10! Untuk makluman, pejabat kita ialah bangunan biru yang tinggi, betul-betul selepas stesen minyak. Simpangnya cepat sampai, jadi beritahu pemandu sebelum kereta sampai ke situ.",
-    "check": { "q": "Di mana pejabat itu?", "options": ["Betul-betul selepas stesen minyak", "Betul-betul sebelum stesen minyak", "Di sebelah stesen kereta api"] }
+    "check": { "q": "Di mana pejabat itu?", "options": ["Betul-betul selepas stesen minyak", "Betul-betul sebelum stesen minyak", "Di sebelah stesen kereta api"] },
+    "alts": [{ "q": "Pukul berapa mereka akan jumpa?", "options": ["Pukul 10", "Pukul 2", "Pukul 12"] }, { "q": "Bagaimana rupa bangunan pejabat itu?", "options": ["Bangunan biru yang tinggi", "Bangunan putih yang rendah", "Bangunan biru yang kecil"] }]
   },
   "ask_directions": {
     "kind": "scene",
     "easy": "Anda baru pindah ke kawasan ini minggu lepas. Anda mahu pergi ke stesen LRT. Bateri telefon anda habis, jadi anda tidak boleh guna peta. Anda perlu tanya orang.",
     "text": "Anda baru pindah ke kawasan ini minggu lepas dan masih belum kenal jalan-jalan di sini. Anda mahu ke stesen LRT, tetapi bateri telefon anda baru sahaja habis, jadi aplikasi peta tidak dapat membantu. Hanya ada seorang mak cik yang sedang menunggu di perhentian bas.",
-    "check": { "q": "Kenapa anda tidak boleh guna peta dalam telefon?", "options": ["Bateri telefon habis", "Tiada isyarat", "Anda tiada aplikasi itu"] }
+    "check": { "q": "Kenapa anda tidak boleh guna peta dalam telefon?", "options": ["Bateri telefon habis", "Tiada isyarat", "Anda tiada aplikasi itu"] },
+    "alts": [{ "q": "Bila anda pindah ke kawasan ini?", "options": ["Minggu lepas", "Semalam", "Bulan lepas", "Tahun lepas"] }, { "q": "Anda mahu pergi ke mana?", "options": ["Ke stesen LRT", "Ke perhentian bas", "Ke pusat beli-belah"] }]
   },
   "airport_checkin": {
     "kind": "announcement",
     "from": "Pengumuman lapangan terbang",
     "easy": "Selamat pagi. Beg daftar masuk boleh seberat 20 kilogram sahaja. Kalau beg anda lebih berat, anda perlu bayar lebih. Pintu berlepas boleh bertukar, jadi sila tengok skrin.",
     "text": "Selamat pagi, para penumpang. Untuk makluman, setiap penumpang boleh mendaftar masuk satu beg seberat 20 kilogram sahaja. Caj akan dikenakan di kaunter daftar masuk bagi beg yang melebihi had. Nombor pintu berlepas boleh bertukar pada saat akhir, jadi sila sentiasa tengok skrin berlepas.",
-    "check": { "q": "Berapa berat beg daftar masuk yang dibenarkan?", "options": ["20 kilogram", "23 kilogram", "30 kilogram"] }
+    "check": { "q": "Berapa berat beg daftar masuk yang dibenarkan?", "options": ["20 kilogram", "23 kilogram", "30 kilogram"] },
+    "alts": [{ "q": "Apa yang berlaku kalau beg anda lebih berat?", "options": ["Anda perlu bayar lebih", "Beg itu tidak boleh dibawa", "Anda perlu buang barang"] }, { "q": "Kenapa penumpang perlu tengok skrin?", "options": ["Pintu berlepas boleh bertukar", "Penerbangan selalu lewat", "Kaunter akan ditutup awal"] }]
   },
   "missed_bus": {
     "kind": "notice",
     "title": "Penumpang bas ekspres",
     "easy": "Sila datang 30 minit sebelum bas bertolak. Bas bertolak ikut masa. Wang tiket bas yang terlepas tidak akan dipulangkan.",
     "text": "Penumpang diminta tiba sekurang-kurangnya 30 minit sebelum waktu bertolak. Semua bas bertolak ikut masa dan tidak akan menunggu penumpang yang lewat. Tiket bas yang terlepas tidak boleh dipulangkan. Untuk bantuan lain, sila berjumpa petugas di kaunter tiket.",
-    "check": { "q": "Bilakah penumpang patut tiba?", "options": ["30 minit sebelum bas bertolak", "5 minit sebelum bas bertolak", "Satu jam sebelum bas bertolak"] }
+    "check": { "q": "Bilakah penumpang patut tiba?", "options": ["30 minit sebelum bas bertolak", "5 minit sebelum bas bertolak", "Satu jam sebelum bas bertolak"] },
+    "alts": [{ "q": "Apa yang benar tentang bas ini?", "options": ["Bas bertolak ikut masa", "Bas menunggu penumpang yang lewat", "Bas bertolak setiap 30 minit"] }, { "q": "Kalau anda terlepas bas, bolehkah anda dapat balik wang tiket?", "options": ["Tidak boleh", "Boleh, di kaunter tiket", "Boleh, separuh sahaja"] }]
   },
   "hotel_checkin": {
     "kind": "email",
@@ -40,32 +45,37 @@
     "title": "Tempahan anda telah disahkan",
     "easy": "Encik Tanaka,\nTerima kasih atas tempahan anda. Anda akan menginap dengan kami selama dua malam.\nDaftar masuk dari pukul 3 petang. Daftar keluar pada pukul 12 tengah hari.\nJumpa nanti!",
     "text": "Encik Tanaka,\nTerima kasih kerana membuat tempahan dengan kami. Bilik anda telah ditempah untuk dua malam pada hujung minggu ini.\nDaftar masuk bermula pukul 3 petang, dan daftar keluar pada pukul 12 tengah hari. Jika anda perlukan apa-apa semasa menginap, kaunter kami dibuka 24 jam.\nKami menantikan kedatangan anda ke Pulau Pinang.",
-    "check": { "q": "Pukul berapa daftar keluar?", "options": ["Pukul 12 tengah hari", "Pukul 3 petang", "Pukul 10.30 pagi"] }
+    "check": { "q": "Pukul berapa daftar keluar?", "options": ["Pukul 12 tengah hari", "Pukul 3 petang", "Pukul 10.30 pagi"] },
+    "alts": [{ "q": "Berapa malam Encik Tanaka akan menginap?", "options": ["Dua malam", "Satu malam", "Tiga malam"] }, { "q": "Pukul berapa daftar masuk bermula?", "options": ["Pukul 3 petang", "Pukul 12 tengah hari", "Pukul 1 petang"] }]
   },
   "lost_wallet": {
     "kind": "notice",
     "title": "Barang tertinggal dalam tren?",
     "easy": "Pergi ke pejabat stesen. Beritahu petugas rupa barang anda dan bila anda tertinggal barang itu.",
     "text": "Barang yang tertinggal dalam tren akan dibawa ke pejabat stesen. Untuk membantu kami mencari barang anda, sila beritahu petugas bila dan di mana anda tertinggal barang itu, dan terangkan rupanya dengan jelas: warna, bahan dan apa yang ada di dalamnya.",
-    "check": { "q": "Apa yang patut anda beritahu petugas stesen?", "options": ["Rupa barang itu dan bila anda tertinggal barang itu", "Alamat rumah dan nombor telefon anda", "Harga barang itu"] }
+    "check": { "q": "Apa yang patut anda beritahu petugas stesen?", "options": ["Rupa barang itu dan bila anda tertinggal barang itu", "Alamat rumah dan nombor telefon anda", "Harga barang itu"] },
+    "alts": [{ "q": "Ke mana anda perlu pergi?", "options": ["Ke pejabat stesen", "Ke balai polis", "Ke kaunter tiket bas"] }, { "q": "Di mana barang itu tertinggal?", "options": ["Dalam tren", "Dalam teksi", "Dalam bas"] }]
   },
   "mamak_order": {
     "kind": "scene",
     "easy": "Sudah lewat malam, tetapi kedai mamak masih sibuk. Anda duduk di meja 12 dengan seorang kawan. Di kedai mamak, pelayan datang ke meja dan anda pesan di situ.",
     "text": "Sudah lewat malam, tetapi kedai mamak masih penuh dengan orang yang menonton bola sepak. Anda dan seorang kawan dapat meja 12. Di kedai mamak, tiada menu di atas meja: pelayan akan datang, tanya dengan cepat, dan anda terus pesan di situ.",
-    "check": { "q": "Anda duduk di meja nombor berapa?", "options": ["Meja 12", "Meja 10", "Meja 2"] }
+    "check": { "q": "Anda duduk di meja nombor berapa?", "options": ["Meja 12", "Meja 10", "Meja 2"] },
+    "alts": [{ "q": "Siapa yang bersama anda?", "options": ["Seorang kawan", "Rakan sekerja baharu", "Keluarga anda", "Tiada sesiapa"] }, { "q": "Bagaimana anda pesan makanan di kedai mamak?", "options": ["Pelayan datang ke meja anda", "Anda pergi ke kaunter", "Anda tulis pada kertas"] }]
   },
   "wrong_order": {
     "kind": "scene",
     "easy": "Sekarang waktu makan tengah hari. Anda ada 30 minit sahaja. Anda tidak boleh makan pedas, jadi anda pesan dengan teliti.",
     "text": "Sekarang waktu rehat tengah hari dan anda ada setengah jam sahaja. Kedai mamak itu penuh dan pelayan berkejar dari meja ke meja. Anda tidak boleh makan pedas, jadi anda berhati-hati menyebut apa yang anda mahu.",
-    "check": { "q": "Kenapa anda pesan dengan teliti?", "options": ["Anda tidak boleh makan pedas", "Anda tidak ada banyak wang", "Pelayan tidak faham bahasa Melayu"] }
+    "check": { "q": "Kenapa anda pesan dengan teliti?", "options": ["Anda tidak boleh makan pedas", "Anda tidak ada banyak wang", "Pelayan tidak faham bahasa Melayu"] },
+    "alts": [{ "q": "Bila anda makan di kedai itu?", "options": ["Waktu makan tengah hari", "Waktu sarapan", "Lewat malam"] }, { "q": "Berapa lama masa yang anda ada?", "options": ["30 minit", "Satu jam", "10 minit"] }]
   },
   "food_allergy": {
     "kind": "scene",
     "easy": "Pasukan anda makan tengah hari di restoran Thai. Anda alah kepada kacang tanah. Banyak masakan Thai ada kacang tanah.",
     "text": "Pasukan anda membawa seorang rakan sekerja baharu makan tengah hari di sebuah restoran Thai. Anda alah teruk kepada kacang tanah, dan banyak masakan Thai menggunakan kacang tanah dalam kuah atau ditabur di atasnya, jadi anda perlu beritahu sebelum memesan.",
-    "check": { "q": "Kenapa anda perlu beritahu sebelum memesan?", "options": ["Banyak masakan Thai ada kacang tanah", "Restoran itu sangat bising", "Anda mahu belanja semua orang"] }
+    "check": { "q": "Kenapa anda perlu beritahu sebelum memesan?", "options": ["Banyak masakan Thai ada kacang tanah", "Restoran itu sangat bising", "Anda mahu belanja semua orang"] },
+    "alts": [{ "q": "Di mana pasukan anda makan tengah hari?", "options": ["Di restoran Thai", "Di kedai mamak", "Di restoran Jepun"] }, { "q": "Anda alah kepada apa?", "options": ["Kacang tanah", "Udang", "Susu", "Telur"] }]
   },
   "card_blocked": {
     "kind": "notice",
@@ -73,38 +83,44 @@
     "title": "Berhati-hati dengan penipuan",
     "easy": "Bank kami tidak akan minta PIN anda melalui telefon. Kalau ada orang minta, tamatkan panggilan.",
     "text": "Kakitangan kami tidak akan sekali-kali meminta PIN atau kod TAC anda melalui telefon, SMS atau e-mel. Jika ada sesiapa meminta maklumat ini, tamatkan panggilan dan telefon nombor di belakang kad anda.",
-    "check": { "q": "Apa yang bank tidak akan minta melalui telefon?", "options": ["PIN anda", "Nama anda", "Sebab anda menelefon"] }
+    "check": { "q": "Apa yang bank tidak akan minta melalui telefon?", "options": ["PIN anda", "Nama anda", "Sebab anda menelefon"] },
+    "alts": [{ "q": "Apa yang anda patut buat kalau ada orang minta PIN anda?", "options": ["Tamatkan panggilan", "Beri PIN itu dengan cepat", "Pergi ke bank esok pagi"] }, { "q": "Siapa yang menulis notis ini?", "options": ["Bank anda", "Syarikat telefon anda", "Polis"] }]
   },
   "phone_plan": {
     "kind": "scene",
     "easy": "Anda mahu pelan prabayar baharu. Anda selalu tonton video dalam tren, jadi anda perlu banyak data. Anda boleh bayar lebih kurang RM50 sebulan.",
     "text": "Data pelan telefon lama anda selalu habis, kerana anda tonton video dalam tren setiap hari. Hari ini anda datang ke pusat beli-belah untuk mencari pelan prabayar dengan banyak data, dan anda tidak mahu belanja lebih daripada lebih kurang RM50 sebulan.",
-    "check": { "q": "Apa yang paling anda perlukan dalam pelan baharu?", "options": ["Banyak data", "Panggilan percuma", "Pembesar suara percuma"] }
+    "check": { "q": "Apa yang paling anda perlukan dalam pelan baharu?", "options": ["Banyak data", "Panggilan percuma", "Pembesar suara percuma"] },
+    "alts": [{ "q": "Berapa yang anda boleh bayar sebulan?", "options": ["Lebih kurang RM50", "Lebih kurang RM15", "Lebih kurang RM100"] }, { "q": "Di mana anda selalu tonton video?", "options": ["Dalam tren", "Di pejabat", "Di kedai kopi"] }]
   },
   "post_parcel": {
     "kind": "notice",
     "title": "Hantar bungkusan ke luar negara?",
     "easy": "Bungkusan ke negara lain perlu borang kastam. Tulis apa yang ada di dalam kotak.",
     "text": "Semua bungkusan ke luar negara memerlukan borang kastam. Senaraikan semua barang di dalam kotak dan nilainya. Sesetengah barang, seperti makanan segar, tidak boleh dihantar ke luar negara. Tanya kerani jika anda tidak pasti.",
-    "check": { "q": "Apa yang perlu anda tulis dalam borang kastam?", "options": ["Apa yang ada di dalam kotak", "Pekerjaan anda", "Sebab anda menghantarnya"] }
+    "check": { "q": "Apa yang perlu anda tulis dalam borang kastam?", "options": ["Apa yang ada di dalam kotak", "Pekerjaan anda", "Sebab anda menghantarnya"] },
+    "alts": [{ "q": "Bungkusan mana yang perlukan borang kastam?", "options": ["Bungkusan ke negara lain", "Bungkusan ke negeri lain", "Bungkusan yang berat sahaja"] }, { "q": "Borang apa yang perlu diisi?", "options": ["Borang kastam", "Borang cukai", "Borang insurans"] }]
   },
   "price_haggle": {
     "kind": "scene",
     "easy": "Anda di pasar malam. Banyak barang tiada tanda harga. Di pasar malam, anda boleh minta harga lebih murah. Anda mahu belanja lebih kurang RM60.",
     "text": "Pasar malam sangat sibuk, dan kebanyakan gerai tidak menunjukkan harga. Tawar-menawar memang biasa di sini, asalkan anda kekal mesra. Anda nampak sebuah beg kanvas yang anda suka, dan anda tidak mahu bayar lebih daripada lebih kurang RM60.",
-    "check": { "q": "Berapa yang anda mahu belanja?", "options": ["Lebih kurang RM60", "Lebih kurang RM16", "Lebih kurang RM100"] }
+    "check": { "q": "Berapa yang anda mahu belanja?", "options": ["Lebih kurang RM60", "Lebih kurang RM16", "Lebih kurang RM100"] },
+    "alts": [{ "q": "Di mana anda berada?", "options": ["Di pasar malam", "Di pusat beli-belah", "Di kedai runcit"] }, { "q": "Apa yang anda boleh buat di sini?", "options": ["Minta harga yang lebih murah", "Bayar dengan kad kredit", "Pulangkan barang esok"] }]
   },
   "return_item": {
     "kind": "notice",
     "title": "Pemulangan dan penukaran",
     "easy": "Anda boleh tukar barang dalam masa 7 hari. Bawa resit. Kami tidak pulangkan wang.",
     "text": "Barang boleh ditukar dalam masa 7 hari selepas pembelian, dengan resit asal. Sila jangan buang tanda harga. Harap maaf, kami tidak dapat memulangkan wang.",
-    "check": { "q": "Apa yang perlu anda bawa untuk tukar barang?", "options": ["Resit", "IC anda", "Beg plastik kedai"] }
+    "check": { "q": "Apa yang perlu anda bawa untuk tukar barang?", "options": ["Resit", "IC anda", "Beg plastik kedai"] },
+    "alts": [{ "q": "Dalam masa berapa hari anda boleh tukar barang?", "options": ["7 hari", "14 hari", "30 hari", "3 hari"] }, { "q": "Bolehkah anda dapat balik wang anda?", "options": ["Tidak boleh", "Boleh, dengan resit", "Boleh, dalam masa 7 hari"] }]
   },
   "shoe_size": {
     "kind": "scene",
     "easy": "Kedai kasut ada jualan hari ini. Anda suka sepasang kasut sukan putih. Anda cuba saiz 41, tetapi kasut itu kecil.",
     "text": "Ada jualan hujung minggu di kedai kasut, dan anda jumpa sepasang kasut sukan putih yang anda betul-betul suka. Anda cuba saiz 41, saiz biasa anda, tetapi jenama ini kecil sedikit dan jari kaki anda rasa sempit.",
-    "check": { "q": "Apa masalah kasut sukan itu?", "options": ["Kasut itu kecil", "Kasut itu mahal", "Warnanya salah"] }
+    "check": { "q": "Apa masalah kasut sukan itu?", "options": ["Kasut itu kecil", "Kasut itu mahal", "Warnanya salah"] },
+    "alts": [{ "q": "Kasut apa yang anda suka?", "options": ["Kasut sukan putih", "Kasut kulit hitam", "Selipar putih"] }, { "q": "Saiz berapa yang anda cuba?", "options": ["Saiz 41", "Saiz 40", "Saiz 42", "Saiz 14"] }]
   }
 }
