@@ -1,0 +1,161 @@
+{
+  "weekend_plans": {
+    "kind": "scene",
+    "easy": "It was a long, busy week. You want to enjoy the weekend. But you have no plans yet.",
+    "text": "It's been a long, busy week at work. You're looking forward to the weekend, but you haven't made any plans yet.",
+    "check": { "q": "Do you have plans for the weekend?", "options": ["Not yet", "Yes, a trip", "Yes, work"] }
+  },
+  "monday_catchup": {
+    "kind": "scene",
+    "easy": "It is Monday morning. You are going to the office. Most mornings, you buy a coffee near work.",
+    "text": "It's Monday morning, and you're on your way to the office. As on most mornings, you stop to buy a coffee near work before you go in.",
+    "check": { "q": "What do you do most mornings?", "options": ["Buy a coffee near work", "Go to the gym", "Have breakfast at home"] }
+  },
+  "wedding_invite": {
+    "kind": "message",
+    "from": "Aisyah",
+    "easy": "Hi! Big news: I am getting married on Saturday! I really want you to come!",
+    "text": "Hi! I have some big news: I'm getting married on Saturday! It would mean a lot to me if you could come. Let me know!",
+    "check": { "q": "What is Aisyah's news?", "options": ["She is getting married", "She has a new job", "She is moving away"] }
+  },
+  "borrowed_money": {
+    "kind": "scene",
+    "easy": "Two months ago, you and your friend Aisyah went to a concert. You paid for both tickets. She said: I will pay you back soon.",
+    "text": "Two months ago, you and your friend Aisyah went to a concert together. You paid for both tickets, and she said she would pay you back soon.",
+    "check": { "q": "Who paid for the concert tickets?", "options": ["You did", "Aisyah did", "You paid half each"] }
+  },
+  "mamak_lepak": {
+    "kind": "scene",
+    "easy": "Every Thursday you play futsal with friends. After the game, you often go to a mamak for a drink and a chat.",
+    "text": "Every Thursday night you play futsal with a group of friends. Afterwards, you often go to the mamak stall nearby for a drink and a chat.",
+    "check": { "q": "What do you often do after futsal?", "options": ["Go to the mamak for a drink", "Go straight home", "Go to the gym"] }
+  },
+  "trio_movie_night": {
+    "kind": "scene",
+    "easy": "On Friday after work, you and three colleagues are going to see a film. You will meet outside the cinema.",
+    "text": "On Friday after work, you and three colleagues are going to see a film together. You've all agreed to meet outside the cinema.",
+    "check": { "q": "Where did you agree to meet?", "options": ["Outside the cinema", "At the office", "At a restaurant"] }
+  },
+  "trio_road_trip": {
+    "kind": "email",
+    "from": "Mira",
+    "title": "Team-building weekend",
+    "easy": "Hi all,\nOur team-building weekend is coming! We will drive there together. Let's plan the trip this week.",
+    "text": "Hi all,\nOur team-building weekend is coming up! We'll be driving there together, so let's get together this week to plan the trip.\nMira",
+    "check": { "q": "How will the team travel?", "options": ["By car, together", "By train", "By plane"] }
+  },
+  "trio_surprise_party": {
+    "kind": "scene",
+    "easy": "Your colleague Mira has a birthday on Saturday. She always plans parties for other people. This time, the team wants to surprise her.",
+    "text": "Your colleague Mira's birthday is on Saturday. She always organises parties for everyone else, so this time the team wants to do something special for her: a surprise.",
+    "check": { "q": "Why does the team want to surprise Mira?", "options": ["She always organises parties for others", "She is leaving the company", "She asked for a party"] }
+  },
+  "family_dinner": {
+    "kind": "scene",
+    "easy": "Your team will have a dinner on Sunday. You are helping to plan it. Jess and your manager, Ms Tan, are helping too.",
+    "text": "Your team is having a dinner on Sunday, and you've been asked to help plan it. Jess from IT and your manager, Ms Tan, are helping too.",
+    "check": { "q": "When is the team dinner?", "options": ["On Sunday", "On Friday", "Tonight"] }
+  },
+  "miku_karaoke": {
+    "kind": "scene",
+    "easy": "Your colleague Mira loves to sing. She sings at every office party. Tonight she is taking the team to karaoke.",
+    "text": "Your colleague Mira loves singing, and she sings at every office event. Tonight, she's taking the whole team to a karaoke centre.",
+    "check": { "q": "Where is the team going tonight?", "options": ["To a karaoke centre", "To a concert", "To a restaurant"] }
+  },
+  "miku_drinks_run": {
+    "kind": "scene",
+    "easy": "Your friend Miku has a concert tomorrow. The band practised all afternoon. Everyone is thirsty. Someone needs to buy drinks.",
+    "text": "Your friend Miku has a concert tomorrow, and the band has been rehearsing all afternoon. Everyone is tired and thirsty, and someone needs to go and buy drinks.",
+    "check": { "q": "Why does someone need to buy drinks?", "options": ["Everyone is thirsty after a long rehearsal", "It is someone's birthday", "The concert is starting"] }
+  },
+  "miku_market": {
+    "kind": "scene",
+    "easy": "Tonight there is a concert. After the show, the crew will eat hotpot together. You must buy the vegetables at the market.",
+    "text": "There's a concert tonight, and afterwards the whole crew will eat hotpot together. You've been put in charge of buying the vegetables at the market.",
+    "check": { "q": "What will the crew eat tonight?", "options": ["Hotpot", "Pizza", "Nasi lemak"] }
+  },
+  "miku_sore_throat": {
+    "kind": "scene",
+    "easy": "You work for a singer on a concert tour. Your job: fix problems, so the singer can think about the music.",
+    "text": "You work as an assistant on a singer's concert tour. Your job is to sort out problems quickly, so that the singer can focus on the music.",
+    "check": { "q": "What is your job on the tour?", "options": ["Sorting out problems for the singer", "Playing the guitar", "Selling tickets"] }
+  },
+  "miku_encore": {
+    "kind": "scene",
+    "easy": "Tonight you are a volunteer at a concert. You work behind the stage. You help the singers before the show.",
+    "text": "Tonight you're volunteering backstage at a concert. Your job is to help the performers with anything they need before the show.",
+    "check": { "q": "What is your job tonight?", "options": ["Helping the performers before the show", "Selling drinks", "Checking tickets at the door"] }
+  },
+  "jinx_board_game": {
+    "kind": "notice",
+    "from": "Board game café",
+    "title": "Welcome!",
+    "easy": "We have lots of games. Don't know a game? Our hosts can teach you. Just ask!",
+    "text": "Welcome to our board game café! We have hundreds of games to choose from. Not sure how to play? Our hosts are happy to come to your table and teach you.",
+    "check": { "q": "Who can teach you a game?", "options": ["The café's hosts", "Other customers", "A video on your phone"] }
+  },
+  "jinx_library": {
+    "kind": "notice",
+    "from": "City library",
+    "title": "Study areas",
+    "easy": "This is a quiet area. Please talk softly. Please put your phone on silent.",
+    "text": "This is a quiet study area. Please keep your voice down and put your phone on silent, so that everyone can concentrate.",
+    "check": { "q": "What does the library ask people to do?", "options": ["Keep their voices down", "Leave by 5pm", "Bring their own chairs"] }
+  },
+  "jinx_bike_shop": {
+    "kind": "notice",
+    "from": "Bike repair shop",
+    "title": "Repairs",
+    "easy": "We check your bike first. We tell you the price. Then we fix it.",
+    "text": "Every repair starts with a free check. We'll look at your bike, tell you what's wrong and how much it will cost, and only start work once you agree.",
+    "check": { "q": "When does the shop tell you the price?", "options": ["Before they start work", "After the repair", "When you collect the bike"] }
+  },
+  "jinx_late_parts": {
+    "kind": "scene",
+    "easy": "Your friend Jinx makes drones in her workshop. She ordered many small motors from a supplier. She needs them for her drones.",
+    "text": "Your friend Jinx builds drones in her own workshop. She ordered a box of tiny motors from a supplier, and she can't finish her drones without them.",
+    "check": { "q": "What did Jinx order?", "options": ["Tiny motors for her drones", "A new welding machine", "Paint"] }
+  },
+  "jinx_demo_day": {
+    "kind": "announcement",
+    "from": "Demo Day organisers",
+    "title": "Welcome to Demo Day",
+    "easy": "Welcome! Today many startups show their new products. Investors and visitors will walk around all afternoon.",
+    "text": "Welcome to Demo Day! Startups from all over the city are showing their new products today. Investors and visitors will be walking around the booths all afternoon, so be ready to talk about your idea.",
+    "check": { "q": "Who will walk around the booths?", "options": ["Investors and visitors", "Only the startups", "Nobody until evening"] }
+  },
+  "jinx_fireworks": {
+    "kind": "announcement",
+    "from": "Residents' committee",
+    "title": "Rooftop party",
+    "easy": "There is a rooftop party this Saturday evening. All residents and their families can come.",
+    "text": "Join us for the residents' rooftop party this Saturday evening! All residents and their families are welcome. There will be food, music and a special surprise.",
+    "check": { "q": "Who can come to the rooftop party?", "options": ["Residents and their families", "Only children", "Anyone from the street"] }
+  },
+  "azula_group_project": {
+    "kind": "email",
+    "from": "Ms Tan",
+    "title": "Client presentation",
+    "easy": "Hi,\nThank you for helping with the presentation. This client is very important. I want everything to be perfect.",
+    "text": "Hi,\nThanks for agreeing to help with the client presentation. This is a very important client, so I want everything to be perfect.\nMs Tan",
+    "check": { "q": "Why does Ms Tan want everything to be perfect?", "options": ["It is a very important client", "Her boss is angry", "It is her first presentation"] }
+  },
+  "azula_interview": {
+    "kind": "scene",
+    "easy": "There is a better job at your company. You want it. Your interview is on Monday. You are nervous, but you know your work well.",
+    "text": "A promotion has come up at work, and you've applied. Your interview is on Monday. You're a little nervous, but you know your work well.",
+    "check": { "q": "What is happening on Monday?", "options": ["Your promotion interview", "Your first day at work", "A team dinner"] }
+  },
+  "azula_restaurant": {
+    "kind": "scene",
+    "easy": "Tonight you have dinner at a nice restaurant. You are with your manager, Ms Tan, and an important client.",
+    "text": "Tonight you're having dinner at a smart restaurant with your manager, Ms Tan, and an important client. Everyone wants the evening to go well.",
+    "check": { "q": "Who are you having dinner with?", "options": ["Your manager and a client", "Your family", "Old school friends"] }
+  },
+  "azula_speech": {
+    "kind": "scene",
+    "easy": "You work for the company chairperson, Azula. You help with her speeches. Tomorrow she gives a big speech at a forum.",
+    "text": "You work on the communications team of the company's chairperson, Azula. Tomorrow she's giving a speech at a leadership forum, and today she wants to practise it in front of you.",
+    "check": { "q": "When is Azula's speech?", "options": ["Tomorrow", "Today", "Next week"] }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "new_neighbour": {
+    "kind": "scene",
+    "easy": "Anda pindah ke kondo minggu lepas. Anda belum kenal sesiapa di tingkat anda. Jiran boleh beritahu anda peraturan kondo.",
+    "text": "Anda berpindah ke sebuah kondo baharu minggu lepas, dan anda masih belum kenal sesiapa di tingkat anda. Jiran memang berguna: mereka boleh memberitahu anda cara sesuatu berjalan di bangunan itu, daripada sampah hingga tempat letak kereta.",
+    "check": { "q": "Kenapa berguna untuk kenal jiran anda?", "options": ["Mereka boleh beritahu cara sesuatu berjalan di bangunan itu", "Mereka boleh pinjamkan wang", "Mereka boleh baiki penghawa dingin anda"] }
+  },
+  "lift_chat": {
+    "kind": "scene",
+    "easy": "Anda tinggal di kondo. Anda selalu jumpa jiran di dalam lif. Orang di sini suka berbual di dalam lif. Mereka tanya: apa khabar? Suka tinggal di sini?",
+    "text": "Sudah beberapa minggu anda tinggal di kondo itu. Anda selalu terserempak dengan jiran di dalam lif, dan berbual kosong di situ perkara biasa: orang bertanya khabar dan sama ada anda sudah biasa tinggal di situ.",
+    "check": { "q": "Apa yang orang selalu buat di dalam lif di sini?", "options": ["Berbual kosong", "Diam sahaja", "Bercakap tentang kerja"] }
+  },
+  "guardhouse_parcel": {
+    "kind": "notice",
+    "from": "Pejabat Pengurusan",
+    "title": "Bungkusan",
+    "easy": "Anda tiada di rumah bila bungkusan sampai? Pengawal simpan bungkusan itu di pondok pengawal. Sila ambil cepat.",
+    "text": "Jika kurier menghantar bungkusan semasa anda tiada di rumah, pengawal akan menyimpannya untuk anda di pondok pengawal. Anda akan menerima mesej di telefon. Sila ambil bungkusan anda secepat mungkin kerana ruang adalah terhad.",
+    "check": { "q": "Di mana bungkusan disimpan semasa anda tiada di rumah?", "options": ["Di pondok pengawal", "Di pejabat pengurusan", "Di luar pintu anda"] }
+  },
+  "visitor_parking": {
+    "kind": "message",
+    "from": "Ayah",
+    "easy": "Hai! Kami datang hari Sabtu. Kereta kami WVA 8812. Kami boleh letak kereta di mana?",
+    "text": "Hai! Ayah dan Mak nak datang jumpa kamu hari Sabtu. Nombor plat kereta kami WVA 8812, kalau kamu perlukannya. Kami boleh letak kereta di mana di kondo kamu?",
+    "check": { "q": "Apa yang Ayah mahu tahu?", "options": ["Di mana mereka boleh letak kereta", "Pukul berapa nak datang", "Apa yang perlu dibawa"] }
+  },
+  "bbq_booking": {
+    "kind": "notice",
+    "from": "Pejabat Pengurusan",
+    "title": "Kemudahan",
+    "easy": "Anda boleh guna tempat BBQ di kondo. Sila tempah dulu di pejabat pengurusan.",
+    "text": "Penduduk boleh menggunakan tempat BBQ di tepi kolam renang untuk majlis kecil. Tempahan mesti dibuat sendiri di pejabat pengurusan. Sila pastikan kawasan itu bersih untuk penduduk lain.",
+    "check": { "q": "Di mana anda tempah tempat BBQ?", "options": ["Di pejabat pengurusan", "Di pondok pengawal", "Melalui telefon dengan pengawal"] }
+  },
+  "blocked_car": {
+    "kind": "notice",
+    "from": "Pejabat Pengurusan",
+    "title": "Peringatan kepada semua penduduk",
+    "easy": "Tolong jangan letak kereta berganda di tempat letak kereta. Walaupun beberapa minit. Orang lain mungkin perlu keluar.",
+    "text": "Sila jangan letak kereta secara berganda di tempat letak kereta penduduk, walaupun untuk beberapa minit. Penduduk lain mungkin perlu keluar dengan segera. Terima kasih atas kerjasama anda.",
+    "check": { "q": "Apa yang notis itu minta penduduk jangan buat?", "options": ["Letak kereta berganda", "Letak kereta pada waktu malam", "Basuh kereta"] }
+  },
+  "noisy_renovation": {
+    "kind": "scene",
+    "easy": "Jiran anda sedang ubah suai rumah. Bunyinya sangat bising. Pada hari Sabtu, anda bekerja dari rumah. Anda perlukan pagi yang senyap.",
+    "text": "Jiran sebelah anda sedang mengubah suai unit mereka. Biasanya anda tidak terganggu, tetapi pada hari Sabtu anda bekerja dari rumah, dan anda perlukan pagi yang senyap untuk menyiapkan kerja.",
+    "check": { "q": "Kenapa anda perlukan pagi yang senyap pada hari Sabtu?", "options": ["Anda bekerja dari rumah", "Anda bangun lewat", "Anda ada tetamu"] }
+  },
+  "barking_dog": {
+    "kind": "scene",
+    "easy": "Anda bekerja dari rumah. Anjing jiran menyalak sepanjang hari. Anda tidak boleh fokus. Bos anda dengar bunyinya semasa panggilan video. Anda mahu bercakap dengan jiran anda.",
+    "text": "Anda bekerja dari rumah, dan sejak beberapa minggu lepas anjing jiran sebelah menyalak hampir sepanjang hari. Semalam pengurus anda terdengar salakannya semasa panggilan video. Anda membuat keputusan untuk bercakap dengan jiran anda, dengan baik.",
+    "check": { "q": "Siapa yang terdengar anjing itu semalam?", "options": ["Pengurus anda, semasa panggilan video", "Pengawal", "Ibu bapa anda"] }
+  },
+  "ceiling_leak": {
+    "kind": "scene",
+    "easy": "Anda balik ke rumah. Air jatuh dari siling bilik air. Di kondo, air ini selalunya datang dari rumah di tingkat atas.",
+    "text": "Anda balik dari kerja dan terdengar bunyi air menitis di bilik air. Ada tompok basah pada siling, dan air jatuh ke dalam sinki. Di kondo, kebocoran seperti ini biasanya datang dari unit di tingkat atas.",
+    "check": { "q": "Dari mana air itu datang?", "options": ["Siling bilik air", "Paip dapur", "Tingkap"] }
+  },
+  "aircon_repair": {
+    "kind": "scene",
+    "easy": "Cuaca sangat panas. Penghawa dingin bilik tidur anda menitiskan air ke lantai. Anda telefon juruteknik. Sebelum dia mula, anda mahu tahu harganya.",
+    "text": "Minggu ini minggu paling panas tahun ini, dan penghawa dingin bilik tidur anda mula menitiskan air ke lantai. Anda menelefon juruteknik. Sebelum dia buat apa-apa kerja, anda mahu tahu dengan tepat apa yang anda akan bayar.",
+    "check": { "q": "Apa yang anda mahu tahu sebelum kerja bermula?", "options": ["Apa yang anda akan bayar", "Nombor telefonnya", "Umur penghawa dingin itu"] }
+  },
+  "wifi_down": {
+    "kind": "scene",
+    "easy": "Anda bekerja dari rumah. Pagi tadi, internet berhenti. Anda sudah tutup dan buka semula penghala. Ia masih tidak berfungsi.",
+    "text": "Anda bekerja dari rumah, dan pagi tadi internet tiba-tiba tidak berfungsi. Anda sudah menutup dan menghidupkan semula penghala, tetapi lampunya masih merah, jadi anda membuat keputusan untuk menelefon pembekal internet anda.",
+    "check": { "q": "Apa yang anda sudah cuba?", "options": ["Menutup dan menghidupkan semula penghala", "Membeli penghala baharu", "Menelefon jiran"] }
+  },
+  "moving_out": {
+    "kind": "email",
+    "from": "Puan Ong (tuan rumah)",
+    "title": "Hari pindah",
+    "easy": "Hai! Pada hari pindah, saya akan periksa rumah. Kemudian saya pulangkan deposit anda. Sila keluarkan semua barang anda.",
+    "text": "Hai, sekadar mengingatkan tentang hari pindah. Saya akan datang untuk memeriksa unit sebelum memulangkan deposit anda, jadi sila pastikan semua barang anda sudah dikeluarkan sebelum itu. Jumpa nanti.",
+    "check": { "q": "Apa yang Puan Ong akan buat sebelum memulangkan deposit anda?", "options": ["Memeriksa unit", "Mengecat dinding", "Menukar kunci"] }
+  }
+}

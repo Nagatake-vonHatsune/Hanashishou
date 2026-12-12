@@ -1,0 +1,83 @@
+{
+  "new_neighbour": {
+    "kind": "scene",
+    "easy": "You moved into a condo last week. You don't know anyone on your floor yet. Your neighbours can tell you about the condo rules.",
+    "text": "You moved into a new condo last week, and you still don't know anyone on your floor. Neighbours are useful to know: they can tell you how things work in the building, from rubbish to parking.",
+    "check": { "q": "Why is it useful to know your neighbours?", "options": ["They can tell you how things work in the building", "They can lend you money", "They can fix your aircon"] }
+  },
+  "lift_chat": {
+    "kind": "scene",
+    "easy": "You live in a condo. You often see your neighbours in the lift. People here like to chat in the lift. They ask: are you OK? Do you like it here?",
+    "text": "You've been living in the condo for a few weeks now. You often bump into neighbours in the lift, and small talk there is normal: people ask how you are and whether you're settling in.",
+    "check": { "q": "What do people often do in the lift here?", "options": ["Make small talk", "Stay silent", "Talk about work"] }
+  },
+  "guardhouse_parcel": {
+    "kind": "notice",
+    "from": "Management office",
+    "title": "Parcels",
+    "easy": "Are you out when a parcel comes? The guard keeps it at the guardhouse. Please collect it soon.",
+    "text": "If a courier delivers a parcel while you are out, the guards will keep it for you at the guardhouse. You will get a message on your phone. Please collect your parcels as soon as you can, as space is limited.",
+    "check": { "q": "Where are parcels kept when you are out?", "options": ["At the guardhouse", "At the management office", "Outside your door"] }
+  },
+  "visitor_parking": {
+    "kind": "message",
+    "from": "Dad",
+    "easy": "Hi! We will come on Saturday. Our car is WVA 8812. Where can we park?",
+    "text": "Hi! Mum and I are coming to see you on Saturday. Our car plate is WVA 8812, in case you need it. Where can we park at your condo?",
+    "check": { "q": "What does Dad want to know?", "options": ["Where they can park", "What time to come", "What to bring"] }
+  },
+  "bbq_booking": {
+    "kind": "notice",
+    "from": "Management office",
+    "title": "Facilities",
+    "easy": "You can use the BBQ pit at the condo. Please book it first at the management office.",
+    "text": "Residents may use the BBQ pit by the pool for small gatherings. Bookings must be made in person at the management office. Please keep the area clean for the next residents.",
+    "check": { "q": "Where do you book the BBQ pit?", "options": ["At the management office", "At the guardhouse", "On the phone with a guard"] }
+  },
+  "blocked_car": {
+    "kind": "notice",
+    "from": "Management office",
+    "title": "Reminder to all residents",
+    "easy": "Please do not double-park in the car park. Not even for a few minutes. Other people may need to leave.",
+    "text": "Please do not double-park in the residents' car park, even for a few minutes. Other residents may need to leave in a hurry. Thank you for your understanding.",
+    "check": { "q": "What does the notice ask residents not to do?", "options": ["Double-park", "Park at night", "Wash their cars"] }
+  },
+  "noisy_renovation": {
+    "kind": "scene",
+    "easy": "Your neighbours are making their home new. It is very noisy. On Saturdays, you work from home. You need a quiet morning.",
+    "text": "Your neighbours next door are renovating their unit. Most days it doesn't bother you, but on Saturdays you work from home, and you need a quiet morning to get things done.",
+    "check": { "q": "Why do you need a quiet morning on Saturdays?", "options": ["You work from home", "You sleep late", "You have guests"] }
+  },
+  "barking_dog": {
+    "kind": "scene",
+    "easy": "You work from home. The dog next door barks all day. You can't think. Your boss heard it in a video call. You want to talk to your neighbour.",
+    "text": "You work from home, and for the past few weeks the dog next door has been barking for most of the day. Yesterday your manager heard it during a video call. You decide it's time to talk to your neighbour, nicely.",
+    "check": { "q": "Who heard the dog yesterday?", "options": ["Your manager, on a video call", "The guard", "Your parents"] }
+  },
+  "ceiling_leak": {
+    "kind": "scene",
+    "easy": "You come home. Water is falling from the bathroom ceiling. In a condo, this water often comes from the home upstairs.",
+    "text": "You get home from work and hear dripping in the bathroom. There's a wet patch on the ceiling, and water is falling into the sink. In a condo, a leak like this usually comes from the unit upstairs.",
+    "check": { "q": "Where is the water coming from?", "options": ["The bathroom ceiling", "The kitchen tap", "The window"] }
+  },
+  "aircon_repair": {
+    "kind": "scene",
+    "easy": "It is very hot. Your bedroom aircon drips water on the floor. You call a technician. Before he starts, you want to know the price.",
+    "text": "It's the hottest week of the year, and your bedroom aircon has started dripping water onto the floor. You called a technician. Before he does any work, you want to know exactly what you'll pay for.",
+    "check": { "q": "What do you want to know before the work starts?", "options": ["What you will pay for", "His phone number", "How old the aircon is"] }
+  },
+  "wifi_down": {
+    "kind": "scene",
+    "easy": "You work from home. This morning, the internet stopped. You turned the router off and on. It still does not work.",
+    "text": "You work from home, and this morning the internet stopped working. You've already turned the router off and on again, but the light is still red, so you decide to call your internet provider.",
+    "check": { "q": "What have you already tried?", "options": ["Turning the router off and on", "Buying a new router", "Calling a neighbour"] }
+  },
+  "moving_out": {
+    "kind": "email",
+    "from": "Mrs Ong (landlord)",
+    "title": "Moving day",
+    "easy": "Hi! On moving day, I will check the flat. Then I will give back your deposit. Please take all your things out.",
+    "text": "Hi, just a reminder about moving day. I'll come and check the unit before I return your deposit, so please make sure all your things are out by then. See you soon.",
+    "check": { "q": "What will Mrs Ong do before she returns your deposit?", "options": ["Check the unit", "Paint the walls", "Change the locks"] }
+  }
+}
