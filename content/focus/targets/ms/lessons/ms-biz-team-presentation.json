@@ -93,7 +93,8 @@
         "ja_en": "Standard Malay uses pada for time: pada hari Khamis. In Japanese both are 'ni', but di is for places."
        },
        "fix": "Boleh kita buat latihan pembentangan pada hari Khamis?",
-       "review": "'di hari Khamis' is heard in casual Malaysian speech and is common in Indonesian; standard (DBP) Malay uses 'pada'."
+       "review": "'di hari Khamis' is heard in casual Malaysian speech and is common in Indonesian; standard (DBP) Malay uses 'pada'.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): DBP standard is pada for days and times; the note already says di is heard in speech."
       }
      ]
     },
@@ -1220,7 +1221,8 @@
         "ja_en": "The passive di- is for a third person. With saya, use saya + root verb: Slaid Yuki akan saya baca."
        },
        "fix": "Slaid Yuki akan saya baca.",
-       "review": "'dibaca oleh saya' is common in everyday speech; standard (DBP) grammar uses saya + root verb for a first-person passive."
+       "review": "'dibaca oleh saya' is common in everyday speech; standard (DBP) grammar uses saya + root verb for a first-person passive.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): Tatabahasa Dewan uses pronoun + root (saya/kami hantar) for a first-person passive."
       },
       {
        "text": "Kalau Yuki hantar rakaman, kita akan mainkan rakaman itu.",
@@ -1471,7 +1473,8 @@
         "ja_en": "When receiving from a person, standard Malay uses daripada: slaid daripada Ravi. dari is for places and times."
        },
        "fix": "Kita berjumpa dalam talian pukul tujuh pada hari Khamis. Saya sudah terima slaid daripada Ravi.",
-       "review": "'dari' for a person is very common in Malaysian speech; standard (DBP) grammar uses 'daripada' for people and sources."
+       "review": "'dari' for a person is very common in Malaysian speech; standard (DBP) grammar uses 'daripada' for people and sources.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): DBP standard is daripada for a person or source."
       },
       {
        "text": "Kita berjumpa dalam talian pukul tujuh pada hari Khamis. Saya sudah terima slaid daripada Ravi.",
@@ -1746,7 +1749,8 @@
         "ja_en": "presentasi is Indonesian. In standard Malay it is built from bentang: pembentangan."
        },
        "fix": "Jangan lupa, pembentangan kita pada hari Jumaat.",
-       "review": "'presentasi' is heard in Malaysian offices and some dictionaries list it; 'pembentangan' is the standard DBP word."
+       "review": "'presentasi' is heard in Malaysian offices and some dictionaries list it; 'pembentangan' is the standard DBP word.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): Indonesian form; Malay here follows Sam's rule of no Indonesian forms."
       },
       {
        "text": "Yuki, terima kasih atas rakaman itu.",

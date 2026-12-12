@@ -113,7 +113,8 @@
         "ms": "6月 ialah bulan Jun. Untuk membilang bulan, gunakan か月: 6か月の契約, kontrak enam bulan."
        },
        "fix": "6か月の契約をご提案したいと思います。",
-       "review": "6月の契約 is grammatical as 'a June contract'; it is wrong only for the intended six-month length."
+       "review": "6月の契約 is grammatical as 'a June contract'; it is wrong only for the intended six-month length.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): a length of months takes か月."
       }
      ]
     },
@@ -344,7 +345,8 @@
         "ms": "Urusan perniagaan Jepun tidak menggunakan クオテーション. Sebut 見積もり (dokumennya: 見積書)."
        },
        "fix": "新しい見積もりを送っていただけますか。",
-       "review": "クオテーション may be understood in some international trading firms, but 見積もり is the only standard word."
+       "review": "クオテーション may be understood in some international trading firms, but 見積もり is the only standard word.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): 見積もり is the standard business word."
       },
       {
        "text": "新しい見積もりを送っていただけますか。",
@@ -1151,7 +1153,8 @@
         "ms": "アドバンス bukan perkataan pembayaran dalam bahasa Jepun. Bayaran pendahuluan ialah 前払い; deposit ialah 前金 atau 手付金."
        },
        "fix": "前払いしていただければ、値引きできます。",
-       "review": "アドバンス may be understood by a few people in finance, but it is not the standard word for prepayment."
+       "review": "アドバンス may be understood by a few people in finance, but it is not the standard word for prepayment.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): 前払い is the standard word for paying in advance."
       }
      ]
     },
@@ -1434,7 +1437,8 @@
         "ms": "3月 ialah bulan Mac. Untuk tempoh tiga bulan, gunakan か月: 3か月の契約."
        },
        "fix": "3か月の契約でいかがでしょうか。",
-       "review": "3月の契約 is grammatical as 'a March contract'; it is wrong only for the intended three-month length."
+       "review": "3月の契約 is grammatical as 'a March contract'; it is wrong only for the intended three-month length.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): a length of months takes か月."
       }
      ]
     },

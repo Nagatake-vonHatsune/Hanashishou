@@ -358,7 +358,8 @@
         "ja_en": "In standard Malay, comparisons use daripada: lebih tinggi daripada tahun lepas. dari is for places and times."
        },
        "fix": "Kos tahun ini lebih tinggi daripada tahun lepas.",
-       "review": "Dari for comparisons is common in Malaysian speech and is the Indonesian form; standard (DBP) Malay uses daripada."
+       "review": "Dari for comparisons is common in Malaysian speech and is the Indonesian form; standard (DBP) Malay uses daripada.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): DBP standard is daripada for comparisons."
       }
      ]
     },
@@ -814,7 +815,8 @@
         "ja_en": "For time, standard Malay uses pada, not di: pada bulan Jun. di is for places."
        },
        "fix": "Terdapat penurunan yang mendadak pada bulan Jun.",
-       "review": "Di for a time (di bulan Jun) is very common in Malaysian speech and media; standard (DBP) Malay uses pada for times and keeps di for places."
+       "review": "Di for a time (di bulan Jun) is very common in Malaysian speech and media; standard (DBP) Malay uses pada for times and keeps di for places.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): DBP standard is pada for days and times; the note already says di is heard in speech."
       }
      ]
     },
@@ -1040,7 +1042,8 @@
         "ja_en": "For 100 and 1000 use the prefix se-: seratus, seribu. satu ratus isn't standard."
        },
        "fix": "Bulan ini kami ada seratus pelanggan baharu.",
-       "review": "Satu ratus and satu ribu are heard in casual speech (and satu juta is fine beside sejuta); standard Malay writes seratus and seribu."
+       "review": "Satu ratus and satu ribu are heard in casual speech (and satu juta is fine beside sejuta); standard Malay writes seratus and seribu.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): standard Malay writes seratus and seribu."
       }
      ]
     },
@@ -1567,7 +1570,8 @@
         "ja_en": "In standard Malay time takes pada: pada bulan Mei. di is for places."
        },
        "fix": "Pesanan naik sebanyak 6% pada bulan Mei.",
-       "review": "Di for a time (di bulan Jun) is very common in Malaysian speech and media; standard (DBP) Malay uses pada for times and keeps di for places."
+       "review": "Di for a time (di bulan Jun) is very common in Malaysian speech and media; standard (DBP) Malay uses pada for times and keeps di for places.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): DBP standard is pada for days and times; the note already says di is heard in speech."
       }
      ]
     },

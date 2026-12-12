@@ -399,7 +399,8 @@
         "ms": "Untuk perkara yang belum dibuat, guna まだ + 〜ていません: まだ決めていません."
        },
        "fix": "残業の件は、まだ決めていません。",
-       "review": "まだ〜なかった can appear when telling a past story (that day we still had not...); for the present state at a meeting, 〜ていません is the standard form."
+       "review": "まだ〜なかった can appear when telling a past story (that day we still had not...); for the present state at a meeting, 〜ていません is the standard form.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): for the present 'not yet', standard is まだ〜ていません."
       },
       {
        "text": "皆さん、ありがとうございました。次回は来週の金曜日です。",
@@ -1297,7 +1298,8 @@
         "ms": "枚 mengira helaian rata. Salinan dokumen, walau berapa halaman pun, dikira dengan 部: 10部."
        },
        "fix": "5ページの報告書を10部コピーしてもらえますか。",
-       "review": "10枚 would be right for ten single sheets; here the report has five pages, so ten copies is 10部."
+       "review": "10枚 would be right for ten single sheets; here the report has five pages, so ten copies is 10部.",
+       "decision": "Keep wrong (Claude, 12 Dec 2026): copies of a document are counted with 部."
       },
       {
        "text": "5ページの報告書を10部コピーしてもらえますか。",
