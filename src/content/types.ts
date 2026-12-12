@@ -123,6 +123,37 @@ export interface PackData {
   minigames: Record<string, MinigameData>;
   vocab: Record<string, VocabCard>;
   furigana?: Furigana; // Japanese only: kanji readings for each line shown on screen
+  openers?: Record<string, Opener>; // episodeId → the passage read (or heard) before the conversation starts
+}
+
+// ---------- Openers (content/packs/<pack>/openers.json, targets/<lang>/openers.json) ----------
+
+/**
+ * What the passage looks like on screen. "scene" is a plain paragraph that sets the scene; the others are shaped like
+ * the texts in exam reading and listening sections (TOEIC Part 4/7, SKBMW): a phone message, a notice, an email, an
+ * announcement heard over a speaker.
+ */
+export const OPENER_KINDS = ['scene', 'message', 'notice', 'email', 'announcement'] as const;
+export type OpenerKind = (typeof OPENER_KINDS)[number];
+
+/** One comprehension question. The first option is the right answer; the screen shuffles them. */
+export interface OpenerCheck {
+  q: string;
+  options: string[];
+}
+
+/**
+ * The passage that opens an episode, in the language being learnt. Read on screen or listened to (text-to-speech).
+ * `easy` is the version for bands 1 and 2 (falls back to `text`); `easyCheck` likewise for `check`.
+ */
+export interface Opener {
+  kind: OpenerKind;
+  title?: string; // a notice heading, an email subject
+  from?: string; // who wrote or says it (email sender, the voice on the speaker)
+  easy?: string;
+  text: string;
+  check: OpenerCheck;
+  easyCheck?: OpenerCheck;
 }
 
 /** Kanji readings per displayed text: [start, end, reading] spans (UTF-16 offsets into the text). */

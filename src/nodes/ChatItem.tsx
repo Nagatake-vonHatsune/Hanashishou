@@ -13,13 +13,14 @@ import { Spoiler } from './Spoiler';
 import { StarPhrase } from './StarPhrase';
 import { Furi } from './Furigana';
 import { WeakReplyCard } from '../replies/ReplyPractice';
+import { OpenerCard } from './OpenerCard';
 import { assistShows } from '../app/options';
 import type { Item } from '../app/player';
 import type { RecallCheck } from '../notepad';
 
 const RATING_ICON = { smooth: '😀', hesitated: '😅', skipped: '⏭' } as const;
 
-export function ChatItem({ item, onNotepadCheck, awaiting = false }: { item: Item; onNotepadCheck: (id: string, picked: Set<number>) => void; awaiting?: boolean }) {
+export function ChatItem({ item, onNotepadCheck, onOpenerAnswer, awaiting = false }: { item: Item; onNotepadCheck: (id: string, picked: Set<number>) => void; onOpenerAnswer?: (correct: boolean) => void; awaiting?: boolean }) {
   const ctx = useContext(PlayContext);
   const help = assistShows(ctx.assist);
   switch (item.kind) {
@@ -132,6 +133,8 @@ export function ChatItem({ item, onNotepadCheck, awaiting = false }: { item: Ite
           {item.framework && <span class="muted"> · {cl(`framework.${item.framework}.name`)}</span>}
         </div>
       );
+    case 'opener':
+      return <OpenerCard opener={item.opener} onAnswer={(c) => onOpenerAnswer?.(c)} />;
     case 'recap':
       return <Recap scenes={item.scenes} notes={item.notes} />;
     case 'level-up':

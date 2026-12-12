@@ -968,3 +968,20 @@ ruby rt { font-size: 0.55em; font-weight: 400; color: var(--muted); } ruby { rub
 /* Return chip from Kata-Kata (?from=katakata&back=…): a slim bar above the linked screen. */
 .return-chip-bar { padding: 8px 16px 0; max-width: 960px; margin: 0 auto; }
 .return-chip { display: inline-flex; align-items: center; min-height: 36px; padding: 4px 12px; border: 1px solid var(--line, currentColor); border-radius: 999px; font-size: 0.9em; text-decoration: none; color: inherit; }
+
+/* Opener: the passage read or heard before an episode's conversation starts (src/nodes/OpenerCard.tsx). */
+.card.opener { margin-bottom: 10px; }
+.opener-tools { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 8px 0; }
+.opener-text p { margin: 6px 0; line-height: 1.55; }
+.opener-text .opener-heading { margin-top: 8px; }
+.opener-email .opener-text, .opener-notice .opener-text, .opener-message .opener-text { border-left: 3px solid var(--line); padding-left: 10px; }
+.opener-notice .opener-text { border-left-color: var(--accent-3); }
+.opener-check { margin-top: 10px; }
+.opener-check .choices { margin-top: 6px; }
+.opener-option { text-align: left; justify-content: flex-start; padding: 10px 12px; line-height: 1.35; }
+.opener-option:disabled { opacity: 1; }
+.opener-result { margin: 8px 0 0; font-weight: 700; }
+.opener-result.good { color: var(--good); }
+.opener-result.miss { color: var(--miss); }
+.opener-wait { display: flex; flex-direction: column; gap: 6px; }
+.opener-wait p { margin: 0; text-align: center; }

@@ -471,6 +471,25 @@ try {
   if (spoke < 3) throw new Error('silent-mode check made too few choices');
   console.log(`  ✓ silent audio mode skips say-it-aloud steps (${spoke} choices made)`);
 
+  // 10a. Opener: a passage before the first scene, with one question; the Start button waits on it but can skip it.
+  await page.evaluate(() => (location.hash = '#/play/daily-life/grab_ride_chat'));
+  await page.getByTestId('opener').waitFor({ timeout: 5000 });
+  if (!(await page.getByTestId('opener-text').innerText()).includes('petrol station')) throw new Error('opener text missing');
+  await page.getByTestId('opener-wait').waitFor({ timeout: 3000 });
+  await shot('16a-opener');
+  await page.locator('[data-testid=opener-option][data-correct=true]').click();
+  await page.getByTestId('opener-result').waitFor({ timeout: 3000 });
+  if (await page.getByTestId('opener-wait').count()) throw new Error('Start still waits after the opener was answered');
+  await page.getByTestId('continue').click();
+  await page.locator('.narration, .msg.them').first().waitFor({ timeout: 3000 });
+  // Starting at a later scene shows no opener.
+  await page.evaluate(() => (location.hash = '#/play/daily-life/grab_ride_chat?scene=gr2_the_turn'));
+  await page.getByTestId('recap').or(page.locator('.recap')).first().waitFor({ timeout: 5000 }).catch(() => {});
+  await page.waitForTimeout(500);
+  await page.getByTestId('continue').waitFor({ timeout: 5000 });
+  if (await page.getByTestId('opener').count()) throw new Error('opener shown on a later scene');
+  console.log('  ✓ opener: passage, question and result before the conversation; none on a later scene');
+
   // 10b. Quality of life: Browse search, phrasebook, redo my mistakes, high contrast and furigana.
   await page.evaluate(() => (location.hash = '#/browse'));
   // Start here: continue / picks for the level, then settings as tiles; the long list only after a choice.

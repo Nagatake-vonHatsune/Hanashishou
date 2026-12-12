@@ -88,6 +88,17 @@ function Steps({ interaction, player, onFinish }: { interaction: I; player: Play
   const help = assistShows(ctx.assist);
   switch (interaction.kind) {
     case 'continue':
+      if (interaction.start && player.openerPending) {
+        // The opener's question waits above; starting now skips it.
+        return (
+          <div class="opener-wait">
+            <p class="small muted" data-testid="opener-wait">{t('opener.answerFirst')}</p>
+            <button type="button" class="btn wide" onClick={() => player.advance()} data-testid="continue">
+              ▶ {t('opener.skip')}
+            </button>
+          </div>
+        );
+      }
       return (
         <button type="button" class="btn primary wide" onClick={() => player.advance()} data-testid="continue">
           {interaction.start ? `▶ ${t('play.start')}` : `${t('common.continue')} ▶`}
