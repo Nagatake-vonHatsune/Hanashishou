@@ -22,6 +22,7 @@ export interface SessionRecord {
   signals: Signal[];
   picks: SessionPick[];
   scenesCompleted: string[];
+  opener?: { correct: boolean }; // the opener's comprehension question (kept for later exam-style practice)
 }
 
 export interface LadderNeighbour {

@@ -185,7 +185,7 @@ export function Play({ route }: { route: PlayRoute }) {
             </div>
           )}
           {player.items.map((item) => (
-            <ChatItem key={item.id} item={item} awaiting={awaiting.has(item.id)} onNotepadCheck={(id, picked) => player.checkNotepad(id, picked)} />
+            <ChatItem key={item.id} item={item} awaiting={awaiting.has(item.id)} onNotepadCheck={(id, picked) => player.checkNotepad(id, picked)} onOpenerAnswer={(c) => player.openerAnswered(c)} />
           ))}
           <div ref={endRef} class="chat-end" />
         </main>

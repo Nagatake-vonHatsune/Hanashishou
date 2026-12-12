@@ -12,7 +12,7 @@ import { evaluate, type EvalResult, type SessionRecord } from '../evaluator';
 import { canSpeakAloud, currentTarget, getProfile, sceneKey, update } from '../store';
 import { addToDeck } from '../vocab/deck';
 import { hasContent } from '../i18n';
-import type { Band, BuyTimePhrase, ContentIndex, EpisodeMeta, PackData } from '../content/types';
+import type { Band, BuyTimePhrase, ContentIndex, EpisodeMeta, Opener, PackData } from '../content/types';
 import { pickBuyTime, shouldOffer } from './buytime';
 import type { MinigameResult } from '../minigames/types';
 import type { FeedbackLine } from '../feedback';
@@ -30,6 +30,7 @@ export type Item =
   | { id: string; kind: 'level-up'; band: Band }
   | { id: string; kind: 'recap'; scenes: string[]; notes: NoteTag[] }
   | { id: string; kind: 'goal'; pattern?: string; framework?: string }
+  | { id: string; kind: 'opener'; opener: Opener }
   | { id: string; kind: 'buy-time'; good: boolean; why?: Record<string, string>; speaker?: string }
   | { id: string; kind: 'weak-reply'; reply: WeakReply };
 
@@ -96,6 +97,8 @@ export class Player {
   notes: Note[] = [];
   interaction: Interaction = { kind: 'continue', start: true };
   sceneIndex = 0;
+  /** The episode's opener is on screen and its question not yet answered (the Start button waits, but can skip it). */
+  openerPending = false;
   session: SessionRecord;
   weak: WeakReply[] = []; // weak replies in this scene, offered again as practice at the scene end
   private pendingWeak?: WeakReply; // shown after the other person's answer
@@ -146,7 +149,16 @@ export class Player {
    */
   startAt(sceneIndex: number) {
     this.prepareScene(sceneIndex);
-    if (sceneIndex === 0) return;
+    if (sceneIndex === 0) {
+      // The opener (a short passage to read or listen to, with one question) comes before the first line.
+      const opener = this.o.pack.openers?.[this.o.episode.id];
+      if (opener) {
+        this.items.unshift({ id: uid(), kind: 'opener', opener });
+        this.openerPending = true;
+        this.o.onChange();
+      }
+      return;
+    }
     const earlier = this.o.episode.scenes.slice(0, sceneIndex);
     const notes = earlier.flatMap((s) => s.notes ?? []);
     this.items.unshift({ id: uid(), kind: 'recap', scenes: earlier.map((s) => s.id), notes });
@@ -174,8 +186,16 @@ export class Player {
     this.o.onChange();
   }
 
+  /** The opener's question was answered (right or not): the conversation can start. */
+  openerAnswered(correct: boolean) {
+    this.openerPending = false;
+    this.session.opener = { correct };
+    this.o.onChange();
+  }
+
   /** Tap on Continue / Start: reveal the next line. */
   advance() {
+    this.openerPending = false;
     const line = this.queue.shift();
     if (line) this.reveal(line);
     if (this.interaction.kind === 'continue') this.settle();

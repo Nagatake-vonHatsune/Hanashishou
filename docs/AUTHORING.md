@@ -109,6 +109,30 @@ Lines without a name are narration. Use `You:` for a scripted line of the studen
 The student's band (1 to 4) is available as the ink variable `band`. Relationship values are ordinary
 ink variables (for example `VAR rel_driver = 0`), so tone has consequences.
 
+## Openers (`openers.json`; Sam's brief of 12 Dec 2026)
+
+Each episode can open with a short passage that builds context before the conversation: read on screen, or heard
+(the 🔊 button and "Listen without the text" use the device's text-to-speech, as the rest of the app does; no audio
+files). One comprehension question follows; the Start button waits on it, but the student can start without answering.
+The opener shows only when the episode starts at its first scene (not on resume or a later scene).
+
+- Files: `content/packs/<pack>/openers.json` (English) and `content/packs/<pack>/targets/<ms|ja>/openers.json`,
+  keyed by episode id. Each language's opener follows that language's version of the story (the Japanese stories are
+  localised to Japan, so their openers are too).
+- Fields: `kind` (`scene`, `message`, `notice`, `email`, `announcement`), optional `title` and `from`, `easy` (bands 1
+  and 2) and `text` (bands 3 and 4), `check` (`q` and three or four `options`, the right one first; the screen shuffles
+  them) and optional `easyCheck`. A `\n` starts a new paragraph (email lines, a notice's points).
+- Keep the check answerable from both versions. Add context the scene doesn't give (why you are there, a rule that
+  matters) without answering the scene's own prediction or recall questions, and never contradict a later scene.
+- Shape some openers like exam texts (TOEIC Part 4 talks and announcements, Part 7 notices and emails; SKBMW reading)
+  where it fits the scenario; the format is meant to serve later exam-style practice. The result is kept in the session
+  record (`opener.correct`).
+- Malay: standard forms in notices, emails and announcements; Malaysian, not Indonesian; no «set», «lupakan» or «fon»
+  (the build checks these and the Indonesian forms listed under Malay content). Malay and Japanese openers are drafts
+  for native review. Japanese openers have no furigana yet (scripts/furigana.mjs does not read them).
+- The build checks that each opener belongs to an episode, has a kind, text and a check with three or four different
+  options, and warns when only some of a pack's episodes have one.
+
 ## Tags
 
 Line tags go at the end of the line. **Choice tags go inside the brackets**:

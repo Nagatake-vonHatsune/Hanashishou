@@ -21,9 +21,9 @@ import { lengthBias, MAX_LONGEST_SHARE } from '../src/levelcheck';
 import { buildFocus } from './focus-content';
 import { KNOWN_TAGS, TONES, parseGame, parseNote, parseTag, type Tag } from '../src/engine/tags';
 import { isPlaceholder } from '../src/i18n/placeholder';
-import { CHUNK_ROLES, CEFR_LEVELS, CHECK_SKILLS, type CheckBank } from '../src/content/types';
+import { CHUNK_ROLES, CEFR_LEVELS, CHECK_SKILLS, OPENER_KINDS, type CheckBank } from '../src/content/types';
 import type {
-  Band, ContentIndex, EpisodeMeta, FrameworkMeta, Ladder, MinigameData, PackData, PackMeta, SceneMeta, Strings, VocabCard,
+  Band, ContentIndex, Opener, EpisodeMeta, FrameworkMeta, Ladder, MinigameData, PackData, PackMeta, SceneMeta, Strings, VocabCard,
 } from '../src/content/types';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
@@ -379,6 +379,33 @@ for (const target of TARGETS) {
       if (missing.length) warn(`${where}/lang/${lang}.json`, `${missing.length} strings missing`);
       if (placeholders.length) warn(`${where}/lang/${lang}.json`, `${placeholders.length} placeholder strings awaiting translation and native review`);
     }
+
+    // Openers: the passage read or heard before an episode's conversation starts (docs/AUTHORING.md "Openers").
+    const openers = readJsonIf<Record<string, Opener>>(path.join(dir, 'openers.json'), {});
+    const episodeIds = new Set(meta.chapters.flatMap((c) => c.episodes.map((e) => e.id)));
+    for (const [id, o] of Object.entries(openers)) {
+      const ow = `${where}/openers.json "${id}"`;
+      if (!episodeIds.has(id)) err(ow, 'is not an episode in pack.json');
+      if (!(OPENER_KINDS as readonly string[]).includes(o.kind)) err(ow, `unknown kind "${o.kind}"`);
+      if (!o.text?.trim()) err(ow, 'has no text');
+      for (const [name, c] of [['check', o.check], ['easyCheck', o.easyCheck]] as const) {
+        if (!c) continue;
+        if (!c.q?.trim()) err(ow, `${name} has no question`);
+        if ((c.options?.length ?? 0) < 3 || c.options.length > 4) err(ow, `${name} needs three or four options (the right one first)`);
+        if (new Set(c.options ?? []).size !== (c.options?.length ?? 0)) err(ow, `${name} has the same option twice`);
+      }
+      if (!o.check) err(ow, 'has no check question');
+      if (target === 'ms') {
+        // Malaysian, not Indonesian; and the words Sam dropped from the shared list (11 Dec 2026).
+        const all = [o.title, o.from, o.easy, o.text, o.check?.q, ...(o.check?.options ?? []), o.easyCheck?.q, ...(o.easyCheck?.options ?? [])].join(' ');
+        for (const w of ['set', 'lupakan', 'fon', 'nol', 'Maret', 'Juni', 'Juli', 'Agustus', 'Desember', 'persen', 'saudara', 'saudari', 'bisa']) {
+          if (new RegExp(`(^|[^\\p{L}])${w}([^\\p{L}]|$)`, 'iu').test(all)) err(ow, `uses «${w}» (docs/AUTHORING.md, Malay content)`);
+        }
+      }
+    }
+    const withOpener = [...episodeIds].filter((id) => openers[id]).length;
+    if (withOpener && withOpener < episodeIds.size) warn(`${where}/openers.json`, `${episodeIds.size - withOpener} of ${episodeIds.size} episodes have no opener yet`);
+    if (withOpener) packData.openers = openers;
 
     writeJson(path.join(OUT, target, 'packs', `${packId}.json`), packData);
     for (const lang of languages) writeJson(path.join(OUT, target, 'packs', `${packId}.${lang}.json`), strings[lang]);
