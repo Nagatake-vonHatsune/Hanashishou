@@ -621,6 +621,41 @@ try {
   await page.locator('[data-testid^=focus-item-], [data-testid=recall-redo], .sentence-builder, .phrase-fit').first().waitFor({ timeout: 3000 });
   console.log(`  ✓ Focus packs work offline: grammar round (${[...focusTypes].join(', ')}), email with models and self-check, free talk in class view`);
 
+  // 10c. Exam practice (English only): a Part 7 set in practice mode with feedback, then a timed Part 6 run to results.
+  await page.evaluate(() => (location.hash = '#/'));
+  await page.getByTestId('home-exam').click();
+  await page.getByTestId('exam-disclaimer').waitFor({ timeout: 5000 });
+  await shot('27-exam-home');
+  await page.getByTestId('exam-kind-7').click();
+  await page.getByTestId('exam-set').first().waitFor({ timeout: 5000 });
+  for (let s = 0; s < 5 && !(await page.getByTestId('exam-results').isVisible().catch(() => false)); s++) {
+    const qs = page.getByTestId('exam-question');
+    const count = await qs.count();
+    for (let i = 0; i < count; i++) {
+      const q = qs.nth(i);
+      await q.locator(i === 0 ? '[data-testid=exam-option]:not([data-right])' : '[data-testid=exam-option][data-right]').first().click();
+      await q.getByTestId('exam-feedback').waitFor({ timeout: 3000 });
+    }
+    if (s === 0) await shot('28-exam-practice');
+    if (await page.getByTestId('exam-next').isVisible().catch(() => false)) await page.getByTestId('exam-next').click();
+    else await page.getByTestId('exam-finish').click();
+  }
+  await page.getByTestId('exam-score').waitFor({ timeout: 3000 });
+  if (!(await page.getByTestId('exam-miss').count())) throw new Error('Exam: the slip should show in the review');
+  await shot('29-exam-results');
+  await page.evaluate(() => (location.hash = '#/exam/6?mode=timed'));
+  await page.getByTestId('exam-timer').waitFor({ timeout: 5000 });
+  if (await page.getByTestId('exam-feedback').count()) throw new Error('Exam: timed mode should not show answers before the end');
+  await page.locator('[data-testid=exam-option][data-right]').first().click();
+  await page.getByTestId('exam-next').click();
+  await page.getByTestId('exam-back').click();
+  await page.getByTestId('exam-next').click();
+  await page.getByTestId('exam-finish').click();
+  await page.getByTestId('exam-score').waitFor({ timeout: 3000 });
+  await page.evaluate(() => (location.hash = '#/exam'));
+  await page.getByText('Recent results').waitFor({ timeout: 3000 });
+  console.log('  ✓ Exam practice works offline: Part 7 in practice mode with feedback and review, timed Part 6 to results, history saved');
+
   // 11. Reset progress clears saves, level history and the deck.
   await page.evaluate(() => (location.hash = '#/settings'));
   await page.getByRole('button', { name: 'Reset progress' }).click();

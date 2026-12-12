@@ -1,0 +1,309 @@
+{
+  "sets": [
+    {
+      "id": "p6-001",
+      "part": 6,
+      "band": 2,
+      "docs": [
+        {
+          "kind": "email",
+          "head": [
+            "To: All staff, Seri Kembangan office",
+            "From: Aina Rahim, Facilities",
+            "Date: 3 March",
+            "Subject: Office move"
+          ],
+          "body": "Dear colleagues,\n\nOur team will move to the new building on Jalan Puchong on Monday, 17 March. Packing boxes {{1}} to every desk by Wednesday. Please label each box with your name and department.\n\n{{2}} The parking area at the new building has 40 more spaces, and a covered walkway links it to the LRT station.\n\nIT staff will set up all computers over the weekend, so you can start work as {{3}} on Monday morning. If you have any {{4}} about the move, please email me directly.\n\nBest regards,\nAina"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p6-001-q1",
+          "options": [
+            "delivered",
+            "will deliver",
+            "are delivering",
+            "will be delivered"
+          ],
+          "answer": 3,
+          "skill": "tense",
+          "why": {
+            "en": "The boxes do not deliver anything; someone delivers them, and \"by Wednesday\" is in the future. So use the future passive.",
+            "ja": "箱は「届けられる」側で、by Wednesdayは未来のことなので未来の受動態を使います。"
+          }
+        },
+        {
+          "id": "p6-001-q2",
+          "options": [
+            "The old building will be repainted next year.",
+            "Thank you for attending last week's safety talk.",
+            "We hope the move will also make your daily journey easier.",
+            "Please return your laptop to IT before the move."
+          ],
+          "answer": 2,
+          "skill": "insert",
+          "why": {
+            "en": "The next sentences are about parking and the LRT, so a sentence about the daily journey leads into them. The laptop sentence clashes with IT setting up computers.",
+            "ja": "続く文が駐車場とLRTの話なので、通勤について述べる文が自然につながります。ノートPCの文はIT担当がPCを設置する話と矛盾します。"
+          }
+        },
+        {
+          "id": "p6-001-q3",
+          "options": [
+            "usually",
+            "usual",
+            "usualness",
+            "unusual"
+          ],
+          "answer": 1,
+          "skill": "word-form",
+          "why": {
+            "en": "\"As usual\" is a fixed phrase meaning \"in the normal way\".",
+            "ja": "「as usual（いつものように）」は決まった言い方です。"
+          }
+        },
+        {
+          "id": "p6-001-q4",
+          "options": [
+            "questions",
+            "question",
+            "questioned",
+            "questioning"
+          ],
+          "answer": 0,
+          "skill": "agreement",
+          "why": {
+            "en": "After \"any\", a countable noun is usually plural: \"any questions\".",
+            "ja": "「any」の後に数えられる名詞が来るときは複数形にします。「any questions」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p6-002",
+      "part": 6,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "notice",
+          "title": "Notice to tenants: water supply interruption",
+          "body": "Menara Damai management would like to inform all tenants that the water supply will be {{1}} on Saturday, 22 November, from 9 a.m. to 3 p.m. During this time, workers will replace the main pipes on the ground floor.\n\nRestrooms on all floors will be closed {{2}} the work. Portable toilets will be available in the car park. {{3}}\n\nWe apologise for any inconvenience and thank you for your {{4}}. For questions, please call the management office at extension 210."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p6-002-q1",
+          "options": [
+            "interrupting",
+            "interrupted",
+            "interruption",
+            "interrupts"
+          ],
+          "answer": 1,
+          "skill": "word-form",
+          "why": {
+            "en": "\"Will be\" plus a past participle makes the passive: the supply will be interrupted.",
+            "ja": "「will be + 過去分詞」で受動態になります。水の供給が「止められる」。"
+          }
+        },
+        {
+          "id": "p6-002-q2",
+          "options": [
+            "while",
+            "since",
+            "during",
+            "along"
+          ],
+          "answer": 2,
+          "skill": "preposition",
+          "why": {
+            "en": "A noun phrase (\"the work\") follows, so use the preposition \"during\". \"While\" needs a clause.",
+            "ja": "後ろが名詞句（the work）なので前置詞「during」。「while」の後には節が必要です。"
+          }
+        },
+        {
+          "id": "p6-002-q3",
+          "options": [
+            "The new pipes were installed in the lobby last month.",
+            "Restrooms on the ground floor have recently been renovated.",
+            "The car park will be closed for repainting all weekend.",
+            "Tenants are advised to store some drinking water before Saturday."
+          ],
+          "answer": 3,
+          "skill": "insert",
+          "why": {
+            "en": "The notice is about how to cope with no water, so advice to store water fits. The pipes sentence and the car park sentence contradict the notice.",
+            "ja": "断水への備えについてのお知らせなので、水をためておくよう勧める文が合います。配管と駐車場の文はお知らせの内容と矛盾します。"
+          }
+        },
+        {
+          "id": "p6-002-q4",
+          "options": [
+            "patience",
+            "patient",
+            "patiently",
+            "patients"
+          ],
+          "answer": 0,
+          "skill": "word-form",
+          "why": {
+            "en": "After \"your\", the blank needs a noun meaning calm waiting: \"patience\". \"Patients\" are people seeing a doctor.",
+            "ja": "「your」の後には名詞が必要で、「我慢強さ」を表す「patience」が正解です。「patients」は「患者」です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p6-003",
+      "part": 6,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "article",
+          "title": "Kuching bakery expands to three new outlets",
+          "body": "Rumah Roti, a family bakery in Kuching, will open three new outlets in Sibu, Miri and Bintulu next year. The bakery, which started as a small stall in 2008, is {{1}} for its kek lapis and wholemeal bread.\n\n\"Our customers in other towns kept asking when we would come to them,\" said owner Grace Ling. {{2}} The new outlets will create about 45 jobs.\n\nTo keep quality high, all three outlets will receive bread from the main kitchen in Kuching every morning, {{3}} cakes will be baked on site. Ms. Ling said the company is also {{4}} an online ordering service."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p6-003-q1",
+          "options": [
+            "known",
+            "knowing",
+            "knows",
+            "knew"
+          ],
+          "answer": 0,
+          "skill": "word-form",
+          "why": {
+            "en": "\"Be known for\" means \"be famous for\" and uses the past participle.",
+            "ja": "「be known for」は「…で知られている」という意味で、過去分詞を使います。"
+          }
+        },
+        {
+          "id": "p6-003-q2",
+          "options": [
+            "The stall closed permanently in 2010.",
+            "She added that the expansion had been planned for more than two years.",
+            "Kek lapis is only served at weddings in Sarawak.",
+            "Bintulu is the oldest town in the state."
+          ],
+          "answer": 1,
+          "skill": "insert",
+          "why": {
+            "en": "The sentence continues Ms. Ling's comments about the expansion. The stall sentence clashes with the bakery's story, and the other two are off topic.",
+            "ja": "拡大についてのリン氏の話を続ける文が合います。屋台の文はパン屋の経緯と合わず、他の2つは話題からずれています。"
+          }
+        },
+        {
+          "id": "p6-003-q3",
+          "options": [
+            "because",
+            "unless",
+            "while",
+            "so"
+          ],
+          "answer": 2,
+          "skill": "conjunction",
+          "why": {
+            "en": "The sentence contrasts bread made in Kuching with cakes baked at each outlet, so use \"while\".",
+            "ja": "クチンで作るパンと各店で焼くケーキを対比しているので「while」を使います。"
+          }
+        },
+        {
+          "id": "p6-003-q4",
+          "options": [
+            "develops",
+            "developed",
+            "development",
+            "developing"
+          ],
+          "answer": 3,
+          "skill": "tense",
+          "why": {
+            "en": "\"Is also ___\" describes work going on now, so use the present continuous: \"is developing\".",
+            "ja": "「is also ___」は現在進行中の取り組みを表すので現在進行形「is developing」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p6-004",
+      "part": 6,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "memo",
+          "head": [
+            "To: Sales team",
+            "From: Daniel Chong, Sales Director",
+            "Re: Quarterly targets"
+          ],
+          "body": "I am pleased to share that our team {{1}} its sales target for the third quarter by 12 percent. This is the best result since the team was formed.\n\n{{2}} In particular, the Ipoh and Seremban branches brought in several new corporate clients.\n\nFor the fourth quarter, the target will rise by 8 percent. I believe this is {{3}} if we keep the same focus. Our next team meeting will be held on 5 October, and I will explain the new {{4}} plan then."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p6-004-q1",
+          "options": [
+            "exceeds",
+            "will exceed",
+            "exceeding",
+            "exceeded"
+          ],
+          "answer": 3,
+          "skill": "tense",
+          "why": {
+            "en": "The third quarter is finished and the result is known, so use the past simple.",
+            "ja": "第3四半期は終わって結果が出ているので過去形を使います。"
+          }
+        },
+        {
+          "id": "p6-004-q2",
+          "options": [
+            "Please submit your leave applications by Friday.",
+            "I would like to thank everyone for their hard work.",
+            "The fourth quarter target has been cancelled.",
+            "Our competitors also reported record profits."
+          ],
+          "answer": 1,
+          "skill": "insert",
+          "why": {
+            "en": "The next sentence starts \"In particular\" and praises two branches, so a general thank-you comes before it. The cancelled target contradicts the memo.",
+            "ja": "次の文は「In particular」で2つの支店をたたえているので、その前に全員への感謝の文が来ます。目標中止の文はメモと矛盾します。"
+          }
+        },
+        {
+          "id": "p6-004-q3",
+          "options": [
+            "achievable",
+            "achieve",
+            "achievement",
+            "achievably"
+          ],
+          "answer": 0,
+          "skill": "word-form",
+          "why": {
+            "en": "After \"this is\", an adjective describes the target: \"achievable\" means possible to reach.",
+            "ja": "「this is」の後には目標を説明する形容詞が入ります。「achievable」は「達成できる」。"
+          }
+        },
+        {
+          "id": "p6-004-q4",
+          "options": [
+            "invention",
+            "instance",
+            "incentive",
+            "intention"
+          ],
+          "answer": 2,
+          "skill": "vocabulary",
+          "why": {
+            "en": "An \"incentive plan\" rewards staff for reaching targets, which fits a memo about sales goals.",
+            "ja": "「incentive plan（報奨制度）」は目標達成に対する報酬の仕組みで、売上目標のメモに合います。"
+          }
+        }
+      ]
+    }
+  ]
+}

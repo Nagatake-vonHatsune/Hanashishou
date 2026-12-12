@@ -38,3 +38,6 @@ export const loadFocusIndex = (target: string = currentTarget()) => fetchJson<im
 export const loadFocusLesson = (id: string, target: string = currentTarget()) => fetchJson<import('../focus/types').Lesson>(`${focusBase(target)}/lessons/${encodeURIComponent(id)}.json`);
 export const loadFocusPack = <P extends import('../focus/types').FocusPack = import('../focus/types').FocusPack>(id: string, target: string = currentTarget()) =>
   fetchJson<P>(`${focusBase(target)}/${encodeURIComponent(id)}.json`);
+
+/** Exam practice (English learners only for now): every set in one file, written by scripts/exam-content.ts. */
+export const loadExamBank = () => fetchJson<import('../exam/types').ExamBank>('exam/en/reading.json');
