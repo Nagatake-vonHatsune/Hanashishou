@@ -143,6 +143,18 @@ describe('Focus content (Sam, 15 Nov 2026 brief)', () => {
     }
   });
 
+  // Trouble spots for Japanese speakers (Sam, 12 Dec 2026): their own shelf on Focus home.
+  it('trouble-spot grammar packs: 45 items, 15 per band, all three item types, on the trouble shelf', () => {
+    for (const id of ['articles', 'countables']) {
+      const g = read<GrammarPack>(`${id}.json`);
+      expect(g.group, id).toBe('trouble');
+      expect(g.items, id).toHaveLength(45);
+      for (const b of FOCUS_BANDS) expect(g.items.filter((i) => i.band === b).length, `${id} band ${b}`).toBe(15);
+      expect(new Set(g.items.map((i) => i.type))).toEqual(new Set(['choose', 'fix', 'build']));
+      for (const i of g.items) if (i.type === 'fix') expect(applyFix(i.sentence, i.options[0].text), i.id).toBe(i.corrected);
+    }
+  });
+
   it('eight emails on the eight topics, each with 3 to 5 gaps in three registers and models at bands 2-4', () => {
     const e = read<EmailPack>('emails.json');
     expect(e.emails.map((x) => x.id)).toEqual(['ask-info', 'reschedule', 'confirm', 'chase', 'decline', 'introduce', 'apologise', 'complaint']);

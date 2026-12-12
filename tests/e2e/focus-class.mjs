@@ -157,6 +157,9 @@ async function runInner(browser, cfg, setPage) {
   log(`base font ${fs0.toFixed(1)}px`);
   check(fs0 >= 14 && fs0 <= 34, `${cfg.name}: class font size ${fs0}px is outside 14-34px`);
   if (cfg.name === '844x390') await shot('focus-home');
+  // Trouble spots for Japanese speakers: their own shelf, after the other packs.
+  const trouble = page.locator('[data-testid=pack-group-trouble] [data-testid=focus-pack]');
+  check((await trouble.count()) >= 2, `${cfg.name}: the trouble-spots shelf should list its packs (got ${await trouble.count()})`);
 
   // The Record switch is off by default.
   const rec = page.getByTestId('class-record');

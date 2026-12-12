@@ -1,0 +1,2549 @@
+{
+ "id": "countables",
+ "kind": "grammar",
+ "icon": "🔢",
+ "order": 7,
+ "group": "trouble",
+ "title": {
+  "en": "Plurals and countable nouns",
+  "ja": "複数形と数えられる名詞",
+  "ja_en": "Plurals and countable nouns",
+  "ms": "Jamak dan kata nama boleh dikira"
+ },
+ "summary": {
+  "en": "informations, a furniture, less people: when English nouns take -s, and many or much.",
+  "ja": "informations, a furniture, less people：英語の名詞に -s がつくとき、many と much の使い分け。",
+  "ja_en": "informations, a furniture, less people: when English nouns take -s, and choosing many and much.",
+  "ms": "informations, a furniture, less people: bila kata nama Inggeris ada -s, dan many atau much."
+ },
+ "topics": {
+  "unc": {
+   "en": "Uncountable nouns",
+   "ja": "数えられない名詞",
+   "ja_en": "Uncountable nouns",
+   "ms": "Kata nama tak boleh dikira"
+  },
+  "plural": {
+   "en": "Plural forms",
+   "ja": "複数形",
+   "ja_en": "Plural forms",
+   "ms": "Bentuk jamak"
+  },
+  "quant": {
+   "en": "many, much, fewer, less",
+   "ja": "many, much, fewer, less",
+   "ja_en": "many, much, fewer, less",
+   "ms": "many, much, fewer, less"
+  },
+  "agree": {
+   "en": "Verb agreement",
+   "ja": "動詞の一致",
+   "ja_en": "Verb agreement",
+   "ms": "Persetujuan kata kerja"
+  },
+  "confusing": {
+   "en": "Easy-to-confuse nouns",
+   "ja": "まぎらわしい名詞",
+   "ja_en": "Confusing nouns",
+   "ms": "Kata nama yang mudah keliru"
+  }
+ },
+ "items": [
+  {
+   "id": "cnt-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "unc",
+   "context": "Reply to a supplier from Kenari Foods",
+   "prompt": "Thank you for the ___ about the new delivery times.",
+   "options": [
+    {
+     "text": "information",
+     "meaning": {
+      "en": "information = right; information is uncountable in English, so no -s and no a/an.",
+      "ja": "information ＝ 正しい。英語の information は数えられないので、-s も a/an もつけない。",
+      "ja_en": "information = correct. In English information is uncountable, so no -s and no a/an.",
+      "ms": "information = betul; information tak boleh dikira dalam bahasa Inggeris, jadi tiada -s dan tiada a/an."
+     },
+     "why": {
+      "en": "information is uncountable in English, so it stays in this form even for a lot.",
+      "ja": "英語の information は数えられないので、多くてもこの形のままです。",
+      "ja_en": "In English information is uncountable, so even if there is a lot it stays this form.",
+      "ms": "information tak boleh dikira dalam bahasa Inggeris, jadi bentuknya kekal walaupun banyak."
+     }
+    },
+    {
+     "text": "informations",
+     "meaning": {
+      "en": "informations = wrong; information has no plural in English.",
+      "ja": "informations ＝ まちがい。英語の information には複数形がない。",
+      "ja_en": "informations = wrong. English information has no plural form.",
+      "ms": "informations = salah; information tiada bentuk jamak dalam bahasa Inggeris."
+     },
+     "why": {
+      "en": "information is uncountable, so it never takes -s, even when there is a lot of it.",
+      "ja": "information は数えられないので、たくさんあっても -s はつけません。",
+      "ja_en": "information is uncountable, so even if there is a lot, don't attach -s.",
+      "ms": "information tak boleh dikira, jadi tidak pernah ada -s, walaupun banyak."
+     }
+    },
+    {
+     "text": "an information",
+     "meaning": {
+      "en": "an information = wrong; information is uncountable, so it can't take a or an.",
+      "ja": "an information ＝ まちがい。information は数えられないので a/an はつけられない。",
+      "ja_en": "an information = wrong. information is uncountable, so a/an can't be attached.",
+      "ms": "an information = salah; information tak boleh dikira, jadi tidak boleh guna a atau an."
+     },
+     "why": {
+      "en": "A or an means 'one', but information can't be counted. Use no article, or 'some'.",
+      "ja": "a/an は「一つ」という意味ですが、information は数えられません。冠詞なしか some を使います。",
+      "ja_en": "a/an means 'one', but information can't be counted. Use no article or some.",
+      "ms": "A atau an bermaksud 'satu', tetapi information tak boleh dikira. Guna tanpa artikel, atau 'some'."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Some nouns are uncountable in English: information, advice, furniture, equipment, feedback, luggage, help, work. No -s, no a/an. To count them: a piece of information, an item of equipment.",
+    "ja": "英語で数えられない名詞があります：information, advice, furniture, equipment, feedback, luggage, help, work。-s も a/an もつけません。数えるときは a piece of information, an item of equipment。",
+    "ja_en": "Some nouns are uncountable in English: information, advice, furniture, equipment, feedback, luggage, help, work. No -s or a/an. To count: a piece of information, an item of equipment.",
+    "ms": "Sesetengah kata nama tak boleh dikira dalam bahasa Inggeris: information, advice, furniture, equipment, feedback, luggage, help, work. Tiada -s, tiada a/an. Untuk mengira: a piece of information, an item of equipment."
+   }
+  },
+  {
+   "id": "cnt-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "unc",
+   "context": "Office move at Mutiara Digital",
+   "prompt": "We need to buy new ___ for the meeting room.",
+   "options": [
+    {
+     "text": "furniture",
+     "meaning": {
+      "en": "furniture = right; furniture is uncountable in English, so no -s and no a/an.",
+      "ja": "furniture ＝ 正しい。英語の furniture は数えられないので、-s も a/an もつけない。",
+      "ja_en": "furniture = correct. In English furniture is uncountable, so no -s and no a/an.",
+      "ms": "furniture = betul; furniture tak boleh dikira dalam bahasa Inggeris, jadi tiada -s dan tiada a/an."
+     },
+     "why": {
+      "en": "furniture is uncountable in English, so it stays in this form even for a lot.",
+      "ja": "英語の furniture は数えられないので、多くてもこの形のままです。",
+      "ja_en": "In English furniture is uncountable, so even if there is a lot it stays this form.",
+      "ms": "furniture tak boleh dikira dalam bahasa Inggeris, jadi bentuknya kekal walaupun banyak."
+     }
+    },
+    {
+     "text": "furnitures",
+     "meaning": {
+      "en": "furnitures = wrong; furniture has no plural in English.",
+      "ja": "furnitures ＝ まちがい。英語の furniture には複数形がない。",
+      "ja_en": "furnitures = wrong. English furniture has no plural form.",
+      "ms": "furnitures = salah; furniture tiada bentuk jamak dalam bahasa Inggeris."
+     },
+     "why": {
+      "en": "furniture is uncountable, so it never takes -s, even when there is a lot of it.",
+      "ja": "furniture は数えられないので、たくさんあっても -s はつけません。",
+      "ja_en": "furniture is uncountable, so even if there is a lot, don't attach -s.",
+      "ms": "furniture tak boleh dikira, jadi tidak pernah ada -s, walaupun banyak."
+     }
+    },
+    {
+     "text": "a furniture",
+     "meaning": {
+      "en": "a furniture = wrong; furniture is uncountable, so it can't take a or an.",
+      "ja": "a furniture ＝ まちがい。furniture は数えられないので a/an はつけられない。",
+      "ja_en": "a furniture = wrong. furniture is uncountable, so a/an can't be attached.",
+      "ms": "a furniture = salah; furniture tak boleh dikira, jadi tidak boleh guna a atau an."
+     },
+     "why": {
+      "en": "A or an means 'one', but furniture can't be counted. Use no article, or 'some'.",
+      "ja": "a/an は「一つ」という意味ですが、furniture は数えられません。冠詞なしか some を使います。",
+      "ja_en": "a/an means 'one', but furniture can't be counted. Use no article or some.",
+      "ms": "A atau an bermaksud 'satu', tetapi furniture tak boleh dikira. Guna tanpa artikel, atau 'some'."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Some nouns are uncountable in English: information, advice, furniture, equipment, feedback, luggage, help, work. No -s, no a/an. To count them: a piece of information, an item of equipment.",
+    "ja": "英語で数えられない名詞があります：information, advice, furniture, equipment, feedback, luggage, help, work。-s も a/an もつけません。数えるときは a piece of information, an item of equipment。",
+    "ja_en": "Some nouns are uncountable in English: information, advice, furniture, equipment, feedback, luggage, help, work. No -s or a/an. To count: a piece of information, an item of equipment.",
+    "ms": "Sesetengah kata nama tak boleh dikira dalam bahasa Inggeris: information, advice, furniture, equipment, feedback, luggage, help, work. Tiada -s, tiada a/an. Untuk mengira: a piece of information, an item of equipment."
+   }
+  },
+  {
+   "id": "cnt-03",
+   "type": "choose",
+   "band": 2,
+   "topic": "plural",
+   "context": "Company profile for Seri Mas Logistics",
+   "prompt": "We have three ___ in Selangor and one in Johor.",
+   "options": [
+    {
+     "text": "warehouses",
+     "meaning": {
+      "en": "warehouses = plural; after a number above one, the noun takes -s.",
+      "ja": "warehouses ＝ 複数形。2以上の数の後では名詞に -s をつける。",
+      "ja_en": "warehouses = plural form. After a number of two or more, attach -s to the noun.",
+      "ms": "warehouses = jamak; selepas nombor lebih daripada satu, kata nama ada -s."
+     },
+     "why": {
+      "en": "English marks the plural on the noun itself: three warehouses, two meetings.",
+      "ja": "英語では名詞そのものに複数の印をつけます：three warehouses, two meetings。",
+      "ja_en": "In English, mark the plural on the noun itself: three warehouses, two meetings.",
+      "ms": "Bahasa Inggeris menandakan jamak pada kata nama itu sendiri: three warehouses, two meetings."
+     }
+    },
+    {
+     "text": "warehouse",
+     "meaning": {
+      "en": "warehouse = singular; after three, the noun needs -s.",
+      "ja": "warehouse ＝ 単数形。three の後では名詞に -s が必要。",
+      "ja_en": "warehouse = singular form. After three, the noun needs -s.",
+      "ms": "warehouse = tunggal; selepas three, kata nama perlu -s."
+     },
+     "why": {
+      "en": "Japanese doesn't change the noun after a number, but English does: three needs the plural.",
+      "ja": "日本語は数の後でも名詞の形が変わりませんが、英語は変わります。three の後は複数形です。",
+      "ja_en": "In Japanese the noun's form doesn't change after a number, but in English it does. After three, plural.",
+      "ms": "Bahasa Jepun tidak mengubah kata nama selepas nombor, tetapi bahasa Inggeris ya: three perlu jamak."
+     }
+    },
+    {
+     "text": "warehouse's",
+     "meaning": {
+      "en": "warehouse's = wrong; the apostrophe shows who owns something, not a plural.",
+      "ja": "warehouse's ＝ まちがい。アポストロフィは所有を表し、複数形ではない。",
+      "ja_en": "warehouse's = wrong. The apostrophe expresses possession, not plural.",
+      "ms": "warehouse's = salah; apostrofi menunjukkan pemilikan, bukan jamak."
+     },
+     "why": {
+      "en": "An apostrophe means 'belonging to'. A plural is just -s with no apostrophe.",
+      "ja": "アポストロフィは「〜の」という意味です。複数形はアポストロフィなしの -s だけです。",
+      "ja_en": "An apostrophe means 'of ~'. A plural is just -s without an apostrophe.",
+      "ms": "Apostrofi bermaksud 'kepunyaan'. Jamak hanya -s tanpa apostrofi."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Mark the plural on the noun: two meetings, one of our engineers. After each and every, use the singular. A plural never has an apostrophe.",
+    "ja": "複数は名詞そのもので表します：two meetings, one of our engineers。each と every の後は単数。複数形にアポストロフィはつけません。",
+    "ja_en": "Express plural with the noun itself: two meetings, one of our engineers. After each and every, singular. Plurals never have an apostrophe.",
+    "ms": "Tandakan jamak pada kata nama: two meetings, one of our engineers. Selepas each dan every, guna tunggal. Jamak tidak pernah ada apostrofi."
+   }
+  },
+  {
+   "id": "cnt-04",
+   "type": "choose",
+   "band": 2,
+   "topic": "unc",
+   "context": "After a practice presentation at Aozora Electronics",
+   "prompt": "Can you give me some ___ on my slides?",
+   "options": [
+    {
+     "text": "feedback",
+     "meaning": {
+      "en": "feedback = right; feedback is uncountable in English, so no -s and no a/an.",
+      "ja": "feedback ＝ 正しい。英語の feedback は数えられないので、-s も a/an もつけない。",
+      "ja_en": "feedback = correct. In English feedback is uncountable, so no -s and no a/an.",
+      "ms": "feedback = betul; feedback tak boleh dikira dalam bahasa Inggeris, jadi tiada -s dan tiada a/an."
+     },
+     "why": {
+      "en": "feedback is uncountable in English, so it stays in this form even for a lot.",
+      "ja": "英語の feedback は数えられないので、多くてもこの形のままです。",
+      "ja_en": "In English feedback is uncountable, so even if there is a lot it stays this form.",
+      "ms": "feedback tak boleh dikira dalam bahasa Inggeris, jadi bentuknya kekal walaupun banyak."
+     }
+    },
+    {
+     "text": "feedbacks",
+     "meaning": {
+      "en": "feedbacks = wrong; feedback has no plural in English.",
+      "ja": "feedbacks ＝ まちがい。英語の feedback には複数形がない。",
+      "ja_en": "feedbacks = wrong. English feedback has no plural form.",
+      "ms": "feedbacks = salah; feedback tiada bentuk jamak dalam bahasa Inggeris."
+     },
+     "why": {
+      "en": "feedback is uncountable, so it never takes -s, even when there is a lot of it.",
+      "ja": "feedback は数えられないので、たくさんあっても -s はつけません。",
+      "ja_en": "feedback is uncountable, so even if there is a lot, don't attach -s.",
+      "ms": "feedback tak boleh dikira, jadi tidak pernah ada -s, walaupun banyak."
+     }
+    },
+    {
+     "text": "a feedback",
+     "meaning": {
+      "en": "a feedback = wrong; feedback is uncountable, so it can't take a or an.",
+      "ja": "a feedback ＝ まちがい。feedback は数えられないので a/an はつけられない。",
+      "ja_en": "a feedback = wrong. feedback is uncountable, so a/an can't be attached.",
+      "ms": "a feedback = salah; feedback tak boleh dikira, jadi tidak boleh guna a atau an."
+     },
+     "why": {
+      "en": "A or an means 'one', but feedback can't be counted. Use no article, or 'some'.",
+      "ja": "a/an は「一つ」という意味ですが、feedback は数えられません。冠詞なしか some を使います。",
+      "ja_en": "a/an means 'one', but feedback can't be counted. Use no article or some.",
+      "ms": "A atau an bermaksud 'satu', tetapi feedback tak boleh dikira. Guna tanpa artikel, atau 'some'."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Some nouns are uncountable in English: information, advice, furniture, equipment, feedback, luggage, help, work. No -s, no a/an. To count them: a piece of information, an item of equipment.",
+    "ja": "英語で数えられない名詞があります：information, advice, furniture, equipment, feedback, luggage, help, work。-s も a/an もつけません。数えるときは a piece of information, an item of equipment。",
+    "ja_en": "Some nouns are uncountable in English: information, advice, furniture, equipment, feedback, luggage, help, work. No -s or a/an. To count: a piece of information, an item of equipment.",
+    "ms": "Sesetengah kata nama tak boleh dikira dalam bahasa Inggeris: information, advice, furniture, equipment, feedback, luggage, help, work. Tiada -s, tiada a/an. Untuk mengira: a piece of information, an item of equipment."
+   }
+  },
+  {
+   "id": "cnt-05",
+   "type": "choose",
+   "band": 2,
+   "topic": "quant",
+   "context": "Planning a training day at Tsubame Components",
+   "prompt": "How ___ people are coming to the training?",
+   "options": [
+    {
+     "text": "many",
+     "meaning": {
+      "en": "many = with plural countable nouns: how many people, how many boxes.",
+      "ja": "many ＝ 数えられる名詞の複数形と使う：how many people, how many boxes。",
+      "ja_en": "many = used with plural countable nouns: how many people, how many boxes.",
+      "ms": "many = dengan kata nama jamak boleh dikira: how many people, how many boxes."
+     },
+     "why": {
+      "en": "People can be counted, so ask 'how many'.",
+      "ja": "人は数えられるので、how many と聞きます。",
+      "ja_en": "People can be counted, so ask how many.",
+      "ms": "Orang boleh dikira, jadi tanya 'how many'."
+     }
+    },
+    {
+     "text": "much",
+     "meaning": {
+      "en": "much = only with uncountable nouns; people can be counted.",
+      "ja": "much ＝ 数えられない名詞だけ。people は数えられる。",
+      "ja_en": "much = uncountable nouns only. people can be counted.",
+      "ms": "much = hanya dengan kata nama tak boleh dikira; people boleh dikira."
+     },
+     "why": {
+      "en": "people can be counted, so use many, not much.",
+      "ja": "people は数えられるので、much ではなく many です。",
+      "ja_en": "people can be counted, so it is many, not much.",
+      "ms": "people boleh dikira, jadi guna many, bukan much."
+     }
+    },
+    {
+     "text": "a lot",
+     "meaning": {
+      "en": "a lot = not used after how; say how many or how much.",
+      "ja": "a lot ＝ how の後には使わない。how many か how much と言う。",
+      "ja_en": "a lot = not used after how. Say how many or how much.",
+      "ms": "a lot = tidak digunakan selepas how; sebut how many atau how much."
+     },
+     "why": {
+      "en": "'How a lot' isn't English. Questions use how many or how much.",
+      "ja": "how a lot という英語はありません。疑問文では how many か how much を使います。",
+      "ja_en": "There is no English 'how a lot'. In questions use how many or how much.",
+      "ms": "'How a lot' bukan bahasa Inggeris. Soalan guna how many atau how much."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Countable: many, few, a few, fewer, a number of. Uncountable: much, little, a little, less, an amount of.",
+    "ja": "数えられる：many, few, a few, fewer, a number of。数えられない：much, little, a little, less, an amount of。",
+    "ja_en": "Countable: many, few, a few, fewer, a number of. Uncountable: much, little, a little, less, an amount of.",
+    "ms": "Boleh dikira: many, few, a few, fewer, a number of. Tak boleh dikira: much, little, a little, less, an amount of."
+   }
+  },
+  {
+   "id": "cnt-06",
+   "type": "choose",
+   "band": 2,
+   "topic": "quant",
+   "context": "Planning a site visit with a client",
+   "prompt": "How ___ time do we need for the factory tour?",
+   "options": [
+    {
+     "text": "much",
+     "meaning": {
+      "en": "much = with uncountable nouns: how much time, how much money.",
+      "ja": "much ＝ 数えられない名詞と使う：how much time, how much money。",
+      "ja_en": "much = used with uncountable nouns: how much time, how much money.",
+      "ms": "much = dengan kata nama tak boleh dikira: how much time, how much money."
+     },
+     "why": {
+      "en": "time is uncountable here, so use much.",
+      "ja": "ここの time は数えられないので、much を使います。",
+      "ja_en": "time here is uncountable, so use much.",
+      "ms": "time tak boleh dikira di sini, jadi guna much."
+     }
+    },
+    {
+     "text": "many",
+     "meaning": {
+      "en": "many = only with plural countable nouns; time is uncountable here.",
+      "ja": "many ＝ 数えられる名詞の複数形だけ。ここの time は数えられない。",
+      "ja_en": "many = only countable plural nouns. time here is uncountable.",
+      "ms": "many = hanya dengan kata nama jamak boleh dikira; time tak boleh dikira di sini."
+     },
+     "why": {
+      "en": "time is uncountable here, so many doesn't fit. Use much.",
+      "ja": "ここの time は数えられないので many は合いません。much を使います。",
+      "ja_en": "time here is uncountable, so many doesn't fit. Use much.",
+      "ms": "time tak boleh dikira di sini, jadi many tidak sesuai. Guna much."
+     }
+    },
+    {
+     "text": "a few",
+     "meaning": {
+      "en": "a few = with plural countable nouns; time is uncountable, so use a little.",
+      "ja": "a few ＝ 数えられる名詞の複数形と使う。time は数えられないので a little。",
+      "ja_en": "a few = used with countable plural nouns. time is uncountable, so a little.",
+      "ms": "a few = dengan kata nama jamak boleh dikira; time tak boleh dikira, jadi guna a little."
+     },
+     "why": {
+      "en": "A few is for things you can count. time needs much or a little.",
+      "ja": "a few は数えられるもの用です。time には much や a little を使います。",
+      "ja_en": "a few is for countable things. For time use much or a little.",
+      "ms": "A few untuk benda yang boleh dikira. time perlu much atau a little."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Countable: many, few, a few, fewer, a number of. Uncountable: much, little, a little, less, an amount of.",
+    "ja": "数えられる：many, few, a few, fewer, a number of。数えられない：much, little, a little, less, an amount of。",
+    "ja_en": "Countable: many, few, a few, fewer, a number of. Uncountable: much, little, a little, less, an amount of.",
+    "ms": "Boleh dikira: many, few, a few, fewer, a number of. Tak boleh dikira: much, little, a little, less, an amount of."
+   }
+  },
+  {
+   "id": "cnt-07",
+   "type": "choose",
+   "band": 2,
+   "topic": "unc",
+   "context": "Message to a colleague at Hoshizora Trading",
+   "prompt": "Sorry, I can't join you. I have a lot of ___ to finish before Friday.",
+   "options": [
+    {
+     "text": "work",
+     "meaning": {
+      "en": "work = right; work is uncountable in English, so no -s and no a/an.",
+      "ja": "work ＝ 正しい。英語の work は数えられないので、-s も a/an もつけない。",
+      "ja_en": "work = correct. In English work is uncountable, so no -s and no a/an.",
+      "ms": "work = betul; work tak boleh dikira dalam bahasa Inggeris, jadi tiada -s dan tiada a/an."
+     },
+     "why": {
+      "en": "work is uncountable in English, so it stays in this form even for a lot.",
+      "ja": "英語の work は数えられないので、多くてもこの形のままです。",
+      "ja_en": "In English work is uncountable, so even if there is a lot it stays this form.",
+      "ms": "work tak boleh dikira dalam bahasa Inggeris, jadi bentuknya kekal walaupun banyak."
+     }
+    },
+    {
+     "text": "works",
+     "meaning": {
+      "en": "works = a factory or works of art; for tasks, work has no -s.",
+      "ja": "works ＝ 工場や作品という意味。仕事の意味の work には -s をつけない。",
+      "ja_en": "works = means factory or artworks. work meaning job has no -s.",
+      "ms": "works = kilang atau karya seni; untuk tugas, work tiada -s."
+     },
+     "why": {
+      "en": "Work meaning tasks is uncountable. 'Works' means a factory or artworks.",
+      "ja": "仕事という意味の work は数えられません。works は工場や作品という意味です。",
+      "ja_en": "work meaning job is uncountable. works means a factory or works.",
+      "ms": "Work yang bermaksud tugas tak boleh dikira. 'Works' bermaksud kilang atau karya seni."
+     }
+    },
+    {
+     "text": "a work",
+     "meaning": {
+      "en": "a work = wrong; work is uncountable, so it can't take a or an.",
+      "ja": "a work ＝ まちがい。work は数えられないので a/an はつけられない。",
+      "ja_en": "a work = wrong. work is uncountable, so a/an can't be attached.",
+      "ms": "a work = salah; work tak boleh dikira, jadi tidak boleh guna a atau an."
+     },
+     "why": {
+      "en": "A or an means 'one', but work can't be counted. Use no article, or 'some'.",
+      "ja": "a/an は「一つ」という意味ですが、work は数えられません。冠詞なしか some を使います。",
+      "ja_en": "a/an means 'one', but work can't be counted. Use no article or some.",
+      "ms": "A atau an bermaksud 'satu', tetapi work tak boleh dikira. Guna tanpa artikel, atau 'some'."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Some nouns are uncountable in English: information, advice, furniture, equipment, feedback, luggage, help, work. No -s, no a/an. To count them: a piece of information, an item of equipment.",
+    "ja": "英語で数えられない名詞があります：information, advice, furniture, equipment, feedback, luggage, help, work。-s も a/an もつけません。数えるときは a piece of information, an item of equipment。",
+    "ja_en": "Some nouns are uncountable in English: information, advice, furniture, equipment, feedback, luggage, help, work. No -s or a/an. To count: a piece of information, an item of equipment.",
+    "ms": "Sesetengah kata nama tak boleh dikira dalam bahasa Inggeris: information, advice, furniture, equipment, feedback, luggage, help, work. Tiada -s, tiada a/an. Untuk mengira: a piece of information, an item of equipment."
+   }
+  },
+  {
+   "id": "cnt-08",
+   "type": "choose",
+   "band": 2,
+   "topic": "plural",
+   "context": "Notice at the front desk of Midori Engineering",
+   "prompt": "Each ___ gets a name tag at the front desk.",
+   "options": [
+    {
+     "text": "visitor",
+     "meaning": {
+      "en": "visitor = singular; each and every are followed by one singular noun.",
+      "ja": "visitor ＝ 単数形。each と every の後は単数名詞。",
+      "ja_en": "visitor = singular form. After each and every, a singular noun.",
+      "ms": "visitor = tunggal; each dan every diikuti satu kata nama tunggal."
+     },
+     "why": {
+      "en": "Each and every look at people one by one, so the noun stays singular.",
+      "ja": "each と every は一人ずつ見るので、名詞は単数のままです。",
+      "ja_en": "each and every look at them one at a time, so the noun stays singular.",
+      "ms": "Each dan every melihat satu demi satu, jadi kata nama kekal tunggal."
+     }
+    },
+    {
+     "text": "visitors",
+     "meaning": {
+      "en": "visitors = plural; each and every take a singular noun.",
+      "ja": "visitors ＝ 複数形。each と every には単数名詞が続く。",
+      "ja_en": "visitors = plural form. Each and every are followed by a singular noun.",
+      "ms": "visitors = jamak; each dan every menggunakan kata nama tunggal."
+     },
+     "why": {
+      "en": "After each or every, use the singular: each visitor, every engineer.",
+      "ja": "each や every の後は単数形です：each visitor, every engineer。",
+      "ja_en": "After each or every, it is singular: each visitor, every engineer.",
+      "ms": "Selepas each atau every, guna tunggal: each visitor, every engineer."
+     }
+    },
+    {
+     "text": "visitor's",
+     "meaning": {
+      "en": "visitor's = wrong; the apostrophe shows who owns something, not a plural.",
+      "ja": "visitor's ＝ まちがい。アポストロフィは所有を表し、複数形ではない。",
+      "ja_en": "visitor's = wrong. The apostrophe expresses possession, not plural.",
+      "ms": "visitor's = salah; apostrofi menunjukkan pemilikan, bukan jamak."
+     },
+     "why": {
+      "en": "An apostrophe means 'belonging to'. A plural is just -s with no apostrophe.",
+      "ja": "アポストロフィは「〜の」という意味です。複数形はアポストロフィなしの -s だけです。",
+      "ja_en": "An apostrophe means 'of ~'. A plural is just -s without an apostrophe.",
+      "ms": "Apostrofi bermaksud 'kepunyaan'. Jamak hanya -s tanpa apostrofi."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Mark the plural on the noun: two meetings, one of our engineers. After each and every, use the singular. A plural never has an apostrophe.",
+    "ja": "複数は名詞そのもので表します：two meetings, one of our engineers。each と every の後は単数。複数形にアポストロフィはつけません。",
+    "ja_en": "Express plural with the noun itself: two meetings, one of our engineers. After each and every, singular. Plurals never have an apostrophe.",
+    "ms": "Tandakan jamak pada kata nama: two meetings, one of our engineers. Selepas each dan every, guna tunggal. Jamak tidak pernah ada apostrofi."
+   }
+  },
+  {
+   "id": "cnt-09",
+   "type": "choose",
+   "band": 2,
+   "topic": "unc",
+   "context": "Safety meeting at Aozora Electronics",
+   "prompt": "All our ___ is checked every month.",
+   "options": [
+    {
+     "text": "equipment",
+     "meaning": {
+      "en": "equipment = right; equipment is uncountable in English, so no -s and no a/an.",
+      "ja": "equipment ＝ 正しい。英語の equipment は数えられないので、-s も a/an もつけない。",
+      "ja_en": "equipment = correct. In English equipment is uncountable, so no -s and no a/an.",
+      "ms": "equipment = betul; equipment tak boleh dikira dalam bahasa Inggeris, jadi tiada -s dan tiada a/an."
+     },
+     "why": {
+      "en": "equipment is uncountable in English, so it stays in this form even for a lot.",
+      "ja": "英語の equipment は数えられないので、多くてもこの形のままです。",
+      "ja_en": "In English equipment is uncountable, so even if there is a lot it stays this form.",
+      "ms": "equipment tak boleh dikira dalam bahasa Inggeris, jadi bentuknya kekal walaupun banyak."
+     }
+    },
+    {
+     "text": "equipments",
+     "meaning": {
+      "en": "equipments = wrong; equipment has no plural in English.",
+      "ja": "equipments ＝ まちがい。英語の equipment には複数形がない。",
+      "ja_en": "equipments = wrong. English equipment has no plural form.",
+      "ms": "equipments = salah; equipment tiada bentuk jamak dalam bahasa Inggeris."
+     },
+     "why": {
+      "en": "equipment is uncountable, so it never takes -s, even when there is a lot of it.",
+      "ja": "equipment は数えられないので、たくさんあっても -s はつけません。",
+      "ja_en": "equipment is uncountable, so even if there is a lot, don't attach -s.",
+      "ms": "equipment tak boleh dikira, jadi tidak pernah ada -s, walaupun banyak."
+     }
+    },
+    {
+     "text": "an equipment",
+     "meaning": {
+      "en": "an equipment = wrong; equipment is uncountable, so it can't take a or an.",
+      "ja": "an equipment ＝ まちがい。equipment は数えられないので a/an はつけられない。",
+      "ja_en": "an equipment = wrong. equipment is uncountable, so a/an can't be attached.",
+      "ms": "an equipment = salah; equipment tak boleh dikira, jadi tidak boleh guna a atau an."
+     },
+     "why": {
+      "en": "A or an means 'one', but equipment can't be counted. Use no article, or 'some'.",
+      "ja": "a/an は「一つ」という意味ですが、equipment は数えられません。冠詞なしか some を使います。",
+      "ja_en": "a/an means 'one', but equipment can't be counted. Use no article or some.",
+      "ms": "A atau an bermaksud 'satu', tetapi equipment tak boleh dikira. Guna tanpa artikel, atau 'some'."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Some nouns are uncountable in English: information, advice, furniture, equipment, feedback, luggage, help, work. No -s, no a/an. To count them: a piece of information, an item of equipment.",
+    "ja": "英語で数えられない名詞があります：information, advice, furniture, equipment, feedback, luggage, help, work。-s も a/an もつけません。数えるときは a piece of information, an item of equipment。",
+    "ja_en": "Some nouns are uncountable in English: information, advice, furniture, equipment, feedback, luggage, help, work. No -s or a/an. To count: a piece of information, an item of equipment.",
+    "ms": "Sesetengah kata nama tak boleh dikira dalam bahasa Inggeris: information, advice, furniture, equipment, feedback, luggage, help, work. Tiada -s, tiada a/an. Untuk mengira: a piece of information, an item of equipment."
+   }
+  },
+  {
+   "id": "cnt-10",
+   "type": "choose",
+   "band": 2,
+   "topic": "agree",
+   "context": "Monthly update at Kenari Foods",
+   "prompt": "The news from the head office ___ good.",
+   "options": [
+    {
+     "text": "is",
+     "meaning": {
+      "en": "is = singular verb; news looks plural but is uncountable.",
+      "ja": "is ＝ 単数の動詞。news は複数形に見えるが数えられない名詞。",
+      "ja_en": "is = singular verb. news looks plural but is an uncountable noun.",
+      "ms": "is = kata kerja tunggal; news nampak jamak tetapi tak boleh dikira."
+     },
+     "why": {
+      "en": "News ends in -s but is uncountable, so it takes is.",
+      "ja": "news は -s で終わりますが数えられない名詞なので、is を使います。",
+      "ja_en": "news ends in -s but it is an uncountable noun, so use is.",
+      "ms": "News berakhir dengan -s tetapi tak boleh dikira, jadi guna is."
+     }
+    },
+    {
+     "text": "are",
+     "meaning": {
+      "en": "are = plural verb; news is uncountable and takes a singular verb.",
+      "ja": "are ＝ 複数の動詞。news は数えられないので単数の動詞。",
+      "ja_en": "are = plural verb. news is uncountable so singular verb.",
+      "ms": "are = kata kerja jamak; news tak boleh dikira dan guna kata kerja tunggal."
+     },
+     "why": {
+      "en": "Don't be fooled by the -s: news takes is, not are or were.",
+      "ja": "-s にまどわされないでください。news には are や were ではなく is です。",
+      "ja_en": "Don't be fooled by the -s. news takes is, not are or were.",
+      "ms": "Jangan tertipu dengan -s: news guna is, bukan are atau were."
+     }
+    },
+    {
+     "text": "be",
+     "meaning": {
+      "en": "be = base form; after a subject, use is.",
+      "ja": "be ＝ 原形。主語の後では is を使う。",
+      "ja_en": "be = base form. After a subject use is.",
+      "ms": "be = bentuk dasar; selepas subjek, guna is."
+     },
+     "why": {
+      "en": "A sentence needs a verb that matches its subject, so use is, not the base form be.",
+      "ja": "文には主語に合った形の動詞が必要なので、原形 be ではなく is を使います。",
+      "ja_en": "A sentence needs a verb form that matches the subject, so use is, not base form be.",
+      "ms": "Ayat perlu kata kerja yang sepadan dengan subjek, jadi guna is, bukan bentuk dasar be."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Watch the verb: news is, the police are, our staff are all, twenty kilometres is a long way.",
+    "ja": "動詞に注意：news is, the police are, our staff are all, twenty kilometres is a long way。",
+    "ja_en": "Watch the verb: news is, the police are, our staff are all, twenty kilometres is a long way.",
+    "ms": "Perhatikan kata kerja: news is, the police are, our staff are all, twenty kilometres is a long way."
+   }
+  },
+  {
+   "id": "cnt-11",
+   "type": "fix",
+   "band": 2,
+   "topic": "unc",
+   "context": "Email to a customer from Seri Mas Logistics",
+   "sentence": "Please send me the [informations] by email.",
+   "options": [
+    {
+     "text": "information",
+     "meaning": {
+      "en": "information = right; information is uncountable in English, so no -s and no a/an.",
+      "ja": "information ＝ 正しい。英語の information は数えられないので、-s も a/an もつけない。",
+      "ja_en": "information = correct. In English information is uncountable, so no -s and no a/an.",
+      "ms": "information = betul; information tak boleh dikira dalam bahasa Inggeris, jadi tiada -s dan tiada a/an."
+     },
+     "why": {
+      "en": "information is uncountable in English, so it stays in this form even for a lot.",
+      "ja": "英語の information は数えられないので、多くてもこの形のままです。",
+      "ja_en": "In English information is uncountable, so even if there is a lot it stays this form.",
+      "ms": "information tak boleh dikira dalam bahasa Inggeris, jadi bentuknya kekal walaupun banyak."
+     }
+    },
+    {
+     "text": "information's",
+     "meaning": {
+      "en": "information's = wrong; the apostrophe shows who owns something, not a plural.",
+      "ja": "information's ＝ まちがい。アポストロフィは所有を表し、複数形ではない。",
+      "ja_en": "information's = wrong. The apostrophe expresses possession, not plural.",
+      "ms": "information's = salah; apostrofi menunjukkan pemilikan, bukan jamak."
+     },
+     "why": {
+      "en": "An apostrophe means 'belonging to'. A plural is just -s with no apostrophe.",
+      "ja": "アポストロフィは「〜の」という意味です。複数形はアポストロフィなしの -s だけです。",
+      "ja_en": "An apostrophe means 'of ~'. A plural is just -s without an apostrophe.",
+      "ms": "Apostrofi bermaksud 'kepunyaan'. Jamak hanya -s tanpa apostrofi."
+     }
+    },
+    {
+     "text": "an information",
+     "meaning": {
+      "en": "an information = wrong; information is uncountable, so it can't take a or an.",
+      "ja": "an information ＝ まちがい。information は数えられないので a/an はつけられない。",
+      "ja_en": "an information = wrong. information is uncountable, so a/an can't be attached.",
+      "ms": "an information = salah; information tak boleh dikira, jadi tidak boleh guna a atau an."
+     },
+     "why": {
+      "en": "A or an means 'one', but information can't be counted. Use no article, or 'some'.",
+      "ja": "a/an は「一つ」という意味ですが、information は数えられません。冠詞なしか some を使います。",
+      "ja_en": "a/an means 'one', but information can't be counted. Use no article or some.",
+      "ms": "A atau an bermaksud 'satu', tetapi information tak boleh dikira. Guna tanpa artikel, atau 'some'."
+     }
+    }
+   ],
+   "corrected": "Please send me the information by email.",
+   "rule": {
+    "en": "Some nouns are uncountable in English: information, advice, furniture, equipment, feedback, luggage, help, work. No -s, no a/an. To count them: a piece of information, an item of equipment.",
+    "ja": "英語で数えられない名詞があります：information, advice, furniture, equipment, feedback, luggage, help, work。-s も a/an もつけません。数えるときは a piece of information, an item of equipment。",
+    "ja_en": "Some nouns are uncountable in English: information, advice, furniture, equipment, feedback, luggage, help, work. No -s or a/an. To count: a piece of information, an item of equipment.",
+    "ms": "Sesetengah kata nama tak boleh dikira dalam bahasa Inggeris: information, advice, furniture, equipment, feedback, luggage, help, work. Tiada -s, tiada a/an. Untuk mengira: a piece of information, an item of equipment."
+   }
+  },
+  {
+   "id": "cnt-12",
+   "type": "fix",
+   "band": 2,
+   "topic": "plural",
+   "context": "Calendar check at Mutiara Digital",
+   "sentence": "We have two [meeting] this afternoon.",
+   "options": [
+    {
+     "text": "meetings",
+     "meaning": {
+      "en": "meetings = plural; after a number above one, the noun takes -s.",
+      "ja": "meetings ＝ 複数形。2以上の数の後では名詞に -s をつける。",
+      "ja_en": "meetings = plural form. After a number of two or more, attach -s to the noun.",
+      "ms": "meetings = jamak; selepas nombor lebih daripada satu, kata nama ada -s."
+     },
+     "why": {
+      "en": "English marks the plural on the noun itself: three warehouses, two meetings.",
+      "ja": "英語では名詞そのものに複数の印をつけます：three warehouses, two meetings。",
+      "ja_en": "In English, mark the plural on the noun itself: three warehouses, two meetings.",
+      "ms": "Bahasa Inggeris menandakan jamak pada kata nama itu sendiri: three warehouses, two meetings."
+     }
+    },
+    {
+     "text": "meeting's",
+     "meaning": {
+      "en": "meeting's = wrong; the apostrophe shows who owns something, not a plural.",
+      "ja": "meeting's ＝ まちがい。アポストロフィは所有を表し、複数形ではない。",
+      "ja_en": "meeting's = wrong. The apostrophe expresses possession, not plural.",
+      "ms": "meeting's = salah; apostrofi menunjukkan pemilikan, bukan jamak."
+     },
+     "why": {
+      "en": "An apostrophe means 'belonging to'. A plural is just -s with no apostrophe.",
+      "ja": "アポストロフィは「〜の」という意味です。複数形はアポストロフィなしの -s だけです。",
+      "ja_en": "An apostrophe means 'of ~'. A plural is just -s without an apostrophe.",
+      "ms": "Apostrofi bermaksud 'kepunyaan'. Jamak hanya -s tanpa apostrofi."
+     }
+    },
+    {
+     "text": "a meeting",
+     "meaning": {
+      "en": "a meeting = wrong; a means one, so it can't follow a number like two.",
+      "ja": "a meeting ＝ まちがい。a は「一つ」なので、two などの数の後には使えない。",
+      "ja_en": "a meeting = wrong. a means 'one', so it can't be used after a number like two.",
+      "ms": "a meeting = salah; a bermaksud satu, jadi tidak boleh selepas nombor seperti two."
+     },
+     "why": {
+      "en": "A means one, so 'two a meeting' says the number twice. Use the plural.",
+      "ja": "a は「一つ」なので、two a meeting は数を二回言うことになります。複数形を使います。",
+      "ja_en": "a means 'one', so two a meeting says the number twice. Use the plural.",
+      "ms": "A bermaksud satu, jadi 'two a meeting' menyebut bilangan dua kali. Guna jamak."
+     }
+    }
+   ],
+   "corrected": "We have two meetings this afternoon.",
+   "rule": {
+    "en": "Mark the plural on the noun: two meetings, one of our engineers. After each and every, use the singular. A plural never has an apostrophe.",
+    "ja": "複数は名詞そのもので表します：two meetings, one of our engineers。each と every の後は単数。複数形にアポストロフィはつけません。",
+    "ja_en": "Express plural with the noun itself: two meetings, one of our engineers. After each and every, singular. Plurals never have an apostrophe.",
+    "ms": "Tandakan jamak pada kata nama: two meetings, one of our engineers. Selepas each dan every, guna tunggal. Jamak tidak pernah ada apostrofi."
+   }
+  },
+  {
+   "id": "cnt-13",
+   "type": "fix",
+   "band": 2,
+   "topic": "unc",
+   "context": "Unloading a delivery at Hoshizora Trading",
+   "sentence": "Do you need [a help] with the boxes?",
+   "options": [
+    {
+     "text": "help",
+     "meaning": {
+      "en": "help = right; help is uncountable in English, so no -s and no a/an.",
+      "ja": "help ＝ 正しい。英語の help は数えられないので、-s も a/an もつけない。",
+      "ja_en": "help = correct. In English help is uncountable, so no -s and no a/an.",
+      "ms": "help = betul; help tak boleh dikira dalam bahasa Inggeris, jadi tiada -s dan tiada a/an."
+     },
+     "why": {
+      "en": "help is uncountable in English, so it stays in this form even for a lot.",
+      "ja": "英語の help は数えられないので、多くてもこの形のままです。",
+      "ja_en": "In English help is uncountable, so even if there is a lot it stays this form.",
+      "ms": "help tak boleh dikira dalam bahasa Inggeris, jadi bentuknya kekal walaupun banyak."
+     }
+    },
+    {
+     "text": "helps",
+     "meaning": {
+      "en": "helps = wrong; help has no plural in English.",
+      "ja": "helps ＝ まちがい。英語の help には複数形がない。",
+      "ja_en": "helps = wrong. English help has no plural form.",
+      "ms": "helps = salah; help tiada bentuk jamak dalam bahasa Inggeris."
+     },
+     "why": {
+      "en": "help is uncountable, so it never takes -s, even when there is a lot of it.",
+      "ja": "help は数えられないので、たくさんあっても -s はつけません。",
+      "ja_en": "help is uncountable, so even if there is a lot, don't attach -s.",
+      "ms": "help tak boleh dikira, jadi tidak pernah ada -s, walaupun banyak."
+     }
+    },
+    {
+     "text": "an help",
+     "meaning": {
+      "en": "an help = wrong; help is uncountable, so it can't take a or an.",
+      "ja": "an help ＝ まちがい。help は数えられないので a/an はつけられない。",
+      "ja_en": "an help = wrong. help is uncountable, so a/an can't be attached.",
+      "ms": "an help = salah; help tak boleh dikira, jadi tidak boleh guna a atau an."
+     },
+     "why": {
+      "en": "A or an means 'one', but help can't be counted. Use no article, or 'some'.",
+      "ja": "a/an は「一つ」という意味ですが、help は数えられません。冠詞なしか some を使います。",
+      "ja_en": "a/an means 'one', but help can't be counted. Use no article or some.",
+      "ms": "A atau an bermaksud 'satu', tetapi help tak boleh dikira. Guna tanpa artikel, atau 'some'."
+     }
+    }
+   ],
+   "corrected": "Do you need help with the boxes?",
+   "rule": {
+    "en": "Some nouns are uncountable in English: information, advice, furniture, equipment, feedback, luggage, help, work. No -s, no a/an. To count them: a piece of information, an item of equipment.",
+    "ja": "英語で数えられない名詞があります：information, advice, furniture, equipment, feedback, luggage, help, work。-s も a/an もつけません。数えるときは a piece of information, an item of equipment。",
+    "ja_en": "Some nouns are uncountable in English: information, advice, furniture, equipment, feedback, luggage, help, work. No -s or a/an. To count: a piece of information, an item of equipment.",
+    "ms": "Sesetengah kata nama tak boleh dikira dalam bahasa Inggeris: information, advice, furniture, equipment, feedback, luggage, help, work. Tiada -s, tiada a/an. Untuk mengira: a piece of information, an item of equipment."
+   }
+  },
+  {
+   "id": "cnt-14",
+   "type": "build",
+   "band": 2,
+   "topic": "unc",
+   "context": "Office move at Mutiara Digital",
+   "target": "We bought new furniture for the office.",
+   "distractors": [
+    "furnitures"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Some nouns are uncountable in English: information, advice, furniture, equipment, feedback, luggage, help, work. No -s, no a/an. To count them: a piece of information, an item of equipment.",
+    "ja": "英語で数えられない名詞があります：information, advice, furniture, equipment, feedback, luggage, help, work。-s も a/an もつけません。数えるときは a piece of information, an item of equipment。",
+    "ja_en": "Some nouns are uncountable in English: information, advice, furniture, equipment, feedback, luggage, help, work. No -s or a/an. To count: a piece of information, an item of equipment.",
+    "ms": "Sesetengah kata nama tak boleh dikira dalam bahasa Inggeris: information, advice, furniture, equipment, feedback, luggage, help, work. Tiada -s, tiada a/an. Untuk mengira: a piece of information, an item of equipment."
+   }
+  },
+  {
+   "id": "cnt-15",
+   "type": "build",
+   "band": 2,
+   "topic": "plural",
+   "context": "Email to a supplier from Tsubame Components",
+   "target": "I have three questions about the order.",
+   "distractors": [
+    "question"
+   ],
+   "direction": "back",
+   "rule": {
+    "en": "Mark the plural on the noun: two meetings, one of our engineers. After each and every, use the singular. A plural never has an apostrophe.",
+    "ja": "複数は名詞そのもので表します：two meetings, one of our engineers。each と every の後は単数。複数形にアポストロフィはつけません。",
+    "ja_en": "Express plural with the noun itself: two meetings, one of our engineers. After each and every, singular. Plurals never have an apostrophe.",
+    "ms": "Tandakan jamak pada kata nama: two meetings, one of our engineers. Selepas each dan every, guna tunggal. Jamak tidak pernah ada apostrofi."
+   }
+  },
+  {
+   "id": "cnt-16",
+   "type": "choose",
+   "band": 3,
+   "topic": "quant",
+   "context": "Quality meeting at Midori Engineering",
+   "prompt": "There were ___ mistakes in the report than last month.",
+   "options": [
+    {
+     "text": "fewer",
+     "meaning": {
+      "en": "fewer = a smaller number of countable things: fewer mistakes, fewer people.",
+      "ja": "fewer ＝ 数えられるものが少ない：fewer mistakes, fewer people。",
+      "ja_en": "fewer = fewer countable things: fewer mistakes, fewer people.",
+      "ms": "fewer = bilangan benda boleh dikira yang lebih kecil: fewer mistakes, fewer people."
+     },
+     "why": {
+      "en": "mistakes can be counted, so use fewer.",
+      "ja": "mistakes は数えられるので、fewer を使います。",
+      "ja_en": "mistakes can be counted, so use fewer.",
+      "ms": "mistakes boleh dikira, jadi guna fewer."
+     }
+    },
+    {
+     "text": "less",
+     "meaning": {
+      "en": "less = for uncountable things; with plural nouns, careful English uses fewer.",
+      "ja": "less ＝ 数えられないもの用。複数名詞には、きちんとした英語では fewer。",
+      "ja_en": "less = for uncountable things. For plural nouns, careful English uses fewer.",
+      "ms": "less = untuk benda tak boleh dikira; dengan kata nama jamak, bahasa Inggeris rapi guna fewer."
+     },
+     "why": {
+      "en": "People say 'less' in casual talk, but tests and reports want fewer with mistakes.",
+      "ja": "くだけた会話では less と言う人もいますが、試験や報告書では mistakes には fewer です。",
+      "ja_en": "Some people say less in casual talk, but in tests and reports use fewer with mistakes.",
+      "ms": "Orang sebut 'less' dalam perbualan santai, tetapi ujian dan laporan mahu fewer dengan mistakes."
+     }
+    },
+    {
+     "text": "little",
+     "meaning": {
+      "en": "little = a small amount of something uncountable; mistakes can be counted.",
+      "ja": "little ＝ 数えられないものが少し。mistakes は数えられる。",
+      "ja_en": "little = a small amount of uncountable thing. mistakes can be counted.",
+      "ms": "little = jumlah kecil sesuatu yang tak boleh dikira; mistakes boleh dikira."
+     },
+     "why": {
+      "en": "Little is for amounts, not numbers. mistakes needs fewer here.",
+      "ja": "little は量に使い、数には使いません。ここの mistakes には fewer です。",
+      "ja_en": "little is used for amount, not number. mistakes here needs fewer.",
+      "ms": "Little untuk jumlah, bukan bilangan. mistakes perlu fewer di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Countable: many, few, a few, fewer, a number of. Uncountable: much, little, a little, less, an amount of.",
+    "ja": "数えられる：many, few, a few, fewer, a number of。数えられない：much, little, a little, less, an amount of。",
+    "ja_en": "Countable: many, few, a few, fewer, a number of. Uncountable: much, little, a little, less, an amount of.",
+    "ms": "Boleh dikira: many, few, a few, fewer, a number of. Tak boleh dikira: much, little, a little, less, an amount of."
+   }
+  },
+  {
+   "id": "cnt-17",
+   "type": "choose",
+   "band": 3,
+   "topic": "quant",
+   "context": "Green report at Mutiara Digital",
+   "prompt": "We used ___ paper this year because we went digital.",
+   "options": [
+    {
+     "text": "less",
+     "meaning": {
+      "en": "less = a smaller amount of something uncountable: less paper, less time.",
+      "ja": "less ＝ 数えられないものが少ない：less paper, less time。",
+      "ja_en": "less = less of an uncountable thing: less paper, less time.",
+      "ms": "less = jumlah lebih kecil sesuatu yang tak boleh dikira: less paper, less time."
+     },
+     "why": {
+      "en": "paper is uncountable here, so use less.",
+      "ja": "ここの paper は数えられないので、less を使います。",
+      "ja_en": "paper here is uncountable, so use less.",
+      "ms": "paper tak boleh dikira di sini, jadi guna less."
+     }
+    },
+    {
+     "text": "fewer",
+     "meaning": {
+      "en": "fewer = only with plural countable nouns; paper is uncountable here.",
+      "ja": "fewer ＝ 数えられる名詞の複数形だけ。ここの paper は数えられない。",
+      "ja_en": "fewer = countable plural nouns only. paper here is uncountable.",
+      "ms": "fewer = hanya dengan kata nama jamak boleh dikira; paper tak boleh dikira di sini."
+     },
+     "why": {
+      "en": "paper isn't counted here, so fewer doesn't fit. Use less.",
+      "ja": "ここの paper は数えないので fewer は合いません。less を使います。",
+      "ja_en": "paper here isn't counted, so fewer doesn't fit. Use less.",
+      "ms": "paper tidak dikira di sini, jadi fewer tidak sesuai. Guna less."
+     }
+    },
+    {
+     "text": "few",
+     "meaning": {
+      "en": "few = with plural countable nouns; paper is uncountable.",
+      "ja": "few ＝ 数えられる名詞の複数形と使う。paper は数えられない。",
+      "ja_en": "few = used with countable plural nouns. paper is uncountable.",
+      "ms": "few = dengan kata nama jamak boleh dikira; paper tak boleh dikira."
+     },
+     "why": {
+      "en": "Few is for things you can count. With paper, use little.",
+      "ja": "few は数えられるもの用です。paper には little を使います。",
+      "ja_en": "few is for countable things. For paper, use little.",
+      "ms": "Few untuk benda yang boleh dikira. Dengan paper, guna little."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Countable: many, few, a few, fewer, a number of. Uncountable: much, little, a little, less, an amount of.",
+    "ja": "数えられる：many, few, a few, fewer, a number of。数えられない：much, little, a little, less, an amount of。",
+    "ja_en": "Countable: many, few, a few, fewer, a number of. Uncountable: much, little, a little, less, an amount of.",
+    "ms": "Boleh dikira: many, few, a few, fewer, a number of. Tak boleh dikira: much, little, a little, less, an amount of."
+   }
+  },
+  {
+   "id": "cnt-18",
+   "type": "choose",
+   "band": 3,
+   "topic": "plural",
+   "context": "Introducing a colleague at Aozora Electronics",
+   "prompt": "Ms Wong is one of our best ___.",
+   "options": [
+    {
+     "text": "engineers",
+     "meaning": {
+      "en": "engineers = plural; one of the / one of our is followed by a plural noun.",
+      "ja": "engineers ＝ 複数形。one of the / one of our の後は複数名詞。",
+      "ja_en": "engineers = plural form. After one of the / one of our, a plural noun.",
+      "ms": "engineers = jamak; one of the / one of our diikuti kata nama jamak."
+     },
+     "why": {
+      "en": "'One of' picks one from a group, so the group is plural: one of our engineers.",
+      "ja": "one of はグループから一つを選ぶので、グループは複数形です：one of our engineers。",
+      "ja_en": "one of picks one from a group, so the group is plural: one of our engineers.",
+      "ms": "'One of' memilih satu daripada kumpulan, jadi kumpulan itu jamak: one of our engineers."
+     }
+    },
+    {
+     "text": "engineer",
+     "meaning": {
+      "en": "engineer = singular; after one of, the noun must be plural.",
+      "ja": "engineer ＝ 単数形。one of の後の名詞は複数形でなければならない。",
+      "ja_en": "engineer = singular form. The noun after one of must be plural.",
+      "ms": "engineer = tunggal; selepas one of, kata nama mesti jamak."
+     },
+     "why": {
+      "en": "After 'one of', the noun is the whole group, so it needs -s.",
+      "ja": "one of の後の名詞はグループ全体なので、-s が必要です。",
+      "ja_en": "The noun after one of is the whole group, so -s is needed.",
+      "ms": "Selepas 'one of', kata nama ialah seluruh kumpulan, jadi perlu -s."
+     }
+    },
+    {
+     "text": "engineer's",
+     "meaning": {
+      "en": "engineer's = wrong; the apostrophe shows who owns something, not a plural.",
+      "ja": "engineer's ＝ まちがい。アポストロフィは所有を表し、複数形ではない。",
+      "ja_en": "engineer's = wrong. The apostrophe expresses possession, not plural.",
+      "ms": "engineer's = salah; apostrofi menunjukkan pemilikan, bukan jamak."
+     },
+     "why": {
+      "en": "An apostrophe means 'belonging to'. A plural is just -s with no apostrophe.",
+      "ja": "アポストロフィは「〜の」という意味です。複数形はアポストロフィなしの -s だけです。",
+      "ja_en": "An apostrophe means 'of ~'. A plural is just -s without an apostrophe.",
+      "ms": "Apostrofi bermaksud 'kepunyaan'. Jamak hanya -s tanpa apostrofi."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Mark the plural on the noun: two meetings, one of our engineers. After each and every, use the singular. A plural never has an apostrophe.",
+    "ja": "複数は名詞そのもので表します：two meetings, one of our engineers。each と every の後は単数。複数形にアポストロフィはつけません。",
+    "ja_en": "Express plural with the noun itself: two meetings, one of our engineers. After each and every, singular. Plurals never have an apostrophe.",
+    "ms": "Tandakan jamak pada kata nama: two meetings, one of our engineers. Selepas each dan every, guna tunggal. Jamak tidak pernah ada apostrofi."
+   }
+  },
+  {
+   "id": "cnt-19",
+   "type": "choose",
+   "band": 3,
+   "topic": "unc",
+   "context": "Booking a business trip to Tokyo",
+   "prompt": "How much ___ can I bring on the flight?",
+   "options": [
+    {
+     "text": "luggage",
+     "meaning": {
+      "en": "luggage = right; luggage is uncountable in English, so no -s and no a/an.",
+      "ja": "luggage ＝ 正しい。英語の luggage は数えられないので、-s も a/an もつけない。",
+      "ja_en": "luggage = correct. In English luggage is uncountable, so no -s and no a/an.",
+      "ms": "luggage = betul; luggage tak boleh dikira dalam bahasa Inggeris, jadi tiada -s dan tiada a/an."
+     },
+     "why": {
+      "en": "luggage is uncountable in English, so it stays in this form even for a lot.",
+      "ja": "英語の luggage は数えられないので、多くてもこの形のままです。",
+      "ja_en": "In English luggage is uncountable, so even if there is a lot it stays this form.",
+      "ms": "luggage tak boleh dikira dalam bahasa Inggeris, jadi bentuknya kekal walaupun banyak."
+     }
+    },
+    {
+     "text": "luggages",
+     "meaning": {
+      "en": "luggages = wrong; luggage has no plural in English.",
+      "ja": "luggages ＝ まちがい。英語の luggage には複数形がない。",
+      "ja_en": "luggages = wrong. English luggage has no plural form.",
+      "ms": "luggages = salah; luggage tiada bentuk jamak dalam bahasa Inggeris."
+     },
+     "why": {
+      "en": "luggage is uncountable, so it never takes -s, even when there is a lot of it.",
+      "ja": "luggage は数えられないので、たくさんあっても -s はつけません。",
+      "ja_en": "luggage is uncountable, so even if there is a lot, don't attach -s.",
+      "ms": "luggage tak boleh dikira, jadi tidak pernah ada -s, walaupun banyak."
+     }
+    },
+    {
+     "text": "baggages",
+     "meaning": {
+      "en": "baggages = wrong; baggage has no plural in English.",
+      "ja": "baggages ＝ まちがい。英語の baggage には複数形がない。",
+      "ja_en": "baggages = wrong. English baggage has no plural form.",
+      "ms": "baggages = salah; baggage tiada bentuk jamak dalam bahasa Inggeris."
+     },
+     "why": {
+      "en": "baggage is uncountable, so it never takes -s, even when there is a lot of it.",
+      "ja": "baggage は数えられないので、たくさんあっても -s はつけません。",
+      "ja_en": "baggage is uncountable, so even if there is a lot, don't attach -s.",
+      "ms": "baggage tak boleh dikira, jadi tidak pernah ada -s, walaupun banyak."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Some nouns are uncountable in English: information, advice, furniture, equipment, feedback, luggage, help, work. No -s, no a/an. To count them: a piece of information, an item of equipment.",
+    "ja": "英語で数えられない名詞があります：information, advice, furniture, equipment, feedback, luggage, help, work。-s も a/an もつけません。数えるときは a piece of information, an item of equipment。",
+    "ja_en": "Some nouns are uncountable in English: information, advice, furniture, equipment, feedback, luggage, help, work. No -s or a/an. To count: a piece of information, an item of equipment.",
+    "ms": "Sesetengah kata nama tak boleh dikira dalam bahasa Inggeris: information, advice, furniture, equipment, feedback, luggage, help, work. Tiada -s, tiada a/an. Untuk mengira: a piece of information, an item of equipment."
+   }
+  },
+  {
+   "id": "cnt-20",
+   "type": "choose",
+   "band": 3,
+   "topic": "agree",
+   "context": "Safety audit at Tsubame Components",
+   "prompt": "Our staff ___ all trained in first aid.",
+   "options": [
+    {
+     "text": "are",
+     "meaning": {
+      "en": "are = plural verb; staff means a group of people, so are fits with all.",
+      "ja": "are ＝ 複数の動詞。staff は人々の集まりなので、all と一緒なら are。",
+      "ja_en": "are = plural verb. staff is a group of people, so with all, are.",
+      "ms": "are = kata kerja jamak; staff bermaksud kumpulan orang, jadi are sesuai dengan all."
+     },
+     "why": {
+      "en": "'Our staff ... all' means the people one by one, so the verb is plural.",
+      "ja": "Our staff ... all は一人ひとりのことなので、動詞は複数形です。",
+      "ja_en": "Our staff ... all means each person, so the verb is plural.",
+      "ms": "'Our staff ... all' bermaksud setiap orang, jadi kata kerja jamak."
+     }
+    },
+    {
+     "text": "is",
+     "meaning": {
+      "en": "is = singular verb; with all, staff means the people, so use are.",
+      "ja": "is ＝ 単数の動詞。all があると staff は人々の意味なので are。",
+      "ja_en": "is = singular verb. With all, staff means the people, so are.",
+      "ms": "is = kata kerja tunggal; dengan all, staff bermaksud orang-orang, jadi guna are."
+     },
+     "why": {
+      "en": "With 'all', we talk about many people, so use are, not is.",
+      "ja": "all があると大勢の人の話なので、is ではなく are です。",
+      "ja_en": "With all, it is about many people, so are, not is.",
+      "ms": "Dengan 'all', kita bercakap tentang ramai orang, jadi guna are, bukan is."
+     }
+    },
+    {
+     "text": "was",
+     "meaning": {
+      "en": "was = singular verb; with all, staff means the people, so use are.",
+      "ja": "was ＝ 単数の動詞。all があると staff は人々の意味なので are。",
+      "ja_en": "was = singular verb. With all, staff means the people, so are.",
+      "ms": "was = kata kerja tunggal; dengan all, staff bermaksud orang-orang, jadi guna are."
+     },
+     "why": {
+      "en": "With 'all', we talk about many people, so use are, not was.",
+      "ja": "all があると大勢の人の話なので、was ではなく are です。",
+      "ja_en": "With all, it is about many people, so are, not was.",
+      "ms": "Dengan 'all', kita bercakap tentang ramai orang, jadi guna are, bukan was."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Watch the verb: news is, the police are, our staff are all, twenty kilometres is a long way.",
+    "ja": "動詞に注意：news is, the police are, our staff are all, twenty kilometres is a long way。",
+    "ja_en": "Watch the verb: news is, the police are, our staff are all, twenty kilometres is a long way.",
+    "ms": "Perhatikan kata kerja: news is, the police are, our staff are all, twenty kilometres is a long way."
+   }
+  },
+  {
+   "id": "cnt-21",
+   "type": "choose",
+   "band": 3,
+   "topic": "agree",
+   "context": "Update after a break-in at Seri Mas Logistics",
+   "prompt": "The police ___ looking into the break-in at the warehouse.",
+   "options": [
+    {
+     "text": "are",
+     "meaning": {
+      "en": "are = plural verb; police always takes a plural verb.",
+      "ja": "are ＝ 複数の動詞。police にはいつも複数の動詞。",
+      "ja_en": "are = plural verb. police always takes a plural verb.",
+      "ms": "are = kata kerja jamak; police sentiasa guna kata kerja jamak."
+     },
+     "why": {
+      "en": "Police has no -s but is always plural: the police are.",
+      "ja": "police は -s がありませんが、いつも複数扱いです：the police are。",
+      "ja_en": "police has no -s but is always treated as plural: the police are.",
+      "ms": "Police tiada -s tetapi sentiasa jamak: the police are."
+     }
+    },
+    {
+     "text": "is",
+     "meaning": {
+      "en": "is = singular verb; police is always plural.",
+      "ja": "is ＝ 単数の動詞。police はいつも複数扱い。",
+      "ja_en": "is = singular verb. police is always treated as plural.",
+      "ms": "is = kata kerja tunggal; police sentiasa jamak."
+     },
+     "why": {
+      "en": "Police never takes is or was. One person is a police officer.",
+      "ja": "police には is や was を使いません。一人なら a police officer です。",
+      "ja_en": "Don't use is or was with police. One person is a police officer.",
+      "ms": "Police tidak pernah guna is atau was. Seorang ialah a police officer."
+     }
+    },
+    {
+     "text": "was",
+     "meaning": {
+      "en": "was = singular verb; police is always plural.",
+      "ja": "was ＝ 単数の動詞。police はいつも複数扱い。",
+      "ja_en": "was = singular verb. police is always treated as plural.",
+      "ms": "was = kata kerja tunggal; police sentiasa jamak."
+     },
+     "why": {
+      "en": "Police never takes is or was. One person is a police officer.",
+      "ja": "police には is や was を使いません。一人なら a police officer です。",
+      "ja_en": "Don't use is or was with police. One person is a police officer.",
+      "ms": "Police tidak pernah guna is atau was. Seorang ialah a police officer."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Watch the verb: news is, the police are, our staff are all, twenty kilometres is a long way.",
+    "ja": "動詞に注意：news is, the police are, our staff are all, twenty kilometres is a long way。",
+    "ja_en": "Watch the verb: news is, the police are, our staff are all, twenty kilometres is a long way.",
+    "ms": "Perhatikan kata kerja: news is, the police are, our staff are all, twenty kilometres is a long way."
+   }
+  },
+  {
+   "id": "cnt-22",
+   "type": "choose",
+   "band": 3,
+   "topic": "unc",
+   "context": "Closing an email to a government office",
+   "prompt": "Thank you for your kind ___.",
+   "options": [
+    {
+     "text": "cooperation",
+     "meaning": {
+      "en": "cooperation = right; cooperation is uncountable in English, so no -s and no a/an.",
+      "ja": "cooperation ＝ 正しい。英語の cooperation は数えられないので、-s も a/an もつけない。",
+      "ja_en": "cooperation = correct. In English cooperation is uncountable, so no -s and no a/an.",
+      "ms": "cooperation = betul; cooperation tak boleh dikira dalam bahasa Inggeris, jadi tiada -s dan tiada a/an."
+     },
+     "why": {
+      "en": "cooperation is uncountable in English, so it stays in this form even for a lot.",
+      "ja": "英語の cooperation は数えられないので、多くてもこの形のままです。",
+      "ja_en": "In English cooperation is uncountable, so even if there is a lot it stays this form.",
+      "ms": "cooperation tak boleh dikira dalam bahasa Inggeris, jadi bentuknya kekal walaupun banyak."
+     }
+    },
+    {
+     "text": "cooperations",
+     "meaning": {
+      "en": "cooperations = wrong; cooperation has no plural in English.",
+      "ja": "cooperations ＝ まちがい。英語の cooperation には複数形がない。",
+      "ja_en": "cooperations = wrong. English cooperation has no plural form.",
+      "ms": "cooperations = salah; cooperation tiada bentuk jamak dalam bahasa Inggeris."
+     },
+     "why": {
+      "en": "cooperation is uncountable, so it never takes -s, even when there is a lot of it.",
+      "ja": "cooperation は数えられないので、たくさんあっても -s はつけません。",
+      "ja_en": "cooperation is uncountable, so even if there is a lot, don't attach -s.",
+      "ms": "cooperation tak boleh dikira, jadi tidak pernah ada -s, walaupun banyak."
+     }
+    },
+    {
+     "text": "a cooperation",
+     "meaning": {
+      "en": "a cooperation = wrong; cooperation is uncountable, so it can't take a or an.",
+      "ja": "a cooperation ＝ まちがい。cooperation は数えられないので a/an はつけられない。",
+      "ja_en": "a cooperation = wrong. cooperation is uncountable, so a/an can't be attached.",
+      "ms": "a cooperation = salah; cooperation tak boleh dikira, jadi tidak boleh guna a atau an."
+     },
+     "why": {
+      "en": "A or an means 'one', but cooperation can't be counted. Use no article, or 'some'.",
+      "ja": "a/an は「一つ」という意味ですが、cooperation は数えられません。冠詞なしか some を使います。",
+      "ja_en": "a/an means 'one', but cooperation can't be counted. Use no article or some.",
+      "ms": "A atau an bermaksud 'satu', tetapi cooperation tak boleh dikira. Guna tanpa artikel, atau 'some'."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Some nouns are uncountable in English: information, advice, furniture, equipment, feedback, luggage, help, work. No -s, no a/an. To count them: a piece of information, an item of equipment.",
+    "ja": "英語で数えられない名詞があります：information, advice, furniture, equipment, feedback, luggage, help, work。-s も a/an もつけません。数えるときは a piece of information, an item of equipment。",
+    "ja_en": "Some nouns are uncountable in English: information, advice, furniture, equipment, feedback, luggage, help, work. No -s or a/an. To count: a piece of information, an item of equipment.",
+    "ms": "Sesetengah kata nama tak boleh dikira dalam bahasa Inggeris: information, advice, furniture, equipment, feedback, luggage, help, work. Tiada -s, tiada a/an. Untuk mengira: a piece of information, an item of equipment."
+   }
+  },
+  {
+   "id": "cnt-23",
+   "type": "choose",
+   "band": 3,
+   "topic": "quant",
+   "context": "Customer service report at Kenari Foods",
+   "prompt": "We received a large ___ of complaints about the late delivery.",
+   "options": [
+    {
+     "text": "number",
+     "meaning": {
+      "en": "a number of = with plural countable nouns: a large number of complaints.",
+      "ja": "a number of ＝ 数えられる名詞の複数形と使う：a large number of complaints。",
+      "ja_en": "a number of = used with countable plural nouns: a large number of complaints.",
+      "ms": "a number of = dengan kata nama jamak boleh dikira: a large number of complaints."
+     },
+     "why": {
+      "en": "Complaints can be counted, so use number.",
+      "ja": "complaints は数えられるので、number を使います。",
+      "ja_en": "complaints can be counted, so use number.",
+      "ms": "Complaints boleh dikira, jadi guna number."
+     }
+    },
+    {
+     "text": "amount",
+     "meaning": {
+      "en": "amount = for uncountable things; complaints can be counted, so use number.",
+      "ja": "amount ＝ 数えられないもの用。complaints は数えられるので number。",
+      "ja_en": "amount = for uncountable things. complaints can be counted so number.",
+      "ms": "amount = untuk benda tak boleh dikira; complaints boleh dikira, jadi guna number."
+     },
+     "why": {
+      "en": "Amount is for things like money or time. Countable things take number.",
+      "ja": "amount はお金や時間のようなものに使います。数えられるものには number です。",
+      "ja_en": "amount is used for things like money and time. Countable things take number.",
+      "ms": "Amount untuk benda seperti wang atau masa. Benda boleh dikira guna number."
+     }
+    },
+    {
+     "text": "much",
+     "meaning": {
+      "en": "much = not a noun here; after a large, we need number or amount.",
+      "ja": "much ＝ ここでは名詞ではない。a large の後には number か amount が必要。",
+      "ja_en": "much = not a noun here. After a large, number or amount is needed.",
+      "ms": "much = bukan kata nama di sini; selepas a large, perlu number atau amount."
+     },
+     "why": {
+      "en": "'A large much' isn't English. After a large, use a noun: number or amount.",
+      "ja": "a large much という英語はありません。a large の後には名詞（number か amount）です。",
+      "ja_en": "There is no English a large much. After a large comes a noun (number or amount).",
+      "ms": "'A large much' bukan bahasa Inggeris. Selepas a large, guna kata nama: number atau amount."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Countable: many, few, a few, fewer, a number of. Uncountable: much, little, a little, less, an amount of.",
+    "ja": "数えられる：many, few, a few, fewer, a number of。数えられない：much, little, a little, less, an amount of。",
+    "ja_en": "Countable: many, few, a few, fewer, a number of. Uncountable: much, little, a little, less, an amount of.",
+    "ms": "Boleh dikira: many, few, a few, fewer, a number of. Tak boleh dikira: much, little, a little, less, an amount of."
+   }
+  },
+  {
+   "id": "cnt-24",
+   "type": "choose",
+   "band": 3,
+   "topic": "plural",
+   "context": "Planning a Japanese class at Hoshizora Trading",
+   "prompt": "Twelve ___ signed up for the Japanese class.",
+   "options": [
+    {
+     "text": "people",
+     "meaning": {
+      "en": "people = the usual plural of person: twelve people.",
+      "ja": "people ＝ person のふつうの複数形：twelve people。",
+      "ja_en": "people = the normal plural of person: twelve people.",
+      "ms": "people = jamak biasa bagi person: twelve people."
+     },
+     "why": {
+      "en": "The plural of person is people, with no -s.",
+      "ja": "person の複数形は people で、-s はつけません。",
+      "ja_en": "The plural of person is people, without -s.",
+      "ms": "Jamak bagi person ialah people, tanpa -s."
+     }
+    },
+    {
+     "text": "peoples",
+     "meaning": {
+      "en": "peoples = nations or ethnic groups; for a number of persons, say people.",
+      "ja": "peoples ＝ 民族や国民という意味。人数を言うなら people。",
+      "ja_en": "peoples = means ethnic groups or nations. For a number of persons, people.",
+      "ms": "peoples = bangsa atau kaum; untuk bilangan orang, sebut people."
+     },
+     "why": {
+      "en": "People is already plural. 'Peoples' means nations or ethnic groups.",
+      "ja": "people はすでに複数形です。peoples は民族という意味です。",
+      "ja_en": "people is already plural. peoples means ethnic groups.",
+      "ms": "People sudah jamak. 'Peoples' bermaksud bangsa atau kaum."
+     }
+    },
+    {
+     "text": "person",
+     "meaning": {
+      "en": "person = singular; after twelve, use people.",
+      "ja": "person ＝ 単数。twelve の後は people。",
+      "ja_en": "person = singular. After twelve, people.",
+      "ms": "person = tunggal; selepas twelve, guna people."
+     },
+     "why": {
+      "en": "After a number above one, use people.",
+      "ja": "2以上の数の後は people を使います。",
+      "ja_en": "After a number of two or more, use people.",
+      "ms": "Selepas nombor lebih daripada satu, guna people."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Mark the plural on the noun: two meetings, one of our engineers. After each and every, use the singular. A plural never has an apostrophe.",
+    "ja": "複数は名詞そのもので表します：two meetings, one of our engineers。each と every の後は単数。複数形にアポストロフィはつけません。",
+    "ja_en": "Express plural with the noun itself: two meetings, one of our engineers. After each and every, singular. Plurals never have an apostrophe.",
+    "ms": "Tandakan jamak pada kata nama: two meetings, one of our engineers. Selepas each dan every, guna tunggal. Jamak tidak pernah ada apostrofi."
+   }
+  },
+  {
+   "id": "cnt-25",
+   "type": "choose",
+   "band": 3,
+   "topic": "unc",
+   "context": "Maintenance meeting at Midori Engineering",
+   "prompt": "The ___ on Line 2 is very old.",
+   "options": [
+    {
+     "text": "machinery",
+     "meaning": {
+      "en": "machinery = right; machinery is uncountable in English, so no -s and no a/an.",
+      "ja": "machinery ＝ 正しい。英語の machinery は数えられないので、-s も a/an もつけない。",
+      "ja_en": "machinery = correct. In English machinery is uncountable, so no -s and no a/an.",
+      "ms": "machinery = betul; machinery tak boleh dikira dalam bahasa Inggeris, jadi tiada -s dan tiada a/an."
+     },
+     "why": {
+      "en": "machinery is uncountable in English, so it stays in this form even for a lot.",
+      "ja": "英語の machinery は数えられないので、多くてもこの形のままです。",
+      "ja_en": "In English machinery is uncountable, so even if there is a lot it stays this form.",
+      "ms": "machinery tak boleh dikira dalam bahasa Inggeris, jadi bentuknya kekal walaupun banyak."
+     }
+    },
+    {
+     "text": "machineries",
+     "meaning": {
+      "en": "machineries = wrong; machinery has no plural in English.",
+      "ja": "machineries ＝ まちがい。英語の machinery には複数形がない。",
+      "ja_en": "machineries = wrong. English machinery has no plural form.",
+      "ms": "machineries = salah; machinery tiada bentuk jamak dalam bahasa Inggeris."
+     },
+     "why": {
+      "en": "machinery is uncountable, so it never takes -s, even when there is a lot of it.",
+      "ja": "machinery は数えられないので、たくさんあっても -s はつけません。",
+      "ja_en": "machinery is uncountable, so even if there is a lot, don't attach -s.",
+      "ms": "machinery tak boleh dikira, jadi tidak pernah ada -s, walaupun banyak."
+     }
+    },
+    {
+     "text": "a machinery",
+     "meaning": {
+      "en": "a machinery = wrong; machinery is uncountable, so it can't take a or an.",
+      "ja": "a machinery ＝ まちがい。machinery は数えられないので a/an はつけられない。",
+      "ja_en": "a machinery = wrong. machinery is uncountable, so a/an can't be attached.",
+      "ms": "a machinery = salah; machinery tak boleh dikira, jadi tidak boleh guna a atau an."
+     },
+     "why": {
+      "en": "A or an means 'one', but machinery can't be counted. Use no article, or 'some'.",
+      "ja": "a/an は「一つ」という意味ですが、machinery は数えられません。冠詞なしか some を使います。",
+      "ja_en": "a/an means 'one', but machinery can't be counted. Use no article or some.",
+      "ms": "A atau an bermaksud 'satu', tetapi machinery tak boleh dikira. Guna tanpa artikel, atau 'some'."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Some nouns are uncountable in English: information, advice, furniture, equipment, feedback, luggage, help, work. No -s, no a/an. To count them: a piece of information, an item of equipment.",
+    "ja": "英語で数えられない名詞があります：information, advice, furniture, equipment, feedback, luggage, help, work。-s も a/an もつけません。数えるときは a piece of information, an item of equipment。",
+    "ja_en": "Some nouns are uncountable in English: information, advice, furniture, equipment, feedback, luggage, help, work. No -s or a/an. To count: a piece of information, an item of equipment.",
+    "ms": "Sesetengah kata nama tak boleh dikira dalam bahasa Inggeris: information, advice, furniture, equipment, feedback, luggage, help, work. Tiada -s, tiada a/an. Untuk mengira: a piece of information, an item of equipment."
+   }
+  },
+  {
+   "id": "cnt-26",
+   "type": "fix",
+   "band": 3,
+   "topic": "quant",
+   "context": "Getting ready for a client visit",
+   "sentence": "We don't have [many] time before the client arrives.",
+   "options": [
+    {
+     "text": "much",
+     "meaning": {
+      "en": "much = with uncountable nouns: how much time, how much money.",
+      "ja": "much ＝ 数えられない名詞と使う：how much time, how much money。",
+      "ja_en": "much = used with uncountable nouns: how much time, how much money.",
+      "ms": "much = dengan kata nama tak boleh dikira: how much time, how much money."
+     },
+     "why": {
+      "en": "time is uncountable here, so use much.",
+      "ja": "ここの time は数えられないので、much を使います。",
+      "ja_en": "time here is uncountable, so use much.",
+      "ms": "time tak boleh dikira di sini, jadi guna much."
+     }
+    },
+    {
+     "text": "a few",
+     "meaning": {
+      "en": "a few = with plural countable nouns; time is uncountable, so use a little.",
+      "ja": "a few ＝ 数えられる名詞の複数形と使う。time は数えられないので a little。",
+      "ja_en": "a few = used with countable plural nouns. time is uncountable, so a little.",
+      "ms": "a few = dengan kata nama jamak boleh dikira; time tak boleh dikira, jadi guna a little."
+     },
+     "why": {
+      "en": "A few is for things you can count. time needs much or a little.",
+      "ja": "a few は数えられるもの用です。time には much や a little を使います。",
+      "ja_en": "a few is for countable things. For time use much or a little.",
+      "ms": "A few untuk benda yang boleh dikira. time perlu much atau a little."
+     }
+    },
+    {
+     "text": "a lot",
+     "meaning": {
+      "en": "a lot = needs of before a noun: a lot of time.",
+      "ja": "a lot ＝ 名詞の前には of が必要：a lot of time。",
+      "ja_en": "a lot = before a noun, of is needed: a lot of time.",
+      "ms": "a lot = perlu of sebelum kata nama: a lot of time."
+     },
+     "why": {
+      "en": "'A lot time' is missing of. In negatives, 'much time' is more natural anyway.",
+      "ja": "a lot time は of が抜けています。否定文ではそもそも much time のほうが自然です。",
+      "ja_en": "a lot time is missing of. In negatives, much time is more natural to begin with.",
+      "ms": "'A lot time' tiada of. Dalam ayat negatif, 'much time' lebih semula jadi."
+     }
+    }
+   ],
+   "corrected": "We don't have much time before the client arrives.",
+   "rule": {
+    "en": "Countable: many, few, a few, fewer, a number of. Uncountable: much, little, a little, less, an amount of.",
+    "ja": "数えられる：many, few, a few, fewer, a number of。数えられない：much, little, a little, less, an amount of。",
+    "ja_en": "Countable: many, few, a few, fewer, a number of. Uncountable: much, little, a little, less, an amount of.",
+    "ms": "Boleh dikira: many, few, a few, fewer, a number of. Tak boleh dikira: much, little, a little, less, an amount of."
+   }
+  },
+  {
+   "id": "cnt-27",
+   "type": "fix",
+   "band": 3,
+   "topic": "plural",
+   "context": "Complaint report at Kenari Foods",
+   "sentence": "One of our [customer] has asked for a refund.",
+   "options": [
+    {
+     "text": "customers",
+     "meaning": {
+      "en": "customers = plural; one of the / one of our is followed by a plural noun.",
+      "ja": "customers ＝ 複数形。one of the / one of our の後は複数名詞。",
+      "ja_en": "customers = plural form. After one of the / one of our, a plural noun.",
+      "ms": "customers = jamak; one of the / one of our diikuti kata nama jamak."
+     },
+     "why": {
+      "en": "'One of' picks one from a group, so the group is plural: one of our engineers.",
+      "ja": "one of はグループから一つを選ぶので、グループは複数形です：one of our engineers。",
+      "ja_en": "one of picks one from a group, so the group is plural: one of our engineers.",
+      "ms": "'One of' memilih satu daripada kumpulan, jadi kumpulan itu jamak: one of our engineers."
+     }
+    },
+    {
+     "text": "customer's",
+     "meaning": {
+      "en": "customer's = wrong; the apostrophe shows who owns something, not a plural.",
+      "ja": "customer's ＝ まちがい。アポストロフィは所有を表し、複数形ではない。",
+      "ja_en": "customer's = wrong. The apostrophe expresses possession, not plural.",
+      "ms": "customer's = salah; apostrofi menunjukkan pemilikan, bukan jamak."
+     },
+     "why": {
+      "en": "An apostrophe means 'belonging to'. A plural is just -s with no apostrophe.",
+      "ja": "アポストロフィは「〜の」という意味です。複数形はアポストロフィなしの -s だけです。",
+      "ja_en": "An apostrophe means 'of ~'. A plural is just -s without an apostrophe.",
+      "ms": "Apostrofi bermaksud 'kepunyaan'. Jamak hanya -s tanpa apostrofi."
+     }
+    },
+    {
+     "text": "customers'",
+     "meaning": {
+      "en": "customers' = wrong; the apostrophe shows who owns something, not a plural.",
+      "ja": "customers' ＝ まちがい。アポストロフィは所有を表し、複数形ではない。",
+      "ja_en": "customers' = wrong. The apostrophe expresses possession, not plural.",
+      "ms": "customers' = salah; apostrofi menunjukkan pemilikan, bukan jamak."
+     },
+     "why": {
+      "en": "An apostrophe means 'belonging to'. A plural is just -s with no apostrophe.",
+      "ja": "アポストロフィは「〜の」という意味です。複数形はアポストロフィなしの -s だけです。",
+      "ja_en": "An apostrophe means 'of ~'. A plural is just -s without an apostrophe.",
+      "ms": "Apostrofi bermaksud 'kepunyaan'. Jamak hanya -s tanpa apostrofi."
+     }
+    }
+   ],
+   "corrected": "One of our customers has asked for a refund.",
+   "rule": {
+    "en": "Mark the plural on the noun: two meetings, one of our engineers. After each and every, use the singular. A plural never has an apostrophe.",
+    "ja": "複数は名詞そのもので表します：two meetings, one of our engineers。each と every の後は単数。複数形にアポストロフィはつけません。",
+    "ja_en": "Express plural with the noun itself: two meetings, one of our engineers. After each and every, singular. Plurals never have an apostrophe.",
+    "ms": "Tandakan jamak pada kata nama: two meetings, one of our engineers. Selepas each dan every, guna tunggal. Jamak tidak pernah ada apostrofi."
+   }
+  },
+  {
+   "id": "cnt-28",
+   "type": "fix",
+   "band": 3,
+   "topic": "agree",
+   "context": "Phone call with a supplier",
+   "sentence": "The news [are] not good, I'm afraid.",
+   "options": [
+    {
+     "text": "is",
+     "meaning": {
+      "en": "is = singular verb; news looks plural but is uncountable.",
+      "ja": "is ＝ 単数の動詞。news は複数形に見えるが数えられない名詞。",
+      "ja_en": "is = singular verb. news looks plural but is an uncountable noun.",
+      "ms": "is = kata kerja tunggal; news nampak jamak tetapi tak boleh dikira."
+     },
+     "why": {
+      "en": "News ends in -s but is uncountable, so it takes is.",
+      "ja": "news は -s で終わりますが数えられない名詞なので、is を使います。",
+      "ja_en": "news ends in -s but it is an uncountable noun, so use is.",
+      "ms": "News berakhir dengan -s tetapi tak boleh dikira, jadi guna is."
+     }
+    },
+    {
+     "text": "were",
+     "meaning": {
+      "en": "were = plural verb; news is uncountable and takes a singular verb.",
+      "ja": "were ＝ 複数の動詞。news は数えられないので単数の動詞。",
+      "ja_en": "were = plural verb. news is uncountable so singular verb.",
+      "ms": "were = kata kerja jamak; news tak boleh dikira dan guna kata kerja tunggal."
+     },
+     "why": {
+      "en": "Don't be fooled by the -s: news takes is, not are or were.",
+      "ja": "-s にまどわされないでください。news には are や were ではなく is です。",
+      "ja_en": "Don't be fooled by the -s. news takes is, not are or were.",
+      "ms": "Jangan tertipu dengan -s: news guna is, bukan are atau were."
+     }
+    },
+    {
+     "text": "be",
+     "meaning": {
+      "en": "be = base form; after a subject, use is.",
+      "ja": "be ＝ 原形。主語の後では is を使う。",
+      "ja_en": "be = base form. After a subject use is.",
+      "ms": "be = bentuk dasar; selepas subjek, guna is."
+     },
+     "why": {
+      "en": "A sentence needs a verb that matches its subject, so use is, not the base form be.",
+      "ja": "文には主語に合った形の動詞が必要なので、原形 be ではなく is を使います。",
+      "ja_en": "A sentence needs a verb form that matches the subject, so use is, not base form be.",
+      "ms": "Ayat perlu kata kerja yang sepadan dengan subjek, jadi guna is, bukan bentuk dasar be."
+     }
+    }
+   ],
+   "corrected": "The news is not good, I'm afraid.",
+   "rule": {
+    "en": "Watch the verb: news is, the police are, our staff are all, twenty kilometres is a long way.",
+    "ja": "動詞に注意：news is, the police are, our staff are all, twenty kilometres is a long way。",
+    "ja_en": "Watch the verb: news is, the police are, our staff are all, twenty kilometres is a long way.",
+    "ms": "Perhatikan kata kerja: news is, the police are, our staff are all, twenty kilometres is a long way."
+   }
+  },
+  {
+   "id": "cnt-29",
+   "type": "build",
+   "band": 3,
+   "topic": "quant",
+   "context": "Budget meeting at Mutiara Digital",
+   "target": "How much money do we have left in the budget?",
+   "distractors": [
+    "many"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Countable: many, few, a few, fewer, a number of. Uncountable: much, little, a little, less, an amount of.",
+    "ja": "数えられる：many, few, a few, fewer, a number of。数えられない：much, little, a little, less, an amount of。",
+    "ja_en": "Countable: many, few, a few, fewer, a number of. Uncountable: much, little, a little, less, an amount of.",
+    "ms": "Boleh dikira: many, few, a few, fewer, a number of. Tak boleh dikira: much, little, a little, less, an amount of."
+   }
+  },
+  {
+   "id": "cnt-30",
+   "type": "build",
+   "band": 3,
+   "topic": "agree",
+   "context": "Update after a break-in at Seri Mas Logistics",
+   "target": "The police are checking the CCTV footage.",
+   "distractors": [
+    "is"
+   ],
+   "direction": "back",
+   "rule": {
+    "en": "Watch the verb: news is, the police are, our staff are all, twenty kilometres is a long way.",
+    "ja": "動詞に注意：news is, the police are, our staff are all, twenty kilometres is a long way。",
+    "ja_en": "Watch the verb: news is, the police are, our staff are all, twenty kilometres is a long way.",
+    "ms": "Perhatikan kata kerja: news is, the police are, our staff are all, twenty kilometres is a long way."
+   }
+  },
+  {
+   "id": "cnt-31",
+   "type": "choose",
+   "band": 4,
+   "topic": "confusing",
+   "context": "Safety notice at Tsubame Components",
+   "prompt": "All ___ must wear safety shoes in the factory.",
+   "options": [
+    {
+     "text": "staff",
+     "meaning": {
+      "en": "staff = the people who work for a company; no -s.",
+      "ja": "staff ＝ 会社で働く人々。-s はつけない。",
+      "ja_en": "staff = the people who work at a company. No -s.",
+      "ms": "staff = orang yang bekerja untuk syarikat; tiada -s."
+     },
+     "why": {
+      "en": "Staff already means all the workers, so it has no -s.",
+      "ja": "staff はすでに従業員全体という意味なので、-s はつけません。",
+      "ja_en": "staff already means all the employees, so don't attach -s.",
+      "ms": "Staff sudah bermaksud semua pekerja, jadi tiada -s."
+     }
+    },
+    {
+     "text": "stuff",
+     "meaning": {
+      "en": "stuff = things or materials, not people; also uncountable.",
+      "ja": "stuff ＝ 物や材料で、人ではない。しかも数えられない。",
+      "ja_en": "stuff = things or materials, not people. Also uncountable.",
+      "ms": "stuff = barang atau bahan, bukan orang; juga tak boleh dikira."
+     },
+     "why": {
+      "en": "Stuff means things. For people who work here, the word is staff.",
+      "ja": "stuff は「物」という意味です。ここで働く人は staff です。",
+      "ja_en": "stuff means 'things'. The people who work here are staff.",
+      "ms": "Stuff bermaksud barang. Untuk orang yang bekerja di sini, perkataannya staff."
+     }
+    },
+    {
+     "text": "staffs",
+     "meaning": {
+      "en": "staffs = wrong for workers; staff already means the whole group.",
+      "ja": "staffs ＝ 従業員の意味ではまちがい。staff だけでグループ全体。",
+      "ja_en": "staffs = wrong for employees. staff alone is the whole group.",
+      "ms": "staffs = salah untuk pekerja; staff sudah bermaksud seluruh kumpulan."
+     },
+     "why": {
+      "en": "Staff is the whole group already. For one person, say a staff member.",
+      "ja": "staff だけでグループ全体です。一人なら a staff member と言います。",
+      "ja_en": "staff alone is the whole group. For one person, say a staff member.",
+      "ms": "Staff sudah seluruh kumpulan. Untuk seorang, sebut a staff member."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Easy to mix up: staff (people) vs stuff (things); stationery (pens) vs stationary (not moving); damage vs damages (legal money); scissors are always plural.",
+    "ja": "まぎらわしい語：staff（人）と stuff（物）、stationery（文房具）と stationary（止まっている）、damage と damages（賠償金）、scissors はいつも複数形。",
+    "ja_en": "Confusing words: staff (people) and stuff (things), stationery (stationery) and stationary (stopped), damage and damages (compensation), scissors always plural.",
+    "ms": "Mudah keliru: staff (orang) dan stuff (barang); stationery (pen) dan stationary (tidak bergerak); damage dan damages (wang undang-undang); scissors sentiasa jamak."
+   }
+  },
+  {
+   "id": "cnt-32",
+   "type": "choose",
+   "band": 4,
+   "topic": "confusing",
+   "context": "Message to the office manager at Aozora Electronics",
+   "prompt": "Please order more ___ for the office: pens, files and paper.",
+   "options": [
+    {
+     "text": "stationery",
+     "meaning": {
+      "en": "stationery = pens, paper and files; uncountable, spelt with -ery.",
+      "ja": "stationery ＝ ペン、紙、ファイルなどの文房具。数えられず、-ery とつづる。",
+      "ja_en": "stationery = stationery like pens, paper, files. Uncountable, spelt -ery.",
+      "ms": "stationery = pen, kertas dan fail; tak boleh dikira, dieja -ery."
+     },
+     "why": {
+      "en": "Stationery with -ery means office supplies. Remember: e for envelope.",
+      "ja": "-ery の stationery は文房具です。覚え方：envelope の e。",
+      "ja_en": "stationery with -ery is stationery. Memory trick: the e of envelope.",
+      "ms": "Stationery dengan -ery bermaksud alat tulis pejabat. Ingat: e untuk envelope."
+     }
+    },
+    {
+     "text": "stationary",
+     "meaning": {
+      "en": "stationary = not moving: a stationary car. Different word, same sound.",
+      "ja": "stationary ＝ 止まっている：a stationary car。同じ音の別の語。",
+      "ja_en": "stationary = stopped: a stationary car. A different word with the same sound.",
+      "ms": "stationary = tidak bergerak: a stationary car. Perkataan lain, bunyi sama."
+     },
+     "why": {
+      "en": "Stationary with -ary means 'not moving'. Pens and paper are stationery.",
+      "ja": "-ary の stationary は「止まっている」という意味です。ペンや紙は stationery です。",
+      "ja_en": "stationary with -ary means 'stopped'. Pens and paper are stationery.",
+      "ms": "Stationary dengan -ary bermaksud 'tidak bergerak'. Pen dan kertas ialah stationery."
+     }
+    },
+    {
+     "text": "stationeries",
+     "meaning": {
+      "en": "stationeries = wrong; stationery has no plural in English.",
+      "ja": "stationeries ＝ まちがい。英語の stationery には複数形がない。",
+      "ja_en": "stationeries = wrong. English stationery has no plural form.",
+      "ms": "stationeries = salah; stationery tiada bentuk jamak dalam bahasa Inggeris."
+     },
+     "why": {
+      "en": "stationery is uncountable, so it never takes -s, even when there is a lot of it.",
+      "ja": "stationery は数えられないので、たくさんあっても -s はつけません。",
+      "ja_en": "stationery is uncountable, so even if there is a lot, don't attach -s.",
+      "ms": "stationery tak boleh dikira, jadi tidak pernah ada -s, walaupun banyak."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Easy to mix up: staff (people) vs stuff (things); stationery (pens) vs stationary (not moving); damage vs damages (legal money); scissors are always plural.",
+    "ja": "まぎらわしい語：staff（人）と stuff（物）、stationery（文房具）と stationary（止まっている）、damage と damages（賠償金）、scissors はいつも複数形。",
+    "ja_en": "Confusing words: staff (people) and stuff (things), stationery (stationery) and stationary (stopped), damage and damages (compensation), scissors always plural.",
+    "ms": "Mudah keliru: staff (orang) dan stuff (barang); stationery (pen) dan stationary (tidak bergerak); damage dan damages (wang undang-undang); scissors sentiasa jamak."
+   }
+  },
+  {
+   "id": "cnt-33",
+   "type": "choose",
+   "band": 4,
+   "topic": "confusing",
+   "context": "Insurance report at Seri Mas Logistics",
+   "prompt": "The flood caused serious ___ to the warehouse.",
+   "options": [
+    {
+     "text": "damage",
+     "meaning": {
+      "en": "damage = harm to things; uncountable: serious damage to the warehouse.",
+      "ja": "damage ＝ 物への損害。数えられない：serious damage to the warehouse。",
+      "ja_en": "damage = damage to things. Uncountable: serious damage to the warehouse.",
+      "ms": "damage = kerosakan pada benda; tak boleh dikira: serious damage to the warehouse."
+     },
+     "why": {
+      "en": "Harm to a building is damage, with no -s.",
+      "ja": "建物への損害は damage で、-s はつけません。",
+      "ja_en": "Damage to a building is damage, without -s.",
+      "ms": "Kerosakan pada bangunan ialah damage, tanpa -s."
+     }
+    },
+    {
+     "text": "damages",
+     "meaning": {
+      "en": "damages = money a court orders someone to pay; not physical harm.",
+      "ja": "damages ＝ 裁判所が支払いを命じる損害賠償金。物理的な損害ではない。",
+      "ja_en": "damages = compensation a court orders to be paid. Not physical damage.",
+      "ms": "damages = wang yang mahkamah arahkan seseorang bayar; bukan kerosakan fizikal."
+     },
+     "why": {
+      "en": "With -s, damages is a legal word for compensation money.",
+      "ja": "-s のついた damages は賠償金という法律用語です。",
+      "ja_en": "damages with -s is a legal word meaning compensation.",
+      "ms": "Dengan -s, damages ialah istilah undang-undang untuk wang pampasan."
+     }
+    },
+    {
+     "text": "a damage",
+     "meaning": {
+      "en": "a damage = wrong; damage is uncountable, so it can't take a or an.",
+      "ja": "a damage ＝ まちがい。damage は数えられないので a/an はつけられない。",
+      "ja_en": "a damage = wrong. damage is uncountable, so a/an can't be attached.",
+      "ms": "a damage = salah; damage tak boleh dikira, jadi tidak boleh guna a atau an."
+     },
+     "why": {
+      "en": "A or an means 'one', but damage can't be counted. Use no article, or 'some'.",
+      "ja": "a/an は「一つ」という意味ですが、damage は数えられません。冠詞なしか some を使います。",
+      "ja_en": "a/an means 'one', but damage can't be counted. Use no article or some.",
+      "ms": "A atau an bermaksud 'satu', tetapi damage tak boleh dikira. Guna tanpa artikel, atau 'some'."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Easy to mix up: staff (people) vs stuff (things); stationery (pens) vs stationary (not moving); damage vs damages (legal money); scissors are always plural.",
+    "ja": "まぎらわしい語：staff（人）と stuff（物）、stationery（文房具）と stationary（止まっている）、damage と damages（賠償金）、scissors はいつも複数形。",
+    "ja_en": "Confusing words: staff (people) and stuff (things), stationery (stationery) and stationary (stopped), damage and damages (compensation), scissors always plural.",
+    "ms": "Mudah keliru: staff (orang) dan stuff (barang); stationery (pen) dan stationary (tidak bergerak); damage dan damages (wang undang-undang); scissors sentiasa jamak."
+   }
+  },
+  {
+   "id": "cnt-34",
+   "type": "choose",
+   "band": 4,
+   "topic": "quant",
+   "context": "Product meeting at Midori Engineering",
+   "prompt": "There is very ___ demand for this model now, so we will stop making it.",
+   "options": [
+    {
+     "text": "little",
+     "meaning": {
+      "en": "little = a small amount, almost none: very little demand.",
+      "ja": "little ＝ 少ししかない、ほとんどない：very little demand。",
+      "ja_en": "little = only a little, almost none: very little demand.",
+      "ms": "little = jumlah kecil, hampir tiada: very little demand."
+     },
+     "why": {
+      "en": "Demand is uncountable, and 'we will stop making it' means almost none: little.",
+      "ja": "demand は数えられず、「製造をやめる」ということはほとんどないので little です。",
+      "ja_en": "demand is uncountable, and 'stop making it' means almost none, so little.",
+      "ms": "Demand tak boleh dikira, dan 'we will stop making it' bermaksud hampir tiada: little."
+     }
+    },
+    {
+     "text": "few",
+     "meaning": {
+      "en": "few = with plural countable nouns; demand is uncountable.",
+      "ja": "few ＝ 数えられる名詞の複数形と使う。demand は数えられない。",
+      "ja_en": "few = used with countable plural nouns. demand is uncountable.",
+      "ms": "few = dengan kata nama jamak boleh dikira; demand tak boleh dikira."
+     },
+     "why": {
+      "en": "Few is for things you can count. With demand, use little.",
+      "ja": "few は数えられるもの用です。demand には little を使います。",
+      "ja_en": "few is for countable things. For demand, use little.",
+      "ms": "Few untuk benda yang boleh dikira. Dengan demand, guna little."
+     }
+    },
+    {
+     "text": "less",
+     "meaning": {
+      "en": "less = compares two amounts; it doesn't follow very.",
+      "ja": "less ＝ 二つの量を比べる語。very の後には使わない。",
+      "ja_en": "less = a word comparing two amounts. Not used after very.",
+      "ms": "less = membandingkan dua jumlah; tidak digunakan selepas very."
+     },
+     "why": {
+      "en": "'Very less' isn't English. After very, use little.",
+      "ja": "very less という英語はありません。very の後は little です。",
+      "ja_en": "There is no English very less. After very, little.",
+      "ms": "'Very less' bukan bahasa Inggeris. Selepas very, guna little."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Countable: many, few, a few, fewer, a number of. Uncountable: much, little, a little, less, an amount of.",
+    "ja": "数えられる：many, few, a few, fewer, a number of。数えられない：much, little, a little, less, an amount of。",
+    "ja_en": "Countable: many, few, a few, fewer, a number of. Uncountable: much, little, a little, less, an amount of.",
+    "ms": "Boleh dikira: many, few, a few, fewer, a number of. Tak boleh dikira: much, little, a little, less, an amount of."
+   }
+  },
+  {
+   "id": "cnt-35",
+   "type": "choose",
+   "band": 4,
+   "topic": "confusing",
+   "context": "Unpacking samples at Hoshizora Trading",
+   "prompt": "Where are the ___? I need to open this box.",
+   "options": [
+    {
+     "text": "scissors",
+     "meaning": {
+      "en": "scissors = always plural in English, like trousers and glasses.",
+      "ja": "scissors ＝ 英語ではいつも複数形。trousers や glasses と同じ。",
+      "ja_en": "scissors = always plural in English. Same as trousers and glasses.",
+      "ms": "scissors = sentiasa jamak dalam bahasa Inggeris, seperti trousers dan glasses."
+     },
+     "why": {
+      "en": "Things with two joined parts are plural: scissors, glasses. To count, a pair of scissors.",
+      "ja": "二つの部分がつながった物は複数形です：scissors, glasses。数えるなら a pair of scissors。",
+      "ja_en": "Things with two connected parts are plural: scissors, glasses. To count, a pair of scissors.",
+      "ms": "Benda dengan dua bahagian bercantum adalah jamak: scissors, glasses. Untuk mengira, a pair of scissors."
+     }
+    },
+    {
+     "text": "scissor",
+     "meaning": {
+      "en": "scissor = not used alone; the tool is always scissors.",
+      "ja": "scissor ＝ 単独では使わない。道具はいつも scissors。",
+      "ja_en": "scissor = not used alone. The tool is always scissors.",
+      "ms": "scissor = tidak digunakan sendirian; alat itu sentiasa scissors."
+     },
+     "why": {
+      "en": "Even for one tool, English says scissors.",
+      "ja": "道具が一つでも、英語では scissors と言います。",
+      "ja_en": "Even if there is one tool, in English say scissors.",
+      "ms": "Walaupun satu alat, bahasa Inggeris sebut scissors."
+     }
+    },
+    {
+     "text": "scissors'",
+     "meaning": {
+      "en": "scissors' = wrong; the apostrophe shows who owns something, not a plural.",
+      "ja": "scissors' ＝ まちがい。アポストロフィは所有を表し、複数形ではない。",
+      "ja_en": "scissors' = wrong. The apostrophe expresses possession, not plural.",
+      "ms": "scissors' = salah; apostrofi menunjukkan pemilikan, bukan jamak."
+     },
+     "why": {
+      "en": "An apostrophe means 'belonging to'. A plural is just -s with no apostrophe.",
+      "ja": "アポストロフィは「〜の」という意味です。複数形はアポストロフィなしの -s だけです。",
+      "ja_en": "An apostrophe means 'of ~'. A plural is just -s without an apostrophe.",
+      "ms": "Apostrofi bermaksud 'kepunyaan'. Jamak hanya -s tanpa apostrofi."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Easy to mix up: staff (people) vs stuff (things); stationery (pens) vs stationary (not moving); damage vs damages (legal money); scissors are always plural.",
+    "ja": "まぎらわしい語：staff（人）と stuff（物）、stationery（文房具）と stationary（止まっている）、damage と damages（賠償金）、scissors はいつも複数形。",
+    "ja_en": "Confusing words: staff (people) and stuff (things), stationery (stationery) and stationary (stopped), damage and damages (compensation), scissors always plural.",
+    "ms": "Mudah keliru: staff (orang) dan stuff (barang); stationery (pen) dan stationary (tidak bergerak); damage dan damages (wang undang-undang); scissors sentiasa jamak."
+   }
+  },
+  {
+   "id": "cnt-36",
+   "type": "choose",
+   "band": 4,
+   "topic": "quant",
+   "context": "IoT project update at Mutiara Digital",
+   "prompt": "We have collected a large ___ of data from the sensors.",
+   "options": [
+    {
+     "text": "amount",
+     "meaning": {
+      "en": "amount = for uncountable things like data, money and time.",
+      "ja": "amount ＝ data, money, time のような数えられないもの用。",
+      "ja_en": "amount = for uncountable things like data, money, time.",
+      "ms": "amount = untuk benda tak boleh dikira seperti data, money dan time."
+     },
+     "why": {
+      "en": "Here data is a mass, not separate items, so use amount.",
+      "ja": "ここの data は一つ一つではなく全体の量なので、amount を使います。",
+      "ja_en": "data here is a total amount, not individual items, so use amount.",
+      "ms": "Di sini data ialah jisim, bukan item berasingan, jadi guna amount."
+     }
+    },
+    {
+     "text": "number",
+     "meaning": {
+      "en": "number = for countable things; data here is treated as uncountable.",
+      "ja": "number ＝ 数えられるもの用。ここの data は数えられない扱い。",
+      "ja_en": "number = for countable things. data here is treated as uncountable.",
+      "ms": "number = untuk benda boleh dikira; data di sini dianggap tak boleh dikira."
+     },
+     "why": {
+      "en": "Number goes with plural countable nouns, like a number of sensors.",
+      "ja": "number は a number of sensors のように数えられる複数名詞と使います。",
+      "ja_en": "number is used with countable plural nouns, like a number of sensors.",
+      "ms": "Number digunakan dengan kata nama jamak boleh dikira, seperti a number of sensors."
+     }
+    },
+    {
+     "text": "many",
+     "meaning": {
+      "en": "many = not a noun; after a large, we need amount or number.",
+      "ja": "many ＝ 名詞ではない。a large の後には amount か number が必要。",
+      "ja_en": "many = not a noun. After a large, amount or number is needed.",
+      "ms": "many = bukan kata nama; selepas a large, perlu amount atau number."
+     },
+     "why": {
+      "en": "'A large many' isn't English. After a large, use a noun.",
+      "ja": "a large many という英語はありません。a large の後には名詞を使います。",
+      "ja_en": "There is no English a large many. After a large use a noun.",
+      "ms": "'A large many' bukan bahasa Inggeris. Selepas a large, guna kata nama."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Countable: many, few, a few, fewer, a number of. Uncountable: much, little, a little, less, an amount of.",
+    "ja": "数えられる：many, few, a few, fewer, a number of。数えられない：much, little, a little, less, an amount of。",
+    "ja_en": "Countable: many, few, a few, fewer, a number of. Uncountable: much, little, a little, less, an amount of.",
+    "ms": "Boleh dikira: many, few, a few, fewer, a number of. Tak boleh dikira: much, little, a little, less, an amount of."
+   }
+  },
+  {
+   "id": "cnt-37",
+   "type": "choose",
+   "band": 4,
+   "topic": "agree",
+   "context": "Chat about commuting with a colleague",
+   "prompt": "Twenty kilometres ___ a long way to drive every day.",
+   "options": [
+    {
+     "text": "is",
+     "meaning": {
+      "en": "is = a distance, time or price seen as one amount takes a singular verb.",
+      "ja": "is ＝ 距離・時間・値段を一つの量として見るときは単数の動詞。",
+      "ja_en": "is = when seeing distance, time, price as one amount, singular verb.",
+      "ms": "is = jarak, masa atau harga dilihat sebagai satu jumlah guna kata kerja tunggal."
+     },
+     "why": {
+      "en": "Twenty kilometres here is one distance, so the verb is singular.",
+      "ja": "ここの twenty kilometres は一つの距離なので、動詞は単数形です。",
+      "ja_en": "twenty kilometres here is one distance, so the verb is singular.",
+      "ms": "Twenty kilometres di sini ialah satu jarak, jadi kata kerja tunggal."
+     }
+    },
+    {
+     "text": "are",
+     "meaning": {
+      "en": "are = plural verb; one distance as an amount takes is.",
+      "ja": "are ＝ 複数の動詞。一つの距離という量には is。",
+      "ja_en": "are = plural verb. For an amount of one distance, is.",
+      "ms": "are = kata kerja jamak; satu jarak sebagai jumlah guna is."
+     },
+     "why": {
+      "en": "We don't mean twenty separate kilometres, but one distance, so use is.",
+      "ja": "20個の別々の1キロではなく一つの距離のことなので、is です。",
+      "ja_en": "It isn't twenty separate kilometres but one distance, so is.",
+      "ms": "Kita tidak maksudkan dua puluh kilometer berasingan, tetapi satu jarak, jadi guna is."
+     }
+    },
+    {
+     "text": "be",
+     "meaning": {
+      "en": "be = base form; after a subject, use is.",
+      "ja": "be ＝ 原形。主語の後では is を使う。",
+      "ja_en": "be = base form. After a subject use is.",
+      "ms": "be = bentuk dasar; selepas subjek, guna is."
+     },
+     "why": {
+      "en": "A sentence needs a verb that matches its subject, so use is, not the base form be.",
+      "ja": "文には主語に合った形の動詞が必要なので、原形 be ではなく is を使います。",
+      "ja_en": "A sentence needs a verb form that matches the subject, so use is, not base form be.",
+      "ms": "Ayat perlu kata kerja yang sepadan dengan subjek, jadi guna is, bukan bentuk dasar be."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Watch the verb: news is, the police are, our staff are all, twenty kilometres is a long way.",
+    "ja": "動詞に注意：news is, the police are, our staff are all, twenty kilometres is a long way。",
+    "ja_en": "Watch the verb: news is, the police are, our staff are all, twenty kilometres is a long way.",
+    "ms": "Perhatikan kata kerja: news is, the police are, our staff are all, twenty kilometres is a long way."
+   }
+  },
+  {
+   "id": "cnt-38",
+   "type": "choose",
+   "band": 4,
+   "topic": "plural",
+   "context": "Contract signing at Kenari Foods",
+   "prompt": "We need two ___ of the contract, please.",
+   "options": [
+    {
+     "text": "copies",
+     "meaning": {
+      "en": "copies = after a consonant, -y becomes -ies: copy, copies.",
+      "ja": "copies ＝ 子音の後の -y は -ies になる：copy, copies。",
+      "ja_en": "copies = -y after a consonant becomes -ies: copy, copies.",
+      "ms": "copies = selepas konsonan, -y menjadi -ies: copy, copies."
+     },
+     "why": {
+      "en": "Copy ends in consonant + y, so the plural is copies.",
+      "ja": "copy は子音＋y で終わるので、複数形は copies です。",
+      "ja_en": "copy ends in consonant + y, so the plural is copies.",
+      "ms": "Copy berakhir dengan konsonan + y, jadi jamaknya copies."
+     }
+    },
+    {
+     "text": "copys",
+     "meaning": {
+      "en": "copys = wrong spelling; consonant + y changes to -ies.",
+      "ja": "copys ＝ つづりのまちがい。子音＋y は -ies に変わる。",
+      "ja_en": "copys = spelling mistake. Consonant + y changes to -ies.",
+      "ms": "copys = ejaan salah; konsonan + y berubah menjadi -ies."
+     },
+     "why": {
+      "en": "Only vowel + y just adds -s (days, keys). Copy becomes copies.",
+      "ja": "母音＋y だけが -s をそのままつけます（days, keys）。copy は copies です。",
+      "ja_en": "Only vowel + y just attaches -s (days, keys). copy is copies.",
+      "ms": "Hanya vokal + y tambah -s sahaja (days, keys). Copy menjadi copies."
+     }
+    },
+    {
+     "text": "copy",
+     "meaning": {
+      "en": "copy = singular; after two, the noun needs -s.",
+      "ja": "copy ＝ 単数形。two の後では名詞に -s が必要。",
+      "ja_en": "copy = singular form. After two, the noun needs -s.",
+      "ms": "copy = tunggal; selepas two, kata nama perlu -s."
+     },
+     "why": {
+      "en": "Japanese doesn't change the noun after a number, but English does: two needs the plural.",
+      "ja": "日本語は数の後でも名詞の形が変わりませんが、英語は変わります。two の後は複数形です。",
+      "ja_en": "In Japanese the noun's form doesn't change after a number, but in English it does. After two, plural.",
+      "ms": "Bahasa Jepun tidak mengubah kata nama selepas nombor, tetapi bahasa Inggeris ya: two perlu jamak."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Mark the plural on the noun: two meetings, one of our engineers. After each and every, use the singular. A plural never has an apostrophe.",
+    "ja": "複数は名詞そのもので表します：two meetings, one of our engineers。each と every の後は単数。複数形にアポストロフィはつけません。",
+    "ja_en": "Express plural with the noun itself: two meetings, one of our engineers. After each and every, singular. Plurals never have an apostrophe.",
+    "ms": "Tandakan jamak pada kata nama: two meetings, one of our engineers. Selepas each dan every, guna tunggal. Jamak tidak pernah ada apostrofi."
+   }
+  },
+  {
+   "id": "cnt-39",
+   "type": "choose",
+   "band": 4,
+   "topic": "confusing",
+   "context": "Email about an invoice from Seri Mas Logistics",
+   "prompt": "Please send us ___ that the payment was made.",
+   "options": [
+    {
+     "text": "proof",
+     "meaning": {
+      "en": "proof = evidence; uncountable: send us proof of payment.",
+      "ja": "proof ＝ 証拠。数えられない：send us proof of payment。",
+      "ja_en": "proof = evidence. Uncountable: send us proof of payment.",
+      "ms": "proof = bukti; tak boleh dikira: send us proof of payment."
+     },
+     "why": {
+      "en": "Proof meaning evidence is uncountable, so no a and no -s.",
+      "ja": "証拠という意味の proof は数えられないので、a も -s もつけません。",
+      "ja_en": "proof meaning evidence is uncountable, so no a and no -s.",
+      "ms": "Proof yang bermaksud bukti tak boleh dikira, jadi tiada a dan tiada -s."
+     }
+    },
+    {
+     "text": "proofs",
+     "meaning": {
+      "en": "proofs = draft pages to check before printing, not evidence.",
+      "ja": "proofs ＝ 印刷前に確認する校正刷り。証拠ではない。",
+      "ja_en": "proofs = proof copies to check before printing. Not evidence.",
+      "ms": "proofs = halaman draf untuk disemak sebelum dicetak, bukan bukti."
+     },
+     "why": {
+      "en": "With -s, proofs are printing drafts. Evidence is proof.",
+      "ja": "-s のついた proofs は校正刷りです。証拠は proof です。",
+      "ja_en": "proofs with -s are proof copies. Evidence is proof.",
+      "ms": "Dengan -s, proofs ialah draf cetakan. Bukti ialah proof."
+     }
+    },
+    {
+     "text": "a proof",
+     "meaning": {
+      "en": "a proof = wrong; proof is uncountable, so it can't take a or an.",
+      "ja": "a proof ＝ まちがい。proof は数えられないので a/an はつけられない。",
+      "ja_en": "a proof = wrong. proof is uncountable, so a/an can't be attached.",
+      "ms": "a proof = salah; proof tak boleh dikira, jadi tidak boleh guna a atau an."
+     },
+     "why": {
+      "en": "A or an means 'one', but proof can't be counted. Use no article, or 'some'.",
+      "ja": "a/an は「一つ」という意味ですが、proof は数えられません。冠詞なしか some を使います。",
+      "ja_en": "a/an means 'one', but proof can't be counted. Use no article or some.",
+      "ms": "A atau an bermaksud 'satu', tetapi proof tak boleh dikira. Guna tanpa artikel, atau 'some'."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Easy to mix up: staff (people) vs stuff (things); stationery (pens) vs stationary (not moving); damage vs damages (legal money); scissors are always plural.",
+    "ja": "まぎらわしい語：staff（人）と stuff（物）、stationery（文房具）と stationary（止まっている）、damage と damages（賠償金）、scissors はいつも複数形。",
+    "ja_en": "Confusing words: staff (people) and stuff (things), stationery (stationery) and stationary (stopped), damage and damages (compensation), scissors always plural.",
+    "ms": "Mudah keliru: staff (orang) dan stuff (barang); stationery (pen) dan stationary (tidak bergerak); damage dan damages (wang undang-undang); scissors sentiasa jamak."
+   }
+  },
+  {
+   "id": "cnt-40",
+   "type": "choose",
+   "band": 4,
+   "topic": "quant",
+   "context": "Before a finance meeting at Tsubame Components",
+   "prompt": "Could I have ___ more time to check the numbers?",
+   "options": [
+    {
+     "text": "a little",
+     "meaning": {
+      "en": "a little = some, a small amount of something uncountable: a little more time.",
+      "ja": "a little ＝ 数えられないものが少し：a little more time。",
+      "ja_en": "a little = a little of an uncountable thing: a little more time.",
+      "ms": "a little = sedikit, jumlah kecil sesuatu yang tak boleh dikira: a little more time."
+     },
+     "why": {
+      "en": "Time is uncountable and you want some, so use a little.",
+      "ja": "time は数えられず、少し欲しいので a little を使います。",
+      "ja_en": "time is uncountable and you want a little, so use a little.",
+      "ms": "Time tak boleh dikira dan anda mahu sedikit, jadi guna a little."
+     }
+    },
+    {
+     "text": "a few",
+     "meaning": {
+      "en": "a few = with plural countable nouns; time is uncountable, so use a little.",
+      "ja": "a few ＝ 数えられる名詞の複数形と使う。time は数えられないので a little。",
+      "ja_en": "a few = used with countable plural nouns. time is uncountable, so a little.",
+      "ms": "a few = dengan kata nama jamak boleh dikira; time tak boleh dikira, jadi guna a little."
+     },
+     "why": {
+      "en": "A few is for things you can count. time needs much or a little.",
+      "ja": "a few は数えられるもの用です。time には much や a little を使います。",
+      "ja_en": "a few is for countable things. For time use much or a little.",
+      "ms": "A few untuk benda yang boleh dikira. time perlu much atau a little."
+     }
+    },
+    {
+     "text": "few",
+     "meaning": {
+      "en": "few = with plural countable nouns; time is uncountable.",
+      "ja": "few ＝ 数えられる名詞の複数形と使う。time は数えられない。",
+      "ja_en": "few = used with countable plural nouns. time is uncountable.",
+      "ms": "few = dengan kata nama jamak boleh dikira; time tak boleh dikira."
+     },
+     "why": {
+      "en": "Few is for things you can count. With time, use little.",
+      "ja": "few は数えられるもの用です。time には little を使います。",
+      "ja_en": "few is for countable things. For time, use little.",
+      "ms": "Few untuk benda yang boleh dikira. Dengan time, guna little."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Countable: many, few, a few, fewer, a number of. Uncountable: much, little, a little, less, an amount of.",
+    "ja": "数えられる：many, few, a few, fewer, a number of。数えられない：much, little, a little, less, an amount of。",
+    "ja_en": "Countable: many, few, a few, fewer, a number of. Uncountable: much, little, a little, less, an amount of.",
+    "ms": "Boleh dikira: many, few, a few, fewer, a number of. Tak boleh dikira: much, little, a little, less, an amount of."
+   }
+  },
+  {
+   "id": "cnt-41",
+   "type": "fix",
+   "band": 4,
+   "topic": "unc",
+   "context": "Lab report at Aozora Electronics",
+   "sentence": "Our team bought new [equipments] for the lab.",
+   "options": [
+    {
+     "text": "equipment",
+     "meaning": {
+      "en": "equipment = right; equipment is uncountable in English, so no -s and no a/an.",
+      "ja": "equipment ＝ 正しい。英語の equipment は数えられないので、-s も a/an もつけない。",
+      "ja_en": "equipment = correct. In English equipment is uncountable, so no -s and no a/an.",
+      "ms": "equipment = betul; equipment tak boleh dikira dalam bahasa Inggeris, jadi tiada -s dan tiada a/an."
+     },
+     "why": {
+      "en": "equipment is uncountable in English, so it stays in this form even for a lot.",
+      "ja": "英語の equipment は数えられないので、多くてもこの形のままです。",
+      "ja_en": "In English equipment is uncountable, so even if there is a lot it stays this form.",
+      "ms": "equipment tak boleh dikira dalam bahasa Inggeris, jadi bentuknya kekal walaupun banyak."
+     }
+    },
+    {
+     "text": "equipment's",
+     "meaning": {
+      "en": "equipment's = wrong; the apostrophe shows who owns something, not a plural.",
+      "ja": "equipment's ＝ まちがい。アポストロフィは所有を表し、複数形ではない。",
+      "ja_en": "equipment's = wrong. The apostrophe expresses possession, not plural.",
+      "ms": "equipment's = salah; apostrofi menunjukkan pemilikan, bukan jamak."
+     },
+     "why": {
+      "en": "An apostrophe means 'belonging to'. A plural is just -s with no apostrophe.",
+      "ja": "アポストロフィは「〜の」という意味です。複数形はアポストロフィなしの -s だけです。",
+      "ja_en": "An apostrophe means 'of ~'. A plural is just -s without an apostrophe.",
+      "ms": "Apostrofi bermaksud 'kepunyaan'. Jamak hanya -s tanpa apostrofi."
+     }
+    },
+    {
+     "text": "an equipment",
+     "meaning": {
+      "en": "an equipment = wrong; equipment is uncountable, so it can't take a or an.",
+      "ja": "an equipment ＝ まちがい。equipment は数えられないので a/an はつけられない。",
+      "ja_en": "an equipment = wrong. equipment is uncountable, so a/an can't be attached.",
+      "ms": "an equipment = salah; equipment tak boleh dikira, jadi tidak boleh guna a atau an."
+     },
+     "why": {
+      "en": "A or an means 'one', but equipment can't be counted. Use no article, or 'some'.",
+      "ja": "a/an は「一つ」という意味ですが、equipment は数えられません。冠詞なしか some を使います。",
+      "ja_en": "a/an means 'one', but equipment can't be counted. Use no article or some.",
+      "ms": "A atau an bermaksud 'satu', tetapi equipment tak boleh dikira. Guna tanpa artikel, atau 'some'."
+     }
+    }
+   ],
+   "corrected": "Our team bought new equipment for the lab.",
+   "rule": {
+    "en": "Some nouns are uncountable in English: information, advice, furniture, equipment, feedback, luggage, help, work. No -s, no a/an. To count them: a piece of information, an item of equipment.",
+    "ja": "英語で数えられない名詞があります：information, advice, furniture, equipment, feedback, luggage, help, work。-s も a/an もつけません。数えるときは a piece of information, an item of equipment。",
+    "ja_en": "Some nouns are uncountable in English: information, advice, furniture, equipment, feedback, luggage, help, work. No -s or a/an. To count: a piece of information, an item of equipment.",
+    "ms": "Sesetengah kata nama tak boleh dikira dalam bahasa Inggeris: information, advice, furniture, equipment, feedback, luggage, help, work. Tiada -s, tiada a/an. Untuk mengira: a piece of information, an item of equipment."
+   }
+  },
+  {
+   "id": "cnt-42",
+   "type": "fix",
+   "band": 4,
+   "topic": "quant",
+   "context": "Planning cover for the holidays at Kenari Foods",
+   "sentence": "There are [less] people in the office during Hari Raya week.",
+   "options": [
+    {
+     "text": "fewer",
+     "meaning": {
+      "en": "fewer = a smaller number of countable things: fewer mistakes, fewer people.",
+      "ja": "fewer ＝ 数えられるものが少ない：fewer mistakes, fewer people。",
+      "ja_en": "fewer = fewer countable things: fewer mistakes, fewer people.",
+      "ms": "fewer = bilangan benda boleh dikira yang lebih kecil: fewer mistakes, fewer people."
+     },
+     "why": {
+      "en": "people can be counted, so use fewer.",
+      "ja": "people は数えられるので、fewer を使います。",
+      "ja_en": "people can be counted, so use fewer.",
+      "ms": "people boleh dikira, jadi guna fewer."
+     }
+    },
+    {
+     "text": "little",
+     "meaning": {
+      "en": "little = a small amount of something uncountable; people can be counted.",
+      "ja": "little ＝ 数えられないものが少し。people は数えられる。",
+      "ja_en": "little = a small amount of uncountable thing. people can be counted.",
+      "ms": "little = jumlah kecil sesuatu yang tak boleh dikira; people boleh dikira."
+     },
+     "why": {
+      "en": "Little is for amounts, not numbers. people needs fewer here.",
+      "ja": "little は量に使い、数には使いません。ここの people には fewer です。",
+      "ja_en": "little is used for amount, not number. people here needs fewer.",
+      "ms": "Little untuk jumlah, bukan bilangan. people perlu fewer di sini."
+     }
+    },
+    {
+     "text": "much",
+     "meaning": {
+      "en": "much = only with uncountable nouns; people can be counted.",
+      "ja": "much ＝ 数えられない名詞だけ。people は数えられる。",
+      "ja_en": "much = uncountable nouns only. people can be counted.",
+      "ms": "much = hanya dengan kata nama tak boleh dikira; people boleh dikira."
+     },
+     "why": {
+      "en": "people can be counted, so use many, not much.",
+      "ja": "people は数えられるので、much ではなく many です。",
+      "ja_en": "people can be counted, so it is many, not much.",
+      "ms": "people boleh dikira, jadi guna many, bukan much."
+     }
+    }
+   ],
+   "corrected": "There are fewer people in the office during Hari Raya week.",
+   "rule": {
+    "en": "Countable: many, few, a few, fewer, a number of. Uncountable: much, little, a little, less, an amount of.",
+    "ja": "数えられる：many, few, a few, fewer, a number of。数えられない：much, little, a little, less, an amount of。",
+    "ja_en": "Countable: many, few, a few, fewer, a number of. Uncountable: much, little, a little, less, an amount of.",
+    "ms": "Boleh dikira: many, few, a few, fewer, a number of. Tak boleh dikira: much, little, a little, less, an amount of."
+   }
+  },
+  {
+   "id": "cnt-43",
+   "type": "fix",
+   "band": 4,
+   "topic": "unc",
+   "context": "Checking in at a hotel in Osaka",
+   "sentence": "Can you help me carry [these luggages]?",
+   "options": [
+    {
+     "text": "this luggage",
+     "meaning": {
+      "en": "this luggage = right; luggage is uncountable in English, so no -s and no a/an.",
+      "ja": "this luggage ＝ 正しい。英語の luggage は数えられないので、-s も a/an もつけない。",
+      "ja_en": "this luggage = correct. In English luggage is uncountable, so no -s and no a/an.",
+      "ms": "this luggage = betul; luggage tak boleh dikira dalam bahasa Inggeris, jadi tiada -s dan tiada a/an."
+     },
+     "why": {
+      "en": "luggage is uncountable in English, so it stays in this form even for a lot.",
+      "ja": "英語の luggage は数えられないので、多くてもこの形のままです。",
+      "ja_en": "In English luggage is uncountable, so even if there is a lot it stays this form.",
+      "ms": "luggage tak boleh dikira dalam bahasa Inggeris, jadi bentuknya kekal walaupun banyak."
+     }
+    },
+    {
+     "text": "these luggage",
+     "meaning": {
+      "en": "these = for plurals; luggage is uncountable, so use this.",
+      "ja": "these ＝ 複数形用。luggage は数えられないので this。",
+      "ja_en": "these = for plurals. luggage is uncountable so this.",
+      "ms": "these = untuk jamak; luggage tak boleh dikira, jadi guna this."
+     },
+     "why": {
+      "en": "Luggage is uncountable, so it takes this, not these.",
+      "ja": "luggage は数えられないので、these ではなく this です。",
+      "ja_en": "luggage is uncountable, so this, not these.",
+      "ms": "Luggage tak boleh dikira, jadi guna this, bukan these."
+     }
+    },
+    {
+     "text": "this luggages",
+     "meaning": {
+      "en": "this luggages = wrong; luggage has no plural in English.",
+      "ja": "this luggages ＝ まちがい。英語の luggage には複数形がない。",
+      "ja_en": "this luggages = wrong. English luggage has no plural form.",
+      "ms": "this luggages = salah; luggage tiada bentuk jamak dalam bahasa Inggeris."
+     },
+     "why": {
+      "en": "luggage is uncountable, so it never takes -s, even when there is a lot of it.",
+      "ja": "luggage は数えられないので、たくさんあっても -s はつけません。",
+      "ja_en": "luggage is uncountable, so even if there is a lot, don't attach -s.",
+      "ms": "luggage tak boleh dikira, jadi tidak pernah ada -s, walaupun banyak."
+     }
+    }
+   ],
+   "corrected": "Can you help me carry this luggage?",
+   "rule": {
+    "en": "Some nouns are uncountable in English: information, advice, furniture, equipment, feedback, luggage, help, work. No -s, no a/an. To count them: a piece of information, an item of equipment.",
+    "ja": "英語で数えられない名詞があります：information, advice, furniture, equipment, feedback, luggage, help, work。-s も a/an もつけません。数えるときは a piece of information, an item of equipment。",
+    "ja_en": "Some nouns are uncountable in English: information, advice, furniture, equipment, feedback, luggage, help, work. No -s or a/an. To count: a piece of information, an item of equipment.",
+    "ms": "Sesetengah kata nama tak boleh dikira dalam bahasa Inggeris: information, advice, furniture, equipment, feedback, luggage, help, work. Tiada -s, tiada a/an. Untuk mengira: a piece of information, an item of equipment."
+   }
+  },
+  {
+   "id": "cnt-44",
+   "type": "build",
+   "band": 4,
+   "topic": "unc",
+   "context": "Purchase request at Midori Engineering",
+   "target": "We need two pieces of equipment for the lab.",
+   "distractors": [
+    "equipments"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Some nouns are uncountable in English: information, advice, furniture, equipment, feedback, luggage, help, work. No -s, no a/an. To count them: a piece of information, an item of equipment.",
+    "ja": "英語で数えられない名詞があります：information, advice, furniture, equipment, feedback, luggage, help, work。-s も a/an もつけません。数えるときは a piece of information, an item of equipment。",
+    "ja_en": "Some nouns are uncountable in English: information, advice, furniture, equipment, feedback, luggage, help, work. No -s or a/an. To count: a piece of information, an item of equipment.",
+    "ms": "Sesetengah kata nama tak boleh dikira dalam bahasa Inggeris: information, advice, furniture, equipment, feedback, luggage, help, work. Tiada -s, tiada a/an. Untuk mengira: a piece of information, an item of equipment."
+   }
+  },
+  {
+   "id": "cnt-45",
+   "type": "build",
+   "band": 4,
+   "topic": "quant",
+   "context": "Monthly report at Kenari Foods",
+   "target": "There were fewer complaints this month than last month.",
+   "distractors": [
+    "less"
+   ],
+   "direction": "back",
+   "rule": {
+    "en": "Countable: many, few, a few, fewer, a number of. Uncountable: much, little, a little, less, an amount of.",
+    "ja": "数えられる：many, few, a few, fewer, a number of。数えられない：much, little, a little, less, an amount of。",
+    "ja_en": "Countable: many, few, a few, fewer, a number of. Uncountable: much, little, a little, less, an amount of.",
+    "ms": "Boleh dikira: many, few, a few, fewer, a number of. Tak boleh dikira: much, little, a little, less, an amount of."
+   }
+  }
+ ]
+}

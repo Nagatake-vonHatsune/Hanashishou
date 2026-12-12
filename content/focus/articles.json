@@ -1,0 +1,2543 @@
+{
+ "id": "articles",
+ "kind": "grammar",
+ "icon": "🅰️",
+ "order": 6,
+ "group": "trouble",
+ "title": {
+  "en": "a, an and the",
+  "ja": "冠詞 a, an, the",
+  "ja_en": "Articles a, an, the",
+  "ms": "a, an dan the"
+ },
+ "summary": {
+  "en": "When to use a, an, the or no article. Japanese has no articles, so these slips are very common.",
+  "ja": "a, an, the を使うとき、冠詞をつけないとき。日本語には冠詞がないので、とてもよくあるまちがいです。",
+  "ja_en": "When to use a, an, the, and when to attach no article. Japanese has no articles, so these are very common mistakes.",
+  "ms": "Bila guna a, an, the atau tanpa artikel. Bahasa Jepun tiada artikel, jadi kesilapan ini sangat biasa."
+ },
+ "topics": {
+  "a_an": {
+   "en": "a or an: go by the sound",
+   "ja": "a か an か：音で決める",
+   "ja_en": "a or an: decide by sound",
+   "ms": "a atau an: ikut bunyi"
+  },
+  "first_known": {
+   "en": "New or known: a/an or the",
+   "ja": "初めてか分かっているか：a/an か the か",
+   "ja_en": "New or known: a/an or the",
+   "ms": "Baharu atau diketahui: a/an atau the"
+  },
+  "general": {
+   "en": "Things in general: no article",
+   "ja": "一般的な話：冠詞なし",
+   "ja_en": "General talk: no article",
+   "ms": "Perkara secara umum: tiada artikel"
+  },
+  "fixed": {
+   "en": "the with one-only things and names; fixed phrases",
+   "ja": "一つしかないもの・名前の the、決まった言い方",
+   "ja_en": "the with only-one things and names, fixed expressions",
+   "ms": "the dengan perkara tunggal dan nama; frasa tetap"
+  }
+ },
+ "items": [
+  {
+   "id": "art-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "a_an",
+   "context": "Assistant's note at Aozora Electronics, Penang",
+   "prompt": "Please book ___ hour for the client call on Thursday.",
+   "options": [
+    {
+     "text": "an",
+     "meaning": {
+      "en": "an = a/an before a vowel sound: an hour, an urgent call, an HR manager.",
+      "ja": "an ＝ 母音の音の前の a/an：an hour, an urgent call, an HR manager。",
+      "ja_en": "an = a/an before a vowel sound: an hour, an urgent call, an HR manager.",
+      "ms": "an = a/an sebelum bunyi vokal: an hour, an urgent call, an HR manager."
+     },
+     "why": {
+      "en": "The next word starts with a vowel sound, so use an.",
+      "ja": "次の語が母音の音で始まるので、an を使います。",
+      "ja_en": "Because the next word starts with a vowel sound, use an.",
+      "ms": "Perkataan seterusnya bermula dengan bunyi vokal, jadi guna an."
+     }
+    },
+    {
+     "text": "a",
+     "meaning": {
+      "en": "a = only before a consonant sound; the next word starts with a vowel sound.",
+      "ja": "a ＝ 子音の音の前だけ。次の語は母音の音で始まる。",
+      "ja_en": "a = only before a consonant sound. The next word starts with a vowel sound.",
+      "ms": "a = hanya sebelum bunyi konsonan; perkataan seterusnya bermula dengan bunyi vokal."
+     },
+     "why": {
+      "en": "The next word begins with a vowel sound, so 'a' doesn't fit. Use an.",
+      "ja": "次の語は母音の音で始まるので a は合いません。an を使います。",
+      "ja_en": "The next word starts with a vowel sound, so a does not fit. Use an.",
+      "ms": "Perkataan seterusnya bermula dengan bunyi vokal, jadi 'a' tidak sesuai. Guna an."
+     }
+    },
+    {
+     "text": "the",
+     "meaning": {
+      "en": "the = one particular thing the listener already knows; here it is new to them.",
+      "ja": "the ＝ 聞き手がすでに知っている特定のもの。ここでは初めて出てくる。",
+      "ja_en": "the = a specific thing the listener already knows. Here it appears for the first time.",
+      "ms": "the = sesuatu yang tertentu yang pendengar sudah tahu; di sini ia baharu bagi mereka."
+     },
+     "why": {
+      "en": "The listener doesn't know which one yet, so 'the' is too specific.",
+      "ja": "聞き手はまだどれのことか分からないので、the は特定しすぎです。",
+      "ja_en": "The listener doesn't yet know which one, so the is too specific.",
+      "ms": "Pendengar belum tahu yang mana, jadi 'the' terlalu khusus."
+     }
+    }
+   ],
+   "rule": {
+    "en": "a before a consonant sound, an before a vowel sound. Go by the sound, not the spelling: an hour, a user.",
+    "ja": "子音の音の前は a、母音の音の前は an。つづりではなく音で決めます：an hour, a user。",
+    "ja_en": "Before a consonant sound a, before a vowel sound an. Decide by sound not spelling: an hour, a user.",
+    "ms": "a sebelum bunyi konsonan, an sebelum bunyi vokal. Ikut bunyi, bukan ejaan: an hour, a user."
+   }
+  },
+  {
+   "id": "art-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "a_an",
+   "context": "Introducing a colleague at Midori Engineering",
+   "prompt": "Mr Lim is ___ engineer at our Penang plant.",
+   "options": [
+    {
+     "text": "an",
+     "meaning": {
+      "en": "an = before a singular job or role, with an for a vowel sound: an engineer.",
+      "ja": "an ＝ 単数の職業や役割の前。母音の音なら an：an engineer。",
+      "ja_en": "an = in front of a singular job or role. an if it is a vowel sound: an engineer.",
+      "ms": "an = sebelum pekerjaan atau peranan tunggal; an untuk bunyi vokal: an engineer."
+     },
+     "why": {
+      "en": "A job after 'is' needs a or an, and 'engineer' starts with a vowel sound.",
+      "ja": "is の後の職業には a か an が必要で、engineer は母音の音で始まります。",
+      "ja_en": "A job after is needs a or an, and engineer starts with a vowel sound.",
+      "ms": "Pekerjaan selepas 'is' perlu a atau an, dan 'engineer' bermula dengan bunyi vokal."
+     }
+    },
+    {
+     "text": "a",
+     "meaning": {
+      "en": "a = only before a consonant sound; the next word starts with a vowel sound.",
+      "ja": "a ＝ 子音の音の前だけ。次の語は母音の音で始まる。",
+      "ja_en": "a = only before a consonant sound. The next word starts with a vowel sound.",
+      "ms": "a = hanya sebelum bunyi konsonan; perkataan seterusnya bermula dengan bunyi vokal."
+     },
+     "why": {
+      "en": "The next word begins with a vowel sound, so 'a' doesn't fit. Use an.",
+      "ja": "次の語は母音の音で始まるので a は合いません。an を使います。",
+      "ja_en": "The next word starts with a vowel sound, so a does not fit. Use an.",
+      "ms": "Perkataan seterusnya bermula dengan bunyi vokal, jadi 'a' tidak sesuai. Guna an."
+     }
+    },
+    {
+     "text": "the",
+     "meaning": {
+      "en": "the = one particular thing the listener already knows; here it is new to them.",
+      "ja": "the ＝ 聞き手がすでに知っている特定のもの。ここでは初めて出てくる。",
+      "ja_en": "the = a specific thing the listener already knows. Here it appears for the first time.",
+      "ms": "the = sesuatu yang tertentu yang pendengar sudah tahu; di sini ia baharu bagi mereka."
+     },
+     "why": {
+      "en": "The listener doesn't know which one yet, so 'the' is too specific.",
+      "ja": "聞き手はまだどれのことか分からないので、the は特定しすぎです。",
+      "ja_en": "The listener doesn't yet know which one, so the is too specific.",
+      "ms": "Pendengar belum tahu yang mana, jadi 'the' terlalu khusus."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Jobs and roles: She is an engineer. He works as a driver. A singular countable noun never stands alone.",
+    "ja": "職業や役割：She is an engineer. He works as a driver. 数えられる単数名詞は単独では使いません。",
+    "ja_en": "Jobs and roles: She is an engineer. He works as a driver. A countable singular noun is not used alone.",
+    "ms": "Pekerjaan dan peranan: She is an engineer. He works as a driver. Kata nama tunggal boleh dikira tidak berdiri sendiri."
+   }
+  },
+  {
+   "id": "art-03",
+   "type": "choose",
+   "band": 2,
+   "topic": "first_known",
+   "context": "Office manager's message at Kenari Foods",
+   "prompt": "We need ___ new printer for the third floor.",
+   "options": [
+    {
+     "text": "a",
+     "meaning": {
+      "en": "a/an = one of many, new to the listener; they don't know which one yet.",
+      "ja": "a/an ＝ たくさんある中の一つ。聞き手にとって初めてで、どれかはまだ分からない。",
+      "ja_en": "a/an = one among many. New to the listener; they don't know which one yet.",
+      "ms": "a/an = satu daripada banyak, baharu bagi pendengar; mereka belum tahu yang mana."
+     },
+     "why": {
+      "en": "This is the first mention and it could be any one, so use a or an.",
+      "ja": "初めて話に出てくる、どれでもよい一つなので、a か an を使います。",
+      "ja_en": "It appears in the talk for the first time and could be any one, so use a or an.",
+      "ms": "Ini kali pertama disebut dan boleh jadi yang mana-mana, jadi guna a atau an."
+     }
+    },
+    {
+     "text": "the",
+     "meaning": {
+      "en": "the = one particular thing the listener already knows; here it is new to them.",
+      "ja": "the ＝ 聞き手がすでに知っている特定のもの。ここでは初めて出てくる。",
+      "ja_en": "the = a specific thing the listener already knows. Here it appears for the first time.",
+      "ms": "the = sesuatu yang tertentu yang pendengar sudah tahu; di sini ia baharu bagi mereka."
+     },
+     "why": {
+      "en": "The listener doesn't know which one yet, so 'the' is too specific.",
+      "ja": "聞き手はまだどれのことか分からないので、the は特定しすぎです。",
+      "ja_en": "The listener doesn't yet know which one, so the is too specific.",
+      "ms": "Pendengar belum tahu yang mana, jadi 'the' terlalu khusus."
+     }
+    },
+    {
+     "text": "an",
+     "meaning": {
+      "en": "an = only before a vowel sound; the next word starts with a consonant sound.",
+      "ja": "an ＝ 母音の音の前だけ。次の語は子音の音で始まる。",
+      "ja_en": "an = only before a vowel sound. The next word starts with a consonant sound.",
+      "ms": "an = hanya sebelum bunyi vokal; perkataan seterusnya bermula dengan bunyi konsonan."
+     },
+     "why": {
+      "en": "The next word begins with a consonant sound, so 'an' doesn't fit. Use a.",
+      "ja": "次の語は子音の音で始まるので an は合いません。a を使います。",
+      "ja_en": "The next word starts with a consonant sound, so an does not fit. Use a.",
+      "ms": "Perkataan seterusnya bermula dengan bunyi konsonan, jadi 'an' tidak sesuai. Guna a."
+     }
+    }
+   ],
+   "rule": {
+    "en": "a/an for something new to the listener; the for something you both know (mentioned before, or clear from the situation).",
+    "ja": "聞き手にとって初めてのものには a/an、二人とも分かっているもの（前に出た、状況で分かる）には the。",
+    "ja_en": "a/an for something new to the listener; the for something both know (came up before, clear from situation).",
+    "ms": "a/an untuk sesuatu yang baharu bagi pendengar; the untuk sesuatu yang kamu berdua tahu (sudah disebut, atau jelas daripada situasi)."
+   }
+  },
+  {
+   "id": "art-04",
+   "type": "choose",
+   "band": 2,
+   "topic": "a_an",
+   "context": "Reception at Seri Mas Logistics",
+   "prompt": "There's ___ urgent message for you from the bank.",
+   "options": [
+    {
+     "text": "an",
+     "meaning": {
+      "en": "an = a/an before a vowel sound: an hour, an urgent call, an HR manager.",
+      "ja": "an ＝ 母音の音の前の a/an：an hour, an urgent call, an HR manager。",
+      "ja_en": "an = a/an before a vowel sound: an hour, an urgent call, an HR manager.",
+      "ms": "an = a/an sebelum bunyi vokal: an hour, an urgent call, an HR manager."
+     },
+     "why": {
+      "en": "The next word starts with a vowel sound, so use an.",
+      "ja": "次の語が母音の音で始まるので、an を使います。",
+      "ja_en": "Because the next word starts with a vowel sound, use an.",
+      "ms": "Perkataan seterusnya bermula dengan bunyi vokal, jadi guna an."
+     }
+    },
+    {
+     "text": "a",
+     "meaning": {
+      "en": "a = only before a consonant sound; the next word starts with a vowel sound.",
+      "ja": "a ＝ 子音の音の前だけ。次の語は母音の音で始まる。",
+      "ja_en": "a = only before a consonant sound. The next word starts with a vowel sound.",
+      "ms": "a = hanya sebelum bunyi konsonan; perkataan seterusnya bermula dengan bunyi vokal."
+     },
+     "why": {
+      "en": "The next word begins with a vowel sound, so 'a' doesn't fit. Use an.",
+      "ja": "次の語は母音の音で始まるので a は合いません。an を使います。",
+      "ja_en": "The next word starts with a vowel sound, so a does not fit. Use an.",
+      "ms": "Perkataan seterusnya bermula dengan bunyi vokal, jadi 'a' tidak sesuai. Guna an."
+     }
+    },
+    {
+     "text": "the",
+     "meaning": {
+      "en": "the = one particular thing the listener already knows; here it is new to them.",
+      "ja": "the ＝ 聞き手がすでに知っている特定のもの。ここでは初めて出てくる。",
+      "ja_en": "the = a specific thing the listener already knows. Here it appears for the first time.",
+      "ms": "the = sesuatu yang tertentu yang pendengar sudah tahu; di sini ia baharu bagi mereka."
+     },
+     "why": {
+      "en": "The listener doesn't know which one yet, so 'the' is too specific.",
+      "ja": "聞き手はまだどれのことか分からないので、the は特定しすぎです。",
+      "ja_en": "The listener doesn't yet know which one, so the is too specific.",
+      "ms": "Pendengar belum tahu yang mana, jadi 'the' terlalu khusus."
+     }
+    }
+   ],
+   "rule": {
+    "en": "a before a consonant sound, an before a vowel sound. Go by the sound, not the spelling: an hour, a user.",
+    "ja": "子音の音の前は a、母音の音の前は an。つづりではなく音で決めます：an hour, a user。",
+    "ja_en": "Before a consonant sound a, before a vowel sound an. Decide by sound not spelling: an hour, a user.",
+    "ms": "a sebelum bunyi konsonan, an sebelum bunyi vokal. Ikut bunyi, bukan ejaan: an hour, a user."
+   }
+  },
+  {
+   "id": "art-05",
+   "type": "choose",
+   "band": 2,
+   "topic": "first_known",
+   "context": "Weekly meeting at Hoshizora Trading",
+   "prompt": "We met a new supplier yesterday. ___ supplier wants a higher price.",
+   "options": [
+    {
+     "text": "The",
+     "meaning": {
+      "en": "the = the one we both know: mentioned before, or clear from the situation.",
+      "ja": "the ＝ お互いに分かっているもの。前に出てきた、または状況で分かる。",
+      "ja_en": "the = the thing both know. It came up before, or it is clear from the situation.",
+      "ms": "the = yang kita berdua tahu: sudah disebut, atau jelas daripada situasi."
+     },
+     "why": {
+      "en": "Both people know which one is meant, so use the.",
+      "ja": "どれのことか二人とも分かっているので、the を使います。",
+      "ja_en": "Both people know which one it is, so use the.",
+      "ms": "Kedua-dua orang tahu yang mana satu, jadi guna the."
+     }
+    },
+    {
+     "text": "A",
+     "meaning": {
+      "en": "a/an = any one; here we mean one particular thing that both people know.",
+      "ja": "a/an ＝ どれでもよい一つ。ここでは二人が知っている特定のもの。",
+      "ja_en": "a/an = any one. Here it is a specific thing both people know.",
+      "ms": "a/an = yang mana-mana satu; di sini kita maksudkan satu yang tertentu yang kedua-dua orang tahu."
+     },
+     "why": {
+      "en": "We mean a particular one that both people know, so 'a' or 'an' is wrong.",
+      "ja": "二人が知っている特定のものなので、a や an はまちがいです。",
+      "ja_en": "It is a specific thing both people know, so a or an is wrong.",
+      "ms": "Kita maksudkan yang tertentu yang kedua-dua orang tahu, jadi 'a' atau 'an' salah."
+     }
+    },
+    {
+     "text": "An",
+     "meaning": {
+      "en": "an = only before a vowel sound; the next word starts with a consonant sound.",
+      "ja": "an ＝ 母音の音の前だけ。次の語は子音の音で始まる。",
+      "ja_en": "an = only before a vowel sound. The next word starts with a consonant sound.",
+      "ms": "an = hanya sebelum bunyi vokal; perkataan seterusnya bermula dengan bunyi konsonan."
+     },
+     "why": {
+      "en": "The next word begins with a consonant sound, so 'an' doesn't fit. Use a.",
+      "ja": "次の語は子音の音で始まるので an は合いません。a を使います。",
+      "ja_en": "The next word starts with a consonant sound, so an does not fit. Use a.",
+      "ms": "Perkataan seterusnya bermula dengan bunyi konsonan, jadi 'an' tidak sesuai. Guna a."
+     }
+    }
+   ],
+   "rule": {
+    "en": "a/an for something new to the listener; the for something you both know (mentioned before, or clear from the situation).",
+    "ja": "聞き手にとって初めてのものには a/an、二人とも分かっているもの（前に出た、状況で分かる）には the。",
+    "ja_en": "a/an for something new to the listener; the for something both know (came up before, clear from situation).",
+    "ms": "a/an untuk sesuatu yang baharu bagi pendengar; the untuk sesuatu yang kamu berdua tahu (sudah disebut, atau jelas daripada situasi)."
+   }
+  },
+  {
+   "id": "art-06",
+   "type": "choose",
+   "band": 2,
+   "topic": "a_an",
+   "context": "Planning staff training at Tsubame Components",
+   "prompt": "Ms Tan is ___ university lecturer, and she gives our staff a talk every year.",
+   "options": [
+    {
+     "text": "a",
+     "meaning": {
+      "en": "a = before a consonant sound, even after a vowel letter: a user, a university, a one-day course.",
+      "ja": "a ＝ 子音の音の前。つづりが母音でも音で決める：a user, a university, a one-day course。",
+      "ja_en": "a = before a consonant sound. Even if the spelling is a vowel, decide by sound: a user, a university, a one-day course.",
+      "ms": "a = sebelum bunyi konsonan, walaupun huruf vokal: a user, a university, a one-day course."
+     },
+     "why": {
+      "en": "The next word starts with a consonant sound ('you', 'wun'), so use a.",
+      "ja": "次の語は子音の音（「ユー」「ワン」）で始まるので、a を使います。",
+      "ja_en": "The next word starts with a consonant sound ('yu', 'wan'), so use a.",
+      "ms": "Perkataan seterusnya bermula dengan bunyi konsonan ('you', 'wun'), jadi guna a."
+     }
+    },
+    {
+     "text": "an",
+     "meaning": {
+      "en": "an = only before a vowel sound; the next word starts with a consonant sound.",
+      "ja": "an ＝ 母音の音の前だけ。次の語は子音の音で始まる。",
+      "ja_en": "an = only before a vowel sound. The next word starts with a consonant sound.",
+      "ms": "an = hanya sebelum bunyi vokal; perkataan seterusnya bermula dengan bunyi konsonan."
+     },
+     "why": {
+      "en": "The next word begins with a consonant sound, so 'an' doesn't fit. Use a.",
+      "ja": "次の語は子音の音で始まるので an は合いません。a を使います。",
+      "ja_en": "The next word starts with a consonant sound, so an does not fit. Use a.",
+      "ms": "Perkataan seterusnya bermula dengan bunyi konsonan, jadi 'an' tidak sesuai. Guna a."
+     }
+    },
+    {
+     "text": "the",
+     "meaning": {
+      "en": "the = one particular thing the listener already knows; here it is new to them.",
+      "ja": "the ＝ 聞き手がすでに知っている特定のもの。ここでは初めて出てくる。",
+      "ja_en": "the = a specific thing the listener already knows. Here it appears for the first time.",
+      "ms": "the = sesuatu yang tertentu yang pendengar sudah tahu; di sini ia baharu bagi mereka."
+     },
+     "why": {
+      "en": "The listener doesn't know which one yet, so 'the' is too specific.",
+      "ja": "聞き手はまだどれのことか分からないので、the は特定しすぎです。",
+      "ja_en": "The listener doesn't yet know which one, so the is too specific.",
+      "ms": "Pendengar belum tahu yang mana, jadi 'the' terlalu khusus."
+     }
+    }
+   ],
+   "rule": {
+    "en": "a before a consonant sound, an before a vowel sound. Go by the sound, not the spelling: an hour, a user.",
+    "ja": "子音の音の前は a、母音の音の前は an。つづりではなく音で決めます：an hour, a user。",
+    "ja_en": "Before a consonant sound a, before a vowel sound an. Decide by sound not spelling: an hour, a user.",
+    "ms": "a sebelum bunyi konsonan, an sebelum bunyi vokal. Ikut bunyi, bukan ejaan: an hour, a user."
+   }
+  },
+  {
+   "id": "art-07",
+   "type": "choose",
+   "band": 2,
+   "topic": "first_known",
+   "context": "In a meeting room at Mutiara Digital",
+   "prompt": "Can you close ___ door, please? It's noisy outside.",
+   "options": [
+    {
+     "text": "the",
+     "meaning": {
+      "en": "the = the one we both know: mentioned before, or clear from the situation.",
+      "ja": "the ＝ お互いに分かっているもの。前に出てきた、または状況で分かる。",
+      "ja_en": "the = the thing both know. It came up before, or it is clear from the situation.",
+      "ms": "the = yang kita berdua tahu: sudah disebut, atau jelas daripada situasi."
+     },
+     "why": {
+      "en": "Both people know which one is meant, so use the.",
+      "ja": "どれのことか二人とも分かっているので、the を使います。",
+      "ja_en": "Both people know which one it is, so use the.",
+      "ms": "Kedua-dua orang tahu yang mana satu, jadi guna the."
+     }
+    },
+    {
+     "text": "a",
+     "meaning": {
+      "en": "a/an = any one; here we mean one particular thing that both people know.",
+      "ja": "a/an ＝ どれでもよい一つ。ここでは二人が知っている特定のもの。",
+      "ja_en": "a/an = any one. Here it is a specific thing both people know.",
+      "ms": "a/an = yang mana-mana satu; di sini kita maksudkan satu yang tertentu yang kedua-dua orang tahu."
+     },
+     "why": {
+      "en": "We mean a particular one that both people know, so 'a' or 'an' is wrong.",
+      "ja": "二人が知っている特定のものなので、a や an はまちがいです。",
+      "ja_en": "It is a specific thing both people know, so a or an is wrong.",
+      "ms": "Kita maksudkan yang tertentu yang kedua-dua orang tahu, jadi 'a' atau 'an' salah."
+     }
+    },
+    {
+     "text": "an",
+     "meaning": {
+      "en": "an = only before a vowel sound; the next word starts with a consonant sound.",
+      "ja": "an ＝ 母音の音の前だけ。次の語は子音の音で始まる。",
+      "ja_en": "an = only before a vowel sound. The next word starts with a consonant sound.",
+      "ms": "an = hanya sebelum bunyi vokal; perkataan seterusnya bermula dengan bunyi konsonan."
+     },
+     "why": {
+      "en": "The next word begins with a consonant sound, so 'an' doesn't fit. Use a.",
+      "ja": "次の語は子音の音で始まるので an は合いません。a を使います。",
+      "ja_en": "The next word starts with a consonant sound, so an does not fit. Use a.",
+      "ms": "Perkataan seterusnya bermula dengan bunyi konsonan, jadi 'an' tidak sesuai. Guna a."
+     }
+    }
+   ],
+   "rule": {
+    "en": "a/an for something new to the listener; the for something you both know (mentioned before, or clear from the situation).",
+    "ja": "聞き手にとって初めてのものには a/an、二人とも分かっているもの（前に出た、状況で分かる）には the。",
+    "ja_en": "a/an for something new to the listener; the for something both know (came up before, clear from situation).",
+    "ms": "a/an untuk sesuatu yang baharu bagi pendengar; the untuk sesuatu yang kamu berdua tahu (sudah disebut, atau jelas daripada situasi)."
+   }
+  },
+  {
+   "id": "art-08",
+   "type": "choose",
+   "band": 2,
+   "topic": "a_an",
+   "context": "News from Kenari Foods",
+   "prompt": "Kenari Foods is opening ___ office in Johor Bahru next year.",
+   "options": [
+    {
+     "text": "an",
+     "meaning": {
+      "en": "an = a/an before a vowel sound: an hour, an urgent call, an HR manager.",
+      "ja": "an ＝ 母音の音の前の a/an：an hour, an urgent call, an HR manager。",
+      "ja_en": "an = a/an before a vowel sound: an hour, an urgent call, an HR manager.",
+      "ms": "an = a/an sebelum bunyi vokal: an hour, an urgent call, an HR manager."
+     },
+     "why": {
+      "en": "The next word starts with a vowel sound, so use an.",
+      "ja": "次の語が母音の音で始まるので、an を使います。",
+      "ja_en": "Because the next word starts with a vowel sound, use an.",
+      "ms": "Perkataan seterusnya bermula dengan bunyi vokal, jadi guna an."
+     }
+    },
+    {
+     "text": "a",
+     "meaning": {
+      "en": "a = only before a consonant sound; the next word starts with a vowel sound.",
+      "ja": "a ＝ 子音の音の前だけ。次の語は母音の音で始まる。",
+      "ja_en": "a = only before a consonant sound. The next word starts with a vowel sound.",
+      "ms": "a = hanya sebelum bunyi konsonan; perkataan seterusnya bermula dengan bunyi vokal."
+     },
+     "why": {
+      "en": "The next word begins with a vowel sound, so 'a' doesn't fit. Use an.",
+      "ja": "次の語は母音の音で始まるので a は合いません。an を使います。",
+      "ja_en": "The next word starts with a vowel sound, so a does not fit. Use an.",
+      "ms": "Perkataan seterusnya bermula dengan bunyi vokal, jadi 'a' tidak sesuai. Guna an."
+     }
+    },
+    {
+     "text": "the",
+     "meaning": {
+      "en": "the = one particular thing the listener already knows; here it is new to them.",
+      "ja": "the ＝ 聞き手がすでに知っている特定のもの。ここでは初めて出てくる。",
+      "ja_en": "the = a specific thing the listener already knows. Here it appears for the first time.",
+      "ms": "the = sesuatu yang tertentu yang pendengar sudah tahu; di sini ia baharu bagi mereka."
+     },
+     "why": {
+      "en": "The listener doesn't know which one yet, so 'the' is too specific.",
+      "ja": "聞き手はまだどれのことか分からないので、the は特定しすぎです。",
+      "ja_en": "The listener doesn't yet know which one, so the is too specific.",
+      "ms": "Pendengar belum tahu yang mana, jadi 'the' terlalu khusus."
+     }
+    }
+   ],
+   "rule": {
+    "en": "a before a consonant sound, an before a vowel sound. Go by the sound, not the spelling: an hour, a user.",
+    "ja": "子音の音の前は a、母音の音の前は an。つづりではなく音で決めます：an hour, a user。",
+    "ja_en": "Before a consonant sound a, before a vowel sound an. Decide by sound not spelling: an hour, a user.",
+    "ms": "a sebelum bunyi konsonan, an sebelum bunyi vokal. Ikut bunyi, bukan ejaan: an hour, a user."
+   }
+  },
+  {
+   "id": "art-09",
+   "type": "choose",
+   "band": 2,
+   "topic": "first_known",
+   "context": "Chat with a colleague after a meeting",
+   "prompt": "Could you send me ___ file you mentioned in the meeting?",
+   "options": [
+    {
+     "text": "the",
+     "meaning": {
+      "en": "the = made specific by the words after it: the file you mentioned, the quality of our products.",
+      "ja": "the ＝ 後ろの語句で特定される：the file you mentioned, the quality of our products。",
+      "ja_en": "the = made specific by the words after it: the file you mentioned, the quality of our products.",
+      "ms": "the = dikhususkan oleh perkataan selepasnya: the file you mentioned, the quality of our products."
+     },
+     "why": {
+      "en": "The words after the noun say exactly which one, so use the.",
+      "ja": "名詞の後ろの語句でどれのことかはっきりするので、the を使います。",
+      "ja_en": "The words after the noun make clear which one, so use the.",
+      "ms": "Perkataan selepas kata nama menunjukkan dengan tepat yang mana, jadi guna the."
+     }
+    },
+    {
+     "text": "a",
+     "meaning": {
+      "en": "a/an = any one; here we mean one particular thing that both people know.",
+      "ja": "a/an ＝ どれでもよい一つ。ここでは二人が知っている特定のもの。",
+      "ja_en": "a/an = any one. Here it is a specific thing both people know.",
+      "ms": "a/an = yang mana-mana satu; di sini kita maksudkan satu yang tertentu yang kedua-dua orang tahu."
+     },
+     "why": {
+      "en": "We mean a particular one that both people know, so 'a' or 'an' is wrong.",
+      "ja": "二人が知っている特定のものなので、a や an はまちがいです。",
+      "ja_en": "It is a specific thing both people know, so a or an is wrong.",
+      "ms": "Kita maksudkan yang tertentu yang kedua-dua orang tahu, jadi 'a' atau 'an' salah."
+     }
+    },
+    {
+     "text": "an",
+     "meaning": {
+      "en": "an = only before a vowel sound; the next word starts with a consonant sound.",
+      "ja": "an ＝ 母音の音の前だけ。次の語は子音の音で始まる。",
+      "ja_en": "an = only before a vowel sound. The next word starts with a consonant sound.",
+      "ms": "an = hanya sebelum bunyi vokal; perkataan seterusnya bermula dengan bunyi konsonan."
+     },
+     "why": {
+      "en": "The next word begins with a consonant sound, so 'an' doesn't fit. Use a.",
+      "ja": "次の語は子音の音で始まるので an は合いません。a を使います。",
+      "ja_en": "The next word starts with a consonant sound, so an does not fit. Use a.",
+      "ms": "Perkataan seterusnya bermula dengan bunyi konsonan, jadi 'an' tidak sesuai. Guna a."
+     }
+    }
+   ],
+   "rule": {
+    "en": "the when words after the noun say which one: the file you mentioned, the quality of our products.",
+    "ja": "名詞の後ろの語句でどれか決まるときは the：the file you mentioned, the quality of our products。",
+    "ja_en": "the when the phrase after the noun decides which one: the file you mentioned, the quality of our products.",
+    "ms": "the apabila perkataan selepas kata nama menunjukkan yang mana: the file you mentioned, the quality of our products."
+   }
+  },
+  {
+   "id": "art-10",
+   "type": "choose",
+   "band": 2,
+   "topic": "a_an",
+   "context": "New staff list at Seri Mas Logistics",
+   "prompt": "Puan Rohana works as ___ HR manager in our Shah Alam office.",
+   "options": [
+    {
+     "text": "an",
+     "meaning": {
+      "en": "an = a/an before a vowel sound: an hour, an urgent call, an HR manager.",
+      "ja": "an ＝ 母音の音の前の a/an：an hour, an urgent call, an HR manager。",
+      "ja_en": "an = a/an before a vowel sound: an hour, an urgent call, an HR manager.",
+      "ms": "an = a/an sebelum bunyi vokal: an hour, an urgent call, an HR manager."
+     },
+     "why": {
+      "en": "The next word starts with a vowel sound, so use an.",
+      "ja": "次の語が母音の音で始まるので、an を使います。",
+      "ja_en": "Because the next word starts with a vowel sound, use an.",
+      "ms": "Perkataan seterusnya bermula dengan bunyi vokal, jadi guna an."
+     }
+    },
+    {
+     "text": "a",
+     "meaning": {
+      "en": "a = only before a consonant sound; the next word starts with a vowel sound.",
+      "ja": "a ＝ 子音の音の前だけ。次の語は母音の音で始まる。",
+      "ja_en": "a = only before a consonant sound. The next word starts with a vowel sound.",
+      "ms": "a = hanya sebelum bunyi konsonan; perkataan seterusnya bermula dengan bunyi vokal."
+     },
+     "why": {
+      "en": "The next word begins with a vowel sound, so 'a' doesn't fit. Use an.",
+      "ja": "次の語は母音の音で始まるので a は合いません。an を使います。",
+      "ja_en": "The next word starts with a vowel sound, so a does not fit. Use an.",
+      "ms": "Perkataan seterusnya bermula dengan bunyi vokal, jadi 'a' tidak sesuai. Guna an."
+     }
+    },
+    {
+     "text": "the",
+     "meaning": {
+      "en": "the = one particular thing the listener already knows; here it is new to them.",
+      "ja": "the ＝ 聞き手がすでに知っている特定のもの。ここでは初めて出てくる。",
+      "ja_en": "the = a specific thing the listener already knows. Here it appears for the first time.",
+      "ms": "the = sesuatu yang tertentu yang pendengar sudah tahu; di sini ia baharu bagi mereka."
+     },
+     "why": {
+      "en": "The listener doesn't know which one yet, so 'the' is too specific.",
+      "ja": "聞き手はまだどれのことか分からないので、the は特定しすぎです。",
+      "ja_en": "The listener doesn't yet know which one, so the is too specific.",
+      "ms": "Pendengar belum tahu yang mana, jadi 'the' terlalu khusus."
+     }
+    }
+   ],
+   "rule": {
+    "en": "a before a consonant sound, an before a vowel sound. Go by the sound, not the spelling: an hour, a user.",
+    "ja": "子音の音の前は a、母音の音の前は an。つづりではなく音で決めます：an hour, a user。",
+    "ja_en": "Before a consonant sound a, before a vowel sound an. Decide by sound not spelling: an hour, a user.",
+    "ms": "a sebelum bunyi konsonan, an sebelum bunyi vokal. Ikut bunyi, bukan ejaan: an hour, a user."
+   }
+  },
+  {
+   "id": "art-11",
+   "type": "fix",
+   "band": 2,
+   "topic": "a_an",
+   "context": "Feedback form for an intern at Aozora Electronics",
+   "sentence": "Our new intern is [a] honest and careful worker.",
+   "options": [
+    {
+     "text": "an",
+     "meaning": {
+      "en": "an = a/an before a vowel sound: an hour, an urgent call, an HR manager.",
+      "ja": "an ＝ 母音の音の前の a/an：an hour, an urgent call, an HR manager。",
+      "ja_en": "an = a/an before a vowel sound: an hour, an urgent call, an HR manager.",
+      "ms": "an = a/an sebelum bunyi vokal: an hour, an urgent call, an HR manager."
+     },
+     "why": {
+      "en": "The next word starts with a vowel sound, so use an.",
+      "ja": "次の語が母音の音で始まるので、an を使います。",
+      "ja_en": "Because the next word starts with a vowel sound, use an.",
+      "ms": "Perkataan seterusnya bermula dengan bunyi vokal, jadi guna an."
+     }
+    },
+    {
+     "text": "the",
+     "meaning": {
+      "en": "the = one particular thing the listener already knows; here it is new to them.",
+      "ja": "the ＝ 聞き手がすでに知っている特定のもの。ここでは初めて出てくる。",
+      "ja_en": "the = a specific thing the listener already knows. Here it appears for the first time.",
+      "ms": "the = sesuatu yang tertentu yang pendengar sudah tahu; di sini ia baharu bagi mereka."
+     },
+     "why": {
+      "en": "The listener doesn't know which one yet, so 'the' is too specific.",
+      "ja": "聞き手はまだどれのことか分からないので、the は特定しすぎです。",
+      "ja_en": "The listener doesn't yet know which one, so the is too specific.",
+      "ms": "Pendengar belum tahu yang mana, jadi 'the' terlalu khusus."
+     }
+    },
+    {
+     "text": "",
+     "meaning": {
+      "en": "no article = not possible with a singular countable noun like engineer or report.",
+      "ja": "冠詞なし ＝ engineer や report のような数えられる単数名詞には使えない。",
+      "ja_en": "No article = can't be used with a countable singular noun like engineer or report.",
+      "ms": "tiada artikel = tidak boleh dengan kata nama tunggal boleh dikira seperti engineer atau report."
+     },
+     "why": {
+      "en": "A singular countable noun needs a, an, the, or another word like 'my'.",
+      "ja": "数えられる単数名詞には a, an, the か、my などが必要です。",
+      "ja_en": "A countable singular noun needs a, an, the, or something like my.",
+      "ms": "Kata nama tunggal boleh dikira perlu a, an, the, atau perkataan lain seperti 'my'."
+     }
+    }
+   ],
+   "corrected": "Our new intern is an honest and careful worker.",
+   "rule": {
+    "en": "a before a consonant sound, an before a vowel sound. Go by the sound, not the spelling: an hour, a user.",
+    "ja": "子音の音の前は a、母音の音の前は an。つづりではなく音で決めます：an hour, a user。",
+    "ja_en": "Before a consonant sound a, before a vowel sound an. Decide by sound not spelling: an hour, a user.",
+    "ms": "a sebelum bunyi konsonan, an sebelum bunyi vokal. Ikut bunyi, bukan ejaan: an hour, a user."
+   }
+  },
+  {
+   "id": "art-12",
+   "type": "fix",
+   "band": 2,
+   "topic": "first_known",
+   "context": "Introducing the design team at Midori Engineering",
+   "sentence": "She is [engineer] in the design team.",
+   "options": [
+    {
+     "text": "an engineer",
+     "meaning": {
+      "en": "an = before a singular job or role, with an for a vowel sound: an engineer.",
+      "ja": "an ＝ 単数の職業や役割の前。母音の音なら an：an engineer。",
+      "ja_en": "an = in front of a singular job or role. an if it is a vowel sound: an engineer.",
+      "ms": "an = sebelum pekerjaan atau peranan tunggal; an untuk bunyi vokal: an engineer."
+     },
+     "why": {
+      "en": "A job after 'is' needs a or an, and 'engineer' starts with a vowel sound.",
+      "ja": "is の後の職業には a か an が必要で、engineer は母音の音で始まります。",
+      "ja_en": "A job after is needs a or an, and engineer starts with a vowel sound.",
+      "ms": "Pekerjaan selepas 'is' perlu a atau an, dan 'engineer' bermula dengan bunyi vokal."
+     }
+    },
+    {
+     "text": "a engineer",
+     "meaning": {
+      "en": "a = only before a consonant sound; the next word starts with a vowel sound.",
+      "ja": "a ＝ 子音の音の前だけ。次の語は母音の音で始まる。",
+      "ja_en": "a = only before a consonant sound. The next word starts with a vowel sound.",
+      "ms": "a = hanya sebelum bunyi konsonan; perkataan seterusnya bermula dengan bunyi vokal."
+     },
+     "why": {
+      "en": "The next word begins with a vowel sound, so 'a' doesn't fit. Use an.",
+      "ja": "次の語は母音の音で始まるので a は合いません。an を使います。",
+      "ja_en": "The next word starts with a vowel sound, so a does not fit. Use an.",
+      "ms": "Perkataan seterusnya bermula dengan bunyi vokal, jadi 'a' tidak sesuai. Guna an."
+     }
+    },
+    {
+     "text": "the engineer",
+     "meaning": {
+      "en": "the = one particular thing the listener already knows; here it is new to them.",
+      "ja": "the ＝ 聞き手がすでに知っている特定のもの。ここでは初めて出てくる。",
+      "ja_en": "the = a specific thing the listener already knows. Here it appears for the first time.",
+      "ms": "the = sesuatu yang tertentu yang pendengar sudah tahu; di sini ia baharu bagi mereka."
+     },
+     "why": {
+      "en": "The listener doesn't know which one yet, so 'the' is too specific.",
+      "ja": "聞き手はまだどれのことか分からないので、the は特定しすぎです。",
+      "ja_en": "The listener doesn't yet know which one, so the is too specific.",
+      "ms": "Pendengar belum tahu yang mana, jadi 'the' terlalu khusus."
+     }
+    }
+   ],
+   "corrected": "She is an engineer in the design team.",
+   "rule": {
+    "en": "Jobs and roles: She is an engineer. He works as a driver. A singular countable noun never stands alone.",
+    "ja": "職業や役割：She is an engineer. He works as a driver. 数えられる単数名詞は単独では使いません。",
+    "ja_en": "Jobs and roles: She is an engineer. He works as a driver. A countable singular noun is not used alone.",
+    "ms": "Pekerjaan dan peranan: She is an engineer. He works as a driver. Kata nama tunggal boleh dikira tidak berdiri sendiri."
+   }
+  },
+  {
+   "id": "art-13",
+   "type": "fix",
+   "band": 2,
+   "topic": "fixed",
+   "context": "Planning a company trip at Hoshizora Trading",
+   "sentence": "We will stay at [a] same hotel as last year.",
+   "options": [
+    {
+     "text": "the",
+     "meaning": {
+      "en": "the = needed with the most, the biggest, the first, the same and the only.",
+      "ja": "the ＝ 最上級、the first、the same、the only には必要。",
+      "ja_en": "the = necessary with superlatives, the first, the same, and the only.",
+      "ms": "the = diperlukan dengan the most, the biggest, the first, the same dan the only."
+     },
+     "why": {
+      "en": "Superlatives, first and last, same and only take the.",
+      "ja": "最上級、first や last、same、only には the をつけます。",
+      "ja_en": "Put the with superlatives, first and last, same, and only.",
+      "ms": "Superlatif, first dan last, same dan only menggunakan the."
+     }
+    },
+    {
+     "text": "an",
+     "meaning": {
+      "en": "a/an = not used with biggest, first or same; these words take the.",
+      "ja": "a/an ＝ biggest, first, same とは使わない。これらには the。",
+      "ja_en": "a/an = not used with biggest, first, same. These take the.",
+      "ms": "a/an = tidak digunakan dengan biggest, first atau same; perkataan ini menggunakan the."
+     },
+     "why": {
+      "en": "Words like 'biggest', 'first' and 'same' need the, not a or an.",
+      "ja": "biggest, first, same のような語には a/an ではなく the が必要です。",
+      "ja_en": "Words like biggest, first, and same need the, not a/an.",
+      "ms": "Perkataan seperti 'biggest', 'first' dan 'same' perlu the, bukan a atau an."
+     }
+    },
+    {
+     "text": "",
+     "meaning": {
+      "en": "no article = not possible with a superlative, first or same; they need the.",
+      "ja": "冠詞なし ＝ 最上級、first、same には使えない。the が必要。",
+      "ja_en": "No article = can't be used with superlatives, first, same. the is needed.",
+      "ms": "tiada artikel = tidak boleh dengan superlatif, first atau same; perlu the."
+     },
+     "why": {
+      "en": "A superlative, first or same needs the in front.",
+      "ja": "最上級や first、same の前には the が必要です。",
+      "ja_en": "the is necessary in front of a superlative, first, or same.",
+      "ms": "Superlatif, first atau same perlu the di hadapannya."
+     }
+    }
+   ],
+   "corrected": "We will stay at the same hotel as last year.",
+   "rule": {
+    "en": "the + superlative, first, last, same, only: the biggest, the first person, the same hotel.",
+    "ja": "the＋最上級・first・last・same・only：the biggest, the first person, the same hotel。",
+    "ja_en": "the + superlative, first, last, same, only: the biggest, the first person, the same hotel.",
+    "ms": "the + superlatif, first, last, same, only: the biggest, the first person, the same hotel."
+   }
+  },
+  {
+   "id": "art-14",
+   "type": "build",
+   "band": 2,
+   "topic": "a_an",
+   "context": "Leaving the office at Kenari Foods",
+   "target": "I need an umbrella because it is raining.",
+   "distractors": [
+    "a"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "a before a consonant sound, an before a vowel sound. Go by the sound, not the spelling: an hour, a user.",
+    "ja": "子音の音の前は a、母音の音の前は an。つづりではなく音で決めます：an hour, a user。",
+    "ja_en": "Before a consonant sound a, before a vowel sound an. Decide by sound not spelling: an hour, a user.",
+    "ms": "a sebelum bunyi konsonan, an sebelum bunyi vokal. Ikut bunyi, bukan ejaan: an hour, a user."
+   }
+  },
+  {
+   "id": "art-15",
+   "type": "build",
+   "band": 2,
+   "topic": "first_known",
+   "context": "Booking a room at Mutiara Digital",
+   "target": "The meeting room on the fifth floor is free now.",
+   "distractors": [
+    "a"
+   ],
+   "direction": "back",
+   "rule": {
+    "en": "the when words after the noun say which one: the file you mentioned, the quality of our products.",
+    "ja": "名詞の後ろの語句でどれか決まるときは the：the file you mentioned, the quality of our products。",
+    "ja_en": "the when the phrase after the noun decides which one: the file you mentioned, the quality of our products.",
+    "ms": "the apabila perkataan selepas kata nama menunjukkan yang mana: the file you mentioned, the quality of our products."
+   }
+  },
+  {
+   "id": "art-16",
+   "type": "choose",
+   "band": 3,
+   "topic": "general",
+   "context": "Welcome talk for new staff in Kuala Lumpur",
+   "prompt": "___ is expensive in central Kuala Lumpur, so most of us take the LRT.",
+   "options": [
+    {
+     "text": "Parking",
+     "meaning": {
+      "en": "no article = an uncountable noun in general: parking, time, cash flow, steel.",
+      "ja": "冠詞なし ＝ 数えられない名詞を一般的に言う：parking, time, cash flow, steel。",
+      "ja_en": "No article = uncountable noun spoken of generally: parking, time, cash flow, steel.",
+      "ms": "tiada artikel = kata nama tak boleh dikira secara umum: parking, time, cash flow, steel."
+     },
+     "why": {
+      "en": "This is about the thing in general, so no article is needed.",
+      "ja": "そのもの一般の話なので、冠詞はいりません。",
+      "ja_en": "Because it is general talk about the thing, no article is needed.",
+      "ms": "Ini tentang perkara itu secara umum, jadi tidak perlu artikel."
+     }
+    },
+    {
+     "text": "The parking",
+     "meaning": {
+      "en": "the = specific ones the listener knows; this sentence talks in general.",
+      "ja": "the ＝ 聞き手が知っている特定のもの。この文は一般的な話。",
+      "ja_en": "the = specific things the listener knows. This sentence is general talk.",
+      "ms": "the = yang tertentu yang pendengar tahu; ayat ini bercakap secara umum."
+     },
+     "why": {
+      "en": "The sentence is about all of them in general, so 'the' is wrong.",
+      "ja": "この文は全体についての一般的な話なので、the はまちがいです。",
+      "ja_en": "This sentence is general talk about all of them, so the is wrong.",
+      "ms": "Ayat ini tentang semuanya secara umum, jadi 'the' salah."
+     }
+    },
+    {
+     "text": "A parking",
+     "meaning": {
+      "en": "a/an = only with countable nouns; this noun is uncountable in English.",
+      "ja": "a/an ＝ 数えられる名詞だけ。この名詞は英語では数えられない。",
+      "ja_en": "a/an = only countable nouns. This noun is uncountable in English.",
+      "ms": "a/an = hanya dengan kata nama boleh dikira; kata nama ini tak boleh dikira dalam bahasa Inggeris."
+     },
+     "why": {
+      "en": "This noun is uncountable, so it can't take a or an.",
+      "ja": "この名詞は数えられないので、a や an はつけられません。",
+      "ja_en": "This noun is uncountable, so a or an can't be attached.",
+      "ms": "Kata nama ini tak boleh dikira, jadi tidak boleh guna a atau an."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Talking in general: plural or uncountable noun, no article. Engineers often change jobs. Time is money.",
+    "ja": "一般的な話：複数形か数えられない名詞を冠詞なしで。Engineers often change jobs. Time is money.",
+    "ja_en": "General talk: plural or uncountable noun without an article. Engineers often change jobs. Time is money.",
+    "ms": "Bercakap secara umum: kata nama jamak atau tak boleh dikira, tanpa artikel. Engineers often change jobs. Time is money."
+   }
+  },
+  {
+   "id": "art-17",
+   "type": "choose",
+   "band": 3,
+   "topic": "general",
+   "context": "HR meeting at Tsubame Components",
+   "prompt": "In our industry, ___ often change jobs for higher pay.",
+   "options": [
+    {
+     "text": "engineers",
+     "meaning": {
+      "en": "no article = a plural noun about a whole group in general: engineers, visitors.",
+      "ja": "冠詞なし ＝ 複数形でその種類全体を一般的に言う：engineers, visitors。",
+      "ja_en": "No article = plural form, talking generally about the whole kind: engineers, visitors.",
+      "ms": "tiada artikel = kata nama jamak tentang seluruh kumpulan secara umum: engineers, visitors."
+     },
+     "why": {
+      "en": "This is about the group in general, so use the plural with no article.",
+      "ja": "その種類全体の一般的な話なので、冠詞なしの複数形を使います。",
+      "ja_en": "Because it is general talk about the whole kind, use the plural form without an article.",
+      "ms": "Ini tentang kumpulan itu secara umum, jadi guna bentuk jamak tanpa artikel."
+     }
+    },
+    {
+     "text": "the engineers",
+     "meaning": {
+      "en": "the = specific ones the listener knows; this sentence talks in general.",
+      "ja": "the ＝ 聞き手が知っている特定のもの。この文は一般的な話。",
+      "ja_en": "the = specific things the listener knows. This sentence is general talk.",
+      "ms": "the = yang tertentu yang pendengar tahu; ayat ini bercakap secara umum."
+     },
+     "why": {
+      "en": "The sentence is about all of them in general, so 'the' is wrong.",
+      "ja": "この文は全体についての一般的な話なので、the はまちがいです。",
+      "ja_en": "This sentence is general talk about all of them, so the is wrong.",
+      "ms": "Ayat ini tentang semuanya secara umum, jadi 'the' salah."
+     }
+    },
+    {
+     "text": "engineer",
+     "meaning": {
+      "en": "no article = not possible with a singular countable noun like engineer or report.",
+      "ja": "冠詞なし ＝ engineer や report のような数えられる単数名詞には使えない。",
+      "ja_en": "No article = can't be used with a countable singular noun like engineer or report.",
+      "ms": "tiada artikel = tidak boleh dengan kata nama tunggal boleh dikira seperti engineer atau report."
+     },
+     "why": {
+      "en": "A singular countable noun needs a, an, the, or another word like 'my'.",
+      "ja": "数えられる単数名詞には a, an, the か、my などが必要です。",
+      "ja_en": "A countable singular noun needs a, an, the, or something like my.",
+      "ms": "Kata nama tunggal boleh dikira perlu a, an, the, atau perkataan lain seperti 'my'."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Talking in general: plural or uncountable noun, no article. Engineers often change jobs. Time is money.",
+    "ja": "一般的な話：複数形か数えられない名詞を冠詞なしで。Engineers often change jobs. Time is money.",
+    "ja_en": "General talk: plural or uncountable noun without an article. Engineers often change jobs. Time is money.",
+    "ms": "Bercakap secara umum: kata nama jamak atau tak boleh dikira, tanpa artikel. Engineers often change jobs. Time is money."
+   }
+  },
+  {
+   "id": "art-18",
+   "type": "choose",
+   "band": 3,
+   "topic": "first_known",
+   "context": "Company profile for Midori Engineering",
+   "prompt": "We are proud of ___ quality of our products.",
+   "options": [
+    {
+     "text": "the",
+     "meaning": {
+      "en": "the = made specific by the words after it: the file you mentioned, the quality of our products.",
+      "ja": "the ＝ 後ろの語句で特定される：the file you mentioned, the quality of our products。",
+      "ja_en": "the = made specific by the words after it: the file you mentioned, the quality of our products.",
+      "ms": "the = dikhususkan oleh perkataan selepasnya: the file you mentioned, the quality of our products."
+     },
+     "why": {
+      "en": "The words after the noun say exactly which one, so use the.",
+      "ja": "名詞の後ろの語句でどれのことかはっきりするので、the を使います。",
+      "ja_en": "The words after the noun make clear which one, so use the.",
+      "ms": "Perkataan selepas kata nama menunjukkan dengan tepat yang mana, jadi guna the."
+     }
+    },
+    {
+     "text": "a",
+     "meaning": {
+      "en": "a/an = any one; here we mean one particular thing that both people know.",
+      "ja": "a/an ＝ どれでもよい一つ。ここでは二人が知っている特定のもの。",
+      "ja_en": "a/an = any one. Here it is a specific thing both people know.",
+      "ms": "a/an = yang mana-mana satu; di sini kita maksudkan satu yang tertentu yang kedua-dua orang tahu."
+     },
+     "why": {
+      "en": "We mean a particular one that both people know, so 'a' or 'an' is wrong.",
+      "ja": "二人が知っている特定のものなので、a や an はまちがいです。",
+      "ja_en": "It is a specific thing both people know, so a or an is wrong.",
+      "ms": "Kita maksudkan yang tertentu yang kedua-dua orang tahu, jadi 'a' atau 'an' salah."
+     }
+    },
+    {
+     "text": "(no article)",
+     "meaning": {
+      "en": "no article = general use; the words after this noun make it specific, so it needs the.",
+      "ja": "冠詞なし ＝ 一般的な話。後ろの語句で特定されているので the が必要。",
+      "ja_en": "No article = general talk. It is made specific by the words after it, so the is needed.",
+      "ms": "tiada artikel = penggunaan umum; perkataan selepas kata nama ini mengkhususkannya, jadi perlu the."
+     },
+     "why": {
+      "en": "The phrase after the noun makes it specific, so it needs the.",
+      "ja": "名詞の後ろの語句で特定されているので、the が必要です。",
+      "ja_en": "It is made specific by the phrase after the noun, so the is necessary.",
+      "ms": "Frasa selepas kata nama mengkhususkannya, jadi perlu the."
+     }
+    }
+   ],
+   "rule": {
+    "en": "the when words after the noun say which one: the file you mentioned, the quality of our products.",
+    "ja": "名詞の後ろの語句でどれか決まるときは the：the file you mentioned, the quality of our products。",
+    "ja_en": "the when the phrase after the noun decides which one: the file you mentioned, the quality of our products.",
+    "ms": "the apabila perkataan selepas kata nama menunjukkan yang mana: the file you mentioned, the quality of our products."
+   }
+  },
+  {
+   "id": "art-19",
+   "type": "choose",
+   "band": 3,
+   "topic": "fixed",
+   "context": "Sales pitch by Tsubame Components",
+   "prompt": "Tsubame Components is ___ biggest supplier of springs in the region.",
+   "options": [
+    {
+     "text": "the",
+     "meaning": {
+      "en": "the = needed with the most, the biggest, the first, the same and the only.",
+      "ja": "the ＝ 最上級、the first、the same、the only には必要。",
+      "ja_en": "the = necessary with superlatives, the first, the same, and the only.",
+      "ms": "the = diperlukan dengan the most, the biggest, the first, the same dan the only."
+     },
+     "why": {
+      "en": "Superlatives, first and last, same and only take the.",
+      "ja": "最上級、first や last、same、only には the をつけます。",
+      "ja_en": "Put the with superlatives, first and last, same, and only.",
+      "ms": "Superlatif, first dan last, same dan only menggunakan the."
+     }
+    },
+    {
+     "text": "a",
+     "meaning": {
+      "en": "a/an = not used with biggest, first or same; these words take the.",
+      "ja": "a/an ＝ biggest, first, same とは使わない。これらには the。",
+      "ja_en": "a/an = not used with biggest, first, same. These take the.",
+      "ms": "a/an = tidak digunakan dengan biggest, first atau same; perkataan ini menggunakan the."
+     },
+     "why": {
+      "en": "Words like 'biggest', 'first' and 'same' need the, not a or an.",
+      "ja": "biggest, first, same のような語には a/an ではなく the が必要です。",
+      "ja_en": "Words like biggest, first, and same need the, not a/an.",
+      "ms": "Perkataan seperti 'biggest', 'first' dan 'same' perlu the, bukan a atau an."
+     }
+    },
+    {
+     "text": "(no article)",
+     "meaning": {
+      "en": "no article = not possible with a superlative, first or same; they need the.",
+      "ja": "冠詞なし ＝ 最上級、first、same には使えない。the が必要。",
+      "ja_en": "No article = can't be used with superlatives, first, same. the is needed.",
+      "ms": "tiada artikel = tidak boleh dengan superlatif, first atau same; perlu the."
+     },
+     "why": {
+      "en": "A superlative, first or same needs the in front.",
+      "ja": "最上級や first、same の前には the が必要です。",
+      "ja_en": "the is necessary in front of a superlative, first, or same.",
+      "ms": "Superlatif, first atau same perlu the di hadapannya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "the + superlative, first, last, same, only: the biggest, the first person, the same hotel.",
+    "ja": "the＋最上級・first・last・same・only：the biggest, the first person, the same hotel。",
+    "ja_en": "the + superlative, first, last, same, only: the biggest, the first person, the same hotel.",
+    "ms": "the + superlatif, first, last, same, only: the biggest, the first person, the same hotel."
+   }
+  },
+  {
+   "id": "art-20",
+   "type": "choose",
+   "band": 3,
+   "topic": "fixed",
+   "context": "Staff survey at Hoshizora Trading",
+   "prompt": "Most of our staff come to work ___.",
+   "options": [
+    {
+     "text": "by train",
+     "meaning": {
+      "en": "no article = fixed phrases: by train, at work, have lunch, go to bed.",
+      "ja": "冠詞なし ＝ 決まった言い方：by train, at work, have lunch, go to bed。",
+      "ja_en": "No article = fixed expressions: by train, at work, have lunch, go to bed.",
+      "ms": "tiada artikel = frasa tetap: by train, at work, have lunch, go to bed."
+     },
+     "why": {
+      "en": "Fixed phrases like 'by train' and 'have lunch' take no article.",
+      "ja": "by train や have lunch のような決まった言い方には冠詞をつけません。",
+      "ja_en": "Don't attach an article to fixed expressions like by train and have lunch.",
+      "ms": "Frasa tetap seperti 'by train' dan 'have lunch' tidak menggunakan artikel."
+     }
+    },
+    {
+     "text": "by the train",
+     "meaning": {
+      "en": "the = a specific one; this fixed phrase (by train, have lunch) takes no article.",
+      "ja": "the ＝ 特定のもの。この決まった言い方（by train, have lunch）には冠詞をつけない。",
+      "ja_en": "the = a specific thing. This fixed expression (by train, have lunch) takes no article.",
+      "ms": "the = yang tertentu; frasa tetap ini (by train, have lunch) tanpa artikel."
+     },
+     "why": {
+      "en": "We don't mean one particular train or lunch, so no article.",
+      "ja": "特定の電車や昼食のことではないので、冠詞はつけません。",
+      "ja_en": "It isn't about a specific train or lunch, so no article.",
+      "ms": "Kita tidak maksudkan kereta api atau makan tengah hari yang tertentu, jadi tiada artikel."
+     }
+    },
+    {
+     "text": "by a train",
+     "meaning": {
+      "en": "a/an = one of many; this fixed phrase (by train, have lunch) takes no article.",
+      "ja": "a/an ＝ たくさんある中の一つ。この決まった言い方には冠詞をつけない。",
+      "ja_en": "a/an = one among many. This fixed expression takes no article.",
+      "ms": "a/an = satu daripada banyak; frasa tetap ini tanpa artikel."
+     },
+     "why": {
+      "en": "This fixed phrase takes no article. (With an adjective you can say 'a quick lunch'.)",
+      "ja": "この決まった言い方には冠詞をつけません（形容詞があれば a quick lunch とは言えます）。",
+      "ja_en": "Don't attach an article to this fixed expression (with an adjective you can say a quick lunch).",
+      "ms": "Frasa tetap ini tanpa artikel. (Dengan kata adjektif boleh sebut 'a quick lunch'.)"
+     }
+    }
+   ],
+   "rule": {
+    "en": "No article in fixed phrases: by train, by car, at work, at home, have lunch, in a meeting (here a is fixed).",
+    "ja": "決まった言い方では冠詞なし：by train, by car, at work, at home, have lunch。（in a meeting は a が決まっています）",
+    "ja_en": "No article in fixed expressions: by train, by car, at work, at home, have lunch. (in a meeting has a fixed a)",
+    "ms": "Tiada artikel dalam frasa tetap: by train, by car, at work, at home, have lunch. (in a meeting memang ada a)"
+   }
+  },
+  {
+   "id": "art-21",
+   "type": "choose",
+   "band": 3,
+   "topic": "fixed",
+   "context": "Profile of the new CEO at Aozora Electronics",
+   "prompt": "Our CEO studied in ___ for three years.",
+   "options": [
+    {
+     "text": "the UK",
+     "meaning": {
+      "en": "the = with names that include Kingdom, States or a plural: the UK, the Philippines.",
+      "ja": "the ＝ Kingdom, States を含む名前や複数形の名前：the UK, the Philippines。",
+      "ja_en": "the = names containing Kingdom or States, and plural names: the UK, the Philippines.",
+      "ms": "the = dengan nama yang mengandungi Kingdom, States atau jamak: the UK, the Philippines."
+     },
+     "why": {
+      "en": "The UK is the United Kingdom, and names with 'Kingdom' take the.",
+      "ja": "the UK は the United Kingdom の略で、Kingdom を含む名前には the をつけます。",
+      "ja_en": "The UK is short for the United Kingdom, and names containing Kingdom take the.",
+      "ms": "The UK ialah the United Kingdom, dan nama dengan 'Kingdom' menggunakan the."
+     }
+    },
+    {
+     "text": "UK",
+     "meaning": {
+      "en": "no article = fine for Japan or Malaysia, but the UK needs the.",
+      "ja": "冠詞なし ＝ Japan や Malaysia ならよいが、the UK には the が必要。",
+      "ja_en": "No article = fine for Japan and Malaysia, but the UK needs the.",
+      "ms": "tiada artikel = betul untuk Japan atau Malaysia, tetapi the UK perlu the."
+     },
+     "why": {
+      "en": "This name stands for the United Kingdom, so it needs the.",
+      "ja": "この名前は the United Kingdom のことなので、the が必要です。",
+      "ja_en": "This name means the United Kingdom, so the is necessary.",
+      "ms": "Nama ini bermaksud the United Kingdom, jadi perlu the."
+     }
+    },
+    {
+     "text": "an UK",
+     "meaning": {
+      "en": "a/an = one of many; here there is only one, or the name needs the.",
+      "ja": "a/an ＝ たくさんある中の一つ。ここでは一つしかない、または the が必要な名前。",
+      "ja_en": "a/an = one among many. Here there is only one, or it is a name that needs the.",
+      "ms": "a/an = satu daripada banyak; di sini hanya ada satu, atau nama ini perlu the."
+     },
+     "why": {
+      "en": "There is only one of these, so 'a' or 'an' is wrong.",
+      "ja": "一つしかないものなので、a や an はまちがいです。",
+      "ja_en": "It is something there is only one of, so a or an is wrong.",
+      "ms": "Hanya ada satu, jadi 'a' atau 'an' salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Most countries and cities: no article (Japan, Penang). With Kingdom, States or a plural: the UK, the USA, the Philippines.",
+    "ja": "ほとんどの国・都市は冠詞なし（Japan, Penang）。Kingdom, States や複数形なら the：the UK, the USA, the Philippines。",
+    "ja_en": "Most countries and cities have no article (Japan, Penang). With Kingdom, States, or plural: the UK, the USA, the Philippines.",
+    "ms": "Kebanyakan negara dan bandar: tiada artikel (Japan, Penang). Dengan Kingdom, States atau jamak: the UK, the USA, the Philippines."
+   }
+  },
+  {
+   "id": "art-22",
+   "type": "choose",
+   "band": 3,
+   "topic": "fixed",
+   "context": "Introducing a new manager at Kenari Foods",
+   "prompt": "Our new manager is from ___.",
+   "options": [
+    {
+     "text": "Japan",
+     "meaning": {
+      "en": "no article = most country and city names: Japan, Malaysia, Penang.",
+      "ja": "冠詞なし ＝ ほとんどの国名・都市名：Japan, Malaysia, Penang。",
+      "ja_en": "No article = most country and city names: Japan, Malaysia, Penang.",
+      "ms": "tiada artikel = kebanyakan nama negara dan bandar: Japan, Malaysia, Penang."
+     },
+     "why": {
+      "en": "Most country and city names take no article.",
+      "ja": "ほとんどの国名や都市名には冠詞をつけません。",
+      "ja_en": "Don't attach an article to most country and city names.",
+      "ms": "Kebanyakan nama negara dan bandar tidak menggunakan artikel."
+     }
+    },
+    {
+     "text": "the Japan",
+     "meaning": {
+      "en": "the = only with names like the UK or the Philippines; Japan takes no article.",
+      "ja": "the ＝ the UK や the Philippines のような名前だけ。Japan には冠詞なし。",
+      "ja_en": "the = only with names like the UK and the Philippines. Japan takes no article.",
+      "ms": "the = hanya dengan nama seperti the UK atau the Philippines; Japan tanpa artikel."
+     },
+     "why": {
+      "en": "Japan and Malaysia take no article; 'the' is only for names like the UK.",
+      "ja": "Japan や Malaysia には冠詞をつけません。the は the UK のような名前だけです。",
+      "ja_en": "Japan and Malaysia take no article. the is only for names like the UK.",
+      "ms": "Japan dan Malaysia tanpa artikel; 'the' hanya untuk nama seperti the UK."
+     }
+    },
+    {
+     "text": "a Japan",
+     "meaning": {
+      "en": "a/an = one of many; here there is only one, or the name needs the.",
+      "ja": "a/an ＝ たくさんある中の一つ。ここでは一つしかない、または the が必要な名前。",
+      "ja_en": "a/an = one among many. Here there is only one, or it is a name that needs the.",
+      "ms": "a/an = satu daripada banyak; di sini hanya ada satu, atau nama ini perlu the."
+     },
+     "why": {
+      "en": "There is only one of these, so 'a' or 'an' is wrong.",
+      "ja": "一つしかないものなので、a や an はまちがいです。",
+      "ja_en": "It is something there is only one of, so a or an is wrong.",
+      "ms": "Hanya ada satu, jadi 'a' atau 'an' salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Most countries and cities: no article (Japan, Penang). With Kingdom, States or a plural: the UK, the USA, the Philippines.",
+    "ja": "ほとんどの国・都市は冠詞なし（Japan, Penang）。Kingdom, States や複数形なら the：the UK, the USA, the Philippines。",
+    "ja_en": "Most countries and cities have no article (Japan, Penang). With Kingdom, States, or plural: the UK, the USA, the Philippines.",
+    "ms": "Kebanyakan negara dan bandar: tiada artikel (Japan, Penang). Dengan Kingdom, States atau jamak: the UK, the USA, the Philippines."
+   }
+  },
+  {
+   "id": "art-23",
+   "type": "choose",
+   "band": 3,
+   "topic": "fixed",
+   "context": "Email from Seri Mas Logistics to a customer",
+   "prompt": "You can find our price list on ___ internet.",
+   "options": [
+    {
+     "text": "the",
+     "meaning": {
+      "en": "the = there is only one in this setting: the internet, the airport, the CEO.",
+      "ja": "the ＝ その場面に一つしかないもの：the internet, the airport, the CEO。",
+      "ja_en": "the = something there is only one of in that setting: the internet, the airport, the CEO.",
+      "ms": "the = hanya ada satu dalam situasi ini: the internet, the airport, the CEO."
+     },
+     "why": {
+      "en": "There is only one of these here, so use the.",
+      "ja": "ここでは一つしかないので、the を使います。",
+      "ja_en": "There is only one here, so use the.",
+      "ms": "Hanya ada satu di sini, jadi guna the."
+     }
+    },
+    {
+     "text": "an",
+     "meaning": {
+      "en": "a/an = one of many; here there is only one, or the name needs the.",
+      "ja": "a/an ＝ たくさんある中の一つ。ここでは一つしかない、または the が必要な名前。",
+      "ja_en": "a/an = one among many. Here there is only one, or it is a name that needs the.",
+      "ms": "a/an = satu daripada banyak; di sini hanya ada satu, atau nama ini perlu the."
+     },
+     "why": {
+      "en": "There is only one of these, so 'a' or 'an' is wrong.",
+      "ja": "一つしかないものなので、a や an はまちがいです。",
+      "ja_en": "It is something there is only one of, so a or an is wrong.",
+      "ms": "Hanya ada satu, jadi 'a' atau 'an' salah."
+     }
+    },
+    {
+     "text": "(no article)",
+     "meaning": {
+      "en": "no article = not possible here; we always say the internet.",
+      "ja": "冠詞なし ＝ ここでは使えない。いつも the internet と言う。",
+      "ja_en": "No article = can't be used here. We always say the internet.",
+      "ms": "tiada artikel = tidak boleh di sini; kita sentiasa sebut the internet."
+     },
+     "why": {
+      "en": "'Internet' always takes the: on the internet.",
+      "ja": "internet にはいつも the をつけます：on the internet。",
+      "ja_en": "Internet always takes the: on the internet.",
+      "ms": "'Internet' sentiasa menggunakan the: on the internet."
+     }
+    }
+   ],
+   "rule": {
+    "en": "the for things there is only one of here: the internet, the airport, the CEO.",
+    "ja": "ここに一つしかないものには the：the internet, the airport, the CEO。",
+    "ja_en": "the for things there is only one of here: the internet, the airport, the CEO.",
+    "ms": "the untuk perkara yang hanya ada satu di sini: the internet, the airport, the CEO."
+   }
+  },
+  {
+   "id": "art-24",
+   "type": "choose",
+   "band": 3,
+   "topic": "fixed",
+   "context": "Small talk with a visitor at Mutiara Digital",
+   "prompt": "We usually have ___ at the food court near the office.",
+   "options": [
+    {
+     "text": "lunch",
+     "meaning": {
+      "en": "no article = fixed phrases: by train, at work, have lunch, go to bed.",
+      "ja": "冠詞なし ＝ 決まった言い方：by train, at work, have lunch, go to bed。",
+      "ja_en": "No article = fixed expressions: by train, at work, have lunch, go to bed.",
+      "ms": "tiada artikel = frasa tetap: by train, at work, have lunch, go to bed."
+     },
+     "why": {
+      "en": "Fixed phrases like 'by train' and 'have lunch' take no article.",
+      "ja": "by train や have lunch のような決まった言い方には冠詞をつけません。",
+      "ja_en": "Don't attach an article to fixed expressions like by train and have lunch.",
+      "ms": "Frasa tetap seperti 'by train' dan 'have lunch' tidak menggunakan artikel."
+     }
+    },
+    {
+     "text": "the lunch",
+     "meaning": {
+      "en": "the = a specific one; this fixed phrase (by train, have lunch) takes no article.",
+      "ja": "the ＝ 特定のもの。この決まった言い方（by train, have lunch）には冠詞をつけない。",
+      "ja_en": "the = a specific thing. This fixed expression (by train, have lunch) takes no article.",
+      "ms": "the = yang tertentu; frasa tetap ini (by train, have lunch) tanpa artikel."
+     },
+     "why": {
+      "en": "We don't mean one particular train or lunch, so no article.",
+      "ja": "特定の電車や昼食のことではないので、冠詞はつけません。",
+      "ja_en": "It isn't about a specific train or lunch, so no article.",
+      "ms": "Kita tidak maksudkan kereta api atau makan tengah hari yang tertentu, jadi tiada artikel."
+     }
+    },
+    {
+     "text": "a lunch",
+     "meaning": {
+      "en": "a/an = one of many; this fixed phrase (by train, have lunch) takes no article.",
+      "ja": "a/an ＝ たくさんある中の一つ。この決まった言い方には冠詞をつけない。",
+      "ja_en": "a/an = one among many. This fixed expression takes no article.",
+      "ms": "a/an = satu daripada banyak; frasa tetap ini tanpa artikel."
+     },
+     "why": {
+      "en": "This fixed phrase takes no article. (With an adjective you can say 'a quick lunch'.)",
+      "ja": "この決まった言い方には冠詞をつけません（形容詞があれば a quick lunch とは言えます）。",
+      "ja_en": "Don't attach an article to this fixed expression (with an adjective you can say a quick lunch).",
+      "ms": "Frasa tetap ini tanpa artikel. (Dengan kata adjektif boleh sebut 'a quick lunch'.)"
+     }
+    }
+   ],
+   "rule": {
+    "en": "No article in fixed phrases: by train, by car, at work, at home, have lunch, in a meeting (here a is fixed).",
+    "ja": "決まった言い方では冠詞なし：by train, by car, at work, at home, have lunch。（in a meeting は a が決まっています）",
+    "ja_en": "No article in fixed expressions: by train, by car, at work, at home, have lunch. (in a meeting has a fixed a)",
+    "ms": "Tiada artikel dalam frasa tetap: by train, by car, at work, at home, have lunch. (in a meeting memang ada a)"
+   }
+  },
+  {
+   "id": "art-25",
+   "type": "choose",
+   "band": 3,
+   "topic": "general",
+   "context": "Client call at Hoshizora Trading",
+   "prompt": "The client asked us for ___ about the new tax rules.",
+   "options": [
+    {
+     "text": "advice",
+     "meaning": {
+      "en": "no article = an uncountable noun, any amount: advice, information, help.",
+      "ja": "冠詞なし ＝ 数えられない名詞。量を決めずに言う：advice, information, help。",
+      "ja_en": "No article = uncountable noun, said without deciding the amount: advice, information, help.",
+      "ms": "tiada artikel = kata nama tak boleh dikira, apa-apa jumlah: advice, information, help."
+     },
+     "why": {
+      "en": "Advice is uncountable, so use it with no a/an (or with 'some').",
+      "ja": "advice は数えられないので、a/an をつけずに（または some をつけて）使います。",
+      "ja_en": "Advice is uncountable, so use it without a/an (or with some).",
+      "ms": "Advice tak boleh dikira, jadi guna tanpa a/an (atau dengan 'some')."
+     }
+    },
+    {
+     "text": "an advice",
+     "meaning": {
+      "en": "a/an = only with countable nouns; this noun is uncountable in English.",
+      "ja": "a/an ＝ 数えられる名詞だけ。この名詞は英語では数えられない。",
+      "ja_en": "a/an = only countable nouns. This noun is uncountable in English.",
+      "ms": "a/an = hanya dengan kata nama boleh dikira; kata nama ini tak boleh dikira dalam bahasa Inggeris."
+     },
+     "why": {
+      "en": "This noun is uncountable, so it can't take a or an.",
+      "ja": "この名詞は数えられないので、a や an はつけられません。",
+      "ja_en": "This noun is uncountable, so a or an can't be attached.",
+      "ms": "Kata nama ini tak boleh dikira, jadi tidak boleh guna a atau an."
+     }
+    },
+    {
+     "text": "the advice",
+     "meaning": {
+      "en": "the = one particular thing the listener already knows; here it is new to them.",
+      "ja": "the ＝ 聞き手がすでに知っている特定のもの。ここでは初めて出てくる。",
+      "ja_en": "the = a specific thing the listener already knows. Here it appears for the first time.",
+      "ms": "the = sesuatu yang tertentu yang pendengar sudah tahu; di sini ia baharu bagi mereka."
+     },
+     "why": {
+      "en": "The listener doesn't know which one yet, so 'the' is too specific.",
+      "ja": "聞き手はまだどれのことか分からないので、the は特定しすぎです。",
+      "ja_en": "The listener doesn't yet know which one, so the is too specific.",
+      "ms": "Pendengar belum tahu yang mana, jadi 'the' terlalu khusus."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Uncountable nouns (advice, parking, feedback) never take a/an. Use no article, some, or the for a specific one.",
+    "ja": "数えられない名詞（advice, parking, feedback）には a/an をつけません。冠詞なし、some、特定なら the。",
+    "ja_en": "Uncountable nouns (advice, parking, feedback) never take a/an. No article, some, or the if specific.",
+    "ms": "Kata nama tak boleh dikira (advice, parking, feedback) tidak menggunakan a/an. Guna tanpa artikel, some, atau the untuk yang tertentu."
+   }
+  },
+  {
+   "id": "art-26",
+   "type": "fix",
+   "band": 3,
+   "topic": "general",
+   "context": "Chairing a meeting at Midori Engineering",
+   "sentence": "As they say, [the] time is money, so let's start the meeting.",
+   "options": [
+    {
+     "text": "",
+     "meaning": {
+      "en": "no article = an uncountable noun in general: parking, time, cash flow, steel.",
+      "ja": "冠詞なし ＝ 数えられない名詞を一般的に言う：parking, time, cash flow, steel。",
+      "ja_en": "No article = uncountable noun spoken of generally: parking, time, cash flow, steel.",
+      "ms": "tiada artikel = kata nama tak boleh dikira secara umum: parking, time, cash flow, steel."
+     },
+     "why": {
+      "en": "This is about the thing in general, so no article is needed.",
+      "ja": "そのもの一般の話なので、冠詞はいりません。",
+      "ja_en": "Because it is general talk about the thing, no article is needed.",
+      "ms": "Ini tentang perkara itu secara umum, jadi tidak perlu artikel."
+     }
+    },
+    {
+     "text": "a",
+     "meaning": {
+      "en": "a/an = only with countable nouns; this noun is uncountable in English.",
+      "ja": "a/an ＝ 数えられる名詞だけ。この名詞は英語では数えられない。",
+      "ja_en": "a/an = only countable nouns. This noun is uncountable in English.",
+      "ms": "a/an = hanya dengan kata nama boleh dikira; kata nama ini tak boleh dikira dalam bahasa Inggeris."
+     },
+     "why": {
+      "en": "This noun is uncountable, so it can't take a or an.",
+      "ja": "この名詞は数えられないので、a や an はつけられません。",
+      "ja_en": "This noun is uncountable, so a or an can't be attached.",
+      "ms": "Kata nama ini tak boleh dikira, jadi tidak boleh guna a atau an."
+     }
+    },
+    {
+     "text": "an",
+     "meaning": {
+      "en": "a/an = only with countable nouns; this noun is uncountable in English.",
+      "ja": "a/an ＝ 数えられる名詞だけ。この名詞は英語では数えられない。",
+      "ja_en": "a/an = only countable nouns. This noun is uncountable in English.",
+      "ms": "a/an = hanya dengan kata nama boleh dikira; kata nama ini tak boleh dikira dalam bahasa Inggeris."
+     },
+     "why": {
+      "en": "This noun is uncountable, so it can't take a or an.",
+      "ja": "この名詞は数えられないので、a や an はつけられません。",
+      "ja_en": "This noun is uncountable, so a or an can't be attached.",
+      "ms": "Kata nama ini tak boleh dikira, jadi tidak boleh guna a atau an."
+     }
+    }
+   ],
+   "corrected": "As they say, time is money, so let's start the meeting.",
+   "rule": {
+    "en": "Talking in general: plural or uncountable noun, no article. Engineers often change jobs. Time is money.",
+    "ja": "一般的な話：複数形か数えられない名詞を冠詞なしで。Engineers often change jobs. Time is money.",
+    "ja_en": "General talk: plural or uncountable noun without an article. Engineers often change jobs. Time is money.",
+    "ms": "Bercakap secara umum: kata nama jamak atau tak boleh dikira, tanpa artikel. Engineers often change jobs. Time is money."
+   }
+  },
+  {
+   "id": "art-27",
+   "type": "fix",
+   "band": 3,
+   "topic": "fixed",
+   "context": "Training report at Aozora Electronics",
+   "sentence": "She was [a] first person to finish the online course.",
+   "options": [
+    {
+     "text": "the",
+     "meaning": {
+      "en": "the = needed with the most, the biggest, the first, the same and the only.",
+      "ja": "the ＝ 最上級、the first、the same、the only には必要。",
+      "ja_en": "the = necessary with superlatives, the first, the same, and the only.",
+      "ms": "the = diperlukan dengan the most, the biggest, the first, the same dan the only."
+     },
+     "why": {
+      "en": "Superlatives, first and last, same and only take the.",
+      "ja": "最上級、first や last、same、only には the をつけます。",
+      "ja_en": "Put the with superlatives, first and last, same, and only.",
+      "ms": "Superlatif, first dan last, same dan only menggunakan the."
+     }
+    },
+    {
+     "text": "",
+     "meaning": {
+      "en": "no article = not possible with a superlative, first or same; they need the.",
+      "ja": "冠詞なし ＝ 最上級、first、same には使えない。the が必要。",
+      "ja_en": "No article = can't be used with superlatives, first, same. the is needed.",
+      "ms": "tiada artikel = tidak boleh dengan superlatif, first atau same; perlu the."
+     },
+     "why": {
+      "en": "A superlative, first or same needs the in front.",
+      "ja": "最上級や first、same の前には the が必要です。",
+      "ja_en": "the is necessary in front of a superlative, first, or same.",
+      "ms": "Superlatif, first atau same perlu the di hadapannya."
+     }
+    },
+    {
+     "text": "an",
+     "meaning": {
+      "en": "a/an = not used with biggest, first or same; these words take the.",
+      "ja": "a/an ＝ biggest, first, same とは使わない。これらには the。",
+      "ja_en": "a/an = not used with biggest, first, same. These take the.",
+      "ms": "a/an = tidak digunakan dengan biggest, first atau same; perkataan ini menggunakan the."
+     },
+     "why": {
+      "en": "Words like 'biggest', 'first' and 'same' need the, not a or an.",
+      "ja": "biggest, first, same のような語には a/an ではなく the が必要です。",
+      "ja_en": "Words like biggest, first, and same need the, not a/an.",
+      "ms": "Perkataan seperti 'biggest', 'first' dan 'same' perlu the, bukan a atau an."
+     }
+    }
+   ],
+   "corrected": "She was the first person to finish the online course.",
+   "rule": {
+    "en": "the + superlative, first, last, same, only: the biggest, the first person, the same hotel.",
+    "ja": "the＋最上級・first・last・same・only：the biggest, the first person, the same hotel。",
+    "ja_en": "the + superlative, first, last, same, only: the biggest, the first person, the same hotel.",
+    "ms": "the + superlatif, first, last, same, only: the biggest, the first person, the same hotel."
+   }
+  },
+  {
+   "id": "art-28",
+   "type": "fix",
+   "band": 3,
+   "topic": "fixed",
+   "context": "Message to a driver from Kenari Foods",
+   "sentence": "I'll call you when I get to [an] airport.",
+   "options": [
+    {
+     "text": "the",
+     "meaning": {
+      "en": "the = there is only one in this setting: the internet, the airport, the CEO.",
+      "ja": "the ＝ その場面に一つしかないもの：the internet, the airport, the CEO。",
+      "ja_en": "the = something there is only one of in that setting: the internet, the airport, the CEO.",
+      "ms": "the = hanya ada satu dalam situasi ini: the internet, the airport, the CEO."
+     },
+     "why": {
+      "en": "There is only one of these here, so use the.",
+      "ja": "ここでは一つしかないので、the を使います。",
+      "ja_en": "There is only one here, so use the.",
+      "ms": "Hanya ada satu di sini, jadi guna the."
+     }
+    },
+    {
+     "text": "",
+     "meaning": {
+      "en": "no article = not possible with a singular countable noun like engineer or report.",
+      "ja": "冠詞なし ＝ engineer や report のような数えられる単数名詞には使えない。",
+      "ja_en": "No article = can't be used with a countable singular noun like engineer or report.",
+      "ms": "tiada artikel = tidak boleh dengan kata nama tunggal boleh dikira seperti engineer atau report."
+     },
+     "why": {
+      "en": "A singular countable noun needs a, an, the, or another word like 'my'.",
+      "ja": "数えられる単数名詞には a, an, the か、my などが必要です。",
+      "ja_en": "A countable singular noun needs a, an, the, or something like my.",
+      "ms": "Kata nama tunggal boleh dikira perlu a, an, the, atau perkataan lain seperti 'my'."
+     }
+    },
+    {
+     "text": "a",
+     "meaning": {
+      "en": "a/an = one of many; here there is only one, or the name needs the.",
+      "ja": "a/an ＝ たくさんある中の一つ。ここでは一つしかない、または the が必要な名前。",
+      "ja_en": "a/an = one among many. Here there is only one, or it is a name that needs the.",
+      "ms": "a/an = satu daripada banyak; di sini hanya ada satu, atau nama ini perlu the."
+     },
+     "why": {
+      "en": "There is only one of these, so 'a' or 'an' is wrong.",
+      "ja": "一つしかないものなので、a や an はまちがいです。",
+      "ja_en": "It is something there is only one of, so a or an is wrong.",
+      "ms": "Hanya ada satu, jadi 'a' atau 'an' salah."
+     }
+    }
+   ],
+   "corrected": "I'll call you when I get to the airport.",
+   "rule": {
+    "en": "the for things there is only one of here: the internet, the airport, the CEO.",
+    "ja": "ここに一つしかないものには the：the internet, the airport, the CEO。",
+    "ja_en": "the for things there is only one of here: the internet, the airport, the CEO.",
+    "ms": "the untuk perkara yang hanya ada satu di sini: the internet, the airport, the CEO."
+   }
+  },
+  {
+   "id": "art-29",
+   "type": "build",
+   "band": 3,
+   "topic": "general",
+   "context": "Customer service meeting at Seri Mas Logistics",
+   "target": "Advice from customers helps us improve our service.",
+   "distractors": [
+    "The"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Uncountable nouns (advice, parking, feedback) never take a/an. Use no article, some, or the for a specific one.",
+    "ja": "数えられない名詞（advice, parking, feedback）には a/an をつけません。冠詞なし、some、特定なら the。",
+    "ja_en": "Uncountable nouns (advice, parking, feedback) never take a/an. No article, some, or the if specific.",
+    "ms": "Kata nama tak boleh dikira (advice, parking, feedback) tidak menggunakan a/an. Guna tanpa artikel, some, atau the untuk yang tertentu."
+   }
+  },
+  {
+   "id": "art-30",
+   "type": "build",
+   "band": 3,
+   "topic": "fixed",
+   "context": "Introducing a team member at Tsubame Components",
+   "target": "She is the only engineer who speaks Japanese.",
+   "distractors": [
+    "a"
+   ],
+   "direction": "back",
+   "rule": {
+    "en": "the + superlative, first, last, same, only: the biggest, the first person, the same hotel.",
+    "ja": "the＋最上級・first・last・same・only：the biggest, the first person, the same hotel。",
+    "ja_en": "the + superlative, first, last, same, only: the biggest, the first person, the same hotel.",
+    "ms": "the + superlatif, first, last, same, only: the biggest, the first person, the same hotel."
+   }
+  },
+  {
+   "id": "art-31",
+   "type": "choose",
+   "band": 4,
+   "topic": "a_an",
+   "context": "Production meeting at Aozora Electronics",
+   "prompt": "Our team is writing ___ SOP for the new packing line.",
+   "options": [
+    {
+     "text": "an",
+     "meaning": {
+      "en": "an = before a letter said with a vowel sound: an SOP ('es'), an MBA ('em').",
+      "ja": "an ＝ 母音の音で読む文字の前：an SOP（エス）、an MBA（エム）。",
+      "ja_en": "an = in front of a letter read with a vowel sound: an SOP ('es'), an MBA ('em').",
+      "ms": "an = sebelum huruf yang disebut dengan bunyi vokal: an SOP ('es'), an MBA ('em')."
+     },
+     "why": {
+      "en": "Say the first letter aloud: 'es' and 'em' start with a vowel sound, so use an.",
+      "ja": "最初の文字を声に出すと「エス」「エム」は母音の音で始まるので、an を使います。",
+      "ja_en": "When you say the first letter aloud, 'es' and 'em' start with a vowel sound, so use an.",
+      "ms": "Sebut huruf pertama: 'es' dan 'em' bermula dengan bunyi vokal, jadi guna an."
+     }
+    },
+    {
+     "text": "a",
+     "meaning": {
+      "en": "a = before a consonant sound; this letter is said 'es' or 'em', a vowel sound.",
+      "ja": "a ＝ 子音の音の前。この文字は「エス」「エム」で、母音の音。",
+      "ja_en": "a = in front of a consonant sound. This letter is read 'es' or 'em', a vowel sound.",
+      "ms": "a = sebelum bunyi konsonan; huruf ini disebut 'es' atau 'em', iaitu bunyi vokal."
+     },
+     "why": {
+      "en": "Go by the sound of the letter, not its shape: 'es' and 'em' take an.",
+      "ja": "文字の形ではなく音で決めます。「エス」「エム」には an です。",
+      "ja_en": "Decide by the sound of the letter, not its shape. 'es' and 'em' take an.",
+      "ms": "Ikut bunyi huruf, bukan bentuknya: 'es' dan 'em' menggunakan an."
+     }
+    },
+    {
+     "text": "the",
+     "meaning": {
+      "en": "the = one particular thing the listener already knows; here it is new to them.",
+      "ja": "the ＝ 聞き手がすでに知っている特定のもの。ここでは初めて出てくる。",
+      "ja_en": "the = a specific thing the listener already knows. Here it appears for the first time.",
+      "ms": "the = sesuatu yang tertentu yang pendengar sudah tahu; di sini ia baharu bagi mereka."
+     },
+     "why": {
+      "en": "The listener doesn't know which one yet, so 'the' is too specific.",
+      "ja": "聞き手はまだどれのことか分からないので、the は特定しすぎです。",
+      "ja_en": "The listener doesn't yet know which one, so the is too specific.",
+      "ms": "Pendengar belum tahu yang mana, jadi 'the' terlalu khusus."
+     }
+    }
+   ],
+   "rule": {
+    "en": "For letters and short forms, say the first letter aloud: an SOP, an MBA, a USB, a UAT.",
+    "ja": "文字や略語は最初の文字を声に出して決めます：an SOP, an MBA, a USB, a UAT。",
+    "ja_en": "For letters and abbreviations, decide by saying the first letter aloud: an SOP, an MBA, a USB, a UAT.",
+    "ms": "Untuk huruf dan singkatan, sebut huruf pertama: an SOP, an MBA, a USB, a UAT."
+   }
+  },
+  {
+   "id": "art-32",
+   "type": "choose",
+   "band": 4,
+   "topic": "a_an",
+   "context": "IT request at Mutiara Digital",
+   "prompt": "Could you lend me ___ USB cable for the projector?",
+   "options": [
+    {
+     "text": "a",
+     "meaning": {
+      "en": "a = before a letter said with a consonant sound: a USB ('you'), a UAT test.",
+      "ja": "a ＝ 子音の音で読む文字の前：a USB（ユー）、a UAT test。",
+      "ja_en": "a = in front of a letter read with a consonant sound: a USB ('yu'), a UAT test.",
+      "ms": "a = sebelum huruf yang disebut dengan bunyi konsonan: a USB ('you'), a UAT test."
+     },
+     "why": {
+      "en": "U is said 'you', which starts with a consonant sound, so use a.",
+      "ja": "U は「ユー」と読み、子音の音で始まるので a を使います。",
+      "ja_en": "U is read 'yu' and starts with a consonant sound, so use a.",
+      "ms": "U disebut 'you', yang bermula dengan bunyi konsonan, jadi guna a."
+     }
+    },
+    {
+     "text": "an",
+     "meaning": {
+      "en": "an = before a vowel sound; U is said 'you', a consonant sound.",
+      "ja": "an ＝ 母音の音の前。U は「ユー」で子音の音。",
+      "ja_en": "an = in front of a vowel sound. U is 'yu', a consonant sound.",
+      "ms": "an = sebelum bunyi vokal; U disebut 'you', iaitu bunyi konsonan."
+     },
+     "why": {
+      "en": "U sounds like 'you', so it takes a, not an.",
+      "ja": "U は「ユー」という音なので、an ではなく a です。",
+      "ja_en": "U has the sound 'yu', so it is a, not an.",
+      "ms": "U berbunyi seperti 'you', jadi guna a, bukan an."
+     }
+    },
+    {
+     "text": "the",
+     "meaning": {
+      "en": "the = one particular thing the listener already knows; here it is new to them.",
+      "ja": "the ＝ 聞き手がすでに知っている特定のもの。ここでは初めて出てくる。",
+      "ja_en": "the = a specific thing the listener already knows. Here it appears for the first time.",
+      "ms": "the = sesuatu yang tertentu yang pendengar sudah tahu; di sini ia baharu bagi mereka."
+     },
+     "why": {
+      "en": "The listener doesn't know which one yet, so 'the' is too specific.",
+      "ja": "聞き手はまだどれのことか分からないので、the は特定しすぎです。",
+      "ja_en": "The listener doesn't yet know which one, so the is too specific.",
+      "ms": "Pendengar belum tahu yang mana, jadi 'the' terlalu khusus."
+     }
+    }
+   ],
+   "rule": {
+    "en": "For letters and short forms, say the first letter aloud: an SOP, an MBA, a USB, a UAT.",
+    "ja": "文字や略語は最初の文字を声に出して決めます：an SOP, an MBA, a USB, a UAT。",
+    "ja_en": "For letters and abbreviations, decide by saying the first letter aloud: an SOP, an MBA, a USB, a UAT.",
+    "ms": "Untuk huruf dan singkatan, sebut huruf pertama: an SOP, an MBA, a USB, a UAT."
+   }
+  },
+  {
+   "id": "art-33",
+   "type": "choose",
+   "band": 4,
+   "topic": "fixed",
+   "context": "Notice about the staff shuttle at Midori Engineering",
+   "prompt": "The shuttle bus between the LRT station and the factory runs four times ___ day.",
+   "options": [
+    {
+     "text": "a",
+     "meaning": {
+      "en": "a = 'per' in rates and frequencies: four times a day, RM10 an hour.",
+      "ja": "a ＝ 割合や頻度で「〜につき」：four times a day, RM10 an hour。",
+      "ja_en": "a = 'per' in rates and frequency: four times a day, RM10 an hour.",
+      "ms": "a = 'setiap' dalam kadar dan kekerapan: four times a day, RM10 an hour."
+     },
+     "why": {
+      "en": "In rates and frequencies, a/an means 'per'.",
+      "ja": "割合や頻度では、a/an は「〜につき」という意味です。",
+      "ja_en": "In rates and frequency, a/an means 'per'.",
+      "ms": "Dalam kadar dan kekerapan, a/an bermaksud 'setiap'."
+     }
+    },
+    {
+     "text": "the",
+     "meaning": {
+      "en": "the = one particular day; for how often, say four times a day.",
+      "ja": "the ＝ 特定の一日。頻度は four times a day と言う。",
+      "ja_en": "the = one specific day. For frequency, say four times a day.",
+      "ms": "the = satu hari yang tertentu; untuk kekerapan, sebut four times a day."
+     },
+     "why": {
+      "en": "For how often something happens, say 'a day', not 'the day'.",
+      "ja": "頻度を言うときは the day ではなく a day です。",
+      "ja_en": "When saying frequency, it is a day, not the day.",
+      "ms": "Untuk kekerapan, sebut 'a day', bukan 'the day'."
+     }
+    },
+    {
+     "text": "(no article)",
+     "meaning": {
+      "en": "no article = not used in rates; English says four times a day.",
+      "ja": "冠詞なし ＝ 割合では使わない。英語では four times a day。",
+      "ja_en": "No article = not used in rates. In English, four times a day.",
+      "ms": "tiada artikel = tidak digunakan dalam kadar; bahasa Inggeris sebut four times a day."
+     },
+     "why": {
+      "en": "Rates need a/an: four times a day, twice a week.",
+      "ja": "割合には a/an が必要です：four times a day, twice a week。",
+      "ja_en": "Rates need a/an: four times a day, twice a week.",
+      "ms": "Kadar perlu a/an: four times a day, twice a week."
+     }
+    }
+   ],
+   "rule": {
+    "en": "a/an means 'per' in rates: twice a week, four times a day, RM10 an hour.",
+    "ja": "割合では a/an が「〜につき」：twice a week, four times a day, RM10 an hour。",
+    "ja_en": "In rates, a/an means 'per': twice a week, four times a day, RM10 an hour.",
+    "ms": "a/an bermaksud 'setiap' dalam kadar: twice a week, four times a day, RM10 an hour."
+   }
+  },
+  {
+   "id": "art-34",
+   "type": "choose",
+   "band": 4,
+   "topic": "first_known",
+   "context": "Management meeting at Tsubame Components",
+   "prompt": "___ we received from the auditors was very useful.",
+   "options": [
+    {
+     "text": "The feedback",
+     "meaning": {
+      "en": "the = made specific by the words after it: the file you mentioned, the quality of our products.",
+      "ja": "the ＝ 後ろの語句で特定される：the file you mentioned, the quality of our products。",
+      "ja_en": "the = made specific by the words after it: the file you mentioned, the quality of our products.",
+      "ms": "the = dikhususkan oleh perkataan selepasnya: the file you mentioned, the quality of our products."
+     },
+     "why": {
+      "en": "The words after the noun say exactly which one, so use the.",
+      "ja": "名詞の後ろの語句でどれのことかはっきりするので、the を使います。",
+      "ja_en": "The words after the noun make clear which one, so use the.",
+      "ms": "Perkataan selepas kata nama menunjukkan dengan tepat yang mana, jadi guna the."
+     }
+    },
+    {
+     "text": "A feedback",
+     "meaning": {
+      "en": "a/an = only with countable nouns; this noun is uncountable in English.",
+      "ja": "a/an ＝ 数えられる名詞だけ。この名詞は英語では数えられない。",
+      "ja_en": "a/an = only countable nouns. This noun is uncountable in English.",
+      "ms": "a/an = hanya dengan kata nama boleh dikira; kata nama ini tak boleh dikira dalam bahasa Inggeris."
+     },
+     "why": {
+      "en": "This noun is uncountable, so it can't take a or an.",
+      "ja": "この名詞は数えられないので、a や an はつけられません。",
+      "ja_en": "This noun is uncountable, so a or an can't be attached.",
+      "ms": "Kata nama ini tak boleh dikira, jadi tidak boleh guna a atau an."
+     }
+    },
+    {
+     "text": "Feedback",
+     "meaning": {
+      "en": "no article = general use; the words after this noun make it specific, so it needs the.",
+      "ja": "冠詞なし ＝ 一般的な話。後ろの語句で特定されているので the が必要。",
+      "ja_en": "No article = general talk. It is made specific by the words after it, so the is needed.",
+      "ms": "tiada artikel = penggunaan umum; perkataan selepas kata nama ini mengkhususkannya, jadi perlu the."
+     },
+     "why": {
+      "en": "The phrase after the noun makes it specific, so it needs the.",
+      "ja": "名詞の後ろの語句で特定されているので、the が必要です。",
+      "ja_en": "It is made specific by the phrase after the noun, so the is necessary.",
+      "ms": "Frasa selepas kata nama mengkhususkannya, jadi perlu the."
+     }
+    }
+   ],
+   "rule": {
+    "en": "the when words after the noun say which one: the file you mentioned, the quality of our products.",
+    "ja": "名詞の後ろの語句でどれか決まるときは the：the file you mentioned, the quality of our products。",
+    "ja_en": "the when the phrase after the noun decides which one: the file you mentioned, the quality of our products.",
+    "ms": "the apabila perkataan selepas kata nama menunjukkan yang mana: the file you mentioned, the quality of our products."
+   }
+  },
+  {
+   "id": "art-35",
+   "type": "choose",
+   "band": 4,
+   "topic": "general",
+   "context": "CSR plan at Kenari Foods",
+   "prompt": "Every year the company runs free health checks for ___ in the area.",
+   "options": [
+    {
+     "text": "the elderly",
+     "meaning": {
+      "en": "the + adjective = a whole group of people: the elderly, the young, the disabled.",
+      "ja": "the＋形容詞 ＝ ある人々全体：the elderly, the young, the disabled。",
+      "ja_en": "the + adjective = a whole group of people: the elderly, the young, the disabled.",
+      "ms": "the + kata adjektif = seluruh kumpulan orang: the elderly, the young, the disabled."
+     },
+     "why": {
+      "en": "To name a group of people with an adjective, put the in front: the elderly.",
+      "ja": "形容詞で人々の集団を表すときは、前に the をつけます：the elderly。",
+      "ja_en": "When expressing a group of people with an adjective, put the in front: the elderly.",
+      "ms": "Untuk menamakan kumpulan orang dengan kata adjektif, letak the di hadapan: the elderly."
+     }
+    },
+    {
+     "text": "elderly",
+     "meaning": {
+      "en": "elderly = an adjective; alone it can't name a group, so say the elderly.",
+      "ja": "elderly ＝ 形容詞。単独では人々を表せないので the elderly と言う。",
+      "ja_en": "elderly = an adjective. Alone it can't express people, so say the elderly.",
+      "ms": "elderly = kata adjektif; sendirian ia tidak boleh menamakan kumpulan, jadi sebut the elderly."
+     },
+     "why": {
+      "en": "An adjective alone can't be the object; add the (the elderly) or a noun.",
+      "ja": "形容詞だけでは目的語になれません。the をつける（the elderly）か名詞を加えます。",
+      "ja_en": "An adjective alone can't be an object. Add the (the elderly) or a noun.",
+      "ms": "Kata adjektif sendirian tidak boleh jadi objek; tambah the (the elderly) atau kata nama."
+     }
+    },
+    {
+     "text": "an elderly",
+     "meaning": {
+      "en": "an elderly = needs a noun after it: an elderly customer.",
+      "ja": "an elderly ＝ 後ろに名詞が必要：an elderly customer。",
+      "ja_en": "an elderly = needs a noun after it: an elderly customer.",
+      "ms": "an elderly = perlu kata nama selepasnya: an elderly customer."
+     },
+     "why": {
+      "en": "With an, 'elderly' needs a noun after it, and here we mean the whole group.",
+      "ja": "an をつけると elderly の後に名詞が必要です。ここでは集団全体のことです。",
+      "ja_en": "With an, a noun is necessary after elderly. Here it is about the whole group.",
+      "ms": "Dengan an, 'elderly' perlu kata nama selepasnya, dan di sini kita maksudkan seluruh kumpulan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "the + adjective for a group of people: the elderly, the young. With a/an, add a noun: an elderly customer.",
+    "ja": "人々の集団は the＋形容詞：the elderly, the young。a/an なら名詞を加える：an elderly customer。",
+    "ja_en": "A group of people is the + adjective: the elderly, the young. With a/an add a noun: an elderly customer.",
+    "ms": "the + kata adjektif untuk kumpulan orang: the elderly, the young. Dengan a/an, tambah kata nama: an elderly customer."
+   }
+  },
+  {
+   "id": "art-36",
+   "type": "choose",
+   "band": 4,
+   "topic": "general",
+   "context": "Project update at Hoshizora Trading",
+   "prompt": "Don't worry, we still have ___ days before the deadline.",
+   "options": [
+    {
+     "text": "a few",
+     "meaning": {
+      "en": "a few = some, a small number (positive): we still have a few days.",
+      "ja": "a few ＝ 少しある（前向き）：we still have a few days。",
+      "ja_en": "a few = there are some (positive): we still have a few days.",
+      "ms": "a few = beberapa, bilangan kecil (positif): we still have a few days."
+     },
+     "why": {
+      "en": "'Don't worry' means there is enough time, so use a few (some).",
+      "ja": "Don't worry は時間がまだあるという意味なので、a few（少しある）を使います。",
+      "ja_en": "Don't worry means there is still time, so use a few (there are some).",
+      "ms": "'Don't worry' bermaksud masih ada masa, jadi guna a few (beberapa)."
+     }
+    },
+    {
+     "text": "few",
+     "meaning": {
+      "en": "few = almost none (negative); it doesn't match 'don't worry'.",
+      "ja": "few ＝ ほとんどない（否定的）。Don't worry と合わない。",
+      "ja_en": "few = there are hardly any (negative). Doesn't match don't worry.",
+      "ms": "few = hampir tiada (negatif); tidak sesuai dengan 'don't worry'."
+     },
+     "why": {
+      "en": "Few without a sounds worrying (hardly any), so it doesn't fit here.",
+      "ja": "a のない few は「ほとんどない」という心配な意味なので、ここには合いません。",
+      "ja_en": "few without a has a worrying meaning, 'hardly any', so it doesn't fit here.",
+      "ms": "Few tanpa a berbunyi membimbangkan (hampir tiada), jadi tidak sesuai di sini."
+     }
+    },
+    {
+     "text": "the few",
+     "meaning": {
+      "en": "the few = a small, known group; these days are not a known group.",
+      "ja": "the few ＝ 特定の少数のもの。ここの日数は特定されていない。",
+      "ja_en": "the few = a specific small number of things. The days here are not specific.",
+      "ms": "the few = kumpulan kecil yang diketahui; hari-hari ini bukan kumpulan yang diketahui."
+     },
+     "why": {
+      "en": "We aren't talking about particular known days, so 'the' doesn't fit.",
+      "ja": "特定の日のことではないので、the は合いません。",
+      "ja_en": "It isn't about specific days, so the doesn't fit.",
+      "ms": "Kita tidak bercakap tentang hari yang tertentu, jadi 'the' tidak sesuai."
+     }
+    }
+   ],
+   "rule": {
+    "en": "a few = some (positive); few = hardly any (negative). We still have a few days. Few people came.",
+    "ja": "a few ＝ 少しある（前向き）、few ＝ ほとんどない（否定的）。We still have a few days. Few people came.",
+    "ja_en": "a few = there are some (positive), few = hardly any (negative). We still have a few days. Few people came.",
+    "ms": "a few = beberapa (positif); few = hampir tiada (negatif). We still have a few days. Few people came."
+   }
+  },
+  {
+   "id": "art-37",
+   "type": "choose",
+   "band": 4,
+   "topic": "general",
+   "context": "Talk at an SME seminar in Kuala Lumpur",
+   "prompt": "___ is the biggest challenge for small exporters.",
+   "options": [
+    {
+     "text": "Cash flow",
+     "meaning": {
+      "en": "no article = an uncountable noun in general: parking, time, cash flow, steel.",
+      "ja": "冠詞なし ＝ 数えられない名詞を一般的に言う：parking, time, cash flow, steel。",
+      "ja_en": "No article = uncountable noun spoken of generally: parking, time, cash flow, steel.",
+      "ms": "tiada artikel = kata nama tak boleh dikira secara umum: parking, time, cash flow, steel."
+     },
+     "why": {
+      "en": "This is about the thing in general, so no article is needed.",
+      "ja": "そのもの一般の話なので、冠詞はいりません。",
+      "ja_en": "Because it is general talk about the thing, no article is needed.",
+      "ms": "Ini tentang perkara itu secara umum, jadi tidak perlu artikel."
+     }
+    },
+    {
+     "text": "The cash flow",
+     "meaning": {
+      "en": "the = specific ones the listener knows; this sentence talks in general.",
+      "ja": "the ＝ 聞き手が知っている特定のもの。この文は一般的な話。",
+      "ja_en": "the = specific things the listener knows. This sentence is general talk.",
+      "ms": "the = yang tertentu yang pendengar tahu; ayat ini bercakap secara umum."
+     },
+     "why": {
+      "en": "The sentence is about all of them in general, so 'the' is wrong.",
+      "ja": "この文は全体についての一般的な話なので、the はまちがいです。",
+      "ja_en": "This sentence is general talk about all of them, so the is wrong.",
+      "ms": "Ayat ini tentang semuanya secara umum, jadi 'the' salah."
+     }
+    },
+    {
+     "text": "A cash flow",
+     "meaning": {
+      "en": "a/an = only with countable nouns; this noun is uncountable in English.",
+      "ja": "a/an ＝ 数えられる名詞だけ。この名詞は英語では数えられない。",
+      "ja_en": "a/an = only countable nouns. This noun is uncountable in English.",
+      "ms": "a/an = hanya dengan kata nama boleh dikira; kata nama ini tak boleh dikira dalam bahasa Inggeris."
+     },
+     "why": {
+      "en": "This noun is uncountable, so it can't take a or an.",
+      "ja": "この名詞は数えられないので、a や an はつけられません。",
+      "ja_en": "This noun is uncountable, so a or an can't be attached.",
+      "ms": "Kata nama ini tak boleh dikira, jadi tidak boleh guna a atau an."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Talking in general: plural or uncountable noun, no article. Engineers often change jobs. Time is money.",
+    "ja": "一般的な話：複数形か数えられない名詞を冠詞なしで。Engineers often change jobs. Time is money.",
+    "ja_en": "General talk: plural or uncountable noun without an article. Engineers often change jobs. Time is money.",
+    "ms": "Bercakap secara umum: kata nama jamak atau tak boleh dikira, tanpa artikel. Engineers often change jobs. Time is money."
+   }
+  },
+  {
+   "id": "art-38",
+   "type": "choose",
+   "band": 4,
+   "topic": "a_an",
+   "context": "Announcing a new GM at Seri Mas Logistics",
+   "prompt": "Our new GM has ___ MBA from a university in Osaka.",
+   "options": [
+    {
+     "text": "an",
+     "meaning": {
+      "en": "an = before a letter said with a vowel sound: an SOP ('es'), an MBA ('em').",
+      "ja": "an ＝ 母音の音で読む文字の前：an SOP（エス）、an MBA（エム）。",
+      "ja_en": "an = in front of a letter read with a vowel sound: an SOP ('es'), an MBA ('em').",
+      "ms": "an = sebelum huruf yang disebut dengan bunyi vokal: an SOP ('es'), an MBA ('em')."
+     },
+     "why": {
+      "en": "Say the first letter aloud: 'es' and 'em' start with a vowel sound, so use an.",
+      "ja": "最初の文字を声に出すと「エス」「エム」は母音の音で始まるので、an を使います。",
+      "ja_en": "When you say the first letter aloud, 'es' and 'em' start with a vowel sound, so use an.",
+      "ms": "Sebut huruf pertama: 'es' dan 'em' bermula dengan bunyi vokal, jadi guna an."
+     }
+    },
+    {
+     "text": "a",
+     "meaning": {
+      "en": "a = before a consonant sound; this letter is said 'es' or 'em', a vowel sound.",
+      "ja": "a ＝ 子音の音の前。この文字は「エス」「エム」で、母音の音。",
+      "ja_en": "a = in front of a consonant sound. This letter is read 'es' or 'em', a vowel sound.",
+      "ms": "a = sebelum bunyi konsonan; huruf ini disebut 'es' atau 'em', iaitu bunyi vokal."
+     },
+     "why": {
+      "en": "Go by the sound of the letter, not its shape: 'es' and 'em' take an.",
+      "ja": "文字の形ではなく音で決めます。「エス」「エム」には an です。",
+      "ja_en": "Decide by the sound of the letter, not its shape. 'es' and 'em' take an.",
+      "ms": "Ikut bunyi huruf, bukan bentuknya: 'es' dan 'em' menggunakan an."
+     }
+    },
+    {
+     "text": "the",
+     "meaning": {
+      "en": "the = one particular thing the listener already knows; here it is new to them.",
+      "ja": "the ＝ 聞き手がすでに知っている特定のもの。ここでは初めて出てくる。",
+      "ja_en": "the = a specific thing the listener already knows. Here it appears for the first time.",
+      "ms": "the = sesuatu yang tertentu yang pendengar sudah tahu; di sini ia baharu bagi mereka."
+     },
+     "why": {
+      "en": "The listener doesn't know which one yet, so 'the' is too specific.",
+      "ja": "聞き手はまだどれのことか分からないので、the は特定しすぎです。",
+      "ja_en": "The listener doesn't yet know which one, so the is too specific.",
+      "ms": "Pendengar belum tahu yang mana, jadi 'the' terlalu khusus."
+     }
+    }
+   ],
+   "rule": {
+    "en": "For letters and short forms, say the first letter aloud: an SOP, an MBA, a USB, a UAT.",
+    "ja": "文字や略語は最初の文字を声に出して決めます：an SOP, an MBA, a USB, a UAT。",
+    "ja_en": "For letters and abbreviations, decide by saying the first letter aloud: an SOP, an MBA, a USB, a UAT.",
+    "ms": "Untuk huruf dan singkatan, sebut huruf pertama: an SOP, an MBA, a USB, a UAT."
+   }
+  },
+  {
+   "id": "art-39",
+   "type": "choose",
+   "band": 4,
+   "topic": "fixed",
+   "context": "Invitation to a client event in Kuala Lumpur",
+   "prompt": "The dinner will be held at a restaurant in ___ Petronas Twin Towers.",
+   "options": [
+    {
+     "text": "the",
+     "meaning": {
+      "en": "the = with plural names and many building names: the Petronas Twin Towers.",
+      "ja": "the ＝ 複数形の名前や多くの建物の名前：the Petronas Twin Towers。",
+      "ja_en": "the = plural names and many building names: the Petronas Twin Towers.",
+      "ms": "the = dengan nama jamak dan banyak nama bangunan: the Petronas Twin Towers."
+     },
+     "why": {
+      "en": "Plural place names like Twin Towers take the.",
+      "ja": "Twin Towers のような複数形の地名には the をつけます。",
+      "ja_en": "Put the on plural place names like Twin Towers.",
+      "ms": "Nama tempat jamak seperti Twin Towers menggunakan the."
+     }
+    },
+    {
+     "text": "(no article)",
+     "meaning": {
+      "en": "no article = most single names; plural names like Twin Towers need the.",
+      "ja": "冠詞なし ＝ ほとんどの単数の名前。Twin Towers のような複数形の名前には the が必要。",
+      "ja_en": "No article = most singular names. Plural names like Twin Towers need the.",
+      "ms": "tiada artikel = kebanyakan nama tunggal; nama jamak seperti Twin Towers perlu the."
+     },
+     "why": {
+      "en": "A plural name like Twin Towers needs the.",
+      "ja": "Twin Towers のような複数形の名前には the が必要です。",
+      "ja_en": "A plural name like Twin Towers needs the.",
+      "ms": "Nama jamak seperti Twin Towers perlu the."
+     }
+    },
+    {
+     "text": "a",
+     "meaning": {
+      "en": "a/an = one of many; here there is only one, or the name needs the.",
+      "ja": "a/an ＝ たくさんある中の一つ。ここでは一つしかない、または the が必要な名前。",
+      "ja_en": "a/an = one among many. Here there is only one, or it is a name that needs the.",
+      "ms": "a/an = satu daripada banyak; di sini hanya ada satu, atau nama ini perlu the."
+     },
+     "why": {
+      "en": "There is only one of these, so 'a' or 'an' is wrong.",
+      "ja": "一つしかないものなので、a や an はまちがいです。",
+      "ja_en": "It is something there is only one of, so a or an is wrong.",
+      "ms": "Hanya ada satu, jadi 'a' atau 'an' salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Plural names take the: the Petronas Twin Towers, the Philippines, the Cameron Highlands.",
+    "ja": "複数形の名前には the：the Petronas Twin Towers, the Philippines, the Cameron Highlands。",
+    "ja_en": "Plural names take the: the Petronas Twin Towers, the Philippines, the Cameron Highlands.",
+    "ms": "Nama jamak menggunakan the: the Petronas Twin Towers, the Philippines, the Cameron Highlands."
+   }
+  },
+  {
+   "id": "art-40",
+   "type": "choose",
+   "band": 4,
+   "topic": "first_known",
+   "context": "Phone call at Mutiara Digital",
+   "prompt": "Sorry, I can't talk now. I'm in ___ meeting.",
+   "options": [
+    {
+     "text": "a",
+     "meaning": {
+      "en": "a/an = one of many, new to the listener; they don't know which one yet.",
+      "ja": "a/an ＝ たくさんある中の一つ。聞き手にとって初めてで、どれかはまだ分からない。",
+      "ja_en": "a/an = one among many. New to the listener; they don't know which one yet.",
+      "ms": "a/an = satu daripada banyak, baharu bagi pendengar; mereka belum tahu yang mana."
+     },
+     "why": {
+      "en": "This is the first mention and it could be any one, so use a or an.",
+      "ja": "初めて話に出てくる、どれでもよい一つなので、a か an を使います。",
+      "ja_en": "It appears in the talk for the first time and could be any one, so use a or an.",
+      "ms": "Ini kali pertama disebut dan boleh jadi yang mana-mana, jadi guna a atau an."
+     }
+    },
+    {
+     "text": "the",
+     "meaning": {
+      "en": "the = one particular thing the listener already knows; here it is new to them.",
+      "ja": "the ＝ 聞き手がすでに知っている特定のもの。ここでは初めて出てくる。",
+      "ja_en": "the = a specific thing the listener already knows. Here it appears for the first time.",
+      "ms": "the = sesuatu yang tertentu yang pendengar sudah tahu; di sini ia baharu bagi mereka."
+     },
+     "why": {
+      "en": "The listener doesn't know which one yet, so 'the' is too specific.",
+      "ja": "聞き手はまだどれのことか分からないので、the は特定しすぎです。",
+      "ja_en": "The listener doesn't yet know which one, so the is too specific.",
+      "ms": "Pendengar belum tahu yang mana, jadi 'the' terlalu khusus."
+     }
+    },
+    {
+     "text": "(no article)",
+     "meaning": {
+      "en": "no article = not possible with a singular countable noun like engineer or report.",
+      "ja": "冠詞なし ＝ engineer や report のような数えられる単数名詞には使えない。",
+      "ja_en": "No article = can't be used with a countable singular noun like engineer or report.",
+      "ms": "tiada artikel = tidak boleh dengan kata nama tunggal boleh dikira seperti engineer atau report."
+     },
+     "why": {
+      "en": "A singular countable noun needs a, an, the, or another word like 'my'.",
+      "ja": "数えられる単数名詞には a, an, the か、my などが必要です。",
+      "ja_en": "A countable singular noun needs a, an, the, or something like my.",
+      "ms": "Kata nama tunggal boleh dikira perlu a, an, the, atau perkataan lain seperti 'my'."
+     }
+    }
+   ],
+   "rule": {
+    "en": "No article in fixed phrases: by train, by car, at work, at home, have lunch, in a meeting (here a is fixed).",
+    "ja": "決まった言い方では冠詞なし：by train, by car, at work, at home, have lunch。（in a meeting は a が決まっています）",
+    "ja_en": "No article in fixed expressions: by train, by car, at work, at home, have lunch. (in a meeting has a fixed a)",
+    "ms": "Tiada artikel dalam frasa tetap: by train, by car, at work, at home, have lunch. (in a meeting memang ada a)"
+   }
+  },
+  {
+   "id": "art-41",
+   "type": "fix",
+   "band": 4,
+   "topic": "general",
+   "context": "Market report at Tsubame Components",
+   "sentence": "The price of [the] steel has gone up by 15% this year.",
+   "options": [
+    {
+     "text": "",
+     "meaning": {
+      "en": "no article = an uncountable noun in general: parking, time, cash flow, steel.",
+      "ja": "冠詞なし ＝ 数えられない名詞を一般的に言う：parking, time, cash flow, steel。",
+      "ja_en": "No article = uncountable noun spoken of generally: parking, time, cash flow, steel.",
+      "ms": "tiada artikel = kata nama tak boleh dikira secara umum: parking, time, cash flow, steel."
+     },
+     "why": {
+      "en": "This is about the thing in general, so no article is needed.",
+      "ja": "そのもの一般の話なので、冠詞はいりません。",
+      "ja_en": "Because it is general talk about the thing, no article is needed.",
+      "ms": "Ini tentang perkara itu secara umum, jadi tidak perlu artikel."
+     }
+    },
+    {
+     "text": "a",
+     "meaning": {
+      "en": "a/an = only with countable nouns; this noun is uncountable in English.",
+      "ja": "a/an ＝ 数えられる名詞だけ。この名詞は英語では数えられない。",
+      "ja_en": "a/an = only countable nouns. This noun is uncountable in English.",
+      "ms": "a/an = hanya dengan kata nama boleh dikira; kata nama ini tak boleh dikira dalam bahasa Inggeris."
+     },
+     "why": {
+      "en": "This noun is uncountable, so it can't take a or an.",
+      "ja": "この名詞は数えられないので、a や an はつけられません。",
+      "ja_en": "This noun is uncountable, so a or an can't be attached.",
+      "ms": "Kata nama ini tak boleh dikira, jadi tidak boleh guna a atau an."
+     }
+    },
+    {
+     "text": "an",
+     "meaning": {
+      "en": "a/an = only with countable nouns; this noun is uncountable in English.",
+      "ja": "a/an ＝ 数えられる名詞だけ。この名詞は英語では数えられない。",
+      "ja_en": "a/an = only countable nouns. This noun is uncountable in English.",
+      "ms": "a/an = hanya dengan kata nama boleh dikira; kata nama ini tak boleh dikira dalam bahasa Inggeris."
+     },
+     "why": {
+      "en": "This noun is uncountable, so it can't take a or an.",
+      "ja": "この名詞は数えられないので、a や an はつけられません。",
+      "ja_en": "This noun is uncountable, so a or an can't be attached.",
+      "ms": "Kata nama ini tak boleh dikira, jadi tidak boleh guna a atau an."
+     }
+    }
+   ],
+   "corrected": "The price of steel has gone up by 15% this year.",
+   "rule": {
+    "en": "Talking in general: plural or uncountable noun, no article. Engineers often change jobs. Time is money.",
+    "ja": "一般的な話：複数形か数えられない名詞を冠詞なしで。Engineers often change jobs. Time is money.",
+    "ja_en": "General talk: plural or uncountable noun without an article. Engineers often change jobs. Time is money.",
+    "ms": "Bercakap secara umum: kata nama jamak atau tak boleh dikira, tanpa artikel. Engineers often change jobs. Time is money."
+   }
+  },
+  {
+   "id": "art-42",
+   "type": "fix",
+   "band": 4,
+   "topic": "fixed",
+   "context": "Reply to a customer from Kenari Foods",
+   "sentence": "We will deliver your order in [the] two weeks.",
+   "options": [
+    {
+     "text": "",
+     "meaning": {
+      "en": "no word = a length of time with a number: in two weeks, for three days.",
+      "ja": "何もつけない ＝ 数字のついた期間：in two weeks, for three days。",
+      "ja_en": "Nothing attached = a period with a number: in two weeks, for three days.",
+      "ms": "tiada perkataan = tempoh masa dengan nombor: in two weeks, for three days."
+     },
+     "why": {
+      "en": "A number already says how many weeks, so no article.",
+      "ja": "数字で何週間かが決まっているので、冠詞はいりません。",
+      "ja_en": "The number already decides how many weeks, so no article is needed.",
+      "ms": "Nombor sudah menyatakan berapa minggu, jadi tiada artikel."
+     }
+    },
+    {
+     "text": "a",
+     "meaning": {
+      "en": "a/an = only with a singular noun; 'two weeks' is plural.",
+      "ja": "a/an ＝ 単数名詞だけ。two weeks は複数。",
+      "ja_en": "a/an = only singular nouns. two weeks is plural.",
+      "ms": "a/an = hanya dengan kata nama tunggal; 'two weeks' ialah jamak."
+     },
+     "why": {
+      "en": "A or an can't go before a plural like 'two weeks'.",
+      "ja": "two weeks のような複数形の前に a や an はつけられません。",
+      "ja_en": "a or an can't be put in front of a plural like two weeks.",
+      "ms": "A atau an tidak boleh diletakkan sebelum jamak seperti 'two weeks'."
+     }
+    },
+    {
+     "text": "some",
+     "meaning": {
+      "en": "some = an unclear amount; with an exact number, use no word.",
+      "ja": "some ＝ はっきりしない量。正確な数字には何もつけない。",
+      "ja_en": "some = an unclear amount. With an exact number, attach nothing.",
+      "ms": "some = jumlah yang tidak jelas; dengan nombor yang tepat, tiada perkataan."
+     },
+     "why": {
+      "en": "'Some' and an exact number don't go together: just 'in two weeks'.",
+      "ja": "some と正確な数字は一緒に使いません。in two weeks だけでよいです。",
+      "ja_en": "some and an exact number are not used together. Just in two weeks is fine.",
+      "ms": "'Some' dan nombor yang tepat tidak digunakan bersama: cukup 'in two weeks'."
+     }
+    }
+   ],
+   "corrected": "We will deliver your order in two weeks.",
+   "rule": {
+    "en": "A length of time with a number takes no article: in two weeks, for three days, every two hours.",
+    "ja": "数字のついた期間には冠詞をつけません：in two weeks, for three days, every two hours。",
+    "ja_en": "Don't attach an article to a period with a number: in two weeks, for three days, every two hours.",
+    "ms": "Tempoh masa dengan nombor tanpa artikel: in two weeks, for three days, every two hours."
+   }
+  },
+  {
+   "id": "art-43",
+   "type": "fix",
+   "band": 4,
+   "topic": "fixed",
+   "context": "Getting to know a client from Hoshizora Trading",
+   "sentence": "Mr Sato plays [the] golf with his clients every Saturday.",
+   "options": [
+    {
+     "text": "",
+     "meaning": {
+      "en": "no article = sports and games: play golf, play badminton.",
+      "ja": "冠詞なし ＝ スポーツやゲーム：play golf, play badminton。",
+      "ja_en": "No article = sports and games: play golf, play badminton.",
+      "ms": "tiada artikel = sukan dan permainan: play golf, play badminton."
+     },
+     "why": {
+      "en": "Sports take no article after play: play golf.",
+      "ja": "play の後のスポーツには冠詞をつけません：play golf。",
+      "ja_en": "Don't attach an article to a sport after play: play golf.",
+      "ms": "Sukan selepas play tidak menggunakan artikel: play golf."
+     }
+    },
+    {
+     "text": "a",
+     "meaning": {
+      "en": "a/an = only with countable nouns; this noun is uncountable in English.",
+      "ja": "a/an ＝ 数えられる名詞だけ。この名詞は英語では数えられない。",
+      "ja_en": "a/an = only countable nouns. This noun is uncountable in English.",
+      "ms": "a/an = hanya dengan kata nama boleh dikira; kata nama ini tak boleh dikira dalam bahasa Inggeris."
+     },
+     "why": {
+      "en": "This noun is uncountable, so it can't take a or an.",
+      "ja": "この名詞は数えられないので、a や an はつけられません。",
+      "ja_en": "This noun is uncountable, so a or an can't be attached.",
+      "ms": "Kata nama ini tak boleh dikira, jadi tidak boleh guna a atau an."
+     }
+    },
+    {
+     "text": "some",
+     "meaning": {
+      "en": "some golf = an amount of golf; after play, a sport takes no word.",
+      "ja": "some golf ＝ ゴルフの「量」。play の後のスポーツには何もつけない。",
+      "ja_en": "some golf = an 'amount' of golf. Attach nothing to a sport after play.",
+      "ms": "some golf = jumlah golf; selepas play, sukan tanpa perkataan."
+     },
+     "why": {
+      "en": "After play, a sport needs no word in front: play golf.",
+      "ja": "play の後のスポーツの前には何もいりません：play golf。",
+      "ja_en": "Nothing is needed in front of a sport after play: play golf.",
+      "ms": "Selepas play, sukan tidak perlu perkataan di hadapan: play golf."
+     }
+    }
+   ],
+   "corrected": "Mr Sato plays golf with his clients every Saturday.",
+   "rule": {
+    "en": "Sports and games take no article: play golf, play badminton, play chess.",
+    "ja": "スポーツやゲームには冠詞をつけません：play golf, play badminton, play chess。",
+    "ja_en": "Don't attach an article to sports and games: play golf, play badminton, play chess.",
+    "ms": "Sukan dan permainan tanpa artikel: play golf, play badminton, play chess."
+   }
+  },
+  {
+   "id": "art-44",
+   "type": "build",
+   "band": 4,
+   "topic": "general",
+   "context": "Planning a new service at a bank in Penang",
+   "target": "The elderly often need help with online banking.",
+   "distractors": [
+    "an"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "the + adjective for a group of people: the elderly, the young. With a/an, add a noun: an elderly customer.",
+    "ja": "人々の集団は the＋形容詞：the elderly, the young。a/an なら名詞を加える：an elderly customer。",
+    "ja_en": "A group of people is the + adjective: the elderly, the young. With a/an add a noun: an elderly customer.",
+    "ms": "the + kata adjektif untuk kumpulan orang: the elderly, the young. Dengan a/an, tambah kata nama: an elderly customer."
+   }
+  },
+  {
+   "id": "art-45",
+   "type": "build",
+   "band": 4,
+   "topic": "general",
+   "context": "Project update at Midori Engineering",
+   "target": "We still have a few days to finish the report.",
+   "distractors": [
+    "the"
+   ],
+   "direction": "back",
+   "rule": {
+    "en": "a few = some (positive); few = hardly any (negative). We still have a few days. Few people came.",
+    "ja": "a few ＝ 少しある（前向き）、few ＝ ほとんどない（否定的）。We still have a few days. Few people came.",
+    "ja_en": "a few = there are some (positive), few = hardly any (negative). We still have a few days. Few people came.",
+    "ms": "a few = beberapa (positif); few = hampir tiada (negatif). We still have a few days. Few people came."
+   }
+  }
+ ]
+}
