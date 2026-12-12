@@ -735,6 +735,558 @@
           }
         }
       ]
+    },
+    {
+      "id": "p5-033",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "p5-033-q1",
+          "prompt": "The receptionist greeted the visitors from Osaka ___.",
+          "options": [
+            "warm",
+            "warmth",
+            "warmly",
+            "warmer"
+          ],
+          "answer": 2,
+          "skill": "word-form",
+          "why": {
+            "en": "An adverb describes how someone does something: \"greeted ... warmly\". \"Warm\" is an adjective and \"warmth\" is a noun.",
+            "ja": "動作の様子を説明するには副詞を使います（greeted ... warmly）。warmは形容詞、warmthは名詞です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-034",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "p5-034-q1",
+          "prompt": "Ms. Kaur ___ to Kuching for a client meeting yesterday.",
+          "options": [
+            "flew",
+            "has flown",
+            "flies",
+            "will fly"
+          ],
+          "answer": 0,
+          "skill": "tense",
+          "why": {
+            "en": "\"Yesterday\" is a finished time in the past, so use the past simple. The present perfect (\"has flown\") is not used with \"yesterday\".",
+            "ja": "yesterdayは過去の終わった時点なので過去形を使います。現在完了（has flown）はyesterdayと一緒に使いません。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-035",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "p5-035-q1",
+          "prompt": "There ___ two vending machines next to the lift on the ground floor.",
+          "options": [
+            "is",
+            "are",
+            "was",
+            "be"
+          ],
+          "answer": 1,
+          "skill": "agreement",
+          "why": {
+            "en": "After \"there\", the verb agrees with the noun that follows. \"Two vending machines\" is plural, so use \"are\".",
+            "ja": "there構文では後に来る名詞に動詞を合わせます。two vending machinesは複数なので「are」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-036",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "p5-036-q1",
+          "prompt": "The weekly team meeting starts ___ 9:30 a.m. every Tuesday.",
+          "options": [
+            "on",
+            "in",
+            "by",
+            "at"
+          ],
+          "answer": 3,
+          "skill": "preposition",
+          "why": {
+            "en": "Use \"at\" with clock times (\"at 9:30 a.m.\"). \"On\" is for days and \"in\" is for months and years.",
+            "ja": "時刻には「at」を使います（at 9:30 a.m.）。「on」は曜日、「in」は月や年に使います。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-037",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "p5-037-q1",
+          "prompt": "The safety briefing is for ___ new and current workers at the Prai plant.",
+          "options": [
+            "either",
+            "both",
+            "neither",
+            "whether"
+          ],
+          "answer": 1,
+          "skill": "conjunction",
+          "why": {
+            "en": "\"Both ... and\" joins two groups that are both included. \"Either\" goes with \"or\", and \"neither\" goes with \"nor\".",
+            "ja": "「both ... and」で「…も…も両方」。eitherはor、neitherはnorと組み合わせます。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-038",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "p5-038-q1",
+          "prompt": "The interns from Japan have finished ___ first week at the Petaling Jaya office.",
+          "options": [
+            "there",
+            "they're",
+            "their",
+            "them"
+          ],
+          "answer": 2,
+          "skill": "pronoun",
+          "why": {
+            "en": "A possessive word goes before the noun: \"their first week\". \"There\" is a place and \"they're\" means \"they are\".",
+            "ja": "名詞の前には所有格を使います（their first week）。thereは場所、they'reはthey areの短縮形です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-039",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "p5-039-q1",
+          "prompt": "Please ___ your seat belt before the shuttle bus leaves for KLIA.",
+          "options": [
+            "attach",
+            "close",
+            "lock",
+            "fasten"
+          ],
+          "answer": 3,
+          "skill": "vocabulary",
+          "why": {
+            "en": "We \"fasten\" a seat belt. The other verbs are not used with \"seat belt\" in this meaning.",
+            "ja": "シートベルトは「fasten（締める）」を使います。他の動詞はこの意味でseat beltと組み合わせません。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-040",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "p5-040-q1",
+          "prompt": "This year's annual dinner was the ___ event the Ipoh branch has ever held.",
+          "options": [
+            "biggest",
+            "bigger",
+            "big",
+            "most big"
+          ],
+          "answer": 0,
+          "skill": "comparison",
+          "why": {
+            "en": "\"The ... ever\" compares one event with all the others, so use the superlative \"biggest\".",
+            "ja": "「the ... ever（これまでで最も）」は全体の中で比べているので最上級「biggest」を使います。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-041",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "p5-041-q1",
+          "prompt": "Ms. Devi gave a very ___ talk on the new fire safety rules.",
+          "options": [
+            "inform",
+            "information",
+            "informatively",
+            "informative"
+          ],
+          "answer": 3,
+          "skill": "word-form",
+          "why": {
+            "en": "Between \"very\" and the noun \"talk\", you need an adjective. \"Informative\" means full of useful facts.",
+            "ja": "veryと名詞talkの間には形容詞が入ります。「informative」は「有益な情報が多い」という意味です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-042",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "p5-042-q1",
+          "prompt": "When the delivery van ___ this afternoon, please ask the driver to leave the boxes at the guardhouse.",
+          "options": [
+            "will arrive",
+            "arrives",
+            "arrived",
+            "has been arriving"
+          ],
+          "answer": 1,
+          "skill": "tense",
+          "why": {
+            "en": "In a time clause with \"when\" about the future, use the present simple, not \"will\".",
+            "ja": "未来のことでも、whenなどの時を表す節の中ではwillではなく現在形を使います。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-043",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "p5-043-q1",
+          "prompt": "The number of visitors to the Melaka showroom ___ risen since the new signboard went up.",
+          "options": [
+            "has",
+            "have",
+            "are",
+            "having"
+          ],
+          "answer": 0,
+          "skill": "agreement",
+          "why": {
+            "en": "\"The number of ...\" is singular, so use \"has\". (\"A number of\" would take a plural verb.)",
+            "ja": "「the number of ...（…の数）」は単数扱いなので「has」。「a number of（多くの）」なら複数扱いです。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-044",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "p5-044-q1",
+          "prompt": "The outdoor team-building day was moved indoors ___ the haze.",
+          "options": [
+            "although",
+            "so that",
+            "because of",
+            "in spite of"
+          ],
+          "answer": 2,
+          "skill": "preposition",
+          "why": {
+            "en": "A noun (\"the haze\") follows, and it is the reason, so use \"because of\". \"Although\" and \"so that\" need a clause, and \"in spite of\" shows contrast.",
+            "ja": "後ろが名詞（the haze）で理由を表すので「because of」。althoughとso thatは後ろに節が必要で、in spite ofは逆接です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-045",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "p5-045-q1",
+          "prompt": "Please do not switch off the server ___ the IT team tells you it is safe to do so.",
+          "options": [
+            "until",
+            "during",
+            "although",
+            "so"
+          ],
+          "answer": 0,
+          "skill": "conjunction",
+          "why": {
+            "en": "\"Not ... until\" means you wait for something to happen first. \"During\" is a preposition and cannot take a clause.",
+            "ja": "「not ... until」で「…するまで～しない」。duringは前置詞なので後ろに節を置けません。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-046",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "p5-046-q1",
+          "prompt": "The applicant ___ form arrived first will be interviewed on Monday.",
+          "options": [
+            "who",
+            "which",
+            "whom",
+            "whose"
+          ],
+          "answer": 3,
+          "skill": "pronoun",
+          "why": {
+            "en": "\"Whose\" shows possession (the applicant's form) and is followed directly by a noun.",
+            "ja": "「whose」は所有を表し（応募者の書類）、直後に名詞が続きます。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-047",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "p5-047-q1",
+          "prompt": "All contractors must ___ with the safety rules while they are on the factory floor.",
+          "options": [
+            "obey",
+            "follow",
+            "comply",
+            "respect"
+          ],
+          "answer": 2,
+          "skill": "vocabulary",
+          "why": {
+            "en": "Only \"comply\" is used with \"with\": \"comply with the rules\". \"Obey\", \"follow\" and \"respect\" take an object directly.",
+            "ja": "withを伴うのは「comply」だけです（comply with the rules）。obey、follow、respectは直接目的語を取ります。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-048",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "p5-048-q1",
+          "prompt": "The new office in Mont Kiara is not as ___ as the old one in Bangsar.",
+          "options": [
+            "more spacious",
+            "spacious",
+            "most spacious",
+            "spaciously"
+          ],
+          "answer": 1,
+          "skill": "comparison",
+          "why": {
+            "en": "\"As ... as\" uses the plain form of the adjective: \"not as spacious as\".",
+            "ja": "「as ... as」の間には形容詞の原級を入れます（not as spacious as）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-049",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "p5-049-q1",
+          "prompt": "The ___ of the new logistics hub in Kulim will create about 300 jobs.",
+          "options": [
+            "complete",
+            "completion",
+            "completely",
+            "completed"
+          ],
+          "answer": 1,
+          "skill": "word-form",
+          "why": {
+            "en": "After \"the\" and before \"of\", a noun is needed: \"the completion of\".",
+            "ja": "theの後、ofの前には名詞が必要です（the completion of）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-050",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "p5-050-q1",
+          "prompt": "Ms. Tanaka ___ in Kuala Lumpur for six years before she was transferred to the Singapore office.",
+          "options": [
+            "has lived",
+            "lives",
+            "will have lived",
+            "had lived"
+          ],
+          "answer": 3,
+          "skill": "tense",
+          "why": {
+            "en": "The six years came before another past event (the transfer), so use the past perfect \"had lived\".",
+            "ja": "異動という過去の出来事より前の6年間なので、過去完了「had lived」を使います。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-051",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "p5-051-q1",
+          "prompt": "Not only the director but also the department heads ___ expected to attend the budget review.",
+          "options": [
+            "is",
+            "was",
+            "are",
+            "has"
+          ],
+          "answer": 2,
+          "skill": "agreement",
+          "why": {
+            "en": "With \"not only ... but also\", the verb agrees with the nearer subject, \"the department heads\", which is plural.",
+            "ja": "「not only A but also B」では動詞を近いほうの主語Bに合わせます。the department headsは複数なので「are」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-052",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "p5-052-q1",
+          "prompt": "___ the terms of the contract, the supplier must replace any faulty parts within seven days.",
+          "options": [
+            "Under",
+            "Below",
+            "Beneath",
+            "Over"
+          ],
+          "answer": 0,
+          "skill": "preposition",
+          "why": {
+            "en": "\"Under the terms of\" means \"according to\" a contract or agreement. The other words describe a physical position.",
+            "ja": "「under the terms of ...」は「…の条項に基づいて」という意味です。他の語は物理的な位置を表します。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-053",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "p5-053-q1",
+          "prompt": "___ the client approves the design by Friday, production will begin next week.",
+          "options": [
+            "Regardless of",
+            "Whereas",
+            "Despite",
+            "Provided that"
+          ],
+          "answer": 3,
+          "skill": "conjunction",
+          "why": {
+            "en": "\"Provided that\" means \"only if\" and introduces a condition. \"Regardless of\" and \"despite\" are followed by nouns, and \"whereas\" shows contrast.",
+            "ja": "「provided that」は「…という条件で」の意味で条件を表します。regardless ofとdespiteの後ろには名詞が来て、whereasは対比を表します。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-054",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "p5-054-q1",
+          "prompt": "The engineers installed the new air-conditioning units ___ instead of hiring a contractor.",
+          "options": [
+            "them",
+            "themselves",
+            "their",
+            "theirs"
+          ],
+          "answer": 1,
+          "skill": "pronoun",
+          "why": {
+            "en": "A reflexive pronoun at the end stresses that they did it without help: \"installed ... themselves\".",
+            "ja": "再帰代名詞を使うと「（人に頼まず）自分たちで」という意味を強めます。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-055",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "p5-055-q1",
+          "prompt": "The Senai factory has ___ its production target for the third month in a row.",
+          "options": [
+            "surpassed",
+            "overcome",
+            "overlooked",
+            "overtaken"
+          ],
+          "answer": 0,
+          "skill": "vocabulary",
+          "why": {
+            "en": "To \"surpass\" a target is to go beyond it. \"Overcome\" is used for problems, and \"overlook\" means to miss or ignore.",
+            "ja": "目標を「surpass」するとは「上回る」ことです。overcomeは困難を克服する、overlookは見落とすという意味です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-056",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "p5-056-q1",
+          "prompt": "The ___ we receive your documents, the sooner we can process your work permit.",
+          "options": [
+            "earliest",
+            "early",
+            "earlier",
+            "more early"
+          ],
+          "answer": 2,
+          "skill": "comparison",
+          "why": {
+            "en": "\"The + comparative ..., the + comparative ...\" shows that one thing changes with another: \"the earlier ..., the sooner\".",
+            "ja": "「the + 比較級 ..., the + 比較級 ...」で「…すればするほど～」。the earlier ..., the sooner。"
+          }
+        }
+      ]
     }
   ]
 }

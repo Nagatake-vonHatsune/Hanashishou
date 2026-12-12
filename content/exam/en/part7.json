@@ -587,6 +587,368 @@
           }
         }
       ]
+    },
+    {
+      "id": "p7-009",
+      "part": 7,
+      "band": 2,
+      "docs": [
+        {
+          "kind": "schedule",
+          "title": "Orientation for new staff: Monday, 6 January (Wisma Perdana, Level 9)",
+          "body": "8:30 a.m. Registration and breakfast (Pantry)\n\n9:00 a.m. Welcome talk by Mr. Koji Sato, General Manager (Mawar Room)\n\n9:30 a.m. Company rules and leave policy, Ms. Thilaga, Human Resources (Mawar Room)\n\n10:30 a.m. Tea break\n\n10:45 a.m. Laptop and e-mail setup, IT team (Kenanga Room). Please bring your identity card for your building pass.\n\n12:00 p.m. Lunch with department heads (Restoran Seri Melati, ground floor)\n\nAfter lunch, new staff will receive their first-week timetable from their own departments."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-009-q1",
+          "prompt": "Who will speak at 9:00 a.m.?",
+          "options": [
+            "A member of the IT team",
+            "Ms. Thilaga from Human Resources",
+            "The general manager",
+            "A department head"
+          ],
+          "answer": 2,
+          "skill": "detail",
+          "why": {
+            "en": "The schedule shows a welcome talk by Mr. Koji Sato, General Manager, at 9:00 a.m.",
+            "ja": "午前9時は佐藤浩二ゼネラルマネージャーの歓迎の挨拶です。"
+          }
+        },
+        {
+          "id": "p7-009-q2",
+          "prompt": "Where will new staff most likely be at 11:00 a.m.?",
+          "options": [
+            "In the Kenanga Room",
+            "In the Mawar Room",
+            "In the pantry",
+            "At a restaurant on the ground floor"
+          ],
+          "answer": 0,
+          "skill": "inference",
+          "why": {
+            "en": "The laptop setup starts at 10:45 a.m. in the Kenanga Room and lunch is not until 12:00 p.m.",
+            "ja": "パソコン設定は午前10時45分からKenanga Roomで行われ、昼食は正午からです。"
+          }
+        },
+        {
+          "id": "p7-009-q3",
+          "prompt": "What is NOT planned for the morning?",
+          "options": [
+            "A talk on leave policy",
+            "A tea break",
+            "Setting up laptops",
+            "A tour of the building"
+          ],
+          "answer": 3,
+          "skill": "not-true",
+          "why": {
+            "en": "The leave policy talk, the tea break and the laptop setup are all on the schedule. There is no building tour.",
+            "ja": "休暇規定の説明、休憩、パソコン設定は予定にありますが、館内見学はありません。"
+          }
+        },
+        {
+          "id": "p7-009-q4",
+          "prompt": "What will new staff receive after lunch?",
+          "options": [
+            "A building pass",
+            "A timetable for their first week",
+            "A new laptop from Human Resources",
+            "A list of company rules"
+          ],
+          "answer": 1,
+          "skill": "detail",
+          "why": {
+            "en": "The last line says they will receive \"their first-week timetable\" from their departments.",
+            "ja": "最後の行に、各部署から「最初の1週間の予定表」を受け取るとあります。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p7-010",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "review",
+          "title": "Good location, slow check-in",
+          "head": [
+            "Hotel Pesisir, Kota Kinabalu",
+            "Reviewed by: Hiroshi M., Osaka",
+            "Stay: 4 nights, business trip"
+          ],
+          "body": "I stayed at the Hotel Pesisir for four nights while visiting suppliers in Kota Kinabalu. The hotel is a short walk from the waterfront, and my room on the 12th floor had a wonderful view of the islands.\n\nThe room was clean and quiet, and the desk was large enough for all my documents. The Wi-Fi was fast enough for video calls with my office in Japan, which was important to me.\n\nMy only complaint is about check-in. I arrived at 3 p.m. at the same time as a tour group, and only one receptionist was on duty. I waited almost 40 minutes. When I mentioned this, the manager apologised and offered me free breakfast for the rest of my stay.\n\nI would stay here again, but I would try to arrive at a quieter time."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-010-q1",
+          "prompt": "Why did the reviewer go to Kota Kinabalu?",
+          "options": [
+            "To join a tour group",
+            "To meet suppliers",
+            "To attend a hotel opening",
+            "To visit the islands on holiday"
+          ],
+          "answer": 1,
+          "skill": "detail",
+          "why": {
+            "en": "The first sentence says the stay was \"while visiting suppliers in Kota Kinabalu\".",
+            "ja": "最初の文に「コタキナバルの仕入れ先を訪問中」とあります。"
+          }
+        },
+        {
+          "id": "p7-010-q2",
+          "prompt": "What is suggested about the reviewer?",
+          "options": [
+            "The reviewer travelled with the tour group.",
+            "The reviewer will not return to the hotel.",
+            "The reviewer asked for a room with a sea view.",
+            "The reviewer worked during the stay."
+          ],
+          "answer": 3,
+          "skill": "inference",
+          "why": {
+            "en": "The reviewer needed a large desk and fast Wi-Fi for video calls with the office, so they worked while at the hotel. The last paragraph says they would stay again.",
+            "ja": "広い机やオフィスとのビデオ会議用の速いWi-Fiが必要だったことから、滞在中に仕事をしていたと分かります。最後の段落で再訪したいと書いています。"
+          }
+        },
+        {
+          "id": "p7-010-q3",
+          "prompt": "What did the manager offer?",
+          "options": [
+            "Free breakfast",
+            "A room upgrade",
+            "A refund for one night",
+            "A late check-out"
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "why": {
+            "en": "Paragraph 3 says the manager \"offered me free breakfast for the rest of my stay\".",
+            "ja": "第3段落に、支配人が「残りの滞在中の朝食を無料にする」と申し出たとあります。"
+          }
+        },
+        {
+          "id": "p7-010-q4",
+          "prompt": "The word \"mentioned\" in paragraph 3 is closest in meaning to",
+          "options": [
+            "named",
+            "reminded",
+            "raised",
+            "recorded"
+          ],
+          "answer": 2,
+          "skill": "synonym",
+          "why": {
+            "en": "\"When I mentioned this\" means when the reviewer brought up the problem, so \"raised\" is closest.",
+            "ja": "「When I mentioned this」は問題を「持ち出した」ときという意味なので「raised」が最も近いです。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p7-011",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "web",
+          "title": "Damansara Language Centre: Malay for working professionals",
+          "body": "Level 1 (Beginner): Tuesdays and Thursdays, 7 p.m. to 9 p.m., 10 weeks, RM900\n\nLevel 2 (Elementary): Saturdays, 9 a.m. to 12 noon, 10 weeks, RM950\n\nLevel 3 (Business Malay): Wednesdays, 7 p.m. to 9 p.m., 12 weeks, RM1,200\n\nAll courses start in the week of 3 March, and each group has no more than 12 learners. Companies that register three or more staff receive 15 percent off the total fee. A free placement test is available for anyone who has studied Malay before."
+        },
+        {
+          "kind": "email",
+          "head": [
+            "From: Akiko Shimizu, Nishida Engineering (M) Sdn. Bhd.",
+            "To: Damansara Language Centre",
+            "Date: 10 February",
+            "Subject: Course registration"
+          ],
+          "body": "Hello,\n\nI would like to register four of our Japanese engineers for one of your Malay courses. None of them has studied Malay before. They often work late on Wednesdays, but they are free on the other weekday evenings.\n\nOne of them, Mr. Ueda, will be on a business trip to Japan during the first week of the course. Could you tell me whether he can make up the lessons he misses?\n\nPlease send the invoice to me.\n\nBest regards,\nMs. Akiko Shimizu\nAdmin Manager"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-011-q1",
+          "prompt": "Which course will the engineers most likely take?",
+          "options": [
+            "Level 1",
+            "Level 2",
+            "Level 3",
+            "A private course"
+          ],
+          "answer": 0,
+          "skill": "cross-reference",
+          "why": {
+            "en": "The engineers are beginners and free on weekday evenings except Wednesday. Level 1 is for beginners on Tuesday and Thursday evenings.",
+            "ja": "エンジニアは初心者で、水曜以外の平日の夜が空いています。Level 1は火曜と木曜の夜の初心者クラスです。"
+          }
+        },
+        {
+          "id": "p7-011-q2",
+          "prompt": "What is indicated about Nishida Engineering's registration?",
+          "options": [
+            "It is too late for the March courses.",
+            "It needs a placement test first.",
+            "It qualifies for a discount.",
+            "It is for a group of twelve."
+          ],
+          "answer": 2,
+          "skill": "cross-reference",
+          "why": {
+            "en": "Ms. Shimizu is registering four staff, and the website gives 15 percent off to companies that register three or more.",
+            "ja": "清水さんは4人を申し込んでいて、ウェブサイトでは3人以上の申込で15%引きです。"
+          }
+        },
+        {
+          "id": "p7-011-q3",
+          "prompt": "What does Ms. Shimizu ask about?",
+          "options": [
+            "The size of each group",
+            "Lessons that one learner will miss",
+            "How to pay the invoice online",
+            "Whether the course can start in April"
+          ],
+          "answer": 1,
+          "skill": "detail",
+          "why": {
+            "en": "She asks whether Mr. Ueda \"can make up the lessons he misses\" during his trip.",
+            "ja": "上田さんが出張中に休むレッスンの「振替ができるか」を尋ねています。"
+          }
+        },
+        {
+          "id": "p7-011-q4",
+          "prompt": "What is NOT stated on the website?",
+          "options": [
+            "The maximum size of a group",
+            "The start date of the courses",
+            "The fee for each of the three levels",
+            "The courses are taught online."
+          ],
+          "answer": 3,
+          "skill": "not-true",
+          "why": {
+            "en": "The website gives the group size, the start week and the fees, but it never says the courses are online.",
+            "ja": "ウェブサイトにはクラスの人数、開始週、料金は書かれていますが、オンライン授業とは書かれていません。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p7-012",
+      "part": 7,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "memo",
+          "head": [
+            "To: All staff, Cyberjaya office",
+            "From: Tan Wei Ming, Office Administration",
+            "Re: Staff appreciation dinner"
+          ],
+          "body": "This year's staff appreciation dinner will be held on Friday, 28 November, at the Grand Seri Hotel in Putrajaya. A bus will leave the office at 6:15 p.m. and return at 11 p.m.\n\nPlease confirm your attendance and choose your main course using the online form by 14 November. If you need a vegetarian or other special meal, please note it on the form. Partners are welcome; there is a charge of RM80 for each guest, which will be taken from your December salary.\n\nLong-service awards will be presented during the dinner."
+        },
+        {
+          "kind": "form",
+          "title": "Dinner reply form",
+          "body": "Name: Priya Raman\n\nDepartment: Customer Support\n\nAttending: Yes\n\nNumber of guests: 1\n\nMain course: Grilled fish\n\nSpecial requests: My guest does not eat beef.\n\nTransport: I will drive to the hotel.\n\nSubmitted: 17 November"
+        },
+        {
+          "kind": "email",
+          "head": [
+            "From: Tan Wei Ming",
+            "To: Priya Raman",
+            "Date: 18 November",
+            "Subject: Your dinner reply"
+          ],
+          "body": "Dear Priya,\n\nThank you for your reply. The hotel had already received our final numbers when your form came in, but they have agreed to add two more places, so you and your guest are confirmed.\n\nPlease note that part of the hotel car park will be closed that evening for a wedding, so parking may be hard to find. You are welcome to take the office bus instead. Just let me know by Friday.\n\nAlso, congratulations! I see from the list that you will receive a ten-year service award.\n\nBest regards,\nWei Ming"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-012-q1",
+          "prompt": "What is one purpose of the memo?",
+          "options": [
+            "To announce a change of hotel",
+            "To invite staff to a wedding",
+            "To explain a new system for paying staff salaries",
+            "To ask staff to reply by a certain date"
+          ],
+          "answer": 3,
+          "skill": "purpose",
+          "why": {
+            "en": "The memo asks staff to confirm their attendance and choose a main course \"by 14 November\".",
+            "ja": "メモは「11月14日まで」に出欠とメイン料理を知らせるよう求めています。"
+          }
+        },
+        {
+          "id": "p7-012-q2",
+          "prompt": "What is indicated about Priya Raman's reply form?",
+          "options": [
+            "It asked for a vegetarian meal.",
+            "It was sent after the deadline.",
+            "It was sent by a guest.",
+            "It was missing the main course."
+          ],
+          "answer": 1,
+          "skill": "cross-reference",
+          "why": {
+            "en": "The memo gives a deadline of 14 November, but the form was submitted on 17 November.",
+            "ja": "メモの締め切りは11月14日ですが、フォームの送信日は11月17日です。"
+          }
+        },
+        {
+          "id": "p7-012-q3",
+          "prompt": "How much will most likely be taken from Priya Raman's December salary?",
+          "options": [
+            "RM160",
+            "RM40",
+            "RM80",
+            "Nothing"
+          ],
+          "answer": 2,
+          "skill": "cross-reference",
+          "why": {
+            "en": "The memo charges RM80 for each guest, and the form shows one guest.",
+            "ja": "メモでは同伴者1人につきRM80で、フォームの同伴者は1人です。"
+          }
+        },
+        {
+          "id": "p7-012-q4",
+          "prompt": "What does Tan Wei Ming suggest changing?",
+          "options": [
+            "The plan for getting to the hotel",
+            "The main course chosen on the reply form",
+            "The number of guests",
+            "The date of the dinner"
+          ],
+          "answer": 0,
+          "skill": "cross-reference",
+          "why": {
+            "en": "The form says \"I will drive to the hotel\", and the email warns that parking may be hard to find and offers the office bus.",
+            "ja": "フォームには「車で行く」とあり、メールでは駐車場が見つけにくいかもしれないとしてバスを勧めています。"
+          }
+        },
+        {
+          "id": "p7-012-q5",
+          "prompt": "What is suggested about Priya Raman?",
+          "options": [
+            "Priya Raman organised the dinner.",
+            "Priya Raman has worked at the company for about ten years.",
+            "Priya Raman works in Office Administration.",
+            "Priya Raman will give a speech at the wedding held at the hotel."
+          ],
+          "answer": 1,
+          "skill": "inference",
+          "why": {
+            "en": "The email says Priya will receive a ten-year service award, which the memo says is given for long service.",
+            "ja": "メールに勤続10年の表彰を受けるとあり、メモではこれが長年勤続した人への賞だと分かります。"
+          }
+        }
+      ]
     }
   ]
 }

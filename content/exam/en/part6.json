@@ -304,6 +304,315 @@
           }
         }
       ]
+    },
+    {
+      "id": "p6-005",
+      "part": 6,
+      "band": 2,
+      "docs": [
+        {
+          "kind": "email",
+          "head": [
+            "To: All staff, Shah Alam office",
+            "From: Human Resources",
+            "Date: 2 June",
+            "Subject: Blood donation drive"
+          ],
+          "body": "Dear all,\n\nOur office {{1}} a blood donation drive with the Shah Alam blood bank on Thursday, 12 June, from 10 a.m. to 3 p.m. It will take place in the training room on Level 2.\n\nDonors must be at least 18 years old and weigh more than 45 kg. Please eat a proper meal and drink plenty of water before you {{2}}. {{3}}\n\nTo register, add your name to the list at reception by Monday. Every donor will receive a free health check and a lunch voucher {{4}} RM15.\n\nThank you,\nHuman Resources"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p6-005-q1",
+          "options": [
+            "held",
+            "will hold",
+            "has held",
+            "was holding"
+          ],
+          "answer": 1,
+          "skill": "tense",
+          "why": {
+            "en": "The drive is on 12 June and the email is dated 2 June, so it is in the future: \"will hold\".",
+            "ja": "献血会は6月12日で、メールの日付は6月2日なので未来のことです。「will hold」。"
+          }
+        },
+        {
+          "id": "p6-005-q2",
+          "options": [
+            "donation",
+            "donor",
+            "donated",
+            "donate"
+          ],
+          "answer": 3,
+          "skill": "word-form",
+          "why": {
+            "en": "After \"before you\", a verb in the base form is needed: \"before you donate\".",
+            "ja": "「before you」の後には動詞の原形が入ります（before you donate）。"
+          }
+        },
+        {
+          "id": "p6-005-q3",
+          "options": [
+            "The whole process usually takes about 30 minutes.",
+            "Staff under 18 are especially welcome to take part this year.",
+            "Last year's drive had to be cancelled because of the floods.",
+            "The blood bank is closed on Sundays."
+          ],
+          "answer": 0,
+          "skill": "insert",
+          "why": {
+            "en": "The paragraph gives practical advice for donors, and the time it takes fits there. The sentence about staff under 18 contradicts the age rule.",
+            "ja": "この段落は献血する人への実用的な案内なので、所要時間の文が合います。18歳未満歓迎の文は年齢条件と矛盾します。"
+          }
+        },
+        {
+          "id": "p6-005-q4",
+          "options": [
+            "cost",
+            "value",
+            "worth",
+            "price"
+          ],
+          "answer": 2,
+          "skill": "vocabulary",
+          "why": {
+            "en": "\"A voucher worth RM15\" means a voucher with a value of RM15. \"Cost\", \"value\" and \"price\" cannot be used this way after a noun.",
+            "ja": "「a voucher worth RM15」で「15リンギット相当の券」という意味です。cost、value、priceは名詞の後でこのようには使えません。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p6-006",
+      "part": 6,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "memo",
+          "head": [
+            "To: All staff, Bayan Lepas plant",
+            "From: Ravi Shankar, Security Manager",
+            "Re: New visitor registration system"
+          ],
+          "body": "From 1 August, all visitors to the plant will register at a new self-service kiosk in the main lobby. The kiosk {{1}} a photo of each visitor and prints a pass with the visitor's name and the host's extension number.\n\nIf you are expecting a visitor, please enter their details in the online system at least one day {{2}}. This allows the security team to prepare passes for large groups. {{3}}\n\nVisitors must return their passes when they leave. {{4}} a pass is not returned, the host will receive a reminder by email."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p6-006-q1",
+          "options": [
+            "takes",
+            "took",
+            "is taken",
+            "taking"
+          ],
+          "answer": 0,
+          "skill": "tense",
+          "why": {
+            "en": "The memo describes how the kiosk works, so use the present simple, like \"prints\" later in the sentence.",
+            "ja": "キオスクの仕組みを説明しているので、同じ文の「prints」と同じく現在形を使います。"
+          }
+        },
+        {
+          "id": "p6-006-q2",
+          "options": [
+            "in addition",
+            "in return",
+            "in advance",
+            "in person"
+          ],
+          "answer": 2,
+          "skill": "vocabulary",
+          "why": {
+            "en": "\"At least one day in advance\" means one day or more before the visit.",
+            "ja": "「at least one day in advance」で「少なくとも1日前までに」という意味です。"
+          }
+        },
+        {
+          "id": "p6-006-q3",
+          "options": [
+            "The kiosk will be removed at the end of the month.",
+            "Visitors no longer need to wear a pass inside the plant from August.",
+            "The staff canteen on the ground floor will serve a new lunch menu from next Monday onwards.",
+            "Walk-in visitors can still register at the kiosk, but they may have to wait."
+          ],
+          "answer": 3,
+          "skill": "insert",
+          "why": {
+            "en": "The paragraph is about registering visitors ahead, so a sentence about visitors who do not register ahead follows well. The other sentences contradict the memo or are off topic.",
+            "ja": "この段落は事前登録の話なので、事前登録のない来訪者についての文が続きます。他の文はメモと矛盾するか、話題からずれています。"
+          }
+        },
+        {
+          "id": "p6-006-q4",
+          "options": [
+            "Unless",
+            "If",
+            "Although",
+            "Whether"
+          ],
+          "answer": 1,
+          "skill": "conjunction",
+          "why": {
+            "en": "The reminder is sent only in the case that a pass is not returned, so use \"if\". \"Unless ... not\" would be a double negative.",
+            "ja": "パスが返却されなかった場合にだけ通知が届くので「if」。「unless ... not」は二重否定になります。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p6-007",
+      "part": 6,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "article",
+          "title": "Co-working space opens near JB Sentral",
+          "body": "A new co-working space, Ruang Kerja JB, opened last week in a renovated shophouse five minutes' walk from JB Sentral. The space has 80 desks, four meeting rooms and a small café, and it is open {{1}} from 7 a.m. to midnight.\n\nFounder Nadia Ismail said she chose the location because many Malaysians work in Singapore and want a quiet place to work near the station. \"Some of our members cross the border only two or three days a week,\" she said. \"{{2}}\"\n\nMembership starts at RM250 a month. Day passes are also available {{3}} people who need a desk only now and then. Ms. Nadia plans to open a second branch in Iskandar Puteri if demand stays {{4}}."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p6-007-q1",
+          "options": [
+            "lately",
+            "nearly",
+            "hardly",
+            "daily"
+          ],
+          "answer": 3,
+          "skill": "vocabulary",
+          "why": {
+            "en": "\"Open daily\" means open every day. \"Lately\", \"nearly\" and \"hardly\" do not fit with the opening hours.",
+            "ja": "「open daily」で「毎日営業」。lately、nearly、hardlyは営業時間と合いません。"
+          }
+        },
+        {
+          "id": "p6-007-q2",
+          "options": [
+            "Most of them have never been to Singapore before, even for a short holiday.",
+            "On the other days, they need somewhere close to home to work.",
+            "The station will close for repairs next year.",
+            "Our café serves only Japanese food."
+          ],
+          "answer": 1,
+          "skill": "insert",
+          "why": {
+            "en": "Ms. Nadia is explaining why members want a desk near the station, and this sentence finishes the point about the days they do not cross. \"Never been to Singapore\" contradicts crossing the border.",
+            "ja": "ナディアさんは駅近くの席が求められる理由を説明していて、この文が国境を越えない日の話を締めくくります。「シンガポールに行ったことがない」は国境を越える話と矛盾します。"
+          }
+        },
+        {
+          "id": "p6-007-q3",
+          "options": [
+            "to",
+            "with",
+            "for",
+            "at"
+          ],
+          "answer": 2,
+          "skill": "preposition",
+          "why": {
+            "en": "Something is available \"for\" the people who will use it: \"available for people who need a desk\".",
+            "ja": "利用する人を示すときは「available for ...」を使います。"
+          }
+        },
+        {
+          "id": "p6-007-q4",
+          "options": [
+            "strong",
+            "strength",
+            "strongly",
+            "strengthen"
+          ],
+          "answer": 0,
+          "skill": "word-form",
+          "why": {
+            "en": "\"Stay\" works like \"be\" here, so it takes an adjective: \"demand stays strong\".",
+            "ja": "ここでのstayはbeと同じ働きで、後ろに形容詞を取ります（demand stays strong）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p6-008",
+      "part": 6,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "email",
+          "head": [
+            "To: Corporate clients",
+            "From: Harjit Singh, Client Relations, Pantas Courier",
+            "Subject: Changes to our same-day service"
+          ],
+          "body": "Dear valued client,\n\nOver the past year, demand for our same-day delivery service in the Klang Valley has grown far beyond what we {{1}}. To keep the service reliable, we will make two changes from 1 March.\n\nFirst, same-day orders must now be placed before 11 a.m. instead of 1 p.m. Orders received after this time will be delivered the following morning. {{2}} Second, a fuel surcharge of 5 percent will apply to all deliveries outside the Klang Valley.\n\nWe understand that these changes may affect your planning, and we have kept the surcharge as low as possible. Clients on annual contracts will not pay the surcharge until their contracts are {{3}}.\n\nWe value your business and remain {{4}} to providing a fast, dependable service.\n\nYours sincerely,\nHarjit Singh"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p6-008-q1",
+          "options": [
+            "will anticipate",
+            "are anticipating",
+            "had anticipated",
+            "anticipates"
+          ],
+          "answer": 2,
+          "skill": "tense",
+          "why": {
+            "en": "The planning happened before the growth over the past year, so use the past perfect: \"beyond what we had anticipated\".",
+            "ja": "予想したのは過去1年の需要増加より前なので、過去完了「had anticipated」を使います。"
+          }
+        },
+        {
+          "id": "p6-008-q2",
+          "options": [
+            "The earlier cut-off gives our riders enough time to finish every delivery the same day.",
+            "Same-day delivery will no longer be offered anywhere in the Klang Valley.",
+            "We have also opened a new branch in Kuantan.",
+            "The surcharge will be refunded in full to all of our clients at the end of each calendar year."
+          ],
+          "answer": 0,
+          "skill": "insert",
+          "why": {
+            "en": "The sentence explains the reason for the earlier cut-off, which the paragraph has just introduced. Ending same-day delivery contradicts the email.",
+            "ja": "直前で紹介した締め切りの前倒しの理由を説明する文が合います。当日配達をやめるという文はメールと矛盾します。"
+          }
+        },
+        {
+          "id": "p6-008-q3",
+          "options": [
+            "renewal",
+            "renewed",
+            "renewing",
+            "renew"
+          ],
+          "answer": 1,
+          "skill": "word-form",
+          "why": {
+            "en": "The contracts do not renew themselves; they are renewed, so use the passive with the past participle: \"are renewed\".",
+            "ja": "契約は「更新される」側なので、過去分詞を使った受動態「are renewed」にします。"
+          }
+        },
+        {
+          "id": "p6-008-q4",
+          "options": [
+            "determined",
+            "intended",
+            "eager",
+            "committed"
+          ],
+          "answer": 3,
+          "skill": "vocabulary",
+          "why": {
+            "en": "\"Committed to\" is followed by a noun or an -ing form (\"committed to providing\"). \"Determined\", \"intended\" and \"eager\" take \"to\" plus the base form.",
+            "ja": "「committed to」の後には名詞や-ing形が来ます（committed to providing）。determined、intended、eagerはto＋動詞の原形を取ります。"
+          }
+        }
+      ]
     }
   ]
 }
