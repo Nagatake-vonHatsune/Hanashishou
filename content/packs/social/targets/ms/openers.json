@@ -1,0 +1,161 @@
+{
+  "weekend_plans": {
+    "kind": "scene",
+    "easy": "Minggu ini panjang dan sibuk. Anda mahu seronok pada hujung minggu. Tetapi anda belum ada rancangan.",
+    "text": "Minggu ini sangat panjang dan sibuk di tempat kerja. Anda tidak sabar menunggu hujung minggu, tetapi anda belum buat apa-apa rancangan lagi.",
+    "check": { "q": "Adakah anda sudah ada rancangan untuk hujung minggu?", "options": ["Belum lagi", "Ya, bercuti", "Ya, bekerja"] }
+  },
+  "monday_catchup": {
+    "kind": "scene",
+    "easy": "Hari ini pagi Isnin. Anda sedang pergi ke pejabat. Hampir setiap pagi, anda beli kopi dekat tempat kerja.",
+    "text": "Hari ini pagi Isnin, dan anda dalam perjalanan ke pejabat. Seperti kebanyakan pagi, anda singgah membeli kopi dekat tempat kerja sebelum masuk.",
+    "check": { "q": "Apa yang anda buat hampir setiap pagi?", "options": ["Beli kopi dekat tempat kerja", "Pergi ke gim", "Sarapan di rumah"] }
+  },
+  "wedding_invite": {
+    "kind": "message",
+    "from": "Aisyah",
+    "easy": "Hai! Ada berita besar: saya akan berkahwin hari Sabtu ini! Saya betul-betul harap awak datang!",
+    "text": "Hai! Saya ada berita besar: saya akan berkahwin hari Sabtu ini! Saya akan sangat gembira kalau awak dapat datang. Beritahu saya ya!",
+    "check": { "q": "Apakah berita Aisyah?", "options": ["Dia akan berkahwin", "Dia dapat kerja baharu", "Dia akan pindah jauh"] }
+  },
+  "borrowed_money": {
+    "kind": "scene",
+    "easy": "Dua bulan lepas, anda dan kawan anda Aisyah pergi ke konsert. Anda bayar kedua-dua tiket. Dia kata: saya akan bayar balik nanti.",
+    "text": "Dua bulan lepas, anda dan kawan anda Aisyah pergi ke sebuah konsert bersama-sama. Anda membayar kedua-dua tiket, dan dia berkata dia akan membayar balik tidak lama lagi.",
+    "check": { "q": "Siapa yang membayar tiket konsert itu?", "options": ["Anda", "Aisyah", "Masing-masing bayar separuh"] }
+  },
+  "mamak_lepak": {
+    "kind": "scene",
+    "easy": "Setiap Khamis anda main futsal dengan kawan-kawan. Lepas main, anda selalu pergi ke mamak untuk minum dan berbual.",
+    "text": "Setiap malam Khamis anda bermain futsal dengan sekumpulan kawan. Selepas itu, anda selalu pergi ke kedai mamak berdekatan untuk minum dan berbual.",
+    "check": { "q": "Apa yang anda selalu buat selepas futsal?", "options": ["Pergi minum di kedai mamak", "Terus balik ke rumah", "Pergi ke gim"] }
+  },
+  "trio_movie_night": {
+    "kind": "scene",
+    "easy": "Pada hari Jumaat lepas kerja, anda dan tiga rakan sekerja akan menonton wayang. Anda akan berjumpa di luar pawagam.",
+    "text": "Pada hari Jumaat selepas kerja, anda dan tiga rakan sekerja akan menonton wayang bersama-sama. Anda semua sudah setuju untuk berjumpa di luar pawagam.",
+    "check": { "q": "Di mana anda semua setuju untuk berjumpa?", "options": ["Di luar pawagam", "Di pejabat", "Di restoran"] }
+  },
+  "trio_road_trip": {
+    "kind": "email",
+    "from": "Mira",
+    "title": "Hujung minggu bina pasukan",
+    "easy": "Hai semua,\nHujung minggu bina pasukan kita sudah dekat! Kita akan memandu ke sana bersama-sama. Jom rancang perjalanan minggu ini.",
+    "text": "Hai semua,\nHujung minggu bina pasukan kita sudah tidak lama lagi! Kita akan memandu ke sana bersama-sama, jadi jom berkumpul minggu ini untuk merancang perjalanan.\nMira",
+    "check": { "q": "Bagaimana pasukan akan pergi ke sana?", "options": ["Memandu bersama-sama", "Naik kereta api", "Naik kapal terbang"] }
+  },
+  "trio_surprise_party": {
+    "kind": "scene",
+    "easy": "Hari jadi rakan sekerja anda, Mira, pada hari Sabtu. Dia selalu rancang parti untuk orang lain. Kali ini, pasukan mahu buat kejutan untuknya.",
+    "text": "Hari jadi rakan sekerja anda, Mira, jatuh pada hari Sabtu. Dia selalu menganjurkan parti untuk orang lain, jadi kali ini pasukan mahu buat sesuatu yang istimewa untuknya: satu kejutan.",
+    "check": { "q": "Kenapa pasukan mahu buat kejutan untuk Mira?", "options": ["Dia selalu menganjurkan parti untuk orang lain", "Dia akan berhenti kerja", "Dia minta parti"] }
+  },
+  "family_dinner": {
+    "kind": "scene",
+    "easy": "Pasukan anda akan makan malam bersama pada hari Ahad. Anda tolong rancang. Jess dan pengurus anda, Puan Tan, pun tolong.",
+    "text": "Pasukan anda akan mengadakan makan malam pada hari Ahad, dan anda diminta membantu merancangnya. Jess dari bahagian IT dan pengurus anda, Puan Tan, juga membantu.",
+    "check": { "q": "Bila makan malam pasukan?", "options": ["Hari Ahad", "Hari Jumaat", "Malam ini"] }
+  },
+  "miku_karaoke": {
+    "kind": "scene",
+    "easy": "Rakan sekerja anda, Mira, suka menyanyi. Dia menyanyi di setiap parti pejabat. Malam ini dia bawa pasukan ke karaoke.",
+    "text": "Rakan sekerja anda, Mira, memang suka menyanyi, dan dia menyanyi di setiap majlis pejabat. Malam ini, dia membawa seluruh pasukan ke pusat karaoke.",
+    "check": { "q": "Ke mana pasukan pergi malam ini?", "options": ["Ke pusat karaoke", "Ke konsert", "Ke restoran"] }
+  },
+  "miku_drinks_run": {
+    "kind": "scene",
+    "easy": "Kawan anda Miku ada konsert esok. Kumpulannya berlatih sepanjang petang. Semua orang dahaga. Seseorang perlu beli minuman.",
+    "text": "Kawan anda Miku ada konsert esok, dan kumpulannya berlatih sepanjang petang. Semua orang penat dan dahaga, dan seseorang perlu pergi membeli minuman.",
+    "check": { "q": "Kenapa seseorang perlu membeli minuman?", "options": ["Semua orang dahaga selepas latihan yang panjang", "Ada hari jadi seseorang", "Konsert sudah bermula"] }
+  },
+  "miku_market": {
+    "kind": "scene",
+    "easy": "Malam ini ada konsert. Lepas persembahan, krew akan makan hotpot bersama. Anda perlu beli sayur di pasar.",
+    "text": "Malam ini ada konsert, dan selepas itu seluruh krew akan makan hotpot bersama-sama. Anda ditugaskan membeli sayur-sayuran di pasar.",
+    "check": { "q": "Apa yang krew akan makan malam ini?", "options": ["Hotpot", "Piza", "Nasi lemak"] }
+  },
+  "miku_sore_throat": {
+    "kind": "scene",
+    "easy": "Anda bekerja untuk seorang penyanyi dalam jelajah konsert. Tugas anda: selesaikan masalah, supaya penyanyi boleh fikir tentang muzik.",
+    "text": "Anda bekerja sebagai pembantu dalam jelajah konsert seorang penyanyi. Tugas anda ialah menyelesaikan masalah dengan cepat, supaya penyanyi itu boleh fokus pada muzik.",
+    "check": { "q": "Apakah tugas anda dalam jelajah itu?", "options": ["Menyelesaikan masalah untuk penyanyi", "Bermain gitar", "Menjual tiket"] }
+  },
+  "miku_encore": {
+    "kind": "scene",
+    "easy": "Malam ini anda jadi sukarelawan di sebuah konsert. Anda bekerja di belakang pentas. Anda bantu penyanyi sebelum persembahan.",
+    "text": "Malam ini anda menjadi sukarelawan di belakang pentas sebuah konsert. Tugas anda ialah membantu para penghibur dengan apa sahaja yang mereka perlukan sebelum persembahan.",
+    "check": { "q": "Apakah tugas anda malam ini?", "options": ["Membantu penghibur sebelum persembahan", "Menjual minuman", "Memeriksa tiket di pintu"] }
+  },
+  "jinx_board_game": {
+    "kind": "notice",
+    "from": "Kafe permainan papan",
+    "title": "Selamat datang!",
+    "easy": "Kami ada banyak permainan. Tidak tahu cara main? Hos kami boleh ajar. Tanya sahaja!",
+    "text": "Selamat datang ke kafe permainan papan kami! Kami ada ratusan permainan untuk dipilih. Tidak pasti cara bermain? Hos kami sedia datang ke meja anda dan mengajar anda.",
+    "check": { "q": "Siapa yang boleh mengajar anda sesuatu permainan?", "options": ["Hos kafe", "Pelanggan lain", "Video di telefon anda"] }
+  },
+  "jinx_library": {
+    "kind": "notice",
+    "from": "Perpustakaan bandar",
+    "title": "Kawasan belajar",
+    "easy": "Ini kawasan senyap. Sila bercakap perlahan. Sila senyapkan telefon anda.",
+    "text": "Ini kawasan belajar yang senyap. Sila bercakap dengan perlahan dan senyapkan telefon anda, supaya semua orang boleh fokus.",
+    "check": { "q": "Apa yang perpustakaan minta orang buat?", "options": ["Bercakap dengan perlahan", "Keluar sebelum pukul 5", "Bawa kerusi sendiri"] }
+  },
+  "jinx_bike_shop": {
+    "kind": "notice",
+    "from": "Kedai baiki basikal",
+    "title": "Baik pulih",
+    "easy": "Kami periksa basikal anda dulu. Kami beritahu harganya. Kemudian kami baiki.",
+    "text": "Setiap kerja baik pulih bermula dengan pemeriksaan percuma. Kami akan periksa basikal anda, beritahu apa masalahnya dan berapa kosnya, dan hanya mula bekerja selepas anda bersetuju.",
+    "check": { "q": "Bila kedai itu beritahu anda harganya?", "options": ["Sebelum mula bekerja", "Selepas dibaiki", "Semasa anda ambil basikal"] }
+  },
+  "jinx_late_parts": {
+    "kind": "scene",
+    "easy": "Kawan anda Jinx buat dron di bengkelnya. Dia pesan banyak motor kecil daripada pembekal. Dia perlukan motor itu untuk dronnya.",
+    "text": "Kawan anda Jinx membina dron di bengkelnya sendiri. Dia memesan sekotak motor kecil daripada seorang pembekal, dan dia tidak boleh menyiapkan dronnya tanpa motor itu.",
+    "check": { "q": "Apa yang Jinx pesan?", "options": ["Motor kecil untuk dronnya", "Mesin kimpal baharu", "Cat"] }
+  },
+  "jinx_demo_day": {
+    "kind": "announcement",
+    "from": "Penganjur Hari Demo",
+    "title": "Selamat datang ke Hari Demo",
+    "easy": "Selamat datang! Hari ini banyak syarikat baharu tunjuk produk mereka. Pelabur dan pengunjung akan berjalan-jalan sepanjang petang.",
+    "text": "Selamat datang ke Hari Demo! Syarikat baharu dari seluruh bandar menunjukkan produk terbaru mereka hari ini. Pelabur dan pengunjung akan melawat gerai-gerai sepanjang petang, jadi bersedialah untuk bercakap tentang idea anda.",
+    "check": { "q": "Siapa yang akan melawat gerai-gerai?", "options": ["Pelabur dan pengunjung", "Hanya syarikat baharu", "Tiada sesiapa hingga malam"] }
+  },
+  "jinx_fireworks": {
+    "kind": "announcement",
+    "from": "Jawatankuasa penduduk",
+    "title": "Parti di bumbung",
+    "easy": "Ada parti di bumbung bangunan petang Sabtu ini. Semua penduduk dan keluarga mereka boleh datang.",
+    "text": "Jemput datang ke parti penduduk di bumbung bangunan petang Sabtu ini! Semua penduduk dan keluarga mereka dialu-alukan. Akan ada makanan, muzik dan satu kejutan istimewa.",
+    "check": { "q": "Siapa yang boleh datang ke parti itu?", "options": ["Penduduk dan keluarga mereka", "Kanak-kanak sahaja", "Sesiapa sahaja dari jalan"] }
+  },
+  "azula_group_project": {
+    "kind": "email",
+    "from": "Puan Tan",
+    "title": "Pembentangan untuk klien",
+    "easy": "Hai,\nTerima kasih kerana tolong buat pembentangan. Klien ini sangat penting. Saya mahu semuanya sempurna.",
+    "text": "Hai,\nTerima kasih kerana sudi membantu pembentangan untuk klien. Klien ini sangat penting, jadi saya mahu semuanya sempurna.\nPuan Tan",
+    "check": { "q": "Kenapa Puan Tan mahu semuanya sempurna?", "options": ["Klien itu sangat penting", "Bosnya marah", "Ini pembentangan pertamanya"] }
+  },
+  "azula_interview": {
+    "kind": "scene",
+    "easy": "Ada jawatan yang lebih tinggi di syarikat anda. Anda mahukannya. Temu duga anda pada hari Isnin. Anda gementar, tetapi anda tahu kerja anda.",
+    "text": "Ada peluang kenaikan pangkat di tempat kerja, dan anda sudah memohon. Temu duga anda pada hari Isnin. Anda sedikit gementar, tetapi anda memang tahu kerja anda.",
+    "check": { "q": "Apa yang berlaku pada hari Isnin?", "options": ["Temu duga kenaikan pangkat anda", "Hari pertama anda bekerja", "Makan malam pasukan"] }
+  },
+  "azula_restaurant": {
+    "kind": "scene",
+    "easy": "Malam ini anda makan malam di restoran yang cantik. Anda bersama pengurus anda, Puan Tan, dan seorang klien penting.",
+    "text": "Malam ini anda makan malam di sebuah restoran mewah bersama pengurus anda, Puan Tan, dan seorang klien penting. Semua orang mahu malam ini berjalan lancar.",
+    "check": { "q": "Dengan siapa anda makan malam?", "options": ["Pengurus anda dan seorang klien", "Keluarga anda", "Kawan lama sekolah"] }
+  },
+  "azula_speech": {
+    "kind": "scene",
+    "easy": "Anda bekerja untuk pengerusi syarikat, Azula. Anda bantu dengan ucapannya. Esok dia beri ucapan besar di sebuah forum.",
+    "text": "Anda bekerja dalam pasukan komunikasi pengerusi syarikat, Azula. Esok dia akan berucap di sebuah forum kepimpinan, dan hari ini dia mahu berlatih di depan anda.",
+    "check": { "q": "Bila Azula akan berucap?", "options": ["Esok", "Hari ini", "Minggu depan"] }
+  }
+}

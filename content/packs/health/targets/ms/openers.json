@@ -1,0 +1,52 @@
+{
+  "clinic_registration": {
+    "kind": "notice",
+    "title": "Pesakit baharu",
+    "easy": "Ini kali pertama anda datang? Sila bawa IC atau pasport. Isi borang di kaunter. Kemudian ambil nombor dan tunggu.",
+    "text": "Selamat datang ke klinik kami. Jika ini kali pertama anda datang, sila bawa IC atau pasport ke kaunter dan isi borang pendaftaran. Anda akan diberi nombor giliran. Sila tunggu sehingga nombor anda dipanggil.",
+    "check": { "q": "Apa yang perlu dibawa oleh pesakit baharu?", "options": ["IC atau pasport", "Surat daripada doktor mereka", "Ubat mereka yang terakhir"] }
+  },
+  "clinic_visit": {
+    "kind": "scene",
+    "easy": "Hari ini anda rasa tidak sihat. Anda tidak boleh bekerja. Kalau anda duduk di rumah, syarikat anda perlukan surat daripada doktor, iaitu MC. Anda pergi ke klinik dekat pejabat.",
+    "text": "Anda bangun pagi ini dengan badan yang sangat tidak sihat, dan menjelang tengah hari anda langsung tidak boleh fokus. Di syarikat anda, pekerja yang ambil cuti sakit perlukan sijil cuti sakit, atau MC, daripada doktor. Jadi anda pergi ke klinik dekat pejabat.",
+    "check": { "q": "Apa yang syarikat anda perlukan jika anda ambil cuti sakit?", "options": ["Sijil cuti sakit (MC)", "Gambar ubat anda", "Mesej daripada rakan sekerja"] }
+  },
+  "dentist_booking": {
+    "kind": "notice",
+    "from": "Smile Dental (laman web)",
+    "title": "Tempah pemeriksaan",
+    "easy": "Telefon kami untuk tempah pemeriksaan. Kami buka Isnin hingga Sabtu, 9 pagi hingga 6 petang. Sila beritahu nama dan nombor telefon anda.",
+    "text": "Untuk menempah pemeriksaan, sila telefon kami pada waktu operasi: Isnin hingga Sabtu, 9 pagi hingga 6 petang. Penyambut tetamu kami akan mengambil nama dan nombor telefon anda, jadi sila sediakan maklumat itu. Jika anda perlu menukar janji temu, sila telefon sekurang-kurangnya sehari sebelumnya.",
+    "check": { "q": "Bagaimana anda boleh tempah pemeriksaan?", "options": ["Dengan menelefon klinik", "Dengan menghantar surat", "Dengan datang terus pada hari Ahad"] }
+  },
+  "pharmacy_advice": {
+    "kind": "notice",
+    "title": "Ubat selesema dan demam",
+    "easy": "Sesetengah ubat selesema boleh buat anda mengantuk. Jangan memandu selepas makan ubat itu. Tanya ahli farmasi.",
+    "text": "Sesetengah ubat selesema dan demam boleh menyebabkan rasa mengantuk. Jika anda perlu memandu atau mengendalikan mesin, minta ahli farmasi kami ubat yang tidak menyebabkan mengantuk, dan sentiasa semak dos pada label.",
+    "check": { "q": "Apa yang patut diminta oleh pemandu daripada ahli farmasi?", "options": ["Ubat yang tidak membuat mereka mengantuk", "Ubat yang paling murah", "Botol yang lebih besar"] }
+  },
+  "gym_membership": {
+    "kind": "scene",
+    "easy": "Anda duduk di meja sepanjang hari. Anda mahu jadi lebih cergas. Ada gim dekat pejabat anda. Anda cuma boleh pergi waktu malam, selepas pukul 7.",
+    "text": "Selepas berbulan-bulan duduk di meja sepanjang hari, anda membuat keputusan untuk jadi lebih cergas. Ada sebuah gim beberapa minit dari pejabat anda, tetapi dengan waktu kerja anda, anda cuma boleh pergi waktu malam, selepas pukul 7.",
+    "check": { "q": "Bila anda boleh pergi ke gim?", "options": ["Waktu malam, selepas pukul 7", "Awal pagi", "Waktu makan tengah hari"] }
+  },
+  "blood_test": {
+    "kind": "email",
+    "from": "Jabatan Sumber Manusia",
+    "title": "Saringan kesihatan tahunan anda",
+    "easy": "Kepada semua,\nSaringan kesihatan tahunan diadakan minggu ini. Syarikat akan bayar.\nSebelum ujian darah, jangan makan atau minum selama 10 jam. Anda boleh minum air.",
+    "text": "Kepada semua,\nSaringan kesihatan tahun ini, yang dibayar oleh syarikat, akan diadakan minggu ini.\nSila jangan makan atau minum apa-apa kecuali air selama 10 jam sebelum ujian darah anda, kerana keputusannya mungkin tidak tepat.\nTerima kasih.",
+    "check": { "q": "Apa yang boleh anda minum sebelum ujian darah?", "options": ["Air sahaja", "Kopi tanpa gula", "Teh atau air"] }
+  },
+  "physio_session": {
+    "kind": "email",
+    "from": "Klinik fisioterapi",
+    "title": "Janji temu pertama anda",
+    "easy": "Terima kasih kerana membuat tempahan. Sila pakai pakaian yang selesa. Ahli fisioterapi akan tanya tentang sakit anda: di mana dan sejak bila.",
+    "text": "Terima kasih kerana menempah sesi pertama anda dengan kami. Sila pakai pakaian yang selesa dan mudah untuk bergerak. Pada awal sesi, ahli fisioterapi akan meminta anda menerangkan sakit anda: di mana, sejak bila, dan apa yang membuatnya lebih baik atau lebih teruk.",
+    "check": { "q": "Apa yang patut anda pakai ke janji temu itu?", "options": ["Pakaian yang selesa", "Pakaian pejabat", "Kasut sukan sahaja"] }
+  }
+}

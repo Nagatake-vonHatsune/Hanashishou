@@ -1,0 +1,109 @@
+{
+  "new_joiner": {
+    "kind": "email",
+    "from": "Encik Lim",
+    "title": "Selamat datang, Farah",
+    "easy": "Hai semua,\nFarah mula bekerja dengan pasukan kita hari ini. Sila tegur dan bantu dia. Terima kasih!",
+    "text": "Hai semua,\nSila berikan sambutan mesra kepada Farah, yang mula bekerja dengan kita hari ini. Ini hari pertamanya, jadi sila bantu dia menyesuaikan diri.\nTerima kasih,\nLim",
+    "check": { "q": "Bila Farah mula bekerja?", "options": ["Hari ini", "Minggu depan", "Esok"] }
+  },
+  "pantry_banter": {
+    "kind": "scene",
+    "easy": "Di pejabat anda, orang selalu bergurau dengan mesra. Gurauan tentang baju atau makan tengah hari anda biasanya bermaksud mereka suka anda.",
+    "text": "Di pejabat anda, rakan sekerja selalu mengusik satu sama lain dengan mesra. Gurauan tentang baju atau makan tengah hari anda biasanya bermaksud mereka suka anda, dan jawapan terbaik ialah senyum dan bergurau balik.",
+    "check": { "q": "Apa maksud gurauan mesra di sini biasanya?", "options": ["Mereka suka anda", "Mereka marah", "Mereka mahukan sesuatu"] }
+  },
+  "standup_update": {
+    "kind": "notice",
+    "from": "Encik Lim",
+    "title": "Mesyuarat ringkas hari Isnin",
+    "easy": "Setiap hari Isnin kita ada mesyuarat pendek. Setiap orang bercakap selama satu minit. Cakap apa yang sudah siap, apa yang sedang dibuat, dan apa yang seterusnya.",
+    "text": "Setiap pagi Isnin, pasukan berkumpul untuk mesyuarat ringkas. Setiap orang diberi satu minit. Sila beritahu apa yang anda siapkan minggu lepas, apa yang sedang anda buat sekarang, dan apa yang seterusnya.",
+    "check": { "q": "Berapa lama setiap orang bercakap?", "options": ["Satu minit", "Lima minit", "Selama yang mereka mahu"] }
+  },
+  "meeting_room": {
+    "kind": "notice",
+    "from": "Pentadbiran pejabat",
+    "title": "Bilik mesyuarat",
+    "easy": "Sila tempah bilik mesyuarat sebelum guna. Sila keluar tepat pada masanya. Orang lain mungkin sedang menunggu.",
+    "text": "Sila tempah bilik mesyuarat melalui sistem sebelum menggunakannya, dan keluar tepat pada masanya apabila tempahan anda tamat. Kumpulan seterusnya mungkin sedang menunggu di luar.",
+    "check": { "q": "Apa yang notis itu minta orang buat?", "options": ["Keluar dari bilik tepat pada masanya", "Membersihkan bilik", "Menempah seminggu lebih awal"] }
+  },
+  "report_deadline": {
+    "kind": "scene",
+    "easy": "Pada hari Khamis ada mesyuarat besar dengan pengurus. Anda sedang buat slaid. Tetapi anda perlukan beberapa angka daripada pasukan Kewangan.",
+    "text": "Mesyuarat hari Khamis dengan para pengurus sangat penting. Anda sedang menyediakan slaid, dan kebanyakannya sudah siap, tetapi anda masih perlukan beberapa angka daripada pasukan Kewangan.",
+    "check": { "q": "Apa yang anda masih perlukan untuk slaid anda?", "options": ["Angka daripada Kewangan", "Komputer riba baharu", "Bilik mesyuarat"] }
+  },
+  "extra_task": {
+    "kind": "scene",
+    "easy": "Minggu ini sangat sibuk. Anda ada laporan yang perlu disiapkan. Pengurus anda sedang menunggu laporan itu.",
+    "text": "Minggu ini sangat sibuk. Anda masih ada laporan yang perlu disiapkan, dan pengurus anda sedang menunggunya. Anda tidak ada banyak masa untuk perkara lain.",
+    "check": { "q": "Kenapa anda sibuk minggu ini?", "options": ["Anda ada laporan yang perlu disiapkan", "Anda sedang pindah rumah", "Anda sedang bercuti"] }
+  },
+  "sick_day": {
+    "kind": "scene",
+    "easy": "Semalam anda rasa sejuk dan sangat penat. Anda tidur awal. Anda harap anda akan rasa lebih baik pada waktu pagi.",
+    "text": "Semalam anda rasa sejuk dan sangat penat, jadi anda tidur awal. Anda berharap tidur yang cukup akan membuat anda rasa lebih baik pada keesokan paginya.",
+    "check": { "q": "Bagaimana perasaan anda semalam?", "options": ["Sejuk dan sangat penat", "Gembira dan lapar", "Baik sahaja"] }
+  },
+  "chatty_colleague": {
+    "kind": "notice",
+    "from": "Sumber Manusia",
+    "title": "Borang cuti",
+    "easy": "Ketua pasukan anda mesti tandatangan borang cuti anda. Kemudian beri kepada Sumber Manusia. Borang tanpa tandatangan akan dipulangkan.",
+    "text": "Sebelum menghantar borang cuti, sila pastikan ketua pasukan anda sudah menandatanganinya. Borang tanpa tandatangan akan dipulangkan kepada anda.",
+    "check": { "q": "Siapa yang mesti menandatangani borang cuti anda?", "options": ["Ketua pasukan anda", "Rakan sekerja anda", "Sumber Manusia"] }
+  },
+  "team_dinner": {
+    "kind": "scene",
+    "easy": "Rakan sekerja anda, Arif, akan berhenti kerja. Ini minggu terakhirnya. Semua orang suka bekerja dengannya.",
+    "text": "Rakan sekerja anda, Arif, akan meninggalkan syarikat, dan ini minggu terakhirnya. Semua orang seronok bekerja dengannya, jadi pasukan mahu mengadakan majlis perpisahan yang baik untuknya.",
+    "check": { "q": "Apa yang berlaku minggu ini?", "options": ["Arif akan meninggalkan syarikat", "Arif akan berkahwin", "Arif mula projek baharu"] }
+  },
+  "feedback_junior": {
+    "kind": "message",
+    "from": "Farah",
+    "easy": "Hai! Saya sudah buat slaid pertama saya untuk mesyuarat klien. Boleh tolong tengok? Beritahu saya pendapat anda!",
+    "text": "Hai! Saya sudah siapkan slaid pertama saya untuk mesyuarat dengan klien. Boleh tolong tengok dan beritahu pendapat anda? Cakap terus terang ya, saya nak buat dengan betul.",
+    "check": { "q": "Apa yang Farah minta anda buat?", "options": ["Tengok slaidnya dan beri maklum balas", "Buat slaid untuknya", "Pergi ke mesyuarat bagi pihaknya"] }
+  },
+  "handover_notes": {
+    "kind": "email",
+    "from": "Farah",
+    "title": "Tolong ganti semasa saya bercuti",
+    "easy": "Hai,\nSaya bercuti selama dua minggu mulai esok. Anda akan jaga klien saya. Saya akan beri nota saya hari ini.",
+    "text": "Hai,\nSekadar mengingatkan, saya bercuti selama dua minggu mulai esok. Terima kasih sekali lagi kerana menjaga klien saya. Petang ini saya akan terangkan nota saya kepada anda.\nFarah",
+    "check": { "q": "Berapa lama Farah akan bercuti?", "options": ["Dua minggu", "Dua hari", "Sebulan"] }
+  },
+  "annual_leave": {
+    "kind": "email",
+    "from": "Sumber Manusia",
+    "title": "Cuti tahunan",
+    "easy": "Sebelum tempah percutian, tanya pengurus anda. Pengurus anda mesti luluskan cuti anda dulu.",
+    "text": "Peringatan kepada semua kakitangan: cuti tahunan mesti diluluskan oleh pengurus anda sebelum anda menempah sebarang perjalanan. Jika pasukan anda sibuk, pengurus anda mungkin meminta anda menukar tarikh.",
+    "check": { "q": "Apa yang anda mesti buat sebelum menempah perjalanan?", "options": ["Dapatkan kelulusan pengurus", "Beritahu klien anda", "Bayar yuran"] }
+  },
+  "meeting_disagree": {
+    "kind": "email",
+    "from": "Encik Lim",
+    "title": "Mesyuarat pasukan hari Isnin",
+    "easy": "Hai semua,\nJumpa dalam mesyuarat hari Isnin.\n1. Tarikh pelancaran aplikasi\n2. Ujian",
+    "text": "Hai semua,\nIni agenda mesyuarat hari Isnin:\n1. Tarikh pelancaran aplikasi baharu\n2. Perkembangan ujian\n3. Hal-hal lain\nJumpa nanti.",
+    "check": { "q": "Apakah perkara pertama dalam agenda?", "options": ["Tarikh pelancaran aplikasi", "Perkembangan ujian", "Makan tengah hari pasukan"] }
+  },
+  "azula_coffee": {
+    "kind": "scene",
+    "easy": "Kebanyakan orang hanya nampak pengerusi, Puan Azula, dalam majlis besar. Hari ini anda di pantri pejabat. Anda mahu minum kopi.",
+    "text": "Kebanyakan kakitangan hanya pernah melihat pengerusi, Puan Azula, dalam majlis besar syarikat. Petang ini anda perlukan kopi, jadi anda berjalan ke pantri pejabat.",
+    "check": { "q": "Di mana kebanyakan kakitangan biasanya melihat Puan Azula?", "options": ["Dalam majlis besar syarikat", "Di pantri", "Dalam mesyuarat pasukan"] }
+  },
+  "azula_town_hall": {
+    "kind": "announcement",
+    "from": "Pejabat Pengerusi",
+    "title": "Majlis town hall tahunan",
+    "easy": "Majlis town hall tahunan diadakan minggu ini di dewan utama. Puan Azula akan berucap. Anda boleh bertanya soalan pada akhirnya.",
+    "text": "Majlis town hall tahunan syarikat akan diadakan minggu ini di dewan utama. Pengerusi, Puan Azula, akan berkongsi rancangan syarikat untuk tahun depan. Ada masa untuk soalan pada akhir majlis.",
+    "check": { "q": "Bila kakitangan boleh bertanya soalan?", "options": ["Pada akhir majlis", "Sebelum ucapan", "Melalui e-mel sahaja"] }
+  }
+}
