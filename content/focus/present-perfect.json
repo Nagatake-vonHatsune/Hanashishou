@@ -1,0 +1,2549 @@
+{
+ "id": "present-perfect",
+ "kind": "grammar",
+ "icon": "🔁",
+ "order": 9,
+ "group": "trouble",
+ "title": {
+  "en": "Present perfect or past simple",
+  "ja": "現在完了か過去形か",
+  "ja_en": "Present perfect or past tense",
+  "ms": "Present perfect atau past simple"
+ },
+ "summary": {
+  "en": "I have worked or I worked? since, for, yet, ever, and why 〜しています is often have done.",
+  "ja": "I have worked か I worked か。since, for, yet, ever と、「〜しています」がよく have done になる理由。",
+  "ja_en": "I have worked or I worked? since, for, yet, ever, and why '~shite imasu' often becomes have done.",
+  "ms": "I have worked atau I worked? since, for, yet, ever, dan mengapa 〜しています selalunya have done."
+ },
+ "topics": {
+  "pp_ps": {
+   "en": "Finished time or up to now",
+   "ja": "終わった時か今までか",
+   "ja_en": "Finished time or up to now",
+   "ms": "Masa tamat atau sehingga kini"
+  },
+  "since_for": {
+   "en": "since, for, ago and how long",
+   "ja": "since, for, ago と how long",
+   "ja_en": "since, for, ago and how long",
+   "ms": "since, for, ago dan how long"
+  },
+  "yet_already": {
+   "en": "yet, already, just",
+   "ja": "yet, already, just",
+   "ja_en": "yet, already, just",
+   "ms": "yet, already, just"
+  },
+  "experience": {
+   "en": "Experience: ever, the first time, been or gone",
+   "ja": "経験：ever, the first time, been と gone",
+   "ja_en": "Experience: ever, the first time, been and gone",
+   "ms": "Pengalaman: ever, the first time, been atau gone"
+  },
+  "perfect_more": {
+   "en": "have been doing and had done",
+   "ja": "have been doing と had done",
+   "ja_en": "have been doing and had done",
+   "ms": "have been doing dan had done"
+  }
+ },
+ "items": [
+  {
+   "id": "pp-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "pp_ps",
+   "context": "Update to the manager at Kenari Foods",
+   "prompt": "We ___ the contract with the new supplier yesterday.",
+   "options": [
+    {
+     "text": "signed",
+     "meaning": {
+      "en": "signed = past simple; yesterday is a finished time, so no have.",
+      "ja": "signed ＝ 過去形。yesterday は終わった時なので have は使わない。",
+      "ja_en": "signed = past tense. yesterday is a finished time, so have is not used.",
+      "ms": "signed = past simple; yesterday ialah masa yang sudah tamat, jadi tiada have."
+     },
+     "why": {
+      "en": "yesterday names a finished time in the past, so use the past simple.",
+      "ja": "yesterday は過去の終わった時を示すので、過去形を使います。",
+      "ja_en": "yesterday shows a finished time in the past, so use the past tense.",
+      "ms": "yesterday menamakan masa lampau yang sudah tamat, jadi guna past simple."
+     }
+    },
+    {
+     "text": "have signed",
+     "meaning": {
+      "en": "have signed = present perfect; it can't go with a finished time like yesterday.",
+      "ja": "have signed ＝ 現在完了。yesterday のような終わった時とは使えない。",
+      "ja_en": "have signed = present perfect. Can't be used with a finished time like yesterday.",
+      "ms": "have signed = present perfect; tidak boleh dengan masa yang sudah tamat seperti yesterday."
+     },
+     "why": {
+      "en": "The present perfect links the past to now, so it never goes with a finished time like yesterday.",
+      "ja": "現在完了は過去と今をつなぐので、yesterday のような終わった時とは一緒に使いません。",
+      "ja_en": "The present perfect connects past and now, so it isn't used together with a finished time like yesterday.",
+      "ms": "Present perfect menghubungkan masa lampau dengan sekarang, jadi tidak digunakan dengan masa tamat seperti yesterday."
+     }
+    },
+    {
+     "text": "have sign",
+     "meaning": {
+      "en": "have sign = wrong form; after have or has, use the past participle.",
+      "ja": "have sign ＝ 形のまちがい。have/has の後は過去分詞。",
+      "ja_en": "have sign = wrong form. After have/has, past participle.",
+      "ms": "have sign = bentuk salah; selepas have atau has, guna past participle."
+     },
+     "why": {
+      "en": "Have needs a past participle after it (signed, sent), and here the time is finished anyway.",
+      "ja": "have の後には過去分詞（signed, sent）が必要です。しかもここでは時が終わっています。",
+      "ja_en": "After have a past participle (signed, sent) is needed. Moreover, here the time is finished.",
+      "ms": "Have perlu past participle selepasnya (signed, sent), dan di sini masanya sudah tamat."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Past simple for a finished time (yesterday, last week, in 2019, two days ago, when?). Present perfect for up to now, with no finished time: I've lost my badge.",
+    "ja": "終わった時（yesterday, last week, in 2019, two days ago, when?）には過去形。終わった時がなく、今までのことなら現在完了：I've lost my badge。",
+    "ja_en": "Past tense for finished times (yesterday, last week, in 2019, two days ago, when?). If no finished time and up to now, present perfect: I've lost my badge.",
+    "ms": "Past simple untuk masa tamat (yesterday, last week, in 2019, two days ago, when?). Present perfect untuk sehingga kini, tanpa masa tamat: I've lost my badge."
+   }
+  },
+  {
+   "id": "pp-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "since_for",
+   "context": "Self-introduction at a seminar",
+   "prompt": "I ___ at Kenari Foods since 2020.",
+   "options": [
+    {
+     "text": "have worked",
+     "meaning": {
+      "en": "have worked = present perfect; it started in the past and is still true now (since 2020).",
+      "ja": "have worked ＝ 現在完了。過去に始まり、今も続いている（since 2020）。",
+      "ja_en": "have worked = present perfect. Started in the past and still continues now (since 2020).",
+      "ms": "have worked = present perfect; bermula pada masa lampau dan masih benar sekarang (since 2020)."
+     },
+     "why": {
+      "en": "since 2020 reaches up to now, so English uses have + past participle.",
+      "ja": "since 2020 は今まで続いているので、英語では have＋過去分詞を使います。",
+      "ja_en": "since 2020 continues until now, so in English use have + past participle.",
+      "ms": "since 2020 sampai ke sekarang, jadi bahasa Inggeris guna have + past participle."
+     }
+    },
+    {
+     "text": "work",
+     "meaning": {
+      "en": "work = present tense; with since 2020, English needs the present perfect.",
+      "ja": "work ＝ 現在形。since 2020 があると英語では現在完了が必要。",
+      "ja_en": "work = present tense. With since 2020, English needs the present perfect.",
+      "ms": "work = present tense; dengan since 2020, bahasa Inggeris perlu present perfect."
+     },
+     "why": {
+      "en": "Japanese 〜しています covers this, but English uses have + past participle with since 2020.",
+      "ja": "日本語の「〜しています」で言えますが、英語では since 2020 と一緒に have＋過去分詞を使います。",
+      "ja_en": "In Japanese '~shite imasu' works, but in English use have + past participle with since 2020.",
+      "ms": "Bahasa Jepun 〜しています merangkumi ini, tetapi bahasa Inggeris guna have + past participle dengan since 2020."
+     }
+    },
+    {
+     "text": "worked",
+     "meaning": {
+      "en": "worked = past simple; it sounds finished, but since 2020 means it still goes on.",
+      "ja": "worked ＝ 過去形。終わったように聞こえるが、since 2020 は今も続いている。",
+      "ja_en": "worked = past tense. It sounds finished, but since 2020 still continues now.",
+      "ms": "worked = past simple; bunyinya sudah tamat, tetapi since 2020 bermaksud masih berterusan."
+     },
+     "why": {
+      "en": "The past simple would mean it stopped. With since 2020, it hasn't.",
+      "ja": "過去形だと終わったという意味になります。since 2020 があるので、まだ終わっていません。",
+      "ja_en": "With past tense it would mean it ended. Because there is since 2020, it hasn't ended yet.",
+      "ms": "Past simple bermaksud ia sudah berhenti. Dengan since 2020, ia belum berhenti."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Up to now: have + past participle with for (a length: for ten years) or since (a start: since March). Japanese 〜しています is have worked, not work.",
+    "ja": "今まで：have＋過去分詞に for（長さ：for ten years）か since（起点：since March）。日本語の「〜しています」は work ではなく have worked。",
+    "ja_en": "Up to now: have + past participle with for (length: for ten years) or since (start point: since March). Japanese '~shite imasu' is have worked, not work.",
+    "ms": "Sehingga kini: have + past participle dengan for (tempoh: for ten years) atau since (titik mula: since March). 〜しています dalam bahasa Jepun ialah have worked, bukan work."
+   }
+  },
+  {
+   "id": "pp-03",
+   "type": "choose",
+   "band": 2,
+   "topic": "since_for",
+   "context": "Introducing a Japanese colleague at Midori Engineering",
+   "prompt": "Mr Sato ___ in Malaysia for five years now.",
+   "options": [
+    {
+     "text": "has lived",
+     "meaning": {
+      "en": "has lived = present perfect; it started in the past and is still true now (for five years now).",
+      "ja": "has lived ＝ 現在完了。過去に始まり、今も続いている（for five years now）。",
+      "ja_en": "has lived = present perfect. Started in the past and still continues now (for five years now).",
+      "ms": "has lived = present perfect; bermula pada masa lampau dan masih benar sekarang (for five years now)."
+     },
+     "why": {
+      "en": "for five years now reaches up to now, so English uses have + past participle.",
+      "ja": "for five years now は今まで続いているので、英語では have＋過去分詞を使います。",
+      "ja_en": "for five years now continues until now, so in English use have + past participle.",
+      "ms": "for five years now sampai ke sekarang, jadi bahasa Inggeris guna have + past participle."
+     }
+    },
+    {
+     "text": "is living",
+     "meaning": {
+      "en": "is living = present tense; with for five years now, English needs the present perfect.",
+      "ja": "is living ＝ 現在形。for five years now があると英語では現在完了が必要。",
+      "ja_en": "is living = present tense. With for five years now, English needs the present perfect.",
+      "ms": "is living = present tense; dengan for five years now, bahasa Inggeris perlu present perfect."
+     },
+     "why": {
+      "en": "Japanese 〜しています covers this, but English uses have + past participle with for five years now.",
+      "ja": "日本語の「〜しています」で言えますが、英語では for five years now と一緒に have＋過去分詞を使います。",
+      "ja_en": "In Japanese '~shite imasu' works, but in English use have + past participle with for five years now.",
+      "ms": "Bahasa Jepun 〜しています merangkumi ini, tetapi bahasa Inggeris guna have + past participle dengan for five years now."
+     }
+    },
+    {
+     "text": "lived",
+     "meaning": {
+      "en": "lived = past simple; it sounds finished, but for five years now means it still goes on.",
+      "ja": "lived ＝ 過去形。終わったように聞こえるが、for five years now は今も続いている。",
+      "ja_en": "lived = past tense. It sounds finished, but for five years now still continues now.",
+      "ms": "lived = past simple; bunyinya sudah tamat, tetapi for five years now bermaksud masih berterusan."
+     },
+     "why": {
+      "en": "The past simple would mean it stopped. With for five years now, it hasn't.",
+      "ja": "過去形だと終わったという意味になります。for five years now があるので、まだ終わっていません。",
+      "ja_en": "With past tense it would mean it ended. Because there is for five years now, it hasn't ended yet.",
+      "ms": "Past simple bermaksud ia sudah berhenti. Dengan for five years now, ia belum berhenti."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Up to now: have + past participle with for (a length: for ten years) or since (a start: since March). Japanese 〜しています is have worked, not work.",
+    "ja": "今まで：have＋過去分詞に for（長さ：for ten years）か since（起点：since March）。日本語の「〜しています」は work ではなく have worked。",
+    "ja_en": "Up to now: have + past participle with for (length: for ten years) or since (start point: since March). Japanese '~shite imasu' is have worked, not work.",
+    "ms": "Sehingga kini: have + past participle dengan for (tempoh: for ten years) atau since (titik mula: since March). 〜しています dalam bahasa Jepun ialah have worked, bukan work."
+   }
+  },
+  {
+   "id": "pp-04",
+   "type": "choose",
+   "band": 2,
+   "topic": "yet_already",
+   "context": "Checking on a report at Aozora Electronics",
+   "prompt": "Have you finished the sales report ___?",
+   "options": [
+    {
+     "text": "yet",
+     "meaning": {
+      "en": "yet = up to now, at the end of questions and negatives: Have you finished yet?",
+      "ja": "yet ＝ 今までに（疑問文・否定文の最後）：Have you finished yet?",
+      "ja_en": "yet = up to now (end of questions and negatives): Have you finished yet?",
+      "ms": "yet = sehingga kini, di hujung soalan dan ayat negatif: Have you finished yet?"
+     },
+     "why": {
+      "en": "Yet asks 'up to now?' and sits at the end of the question.",
+      "ja": "yet は「もう〜したか」と聞き、疑問文の最後に置きます。",
+      "ja_en": "yet asks 'have you done it already?' and goes at the end of the question.",
+      "ms": "Yet bertanya 'sehingga kini?' dan diletakkan di hujung soalan."
+     }
+    },
+    {
+     "text": "still",
+     "meaning": {
+      "en": "still = something continues; it goes before the verb, not at the end of this question.",
+      "ja": "still ＝ まだ続いている。動詞の前に置き、この疑問文の最後には置かない。",
+      "ja_en": "still = still continuing. Put before the verb, not at the end of this question.",
+      "ms": "still = sesuatu masih berterusan; diletakkan sebelum kata kerja, bukan di hujung soalan ini."
+     },
+     "why": {
+      "en": "Still means it is continuing. To ask 'up to now?', use yet.",
+      "ja": "still は「まだ続いている」という意味です。「もう〜したか」と聞くなら yet です。",
+      "ja_en": "still means 'still continuing'. To ask 'have you done it already?', yet.",
+      "ms": "Still bermaksud masih berterusan. Untuk bertanya 'sehingga kini?', guna yet."
+     }
+    },
+    {
+     "text": "ago",
+     "meaning": {
+      "en": "ago = after a length of time, with the past simple: two days ago.",
+      "ja": "ago ＝ 期間の後につけ、過去形と使う：two days ago。",
+      "ja_en": "ago = attached after a period, used with past tense: two days ago.",
+      "ms": "ago = selepas tempoh masa, dengan past simple: two days ago."
+     },
+     "why": {
+      "en": "Ago needs a length of time before it (two days ago) and goes with the past simple.",
+      "ja": "ago の前には期間（two days ago）が必要で、過去形と使います。",
+      "ja_en": "ago needs a period before it (two days ago) and is used with past tense.",
+      "ms": "Ago perlu tempoh masa sebelumnya (two days ago) dan digunakan dengan past simple."
+     }
+    }
+   ],
+   "rule": {
+    "en": "yet at the end of questions and negatives (Have you finished yet? He hasn't replied yet); already and just in positives, before the participle (I've just seen it).",
+    "ja": "yet は疑問文・否定文の最後（Have you finished yet? He hasn't replied yet）、already と just は肯定文で過去分詞の前（I've just seen it）。",
+    "ja_en": "yet at the end of questions and negatives (Have you finished yet? He hasn't replied yet), already and just in positives before the past participle (I've just seen it).",
+    "ms": "yet di hujung soalan dan ayat negatif (Have you finished yet? He hasn't replied yet); already dan just dalam ayat positif, sebelum participle (I've just seen it)."
+   }
+  },
+  {
+   "id": "pp-05",
+   "type": "choose",
+   "band": 2,
+   "topic": "pp_ps",
+   "context": "Call with a client at Hoshizora Trading",
+   "prompt": "When ___ the samples?",
+   "options": [
+    {
+     "text": "did you send",
+     "meaning": {
+      "en": "did you send = past simple; a question with when asks about a finished time.",
+      "ja": "did you send ＝ 過去形。when の疑問文は終わった時を聞く。",
+      "ja_en": "did you send = past tense. A when question asks about a finished time.",
+      "ms": "did you send = past simple; soalan dengan when bertanya tentang masa yang sudah tamat."
+     },
+     "why": {
+      "en": "When asks for a point in the past, so use did + base verb.",
+      "ja": "when は過去の一時点を聞くので、did＋原形を使います。",
+      "ja_en": "when asks about one point in the past, so use did + base form.",
+      "ms": "When bertanya tentang satu titik pada masa lampau, jadi guna did + kata kerja dasar."
+     }
+    },
+    {
+     "text": "have you sent",
+     "meaning": {
+      "en": "have you sent = present perfect; when asks for a time, so it needs the past simple.",
+      "ja": "have you sent ＝ 現在完了。when は時を聞くので過去形が必要。",
+      "ja_en": "have you sent = present perfect. when asks the time, so past tense is needed.",
+      "ms": "have you sent = present perfect; when bertanya masa, jadi perlu past simple."
+     },
+     "why": {
+      "en": "When and the present perfect don't go together: the answer is a finished time.",
+      "ja": "when と現在完了は一緒に使いません。答えが終わった時だからです。",
+      "ja_en": "when and present perfect aren't used together, because the answer is a finished time.",
+      "ms": "When dan present perfect tidak digunakan bersama: jawapannya masa yang sudah tamat."
+     }
+    },
+    {
+     "text": "you sent",
+     "meaning": {
+      "en": "you sent = statement order; a question needs did before the subject.",
+      "ja": "you sent ＝ 平叙文の語順。疑問文では主語の前に did が必要。",
+      "ja_en": "you sent = statement word order. In a question did is needed before the subject.",
+      "ms": "you sent = susunan ayat penyata; soalan perlu did sebelum subjek."
+     },
+     "why": {
+      "en": "In a past question, put did before the subject: When did you send...?",
+      "ja": "過去の疑問文では主語の前に did を置きます：When did you send...?",
+      "ja_en": "In a past question put did before the subject: When did you send...?",
+      "ms": "Dalam soalan lampau, letak did sebelum subjek: When did you send...?"
+     }
+    }
+   ],
+   "rule": {
+    "en": "Past simple for a finished time (yesterday, last week, in 2019, two days ago, when?). Present perfect for up to now, with no finished time: I've lost my badge.",
+    "ja": "終わった時（yesterday, last week, in 2019, two days ago, when?）には過去形。終わった時がなく、今までのことなら現在完了：I've lost my badge。",
+    "ja_en": "Past tense for finished times (yesterday, last week, in 2019, two days ago, when?). If no finished time and up to now, present perfect: I've lost my badge.",
+    "ms": "Past simple untuk masa tamat (yesterday, last week, in 2019, two days ago, when?). Present perfect untuk sehingga kini, tanpa masa tamat: I've lost my badge."
+   }
+  },
+  {
+   "id": "pp-06",
+   "type": "choose",
+   "band": 2,
+   "topic": "since_for",
+   "context": "Talking about the office at Mutiara Digital",
+   "prompt": "We moved to this office two years ___.",
+   "options": [
+    {
+     "text": "ago",
+     "meaning": {
+      "en": "ago = back from now, after a length of time, with the past simple: two years ago.",
+      "ja": "ago ＝ 今からさかのぼって。期間の後につけ、過去形と使う：two years ago。",
+      "ja_en": "ago = going back from now. After a period, with past tense: two years ago.",
+      "ms": "ago = ke belakang dari sekarang, selepas tempoh masa, dengan past simple: two years ago."
+     },
+     "why": {
+      "en": "The verb is past simple (moved) and the time counts back from now, so use ago.",
+      "ja": "動詞は過去形（moved）で、今から数えた時なので ago を使います。",
+      "ja_en": "The verb is past tense (moved) and the time is counted from now, so use ago.",
+      "ms": "Kata kerja ialah past simple (moved) dan masa dikira ke belakang dari sekarang, jadi guna ago."
+     }
+    },
+    {
+     "text": "since",
+     "meaning": {
+      "en": "since = from a starting point until now; it goes before the time: since 2024.",
+      "ja": "since ＝ 起点から今まで。時の前に置く：since 2024。",
+      "ja_en": "since = from a starting point until now. Put before the time: since 2024.",
+      "ms": "since = dari titik mula hingga sekarang; diletakkan sebelum masa: since 2024."
+     },
+     "why": {
+      "en": "Since goes before a starting point and needs the present perfect.",
+      "ja": "since は起点の前に置き、現在完了と使います。",
+      "ja_en": "since goes before a starting point and is used with present perfect.",
+      "ms": "Since diletakkan sebelum titik mula dan perlu present perfect."
+     }
+    },
+    {
+     "text": "for",
+     "meaning": {
+      "en": "for = a length of time, before it: for two years.",
+      "ja": "for ＝ 期間。期間の前に置く：for two years。",
+      "ja_en": "for = a period. Put before the period: for two years.",
+      "ms": "for = tempoh masa, diletakkan sebelumnya: for two years."
+     },
+     "why": {
+      "en": "For goes before the length of time, not after it.",
+      "ja": "for は期間の後ではなく前に置きます。",
+      "ja_en": "for goes before a period, not after.",
+      "ms": "For diletakkan sebelum tempoh masa, bukan selepasnya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Up to now: have + past participle with for (a length: for ten years) or since (a start: since March). Japanese 〜しています is have worked, not work.",
+    "ja": "今まで：have＋過去分詞に for（長さ：for ten years）か since（起点：since March）。日本語の「〜しています」は work ではなく have worked。",
+    "ja_en": "Up to now: have + past participle with for (length: for ten years) or since (start point: since March). Japanese '~shite imasu' is have worked, not work.",
+    "ms": "Sehingga kini: have + past participle dengan for (tempoh: for ten years) atau since (titik mula: since March). 〜しています dalam bahasa Jepun ialah have worked, bukan work."
+   }
+  },
+  {
+   "id": "pp-07",
+   "type": "choose",
+   "band": 2,
+   "topic": "since_for",
+   "context": "Asking about a colleague at Tsubame Components",
+   "prompt": "I ___ Ms Tan since last week. Is she on leave?",
+   "options": [
+    {
+     "text": "haven't seen",
+     "meaning": {
+      "en": "haven't seen = present perfect; it started in the past and is still true now (since last week).",
+      "ja": "haven't seen ＝ 現在完了。過去に始まり、今も続いている（since last week）。",
+      "ja_en": "haven't seen = present perfect. Started in the past and still continues now (since last week).",
+      "ms": "haven't seen = present perfect; bermula pada masa lampau dan masih benar sekarang (since last week)."
+     },
+     "why": {
+      "en": "since last week reaches up to now, so English uses have + past participle.",
+      "ja": "since last week は今まで続いているので、英語では have＋過去分詞を使います。",
+      "ja_en": "since last week continues until now, so in English use have + past participle.",
+      "ms": "since last week sampai ke sekarang, jadi bahasa Inggeris guna have + past participle."
+     }
+    },
+    {
+     "text": "am not seeing",
+     "meaning": {
+      "en": "am not seeing = present tense; with since last week, English needs the present perfect.",
+      "ja": "am not seeing ＝ 現在形。since last week があると英語では現在完了が必要。",
+      "ja_en": "am not seeing = present tense. With since last week, English needs the present perfect.",
+      "ms": "am not seeing = present tense; dengan since last week, bahasa Inggeris perlu present perfect."
+     },
+     "why": {
+      "en": "Japanese 〜しています covers this, but English uses have + past participle with since last week.",
+      "ja": "日本語の「〜しています」で言えますが、英語では since last week と一緒に have＋過去分詞を使います。",
+      "ja_en": "In Japanese '~shite imasu' works, but in English use have + past participle with since last week.",
+      "ms": "Bahasa Jepun 〜しています merangkumi ini, tetapi bahasa Inggeris guna have + past participle dengan since last week."
+     }
+    },
+    {
+     "text": "didn't see",
+     "meaning": {
+      "en": "didn't see = past simple; it sounds finished, but since last week means it still goes on.",
+      "ja": "didn't see ＝ 過去形。終わったように聞こえるが、since last week は今も続いている。",
+      "ja_en": "didn't see = past tense. It sounds finished, but since last week still continues now.",
+      "ms": "didn't see = past simple; bunyinya sudah tamat, tetapi since last week bermaksud masih berterusan."
+     },
+     "why": {
+      "en": "The past simple would mean it stopped. With since last week, it hasn't.",
+      "ja": "過去形だと終わったという意味になります。since last week があるので、まだ終わっていません。",
+      "ja_en": "With past tense it would mean it ended. Because there is since last week, it hasn't ended yet.",
+      "ms": "Past simple bermaksud ia sudah berhenti. Dengan since last week, ia belum berhenti."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Up to now: have + past participle with for (a length: for ten years) or since (a start: since March). Japanese 〜しています is have worked, not work.",
+    "ja": "今まで：have＋過去分詞に for（長さ：for ten years）か since（起点：since March）。日本語の「〜しています」は work ではなく have worked。",
+    "ja_en": "Up to now: have + past participle with for (length: for ten years) or since (start point: since March). Japanese '~shite imasu' is have worked, not work.",
+    "ms": "Sehingga kini: have + past participle dengan for (tempoh: for ten years) atau since (titik mula: since March). 〜しています dalam bahasa Jepun ialah have worked, bukan work."
+   }
+  },
+  {
+   "id": "pp-08",
+   "type": "choose",
+   "band": 2,
+   "topic": "since_for",
+   "context": "Long service award at Seri Mas Logistics",
+   "prompt": "Puan Aminah has worked here ___ ten years.",
+   "options": [
+    {
+     "text": "for",
+     "meaning": {
+      "en": "for = a length of time: for ten years, for three months.",
+      "ja": "for ＝ 期間の長さ：for ten years, for three months。",
+      "ja_en": "for = length of period: for ten years, for three months.",
+      "ms": "for = tempoh masa: for ten years, for three months."
+     },
+     "why": {
+      "en": "ten years is a length of time, so use for.",
+      "ja": "ten years は期間の長さなので、for を使います。",
+      "ja_en": "ten years is a length of a period, so use for.",
+      "ms": "ten years ialah tempoh masa, jadi guna for."
+     }
+    },
+    {
+     "text": "since",
+     "meaning": {
+      "en": "since = a starting point (since March), not a length of time like ten years.",
+      "ja": "since ＝ 起点（since March）。ten years のような期間の長さには使わない。",
+      "ja_en": "since = a starting point (since March). Not used for a length like ten years.",
+      "ms": "since = titik mula (since March), bukan tempoh masa seperti ten years."
+     },
+     "why": {
+      "en": "ten years is how long, not when it started, so since doesn't fit.",
+      "ja": "ten years は「どれくらいの長さ」で「いつ始まったか」ではないので、since は合いません。",
+      "ja_en": "ten years is 'how long', not 'when it started', so since doesn't fit.",
+      "ms": "ten years ialah berapa lama, bukan bila bermula, jadi since tidak sesuai."
+     }
+    },
+    {
+     "text": "ago",
+     "meaning": {
+      "en": "ago = back from now, with the past simple; not with has worked.",
+      "ja": "ago ＝ 今からさかのぼって。過去形と使い、has worked とは使わない。",
+      "ja_en": "ago = going back from now. Used with past tense, not with has worked.",
+      "ms": "ago = ke belakang dari sekarang, dengan past simple; bukan dengan has worked."
+     },
+     "why": {
+      "en": "Ago goes after the time and with the past simple, so it can't follow has worked here.",
+      "ja": "ago は時の後に置き過去形と使うので、ここで has worked と一緒には使えません。",
+      "ja_en": "ago goes after the time and is used with past tense, so it can't be used with has worked here.",
+      "ms": "Ago diletakkan selepas masa dan dengan past simple, jadi tidak boleh selepas has worked di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Up to now: have + past participle with for (a length: for ten years) or since (a start: since March). Japanese 〜しています is have worked, not work.",
+    "ja": "今まで：have＋過去分詞に for（長さ：for ten years）か since（起点：since March）。日本語の「〜しています」は work ではなく have worked。",
+    "ja_en": "Up to now: have + past participle with for (length: for ten years) or since (start point: since March). Japanese '~shite imasu' is have worked, not work.",
+    "ms": "Sehingga kini: have + past participle dengan for (tempoh: for ten years) atau since (titik mula: since March). 〜しています dalam bahasa Jepun ialah have worked, bukan work."
+   }
+  },
+  {
+   "id": "pp-09",
+   "type": "choose",
+   "band": 2,
+   "topic": "since_for",
+   "context": "Introducing a new team member at Kenari Foods",
+   "prompt": "Encik Hafiz has worked in our team ___ March.",
+   "options": [
+    {
+     "text": "since",
+     "meaning": {
+      "en": "since = a starting point: since March, since 2020.",
+      "ja": "since ＝ 起点：since March, since 2020。",
+      "ja_en": "since = a starting point: since March, since 2020.",
+      "ms": "since = titik mula: since March, since 2020."
+     },
+     "why": {
+      "en": "March is when it started, so use since.",
+      "ja": "March は始まった時点なので、since を使います。",
+      "ja_en": "March is when it started, so use since.",
+      "ms": "March ialah bila ia bermula, jadi guna since."
+     }
+    },
+    {
+     "text": "for",
+     "meaning": {
+      "en": "for = a length of time (for two months); March is a starting point.",
+      "ja": "for ＝ 期間の長さ（for two months）。March は起点。",
+      "ja_en": "for = length of period (for two months). March is a starting point.",
+      "ms": "for = tempoh masa (for two months); March ialah titik mula."
+     },
+     "why": {
+      "en": "March says when it began, not how long, so use since.",
+      "ja": "March は長さではなく始まった時を示すので、since を使います。",
+      "ja_en": "March shows when it started, not the length, so use since.",
+      "ms": "March menunjukkan bila ia bermula, bukan berapa lama, jadi guna since."
+     }
+    },
+    {
+     "text": "ago",
+     "meaning": {
+      "en": "ago = after a length of time, with the past simple: three months ago.",
+      "ja": "ago ＝ 期間の後につけ、過去形と使う：three months ago。",
+      "ja_en": "ago = after a period, with past tense: three months ago.",
+      "ms": "ago = selepas tempoh masa, dengan past simple: three months ago."
+     },
+     "why": {
+      "en": "Ago can't follow a month name and doesn't go with has worked.",
+      "ja": "ago は月の名前の後には置けず、has worked とも使いません。",
+      "ja_en": "ago can't be put after a month name and isn't used with has worked.",
+      "ms": "Ago tidak boleh selepas nama bulan dan tidak sesuai dengan has worked."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Up to now: have + past participle with for (a length: for ten years) or since (a start: since March). Japanese 〜しています is have worked, not work.",
+    "ja": "今まで：have＋過去分詞に for（長さ：for ten years）か since（起点：since March）。日本語の「〜しています」は work ではなく have worked。",
+    "ja_en": "Up to now: have + past participle with for (length: for ten years) or since (start point: since March). Japanese '~shite imasu' is have worked, not work.",
+    "ms": "Sehingga kini: have + past participle dengan for (tempoh: for ten years) atau since (titik mula: since March). 〜しています dalam bahasa Jepun ialah have worked, bukan work."
+   }
+  },
+  {
+   "id": "pp-10",
+   "type": "choose",
+   "band": 2,
+   "topic": "pp_ps",
+   "context": "Monthly sales meeting at Aozora Electronics",
+   "prompt": "Last month we ___ 500 units of the new model.",
+   "options": [
+    {
+     "text": "sold",
+     "meaning": {
+      "en": "sold = past simple; last month is a finished time, so no have.",
+      "ja": "sold ＝ 過去形。last month は終わった時なので have は使わない。",
+      "ja_en": "sold = past tense. last month is a finished time, so have is not used.",
+      "ms": "sold = past simple; last month ialah masa yang sudah tamat, jadi tiada have."
+     },
+     "why": {
+      "en": "last month names a finished time in the past, so use the past simple.",
+      "ja": "last month は過去の終わった時を示すので、過去形を使います。",
+      "ja_en": "last month shows a finished time in the past, so use the past tense.",
+      "ms": "last month menamakan masa lampau yang sudah tamat, jadi guna past simple."
+     }
+    },
+    {
+     "text": "have sold",
+     "meaning": {
+      "en": "have sold = present perfect; it can't go with a finished time like last month.",
+      "ja": "have sold ＝ 現在完了。last month のような終わった時とは使えない。",
+      "ja_en": "have sold = present perfect. Can't be used with a finished time like last month.",
+      "ms": "have sold = present perfect; tidak boleh dengan masa yang sudah tamat seperti last month."
+     },
+     "why": {
+      "en": "The present perfect links the past to now, so it never goes with a finished time like last month.",
+      "ja": "現在完了は過去と今をつなぐので、last month のような終わった時とは一緒に使いません。",
+      "ja_en": "The present perfect connects past and now, so it isn't used together with a finished time like last month.",
+      "ms": "Present perfect menghubungkan masa lampau dengan sekarang, jadi tidak digunakan dengan masa tamat seperti last month."
+     }
+    },
+    {
+     "text": "sell",
+     "meaning": {
+      "en": "sell = present tense; last month is in the past, so use the past simple.",
+      "ja": "sell ＝ 現在形。last month は過去なので過去形を使う。",
+      "ja_en": "sell = present tense. last month is past, so use past tense.",
+      "ms": "sell = present tense; last month ialah masa lampau, jadi guna past simple."
+     },
+     "why": {
+      "en": "last month is a past time, so the verb must be past too.",
+      "ja": "last month は過去の時なので、動詞も過去形にします。",
+      "ja_en": "last month is a past time, so make the verb past too.",
+      "ms": "last month ialah masa lampau, jadi kata kerja juga mesti lampau."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Past simple for a finished time (yesterday, last week, in 2019, two days ago, when?). Present perfect for up to now, with no finished time: I've lost my badge.",
+    "ja": "終わった時（yesterday, last week, in 2019, two days ago, when?）には過去形。終わった時がなく、今までのことなら現在完了：I've lost my badge。",
+    "ja_en": "Past tense for finished times (yesterday, last week, in 2019, two days ago, when?). If no finished time and up to now, present perfect: I've lost my badge.",
+    "ms": "Past simple untuk masa tamat (yesterday, last week, in 2019, two days ago, when?). Present perfect untuk sehingga kini, tanpa masa tamat: I've lost my badge."
+   }
+  },
+  {
+   "id": "pp-11",
+   "type": "fix",
+   "band": 2,
+   "topic": "pp_ps",
+   "context": "Message to a colleague at Midori Engineering",
+   "sentence": "I [have finished] the slides an hour ago.",
+   "options": [
+    {
+     "text": "finished",
+     "meaning": {
+      "en": "finished = past simple; an hour ago is a finished time, so no have.",
+      "ja": "finished ＝ 過去形。an hour ago は終わった時なので have は使わない。",
+      "ja_en": "finished = past tense. an hour ago is a finished time, so have is not used.",
+      "ms": "finished = past simple; an hour ago ialah masa yang sudah tamat, jadi tiada have."
+     },
+     "why": {
+      "en": "an hour ago names a finished time in the past, so use the past simple.",
+      "ja": "an hour ago は過去の終わった時を示すので、過去形を使います。",
+      "ja_en": "an hour ago shows a finished time in the past, so use the past tense.",
+      "ms": "an hour ago menamakan masa lampau yang sudah tamat, jadi guna past simple."
+     }
+    },
+    {
+     "text": "have finish",
+     "meaning": {
+      "en": "have finish = wrong form; after have or has, use the past participle.",
+      "ja": "have finish ＝ 形のまちがい。have/has の後は過去分詞。",
+      "ja_en": "have finish = wrong form. After have/has, past participle.",
+      "ms": "have finish = bentuk salah; selepas have atau has, guna past participle."
+     },
+     "why": {
+      "en": "Have needs a past participle after it (signed, sent), and here the time is finished anyway.",
+      "ja": "have の後には過去分詞（signed, sent）が必要です。しかもここでは時が終わっています。",
+      "ja_en": "After have a past participle (signed, sent) is needed. Moreover, here the time is finished.",
+      "ms": "Have perlu past participle selepasnya (signed, sent), dan di sini masanya sudah tamat."
+     }
+    },
+    {
+     "text": "finish",
+     "meaning": {
+      "en": "finish = present tense; an hour ago is in the past, so use the past simple.",
+      "ja": "finish ＝ 現在形。an hour ago は過去なので過去形を使う。",
+      "ja_en": "finish = present tense. an hour ago is past, so use past tense.",
+      "ms": "finish = present tense; an hour ago ialah masa lampau, jadi guna past simple."
+     },
+     "why": {
+      "en": "an hour ago is a past time, so the verb must be past too.",
+      "ja": "an hour ago は過去の時なので、動詞も過去形にします。",
+      "ja_en": "an hour ago is a past time, so make the verb past too.",
+      "ms": "an hour ago ialah masa lampau, jadi kata kerja juga mesti lampau."
+     }
+    }
+   ],
+   "corrected": "I finished the slides an hour ago.",
+   "rule": {
+    "en": "Past simple for a finished time (yesterday, last week, in 2019, two days ago, when?). Present perfect for up to now, with no finished time: I've lost my badge.",
+    "ja": "終わった時（yesterday, last week, in 2019, two days ago, when?）には過去形。終わった時がなく、今までのことなら現在完了：I've lost my badge。",
+    "ja_en": "Past tense for finished times (yesterday, last week, in 2019, two days ago, when?). If no finished time and up to now, present perfect: I've lost my badge.",
+    "ms": "Past simple untuk masa tamat (yesterday, last week, in 2019, two days ago, when?). Present perfect untuk sehingga kini, tanpa masa tamat: I've lost my badge."
+   }
+  },
+  {
+   "id": "pp-12",
+   "type": "fix",
+   "band": 2,
+   "topic": "since_for",
+   "context": "Introducing a business partner",
+   "sentence": "We [know] each other since university.",
+   "options": [
+    {
+     "text": "have known",
+     "meaning": {
+      "en": "have known = present perfect; it started in the past and is still true now (since university).",
+      "ja": "have known ＝ 現在完了。過去に始まり、今も続いている（since university）。",
+      "ja_en": "have known = present perfect. Started in the past and still continues now (since university).",
+      "ms": "have known = present perfect; bermula pada masa lampau dan masih benar sekarang (since university)."
+     },
+     "why": {
+      "en": "since university reaches up to now, so English uses have + past participle.",
+      "ja": "since university は今まで続いているので、英語では have＋過去分詞を使います。",
+      "ja_en": "since university continues until now, so in English use have + past participle.",
+      "ms": "since university sampai ke sekarang, jadi bahasa Inggeris guna have + past participle."
+     }
+    },
+    {
+     "text": "knew",
+     "meaning": {
+      "en": "knew = past simple; it sounds finished, but since university means it still goes on.",
+      "ja": "knew ＝ 過去形。終わったように聞こえるが、since university は今も続いている。",
+      "ja_en": "knew = past tense. It sounds finished, but since university still continues now.",
+      "ms": "knew = past simple; bunyinya sudah tamat, tetapi since university bermaksud masih berterusan."
+     },
+     "why": {
+      "en": "The past simple would mean it stopped. With since university, it hasn't.",
+      "ja": "過去形だと終わったという意味になります。since university があるので、まだ終わっていません。",
+      "ja_en": "With past tense it would mean it ended. Because there is since university, it hasn't ended yet.",
+      "ms": "Past simple bermaksud ia sudah berhenti. Dengan since university, ia belum berhenti."
+     }
+    },
+    {
+     "text": "are knowing",
+     "meaning": {
+      "en": "are knowing = continuous; know is a state verb and isn't used in the -ing form.",
+      "ja": "are knowing ＝ 進行形。know は状態動詞で -ing 形にしない。",
+      "ja_en": "are knowing = progressive. know is a stative verb and isn't made -ing.",
+      "ms": "are knowing = bentuk berterusan; know ialah kata kerja keadaan dan tidak digunakan dalam bentuk -ing."
+     },
+     "why": {
+      "en": "Japanese says 知っています, but English know has no -ing form. Up to now: have known.",
+      "ja": "日本語では「知っています」と言いますが、英語の know は -ing にしません。今までなら have known です。",
+      "ja_en": "In Japanese 'shitte imasu', but English know isn't -ing. Up to now, have known.",
+      "ms": "Bahasa Jepun sebut 知っています, tetapi know dalam bahasa Inggeris tiada bentuk -ing. Sehingga kini: have known."
+     }
+    }
+   ],
+   "corrected": "We have known each other since university.",
+   "rule": {
+    "en": "Up to now: have + past participle with for (a length: for ten years) or since (a start: since March). Japanese 〜しています is have worked, not work.",
+    "ja": "今まで：have＋過去分詞に for（長さ：for ten years）か since（起点：since March）。日本語の「〜しています」は work ではなく have worked。",
+    "ja_en": "Up to now: have + past participle with for (length: for ten years) or since (start point: since March). Japanese '~shite imasu' is have worked, not work.",
+    "ms": "Sehingga kini: have + past participle dengan for (tempoh: for ten years) atau since (titik mula: since March). 〜しています dalam bahasa Jepun ialah have worked, bukan work."
+   }
+  },
+  {
+   "id": "pp-13",
+   "type": "fix",
+   "band": 2,
+   "topic": "since_for",
+   "context": "Team news at Hoshizora Trading",
+   "sentence": "She has been our manager [since] three years.",
+   "options": [
+    {
+     "text": "for",
+     "meaning": {
+      "en": "for = a length of time: for ten years, for three months.",
+      "ja": "for ＝ 期間の長さ：for ten years, for three months。",
+      "ja_en": "for = length of period: for ten years, for three months.",
+      "ms": "for = tempoh masa: for ten years, for three months."
+     },
+     "why": {
+      "en": "three years is a length of time, so use for.",
+      "ja": "three years は期間の長さなので、for を使います。",
+      "ja_en": "three years is a length of a period, so use for.",
+      "ms": "three years ialah tempoh masa, jadi guna for."
+     }
+    },
+    {
+     "text": "ago",
+     "meaning": {
+      "en": "ago = back from now, with the past simple; not with has worked.",
+      "ja": "ago ＝ 今からさかのぼって。過去形と使い、has worked とは使わない。",
+      "ja_en": "ago = going back from now. Used with past tense, not with has worked.",
+      "ms": "ago = ke belakang dari sekarang, dengan past simple; bukan dengan has worked."
+     },
+     "why": {
+      "en": "Ago goes after the time and with the past simple, so it can't follow has worked here.",
+      "ja": "ago は時の後に置き過去形と使うので、ここで has worked と一緒には使えません。",
+      "ja_en": "ago goes after the time and is used with past tense, so it can't be used with has worked here.",
+      "ms": "Ago diletakkan selepas masa dan dengan past simple, jadi tidak boleh selepas has worked di sini."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = not for a length of time up to now; use for.",
+      "ja": "in ＝ 今までの期間の長さには使わない。for を使う。",
+      "ja_en": "in = not used for a length up to now. Use for.",
+      "ms": "in = bukan untuk tempoh masa sehingga kini; guna for."
+     },
+     "why": {
+      "en": "For a length of time up to now, English uses for: for three years.",
+      "ja": "今までの期間の長さには、英語では for を使います：for three years。",
+      "ja_en": "For the length of a period up to now, in English use for: for three years.",
+      "ms": "Untuk tempoh masa sehingga kini, bahasa Inggeris guna for: for three years."
+     }
+    }
+   ],
+   "corrected": "She has been our manager for three years.",
+   "rule": {
+    "en": "Up to now: have + past participle with for (a length: for ten years) or since (a start: since March). Japanese 〜しています is have worked, not work.",
+    "ja": "今まで：have＋過去分詞に for（長さ：for ten years）か since（起点：since March）。日本語の「〜しています」は work ではなく have worked。",
+    "ja_en": "Up to now: have + past participle with for (length: for ten years) or since (start point: since March). Japanese '~shite imasu' is have worked, not work.",
+    "ms": "Sehingga kini: have + past participle dengan for (tempoh: for ten years) atau since (titik mula: since March). 〜しています dalam bahasa Jepun ialah have worked, bukan work."
+   }
+  },
+  {
+   "id": "pp-14",
+   "type": "build",
+   "band": 2,
+   "topic": "since_for",
+   "context": "Self-introduction at Tsubame Components",
+   "target": "I have worked here since 2021.",
+   "distractors": [
+    "work"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Up to now: have + past participle with for (a length: for ten years) or since (a start: since March). Japanese 〜しています is have worked, not work.",
+    "ja": "今まで：have＋過去分詞に for（長さ：for ten years）か since（起点：since March）。日本語の「〜しています」は work ではなく have worked。",
+    "ja_en": "Up to now: have + past participle with for (length: for ten years) or since (start point: since March). Japanese '~shite imasu' is have worked, not work.",
+    "ms": "Sehingga kini: have + past participle dengan for (tempoh: for ten years) atau since (titik mula: since March). 〜しています dalam bahasa Jepun ialah have worked, bukan work."
+   }
+  },
+  {
+   "id": "pp-15",
+   "type": "build",
+   "band": 2,
+   "topic": "pp_ps",
+   "context": "Update to the manager at Kenari Foods",
+   "target": "We signed the contract last Friday.",
+   "distractors": [
+    "have"
+   ],
+   "direction": "back",
+   "rule": {
+    "en": "Past simple for a finished time (yesterday, last week, in 2019, two days ago, when?). Present perfect for up to now, with no finished time: I've lost my badge.",
+    "ja": "終わった時（yesterday, last week, in 2019, two days ago, when?）には過去形。終わった時がなく、今までのことなら現在完了：I've lost my badge。",
+    "ja_en": "Past tense for finished times (yesterday, last week, in 2019, two days ago, when?). If no finished time and up to now, present perfect: I've lost my badge.",
+    "ms": "Past simple untuk masa tamat (yesterday, last week, in 2019, two days ago, when?). Present perfect untuk sehingga kini, tanpa masa tamat: I've lost my badge."
+   }
+  },
+  {
+   "id": "pp-16",
+   "type": "choose",
+   "band": 3,
+   "topic": "pp_ps",
+   "context": "Mid-year review at Mutiara Digital",
+   "prompt": "Our online sales ___ by 20% so far this year.",
+   "options": [
+    {
+     "text": "have grown",
+     "meaning": {
+      "en": "have grown = present perfect; so far this year is a period that isn't finished yet.",
+      "ja": "have grown ＝ 現在完了。so far this year はまだ終わっていない期間。",
+      "ja_en": "have grown = present perfect. so far this year is a period that hasn't finished yet.",
+      "ms": "have grown = present perfect; so far this year ialah tempoh yang belum tamat."
+     },
+     "why": {
+      "en": "so far this year runs up to now, so use the present perfect.",
+      "ja": "so far this year は今まで続く期間なので、現在完了を使います。",
+      "ja_en": "so far this year is a period continuing until now, so use present perfect.",
+      "ms": "so far this year berterusan sehingga kini, jadi guna present perfect."
+     }
+    },
+    {
+     "text": "grew",
+     "meaning": {
+      "en": "grew = past simple; so far this year isn't over, so use the present perfect.",
+      "ja": "grew ＝ 過去形。so far this year はまだ終わっていないので現在完了。",
+      "ja_en": "grew = past tense. so far this year hasn't ended yet, so present perfect.",
+      "ms": "grew = past simple; so far this year belum tamat, jadi guna present perfect."
+     },
+     "why": {
+      "en": "The past simple needs a finished time. so far this year is still going on.",
+      "ja": "過去形には終わった時が必要です。so far this year はまだ続いています。",
+      "ja_en": "Past tense needs a finished time. so far this year is still continuing.",
+      "ms": "Past simple perlu masa yang sudah tamat. so far this year masih berterusan."
+     }
+    },
+    {
+     "text": "are growing",
+     "meaning": {
+      "en": "are growing = present tense; with so far this year, English needs the present perfect.",
+      "ja": "are growing ＝ 現在形。so far this year があると英語では現在完了が必要。",
+      "ja_en": "are growing = present tense. With so far this year, English needs the present perfect.",
+      "ms": "are growing = present tense; dengan so far this year, bahasa Inggeris perlu present perfect."
+     },
+     "why": {
+      "en": "Japanese 〜しています covers this, but English uses have + past participle with so far this year.",
+      "ja": "日本語の「〜しています」で言えますが、英語では so far this year と一緒に have＋過去分詞を使います。",
+      "ja_en": "In Japanese '~shite imasu' works, but in English use have + past participle with so far this year.",
+      "ms": "Bahasa Jepun 〜しています merangkumi ini, tetapi bahasa Inggeris guna have + past participle dengan so far this year."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Past simple for a finished time (yesterday, last week, in 2019, two days ago, when?). Present perfect for up to now, with no finished time: I've lost my badge.",
+    "ja": "終わった時（yesterday, last week, in 2019, two days ago, when?）には過去形。終わった時がなく、今までのことなら現在完了：I've lost my badge。",
+    "ja_en": "Past tense for finished times (yesterday, last week, in 2019, two days ago, when?). If no finished time and up to now, present perfect: I've lost my badge.",
+    "ms": "Past simple untuk masa tamat (yesterday, last week, in 2019, two days ago, when?). Present perfect untuk sehingga kini, tanpa masa tamat: I've lost my badge."
+   }
+  },
+  {
+   "id": "pp-17",
+   "type": "choose",
+   "band": 3,
+   "topic": "experience",
+   "context": "Business trip with a colleague",
+   "prompt": "This is the first time I ___ to Tokyo.",
+   "options": [
+    {
+     "text": "have been",
+     "meaning": {
+      "en": "have been = present perfect; after This is the first time, English uses it.",
+      "ja": "have been ＝ 現在完了。This is the first time の後には現在完了を使う。",
+      "ja_en": "have been = present perfect. After This is the first time, use present perfect.",
+      "ms": "have been = present perfect; selepas This is the first time, bahasa Inggeris menggunakannya."
+     },
+     "why": {
+      "en": "'This is the first time' counts experience up to now, so use have been.",
+      "ja": "This is the first time は今までの経験を数えるので、have been を使います。",
+      "ja_en": "This is the first time counts experience up to now, so use have been.",
+      "ms": "'This is the first time' mengira pengalaman sehingga kini, jadi guna have been."
+     }
+    },
+    {
+     "text": "went",
+     "meaning": {
+      "en": "went = past simple; This is the first time takes the present perfect.",
+      "ja": "went ＝ 過去形。This is the first time には現在完了。",
+      "ja_en": "went = past tense. This is the first time takes present perfect.",
+      "ms": "went = past simple; This is the first time menggunakan present perfect."
+     },
+     "why": {
+      "en": "The sentence starts in the present (This is), so the experience runs up to now: I've been.",
+      "ja": "文が現在（This is）で始まるので、経験は今までのことです：I've been。",
+      "ja_en": "The sentence starts in present (This is), so the experience is up to now: I've been.",
+      "ms": "Ayat bermula dalam masa kini (This is), jadi pengalaman sehingga kini: I've been."
+     }
+    },
+    {
+     "text": "am",
+     "meaning": {
+      "en": "am = present tense; after This is the first time, use have been.",
+      "ja": "am ＝ 現在形。This is the first time の後は have been。",
+      "ja_en": "am = present tense. After This is the first time, have been.",
+      "ms": "am = present tense; selepas This is the first time, guna have been."
+     },
+     "why": {
+      "en": "This pattern always takes the present perfect: the first time I've been.",
+      "ja": "この型ではいつも現在完了を使います：the first time I've been。",
+      "ja_en": "This pattern always uses present perfect: the first time I've been.",
+      "ms": "Pola ini sentiasa guna present perfect: the first time I've been."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Experience up to now: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = still there; has been = went and came back.",
+    "ja": "今までの経験：Have you ever been...? This is the first time I've been... the best I've ever seen。has gone ＝ まだそこにいる、has been ＝ 行って戻った。",
+    "ja_en": "Experience up to now: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = still there, has been = went and came back.",
+    "ms": "Pengalaman sehingga kini: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = masih di sana; has been = pergi dan sudah kembali."
+   }
+  },
+  {
+   "id": "pp-18",
+   "type": "choose",
+   "band": 3,
+   "topic": "experience",
+   "context": "Answering the phone at Seri Mas Logistics",
+   "prompt": "Ahmad isn't here. He ___ to the bank.",
+   "options": [
+    {
+     "text": "has gone",
+     "meaning": {
+      "en": "has gone = went there and is still there now.",
+      "ja": "has gone ＝ 行って、今もそこにいる。",
+      "ja_en": "has gone = went and is still there now.",
+      "ms": "has gone = pergi ke sana dan masih di sana sekarang."
+     },
+     "why": {
+      "en": "Ahmad isn't here, so he went and hasn't come back: has gone.",
+      "ja": "Ahmad はここにいないので、行ってまだ戻っていません：has gone。",
+      "ja_en": "Ahmad isn't here, so he went and hasn't returned yet: has gone.",
+      "ms": "Ahmad tiada di sini, jadi dia pergi dan belum kembali: has gone."
+     }
+    },
+    {
+     "text": "has been",
+     "meaning": {
+      "en": "has been = went and came back; Ahmad is still away.",
+      "ja": "has been ＝ 行って戻ってきた。Ahmad はまだ戻っていない。",
+      "ja_en": "has been = went and came back. Ahmad hasn't returned yet.",
+      "ms": "has been = pergi dan sudah kembali; Ahmad masih belum kembali."
+     },
+     "why": {
+      "en": "Has been to means a visit that is over. Ahmad is still out.",
+      "ja": "has been to は終わった訪問を表します。Ahmad はまだ外出中です。",
+      "ja_en": "has been to expresses a finished visit. Ahmad is still out.",
+      "ms": "Has been to bermaksud lawatan yang sudah selesai. Ahmad masih di luar."
+     }
+    },
+    {
+     "text": "has go",
+     "meaning": {
+      "en": "has go = wrong form; after have or has, use the past participle.",
+      "ja": "has go ＝ 形のまちがい。have/has の後は過去分詞。",
+      "ja_en": "has go = wrong form. After have/has, past participle.",
+      "ms": "has go = bentuk salah; selepas have atau has, guna past participle."
+     },
+     "why": {
+      "en": "Have needs a past participle after it (signed, sent), and here the time is finished anyway.",
+      "ja": "have の後には過去分詞（signed, sent）が必要です。しかもここでは時が終わっています。",
+      "ja_en": "After have a past participle (signed, sent) is needed. Moreover, here the time is finished.",
+      "ms": "Have perlu past participle selepasnya (signed, sent), dan di sini masanya sudah tamat."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Experience up to now: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = still there; has been = went and came back.",
+    "ja": "今までの経験：Have you ever been...? This is the first time I've been... the best I've ever seen。has gone ＝ まだそこにいる、has been ＝ 行って戻った。",
+    "ja_en": "Experience up to now: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = still there, has been = went and came back.",
+    "ms": "Pengalaman sehingga kini: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = masih di sana; has been = pergi dan sudah kembali."
+   }
+  },
+  {
+   "id": "pp-19",
+   "type": "choose",
+   "band": 3,
+   "topic": "experience",
+   "context": "Job interview at Aozora Electronics",
+   "prompt": "___ you ever worked with a Japanese company?",
+   "options": [
+    {
+     "text": "Have",
+     "meaning": {
+      "en": "Have = asks about experience at any time up to now.",
+      "ja": "Have ＝ 今までのいつかの経験を聞く。",
+      "ja_en": "Have = asks about experience at some time up to now.",
+      "ms": "Have = bertanya tentang pengalaman pada bila-bila masa sehingga kini."
+     },
+     "why": {
+      "en": "Ever + past participle asks about life experience: Have you ever worked...?",
+      "ja": "ever＋過去分詞で人生の経験を聞きます：Have you ever worked...?",
+      "ja_en": "ever + past participle asks about life experience: Have you ever worked...?",
+      "ms": "Ever + past participle bertanya tentang pengalaman hidup: Have you ever worked...?"
+     }
+    },
+    {
+     "text": "Did",
+     "meaning": {
+      "en": "Did = mixes did with a past form; did takes the base verb.",
+      "ja": "Did ＝ did と過去の形がまざっている。did の後は原形。",
+      "ja_en": "Did = did and a past form are mixed. After did, base form.",
+      "ms": "Did = mencampurkan did dengan bentuk lampau; did menggunakan kata kerja dasar."
+     },
+     "why": {
+      "en": "After did, the verb is the base form. With worked, the question needs have.",
+      "ja": "did の後の動詞は原形です。worked を使うなら疑問文には have が必要です。",
+      "ja_en": "The verb after did is base form. If using worked, the question needs have.",
+      "ms": "Selepas did, kata kerja dalam bentuk dasar. Dengan worked, soalan perlu have."
+     }
+    },
+    {
+     "text": "Were",
+     "meaning": {
+      "en": "Were = a form of be; worked needs have: Have you ever worked...?",
+      "ja": "Were ＝ be 動詞。worked には have が必要：Have you ever worked...?",
+      "ja_en": "Were = be verb. worked needs have: Have you ever worked...?",
+      "ms": "Were = bentuk be; worked perlu have: Have you ever worked...?"
+     },
+     "why": {
+      "en": "Be + worked would be passive. For experience, use have + past participle.",
+      "ja": "be＋worked だと受け身になります。経験には have＋過去分詞を使います。",
+      "ja_en": "be + worked becomes passive. For experience use have + past participle.",
+      "ms": "Be + worked menjadi pasif. Untuk pengalaman, guna have + past participle."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Experience up to now: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = still there; has been = went and came back.",
+    "ja": "今までの経験：Have you ever been...? This is the first time I've been... the best I've ever seen。has gone ＝ まだそこにいる、has been ＝ 行って戻った。",
+    "ja_en": "Experience up to now: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = still there, has been = went and came back.",
+    "ms": "Pengalaman sehingga kini: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = masih di sana; has been = pergi dan sudah kembali."
+   }
+  },
+  {
+   "id": "pp-20",
+   "type": "choose",
+   "band": 3,
+   "topic": "yet_already",
+   "context": "Reply to a client from Kenari Foods",
+   "prompt": "I've just ___ your email, and I'll reply soon.",
+   "options": [
+    {
+     "text": "seen",
+     "meaning": {
+      "en": "seen = past participle; have or has + past participle (see, saw, seen).",
+      "ja": "seen ＝ 過去分詞。have/has＋過去分詞（see, saw, seen）。",
+      "ja_en": "seen = past participle. have/has + past participle (see, saw, seen).",
+      "ms": "seen = past participle; have atau has + past participle (see, saw, seen)."
+     },
+     "why": {
+      "en": "After have or has, use the third form of the verb (see, saw, seen).",
+      "ja": "have や has の後には動詞の第三形（see, saw, seen）を使います。",
+      "ja_en": "After have or has, use the verb's third form (see, saw, seen).",
+      "ms": "Selepas have atau has, guna bentuk ketiga kata kerja (see, saw, seen)."
+     }
+    },
+    {
+     "text": "saw",
+     "meaning": {
+      "en": "saw = past simple; after have or has, use the past participle.",
+      "ja": "saw ＝ 過去形。have/has の後は過去分詞。",
+      "ja_en": "saw = past tense. After have/has, past participle.",
+      "ms": "saw = past simple; selepas have atau has, guna past participle."
+     },
+     "why": {
+      "en": "This is the second form (see, saw, seen). After have, use the third form.",
+      "ja": "これは第二形です（see, saw, seen）。have の後は第三形を使います。",
+      "ja_en": "This is the second form (see, saw, seen). After have use the third form.",
+      "ms": "Ini bentuk kedua (see, saw, seen). Selepas have, guna bentuk ketiga."
+     }
+    },
+    {
+     "text": "see",
+     "meaning": {
+      "en": "see = base form; after have or has, use the past participle.",
+      "ja": "see ＝ 原形。have/has の後は過去分詞。",
+      "ja_en": "see = base form. After have/has, past participle.",
+      "ms": "see = bentuk dasar; selepas have atau has, guna past participle."
+     },
+     "why": {
+      "en": "The base form doesn't follow have. Use the third form (see, saw, seen).",
+      "ja": "原形は have の後には来ません。第三形（see, saw, seen）を使います。",
+      "ja_en": "The base form doesn't come after have. Use the third form (see, saw, seen).",
+      "ms": "Bentuk dasar tidak selepas have. Guna bentuk ketiga (see, saw, seen)."
+     }
+    }
+   ],
+   "rule": {
+    "en": "yet at the end of questions and negatives (Have you finished yet? He hasn't replied yet); already and just in positives, before the participle (I've just seen it).",
+    "ja": "yet は疑問文・否定文の最後（Have you finished yet? He hasn't replied yet）、already と just は肯定文で過去分詞の前（I've just seen it）。",
+    "ja_en": "yet at the end of questions and negatives (Have you finished yet? He hasn't replied yet), already and just in positives before the past participle (I've just seen it).",
+    "ms": "yet di hujung soalan dan ayat negatif (Have you finished yet? He hasn't replied yet); already dan just dalam ayat positif, sebelum participle (I've just seen it)."
+   }
+  },
+  {
+   "id": "pp-21",
+   "type": "choose",
+   "band": 3,
+   "topic": "pp_ps",
+   "context": "Maintenance call at Midori Engineering",
+   "prompt": "We ___ the machine three times this week, and it's still broken.",
+   "options": [
+    {
+     "text": "have repaired",
+     "meaning": {
+      "en": "have repaired = present perfect; this week is a period that isn't finished yet.",
+      "ja": "have repaired ＝ 現在完了。this week はまだ終わっていない期間。",
+      "ja_en": "have repaired = present perfect. this week is a period that hasn't finished yet.",
+      "ms": "have repaired = present perfect; this week ialah tempoh yang belum tamat."
+     },
+     "why": {
+      "en": "this week runs up to now, so use the present perfect.",
+      "ja": "this week は今まで続く期間なので、現在完了を使います。",
+      "ja_en": "this week is a period continuing until now, so use present perfect.",
+      "ms": "this week berterusan sehingga kini, jadi guna present perfect."
+     }
+    },
+    {
+     "text": "repair",
+     "meaning": {
+      "en": "repair = present tense; with this week, English needs the present perfect.",
+      "ja": "repair ＝ 現在形。this week があると英語では現在完了が必要。",
+      "ja_en": "repair = present tense. With this week, English needs the present perfect.",
+      "ms": "repair = present tense; dengan this week, bahasa Inggeris perlu present perfect."
+     },
+     "why": {
+      "en": "Japanese 〜しています covers this, but English uses have + past participle with this week.",
+      "ja": "日本語の「〜しています」で言えますが、英語では this week と一緒に have＋過去分詞を使います。",
+      "ja_en": "In Japanese '~shite imasu' works, but in English use have + past participle with this week.",
+      "ms": "Bahasa Jepun 〜しています merangkumi ini, tetapi bahasa Inggeris guna have + past participle dengan this week."
+     }
+    },
+    {
+     "text": "had repaired",
+     "meaning": {
+      "en": "had repaired = past perfect; it's for an earlier past, but this is about up to now.",
+      "ja": "had repaired ＝ 過去完了。過去のさらに前を表すが、ここは今までの話。",
+      "ja_en": "had repaired = past perfect. Expresses further before the past, but here it's about up to now.",
+      "ms": "had repaired = past perfect; untuk masa lampau yang lebih awal, tetapi ini tentang sehingga kini."
+     },
+     "why": {
+      "en": "Had + participle looks back from a past moment. This sentence looks back from now.",
+      "ja": "had＋過去分詞は過去のある時点から振り返ります。この文は今から振り返っています。",
+      "ja_en": "had + participle looks back from a point in the past. This sentence looks back from now.",
+      "ms": "Had + participle melihat ke belakang dari satu titik lampau. Ayat ini melihat dari sekarang."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Past simple for a finished time (yesterday, last week, in 2019, two days ago, when?). Present perfect for up to now, with no finished time: I've lost my badge.",
+    "ja": "終わった時（yesterday, last week, in 2019, two days ago, when?）には過去形。終わった時がなく、今までのことなら現在完了：I've lost my badge。",
+    "ja_en": "Past tense for finished times (yesterday, last week, in 2019, two days ago, when?). If no finished time and up to now, present perfect: I've lost my badge.",
+    "ms": "Past simple untuk masa tamat (yesterday, last week, in 2019, two days ago, when?). Present perfect untuk sehingga kini, tanpa masa tamat: I've lost my badge."
+   }
+  },
+  {
+   "id": "pp-22",
+   "type": "choose",
+   "band": 3,
+   "topic": "pp_ps",
+   "context": "Company history at Tsubame Components",
+   "prompt": "In 2019 we ___ our first office in Johor.",
+   "options": [
+    {
+     "text": "opened",
+     "meaning": {
+      "en": "opened = past simple; In 2019 is a finished time, so no have.",
+      "ja": "opened ＝ 過去形。In 2019 は終わった時なので have は使わない。",
+      "ja_en": "opened = past tense. In 2019 is a finished time, so have is not used.",
+      "ms": "opened = past simple; In 2019 ialah masa yang sudah tamat, jadi tiada have."
+     },
+     "why": {
+      "en": "In 2019 names a finished time in the past, so use the past simple.",
+      "ja": "In 2019 は過去の終わった時を示すので、過去形を使います。",
+      "ja_en": "In 2019 shows a finished time in the past, so use the past tense.",
+      "ms": "In 2019 menamakan masa lampau yang sudah tamat, jadi guna past simple."
+     }
+    },
+    {
+     "text": "have opened",
+     "meaning": {
+      "en": "have opened = present perfect; it can't go with a finished time like in 2019.",
+      "ja": "have opened ＝ 現在完了。in 2019 のような終わった時とは使えない。",
+      "ja_en": "have opened = present perfect. Can't be used with a finished time like in 2019.",
+      "ms": "have opened = present perfect; tidak boleh dengan masa yang sudah tamat seperti in 2019."
+     },
+     "why": {
+      "en": "The present perfect links the past to now, so it never goes with a finished time like in 2019.",
+      "ja": "現在完了は過去と今をつなぐので、in 2019 のような終わった時とは一緒に使いません。",
+      "ja_en": "The present perfect connects past and now, so it isn't used together with a finished time like in 2019.",
+      "ms": "Present perfect menghubungkan masa lampau dengan sekarang, jadi tidak digunakan dengan masa tamat seperti in 2019."
+     }
+    },
+    {
+     "text": "open",
+     "meaning": {
+      "en": "open = present tense; 2019 is in the past, so use the past simple.",
+      "ja": "open ＝ 現在形。2019 は過去なので過去形を使う。",
+      "ja_en": "open = present tense. 2019 is past, so use past tense.",
+      "ms": "open = present tense; 2019 ialah masa lampau, jadi guna past simple."
+     },
+     "why": {
+      "en": "2019 is a past time, so the verb must be past too.",
+      "ja": "2019 は過去の時なので、動詞も過去形にします。",
+      "ja_en": "2019 is a past time, so make the verb past too.",
+      "ms": "2019 ialah masa lampau, jadi kata kerja juga mesti lampau."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Past simple for a finished time (yesterday, last week, in 2019, two days ago, when?). Present perfect for up to now, with no finished time: I've lost my badge.",
+    "ja": "終わった時（yesterday, last week, in 2019, two days ago, when?）には過去形。終わった時がなく、今までのことなら現在完了：I've lost my badge。",
+    "ja_en": "Past tense for finished times (yesterday, last week, in 2019, two days ago, when?). If no finished time and up to now, present perfect: I've lost my badge.",
+    "ms": "Past simple untuk masa tamat (yesterday, last week, in 2019, two days ago, when?). Present perfect untuk sehingga kini, tanpa masa tamat: I've lost my badge."
+   }
+  },
+  {
+   "id": "pp-23",
+   "type": "choose",
+   "band": 3,
+   "topic": "since_for",
+   "context": "Feedback session at Mutiara Digital",
+   "prompt": "How long ___ the new booking system?",
+   "options": [
+    {
+     "text": "have you used",
+     "meaning": {
+      "en": "have you used = present perfect; how long + up to now: How long have you used it?",
+      "ja": "have you used ＝ 現在完了。how long＋今まで：How long have you used it?",
+      "ja_en": "have you used = present perfect. how long + up to now: How long have you used it?",
+      "ms": "have you used = present perfect; how long + sehingga kini: How long have you used it?"
+     },
+     "why": {
+      "en": "You still use the system, so ask how long up to now with the present perfect.",
+      "ja": "システムはまだ使っているので、今までの長さを現在完了で聞きます。",
+      "ja_en": "You still use the system, so ask the length up to now with present perfect.",
+      "ms": "Anda masih guna sistem itu, jadi tanya berapa lama sehingga kini dengan present perfect."
+     }
+    },
+    {
+     "text": "are you using",
+     "meaning": {
+      "en": "are you using = present; it doesn't ask about the time up to now.",
+      "ja": "are you using ＝ 現在形。今までの期間は聞けない。",
+      "ja_en": "are you using = present tense. Can't ask about the period up to now.",
+      "ms": "are you using = present tense; tidak bertanya tentang tempoh sehingga kini."
+     },
+     "why": {
+      "en": "How long + present tense isn't used for time up to now. Use have you used.",
+      "ja": "how long＋現在形は今までの期間には使いません。have you used を使います。",
+      "ja_en": "how long + present isn't used for the period up to now. Use have you used.",
+      "ms": "How long + present tense tidak digunakan untuk tempoh sehingga kini. Guna have you used."
+     }
+    },
+    {
+     "text": "did you use",
+     "meaning": {
+      "en": "did you use = past simple; it sounds as if you stopped using it.",
+      "ja": "did you use ＝ 過去形。もう使うのをやめたように聞こえる。",
+      "ja_en": "did you use = past tense. Sounds as if you already stopped using it.",
+      "ms": "did you use = past simple; bunyinya seolah-olah anda sudah berhenti menggunakannya."
+     },
+     "why": {
+      "en": "Did you use asks about a finished period. The staff still use it.",
+      "ja": "did you use は終わった期間について聞きます。スタッフはまだ使っています。",
+      "ja_en": "did you use asks about a finished period. The staff still use it.",
+      "ms": "Did you use bertanya tentang tempoh yang sudah tamat. Kakitangan masih menggunakannya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Up to now: have + past participle with for (a length: for ten years) or since (a start: since March). Japanese 〜しています is have worked, not work.",
+    "ja": "今まで：have＋過去分詞に for（長さ：for ten years）か since（起点：since March）。日本語の「〜しています」は work ではなく have worked。",
+    "ja_en": "Up to now: have + past participle with for (length: for ten years) or since (start point: since March). Japanese '~shite imasu' is have worked, not work.",
+    "ms": "Sehingga kini: have + past participle dengan for (tempoh: for ten years) atau since (titik mula: since March). 〜しています dalam bahasa Jepun ialah have worked, bukan work."
+   }
+  },
+  {
+   "id": "pp-24",
+   "type": "choose",
+   "band": 3,
+   "topic": "yet_already",
+   "context": "Purchasing update at Hoshizora Trading",
+   "prompt": "The supplier ___ the new price yet.",
+   "options": [
+    {
+     "text": "hasn't confirmed",
+     "meaning": {
+      "en": "hasn't confirmed = present perfect negative + yet: not up to now, but expected.",
+      "ja": "hasn't confirmed ＝ 現在完了の否定＋yet：今まではまだだが、これから。",
+      "ja_en": "hasn't confirmed = present perfect negative + yet: not until now, but expected.",
+      "ms": "hasn't confirmed = present perfect negatif + yet: belum sehingga kini, tetapi dijangka."
+     },
+     "why": {
+      "en": "Yet with a negative means 'not so far', and careful English uses the present perfect.",
+      "ja": "否定文の yet は「まだ〜ない」で、きちんとした英語では現在完了を使います。",
+      "ja_en": "yet in negatives means 'not yet', and careful English uses present perfect.",
+      "ms": "Yet dalam ayat negatif bermaksud 'belum lagi', dan bahasa Inggeris rapi guna present perfect."
+     }
+    },
+    {
+     "text": "didn't confirm",
+     "meaning": {
+      "en": "didn't confirm = past simple; in careful English, yet goes with the present perfect.",
+      "ja": "didn't confirm ＝ 過去形。きちんとした英語では yet は現在完了と使う。",
+      "ja_en": "didn't confirm = past tense. In careful English, yet is used with present perfect.",
+      "ms": "didn't confirm = past simple; dalam bahasa Inggeris rapi, yet digunakan dengan present perfect."
+     },
+     "why": {
+      "en": "Some American speakers say this, but exams and reports want hasn't confirmed yet.",
+      "ja": "アメリカ英語ではこう言う人もいますが、試験や報告書では hasn't confirmed yet です。",
+      "ja_en": "Some people in American English say this, but tests and reports use hasn't confirmed yet.",
+      "ms": "Sesetengah penutur Amerika sebut begini, tetapi peperiksaan dan laporan mahu hasn't confirmed yet."
+     }
+    },
+    {
+     "text": "doesn't confirm",
+     "meaning": {
+      "en": "doesn't confirm = present; yet needs the present perfect.",
+      "ja": "doesn't confirm ＝ 現在形。yet には現在完了が必要。",
+      "ja_en": "doesn't confirm = present tense. yet needs present perfect.",
+      "ms": "doesn't confirm = present tense; yet perlu present perfect."
+     },
+     "why": {
+      "en": "Doesn't confirm sounds like a habit. Yet asks about up to now.",
+      "ja": "doesn't confirm は習慣のように聞こえます。yet は今までのことです。",
+      "ja_en": "doesn't confirm sounds like a habit. yet is about up to now.",
+      "ms": "Doesn't confirm bunyinya seperti tabiat. Yet tentang sehingga kini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "yet at the end of questions and negatives (Have you finished yet? He hasn't replied yet); already and just in positives, before the participle (I've just seen it).",
+    "ja": "yet は疑問文・否定文の最後（Have you finished yet? He hasn't replied yet）、already と just は肯定文で過去分詞の前（I've just seen it）。",
+    "ja_en": "yet at the end of questions and negatives (Have you finished yet? He hasn't replied yet), already and just in positives before the past participle (I've just seen it).",
+    "ms": "yet di hujung soalan dan ayat negatif (Have you finished yet? He hasn't replied yet); already dan just dalam ayat positif, sebelum participle (I've just seen it)."
+   }
+  },
+  {
+   "id": "pp-25",
+   "type": "choose",
+   "band": 3,
+   "topic": "pp_ps",
+   "context": "Staff profile at Seri Mas Logistics",
+   "prompt": "Ms Lim ___ the company in 2015 and has been here ever since.",
+   "options": [
+    {
+     "text": "joined",
+     "meaning": {
+      "en": "joined = past simple; in 2015 is a finished time in the past.",
+      "ja": "joined ＝ 過去形。in 2015 は過去の終わった時。",
+      "ja_en": "joined = past tense. in 2015 is a finished time in the past.",
+      "ms": "joined = past simple; in 2015 ialah masa lampau yang sudah tamat."
+     },
+     "why": {
+      "en": "in 2015 is a finished time, so use the past simple, even though she is still here now.",
+      "ja": "in 2015 は終わった時なので、彼女が今もいても過去形を使います。",
+      "ja_en": "in 2015 is a finished time, so even if she is still here now, use past tense.",
+      "ms": "in 2015 ialah masa yang sudah tamat, jadi guna past simple, walaupun dia masih di sini."
+     }
+    },
+    {
+     "text": "has joined",
+     "meaning": {
+      "en": "has joined = present perfect; it can't go with a finished time like in 2015.",
+      "ja": "has joined ＝ 現在完了。in 2015 のような終わった時とは使えない。",
+      "ja_en": "has joined = present perfect. Can't be used with a finished time like in 2015.",
+      "ms": "has joined = present perfect; tidak boleh dengan masa yang sudah tamat seperti in 2015."
+     },
+     "why": {
+      "en": "The present perfect links the past to now, so it never goes with a finished time like in 2015.",
+      "ja": "現在完了は過去と今をつなぐので、in 2015 のような終わった時とは一緒に使いません。",
+      "ja_en": "The present perfect connects past and now, so it isn't used together with a finished time like in 2015.",
+      "ms": "Present perfect menghubungkan masa lampau dengan sekarang, jadi tidak digunakan dengan masa tamat seperti in 2015."
+     }
+    },
+    {
+     "text": "joins",
+     "meaning": {
+      "en": "joins = present tense; 2015 is in the past, so use the past simple.",
+      "ja": "joins ＝ 現在形。2015 は過去なので過去形を使う。",
+      "ja_en": "joins = present tense. 2015 is past, so use past tense.",
+      "ms": "joins = present tense; 2015 ialah masa lampau, jadi guna past simple."
+     },
+     "why": {
+      "en": "2015 is a past time, so the verb must be past too.",
+      "ja": "2015 は過去の時なので、動詞も過去形にします。",
+      "ja_en": "2015 is a past time, so make the verb past too.",
+      "ms": "2015 ialah masa lampau, jadi kata kerja juga mesti lampau."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Past simple for a finished time (yesterday, last week, in 2019, two days ago, when?). Present perfect for up to now, with no finished time: I've lost my badge.",
+    "ja": "終わった時（yesterday, last week, in 2019, two days ago, when?）には過去形。終わった時がなく、今までのことなら現在完了：I've lost my badge。",
+    "ja_en": "Past tense for finished times (yesterday, last week, in 2019, two days ago, when?). If no finished time and up to now, present perfect: I've lost my badge.",
+    "ms": "Past simple untuk masa tamat (yesterday, last week, in 2019, two days ago, when?). Present perfect untuk sehingga kini, tanpa masa tamat: I've lost my badge."
+   }
+  },
+  {
+   "id": "pp-26",
+   "type": "fix",
+   "band": 3,
+   "topic": "experience",
+   "context": "Marketing meeting at Kenari Foods",
+   "sentence": "I think I have seen that advert [last week].",
+   "options": [
+    {
+     "text": "before",
+     "meaning": {
+      "en": "before = at some time up to now, with the present perfect.",
+      "ja": "before ＝ 今までのいつか。現在完了と使う。",
+      "ja_en": "before = some time up to now. Used with present perfect.",
+      "ms": "before = pada bila-bila masa sehingga kini, dengan present perfect."
+     },
+     "why": {
+      "en": "Before, at the end, means 'at some time up to now', which fits have seen.",
+      "ja": "文末の before は「今までのいつか」という意味で、have seen に合います。",
+      "ja_en": "before at the end of a sentence means 'some time up to now', and fits have seen.",
+      "ms": "Before di hujung bermaksud 'pada bila-bila masa sehingga kini', sesuai dengan have seen."
+     }
+    },
+    {
+     "text": "ago",
+     "meaning": {
+      "en": "ago = after a length of time, with the past simple: two days ago.",
+      "ja": "ago ＝ 期間の後につけ、過去形と使う：two days ago。",
+      "ja_en": "ago = attached after a period, used with past tense: two days ago.",
+      "ms": "ago = selepas tempoh masa, dengan past simple: two days ago."
+     },
+     "why": {
+      "en": "Ago needs a length of time before it (two days ago) and goes with the past simple.",
+      "ja": "ago の前には期間（two days ago）が必要で、過去形と使います。",
+      "ja_en": "ago needs a period before it (two days ago) and is used with past tense.",
+      "ms": "Ago perlu tempoh masa sebelumnya (two days ago) dan digunakan dengan past simple."
+     }
+    },
+    {
+     "text": "yesterday",
+     "meaning": {
+      "en": "yesterday = present perfect; it can't go with a finished time like yesterday.",
+      "ja": "yesterday ＝ 現在完了。yesterday のような終わった時とは使えない。",
+      "ja_en": "yesterday = present perfect. Can't be used with a finished time like yesterday.",
+      "ms": "yesterday = present perfect; tidak boleh dengan masa yang sudah tamat seperti yesterday."
+     },
+     "why": {
+      "en": "The present perfect links the past to now, so it never goes with a finished time like yesterday.",
+      "ja": "現在完了は過去と今をつなぐので、yesterday のような終わった時とは一緒に使いません。",
+      "ja_en": "The present perfect connects past and now, so it isn't used together with a finished time like yesterday.",
+      "ms": "Present perfect menghubungkan masa lampau dengan sekarang, jadi tidak digunakan dengan masa tamat seperti yesterday."
+     }
+    }
+   ],
+   "corrected": "I think I have seen that advert before.",
+   "rule": {
+    "en": "Experience up to now: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = still there; has been = went and came back.",
+    "ja": "今までの経験：Have you ever been...? This is the first time I've been... the best I've ever seen。has gone ＝ まだそこにいる、has been ＝ 行って戻った。",
+    "ja_en": "Experience up to now: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = still there, has been = went and came back.",
+    "ms": "Pengalaman sehingga kini: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = masih di sana; has been = pergi dan sudah kembali."
+   }
+  },
+  {
+   "id": "pp-27",
+   "type": "fix",
+   "band": 3,
+   "topic": "experience",
+   "context": "Chat with a new client",
+   "sentence": "[Did you ever be] to Japan?",
+   "options": [
+    {
+     "text": "Have you ever been",
+     "meaning": {
+      "en": "Have you ever been = asks about experience at any time up to now.",
+      "ja": "Have you ever been ＝ 今までのいつかの経験を聞く。",
+      "ja_en": "Have you ever been = asks about experience at some time up to now.",
+      "ms": "Have you ever been = bertanya tentang pengalaman pada bila-bila masa sehingga kini."
+     },
+     "why": {
+      "en": "Ever + past participle asks about life experience: Have you ever worked...?",
+      "ja": "ever＋過去分詞で人生の経験を聞きます：Have you ever worked...?",
+      "ja_en": "ever + past participle asks about life experience: Have you ever worked...?",
+      "ms": "Ever + past participle bertanya tentang pengalaman hidup: Have you ever worked...?"
+     }
+    },
+    {
+     "text": "Have you ever went",
+     "meaning": {
+      "en": "Have you ever went = went is past simple; after have, use the past participle been.",
+      "ja": "Have you ever went ＝ went は過去形。have の後は過去分詞 been。",
+      "ja_en": "Have you ever went = went is past tense. After have, past participle been.",
+      "ms": "Have you ever went = went ialah past simple; selepas have, guna past participle been."
+     },
+     "why": {
+      "en": "After have, use the third form. For visits, that is been: Have you ever been...?",
+      "ja": "have の後は第三形です。訪問なら been：Have you ever been...?",
+      "ja_en": "After have, the third form. For a visit, been: Have you ever been...?",
+      "ms": "Selepas have, guna bentuk ketiga. Untuk lawatan, been: Have you ever been...?"
+     }
+    },
+    {
+     "text": "Were you ever",
+     "meaning": {
+      "en": "Were you ever = past of be; ever, for experience up to now, takes have been.",
+      "ja": "Were you ever ＝ be の過去形。今までの経験を聞く ever には have been。",
+      "ja_en": "Were you ever = past form of be. ever asking experience up to now takes have been.",
+      "ms": "Were you ever = bentuk lampau be; ever untuk pengalaman sehingga kini menggunakan have been."
+     },
+     "why": {
+      "en": "To ask about life experience, use Have you ever been to...?",
+      "ja": "人生の経験を聞くときは Have you ever been to...? を使います。",
+      "ja_en": "When asking life experience, use Have you ever been to...?",
+      "ms": "Untuk bertanya tentang pengalaman hidup, guna Have you ever been to...?"
+     }
+    }
+   ],
+   "corrected": "Have you ever been to Japan?",
+   "rule": {
+    "en": "Experience up to now: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = still there; has been = went and came back.",
+    "ja": "今までの経験：Have you ever been...? This is the first time I've been... the best I've ever seen。has gone ＝ まだそこにいる、has been ＝ 行って戻った。",
+    "ja_en": "Experience up to now: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = still there, has been = went and came back.",
+    "ms": "Pengalaman sehingga kini: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = masih di sana; has been = pergi dan sudah kembali."
+   }
+  },
+  {
+   "id": "pp-28",
+   "type": "fix",
+   "band": 3,
+   "topic": "yet_already",
+   "context": "Chasing a reply at Aozora Electronics",
+   "sentence": "Mr Chen hasn't replied [still].",
+   "options": [
+    {
+     "text": "yet",
+     "meaning": {
+      "en": "yet = up to now, at the end of questions and negatives: Have you finished yet?",
+      "ja": "yet ＝ 今までに（疑問文・否定文の最後）：Have you finished yet?",
+      "ja_en": "yet = up to now (end of questions and negatives): Have you finished yet?",
+      "ms": "yet = sehingga kini, di hujung soalan dan ayat negatif: Have you finished yet?"
+     },
+     "why": {
+      "en": "Yet asks 'up to now?' and sits at the end of the question.",
+      "ja": "yet は「もう〜したか」と聞き、疑問文の最後に置きます。",
+      "ja_en": "yet asks 'have you done it already?' and goes at the end of the question.",
+      "ms": "Yet bertanya 'sehingga kini?' dan diletakkan di hujung soalan."
+     }
+    },
+    {
+     "text": "already",
+     "meaning": {
+      "en": "already = sooner than expected, in positive sentences; negatives take yet.",
+      "ja": "already ＝ 予想より早く（肯定文）。否定文には yet。",
+      "ja_en": "already = earlier than expected (positive sentences). Negatives take yet.",
+      "ms": "already = lebih awal daripada dijangka, dalam ayat positif; ayat negatif guna yet."
+     },
+     "why": {
+      "en": "Already is for positive sentences: He has already replied. With hasn't, use yet.",
+      "ja": "already は肯定文で使います：He has already replied。hasn't なら yet です。",
+      "ja_en": "already is used in positive sentences: He has already replied. If hasn't, yet.",
+      "ms": "Already untuk ayat positif: He has already replied. Dengan hasn't, guna yet."
+     }
+    },
+    {
+     "text": "ago",
+     "meaning": {
+      "en": "ago = after a length of time, with the past simple: two days ago.",
+      "ja": "ago ＝ 期間の後につけ、過去形と使う：two days ago。",
+      "ja_en": "ago = attached after a period, used with past tense: two days ago.",
+      "ms": "ago = selepas tempoh masa, dengan past simple: two days ago."
+     },
+     "why": {
+      "en": "Ago needs a length of time before it (two days ago) and goes with the past simple.",
+      "ja": "ago の前には期間（two days ago）が必要で、過去形と使います。",
+      "ja_en": "ago needs a period before it (two days ago) and is used with past tense.",
+      "ms": "Ago perlu tempoh masa sebelumnya (two days ago) dan digunakan dengan past simple."
+     }
+    }
+   ],
+   "corrected": "Mr Chen hasn't replied yet.",
+   "rule": {
+    "en": "yet at the end of questions and negatives (Have you finished yet? He hasn't replied yet); already and just in positives, before the participle (I've just seen it).",
+    "ja": "yet は疑問文・否定文の最後（Have you finished yet? He hasn't replied yet）、already と just は肯定文で過去分詞の前（I've just seen it）。",
+    "ja_en": "yet at the end of questions and negatives (Have you finished yet? He hasn't replied yet), already and just in positives before the past participle (I've just seen it).",
+    "ms": "yet di hujung soalan dan ayat negatif (Have you finished yet? He hasn't replied yet); already dan just dalam ayat positif, sebelum participle (I've just seen it)."
+   }
+  },
+  {
+   "id": "pp-29",
+   "type": "build",
+   "band": 3,
+   "topic": "experience",
+   "context": "Job interview at Aozora Electronics",
+   "target": "Have you ever worked with a Japanese company?",
+   "distractors": [
+    "Did"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Experience up to now: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = still there; has been = went and came back.",
+    "ja": "今までの経験：Have you ever been...? This is the first time I've been... the best I've ever seen。has gone ＝ まだそこにいる、has been ＝ 行って戻った。",
+    "ja_en": "Experience up to now: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = still there, has been = went and came back.",
+    "ms": "Pengalaman sehingga kini: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = masih di sana; has been = pergi dan sudah kembali."
+   }
+  },
+  {
+   "id": "pp-30",
+   "type": "build",
+   "band": 3,
+   "topic": "experience",
+   "context": "Answering the phone at Seri Mas Logistics",
+   "target": "Ahmad has gone to the bank.",
+   "distractors": [
+    "been"
+   ],
+   "direction": "back",
+   "rule": {
+    "en": "Experience up to now: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = still there; has been = went and came back.",
+    "ja": "今までの経験：Have you ever been...? This is the first time I've been... the best I've ever seen。has gone ＝ まだそこにいる、has been ＝ 行って戻った。",
+    "ja_en": "Experience up to now: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = still there, has been = went and came back.",
+    "ms": "Pengalaman sehingga kini: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = masih di sana; has been = pergi dan sudah kembali."
+   }
+  },
+  {
+   "id": "pp-31",
+   "type": "choose",
+   "band": 4,
+   "topic": "perfect_more",
+   "context": "Project update at Midori Engineering",
+   "prompt": "We ___ on this project since January, and we're almost done.",
+   "options": [
+    {
+     "text": "have been working",
+     "meaning": {
+      "en": "have been working = present perfect continuous; an activity from since January until now.",
+      "ja": "have been working ＝ 現在完了進行形。since January から今まで続いている活動。",
+      "ja_en": "have been working = present perfect progressive. An activity continuing from since January until now.",
+      "ms": "have been working = present perfect continuous; aktiviti dari since January hingga sekarang."
+     },
+     "why": {
+      "en": "Work that started since January and is still going on: have been working.",
+      "ja": "since January に始まり今も続いている作業なので：have been working。",
+      "ja_en": "Work started since January and still continuing: have been working.",
+      "ms": "Kerja yang bermula since January dan masih berterusan: have been working."
+     }
+    },
+    {
+     "text": "are working",
+     "meaning": {
+      "en": "are working = present tense; with since January, English needs the present perfect.",
+      "ja": "are working ＝ 現在形。since January があると英語では現在完了が必要。",
+      "ja_en": "are working = present tense. With since January, English needs the present perfect.",
+      "ms": "are working = present tense; dengan since January, bahasa Inggeris perlu present perfect."
+     },
+     "why": {
+      "en": "Japanese 〜しています covers this, but English uses have + past participle with since January.",
+      "ja": "日本語の「〜しています」で言えますが、英語では since January と一緒に have＋過去分詞を使います。",
+      "ja_en": "In Japanese '~shite imasu' works, but in English use have + past participle with since January.",
+      "ms": "Bahasa Jepun 〜しています merangkumi ini, tetapi bahasa Inggeris guna have + past participle dengan since January."
+     }
+    },
+    {
+     "text": "worked",
+     "meaning": {
+      "en": "worked = past simple; it sounds finished, but since January means it still goes on.",
+      "ja": "worked ＝ 過去形。終わったように聞こえるが、since January は今も続いている。",
+      "ja_en": "worked = past tense. It sounds finished, but since January still continues now.",
+      "ms": "worked = past simple; bunyinya sudah tamat, tetapi since January bermaksud masih berterusan."
+     },
+     "why": {
+      "en": "The past simple would mean it stopped. With since January, it hasn't.",
+      "ja": "過去形だと終わったという意味になります。since January があるので、まだ終わっていません。",
+      "ja_en": "With past tense it would mean it ended. Because there is since January, it hasn't ended yet.",
+      "ms": "Past simple bermaksud ia sudah berhenti. Dengan since January, ia belum berhenti."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Have been + -ing for an activity still going on (since January); had + participle for something done before another past moment.",
+    "ja": "今も続いている活動には have been＋-ing（since January）、過去のある時点より前に終わったことには had＋過去分詞。",
+    "ja_en": "For an activity still continuing, have been + -ing (since January). For something finished before a point in the past, had + past participle.",
+    "ms": "Have been + -ing untuk aktiviti yang masih berterusan (since January); had + participle untuk sesuatu yang selesai sebelum satu titik lampau."
+   }
+  },
+  {
+   "id": "pp-32",
+   "type": "choose",
+   "band": 4,
+   "topic": "pp_ps",
+   "context": "Coffee break at Mutiara Digital",
+   "prompt": "I ___ three cups of coffee today, so no more for me.",
+   "options": [
+    {
+     "text": "have had",
+     "meaning": {
+      "en": "have had = present perfect; today isn't over, and the count matters now.",
+      "ja": "have had ＝ 現在完了。今日はまだ終わっておらず、今の数が大事。",
+      "ja_en": "have had = present perfect. Today hasn't ended, and the current count matters.",
+      "ms": "have had = present perfect; hari ini belum tamat, dan kiraan itu penting sekarang."
+     },
+     "why": {
+      "en": "Three cups so far today, with a result now (no more for me): have had.",
+      "ja": "今日ここまでで3杯、その結果が今（もういらない）なので：have had。",
+      "ja_en": "Three cups up to now today, result now (no more), so: have had.",
+      "ms": "Tiga cawan setakat hari ini, dengan kesan sekarang (cukup): have had."
+     }
+    },
+    {
+     "text": "have",
+     "meaning": {
+      "en": "have = present simple; a count up to now needs the present perfect.",
+      "ja": "have ＝ 現在形。今までの数を言うには現在完了。",
+      "ja_en": "have = present tense. To say a count up to now, present perfect.",
+      "ms": "have = present simple; kiraan sehingga kini perlu present perfect."
+     },
+     "why": {
+      "en": "I have three cups would mean three cups in front of me now.",
+      "ja": "I have three cups だと、今目の前に3杯あるという意味になります。",
+      "ja_en": "I have three cups would mean there are three cups in front of you now.",
+      "ms": "I have three cups bermaksud ada tiga cawan di depan saya sekarang."
+     }
+    },
+    {
+     "text": "am having",
+     "meaning": {
+      "en": "am having = continuous; with a number (three cups), use the present perfect.",
+      "ja": "am having ＝ 進行形。数（three cups）があるなら現在完了。",
+      "ja_en": "am having = progressive. With a number (three cups), present perfect.",
+      "ms": "am having = bentuk berterusan; dengan nombor (three cups), guna present perfect."
+     },
+     "why": {
+      "en": "A finished count isn't an action in progress, so no -ing.",
+      "ja": "数え終わった量は進行中の動作ではないので、-ing にしません。",
+      "ja_en": "A counted amount isn't an ongoing action, so don't make it -ing.",
+      "ms": "Kiraan yang selesai bukan tindakan yang sedang berlaku, jadi tiada -ing."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Past simple for a finished time (yesterday, last week, in 2019, two days ago, when?). Present perfect for up to now, with no finished time: I've lost my badge.",
+    "ja": "終わった時（yesterday, last week, in 2019, two days ago, when?）には過去形。終わった時がなく、今までのことなら現在完了：I've lost my badge。",
+    "ja_en": "Past tense for finished times (yesterday, last week, in 2019, two days ago, when?). If no finished time and up to now, present perfect: I've lost my badge.",
+    "ms": "Past simple untuk masa tamat (yesterday, last week, in 2019, two days ago, when?). Present perfect untuk sehingga kini, tanpa masa tamat: I've lost my badge."
+   }
+  },
+  {
+   "id": "pp-33",
+   "type": "choose",
+   "band": 4,
+   "topic": "perfect_more",
+   "context": "Report on a client visit at Hoshizora Trading",
+   "prompt": "By the time the client arrived, we ___ the meeting room.",
+   "options": [
+    {
+     "text": "had prepared",
+     "meaning": {
+      "en": "had prepared = past perfect; done before another past moment (the client arrived).",
+      "ja": "had prepared ＝ 過去完了。過去のある時点（客が着いた）より前に終わっていた。",
+      "ja_en": "had prepared = past perfect. Finished before a point in the past (the client arrived).",
+      "ms": "had prepared = past perfect; selesai sebelum satu titik lampau (the client arrived)."
+     },
+     "why": {
+      "en": "By the time + past: the earlier action takes had + past participle.",
+      "ja": "By the time＋過去形では、それより前の動作に had＋過去分詞を使います。",
+      "ja_en": "With By the time + past, the earlier action takes had + past participle.",
+      "ms": "By the time + lampau: tindakan lebih awal guna had + past participle."
+     }
+    },
+    {
+     "text": "have prepared",
+     "meaning": {
+      "en": "have prepared = present perfect; it links to now, but this story is all in the past.",
+      "ja": "have prepared ＝ 現在完了。今とつながるが、この話はすべて過去。",
+      "ja_en": "have prepared = present perfect. Connects to now, but this story is all past.",
+      "ms": "have prepared = present perfect; menghubungkan dengan sekarang, tetapi cerita ini semuanya lampau."
+     },
+     "why": {
+      "en": "The client arrived in the past, so look back from then: had prepared.",
+      "ja": "客が着いたのは過去なので、その時点から振り返ります：had prepared。",
+      "ja_en": "The client arrived in the past, so look back from that point: had prepared.",
+      "ms": "Pelanggan tiba pada masa lampau, jadi lihat ke belakang dari situ: had prepared."
+     }
+    },
+    {
+     "text": "prepare",
+     "meaning": {
+      "en": "prepare = present tense; by the time the client arrived is in the past, so use the past simple.",
+      "ja": "prepare ＝ 現在形。by the time the client arrived は過去なので過去形を使う。",
+      "ja_en": "prepare = present tense. by the time the client arrived is past, so use past tense.",
+      "ms": "prepare = present tense; by the time the client arrived ialah masa lampau, jadi guna past simple."
+     },
+     "why": {
+      "en": "by the time the client arrived is a past time, so the verb must be past too.",
+      "ja": "by the time the client arrived は過去の時なので、動詞も過去形にします。",
+      "ja_en": "by the time the client arrived is a past time, so make the verb past too.",
+      "ms": "by the time the client arrived ialah masa lampau, jadi kata kerja juga mesti lampau."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Have been + -ing for an activity still going on (since January); had + participle for something done before another past moment.",
+    "ja": "今も続いている活動には have been＋-ing（since January）、過去のある時点より前に終わったことには had＋過去分詞。",
+    "ja_en": "For an activity still continuing, have been + -ing (since January). For something finished before a point in the past, had + past participle.",
+    "ms": "Have been + -ing untuk aktiviti yang masih berterusan (since January); had + participle untuk sesuatu yang selesai sebelum satu titik lampau."
+   }
+  },
+  {
+   "id": "pp-34",
+   "type": "choose",
+   "band": 4,
+   "topic": "experience",
+   "context": "After a pitch at Kenari Foods",
+   "prompt": "That was the best presentation I ___.",
+   "options": [
+    {
+     "text": "have ever seen",
+     "meaning": {
+      "en": "have ever seen = present perfect; the best ... I have ever + past participle.",
+      "ja": "have ever seen ＝ 現在完了。the best ... I have ever＋過去分詞。",
+      "ja_en": "have ever seen = present perfect. the best ... I have ever + past participle.",
+      "ms": "have ever seen = present perfect; the best ... I have ever + past participle."
+     },
+     "why": {
+      "en": "After a superlative, ever counts up to now: the best I've ever seen.",
+      "ja": "最上級の後の ever は今までを数えます：the best I've ever seen。",
+      "ja_en": "ever after a superlative counts up to now: the best I've ever seen.",
+      "ms": "Selepas superlatif, ever mengira sehingga kini: the best I've ever seen."
+     }
+    },
+    {
+     "text": "ever saw",
+     "meaning": {
+      "en": "ever saw = past simple; after the best ... I, careful English uses have ever seen.",
+      "ja": "ever saw ＝ 過去形。the best ... I の後は、きちんとした英語では have ever seen。",
+      "ja_en": "ever saw = past tense. After the best ... I, careful English uses have ever seen.",
+      "ms": "ever saw = past simple; selepas the best ... I, bahasa Inggeris rapi guna have ever seen."
+     },
+     "why": {
+      "en": "The sentence is in the present (It's the best), so the experience runs up to now.",
+      "ja": "文が現在（It's the best）なので、経験は今までのことです。",
+      "ja_en": "The sentence is present (It's the best), so the experience is up to now.",
+      "ms": "Ayat dalam masa kini (It's the best), jadi pengalaman sehingga kini."
+     }
+    },
+    {
+     "text": "ever see",
+     "meaning": {
+      "en": "ever see = present; ever see doesn't fit; use have ever seen.",
+      "ja": "ever see ＝ 現在形。ever see は合わない。have ever seen。",
+      "ja_en": "ever see = present. ever see doesn't fit. have ever seen.",
+      "ms": "ever see = present; ever see tidak sesuai; guna have ever seen."
+     },
+     "why": {
+      "en": "Experience up to now needs have + past participle.",
+      "ja": "今までの経験には have＋過去分詞が必要です。",
+      "ja_en": "Experience up to now needs have + past participle.",
+      "ms": "Pengalaman sehingga kini perlu have + past participle."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Experience up to now: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = still there; has been = went and came back.",
+    "ja": "今までの経験：Have you ever been...? This is the first time I've been... the best I've ever seen。has gone ＝ まだそこにいる、has been ＝ 行って戻った。",
+    "ja_en": "Experience up to now: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = still there, has been = went and came back.",
+    "ms": "Pengalaman sehingga kini: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = masih di sana; has been = pergi dan sudah kembali."
+   }
+  },
+  {
+   "id": "pp-35",
+   "type": "choose",
+   "band": 4,
+   "topic": "pp_ps",
+   "context": "Newsletter at Tsubame Components",
+   "prompt": "The CEO ___ the new plant last Tuesday.",
+   "options": [
+    {
+     "text": "visited",
+     "meaning": {
+      "en": "visited = past simple; last Tuesday is a finished time, so no have.",
+      "ja": "visited ＝ 過去形。last Tuesday は終わった時なので have は使わない。",
+      "ja_en": "visited = past tense. last Tuesday is a finished time, so have is not used.",
+      "ms": "visited = past simple; last Tuesday ialah masa yang sudah tamat, jadi tiada have."
+     },
+     "why": {
+      "en": "last Tuesday names a finished time in the past, so use the past simple.",
+      "ja": "last Tuesday は過去の終わった時を示すので、過去形を使います。",
+      "ja_en": "last Tuesday shows a finished time in the past, so use the past tense.",
+      "ms": "last Tuesday menamakan masa lampau yang sudah tamat, jadi guna past simple."
+     }
+    },
+    {
+     "text": "has visited",
+     "meaning": {
+      "en": "has visited = present perfect; it can't go with a finished time like last Tuesday.",
+      "ja": "has visited ＝ 現在完了。last Tuesday のような終わった時とは使えない。",
+      "ja_en": "has visited = present perfect. Can't be used with a finished time like last Tuesday.",
+      "ms": "has visited = present perfect; tidak boleh dengan masa yang sudah tamat seperti last Tuesday."
+     },
+     "why": {
+      "en": "The present perfect links the past to now, so it never goes with a finished time like last Tuesday.",
+      "ja": "現在完了は過去と今をつなぐので、last Tuesday のような終わった時とは一緒に使いません。",
+      "ja_en": "The present perfect connects past and now, so it isn't used together with a finished time like last Tuesday.",
+      "ms": "Present perfect menghubungkan masa lampau dengan sekarang, jadi tidak digunakan dengan masa tamat seperti last Tuesday."
+     }
+    },
+    {
+     "text": "has been visiting",
+     "meaning": {
+      "en": "has been visiting = present perfect; it can't go with a finished time like last Tuesday.",
+      "ja": "has been visiting ＝ 現在完了。last Tuesday のような終わった時とは使えない。",
+      "ja_en": "has been visiting = present perfect. Can't be used with a finished time like last Tuesday.",
+      "ms": "has been visiting = present perfect; tidak boleh dengan masa yang sudah tamat seperti last Tuesday."
+     },
+     "why": {
+      "en": "The present perfect links the past to now, so it never goes with a finished time like last Tuesday.",
+      "ja": "現在完了は過去と今をつなぐので、last Tuesday のような終わった時とは一緒に使いません。",
+      "ja_en": "The present perfect connects past and now, so it isn't used together with a finished time like last Tuesday.",
+      "ms": "Present perfect menghubungkan masa lampau dengan sekarang, jadi tidak digunakan dengan masa tamat seperti last Tuesday."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Past simple for a finished time (yesterday, last week, in 2019, two days ago, when?). Present perfect for up to now, with no finished time: I've lost my badge.",
+    "ja": "終わった時（yesterday, last week, in 2019, two days ago, when?）には過去形。終わった時がなく、今までのことなら現在完了：I've lost my badge。",
+    "ja_en": "Past tense for finished times (yesterday, last week, in 2019, two days ago, when?). If no finished time and up to now, present perfect: I've lost my badge.",
+    "ms": "Past simple untuk masa tamat (yesterday, last week, in 2019, two days ago, when?). Present perfect untuk sehingga kini, tanpa masa tamat: I've lost my badge."
+   }
+  },
+  {
+   "id": "pp-36",
+   "type": "choose",
+   "band": 4,
+   "topic": "since_for",
+   "context": "Market report at Seri Mas Logistics",
+   "prompt": "Fuel prices ___ steadily since the new tax was introduced.",
+   "options": [
+    {
+     "text": "have risen",
+     "meaning": {
+      "en": "have risen = present perfect; it started in the past and is still true now (since the new tax).",
+      "ja": "have risen ＝ 現在完了。過去に始まり、今も続いている（since the new tax）。",
+      "ja_en": "have risen = present perfect. Started in the past and still continues now (since the new tax).",
+      "ms": "have risen = present perfect; bermula pada masa lampau dan masih benar sekarang (since the new tax)."
+     },
+     "why": {
+      "en": "since the new tax reaches up to now, so English uses have + past participle.",
+      "ja": "since the new tax は今まで続いているので、英語では have＋過去分詞を使います。",
+      "ja_en": "since the new tax continues until now, so in English use have + past participle.",
+      "ms": "since the new tax sampai ke sekarang, jadi bahasa Inggeris guna have + past participle."
+     }
+    },
+    {
+     "text": "are rising",
+     "meaning": {
+      "en": "are rising = present tense; with since the new tax, English needs the present perfect.",
+      "ja": "are rising ＝ 現在形。since the new tax があると英語では現在完了が必要。",
+      "ja_en": "are rising = present tense. With since the new tax, English needs the present perfect.",
+      "ms": "are rising = present tense; dengan since the new tax, bahasa Inggeris perlu present perfect."
+     },
+     "why": {
+      "en": "Japanese 〜しています covers this, but English uses have + past participle with since the new tax.",
+      "ja": "日本語の「〜しています」で言えますが、英語では since the new tax と一緒に have＋過去分詞を使います。",
+      "ja_en": "In Japanese '~shite imasu' works, but in English use have + past participle with since the new tax.",
+      "ms": "Bahasa Jepun 〜しています merangkumi ini, tetapi bahasa Inggeris guna have + past participle dengan since the new tax."
+     }
+    },
+    {
+     "text": "rose",
+     "meaning": {
+      "en": "rose = past simple; it sounds finished, but since the new tax means it still goes on.",
+      "ja": "rose ＝ 過去形。終わったように聞こえるが、since the new tax は今も続いている。",
+      "ja_en": "rose = past tense. It sounds finished, but since the new tax still continues now.",
+      "ms": "rose = past simple; bunyinya sudah tamat, tetapi since the new tax bermaksud masih berterusan."
+     },
+     "why": {
+      "en": "The past simple would mean it stopped. With since the new tax, it hasn't.",
+      "ja": "過去形だと終わったという意味になります。since the new tax があるので、まだ終わっていません。",
+      "ja_en": "With past tense it would mean it ended. Because there is since the new tax, it hasn't ended yet.",
+      "ms": "Past simple bermaksud ia sudah berhenti. Dengan since the new tax, ia belum berhenti."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Up to now: have + past participle with for (a length: for ten years) or since (a start: since March). Japanese 〜しています is have worked, not work.",
+    "ja": "今まで：have＋過去分詞に for（長さ：for ten years）か since（起点：since March）。日本語の「〜しています」は work ではなく have worked。",
+    "ja_en": "Up to now: have + past participle with for (length: for ten years) or since (start point: since March). Japanese '~shite imasu' is have worked, not work.",
+    "ms": "Sehingga kini: have + past participle dengan for (tempoh: for ten years) atau since (titik mula: since March). 〜しています dalam bahasa Jepun ialah have worked, bukan work."
+   }
+  },
+  {
+   "id": "pp-37",
+   "type": "choose",
+   "band": 4,
+   "topic": "since_for",
+   "context": "Meeting an old client at a trade fair",
+   "prompt": "I ___ you for ages! How have you been?",
+   "options": [
+    {
+     "text": "haven't seen",
+     "meaning": {
+      "en": "haven't seen = present perfect; it started in the past and is still true now (for ages).",
+      "ja": "haven't seen ＝ 現在完了。過去に始まり、今も続いている（for ages）。",
+      "ja_en": "haven't seen = present perfect. Started in the past and still continues now (for ages).",
+      "ms": "haven't seen = present perfect; bermula pada masa lampau dan masih benar sekarang (for ages)."
+     },
+     "why": {
+      "en": "for ages reaches up to now, so English uses have + past participle.",
+      "ja": "for ages は今まで続いているので、英語では have＋過去分詞を使います。",
+      "ja_en": "for ages continues until now, so in English use have + past participle.",
+      "ms": "for ages sampai ke sekarang, jadi bahasa Inggeris guna have + past participle."
+     }
+    },
+    {
+     "text": "am not seeing",
+     "meaning": {
+      "en": "am not seeing = present tense; with for ages, English needs the present perfect.",
+      "ja": "am not seeing ＝ 現在形。for ages があると英語では現在完了が必要。",
+      "ja_en": "am not seeing = present tense. With for ages, English needs the present perfect.",
+      "ms": "am not seeing = present tense; dengan for ages, bahasa Inggeris perlu present perfect."
+     },
+     "why": {
+      "en": "Japanese 〜しています covers this, but English uses have + past participle with for ages.",
+      "ja": "日本語の「〜しています」で言えますが、英語では for ages と一緒に have＋過去分詞を使います。",
+      "ja_en": "In Japanese '~shite imasu' works, but in English use have + past participle with for ages.",
+      "ms": "Bahasa Jepun 〜しています merangkumi ini, tetapi bahasa Inggeris guna have + past participle dengan for ages."
+     }
+    },
+    {
+     "text": "didn't see",
+     "meaning": {
+      "en": "didn't see = past simple; it sounds finished, but for ages means it still goes on.",
+      "ja": "didn't see ＝ 過去形。終わったように聞こえるが、for ages は今も続いている。",
+      "ja_en": "didn't see = past tense. It sounds finished, but for ages still continues now.",
+      "ms": "didn't see = past simple; bunyinya sudah tamat, tetapi for ages bermaksud masih berterusan."
+     },
+     "why": {
+      "en": "The past simple would mean it stopped. With for ages, it hasn't.",
+      "ja": "過去形だと終わったという意味になります。for ages があるので、まだ終わっていません。",
+      "ja_en": "With past tense it would mean it ended. Because there is for ages, it hasn't ended yet.",
+      "ms": "Past simple bermaksud ia sudah berhenti. Dengan for ages, ia belum berhenti."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Up to now: have + past participle with for (a length: for ten years) or since (a start: since March). Japanese 〜しています is have worked, not work.",
+    "ja": "今まで：have＋過去分詞に for（長さ：for ten years）か since（起点：since March）。日本語の「〜しています」は work ではなく have worked。",
+    "ja_en": "Up to now: have + past participle with for (length: for ten years) or since (start point: since March). Japanese '~shite imasu' is have worked, not work.",
+    "ms": "Sehingga kini: have + past participle dengan for (tempoh: for ten years) atau since (titik mula: since March). 〜しています dalam bahasa Jepun ialah have worked, bukan work."
+   }
+  },
+  {
+   "id": "pp-38",
+   "type": "choose",
+   "band": 4,
+   "topic": "pp_ps",
+   "context": "At the security desk of Aozora Electronics",
+   "prompt": "Sorry, I ___ my badge at home, so I need a visitor pass.",
+   "options": [
+    {
+     "text": "have left",
+     "meaning": {
+      "en": "have left = present perfect; a past action with a result now (no badge today).",
+      "ja": "have left ＝ 現在完了。過去の動作の結果が今ある（今日バッジがない）。",
+      "ja_en": "have left = present perfect. The result of a past action exists now (no badge today).",
+      "ms": "have left = present perfect; tindakan lampau dengan kesan sekarang (tiada lencana hari ini)."
+     },
+     "why": {
+      "en": "The badge is still at home now, so the result links to now: have left.",
+      "ja": "バッジは今も家にあるので、結果が今とつながっています：have left。",
+      "ja_en": "The badge is still at home now, so the result connects to now: have left.",
+      "ms": "Lencana masih di rumah sekarang, jadi kesannya berkait dengan sekarang: have left."
+     }
+    },
+    {
+     "text": "leave",
+     "meaning": {
+      "en": "leave = present simple; it means a habit, not what happened today.",
+      "ja": "leave ＝ 現在形。習慣の意味になり、今日の出来事ではない。",
+      "ja_en": "leave = present tense. It becomes a habit meaning, not today's event.",
+      "ms": "leave = present simple; bermaksud tabiat, bukan apa yang berlaku hari ini."
+     },
+     "why": {
+      "en": "I leave my badge at home sounds like you do it every day.",
+      "ja": "I leave my badge at home だと毎日そうしているように聞こえます。",
+      "ja_en": "I leave my badge at home sounds like you do so every day.",
+      "ms": "I leave my badge at home bunyinya seperti anda buat setiap hari."
+     }
+    },
+    {
+     "text": "had left",
+     "meaning": {
+      "en": "had left = past perfect; it's for an earlier past, but this is about up to now.",
+      "ja": "had left ＝ 過去完了。過去のさらに前を表すが、ここは今までの話。",
+      "ja_en": "had left = past perfect. Expresses further before the past, but here it's about up to now.",
+      "ms": "had left = past perfect; untuk masa lampau yang lebih awal, tetapi ini tentang sehingga kini."
+     },
+     "why": {
+      "en": "Had + participle looks back from a past moment. This sentence looks back from now.",
+      "ja": "had＋過去分詞は過去のある時点から振り返ります。この文は今から振り返っています。",
+      "ja_en": "had + participle looks back from a point in the past. This sentence looks back from now.",
+      "ms": "Had + participle melihat ke belakang dari satu titik lampau. Ayat ini melihat dari sekarang."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Past simple for a finished time (yesterday, last week, in 2019, two days ago, when?). Present perfect for up to now, with no finished time: I've lost my badge.",
+    "ja": "終わった時（yesterday, last week, in 2019, two days ago, when?）には過去形。終わった時がなく、今までのことなら現在完了：I've lost my badge。",
+    "ja_en": "Past tense for finished times (yesterday, last week, in 2019, two days ago, when?). If no finished time and up to now, present perfect: I've lost my badge.",
+    "ms": "Past simple untuk masa tamat (yesterday, last week, in 2019, two days ago, when?). Present perfect untuk sehingga kini, tanpa masa tamat: I've lost my badge."
+   }
+  },
+  {
+   "id": "pp-39",
+   "type": "choose",
+   "band": 4,
+   "topic": "since_for",
+   "context": "Email to an old business contact",
+   "prompt": "It's been two years ___ we last met.",
+   "options": [
+    {
+     "text": "since",
+     "meaning": {
+      "en": "since = from the time when: It's been two years since we last met.",
+      "ja": "since ＝ 〜して以来：It's been two years since we last met。",
+      "ja_en": "since = since ~: It's been two years since we last met.",
+      "ms": "since = sejak masa itu: It's been two years since we last met."
+     },
+     "why": {
+      "en": "Since can join a clause: since we last met.",
+      "ja": "since は節をつなげられます：since we last met。",
+      "ja_en": "since can connect a clause: since we last met.",
+      "ms": "Since boleh menyambung klausa: since we last met."
+     }
+    },
+    {
+     "text": "for",
+     "meaning": {
+      "en": "for = before a length of time, not before a clause like we last met.",
+      "ja": "for ＝ 期間の前に置き、we last met のような節の前には置かない。",
+      "ja_en": "for = put before a period, not before a clause like we last met.",
+      "ms": "for = sebelum tempoh masa, bukan sebelum klausa seperti we last met."
+     },
+     "why": {
+      "en": "Two years is already the length; the clause after it needs since.",
+      "ja": "two years がすでに長さです。その後の節には since が必要です。",
+      "ja_en": "two years is already the length. The clause after it needs since.",
+      "ms": "Two years sudah tempohnya; klausa selepasnya perlu since."
+     }
+    },
+    {
+     "text": "ago",
+     "meaning": {
+      "en": "ago = after a length of time, not before a clause.",
+      "ja": "ago ＝ 期間の後に置き、節の前には置かない。",
+      "ja_en": "ago = put after a period, not before a clause.",
+      "ms": "ago = selepas tempoh masa, bukan sebelum klausa."
+     },
+     "why": {
+      "en": "You could say We last met two years ago, but not ago we last met.",
+      "ja": "We last met two years ago とは言えますが、ago we last met とは言えません。",
+      "ja_en": "You can say We last met two years ago, but not ago we last met.",
+      "ms": "Boleh sebut We last met two years ago, tetapi bukan ago we last met."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Up to now: have + past participle with for (a length: for ten years) or since (a start: since March). Japanese 〜しています is have worked, not work.",
+    "ja": "今まで：have＋過去分詞に for（長さ：for ten years）か since（起点：since March）。日本語の「〜しています」は work ではなく have worked。",
+    "ja_en": "Up to now: have + past participle with for (length: for ten years) or since (start point: since March). Japanese '~shite imasu' is have worked, not work.",
+    "ms": "Sehingga kini: have + past participle dengan for (tempoh: for ten years) atau since (titik mula: since March). 〜しています dalam bahasa Jepun ialah have worked, bukan work."
+   }
+  },
+  {
+   "id": "pp-40",
+   "type": "choose",
+   "band": 4,
+   "topic": "pp_ps",
+   "context": "HR update at Mutiara Digital",
+   "prompt": "Our team ___ twelve new staff over the past six months.",
+   "options": [
+    {
+     "text": "has hired",
+     "meaning": {
+      "en": "has hired = present perfect; over the past six months is a period that isn't finished yet.",
+      "ja": "has hired ＝ 現在完了。over the past six months はまだ終わっていない期間。",
+      "ja_en": "has hired = present perfect. over the past six months is a period that hasn't finished yet.",
+      "ms": "has hired = present perfect; over the past six months ialah tempoh yang belum tamat."
+     },
+     "why": {
+      "en": "over the past six months runs up to now, so use the present perfect.",
+      "ja": "over the past six months は今まで続く期間なので、現在完了を使います。",
+      "ja_en": "over the past six months is a period continuing until now, so use present perfect.",
+      "ms": "over the past six months berterusan sehingga kini, jadi guna present perfect."
+     }
+    },
+    {
+     "text": "hires",
+     "meaning": {
+      "en": "hires = present tense; with over the past six months, English needs the present perfect.",
+      "ja": "hires ＝ 現在形。over the past six months があると英語では現在完了が必要。",
+      "ja_en": "hires = present tense. With over the past six months, English needs the present perfect.",
+      "ms": "hires = present tense; dengan over the past six months, bahasa Inggeris perlu present perfect."
+     },
+     "why": {
+      "en": "Japanese 〜しています covers this, but English uses have + past participle with over the past six months.",
+      "ja": "日本語の「〜しています」で言えますが、英語では over the past six months と一緒に have＋過去分詞を使います。",
+      "ja_en": "In Japanese '~shite imasu' works, but in English use have + past participle with over the past six months.",
+      "ms": "Bahasa Jepun 〜しています merangkumi ini, tetapi bahasa Inggeris guna have + past participle dengan over the past six months."
+     }
+    },
+    {
+     "text": "had hired",
+     "meaning": {
+      "en": "had hired = past perfect; it's for an earlier past, but this is about up to now.",
+      "ja": "had hired ＝ 過去完了。過去のさらに前を表すが、ここは今までの話。",
+      "ja_en": "had hired = past perfect. Expresses further before the past, but here it's about up to now.",
+      "ms": "had hired = past perfect; untuk masa lampau yang lebih awal, tetapi ini tentang sehingga kini."
+     },
+     "why": {
+      "en": "Had + participle looks back from a past moment. This sentence looks back from now.",
+      "ja": "had＋過去分詞は過去のある時点から振り返ります。この文は今から振り返っています。",
+      "ja_en": "had + participle looks back from a point in the past. This sentence looks back from now.",
+      "ms": "Had + participle melihat ke belakang dari satu titik lampau. Ayat ini melihat dari sekarang."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Past simple for a finished time (yesterday, last week, in 2019, two days ago, when?). Present perfect for up to now, with no finished time: I've lost my badge.",
+    "ja": "終わった時（yesterday, last week, in 2019, two days ago, when?）には過去形。終わった時がなく、今までのことなら現在完了：I've lost my badge。",
+    "ja_en": "Past tense for finished times (yesterday, last week, in 2019, two days ago, when?). If no finished time and up to now, present perfect: I've lost my badge.",
+    "ms": "Past simple untuk masa tamat (yesterday, last week, in 2019, two days ago, when?). Present perfect untuk sehingga kini, tanpa masa tamat: I've lost my badge."
+   }
+  },
+  {
+   "id": "pp-41",
+   "type": "fix",
+   "band": 4,
+   "topic": "pp_ps",
+   "context": "Email after a meeting at Hoshizora Trading",
+   "sentence": "As we [have discussed] at last week's meeting, the price will rise in May.",
+   "options": [
+    {
+     "text": "discussed",
+     "meaning": {
+      "en": "discussed = past simple; at last week's meeting is a finished time, so no have.",
+      "ja": "discussed ＝ 過去形。at last week's meeting は終わった時なので have は使わない。",
+      "ja_en": "discussed = past tense. at last week's meeting is a finished time, so have is not used.",
+      "ms": "discussed = past simple; at last week's meeting ialah masa yang sudah tamat, jadi tiada have."
+     },
+     "why": {
+      "en": "at last week's meeting names a finished time in the past, so use the past simple.",
+      "ja": "at last week's meeting は過去の終わった時を示すので、過去形を使います。",
+      "ja_en": "at last week's meeting shows a finished time in the past, so use the past tense.",
+      "ms": "at last week's meeting menamakan masa lampau yang sudah tamat, jadi guna past simple."
+     }
+    },
+    {
+     "text": "have discuss",
+     "meaning": {
+      "en": "have discuss = wrong form; after have or has, use the past participle.",
+      "ja": "have discuss ＝ 形のまちがい。have/has の後は過去分詞。",
+      "ja_en": "have discuss = wrong form. After have/has, past participle.",
+      "ms": "have discuss = bentuk salah; selepas have atau has, guna past participle."
+     },
+     "why": {
+      "en": "Have needs a past participle after it (signed, sent), and here the time is finished anyway.",
+      "ja": "have の後には過去分詞（signed, sent）が必要です。しかもここでは時が終わっています。",
+      "ja_en": "After have a past participle (signed, sent) is needed. Moreover, here the time is finished.",
+      "ms": "Have perlu past participle selepasnya (signed, sent), dan di sini masanya sudah tamat."
+     }
+    },
+    {
+     "text": "discuss",
+     "meaning": {
+      "en": "discuss = present tense; last week's meeting is in the past, so use the past simple.",
+      "ja": "discuss ＝ 現在形。last week's meeting は過去なので過去形を使う。",
+      "ja_en": "discuss = present tense. last week's meeting is past, so use past tense.",
+      "ms": "discuss = present tense; last week's meeting ialah masa lampau, jadi guna past simple."
+     },
+     "why": {
+      "en": "last week's meeting is a past time, so the verb must be past too.",
+      "ja": "last week's meeting は過去の時なので、動詞も過去形にします。",
+      "ja_en": "last week's meeting is a past time, so make the verb past too.",
+      "ms": "last week's meeting ialah masa lampau, jadi kata kerja juga mesti lampau."
+     }
+    }
+   ],
+   "corrected": "As we discussed at last week's meeting, the price will rise in May.",
+   "rule": {
+    "en": "Past simple for a finished time (yesterday, last week, in 2019, two days ago, when?). Present perfect for up to now, with no finished time: I've lost my badge.",
+    "ja": "終わった時（yesterday, last week, in 2019, two days ago, when?）には過去形。終わった時がなく、今までのことなら現在完了：I've lost my badge。",
+    "ja_en": "Past tense for finished times (yesterday, last week, in 2019, two days ago, when?). If no finished time and up to now, present perfect: I've lost my badge.",
+    "ms": "Past simple untuk masa tamat (yesterday, last week, in 2019, two days ago, when?). Present perfect untuk sehingga kini, tanpa masa tamat: I've lost my badge."
+   }
+  },
+  {
+   "id": "pp-42",
+   "type": "fix",
+   "band": 4,
+   "topic": "since_for",
+   "context": "Self-introduction at a networking event",
+   "sentence": "I [am living] in Kuala Lumpur since 2018.",
+   "options": [
+    {
+     "text": "have lived",
+     "meaning": {
+      "en": "have lived = present perfect; it started in the past and is still true now (since 2018).",
+      "ja": "have lived ＝ 現在完了。過去に始まり、今も続いている（since 2018）。",
+      "ja_en": "have lived = present perfect. Started in the past and still continues now (since 2018).",
+      "ms": "have lived = present perfect; bermula pada masa lampau dan masih benar sekarang (since 2018)."
+     },
+     "why": {
+      "en": "since 2018 reaches up to now, so English uses have + past participle.",
+      "ja": "since 2018 は今まで続いているので、英語では have＋過去分詞を使います。",
+      "ja_en": "since 2018 continues until now, so in English use have + past participle.",
+      "ms": "since 2018 sampai ke sekarang, jadi bahasa Inggeris guna have + past participle."
+     }
+    },
+    {
+     "text": "live",
+     "meaning": {
+      "en": "live = present tense; with since 2018, English needs the present perfect.",
+      "ja": "live ＝ 現在形。since 2018 があると英語では現在完了が必要。",
+      "ja_en": "live = present tense. With since 2018, English needs the present perfect.",
+      "ms": "live = present tense; dengan since 2018, bahasa Inggeris perlu present perfect."
+     },
+     "why": {
+      "en": "Japanese 〜しています covers this, but English uses have + past participle with since 2018.",
+      "ja": "日本語の「〜しています」で言えますが、英語では since 2018 と一緒に have＋過去分詞を使います。",
+      "ja_en": "In Japanese '~shite imasu' works, but in English use have + past participle with since 2018.",
+      "ms": "Bahasa Jepun 〜しています merangkumi ini, tetapi bahasa Inggeris guna have + past participle dengan since 2018."
+     }
+    },
+    {
+     "text": "lived",
+     "meaning": {
+      "en": "lived = past simple; it sounds finished, but since 2018 means it still goes on.",
+      "ja": "lived ＝ 過去形。終わったように聞こえるが、since 2018 は今も続いている。",
+      "ja_en": "lived = past tense. It sounds finished, but since 2018 still continues now.",
+      "ms": "lived = past simple; bunyinya sudah tamat, tetapi since 2018 bermaksud masih berterusan."
+     },
+     "why": {
+      "en": "The past simple would mean it stopped. With since 2018, it hasn't.",
+      "ja": "過去形だと終わったという意味になります。since 2018 があるので、まだ終わっていません。",
+      "ja_en": "With past tense it would mean it ended. Because there is since 2018, it hasn't ended yet.",
+      "ms": "Past simple bermaksud ia sudah berhenti. Dengan since 2018, ia belum berhenti."
+     }
+    }
+   ],
+   "corrected": "I have lived in Kuala Lumpur since 2018.",
+   "rule": {
+    "en": "Up to now: have + past participle with for (a length: for ten years) or since (a start: since March). Japanese 〜しています is have worked, not work.",
+    "ja": "今まで：have＋過去分詞に for（長さ：for ten years）か since（起点：since March）。日本語の「〜しています」は work ではなく have worked。",
+    "ja_en": "Up to now: have + past participle with for (length: for ten years) or since (start point: since March). Japanese '~shite imasu' is have worked, not work.",
+    "ms": "Sehingga kini: have + past participle dengan for (tempoh: for ten years) atau since (titik mula: since March). 〜しています dalam bahasa Jepun ialah have worked, bukan work."
+   }
+  },
+  {
+   "id": "pp-43",
+   "type": "fix",
+   "band": 4,
+   "topic": "experience",
+   "context": "Message about a colleague at Kenari Foods",
+   "sentence": "She has [went] to Tokyo for a meeting, so she's away until Friday.",
+   "options": [
+    {
+     "text": "gone",
+     "meaning": {
+      "en": "gone = past participle; have or has + past participle (go, went, gone).",
+      "ja": "gone ＝ 過去分詞。have/has＋過去分詞（go, went, gone）。",
+      "ja_en": "gone = past participle. have/has + past participle (go, went, gone).",
+      "ms": "gone = past participle; have atau has + past participle (go, went, gone)."
+     },
+     "why": {
+      "en": "After have or has, use the third form of the verb (go, went, gone).",
+      "ja": "have や has の後には動詞の第三形（go, went, gone）を使います。",
+      "ja_en": "After have or has, use the verb's third form (go, went, gone).",
+      "ms": "Selepas have atau has, guna bentuk ketiga kata kerja (go, went, gone)."
+     }
+    },
+    {
+     "text": "go",
+     "meaning": {
+      "en": "go = base form; after has, use the past participle (gone).",
+      "ja": "go ＝ 原形。has の後は過去分詞（gone）。",
+      "ja_en": "go = base form. After has, past participle (gone).",
+      "ms": "go = bentuk dasar; selepas has, guna past participle (gone)."
+     },
+     "why": {
+      "en": "Go, went, gone: after has, use the third form.",
+      "ja": "go, went, gone：has の後は第三形です。",
+      "ja_en": "go, went, gone: after has, the third form.",
+      "ms": "Go, went, gone: selepas has, guna bentuk ketiga."
+     }
+    },
+    {
+     "text": "going",
+     "meaning": {
+      "en": "going = -ing form; has going isn't English. Use has gone.",
+      "ja": "going ＝ -ing 形。has going という英語はない。has gone。",
+      "ja_en": "going = -ing form. There is no English has going. has gone.",
+      "ms": "going = bentuk -ing; has going bukan bahasa Inggeris. Guna has gone."
+     },
+     "why": {
+      "en": "Has + -ing isn't a tense. For up to now, use has gone.",
+      "ja": "has＋-ing という時制はありません。今までのことなら has gone です。",
+      "ja_en": "has + -ing isn't a tense. For up to now, has gone.",
+      "ms": "Has + -ing bukan kala. Untuk sehingga kini, guna has gone."
+     }
+    }
+   ],
+   "corrected": "She has gone to Tokyo for a meeting, so she's away until Friday.",
+   "rule": {
+    "en": "Experience up to now: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = still there; has been = went and came back.",
+    "ja": "今までの経験：Have you ever been...? This is the first time I've been... the best I've ever seen。has gone ＝ まだそこにいる、has been ＝ 行って戻った。",
+    "ja_en": "Experience up to now: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = still there, has been = went and came back.",
+    "ms": "Pengalaman sehingga kini: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = masih di sana; has been = pergi dan sudah kembali."
+   }
+  },
+  {
+   "id": "pp-44",
+   "type": "build",
+   "band": 4,
+   "topic": "perfect_more",
+   "context": "Project update at Midori Engineering",
+   "target": "We have been working on this since January.",
+   "distractors": [
+    "are"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Have been + -ing for an activity still going on (since January); had + participle for something done before another past moment.",
+    "ja": "今も続いている活動には have been＋-ing（since January）、過去のある時点より前に終わったことには had＋過去分詞。",
+    "ja_en": "For an activity still continuing, have been + -ing (since January). For something finished before a point in the past, had + past participle.",
+    "ms": "Have been + -ing untuk aktiviti yang masih berterusan (since January); had + participle untuk sesuatu yang selesai sebelum satu titik lampau."
+   }
+  },
+  {
+   "id": "pp-45",
+   "type": "build",
+   "band": 4,
+   "topic": "experience",
+   "context": "After a pitch at Kenari Foods",
+   "target": "It is the best presentation I have ever seen.",
+   "distractors": [
+    "saw"
+   ],
+   "direction": "back",
+   "rule": {
+    "en": "Experience up to now: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = still there; has been = went and came back.",
+    "ja": "今までの経験：Have you ever been...? This is the first time I've been... the best I've ever seen。has gone ＝ まだそこにいる、has been ＝ 行って戻った。",
+    "ja_en": "Experience up to now: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = still there, has been = went and came back.",
+    "ms": "Pengalaman sehingga kini: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = masih di sana; has been = pergi dan sudah kembali."
+   }
+  }
+ ]
+}

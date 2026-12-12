@@ -294,10 +294,14 @@ English learners' packs; Malay and Japanese learners have their own (see "Focus 
 
 **Trouble spots for Japanese speakers** (`group: "trouble"`; Sam, 12 Dec 2026): a pack may set `group`, and Focus
 home then lists it under that group's heading after the other packs. The trouble-spot packs are ordinary grammar packs
-on the English that Japanese speakers most often get wrong: `articles` (a, an, the, no article) and `countables`
-(plurals, uncountable nouns, many/much, fewer/less, verb agreement). Each has 45 items, 15 per band. Keep them apart from
+on the English that Japanese speakers most often get wrong: `articles` (a, an, the, no article), `countables`
+(plurals, uncountable nouns, many/much, fewer/less, verb agreement), `in-on-at` (in, on, at for time, place and
+transport, and no preposition before next, last, every, this) and `present-perfect` (present perfect or past simple,
+since/for/ago, yet/already, ever and been/gone, with have been doing and had done at band 4). Each has 45 items, 15 per
+band. Keep them apart from
 `tenses` and `prepositions`: reuse none of those packs' sentences, and point the rule notes at why the slip happens for
-a Japanese speaker (no articles, no plural marking, no countable/uncountable split). "(no article)" may be a wrong
+a Japanese speaker (no articles, no plural marking, no countable/uncountable split, one particle に for in/on/at,
+and 〜しています covering both is doing and has done). "(no article)" may be a wrong
 `choose` option; a right answer with no article goes in a `fix` item with an empty option.
 
 **Finish the email** (`kind: "email"`): `emails`, each with `topic`, `brief` (`who`, `why`, `relationship`), `subject`,

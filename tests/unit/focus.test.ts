@@ -145,7 +145,7 @@ describe('Focus content (Sam, 15 Nov 2026 brief)', () => {
 
   // Trouble spots for Japanese speakers (Sam, 12 Dec 2026): their own shelf on Focus home.
   it('trouble-spot grammar packs: 45 items, 15 per band, all three item types, on the trouble shelf', () => {
-    for (const id of ['articles', 'countables']) {
+    for (const id of ['articles', 'countables', 'in-on-at', 'present-perfect']) {
       const g = read<GrammarPack>(`${id}.json`);
       expect(g.group, id).toBe('trouble');
       expect(g.items, id).toHaveLength(45);

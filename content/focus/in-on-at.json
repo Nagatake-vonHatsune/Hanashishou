@@ -1,0 +1,2549 @@
+{
+ "id": "in-on-at",
+ "kind": "grammar",
+ "icon": "🗓️",
+ "order": 8,
+ "group": "trouble",
+ "title": {
+  "en": "in, on and at",
+  "ja": "in, on, at の使い分け",
+  "ja_en": "Using in, on, at",
+  "ms": "in, on dan at"
+ },
+ "summary": {
+  "en": "in, on and at for time, place and transport, and the fixed phrases that break the rules.",
+  "ja": "時・場所・乗り物の in, on, at と、規則どおりにならない決まった言い方。",
+  "ja_en": "in, on, at for time, place, vehicles, and fixed expressions that don't follow the rules.",
+  "ms": "in, on dan at untuk masa, tempat dan pengangkutan, serta frasa tetap yang melanggar peraturan."
+ },
+ "topics": {
+  "time": {
+   "en": "Time: at, on, in",
+   "ja": "時：at, on, in",
+   "ja_en": "Time: at, on, in",
+   "ms": "Masa: at, on, in"
+  },
+  "place": {
+   "en": "Place: at, in, on",
+   "ja": "場所：at, in, on",
+   "ja_en": "Place: at, in, on",
+   "ms": "Tempat: at, in, on"
+  },
+  "transport": {
+   "en": "Transport: on the bus, in a taxi",
+   "ja": "乗り物：on the bus, in a taxi",
+   "ja_en": "Vehicles: on the bus, in a taxi",
+   "ms": "Pengangkutan: on the bus, in a taxi"
+  },
+  "fixed": {
+   "en": "Fixed phrases",
+   "ja": "決まった言い方",
+   "ja_en": "Fixed expressions",
+   "ms": "Frasa tetap"
+  },
+  "zero": {
+   "en": "No preposition: next week",
+   "ja": "前置詞なし：next week",
+   "ja_en": "No preposition: next week",
+   "ms": "Tiada kata sendi: next week"
+  }
+ },
+ "items": [
+  {
+   "id": "ioa-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "time",
+   "context": "Planning the day at Aozora Electronics",
+   "prompt": "The client call is ___ 3:30 this afternoon.",
+   "options": [
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = an exact clock time or a short point: at 3:30, at noon, at lunchtime.",
+      "ja": "at ＝ 正確な時刻や短い時点：at 3:30, at noon, at lunchtime。",
+      "ja_en": "at = an exact time or a short point in time: at 3:30, at noon, at lunchtime.",
+      "ms": "at = waktu jam yang tepat atau satu titik: at 3:30, at noon, at lunchtime."
+     },
+     "why": {
+      "en": "3:30 is a point in time, so use at.",
+      "ja": "3:30 は時の一点なので、at を使います。",
+      "ja_en": "3:30 is one point in time, so use at.",
+      "ms": "3:30 ialah satu titik masa, jadi guna at."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = for days and dates; 3:30 takes at.",
+      "ja": "on ＝ 曜日と日付用。3:30 には at。",
+      "ja_en": "on = for days and dates. 3:30 takes at.",
+      "ms": "on = untuk hari dan tarikh; 3:30 guna at."
+     },
+     "why": {
+      "en": "On is for days and dates, like on Monday. 3:30 takes at.",
+      "ja": "on は on Monday のような曜日や日付に使います。3:30 には at です。",
+      "ja_en": "on is used for days and dates like on Monday. 3:30 takes at.",
+      "ms": "On untuk hari dan tarikh, seperti on Monday. 3:30 guna at."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = for months, years and parts of the day; 3:30 takes at.",
+      "ja": "in ＝ 月、年、一日の時間帯用。3:30 には at。",
+      "ja_en": "in = for months, years, time of day. 3:30 takes at.",
+      "ms": "in = untuk bulan, tahun dan bahagian hari; 3:30 guna at."
+     },
+     "why": {
+      "en": "In is for longer periods, like in May. 3:30 takes at.",
+      "ja": "in は in May のような長めの期間に使います。3:30 には at です。",
+      "ja_en": "in is used for longer periods like in May. 3:30 takes at.",
+      "ms": "In untuk tempoh lebih panjang, seperti in May. 3:30 guna at."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Time: at for clock times (at 3:30, at noon), on for days and dates (on Monday, on 15 May), in for longer periods (in April, in 2027, in the morning).",
+    "ja": "時：時刻は at（at 3:30, at noon）、曜日と日付は on（on Monday, on 15 May）、長めの期間は in（in April, in 2027, in the morning）。",
+    "ja_en": "Time: times are at (at 3:30, at noon), days and dates are on (on Monday, on 15 May), longer periods are in (in April, in 2027, in the morning).",
+    "ms": "Masa: at untuk waktu jam (at 3:30, at noon), on untuk hari dan tarikh (on Monday, on 15 May), in untuk tempoh lebih panjang (in April, in 2027, in the morning)."
+   }
+  },
+  {
+   "id": "ioa-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "time",
+   "context": "Email to a customer from Kenari Foods",
+   "prompt": "We will send the invoice ___ 15 January.",
+   "options": [
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = days and dates: on Monday, on 15 January, on Friday evening.",
+      "ja": "on ＝ 曜日と日付：on Monday, on 15 January, on Friday evening。",
+      "ja_en": "on = days of the week and dates: on Monday, on 15 January, on Friday evening.",
+      "ms": "on = hari dan tarikh: on Monday, on 15 January, on Friday evening."
+     },
+     "why": {
+      "en": "15 January is a day or a date, so use on.",
+      "ja": "15 January は曜日か日付なので、on を使います。",
+      "ja_en": "15 January is a day of the week or a date, so use on.",
+      "ms": "15 January ialah hari atau tarikh, jadi guna on."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = for clock times and short points; 15 January takes on.",
+      "ja": "at ＝ 時刻や短い時点用。15 January には on。",
+      "ja_en": "at = for times and short points. 15 January takes on.",
+      "ms": "at = untuk waktu jam dan titik masa; 15 January guna on."
+     },
+     "why": {
+      "en": "At is for exact times like 3 p.m. 15 January takes on.",
+      "ja": "at は午後3時のような正確な時刻に使います。15 January には on です。",
+      "ja_en": "at is used for exact times like 3 p.m. 15 January takes on.",
+      "ms": "At untuk waktu tepat seperti 3 p.m. 15 January guna on."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = for months, years and parts of the day; 15 January takes on.",
+      "ja": "in ＝ 月、年、一日の時間帯用。15 January には on。",
+      "ja_en": "in = for months, years, time of day. 15 January takes on.",
+      "ms": "in = untuk bulan, tahun dan bahagian hari; 15 January guna on."
+     },
+     "why": {
+      "en": "In is for longer periods, like in May. 15 January takes on.",
+      "ja": "in は in May のような長めの期間に使います。15 January には on です。",
+      "ja_en": "in is used for longer periods like in May. 15 January takes on.",
+      "ms": "In untuk tempoh lebih panjang, seperti in May. 15 January guna on."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Time: at for clock times (at 3:30, at noon), on for days and dates (on Monday, on 15 May), in for longer periods (in April, in 2027, in the morning).",
+    "ja": "時：時刻は at（at 3:30, at noon）、曜日と日付は on（on Monday, on 15 May）、長めの期間は in（in April, in 2027, in the morning）。",
+    "ja_en": "Time: times are at (at 3:30, at noon), days and dates are on (on Monday, on 15 May), longer periods are in (in April, in 2027, in the morning).",
+    "ms": "Masa: at untuk waktu jam (at 3:30, at noon), on untuk hari dan tarikh (on Monday, on 15 May), in untuk tempoh lebih panjang (in April, in 2027, in the morning)."
+   }
+  },
+  {
+   "id": "ioa-03",
+   "type": "choose",
+   "band": 2,
+   "topic": "time",
+   "context": "Sales update at Hoshizora Trading",
+   "prompt": "The new price list starts ___ April.",
+   "options": [
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = longer periods: months, years, weeks, parts of the day: in April, in the morning.",
+      "ja": "in ＝ 長めの期間：月、年、週、一日の時間帯：in April, in the morning。",
+      "ja_en": "in = longer periods: months, years, weeks, time of day: in April, in the morning.",
+      "ms": "in = tempoh lebih panjang: bulan, tahun, minggu, bahagian hari: in April, in the morning."
+     },
+     "why": {
+      "en": "April is a longer period, so use in.",
+      "ja": "April は長めの期間なので、in を使います。",
+      "ja_en": "April is a longer period, so use in.",
+      "ms": "April ialah tempoh yang lebih panjang, jadi guna in."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = for clock times and short points; April takes in.",
+      "ja": "at ＝ 時刻や短い時点用。April には in。",
+      "ja_en": "at = for times and short points. April takes in.",
+      "ms": "at = untuk waktu jam dan titik masa; April guna in."
+     },
+     "why": {
+      "en": "At is for exact times like 3 p.m. April takes in.",
+      "ja": "at は午後3時のような正確な時刻に使います。April には in です。",
+      "ja_en": "at is used for exact times like 3 p.m. April takes in.",
+      "ms": "At untuk waktu tepat seperti 3 p.m. April guna in."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = for days and dates; April takes in.",
+      "ja": "on ＝ 曜日と日付用。April には in。",
+      "ja_en": "on = for days and dates. April takes in.",
+      "ms": "on = untuk hari dan tarikh; April guna in."
+     },
+     "why": {
+      "en": "On is for days and dates, like on Monday. April takes in.",
+      "ja": "on は on Monday のような曜日や日付に使います。April には in です。",
+      "ja_en": "on is used for days and dates like on Monday. April takes in.",
+      "ms": "On untuk hari dan tarikh, seperti on Monday. April guna in."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Time: at for clock times (at 3:30, at noon), on for days and dates (on Monday, on 15 May), in for longer periods (in April, in 2027, in the morning).",
+    "ja": "時：時刻は at（at 3:30, at noon）、曜日と日付は on（on Monday, on 15 May）、長めの期間は in（in April, in 2027, in the morning）。",
+    "ja_en": "Time: times are at (at 3:30, at noon), days and dates are on (on Monday, on 15 May), longer periods are in (in April, in 2027, in the morning).",
+    "ms": "Masa: at untuk waktu jam (at 3:30, at noon), on untuk hari dan tarikh (on Monday, on 15 May), in untuk tempoh lebih panjang (in April, in 2027, in the morning)."
+   }
+  },
+  {
+   "id": "ioa-04",
+   "type": "choose",
+   "band": 2,
+   "topic": "place",
+   "context": "Message to a visitor at Midori Engineering",
+   "prompt": "Please wait for me ___ the reception desk.",
+   "options": [
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = a point or a place used for its purpose: at the reception desk, at the station.",
+      "ja": "at ＝ 地点や、目的のために行く場所：at the reception desk, at the station。",
+      "ja_en": "at = a point, or a place you go to for its purpose: at the reception desk, at the station.",
+      "ms": "at = satu titik atau tempat untuk tujuannya: at the reception desk, at the station."
+     },
+     "why": {
+      "en": "the reception desk is a meeting point, not a space you are inside, so use at.",
+      "ja": "the reception desk は中に入る空間ではなく待ち合わせの地点なので、at を使います。",
+      "ja_en": "the reception desk isn't a space to go inside but a meeting point, so use at.",
+      "ms": "the reception desk ialah tempat bertemu, bukan ruang yang anda masuki, jadi guna at."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = on a surface or line; the reception desk takes at.",
+      "ja": "on ＝ 面や線の上。the reception desk には at。",
+      "ja_en": "on = on a surface or line. the reception desk takes at.",
+      "ms": "on = di atas permukaan atau garisan; the reception desk guna at."
+     },
+     "why": {
+      "en": "On means touching a surface. Here we say at the reception desk.",
+      "ja": "on は面に接していることを表します。ここでは at the reception desk と言います。",
+      "ja_en": "on expresses touching a surface. Here we say at the reception desk.",
+      "ms": "On bermaksud menyentuh permukaan. Di sini kita sebut at the reception desk."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = inside a space; the reception desk takes at.",
+      "ja": "in ＝ 空間の中。the reception desk には at。",
+      "ja_en": "in = inside a space. the reception desk takes at.",
+      "ms": "in = di dalam ruang; the reception desk guna at."
+     },
+     "why": {
+      "en": "In means inside. Here we say at the reception desk.",
+      "ja": "in は「中に」という意味です。ここでは at the reception desk と言います。",
+      "ja_en": "in means 'inside'. Here we say at the reception desk.",
+      "ms": "In bermaksud di dalam. Di sini kita sebut at the reception desk."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Place: at for a point (at the desk), in for inside a space (in the box, in Penang), on for a surface or line (on the board, on page 4). Events take at: at the conference.",
+    "ja": "場所：地点は at（at the desk）、空間の中は in（in the box, in Penang）、面や線は on（on the board, on page 4）。行事は at：at the conference。",
+    "ja_en": "Place: point is at (at the desk), inside a space is in (in the box, in Penang), surface or line is on (on the board, on page 4). Events are at: at the conference.",
+    "ms": "Tempat: at untuk titik (at the desk), in untuk di dalam ruang (in the box, in Penang), on untuk permukaan atau garisan (on the board, on page 4). Acara guna at: at the conference."
+   }
+  },
+  {
+   "id": "ioa-05",
+   "type": "choose",
+   "band": 2,
+   "topic": "place",
+   "context": "Helping a new colleague at Mutiara Digital",
+   "prompt": "The spare cables are ___ the blue box under my desk.",
+   "options": [
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = inside a space or an area: in the box, in the folder, in Penang.",
+      "ja": "in ＝ 空間や地域の中：in the box, in the folder, in Penang。",
+      "ja_en": "in = inside a space or area: in the box, in the folder, in Penang.",
+      "ms": "in = di dalam ruang atau kawasan: in the box, in the folder, in Penang."
+     },
+     "why": {
+      "en": "the blue box is a space with an inside, so use in.",
+      "ja": "the blue box は中がある空間なので、in を使います。",
+      "ja_en": "the blue box is a space with an inside, so use in.",
+      "ms": "the blue box ialah ruang yang ada bahagian dalam, jadi guna in."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = a point or meeting place; the blue box takes in.",
+      "ja": "at ＝ 地点や待ち合わせ場所。the blue box には in。",
+      "ja_en": "at = a point or meeting place. the blue box takes in.",
+      "ms": "at = titik atau tempat bertemu; the blue box guna in."
+     },
+     "why": {
+      "en": "At treats the place as a point. Here we mean in the blue box.",
+      "ja": "at は場所を一点として見ます。ここでは in the blue box です。",
+      "ja_en": "at sees a place as one point. Here it is in the blue box.",
+      "ms": "At melihat tempat sebagai satu titik. Di sini kita maksudkan in the blue box."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = on a surface or line; the blue box takes in.",
+      "ja": "on ＝ 面や線の上。the blue box には in。",
+      "ja_en": "on = on a surface or line. the blue box takes in.",
+      "ms": "on = di atas permukaan atau garisan; the blue box guna in."
+     },
+     "why": {
+      "en": "On means touching a surface. Here we say in the blue box.",
+      "ja": "on は面に接していることを表します。ここでは in the blue box と言います。",
+      "ja_en": "on expresses touching a surface. Here we say in the blue box.",
+      "ms": "On bermaksud menyentuh permukaan. Di sini kita sebut in the blue box."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Place: at for a point (at the desk), in for inside a space (in the box, in Penang), on for a surface or line (on the board, on page 4). Events take at: at the conference.",
+    "ja": "場所：地点は at（at the desk）、空間の中は in（in the box, in Penang）、面や線は on（on the board, on page 4）。行事は at：at the conference。",
+    "ja_en": "Place: point is at (at the desk), inside a space is in (in the box, in Penang), surface or line is on (on the board, on page 4). Events are at: at the conference.",
+    "ms": "Tempat: at untuk titik (at the desk), in untuk di dalam ruang (in the box, in Penang), on untuk permukaan atau garisan (on the board, on page 4). Acara guna at: at the conference."
+   }
+  },
+  {
+   "id": "ioa-06",
+   "type": "choose",
+   "band": 2,
+   "topic": "place",
+   "context": "Weekly notice at Tsubame Components",
+   "prompt": "This week's shift plan is ___ the notice board.",
+   "options": [
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = touching a surface or a line: on the board, on the screen, on page 4.",
+      "ja": "on ＝ 面や線に接している：on the board, on the screen, on page 4。",
+      "ja_en": "on = touching a surface or line: on the board, on the screen, on page 4.",
+      "ms": "on = menyentuh permukaan atau garisan: on the board, on the screen, on page 4."
+     },
+     "why": {
+      "en": "the notice board is a surface or a line, so use on.",
+      "ja": "the notice board は面か線なので、on を使います。",
+      "ja_en": "the notice board is a surface or line, so use on.",
+      "ms": "the notice board ialah permukaan atau garisan, jadi guna on."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = a point or meeting place; the notice board takes on.",
+      "ja": "at ＝ 地点や待ち合わせ場所。the notice board には on。",
+      "ja_en": "at = a point or meeting place. the notice board takes on.",
+      "ms": "at = titik atau tempat bertemu; the notice board guna on."
+     },
+     "why": {
+      "en": "At treats the place as a point. Here we mean on the notice board.",
+      "ja": "at は場所を一点として見ます。ここでは on the notice board です。",
+      "ja_en": "at sees a place as one point. Here it is on the notice board.",
+      "ms": "At melihat tempat sebagai satu titik. Di sini kita maksudkan on the notice board."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = inside a space; the notice board takes on.",
+      "ja": "in ＝ 空間の中。the notice board には on。",
+      "ja_en": "in = inside a space. the notice board takes on.",
+      "ms": "in = di dalam ruang; the notice board guna on."
+     },
+     "why": {
+      "en": "In means inside. Here we say on the notice board.",
+      "ja": "in は「中に」という意味です。ここでは on the notice board と言います。",
+      "ja_en": "in means 'inside'. Here we say on the notice board.",
+      "ms": "In bermaksud di dalam. Di sini kita sebut on the notice board."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Place: at for a point (at the desk), in for inside a space (in the box, in Penang), on for a surface or line (on the board, on page 4). Events take at: at the conference.",
+    "ja": "場所：地点は at（at the desk）、空間の中は in（in the box, in Penang）、面や線は on（on the board, on page 4）。行事は at：at the conference。",
+    "ja_en": "Place: point is at (at the desk), inside a space is in (in the box, in Penang), surface or line is on (on the board, on page 4). Events are at: at the conference.",
+    "ms": "Tempat: at untuk titik (at the desk), in untuk di dalam ruang (in the box, in Penang), on untuk permukaan atau garisan (on the board, on page 4). Acara guna at: at the conference."
+   }
+  },
+  {
+   "id": "ioa-07",
+   "type": "choose",
+   "band": 2,
+   "topic": "time",
+   "context": "Small talk with a colleague",
+   "prompt": "I usually check my email ___ the morning.",
+   "options": [
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = longer periods: months, years, weeks, parts of the day: in April, in the morning.",
+      "ja": "in ＝ 長めの期間：月、年、週、一日の時間帯：in April, in the morning。",
+      "ja_en": "in = longer periods: months, years, weeks, time of day: in April, in the morning.",
+      "ms": "in = tempoh lebih panjang: bulan, tahun, minggu, bahagian hari: in April, in the morning."
+     },
+     "why": {
+      "en": "the morning is a longer period, so use in.",
+      "ja": "the morning は長めの期間なので、in を使います。",
+      "ja_en": "the morning is a longer period, so use in.",
+      "ms": "the morning ialah tempoh yang lebih panjang, jadi guna in."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = for clock times and short points; the morning takes in.",
+      "ja": "at ＝ 時刻や短い時点用。the morning には in。",
+      "ja_en": "at = for times and short points. the morning takes in.",
+      "ms": "at = untuk waktu jam dan titik masa; the morning guna in."
+     },
+     "why": {
+      "en": "At is for exact times like 3 p.m. the morning takes in.",
+      "ja": "at は午後3時のような正確な時刻に使います。the morning には in です。",
+      "ja_en": "at is used for exact times like 3 p.m. the morning takes in.",
+      "ms": "At untuk waktu tepat seperti 3 p.m. the morning guna in."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = for days and dates; the morning takes in.",
+      "ja": "on ＝ 曜日と日付用。the morning には in。",
+      "ja_en": "on = for days and dates. the morning takes in.",
+      "ms": "on = untuk hari dan tarikh; the morning guna in."
+     },
+     "why": {
+      "en": "On is for days and dates, like on Monday. the morning takes in.",
+      "ja": "on は on Monday のような曜日や日付に使います。the morning には in です。",
+      "ja_en": "on is used for days and dates like on Monday. the morning takes in.",
+      "ms": "On untuk hari dan tarikh, seperti on Monday. the morning guna in."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Time: at for clock times (at 3:30, at noon), on for days and dates (on Monday, on 15 May), in for longer periods (in April, in 2027, in the morning).",
+    "ja": "時：時刻は at（at 3:30, at noon）、曜日と日付は on（on Monday, on 15 May）、長めの期間は in（in April, in 2027, in the morning）。",
+    "ja_en": "Time: times are at (at 3:30, at noon), days and dates are on (on Monday, on 15 May), longer periods are in (in April, in 2027, in the morning).",
+    "ms": "Masa: at untuk waktu jam (at 3:30, at noon), on untuk hari dan tarikh (on Monday, on 15 May), in untuk tempoh lebih panjang (in April, in 2027, in the morning)."
+   }
+  },
+  {
+   "id": "ioa-08",
+   "type": "choose",
+   "band": 2,
+   "topic": "time",
+   "context": "Invitation at Seri Mas Logistics",
+   "prompt": "The team dinner is ___ Friday evening.",
+   "options": [
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = days and dates: on Monday, on 15 January, on Friday evening.",
+      "ja": "on ＝ 曜日と日付：on Monday, on 15 January, on Friday evening。",
+      "ja_en": "on = days of the week and dates: on Monday, on 15 January, on Friday evening.",
+      "ms": "on = hari dan tarikh: on Monday, on 15 January, on Friday evening."
+     },
+     "why": {
+      "en": "Friday evening is a day or a date, so use on.",
+      "ja": "Friday evening は曜日か日付なので、on を使います。",
+      "ja_en": "Friday evening is a day of the week or a date, so use on.",
+      "ms": "Friday evening ialah hari atau tarikh, jadi guna on."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = for clock times and short points; Friday evening takes on.",
+      "ja": "at ＝ 時刻や短い時点用。Friday evening には on。",
+      "ja_en": "at = for times and short points. Friday evening takes on.",
+      "ms": "at = untuk waktu jam dan titik masa; Friday evening guna on."
+     },
+     "why": {
+      "en": "At is for exact times like 3 p.m. Friday evening takes on.",
+      "ja": "at は午後3時のような正確な時刻に使います。Friday evening には on です。",
+      "ja_en": "at is used for exact times like 3 p.m. Friday evening takes on.",
+      "ms": "At untuk waktu tepat seperti 3 p.m. Friday evening guna on."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = for months, years and parts of the day; Friday evening takes on.",
+      "ja": "in ＝ 月、年、一日の時間帯用。Friday evening には on。",
+      "ja_en": "in = for months, years, time of day. Friday evening takes on.",
+      "ms": "in = untuk bulan, tahun dan bahagian hari; Friday evening guna on."
+     },
+     "why": {
+      "en": "In is for longer periods, like in May. Friday evening takes on.",
+      "ja": "in は in May のような長めの期間に使います。Friday evening には on です。",
+      "ja_en": "in is used for longer periods like in May. Friday evening takes on.",
+      "ms": "In untuk tempoh lebih panjang, seperti in May. Friday evening guna on."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Time: at for clock times (at 3:30, at noon), on for days and dates (on Monday, on 15 May), in for longer periods (in April, in 2027, in the morning).",
+    "ja": "時：時刻は at（at 3:30, at noon）、曜日と日付は on（on Monday, on 15 May）、長めの期間は in（in April, in 2027, in the morning）。",
+    "ja_en": "Time: times are at (at 3:30, at noon), days and dates are on (on Monday, on 15 May), longer periods are in (in April, in 2027, in the morning).",
+    "ms": "Masa: at untuk waktu jam (at 3:30, at noon), on untuk hari dan tarikh (on Monday, on 15 May), in untuk tempoh lebih panjang (in April, in 2027, in the morning)."
+   }
+  },
+  {
+   "id": "ioa-09",
+   "type": "choose",
+   "band": 2,
+   "topic": "place",
+   "context": "Introducing a colleague at Aozora Electronics",
+   "prompt": "Ms Lee lives ___ Penang and drives to Kulim every day.",
+   "options": [
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = inside a space or an area: in the box, in the folder, in Penang.",
+      "ja": "in ＝ 空間や地域の中：in the box, in the folder, in Penang。",
+      "ja_en": "in = inside a space or area: in the box, in the folder, in Penang.",
+      "ms": "in = di dalam ruang atau kawasan: in the box, in the folder, in Penang."
+     },
+     "why": {
+      "en": "Penang is a space with an inside, so use in.",
+      "ja": "Penang は中がある空間なので、in を使います。",
+      "ja_en": "Penang is a space with an inside, so use in.",
+      "ms": "Penang ialah ruang yang ada bahagian dalam, jadi guna in."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = a point or meeting place; Penang takes in.",
+      "ja": "at ＝ 地点や待ち合わせ場所。Penang には in。",
+      "ja_en": "at = a point or meeting place. Penang takes in.",
+      "ms": "at = titik atau tempat bertemu; Penang guna in."
+     },
+     "why": {
+      "en": "At treats the place as a point. Here we mean in Penang.",
+      "ja": "at は場所を一点として見ます。ここでは in Penang です。",
+      "ja_en": "at sees a place as one point. Here it is in Penang.",
+      "ms": "At melihat tempat sebagai satu titik. Di sini kita maksudkan in Penang."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = on a surface or line; Penang takes in.",
+      "ja": "on ＝ 面や線の上。Penang には in。",
+      "ja_en": "on = on a surface or line. Penang takes in.",
+      "ms": "on = di atas permukaan atau garisan; Penang guna in."
+     },
+     "why": {
+      "en": "On means touching a surface. Here we say in Penang.",
+      "ja": "on は面に接していることを表します。ここでは in Penang と言います。",
+      "ja_en": "on expresses touching a surface. Here we say in Penang.",
+      "ms": "On bermaksud menyentuh permukaan. Di sini kita sebut in Penang."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Place: at for a point (at the desk), in for inside a space (in the box, in Penang), on for a surface or line (on the board, on page 4). Events take at: at the conference.",
+    "ja": "場所：地点は at（at the desk）、空間の中は in（in the box, in Penang）、面や線は on（on the board, on page 4）。行事は at：at the conference。",
+    "ja_en": "Place: point is at (at the desk), inside a space is in (in the box, in Penang), surface or line is on (on the board, on page 4). Events are at: at the conference.",
+    "ms": "Tempat: at untuk titik (at the desk), in untuk di dalam ruang (in the box, in Penang), on untuk permukaan atau garisan (on the board, on page 4). Acara guna at: at the conference."
+   }
+  },
+  {
+   "id": "ioa-10",
+   "type": "choose",
+   "band": 2,
+   "topic": "time",
+   "context": "Chat at Kenari Foods",
+   "prompt": "Let's have a quick meeting ___ lunchtime.",
+   "options": [
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = an exact clock time or a short point: at 3:30, at noon, at lunchtime.",
+      "ja": "at ＝ 正確な時刻や短い時点：at 3:30, at noon, at lunchtime。",
+      "ja_en": "at = an exact time or a short point in time: at 3:30, at noon, at lunchtime.",
+      "ms": "at = waktu jam yang tepat atau satu titik: at 3:30, at noon, at lunchtime."
+     },
+     "why": {
+      "en": "lunchtime is a point in time, so use at.",
+      "ja": "lunchtime は時の一点なので、at を使います。",
+      "ja_en": "lunchtime is one point in time, so use at.",
+      "ms": "lunchtime ialah satu titik masa, jadi guna at."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = for days and dates; lunchtime takes at.",
+      "ja": "on ＝ 曜日と日付用。lunchtime には at。",
+      "ja_en": "on = for days and dates. lunchtime takes at.",
+      "ms": "on = untuk hari dan tarikh; lunchtime guna at."
+     },
+     "why": {
+      "en": "On is for days and dates, like on Monday. lunchtime takes at.",
+      "ja": "on は on Monday のような曜日や日付に使います。lunchtime には at です。",
+      "ja_en": "on is used for days and dates like on Monday. lunchtime takes at.",
+      "ms": "On untuk hari dan tarikh, seperti on Monday. lunchtime guna at."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = for months, years and parts of the day; lunchtime takes at.",
+      "ja": "in ＝ 月、年、一日の時間帯用。lunchtime には at。",
+      "ja_en": "in = for months, years, time of day. lunchtime takes at.",
+      "ms": "in = untuk bulan, tahun dan bahagian hari; lunchtime guna at."
+     },
+     "why": {
+      "en": "In is for longer periods, like in May. lunchtime takes at.",
+      "ja": "in は in May のような長めの期間に使います。lunchtime には at です。",
+      "ja_en": "in is used for longer periods like in May. lunchtime takes at.",
+      "ms": "In untuk tempoh lebih panjang, seperti in May. lunchtime guna at."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Time: at for clock times (at 3:30, at noon), on for days and dates (on Monday, on 15 May), in for longer periods (in April, in 2027, in the morning).",
+    "ja": "時：時刻は at（at 3:30, at noon）、曜日と日付は on（on Monday, on 15 May）、長めの期間は in（in April, in 2027, in the morning）。",
+    "ja_en": "Time: times are at (at 3:30, at noon), days and dates are on (on Monday, on 15 May), longer periods are in (in April, in 2027, in the morning).",
+    "ms": "Masa: at untuk waktu jam (at 3:30, at noon), on untuk hari dan tarikh (on Monday, on 15 May), in untuk tempoh lebih panjang (in April, in 2027, in the morning)."
+   }
+  },
+  {
+   "id": "ioa-11",
+   "type": "fix",
+   "band": 2,
+   "topic": "time",
+   "context": "Shop notice from Hoshizora Trading",
+   "sentence": "Our showroom opens [in] 10 a.m. on Saturdays.",
+   "options": [
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = an exact clock time or a short point: at 3:30, at noon, at lunchtime.",
+      "ja": "at ＝ 正確な時刻や短い時点：at 3:30, at noon, at lunchtime。",
+      "ja_en": "at = an exact time or a short point in time: at 3:30, at noon, at lunchtime.",
+      "ms": "at = waktu jam yang tepat atau satu titik: at 3:30, at noon, at lunchtime."
+     },
+     "why": {
+      "en": "10 a.m. is a point in time, so use at.",
+      "ja": "10 a.m. は時の一点なので、at を使います。",
+      "ja_en": "10 a.m. is one point in time, so use at.",
+      "ms": "10 a.m. ialah satu titik masa, jadi guna at."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = for days and dates; 10 a.m. takes at.",
+      "ja": "on ＝ 曜日と日付用。10 a.m. には at。",
+      "ja_en": "on = for days and dates. 10 a.m. takes at.",
+      "ms": "on = untuk hari dan tarikh; 10 a.m. guna at."
+     },
+     "why": {
+      "en": "On is for days and dates, like on Monday. 10 a.m. takes at.",
+      "ja": "on は on Monday のような曜日や日付に使います。10 a.m. には at です。",
+      "ja_en": "on is used for days and dates like on Monday. 10 a.m. takes at.",
+      "ms": "On untuk hari dan tarikh, seperti on Monday. 10 a.m. guna at."
+     }
+    },
+    {
+     "text": "",
+     "meaning": {
+      "en": "no preposition = not possible here; 10 a.m. needs at in front.",
+      "ja": "前置詞なし ＝ ここでは不可。10 a.m. の前には at が必要。",
+      "ja_en": "No preposition = not possible here. at is needed in front of 10 a.m..",
+      "ms": "tiada kata sendi = tidak boleh di sini; 10 a.m. perlu at di hadapan."
+     },
+     "why": {
+      "en": "Japanese can say a time with no particle, but English needs at before 10 a.m..",
+      "ja": "日本語では時を表すのに助詞がいらないこともありますが、英語では 10 a.m. の前に at が必要です。",
+      "ja_en": "In Japanese a time sometimes needs no particle, but in English at is needed before 10 a.m..",
+      "ms": "Bahasa Jepun boleh sebut masa tanpa partikel, tetapi bahasa Inggeris perlu at sebelum 10 a.m.."
+     }
+    }
+   ],
+   "corrected": "Our showroom opens at 10 a.m. on Saturdays.",
+   "rule": {
+    "en": "Time: at for clock times (at 3:30, at noon), on for days and dates (on Monday, on 15 May), in for longer periods (in April, in 2027, in the morning).",
+    "ja": "時：時刻は at（at 3:30, at noon）、曜日と日付は on（on Monday, on 15 May）、長めの期間は in（in April, in 2027, in the morning）。",
+    "ja_en": "Time: times are at (at 3:30, at noon), days and dates are on (on Monday, on 15 May), longer periods are in (in April, in 2027, in the morning).",
+    "ms": "Masa: at untuk waktu jam (at 3:30, at noon), on untuk hari dan tarikh (on Monday, on 15 May), in untuk tempoh lebih panjang (in April, in 2027, in the morning)."
+   }
+  },
+  {
+   "id": "ioa-12",
+   "type": "fix",
+   "band": 2,
+   "topic": "place",
+   "context": "Reply to a colleague at Mutiara Digital",
+   "sentence": "The files are [on] the shared folder.",
+   "options": [
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = inside a space or an area: in the box, in the folder, in Penang.",
+      "ja": "in ＝ 空間や地域の中：in the box, in the folder, in Penang。",
+      "ja_en": "in = inside a space or area: in the box, in the folder, in Penang.",
+      "ms": "in = di dalam ruang atau kawasan: in the box, in the folder, in Penang."
+     },
+     "why": {
+      "en": "the shared folder is a space with an inside, so use in.",
+      "ja": "the shared folder は中がある空間なので、in を使います。",
+      "ja_en": "the shared folder is a space with an inside, so use in.",
+      "ms": "the shared folder ialah ruang yang ada bahagian dalam, jadi guna in."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = a point or meeting place; the shared folder takes in.",
+      "ja": "at ＝ 地点や待ち合わせ場所。the shared folder には in。",
+      "ja_en": "at = a point or meeting place. the shared folder takes in.",
+      "ms": "at = titik atau tempat bertemu; the shared folder guna in."
+     },
+     "why": {
+      "en": "At treats the place as a point. Here we mean in the shared folder.",
+      "ja": "at は場所を一点として見ます。ここでは in the shared folder です。",
+      "ja_en": "at sees a place as one point. Here it is in the shared folder.",
+      "ms": "At melihat tempat sebagai satu titik. Di sini kita maksudkan in the shared folder."
+     }
+    },
+    {
+     "text": "",
+     "meaning": {
+      "en": "no preposition = not possible here; say in the shared folder.",
+      "ja": "前置詞なし ＝ ここでは不可。in the shared folder と言う。",
+      "ja_en": "No preposition = not possible here. Say in the shared folder.",
+      "ms": "tiada kata sendi = tidak boleh di sini; sebut in the shared folder."
+     },
+     "why": {
+      "en": "English needs a preposition before a place like the shared folder: in the shared folder.",
+      "ja": "英語では the shared folder のような場所の前に前置詞が必要です：in the shared folder。",
+      "ja_en": "In English a preposition is needed before a place like the shared folder: in the shared folder.",
+      "ms": "Bahasa Inggeris perlu kata sendi sebelum tempat seperti the shared folder: in the shared folder."
+     }
+    }
+   ],
+   "corrected": "The files are in the shared folder.",
+   "rule": {
+    "en": "Place: at for a point (at the desk), in for inside a space (in the box, in Penang), on for a surface or line (on the board, on page 4). Events take at: at the conference.",
+    "ja": "場所：地点は at（at the desk）、空間の中は in（in the box, in Penang）、面や線は on（on the board, on page 4）。行事は at：at the conference。",
+    "ja_en": "Place: point is at (at the desk), inside a space is in (in the box, in Penang), surface or line is on (on the board, on page 4). Events are at: at the conference.",
+    "ms": "Tempat: at untuk titik (at the desk), in untuk di dalam ruang (in the box, in Penang), on untuk permukaan atau garisan (on the board, on page 4). Acara guna at: at the conference."
+   }
+  },
+  {
+   "id": "ioa-13",
+   "type": "fix",
+   "band": 2,
+   "topic": "time",
+   "context": "Team profile at Midori Engineering",
+   "sentence": "Our design team was set up [on] 2019.",
+   "options": [
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = longer periods: months, years, weeks, parts of the day: in April, in the morning.",
+      "ja": "in ＝ 長めの期間：月、年、週、一日の時間帯：in April, in the morning。",
+      "ja_en": "in = longer periods: months, years, weeks, time of day: in April, in the morning.",
+      "ms": "in = tempoh lebih panjang: bulan, tahun, minggu, bahagian hari: in April, in the morning."
+     },
+     "why": {
+      "en": "2019 is a longer period, so use in.",
+      "ja": "2019 は長めの期間なので、in を使います。",
+      "ja_en": "2019 is a longer period, so use in.",
+      "ms": "2019 ialah tempoh yang lebih panjang, jadi guna in."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = for clock times and short points; 2019 takes in.",
+      "ja": "at ＝ 時刻や短い時点用。2019 には in。",
+      "ja_en": "at = for times and short points. 2019 takes in.",
+      "ms": "at = untuk waktu jam dan titik masa; 2019 guna in."
+     },
+     "why": {
+      "en": "At is for exact times like 3 p.m. 2019 takes in.",
+      "ja": "at は午後3時のような正確な時刻に使います。2019 には in です。",
+      "ja_en": "at is used for exact times like 3 p.m. 2019 takes in.",
+      "ms": "At untuk waktu tepat seperti 3 p.m. 2019 guna in."
+     }
+    },
+    {
+     "text": "",
+     "meaning": {
+      "en": "no preposition = not possible here; 2019 needs in in front.",
+      "ja": "前置詞なし ＝ ここでは不可。2019 の前には in が必要。",
+      "ja_en": "No preposition = not possible here. in is needed in front of 2019.",
+      "ms": "tiada kata sendi = tidak boleh di sini; 2019 perlu in di hadapan."
+     },
+     "why": {
+      "en": "Japanese can say a time with no particle, but English needs in before 2019.",
+      "ja": "日本語では時を表すのに助詞がいらないこともありますが、英語では 2019 の前に in が必要です。",
+      "ja_en": "In Japanese a time sometimes needs no particle, but in English in is needed before 2019.",
+      "ms": "Bahasa Jepun boleh sebut masa tanpa partikel, tetapi bahasa Inggeris perlu in sebelum 2019."
+     }
+    }
+   ],
+   "corrected": "Our design team was set up in 2019.",
+   "rule": {
+    "en": "Time: at for clock times (at 3:30, at noon), on for days and dates (on Monday, on 15 May), in for longer periods (in April, in 2027, in the morning).",
+    "ja": "時：時刻は at（at 3:30, at noon）、曜日と日付は on（on Monday, on 15 May）、長めの期間は in（in April, in 2027, in the morning）。",
+    "ja_en": "Time: times are at (at 3:30, at noon), days and dates are on (on Monday, on 15 May), longer periods are in (in April, in 2027, in the morning).",
+    "ms": "Masa: at untuk waktu jam (at 3:30, at noon), on untuk hari dan tarikh (on Monday, on 15 May), in untuk tempoh lebih panjang (in April, in 2027, in the morning)."
+   }
+  },
+  {
+   "id": "ioa-14",
+   "type": "build",
+   "band": 2,
+   "topic": "time",
+   "context": "Planning a meeting at Seri Mas Logistics",
+   "target": "The meeting is at two o'clock on Monday.",
+   "distractors": [
+    "in"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Time: at for clock times (at 3:30, at noon), on for days and dates (on Monday, on 15 May), in for longer periods (in April, in 2027, in the morning).",
+    "ja": "時：時刻は at（at 3:30, at noon）、曜日と日付は on（on Monday, on 15 May）、長めの期間は in（in April, in 2027, in the morning）。",
+    "ja_en": "Time: times are at (at 3:30, at noon), days and dates are on (on Monday, on 15 May), longer periods are in (in April, in 2027, in the morning).",
+    "ms": "Masa: at untuk waktu jam (at 3:30, at noon), on untuk hari dan tarikh (on Monday, on 15 May), in untuk tempoh lebih panjang (in April, in 2027, in the morning)."
+   }
+  },
+  {
+   "id": "ioa-15",
+   "type": "build",
+   "band": 2,
+   "topic": "place",
+   "context": "Looking for a phone at Tsubame Components",
+   "target": "I left my phone in the small meeting room.",
+   "distractors": [
+    "on"
+   ],
+   "direction": "back",
+   "rule": {
+    "en": "Place: at for a point (at the desk), in for inside a space (in the box, in Penang), on for a surface or line (on the board, on page 4). Events take at: at the conference.",
+    "ja": "場所：地点は at（at the desk）、空間の中は in（in the box, in Penang）、面や線は on（on the board, on page 4）。行事は at：at the conference。",
+    "ja_en": "Place: point is at (at the desk), inside a space is in (in the box, in Penang), surface or line is on (on the board, on page 4). Events are at: at the conference.",
+    "ms": "Tempat: at untuk titik (at the desk), in untuk di dalam ruang (in the box, in Penang), on untuk permukaan atau garisan (on the board, on page 4). Acara guna at: at the conference."
+   }
+  },
+  {
+   "id": "ioa-16",
+   "type": "choose",
+   "band": 3,
+   "topic": "transport",
+   "context": "Phone call to a client",
+   "prompt": "I'm ___ the train now, so I'll be ten minutes late.",
+   "options": [
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = buses, trains and planes, where you can stand or walk: on the train.",
+      "ja": "on ＝ バス、電車、飛行機など立ったり歩いたりできる乗り物：on the train。",
+      "ja_en": "on = vehicles you can stand or walk in, like buses, trains, planes: on the train.",
+      "ms": "on = bas, kereta api dan kapal terbang, tempat anda boleh berdiri atau berjalan: on the train."
+     },
+     "why": {
+      "en": "Big public transport takes on: on the train, on the bus, on the plane.",
+      "ja": "大きな公共交通機関には on を使います：on the train, on the bus, on the plane。",
+      "ja_en": "Large public transport takes on: on the train, on the bus, on the plane.",
+      "ms": "Pengangkutan awam yang besar guna on: on the train, on the bus, on the plane."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = a point, like at the station; for being inside transport, say on the train.",
+      "ja": "at ＝ at the station のような地点。乗り物に乗っているなら on the train。",
+      "ja_en": "at = a point like at the station. If riding a vehicle, on the train.",
+      "ms": "at = satu titik, seperti at the station; untuk berada dalam kenderaan, sebut on the train."
+     },
+     "why": {
+      "en": "At would mean near it, not riding it. Say on the train.",
+      "ja": "at だと乗っているのではなく、その場所にいる意味になります。on the train と言います。",
+      "ja_en": "With at it means being at that place, not riding. Say on the train.",
+      "ms": "At bermaksud berhampiran, bukan menaikinya. Sebut on the train."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = for cars and taxis; the train takes on.",
+      "ja": "in ＝ 車やタクシー用。the train には on。",
+      "ja_en": "in = for cars and taxis. the train takes on.",
+      "ms": "in = untuk kereta dan teksi; the train guna on."
+     },
+     "why": {
+      "en": "In is for cars and taxis. Big public transport takes on: on the train.",
+      "ja": "in は車やタクシーに使います。大きな公共交通機関は on です：on the train。",
+      "ja_en": "in is used for cars and taxis. Large public transport is on: on the train.",
+      "ms": "In untuk kereta dan teksi. Pengangkutan awam besar guna on: on the train."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Transport: on a bus, train or plane (you can walk inside); in a car or taxi (you only sit).",
+    "ja": "乗り物：バス・電車・飛行機は on（中を歩ける）、車・タクシーは in（座るだけ）。",
+    "ja_en": "Vehicles: bus, train, plane are on (can walk inside), car, taxi are in (only sit).",
+    "ms": "Pengangkutan: on a bus, train atau plane (boleh berjalan di dalam); in a car atau taxi (hanya duduk)."
+   }
+  },
+  {
+   "id": "ioa-17",
+   "type": "choose",
+   "band": 3,
+   "topic": "transport",
+   "context": "Update to a hotel in Kuala Lumpur",
+   "prompt": "Mr Tanaka is ___ a taxi on his way from the airport.",
+   "options": [
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = cars and taxis, where you sit and can't stand: in a taxi.",
+      "ja": "in ＝ 車やタクシーなど座るだけで立てない乗り物：in a taxi。",
+      "ja_en": "in = vehicles where you only sit and can't stand, like cars, taxis: in a taxi.",
+      "ms": "in = kereta dan teksi, tempat anda duduk dan tidak boleh berdiri: in a taxi."
+     },
+     "why": {
+      "en": "Small vehicles you sit in take in: in a taxi, in my car.",
+      "ja": "座って乗る小さな乗り物には in を使います：in a taxi, in my car。",
+      "ja_en": "Small vehicles you sit in take in: in a taxi, in my car.",
+      "ms": "Kenderaan kecil yang anda duduk guna in: in a taxi, in my car."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = a point, like at the station; for being inside transport, say in a taxi.",
+      "ja": "at ＝ at the station のような地点。乗り物に乗っているなら in a taxi。",
+      "ja_en": "at = a point like at the station. If riding a vehicle, in a taxi.",
+      "ms": "at = satu titik, seperti at the station; untuk berada dalam kenderaan, sebut in a taxi."
+     },
+     "why": {
+      "en": "At would mean near it, not riding it. Say in a taxi.",
+      "ja": "at だと乗っているのではなく、その場所にいる意味になります。in a taxi と言います。",
+      "ja_en": "With at it means being at that place, not riding. Say in a taxi.",
+      "ms": "At bermaksud berhampiran, bukan menaikinya. Sebut in a taxi."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = for buses, trains and planes; a taxi takes in.",
+      "ja": "on ＝ バス、電車、飛行機用。a taxi には in。",
+      "ja_en": "on = for buses, trains, planes. a taxi takes in.",
+      "ms": "on = untuk bas, kereta api dan kapal terbang; a taxi guna in."
+     },
+     "why": {
+      "en": "On is for big transport you can walk around in. Here: in a taxi.",
+      "ja": "on は中を歩ける大きな乗り物に使います。ここでは in a taxi。",
+      "ja_en": "on is for large vehicles you can walk inside. Here: in a taxi.",
+      "ms": "On untuk pengangkutan besar yang boleh berjalan di dalamnya. Di sini: in a taxi."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Transport: on a bus, train or plane (you can walk inside); in a car or taxi (you only sit).",
+    "ja": "乗り物：バス・電車・飛行機は on（中を歩ける）、車・タクシーは in（座るだけ）。",
+    "ja_en": "Vehicles: bus, train, plane are on (can walk inside), car, taxi are in (only sit).",
+    "ms": "Pengangkutan: on a bus, train atau plane (boleh berjalan di dalam); in a car atau taxi (hanya duduk)."
+   }
+  },
+  {
+   "id": "ioa-18",
+   "type": "choose",
+   "band": 3,
+   "topic": "fixed",
+   "context": "Factory tour at Tsubame Components",
+   "prompt": "The factory is quiet ___ night, so we do maintenance then.",
+   "options": [
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at night = fixed phrase: every night, during the night.",
+      "ja": "at night ＝ 決まった言い方：夜に。",
+      "ja_en": "at night = fixed expression: at night.",
+      "ms": "at night = frasa tetap: pada waktu malam."
+     },
+     "why": {
+      "en": "This is a fixed phrase, so learn it as one chunk: at night.",
+      "ja": "これは決まった言い方なので、ひとかたまりで覚えます：at night。",
+      "ja_en": "This is a fixed expression, so memorise it as one chunk: at night.",
+      "ms": "Ini frasa tetap, jadi hafalkan sebagai satu kesatuan: at night."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = not used here; the fixed phrase is at night.",
+      "ja": "in ＝ ここでは使わない。決まった言い方は at night。",
+      "ja_en": "in = not used here. The fixed expression is at night.",
+      "ms": "in = tidak digunakan di sini; frasa tetapnya at night."
+     },
+     "why": {
+      "en": "No general rule picks this one: English simply says at night.",
+      "ja": "一般的な規則では決まりません。英語ではただ at night と言います。",
+      "ja_en": "It isn't decided by a general rule. English simply says at night.",
+      "ms": "Tiada peraturan umum untuk ini: bahasa Inggeris memang sebut at night."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = not used here; the fixed phrase is at night.",
+      "ja": "on ＝ ここでは使わない。決まった言い方は at night。",
+      "ja_en": "on = not used here. The fixed expression is at night.",
+      "ms": "on = tidak digunakan di sini; frasa tetapnya at night."
+     },
+     "why": {
+      "en": "No general rule picks this one: English simply says at night.",
+      "ja": "一般的な規則では決まりません。英語ではただ at night と言います。",
+      "ja_en": "It isn't decided by a general rule. English simply says at night.",
+      "ms": "Tiada peraturan umum untuk ini: bahasa Inggeris memang sebut at night."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Some phrases just have to be learnt: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ja": "覚えるしかない言い方もあります：at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity。",
+    "ja_en": "There are also expressions you just have to memorise: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ms": "Sesetengah frasa perlu dihafal: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity."
+   }
+  },
+  {
+   "id": "ioa-19",
+   "type": "choose",
+   "band": 3,
+   "topic": "place",
+   "context": "Trade fair plan for Kenari Foods",
+   "prompt": "Our stand is ___ Hall 3 of the convention centre.",
+   "options": [
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = inside a space or an area: in the box, in the folder, in Penang.",
+      "ja": "in ＝ 空間や地域の中：in the box, in the folder, in Penang。",
+      "ja_en": "in = inside a space or area: in the box, in the folder, in Penang.",
+      "ms": "in = di dalam ruang atau kawasan: in the box, in the folder, in Penang."
+     },
+     "why": {
+      "en": "Hall 3 is a space with an inside, so use in.",
+      "ja": "Hall 3 は中がある空間なので、in を使います。",
+      "ja_en": "Hall 3 is a space with an inside, so use in.",
+      "ms": "Hall 3 ialah ruang yang ada bahagian dalam, jadi guna in."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = a point or meeting place; Hall 3 takes in.",
+      "ja": "at ＝ 地点や待ち合わせ場所。Hall 3 には in。",
+      "ja_en": "at = a point or meeting place. Hall 3 takes in.",
+      "ms": "at = titik atau tempat bertemu; Hall 3 guna in."
+     },
+     "why": {
+      "en": "At treats the place as a point. Here we mean in Hall 3.",
+      "ja": "at は場所を一点として見ます。ここでは in Hall 3 です。",
+      "ja_en": "at sees a place as one point. Here it is in Hall 3.",
+      "ms": "At melihat tempat sebagai satu titik. Di sini kita maksudkan in Hall 3."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = on a surface or line; Hall 3 takes in.",
+      "ja": "on ＝ 面や線の上。Hall 3 には in。",
+      "ja_en": "on = on a surface or line. Hall 3 takes in.",
+      "ms": "on = di atas permukaan atau garisan; Hall 3 guna in."
+     },
+     "why": {
+      "en": "On means touching a surface. Here we say in Hall 3.",
+      "ja": "on は面に接していることを表します。ここでは in Hall 3 と言います。",
+      "ja_en": "on expresses touching a surface. Here we say in Hall 3.",
+      "ms": "On bermaksud menyentuh permukaan. Di sini kita sebut in Hall 3."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Place: at for a point (at the desk), in for inside a space (in the box, in Penang), on for a surface or line (on the board, on page 4). Events take at: at the conference.",
+    "ja": "場所：地点は at（at the desk）、空間の中は in（in the box, in Penang）、面や線は on（on the board, on page 4）。行事は at：at the conference。",
+    "ja_en": "Place: point is at (at the desk), inside a space is in (in the box, in Penang), surface or line is on (on the board, on page 4). Events are at: at the conference.",
+    "ms": "Tempat: at untuk titik (at the desk), in untuk di dalam ruang (in the box, in Penang), on untuk permukaan atau garisan (on the board, on page 4). Acara guna at: at the conference."
+   }
+  },
+  {
+   "id": "ioa-20",
+   "type": "choose",
+   "band": 3,
+   "topic": "place",
+   "context": "Helping a visitor with a form at Midori Engineering",
+   "prompt": "Please sign your name ___ the line at the bottom.",
+   "options": [
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = touching a surface or a line: on the board, on the screen, on page 4.",
+      "ja": "on ＝ 面や線に接している：on the board, on the screen, on page 4。",
+      "ja_en": "on = touching a surface or line: on the board, on the screen, on page 4.",
+      "ms": "on = menyentuh permukaan atau garisan: on the board, on the screen, on page 4."
+     },
+     "why": {
+      "en": "the line is a surface or a line, so use on.",
+      "ja": "the line は面か線なので、on を使います。",
+      "ja_en": "the line is a surface or line, so use on.",
+      "ms": "the line ialah permukaan atau garisan, jadi guna on."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = a point or meeting place; the line takes on.",
+      "ja": "at ＝ 地点や待ち合わせ場所。the line には on。",
+      "ja_en": "at = a point or meeting place. the line takes on.",
+      "ms": "at = titik atau tempat bertemu; the line guna on."
+     },
+     "why": {
+      "en": "At treats the place as a point. Here we mean on the line.",
+      "ja": "at は場所を一点として見ます。ここでは on the line です。",
+      "ja_en": "at sees a place as one point. Here it is on the line.",
+      "ms": "At melihat tempat sebagai satu titik. Di sini kita maksudkan on the line."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = inside a space; the line takes on.",
+      "ja": "in ＝ 空間の中。the line には on。",
+      "ja_en": "in = inside a space. the line takes on.",
+      "ms": "in = di dalam ruang; the line guna on."
+     },
+     "why": {
+      "en": "In means inside. Here we say on the line.",
+      "ja": "in は「中に」という意味です。ここでは on the line と言います。",
+      "ja_en": "in means 'inside'. Here we say on the line.",
+      "ms": "In bermaksud di dalam. Di sini kita sebut on the line."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Place: at for a point (at the desk), in for inside a space (in the box, in Penang), on for a surface or line (on the board, on page 4). Events take at: at the conference.",
+    "ja": "場所：地点は at（at the desk）、空間の中は in（in the box, in Penang）、面や線は on（on the board, on page 4）。行事は at：at the conference。",
+    "ja_en": "Place: point is at (at the desk), inside a space is in (in the box, in Penang), surface or line is on (on the board, on page 4). Events are at: at the conference.",
+    "ms": "Tempat: at untuk titik (at the desk), in untuk di dalam ruang (in the box, in Penang), on untuk permukaan atau garisan (on the board, on page 4). Acara guna at: at the conference."
+   }
+  },
+  {
+   "id": "ioa-21",
+   "type": "choose",
+   "band": 3,
+   "topic": "place",
+   "context": "Checking a contract at Hoshizora Trading",
+   "prompt": "There's a typo ___ page 4 of the contract.",
+   "options": [
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = touching a surface or a line: on the board, on the screen, on page 4.",
+      "ja": "on ＝ 面や線に接している：on the board, on the screen, on page 4。",
+      "ja_en": "on = touching a surface or line: on the board, on the screen, on page 4.",
+      "ms": "on = menyentuh permukaan atau garisan: on the board, on the screen, on page 4."
+     },
+     "why": {
+      "en": "page 4 is a surface or a line, so use on.",
+      "ja": "page 4 は面か線なので、on を使います。",
+      "ja_en": "page 4 is a surface or line, so use on.",
+      "ms": "page 4 ialah permukaan atau garisan, jadi guna on."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = a point or meeting place; page 4 takes on.",
+      "ja": "at ＝ 地点や待ち合わせ場所。page 4 には on。",
+      "ja_en": "at = a point or meeting place. page 4 takes on.",
+      "ms": "at = titik atau tempat bertemu; page 4 guna on."
+     },
+     "why": {
+      "en": "At treats the place as a point. Here we mean on page 4.",
+      "ja": "at は場所を一点として見ます。ここでは on page 4 です。",
+      "ja_en": "at sees a place as one point. Here it is on page 4.",
+      "ms": "At melihat tempat sebagai satu titik. Di sini kita maksudkan on page 4."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = inside a space; page 4 takes on.",
+      "ja": "in ＝ 空間の中。page 4 には on。",
+      "ja_en": "in = inside a space. page 4 takes on.",
+      "ms": "in = di dalam ruang; page 4 guna on."
+     },
+     "why": {
+      "en": "In means inside. Here we say on page 4.",
+      "ja": "in は「中に」という意味です。ここでは on page 4 と言います。",
+      "ja_en": "in means 'inside'. Here we say on page 4.",
+      "ms": "In bermaksud di dalam. Di sini kita sebut on page 4."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Place: at for a point (at the desk), in for inside a space (in the box, in Penang), on for a surface or line (on the board, on page 4). Events take at: at the conference.",
+    "ja": "場所：地点は at（at the desk）、空間の中は in（in the box, in Penang）、面や線は on（on the board, on page 4）。行事は at：at the conference。",
+    "ja_en": "Place: point is at (at the desk), inside a space is in (in the box, in Penang), surface or line is on (on the board, on page 4). Events are at: at the conference.",
+    "ms": "Tempat: at untuk titik (at the desk), in untuk di dalam ruang (in the box, in Penang), on untuk permukaan atau garisan (on the board, on page 4). Acara guna at: at the conference."
+   }
+  },
+  {
+   "id": "ioa-22",
+   "type": "choose",
+   "band": 3,
+   "topic": "fixed",
+   "context": "Marketing meeting at Kenari Foods",
+   "prompt": "I saw our new advert ___ TV last night.",
+   "options": [
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on TV = fixed phrase: on television.",
+      "ja": "on TV ＝ 決まった言い方：テレビで。",
+      "ja_en": "on TV = fixed expression: on TV.",
+      "ms": "on TV = frasa tetap: di televisyen."
+     },
+     "why": {
+      "en": "This is a fixed phrase, so learn it as one chunk: on TV.",
+      "ja": "これは決まった言い方なので、ひとかたまりで覚えます：on TV。",
+      "ja_en": "This is a fixed expression, so memorise it as one chunk: on TV.",
+      "ms": "Ini frasa tetap, jadi hafalkan sebagai satu kesatuan: on TV."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = not used here; the fixed phrase is on TV.",
+      "ja": "in ＝ ここでは使わない。決まった言い方は on TV。",
+      "ja_en": "in = not used here. The fixed expression is on TV.",
+      "ms": "in = tidak digunakan di sini; frasa tetapnya on TV."
+     },
+     "why": {
+      "en": "No general rule picks this one: English simply says on TV.",
+      "ja": "一般的な規則では決まりません。英語ではただ on TV と言います。",
+      "ja_en": "It isn't decided by a general rule. English simply says on TV.",
+      "ms": "Tiada peraturan umum untuk ini: bahasa Inggeris memang sebut on TV."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = not used here; the fixed phrase is on TV.",
+      "ja": "at ＝ ここでは使わない。決まった言い方は on TV。",
+      "ja_en": "at = not used here. The fixed expression is on TV.",
+      "ms": "at = tidak digunakan di sini; frasa tetapnya on TV."
+     },
+     "why": {
+      "en": "No general rule picks this one: English simply says on TV.",
+      "ja": "一般的な規則では決まりません。英語ではただ on TV と言います。",
+      "ja_en": "It isn't decided by a general rule. English simply says on TV.",
+      "ms": "Tiada peraturan umum untuk ini: bahasa Inggeris memang sebut on TV."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Some phrases just have to be learnt: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ja": "覚えるしかない言い方もあります：at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity。",
+    "ja_en": "There are also expressions you just have to memorise: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ms": "Sesetengah frasa perlu dihafal: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity."
+   }
+  },
+  {
+   "id": "ioa-23",
+   "type": "choose",
+   "band": 3,
+   "topic": "place",
+   "context": "Online meeting at Mutiara Digital",
+   "prompt": "Can everyone see the chart ___ the screen now?",
+   "options": [
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = touching a surface or a line: on the board, on the screen, on page 4.",
+      "ja": "on ＝ 面や線に接している：on the board, on the screen, on page 4。",
+      "ja_en": "on = touching a surface or line: on the board, on the screen, on page 4.",
+      "ms": "on = menyentuh permukaan atau garisan: on the board, on the screen, on page 4."
+     },
+     "why": {
+      "en": "the screen is a surface or a line, so use on.",
+      "ja": "the screen は面か線なので、on を使います。",
+      "ja_en": "the screen is a surface or line, so use on.",
+      "ms": "the screen ialah permukaan atau garisan, jadi guna on."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = a point or meeting place; the screen takes on.",
+      "ja": "at ＝ 地点や待ち合わせ場所。the screen には on。",
+      "ja_en": "at = a point or meeting place. the screen takes on.",
+      "ms": "at = titik atau tempat bertemu; the screen guna on."
+     },
+     "why": {
+      "en": "At treats the place as a point. Here we mean on the screen.",
+      "ja": "at は場所を一点として見ます。ここでは on the screen です。",
+      "ja_en": "at sees a place as one point. Here it is on the screen.",
+      "ms": "At melihat tempat sebagai satu titik. Di sini kita maksudkan on the screen."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = inside a space; the screen takes on.",
+      "ja": "in ＝ 空間の中。the screen には on。",
+      "ja_en": "in = inside a space. the screen takes on.",
+      "ms": "in = di dalam ruang; the screen guna on."
+     },
+     "why": {
+      "en": "In means inside. Here we say on the screen.",
+      "ja": "in は「中に」という意味です。ここでは on the screen と言います。",
+      "ja_en": "in means 'inside'. Here we say on the screen.",
+      "ms": "In bermaksud di dalam. Di sini kita sebut on the screen."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Place: at for a point (at the desk), in for inside a space (in the box, in Penang), on for a surface or line (on the board, on page 4). Events take at: at the conference.",
+    "ja": "場所：地点は at（at the desk）、空間の中は in（in the box, in Penang）、面や線は on（on the board, on page 4）。行事は at：at the conference。",
+    "ja_en": "Place: point is at (at the desk), inside a space is in (in the box, in Penang), surface or line is on (on the board, on page 4). Events are at: at the conference.",
+    "ms": "Tempat: at untuk titik (at the desk), in untuk di dalam ruang (in the box, in Penang), on untuk permukaan atau garisan (on the board, on page 4). Acara guna at: at the conference."
+   }
+  },
+  {
+   "id": "ioa-24",
+   "type": "choose",
+   "band": 3,
+   "topic": "fixed",
+   "context": "Delivery update from Seri Mas Logistics",
+   "prompt": "The parcel should arrive ___ the end of the month.",
+   "options": [
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at the end of = fixed phrase: in the last part of a period.",
+      "ja": "at the end of ＝ 決まった言い方：〜の終わりに。",
+      "ja_en": "at the end of = fixed expression: at the end of.",
+      "ms": "at the end of = frasa tetap: pada akhir."
+     },
+     "why": {
+      "en": "This is a fixed phrase, so learn it as one chunk: at the end of.",
+      "ja": "これは決まった言い方なので、ひとかたまりで覚えます：at the end of。",
+      "ja_en": "This is a fixed expression, so memorise it as one chunk: at the end of.",
+      "ms": "Ini frasa tetap, jadi hafalkan sebagai satu kesatuan: at the end of."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = not used here; the fixed phrase is at the end of.",
+      "ja": "in ＝ ここでは使わない。決まった言い方は at the end of。",
+      "ja_en": "in = not used here. The fixed expression is at the end of.",
+      "ms": "in = tidak digunakan di sini; frasa tetapnya at the end of."
+     },
+     "why": {
+      "en": "No general rule picks this one: English simply says at the end of.",
+      "ja": "一般的な規則では決まりません。英語ではただ at the end of と言います。",
+      "ja_en": "It isn't decided by a general rule. English simply says at the end of.",
+      "ms": "Tiada peraturan umum untuk ini: bahasa Inggeris memang sebut at the end of."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = not used here; the fixed phrase is at the end of.",
+      "ja": "on ＝ ここでは使わない。決まった言い方は at the end of。",
+      "ja_en": "on = not used here. The fixed expression is at the end of.",
+      "ms": "on = tidak digunakan di sini; frasa tetapnya at the end of."
+     },
+     "why": {
+      "en": "No general rule picks this one: English simply says at the end of.",
+      "ja": "一般的な規則では決まりません。英語ではただ at the end of と言います。",
+      "ja_en": "It isn't decided by a general rule. English simply says at the end of.",
+      "ms": "Tiada peraturan umum untuk ini: bahasa Inggeris memang sebut at the end of."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Some phrases just have to be learnt: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ja": "覚えるしかない言い方もあります：at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity。",
+    "ja_en": "There are also expressions you just have to memorise: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ms": "Sesetengah frasa perlu dihafal: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity."
+   }
+  },
+  {
+   "id": "ioa-25",
+   "type": "choose",
+   "band": 3,
+   "topic": "time",
+   "context": "Event plan at Aozora Electronics",
+   "prompt": "The trade fair is ___ the first week of March.",
+   "options": [
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = longer periods: months, years, weeks, parts of the day: in April, in the morning.",
+      "ja": "in ＝ 長めの期間：月、年、週、一日の時間帯：in April, in the morning。",
+      "ja_en": "in = longer periods: months, years, weeks, time of day: in April, in the morning.",
+      "ms": "in = tempoh lebih panjang: bulan, tahun, minggu, bahagian hari: in April, in the morning."
+     },
+     "why": {
+      "en": "the first week of March is a longer period, so use in.",
+      "ja": "the first week of March は長めの期間なので、in を使います。",
+      "ja_en": "the first week of March is a longer period, so use in.",
+      "ms": "the first week of March ialah tempoh yang lebih panjang, jadi guna in."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = for clock times and short points; the first week of March takes in.",
+      "ja": "at ＝ 時刻や短い時点用。the first week of March には in。",
+      "ja_en": "at = for times and short points. the first week of March takes in.",
+      "ms": "at = untuk waktu jam dan titik masa; the first week of March guna in."
+     },
+     "why": {
+      "en": "At is for exact times like 3 p.m. the first week of March takes in.",
+      "ja": "at は午後3時のような正確な時刻に使います。the first week of March には in です。",
+      "ja_en": "at is used for exact times like 3 p.m. the first week of March takes in.",
+      "ms": "At untuk waktu tepat seperti 3 p.m. the first week of March guna in."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = for days and dates; the first week of March takes in.",
+      "ja": "on ＝ 曜日と日付用。the first week of March には in。",
+      "ja_en": "on = for days and dates. the first week of March takes in.",
+      "ms": "on = untuk hari dan tarikh; the first week of March guna in."
+     },
+     "why": {
+      "en": "On is for days and dates, like on Monday. the first week of March takes in.",
+      "ja": "on は on Monday のような曜日や日付に使います。the first week of March には in です。",
+      "ja_en": "on is used for days and dates like on Monday. the first week of March takes in.",
+      "ms": "On untuk hari dan tarikh, seperti on Monday. the first week of March guna in."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Time: at for clock times (at 3:30, at noon), on for days and dates (on Monday, on 15 May), in for longer periods (in April, in 2027, in the morning).",
+    "ja": "時：時刻は at（at 3:30, at noon）、曜日と日付は on（on Monday, on 15 May）、長めの期間は in（in April, in 2027, in the morning）。",
+    "ja_en": "Time: times are at (at 3:30, at noon), days and dates are on (on Monday, on 15 May), longer periods are in (in April, in 2027, in the morning).",
+    "ms": "Masa: at untuk waktu jam (at 3:30, at noon), on untuk hari dan tarikh (on Monday, on 15 May), in untuk tempoh lebih panjang (in April, in 2027, in the morning)."
+   }
+  },
+  {
+   "id": "ioa-26",
+   "type": "fix",
+   "band": 3,
+   "topic": "zero",
+   "context": "After a meeting at Midori Engineering",
+   "sentence": "Let's meet again [on] next Tuesday.",
+   "options": [
+    {
+     "text": "",
+     "meaning": {
+      "en": "no preposition = before next, last, this and every: next Tuesday.",
+      "ja": "前置詞なし ＝ next, last, this, every の前：next Tuesday。",
+      "ja_en": "No preposition = in front of next, last, this, every: next Tuesday.",
+      "ms": "tiada kata sendi = sebelum next, last, this dan every: next Tuesday."
+     },
+     "why": {
+      "en": "Time words with next, last, this or every take no in, on or at.",
+      "ja": "next, last, this, every のついた時の語には in, on, at をつけません。",
+      "ja_en": "Don't attach in, on, at to time words with next, last, this, every.",
+      "ms": "Perkataan masa dengan next, last, this atau every tanpa in, on atau at."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = not used before next, last, this or every.",
+      "ja": "in ＝ next, last, this, every の前には使わない。",
+      "ja_en": "in = not used in front of next, last, this, every.",
+      "ms": "in = tidak digunakan sebelum next, last, this atau every."
+     },
+     "why": {
+      "en": "With next, drop the preposition: next Tuesday, not in next Tuesday.",
+      "ja": "next があるときは前置詞を取ります：in next Tuesday ではなく next Tuesday。",
+      "ja_en": "When there is next, remove the preposition: next Tuesday, not in next Tuesday.",
+      "ms": "Dengan next, buang kata sendi: next Tuesday, bukan in next Tuesday."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = not used before next, last, this or every.",
+      "ja": "at ＝ next, last, this, every の前には使わない。",
+      "ja_en": "at = not used in front of next, last, this, every.",
+      "ms": "at = tidak digunakan sebelum next, last, this atau every."
+     },
+     "why": {
+      "en": "With next, drop the preposition: next Tuesday, not at next Tuesday.",
+      "ja": "next があるときは前置詞を取ります：at next Tuesday ではなく next Tuesday。",
+      "ja_en": "When there is next, remove the preposition: next Tuesday, not at next Tuesday.",
+      "ms": "Dengan next, buang kata sendi: next Tuesday, bukan at next Tuesday."
+     }
+    }
+   ],
+   "corrected": "Let's meet again next Tuesday.",
+   "rule": {
+    "en": "No in, on or at before next, last, this, every, today or tomorrow: see you next Tuesday.",
+    "ja": "next, last, this, every, today, tomorrow の前には in, on, at をつけません：see you next Tuesday。",
+    "ja_en": "Don't attach in, on, at before next, last, this, every, today, tomorrow: see you next Tuesday.",
+    "ms": "Tiada in, on atau at sebelum next, last, this, every, today atau tomorrow: see you next Tuesday."
+   }
+  },
+  {
+   "id": "ioa-27",
+   "type": "fix",
+   "band": 3,
+   "topic": "transport",
+   "context": "Message to a colleague",
+   "sentence": "I'll call you when I'm [in] the bus.",
+   "options": [
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = buses, trains and planes, where you can stand or walk: on the train.",
+      "ja": "on ＝ バス、電車、飛行機など立ったり歩いたりできる乗り物：on the train。",
+      "ja_en": "on = vehicles you can stand or walk in, like buses, trains, planes: on the train.",
+      "ms": "on = bas, kereta api dan kapal terbang, tempat anda boleh berdiri atau berjalan: on the train."
+     },
+     "why": {
+      "en": "Big public transport takes on: on the train, on the bus, on the plane.",
+      "ja": "大きな公共交通機関には on を使います：on the train, on the bus, on the plane。",
+      "ja_en": "Large public transport takes on: on the train, on the bus, on the plane.",
+      "ms": "Pengangkutan awam yang besar guna on: on the train, on the bus, on the plane."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = a point, like at the station; for being inside transport, say on the bus.",
+      "ja": "at ＝ at the station のような地点。乗り物に乗っているなら on the bus。",
+      "ja_en": "at = a point like at the station. If riding a vehicle, on the bus.",
+      "ms": "at = satu titik, seperti at the station; untuk berada dalam kenderaan, sebut on the bus."
+     },
+     "why": {
+      "en": "At would mean near it, not riding it. Say on the bus.",
+      "ja": "at だと乗っているのではなく、その場所にいる意味になります。on the bus と言います。",
+      "ja_en": "With at it means being at that place, not riding. Say on the bus.",
+      "ms": "At bermaksud berhampiran, bukan menaikinya. Sebut on the bus."
+     }
+    },
+    {
+     "text": "",
+     "meaning": {
+      "en": "no preposition = not possible here; say on the bus.",
+      "ja": "前置詞なし ＝ ここでは不可。on the bus と言う。",
+      "ja_en": "No preposition = not possible here. Say on the bus.",
+      "ms": "tiada kata sendi = tidak boleh di sini; sebut on the bus."
+     },
+     "why": {
+      "en": "English needs a preposition before a place like the bus: on the bus.",
+      "ja": "英語では the bus のような場所の前に前置詞が必要です：on the bus。",
+      "ja_en": "In English a preposition is needed before a place like the bus: on the bus.",
+      "ms": "Bahasa Inggeris perlu kata sendi sebelum tempat seperti the bus: on the bus."
+     }
+    }
+   ],
+   "corrected": "I'll call you when I'm on the bus.",
+   "rule": {
+    "en": "Transport: on a bus, train or plane (you can walk inside); in a car or taxi (you only sit).",
+    "ja": "乗り物：バス・電車・飛行機は on（中を歩ける）、車・タクシーは in（座るだけ）。",
+    "ja_en": "Vehicles: bus, train, plane are on (can walk inside), car, taxi are in (only sit).",
+    "ms": "Pengangkutan: on a bus, train atau plane (boleh berjalan di dalam); in a car atau taxi (hanya duduk)."
+   }
+  },
+  {
+   "id": "ioa-28",
+   "type": "fix",
+   "band": 3,
+   "topic": "fixed",
+   "context": "Introducing a team member at Tsubame Components",
+   "sentence": "Ms Aiko is very good [in] Excel.",
+   "options": [
+    {
+     "text": "at",
+     "meaning": {
+      "en": "good at = fixed phrase: skilled in something.",
+      "ja": "good at ＝ 決まった言い方：〜が得意だ。",
+      "ja_en": "good at = fixed expression: good at.",
+      "ms": "good at = frasa tetap: pandai dalam."
+     },
+     "why": {
+      "en": "This is a fixed phrase, so learn it as one chunk: good at.",
+      "ja": "これは決まった言い方なので、ひとかたまりで覚えます：good at。",
+      "ja_en": "This is a fixed expression, so memorise it as one chunk: good at.",
+      "ms": "Ini frasa tetap, jadi hafalkan sebagai satu kesatuan: good at."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = not used here; the fixed phrase is good at.",
+      "ja": "on ＝ ここでは使わない。決まった言い方は good at。",
+      "ja_en": "on = not used here. The fixed expression is good at.",
+      "ms": "on = tidak digunakan di sini; frasa tetapnya good at."
+     },
+     "why": {
+      "en": "No general rule picks this one: English simply says good at.",
+      "ja": "一般的な規則では決まりません。英語ではただ good at と言います。",
+      "ja_en": "It isn't decided by a general rule. English simply says good at.",
+      "ms": "Tiada peraturan umum untuk ini: bahasa Inggeris memang sebut good at."
+     }
+    },
+    {
+     "text": "with",
+     "meaning": {
+      "en": "with = not used here; the fixed phrase is good at.",
+      "ja": "with ＝ ここでは使わない。決まった言い方は good at。",
+      "ja_en": "with = not used here. The fixed expression is good at.",
+      "ms": "with = tidak digunakan di sini; frasa tetapnya good at."
+     },
+     "why": {
+      "en": "No general rule picks this one: English simply says good at.",
+      "ja": "一般的な規則では決まりません。英語ではただ good at と言います。",
+      "ja_en": "It isn't decided by a general rule. English simply says good at.",
+      "ms": "Tiada peraturan umum untuk ini: bahasa Inggeris memang sebut good at."
+     }
+    }
+   ],
+   "corrected": "Ms Aiko is very good at Excel.",
+   "rule": {
+    "en": "Some phrases just have to be learnt: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ja": "覚えるしかない言い方もあります：at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity。",
+    "ja_en": "There are also expressions you just have to memorise: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ms": "Sesetengah frasa perlu dihafal: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity."
+   }
+  },
+  {
+   "id": "ioa-29",
+   "type": "build",
+   "band": 3,
+   "topic": "transport",
+   "context": "Phone call to a client",
+   "target": "I'm on the train, so I'll call you back.",
+   "distractors": [
+    "in"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Transport: on a bus, train or plane (you can walk inside); in a car or taxi (you only sit).",
+    "ja": "乗り物：バス・電車・飛行機は on（中を歩ける）、車・タクシーは in（座るだけ）。",
+    "ja_en": "Vehicles: bus, train, plane are on (can walk inside), car, taxi are in (only sit).",
+    "ms": "Pengangkutan: on a bus, train atau plane (boleh berjalan di dalam); in a car atau taxi (hanya duduk)."
+   }
+  },
+  {
+   "id": "ioa-30",
+   "type": "build",
+   "band": 3,
+   "topic": "fixed",
+   "context": "Delivery update from Seri Mas Logistics",
+   "target": "The order will arrive at the end of the month.",
+   "distractors": [
+    "in"
+   ],
+   "direction": "back",
+   "rule": {
+    "en": "Some phrases just have to be learnt: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ja": "覚えるしかない言い方もあります：at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity。",
+    "ja_en": "There are also expressions you just have to memorise: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ms": "Sesetengah frasa perlu dihafal: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity."
+   }
+  },
+  {
+   "id": "ioa-31",
+   "type": "choose",
+   "band": 4,
+   "topic": "fixed",
+   "context": "IT project update at Mutiara Digital",
+   "prompt": "Our new app is ___ the final stage of testing.",
+   "options": [
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in the final stage = fixed phrase: in the last step of a process.",
+      "ja": "in the final stage ＝ 決まった言い方：最終段階で。",
+      "ja_en": "in the final stage = fixed expression: in the final stage.",
+      "ms": "in the final stage = frasa tetap: di peringkat akhir."
+     },
+     "why": {
+      "en": "This is a fixed phrase, so learn it as one chunk: in the final stage.",
+      "ja": "これは決まった言い方なので、ひとかたまりで覚えます：in the final stage。",
+      "ja_en": "This is a fixed expression, so memorise it as one chunk: in the final stage.",
+      "ms": "Ini frasa tetap, jadi hafalkan sebagai satu kesatuan: in the final stage."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = not used here; the fixed phrase is in the final stage.",
+      "ja": "on ＝ ここでは使わない。決まった言い方は in the final stage。",
+      "ja_en": "on = not used here. The fixed expression is in the final stage.",
+      "ms": "on = tidak digunakan di sini; frasa tetapnya in the final stage."
+     },
+     "why": {
+      "en": "No general rule picks this one: English simply says in the final stage.",
+      "ja": "一般的な規則では決まりません。英語ではただ in the final stage と言います。",
+      "ja_en": "It isn't decided by a general rule. English simply says in the final stage.",
+      "ms": "Tiada peraturan umum untuk ini: bahasa Inggeris memang sebut in the final stage."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = not used here; the fixed phrase is in the final stage.",
+      "ja": "at ＝ ここでは使わない。決まった言い方は in the final stage。",
+      "ja_en": "at = not used here. The fixed expression is in the final stage.",
+      "ms": "at = tidak digunakan di sini; frasa tetapnya in the final stage."
+     },
+     "why": {
+      "en": "No general rule picks this one: English simply says in the final stage.",
+      "ja": "一般的な規則では決まりません。英語ではただ in the final stage と言います。",
+      "ja_en": "It isn't decided by a general rule. English simply says in the final stage.",
+      "ms": "Tiada peraturan umum untuk ini: bahasa Inggeris memang sebut in the final stage."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Some phrases just have to be learnt: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ja": "覚えるしかない言い方もあります：at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity。",
+    "ja_en": "There are also expressions you just have to memorise: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ms": "Sesetengah frasa perlu dihafal: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity."
+   }
+  },
+  {
+   "id": "ioa-32",
+   "type": "choose",
+   "band": 4,
+   "topic": "fixed",
+   "context": "Out-of-office message at Kenari Foods",
+   "prompt": "Mr Wong is ___ leave until Monday.",
+   "options": [
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on leave = fixed phrase: away from work, with permission.",
+      "ja": "on leave ＝ 決まった言い方：休暇中で。",
+      "ja_en": "on leave = fixed expression: on leave.",
+      "ms": "on leave = frasa tetap: sedang bercuti."
+     },
+     "why": {
+      "en": "This is a fixed phrase, so learn it as one chunk: on leave.",
+      "ja": "これは決まった言い方なので、ひとかたまりで覚えます：on leave。",
+      "ja_en": "This is a fixed expression, so memorise it as one chunk: on leave.",
+      "ms": "Ini frasa tetap, jadi hafalkan sebagai satu kesatuan: on leave."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = not used here; the fixed phrase is on leave.",
+      "ja": "in ＝ ここでは使わない。決まった言い方は on leave。",
+      "ja_en": "in = not used here. The fixed expression is on leave.",
+      "ms": "in = tidak digunakan di sini; frasa tetapnya on leave."
+     },
+     "why": {
+      "en": "No general rule picks this one: English simply says on leave.",
+      "ja": "一般的な規則では決まりません。英語ではただ on leave と言います。",
+      "ja_en": "It isn't decided by a general rule. English simply says on leave.",
+      "ms": "Tiada peraturan umum untuk ini: bahasa Inggeris memang sebut on leave."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = not used here; the fixed phrase is on leave.",
+      "ja": "at ＝ ここでは使わない。決まった言い方は on leave。",
+      "ja_en": "at = not used here. The fixed expression is on leave.",
+      "ms": "at = tidak digunakan di sini; frasa tetapnya on leave."
+     },
+     "why": {
+      "en": "No general rule picks this one: English simply says on leave.",
+      "ja": "一般的な規則では決まりません。英語ではただ on leave と言います。",
+      "ja_en": "It isn't decided by a general rule. English simply says on leave.",
+      "ms": "Tiada peraturan umum untuk ini: bahasa Inggeris memang sebut on leave."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Some phrases just have to be learnt: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ja": "覚えるしかない言い方もあります：at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity。",
+    "ja_en": "There are also expressions you just have to memorise: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ms": "Sesetengah frasa perlu dihafal: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity."
+   }
+  },
+  {
+   "id": "ioa-33",
+   "type": "choose",
+   "band": 4,
+   "topic": "fixed",
+   "context": "Formal email from Hoshizora Trading",
+   "prompt": "Please reply ___ your earliest convenience.",
+   "options": [
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at your earliest convenience = fixed phrase: as soon as you can (formal).",
+      "ja": "at your earliest convenience ＝ 決まった言い方：ご都合がつき次第（丁寧）。",
+      "ja_en": "at your earliest convenience = fixed expression: at your earliest convenience.",
+      "ms": "at your earliest convenience = frasa tetap: secepat mungkin (formal)."
+     },
+     "why": {
+      "en": "This is a fixed phrase, so learn it as one chunk: at your earliest convenience.",
+      "ja": "これは決まった言い方なので、ひとかたまりで覚えます：at your earliest convenience。",
+      "ja_en": "This is a fixed expression, so memorise it as one chunk: at your earliest convenience.",
+      "ms": "Ini frasa tetap, jadi hafalkan sebagai satu kesatuan: at your earliest convenience."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = not used here; the fixed phrase is at your earliest convenience.",
+      "ja": "in ＝ ここでは使わない。決まった言い方は at your earliest convenience。",
+      "ja_en": "in = not used here. The fixed expression is at your earliest convenience.",
+      "ms": "in = tidak digunakan di sini; frasa tetapnya at your earliest convenience."
+     },
+     "why": {
+      "en": "No general rule picks this one: English simply says at your earliest convenience.",
+      "ja": "一般的な規則では決まりません。英語ではただ at your earliest convenience と言います。",
+      "ja_en": "It isn't decided by a general rule. English simply says at your earliest convenience.",
+      "ms": "Tiada peraturan umum untuk ini: bahasa Inggeris memang sebut at your earliest convenience."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = not used here; the fixed phrase is at your earliest convenience.",
+      "ja": "on ＝ ここでは使わない。決まった言い方は at your earliest convenience。",
+      "ja_en": "on = not used here. The fixed expression is at your earliest convenience.",
+      "ms": "on = tidak digunakan di sini; frasa tetapnya at your earliest convenience."
+     },
+     "why": {
+      "en": "No general rule picks this one: English simply says at your earliest convenience.",
+      "ja": "一般的な規則では決まりません。英語ではただ at your earliest convenience と言います。",
+      "ja_en": "It isn't decided by a general rule. English simply says at your earliest convenience.",
+      "ms": "Tiada peraturan umum untuk ini: bahasa Inggeris memang sebut at your earliest convenience."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Some phrases just have to be learnt: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ja": "覚えるしかない言い方もあります：at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity。",
+    "ja_en": "There are also expressions you just have to memorise: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ms": "Sesetengah frasa perlu dihafal: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity."
+   }
+  },
+  {
+   "id": "ioa-34",
+   "type": "choose",
+   "band": 4,
+   "topic": "place",
+   "context": "Sales note at Aozora Electronics",
+   "prompt": "All prices ___ this catalogue include SST.",
+   "options": [
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = inside a space or an area: in the box, in the folder, in Penang.",
+      "ja": "in ＝ 空間や地域の中：in the box, in the folder, in Penang。",
+      "ja_en": "in = inside a space or area: in the box, in the folder, in Penang.",
+      "ms": "in = di dalam ruang atau kawasan: in the box, in the folder, in Penang."
+     },
+     "why": {
+      "en": "this catalogue is a space with an inside, so use in.",
+      "ja": "this catalogue は中がある空間なので、in を使います。",
+      "ja_en": "this catalogue is a space with an inside, so use in.",
+      "ms": "this catalogue ialah ruang yang ada bahagian dalam, jadi guna in."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = a point or meeting place; this catalogue takes in.",
+      "ja": "at ＝ 地点や待ち合わせ場所。this catalogue には in。",
+      "ja_en": "at = a point or meeting place. this catalogue takes in.",
+      "ms": "at = titik atau tempat bertemu; this catalogue guna in."
+     },
+     "why": {
+      "en": "At treats the place as a point. Here we mean in this catalogue.",
+      "ja": "at は場所を一点として見ます。ここでは in this catalogue です。",
+      "ja_en": "at sees a place as one point. Here it is in this catalogue.",
+      "ms": "At melihat tempat sebagai satu titik. Di sini kita maksudkan in this catalogue."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = on a surface or line; this catalogue takes in.",
+      "ja": "on ＝ 面や線の上。this catalogue には in。",
+      "ja_en": "on = on a surface or line. this catalogue takes in.",
+      "ms": "on = di atas permukaan atau garisan; this catalogue guna in."
+     },
+     "why": {
+      "en": "On means touching a surface. Here we say in this catalogue.",
+      "ja": "on は面に接していることを表します。ここでは in this catalogue と言います。",
+      "ja_en": "on expresses touching a surface. Here we say in this catalogue.",
+      "ms": "On bermaksud menyentuh permukaan. Di sini kita sebut in this catalogue."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Place: at for a point (at the desk), in for inside a space (in the box, in Penang), on for a surface or line (on the board, on page 4). Events take at: at the conference.",
+    "ja": "場所：地点は at（at the desk）、空間の中は in（in the box, in Penang）、面や線は on（on the board, on page 4）。行事は at：at the conference。",
+    "ja_en": "Place: point is at (at the desk), inside a space is in (in the box, in Penang), surface or line is on (on the board, on page 4). Events are at: at the conference.",
+    "ms": "Tempat: at untuk titik (at the desk), in untuk di dalam ruang (in the box, in Penang), on untuk permukaan atau garisan (on the board, on page 4). Acara guna at: at the conference."
+   }
+  },
+  {
+   "id": "ioa-35",
+   "type": "choose",
+   "band": 4,
+   "topic": "fixed",
+   "context": "Project review at Midori Engineering",
+   "prompt": "The project is ___ track to finish in June.",
+   "options": [
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on track = fixed phrase: going as planned.",
+      "ja": "on track ＝ 決まった言い方：順調に進んで。",
+      "ja_en": "on track = fixed expression: on track.",
+      "ms": "on track = frasa tetap: berjalan seperti dirancang."
+     },
+     "why": {
+      "en": "This is a fixed phrase, so learn it as one chunk: on track.",
+      "ja": "これは決まった言い方なので、ひとかたまりで覚えます：on track。",
+      "ja_en": "This is a fixed expression, so memorise it as one chunk: on track.",
+      "ms": "Ini frasa tetap, jadi hafalkan sebagai satu kesatuan: on track."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = not used here; the fixed phrase is on track.",
+      "ja": "in ＝ ここでは使わない。決まった言い方は on track。",
+      "ja_en": "in = not used here. The fixed expression is on track.",
+      "ms": "in = tidak digunakan di sini; frasa tetapnya on track."
+     },
+     "why": {
+      "en": "No general rule picks this one: English simply says on track.",
+      "ja": "一般的な規則では決まりません。英語ではただ on track と言います。",
+      "ja_en": "It isn't decided by a general rule. English simply says on track.",
+      "ms": "Tiada peraturan umum untuk ini: bahasa Inggeris memang sebut on track."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = not used here; the fixed phrase is on track.",
+      "ja": "at ＝ ここでは使わない。決まった言い方は on track。",
+      "ja_en": "at = not used here. The fixed expression is on track.",
+      "ms": "at = tidak digunakan di sini; frasa tetapnya on track."
+     },
+     "why": {
+      "en": "No general rule picks this one: English simply says on track.",
+      "ja": "一般的な規則では決まりません。英語ではただ on track と言います。",
+      "ja_en": "It isn't decided by a general rule. English simply says on track.",
+      "ms": "Tiada peraturan umum untuk ini: bahasa Inggeris memang sebut on track."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Some phrases just have to be learnt: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ja": "覚えるしかない言い方もあります：at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity。",
+    "ja_en": "There are also expressions you just have to memorise: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ms": "Sesetengah frasa perlu dihafal: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity."
+   }
+  },
+  {
+   "id": "ioa-36",
+   "type": "choose",
+   "band": 4,
+   "topic": "fixed",
+   "context": "Purchasing report at Tsubame Components",
+   "prompt": "___ the end, we chose the cheaper supplier.",
+   "options": [
+    {
+     "text": "In",
+     "meaning": {
+      "en": "in the end = fixed phrase: finally, after some time.",
+      "ja": "in the end ＝ 決まった言い方：最終的に。",
+      "ja_en": "in the end = fixed expression: in the end.",
+      "ms": "in the end = frasa tetap: akhirnya."
+     },
+     "why": {
+      "en": "This is a fixed phrase, so learn it as one chunk: in the end.",
+      "ja": "これは決まった言い方なので、ひとかたまりで覚えます：in the end。",
+      "ja_en": "This is a fixed expression, so memorise it as one chunk: in the end.",
+      "ms": "Ini frasa tetap, jadi hafalkan sebagai satu kesatuan: in the end."
+     }
+    },
+    {
+     "text": "At",
+     "meaning": {
+      "en": "At = not used here; the fixed phrase is in the end.",
+      "ja": "At ＝ ここでは使わない。決まった言い方は in the end。",
+      "ja_en": "At = not used here. The fixed expression is in the end.",
+      "ms": "At = tidak digunakan di sini; frasa tetapnya in the end."
+     },
+     "why": {
+      "en": "No general rule picks this one: English simply says in the end.",
+      "ja": "一般的な規則では決まりません。英語ではただ in the end と言います。",
+      "ja_en": "It isn't decided by a general rule. English simply says in the end.",
+      "ms": "Tiada peraturan umum untuk ini: bahasa Inggeris memang sebut in the end."
+     }
+    },
+    {
+     "text": "On",
+     "meaning": {
+      "en": "On = not used here; the fixed phrase is in the end.",
+      "ja": "On ＝ ここでは使わない。決まった言い方は in the end。",
+      "ja_en": "On = not used here. The fixed expression is in the end.",
+      "ms": "On = tidak digunakan di sini; frasa tetapnya in the end."
+     },
+     "why": {
+      "en": "No general rule picks this one: English simply says in the end.",
+      "ja": "一般的な規則では決まりません。英語ではただ in the end と言います。",
+      "ja_en": "It isn't decided by a general rule. English simply says in the end.",
+      "ms": "Tiada peraturan umum untuk ini: bahasa Inggeris memang sebut in the end."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Some phrases just have to be learnt: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ja": "覚えるしかない言い方もあります：at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity。",
+    "ja_en": "There are also expressions you just have to memorise: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ms": "Sesetengah frasa perlu dihafal: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity."
+   }
+  },
+  {
+   "id": "ioa-37",
+   "type": "choose",
+   "band": 4,
+   "topic": "fixed",
+   "context": "Production meeting at Kenari Foods",
+   "prompt": "Both lines are running ___ full capacity this month.",
+   "options": [
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at full capacity = fixed phrase: working as much as possible.",
+      "ja": "at full capacity ＝ 決まった言い方：フル稼働で。",
+      "ja_en": "at full capacity = fixed expression: at full capacity.",
+      "ms": "at full capacity = frasa tetap: pada kapasiti penuh."
+     },
+     "why": {
+      "en": "This is a fixed phrase, so learn it as one chunk: at full capacity.",
+      "ja": "これは決まった言い方なので、ひとかたまりで覚えます：at full capacity。",
+      "ja_en": "This is a fixed expression, so memorise it as one chunk: at full capacity.",
+      "ms": "Ini frasa tetap, jadi hafalkan sebagai satu kesatuan: at full capacity."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = not used here; the fixed phrase is at full capacity.",
+      "ja": "in ＝ ここでは使わない。決まった言い方は at full capacity。",
+      "ja_en": "in = not used here. The fixed expression is at full capacity.",
+      "ms": "in = tidak digunakan di sini; frasa tetapnya at full capacity."
+     },
+     "why": {
+      "en": "No general rule picks this one: English simply says at full capacity.",
+      "ja": "一般的な規則では決まりません。英語ではただ at full capacity と言います。",
+      "ja_en": "It isn't decided by a general rule. English simply says at full capacity.",
+      "ms": "Tiada peraturan umum untuk ini: bahasa Inggeris memang sebut at full capacity."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = not used here; the fixed phrase is at full capacity.",
+      "ja": "on ＝ ここでは使わない。決まった言い方は at full capacity。",
+      "ja_en": "on = not used here. The fixed expression is at full capacity.",
+      "ms": "on = tidak digunakan di sini; frasa tetapnya at full capacity."
+     },
+     "why": {
+      "en": "No general rule picks this one: English simply says at full capacity.",
+      "ja": "一般的な規則では決まりません。英語ではただ at full capacity と言います。",
+      "ja_en": "It isn't decided by a general rule. English simply says at full capacity.",
+      "ms": "Tiada peraturan umum untuk ini: bahasa Inggeris memang sebut at full capacity."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Some phrases just have to be learnt: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ja": "覚えるしかない言い方もあります：at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity。",
+    "ja_en": "There are also expressions you just have to memorise: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ms": "Sesetengah frasa perlu dihafal: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity."
+   }
+  },
+  {
+   "id": "ioa-38",
+   "type": "choose",
+   "band": 4,
+   "topic": "time",
+   "context": "Notice about new rules at Seri Mas Logistics",
+   "prompt": "The new rules started ___ the morning of 1 July.",
+   "options": [
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = a part of the day on a named date: on the evening of 3 March.",
+      "ja": "on ＝ 特定の日付の時間帯：on the evening of 3 March。",
+      "ja_en": "on = time of day on a specific date: on the evening of 3 March.",
+      "ms": "on = bahagian hari pada tarikh tertentu: on the evening of 3 March."
+     },
+     "why": {
+      "en": "In the evening is general, but with a date (of 3 March) it becomes on.",
+      "ja": "in the evening は一般的な言い方ですが、日付（of 3 March）がつくと on になります。",
+      "ja_en": "in the evening is a general expression, but with a date (of 3 March) it becomes on.",
+      "ms": "In the evening ialah umum, tetapi dengan tarikh (of 3 March) ia menjadi on."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = in the morning in general; with a date (of 1 July), use on.",
+      "ja": "in ＝ 一般的な in the morning。日付（of 1 July）がつくと on。",
+      "ja_en": "in = general in the morning. With a date (of 1 July), on.",
+      "ms": "in = in the morning secara umum; dengan tarikh (of 1 July), guna on."
+     },
+     "why": {
+      "en": "Once a date is added, the day decides: on the morning of 1 July.",
+      "ja": "日付がつくと「日」が優先されます：on the morning of 1 July。",
+      "ja_en": "When a date is attached, the 'day' wins: on the morning of 1 July.",
+      "ms": "Apabila tarikh ditambah, hari yang menentukan: on the morning of 1 July."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = for clock times and short points; the morning of 1 July takes on.",
+      "ja": "at ＝ 時刻や短い時点用。the morning of 1 July には on。",
+      "ja_en": "at = for times and short points. the morning of 1 July takes on.",
+      "ms": "at = untuk waktu jam dan titik masa; the morning of 1 July guna on."
+     },
+     "why": {
+      "en": "At is for exact times like 3 p.m. the morning of 1 July takes on.",
+      "ja": "at は午後3時のような正確な時刻に使います。the morning of 1 July には on です。",
+      "ja_en": "at is used for exact times like 3 p.m. the morning of 1 July takes on.",
+      "ms": "At untuk waktu tepat seperti 3 p.m. the morning of 1 July guna on."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Time: at for clock times (at 3:30, at noon), on for days and dates (on Monday, on 15 May), in for longer periods (in April, in 2027, in the morning).",
+    "ja": "時：時刻は at（at 3:30, at noon）、曜日と日付は on（on Monday, on 15 May）、長めの期間は in（in April, in 2027, in the morning）。",
+    "ja_en": "Time: times are at (at 3:30, at noon), days and dates are on (on Monday, on 15 May), longer periods are in (in April, in 2027, in the morning).",
+    "ms": "Masa: at untuk waktu jam (at 3:30, at noon), on untuk hari dan tarikh (on Monday, on 15 May), in untuk tempoh lebih panjang (in April, in 2027, in the morning)."
+   }
+  },
+  {
+   "id": "ioa-39",
+   "type": "choose",
+   "band": 4,
+   "topic": "fixed",
+   "context": "Message to a client from Midori Engineering",
+   "prompt": "Our engineers will be ___ site from 8 a.m.",
+   "options": [
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on site = fixed phrase: at the place where the work is.",
+      "ja": "on site ＝ 決まった言い方：現場で。",
+      "ja_en": "on site = fixed expression: on site.",
+      "ms": "on site = frasa tetap: di tapak."
+     },
+     "why": {
+      "en": "This is a fixed phrase, so learn it as one chunk: on site.",
+      "ja": "これは決まった言い方なので、ひとかたまりで覚えます：on site。",
+      "ja_en": "This is a fixed expression, so memorise it as one chunk: on site.",
+      "ms": "Ini frasa tetap, jadi hafalkan sebagai satu kesatuan: on site."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = not used here; the fixed phrase is on site.",
+      "ja": "in ＝ ここでは使わない。決まった言い方は on site。",
+      "ja_en": "in = not used here. The fixed expression is on site.",
+      "ms": "in = tidak digunakan di sini; frasa tetapnya on site."
+     },
+     "why": {
+      "en": "No general rule picks this one: English simply says on site.",
+      "ja": "一般的な規則では決まりません。英語ではただ on site と言います。",
+      "ja_en": "It isn't decided by a general rule. English simply says on site.",
+      "ms": "Tiada peraturan umum untuk ini: bahasa Inggeris memang sebut on site."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = not used here; the fixed phrase is on site.",
+      "ja": "at ＝ ここでは使わない。決まった言い方は on site。",
+      "ja_en": "at = not used here. The fixed expression is on site.",
+      "ms": "at = tidak digunakan di sini; frasa tetapnya on site."
+     },
+     "why": {
+      "en": "No general rule picks this one: English simply says on site.",
+      "ja": "一般的な規則では決まりません。英語ではただ on site と言います。",
+      "ja_en": "It isn't decided by a general rule. English simply says on site.",
+      "ms": "Tiada peraturan umum untuk ini: bahasa Inggeris memang sebut on site."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Some phrases just have to be learnt: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ja": "覚えるしかない言い方もあります：at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity。",
+    "ja_en": "There are also expressions you just have to memorise: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ms": "Sesetengah frasa perlu dihafal: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity."
+   }
+  },
+  {
+   "id": "ioa-40",
+   "type": "choose",
+   "band": 4,
+   "topic": "fixed",
+   "context": "Reply to a customer from Hoshizora Trading",
+   "prompt": "The model is ___ stock, so we can ship it today.",
+   "options": [
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in stock = fixed phrase: in the warehouse, ready to sell.",
+      "ja": "in stock ＝ 決まった言い方：在庫があって。",
+      "ja_en": "in stock = fixed expression: in stock.",
+      "ms": "in stock = frasa tetap: ada dalam stok."
+     },
+     "why": {
+      "en": "This is a fixed phrase, so learn it as one chunk: in stock.",
+      "ja": "これは決まった言い方なので、ひとかたまりで覚えます：in stock。",
+      "ja_en": "This is a fixed expression, so memorise it as one chunk: in stock.",
+      "ms": "Ini frasa tetap, jadi hafalkan sebagai satu kesatuan: in stock."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = not used here; the fixed phrase is in stock.",
+      "ja": "on ＝ ここでは使わない。決まった言い方は in stock。",
+      "ja_en": "on = not used here. The fixed expression is in stock.",
+      "ms": "on = tidak digunakan di sini; frasa tetapnya in stock."
+     },
+     "why": {
+      "en": "No general rule picks this one: English simply says in stock.",
+      "ja": "一般的な規則では決まりません。英語ではただ in stock と言います。",
+      "ja_en": "It isn't decided by a general rule. English simply says in stock.",
+      "ms": "Tiada peraturan umum untuk ini: bahasa Inggeris memang sebut in stock."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = not used here; the fixed phrase is in stock.",
+      "ja": "at ＝ ここでは使わない。決まった言い方は in stock。",
+      "ja_en": "at = not used here. The fixed expression is in stock.",
+      "ms": "at = tidak digunakan di sini; frasa tetapnya in stock."
+     },
+     "why": {
+      "en": "No general rule picks this one: English simply says in stock.",
+      "ja": "一般的な規則では決まりません。英語ではただ in stock と言います。",
+      "ja_en": "It isn't decided by a general rule. English simply says in stock.",
+      "ms": "Tiada peraturan umum untuk ini: bahasa Inggeris memang sebut in stock."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Some phrases just have to be learnt: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ja": "覚えるしかない言い方もあります：at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity。",
+    "ja_en": "There are also expressions you just have to memorise: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ms": "Sesetengah frasa perlu dihafal: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity."
+   }
+  },
+  {
+   "id": "ioa-41",
+   "type": "fix",
+   "band": 4,
+   "topic": "fixed",
+   "context": "Email to a client from Aozora Electronics",
+   "sentence": "I'll be [at] holiday next week, so please contact Ahmad.",
+   "options": [
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on holiday = fixed phrase: away on a break.",
+      "ja": "on holiday ＝ 決まった言い方：休暇で。",
+      "ja_en": "on holiday = fixed expression: on holiday.",
+      "ms": "on holiday = frasa tetap: sedang bercuti."
+     },
+     "why": {
+      "en": "This is a fixed phrase, so learn it as one chunk: on holiday.",
+      "ja": "これは決まった言い方なので、ひとかたまりで覚えます：on holiday。",
+      "ja_en": "This is a fixed expression, so memorise it as one chunk: on holiday.",
+      "ms": "Ini frasa tetap, jadi hafalkan sebagai satu kesatuan: on holiday."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = not used here; the fixed phrase is on holiday.",
+      "ja": "in ＝ ここでは使わない。決まった言い方は on holiday。",
+      "ja_en": "in = not used here. The fixed expression is on holiday.",
+      "ms": "in = tidak digunakan di sini; frasa tetapnya on holiday."
+     },
+     "why": {
+      "en": "No general rule picks this one: English simply says on holiday.",
+      "ja": "一般的な規則では決まりません。英語ではただ on holiday と言います。",
+      "ja_en": "It isn't decided by a general rule. English simply says on holiday.",
+      "ms": "Tiada peraturan umum untuk ini: bahasa Inggeris memang sebut on holiday."
+     }
+    },
+    {
+     "text": "for",
+     "meaning": {
+      "en": "for = not used here; the fixed phrase is on holiday.",
+      "ja": "for ＝ ここでは使わない。決まった言い方は on holiday。",
+      "ja_en": "for = not used here. The fixed expression is on holiday.",
+      "ms": "for = tidak digunakan di sini; frasa tetapnya on holiday."
+     },
+     "why": {
+      "en": "No general rule picks this one: English simply says on holiday.",
+      "ja": "一般的な規則では決まりません。英語ではただ on holiday と言います。",
+      "ja_en": "It isn't decided by a general rule. English simply says on holiday.",
+      "ms": "Tiada peraturan umum untuk ini: bahasa Inggeris memang sebut on holiday."
+     }
+    }
+   ],
+   "corrected": "I'll be on holiday next week, so please contact Ahmad.",
+   "rule": {
+    "en": "Some phrases just have to be learnt: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ja": "覚えるしかない言い方もあります：at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity。",
+    "ja_en": "There are also expressions you just have to memorise: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ms": "Sesetengah frasa perlu dihafal: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity."
+   }
+  },
+  {
+   "id": "ioa-42",
+   "type": "fix",
+   "band": 4,
+   "topic": "time",
+   "context": "Report on a delivery at Seri Mas Logistics",
+   "sentence": "The shipment arrived [in] the evening of 3 March.",
+   "options": [
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = a part of the day on a named date: on the evening of 3 March.",
+      "ja": "on ＝ 特定の日付の時間帯：on the evening of 3 March。",
+      "ja_en": "on = time of day on a specific date: on the evening of 3 March.",
+      "ms": "on = bahagian hari pada tarikh tertentu: on the evening of 3 March."
+     },
+     "why": {
+      "en": "In the evening is general, but with a date (of 3 March) it becomes on.",
+      "ja": "in the evening は一般的な言い方ですが、日付（of 3 March）がつくと on になります。",
+      "ja_en": "in the evening is a general expression, but with a date (of 3 March) it becomes on.",
+      "ms": "In the evening ialah umum, tetapi dengan tarikh (of 3 March) ia menjadi on."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = for clock times and short points; the evening of 3 March takes on.",
+      "ja": "at ＝ 時刻や短い時点用。the evening of 3 March には on。",
+      "ja_en": "at = for times and short points. the evening of 3 March takes on.",
+      "ms": "at = untuk waktu jam dan titik masa; the evening of 3 March guna on."
+     },
+     "why": {
+      "en": "At is for exact times like 3 p.m. the evening of 3 March takes on.",
+      "ja": "at は午後3時のような正確な時刻に使います。the evening of 3 March には on です。",
+      "ja_en": "at is used for exact times like 3 p.m. the evening of 3 March takes on.",
+      "ms": "At untuk waktu tepat seperti 3 p.m. the evening of 3 March guna on."
+     }
+    },
+    {
+     "text": "",
+     "meaning": {
+      "en": "no preposition = not possible here; the evening of 3 March needs on in front.",
+      "ja": "前置詞なし ＝ ここでは不可。the evening of 3 March の前には on が必要。",
+      "ja_en": "No preposition = not possible here. on is needed in front of the evening of 3 March.",
+      "ms": "tiada kata sendi = tidak boleh di sini; the evening of 3 March perlu on di hadapan."
+     },
+     "why": {
+      "en": "Japanese can say a time with no particle, but English needs on before the evening of 3 March.",
+      "ja": "日本語では時を表すのに助詞がいらないこともありますが、英語では the evening of 3 March の前に on が必要です。",
+      "ja_en": "In Japanese a time sometimes needs no particle, but in English on is needed before the evening of 3 March.",
+      "ms": "Bahasa Jepun boleh sebut masa tanpa partikel, tetapi bahasa Inggeris perlu on sebelum the evening of 3 March."
+     }
+    }
+   ],
+   "corrected": "The shipment arrived on the evening of 3 March.",
+   "rule": {
+    "en": "Time: at for clock times (at 3:30, at noon), on for days and dates (on Monday, on 15 May), in for longer periods (in April, in 2027, in the morning).",
+    "ja": "時：時刻は at（at 3:30, at noon）、曜日と日付は on（on Monday, on 15 May）、長めの期間は in（in April, in 2027, in the morning）。",
+    "ja_en": "Time: times are at (at 3:30, at noon), days and dates are on (on Monday, on 15 May), longer periods are in (in April, in 2027, in the morning).",
+    "ms": "Masa: at untuk waktu jam (at 3:30, at noon), on untuk hari dan tarikh (on Monday, on 15 May), in untuk tempoh lebih panjang (in April, in 2027, in the morning)."
+   }
+  },
+  {
+   "id": "ioa-43",
+   "type": "fix",
+   "band": 4,
+   "topic": "place",
+   "context": "Talking about a new contact at Mutiara Digital",
+   "sentence": "We met Ms Kato [in] the conference last year.",
+   "options": [
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = at an event: at the conference, at the party, at a meeting.",
+      "ja": "at ＝ 行事に参加して：at the conference, at the party, at a meeting。",
+      "ja_en": "at = at an event: at the conference, at the party, at a meeting.",
+      "ms": "at = di sesuatu acara: at the conference, at the party, at a meeting."
+     },
+     "why": {
+      "en": "A conference is an event we go to, so use at.",
+      "ja": "conference は参加する行事なので、at を使います。",
+      "ja_en": "A conference is an event to attend, so use at.",
+      "ms": "Persidangan ialah acara yang kita hadiri, jadi guna at."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = on a surface or line; the conference takes at.",
+      "ja": "on ＝ 面や線の上。the conference には at。",
+      "ja_en": "on = on a surface or line. the conference takes at.",
+      "ms": "on = di atas permukaan atau garisan; the conference guna at."
+     },
+     "why": {
+      "en": "On means touching a surface. Here we say at the conference.",
+      "ja": "on は面に接していることを表します。ここでは at the conference と言います。",
+      "ja_en": "on expresses touching a surface. Here we say at the conference.",
+      "ms": "On bermaksud menyentuh permukaan. Di sini kita sebut at the conference."
+     }
+    },
+    {
+     "text": "",
+     "meaning": {
+      "en": "no preposition = not possible here; say at the conference.",
+      "ja": "前置詞なし ＝ ここでは不可。at the conference と言う。",
+      "ja_en": "No preposition = not possible here. Say at the conference.",
+      "ms": "tiada kata sendi = tidak boleh di sini; sebut at the conference."
+     },
+     "why": {
+      "en": "English needs a preposition before a place like the conference: at the conference.",
+      "ja": "英語では the conference のような場所の前に前置詞が必要です：at the conference。",
+      "ja_en": "In English a preposition is needed before a place like the conference: at the conference.",
+      "ms": "Bahasa Inggeris perlu kata sendi sebelum tempat seperti the conference: at the conference."
+     }
+    }
+   ],
+   "corrected": "We met Ms Kato at the conference last year.",
+   "rule": {
+    "en": "Place: at for a point (at the desk), in for inside a space (in the box, in Penang), on for a surface or line (on the board, on page 4). Events take at: at the conference.",
+    "ja": "場所：地点は at（at the desk）、空間の中は in（in the box, in Penang）、面や線は on（on the board, on page 4）。行事は at：at the conference。",
+    "ja_en": "Place: point is at (at the desk), inside a space is in (in the box, in Penang), surface or line is on (on the board, on page 4). Events are at: at the conference.",
+    "ms": "Tempat: at untuk titik (at the desk), in untuk di dalam ruang (in the box, in Penang), on untuk permukaan atau garisan (on the board, on page 4). Acara guna at: at the conference."
+   }
+  },
+  {
+   "id": "ioa-44",
+   "type": "build",
+   "band": 4,
+   "topic": "fixed",
+   "context": "Out-of-office message at Kenari Foods",
+   "target": "Mr Wong is on leave until Monday.",
+   "distractors": [
+    "in"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Some phrases just have to be learnt: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ja": "覚えるしかない言い方もあります：at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity。",
+    "ja_en": "There are also expressions you just have to memorise: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ms": "Sesetengah frasa perlu dihafal: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity."
+   }
+  },
+  {
+   "id": "ioa-45",
+   "type": "build",
+   "band": 4,
+   "topic": "fixed",
+   "context": "Purchasing report at Tsubame Components",
+   "target": "In the end, we chose the cheaper supplier.",
+   "distractors": [
+    "At"
+   ],
+   "direction": "back",
+   "rule": {
+    "en": "Some phrases just have to be learnt: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ja": "覚えるしかない言い方もあります：at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity。",
+    "ja_en": "There are also expressions you just have to memorise: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
+    "ms": "Sesetengah frasa perlu dihafal: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity."
+   }
+  }
+ ]
+}
