@@ -61,7 +61,7 @@ describe('Focus for each learnt language', () => {
         const p = pk;
         for (const it of p.items) {
           expect((it.rule as unknown as Record<string, string>)[other]).toBeTruthy();
-          if (it.type !== 'build') for (const o of it.options) expect((o.meaning as unknown as Record<string, string>)[other]).toBeTruthy();
+          if (it.type === 'choose' || it.type === 'fix' || it.type === 'listen') for (const o of it.options) expect((o.meaning as unknown as Record<string, string>)[other]).toBeTruthy();
         }
       }
   });

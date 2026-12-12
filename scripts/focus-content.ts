@@ -102,6 +102,7 @@ function buildFocusFor(base: Ctx, target: string, dir: string, outDir: string): 
     ids.add(pack.id);
     if (!KINDS.includes(pack.kind)) err(where, `unknown kind "${pack.kind}"`);
     if (pack.group !== undefined && !(PACK_GROUPS as readonly string[]).includes(pack.group)) err(where, `unknown group "${pack.group}"`);
+    if (pack.practice !== undefined && (pack.practice !== true || pack.kind !== 'grammar')) err(where, '"practice" may only be true, on a grammar pack');
     text(where, pack.title, 'title');
     text(where, pack.summary, 'summary');
     const unitIds = new Set<string>();
@@ -122,6 +123,25 @@ function buildFocusFor(base: Ctx, target: string, dir: string, outDir: string): 
         if (!g.topics?.[it.topic]) err(w, `unknown topic "${it.topic}"`);
         if (!it.context?.trim()) err(w, 'needs a work context');
         text(w, it.rule, 'rule note');
+        if (it.type === 'listen') {
+          if (!g.practice) err(w, 'listen items belong in a practice pack ("practice": true)');
+          if (it.options.length < 2 || it.options.length > 4) err(w, 'needs 2 to 4 options (a minimal set)');
+          if (new Set(it.options.map((o) => o.text.toLowerCase())).size !== it.options.length) err(w, 'options must differ');
+          if (it.frame !== undefined && (it.frame.match(/___/g) ?? []).length !== 1) err(w, 'frame needs exactly one ___');
+          it.options.forEach((o, i) => {
+            if (!o.text.trim()) err(`${w} option ${i + 1}`, 'needs a word');
+            text(`${w} option ${i + 1}`, o.why, 'tip on the sound');
+            const mp = meaningProblem(o.meaning);
+            if (mp) err(`${w} option ${i + 1} "${o.text}"`, mp);
+            else text(`${w} option ${i + 1}`, o.meaning, 'meaning');
+          });
+        }
+        if (it.type === 'say') {
+          if (!g.practice) err(w, 'say items belong in a practice pack ("practice": true)');
+          if (!it.text?.trim()) err(w, 'needs the sentence to say');
+          if (!it.focus?.length) err(w, 'needs the focus words (the ones with the sound)');
+          for (const f of it.focus ?? []) if (!new RegExp(`\\b${f.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i').test(it.text)) err(w, `focus word "${f}" is not in the sentence`);
+        }
         if (it.type === 'choose' || it.type === 'fix') {
           if (it.options.length < 3 || it.options.length > 4) err(w, 'needs 3 or 4 options');
           if (new Set(it.options.map((o) => o.text)).size !== it.options.length) err(w, 'options must differ');
@@ -152,7 +172,7 @@ function buildFocusFor(base: Ctx, target: string, dir: string, outDir: string): 
           if (tiles(it.target).length < 4) err(w, 'build items need at least 4 tiles');
           if (it.hint) text(w, it.hint, 'hint');
         }
-        if (!['choose', 'fix', 'build'].includes((it as { type: string }).type)) err(w, `unknown type "${(it as { type: string }).type}"`);
+        if (!['choose', 'fix', 'build', 'listen', 'say'].includes((it as { type: string }).type)) err(w, `unknown type "${(it as { type: string }).type}"`);
       }
       // Test-wise guessing: the right option should not usually be the longest (or the shortest).
       const choice = g.items.filter((i) => i.type === 'choose').map((i) => ({ kind: 'choice', options: i.options.map((o) => o.text) }));
@@ -209,7 +229,7 @@ function buildFocusFor(base: Ctx, target: string, dir: string, outDir: string): 
     for (const u of list) perBand[u.band] = (perBand[u.band] ?? 0) + 1;
     units += list.length;
     metas.push({
-      id: pack.id, kind: pack.kind, icon: pack.icon, order: pack.order, ...(pack.group ? { group: pack.group } : {}), title: pack.title, summary: pack.summary,
+      id: pack.id, kind: pack.kind, icon: pack.icon, order: pack.order, ...(pack.group ? { group: pack.group } : {}), ...(pack.practice ? { practice: true } : {}), title: pack.title, summary: pack.summary,
       bands: FOCUS_BANDS.filter((b) => perBand[b]), count: list.length, perBand,
     });
     const outFile = path.join(outDir, `${pack.id}.json`);

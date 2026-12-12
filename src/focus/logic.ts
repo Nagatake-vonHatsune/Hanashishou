@@ -87,9 +87,11 @@ export const applyFix = (sentence: string, correction: string) => sentence.repla
 /** The sentence with the brackets removed, as the learner sees it. */
 export const fixDisplay = (sentence: string) => sentence.replace(/\[([^\]]+)\]/, '$1');
 
-/** Score of one grammar item: choose = right first time; fix = half for finding the word, half for the fix. */
-export function itemScore(item: GrammarItem, r: { firstTry?: boolean; foundFirst?: boolean; fixedFirst?: boolean; builder?: number }): number {
-  if (item.type === 'choose') return r.firstTry ? 1 : 0;
+/** Score of one grammar item: choose and listen = right first time; fix = half for finding the word, half for the fix;
+ *  say = the learner's own rating (1, 0.5 or 0). */
+export function itemScore(item: GrammarItem, r: { firstTry?: boolean; foundFirst?: boolean; fixedFirst?: boolean; builder?: number; rating?: number }): number {
+  if (item.type === 'choose' || item.type === 'listen') return r.firstTry ? 1 : 0;
+  if (item.type === 'say') return r.rating ?? 0;
   if (item.type === 'fix') return (r.foundFirst ? 0.5 : 0) + (r.fixedFirst ? 0.5 : 0);
   return r.builder ?? 0;
 }

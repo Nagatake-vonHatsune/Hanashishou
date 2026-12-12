@@ -743,6 +743,7 @@ ruby rt { font-size: 0.55em; font-weight: 400; color: var(--muted); } ruby { rub
 .focus-whys li { border-left: 3px solid var(--line); padding-left: 8px; }
 .focus-whys li.right { border-left-color: var(--good); }
 .focus-whys li.wrong { border-left-color: var(--miss); }
+mark.focus-sound { font-weight: 700; }
 .focus-whys .bilingual p { margin: 2px 0; }
 .focus-rule { background: var(--accent-soft); border-radius: 12px; padding: 8px 12px; }
 .focus-rule .bilingual p { margin: 2px 0; }

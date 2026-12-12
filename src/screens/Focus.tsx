@@ -132,6 +132,7 @@ function PackCard({ p }: { p: FocusPackMeta }) {
         <strong>{txIn(p.title, ui)}</strong>
         <span class="muted small">{txIn(p.summary, ui)}</span>
         <BandChips bands={p.bands} />
+        {p.practice && <span class="muted small">{t('focus.practiceOnly')}</span>}
         <span class="muted small">{t(`focus.count.${p.kind}`, { n: p.count })} · {t('focus.done', { n: doneCount(p, profile.focus?.units) })}</span>
       </span>
     </a>

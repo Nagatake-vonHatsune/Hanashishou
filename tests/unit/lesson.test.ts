@@ -28,7 +28,7 @@ describe('option verdicts', () => {
   it('the existing grammar packs have no verdicts and still read as before', () => {
     for (const f of ['tenses.json', 'prepositions.json', 'softening.json']) {
       const p = JSON.parse(fs.readFileSync(path.join(CONTENT, 'focus', f), 'utf8')) as GrammarPack;
-      for (const it of p.items) if (it.type !== 'build') expect(it.options.map((o, i) => optionVerdict(o, i, it.band).ok)).toEqual(it.options.map((_, i) => i === 0));
+      for (const it of p.items) if (it.type === 'choose' || it.type === 'fix') expect(it.options.map((o, i) => optionVerdict(o, i, it.band).ok)).toEqual(it.options.map((_, i) => i === 0));
     }
   });
 });

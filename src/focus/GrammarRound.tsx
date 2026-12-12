@@ -42,7 +42,7 @@ export function GrammarRound({ pack, meta, mode, topic }: { pack: GrammarPack; m
     if (i < scores.length) return setI(i + 1);
     const item = items[i];
     // Class view records nothing for the device's learner unless the Record switch is on.
-    const r = recordScored(pack.id, item.id, item.band, score, { record });
+    const r = recordScored(pack.id, item.id, item.band, score, { record, ...(pack.practice ? { signal: false } : {}) });
     if (r.levelUp) setLevelUp(r.levelUp);
     setScores([...scores, score]);
     setI(i + 1);
@@ -79,6 +79,7 @@ export function GrammarRound({ pack, meta, mode, topic }: { pack: GrammarPack; m
     <div class={cls}>
       <FocusHeader title={title} back={href.focus(pack.id)} />
       {topicNote}
+      {pack.practice && <p class="muted small" data-testid="focus-practice-note">{t('focus.practiceOnly')}</p>}
       <p class="muted small" aria-live="polite">{modeLabel} · {t('games.progress', { n: i + 1, total: items.length })}</p>
       <progress class="focus-progress" max={items.length} value={i} />
       {levelUp && <LevelUp band={levelUp} />}

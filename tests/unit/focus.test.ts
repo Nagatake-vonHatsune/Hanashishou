@@ -7,7 +7,7 @@ import { applyFix, bandDistance, feedsLevel, fixDisplay, isStretch, itemScore, p
 import { recordScored, recordTalk, unitRecord } from '../../src/focus/record';
 import { getProfile, update } from '../../src/store';
 import { initialLevel } from '../../src/level';
-import { FOCUS_BANDS, type EmailPack, type FocusBand, type GrammarPack, type TalkPack, type Text3 } from '../../src/focus/types';
+import { FOCUS_BANDS, SAY_RATINGS, type EmailPack, type FocusBand, type GrammarPack, type TalkPack, type Text3 } from '../../src/focus/types';
 import frameworks from '../../content/shared/frameworks.json';
 
 const FOCUS = path.resolve(import.meta.dirname, '../../content/focus');
@@ -137,7 +137,7 @@ describe('Focus content (Sam, 15 Nov 2026 brief)', () => {
       for (const i of g.items) {
         expect(i.rule.en, i.id).toBeTruthy();
         expect(i.context, i.id).toBeTruthy();
-        if (i.type !== 'build') for (const o of i.options) expect(o.why.en, i.id).toBeTruthy();
+        if (i.type === 'choose' || i.type === 'fix' || i.type === 'listen') for (const o of i.options) expect(o.why.en, i.id).toBeTruthy();
         if (i.type === 'fix') expect(applyFix(i.sentence, i.options[0].text)).toBe(i.corrected);
       }
     }
@@ -153,6 +153,38 @@ describe('Focus content (Sam, 15 Nov 2026 brief)', () => {
       expect(new Set(g.items.map((i) => i.type))).toEqual(new Set(['choose', 'fix', 'build']));
       for (const i of g.items) if (i.type === 'fix') expect(applyFix(i.sentence, i.options[0].text), i.id).toBe(i.corrected);
     }
+  });
+
+  // The sounds pack (L/R and th): device voice only, practice only (no level signal).
+  it('sounds pack: 45 practice items, hear-and-pick minimal pairs and say-it sentences, 15 per band', () => {
+    const g = read<GrammarPack>('sounds.json');
+    expect(g.group).toBe('trouble');
+    expect(g.practice).toBe(true);
+    expect(g.items).toHaveLength(45);
+    for (const b of FOCUS_BANDS) expect(g.items.filter((i) => i.band === b).length, `band ${b}`).toBe(15);
+    expect(new Set(g.items.map((i) => i.type))).toEqual(new Set(['listen', 'say']));
+    for (const i of g.items) {
+      if (i.type === 'listen') {
+        expect(i.options.length, i.id).toBeGreaterThanOrEqual(2);
+        for (const o of i.options) expect(o.meaning?.en, i.id).toMatch(/ = /);
+        if (i.frame) expect(i.frame.split('___'), i.id).toHaveLength(2);
+      }
+      if (i.type === 'say') for (const f of i.focus) expect(i.text.toLowerCase(), i.id).toContain(f.toLowerCase());
+    }
+  });
+
+  it('listen scores the first pick; say scores the learner\'s own rating', () => {
+    expect(itemScore({ type: 'listen' } as never, { firstTry: true })).toBe(1);
+    expect(itemScore({ type: 'listen' } as never, { firstTry: false })).toBe(0);
+    expect(SAY_RATINGS.map((r) => itemScore({ type: 'say' } as never, { rating: r.score }))).toEqual([1, 0.5, 0]);
+  });
+
+  it('a practice pack sends no level signal but keeps the try', () => {
+    const before = JSON.stringify(getProfile().level);
+    const r = recordScored('sounds', 'snd-01', 4, 1, { signal: false });
+    expect(r.levelUp).toBeUndefined();
+    expect(JSON.stringify(getProfile().level)).toBe(before);
+    expect(unitRecord('sounds', 'snd-01')?.tries).toBe(1);
   });
 
   it('eight emails on the eight topics, each with 3 to 5 gaps in three registers and models at bands 2-4', () => {

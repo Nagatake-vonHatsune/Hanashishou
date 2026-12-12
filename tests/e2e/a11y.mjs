@@ -42,6 +42,7 @@ const SCREENS = [
   ['report', '#/progress/report'],
   ['focus', '#/focus'],
   ['focus-tenses', '#/focus/tenses'],
+  ['focus-sounds', '#/focus/sounds?mode=2'],
   ['focus-lesson', '#/focus/lesson/tenses-lesson'],
   ['exam', '#/exam'],
   ['exam-reading', '#/exam/7?mode=practice'],

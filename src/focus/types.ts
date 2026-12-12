@@ -29,6 +29,8 @@ interface PackBase {
   icon: string;
   order: number;
   group?: PackGroup;
+  /** Practice only (the sounds pack): rounds save tries and Redo my mistakes but send no level signal. */
+  practice?: boolean;
   title: Text3;
   summary: Text3;
 }
@@ -110,7 +112,28 @@ export interface BuildItem extends ItemBase {
   hint?: Text3;
 }
 
-export type GrammarItem = ChooseItem | FixItem | BuildItem;
+/** Hear and pick (sounds packs): the device voice says one option, drawn at random each showing; the learner taps the
+ *  one they heard. The options are a minimal set (light, right), so each is a real word with a meaning, and its `why`
+ *  says how to make its sound. `frame` (optional) puts the word in a sentence: one ___ where it goes. */
+export interface ListenItem extends ItemBase {
+  type: 'listen';
+  options: Option[];
+  frame?: string;
+}
+
+/** Say it (sounds packs): hear the sentence (normal and slow), say it aloud, then rate how it went. Nothing is recorded
+ *  or uploaded; the rule note is the tip on the sound. `focus` lists the words with the sound (highlighted). */
+export interface SayItem extends ItemBase {
+  type: 'say';
+  text: string;
+  focus: string[];
+}
+
+export type GrammarItem = ChooseItem | FixItem | BuildItem | ListenItem | SayItem;
+/** Item types whose options are tapped (choose, fix, listen). */
+export const hasOptions = (it: GrammarItem): it is ChooseItem | FixItem | ListenItem => it.type === 'choose' || it.type === 'fix' || it.type === 'listen';
+/** Self-ratings after a say-it item and their scores (Again goes to Redo my mistakes). */
+export const SAY_RATINGS = [{ key: 'clear', score: 1 }, { key: 'nearly', score: 0.5 }, { key: 'again', score: 0 }] as const;
 
 export interface GrammarPack extends PackBase {
   kind: 'grammar';
@@ -179,6 +202,7 @@ export interface FocusPackMeta {
   icon: string;
   order: number;
   group?: PackGroup;
+  practice?: boolean;
   title: Text3;
   summary: Text3;
   bands: FocusBand[];

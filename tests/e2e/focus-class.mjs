@@ -159,7 +159,7 @@ async function runInner(browser, cfg, setPage) {
   if (cfg.name === '844x390') await shot('focus-home');
   // Trouble spots for Japanese speakers: their own shelf, after the other packs.
   const trouble = page.locator('[data-testid=pack-group-trouble] [data-testid=focus-pack]');
-  check((await trouble.count()) >= 2, `${cfg.name}: the trouble-spots shelf should list its packs (got ${await trouble.count()})`);
+  check((await trouble.count()) >= 5, `${cfg.name}: the trouble-spots shelf should list its packs (got ${await trouble.count()})`);
 
   // The Record switch is off by default.
   const rec = page.getByTestId('class-record');
@@ -326,6 +326,35 @@ async function runInner(browser, cfg, setPage) {
   await key('Space'); // next card
   await page.waitForFunction(() => !location.hash.endsWith('/small-talk'), null, { timeout: 3000 });
   log('talk card done with keys only');
+
+  // The sounds pack (practice only): hear and pick uses the device voice; say-it takes a self-rating.
+  await page.evaluate(() => (location.hash = '#/focus/sounds?mode=2'));
+  await page.locator('[data-testid^=focus-item-]').first().waitFor();
+  check(await page.getByTestId('focus-practice-note').isVisible(), `${cfg.name}: the sounds round should say it is practice only`);
+  let listened = 0;
+  for (let n = 0; n < 9 && !(listened >= 1 && n >= 3); n++) {
+    const item = page.locator('[data-testid^=focus-item-]').first();
+    const kind = await item.getAttribute('data-testid');
+    if (kind === 'focus-item-listen') {
+      const spokenBefore = (await page.evaluate(() => window.__spoken.length));
+      await page.getByTestId('focus-listen').first().click();
+      const said = await page.evaluate((i) => window.__spoken.slice(i).map((x) => x.text).pop(), spokenBefore);
+      const right = await page.locator('[data-testid=focus-option][data-right="1"]').innerText();
+      check(!!said && right.trim().endsWith(said), `${cfg.name}: the voice should say the right option (said "${said}", right "${right.trim()}")`);
+      await page.locator('[data-testid=focus-option][data-right="1"]').click();
+      listened++;
+    } else if (kind === 'focus-item-say') {
+      await page.getByTestId('focus-say-rate').first().click();
+    } else {
+      check(false, `${cfg.name}: unexpected item ${kind} in the sounds pack`);
+      break;
+    }
+    if (n === 0 && cfg.name === '844x390') await shot('sounds-item');
+    await page.getByTestId('focus-next').click();
+    await page.waitForTimeout(120);
+  }
+  check(listened >= 1, `${cfg.name}: a band 2 sounds round should include a hear-and-pick item`);
+  log('sounds pack: the voice says the word to pick; say-it takes a rating');
 
   // Recording off: the learner's data is exactly as it was.
   await page.waitForTimeout(400);

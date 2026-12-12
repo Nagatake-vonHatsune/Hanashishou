@@ -291,6 +291,8 @@ English learners' packs; Malay and Japanese learners have their own (see "Focus 
 | `choose` | `prompt` with one `___`, `options` (3 or 4) | **The first option is right**; the screen shuffles them. Every option has a one-line `why`. The build fails if the right option is the longest (or the shortest) in more than 40% of a pack's choose items. |
 | `fix` | `sentence` with one `[wrong part]`, `options` (3 or 4), `corrected` | The learner taps the wrong part, then picks the correction. The first option is right; an empty `text` means "delete it". The build checks that the first option turns `sentence` into `corrected`. |
 | `build` | `target`, `distractors`, `direction` (`front`/`back`), optional `hint` | Played with the Sentence Builder minigame. |
+| `listen` | `options` (2 to 4, a minimal set), optional `frame` with one `___` | Practice packs only. The device voice says one option, drawn at random each showing (inside `frame` if given); the learner taps the one they heard. Every option is a real word with a `meaning`, and its `why` is the tip on making its sound. Not in the length-bias check. |
+| `say` | `text`, `focus` (the words with the sound, each in `text`) | Practice packs only. Listen (normal or slow), say it aloud, then rate it (clear, nearly, needs more practice: 1, 0.5, 0). Nothing is recorded or uploaded; the `rule` is the tip. |
 
 **Trouble spots for Japanese speakers** (`group: "trouble"`; Sam, 12 Dec 2026): a pack may set `group`, and Focus
 home then lists it under that group's heading after the other packs. The trouble-spot packs are ordinary grammar packs
@@ -301,7 +303,12 @@ since/for/ago, yet/already, ever and been/gone, with have been doing and had don
 band. Keep them apart from
 `tenses` and `prepositions`: reuse none of those packs' sentences, and point the rule notes at why the slip happens for
 a Japanese speaker (no articles, no plural marking, no countable/uncountable split, one particle に for in/on/at,
-and 〜しています covering both is doing and has done). "(no article)" may be a wrong
+and 〜しています covering both is doing and has done).
+
+The `sounds` pack (L, R and TH; `practice: true`) uses `listen` and `say` items and the device voice only: no audio files.
+A practice pack saves tries and Redo my mistakes but sends no level signal, and its pack card and rounds say so. Pick
+minimal pairs that are both real words, and where a `frame` is used, both words should make sense in it, so the sentence
+gives nothing away. Keep away from pairs that turn rude or embarrassing when misheard. "(no article)" may be a wrong
 `choose` option; a right answer with no article goes in a `fix` item with an empty option.
 
 **Finish the email** (`kind: "email"`): `emails`, each with `topic`, `brief` (`who`, `why`, `relationship`), `subject`,
