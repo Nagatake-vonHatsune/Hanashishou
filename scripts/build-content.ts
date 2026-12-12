@@ -389,7 +389,13 @@ for (const target of TARGETS) {
       if (!episodeIds.has(id)) err(ow, 'is not an episode in pack.json');
       if (!(OPENER_KINDS as readonly string[]).includes(o.kind)) err(ow, `unknown kind "${o.kind}"`);
       if (!o.text?.trim()) err(ow, 'has no text');
-      for (const [name, c] of [['check', o.check], ['easyCheck', o.easyCheck]] as const) {
+      if (o.alts !== undefined && !Array.isArray(o.alts)) err(ow, 'alts must be a list of questions');
+      const qs = new Set([o.check?.q, o.easyCheck?.q].filter(Boolean));
+      for (const [n, a] of (o.alts ?? []).entries()) {
+        if (qs.has(a.q)) err(ow, `alts[${n}] repeats another question`);
+        qs.add(a.q);
+      }
+      for (const [name, c] of [['check', o.check], ['easyCheck', o.easyCheck], ...(o.alts ?? []).map((a, n) => [`alts[${n}]`, a] as const)] as const) {
         if (!c) continue;
         if (!c.q?.trim()) err(ow, `${name} has no question`);
         if ((c.options?.length ?? 0) < 3 || c.options.length > 4) err(ow, `${name} needs three or four options (the right one first)`);
@@ -398,7 +404,7 @@ for (const target of TARGETS) {
       if (!o.check) err(ow, 'has no check question');
       if (target === 'ms') {
         // Malaysian, not Indonesian; and the words Sam dropped from the shared list (11 Dec 2026).
-        const all = [o.title, o.from, o.easy, o.text, o.check?.q, ...(o.check?.options ?? []), o.easyCheck?.q, ...(o.easyCheck?.options ?? [])].join(' ');
+        const all = [o.title, o.from, o.easy, o.text, o.check?.q, ...(o.check?.options ?? []), o.easyCheck?.q, ...(o.easyCheck?.options ?? []), ...(o.alts ?? []).flatMap((a) => [a.q, ...a.options])].join(' ');
         for (const w of ['set', 'lupakan', 'fon', 'nol', 'Maret', 'Juni', 'Juli', 'Agustus', 'Desember', 'persen', 'saudara', 'saudari', 'bisa']) {
           if (new RegExp(`(^|[^\\p{L}])${w}([^\\p{L}]|$)`, 'iu').test(all)) err(ow, `uses «${w}» (docs/AUTHORING.md, Malay content)`);
         }

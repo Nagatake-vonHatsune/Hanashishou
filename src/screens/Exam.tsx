@@ -9,7 +9,7 @@ import { t } from '../i18n';
 import { currentTarget, type ExamRun } from '../store';
 import { tx } from '../focus/logic';
 import { BilingualText } from '../nodes/BilingualText';
-import { clock, guideFor, LETTERS, percent, pickSession, questionsOf, scoreSession, splitBlanks, timeLimit, type ExamScore } from '../exam/logic';
+import { clock, guideFor, LETTERS, percent, pickSession, questionsOf, shuffleSessionOptions, scoreSession, splitBlanks, timeLimit, type ExamScore } from '../exam/logic';
 import { examRuns, examSeen, saveRun } from '../exam/record';
 import { EXAM_KINDS, EXAM_PARTS, type ExamBank, type ExamDoc, type ExamKind, type ExamMode, type ExamQuestion, type ExamSet } from '../exam/types';
 
@@ -89,7 +89,7 @@ function ExamHome({ bank }: { bank: ExamBank }) {
 }
 
 function ExamRunScreen({ bank, kind, mode, onAgain }: { bank: ExamBank; kind: ExamKind; mode: ExamMode; onAgain: () => void }) {
-  const sets = useMemo(() => pickSession(bank, kind, examSeen()), [bank, kind]);
+  const sets = useMemo(() => shuffleSessionOptions(pickSession(bank, kind, examSeen())), [bank, kind]);
   const limit = timeLimit(sets);
   const [idx, setIdx] = useState(0);
   const [answers, setAnswers] = useState<Record<string, number>>({});

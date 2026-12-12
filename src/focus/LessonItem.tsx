@@ -6,7 +6,7 @@
 // Keys (class view and keyboards): 1 to 4 choose, Next reveals first and then moves on, R reveals, P plays.
 
 import { currentTarget } from '../store';
-import { useMemo, useState } from 'preact/hooks';
+import { useState } from 'preact/hooks';
 import { t } from '../i18n';
 import { say } from '../app/say';
 import { useProfile } from '../app/hooks';
@@ -14,20 +14,10 @@ import { BilingualText } from '../nodes/BilingualText';
 import { tx } from './logic';
 import { choiceScore, notRight, SPOT_VALUES, type SpotRating } from './lesson';
 import { useFocusKeys } from './keys';
+import { useRunOrder } from './shuffle';
 import { Meaning } from './ui';
 import { errorKey, type FocusBand, type LessonItem, type LessonOption } from './types';
 
-/** A stable shuffle per item, so options do not jump on re-render (the same idea as GrammarItem). */
-export function shuffledIdx(n: number, seed: string) {
-  let s = [...seed].reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 2147483647, 7) || 1;
-  const a = [...Array(n).keys()];
-  for (let i = a.length - 1; i > 0; i--) {
-    s = (s * 16807) % 2147483647;
-    const j = s % (i + 1);
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
-}
 
 export const cefr = (b: number) => t(`focus.cefr.${b}`);
 
@@ -124,7 +114,7 @@ function NextBtn({ onClick }: { onClick: () => void }) {
 // ---------- (a) choice: tap every sentence that works ----------
 
 function Choice({ item, onDone, review }: LessonItemProps) {
-  const order = useMemo(() => shuffledIdx(item.options.length, item.id), [item.id]);
+  const order = useRunOrder(item.options.length, item.id);
   const [sel, setSel] = useState<number[]>([]);
   const [checked, setChecked] = useState(!!review);
   const [revealed, setRevealed] = useState(!!review);
@@ -178,7 +168,7 @@ function Choice({ item, onDone, review }: LessonItemProps) {
 // ---------- (c) near-miss pair: pick the right one, then see why ----------
 
 function Pair({ item, onDone, review }: LessonItemProps) {
-  const order = useMemo(() => shuffledIdx(item.options.length, item.id), [item.id]);
+  const order = useRunOrder(item.options.length, item.id);
   const [pick, setPick] = useState<number | null>(null);
   const [revealed, setRevealed] = useState(!!review);
   const done = pick !== null || revealed;

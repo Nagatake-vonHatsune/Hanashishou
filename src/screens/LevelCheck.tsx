@@ -8,9 +8,9 @@ import { t, cl } from '../i18n';
 import { Mascot } from '../mascot/Mascot';
 import { say } from '../app/say';
 import { initialLevel } from '../level';
-import { canListen, currentTarget, update, type LevelCheckRecord } from '../store';
+import { canListen, currentTarget, getProfile, update, type LevelCheckRecord } from '../store';
 import {
-  answer, CHECK_LENGTHS, currentSkill, isFinished, LENGTHS, levelName, newCheck, nextItem, orderCorrect, orderTiles, outcome, progressOf, shuffleOptions, skipSkill,
+  answer, CHECK_LENGTHS, currentSkill, isFinished, LENGTHS, levelName, newCheck, nextItem, orderCorrect, orderTiles, outcome, progressOf, recentIds, shuffleOptions, skipSkill,
   START_LEVEL, stopSkill, warmupStart, type CheckLength, type CheckState, type LevelIndex,
 } from '../levelcheck';
 import { CEFR_LEVELS, CHECK_SKILLS, type Band, type CheckItem, type WarmupWord } from '../content/types';
@@ -57,16 +57,18 @@ function CheckRun() {
   const shuffled = useMemo(() => (item ? shuffleOptions(item) : null), [item]);
   const tiles = useMemo(() => (item?.kind === 'order' ? orderTiles(item) : []), [item]);
 
+  // Questions from the last check in this language wait until the fresh ones run out.
+  const [recent] = useState(() => recentIds(getProfile().levelChecks ?? [], target));
   const advance = (s: CheckState) => {
     let next = s;
-    let it = nextItem(next, items!);
+    let it = nextItem(next, items!, Math.random, recent);
     while (!it && !isFinished(next)) {
       next = skipSkill(next);
-      it = nextItem(next, items!);
+      it = nextItem(next, items!, Math.random, recent);
     }
     if (isFinished(next)) {
       const o = outcome(next);
-      const rec: LevelCheckRecord = { id: `lc-${Date.now().toString(36)}`, at: Date.now(), target, ...o, length: next.length, start: next.start };
+      const rec: LevelCheckRecord = { id: `lc-${Date.now().toString(36)}`, at: Date.now(), target, ...o, length: next.length, start: next.start, ids: next.answers.map((a) => a.id) };
       update('levelChecks', (list) => [...(list ?? []), rec].slice(-50));
       location.hash = href.check({ resultId: rec.id });
       return;

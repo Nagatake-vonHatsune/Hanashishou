@@ -70,14 +70,26 @@ export function newCheck(opts: { length?: CheckLength; start?: number } = {}): C
 export const isFinished = (s: CheckState) => s.skill >= s.skills.length;
 export const currentSkill = (s: CheckState): CheckSkill | null => s.skills[s.skill] ?? null;
 
-/** The next question: one not yet asked, for the current skill at its current level. */
-export function nextItem(s: CheckState, items: CheckItem[], rng = Math.random): CheckItem | null {
+/**
+ * The next question: one not yet asked, for the current skill at its current level. Questions the student met in
+ * their last check (`recent`) come only after the fresh ones at that level run out, so a second check is not the
+ * same test again and cannot be passed from memory.
+ */
+export function nextItem(s: CheckState, items: CheckItem[], rng = Math.random, recent: ReadonlySet<string> = new Set()): CheckItem | null {
   const skill = currentSkill(s);
   if (!skill) return null;
   const level = CEFR_LEVELS[s.progress[skill].level];
   const asked = new Set(s.answers.map((a) => a.id));
   const pool = items.filter((i) => i.skill === skill && i.level === level && !asked.has(i.id));
-  return pool.length ? pool[Math.floor(rng() * pool.length)] : null;
+  const fresh = pool.filter((i) => !recent.has(i.id));
+  const from = fresh.length ? fresh : pool;
+  return from.length ? from[Math.floor(rng() * from.length)] : null;
+}
+
+/** The question ids of the student's last check in this language, newest record first (empty for older records). */
+export function recentIds(records: { target: string; ids?: string[] }[], target: string): Set<string> {
+  const last = [...records].reverse().find((r) => r.target === target && r.ids?.length);
+  return new Set(last?.ids ?? []);
 }
 
 function step(p: SkillProgress, correct: boolean, sure: boolean, pass: number): SkillProgress {

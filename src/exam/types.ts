@@ -23,7 +23,7 @@ export interface ExamDoc {
 export interface ExamQuestion {
   id: string;
   prompt?: string; // Part 5: the sentence with one ___; Part 7: the question. Part 6: none (the blank is the question)
-  options: string[]; // exactly four, shown as (A) to (D) in the order written
+  options: string[]; // exactly four, shown as (A) to (D); each session shuffles their order
   answer: number; // index of the right option
   skill: string; // what the item tests (see EXAM_SKILLS)
   why: Text3; // why the answer is right (and the trap, where there is one)

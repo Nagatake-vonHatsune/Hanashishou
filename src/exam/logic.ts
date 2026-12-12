@@ -38,6 +38,20 @@ export function pickSession(bank: ExamBank, kind: ExamKind, seen: Record<string,
   return out;
 }
 
+/**
+ * The same sets with each question's options in a new order for this session (the answer index follows its option),
+ * so a learner who meets a set again cannot answer from where the right option sat last time.
+ */
+export function shuffleSessionOptions(sets: ExamSet[], rng: Rng = Math.random): ExamSet[] {
+  return sets.map((set) => ({
+    ...set,
+    questions: set.questions.map((q) => {
+      const order = shuffle(q.options.map((_, i) => i), rng);
+      return { ...q, options: order.map((i) => q.options[i]), answer: order.indexOf(q.answer) };
+    }),
+  }));
+}
+
 export const questionsOf = (sets: ExamSet[]): ExamQuestion[] => sets.flatMap((s) => s.questions);
 export const timeLimit = (sets: ExamSet[]) => questionsOf(sets).length * SECONDS_PER_QUESTION;
 

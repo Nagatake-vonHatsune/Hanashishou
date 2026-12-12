@@ -154,6 +154,9 @@ export interface Opener {
   text: string;
   check: OpenerCheck;
   easyCheck?: OpenerCheck;
+  /** More questions on the same passage, each answerable from both the easy and the full text. Each time the opener
+   *  shows, one question is drawn from the check (or easyCheck) and these, so a replay asks something new. */
+  alts?: OpenerCheck[];
 }
 
 /** Kanji readings per displayed text: [start, end, reading] spans (UTF-16 offsets into the text). */

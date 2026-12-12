@@ -39,7 +39,7 @@ Exam practice gives English learners TOEIC-style reading practice in the layout 
 
 ## Sessions
 
-Practice one part (Part 5: 10 questions; Part 6: 2 texts; Part 7: 3 sets) or a mini test with all three. Sets the learner has not seen come first, then the ones seen longest ago. Practice mode shows the answer and the why after each question; timed mode allows 45 seconds a question (the reading section's pace), lets the learner move back and forward, and finishes by itself when time runs out.
+Practice one part (Part 5: 10 questions; Part 6: 2 texts; Part 7: 3 sets) or a mini test with all three. Sets the learner has not seen come first, then the ones seen longest ago. Each session shuffles every question's options, so a set met again is not answered from where the right option sat last time; the spread rules below still keep the bank itself balanced. Practice mode shows the answer and the why after each question; timed mode allows 45 seconds a question (the reading section's pace), lets the learner move back and forward, and finishes by itself when time runs out.
 
 ## Next steps
 

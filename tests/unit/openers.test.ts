@@ -32,6 +32,16 @@ describe('openers', () => {
     expect(openerFor(noEasy, 1)).toEqual({ text: 'Only.', check: sample.check });
   });
 
+  it('a replay can ask another question: the check and its alternatives share the draw', () => {
+    const withAlts: Opener = { ...sample, alts: [{ q: 'Alt 1?', options: ['p', 'q', 'r'] }, { q: 'Alt 2?', options: ['s', 't', 'u'] }] };
+    expect(openerFor(withAlts, 3, () => 0).check).toBe(withAlts.check);
+    expect(openerFor(withAlts, 3, () => 0.5).check.q).toBe('Alt 1?');
+    expect(openerFor(withAlts, 1, () => 0).check).toBe(withAlts.easyCheck);
+    expect(openerFor(withAlts, 1, () => 0.99).check.q).toBe('Alt 2?');
+    const asked = new Set(Array.from({ length: 60 }, (_, i) => openerFor(withAlts, 4, () => i / 60).check.q));
+    expect(asked.size).toBe(3);
+  });
+
   it('read aloud: the heading, then the passage', () => {
     expect(openerSpeech(sample, 'Longer text.')).toBe('Your booking. Longer text.');
     expect(openerSpeech({ kind: 'scene', text: 'A.', check: sample.check }, 'A.')).toBe('A.');
@@ -47,7 +57,7 @@ describe('openers', () => {
         for (const [id, o] of Object.entries(data.openers ?? {})) {
           count++;
           expect(episodes.has(id), `${target}/${p.id}/${id}`).toBe(true);
-          for (const c of [o.check, o.easyCheck].filter(Boolean)) {
+          for (const c of [o.check, o.easyCheck, ...(o.alts ?? [])].filter(Boolean)) {
             expect(c!.options.length).toBeGreaterThanOrEqual(3);
             expect(new Set(c!.options).size).toBe(c!.options.length);
           }

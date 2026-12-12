@@ -76,6 +76,29 @@ export function flatten(lesson: Lesson): FlatStep[] {
   return out;
 }
 
+/**
+ * A lesson for a repeat run ("Again" on the summary, self-paced): the items of the controlled-practice part in a new
+ * order. Model cards and talk steps keep their places, and the other parts stay as written, so the lesson still
+ * builds the same way; only the drill order changes (Sam, 12 Dec 2026). The first run always follows the lesson plan.
+ */
+export function reorderPractice(lesson: Lesson, rng: () => number = Math.random): Lesson {
+  return {
+    ...lesson,
+    stages: lesson.stages.map((st) => {
+      if (st.id !== 'controlled') return st;
+      const slots = st.steps.map((s, i) => (isItem(s) ? i : -1)).filter((i) => i >= 0);
+      const picked = slots.map((i) => st.steps[i]);
+      for (let i = picked.length - 1; i > 0; i--) {
+        const j = Math.floor(rng() * (i + 1));
+        [picked[i], picked[j]] = [picked[j], picked[i]];
+      }
+      const steps = [...st.steps];
+      slots.forEach((slot, n) => (steps[slot] = picked[n]));
+      return { ...st, steps };
+    }),
+  };
+}
+
 /** Index of each part's intro card in the flat list (for the timeline and the clicker). */
 export const stageStarts = (flat: FlatStep[]) => flat.map((f, i) => (f.step.kind === 'intro' ? i : -1)).filter((i) => i >= 0);
 
