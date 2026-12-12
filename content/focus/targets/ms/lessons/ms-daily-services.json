@@ -800,31 +800,30 @@
      "context": "The bank officer needs your signature",
      "options": [
       {
-       "text": "Di mana saya perlu menandatangani borang ini?",
+       "text": "Sain di mana?",
        "meaning": {
-        "en": "menandatangani = to sign (something); tandatangan is the signature itself.",
-        "ja": "menandatangani＝（書類に）署名する。tandatangan は署名そのもの。",
-        "ja_en": "menandatangani = to sign (a document). tandatangan is the signature itself."
+        "en": "sain = sign (from English); everyday spoken Malay. The standard verb is menandatangani.",
+        "ja": "sain＝サイン（英語から）。日常の話し言葉。標準の動詞は menandatangani。",
+        "ja_en": "sain = sign (from English); everyday spoken Malay. The standard verb is menandatangani."
        },
        "verdict": "correct",
        "band": 2
       },
       {
-       "text": "Di mana saya perlu buat sain?",
+       "text": "Di mana saya perlu ditandatangani borang ini?",
        "meaning": {
-        "en": "tandatangan = signature; 'sain' is English 'sign', not standard Malay.",
-        "ja": "tandatangan＝署名。sain は英語 sign からで、標準マレー語ではない。",
-        "ja_en": "tandatangan = signature. sain is from English sign, not standard Malay."
+        "en": "ditandatangani = is signed; the passive, so the form, not you, would be the subject.",
+        "ja": "ditandatangani＝署名される。受け身なので、主語はあなたではなく書類になる。",
+        "ja_en": "ditandatangani = is signed. It is passive, so the form, not you, would be the subject."
        },
        "verdict": "wrong",
-       "error": "false_friend",
+       "error": "passive",
        "note": {
-        "en": "For サイン, standard Malay says \"tandatangan\": \"Di mana saya perlu menandatangani?\"",
-        "ja": "「サイン」は標準マレー語で tandatangan です：Di mana saya perlu menandatangani?",
-        "ja_en": "For 'sain', standard Malay says tandatangan: Di mana saya perlu menandatangani?"
+        "en": "You are the one signing, so use the active form: \"Di mana saya perlu menandatangani borang ini?\" Ditandatangani is for the form.",
+        "ja": "署名するのはあなたなので能動形を使います：Di mana saya perlu menandatangani borang ini? ditandatangani は書類が主語のときです。",
+        "ja_en": "You are the one signing, so use the active form: Di mana saya perlu menandatangani borang ini? ditandatangani is used when the form is the subject."
        },
-       "fix": "Di mana saya perlu menandatangani borang ini?",
-       "review": "'sain' (from English 'sign') is common in Malaysian speech, e.g. 'sain di sini'; standard Malay uses tandatangan / menandatangani."
+       "fix": "Di mana saya perlu menandatangani borang ini?"
       }
      ]
     },

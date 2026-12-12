@@ -702,29 +702,28 @@
       {
        "text": "Saya sudah cek stok pagi ini.",
        "meaning": {
-        "en": "cek = a bank cheque; for 'check', standard Malay says semak or periksa.",
-        "ja": "cek＝小切手。「確認する」は標準マレー語で semak か periksa。",
-        "ja_en": "cek = a cheque. 'To check' in standard Malay is semak or periksa."
-       },
-       "verdict": "wrong",
-       "error": "false_friend",
-       "note": {
-        "en": "In standard Malay, cek is a bank cheque. To check stock, say semak: Saya sudah semak stok.",
-        "ja": "標準マレー語の cek は小切手のことです。在庫の確認は semak を使います：Saya sudah semak stok。",
-        "ja_en": "In standard Malay, cek means a cheque. For checking stock use semak: Saya sudah semak stok."
-       },
-       "fix": "Saya sudah semak stok pagi ini.",
-       "review": "Cek for 'check' is very common in Malaysian speech and messages; standard (DBP) Malay keeps cek for a cheque and uses semak or periksa."
-      },
-      {
-       "text": "Semua barang ada, tetapi tepung belum sampai lagi.",
-       "meaning": {
-        "en": "belum sampai lagi = has not arrived yet; the flour is still expected.",
-        "ja": "belum sampai lagi＝まだ届いていない。小麦粉はこれから届く見込み。",
-        "ja_en": "belum sampai lagi = hasn't arrived yet. The flour is still expected to come."
+        "en": "sudah cek = have checked; cek is the everyday word, semak the standard one. Both are fine here.",
+        "ja": "sudah cek＝もう確認した。cek は日常語、semak は標準語。ここではどちらも使える。",
+        "ja_en": "sudah cek = already checked. cek is the everyday word and semak the standard one; both work here."
        },
        "verdict": "correct",
        "band": 2
+      },
+      {
+       "text": "Semua barang ada, tetapi tepung tidak sampai lagi.",
+       "meaning": {
+        "en": "tidak ... lagi = no longer; it says the flour will never come, not that it is late.",
+        "ja": "tidak ... lagi＝もう〜ない。小麦粉が遅れているのではなく、もう届かないという意味になる。",
+        "ja_en": "tidak ... lagi = no longer. It says the flour will not come any more, not that it is late."
+       },
+       "verdict": "wrong",
+       "error": "negation",
+       "note": {
+        "en": "The flour is still coming, so use belum (not yet): tepung belum sampai lagi. Tidak ... lagi means no longer.",
+        "ja": "小麦粉はこれから届くので belum（まだ）を使います：tepung belum sampai lagi。tidak ... lagi は「もう〜ない」です。",
+        "ja_en": "The flour is still coming, so use belum (not yet): tepung belum sampai lagi. tidak ... lagi means 'no longer'."
+       },
+       "fix": "Semua barang ada, tetapi tepung belum sampai lagi."
       },
       {
        "text": "Saya akan balik ke pejabat selepas makan tengah hari.",
@@ -738,9 +737,9 @@
       }
      ],
      "l1": {
-      "en": "Japanese チェック comes from English 'check', so learners say cek. In standard Malay, cek is a cheque; to check is semak.",
-      "ja": "日本語の「チェック」につられて cek と言いがちです。標準マレー語の cek は小切手のことで、「確認する」は semak です。",
-      "ja_en": "Influenced by Japanese 'chekku', learners tend to say cek. In standard Malay cek is a cheque, and 'to check' is semak."
+      "en": "Japanese まだ届いていない ends in ない, so learners reach for tidak. For 'not yet', Malay uses belum.",
+      "ja": "「まだ届いていない」の「ない」につられて tidak を使いがちです。「まだ〜ない」はマレー語では belum です。",
+      "ja_en": "Influenced by the nai in 'mada todoite inai', learners tend to use tidak. For 'not yet', Malay uses belum."
      }
     },
     {

@@ -302,7 +302,8 @@ a `lessons/` folder inside each). The formats and checks are the ones above, wit
   build fails if an id is used in two languages. The ids `ms`, `ja`, `en`, `targets` and `lesson` are reserved.
 - **Malay** follows the shared ledger (`docs/katakata-malay-ledger.csv`) and Sam's decisions: standard (DBP) forms
   first, no Indonesian forms, and none of the dropped words (set, lupakan, fon; lepaskan for "let it go"; headphone and
-  earphone stay in English).
+  earphone stay in English). Everyday English loans «cek» (beside «semak») and «sain» («Sain di mana?», beside «menandatangani») are fine in
+  spoken lines and casual messages (Sam, 12 Dec 2026).
 - Everything here is a **draft for native review**, like the other Malay and Japanese text.
 - **Lessons** (`content/focus/targets/<lang>/lessons/`, ids `ms-aspect-lesson`, `ja-particles-lesson`, ...) follow the
   lesson rules below, with the learnt language's own slip types in `error`:
