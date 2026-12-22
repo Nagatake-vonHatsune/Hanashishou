@@ -1,4 +1,4 @@
-// The English primer (SPEC 8.4): the chapter checks on content/primer/en, the "where next" titles the build adds,
+// First steps (SPEC 8.4): the chapter checks on content/primer/en and content/primer/ja, the "where next" titles the build adds,
 // the route, and the progress kept on the device.
 
 import { beforeEach, describe, expect, it } from 'vitest';
@@ -17,9 +17,11 @@ function build(src = CONTENT) {
   const out = fs.mkdtempSync(path.join(os.tmpdir(), 'primer-'));
   const errors: string[] = [];
   const res = buildPrimer({ src, out, supportLangs: ['ja', 'ms'], err: (w, m) => errors.push(`${w}: ${m}`), warn: () => {} });
-  const index = JSON.parse(fs.readFileSync(path.join(out, 'primer', 'en', 'index.json'), 'utf8')) as PrimerIndex;
-  const chapter = (id: string) => JSON.parse(fs.readFileSync(path.join(out, 'primer', 'en', `${id}.json`), 'utf8')) as PrimerChapterOut;
-  return { errors, res, index, chapter };
+  const read = (lang: string) => ({
+    index: JSON.parse(fs.readFileSync(path.join(out, 'primer', lang, 'index.json'), 'utf8')) as PrimerIndex,
+    chapter: (id: string) => JSON.parse(fs.readFileSync(path.join(out, 'primer', lang, `${id}.json`), 'utf8')) as PrimerChapterOut,
+  });
+  return { errors, res, read, ...read('en') };
 }
 
 /** A copy of the content folder with one chapter changed, to test a check. */
@@ -34,11 +36,12 @@ function withChapter(file: string, change: (c: Record<string, unknown>) => void)
 }
 
 describe('primer content', () => {
-  const { errors, res, index, chapter } = build();
+  const { errors, res, read, index, chapter } = build();
+  const ja = read('ja');
 
   it('builds every chapter without errors', () => {
     expect(errors).toEqual([]);
-    expect(res.chapters).toBe(10);
+    expect(res.chapters).toBe(20);
     expect(index.chapters.map((c) => c.order)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
   });
 
@@ -51,6 +54,22 @@ describe('primer content', () => {
       expect(new Set(c.practice.map((t) => t.type)).size).toBeGreaterThanOrEqual(PRIMER_LIMITS.taskTypes);
       expect(c.dialogue.lines.length).toBeGreaterThanOrEqual(PRIMER_LIMITS.lines[0]);
       expect(c.talk.models.length).toBeGreaterThanOrEqual(2);
+    }
+  });
+
+  it('Japanese chapters match the English ones: ten, in the same order of topics, no shorter', () => {
+    expect(ja.index.chapters.map((c) => c.id)).toEqual(index.chapters.map((c) => `ja-${c.id}`));
+    for (const m of ja.index.chapters) {
+      const c = ja.chapter(m.id);
+      expect(c.phrases.length, m.id).toBeGreaterThanOrEqual(10);
+      expect(c.practice.length, m.id).toBeGreaterThanOrEqual(8);
+      expect(new Set(c.practice.map((t) => t.type)).size, m.id).toBeGreaterThanOrEqual(PRIMER_LIMITS.taskTypes);
+      expect(Object.keys(c.ruby ?? {}).length, m.id).toBeGreaterThan(10);
+      for (const t of [c.goal, ...c.phrases.map((p) => p.gloss), ...c.dialogue.lines.map((l) => l.gloss), ...c.practice.map((p) => p.rule)]) {
+        expect(t.en?.trim(), `${m.id}`).toBeTruthy();
+        expect(t.ms?.trim(), `${m.id}: ${t.en}`).toBeTruthy();
+      }
+      expect(c.next.some((n) => n.kind === 'episode'), m.id).toBe(true);
     }
   });
 
@@ -94,6 +113,18 @@ describe('primer content', () => {
     expect(e).toMatch(/no topic "nope"/);
     expect(e).toMatch(/goal needs ms text/);
     expect(e).toMatch(/frame needs exactly one ___/);
+  });
+});
+
+describe('Japanese chapter checks', () => {
+  it('fails the build for a kanji with no reading', () => {
+    const src = fs.mkdtempSync(path.join(os.tmpdir(), 'primer-ja-'));
+    fs.cpSync(CONTENT, src, { recursive: true });
+    const p = path.join(src, 'primer', 'ja', '01-ja-hello.json');
+    const c = JSON.parse(fs.readFileSync(p, 'utf8'));
+    c.phrases[0].text = '今日は。';
+    fs.writeFileSync(p, JSON.stringify(c));
+    expect(build(src).errors.join('\n')).toMatch(/no reading for 今日/);
   });
 });
 

@@ -713,7 +713,7 @@ try {
   await page.getByText('Mixed test (20)').waitFor({ timeout: 3000 });
   console.log('  ✓ Mixed test works offline: timed, no answers until the end, results by idea and a review of every miss');
 
-  // 10d. English primer (English only): the Home tile, the chapter list, then chapter 1 through every step to its links.
+  // 10d. English primer: the Home tile, the chapter list, then chapter 1 through every step to its links.
   await page.evaluate(() => (location.hash = '#/'));
   await page.getByTestId('home-primer').click();
   await page.getByTestId('primer-chapter').first().waitFor({ timeout: 5000 });

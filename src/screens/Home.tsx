@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { loadIndex } from '../content/loader';
-import { t, cl } from '../i18n';
+import { t, cl, tTarget } from '../i18n';
 import { Mascot } from '../mascot/Mascot';
 import { dueToday } from '../vocab/quiz';
 import { deckFor } from '../vocab/deck';
@@ -37,9 +37,9 @@ export function Home() {
   const newLanguage = !profile.levels[currentTarget()] && !lastCheck && !!profile.settings.firstRunDone && Object.keys(profile.levels).length > 0;
   const myDeck = deckFor(profile.vocab);
   const deckSize = Object.keys(myDeck).length;
-  // The English primer: first among the practice tiles for a Foundation (band 1) learner, after Exam practice otherwise.
-  const primerTile = profile.settings.targetLang === 'en' && (
-    <a class="btn tile" href={href.primer()} data-testid="home-primer">🌱 {t('primer.title')} <span class="sub">{t('primer.home.sub')}</span></a>
+  // First steps: first among the practice tiles for a Foundation (band 1) learner, after Exam practice otherwise.
+  const primerTile = (
+    <a class="btn tile" href={href.primer()} data-testid="home-primer">🌱 {tTarget('primer.title')} <span class="sub">{tTarget('primer.home.sub')}</span></a>
   );
 
   return (
@@ -131,7 +131,7 @@ export function Home() {
       <section class="home-sec" aria-labelledby="home-practice">
         <h2 id="home-practice">🎮 {t('home.sec.practice')}</h2>
         <div class="tiles">
-          {primerTile && profile.level.band === 1 && primerTile}
+          {profile.level.band === 1 && primerTile}
           <a class={`btn tile${!save && (tutorialDone || !tutorial) && profile.history.every((r) => (r.target ?? 'en') !== profile.settings.targetLang) ? ' primary' : ''}`} href={href.warmup()} data-testid="home-warmup">
             🔥 {t('warmup.title')} <span class="sub">{t('warmup.home.sub')}</span>
           </a>
@@ -139,7 +139,7 @@ export function Home() {
           {profile.settings.targetLang === 'en' && (
             <a class="btn tile" href={href.exam()} data-testid="home-exam">📝 {t('exam.title')} <span class="sub">{t('exam.home.sub')}</span></a>
           )}
-          {primerTile && profile.level.band !== 1 && primerTile}
+          {profile.level.band !== 1 && primerTile}
           <a class="btn tile" href={href.games()} data-testid="home-games">🎮 {t('games.title')} <span class="sub">{t('games.home.sub')}</span></a>
           <a class="btn tile" href={href.vocab()} data-testid="home-vocab">
             🃏 {t('home.vocab')} <span class="sub">{t('home.vocab.count', { n: deckSize, due: dueToday(myDeck) })}</span>

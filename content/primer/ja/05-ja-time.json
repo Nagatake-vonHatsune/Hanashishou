@@ -1,0 +1,426 @@
+{
+  "id": "ja-time",
+  "order": 5,
+  "icon": "🕒",
+  "title": {
+    "en": "Time and days",
+    "ja": "時間と曜日",
+    "ms": "Masa dan hari"
+  },
+  "summary": {
+    "en": "Tell the time, name the days, and arrange when to meet.",
+    "ja": "時間と曜日を言い、会う約束をします。",
+    "ms": "Menyebut masa dan hari, serta menetapkan masa untuk berjumpa."
+  },
+  "goal": {
+    "en": "You can ask and tell the time, say the day and the date, and agree on a time to meet.",
+    "ms": "Anda boleh bertanya dan memberitahu masa, menyebut hari dan tarikh, dan bersetuju tentang masa untuk berjumpa."
+  },
+  "phrases": [
+    {
+      "text": "{今|いま}、{何時|なんじ}ですか。",
+      "gloss": {
+        "en": "What time is it now?",
+        "ms": "Sekarang pukul berapa?"
+      }
+    },
+    {
+      "text": "{九時半|くじはん}です。",
+      "gloss": {
+        "en": "It's half past nine.",
+        "ms": "Pukul sembilan setengah."
+      },
+      "note": {
+        "en": "Three hours have their own sound: 4 = よじ, 7 = しちじ, 9 = くじ.",
+        "ms": "Tiga waktu ada bunyi khas: 4 = よじ, 7 = しちじ, 9 = くじ."
+      }
+    },
+    {
+      "text": "{午前|ごぜん} / {午後|ごご}",
+      "gloss": {
+        "en": "a.m. / p.m.",
+        "ms": "pagi / petang"
+      },
+      "note": {
+        "en": "It comes before the time: 午後三時(ごごさんじ), \"p.m. three o'clock\".",
+        "ms": "Datang sebelum waktu: 午後三時(ごごさんじ), \"petang pukul tiga\"."
+      }
+    },
+    {
+      "text": "{月曜日|げつようび}、{火曜日|かようび}、{水曜日|すいようび}",
+      "gloss": {
+        "en": "Monday, Tuesday, Wednesday",
+        "ms": "Isnin, Selasa, Rabu"
+      }
+    },
+    {
+      "text": "{木曜日|もくようび}、{金曜日|きんようび}、{土曜日|どようび}、{日曜日|にちようび}",
+      "gloss": {
+        "en": "Thursday, Friday, Saturday, Sunday",
+        "ms": "Khamis, Jumaat, Sabtu, Ahad"
+      }
+    },
+    {
+      "text": "{今日|きょう}、{明日|あした}、{昨日|きのう}",
+      "gloss": {
+        "en": "today, tomorrow, yesterday",
+        "ms": "hari ini, esok, semalam"
+      }
+    },
+    {
+      "text": "{会議|かいぎ}は{何時|なんじ}からですか。",
+      "gloss": {
+        "en": "What time does the meeting start?",
+        "ms": "Mesyuarat mula pukul berapa?"
+      }
+    },
+    {
+      "text": "{十時|じゅうじ}から{十一時|じゅういちじ}までです。",
+      "gloss": {
+        "en": "From ten to eleven.",
+        "ms": "Dari pukul sepuluh hingga sebelas."
+      }
+    },
+    {
+      "text": "{土曜日|どようび}はどうですか。",
+      "gloss": {
+        "en": "How about Saturday?",
+        "ms": "Bagaimana dengan hari Sabtu?"
+      }
+    },
+    {
+      "text": "すみません、{土曜日|どようび}はちょっと…。",
+      "gloss": {
+        "en": "Sorry, Saturday is a bit…",
+        "ms": "Maaf, hari Sabtu agak…"
+      },
+      "note": {
+        "en": "Stopping at ちょっと… is a clear, polite \"no\". You need not finish the sentence.",
+        "ms": "Berhenti pada ちょっと… ialah \"tidak\" yang jelas dan sopan. Tidak perlu habiskan ayat."
+      }
+    },
+    {
+      "text": "じゃあ、{三時|さんじ}に{会|あ}いましょう。",
+      "gloss": {
+        "en": "Then let's meet at three.",
+        "ms": "Kalau begitu, jom jumpa pukul tiga."
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "___に{会|あ}いましょう。",
+      "examples": [
+        "{三時|さんじ}に{会|あ}いましょう。",
+        "{金曜日|きんようび}に{会|あ}いましょう。",
+        "{二十日|はつか}に{会|あ}いましょう。"
+      ],
+      "note": {
+        "en": "Clock times, days and dates take に. 今日(きょう), 明日(あした) and 来週(らいしゅう) do not: 明日(あした)会(あ)いましょう.",
+        "ms": "Waktu jam, hari dan tarikh guna に. 今日(きょう), 明日(あした) dan 来週(らいしゅう) tidak: 明日(あした)会(あ)いましょう."
+      }
+    },
+    {
+      "frame": "___はどうですか。",
+      "examples": [
+        "{土曜日|どようび}はどうですか。",
+        "{二時|にじ}はどうですか。",
+        "{来週|らいしゅう}はどうですか。"
+      ],
+      "note": {
+        "en": "Suggest a time with はどうですか = \"how about …?\".",
+        "ms": "Cadangkan masa dengan はどうですか = \"bagaimana dengan …?\"."
+      }
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Two colleagues plan lunch.",
+      "ms": "Dua rakan sekerja merancang makan tengah hari."
+    },
+    "lines": [
+      {
+        "speaker": "{森|もり}",
+        "text": "リーさん、{金曜日|きんようび}に{昼|ひる}ご{飯|はん}を{食|た}べませんか。",
+        "gloss": {
+          "en": "Lee, shall we have lunch on Friday?",
+          "ms": "Lee, jom makan tengah hari pada hari Jumaat?"
+        }
+      },
+      {
+        "speaker": "リー",
+        "text": "いいですね。でも、{金曜日|きんようび}はちょっと…。",
+        "gloss": {
+          "en": "That's nice. But Friday is a bit…",
+          "ms": "Bagus. Tetapi hari Jumaat agak…"
+        }
+      },
+      {
+        "speaker": "{森|もり}",
+        "text": "じゃあ、{木曜日|もくようび}はどうですか。",
+        "gloss": {
+          "en": "Then how about Thursday?",
+          "ms": "Kalau begitu, bagaimana dengan Khamis?"
+        }
+      },
+      {
+        "speaker": "リー",
+        "text": "{木曜日|もくようび}は{大丈夫|だいじょうぶ}です。{何時|なんじ}ですか。",
+        "gloss": {
+          "en": "Thursday is fine. What time?",
+          "ms": "Khamis boleh. Pukul berapa?"
+        }
+      },
+      {
+        "speaker": "{森|もり}",
+        "text": "{十二時|じゅうにじ}に、{一階|いっかい}で{会|あ}いましょう。",
+        "gloss": {
+          "en": "Let's meet at twelve, on the ground floor.",
+          "ms": "Jom jumpa pukul dua belas di tingkat bawah."
+        }
+      },
+      {
+        "speaker": "リー",
+        "text": "{十二時|じゅうにじ}に{一階|いっかい}ですね。わかりました。",
+        "gloss": {
+          "en": "Twelve, ground floor. Got it.",
+          "ms": "Pukul dua belas, tingkat bawah. Baiklah."
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "ja-time-1",
+      "type": "choose",
+      "prompt": "4:00 = ___",
+      "options": [
+        {
+          "text": "よじ",
+          "why": {
+            "en": "Right: 4 o'clock is よじ.",
+            "ms": "Betul: pukul 4 ialah よじ."
+          }
+        },
+        {
+          "text": "よんじ",
+          "why": {
+            "en": "よん loses its ん before 時(じ).",
+            "ms": "よん hilang ん sebelum 時(じ)."
+          }
+        },
+        {
+          "text": "しじ",
+          "why": {
+            "en": "し is not used for the hour.",
+            "ms": "し tidak digunakan untuk waktu."
+          }
+        }
+      ],
+      "rule": {
+        "en": "4 よじ, 7 しちじ, 9 くじ.",
+        "ms": "4 よじ, 7 しちじ, 9 くじ."
+      }
+    },
+    {
+      "id": "ja-time-2",
+      "type": "choose",
+      "prompt": "{三時|さんじ}___{会|あ}いましょう。",
+      "options": [
+        {
+          "text": "に",
+          "why": {
+            "en": "Right: a clock time takes に.",
+            "ms": "Betul: waktu jam guna に."
+          }
+        },
+        {
+          "text": "で",
+          "why": {
+            "en": "で marks a place where something happens.",
+            "ms": "で menunjukkan tempat sesuatu berlaku."
+          }
+        },
+        {
+          "text": "を",
+          "why": {
+            "en": "を marks an object, not a time.",
+            "ms": "を menandakan objek, bukan masa."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Clock time, day, date + に.",
+        "ms": "Waktu jam, hari, tarikh + に."
+      }
+    },
+    {
+      "id": "ja-time-3",
+      "type": "choose",
+      "prompt": "___{行|い}きます。",
+      "options": [
+        {
+          "text": "{明日|あした}",
+          "why": {
+            "en": "Right: 明日(あした) takes no に.",
+            "ms": "Betul: 明日(あした) tidak perlu に."
+          }
+        },
+        {
+          "text": "{明日|あした}に",
+          "why": {
+            "en": "No に after 今日(きょう), 明日(あした) or 来週(らいしゅう).",
+            "ms": "Tiada に selepas 今日(きょう), 明日(あした) atau 来週(らいしゅう)."
+          }
+        },
+        {
+          "text": "{明日|あした}で",
+          "why": {
+            "en": "で is not used for time like this.",
+            "ms": "で tidak digunakan untuk masa seperti ini."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Words like today, tomorrow and next week stand alone.",
+        "ms": "Perkataan seperti hari ini, esok dan minggu depan berdiri sendiri."
+      },
+      "cue": {
+        "en": "You will go tomorrow.",
+        "ms": "Anda akan pergi esok."
+      }
+    },
+    {
+      "id": "ja-time-4",
+      "type": "choose",
+      "prompt": "A：{日曜日|にちようび}はどうですか。　B：すみません、{日曜日|にちようび}は___。",
+      "options": [
+        {
+          "text": "ちょっと…",
+          "why": {
+            "en": "Right: a soft, clear no.",
+            "ms": "Betul: penolakan yang lembut dan jelas."
+          }
+        },
+        {
+          "text": "いいえ",
+          "why": {
+            "en": "いいえ alone is too hard here.",
+            "ms": "いいえ sahaja terlalu keras di sini."
+          }
+        },
+        {
+          "text": "だめです",
+          "why": {
+            "en": "だめです sounds like a scolding.",
+            "ms": "だめです kedengaran seperti memarahi."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Refuse a day with … はちょっと…",
+        "ms": "Tolak sesuatu hari dengan … はちょっと…"
+      },
+      "cue": {
+        "en": "Sunday does not suit you.",
+        "ms": "Hari Ahad tidak sesuai untuk anda."
+      }
+    },
+    {
+      "id": "ja-time-5",
+      "type": "listen",
+      "options": [
+        {
+          "text": "{火曜日|かようび}です。",
+          "why": {
+            "en": "kayōbi = Tuesday.",
+            "ms": "kayōbi = Selasa."
+          }
+        },
+        {
+          "text": "{土曜日|どようび}です。",
+          "why": {
+            "en": "doyōbi = Saturday.",
+            "ms": "doyōbi = Sabtu."
+          }
+        },
+        {
+          "text": "{木曜日|もくようび}です。",
+          "why": {
+            "en": "mokuyōbi = Thursday.",
+            "ms": "mokuyōbi = Khamis."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Only the first part changes: か, ど or もく.",
+        "ms": "Hanya bahagian pertama berubah: か, ど atau もく."
+      }
+    },
+    {
+      "id": "ja-time-6",
+      "type": "build",
+      "target": "{会議|かいぎ} は {十時|じゅうじ} から {十一時|じゅういちじ} まで です。",
+      "rule": {
+        "en": "から = from, まで = until. Each comes after its time.",
+        "ms": "から = dari, まで = hingga. Setiap satu datang selepas waktunya."
+      }
+    },
+    {
+      "id": "ja-time-7",
+      "type": "build",
+      "target": "{金曜日|きんようび} の {三時|さんじ} は どう ですか。",
+      "rule": {
+        "en": "Big to small, joined with の: Friday's three o'clock.",
+        "ms": "Besar ke kecil, disambung dengan の: Jumaat pukul tiga."
+      },
+      "distractors": [
+        "に"
+      ]
+    },
+    {
+      "id": "ja-time-8",
+      "type": "say",
+      "text": "{木曜日|もくようび}の{二時|にじ}はどうですか。",
+      "focus": [
+        "どう"
+      ],
+      "rule": {
+        "en": "どう is long: do-o. Lift your voice at か.",
+        "ms": "どう dipanjangkan: do-o. Naikkan suara pada か."
+      }
+    }
+  ],
+  "talk": {
+    "task": {
+      "en": "Arrange to meet a friend for coffee. Suggest a day and time. The first day does not suit you, so suggest another.",
+      "ms": "Aturkan pertemuan minum kopi dengan kawan. Cadangkan hari dan masa. Hari pertama tidak sesuai, jadi cadangkan hari lain."
+    },
+    "phrases": [
+      "…はどうですか。",
+      "…はちょっと…。",
+      "…に{会|あ}いましょう。"
+    ],
+    "models": [
+      "{土曜日|どようび}にコーヒーを{飲|の}みませんか。……{土曜日|どようび}はちょっと…。じゃあ、{日曜日|にちようび}の{三時|さんじ}はどうですか。……じゃあ、{三時|さんじ}に{駅|えき}で{会|あ}いましょう。",
+      "{来週|らいしゅう}の{水曜日|すいようび}はどうですか。{六時|ろくじ}からです。……わかりました。じゃあ、{水曜日|すいようび}に。"
+    ]
+  },
+  "next": [
+    {
+      "kind": "episode",
+      "pack": "health",
+      "episode": "dentist_booking"
+    },
+    {
+      "kind": "episode",
+      "pack": "social",
+      "episode": "weekend_plans"
+    },
+    {
+      "kind": "focus",
+      "pack": "ja-particles",
+      "topic": "time"
+    }
+  ]
+}

@@ -18,8 +18,8 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | Level Check | 360 | 45 | 8 | 0 (0) |
 | Minigames in scenes | 249 | 9 | 9 | 0 (0) |
 | Recall checks in scenes | 225 | 225 | 1 | 225 (225) |
-| English primer practice (practice only, never in Redo) | 80 | 10 | 8 | 0 (0) |
-| **All** | **3163** | **406** | | |
+| First steps practice (practice only, never in Redo) | 160 | 20 | 8 | 0 (0) |
+| **All** | **3243** | **416** | | |
 
 ## Allowlist
 
@@ -251,7 +251,7 @@ Each recall check is its own concept (one question; allowlisted above).
 | Malay · social | 24 |
 | Malay · tutorial | 1 |
 
-## English primer practice (practice only, never in Redo)
+## First steps practice (practice only, never in Redo)
 
 | Concept | Learnt language | Questions |
 |---|---|---:|
@@ -265,4 +265,14 @@ Each recall check is its own concept (one question; allowlisted above).
 | `primer:en:shop` | English | 8 |
 | `primer:en:time` | English | 8 |
 | `primer:en:work` | English | 8 |
+| `primer:ja:ja-around` | Japanese | 8 |
+| `primer:ja:ja-food` | Japanese | 8 |
+| `primer:ja:ja-health` | Japanese | 8 |
+| `primer:ja:ja-hello` | Japanese | 8 |
+| `primer:ja:ja-help` | Japanese | 8 |
+| `primer:ja:ja-me` | Japanese | 8 |
+| `primer:ja:ja-numbers` | Japanese | 8 |
+| `primer:ja:ja-shop` | Japanese | 8 |
+| `primer:ja:ja-time` | Japanese | 8 |
+| `primer:ja:ja-work` | Japanese | 8 |
 

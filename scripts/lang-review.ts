@@ -112,6 +112,37 @@ if (fs.existsSync(primerDir)) {
   }
 }
 
+// ---------- First steps in Japanese and the kana sets: the Japanese is learnt, the explanations are English and Malay ----------
+const primerJa = path.join(C, 'primer', 'ja');
+if (fs.existsSync(primerJa)) {
+  type O = Record<string, unknown>;
+  const str = (v: unknown) => (typeof v === 'string' ? v : '');
+  /** Rows of [where, the Japanese (readings in brackets), English, Malay]. */
+  const rows = (v: unknown, key: string, out: [string, string, string, string][]) => {
+    if (Array.isArray(v)) return v.forEach((x, i) => rows(x, `${key}[${i + 1}]`, out));
+    if (!v || typeof v !== 'object') return;
+    const o = v as O;
+    const jp = str(o.text) || str(o.target) || str(o.sentence) || str(o.prompt) || str(o.frame) || str(o.t) || str(o.c);
+    const g = (o.gloss ?? o.why ?? o.rule ?? o.note ?? (typeof o.en === 'string' ? o : undefined)) as O | undefined;
+    if (jp || typeof o.en === 'string') out.push([key, o.r ? `${jp} (${str(o.r)})` : jp || str(o.ja), str(g?.en), str(g?.ms)]);
+    if (typeof o.en === 'string') return;
+    for (const [k, x] of Object.entries(o)) {
+      if (Array.isArray(x) && x.every((y) => typeof y === 'string')) x.forEach((y, i) => out.push([`${key}.${k}[${i + 1}]`, y as string, '', '']));
+      else if (!(jp && x === g)) rows(x, key ? `${key}.${k}` : k, out);
+    }
+  };
+  const read = (s: string) => s.replace(/\{([^{}|]+)\|([^{}|]+)\}/g, '$1($2)');
+  md += `# First steps in Japanese\n\nJapanese learners only (content/primer/ja/ and content/kana/ja.json). The Japanese is what learners practise, with its readings in brackets; check that it is natural and that the readings are right. The English and Malay columns are the meanings and explanations. Drafts for native review.\n\n`;
+  const files = [...fs.readdirSync(primerJa).filter((x) => x.endsWith('.json')).sort().map((x) => ['primer', 'ja', x]), ['kana', 'ja.json']];
+  for (const f of files) {
+    const out: [string, string, string, string][] = [];
+    rows(JSON.parse(fs.readFileSync(path.join(C, ...f), 'utf8')), '', out);
+    md += `## first steps: ${f.join('/').replace('.json', '')}\n\n| Key | 日本語 | English | Bahasa Melayu |\n|---|---|---|---|\n`;
+    for (const [k, j, e, m] of out) md += `| \`${k}\` | ${cell(read(j))} | ${cell(e)} | ${cell(m)} |\n`;
+    md += '\n';
+  }
+}
+
 // ---------- Free talk arena: partner lines, ideas and notes inline as { en, ja, ja_en, ms } ----------
 const talkRoot = path.join(C, 'freetalk');
 for (const lang of fs.existsSync(talkRoot) ? fs.readdirSync(talkRoot).sort() : []) {
