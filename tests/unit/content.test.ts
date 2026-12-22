@@ -158,4 +158,25 @@ describe('furigana', () => {
     }
     expect([...missing].slice(0, 20), `run: node scripts/furigana.mjs (${missing.size} missing)`).toEqual([]);
   });
+
+  it('has readings for every part of a Japanese opener that contains kanji', () => {
+    const KANJI = /\p{Script=Han}/u;
+    const missing: string[] = [];
+    let checked = 0;
+    for (const { target, p, data } of allPacks()) {
+      if (target !== 'ja') continue;
+      const map = data.furigana ?? {};
+      for (const [id, o] of Object.entries(data.openers ?? {})) {
+        const checks = [o.check, o.easyCheck, ...(o.alts ?? [])].filter((c) => !!c);
+        const parts = [o.from, o.title, ...[o.easy, o.text].flatMap((t) => t?.split('\n') ?? []), ...checks.flatMap((c) => [c.q, ...c.options])];
+        for (const text of parts) {
+          if (!text || !KANJI.test(text)) continue;
+          checked++;
+          if (!map[text]) missing.push(`${p.id}/${id}: ${text}`);
+        }
+      }
+    }
+    expect(checked).toBeGreaterThan(0);
+    expect(missing.slice(0, 20), `run: node scripts/furigana.mjs (${missing.length} missing)`).toEqual([]);
+  });
 });

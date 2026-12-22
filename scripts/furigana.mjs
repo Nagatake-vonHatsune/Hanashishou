@@ -1,5 +1,5 @@
 // Furigana generator (authoring tool, not part of the app or the build).
-// Reads every Japanese story, works out the text each line and choice shows on screen, and writes the kanji
+// Reads every Japanese story and opener, works out the text each line, choice and opener part shows on screen, and writes the kanji
 // readings to content/packs/<pack>/targets/ja/furigana.json as { "text": [[start, end, "reading"], ...] }.
 // The app shows them over kanji (Settings: Furigana). Readings come from a dictionary-based tokenizer and need
 // native review like the rest of the Japanese.
@@ -57,6 +57,20 @@ export function displayedTexts(src) {
       const text = stripSpeaker(v.trim());
       if (KANJI.test(text)) out.add(text);
     }
+  }
+  return [...out];
+}
+
+/**
+ * The strings a Japanese openers.json can put on screen (src/nodes/OpenerCard.tsx): the sender, the heading, each
+ * paragraph of the easy and full passage (split on \n, as the card shows them), and every question and option.
+ */
+export function openerTexts(openers) {
+  const out = new Set();
+  for (const o of Object.values(openers)) {
+    const checks = [o.check, o.easyCheck, ...(o.alts ?? [])].filter(Boolean);
+    const parts = [o.from, o.title, ...[o.easy, o.text].filter(Boolean).flatMap((t) => t.split('\n')), ...checks.flatMap((c) => [c.q, ...c.options])];
+    for (const t of parts) if (t && KANJI.test(t)) out.add(t);
   }
   return [...out];
 }
@@ -130,12 +144,52 @@ const OVERRIDES = {
   一本取: [['一本', 'いっぽん'], ['取', 'と']],
   一回: [['一回', 'いっかい']],
   一個: [['一個', 'いっこ']],
+  預け: [['預', 'あず']],
+  // Openers (22 Dec 2026)
+  一日中: [['一日', 'いちにち'], ['中', 'じゅう']],
+  年に一度: [['年', 'ねん'], ['一度', 'いちど']],
+  '2人分': [['2人', 'ふたり'], ['分', 'ぶん']],
+  '7日': [['7日', 'なのか']],
+  '3日以内': [['3日', 'みっか'], ['以内', 'いない']],
+  '2日': [['2日', 'ふつか']],
+  '2日間': [['2日', 'ふつか'], ['間', 'かん']],
+  何曜日: [['何', 'なん'], ['曜日', 'ようび']],
+  何号室: [['何', 'なん'], ['号室', 'ごうしつ']],
+  何名様: [['何', 'なん'], ['名様', 'めいさま']],
+  何分: [['何', 'なん'], ['分', 'ぷん']],
+  何て: [['何', 'なん']],
+  何で: [['何', 'なん']],
+  何だ: [['何', 'なん']],
+  何の: [['何', 'なん']],
+  何と: [['何', 'なん']],
+  どこに止め: [['止', 'と']],
+  水に気: [['水', 'みず'], ['気', 'き']],
+  なくし物: [['物', 'もの']],
+  かぜ薬: [['薬', 'ぐすり']],
+  初めての方: [['初', 'はじ'], ['方', 'かた']],
+  次の方: [['次', 'つぎ'], ['方', 'かた']],
+  出かける方: [['出', 'で'], ['方', 'かた']],
+  取引先の方: [['取引先', 'とりひきさき'], ['方', 'かた']],
+  される方: [['方', 'かた']],
+  された方: [['方', 'かた']],
+  送る方: [['送', 'おく'], ['方', 'かた']],
+  日本の: [['日本', 'にほん']],
+  帆布: [['帆布', 'はんぷ']],
+  たいていの方: [['方', 'かた']],
+  いらっしゃった方: [['方', 'かた']],
+  番の方: [['番', 'ばん'], ['方', 'かた']],
+  隣の方: [['隣', 'となり'], ['方', 'かた']],
+  作業員の方: [['作業員', 'さぎょういん'], ['方', 'かた']],
+  お部屋の方: [['部屋', 'へや'], ['方', 'かた']],
+  階の方: [['階', 'かい'], ['方', 'かた']],
 };
 
 function applyOverrides(text, spans) {
   let out = spans;
   for (const [word, parts] of Object.entries(OVERRIDES)) {
     for (let i = text.indexOf(word); i !== -1; i = text.indexOf(word, i + word.length)) {
+      // a word that starts with a digit only matches a whole number ('7日' is not the end of '17日')
+      if (/^\d/.test(word) && /\d/.test(text[i - 1] ?? '')) continue;
       const end = i + word.length;
       out = out.filter(([s, e]) => e <= i || s >= end);
       let from = i;
@@ -160,6 +214,13 @@ kuromoji.builder({ dicPath }).build((err, tokenizer) => {
     const map = {};
     for (const f of fs.readdirSync(storyDir).filter((x) => x.endsWith('.ink')).sort()) {
       for (const text of displayedTexts(fs.readFileSync(path.join(storyDir, f), 'utf8'))) {
+        const spans = applyOverrides(text, annotate(tokenizer, text));
+        if (spans.length) map[text] = spans;
+      }
+    }
+    const openersFile = path.join(dir, 'openers.json');
+    if (fs.existsSync(openersFile)) {
+      for (const text of openerTexts(JSON.parse(fs.readFileSync(openersFile, 'utf8')))) {
         const spans = applyOverrides(text, annotate(tokenizer, text));
         if (spans.length) map[text] = spans;
       }
