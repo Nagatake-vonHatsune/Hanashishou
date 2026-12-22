@@ -10,7 +10,7 @@ import { currentTarget, type ExamRun } from '../store';
 import { tx, txIn, parseFix } from '../focus/logic';
 import { recordsFor } from '../focus/record';
 import { BilingualText } from '../nodes/BilingualText';
-import { conceptOf, legacyQuestionId, mistakesFor } from '../mistakes';
+import { conceptOf, dueMistakesFor, legacyQuestionId } from '../mistakes';
 import { clock, guideFor, LETTERS, percent } from '../exam/logic';
 import { buildMixedTest, focusWhy, MIXED_SIZES, mixedPool, pendingConcepts, scoreMixed, type MixedQuestion, type MixedScore, type MixedSize, type MixedSource } from '../exam/mixed';
 import { mixedLast, saveMixedTest } from '../exam/record';
@@ -59,7 +59,7 @@ function MixedRun({ bank, packs, size, onAgain }: { bank: ExamBank; packs: Gramm
   const questions = useMemo(() => {
     const pool = mixedPool(packs, bank);
     const byId = new Map(pool.map((s) => [s.id, s]));
-    const pending = pendingConcepts(mistakesFor('en'), (m) => conceptOf(m) ?? byId.get(legacyQuestionId(m))?.concept);
+    const pending = pendingConcepts(dueMistakesFor('en'), (m) => conceptOf(m) ?? byId.get(legacyQuestionId(m))?.concept);
     return buildMixedTest(pool, MIXED_SIZES[size].questions, { pending, last: mixedLast() });
   }, [packs, bank, size]);
   const limit = MIXED_SIZES[size].seconds;
