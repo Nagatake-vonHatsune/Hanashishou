@@ -4,7 +4,7 @@
 
 import { beforeEach, describe, expect, it } from 'vitest';
 import { checkConcept, conceptKey, emailGapConcept, examConcept, grammarConcept, lessonConcept, pickFresh, primerConcept, recallConcept, sceneGameConcept } from '../../src/concepts';
-import { CLEAR_GAP_MS, conceptOf, missAgain, missedOf, missExam, missFocus, missRecall, rightOnConcept, rightRecall } from '../../src/mistakes';
+import { CLEAR_GAP_MS, conceptOf, missAgain, missedOf, missExam, missFocus, missRecall, rightOnConcept, rightRecall, dueMistakesFor, upcomingMistakesFor, passMistake, advance, SPACING_DAYS } from '../../src/mistakes';
 import { recordGap, recordScored } from '../../src/focus/record';
 import { recordExamAnswers } from '../../src/exam/record';
 import { singleQuestionSet } from '../../src/exam/logic';
@@ -132,7 +132,8 @@ describe('Redo my mistakes by concept', () => {
     recordScored('tenses', 'ten-02', 2, 1, { concept: 'tenses:other' }); // another concept: no effect
     expect(mistakes()).toHaveLength(1);
     recordScored('tenses', 'ten-02', 2, 1, { concept: 'tenses:pp_ps' });
-    expect(mistakes()).toHaveLength(0);
+    expect(dueMistakesFor('en')).toHaveLength(0); // cleared: out of Redo until its first spaced check
+    expect(mistakes()[0]).toMatchObject({ step: 1 });
   });
 
   it('in Redo, a right answer on the fresh question clears it at once; a miss adds that question', () => {
@@ -141,7 +142,8 @@ describe('Redo my mistakes by concept', () => {
     missAgain(m.id, 'tenses:pp_ps', 'tenses/ten-07');
     expect(missedOf(mistakes()[0])).toEqual(['tenses/ten-01', 'tenses/ten-07']);
     rightOnConcept('en', 'tenses:pp_ps', 'tenses/ten-09', { redo: true });
-    expect(mistakes()).toHaveLength(0);
+    expect(dueMistakesFor('en')).toHaveLength(0); // cleared: out of Redo until its first spaced check
+    expect(mistakes()[0]).toMatchObject({ step: 1 });
   });
 
   it('a concept with only one question clears when that question is answered right (repeat)', () => {
@@ -149,7 +151,8 @@ describe('Redo my mistakes by concept', () => {
     rightOnConcept('en', 'sounds:only', 'sounds/snd-40', { redo: true });
     expect(mistakes()).toHaveLength(1);
     rightOnConcept('en', 'sounds:only', 'sounds/snd-40', { redo: true, repeat: true });
-    expect(mistakes()).toHaveLength(0);
+    expect(dueMistakesFor('en')).toHaveLength(0); // cleared: out of Redo until its first spaced check
+    expect(mistakes()[0]).toMatchObject({ step: 1 });
   });
 
   it('keeps learnt languages apart', () => {
@@ -165,7 +168,8 @@ describe('Redo my mistakes by concept', () => {
     expect(mistakes()[0]).toMatchObject({ kind: 'focus', focusPack: 'emails', unitId: 'reschedule/g2', concept: 'email:en:softener' });
     ago(CLEAR_GAP_MS + 1);
     recordGap('emails', 'decline/g3', 'email:en:softener', true);
-    expect(mistakes()).toHaveLength(0);
+    expect(dueMistakesFor('en')).toHaveLength(0); // cleared: out of Redo until its first spaced check
+    expect(mistakes()[0]).toMatchObject({ step: 1 });
   });
 
   it('exam answers: wrong ones join exam:<skill>, unanswered ones are left out', () => {
@@ -184,7 +188,8 @@ describe('Redo my mistakes by concept', () => {
     rightRecall('en', 'daily-life', 'airport_checkin', 'gate'); // the retry straight after the miss
     expect(mistakes()).toHaveLength(1);
     rightRecall('en', 'daily-life', 'airport_checkin', 'gate', { now: Date.now() + CLEAR_GAP_MS + 1 });
-    expect(mistakes()).toHaveLength(0);
+    expect(dueMistakesFor('en')).toHaveLength(0); // cleared: out of Redo until its first spaced check
+    expect(mistakes()[0]).toMatchObject({ step: 1 });
   });
 
   it('records saved before concepts still work: their ids stand in for the missed question', () => {
@@ -230,5 +235,63 @@ describe('an exam question on its own (Redo)', () => {
     const p7: ExamSet = { ...p6, id: 'p7', part: 7, docs: [{ kind: 'notice', body: 'Text' }] };
     expect(singleQuestionSet(p7, 'c')).toMatchObject({ docs: [{ body: 'Text' }], questions: [{ id: 'c' }] });
     expect(singleQuestionSet(p7, 'nope')).toBeUndefined();
+  });
+});
+
+describe('spaced review in Redo my mistakes', () => {
+  const DAY = 86_400_000;
+  beforeEach(() => {
+    update('settings', (st) => ({ ...st, targetLang: 'en', focusView: undefined, focusRecord: undefined }));
+    update('mistakes', () => []);
+    update('focus', () => ({ units: {}, drafts: {} }));
+  });
+
+  it('a cleared concept comes back after 2, 6 and 14 days, then leaves; answers before a check is due do not count', () => {
+    expect(SPACING_DAYS).toEqual([2, 6, 14]);
+    recordScored('tenses', 'ten-01', 2, 0, { concept: 'tenses:pp_ps' });
+    const t0 = Date.now();
+    rightOnConcept('en', 'tenses:pp_ps', 'tenses/ten-09', { redo: true, now: t0 });
+    expect(mistakes()[0]).toMatchObject({ step: 1, due: t0 + 2 * DAY });
+    expect(upcomingMistakesFor('en')).toHaveLength(1);
+    // too early: no effect
+    rightOnConcept('en', 'tenses:pp_ps', 'tenses/ten-10', { redo: true, now: t0 + DAY });
+    expect(mistakes()[0]).toMatchObject({ step: 1 });
+    let now = t0;
+    for (let k = 0; k < SPACING_DAYS.length; k++) {
+      now += SPACING_DAYS[k] * DAY;
+      expect(dueMistakesFor('en', undefined, now)).toHaveLength(1);
+      rightOnConcept('en', 'tenses:pp_ps', `tenses/ten-1${k}`, { redo: true, now });
+      if (k < SPACING_DAYS.length - 1) expect(mistakes()[0]).toMatchObject({ step: k + 2, due: now + SPACING_DAYS[k + 1] * DAY });
+    }
+    expect(mistakes()).toHaveLength(0);
+  });
+
+  it('a clean Redo answer schedules the check once, even when the view also recorded it', () => {
+    recordScored('tenses', 'ten-01', 2, 0, { concept: 'tenses:pp_ps' });
+    const m = mistakes()[0];
+    rightOnConcept('en', 'tenses:pp_ps', 'tenses/ten-09', { redo: true });
+    passMistake(m.id);
+    expect(mistakes()[0]).toMatchObject({ step: 1 });
+  });
+
+  it('a miss during the spaced checks starts the concept over', () => {
+    recordScored('tenses', 'ten-01', 2, 0, { concept: 'tenses:pp_ps' });
+    rightOnConcept('en', 'tenses:pp_ps', 'tenses/ten-09', { redo: true });
+    const m = mistakes()[0];
+    missAgain(m.id, 'tenses:pp_ps', 'tenses/ten-11');
+    expect(mistakes()[0].step).toBeUndefined();
+    expect(mistakes()[0].due).toBeUndefined();
+    expect(dueMistakesFor('en')).toHaveLength(1);
+    recordScored('tenses', 'ten-12', 2, 0, { concept: 'tenses:pp_ps' });
+    expect(mistakes()[0].step).toBeUndefined();
+  });
+
+  it('advance steps through the gaps and returns null after the last', () => {
+    const base: Mistake = { id: 'x', kind: 'focus', target: 'en', focusPack: 'tenses', unitId: 'ten-01', at: 0 };
+    const a1 = advance(base, 0)!;
+    const a2 = advance(a1, 0)!;
+    const a3 = advance(a2, 0)!;
+    expect([a1.due, a2.due, a3.due]).toEqual([2 * DAY, 6 * DAY, 14 * DAY]);
+    expect(advance(a3, 0)).toBeNull();
   });
 });
