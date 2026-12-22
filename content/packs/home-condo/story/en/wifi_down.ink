@@ -63,7 +63,7 @@ When can the technician come? #recall: slot
 * {band <= 2} [Yes, 2 to 4 is OK. Please call me first. #tone: warm #lvl: 1 #ladder: confirm_slot #speak]
 * {band <= 3} [Yes, tomorrow from 2 to 4 is fine. Can he call me before he comes? #tone: warm #lvl: 2 #ladder: confirm_slot #speak]
 * {band >= 3} [Yes, tomorrow between 2 and 4 works. Could the technician call me about 30 minutes before? #tone: warm #lvl: 3 #ladder: confirm_slot #speak #vocab: technician]
-* {band == 4} [Please do; tomorrow between 2 and 4 suits me. Would it be possible for the technician to give me a call half an hour beforehand? #tone: warm #lvl: 4 #ladder: confirm_slot #speak #vocab: beforehand]
+* {band == 4} [Two to four is great, thanks. Could he give me a ring half an hour before? #tone: warm #lvl: 4 #ladder: confirm_slot #speak #vocab: beforehand]
 * [Fine. Don't be late. #tone: blunt #lvl: 1]
   Support: We'll do our best...
 -

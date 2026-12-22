@@ -77,7 +77,7 @@ Assistant: Oh, you came last week, right? Which size did you change to? #recall:
 * {band <= 2} [Yes. Blue, size M, please. #tone: neutral #lvl: 1 #ladder: buy_again #speak]
 * {band <= 3} [Yes, please. The same shirt in blue, size M. #tone: warm #lvl: 2 #ladder: buy_again #speak]
 * {band >= 3} [Yes, the same one in blue, in a medium, please. Could I try it on first? #tone: warm #lvl: 3 #ladder: buy_again #speak #vocab: try on]
-* {band == 4} [Yes, please: the same style in blue, in a medium. Would it be OK if I tried it on first, just to be sure? #tone: warm #lvl: 4 #ladder: buy_again #speak #vocab: try on]
+* {band == 4} [Yes, the blue in a medium, please. I'll just try it on first, if that's OK. #tone: warm #lvl: 4 #ladder: buy_again #speak #vocab: try on]
 -
 Assistant: Sure, the fitting room is at the back. #vocab: fitting room
 You asked for exactly what you wanted, and checked first so you won't need another exchange. #pattern: request #framework: order_item_detail

@@ -24,7 +24,7 @@ VAR rel_driver = 0
 * {band >= 3} [あ、反対側の南口にいると思います。銀行の前です。 #tone: warm #lvl: 3 #ladder: tell_location #speak #vocab: 反対側]
   ~ rel_driver += 1
   運転手：銀行の前ですね。わかりました。
-* {band == 4} [申し訳ありません、出口を間違えてしまったようです。南口の、銀行のすぐ前におります。 #tone: warm #lvl: 4 #ladder: tell_location #speak #vocab: 出口 #vocab: 間違える]
+* {band == 4} [すみません、出口を間違えたみたいです。南口の、銀行のすぐ前にいます。 #tone: warm #lvl: 4 #ladder: tell_location #speak #vocab: 出口 #vocab: 間違える]
   ~ rel_driver += 1
   運転手：いえいえ、よくあることですから。銀行の前ですね。
 * [南口。こっちに来て。 #tone: blunt #lvl: 1]
@@ -63,7 +63,7 @@ VAR rel_driver = 0
 + {band >= 2} [わかりました。北口まで歩いて行きます。タクシー乗り場の近くで待っていただけますか？ #tone: warm #lvl: 3 #ladder: meeting_point #speak]
   ~ rel_driver += 1
   -> agreed
-+ {band >= 3} [承知しました。北口へ向かいます。恐れ入りますが、タクシー乗り場の前でお待ちいただけますか。3分ほどで着きます。 #tone: warm #lvl: 4 #ladder: meeting_point #speak]
++ {band >= 3} [わかりました、北口まで歩きますね。3分くらいです。タクシー乗り場の前でいいですか。 #tone: warm #lvl: 4 #ladder: meeting_point #speak]
   ~ rel_driver += 1
   -> agreed
 

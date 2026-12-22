@@ -34,7 +34,7 @@ Puan Lee: Alamak. Betul ke? Saya kerja dari pukul 8 hingga 6. Sejak suami saya m
   -> agreed
 + {band >= 2} [Masuk akal; mungkin dia cuma sunyi. Kalau ada pembawa anjing berjalan waktu tengah hari, boleh membantu? Saya pun boleh bawa dia sekali seminggu. #tone: warm #lvl: 3 #ladder: suggest_fix #speak]
   -> agreed
-+ {band >= 3} [Itu sangat masuk akal; tentu dia kesunyian. Bagaimana jika seseorang membawanya berjalan pada waktu tengah hari? Saya sendiri sanggup melakukannya sekali seminggu, jika itu membantu. #tone: warm #lvl: 4 #ladder: suggest_fix #speak]
++ {band >= 3} [Kesian dia, mesti sunyi. Kalau ada orang bawa jalan tengah hari, macam mana? Seminggu sekali, saya pun boleh. #tone: warm #lvl: 4 #ladder: suggest_fix #speak]
   -> agreed
 
 = agreed
@@ -64,7 +64,7 @@ Dulu, berapa lama Mochi tinggal seorang setiap hari? #recall: alone
 * {band <= 2} [Dia sangat gembira! Dan senyap lepas jalan. Terima kasih. #tone: warm #lvl: 1 #ladder: report_back #speak]
 * {band <= 3} [Dia suka sangat! Dan petang tadi jauh lebih senyap, jadi terima kasih sebab tempah pembawa anjing. #tone: warm #lvl: 2 #ladder: report_back #speak]
 * {band >= 3} [Dia sangat seronok! Petang tadi jauh lebih senyap, jadi idea itu memang berkesan. Terima kasih sebab cepat bertindak. #tone: warm #lvl: 3 #ladder: report_back #speak #vocab: berkesan]
-* {band == 4} [Dia gembira sekali! Petang tadi ketara lebih senyap, jadi saya rasa pembawa anjing itu benar-benar membawa perubahan. Terima kasih kerana bertindak begitu pantas. #tone: warm #lvl: 4 #ladder: report_back #speak]
+* {band == 4} [Seronok betul dia! Petang tadi senyap saja, sampai saya pula rasa lain. Pandai puan cari orang. #tone: warm #lvl: 4 #ladder: report_back #speak]
 -
 Hantar mesej susulan yang mesra. Bina ayat satu demi satu perkataan. #game: sentence_builder:dog_next_front
 Puan Lee: Rabu depan, ya! Mochi kata terima kasih. 🐶

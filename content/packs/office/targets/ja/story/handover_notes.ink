@@ -10,7 +10,7 @@ VAR rel_farah = 0
 * {band <= 2} [わかりました。請求書が先ですね。木曜日までですね。 #tone: neutral #lvl: 1 #ladder: confirm_priority #speak]
 * {band <= 3} [わかりました。請求書がいちばん大事なんですね。木曜日までに送ればいいですか。 #tone: warm #lvl: 2 #ladder: confirm_priority #speak]
 * {band >= 3} [了解です。田中商事さんの請求書が最優先で、木曜日までに送る、ということですね。 #tone: warm #lvl: 3 #ladder: confirm_priority #speak #vocab: 最優先]
-* {band == 4} [念のため確認させてください。田中商事様の請求書を最優先とし、木曜日までに送付、そのほかは小川さんが戻られてからで差し支えないでしょうか。 #tone: warm #lvl: 4 #ladder: confirm_priority #speak #vocab: 最優先]
+* {band == 4} [田中商事さんの請求書だけは木曜までに。あとは小川さんが戻ってから。了解です、任せてください。 #tone: warm #lvl: 4 #ladder: confirm_priority #speak]
 * [はい。ほかには？ #tone: blunt #lvl: 1]
   ~ rel_farah -= 1
   小川：えっと…はい。日付をくり返してもらえると、安心なんですけど。 #explain: handover_questions
@@ -34,7 +34,7 @@ VAR rel_farah = 0
   -> answered
 + {band >= 2} [お休みのあいだに請求書のことで何かあったら、どなたに相談すればいいでしょうか。 #tone: warm #lvl: 3 #ladder: ask_backup #speak #vocab: 相談]
   -> answered
-+ {band >= 3} [ご不在のあいだに請求書の件で何か起きた場合、どなたにご相談するのがよろしいでしょうか。 #tone: warm #lvl: 4 #ladder: ask_backup #speak #vocab: 相談]
++ {band >= 3} [小川さんがいないあいだに請求書でもめたら、誰に聞くのがいちばん早いですか。 #tone: warm #lvl: 4 #ladder: ask_backup #speak]
   -> answered
 
 = answered

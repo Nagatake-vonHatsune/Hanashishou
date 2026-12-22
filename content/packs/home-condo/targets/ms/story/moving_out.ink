@@ -33,7 +33,7 @@ Puan Ong: Hmm. Kesan-kesan di dinding ini. Saya terpaksa tolak RM800 untuk cat s
   -> agreed
 + {band >= 2} [Saya ambil gambar pada hari masuk. Ini, kesan yang sama, dan tarikhnya tertera pada gambar. #tone: warm #lvl: 3 #ladder: show_photos #speak]
   -> agreed
-+ {band >= 3} [Sebenarnya saya mengambil gambar pada hari berpindah masuk. Ini kesan yang sama, lengkap dengan tarikh. Jadi saya harap saya tidak perlu membayar untuk itu. #tone: warm #lvl: 4 #ladder: show_photos #speak]
++ {band >= 3} [Ini gambar hari saya masuk, puan. Kesan sama, tarikh pun ada. Jadi rasanya bukan dari sayalah. #tone: warm #lvl: 4 #ladder: show_photos #speak]
   -> agreed
 
 = agreed
@@ -63,7 +63,7 @@ Rumuskan perjanjian ini supaya tiada salah faham nanti. Susun ikut urutan. #game
 * {band <= 2} [Terima kasih, Puan Ong. Boleh hantar dalam mesej? #tone: warm #lvl: 1 #ladder: confirm_refund #speak]
 * {band <= 3} [Terima kasih, Puan Ong. Boleh hantar itu dalam mesej, supaya kita berdua ada rekod? #tone: warm #lvl: 2 #ladder: confirm_refund #speak]
 * {band >= 3} [Terima kasih, Puan Ong. Boleh puan sahkan dalam mesej, supaya kita berdua ada rekod bertulis? #tone: warm #lvl: 3 #ladder: confirm_refund #speak]
-* {band == 4} [Terima kasih, Puan Ong. Bolehkah puan mengesahkannya melalui mesej, supaya kita berdua mempunyai rekod bertulis? #tone: warm #lvl: 4 #ladder: confirm_refund #speak]
+* {band == 4} [Terima kasih, Puan Ong. Nanti saya WhatsApp jumlah dengan tarikh, puan balas okey saja. Senang kita sama-sama. #tone: warm #lvl: 4 #ladder: confirm_refund #speak]
 -
 Puan Ong: Boleh. Semoga selesa di rumah baharu!
 Anda rumuskan jumlah dan tarikh, kemudian minta dia tulis dalam mesej. #pattern: negotiation #framework: summarise_and_check

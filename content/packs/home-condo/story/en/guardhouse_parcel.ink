@@ -10,7 +10,7 @@ Guard: Yes? Can I help?
 * {band <= 2} [Hello. My parcel is here. Can I take it? #tone: warm #lvl: 1 #ladder: ask_parcel #speak]
 * {band <= 3} [Hi, I think my parcel is here. Can I collect it? #tone: warm #lvl: 2 #ladder: ask_parcel #speak #vocab: collect]
 * {band >= 3} [Hi, I got a message that my parcel was dropped off here. Could I collect it? #tone: warm #lvl: 3 #ladder: ask_parcel #speak #vocab: collect]
-* {band == 4} [Hi there, I got a notification that a parcel was left here for me. Would I be able to pick it up? #tone: warm #lvl: 4 #ladder: ask_parcel #speak #vocab: notification]
+* {band == 4} [Evening! I've had a notification about a parcel. #tone: warm #lvl: 4 #ladder: ask_parcel #speak #vocab: notification]
 * [Parcel. Give me. #tone: blunt #lvl: 1]
   ~ rel_guard -= 1
   Guard: Give you what? Whose parcel? #explain: give_your_unit
@@ -34,7 +34,7 @@ Guard: Yes? Can I help?
   -> found
 + {band >= 2} [It's for Unit B-12-3. That's Block B, twelfth floor. #tone: warm #lvl: 3 #ladder: give_unit #speak #vocab: unit]
   -> found
-+ {band >= 3} [It should be under Unit B-12-3; that's Block B, twelfth floor, unit three. #tone: warm #lvl: 4 #ladder: give_unit #speak #vocab: unit]
++ {band >= 3} [B-12-3. It should be under Kenji. #tone: warm #lvl: 4 #ladder: give_unit #speak]
   -> found
 
 = found

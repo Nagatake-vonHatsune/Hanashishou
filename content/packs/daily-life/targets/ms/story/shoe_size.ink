@@ -10,7 +10,7 @@ Pembantu Kedai: Hai! Macam mana?
 * {band <= 2} [Kecil. Ada saiz 42? #tone: neutral #lvl: 1 #ladder: ask_size #speak #vocab: saiz]
 * {band <= 3} [Kecil sikit. Ada saiz 42 untuk kasut ini? #tone: warm #lvl: 2 #ladder: ask_size #speak]
 * {band >= 3} [Agak ketat. Boleh tolong semak kalau ada saiz 42? #tone: warm #lvl: 3 #ladder: ask_size #speak]
-* {band == 4} [Malangnya, ia sedikit ketat. Bolehkah awak tolong semak sama ada saiz 42 masih ada? #tone: warm #lvl: 4 #ladder: ask_size #speak]
+* {band == 4} [Ketat sikit di depan ni. Saiz 42 ada lagi tak? #tone: warm #lvl: 4 #ladder: ask_size #speak]
 * [Kecil. Besar lagi. #tone: blunt #lvl: 1]
   ~ rel_assistant -= 1
   Pembantu Kedai: Besar lagi... saiz berapa? #explain: ask_for_a_size
@@ -36,7 +36,7 @@ Pembantu Kedai: Sekejap saya semak... Maaf, saiz 42 hanya ada hitam dalam stok. 
   -> bring
 + {band >= 2} [Tak apa, saya cuba yang hitam saiz 42, ya. #tone: warm #lvl: 3 #ladder: decide_colour #speak]
   -> bring
-+ {band >= 3} [Sebenarnya hitam pun sesuai. Bolehkah saya mencuba saiz 42? #tone: warm #lvl: 4 #ladder: decide_colour #speak]
++ {band >= 3} [Hitam pun cantik juga. Bagi saya cuba 42, ya. #tone: warm #lvl: 4 #ladder: decide_colour #speak]
   -> bring
 
 = bring
@@ -66,7 +66,7 @@ Pembantu Kedai: Yang ini macam mana?
 * {band <= 2} [Bagus! Saya ambil. Terima kasih. #tone: warm #lvl: 1 #ladder: say_fit #speak]
 * {band <= 3} [Saiz ini muat. Saya ambil, terima kasih! #tone: warm #lvl: 2 #ladder: say_fit #speak #vocab: muat]
 * {band >= 3} [Yang ini muat betul-betul. Saya ambil. Terima kasih sebab tolong semak! #tone: warm #lvl: 3 #ladder: say_fit #speak #vocab: muat]
-* {band == 4} [Ia muat dengan sempurna. Saya ambil yang ini; terima kasih banyak kerana menyemak stok di belakang. #tone: warm #lvl: 4 #ladder: say_fit #speak #vocab: muat]
+* {band == 4} [Ha, ini baru betul! Saya ambil. Terima kasih sebab rajin cari di belakang. #tone: warm #lvl: 4 #ladder: say_fit #speak]
 * [Okey. Bayar. #tone: blunt #lvl: 1]
   Pembantu Kedai: Oh... kaunter di sana.
 -

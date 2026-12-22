@@ -15,7 +15,7 @@ Encik Lim: Jadi, saya nak awalkan pelancaran ke 1 Mac. Ada apa-apa kebimbangan? 
   ~ rel_lim += 1
 * {band >= 3} [Saya faham kenapa itu membantu, tetapi saya agak risau tentang ujian. Kita baru separuh jalan. #tone: warm #lvl: 3 #ladder: raise_concern #speak #vocab: separuh jalan]
   ~ rel_lim += 1
-* {band == 4} [Saya setuju pelancaran awal akan membantu jualan. Kebimbangan saya ialah ujian: kita baru separuh jalan, dan pepijat semasa pelancaran mungkin menelan kos yang lebih tinggi. #tone: warm #lvl: 4 #ladder: raise_concern #speak #vocab: kebimbangan]
+* {band == 4} [Dari segi jualan memang bagus, encik. Yang saya risau, ujian baru separuh jalan. Kalau pelanggan jumpa pepijat dulu, lagi mahal nanti. #tone: warm #lvl: 4 #ladder: raise_concern #speak #vocab: kebimbangan]
   ~ rel_lim += 1
 * [Itu mustahil. #tone: blunt #lvl: 1]
   ~ rel_lim -= 1
@@ -74,7 +74,7 @@ Mula-mula, anda semak: pelancaran awam bila? #recall: public
 * {band <= 2} [Staf 1 Mac. Awam 15 Mac. #tone: neutral #lvl: 1 #ladder: summarise_actions #speak]
 * {band <= 3} [Keputusannya: staf pada 1 Mac, orang awam pada 15 Mac. #tone: warm #lvl: 2 #ladder: summarise_actions #speak]
 * {band >= 3} [Ringkasnya: pelancaran awal untuk kakitangan pada 1 Mac, pelancaran awam pada 15 Mac. Encik Lim minta awak maklumkan bahagian pemasaran. #tone: warm #lvl: 3 #ladder: summarise_actions #speak]
-* {band == 4} [Keputusan mesyuarat: pelancaran awal untuk kakitangan pada 1 Mac, dan pelancaran awam pada 15 Mac selepas ujian selesai. Tindakan untuk awak ialah memaklumkan bahagian pemasaran. #tone: warm #lvl: 4 #ladder: summarise_actions #speak #vocab: tindakan]
+* {band == 4} [Staf 1 Mac, orang ramai 15 Mac, lepas ujian siap. Yang untuk awak satu saja: beritahu pemasaran. #tone: warm #lvl: 4 #ladder: summarise_actions #speak #vocab: tindakan]
 -
 Priya: Bagus, terima kasih! Saya beritahu pemasaran sekarang.
 Sebelum pergi, semak beberapa perkataan mesyuarat. #game: vocab_quiz:meeting_words

@@ -10,7 +10,7 @@ Guard: Yes, boss? Can I help? #explain: msian_boss
 * {band <= 2} [My parents visit on Saturday. Can they park here? #tone: neutral #lvl: 1 #ladder: register_visitor #speak]
 * {band <= 3} [My parents are visiting on Saturday. Can I register them for visitor parking? #tone: warm #lvl: 2 #ladder: register_visitor #speak]
 * {band >= 3} [Hi, my parents are coming on Saturday. Could I register their car for visitor parking? #tone: warm #lvl: 3 #ladder: register_visitor #speak #vocab: register]
-* {band == 4} [Hi, my parents are visiting this Saturday. Could I pre-register their car for visitor parking? #tone: warm #lvl: 4 #ladder: register_visitor #speak]
+* {band == 4} [My parents are coming on Saturday. What do you need from me for their parking? #tone: warm #lvl: 4 #ladder: register_visitor #speak]
 * [Parking. Saturday. #tone: blunt #lvl: 1]
   Guard: Parking for who? #explain: one_word_answers
 -
@@ -64,7 +64,7 @@ On the way out, you pass the guardhouse.
 * {band <= 2} [Thank you for your help on Saturday. #tone: warm #lvl: 1 #ladder: thank_guard #speak]
 * {band <= 3} [Thanks for registering the car. My parents found the bays easily. #tone: warm #lvl: 2 #ladder: thank_guard #speak]
 * {band >= 3} [Thanks for sorting out the parking. My parents found the visitor bays straight away. #tone: warm #lvl: 3 #ladder: thank_guard #speak]
-* {band == 4} [Thanks for sorting out the parking on Saturday; my parents found the bays straight away, which made their visit so much easier. #tone: warm #lvl: 4 #ladder: thank_guard #speak]
+* {band == 4} [Thanks for Saturday. My parents drove straight in, no trouble at all. #tone: warm #lvl: 4 #ladder: thank_guard #speak]
 -
 Say goodbye. Build it word by word. #game: sentence_builder:guard_thanks_front
 {rel_guard >= 1: Guard: No problem, boss! Anytime.|Guard: OK.}

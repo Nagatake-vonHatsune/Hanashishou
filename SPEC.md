@@ -103,7 +103,17 @@ Example (asking a colleague for a file):
 | 1 | Can you send me the file? | Basic request |
 | 2 | Could you send me the file when you have a moment? | Softer modal ("could"), time softener |
 | 3 | Would you mind sending me the file before Thursday's meeting? I'd like to review it first. | Indirect request, deadline, reason |
-| 4 | If it's not too much trouble, could you send the file through before Thursday? That way I can flag anything before we meet. | Conditional softener, phrasal verb, purpose clause |
+| 4 | Month-end, I know! No rush today, but could I get the file before Thursday? Then I can flag anything before we meet. | Shows you understand their week, softening that fits the size of the request, purpose |
+
+Band 4 is not band 3 with rarer words or longer sentences (Sam, 22 December 2026). The standard, its sources and the check of every
+band 4 reply are in `docs/ADVANCED-REPLIES.md`.
+
+**Wrong replies (22 December 2026).** Every key moment outside the tutorial also offers one wrong reply (`traps.json`). At bands 1 and
+2 it is plainly wrong: meaning, grammar, rude or unclear. At bands 3 and 4 the language is correct and the move is wrong:
+formality, face, implication, timing, too much, word-for-word, or too sure or unsure. Picking it says nothing aloud and ends
+nothing: the reason shows in its place and the student chooses again. It counts as a choice that did not work (value 0) and
+comes back in the reply practice at the end of the scene. After the right pick, the Level Ladder card explains every option
+that did not work, whichever was picked.
 
 ## 6.4 Evaluator mode
 

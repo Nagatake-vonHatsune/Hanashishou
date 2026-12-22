@@ -9,7 +9,7 @@ Staf Gim: Hai, selamat datang! Berminat dengan keahlian? #explain: gym_plans
 * {band <= 2} [Ya. Berapa sebulan? #tone: neutral #lvl: 1 #ladder: ask_plans #speak]
 * {band <= 3} [Ya, saya hendak masuk. Berapa yuran sebulan? #tone: warm #lvl: 2 #ladder: ask_plans #speak #vocab: yuran]
 * {band >= 3} [Ya, saya berminat untuk menyertai. Ada pakej apa, dan berapa harganya sebulan? #tone: warm #lvl: 3 #ladder: ask_plans #speak]
-* {band == 4} [Ya, saya sedang mempertimbangkan untuk menyertai. Boleh terangkan pakej yang ada? Saya biasanya datang waktu malam. #tone: warm #lvl: 4 #ladder: ask_plans #speak]
+* {band == 4} [Ya, nak tengok-tengok dulu. Saya biasa lapang lepas kerja saja. Pakej mana yang sesuai? #tone: warm #lvl: 4 #ladder: ask_plans #speak]
 * [Harga? #tone: blunt #lvl: 1]
   Staf Gim: Err, untuk pakej yang mana? #explain: one_word_answers
 -
@@ -33,7 +33,7 @@ Staf Gim: Ada dua pakej. Penuh: RM150 sebulan, bila-bila masa. Luar Waktu Puncak
   -> joined
 + {band >= 2} [Pakej itu menarik, tapi saya hanya boleh datang selepas kerja, sekitar pukul 7. Jadi saya ambil pakej Penuh. #tone: warm #lvl: 3 #ladder: choose_plan #speak]
   -> joined
-+ {band >= 3} [Memang menarik, tetapi saya hanya dapat datang selepas pukul 7, jadi pakej itu tidak sesuai. Saya memilih pakej Penuh. #tone: warm #lvl: 4 #ladder: choose_plan #speak]
++ {band >= 3} [Murah memang murah, tapi lepas pukul 7 baru saya boleh sampai. Rugi pula nanti. Ambil Penuh sajalah. #tone: warm #lvl: 4 #ladder: choose_plan #speak]
   -> joined
 
 = joined
@@ -62,7 +62,7 @@ Staf Gim: Hai lagi! Anda pakej yang mana? #recall: plan
 * {band <= 2} [Saya pergi kerja luar negara enam minggu. Boleh saya stop bayar enam minggu? #tone: neutral #lvl: 1 #ladder: pause_request #speak]
 * {band <= 3} [Saya kerja di luar negara enam minggu. Boleh saya tangguh keahlian saya? #tone: warm #lvl: 2 #ladder: pause_request #speak #vocab: tangguh]
 * {band >= 3} [Saya akan bertugas di luar negara selama enam minggu. Boleh saya menangguhkan keahlian, bukan membatalkannya? #tone: warm #lvl: 3 #ladder: pause_request #speak]
-* {band == 4} [Saya ditugaskan ke luar negara selama enam minggu, jadi saya ingin bertanya sama ada keahlian saya boleh dibekukan buat sementara, bukannya dibatalkan terus. #tone: warm #lvl: 4 #ladder: pause_request #speak]
+* {band == 4} [Saya kena kerja di luar negara enam minggu. Boleh bekukan dulu tak keahlian saya? Sayang nak batal. #tone: warm #lvl: 4 #ladder: pause_request #speak]
 * [Batal. #tone: blunt #lvl: 1]
   Staf Gim: Batal? Ada caj RM100 untuk itu. Anda pasti? #explain: pause_not_cancel
 -

@@ -10,7 +10,7 @@ Daniel: Wah, bergaya hari ni! Baju baru ke? #explain: banter
 * {band <= 2} [Terima kasih! Ya, baju baru. #tone: warm #lvl: 1 #ladder: take_compliment #speak]
 * {band <= 3} [Mana ada, biasa je! Tapi terima kasih. #tone: warm #lvl: 2 #ladder: take_compliment #speak]
 * {band >= 3} [Haha, terima kasih! Akhirnya saya belanja diri sendiri hujung minggu lepas. #tone: warm #lvl: 3 #ladder: take_compliment #speak]
-* {band == 4} [Terima kasih, baiknya awak! Saya terbeli masa jualan murah hujung minggu, jadi lega kalau nampak okey. #tone: warm #lvl: 4 #ladder: take_compliment #speak]
+* {band == 4} [Terima kasih! Hujung minggu tu ada jualan murah, tangan ni tak boleh tahan. #tone: warm #lvl: 4 #ladder: take_compliment #speak]
 * [Tak, baju ni buruk. Murah je. #tone: neutral #lvl: 1]
   Daniel: Eh, jangan cakap macam tu! Cantik apa. #explain: take_compliment
 -
@@ -78,7 +78,7 @@ Daniel masih senyum lebar.
 * {band <= 2} [Haha, saya kena! Jumpa pukul 12.30. #tone: warm #lvl: 1 #ladder: laugh_it_off #speak]
 * {band <= 3} [Haha, saya betul-betul kena tadi! Okey, jumpa di mamak pukul 12.30. #tone: warm #lvl: 2 #ladder: laugh_it_off #speak]
 * {band >= 3} [Haha, sekejap tadi saya betul-betul percaya! Tapi sebab awak belanja, saya nak pesan dua teh tarik. #tone: warm #lvl: 3 #ladder: laugh_it_off #speak]
-* {band == 4} [Okey, awak berjaya mengenakan saya, hebat. Tetapi selepas lakonan tadi, rasanya makan tengah hari memang patut awak tanggung. #tone: warm #lvl: 4 #ladder: laugh_it_off #speak]
+* {band == 4} [Ceh, kena juga saya! Dengan lakonan macam tu, awaklah belanja hari ni. #tone: warm #lvl: 4 #ladder: laugh_it_off #speak]
 * [Tak kelakar langsung. #tone: blunt #lvl: 1]
   ~ rel_daniel -= 1
   Daniel: Alah, maaflah. Jangan ambil hati.

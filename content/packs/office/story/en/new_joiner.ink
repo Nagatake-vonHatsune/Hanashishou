@@ -10,7 +10,7 @@ Farah: Hi... I'm Farah. I'm new.
 * {band <= 2} [Hi, Farah! I'm in Marketing. Welcome! #tone: warm #lvl: 1 #ladder: welcome_new #speak]
 * {band <= 3} [Hi, Farah, welcome! I work in Marketing. Let me know if you need anything. #tone: warm #lvl: 2 #ladder: welcome_new #speak]
 * {band >= 3} [Hi, Farah, welcome to the team! I'm in Marketing, right next to you, so just shout if you need anything. #tone: warm #lvl: 3 #ladder: welcome_new #speak]
-* {band == 4} [Welcome aboard, Farah! I'm in Marketing, just next to you, so don't hesitate to ask if anything's unclear. #tone: warm #lvl: 4 #ladder: welcome_new #speak #vocab: welcome aboard]
+* {band == 4} [Hi, Farah, welcome! First days are the worst. I'm right here, so ask me anything, even the silly questions. #tone: warm #lvl: 4 #ladder: welcome_new #speak #vocab: welcome aboard]
 * [Hi. #tone: blunt #lvl: 1]
   Farah: ...Hi. #explain: one_word_answers
 -
@@ -34,7 +34,7 @@ Farah: Thanks. The chairperson gave the welcome talk at orientation. She's... ve
   -> opened
 + {band >= 2} [She keeps everyone on their toes! So, what were you doing before you joined? #tone: warm #lvl: 3 #ladder: ask_follow_up #speak #vocab: on your toes]
   -> opened
-+ {band >= 3} [She certainly keeps us on our toes! So how are you finding it so far? And where were you before this? #tone: warm #lvl: 4 #ladder: ask_follow_up #speak #vocab: on your toes]
++ {band >= 3} [Sharp is one word for it! So where were you before this? #tone: warm #lvl: 4 #ladder: ask_follow_up #speak]
   -> opened
 
 = opened

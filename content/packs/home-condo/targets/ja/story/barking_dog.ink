@@ -65,7 +65,7 @@ VAR rel_lee = 0
 * {band <= 2} [とてもうれしそうでした！散歩のあとは静かでした。ありがとうございます。 #tone: warm #lvl: 1 #ladder: report_back #speak]
 * {band <= 3} [すごく喜んでいましたよ！午後はずっと静かでした。ペットシッターさんを頼んでくださって、ありがとうございます。 #tone: warm #lvl: 2 #ladder: report_back #speak]
 * {band >= 3} [とても楽しそうでした！午後はずいぶん静かだったので、効果があったみたいです。すぐに対応してくださって、ありがとうございます。 #tone: warm #lvl: 3 #ladder: report_back #speak]
-* {band == 4} [大はしゃぎでしたよ。午後は見違えるほど静かで、ペットシッターさんの効果は大きかったと思います。早速ご対応いただき、本当にありがとうございました。 #tone: warm #lvl: 4 #ladder: report_back #speak]
+* {band == 4} [もう大はしゃぎでした！午後はずっと静かで、逆にちょっとさびしかったくらいです。 #tone: warm #lvl: 4 #ladder: report_back #speak]
 -
 次の約束のメッセージを送りましょう。言葉を順番に並べてください。 #game: sentence_builder:dog_next_front
 高橋：じゃあ、また来週の水曜日に！モチもありがとうって言ってます。🐶

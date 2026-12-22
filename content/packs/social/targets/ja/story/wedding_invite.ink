@@ -10,7 +10,7 @@ VAR rel_aisyah = 0
 * {band <= 2} [うん！でも、11時は行けない。研修があるの。夜は行けるよ。 #tone: warm #lvl: 1 #ladder: rsvp_partial #speak]
 * {band <= 3} [もちろん！でも、5時まで研修があるから、二次会だけでもいい？ #tone: warm #lvl: 2 #ladder: rsvp_partial #speak]
 * {band >= 3} [絶対行くよ！ただ、5時まで研修が入っていて、披露宴は無理なんだけど、二次会には行けるよ。それでもいい？ #tone: warm #lvl: 3 #ladder: rsvp_partial #speak]
-* {band == 4} [何があっても行くよ！ただ、あいにく5時まで研修があって、挙式と披露宴は欠席させてもらうことになるんだけど、二次会には必ず行くね。 #tone: warm #lvl: 4 #ladder: rsvp_partial #speak]
+* {band == 4} [行くに決まってるじゃん！昼は研修でどうしても無理なんだけど、二次会はいちばんに着くから。 #tone: warm #lvl: 4 #ladder: rsvp_partial #speak]
 * [無理。忙しい。 #tone: blunt #lvl: 1]
   ~ rel_aisyah -= 1
   美咲：えっ…二次会もだめ？ #explain: yes_with_condition_tip

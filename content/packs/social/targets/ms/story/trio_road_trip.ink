@@ -62,7 +62,7 @@ Ejen sewa: Ini kuncinya. Polisi minyak penuh ke penuh, dan kereta perlu dipulang
   -> clear
 + {band >= 2} [Maaf, boleh terangkan "penuh ke penuh"? Maksudnya kami pulangkan kereta dengan tangki penuh? #tone: warm #lvl: 3 #ladder: check_policy #speak]
   -> clear
-+ {band >= 3} [Maaf, untuk kepastian tentang "penuh ke penuh": tangki penuh sekarang, kami pulangkan dalam keadaan penuh, dan jika tidak, akan dikenakan caj? #tone: warm #lvl: 4 #ladder: check_policy #speak #vocab: dikenakan caj]
++ {band >= 3} [Maksudnya ambil penuh, pulang pun penuh. Kalau tak, kena caj, betul? #tone: warm #lvl: 4 #ladder: check_policy #speak #vocab: dikenakan caj]
   -> clear
 
 = clear

@@ -16,7 +16,7 @@ VAR rel_lim = 0
   ~ rel_lim += 1
 * {band >= 3} [早めるメリットはよくわかるのですが、テストが気になります。まだ半分しか終わっていないので。 #tone: warm #lvl: 3 #ladder: raise_concern #speak #vocab: 半分]
   ~ rel_lim += 1
-* {band == 4} [早くリリースすれば売上につながるというのは、おっしゃるとおりだと思います。ただ、懸念はテストです。まだ半分しか終わっておらず、リリース後に不具合が出ると、かえってコストがかかるかと。 #tone: warm #lvl: 4 #ladder: raise_concern #speak #vocab: 懸念]
+* {band == 4} [売上の面ではいいと思います。気になるのはテストです。まだ半分なので、不具合が出てからだと、かえって高くつきます。 #tone: warm #lvl: 4 #ladder: raise_concern #speak #vocab: 懸念]
   ~ rel_lim += 1
 * [無理です。 #tone: blunt #lvl: 1]
   ~ rel_lim -= 1
@@ -75,7 +75,7 @@ VAR rel_lim = 0
 * {band <= 2} [社内は3月1日です。一般公開は3月15日です。 #tone: neutral #lvl: 1 #ladder: summarise_actions #speak]
 * {band <= 3} [社内向けは3月1日、一般公開は3月15日に決まりました。 #tone: warm #lvl: 2 #ladder: summarise_actions #speak]
 * {band >= 3} [簡単にまとめると、3月1日に社内で先行リリース、3月15日に一般公開です。林課長から、マーケティングへの連絡をお願いしたいとのことでした。 #tone: warm #lvl: 3 #ladder: summarise_actions #speak]
-* {band == 4} [結論から申しますと、3月1日に社内向けの先行リリース、テスト完了後の3月15日に一般公開となりました。佐々木さんには、マーケティングへの共有をお願いしたいとのことです。 #tone: warm #lvl: 4 #ladder: summarise_actions #speak #vocab: 共有]
+* {band == 4} [社内が3月1日、一般公開は15日、テスト後です。佐々木さんは、マーケへの連絡だけお願いします。 #tone: warm #lvl: 4 #ladder: summarise_actions #speak #vocab: 共有]
 -
 佐々木：助かります！すぐマーケティングに伝えますね。
 最後に、会議で使う言葉を確かめましょう。 #game: vocab_quiz:meeting_words

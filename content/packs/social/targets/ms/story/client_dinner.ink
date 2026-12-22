@@ -31,7 +31,7 @@ Puan Tan: Well-done. Saya cakap medium-rare, dengan sangat jelas. Panggil dia. T
   -> fixed
 + {band >= 2} [Maaf mengganggu. Rasanya ada salah faham: yang ini well-done, sedangkan dia pesan medium-rare. Boleh tukar? #tone: warm #lvl: 3 #ladder: raise_order #speak]
   -> fixed
-+ {band >= 3} [Maaf menyusahkan, encik. Nampaknya stik ini dimasak well-done, sedangkan dia memesan medium-rare. Bolehkah ia dimasak semula? #tone: warm #lvl: 4 #ladder: raise_order #speak #vocab: dimasak semula]
++ {band >= 3} [Encik, sekejap. Stik ni dah well-done, tadi dia minta medium-rare. Boleh buat yang baru? #tone: warm #lvl: 4 #ladder: raise_order #speak #vocab: dimasak semula]
   -> fixed
 
 = fixed
@@ -62,7 +62,7 @@ Puan Tan potong stik itu. Sempurna. Dia angguk sekali: pujian tertinggi.
 * {band <= 2} [Terima kasih banyak. Sekarang sempurna. #tone: warm #lvl: 1 #ladder: thank_waiter #speak]
 * {band <= 3} [Terima kasih sebab tukar dengan cepat. Sekarang sempurna. #tone: warm #lvl: 2 #ladder: thank_waiter #speak]
 * {band >= 3} [Terima kasih banyak kerana menyelesaikannya dengan cepat; masakannya tepat sekali. Malam dia jadi gembira semula. #tone: warm #lvl: 3 #ladder: thank_waiter #speak #vocab: menyelesaikan]
-* {band == 4} [Terima kasih kerana menanganinya dengan pantas dan penuh budi bahasa; masakannya memang tepat. Ia telah menyelamatkan malam kami. #tone: warm #lvl: 4 #ladder: thank_waiter #speak #vocab: budi bahasa]
+* {band == 4} [Terima kasih, encik. Tepat sekali. Selamat makan malam kami! #tone: warm #lvl: 4 #ladder: thank_waiter #speak #vocab: budi bahasa]
 -
 Ucap terima kasih sekali lagi, dengan ringkas. Bina ayat perkataan demi perkataan. #game: sentence_builder:restaurant_thanks_front
 {rel_chair >= 1: Puan Tan: Awak uruskan dengan baik. Ingatkan saya untuk bawa awak ke setiap restoran.|Puan Tan: Lain kali, biar saya uruskan.}

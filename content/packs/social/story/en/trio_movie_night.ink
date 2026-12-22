@@ -54,7 +54,7 @@ Box office: Sorry, there's no row with four together near the middle. Row K has 
 * {band <= 2} [Row K, please. We want to sit together. #tone: warm #lvl: 1 #ladder: choose_seats #speak]
 * {band <= 3} [Row K is fine, thanks. We'd like to sit together. #tone: warm #lvl: 2 #ladder: choose_seats #speak]
 * {band >= 3} [We'll take row K, thanks. Sitting together matters more than the view. #tone: warm #lvl: 3 #ladder: choose_seats #speak #vocab: matter]
-* {band == 4} [Row K would be great, thanks; being together's more important to us than the perfect view. #tone: warm #lvl: 4 #ladder: choose_seats #speak]
+* {band == 4} [Row K, then. We'd rather sit together than see well. #tone: warm #lvl: 4 #ladder: choose_seats #speak]
 -
 -> row_check
 

@@ -15,7 +15,7 @@ Pengerusi: Jadi? Cakap dengan tepat. Aku tak ada masa untuk pujian yang kabur. #
   ~ rel_chair += 1
 * {band >= 3} [Struktur ucapan puan sangat baik, dan pembukaannya kuat. Satu perkara: puan bercakap agak laju, jadi kalau lebih perlahan, orang lebih mudah mengikut. #tone: warm #lvl: 3 #ladder: give_feedback #speak #vocab: struktur]
   ~ rel_chair += 1
-* {band == 4} [Hujah puan yang paling kuat pernah saya dengar, terutamanya pembukaannya. Jika boleh saya beri satu cadangan, perlahankan sedikit dan berhenti seketika selepas isi penting, supaya pendengar sempat menghadamnya. #tone: warm #lvl: 4 #ladder: give_feedback #speak #vocab: menghadam]
+* {band == 4} [Pembukaannya kuat, puan. Satu saja: berhenti sekejap lepas isi penting, baru orang sempat hadam. #tone: warm #lvl: 4 #ladder: give_feedback #speak #vocab: menghadam]
   ~ rel_chair += 1
 * [Sempurna! #tone: neutral #lvl: 1]
   Pengerusi: Tiada apa yang sempurna. Kau cuma mengampu. Cuba lagi, betul-betul. #explain: empty_praise
@@ -77,7 +77,7 @@ Pengerusi: Aku berhenti sekejap. Dua kali. ...Berjaya. Jangan bangga sangat.
   ~ rel_chair += 1
 * {band >= 3} [Sangat cemerlang. Jeda selepas isi utama puan sangat berkesan. #tone: warm #lvl: 3 #ladder: praise_specific #speak]
   ~ rel_chair += 1
-* {band == 4} [Sungguh mengagumkan. Jeda selepas isi utama membuatkan mesejnya sampai; seluruh dewan bersama puan. #tone: warm #lvl: 4 #ladder: praise_specific #speak]
+* {band == 4} [Masa puan berhenti tu, satu dewan tak bergerak. Saya pun lupa nak bernafas. #tone: warm #lvl: 4 #ladder: praise_specific #speak]
   ~ rel_chair += 1
 -
 {rel_chair >= 2: Pengerusi: ...Terima kasih. Sungguh. Nasihat kau berguna. Aku jarang cakap begini, jadi ingat.|Pengerusi: Hmm. Terima kasih.}

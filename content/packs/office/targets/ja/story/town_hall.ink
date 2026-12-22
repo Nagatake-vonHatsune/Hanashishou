@@ -10,7 +10,7 @@ VAR rel_chair = 0
 * {band <= 2} [おはようございます。在宅勤務について、質問があります。 #tone: neutral #lvl: 1 #ladder: ask_chair #speak]
 * {band <= 3} [おはようございます。マーケティング部の者です。リモートワークの制度について伺ってもよろしいですか。 #tone: warm #lvl: 2 #ladder: ask_chair #speak]
 * {band >= 3} [おはようございます。マーケティング部の者です。新しいリモートワーク制度について、もう少し詳しくお聞かせいただけますか。 #tone: warm #lvl: 3 #ladder: ask_chair #speak]
-* {band == 4} [会長、ご説明ありがとうございました。マーケティング部の者でございます。リモートワーク制度につきまして、もう少し詳しくお伺いできればと存じます。 #tone: warm #lvl: 4 #ladder: ask_chair #speak]
+* {band == 4} [ご説明ありがとうございました。マーケティング部のリーです。リモートワークは、どの部署から始まるのでしょうか。 #tone: warm #lvl: 4 #ladder: ask_chair #speak]
 * [在宅勤務はどうなるんですか。 #tone: blunt #lvl: 1]
   ~ rel_chair -= 1
   会長：まず、あなたはどなた？ #explain: town_hall_questions
@@ -34,7 +34,7 @@ VAR rel_chair = 0
   -> answered
 + {band >= 2} [失礼しました。具体的には、いつから始まるのか、そして全部署が対象なのか一部なのか、という点です。 #tone: warm #lvl: 3 #ladder: narrow_question #speak]
   -> answered
-+ {band >= 3} [ごもっともです。では二点に絞らせていただきます。開始時期と、全社一律での導入か一部の部署のみか、という点でございます。 #tone: warm #lvl: 4 #ladder: narrow_question #speak #vocab: 一律]
++ {band >= 3} [二つです。いつから始まるのか。そして、全部署なのか、一部だけなのか。 #tone: warm #lvl: 4 #ladder: narrow_question #speak #vocab: 一律]
   -> answered
 
 = answered
