@@ -57,7 +57,7 @@ export function ChatItem({ item, onNotepadCheck, onOpenerAnswer, awaiting = fals
     }
     case 'narration':
       return (
-        <div class="narration">
+        <div class={`narration${awaiting ? ' awaiting' : ''}`}>
           <p><Furi text={item.text} /></p>
           {item.explain && help.explainers && <Explainer k={item.explain} />}
         </div>

@@ -55,6 +55,14 @@ The goal is fast adaptation. Students should learn to recognise conversational p
 - Browse: Setting, then Chapter, then Episode, with completion markers.
 - **Random picker:** picks an unplayed or least-recently-played scene. Optional filters: setting, length, and difficulty band.
 
+## 4.4 Clear instructions and the gentle nudge (Sam's request of 22 December 2026)
+
+Sam: "clearer notation that they are to pick", "the student should be guided on what to read and then act clearer", and "a way to blink or highlight the next step or surface a tooltip if the student is taking too long once in a while".
+
+- **Action line:** every exercise opens with one bold line that says what to do ("Read the sentence, then tap what fits the gap."), in the interface language, above the question. `<ActionLine kind="..." />` in `src/nudge/ActionLine.tsx`; strings `action.*`. A new exercise starts with one.
+- **The path of a turn:** in a scene the step guide shows 1 Scene, 2 Their line, 3 Your turn, with the current step marked (Instructions Full and Standard; Minimal leaves it out). The line or narration to read now is outlined, and at a reply the instruction names the person: "Read what {who} said (outlined), then tap the reply you would say." `src/nodes/Guide.tsx`, `readNow` in `src/nodes/Interaction.tsx`.
+- **Gentle nudge:** when a student has paused for a long time, the next step gets an outline (three slow pulses; still with reduced motion) and a short tip. It waits 20 seconds without a tap, key or scroll, longer where there is more to read (a tenth of a second for each character past 120), 60 seconds at most; then none for 2 minutes, or for 10 after the student closes one with ✕ or Escape. It outlines where to act (all the choices, the tiles, Check, Next), never the right answer. Focus never moves; a live region reads the tip. None in timed tests, with the conversation timer on, while speaking, in class view or a step of a class lesson (the teacher sets the pace), or in pair mode; a screen can ask for quiet with `data-no-nudge`. Settings → "Tip after a long pause" switches it off. `src/nudge/nudge.ts` is the same file as Kata-Kata's `src/core/nudge.ts` (change both together); what it points at is in `src/nudge/steps.ts`. Tests: `tests/unit/nudge.test.ts`, `tests/e2e/nudge.mjs`.
+
 # 5. Scene building blocks
 
 Every scene is assembled from these node types. Each is implemented as a separate UI component.

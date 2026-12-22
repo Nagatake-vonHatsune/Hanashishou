@@ -9,6 +9,7 @@ import { say, stopAll } from '../app/say';
 import { loadBuyTime } from '../content/loader';
 import { currentTarget, update } from '../store';
 import { BilingualText } from '../nodes/BilingualText';
+import { ActionLine } from '../nudge/ActionLine';
 import type { SpeakRating } from '../level';
 import type { BuyTimePhrase } from '../content/types';
 import { DEFAULT_TIMER, TALK_TIMERS, txIn, type RoundMode } from './logic';
@@ -112,6 +113,7 @@ export function TalkRun({ pack, meta, card, mode }: { pack: TalkPack; meta: Focu
       <span class={`focus-band b${card.band}`}>{bandLabel(card.band)}</span>
 
       <section class="card" data-testid="talk-card">
+        {step === 'prepare' && <ActionLine kind="start" />}
         <h2 class="card-kicker">❓ {t('focus.talk.questions')}</h2>
         <ol class="focus-questions" lang={currentTarget()}>
           {card.questions.map((q) => <li key={q}>{q}</li>)}
@@ -174,7 +176,7 @@ export function TalkRun({ pack, meta, card, mode }: { pack: TalkPack; meta: Focu
 
       {step === 'rate' && (
         <section class="card" data-testid="talk-rate">
-          <p>{t('speak.howDidItGo')}</p>
+          <ActionLine kind="rate" />
           <div class="row rate" role="group" aria-label={t('speak.howDidItGo')}>
             <button type="button" class="btn" onClick={() => rate('smooth')} data-testid="talk-rate-smooth">😀 {t('speak.smooth')}</button>
             <button type="button" class="btn" onClick={() => rate('hesitated')}>😅 {t('speak.hesitated')}</button>

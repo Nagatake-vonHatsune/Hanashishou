@@ -28,6 +28,7 @@ import { TEXT_SCALE } from './options';
 import { loadProfile, update } from '../store';
 import { loadVoices } from '../speech';
 import { t } from '../i18n';
+import { watchForPauses } from '../nudge/steps';
 import { ClassLessonScreen, loadClassPlace } from '../screens/ClassLesson';
 
 export function App() {
@@ -80,6 +81,9 @@ export function App() {
     root.style.fontSize = `${TEXT_SCALE[textSize] * 100}%`;
     root.dataset.contrast = contrast ?? 'normal';
   }, [uiLang, theme, textSize, contrast]);
+
+  // The gentle nudge: one clock for the whole app (src/nudge).
+  useEffect(() => (ready ? watchForPauses() : undefined), [ready]);
 
   // A new screen starts at its top (Home after the first-run check used to open scrolled to the bottom).
   const firstRunDone = profile.settings.firstRunDone;

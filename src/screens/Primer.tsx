@@ -10,6 +10,7 @@ import { currentTarget } from '../store';
 import { say, sayAll, stopAll } from '../app/say';
 import { tx, txIn } from '../focus/logic';
 import { BilingualText } from '../nodes/BilingualText';
+import { ActionLine } from '../nudge/ActionLine';
 import { FocusHeader, toggleSupport, useFocusView, useWakeLock, ViewToggle } from '../focus/ui';
 import { useFocusKeyListener, useFocusKeys } from '../focus/keys';
 import { GrammarTask } from '../focus/GrammarItem';
@@ -157,7 +158,10 @@ function ChapterRun({ ch, number, nextId }: { ch: PrimerChapterOut; number: numb
       </nav>
       <section class="primer-body" aria-labelledby="primer-step-title">
         <h2 id="primer-step-title">{t(`primer.step.${current}`)}</h2>
-        <p class="muted small">{t(`primer.step.${current}.how`)}</p>
+        {/* Reading steps: their own line is what to do. Practice and Your turn have the task's line below. */}
+        {current === 'phrases' || current === 'patterns' || current === 'dialogue'
+          ? <ActionLine kind="read" text={t(`primer.step.${current}.how`)} />
+          : <p class="muted small">{t(`primer.step.${current}.how`)}</p>}
         {current === 'phrases' && <Phrases ch={ch} />}
         {current === 'patterns' && <Patterns ch={ch} />}
         {current === 'dialogue' && <Dialogue ch={ch} />}
@@ -275,12 +279,12 @@ function Talk({ ch }: { ch: PrimerChapterOut }) {
   const [rating, setRating] = useState<number | null>(null);
   return (
     <div class="card primer-talk" data-testid="primer-talk">
+      <ActionLine kind="say" />
       <BilingualText value={tx(ch.talk.task, profile.settings.supportLang)} />
       <p class="card-kicker">{t('primer.talk.phrases')}</p>
       <ul class="chips primer-useful">
         {ch.talk.phrases.map((p) => <li key={p} class="chip" lang="en">{p}</li>)}
       </ul>
-      <p class="muted small">{t('focus.say.how')}</p>
       {rating === null ? (
         <div class="quiz-options">
           {SAY_RATINGS.map((r) => (

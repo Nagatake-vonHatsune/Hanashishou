@@ -14,6 +14,7 @@ import {
   START_LEVEL, stopSkill, warmupStart, type CheckLength, type CheckState, type LevelIndex,
 } from '../levelcheck';
 import { CEFR_LEVELS, CHECK_SKILLS, type Band, type CheckItem, type WarmupWord } from '../content/types';
+import { ActionLine } from '../nudge/ActionLine';
 import { FeedbackSheet, feedbackContext } from '../feedback/FeedbackSheet';
 
 export function LevelCheck({ resultId }: { resultId?: string }) {
@@ -153,7 +154,7 @@ function CheckRun() {
           {startNote.fakes > 0 && <span class="muted small"> {t('lc.warmup.fakes', { n: startNote.fakes })}</span>}
         </p>
       )}
-      {item.kind !== 'order' && <p class="muted small">{t(`lc.skill.${skill}.hint`)}</p>}
+      {item.kind === 'order' ? <ActionLine kind="build" button="lc.order.done" /> : <ActionLine kind="pick" text={t(`lc.skill.${skill}.hint`)} />}
       <div class="lc-question" lang={target} data-testid="lc-question" data-level={item.level}>
         {item.passage && <div class="lc-passage">{item.passage}</div>}
         {item.who && <div class="lc-who">{item.who}</div>}

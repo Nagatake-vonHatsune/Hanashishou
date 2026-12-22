@@ -11,6 +11,7 @@ import { t } from '../i18n';
 import { say, stopAll } from '../app/say';
 import { currentTarget, update } from '../store';
 import { BilingualText } from '../nodes/BilingualText';
+import { ActionLine } from '../nudge/ActionLine';
 import type { SpeakRating } from '../level';
 import { DEFAULT_TIMER, TALK_TIMERS, tx, txIn } from './logic';
 import { exitCheck, flatten, isItem, lessonItems, notRight, reorderPractice, stageStarts } from './lesson';
@@ -152,6 +153,7 @@ function Talk({ step, review, onRate, onDone }: { step: TalkStep; review?: boole
         <span class={`focus-band b${step.band}`}>{cefr(step.band)}</span>
         <span class="card-kicker">🗣️ {t('lesson.talk')}</span>
       </div>
+      {phase === 'prepare' && <ActionLine kind="start" />}
       <BilingualText value={tx(step.task, sl)} />
       <ol class="focus-questions" lang={currentTarget()}>{step.questions.map((q) => <li key={q}>{q}</li>)}</ol>
       {(phase === 'prepare' || phase === 'speaking') && (
@@ -183,7 +185,7 @@ function Talk({ step, review, onRate, onDone }: { step: TalkStep; review?: boole
       )}
       {phase === 'rate' && (
         <div data-testid="lesson-talk-rate">
-          <p>{t('speak.howDidItGo')}</p>
+          <ActionLine kind="rate" />
           <div class="row rate" role="group" aria-label={t('speak.howDidItGo')}>
             <button type="button" class="btn" onClick={() => rate('smooth')} data-testid="lesson-talk-smooth"><span class="focus-key">1</span> 😀 {t('speak.smooth')}</button>
             <button type="button" class="btn" onClick={() => rate('hesitated')}><span class="focus-key">2</span> 😅 {t('speak.hesitated')}</button>

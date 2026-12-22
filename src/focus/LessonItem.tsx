@@ -11,6 +11,7 @@ import { t } from '../i18n';
 import { say } from '../app/say';
 import { useProfile } from '../app/hooks';
 import { BilingualText } from '../nodes/BilingualText';
+import { ActionLine } from '../nudge/ActionLine';
 import { tx } from './logic';
 import { choiceScore, notRight, SPOT_VALUES, type SpotRating } from './lesson';
 import { useFocusKeys } from './keys';
@@ -134,6 +135,7 @@ function Choice({ item, onDone, review }: LessonItemProps) {
   const right = item.options.filter((o, i) => (o.verdict === 'correct') === sel.includes(i)).length;
   return (
     <>
+      <ActionLine kind="many" />
       {item.prompt && <p class="lesson-prompt" lang={currentTarget()}>{item.prompt}</p>}
       <p class="muted small">{t('lesson.choice.how')}</p>
       <div class="quiz-options" lang={currentTarget()} role="group">
@@ -185,7 +187,8 @@ function Pair({ item, onDone, review }: LessonItemProps) {
   });
   return (
     <>
-      <p class="lesson-prompt">{item.prompt ? <span lang={currentTarget()}>{item.prompt}</span> : t('lesson.pair.how')}</p>
+      <ActionLine kind="pair" />
+      {item.prompt && <p class="lesson-prompt" lang={currentTarget()}>{item.prompt}</p>}
       <div class="quiz-options lesson-pair" lang={currentTarget()}>
         {order.map((i, n) => {
           const o = item.options[i];
@@ -232,9 +235,9 @@ function Spot({ item, onDone, review }: LessonItemProps) {
   });
   return (
     <>
+      <ActionLine kind="spot" text={t(blunt ? 'lesson.spot.howBlunt' : 'lesson.spot.how')} />
       {item.prompt && <p class="muted" lang={currentTarget()}>{item.prompt}</p>}
       <p class={`lesson-spot-sentence${blunt ? ' blunt' : ''}`} lang={currentTarget()} data-testid="lesson-spot-sentence">{wrong?.text}</p>
-      <p class="lesson-say-aloud">🗣️ {t(blunt ? 'lesson.spot.howBlunt' : 'lesson.spot.how')}</p>
       {!shown ? (
         <button type="button" class="btn primary" onClick={() => setShown(true)} data-testid="lesson-show">👁 {t('lesson.spot.show')}</button>
       ) : (
@@ -288,7 +291,7 @@ function Slip({ item, onDone, review }: LessonItemProps) {
   const lastTap = taps[taps.length - 1];
   return (
     <>
-      <p class="muted small">{t(slipKey('lesson.slip.how'))}</p>
+      <ActionLine kind="find" text={t(slipKey('lesson.slip.how'))} />
       <ol class="lesson-lines" lang={currentTarget()}>
         {item.options.map((o, i) => {
           const isWrong = i === wrongAt;

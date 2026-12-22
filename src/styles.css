@@ -568,6 +568,49 @@ ruby rt { font-size: 0.55em; font-weight: 400; color: var(--muted); } ruby { rub
 .guide-sit { font-size: 0.85rem; color: var(--muted); }
 .guide-more { font-size: 0.85rem; background: var(--accent-soft); border-radius: 8px; padding: 6px 8px; margin-top: 4px !important; }
 .guide-minimal { padding: 4px 8px; }
+/* The path of a turn: 1 scene, 2 their line, 3 your turn. */
+.guide-path { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 2px 12px; font-size: 0.8rem; color: var(--muted); }
+.guide-path li { display: flex; align-items: center; gap: 4px; }
+.guide-path li + li::before { content: '›'; margin-right: 8px; }
+.guide-path .now { color: var(--text); font-weight: 700; }
+.guide-n { display: inline-grid; place-items: center; min-width: 1.35em; height: 1.35em; border-radius: 1em; border: 1px solid currentColor; font-size: 0.85em; line-height: 1; }
+.guide-path .now .guide-n { background: var(--text); color: var(--surface); border-color: var(--text); }
+.guide-quiet .guide-do { font-size: 0.85rem; }
+/* A phone held sideways: the path and the instruction share the line, and only the current step has its name. */
+@media (orientation: landscape) and (max-height: 519px) {
+  .guide-path { flex-wrap: nowrap; }
+  .guide-path li:not(.now) { font-size: 0; gap: 0; }
+  .guide-path li:not(.now) .guide-n { font-size: 0.7rem; }
+  .guide-path li + li::before { font-size: 0.8rem; margin-right: 6px; }
+  .guide { flex-direction: row; flex-wrap: wrap; align-items: center; column-gap: 10px; }
+  .guide-row { flex: 1; min-width: 60%; }
+  .guide-more { flex-basis: 100%; }
+}
+
+/* ---------- action line and gentle nudge (src/nudge) ---------- */
+.action-line { margin: 0; font-weight: 700; }
+/* In a scene the step guide already says it. */
+.action-bar > .game .action-line { display: none; }
+/* The nudge: a soft outline on the next step and a short tip. Three slow pulses (under five seconds, far below three
+   flashes a second), then the outline stays still; with reduced motion it never pulses. */
+.nudge-target { outline: 3px solid var(--accent); outline-offset: 5px; border-radius: 14px; animation: nudge-pulse 1.4s ease-in-out 3; }
+@keyframes nudge-pulse {
+  0%, 100% { box-shadow: 0 0 0 5px transparent; }
+  50% { box-shadow: 0 0 0 11px color-mix(in srgb, var(--accent) 45%, transparent); }
+}
+/* The action bar scrolls, and would cut an outline drawn outside its edges. */
+.action-bar .nudge-target { outline-offset: 2px; }
+.nudge-tip {
+  position: fixed; left: 50%; transform: translateX(-50%); z-index: 25; width: max-content; max-width: min(440px, calc(100% - 24px));
+  display: flex; align-items: center; gap: 8px; padding: 6px 6px 6px 14px; border-radius: 14px; background: var(--text); color: var(--surface); box-shadow: var(--shadow);
+}
+.nudge-tip[hidden] { display: none; }
+.nudge-tip[data-side='top'] { top: calc(64px + env(safe-area-inset-top)); }
+.nudge-close { flex: none; min-width: 44px; min-height: 44px; border: 0; border-radius: 10px; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.nudge-close:focus-visible { outline: 2px solid currentColor; outline-offset: -4px; }
+.nudge-live { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) { .nudge-target { animation: none; } }
+@media print { .nudge-tip, .nudge-live { display: none; } }
 
 /* Why it was wrong, and the short practice branch */
 .quiz-why { display: flex; flex-direction: column; gap: 6px; }
@@ -711,6 +754,8 @@ ruby rt { font-size: 0.55em; font-weight: 400; color: var(--muted); } ruby { rub
 }
 
 /* the line(s) waiting for an answer: outlined, so the question stands out from the rest of the conversation */
+/* ... and, while Continue waits, the line or narration to read now */
+.narration.awaiting { outline: 2px solid color-mix(in srgb, var(--accent) 45%, transparent); outline-offset: 2px; border-radius: 10px; }
 .msg.awaiting .bubble { border-color: var(--accent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 35%, transparent), var(--shadow); }
 
 /* ---------- Focus packs (集中練習) ---------- */
@@ -939,7 +984,6 @@ mark.focus-sound { font-weight: 700; }
 .lesson-fix, .lesson-fixed { margin: 2px 0; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .lesson-fixed { font-weight: 600; }
 .lesson-spot-sentence { font-size: 1.15rem; margin: 0; padding: 8px 12px; border-radius: 12px; border: 2px dashed var(--miss); }
-.lesson-say-aloud { margin: 0; font-weight: 700; }
 .lesson-lines { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
 .lesson-line { width: 100%; text-align: left; font: inherit; min-height: 44px; padding: 8px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--text); cursor: pointer; }
 .lesson-line.fine { color: var(--muted); border-style: dashed; }
