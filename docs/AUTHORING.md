@@ -144,7 +144,8 @@ The opener shows only when the episode starts at its first scene (not on resume 
   outside the scenes (Focus packs, lessons, emails, talk cards, the Level Check, the word deck, ladders, warm-ups, and the
   Japanese quoted in English and Malay notes) to `content/targets/ja/furigana.json`; `src/app/readings.tsx` draws them
   on every screen, so a new screen needs nothing. Correct a wrong reading in `OVERRIDES` or `COUNTERS` in the script,
-  never in the JSON. New Japanese content in a new file: add the file to `jaFiles` in `scripts/ja-texts.mjs`.
+  never in the JSON. The one exception is the five Japanese trouble-spot packs (`ja-forms`, `ja-pairs`, `ja-counters`,
+  `ja-giving`, `ja-sounds`): their readings are written by hand and the script keeps them. New Japanese content in a new file: add the file to `jaFiles` in `scripts/ja-texts.mjs`.
   The readings come from a tool and were read through once by Claude; they are drafts for native review.
 - The build checks that each opener belongs to an episode, has a kind, text and a check with three or four different
   options, and warns when only some of a pack's episodes have one.
@@ -377,6 +378,15 @@ since/for/ago, yet/already, ever and been/gone, with have been doing and had don
 `tenses` and `prepositions`: reuse none of those packs' sentences, and point the rule notes at why the slip happens for
 a Japanese speaker (no articles, no plural marking, no countable/uncountable split, one particle に for in/on/at,
 and 〜しています covering both is doing and has done).
+
+**Trouble spots in Malay and Japanese** (Sam, 22 Dec 2026): `content/focus/targets/<lang>/` packs with `group: "trouble"`, at the
+same size (45 items or more, 15 or more per band, six or more per topic; `tests/unit/focus-targets.test.ts`). The notes fit
+who is learning: Japanese packs explain in English and Malay why a Malay speaker slips (verbs that change, を or が, に or
+から, 二つ or 二人), Malay packs in English and Japanese why a Japanese speaker does (one ん for -n, -ng and -m, the
+person as subject in 財布を盗まれた, the linking word at the end). Aim for one clear right answer: a sentence that is only less
+usual (三個のお弁当を買う, 工事は進めております) is not a wrong one, so change the sentence until the slip is a slip. Write
+Japanese sentences to fix, build or say with spaces between the tiles; the app shows them without. Malay below B1 belongs in
+Kata-Kata: link to it (`KATAKATA_SILAP` in `src/primer/katakata.ts`).
 
 The `sounds` pack (L, R and TH; `practice: true`) uses `listen` and `say` items and the device voice only: no audio files.
 A practice pack saves tries and Redo my mistakes but sends no level signal, and its pack card and rounds say so. Pick

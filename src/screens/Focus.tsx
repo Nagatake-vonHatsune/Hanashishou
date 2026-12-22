@@ -4,7 +4,8 @@
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { loadFocusIndex, loadFocusLesson, loadFocusPack } from '../content/loader';
-import { cl, t } from '../i18n';
+import { cl, t, tTarget } from '../i18n';
+import { KATAKATA_SILAP, katakataSilapUrl } from '../primer/katakata';
 import { currentTarget } from '../store';
 import { pickRound, txIn, type RoundMode } from '../focus/logic';
 import { unitRecord } from '../focus/record';
@@ -96,15 +97,34 @@ function FocusHome({ index }: { index: FocusIndex }) {
         if (!ps.length) return null;
         return (
           <section key={g} class="focus-pack-group" data-testid={`pack-group-${g}`}>
-            <h2 class="card-kicker">{t(`focus.group.${g}`)}</h2>
-            <p class="muted small">{t(`focus.group.${g}.intro`)}</p>
+            <h2 class="card-kicker">{tTarget(`focus.group.${g}`)}</h2>
+            <p class="muted small">{tTarget(`focus.group.${g}.intro`)}</p>
             <div class="focus-packs">
               {ps.map((p) => <PackCard key={p.id} p={p} />)}
             </div>
+            {g === 'trouble' && currentTarget() === 'ms' && <KatakataSilap />}
           </section>
         );
       })}
       <p class="footnote muted">{t('focus.privacy')}</p>
+    </div>
+  );
+}
+
+/** Malay's beginner trouble spots are in Kata-Kata (Jangan Silap!, A1 to A2): links to its packs, one line each. */
+function KatakataSilap() {
+  const ui = useProfile().settings.uiLang;
+  return (
+    <div class="card" data-testid="focus-silap">
+      <h3>{t('focus.silap.title')}</h3>
+      <p class="muted small">{t('focus.silap.intro')}</p>
+      <ul class="focus-silap">
+        {KATAKATA_SILAP.map((s) => (
+          <li key={s.id}>
+            <a href={katakataSilapUrl(s.id)} rel="noopener"><span lang="ms">{s.title}</span></a> <span class="muted small">{txIn(s.about, ui)}</span>
+          </li>
+        ))}
+      </ul>
     </div>
   );
 }

@@ -59,8 +59,8 @@ const SCREENS = [
 ];
 
 // Screens only learners of Japanese or Malay see.
-const JA_SCREENS = [['primer', '#/primer'], ['primer-chapter', '#/primer/ja-food'], ['kana-set', '#/kana/h1'], ['kanji-set', '#/kana/j2'], ['class', '#/class']];
-const MS_SCREENS = [['primer', '#/primer'], ['class', '#/class']];
+const JA_SCREENS = [['primer', '#/primer'], ['primer-chapter', '#/primer/ja-food'], ['kana-set', '#/kana/h1'], ['kanji-set', '#/kana/j2'], ['class', '#/class'], ['focus', '#/focus'], ['sounds', '#/focus/ja-sounds?mode=2']];
+const MS_SCREENS = [['primer', '#/primer'], ['class', '#/class'], ['focus', '#/focus']];
 
 const CONFIGS = [];
 for (const scheme of ['light', 'dark']) for (const theme of ['lion', 'teal', 'neon', 'flame']) CONFIGS.push({ scheme, theme, uiLang: 'en', contrast: 'normal' });

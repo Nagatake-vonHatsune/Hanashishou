@@ -1,0 +1,2171 @@
+{
+  "id": "ms-passive",
+  "kind": "grammar",
+  "icon": "🔄",
+  "order": 7,
+  "group": "trouble",
+  "title": {
+    "en": "The passive: dihantar, kami hantar",
+    "ja": "受け身：dihantar・kami hantar",
+    "ja_en": "Passive: dihantar, kami hantar",
+    "ms": "Ayat pasif: dihantar, kami hantar"
+  },
+  "summary": {
+    "en": "di- with others, kami hantar with yourself, and what to do where Japanese says 〜られる. Malay uses the passive more than English and in different places from Japanese.",
+    "ja": "ほかの人がするときは di-、自分がするときは kami hantar。日本語の「〜られる」と合わないところも練習します。マレー語は受け身をよく使います。",
+    "ja_en": "When others do it, di-; when oneself does it, kami hantar. Also practise where it does not match Japanese \"~rareru\". Malay uses the passive often.",
+    "ms": "di- untuk orang lain, kami hantar untuk diri sendiri, dan bezanya dengan 〜られる dalam bahasa Jepun."
+  },
+  "topics": {
+    "di": {
+      "en": "di- and oleh",
+      "ja": "di- と oleh",
+      "ja_en": "di- and oleh",
+      "ms": "di- dan oleh"
+    },
+    "self": {
+      "en": "When I or you do it: surat itu saya hantar",
+      "ja": "自分や相手がするとき：surat itu saya hantar",
+      "ja_en": "When oneself or the listener does it: surat itu saya hantar",
+      "ms": "Apabila saya atau anda: surat itu saya hantar"
+    },
+    "japanese": {
+      "en": "Where Japanese 〜られる does not fit",
+      "ja": "日本語の「〜られる」と合わないところ",
+      "ja_en": "Where it does not match Japanese \"~rareru\"",
+      "ms": "Yang berbeza daripada 〜られる"
+    },
+    "notices": {
+      "en": "Rules, notices and reports",
+      "ja": "規則・お知らせ・報告",
+      "ja_en": "Rules, notices, reports",
+      "ms": "Peraturan, notis dan laporan"
+    }
+  },
+  "items": [
+    {
+      "id": "ms-pas-01",
+      "type": "choose",
+      "band": 2,
+      "topic": "di",
+      "context": "Asking about a parcel at reception",
+      "prompt": "Bungkusan ini ___ oleh Puan Aini pagi tadi.",
+      "options": [
+        {
+          "text": "dihantar",
+          "meaning": {
+            "en": "dihantar = was sent, delivered",
+            "ja": "dihantar＝送られた、届けられた",
+            "ja_en": "dihantar = was sent, delivered"
+          },
+          "why": {
+            "en": "The parcel is the subject, and oleh shows the doer.",
+            "ja": "荷物が主語で、oleh が送った人を示します。",
+            "ja_en": "The parcel is the subject; oleh shows the sender."
+          }
+        },
+        {
+          "text": "menghantar",
+          "meaning": {
+            "en": "menghantar = to send (active)",
+            "ja": "menghantar＝送る（能動）",
+            "ja_en": "menghantar = to send (active)"
+          },
+          "why": {
+            "en": "The parcel does not send anything.",
+            "ja": "荷物は何かを送りません。",
+            "ja_en": "The parcel does not send anything."
+          }
+        },
+        {
+          "text": "hantar",
+          "meaning": {
+            "en": "hantar = send; the bare root",
+            "ja": "hantar＝送る（語根のまま）",
+            "ja_en": "hantar = send (bare root)"
+          },
+          "why": {
+            "en": "With oleh the verb needs di-. The bare root is for saya, kami and awak.",
+            "ja": "oleh があるので di- が必要です。語根だけは saya・kami・awak のときです。",
+            "ja_en": "With oleh, di- is needed. The bare root is for saya, kami, awak."
+          }
+        }
+      ],
+      "rule": {
+        "en": "di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out.",
+        "ja": "di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。",
+        "ja_en": "di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said."
+      }
+    },
+    {
+      "id": "ms-pas-02",
+      "type": "choose",
+      "band": 2,
+      "topic": "di",
+      "context": "Reading a sign on a door",
+      "prompt": "Pintu ini sentiasa ___ selepas pukul sepuluh malam.",
+      "options": [
+        {
+          "text": "dikunci",
+          "meaning": {
+            "en": "dikunci = is locked (by someone)",
+            "ja": "dikunci＝かぎがかけられる",
+            "ja_en": "dikunci = is locked (by someone)"
+          },
+          "why": {
+            "en": "Nobody is named, and di- is natural in a notice.",
+            "ja": "だれがするか言わない、お知らせらしい文です。",
+            "ja_en": "It does not say who; natural in a notice."
+          }
+        },
+        {
+          "text": "di kunci",
+          "meaning": {
+            "en": "di kunci = \"at the key\"; di apart is for places",
+            "ja": "di kunci＝「かぎに」。離した di は場所を表す",
+            "ja_en": "di kunci = \"at the key\". A separate di expresses a place"
+          },
+          "why": {
+            "en": "Join the prefix to its verb: dikunci.",
+            "ja": "接頭辞は動詞につけて書きます：dikunci。",
+            "ja_en": "Write the prefix joined to the verb: dikunci."
+          }
+        },
+        {
+          "text": "mengunci",
+          "meaning": {
+            "en": "mengunci = to lock (something)",
+            "ja": "mengunci＝〜にかぎをかける",
+            "ja_en": "mengunci = to lock ~"
+          },
+          "why": {
+            "en": "The door does not lock things.",
+            "ja": "ドアがかぎをかけるのではありません。",
+            "ja_en": "The door does not lock things."
+          }
+        }
+      ],
+      "rule": {
+        "en": "di- the prefix joins the verb (ditutup). di the preposition stands apart before a place (di pejabat).",
+        "ja": "接頭辞の di- は動詞につけて書きます（ditutup）。場所の di は離して書きます（di pejabat）。",
+        "ja_en": "The prefix di- is written joined to the verb (ditutup). The di of place is written apart (di pejabat)."
+      }
+    },
+    {
+      "id": "ms-pas-03",
+      "type": "choose",
+      "band": 2,
+      "topic": "di",
+      "context": "Talking about lunch",
+      "prompt": "Makanan tengah hari ___ di bilik mesyuarat nanti.",
+      "options": [
+        {
+          "text": "akan dihidangkan",
+          "meaning": {
+            "en": "akan dihidangkan = will be served",
+            "ja": "akan dihidangkan＝出される（予定）",
+            "ja_en": "akan dihidangkan = will be served"
+          },
+          "why": {
+            "en": "akan goes before di-: akan dihidangkan.",
+            "ja": "akan は di- の前です：akan dihidangkan。",
+            "ja_en": "akan goes before di-: akan dihidangkan."
+          }
+        },
+        {
+          "text": "di akan hidangkan",
+          "meaning": {
+            "en": "di akan hidangkan = di- cut off from its verb",
+            "ja": "di akan hidangkan＝di- が動詞から離れた形",
+            "ja_en": "di akan hidangkan = di- separated from the verb"
+          },
+          "why": {
+            "en": "Nothing comes between di- and the root.",
+            "ja": "di- と語根の間には何も入りません。",
+            "ja_en": "Nothing comes between di- and the root."
+          }
+        },
+        {
+          "text": "akan menghidangkan",
+          "meaning": {
+            "en": "akan menghidangkan = will serve (something)",
+            "ja": "akan menghidangkan＝（料理を）出す予定だ",
+            "ja_en": "akan menghidangkan = will serve (something)"
+          },
+          "why": {
+            "en": "The food does not serve.",
+            "ja": "食べ物が何かを出すのではありません。",
+            "ja_en": "The food does not serve anything."
+          }
+        }
+      ],
+      "rule": {
+        "en": "di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out.",
+        "ja": "di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。",
+        "ja_en": "di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said."
+      }
+    },
+    {
+      "id": "ms-pas-04",
+      "type": "fix",
+      "band": 2,
+      "topic": "di",
+      "context": "Talking about a meeting",
+      "sentence": "Mesyuarat itu [ditangguh oleh] sehingga hari Rabu.",
+      "options": [
+        {
+          "text": "ditangguhkan",
+          "meaning": {
+            "en": "ditangguhkan = was postponed",
+            "ja": "ditangguhkan＝延期された",
+            "ja_en": "ditangguhkan = was postponed"
+          },
+          "why": {
+            "en": "menangguhkan → ditangguhkan. The -kan stays, and with no doer there is no oleh.",
+            "ja": "menangguhkan → ditangguhkan。-kan は残り、する人を言わないなら oleh もいりません。",
+            "ja_en": "menangguhkan → ditangguhkan. -kan stays; if no doer is stated, no oleh."
+          }
+        },
+        {
+          "text": "menangguhkan",
+          "meaning": {
+            "en": "menangguhkan = to postpone (something)",
+            "ja": "menangguhkan＝〜を延期する",
+            "ja_en": "menangguhkan = to postpone ~"
+          },
+          "why": {
+            "en": "The meeting did not postpone something.",
+            "ja": "会議が何かを延期したのではありません。",
+            "ja_en": "The meeting did not postpone anything."
+          }
+        },
+        {
+          "text": "tertangguhkan",
+          "meaning": {
+            "en": "tertangguhkan = not a word in use",
+            "ja": "tertangguhkan＝使われない形",
+            "ja_en": "tertangguhkan = a form not in use"
+          },
+          "why": {
+            "en": "The usual words are ditangguhkan and tertangguh.",
+            "ja": "ditangguhkan か tertangguh が普通です。",
+            "ja_en": "Usually ditangguhkan or tertangguh."
+          }
+        }
+      ],
+      "corrected": "Mesyuarat itu ditangguhkan sehingga hari Rabu.",
+      "rule": {
+        "en": "di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out.",
+        "ja": "di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。",
+        "ja_en": "di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said."
+      }
+    },
+    {
+      "id": "ms-pas-05",
+      "type": "build",
+      "band": 2,
+      "topic": "di",
+      "context": "Explaining who made the cake",
+      "target": "Kek ini dibuat oleh ibu saya sendiri.",
+      "distractors": [
+        "membuat"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out.",
+        "ja": "di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。",
+        "ja_en": "di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said."
+      }
+    },
+    {
+      "id": "ms-pas-06",
+      "type": "choose",
+      "band": 2,
+      "topic": "self",
+      "context": "Telling a colleague the email has gone",
+      "prompt": "E-mel itu sudah ___ semalam.",
+      "options": [
+        {
+          "text": "saya hantar",
+          "meaning": {
+            "en": "saya hantar = I sent (it); the short passive with \"I\"",
+            "ja": "saya hantar＝（それは）私が送った",
+            "ja_en": "saya hantar = (that one) I sent"
+          },
+          "why": {
+            "en": "Doer saya + root, with no di- and no meN-.",
+            "ja": "saya＋語根。di- も meN- もつけません。",
+            "ja_en": "saya + root. No di- and no meN-."
+          }
+        },
+        {
+          "text": "dihantar saya",
+          "meaning": {
+            "en": "dihantar saya = di- with saya as the doer; not standard",
+            "ja": "dihantar saya＝saya がするのに di- を使った形。標準ではない",
+            "ja_en": "dihantar saya = using di- though saya does it. Not standard"
+          },
+          "why": {
+            "en": "di- is for other people. With saya, say saya hantar.",
+            "ja": "di- はほかの人がするときです。saya のときは saya hantar。",
+            "ja_en": "di- is when others do it. With saya, saya hantar."
+          }
+        },
+        {
+          "text": "saya menghantar",
+          "meaning": {
+            "en": "saya menghantar = I send (active); needs an object after it",
+            "ja": "saya menghantar＝私が〜を送る。後に目的語が必要",
+            "ja_en": "saya menghantar = I send ~. Needs an object after it"
+          },
+          "why": {
+            "en": "The email is already in front, so the verb loses meN-.",
+            "ja": "E-mel itu が前にあるので、meN- が取れます。",
+            "ja_en": "Since E-mel itu is in front, meN- comes off."
+          }
+        }
+      ],
+      "rule": {
+        "en": "With saya, kami, kita, anda or awak as the doer, there is no di-: thing + (sudah) + saya + root. Surat itu sudah saya hantar.",
+        "ja": "する人が saya・kami・kita・anda・awak のときは di- を使いません。物＋(sudah)＋saya＋語根：Surat itu sudah saya hantar。",
+        "ja_en": "When the doer is saya, kami, kita, anda, awak, do not use di-. Thing + (sudah) + saya + root: Surat itu sudah saya hantar."
+      }
+    },
+    {
+      "id": "ms-pas-07",
+      "type": "choose",
+      "band": 2,
+      "topic": "self",
+      "context": "Asking whether a friend has watched a film",
+      "prompt": "Filem ini sudah ___?",
+      "options": [
+        {
+          "text": "awak tonton",
+          "meaning": {
+            "en": "awak tonton = you have watched (it)",
+            "ja": "awak tonton＝あなたが見た",
+            "ja_en": "awak tonton = you watched"
+          },
+          "why": {
+            "en": "With awak or anda: thing + sudah + awak + root.",
+            "ja": "awak や anda も同じです：物＋sudah＋awak＋語根。",
+            "ja_en": "Same with awak and anda: thing + sudah + awak + root."
+          }
+        },
+        {
+          "text": "ditonton awak",
+          "meaning": {
+            "en": "ditonton awak = di- with \"you\" as the doer; not standard",
+            "ja": "ditonton awak＝awak に di- を使った形。標準ではない",
+            "ja_en": "ditonton awak = di- with awak. Not standard"
+          },
+          "why": {
+            "en": "\"You\" takes no di- either.",
+            "ja": "awak も di- を使いません。",
+            "ja_en": "awak does not use di- either."
+          }
+        },
+        {
+          "text": "awak menonton",
+          "meaning": {
+            "en": "awak menonton = you watch (something)",
+            "ja": "awak menonton＝あなたが〜を見る",
+            "ja_en": "awak menonton = you watch ~"
+          },
+          "why": {
+            "en": "With the film in front, drop meN-. Or say: Awak sudah menonton filem ini?",
+            "ja": "映画が前に出たら meN- を取ります。または Awak sudah menonton filem ini? と言います。",
+            "ja_en": "If the film is in front, drop meN-. Or say Awak sudah menonton filem ini?"
+          }
+        }
+      ],
+      "rule": {
+        "en": "With saya, kami, kita, anda or awak as the doer, there is no di-: thing + (sudah) + saya + root. Surat itu sudah saya hantar.",
+        "ja": "する人が saya・kami・kita・anda・awak のときは di- を使いません。物＋(sudah)＋saya＋語根：Surat itu sudah saya hantar。",
+        "ja_en": "When the doer is saya, kami, kita, anda, awak, do not use di-. Thing + (sudah) + saya + root: Surat itu sudah saya hantar."
+      }
+    },
+    {
+      "id": "ms-pas-08",
+      "type": "fix",
+      "band": 2,
+      "topic": "self",
+      "context": "Talking about a repaired bicycle",
+      "sentence": "Basikal itu [dibaiki saya] minggu lalu.",
+      "options": [
+        {
+          "text": "saya baiki",
+          "meaning": {
+            "en": "saya baiki = I repaired (it)",
+            "ja": "saya baiki＝私が直した",
+            "ja_en": "saya baiki = I repaired"
+          },
+          "why": {
+            "en": "saya + root baiki.",
+            "ja": "saya＋語根 baiki。",
+            "ja_en": "saya + root baiki."
+          }
+        },
+        {
+          "text": "saya membaiki",
+          "meaning": {
+            "en": "saya membaiki = I repair (something)",
+            "ja": "saya membaiki＝私が〜を直す",
+            "ja_en": "saya membaiki = I repair ~"
+          },
+          "why": {
+            "en": "The bicycle is already in front, so drop meN-.",
+            "ja": "自転車が前にあるので meN- を取ります。",
+            "ja_en": "The bicycle is in front, so drop meN-."
+          }
+        },
+        {
+          "text": "baiki saya",
+          "meaning": {
+            "en": "baiki saya = \"repair me\"",
+            "ja": "baiki saya＝「私を直して」",
+            "ja_en": "baiki saya = \"repair me\""
+          },
+          "why": {
+            "en": "The doer stands before the root.",
+            "ja": "する人は語根の前です。",
+            "ja_en": "The doer is before the root."
+          }
+        }
+      ],
+      "corrected": "Basikal itu saya baiki minggu lalu.",
+      "rule": {
+        "en": "With saya, kami, kita, anda or awak as the doer, there is no di-: thing + (sudah) + saya + root. Surat itu sudah saya hantar.",
+        "ja": "する人が saya・kami・kita・anda・awak のときは di- を使いません。物＋(sudah)＋saya＋語根：Surat itu sudah saya hantar。",
+        "ja_en": "When the doer is saya, kami, kita, anda, awak, do not use di-. Thing + (sudah) + saya + root: Surat itu sudah saya hantar."
+      }
+    },
+    {
+      "id": "ms-pas-09",
+      "type": "build",
+      "band": 2,
+      "topic": "self",
+      "context": "Reassuring your manager",
+      "target": "Laporan itu sudah saya siapkan pagi tadi.",
+      "distractors": [
+        "disiapkan"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "With saya, kami, kita, anda or awak as the doer, there is no di-: thing + (sudah) + saya + root. Surat itu sudah saya hantar.",
+        "ja": "する人が saya・kami・kita・anda・awak のときは di- を使いません。物＋(sudah)＋saya＋語根：Surat itu sudah saya hantar。",
+        "ja_en": "When the doer is saya, kami, kita, anda, awak, do not use di-. Thing + (sudah) + saya + root: Surat itu sudah saya hantar."
+      }
+    },
+    {
+      "id": "ms-pas-10",
+      "type": "choose",
+      "band": 2,
+      "topic": "japanese",
+      "context": "Reporting a theft at the police counter",
+      "prompt": "Encik, ___ di dalam bas tadi.",
+      "options": [
+        {
+          "text": "dompet saya dicuri",
+          "meaning": {
+            "en": "dompet saya dicuri = my wallet was stolen",
+            "ja": "dompet saya dicuri＝私の財布が盗まれた",
+            "ja_en": "dompet saya dicuri = my wallet was stolen"
+          },
+          "why": {
+            "en": "The wallet is the subject.",
+            "ja": "財布が主語です。",
+            "ja_en": "The wallet is the subject."
+          }
+        },
+        {
+          "text": "saya dicuri dompet",
+          "meaning": {
+            "en": "saya dicuri dompet = word for word from 財布を盗まれた",
+            "ja": "saya dicuri dompet＝「財布を盗まれた」をそのまま訳した形",
+            "ja_en": "saya dicuri dompet = a literal translation of \"had my wallet stolen\""
+          },
+          "why": {
+            "en": "It says you yourself were stolen.",
+            "ja": "「私が盗まれた」になってしまいます。",
+            "ja_en": "It becomes \"I was stolen\"."
+          }
+        },
+        {
+          "text": "saya mencuri dompet",
+          "meaning": {
+            "en": "saya mencuri dompet = I stole a wallet",
+            "ja": "saya mencuri dompet＝私は財布を盗んだ",
+            "ja_en": "saya mencuri dompet = I stole a wallet"
+          },
+          "why": {
+            "en": "Careful: this is a confession!",
+            "ja": "これでは自分が犯人です。",
+            "ja_en": "This makes you the thief."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Japanese makes the person the subject (財布を盗まれた). Malay makes the thing the subject: Dompet saya dicuri.",
+        "ja": "日本語は人が主語です（財布を盗まれた）。マレー語は物が主語です：Dompet saya dicuri。",
+        "ja_en": "In Japanese the person is the subject (had my wallet stolen). In Malay the thing is the subject: Dompet saya dicuri."
+      }
+    },
+    {
+      "id": "ms-pas-11",
+      "type": "choose",
+      "band": 2,
+      "topic": "japanese",
+      "context": "Telling a friend about a wet day",
+      "prompt": "Semalam saya ___ dalam perjalanan balik.",
+      "options": [
+        {
+          "text": "kena hujan",
+          "meaning": {
+            "en": "kena hujan = got caught in the rain (everyday Malay)",
+            "ja": "kena hujan＝雨に降られた（話し言葉）",
+            "ja_en": "kena hujan = got rained on (spoken)"
+          },
+          "why": {
+            "en": "kena + noun = something unwanted happened to you.",
+            "ja": "kena＋名詞＝よくないことが自分に起きる。",
+            "ja_en": "kena + noun = something bad happens to oneself."
+          }
+        },
+        {
+          "text": "dihujani",
+          "meaning": {
+            "en": "dihujani = showered with (questions, gifts); literary",
+            "ja": "dihujani＝（質問などを）浴びせられる。書き言葉",
+            "ja_en": "dihujani = showered with (questions, etc.). Written"
+          },
+          "why": {
+            "en": "It is used as a figure of speech: dihujani soalan.",
+            "ja": "たとえで使います：dihujani soalan（質問攻めにあう）。",
+            "ja_en": "Used figuratively: dihujani soalan (bombarded with questions)."
+          }
+        },
+        {
+          "text": "hujan",
+          "meaning": {
+            "en": "hujan = rain, to rain",
+            "ja": "hujan＝雨、雨が降る",
+            "ja_en": "hujan = rain, to rain"
+          },
+          "why": {
+            "en": "saya hujan says that you are the rain.",
+            "ja": "saya hujan では「私が雨」になります。",
+            "ja_en": "saya hujan would mean \"I am rain\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "雨に降られた, 怒られた, 注意された: spoken Malay uses kena: kena hujan, kena marah, kena tegur. In writing use the di- form: dimarahi, ditegur.",
+        "ja": "「雨に降られた・怒られた」は、話し言葉では kena：kena hujan, kena marah。書き言葉では di-：dimarahi, ditegur。",
+        "ja_en": "\"Got rained on, got scolded\": in speech kena: kena hujan, kena marah. In writing di-: dimarahi, ditegur."
+      }
+    },
+    {
+      "id": "ms-pas-12",
+      "type": "fix",
+      "band": 2,
+      "topic": "japanese",
+      "context": "Talking about a crowded train",
+      "sentence": "[Saya dipijak kaki] di dalam LRT pagi tadi.",
+      "options": [
+        {
+          "text": "Kaki saya dipijak",
+          "meaning": {
+            "en": "Kaki saya dipijak = my foot was stepped on",
+            "ja": "Kaki saya dipijak＝私の足が踏まれた",
+            "ja_en": "Kaki saya dipijak = my foot was stepped on"
+          },
+          "why": {
+            "en": "足を踏まれた → my foot is the subject.",
+            "ja": "「足を踏まれた」は、足を主語にします。",
+            "ja_en": "\"Had my foot stepped on\": make the foot the subject."
+          }
+        },
+        {
+          "text": "Saya memijak kaki",
+          "meaning": {
+            "en": "Saya memijak kaki = I stepped on a foot",
+            "ja": "Saya memijak kaki＝私が足を踏んだ",
+            "ja_en": "Saya memijak kaki = I stepped on a foot"
+          },
+          "why": {
+            "en": "Then you should say sorry!",
+            "ja": "それなら謝るのは自分です。",
+            "ja_en": "Then you are the one to apologise."
+          }
+        },
+        {
+          "text": "Kaki saya pijak",
+          "meaning": {
+            "en": "Kaki saya pijak = the foot is one that I stepped on",
+            "ja": "Kaki saya pijak＝足は私が踏んだ",
+            "ja_en": "Kaki saya pijak = the foot, I stepped on it"
+          },
+          "why": {
+            "en": "saya + root makes you the doer.",
+            "ja": "saya＋語根では自分がする人です。",
+            "ja_en": "saya + root makes you the doer."
+          }
+        }
+      ],
+      "corrected": "Kaki saya dipijak di dalam LRT pagi tadi.",
+      "rule": {
+        "en": "Japanese makes the person the subject (財布を盗まれた). Malay makes the thing the subject: Dompet saya dicuri.",
+        "ja": "日本語は人が主語です（財布を盗まれた）。マレー語は物が主語です：Dompet saya dicuri。",
+        "ja_en": "In Japanese the person is the subject (had my wallet stolen). In Malay the thing is the subject: Dompet saya dicuri."
+      }
+    },
+    {
+      "id": "ms-pas-13",
+      "type": "build",
+      "band": 2,
+      "topic": "japanese",
+      "context": "Complaining to a friend",
+      "target": "Basikal adik saya dicuri malam semalam.",
+      "distractors": [
+        "mencuri"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "Japanese makes the person the subject (財布を盗まれた). Malay makes the thing the subject: Dompet saya dicuri.",
+        "ja": "日本語は人が主語です（財布を盗まれた）。マレー語は物が主語です：Dompet saya dicuri。",
+        "ja_en": "In Japanese the person is the subject (had my wallet stolen). In Malay the thing is the subject: Dompet saya dicuri."
+      }
+    },
+    {
+      "id": "ms-pas-14",
+      "type": "choose",
+      "band": 3,
+      "topic": "di",
+      "context": "Checking the state of an order",
+      "prompt": "Pesanan tuan sedang ___ oleh pasukan gudang kami.",
+      "options": [
+        {
+          "text": "diproses",
+          "meaning": {
+            "en": "diproses = is being processed",
+            "ja": "diproses＝処理されている",
+            "ja_en": "diproses = is being processed"
+          },
+          "why": {
+            "en": "sedang + di- = 〜されているところ.",
+            "ja": "sedang＋di-＝「〜されているところ」。",
+            "ja_en": "sedang + di- = \"is being done\"."
+          }
+        },
+        {
+          "text": "memproses",
+          "meaning": {
+            "en": "memproses = to process (something)",
+            "ja": "memproses＝〜を処理する",
+            "ja_en": "memproses = to process ~"
+          },
+          "why": {
+            "en": "With oleh, the verb must be passive.",
+            "ja": "oleh があるので受け身です。",
+            "ja_en": "With oleh it is passive."
+          }
+        },
+        {
+          "text": "terproses",
+          "meaning": {
+            "en": "terproses = got processed without meaning to",
+            "ja": "terproses＝意図せず処理された",
+            "ja_en": "terproses = processed unintentionally"
+          },
+          "why": {
+            "en": "The team is doing it on purpose.",
+            "ja": "担当者がわざわざしていることです。",
+            "ja_en": "The team is doing it deliberately."
+          }
+        }
+      ],
+      "rule": {
+        "en": "di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out.",
+        "ja": "di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。",
+        "ja_en": "di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said."
+      }
+    },
+    {
+      "id": "ms-pas-15",
+      "type": "choose",
+      "band": 3,
+      "topic": "di",
+      "context": "Explaining a rule about passes",
+      "prompt": "Pas pelawat mesti dipulangkan ___ keluar dari bangunan ini.",
+      "options": [
+        {
+          "text": "sebelum",
+          "meaning": {
+            "en": "sebelum = before",
+            "ja": "sebelum＝〜する前に",
+            "ja_en": "sebelum = before ~"
+          },
+          "why": {
+            "en": "dipulangkan sebelum keluar = given back before leaving.",
+            "ja": "dipulangkan sebelum keluar＝出る前に返す。",
+            "ja_en": "dipulangkan sebelum keluar = returned before leaving."
+          }
+        },
+        {
+          "text": "oleh",
+          "meaning": {
+            "en": "oleh = by (the doer)",
+            "ja": "oleh＝〜によって",
+            "ja_en": "oleh = by"
+          },
+          "why": {
+            "en": "After oleh comes a person, not a verb such as keluar.",
+            "ja": "oleh の後は人です。keluar のような動詞は来ません。",
+            "ja_en": "After oleh comes a person, not a verb like keluar."
+          }
+        },
+        {
+          "text": "supaya",
+          "meaning": {
+            "en": "supaya = so that",
+            "ja": "supaya＝〜するように",
+            "ja_en": "supaya = so that"
+          },
+          "why": {
+            "en": "You do not return it in order to leave.",
+            "ja": "出るために返すのではありません。",
+            "ja_en": "You do not return it for the purpose of leaving."
+          }
+        }
+      ],
+      "rule": {
+        "en": "A passive without a doer is polite in rules: mesti dipulangkan, tidak dibenarkan. Nobody is pointed at.",
+        "ja": "する人を言わない受け身は、規則をやわらかく伝えます：mesti dipulangkan, tidak dibenarkan。",
+        "ja_en": "A passive without the doer conveys rules softly: mesti dipulangkan, tidak dibenarkan."
+      }
+    },
+    {
+      "id": "ms-pas-16",
+      "type": "fix",
+      "band": 3,
+      "topic": "di",
+      "context": "Reporting a fault",
+      "sentence": "Mesin itu belum [baiki] kerana alat gantinya belum sampai.",
+      "options": [
+        {
+          "text": "dibaiki",
+          "meaning": {
+            "en": "dibaiki = repaired (by someone)",
+            "ja": "dibaiki＝修理される",
+            "ja_en": "dibaiki = is repaired"
+          },
+          "why": {
+            "en": "The machine is the subject, so di-.",
+            "ja": "機械が主語なので di- です。",
+            "ja_en": "The machine is the subject, so di-."
+          }
+        },
+        {
+          "text": "membaiki",
+          "meaning": {
+            "en": "membaiki = to repair (something)",
+            "ja": "membaiki＝〜を修理する",
+            "ja_en": "membaiki = to repair ~"
+          },
+          "why": {
+            "en": "The machine cannot repair.",
+            "ja": "機械が何かを直すのではありません。",
+            "ja_en": "The machine does not repair anything."
+          }
+        },
+        {
+          "text": "di baiki",
+          "meaning": {
+            "en": "di baiki = written apart, as if a place",
+            "ja": "di baiki＝離して書いた形。場所の di になる",
+            "ja_en": "di baiki = written apart. Becomes the di of place"
+          },
+          "why": {
+            "en": "Write the prefix joined: dibaiki.",
+            "ja": "接頭辞はつけて書きます：dibaiki。",
+            "ja_en": "Write the prefix joined: dibaiki."
+          }
+        }
+      ],
+      "corrected": "Mesin itu belum dibaiki kerana alat gantinya belum sampai.",
+      "rule": {
+        "en": "di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out.",
+        "ja": "di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。",
+        "ja_en": "di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said."
+      }
+    },
+    {
+      "id": "ms-pas-17",
+      "type": "build",
+      "band": 3,
+      "topic": "di",
+      "context": "Announcing who will lead the training",
+      "target": "Latihan itu akan dikendalikan oleh jurulatih dari Osaka.",
+      "distractors": [
+        "mengendalikan"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out.",
+        "ja": "di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。",
+        "ja_en": "di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said."
+      }
+    },
+    {
+      "id": "ms-pas-18",
+      "type": "choose",
+      "band": 3,
+      "topic": "self",
+      "context": "Explaining the next step to a client",
+      "prompt": "Sebut harga yang baharu ___ kepada Puan esok.",
+      "options": [
+        {
+          "text": "akan kami hantar",
+          "meaning": {
+            "en": "akan kami hantar = we will send (it)",
+            "ja": "akan kami hantar＝（それは）こちらから送る予定だ",
+            "ja_en": "akan kami hantar = (that) we will send"
+          },
+          "why": {
+            "en": "akan stands before kami.",
+            "ja": "akan は kami の前に置きます。",
+            "ja_en": "akan goes before kami."
+          }
+        },
+        {
+          "text": "kami akan hantar",
+          "meaning": {
+            "en": "kami akan hantar = akan between the doer and the root",
+            "ja": "kami akan hantar＝する人と語根の間に akan が入った形",
+            "ja_en": "kami akan hantar = akan between the doer and root"
+          },
+          "why": {
+            "en": "Common in speech, but careful Malay keeps kami and hantar together.",
+            "ja": "会話では聞きますが、正しい文では kami と hantar を離しません。",
+            "ja_en": "Heard in speech, but in careful Malay kami and hantar are not separated."
+          }
+        },
+        {
+          "text": "akan dihantar kami",
+          "meaning": {
+            "en": "akan dihantar kami = di- with kami; not standard",
+            "ja": "akan dihantar kami＝kami に di- を使った形。標準ではない",
+            "ja_en": "akan dihantar kami = di- with kami. Not standard"
+          },
+          "why": {
+            "en": "With kami there is no di-.",
+            "ja": "kami のときは di- を使いません。",
+            "ja_en": "With kami, no di-."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Words such as sudah, telah, akan, belum, boleh and perlu go before the doer, never between the doer and the root: akan kami hantar.",
+        "ja": "sudah・telah・akan・belum・boleh・perlu は「する人」の前に置きます。する人と語根の間には何も入れません：akan kami hantar。",
+        "ja_en": "sudah, telah, akan, belum, boleh, perlu go before the doer. Nothing goes between the doer and the root: akan kami hantar."
+      }
+    },
+    {
+      "id": "ms-pas-19",
+      "type": "choose",
+      "band": 3,
+      "topic": "self",
+      "context": "Answering a question about a complaint",
+      "prompt": "Aduan pelanggan itu ___.",
+      "options": [
+        {
+          "text": "belum kami terima",
+          "meaning": {
+            "en": "belum kami terima = we have not received (it) yet",
+            "ja": "belum kami terima＝まだこちらで受け取っていない",
+            "ja_en": "belum kami terima = we have not received it yet"
+          },
+          "why": {
+            "en": "belum + kami + root.",
+            "ja": "belum＋kami＋語根。",
+            "ja_en": "belum + kami + root."
+          }
+        },
+        {
+          "text": "kami belum menerima",
+          "meaning": {
+            "en": "kami belum menerima = we have not received (something)",
+            "ja": "kami belum menerima＝私たちは〜をまだ受け取っていない",
+            "ja_en": "kami belum menerima = we have not yet received ~"
+          },
+          "why": {
+            "en": "Fine if the object comes after: Kami belum menerima aduan itu.",
+            "ja": "目的語が後ろなら正しいです：Kami belum menerima aduan itu。",
+            "ja_en": "Right if the object is after: Kami belum menerima aduan itu."
+          }
+        },
+        {
+          "text": "belum diterima kami",
+          "meaning": {
+            "en": "belum diterima kami = di- with kami",
+            "ja": "belum diterima kami＝kami に di- を使った形",
+            "ja_en": "belum diterima kami = di- with kami"
+          },
+          "why": {
+            "en": "Use kami terima, or leave the doer out: belum diterima.",
+            "ja": "kami terima にするか、する人を言わずに belum diterima とします。",
+            "ja_en": "Use kami terima, or leave out the doer: belum diterima."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Words such as sudah, telah, akan, belum, boleh and perlu go before the doer, never between the doer and the root: akan kami hantar.",
+        "ja": "sudah・telah・akan・belum・boleh・perlu は「する人」の前に置きます。する人と語根の間には何も入れません：akan kami hantar。",
+        "ja_en": "sudah, telah, akan, belum, boleh, perlu go before the doer. Nothing goes between the doer and the root: akan kami hantar."
+      }
+    },
+    {
+      "id": "ms-pas-20",
+      "type": "fix",
+      "band": 3,
+      "topic": "self",
+      "context": "Asking a guest about the booking",
+      "sentence": "Bilik yang [ditempah anda] sudah siap, Puan.",
+      "options": [
+        {
+          "text": "Puan tempah",
+          "meaning": {
+            "en": "Puan tempah = that you (madam) booked",
+            "ja": "Puan tempah＝お客様が予約した",
+            "ja_en": "Puan tempah = that you (guest) booked"
+          },
+          "why": {
+            "en": "Titles work like \"you\": Puan + root.",
+            "ja": "Puan や Encik も「あなた」と同じで、語根の前に置きます。",
+            "ja_en": "Puan and Encik work like \"you\", placed before the root."
+          }
+        },
+        {
+          "text": "Puan ditempah",
+          "meaning": {
+            "en": "Puan ditempah = you were booked",
+            "ja": "Puan ditempah＝お客様が予約された",
+            "ja_en": "Puan ditempah = you were booked"
+          },
+          "why": {
+            "en": "The guest is not the thing booked.",
+            "ja": "予約されたのはお客様ではなく部屋です。",
+            "ja_en": "The room was booked, not the guest."
+          }
+        },
+        {
+          "text": "menempah Puan",
+          "meaning": {
+            "en": "menempah Puan = booking you",
+            "ja": "menempah Puan＝お客様を予約する",
+            "ja_en": "menempah Puan = booking the guest"
+          },
+          "why": {
+            "en": "The word order makes the guest the object.",
+            "ja": "語順でお客様が目的語になります。",
+            "ja_en": "The word order makes the guest the object."
+          }
+        }
+      ],
+      "corrected": "Bilik yang Puan tempah sudah siap, Puan.",
+      "rule": {
+        "en": "With saya, kami, kita, anda or awak as the doer, there is no di-: thing + (sudah) + saya + root. Surat itu sudah saya hantar.",
+        "ja": "する人が saya・kami・kita・anda・awak のときは di- を使いません。物＋(sudah)＋saya＋語根：Surat itu sudah saya hantar。",
+        "ja_en": "When the doer is saya, kami, kita, anda, awak, do not use di-. Thing + (sudah) + saya + root: Surat itu sudah saya hantar."
+      }
+    },
+    {
+      "id": "ms-pas-21",
+      "type": "build",
+      "band": 3,
+      "topic": "self",
+      "context": "Telling a colleague about a decision",
+      "target": "Perkara itu akan kita bincangkan pada hari Isnin.",
+      "distractors": [
+        "dibincangkan"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "Words such as sudah, telah, akan, belum, boleh and perlu go before the doer, never between the doer and the root: akan kami hantar.",
+        "ja": "sudah・telah・akan・belum・boleh・perlu は「する人」の前に置きます。する人と語根の間には何も入れません：akan kami hantar。",
+        "ja_en": "sudah, telah, akan, belum, boleh, perlu go before the doer. Nothing goes between the doer and the root: akan kami hantar."
+      }
+    },
+    {
+      "id": "ms-pas-22",
+      "type": "choose",
+      "band": 3,
+      "topic": "japanese",
+      "context": "Talking about being asked a favour",
+      "prompt": "Saya ___ untuk menterjemah surat ini.",
+      "options": [
+        {
+          "text": "diminta",
+          "meaning": {
+            "en": "diminta = was asked",
+            "ja": "diminta＝頼まれた",
+            "ja_en": "diminta = was asked"
+          },
+          "why": {
+            "en": "頼まれた = diminta: the person can be the subject, because they were asked.",
+            "ja": "「頼まれた」は diminta。頼まれるのは人なので、人が主語になれます。",
+            "ja_en": "\"Was asked\" = diminta. A person is asked, so the person can be the subject."
+          }
+        },
+        {
+          "text": "meminta",
+          "meaning": {
+            "en": "meminta = to ask for",
+            "ja": "meminta＝頼む、求める",
+            "ja_en": "meminta = to ask for"
+          },
+          "why": {
+            "en": "This says you asked someone.",
+            "ja": "自分が頼んだことになります。",
+            "ja_en": "It means you did the asking."
+          }
+        },
+        {
+          "text": "terminta",
+          "meaning": {
+            "en": "terminta = not a word in use",
+            "ja": "terminta＝使われない形",
+            "ja_en": "terminta = a form not in use"
+          },
+          "why": {
+            "en": "Use diminta.",
+            "ja": "diminta を使います。",
+            "ja_en": "Use diminta."
+          }
+        }
+      ],
+      "rule": {
+        "en": "People can be the subject when the action hits them directly: diminta, dijemput, ditegur, dipuji.",
+        "ja": "動作を直接受けるときは人が主語になります：diminta, dijemput, ditegur, dipuji。",
+        "ja_en": "When a person directly receives the action, the person is the subject: diminta, dijemput, ditegur, dipuji."
+      }
+    },
+    {
+      "id": "ms-pas-23",
+      "type": "choose",
+      "band": 3,
+      "topic": "japanese",
+      "context": "Reporting damage after a delivery",
+      "prompt": "Banyak kotak ___ semasa penghantaran.",
+      "options": [
+        {
+          "text": "yang rosak",
+          "meaning": {
+            "en": "yang rosak = that are damaged; a state",
+            "ja": "yang rosak＝壊れた（状態の）",
+            "ja_en": "yang rosak = that are damaged (state)"
+          },
+          "why": {
+            "en": "壊れた is a state, so the adjective rosak is enough.",
+            "ja": "「壊れた」は状態なので、形容詞 rosak で足ります。",
+            "ja_en": "\"Broke\" is a state, so the adjective rosak is enough."
+          }
+        },
+        {
+          "text": "merosakkan",
+          "meaning": {
+            "en": "merosakkan = to damage (something)",
+            "ja": "merosakkan＝〜を壊す",
+            "ja_en": "merosakkan = to damage ~"
+          },
+          "why": {
+            "en": "The boxes did not damage something.",
+            "ja": "箱が何かを壊したのではありません。",
+            "ja_en": "The boxes did not damage anything."
+          }
+        },
+        {
+          "text": "kerosakan",
+          "meaning": {
+            "en": "kerosakan = damage; a noun",
+            "ja": "kerosakan＝損傷（名詞）",
+            "ja_en": "kerosakan = damage (noun)"
+          },
+          "why": {
+            "en": "The sentence needs a describing word here.",
+            "ja": "ここでは説明の言葉が必要です。",
+            "ja_en": "A describing word is needed here."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Many Japanese 〜れる / 〜られた states are plain adjectives in Malay: rosak, pecah, siap, habis, hilang.",
+        "ja": "日本語の「壊れた・割れた・なくなった」は、マレー語では形容詞で言えます：rosak, pecah, hilang。",
+        "ja_en": "Japanese \"broke, cracked, went missing\" can be adjectives in Malay: rosak, pecah, hilang."
+      }
+    },
+    {
+      "id": "ms-pas-24",
+      "type": "fix",
+      "band": 3,
+      "topic": "japanese",
+      "context": "Being polite about a manager",
+      "sentence": "Encik Lim sudah [dibaca] laporan itu.",
+      "options": [
+        {
+          "text": "membaca",
+          "meaning": {
+            "en": "membaca = to read (active)",
+            "ja": "membaca＝読む（能動）",
+            "ja_en": "membaca = to read (active)"
+          },
+          "why": {
+            "en": "Japanese 読まれる can be respect. Malay di- is never respect, only passive.",
+            "ja": "日本語の「読まれる」は尊敬にもなりますが、マレー語の di- は受け身だけです。",
+            "ja_en": "Japanese \"yomareru\" can be respect, but Malay di- is only passive."
+          }
+        },
+        {
+          "text": "terbaca",
+          "meaning": {
+            "en": "terbaca = read by chance",
+            "ja": "terbaca＝たまたま読んでしまった",
+            "ja_en": "terbaca = read by chance"
+          },
+          "why": {
+            "en": "He or she read it on purpose.",
+            "ja": "わざわざ読んだので合いません。",
+            "ja_en": "It was read on purpose, so it does not fit."
+          }
+        },
+        {
+          "text": "bacaan",
+          "meaning": {
+            "en": "bacaan = reading material",
+            "ja": "bacaan＝読み物",
+            "ja_en": "bacaan = reading material"
+          },
+          "why": {
+            "en": "sudah needs a verb.",
+            "ja": "sudah の後は動詞です。",
+            "ja_en": "After sudah comes a verb."
+          }
+        }
+      ],
+      "corrected": "Encik Lim sudah membaca laporan itu.",
+      "rule": {
+        "en": "For respect, change the words, not the verb: Encik, Puan, sudi, berkenan. Encik Lim sudah membaca laporan itu.",
+        "ja": "敬意は動詞の形ではなく言葉で表します：Encik, Puan, sudi。Encik Lim sudah membaca laporan itu。",
+        "ja_en": "Show respect by words, not verb forms: Encik, Puan, sudi. Encik Lim sudah membaca laporan itu."
+      }
+    },
+    {
+      "id": "ms-pas-25",
+      "type": "build",
+      "band": 3,
+      "topic": "japanese",
+      "context": "Talking about a good result",
+      "target": "Pasukan kami dipuji oleh pelanggan kerana kerja yang kemas.",
+      "distractors": [
+        "memuji"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out.",
+        "ja": "di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。",
+        "ja_en": "di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said."
+      }
+    },
+    {
+      "id": "ms-pas-26",
+      "type": "choose",
+      "band": 3,
+      "topic": "notices",
+      "context": "Reading a notice in the lift",
+      "prompt": "Merokok ___ sama sekali di dalam bangunan ini.",
+      "options": [
+        {
+          "text": "tidak dibenarkan",
+          "meaning": {
+            "en": "tidak dibenarkan = is not allowed",
+            "ja": "tidak dibenarkan＝許されていない、禁止",
+            "ja_en": "tidak dibenarkan = is not allowed"
+          },
+          "why": {
+            "en": "A soft, official way to say no.",
+            "ja": "改まったやわらかい禁止です。",
+            "ja_en": "A formal, soft prohibition."
+          }
+        },
+        {
+          "text": "tidak membenarkan",
+          "meaning": {
+            "en": "tidak membenarkan = does not allow (someone)",
+            "ja": "tidak membenarkan＝〜を許さない",
+            "ja_en": "tidak membenarkan = does not allow ~"
+          },
+          "why": {
+            "en": "Smoking cannot allow or forbid.",
+            "ja": "喫煙が何かを許すのではありません。",
+            "ja_en": "Smoking does not allow anything."
+          }
+        },
+        {
+          "text": "tidak benar",
+          "meaning": {
+            "en": "tidak benar = not true",
+            "ja": "tidak benar＝本当ではない",
+            "ja_en": "tidak benar = not true"
+          },
+          "why": {
+            "en": "benar is \"true\". dibenarkan is \"allowed\".",
+            "ja": "benar は「本当」、dibenarkan は「許される」です。",
+            "ja_en": "benar is \"true\", dibenarkan is \"allowed\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Notices: dilarang ..., tidak dibenarkan ..., hendaklah di-..., sila ....",
+        "ja": "お知らせの形：dilarang …、tidak dibenarkan …、hendaklah di-…、sila …。",
+        "ja_en": "Notice patterns: dilarang ..., tidak dibenarkan ..., hendaklah di-..., sila ...."
+      }
+    },
+    {
+      "id": "ms-pas-27",
+      "type": "build",
+      "band": 3,
+      "topic": "notices",
+      "context": "Reading a sign at a building site",
+      "target": "Topi keselamatan mesti dipakai di kawasan ini.",
+      "distractors": [
+        "memakai"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out.",
+        "ja": "di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。",
+        "ja_en": "di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said."
+      }
+    },
+    {
+      "id": "ms-pas-28",
+      "type": "choose",
+      "band": 4,
+      "topic": "di",
+      "context": "Reporting to the board",
+      "prompt": "Kontrak tersebut telah ___ oleh kedua-dua pihak pada 3 Disember.",
+      "options": [
+        {
+          "text": "dimeterai",
+          "meaning": {
+            "en": "dimeterai = was sealed, signed (formal)",
+            "ja": "dimeterai＝締結された（改まった言葉）",
+            "ja_en": "dimeterai = was concluded (formal)"
+          },
+          "why": {
+            "en": "memeterai perjanjian → dimeterai: a set phrase for contracts.",
+            "ja": "memeterai perjanjian → dimeterai。契約に使う決まった言い方です。",
+            "ja_en": "memeterai perjanjian → dimeterai. A set phrase used for contracts."
+          }
+        },
+        {
+          "text": "bermeterai",
+          "meaning": {
+            "en": "bermeterai = bearing a seal; describes a document",
+            "ja": "bermeterai＝印のある（書類の説明）",
+            "ja_en": "bermeterai = with a seal (describes a document)"
+          },
+          "why": {
+            "en": "It says what the paper is like, not what the two sides did.",
+            "ja": "書類の様子で、両者がしたことではありません。",
+            "ja_en": "It is how the document is, not what both sides did."
+          }
+        },
+        {
+          "text": "memeterai",
+          "meaning": {
+            "en": "memeterai = to seal, sign (something)",
+            "ja": "memeterai＝〜を締結する",
+            "ja_en": "memeterai = to conclude ~"
+          },
+          "why": {
+            "en": "The contract is the subject, so the verb is passive.",
+            "ja": "契約が主語なので受け身です。",
+            "ja_en": "The contract is the subject, so passive."
+          }
+        }
+      ],
+      "rule": {
+        "en": "di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out.",
+        "ja": "di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。",
+        "ja_en": "di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said."
+      }
+    },
+    {
+      "id": "ms-pas-29",
+      "type": "fix",
+      "band": 4,
+      "topic": "di",
+      "context": "Writing a report",
+      "sentence": "Data itu telah [dianalisiskan oleh menggunakan] perisian khas.",
+      "options": [
+        {
+          "text": "dianalisis menggunakan",
+          "meaning": {
+            "en": "dianalisis menggunakan = was analysed using",
+            "ja": "dianalisis menggunakan＝〜を使って分析された",
+            "ja_en": "dianalisis menggunakan = was analysed using ~"
+          },
+          "why": {
+            "en": "Software is a tool, not the doer, so no oleh.",
+            "ja": "ソフトは道具で、する人ではないので oleh は使いません。",
+            "ja_en": "Software is a tool, not the doer, so oleh is not used."
+          }
+        },
+        {
+          "text": "menganalisis dengan",
+          "meaning": {
+            "en": "menganalisis dengan = analyse with",
+            "ja": "menganalisis dengan＝〜で分析する",
+            "ja_en": "menganalisis dengan = analyse with ~"
+          },
+          "why": {
+            "en": "The data cannot do the analysing.",
+            "ja": "データが分析するのではありません。",
+            "ja_en": "The data does not analyse."
+          }
+        },
+        {
+          "text": "teranalisis oleh",
+          "meaning": {
+            "en": "teranalisis oleh = analysed by accident by",
+            "ja": "teranalisis oleh＝〜によってうっかり分析された",
+            "ja_en": "teranalisis oleh = accidentally analysed by ~"
+          },
+          "why": {
+            "en": "A study is done on purpose.",
+            "ja": "分析はわざわざすることです。",
+            "ja_en": "Analysis is done on purpose."
+          }
+        }
+      ],
+      "corrected": "Data itu telah dianalisis menggunakan perisian khas.",
+      "rule": {
+        "en": "oleh + the doer (a person or a cause). A tool takes dengan or menggunakan.",
+        "ja": "oleh＋する人・原因。道具は dengan か menggunakan。",
+        "ja_en": "oleh + doer or cause. A tool takes dengan or menggunakan."
+      }
+    },
+    {
+      "id": "ms-pas-30",
+      "type": "choose",
+      "band": 4,
+      "topic": "self",
+      "context": "Closing a formal letter",
+      "prompt": "Segala kerjasama pihak tuan ___ dengan ucapan terima kasih.",
+      "options": [
+        {
+          "text": "kami dahului",
+          "meaning": {
+            "en": "kami dahului = we precede (it); a set letter phrase",
+            "ja": "kami dahului＝（お礼を）先に申し上げる。手紙の決まり文句",
+            "ja_en": "kami dahului = we say (thanks) in advance. A set letter phrase"
+          },
+          "why": {
+            "en": "kami + dahului: the -i stays, but no di- or meN-.",
+            "ja": "kami＋dahului。-i は残り、di- も meN- もつきません。",
+            "ja_en": "kami + dahului. -i stays; no di- or meN-."
+          }
+        },
+        {
+          "text": "didahului kami",
+          "meaning": {
+            "en": "didahului kami = di- with kami",
+            "ja": "didahului kami＝kami に di- を使った形",
+            "ja_en": "didahului kami = di- with kami"
+          },
+          "why": {
+            "en": "With kami as the doer there is no di-.",
+            "ja": "kami がするときは di- を使いません。",
+            "ja_en": "With kami as doer, no di-."
+          }
+        },
+        {
+          "text": "kami mendahului",
+          "meaning": {
+            "en": "kami mendahului = we go ahead of (something)",
+            "ja": "kami mendahului＝私たちが〜に先立つ",
+            "ja_en": "kami mendahului = we precede ~"
+          },
+          "why": {
+            "en": "The object is already in front, so meN- drops.",
+            "ja": "目的語が前にあるので meN- が取れます。",
+            "ja_en": "The object is in front, so meN- drops."
+          }
+        }
+      ],
+      "rule": {
+        "en": "With saya, kami, kita, anda or awak as the doer, there is no di-: thing + (sudah) + saya + root. Surat itu sudah saya hantar.",
+        "ja": "する人が saya・kami・kita・anda・awak のときは di- を使いません。物＋(sudah)＋saya＋語根：Surat itu sudah saya hantar。",
+        "ja_en": "When the doer is saya, kami, kita, anda, awak, do not use di-. Thing + (sudah) + saya + root: Surat itu sudah saya hantar."
+      }
+    },
+    {
+      "id": "ms-pas-31",
+      "type": "choose",
+      "band": 4,
+      "topic": "self",
+      "context": "Replying to an enquiry in writing",
+      "prompt": "Maklumat yang ___ adalah seperti yang berikut.",
+      "options": [
+        {
+          "text": "tuan perlukan",
+          "meaning": {
+            "en": "tuan perlukan = that you need",
+            "ja": "tuan perlukan＝ご入り用の",
+            "ja_en": "tuan perlukan = that you need"
+          },
+          "why": {
+            "en": "yang + tuan + root(-kan): polite and correct.",
+            "ja": "yang＋tuan＋語根（-kan）。丁寧で正しい形です。",
+            "ja_en": "yang + tuan + root (-kan). Polite and correct."
+          }
+        },
+        {
+          "text": "diperlukan tuan",
+          "meaning": {
+            "en": "diperlukan tuan = di- with tuan as \"you\"",
+            "ja": "diperlukan tuan＝「あなた」の tuan に di- を使った形",
+            "ja_en": "diperlukan tuan = di- with tuan as \"you\""
+          },
+          "why": {
+            "en": "tuan is \"you\" here, so no di-.",
+            "ja": "ここの tuan は「あなた」なので di- は使いません。",
+            "ja_en": "tuan here is \"you\", so no di-."
+          }
+        },
+        {
+          "text": "memerlukan tuan",
+          "meaning": {
+            "en": "memerlukan tuan = that needs you",
+            "ja": "memerlukan tuan＝あなたを必要とする",
+            "ja_en": "memerlukan tuan = that needs you"
+          },
+          "why": {
+            "en": "This says the information needs the client.",
+            "ja": "「情報がお客様を必要とする」になります。",
+            "ja_en": "It becomes \"the information needs you\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "With saya, kami, kita, anda or awak as the doer, there is no di-: thing + (sudah) + saya + root. Surat itu sudah saya hantar.",
+        "ja": "する人が saya・kami・kita・anda・awak のときは di- を使いません。物＋(sudah)＋saya＋語根：Surat itu sudah saya hantar。",
+        "ja_en": "When the doer is saya, kami, kita, anda, awak, do not use di-. Thing + (sudah) + saya + root: Surat itu sudah saya hantar."
+      }
+    },
+    {
+      "id": "ms-pas-32",
+      "type": "fix",
+      "band": 4,
+      "topic": "self",
+      "context": "Writing the minutes",
+      "sentence": "Cadangan tersebut [kami telah luluskan] pada mesyuarat lalu.",
+      "options": [
+        {
+          "text": "telah kami luluskan",
+          "meaning": {
+            "en": "telah kami luluskan = we have approved (it)",
+            "ja": "telah kami luluskan＝（それは）当方で承認した",
+            "ja_en": "telah kami luluskan = (that) we have approved"
+          },
+          "why": {
+            "en": "telah comes before kami.",
+            "ja": "telah は kami の前です。",
+            "ja_en": "telah is before kami."
+          }
+        },
+        {
+          "text": "telah diluluskan kami",
+          "meaning": {
+            "en": "telah diluluskan kami = di- with kami",
+            "ja": "telah diluluskan kami＝kami に di- を使った形",
+            "ja_en": "telah diluluskan kami = di- with kami"
+          },
+          "why": {
+            "en": "With kami, use no di-.",
+            "ja": "kami のときは di- を使いません。",
+            "ja_en": "With kami, no di-."
+          }
+        },
+        {
+          "text": "kami telah meluluskan",
+          "meaning": {
+            "en": "kami telah meluluskan = we have approved (something)",
+            "ja": "kami telah meluluskan＝私たちは〜を承認した",
+            "ja_en": "kami telah meluluskan = we approved ~"
+          },
+          "why": {
+            "en": "The active form needs the proposal after it.",
+            "ja": "能動なら、提案は後ろに置きます。",
+            "ja_en": "In the active, the proposal goes after."
+          }
+        }
+      ],
+      "corrected": "Cadangan tersebut telah kami luluskan pada mesyuarat lalu.",
+      "rule": {
+        "en": "Words such as sudah, telah, akan, belum, boleh and perlu go before the doer, never between the doer and the root: akan kami hantar.",
+        "ja": "sudah・telah・akan・belum・boleh・perlu は「する人」の前に置きます。する人と語根の間には何も入れません：akan kami hantar。",
+        "ja_en": "sudah, telah, akan, belum, boleh, perlu go before the doer. Nothing goes between the doer and the root: akan kami hantar."
+      }
+    },
+    {
+      "id": "ms-pas-33",
+      "type": "build",
+      "band": 4,
+      "topic": "self",
+      "context": "Writing to a client",
+      "target": "Dokumen yang tuan minta telah kami lampirkan bersama-sama e-mel ini.",
+      "distractors": [
+        "dilampirkan"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "Two short passives in one sentence: yang tuan minta, telah kami lampirkan. Very common in letters.",
+        "ja": "1つの文に短い受け身が二つ：yang tuan minta、telah kami lampirkan。手紙でよく使います。",
+        "ja_en": "Two short passives in one sentence: yang tuan minta, telah kami lampirkan. Often used in letters."
+      }
+    },
+    {
+      "id": "ms-pas-34",
+      "type": "choose",
+      "band": 4,
+      "topic": "japanese",
+      "context": "Giving an opinion carefully",
+      "prompt": "Kelewatan ini ___ disebabkan oleh kekurangan pekerja.",
+      "options": [
+        {
+          "text": "dipercayai",
+          "meaning": {
+            "en": "dipercayai = is believed to be",
+            "ja": "dipercayai＝〜と考えられている",
+            "ja_en": "dipercayai = is thought to be"
+          },
+          "why": {
+            "en": "〜と考えられる = dipercayai, dijangka, dianggap.",
+            "ja": "「〜と考えられる」は dipercayai、dijangka、dianggap です。",
+            "ja_en": "\"Is thought to be\" is dipercayai, dijangka, dianggap."
+          }
+        },
+        {
+          "text": "dipercayakan",
+          "meaning": {
+            "en": "dipercayakan = is entrusted (to someone)",
+            "ja": "dipercayakan＝（人に）任される",
+            "ja_en": "dipercayakan = is entrusted (to someone)"
+          },
+          "why": {
+            "en": "-kan changes the meaning: a task is entrusted.",
+            "ja": "-kan で意味が変わります：仕事を任される。",
+            "ja_en": "-kan changes the meaning: a task is entrusted."
+          }
+        },
+        {
+          "text": "mempercayai",
+          "meaning": {
+            "en": "mempercayai = to believe, trust",
+            "ja": "mempercayai＝〜を信じる",
+            "ja_en": "mempercayai = to believe ~"
+          },
+          "why": {
+            "en": "The delay cannot believe.",
+            "ja": "遅れが何かを信じるのではありません。",
+            "ja_en": "The delay does not believe anything."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Reports use dipercayai, dijangka, dilaporkan and dikatakan to keep some distance, as Japanese does with 〜とされる.",
+        "ja": "報告では dipercayai, dijangka, dilaporkan, dikatakan を使います。「〜とされる」に近い言い方です。",
+        "ja_en": "Reports use dipercayai, dijangka, dilaporkan, dikatakan. Close to \"~ to sareru\"."
+      }
+    },
+    {
+      "id": "ms-pas-35",
+      "type": "fix",
+      "band": 4,
+      "topic": "japanese",
+      "context": "Thanking someone for an invitation",
+      "sentence": "Saya berasa besar hati kerana [menjemput] ke majlis ini.",
+      "options": [
+        {
+          "text": "dijemput",
+          "meaning": {
+            "en": "dijemput = being invited",
+            "ja": "dijemput＝招かれる",
+            "ja_en": "dijemput = being invited"
+          },
+          "why": {
+            "en": "お招きいただき: you were invited, so di-.",
+            "ja": "「お招きいただき」。招かれたのは自分なので di-。",
+            "ja_en": "\"Having been invited\": you were invited, so di-."
+          }
+        },
+        {
+          "text": "jemputan",
+          "meaning": {
+            "en": "jemputan = an invitation; a guest",
+            "ja": "jemputan＝招待、招待客",
+            "ja_en": "jemputan = invitation, invited guest"
+          },
+          "why": {
+            "en": "After kerana here you need a verb.",
+            "ja": "ここでは動詞が必要です。",
+            "ja_en": "A verb is needed here."
+          }
+        },
+        {
+          "text": "terjemput",
+          "meaning": {
+            "en": "terjemput = not a word in use",
+            "ja": "terjemput＝使われない形",
+            "ja_en": "terjemput = a form not in use"
+          },
+          "why": {
+            "en": "Use dijemput.",
+            "ja": "dijemput を使います。",
+            "ja_en": "Use dijemput."
+          }
+        }
+      ],
+      "corrected": "Saya berasa besar hati kerana dijemput ke majlis ini.",
+      "rule": {
+        "en": "di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out.",
+        "ja": "di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。",
+        "ja_en": "di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said."
+      }
+    },
+    {
+      "id": "ms-pas-36",
+      "type": "choose",
+      "band": 2,
+      "topic": "di",
+      "context": "Talking about pay day",
+      "prompt": "Gaji pekerja ___ pada hujung bulan ini.",
+      "options": [
+        {
+          "text": "akan dibayar",
+          "meaning": {
+            "en": "akan dibayar = will be paid",
+            "ja": "akan dibayar＝支払われる予定",
+            "ja_en": "akan dibayar = will be paid"
+          },
+          "why": {
+            "en": "The pay is the subject: akan + di-.",
+            "ja": "給料が主語なので akan＋di- です。",
+            "ja_en": "The pay is the subject, so akan + di-."
+          }
+        },
+        {
+          "text": "akan bayar",
+          "meaning": {
+            "en": "akan bayar = will pay",
+            "ja": "akan bayar＝払う予定",
+            "ja_en": "akan bayar = will pay"
+          },
+          "why": {
+            "en": "The pay does not pay anyone.",
+            "ja": "給料がだれかに払うのではありません。",
+            "ja_en": "The pay does not pay anyone."
+          }
+        },
+        {
+          "text": "di bayar",
+          "meaning": {
+            "en": "di bayar = written apart, as if a place",
+            "ja": "di bayar＝離して書いた形。場所の di になる",
+            "ja_en": "di bayar = written apart. Becomes the di of place"
+          },
+          "why": {
+            "en": "The prefix is joined, and the time word akan is missing.",
+            "ja": "接頭辞はつけて書きます。予定を表す akan もありません。",
+            "ja_en": "The prefix is joined. The akan of plan is missing too."
+          }
+        }
+      ],
+      "rule": {
+        "en": "di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out.",
+        "ja": "di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。",
+        "ja_en": "di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said."
+      }
+    },
+    {
+      "id": "ms-pas-37",
+      "type": "choose",
+      "band": 2,
+      "topic": "notices",
+      "context": "Reading a sign in a training room",
+      "prompt": "Telefon bimbit ___ semasa latihan.",
+      "options": [
+        {
+          "text": "hendaklah dimatikan",
+          "meaning": {
+            "en": "hendaklah dimatikan = must be switched off",
+            "ja": "hendaklah dimatikan＝電源を切ってください（規則）",
+            "ja_en": "hendaklah dimatikan = must be switched off (rule)"
+          },
+          "why": {
+            "en": "hendaklah + di-: the usual pattern for a written rule.",
+            "ja": "hendaklah＋di- は、書かれた規則の決まった形です。",
+            "ja_en": "hendaklah + di- is the set form for written rules."
+          }
+        },
+        {
+          "text": "hendak mematikan",
+          "meaning": {
+            "en": "hendak mematikan = wants to switch off",
+            "ja": "hendak mematikan＝切りたがっている",
+            "ja_en": "hendak mematikan = wants to switch off"
+          },
+          "why": {
+            "en": "hendak is \"want to\". hendaklah is \"must\".",
+            "ja": "hendak は「〜したい」、hendaklah は「〜すること」です。",
+            "ja_en": "hendak is \"want to\"; hendaklah is \"must\"."
+          }
+        },
+        {
+          "text": "sudah mati",
+          "meaning": {
+            "en": "sudah mati = is dead, has gone off",
+            "ja": "sudah mati＝切れている、死んでいる",
+            "ja_en": "sudah mati = is off, dead"
+          },
+          "why": {
+            "en": "That describes the phone. It is not a rule.",
+            "ja": "状態の説明で、規則ではありません。",
+            "ja_en": "It describes a state, not a rule."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Notices: dilarang ..., tidak dibenarkan ..., hendaklah di-..., sila ....",
+        "ja": "お知らせの形：dilarang …、tidak dibenarkan …、hendaklah di-…、sila …。",
+        "ja_en": "Notice patterns: dilarang ..., tidak dibenarkan ..., hendaklah di-..., sila ...."
+      }
+    },
+    {
+      "id": "ms-pas-38",
+      "type": "choose",
+      "band": 3,
+      "topic": "notices",
+      "context": "Reading a receipt",
+      "prompt": "Barang yang telah dibeli ___.",
+      "options": [
+        {
+          "text": "tidak boleh dikembalikan",
+          "meaning": {
+            "en": "tidak boleh dikembalikan = cannot be returned",
+            "ja": "tidak boleh dikembalikan＝返品できません",
+            "ja_en": "tidak boleh dikembalikan = cannot be returned"
+          },
+          "why": {
+            "en": "Someone returns the goods, so mengembalikan → dikembalikan.",
+            "ja": "品物は返される物なので、mengembalikan → dikembalikan。",
+            "ja_en": "Goods are returned, so mengembalikan → dikembalikan."
+          }
+        },
+        {
+          "text": "tidak boleh kembali",
+          "meaning": {
+            "en": "tidak boleh kembali = cannot come back",
+            "ja": "tidak boleh kembali＝戻って来られない",
+            "ja_en": "tidak boleh kembali = cannot come back"
+          },
+          "why": {
+            "en": "kembali is what a person does: 戻る, not 返す.",
+            "ja": "kembali は「戻る」で、「返す」ではありません。",
+            "ja_en": "kembali is \"go back\", not \"give back\"."
+          }
+        },
+        {
+          "text": "tidak boleh mengembalikan",
+          "meaning": {
+            "en": "tidak boleh mengembalikan = cannot return (something)",
+            "ja": "tidak boleh mengembalikan＝〜を返すことができない",
+            "ja_en": "tidak boleh mengembalikan = cannot return ~"
+          },
+          "why": {
+            "en": "The goods would then be returning something.",
+            "ja": "品物が何かを返すことになります。",
+            "ja_en": "The goods would be returning something."
+          }
+        }
+      ],
+      "rule": {
+        "en": "di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out.",
+        "ja": "di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。",
+        "ja_en": "di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said."
+      }
+    },
+    {
+      "id": "ms-pas-39",
+      "type": "choose",
+      "band": 3,
+      "topic": "japanese",
+      "context": "Complaining about a long queue",
+      "prompt": "Kami ___ menunggu selama sejam di kaunter imigresen.",
+      "options": [
+        {
+          "text": "terpaksa",
+          "meaning": {
+            "en": "terpaksa = had no choice but to",
+            "ja": "terpaksa＝〜させられた、仕方なく〜した",
+            "ja_en": "terpaksa = was made to, had to"
+          },
+          "why": {
+            "en": "待たされた = terpaksa menunggu.",
+            "ja": "「待たされた」は terpaksa menunggu です。",
+            "ja_en": "\"Was made to wait\" is terpaksa menunggu."
+          }
+        },
+        {
+          "text": "memaksa",
+          "meaning": {
+            "en": "memaksa = to force (someone)",
+            "ja": "memaksa＝無理にさせる",
+            "ja_en": "memaksa = to force"
+          },
+          "why": {
+            "en": "You were not forcing anyone.",
+            "ja": "自分がだれかにさせたのではありません。",
+            "ja_en": "You did not make anyone do it."
+          }
+        },
+        {
+          "text": "dipaksakan",
+          "meaning": {
+            "en": "dipaksakan = is imposed; for a rule or a will",
+            "ja": "dipaksakan＝（規則などが）押しつけられる",
+            "ja_en": "dipaksakan = is imposed (a rule, etc.)"
+          },
+          "why": {
+            "en": "It is for rules and ideas, not for people who wait.",
+            "ja": "規則や考えに使い、待つ人には使いません。",
+            "ja_en": "Used for rules and ideas, not for people waiting."
+          }
+        }
+      ],
+      "rule": {
+        "en": "〜させられた = terpaksa + verb (I had no choice). disuruh + verb = someone told me to.",
+        "ja": "「〜させられた」は、terpaksa＋動詞（仕方なく）か、disuruh＋動詞（言われて）です。",
+        "ja_en": "\"Was made to\" is terpaksa + verb (no choice) or disuruh + verb (was told to)."
+      }
+    },
+    {
+      "id": "ms-pas-40",
+      "type": "choose",
+      "band": 4,
+      "topic": "notices",
+      "context": "Writing to job applicants",
+      "prompt": "Keputusan temu duga ___ melalui e-mel selewat-lewatnya pada 15 Januari.",
+      "options": [
+        {
+          "text": "akan dimaklumkan",
+          "meaning": {
+            "en": "akan dimaklumkan = will be announced, made known",
+            "ja": "akan dimaklumkan＝通知される予定",
+            "ja_en": "akan dimaklumkan = will be notified"
+          },
+          "why": {
+            "en": "The result is the subject: akan + di-.",
+            "ja": "結果が主語なので akan＋di-。",
+            "ja_en": "The result is the subject, so akan + di-."
+          }
+        },
+        {
+          "text": "akan memaklumkan",
+          "meaning": {
+            "en": "akan memaklumkan = will inform",
+            "ja": "akan memaklumkan＝〜に知らせる予定",
+            "ja_en": "akan memaklumkan = will inform ~"
+          },
+          "why": {
+            "en": "The result does not inform anyone.",
+            "ja": "結果がだれかに知らせるのではありません。",
+            "ja_en": "The result does not inform anyone."
+          }
+        },
+        {
+          "text": "akan maklum",
+          "meaning": {
+            "en": "akan maklum = will be aware",
+            "ja": "akan maklum＝承知するだろう",
+            "ja_en": "akan maklum = will be aware"
+          },
+          "why": {
+            "en": "maklum is for people who know something.",
+            "ja": "maklum は人が知っていることを表します。",
+            "ja_en": "maklum expresses that a person knows."
+          }
+        }
+      ],
+      "rule": {
+        "en": "di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out.",
+        "ja": "di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。",
+        "ja_en": "di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said."
+      }
+    },
+    {
+      "id": "ms-pas-41",
+      "type": "choose",
+      "band": 4,
+      "topic": "notices",
+      "context": "Announcing road works",
+      "prompt": "Orang ramai ___ menggunakan jalan alternatif dari 10 hingga 12 Januari.",
+      "options": [
+        {
+          "text": "dinasihatkan supaya",
+          "meaning": {
+            "en": "dinasihatkan supaya = are advised to",
+            "ja": "dinasihatkan supaya＝〜するようお願いします（助言）",
+            "ja_en": "dinasihatkan supaya = are advised to"
+          },
+          "why": {
+            "en": "Notices speak to the public in the passive: dinasihatkan, diminta, dijemput.",
+            "ja": "お知らせでは、みんなを主語にして受け身で言います：dinasihatkan, diminta, dijemput。",
+            "ja_en": "Notices make the public the subject in the passive: dinasihatkan, diminta, dijemput."
+          }
+        },
+        {
+          "text": "menasihatkan supaya",
+          "meaning": {
+            "en": "menasihatkan supaya = advise (someone) to",
+            "ja": "menasihatkan supaya＝〜するよう助言する",
+            "ja_en": "menasihatkan supaya = advise to"
+          },
+          "why": {
+            "en": "The public is being advised, not giving advice.",
+            "ja": "助言されるのは市民の方です。",
+            "ja_en": "The public is the one being advised."
+          }
+        },
+        {
+          "text": "dinasihatkan oleh",
+          "meaning": {
+            "en": "dinasihatkan oleh = are advised by",
+            "ja": "dinasihatkan oleh＝〜に助言される",
+            "ja_en": "dinasihatkan oleh = are advised by"
+          },
+          "why": {
+            "en": "After oleh comes a person, not menggunakan.",
+            "ja": "oleh の後は人で、menggunakan は来ません。",
+            "ja_en": "After oleh comes a person, not menggunakan."
+          }
+        }
+      ],
+      "rule": {
+        "en": "di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out.",
+        "ja": "di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。",
+        "ja_en": "di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said."
+      }
+    },
+    {
+      "id": "ms-pas-42",
+      "type": "build",
+      "band": 4,
+      "topic": "notices",
+      "context": "Announcing the opening of applications",
+      "target": "Permohonan yang tidak lengkap tidak akan dipertimbangkan.",
+      "distractors": [
+        "mempertimbangkan"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "tidak akan + di- = will not be. Formal and firm, without naming anyone.",
+        "ja": "tidak akan＋di-＝「〜されません」。だれも名指ししない、改まった断り方です。",
+        "ja_en": "tidak akan + di- = \"will not be\". A formal refusal that names nobody."
+      }
+    },
+    {
+      "id": "ms-pas-43",
+      "type": "choose",
+      "band": 4,
+      "topic": "notices",
+      "context": "Announcing a change of address",
+      "prompt": "Mulai 1 Februari, semua urusan pejabat ___ ke bangunan baharu di Bangsar.",
+      "options": [
+        {
+          "text": "akan dipindahkan",
+          "meaning": {
+            "en": "akan dipindahkan = will be moved",
+            "ja": "akan dipindahkan＝移される予定",
+            "ja_en": "akan dipindahkan = will be moved"
+          },
+          "why": {
+            "en": "memindahkan → dipindahkan. The -kan stays.",
+            "ja": "memindahkan → dipindahkan。-kan は残ります。",
+            "ja_en": "memindahkan → dipindahkan. -kan stays."
+          }
+        },
+        {
+          "text": "akan memindahkan",
+          "meaning": {
+            "en": "akan memindahkan = will move (something)",
+            "ja": "akan memindahkan＝〜を移す予定",
+            "ja_en": "akan memindahkan = will move ~"
+          },
+          "why": {
+            "en": "The office work does not move something else.",
+            "ja": "業務が何かを移すのではありません。",
+            "ja_en": "The office work does not move anything."
+          }
+        },
+        {
+          "text": "akan dipindah",
+          "meaning": {
+            "en": "akan dipindah = the -kan is missing",
+            "ja": "akan dipindah＝-kan が足りない形",
+            "ja_en": "akan dipindah = a form missing -kan"
+          },
+          "why": {
+            "en": "pindah = move oneself. pindahkan = move something.",
+            "ja": "pindah は「自分が移る」、pindahkan は「〜を移す」です。",
+            "ja_en": "pindah = move oneself; pindahkan = move something."
+          }
+        }
+      ],
+      "rule": {
+        "en": "di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out.",
+        "ja": "di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。",
+        "ja_en": "di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said."
+      }
+    },
+    {
+      "id": "ms-pas-44",
+      "type": "choose",
+      "band": 4,
+      "topic": "japanese",
+      "context": "Describing a problem without blaming",
+      "prompt": "Terdapat beberapa kesilapan dalam laporan yang ___ semalam.",
+      "options": [
+        {
+          "text": "kami edarkan",
+          "meaning": {
+            "en": "kami edarkan = that we handed out",
+            "ja": "kami edarkan＝私たちが配った",
+            "ja_en": "kami edarkan = that we handed out"
+          },
+          "why": {
+            "en": "Your side did it: yang + kami + root. It is honest and correct.",
+            "ja": "自分たちがしたので yang＋kami＋語根。正直で正しい言い方です。",
+            "ja_en": "Your side did it, so yang + kami + root. Honest and correct."
+          }
+        },
+        {
+          "text": "diedarkan kami",
+          "meaning": {
+            "en": "diedarkan kami = di- with kami",
+            "ja": "diedarkan kami＝kami に di- を使った形",
+            "ja_en": "diedarkan kami = di- with kami"
+          },
+          "why": {
+            "en": "Say kami edarkan, or just yang diedarkan semalam.",
+            "ja": "kami edarkan か、yang diedarkan semalam とします。",
+            "ja_en": "Use kami edarkan or yang diedarkan semalam."
+          }
+        },
+        {
+          "text": "mengedarkan kami",
+          "meaning": {
+            "en": "mengedarkan kami = that handed us out",
+            "ja": "mengedarkan kami＝私たちを配った",
+            "ja_en": "mengedarkan kami = handed us out"
+          },
+          "why": {
+            "en": "The report did not hand you out.",
+            "ja": "報告書が私たちを配ったことになります。",
+            "ja_en": "The report would have handed us out."
+          }
+        }
+      ],
+      "rule": {
+        "en": "With saya, kami, kita, anda or awak as the doer, there is no di-: thing + (sudah) + saya + root. Surat itu sudah saya hantar.",
+        "ja": "する人が saya・kami・kita・anda・awak のときは di- を使いません。物＋(sudah)＋saya＋語根：Surat itu sudah saya hantar。",
+        "ja_en": "When the doer is saya, kami, kita, anda, awak, do not use di-. Thing + (sudah) + saya + root: Surat itu sudah saya hantar."
+      }
+    },
+    {
+      "id": "ms-pas-45",
+      "type": "fix",
+      "band": 4,
+      "topic": "notices",
+      "context": "Writing a club rule",
+      "sentence": "Yuran yang telah dibayar tidak akan [memulangkan].",
+      "options": [
+        {
+          "text": "dipulangkan",
+          "meaning": {
+            "en": "dipulangkan = be given back",
+            "ja": "dipulangkan＝返される",
+            "ja_en": "dipulangkan = be returned"
+          },
+          "why": {
+            "en": "The fee is the subject, so di-.",
+            "ja": "会費が主語なので di- です。",
+            "ja_en": "The fee is the subject, so di-."
+          }
+        },
+        {
+          "text": "pulang",
+          "meaning": {
+            "en": "pulang = go home",
+            "ja": "pulang＝家に帰る",
+            "ja_en": "pulang = go home"
+          },
+          "why": {
+            "en": "Money does not go home by itself.",
+            "ja": "お金がひとりで帰るわけではありません。",
+            "ja_en": "Money does not go home by itself."
+          }
+        },
+        {
+          "text": "dipulangi",
+          "meaning": {
+            "en": "dipulangi = not a word in use",
+            "ja": "dipulangi＝使われない形",
+            "ja_en": "dipulangi = a form not in use"
+          },
+          "why": {
+            "en": "The fee moves back to you, so -kan.",
+            "ja": "会費が戻るので -kan です。",
+            "ja_en": "The fee goes back, so -kan."
+          }
+        }
+      ],
+      "corrected": "Yuran yang telah dibayar tidak akan dipulangkan.",
+      "rule": {
+        "en": "tidak akan + di- = will not be. Formal and firm, without naming anyone.",
+        "ja": "tidak akan＋di-＝「〜されません」。だれも名指ししない、改まった断り方です。",
+        "ja_en": "tidak akan + di- = \"will not be\". A formal refusal that names nobody."
+      }
+    },
+    {
+      "id": "ms-pas-46",
+      "type": "build",
+      "band": 4,
+      "topic": "di",
+      "context": "Summarising a meeting",
+      "target": "Beberapa cadangan telah dikemukakan oleh wakil pekerja.",
+      "distractors": [
+        "mengemukakan"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out.",
+        "ja": "di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。",
+        "ja_en": "di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said."
+      }
+    }
+  ]
+}

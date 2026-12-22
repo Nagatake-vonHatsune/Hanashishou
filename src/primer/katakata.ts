@@ -44,4 +44,21 @@ export const KATAKATA_STAGES: { id: 'a1' | 'a2'; chapters: KatakataChapter[] }[]
   },
 ];
 
+/** Kata-Kata's beginner trouble spots, Jangan Silap! (A1 to A2): Focus lists them for Malay learners before its own packs, which
+ *  start at B1. The ids are Kata-Kata's pack ids (its src/core/silap.ts), the chapter is where each one opens. */
+export const KATAKATA_SILAP: { id: string; chapter: number; title: string; about: Text3 }[] = [
+  { id: 'salam', chapter: 1, title: 'Salam & Sapaan', about: { en: 'greetings by the clock and set replies', ja: '時間帯のあいさつと決まった返事', ms: 'salam mengikut waktu dan balasan tetap' } },
+  { id: 'ganti', chapter: 2, title: 'Saya, Awak, Kami, Kita', about: { en: 'I, you, we, they', ja: '私・あなた・私たち・彼ら', ms: 'kata ganti nama' } },
+  { id: 'susunan', chapter: 2, title: 'Susunan Kata', about: { en: 'what comes after the noun', ja: '名詞の後に来る言葉', ms: 'kata yang hadir selepas kata nama' } },
+  { id: 'yang', chapter: 2, title: '-nya & yang', about: { en: 'his, her, its, and "the … one"', ja: '「その〜」と「〜の」', ms: '-nya dan yang' } },
+  { id: 'ada', chapter: 2, title: 'Ada, Ialah, Adalah', about: { en: 'have, and Malay without "is"', ja: '「ある」と、「です」のないマレー語', ms: 'ada, ialah dan adalah' } },
+  { id: 'di', chapter: 2, title: 'Di & di-', about: { en: 'at a place, or the passive', ja: '場所の di と受け身の di-', ms: 'kata sendi di dan awalan di-' } },
+  { id: 'tidak', chapter: 3, title: 'Tidak & Bukan', about: { en: 'two words for "not"', ja: '二つの否定', ms: 'dua kata nafi' } },
+  { id: 'bilangan', chapter: 8, title: 'Penjodoh Bilangan', about: { en: 'counting words', ja: '助数詞', ms: 'orang, ekor, buah dan lain-lain' } },
+  { id: 'ganda', chapter: 8, title: 'Kata Ganda', about: { en: 'doubled words for more than one', ja: '重ね言葉（複数）', ms: 'buku-buku dan bila tidak perlu' } },
+  { id: 'modal', chapter: 13, title: 'Boleh, Perlu, Patut', about: { en: 'may, need, should, must', ja: '許可・必要・助言', ms: 'boleh, perlu, patut, mesti' } },
+  { id: 'cakap', chapter: 17, title: 'Cakap & Tulis', about: { en: 'spoken and written Malay', ja: '話し言葉と書き言葉', ms: 'bahasa lisan dan tulisan' } },
+];
+export const katakataSilapUrl = (id: string) => `${KATAKATA_ORIGIN}#/silap/ms/${id}`;
+
 export const katakataChapterUrl = (chapter: number) => `${KATAKATA_ORIGIN}#/sedia/${chapter}`;

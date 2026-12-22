@@ -1,0 +1,2325 @@
+{
+  "id": "ja-forms",
+  "kind": "grammar",
+  "icon": "🔧",
+  "order": 6,
+  "group": "trouble",
+  "title": {
+    "en": "Verb and adjective forms",
+    "ja": "動詞と形容詞の形",
+    "ms": "Bentuk kata kerja dan kata adjektif"
+  },
+  "summary": {
+    "en": "て-form, negatives, い and な adjectives, and describing a noun. Malay words do not change like this, so these slips are very common.",
+    "ja": "て形、否定と過去、い形容詞と な形容詞、名詞を説明する形。マレー語にはこのような変化がないので、とてもよくあるまちがいです。",
+    "ms": "Bentuk て, nafi dan lampau, kata adjektif い dan な, serta cara menerangkan kata nama. Kata Melayu tidak berubah begini, jadi kesilapan ini sangat biasa."
+  },
+  "topics": {
+    "te_form": {
+      "en": "て-form and た-form",
+      "ja": "て形と た形",
+      "ms": "Bentuk て dan bentuk た"
+    },
+    "nai_ta": {
+      "en": "Negative and past forms",
+      "ja": "否定の形と過去の形",
+      "ms": "Bentuk nafi dan bentuk lampau"
+    },
+    "i_na": {
+      "en": "い adjectives and な adjectives",
+      "ja": "い形容詞と な形容詞",
+      "ms": "Kata adjektif い dan な"
+    },
+    "modifiers": {
+      "en": "Describing a noun (Malay \"yang\")",
+      "ja": "名詞を説明する（マレー語の yang）",
+      "ms": "Menerangkan kata nama (\"yang\")"
+    }
+  },
+  "items": [
+    {
+      "id": "ja-frm-01",
+      "type": "choose",
+      "band": 2,
+      "topic": "te_form",
+      "context": "Asking a colleague to wait at reception",
+      "prompt": "すみません、ここで少し___ください。",
+      "options": [
+        {
+          "text": "待って",
+          "meaning": {
+            "en": "待って = て-form of 待つ, to wait",
+            "ms": "待って = bentuk て bagi 待つ, menunggu"
+          },
+          "why": {
+            "en": "待つ ends in つ, so it becomes 待って.",
+            "ms": "待つ berakhir dengan つ, jadi ia menjadi 待って."
+          }
+        },
+        {
+          "text": "待ちて",
+          "meaning": {
+            "en": "待ちて = not a form; the ます stem 待ち does not take て here",
+            "ms": "待ちて = bukan bentuk yang wujud; pangkal ます 待ち tidak terus menerima て"
+          },
+          "why": {
+            "en": "You cannot add て to the ます stem of a group 1 verb that ends in つ.",
+            "ms": "て tidak boleh ditambah pada pangkal ます kata kerja kumpulan 1 yang berakhir つ."
+          }
+        },
+        {
+          "text": "待つて",
+          "meaning": {
+            "en": "待つて = not a form; the つ must become small っ",
+            "ms": "待つて = bukan bentuk yang wujud; つ mesti menjadi っ kecil"
+          },
+          "why": {
+            "en": "The つ changes into small っ: 待って.",
+            "ms": "つ bertukar menjadi っ kecil: 待って."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Group 1 て-form by ending: う・つ・る→って, む・ぶ・ぬ→んで, く→いて, ぐ→いで, す→して. Only 行く is odd: 行って.",
+        "ms": "Bentuk て kumpulan 1 ikut akhiran: う・つ・る→って, む・ぶ・ぬ→んで, く→いて, ぐ→いで, す→して. Hanya 行く lain: 行って."
+      }
+    },
+    {
+      "id": "ja-frm-02",
+      "type": "choose",
+      "band": 2,
+      "topic": "te_form",
+      "context": "Telling a visitor how to open the document",
+      "prompt": "このボタンを___、名前を書いてください。",
+      "options": [
+        {
+          "text": "押して",
+          "meaning": {
+            "en": "押して = て-form of 押す, to press",
+            "ms": "押して = bentuk て bagi 押す, menekan"
+          },
+          "why": {
+            "en": "Verbs in す become して: 押して, 話して, 貸して.",
+            "ms": "Kata kerja す menjadi して: 押して, 話して, 貸して."
+          }
+        },
+        {
+          "text": "押って",
+          "meaning": {
+            "en": "押って = not a form; って is for う, つ and る",
+            "ms": "押って = bukan bentuk yang wujud; って untuk う, つ dan る"
+          },
+          "why": {
+            "en": "って belongs to verbs in う, つ and る, not す.",
+            "ms": "って untuk kata kerja う, つ dan る, bukan す."
+          }
+        },
+        {
+          "text": "押すて",
+          "meaning": {
+            "en": "押すて = not a form; て cannot follow the dictionary form",
+            "ms": "押すて = bukan bentuk yang wujud; て tidak boleh mengikuti bentuk kamus"
+          },
+          "why": {
+            "en": "Malay simply lines verbs up (tekan, tulis). Japanese must change the first one.",
+            "ms": "Bahasa Melayu hanya menyusun kata kerja (tekan, tulis). Bahasa Jepun mesti mengubah yang pertama."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Group 1 て-form by ending: う・つ・る→って, む・ぶ・ぬ→んで, く→いて, ぐ→いで, す→して. Only 行く is odd: 行って.",
+        "ms": "Bentuk て kumpulan 1 ikut akhiran: う・つ・る→って, む・ぶ・ぬ→んで, く→いて, ぐ→いで, す→して. Hanya 行く lain: 行って."
+      }
+    },
+    {
+      "id": "ja-frm-03",
+      "type": "choose",
+      "band": 2,
+      "topic": "te_form",
+      "context": "Explaining the way home after work",
+      "prompt": "今日は早く家に___、休みたいです。",
+      "options": [
+        {
+          "text": "帰って",
+          "meaning": {
+            "en": "帰って = て-form of 帰る, to go home; it is group 1",
+            "ms": "帰って = bentuk て bagi 帰る, pulang; ia kumpulan 1"
+          },
+          "why": {
+            "en": "帰る looks like group 2 but is group 1: 帰って, 帰ります.",
+            "ms": "帰る nampak seperti kumpulan 2 tetapi sebenarnya kumpulan 1: 帰って, 帰ります."
+          }
+        },
+        {
+          "text": "帰て",
+          "meaning": {
+            "en": "帰て = the group 2 pattern, which 帰る does not follow",
+            "ms": "帰て = pola kumpulan 2, yang tidak diikuti oleh 帰る"
+          },
+          "why": {
+            "en": "Dropping る works for 食べる, not for 帰る.",
+            "ms": "Membuang る sesuai untuk 食べる, bukan 帰る."
+          }
+        },
+        {
+          "text": "帰りて",
+          "meaning": {
+            "en": "帰りて = not a form in modern Japanese; stem plus て",
+            "ms": "帰りて = tidak wujud dalam bahasa Jepun moden; pangkal campur て"
+          },
+          "why": {
+            "en": "The ます stem 帰り needs っ, not り, before て.",
+            "ms": "Pangkal ます 帰り memerlukan っ, bukan り, sebelum て."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Group 2 verbs just drop る: 食べる→食べて, 見る→見て. But 帰る, 入る, 切る, 知る and 走る are group 1: 帰って, 入って.",
+        "ms": "Kata kerja kumpulan 2 hanya buang る: 食べる→食べて, 見る→見て. Tetapi 帰る, 入る, 切る, 知る dan 走る ialah kumpulan 1: 帰って, 入って."
+      }
+    },
+    {
+      "id": "ja-frm-04",
+      "type": "choose",
+      "band": 2,
+      "topic": "te_form",
+      "context": "Giving directions on the phone, Shah Alam",
+      "prompt": "駅を出たら、まっすぐ___、二つ目の信号を右に曲がってください。",
+      "options": [
+        {
+          "text": "行って",
+          "meaning": {
+            "en": "行って = て-form of 行く, the one exception",
+            "ms": "行って = bentuk て bagi 行く, satu-satunya pengecualian"
+          },
+          "why": {
+            "en": "Other verbs in く become いて (書いて), but 行く becomes 行って.",
+            "ms": "Kata kerja く yang lain menjadi いて (書いて), tetapi 行く menjadi 行って."
+          }
+        },
+        {
+          "text": "行いて",
+          "meaning": {
+            "en": "行いて = the usual く pattern, wrong for 行く",
+            "ms": "行いて = pola く biasa, salah bagi 行く"
+          },
+          "why": {
+            "en": "行く is the exception to く→いて.",
+            "ms": "行く ialah pengecualian bagi く→いて."
+          }
+        },
+        {
+          "text": "行きて",
+          "meaning": {
+            "en": "行きて = not a form; stem plus て",
+            "ms": "行きて = bukan bentuk yang wujud; pangkal campur て"
+          },
+          "why": {
+            "en": "The ます stem does not take て here.",
+            "ms": "Pangkal ます tidak terus menerima て di sini."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Group 1 て-form by ending: う・つ・る→って, む・ぶ・ぬ→んで, く→いて, ぐ→いで, す→して. Only 行く is odd: 行って.",
+        "ms": "Bentuk て kumpulan 1 ikut akhiran: う・つ・る→って, む・ぶ・ぬ→んで, く→いて, ぐ→いで, す→して. Hanya 行く lain: 行って."
+      }
+    },
+    {
+      "id": "ja-frm-05",
+      "type": "fix",
+      "band": 2,
+      "topic": "te_form",
+      "context": "Telling a colleague about lunch",
+      "sentence": "昨日は 新しい 店で ラーメンを [食べって]、 コーヒーを 飲みました。",
+      "options": [
+        {
+          "text": "食べて",
+          "meaning": {
+            "en": "食べて = て-form of 食べる; just drop る",
+            "ms": "食べて = bentuk て bagi 食べる; buang る sahaja"
+          },
+          "why": {
+            "en": "食べる is group 2: drop る and add て, with no small っ.",
+            "ms": "食べる ialah kumpulan 2: buang る dan tambah て, tanpa っ kecil."
+          }
+        },
+        {
+          "text": "食べんで",
+          "meaning": {
+            "en": "食べんで = the pattern for む, ぶ and ぬ verbs",
+            "ms": "食べんで = pola bagi kata kerja む, ぶ dan ぬ"
+          },
+          "why": {
+            "en": "んで is for verbs such as 飲む→飲んで.",
+            "ms": "んで untuk kata kerja seperti 飲む→飲んで."
+          }
+        },
+        {
+          "text": "食べいて",
+          "meaning": {
+            "en": "食べいて = the pattern for く verbs",
+            "ms": "食べいて = pola bagi kata kerja く"
+          },
+          "why": {
+            "en": "いて is for verbs such as 書く→書いて.",
+            "ms": "いて untuk kata kerja seperti 書く→書いて."
+          }
+        }
+      ],
+      "corrected": "昨日は 新しい 店で ラーメンを 食べて、 コーヒーを 飲みました。",
+      "rule": {
+        "en": "Group 2 verbs just drop る: 食べる→食べて, 見る→見て. But 帰る, 入る, 切る, 知る and 走る are group 1: 帰って, 入って.",
+        "ms": "Kata kerja kumpulan 2 hanya buang る: 食べる→食べて, 見る→見て. Tetapi 帰る, 入る, 切る, 知る dan 走る ialah kumpulan 1: 帰って, 入って."
+      }
+    },
+    {
+      "id": "ja-frm-06",
+      "type": "build",
+      "band": 2,
+      "topic": "te_form",
+      "context": "Asking a colleague to read and sign a form",
+      "target": "この 紙を 読んで、 ここに サインして ください。",
+      "distractors": [
+        "読みて"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "Verbs in む become んで: 読む→読んで. Join actions in order with て, where Malay would use \"dan\" or \"lalu\".",
+        "ms": "Kata kerja む menjadi んで: 読む→読んで. Sambung perbuatan mengikut urutan dengan て, sedangkan bahasa Melayu guna \"dan\" atau \"lalu\"."
+      }
+    },
+    {
+      "id": "ja-frm-07",
+      "type": "choose",
+      "band": 3,
+      "topic": "te_form",
+      "context": "Explaining why the delivery is late, Port Klang",
+      "prompt": "道が込んでいて、30分も___しまいました。",
+      "options": [
+        {
+          "text": "遅れて",
+          "meaning": {
+            "en": "遅れて = て-form of 遅れる, to be late; group 2",
+            "ms": "遅れて = bentuk て bagi 遅れる, lambat; kumpulan 2"
+          },
+          "why": {
+            "en": "遅れる is group 2, so 遅れて. て + しまう shows regret.",
+            "ms": "遅れる ialah kumpulan 2, jadi 遅れて. て + しまう menunjukkan rasa kesal."
+          }
+        },
+        {
+          "text": "遅れって",
+          "meaning": {
+            "en": "遅れって = the group 1 pattern, wrong for 遅れる",
+            "ms": "遅れって = pola kumpulan 1, salah bagi 遅れる"
+          },
+          "why": {
+            "en": "Verbs in れる such as 遅れる are group 2 and take no small っ.",
+            "ms": "Kata kerja れる seperti 遅れる ialah kumpulan 2, tanpa っ kecil."
+          }
+        },
+        {
+          "text": "遅くて",
+          "meaning": {
+            "en": "遅くて = \"late, so\"; from the adjective 遅い",
+            "ms": "遅くて = \"lambat, jadi\"; daripada kata adjektif 遅い"
+          },
+          "why": {
+            "en": "しまう follows a verb, and 遅い is an adjective.",
+            "ms": "しまう mengikuti kata kerja, sedangkan 遅い kata adjektif."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Group 2 verbs just drop る: 食べる→食べて, 見る→見て. But 帰る, 入る, 切る, 知る and 走る are group 1: 帰って, 入って.",
+        "ms": "Kata kerja kumpulan 2 hanya buang る: 食べる→食べて, 見る→見て. Tetapi 帰る, 入る, 切る, 知る dan 走る ialah kumpulan 1: 帰って, 入って."
+      }
+    },
+    {
+      "id": "ja-frm-08",
+      "type": "choose",
+      "band": 3,
+      "topic": "te_form",
+      "context": "Handover at the end of a shift, Penang plant",
+      "prompt": "帰る前に、電気を___、かぎをかけるのを忘れないでください。",
+      "options": [
+        {
+          "text": "消して",
+          "meaning": {
+            "en": "消して = て-form of 消す, to turn off",
+            "ms": "消して = bentuk て bagi 消す, memadamkan"
+          },
+          "why": {
+            "en": "You turn it off yourself: 消す, and す becomes して.",
+            "ms": "Anda yang memadamkannya: 消す, dan す menjadi して."
+          }
+        },
+        {
+          "text": "消えて",
+          "meaning": {
+            "en": "消えて = \"goes off by itself\"; from 消える",
+            "ms": "消えて = \"terpadam sendiri\"; daripada 消える"
+          },
+          "why": {
+            "en": "消える does not take を. It is the lights going off by themselves.",
+            "ms": "消える tidak menggunakan を. Ia bermaksud lampu terpadam sendiri."
+          }
+        },
+        {
+          "text": "消って",
+          "meaning": {
+            "en": "消って = not a form of 消す",
+            "ms": "消って = bukan bentuk bagi 消す"
+          },
+          "why": {
+            "en": "す verbs never take って.",
+            "ms": "Kata kerja す tidak sekali-kali menerima って."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Group 1 て-form by ending: う・つ・る→って, む・ぶ・ぬ→んで, く→いて, ぐ→いで, す→して. Only 行く is odd: 行って.",
+        "ms": "Bentuk て kumpulan 1 ikut akhiran: う・つ・る→って, む・ぶ・ぬ→んで, く→いて, ぐ→いで, す→して. Hanya 行く lain: 行って."
+      }
+    },
+    {
+      "id": "ja-frm-09",
+      "type": "choose",
+      "band": 3,
+      "topic": "te_form",
+      "context": "Asking whether someone has tried the new system",
+      "prompt": "新しいシステムを一度___ことがありますか。",
+      "options": [
+        {
+          "text": "使った",
+          "meaning": {
+            "en": "使った = plain past of 使う; with ことがある it means \"have ever used\"",
+            "ms": "使った = bentuk lampau biasa bagi 使う; dengan ことがある bermaksud \"pernah guna\""
+          },
+          "why": {
+            "en": "Experience is た-form + ことがある, like Malay \"pernah\".",
+            "ms": "Pengalaman ialah bentuk た + ことがある, seperti \"pernah\"."
+          }
+        },
+        {
+          "text": "使う",
+          "meaning": {
+            "en": "使う = to use; 使うことがある means \"sometimes use\"",
+            "ms": "使う = menggunakan; 使うことがある bermaksud \"kadang-kadang guna\""
+          },
+          "why": {
+            "en": "Without た it means \"there are times when you use it\", which clashes with 一度.",
+            "ms": "Tanpa た maksudnya \"ada kalanya guna\", yang bercanggah dengan 一度."
+          }
+        },
+        {
+          "text": "使って",
+          "meaning": {
+            "en": "使って = て-form; it cannot come before ことがある",
+            "ms": "使って = bentuk て; tidak boleh hadir sebelum ことがある"
+          },
+          "why": {
+            "en": "こと is a noun, so the verb before it is a plain form, not て.",
+            "ms": "こと ialah kata nama, jadi kata kerja sebelumnya bentuk biasa, bukan て."
+          }
+        }
+      ],
+      "rule": {
+        "en": "た-form = て-form with た: 使って→使った. た + ことがある = \"pernah\".",
+        "ms": "Bentuk た = bentuk て dengan た: 使って→使った. た + ことがある = \"pernah\"."
+      }
+    },
+    {
+      "id": "ja-frm-10",
+      "type": "fix",
+      "band": 3,
+      "topic": "te_form",
+      "context": "Instructions for a visitor to the plant",
+      "sentence": "工場に [入て] から、 ヘルメットを かぶって ください。",
+      "options": [
+        {
+          "text": "入って",
+          "meaning": {
+            "en": "入って = て-form of 入る, to go in; group 1",
+            "ms": "入って = bentuk て bagi 入る, masuk; kumpulan 1"
+          },
+          "why": {
+            "en": "入る is group 1, like 帰る and 走る: 入って.",
+            "ms": "入る ialah kumpulan 1, seperti 帰る dan 走る: 入って."
+          }
+        },
+        {
+          "text": "入りて",
+          "meaning": {
+            "en": "入りて = not a form in modern Japanese",
+            "ms": "入りて = tidak wujud dalam bahasa Jepun moden"
+          },
+          "why": {
+            "en": "The ます stem cannot take て here.",
+            "ms": "Pangkal ます tidak boleh menerima て di sini."
+          }
+        },
+        {
+          "text": "入れて",
+          "meaning": {
+            "en": "入れて = \"put in\"; て-form of 入れる",
+            "ms": "入れて = \"memasukkan\"; bentuk て bagi 入れる"
+          },
+          "why": {
+            "en": "入れる is putting something in, not walking in.",
+            "ms": "入れる ialah memasukkan sesuatu, bukan berjalan masuk."
+          }
+        }
+      ],
+      "corrected": "工場に 入って から、 ヘルメットを かぶって ください。",
+      "rule": {
+        "en": "Group 2 verbs just drop る: 食べる→食べて, 見る→見て. But 帰る, 入る, 切る, 知る and 走る are group 1: 帰って, 入って.",
+        "ms": "Kata kerja kumpulan 2 hanya buang る: 食べる→食べて, 見る→見て. Tetapi 帰る, 入る, 切る, 知る dan 走る ialah kumpulan 1: 帰って, 入って."
+      }
+    },
+    {
+      "id": "ja-frm-11",
+      "type": "build",
+      "band": 3,
+      "topic": "te_form",
+      "context": "Telling the team how to submit a claim",
+      "target": "領収書を 写真に 撮って、 今週中に アプリで 送って ください。",
+      "distractors": [
+        "撮りて"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "撮る and 送る are group 1: 撮って, 送って.",
+        "ms": "撮る dan 送る ialah kumpulan 1: 撮って, 送って."
+      }
+    },
+    {
+      "id": "ja-frm-12",
+      "type": "choose",
+      "band": 4,
+      "topic": "te_form",
+      "context": "Formal email about a contract",
+      "prompt": "契約内容を再度___、問題がないことを確認いたしました。",
+      "options": [
+        {
+          "text": "見直し",
+          "meaning": {
+            "en": "見直し = the ます stem of 見直す, used as a formal \"and\"",
+            "ms": "見直し = pangkal ます bagi 見直す, digunakan sebagai \"dan\" yang formal"
+          },
+          "why": {
+            "en": "In formal writing the ます stem joins actions, like 見直して in speech.",
+            "ms": "Dalam tulisan formal, pangkal ます menyambung perbuatan, seperti 見直して dalam pertuturan."
+          }
+        },
+        {
+          "text": "見直った",
+          "meaning": {
+            "en": "見直った = not a form of 見直す",
+            "ms": "見直った = bukan bentuk bagi 見直す"
+          },
+          "why": {
+            "en": "す verbs have し, not っ, before た.",
+            "ms": "Kata kerja す mempunyai し, bukan っ, sebelum た."
+          }
+        },
+        {
+          "text": "見直す",
+          "meaning": {
+            "en": "見直す = \"to review\"; the dictionary form ends the sentence",
+            "ms": "見直す = \"menyemak semula\"; bentuk kamus menamatkan ayat"
+          },
+          "why": {
+            "en": "A dictionary form before a comma does not join two actions.",
+            "ms": "Bentuk kamus sebelum koma tidak menyambung dua perbuatan."
+          }
+        }
+      ],
+      "rule": {
+        "en": "In formal writing, the ます stem links clauses: 見直し、確認した. In speech, use て.",
+        "ms": "Dalam tulisan formal, pangkal ます menyambung klausa: 見直し、確認した. Dalam pertuturan, guna て."
+      }
+    },
+    {
+      "id": "ja-frm-13",
+      "type": "choose",
+      "band": 4,
+      "topic": "te_form",
+      "context": "Reporting on a problem to head office",
+      "prompt": "担当者に確認___、原因は部品の不良だと分かりました。",
+      "options": [
+        {
+          "text": "したところ",
+          "meaning": {
+            "en": "したところ = \"when I did so, I found that\"; formal",
+            "ms": "したところ = \"apabila dibuat demikian, didapati\"; formal"
+          },
+          "why": {
+            "en": "た + ところ introduces what you found out.",
+            "ms": "た + ところ memperkenalkan apa yang didapati."
+          }
+        },
+        {
+          "text": "するところ",
+          "meaning": {
+            "en": "するところ = \"about to do\"; the check has not happened",
+            "ms": "するところ = \"baru hendak buat\"; semakan belum berlaku"
+          },
+          "why": {
+            "en": "The cause is already known, so the check is finished: use した.",
+            "ms": "Punca sudah diketahui, jadi semakan sudah selesai: guna した."
+          }
+        },
+        {
+          "text": "してところ",
+          "meaning": {
+            "en": "してところ = not a form; ところ needs a plain form",
+            "ms": "してところ = bukan bentuk yang wujud; ところ perlukan bentuk biasa"
+          },
+          "why": {
+            "en": "ところ is a noun, so て cannot come before it.",
+            "ms": "ところ ialah kata nama, jadi て tidak boleh hadir sebelumnya."
+          }
+        }
+      ],
+      "rule": {
+        "en": "た-form + ところ = \"when I did it, I found out that ...\". Common in reports.",
+        "ms": "Bentuk た + ところ = \"apabila saya buat, didapati ...\". Biasa dalam laporan."
+      }
+    },
+    {
+      "id": "ja-frm-14",
+      "type": "fix",
+      "band": 4,
+      "topic": "te_form",
+      "context": "Written apology to a client",
+      "sentence": "納期に [遅れって] しまい、 誠に 申し訳ございませんでした。",
+      "options": [
+        {
+          "text": "遅れて",
+          "meaning": {
+            "en": "遅れて = て-form of 遅れる, to be late",
+            "ms": "遅れて = bentuk て bagi 遅れる, lewat"
+          },
+          "why": {
+            "en": "遅れる is group 2: no small っ, even in formal writing.",
+            "ms": "遅れる ialah kumpulan 2: tiada っ kecil, walaupun dalam tulisan formal."
+          }
+        },
+        {
+          "text": "遅れんで",
+          "meaning": {
+            "en": "遅れんで = the pattern for む, ぶ and ぬ verbs",
+            "ms": "遅れんで = pola bagi kata kerja む, ぶ dan ぬ"
+          },
+          "why": {
+            "en": "んで does not fit a る verb.",
+            "ms": "んで tidak sesuai dengan kata kerja る."
+          }
+        },
+        {
+          "text": "遅らせて",
+          "meaning": {
+            "en": "遅らせて = \"made it late\"; as if you did it on purpose",
+            "ms": "遅らせて = \"melewatkan\"; seolah-olah sengaja"
+          },
+          "why": {
+            "en": "納期に takes 遅れる. 遅らせる would need を and sounds deliberate.",
+            "ms": "納期に menggunakan 遅れる. 遅らせる memerlukan を dan kedengaran sengaja."
+          }
+        }
+      ],
+      "corrected": "納期に 遅れて しまい、 誠に 申し訳ございませんでした。",
+      "rule": {
+        "en": "Group 2 verbs just drop る: 食べる→食べて, 見る→見て. But 帰る, 入る, 切る, 知る and 走る are group 1: 帰って, 入って.",
+        "ms": "Kata kerja kumpulan 2 hanya buang る: 食べる→食べて, 見る→見て. Tetapi 帰る, 入る, 切る, 知る dan 走る ialah kumpulan 1: 帰って, 入って."
+      }
+    },
+    {
+      "id": "ja-frm-15",
+      "type": "choose",
+      "band": 2,
+      "topic": "nai_ta",
+      "context": "Talking about yesterday's meeting",
+      "prompt": "昨日は会議が___。",
+      "options": [
+        {
+          "text": "ありませんでした",
+          "meaning": {
+            "en": "ありませんでした = there was not; polite past negative",
+            "ms": "ありませんでした = tiada; nafi lampau yang sopan"
+          },
+          "why": {
+            "en": "Polite past negative is ません + でした.",
+            "ms": "Nafi lampau yang sopan ialah ません + でした."
+          }
+        },
+        {
+          "text": "ありないでした",
+          "meaning": {
+            "en": "ありないでした = not a form; ある has no ありない",
+            "ms": "ありないでした = bukan bentuk yang wujud; ある tiada ありない"
+          },
+          "why": {
+            "en": "The negative of ある is ない, and politely ありません.",
+            "ms": "Bentuk nafi ある ialah ない, dan sopannya ありません."
+          }
+        },
+        {
+          "text": "ありませんです",
+          "meaning": {
+            "en": "ありませんです = an odd mix, and not past",
+            "ms": "ありませんです = campuran janggal, dan bukan lampau"
+          },
+          "why": {
+            "en": "昨日 needs a past form. Malay \"tiada\" stays the same, Japanese does not.",
+            "ms": "昨日 memerlukan bentuk lampau. \"Tiada\" tidak berubah, bahasa Jepun berubah."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Yesterday needs a past verb: ありませんでした. Malay \"tidak\" and \"tiada\" show no time, so watch this one.",
+        "ms": "\"Semalam\" memerlukan kata kerja lampau: ありませんでした. \"Tidak\" dan \"tiada\" tidak menunjukkan masa, jadi berhati-hati."
+      }
+    },
+    {
+      "id": "ja-frm-16",
+      "type": "choose",
+      "band": 2,
+      "topic": "nai_ta",
+      "context": "Choosing lunch with a colleague",
+      "prompt": "辛いものはあまり___んです。",
+      "options": [
+        {
+          "text": "食べない",
+          "meaning": {
+            "en": "食べない = plain negative of 食べる, before んです",
+            "ms": "食べない = nafi biasa bagi 食べる, sebelum んです"
+          },
+          "why": {
+            "en": "Before んです use the plain form, and 食べる drops る: 食べない.",
+            "ms": "Sebelum んです guna bentuk biasa, dan 食べる membuang る: 食べない."
+          }
+        },
+        {
+          "text": "食べらない",
+          "meaning": {
+            "en": "食べらない = the group 1 pattern, wrong for 食べる",
+            "ms": "食べらない = pola kumpulan 1, salah bagi 食べる"
+          },
+          "why": {
+            "en": "らない is for group 1 verbs: 帰る→帰らない.",
+            "ms": "らない untuk kumpulan 1: 帰る→帰らない."
+          }
+        },
+        {
+          "text": "食べじゃない",
+          "meaning": {
+            "en": "食べじゃない = the pattern for nouns",
+            "ms": "食べじゃない = pola bagi kata nama"
+          },
+          "why": {
+            "en": "じゃない makes nouns and な adjectives negative, not verbs.",
+            "ms": "じゃない menafikan kata nama dan kata adjektif な, bukan kata kerja."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Negatives: 書く→書かない, 買う→買わない, 食べる→食べない, する→しない, 来る→来ない. Past: ない→なかった.",
+        "ms": "Bentuk nafi: 書く→書かない, 買う→買わない, 食べる→食べない, する→しない, 来る→来ない. Lampau: ない→なかった."
+      }
+    },
+    {
+      "id": "ja-frm-17",
+      "type": "choose",
+      "band": 2,
+      "topic": "nai_ta",
+      "context": "Telling a colleague what is in the fridge",
+      "prompt": "今日は飲み物を___から、のどがかわきました。",
+      "options": [
+        {
+          "text": "買わなかった",
+          "meaning": {
+            "en": "買わなかった = did not buy; plain past negative of 買う",
+            "ms": "買わなかった = tidak membeli; nafi lampau biasa bagi 買う"
+          },
+          "why": {
+            "en": "Verbs in う take わ: 買う→買わない→買わなかった.",
+            "ms": "Kata kerja う menerima わ: 買う→買わない→買わなかった."
+          }
+        },
+        {
+          "text": "買あなかった",
+          "meaning": {
+            "en": "買あなかった = not a form; う becomes わ, not あ",
+            "ms": "買あなかった = bukan bentuk yang wujud; う menjadi わ, bukan あ"
+          },
+          "why": {
+            "en": "Only う verbs are special: わ, not あ.",
+            "ms": "Hanya kata kerja う istimewa: わ, bukan あ."
+          }
+        },
+        {
+          "text": "買わないだった",
+          "meaning": {
+            "en": "買わないだった = not a form; ない itself becomes なかった",
+            "ms": "買わないだった = bukan bentuk yang wujud; ない sendiri menjadi なかった"
+          },
+          "why": {
+            "en": "だった follows nouns. ない changes like an い adjective.",
+            "ms": "だった mengikuti kata nama. ない berubah seperti kata adjektif い."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Negatives: 書く→書かない, 買う→買わない, 食べる→食べない, する→しない, 来る→来ない. Past: ない→なかった.",
+        "ms": "Bentuk nafi: 書く→書かない, 買う→買わない, 食べる→食べない, する→しない, 来る→来ない. Lampau: ない→なかった."
+      }
+    },
+    {
+      "id": "ja-frm-18",
+      "type": "choose",
+      "band": 2,
+      "topic": "nai_ta",
+      "context": "Asking about a day off",
+      "prompt": "明日は会社に___もいいですか。",
+      "options": [
+        {
+          "text": "来なくて",
+          "meaning": {
+            "en": "来なくて = \"even if I do not come\" with もいい; read こなくて",
+            "ms": "来なくて = \"tidak datang pun\" dengan もいい; dibaca こなくて"
+          },
+          "why": {
+            "en": "No need to: ない→なくてもいい. Read 来ない as こない.",
+            "ms": "Tidak perlu: ない→なくてもいい. Baca 来ない sebagai こない."
+          }
+        },
+        {
+          "text": "来ないで",
+          "meaning": {
+            "en": "来ないで = \"without coming\" or \"do not come\"",
+            "ms": "来ないで = \"tanpa datang\" atau \"jangan datang\""
+          },
+          "why": {
+            "en": "ないで does not join with もいい.",
+            "ms": "ないで tidak bergabung dengan もいい."
+          }
+        },
+        {
+          "text": "来なく",
+          "meaning": {
+            "en": "来なく = a loose stem; it needs て before もいい",
+            "ms": "来なく = pangkal sahaja; perlukan て sebelum もいい"
+          },
+          "why": {
+            "en": "もいい follows て: なくてもいい.",
+            "ms": "もいい mengikuti て: なくてもいい."
+          }
+        }
+      ],
+      "rule": {
+        "en": "なくてもいい = \"tidak perlu\". なければならない = \"mesti\".",
+        "ms": "なくてもいい = \"tidak perlu\". なければならない = \"mesti\"."
+      }
+    },
+    {
+      "id": "ja-frm-19",
+      "type": "fix",
+      "band": 2,
+      "topic": "nai_ta",
+      "context": "Talking about the weekend",
+      "sentence": "週末は どこにも [行くなかった] です。",
+      "options": [
+        {
+          "text": "行かなかった",
+          "meaning": {
+            "en": "行かなかった = did not go; plain past negative of 行く",
+            "ms": "行かなかった = tidak pergi; nafi lampau biasa bagi 行く"
+          },
+          "why": {
+            "en": "く becomes か before ない: 行かない→行かなかった.",
+            "ms": "く menjadi か sebelum ない: 行かない→行かなかった."
+          }
+        },
+        {
+          "text": "行きなかった",
+          "meaning": {
+            "en": "行きなかった = not a form; the ます stem does not take ない",
+            "ms": "行きなかった = bukan bentuk yang wujud; pangkal ます tidak menerima ない"
+          },
+          "why": {
+            "en": "ない follows か, not き.",
+            "ms": "ない mengikuti か, bukan き."
+          }
+        },
+        {
+          "text": "行かないだった",
+          "meaning": {
+            "en": "行かないだった = not a form; ない becomes なかった",
+            "ms": "行かないだった = bukan bentuk yang wujud; ない menjadi なかった"
+          },
+          "why": {
+            "en": "Change ない itself. Do not add だった.",
+            "ms": "Ubah ない itu sendiri. Jangan tambah だった."
+          }
+        }
+      ],
+      "corrected": "週末は どこにも 行かなかった です。",
+      "rule": {
+        "en": "Negatives: 書く→書かない, 買う→買わない, 食べる→食べない, する→しない, 来る→来ない. Past: ない→なかった.",
+        "ms": "Bentuk nafi: 書く→書かない, 買う→買わない, 食べる→食べない, する→しない, 来る→来ない. Lampau: ない→なかった."
+      }
+    },
+    {
+      "id": "ja-frm-20",
+      "type": "choose",
+      "band": 3,
+      "topic": "nai_ta",
+      "context": "A colleague left without breakfast",
+      "prompt": "今朝は朝ご飯を___会社に来ました。",
+      "options": [
+        {
+          "text": "食べないで",
+          "meaning": {
+            "en": "食べないで = without eating",
+            "ms": "食べないで = tanpa makan"
+          },
+          "why": {
+            "en": "\"Without doing\" is ないで: Malay \"tanpa makan\".",
+            "ms": "\"Tanpa\" + kata kerja ialah ないで."
+          }
+        },
+        {
+          "text": "食べなくて",
+          "meaning": {
+            "en": "食べなくて = \"did not eat, so\"; a reason",
+            "ms": "食べなくて = \"tidak makan, jadi\"; sebab"
+          },
+          "why": {
+            "en": "なくて gives a reason: 食べなくて、おなかがすいた. Here it is how you came.",
+            "ms": "なくて memberi sebab: 食べなくて、おなかがすいた. Di sini ia cara anda datang."
+          }
+        },
+        {
+          "text": "食べない",
+          "meaning": {
+            "en": "食べない = plain negative; it cannot join two actions",
+            "ms": "食べない = nafi biasa; tidak boleh menyambung dua perbuatan"
+          },
+          "why": {
+            "en": "To join the two verbs you need で.",
+            "ms": "Untuk menyambung dua kata kerja, perlu で."
+          }
+        }
+      ],
+      "rule": {
+        "en": "ないで = without doing (\"tanpa\"). なくて = not doing, so (a reason).",
+        "ms": "ないで = tanpa buat. なくて = tidak buat, jadi (sebab)."
+      }
+    },
+    {
+      "id": "ja-frm-21",
+      "type": "choose",
+      "band": 3,
+      "topic": "nai_ta",
+      "context": "Reminding the team about a deadline",
+      "prompt": "申請書は今日中に___なりません。",
+      "options": [
+        {
+          "text": "出さなければ",
+          "meaning": {
+            "en": "出さなければ = with なりません, \"must submit\"",
+            "ms": "出さなければ = dengan なりません, \"mesti hantar\""
+          },
+          "why": {
+            "en": "Must = ない without い + ければなりません.",
+            "ms": "Mesti = ない tanpa い + ければなりません."
+          }
+        },
+        {
+          "text": "出さないければ",
+          "meaning": {
+            "en": "出さないければ = not a form; the い must go",
+            "ms": "出さないければ = bukan bentuk yang wujud; い mesti dibuang"
+          },
+          "why": {
+            "en": "Drop the い of ない first: なければ.",
+            "ms": "Buang い daripada ない dahulu: なければ."
+          }
+        },
+        {
+          "text": "出すなければ",
+          "meaning": {
+            "en": "出すなければ = not a form; す must become さ",
+            "ms": "出すなければ = bukan bentuk yang wujud; す mesti menjadi さ"
+          },
+          "why": {
+            "en": "ない joins 出さ, not the dictionary form.",
+            "ms": "ない bergabung dengan 出さ, bukan bentuk kamus."
+          }
+        }
+      ],
+      "rule": {
+        "en": "なければなりません = \"mesti\". In speech people also say なきゃ and ないと.",
+        "ms": "なければなりません = \"mesti\". Dalam pertuturan orang juga sebut なきゃ dan ないと."
+      }
+    },
+    {
+      "id": "ja-frm-22",
+      "type": "choose",
+      "band": 3,
+      "topic": "nai_ta",
+      "context": "Explaining a mistake in an order",
+      "prompt": "数を確認___注文してしまいました。",
+      "options": [
+        {
+          "text": "せずに",
+          "meaning": {
+            "en": "せずに = without doing; the written form of しないで",
+            "ms": "せずに = tanpa buat; bentuk tulisan bagi しないで"
+          },
+          "why": {
+            "en": "する + ずに is せずに, a set form.",
+            "ms": "する + ずに ialah せずに, bentuk tetap."
+          }
+        },
+        {
+          "text": "しずに",
+          "meaning": {
+            "en": "しずに = not a form; する changes to せ here",
+            "ms": "しずに = bukan bentuk yang wujud; する menjadi せ di sini"
+          },
+          "why": {
+            "en": "Other verbs use the ない stem (食べずに), but する gives せずに.",
+            "ms": "Kata kerja lain guna pangkal ない (食べずに), tetapi する menjadi せずに."
+          }
+        },
+        {
+          "text": "しなくて",
+          "meaning": {
+            "en": "しなくて = \"not doing, so\"; a reason",
+            "ms": "しなくて = \"tidak buat, jadi\"; sebab"
+          },
+          "why": {
+            "en": "You ordered without checking. It is not the reason you ordered.",
+            "ms": "Anda memesan tanpa menyemak. Ia bukan sebab anda memesan."
+          }
+        }
+      ],
+      "rule": {
+        "en": "ずに = ないで, a little formal: 食べずに, 見ずに, せずに.",
+        "ms": "ずに = ないで, sedikit formal: 食べずに, 見ずに, せずに."
+      }
+    },
+    {
+      "id": "ja-frm-23",
+      "type": "fix",
+      "band": 3,
+      "topic": "nai_ta",
+      "context": "Talking about a colleague's Japanese test",
+      "sentence": "リーさんは 試験に 合格 [しなかったでした]。",
+      "options": [
+        {
+          "text": "しませんでした",
+          "meaning": {
+            "en": "しませんでした = did not; polite past negative of する",
+            "ms": "しませんでした = tidak; nafi lampau sopan bagi する"
+          },
+          "why": {
+            "en": "Mark the past once: ませんでした.",
+            "ms": "Tanda lampau sekali sahaja: ませんでした."
+          }
+        },
+        {
+          "text": "しないでした",
+          "meaning": {
+            "en": "しないでした = not a form",
+            "ms": "しないでした = bukan bentuk yang wujud"
+          },
+          "why": {
+            "en": "でした does not follow ない. Say しませんでした or しなかったです.",
+            "ms": "でした tidak mengikuti ない. Sebut しませんでした atau しなかったです."
+          }
+        },
+        {
+          "text": "しませんだった",
+          "meaning": {
+            "en": "しませんだった = a mix of polite and plain",
+            "ms": "しませんだった = campuran sopan dan biasa"
+          },
+          "why": {
+            "en": "ません takes でした, not だった.",
+            "ms": "ません menerima でした, bukan だった."
+          }
+        }
+      ],
+      "corrected": "リーさんは 試験に 合格 しませんでした。",
+      "rule": {
+        "en": "Two polite past negatives are fine: しませんでした and しなかったです. Never mark the past twice.",
+        "ms": "Dua bentuk nafi lampau sopan diterima: しませんでした dan しなかったです. Jangan tanda lampau dua kali."
+      }
+    },
+    {
+      "id": "ja-frm-24",
+      "type": "build",
+      "band": 3,
+      "topic": "nai_ta",
+      "context": "Telling a new colleague about the rules",
+      "target": "工場の 中では 写真を 撮らないで ください。",
+      "distractors": [
+        "撮りないで"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "Please do not = ないでください: 撮る→撮らないで. Malay \"tolong jangan\".",
+        "ms": "\"Tolong jangan\" = ないでください: 撮る→撮らないで."
+      }
+    },
+    {
+      "id": "ja-frm-25",
+      "type": "choose",
+      "band": 4,
+      "topic": "nai_ta",
+      "context": "Explaining a price rise to a client",
+      "prompt": "原材料費の高騰により、価格を改定___を得ない状況です。",
+      "options": [
+        {
+          "text": "せざる",
+          "meaning": {
+            "en": "せざる = with を得ない, \"have no choice but to do\"",
+            "ms": "せざる = dengan を得ない, \"tiada pilihan selain membuat\""
+          },
+          "why": {
+            "en": "する gives せざるを得ない.",
+            "ms": "する menjadi せざるを得ない."
+          }
+        },
+        {
+          "text": "しざる",
+          "meaning": {
+            "en": "しざる = not a form; する becomes せ before ざる",
+            "ms": "しざる = bukan bentuk yang wujud; する menjadi せ sebelum ざる"
+          },
+          "why": {
+            "en": "The set form is せざるを得ない.",
+            "ms": "Bentuk tetapnya せざるを得ない."
+          }
+        },
+        {
+          "text": "しない",
+          "meaning": {
+            "en": "しない = plain negative; it does not join を得ない",
+            "ms": "しない = nafi biasa; tidak bergabung dengan を得ない"
+          },
+          "why": {
+            "en": "しない can take わけにはいかない, but not を得ない.",
+            "ms": "しない boleh menerima わけにはいかない, tetapi bukan を得ない."
+          }
+        }
+      ],
+      "rule": {
+        "en": "ない stem + ざるを得ない = \"terpaksa\". する is せざるを得ない.",
+        "ms": "Pangkal ない + ざるを得ない = \"terpaksa\". する menjadi せざるを得ない."
+      }
+    },
+    {
+      "id": "ja-frm-26",
+      "type": "choose",
+      "band": 4,
+      "topic": "nai_ta",
+      "context": "Email about an unanswered question",
+      "prompt": "先日の件ですが、まだご返信を___ようですので、再度ご連絡いたしました。",
+      "options": [
+        {
+          "text": "いただいていない",
+          "meaning": {
+            "en": "いただいていない = have not received (humble), not yet",
+            "ms": "いただいていない = belum menerima (merendah diri)"
+          },
+          "why": {
+            "en": "まだ needs ていない, and before よう it is the plain form.",
+            "ms": "まだ memerlukan ていない, dan sebelum よう ia bentuk biasa."
+          }
+        },
+        {
+          "text": "いただかなかった",
+          "meaning": {
+            "en": "いただかなかった = did not receive; closed in the past",
+            "ms": "いただかなかった = tidak menerima; tamat pada masa lampau"
+          },
+          "why": {
+            "en": "まだ says the wait is still going on, so a finished past does not fit.",
+            "ms": "まだ menunjukkan penantian masih berjalan, jadi lampau yang tamat tidak sesuai."
+          }
+        },
+        {
+          "text": "いただきません",
+          "meaning": {
+            "en": "いただきません = polite form; not used before よう",
+            "ms": "いただきません = bentuk sopan; tidak digunakan sebelum よう"
+          },
+          "why": {
+            "en": "Before よう the verb stays plain.",
+            "ms": "Sebelum よう, kata kerja kekal bentuk biasa."
+          }
+        }
+      ],
+      "rule": {
+        "en": "まだ + ていない = \"belum\". Before よう, ので is polite but the verb inside stays plain.",
+        "ms": "まだ + ていない = \"belum\". Sebelum よう, kata kerja kekal bentuk biasa."
+      }
+    },
+    {
+      "id": "ja-frm-27",
+      "type": "build",
+      "band": 4,
+      "topic": "nai_ta",
+      "context": "Closing a report on a problem",
+      "target": "同じ 問題が 起こらない ように、 点検の 回数を 増やします。",
+      "distractors": [
+        "起こりない"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "ない + ように = \"so that it does not\" (Malay \"supaya tidak\"). 起こる→起こらない.",
+        "ms": "ない + ように = \"supaya tidak\". 起こる→起こらない."
+      }
+    },
+    {
+      "id": "ja-frm-28",
+      "type": "choose",
+      "band": 2,
+      "topic": "i_na",
+      "context": "Talking about yesterday's test",
+      "prompt": "昨日のテストはあまり___です。",
+      "options": [
+        {
+          "text": "難しくなかった",
+          "meaning": {
+            "en": "難しくなかった = was not difficult",
+            "ms": "難しくなかった = tidak susah (lampau)"
+          },
+          "why": {
+            "en": "難しい→難しくない→難しくなかった.",
+            "ms": "難しい→難しくない→難しくなかった."
+          }
+        },
+        {
+          "text": "難しいじゃなかった",
+          "meaning": {
+            "en": "難しいじゃなかった = the な adjective pattern on an い adjective",
+            "ms": "難しいじゃなかった = pola kata adjektif な pada kata adjektif い"
+          },
+          "why": {
+            "en": "じゃない is for nouns and な adjectives. い adjectives use くない.",
+            "ms": "じゃない untuk kata nama dan kata adjektif な. Kata adjektif い guna くない."
+          }
+        },
+        {
+          "text": "難しいなかった",
+          "meaning": {
+            "en": "難しいなかった = not a form; い must become く",
+            "ms": "難しいなかった = bukan bentuk yang wujud; い mesti menjadi く"
+          },
+          "why": {
+            "en": "Change い to く before ない.",
+            "ms": "Tukar い kepada く sebelum ない."
+          }
+        }
+      ],
+      "rule": {
+        "en": "い adjectives change their own ending: 高い→高くない, 高かった, 高くて. です only makes them polite.",
+        "ms": "Kata adjektif い menukar akhirannya sendiri: 高い→高くない, 高かった, 高くて. です hanya menjadikannya sopan."
+      }
+    },
+    {
+      "id": "ja-frm-29",
+      "type": "choose",
+      "band": 2,
+      "topic": "i_na",
+      "context": "Describing the new office",
+      "prompt": "新しい事務所はとても___ところです。",
+      "options": [
+        {
+          "text": "静かな",
+          "meaning": {
+            "en": "静かな = quiet, before a noun",
+            "ms": "静かな = senyap, sebelum kata nama"
+          },
+          "why": {
+            "en": "静か is a な adjective: 静かな + noun.",
+            "ms": "静か ialah kata adjektif な: 静かな + kata nama."
+          }
+        },
+        {
+          "text": "静かの",
+          "meaning": {
+            "en": "静かの = の is for nouns, not な adjectives",
+            "ms": "静かの = の untuk kata nama, bukan kata adjektif な"
+          },
+          "why": {
+            "en": "静か is not a noun, so it takes な.",
+            "ms": "静か bukan kata nama, jadi ia menerima な."
+          }
+        },
+        {
+          "text": "静かい",
+          "meaning": {
+            "en": "静かい = not a word; 静か is not an い adjective",
+            "ms": "静かい = bukan perkataan; 静か bukan kata adjektif い"
+          },
+          "why": {
+            "en": "Do not add い to a な adjective.",
+            "ms": "Jangan tambah い pada kata adjektif な."
+          }
+        }
+      ],
+      "rule": {
+        "en": "な adjectives work like nouns: 静かだ→静かじゃない, 静かだった, 静かで, 静かな部屋.",
+        "ms": "Kata adjektif な berfungsi seperti kata nama: 静かだ→静かじゃない, 静かだった, 静かで, 静かな部屋."
+      }
+    },
+    {
+      "id": "ja-frm-30",
+      "type": "choose",
+      "band": 2,
+      "topic": "i_na",
+      "context": "Talking about a restaurant in Ipoh",
+      "prompt": "あの店は___、おいしいですよ。",
+      "options": [
+        {
+          "text": "安くて",
+          "meaning": {
+            "en": "安くて = cheap and ...; the joining form of 安い",
+            "ms": "安くて = murah dan ...; bentuk penyambung bagi 安い"
+          },
+          "why": {
+            "en": "い adjectives join with くて: 安くておいしい.",
+            "ms": "Kata adjektif い menyambung dengan くて: 安くておいしい."
+          }
+        },
+        {
+          "text": "安いで",
+          "meaning": {
+            "en": "安いで = the な adjective way on an い adjective",
+            "ms": "安いで = cara kata adjektif な pada kata adjektif い"
+          },
+          "why": {
+            "en": "で joins nouns and な adjectives: 静かで.",
+            "ms": "で menyambung kata nama dan kata adjektif な: 静かで."
+          }
+        },
+        {
+          "text": "安いと",
+          "meaning": {
+            "en": "安いと = と does not join two adjectives",
+            "ms": "安いと = と tidak menyambung dua kata adjektif"
+          },
+          "why": {
+            "en": "と means \"and\" only between nouns. Malay \"dan\" works everywhere, と does not.",
+            "ms": "と bermaksud \"dan\" hanya antara kata nama. \"Dan\" boleh di mana-mana, と tidak."
+          }
+        }
+      ],
+      "rule": {
+        "en": "い adjectives change their own ending: 高い→高くない, 高かった, 高くて. です only makes them polite.",
+        "ms": "Kata adjektif い menukar akhirannya sendiri: 高い→高くない, 高かった, 高くて. です hanya menjadikannya sopan."
+      }
+    },
+    {
+      "id": "ja-frm-31",
+      "type": "fix",
+      "band": 2,
+      "topic": "i_na",
+      "context": "Talking about the weather last week",
+      "sentence": "先週は とても [暑いでした]。",
+      "options": [
+        {
+          "text": "暑かったです",
+          "meaning": {
+            "en": "暑かったです = it was hot; polite past of 暑い",
+            "ms": "暑かったです = panas (lampau); bentuk lampau sopan bagi 暑い"
+          },
+          "why": {
+            "en": "The adjective shows the past, not です: 暑かったです.",
+            "ms": "Kata adjektif yang menunjukkan lampau, bukan です: 暑かったです."
+          }
+        },
+        {
+          "text": "暑いだったです",
+          "meaning": {
+            "en": "暑いだったです = the noun pattern on an い adjective",
+            "ms": "暑いだったです = pola kata nama pada kata adjektif い"
+          },
+          "why": {
+            "en": "だった is for nouns and な adjectives.",
+            "ms": "だった untuk kata nama dan kata adjektif な."
+          }
+        },
+        {
+          "text": "暑くでした",
+          "meaning": {
+            "en": "暑くでした = not a form; く is not followed by でした",
+            "ms": "暑くでした = bukan bentuk yang wujud; く tidak diikuti でした"
+          },
+          "why": {
+            "en": "The past of い adjectives is かった.",
+            "ms": "Lampau kata adjektif い ialah かった."
+          }
+        }
+      ],
+      "corrected": "先週は とても 暑かったです。",
+      "rule": {
+        "en": "い adjectives change their own ending: 高い→高くない, 高かった, 高くて. です only makes them polite.",
+        "ms": "Kata adjektif い menukar akhirannya sendiri: 高い→高くない, 高かった, 高くて. です hanya menjadikannya sopan."
+      }
+    },
+    {
+      "id": "ja-frm-32",
+      "type": "choose",
+      "band": 3,
+      "topic": "i_na",
+      "context": "Talking about a client's reply",
+      "prompt": "お客様の返事は思ったより___、安心しました。",
+      "options": [
+        {
+          "text": "よくて",
+          "meaning": {
+            "en": "よくて = good, so; from いい, which changes as よい",
+            "ms": "よくて = baik, jadi; daripada いい, yang berubah sebagai よい"
+          },
+          "why": {
+            "en": "いい changes as よい: よくない, よかった, よくて.",
+            "ms": "いい berubah sebagai よい: よくない, よかった, よくて."
+          }
+        },
+        {
+          "text": "いくて",
+          "meaning": {
+            "en": "いくて = not a form of いい",
+            "ms": "いくて = bukan bentuk bagi いい"
+          },
+          "why": {
+            "en": "Only the plain form is いい. Every change starts from よ.",
+            "ms": "Hanya bentuk asas ialah いい. Setiap perubahan bermula dengan よ."
+          }
+        },
+        {
+          "text": "いいで",
+          "meaning": {
+            "en": "いいで = the noun and な way of joining",
+            "ms": "いいで = cara penyambung kata nama dan な"
+          },
+          "why": {
+            "en": "い adjectives join with くて, not で.",
+            "ms": "Kata adjektif い menyambung dengan くて, bukan で."
+          }
+        }
+      ],
+      "rule": {
+        "en": "いい is irregular: よくない, よかった, よくて, よければ.",
+        "ms": "いい tidak tetap: よくない, よかった, よくて, よければ."
+      }
+    },
+    {
+      "id": "ja-frm-33",
+      "type": "choose",
+      "band": 3,
+      "topic": "i_na",
+      "context": "Describing a colleague's work",
+      "prompt": "田中さんの資料はいつも___、分かりやすいです。",
+      "options": [
+        {
+          "text": "きれいで",
+          "meaning": {
+            "en": "きれいで = neat and ...; きれい is a な adjective",
+            "ms": "きれいで = kemas dan ...; きれい ialah kata adjektif な"
+          },
+          "why": {
+            "en": "きれい ends in い but is a な adjective: きれいで, きれいな.",
+            "ms": "きれい berakhir dengan い tetapi kata adjektif な: きれいで, きれいな."
+          }
+        },
+        {
+          "text": "きれくて",
+          "meaning": {
+            "en": "きれくて = treats きれい as an い adjective",
+            "ms": "きれくて = menganggap きれい sebagai kata adjektif い"
+          },
+          "why": {
+            "en": "きれい and 有名, 嫌い do not change like 高い.",
+            "ms": "きれい, 有名 dan 嫌い tidak berubah seperti 高い."
+          }
+        },
+        {
+          "text": "きれいくて",
+          "meaning": {
+            "en": "きれいくて = a mixed-up form",
+            "ms": "きれいくて = bentuk bercampur"
+          },
+          "why": {
+            "en": "くて never follows a な adjective.",
+            "ms": "くて tidak mengikuti kata adjektif な."
+          }
+        }
+      ],
+      "rule": {
+        "en": "きれい, 嫌い and 有名 end in an \"i\" sound but are な adjectives: きれいな字, きれいじゃない.",
+        "ms": "きれい, 嫌い dan 有名 berbunyi \"i\" di hujung tetapi kata adjektif な: きれいな字, きれいじゃない."
+      }
+    },
+    {
+      "id": "ja-frm-34",
+      "type": "choose",
+      "band": 3,
+      "topic": "i_na",
+      "context": "Asking for clearer writing on a label",
+      "prompt": "もう少し___書いていただけますか。",
+      "options": [
+        {
+          "text": "大きく",
+          "meaning": {
+            "en": "大きく = \"in a big way\"; the adverb of 大きい",
+            "ms": "大きく = \"besar-besar\"; kata keterangan bagi 大きい"
+          },
+          "why": {
+            "en": "Before a verb, い becomes く: 大きく書く.",
+            "ms": "Sebelum kata kerja, い menjadi く: 大きく書く."
+          }
+        },
+        {
+          "text": "大きい",
+          "meaning": {
+            "en": "大きい = big; it describes a noun, not a verb",
+            "ms": "大きい = besar; ia menerangkan kata nama, bukan kata kerja"
+          },
+          "why": {
+            "en": "Malay \"tulis besar sikit\" keeps the word the same. Japanese changes it to 大きく.",
+            "ms": "\"Tulis besar sikit\" tidak mengubah kata. Bahasa Jepun mengubahnya kepada 大きく."
+          }
+        },
+        {
+          "text": "大きいに",
+          "meaning": {
+            "en": "大きいに = not a form; に is for な adjectives",
+            "ms": "大きいに = bukan bentuk yang wujud; に untuk kata adjektif な"
+          },
+          "why": {
+            "en": "に goes with な adjectives: 静かに話す.",
+            "ms": "に digunakan dengan kata adjektif な: 静かに話す."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Describing a verb: い→く (早く来る), な→に (静かに話す).",
+        "ms": "Menerangkan kata kerja: い→く (早く来る), な→に (静かに話す)."
+      }
+    },
+    {
+      "id": "ja-frm-35",
+      "type": "fix",
+      "band": 3,
+      "topic": "i_na",
+      "context": "Feedback on a meeting room",
+      "sentence": "この 部屋は [便利くない] ので、 別の 部屋に しましょう。",
+      "options": [
+        {
+          "text": "便利じゃない",
+          "meaning": {
+            "en": "便利じゃない = not convenient; 便利 is a な adjective",
+            "ms": "便利じゃない = tidak mudah; 便利 ialah kata adjektif な"
+          },
+          "why": {
+            "en": "な adjectives use じゃない: 便利じゃない.",
+            "ms": "Kata adjektif な guna じゃない: 便利じゃない."
+          }
+        },
+        {
+          "text": "便利ない",
+          "meaning": {
+            "en": "便利ない = not a form; じゃ is missing",
+            "ms": "便利ない = bukan bentuk yang wujud; tiada じゃ"
+          },
+          "why": {
+            "en": "Malay \"tidak\" sits in front. Japanese needs じゃ between the word and ない.",
+            "ms": "\"Tidak\" berada di hadapan. Bahasa Jepun perlukan じゃ antara kata dan ない."
+          }
+        },
+        {
+          "text": "便利ではなく",
+          "meaning": {
+            "en": "便利ではなく = \"not convenient, but ...\"; it cannot come before ので",
+            "ms": "便利ではなく = \"tidak mudah, sebaliknya ...\"; tidak boleh hadir sebelum ので"
+          },
+          "why": {
+            "en": "なく stops halfway. Before ので use ない.",
+            "ms": "なく terhenti di tengah. Sebelum ので guna ない."
+          }
+        }
+      ],
+      "corrected": "この 部屋は 便利じゃない ので、 別の 部屋に しましょう。",
+      "rule": {
+        "en": "な adjectives work like nouns: 静かだ→静かじゃない, 静かだった, 静かで, 静かな部屋.",
+        "ms": "Kata adjektif な berfungsi seperti kata nama: 静かだ→静かじゃない, 静かだった, 静かで, 静かな部屋."
+      }
+    },
+    {
+      "id": "ja-frm-36",
+      "type": "build",
+      "band": 3,
+      "topic": "i_na",
+      "context": "Suggesting a new time for the meeting",
+      "target": "金曜日が 無理なら、 月曜日の 朝の ほうが いいです。",
+      "distractors": [
+        "無理なければ"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "な adjectives and nouns take なら for \"if\": 無理なら, 雨なら. い adjectives take ければ.",
+        "ms": "Kata adjektif な dan kata nama guna なら untuk \"jika\": 無理なら, 雨なら. Kata adjektif い guna ければ."
+      }
+    },
+    {
+      "id": "ja-frm-37",
+      "type": "choose",
+      "band": 4,
+      "topic": "i_na",
+      "context": "Looking at a supplier's new quotation",
+      "prompt": "この表を見ると、今回の見積もりは前回ほど___ですね。",
+      "options": [
+        {
+          "text": "高くなさそう",
+          "meaning": {
+            "en": "高くなさそう = does not look expensive",
+            "ms": "高くなさそう = nampaknya tidak mahal"
+          },
+          "why": {
+            "en": "ない + そう becomes なさそう: 高くなさそう.",
+            "ms": "ない + そう menjadi なさそう: 高くなさそう."
+          }
+        },
+        {
+          "text": "高くないそう",
+          "meaning": {
+            "en": "高くないそう = \"I hear it is not expensive\"; reported news",
+            "ms": "高くないそう = \"khabarnya tidak mahal\"; berita yang didengar"
+          },
+          "why": {
+            "en": "ないそうです passes on what someone said. You are looking at the paper yourself.",
+            "ms": "ないそうです menyampaikan kata orang. Anda sendiri sedang melihat kertas itu."
+          }
+        },
+        {
+          "text": "高いなさそう",
+          "meaning": {
+            "en": "高いなさそう = not a form; い must become く",
+            "ms": "高いなさそう = bukan bentuk yang wujud; い mesti menjadi く"
+          },
+          "why": {
+            "en": "The negative starts from 高く, not 高い.",
+            "ms": "Bentuk nafi bermula dengan 高く, bukan 高い."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Looks: 高そう, 高くなさそう, よさそう. Hearsay: 高いそうです, 高くないそうです.",
+        "ms": "Nampaknya: 高そう, 高くなさそう, よさそう. Khabarnya: 高いそうです, 高くないそうです."
+      }
+    },
+    {
+      "id": "ja-frm-38",
+      "type": "choose",
+      "band": 4,
+      "topic": "i_na",
+      "context": "Written evaluation of a proposal",
+      "prompt": "納期が___点は評価できますが、費用面に課題が残ります。",
+      "options": [
+        {
+          "text": "明確な",
+          "meaning": {
+            "en": "明確な = clear and definite, before a noun",
+            "ms": "明確な = jelas dan pasti, sebelum kata nama"
+          },
+          "why": {
+            "en": "明確 is a な adjective: 明確な点.",
+            "ms": "明確 ialah kata adjektif な: 明確な点."
+          }
+        },
+        {
+          "text": "明確の",
+          "meaning": {
+            "en": "明確の = の does not follow a な adjective",
+            "ms": "明確の = の tidak mengikuti kata adjektif な"
+          },
+          "why": {
+            "en": "明確 describes and does not name something, so use な.",
+            "ms": "明確 menerangkan, bukan menamakan sesuatu, jadi guna な."
+          }
+        },
+        {
+          "text": "明確だ",
+          "meaning": {
+            "en": "明確だ = \"is clear\"; it ends a sentence",
+            "ms": "明確だ = \"adalah jelas\"; ia menamatkan ayat"
+          },
+          "why": {
+            "en": "Before a noun, だ becomes な.",
+            "ms": "Sebelum kata nama, だ menjadi な."
+          }
+        }
+      ],
+      "rule": {
+        "en": "な adjectives work like nouns: 静かだ→静かじゃない, 静かだった, 静かで, 静かな部屋.",
+        "ms": "Kata adjektif な berfungsi seperti kata nama: 静かだ→静かじゃない, 静かだった, 静かで, 静かな部屋."
+      }
+    },
+    {
+      "id": "ja-frm-39",
+      "type": "fix",
+      "band": 4,
+      "topic": "i_na",
+      "context": "Summary for the management meeting",
+      "sentence": "今期の 売り上げは [よさなかった] ものの、 利益は 増えました。",
+      "options": [
+        {
+          "text": "よくなかった",
+          "meaning": {
+            "en": "よくなかった = was not good; past negative of いい",
+            "ms": "よくなかった = tidak baik (lampau); nafi lampau bagi いい"
+          },
+          "why": {
+            "en": "いい→よくない→よくなかった.",
+            "ms": "いい→よくない→よくなかった."
+          }
+        },
+        {
+          "text": "いくなかった",
+          "meaning": {
+            "en": "いくなかった = not a form; changes start from よ",
+            "ms": "いくなかった = bukan bentuk yang wujud; perubahan bermula dengan よ"
+          },
+          "why": {
+            "en": "Only the plain form uses い.",
+            "ms": "Hanya bentuk asas menggunakan い."
+          }
+        },
+        {
+          "text": "いいじゃなかった",
+          "meaning": {
+            "en": "いいじゃなかった = the noun and な pattern",
+            "ms": "いいじゃなかった = pola kata nama dan な"
+          },
+          "why": {
+            "en": "い adjectives take くなかった.",
+            "ms": "Kata adjektif い menerima くなかった."
+          }
+        }
+      ],
+      "corrected": "今期の 売り上げは よくなかった ものの、 利益は 増えました。",
+      "rule": {
+        "en": "いい is irregular: よくない, よかった, よくなかった, よさそう.",
+        "ms": "いい tidak tetap: よくない, よかった, よくなかった, よさそう."
+      }
+    },
+    {
+      "id": "ja-frm-40",
+      "type": "choose",
+      "band": 2,
+      "topic": "modifiers",
+      "context": "Pointing out a person in the lobby",
+      "prompt": "あそこで電話を___人が、新しい課長です。",
+      "options": [
+        {
+          "text": "している",
+          "meaning": {
+            "en": "している = is doing; plain form before a noun",
+            "ms": "している = sedang membuat; bentuk biasa sebelum kata nama"
+          },
+          "why": {
+            "en": "Before a noun the verb is plain: している人 = \"orang yang sedang ...\".",
+            "ms": "Sebelum kata nama, kata kerja bentuk biasa: している人 = \"orang yang sedang ...\"."
+          }
+        },
+        {
+          "text": "しています",
+          "meaning": {
+            "en": "しています = is doing (polite); it ends a sentence",
+            "ms": "しています = sedang membuat (sopan); ia menamatkan ayat"
+          },
+          "why": {
+            "en": "です and ます stay at the end of the sentence, not before a noun.",
+            "ms": "です dan ます kekal di hujung ayat, bukan sebelum kata nama."
+          }
+        },
+        {
+          "text": "しているの",
+          "meaning": {
+            "en": "しているの = an extra の for \"yang\"",
+            "ms": "しているの = の tambahan untuk \"yang\""
+          },
+          "why": {
+            "en": "Malay needs \"yang\". Japanese puts nothing between the verb and 人.",
+            "ms": "Bahasa Melayu perlukan \"yang\". Bahasa Jepun tidak meletakkan apa-apa antara kata kerja dan 人."
+          }
+        }
+      ],
+      "rule": {
+        "en": "The whole description goes before the noun in plain form, with no word for \"yang\": 昨日買った本.",
+        "ms": "Seluruh penerangan diletakkan sebelum kata nama dalam bentuk biasa, tanpa perkataan untuk \"yang\": 昨日買った本."
+      }
+    },
+    {
+      "id": "ja-frm-41",
+      "type": "choose",
+      "band": 2,
+      "topic": "modifiers",
+      "context": "Looking for a report on the shared drive",
+      "prompt": "これは先週リーさんが___報告書です。",
+      "options": [
+        {
+          "text": "書いた",
+          "meaning": {
+            "en": "書いた = wrote; plain past before a noun",
+            "ms": "書いた = telah menulis; lampau biasa sebelum kata nama"
+          },
+          "why": {
+            "en": "書いた報告書 = \"laporan yang ditulis\". The verb is plain past.",
+            "ms": "書いた報告書 = \"laporan yang ditulis\". Kata kerja bentuk lampau biasa."
+          }
+        },
+        {
+          "text": "書いたの",
+          "meaning": {
+            "en": "書いたの = an extra の between the verb and noun",
+            "ms": "書いたの = の tambahan antara kata kerja dan kata nama"
+          },
+          "why": {
+            "en": "の joins two nouns, not a verb and a noun.",
+            "ms": "の menyambung dua kata nama, bukan kata kerja dan kata nama."
+          }
+        },
+        {
+          "text": "書きました",
+          "meaning": {
+            "en": "書きました = wrote (polite); it ends a sentence",
+            "ms": "書きました = telah menulis (sopan); ia menamatkan ayat"
+          },
+          "why": {
+            "en": "Use the plain form before a noun.",
+            "ms": "Guna bentuk biasa sebelum kata nama."
+          }
+        }
+      ],
+      "rule": {
+        "en": "The whole description goes before the noun in plain form, with no word for \"yang\": 昨日買った本.",
+        "ms": "Seluruh penerangan diletakkan sebelum kata nama dalam bentuk biasa, tanpa perkataan untuk \"yang\": 昨日買った本."
+      }
+    },
+    {
+      "id": "ja-frm-42",
+      "type": "build",
+      "band": 2,
+      "topic": "modifiers",
+      "context": "Telling someone about a present",
+      "target": "これは 日本で 買った お茶です。",
+      "distractors": [
+        "買いました"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "The whole description goes before the noun in plain form, with no word for \"yang\": 昨日買った本.",
+        "ms": "Seluruh penerangan diletakkan sebelum kata nama dalam bentuk biasa, tanpa perkataan untuk \"yang\": 昨日買った本."
+      }
+    },
+    {
+      "id": "ja-frm-43",
+      "type": "fix",
+      "band": 2,
+      "topic": "modifiers",
+      "context": "Asking about a phone on the table",
+      "sentence": "机の 上に [ありますの] スマホは だれのですか。",
+      "options": [
+        {
+          "text": "ある",
+          "meaning": {
+            "en": "ある = to be (things); plain form before a noun",
+            "ms": "ある = ada (benda); bentuk biasa sebelum kata nama"
+          },
+          "why": {
+            "en": "机の上にあるスマホ: plain form, no の.",
+            "ms": "机の上にあるスマホ: bentuk biasa, tanpa の."
+          }
+        },
+        {
+          "text": "あります",
+          "meaning": {
+            "en": "あります = to be (polite); it ends a sentence",
+            "ms": "あります = ada (sopan); ia menamatkan ayat"
+          },
+          "why": {
+            "en": "The polite form cannot stand before a noun here.",
+            "ms": "Bentuk sopan tidak boleh berada sebelum kata nama di sini."
+          }
+        },
+        {
+          "text": "あるの",
+          "meaning": {
+            "en": "あるの = an extra の for \"yang\"",
+            "ms": "あるの = の tambahan untuk \"yang\""
+          },
+          "why": {
+            "en": "Malay \"yang ada di atas meja\" has a joining word. Japanese has none.",
+            "ms": "\"Yang ada di atas meja\" ada kata penghubung. Bahasa Jepun tiada."
+          }
+        }
+      ],
+      "corrected": "机の 上に ある スマホは だれのですか。",
+      "rule": {
+        "en": "The whole description goes before the noun in plain form, with no word for \"yang\": 昨日買った本.",
+        "ms": "Seluruh penerangan diletakkan sebelum kata nama dalam bentuk biasa, tanpa perkataan untuk \"yang\": 昨日買った本."
+      }
+    },
+    {
+      "id": "ja-frm-44",
+      "type": "choose",
+      "band": 3,
+      "topic": "modifiers",
+      "context": "Telling a colleague which room to use",
+      "prompt": "___会議室は三階です。",
+      "options": [
+        {
+          "text": "今日使う",
+          "meaning": {
+            "en": "今日使う = \"that we use today\"; comes before the noun",
+            "ms": "今日使う = \"yang digunakan hari ini\"; hadir sebelum kata nama"
+          },
+          "why": {
+            "en": "Malay puts \"yang digunakan hari ini\" after the noun. Japanese puts it all before.",
+            "ms": "Bahasa Melayu meletakkan \"yang digunakan hari ini\" selepas kata nama. Bahasa Jepun meletakkan semuanya sebelum."
+          }
+        },
+        {
+          "text": "今日使います",
+          "meaning": {
+            "en": "今日使います = polite form; it cannot describe a noun here",
+            "ms": "今日使います = bentuk sopan; tidak boleh menerangkan kata nama di sini"
+          },
+          "why": {
+            "en": "Only です or ます at the very end.",
+            "ms": "です atau ます hanya di hujung ayat."
+          }
+        },
+        {
+          "text": "今日使うな",
+          "meaning": {
+            "en": "今日使うな = \"do not use it today\"; a rough order",
+            "ms": "今日使うな = \"jangan guna hari ini\"; arahan kasar"
+          },
+          "why": {
+            "en": "な after a dictionary form is a strong \"don't\". な before nouns is only for な adjectives.",
+            "ms": "な selepas bentuk kamus ialah larangan keras. な sebelum kata nama hanya untuk kata adjektif な."
+          }
+        }
+      ],
+      "rule": {
+        "en": "The whole description goes before the noun in plain form, with no word for \"yang\": 昨日買った本.",
+        "ms": "Seluruh penerangan diletakkan sebelum kata nama dalam bentuk biasa, tanpa perkataan untuk \"yang\": 昨日買った本."
+      }
+    },
+    {
+      "id": "ja-frm-45",
+      "type": "choose",
+      "band": 3,
+      "topic": "modifiers",
+      "context": "Introducing a former colleague",
+      "prompt": "こちらは、前の会社で一緒に___リムさんです。",
+      "options": [
+        {
+          "text": "働いていた",
+          "meaning": {
+            "en": "働いていた = used to work; past, going on for a time",
+            "ms": "働いていた = pernah bekerja; lampau yang berterusan"
+          },
+          "why": {
+            "en": "It went on in the past, so ていた in plain form.",
+            "ms": "Ia berlangsung pada masa lampau, jadi ていた dalam bentuk biasa."
+          }
+        },
+        {
+          "text": "働いて",
+          "meaning": {
+            "en": "働いて = て-form; it cannot describe a noun",
+            "ms": "働いて = bentuk て; tidak boleh menerangkan kata nama"
+          },
+          "why": {
+            "en": "て joins verbs. Before a noun use a plain form.",
+            "ms": "て menyambung kata kerja. Sebelum kata nama guna bentuk biasa."
+          }
+        },
+        {
+          "text": "働いている",
+          "meaning": {
+            "en": "働いている = is working now",
+            "ms": "働いている = sedang bekerja sekarang"
+          },
+          "why": {
+            "en": "前の会社 is in the past, so the present form does not fit.",
+            "ms": "前の会社 ialah masa lampau, jadi bentuk kini tidak sesuai."
+          }
+        }
+      ],
+      "rule": {
+        "en": "The whole description goes before the noun in plain form, with no word for \"yang\": 昨日買った本.",
+        "ms": "Seluruh penerangan diletakkan sebelum kata nama dalam bentuk biasa, tanpa perkataan untuk \"yang\": 昨日買った本."
+      }
+    },
+    {
+      "id": "ja-frm-46",
+      "type": "choose",
+      "band": 3,
+      "topic": "modifiers",
+      "context": "Asking for the subject in a description",
+      "prompt": "これは部長___選んだプレゼントです。",
+      "options": [
+        {
+          "text": "が",
+          "meaning": {
+            "en": "が = marks who did it inside the description",
+            "ms": "が = menandakan pelaku di dalam penerangan"
+          },
+          "why": {
+            "en": "Inside a description the doer takes が (or の), not は.",
+            "ms": "Di dalam penerangan, pelaku menerima が (atau の), bukan は."
+          }
+        },
+        {
+          "text": "は",
+          "meaning": {
+            "en": "は = the topic of the whole sentence, not of a description",
+            "ms": "は = topik seluruh ayat, bukan topik penerangan"
+          },
+          "why": {
+            "en": "The topic is これ. A description inside cannot have its own は.",
+            "ms": "Topiknya これ. Penerangan di dalam tidak boleh ada は sendiri."
+          }
+        },
+        {
+          "text": "を",
+          "meaning": {
+            "en": "を = marks the thing that is chosen",
+            "ms": "を = menandakan benda yang dipilih"
+          },
+          "why": {
+            "en": "The boss is choosing, not being chosen.",
+            "ms": "Bos yang memilih, bukan dipilih."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Inside a description, the doer takes が or の: 部長が選んだ, 部長の選んだ.",
+        "ms": "Di dalam penerangan, pelaku menerima が atau の: 部長が選んだ, 部長の選んだ."
+      }
+    },
+    {
+      "id": "ja-frm-47",
+      "type": "fix",
+      "band": 3,
+      "topic": "modifiers",
+      "context": "Confirming the visit",
+      "sentence": "明日 [来ますの] お客様は 何名ですか。",
+      "options": [
+        {
+          "text": "来る",
+          "meaning": {
+            "en": "来る = to come; plain form before a noun",
+            "ms": "来る = datang; bentuk biasa sebelum kata nama"
+          },
+          "why": {
+            "en": "明日来るお客様: plain form and no の.",
+            "ms": "明日来るお客様: bentuk biasa dan tanpa の."
+          }
+        },
+        {
+          "text": "来た",
+          "meaning": {
+            "en": "来た = came; past",
+            "ms": "来た = telah datang; lampau"
+          },
+          "why": {
+            "en": "明日 is in the future, so the past form does not fit.",
+            "ms": "明日 ialah masa hadapan, jadi bentuk lampau tidak sesuai."
+          }
+        },
+        {
+          "text": "来るの",
+          "meaning": {
+            "en": "来るの = an extra の for \"yang\"",
+            "ms": "来るの = の tambahan untuk \"yang\""
+          },
+          "why": {
+            "en": "Japanese has no word for \"yang\" here.",
+            "ms": "Bahasa Jepun tiada perkataan untuk \"yang\" di sini."
+          }
+        }
+      ],
+      "corrected": "明日 来る お客様は 何名ですか。",
+      "rule": {
+        "en": "The whole description goes before the noun in plain form, with no word for \"yang\": 昨日買った本.",
+        "ms": "Seluruh penerangan diletakkan sebelum kata nama dalam bentuk biasa, tanpa perkataan untuk \"yang\": 昨日買った本."
+      }
+    },
+    {
+      "id": "ja-frm-48",
+      "type": "choose",
+      "band": 4,
+      "topic": "modifiers",
+      "context": "Email about a missing attachment",
+      "prompt": "先ほど___資料に誤りがございましたので、差し替えをお願いいたします。",
+      "options": [
+        {
+          "text": "お送りした",
+          "meaning": {
+            "en": "お送りした = that I sent (humble); plain form before a noun",
+            "ms": "お送りした = yang saya hantar (merendah diri); bentuk biasa sebelum kata nama"
+          },
+          "why": {
+            "en": "Even in very polite writing, the verb before a noun is usually plain.",
+            "ms": "Walaupun dalam tulisan yang sangat sopan, kata kerja sebelum kata nama biasanya bentuk biasa."
+          }
+        },
+        {
+          "text": "お送りしたの",
+          "meaning": {
+            "en": "お送りしたの = an extra の between the verb and noun",
+            "ms": "お送りしたの = の tambahan antara kata kerja dan kata nama"
+          },
+          "why": {
+            "en": "の cannot join a verb to a noun.",
+            "ms": "の tidak boleh menyambung kata kerja kepada kata nama."
+          }
+        },
+        {
+          "text": "お送りになった",
+          "meaning": {
+            "en": "お送りになった = that you sent (respectful)",
+            "ms": "お送りになった = yang tuan/puan hantar (hormat)"
+          },
+          "why": {
+            "en": "You sent it yourself, so raise the other person with a humble form, not yourself.",
+            "ms": "Anda sendiri yang menghantar, jadi guna bentuk merendah diri."
+          }
+        }
+      ],
+      "rule": {
+        "en": "The whole description goes before the noun in plain form, with no word for \"yang\": 昨日買った本.",
+        "ms": "Seluruh penerangan diletakkan sebelum kata nama dalam bentuk biasa, tanpa perkataan untuk \"yang\": 昨日買った本."
+      }
+    },
+    {
+      "id": "ja-frm-49",
+      "type": "build",
+      "band": 4,
+      "topic": "modifiers",
+      "context": "Reporting a request from a client",
+      "target": "お客様から ご要望の あった 機能を 来月 追加する 予定です。",
+      "distractors": [
+        "あったの"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "A long description can sit before the noun: お客様からご要望のあった機能. Read it back to front against Malay.",
+        "ms": "Penerangan panjang boleh berada sebelum kata nama: お客様からご要望のあった機能. Bacalah terbalik berbanding bahasa Melayu."
+      }
+    },
+    {
+      "id": "ja-frm-50",
+      "type": "choose",
+      "band": 4,
+      "topic": "modifiers",
+      "context": "Explaining a decision in a meeting",
+      "prompt": "費用がかかりすぎる___理由で、この案は見送られました。",
+      "options": [
+        {
+          "text": "という",
+          "meaning": {
+            "en": "という = \"that ...\"; gives the content of 理由",
+            "ms": "という = \"bahawa ...\"; memberi isi 理由"
+          },
+          "why": {
+            "en": "という joins a whole sentence to nouns such as 理由, 話 and 意見.",
+            "ms": "という menyambung seluruh ayat kepada kata nama seperti 理由, 話 dan 意見."
+          }
+        },
+        {
+          "text": "のような",
+          "meaning": {
+            "en": "のような = \"like\"; it follows a noun",
+            "ms": "のような = \"seperti\"; ia mengikuti kata nama"
+          },
+          "why": {
+            "en": "のような follows a noun. After a whole sentence, use という.",
+            "ms": "のような mengikuti kata nama. Selepas ayat penuh, guna という."
+          }
+        },
+        {
+          "text": "の",
+          "meaning": {
+            "en": "の = joins two nouns",
+            "ms": "の = menyambung dua kata nama"
+          },
+          "why": {
+            "en": "かかりすぎる is a verb, so の cannot join it to 理由.",
+            "ms": "かかりすぎる ialah kata kerja, jadi の tidak boleh menyambungnya dengan 理由."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Sentence + という + 理由・話・意見・うわさ = \"sebab / cerita / pendapat bahawa ...\".",
+        "ms": "Ayat + という + 理由・話・意見・うわさ = \"sebab / cerita / pendapat bahawa ...\"."
+      }
+    },
+    {
+      "id": "ja-frm-51",
+      "type": "choose",
+      "band": 4,
+      "topic": "te_form",
+      "context": "Reporting a decision after a check",
+      "prompt": "現場の状況を___上で、改めてご連絡いたします。",
+      "options": [
+        {
+          "text": "確認した",
+          "meaning": {
+            "en": "確認した = after checking; た-form + 上で",
+            "ms": "確認した = selepas menyemak; bentuk た + 上で"
+          },
+          "why": {
+            "en": "た + 上で = \"after doing, and because of it\".",
+            "ms": "た + 上で = \"selepas membuat, dan berdasarkan itu\"."
+          }
+        },
+        {
+          "text": "確認する",
+          "meaning": {
+            "en": "確認する = to check; 確認する上で means \"in checking\"",
+            "ms": "確認する = menyemak; 確認する上で bermaksud \"dalam proses menyemak\""
+          },
+          "why": {
+            "en": "する上で is about something needed while you do it: 確認する上で必要な資料.",
+            "ms": "する上で ialah tentang perkara yang diperlukan semasa membuatnya."
+          }
+        },
+        {
+          "text": "確認して",
+          "meaning": {
+            "en": "確認して = checking, and; it cannot stand before 上で",
+            "ms": "確認して = menyemak, dan; tidak boleh hadir sebelum 上で"
+          },
+          "why": {
+            "en": "上 is a noun, so て cannot come before it.",
+            "ms": "上 ialah kata nama, jadi て tidak boleh hadir sebelumnya."
+          }
+        }
+      ],
+      "rule": {
+        "en": "た + 上で = after doing, then decide. る + 上で = in doing. Both are common in reports.",
+        "ms": "た + 上で = selepas membuat, baru memutuskan. る + 上で = dalam membuat. Kedua-duanya biasa dalam laporan."
+      }
+    },
+    {
+      "id": "ja-frm-52",
+      "type": "choose",
+      "band": 4,
+      "topic": "nai_ta",
+      "context": "Declining politely in writing",
+      "prompt": "誠に残念ながら、今回はご要望に___ことをおわび申し上げます。",
+      "options": [
+        {
+          "text": "お応えできない",
+          "meaning": {
+            "en": "お応えできない = we cannot meet (humble), plain before こと",
+            "ms": "お応えできない = kami tidak dapat memenuhi (merendah diri), bentuk biasa sebelum こと"
+          },
+          "why": {
+            "en": "こと is a noun, so the polite sentence still has a plain form inside.",
+            "ms": "こと ialah kata nama, jadi ayat sopan tetap mempunyai bentuk biasa di dalamnya."
+          }
+        },
+        {
+          "text": "お応えできません",
+          "meaning": {
+            "en": "お応えできません = we cannot (polite); it ends a sentence",
+            "ms": "お応えできません = tidak dapat (sopan); ia menamatkan ayat"
+          },
+          "why": {
+            "en": "ません cannot stand before こと.",
+            "ms": "ません tidak boleh berada sebelum こと."
+          }
+        },
+        {
+          "text": "お応えになれない",
+          "meaning": {
+            "en": "お応えになれない = (you) cannot respond (respectful)",
+            "ms": "お応えになれない = (tuan/puan) tidak dapat memenuhi (hormat)"
+          },
+          "why": {
+            "en": "This raises your own company.",
+            "ms": "Ini meninggikan syarikat sendiri."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Before こと, の, ため and よう the verb is plain, however polite the sentence is.",
+        "ms": "Sebelum こと, の, ため dan よう, kata kerja bentuk biasa, walau betapa sopan ayatnya."
+      }
+    },
+    {
+      "id": "ja-frm-53",
+      "type": "choose",
+      "band": 4,
+      "topic": "modifiers",
+      "context": "Introducing a guest speaker",
+      "prompt": "本日は、長年この分野の研究に___田村先生をお招きしております。",
+      "options": [
+        {
+          "text": "携わってこられた",
+          "meaning": {
+            "en": "携わってこられた = who has long been engaged in (respectful)",
+            "ms": "携わってこられた = yang sudah lama menceburi (hormat)"
+          },
+          "why": {
+            "en": "A respectful past in plain form can describe a person: 〜てこられた先生.",
+            "ms": "Bentuk lampau hormat dalam bentuk biasa boleh menerangkan orang: 〜てこられた先生."
+          }
+        },
+        {
+          "text": "携わってまいった",
+          "meaning": {
+            "en": "携わってまいった = has been engaged in (humble)",
+            "ms": "携わってまいった = telah menceburi (merendah diri)"
+          },
+          "why": {
+            "en": "まいる lowers the guest. It is for your own side.",
+            "ms": "まいる merendahkan tetamu. Ia untuk pihak sendiri."
+          }
+        },
+        {
+          "text": "携わってきました",
+          "meaning": {
+            "en": "携わってきました = has been engaged in; ends a sentence",
+            "ms": "携わってきました = telah menceburi; menamatkan ayat"
+          },
+          "why": {
+            "en": "The polite ました cannot stand before 田村先生.",
+            "ms": "ました yang sopan tidak boleh berada sebelum 田村先生."
+          }
+        }
+      ],
+      "rule": {
+        "en": "The whole description goes before the noun in plain form, with no word for \"yang\": 昨日買った本.",
+        "ms": "Seluruh penerangan diletakkan sebelum kata nama dalam bentuk biasa, tanpa perkataan untuk \"yang\": 昨日買った本."
+      }
+    }
+  ]
+}

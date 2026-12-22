@@ -162,8 +162,35 @@ try {
   await page.getByTestId('primer-phrases').waitFor();
   check((await page.locator('.primer-phrases ruby').count()) === 0, 'with furigana off there are no readings');
 
+  // ---------- Japanese: the trouble-spot shelf, and a sounds round (hear and pick, say it)
+  await go('#/focus');
+  await page.getByTestId('pack-group-trouble').waitFor();
+  check((await page.locator('[data-testid=pack-group-trouble] [data-testid=focus-pack]').count()) === 5, 'Focus lists five Japanese trouble spots');
+  check(!(await vis(page.getByTestId('focus-silap'))), 'without the links meant for Malay learners');
+  await shot('fs-ja-focus');
+  for (const [id, want] of [['ja-pairs', ['choose', 'fix', 'build']], ['ja-sounds', ['listen', 'say']]]) {
+    const seen = new Set();
+    for (let round = 0; round < 6 && seen.size < want.length; round++) {
+      await go('#/focus');
+      await page.getByTestId('focus-home').waitFor();
+      await go(`#/focus/${id}?mode=2`);
+      const item = page.locator('[data-testid^=focus-item-]');
+      await item.waitFor({ timeout: 10000 });
+      const type = (await item.getAttribute('data-testid')).replace('focus-item-', '');
+      if (want.includes(type) && !seen.has(type)) await shot(`fs-${id}-${type}`);
+      seen.add(type);
+    }
+    check([...seen].every((x) => want.includes(x)) && seen.size > 0, `[${id}] a round opens (${[...seen].join(', ')})`);
+  }
+
   // ---------- Malay: the beginner course is Kata-Kata
   await learn(2);
+  await go('#/focus');
+  await page.getByTestId('pack-group-trouble').waitFor();
+  check((await page.locator('[data-testid=pack-group-trouble] [data-testid=focus-pack]').count()) === 4, 'Focus lists four Malay trouble spots');
+  const silap = page.locator('[data-testid=focus-silap] a');
+  check((await silap.count()) === 11 && (await silap.first().getAttribute('href')) === 'https://katakata.vonhatsune.workers.dev/#/silap/ms/salam', 'and links to the eleven beginner ones in Kata-Kata');
+  await shot('fs-ms-focus');
   await go('#/primer');
   await page.getByTestId('primer-katakata').waitFor();
   const kk = page.getByTestId('primer-katakata-chapter');
