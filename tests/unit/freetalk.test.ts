@@ -1,0 +1,221 @@
+import { describe, expect, it } from 'vitest';
+import fs from 'node:fs';
+import path from 'node:path';
+import { checkPartner } from '../../scripts/freetalk-content';
+import { lineAbove, lineAt, nextSkill, review, ScriptedPartner, skillsUsed } from '../../src/freetalk/engine';
+import { isQuestion, normal, polarity } from '../../src/freetalk/match';
+import type { Move, Partner, Place } from '../../src/freetalk/types';
+
+const DIR = path.resolve(import.meta.dirname, '../../content/freetalk/en');
+const places = fs.readdirSync(DIR).filter((f) => f.endsWith('.json')).sort().map((f) => JSON.parse(fs.readFileSync(path.join(DIR, f), 'utf8')) as Place);
+const partner = (place: string, id: string) => places.find((p) => p.id === place)!.partners.find((p) => p.id === id)!;
+const seeded = (seed: number) => {
+  let s = seed;
+  return () => ((s = (s * 16807) % 2147483647) - 1) / 2147483646;
+};
+const talk = (p: Partner, situation: string, seed = 5, length: 'short' | 'long' = 'short') =>
+  new ScriptedPartner(p, p.situations.find((s) => s.id === situation)!, { rng: seeded(seed), length });
+
+/** Plays a talk to its end with random choices; throws on a dead end, an endless talk or an unfilled fact. */
+function play(p: Partner, situation: string, seed: number, length: 'short' | 'long') {
+  const r = seeded(seed * 31 + 7);
+  const t = talk(p, situation, seed, length);
+  const said: string[] = [];
+  let circles = 0;
+  const hear = (turn: ReturnType<ScriptedPartner['start']>) => {
+    if (turn.how === 'circle') circles++;
+    for (const l of turn.lines) {
+      if (/[{}]/.test(`${l.en}${l.ja}${l.ms}`)) throw new Error(`unfilled fact in "${l.en}"`);
+      said.push(l.en);
+    }
+  };
+  hear(t.start(seed % 2 ? 'them' : 'you'));
+  for (let n = 0; !t.over; n++) {
+    if (n > 60) throw new Error(`${p.id}/${situation} seed ${seed} does not end`);
+    const o = t.options();
+    const pool: Move[] = [...o.replies, ...o.replies, ...(r() < 0.4 || !o.replies.length ? o.asks : []), ...(r() < 0.3 || !o.replies.length ? o.topics : []), ...(r() < 0.2 ? o.back : []), ...(n > 8 ? o.byes : [])].map((x) => x.move);
+    const pick = (pool.length ? pool : o.byes.map((b) => b.move))[Math.floor(r() * (pool.length || o.byes.length))];
+    if (!pick) throw new Error(`${p.id}/${situation} seed ${seed}: nothing to say`);
+    hear(t.respond(pick));
+  }
+  return { said, circles };
+}
+
+describe('free talk content', () => {
+  it('starts with the mamak and its staff, stranger, colleague and friend', () => {
+    expect(places[0].id).toBe('mamak');
+    expect(places[0].partners.map((p) => p.id)).toEqual(['staff', 'stranger', 'colleague', 'friend']);
+  });
+  it('passes the content checks', () => {
+    const errors: string[] = [];
+    for (const pl of places) for (const p of pl.partners) checkPartner(p, `${pl.id}/${p.id}`, ['en', 'ja', 'ms'], (w, m) => errors.push(`${w}: ${m}`));
+    expect(errors).toEqual([]);
+  });
+  it('the checks catch a broken link, an unknown fact and a missing meaning', () => {
+    const p = structuredClone(partner('mamak', 'staff'));
+    p.topics[0].beats[0].replies[0].next = 'nowhere';
+    p.topics[0].beats[0].say[0] = { en: 'Hello {ghost}', ja: 'x' };
+    const errors: string[] = [];
+    checkPartner(p, 'x', ['en', 'ja', 'ms'], (w, m) => errors.push(m));
+    expect(errors.some((e) => e.includes('"nowhere"'))).toBe(true);
+    expect(errors.some((e) => e.includes('{ghost}'))).toBe(true);
+    expect(errors.some((e) => e.includes('needs ms text'))).toBe(true);
+  });
+  it('a higher level is not just a longer line: level 3 adds only two or three words on average, and many carry a note on why it works', () => {
+    const words = (x: string) => x.split(/\s+/).length;
+    const both = places.flatMap((x) => x.partners).flatMap((p) => p.topics.flatMap((t) => [...t.beats, ...(t.later ?? [])]).flatMap((b) => b.replies)).filter((r) => r.say[2] && r.say[3]);
+    const added = both.reduce((n, r) => n + words(r.say[3]!) - words(r.say[2]!), 0) / both.length;
+    expect(both.length).toBeGreaterThan(100);
+    expect(added).toBeLessThanOrEqual(2.5);
+    expect(both.filter((r) => r.note).length / both.length).toBeGreaterThan(0.4);
+  });
+});
+
+describe('a talk', () => {
+  it('always ends, never gets stuck and never shows an empty fact, whoever starts', () => {
+    for (const p of places.flatMap((x) => x.partners)) for (const s of p.situations) for (let seed = 1; seed <= 40; seed++) play(p, s.id, seed, seed % 3 ? 'short' : 'long');
+  });
+  it('is not one fixed script: 40 talks with the same partner are nearly all different, and most partners circle back', () => {
+    for (const p of places.flatMap((x) => x.partners)) {
+      const runs = Array.from({ length: 40 }, (_, i) => play(p, p.situations[0].id, i + 1, 'long'));
+      expect(new Set(runs.map((r) => r.said.join('|'))).size).toBeGreaterThan(30);
+      expect(runs.filter((r) => r.circles > 0).length).toBeGreaterThan(10);
+    }
+  });
+  it('the same place opens differently with each partner', () => {
+    const hellos = places[0].partners.flatMap((p) => p.situations.map((s) => s.hello.en));
+    expect(new Set(hellos).size).toBe(hellos.length);
+  });
+  it('either side can start', () => {
+    const them = talk(partner('mamak', 'staff'), 'late').start('them');
+    expect(them.lines[0].en).toBe('Hello boss, still awake ah?');
+    const t = talk(partner('mamak', 'staff'), 'late');
+    expect(t.start('you').lines).toEqual([]);
+    expect(t.options().replies.every((r) => r.move.kind === 'greet')).toBe(true);
+    expect(t.respond(t.options().replies[0].move).lines.length).toBeGreaterThan(0);
+  });
+  it('remembers what was ordered', () => {
+    const t = talk(partner('mamak', 'staff'), 'rush');
+    t.start('them');
+    t.respond({ kind: 'reply', id: 'nasi' });
+    const turn = t.respond({ kind: 'reply', id: 'lime' });
+    expect(turn.lines.at(-1)!.en).toBe('So, nasi goreng and iced lime juice. Eat here or take away?');
+    expect(turn.lines.at(-1)!.ja).toMatch('ナシゴレン');
+  });
+  it('offers the bill only after an order', () => {
+    const t = talk(partner('mamak', 'staff'), 'late');
+    t.start('them');
+    expect(t.options().topics.some((x) => x.id === 'bill')).toBe(false);
+    for (const id of ['roti', 'water', 'here']) t.respond({ kind: 'reply', id });
+    expect(t.options().topics.some((x) => x.id === 'bill')).toBe(true);
+  });
+  it('a question in the middle does not lose the thread: the partner answers, then asks again', () => {
+    const t = talk(partner('mamak', 'staff'), 'rush');
+    t.start('them');
+    const turn = t.respond({ kind: 'ask', topic: 'order', id: 'long' });
+    expect(turn.how).toBe('circle');
+    expect(turn.lines.at(-1)!.en).toBe('So boss, eat what?');
+    expect(t.options().replies.some((r) => r.id === 'roti')).toBe(true);
+  });
+  it('comes back to a question the learner walked away from', () => {
+    const p = partner('mamak', 'friend');
+    let came = 0;
+    for (let seed = 1; seed <= 60; seed++) {
+      const t = talk(p, 'game', seed, 'long');
+      t.start('them'); // "What happened to us out there?"
+      t.respond({ kind: 'open', id: 'weekend' });
+      for (let n = 0; n < 8 && !t.over; n++) {
+        const o = t.options();
+        const move = o.replies[0]?.move ?? o.asks[0]?.move ?? o.topics[0]?.move ?? o.byes[0].move;
+        if (t.respond(move).lines.some((l) => l.en === p.dropped.en)) {
+          came++;
+          break;
+        }
+      }
+    }
+    expect(came).toBeGreaterThan(20);
+  });
+  it('leaves out topics that do not fit the situation', () => {
+    const t = talk(partner('mamak', 'staff'), 'rush');
+    t.start('them');
+    expect(t.options().topics.some((x) => x.id === 'football')).toBe(false);
+  });
+  it('lets the learner talk on after the partner starts to say goodbye', () => {
+    const t = talk(partner('mamak', 'colleague'), 'lunch', 3);
+    t.start('them');
+    let turn = { how: undefined as string | undefined };
+    while (turn.how !== 'wrap') turn = t.respond((t.options().replies[0] ?? t.options().asks[0] ?? t.options().topics[0]).move) as typeof turn;
+    const more = t.options().topics[0];
+    if (more) {
+      t.respond(more.move);
+      expect(t.over).toBe(false);
+    }
+  });
+});
+
+describe("the learner's own words", () => {
+  const typed = (place: string, id: string, situation: string, text: string) => {
+    const t = talk(partner(place, id), situation);
+    t.start('them');
+    return t.interpret(text);
+  };
+  it('finds the idea behind a typed line', () => {
+    expect(typed('mamak', 'staff', 'rush', 'i want roti canai please')).toEqual({ kind: 'reply', id: 'roti' });
+    expect(typed('mamak', 'staff', 'rush', "What's good here?")).toEqual({ kind: 'reply', id: 'rec' });
+    expect(typed('mamak', 'staff', 'rush', 'how long does it take')).toEqual({ kind: 'ask', topic: 'order', id: 'long' });
+    expect(typed('mamak', 'friend', 'late', 'sorry, my meeting was too long')).toEqual({ kind: 'reply', id: 'sorry' });
+    expect(typed('mamak', 'friend', 'quiet', 'Congratulations! That is great news')).toEqual({ kind: 'reply', id: 'congrats' });
+    expect(typed('condo', 'neighbour', 'party', "I'm sorry, we were too loud")).toEqual({ kind: 'reply', id: 'sorry' });
+    expect(typed('pantry', 'boss', 'monday', 'I just rested at home')).toEqual({ kind: 'reply', id: 'rest' });
+  });
+  it('takes a plain yes or no as the answer to the open question', () => {
+    expect(typed('mamak', 'staff', 'late', 'yes')).toBeNull(); // "Eat what?" has no yes
+    const t = talk(partner('mamak', 'colleague'), 'late');
+    t.start('them');
+    expect(typed('mamak', 'stranger', 'full', 'yes, thank you')).toEqual({ kind: 'reply', id: 'thanks' });
+  });
+  it('knows "say that again", buying time and goodbye at any point', () => {
+    expect(typed('mamak', 'stranger', 'rain', 'Sorry, could you say that again?')).toEqual({ kind: 'repeat' });
+    expect(typed('mamak', 'stranger', 'rain', 'hmm, let me think')).toEqual({ kind: 'time' });
+    expect(typed('mamak', 'stranger', 'rain', 'I have to go, bye!')?.kind).toBe('bye');
+  });
+  it('asks once when it does not follow, then lets it go and moves on', () => {
+    const p = partner('mamak', 'friend');
+    const t = talk(p, 'late');
+    t.start('them');
+    const first = t.respond({ kind: 'free', text: 'purple bicycles dream quickly' });
+    expect(first.how).toBe('lost');
+    const second = t.respond({ kind: 'free', text: 'purple bicycles dream quickly' });
+    expect(p.moveOn.some((l) => l.en === second.lines[0].en)).toBe(true);
+    expect(t.over).toBe(false);
+  });
+  it('reads yes, no and questions', () => {
+    expect(polarity("I don't think so")).toBe('no');
+    expect(polarity('Sure, why not')).toBe('yes');
+    expect(polarity('roti canai')).toBeNull();
+    expect(isQuestion('what do you do')).toBe(true);
+    expect(isQuestion('I like tea')).toBe(false);
+    expect(normal("I can't, thanks!")).toBe('i can not thanks');
+  });
+});
+
+describe('after the talk', () => {
+  it('picks the line for the level and the next one up', () => {
+    const say = { 1: 'a', 2: 'b', 4: 'd' };
+    expect(lineAt(say, 3)).toEqual({ text: 'b', lvl: 2 });
+    expect(lineAbove(say, 2)).toEqual({ text: 'd', lvl: 4 });
+    expect(lineAbove(say, 4)).toBeNull();
+  });
+  it('counts what the learner did and shows a line that jars first', () => {
+    const t = talk(partner('mamak', 'friend'), 'late');
+    t.start('them');
+    t.respond({ kind: 'reply', id: 'deep' });
+    t.respond({ kind: 'bye', id: 'bye' });
+    while (!t.over) t.respond(t.options().replies[0]?.move ?? { kind: 'bye', id: 'bye' });
+    const used = skillsUsed(t.log, true);
+    expect(used.answer).toBeGreaterThan(0);
+    expect(used.close).toBe(1);
+    expect(nextSkill(used)).toBe('ask');
+    expect(review(t.log, 2)[0].entry.item!.id).toBe('deep');
+  });
+});

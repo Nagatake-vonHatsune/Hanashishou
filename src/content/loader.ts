@@ -45,3 +45,7 @@ export const loadExamBank = () => fetchJson<import('../exam/types').ExamBank>('e
 /** The English primer (English learners only): the chapter list and one chapter, written by scripts/primer-content.ts. */
 export const loadPrimerIndex = () => fetchJson<import('../primer/types').PrimerIndex>('primer/en/index.json');
 export const loadPrimerChapter = (id: string) => fetchJson<import('../primer/types').PrimerChapterOut>(`primer/en/${encodeURIComponent(id)}.json`);
+
+/** The free talk arena: every place and partner for the language being learnt, written by scripts/freetalk-content.ts
+ *  (an empty list for a language that has none yet). */
+export const loadFreeTalk = (target: string = currentTarget()) => fetchJson<import('../freetalk/types').FreeTalkIndex>(`freetalk/${target}/index.json`);
