@@ -19,7 +19,8 @@ export const FOCUS_BANDS: FocusBand[] = [2, 3, 4];
 export type FocusKind = 'grammar' | 'email' | 'talk';
 
 /** Optional shelf on Focus home: packs in a group are listed under its own heading after the other packs.
- *  'trouble' = trouble spots for Japanese speakers (articles, plurals, in/on/at, present perfect, sounds). */
+ *  'trouble' = trouble spots: English and Malay for Japanese speakers (articles, plurals ...; affixes, the passive ...), Japanese for
+ *  Malay speakers (forms, verb pairs, counters ...). */
 export const PACK_GROUPS = ['trouble'] as const;
 export type PackGroup = (typeof PACK_GROUPS)[number];
 

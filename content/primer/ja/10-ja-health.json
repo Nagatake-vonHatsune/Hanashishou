@@ -1,0 +1,450 @@
+{
+  "id": "ja-health",
+  "order": 10,
+  "icon": "🤒",
+  "title": {
+    "en": "Feeling unwell",
+    "ja": "体調が悪いとき",
+    "ms": "Kurang sihat"
+  },
+  "summary": {
+    "en": "Say what hurts, call in sick, and understand how to take medicine.",
+    "ja": "痛いところを言い、会社を休む連絡をして、薬の飲み方を聞きます。",
+    "ms": "Menyebut bahagian yang sakit, memberitahu tidak dapat bekerja dan memahami cara makan ubat."
+  },
+  "goal": {
+    "en": "You can say what is wrong and since when, ask for time off, and follow simple instructions about medicine.",
+    "ms": "Anda boleh menyebut masalah anda dan sejak bila, meminta cuti, dan mengikut arahan mudah tentang ubat."
+  },
+  "phrases": [
+    {
+      "text": "{頭|あたま}が{痛|いた}いです。",
+      "gloss": {
+        "en": "I have a headache.",
+        "ms": "Saya sakit kepala."
+      }
+    },
+    {
+      "text": "{熱|ねつ}があります。",
+      "gloss": {
+        "en": "I have a fever.",
+        "ms": "Saya demam."
+      }
+    },
+    {
+      "text": "{気分|きぶん}が{悪|わる}いです。",
+      "gloss": {
+        "en": "I feel sick.",
+        "ms": "Saya rasa tidak sihat."
+      }
+    },
+    {
+      "text": "{昨日|きのう}からです。",
+      "gloss": {
+        "en": "Since yesterday.",
+        "ms": "Sejak semalam."
+      }
+    },
+    {
+      "text": "{今日|きょう}、{休|やす}んでもいいですか。",
+      "gloss": {
+        "en": "May I take today off?",
+        "ms": "Boleh saya bercuti hari ini?"
+      }
+    },
+    {
+      "text": "{病院|びょういん}に{行|い}きます。",
+      "gloss": {
+        "en": "I'm going to the hospital.",
+        "ms": "Saya pergi ke hospital."
+      },
+      "note": {
+        "en": "Japanese people say 病院(びょういん) for a small clinic too.",
+        "ms": "Orang Jepun menyebut 病院(びょういん) untuk klinik kecil juga."
+      }
+    },
+    {
+      "text": "アレルギーがあります。",
+      "gloss": {
+        "en": "I have an allergy.",
+        "ms": "Saya ada alahan."
+      }
+    },
+    {
+      "text": "{一日|いちにち}{三回|さんかい}、{飲|の}んでください。",
+      "gloss": {
+        "en": "Take it three times a day.",
+        "ms": "Ambil tiga kali sehari."
+      },
+      "note": {
+        "en": "You \"drink\" medicine in Japanese, even tablets: 薬(くすり)を飲(の)みます.",
+        "ms": "Dalam bahasa Jepun ubat \"diminum\", termasuk pil: 薬(くすり)を飲(の)みます."
+      }
+    },
+    {
+      "text": "{食後|しょくご}に{飲|の}んでください。",
+      "gloss": {
+        "en": "Take it after meals.",
+        "ms": "Ambil ubat ini selepas makan."
+      },
+      "note": {
+        "en": "食前(しょくぜん) = before meals, 食後(しょくご) = after meals. Look for these words on the bag.",
+        "ms": "食前(しょくぜん) = sebelum makan, 食後(しょくご) = selepas makan. Cari perkataan ini pada beg ubat."
+      }
+    },
+    {
+      "text": "お{大事|だいじ}に。",
+      "gloss": {
+        "en": "Take care. / Get well soon.",
+        "ms": "Semoga cepat sembuh."
+      }
+    },
+    {
+      "text": "{救急車|きゅうきゅうしゃ}を{呼|よ}んでください。",
+      "gloss": {
+        "en": "Please call an ambulance.",
+        "ms": "Tolong panggil ambulans."
+      },
+      "note": {
+        "en": "The number in Japan is 119.",
+        "ms": "Nombor di Jepun ialah 119."
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "___が{痛|いた}いです。",
+      "examples": [
+        "{頭|あたま}が{痛|いた}いです。",
+        "おなかが{痛|いた}いです。",
+        "のどが{痛|いた}いです。"
+      ],
+      "note": {
+        "en": "Body part + が痛(いた)いです. You do not say \"my\": 頭(あたま)が痛(いた)いです.",
+        "ms": "Bahagian badan + が痛(いた)いです. Tidak perlu sebut \"saya punya\": 頭(あたま)が痛(いた)いです."
+      }
+    },
+    {
+      "frame": "___からです。",
+      "examples": [
+        "{昨日|きのう}からです。",
+        "{今朝|けさ}からです。",
+        "{月曜日|げつようび}からです。"
+      ],
+      "note": {
+        "en": "から = since, from. Answer いつからですか with it.",
+        "ms": "から = sejak, dari. Gunakannya untuk menjawab いつからですか."
+      }
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "At a clinic.",
+      "ms": "Di klinik."
+    },
+    "lines": [
+      {
+        "speaker": "{医者|いしゃ}",
+        "text": "どうしましたか。",
+        "gloss": {
+          "en": "What's the matter?",
+          "ms": "Kenapa?"
+        }
+      },
+      {
+        "speaker": "リー",
+        "text": "のどが{痛|いた}いです。{熱|ねつ}もあります。",
+        "gloss": {
+          "en": "My throat hurts. I have a fever too.",
+          "ms": "Tekak saya sakit. Saya demam juga."
+        }
+      },
+      {
+        "speaker": "{医者|いしゃ}",
+        "text": "いつからですか。",
+        "gloss": {
+          "en": "Since when?",
+          "ms": "Sejak bila?"
+        }
+      },
+      {
+        "speaker": "リー",
+        "text": "{昨日|きのう}からです。",
+        "gloss": {
+          "en": "Since yesterday.",
+          "ms": "Sejak semalam."
+        }
+      },
+      {
+        "speaker": "{医者|いしゃ}",
+        "text": "{薬|くすり}のアレルギーはありますか。",
+        "gloss": {
+          "en": "Do you have any drug allergies?",
+          "ms": "Ada alahan ubat?"
+        }
+      },
+      {
+        "speaker": "リー",
+        "text": "いいえ、ありません。",
+        "gloss": {
+          "en": "No, I don't.",
+          "ms": "Tidak ada."
+        }
+      },
+      {
+        "speaker": "{医者|いしゃ}",
+        "text": "この{薬|くすり}を{一日|いちにち}{三回|さんかい}、{食後|しょくご}に{飲|の}んでください。",
+        "gloss": {
+          "en": "Take this medicine three times a day, after meals.",
+          "ms": "Ambil ubat ini tiga kali sehari, selepas makan."
+        }
+      },
+      {
+        "speaker": "リー",
+        "text": "{三回|さんかい}、{食後|しょくご}ですね。わかりました。",
+        "gloss": {
+          "en": "Three times, after meals. I see.",
+          "ms": "Tiga kali, selepas makan. Faham."
+        }
+      },
+      {
+        "speaker": "{医者|いしゃ}",
+        "text": "お{大事|だいじ}に。",
+        "gloss": {
+          "en": "Take care.",
+          "ms": "Semoga cepat sembuh."
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "ja-health-1",
+      "type": "choose",
+      "prompt": "おなか___{痛|いた}いです。",
+      "options": [
+        {
+          "text": "が",
+          "why": {
+            "en": "Right: が marks the part that hurts.",
+            "ms": "Betul: が menandakan bahagian yang sakit."
+          }
+        },
+        {
+          "text": "を",
+          "why": {
+            "en": "痛(いた)い is an adjective, so it takes が, not を.",
+            "ms": "痛(いた)い ialah kata sifat, jadi guna が, bukan を."
+          }
+        },
+        {
+          "text": "に",
+          "why": {
+            "en": "に does not mark what hurts.",
+            "ms": "に tidak menandakan apa yang sakit."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Part of the body + が + 痛(いた)いです.",
+        "ms": "Bahagian badan + が + 痛(いた)いです."
+      }
+    },
+    {
+      "id": "ja-health-2",
+      "type": "choose",
+      "prompt": "{薬|くすり}を___ください。",
+      "options": [
+        {
+          "text": "{飲|の}んで",
+          "why": {
+            "en": "Right: Japanese \"drinks\" medicine.",
+            "ms": "Betul: ubat \"diminum\" dalam bahasa Jepun."
+          }
+        },
+        {
+          "text": "{食|た}べて",
+          "why": {
+            "en": "Malay says \"makan ubat\", but Japanese does not eat medicine.",
+            "ms": "Bahasa Melayu menyebut \"makan ubat\", tetapi bahasa Jepun tidak."
+          }
+        },
+        {
+          "text": "{取|と}って",
+          "why": {
+            "en": "English \"take medicine\" does not become 取(と)る.",
+            "ms": "\"Take medicine\" tidak menjadi 取(と)る."
+          }
+        }
+      ],
+      "rule": {
+        "en": "薬(くすり)を飲(の)む = take medicine.",
+        "ms": "薬(くすり)を飲(の)む = makan ubat."
+      }
+    },
+    {
+      "id": "ja-health-3",
+      "type": "choose",
+      "prompt": "A：いつからですか。　B：{今朝|けさ}___です。",
+      "options": [
+        {
+          "text": "から",
+          "why": {
+            "en": "Right: since this morning.",
+            "ms": "Betul: sejak pagi tadi."
+          }
+        },
+        {
+          "text": "まで",
+          "why": {
+            "en": "まで = until.",
+            "ms": "まで = hingga."
+          }
+        },
+        {
+          "text": "ごろ",
+          "why": {
+            "en": "ごろ = around a time. It does not mean \"since\".",
+            "ms": "ごろ = lebih kurang waktu. Bukan \"sejak\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Time + からです = since …",
+        "ms": "Masa + からです = sejak …"
+      }
+    },
+    {
+      "id": "ja-health-4",
+      "type": "choose",
+      "prompt": "{熱|ねつ}が___。",
+      "options": [
+        {
+          "text": "あります",
+          "why": {
+            "en": "Right: Japanese says a fever \"exists\".",
+            "ms": "Betul: bahasa Jepun menyebut demam itu \"ada\"."
+          }
+        },
+        {
+          "text": "です",
+          "why": {
+            "en": "熱(ねつ)がです is not a sentence.",
+            "ms": "熱(ねつ)がです bukan ayat."
+          }
+        },
+        {
+          "text": "います",
+          "why": {
+            "en": "います is for people and animals.",
+            "ms": "います untuk orang dan haiwan."
+          }
+        }
+      ],
+      "rule": {
+        "en": "熱(ねつ), アレルギー, 予約(よやく) + があります.",
+        "ms": "熱(ねつ), アレルギー, 予約(よやく) + があります."
+      }
+    },
+    {
+      "id": "ja-health-5",
+      "type": "build",
+      "target": "{今日|きょう} {会社|かいしゃ} を {休|やす}んでも いいですか。",
+      "rule": {
+        "en": "会社(かいしゃ)を休(やす)む = take a day off work.",
+        "ms": "会社(かいしゃ)を休(やす)む = bercuti dari kerja."
+      },
+      "distractors": [
+        "に"
+      ]
+    },
+    {
+      "id": "ja-health-6",
+      "type": "build",
+      "target": "{一日|いちにち} に {二回|にかい} {飲|の}みます。",
+      "rule": {
+        "en": "Period + に + number of times.",
+        "ms": "Tempoh + に + bilangan kali."
+      },
+      "distractors": [
+        "から"
+      ]
+    },
+    {
+      "id": "ja-health-7",
+      "type": "listen",
+      "options": [
+        {
+          "text": "{食後|しょくご}に{飲|の}んでください。",
+          "why": {
+            "en": "shokugo = after meals.",
+            "ms": "shokugo = selepas makan."
+          }
+        },
+        {
+          "text": "{食前|しょくぜん}に{飲|の}んでください。",
+          "why": {
+            "en": "shokuzen = before meals.",
+            "ms": "shokuzen = sebelum makan."
+          }
+        },
+        {
+          "text": "{寝|ね}る{前|まえ}に{飲|の}んでください。",
+          "why": {
+            "en": "neru mae = before bed.",
+            "ms": "neru mae = sebelum tidur."
+          }
+        }
+      ],
+      "rule": {
+        "en": "This matters for medicine: listen twice, then repeat it back.",
+        "ms": "Ini penting untuk ubat: dengar dua kali, kemudian ulang semula."
+      }
+    },
+    {
+      "id": "ja-health-8",
+      "type": "say",
+      "text": "すみません、{昨日|きのう}から{頭|あたま}が{痛|いた}いです。",
+      "focus": [
+        "{痛|いた}い"
+      ],
+      "rule": {
+        "en": "いたい has three beats: i-ta-i. Say when it started first, then what hurts.",
+        "ms": "いたい ada tiga rentak: i-ta-i. Sebut sejak bila dahulu, kemudian apa yang sakit."
+      }
+    }
+  ],
+  "talk": {
+    "task": {
+      "en": "Call your manager. Say you feel unwell and since when, ask for the day off, and say you will go to a clinic.",
+      "ms": "Telefon pengurus anda. Sebut anda tidak sihat dan sejak bila, minta cuti hari ini, dan sebut anda akan ke klinik."
+    },
+    "phrases": [
+      "…が{痛|いた}いです。",
+      "…からです。",
+      "{休|やす}んでもいいですか。",
+      "{病院|びょういん}に{行|い}きます。"
+    ],
+    "models": [
+      "おはようございます。リーです。すみません、{昨日|きのう}から{熱|ねつ}があります。{今日|きょう}、{休|やす}んでもいいですか。これから{病院|びょういん}に{行|い}きます。",
+      "おはようございます。アミルです。{今朝|けさ}からおなかが{痛|いた}いです。すみませんが、{今日|きょう}は{休|やす}んでもいいですか。{午後|ごご}、{病院|びょういん}に{行|い}きます。"
+    ]
+  },
+  "next": [
+    {
+      "kind": "episode",
+      "pack": "office",
+      "episode": "sick_day"
+    },
+    {
+      "kind": "episode",
+      "pack": "health",
+      "episode": "clinic_visit"
+    },
+    {
+      "kind": "focus",
+      "pack": "ja-pairs",
+      "topic": "state"
+    }
+  ]
+}

@@ -1,0 +1,2173 @@
+{
+  "id": "ms-affixes",
+  "kind": "grammar",
+  "icon": "🧱",
+  "order": 6,
+  "group": "trouble",
+  "title": {
+    "en": "Affixes: ajar, belajar, mengajar",
+    "ja": "接辞：ajar・belajar・mengajar",
+    "ja_en": "Affixes: ajar, belajar, mengajar",
+    "ms": "Imbuhan: ajar, belajar, mengajar"
+  },
+  "summary": {
+    "en": "One root, many words: meN-, ber-, ter-, -kan, -i, and nouns with peN- and ke-an. Japanese shows this with different verbs and particles, so the affix is easy to miss.",
+    "ja": "1つの語根からたくさんの言葉ができます。meN-, ber-, ter-, -kan, -i と、名詞を作る peN-, ke-an。日本語は動詞や助詞で区別するので、接辞は見落としやすいところです。",
+    "ja_en": "Many words come from one root. meN-, ber-, ter-, -kan, -i, and noun-making peN-, ke-an. Japanese distinguishes by verbs and particles, so affixes are easy to overlook.",
+    "ms": "Satu kata dasar, banyak perkataan: meN-, ber-, ter-, -kan, -i, serta kata nama dengan peN- dan ke-an."
+  },
+  "topics": {
+    "men": {
+      "en": "meN- and its sound changes",
+      "ja": "meN- と音の変化",
+      "ja_en": "meN- and sound changes",
+      "ms": "meN- dan perubahan bunyinya"
+    },
+    "ber_ter": {
+      "en": "ber-, ter- or meN-?",
+      "ja": "ber-・ter-・meN- の使い分け",
+      "ja_en": "Choosing between ber-, ter-, meN-",
+      "ms": "ber-, ter- atau meN-?"
+    },
+    "kan_i": {
+      "en": "-kan and -i",
+      "ja": "-kan と -i",
+      "ja_en": "-kan and -i",
+      "ms": "-kan dan -i"
+    },
+    "nouns": {
+      "en": "Nouns: peN-, peN-an, ke-an, -an",
+      "ja": "名詞を作る：peN-・peN-an・ke-an・-an",
+      "ja_en": "Making nouns: peN-, peN-an, ke-an, -an",
+      "ms": "Kata nama: peN-, peN-an, ke-an, -an"
+    }
+  },
+  "items": [
+    {
+      "id": "ms-aff-01",
+      "type": "choose",
+      "band": 2,
+      "topic": "men",
+      "context": "Taking notes in a meeting, Aozora Electronics",
+      "prompt": "Boleh Encik Ravi ___ nama semua peserta di sini?",
+      "options": [
+        {
+          "text": "menulis",
+          "meaning": {
+            "en": "menulis = to write; from tulis, and the t drops",
+            "ja": "menulis＝書く。tulis から。t は消える。",
+            "ja_en": "menulis = to write. From tulis; the t disappears."
+          },
+          "why": {
+            "en": "meN- + tulis = menulis. The t gives way to n.",
+            "ja": "meN-＋tulis＝menulis。t が n に置きかわります。",
+            "ja_en": "meN- + tulis = menulis. The t is replaced by n."
+          }
+        },
+        {
+          "text": "mentulis",
+          "meaning": {
+            "en": "mentulis = the t kept by mistake",
+            "ja": "mentulis＝t を残したまちがいの形",
+            "ja_en": "mentulis = a wrong form that keeps the t"
+          },
+          "why": {
+            "en": "After men- the t of a root drops.",
+            "ja": "men- の後では語根の t が消えます。",
+            "ja_en": "After men- the t of the root disappears."
+          }
+        },
+        {
+          "text": "bertulis",
+          "meaning": {
+            "en": "bertulis = in writing, written; describes a thing",
+            "ja": "bertulis＝書面の。物を説明する言葉",
+            "ja_en": "bertulis = in writing. A word describing a thing"
+          },
+          "why": {
+            "en": "Surat bertulis is a written letter. It is not the act of writing.",
+            "ja": "bertulis は「書面の」で、書く動作ではありません。",
+            "ja_en": "bertulis is \"in writing\", not the act of writing."
+          }
+        }
+      ],
+      "rule": {
+        "en": "meN- changes with the first sound: me+l/r/m/n, mem+b/(p), men+d/c/j/(t), meng+vowel/g/h/(k), meny+(s). The sounds in brackets drop: tulis → menulis.",
+        "ja": "meN- は次の音で変わります。me＋l/r/m/n、mem＋b/(p)、men＋d/c/j/(t)、meng＋母音/g/h/(k)、meny＋(s)。かっこの音は消えます：tulis → menulis。",
+        "ja_en": "meN- changes with the next sound. me + l/r/m/n, mem + b/(p), men + d/c/j/(t), meng + vowel/g/h/(k), meny + (s). Sounds in brackets disappear: tulis → menulis."
+      }
+    },
+    {
+      "id": "ms-aff-02",
+      "type": "choose",
+      "band": 2,
+      "topic": "men",
+      "context": "Asking a colleague for help before a trip",
+      "prompt": "Saya perlu ___ tiket kapal terbang ke Kota Kinabalu hari ini.",
+      "options": [
+        {
+          "text": "membeli",
+          "meaning": {
+            "en": "membeli = to buy; from beli, and the b stays",
+            "ja": "membeli＝買う。beli から。b は残る。",
+            "ja_en": "membeli = to buy. From beli; the b stays."
+          },
+          "why": {
+            "en": "b stays after mem-: membeli, membayar, membawa.",
+            "ja": "mem- の後の b は残ります：membeli, membayar, membawa。",
+            "ja_en": "b stays after mem-: membeli, membayar, membawa."
+          }
+        },
+        {
+          "text": "memeli",
+          "meaning": {
+            "en": "memeli = the b dropped by mistake",
+            "ja": "memeli＝b を消したまちがいの形",
+            "ja_en": "memeli = a wrong form that drops the b"
+          },
+          "why": {
+            "en": "Only p, t, k and s drop, not b.",
+            "ja": "消えるのは p・t・k・s だけで、b は消えません。",
+            "ja_en": "Only p, t, k, s disappear; b does not."
+          }
+        },
+        {
+          "text": "menbeli",
+          "meaning": {
+            "en": "menbeli = the wrong nasal before b",
+            "ja": "menbeli＝b の前の鼻音がちがう形",
+            "ja_en": "menbeli = a form with the wrong nasal before b"
+          },
+          "why": {
+            "en": "Before b the lips close, so it is mem-.",
+            "ja": "b の前では唇を閉じるので mem- です。",
+            "ja_en": "Before b the lips close, so it is mem-."
+          }
+        }
+      ],
+      "rule": {
+        "en": "meN- changes with the first sound: me+l/r/m/n, mem+b/(p), men+d/c/j/(t), meng+vowel/g/h/(k), meny+(s). The sounds in brackets drop: tulis → menulis.",
+        "ja": "meN- は次の音で変わります。me＋l/r/m/n、mem＋b/(p)、men＋d/c/j/(t)、meng＋母音/g/h/(k)、meny＋(s)。かっこの音は消えます：tulis → menulis。",
+        "ja_en": "meN- changes with the next sound. me + l/r/m/n, mem + b/(p), men + d/c/j/(t), meng + vowel/g/h/(k), meny + (s). Sounds in brackets disappear: tulis → menulis."
+      }
+    },
+    {
+      "id": "ms-aff-03",
+      "type": "choose",
+      "band": 2,
+      "topic": "men",
+      "context": "Cleaning the pantry",
+      "prompt": "Siapa yang akan ___ lantai pantri petang ini?",
+      "options": [
+        {
+          "text": "menyapu",
+          "meaning": {
+            "en": "menyapu = to sweep; from sapu, and s becomes ny",
+            "ja": "menyapu＝掃く。sapu から。s が ny になる。",
+            "ja_en": "menyapu = to sweep. From sapu; s becomes ny."
+          },
+          "why": {
+            "en": "meN- + sapu = menyapu.",
+            "ja": "meN-＋sapu＝menyapu。",
+            "ja_en": "meN- + sapu = menyapu."
+          }
+        },
+        {
+          "text": "mensapu",
+          "meaning": {
+            "en": "mensapu = the s kept by mistake",
+            "ja": "mensapu＝s を残したまちがいの形",
+            "ja_en": "mensapu = a wrong form that keeps the s"
+          },
+          "why": {
+            "en": "s changes into ny: simpan → menyimpan, semak → menyemak.",
+            "ja": "s は ny に変わります：simpan → menyimpan, semak → menyemak。",
+            "ja_en": "s changes into ny: simpan → menyimpan, semak → menyemak."
+          }
+        },
+        {
+          "text": "menapu",
+          "meaning": {
+            "en": "menapu = the pattern for t used on s",
+            "ja": "menapu＝t の型を s に使った形",
+            "ja_en": "menapu = the t pattern used on s"
+          },
+          "why": {
+            "en": "Only t gives way to n.",
+            "ja": "n に変わるのは t だけです。",
+            "ja_en": "Only t changes into n."
+          }
+        }
+      ],
+      "rule": {
+        "en": "meN- changes with the first sound: me+l/r/m/n, mem+b/(p), men+d/c/j/(t), meng+vowel/g/h/(k), meny+(s). The sounds in brackets drop: tulis → menulis.",
+        "ja": "meN- は次の音で変わります。me＋l/r/m/n、mem＋b/(p)、men＋d/c/j/(t)、meng＋母音/g/h/(k)、meny＋(s)。かっこの音は消えます：tulis → menulis。",
+        "ja_en": "meN- changes with the next sound. me + l/r/m/n, mem + b/(p), men + d/c/j/(t), meng + vowel/g/h/(k), meny + (s). Sounds in brackets disappear: tulis → menulis."
+      }
+    },
+    {
+      "id": "ms-aff-04",
+      "type": "fix",
+      "band": 2,
+      "topic": "men",
+      "context": "Talking about the morning routine at the shop",
+      "sentence": "Setiap pagi, dia [mengbuka] pintu kedai pada pukul lapan.",
+      "options": [
+        {
+          "text": "membuka",
+          "meaning": {
+            "en": "membuka = to open (something)",
+            "ja": "membuka＝〜を開ける",
+            "ja_en": "membuka = to open ~"
+          },
+          "why": {
+            "en": "b takes mem-: membuka.",
+            "ja": "b には mem-：membuka。",
+            "ja_en": "b takes mem-: membuka."
+          }
+        },
+        {
+          "text": "mengebuka",
+          "meaning": {
+            "en": "mengebuka = the pattern for one-syllable roots (mengecat)",
+            "ja": "mengebuka＝1音節の語根の型（mengecat）",
+            "ja_en": "mengebuka = the pattern for one-syllable roots (mengecat)"
+          },
+          "why": {
+            "en": "menge- is for short roots such as cat and lap.",
+            "ja": "menge- は cat, lap のような短い語根に使います。",
+            "ja_en": "menge- is used for short roots such as cat, lap."
+          }
+        },
+        {
+          "text": "terbuka",
+          "meaning": {
+            "en": "terbuka = open, opened (a state)",
+            "ja": "terbuka＝開いている（状態）",
+            "ja_en": "terbuka = open (a state)"
+          },
+          "why": {
+            "en": "terbuka takes no object. It means 開いている, not 開ける.",
+            "ja": "terbuka は目的語を取りません。「開ける」ではなく「開いている」です。",
+            "ja_en": "terbuka takes no object. It is \"is open\", not \"open something\"."
+          }
+        }
+      ],
+      "corrected": "Setiap pagi, dia membuka pintu kedai pada pukul lapan.",
+      "rule": {
+        "en": "meN- changes with the first sound: me+l/r/m/n, mem+b/(p), men+d/c/j/(t), meng+vowel/g/h/(k), meny+(s). The sounds in brackets drop: tulis → menulis.",
+        "ja": "meN- は次の音で変わります。me＋l/r/m/n、mem＋b/(p)、men＋d/c/j/(t)、meng＋母音/g/h/(k)、meny＋(s)。かっこの音は消えます：tulis → menulis。",
+        "ja_en": "meN- changes with the next sound. me + l/r/m/n, mem + b/(p), men + d/c/j/(t), meng + vowel/g/h/(k), meny + (s). Sounds in brackets disappear: tulis → menulis."
+      }
+    },
+    {
+      "id": "ms-aff-05",
+      "type": "build",
+      "band": 2,
+      "topic": "men",
+      "context": "Telling a client about the next step",
+      "target": "Saya akan menghantar sebut harga itu esok pagi.",
+      "distractors": [
+        "berhantar"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "meN- changes with the first sound: me+l/r/m/n, mem+b/(p), men+d/c/j/(t), meng+vowel/g/h/(k), meny+(s). The sounds in brackets drop: tulis → menulis.",
+        "ja": "meN- は次の音で変わります。me＋l/r/m/n、mem＋b/(p)、men＋d/c/j/(t)、meng＋母音/g/h/(k)、meny＋(s)。かっこの音は消えます：tulis → menulis。",
+        "ja_en": "meN- changes with the next sound. me + l/r/m/n, mem + b/(p), men + d/c/j/(t), meng + vowel/g/h/(k), meny + (s). Sounds in brackets disappear: tulis → menulis."
+      }
+    },
+    {
+      "id": "ms-aff-06",
+      "type": "choose",
+      "band": 2,
+      "topic": "ber_ter",
+      "context": "Talking about work in Penang",
+      "prompt": "Kakak saya ___ di sebuah kilang di Bayan Lepas.",
+      "options": [
+        {
+          "text": "bekerja",
+          "meaning": {
+            "en": "bekerja = to work; ber- loses its r before kerja",
+            "ja": "bekerja＝働く。kerja の前で ber- の r が落ちる。",
+            "ja_en": "bekerja = to work. The r of ber- drops before kerja."
+          },
+          "why": {
+            "en": "Working needs no object, so ber-: bekerja.",
+            "ja": "「働く」は目的語がいらないので ber-：bekerja。",
+            "ja_en": "\"Work\" needs no object, so ber-: bekerja."
+          }
+        },
+        {
+          "text": "berkerja",
+          "meaning": {
+            "en": "berkerja = a common spelling slip for bekerja",
+            "ja": "berkerja＝bekerja のよくあるつづりのまちがい",
+            "ja_en": "berkerja = a common spelling mistake for bekerja"
+          },
+          "why": {
+            "en": "The root already has an r in its first part, so ber- becomes be-.",
+            "ja": "語根の最初の部分に r があるので、ber- は be- になります。",
+            "ja_en": "Because the first part of the root has r, ber- becomes be-."
+          }
+        },
+        {
+          "text": "mengerjakan",
+          "meaning": {
+            "en": "mengerjakan = to work on (something)",
+            "ja": "mengerjakan＝（仕事などを）する",
+            "ja_en": "mengerjakan = to do (a job, etc.)"
+          },
+          "why": {
+            "en": "It needs an object: mengerjakan projek itu.",
+            "ja": "目的語が必要です：mengerjakan projek itu。",
+            "ja_en": "It needs an object: mengerjakan projek itu."
+          }
+        }
+      ],
+      "rule": {
+        "en": "ber- verbs take no object: bekerja, bertemu dengan, berbincang. meN- verbs usually act on something: mengerjakan, menemui, membincangkan.",
+        "ja": "ber- の動詞は目的語を取りません：bekerja, bertemu dengan, berbincang。meN- の動詞はふつう「〜を」が続きます：mengerjakan, menemui, membincangkan。",
+        "ja_en": "ber- verbs take no object: bekerja, bertemu dengan, berbincang. meN- verbs are usually followed by \"~ o\": mengerjakan, menemui, membincangkan."
+      }
+    },
+    {
+      "id": "ms-aff-07",
+      "type": "choose",
+      "band": 2,
+      "topic": "ber_ter",
+      "context": "Looking for your umbrella",
+      "prompt": "Alamak, payung saya ___ di dalam teksi!",
+      "options": [
+        {
+          "text": "tertinggal",
+          "meaning": {
+            "en": "tertinggal = got left behind by accident",
+            "ja": "tertinggal＝うっかり置いてきた",
+            "ja_en": "tertinggal = left behind by accident"
+          },
+          "why": {
+            "en": "You did not mean it: ter-.",
+            "ja": "わざとではないので ter- です。",
+            "ja_en": "It is not on purpose, so ter-."
+          }
+        },
+        {
+          "text": "meninggal",
+          "meaning": {
+            "en": "meninggal = to pass away; a polite word for dying",
+            "ja": "meninggal＝亡くなる",
+            "ja_en": "meninggal = to pass away"
+          },
+          "why": {
+            "en": "meninggal (dunia) is about death, not things.",
+            "ja": "meninggal (dunia) は人の死を表します。",
+            "ja_en": "meninggal (dunia) expresses a person's death."
+          }
+        },
+        {
+          "text": "bertinggal",
+          "meaning": {
+            "en": "bertinggal = not a word in use",
+            "ja": "bertinggal＝使われない形",
+            "ja_en": "bertinggal = a form not in use"
+          },
+          "why": {
+            "en": "Use tinggal (stay, live) or tertinggal (left behind).",
+            "ja": "tinggal（住む・残る）か tertinggal（置き忘れる）を使います。",
+            "ja_en": "Use tinggal (live, remain) or tertinggal (leave behind)."
+          }
+        }
+      ],
+      "rule": {
+        "en": "ter- shows an accident or something you did not mean: tertinggal, terlupa, tersalah. Japanese often says 〜てしまう.",
+        "ja": "ter- は、わざとではないことを表します：tertinggal, terlupa, tersalah。日本語の「〜てしまう」に近いです。",
+        "ja_en": "ter- expresses something not on purpose: tertinggal, terlupa, tersalah. It is close to Japanese \"~te shimau\"."
+      }
+    },
+    {
+      "id": "ms-aff-08",
+      "type": "choose",
+      "band": 2,
+      "topic": "ber_ter",
+      "context": "Arranging to meet a friend",
+      "prompt": "Kita ___ di stesen LRT pukul tujuh, ya?",
+      "options": [
+        {
+          "text": "berjumpa",
+          "meaning": {
+            "en": "berjumpa = to meet (each other)",
+            "ja": "berjumpa＝（互いに）会う",
+            "ja_en": "berjumpa = to meet (each other)"
+          },
+          "why": {
+            "en": "Two people meet each other: ber-.",
+            "ja": "二人が互いに会うので ber- です。",
+            "ja_en": "Two people meet each other, so ber-."
+          }
+        },
+        {
+          "text": "menjumpai",
+          "meaning": {
+            "en": "menjumpai = to find, come across (something)",
+            "ja": "menjumpai＝見つける、出くわす",
+            "ja_en": "menjumpai = to find, come across"
+          },
+          "why": {
+            "en": "It needs an object: menjumpai kunci.",
+            "ja": "目的語が必要です：menjumpai kunci（かぎを見つける）。",
+            "ja_en": "It needs an object: menjumpai kunci (find a key)."
+          }
+        },
+        {
+          "text": "terjumpa",
+          "meaning": {
+            "en": "terjumpa = to run into by chance",
+            "ja": "terjumpa＝偶然会う",
+            "ja_en": "terjumpa = to meet by chance"
+          },
+          "why": {
+            "en": "You are making a plan, so it is not by chance.",
+            "ja": "約束しているので、偶然ではありません。",
+            "ja_en": "You are arranging it, so it is not by chance."
+          }
+        }
+      ],
+      "rule": {
+        "en": "ber- verbs take no object: bekerja, bertemu dengan, berbincang. meN- verbs usually act on something: mengerjakan, menemui, membincangkan.",
+        "ja": "ber- の動詞は目的語を取りません：bekerja, bertemu dengan, berbincang。meN- の動詞はふつう「〜を」が続きます：mengerjakan, menemui, membincangkan。",
+        "ja_en": "ber- verbs take no object: bekerja, bertemu dengan, berbincang. meN- verbs are usually followed by \"~ o\": mengerjakan, menemui, membincangkan."
+      }
+    },
+    {
+      "id": "ms-aff-09",
+      "type": "fix",
+      "band": 2,
+      "topic": "ber_ter",
+      "context": "Apologising for the wrong bag",
+      "sentence": "Maaf, saya [berambil] beg Encik. Beg kita sama warna.",
+      "options": [
+        {
+          "text": "terambil",
+          "meaning": {
+            "en": "terambil = took by mistake",
+            "ja": "terambil＝まちがえて取ってしまった",
+            "ja_en": "terambil = took by mistake"
+          },
+          "why": {
+            "en": "An honest mistake: ter- + ambil.",
+            "ja": "うっかりしたことなので ter-＋ambil。",
+            "ja_en": "Something done by accident, so ter- + ambil."
+          }
+        },
+        {
+          "text": "mengambilkan",
+          "meaning": {
+            "en": "mengambilkan = to fetch (something) for someone",
+            "ja": "mengambilkan＝（人のために）取ってあげる",
+            "ja_en": "mengambilkan = to fetch for someone"
+          },
+          "why": {
+            "en": "-kan here means doing a favour.",
+            "ja": "-kan は「〜してあげる」になります。",
+            "ja_en": "-kan becomes \"do for someone\"."
+          }
+        },
+        {
+          "text": "diambil",
+          "meaning": {
+            "en": "diambil = is taken (passive)",
+            "ja": "diambil＝取られる（受け身）",
+            "ja_en": "diambil = is taken (passive)"
+          },
+          "why": {
+            "en": "You are the one who took it.",
+            "ja": "取ったのは自分です。",
+            "ja_en": "The one who took it is you."
+          }
+        }
+      ],
+      "corrected": "Maaf, saya terambil beg Encik. Beg kita sama warna.",
+      "rule": {
+        "en": "ter- shows an accident or something you did not mean: tertinggal, terlupa, tersalah. Japanese often says 〜てしまう.",
+        "ja": "ter- は、わざとではないことを表します：tertinggal, terlupa, tersalah。日本語の「〜てしまう」に近いです。",
+        "ja_en": "ter- expresses something not on purpose: tertinggal, terlupa, tersalah. It is close to Japanese \"~te shimau\"."
+      }
+    },
+    {
+      "id": "ms-aff-10",
+      "type": "build",
+      "band": 2,
+      "topic": "ber_ter",
+      "context": "Talking about last night",
+      "target": "Semalam saya tertidur di atas sofa.",
+      "distractors": [
+        "bertidur"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "ter- shows an accident or something you did not mean: tertinggal, terlupa, tersalah. Japanese often says 〜てしまう.",
+        "ja": "ter- は、わざとではないことを表します：tertinggal, terlupa, tersalah。日本語の「〜てしまう」に近いです。",
+        "ja_en": "ter- expresses something not on purpose: tertinggal, terlupa, tersalah. It is close to Japanese \"~te shimau\"."
+      }
+    },
+    {
+      "id": "ms-aff-11",
+      "type": "choose",
+      "band": 2,
+      "topic": "kan_i",
+      "context": "Asking someone to fix the volume",
+      "prompt": "Boleh tolong ___ suara radio itu? Saya sedang telefon.",
+      "options": [
+        {
+          "text": "perlahankan",
+          "meaning": {
+            "en": "perlahankan = make quieter or slower",
+            "ja": "perlahankan＝（音を）小さくする、遅くする",
+            "ja_en": "perlahankan = make (sound) lower, slower"
+          },
+          "why": {
+            "en": "perlahan (soft, slow) + -kan = make it so.",
+            "ja": "perlahan（小さい・遅い）＋-kan＝そうする。",
+            "ja_en": "perlahan (soft, slow) + -kan = make it so."
+          }
+        },
+        {
+          "text": "perlahan",
+          "meaning": {
+            "en": "perlahan = soft, slow",
+            "ja": "perlahan＝小さい、遅い",
+            "ja_en": "perlahan = soft, slow"
+          },
+          "why": {
+            "en": "Without -kan it only describes. Japanese also changes: 小さい → 小さくする.",
+            "ja": "-kan がないと説明するだけです。日本語も「小さい→小さくする」と変わります。",
+            "ja_en": "Without -kan it only describes. Japanese also changes \"small → make small\"."
+          }
+        },
+        {
+          "text": "berperlahan",
+          "meaning": {
+            "en": "berperlahan = not a word in use",
+            "ja": "berperlahan＝使われない形",
+            "ja_en": "berperlahan = a form not in use"
+          },
+          "why": {
+            "en": "ber- does not make an adjective into an action on something.",
+            "ja": "ber- は形容詞を「〜にする」に変えません。",
+            "ja_en": "ber- does not turn an adjective into \"make ~\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Adjective + -kan = make it so: besarkan, kecilkan, bersihkan. Like Japanese 〜くする and 〜にする.",
+        "ja": "形容詞＋-kan＝「〜くする・〜にする」：besarkan, kecilkan, bersihkan。",
+        "ja_en": "Adjective + -kan = \"make ~\": besarkan, kecilkan, bersihkan."
+      }
+    },
+    {
+      "id": "ms-aff-12",
+      "type": "choose",
+      "band": 2,
+      "topic": "kan_i",
+      "context": "Signing for a parcel at reception",
+      "prompt": "Sila ___ di sini, Puan.",
+      "options": [
+        {
+          "text": "tandatangan",
+          "meaning": {
+            "en": "tandatangan = sign (here); needs no object",
+            "ja": "tandatangan＝（ここに）署名する。目的語はいらない",
+            "ja_en": "tandatangan = sign (here). No object needed"
+          },
+          "why": {
+            "en": "With only a place (di sini), the plain word is enough.",
+            "ja": "場所（di sini）だけなら、そのままの形で足ります。",
+            "ja_en": "With only a place (di sini), the plain form is enough."
+          }
+        },
+        {
+          "text": "tandatangani",
+          "meaning": {
+            "en": "tandatangani = sign (a document); needs an object",
+            "ja": "tandatangani＝（書類に）署名する。目的語が必要",
+            "ja_en": "tandatangani = sign (a document). Needs an object"
+          },
+          "why": {
+            "en": "-i points at the thing signed: tandatangani borang ini.",
+            "ja": "-i は署名する物を示します：tandatangani borang ini。",
+            "ja_en": "-i shows the thing signed: tandatangani borang ini."
+          }
+        },
+        {
+          "text": "ditandatangani",
+          "meaning": {
+            "en": "ditandatangani = is signed (passive)",
+            "ja": "ditandatangani＝署名される（受け身）",
+            "ja_en": "ditandatangani = is signed (passive)"
+          },
+          "why": {
+            "en": "Sila asks a person to act, so no passive.",
+            "ja": "sila は人にすすめる言葉なので、受け身は合いません。",
+            "ja_en": "sila invites a person, so the passive does not fit."
+          }
+        }
+      ],
+      "rule": {
+        "en": "-kan: the thing moves, or you do it for or to someone (menghantarkan, membelikan). -i: the place or person stays, and the action goes there (menghadiri, menghubungi, menandatangani).",
+        "ja": "-kan は物が動く、またはだれかのためにする（menghantarkan, membelikan）。-i は場所や人が動かず、そこに動作が向かう（menghadiri, menghubungi, menandatangani）。",
+        "ja_en": "-kan: the thing moves, or doing for someone (menghantarkan, membelikan). -i: the place or person does not move and the action goes toward it (menghadiri, menghubungi, menandatangani)."
+      }
+    },
+    {
+      "id": "ms-aff-13",
+      "type": "fix",
+      "band": 2,
+      "topic": "kan_i",
+      "context": "Talking about a present",
+      "sentence": "Bapa [membeli saya] sebuah basikal baharu.",
+      "options": [
+        {
+          "text": "membelikan saya",
+          "meaning": {
+            "en": "membelikan saya = bought for me",
+            "ja": "membelikan saya＝私に買ってくれた",
+            "ja_en": "membelikan saya = bought for me"
+          },
+          "why": {
+            "en": "Buying for someone takes -kan.",
+            "ja": "人のために買うなら -kan。",
+            "ja_en": "If you buy for someone, -kan."
+          }
+        },
+        {
+          "text": "berbelikan saya",
+          "meaning": {
+            "en": "berbelikan saya = not a word in use",
+            "ja": "berbelikan saya＝使われない形",
+            "ja_en": "berbelikan saya = a form not in use"
+          },
+          "why": {
+            "en": "-kan of benefit goes with meN-.",
+            "ja": "「〜してあげる」の -kan は meN- と使います。",
+            "ja_en": "The -kan of \"do for\" is used with meN-."
+          }
+        },
+        {
+          "text": "dibeli saya",
+          "meaning": {
+            "en": "dibeli saya = \"bought by me\"",
+            "ja": "dibeli saya＝「私に買われた」",
+            "ja_en": "dibeli saya = \"bought by me\""
+          },
+          "why": {
+            "en": "That makes you the buyer.",
+            "ja": "それでは自分が買う人になります。",
+            "ja_en": "Then you become the buyer."
+          }
+        }
+      ],
+      "corrected": "Bapa membelikan saya sebuah basikal baharu.",
+      "rule": {
+        "en": "-kan: the thing moves, or you do it for or to someone (menghantarkan, membelikan). -i: the place or person stays, and the action goes there (menghadiri, menghubungi, menandatangani).",
+        "ja": "-kan は物が動く、またはだれかのためにする（menghantarkan, membelikan）。-i は場所や人が動かず、そこに動作が向かう（menghadiri, menghubungi, menandatangani）。",
+        "ja_en": "-kan: the thing moves, or doing for someone (menghantarkan, membelikan). -i: the place or person does not move and the action goes toward it (menghadiri, menghubungi, menandatangani)."
+      }
+    },
+    {
+      "id": "ms-aff-14",
+      "type": "build",
+      "band": 2,
+      "topic": "kan_i",
+      "context": "Asking a colleague to tidy up",
+      "target": "Tolong bersihkan meja ini sebelum tetamu sampai.",
+      "distractors": [
+        "berbersih"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "Adjective + -kan = make it so: besarkan, kecilkan, bersihkan. Like Japanese 〜くする and 〜にする.",
+        "ja": "形容詞＋-kan＝「〜くする・〜にする」：besarkan, kecilkan, bersihkan。",
+        "ja_en": "Adjective + -kan = \"make ~\": besarkan, kecilkan, bersihkan."
+      }
+    },
+    {
+      "id": "ms-aff-15",
+      "type": "choose",
+      "band": 2,
+      "topic": "nouns",
+      "context": "Asking about a shop",
+      "prompt": "Tanyalah ___ itu. Dia tahu harganya.",
+      "options": [
+        {
+          "text": "penjual",
+          "meaning": {
+            "en": "penjual = a seller; the person who sells",
+            "ja": "penjual＝売る人、店の人",
+            "ja_en": "penjual = the person who sells, shop person"
+          },
+          "why": {
+            "en": "peN- + jual = the person.",
+            "ja": "peN-＋jual＝する人。",
+            "ja_en": "peN- + jual = the doer."
+          }
+        },
+        {
+          "text": "jualan",
+          "meaning": {
+            "en": "jualan = goods for sale, a sale",
+            "ja": "jualan＝売り物、セール",
+            "ja_en": "jualan = goods for sale, a sale"
+          },
+          "why": {
+            "en": "-an is the thing, not the person.",
+            "ja": "-an は人ではなく物です。",
+            "ja_en": "-an is the thing, not the person."
+          }
+        },
+        {
+          "text": "penjualan",
+          "meaning": {
+            "en": "penjualan = the selling of something",
+            "ja": "penjualan＝販売（すること）",
+            "ja_en": "penjualan = selling (the doing)"
+          },
+          "why": {
+            "en": "You cannot ask an action a question.",
+            "ja": "「販売」に質問することはできません。",
+            "ja_en": "You cannot ask \"sales\" a question."
+          }
+        }
+      ],
+      "rule": {
+        "en": "peN- = the person or tool (penjual). peN-an = the doing (penjualan). -an = the result or thing (jualan). ke-an = a state or matter (kesihatan).",
+        "ja": "peN-＝する人・道具（penjual）。peN-an＝すること（penjualan）。-an＝結果・物（jualan）。ke-an＝状態・事柄（kesihatan）。",
+        "ja_en": "peN- = person who does, tool (penjual). peN-an = the doing (penjualan). -an = result, thing (jualan). ke-an = state, matter (kesihatan)."
+      }
+    },
+    {
+      "id": "ms-aff-16",
+      "type": "choose",
+      "band": 3,
+      "topic": "men",
+      "context": "Explaining a new form to staff",
+      "prompt": "Pekerja perlu ___ borang ini sebelum hari Jumaat.",
+      "options": [
+        {
+          "text": "mengisi",
+          "meaning": {
+            "en": "mengisi = to fill in; from isi",
+            "ja": "mengisi＝記入する。isi から",
+            "ja_en": "mengisi = to fill in. From isi"
+          },
+          "why": {
+            "en": "Before a vowel: meng-.",
+            "ja": "母音の前は meng- です。",
+            "ja_en": "Before a vowel it is meng-."
+          }
+        },
+        {
+          "text": "menisi",
+          "meaning": {
+            "en": "menisi = the wrong nasal before a vowel",
+            "ja": "menisi＝母音の前の鼻音がちがう形",
+            "ja_en": "menisi = the wrong nasal before a vowel"
+          },
+          "why": {
+            "en": "men- goes with d, c, j and (t).",
+            "ja": "men- は d・c・j・(t) に使います。",
+            "ja_en": "men- is used with d, c, j, (t)."
+          }
+        },
+        {
+          "text": "berisi",
+          "meaning": {
+            "en": "berisi = to contain, be full of",
+            "ja": "berisi＝（中に）入っている",
+            "ja_en": "berisi = to contain"
+          },
+          "why": {
+            "en": "A box berisi buku. People do not.",
+            "ja": "berisi は「箱に本が入っている」のように物に使います。",
+            "ja_en": "berisi is used for things, like \"a box contains books\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "meN- changes with the first sound: me+l/r/m/n, mem+b/(p), men+d/c/j/(t), meng+vowel/g/h/(k), meny+(s). The sounds in brackets drop: tulis → menulis.",
+        "ja": "meN- は次の音で変わります。me＋l/r/m/n、mem＋b/(p)、men＋d/c/j/(t)、meng＋母音/g/h/(k)、meny＋(s)。かっこの音は消えます：tulis → menulis。",
+        "ja_en": "meN- changes with the next sound. me + l/r/m/n, mem + b/(p), men + d/c/j/(t), meng + vowel/g/h/(k), meny + (s). Sounds in brackets disappear: tulis → menulis."
+      }
+    },
+    {
+      "id": "ms-aff-17",
+      "type": "choose",
+      "band": 3,
+      "topic": "men",
+      "context": "Asking the supplier to look at a fault",
+      "prompt": "Juruteknik akan datang untuk ___ punca kerosakan itu.",
+      "options": [
+        {
+          "text": "mengesan",
+          "meaning": {
+            "en": "mengesan = to detect, trace; from kesan, and the k drops",
+            "ja": "mengesan＝突き止める、検出する。kesan から。k は消える",
+            "ja_en": "mengesan = to trace, detect. From kesan; the k disappears"
+          },
+          "why": {
+            "en": "k drops after meng-: kira → mengira, kesan → mengesan.",
+            "ja": "meng- の後の k は消えます：kira → mengira, kesan → mengesan。",
+            "ja_en": "k disappears after meng-: kira → mengira, kesan → mengesan."
+          }
+        },
+        {
+          "text": "mengkesan",
+          "meaning": {
+            "en": "mengkesan = the k kept by mistake",
+            "ja": "mengkesan＝k を残したまちがいの形",
+            "ja_en": "mengkesan = a wrong form that keeps the k"
+          },
+          "why": {
+            "en": "Old Malay roots drop the k.",
+            "ja": "もとからのマレー語の語根では k が消えます。",
+            "ja_en": "In native Malay roots the k disappears."
+          }
+        },
+        {
+          "text": "berkesan",
+          "meaning": {
+            "en": "berkesan = effective",
+            "ja": "berkesan＝効果的な",
+            "ja_en": "berkesan = effective"
+          },
+          "why": {
+            "en": "berkesan describes something that works well.",
+            "ja": "berkesan は「効果がある」という説明の言葉です。",
+            "ja_en": "berkesan is a describing word, \"effective\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "meN- changes with the first sound: me+l/r/m/n, mem+b/(p), men+d/c/j/(t), meng+vowel/g/h/(k), meny+(s). The sounds in brackets drop: tulis → menulis.",
+        "ja": "meN- は次の音で変わります。me＋l/r/m/n、mem＋b/(p)、men＋d/c/j/(t)、meng＋母音/g/h/(k)、meny＋(s)。かっこの音は消えます：tulis → menulis。",
+        "ja_en": "meN- changes with the next sound. me + l/r/m/n, mem + b/(p), men + d/c/j/(t), meng + vowel/g/h/(k), meny + (s). Sounds in brackets disappear: tulis → menulis."
+      }
+    },
+    {
+      "id": "ms-aff-18",
+      "type": "fix",
+      "band": 3,
+      "topic": "men",
+      "context": "Reporting on a call",
+      "sentence": "Saya sudah [mentelefon] pelanggan itu dua kali pagi tadi.",
+      "options": [
+        {
+          "text": "menelefon",
+          "meaning": {
+            "en": "menelefon = to phone; the t drops",
+            "ja": "menelefon＝電話する。t は消える",
+            "ja_en": "menelefon = to phone. The t disappears"
+          },
+          "why": {
+            "en": "telefon behaves like a Malay root: menelefon.",
+            "ja": "telefon はもとの語根と同じように変わります：menelefon。",
+            "ja_en": "telefon changes like a native root: menelefon."
+          }
+        },
+        {
+          "text": "bertelefonkan",
+          "meaning": {
+            "en": "bertelefonkan = not a word in use",
+            "ja": "bertelefonkan＝使われない形",
+            "ja_en": "bertelefonkan = a form not in use"
+          },
+          "why": {
+            "en": "With an object, use meN-.",
+            "ja": "目的語があれば meN- です。",
+            "ja_en": "With an object, meN-."
+          }
+        },
+        {
+          "text": "tertelefon",
+          "meaning": {
+            "en": "tertelefon = phoned by mistake",
+            "ja": "tertelefon＝まちがえて電話した",
+            "ja_en": "tertelefon = phoned by mistake"
+          },
+          "why": {
+            "en": "You called on purpose, twice.",
+            "ja": "わざわざ二回かけています。",
+            "ja_en": "You called twice on purpose."
+          }
+        }
+      ],
+      "corrected": "Saya sudah menelefon pelanggan itu dua kali pagi tadi.",
+      "rule": {
+        "en": "meN- changes with the first sound: me+l/r/m/n, mem+b/(p), men+d/c/j/(t), meng+vowel/g/h/(k), meny+(s). The sounds in brackets drop: tulis → menulis.",
+        "ja": "meN- は次の音で変わります。me＋l/r/m/n、mem＋b/(p)、men＋d/c/j/(t)、meng＋母音/g/h/(k)、meny＋(s)。かっこの音は消えます：tulis → menulis。",
+        "ja_en": "meN- changes with the next sound. me + l/r/m/n, mem + b/(p), men + d/c/j/(t), meng + vowel/g/h/(k), meny + (s). Sounds in brackets disappear: tulis → menulis."
+      }
+    },
+    {
+      "id": "ms-aff-19",
+      "type": "build",
+      "band": 3,
+      "topic": "men",
+      "context": "Explaining a delay to a client",
+      "target": "Kami sedang mencari pembekal lain untuk menggantikan bahagian yang rosak.",
+      "distractors": [
+        "menyari"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "c stays after men-: cari → mencari, cuci → mencuci. g stays after meng-: ganti → menggantikan.",
+        "ja": "men- の後の c は残ります：cari → mencari, cuci → mencuci。meng- の後の g も残ります：ganti → menggantikan。",
+        "ja_en": "c stays after men-: cari → mencari, cuci → mencuci. g also stays after meng-: ganti → menggantikan."
+      }
+    },
+    {
+      "id": "ms-aff-20",
+      "type": "choose",
+      "band": 3,
+      "topic": "ber_ter",
+      "context": "Talking about a change in the schedule",
+      "prompt": "Jadual penghantaran sudah ___ sejak minggu lalu.",
+      "options": [
+        {
+          "text": "berubah",
+          "meaning": {
+            "en": "berubah = to change (by itself)",
+            "ja": "berubah＝変わる",
+            "ja_en": "berubah = to change (by itself)"
+          },
+          "why": {
+            "en": "The schedule changes: 変わる = berubah.",
+            "ja": "予定が「変わる」＝berubah。",
+            "ja_en": "The schedule \"changes\" = berubah."
+          }
+        },
+        {
+          "text": "mengubah",
+          "meaning": {
+            "en": "mengubah = to change (something)",
+            "ja": "mengubah＝〜を変える",
+            "ja_en": "mengubah = to change (something)"
+          },
+          "why": {
+            "en": "変える = mengubah, and it needs an object.",
+            "ja": "「変える」＝mengubah で、目的語が必要です。",
+            "ja_en": "\"Change something\" = mengubah and it needs an object."
+          }
+        },
+        {
+          "text": "terubah",
+          "meaning": {
+            "en": "terubah = changed by accident",
+            "ja": "terubah＝うっかり変わってしまった",
+            "ja_en": "terubah = changed by accident"
+          },
+          "why": {
+            "en": "Nothing says it was an accident.",
+            "ja": "うっかりだという話ではありません。",
+            "ja_en": "Nothing says it was an accident."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Japanese pairs match Malay affixes: 変わる berubah / 変える mengubah, 増える bertambah / 増やす menambah.",
+        "ja": "日本語の自動詞と他動詞の組が役に立ちます：変わる berubah／変える mengubah、増える bertambah／増やす menambah。",
+        "ja_en": "Japanese intransitive and transitive pairs help: change berubah / change something mengubah, increase bertambah / add menambah."
+      }
+    },
+    {
+      "id": "ms-aff-21",
+      "type": "choose",
+      "band": 3,
+      "topic": "ber_ter",
+      "context": "Admiring a painting in the lobby",
+      "prompt": "Lukisan itu ___ di dinding lobi sejak tahun lalu.",
+      "options": [
+        {
+          "text": "tergantung",
+          "meaning": {
+            "en": "tergantung = is hanging (a state)",
+            "ja": "tergantung＝掛かっている（状態）",
+            "ja_en": "tergantung = is hanging (a state)"
+          },
+          "why": {
+            "en": "ter- can also show a state: tergantung, terletak, tertulis.",
+            "ja": "ter- は状態も表します：tergantung, terletak, tertulis。",
+            "ja_en": "ter- also shows a state: tergantung, terletak, tertulis."
+          }
+        },
+        {
+          "text": "menggantung",
+          "meaning": {
+            "en": "menggantung = to hang (something up)",
+            "ja": "menggantung＝〜を掛ける",
+            "ja_en": "menggantung = to hang (something)"
+          },
+          "why": {
+            "en": "The painting does not hang anything.",
+            "ja": "絵は何かを「掛ける」ことをしません。",
+            "ja_en": "The painting does not hang anything."
+          }
+        },
+        {
+          "text": "bergantung",
+          "meaning": {
+            "en": "bergantung = to depend (on)",
+            "ja": "bergantung＝〜による、頼る",
+            "ja_en": "bergantung = to depend on"
+          },
+          "why": {
+            "en": "bergantung kepada = to depend on.",
+            "ja": "bergantung kepada＝〜による。",
+            "ja_en": "bergantung kepada = to depend on."
+          }
+        }
+      ],
+      "rule": {
+        "en": "ter- also shows how things are, like Japanese 〜ている or 〜てある: tertutup, terletak, tertulis.",
+        "ja": "ter- は「〜ている・〜てある」のような状態も表します：tertutup, terletak, tertulis。",
+        "ja_en": "ter- also shows a state such as \"~te iru, ~te aru\": tertutup, terletak, tertulis."
+      }
+    },
+    {
+      "id": "ms-aff-22",
+      "type": "fix",
+      "band": 3,
+      "topic": "ber_ter",
+      "context": "Asking about a discussion",
+      "sentence": "Kami sudah [membincang] tentang jadual baharu itu.",
+      "options": [
+        {
+          "text": "berbincang",
+          "meaning": {
+            "en": "berbincang = to discuss, talk over; with tentang",
+            "ja": "berbincang＝話し合う。tentang と使う",
+            "ja_en": "berbincang = to talk over. Used with tentang"
+          },
+          "why": {
+            "en": "berbincang tentang or membincangkan (no tentang).",
+            "ja": "berbincang tentang か、membincangkan（tentang なし）です。",
+            "ja_en": "berbincang tentang, or membincangkan (without tentang)."
+          }
+        },
+        {
+          "text": "terbincang",
+          "meaning": {
+            "en": "terbincang = discussed by accident",
+            "ja": "terbincang＝うっかり話し合った",
+            "ja_en": "terbincang = discussed by accident"
+          },
+          "why": {
+            "en": "A meeting is no accident.",
+            "ja": "会議はうっかりするものではありません。",
+            "ja_en": "A meeting is not something accidental."
+          }
+        },
+        {
+          "text": "dibincangkan",
+          "meaning": {
+            "en": "dibincangkan = is discussed (passive)",
+            "ja": "dibincangkan＝話し合われる（受け身）",
+            "ja_en": "dibincangkan = is discussed (passive)"
+          },
+          "why": {
+            "en": "Kami is doing it, so it is active.",
+            "ja": "kami がするので、受け身ではありません。",
+            "ja_en": "kami does it, so it is not passive."
+          }
+        }
+      ],
+      "corrected": "Kami sudah berbincang tentang jadual baharu itu.",
+      "rule": {
+        "en": "ber- verbs take no object: bekerja, bertemu dengan, berbincang. meN- verbs usually act on something: mengerjakan, menemui, membincangkan.",
+        "ja": "ber- の動詞は目的語を取りません：bekerja, bertemu dengan, berbincang。meN- の動詞はふつう「〜を」が続きます：mengerjakan, menemui, membincangkan。",
+        "ja_en": "ber- verbs take no object: bekerja, bertemu dengan, berbincang. meN- verbs are usually followed by \"~ o\": mengerjakan, menemui, membincangkan."
+      }
+    },
+    {
+      "id": "ms-aff-23",
+      "type": "build",
+      "band": 3,
+      "topic": "ber_ter",
+      "context": "Explaining a wrong payment",
+      "target": "Maaf, kami tersalah hantar invois kepada syarikat lain.",
+      "distractors": [
+        "bersalah"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "tersalah = by mistake. bersalah = guilty, at fault. Two letters change the meaning a lot!",
+        "ja": "tersalah＝まちがえて。bersalah＝罪がある、悪い。2文字で意味が大きく変わります。",
+        "ja_en": "tersalah = by mistake. bersalah = guilty, at fault. Two letters change the meaning greatly."
+      }
+    },
+    {
+      "id": "ms-aff-24",
+      "type": "choose",
+      "band": 3,
+      "topic": "kan_i",
+      "context": "Reporting who went to a meeting",
+      "prompt": "Encik Sato akan ___ mesyuarat itu bagi pihak kami.",
+      "options": [
+        {
+          "text": "menghadiri",
+          "meaning": {
+            "en": "menghadiri = to attend (an event)",
+            "ja": "menghadiri＝〜に出席する",
+            "ja_en": "menghadiri = to attend ~"
+          },
+          "why": {
+            "en": "-i: you go to the event. No \"di\" or \"ke\" after it.",
+            "ja": "-i は「〜に」を含みます。後に di や ke は不要です。",
+            "ja_en": "-i includes \"to\". No di or ke after it."
+          }
+        },
+        {
+          "text": "menghadirkan",
+          "meaning": {
+            "en": "menghadirkan = to bring in, present (someone)",
+            "ja": "menghadirkan＝（人を）出席させる、呼ぶ",
+            "ja_en": "menghadirkan = to have (someone) attend, bring in"
+          },
+          "why": {
+            "en": "-kan would make the meeting appear.",
+            "ja": "-kan では「会議を出席させる」になります。",
+            "ja_en": "With -kan it becomes \"make the meeting attend\"."
+          }
+        },
+        {
+          "text": "berhadir",
+          "meaning": {
+            "en": "berhadir = not a word in use; hadir stands alone",
+            "ja": "berhadir＝使われない形。hadir だけで使う",
+            "ja_en": "berhadir = a form not in use. hadir is used alone"
+          },
+          "why": {
+            "en": "Say hadir di mesyuarat or menghadiri mesyuarat.",
+            "ja": "hadir di mesyuarat か menghadiri mesyuarat です。",
+            "ja_en": "It is hadir di mesyuarat or menghadiri mesyuarat."
+          }
+        }
+      ],
+      "rule": {
+        "en": "-kan: the thing moves, or you do it for or to someone (menghantarkan, membelikan). -i: the place or person stays, and the action goes there (menghadiri, menghubungi, menandatangani).",
+        "ja": "-kan は物が動く、またはだれかのためにする（menghantarkan, membelikan）。-i は場所や人が動かず、そこに動作が向かう（menghadiri, menghubungi, menandatangani）。",
+        "ja_en": "-kan: the thing moves, or doing for someone (menghantarkan, membelikan). -i: the place or person does not move and the action goes toward it (menghadiri, menghubungi, menandatangani)."
+      }
+    },
+    {
+      "id": "ms-aff-25",
+      "type": "choose",
+      "band": 3,
+      "topic": "kan_i",
+      "context": "Leaving contact details",
+      "prompt": "Sila ___ saya di talian ini jika ada masalah.",
+      "options": [
+        {
+          "text": "hubungi",
+          "meaning": {
+            "en": "hubungi = contact (a person)",
+            "ja": "hubungi＝（人に）連絡する",
+            "ja_en": "hubungi = to contact (a person)"
+          },
+          "why": {
+            "en": "The person is the goal, so -i: hubungi saya.",
+            "ja": "人が動作の向かう先なので -i：hubungi saya。",
+            "ja_en": "The person is the goal, so -i: hubungi saya."
+          }
+        },
+        {
+          "text": "hubungkan",
+          "meaning": {
+            "en": "hubungkan = connect (two things)",
+            "ja": "hubungkan＝（二つを）つなぐ",
+            "ja_en": "hubungkan = to connect (two things)"
+          },
+          "why": {
+            "en": "hubungkan saya dengan Puan Lim = put me through to Puan Lim.",
+            "ja": "hubungkan saya dengan Puan Lim＝Puan Lim につないでください。",
+            "ja_en": "hubungkan saya dengan Puan Lim = please connect me to Puan Lim."
+          }
+        },
+        {
+          "text": "berhubung",
+          "meaning": {
+            "en": "berhubung = be in touch; about",
+            "ja": "berhubung＝連絡を取り合う、〜に関して",
+            "ja_en": "berhubung = be in touch, regarding"
+          },
+          "why": {
+            "en": "It needs dengan: berhubung dengan saya.",
+            "ja": "dengan が必要です：berhubung dengan saya。",
+            "ja_en": "It needs dengan: berhubung dengan saya."
+          }
+        }
+      ],
+      "rule": {
+        "en": "-kan: the thing moves, or you do it for or to someone (menghantarkan, membelikan). -i: the place or person stays, and the action goes there (menghadiri, menghubungi, menandatangani).",
+        "ja": "-kan は物が動く、またはだれかのためにする（menghantarkan, membelikan）。-i は場所や人が動かず、そこに動作が向かう（menghadiri, menghubungi, menandatangani）。",
+        "ja_en": "-kan: the thing moves, or doing for someone (menghantarkan, membelikan). -i: the place or person does not move and the action goes toward it (menghadiri, menghubungi, menandatangani)."
+      }
+    },
+    {
+      "id": "ms-aff-26",
+      "type": "fix",
+      "band": 3,
+      "topic": "kan_i",
+      "context": "Talking about a new product",
+      "sentence": "Kami akan [memperkenali] produk baharu bulan depan.",
+      "options": [
+        {
+          "text": "memperkenalkan",
+          "meaning": {
+            "en": "memperkenalkan = to introduce, launch",
+            "ja": "memperkenalkan＝紹介する、発表する",
+            "ja_en": "memperkenalkan = to introduce, launch"
+          },
+          "why": {
+            "en": "The product moves to the public: -kan.",
+            "ja": "商品を世に出すので -kan です。",
+            "ja_en": "The product goes out to the public, so -kan."
+          }
+        },
+        {
+          "text": "berkenalan",
+          "meaning": {
+            "en": "berkenalan = to get to know each other",
+            "ja": "berkenalan＝知り合う",
+            "ja_en": "berkenalan = to become acquainted"
+          },
+          "why": {
+            "en": "berkenalan dengan is for people meeting.",
+            "ja": "berkenalan dengan は人と知り合うことです。",
+            "ja_en": "berkenalan dengan is getting to know people."
+          }
+        },
+        {
+          "text": "mengenali",
+          "meaning": {
+            "en": "mengenali = to recognise, know",
+            "ja": "mengenali＝見分ける、知っている",
+            "ja_en": "mengenali = to recognise, know"
+          },
+          "why": {
+            "en": "It says you will recognise the product.",
+            "ja": "「商品を見分ける」になってしまいます。",
+            "ja_en": "It becomes \"recognise the product\"."
+          }
+        }
+      ],
+      "corrected": "Kami akan memperkenalkan produk baharu bulan depan.",
+      "rule": {
+        "en": "-kan: the thing moves, or you do it for or to someone (menghantarkan, membelikan). -i: the place or person stays, and the action goes there (menghadiri, menghubungi, menandatangani).",
+        "ja": "-kan は物が動く、またはだれかのためにする（menghantarkan, membelikan）。-i は場所や人が動かず、そこに動作が向かう（menghadiri, menghubungi, menandatangani）。",
+        "ja_en": "-kan: the thing moves, or doing for someone (menghantarkan, membelikan). -i: the place or person does not move and the action goes toward it (menghadiri, menghubungi, menandatangani)."
+      }
+    },
+    {
+      "id": "ms-aff-27",
+      "type": "build",
+      "band": 3,
+      "topic": "kan_i",
+      "context": "Reporting the end of a repair",
+      "target": "Juruteknik sudah menyelesaikan masalah pada mesin itu.",
+      "distractors": [
+        "menyelesai"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "selesai (finished) + meN-...-kan = menyelesaikan: finish or solve something. 終わる selesai, 終える menyelesaikan.",
+        "ja": "selesai（終わる）＋meN-…-kan＝menyelesaikan（終える・解決する）。",
+        "ja_en": "selesai (be finished) + meN-...-kan = menyelesaikan (finish, solve)."
+      }
+    },
+    {
+      "id": "ms-aff-28",
+      "type": "choose",
+      "band": 3,
+      "topic": "nouns",
+      "context": "Talking about growth",
+      "prompt": "___ jualan bulan ini sangat menggalakkan.",
+      "options": [
+        {
+          "text": "Peningkatan",
+          "meaning": {
+            "en": "Peningkatan = the rise, the increase",
+            "ja": "Peningkatan＝増加、上昇",
+            "ja_en": "Peningkatan = increase, rise"
+          },
+          "why": {
+            "en": "peN-an turns meningkat (rise) into a noun.",
+            "ja": "peN-an は meningkat（増える）を名詞にします。",
+            "ja_en": "peN-an turns meningkat (increase) into a noun."
+          }
+        },
+        {
+          "text": "Tingkatan",
+          "meaning": {
+            "en": "Tingkatan = a level; a form (school year)",
+            "ja": "Tingkatan＝段階、（中等学校の）学年",
+            "ja_en": "Tingkatan = level, (secondary school) form"
+          },
+          "why": {
+            "en": "Tingkatan 5 is the fifth form at school.",
+            "ja": "Tingkatan 5 は中等学校の5年生です。",
+            "ja_en": "Tingkatan 5 is the fifth year of secondary school."
+          }
+        },
+        {
+          "text": "Meningkat",
+          "meaning": {
+            "en": "Meningkat = to rise",
+            "ja": "Meningkat＝増える",
+            "ja_en": "Meningkat = to rise"
+          },
+          "why": {
+            "en": "It is a verb, but the sentence needs a noun before jualan.",
+            "ja": "動詞です。jualan の前には名詞が必要です。",
+            "ja_en": "It is a verb. A noun is needed before jualan."
+          }
+        }
+      ],
+      "rule": {
+        "en": "peN- = the person or tool (penjual). peN-an = the doing (penjualan). -an = the result or thing (jualan). ke-an = a state or matter (kesihatan).",
+        "ja": "peN-＝する人・道具（penjual）。peN-an＝すること（penjualan）。-an＝結果・物（jualan）。ke-an＝状態・事柄（kesihatan）。",
+        "ja_en": "peN- = person who does, tool (penjual). peN-an = the doing (penjualan). -an = result, thing (jualan). ke-an = state, matter (kesihatan)."
+      }
+    },
+    {
+      "id": "ms-aff-29",
+      "type": "choose",
+      "band": 3,
+      "topic": "nouns",
+      "context": "Choosing a clinic",
+      "prompt": "Pekerja boleh mendapatkan ___ percuma di klinik panel.",
+      "options": [
+        {
+          "text": "rawatan",
+          "meaning": {
+            "en": "rawatan = treatment",
+            "ja": "rawatan＝治療",
+            "ja_en": "rawatan = treatment"
+          },
+          "why": {
+            "en": "rawat + -an = the treatment you get.",
+            "ja": "rawat＋-an＝受ける治療。",
+            "ja_en": "rawat + -an = the treatment one receives."
+          }
+        },
+        {
+          "text": "perawat",
+          "meaning": {
+            "en": "perawat = a carer, a nurse",
+            "ja": "perawat＝看護する人",
+            "ja_en": "perawat = a person who nurses"
+          },
+          "why": {
+            "en": "That is a person.",
+            "ja": "それは人です。",
+            "ja_en": "That is a person."
+          }
+        },
+        {
+          "text": "merawat",
+          "meaning": {
+            "en": "merawat = to treat",
+            "ja": "merawat＝治療する",
+            "ja_en": "merawat = to treat"
+          },
+          "why": {
+            "en": "After mendapatkan (get) comes a noun.",
+            "ja": "mendapatkan（得る）の後は名詞です。",
+            "ja_en": "After mendapatkan (get) comes a noun."
+          }
+        }
+      ],
+      "rule": {
+        "en": "peN- = the person or tool (penjual). peN-an = the doing (penjualan). -an = the result or thing (jualan). ke-an = a state or matter (kesihatan).",
+        "ja": "peN-＝する人・道具（penjual）。peN-an＝すること（penjualan）。-an＝結果・物（jualan）。ke-an＝状態・事柄（kesihatan）。",
+        "ja_en": "peN- = person who does, tool (penjual). peN-an = the doing (penjualan). -an = result, thing (jualan). ke-an = state, matter (kesihatan)."
+      }
+    },
+    {
+      "id": "ms-aff-30",
+      "type": "fix",
+      "band": 3,
+      "topic": "nouns",
+      "context": "Talking about safety",
+      "sentence": "[Selamatan] pekerja ialah perkara yang paling penting.",
+      "options": [
+        {
+          "text": "Keselamatan",
+          "meaning": {
+            "en": "Keselamatan = safety",
+            "ja": "Keselamatan＝安全",
+            "ja_en": "Keselamatan = safety"
+          },
+          "why": {
+            "en": "ke-an makes a noun from selamat (safe).",
+            "ja": "ke-an は selamat（安全な）を名詞にします。",
+            "ja_en": "ke-an makes selamat (safe) a noun."
+          }
+        },
+        {
+          "text": "Penyelamat",
+          "meaning": {
+            "en": "Penyelamat = a rescuer",
+            "ja": "Penyelamat＝救助する人",
+            "ja_en": "Penyelamat = a rescuer"
+          },
+          "why": {
+            "en": "peN- is the person who saves.",
+            "ja": "peN- は助ける人です。",
+            "ja_en": "peN- is the person who saves."
+          }
+        },
+        {
+          "text": "Menyelamatkan",
+          "meaning": {
+            "en": "Menyelamatkan = to rescue",
+            "ja": "Menyelamatkan＝救う",
+            "ja_en": "Menyelamatkan = to rescue"
+          },
+          "why": {
+            "en": "The sentence is about safety, not a rescue.",
+            "ja": "「救う」話ではなく「安全」の話です。",
+            "ja_en": "It is about safety, not rescuing."
+          }
+        }
+      ],
+      "corrected": "Keselamatan pekerja ialah perkara yang paling penting.",
+      "rule": {
+        "en": "peN- = the person or tool (penjual). peN-an = the doing (penjualan). -an = the result or thing (jualan). ke-an = a state or matter (kesihatan).",
+        "ja": "peN-＝する人・道具（penjual）。peN-an＝すること（penjualan）。-an＝結果・物（jualan）。ke-an＝状態・事柄（kesihatan）。",
+        "ja_en": "peN- = person who does, tool (penjual). peN-an = the doing (penjualan). -an = result, thing (jualan). ke-an = state, matter (kesihatan)."
+      }
+    },
+    {
+      "id": "ms-aff-31",
+      "type": "build",
+      "band": 3,
+      "topic": "nouns",
+      "context": "Ending a short talk",
+      "target": "Terima kasih atas perhatian dan kerjasama semua.",
+      "distractors": [
+        "memerhatikan"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "After atas (for) use a noun: perhatian, kerjasama, bantuan, sokongan.",
+        "ja": "atas（〜に対して）の後は名詞です：perhatian, kerjasama, bantuan, sokongan。",
+        "ja_en": "After atas (for) comes a noun: perhatian, kerjasama, bantuan, sokongan."
+      }
+    },
+    {
+      "id": "ms-aff-32",
+      "type": "choose",
+      "band": 4,
+      "topic": "men",
+      "context": "Writing about a new policy",
+      "prompt": "Syarikat perlu ___ semua peraturan alam sekitar yang berkuat kuasa.",
+      "options": [
+        {
+          "text": "mematuhi",
+          "meaning": {
+            "en": "mematuhi = to comply with; from patuh, and the p drops",
+            "ja": "mematuhi＝守る、従う。patuh から。p は消える",
+            "ja_en": "mematuhi = to comply. From patuh; the p disappears"
+          },
+          "why": {
+            "en": "meN- + patuh + -i = mematuhi. No kepada is needed.",
+            "ja": "meN-＋patuh＋-i＝mematuhi。kepada は不要です。",
+            "ja_en": "meN- + patuh + -i = mematuhi. No kepada."
+          }
+        },
+        {
+          "text": "mempatuhi",
+          "meaning": {
+            "en": "mempatuhi = the p kept by mistake",
+            "ja": "mempatuhi＝p を残したまちがいの形",
+            "ja_en": "mempatuhi = a wrong form that keeps the p"
+          },
+          "why": {
+            "en": "p drops after mem-: pilih → memilih, patuh → mematuhi.",
+            "ja": "mem- の後の p は消えます：pilih → memilih。",
+            "ja_en": "p disappears after mem-: pilih → memilih."
+          }
+        },
+        {
+          "text": "mematuhkan",
+          "meaning": {
+            "en": "mematuhkan = not a word in use",
+            "ja": "mematuhkan＝使われない形",
+            "ja_en": "mematuhkan = a form not in use"
+          },
+          "why": {
+            "en": "You go along with the rule, so -i, not -kan.",
+            "ja": "規則に従うので、-kan ではなく -i です。",
+            "ja_en": "You follow the rule, so -i, not -kan."
+          }
+        }
+      ],
+      "rule": {
+        "en": "meN- changes with the first sound: me+l/r/m/n, mem+b/(p), men+d/c/j/(t), meng+vowel/g/h/(k), meny+(s). The sounds in brackets drop: tulis → menulis.",
+        "ja": "meN- は次の音で変わります。me＋l/r/m/n、mem＋b/(p)、men＋d/c/j/(t)、meng＋母音/g/h/(k)、meny＋(s)。かっこの音は消えます：tulis → menulis。",
+        "ja_en": "meN- changes with the next sound. me + l/r/m/n, mem + b/(p), men + d/c/j/(t), meng + vowel/g/h/(k), meny + (s). Sounds in brackets disappear: tulis → menulis."
+      }
+    },
+    {
+      "id": "ms-aff-33",
+      "type": "fix",
+      "band": 4,
+      "topic": "men",
+      "context": "Summary of a study",
+      "sentence": "Kajian ini bertujuan untuk [mengkenal pasti] punca kelewatan itu.",
+      "options": [
+        {
+          "text": "mengenal pasti",
+          "meaning": {
+            "en": "mengenal pasti = to identify; the k drops",
+            "ja": "mengenal pasti＝特定する。k は消える",
+            "ja_en": "mengenal pasti = to identify. The k disappears"
+          },
+          "why": {
+            "en": "kenal → mengenal. The k drops here too.",
+            "ja": "kenal → mengenal。ここでも k が消えます。",
+            "ja_en": "kenal → mengenal. Here too the k disappears."
+          }
+        },
+        {
+          "text": "berkenal pasti",
+          "meaning": {
+            "en": "berkenal pasti = not a word in use",
+            "ja": "berkenal pasti＝使われない形",
+            "ja_en": "berkenal pasti = a form not in use"
+          },
+          "why": {
+            "en": "It acts on something (punca), so meN-.",
+            "ja": "目的語（punca）があるので meN- です。",
+            "ja_en": "It has an object (punca), so meN-."
+          }
+        },
+        {
+          "text": "pengenalan",
+          "meaning": {
+            "en": "pengenalan = an introduction; identity",
+            "ja": "pengenalan＝紹介、序論、身分",
+            "ja_en": "pengenalan = introduction, identity"
+          },
+          "why": {
+            "en": "After untuk you need a verb here.",
+            "ja": "ここでは untuk の後に動詞が必要です。",
+            "ja_en": "Here a verb is needed after untuk."
+          }
+        }
+      ],
+      "corrected": "Kajian ini bertujuan untuk mengenal pasti punca kelewatan itu.",
+      "rule": {
+        "en": "meN- changes with the first sound: me+l/r/m/n, mem+b/(p), men+d/c/j/(t), meng+vowel/g/h/(k), meny+(s). The sounds in brackets drop: tulis → menulis.",
+        "ja": "meN- は次の音で変わります。me＋l/r/m/n、mem＋b/(p)、men＋d/c/j/(t)、meng＋母音/g/h/(k)、meny＋(s)。かっこの音は消えます：tulis → menulis。",
+        "ja_en": "meN- changes with the next sound. me + l/r/m/n, mem + b/(p), men + d/c/j/(t), meng + vowel/g/h/(k), meny + (s). Sounds in brackets disappear: tulis → menulis."
+      }
+    },
+    {
+      "id": "ms-aff-34",
+      "type": "build",
+      "band": 4,
+      "topic": "men",
+      "context": "Announcing a decision",
+      "target": "Lembaga pengarah telah meluluskan cadangan untuk menaikkan gaji pekerja.",
+      "distractors": [
+        "mengluluskan"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "Before l, r, m, n and ny the prefix is just me-: meluluskan, merancang, menaikkan.",
+        "ja": "l・r・m・n・ny の前は me- だけです：meluluskan, merancang, menaikkan。",
+        "ja_en": "Before l, r, m, n, ny it is just me-: meluluskan, merancang, menaikkan."
+      }
+    },
+    {
+      "id": "ms-aff-35",
+      "type": "choose",
+      "band": 4,
+      "topic": "nouns",
+      "context": "Reporting a merger",
+      "prompt": "___ dua syarikat itu akan dilakukan secara berperingkat.",
+      "options": [
+        {
+          "text": "Penggabungan",
+          "meaning": {
+            "en": "Penggabungan = the merging",
+            "ja": "Penggabungan＝合併（すること）",
+            "ja_en": "Penggabungan = merger (the doing)"
+          },
+          "why": {
+            "en": "gabung → menggabungkan → penggabungan: an act, so it can be carried out (dilakukan).",
+            "ja": "gabung → menggabungkan → penggabungan。動作なので「行われる」（dilakukan）と言えます。",
+            "ja_en": "gabung → menggabungkan → penggabungan. An act, so it can be \"carried out\" (dilakukan)."
+          }
+        },
+        {
+          "text": "Gabungan",
+          "meaning": {
+            "en": "Gabungan = a combination, an alliance",
+            "ja": "Gabungan＝組み合わせ、連合",
+            "ja_en": "Gabungan = combination, alliance"
+          },
+          "why": {
+            "en": "gabungan is the group that results.",
+            "ja": "gabungan はできた結果の連合です。",
+            "ja_en": "gabungan is the resulting alliance."
+          }
+        },
+        {
+          "text": "Bergabung",
+          "meaning": {
+            "en": "Bergabung = to join together",
+            "ja": "Bergabung＝一緒になる",
+            "ja_en": "Bergabung = to join together"
+          },
+          "why": {
+            "en": "The sentence needs a noun as its subject.",
+            "ja": "主語になる名詞が必要です。",
+            "ja_en": "A noun is needed as the subject."
+          }
+        }
+      ],
+      "rule": {
+        "en": "peN- = the person or tool (penjual). peN-an = the doing (penjualan). -an = the result or thing (jualan). ke-an = a state or matter (kesihatan).",
+        "ja": "peN-＝する人・道具（penjual）。peN-an＝すること（penjualan）。-an＝結果・物（jualan）。ke-an＝状態・事柄（kesihatan）。",
+        "ja_en": "peN- = person who does, tool (penjual). peN-an = the doing (penjualan). -an = result, thing (jualan). ke-an = state, matter (kesihatan)."
+      }
+    },
+    {
+      "id": "ms-aff-36",
+      "type": "fix",
+      "band": 4,
+      "topic": "kan_i",
+      "context": "Writing about training",
+      "sentence": "Latihan ini dapat [meningkati] kemahiran komunikasi pekerja.",
+      "options": [
+        {
+          "text": "meningkatkan",
+          "meaning": {
+            "en": "meningkatkan = to raise (something)",
+            "ja": "meningkatkan＝〜を高める",
+            "ja_en": "meningkatkan = to raise ~"
+          },
+          "why": {
+            "en": "The skill goes up: something moves, so -kan.",
+            "ja": "技能が上がるので -kan です。",
+            "ja_en": "The skill goes up, so -kan."
+          }
+        },
+        {
+          "text": "bertingkat",
+          "meaning": {
+            "en": "bertingkat = having floors",
+            "ja": "bertingkat＝何階もある",
+            "ja_en": "bertingkat = with several floors"
+          },
+          "why": {
+            "en": "bangunan bertingkat is a building with several floors.",
+            "ja": "bangunan bertingkat＝何階もある建物。",
+            "ja_en": "bangunan bertingkat = a building with several floors."
+          }
+        },
+        {
+          "text": "peningkatan",
+          "meaning": {
+            "en": "peningkatan = an increase",
+            "ja": "peningkatan＝向上、増加",
+            "ja_en": "peningkatan = improvement, increase"
+          },
+          "why": {
+            "en": "After dapat comes a verb.",
+            "ja": "dapat の後は動詞です。",
+            "ja_en": "After dapat comes a verb."
+          }
+        }
+      ],
+      "corrected": "Latihan ini dapat meningkatkan kemahiran komunikasi pekerja.",
+      "rule": {
+        "en": "-kan: the thing moves, or you do it for or to someone (menghantarkan, membelikan). -i: the place or person stays, and the action goes there (menghadiri, menghubungi, menandatangani).",
+        "ja": "-kan は物が動く、またはだれかのためにする（menghantarkan, membelikan）。-i は場所や人が動かず、そこに動作が向かう（menghadiri, menghubungi, menandatangani）。",
+        "ja_en": "-kan: the thing moves, or doing for someone (menghantarkan, membelikan). -i: the place or person does not move and the action goes toward it (menghadiri, menghubungi, menandatangani)."
+      }
+    },
+    {
+      "id": "ms-aff-37",
+      "type": "choose",
+      "band": 4,
+      "topic": "ber_ter",
+      "context": "Writing the minutes",
+      "prompt": "Mesyuarat ___ dengan ucapan penutup daripada pengerusi pada pukul 5.00 petang.",
+      "options": [
+        {
+          "text": "berakhir",
+          "meaning": {
+            "en": "berakhir = to end (by itself)",
+            "ja": "berakhir＝終わる",
+            "ja_en": "berakhir = to end (by itself)"
+          },
+          "why": {
+            "en": "The meeting ends: ber-, no object.",
+            "ja": "会議が「終わる」ので ber- です。",
+            "ja_en": "The meeting \"ends\", so ber-."
+          }
+        },
+        {
+          "text": "mengakhiri",
+          "meaning": {
+            "en": "mengakhiri = to end (something)",
+            "ja": "mengakhiri＝〜を終える",
+            "ja_en": "mengakhiri = to end ~"
+          },
+          "why": {
+            "en": "The chair ends the meeting: Pengerusi mengakhiri mesyuarat.",
+            "ja": "Pengerusi mengakhiri mesyuarat なら正しいです。",
+            "ja_en": "Pengerusi mengakhiri mesyuarat is right."
+          }
+        },
+        {
+          "text": "terakhir",
+          "meaning": {
+            "en": "terakhir = last, final",
+            "ja": "terakhir＝最後の",
+            "ja_en": "terakhir = last"
+          },
+          "why": {
+            "en": "terakhir describes a noun: mesyuarat terakhir.",
+            "ja": "terakhir は名詞の説明です：mesyuarat terakhir。",
+            "ja_en": "terakhir describes a noun: mesyuarat terakhir."
+          }
+        }
+      ],
+      "rule": {
+        "en": "ber- verbs take no object: bekerja, bertemu dengan, berbincang. meN- verbs usually act on something: mengerjakan, menemui, membincangkan.",
+        "ja": "ber- の動詞は目的語を取りません：bekerja, bertemu dengan, berbincang。meN- の動詞はふつう「〜を」が続きます：mengerjakan, menemui, membincangkan。",
+        "ja_en": "ber- verbs take no object: bekerja, bertemu dengan, berbincang. meN- verbs are usually followed by \"~ o\": mengerjakan, menemui, membincangkan."
+      }
+    },
+    {
+      "id": "ms-aff-38",
+      "type": "choose",
+      "band": 4,
+      "topic": "ber_ter",
+      "context": "Formal letter about a contract",
+      "prompt": "Perjanjian ini hendaklah ___ pada 1 Januari 2027.",
+      "options": [
+        {
+          "text": "berkuat kuasa",
+          "meaning": {
+            "en": "berkuat kuasa = to take effect, be in force",
+            "ja": "berkuat kuasa＝効力を持つ",
+            "ja_en": "berkuat kuasa = to be in force"
+          },
+          "why": {
+            "en": "The agreement takes effect by itself: ber-.",
+            "ja": "契約が「効力を持つ」ので ber-。",
+            "ja_en": "The agreement \"has effect\", so ber-."
+          }
+        },
+        {
+          "text": "menguatkuasakan",
+          "meaning": {
+            "en": "menguatkuasakan = to enforce (a rule)",
+            "ja": "menguatkuasakan＝（規則を）施行する",
+            "ja_en": "menguatkuasakan = to enforce (a rule)"
+          },
+          "why": {
+            "en": "It needs a doer and an object: menguatkuasakan undang-undang.",
+            "ja": "する側と目的語が必要です：menguatkuasakan undang-undang。",
+            "ja_en": "It needs a doer and an object: menguatkuasakan undang-undang."
+          }
+        },
+        {
+          "text": "penguatkuasaan",
+          "meaning": {
+            "en": "penguatkuasaan = enforcement",
+            "ja": "penguatkuasaan＝施行、取り締まり",
+            "ja_en": "penguatkuasaan = enforcement"
+          },
+          "why": {
+            "en": "After hendaklah comes a verb, not a noun.",
+            "ja": "hendaklah の後は名詞ではなく動詞です。",
+            "ja_en": "After hendaklah comes a verb, not a noun."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Look at the spelling: berkuat kuasa (two words), but menguatkuasakan (one word, because of both affixes).",
+        "ja": "つづりに注意：berkuat kuasa（2語）、menguatkuasakan（前後に接辞がつくので1語）。",
+        "ja_en": "Watch the spelling: berkuat kuasa (two words), menguatkuasakan (one word, as affixes attach on both ends)."
+      }
+    },
+    {
+      "id": "ms-aff-39",
+      "type": "choose",
+      "band": 4,
+      "topic": "ber_ter",
+      "context": "Describing the situation in a report",
+      "prompt": "Beberapa cawangan ___ oleh banjir di pantai timur minggu lalu.",
+      "options": [
+        {
+          "text": "terjejas",
+          "meaning": {
+            "en": "terjejas = to be affected",
+            "ja": "terjejas＝影響を受ける",
+            "ja_en": "terjejas = to be affected"
+          },
+          "why": {
+            "en": "Nobody planned it: ter-, with oleh or akibat.",
+            "ja": "だれかの意図ではないので ter-。oleh や akibat と使います。",
+            "ja_en": "Not anyone's intention, so ter-. Used with oleh or akibat."
+          }
+        },
+        {
+          "text": "menjejaskan",
+          "meaning": {
+            "en": "menjejaskan = to affect (something)",
+            "ja": "menjejaskan＝〜に影響を与える",
+            "ja_en": "menjejaskan = to affect ~"
+          },
+          "why": {
+            "en": "The flood menjejaskan the branches, not the other way round.",
+            "ja": "洪水が支店に影響を「与える」ので、向きが逆です。",
+            "ja_en": "The flood affects the branches; the direction is reversed."
+          }
+        },
+        {
+          "text": "berjejas",
+          "meaning": {
+            "en": "berjejas = not a word in use",
+            "ja": "berjejas＝使われない形",
+            "ja_en": "berjejas = a form not in use"
+          },
+          "why": {
+            "en": "Use terjejas or menjejaskan.",
+            "ja": "terjejas か menjejaskan です。",
+            "ja_en": "Use terjejas or menjejaskan."
+          }
+        }
+      ],
+      "rule": {
+        "en": "ter- shows an accident or something you did not mean: tertinggal, terlupa, tersalah. Japanese often says 〜てしまう.",
+        "ja": "ter- は、わざとではないことを表します：tertinggal, terlupa, tersalah。日本語の「〜てしまう」に近いです。",
+        "ja_en": "ter- expresses something not on purpose: tertinggal, terlupa, tersalah. It is close to Japanese \"~te shimau\"."
+      }
+    },
+    {
+      "id": "ms-aff-40",
+      "type": "fix",
+      "band": 4,
+      "topic": "ber_ter",
+      "context": "Report on staff training",
+      "sentence": "Prestasi kakitangan semakin [bertingkat] selepas latihan itu.",
+      "options": [
+        {
+          "text": "meningkat",
+          "meaning": {
+            "en": "meningkat = to rise, improve",
+            "ja": "meningkat＝上がる、向上する",
+            "ja_en": "meningkat = to rise, improve"
+          },
+          "why": {
+            "en": "Some meN- verbs take no object: meningkat, menurun, merosot.",
+            "ja": "目的語を取らない meN- 動詞もあります：meningkat, menurun, merosot。",
+            "ja_en": "Some meN- verbs take no object: meningkat, menurun, merosot."
+          }
+        },
+        {
+          "text": "meningkatkan",
+          "meaning": {
+            "en": "meningkatkan = to raise (something)",
+            "ja": "meningkatkan＝〜を上げる",
+            "ja_en": "meningkatkan = to raise ~"
+          },
+          "why": {
+            "en": "It needs an object: meningkatkan prestasi.",
+            "ja": "目的語が必要です：meningkatkan prestasi。",
+            "ja_en": "It needs an object: meningkatkan prestasi."
+          }
+        },
+        {
+          "text": "tertingkat",
+          "meaning": {
+            "en": "tertingkat = not a word in use",
+            "ja": "tertingkat＝使われない形",
+            "ja_en": "tertingkat = a form not in use"
+          },
+          "why": {
+            "en": "Use meningkat. bertingkat means having floors (bangunan bertingkat).",
+            "ja": "meningkat を使います。bertingkat は「階のある」という意味です。",
+            "ja_en": "Use meningkat. bertingkat means \"with floors\"."
+          }
+        }
+      ],
+      "corrected": "Prestasi kakitangan semakin meningkat selepas latihan itu.",
+      "rule": {
+        "en": "meningkat = rise. meningkatkan = raise. bertingkat = with several floors.",
+        "ja": "meningkat＝上がる。meningkatkan＝上げる。bertingkat＝何階もある。",
+        "ja_en": "meningkat = rise. meningkatkan = raise. bertingkat = with many floors."
+      }
+    },
+    {
+      "id": "ms-aff-41",
+      "type": "choose",
+      "band": 4,
+      "topic": "kan_i",
+      "context": "Presenting a plan to management",
+      "prompt": "Pihak pengurusan telah ___ dana sebanyak RM50,000 untuk projek ini.",
+      "options": [
+        {
+          "text": "memperuntukkan",
+          "meaning": {
+            "en": "memperuntukkan = to allocate; memper-...-kan on untuk",
+            "ja": "memperuntukkan＝割り当てる。untuk に memper-…-kan",
+            "ja_en": "memperuntukkan = to allocate. untuk with memper-...-kan"
+          },
+          "why": {
+            "en": "untuk + -kan keeps both k: memperuntukkan.",
+            "ja": "untuk＋-kan なので k が二つ残ります。",
+            "ja_en": "untuk + -kan, so both k remain."
+          }
+        },
+        {
+          "text": "memperuntukan",
+          "meaning": {
+            "en": "memperuntukan = one k missing",
+            "ja": "memperuntukan＝k が一つ足りない形",
+            "ja_en": "memperuntukan = a form missing one k"
+          },
+          "why": {
+            "en": "The root ends in k and -kan starts with k.",
+            "ja": "語根の終わりの k と -kan の k で kk です。",
+            "ja_en": "The final k of the root and the k of -kan give kk."
+          }
+        },
+        {
+          "text": "memperuntuki",
+          "meaning": {
+            "en": "memperuntuki = not a word in use",
+            "ja": "memperuntuki＝使われない形",
+            "ja_en": "memperuntuki = a form not in use"
+          },
+          "why": {
+            "en": "Money moves to the project, so -kan.",
+            "ja": "お金が企画に動くので -kan。",
+            "ja_en": "Money moves to the project, so -kan."
+          }
+        }
+      ],
+      "rule": {
+        "en": "When a root ends in k, -kan makes kk: memperuntukkan, meletakkan, menunjukkan.",
+        "ja": "語根が k で終わると、-kan で kk になります：memperuntukkan, meletakkan, menunjukkan。",
+        "ja_en": "When a root ends in k, -kan makes kk: memperuntukkan, meletakkan, menunjukkan."
+      }
+    },
+    {
+      "id": "ms-aff-42",
+      "type": "fix",
+      "band": 4,
+      "topic": "kan_i",
+      "context": "Formal reply to a complaint",
+      "sentence": "Kami akan [mengatasikan] masalah ini dalam masa terdekat.",
+      "options": [
+        {
+          "text": "mengatasi",
+          "meaning": {
+            "en": "mengatasi = to overcome; from atas + -i",
+            "ja": "mengatasi＝克服する、解決する。atas＋-i",
+            "ja_en": "mengatasi = to overcome. atas + -i"
+          },
+          "why": {
+            "en": "You get on top of the problem: atas + -i.",
+            "ja": "問題の「上に立つ」ので atas＋-i。",
+            "ja_en": "You get \"on top of\" the problem, so atas + -i."
+          }
+        },
+        {
+          "text": "mengataskan",
+          "meaning": {
+            "en": "mengataskan = to put higher; rare",
+            "ja": "mengataskan＝上に上げる（あまり使わない）",
+            "ja_en": "mengataskan = to put higher (rare)"
+          },
+          "why": {
+            "en": "The problem does not go up.",
+            "ja": "問題が上に動くのではありません。",
+            "ja_en": "The problem does not move up."
+          }
+        },
+        {
+          "text": "beratasan",
+          "meaning": {
+            "en": "beratasan = not a word in use",
+            "ja": "beratasan＝使われない形",
+            "ja_en": "beratasan = a form not in use"
+          },
+          "why": {
+            "en": "Use mengatasi masalah.",
+            "ja": "mengatasi masalah と言います。",
+            "ja_en": "Say mengatasi masalah."
+          }
+        }
+      ],
+      "corrected": "Kami akan mengatasi masalah ini dalam masa terdekat.",
+      "rule": {
+        "en": "-kan: the thing moves, or you do it for or to someone (menghantarkan, membelikan). -i: the place or person stays, and the action goes there (menghadiri, menghubungi, menandatangani).",
+        "ja": "-kan は物が動く、またはだれかのためにする（menghantarkan, membelikan）。-i は場所や人が動かず、そこに動作が向かう（menghadiri, menghubungi, menandatangani）。",
+        "ja_en": "-kan: the thing moves, or doing for someone (menghantarkan, membelikan). -i: the place or person does not move and the action goes toward it (menghadiri, menghubungi, menandatangani)."
+      }
+    },
+    {
+      "id": "ms-aff-43",
+      "type": "build",
+      "band": 4,
+      "topic": "kan_i",
+      "context": "Closing a formal letter",
+      "target": "Kami memohon jasa baik pihak tuan untuk mempertimbangkan permohonan ini.",
+      "distractors": [
+        "menimbang-nimbang"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "mempertimbangkan = to consider carefully. The memper-...-kan pair is common in formal Malay: memperkenalkan, mempersembahkan.",
+        "ja": "mempertimbangkan＝よく検討する。memper-…-kan は改まったマレー語でよく使います：memperkenalkan, mempersembahkan。",
+        "ja_en": "mempertimbangkan = to consider carefully. memper-...-kan is common in formal Malay: memperkenalkan, mempersembahkan."
+      }
+    },
+    {
+      "id": "ms-aff-44",
+      "type": "choose",
+      "band": 4,
+      "topic": "nouns",
+      "context": "Writing a rule for the plant",
+      "prompt": "___ sisa kimia mesti dilakukan oleh kontraktor berlesen.",
+      "options": [
+        {
+          "text": "Pembuangan",
+          "meaning": {
+            "en": "Pembuangan = the disposing of something",
+            "ja": "Pembuangan＝廃棄（すること）",
+            "ja_en": "Pembuangan = disposal (the doing)"
+          },
+          "why": {
+            "en": "buang → membuang → pembuangan: the action as a noun.",
+            "ja": "buang → membuang → pembuangan：動作を名詞にしたもの。",
+            "ja_en": "buang → membuang → pembuangan: the action as a noun."
+          }
+        },
+        {
+          "text": "Buangan",
+          "meaning": {
+            "en": "Buangan = waste; what is thrown away",
+            "ja": "Buangan＝捨てられた物、廃棄物",
+            "ja_en": "Buangan = waste, what is thrown away"
+          },
+          "why": {
+            "en": "-an is the thing. A thing cannot be carried out (dilakukan).",
+            "ja": "-an は物です。物を「行う」（dilakukan）ことはできません。",
+            "ja_en": "-an is a thing. A thing cannot be \"carried out\"."
+          }
+        },
+        {
+          "text": "Pembuang",
+          "meaning": {
+            "en": "Pembuang = a person or tool that throws away",
+            "ja": "Pembuang＝捨てる人・道具",
+            "ja_en": "Pembuang = a person or tool that discards"
+          },
+          "why": {
+            "en": "peN- is the doer.",
+            "ja": "peN- はする人や道具です。",
+            "ja_en": "peN- is the doer or tool."
+          }
+        }
+      ],
+      "rule": {
+        "en": "peN- = the person or tool (penjual). peN-an = the doing (penjualan). -an = the result or thing (jualan). ke-an = a state or matter (kesihatan).",
+        "ja": "peN-＝する人・道具（penjual）。peN-an＝すること（penjualan）。-an＝結果・物（jualan）。ke-an＝状態・事柄（kesihatan）。",
+        "ja_en": "peN- = person who does, tool (penjual). peN-an = the doing (penjualan). -an = result, thing (jualan). ke-an = state, matter (kesihatan)."
+      }
+    },
+    {
+      "id": "ms-aff-45",
+      "type": "fix",
+      "band": 4,
+      "topic": "nouns",
+      "context": "Writing the minutes",
+      "sentence": "[Memutuskan] mesyuarat itu akan dimaklumkan kepada semua jabatan.",
+      "options": [
+        {
+          "text": "Keputusan",
+          "meaning": {
+            "en": "Keputusan = the decision, the result",
+            "ja": "Keputusan＝決定、結果",
+            "ja_en": "Keputusan = decision, result"
+          },
+          "why": {
+            "en": "ke-an: putus → keputusan.",
+            "ja": "ke-an：putus → keputusan。",
+            "ja_en": "ke-an: putus → keputusan."
+          }
+        },
+        {
+          "text": "Putusan",
+          "meaning": {
+            "en": "Putusan = Indonesian for a court ruling; not used so in Malaysia",
+            "ja": "Putusan＝インドネシア語で判決。マレーシアでは使わない",
+            "ja_en": "Putusan = Indonesian for a court ruling. Not used in Malaysia"
+          },
+          "why": {
+            "en": "In Malaysia the word is keputusan.",
+            "ja": "マレーシアでは keputusan です。",
+            "ja_en": "In Malaysia it is keputusan."
+          }
+        },
+        {
+          "text": "Pemutus",
+          "meaning": {
+            "en": "Pemutus = something that breaks (a circuit)",
+            "ja": "Pemutus＝（回路などを）切る物",
+            "ja_en": "Pemutus = a thing that cuts (a circuit)"
+          },
+          "why": {
+            "en": "pemutus litar is a circuit breaker.",
+            "ja": "pemutus litar はブレーカーです。",
+            "ja_en": "pemutus litar is a circuit breaker."
+          }
+        }
+      ],
+      "corrected": "Keputusan mesyuarat itu akan dimaklumkan kepada semua jabatan.",
+      "rule": {
+        "en": "peN- = the person or tool (penjual). peN-an = the doing (penjualan). -an = the result or thing (jualan). ke-an = a state or matter (kesihatan).",
+        "ja": "peN-＝する人・道具（penjual）。peN-an＝すること（penjualan）。-an＝結果・物（jualan）。ke-an＝状態・事柄（kesihatan）。",
+        "ja_en": "peN- = person who does, tool (penjual). peN-an = the doing (penjualan). -an = result, thing (jualan). ke-an = state, matter (kesihatan)."
+      }
+    },
+    {
+      "id": "ms-aff-46",
+      "type": "build",
+      "band": 4,
+      "topic": "nouns",
+      "context": "Formal invitation",
+      "target": "Kehadiran pihak tuan ke majlis tersebut amat dialu-alukan.",
+      "distractors": [
+        "Penghadiran"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "kehadiran = presence, attendance. A noun with ke-an often opens a formal sentence, where Japanese uses a verb.",
+        "ja": "kehadiran＝出席。改まった文では、日本語なら動詞で言うところを ke-an の名詞で始めることが多いです。",
+        "ja_en": "kehadiran = attendance. Formal sentences often start with a ke-an noun where Japanese would use a verb."
+      }
+    }
+  ]
+}

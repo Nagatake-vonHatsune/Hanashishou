@@ -1,0 +1,436 @@
+{
+  "id": "ja-numbers",
+  "order": 4,
+  "icon": "🔢",
+  "title": {
+    "en": "Numbers and prices",
+    "ja": "数字と値段",
+    "ms": "Nombor dan harga"
+  },
+  "summary": {
+    "en": "Say numbers, prices and phone numbers, and count things.",
+    "ja": "数字、値段、電話番号を言い、物を数えます。",
+    "ms": "Menyebut nombor, harga dan nombor telefon, serta membilang benda."
+  },
+  "goal": {
+    "en": "You can say and understand prices up to ten thousand yen and more, give a phone number, and order one, two or three of something.",
+    "ms": "Anda boleh menyebut dan memahami harga hingga sepuluh ribu yen dan lebih, memberi nombor telefon, dan memesan satu, dua atau tiga benda."
+  },
+  "phrases": [
+    {
+      "text": "いち、に、さん、よん、ご",
+      "gloss": {
+        "en": "one, two, three, four, five",
+        "ms": "satu, dua, tiga, empat, lima"
+      },
+      "note": {
+        "en": "4 is よん (or し), 7 is なな (or しち), 9 is きゅう (or く). よん, なな and きゅう are the safe ones.",
+        "ms": "4 ialah よん (atau し), 7 ialah なな (atau しち), 9 ialah きゅう (atau く). よん, なな dan きゅう paling selamat."
+      }
+    },
+    {
+      "text": "ろく、なな、はち、きゅう、じゅう",
+      "gloss": {
+        "en": "six, seven, eight, nine, ten",
+        "ms": "enam, tujuh, lapan, sembilan, sepuluh"
+      }
+    },
+    {
+      "text": "{百|ひゃく}、{千|せん}、{一万|いちまん}",
+      "gloss": {
+        "en": "a hundred, a thousand, ten thousand",
+        "ms": "seratus, seribu, sepuluh ribu"
+      },
+      "note": {
+        "en": "Japanese counts in 万(まん) = 10,000. So 25,000 is 二万五千(にまんごせん): \"two ten-thousands, five thousand\".",
+        "ms": "Bahasa Jepun membilang dengan 万(まん) = 10,000. Jadi 25,000 ialah 二万五千(にまんごせん): \"dua puluh-ribu, lima ribu\"."
+      }
+    },
+    {
+      "text": "いくらですか。",
+      "gloss": {
+        "en": "How much is it?",
+        "ms": "Berapa harganya?"
+      }
+    },
+    {
+      "text": "{八百円|はっぴゃくえん}です。",
+      "gloss": {
+        "en": "It's 800 yen.",
+        "ms": "800 yen."
+      },
+      "note": {
+        "en": "Watch the sound changes: 三百(さんびゃく) 300, 六百(ろっぴゃく) 600, 八百(はっぴゃく) 800, 三千(さんぜん) 3,000.",
+        "ms": "Perhatikan perubahan bunyi: 三百(さんびゃく) 300, 六百(ろっぴゃく) 600, 八百(はっぴゃく) 800, 三千(さんぜん) 3,000."
+      }
+    },
+    {
+      "text": "{全部|ぜんぶ}でいくらですか。",
+      "gloss": {
+        "en": "How much is it altogether?",
+        "ms": "Berapa jumlah semuanya?"
+      }
+    },
+    {
+      "text": "{一|ひと}つください。",
+      "gloss": {
+        "en": "One, please.",
+        "ms": "Beri saya satu."
+      },
+      "note": {
+        "en": "To count things use ひとつ, ふたつ, みっつ, よっつ, いつつ. It works for almost anything up to nine.",
+        "ms": "Untuk membilang benda guna ひとつ, ふたつ, みっつ, よっつ, いつつ. Boleh untuk hampir semua benda hingga sembilan."
+      }
+    },
+    {
+      "text": "{電話番号|でんわばんごう}は{何番|なんばん}ですか。",
+      "gloss": {
+        "en": "What is your phone number?",
+        "ms": "Berapakah nombor telefon anda?"
+      }
+    },
+    {
+      "text": "ゼロ{九|きゅう}ゼロの…",
+      "gloss": {
+        "en": "zero nine zero, …",
+        "ms": "kosong sembilan kosong, …"
+      },
+      "note": {
+        "en": "Say each digit, and の for the dash.",
+        "ms": "Sebut setiap digit, dan の untuk tanda sengkang."
+      }
+    },
+    {
+      "text": "カードで{払|はら}えますか。",
+      "gloss": {
+        "en": "Can I pay by card?",
+        "ms": "Boleh bayar dengan kad?"
+      }
+    },
+    {
+      "text": "おつりです。",
+      "gloss": {
+        "en": "Here is your change.",
+        "ms": "Ini baki wang anda."
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "___{円|えん}です。",
+      "examples": [
+        "{五百円|ごひゃくえん}です。",
+        "{千二百円|せんにひゃくえん}です。",
+        "{三万円|さんまんえん}です。"
+      ],
+      "note": {
+        "en": "Number + 円(えん). Build big numbers from the left: 万(まん), 千(せん), 百(ひゃく), 十(じゅう).",
+        "ms": "Nombor + 円(えん). Bina nombor besar dari kiri: 万(まん), 千(せん), 百(ひゃく), 十(じゅう)."
+      }
+    },
+    {
+      "frame": "それを___ください。",
+      "examples": [
+        "それを{一|ひと}つください。",
+        "それを{二|ふた}つください。",
+        "それを{三|みっ}つください。"
+      ],
+      "note": {
+        "en": "The number comes after を, before ください. Not \"two of that\" but \"that, two, please\".",
+        "ms": "Nombor datang selepas を, sebelum ください. Bukan \"dua itu\" tetapi \"itu, dua, tolong\"."
+      }
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "At a bakery counter.",
+      "ms": "Di kaunter kedai roti."
+    },
+    "lines": [
+      {
+        "speaker": "{店員|てんいん}",
+        "text": "いらっしゃいませ。",
+        "gloss": {
+          "en": "Welcome.",
+          "ms": "Selamat datang."
+        }
+      },
+      {
+        "speaker": "リー",
+        "text": "すみません、このパンはいくらですか。",
+        "gloss": {
+          "en": "Excuse me, how much is this bread?",
+          "ms": "Tumpang tanya, roti ini berapa?"
+        }
+      },
+      {
+        "speaker": "{店員|てんいん}",
+        "text": "{一|ひと}つ{二百八十円|にひゃくはちじゅうえん}です。",
+        "gloss": {
+          "en": "They're 280 yen each.",
+          "ms": "280 yen satu."
+        }
+      },
+      {
+        "speaker": "リー",
+        "text": "じゃあ、{三|みっ}つください。",
+        "gloss": {
+          "en": "Then three, please.",
+          "ms": "Kalau begitu, beri saya tiga."
+        }
+      },
+      {
+        "speaker": "{店員|てんいん}",
+        "text": "はい。{全部|ぜんぶ}で{八百四十円|はっぴゃくよんじゅうえん}です。",
+        "gloss": {
+          "en": "OK. That's 840 yen altogether.",
+          "ms": "Baik. Semuanya 840 yen."
+        }
+      },
+      {
+        "speaker": "リー",
+        "text": "{千円|せんえん}でお{願|ねが}いします。",
+        "gloss": {
+          "en": "Here's 1,000 yen.",
+          "ms": "Ini 1,000 yen."
+        }
+      },
+      {
+        "speaker": "{店員|てんいん}",
+        "text": "{百六十円|ひゃくろくじゅうえん}のおつりです。ありがとうございました。",
+        "gloss": {
+          "en": "160 yen change. Thank you.",
+          "ms": "Baki 160 yen. Terima kasih."
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "ja-numbers-1",
+      "type": "listen",
+      "options": [
+        {
+          "text": "{三百円|さんびゃくえん}です。",
+          "why": {
+            "en": "sanbyaku = 300: ひゃく changes to びゃく.",
+            "ms": "sanbyaku = 300: ひゃく berubah menjadi びゃく."
+          }
+        },
+        {
+          "text": "{六百円|ろっぴゃくえん}です。",
+          "why": {
+            "en": "roppyaku = 600.",
+            "ms": "roppyaku = 600."
+          }
+        },
+        {
+          "text": "{八百円|はっぴゃくえん}です。",
+          "why": {
+            "en": "happyaku = 800.",
+            "ms": "happyaku = 800."
+          }
+        }
+      ],
+      "rule": {
+        "en": "300 びゃく, 600 and 800 ぴゃく; the others are ひゃく.",
+        "ms": "300 びゃく, 600 dan 800 ぴゃく; yang lain ひゃく."
+      }
+    },
+    {
+      "id": "ja-numbers-2",
+      "type": "listen",
+      "options": [
+        {
+          "text": "{七時|しちじ}です。",
+          "why": {
+            "en": "shichi-ji = 7 o'clock.",
+            "ms": "shichi-ji = pukul 7."
+          }
+        },
+        {
+          "text": "{八時|はちじ}です。",
+          "why": {
+            "en": "hachi-ji = 8 o'clock.",
+            "ms": "hachi-ji = pukul 8."
+          }
+        },
+        {
+          "text": "{一時|いちじ}です。",
+          "why": {
+            "en": "ichi-ji = 1 o'clock.",
+            "ms": "ichi-ji = pukul 1."
+          }
+        }
+      ],
+      "rule": {
+        "en": "しち, はち and いち end the same way. Listen to the start.",
+        "ms": "しち, はち dan いち berakhir dengan bunyi sama. Dengar permulaannya."
+      }
+    },
+    {
+      "id": "ja-numbers-3",
+      "type": "choose",
+      "prompt": "15,000{円|えん} = ___",
+      "options": [
+        {
+          "text": "{一万五千円|いちまんごせんえん}",
+          "why": {
+            "en": "Right: one 万(まん), five 千(せん).",
+            "ms": "Betul: satu 万(まん), lima 千(せん)."
+          }
+        },
+        {
+          "text": "{十五千円|じゅうごせんえん}",
+          "why": {
+            "en": "Japanese does not say \"fifteen thousand\". Use 万(まん).",
+            "ms": "Bahasa Jepun tidak menyebut \"lima belas ribu\". Guna 万(まん)."
+          }
+        },
+        {
+          "text": "{五万千円|ごまんせんえん}",
+          "why": {
+            "en": "This is 51,000.",
+            "ms": "Ini 51,000."
+          }
+        }
+      ],
+      "rule": {
+        "en": "From 10,000 up, count in 万(まん).",
+        "ms": "Dari 10,000 ke atas, bilang dengan 万(まん)."
+      }
+    },
+    {
+      "id": "ja-numbers-4",
+      "type": "choose",
+      "prompt": "コーヒーを___ください。",
+      "options": [
+        {
+          "text": "{二|ふた}つ",
+          "why": {
+            "en": "Right: ふたつ = two things.",
+            "ms": "Betul: ふたつ = dua benda."
+          }
+        },
+        {
+          "text": "{二|に}",
+          "why": {
+            "en": "A bare number does not count things. Use ふたつ.",
+            "ms": "Nombor sahaja tidak membilang benda. Guna ふたつ."
+          }
+        },
+        {
+          "text": "{二人|ふたり}",
+          "why": {
+            "en": "二人(ふたり) counts people.",
+            "ms": "二人(ふたり) membilang orang."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Things: ひとつ, ふたつ, みっつ. People: ひとり, ふたり, さんにん.",
+        "ms": "Benda: ひとつ, ふたつ, みっつ. Orang: ひとり, ふたり, さんにん."
+      }
+    },
+    {
+      "id": "ja-numbers-5",
+      "type": "choose",
+      "prompt": "これは___ですか。",
+      "options": [
+        {
+          "text": "いくら",
+          "why": {
+            "en": "Right: いくら asks the price.",
+            "ms": "Betul: いくら bertanya harga."
+          }
+        },
+        {
+          "text": "いくつ",
+          "why": {
+            "en": "いくつ asks how many.",
+            "ms": "いくつ bertanya berapa banyak."
+          }
+        },
+        {
+          "text": "いつ",
+          "why": {
+            "en": "いつ asks when.",
+            "ms": "いつ bertanya bila."
+          }
+        }
+      ],
+      "rule": {
+        "en": "いくら = how much. いくつ = how many.",
+        "ms": "いくら = berapa harga. いくつ = berapa banyak."
+      }
+    },
+    {
+      "id": "ja-numbers-6",
+      "type": "build",
+      "target": "{全部|ぜんぶ} で いくら ですか。",
+      "rule": {
+        "en": "全部(ぜんぶ)で = in total.",
+        "ms": "全部(ぜんぶ)で = jumlah semua."
+      },
+      "distractors": [
+        "を"
+      ]
+    },
+    {
+      "id": "ja-numbers-7",
+      "type": "build",
+      "target": "この パン を {三|みっ}つ ください。",
+      "rule": {
+        "en": "Thing + を + number + ください.",
+        "ms": "Benda + を + nombor + ください."
+      },
+      "distractors": [
+        "は"
+      ]
+    },
+    {
+      "id": "ja-numbers-8",
+      "type": "say",
+      "text": "{全部|ぜんぶ}で{千八百円|せんはっぴゃくえん}です。",
+      "focus": [
+        "{八百|はっぴゃく}"
+      ],
+      "rule": {
+        "en": "はっぴゃく: a small stop at っ, then \"pya\" in one beat.",
+        "ms": "はっぴゃく: berhenti seketika pada っ, kemudian \"pya\" dalam satu rentak."
+      }
+    }
+  ],
+  "talk": {
+    "task": {
+      "en": "You are at a market stall. Ask the price of one thing, buy three, and ask for the total.",
+      "ms": "Anda di gerai pasar. Tanya harga satu barang, beli tiga dan tanya jumlahnya."
+    },
+    "phrases": [
+      "これはいくらですか。",
+      "{三|みっ}つください。",
+      "{全部|ぜんぶ}でいくらですか。"
+    ],
+    "models": [
+      "すみません、このりんごはいくらですか。……{百五十円|ひゃくごじゅうえん}ですね。じゃあ、{三|みっ}つください。{全部|ぜんぶ}でいくらですか。",
+      "これはいくらですか。……{二|ふた}つください。カードで{払|はら}えますか。"
+    ]
+  },
+  "next": [
+    {
+      "kind": "episode",
+      "pack": "home-condo",
+      "episode": "guardhouse_parcel"
+    },
+    {
+      "kind": "episode",
+      "pack": "home-condo",
+      "episode": "visitor_parking"
+    },
+    {
+      "kind": "focus",
+      "pack": "ja-counters",
+      "topic": "time_money"
+    }
+  ]
+}

@@ -11,7 +11,7 @@ import { loadFocusIndex, loadFocusPack, loadIndex } from '../content/loader';
 import type { ContentIndex } from '../content/types';
 import { txIn } from '../focus/logic';
 import type { FocusIndex, TalkPack } from '../focus/types';
-import { cl, t } from '../i18n';
+import { cl, t, tTarget } from '../i18n';
 import { ClassPrint } from './ClassPrint';
 import { currentTarget, update } from '../store';
 
@@ -47,11 +47,9 @@ function Head({ title, back }: { title: string; back: string }) {
   );
 }
 
-/** Text that differs by learnt language (the lead and some teacher tips): the English class's string is the base key, the others
- *  add ".ms" or ".ja". */
-const byTarget = (key: string) => (currentTarget() === 'en' ? t(key) : t(`${key}.${currentTarget()}`));
+/** Teacher tips that name the learnt language or its exam. */
 const TARGET_TIPS = new Set(['warmup', 'trouble', 'check']);
-const tip = (stage: string) => (TARGET_TIPS.has(stage) ? byTarget(`classlesson.tip.${stage}`) : t(`classlesson.tip.${stage}`));
+const tip = (stage: string) => (TARGET_TIPS.has(stage) ? tTarget(`classlesson.tip.${stage}`) : t(`classlesson.tip.${stage}`));
 
 interface Labels {
   focus: FocusIndex | null;
@@ -105,7 +103,7 @@ export function ClassLessonScreen({ id, print }: { id?: string; print?: string }
   return (
     <div class="screen class-lessons" data-testid="class-lessons">
       <Head title={`📋 ${t('classlesson.title')}`} back={href.home()} />
-      <p>{byTarget('classlesson.lead')}</p>
+      <p>{tTarget('classlesson.lead')}</p>
       {resume && (
         <a class="btn primary wide" href={href.classLesson(resume.id)} data-testid="class-continue">
           ▶ {t('classlesson.continue', { stage: place!.stage + 1 })}

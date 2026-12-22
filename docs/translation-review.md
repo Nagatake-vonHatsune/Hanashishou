@@ -139,8 +139,8 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `nudge.recall` | Think back, or open the notepad 📝, then tap the answer. | 思い出してみるか、メモ帳📝を開いて、答えをタップしましょう。 | Try to remember, or open the notepad 📝, and tap the answer. | Cuba ingat semula, atau buka buku nota 📝, kemudian ketik jawapannya. |
 | `nudge.predict` | Any guess is fine. Tap the one you think will happen. | どんな予想でも大丈夫です。起こりそうなものをタップしましょう。 | Any prediction is all right. Tap the one that seems likely to happen. | Apa-apa tekaan pun boleh. Ketik yang anda rasa akan berlaku. |
 | `nudge.continue` | Finished reading the outlined line? Tap "{btn}". | 枠のついたところを読み終わったら、「{btn}」をタップしましょう。 | When you have finished reading the framed part, tap "{btn}". | Sudah habis membaca bahagian yang berbingkai? Ketik "{btn}". |
-| `nudge.talk` | Anything you could really say is fine. Say one aloud, then tap it. | 実際に言えそうなことなら何でも大丈夫です。一つ声に出してから、タップしてください。 |  | Apa-apa yang anda boleh sebut pun boleh. Sebut satu dengan kuat, kemudian ketik. |
-| `nudge.talk_help` | Not sure what to say? Tap "{btn}", or say one aloud, then tap it. | 何を言うか迷ったら「{btn}」をタップ。または一つ声に出してから、タップしてください。 |  | Tidak pasti hendak kata apa? Ketik "{btn}", atau sebut satu dengan kuat, kemudian ketik. |
+| `nudge.talk` | Anything you could really say is fine. Say one aloud, then tap it. | 実際に言えそうなことなら何でも大丈夫です。一つ声に出してから、タップしてください。 | Anything you could really say is all right. Say one aloud, then tap. | Apa-apa yang anda boleh sebut pun boleh. Sebut satu dengan kuat, kemudian ketik. |
+| `nudge.talk_help` | Not sure what to say? Tap "{btn}", or say one aloud, then tap it. | 何を言うか迷ったら「{btn}」をタップ。または一つ声に出してから、タップしてください。 | If you are unsure what to say, tap "{btn}". Or say one aloud, then tap. | Tidak pasti hendak kata apa? Ketik "{btn}", atau sebut satu dengan kuat, kemudian ketik. |
 | `nudge.next` | When you are ready, tap "{btn}". | 準備ができたら、「{btn}」をタップしましょう。 | When you are ready, tap "{btn}". | Apabila sudah bersedia, ketik "{btn}". |
 | `nudge.close` | Close this tip | このヒントを閉じる |  | Tutup petua ini |
 | `opt.nudge` | Tip after a long pause | 長く止まったときのヒント |  | Petua selepas berhenti lama |
@@ -849,11 +849,17 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `focus.kind.talk` | Free talk | フリートーク | Free talk | Bual bebas |
 | `focus.group.trouble` | 🧩 Trouble spots for Japanese speakers | 🧩 日本語話者のつまずきポイント | 🧩 Stumbling points for Japanese speakers | 🧩 Titik sukar penutur Jepun |
 | `focus.group.trouble.intro` | Short drills on the English that Japanese speakers most often get wrong. | 日本語話者がとくにまちがえやすい英語を短く練習します。 | Practise briefly the English that Japanese speakers especially tend to get wrong. | Latihan ringkas tentang bahasa Inggeris yang paling kerap disalah guna oleh penutur Jepun. |
+| `focus.group.trouble.ms` | 🧩 Trouble spots in Malay | 🧩 マレー語のつまずきポイント | Stumbling points of Malay | 🧩 Titik sukar bahasa Melayu |
+| `focus.group.trouble.intro.ms` | Short drills on the Malay that Japanese speakers most often get wrong, from about B1. | 日本語話者がとくにまちがえやすいマレー語を短く練習します。B1くらいからです。 | Short practice on the Malay that Japanese speakers especially tend to get wrong. From about B1. | Latihan ringkas tentang bahasa Melayu yang paling kerap disalah guna oleh penutur Jepun, dari kira-kira B1. |
+| `focus.group.trouble.ja` | 🧩 Trouble spots in Japanese | 🧩 日本語のつまずきポイント | Stumbling points of Japanese | 🧩 Titik sukar bahasa Jepun |
+| `focus.group.trouble.intro.ja` | Short drills on the Japanese that Malay speakers most often get wrong, from about B1. | マレー語話者がとくにまちがえやすい日本語を短く練習します。B1くらいからです。 | Short practice on the Japanese that Malay speakers especially tend to get wrong. From about B1. | Latihan ringkas tentang bahasa Jepun yang paling kerap disalah guna oleh penutur Melayu, dari kira-kira B1. |
+| `focus.silap.title` | Before B1: Jangan Silap! in Kata-Kata | B1の前に：Kata-Kata の Jangan Silap! | Before B1: Jangan Silap! in Kata-Kata | Sebelum B1: Jangan Silap! dalam Kata-Kata |
+| `focus.silap.intro` | Eleven trouble spots for beginners (A1 to A2), such as tidak or bukan and kami or kita. The links open Kata-Kata, our other app. | 初級（A1〜A2）のつまずきポイントが11個あります（tidak と bukan、kami と kita など）。リンクを押すと、もう一つのアプリ Kata-Kata が開きます。 | There are 11 stumbling points for beginners (A1 to A2), such as tidak and bukan, kami and kita. Pressing a link opens our other app, Kata-Kata. | Sebelas titik sukar untuk pemula (A1 hingga A2), seperti tidak atau bukan dan kami atau kita. Pautan membuka Kata-Kata, aplikasi kami yang satu lagi. |
 | `focus.practiceOnly` | Practice only: your level doesn't change. | 練習専用：レベルは変わりません。 | Practice only: the level does not change. | Latihan sahaja: tahap anda tidak berubah. |
 | `focus.listen.how` | The voice picks one word at random each time. | 音声は毎回ランダムに1つを読みます。 | The voice reads one at random each time. | Suara memilih satu perkataan secara rawak setiap kali. |
 | `focus.listen.play` | Listen | 聞く | Listen | Dengar |
 | `focus.listen.again` | Listen again | もう一度聞く | Listen once more | Dengar lagi |
-| `focus.listen.noVoice` | This device has no English voice, so it can't say the word. Try Voice check in Settings, or show the answer. | この端末には英語の音声がないため、単語を読めません。設定の音声チェックを試すか、答えを表示してください。 | This device has no English voice, so it cannot read the word. Try the voice check in Settings, or display the answer. | Peranti ini tiada suara bahasa Inggeris, jadi ia tidak dapat menyebut perkataan itu. Cuba Semakan suara dalam Tetapan, atau tunjukkan jawapan. |
+| `focus.listen.noVoice` | This device has no {language} voice, so it can't say the word. Try Voice check in Settings, or show the answer. | この端末には{language}の音声がないため、単語を読めません。設定の音声チェックを試すか、答えを表示してください。 | This device has no {language} voice, so it cannot read the word. Try the voice check in Settings, or display the answer. | Peranti ini tiada suara {language}, jadi ia tidak dapat menyebut perkataan itu. Cuba Semakan suara dalam Tetapan, atau tunjukkan jawapan. |
 | `focus.listen.show` | Show the answer | 答えを表示 | Display the answer | Tunjukkan jawapan |
 | `focus.listen.notThat` | Not "{word}" | 「{word}」ではありません | It is not '{word}' | Bukan "{word}" |
 | `focus.listen.tryAgain` | Listen again and pick another. | もう一度聞いて、別のものを選んでください。 | Listen once more and choose another one. | Dengar lagi dan pilih yang lain. |
@@ -1181,7 +1187,6 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `exam.skill.cross-reference` | Linking two texts | 二つの文章を結びつける |  | Menghubungkan dua teks |
 | `primer.title` | First steps | はじめての英語 | First-time English | Langkah pertama |
 | `primer.home.sub` | Beginner English in 10 short chapters | 10の短い章で学ぶ初級英語 | Beginner English learned in 10 short chapters | Bahasa Inggeris asas dalam 10 bab pendek |
-| `primer.englishOnly` | First steps is for English. Switch the language you are learning to English to use it. | 「はじめての英語」は英語用です。使うには、学習中の言語を英語に切り替えてください。 | 'First-time English' is for English. To use it, please switch the language you are studying to English. | Langkah pertama untuk bahasa Inggeris. Tukar bahasa yang anda pelajari kepada bahasa Inggeris untuk menggunakannya. |
 | `primer.intro` | Short chapters for your first steps in English. Each one gives you useful phrases, a pattern, a short conversation and a little practice, then sends you to a real conversation in the game. | 英語の第一歩のための短い章です。各章で、役立つフレーズ、文の型、短い会話、少しの練習を学び、最後にゲームの本物の会話に進みます。 | These are short chapters for the first step in English. In each chapter you learn useful phrases, a sentence pattern, a short conversation and a little practice, and at the end you go on to a real conversation in the game. | Bab pendek untuk langkah pertama anda dalam bahasa Inggeris. Setiap bab memberi frasa berguna, satu pola ayat, perbualan pendek dan sedikit latihan, kemudian membawa anda ke perbualan sebenar dalam permainan. |
 | `primer.progress` | {n} of {total} chapters finished | {total}章中{n}章を完了 | Finished {n} of {total} chapters | {n} daripada {total} bab selesai |
 | `primer.chapter` | Chapter {n} | 第{n}章 | Chapter {n} | Bab {n} |
@@ -1212,6 +1217,46 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `primer.next.pack` | More practice | もっと練習 | More practice | Latihan lagi |
 | `primer.nextChapter` | Next chapter | 次の章 | Next chapter | Bab seterusnya |
 | `primer.all` | All chapters | すべての章 | All chapters | Semua bab |
+| `primer.title.ja` | First steps in Japanese | はじめての日本語 |  | Langkah pertama bahasa Jepun |
+| `primer.title.ms` | First steps in Malay | はじめてのマレー語 |  | Langkah pertama bahasa Melayu |
+| `primer.home.sub.ja` | Kana, first kanji and 10 short chapters | かな、最初の漢字、10の短い章 |  | Kana, kanji pertama dan 10 bab pendek |
+| `primer.home.sub.ms` | The beginner course in Kata-Kata | Kata-Kataの初級コース |  | Kursus permulaan dalam Kata-Kata |
+| `primer.intro.ja` | For your first steps in Japanese. Learn the kana while you work through the chapters: each one gives you useful phrases, a pattern, a short conversation and a little practice, then sends you to a real conversation in the game. Small kana above the kanji show how to read them. | 日本語の第一歩のための章です。かなを覚えながら進めましょう。各章で、役立つフレーズ、文の型、短い会話、少しの練習を学び、最後にゲームの本物の会話に進みます。漢字の上の小さいかなが読み方です。 |  | Untuk langkah pertama anda dalam bahasa Jepun. Belajar kana sambil mengikuti bab: setiap bab memberi frasa berguna, satu pola ayat, perbualan pendek dan sedikit latihan, kemudian membawa anda ke perbualan sebenar dalam permainan. Kana kecil di atas kanji menunjukkan cara membacanya. |
+| `primer.intro.ms` | Kata-Kata is our beginner course for Malay: words, sentence patterns, dialogues and readings in 18 chapters. Start there, then come back here for longer conversations. | Kata-Kataは、マレー語の初級コースです。18の章で、単語、文の型、会話、読み物を学びます。まずそこから始めて、長い会話の練習はこちらに戻ってきましょう。 |  | Kata-Kata ialah kursus permulaan bahasa Melayu kami: perkataan, pola ayat, dialog dan bacaan dalam 18 bab. Mulakan di sana, kemudian kembali ke sini untuk perbualan yang lebih panjang. |
+| `primer.chapters` | Speaking chapters | 会話の章 |  | Bab perbualan |
+| `primer.katakata.a1` | Chapters 1 to 9 (about A1) | 第1章〜第9章（A1くらい） |  | Bab 1 hingga 9 (kira-kira A1) |
+| `primer.katakata.a1.then` | After these, try the Starter conversations here at the Foundation level. | ここまで終わったら、こちらの「入門」の会話を「基礎」レベルで試してみましょう。 |  | Selepas ini, cuba perbualan Permulaan di sini pada tahap Asas. |
+| `primer.katakata.a2` | Chapters 10 to 18 (about A2) | 第10章〜第18章（A2くらい） |  | Bab 10 hingga 18 (kira-kira A2) |
+| `primer.katakata.a2.then` | After these, you are ready for the Developing level, Focus and the class lessons. | ここまで終わったら、「成長」レベル、集中練習、授業プランに進めます。 |  | Selepas ini, anda sedia untuk tahap Berkembang, Fokus dan pelajaran kelas. |
+| `primer.katakata.words` | Bring your Kata-Kata words here | Kata-Kataの単語をここに取り込む |  | Bawa perkataan Kata-Kata anda ke sini |
+| `primer.katakata.note` | The links open Kata-Kata, our other app. It works offline too, once you have opened it. | リンクを押すと、もう一つのアプリKata-Kataが開きます。一度開けば、オフラインでも使えます。 |  | Pautan ini membuka Kata-Kata, aplikasi kami yang satu lagi. Ia juga boleh digunakan luar talian selepas anda membukanya sekali. |
+| `kana.title` | Kana and first kanji | かなと最初の漢字 |  | Kana dan kanji pertama |
+| `kana.intro` | Hiragana first, then katakana, then the kanji you meet every day. Do a set a day. | まずひらがな、次にカタカナ、それから毎日見る漢字へ。一日一セットのペースで。 |  | Hiragana dahulu, kemudian katakana, kemudian kanji yang anda temui setiap hari. Buat satu set sehari. |
+| `kana.progress` | {n} of {total} sets practised | {total}セット中{n}セットを練習済み |  | {n} daripada {total} set telah dilatih |
+| `kana.count` | {n} characters | {n}字 |  | {n} aksara |
+| `kana.script.hiragana` | Hiragana | ひらがな |  | Hiragana |
+| `kana.script.katakana` | Katakana | カタカナ |  | Katakana |
+| `kana.script.kanji` | First kanji | 最初の漢字 |  | Kanji pertama |
+| `kana.japaneseOnly` | The kana sets are for Japanese. Set "I'm learning" to Japanese in Settings to open them. | かなの練習は日本語用です。設定で「学習する言語」を日本語にすると開けます。 |  | Set kana adalah untuk bahasa Jepun. Tetapkan "Saya belajar" kepada bahasa Jepun dalam Tetapan untuk membukanya. |
+| `kana.chart` | The characters | 文字 |  | Aksara |
+| `kana.chart.how` | Tap one to hear it. Say it aloud, and write it on paper a few times. | タップすると音が聞けます。声に出して言い、紙に何回か書いてみましょう。 |  | Ketik untuk mendengarnya. Sebut dengan kuat dan tulis di atas kertas beberapa kali. |
+| `kana.chart.how.kanji` | Tap one to hear its first reading. The meaning is under it. | タップすると最初の読み方が聞けます。下に意味があります。 |  | Ketik untuk mendengar bacaan pertamanya. Maksudnya ada di bawah. |
+| `kana.showSound` | Show how to read them | 読み方を表示する |  | Tunjukkan cara membaca |
+| `kana.stop` | a silent beat | 一拍とめる |  | satu rentak senyap |
+| `kana.long` | long vowel | のばす音 |  | vokal panjang |
+| `kana.look` | Easy to mix up: | まちがえやすい文字： |  | Mudah tertukar: |
+| `kana.words` | Read these words | ことばを読みましょう |  | Baca perkataan ini |
+| `kana.practise` | Practise this set | このセットを練習する |  | Latih set ini |
+| `kana.ask.t.r` | How do you read this? Tap the sound. | どう読みますか。読み方をタップしてください |  | Bagaimana ini dibaca? Ketik bunyinya. |
+| `kana.ask.t.gloss` | What does this mean? Tap the meaning. | どんな意味ですか。意味をタップしてください |  | Apakah maksud ini? Ketik maksudnya. |
+| `kana.ask.r.t` | Which one is it? Tap the character. | どれですか。文字をタップしてください |  | Yang mana satu? Ketik aksaranya. |
+| `kana.ask.gloss.t` | Which word means this? Tap it. | この意味のことばはどれですか。タップしてください |  | Perkataan mana yang bermaksud ini? Ketik perkataan itu. |
+| `kana.ask.sound.t` | Listen, then tap the one you hear. | 聞いてから、聞こえたものをタップしてください |  | Dengar, kemudian ketik yang anda dengar. |
+| `kana.noVoice` | No Japanese voice on this device. The sound is: {sound} | この端末には日本語の音声がありません。音：{sound} |  | Tiada suara bahasa Jepun pada peranti ini. Bunyinya: {sound} |
+| `kana.missed` | Look at these again | もう一度見ておきましょう |  | Lihat ini sekali lagi |
+| `kana.missedAgain` | Practise the ones you missed | まちがえたものを練習する |  | Latih yang tersilap |
+| `kana.backToChart` | Back to the chart | 表に戻る |  | Kembali ke carta |
+| `primer.after.ja` | After the last chapter, play the Daily Life and Office conversations at the Foundation level. | 最後の章のあとは、「日常生活」と「オフィス」の会話を「基礎」レベルで遊んでみましょう。 |  | Selepas bab terakhir, mainkan perbualan Kehidupan Harian dan Pejabat pada tahap Asas. |
 | `classlesson.title` | Class lessons | 授業プラン |  | Pelajaran kelas |
 | `classlesson.home.sub` | A ready-made two-hour class | そのまま使える2時間の授業 |  | Kelas dua jam yang siap digunakan |
 | `classlesson.lead` | A ready-to-teach two-hour English class for each part of every chapter: two episodes with their openers, a Focus lesson on the same kind of situation, a warm-up, a trouble-spot round, a talk card and a short exam-style check. Open one on the TV and go through its seven parts. | 各章のパートごとに、そのまま教えられる2時間の英語の授業があります。導入文つきの2つのエピソード、同じ場面の集中練習レッスン、ウォームアップ、つまずきやすい点のラウンド、トークカード、短い試験形式の確認。テレビで開いて7つのパートを順に進めます。 |  | Kelas bahasa Inggeris dua jam yang sedia diajar untuk setiap bahagian setiap bab: dua episod dengan pengenalannya, pelajaran Fokus untuk situasi yang sama, aktiviti memanaskan badan, pusingan kesilapan lazim, kad perbualan dan semakan pendek gaya peperiksaan. Buka di TV dan ikut tujuh bahagiannya. |
@@ -1285,7 +1330,7 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `arena.do.bye` | Wrap up the talk | 会話を終える |  | Tamatkan perbualan |
 | `arena.another` | Another way to say it | 別の言い方 |  | Cara lain menyebutnya |
 | `arena.type` | Or use your own words | 自分の言葉で入力 |  | Atau guna kata-kata sendiri |
-| `arena.type.hint` | Type, or use your keyboard's microphone | 入力、またはキーボードのマイクで |  | Taip, atau guna mikrofon papan kekunci |
+| `arena.type.hint` | Type or dictate here | 入力か音声入力で |  | Taip atau sebut di sini |
 | `arena.send` | Send | 送る |  | Hantar |
 | `arena.tools` | Other things you can do | ほかにできること |  | Perkara lain yang boleh dibuat |
 | `arena.tool.ask` | Ask back | 質問する |  | Tanya balik |
@@ -7710,6 +7755,279 @@ English learners only (content/focus/). The English sentences learners practise 
 
 content/focus/targets/ms/. Drafts for native review.
 
+## focus (ms): ms-affixes
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ms-affixes.title` | Affixes: ajar, belajar, mengajar | 接辞：ajar・belajar・mengajar | Affixes: ajar, belajar, mengajar | Imbuhan: ajar, belajar, mengajar |
+| `ms-affixes.summary` | One root, many words: meN-, ber-, ter-, -kan, -i, and nouns with peN- and ke-an. Japanese shows this with different verbs and particles, so the affix is easy to miss. | 1つの語根からたくさんの言葉ができます。meN-, ber-, ter-, -kan, -i と、名詞を作る peN-, ke-an。日本語は動詞や助詞で区別するので、接辞は見落としやすいところです。 | Many words come from one root. meN-, ber-, ter-, -kan, -i, and noun-making peN-, ke-an. Japanese distinguishes by verbs and particles, so affixes are easy to overlook. | Satu kata dasar, banyak perkataan: meN-, ber-, ter-, -kan, -i, serta kata nama dengan peN- dan ke-an. |
+| `ms-affixes.topics.men` | meN- and its sound changes | meN- と音の変化 | meN- and sound changes | meN- dan perubahan bunyinya |
+| `ms-affixes.topics.ber_ter` | ber-, ter- or meN-? | ber-・ter-・meN- の使い分け | Choosing between ber-, ter-, meN- | ber-, ter- atau meN-? |
+| `ms-affixes.topics.kan_i` | -kan and -i | -kan と -i | -kan and -i | -kan dan -i |
+| `ms-affixes.topics.nouns` | Nouns: peN-, peN-an, ke-an, -an | 名詞を作る：peN-・peN-an・ke-an・-an | Making nouns: peN-, peN-an, ke-an, -an | Kata nama: peN-, peN-an, ke-an, -an |
+| `ms-aff-01.options[1].meaning` | menulis = to write; from tulis, and the t drops | menulis＝書く。tulis から。t は消える。 | menulis = to write. From tulis; the t disappears. |  |
+| `ms-aff-01.options[1].why` | meN- + tulis = menulis. The t gives way to n. | meN-＋tulis＝menulis。t が n に置きかわります。 | meN- + tulis = menulis. The t is replaced by n. |  |
+| `ms-aff-01.options[2].meaning` | mentulis = the t kept by mistake | mentulis＝t を残したまちがいの形 | mentulis = a wrong form that keeps the t |  |
+| `ms-aff-01.options[2].why` | After men- the t of a root drops. | men- の後では語根の t が消えます。 | After men- the t of the root disappears. |  |
+| `ms-aff-01.options[3].meaning` | bertulis = in writing, written; describes a thing | bertulis＝書面の。物を説明する言葉 | bertulis = in writing. A word describing a thing |  |
+| `ms-aff-01.options[3].why` | Surat bertulis is a written letter. It is not the act of writing. | bertulis は「書面の」で、書く動作ではありません。 | bertulis is "in writing", not the act of writing. |  |
+| `ms-aff-01.rule` | meN- changes with the first sound: me+l/r/m/n, mem+b/(p), men+d/c/j/(t), meng+vowel/g/h/(k), meny+(s). The sounds in brackets drop: tulis → menulis. | meN- は次の音で変わります。me＋l/r/m/n、mem＋b/(p)、men＋d/c/j/(t)、meng＋母音/g/h/(k)、meny＋(s)。かっこの音は消えます：tulis → menulis。 | meN- changes with the next sound. me + l/r/m/n, mem + b/(p), men + d/c/j/(t), meng + vowel/g/h/(k), meny + (s). Sounds in brackets disappear: tulis → menulis. |  |
+| `ms-aff-02.options[1].meaning` | membeli = to buy; from beli, and the b stays | membeli＝買う。beli から。b は残る。 | membeli = to buy. From beli; the b stays. |  |
+| `ms-aff-02.options[1].why` | b stays after mem-: membeli, membayar, membawa. | mem- の後の b は残ります：membeli, membayar, membawa。 | b stays after mem-: membeli, membayar, membawa. |  |
+| `ms-aff-02.options[2].meaning` | memeli = the b dropped by mistake | memeli＝b を消したまちがいの形 | memeli = a wrong form that drops the b |  |
+| `ms-aff-02.options[2].why` | Only p, t, k and s drop, not b. | 消えるのは p・t・k・s だけで、b は消えません。 | Only p, t, k, s disappear; b does not. |  |
+| `ms-aff-02.options[3].meaning` | menbeli = the wrong nasal before b | menbeli＝b の前の鼻音がちがう形 | menbeli = a form with the wrong nasal before b |  |
+| `ms-aff-02.options[3].why` | Before b the lips close, so it is mem-. | b の前では唇を閉じるので mem- です。 | Before b the lips close, so it is mem-. |  |
+| `ms-aff-02.rule` | meN- changes with the first sound: me+l/r/m/n, mem+b/(p), men+d/c/j/(t), meng+vowel/g/h/(k), meny+(s). The sounds in brackets drop: tulis → menulis. | meN- は次の音で変わります。me＋l/r/m/n、mem＋b/(p)、men＋d/c/j/(t)、meng＋母音/g/h/(k)、meny＋(s)。かっこの音は消えます：tulis → menulis。 | meN- changes with the next sound. me + l/r/m/n, mem + b/(p), men + d/c/j/(t), meng + vowel/g/h/(k), meny + (s). Sounds in brackets disappear: tulis → menulis. |  |
+| `ms-aff-03.options[1].meaning` | menyapu = to sweep; from sapu, and s becomes ny | menyapu＝掃く。sapu から。s が ny になる。 | menyapu = to sweep. From sapu; s becomes ny. |  |
+| `ms-aff-03.options[1].why` | meN- + sapu = menyapu. | meN-＋sapu＝menyapu。 | meN- + sapu = menyapu. |  |
+| `ms-aff-03.options[2].meaning` | mensapu = the s kept by mistake | mensapu＝s を残したまちがいの形 | mensapu = a wrong form that keeps the s |  |
+| `ms-aff-03.options[2].why` | s changes into ny: simpan → menyimpan, semak → menyemak. | s は ny に変わります：simpan → menyimpan, semak → menyemak。 | s changes into ny: simpan → menyimpan, semak → menyemak. |  |
+| `ms-aff-03.options[3].meaning` | menapu = the pattern for t used on s | menapu＝t の型を s に使った形 | menapu = the t pattern used on s |  |
+| `ms-aff-03.options[3].why` | Only t gives way to n. | n に変わるのは t だけです。 | Only t changes into n. |  |
+| `ms-aff-03.rule` | meN- changes with the first sound: me+l/r/m/n, mem+b/(p), men+d/c/j/(t), meng+vowel/g/h/(k), meny+(s). The sounds in brackets drop: tulis → menulis. | meN- は次の音で変わります。me＋l/r/m/n、mem＋b/(p)、men＋d/c/j/(t)、meng＋母音/g/h/(k)、meny＋(s)。かっこの音は消えます：tulis → menulis。 | meN- changes with the next sound. me + l/r/m/n, mem + b/(p), men + d/c/j/(t), meng + vowel/g/h/(k), meny + (s). Sounds in brackets disappear: tulis → menulis. |  |
+| `ms-aff-04.options[1].meaning` | membuka = to open (something) | membuka＝〜を開ける | membuka = to open ~ |  |
+| `ms-aff-04.options[1].why` | b takes mem-: membuka. | b には mem-：membuka。 | b takes mem-: membuka. |  |
+| `ms-aff-04.options[2].meaning` | mengebuka = the pattern for one-syllable roots (mengecat) | mengebuka＝1音節の語根の型（mengecat） | mengebuka = the pattern for one-syllable roots (mengecat) |  |
+| `ms-aff-04.options[2].why` | menge- is for short roots such as cat and lap. | menge- は cat, lap のような短い語根に使います。 | menge- is used for short roots such as cat, lap. |  |
+| `ms-aff-04.options[3].meaning` | terbuka = open, opened (a state) | terbuka＝開いている（状態） | terbuka = open (a state) |  |
+| `ms-aff-04.options[3].why` | terbuka takes no object. It means 開いている, not 開ける. | terbuka は目的語を取りません。「開ける」ではなく「開いている」です。 | terbuka takes no object. It is "is open", not "open something". |  |
+| `ms-aff-04.rule` | meN- changes with the first sound: me+l/r/m/n, mem+b/(p), men+d/c/j/(t), meng+vowel/g/h/(k), meny+(s). The sounds in brackets drop: tulis → menulis. | meN- は次の音で変わります。me＋l/r/m/n、mem＋b/(p)、men＋d/c/j/(t)、meng＋母音/g/h/(k)、meny＋(s)。かっこの音は消えます：tulis → menulis。 | meN- changes with the next sound. me + l/r/m/n, mem + b/(p), men + d/c/j/(t), meng + vowel/g/h/(k), meny + (s). Sounds in brackets disappear: tulis → menulis. |  |
+| `ms-aff-05.rule` | meN- changes with the first sound: me+l/r/m/n, mem+b/(p), men+d/c/j/(t), meng+vowel/g/h/(k), meny+(s). The sounds in brackets drop: tulis → menulis. | meN- は次の音で変わります。me＋l/r/m/n、mem＋b/(p)、men＋d/c/j/(t)、meng＋母音/g/h/(k)、meny＋(s)。かっこの音は消えます：tulis → menulis。 | meN- changes with the next sound. me + l/r/m/n, mem + b/(p), men + d/c/j/(t), meng + vowel/g/h/(k), meny + (s). Sounds in brackets disappear: tulis → menulis. |  |
+| `ms-aff-06.options[1].meaning` | bekerja = to work; ber- loses its r before kerja | bekerja＝働く。kerja の前で ber- の r が落ちる。 | bekerja = to work. The r of ber- drops before kerja. |  |
+| `ms-aff-06.options[1].why` | Working needs no object, so ber-: bekerja. | 「働く」は目的語がいらないので ber-：bekerja。 | "Work" needs no object, so ber-: bekerja. |  |
+| `ms-aff-06.options[2].meaning` | berkerja = a common spelling slip for bekerja | berkerja＝bekerja のよくあるつづりのまちがい | berkerja = a common spelling mistake for bekerja |  |
+| `ms-aff-06.options[2].why` | The root already has an r in its first part, so ber- becomes be-. | 語根の最初の部分に r があるので、ber- は be- になります。 | Because the first part of the root has r, ber- becomes be-. |  |
+| `ms-aff-06.options[3].meaning` | mengerjakan = to work on (something) | mengerjakan＝（仕事などを）する | mengerjakan = to do (a job, etc.) |  |
+| `ms-aff-06.options[3].why` | It needs an object: mengerjakan projek itu. | 目的語が必要です：mengerjakan projek itu。 | It needs an object: mengerjakan projek itu. |  |
+| `ms-aff-06.rule` | ber- verbs take no object: bekerja, bertemu dengan, berbincang. meN- verbs usually act on something: mengerjakan, menemui, membincangkan. | ber- の動詞は目的語を取りません：bekerja, bertemu dengan, berbincang。meN- の動詞はふつう「〜を」が続きます：mengerjakan, menemui, membincangkan。 | ber- verbs take no object: bekerja, bertemu dengan, berbincang. meN- verbs are usually followed by "~ o": mengerjakan, menemui, membincangkan. |  |
+| `ms-aff-07.options[1].meaning` | tertinggal = got left behind by accident | tertinggal＝うっかり置いてきた | tertinggal = left behind by accident |  |
+| `ms-aff-07.options[1].why` | You did not mean it: ter-. | わざとではないので ter- です。 | It is not on purpose, so ter-. |  |
+| `ms-aff-07.options[2].meaning` | meninggal = to pass away; a polite word for dying | meninggal＝亡くなる | meninggal = to pass away |  |
+| `ms-aff-07.options[2].why` | meninggal (dunia) is about death, not things. | meninggal (dunia) は人の死を表します。 | meninggal (dunia) expresses a person's death. |  |
+| `ms-aff-07.options[3].meaning` | bertinggal = not a word in use | bertinggal＝使われない形 | bertinggal = a form not in use |  |
+| `ms-aff-07.options[3].why` | Use tinggal (stay, live) or tertinggal (left behind). | tinggal（住む・残る）か tertinggal（置き忘れる）を使います。 | Use tinggal (live, remain) or tertinggal (leave behind). |  |
+| `ms-aff-07.rule` | ter- shows an accident or something you did not mean: tertinggal, terlupa, tersalah. Japanese often says 〜てしまう. | ter- は、わざとではないことを表します：tertinggal, terlupa, tersalah。日本語の「〜てしまう」に近いです。 | ter- expresses something not on purpose: tertinggal, terlupa, tersalah. It is close to Japanese "~te shimau". |  |
+| `ms-aff-08.options[1].meaning` | berjumpa = to meet (each other) | berjumpa＝（互いに）会う | berjumpa = to meet (each other) |  |
+| `ms-aff-08.options[1].why` | Two people meet each other: ber-. | 二人が互いに会うので ber- です。 | Two people meet each other, so ber-. |  |
+| `ms-aff-08.options[2].meaning` | menjumpai = to find, come across (something) | menjumpai＝見つける、出くわす | menjumpai = to find, come across |  |
+| `ms-aff-08.options[2].why` | It needs an object: menjumpai kunci. | 目的語が必要です：menjumpai kunci（かぎを見つける）。 | It needs an object: menjumpai kunci (find a key). |  |
+| `ms-aff-08.options[3].meaning` | terjumpa = to run into by chance | terjumpa＝偶然会う | terjumpa = to meet by chance |  |
+| `ms-aff-08.options[3].why` | You are making a plan, so it is not by chance. | 約束しているので、偶然ではありません。 | You are arranging it, so it is not by chance. |  |
+| `ms-aff-08.rule` | ber- verbs take no object: bekerja, bertemu dengan, berbincang. meN- verbs usually act on something: mengerjakan, menemui, membincangkan. | ber- の動詞は目的語を取りません：bekerja, bertemu dengan, berbincang。meN- の動詞はふつう「〜を」が続きます：mengerjakan, menemui, membincangkan。 | ber- verbs take no object: bekerja, bertemu dengan, berbincang. meN- verbs are usually followed by "~ o": mengerjakan, menemui, membincangkan. |  |
+| `ms-aff-09.options[1].meaning` | terambil = took by mistake | terambil＝まちがえて取ってしまった | terambil = took by mistake |  |
+| `ms-aff-09.options[1].why` | An honest mistake: ter- + ambil. | うっかりしたことなので ter-＋ambil。 | Something done by accident, so ter- + ambil. |  |
+| `ms-aff-09.options[2].meaning` | mengambilkan = to fetch (something) for someone | mengambilkan＝（人のために）取ってあげる | mengambilkan = to fetch for someone |  |
+| `ms-aff-09.options[2].why` | -kan here means doing a favour. | -kan は「〜してあげる」になります。 | -kan becomes "do for someone". |  |
+| `ms-aff-09.options[3].meaning` | diambil = is taken (passive) | diambil＝取られる（受け身） | diambil = is taken (passive) |  |
+| `ms-aff-09.options[3].why` | You are the one who took it. | 取ったのは自分です。 | The one who took it is you. |  |
+| `ms-aff-09.rule` | ter- shows an accident or something you did not mean: tertinggal, terlupa, tersalah. Japanese often says 〜てしまう. | ter- は、わざとではないことを表します：tertinggal, terlupa, tersalah。日本語の「〜てしまう」に近いです。 | ter- expresses something not on purpose: tertinggal, terlupa, tersalah. It is close to Japanese "~te shimau". |  |
+| `ms-aff-10.rule` | ter- shows an accident or something you did not mean: tertinggal, terlupa, tersalah. Japanese often says 〜てしまう. | ter- は、わざとではないことを表します：tertinggal, terlupa, tersalah。日本語の「〜てしまう」に近いです。 | ter- expresses something not on purpose: tertinggal, terlupa, tersalah. It is close to Japanese "~te shimau". |  |
+| `ms-aff-11.options[1].meaning` | perlahankan = make quieter or slower | perlahankan＝（音を）小さくする、遅くする | perlahankan = make (sound) lower, slower |  |
+| `ms-aff-11.options[1].why` | perlahan (soft, slow) + -kan = make it so. | perlahan（小さい・遅い）＋-kan＝そうする。 | perlahan (soft, slow) + -kan = make it so. |  |
+| `ms-aff-11.options[2].meaning` | perlahan = soft, slow | perlahan＝小さい、遅い | perlahan = soft, slow |  |
+| `ms-aff-11.options[2].why` | Without -kan it only describes. Japanese also changes: 小さい → 小さくする. | -kan がないと説明するだけです。日本語も「小さい→小さくする」と変わります。 | Without -kan it only describes. Japanese also changes "small → make small". |  |
+| `ms-aff-11.options[3].meaning` | berperlahan = not a word in use | berperlahan＝使われない形 | berperlahan = a form not in use |  |
+| `ms-aff-11.options[3].why` | ber- does not make an adjective into an action on something. | ber- は形容詞を「〜にする」に変えません。 | ber- does not turn an adjective into "make ~". |  |
+| `ms-aff-11.rule` | Adjective + -kan = make it so: besarkan, kecilkan, bersihkan. Like Japanese 〜くする and 〜にする. | 形容詞＋-kan＝「〜くする・〜にする」：besarkan, kecilkan, bersihkan。 | Adjective + -kan = "make ~": besarkan, kecilkan, bersihkan. |  |
+| `ms-aff-12.options[1].meaning` | tandatangan = sign (here); needs no object | tandatangan＝（ここに）署名する。目的語はいらない | tandatangan = sign (here). No object needed |  |
+| `ms-aff-12.options[1].why` | With only a place (di sini), the plain word is enough. | 場所（di sini）だけなら、そのままの形で足ります。 | With only a place (di sini), the plain form is enough. |  |
+| `ms-aff-12.options[2].meaning` | tandatangani = sign (a document); needs an object | tandatangani＝（書類に）署名する。目的語が必要 | tandatangani = sign (a document). Needs an object |  |
+| `ms-aff-12.options[2].why` | -i points at the thing signed: tandatangani borang ini. | -i は署名する物を示します：tandatangani borang ini。 | -i shows the thing signed: tandatangani borang ini. |  |
+| `ms-aff-12.options[3].meaning` | ditandatangani = is signed (passive) | ditandatangani＝署名される（受け身） | ditandatangani = is signed (passive) |  |
+| `ms-aff-12.options[3].why` | Sila asks a person to act, so no passive. | sila は人にすすめる言葉なので、受け身は合いません。 | sila invites a person, so the passive does not fit. |  |
+| `ms-aff-12.rule` | -kan: the thing moves, or you do it for or to someone (menghantarkan, membelikan). -i: the place or person stays, and the action goes there (menghadiri, menghubungi, menandatangani). | -kan は物が動く、またはだれかのためにする（menghantarkan, membelikan）。-i は場所や人が動かず、そこに動作が向かう（menghadiri, menghubungi, menandatangani）。 | -kan: the thing moves, or doing for someone (menghantarkan, membelikan). -i: the place or person does not move and the action goes toward it (menghadiri, menghubungi, menandatangani). |  |
+| `ms-aff-13.options[1].meaning` | membelikan saya = bought for me | membelikan saya＝私に買ってくれた | membelikan saya = bought for me |  |
+| `ms-aff-13.options[1].why` | Buying for someone takes -kan. | 人のために買うなら -kan。 | If you buy for someone, -kan. |  |
+| `ms-aff-13.options[2].meaning` | berbelikan saya = not a word in use | berbelikan saya＝使われない形 | berbelikan saya = a form not in use |  |
+| `ms-aff-13.options[2].why` | -kan of benefit goes with meN-. | 「〜してあげる」の -kan は meN- と使います。 | The -kan of "do for" is used with meN-. |  |
+| `ms-aff-13.options[3].meaning` | dibeli saya = "bought by me" | dibeli saya＝「私に買われた」 | dibeli saya = "bought by me" |  |
+| `ms-aff-13.options[3].why` | That makes you the buyer. | それでは自分が買う人になります。 | Then you become the buyer. |  |
+| `ms-aff-13.rule` | -kan: the thing moves, or you do it for or to someone (menghantarkan, membelikan). -i: the place or person stays, and the action goes there (menghadiri, menghubungi, menandatangani). | -kan は物が動く、またはだれかのためにする（menghantarkan, membelikan）。-i は場所や人が動かず、そこに動作が向かう（menghadiri, menghubungi, menandatangani）。 | -kan: the thing moves, or doing for someone (menghantarkan, membelikan). -i: the place or person does not move and the action goes toward it (menghadiri, menghubungi, menandatangani). |  |
+| `ms-aff-14.rule` | Adjective + -kan = make it so: besarkan, kecilkan, bersihkan. Like Japanese 〜くする and 〜にする. | 形容詞＋-kan＝「〜くする・〜にする」：besarkan, kecilkan, bersihkan。 | Adjective + -kan = "make ~": besarkan, kecilkan, bersihkan. |  |
+| `ms-aff-15.options[1].meaning` | penjual = a seller; the person who sells | penjual＝売る人、店の人 | penjual = the person who sells, shop person |  |
+| `ms-aff-15.options[1].why` | peN- + jual = the person. | peN-＋jual＝する人。 | peN- + jual = the doer. |  |
+| `ms-aff-15.options[2].meaning` | jualan = goods for sale, a sale | jualan＝売り物、セール | jualan = goods for sale, a sale |  |
+| `ms-aff-15.options[2].why` | -an is the thing, not the person. | -an は人ではなく物です。 | -an is the thing, not the person. |  |
+| `ms-aff-15.options[3].meaning` | penjualan = the selling of something | penjualan＝販売（すること） | penjualan = selling (the doing) |  |
+| `ms-aff-15.options[3].why` | You cannot ask an action a question. | 「販売」に質問することはできません。 | You cannot ask "sales" a question. |  |
+| `ms-aff-15.rule` | peN- = the person or tool (penjual). peN-an = the doing (penjualan). -an = the result or thing (jualan). ke-an = a state or matter (kesihatan). | peN-＝する人・道具（penjual）。peN-an＝すること（penjualan）。-an＝結果・物（jualan）。ke-an＝状態・事柄（kesihatan）。 | peN- = person who does, tool (penjual). peN-an = the doing (penjualan). -an = result, thing (jualan). ke-an = state, matter (kesihatan). |  |
+| `ms-aff-16.options[1].meaning` | mengisi = to fill in; from isi | mengisi＝記入する。isi から | mengisi = to fill in. From isi |  |
+| `ms-aff-16.options[1].why` | Before a vowel: meng-. | 母音の前は meng- です。 | Before a vowel it is meng-. |  |
+| `ms-aff-16.options[2].meaning` | menisi = the wrong nasal before a vowel | menisi＝母音の前の鼻音がちがう形 | menisi = the wrong nasal before a vowel |  |
+| `ms-aff-16.options[2].why` | men- goes with d, c, j and (t). | men- は d・c・j・(t) に使います。 | men- is used with d, c, j, (t). |  |
+| `ms-aff-16.options[3].meaning` | berisi = to contain, be full of | berisi＝（中に）入っている | berisi = to contain |  |
+| `ms-aff-16.options[3].why` | A box berisi buku. People do not. | berisi は「箱に本が入っている」のように物に使います。 | berisi is used for things, like "a box contains books". |  |
+| `ms-aff-16.rule` | meN- changes with the first sound: me+l/r/m/n, mem+b/(p), men+d/c/j/(t), meng+vowel/g/h/(k), meny+(s). The sounds in brackets drop: tulis → menulis. | meN- は次の音で変わります。me＋l/r/m/n、mem＋b/(p)、men＋d/c/j/(t)、meng＋母音/g/h/(k)、meny＋(s)。かっこの音は消えます：tulis → menulis。 | meN- changes with the next sound. me + l/r/m/n, mem + b/(p), men + d/c/j/(t), meng + vowel/g/h/(k), meny + (s). Sounds in brackets disappear: tulis → menulis. |  |
+| `ms-aff-17.options[1].meaning` | mengesan = to detect, trace; from kesan, and the k drops | mengesan＝突き止める、検出する。kesan から。k は消える | mengesan = to trace, detect. From kesan; the k disappears |  |
+| `ms-aff-17.options[1].why` | k drops after meng-: kira → mengira, kesan → mengesan. | meng- の後の k は消えます：kira → mengira, kesan → mengesan。 | k disappears after meng-: kira → mengira, kesan → mengesan. |  |
+| `ms-aff-17.options[2].meaning` | mengkesan = the k kept by mistake | mengkesan＝k を残したまちがいの形 | mengkesan = a wrong form that keeps the k |  |
+| `ms-aff-17.options[2].why` | Old Malay roots drop the k. | もとからのマレー語の語根では k が消えます。 | In native Malay roots the k disappears. |  |
+| `ms-aff-17.options[3].meaning` | berkesan = effective | berkesan＝効果的な | berkesan = effective |  |
+| `ms-aff-17.options[3].why` | berkesan describes something that works well. | berkesan は「効果がある」という説明の言葉です。 | berkesan is a describing word, "effective". |  |
+| `ms-aff-17.rule` | meN- changes with the first sound: me+l/r/m/n, mem+b/(p), men+d/c/j/(t), meng+vowel/g/h/(k), meny+(s). The sounds in brackets drop: tulis → menulis. | meN- は次の音で変わります。me＋l/r/m/n、mem＋b/(p)、men＋d/c/j/(t)、meng＋母音/g/h/(k)、meny＋(s)。かっこの音は消えます：tulis → menulis。 | meN- changes with the next sound. me + l/r/m/n, mem + b/(p), men + d/c/j/(t), meng + vowel/g/h/(k), meny + (s). Sounds in brackets disappear: tulis → menulis. |  |
+| `ms-aff-18.options[1].meaning` | menelefon = to phone; the t drops | menelefon＝電話する。t は消える | menelefon = to phone. The t disappears |  |
+| `ms-aff-18.options[1].why` | telefon behaves like a Malay root: menelefon. | telefon はもとの語根と同じように変わります：menelefon。 | telefon changes like a native root: menelefon. |  |
+| `ms-aff-18.options[2].meaning` | bertelefonkan = not a word in use | bertelefonkan＝使われない形 | bertelefonkan = a form not in use |  |
+| `ms-aff-18.options[2].why` | With an object, use meN-. | 目的語があれば meN- です。 | With an object, meN-. |  |
+| `ms-aff-18.options[3].meaning` | tertelefon = phoned by mistake | tertelefon＝まちがえて電話した | tertelefon = phoned by mistake |  |
+| `ms-aff-18.options[3].why` | You called on purpose, twice. | わざわざ二回かけています。 | You called twice on purpose. |  |
+| `ms-aff-18.rule` | meN- changes with the first sound: me+l/r/m/n, mem+b/(p), men+d/c/j/(t), meng+vowel/g/h/(k), meny+(s). The sounds in brackets drop: tulis → menulis. | meN- は次の音で変わります。me＋l/r/m/n、mem＋b/(p)、men＋d/c/j/(t)、meng＋母音/g/h/(k)、meny＋(s)。かっこの音は消えます：tulis → menulis。 | meN- changes with the next sound. me + l/r/m/n, mem + b/(p), men + d/c/j/(t), meng + vowel/g/h/(k), meny + (s). Sounds in brackets disappear: tulis → menulis. |  |
+| `ms-aff-19.rule` | c stays after men-: cari → mencari, cuci → mencuci. g stays after meng-: ganti → menggantikan. | men- の後の c は残ります：cari → mencari, cuci → mencuci。meng- の後の g も残ります：ganti → menggantikan。 | c stays after men-: cari → mencari, cuci → mencuci. g also stays after meng-: ganti → menggantikan. |  |
+| `ms-aff-20.options[1].meaning` | berubah = to change (by itself) | berubah＝変わる | berubah = to change (by itself) |  |
+| `ms-aff-20.options[1].why` | The schedule changes: 変わる = berubah. | 予定が「変わる」＝berubah。 | The schedule "changes" = berubah. |  |
+| `ms-aff-20.options[2].meaning` | mengubah = to change (something) | mengubah＝〜を変える | mengubah = to change (something) |  |
+| `ms-aff-20.options[2].why` | 変える = mengubah, and it needs an object. | 「変える」＝mengubah で、目的語が必要です。 | "Change something" = mengubah and it needs an object. |  |
+| `ms-aff-20.options[3].meaning` | terubah = changed by accident | terubah＝うっかり変わってしまった | terubah = changed by accident |  |
+| `ms-aff-20.options[3].why` | Nothing says it was an accident. | うっかりだという話ではありません。 | Nothing says it was an accident. |  |
+| `ms-aff-20.rule` | Japanese pairs match Malay affixes: 変わる berubah / 変える mengubah, 増える bertambah / 増やす menambah. | 日本語の自動詞と他動詞の組が役に立ちます：変わる berubah／変える mengubah、増える bertambah／増やす menambah。 | Japanese intransitive and transitive pairs help: change berubah / change something mengubah, increase bertambah / add menambah. |  |
+| `ms-aff-21.options[1].meaning` | tergantung = is hanging (a state) | tergantung＝掛かっている（状態） | tergantung = is hanging (a state) |  |
+| `ms-aff-21.options[1].why` | ter- can also show a state: tergantung, terletak, tertulis. | ter- は状態も表します：tergantung, terletak, tertulis。 | ter- also shows a state: tergantung, terletak, tertulis. |  |
+| `ms-aff-21.options[2].meaning` | menggantung = to hang (something up) | menggantung＝〜を掛ける | menggantung = to hang (something) |  |
+| `ms-aff-21.options[2].why` | The painting does not hang anything. | 絵は何かを「掛ける」ことをしません。 | The painting does not hang anything. |  |
+| `ms-aff-21.options[3].meaning` | bergantung = to depend (on) | bergantung＝〜による、頼る | bergantung = to depend on |  |
+| `ms-aff-21.options[3].why` | bergantung kepada = to depend on. | bergantung kepada＝〜による。 | bergantung kepada = to depend on. |  |
+| `ms-aff-21.rule` | ter- also shows how things are, like Japanese 〜ている or 〜てある: tertutup, terletak, tertulis. | ter- は「〜ている・〜てある」のような状態も表します：tertutup, terletak, tertulis。 | ter- also shows a state such as "~te iru, ~te aru": tertutup, terletak, tertulis. |  |
+| `ms-aff-22.options[1].meaning` | berbincang = to discuss, talk over; with tentang | berbincang＝話し合う。tentang と使う | berbincang = to talk over. Used with tentang |  |
+| `ms-aff-22.options[1].why` | berbincang tentang or membincangkan (no tentang). | berbincang tentang か、membincangkan（tentang なし）です。 | berbincang tentang, or membincangkan (without tentang). |  |
+| `ms-aff-22.options[2].meaning` | terbincang = discussed by accident | terbincang＝うっかり話し合った | terbincang = discussed by accident |  |
+| `ms-aff-22.options[2].why` | A meeting is no accident. | 会議はうっかりするものではありません。 | A meeting is not something accidental. |  |
+| `ms-aff-22.options[3].meaning` | dibincangkan = is discussed (passive) | dibincangkan＝話し合われる（受け身） | dibincangkan = is discussed (passive) |  |
+| `ms-aff-22.options[3].why` | Kami is doing it, so it is active. | kami がするので、受け身ではありません。 | kami does it, so it is not passive. |  |
+| `ms-aff-22.rule` | ber- verbs take no object: bekerja, bertemu dengan, berbincang. meN- verbs usually act on something: mengerjakan, menemui, membincangkan. | ber- の動詞は目的語を取りません：bekerja, bertemu dengan, berbincang。meN- の動詞はふつう「〜を」が続きます：mengerjakan, menemui, membincangkan。 | ber- verbs take no object: bekerja, bertemu dengan, berbincang. meN- verbs are usually followed by "~ o": mengerjakan, menemui, membincangkan. |  |
+| `ms-aff-23.rule` | tersalah = by mistake. bersalah = guilty, at fault. Two letters change the meaning a lot! | tersalah＝まちがえて。bersalah＝罪がある、悪い。2文字で意味が大きく変わります。 | tersalah = by mistake. bersalah = guilty, at fault. Two letters change the meaning greatly. |  |
+| `ms-aff-24.options[1].meaning` | menghadiri = to attend (an event) | menghadiri＝〜に出席する | menghadiri = to attend ~ |  |
+| `ms-aff-24.options[1].why` | -i: you go to the event. No "di" or "ke" after it. | -i は「〜に」を含みます。後に di や ke は不要です。 | -i includes "to". No di or ke after it. |  |
+| `ms-aff-24.options[2].meaning` | menghadirkan = to bring in, present (someone) | menghadirkan＝（人を）出席させる、呼ぶ | menghadirkan = to have (someone) attend, bring in |  |
+| `ms-aff-24.options[2].why` | -kan would make the meeting appear. | -kan では「会議を出席させる」になります。 | With -kan it becomes "make the meeting attend". |  |
+| `ms-aff-24.options[3].meaning` | berhadir = not a word in use; hadir stands alone | berhadir＝使われない形。hadir だけで使う | berhadir = a form not in use. hadir is used alone |  |
+| `ms-aff-24.options[3].why` | Say hadir di mesyuarat or menghadiri mesyuarat. | hadir di mesyuarat か menghadiri mesyuarat です。 | It is hadir di mesyuarat or menghadiri mesyuarat. |  |
+| `ms-aff-24.rule` | -kan: the thing moves, or you do it for or to someone (menghantarkan, membelikan). -i: the place or person stays, and the action goes there (menghadiri, menghubungi, menandatangani). | -kan は物が動く、またはだれかのためにする（menghantarkan, membelikan）。-i は場所や人が動かず、そこに動作が向かう（menghadiri, menghubungi, menandatangani）。 | -kan: the thing moves, or doing for someone (menghantarkan, membelikan). -i: the place or person does not move and the action goes toward it (menghadiri, menghubungi, menandatangani). |  |
+| `ms-aff-25.options[1].meaning` | hubungi = contact (a person) | hubungi＝（人に）連絡する | hubungi = to contact (a person) |  |
+| `ms-aff-25.options[1].why` | The person is the goal, so -i: hubungi saya. | 人が動作の向かう先なので -i：hubungi saya。 | The person is the goal, so -i: hubungi saya. |  |
+| `ms-aff-25.options[2].meaning` | hubungkan = connect (two things) | hubungkan＝（二つを）つなぐ | hubungkan = to connect (two things) |  |
+| `ms-aff-25.options[2].why` | hubungkan saya dengan Puan Lim = put me through to Puan Lim. | hubungkan saya dengan Puan Lim＝Puan Lim につないでください。 | hubungkan saya dengan Puan Lim = please connect me to Puan Lim. |  |
+| `ms-aff-25.options[3].meaning` | berhubung = be in touch; about | berhubung＝連絡を取り合う、〜に関して | berhubung = be in touch, regarding |  |
+| `ms-aff-25.options[3].why` | It needs dengan: berhubung dengan saya. | dengan が必要です：berhubung dengan saya。 | It needs dengan: berhubung dengan saya. |  |
+| `ms-aff-25.rule` | -kan: the thing moves, or you do it for or to someone (menghantarkan, membelikan). -i: the place or person stays, and the action goes there (menghadiri, menghubungi, menandatangani). | -kan は物が動く、またはだれかのためにする（menghantarkan, membelikan）。-i は場所や人が動かず、そこに動作が向かう（menghadiri, menghubungi, menandatangani）。 | -kan: the thing moves, or doing for someone (menghantarkan, membelikan). -i: the place or person does not move and the action goes toward it (menghadiri, menghubungi, menandatangani). |  |
+| `ms-aff-26.options[1].meaning` | memperkenalkan = to introduce, launch | memperkenalkan＝紹介する、発表する | memperkenalkan = to introduce, launch |  |
+| `ms-aff-26.options[1].why` | The product moves to the public: -kan. | 商品を世に出すので -kan です。 | The product goes out to the public, so -kan. |  |
+| `ms-aff-26.options[2].meaning` | berkenalan = to get to know each other | berkenalan＝知り合う | berkenalan = to become acquainted |  |
+| `ms-aff-26.options[2].why` | berkenalan dengan is for people meeting. | berkenalan dengan は人と知り合うことです。 | berkenalan dengan is getting to know people. |  |
+| `ms-aff-26.options[3].meaning` | mengenali = to recognise, know | mengenali＝見分ける、知っている | mengenali = to recognise, know |  |
+| `ms-aff-26.options[3].why` | It says you will recognise the product. | 「商品を見分ける」になってしまいます。 | It becomes "recognise the product". |  |
+| `ms-aff-26.rule` | -kan: the thing moves, or you do it for or to someone (menghantarkan, membelikan). -i: the place or person stays, and the action goes there (menghadiri, menghubungi, menandatangani). | -kan は物が動く、またはだれかのためにする（menghantarkan, membelikan）。-i は場所や人が動かず、そこに動作が向かう（menghadiri, menghubungi, menandatangani）。 | -kan: the thing moves, or doing for someone (menghantarkan, membelikan). -i: the place or person does not move and the action goes toward it (menghadiri, menghubungi, menandatangani). |  |
+| `ms-aff-27.rule` | selesai (finished) + meN-...-kan = menyelesaikan: finish or solve something. 終わる selesai, 終える menyelesaikan. | selesai（終わる）＋meN-…-kan＝menyelesaikan（終える・解決する）。 | selesai (be finished) + meN-...-kan = menyelesaikan (finish, solve). |  |
+| `ms-aff-28.options[1].meaning` | Peningkatan = the rise, the increase | Peningkatan＝増加、上昇 | Peningkatan = increase, rise |  |
+| `ms-aff-28.options[1].why` | peN-an turns meningkat (rise) into a noun. | peN-an は meningkat（増える）を名詞にします。 | peN-an turns meningkat (increase) into a noun. |  |
+| `ms-aff-28.options[2].meaning` | Tingkatan = a level; a form (school year) | Tingkatan＝段階、（中等学校の）学年 | Tingkatan = level, (secondary school) form |  |
+| `ms-aff-28.options[2].why` | Tingkatan 5 is the fifth form at school. | Tingkatan 5 は中等学校の5年生です。 | Tingkatan 5 is the fifth year of secondary school. |  |
+| `ms-aff-28.options[3].meaning` | Meningkat = to rise | Meningkat＝増える | Meningkat = to rise |  |
+| `ms-aff-28.options[3].why` | It is a verb, but the sentence needs a noun before jualan. | 動詞です。jualan の前には名詞が必要です。 | It is a verb. A noun is needed before jualan. |  |
+| `ms-aff-28.rule` | peN- = the person or tool (penjual). peN-an = the doing (penjualan). -an = the result or thing (jualan). ke-an = a state or matter (kesihatan). | peN-＝する人・道具（penjual）。peN-an＝すること（penjualan）。-an＝結果・物（jualan）。ke-an＝状態・事柄（kesihatan）。 | peN- = person who does, tool (penjual). peN-an = the doing (penjualan). -an = result, thing (jualan). ke-an = state, matter (kesihatan). |  |
+| `ms-aff-29.options[1].meaning` | rawatan = treatment | rawatan＝治療 | rawatan = treatment |  |
+| `ms-aff-29.options[1].why` | rawat + -an = the treatment you get. | rawat＋-an＝受ける治療。 | rawat + -an = the treatment one receives. |  |
+| `ms-aff-29.options[2].meaning` | perawat = a carer, a nurse | perawat＝看護する人 | perawat = a person who nurses |  |
+| `ms-aff-29.options[2].why` | That is a person. | それは人です。 | That is a person. |  |
+| `ms-aff-29.options[3].meaning` | merawat = to treat | merawat＝治療する | merawat = to treat |  |
+| `ms-aff-29.options[3].why` | After mendapatkan (get) comes a noun. | mendapatkan（得る）の後は名詞です。 | After mendapatkan (get) comes a noun. |  |
+| `ms-aff-29.rule` | peN- = the person or tool (penjual). peN-an = the doing (penjualan). -an = the result or thing (jualan). ke-an = a state or matter (kesihatan). | peN-＝する人・道具（penjual）。peN-an＝すること（penjualan）。-an＝結果・物（jualan）。ke-an＝状態・事柄（kesihatan）。 | peN- = person who does, tool (penjual). peN-an = the doing (penjualan). -an = result, thing (jualan). ke-an = state, matter (kesihatan). |  |
+| `ms-aff-30.options[1].meaning` | Keselamatan = safety | Keselamatan＝安全 | Keselamatan = safety |  |
+| `ms-aff-30.options[1].why` | ke-an makes a noun from selamat (safe). | ke-an は selamat（安全な）を名詞にします。 | ke-an makes selamat (safe) a noun. |  |
+| `ms-aff-30.options[2].meaning` | Penyelamat = a rescuer | Penyelamat＝救助する人 | Penyelamat = a rescuer |  |
+| `ms-aff-30.options[2].why` | peN- is the person who saves. | peN- は助ける人です。 | peN- is the person who saves. |  |
+| `ms-aff-30.options[3].meaning` | Menyelamatkan = to rescue | Menyelamatkan＝救う | Menyelamatkan = to rescue |  |
+| `ms-aff-30.options[3].why` | The sentence is about safety, not a rescue. | 「救う」話ではなく「安全」の話です。 | It is about safety, not rescuing. |  |
+| `ms-aff-30.rule` | peN- = the person or tool (penjual). peN-an = the doing (penjualan). -an = the result or thing (jualan). ke-an = a state or matter (kesihatan). | peN-＝する人・道具（penjual）。peN-an＝すること（penjualan）。-an＝結果・物（jualan）。ke-an＝状態・事柄（kesihatan）。 | peN- = person who does, tool (penjual). peN-an = the doing (penjualan). -an = result, thing (jualan). ke-an = state, matter (kesihatan). |  |
+| `ms-aff-31.rule` | After atas (for) use a noun: perhatian, kerjasama, bantuan, sokongan. | atas（〜に対して）の後は名詞です：perhatian, kerjasama, bantuan, sokongan。 | After atas (for) comes a noun: perhatian, kerjasama, bantuan, sokongan. |  |
+| `ms-aff-32.options[1].meaning` | mematuhi = to comply with; from patuh, and the p drops | mematuhi＝守る、従う。patuh から。p は消える | mematuhi = to comply. From patuh; the p disappears |  |
+| `ms-aff-32.options[1].why` | meN- + patuh + -i = mematuhi. No kepada is needed. | meN-＋patuh＋-i＝mematuhi。kepada は不要です。 | meN- + patuh + -i = mematuhi. No kepada. |  |
+| `ms-aff-32.options[2].meaning` | mempatuhi = the p kept by mistake | mempatuhi＝p を残したまちがいの形 | mempatuhi = a wrong form that keeps the p |  |
+| `ms-aff-32.options[2].why` | p drops after mem-: pilih → memilih, patuh → mematuhi. | mem- の後の p は消えます：pilih → memilih。 | p disappears after mem-: pilih → memilih. |  |
+| `ms-aff-32.options[3].meaning` | mematuhkan = not a word in use | mematuhkan＝使われない形 | mematuhkan = a form not in use |  |
+| `ms-aff-32.options[3].why` | You go along with the rule, so -i, not -kan. | 規則に従うので、-kan ではなく -i です。 | You follow the rule, so -i, not -kan. |  |
+| `ms-aff-32.rule` | meN- changes with the first sound: me+l/r/m/n, mem+b/(p), men+d/c/j/(t), meng+vowel/g/h/(k), meny+(s). The sounds in brackets drop: tulis → menulis. | meN- は次の音で変わります。me＋l/r/m/n、mem＋b/(p)、men＋d/c/j/(t)、meng＋母音/g/h/(k)、meny＋(s)。かっこの音は消えます：tulis → menulis。 | meN- changes with the next sound. me + l/r/m/n, mem + b/(p), men + d/c/j/(t), meng + vowel/g/h/(k), meny + (s). Sounds in brackets disappear: tulis → menulis. |  |
+| `ms-aff-33.options[1].meaning` | mengenal pasti = to identify; the k drops | mengenal pasti＝特定する。k は消える | mengenal pasti = to identify. The k disappears |  |
+| `ms-aff-33.options[1].why` | kenal → mengenal. The k drops here too. | kenal → mengenal。ここでも k が消えます。 | kenal → mengenal. Here too the k disappears. |  |
+| `ms-aff-33.options[2].meaning` | berkenal pasti = not a word in use | berkenal pasti＝使われない形 | berkenal pasti = a form not in use |  |
+| `ms-aff-33.options[2].why` | It acts on something (punca), so meN-. | 目的語（punca）があるので meN- です。 | It has an object (punca), so meN-. |  |
+| `ms-aff-33.options[3].meaning` | pengenalan = an introduction; identity | pengenalan＝紹介、序論、身分 | pengenalan = introduction, identity |  |
+| `ms-aff-33.options[3].why` | After untuk you need a verb here. | ここでは untuk の後に動詞が必要です。 | Here a verb is needed after untuk. |  |
+| `ms-aff-33.rule` | meN- changes with the first sound: me+l/r/m/n, mem+b/(p), men+d/c/j/(t), meng+vowel/g/h/(k), meny+(s). The sounds in brackets drop: tulis → menulis. | meN- は次の音で変わります。me＋l/r/m/n、mem＋b/(p)、men＋d/c/j/(t)、meng＋母音/g/h/(k)、meny＋(s)。かっこの音は消えます：tulis → menulis。 | meN- changes with the next sound. me + l/r/m/n, mem + b/(p), men + d/c/j/(t), meng + vowel/g/h/(k), meny + (s). Sounds in brackets disappear: tulis → menulis. |  |
+| `ms-aff-34.rule` | Before l, r, m, n and ny the prefix is just me-: meluluskan, merancang, menaikkan. | l・r・m・n・ny の前は me- だけです：meluluskan, merancang, menaikkan。 | Before l, r, m, n, ny it is just me-: meluluskan, merancang, menaikkan. |  |
+| `ms-aff-35.options[1].meaning` | Penggabungan = the merging | Penggabungan＝合併（すること） | Penggabungan = merger (the doing) |  |
+| `ms-aff-35.options[1].why` | gabung → menggabungkan → penggabungan: an act, so it can be carried out (dilakukan). | gabung → menggabungkan → penggabungan。動作なので「行われる」（dilakukan）と言えます。 | gabung → menggabungkan → penggabungan. An act, so it can be "carried out" (dilakukan). |  |
+| `ms-aff-35.options[2].meaning` | Gabungan = a combination, an alliance | Gabungan＝組み合わせ、連合 | Gabungan = combination, alliance |  |
+| `ms-aff-35.options[2].why` | gabungan is the group that results. | gabungan はできた結果の連合です。 | gabungan is the resulting alliance. |  |
+| `ms-aff-35.options[3].meaning` | Bergabung = to join together | Bergabung＝一緒になる | Bergabung = to join together |  |
+| `ms-aff-35.options[3].why` | The sentence needs a noun as its subject. | 主語になる名詞が必要です。 | A noun is needed as the subject. |  |
+| `ms-aff-35.rule` | peN- = the person or tool (penjual). peN-an = the doing (penjualan). -an = the result or thing (jualan). ke-an = a state or matter (kesihatan). | peN-＝する人・道具（penjual）。peN-an＝すること（penjualan）。-an＝結果・物（jualan）。ke-an＝状態・事柄（kesihatan）。 | peN- = person who does, tool (penjual). peN-an = the doing (penjualan). -an = result, thing (jualan). ke-an = state, matter (kesihatan). |  |
+| `ms-aff-36.options[1].meaning` | meningkatkan = to raise (something) | meningkatkan＝〜を高める | meningkatkan = to raise ~ |  |
+| `ms-aff-36.options[1].why` | The skill goes up: something moves, so -kan. | 技能が上がるので -kan です。 | The skill goes up, so -kan. |  |
+| `ms-aff-36.options[2].meaning` | bertingkat = having floors | bertingkat＝何階もある | bertingkat = with several floors |  |
+| `ms-aff-36.options[2].why` | bangunan bertingkat is a building with several floors. | bangunan bertingkat＝何階もある建物。 | bangunan bertingkat = a building with several floors. |  |
+| `ms-aff-36.options[3].meaning` | peningkatan = an increase | peningkatan＝向上、増加 | peningkatan = improvement, increase |  |
+| `ms-aff-36.options[3].why` | After dapat comes a verb. | dapat の後は動詞です。 | After dapat comes a verb. |  |
+| `ms-aff-36.rule` | -kan: the thing moves, or you do it for or to someone (menghantarkan, membelikan). -i: the place or person stays, and the action goes there (menghadiri, menghubungi, menandatangani). | -kan は物が動く、またはだれかのためにする（menghantarkan, membelikan）。-i は場所や人が動かず、そこに動作が向かう（menghadiri, menghubungi, menandatangani）。 | -kan: the thing moves, or doing for someone (menghantarkan, membelikan). -i: the place or person does not move and the action goes toward it (menghadiri, menghubungi, menandatangani). |  |
+| `ms-aff-37.options[1].meaning` | berakhir = to end (by itself) | berakhir＝終わる | berakhir = to end (by itself) |  |
+| `ms-aff-37.options[1].why` | The meeting ends: ber-, no object. | 会議が「終わる」ので ber- です。 | The meeting "ends", so ber-. |  |
+| `ms-aff-37.options[2].meaning` | mengakhiri = to end (something) | mengakhiri＝〜を終える | mengakhiri = to end ~ |  |
+| `ms-aff-37.options[2].why` | The chair ends the meeting: Pengerusi mengakhiri mesyuarat. | Pengerusi mengakhiri mesyuarat なら正しいです。 | Pengerusi mengakhiri mesyuarat is right. |  |
+| `ms-aff-37.options[3].meaning` | terakhir = last, final | terakhir＝最後の | terakhir = last |  |
+| `ms-aff-37.options[3].why` | terakhir describes a noun: mesyuarat terakhir. | terakhir は名詞の説明です：mesyuarat terakhir。 | terakhir describes a noun: mesyuarat terakhir. |  |
+| `ms-aff-37.rule` | ber- verbs take no object: bekerja, bertemu dengan, berbincang. meN- verbs usually act on something: mengerjakan, menemui, membincangkan. | ber- の動詞は目的語を取りません：bekerja, bertemu dengan, berbincang。meN- の動詞はふつう「〜を」が続きます：mengerjakan, menemui, membincangkan。 | ber- verbs take no object: bekerja, bertemu dengan, berbincang. meN- verbs are usually followed by "~ o": mengerjakan, menemui, membincangkan. |  |
+| `ms-aff-38.options[1].meaning` | berkuat kuasa = to take effect, be in force | berkuat kuasa＝効力を持つ | berkuat kuasa = to be in force |  |
+| `ms-aff-38.options[1].why` | The agreement takes effect by itself: ber-. | 契約が「効力を持つ」ので ber-。 | The agreement "has effect", so ber-. |  |
+| `ms-aff-38.options[2].meaning` | menguatkuasakan = to enforce (a rule) | menguatkuasakan＝（規則を）施行する | menguatkuasakan = to enforce (a rule) |  |
+| `ms-aff-38.options[2].why` | It needs a doer and an object: menguatkuasakan undang-undang. | する側と目的語が必要です：menguatkuasakan undang-undang。 | It needs a doer and an object: menguatkuasakan undang-undang. |  |
+| `ms-aff-38.options[3].meaning` | penguatkuasaan = enforcement | penguatkuasaan＝施行、取り締まり | penguatkuasaan = enforcement |  |
+| `ms-aff-38.options[3].why` | After hendaklah comes a verb, not a noun. | hendaklah の後は名詞ではなく動詞です。 | After hendaklah comes a verb, not a noun. |  |
+| `ms-aff-38.rule` | Look at the spelling: berkuat kuasa (two words), but menguatkuasakan (one word, because of both affixes). | つづりに注意：berkuat kuasa（2語）、menguatkuasakan（前後に接辞がつくので1語）。 | Watch the spelling: berkuat kuasa (two words), menguatkuasakan (one word, as affixes attach on both ends). |  |
+| `ms-aff-39.options[1].meaning` | terjejas = to be affected | terjejas＝影響を受ける | terjejas = to be affected |  |
+| `ms-aff-39.options[1].why` | Nobody planned it: ter-, with oleh or akibat. | だれかの意図ではないので ter-。oleh や akibat と使います。 | Not anyone's intention, so ter-. Used with oleh or akibat. |  |
+| `ms-aff-39.options[2].meaning` | menjejaskan = to affect (something) | menjejaskan＝〜に影響を与える | menjejaskan = to affect ~ |  |
+| `ms-aff-39.options[2].why` | The flood menjejaskan the branches, not the other way round. | 洪水が支店に影響を「与える」ので、向きが逆です。 | The flood affects the branches; the direction is reversed. |  |
+| `ms-aff-39.options[3].meaning` | berjejas = not a word in use | berjejas＝使われない形 | berjejas = a form not in use |  |
+| `ms-aff-39.options[3].why` | Use terjejas or menjejaskan. | terjejas か menjejaskan です。 | Use terjejas or menjejaskan. |  |
+| `ms-aff-39.rule` | ter- shows an accident or something you did not mean: tertinggal, terlupa, tersalah. Japanese often says 〜てしまう. | ter- は、わざとではないことを表します：tertinggal, terlupa, tersalah。日本語の「〜てしまう」に近いです。 | ter- expresses something not on purpose: tertinggal, terlupa, tersalah. It is close to Japanese "~te shimau". |  |
+| `ms-aff-40.options[1].meaning` | meningkat = to rise, improve | meningkat＝上がる、向上する | meningkat = to rise, improve |  |
+| `ms-aff-40.options[1].why` | Some meN- verbs take no object: meningkat, menurun, merosot. | 目的語を取らない meN- 動詞もあります：meningkat, menurun, merosot。 | Some meN- verbs take no object: meningkat, menurun, merosot. |  |
+| `ms-aff-40.options[2].meaning` | meningkatkan = to raise (something) | meningkatkan＝〜を上げる | meningkatkan = to raise ~ |  |
+| `ms-aff-40.options[2].why` | It needs an object: meningkatkan prestasi. | 目的語が必要です：meningkatkan prestasi。 | It needs an object: meningkatkan prestasi. |  |
+| `ms-aff-40.options[3].meaning` | tertingkat = not a word in use | tertingkat＝使われない形 | tertingkat = a form not in use |  |
+| `ms-aff-40.options[3].why` | Use meningkat. bertingkat means having floors (bangunan bertingkat). | meningkat を使います。bertingkat は「階のある」という意味です。 | Use meningkat. bertingkat means "with floors". |  |
+| `ms-aff-40.rule` | meningkat = rise. meningkatkan = raise. bertingkat = with several floors. | meningkat＝上がる。meningkatkan＝上げる。bertingkat＝何階もある。 | meningkat = rise. meningkatkan = raise. bertingkat = with many floors. |  |
+| `ms-aff-41.options[1].meaning` | memperuntukkan = to allocate; memper-...-kan on untuk | memperuntukkan＝割り当てる。untuk に memper-…-kan | memperuntukkan = to allocate. untuk with memper-...-kan |  |
+| `ms-aff-41.options[1].why` | untuk + -kan keeps both k: memperuntukkan. | untuk＋-kan なので k が二つ残ります。 | untuk + -kan, so both k remain. |  |
+| `ms-aff-41.options[2].meaning` | memperuntukan = one k missing | memperuntukan＝k が一つ足りない形 | memperuntukan = a form missing one k |  |
+| `ms-aff-41.options[2].why` | The root ends in k and -kan starts with k. | 語根の終わりの k と -kan の k で kk です。 | The final k of the root and the k of -kan give kk. |  |
+| `ms-aff-41.options[3].meaning` | memperuntuki = not a word in use | memperuntuki＝使われない形 | memperuntuki = a form not in use |  |
+| `ms-aff-41.options[3].why` | Money moves to the project, so -kan. | お金が企画に動くので -kan。 | Money moves to the project, so -kan. |  |
+| `ms-aff-41.rule` | When a root ends in k, -kan makes kk: memperuntukkan, meletakkan, menunjukkan. | 語根が k で終わると、-kan で kk になります：memperuntukkan, meletakkan, menunjukkan。 | When a root ends in k, -kan makes kk: memperuntukkan, meletakkan, menunjukkan. |  |
+| `ms-aff-42.options[1].meaning` | mengatasi = to overcome; from atas + -i | mengatasi＝克服する、解決する。atas＋-i | mengatasi = to overcome. atas + -i |  |
+| `ms-aff-42.options[1].why` | You get on top of the problem: atas + -i. | 問題の「上に立つ」ので atas＋-i。 | You get "on top of" the problem, so atas + -i. |  |
+| `ms-aff-42.options[2].meaning` | mengataskan = to put higher; rare | mengataskan＝上に上げる（あまり使わない） | mengataskan = to put higher (rare) |  |
+| `ms-aff-42.options[2].why` | The problem does not go up. | 問題が上に動くのではありません。 | The problem does not move up. |  |
+| `ms-aff-42.options[3].meaning` | beratasan = not a word in use | beratasan＝使われない形 | beratasan = a form not in use |  |
+| `ms-aff-42.options[3].why` | Use mengatasi masalah. | mengatasi masalah と言います。 | Say mengatasi masalah. |  |
+| `ms-aff-42.rule` | -kan: the thing moves, or you do it for or to someone (menghantarkan, membelikan). -i: the place or person stays, and the action goes there (menghadiri, menghubungi, menandatangani). | -kan は物が動く、またはだれかのためにする（menghantarkan, membelikan）。-i は場所や人が動かず、そこに動作が向かう（menghadiri, menghubungi, menandatangani）。 | -kan: the thing moves, or doing for someone (menghantarkan, membelikan). -i: the place or person does not move and the action goes toward it (menghadiri, menghubungi, menandatangani). |  |
+| `ms-aff-43.rule` | mempertimbangkan = to consider carefully. The memper-...-kan pair is common in formal Malay: memperkenalkan, mempersembahkan. | mempertimbangkan＝よく検討する。memper-…-kan は改まったマレー語でよく使います：memperkenalkan, mempersembahkan。 | mempertimbangkan = to consider carefully. memper-...-kan is common in formal Malay: memperkenalkan, mempersembahkan. |  |
+| `ms-aff-44.options[1].meaning` | Pembuangan = the disposing of something | Pembuangan＝廃棄（すること） | Pembuangan = disposal (the doing) |  |
+| `ms-aff-44.options[1].why` | buang → membuang → pembuangan: the action as a noun. | buang → membuang → pembuangan：動作を名詞にしたもの。 | buang → membuang → pembuangan: the action as a noun. |  |
+| `ms-aff-44.options[2].meaning` | Buangan = waste; what is thrown away | Buangan＝捨てられた物、廃棄物 | Buangan = waste, what is thrown away |  |
+| `ms-aff-44.options[2].why` | -an is the thing. A thing cannot be carried out (dilakukan). | -an は物です。物を「行う」（dilakukan）ことはできません。 | -an is a thing. A thing cannot be "carried out". |  |
+| `ms-aff-44.options[3].meaning` | Pembuang = a person or tool that throws away | Pembuang＝捨てる人・道具 | Pembuang = a person or tool that discards |  |
+| `ms-aff-44.options[3].why` | peN- is the doer. | peN- はする人や道具です。 | peN- is the doer or tool. |  |
+| `ms-aff-44.rule` | peN- = the person or tool (penjual). peN-an = the doing (penjualan). -an = the result or thing (jualan). ke-an = a state or matter (kesihatan). | peN-＝する人・道具（penjual）。peN-an＝すること（penjualan）。-an＝結果・物（jualan）。ke-an＝状態・事柄（kesihatan）。 | peN- = person who does, tool (penjual). peN-an = the doing (penjualan). -an = result, thing (jualan). ke-an = state, matter (kesihatan). |  |
+| `ms-aff-45.options[1].meaning` | Keputusan = the decision, the result | Keputusan＝決定、結果 | Keputusan = decision, result |  |
+| `ms-aff-45.options[1].why` | ke-an: putus → keputusan. | ke-an：putus → keputusan。 | ke-an: putus → keputusan. |  |
+| `ms-aff-45.options[2].meaning` | Putusan = Indonesian for a court ruling; not used so in Malaysia | Putusan＝インドネシア語で判決。マレーシアでは使わない | Putusan = Indonesian for a court ruling. Not used in Malaysia |  |
+| `ms-aff-45.options[2].why` | In Malaysia the word is keputusan. | マレーシアでは keputusan です。 | In Malaysia it is keputusan. |  |
+| `ms-aff-45.options[3].meaning` | Pemutus = something that breaks (a circuit) | Pemutus＝（回路などを）切る物 | Pemutus = a thing that cuts (a circuit) |  |
+| `ms-aff-45.options[3].why` | pemutus litar is a circuit breaker. | pemutus litar はブレーカーです。 | pemutus litar is a circuit breaker. |  |
+| `ms-aff-45.rule` | peN- = the person or tool (penjual). peN-an = the doing (penjualan). -an = the result or thing (jualan). ke-an = a state or matter (kesihatan). | peN-＝する人・道具（penjual）。peN-an＝すること（penjualan）。-an＝結果・物（jualan）。ke-an＝状態・事柄（kesihatan）。 | peN- = person who does, tool (penjual). peN-an = the doing (penjualan). -an = result, thing (jualan). ke-an = state, matter (kesihatan). |  |
+| `ms-aff-46.rule` | kehadiran = presence, attendance. A noun with ke-an often opens a formal sentence, where Japanese uses a verb. | kehadiran＝出席。改まった文では、日本語なら動詞で言うところを ke-an の名詞で始めることが多いです。 | kehadiran = attendance. Formal sentences often start with a ke-an noun where Japanese would use a verb. |  |
+
 ## focus (ms): ms-aspect
 
 | Key | English | 日本語 | JA → EN | Bahasa Melayu |
@@ -8256,6 +8574,527 @@ content/focus/targets/ms/. Drafts for native review.
 | `close.options[3].meaning` | BERKHIDMAT UNTUK NEGARA = serving the nation; the civil-service motto, out of place in a company letter. | BERKHIDMAT UNTUK NEGARA ＝ 国のために奉仕する。公務員の標語で、民間企業の手紙には場違い。 | BERKHIDMAT UNTUK NEGARA = serving the nation. A civil-service motto; out of place in a company letter. |  |
 | `close.options[3].why` | Formal is right, but this motto belongs only to government letters. | 改まった調子は正しいですが、この標語は政府の手紙だけのものです。 | Formality is right, but this motto belongs only to government letters. |  |
 | `ms-update.write.task` | Write the request in your own words: ask Encik Kamal to approve the new go-live date (15 February) by 23 December. | 依頼の部分を自分のことばで書きましょう。新しい稼働日（2月15日）を12月23日までに承認してほしいと Kamal さんに頼みます。 | Let's write the request part in your own words. Ask Kamal-san to approve the new go-live date (15 February) by 23 December. |  |
+
+## focus (ms): ms-linkers
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ms-linkers.title` | Joining ideas: yang, bahawa, walaupun | 文をつなぐ：yang・bahawa・walaupun | Joining sentences: yang, bahawa, walaupun | Menyambung idea: yang, bahawa, walaupun |
+| `ms-linkers.summary` | yang and bahawa, reasons and results, even though and so that, and time words. In Japanese the joining word comes last. In Malay it comes first. | yang と bahawa、理由と結果、「〜けれど」「〜ように」、時の言葉。日本語ではつなぐ言葉が後ろに来ますが、マレー語では前に来ます。 | yang and bahawa, reason and result, "although", "so that", words of time. In Japanese the linking word comes after; in Malay it comes in front. | yang dan bahawa, sebab dan akibat, walaupun dan supaya, serta kata masa. Dalam bahasa Jepun kata hubung di belakang, dalam bahasa Melayu di hadapan. |
+| `ms-linkers.topics.yang` | yang and bahawa | yang と bahawa | yang and bahawa | yang dan bahawa |
+| `ms-linkers.topics.reason` | Reason, result, purpose | 理由・結果・目的 | Reason, result, purpose | Sebab, akibat, tujuan |
+| `ms-linkers.topics.contrast` | Contrast: tetapi, walaupun, manakala | 逆のこと・比べること：tetapi・walaupun・manakala | Contrast and comparison: tetapi, walaupun, manakala | Pertentangan: tetapi, walaupun, manakala |
+| `ms-linkers.topics.time_if` | When, while, if | 〜とき・〜ながら・〜たら | When, while, if | Apabila, semasa, jika |
+| `ms-lin-01.options[1].meaning` | yang = who, that; joins the description to the noun | yang＝名詞に説明をつなぐ言葉 | yang = the word joining a description to a noun |  |
+| `ms-lin-01.options[1].why` | lelaki yang memakai baju biru = 青い服を着ている男の人. | lelaki yang memakai baju biru＝青い服を着ている男の人。 | lelaki yang memakai baju biru = the man wearing blue. |  |
+| `ms-lin-01.options[2].meaning` | bahawa = that, before a whole sentence | bahawa＝〜ということ（文の前） | bahawa = that (before a sentence) |  |
+| `ms-lin-01.options[2].why` | bahawa follows say, think and know, not a noun like lelaki. | bahawa は「言う・思う」などの後に使い、lelaki のような名詞にはつきません。 | bahawa is used after say, think, not after nouns such as lelaki. |  |
+| `ms-lin-01.options[3].meaning` | siapa = who? (a question) | siapa＝だれ（質問） | siapa = who (question) |  |
+| `ms-lin-01.options[3].why` | English uses "who" for both. Malay uses siapa only to ask. | siapa は質問だけに使います。 | siapa is used only for questions. |  |
+| `ms-lin-01.rule` | The noun comes first, then yang + the description: buku yang saya beli. Japanese is the other way round: 私が買った本. | 名詞が先で、その後に yang＋説明：buku yang saya beli。日本語（私が買った本）と逆の順です。 | The noun first, then yang + description: buku yang saya beli. The opposite of Japanese order (the book I bought). |  |
+| `ms-lin-02.options[1].meaning` | yang ringan = a light one; yang can come before an adjective | yang ringan＝軽いもの | yang ringan = a light one |  |
+| `ms-lin-02.options[1].why` | beg yang ringan: the noun first, then the description. | beg yang ringan：名詞が先、説明が後です。 | beg yang ringan: noun first, description after. |  |
+| `ms-lin-02.options[2].meaning` | ringan yang = the Japanese order | ringan yang＝日本語の順番 | ringan yang = the Japanese order |  |
+| `ms-lin-02.options[2].why` | Japanese puts 軽い before かばん. Malay puts it after. | 日本語は「軽い」が先ですが、マレー語は後です。 | In Japanese "light" is first, in Malay it is after. |  |
+| `ms-lin-02.options[3].meaning` | ringannya = its lightness; "how light!" | ringannya＝その軽さ、「なんて軽い」 | ringannya = its lightness, "how light" |  |
+| `ms-lin-02.options[3].why` | It is a noun or an exclamation. It does not describe beg. | 名詞か感嘆の言葉で、beg の説明にはなりません。 | A noun or exclamation, not a description of beg. |  |
+| `ms-lin-02.rule` | The noun comes first, then yang + the description: buku yang saya beli. Japanese is the other way round: 私が買った本. | 名詞が先で、その後に yang＋説明：buku yang saya beli。日本語（私が買った本）と逆の順です。 | The noun first, then yang + description: buku yang saya beli. The opposite of Japanese order (the book I bought). |  |
+| `ms-lin-03.options[1].meaning` | Restoran yang kami pergi = the restaurant we went to | Restoran yang kami pergi＝私たちが行ったレストラン | Restoran yang kami pergi = the restaurant we went to |  |
+| `ms-lin-03.options[1].why` | Noun first: restoran + yang + kami pergi. | 名詞が先：restoran＋yang＋kami pergi。 | Noun first: restoran + yang + kami pergi. |  |
+| `ms-lin-03.options[2].meaning` | Yang kami pergi restoran = the noun at the end | Yang kami pergi restoran＝名詞が最後に来た形 | Yang kami pergi restoran = the noun has come last |  |
+| `ms-lin-03.options[2].why` | That is the Japanese order. | それは日本語の順番です。 | That is Japanese order. |  |
+| `ms-lin-03.options[3].meaning` | Restoran bahawa kami pergi = bahawa after a noun | Restoran bahawa kami pergi＝名詞の後に bahawa を使った形 | Restoran bahawa kami pergi = bahawa used after a noun |  |
+| `ms-lin-03.options[3].why` | Describing a noun takes yang. | 名詞の説明は yang です。 | Describing a noun takes yang. |  |
+| `ms-lin-03.rule` | The noun comes first, then yang + the description: buku yang saya beli. Japanese is the other way round: 私が買った本. | 名詞が先で、その後に yang＋説明：buku yang saya beli。日本語（私が買った本）と逆の順です。 | The noun first, then yang + description: buku yang saya beli. The opposite of Japanese order (the book I bought). |  |
+| `ms-lin-04.rule` | The noun comes first, then yang + the description: buku yang saya beli. Japanese is the other way round: 私が買った本. | 名詞が先で、その後に yang＋説明：buku yang saya beli。日本語（私が買った本）と逆の順です。 | The noun first, then yang + description: buku yang saya beli. The opposite of Japanese order (the book I bought). |  |
+| `ms-lin-05.options[1].meaning` | kerana = because; the reason follows | kerana＝〜から、〜ので。後に理由が来る | kerana = because. The reason follows |  |
+| `ms-lin-05.options[1].why` | kerana + jalan sesak. 渋滞だった「から」. | kerana の後に理由（jalan sesak）を言います。 | After kerana, say the reason (jalan sesak). |  |
+| `ms-lin-05.options[2].meaning` | jadi = so; the result follows | jadi＝だから。後に結果が来る | jadi = so. The result follows |  |
+| `ms-lin-05.options[2].why` | Jalan sesak, jadi saya lambat: the other way round. | Jalan sesak, jadi saya lambat なら正しい順です。 | Jalan sesak, jadi saya lambat would be the right order. |  |
+| `ms-lin-05.options[3].meaning` | supaya = so that | supaya＝〜するように | supaya = so that |  |
+| `ms-lin-05.options[3].why` | You were not late in order to have a traffic jam. | 渋滞になるように遅れたのではありません。 | You were not late so that there would be a jam. |  |
+| `ms-lin-05.rule` | kerana + the reason. jadi, oleh itu + the result. The linking word stands in front of its part, unlike から and ので. | kerana＋理由。jadi・oleh itu＋結果。「から・ので」と違い、つなぐ言葉は前に来ます。 | kerana + reason. jadi, oleh itu + result. Unlike "kara, node", the linking word comes in front. |  |
+| `ms-lin-06.options[1].meaning` | untuk = in order to; the same person does both | untuk＝〜ために。同じ人がする | untuk = in order to. Same person |  |
+| `ms-lin-06.options[1].why` | I study, and I speak: untuk. | 勉強するのも話すのも私なので untuk です。 | I both study and speak, so untuk. |  |
+| `ms-lin-06.options[2].meaning` | kerana = because; a reason, not an aim | kerana＝〜から。目的ではなく理由 | kerana = because. A reason, not an aim |  |
+| `ms-lin-06.options[2].why` | kerana needs a full reason: kerana saya mahu bercakap .... | kerana なら kerana saya mahu bercakap … と文にします。 | With kerana, make a sentence: kerana saya mahu bercakap .... |  |
+| `ms-lin-06.options[3].meaning` | jadi = so, therefore | jadi＝だから | jadi = so |  |
+| `ms-lin-06.options[3].why` | jadi gives a result, not an aim. | jadi は目的ではなく結果です。 | jadi gives a result, not an aim. |  |
+| `ms-lin-06.rule` | untuk + verb: the same person does both. supaya or agar + sentence: so that someone or something else can. | untuk＋動詞：同じ人がするとき（〜ために）。supaya・agar＋文：ほかの人や物がそうなるように（〜ように）。 | untuk + verb: when the same person does it (in order to). supaya, agar + sentence: so that others become so. |  |
+| `ms-lin-07.options[1].meaning` | jadi = so | jadi＝だから、それで | jadi = so |  |
+| `ms-lin-07.options[1].why` | Rain first, then the result. | 雨が原因で、後が結果です。 | Rain is the cause and what follows is the result. |  |
+| `ms-lin-07.options[2].meaning` | kerana = because | kerana＝〜から | kerana = because |  |
+| `ms-lin-07.options[2].why` | That would make the cancelled trip the cause of the rain. | 行かなかったことが雨の原因になってしまいます。 | Not going would become the cause of the rain. |  |
+| `ms-lin-07.options[3].meaning` | untuk = in order to | untuk＝〜ために | untuk = in order to |  |
+| `ms-lin-07.options[3].why` | The rain has no aim. | 雨に目的はありません。 | The rain has no aim. |  |
+| `ms-lin-07.rule` | kerana + the reason. jadi, oleh itu + the result. The linking word stands in front of its part, unlike から and ので. | kerana＋理由。jadi・oleh itu＋結果。「から・ので」と違い、つなぐ言葉は前に来ます。 | kerana + reason. jadi, oleh itu + result. Unlike "kara, node", the linking word comes in front. |  |
+| `ms-lin-08.rule` | untuk + verb: the same person does both. supaya or agar + sentence: so that someone or something else can. | untuk＋動詞：同じ人がするとき（〜ために）。supaya・agar＋文：ほかの人や物がそうなるように（〜ように）。 | untuk + verb: when the same person does it (in order to). supaya, agar + sentence: so that others become so. |  |
+| `ms-lin-09.options[1].meaning` | tetapi = but | tetapi＝しかし、〜が | tetapi = but |  |
+| `ms-lin-09.options[1].why` | Small, but well stocked: two facts that pull apart. | 小さい「が」品物は多い。反対のことをつなぎます。 | Small "but" many goods. Joins opposites. |  |
+| `ms-lin-09.options[2].meaning` | walaupun = even though; the surprising fact follows | walaupun＝〜けれども。後に意外な事実が来る | walaupun = although. The surprising fact follows |  |
+| `ms-lin-09.options[2].why` | Turn it round: Walaupun kedai itu kecil, barangnya banyak. | Walaupun kedai itu kecil, barangnya banyak なら正しいです。 | Walaupun kedai itu kecil, barangnya banyak is right. |  |
+| `ms-lin-09.options[3].meaning` | jadi = so | jadi＝だから | jadi = so |  |
+| `ms-lin-09.options[3].why` | Being small is not the reason for having many goods. | 小さいことは品物が多い理由になりません。 | Being small is not a reason for many goods. |  |
+| `ms-lin-09.rule` | tetapi (tapi in speech) stands before the second fact. walaupun stands before the first one. | tetapi（会話では tapi）は後の事実の前に、walaupun は先の事実の前に置きます。 | tetapi (tapi in speech) goes before the second fact, walaupun before the first. |  |
+| `ms-lin-10.rule` | walaupun or meskipun opens the sentence, and you do not add tetapi in the second half. | walaupun・meskipun で始めたら、後半に tetapi はつけません。 | If you start with walaupun or meskipun, do not add tetapi in the second half. |  |
+| `ms-lin-11.options[1].meaning` | Apabila = when (it happens) | Apabila＝〜したら、〜とき | Apabila = when |  |
+| `ms-lin-11.options[1].why` | You are sure he will arrive, so "when". | 着くことは決まっているので apabila です。 | It is certain he will arrive, so apabila. |  |
+| `ms-lin-11.options[2].meaning` | Sambil = while doing (two things at once) | Sambil＝〜しながら | Sambil = while doing |  |
+| `ms-lin-11.options[2].why` | Arriving and phoning are not done together. | 着くことと電話を同時にするのではありません。 | You do not arrive and phone at the same time. |  |
+| `ms-lin-11.options[3].meaning` | Selagi = as long as | Selagi＝〜する限り | Selagi = as long as |  |
+| `ms-lin-11.options[3].why` | selagi is for something that goes on. | selagi は続いていることに使います。 | selagi is for something continuing. |  |
+| `ms-lin-11.rule` | apabila or bila: when it happens. semasa or ketika: during. sambil: while doing two things yourself. jika or kalau: if. | apabila・bila＝〜したら・〜するとき。semasa・ketika＝〜の間。sambil＝〜しながら。jika・kalau＝もし〜なら。 | apabila, bila = when. semasa, ketika = during. sambil = while doing. jika, kalau = if. |  |
+| `ms-lin-12.options[1].meaning` | sambil = while (I do two things) | sambil＝〜しながら | sambil = while (doing two things) |  |
+| `ms-lin-12.options[1].why` | 聞きながら料理する: one person, two things at once. | 一人が同時に二つのことをします。 | One person does two things at the same time. |  |
+| `ms-lin-12.options[2].meaning` | sejak = since | sejak＝〜てから、〜以来 | sejak = since |  |
+| `ms-lin-12.options[2].why` | sejak needs a starting point in the past. | sejak には過去の始まりの時が必要です。 | sejak needs a past starting point. |  |
+| `ms-lin-12.options[3].meaning` | sebelum = before | sebelum＝〜する前に | sebelum = before |  |
+| `ms-lin-12.options[3].why` | You listen while you cook, not before. | 料理の前ではなく、同時です。 | It is at the same time, not before. |  |
+| `ms-lin-12.rule` | apabila or bila: when it happens. semasa or ketika: during. sambil: while doing two things yourself. jika or kalau: if. | apabila・bila＝〜したら・〜するとき。semasa・ketika＝〜の間。sambil＝〜しながら。jika・kalau＝もし〜なら。 | apabila, bila = when. semasa, ketika = during. sambil = while doing. jika, kalau = if. |  |
+| `ms-lin-13.rule` | apabila or bila: when it happens. semasa or ketika: during. sambil: while doing two things yourself. jika or kalau: if. | apabila・bila＝〜したら・〜するとき。semasa・ketika＝〜の間。sambil＝〜しながら。jika・kalau＝もし〜なら。 | apabila, bila = when. semasa, ketika = during. sambil = while doing. jika, kalau = if. |  |
+| `ms-lin-14.options[1].meaning` | bahawa = that; opens what was said | bahawa＝〜と（言った内容の前） | bahawa = that (before what was said) |  |
+| `ms-lin-14.options[1].why` | 「サンプルがまだ届いていない」と = bahawa sampel itu belum sampai. | 「〜と」が前に来ると考えます。 | Think of "to" coming in front. |  |
+| `ms-lin-14.options[2].meaning` | yang = who, that; describes a noun | yang＝名詞を説明する | yang = describes a noun |  |
+| `ms-lin-14.options[2].why` | There is no noun before it to describe. | 説明する名詞が前にありません。 | There is no noun in front to describe. |  |
+| `ms-lin-14.options[3].meaning` | supaya = so that, asking someone to | supaya＝〜するように（頼む） | supaya = so that (request) |  |
+| `ms-lin-14.options[3].why` | berkata supaya would give an order. | 命令や依頼になってしまいます。 | It becomes an order or request. |  |
+| `ms-lin-14.rule` | bahawa = that, before a whole sentence after say, think, know, hope. In speech it is often left out. | bahawa＝「〜と・〜ということ」。言う・思う・知るなどの後、文の前に置きます。会話ではよく省きます。 | bahawa = "that". Placed before a sentence after say, think, know. Often omitted in speech. |  |
+| `ms-lin-15.options[1].meaning` | yang = that; describes perkara | yang＝perkara を説明する | yang = describes perkara |  |
+| `ms-lin-15.options[1].why` | perkara yang perlu kita putuskan = 決めなければならないこと. | 決めなければならないこと。 | The thing we must decide. |  |
+| `ms-lin-15.options[2].meaning` | di mana = where; often overused from English | di mana＝どこ。英語の where / which の影響で使いすぎやすい | di mana = where. Easily overused from English influence |  |
+| `ms-lin-15.options[2].why` | perkara is not a place. Even for places, careful Malay prefers yang or tempat. | perkara は場所ではありません。 | perkara is not a place. |  |
+| `ms-lin-15.options[3].meaning` | bahawa = that, before a full sentence | bahawa＝〜ということ（文の前） | bahawa = that (before a sentence) |  |
+| `ms-lin-15.options[3].why` | What follows describes perkara, so yang. | 後の部分は perkara の説明なので yang です。 | What follows describes perkara, so yang. |  |
+| `ms-lin-15.rule` | The noun comes first, then yang + the description: buku yang saya beli. Japanese is the other way round: 私が買った本. | 名詞が先で、その後に yang＋説明：buku yang saya beli。日本語（私が買った本）と逆の順です。 | The noun first, then yang + description: buku yang saya beli. The opposite of Japanese order (the book I bought). |  |
+| `ms-lin-16.options[1].meaning` | agar = that, so that; after hoping or asking | agar＝〜するように、〜ことを（願う） | agar = that (wish) |  |
+| `ms-lin-16.options[1].why` | berharap agar or berharap supaya = 〜ことを願う. | berharap agar・berharap supaya＝〜ことを願う。 | berharap agar, berharap supaya = hope that. |  |
+| `ms-lin-16.options[2].meaning` | kerana = because | kerana＝〜から | kerana = because |  |
+| `ms-lin-16.options[2].why` | This gives a reason for hoping, not the hope. | 願いの内容ではなく理由になります。 | It becomes a reason, not the content of the wish. |  |
+| `ms-lin-16.options[3].meaning` | siapa = who? | siapa＝だれ | siapa = who |  |
+| `ms-lin-16.options[3].why` | Nothing is being asked. | 質問ではありません。 | It is not a question. |  |
+| `ms-lin-16.rule` | After berharap, meminta and mencadangkan use agar or supaya. After berkata, tahu and percaya use bahawa. | berharap・meminta・mencadangkan の後は agar か supaya。berkata・tahu・percaya の後は bahawa。 | After berharap, meminta, mencadangkan use agar or supaya. After berkata, tahu, percaya use bahawa. |  |
+| `ms-lin-17.rule` | bahawa = that, before a whole sentence after say, think, know, hope. In speech it is often left out. | bahawa＝「〜と・〜ということ」。言う・思う・知るなどの後、文の前に置きます。会話ではよく省きます。 | bahawa = "that". Placed before a sentence after say, think, know. Often omitted in speech. |  |
+| `ms-lin-18.options[1].meaning` | Oleh itu = therefore; opens a new sentence | Oleh itu＝そのため、したがって（文の初め） | Oleh itu = therefore (start of sentence) |  |
+| `ms-lin-18.options[1].why` | Cause in one sentence, result in the next: Oleh itu. | 前の文が原因、次の文が結果です。 | The first sentence is the cause, the next the result. |  |
+| `ms-lin-18.options[2].meaning` | Oleh kerana = because; the reason must follow | Oleh kerana＝〜ので。後に理由が来る | Oleh kerana = because. The reason follows |  |
+| `ms-lin-18.options[2].why` | The reason has already been said. | 理由はもう言ってあります。 | The reason has already been stated. |  |
+| `ms-lin-18.options[3].meaning` | Oleh = by | Oleh＝〜によって | Oleh = by |  |
+| `ms-lin-18.options[3].why` | On its own it only marks the doer of a passive. | それだけでは受け身のする人を示します。 | Alone it marks the doer of a passive. |  |
+| `ms-lin-18.rule` | Oleh kerana + reason, .... / Reason. Oleh itu, + result. Do not mix the two. | Oleh kerana＋理由, …。／理由。Oleh itu,＋結果。混ぜないようにしましょう。 | Oleh kerana + reason, .... / Reason. Oleh itu, + result. Do not mix them. |  |
+| `ms-lin-19.options[1].meaning` | supaya = so that | supaya＝〜するように、〜できるように | supaya = so that |  |
+| `ms-lin-19.options[1].why` | Other people will see it, so supaya + sentence. | 見るのはほかの人なので supaya＋文です。 | Others will see it, so supaya + sentence. |  |
+| `ms-lin-19.options[2].meaning` | untuk = in order to; straight before a verb | untuk＝〜ために。すぐ後に動詞が来る | untuk = in order to. A verb follows directly |  |
+| `ms-lin-19.options[2].why` | untuk is followed by a verb, not by semua orang dapat .... | untuk の後は動詞で、semua orang dapat … のような文は来ません。 | A verb follows untuk, not a sentence like semua orang dapat .... |  |
+| `ms-lin-19.options[3].meaning` | sehingga = until, to the point that | sehingga＝〜まで、〜ほど | sehingga = until, to the extent that |  |
+| `ms-lin-19.options[3].why` | sehingga tells how far something went. | sehingga は程度や期限を表します。 | sehingga expresses degree or limit. |  |
+| `ms-lin-19.rule` | untuk + verb: the same person does both. supaya or agar + sentence: so that someone or something else can. | untuk＋動詞：同じ人がするとき（〜ために）。supaya・agar＋文：ほかの人や物がそうなるように（〜ように）。 | untuk + verb: when the same person does it (in order to). supaya, agar + sentence: so that others become so. |  |
+| `ms-lin-20.options[1].meaning` | Disebabkan = because of, due to | Disebabkan＝〜のため（原因） | Disebabkan = due to |  |
+| `ms-lin-20.options[1].why` | Before a noun phrase in writing: disebabkan or kerana. | 書き言葉で名詞の前には disebabkan（または kerana）を使います。 | In writing before a noun, use disebabkan (or kerana). |  |
+| `ms-lin-20.options[2].meaning` | Menyebabkan = to cause (something) | Menyebabkan＝〜を引き起こす | Menyebabkan = to cause ~ |  |
+| `ms-lin-20.options[2].why` | The meeting is the cause, not the result. | 会議は原因で、結果ではありません。 | The meeting is the cause, not the result. |  |
+| `ms-lin-20.options[3].meaning` | Bersebab = having a reason | Bersebab＝理由がある | Bersebab = having a reason |  |
+| `ms-lin-20.options[3].why` | It describes something, and does not join two parts. | 説明の言葉で、文をつなぎません。 | It is descriptive and does not join sentences. |  |
+| `ms-lin-20.rule` | In speech sebab is fine for "because". In writing use kerana, oleh sebab or disebabkan. | 会話では sebab で大丈夫です。書き言葉では kerana・oleh sebab・disebabkan を使います。 | In speech sebab is fine. In writing use kerana, oleh sebab, disebabkan. |  |
+| `ms-lin-21.rule` | kerana + the reason. jadi, oleh itu + the result. The linking word stands in front of its part, unlike から and ので. | kerana＋理由。jadi・oleh itu＋結果。「から・ので」と違い、つなぐ言葉は前に来ます。 | kerana + reason. jadi, oleh itu + result. Unlike "kara, node", the linking word comes in front. |  |
+| `ms-lin-22.options[1].meaning` | manakala = while, whereas | manakala＝一方で | manakala = whereas |  |
+| `ms-lin-22.options[1].why` | Two facts side by side, with no surprise. | 二つの事実を並べて比べます。 | Compares two facts side by side. |  |
+| `ms-lin-22.options[2].meaning` | walaupun = even though | walaupun＝〜けれども | walaupun = although |  |
+| `ms-lin-22.options[2].why` | There is nothing surprising here. | 意外なことを言っているのではありません。 | Nothing surprising is said. |  |
+| `ms-lin-22.options[3].meaning` | sambil = while (one person doing two things) | sambil＝〜しながら（一人が二つのことをする） | sambil = while (one person doing two things) |  |
+| `ms-lin-22.options[3].why` | Two offices do two things. | 二つの事務所の話です。 | It is about two offices. |  |
+| `ms-lin-22.rule` | manakala, sedangkan = 一方で (comparing). sedangkan can also carry surprise. sambil = 〜ながら (same person). | manakala・sedangkan＝一方で（比べる）。sedangkan には「〜のに」の気持ちもあります。sambil＝〜ながら（同じ人）。 | manakala, sedangkan = on the other hand (comparing). sedangkan also has a "despite" feeling. sambil = while (same person). |  |
+| `ms-lin-23.options[1].meaning` | jualan = sales; no tetapi is needed | jualan＝売り上げ。tetapi はいらない | jualan = sales. No tetapi needed |  |
+| `ms-lin-23.options[1].why` | walaupun already carries the "but". | walaupun だけで「〜けれども」になります。 | walaupun alone gives "although". |  |
+| `ms-lin-23.options[2].meaning` | namun jualan = however, sales | namun jualan＝しかし売り上げは | namun jualan = however, sales |  |
+| `ms-lin-23.options[2].why` | namun repeats the contrast, like tetapi. | namun も tetapi と同じで、二重になります。 | namun, like tetapi, doubles it. |  |
+| `ms-lin-23.options[3].meaning` | jadi jualan = so sales | jadi jualan＝だから売り上げは | jadi jualan = so sales |  |
+| `ms-lin-23.options[3].why` | Higher prices do not lead to higher sales here. | 結果ではなく、意外なことを言っています。 | It is a surprise, not a result. |  |
+| `ms-lin-23.rule` | walaupun or meskipun opens the sentence, and you do not add tetapi in the second half. | walaupun・meskipun で始めたら、後半に tetapi はつけません。 | If you start with walaupun or meskipun, do not add tetapi in the second half. |  |
+| `ms-lin-24.rule` | namun = however. A little more formal than tetapi, and it often opens a new sentence: Namun, .... | namun＝しかし。tetapi より少し改まっていて、文の初めにもよく使います：Namun, …。 | namun = however. A bit more formal than tetapi, and often used at the start of a sentence: Namun, .... |  |
+| `ms-lin-25.options[1].meaning` | semasa = while, during | semasa＝〜している間に、〜中に | semasa = while, during |  |
+| `ms-lin-25.options[1].why` | Something happened in the middle of something longer. | 続いている動作の途中に起きたことです。 | It happened in the middle of an ongoing action. |  |
+| `ms-lin-25.options[2].meaning` | sambil = while (one person, two actions) | sambil＝〜しながら（同じ人の二つの動作） | sambil = while (two actions of one person) |  |
+| `ms-lin-25.options[2].why` | An accident is not something you do while lifting. | 事故は「しながら」することではありません。 | An accident is not something you do "while". |  |
+| `ms-lin-25.options[3].meaning` | selepas = after | selepas＝〜した後で | selepas = after |  |
+| `ms-lin-25.options[3].why` | sedang shows the lifting was still going on. | sedang があるので、まだ途中です。 | With sedang, it was still in progress. |  |
+| `ms-lin-25.rule` | apabila or bila: when it happens. semasa or ketika: during. sambil: while doing two things yourself. jika or kalau: if. | apabila・bila＝〜したら・〜するとき。semasa・ketika＝〜の間。sambil＝〜しながら。jika・kalau＝もし〜なら。 | apabila, bila = when. semasa, ketika = during. sambil = while doing. jika, kalau = if. |  |
+| `ms-lin-26.options[1].meaning` | Sekiranya = if, in case; polite | Sekiranya＝もし〜でしたら（丁寧） | Sekiranya = if (polite) |  |
+| `ms-lin-26.options[1].why` | You do not know yet whether the client agrees. | お客様が賛成するかまだ分かりません。 | You do not yet know if the client agrees. |  |
+| `ms-lin-26.options[2].meaning` | Semasa = during, while | Semasa＝〜の間 | Semasa = during |  |
+| `ms-lin-26.options[2].why` | Agreeing is not a long activity. | 賛成は続く動作ではありません。 | Agreeing is not a continuing action. |  |
+| `ms-lin-26.options[3].meaning` | Sejak = since | Sejak＝〜てから、〜以来 | Sejak = since |  |
+| `ms-lin-26.options[3].why` | sejak looks back to a starting point in the past. | sejak は過去の始まりを表します。 | sejak expresses a past starting point. |  |
+| `ms-lin-26.rule` | kalau (speech), jika (neutral), sekiranya and andai kata (polite, less certain). | kalau（会話）、jika（ふつう）、sekiranya・andai kata（丁寧で、仮定の気持ちが強い）。 | kalau (speech), jika (neutral), sekiranya, andai kata (polite, more hypothetical). |  |
+| `ms-lin-27.options[1].meaning` | sama ada = whether | sama ada＝〜かどうか | sama ada = whether |  |
+| `ms-lin-27.options[1].why` | 〜かどうか = sama ada (... atau tidak). | 「〜かどうか」は sama ada（… atau tidak）です。 | "Whether" is sama ada (... atau tidak). |  |
+| `ms-lin-27.options[2].meaning` | walaupun = even though | walaupun＝〜けれども | walaupun = although |  |
+| `ms-lin-27.options[2].why` | You are unsure. You are not surprised. | 迷っているだけで、逆のことではありません。 | You are unsure; it is not a contrast. |  |
+| `ms-lin-27.options[3].meaning` | supaya = so that | supaya＝〜するように | supaya = so that |  |
+| `ms-lin-27.options[3].why` | Being unsure has no aim. | 目的の話ではありません。 | It is not about a purpose. |  |
+| `ms-lin-27.rule` | sama ada = whether. kalau and jika = if (a condition). English "if" covers both, so take care. | sama ada＝〜かどうか。kalau・jika＝もし〜なら。英語の if は両方に使うので注意しましょう。 | sama ada = whether. kalau, jika = if. English "if" covers both, so be careful. |  |
+| `ms-lin-28.rule` | sebelum = before, selepas or setelah = after, semasa = during. They come in front of the action. | sebelum＝〜する前に、selepas・setelah＝〜した後で、semasa＝〜の間に。動作の前に置きます。 | sebelum = before, selepas, setelah = after, semasa = during. Placed before the action. |  |
+| `ms-lin-29.options[1].meaning` | yang = that; describes faktor | yang＝faktor を説明する | yang = describes faktor |  |
+| `ms-lin-29.options[1].why` | faktor yang menyumbang kepada ... = 〜の一因となった要素. | faktor yang menyumbang kepada …＝〜の一因となったもの。 | faktor yang menyumbang kepada ... = a factor that contributed. |  |
+| `ms-lin-29.options[2].meaning` | di mana = where; a calque from English in this use | di mana＝どこ。この使い方は英語の直訳 | di mana = where. This use is a literal translation from English |  |
+| `ms-lin-29.options[2].why` | Avoid di mana for "which" in careful writing. | 正しい文では「〜するところの」の意味で di mana を使いません。 | In careful writing do not use di mana for "which". |  |
+| `ms-lin-29.options[3].meaning` | untuk = for, in order to | untuk＝〜ために | untuk = in order to |  |
+| `ms-lin-29.options[3].why` | The factor did not aim to contribute. | 目的ではありません。 | It is not a purpose. |  |
+| `ms-lin-29.rule` | The noun comes first, then yang + the description: buku yang saya beli. Japanese is the other way round: 私が買った本. | 名詞が先で、その後に yang＋説明：buku yang saya beli。日本語（私が買った本）と逆の順です。 | The noun first, then yang + description: buku yang saya beli. The opposite of Japanese order (the book I bought). |  |
+| `ms-lin-30.options[1].meaning` | bahawa = that; needed in formal writing | bahawa＝〜ということ。改まった文では省かない | bahawa = that. Not omitted in formal writing |  |
+| `ms-lin-30.options[1].why` | Sukacita dimaklumkan bahawa ... is a set opening. | Sukacita dimaklumkan bahawa … は決まった書き出しです。 | Sukacita dimaklumkan bahawa ... is a set opening. |  |
+| `ms-lin-30.options[2].meaning` | yang = who, that; describes a noun | yang＝名詞を説明する | yang = describes a noun |  |
+| `ms-lin-30.options[2].why` | dimaklumkan is not a noun to describe. | dimaklumkan は名詞ではありません。 | dimaklumkan is not a noun. |  |
+| `ms-lin-30.options[3].meaning` | agar = so that; for wishes and requests | agar＝〜するように（願い・依頼） | agar = so that (wish, request) |  |
+| `ms-lin-30.options[3].why` | You report a fact, not a wish. | 願いではなく事実を伝えています。 | You convey a fact, not a wish. |  |
+| `ms-lin-30.rule` | bahawa = that, before a whole sentence after say, think, know, hope. In speech it is often left out. | bahawa＝「〜と・〜ということ」。言う・思う・知るなどの後、文の前に置きます。会話ではよく省きます。 | bahawa = "that". Placed before a sentence after say, think, know. Often omitted in speech. |  |
+| `ms-lin-31.rule` | The noun comes first, then yang + the description: buku yang saya beli. Japanese is the other way round: 私が買った本. | 名詞が先で、その後に yang＋説明：buku yang saya beli。日本語（私が買った本）と逆の順です。 | The noun first, then yang + description: buku yang saya beli. The opposite of Japanese order (the book I bought). |  |
+| `ms-lin-32.options[1].meaning` | sehinggakan = so much so that | sehinggakan＝その結果〜するほど | sehinggakan = to the point that |  |
+| `ms-lin-32.options[1].why` | It shows how serious the drop was. | 落ち込みの大きさと、その結果を表します。 | Shows the size of the drop and its result. |  |
+| `ms-lin-32.options[2].meaning` | supaya = so that; an aim | supaya＝〜するように（目的） | supaya = so that (aim) |  |
+| `ms-lin-32.options[2].why` | Demand did not fall on purpose. | 目的があって減ったのではありません。 | It did not fall for a purpose. |  |
+| `ms-lin-32.options[3].meaning` | kerana = because | kerana＝〜から | kerana = because |  |
+| `ms-lin-32.options[3].why` | This turns cause and result round. | 原因と結果が逆になります。 | Cause and result are reversed. |  |
+| `ms-lin-32.rule` | sehingga or sehinggakan = to the point that (a result). supaya or agar = so that (an aim). | sehingga・sehinggakan＝〜ほど、その結果。supaya・agar＝〜するように（目的）。 | sehingga, sehinggakan = to the point that (result). supaya, agar = so that (aim). |  |
+| `ms-lin-33.options[1].meaning` | Oleh hal yang demikian = for that reason; formal | Oleh hal yang demikian＝以上のことから（改まった形） | Oleh hal yang demikian = for that reason (formal) |  |
+| `ms-lin-33.options[1].why` | A formal way to open a conclusion. Oleh itu is fine too. | 結論を始める改まった言い方です。Oleh itu でも大丈夫です。 | A formal way to start a conclusion. Oleh itu is fine too. |  |
+| `ms-lin-33.options[2].meaning` | Kerana oleh = the words turned round | Kerana oleh＝語順が逆の形 | Kerana oleh = reversed word order |  |
+| `ms-lin-33.options[2].why` | The set phrases are oleh itu and oleh kerana + a reason. | 決まった形は oleh itu と oleh kerana＋理由です。 | The set forms are oleh itu and oleh kerana + reason. |  |
+| `ms-lin-33.options[3].meaning` | Supaya itu = not a phrase in use | Supaya itu＝使われない形 | Supaya itu = a form not in use |  |
+| `ms-lin-33.options[3].why` | supaya needs a sentence after it. | supaya の後は文です。 | A sentence follows supaya. |  |
+| `ms-lin-33.rule` | Oleh kerana needs its reason. To point back, use oleh itu, oleh sebab itu or oleh hal yang demikian. | Oleh kerana の後には理由が必要です。前の話を受けるときは oleh itu・oleh sebab itu・oleh hal yang demikian。 | Oleh kerana needs a reason. To refer back use oleh itu, oleh sebab itu, oleh hal yang demikian. |  |
+| `ms-lin-34.rule` | mencadangkan agar or supaya + sentence = suggest that someone should. | mencadangkan agar・supaya＋文＝〜するよう提案する。 | mencadangkan agar, supaya + sentence = propose that. |  |
+| `ms-lin-35.options[1].meaning` | Sebaliknya = on the other hand | Sebaliknya＝それに対して、反対に | Sebaliknya = on the other hand |  |
+| `ms-lin-35.options[1].why` | It sets the second option against the first. | 二つ目を一つ目と対比させます。 | It contrasts the second with the first. |  |
+| `ms-lin-35.options[2].meaning` | Tambahan pula = what is more | Tambahan pula＝その上 | Tambahan pula = in addition |  |
+| `ms-lin-35.options[2].why` | That adds a point on the same side. | 同じ向きの理由を加える言葉です。 | A word that adds a point in the same direction. |  |
+| `ms-lin-35.options[3].meaning` | Akibatnya = as a result | Akibatnya＝その結果 | Akibatnya = as a result |  |
+| `ms-lin-35.options[3].why` | The second option does not result from the first. | 結果ではありません。 | It is not a result. |  |
+| `ms-lin-35.rule` | Sebaliknya = on the other hand. Tambahan pula = what is more. Akibatnya = as a result. Walau bagaimanapun = nevertheless. | Sebaliknya＝それに対して。Tambahan pula＝その上。Akibatnya＝その結果。Walau bagaimanapun＝それでも。 | Sebaliknya = on the other hand. Tambahan pula = in addition. Akibatnya = as a result. Walau bagaimanapun = nevertheless. |  |
+| `ms-lin-36.options[1].meaning` | Walau bagaimanapun = nevertheless; stands alone at the start | Walau bagaimanapun＝それでも、とはいえ（文の初めに独立） | Walau bagaimanapun = nevertheless (alone at the start) |  |
+| `ms-lin-36.options[1].why` | walaupun joins two halves. Alone before a comma, use walau bagaimanapun. | walaupun は文をつなぐ言葉です。コンマの前に一つだけなら walau bagaimanapun。 | walaupun joins clauses. Alone before a comma, use walau bagaimanapun. |  |
+| `ms-lin-36.options[2].meaning` | Walaupun bagaimana = the two phrases mixed | Walaupun bagaimana＝二つの言い方が混ざった形 | Walaupun bagaimana = a mix of two phrases |  |
+| `ms-lin-36.options[2].why` | The set phrase is walau bagaimanapun. | 決まった形は walau bagaimanapun です。 | The set form is walau bagaimanapun. |  |
+| `ms-lin-36.options[3].meaning` | Meskipun = even though | Meskipun＝〜けれども | Meskipun = although |  |
+| `ms-lin-36.options[3].why` | It has the same trouble as walaupun: it needs a clause after it. | walaupun と同じで、後に文が必要です。 | Like walaupun, a clause is needed after it. |  |
+| `ms-lin-36.rule` | walaupun or meskipun opens the sentence, and you do not add tetapi in the second half. | walaupun・meskipun で始めたら、後半に tetapi はつけません。 | If you start with walaupun or meskipun, do not add tetapi in the second half. |  |
+| `ms-lin-37.rule` | walaupun or meskipun opens the sentence, and you do not add tetapi in the second half. | walaupun・meskipun で始めたら、後半に tetapi はつけません。 | If you start with walaupun or meskipun, do not add tetapi in the second half. |  |
+| `ms-lin-38.options[1].meaning` | setelah = after (formal) | setelah＝〜した後で（改まった形） | setelah = after (formal) |  |
+| `ms-lin-38.options[1].why` | The goods arrive first, then the payment. | 品物の受け取りが先で、支払いが後です。 | Receipt comes first, payment after. |  |
+| `ms-lin-38.options[2].meaning` | sementara = while; for the time being | sementara＝〜の間に、一時的に | sementara = while, temporarily |  |
+| `ms-lin-38.options[2].why` | Payment is not made during the receiving. | 受け取っている間に払うのではありません。 | Payment is not made during receiving. |  |
+| `ms-lin-38.options[3].meaning` | seketika = for a moment | seketika＝しばらくの間 | seketika = for a moment |  |
+| `ms-lin-38.options[3].why` | It is an adverb and joins nothing. | 副詞なので文をつなぎません。 | It is an adverb and does not join. |  |
+| `ms-lin-38.rule` | apabila or bila: when it happens. semasa or ketika: during. sambil: while doing two things yourself. jika or kalau: if. | apabila・bila＝〜したら・〜するとき。semasa・ketika＝〜の間。sambil＝〜しながら。jika・kalau＝もし〜なら。 | apabila, bila = when. semasa, ketika = during. sambil = while doing. jika, kalau = if. |  |
+| `ms-lin-39.options[1].meaning` | Jika tidak = if not, otherwise | Jika tidak＝そうでない場合は | Jika tidak = otherwise |  |
+| `ms-lin-39.options[1].why` | The same meaning in the written style. | 同じ意味の書き言葉です。 | The written form with the same meaning. |  |
+| `ms-lin-39.options[2].meaning` | Kalau tidak pun = even if not; or at least | Kalau tidak pun＝そうでなくても | Kalau tidak pun = even if not |  |
+| `ms-lin-39.options[2].why` | This says it makes no difference. | 「どちらでも同じ」という意味になります。 | It means "either way is the same". |  |
+| `ms-lin-39.options[3].meaning` | Tidak jika = the words turned round | Tidak jika＝語順が逆の形 | Tidak jika = reversed word order |  |
+| `ms-lin-39.options[3].why` | jika comes first. | jika が先です。 | jika comes first. |  |
+| `ms-lin-39.rule` | kalau tak (speech) → jika tidak or sekiranya tidak (writing). | kalau tak（会話）→ jika tidak・sekiranya tidak（書き言葉）。 | kalau tak (speech) → jika tidak, sekiranya tidak (writing). |  |
+| `ms-lin-40.options[1].meaning` | takut = in case, for fear that (everyday speech) | takut＝〜といけないから（話し言葉） | takut = lest (spoken) |  |
+| `ms-lin-40.options[1].why` | takut jatuh nanti = 転ぶといけないから. | takut jatuh nanti＝転ぶといけないから。 | takut jatuh nanti = in case you fall. |  |
+| `ms-lin-40.options[2].meaning` | supaya = so that | supaya＝〜するように | supaya = so that |  |
+| `ms-lin-40.options[2].why` | This would say "so that you fall". Say supaya tidak jatuh. | 「転ぶように」になります。supaya tidak jatuh なら正しいです。 | It becomes "so that you fall". supaya tidak jatuh is right. |  |
+| `ms-lin-40.options[3].meaning` | walaupun = even though | walaupun＝〜けれども | walaupun = although |  |
+| `ms-lin-40.options[3].why` | There is no contrast here, only a worry. | 逆のことではなく、心配しているだけです。 | It is only a worry, not a contrast. |  |
+| `ms-lin-40.rule` | takut + something bad = in case it happens. supaya tidak + verb = so that it does not. | takut＋よくないこと＝〜といけないから。supaya tidak＋動詞＝〜しないように。 | takut + bad thing = in case. supaya tidak + verb = so that not. |  |
+| `ms-lin-41.rule` | tetapi (tapi in speech) stands before the second fact. walaupun stands before the first one. | tetapi（会話では tapi）は後の事実の前に、walaupun は先の事実の前に置きます。 | tetapi (tapi in speech) goes before the second fact, walaupun before the first. |  |
+| `ms-lin-42.options[1].meaning` | dengan syarat = on condition that | dengan syarat＝〜という条件で | dengan syarat = on condition that |  |
+| `ms-lin-42.options[1].why` | The offer holds only if the client confirms. | お客様の確認が条件です。 | The client's confirmation is the condition. |  |
+| `ms-lin-42.options[2].meaning` | dengan alasan = on the grounds that | dengan alasan＝〜という理由で | dengan alasan = for the reason that |  |
+| `ms-lin-42.options[2].why` | That gives a reason, not a condition. | 条件ではなく理由です。 | It is a reason, not a condition. |  |
+| `ms-lin-42.options[3].meaning` | dengan segera = at once | dengan segera＝すぐに | dengan segera = at once |  |
+| `ms-lin-42.options[3].why` | It is an adverb and joins nothing. | 副詞なので文をつなぎません。 | An adverb does not join sentences. |  |
+| `ms-lin-42.rule` | dengan syarat or asalkan = as long as (a condition). dengan alasan = on the grounds that (a reason). | dengan syarat・asalkan＝〜という条件で。dengan alasan＝〜という理由で。 | dengan syarat, asalkan = on condition that. dengan alasan = for the reason that. |  |
+| `ms-lin-43.options[1].meaning` | bahawa = that; opens the finding | bahawa＝〜ということ（分かった内容の前） | bahawa = that (before the finding) |  |
+| `ms-lin-43.options[1].why` | menunjukkan bahawa ... is the written form. yang is heard in speech. | 書き言葉は menunjukkan bahawa … です。yang は会話で聞きます。 | The written form is menunjukkan bahawa .... yang is heard in speech. |  |
+| `ms-lin-43.options[2].meaning` | supaya = so that | supaya＝〜するように | supaya = so that |  |
+| `ms-lin-43.options[2].why` | The study does not ask customers to do anything. | 調査がお客様に何かを求めているのではありません。 | The study does not ask customers to do something. |  |
+| `ms-lin-43.options[3].meaning` | di mana = where | di mana＝どこ | di mana = where |  |
+| `ms-lin-43.options[3].why` | No place is meant. | 場所の話ではありません。 | It is not about a place. |  |
+| `ms-lin-43.rule` | bahawa = that, before a whole sentence after say, think, know, hope. In speech it is often left out. | bahawa＝「〜と・〜ということ」。言う・思う・知るなどの後、文の前に置きます。会話ではよく省きます。 | bahawa = "that". Placed before a sentence after say, think, know. Often omitted in speech. |  |
+| `ms-lin-44.options[1].meaning` | sedangkan = whereas, although (with some surprise) | sedangkan＝〜のに、一方で（意外な気持ち） | sedangkan = whereas (with surprise) |  |
+| `ms-lin-44.options[1].why` | Costs up, sales flat: a contrast that worries you. | 費用は増えたのに売り上げは同じ、という心配な対比です。 | Costs rose but sales are the same: a worrying contrast. |  |
+| `ms-lin-44.options[2].meaning` | supaya = so that | supaya＝〜するように | supaya = so that |  |
+| `ms-lin-44.options[2].why` | Costs did not rise in order to keep sales flat. | 目的ではありません。 | It is not a purpose. |  |
+| `ms-lin-44.options[3].meaning` | sekiranya = if | sekiranya＝もし〜なら | sekiranya = if |  |
+| `ms-lin-44.options[3].why` | Both facts are known, so nothing is supposed. | どちらも事実で、仮定ではありません。 | Both are facts, not suppositions. |  |
+| `ms-lin-44.rule` | manakala, sedangkan = on the other hand (comparing). sedangkan can also carry surprise. | manakala・sedangkan＝一方で（比べる）。sedangkan には「〜のに」の気持ちもあります。 | manakala, sedangkan = on the other hand (comparing). sedangkan also has a "despite" feeling. |  |
+| `ms-lin-45.rule` | sementara = while, in the meantime. It suits something you do while you wait. | sementara＝〜の間に。何かを待つ間にすることを言うときに合います。 | sementara = while, in the meantime. Suits things done while waiting. |  |
+
+## focus (ms): ms-passive
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ms-passive.title` | The passive: dihantar, kami hantar | 受け身：dihantar・kami hantar | Passive: dihantar, kami hantar | Ayat pasif: dihantar, kami hantar |
+| `ms-passive.summary` | di- with others, kami hantar with yourself, and what to do where Japanese says 〜られる. Malay uses the passive more than English and in different places from Japanese. | ほかの人がするときは di-、自分がするときは kami hantar。日本語の「〜られる」と合わないところも練習します。マレー語は受け身をよく使います。 | When others do it, di-; when oneself does it, kami hantar. Also practise where it does not match Japanese "~rareru". Malay uses the passive often. | di- untuk orang lain, kami hantar untuk diri sendiri, dan bezanya dengan 〜られる dalam bahasa Jepun. |
+| `ms-passive.topics.di` | di- and oleh | di- と oleh | di- and oleh | di- dan oleh |
+| `ms-passive.topics.self` | When I or you do it: surat itu saya hantar | 自分や相手がするとき：surat itu saya hantar | When oneself or the listener does it: surat itu saya hantar | Apabila saya atau anda: surat itu saya hantar |
+| `ms-passive.topics.japanese` | Where Japanese 〜られる does not fit | 日本語の「〜られる」と合わないところ | Where it does not match Japanese "~rareru" | Yang berbeza daripada 〜られる |
+| `ms-passive.topics.notices` | Rules, notices and reports | 規則・お知らせ・報告 | Rules, notices, reports | Peraturan, notis dan laporan |
+| `ms-pas-01.options[1].meaning` | dihantar = was sent, delivered | dihantar＝送られた、届けられた | dihantar = was sent, delivered |  |
+| `ms-pas-01.options[1].why` | The parcel is the subject, and oleh shows the doer. | 荷物が主語で、oleh が送った人を示します。 | The parcel is the subject; oleh shows the sender. |  |
+| `ms-pas-01.options[2].meaning` | menghantar = to send (active) | menghantar＝送る（能動） | menghantar = to send (active) |  |
+| `ms-pas-01.options[2].why` | The parcel does not send anything. | 荷物は何かを送りません。 | The parcel does not send anything. |  |
+| `ms-pas-01.options[3].meaning` | hantar = send; the bare root | hantar＝送る（語根のまま） | hantar = send (bare root) |  |
+| `ms-pas-01.options[3].why` | With oleh the verb needs di-. The bare root is for saya, kami and awak. | oleh があるので di- が必要です。語根だけは saya・kami・awak のときです。 | With oleh, di- is needed. The bare root is for saya, kami, awak. |  |
+| `ms-pas-01.rule` | di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out. | di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。 | di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said. |  |
+| `ms-pas-02.options[1].meaning` | dikunci = is locked (by someone) | dikunci＝かぎがかけられる | dikunci = is locked (by someone) |  |
+| `ms-pas-02.options[1].why` | Nobody is named, and di- is natural in a notice. | だれがするか言わない、お知らせらしい文です。 | It does not say who; natural in a notice. |  |
+| `ms-pas-02.options[2].meaning` | di kunci = "at the key"; di apart is for places | di kunci＝「かぎに」。離した di は場所を表す | di kunci = "at the key". A separate di expresses a place |  |
+| `ms-pas-02.options[2].why` | Join the prefix to its verb: dikunci. | 接頭辞は動詞につけて書きます：dikunci。 | Write the prefix joined to the verb: dikunci. |  |
+| `ms-pas-02.options[3].meaning` | mengunci = to lock (something) | mengunci＝〜にかぎをかける | mengunci = to lock ~ |  |
+| `ms-pas-02.options[3].why` | The door does not lock things. | ドアがかぎをかけるのではありません。 | The door does not lock things. |  |
+| `ms-pas-02.rule` | di- the prefix joins the verb (ditutup). di the preposition stands apart before a place (di pejabat). | 接頭辞の di- は動詞につけて書きます（ditutup）。場所の di は離して書きます（di pejabat）。 | The prefix di- is written joined to the verb (ditutup). The di of place is written apart (di pejabat). |  |
+| `ms-pas-03.options[1].meaning` | akan dihidangkan = will be served | akan dihidangkan＝出される（予定） | akan dihidangkan = will be served |  |
+| `ms-pas-03.options[1].why` | akan goes before di-: akan dihidangkan. | akan は di- の前です：akan dihidangkan。 | akan goes before di-: akan dihidangkan. |  |
+| `ms-pas-03.options[2].meaning` | di akan hidangkan = di- cut off from its verb | di akan hidangkan＝di- が動詞から離れた形 | di akan hidangkan = di- separated from the verb |  |
+| `ms-pas-03.options[2].why` | Nothing comes between di- and the root. | di- と語根の間には何も入りません。 | Nothing comes between di- and the root. |  |
+| `ms-pas-03.options[3].meaning` | akan menghidangkan = will serve (something) | akan menghidangkan＝（料理を）出す予定だ | akan menghidangkan = will serve (something) |  |
+| `ms-pas-03.options[3].why` | The food does not serve. | 食べ物が何かを出すのではありません。 | The food does not serve anything. |  |
+| `ms-pas-03.rule` | di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out. | di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。 | di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said. |  |
+| `ms-pas-04.options[1].meaning` | ditangguhkan = was postponed | ditangguhkan＝延期された | ditangguhkan = was postponed |  |
+| `ms-pas-04.options[1].why` | menangguhkan → ditangguhkan. The -kan stays, and with no doer there is no oleh. | menangguhkan → ditangguhkan。-kan は残り、する人を言わないなら oleh もいりません。 | menangguhkan → ditangguhkan. -kan stays; if no doer is stated, no oleh. |  |
+| `ms-pas-04.options[2].meaning` | menangguhkan = to postpone (something) | menangguhkan＝〜を延期する | menangguhkan = to postpone ~ |  |
+| `ms-pas-04.options[2].why` | The meeting did not postpone something. | 会議が何かを延期したのではありません。 | The meeting did not postpone anything. |  |
+| `ms-pas-04.options[3].meaning` | tertangguhkan = not a word in use | tertangguhkan＝使われない形 | tertangguhkan = a form not in use |  |
+| `ms-pas-04.options[3].why` | The usual words are ditangguhkan and tertangguh. | ditangguhkan か tertangguh が普通です。 | Usually ditangguhkan or tertangguh. |  |
+| `ms-pas-04.rule` | di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out. | di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。 | di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said. |  |
+| `ms-pas-05.rule` | di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out. | di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。 | di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said. |  |
+| `ms-pas-06.options[1].meaning` | saya hantar = I sent (it); the short passive with "I" | saya hantar＝（それは）私が送った | saya hantar = (that one) I sent |  |
+| `ms-pas-06.options[1].why` | Doer saya + root, with no di- and no meN-. | saya＋語根。di- も meN- もつけません。 | saya + root. No di- and no meN-. |  |
+| `ms-pas-06.options[2].meaning` | dihantar saya = di- with saya as the doer; not standard | dihantar saya＝saya がするのに di- を使った形。標準ではない | dihantar saya = using di- though saya does it. Not standard |  |
+| `ms-pas-06.options[2].why` | di- is for other people. With saya, say saya hantar. | di- はほかの人がするときです。saya のときは saya hantar。 | di- is when others do it. With saya, saya hantar. |  |
+| `ms-pas-06.options[3].meaning` | saya menghantar = I send (active); needs an object after it | saya menghantar＝私が〜を送る。後に目的語が必要 | saya menghantar = I send ~. Needs an object after it |  |
+| `ms-pas-06.options[3].why` | The email is already in front, so the verb loses meN-. | E-mel itu が前にあるので、meN- が取れます。 | Since E-mel itu is in front, meN- comes off. |  |
+| `ms-pas-06.rule` | With saya, kami, kita, anda or awak as the doer, there is no di-: thing + (sudah) + saya + root. Surat itu sudah saya hantar. | する人が saya・kami・kita・anda・awak のときは di- を使いません。物＋(sudah)＋saya＋語根：Surat itu sudah saya hantar。 | When the doer is saya, kami, kita, anda, awak, do not use di-. Thing + (sudah) + saya + root: Surat itu sudah saya hantar. |  |
+| `ms-pas-07.options[1].meaning` | awak tonton = you have watched (it) | awak tonton＝あなたが見た | awak tonton = you watched |  |
+| `ms-pas-07.options[1].why` | With awak or anda: thing + sudah + awak + root. | awak や anda も同じです：物＋sudah＋awak＋語根。 | Same with awak and anda: thing + sudah + awak + root. |  |
+| `ms-pas-07.options[2].meaning` | ditonton awak = di- with "you" as the doer; not standard | ditonton awak＝awak に di- を使った形。標準ではない | ditonton awak = di- with awak. Not standard |  |
+| `ms-pas-07.options[2].why` | "You" takes no di- either. | awak も di- を使いません。 | awak does not use di- either. |  |
+| `ms-pas-07.options[3].meaning` | awak menonton = you watch (something) | awak menonton＝あなたが〜を見る | awak menonton = you watch ~ |  |
+| `ms-pas-07.options[3].why` | With the film in front, drop meN-. Or say: Awak sudah menonton filem ini? | 映画が前に出たら meN- を取ります。または Awak sudah menonton filem ini? と言います。 | If the film is in front, drop meN-. Or say Awak sudah menonton filem ini? |  |
+| `ms-pas-07.rule` | With saya, kami, kita, anda or awak as the doer, there is no di-: thing + (sudah) + saya + root. Surat itu sudah saya hantar. | する人が saya・kami・kita・anda・awak のときは di- を使いません。物＋(sudah)＋saya＋語根：Surat itu sudah saya hantar。 | When the doer is saya, kami, kita, anda, awak, do not use di-. Thing + (sudah) + saya + root: Surat itu sudah saya hantar. |  |
+| `ms-pas-08.options[1].meaning` | saya baiki = I repaired (it) | saya baiki＝私が直した | saya baiki = I repaired |  |
+| `ms-pas-08.options[1].why` | saya + root baiki. | saya＋語根 baiki。 | saya + root baiki. |  |
+| `ms-pas-08.options[2].meaning` | saya membaiki = I repair (something) | saya membaiki＝私が〜を直す | saya membaiki = I repair ~ |  |
+| `ms-pas-08.options[2].why` | The bicycle is already in front, so drop meN-. | 自転車が前にあるので meN- を取ります。 | The bicycle is in front, so drop meN-. |  |
+| `ms-pas-08.options[3].meaning` | baiki saya = "repair me" | baiki saya＝「私を直して」 | baiki saya = "repair me" |  |
+| `ms-pas-08.options[3].why` | The doer stands before the root. | する人は語根の前です。 | The doer is before the root. |  |
+| `ms-pas-08.rule` | With saya, kami, kita, anda or awak as the doer, there is no di-: thing + (sudah) + saya + root. Surat itu sudah saya hantar. | する人が saya・kami・kita・anda・awak のときは di- を使いません。物＋(sudah)＋saya＋語根：Surat itu sudah saya hantar。 | When the doer is saya, kami, kita, anda, awak, do not use di-. Thing + (sudah) + saya + root: Surat itu sudah saya hantar. |  |
+| `ms-pas-09.rule` | With saya, kami, kita, anda or awak as the doer, there is no di-: thing + (sudah) + saya + root. Surat itu sudah saya hantar. | する人が saya・kami・kita・anda・awak のときは di- を使いません。物＋(sudah)＋saya＋語根：Surat itu sudah saya hantar。 | When the doer is saya, kami, kita, anda, awak, do not use di-. Thing + (sudah) + saya + root: Surat itu sudah saya hantar. |  |
+| `ms-pas-10.options[1].meaning` | dompet saya dicuri = my wallet was stolen | dompet saya dicuri＝私の財布が盗まれた | dompet saya dicuri = my wallet was stolen |  |
+| `ms-pas-10.options[1].why` | The wallet is the subject. | 財布が主語です。 | The wallet is the subject. |  |
+| `ms-pas-10.options[2].meaning` | saya dicuri dompet = word for word from 財布を盗まれた | saya dicuri dompet＝「財布を盗まれた」をそのまま訳した形 | saya dicuri dompet = a literal translation of "had my wallet stolen" |  |
+| `ms-pas-10.options[2].why` | It says you yourself were stolen. | 「私が盗まれた」になってしまいます。 | It becomes "I was stolen". |  |
+| `ms-pas-10.options[3].meaning` | saya mencuri dompet = I stole a wallet | saya mencuri dompet＝私は財布を盗んだ | saya mencuri dompet = I stole a wallet |  |
+| `ms-pas-10.options[3].why` | Careful: this is a confession! | これでは自分が犯人です。 | This makes you the thief. |  |
+| `ms-pas-10.rule` | Japanese makes the person the subject (財布を盗まれた). Malay makes the thing the subject: Dompet saya dicuri. | 日本語は人が主語です（財布を盗まれた）。マレー語は物が主語です：Dompet saya dicuri。 | In Japanese the person is the subject (had my wallet stolen). In Malay the thing is the subject: Dompet saya dicuri. |  |
+| `ms-pas-11.options[1].meaning` | kena hujan = got caught in the rain (everyday Malay) | kena hujan＝雨に降られた（話し言葉） | kena hujan = got rained on (spoken) |  |
+| `ms-pas-11.options[1].why` | kena + noun = something unwanted happened to you. | kena＋名詞＝よくないことが自分に起きる。 | kena + noun = something bad happens to oneself. |  |
+| `ms-pas-11.options[2].meaning` | dihujani = showered with (questions, gifts); literary | dihujani＝（質問などを）浴びせられる。書き言葉 | dihujani = showered with (questions, etc.). Written |  |
+| `ms-pas-11.options[2].why` | It is used as a figure of speech: dihujani soalan. | たとえで使います：dihujani soalan（質問攻めにあう）。 | Used figuratively: dihujani soalan (bombarded with questions). |  |
+| `ms-pas-11.options[3].meaning` | hujan = rain, to rain | hujan＝雨、雨が降る | hujan = rain, to rain |  |
+| `ms-pas-11.options[3].why` | saya hujan says that you are the rain. | saya hujan では「私が雨」になります。 | saya hujan would mean "I am rain". |  |
+| `ms-pas-11.rule` | 雨に降られた, 怒られた, 注意された: spoken Malay uses kena: kena hujan, kena marah, kena tegur. In writing use the di- form: dimarahi, ditegur. | 「雨に降られた・怒られた」は、話し言葉では kena：kena hujan, kena marah。書き言葉では di-：dimarahi, ditegur。 | "Got rained on, got scolded": in speech kena: kena hujan, kena marah. In writing di-: dimarahi, ditegur. |  |
+| `ms-pas-12.options[1].meaning` | Kaki saya dipijak = my foot was stepped on | Kaki saya dipijak＝私の足が踏まれた | Kaki saya dipijak = my foot was stepped on |  |
+| `ms-pas-12.options[1].why` | 足を踏まれた → my foot is the subject. | 「足を踏まれた」は、足を主語にします。 | "Had my foot stepped on": make the foot the subject. |  |
+| `ms-pas-12.options[2].meaning` | Saya memijak kaki = I stepped on a foot | Saya memijak kaki＝私が足を踏んだ | Saya memijak kaki = I stepped on a foot |  |
+| `ms-pas-12.options[2].why` | Then you should say sorry! | それなら謝るのは自分です。 | Then you are the one to apologise. |  |
+| `ms-pas-12.options[3].meaning` | Kaki saya pijak = the foot is one that I stepped on | Kaki saya pijak＝足は私が踏んだ | Kaki saya pijak = the foot, I stepped on it |  |
+| `ms-pas-12.options[3].why` | saya + root makes you the doer. | saya＋語根では自分がする人です。 | saya + root makes you the doer. |  |
+| `ms-pas-12.rule` | Japanese makes the person the subject (財布を盗まれた). Malay makes the thing the subject: Dompet saya dicuri. | 日本語は人が主語です（財布を盗まれた）。マレー語は物が主語です：Dompet saya dicuri。 | In Japanese the person is the subject (had my wallet stolen). In Malay the thing is the subject: Dompet saya dicuri. |  |
+| `ms-pas-13.rule` | Japanese makes the person the subject (財布を盗まれた). Malay makes the thing the subject: Dompet saya dicuri. | 日本語は人が主語です（財布を盗まれた）。マレー語は物が主語です：Dompet saya dicuri。 | In Japanese the person is the subject (had my wallet stolen). In Malay the thing is the subject: Dompet saya dicuri. |  |
+| `ms-pas-14.options[1].meaning` | diproses = is being processed | diproses＝処理されている | diproses = is being processed |  |
+| `ms-pas-14.options[1].why` | sedang + di- = 〜されているところ. | sedang＋di-＝「〜されているところ」。 | sedang + di- = "is being done". |  |
+| `ms-pas-14.options[2].meaning` | memproses = to process (something) | memproses＝〜を処理する | memproses = to process ~ |  |
+| `ms-pas-14.options[2].why` | With oleh, the verb must be passive. | oleh があるので受け身です。 | With oleh it is passive. |  |
+| `ms-pas-14.options[3].meaning` | terproses = got processed without meaning to | terproses＝意図せず処理された | terproses = processed unintentionally |  |
+| `ms-pas-14.options[3].why` | The team is doing it on purpose. | 担当者がわざわざしていることです。 | The team is doing it deliberately. |  |
+| `ms-pas-14.rule` | di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out. | di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。 | di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said. |  |
+| `ms-pas-15.options[1].meaning` | sebelum = before | sebelum＝〜する前に | sebelum = before ~ |  |
+| `ms-pas-15.options[1].why` | dipulangkan sebelum keluar = given back before leaving. | dipulangkan sebelum keluar＝出る前に返す。 | dipulangkan sebelum keluar = returned before leaving. |  |
+| `ms-pas-15.options[2].meaning` | oleh = by (the doer) | oleh＝〜によって | oleh = by |  |
+| `ms-pas-15.options[2].why` | After oleh comes a person, not a verb such as keluar. | oleh の後は人です。keluar のような動詞は来ません。 | After oleh comes a person, not a verb like keluar. |  |
+| `ms-pas-15.options[3].meaning` | supaya = so that | supaya＝〜するように | supaya = so that |  |
+| `ms-pas-15.options[3].why` | You do not return it in order to leave. | 出るために返すのではありません。 | You do not return it for the purpose of leaving. |  |
+| `ms-pas-15.rule` | A passive without a doer is polite in rules: mesti dipulangkan, tidak dibenarkan. Nobody is pointed at. | する人を言わない受け身は、規則をやわらかく伝えます：mesti dipulangkan, tidak dibenarkan。 | A passive without the doer conveys rules softly: mesti dipulangkan, tidak dibenarkan. |  |
+| `ms-pas-16.options[1].meaning` | dibaiki = repaired (by someone) | dibaiki＝修理される | dibaiki = is repaired |  |
+| `ms-pas-16.options[1].why` | The machine is the subject, so di-. | 機械が主語なので di- です。 | The machine is the subject, so di-. |  |
+| `ms-pas-16.options[2].meaning` | membaiki = to repair (something) | membaiki＝〜を修理する | membaiki = to repair ~ |  |
+| `ms-pas-16.options[2].why` | The machine cannot repair. | 機械が何かを直すのではありません。 | The machine does not repair anything. |  |
+| `ms-pas-16.options[3].meaning` | di baiki = written apart, as if a place | di baiki＝離して書いた形。場所の di になる | di baiki = written apart. Becomes the di of place |  |
+| `ms-pas-16.options[3].why` | Write the prefix joined: dibaiki. | 接頭辞はつけて書きます：dibaiki。 | Write the prefix joined: dibaiki. |  |
+| `ms-pas-16.rule` | di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out. | di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。 | di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said. |  |
+| `ms-pas-17.rule` | di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out. | di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。 | di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said. |  |
+| `ms-pas-18.options[1].meaning` | akan kami hantar = we will send (it) | akan kami hantar＝（それは）こちらから送る予定だ | akan kami hantar = (that) we will send |  |
+| `ms-pas-18.options[1].why` | akan stands before kami. | akan は kami の前に置きます。 | akan goes before kami. |  |
+| `ms-pas-18.options[2].meaning` | kami akan hantar = akan between the doer and the root | kami akan hantar＝する人と語根の間に akan が入った形 | kami akan hantar = akan between the doer and root |  |
+| `ms-pas-18.options[2].why` | Common in speech, but careful Malay keeps kami and hantar together. | 会話では聞きますが、正しい文では kami と hantar を離しません。 | Heard in speech, but in careful Malay kami and hantar are not separated. |  |
+| `ms-pas-18.options[3].meaning` | akan dihantar kami = di- with kami; not standard | akan dihantar kami＝kami に di- を使った形。標準ではない | akan dihantar kami = di- with kami. Not standard |  |
+| `ms-pas-18.options[3].why` | With kami there is no di-. | kami のときは di- を使いません。 | With kami, no di-. |  |
+| `ms-pas-18.rule` | Words such as sudah, telah, akan, belum, boleh and perlu go before the doer, never between the doer and the root: akan kami hantar. | sudah・telah・akan・belum・boleh・perlu は「する人」の前に置きます。する人と語根の間には何も入れません：akan kami hantar。 | sudah, telah, akan, belum, boleh, perlu go before the doer. Nothing goes between the doer and the root: akan kami hantar. |  |
+| `ms-pas-19.options[1].meaning` | belum kami terima = we have not received (it) yet | belum kami terima＝まだこちらで受け取っていない | belum kami terima = we have not received it yet |  |
+| `ms-pas-19.options[1].why` | belum + kami + root. | belum＋kami＋語根。 | belum + kami + root. |  |
+| `ms-pas-19.options[2].meaning` | kami belum menerima = we have not received (something) | kami belum menerima＝私たちは〜をまだ受け取っていない | kami belum menerima = we have not yet received ~ |  |
+| `ms-pas-19.options[2].why` | Fine if the object comes after: Kami belum menerima aduan itu. | 目的語が後ろなら正しいです：Kami belum menerima aduan itu。 | Right if the object is after: Kami belum menerima aduan itu. |  |
+| `ms-pas-19.options[3].meaning` | belum diterima kami = di- with kami | belum diterima kami＝kami に di- を使った形 | belum diterima kami = di- with kami |  |
+| `ms-pas-19.options[3].why` | Use kami terima, or leave the doer out: belum diterima. | kami terima にするか、する人を言わずに belum diterima とします。 | Use kami terima, or leave out the doer: belum diterima. |  |
+| `ms-pas-19.rule` | Words such as sudah, telah, akan, belum, boleh and perlu go before the doer, never between the doer and the root: akan kami hantar. | sudah・telah・akan・belum・boleh・perlu は「する人」の前に置きます。する人と語根の間には何も入れません：akan kami hantar。 | sudah, telah, akan, belum, boleh, perlu go before the doer. Nothing goes between the doer and the root: akan kami hantar. |  |
+| `ms-pas-20.options[1].meaning` | Puan tempah = that you (madam) booked | Puan tempah＝お客様が予約した | Puan tempah = that you (guest) booked |  |
+| `ms-pas-20.options[1].why` | Titles work like "you": Puan + root. | Puan や Encik も「あなた」と同じで、語根の前に置きます。 | Puan and Encik work like "you", placed before the root. |  |
+| `ms-pas-20.options[2].meaning` | Puan ditempah = you were booked | Puan ditempah＝お客様が予約された | Puan ditempah = you were booked |  |
+| `ms-pas-20.options[2].why` | The guest is not the thing booked. | 予約されたのはお客様ではなく部屋です。 | The room was booked, not the guest. |  |
+| `ms-pas-20.options[3].meaning` | menempah Puan = booking you | menempah Puan＝お客様を予約する | menempah Puan = booking the guest |  |
+| `ms-pas-20.options[3].why` | The word order makes the guest the object. | 語順でお客様が目的語になります。 | The word order makes the guest the object. |  |
+| `ms-pas-20.rule` | With saya, kami, kita, anda or awak as the doer, there is no di-: thing + (sudah) + saya + root. Surat itu sudah saya hantar. | する人が saya・kami・kita・anda・awak のときは di- を使いません。物＋(sudah)＋saya＋語根：Surat itu sudah saya hantar。 | When the doer is saya, kami, kita, anda, awak, do not use di-. Thing + (sudah) + saya + root: Surat itu sudah saya hantar. |  |
+| `ms-pas-21.rule` | Words such as sudah, telah, akan, belum, boleh and perlu go before the doer, never between the doer and the root: akan kami hantar. | sudah・telah・akan・belum・boleh・perlu は「する人」の前に置きます。する人と語根の間には何も入れません：akan kami hantar。 | sudah, telah, akan, belum, boleh, perlu go before the doer. Nothing goes between the doer and the root: akan kami hantar. |  |
+| `ms-pas-22.options[1].meaning` | diminta = was asked | diminta＝頼まれた | diminta = was asked |  |
+| `ms-pas-22.options[1].why` | 頼まれた = diminta: the person can be the subject, because they were asked. | 「頼まれた」は diminta。頼まれるのは人なので、人が主語になれます。 | "Was asked" = diminta. A person is asked, so the person can be the subject. |  |
+| `ms-pas-22.options[2].meaning` | meminta = to ask for | meminta＝頼む、求める | meminta = to ask for |  |
+| `ms-pas-22.options[2].why` | This says you asked someone. | 自分が頼んだことになります。 | It means you did the asking. |  |
+| `ms-pas-22.options[3].meaning` | terminta = not a word in use | terminta＝使われない形 | terminta = a form not in use |  |
+| `ms-pas-22.options[3].why` | Use diminta. | diminta を使います。 | Use diminta. |  |
+| `ms-pas-22.rule` | People can be the subject when the action hits them directly: diminta, dijemput, ditegur, dipuji. | 動作を直接受けるときは人が主語になります：diminta, dijemput, ditegur, dipuji。 | When a person directly receives the action, the person is the subject: diminta, dijemput, ditegur, dipuji. |  |
+| `ms-pas-23.options[1].meaning` | yang rosak = that are damaged; a state | yang rosak＝壊れた（状態の） | yang rosak = that are damaged (state) |  |
+| `ms-pas-23.options[1].why` | 壊れた is a state, so the adjective rosak is enough. | 「壊れた」は状態なので、形容詞 rosak で足ります。 | "Broke" is a state, so the adjective rosak is enough. |  |
+| `ms-pas-23.options[2].meaning` | merosakkan = to damage (something) | merosakkan＝〜を壊す | merosakkan = to damage ~ |  |
+| `ms-pas-23.options[2].why` | The boxes did not damage something. | 箱が何かを壊したのではありません。 | The boxes did not damage anything. |  |
+| `ms-pas-23.options[3].meaning` | kerosakan = damage; a noun | kerosakan＝損傷（名詞） | kerosakan = damage (noun) |  |
+| `ms-pas-23.options[3].why` | The sentence needs a describing word here. | ここでは説明の言葉が必要です。 | A describing word is needed here. |  |
+| `ms-pas-23.rule` | Many Japanese 〜れる / 〜られた states are plain adjectives in Malay: rosak, pecah, siap, habis, hilang. | 日本語の「壊れた・割れた・なくなった」は、マレー語では形容詞で言えます：rosak, pecah, hilang。 | Japanese "broke, cracked, went missing" can be adjectives in Malay: rosak, pecah, hilang. |  |
+| `ms-pas-24.options[1].meaning` | membaca = to read (active) | membaca＝読む（能動） | membaca = to read (active) |  |
+| `ms-pas-24.options[1].why` | Japanese 読まれる can be respect. Malay di- is never respect, only passive. | 日本語の「読まれる」は尊敬にもなりますが、マレー語の di- は受け身だけです。 | Japanese "yomareru" can be respect, but Malay di- is only passive. |  |
+| `ms-pas-24.options[2].meaning` | terbaca = read by chance | terbaca＝たまたま読んでしまった | terbaca = read by chance |  |
+| `ms-pas-24.options[2].why` | He or she read it on purpose. | わざわざ読んだので合いません。 | It was read on purpose, so it does not fit. |  |
+| `ms-pas-24.options[3].meaning` | bacaan = reading material | bacaan＝読み物 | bacaan = reading material |  |
+| `ms-pas-24.options[3].why` | sudah needs a verb. | sudah の後は動詞です。 | After sudah comes a verb. |  |
+| `ms-pas-24.rule` | For respect, change the words, not the verb: Encik, Puan, sudi, berkenan. Encik Lim sudah membaca laporan itu. | 敬意は動詞の形ではなく言葉で表します：Encik, Puan, sudi。Encik Lim sudah membaca laporan itu。 | Show respect by words, not verb forms: Encik, Puan, sudi. Encik Lim sudah membaca laporan itu. |  |
+| `ms-pas-25.rule` | di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out. | di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。 | di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said. |  |
+| `ms-pas-26.options[1].meaning` | tidak dibenarkan = is not allowed | tidak dibenarkan＝許されていない、禁止 | tidak dibenarkan = is not allowed |  |
+| `ms-pas-26.options[1].why` | A soft, official way to say no. | 改まったやわらかい禁止です。 | A formal, soft prohibition. |  |
+| `ms-pas-26.options[2].meaning` | tidak membenarkan = does not allow (someone) | tidak membenarkan＝〜を許さない | tidak membenarkan = does not allow ~ |  |
+| `ms-pas-26.options[2].why` | Smoking cannot allow or forbid. | 喫煙が何かを許すのではありません。 | Smoking does not allow anything. |  |
+| `ms-pas-26.options[3].meaning` | tidak benar = not true | tidak benar＝本当ではない | tidak benar = not true |  |
+| `ms-pas-26.options[3].why` | benar is "true". dibenarkan is "allowed". | benar は「本当」、dibenarkan は「許される」です。 | benar is "true", dibenarkan is "allowed". |  |
+| `ms-pas-26.rule` | Notices: dilarang ..., tidak dibenarkan ..., hendaklah di-..., sila .... | お知らせの形：dilarang …、tidak dibenarkan …、hendaklah di-…、sila …。 | Notice patterns: dilarang ..., tidak dibenarkan ..., hendaklah di-..., sila .... |  |
+| `ms-pas-27.rule` | di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out. | di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。 | di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said. |  |
+| `ms-pas-28.options[1].meaning` | dimeterai = was sealed, signed (formal) | dimeterai＝締結された（改まった言葉） | dimeterai = was concluded (formal) |  |
+| `ms-pas-28.options[1].why` | memeterai perjanjian → dimeterai: a set phrase for contracts. | memeterai perjanjian → dimeterai。契約に使う決まった言い方です。 | memeterai perjanjian → dimeterai. A set phrase used for contracts. |  |
+| `ms-pas-28.options[2].meaning` | bermeterai = bearing a seal; describes a document | bermeterai＝印のある（書類の説明） | bermeterai = with a seal (describes a document) |  |
+| `ms-pas-28.options[2].why` | It says what the paper is like, not what the two sides did. | 書類の様子で、両者がしたことではありません。 | It is how the document is, not what both sides did. |  |
+| `ms-pas-28.options[3].meaning` | memeterai = to seal, sign (something) | memeterai＝〜を締結する | memeterai = to conclude ~ |  |
+| `ms-pas-28.options[3].why` | The contract is the subject, so the verb is passive. | 契約が主語なので受け身です。 | The contract is the subject, so passive. |  |
+| `ms-pas-28.rule` | di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out. | di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。 | di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said. |  |
+| `ms-pas-29.options[1].meaning` | dianalisis menggunakan = was analysed using | dianalisis menggunakan＝〜を使って分析された | dianalisis menggunakan = was analysed using ~ |  |
+| `ms-pas-29.options[1].why` | Software is a tool, not the doer, so no oleh. | ソフトは道具で、する人ではないので oleh は使いません。 | Software is a tool, not the doer, so oleh is not used. |  |
+| `ms-pas-29.options[2].meaning` | menganalisis dengan = analyse with | menganalisis dengan＝〜で分析する | menganalisis dengan = analyse with ~ |  |
+| `ms-pas-29.options[2].why` | The data cannot do the analysing. | データが分析するのではありません。 | The data does not analyse. |  |
+| `ms-pas-29.options[3].meaning` | teranalisis oleh = analysed by accident by | teranalisis oleh＝〜によってうっかり分析された | teranalisis oleh = accidentally analysed by ~ |  |
+| `ms-pas-29.options[3].why` | A study is done on purpose. | 分析はわざわざすることです。 | Analysis is done on purpose. |  |
+| `ms-pas-29.rule` | oleh + the doer (a person or a cause). A tool takes dengan or menggunakan. | oleh＋する人・原因。道具は dengan か menggunakan。 | oleh + doer or cause. A tool takes dengan or menggunakan. |  |
+| `ms-pas-30.options[1].meaning` | kami dahului = we precede (it); a set letter phrase | kami dahului＝（お礼を）先に申し上げる。手紙の決まり文句 | kami dahului = we say (thanks) in advance. A set letter phrase |  |
+| `ms-pas-30.options[1].why` | kami + dahului: the -i stays, but no di- or meN-. | kami＋dahului。-i は残り、di- も meN- もつきません。 | kami + dahului. -i stays; no di- or meN-. |  |
+| `ms-pas-30.options[2].meaning` | didahului kami = di- with kami | didahului kami＝kami に di- を使った形 | didahului kami = di- with kami |  |
+| `ms-pas-30.options[2].why` | With kami as the doer there is no di-. | kami がするときは di- を使いません。 | With kami as doer, no di-. |  |
+| `ms-pas-30.options[3].meaning` | kami mendahului = we go ahead of (something) | kami mendahului＝私たちが〜に先立つ | kami mendahului = we precede ~ |  |
+| `ms-pas-30.options[3].why` | The object is already in front, so meN- drops. | 目的語が前にあるので meN- が取れます。 | The object is in front, so meN- drops. |  |
+| `ms-pas-30.rule` | With saya, kami, kita, anda or awak as the doer, there is no di-: thing + (sudah) + saya + root. Surat itu sudah saya hantar. | する人が saya・kami・kita・anda・awak のときは di- を使いません。物＋(sudah)＋saya＋語根：Surat itu sudah saya hantar。 | When the doer is saya, kami, kita, anda, awak, do not use di-. Thing + (sudah) + saya + root: Surat itu sudah saya hantar. |  |
+| `ms-pas-31.options[1].meaning` | tuan perlukan = that you need | tuan perlukan＝ご入り用の | tuan perlukan = that you need |  |
+| `ms-pas-31.options[1].why` | yang + tuan + root(-kan): polite and correct. | yang＋tuan＋語根（-kan）。丁寧で正しい形です。 | yang + tuan + root (-kan). Polite and correct. |  |
+| `ms-pas-31.options[2].meaning` | diperlukan tuan = di- with tuan as "you" | diperlukan tuan＝「あなた」の tuan に di- を使った形 | diperlukan tuan = di- with tuan as "you" |  |
+| `ms-pas-31.options[2].why` | tuan is "you" here, so no di-. | ここの tuan は「あなた」なので di- は使いません。 | tuan here is "you", so no di-. |  |
+| `ms-pas-31.options[3].meaning` | memerlukan tuan = that needs you | memerlukan tuan＝あなたを必要とする | memerlukan tuan = that needs you |  |
+| `ms-pas-31.options[3].why` | This says the information needs the client. | 「情報がお客様を必要とする」になります。 | It becomes "the information needs you". |  |
+| `ms-pas-31.rule` | With saya, kami, kita, anda or awak as the doer, there is no di-: thing + (sudah) + saya + root. Surat itu sudah saya hantar. | する人が saya・kami・kita・anda・awak のときは di- を使いません。物＋(sudah)＋saya＋語根：Surat itu sudah saya hantar。 | When the doer is saya, kami, kita, anda, awak, do not use di-. Thing + (sudah) + saya + root: Surat itu sudah saya hantar. |  |
+| `ms-pas-32.options[1].meaning` | telah kami luluskan = we have approved (it) | telah kami luluskan＝（それは）当方で承認した | telah kami luluskan = (that) we have approved |  |
+| `ms-pas-32.options[1].why` | telah comes before kami. | telah は kami の前です。 | telah is before kami. |  |
+| `ms-pas-32.options[2].meaning` | telah diluluskan kami = di- with kami | telah diluluskan kami＝kami に di- を使った形 | telah diluluskan kami = di- with kami |  |
+| `ms-pas-32.options[2].why` | With kami, use no di-. | kami のときは di- を使いません。 | With kami, no di-. |  |
+| `ms-pas-32.options[3].meaning` | kami telah meluluskan = we have approved (something) | kami telah meluluskan＝私たちは〜を承認した | kami telah meluluskan = we approved ~ |  |
+| `ms-pas-32.options[3].why` | The active form needs the proposal after it. | 能動なら、提案は後ろに置きます。 | In the active, the proposal goes after. |  |
+| `ms-pas-32.rule` | Words such as sudah, telah, akan, belum, boleh and perlu go before the doer, never between the doer and the root: akan kami hantar. | sudah・telah・akan・belum・boleh・perlu は「する人」の前に置きます。する人と語根の間には何も入れません：akan kami hantar。 | sudah, telah, akan, belum, boleh, perlu go before the doer. Nothing goes between the doer and the root: akan kami hantar. |  |
+| `ms-pas-33.rule` | Two short passives in one sentence: yang tuan minta, telah kami lampirkan. Very common in letters. | 1つの文に短い受け身が二つ：yang tuan minta、telah kami lampirkan。手紙でよく使います。 | Two short passives in one sentence: yang tuan minta, telah kami lampirkan. Often used in letters. |  |
+| `ms-pas-34.options[1].meaning` | dipercayai = is believed to be | dipercayai＝〜と考えられている | dipercayai = is thought to be |  |
+| `ms-pas-34.options[1].why` | 〜と考えられる = dipercayai, dijangka, dianggap. | 「〜と考えられる」は dipercayai、dijangka、dianggap です。 | "Is thought to be" is dipercayai, dijangka, dianggap. |  |
+| `ms-pas-34.options[2].meaning` | dipercayakan = is entrusted (to someone) | dipercayakan＝（人に）任される | dipercayakan = is entrusted (to someone) |  |
+| `ms-pas-34.options[2].why` | -kan changes the meaning: a task is entrusted. | -kan で意味が変わります：仕事を任される。 | -kan changes the meaning: a task is entrusted. |  |
+| `ms-pas-34.options[3].meaning` | mempercayai = to believe, trust | mempercayai＝〜を信じる | mempercayai = to believe ~ |  |
+| `ms-pas-34.options[3].why` | The delay cannot believe. | 遅れが何かを信じるのではありません。 | The delay does not believe anything. |  |
+| `ms-pas-34.rule` | Reports use dipercayai, dijangka, dilaporkan and dikatakan to keep some distance, as Japanese does with 〜とされる. | 報告では dipercayai, dijangka, dilaporkan, dikatakan を使います。「〜とされる」に近い言い方です。 | Reports use dipercayai, dijangka, dilaporkan, dikatakan. Close to "~ to sareru". |  |
+| `ms-pas-35.options[1].meaning` | dijemput = being invited | dijemput＝招かれる | dijemput = being invited |  |
+| `ms-pas-35.options[1].why` | お招きいただき: you were invited, so di-. | 「お招きいただき」。招かれたのは自分なので di-。 | "Having been invited": you were invited, so di-. |  |
+| `ms-pas-35.options[2].meaning` | jemputan = an invitation; a guest | jemputan＝招待、招待客 | jemputan = invitation, invited guest |  |
+| `ms-pas-35.options[2].why` | After kerana here you need a verb. | ここでは動詞が必要です。 | A verb is needed here. |  |
+| `ms-pas-35.options[3].meaning` | terjemput = not a word in use | terjemput＝使われない形 | terjemput = a form not in use |  |
+| `ms-pas-35.options[3].why` | Use dijemput. | dijemput を使います。 | Use dijemput. |  |
+| `ms-pas-35.rule` | di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out. | di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。 | di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said. |  |
+| `ms-pas-36.options[1].meaning` | akan dibayar = will be paid | akan dibayar＝支払われる予定 | akan dibayar = will be paid |  |
+| `ms-pas-36.options[1].why` | The pay is the subject: akan + di-. | 給料が主語なので akan＋di- です。 | The pay is the subject, so akan + di-. |  |
+| `ms-pas-36.options[2].meaning` | akan bayar = will pay | akan bayar＝払う予定 | akan bayar = will pay |  |
+| `ms-pas-36.options[2].why` | The pay does not pay anyone. | 給料がだれかに払うのではありません。 | The pay does not pay anyone. |  |
+| `ms-pas-36.options[3].meaning` | di bayar = written apart, as if a place | di bayar＝離して書いた形。場所の di になる | di bayar = written apart. Becomes the di of place |  |
+| `ms-pas-36.options[3].why` | The prefix is joined, and the time word akan is missing. | 接頭辞はつけて書きます。予定を表す akan もありません。 | The prefix is joined. The akan of plan is missing too. |  |
+| `ms-pas-36.rule` | di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out. | di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。 | di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said. |  |
+| `ms-pas-37.options[1].meaning` | hendaklah dimatikan = must be switched off | hendaklah dimatikan＝電源を切ってください（規則） | hendaklah dimatikan = must be switched off (rule) |  |
+| `ms-pas-37.options[1].why` | hendaklah + di-: the usual pattern for a written rule. | hendaklah＋di- は、書かれた規則の決まった形です。 | hendaklah + di- is the set form for written rules. |  |
+| `ms-pas-37.options[2].meaning` | hendak mematikan = wants to switch off | hendak mematikan＝切りたがっている | hendak mematikan = wants to switch off |  |
+| `ms-pas-37.options[2].why` | hendak is "want to". hendaklah is "must". | hendak は「〜したい」、hendaklah は「〜すること」です。 | hendak is "want to"; hendaklah is "must". |  |
+| `ms-pas-37.options[3].meaning` | sudah mati = is dead, has gone off | sudah mati＝切れている、死んでいる | sudah mati = is off, dead |  |
+| `ms-pas-37.options[3].why` | That describes the phone. It is not a rule. | 状態の説明で、規則ではありません。 | It describes a state, not a rule. |  |
+| `ms-pas-37.rule` | Notices: dilarang ..., tidak dibenarkan ..., hendaklah di-..., sila .... | お知らせの形：dilarang …、tidak dibenarkan …、hendaklah di-…、sila …。 | Notice patterns: dilarang ..., tidak dibenarkan ..., hendaklah di-..., sila .... |  |
+| `ms-pas-38.options[1].meaning` | tidak boleh dikembalikan = cannot be returned | tidak boleh dikembalikan＝返品できません | tidak boleh dikembalikan = cannot be returned |  |
+| `ms-pas-38.options[1].why` | Someone returns the goods, so mengembalikan → dikembalikan. | 品物は返される物なので、mengembalikan → dikembalikan。 | Goods are returned, so mengembalikan → dikembalikan. |  |
+| `ms-pas-38.options[2].meaning` | tidak boleh kembali = cannot come back | tidak boleh kembali＝戻って来られない | tidak boleh kembali = cannot come back |  |
+| `ms-pas-38.options[2].why` | kembali is what a person does: 戻る, not 返す. | kembali は「戻る」で、「返す」ではありません。 | kembali is "go back", not "give back". |  |
+| `ms-pas-38.options[3].meaning` | tidak boleh mengembalikan = cannot return (something) | tidak boleh mengembalikan＝〜を返すことができない | tidak boleh mengembalikan = cannot return ~ |  |
+| `ms-pas-38.options[3].why` | The goods would then be returning something. | 品物が何かを返すことになります。 | The goods would be returning something. |  |
+| `ms-pas-38.rule` | di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out. | di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。 | di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said. |  |
+| `ms-pas-39.options[1].meaning` | terpaksa = had no choice but to | terpaksa＝〜させられた、仕方なく〜した | terpaksa = was made to, had to |  |
+| `ms-pas-39.options[1].why` | 待たされた = terpaksa menunggu. | 「待たされた」は terpaksa menunggu です。 | "Was made to wait" is terpaksa menunggu. |  |
+| `ms-pas-39.options[2].meaning` | memaksa = to force (someone) | memaksa＝無理にさせる | memaksa = to force |  |
+| `ms-pas-39.options[2].why` | You were not forcing anyone. | 自分がだれかにさせたのではありません。 | You did not make anyone do it. |  |
+| `ms-pas-39.options[3].meaning` | dipaksakan = is imposed; for a rule or a will | dipaksakan＝（規則などが）押しつけられる | dipaksakan = is imposed (a rule, etc.) |  |
+| `ms-pas-39.options[3].why` | It is for rules and ideas, not for people who wait. | 規則や考えに使い、待つ人には使いません。 | Used for rules and ideas, not for people waiting. |  |
+| `ms-pas-39.rule` | 〜させられた = terpaksa + verb (I had no choice). disuruh + verb = someone told me to. | 「〜させられた」は、terpaksa＋動詞（仕方なく）か、disuruh＋動詞（言われて）です。 | "Was made to" is terpaksa + verb (no choice) or disuruh + verb (was told to). |  |
+| `ms-pas-40.options[1].meaning` | akan dimaklumkan = will be announced, made known | akan dimaklumkan＝通知される予定 | akan dimaklumkan = will be notified |  |
+| `ms-pas-40.options[1].why` | The result is the subject: akan + di-. | 結果が主語なので akan＋di-。 | The result is the subject, so akan + di-. |  |
+| `ms-pas-40.options[2].meaning` | akan memaklumkan = will inform | akan memaklumkan＝〜に知らせる予定 | akan memaklumkan = will inform ~ |  |
+| `ms-pas-40.options[2].why` | The result does not inform anyone. | 結果がだれかに知らせるのではありません。 | The result does not inform anyone. |  |
+| `ms-pas-40.options[3].meaning` | akan maklum = will be aware | akan maklum＝承知するだろう | akan maklum = will be aware |  |
+| `ms-pas-40.options[3].why` | maklum is for people who know something. | maklum は人が知っていることを表します。 | maklum expresses that a person knows. |  |
+| `ms-pas-40.rule` | di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out. | di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。 | di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said. |  |
+| `ms-pas-41.options[1].meaning` | dinasihatkan supaya = are advised to | dinasihatkan supaya＝〜するようお願いします（助言） | dinasihatkan supaya = are advised to |  |
+| `ms-pas-41.options[1].why` | Notices speak to the public in the passive: dinasihatkan, diminta, dijemput. | お知らせでは、みんなを主語にして受け身で言います：dinasihatkan, diminta, dijemput。 | Notices make the public the subject in the passive: dinasihatkan, diminta, dijemput. |  |
+| `ms-pas-41.options[2].meaning` | menasihatkan supaya = advise (someone) to | menasihatkan supaya＝〜するよう助言する | menasihatkan supaya = advise to |  |
+| `ms-pas-41.options[2].why` | The public is being advised, not giving advice. | 助言されるのは市民の方です。 | The public is the one being advised. |  |
+| `ms-pas-41.options[3].meaning` | dinasihatkan oleh = are advised by | dinasihatkan oleh＝〜に助言される | dinasihatkan oleh = are advised by |  |
+| `ms-pas-41.options[3].why` | After oleh comes a person, not menggunakan. | oleh の後は人で、menggunakan は来ません。 | After oleh comes a person, not menggunakan. |  |
+| `ms-pas-41.rule` | di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out. | di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。 | di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said. |  |
+| `ms-pas-42.rule` | tidak akan + di- = will not be. Formal and firm, without naming anyone. | tidak akan＋di-＝「〜されません」。だれも名指ししない、改まった断り方です。 | tidak akan + di- = "will not be". A formal refusal that names nobody. |  |
+| `ms-pas-43.options[1].meaning` | akan dipindahkan = will be moved | akan dipindahkan＝移される予定 | akan dipindahkan = will be moved |  |
+| `ms-pas-43.options[1].why` | memindahkan → dipindahkan. The -kan stays. | memindahkan → dipindahkan。-kan は残ります。 | memindahkan → dipindahkan. -kan stays. |  |
+| `ms-pas-43.options[2].meaning` | akan memindahkan = will move (something) | akan memindahkan＝〜を移す予定 | akan memindahkan = will move ~ |  |
+| `ms-pas-43.options[2].why` | The office work does not move something else. | 業務が何かを移すのではありません。 | The office work does not move anything. |  |
+| `ms-pas-43.options[3].meaning` | akan dipindah = the -kan is missing | akan dipindah＝-kan が足りない形 | akan dipindah = a form missing -kan |  |
+| `ms-pas-43.options[3].why` | pindah = move oneself. pindahkan = move something. | pindah は「自分が移る」、pindahkan は「〜を移す」です。 | pindah = move oneself; pindahkan = move something. |  |
+| `ms-pas-43.rule` | di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out. | di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。 | di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said. |  |
+| `ms-pas-44.options[1].meaning` | kami edarkan = that we handed out | kami edarkan＝私たちが配った | kami edarkan = that we handed out |  |
+| `ms-pas-44.options[1].why` | Your side did it: yang + kami + root. It is honest and correct. | 自分たちがしたので yang＋kami＋語根。正直で正しい言い方です。 | Your side did it, so yang + kami + root. Honest and correct. |  |
+| `ms-pas-44.options[2].meaning` | diedarkan kami = di- with kami | diedarkan kami＝kami に di- を使った形 | diedarkan kami = di- with kami |  |
+| `ms-pas-44.options[2].why` | Say kami edarkan, or just yang diedarkan semalam. | kami edarkan か、yang diedarkan semalam とします。 | Use kami edarkan or yang diedarkan semalam. |  |
+| `ms-pas-44.options[3].meaning` | mengedarkan kami = that handed us out | mengedarkan kami＝私たちを配った | mengedarkan kami = handed us out |  |
+| `ms-pas-44.options[3].why` | The report did not hand you out. | 報告書が私たちを配ったことになります。 | The report would have handed us out. |  |
+| `ms-pas-44.rule` | With saya, kami, kita, anda or awak as the doer, there is no di-: thing + (sudah) + saya + root. Surat itu sudah saya hantar. | する人が saya・kami・kita・anda・awak のときは di- を使いません。物＋(sudah)＋saya＋語根：Surat itu sudah saya hantar。 | When the doer is saya, kami, kita, anda, awak, do not use di-. Thing + (sudah) + saya + root: Surat itu sudah saya hantar. |  |
+| `ms-pas-45.options[1].meaning` | dipulangkan = be given back | dipulangkan＝返される | dipulangkan = be returned |  |
+| `ms-pas-45.options[1].why` | The fee is the subject, so di-. | 会費が主語なので di- です。 | The fee is the subject, so di-. |  |
+| `ms-pas-45.options[2].meaning` | pulang = go home | pulang＝家に帰る | pulang = go home |  |
+| `ms-pas-45.options[2].why` | Money does not go home by itself. | お金がひとりで帰るわけではありません。 | Money does not go home by itself. |  |
+| `ms-pas-45.options[3].meaning` | dipulangi = not a word in use | dipulangi＝使われない形 | dipulangi = a form not in use |  |
+| `ms-pas-45.options[3].why` | The fee moves back to you, so -kan. | 会費が戻るので -kan です。 | The fee goes back, so -kan. |  |
+| `ms-pas-45.rule` | tidak akan + di- = will not be. Formal and firm, without naming anyone. | tidak akan＋di-＝「〜されません」。だれも名指ししない、改まった断り方です。 | tidak akan + di- = "will not be". A formal refusal that names nobody. |  |
+| `ms-pas-46.rule` | di- + root (no meN-): menghantar → dihantar. The doer can follow with oleh, or be left out. | di-＋語根（meN- はつけない）：menghantar → dihantar。する人は oleh で続けるか、言いません。 | di- + root (do not add meN-): menghantar → dihantar. The doer follows with oleh or is not said. |  |
 
 ## focus (ms): ms-polite
 
@@ -8816,6 +9655,196 @@ content/focus/targets/ms/. Drafts for native review.
 | `ms-pre-44.options[3].why` | Dari marks where you start. The factory is the place you visit, with no preposition. | dari は出発点を表します。工場は訪問先なので、前置詞はいりません。 | dari expresses where you start. The factory is the place you visit, so no preposition. |  |
 | `ms-pre-44.rule` | Verbs such as melawat, memasuki and menghadiri take the place directly: melawat kilang, memasuki bilik. ke follows pergi, datang and masuk. | melawat, memasuki, menghadiri のような動詞は場所を直接とります：melawat kilang, memasuki bilik。ke は pergi, datang, masuk のあとに使います。日本語の「～に行く」の「に」は訳しません。 | Verbs like melawat, memasuki, menghadiri take the place directly. ke is used after pergi, datang, masuk. Don't translate the 'ni' of 'ni iku'. |  |
 | `ms-pre-45.rule` | memohon maaf + kepada + the person you apologise to, atas + the reason: memohon maaf kepada pelanggan atas kelewatan. | memohon maaf＋kepada＋謝る相手、atas＋理由：memohon maaf kepada pelanggan atas kelewatan。 | memohon maaf + kepada + person you apologise to, atas + reason. |  |
+
+## focus (ms): ms-sounds
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ms-sounds.title` | Sounds: l and r, e, and word endings | 発音：L と R・あいまいな e・語の終わり | Pronunciation: L and R, vague e, word endings | Bunyi: l dan r, e pepet, hujung kata |
+| `ms-sounds.summary` | Hear the difference (lusa or rusa, simpan or simpang) with your device's voice, then say it yourself. Practice only. | 端末の音声で違い（lusa か rusa か、simpan か simpang か）を聞き分け、自分でも言ってみます。練習専用です。 | Hear the difference (lusa or rusa, simpan or simpang) with the device's voice, then say it yourself. Practice only. | Dengar beza (lusa atau rusa, simpan atau simpang) dengan suara peranti, kemudian sebut sendiri. Latihan sahaja. |
+| `ms-sounds.topics.lr` | l and r | l と r | l and r | l dan r |
+| `ms-sounds.topics.e_u` | The weak e (beku) and u (buku) | あいまいな e（beku）と u（buku） | Vague e (beku) and u (buku) | e pepet (beku) dan u (buku) |
+| `ms-sounds.topics.ending` | Word endings: -n -ng -m, -k -t -p, -h | 語の終わり：-n -ng -m・-k -t -p・-h | Word endings: -n -ng -m, -k -t -p, -h | Hujung kata: -n -ng -m, -k -t -p, -h |
+| `ms-sounds.topics.katakana` | Beyond katakana: ti, tu, ng and ngg | カタカナにない音：ti・tu・ng・ngg | Sounds not in katakana: ti, tu, ng, ngg | Bunyi yang tiada dalam katakana: ti, tu, ng, ngg |
+| `ms-snd-01.options[1].meaning` | lusa = the day after tomorrow | lusa＝あさって | lusa = the day after tomorrow |  |
+| `ms-snd-01.options[1].why` | l: hold the tongue tip behind the top teeth and let the sound flow round the sides. | l：舌先を上の歯の裏につけたまま、舌の両側から声を出します。 | l: with the tongue tip kept behind the upper teeth, let the voice out from both sides. |  |
+| `ms-snd-01.options[2].meaning` | rusa = a deer | rusa＝鹿 | rusa = a deer |  |
+| `ms-snd-01.options[2].why` | r: tap the ridge once, like ラ in the middle of a word, or roll it lightly. | r：語の中の「ら」のように一度はじくか、軽くふるわせます。 | r: tap once like "ra" in the middle of a word, or trill lightly. |  |
+| `ms-snd-01.rule` | Japanese ラ行 sits between l and r, so the other word may be heard. l: tongue tip stays on the ridge. r: a quick tap or a light roll. | 日本語のラ行は l と r の間の音なので、別の言葉に聞こえることがあります。l は舌先を歯ぐきにつけたまま、r は軽くはじくか、ふるわせます。 | Japanese ra-row is between l and r, so it may sound like another word. For l keep the tongue tip on the gum; for r tap lightly or trill. |  |
+| `ms-snd-02.options[1].meaning` | beras = uncooked rice | beras＝米（炊く前） | beras = rice (uncooked) |  |
+| `ms-snd-02.options[1].why` | r: tap the ridge once, like ラ in the middle of a word, or roll it lightly. | r：語の中の「ら」のように一度はじくか、軽くふるわせます。 | r: tap once like "ra" in the middle of a word, or trill lightly. |  |
+| `ms-snd-02.options[2].meaning` | belas = teen, as in dua belas (12) | belas＝十いくつ（dua belas＝12） | belas = -teen (dua belas = 12) |  |
+| `ms-snd-02.options[2].why` | l: hold the tongue tip behind the top teeth and let the sound flow round the sides. | l：舌先を上の歯の裏につけたまま、舌の両側から声を出します。 | l: with the tongue tip kept behind the upper teeth, let the voice out from both sides. |  |
+| `ms-snd-02.rule` | Japanese ラ行 sits between l and r, so the other word may be heard. l: tongue tip stays on the ridge. r: a quick tap or a light roll. | 日本語のラ行は l と r の間の音なので、別の言葉に聞こえることがあります。l は舌先を歯ぐきにつけたまま、r は軽くはじくか、ふるわせます。 | Japanese ra-row is between l and r, so it may sound like another word. For l keep the tongue tip on the gum; for r tap lightly or trill. |  |
+| `ms-snd-03.options[1].meaning` | marah = angry | marah＝怒っている | marah = angry |  |
+| `ms-snd-03.options[1].why` | r: tap the ridge once, like ラ in the middle of a word, or roll it lightly. | r：語の中の「ら」のように一度はじくか、軽くふるわせます。 | r: tap once like "ra" in the middle of a word, or trill lightly. |  |
+| `ms-snd-03.options[2].meaning` | malah = in fact, even | malah＝それどころか | malah = in fact, even |  |
+| `ms-snd-03.options[2].why` | l: hold the tongue tip behind the top teeth and let the sound flow round the sides. | l：舌先を上の歯の裏につけたまま、舌の両側から声を出します。 | l: with the tongue tip kept behind the upper teeth, let the voice out from both sides. |  |
+| `ms-snd-03.rule` | Japanese ラ行 sits between l and r, so the other word may be heard. l: tongue tip stays on the ridge. r: a quick tap or a light roll. | 日本語のラ行は l と r の間の音なので、別の言葉に聞こえることがあります。l は舌先を歯ぐきにつけたまま、r は軽くはじくか、ふるわせます。 | Japanese ra-row is between l and r, so it may sound like another word. For l keep the tongue tip on the gum; for r tap lightly or trill. |  |
+| `ms-snd-04.options[1].meaning` | buku = a book | buku＝本 | buku = a book |  |
+| `ms-snd-04.options[1].why` | u: round the lips and push them forward, more than Japanese ウ. | u：日本語の「ウ」より唇を丸めて前に出します。 | u: round the lips and push forward more than Japanese u. |  |
+| `ms-snd-04.options[2].meaning` | beku = frozen | beku＝凍った | beku = frozen |  |
+| `ms-snd-04.options[2].why` | Weak e: relax the lips and jaw. Do not round the lips. | あいまいな e：唇とあごの力を抜きます。唇は丸めません。 | Vague e: relax lips and jaw. Do not round the lips. |  |
+| `ms-snd-04.rule` | The weak e is short, with the mouth half open and relaxed. Katakana writes it ウ or エ, and people then hear u or é. | あいまいな e は、口を半分開けて力を抜いた短い音です。カタカナの「ウ」「エ」で言うと、u や é に聞こえます。 | The vague e is a short sound with the mouth half open and relaxed. Said as katakana u or e, it is heard as u or é. |  |
+| `ms-snd-05.options[1].meaning` | kuning = yellow | kuning＝黄色 | kuning = yellow |  |
+| `ms-snd-05.options[1].why` | u: round the lips and push them forward, more than Japanese ウ. | u：日本語の「ウ」より唇を丸めて前に出します。 | u: round the lips and push forward more than Japanese u. |  |
+| `ms-snd-05.options[2].meaning` | kening = eyebrow | kening＝まゆ毛 | kening = eyebrow |  |
+| `ms-snd-05.options[2].why` | Weak e: relax the lips and jaw. Do not round the lips. | あいまいな e：唇とあごの力を抜きます。唇は丸めません。 | Vague e: relax lips and jaw. Do not round the lips. |  |
+| `ms-snd-05.rule` | The weak e is short, with the mouth half open and relaxed. Katakana writes it ウ or エ, and people then hear u or é. | あいまいな e は、口を半分開けて力を抜いた短い音です。カタカナの「ウ」「エ」で言うと、u や é に聞こえます。 | The vague e is a short sound with the mouth half open and relaxed. Said as katakana u or e, it is heard as u or é. |  |
+| `ms-snd-06.options[1].meaning` | hutan = a forest | hutan＝森 | hutan = a forest |  |
+| `ms-snd-06.options[1].why` | -n: finish with the tongue tip on the ridge behind the top teeth. | -n：舌先を上の歯の裏につけて終わります。 | -n: end with the tongue tip behind the upper teeth. |  |
+| `ms-snd-06.options[2].meaning` | hutang = a debt | hutang＝借金 | hutang = a debt |  |
+| `ms-snd-06.options[2].why` | -ng: finish with the back of the tongue up and the mouth open, like ん in 「まんが」. Add no グ. | -ng：口を開けたまま、舌の奥を上げて終わります。「まんが」の「ん」の音です。「グ」はつけません。 | -ng: end with the mouth open and the back of the tongue raised. The "n" in "manga". Do not add "gu". |  |
+| `ms-snd-06.rule` | Japanese ん changes with what follows, so -n, -ng and -m feel the same. In Malay they make different words. Mind where your mouth ends. | 日本語の「ん」は一つですが、マレー語の -n・-ng・-m は別の音で、言葉が変わります。口の終わりの形に気をつけましょう。 | Japanese "n" is one, but Malay -n, -ng, -m are different sounds and change the word. Mind the final shape of the mouth. |  |
+| `ms-snd-07.options[1].meaning` | simpang = a junction | simpang＝交差点、曲がり角 | simpang = a junction |  |
+| `ms-snd-07.options[1].why` | -ng: finish with the back of the tongue up and the mouth open, like ん in 「まんが」. Add no グ. | -ng：口を開けたまま、舌の奥を上げて終わります。「まんが」の「ん」の音です。「グ」はつけません。 | -ng: end with the mouth open and the back of the tongue raised. The "n" in "manga". Do not add "gu". |  |
+| `ms-snd-07.options[2].meaning` | simpan = to keep, put away | simpan＝しまう、保管する | simpan = to keep, put away |  |
+| `ms-snd-07.options[2].why` | -n: finish with the tongue tip on the ridge behind the top teeth. | -n：舌先を上の歯の裏につけて終わります。 | -n: end with the tongue tip behind the upper teeth. |  |
+| `ms-snd-07.rule` | Japanese ん changes with what follows, so -n, -ng and -m feel the same. In Malay they make different words. Mind where your mouth ends. | 日本語の「ん」は一つですが、マレー語の -n・-ng・-m は別の音で、言葉が変わります。口の終わりの形に気をつけましょう。 | Japanese "n" is one, but Malay -n, -ng, -m are different sounds and change the word. Mind the final shape of the mouth. |  |
+| `ms-snd-08.options[1].meaning` | pinggan = a plate | pinggan＝皿 | pinggan = a plate |  |
+| `ms-snd-08.options[1].why` | -n: finish with the tongue tip on the ridge behind the top teeth. | -n：舌先を上の歯の裏につけて終わります。 | -n: end with the tongue tip behind the upper teeth. |  |
+| `ms-snd-08.options[2].meaning` | pinggang = the waist | pinggang＝腰 | pinggang = the waist |  |
+| `ms-snd-08.options[2].why` | -ng: finish with the back of the tongue up and the mouth open, like ん in 「まんが」. Add no グ. | -ng：口を開けたまま、舌の奥を上げて終わります。「まんが」の「ん」の音です。「グ」はつけません。 | -ng: end with the mouth open and the back of the tongue raised. The "n" in "manga". Do not add "gu". |  |
+| `ms-snd-08.rule` | Japanese ん changes with what follows, so -n, -ng and -m feel the same. In Malay they make different words. Mind where your mouth ends. | 日本語の「ん」は一つですが、マレー語の -n・-ng・-m は別の音で、言葉が変わります。口の終わりの形に気をつけましょう。 | Japanese "n" is one, but Malay -n, -ng, -m are different sounds and change the word. Mind the final shape of the mouth. |  |
+| `ms-snd-09.options[1].meaning` | muda = young | muda＝若い | muda = young |  |
+| `ms-snd-09.options[1].why` | No stop at the end: the vowel stays open. | 最後は止めません。母音のまま終わります。 | No stop at the end. It ends with the vowel. |  |
+| `ms-snd-09.options[2].meaning` | mudah = easy | mudah＝簡単な | mudah = easy |  |
+| `ms-snd-09.options[2].why` | -h: let a little air out at the end, as if you breathe on glass. | -h：最後に、ガラスに息をかけるように少し息を出します。 | -h: let out a little breath at the end as if breathing on glass. |  |
+| `ms-snd-09.rule` | Final -h is a real sound: muda (young) and mudah (easy) are two words. | 語の終わりの -h も一つの音です。muda（若い）と mudah（簡単）は別の言葉です。 | Final -h is also a sound. muda (young) and mudah (easy) are different words. |  |
+| `ms-snd-10.options[1].meaning` | masa = time | masa＝時間 | masa = time |  |
+| `ms-snd-10.options[1].why` | No stop at the end: the vowel stays open. | 最後は止めません。母音のまま終わります。 | No stop at the end. It ends with the vowel. |  |
+| `ms-snd-10.options[2].meaning` | masak = to cook; ripe | masak＝料理する、熟した | masak = to cook, ripe |  |
+| `ms-snd-10.options[2].why` | -k: stop the breath in the throat, like the small っ in 「あっ」. | -k：「あっ」の「っ」のように、のどで息を止めます。 | -k: stop the breath at the throat, like the small tsu in "a!". |  |
+| `ms-snd-10.rule` | Final -k, -t and -p stop the sound without letting it go. No ク, ト or プ after them. | 語の終わりの -k・-t・-p は、音を止めるだけで離しません。「ク・ト・プ」と言いません。 | Final -k, -t, -p only stop the sound and are not released. Do not say "ku, to, pu". |  |
+| `ms-snd-11.rule` | Japanese ラ行 sits between l and r, so the other word may be heard. l: tongue tip stays on the ridge. r: a quick tap or a light roll. | 日本語のラ行は l と r の間の音なので、別の言葉に聞こえることがあります。l は舌先を歯ぐきにつけたまま、r は軽くはじくか、ふるわせます。 | Japanese ra-row is between l and r, so it may sound like another word. For l keep the tongue tip on the gum; for r tap lightly or trill. |  |
+| `ms-snd-12.rule` | enam and telur start with the weak e: relaxed and short, not エ or ウ. End enam with closed lips. | enam と telur の e はあいまいな音です。「エ」でも「ウ」でもありません。enam は唇を閉じて終わります。 | The e of enam and telur is vague. Neither "e" nor "u". End enam with the lips closed. |  |
+| `ms-snd-13.rule` | ayam ends with the lips closed, goreng with the mouth open. No ム and no グ. | ayam は唇を閉じて、goreng は口を開けて終わります。「ム」「グ」と言いません。 | ayam ends with lips closed, goreng with mouth open. Do not say "mu" or "gu". |  |
+| `ms-snd-14.rule` | tu is t + u, not ツ. ti is t + i, not チ. Keep the tongue tip at the teeth. | tu は「ツ」ではなく t＋u（トゥ）、ti は「チ」ではなく t＋i（ティ）です。 | tu is not "tsu" but t + u; ti is not "chi" but t + i. |  |
+| `ms-snd-15.options[1].meaning` | tali = a rope, string | tali＝ひも、ロープ | tali = rope, string |  |
+| `ms-snd-15.options[1].why` | l: hold the tongue tip behind the top teeth and let the sound flow round the sides. | l：舌先を上の歯の裏につけたまま、舌の両側から声を出します。 | l: with the tongue tip kept behind the upper teeth, let the voice out from both sides. |  |
+| `ms-snd-15.options[2].meaning` | tari = a dance | tari＝踊り | tari = a dance |  |
+| `ms-snd-15.options[2].why` | r: tap the ridge once, like ラ in the middle of a word, or roll it lightly. | r：語の中の「ら」のように一度はじくか、軽くふるわせます。 | r: tap once like "ra" in the middle of a word, or trill lightly. |  |
+| `ms-snd-15.rule` | Japanese ラ行 sits between l and r, so the other word may be heard. l: tongue tip stays on the ridge. r: a quick tap or a light roll. | 日本語のラ行は l と r の間の音なので、別の言葉に聞こえることがあります。l は舌先を歯ぐきにつけたまま、r は軽くはじくか、ふるわせます。 | Japanese ra-row is between l and r, so it may sound like another word. For l keep the tongue tip on the gum; for r tap lightly or trill. |  |
+| `ms-snd-16.options[1].meaning` | balu = a widow | balu＝未亡人 | balu = a widow |  |
+| `ms-snd-16.options[1].why` | l: hold the tongue tip behind the top teeth and let the sound flow round the sides. | l：舌先を上の歯の裏につけたまま、舌の両側から声を出します。 | l: with the tongue tip kept behind the upper teeth, let the voice out from both sides. |  |
+| `ms-snd-16.options[2].meaning` | baru = new; just now | baru＝新しい、〜したばかり | baru = new, just |  |
+| `ms-snd-16.options[2].why` | r: tap the ridge once, like ラ in the middle of a word, or roll it lightly. | r：語の中の「ら」のように一度はじくか、軽くふるわせます。 | r: tap once like "ra" in the middle of a word, or trill lightly. |  |
+| `ms-snd-16.rule` | Japanese ラ行 sits between l and r, so the other word may be heard. l: tongue tip stays on the ridge. r: a quick tap or a light roll. | 日本語のラ行は l と r の間の音なので、別の言葉に聞こえることがあります。l は舌先を歯ぐきにつけたまま、r は軽くはじくか、ふるわせます。 | Japanese ra-row is between l and r, so it may sound like another word. For l keep the tongue tip on the gum; for r tap lightly or trill. |  |
+| `ms-snd-17.options[1].meaning` | arah = a direction | arah＝方向 | arah = a direction |  |
+| `ms-snd-17.options[1].why` | r: tap the ridge once, like ラ in the middle of a word, or roll it lightly. | r：語の中の「ら」のように一度はじくか、軽くふるわせます。 | r: tap once like "ra" in the middle of a word, or trill lightly. |  |
+| `ms-snd-17.options[2].meaning` | alah = allergic (to) | alah＝アレルギーがある | alah = allergic |  |
+| `ms-snd-17.options[2].why` | l: hold the tongue tip behind the top teeth and let the sound flow round the sides. | l：舌先を上の歯の裏につけたまま、舌の両側から声を出します。 | l: with the tongue tip kept behind the upper teeth, let the voice out from both sides. |  |
+| `ms-snd-17.rule` | Japanese ラ行 sits between l and r, so the other word may be heard. l: tongue tip stays on the ridge. r: a quick tap or a light roll. | 日本語のラ行は l と r の間の音なので、別の言葉に聞こえることがあります。l は舌先を歯ぐきにつけたまま、r は軽くはじくか、ふるわせます。 | Japanese ra-row is between l and r, so it may sound like another word. For l keep the tongue tip on the gum; for r tap lightly or trill. |  |
+| `ms-snd-18.options[1].meaning` | pesat = fast (growth) | pesat＝（発展が）急速な | pesat = rapid (growth) |  |
+| `ms-snd-18.options[1].why` | Weak e: relax the lips and jaw. Do not round the lips. | あいまいな e：唇とあごの力を抜きます。唇は丸めません。 | Vague e: relax lips and jaw. Do not round the lips. |  |
+| `ms-snd-18.options[2].meaning` | pusat = a centre | pusat＝中心、センター | pusat = a centre |  |
+| `ms-snd-18.options[2].why` | u: round the lips and push them forward, more than Japanese ウ. | u：日本語の「ウ」より唇を丸めて前に出します。 | u: round the lips and push forward more than Japanese u. |  |
+| `ms-snd-18.rule` | The weak e is short, with the mouth half open and relaxed. Katakana writes it ウ or エ, and people then hear u or é. | あいまいな e は、口を半分開けて力を抜いた短い音です。カタカナの「ウ」「エ」で言うと、u や é に聞こえます。 | The vague e is a short sound with the mouth half open and relaxed. Said as katakana u or e, it is heard as u or é. |  |
+| `ms-snd-19.options[1].meaning` | selam = to dive | selam＝潜る | selam = to dive |  |
+| `ms-snd-19.options[1].why` | Weak e: relax the lips and jaw. Do not round the lips. | あいまいな e：唇とあごの力を抜きます。唇は丸めません。 | Vague e: relax lips and jaw. Do not round the lips. |  |
+| `ms-snd-19.options[2].meaning` | sulam = embroidery | sulam＝刺しゅう | sulam = embroidery |  |
+| `ms-snd-19.options[2].why` | u: round the lips and push them forward, more than Japanese ウ. | u：日本語の「ウ」より唇を丸めて前に出します。 | u: round the lips and push forward more than Japanese u. |  |
+| `ms-snd-19.rule` | The weak e is short, with the mouth half open and relaxed. Katakana writes it ウ or エ, and people then hear u or é. | あいまいな e は、口を半分開けて力を抜いた短い音です。カタカナの「ウ」「エ」で言うと、u や é に聞こえます。 | The vague e is a short sound with the mouth half open and relaxed. Said as katakana u or e, it is heard as u or é. |  |
+| `ms-snd-20.options[1].meaning` | kera = a monkey | kera＝猿 | kera = a monkey |  |
+| `ms-snd-20.options[1].why` | Weak e: relax the lips and jaw. Do not round the lips. | あいまいな e：唇とあごの力を抜きます。唇は丸めません。 | Vague e: relax lips and jaw. Do not round the lips. |  |
+| `ms-snd-20.options[2].meaning` | kura = the spleen; also in kura-kura, a tortoise | kura＝脾臓。kura-kura＝亀 | kura = the spleen. kura-kura = a tortoise |  |
+| `ms-snd-20.options[2].why` | u: round the lips and push them forward, more than Japanese ウ. | u：日本語の「ウ」より唇を丸めて前に出します。 | u: round the lips and push forward more than Japanese u. |  |
+| `ms-snd-20.rule` | The weak e is short, with the mouth half open and relaxed. Katakana writes it ウ or エ, and people then hear u or é. | あいまいな e は、口を半分開けて力を抜いた短い音です。カタカナの「ウ」「エ」で言うと、u や é に聞こえます。 | The vague e is a short sound with the mouth half open and relaxed. Said as katakana u or e, it is heard as u or é. |  |
+| `ms-snd-21.options[1].meaning` | tingkat = a floor, a level | tingkat＝階 | tingkat = a floor |  |
+| `ms-snd-21.options[1].why` | -t: stop with the tongue tip behind the top teeth. Do not let go. | -t：舌先を上の歯の裏につけて止めます。離しません。 | -t: stop with the tongue tip behind the upper teeth. Do not release. |  |
+| `ms-snd-21.options[2].meaning` | tingkap = a window | tingkap＝窓 | tingkap = a window |  |
+| `ms-snd-21.options[2].why` | -p: stop with the lips closed. Do not let go. | -p：唇を閉じて止めます。離しません。 | -p: stop with lips closed. Do not release. |  |
+| `ms-snd-21.rule` | Final -k, -t and -p stop the sound without letting it go. No ク, ト or プ after them. | 語の終わりの -k・-t・-p は、音を止めるだけで離しません。「ク・ト・プ」と言いません。 | Final -k, -t, -p only stop the sound and are not released. Do not say "ku, to, pu". |  |
+| `ms-snd-22.options[1].meaning` | sikap = attitude | sikap＝態度 | sikap = attitude |  |
+| `ms-snd-22.options[1].why` | -p: stop with the lips closed. Do not let go. | -p：唇を閉じて止めます。離しません。 | -p: stop with lips closed. Do not release. |  |
+| `ms-snd-22.options[2].meaning` | sikat = a comb | sikat＝くし | sikat = a comb |  |
+| `ms-snd-22.options[2].why` | -t: stop with the tongue tip behind the top teeth. Do not let go. | -t：舌先を上の歯の裏につけて止めます。離しません。 | -t: stop with the tongue tip behind the upper teeth. Do not release. |  |
+| `ms-snd-22.rule` | Final -k, -t and -p stop the sound without letting it go. No ク, ト or プ after them. | 語の終わりの -k・-t・-p は、音を止めるだけで離しません。「ク・ト・プ」と言いません。 | Final -k, -t, -p only stop the sound and are not released. Do not say "ku, to, pu". |  |
+| `ms-snd-23.options[1].meaning` | malam = night | malam＝夜 | malam = night |  |
+| `ms-snd-23.options[1].why` | -m: finish with the lips closed. Add no ム. | -m：唇を閉じて終わります。「ム」と言いません。 | -m: end with lips closed. Do not say "mu". |  |
+| `ms-snd-23.options[2].meaning` | malang = unlucky | malang＝不運な | malang = unlucky |  |
+| `ms-snd-23.options[2].why` | -ng: finish with the back of the tongue up and the mouth open, like ん in 「まんが」. Add no グ. | -ng：口を開けたまま、舌の奥を上げて終わります。「まんが」の「ん」の音です。「グ」はつけません。 | -ng: end with the mouth open and the back of the tongue raised. The "n" in "manga". Do not add "gu". |  |
+| `ms-snd-23.rule` | Japanese ん changes with what follows, so -n, -ng and -m feel the same. In Malay they make different words. Mind where your mouth ends. | 日本語の「ん」は一つですが、マレー語の -n・-ng・-m は別の音で、言葉が変わります。口の終わりの形に気をつけましょう。 | Japanese "n" is one, but Malay -n, -ng, -m are different sounds and change the word. Mind the final shape of the mouth. |  |
+| `ms-snd-24.options[1].meaning` | bawa = to bring, carry | bawa＝運ぶ、持って行く | bawa = to carry, take |  |
+| `ms-snd-24.options[1].why` | No stop at the end: the vowel stays open. | 最後は止めません。母音のまま終わります。 | No stop at the end. It ends with the vowel. |  |
+| `ms-snd-24.options[2].meaning` | bawah = below, under | bawah＝下 | bawah = below |  |
+| `ms-snd-24.options[2].why` | -h: let a little air out at the end, as if you breathe on glass. | -h：最後に、ガラスに息をかけるように少し息を出します。 | -h: let out a little breath at the end as if breathing on glass. |  |
+| `ms-snd-24.rule` | Final -h is a real sound: bawa (carry) and bawah (below) are two words. | 語の終わりの -h も一つの音です。bawa（運ぶ）と bawah（下）は別の言葉です。 | Final -h is also a sound. bawa (carry) and bawah (below) are different words. |  |
+| `ms-snd-25.options[1].meaning` | tinta = printer ink | tinta＝（印刷用の）インク | tinta = (printing) ink |  |
+| `ms-snd-25.options[1].why` | ti: t + i with the tongue tip at the teeth. | ti：舌先を歯の裏につけて「ティ」。 | ti: tongue tip behind the teeth, "ti". |  |
+| `ms-snd-25.options[2].meaning` | cinta = love | cinta＝愛 | cinta = love |  |
+| `ms-snd-25.options[2].why` | ci: like チ. | ci：「チ」と同じです。 | ci: the same as "chi". |  |
+| `ms-snd-25.rule` | Katakana has チ but no ti of its own, so tinta (ink) turns into cinta (love). Practise ティ. | 日本語にはもともと ti の音がないので、tinta（インク）が cinta（愛）になりがちです。「ティ」と言いましょう。 | Japanese originally lacks "ti", so tinta (ink) tends to become cinta (love). Say "ti". |  |
+| `ms-snd-26.rule` | Japanese ラ行 sits between l and r, so the other word may be heard. l: tongue tip stays on the ridge. r: a quick tap or a light roll. | 日本語のラ行は l と r の間の音なので、別の言葉に聞こえることがあります。l は舌先を歯ぐきにつけたまま、r は軽くはじくか、ふるわせます。 | Japanese ra-row is between l and r, so it may sound like another word. For l keep the tongue tip on the gum; for r tap lightly or trill. |  |
+| `ms-snd-27.rule` | Every e here is weak. Say penat and sebentar with a relaxed mouth, not ペナット or スブンタル. | ここの e はどれもあいまいな音です。「ペナット」「スブンタル」にならないように、口の力を抜きます。 | Every e here is vague. Relax the mouth so it does not become "penatto", "subuntaru". |  |
+| `ms-snd-28.rule` | Final -k, -t and -p stop the sound without letting it go. No ク, ト or プ after them. | 語の終わりの -k・-t・-p は、音を止めるだけで離しません。「ク・ト・プ」と言いません。 | Final -k, -t, -p only stop the sound and are not released. Do not say "ku, to, pu". |  |
+| `ms-snd-29.rule` | ngg = ng + g, as in 「まんが」 said with a clear ガ. ng alone (bunga, dengan) has no g after it. | ngg は「ん」＋はっきりした「グ・ガ」です。ng だけ（bunga, dengan）のときは、鼻にかかった「が」で、はっきりした「ガ」は入りません。 | ngg is "n" + a clear "g". With ng alone (bunga, dengan) it is a nasal "ga" without a clear "g". |  |
+| `ms-snd-30.options[1].meaning` | luas = wide, spacious | luas＝広い | luas = wide |  |
+| `ms-snd-30.options[1].why` | l: hold the tongue tip behind the top teeth and let the sound flow round the sides. | l：舌先を上の歯の裏につけたまま、舌の両側から声を出します。 | l: with the tongue tip kept behind the upper teeth, let the voice out from both sides. |  |
+| `ms-snd-30.options[2].meaning` | ruas = a segment, a section | ruas＝（竹などの）節、区間 | ruas = a joint (of bamboo), a section |  |
+| `ms-snd-30.options[2].why` | r: tap the ridge once, like ラ in the middle of a word, or roll it lightly. | r：語の中の「ら」のように一度はじくか、軽くふるわせます。 | r: tap once like "ra" in the middle of a word, or trill lightly. |  |
+| `ms-snd-30.rule` | Japanese ラ行 sits between l and r, so the other word may be heard. l: tongue tip stays on the ridge. r: a quick tap or a light roll. | 日本語のラ行は l と r の間の音なので、別の言葉に聞こえることがあります。l は舌先を歯ぐきにつけたまま、r は軽くはじくか、ふるわせます。 | Japanese ra-row is between l and r, so it may sound like another word. For l keep the tongue tip on the gum; for r tap lightly or trill. |  |
+| `ms-snd-31.options[1].meaning` | laba = profit | laba＝利益 | laba = profit |  |
+| `ms-snd-31.options[1].why` | l: hold the tongue tip behind the top teeth and let the sound flow round the sides. | l：舌先を上の歯の裏につけたまま、舌の両側から声を出します。 | l: with the tongue tip kept behind the upper teeth, let the voice out from both sides. |  |
+| `ms-snd-31.options[2].meaning` | raba = to feel, grope | raba＝手さぐりする、触る | raba = to grope, touch |  |
+| `ms-snd-31.options[2].why` | r: tap the ridge once, like ラ in the middle of a word, or roll it lightly. | r：語の中の「ら」のように一度はじくか、軽くふるわせます。 | r: tap once like "ra" in the middle of a word, or trill lightly. |  |
+| `ms-snd-31.rule` | Japanese ラ行 sits between l and r, so the other word may be heard. l: tongue tip stays on the ridge. r: a quick tap or a light roll. | 日本語のラ行は l と r の間の音なので、別の言葉に聞こえることがあります。l は舌先を歯ぐきにつけたまま、r は軽くはじくか、ふるわせます。 | Japanese ra-row is between l and r, so it may sound like another word. For l keep the tongue tip on the gum; for r tap lightly or trill. |  |
+| `ms-snd-32.options[1].meaning` | palang = a bar, a cross | palang＝横木、十字 | palang = a bar, a cross |  |
+| `ms-snd-32.options[1].why` | l: hold the tongue tip behind the top teeth and let the sound flow round the sides. | l：舌先を上の歯の裏につけたまま、舌の両側から声を出します。 | l: with the tongue tip kept behind the upper teeth, let the voice out from both sides. |  |
+| `ms-snd-32.options[2].meaning` | parang = a machete | parang＝なた | parang = a machete |  |
+| `ms-snd-32.options[2].why` | r: tap the ridge once, like ラ in the middle of a word, or roll it lightly. | r：語の中の「ら」のように一度はじくか、軽くふるわせます。 | r: tap once like "ra" in the middle of a word, or trill lightly. |  |
+| `ms-snd-32.rule` | Japanese ラ行 sits between l and r, so the other word may be heard. l: tongue tip stays on the ridge. r: a quick tap or a light roll. | 日本語のラ行は l と r の間の音なので、別の言葉に聞こえることがあります。l は舌先を歯ぐきにつけたまま、r は軽くはじくか、ふるわせます。 | Japanese ra-row is between l and r, so it may sound like another word. For l keep the tongue tip on the gum; for r tap lightly or trill. |  |
+| `ms-snd-33.options[1].meaning` | petik = to pick; to quote | petik＝摘む、引用する | petik = to pick, to quote |  |
+| `ms-snd-33.options[1].why` | Weak e: relax the lips and jaw. Do not round the lips. | あいまいな e：唇とあごの力を抜きます。唇は丸めません。 | Vague e: relax lips and jaw. Do not round the lips. |  |
+| `ms-snd-33.options[2].meaning` | putik = a young fruit | putik＝実になりかけた若い実 | putik = a young fruit forming |  |
+| `ms-snd-33.options[2].why` | u: round the lips and push them forward, more than Japanese ウ. | u：日本語の「ウ」より唇を丸めて前に出します。 | u: round the lips and push forward more than Japanese u. |  |
+| `ms-snd-33.rule` | The weak e is short, with the mouth half open and relaxed. Katakana writes it ウ or エ, and people then hear u or é. | あいまいな e は、口を半分開けて力を抜いた短い音です。カタカナの「ウ」「エ」で言うと、u や é に聞こえます。 | The vague e is a short sound with the mouth half open and relaxed. Said as katakana u or e, it is heard as u or é. |  |
+| `ms-snd-34.options[1].meaning` | beli = to buy | beli＝買う | beli = to buy |  |
+| `ms-snd-34.options[1].why` | Weak e: relax the lips and jaw. Do not round the lips. | あいまいな e：唇とあごの力を抜きます。唇は丸めません。 | Vague e: relax lips and jaw. Do not round the lips. |  |
+| `ms-snd-34.options[2].meaning` | buli = to bully | buli＝いじめる | buli = to bully |  |
+| `ms-snd-34.options[2].why` | u: round the lips and push them forward, more than Japanese ウ. | u：日本語の「ウ」より唇を丸めて前に出します。 | u: round the lips and push forward more than Japanese u. |  |
+| `ms-snd-34.rule` | The weak e is short, with the mouth half open and relaxed. Katakana writes it ウ or エ, and people then hear u or é. | あいまいな e は、口を半分開けて力を抜いた短い音です。カタカナの「ウ」「エ」で言うと、u や é に聞こえます。 | The vague e is a short sound with the mouth half open and relaxed. Said as katakana u or e, it is heard as u or é. |  |
+| `ms-snd-35.options[1].meaning` | makan = to eat | makan＝食べる | makan = to eat |  |
+| `ms-snd-35.options[1].why` | -n: finish with the tongue tip on the ridge behind the top teeth. | -n：舌先を上の歯の裏につけて終わります。 | -n: end with the tongue tip behind the upper teeth. |  |
+| `ms-snd-35.options[2].meaning` | makam = a royal tomb | makam＝（王などの）墓 | makam = a (royal) tomb |  |
+| `ms-snd-35.options[2].why` | -m: finish with the lips closed. Add no ム. | -m：唇を閉じて終わります。「ム」と言いません。 | -m: end with lips closed. Do not say "mu". |  |
+| `ms-snd-35.rule` | Japanese ん changes with what follows, so -n, -ng and -m feel the same. In Malay they make different words. Mind where your mouth ends. | 日本語の「ん」は一つですが、マレー語の -n・-ng・-m は別の音で、言葉が変わります。口の終わりの形に気をつけましょう。 | Japanese "n" is one, but Malay -n, -ng, -m are different sounds and change the word. Mind the final shape of the mouth. |  |
+| `ms-snd-36.options[1].meaning` | padan = to match, fit | padan＝合う | padan = to match |  |
+| `ms-snd-36.options[1].why` | -n: finish with the tongue tip on the ridge behind the top teeth. | -n：舌先を上の歯の裏につけて終わります。 | -n: end with the tongue tip behind the upper teeth. |  |
+| `ms-snd-36.options[2].meaning` | padang = a field | padang＝広場、運動場 | padang = a field |  |
+| `ms-snd-36.options[2].why` | -ng: finish with the back of the tongue up and the mouth open, like ん in 「まんが」. Add no グ. | -ng：口を開けたまま、舌の奥を上げて終わります。「まんが」の「ん」の音です。「グ」はつけません。 | -ng: end with the mouth open and the back of the tongue raised. The "n" in "manga". Do not add "gu". |  |
+| `ms-snd-36.rule` | Japanese ん changes with what follows, so -n, -ng and -m feel the same. In Malay they make different words. Mind where your mouth ends. | 日本語の「ん」は一つですが、マレー語の -n・-ng・-m は別の音で、言葉が変わります。口の終わりの形に気をつけましょう。 | Japanese "n" is one, but Malay -n, -ng, -m are different sounds and change the word. Mind the final shape of the mouth. |  |
+| `ms-snd-37.options[1].meaning` | dalam = in; deep | dalam＝中、深い | dalam = in, deep |  |
+| `ms-snd-37.options[1].why` | -m: finish with the lips closed. Add no ム. | -m：唇を閉じて終わります。「ム」と言いません。 | -m: end with lips closed. Do not say "mu". |  |
+| `ms-snd-37.options[2].meaning` | dalang = a shadow-play master; the one behind a plot | dalang＝影絵芝居の人形遣い、黒幕 | dalang = a shadow puppeteer, a mastermind |  |
+| `ms-snd-37.options[2].why` | -ng: finish with the back of the tongue up and the mouth open, like ん in 「まんが」. Add no グ. | -ng：口を開けたまま、舌の奥を上げて終わります。「まんが」の「ん」の音です。「グ」はつけません。 | -ng: end with the mouth open and the back of the tongue raised. The "n" in "manga". Do not add "gu". |  |
+| `ms-snd-37.rule` | Japanese ん changes with what follows, so -n, -ng and -m feel the same. In Malay they make different words. Mind where your mouth ends. | 日本語の「ん」は一つですが、マレー語の -n・-ng・-m は別の音で、言葉が変わります。口の終わりの形に気をつけましょう。 | Japanese "n" is one, but Malay -n, -ng, -m are different sounds and change the word. Mind the final shape of the mouth. |  |
+| `ms-snd-38.options[1].meaning` | kata = word; to say | kata＝言葉、言う | kata = word, to say |  |
+| `ms-snd-38.options[1].why` | No stop at the end: the vowel stays open. | 最後は止めません。母音のまま終わります。 | No stop at the end. It ends with the vowel. |  |
+| `ms-snd-38.options[2].meaning` | katak = a frog | katak＝かえる | katak = a frog |  |
+| `ms-snd-38.options[2].why` | -k: stop the breath in the throat, like the small っ in 「あっ」. | -k：「あっ」の「っ」のように、のどで息を止めます。 | -k: stop the breath at the throat, like the small tsu in "a!". |  |
+| `ms-snd-38.rule` | Final -k, -t and -p stop the sound without letting it go. No ク, ト or プ after them. | 語の終わりの -k・-t・-p は、音を止めるだけで離しません。「ク・ト・プ」と言いません。 | Final -k, -t, -p only stop the sound and are not released. Do not say "ku, to, pu". |  |
+| `ms-snd-39.options[1].meaning` | kilat = lightning; express | kilat＝稲妻、速達の | kilat = lightning, express |  |
+| `ms-snd-39.options[1].why` | -t: stop with the tongue tip behind the top teeth. Do not let go. | -t：舌先を上の歯の裏につけて止めます。離しません。 | -t: stop with the tongue tip behind the upper teeth. Do not release. |  |
+| `ms-snd-39.options[2].meaning` | kilap = a shine | kilap＝つや | kilap = a gloss |  |
+| `ms-snd-39.options[2].why` | -p: stop with the lips closed. Do not let go. | -p：唇を閉じて止めます。離しません。 | -p: stop with lips closed. Do not release. |  |
+| `ms-snd-39.rule` | Final -k, -t and -p stop the sound without letting it go. No ク, ト or プ after them. | 語の終わりの -k・-t・-p は、音を止めるだけで離しません。「ク・ト・プ」と言いません。 | Final -k, -t, -p only stop the sound and are not released. Do not say "ku, to, pu". |  |
+| `ms-snd-40.options[1].meaning` | syarat = a condition | syarat＝条件 | syarat = a condition |  |
+| `ms-snd-40.options[1].why` | sy: like シャ. | sy：「シャ」の音です。 | sy: the "sha" sound. |  |
+| `ms-snd-40.options[2].meaning` | sarat = heavily loaded | sarat＝（荷物で）いっぱいの | sarat = heavily loaded |  |
+| `ms-snd-40.options[2].why` | s: like サ, with no シャ in it. | s：「サ」の音です。 | s: the "sa" sound. |  |
+| `ms-snd-40.rule` | sy is シャ and s is サ. Take care with si, too: say スィ (siapa, sila), not シ. | sy は「シャ」、s は「サ」です。si にも注意：「シ」ではなく「スィ」（siapa, sila）。 | sy is "sha", s is "sa". Also beware si: not "shi" but "si" (siapa, sila). |  |
+| `ms-snd-41.options[1].meaning` | tiri = step-, as in ibu tiri | tiri＝継〜（ibu tiri＝継母） | tiri = step- (ibu tiri = stepmother) |  |
+| `ms-snd-41.options[1].why` | ti: t + i with the tongue tip at the teeth. | ti：舌先を歯の裏につけて「ティ」。 | ti: tongue tip behind the teeth, "ti". |  |
+| `ms-snd-41.options[2].meaning` | ciri = a feature | ciri＝特徴 | ciri = a feature |  |
+| `ms-snd-41.options[2].why` | ci: like チ. | ci：「チ」と同じです。 | ci: the same as "chi". |  |
+| `ms-snd-41.rule` | Katakana has チ but no ti of its own, so tiri and ciri run together. Practise ティ. | 日本語にはもともと ti の音がないので、tiri と ciri が同じになりがちです。「ティ」と言いましょう。 | Japanese originally lacks "ti", so tiri and ciri tend to sound the same. Say "ti". |  |
+| `ms-snd-42.rule` | Japanese ラ行 sits between l and r, so the other word may be heard. l: tongue tip stays on the ridge. r: a quick tap or a light roll. | 日本語のラ行は l と r の間の音なので、別の言葉に聞こえることがあります。l は舌先を歯ぐきにつけたまま、r は軽くはじくか、ふるわせます。 | Japanese ra-row is between l and r, so it may sound like another word. For l keep the tongue tip on the gum; for r tap lightly or trill. |  |
+| `ms-snd-43.rule` | Selamat, ke and perasmian all have the weak e. Not セラマット. | Selamat, ke, perasmian の e はあいまいな音です。「セラマット」になりません。 | The e of Selamat, ke, perasmian is vague. It does not become "seramatto". |  |
+| `ms-snd-44.rule` | Five endings in one line: -ng, -n, -n, -t, -t. Finish each one with no extra vowel. | 1つの文に五つの語尾：-ng・-n・-n・-t・-t。どれも後に母音をつけずに終わります。 | Five endings in one sentence: -ng, -n, -n, -t, -t. End each without adding a vowel. |  |
+| `ms-snd-45.rule` | Final -k, -t and -p stop the sound without letting it go. No ク, ト or プ after them. | 語の終わりの -k・-t・-p は、音を止めるだけで離しません。「ク・ト・プ」と言いません。 | Final -k, -t, -p only stop the sound and are not released. Do not say "ku, to, pu". |  |
+| `ms-snd-46.rule` | bangunan and tengah have ng with no clear g after it. tinggi has ng + g. | bangunan と tengah の ng の後に、はっきりした g はありません。tinggi は ng＋g です。 | No clear g after the ng of bangunan and tengah. tinggi is ng + g. |  |
+| `ms-snd-47.rule` | si is スィ and tu is トゥ: situasi, not シツアシ. tiga is ティガ, not チガ. | si は「スィ」、tu は「トゥ」：situasi は「シツアシ」ではありません。tiga は「チガ」ではなく「ティガ」です。 | si is "si", tu is "tu": situasi is not "shitsuashi". tiga is not "chiga" but "tiga". |  |
 
 ## focus (ms): ms-talk
 
@@ -11456,6 +12485,291 @@ content/focus/targets/ja/. Drafts for native review.
 | `ja-asp-44.rule` | Since + work still going on: 〜から〜ております. 〜ます alone sounds like the future, and 〜ました closes the matter. |  |  | Sejak + kerja yang masih berjalan: 〜から〜ております. 〜ます sahaja berbunyi seperti masa depan, dan 〜ました menutup perkara itu. |
 | `ja-asp-45.rule` | ただいま〜ておりますので、少々お待ちください = I'm in the middle of it now, so please wait a moment. |  |  | ただいま〜ておりますので、少々お待ちください = saya sedang melakukannya sekarang, jadi sila tunggu sebentar. |
 
+## focus (ja): ja-counters
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ja-counters.title` | Counting things, people and time | 数え方：もの・人・時間 |  | Mengira benda, orang dan masa |
+| `ja-counters.summary` | 枚, 本, 台, 人 and friends, with their sound changes, days and hours. Malay has orang, ekor and buah too, but the groups and the word order differ. | 枚・本・台・人など、音の変化、日にちと時間。マレー語にも orang・ekor・buah がありますが、分け方と語順がちがいます。 |  | 枚, 本, 台, 人 dan lain-lain, dengan perubahan bunyi, hari dan jam. Bahasa Melayu juga ada orang, ekor dan buah, tetapi kumpulan dan susunannya berbeza. |
+| `ja-counters.topics.things` | Which counter? 枚・本・台・冊・個 | どの助数詞？ 枚・本・台・冊・個 |  | Penjodoh yang mana? 枚・本・台・冊・個 |
+| `ja-counters.topics.people_days` | People, days and dates | 人・日にち・日付 |  | Orang, hari dan tarikh |
+| `ja-counters.topics.time_money` | Length of time, times and money | 時間の長さ・回数・お金 |  | Tempoh, kekerapan dan wang |
+| `ja-counters.topics.order` | Where the number goes, and "about", "only", "each" | 数の位置と「ぐらい・だけ・ずつ」 |  | Kedudukan nombor, serta "kira-kira", "sahaja", "setiap" |
+| `ja-cnt-01.options[1].meaning` | 枚 = sheets; flat, thin things |  |  | 枚 = helai, keping; benda nipis |
+| `ja-cnt-01.options[1].why` | Paper, tickets, shirts and plates take 枚. |  |  | Kertas, tiket, baju dan pinggan menggunakan 枚. |
+| `ja-cnt-01.options[2].meaning` | 本 = long, thin things: pens, bottles, umbrellas |  |  | 本 = batang; benda panjang: pen, botol, payung |
+| `ja-cnt-01.options[2].why` | 本 also means "book", but it does not count sheets or books. |  |  | 本 juga bermaksud "buku", tetapi ia tidak mengira kertas atau buku. |
+| `ja-cnt-01.options[3].meaning` | 台 = machines and vehicles |  |  | 台 = buah; mesin dan kenderaan |
+| `ja-cnt-01.options[3].why` | The printer is 一台, the paper is 三枚. |  |  | Pencetak ialah 一台, kertas 三枚. |
+| `ja-cnt-01.rule` | 枚 flat things, 本 long things, 台 machines and cars, 冊 books, 個 small lumps, 杯 cups. つ (一つ, 二つ) works for most things up to nine. |  |  | 枚 benda nipis, 本 benda panjang, 台 mesin dan kereta, 冊 buku, 個 benda kecil, 杯 cawan. つ (一つ, 二つ) boleh untuk kebanyakan benda hingga sembilan. |
+| `ja-cnt-02.options[1].meaning` | 本 = bottles and other long things; here じゅっぽん |  |  | 本 = botol dan benda panjang; di sini じゅっぽん |
+| `ja-cnt-02.options[1].why` | Bottles, pens, umbrellas and trains take 本. |  |  | Botol, pen, payung dan kereta api menggunakan 本. |
+| `ja-cnt-02.options[2].meaning` | 杯 = cups and glasses of a drink |  |  | 杯 = cawan atau gelas minuman |
+| `ja-cnt-02.options[2].why` | 杯 counts what is poured in a cup. These are closed bottles. |  |  | 杯 mengira minuman dalam cawan. Ini botol bertutup. |
+| `ja-cnt-02.options[3].meaning` | 冊 = books and notebooks |  |  | 冊 = buku dan buku nota |
+| `ja-cnt-02.options[3].why` | 冊 is only for bound books. |  |  | 冊 hanya untuk buku berjilid. |
+| `ja-cnt-02.rule` | 枚 flat things, 本 long things, 台 machines and cars, 冊 books, 個 small lumps, 杯 cups. つ (一つ, 二つ) works for most things up to nine. |  |  | 枚 benda nipis, 本 benda panjang, 台 mesin dan kereta, 冊 buku, 個 benda kecil, 杯 cawan. つ (一つ, 二つ) boleh untuk kebanyakan benda hingga sembilan. |
+| `ja-cnt-03.options[1].meaning` | 台 = cars, machines, computers |  |  | 台 = buah; kereta, mesin, komputer |
+| `ja-cnt-03.options[1].why` | Malay "buah" is wide. Japanese uses 台 for vehicles and machines. |  |  | "Buah" luas penggunaannya. Bahasa Jepun guna 台 untuk kenderaan dan mesin. |
+| `ja-cnt-03.options[2].meaning` | 個 = small lumps: boxes, sweets, parts |  |  | 個 = biji, buah; benda kecil: kotak, gula-gula, alat ganti |
+| `ja-cnt-03.options[2].why` | Malay "buah" can tempt you to use 個 for everything. |  |  | "Buah" menyebabkan anda mahu guna 個 untuk semua benda. |
+| `ja-cnt-03.options[3].meaning` | 匹 = small animals: cats, dogs, fish |  |  | 匹 = ekor; haiwan kecil: kucing, anjing, ikan |
+| `ja-cnt-03.options[3].why` | 匹 is for animals, not cars. |  |  | 匹 untuk haiwan, bukan kereta. |
+| `ja-cnt-03.rule` | 枚 flat things, 本 long things, 台 machines and cars, 冊 books, 個 small lumps, 杯 cups. つ (一つ, 二つ) works for most things up to nine. |  |  | 枚 benda nipis, 本 benda panjang, 台 mesin dan kereta, 冊 buku, 個 benda kecil, 杯 cawan. つ (一つ, 二つ) boleh untuk kebanyakan benda hingga sembilan. |
+| `ja-cnt-04.options[1].meaning` | 冊 = books, notebooks, magazines |  |  | 冊 = naskhah; buku, buku nota, majalah |
+| `ja-cnt-04.options[1].why` | Books are counted with 冊: 二冊. |  |  | Buku dikira dengan 冊: 二冊. |
+| `ja-cnt-04.options[2].meaning` | 枚 = flat, thin things |  |  | 枚 = benda nipis |
+| `ja-cnt-04.options[2].why` | A page is 一枚, a book is 一冊. |  |  | Sehelai kertas 一枚, sebuah buku 一冊. |
+| `ja-cnt-04.options[3].meaning` | 部屋 = rooms |  |  | 部屋 = bilik |
+| `ja-cnt-04.options[3].why` | 二部屋 is two rooms. |  |  | 二部屋 ialah dua bilik. |
+| `ja-cnt-04.rule` | 枚 flat things, 本 long things, 台 machines and cars, 冊 books, 個 small lumps, 杯 cups. つ (一つ, 二つ) works for most things up to nine. |  |  | 枚 benda nipis, 本 benda panjang, 台 mesin dan kereta, 冊 buku, 個 benda kecil, 杯 cawan. つ (一つ, 二つ) boleh untuk kebanyakan benda hingga sembilan. |
+| `ja-cnt-05.options[1].meaning` | つ = the general counter; 三つ (みっつ) |  |  | つ = penjodoh umum; 三つ (みっつ) |
+| `ja-cnt-05.options[1].why` | When ordering, 一つ, 二つ, 三つ is the easy, natural way. |  |  | Semasa memesan, 一つ, 二つ, 三つ ialah cara mudah dan semula jadi. |
+| `ja-cnt-05.options[2].meaning` | 本 = long things such as bottles |  |  | 本 = benda panjang seperti botol |
+| `ja-cnt-05.options[2].why` | Hot coffee comes in a cup, not a bottle. |  |  | Kopi panas dalam cawan, bukan botol. |
+| `ja-cnt-05.options[3].meaning` | 枚 = flat things such as paper |  |  | 枚 = benda nipis seperti kertas |
+| `ja-cnt-05.options[3].why` | 三枚 would be three sheets. |  |  | 三枚 ialah tiga helai. |
+| `ja-cnt-05.rule` | 枚 flat things, 本 long things, 台 machines and cars, 冊 books, 個 small lumps, 杯 cups. つ (一つ, 二つ) works for most things up to nine. |  |  | 枚 benda nipis, 本 benda panjang, 台 mesin dan kereta, 冊 buku, 個 benda kecil, 杯 cawan. つ (一つ, 二つ) boleh untuk kebanyakan benda hingga sembilan. |
+| `ja-cnt-06.rule` | 枚 flat things, 本 long things, 台 machines and cars, 冊 books, 個 small lumps, 杯 cups. つ (一つ, 二つ) works for most things up to nine. |  |  | 枚 benda nipis, 本 benda panjang, 台 mesin dan kereta, 冊 buku, 個 benda kecil, 杯 cawan. つ (一つ, 二つ) boleh untuk kebanyakan benda hingga sembilan. |
+| `ja-cnt-07.options[1].meaning` | 四人 = four people; read よにん |  |  | 四人 = empat orang; dibaca よにん |
+| `ja-cnt-07.options[1].why` | People take 人: 四人 is よにん, never よんにん. |  |  | Orang menggunakan 人: 四人 ialah よにん, bukan よんにん. |
+| `ja-cnt-07.options[2].meaning` | 四つ = four things; read よっつ |  |  | 四つ = empat benda; dibaca よっつ |
+| `ja-cnt-07.options[2].why` | つ counts things, never people. |  |  | つ mengira benda, bukan orang. |
+| `ja-cnt-07.options[3].meaning` | 四名様 = four guests; what the restaurant says |  |  | 四名様 = empat tetamu; yang disebut oleh restoran |
+| `ja-cnt-07.options[3].why` | Do not use 様 for your own group. |  |  | Jangan guna 様 untuk kumpulan sendiri. |
+| `ja-cnt-07.rule` | People: 一人 (ひとり), 二人 (ふたり), then 三人 (さんにん), 四人 (よにん). Polite for guests: 名様. |  |  | Orang: 一人 (ひとり), 二人 (ふたり), kemudian 三人 (さんにん), 四人 (よにん). Sopan untuk tetamu: 名様. |
+| `ja-cnt-08.options[1].meaning` | 人 = people; 二人 is read ふたり |  |  | 人 = orang; 二人 dibaca ふたり |
+| `ja-cnt-08.options[1].why` | Children are people: 二人 (ふたり). |  |  | Anak ialah orang: 二人 (ふたり). |
+| `ja-cnt-08.options[2].meaning` | 匹 = small animals |  |  | 匹 = ekor; haiwan kecil |
+| `ja-cnt-08.options[2].why` | 匹 is only for animals. |  |  | 匹 hanya untuk haiwan. |
+| `ja-cnt-08.options[3].meaning` | つ = things; with children 二つ is their age |  |  | つ = benda; bagi anak, 二つ ialah umurnya |
+| `ja-cnt-08.options[3].why` | 子どもは二つです means the child is two years old. |  |  | 子どもは二つです bermaksud anak itu berumur dua tahun. |
+| `ja-cnt-08.rule` | People: 一人 (ひとり), 二人 (ふたり), then 三人 (さんにん), 四人 (よにん). Polite for guests: 名様. |  |  | Orang: 一人 (ひとり), 二人 (ふたり), kemudian 三人 (さんにん), 四人 (よにん). Sopan untuk tetamu: 名様. |
+| `ja-cnt-09.options[1].meaning` | 三日 = the third; also three days; read みっか |  |  | 三日 = tiga hari bulan; juga tiga hari; dibaca みっか |
+| `ja-cnt-09.options[1].why` | The date 3 is 三日 (みっか). |  |  | Tarikh 3 ialah 三日 (みっか). |
+| `ja-cnt-09.options[2].meaning` | 三つ = three things |  |  | 三つ = tiga benda |
+| `ja-cnt-09.options[2].why` | つ never counts days. |  |  | つ tidak mengira hari. |
+| `ja-cnt-09.options[3].meaning` | 三日間 = for three days; a length |  |  | 三日間 = selama tiga hari; tempoh |
+| `ja-cnt-09.options[3].why` | から needs a starting date, not a length. |  |  | から memerlukan tarikh mula, bukan tempoh. |
+| `ja-cnt-09.rule` | Days 1 to 10 have their own words: 一日 (ついたち), 二日 (ふつか), 三日 (みっか) ... 十日 (とおか), and also 二十日 (はつか). |  |  | Hari 1 hingga 10 ada perkataan sendiri: 一日 (ついたち), 二日 (ふつか), 三日 (みっか) ... 十日 (とおか), dan juga 二十日 (はつか). |
+| `ja-cnt-10.options[1].meaning` | 二泊 = two nights; read にはく |  |  | 二泊 = dua malam; dibaca にはく |
+| `ja-cnt-10.options[1].why` | Nights away are counted with 泊. |  |  | Malam menginap dikira dengan 泊. |
+| `ja-cnt-10.options[2].meaning` | 二本 = two long things |  |  | 二本 = dua batang |
+| `ja-cnt-10.options[2].why` | 本 is for bottles and pens. |  |  | 本 untuk botol dan pen. |
+| `ja-cnt-10.options[3].meaning` | 二日に = on the second; a date |  |  | 二日に = pada dua hari bulan; tarikh |
+| `ja-cnt-10.options[3].why` | That is one date, not how long you stay. |  |  | Itu tarikh, bukan tempoh menginap. |
+| `ja-cnt-10.rule` | Trips: 二泊三日 = "3 hari 2 malam". Japanese says the nights first. |  |  | Perjalanan: 二泊三日 = "3 hari 2 malam". Bahasa Jepun menyebut malam dahulu. |
+| `ja-cnt-11.rule` | People and animals are います, things are あります. The number comes just before the verb. |  |  | Orang dan haiwan います, benda あります. Nombor betul-betul sebelum kata kerja. |
+| `ja-cnt-12.options[1].meaning` | 時間 = hours; a length of time |  |  | 時間 = jam; tempoh |
+| `ja-cnt-12.options[1].why` | How long: 一時間. |  |  | Berapa lama: 一時間. |
+| `ja-cnt-12.options[2].meaning` | 時 = o'clock; a point in time |  |  | 時 = pukul; titik masa |
+| `ja-cnt-12.options[2].why` | 一時 is "one o'clock". |  |  | 一時 ialah "pukul satu". |
+| `ja-cnt-12.options[3].meaning` | 時半 = half past |  |  | 時半 = pukul ... setengah |
+| `ja-cnt-12.options[3].why` | 一時半 is half past one. For a length: 一時間半. |  |  | 一時半 ialah pukul satu setengah. Untuk tempoh: 一時間半. |
+| `ja-cnt-12.rule` | A point: 三時, 三月. A length: 三時間, 三か月. Malay "jam tiga" and "tiga jam" differ by order. Japanese adds 間 or か. |  |  | Titik masa: 三時, 三月. Tempoh: 三時間, 三か月. "Jam tiga" dan "tiga jam" berbeza susunan. Bahasa Jepun menambah 間 atau か. |
+| `ja-cnt-13.options[1].meaning` | 六か月 = six months; a length |  |  | 六か月 = enam bulan; tempoh |
+| `ja-cnt-13.options[1].why` | Months as a length take か月: 六か月 (ろっかげつ). |  |  | Bulan sebagai tempoh menggunakan か月: 六か月 (ろっかげつ). |
+| `ja-cnt-13.options[2].meaning` | 六月 = June; read ろくがつ |  |  | 六月 = Jun; dibaca ろくがつ |
+| `ja-cnt-13.options[2].why` | 六月 is the name of a month. |  |  | 六月 ialah nama bulan. |
+| `ja-cnt-13.options[3].meaning` | 六つ月 = not a form |  |  | 六つ月 = bukan bentuk yang wujud |
+| `ja-cnt-13.options[3].why` | つ never joins 月 like this. |  |  | つ tidak bergabung dengan 月 begini. |
+| `ja-cnt-13.rule` | A point: 三時, 三月. A length: 三時間, 三か月. Malay "jam tiga" and "tiga jam" differ by order. Japanese adds 間 or か. |  |  | Titik masa: 三時, 三月. Tempoh: 三時間, 三か月. "Jam tiga" dan "tiga jam" berbeza susunan. Bahasa Jepun menambah 間 atau か. |
+| `ja-cnt-14.options[1].meaning` | 三回 = three times |  |  | 三回 = tiga kali |
+| `ja-cnt-14.options[1].why` | Malay "kali" is 回. |  |  | "Kali" ialah 回. |
+| `ja-cnt-14.options[2].meaning` | 三番 = number three |  |  | 三番 = nombor tiga |
+| `ja-cnt-14.options[2].why` | 番 is for order and numbers, not how often. |  |  | 番 untuk urutan dan nombor, bukan kekerapan. |
+| `ja-cnt-14.options[3].meaning` | 三度目 = the third time |  |  | 三度目 = kali ketiga |
+| `ja-cnt-14.options[3].why` | 目 makes it "the third", not "three times". |  |  | 目 menjadikannya "ketiga", bukan "tiga kali". |
+| `ja-cnt-14.rule` | How often: 一週間に三回. に after the period, then the number of times. |  |  | Kekerapan: 一週間に三回. に selepas tempoh, kemudian bilangan kali. |
+| `ja-cnt-15.options[1].meaning` | もう一枚 = one more (plate) |  |  | もう一枚 = satu lagi (pinggan) |
+| `ja-cnt-15.options[1].why` | "Lagi" comes first in Japanese: もう + number. |  |  | "Lagi" berada di hadapan dalam bahasa Jepun: もう + nombor. |
+| `ja-cnt-15.options[2].meaning` | 一枚もう = the Malay order "satu lagi" |  |  | 一枚もう = susunan Melayu "satu lagi" |
+| `ja-cnt-15.options[2].why` | Malay says "satu lagi". Japanese turns it round: もう一枚. |  |  | Bahasa Melayu sebut "satu lagi". Bahasa Jepun terbalik: もう一枚. |
+| `ja-cnt-15.options[3].meaning` | また一枚 = yet another one, again |  |  | また一枚 = satu lagi, berulang |
+| `ja-cnt-15.options[3].why` | また says it keeps happening. It is not how you ask for more. |  |  | また menunjukkan ia berulang. Bukan cara meminta tambahan. |
+| `ja-cnt-15.rule` | もう + number + counter = one more, two more: もう一枚, もう二つ, もう少し. |  |  | もう + nombor + penjodoh = lagi: もう一枚, もう二つ, もう少し. |
+| `ja-cnt-16.rule` | The number usually goes after the thing and its particle: 切符を二枚買う. Malay puts it before: "beli dua keping tiket". |  |  | Nombor biasanya selepas benda dan partikelnya: 切符を二枚買う. Bahasa Melayu meletakkannya sebelum: "beli dua keping tiket". |
+| `ja-cnt-17.options[1].meaning` | 個 = boxes, parts and other compact things |  |  | 個 = kotak, alat ganti dan benda padat |
+| `ja-cnt-17.options[1].why` | Packed boxes are 個 (or 箱). |  |  | Kotak berisi dikira 個 (atau 箱). |
+| `ja-cnt-17.options[2].meaning` | 枚 = flat things; 段ボール二十枚 would be flat sheets |  |  | 枚 = benda nipis; 段ボール二十枚 ialah kepingan leper |
+| `ja-cnt-17.options[2].why` | Flat cardboard is 枚, but these are boxes. |  |  | Kadbod leper 枚, tetapi ini kotak. |
+| `ja-cnt-17.options[3].meaning` | 軒 = houses and shops |  |  | 軒 = rumah dan kedai |
+| `ja-cnt-17.options[3].why` | 軒 counts buildings. |  |  | 軒 mengira bangunan. |
+| `ja-cnt-17.rule` | 枚 flat things, 本 long things, 台 machines and cars, 冊 books, 個 small lumps, 杯 cups. つ (一つ, 二つ) works for most things up to nine. |  |  | 枚 benda nipis, 本 benda panjang, 台 mesin dan kereta, 冊 buku, 個 benda kecil, 杯 cawan. つ (一つ, 二つ) boleh untuk kebanyakan benda hingga sembilan. |
+| `ja-cnt-18.options[1].meaning` | 階 = floors; 三階 is read さんがい |  |  | 階 = tingkat; 三階 dibaca さんがい |
+| `ja-cnt-18.options[1].why` | Floors take 階, and 三階 is さんがい. |  |  | Tingkat menggunakan 階, dan 三階 ialah さんがい. |
+| `ja-cnt-18.options[2].meaning` | 段 = steps, shelves |  |  | 段 = anak tangga, rak |
+| `ja-cnt-18.options[2].why` | 段 is one step of the stairs. |  |  | 段 ialah satu anak tangga. |
+| `ja-cnt-18.options[3].meaning` | 番 = number, turn |  |  | 番 = nombor, giliran |
+| `ja-cnt-18.options[3].why` | 番 is for numbers in order, not floors. |  |  | 番 untuk nombor urutan, bukan tingkat. |
+| `ja-cnt-18.rule` | Floors: 一階 (いっかい), 三階 (さんがい), 六階 (ろっかい), 八階 (はっかい). In Japan 一階 is the ground floor. |  |  | Tingkat: 一階 (いっかい), 三階 (さんがい), 六階 (ろっかい), 八階 (はっかい). Di Jepun 一階 ialah tingkat bawah. |
+| `ja-cnt-19.options[1].meaning` | 枚 = cards, sheets |  |  | 枚 = keping |
+| `ja-cnt-19.options[1].why` | Cards are flat: 三百枚. |  |  | Kad itu nipis: 三百枚. |
+| `ja-cnt-19.options[2].meaning` | 冊 = books |  |  | 冊 = buku berjilid |
+| `ja-cnt-19.options[2].why` | Name cards are not bound. |  |  | Kad nama tidak berjilid. |
+| `ja-cnt-19.options[3].meaning` | 通 = letters, emails, documents |  |  | 通 = surat, emel, dokumen |
+| `ja-cnt-19.options[3].why` | 通 counts messages that you send. |  |  | 通 mengira mesej yang dihantar. |
+| `ja-cnt-19.rule` | 枚 flat things, 本 long things, 台 machines and cars, 冊 books, 個 small lumps, 杯 cups. つ (一つ, 二つ) works for most things up to nine. |  |  | 枚 benda nipis, 本 benda panjang, 台 mesin dan kereta, 冊 buku, 個 benda kecil, 杯 cawan. つ (一つ, 二つ) boleh untuk kebanyakan benda hingga sembilan. |
+| `ja-cnt-20.options[1].meaning` | 通 = letters and emails; 五通 |  |  | 通 = pucuk; surat dan emel; 五通 |
+| `ja-cnt-20.options[1].why` | Letters and emails: 通. In speech 五件 is also heard. |  |  | Surat dan emel: 通. Dalam pertuturan 五件 juga didengar. |
+| `ja-cnt-20.options[2].meaning` | 冊 = books |  |  | 冊 = buku |
+| `ja-cnt-20.options[2].why` | 冊 needs a bound book. |  |  | 冊 memerlukan buku berjilid. |
+| `ja-cnt-20.options[3].meaning` | 台 = machines |  |  | 台 = mesin |
+| `ja-cnt-20.options[3].why` | 台 counts the computers, not the emails. |  |  | 台 mengira komputer, bukan emel. |
+| `ja-cnt-20.rule` | Letters, emails: 通. Tasks, cases, bookings: 件. Shops and houses: 軒. Shoes and socks: 足. |  |  | Surat, emel: 通. Tugasan, kes, tempahan: 件. Kedai dan rumah: 軒. Kasut dan stoking: 足. |
+| `ja-cnt-21.options[1].meaning` | 名様 = guests; the polite word for people |  |  | 名様 = tetamu; kata sopan bagi orang |
+| `ja-cnt-21.options[1].why` | To customers use 名様, not 人. |  |  | Kepada pelanggan guna 名様, bukan 人. |
+| `ja-cnt-21.options[2].meaning` | 人様 = "other people"; read ひとさま |  |  | 人様 = "orang lain"; dibaca ひとさま |
+| `ja-cnt-21.options[2].why` | 何人様 is heard, but 何名様 is the standard polite form. |  |  | 何人様 kadang-kadang didengar, tetapi 何名様 ialah bentuk sopan yang biasa. |
+| `ja-cnt-21.options[3].meaning` | 者 = a person (humble) |  |  | 者 = orang (merendah diri) |
+| `ja-cnt-21.options[3].why` | 者 is for your own side: 担当の者. |  |  | 者 untuk pihak sendiri: 担当の者. |
+| `ja-cnt-21.rule` | People: 一人 (ひとり), 二人 (ふたり), then 三人 (さんにん), 四人 (よにん). Polite for guests: 名様. |  |  | Orang: 一人 (ひとり), 二人 (ふたり), kemudian 三人 (さんにん), 四人 (よにん). Sopan untuk tetamu: 名様. |
+| `ja-cnt-22.options[1].meaning` | 十日 = ten days, or the tenth; read とおか |  |  | 十日 = sepuluh hari, atau sepuluh hari bulan; dibaca とおか |
+| `ja-cnt-22.options[1].why` | For days, 十日 is both the date and the length. |  |  | Bagi hari, 十日 ialah tarikh dan juga tempoh. |
+| `ja-cnt-22.options[2].meaning` | 十日目 = the tenth day |  |  | 十日目 = hari kesepuluh |
+| `ja-cnt-22.options[2].why` | 目 makes it "the tenth day" in order. |  |  | 目 menjadikannya "hari kesepuluh". |
+| `ja-cnt-22.options[3].meaning` | 十曜日 = not a word |  |  | 十曜日 = bukan perkataan |
+| `ja-cnt-22.options[3].why` | 曜日 is for the names of the week. |  |  | 曜日 untuk nama hari dalam minggu. |
+| `ja-cnt-22.rule` | Days 1 to 10 have their own words: 一日 (ついたち), 二日 (ふつか), 三日 (みっか) ... 十日 (とおか), and also 二十日 (はつか). |  |  | Hari 1 hingga 10 ada perkataan sendiri: 一日 (ついたち), 二日 (ふつか), 三日 (みっか) ... 十日 (とおか), dan juga 二十日 (はつか). |
+| `ja-cnt-23.options[1].meaning` | 八歳 = eight years old; read はっさい |  |  | 八歳 = lapan tahun; dibaca はっさい |
+| `ja-cnt-23.options[1].why` | Age takes 歳, and 八歳 is はっさい. |  |  | Umur menggunakan 歳, dan 八歳 ialah はっさい. |
+| `ja-cnt-23.options[2].meaning` | 八年 = eight years, or year 8 |  |  | 八年 = lapan tahun (tempoh), atau tahun 8 |
+| `ja-cnt-23.options[2].why` | Malay "lapan tahun" does for both. Japanese splits age (歳) and years (年). |  |  | "Lapan tahun" boleh untuk kedua-duanya. Bahasa Jepun membezakan umur (歳) dan tempoh (年). |
+| `ja-cnt-23.options[3].meaning` | 八人 = eight people |  |  | 八人 = lapan orang |
+| `ja-cnt-23.options[3].why` | That is eight children. |  |  | Itu lapan orang anak. |
+| `ja-cnt-23.rule` | Age: 歳. Length in years: 年 or 年間. 二十歳 is read はたち. |  |  | Umur: 歳. Tempoh dalam tahun: 年 atau 年間. 二十歳 dibaca はたち. |
+| `ja-cnt-24.rule` | 二十日 is はつか. For your own side, say 四名 or 四人, never 四名様. |  |  | 二十日 ialah はつか. Bagi pihak sendiri, sebut 四名 atau 四人, bukan 四名様. |
+| `ja-cnt-25.options[1].meaning` | 年間 = for (two) years |  |  | 年間 = selama (dua) tahun |
+| `ja-cnt-25.options[1].why` | 年間 makes the length clear. |  |  | 年間 menjelaskan tempoh. |
+| `ja-cnt-25.options[2].meaning` | 年生 = a student in year (two) |  |  | 年生 = pelajar tahun (dua) |
+| `ja-cnt-25.options[2].why` | 二年生 is a second-year pupil. |  |  | 二年生 ialah pelajar tahun dua. |
+| `ja-cnt-25.options[3].meaning` | 年目 = the (second) year |  |  | 年目 = tahun (kedua) |
+| `ja-cnt-25.options[3].why` | 二年目 is "in its second year". |  |  | 二年目 ialah "tahun kedua". |
+| `ja-cnt-25.rule` | A point: 三時, 三月. A length: 三時間, 三か月. Malay "jam tiga" and "tiga jam" differ by order. Japanese adds 間 or か. |  |  | Titik masa: 三時, 三月. Tempoh: 三時間, 三か月. "Jam tiga" dan "tiga jam" berbeza susunan. Bahasa Jepun menambah 間 atau か. |
+| `ja-cnt-26.options[1].meaning` | あたり = per |  |  | あたり = bagi setiap |
+| `ja-cnt-26.options[1].why` | 一人あたり = "seorang", per person. |  |  | 一人あたり = "bagi setiap orang". |
+| `ja-cnt-26.options[2].meaning` | おき = every other, at intervals of |  |  | おき = selang |
+| `ja-cnt-26.options[2].why` | 一日おき is every other day. |  |  | 一日おき ialah selang sehari. |
+| `ja-cnt-26.options[3].meaning` | ぶり = for the first time in |  |  | ぶり = pertama kali dalam |
+| `ja-cnt-26.options[3].why` | 一年ぶり is "after one year". |  |  | 一年ぶり ialah "selepas setahun". |
+| `ja-cnt-26.rule` | 一人あたり = per person. 一日おき = every other day. 五分ごと = every five minutes. 三年ぶり = after three years. |  |  | 一人あたり = bagi setiap orang. 一日おき = selang sehari. 五分ごと = setiap lima minit. 三年ぶり = selepas tiga tahun. |
+| `ja-cnt-27.options[1].meaning` | ごとに = every (fifteen minutes) |  |  | ごとに = setiap (lima belas minit) |
+| `ja-cnt-27.options[1].why` | 十五分ごとに = "setiap 15 minit". |  |  | 十五分ごとに = "setiap 15 minit". |
+| `ja-cnt-27.options[2].meaning` | ずつ = each, at a time |  |  | ずつ = setiap satu, sedikit demi sedikit |
+| `ja-cnt-27.options[2].why` | 二人ずつ is "two at a time". |  |  | 二人ずつ ialah "dua orang setiap kali". |
+| `ja-cnt-27.options[3].meaning` | ほど = about |  |  | ほど = kira-kira |
+| `ja-cnt-27.options[3].why` | 十五分ほど is "for about 15 minutes". |  |  | 十五分ほど ialah "kira-kira 15 minit". |
+| `ja-cnt-27.rule` | A point: 三時, 三月. A length: 三時間, 三か月. Malay "jam tiga" and "tiga jam" differ by order. Japanese adds 間 or か. |  |  | Titik masa: 三時, 三月. Tempoh: 三時間, 三か月. "Jam tiga" dan "tiga jam" berbeza susunan. Bahasa Jepun menambah 間 atau か. |
+| `ja-cnt-28.rule` | A point: 三時, 三月. A length: 三時間, 三か月. Malay "jam tiga" and "tiga jam" differ by order. Japanese adds 間 or か. |  |  | Titik masa: 三時, 三月. Tempoh: 三時間, 三か月. "Jam tiga" dan "tiga jam" berbeza susunan. Bahasa Jepun menambah 間 atau か. |
+| `ja-cnt-29.options[1].meaning` | ずつ = each |  |  | ずつ = setiap seorang |
+| `ja-cnt-29.options[1].why` | 一人二つずつ = "dua setiap seorang". |  |  | 一人二つずつ = "dua setiap seorang". |
+| `ja-cnt-29.options[2].meaning` | しか = only; needs a negative verb |  |  | しか = hanya; perlukan kata kerja nafi |
+| `ja-cnt-29.options[2].why` | しか goes with ない: 二つしかありません. |  |  | しか digunakan dengan ない: 二つしかありません. |
+| `ja-cnt-29.options[3].meaning` | 目 = makes an order number |  |  | 目 = menjadikan nombor urutan |
+| `ja-cnt-29.options[3].why` | 二つ目 is "the second one". |  |  | 二つ目 ialah "yang kedua". |
+| `ja-cnt-29.rule` | Number + ずつ = each or at a time: 一人二つずつ, 少しずつ. |  |  | Nombor + ずつ = setiap seorang atau setiap kali: 一人二つずつ, 少しずつ. |
+| `ja-cnt-30.options[1].meaning` | しか = only, no more than; with ありません |  |  | しか = hanya; dengan ありません |
+| `ja-cnt-30.options[1].why` | しか + negative = only, and it feels too few. |  |  | しか + nafi = hanya, dan terasa terlalu sedikit. |
+| `ja-cnt-30.options[2].meaning` | だけ = only; with a positive verb |  |  | だけ = sahaja; dengan kata kerja positif |
+| `ja-cnt-30.options[2].why` | 三台だけあります is right. だけありません would say something else. |  |  | 三台だけあります betul. だけありません membawa maksud lain. |
+| `ja-cnt-30.options[3].meaning` | まで = until, up to |  |  | まで = sehingga |
+| `ja-cnt-30.options[3].why` | 三台まで sets a limit: up to three. |  |  | 三台まで menetapkan had: sehingga tiga. |
+| `ja-cnt-30.rule` | だけ + あります = "ada tiga sahaja". しか + ありません = "cuma ada tiga" (too few). |  |  | だけ + あります = "ada tiga sahaja". しか + ありません = "cuma ada tiga" (terlalu sedikit). |
+| `ja-cnt-31.options[1].meaning` | 三つ = three; it stands alone before the verb |  |  | 三つ = tiga; berdiri sendiri sebelum kata kerja |
+| `ja-cnt-31.options[1].why` | After を the number needs no particle: お弁当を三つ買う. |  |  | Selepas を, nombor tidak memerlukan partikel: お弁当を三つ買う. |
+| `ja-cnt-31.options[2].meaning` | 三 = the bare number three |  |  | 三 = nombor tiga sahaja |
+| `ja-cnt-31.options[2].why` | Things need a counter: 三つ or 三個. Malay "tiga" can stand alone more easily. |  |  | Benda memerlukan penjodoh: 三つ atau 三個. "Tiga" lebih mudah berdiri sendiri. |
+| `ja-cnt-31.options[3].meaning` | 三つを = three + を, a second を |  |  | 三つを = tiga + を, を kedua |
+| `ja-cnt-31.options[3].why` | お弁当を already has を. One is enough. |  |  | お弁当を sudah ada を. Satu sudah cukup. |
+| `ja-cnt-31.rule` | The number usually goes after the thing and its particle: 切符を二枚買う. Malay puts it before: "beli dua keping tiket". |  |  | Nombor biasanya selepas benda dan partikelnya: 切符を二枚買う. Bahasa Melayu meletakkannya sebelum: "beli dua keping tiket". |
+| `ja-cnt-32.options[1].meaning` | 件 = cases, enquiries, bookings, contracts |  |  | 件 = kes, pertanyaan, tempahan, kontrak |
+| `ja-cnt-32.options[1].why` | Matters of business are counted with 件. |  |  | Urusan perniagaan dikira dengan 件. |
+| `ja-cnt-32.options[2].meaning` | 個 = small solid things |  |  | 個 = benda kecil dan padat |
+| `ja-cnt-32.options[2].why` | An enquiry is not an object. |  |  | Pertanyaan bukan benda. |
+| `ja-cnt-32.options[3].meaning` | 本 = long things; also calls and films |  |  | 本 = benda panjang; juga panggilan dan filem |
+| `ja-cnt-32.options[3].why` | 電話二本 is fine for calls, but not for enquiries as cases. |  |  | 電話二本 boleh untuk panggilan, tetapi bukan untuk kes pertanyaan. |
+| `ja-cnt-32.rule` | Work counters: 件 (cases, contracts), 社 (companies), 点 (items, points), 部 (copies), 通 (letters). |  |  | Penjodoh di tempat kerja: 件 (kes, kontrak), 社 (syarikat), 点 (item, perkara), 部 (salinan), 通 (surat). |
+| `ja-cnt-33.options[1].meaning` | 部 = copies of a document or a set |  |  | 部 = salinan dokumen atau set |
+| `ja-cnt-33.options[1].why` | A set of pages handed out is 一部. |  |  | Satu set halaman yang diedarkan ialah 一部. |
+| `ja-cnt-33.options[2].meaning` | 枚 = single sheets |  |  | 枚 = helaian |
+| `ja-cnt-33.options[2].why` | 五十枚 is fifty sheets, not fifty sets. |  |  | 五十枚 ialah lima puluh helai, bukan lima puluh set. |
+| `ja-cnt-33.options[3].meaning` | 点 = items, points |  |  | 点 = item, perkara |
+| `ja-cnt-33.options[3].why` | 点 counts goods and points to discuss. |  |  | 点 mengira barang dan perkara untuk dibincangkan. |
+| `ja-cnt-33.rule` | 枚 flat things, 本 long things, 台 machines and cars, 冊 books, 個 small lumps, 杯 cups. つ (一つ, 二つ) works for most things up to nine. |  |  | 枚 benda nipis, 本 benda panjang, 台 mesin dan kereta, 冊 buku, 個 benda kecil, 杯 cawan. つ (一つ, 二つ) boleh untuk kebanyakan benda hingga sembilan. |
+| `ja-cnt-34.options[1].meaning` | 社 = companies |  |  | 社 = syarikat |
+| `ja-cnt-34.options[1].why` | Companies are counted with 社: 三社 (さんしゃ). |  |  | Syarikat dikira dengan 社: 三社 (さんしゃ). |
+| `ja-cnt-34.options[2].meaning` | 店 = shops, branches |  |  | 店 = kedai, cawangan |
+| `ja-cnt-34.options[2].why` | 三店 is three shops. |  |  | 三店 ialah tiga kedai. |
+| `ja-cnt-34.options[3].meaning` | 名様 = guests |  |  | 名様 = tetamu |
+| `ja-cnt-34.options[3].why` | 名様 is for people, not firms. |  |  | 名様 untuk orang, bukan syarikat. |
+| `ja-cnt-34.rule` | Work counters: 件 (cases, contracts), 社 (companies), 点 (items, points), 部 (copies), 通 (letters). |  |  | Penjodoh di tempat kerja: 件 (kes, kontrak), 社 (syarikat), 点 (item, perkara), 部 (salinan), 通 (surat). |
+| `ja-cnt-35.options[1].meaning` | 以内 = within |  |  | 以内 = dalam tempoh |
+| `ja-cnt-35.options[1].why` | 三営業日以内 = "dalam tiga hari bekerja". |  |  | 三営業日以内 = "dalam tiga hari bekerja". |
+| `ja-cnt-35.options[2].meaning` | 以降 = from then on |  |  | 以降 = mulai, selepas itu |
+| `ja-cnt-35.options[2].why` | 以降 asks them to reply after that day. |  |  | 以降 meminta mereka membalas selepas hari itu. |
+| `ja-cnt-35.options[3].meaning` | 以上 = or more |  |  | 以上 = atau lebih |
+| `ja-cnt-35.options[3].why` | 三日以上 is three days or longer. |  |  | 三日以上 ialah tiga hari atau lebih. |
+| `ja-cnt-35.rule` | 以内 = within (included). 以降 = from then on. 以上 = or more. 未満 = less than. |  |  | 以内 = dalam tempoh (termasuk). 以降 = mulai itu. 以上 = atau lebih. 未満 = kurang daripada. |
+| `ja-cnt-36.options[1].meaning` | ぶり = for the first time in |  |  | ぶり = kali pertama dalam |
+| `ja-cnt-36.options[1].why` | 五年ぶり = after a gap of five years. |  |  | 五年ぶり = selepas lima tahun. |
+| `ja-cnt-36.options[2].meaning` | おき = every (fifth) year in between |  |  | おき = selang |
+| `ja-cnt-36.options[2].why` | 五年おき is a regular pattern. |  |  | 五年おき ialah pola tetap. |
+| `ja-cnt-36.options[3].meaning` | ごと = every (five years) |  |  | ごと = setiap (lima tahun) |
+| `ja-cnt-36.options[3].why` | 五年ごと repeats. This is one happy return. |  |  | 五年ごと berulang. Ini satu pertemuan semula. |
+| `ja-cnt-36.rule` | 一人あたり = per person. 一日おき = every other day. 五分ごと = every five minutes. 三年ぶり = after three years. |  |  | 一人あたり = bagi setiap orang. 一日おき = selang sehari. 五分ごと = setiap lima minit. 三年ぶり = selepas tiga tahun. |
+| `ja-cnt-37.rule` | Dates go from big to small: month, day, time. Malay goes the other way: "10 pagi, 8 April". 八日 is ようか. |  |  | Tarikh dari besar ke kecil: bulan, hari, masa. Bahasa Melayu sebaliknya: "10 pagi, 8 April". 八日 ialah ようか. |
+| `ja-cnt-38.options[1].meaning` | 倍 = times (as much) |  |  | 倍 = kali ganda |
+| `ja-cnt-38.options[1].why` | 一・五倍に伸びる = grow to 1.5 times. |  |  | 一・五倍に伸びる = meningkat kepada 1.5 kali ganda. |
+| `ja-cnt-38.options[2].meaning` | 回 = times (how often) |  |  | 回 = kali (kekerapan) |
+| `ja-cnt-38.options[2].why` | Malay "kali" covers both. Japanese splits 回 (how often) and 倍 (how much bigger). |  |  | "Kali" meliputi kedua-duanya. Bahasa Jepun membezakan 回 (kekerapan) dan 倍 (ganda). |
+| `ja-cnt-38.options[3].meaning` | 割 = tenths; 一割 is 10% |  |  | 割 = sepersepuluh; 一割 ialah 10% |
+| `ja-cnt-38.options[3].why` | 一・五割 is only 15%. |  |  | 一・五割 hanya 15%. |
+| `ja-cnt-38.rule` | 回 = how many times it happens. 倍 = how many times as big. 割 = 10%. |  |  | 回 = berapa kali berlaku. 倍 = berapa kali ganda. 割 = 10%. |
+| `ja-cnt-39.options[1].meaning` | 割 = tenths; 二割 is 20% |  |  | 割 = sepersepuluh; 二割 ialah 20% |
+| `ja-cnt-39.options[1].why` | You can cut 二割 (20%), not 二倍. |  |  | Anda boleh mengurangkan 二割 (20%), bukan 二倍. |
+| `ja-cnt-39.options[2].meaning` | 回 = times (how often) |  |  | 回 = kali (kekerapan) |
+| `ja-cnt-39.options[2].why` | 二回削減 means you cut on two occasions. It does not say how much. |  |  | 二回削減 bermaksud mengurangkan dua kali. Ia tidak menyatakan berapa banyak. |
+| `ja-cnt-39.options[3].meaning` | 番 = number |  |  | 番 = nombor |
+| `ja-cnt-39.options[3].why` | 二番 is "number two". |  |  | 二番 ialah "nombor dua". |
+| `ja-cnt-39.rule` | 回 = how many times it happens. 倍 = how many times as big. 割 = 10%. |  |  | 回 = berapa kali berlaku. 倍 = berapa kali ganda. 割 = 10%. |
+| `ja-cnt-40.options[1].meaning` | ても = even if; 多くても is "at most" |  |  | ても = walaupun; 多くても ialah "paling banyak" |
+| `ja-cnt-40.options[1].why` | 多くても = "paling banyak". |  |  | 多くても = "paling banyak". |
+| `ja-cnt-40.options[2].meaning` | なく = not, and; 多くなく is "not many, and" |  |  | なく = tidak, dan; 多くなく ialah "tidak ramai, dan" |
+| `ja-cnt-40.options[2].why` | It only says there are not many. It does not set a limit. |  |  | Ia hanya menyatakan tidak ramai. Ia tidak menetapkan had. |
+| `ja-cnt-40.options[3].meaning` | ては = if (with a bad result) |  |  | ては = jika (dengan akibat buruk) |
+| `ja-cnt-40.options[3].why` | 多くては would say that many people is a problem. |  |  | 多くては bermaksud ramai itu satu masalah. |
+| `ja-cnt-40.rule` | 多くても (formal 多くとも) = at most. 少なくとも = at least. 程度 and ほど = about, more formal than ぐらい. |  |  | 多くても (formal 多くとも) = paling banyak. 少なくとも = sekurang-kurangnya. 程度 dan ほど = kira-kira, lebih formal daripada ぐらい. |
+| `ja-cnt-41.rule` | 各 + number + ずつ = that many of each item. Lists of orders use 個, 点 or 台. |  |  | 各 + nombor + ずつ = sebanyak itu bagi setiap item. Senarai pesanan guna 個, 点 atau 台. |
+| `ja-cnt-42.options[1].meaning` | 社 = companies; 五社 (ごしゃ) |  |  | 社 = syarikat; 五社 (ごしゃ) |
+| `ja-cnt-42.options[1].why` | Bidders are companies: 五社. |  |  | Pembida ialah syarikat: 五社. |
+| `ja-cnt-42.options[2].meaning` | 件 = cases, orders, contracts |  |  | 件 = kes, pesanan, kontrak |
+| `ja-cnt-42.options[2].why` | 五件 is five tenders, not five bidders. |  |  | 五件 ialah lima tender, bukan lima pembida. |
+| `ja-cnt-42.options[3].meaning` | 部 = copies of a document |  |  | 部 = salinan dokumen |
+| `ja-cnt-42.options[3].why` | 五部 is five copies. |  |  | 五部 ialah lima salinan. |
+| `ja-cnt-42.rule` | Work counters: 件 (cases, contracts), 社 (companies), 点 (items, points), 部 (copies), 通 (letters). |  |  | Penjodoh di tempat kerja: 件 (kes, kontrak), 社 (syarikat), 点 (item, perkara), 部 (salinan), 通 (surat). |
+| `ja-cnt-43.options[1].meaning` | 点 = points to discuss; 三点 (さんてん) |  |  | 点 = perkara untuk dibincangkan; 三点 (さんてん) |
+| `ja-cnt-43.options[1].why` | Points in a talk are 点: 三点ございます. |  |  | Perkara dalam pembentangan ialah 点: 三点ございます. |
+| `ja-cnt-43.options[2].meaning` | 回 = times |  |  | 回 = kali |
+| `ja-cnt-43.options[2].why` | 三回 is explaining three times over. |  |  | 三回 ialah menerangkan tiga kali. |
+| `ja-cnt-43.options[3].meaning` | 本 = long things, films, articles |  |  | 本 = benda panjang, filem, artikel |
+| `ja-cnt-43.options[3].why` | Measures and ideas are not 本. |  |  | Langkah dan idea bukan 本. |
+| `ja-cnt-43.rule` | Signpost with 点: 三点ございます。一点目は…、二点目は…. |  |  | Beri petunjuk dengan 点: 三点ございます。一点目は…、二点目は…. |
+| `ja-cnt-44.options[1].meaning` | 前後 = around, give or take |  |  | 前後 = lebih kurang |
+| `ja-cnt-44.options[1].why` | 二週間前後 = about two weeks, a little more or less. |  |  | 二週間前後 = lebih kurang dua minggu. |
+| `ja-cnt-44.options[2].meaning` | 途中 = on the way, in the middle of |  |  | 途中 = dalam perjalanan, di tengah-tengah |
+| `ja-cnt-44.options[2].why` | 途中 does not follow a length to mean "about". |  |  | 途中 tidak mengikuti tempoh untuk bermaksud "kira-kira". |
+| `ja-cnt-44.options[3].meaning` | 以来 = ever since |  |  | 以来 = sejak itu |
+| `ja-cnt-44.options[3].why` | 以来 looks back to a point in the past. |  |  | 以来 merujuk kepada titik masa lampau. |
+| `ja-cnt-44.rule` | 前後 = around. 程度 = about. 弱 = a little under. 強 = a little over (二週間強). |  |  | 前後 = lebih kurang. 程度 = kira-kira. 弱 = kurang sedikit. 強 = lebih sedikit (二週間強). |
+| `ja-cnt-45.options[1].meaning` | あたり = per |  |  | あたり = bagi setiap |
+| `ja-cnt-45.options[1].why` | 一人あたり = per person, for rates and averages. |  |  | 一人あたり = bagi setiap orang, untuk kadar dan purata. |
+| `ja-cnt-45.options[2].meaning` | おきに = at intervals of |  |  | おきに = selang |
+| `ja-cnt-45.options[2].why` | 一人おきに is "every other person". |  |  | 一人おきに ialah "selang seorang". |
+| `ja-cnt-45.options[3].meaning` | 以上 = or more |  |  | 以上 = atau lebih |
+| `ja-cnt-45.options[3].why` | 一人以上 is "one person or more". |  |  | 一人以上 ialah "seorang atau lebih". |
+| `ja-cnt-45.rule` | ずつ shares things out (一人二つずつ取る). あたり gives a rate (一人あたり三万円). |  |  | ずつ membahagikan (一人二つずつ取る). あたり memberi kadar (一人あたり三万円). |
+| `ja-cnt-46.rule` | 定員 (the limit) takes 名. 先着順 = first come, first served. |  |  | 定員 (had bilangan) menggunakan 名. 先着順 = siapa cepat dia dapat. |
+
 ## focus (ja): ja-emails
 
 | Key | English | 日本語 | JA → EN | Bahasa Melayu |
@@ -11718,6 +13032,924 @@ content/focus/targets/ja/. Drafts for native review.
 | `close.options[3].meaning` | 伏して懇願申し上げる = I beg and plead, bowing low; far too humble for a polite decline. |  |  | 伏して懇願申し上げる = saya merayu dan memohon dengan tunduk; terlalu merendah diri untuk penolakan sopan. |
 | `close.options[3].why` | 懇願 (pleading) is much too strong. A polite decline does not need begging. |  |  | 懇願 (merayu) terlalu kuat. Penolakan yang sopan tidak perlu merayu. |
 | `ja-decline.write.task` | Write your own alternative: offer a colleague as speaker, online participation, or help at a later event. |  |  | Tulis pilihan lain sendiri: tawarkan rakan sekerja sebagai penceramah, penyertaan dalam talian, atau bantuan pada acara akan datang. |
+
+## focus (ja): ja-forms
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ja-forms.title` | Verb and adjective forms | 動詞と形容詞の形 |  | Bentuk kata kerja dan kata adjektif |
+| `ja-forms.summary` | て-form, negatives, い and な adjectives, and describing a noun. Malay words do not change like this, so these slips are very common. | て形、否定と過去、い形容詞と な形容詞、名詞を説明する形。マレー語にはこのような変化がないので、とてもよくあるまちがいです。 |  | Bentuk て, nafi dan lampau, kata adjektif い dan な, serta cara menerangkan kata nama. Kata Melayu tidak berubah begini, jadi kesilapan ini sangat biasa. |
+| `ja-forms.topics.te_form` | て-form and た-form | て形と た形 |  | Bentuk て dan bentuk た |
+| `ja-forms.topics.nai_ta` | Negative and past forms | 否定の形と過去の形 |  | Bentuk nafi dan bentuk lampau |
+| `ja-forms.topics.i_na` | い adjectives and な adjectives | い形容詞と な形容詞 |  | Kata adjektif い dan な |
+| `ja-forms.topics.modifiers` | Describing a noun (Malay "yang") | 名詞を説明する（マレー語の yang） |  | Menerangkan kata nama ("yang") |
+| `ja-frm-01.options[1].meaning` | 待って = て-form of 待つ, to wait |  |  | 待って = bentuk て bagi 待つ, menunggu |
+| `ja-frm-01.options[1].why` | 待つ ends in つ, so it becomes 待って. |  |  | 待つ berakhir dengan つ, jadi ia menjadi 待って. |
+| `ja-frm-01.options[2].meaning` | 待ちて = not a form; the ます stem 待ち does not take て here |  |  | 待ちて = bukan bentuk yang wujud; pangkal ます 待ち tidak terus menerima て |
+| `ja-frm-01.options[2].why` | You cannot add て to the ます stem of a group 1 verb that ends in つ. |  |  | て tidak boleh ditambah pada pangkal ます kata kerja kumpulan 1 yang berakhir つ. |
+| `ja-frm-01.options[3].meaning` | 待つて = not a form; the つ must become small っ |  |  | 待つて = bukan bentuk yang wujud; つ mesti menjadi っ kecil |
+| `ja-frm-01.options[3].why` | The つ changes into small っ: 待って. |  |  | つ bertukar menjadi っ kecil: 待って. |
+| `ja-frm-01.rule` | Group 1 て-form by ending: う・つ・る→って, む・ぶ・ぬ→んで, く→いて, ぐ→いで, す→して. Only 行く is odd: 行って. |  |  | Bentuk て kumpulan 1 ikut akhiran: う・つ・る→って, む・ぶ・ぬ→んで, く→いて, ぐ→いで, す→して. Hanya 行く lain: 行って. |
+| `ja-frm-02.options[1].meaning` | 押して = て-form of 押す, to press |  |  | 押して = bentuk て bagi 押す, menekan |
+| `ja-frm-02.options[1].why` | Verbs in す become して: 押して, 話して, 貸して. |  |  | Kata kerja す menjadi して: 押して, 話して, 貸して. |
+| `ja-frm-02.options[2].meaning` | 押って = not a form; って is for う, つ and る |  |  | 押って = bukan bentuk yang wujud; って untuk う, つ dan る |
+| `ja-frm-02.options[2].why` | って belongs to verbs in う, つ and る, not す. |  |  | って untuk kata kerja う, つ dan る, bukan す. |
+| `ja-frm-02.options[3].meaning` | 押すて = not a form; て cannot follow the dictionary form |  |  | 押すて = bukan bentuk yang wujud; て tidak boleh mengikuti bentuk kamus |
+| `ja-frm-02.options[3].why` | Malay simply lines verbs up (tekan, tulis). Japanese must change the first one. |  |  | Bahasa Melayu hanya menyusun kata kerja (tekan, tulis). Bahasa Jepun mesti mengubah yang pertama. |
+| `ja-frm-02.rule` | Group 1 て-form by ending: う・つ・る→って, む・ぶ・ぬ→んで, く→いて, ぐ→いで, す→して. Only 行く is odd: 行って. |  |  | Bentuk て kumpulan 1 ikut akhiran: う・つ・る→って, む・ぶ・ぬ→んで, く→いて, ぐ→いで, す→して. Hanya 行く lain: 行って. |
+| `ja-frm-03.options[1].meaning` | 帰って = て-form of 帰る, to go home; it is group 1 |  |  | 帰って = bentuk て bagi 帰る, pulang; ia kumpulan 1 |
+| `ja-frm-03.options[1].why` | 帰る looks like group 2 but is group 1: 帰って, 帰ります. |  |  | 帰る nampak seperti kumpulan 2 tetapi sebenarnya kumpulan 1: 帰って, 帰ります. |
+| `ja-frm-03.options[2].meaning` | 帰て = the group 2 pattern, which 帰る does not follow |  |  | 帰て = pola kumpulan 2, yang tidak diikuti oleh 帰る |
+| `ja-frm-03.options[2].why` | Dropping る works for 食べる, not for 帰る. |  |  | Membuang る sesuai untuk 食べる, bukan 帰る. |
+| `ja-frm-03.options[3].meaning` | 帰りて = not a form in modern Japanese; stem plus て |  |  | 帰りて = tidak wujud dalam bahasa Jepun moden; pangkal campur て |
+| `ja-frm-03.options[3].why` | The ます stem 帰り needs っ, not り, before て. |  |  | Pangkal ます 帰り memerlukan っ, bukan り, sebelum て. |
+| `ja-frm-03.rule` | Group 2 verbs just drop る: 食べる→食べて, 見る→見て. But 帰る, 入る, 切る, 知る and 走る are group 1: 帰って, 入って. |  |  | Kata kerja kumpulan 2 hanya buang る: 食べる→食べて, 見る→見て. Tetapi 帰る, 入る, 切る, 知る dan 走る ialah kumpulan 1: 帰って, 入って. |
+| `ja-frm-04.options[1].meaning` | 行って = て-form of 行く, the one exception |  |  | 行って = bentuk て bagi 行く, satu-satunya pengecualian |
+| `ja-frm-04.options[1].why` | Other verbs in く become いて (書いて), but 行く becomes 行って. |  |  | Kata kerja く yang lain menjadi いて (書いて), tetapi 行く menjadi 行って. |
+| `ja-frm-04.options[2].meaning` | 行いて = the usual く pattern, wrong for 行く |  |  | 行いて = pola く biasa, salah bagi 行く |
+| `ja-frm-04.options[2].why` | 行く is the exception to く→いて. |  |  | 行く ialah pengecualian bagi く→いて. |
+| `ja-frm-04.options[3].meaning` | 行きて = not a form; stem plus て |  |  | 行きて = bukan bentuk yang wujud; pangkal campur て |
+| `ja-frm-04.options[3].why` | The ます stem does not take て here. |  |  | Pangkal ます tidak terus menerima て di sini. |
+| `ja-frm-04.rule` | Group 1 て-form by ending: う・つ・る→って, む・ぶ・ぬ→んで, く→いて, ぐ→いで, す→して. Only 行く is odd: 行って. |  |  | Bentuk て kumpulan 1 ikut akhiran: う・つ・る→って, む・ぶ・ぬ→んで, く→いて, ぐ→いで, す→して. Hanya 行く lain: 行って. |
+| `ja-frm-05.options[1].meaning` | 食べて = て-form of 食べる; just drop る |  |  | 食べて = bentuk て bagi 食べる; buang る sahaja |
+| `ja-frm-05.options[1].why` | 食べる is group 2: drop る and add て, with no small っ. |  |  | 食べる ialah kumpulan 2: buang る dan tambah て, tanpa っ kecil. |
+| `ja-frm-05.options[2].meaning` | 食べんで = the pattern for む, ぶ and ぬ verbs |  |  | 食べんで = pola bagi kata kerja む, ぶ dan ぬ |
+| `ja-frm-05.options[2].why` | んで is for verbs such as 飲む→飲んで. |  |  | んで untuk kata kerja seperti 飲む→飲んで. |
+| `ja-frm-05.options[3].meaning` | 食べいて = the pattern for く verbs |  |  | 食べいて = pola bagi kata kerja く |
+| `ja-frm-05.options[3].why` | いて is for verbs such as 書く→書いて. |  |  | いて untuk kata kerja seperti 書く→書いて. |
+| `ja-frm-05.rule` | Group 2 verbs just drop る: 食べる→食べて, 見る→見て. But 帰る, 入る, 切る, 知る and 走る are group 1: 帰って, 入って. |  |  | Kata kerja kumpulan 2 hanya buang る: 食べる→食べて, 見る→見て. Tetapi 帰る, 入る, 切る, 知る dan 走る ialah kumpulan 1: 帰って, 入って. |
+| `ja-frm-06.rule` | Verbs in む become んで: 読む→読んで. Join actions in order with て, where Malay would use "dan" or "lalu". |  |  | Kata kerja む menjadi んで: 読む→読んで. Sambung perbuatan mengikut urutan dengan て, sedangkan bahasa Melayu guna "dan" atau "lalu". |
+| `ja-frm-07.options[1].meaning` | 遅れて = て-form of 遅れる, to be late; group 2 |  |  | 遅れて = bentuk て bagi 遅れる, lambat; kumpulan 2 |
+| `ja-frm-07.options[1].why` | 遅れる is group 2, so 遅れて. て + しまう shows regret. |  |  | 遅れる ialah kumpulan 2, jadi 遅れて. て + しまう menunjukkan rasa kesal. |
+| `ja-frm-07.options[2].meaning` | 遅れって = the group 1 pattern, wrong for 遅れる |  |  | 遅れって = pola kumpulan 1, salah bagi 遅れる |
+| `ja-frm-07.options[2].why` | Verbs in れる such as 遅れる are group 2 and take no small っ. |  |  | Kata kerja れる seperti 遅れる ialah kumpulan 2, tanpa っ kecil. |
+| `ja-frm-07.options[3].meaning` | 遅くて = "late, so"; from the adjective 遅い |  |  | 遅くて = "lambat, jadi"; daripada kata adjektif 遅い |
+| `ja-frm-07.options[3].why` | しまう follows a verb, and 遅い is an adjective. |  |  | しまう mengikuti kata kerja, sedangkan 遅い kata adjektif. |
+| `ja-frm-07.rule` | Group 2 verbs just drop る: 食べる→食べて, 見る→見て. But 帰る, 入る, 切る, 知る and 走る are group 1: 帰って, 入って. |  |  | Kata kerja kumpulan 2 hanya buang る: 食べる→食べて, 見る→見て. Tetapi 帰る, 入る, 切る, 知る dan 走る ialah kumpulan 1: 帰って, 入って. |
+| `ja-frm-08.options[1].meaning` | 消して = て-form of 消す, to turn off |  |  | 消して = bentuk て bagi 消す, memadamkan |
+| `ja-frm-08.options[1].why` | You turn it off yourself: 消す, and す becomes して. |  |  | Anda yang memadamkannya: 消す, dan す menjadi して. |
+| `ja-frm-08.options[2].meaning` | 消えて = "goes off by itself"; from 消える |  |  | 消えて = "terpadam sendiri"; daripada 消える |
+| `ja-frm-08.options[2].why` | 消える does not take を. It is the lights going off by themselves. |  |  | 消える tidak menggunakan を. Ia bermaksud lampu terpadam sendiri. |
+| `ja-frm-08.options[3].meaning` | 消って = not a form of 消す |  |  | 消って = bukan bentuk bagi 消す |
+| `ja-frm-08.options[3].why` | す verbs never take って. |  |  | Kata kerja す tidak sekali-kali menerima って. |
+| `ja-frm-08.rule` | Group 1 て-form by ending: う・つ・る→って, む・ぶ・ぬ→んで, く→いて, ぐ→いで, す→して. Only 行く is odd: 行って. |  |  | Bentuk て kumpulan 1 ikut akhiran: う・つ・る→って, む・ぶ・ぬ→んで, く→いて, ぐ→いで, す→して. Hanya 行く lain: 行って. |
+| `ja-frm-09.options[1].meaning` | 使った = plain past of 使う; with ことがある it means "have ever used" |  |  | 使った = bentuk lampau biasa bagi 使う; dengan ことがある bermaksud "pernah guna" |
+| `ja-frm-09.options[1].why` | Experience is た-form + ことがある, like Malay "pernah". |  |  | Pengalaman ialah bentuk た + ことがある, seperti "pernah". |
+| `ja-frm-09.options[2].meaning` | 使う = to use; 使うことがある means "sometimes use" |  |  | 使う = menggunakan; 使うことがある bermaksud "kadang-kadang guna" |
+| `ja-frm-09.options[2].why` | Without た it means "there are times when you use it", which clashes with 一度. |  |  | Tanpa た maksudnya "ada kalanya guna", yang bercanggah dengan 一度. |
+| `ja-frm-09.options[3].meaning` | 使って = て-form; it cannot come before ことがある |  |  | 使って = bentuk て; tidak boleh hadir sebelum ことがある |
+| `ja-frm-09.options[3].why` | こと is a noun, so the verb before it is a plain form, not て. |  |  | こと ialah kata nama, jadi kata kerja sebelumnya bentuk biasa, bukan て. |
+| `ja-frm-09.rule` | た-form = て-form with た: 使って→使った. た + ことがある = "pernah". |  |  | Bentuk た = bentuk て dengan た: 使って→使った. た + ことがある = "pernah". |
+| `ja-frm-10.options[1].meaning` | 入って = て-form of 入る, to go in; group 1 |  |  | 入って = bentuk て bagi 入る, masuk; kumpulan 1 |
+| `ja-frm-10.options[1].why` | 入る is group 1, like 帰る and 走る: 入って. |  |  | 入る ialah kumpulan 1, seperti 帰る dan 走る: 入って. |
+| `ja-frm-10.options[2].meaning` | 入りて = not a form in modern Japanese |  |  | 入りて = tidak wujud dalam bahasa Jepun moden |
+| `ja-frm-10.options[2].why` | The ます stem cannot take て here. |  |  | Pangkal ます tidak boleh menerima て di sini. |
+| `ja-frm-10.options[3].meaning` | 入れて = "put in"; て-form of 入れる |  |  | 入れて = "memasukkan"; bentuk て bagi 入れる |
+| `ja-frm-10.options[3].why` | 入れる is putting something in, not walking in. |  |  | 入れる ialah memasukkan sesuatu, bukan berjalan masuk. |
+| `ja-frm-10.rule` | Group 2 verbs just drop る: 食べる→食べて, 見る→見て. But 帰る, 入る, 切る, 知る and 走る are group 1: 帰って, 入って. |  |  | Kata kerja kumpulan 2 hanya buang る: 食べる→食べて, 見る→見て. Tetapi 帰る, 入る, 切る, 知る dan 走る ialah kumpulan 1: 帰って, 入って. |
+| `ja-frm-11.rule` | 撮る and 送る are group 1: 撮って, 送って. |  |  | 撮る dan 送る ialah kumpulan 1: 撮って, 送って. |
+| `ja-frm-12.options[1].meaning` | 見直し = the ます stem of 見直す, used as a formal "and" |  |  | 見直し = pangkal ます bagi 見直す, digunakan sebagai "dan" yang formal |
+| `ja-frm-12.options[1].why` | In formal writing the ます stem joins actions, like 見直して in speech. |  |  | Dalam tulisan formal, pangkal ます menyambung perbuatan, seperti 見直して dalam pertuturan. |
+| `ja-frm-12.options[2].meaning` | 見直った = not a form of 見直す |  |  | 見直った = bukan bentuk bagi 見直す |
+| `ja-frm-12.options[2].why` | す verbs have し, not っ, before た. |  |  | Kata kerja す mempunyai し, bukan っ, sebelum た. |
+| `ja-frm-12.options[3].meaning` | 見直す = "to review"; the dictionary form ends the sentence |  |  | 見直す = "menyemak semula"; bentuk kamus menamatkan ayat |
+| `ja-frm-12.options[3].why` | A dictionary form before a comma does not join two actions. |  |  | Bentuk kamus sebelum koma tidak menyambung dua perbuatan. |
+| `ja-frm-12.rule` | In formal writing, the ます stem links clauses: 見直し、確認した. In speech, use て. |  |  | Dalam tulisan formal, pangkal ます menyambung klausa: 見直し、確認した. Dalam pertuturan, guna て. |
+| `ja-frm-13.options[1].meaning` | したところ = "when I did so, I found that"; formal |  |  | したところ = "apabila dibuat demikian, didapati"; formal |
+| `ja-frm-13.options[1].why` | た + ところ introduces what you found out. |  |  | た + ところ memperkenalkan apa yang didapati. |
+| `ja-frm-13.options[2].meaning` | するところ = "about to do"; the check has not happened |  |  | するところ = "baru hendak buat"; semakan belum berlaku |
+| `ja-frm-13.options[2].why` | The cause is already known, so the check is finished: use した. |  |  | Punca sudah diketahui, jadi semakan sudah selesai: guna した. |
+| `ja-frm-13.options[3].meaning` | してところ = not a form; ところ needs a plain form |  |  | してところ = bukan bentuk yang wujud; ところ perlukan bentuk biasa |
+| `ja-frm-13.options[3].why` | ところ is a noun, so て cannot come before it. |  |  | ところ ialah kata nama, jadi て tidak boleh hadir sebelumnya. |
+| `ja-frm-13.rule` | た-form + ところ = "when I did it, I found out that ...". Common in reports. |  |  | Bentuk た + ところ = "apabila saya buat, didapati ...". Biasa dalam laporan. |
+| `ja-frm-14.options[1].meaning` | 遅れて = て-form of 遅れる, to be late |  |  | 遅れて = bentuk て bagi 遅れる, lewat |
+| `ja-frm-14.options[1].why` | 遅れる is group 2: no small っ, even in formal writing. |  |  | 遅れる ialah kumpulan 2: tiada っ kecil, walaupun dalam tulisan formal. |
+| `ja-frm-14.options[2].meaning` | 遅れんで = the pattern for む, ぶ and ぬ verbs |  |  | 遅れんで = pola bagi kata kerja む, ぶ dan ぬ |
+| `ja-frm-14.options[2].why` | んで does not fit a る verb. |  |  | んで tidak sesuai dengan kata kerja る. |
+| `ja-frm-14.options[3].meaning` | 遅らせて = "made it late"; as if you did it on purpose |  |  | 遅らせて = "melewatkan"; seolah-olah sengaja |
+| `ja-frm-14.options[3].why` | 納期に takes 遅れる. 遅らせる would need を and sounds deliberate. |  |  | 納期に menggunakan 遅れる. 遅らせる memerlukan を dan kedengaran sengaja. |
+| `ja-frm-14.rule` | Group 2 verbs just drop る: 食べる→食べて, 見る→見て. But 帰る, 入る, 切る, 知る and 走る are group 1: 帰って, 入って. |  |  | Kata kerja kumpulan 2 hanya buang る: 食べる→食べて, 見る→見て. Tetapi 帰る, 入る, 切る, 知る dan 走る ialah kumpulan 1: 帰って, 入って. |
+| `ja-frm-15.options[1].meaning` | ありませんでした = there was not; polite past negative |  |  | ありませんでした = tiada; nafi lampau yang sopan |
+| `ja-frm-15.options[1].why` | Polite past negative is ません + でした. |  |  | Nafi lampau yang sopan ialah ません + でした. |
+| `ja-frm-15.options[2].meaning` | ありないでした = not a form; ある has no ありない |  |  | ありないでした = bukan bentuk yang wujud; ある tiada ありない |
+| `ja-frm-15.options[2].why` | The negative of ある is ない, and politely ありません. |  |  | Bentuk nafi ある ialah ない, dan sopannya ありません. |
+| `ja-frm-15.options[3].meaning` | ありませんです = an odd mix, and not past |  |  | ありませんです = campuran janggal, dan bukan lampau |
+| `ja-frm-15.options[3].why` | 昨日 needs a past form. Malay "tiada" stays the same, Japanese does not. |  |  | 昨日 memerlukan bentuk lampau. "Tiada" tidak berubah, bahasa Jepun berubah. |
+| `ja-frm-15.rule` | Yesterday needs a past verb: ありませんでした. Malay "tidak" and "tiada" show no time, so watch this one. |  |  | "Semalam" memerlukan kata kerja lampau: ありませんでした. "Tidak" dan "tiada" tidak menunjukkan masa, jadi berhati-hati. |
+| `ja-frm-16.options[1].meaning` | 食べない = plain negative of 食べる, before んです |  |  | 食べない = nafi biasa bagi 食べる, sebelum んです |
+| `ja-frm-16.options[1].why` | Before んです use the plain form, and 食べる drops る: 食べない. |  |  | Sebelum んです guna bentuk biasa, dan 食べる membuang る: 食べない. |
+| `ja-frm-16.options[2].meaning` | 食べらない = the group 1 pattern, wrong for 食べる |  |  | 食べらない = pola kumpulan 1, salah bagi 食べる |
+| `ja-frm-16.options[2].why` | らない is for group 1 verbs: 帰る→帰らない. |  |  | らない untuk kumpulan 1: 帰る→帰らない. |
+| `ja-frm-16.options[3].meaning` | 食べじゃない = the pattern for nouns |  |  | 食べじゃない = pola bagi kata nama |
+| `ja-frm-16.options[3].why` | じゃない makes nouns and な adjectives negative, not verbs. |  |  | じゃない menafikan kata nama dan kata adjektif な, bukan kata kerja. |
+| `ja-frm-16.rule` | Negatives: 書く→書かない, 買う→買わない, 食べる→食べない, する→しない, 来る→来ない. Past: ない→なかった. |  |  | Bentuk nafi: 書く→書かない, 買う→買わない, 食べる→食べない, する→しない, 来る→来ない. Lampau: ない→なかった. |
+| `ja-frm-17.options[1].meaning` | 買わなかった = did not buy; plain past negative of 買う |  |  | 買わなかった = tidak membeli; nafi lampau biasa bagi 買う |
+| `ja-frm-17.options[1].why` | Verbs in う take わ: 買う→買わない→買わなかった. |  |  | Kata kerja う menerima わ: 買う→買わない→買わなかった. |
+| `ja-frm-17.options[2].meaning` | 買あなかった = not a form; う becomes わ, not あ |  |  | 買あなかった = bukan bentuk yang wujud; う menjadi わ, bukan あ |
+| `ja-frm-17.options[2].why` | Only う verbs are special: わ, not あ. |  |  | Hanya kata kerja う istimewa: わ, bukan あ. |
+| `ja-frm-17.options[3].meaning` | 買わないだった = not a form; ない itself becomes なかった |  |  | 買わないだった = bukan bentuk yang wujud; ない sendiri menjadi なかった |
+| `ja-frm-17.options[3].why` | だった follows nouns. ない changes like an い adjective. |  |  | だった mengikuti kata nama. ない berubah seperti kata adjektif い. |
+| `ja-frm-17.rule` | Negatives: 書く→書かない, 買う→買わない, 食べる→食べない, する→しない, 来る→来ない. Past: ない→なかった. |  |  | Bentuk nafi: 書く→書かない, 買う→買わない, 食べる→食べない, する→しない, 来る→来ない. Lampau: ない→なかった. |
+| `ja-frm-18.options[1].meaning` | 来なくて = "even if I do not come" with もいい; read こなくて |  |  | 来なくて = "tidak datang pun" dengan もいい; dibaca こなくて |
+| `ja-frm-18.options[1].why` | No need to: ない→なくてもいい. Read 来ない as こない. |  |  | Tidak perlu: ない→なくてもいい. Baca 来ない sebagai こない. |
+| `ja-frm-18.options[2].meaning` | 来ないで = "without coming" or "do not come" |  |  | 来ないで = "tanpa datang" atau "jangan datang" |
+| `ja-frm-18.options[2].why` | ないで does not join with もいい. |  |  | ないで tidak bergabung dengan もいい. |
+| `ja-frm-18.options[3].meaning` | 来なく = a loose stem; it needs て before もいい |  |  | 来なく = pangkal sahaja; perlukan て sebelum もいい |
+| `ja-frm-18.options[3].why` | もいい follows て: なくてもいい. |  |  | もいい mengikuti て: なくてもいい. |
+| `ja-frm-18.rule` | なくてもいい = "tidak perlu". なければならない = "mesti". |  |  | なくてもいい = "tidak perlu". なければならない = "mesti". |
+| `ja-frm-19.options[1].meaning` | 行かなかった = did not go; plain past negative of 行く |  |  | 行かなかった = tidak pergi; nafi lampau biasa bagi 行く |
+| `ja-frm-19.options[1].why` | く becomes か before ない: 行かない→行かなかった. |  |  | く menjadi か sebelum ない: 行かない→行かなかった. |
+| `ja-frm-19.options[2].meaning` | 行きなかった = not a form; the ます stem does not take ない |  |  | 行きなかった = bukan bentuk yang wujud; pangkal ます tidak menerima ない |
+| `ja-frm-19.options[2].why` | ない follows か, not き. |  |  | ない mengikuti か, bukan き. |
+| `ja-frm-19.options[3].meaning` | 行かないだった = not a form; ない becomes なかった |  |  | 行かないだった = bukan bentuk yang wujud; ない menjadi なかった |
+| `ja-frm-19.options[3].why` | Change ない itself. Do not add だった. |  |  | Ubah ない itu sendiri. Jangan tambah だった. |
+| `ja-frm-19.rule` | Negatives: 書く→書かない, 買う→買わない, 食べる→食べない, する→しない, 来る→来ない. Past: ない→なかった. |  |  | Bentuk nafi: 書く→書かない, 買う→買わない, 食べる→食べない, する→しない, 来る→来ない. Lampau: ない→なかった. |
+| `ja-frm-20.options[1].meaning` | 食べないで = without eating |  |  | 食べないで = tanpa makan |
+| `ja-frm-20.options[1].why` | "Without doing" is ないで: Malay "tanpa makan". |  |  | "Tanpa" + kata kerja ialah ないで. |
+| `ja-frm-20.options[2].meaning` | 食べなくて = "did not eat, so"; a reason |  |  | 食べなくて = "tidak makan, jadi"; sebab |
+| `ja-frm-20.options[2].why` | なくて gives a reason: 食べなくて、おなかがすいた. Here it is how you came. |  |  | なくて memberi sebab: 食べなくて、おなかがすいた. Di sini ia cara anda datang. |
+| `ja-frm-20.options[3].meaning` | 食べない = plain negative; it cannot join two actions |  |  | 食べない = nafi biasa; tidak boleh menyambung dua perbuatan |
+| `ja-frm-20.options[3].why` | To join the two verbs you need で. |  |  | Untuk menyambung dua kata kerja, perlu で. |
+| `ja-frm-20.rule` | ないで = without doing ("tanpa"). なくて = not doing, so (a reason). |  |  | ないで = tanpa buat. なくて = tidak buat, jadi (sebab). |
+| `ja-frm-21.options[1].meaning` | 出さなければ = with なりません, "must submit" |  |  | 出さなければ = dengan なりません, "mesti hantar" |
+| `ja-frm-21.options[1].why` | Must = ない without い + ければなりません. |  |  | Mesti = ない tanpa い + ければなりません. |
+| `ja-frm-21.options[2].meaning` | 出さないければ = not a form; the い must go |  |  | 出さないければ = bukan bentuk yang wujud; い mesti dibuang |
+| `ja-frm-21.options[2].why` | Drop the い of ない first: なければ. |  |  | Buang い daripada ない dahulu: なければ. |
+| `ja-frm-21.options[3].meaning` | 出すなければ = not a form; す must become さ |  |  | 出すなければ = bukan bentuk yang wujud; す mesti menjadi さ |
+| `ja-frm-21.options[3].why` | ない joins 出さ, not the dictionary form. |  |  | ない bergabung dengan 出さ, bukan bentuk kamus. |
+| `ja-frm-21.rule` | なければなりません = "mesti". In speech people also say なきゃ and ないと. |  |  | なければなりません = "mesti". Dalam pertuturan orang juga sebut なきゃ dan ないと. |
+| `ja-frm-22.options[1].meaning` | せずに = without doing; the written form of しないで |  |  | せずに = tanpa buat; bentuk tulisan bagi しないで |
+| `ja-frm-22.options[1].why` | する + ずに is せずに, a set form. |  |  | する + ずに ialah せずに, bentuk tetap. |
+| `ja-frm-22.options[2].meaning` | しずに = not a form; する changes to せ here |  |  | しずに = bukan bentuk yang wujud; する menjadi せ di sini |
+| `ja-frm-22.options[2].why` | Other verbs use the ない stem (食べずに), but する gives せずに. |  |  | Kata kerja lain guna pangkal ない (食べずに), tetapi する menjadi せずに. |
+| `ja-frm-22.options[3].meaning` | しなくて = "not doing, so"; a reason |  |  | しなくて = "tidak buat, jadi"; sebab |
+| `ja-frm-22.options[3].why` | You ordered without checking. It is not the reason you ordered. |  |  | Anda memesan tanpa menyemak. Ia bukan sebab anda memesan. |
+| `ja-frm-22.rule` | ずに = ないで, a little formal: 食べずに, 見ずに, せずに. |  |  | ずに = ないで, sedikit formal: 食べずに, 見ずに, せずに. |
+| `ja-frm-23.options[1].meaning` | しませんでした = did not; polite past negative of する |  |  | しませんでした = tidak; nafi lampau sopan bagi する |
+| `ja-frm-23.options[1].why` | Mark the past once: ませんでした. |  |  | Tanda lampau sekali sahaja: ませんでした. |
+| `ja-frm-23.options[2].meaning` | しないでした = not a form |  |  | しないでした = bukan bentuk yang wujud |
+| `ja-frm-23.options[2].why` | でした does not follow ない. Say しませんでした or しなかったです. |  |  | でした tidak mengikuti ない. Sebut しませんでした atau しなかったです. |
+| `ja-frm-23.options[3].meaning` | しませんだった = a mix of polite and plain |  |  | しませんだった = campuran sopan dan biasa |
+| `ja-frm-23.options[3].why` | ません takes でした, not だった. |  |  | ません menerima でした, bukan だった. |
+| `ja-frm-23.rule` | Two polite past negatives are fine: しませんでした and しなかったです. Never mark the past twice. |  |  | Dua bentuk nafi lampau sopan diterima: しませんでした dan しなかったです. Jangan tanda lampau dua kali. |
+| `ja-frm-24.rule` | Please do not = ないでください: 撮る→撮らないで. Malay "tolong jangan". |  |  | "Tolong jangan" = ないでください: 撮る→撮らないで. |
+| `ja-frm-25.options[1].meaning` | せざる = with を得ない, "have no choice but to do" |  |  | せざる = dengan を得ない, "tiada pilihan selain membuat" |
+| `ja-frm-25.options[1].why` | する gives せざるを得ない. |  |  | する menjadi せざるを得ない. |
+| `ja-frm-25.options[2].meaning` | しざる = not a form; する becomes せ before ざる |  |  | しざる = bukan bentuk yang wujud; する menjadi せ sebelum ざる |
+| `ja-frm-25.options[2].why` | The set form is せざるを得ない. |  |  | Bentuk tetapnya せざるを得ない. |
+| `ja-frm-25.options[3].meaning` | しない = plain negative; it does not join を得ない |  |  | しない = nafi biasa; tidak bergabung dengan を得ない |
+| `ja-frm-25.options[3].why` | しない can take わけにはいかない, but not を得ない. |  |  | しない boleh menerima わけにはいかない, tetapi bukan を得ない. |
+| `ja-frm-25.rule` | ない stem + ざるを得ない = "terpaksa". する is せざるを得ない. |  |  | Pangkal ない + ざるを得ない = "terpaksa". する menjadi せざるを得ない. |
+| `ja-frm-26.options[1].meaning` | いただいていない = have not received (humble), not yet |  |  | いただいていない = belum menerima (merendah diri) |
+| `ja-frm-26.options[1].why` | まだ needs ていない, and before よう it is the plain form. |  |  | まだ memerlukan ていない, dan sebelum よう ia bentuk biasa. |
+| `ja-frm-26.options[2].meaning` | いただかなかった = did not receive; closed in the past |  |  | いただかなかった = tidak menerima; tamat pada masa lampau |
+| `ja-frm-26.options[2].why` | まだ says the wait is still going on, so a finished past does not fit. |  |  | まだ menunjukkan penantian masih berjalan, jadi lampau yang tamat tidak sesuai. |
+| `ja-frm-26.options[3].meaning` | いただきません = polite form; not used before よう |  |  | いただきません = bentuk sopan; tidak digunakan sebelum よう |
+| `ja-frm-26.options[3].why` | Before よう the verb stays plain. |  |  | Sebelum よう, kata kerja kekal bentuk biasa. |
+| `ja-frm-26.rule` | まだ + ていない = "belum". Before よう, ので is polite but the verb inside stays plain. |  |  | まだ + ていない = "belum". Sebelum よう, kata kerja kekal bentuk biasa. |
+| `ja-frm-27.rule` | ない + ように = "so that it does not" (Malay "supaya tidak"). 起こる→起こらない. |  |  | ない + ように = "supaya tidak". 起こる→起こらない. |
+| `ja-frm-28.options[1].meaning` | 難しくなかった = was not difficult |  |  | 難しくなかった = tidak susah (lampau) |
+| `ja-frm-28.options[1].why` | 難しい→難しくない→難しくなかった. |  |  | 難しい→難しくない→難しくなかった. |
+| `ja-frm-28.options[2].meaning` | 難しいじゃなかった = the な adjective pattern on an い adjective |  |  | 難しいじゃなかった = pola kata adjektif な pada kata adjektif い |
+| `ja-frm-28.options[2].why` | じゃない is for nouns and な adjectives. い adjectives use くない. |  |  | じゃない untuk kata nama dan kata adjektif な. Kata adjektif い guna くない. |
+| `ja-frm-28.options[3].meaning` | 難しいなかった = not a form; い must become く |  |  | 難しいなかった = bukan bentuk yang wujud; い mesti menjadi く |
+| `ja-frm-28.options[3].why` | Change い to く before ない. |  |  | Tukar い kepada く sebelum ない. |
+| `ja-frm-28.rule` | い adjectives change their own ending: 高い→高くない, 高かった, 高くて. です only makes them polite. |  |  | Kata adjektif い menukar akhirannya sendiri: 高い→高くない, 高かった, 高くて. です hanya menjadikannya sopan. |
+| `ja-frm-29.options[1].meaning` | 静かな = quiet, before a noun |  |  | 静かな = senyap, sebelum kata nama |
+| `ja-frm-29.options[1].why` | 静か is a な adjective: 静かな + noun. |  |  | 静か ialah kata adjektif な: 静かな + kata nama. |
+| `ja-frm-29.options[2].meaning` | 静かの = の is for nouns, not な adjectives |  |  | 静かの = の untuk kata nama, bukan kata adjektif な |
+| `ja-frm-29.options[2].why` | 静か is not a noun, so it takes な. |  |  | 静か bukan kata nama, jadi ia menerima な. |
+| `ja-frm-29.options[3].meaning` | 静かい = not a word; 静か is not an い adjective |  |  | 静かい = bukan perkataan; 静か bukan kata adjektif い |
+| `ja-frm-29.options[3].why` | Do not add い to a な adjective. |  |  | Jangan tambah い pada kata adjektif な. |
+| `ja-frm-29.rule` | な adjectives work like nouns: 静かだ→静かじゃない, 静かだった, 静かで, 静かな部屋. |  |  | Kata adjektif な berfungsi seperti kata nama: 静かだ→静かじゃない, 静かだった, 静かで, 静かな部屋. |
+| `ja-frm-30.options[1].meaning` | 安くて = cheap and ...; the joining form of 安い |  |  | 安くて = murah dan ...; bentuk penyambung bagi 安い |
+| `ja-frm-30.options[1].why` | い adjectives join with くて: 安くておいしい. |  |  | Kata adjektif い menyambung dengan くて: 安くておいしい. |
+| `ja-frm-30.options[2].meaning` | 安いで = the な adjective way on an い adjective |  |  | 安いで = cara kata adjektif な pada kata adjektif い |
+| `ja-frm-30.options[2].why` | で joins nouns and な adjectives: 静かで. |  |  | で menyambung kata nama dan kata adjektif な: 静かで. |
+| `ja-frm-30.options[3].meaning` | 安いと = と does not join two adjectives |  |  | 安いと = と tidak menyambung dua kata adjektif |
+| `ja-frm-30.options[3].why` | と means "and" only between nouns. Malay "dan" works everywhere, と does not. |  |  | と bermaksud "dan" hanya antara kata nama. "Dan" boleh di mana-mana, と tidak. |
+| `ja-frm-30.rule` | い adjectives change their own ending: 高い→高くない, 高かった, 高くて. です only makes them polite. |  |  | Kata adjektif い menukar akhirannya sendiri: 高い→高くない, 高かった, 高くて. です hanya menjadikannya sopan. |
+| `ja-frm-31.options[1].meaning` | 暑かったです = it was hot; polite past of 暑い |  |  | 暑かったです = panas (lampau); bentuk lampau sopan bagi 暑い |
+| `ja-frm-31.options[1].why` | The adjective shows the past, not です: 暑かったです. |  |  | Kata adjektif yang menunjukkan lampau, bukan です: 暑かったです. |
+| `ja-frm-31.options[2].meaning` | 暑いだったです = the noun pattern on an い adjective |  |  | 暑いだったです = pola kata nama pada kata adjektif い |
+| `ja-frm-31.options[2].why` | だった is for nouns and な adjectives. |  |  | だった untuk kata nama dan kata adjektif な. |
+| `ja-frm-31.options[3].meaning` | 暑くでした = not a form; く is not followed by でした |  |  | 暑くでした = bukan bentuk yang wujud; く tidak diikuti でした |
+| `ja-frm-31.options[3].why` | The past of い adjectives is かった. |  |  | Lampau kata adjektif い ialah かった. |
+| `ja-frm-31.rule` | い adjectives change their own ending: 高い→高くない, 高かった, 高くて. です only makes them polite. |  |  | Kata adjektif い menukar akhirannya sendiri: 高い→高くない, 高かった, 高くて. です hanya menjadikannya sopan. |
+| `ja-frm-32.options[1].meaning` | よくて = good, so; from いい, which changes as よい |  |  | よくて = baik, jadi; daripada いい, yang berubah sebagai よい |
+| `ja-frm-32.options[1].why` | いい changes as よい: よくない, よかった, よくて. |  |  | いい berubah sebagai よい: よくない, よかった, よくて. |
+| `ja-frm-32.options[2].meaning` | いくて = not a form of いい |  |  | いくて = bukan bentuk bagi いい |
+| `ja-frm-32.options[2].why` | Only the plain form is いい. Every change starts from よ. |  |  | Hanya bentuk asas ialah いい. Setiap perubahan bermula dengan よ. |
+| `ja-frm-32.options[3].meaning` | いいで = the noun and な way of joining |  |  | いいで = cara penyambung kata nama dan な |
+| `ja-frm-32.options[3].why` | い adjectives join with くて, not で. |  |  | Kata adjektif い menyambung dengan くて, bukan で. |
+| `ja-frm-32.rule` | いい is irregular: よくない, よかった, よくて, よければ. |  |  | いい tidak tetap: よくない, よかった, よくて, よければ. |
+| `ja-frm-33.options[1].meaning` | きれいで = neat and ...; きれい is a な adjective |  |  | きれいで = kemas dan ...; きれい ialah kata adjektif な |
+| `ja-frm-33.options[1].why` | きれい ends in い but is a な adjective: きれいで, きれいな. |  |  | きれい berakhir dengan い tetapi kata adjektif な: きれいで, きれいな. |
+| `ja-frm-33.options[2].meaning` | きれくて = treats きれい as an い adjective |  |  | きれくて = menganggap きれい sebagai kata adjektif い |
+| `ja-frm-33.options[2].why` | きれい and 有名, 嫌い do not change like 高い. |  |  | きれい, 有名 dan 嫌い tidak berubah seperti 高い. |
+| `ja-frm-33.options[3].meaning` | きれいくて = a mixed-up form |  |  | きれいくて = bentuk bercampur |
+| `ja-frm-33.options[3].why` | くて never follows a な adjective. |  |  | くて tidak mengikuti kata adjektif な. |
+| `ja-frm-33.rule` | きれい, 嫌い and 有名 end in an "i" sound but are な adjectives: きれいな字, きれいじゃない. |  |  | きれい, 嫌い dan 有名 berbunyi "i" di hujung tetapi kata adjektif な: きれいな字, きれいじゃない. |
+| `ja-frm-34.options[1].meaning` | 大きく = "in a big way"; the adverb of 大きい |  |  | 大きく = "besar-besar"; kata keterangan bagi 大きい |
+| `ja-frm-34.options[1].why` | Before a verb, い becomes く: 大きく書く. |  |  | Sebelum kata kerja, い menjadi く: 大きく書く. |
+| `ja-frm-34.options[2].meaning` | 大きい = big; it describes a noun, not a verb |  |  | 大きい = besar; ia menerangkan kata nama, bukan kata kerja |
+| `ja-frm-34.options[2].why` | Malay "tulis besar sikit" keeps the word the same. Japanese changes it to 大きく. |  |  | "Tulis besar sikit" tidak mengubah kata. Bahasa Jepun mengubahnya kepada 大きく. |
+| `ja-frm-34.options[3].meaning` | 大きいに = not a form; に is for な adjectives |  |  | 大きいに = bukan bentuk yang wujud; に untuk kata adjektif な |
+| `ja-frm-34.options[3].why` | に goes with な adjectives: 静かに話す. |  |  | に digunakan dengan kata adjektif な: 静かに話す. |
+| `ja-frm-34.rule` | Describing a verb: い→く (早く来る), な→に (静かに話す). |  |  | Menerangkan kata kerja: い→く (早く来る), な→に (静かに話す). |
+| `ja-frm-35.options[1].meaning` | 便利じゃない = not convenient; 便利 is a な adjective |  |  | 便利じゃない = tidak mudah; 便利 ialah kata adjektif な |
+| `ja-frm-35.options[1].why` | な adjectives use じゃない: 便利じゃない. |  |  | Kata adjektif な guna じゃない: 便利じゃない. |
+| `ja-frm-35.options[2].meaning` | 便利ない = not a form; じゃ is missing |  |  | 便利ない = bukan bentuk yang wujud; tiada じゃ |
+| `ja-frm-35.options[2].why` | Malay "tidak" sits in front. Japanese needs じゃ between the word and ない. |  |  | "Tidak" berada di hadapan. Bahasa Jepun perlukan じゃ antara kata dan ない. |
+| `ja-frm-35.options[3].meaning` | 便利ではなく = "not convenient, but ..."; it cannot come before ので |  |  | 便利ではなく = "tidak mudah, sebaliknya ..."; tidak boleh hadir sebelum ので |
+| `ja-frm-35.options[3].why` | なく stops halfway. Before ので use ない. |  |  | なく terhenti di tengah. Sebelum ので guna ない. |
+| `ja-frm-35.rule` | な adjectives work like nouns: 静かだ→静かじゃない, 静かだった, 静かで, 静かな部屋. |  |  | Kata adjektif な berfungsi seperti kata nama: 静かだ→静かじゃない, 静かだった, 静かで, 静かな部屋. |
+| `ja-frm-36.rule` | な adjectives and nouns take なら for "if": 無理なら, 雨なら. い adjectives take ければ. |  |  | Kata adjektif な dan kata nama guna なら untuk "jika": 無理なら, 雨なら. Kata adjektif い guna ければ. |
+| `ja-frm-37.options[1].meaning` | 高くなさそう = does not look expensive |  |  | 高くなさそう = nampaknya tidak mahal |
+| `ja-frm-37.options[1].why` | ない + そう becomes なさそう: 高くなさそう. |  |  | ない + そう menjadi なさそう: 高くなさそう. |
+| `ja-frm-37.options[2].meaning` | 高くないそう = "I hear it is not expensive"; reported news |  |  | 高くないそう = "khabarnya tidak mahal"; berita yang didengar |
+| `ja-frm-37.options[2].why` | ないそうです passes on what someone said. You are looking at the paper yourself. |  |  | ないそうです menyampaikan kata orang. Anda sendiri sedang melihat kertas itu. |
+| `ja-frm-37.options[3].meaning` | 高いなさそう = not a form; い must become く |  |  | 高いなさそう = bukan bentuk yang wujud; い mesti menjadi く |
+| `ja-frm-37.options[3].why` | The negative starts from 高く, not 高い. |  |  | Bentuk nafi bermula dengan 高く, bukan 高い. |
+| `ja-frm-37.rule` | Looks: 高そう, 高くなさそう, よさそう. Hearsay: 高いそうです, 高くないそうです. |  |  | Nampaknya: 高そう, 高くなさそう, よさそう. Khabarnya: 高いそうです, 高くないそうです. |
+| `ja-frm-38.options[1].meaning` | 明確な = clear and definite, before a noun |  |  | 明確な = jelas dan pasti, sebelum kata nama |
+| `ja-frm-38.options[1].why` | 明確 is a な adjective: 明確な点. |  |  | 明確 ialah kata adjektif な: 明確な点. |
+| `ja-frm-38.options[2].meaning` | 明確の = の does not follow a な adjective |  |  | 明確の = の tidak mengikuti kata adjektif な |
+| `ja-frm-38.options[2].why` | 明確 describes and does not name something, so use な. |  |  | 明確 menerangkan, bukan menamakan sesuatu, jadi guna な. |
+| `ja-frm-38.options[3].meaning` | 明確だ = "is clear"; it ends a sentence |  |  | 明確だ = "adalah jelas"; ia menamatkan ayat |
+| `ja-frm-38.options[3].why` | Before a noun, だ becomes な. |  |  | Sebelum kata nama, だ menjadi な. |
+| `ja-frm-38.rule` | な adjectives work like nouns: 静かだ→静かじゃない, 静かだった, 静かで, 静かな部屋. |  |  | Kata adjektif な berfungsi seperti kata nama: 静かだ→静かじゃない, 静かだった, 静かで, 静かな部屋. |
+| `ja-frm-39.options[1].meaning` | よくなかった = was not good; past negative of いい |  |  | よくなかった = tidak baik (lampau); nafi lampau bagi いい |
+| `ja-frm-39.options[1].why` | いい→よくない→よくなかった. |  |  | いい→よくない→よくなかった. |
+| `ja-frm-39.options[2].meaning` | いくなかった = not a form; changes start from よ |  |  | いくなかった = bukan bentuk yang wujud; perubahan bermula dengan よ |
+| `ja-frm-39.options[2].why` | Only the plain form uses い. |  |  | Hanya bentuk asas menggunakan い. |
+| `ja-frm-39.options[3].meaning` | いいじゃなかった = the noun and な pattern |  |  | いいじゃなかった = pola kata nama dan な |
+| `ja-frm-39.options[3].why` | い adjectives take くなかった. |  |  | Kata adjektif い menerima くなかった. |
+| `ja-frm-39.rule` | いい is irregular: よくない, よかった, よくなかった, よさそう. |  |  | いい tidak tetap: よくない, よかった, よくなかった, よさそう. |
+| `ja-frm-40.options[1].meaning` | している = is doing; plain form before a noun |  |  | している = sedang membuat; bentuk biasa sebelum kata nama |
+| `ja-frm-40.options[1].why` | Before a noun the verb is plain: している人 = "orang yang sedang ...". |  |  | Sebelum kata nama, kata kerja bentuk biasa: している人 = "orang yang sedang ...". |
+| `ja-frm-40.options[2].meaning` | しています = is doing (polite); it ends a sentence |  |  | しています = sedang membuat (sopan); ia menamatkan ayat |
+| `ja-frm-40.options[2].why` | です and ます stay at the end of the sentence, not before a noun. |  |  | です dan ます kekal di hujung ayat, bukan sebelum kata nama. |
+| `ja-frm-40.options[3].meaning` | しているの = an extra の for "yang" |  |  | しているの = の tambahan untuk "yang" |
+| `ja-frm-40.options[3].why` | Malay needs "yang". Japanese puts nothing between the verb and 人. |  |  | Bahasa Melayu perlukan "yang". Bahasa Jepun tidak meletakkan apa-apa antara kata kerja dan 人. |
+| `ja-frm-40.rule` | The whole description goes before the noun in plain form, with no word for "yang": 昨日買った本. |  |  | Seluruh penerangan diletakkan sebelum kata nama dalam bentuk biasa, tanpa perkataan untuk "yang": 昨日買った本. |
+| `ja-frm-41.options[1].meaning` | 書いた = wrote; plain past before a noun |  |  | 書いた = telah menulis; lampau biasa sebelum kata nama |
+| `ja-frm-41.options[1].why` | 書いた報告書 = "laporan yang ditulis". The verb is plain past. |  |  | 書いた報告書 = "laporan yang ditulis". Kata kerja bentuk lampau biasa. |
+| `ja-frm-41.options[2].meaning` | 書いたの = an extra の between the verb and noun |  |  | 書いたの = の tambahan antara kata kerja dan kata nama |
+| `ja-frm-41.options[2].why` | の joins two nouns, not a verb and a noun. |  |  | の menyambung dua kata nama, bukan kata kerja dan kata nama. |
+| `ja-frm-41.options[3].meaning` | 書きました = wrote (polite); it ends a sentence |  |  | 書きました = telah menulis (sopan); ia menamatkan ayat |
+| `ja-frm-41.options[3].why` | Use the plain form before a noun. |  |  | Guna bentuk biasa sebelum kata nama. |
+| `ja-frm-41.rule` | The whole description goes before the noun in plain form, with no word for "yang": 昨日買った本. |  |  | Seluruh penerangan diletakkan sebelum kata nama dalam bentuk biasa, tanpa perkataan untuk "yang": 昨日買った本. |
+| `ja-frm-42.rule` | The whole description goes before the noun in plain form, with no word for "yang": 昨日買った本. |  |  | Seluruh penerangan diletakkan sebelum kata nama dalam bentuk biasa, tanpa perkataan untuk "yang": 昨日買った本. |
+| `ja-frm-43.options[1].meaning` | ある = to be (things); plain form before a noun |  |  | ある = ada (benda); bentuk biasa sebelum kata nama |
+| `ja-frm-43.options[1].why` | 机の上にあるスマホ: plain form, no の. |  |  | 机の上にあるスマホ: bentuk biasa, tanpa の. |
+| `ja-frm-43.options[2].meaning` | あります = to be (polite); it ends a sentence |  |  | あります = ada (sopan); ia menamatkan ayat |
+| `ja-frm-43.options[2].why` | The polite form cannot stand before a noun here. |  |  | Bentuk sopan tidak boleh berada sebelum kata nama di sini. |
+| `ja-frm-43.options[3].meaning` | あるの = an extra の for "yang" |  |  | あるの = の tambahan untuk "yang" |
+| `ja-frm-43.options[3].why` | Malay "yang ada di atas meja" has a joining word. Japanese has none. |  |  | "Yang ada di atas meja" ada kata penghubung. Bahasa Jepun tiada. |
+| `ja-frm-43.rule` | The whole description goes before the noun in plain form, with no word for "yang": 昨日買った本. |  |  | Seluruh penerangan diletakkan sebelum kata nama dalam bentuk biasa, tanpa perkataan untuk "yang": 昨日買った本. |
+| `ja-frm-44.options[1].meaning` | 今日使う = "that we use today"; comes before the noun |  |  | 今日使う = "yang digunakan hari ini"; hadir sebelum kata nama |
+| `ja-frm-44.options[1].why` | Malay puts "yang digunakan hari ini" after the noun. Japanese puts it all before. |  |  | Bahasa Melayu meletakkan "yang digunakan hari ini" selepas kata nama. Bahasa Jepun meletakkan semuanya sebelum. |
+| `ja-frm-44.options[2].meaning` | 今日使います = polite form; it cannot describe a noun here |  |  | 今日使います = bentuk sopan; tidak boleh menerangkan kata nama di sini |
+| `ja-frm-44.options[2].why` | Only です or ます at the very end. |  |  | です atau ます hanya di hujung ayat. |
+| `ja-frm-44.options[3].meaning` | 今日使うな = "do not use it today"; a rough order |  |  | 今日使うな = "jangan guna hari ini"; arahan kasar |
+| `ja-frm-44.options[3].why` | な after a dictionary form is a strong "don't". な before nouns is only for な adjectives. |  |  | な selepas bentuk kamus ialah larangan keras. な sebelum kata nama hanya untuk kata adjektif な. |
+| `ja-frm-44.rule` | The whole description goes before the noun in plain form, with no word for "yang": 昨日買った本. |  |  | Seluruh penerangan diletakkan sebelum kata nama dalam bentuk biasa, tanpa perkataan untuk "yang": 昨日買った本. |
+| `ja-frm-45.options[1].meaning` | 働いていた = used to work; past, going on for a time |  |  | 働いていた = pernah bekerja; lampau yang berterusan |
+| `ja-frm-45.options[1].why` | It went on in the past, so ていた in plain form. |  |  | Ia berlangsung pada masa lampau, jadi ていた dalam bentuk biasa. |
+| `ja-frm-45.options[2].meaning` | 働いて = て-form; it cannot describe a noun |  |  | 働いて = bentuk て; tidak boleh menerangkan kata nama |
+| `ja-frm-45.options[2].why` | て joins verbs. Before a noun use a plain form. |  |  | て menyambung kata kerja. Sebelum kata nama guna bentuk biasa. |
+| `ja-frm-45.options[3].meaning` | 働いている = is working now |  |  | 働いている = sedang bekerja sekarang |
+| `ja-frm-45.options[3].why` | 前の会社 is in the past, so the present form does not fit. |  |  | 前の会社 ialah masa lampau, jadi bentuk kini tidak sesuai. |
+| `ja-frm-45.rule` | The whole description goes before the noun in plain form, with no word for "yang": 昨日買った本. |  |  | Seluruh penerangan diletakkan sebelum kata nama dalam bentuk biasa, tanpa perkataan untuk "yang": 昨日買った本. |
+| `ja-frm-46.options[1].meaning` | が = marks who did it inside the description |  |  | が = menandakan pelaku di dalam penerangan |
+| `ja-frm-46.options[1].why` | Inside a description the doer takes が (or の), not は. |  |  | Di dalam penerangan, pelaku menerima が (atau の), bukan は. |
+| `ja-frm-46.options[2].meaning` | は = the topic of the whole sentence, not of a description |  |  | は = topik seluruh ayat, bukan topik penerangan |
+| `ja-frm-46.options[2].why` | The topic is これ. A description inside cannot have its own は. |  |  | Topiknya これ. Penerangan di dalam tidak boleh ada は sendiri. |
+| `ja-frm-46.options[3].meaning` | を = marks the thing that is chosen |  |  | を = menandakan benda yang dipilih |
+| `ja-frm-46.options[3].why` | The boss is choosing, not being chosen. |  |  | Bos yang memilih, bukan dipilih. |
+| `ja-frm-46.rule` | Inside a description, the doer takes が or の: 部長が選んだ, 部長の選んだ. |  |  | Di dalam penerangan, pelaku menerima が atau の: 部長が選んだ, 部長の選んだ. |
+| `ja-frm-47.options[1].meaning` | 来る = to come; plain form before a noun |  |  | 来る = datang; bentuk biasa sebelum kata nama |
+| `ja-frm-47.options[1].why` | 明日来るお客様: plain form and no の. |  |  | 明日来るお客様: bentuk biasa dan tanpa の. |
+| `ja-frm-47.options[2].meaning` | 来た = came; past |  |  | 来た = telah datang; lampau |
+| `ja-frm-47.options[2].why` | 明日 is in the future, so the past form does not fit. |  |  | 明日 ialah masa hadapan, jadi bentuk lampau tidak sesuai. |
+| `ja-frm-47.options[3].meaning` | 来るの = an extra の for "yang" |  |  | 来るの = の tambahan untuk "yang" |
+| `ja-frm-47.options[3].why` | Japanese has no word for "yang" here. |  |  | Bahasa Jepun tiada perkataan untuk "yang" di sini. |
+| `ja-frm-47.rule` | The whole description goes before the noun in plain form, with no word for "yang": 昨日買った本. |  |  | Seluruh penerangan diletakkan sebelum kata nama dalam bentuk biasa, tanpa perkataan untuk "yang": 昨日買った本. |
+| `ja-frm-48.options[1].meaning` | お送りした = that I sent (humble); plain form before a noun |  |  | お送りした = yang saya hantar (merendah diri); bentuk biasa sebelum kata nama |
+| `ja-frm-48.options[1].why` | Even in very polite writing, the verb before a noun is usually plain. |  |  | Walaupun dalam tulisan yang sangat sopan, kata kerja sebelum kata nama biasanya bentuk biasa. |
+| `ja-frm-48.options[2].meaning` | お送りしたの = an extra の between the verb and noun |  |  | お送りしたの = の tambahan antara kata kerja dan kata nama |
+| `ja-frm-48.options[2].why` | の cannot join a verb to a noun. |  |  | の tidak boleh menyambung kata kerja kepada kata nama. |
+| `ja-frm-48.options[3].meaning` | お送りになった = that you sent (respectful) |  |  | お送りになった = yang tuan/puan hantar (hormat) |
+| `ja-frm-48.options[3].why` | You sent it yourself, so raise the other person with a humble form, not yourself. |  |  | Anda sendiri yang menghantar, jadi guna bentuk merendah diri. |
+| `ja-frm-48.rule` | The whole description goes before the noun in plain form, with no word for "yang": 昨日買った本. |  |  | Seluruh penerangan diletakkan sebelum kata nama dalam bentuk biasa, tanpa perkataan untuk "yang": 昨日買った本. |
+| `ja-frm-49.rule` | A long description can sit before the noun: お客様からご要望のあった機能. Read it back to front against Malay. |  |  | Penerangan panjang boleh berada sebelum kata nama: お客様からご要望のあった機能. Bacalah terbalik berbanding bahasa Melayu. |
+| `ja-frm-50.options[1].meaning` | という = "that ..."; gives the content of 理由 |  |  | という = "bahawa ..."; memberi isi 理由 |
+| `ja-frm-50.options[1].why` | という joins a whole sentence to nouns such as 理由, 話 and 意見. |  |  | という menyambung seluruh ayat kepada kata nama seperti 理由, 話 dan 意見. |
+| `ja-frm-50.options[2].meaning` | のような = "like"; it follows a noun |  |  | のような = "seperti"; ia mengikuti kata nama |
+| `ja-frm-50.options[2].why` | のような follows a noun. After a whole sentence, use という. |  |  | のような mengikuti kata nama. Selepas ayat penuh, guna という. |
+| `ja-frm-50.options[3].meaning` | の = joins two nouns |  |  | の = menyambung dua kata nama |
+| `ja-frm-50.options[3].why` | かかりすぎる is a verb, so の cannot join it to 理由. |  |  | かかりすぎる ialah kata kerja, jadi の tidak boleh menyambungnya dengan 理由. |
+| `ja-frm-50.rule` | Sentence + という + 理由・話・意見・うわさ = "sebab / cerita / pendapat bahawa ...". |  |  | Ayat + という + 理由・話・意見・うわさ = "sebab / cerita / pendapat bahawa ...". |
+| `ja-frm-51.options[1].meaning` | 確認した = after checking; た-form + 上で |  |  | 確認した = selepas menyemak; bentuk た + 上で |
+| `ja-frm-51.options[1].why` | た + 上で = "after doing, and because of it". |  |  | た + 上で = "selepas membuat, dan berdasarkan itu". |
+| `ja-frm-51.options[2].meaning` | 確認する = to check; 確認する上で means "in checking" |  |  | 確認する = menyemak; 確認する上で bermaksud "dalam proses menyemak" |
+| `ja-frm-51.options[2].why` | する上で is about something needed while you do it: 確認する上で必要な資料. |  |  | する上で ialah tentang perkara yang diperlukan semasa membuatnya. |
+| `ja-frm-51.options[3].meaning` | 確認して = checking, and; it cannot stand before 上で |  |  | 確認して = menyemak, dan; tidak boleh hadir sebelum 上で |
+| `ja-frm-51.options[3].why` | 上 is a noun, so て cannot come before it. |  |  | 上 ialah kata nama, jadi て tidak boleh hadir sebelumnya. |
+| `ja-frm-51.rule` | た + 上で = after doing, then decide. る + 上で = in doing. Both are common in reports. |  |  | た + 上で = selepas membuat, baru memutuskan. る + 上で = dalam membuat. Kedua-duanya biasa dalam laporan. |
+| `ja-frm-52.options[1].meaning` | お応えできない = we cannot meet (humble), plain before こと |  |  | お応えできない = kami tidak dapat memenuhi (merendah diri), bentuk biasa sebelum こと |
+| `ja-frm-52.options[1].why` | こと is a noun, so the polite sentence still has a plain form inside. |  |  | こと ialah kata nama, jadi ayat sopan tetap mempunyai bentuk biasa di dalamnya. |
+| `ja-frm-52.options[2].meaning` | お応えできません = we cannot (polite); it ends a sentence |  |  | お応えできません = tidak dapat (sopan); ia menamatkan ayat |
+| `ja-frm-52.options[2].why` | ません cannot stand before こと. |  |  | ません tidak boleh berada sebelum こと. |
+| `ja-frm-52.options[3].meaning` | お応えになれない = (you) cannot respond (respectful) |  |  | お応えになれない = (tuan/puan) tidak dapat memenuhi (hormat) |
+| `ja-frm-52.options[3].why` | This raises your own company. |  |  | Ini meninggikan syarikat sendiri. |
+| `ja-frm-52.rule` | Before こと, の, ため and よう the verb is plain, however polite the sentence is. |  |  | Sebelum こと, の, ため dan よう, kata kerja bentuk biasa, walau betapa sopan ayatnya. |
+| `ja-frm-53.options[1].meaning` | 携わってこられた = who has long been engaged in (respectful) |  |  | 携わってこられた = yang sudah lama menceburi (hormat) |
+| `ja-frm-53.options[1].why` | A respectful past in plain form can describe a person: 〜てこられた先生. |  |  | Bentuk lampau hormat dalam bentuk biasa boleh menerangkan orang: 〜てこられた先生. |
+| `ja-frm-53.options[2].meaning` | 携わってまいった = has been engaged in (humble) |  |  | 携わってまいった = telah menceburi (merendah diri) |
+| `ja-frm-53.options[2].why` | まいる lowers the guest. It is for your own side. |  |  | まいる merendahkan tetamu. Ia untuk pihak sendiri. |
+| `ja-frm-53.options[3].meaning` | 携わってきました = has been engaged in; ends a sentence |  |  | 携わってきました = telah menceburi; menamatkan ayat |
+| `ja-frm-53.options[3].why` | The polite ました cannot stand before 田村先生. |  |  | ました yang sopan tidak boleh berada sebelum 田村先生. |
+| `ja-frm-53.rule` | The whole description goes before the noun in plain form, with no word for "yang": 昨日買った本. |  |  | Seluruh penerangan diletakkan sebelum kata nama dalam bentuk biasa, tanpa perkataan untuk "yang": 昨日買った本. |
+
+## focus (ja): ja-giving
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ja-giving.title` | Giving, receiving and favours | あげる・くれる・もらう |  | Memberi, menerima dan bantuan |
+| `ja-giving.summary` | あげる, くれる and もらう, favours with てくれる and てもらう, and the polite forms. Malay "beri" and "tolong" do not show who benefits. | あげる・くれる・もらう、してくれる・してもらう、そして丁寧な形。マレー語の beri や tolong は、だれのためかを表しません。 |  | あげる, くれる dan もらう, bantuan dengan てくれる dan てもらう, serta bentuk sopan. "Beri" dan "tolong" tidak menunjukkan siapa yang mendapat manfaat. |
+| `ja-giving.topics.things` | Giving and getting things | 物をあげる・もらう |  | Memberi dan menerima barang |
+| `ja-giving.topics.favours` | Doing things for people | 人のためにすること |  | Membuat sesuatu untuk orang |
+| `ja-giving.topics.causative` | Letting, making and asking to do | させる・させてもらう |  | Membenarkan, menyuruh dan meminta izin |
+| `ja-giving.topics.polite` | Polite giving and receiving | 敬語のやりもらい |  | Memberi dan menerima dengan sopan |
+| `ja-giv-01.options[1].meaning` | くれた = gave (to me) |  |  | くれた = memberi (kepada saya) |
+| `ja-giv-01.options[1].why` | 姉が + くれる: she gave it to me. |  |  | 姉が + くれる: dia memberinya kepada saya. |
+| `ja-giv-01.options[2].meaning` | あげた = gave (to someone else) |  |  | あげた = memberi (kepada orang lain) |
+| `ja-giv-01.options[2].why` | Malay "beri" does not change, but あげる never comes towards me. |  |  | "Beri" tidak berubah, tetapi あげる tidak pernah menuju kepada saya. |
+| `ja-giv-01.options[3].meaning` | もらった = received |  |  | もらった = menerima |
+| `ja-giv-01.options[3].why` | 姉が would then be the one who received it. |  |  | 姉が pula menjadi orang yang menerimanya. |
+| `ja-giv-01.rule` | あげる: I or someone gives to another. くれる: someone gives to me or my side. もらう: I or someone receives. Malay "beri" is both あげる and くれる. |  |  | あげる: saya atau seseorang memberi kepada orang lain. くれる: seseorang memberi kepada saya atau pihak saya. もらう: saya atau seseorang menerima. "Beri" ialah あげる dan くれる sekali gus. |
+| `ja-giv-02.options[1].meaning` | あげました = gave (to someone) |  |  | あげました = memberi (kepada seseorang) |
+| `ja-giv-02.options[1].why` | From me to Risa: あげる. |  |  | Daripada saya kepada Risa: あげる. |
+| `ja-giv-02.options[2].meaning` | くれました = gave (to me) |  |  | くれました = memberi (kepada saya) |
+| `ja-giv-02.options[2].why` | くれる comes towards me, and its giver takes が. |  |  | くれる menuju kepada saya, dan pemberinya menerima が. |
+| `ja-giv-02.options[3].meaning` | やりました = gave (to a pet or a plant) |  |  | やりました = memberi (kepada haiwan atau tumbuhan) |
+| `ja-giv-02.options[3].why` | やる for giving sounds rude to an adult. |  |  | やる untuk memberi kedengaran kasar kepada orang dewasa. |
+| `ja-giv-02.rule` | あげる: I or someone gives to another. くれる: someone gives to me or my side. もらう: I or someone receives. Malay "beri" is both あげる and くれる. |  |  | あげる: saya atau seseorang memberi kepada orang lain. くれる: seseorang memberi kepada saya atau pihak saya. もらう: saya atau seseorang menerima. "Beri" ialah あげる dan くれる sekali gus. |
+| `ja-giv-03.options[1].meaning` | に = from (the giver), with もらう |  |  | に = daripada (pemberi), dengan もらう |
+| `ja-giv-03.options[1].why` | もらう marks the giver with に or から. |  |  | もらう menandakan pemberi dengan に atau から. |
+| `ja-giv-03.options[2].meaning` | が = marks the one who receives, with もらう |  |  | が = menandakan penerima, dengan もらう |
+| `ja-giv-03.options[2].why` | 父がもらいました means your father received it. |  |  | 父がもらいました bermaksud bapa yang menerimanya. |
+| `ja-giv-03.options[3].meaning` | を = marks the thing |  |  | を = menandakan barang |
+| `ja-giv-03.options[3].why` | Your father is not the present. |  |  | Bapa bukan hadiahnya. |
+| `ja-giv-03.rule` | もらう: giver + に (or から). くれる: giver + が. あげる: receiver + に. |  |  | もらう: pemberi + に (atau から). くれる: pemberi + が. あげる: penerima + に. |
+| `ja-giv-04.options[1].meaning` | くれて = giving me |  |  | くれて = memberi kepada saya |
+| `ja-giv-04.options[1].why` | Thank someone with くれて: it came to you. |  |  | Berterima kasih dengan くれて: ia datang kepada anda. |
+| `ja-giv-04.options[2].meaning` | くれたて = not a form; the て-form is くれて |  |  | くれたて = bukan bentuk yang wujud; bentuk て ialah くれて |
+| `ja-giv-04.options[2].why` | くれる is group 2: drop る and add て. |  |  | くれる ialah kumpulan 2: buang る dan tambah て. |
+| `ja-giv-04.options[3].meaning` | やって = doing, or giving to a pet |  |  | やって = membuat, atau memberi kepada haiwan |
+| `ja-giv-04.options[3].why` | やる does not come towards you, and it is rude here. |  |  | やる tidak menuju kepada anda, dan kasar di sini. |
+| `ja-giv-04.rule` | あげる: I or someone gives to another. くれる: someone gives to me or my side. もらう: I or someone receives. Malay "beri" is both あげる and くれる. |  |  | あげる: saya atau seseorang memberi kepada orang lain. くれる: seseorang memberi kepada saya atau pihak saya. もらう: saya atau seseorang menerima. "Beri" ialah あげる dan くれる sekali gus. |
+| `ja-giv-05.rule` | 友だちにもらった = got from a friend. 友だちがくれた = a friend gave me. Watch に and が. |  |  | 友だちにもらった = dapat daripada kawan. 友だちがくれた = kawan memberi saya. Perhatikan に dan が. |
+| `ja-giv-06.options[1].meaning` | くれました = did it for me |  |  | くれました = membuatnya untuk saya |
+| `ja-giv-06.options[1].why` | Someone kindly did it for you: てくれる. |  |  | Seseorang membantu anda: てくれる. |
+| `ja-giv-06.options[2].meaning` | あげました = did it for someone else |  |  | あげました = membuatnya untuk orang lain |
+| `ja-giv-06.options[2].why` | This would mean the stranger helped somebody else. |  |  | Ini bermaksud orang itu membantu orang lain. |
+| `ja-giv-06.options[3].meaning` | もらいました = got (someone) to do it |  |  | もらいました = mendapat bantuan |
+| `ja-giv-06.options[3].why` | With もらう the helper takes に: 知らない人に案内してもらいました. |  |  | Dengan もらう, pembantu menerima に: 知らない人に案内してもらいました. |
+| `ja-giv-06.rule` | てくれる: they do it for me. てもらう: I get them to do it. てあげる: I do it for them (not to your boss or a client). |  |  | てくれる: mereka membuatnya untuk saya. てもらう: saya meminta mereka membuatnya. てあげる: saya membuatnya untuk mereka (bukan kepada bos atau pelanggan). |
+| `ja-giv-07.options[1].meaning` | くれる = will you do it for me? (casual) |  |  | くれる = boleh tolong saya? (santai) |
+| `ja-giv-07.options[1].why` | To a friend: 見てくれる？ |  |  | Kepada kawan: 見てくれる？ |
+| `ja-giv-07.options[2].meaning` | あげる = shall I do it for you? |  |  | あげる = nak saya buatkan? |
+| `ja-giv-07.options[2].why` | This offers help instead of asking for it. |  |  | Ini menawarkan bantuan, bukan memintanya. |
+| `ja-giv-07.options[3].meaning` | もらう = I get it done; as a question it is unclear |  |  | もらう = saya mendapatkannya; sebagai soalan tidak jelas |
+| `ja-giv-07.options[3].why` | With もらう you need the "can" form: 見てもらえる？ |  |  | Dengan もらう perlu bentuk "boleh": 見てもらえる？ |
+| `ja-giv-07.rule` | Asking a friend: てくれる？ or てもらえる？ Politer: てくれませんか, てもらえませんか. |  |  | Meminta kawan: てくれる？ atau てもらえる？ Lebih sopan: てくれませんか, てもらえませんか. |
+| `ja-giv-08.options[1].meaning` | くれます = does it for me |  |  | くれます = membuatnya untuk saya |
+| `ja-giv-08.options[1].why` | 隣の人が is the helper, so てくれる. |  |  | 隣の人が ialah pembantu, jadi てくれる. |
+| `ja-giv-08.options[2].meaning` | あげます = does it for someone else |  |  | あげます = membuatnya untuk orang lain |
+| `ja-giv-08.options[2].why` | The help comes to you, not away from you. |  |  | Bantuan itu datang kepada anda, bukan pergi. |
+| `ja-giv-08.options[3].meaning` | くれられます = not a form in use |  |  | くれられます = bentuk yang tidak digunakan |
+| `ja-giv-08.options[3].why` | くれる is enough. For respect use くださいます. |  |  | くれる sudah cukup. Untuk hormat guna くださいます. |
+| `ja-giv-08.rule` | もらう: giver + に (or から). くれる: giver + が. あげる: receiver + に. |  |  | もらう: pemberi + に (atau から). くれる: pemberi + が. あげる: penerima + に. |
+| `ja-giv-09.rule` | Helper + に + てもらう = "minta tolong ... dan dapat". The helper takes に. |  |  | Pembantu + に + てもらう = "minta tolong ... dan dapat". Pembantu menerima に. |
+| `ja-giv-10.options[1].meaning` | 払わせて = let me pay |  |  | 払わせて = biar saya bayar |
+| `ja-giv-10.options[1].why` | させてください = "biar saya ...". |  |  | させてください = "biar saya ...". |
+| `ja-giv-10.options[2].meaning` | 払って = pay |  |  | 払って = bayar |
+| `ja-giv-10.options[2].why` | 払ってください tells the other person to pay. |  |  | 払ってください menyuruh orang lain membayar. |
+| `ja-giv-10.options[3].meaning` | 払われて = being paid |  |  | 払われて = dibayar |
+| `ja-giv-10.options[3].why` | The passive does not ask to be allowed. |  |  | Pasif tidak meminta izin. |
+| `ja-giv-10.rule` | させる = make or let someone do. させてください and させていただけますか ask to be allowed to do it yourself. |  |  | させる = menyuruh atau membenarkan. させてください dan させていただけますか meminta izin untuk membuatnya sendiri. |
+| `ja-giv-11.options[1].meaning` | 帰らせて = let me go home |  |  | 帰らせて = benarkan saya balik |
+| `ja-giv-11.options[1].why` | You want to go home yourself, so let me: 帰らせて. |  |  | Anda sendiri mahu balik, jadi "benarkan saya": 帰らせて. |
+| `ja-giv-11.options[2].meaning` | 帰って = go home |  |  | 帰って = balik |
+| `ja-giv-11.options[2].why` | 帰ってもらえませんか asks the other person to leave! |  |  | 帰ってもらえませんか meminta orang itu yang balik! |
+| `ja-giv-11.options[3].meaning` | 帰られて = having someone leave on you; or respectful |  |  | 帰られて = ditinggalkan; atau bentuk hormat |
+| `ja-giv-11.options[3].why` | It does not ask for permission. |  |  | Ia tidak meminta izin. |
+| `ja-giv-11.rule` | させる = make or let someone do. させてください and させていただけますか ask to be allowed to do it yourself. |  |  | させる = menyuruh atau membenarkan. させてください dan させていただけますか meminta izin untuk membuatnya sendiri. |
+| `ja-giv-12.rule` | やらせてください = let me do it. やってください = you do it. One small せ changes who acts. |  |  | やらせてください = biar saya buat. やってください = awak buat. Satu せ kecil mengubah pelakunya. |
+| `ja-giv-13.options[1].meaning` | くださいました = kindly did it for me (respectful) |  |  | くださいました = sudi membuatnya untuk saya (hormat) |
+| `ja-giv-13.options[1].why` | For a teacher or a boss, くれる becomes くださる. |  |  | Bagi guru atau bos, くれる menjadi くださる. |
+| `ja-giv-13.options[2].meaning` | 差し上げました = gave (humbly) to someone above |  |  | 差し上げました = memberi (merendah diri) kepada orang atasan |
+| `ja-giv-13.options[2].why` | This makes the teacher humble towards someone else. |  |  | Ini menjadikan guru merendah diri kepada orang lain. |
+| `ja-giv-13.options[3].meaning` | いただきました = I received (humble) |  |  | いただきました = saya menerima (merendah diri) |
+| `ja-giv-13.options[3].why` | いただく needs 先生に, because you are the receiver. |  |  | いただく memerlukan 先生に, kerana anda penerimanya. |
+| `ja-giv-13.rule` | くれる → くださる (respect). もらう → いただく (humble). あげる → 差し上げる (humble, for things). |  |  | くれる → くださる (hormat). もらう → いただく (merendah diri). あげる → 差し上げる (merendah diri, untuk barang). |
+| `ja-giv-14.options[1].meaning` | いただきました = received (humble) |  |  | いただきました = menerima (merendah diri) |
+| `ja-giv-14.options[1].why` | From a client, use the humble いただく. |  |  | Daripada pelanggan, guna いただく yang merendah diri. |
+| `ja-giv-14.options[2].meaning` | くださいました = kindly gave me; the giver takes が |  |  | くださいました = sudi memberi; pemberi menerima が |
+| `ja-giv-14.options[2].why` | お客様に shows you as the receiver, so use いただく. |  |  | お客様に menunjukkan anda penerima, jadi guna いただく. |
+| `ja-giv-14.options[3].meaning` | 差し上げました = I gave (humble) |  |  | 差し上げました = saya memberi (merendah diri) |
+| `ja-giv-14.options[3].why` | That turns it round: you gave the client a calendar. |  |  | Itu terbalik: anda yang memberi pelanggan kalendar. |
+| `ja-giv-14.rule` | くれる → くださる (respect). もらう → いただく (humble). あげる → 差し上げる (humble, for things). |  |  | くれる → くださる (hormat). もらう → いただく (merendah diri). あげる → 差し上げる (merendah diri, untuk barang). |
+| `ja-giv-15.options[1].meaning` | くださった = kindly gave (to my side) |  |  | くださった = sudi memberi (kepada pihak saya) |
+| `ja-giv-15.options[1].why` | Your son is your side, so くれる, and for the boss くださる. |  |  | Anak ialah pihak anda, jadi くれる, dan untuk bos くださる. |
+| `ja-giv-15.options[2].meaning` | 差し上げた = gave humbly (to someone above) |  |  | 差し上げた = memberi dengan merendah diri (kepada orang atasan) |
+| `ja-giv-15.options[2].why` | This lowers the boss below your son. |  |  | Ini merendahkan bos di bawah anak anda. |
+| `ja-giv-15.options[3].meaning` | いただいた = received (humble) |  |  | いただいた = menerima (merendah diri) |
+| `ja-giv-15.options[3].why` | 部長が gives. The receiver would be the subject of いただく. |  |  | 部長が ialah pemberi. Penerima ialah subjek いただく. |
+| `ja-giv-15.rule` | "My side" is family and close colleagues. A gift to them is くれる or くださる too. |  |  | "Pihak saya" ialah keluarga dan rakan sekerja rapat. Hadiah kepada mereka juga くれる atau くださる. |
+| `ja-giv-16.options[1].meaning` | 召し上がって = please eat (respectful) |  |  | 召し上がって = sila makan (hormat) |
+| `ja-giv-16.options[1].why` | Offering food politely: 召し上がってください. |  |  | Menjemput makan dengan sopan: 召し上がってください. |
+| `ja-giv-16.options[2].meaning` | いただいて = eat or receive (humble) |  |  | いただいて = makan atau menerima (merendah diri) |
+| `ja-giv-16.options[2].why` | いただく is for yourself, not for what others do. |  |  | いただく untuk diri sendiri, bukan perbuatan orang lain. |
+| `ja-giv-16.options[3].meaning` | 差し上げて = give humbly |  |  | 差し上げて = memberi dengan merendah diri |
+| `ja-giv-16.options[3].why` | This tells them to give it to someone else. |  |  | Ini menyuruh mereka memberinya kepada orang lain. |
+| `ja-giv-16.rule` | くれる → くださる (respect). もらう → いただく (humble). あげる → 差し上げる (humble, for things). |  |  | くれる → くださる (hormat). もらう → いただく (merendah diri). あげる → 差し上げる (merendah diri, untuk barang). |
+| `ja-giv-17.options[1].meaning` | もらった = received |  |  | もらった = menerima |
+| `ja-giv-17.options[1].why` | だれに asks for the giver, and with に it is もらう. |  |  | だれに menanyakan pemberi, dan dengan に ia もらう. |
+| `ja-giv-17.options[2].meaning` | もらったの = an extra の before ん |  |  | もらったの = の tambahan sebelum ん |
+| `ja-giv-17.options[2].why` | んですか already holds the の. |  |  | んですか sudah mengandungi の. |
+| `ja-giv-17.options[3].meaning` | 受けた = took (a test), received (a call) |  |  | 受けた = mengambil (ujian), menerima (panggilan) |
+| `ja-giv-17.options[3].why` | Things are もらう, not 受ける. |  |  | Barang ialah もらう, bukan 受ける. |
+| `ja-giv-17.rule` | もらう: giver + に (or から). くれる: giver + が. あげる: receiver + に. |  |  | もらう: pemberi + に (atau から). くれる: pemberi + が. あげる: penerima + に. |
+| `ja-giv-18.options[1].meaning` | もらって = having had (you) do it for me |  |  | もらって = dapat bantuan (awak) |
+| `ja-giv-18.options[1].why` | てもらって、助かりました thanks the person. てくれて works too. |  |  | てもらって、助かりました berterima kasih. てくれて juga boleh. |
+| `ja-giv-18.options[2].meaning` | あげて = having done it for (someone) |  |  | あげて = telah membuatnya untuk (orang lain) |
+| `ja-giv-18.options[2].why` | This says you did the favour. |  |  | Ini bermaksud anda yang membantu. |
+| `ja-giv-18.options[3].meaning` | やって = having done it for (someone below) |  |  | やって = telah membuatnya untuk (orang bawahan) |
+| `ja-giv-18.options[3].why` | It points away from you and sounds rough. |  |  | Ia menuju keluar daripada anda dan kedengaran kasar. |
+| `ja-giv-18.rule` | てくれる: they do it for me. てもらう: I get them to do it. てあげる: I do it for them (not to your boss or a client). |  |  | てくれる: mereka membuatnya untuk saya. てもらう: saya meminta mereka membuatnya. てあげる: saya membuatnya untuk mereka (bukan kepada bos atau pelanggan). |
+| `ja-giv-19.options[1].meaning` | お持ちしましょうか = shall I carry it? (humble) |  |  | お持ちしましょうか = boleh saya bawakan? (merendah diri) |
+| `ja-giv-19.options[1].why` | Offer help to a client without てあげる. |  |  | Tawarkan bantuan kepada pelanggan tanpa てあげる. |
+| `ja-giv-19.options[2].meaning` | 持ってあげましょうか = shall I do you the favour of carrying it? |  |  | 持ってあげましょうか = nak saya tolong bawakan? |
+| `ja-giv-19.options[2].why` | てあげる sounds as if you want thanks. Do not use it to clients or bosses. |  |  | てあげる berbunyi seperti mahu dihargai. Jangan guna kepada pelanggan atau bos. |
+| `ja-giv-19.options[3].meaning` | 持ってくれましょうか = not a natural form |  |  | 持ってくれましょうか = bentuk yang tidak semula jadi |
+| `ja-giv-19.options[3].why` | くれる is about what others do for you. |  |  | くれる ialah perbuatan orang lain untuk anda. |
+| `ja-giv-19.rule` | To bosses and clients, offer with お…しましょうか or …いたします, not てあげます. |  |  | Kepada bos dan pelanggan, tawarkan dengan お…しましょうか atau …いたします, bukan てあげます. |
+| `ja-giv-20.options[1].meaning` | に = the person who does it, with てもらう |  |  | に = orang yang membuatnya, dengan てもらう |
+| `ja-giv-20.options[1].why` | てもらう marks the helper with に. |  |  | てもらう menandakan pembantu dengan に. |
+| `ja-giv-20.options[2].meaning` | が = the person who does it, with てくれる |  |  | が = orang yang membuatnya, dengan てくれる |
+| `ja-giv-20.options[2].why` | が goes with 見てくれました, not 見てもらいました. |  |  | が digunakan dengan 見てくれました, bukan 見てもらいました. |
+| `ja-giv-20.options[3].meaning` | で = place or means |  |  | で = tempat atau cara |
+| `ja-giv-20.options[3].why` | A person is not a tool, so not で. |  |  | Orang bukan alat, jadi bukan で. |
+| `ja-giv-20.rule` | もらう: giver + に (or から). くれる: giver + が. あげる: receiver + に. |  |  | もらう: pemberi + に (atau から). くれる: pemberi + が. あげる: penerima + に. |
+| `ja-giv-21.options[1].meaning` | あげました = did it for him or her |  |  | あげました = membuatnya untuk dia |
+| `ja-giv-21.options[1].why` | 私は is the helper, and Amin receives the help. |  |  | 私は ialah pembantu, dan Amin menerima bantuan. |
+| `ja-giv-21.options[2].meaning` | 上がりました = went up |  |  | 上がりました = naik |
+| `ja-giv-21.options[2].why` | This sounds close to あげる but means "go up". |  |  | Bunyinya hampir dengan あげる tetapi bermaksud "naik". |
+| `ja-giv-21.options[3].meaning` | いただきました = got (someone above) to do it |  |  | いただきました = mendapat bantuan (orang atasan) |
+| `ja-giv-21.options[3].why` | This would mean Amin taught you. |  |  | Ini bermaksud Amin yang mengajar anda. |
+| `ja-giv-21.rule` | てくれる: they do it for me. てもらう: I get them to do it. てあげる: I do it for them (not to your boss or a client). |  |  | てくれる: mereka membuatnya untuk saya. てもらう: saya meminta mereka membuatnya. てあげる: saya membuatnya untuk mereka (bukan kepada bos atau pelanggan). |
+| `ja-giv-22.rule` | だれかに + てもらう: the helper takes に. たほうがいい gives advice, like "lebih baik". |  |  | だれかに + てもらう: pembantu menerima に. たほうがいい memberi nasihat, seperti "lebih baik". |
+| `ja-giv-23.options[1].meaning` | やらせて = let me do |  |  | やらせて = benarkan saya buat |
+| `ja-giv-23.options[1].why` | You are the one who will do it: やらせていただけませんか. |  |  | Anda yang akan membuatnya: やらせていただけませんか. |
+| `ja-giv-23.options[2].meaning` | やって = do |  |  | やって = buat |
+| `ja-giv-23.options[2].why` | やっていただけませんか asks the other person to do it. |  |  | やっていただけませんか meminta orang lain membuatnya. |
+| `ja-giv-23.options[3].meaning` | やられて = being hit, beaten |  |  | やられて = terkena, dikalahkan |
+| `ja-giv-23.options[3].why` | やられる means something bad happened to you. |  |  | やられる bermaksud sesuatu yang buruk menimpa anda. |
+| `ja-giv-23.rule` | させる = make or let someone do. させてください and させていただけますか ask to be allowed to do it yourself. |  |  | させる = menyuruh atau membenarkan. させてください dan させていただけますか meminta izin untuk membuatnya sendiri. |
+| `ja-giv-24.options[1].meaning` | 練習させて = have (them) practise |  |  | 練習させて = menyuruh (mereka) berlatih |
+| `ja-giv-24.options[1].why` | The new staff practise because you tell them to. |  |  | Pekerja baharu berlatih kerana anda menyuruh. |
+| `ja-giv-24.options[2].meaning` | 練習されて = being practised, or respectful |  |  | 練習されて = dilatih, atau bentuk hormat |
+| `ja-giv-24.options[2].why` | されて does not say that you make them do it. |  |  | されて tidak menyatakan anda menyuruh mereka. |
+| `ja-giv-24.options[3].meaning` | 練習してくれて = kindly practising for me |  |  | 練習してくれて = sudi berlatih untuk saya |
+| `ja-giv-24.options[3].why` | Practice is for them, not a favour to you. |  |  | Latihan itu untuk mereka, bukan bantuan kepada anda. |
+| `ja-giv-24.rule` | させる (someone is made or let to do) and される (something is done to them) differ by one sound. |  |  | させる (disuruh atau dibenarkan) dan される (dikenakan) berbeza satu bunyi sahaja. |
+| `ja-giv-25.options[1].meaning` | 待たせ = made (you) wait |  |  | 待たせ = membuat (tuan/puan) menunggu |
+| `ja-giv-25.options[1].why` | You made the guest wait: お待たせする. |  |  | Anda membuat tetamu menunggu: お待たせする. |
+| `ja-giv-25.options[2].meaning` | 待ち = wait; お待ちする is "I wait for you" |  |  | 待ち = menunggu; お待ちする ialah "saya menunggu" |
+| `ja-giv-25.options[2].why` | お待ちして says you were the one waiting. |  |  | お待ちして bermaksud anda yang menunggu. |
+| `ja-giv-25.options[3].meaning` | 待たれ = is awaited |  |  | 待たれ = dinantikan |
+| `ja-giv-25.options[3].why` | The passive does not say you caused the wait. |  |  | Pasif tidak menyatakan anda penyebabnya. |
+| `ja-giv-25.rule` | お待たせしました = sorry for the wait. お待ちしております = I look forward to seeing you. |  |  | お待たせしました = maaf kerana lama menunggu. お待ちしております = kami menantikan kedatangan anda. |
+| `ja-giv-26.options[1].meaning` | 取らせて = let me take |  |  | 取らせて = benarkan saya ambil |
+| `ja-giv-26.options[1].why` | You take the day off, so ask to be allowed: 取らせて. |  |  | Anda yang bercuti, jadi minta izin: 取らせて. |
+| `ja-giv-26.options[2].meaning` | 取られて = having (it) taken away |  |  | 取られて = diambil |
+| `ja-giv-26.options[2].why` | This sounds as if someone takes your day off from you. |  |  | Ini berbunyi seolah-olah cuti anda diambil orang. |
+| `ja-giv-26.options[3].meaning` | 取れて = come off; be able to take |  |  | 取れて = tercabut; dapat ambil |
+| `ja-giv-26.options[3].why` | 取れる is "can take" or "come off". It asks for nothing. |  |  | 取れる ialah "dapat ambil" atau "tercabut". Ia tidak meminta izin. |
+| `ja-giv-26.rule` | させる = make or let someone do. させてください and させていただけますか ask to be allowed to do it yourself. |  |  | させる = menyuruh atau membenarkan. させてください dan させていただけますか meminta izin untuk membuatnya sendiri. |
+| `ja-giv-27.rule` | 確認させていただく = I will check, with your permission. 確認していただく = you check for me. |  |  | 確認させていただく = saya akan semak, dengan izin anda. 確認していただく = anda yang semak untuk saya. |
+| `ja-giv-28.options[1].meaning` | くださり = kindly doing (respectful) |  |  | くださり = sudi membuat (hormat) |
+| `ja-giv-28.options[1].why` | Thank the client for what they did: くださり or くださって. |  |  | Berterima kasih atas perbuatan pelanggan: くださり atau くださって. |
+| `ja-giv-28.options[2].meaning` | 差し上げ = giving humbly |  |  | 差し上げ = memberi dengan merendah diri |
+| `ja-giv-28.options[2].why` | It sounds as if you made time as a favour to them. |  |  | Bunyinya seolah-olah anda meluangkan masa untuk mereka. |
+| `ja-giv-28.options[3].meaning` | やり = doing for (someone below) |  |  | やり = membuat untuk (orang bawahan) |
+| `ja-giv-28.options[3].why` | やる is rude to a client. |  |  | やる kasar kepada pelanggan. |
+| `ja-giv-28.rule` | くれる → くださる (respect). もらう → いただく (humble). あげる → 差し上げる (humble, for things). |  |  | くれる → くださる (hormat). もらう → いただく (merendah diri). あげる → 差し上げる (merendah diri, untuk barang). |
+| `ja-giv-29.rule` | Never てあげます to a client. お送りします or お送りいたします is humble and enough. |  |  | Jangan guna てあげます kepada pelanggan. お送りします atau お送りいたします merendah diri dan memadai. |
+| `ja-giv-30.options[1].meaning` | くださって = kindly doing for me (respectful) |  |  | くださって = sudi membuat untuk saya (hormat) |
+| `ja-giv-30.options[1].why` | To a teacher use くださって or いただき. |  |  | Kepada guru guna くださって atau いただき. |
+| `ja-giv-30.options[2].meaning` | あげて = doing for someone else |  |  | あげて = membuat untuk orang lain |
+| `ja-giv-30.options[2].why` | The letter was for you. |  |  | Surat itu untuk anda. |
+| `ja-giv-30.options[3].meaning` | くださいて = not a form; it is くださって |  |  | くださいて = bukan bentuk yang wujud; yang betul くださって |
+| `ja-giv-30.options[3].why` | くださる is group 1: くださって. |  |  | くださる ialah kumpulan 1: くださって. |
+| `ja-giv-30.rule` | くれる → くださる (respect). もらう → いただく (humble). あげる → 差し上げる (humble, for things). |  |  | くれる → くださる (hormat). もらう → いただく (merendah diri). あげる → 差し上げる (merendah diri, untuk barang). |
+| `ja-giv-31.options[1].meaning` | 差し上げます = give (humble) |  |  | 差し上げます = memberi (merendah diri) |
+| `ja-giv-31.options[1].why` | Giving a thing to a client: 差し上げます. |  |  | Memberi barang kepada pelanggan: 差し上げます. |
+| `ja-giv-31.options[2].meaning` | くださいます = kindly give me |  |  | くださいます = sudi memberi saya |
+| `ja-giv-31.options[2].why` | This makes the client give the catalogue to you. |  |  | Ini menjadikan pelanggan yang memberi katalog kepada anda. |
+| `ja-giv-31.options[3].meaning` | いただきます = receive (humble) |  |  | いただきます = menerima (merendah diri) |
+| `ja-giv-31.options[3].why` | This says you will take a catalogue. |  |  | Ini bermaksud anda akan mengambil katalog. |
+| `ja-giv-31.rule` | 差し上げる is fine for things. For actions, use お…します instead of …て差し上げます, which can sound pushy. |  |  | 差し上げる sesuai untuk barang. Untuk perbuatan, guna お…します dan bukan …て差し上げます, yang boleh kedengaran mendesak. |
+| `ja-giv-32.options[1].meaning` | お待ちいただけない = could you not wait (for us)? |  |  | お待ちいただけない = tidakkah boleh tuan/puan menunggu? |
+| `ja-giv-32.options[1].why` | お + stem + いただけないでしょうか asks very politely. |  |  | お + pangkal + いただけないでしょうか meminta dengan sangat sopan. |
+| `ja-giv-32.options[2].meaning` | お待ちできない = we cannot wait (humble) |  |  | お待ちできない = kami tidak dapat menunggu (merendah diri) |
+| `ja-giv-32.options[2].why` | お…する is what you do, so this refuses to wait. |  |  | お…する ialah perbuatan anda, jadi ini enggan menunggu. |
+| `ja-giv-32.options[3].meaning` | お待ちくださらない = won't you wait?; it can sound like a complaint |  |  | お待ちくださらない = tidakkah mahu menunggu?; boleh berbunyi seperti rungutan |
+| `ja-giv-32.options[3].why` | いただけない asks if it is possible, which is softer. |  |  | いただけない bertanya sama ada boleh, dan itu lebih lembut. |
+| `ja-giv-32.rule` | Softest order: いただけないでしょうか > いただけますか > ていただけますか > てくださいませんか > てください. |  |  | Susunan paling lembut: いただけないでしょうか > いただけますか > ていただけますか > てくださいませんか > てください. |
+| `ja-giv-33.options[1].meaning` | いただき = having received your (guidance) |  |  | いただき = telah menerima (panduan) tuan/puan |
+| `ja-giv-33.options[1].why` | ご案内いただき thanks them for showing you around. |  |  | ご案内いただき berterima kasih kerana membawa anda melawat. |
+| `ja-giv-33.options[2].meaning` | いたし = do (humble) |  |  | いたし = membuat (merendah diri) |
+| `ja-giv-33.options[2].why` | ご案内いたす means you showed them around. |  |  | ご案内いたす bermaksud anda yang membawa mereka. |
+| `ja-giv-33.options[3].meaning` | 差し上げ = giving humbly |  |  | 差し上げ = memberi dengan merendah diri |
+| `ja-giv-33.options[3].why` | It turns the favour round and sounds proud. |  |  | Ia menterbalikkan bantuan dan berbunyi angkuh. |
+| `ja-giv-33.rule` | ご案内いただく = they do it for you. ご案内いたす = you do it for them. One verb decides who acted. |  |  | ご案内いただく = mereka membuatnya untuk anda. ご案内いたす = anda membuatnya untuk mereka. Satu kata kerja menentukan pelakunya. |
+| `ja-giv-34.rule` | お送りいただけますと幸いです = I would be glad if you could send it. A soft way to ask in emails. |  |  | お送りいただけますと幸いです = saya amat berbesar hati jika dapat dihantar. Cara lembut untuk meminta dalam emel. |
+| `ja-giv-35.options[1].meaning` | 休業させていただきます = we will be closed (with your leave) |  |  | 休業させていただきます = kami akan tutup (dengan izin anda) |
+| `ja-giv-35.options[1].why` | させていただく is right when your act affects the other side. |  |  | させていただく sesuai apabila perbuatan anda menjejaskan pihak lain. |
+| `ja-giv-35.options[2].meaning` | 休業していただきます = we will have you close |  |  | 休業していただきます = kami akan menyuruh anda tutup |
+| `ja-giv-35.options[2].why` | This orders the client to close their shop. |  |  | Ini mengarahkan pelanggan menutup kedai mereka. |
+| `ja-giv-35.options[3].meaning` | 休業されていただきます = a mixed-up form |  |  | 休業されていただきます = bentuk bercampur |
+| `ja-giv-35.options[3].why` | させて, not されて. |  |  | させて, bukan されて. |
+| `ja-giv-35.rule` | させていただく fits when you need the other side's leave or it affects them. Otherwise いたします is enough. |  |  | させていただく sesuai apabila perlu izin atau ia menjejaskan pihak lain. Jika tidak, いたします memadai. |
+| `ja-giv-36.options[1].meaning` | いたします = I will do (humble) |  |  | いたします = saya akan membuat (merendah diri) |
+| `ja-giv-36.options[1].why` | You are the speaker, so ご説明いたします. |  |  | Anda penyampainya, jadi ご説明いたします. |
+| `ja-giv-36.options[2].meaning` | くださいます = kindly does for us |  |  | くださいます = sudi membuat untuk kami |
+| `ja-giv-36.options[2].why` | This introduces someone else who will explain. |  |  | Ini memperkenalkan orang lain yang akan menerangkan. |
+| `ja-giv-36.options[3].meaning` | なさいます = does (respectful) |  |  | なさいます = membuat (hormat) |
+| `ja-giv-36.options[3].why` | なさる raises the doer, so it is not for yourself. |  |  | なさる meninggikan pelaku, jadi bukan untuk diri sendiri. |
+| `ja-giv-36.rule` | させる = make or let someone do. させてください and させていただけますか ask to be allowed to do it yourself. |  |  | させる = menyuruh atau membenarkan. させてください dan させていただけますか meminta izin untuk membuatnya sendiri. |
+| `ja-giv-37.options[1].meaning` | 休ませていただいて = is taking the day off (with leave) |  |  | 休ませていただいて = sedang bercuti (dengan izin) |
+| `ja-giv-37.options[1].why` | Your side is let off work: 休ませていただく. |  |  | Pihak anda dibenarkan bercuti: 休ませていただく. |
+| `ja-giv-37.options[2].meaning` | 休んでいただいて = is having (someone) rest for us |  |  | 休んでいただいて = meminta (seseorang) berehat untuk kami |
+| `ja-giv-37.options[2].why` | This treats Sato as someone above you, in front of a client. |  |  | Ini menganggap Sato orang atasan, di hadapan pelanggan. |
+| `ja-giv-37.options[3].meaning` | 休まれて = is resting (respectful) |  |  | 休まれて = sedang berehat (hormat) |
+| `ja-giv-37.options[3].why` | Do not use respect forms for your own colleague to a client. |  |  | Jangan guna bentuk hormat untuk rakan sendiri kepada pelanggan. |
+| `ja-giv-37.rule` | させる = make or let someone do. させてください and させていただけますか ask to be allowed to do it yourself. |  |  | させる = menyuruh atau membenarkan. させてください dan させていただけますか meminta izin untuk membuatnya sendiri. |
+| `ja-giv-38.options[1].meaning` | 拝受いたしました = have received (humble, written) |  |  | 拝受いたしました = telah menerima (merendah diri, tulisan) |
+| `ja-giv-38.options[1].why` | 拝受 is the formal written word for いただく. |  |  | 拝受 ialah kata tulisan formal bagi いただく. |
+| `ja-giv-38.options[2].meaning` | お受け取りになりました = you received (respectful) |  |  | お受け取りになりました = tuan/puan telah menerima (hormat) |
+| `ja-giv-38.options[2].why` | You received it, so use a humble word. |  |  | Anda yang menerima, jadi guna kata merendah diri. |
+| `ja-giv-38.options[3].meaning` | 差し上げました = gave (humble) |  |  | 差し上げました = memberi (merendah diri) |
+| `ja-giv-38.options[3].why` | This says you gave the documents to them. |  |  | Ini bermaksud anda yang memberi dokumen itu. |
+| `ja-giv-38.rule` | 拝受する = receive. 拝見する = look at. 拝借する = borrow. All are humble, so only for yourself. |  |  | 拝受する = menerima. 拝見する = melihat. 拝借する = meminjam. Semuanya merendah diri, jadi untuk diri sendiri sahaja. |
+| `ja-giv-39.options[1].meaning` | なさって = do (respectful) |  |  | なさって = membuat (hormat) |
+| `ja-giv-39.options[1].why` | The client writes, so raise them: ご記入なさってください or just ご記入ください. |  |  | Pelanggan yang menulis, jadi hormati mereka: ご記入なさってください atau ご記入ください sahaja. |
+| `ja-giv-39.options[2].meaning` | させて = let (me) |  |  | させて = benarkan (saya) |
+| `ja-giv-39.options[2].why` | ご記入させてください asks to write it yourself. |  |  | ご記入させてください meminta izin untuk menulis sendiri. |
+| `ja-giv-39.options[3].meaning` | 差し上げて = give humbly |  |  | 差し上げて = memberi dengan merendah diri |
+| `ja-giv-39.options[3].why` | Filling in a form is not a gift. |  |  | Mengisi borang bukan hadiah. |
+| `ja-giv-39.rule` | いたす is humble: only for what you do. For the client: ご記入ください, なさってください. |  |  | いたす merendah diri: hanya untuk perbuatan sendiri. Untuk pelanggan: ご記入ください, なさってください. |
+| `ja-giv-40.rule` | 賜る (たまわる) is the most formal "receive", used in letters and speeches. |  |  | 賜る (たまわる) ialah "menerima" yang paling formal, digunakan dalam surat dan ucapan. |
+| `ja-giv-41.options[1].meaning` | あげます = I will do it for you; fine to a friend |  |  | あげます = saya buatkan untuk awak; sesuai dengan kawan |
+| `ja-giv-41.options[1].why` | To a friend てあげる is kind. To a boss say お貸しします. |  |  | Kepada kawan てあげる ialah baik hati. Kepada bos sebut お貸しします. |
+| `ja-giv-41.options[2].meaning` | くれます = (someone) does it for me |  |  | くれます = (seseorang) membuatnya untuk saya |
+| `ja-giv-41.options[2].why` | You are the one who lends it. |  |  | Anda yang meminjamkannya. |
+| `ja-giv-41.options[3].meaning` | もらいます = I get it done |  |  | もらいます = saya mendapat bantuan |
+| `ja-giv-41.options[3].why` | This says you get someone to lend it. |  |  | Ini bermaksud anda meminta orang meminjamkannya. |
+| `ja-giv-41.rule` | てくれる: they do it for me. てもらう: I get them to do it. てあげる: I do it for them (not to your boss or a client). |  |  | てくれる: mereka membuatnya untuk saya. てもらう: saya meminta mereka membuatnya. てあげる: saya membuatnya untuk mereka (bukan kepada bos atau pelanggan). |
+| `ja-giv-42.options[1].meaning` | 頂戴し = receiving (humble, formal) |  |  | 頂戴し = menerima (merendah diri, formal) |
+| `ja-giv-42.options[1].why` | 頂戴する is a formal いただく for gifts. |  |  | 頂戴する ialah いただく yang formal untuk hadiah. |
+| `ja-giv-42.options[2].meaning` | 差し上げ = giving (humble) |  |  | 差し上げ = memberi (merendah diri) |
+| `ja-giv-42.options[2].why` | You would then be the one who gave the gift. |  |  | Anda pula menjadi pemberi hadiah. |
+| `ja-giv-42.options[3].meaning` | お納めになり = (you) accept (respectful) |  |  | お納めになり = (tuan/puan) menerima (hormat) |
+| `ja-giv-42.options[3].why` | 納める is what the receiver does. When you give, say お納めください. |  |  | 納める ialah perbuatan penerima. Semasa memberi, sebut お納めください. |
+| `ja-giv-42.rule` | Gifts in letters: 頂戴する (receive), 差し上げる (give), お納めください (please accept). |  |  | Hadiah dalam surat: 頂戴する (menerima), 差し上げる (memberi), お納めください (sila terima). |
+| `ja-giv-43.options[1].meaning` | 掲載させていただいて = if we may publish it |  |  | 掲載させていただいて = jika kami boleh menyiarkannya |
+| `ja-giv-43.options[1].why` | You publish, and you need their leave: させていただいてもよろしいでしょうか. |  |  | Anda yang menyiarkan dan perlukan izin: させていただいてもよろしいでしょうか. |
+| `ja-giv-43.options[2].meaning` | 掲載していただいて = having you publish it |  |  | 掲載していただいて = meminta tuan/puan menyiarkannya |
+| `ja-giv-43.options[2].why` | This makes the client do the publishing. |  |  | Ini menjadikan pelanggan yang menyiarkan. |
+| `ja-giv-43.options[3].meaning` | 掲載なさって = (you) publishing it (respectful) |  |  | 掲載なさって = (tuan/puan) menyiarkannya (hormat) |
+| `ja-giv-43.options[3].why` | なさる raises the doer, and here the doer is you. |  |  | なさる meninggikan pelaku, dan di sini pelakunya anda. |
+| `ja-giv-43.rule` | させる = make or let someone do. させてください and させていただけますか ask to be allowed to do it yourself. |  |  | させる = menyuruh atau membenarkan. させてください dan させていただけますか meminta izin untuk membuatnya sendiri. |
+| `ja-giv-44.options[1].meaning` | くださいました = kindly did it for us |  |  | くださいました = sudi membuatnya untuk kami |
+| `ja-giv-44.options[1].why` | 部長が is the doer, so くださる. With いただく it would be 部長に. |  |  | 部長が ialah pelaku, jadi くださる. Dengan いただく ia menjadi 部長に. |
+| `ja-giv-44.options[2].meaning` | 差し上げました = did it humbly for someone |  |  | 差し上げました = membuatnya dengan merendah diri untuk orang |
+| `ja-giv-44.options[2].why` | This lowers the client's manager. |  |  | Ini merendahkan pengurus pelanggan. |
+| `ja-giv-44.options[3].meaning` | いたしました = did (humble) |  |  | いたしました = membuat (merendah diri) |
+| `ja-giv-44.options[3].why` | いたす is for your own side. |  |  | いたす untuk pihak sendiri. |
+| `ja-giv-44.rule` | くださる: the doer takes が. いただく: the doer takes に. Both thank the same person. |  |  | くださる: pelaku menerima が. いただく: pelaku menerima に. Kedua-duanya menghargai orang yang sama. |
+| `ja-giv-45.options[1].meaning` | 頂戴します = we receive (humble) |  |  | 頂戴します = kami menerima (merendah diri) |
+| `ja-giv-45.options[1].why` | The host receives a greeting from the guest: ごあいさつを頂戴する. |  |  | Tuan rumah menerima ucapan daripada tetamu: ごあいさつを頂戴する. |
+| `ja-giv-45.options[2].meaning` | 差し上げます = we give (humble) |  |  | 差し上げます = kami memberi (merendah diri) |
+| `ja-giv-45.options[2].why` | より shows it comes from the guest. |  |  | より menunjukkan ia datang daripada tetamu. |
+| `ja-giv-45.options[3].meaning` | くださいます = kindly gives; the giver takes が |  |  | くださいます = sudi memberi; pemberi menerima が |
+| `ja-giv-45.options[3].why` | With より, the host speaks as the receiver. |  |  | Dengan より, tuan rumah bercakap sebagai penerima. |
+| `ja-giv-45.rule` | At events: ごあいさつを頂戴します, ご祝辞を賜ります. The host is always the receiver. |  |  | Dalam majlis: ごあいさつを頂戴します, ご祝辞を賜ります. Tuan rumah sentiasa penerima. |
+| `ja-giv-46.rule` | させていただいてもよろしいでしょうか is a safe way to step into a meeting politely. |  |  | させていただいてもよろしいでしょうか ialah cara selamat untuk mencelah mesyuarat dengan sopan. |
+
+## focus (ja): ja-pairs
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ja-pairs.title` | Open or opened? Verb pairs | 開く？開ける？ 自動詞と他動詞 |  | Buka atau terbuka? Pasangan kata kerja |
+| `ja-pairs.summary` | 開ける and 開く, 決める and 決まる: one verb for doing it, one for it happening. Then ている and てある. | 開ける と 開く、決める と 決まる。人がすることと、ひとりでに起こることで動詞が変わります。ている と てある も練習します。 |  | 開ける dan 開く, 決める dan 決まる: satu kata kerja untuk membuatnya, satu untuk ia berlaku. Kemudian ている dan てある. |
+| `ja-pairs.topics.pairs` | Doing it or it happening | する動詞と起こる動詞 |  | Membuatnya atau ia berlaku |
+| `ja-pairs.topics.state` | How things are now: ている / てある | 今の状態：ている／てある |  | Keadaan sekarang: ている / てある |
+| `ja-pairs.topics.work` | Pairs at work: 決まる, 進む, 見つかる | 仕事でよく使う組：決まる・進む・見つかる |  | Pasangan di tempat kerja: 決まる, 進む, 見つかる |
+| `ja-pairs.topics.blame` | Whose doing? Soft and clear ways | だれがした？ やわらかい言い方とはっきりした言い方 |  | Siapa yang buat? Cara lembut dan cara jelas |
+| `ja-pai-01.options[1].meaning` | 開けて = open (something); goes with を |  |  | 開けて = buka (sesuatu); digunakan dengan を |
+| `ja-pai-01.options[1].why` | You open the window: 窓を開ける. |  |  | Anda membuka tingkap: 窓を開ける. |
+| `ja-pai-01.options[2].meaning` | 開いて = (it) opens; read あいて, goes with が |  |  | 開いて = terbuka; dibaca あいて, digunakan dengan が |
+| `ja-pai-01.options[2].why` | 窓が開く is the window opening. After を use 開ける. |  |  | 窓が開く ialah tingkap terbuka. Selepas を guna 開ける. |
+| `ja-pai-01.options[3].meaning` | 開けられて = being opened (by someone) |  |  | 開けられて = dibuka (oleh seseorang) |
+| `ja-pai-01.options[3].why` | You are asking to do it, so no passive. |  |  | Anda minta izin untuk membuatnya, jadi bukan pasif. |
+| `ja-pai-01.rule` | を + the "do it" verb (ドアを開ける). が + the "it happens" verb (ドアが開く). Malay often uses one word, buka, for both. |  |  | を + kata kerja "membuat" (ドアを開ける). が + kata kerja "berlaku" (ドアが開く). Bahasa Melayu sering guna satu kata, buka, untuk kedua-duanya. |
+| `ja-pai-02.options[1].meaning` | 開きました = (it) opened; read あきました |  |  | 開きました = terbuka; dibaca あきました |
+| `ja-pai-02.options[1].why` | The door opens by itself: ドアが開く. |  |  | Pintu terbuka sendiri: ドアが開く. |
+| `ja-pai-02.options[2].meaning` | 開けました = opened (something); needs を |  |  | 開けました = membuka (sesuatu); perlukan を |
+| `ja-pai-02.options[2].why` | With が, 開けました makes the door the one who opens something. |  |  | Dengan が, 開けました menjadikan pintu sebagai pembuka. |
+| `ja-pai-02.options[3].meaning` | 開かれました = was held or opened; for events, read ひらかれました |  |  | 開かれました = diadakan atau dibuka; untuk acara, dibaca ひらかれました |
+| `ja-pai-02.options[3].why` | The passive 開かれる is for meetings and events, not a lift door. |  |  | Pasif 開かれる untuk mesyuarat dan acara, bukan pintu lif. |
+| `ja-pai-02.rule` | を + the "do it" verb (ドアを開ける). が + the "it happens" verb (ドアが開く). Malay often uses one word, buka, for both. |  |  | を + kata kerja "membuat" (ドアを開ける). が + kata kerja "berlaku" (ドアが開く). Bahasa Melayu sering guna satu kata, buka, untuk kedua-duanya. |
+| `ja-pai-03.options[1].meaning` | 消して = turn off (something) |  |  | 消して = padamkan (sesuatu) |
+| `ja-pai-03.options[1].why` | を needs the "do it" verb 消す. |  |  | を memerlukan kata kerja "membuat" 消す. |
+| `ja-pai-03.options[2].meaning` | 消えて = go off, disappear |  |  | 消えて = terpadam, hilang |
+| `ja-pai-03.options[2].why` | 消えてください would tell the person to disappear. |  |  | 消えてください bermaksud menyuruh orang itu hilang. |
+| `ja-pai-03.options[3].meaning` | 消されて = be erased |  |  | 消されて = dipadamkan |
+| `ja-pai-03.options[3].why` | You cannot ask someone to be erased. Use 消して. |  |  | Anda tidak boleh minta seseorang dipadamkan. Guna 消して. |
+| `ja-pai-03.rule` | を + the "do it" verb (ドアを開ける). が + the "it happens" verb (ドアが開く). Malay often uses one word, buka, for both. |  |  | を + kata kerja "membuat" (ドアを開ける). が + kata kerja "berlaku" (ドアが開く). Bahasa Melayu sering guna satu kata, buka, untuk kedua-duanya. |
+| `ja-pai-04.options[1].meaning` | 止まりました = (it) stopped |  |  | 止まりました = berhenti (sendiri) |
+| `ja-pai-04.options[1].why` | 電車が止まる: the train stops. |  |  | 電車が止まる: kereta api berhenti. |
+| `ja-pai-04.options[2].meaning` | 止められました = was stopped (by someone) |  |  | 止められました = dihentikan (oleh seseorang) |
+| `ja-pai-04.options[2].why` | Nobody forced it to stop. It simply arrived. |  |  | Tiada siapa memaksanya berhenti. Ia cuma tiba. |
+| `ja-pai-04.options[3].meaning` | 止みました = stopped falling; for rain and snow |  |  | 止みました = reda; untuk hujan dan salji |
+| `ja-pai-04.options[3].why` | 止む (やむ) is for rain, wind and noise. |  |  | 止む (やむ) untuk hujan, angin dan bunyi. |
+| `ja-pai-04.rule` | を + the "do it" verb (ドアを開ける). が + the "it happens" verb (ドアが開く). Malay often uses one word, buka, for both. |  |  | を + kata kerja "membuat" (ドアを開ける). が + kata kerja "berlaku" (ドアが開く). Bahasa Melayu sering guna satu kata, buka, untuk kedua-duanya. |
+| `ja-pai-05.options[1].meaning` | 始まります = (it) starts |  |  | 始まります = bermula |
+| `ja-pai-05.options[1].why` | The class starts: クラスが始まる. |  |  | Kelas bermula: クラスが始まる. |
+| `ja-pai-05.options[2].meaning` | 始めます = start (something) |  |  | 始めます = memulakan (sesuatu) |
+| `ja-pai-05.options[2].why` | The teacher says クラスを始めます. The class itself 始まります. |  |  | Guru berkata クラスを始めます. Kelas itu sendiri 始まります. |
+| `ja-pai-05.options[3].meaning` | 始まらせます = an unnatural "make it start" |  |  | 始まらせます = "menyebabkan bermula" yang janggal |
+| `ja-pai-05.options[3].why` | Japanese already has 始める for that. |  |  | Bahasa Jepun sudah ada 始める untuk itu. |
+| `ja-pai-05.rule` | を + the "do it" verb (ドアを開ける). が + the "it happens" verb (ドアが開く). Malay often uses one word, buka, for both. |  |  | を + kata kerja "membuat" (ドアを開ける). が + kata kerja "berlaku" (ドアが開く). Bahasa Melayu sering guna satu kata, buka, untuk kedua-duanya. |
+| `ja-pai-06.rule` | 入れる = put in (を). 入る = go in (が). 冷蔵庫に入ってください tells the person to get in. |  |  | 入れる = memasukkan (を). 入る = masuk (が). 冷蔵庫に入ってください menyuruh orang itu masuk ke dalam peti sejuk. |
+| `ja-pai-07.options[1].meaning` | 消えています = is off; the state now |  |  | 消えています = terpadam; keadaan sekarang |
+| `ja-pai-07.options[1].why` | You see the state: 電気が消えている. |  |  | Anda melihat keadaannya: 電気が消えている. |
+| `ja-pai-07.options[2].meaning` | 消しています = is turning (something) off |  |  | 消しています = sedang memadamkan (sesuatu) |
+| `ja-pai-07.options[2].why` | This says the light is turning something off. |  |  | Ini bermaksud lampu sedang memadamkan sesuatu. |
+| `ja-pai-07.options[3].meaning` | 消えます = will go off |  |  | 消えます = akan terpadam |
+| `ja-pai-07.options[3].why` | It is already off, so use ている. |  |  | Lampu sudah padam, jadi guna ている. |
+| `ja-pai-07.rule` | "It happens" verb + ている = the state you see (電気がついている). "Do it" verb + てある = someone did it for a reason (電気がつけてある). |  |  | Kata kerja "berlaku" + ている = keadaan yang dilihat (電気がついている). Kata kerja "membuat" + てある = seseorang sengaja membuatnya (電気がつけてある). |
+| `ja-pai-08.options[1].meaning` | 開いています = is open; read あいています |  |  | 開いています = terbuka; dibaca あいています |
+| `ja-pai-08.options[1].why` | The door is open now: 開いている. |  |  | Pintu terbuka sekarang: 開いている. |
+| `ja-pai-08.options[2].meaning` | 開けています = is opening (something) |  |  | 開けています = sedang membuka (sesuatu) |
+| `ja-pai-08.options[2].why` | This is a person in the middle of opening it. |  |  | Ini ialah seseorang yang sedang membukanya. |
+| `ja-pai-08.options[3].meaning` | 開きます = opens, will open |  |  | 開きます = terbuka, akan terbuka |
+| `ja-pai-08.options[3].why` | Malay "pintu terbuka" is a state, and Japanese shows a state with ている. |  |  | "Pintu terbuka" ialah keadaan, dan bahasa Jepun menunjukkan keadaan dengan ている. |
+| `ja-pai-08.rule` | "It happens" verb + ている = the state you see (電気がついている). "Do it" verb + てある = someone did it for a reason (電気がつけてある). |  |  | Kata kerja "berlaku" + ている = keadaan yang dilihat (電気がついている). Kata kerja "membuat" + てある = seseorang sengaja membuatnya (電気がつけてある). |
+| `ja-pai-09.options[1].meaning` | 開いています = is open; read あいています |  |  | 開いています = terbuka; dibaca あいています |
+| `ja-pai-09.options[1].why` | A kind warning about what you see: 開いていますよ. |  |  | Teguran baik tentang apa yang dilihat: 開いていますよ. |
+| `ja-pai-09.options[2].meaning` | 開けてあります = has been opened on purpose |  |  | 開けてあります = sengaja dibuka |
+| `ja-pai-09.options[2].why` | てある says someone opened it for a reason. This is an accident. |  |  | てある bermaksud sengaja dibuka. Ini tidak sengaja. |
+| `ja-pai-09.options[3].meaning` | 開けましょう = let us open |  |  | 開けましょう = mari kita buka |
+| `ja-pai-09.options[3].why` | You are telling them, not suggesting to open it. |  |  | Anda memberitahu, bukan mencadangkan supaya dibuka. |
+| `ja-pai-09.rule` | "It happens" verb + ている = the state you see (電気がついている). "Do it" verb + てある = someone did it for a reason (電気がつけてある). |  |  | Kata kerja "berlaku" + ている = keadaan yang dilihat (電気がついている). Kata kerja "membuat" + てある = seseorang sengaja membuatnya (電気がつけてある). |
+| `ja-pai-10.options[1].meaning` | 壊れていて = is broken, so |  |  | 壊れていて = rosak, jadi |
+| `ja-pai-10.options[1].why` | The state "rosak" is 壊れている. |  |  | Keadaan "rosak" ialah 壊れている. |
+| `ja-pai-10.options[2].meaning` | 壊れると = whenever it breaks |  |  | 壊れると = setiap kali rosak |
+| `ja-pai-10.options[2].why` | と means "whenever". The printer is broken now. |  |  | と bermaksud "setiap kali". Pencetak rosak sekarang. |
+| `ja-pai-10.options[3].meaning` | 壊れたいて = not a form; ている needs て |  |  | 壊れたいて = bukan bentuk yang wujud; ている perlukan て |
+| `ja-pai-10.options[3].why` | ている follows the て-form, not た. |  |  | ている mengikuti bentuk て, bukan た. |
+| `ja-pai-10.rule` | "It happens" verb + ている = the state you see (電気がついている). "Do it" verb + てある = someone did it for a reason (電気がつけてある). |  |  | Kata kerja "berlaku" + ている = keadaan yang dilihat (電気がついている). Kata kerja "membuat" + てある = seseorang sengaja membuatnya (電気がつけてある). |
+| `ja-pai-11.rule` | ランプがついている = the lamp is on. ランプをつける = turn the lamp on. |  |  | ランプがついている = lampu menyala. ランプをつける = menyalakan lampu. |
+| `ja-pai-12.options[1].meaning` | 決まり = with ました, "has been decided" |  |  | 決まり = dengan ました, "sudah ditetapkan" |
+| `ja-pai-12.options[1].why` | With が the time "gets decided": 決まる. |  |  | Dengan が masa itu "ditetapkan": 決まる. |
+| `ja-pai-12.options[2].meaning` | 決め = with ました, "decided (something)" |  |  | 決め = dengan ました, "menetapkan (sesuatu)" |
+| `ja-pai-12.options[2].why` | 決める needs を: 時間を決めました. |  |  | 決める perlukan を: 時間を決めました. |
+| `ja-pai-12.options[3].meaning` | 決めて = て-form; it cannot take ました |  |  | 決めて = bentuk て; tidak boleh menerima ました |
+| `ja-pai-12.options[3].why` | ました follows the ます stem, not て. |  |  | ました mengikuti pangkal ます, bukan て. |
+| `ja-pai-12.rule` | At work, use the "it happens" verb for results (日程が決まりました) and the "do it" verb for what you do (日程を決めます). |  |  | Di tempat kerja, guna kata kerja "berlaku" untuk hasil (日程が決まりました) dan kata kerja "membuat" untuk tindakan (日程を決めます). |
+| `ja-pai-13.options[1].meaning` | 見つかりました = (it) was found, turned up |  |  | 見つかりました = dijumpai |
+| `ja-pai-13.options[1].why` | The phone turned up: 携帯が見つかる. |  |  | Telefon itu dijumpai: 携帯が見つかる. |
+| `ja-pai-13.options[2].meaning` | 見つけました = found (something); needs を |  |  | 見つけました = menjumpai (sesuatu); perlukan を |
+| `ja-pai-13.options[2].why` | With が the phone itself would be the finder. |  |  | Dengan が, telefon itu pula yang menjumpai sesuatu. |
+| `ja-pai-13.options[3].meaning` | 見つけています = is finding; an odd form |  |  | 見つけています = sedang menjumpai; bentuk janggal |
+| `ja-pai-13.options[3].why` | Finding happens in a moment. For looking, say 探しています. |  |  | Menjumpai berlaku sekelip mata. Untuk mencari, sebut 探しています. |
+| `ja-pai-13.rule` | At work, use the "it happens" verb for results (日程が決まりました) and the "do it" verb for what you do (日程を決めます). |  |  | Di tempat kerja, guna kata kerja "berlaku" untuk hasil (日程が決まりました) dan kata kerja "membuat" untuk tindakan (日程を決めます). |
+| `ja-pai-14.options[1].meaning` | 増えました = increased (by itself) |  |  | 増えました = bertambah |
+| `ja-pai-14.options[1].why` | 社員が増える: the number goes up. |  |  | 社員が増える: bilangan bertambah. |
+| `ja-pai-14.options[2].meaning` | 増えられました = not a natural form |  |  | 増えられました = bentuk yang tidak semula jadi |
+| `ja-pai-14.options[2].why` | 増える is already "bertambah". It takes no passive here. |  |  | 増える sudah bermaksud "bertambah". Tiada pasif di sini. |
+| `ja-pai-14.options[3].meaning` | 増やされます = will be increased by someone |  |  | 増やされます = akan ditambah oleh seseorang |
+| `ja-pai-14.options[3].why` | It already happened, and nobody is blamed or named. |  |  | Ia sudah berlaku, dan tiada pelaku disebut. |
+| `ja-pai-14.rule` | 増える (が) = bertambah. 増やす (を) = menambah: 社員を増やす. In the same way 減る and 減らす. |  |  | 増える (が) = bertambah. 増やす (を) = menambah: 社員を増やす. Begitu juga 減る dan 減らす. |
+| `ja-pai-15.options[1].meaning` | 割って = break (a cup, a plate) |  |  | 割って = memecahkan (cawan, pinggan) |
+| `ja-pai-15.options[1].why` | You broke it, so 割る with を, and てしまう shows regret. |  |  | Anda yang memecahkannya, jadi 割る dengan を, dan てしまう menunjukkan kesal. |
+| `ja-pai-15.options[2].meaning` | 割れて = (it) breaks |  |  | 割れて = pecah (sendiri) |
+| `ja-pai-15.options[2].why` | を does not go with 割れる. カップが割れた hides who did it. |  |  | を tidak digunakan dengan 割れる. カップが割れた menyembunyikan pelakunya. |
+| `ja-pai-15.options[3].meaning` | 割らせて = make or let someone break |  |  | 割らせて = menyuruh atau membiarkan orang memecahkan |
+| `ja-pai-15.options[3].why` | This says you made someone else break it. |  |  | Ini bermaksud anda menyuruh orang lain memecahkannya. |
+| `ja-pai-15.rule` | The "it happens" verb leaves out who did it, so it sounds soft. When it was your doing, say so with the "do it" verb. |  |  | Kata kerja "berlaku" tidak menyebut pelakunya, jadi ia lembut. Jika anda yang melakukannya, katakan dengan kata kerja "membuat". |
+| `ja-pai-16.rule` | なくす (を) = I lost it. なくなる (が) = it went missing. Say なくす when it was you. |  |  | なくす (を) = saya hilangkan. なくなる (が) = ia hilang. Guna なくす jika anda yang menghilangkannya. |
+| `ja-pai-17.options[1].meaning` | 動きます = (it) moves |  |  | 動きます = bergerak |
+| `ja-pai-17.options[1].why` | と + what happens as a result: ベルトが動く. |  |  | と + apa yang berlaku: ベルトが動く. |
+| `ja-pai-17.options[2].meaning` | 動かします = move (something) |  |  | 動かします = menggerakkan (sesuatu) |
+| `ja-pai-17.options[2].why` | The belt is not moving something else. |  |  | Tali sawat itu tidak menggerakkan benda lain. |
+| `ja-pai-17.options[3].meaning` | 動いてください = please move |  |  | 動いてください = sila bergerak |
+| `ja-pai-17.options[3].why` | After と comes a fact, not a request. |  |  | Selepas と ialah fakta, bukan permintaan. |
+| `ja-pai-17.rule` | A と B: when A is done, B happens by itself. B often takes an "it happens" verb: 押すと動く, 回すと開く. |  |  | A と B: apabila A dibuat, B berlaku sendiri. B sering guna kata kerja "berlaku": 押すと動く, 回すと開く. |
+| `ja-pai-18.options[1].meaning` | 上げて = raise (something) |  |  | 上げて = naikkan (sesuatu) |
+| `ja-pai-18.options[1].why` | 音を上げる: you ask someone to raise it. |  |  | 音を上げる: anda minta seseorang menaikkannya. |
+| `ja-pai-18.options[2].meaning` | 上がって = go up |  |  | 上がって = naik |
+| `ja-pai-18.options[2].why` | 上がっていただけますか asks a person to come up. |  |  | 上がっていただけますか meminta orang itu naik. |
+| `ja-pai-18.options[3].meaning` | 上がらせて = let (me) go up |  |  | 上がらせて = benarkan (saya) naik |
+| `ja-pai-18.options[3].why` | This asks permission for yourself to go up. |  |  | Ini meminta izin untuk anda sendiri naik. |
+| `ja-pai-18.rule` | を + the "do it" verb (ドアを開ける). が + the "it happens" verb (ドアが開く). Malay often uses one word, buka, for both. |  |  | を + kata kerja "membuat" (ドアを開ける). が + kata kerja "berlaku" (ドアが開く). Bahasa Melayu sering guna satu kata, buka, untuk kedua-duanya. |
+| `ja-pai-19.options[1].meaning` | 詰まって = (it) gets stuck |  |  | 詰まって = tersekat |
+| `ja-pai-19.options[1].why` | Paper jam: 紙が詰まる. |  |  | Kertas tersekat: 紙が詰まる. |
+| `ja-pai-19.options[2].meaning` | 詰めて = pack or stuff (something) |  |  | 詰めて = memadatkan (sesuatu) |
+| `ja-pai-19.options[2].why` | 詰める is filling a box, with を. |  |  | 詰める ialah mengisi kotak, dengan を. |
+| `ja-pai-19.options[3].meaning` | 詰まれて = not a form of 詰まる |  |  | 詰まれて = bukan bentuk bagi 詰まる |
+| `ja-pai-19.options[3].why` | 詰まる is group 1: 詰まって. |  |  | 詰まる ialah kumpulan 1: 詰まって. |
+| `ja-pai-19.rule` | を + the "do it" verb (ドアを開ける). が + the "it happens" verb (ドアが開く). Malay often uses one word, buka, for both. |  |  | を + kata kerja "membuat" (ドアを開ける). が + kata kerja "berlaku" (ドアが開く). Bahasa Melayu sering guna satu kata, buka, untuk kedua-duanya. |
+| `ja-pai-20.options[1].meaning` | 遅れて = is running late |  |  | 遅れて = sedang lewat |
+| `ja-pai-20.options[1].why` | The train is late: 電車が遅れる. |  |  | Kereta api lewat: 電車が遅れる. |
+| `ja-pai-20.options[2].meaning` | 遅くて = slow and ...; an adjective |  |  | 遅くて = lambat dan ...; kata adjektif |
+| `ja-pai-20.options[2].why` | います needs a verb before it. |  |  | います memerlukan kata kerja sebelumnya. |
+| `ja-pai-20.options[3].meaning` | 遅れられて = not a natural form |  |  | 遅れられて = bentuk yang tidak semula jadi |
+| `ja-pai-20.options[3].why` | 遅れる takes no passive here. |  |  | 遅れる tidak menggunakan pasif di sini. |
+| `ja-pai-20.rule` | 遅れる (が) = be late. 遅らせる (を) = put off on purpose: 会議を遅らせる. |  |  | 遅れる (が) = lewat. 遅らせる (を) = sengaja melewatkan: 会議を遅らせる. |
+| `ja-pai-21.rule` | A と B: B happens as a result, so ゲートが開く (あく). Malay "terbuka", not "buka". |  |  | A と B: B berlaku sebagai akibat, jadi ゲートが開く (あく). "Terbuka", bukan "buka". |
+| `ja-pai-22.options[1].meaning` | 置いてあります = has been put there, ready |  |  | 置いてあります = sudah diletakkan, sedia |
+| `ja-pai-22.options[1].why` | Someone put it there for the meeting: てある. |  |  | Seseorang meletakkannya untuk mesyuarat: てある. |
+| `ja-pai-22.options[2].meaning` | 置いています = is putting (something) |  |  | 置いています = sedang meletakkan (sesuatu) |
+| `ja-pai-22.options[2].why` | With が, the projector would be putting something down. |  |  | Dengan が, projektor pula yang meletakkan sesuatu. |
+| `ja-pai-22.options[3].meaning` | 置かれます = will be placed |  |  | 置かれます = akan diletakkan |
+| `ja-pai-22.options[3].why` | It is already there, so a future form does not fit. |  |  | Ia sudah ada di situ, jadi bentuk masa depan tidak sesuai. |
+| `ja-pai-22.rule` | "It happens" verb + ている = the state you see (電気がついている). "Do it" verb + てある = someone did it for a reason (電気がつけてある). |  |  | Kata kerja "berlaku" + ている = keadaan yang dilihat (電気がついている). Kata kerja "membuat" + てある = seseorang sengaja membuatnya (電気がつけてある). |
+| `ja-pai-23.options[1].meaning` | 書いてあります = is written there |  |  | 書いてあります = tertulis di situ |
+| `ja-pai-23.options[1].why` | 書く has no "it happens" partner, so the state is 書いてある. |  |  | 書く tiada pasangan "berlaku", jadi keadaannya 書いてある. |
+| `ja-pai-23.options[2].meaning` | 書いています = is writing |  |  | 書いています = sedang menulis |
+| `ja-pai-23.options[2].why` | This says someone is writing now. |  |  | Ini bermaksud seseorang sedang menulis sekarang. |
+| `ja-pai-23.options[3].meaning` | 書けています = is well written, or done |  |  | 書けています = siap atau elok ditulis |
+| `ja-pai-23.options[3].why` | 書けている judges the writing. It does not say where the address is. |  |  | 書けている menilai tulisan. Ia tidak menyatakan di mana alamat itu. |
+| `ja-pai-23.rule` | Malay ter- (tertulis, tertera) is often てある in Japanese: 書いてある, はってある, 並べてある. |  |  | Awalan ter- (tertulis, tertera) sering menjadi てある: 書いてある, はってある, 並べてある. |
+| `ja-pai-24.options[1].meaning` | 開けておきました = opened it (for a purpose) and left it so |  |  | 開けておきました = dibuka (untuk tujuan) dan dibiarkan |
+| `ja-pai-24.options[1].why` | ておく is what you did. てある is the state it left. |  |  | ておく ialah perbuatan anda. てある ialah keadaan selepasnya. |
+| `ja-pai-24.options[2].meaning` | 開いておきました = 開く (あく) does not take ておく |  |  | 開いておきました = 開く (あく) tidak menerima ておく |
+| `ja-pai-24.options[2].why` | A window cannot do something on purpose. |  |  | Tingkap tidak boleh melakukan sesuatu dengan sengaja. |
+| `ja-pai-24.options[3].meaning` | 開いてしまいました = came open, sadly |  |  | 開いてしまいました = terbuka, malangnya |
+| `ja-pai-24.options[3].why` | You had a purpose, so it was no accident. |  |  | Anda ada tujuan, jadi ia bukan kebetulan. |
+| `ja-pai-24.rule` | ておく = do it now for later. The result is てある: 開けておいた → 開けてある. |  |  | ておく = buat sekarang untuk kemudian. Hasilnya てある: 開けておいた → 開けてある. |
+| `ja-pai-25.options[1].meaning` | ついています = is on |  |  | ついています = menyala |
+| `ja-pai-25.options[1].why` | 電気が + ついている. |  |  | 電気が + ついている. |
+| `ja-pai-25.options[2].meaning` | つきています = not a form of つく |  |  | つきています = bukan bentuk bagi つく |
+| `ja-pai-25.options[2].why` | つく is group 1: ついて. |  |  | つく ialah kumpulan 1: ついて. |
+| `ja-pai-25.options[3].meaning` | つけられます = can be turned on |  |  | つけられます = boleh dinyalakan |
+| `ja-pai-25.options[3].why` | You are asking whether it is on, not whether it can be. |  |  | Anda bertanya sama ada ia menyala, bukan sama ada boleh. |
+| `ja-pai-25.rule` | "It happens" verb + ている = the state you see (電気がついている). "Do it" verb + てある = someone did it for a reason (電気がつけてある). |  |  | Kata kerja "berlaku" + ている = keadaan yang dilihat (電気がついている). Kata kerja "membuat" + てある = seseorang sengaja membuatnya (電気がつけてある). |
+| `ja-pai-26.rule` | 並べてある: someone lined them up. 並んでいる: they are in a line. てある takes the "do it" verb. |  |  | 並べてある: seseorang menyusunnya. 並んでいる: ia tersusun. てある menerima kata kerja "membuat". |
+| `ja-pai-27.options[1].meaning` | 進んで = go forward, make progress |  |  | 進んで = maju, berjalan |
+| `ja-pai-27.options[1].why` | The work progresses: 工事が進む. |  |  | Kerja berjalan: 工事が進む. |
+| `ja-pai-27.options[2].meaning` | 進めて = push (something) forward |  |  | 進めて = menggerakkan (sesuatu) ke hadapan |
+| `ja-pai-27.options[2].why` | With を it is fine: 工事を進めております, what your team does. With が the work itself moves. |  |  | Dengan を ia betul: 工事を進めております, perbuatan pasukan anda. Dengan が, kerja itu sendiri berjalan. |
+| `ja-pai-27.options[3].meaning` | 進まれて = respectful or passive; for a person |  |  | 進まれて = hormat atau pasif; untuk orang |
+| `ja-pai-27.options[3].why` | Building work needs no respect form. |  |  | Kerja pembinaan tidak memerlukan bentuk hormat. |
+| `ja-pai-27.rule` | At work, use the "it happens" verb for results (日程が決まりました) and the "do it" verb for what you do (日程を決めます). |  |  | Di tempat kerja, guna kata kerja "berlaku" untuk hasil (日程が決まりました) dan kata kerja "membuat" untuk tindakan (日程を決めます). |
+| `ja-pai-28.options[1].meaning` | 変わりました = (it) changed |  |  | 変わりました = berubah |
+| `ja-pai-28.options[1].why` | The typhoon did it, not you: 予定が変わる. |  |  | Taufan penyebabnya, bukan anda: 予定が変わる. |
+| `ja-pai-28.options[2].meaning` | 変えました = changed (something) |  |  | 変えました = mengubah (sesuatu) |
+| `ja-pai-28.options[2].why` | 変える needs を and a person who decides. |  |  | 変える perlukan を dan orang yang membuat keputusan. |
+| `ja-pai-28.options[3].meaning` | 代わりました = took someone's place; same sound |  |  | 代わりました = menggantikan seseorang; bunyi sama |
+| `ja-pai-28.options[3].why` | 代わる is for people, as in お電話代わりました. |  |  | 代わる untuk orang, seperti お電話代わりました. |
+| `ja-pai-28.rule` | At work, use the "it happens" verb for results (日程が決まりました) and the "do it" verb for what you do (日程を決めます). |  |  | Di tempat kerja, guna kata kerja "berlaku" untuk hasil (日程が決まりました) dan kata kerja "membuat" untuk tindakan (日程を決めます). |
+| `ja-pai-29.options[1].meaning` | 届いていない = has not arrived yet |  |  | 届いていない = belum sampai |
+| `ja-pai-29.options[1].why` | 届く with が, and まだ + ていない = "belum". |  |  | 届く dengan が, dan まだ + ていない = "belum". |
+| `ja-pai-29.options[2].meaning` | 届けていない = have not delivered (it) |  |  | 届けていない = belum menghantarnya |
+| `ja-pai-29.options[2].why` | 届ける is what the sender does, with を. |  |  | 届ける ialah perbuatan penghantar, dengan を. |
+| `ja-pai-29.options[3].meaning` | 届かない = does not reach, never arrives |  |  | 届かない = tidak sampai |
+| `ja-pai-29.options[3].why` | まだ needs ていない, because it may still come. |  |  | まだ memerlukan ていない, kerana ia masih mungkin sampai. |
+| `ja-pai-29.rule` | At work, use the "it happens" verb for results (日程が決まりました) and the "do it" verb for what you do (日程を決めます). |  |  | Di tempat kerja, guna kata kerja "berlaku" untuk hasil (日程が決まりました) dan kata kerja "membuat" untuk tindakan (日程を決めます). |
+| `ja-pai-30.options[1].meaning` | 決まりました = was decided |  |  | 決まりました = telah diputuskan |
+| `ja-pai-30.options[1].why` | You only report the result, so 決まる. |  |  | Anda hanya melaporkan hasilnya, jadi 決まる. |
+| `ja-pai-30.options[2].meaning` | 決まれました = not a form of 決まる |  |  | 決まれました = bukan bentuk bagi 決まる |
+| `ja-pai-30.options[2].why` | 決まる already means "be decided" and has no passive. |  |  | 決まる sudah bermaksud "diputuskan" dan tiada pasif. |
+| `ja-pai-30.options[3].meaning` | 決めてありました = had been decided beforehand |  |  | 決めてありました = sudah diputuskan terlebih dahulu |
+| `ja-pai-30.options[3].why` | This says it was fixed before the meeting. |  |  | Ini bermaksud ia ditetapkan sebelum mesyuarat. |
+| `ja-pai-30.rule` | At work, use the "it happens" verb for results (日程が決まりました) and the "do it" verb for what you do (日程を決めます). |  |  | Di tempat kerja, guna kata kerja "berlaku" untuk hasil (日程が決まりました) dan kata kerja "membuat" untuk tindakan (日程を決めます). |
+| `ja-pai-31.options[1].meaning` | 消して = delete (something) |  |  | 消して = memadamkan (sesuatu) |
+| `ja-pai-31.options[1].why` | You did it, and を shows it: ファイルを消す. |  |  | Anda yang melakukannya, dan を menunjukkannya: ファイルを消す. |
+| `ja-pai-31.options[2].meaning` | 消えて = disappear |  |  | 消えて = hilang |
+| `ja-pai-31.options[2].why` | 間違えて says it was your mistake, so the file did not vanish by itself. |  |  | 間違えて menunjukkan kesilapan anda, jadi fail itu tidak hilang sendiri. |
+| `ja-pai-31.options[3].meaning` | 消させて = make or let someone delete |  |  | 消させて = menyuruh atau membiarkan orang memadam |
+| `ja-pai-31.options[3].why` | That blames another person. |  |  | Itu menyalahkan orang lain. |
+| `ja-pai-31.rule` | The "it happens" verb leaves out who did it, so it sounds soft. When it was your doing, say so with the "do it" verb. |  |  | Kata kerja "berlaku" tidak menyebut pelakunya, jadi ia lembut. Jika anda yang melakukannya, katakan dengan kata kerja "membuat". |
+| `ja-pai-32.options[1].meaning` | 入りました = is ready (tea, coffee) |  |  | 入りました = sudah siap (teh, kopi) |
+| `ja-pai-32.options[1].why` | Polite and modest: it leaves out that you made it. |  |  | Sopan dan rendah diri: ia tidak menyebut bahawa anda yang membuatnya. |
+| `ja-pai-32.options[2].meaning` | 入れました = made (tea); needs を |  |  | 入れました = membancuh (teh); perlukan を |
+| `ja-pai-32.options[2].why` | お茶を入れました is correct with を, but it draws attention to you. |  |  | お茶を入れました betul dengan を, tetapi ia menonjolkan anda. |
+| `ja-pai-32.options[3].meaning` | 作りました = made, produced (something) |  |  | 作りました = membuat, menghasilkan (sesuatu) |
+| `ja-pai-32.options[3].why` | お茶を作る means growing or producing tea. |  |  | お茶を作る bermaksud menanam atau menghasilkan teh. |
+| `ja-pai-32.rule` | Japanese often hides the doer to be polite: お茶が入りました, 準備ができました. |  |  | Bahasa Jepun sering menyembunyikan pelaku untuk bersopan: お茶が入りました, 準備ができました. |
+| `ja-pai-33.rule` | 準備ができる (が) = it is ready. It is softer than 準備をしました, which points to your effort. |  |  | 準備ができる (が) = sudah siap. Ia lebih lembut daripada 準備をしました, yang menonjolkan usaha anda. |
+| `ja-pai-34.options[1].meaning` | 膨らんで = has swollen, grown |  |  | 膨らんで = membengkak |
+| `ja-pai-34.options[1].why` | コストが膨らむ is a set business phrase. |  |  | コストが膨らむ ialah frasa perniagaan yang tetap. |
+| `ja-pai-34.options[2].meaning` | 膨らませて = blow up, inflate (something) |  |  | 膨らませて = mengembungkan (sesuatu) |
+| `ja-pai-34.options[2].why` | It needs を and a person, as with a balloon. |  |  | Ia perlukan を dan orang, seperti belon. |
+| `ja-pai-34.options[3].meaning` | 膨れさせて = an unnatural "make it swell" |  |  | 膨れさせて = "menyebabkan bengkak" yang janggal |
+| `ja-pai-34.options[3].why` | 膨れる is for faces and bellies. |  |  | 膨れる untuk muka dan perut. |
+| `ja-pai-34.rule` | Common pairs in reports: 膨らむ/膨らませる, 縮まる/縮める, 広がる/広げる. |  |  | Pasangan biasa dalam laporan: 膨らむ/膨らませる, 縮まる/縮める, 広がる/広げる. |
+| `ja-pai-35.options[1].meaning` | 広げる = widen, expand (something) |  |  | 広げる = meluaskan (sesuatu) |
+| `ja-pai-35.options[1].why` | The company does it on purpose: 販路を広げる. |  |  | Syarikat melakukannya dengan sengaja: 販路を広げる. |
+| `ja-pai-35.options[2].meaning` | 広がる = spread, widen by itself |  |  | 広がる = meluas sendiri |
+| `ja-pai-35.options[2].why` | を and 方針 (a plan) need a verb of doing. |  |  | を dan 方針 (dasar) memerlukan kata kerja membuat. |
+| `ja-pai-35.options[3].meaning` | 広い = wide; an adjective |  |  | 広い = luas; kata adjektif |
+| `ja-pai-35.options[3].why` | を needs a verb. |  |  | を memerlukan kata kerja. |
+| `ja-pai-35.rule` | を + 方針です or 予定です = you will do it, so the "do it" verb. Results take が: 販路が広がりました. |  |  | を + 方針です atau 予定です = anda akan melakukannya, jadi kata kerja "membuat". Hasil menerima が: 販路が広がりました. |
+| `ja-pai-36.options[1].meaning` | 減りました = decreased |  |  | 減りました = berkurang |
+| `ja-pai-36.options[1].why` | The number went down: 数が減る. |  |  | Bilangan berkurang: 数が減る. |
+| `ja-pai-36.options[2].meaning` | 減らされました = was cut by someone |  |  | 減らされました = dikurangkan oleh seseorang |
+| `ja-pai-36.options[2].why` | It sounds as if someone cut the count against your wish. |  |  | Bunyinya seolah-olah seseorang mengurangkannya tanpa kerelaan anda. |
+| `ja-pai-36.options[3].meaning` | 減ってありました = not a form; てある needs a "do it" verb |  |  | 減ってありました = tidak wujud; てある perlukan kata kerja "membuat" |
+| `ja-pai-36.options[3].why` | 減る happens by itself, so てある cannot follow. |  |  | 減る berlaku sendiri, jadi てある tidak boleh mengikutinya. |
+| `ja-pai-36.rule` | 結果 is followed by what happened: 数が減りました, 売り上げが伸びました. |  |  | 結果 diikuti dengan apa yang berlaku: 数が減りました, 売り上げが伸びました. |
+| `ja-pai-37.options[1].meaning` | 掲示されて = is posted; formal passive state |  |  | 掲示されて = dipaparkan; keadaan pasif yang formal |
+| `ja-pai-37.options[1].why` | In formal notices, されている or されております describes a state. |  |  | Dalam notis formal, されている atau されております menerangkan keadaan. |
+| `ja-pai-37.options[2].meaning` | 掲示して = post (something); needs を |  |  | 掲示して = memaparkan (sesuatu); perlukan を |
+| `ja-pai-37.options[2].why` | With 手順が it says the steps are posting something. |  |  | Dengan 手順が, ia bermaksud langkah itu yang memaparkan sesuatu. |
+| `ja-pai-37.options[3].meaning` | 掲示させて = make or let someone post |  |  | 掲示させて = menyuruh atau membiarkan orang memaparkan |
+| `ja-pai-37.options[3].why` | Nobody is being made to do it. |  |  | Tiada siapa disuruh melakukannya. |
+| `ja-pai-37.rule` | In formal writing, てある often becomes されている: 書いてある → 記載されています. |  |  | Dalam tulisan formal, てある sering menjadi されている: 書いてある → 記載されています. |
+| `ja-pai-38.options[1].meaning` | まとめてあります = have been put together, ready |  |  | まとめてあります = sudah dikumpulkan, sedia |
+| `ja-pai-38.options[1].why` | Done on purpose for the audit: まとめる + てある. |  |  | Sengaja dibuat untuk audit: まとめる + てある. |
+| `ja-pai-38.options[2].meaning` | まとまってあります = not a form; まとまる happens by itself |  |  | まとまってあります = tidak wujud; まとまる berlaku sendiri |
+| `ja-pai-38.options[2].why` | てある needs the "do it" verb まとめる. |  |  | てある memerlukan kata kerja "membuat" まとめる. |
+| `ja-pai-38.options[3].meaning` | まとめています = are putting together now |  |  | まとめています = sedang mengumpulkan |
+| `ja-pai-38.options[3].why` | With が, the papers would be the ones doing the collecting. |  |  | Dengan が, dokumen itu pula yang mengumpulkan sesuatu. |
+| `ja-pai-38.rule` | "It happens" verb + ている = the state you see (電気がついている). "Do it" verb + てある = someone did it for a reason (電気がつけてある). |  |  | Kata kerja "berlaku" + ている = keadaan yang dilihat (電気がついている). Kata kerja "membuat" + てある = seseorang sengaja membuatnya (電気がつけてある). |
+| `ja-pai-39.rule` | For things that are kept or shown, business Japanese uses されております: 保管されて, 公開されて. |  |  | Untuk benda yang disimpan atau dipaparkan, bahasa Jepun perniagaan guna されております: 保管されて, 公開されて. |
+| `ja-pai-40.options[1].meaning` | 成立 = come into being; an agreement is reached |  |  | 成立 = tercapai; persetujuan terbentuk |
+| `ja-pai-40.options[1].why` | 合意が成立する is the set phrase. It takes が. |  |  | 合意が成立する ialah frasa tetap. Ia menerima が. |
+| `ja-pai-40.options[2].meaning` | 確認 = confirm (something) |  |  | 確認 = mengesahkan (sesuatu) |
+| `ja-pai-40.options[2].why` | 確認する needs を and a person who checks. |  |  | 確認する perlukan を dan orang yang menyemak. |
+| `ja-pai-40.options[3].meaning` | 締結 = conclude or sign (a contract); needs を |  |  | 締結 = memeterai (kontrak); perlukan を |
+| `ja-pai-40.options[3].why` | 契約を締結する is what the two sides do. |  |  | 契約を締結する ialah perbuatan kedua-dua pihak. |
+| `ja-pai-40.rule` | Kanji verbs also split: が成立する, が発生する, が完了する against を締結する, を実施する. |  |  | Kata kerja kanji juga berbeza: が成立する, が発生する, が完了する berbanding を締結する, を実施する. |
+| `ja-pai-41.options[1].meaning` | 発生 = occur, break out |  |  | 発生 = berlaku |
+| `ja-pai-41.options[1].why` | Trouble occurs by itself: 障害が発生する. |  |  | Gangguan berlaku sendiri: 障害が発生する. |
+| `ja-pai-41.options[2].meaning` | 実施 = carry out (a plan); needs を |  |  | 実施 = melaksanakan (rancangan); perlukan を |
+| `ja-pai-41.options[2].why` | Nobody carries out a fault. |  |  | Tiada siapa melaksanakan gangguan. |
+| `ja-pai-41.options[3].meaning` | 起こし = cause (something); needs を |  |  | 起こし = menyebabkan (sesuatu); perlukan を |
+| `ja-pai-41.options[3].why` | With が use 起こる: 障害が起こりました. |  |  | Dengan が guna 起こる: 障害が起こりました. |
+| `ja-pai-41.rule` | が発生する = occur. を起こす = cause. A report says が発生しました first, then the cause. |  |  | が発生する = berlaku. を起こす = menyebabkan. Laporan menyebut が発生しました dahulu, kemudian puncanya. |
+| `ja-pai-42.options[1].meaning` | 採用されました = was chosen |  |  | 採用されました = telah dipilih |
+| `ja-pai-42.options[1].why` | Someone else chose your plan, so it is passive. |  |  | Pihak lain memilih cadangan anda, jadi pasif. |
+| `ja-pai-42.options[2].meaning` | 採用になられました = respectful; for a person |  |  | 採用になられました = hormat; untuk orang |
+| `ja-pai-42.options[2].why` | A plan needs no respect form. |  |  | Cadangan tidak memerlukan bentuk hormat. |
+| `ja-pai-42.options[3].meaning` | 採用させました = made them choose it |  |  | 採用させました = memaksa mereka memilihnya |
+| `ja-pai-42.options[3].why` | This sounds as if you forced the client. |  |  | Ini kedengaran seperti anda memaksa pelanggan. |
+| `ja-pai-42.rule` | する verbs with no "it happens" partner use the passive: 案が採用されました, 契約が延長されました. |  |  | Kata kerja する tanpa pasangan "berlaku" guna pasif: 案が採用されました, 契約が延長されました. |
+| `ja-pai-43.options[1].meaning` | お伝えして = told you (humble); you take the blame |  |  | お伝えして = menyampaikan (merendah diri); anda mengaku salah |
+| `ja-pai-43.options[1].why` | An honest apology names your own act: お伝えしてしまいました. |  |  | Permohonan maaf yang jujur menyebut perbuatan sendiri: お伝えしてしまいました. |
+| `ja-pai-43.options[2].meaning` | 伝わって = got passed on, spread |  |  | 伝わって = tersebar |
+| `ja-pai-43.options[2].why` | を does not go with 伝わる, and it hides who did it. |  |  | を tidak digunakan dengan 伝わる, dan ia menyembunyikan pelakunya. |
+| `ja-pai-43.options[3].meaning` | お伝えになって = you told (respectful) |  |  | お伝えになって = tuan/puan menyampaikan (hormat) |
+| `ja-pai-43.options[3].why` | This makes the client the one who gave wrong information. |  |  | Ini menjadikan pelanggan sebagai pemberi maklumat yang salah. |
+| `ja-pai-43.rule` | In a serious apology, do not hide behind 伝わりました or なりました. Use the "do it" verb + てしまいました. |  |  | Dalam permohonan maaf yang serius, jangan berlindung di sebalik 伝わりました atau なりました. Guna kata kerja "membuat" + てしまいました. |
+| `ja-pai-44.options[1].meaning` | なりました = it has come about that; soft |  |  | なりました = keputusan telah dibuat; lembut |
+| `ja-pai-44.options[1].why` | ことになりました presents the decision without "we decided". |  |  | ことになりました menyampaikan keputusan tanpa "kami memutuskan". |
+| `ja-pai-44.options[2].meaning` | しました = (we) decided; direct |  |  | しました = (kami) memutuskan; terus terang |
+| `ja-pai-44.options[2].why` | Correct grammar, but it sounds abrupt in a public notice. |  |  | Tatabahasa betul, tetapi kedengaran mendadak dalam notis awam. |
+| `ja-pai-44.options[3].meaning` | あります = there is; ことにあります means "lies in" |  |  | あります = ada; ことにあります bermaksud "terletak pada" |
+| `ja-pai-44.options[3].why` | ことにあります is for a reason or an aim, not a decision. |  |  | ことにあります untuk sebab atau tujuan, bukan keputusan. |
+| `ja-pai-44.rule` | ことにしました = I or we decided. ことになりました = it was decided. Notices use the softer one. |  |  | ことにしました = saya atau kami memutuskan. ことになりました = telah diputuskan. Notis guna yang lebih lembut. |
+| `ja-pai-45.options[1].meaning` | 外れていた = had come off; the state found |  |  | 外れていた = telah tercabut; keadaan yang ditemui |
+| `ja-pai-45.options[1].why` | Nobody did it on purpose: 外れる + ていた. |  |  | Tiada siapa sengaja melakukannya: 外れる + ていた. |
+| `ja-pai-45.options[2].meaning` | 外していた = had taken (it) off |  |  | 外していた = telah menanggalkannya |
+| `ja-pai-45.options[2].why` | With が, the pipes would be the ones taking something off. |  |  | Dengan が, paip itu pula yang menanggalkan sesuatu. |
+| `ja-pai-45.options[3].meaning` | 外してあった = had been taken off on purpose |  |  | 外してあった = sengaja ditanggalkan |
+| `ja-pai-45.options[3].why` | てある says somebody did it for a reason. A storm has none. |  |  | てある bermaksud seseorang sengaja melakukannya. Ribut tidak begitu. |
+| `ja-pai-45.rule` | "It happens" verb + ている = the state you see (電気がついている). "Do it" verb + てある = someone did it for a reason (電気がつけてある). |  |  | Kata kerja "berlaku" + ている = keadaan yang dilihat (電気がついている). Kata kerja "membuat" + てある = seseorang sengaja membuatnya (電気がつけてある). |
+| `ja-pai-46.options[1].meaning` | 遅れて = became late |  |  | 遅れて = menjadi lewat |
+| `ja-pai-46.options[1].why` | ご連絡が遅れる: the reply is late, and しまいました shows regret. |  |  | ご連絡が遅れる: maklum balas lewat, dan しまいました menunjukkan kesal. |
+| `ja-pai-46.options[2].meaning` | 遅くて = is late and ...; an adjective |  |  | 遅くて = lewat dan ...; kata adjektif |
+| `ja-pai-46.options[2].why` | しまう follows a verb. |  |  | しまう mengikuti kata kerja. |
+| `ja-pai-46.options[3].meaning` | 遅れさせて = made or let (someone) be late |  |  | 遅れさせて = menyebabkan (seseorang) lewat |
+| `ja-pai-46.options[3].why` | が marks the reply itself, so nothing is being made late. |  |  | が menandakan maklum balas itu sendiri. |
+| `ja-pai-46.rule` | が + 遅れる, を + 遅らせる. If you decided to wait, say so: ご連絡を遅らせました. |  |  | が + 遅れる, を + 遅らせる. Jika anda yang memutuskan untuk menunggu: ご連絡を遅らせました. |
+| `ja-pai-47.options[1].meaning` | 生かし = make use of (something) |  |  | 生かし = memanfaatkan (sesuatu) |
+| `ja-pai-47.options[1].why` | を + 生かす: you put the strength to use. |  |  | を + 生かす: anda memanfaatkan kekuatan itu. |
+| `ja-pai-47.options[2].meaning` | 生き = live, be alive |  |  | 生き = hidup |
+| `ja-pai-47.options[2].why` | 強みが生きる is fine with が, but not with を. |  |  | 強みが生きる betul dengan が, tetapi bukan dengan を. |
+| `ja-pai-47.options[3].meaning` | 生かされ = be put to use |  |  | 生かされ = dimanfaatkan |
+| `ja-pai-47.options[3].why` | The passive takes が: 強みが生かされる. |  |  | Pasif menerima が: 強みが生かされる. |
+| `ja-pai-47.rule` | を + the "do it" verb (ドアを開ける). が + the "it happens" verb (ドアが開く). Malay often uses one word, buka, for both. |  |  | を + kata kerja "membuat" (ドアを開ける). が + kata kerja "berlaku" (ドアが開く). Bahasa Melayu sering guna satu kata, buka, untuk kedua-duanya. |
+| `ja-pai-48.rule` | A notice says 変わります and not 変えます: the change is the news, not who made it. |  |  | Notis menyebut 変わります, bukan 変えます: perubahan itu beritanya, bukan siapa yang membuatnya. |
 
 ## focus (ja): ja-particles
 
@@ -12264,6 +14496,202 @@ content/focus/targets/ja/. Drafts for native review.
 | `ja-pol-44.options[3].why` | To an outsider, drop さん for your own colleagues: 中村は. |  |  | Kepada orang luar, gugurkan さん untuk rakan sekerja sendiri: 中村は. |
 | `ja-pol-44.rule` | To a client, name your own colleagues without さん or a title after the name: 部長の中村, 担当の林. |  |  | Kepada pelanggan, sebut rakan sekerja sendiri tanpa さん atau jawatan selepas nama: 部長の中村, 担当の林. |
 | `ja-pol-45.rule` | ご + noun + くださいますようお願い申し上げます is a formal written request. ご〜される mixes humble and honorific. |  |  | ご + kata nama + くださいますようお願い申し上げます ialah permintaan bertulis yang formal. ご〜される mencampurkan bentuk merendah diri dan hormat. |
+
+## focus (ja): ja-sounds
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ja-sounds.title` | Long sounds, small っ and ん | 長い音・小さい「っ」・「ん」 |  | Bunyi panjang, っ kecil dan ん |
+| `ja-sounds.summary` | Hear the difference (おばさん or おばあさん, きて or きって) with your device's voice, then say it yourself. Practice only. | 端末の音声で違い（おばさん か おばあさん か、きて か きって か）を聞き分け、自分でも言ってみます。練習専用です。 |  | Dengar beza (おばさん atau おばあさん, きて atau きって) dengan suara peranti, kemudian sebut sendiri. Latihan sahaja. |
+| `ja-sounds.topics.long` | Long and short vowels | 長い母音と短い母音 |  | Vokal panjang dan pendek |
+| `ja-sounds.topics.small_tsu` | Small っ: one silent beat | 小さい「っ」：1拍止める |  | っ kecil: satu ketukan senyap |
+| `ja-sounds.topics.n_yo` | ん, and small ゃ・ゅ・ょ | 「ん」と小さい「ゃ・ゅ・ょ」 |  | ん, serta ゃ・ゅ・ょ kecil |
+| `ja-sounds.topics.tsu` | つ, す and ちゅ | 「つ」と「す」と「ちゅ」 |  | つ, す dan ちゅ |
+| `ja-snd-01.options[1].meaning` | おばさん = aunt, or a middle-aged woman |  |  | おばさん = mak cik |
+| `ja-snd-01.options[1].why` | Short: one beat only. Say it and stop. |  |  | Pendek: satu ketukan sahaja. Sebut dan berhenti. |
+| `ja-snd-01.options[2].meaning` | おばあさん = grandmother, or an old woman |  |  | おばあさん = nenek |
+| `ja-snd-01.options[2].why` | Long: hold the vowel for one more full beat, at the same height, with no break. |  |  | Panjang: tahan vokal satu ketukan lagi, tanpa henti. |
+| `ja-snd-01.rule` | Vowel length changes the word. Malay has no long vowels, so the second beat is easy to lose. Tap a beat for each kana. |  |  | Panjang vokal mengubah perkataan. Bahasa Melayu tiada vokal panjang, jadi ketukan kedua mudah hilang. Ketuk sekali bagi setiap kana. |
+| `ja-snd-02.options[1].meaning` | おじさん = uncle, or a middle-aged man |  |  | おじさん = pak cik |
+| `ja-snd-02.options[1].why` | Short: one beat only. Say it and stop. |  |  | Pendek: satu ketukan sahaja. Sebut dan berhenti. |
+| `ja-snd-02.options[2].meaning` | おじいさん = grandfather, or an old man |  |  | おじいさん = datuk |
+| `ja-snd-02.options[2].why` | Long: hold the vowel for one more full beat, at the same height, with no break. |  |  | Panjang: tahan vokal satu ketukan lagi, tanpa henti. |
+| `ja-snd-02.rule` | Vowel length changes the word. Malay has no long vowels, so the second beat is easy to lose. Tap a beat for each kana. |  |  | Panjang vokal mengubah perkataan. Bahasa Melayu tiada vokal panjang, jadi ketukan kedua mudah hilang. Ketuk sekali bagi setiap kana. |
+| `ja-snd-03.options[1].meaning` | ビル = a building |  |  | ビル = bangunan |
+| `ja-snd-03.options[1].why` | Short: one beat only. Say it and stop. |  |  | Pendek: satu ketukan sahaja. Sebut dan berhenti. |
+| `ja-snd-03.options[2].meaning` | ビール = beer |  |  | ビール = bir |
+| `ja-snd-03.options[2].why` | Long: hold the vowel for one more full beat, at the same height, with no break. |  |  | Panjang: tahan vokal satu ketukan lagi, tanpa henti. |
+| `ja-snd-03.rule` | Vowel length changes the word. Malay has no long vowels, so the second beat is easy to lose. Tap a beat for each kana. |  |  | Panjang vokal mengubah perkataan. Bahasa Melayu tiada vokal panjang, jadi ketukan kedua mudah hilang. Ketuk sekali bagi setiap kana. |
+| `ja-snd-04.options[1].meaning` | ちず = a map (地図) |  |  | ちず = peta (地図) |
+| `ja-snd-04.options[1].why` | Short: one beat only. Say it and stop. |  |  | Pendek: satu ketukan sahaja. Sebut dan berhenti. |
+| `ja-snd-04.options[2].meaning` | チーズ = cheese |  |  | チーズ = keju |
+| `ja-snd-04.options[2].why` | Long: hold the vowel for one more full beat, at the same height, with no break. |  |  | Panjang: tahan vokal satu ketukan lagi, tanpa henti. |
+| `ja-snd-04.rule` | Vowel length changes the word. Malay has no long vowels, so the second beat is easy to lose. Tap a beat for each kana. |  |  | Panjang vokal mengubah perkataan. Bahasa Melayu tiada vokal panjang, jadi ketukan kedua mudah hilang. Ketuk sekali bagi setiap kana. |
+| `ja-snd-05.options[1].meaning` | ゆき = snow (雪) |  |  | ゆき = salji (雪) |
+| `ja-snd-05.options[1].why` | Short: one beat only. Say it and stop. |  |  | Pendek: satu ketukan sahaja. Sebut dan berhenti. |
+| `ja-snd-05.options[2].meaning` | ゆうき = courage (勇気) |  |  | ゆうき = keberanian (勇気) |
+| `ja-snd-05.options[2].why` | Long: hold the vowel for one more full beat, at the same height, with no break. |  |  | Panjang: tahan vokal satu ketukan lagi, tanpa henti. |
+| `ja-snd-05.rule` | Vowel length changes the word. Malay has no long vowels, so the second beat is easy to lose. Tap a beat for each kana. |  |  | Panjang vokal mengubah perkataan. Bahasa Melayu tiada vokal panjang, jadi ketukan kedua mudah hilang. Ketuk sekali bagi setiap kana. |
+| `ja-snd-06.options[1].meaning` | きて = come, or wear, and ... (来て・着て) |  |  | きて = datang, atau pakai (来て・着て) |
+| `ja-snd-06.options[1].why` | No stop: the sounds follow straight on, one beat each. |  |  | Tiada hentian: bunyi bersambung terus, satu ketukan setiap satu. |
+| `ja-snd-06.options[2].meaning` | きって = a stamp (切手), or cut (切って) |  |  | きって = setem (切手), atau potong (切って) |
+| `ja-snd-06.options[2].why` | Stop for one silent beat before the next sound, like the catch at the end of Malay "tak". |  |  | Berhenti satu ketukan senyap sebelum bunyi berikutnya, seperti hentian di hujung "tak". |
+| `ja-snd-06.rule` | Small っ is a full silent beat. Close your mouth for the next sound, wait one beat, then let go. |  |  | っ kecil ialah satu ketukan senyap. Sediakan mulut untuk bunyi berikutnya, tunggu satu ketukan, kemudian lepaskan. |
+| `ja-snd-07.options[1].meaning` | おと = a sound (音) |  |  | おと = bunyi (音) |
+| `ja-snd-07.options[1].why` | No stop: the sounds follow straight on, one beat each. |  |  | Tiada hentian: bunyi bersambung terus, satu ketukan setiap satu. |
+| `ja-snd-07.options[2].meaning` | おっと = a husband (夫) |  |  | おっと = suami (夫) |
+| `ja-snd-07.options[2].why` | Stop for one silent beat before the next sound, like the catch at the end of Malay "tak". |  |  | Berhenti satu ketukan senyap sebelum bunyi berikutnya, seperti hentian di hujung "tak". |
+| `ja-snd-07.rule` | Small っ is a full silent beat. Close your mouth for the next sound, wait one beat, then let go. |  |  | っ kecil ialah satu ketukan senyap. Sediakan mulut untuk bunyi berikutnya, tunggu satu ketukan, kemudian lepaskan. |
+| `ja-snd-08.options[1].meaning` | もと = the origin; before (元) |  |  | もと = asal; dahulu (元) |
+| `ja-snd-08.options[1].why` | No stop: the sounds follow straight on, one beat each. |  |  | Tiada hentian: bunyi bersambung terus, satu ketukan setiap satu. |
+| `ja-snd-08.options[2].meaning` | もっと = more |  |  | もっと = lagi, lebih |
+| `ja-snd-08.options[2].why` | Stop for one silent beat before the next sound, like the catch at the end of Malay "tak". |  |  | Berhenti satu ketukan senyap sebelum bunyi berikutnya, seperti hentian di hujung "tak". |
+| `ja-snd-08.rule` | Small っ is a full silent beat. Close your mouth for the next sound, wait one beat, then let go. |  |  | っ kecil ialah satu ketukan senyap. Sediakan mulut untuk bunyi berikutnya, tunggu satu ketukan, kemudian lepaskan. |
+| `ja-snd-09.options[1].meaning` | びょういん = a hospital (病院) |  |  | びょういん = hospital (病院) |
+| `ja-snd-09.options[1].why` | One beat: glide straight into the vowel, like "ny" in Malay "nyanyi". |  |  | Satu ketukan: terus ke vokal, seperti "ny" dalam "nyanyi". |
+| `ja-snd-09.options[2].meaning` | びよういん = a hair salon (美容院) |  |  | びよういん = salun rambut (美容院) |
+| `ja-snd-09.options[2].why` | Two beats: say the い sound first, then や, ゆ or よ. |  |  | Dua ketukan: sebut bunyi い dahulu, kemudian や, ゆ atau よ. |
+| `ja-snd-09.rule` | Small ゃ, ゅ and ょ join the sound before into one beat: びょ. Big や, ゆ and よ are a beat of their own: びよ. |  |  | ゃ, ゅ dan ょ kecil bergabung menjadi satu ketukan: びょ. や, ゆ dan よ besar satu ketukan sendiri: びよ. |
+| `ja-snd-10.options[1].meaning` | きゃく = a guest, a customer (客) |  |  | きゃく = tetamu, pelanggan (客) |
+| `ja-snd-10.options[1].why` | One beat: glide straight into the vowel, like "ny" in Malay "nyanyi". |  |  | Satu ketukan: terus ke vokal, seperti "ny" dalam "nyanyi". |
+| `ja-snd-10.options[2].meaning` | きやく = terms, rules (規約) |  |  | きやく = terma, peraturan (規約) |
+| `ja-snd-10.options[2].why` | Two beats: say the い sound first, then や, ゆ or よ. |  |  | Dua ketukan: sebut bunyi い dahulu, kemudian や, ゆ atau よ. |
+| `ja-snd-10.rule` | Small ゃ, ゅ and ょ join the sound before into one beat: びょ. Big や, ゆ and よ are a beat of their own: びよ. |  |  | ゃ, ゅ dan ょ kecil bergabung menjadi satu ketukan: びょ. や, ゆ dan よ besar satu ketukan sendiri: びよ. |
+| `ja-snd-11.options[1].meaning` | つき = the moon (月) |  |  | つき = bulan (月) |
+| `ja-snd-11.options[1].why` | つ: the tongue tip touches behind the top teeth, then lets go into "s". |  |  | つ: hujung lidah menyentuh belakang gigi atas, kemudian dilepaskan menjadi "s". |
+| `ja-snd-11.options[2].meaning` | すき = liked, favourite (好き) |  |  | すき = suka (好き) |
+| `ja-snd-11.options[2].why` | す: air flows all the time. The tongue never closes the way. |  |  | す: udara mengalir sepanjang masa. Lidah tidak menutup laluan. |
+| `ja-snd-11.rule` | つ starts with a quick stop, like "ts" at the end of "cats". す has no stop. Malay has no word that starts with "ts". |  |  | つ bermula dengan hentian pantas, seperti "ts" di hujung "cats". す tiada hentian. Tiada kata Melayu bermula dengan "ts". |
+| `ja-snd-12.options[1].meaning` | いつ = when |  |  | いつ = bila |
+| `ja-snd-12.options[1].why` | つ: the tongue tip touches behind the top teeth, then lets go into "s". |  |  | つ: hujung lidah menyentuh belakang gigi atas, kemudian dilepaskan menjadi "s". |
+| `ja-snd-12.options[2].meaning` | いす = a chair |  |  | いす = kerusi |
+| `ja-snd-12.options[2].why` | す: air flows all the time. The tongue never closes the way. |  |  | す: udara mengalir sepanjang masa. Lidah tidak menutup laluan. |
+| `ja-snd-12.rule` | つ starts with a quick stop, like "ts" at the end of "cats". す has no stop. Malay has no word that starts with "ts". |  |  | つ bermula dengan hentian pantas, seperti "ts" di hujung "cats". す tiada hentian. Tiada kata Melayu bermula dengan "ts". |
+| `ja-snd-13.rule` | Vowel length changes the word. Malay has no long vowels, so the second beat is easy to lose. Tap a beat for each kana. |  |  | Panjang vokal mengubah perkataan. Bahasa Melayu tiada vokal panjang, jadi ketukan kedua mudah hilang. Ketuk sekali bagi setiap kana. |
+| `ja-snd-14.rule` | Small っ is a full silent beat. Close your mouth for the next sound, wait one beat, then let go. |  |  | っ kecil ialah satu ketukan senyap. Sediakan mulut untuk bunyi berikutnya, tunggu satu ketukan, kemudian lepaskan. |
+| `ja-snd-15.rule` | 靴 is くつ: two short beats, and the つ needs its little stop. くす is not a shoe. |  |  | 靴 ialah くつ: dua ketukan pendek, dan つ memerlukan hentian kecil. くす bukan kasut. |
+| `ja-snd-16.options[1].meaning` | ここ = here |  |  | ここ = di sini |
+| `ja-snd-16.options[1].why` | Short: one beat only. Say it and stop. |  |  | Pendek: satu ketukan sahaja. Sebut dan berhenti. |
+| `ja-snd-16.options[2].meaning` | こうこう = high school (高校) |  |  | こうこう = sekolah menengah atas (高校) |
+| `ja-snd-16.options[2].why` | Long: hold the vowel for one more full beat, at the same height, with no break. |  |  | Panjang: tahan vokal satu ketukan lagi, tanpa henti. |
+| `ja-snd-16.rule` | Vowel length changes the word. Malay has no long vowels, so the second beat is easy to lose. Tap a beat for each kana. |  |  | Panjang vokal mengubah perkataan. Bahasa Melayu tiada vokal panjang, jadi ketukan kedua mudah hilang. Ketuk sekali bagi setiap kana. |
+| `ja-snd-17.options[1].meaning` | かど = a corner (角) |  |  | かど = selekoh, penjuru (角) |
+| `ja-snd-17.options[1].why` | Short: one beat only. Say it and stop. |  |  | Pendek: satu ketukan sahaja. Sebut dan berhenti. |
+| `ja-snd-17.options[2].meaning` | カード = a card |  |  | カード = kad |
+| `ja-snd-17.options[2].why` | Long: hold the vowel for one more full beat, at the same height, with no break. |  |  | Panjang: tahan vokal satu ketukan lagi, tanpa henti. |
+| `ja-snd-17.rule` | Vowel length changes the word. Malay has no long vowels, so the second beat is easy to lose. Tap a beat for each kana. |  |  | Panjang vokal mengubah perkataan. Bahasa Melayu tiada vokal panjang, jadi ketukan kedua mudah hilang. Ketuk sekali bagi setiap kana. |
+| `ja-snd-18.options[1].meaning` | とる = to take (取る) |  |  | とる = ambil (取る) |
+| `ja-snd-18.options[1].why` | Short: one beat only. Say it and stop. |  |  | Pendek: satu ketukan sahaja. Sebut dan berhenti. |
+| `ja-snd-18.options[2].meaning` | とおる = to pass through (通る) |  |  | とおる = lalu (通る) |
+| `ja-snd-18.options[2].why` | Long: hold the vowel for one more full beat, at the same height, with no break. |  |  | Panjang: tahan vokal satu ketukan lagi, tanpa henti. |
+| `ja-snd-18.rule` | Vowel length changes the word. Malay has no long vowels, so the second beat is easy to lose. Tap a beat for each kana. |  |  | Panjang vokal mengubah perkataan. Bahasa Melayu tiada vokal panjang, jadi ketukan kedua mudah hilang. Ketuk sekali bagi setiap kana. |
+| `ja-snd-19.options[1].meaning` | りょこう = a trip (旅行); short りょ, long こう |  |  | りょこう = perjalanan (旅行); りょ pendek, こう panjang |
+| `ja-snd-19.options[1].why` | Short: one beat only. Say it and stop. |  |  | Pendek: satu ketukan sahaja. Sebut dan berhenti. |
+| `ja-snd-19.options[2].meaning` | りょうこう = good, in good condition (良好) |  |  | りょうこう = baik, dalam keadaan baik (良好) |
+| `ja-snd-19.options[2].why` | Long: hold the vowel for one more full beat, at the same height, with no break. |  |  | Panjang: tahan vokal satu ketukan lagi, tanpa henti. |
+| `ja-snd-19.rule` | Vowel length changes the word. Malay has no long vowels, so the second beat is easy to lose. Tap a beat for each kana. |  |  | Panjang vokal mengubah perkataan. Bahasa Melayu tiada vokal panjang, jadi ketukan kedua mudah hilang. Ketuk sekali bagi setiap kana. |
+| `ja-snd-20.options[1].meaning` | じけん = an incident, a case (事件) |  |  | じけん = kejadian, kes (事件) |
+| `ja-snd-20.options[1].why` | No stop: the sounds follow straight on, one beat each. |  |  | Tiada hentian: bunyi bersambung terus, satu ketukan setiap satu. |
+| `ja-snd-20.options[2].meaning` | じっけん = an experiment (実験) |  |  | じっけん = eksperimen (実験) |
+| `ja-snd-20.options[2].why` | Stop for one silent beat before the next sound, like the catch at the end of Malay "tak". |  |  | Berhenti satu ketukan senyap sebelum bunyi berikutnya, seperti hentian di hujung "tak". |
+| `ja-snd-20.rule` | Small っ is a full silent beat. Close your mouth for the next sound, wait one beat, then let go. |  |  | っ kecil ialah satu ketukan senyap. Sediakan mulut untuk bunyi berikutnya, tunggu satu ketukan, kemudian lepaskan. |
+| `ja-snd-21.options[1].meaning` | せけん = society, the world (世間) |  |  | せけん = masyarakat (世間) |
+| `ja-snd-21.options[1].why` | No stop: the sounds follow straight on, one beat each. |  |  | Tiada hentian: bunyi bersambung terus, satu ketukan setiap satu. |
+| `ja-snd-21.options[2].meaning` | せっけん = soap (石けん) |  |  | せっけん = sabun (石けん) |
+| `ja-snd-21.options[2].why` | Stop for one silent beat before the next sound, like the catch at the end of Malay "tak". |  |  | Berhenti satu ketukan senyap sebelum bunyi berikutnya, seperti hentian di hujung "tak". |
+| `ja-snd-21.rule` | Small っ is a full silent beat. Close your mouth for the next sound, wait one beat, then let go. |  |  | っ kecil ialah satu ketukan senyap. Sediakan mulut untuk bunyi berikutnya, tunggu satu ketukan, kemudian lepaskan. |
+| `ja-snd-22.options[1].meaning` | いた = was there |  |  | いた = ada di situ |
+| `ja-snd-22.options[1].why` | No stop: the sounds follow straight on, one beat each. |  |  | Tiada hentian: bunyi bersambung terus, satu ketukan setiap satu. |
+| `ja-snd-22.options[2].meaning` | いった = went (行った), or said (言った) |  |  | いった = pergi (行った), atau berkata (言った) |
+| `ja-snd-22.options[2].why` | Stop for one silent beat before the next sound, like the catch at the end of Malay "tak". |  |  | Berhenti satu ketukan senyap sebelum bunyi berikutnya, seperti hentian di hujung "tak". |
+| `ja-snd-22.rule` | Small っ is a full silent beat. Close your mouth for the next sound, wait one beat, then let go. |  |  | っ kecil ialah satu ketukan senyap. Sediakan mulut untuk bunyi berikutnya, tunggu satu ketukan, kemudian lepaskan. |
+| `ja-snd-23.options[1].meaning` | きんえん = no smoking (禁煙) |  |  | きんえん = dilarang merokok (禁煙) |
+| `ja-snd-23.options[1].why` | ん takes a full beat through the nose. Do not join it to the next vowel. |  |  | ん mengambil satu ketukan penuh melalui hidung. Jangan sambungkannya dengan vokal berikutnya. |
+| `ja-snd-23.options[2].meaning` | きねん = a commemoration (記念) |  |  | きねん = peringatan (記念) |
+| `ja-snd-23.options[2].why` | な行: the tongue touches behind the top teeth and goes straight into the vowel. |  |  | な行: lidah menyentuh belakang gigi atas dan terus ke vokal. |
+| `ja-snd-23.rule` | ん is a beat of its own. Before a vowel or や行, the tongue touches nothing, so きんえん does not become きねん. |  |  | ん ialah satu ketukan sendiri. Sebelum vokal atau や行, lidah tidak menyentuh apa-apa, jadi きんえん tidak menjadi きねん. |
+| `ja-snd-24.options[1].meaning` | せんえん = 1,000 yen (千円) |  |  | せんえん = 1,000 yen (千円) |
+| `ja-snd-24.options[1].why` | ん takes a full beat through the nose. Do not join it to the next vowel. |  |  | ん mengambil satu ketukan penuh melalui hidung. Jangan sambungkannya dengan vokal berikutnya. |
+| `ja-snd-24.options[2].meaning` | せんねん = 1,000 years (千年) |  |  | せんねん = 1,000 tahun (千年) |
+| `ja-snd-24.options[2].why` | な行: the tongue touches behind the top teeth and goes straight into the vowel. |  |  | な行: lidah menyentuh belakang gigi atas dan terus ke vokal. |
+| `ja-snd-24.rule` | ん is a beat of its own. Before a vowel or や行, the tongue touches nothing, so きんえん does not become きねん. |  |  | ん ialah satu ketukan sendiri. Sebelum vokal atau や行, lidah tidak menyentuh apa-apa, jadi きんえん tidak menjadi きねん. |
+| `ja-snd-25.options[1].meaning` | りょう = a dormitory (寮) |  |  | りょう = asrama (寮) |
+| `ja-snd-25.options[1].why` | One beat: glide straight into the vowel, like "ny" in Malay "nyanyi". |  |  | Satu ketukan: terus ke vokal, seperti "ny" dalam "nyanyi". |
+| `ja-snd-25.options[2].meaning` | りよう = use (利用) |  |  | りよう = penggunaan (利用) |
+| `ja-snd-25.options[2].why` | Two beats: say the い sound first, then や, ゆ or よ. |  |  | Dua ketukan: sebut bunyi い dahulu, kemudian や, ゆ atau よ. |
+| `ja-snd-25.rule` | Small ゃ, ゅ and ょ join the sound before into one beat: びょ. Big や, ゆ and よ are a beat of their own: びよ. |  |  | ゃ, ゅ dan ょ kecil bergabung menjadi satu ketukan: びょ. や, ゆ dan よ besar satu ketukan sendiri: びよ. |
+| `ja-snd-26.options[1].meaning` | つうか = a currency (通貨), or passing (通過) |  |  | つうか = mata wang (通貨), atau melalui (通過) |
+| `ja-snd-26.options[1].why` | つ: the tongue tip touches behind the top teeth, then lets go into "s". |  |  | つ: hujung lidah menyentuh belakang gigi atas, kemudian dilepaskan menjadi "s". |
+| `ja-snd-26.options[2].meaning` | ちゅうか = Chinese food (中華) |  |  | ちゅうか = masakan Cina (中華) |
+| `ja-snd-26.options[2].why` | ちゅ: like Malay "cu", with the tongue further back than つ. |  |  | ちゅ: seperti "cu" dalam bahasa Melayu, lidah lebih ke belakang daripada つ. |
+| `ja-snd-26.rule` | つ and ちゅ both start with a stop. For つ the tongue is at the teeth. For ちゅ it is further back, as in Malay "cuti". |  |  | つ dan ちゅ bermula dengan hentian. Bagi つ lidah di gigi. Bagi ちゅ lidah lebih ke belakang, seperti "cuti". |
+| `ja-snd-27.options[1].meaning` | かつ = to win (勝つ) |  |  | かつ = menang (勝つ) |
+| `ja-snd-27.options[1].why` | つ: the tongue tip touches behind the top teeth, then lets go into "s". |  |  | つ: hujung lidah menyentuh belakang gigi atas, kemudian dilepaskan menjadi "s". |
+| `ja-snd-27.options[2].meaning` | かす = to lend (貸す) |  |  | かす = meminjamkan (貸す) |
+| `ja-snd-27.options[2].why` | す: air flows all the time. The tongue never closes the way. |  |  | す: udara mengalir sepanjang masa. Lidah tidak menutup laluan. |
+| `ja-snd-27.rule` | つ starts with a quick stop, like "ts" at the end of "cats". す has no stop. Malay has no word that starts with "ts". |  |  | つ bermula dengan hentian pantas, seperti "ts" di hujung "cats". す tiada hentian. Tiada kata Melayu bermula dengan "ts". |
+| `ja-snd-28.rule` | 高校 is こうこう (four beats) and 数学 is すうがく (four beats). Hold both long vowels. |  |  | 高校 ialah こうこう (empat ketukan) dan 数学 ialah すうがく (empat ketukan). Tahan kedua-dua vokal panjang. |
+| `ja-snd-29.rule` | 切符 is きっぷ: き, one silent beat, then ぷ. しまった has the same stop before た. |  |  | 切符 ialah きっぷ: き, satu ketukan senyap, kemudian ぷ. しまった juga ada hentian sebelum た. |
+| `ja-snd-30.rule` | 実験 is じっけん (four beats). Without the stop it is 事件, an incident! |  |  | 実験 ialah じっけん (empat ketukan). Tanpa hentian ia menjadi 事件, iaitu kejadian! |
+| `ja-snd-31.rule` | 三時半 is さんじはん. Give each ん its own beat through the nose. |  |  | 三時半 ialah さんじはん. Beri setiap ん satu ketukan sendiri melalui hidung. |
+| `ja-snd-32.rule` | 二日 is ふつか and 五日 is いつか. Both have つ, not す or ちゅ. |  |  | 二日 ialah ふつか dan 五日 ialah いつか. Kedua-duanya ada つ, bukan す atau ちゅ. |
+| `ja-snd-33.options[1].meaning` | しょり = processing, handling (処理) |  |  | しょり = pemprosesan, pengendalian (処理) |
+| `ja-snd-33.options[1].why` | Short: one beat only. Say it and stop. |  |  | Pendek: satu ketukan sahaja. Sebut dan berhenti. |
+| `ja-snd-33.options[2].meaning` | しょうり = a win, victory (勝利) |  |  | しょうり = kemenangan (勝利) |
+| `ja-snd-33.options[2].why` | Long: hold the vowel for one more full beat, at the same height, with no break. |  |  | Panjang: tahan vokal satu ketukan lagi, tanpa henti. |
+| `ja-snd-33.rule` | Vowel length changes the word. Malay has no long vowels, so the second beat is easy to lose. Tap a beat for each kana. |  |  | Panjang vokal mengubah perkataan. Bahasa Melayu tiada vokal panjang, jadi ketukan kedua mudah hilang. Ketuk sekali bagi setiap kana. |
+| `ja-snd-34.options[1].meaning` | ほうしん = a policy, a direction (方針) |  |  | ほうしん = dasar, hala tuju (方針) |
+| `ja-snd-34.options[1].why` | Long: hold the vowel for one more full beat, at the same height, with no break. |  |  | Panjang: tahan vokal satu ketukan lagi, tanpa henti. |
+| `ja-snd-34.options[2].meaning` | ほしん = self-protection (保身) |  |  | ほしん = menjaga diri (保身) |
+| `ja-snd-34.options[2].why` | Short: one beat only. Say it and stop. |  |  | Pendek: satu ketukan sahaja. Sebut dan berhenti. |
+| `ja-snd-34.rule` | Vowel length changes the word. Malay has no long vowels, so the second beat is easy to lose. Tap a beat for each kana. |  |  | Panjang vokal mengubah perkataan. Bahasa Melayu tiada vokal panjang, jadi ketukan kedua mudah hilang. Ketuk sekali bagi setiap kana. |
+| `ja-snd-35.options[1].meaning` | こうてい = a step in making something (工程) |  |  | こうてい = langkah pengeluaran (工程) |
+| `ja-snd-35.options[1].why` | Long: hold the vowel for one more full beat, at the same height, with no break. |  |  | Panjang: tahan vokal satu ketukan lagi, tanpa henti. |
+| `ja-snd-35.options[2].meaning` | こてい = fixing in place (固定) |  |  | こてい = menetapkan pada tempatnya (固定) |
+| `ja-snd-35.options[2].why` | Short: one beat only. Say it and stop. |  |  | Pendek: satu ketukan sahaja. Sebut dan berhenti. |
+| `ja-snd-35.rule` | Vowel length changes the word. Malay has no long vowels, so the second beat is easy to lose. Tap a beat for each kana. |  |  | Panjang vokal mengubah perkataan. Bahasa Melayu tiada vokal panjang, jadi ketukan kedua mudah hilang. Ketuk sekali bagi setiap kana. |
+| `ja-snd-36.options[1].meaning` | かき = the following (下記), or summer (夏期) |  |  | かき = berikut (下記), atau musim panas (夏期) |
+| `ja-snd-36.options[1].why` | No stop: the sounds follow straight on, one beat each. |  |  | Tiada hentian: bunyi bersambung terus, satu ketukan setiap satu. |
+| `ja-snd-36.options[2].meaning` | かっき = energy, life (活気) |  |  | かっき = semangat, kerancakan (活気) |
+| `ja-snd-36.options[2].why` | Stop for one silent beat before the next sound, like the catch at the end of Malay "tak". |  |  | Berhenti satu ketukan senyap sebelum bunyi berikutnya, seperti hentian di hujung "tak". |
+| `ja-snd-36.rule` | Small っ is a full silent beat. Close your mouth for the next sound, wait one beat, then let go. |  |  | っ kecil ialah satu ketukan senyap. Sediakan mulut untuk bunyi berikutnya, tunggu satu ketukan, kemudian lepaskan. |
+| `ja-snd-37.options[1].meaning` | ぶか = someone who works under you (部下) |  |  | ぶか = orang bawahan (部下) |
+| `ja-snd-37.options[1].why` | No stop: the sounds follow straight on, one beat each. |  |  | Tiada hentian: bunyi bersambung terus, satu ketukan setiap satu. |
+| `ja-snd-37.options[2].meaning` | ぶっか = prices, the cost of living (物価) |  |  | ぶっか = harga barang, kos sara hidup (物価) |
+| `ja-snd-37.options[2].why` | Stop for one silent beat before the next sound, like the catch at the end of Malay "tak". |  |  | Berhenti satu ketukan senyap sebelum bunyi berikutnya, seperti hentian di hujung "tak". |
+| `ja-snd-37.rule` | Small っ is a full silent beat. Close your mouth for the next sound, wait one beat, then let go. |  |  | っ kecil ialah satu ketukan senyap. Sediakan mulut untuk bunyi berikutnya, tunggu satu ketukan, kemudian lepaskan. |
+| `ja-snd-38.options[1].meaning` | はけん = sending staff, a temp worker (派遣) |  |  | はけん = penghantaran pekerja, pekerja sementara (派遣) |
+| `ja-snd-38.options[1].why` | No stop: the sounds follow straight on, one beat each. |  |  | Tiada hentian: bunyi bersambung terus, satu ketukan setiap satu. |
+| `ja-snd-38.options[2].meaning` | はっけん = a discovery (発見) |  |  | はっけん = penemuan (発見) |
+| `ja-snd-38.options[2].why` | Stop for one silent beat before the next sound, like the catch at the end of Malay "tak". |  |  | Berhenti satu ketukan senyap sebelum bunyi berikutnya, seperti hentian di hujung "tak". |
+| `ja-snd-38.rule` | Small っ is a full silent beat. Close your mouth for the next sound, wait one beat, then let go. |  |  | っ kecil ialah satu ketukan senyap. Sediakan mulut untuk bunyi berikutnya, tunggu satu ketukan, kemudian lepaskan. |
+| `ja-snd-39.options[1].meaning` | こよう = employment (雇用) |  |  | こよう = penggajian (雇用) |
+| `ja-snd-39.options[1].why` | Short: one beat only. Say it and stop. |  |  | Pendek: satu ketukan sahaja. Sebut dan berhenti. |
+| `ja-snd-39.options[2].meaning` | こうよう = autumn leaves (紅葉), or public use (公用) |  |  | こうよう = daun musim luruh (紅葉), atau kegunaan awam (公用) |
+| `ja-snd-39.options[2].why` | Long: hold the vowel for one more full beat, at the same height, with no break. |  |  | Panjang: tahan vokal satu ketukan lagi, tanpa henti. |
+| `ja-snd-39.rule` | Vowel length changes the word. Malay has no long vowels, so the second beat is easy to lose. Tap a beat for each kana. |  |  | Panjang vokal mengubah perkataan. Bahasa Melayu tiada vokal panjang, jadi ketukan kedua mudah hilang. Ketuk sekali bagi setiap kana. |
+| `ja-snd-40.options[1].meaning` | しょう = a prize (賞) |  |  | しょう = hadiah, anugerah (賞) |
+| `ja-snd-40.options[1].why` | One beat: glide straight into the vowel, like "ny" in Malay "nyanyi". |  |  | Satu ketukan: terus ke vokal, seperti "ny" dalam "nyanyi". |
+| `ja-snd-40.options[2].meaning` | しよう = use (使用) |  |  | しよう = penggunaan (使用) |
+| `ja-snd-40.options[2].why` | Two beats: say the い sound first, then や, ゆ or よ. |  |  | Dua ketukan: sebut bunyi い dahulu, kemudian や, ゆ atau よ. |
+| `ja-snd-40.rule` | Small ゃ, ゅ and ょ join the sound before into one beat: びょ. Big や, ゆ and よ are a beat of their own: びよ. |  |  | ゃ, ゅ dan ょ kecil bergabung menjadi satu ketukan: びょ. や, ゆ dan よ besar satu ketukan sendiri: びよ. |
+| `ja-snd-41.options[1].meaning` | たんい = a unit, a course credit (単位) |  |  | たんい = unit, jam kredit (単位) |
+| `ja-snd-41.options[1].why` | ん takes a full beat through the nose. Do not join it to the next vowel. |  |  | ん mengambil satu ketukan penuh melalui hidung. Jangan sambungkannya dengan vokal berikutnya. |
+| `ja-snd-41.options[2].meaning` | たに = a valley (谷) |  |  | たに = lembah (谷) |
+| `ja-snd-41.options[2].why` | な行: the tongue touches behind the top teeth and goes straight into the vowel. |  |  | な行: lidah menyentuh belakang gigi atas dan terus ke vokal. |
+| `ja-snd-41.rule` | ん is a beat of its own. Before a vowel or や行, the tongue touches nothing, so きんえん does not become きねん. |  |  | ん ialah satu ketukan sendiri. Sebelum vokal atau や行, lidah tidak menyentuh apa-apa, jadi きんえん tidak menjadi きねん. |
+| `ja-snd-42.options[1].meaning` | つうしん = communications (通信) |  |  | つうしん = komunikasi (通信) |
+| `ja-snd-42.options[1].why` | つ: the tongue tip touches behind the top teeth, then lets go into "s". |  |  | つ: hujung lidah menyentuh belakang gigi atas, kemudian dilepaskan menjadi "s". |
+| `ja-snd-42.options[2].meaning` | ちゅうしん = the centre (中心) |  |  | ちゅうしん = pusat (中心) |
+| `ja-snd-42.options[2].why` | ちゅ: like Malay "cu", with the tongue further back than つ. |  |  | ちゅ: seperti "cu" dalam bahasa Melayu, lidah lebih ke belakang daripada つ. |
+| `ja-snd-42.rule` | つ and ちゅ both start with a stop. For つ the tongue is at the teeth. For ちゅ it is further back, as in Malay "cuti". |  |  | つ dan ちゅ bermula dengan hentian. Bagi つ lidah di gigi. Bagi ちゅ lidah lebih ke belakang, seperti "cuti". |
+| `ja-snd-43.rule` | 方針 is ほうしん and 報告 is ほうこく. A short ほ turns 方針 into 保身, "protecting yourself". |  |  | 方針 ialah ほうしん dan 報告 ialah ほうこく. ほ yang pendek menjadikan 方針 sebagai 保身, "menjaga diri". |
+| `ja-snd-44.rule` | 発送 is はっそう (four beats): は, a silent beat, then a long そう. |  |  | 発送 ialah はっそう (empat ketukan): は, satu ketukan senyap, kemudian そう panjang. |
+| `ja-snd-45.rule` | 結果 is けっか and 冊子 is さっし. Each has three beats, and the middle one is silent. |  |  | 結果 ialah けっか dan 冊子 ialah さっし. Setiap satu ada tiga ketukan, dan yang tengah senyap. |
+| `ja-snd-46.rule` | 禁煙 is きんえん. Keep the ん apart from the え, or it turns into 記念 (きねん). |  |  | 禁煙 ialah きんえん. Asingkan ん daripada え, jika tidak ia menjadi 記念 (きねん). |
+| `ja-snd-47.rule` | 病院 is びょういん, not びよういん (hair salon). 手術 is しゅじゅつ: three short beats, slowly at first. |  |  | 病院 ialah びょういん, bukan びよういん (salun rambut). 手術 ialah しゅじゅつ: tiga ketukan pendek, perlahan-lahan dahulu. |
+| `ja-snd-48.rule` | 通知 is つうち: つ with its little stop, held long, then ち. |  |  | 通知 ialah つうち: つ dengan hentian kecil, panjang, kemudian ち. |
+| `ja-snd-49.rule` | Three つ in one line: つぎ, ふたつめ, うつります. Keep the tongue tip at the teeth. |  |  | Tiga つ dalam satu ayat: つぎ, ふたつめ, うつります. Kekalkan hujung lidah di gigi. |
 
 ## focus (ja): ja-talk
 
@@ -15156,6 +17584,1365 @@ English learners only (content/primer/en/). Phrase and dialogue meanings are tra
 | `health-7.rule` | All end in "-ache" (said "ake"). Listen to the first part: head, stomach or tooth. | どれも "-ache"（「エイク」と発音）で終わります。最初の部分を聞きましょう：head、stomach、tooth。 | All end in "-ache" (said "ake"). Listen to the first part: head, stomach, tooth. | Semuanya berakhir dengan "-ache" (disebut "ake"). Dengar bahagian pertama: head, stomach atau tooth. |
 | `health-8.rule` | can't: a long, open "a" and a soft "t". fever: the f with your top teeth on your lip. | can't は長く開いた「ア」とやわらかい「t」。fever の f は上の歯を下くちびるに当てて。 | can't has a long, open "a" and a soft "t". For the f in fever, put your top teeth on your lower lip. | can't: bunyi "a" panjang dan terbuka, dan "t" lembut. fever: f dengan gigi atas di bibir bawah. |
 | `health.talk.task` | Call your manager in the morning. Say you are sick, what the problem is, since when, and that you cannot come in today. | 朝、上司に電話しましょう。病気であること、症状、いつからか、今日は出社できないことを伝えます。 | Phone your boss in the morning. Say you are sick, what the symptoms are, since when, and that you cannot come in today. | Telefon pengurus anda pada waktu pagi. Beritahu anda sakit, apa masalahnya, sejak bila, dan anda tidak dapat datang hari ini. |
+
+# First steps in Japanese
+
+Japanese learners only (content/primer/ja/ and content/kana/ja.json). The Japanese is what learners practise, with its readings in brackets; check that it is natural and that the readings are right. The English and Malay columns are the meanings and explanations. Drafts for native review.
+
+## first steps: primer/ja/01-ja-hello
+
+| Key | 日本語 | English | Bahasa Melayu |
+|---|---|---|---|
+| `title` | あいさつ | Greetings | Salam dan sapaan |
+| `summary` | 一日のあいさつ、はじめて会う人へのあいさつ、別れのあいさつをします。 | Greet people through the day, meet someone new, and leave politely. | Menyapa orang sepanjang hari, berkenalan dan meminta diri dengan sopan. |
+| `goal` |  | You can greet people at any time of day, meet someone for the first time, and leave work politely. | Anda boleh menyapa orang pada bila-bila masa, berkenalan dengan orang baharu dan meminta diri dari pejabat dengan sopan. |
+| `phrases[1]` | おはようございます。 | Good morning. | Selamat pagi. |
+| `phrases[1].note` |  | With friends and family, おはよう is enough. | Dengan kawan dan keluarga, おはよう sudah memadai. |
+| `phrases[2]` | こんにちは。 | Hello. (daytime) | Helo. (waktu siang) |
+| `phrases[2].note` |  | For neighbours, shops and visitors. To people in your own office, say おつかれさまです instead. | Untuk jiran, orang kedai dan pelawat. Kepada rakan sepejabat, sebut おつかれさまです. |
+| `phrases[3]` | こんばんは。 | Good evening. | Selamat malam. (ketika bertemu) |
+| `phrases[4]` | はじめまして。リーです。 | Nice to meet you. I'm Lee. | Selamat berkenalan. Saya Lee. |
+| `phrases[4].note` |  | Only the first time you meet. Say your own name without さん. | Hanya pada pertemuan pertama. Sebut nama sendiri tanpa さん. |
+| `phrases[5]` | よろしくお願(ねが)いします。 | Please treat me well. (I look forward to working with you.) | Mohon tunjuk ajar. (Harap dapat bekerjasama.) |
+| `phrases[5].note` |  | Said after you introduce yourself or ask a favour. English and Malay have no exact match. | Disebut selepas memperkenalkan diri atau meminta tolong. Tiada padanan tepat dalam bahasa Melayu. |
+| `phrases[6]` | お元気(げんき)ですか。 | How have you been? | Apa khabar? |
+| `phrases[6].note` |  | For someone you have not seen for a while. It is not a daily greeting like "Apa khabar?". | Untuk orang yang sudah lama tidak ditemui, bukan sapaan harian seperti "Apa khabar?". |
+| `phrases[7]` | はい、元気(げんき)です。 | Yes, I'm well. | Ya, saya sihat. |
+| `phrases[8]` | ありがとうございます。 | Thank you. | Terima kasih. |
+| `phrases[9]` | すみません。 | Excuse me. / I'm sorry. | Maafkan saya. / Tumpang tanya. |
+| `phrases[9].note` |  | Use it to call a waiter, pass someone, or say a small sorry. | Untuk memanggil pelayan, lalu di hadapan orang, atau meminta maaf bagi hal kecil. |
+| `phrases[10]` | お疲(つか)れさまです。 | Thanks for your work. (hello between colleagues) | Terima kasih atas kerja anda. (sapaan sesama rakan sekerja) |
+| `phrases[11]` | お先(さき)に失礼(しつれい)します。 | I'm leaving before you. (when you go home first) | Saya minta diri dahulu. |
+| `phrases[12]` | また明日(あした)。 | See you tomorrow. | Jumpa esok. |
+| `patterns[1]` | 田中(たなか)さん、___。 | Name + さん, then the greeting. さん is for other people, men and women, never for yourself. | Nama + さん, kemudian sapaan. さん untuk orang lain, lelaki atau perempuan, bukan untuk diri sendiri. |
+| `patterns[1].examples[1]` | 田中(たなか)さん、おはようございます。 |  |  |
+| `patterns[1].examples[2]` | 田中(たなか)さん、お疲(つか)れさまです。 |  |  |
+| `patterns[1].examples[3]` | 田中(たなか)さん、お元気(げんき)ですか。 |  |  |
+| `patterns[2]` | また___。 | また means "again". Add the time you will meet. | また bermaksud "lagi". Tambah masa anda akan berjumpa. |
+| `patterns[2].examples[1]` | また明日(あした)。 |  |  |
+| `patterns[2].examples[2]` | また来週(らいしゅう)。 |  |  |
+| `patterns[2].examples[3]` | また月曜日(げつようび)に。 |  |  |
+| `dialogue.title` |  | In the lift of your apartment building, in the morning. | Dalam lif di pangsapuri anda, pada waktu pagi. |
+| `dialogue.lines[1]` | おはようございます。 | Good morning. | Selamat pagi. |
+| `dialogue.lines[2]` | おはようございます。はじめまして。三階(さんがい)のリーです。 | Good morning. Nice to meet you. I'm Lee from the third floor. | Selamat pagi. Selamat berkenalan. Saya Lee dari tingkat tiga. |
+| `dialogue.lines[3]` | はじめまして。佐藤(さとう)です。 | Nice to meet you. I'm Sato. | Selamat berkenalan. Saya Sato. |
+| `dialogue.lines[4]` | よろしくお願(ねが)いします。 | I look forward to being your neighbour. | Harap dapat menjadi jiran yang baik. |
+| `dialogue.lines[5]` | こちらこそ、よろしくお願(ねが)いします。 | Likewise. | Saya juga. |
+| `dialogue.lines[6]` | じゃあ、失礼(しつれい)します。 | Well, excuse me. | Baiklah, saya minta diri. |
+| `dialogue.lines[7]` | いってらっしゃい。 | Have a good day. | Selamat jalan. |
+| `practice[1]` | ___、田中(たなか)さん。 | Morning: おはようございます. Day: こんにちは. Evening: こんばんは. | Pagi: おはようございます. Siang: こんにちは. Malam: こんばんは. |
+| `practice[1].options[1]` | おはようございます | Right: it is morning. | Betul: waktu pagi. |
+| `practice[1].options[2]` | こんばんは | こんばんは is for the evening. | こんばんは untuk waktu malam. |
+| `practice[1].options[3]` | お休(やす)みなさい | This is said before bed. | Ini disebut sebelum tidur. |
+| `practice[1].cue` |  | 8 a.m., at the office. | Pukul 8 pagi, di pejabat. |
+| `practice[2]` | ___。 | Leaving work first: お先(さき)に失礼(しつれい)します. The others answer お疲(つか)れさまでした. | Pulang dahulu: お先(さき)に失礼(しつれい)します. Yang lain menjawab お疲(つか)れさまでした. |
+| `practice[2].options[1]` | お先(さき)に失礼(しつれい)します | Right: you are leaving before the others. | Betul: anda pulang lebih awal daripada yang lain. |
+| `practice[2].options[2]` | さようなら | It sounds like a long goodbye. Colleagues do not say it every day. | Kedengaran seperti perpisahan yang lama. Rakan sekerja tidak menyebutnya setiap hari. |
+| `practice[2].options[3]` | いってきます | You say this when you leave home and will come back. | Ini disebut ketika keluar rumah dan akan kembali. |
+| `practice[2].cue` |  | 6 p.m. You go home; your colleagues are still working. | Pukul 6 petang. Anda pulang; rakan sekerja masih bekerja. |
+| `practice[3]` | ___。リーです。 | First meeting: はじめまして + name + です. | Pertemuan pertama: はじめまして + nama + です. |
+| `practice[3].options[1]` | はじめまして | Right: it is the first meeting. | Betul: ini pertemuan pertama. |
+| `practice[3].options[2]` | お久(ひさ)しぶりです | This means "long time no see". | Ini bermaksud "lama tidak berjumpa". |
+| `practice[3].options[3]` | ただいま | This is said when you come home. | Ini disebut apabila tiba di rumah. |
+| `practice[3].cue` |  | You meet a new client. | Anda bertemu pelanggan baharu. |
+| `practice[4]` | ___、おはようございます。 | At work, always add さん to a name, but not to your own. | Di tempat kerja, sentiasa tambah さん pada nama orang, tetapi bukan nama sendiri. |
+| `practice[4].options[1]` | 田中(たなか)さん | Right: name + さん for a colleague. | Betul: nama + さん untuk rakan sekerja. |
+| `practice[4].options[2]` | 田中(たなか) | A name alone sounds rude at work. | Nama sahaja kedengaran biadab di tempat kerja. |
+| `practice[4].options[3]` | 田中(たなか)ちゃん | ちゃん is for children and close friends. | ちゃん untuk kanak-kanak dan kawan rapat. |
+| `practice[4].cue` |  | You greet a colleague, Mr Tanaka. | Anda menyapa rakan sekerja, Encik Tanaka. |
+| `practice[5]` | どうぞ よろしく お願(ねが)いします。 | どうぞ makes it a little more polite. | どうぞ menjadikannya lebih sopan. |
+| `practice[5].distractors[1]` | ありがとう |  |  |
+| `practice[6]` | じゃあ、 また 明日(あした)。 | じゃあ = "well then". It softens the goodbye. | じゃあ = "baiklah". Perpisahan jadi lebih lembut. |
+| `practice[6].distractors[1]` | 昨日(きのう) |  |  |
+| `practice[7].options[1]` | おはようございます。 | ohayō… = good morning. | ohayō… = selamat pagi. |
+| `practice[7].options[2]` | ありがとうございます。 | arigatō… = thank you. | arigatō… = terima kasih. |
+| `practice[7].options[3]` | お疲(つか)れさまです。 | otsukare… = hello between colleagues. | otsukare… = sapaan sesama rakan sekerja. |
+| `practice[7].rule` |  | Listen to the start: おは, あり or おつ. | Dengar permulaannya: おは, あり atau おつ. |
+| `practice[8]` | はじめまして。リーです。よろしくお願(ねが)いします。 | リー is long: hold the "i" for two beats. Bow a little as you say よろしくお願(ねが)いします. | リー dipanjangkan: tahan bunyi "i" selama dua rentak. Tunduk sedikit ketika menyebut よろしくお願(ねが)いします. |
+| `practice[8].focus[1]` | リー |  |  |
+| `talk.task` |  | You meet a new neighbour in the lift. Greet them, say who you are, and say goodbye. Use your own name. | Anda bertemu jiran baharu di dalam lif. Sapa mereka, perkenalkan diri dan minta diri. Gunakan nama anda sendiri. |
+| `talk.phrases[1]` | おはようございます。 |  |  |
+| `talk.phrases[2]` | はじめまして。 |  |  |
+| `talk.phrases[3]` | よろしくお願(ねが)いします。 |  |  |
+| `talk.phrases[4]` | 失礼(しつれい)します。 |  |  |
+| `talk.models[1]` | おはようございます。はじめまして。五階(ごかい)のタンです。よろしくお願(ねが)いします。じゃあ、失礼(しつれい)します。 |  |  |
+| `talk.models[2]` | こんばんは。はじめまして。アミルです。どうぞよろしくお願(ねが)いします。じゃあ、また。 |  |  |
+
+## first steps: primer/ja/02-ja-me
+
+| Key | 日本語 | English | Bahasa Melayu |
+|---|---|---|---|
+| `title` | 自己紹介 | About me | Tentang saya |
+| `summary` | 名前、出身、仕事を言います。 | Say your name, where you are from and what you do. | Menyebut nama, asal dan pekerjaan anda. |
+| `goal` |  | You can introduce yourself, say where you come from and what your job is, and ask others the same. | Anda boleh memperkenalkan diri, menyebut asal dan pekerjaan anda, dan bertanya hal yang sama kepada orang lain. |
+| `phrases[1]` | 私(わたし)はリーです。 | I'm Lee. | Saya Lee. |
+| `phrases[1].note` |  | は is written "ha" but said "wa" here. Japanese often drops 私(わたし)は when it is clear. | は ditulis "ha" tetapi disebut "wa" di sini. Orang Jepun sering menggugurkan 私(わたし)は jika sudah jelas. |
+| `phrases[2]` | マレーシアから来(き)ました。 | I'm from Malaysia. | Saya dari Malaysia. |
+| `phrases[3]` | 会社員(かいしゃいん)です。 | I work for a company. | Saya pekerja syarikat. |
+| `phrases[4]` | エンジニアです。 | I'm an engineer. | Saya jurutera. |
+| `phrases[5]` | さくら電気(でんき)のリーです。 | I'm Lee from Sakura Denki. | Saya Lee dari Sakura Denki. |
+| `phrases[5].note` |  | At work, say the company first, then の, then your name. | Di tempat kerja, sebut nama syarikat dahulu, kemudian の, kemudian nama anda. |
+| `phrases[6]` | お名前(なまえ)は？ | May I ask your name? | Siapa nama anda? |
+| `phrases[6].note` |  | お makes it polite. Never put お on your own name: 名前(なまえ)はリーです. | お menjadikannya sopan. Jangan guna お untuk nama sendiri: 名前(なまえ)はリーです. |
+| `phrases[7]` | お仕事(しごと)は何(なん)ですか。 | What do you do? | Apakah pekerjaan anda? |
+| `phrases[8]` | 日本語(にほんご)は少(すこ)しだけです。 | I only speak a little Japanese. | Saya tahu sedikit sahaja bahasa Jepun. |
+| `phrases[9]` | 日本(にほん)は初(はじ)めてです。 | It's my first time in Japan. | Ini kali pertama saya di Jepun. |
+| `phrases[10]` | 東京(とうきょう)に住(す)んでいます。 | I live in Tokyo. | Saya tinggal di Tokyo. |
+| `phrases[11]` | こちらは同僚(どうりょう)のアミルさんです。 | This is my colleague, Amir. | Ini rakan sekerja saya, Amir. |
+| `phrases[11].note` |  | Use こちら, not これ, for a person. | Guna こちら, bukan これ, untuk orang. |
+| `patterns[1]` | 私(わたし)は___です。 | A は B です = A is B. です always comes at the end, and it does not change for I, you or they. | A は B です = A ialah B. です sentiasa di hujung ayat dan tidak berubah mengikut orang. |
+| `patterns[1].examples[1]` | 私(わたし)はリーです。 |  |  |
+| `patterns[1].examples[2]` | 私(わたし)はエンジニアです。 |  |  |
+| `patterns[1].examples[3]` | 私(わたし)はマレーシア人(じん)です。 |  |  |
+| `patterns[2]` | ___のリーです。 | の joins two nouns, and the bigger one comes first. It is the opposite of Malay: "Lee dari Sakura Denki" becomes さくら電気(でんき)のリー. | の menyambung dua kata nama, dan yang lebih besar datang dahulu. Terbalik daripada bahasa Melayu: "Lee dari Sakura Denki" menjadi さくら電気(でんき)のリー. |
+| `patterns[2].examples[1]` | さくら電気(でんき)のリーです。 |  |  |
+| `patterns[2].examples[2]` | 営業(えいぎょう)のリーです。 |  |  |
+| `patterns[2].examples[3]` | 三階(さんがい)のリーです。 |  |  |
+| `dialogue.title` |  | Your first day at a new office. | Hari pertama anda di pejabat baharu. |
+| `dialogue.lines[1]` | はじめまして。森(もり)です。お名前(なまえ)は？ | Nice to meet you. I'm Mori. May I ask your name? | Selamat berkenalan. Saya Mori. Siapa nama anda? |
+| `dialogue.lines[2]` | リーです。マレーシアから来(き)ました。 | I'm Lee. I'm from Malaysia. | Saya Lee. Saya dari Malaysia. |
+| `dialogue.lines[3]` | そうですか。お仕事(しごと)は？ | I see. And your job? | Oh, begitu. Apa pekerjaan anda? |
+| `dialogue.lines[4]` | エンジニアです。森(もり)さんは？ | I'm an engineer. And you? | Saya jurutera. Encik Mori pula? |
+| `dialogue.lines[5]` | 私(わたし)は営業(えいぎょう)です。日本(にほん)は初(はじ)めてですか。 | I'm in sales. Is this your first time in Japan? | Saya di bahagian jualan. Ini kali pertama anda di Jepun? |
+| `dialogue.lines[6]` | はい、初(はじ)めてです。よろしくお願(ねが)いします。 | Yes, it is. I look forward to working with you. | Ya, kali pertama. Harap dapat bekerjasama. |
+| `practice[1]` | 私(わたし)はエンジニア___。 | "I am a …" = … です. | "Saya (seorang) …" = … です. |
+| `practice[1].options[1]` | です | Right: noun + です. | Betul: kata nama + です. |
+| `practice[1].options[2]` | ます | ます goes with verbs: 食(た)べます. A noun takes です. | ます untuk kata kerja: 食(た)べます. Kata nama guna です. |
+| `practice[1].options[3]` | あります | あります means "there is", not "am". | あります bermaksud "ada", bukan "ialah". |
+| `practice[2]` | マレーシア___来(き)ました。 | Place + から来(き)ました = I am from … | Tempat + から来(き)ました = Saya dari … |
+| `practice[2].options[1]` | から | Right: から = from. | Betul: から = dari. |
+| `practice[2].options[2]` | まで | まで = until, as far as. | まで = hingga, sampai. |
+| `practice[2].options[3]` | で | で marks where you do something, not where you come from. | で menunjukkan tempat melakukan sesuatu, bukan asal. |
+| `practice[3]` | ___のリーです。 | Company + の + name + です. | Syarikat + の + nama + です. |
+| `practice[3].options[1]` | さくら電気(でんき) | Right: company first, then の, then your name. | Betul: syarikat dahulu, kemudian の, kemudian nama anda. |
+| `practice[3].options[2]` | 私(わたし) | 私(わたし)のリー means "my Lee". | 私(わたし)のリー bermaksud "Lee milik saya". |
+| `practice[3].options[3]` | リーさん | Do not repeat your name or add さん to it. | Jangan ulang nama sendiri atau tambah さん. |
+| `practice[3].cue` |  | You introduce yourself to a client. | Anda memperkenalkan diri kepada pelanggan. |
+| `practice[4]` | ___はアミルさんです。 | Introduce people with こちらは … です. | Perkenalkan orang dengan こちらは … です. |
+| `practice[4].options[1]` | こちら | Right: こちら is the polite word for a person here. | Betul: こちら ialah perkataan sopan untuk orang di sini. |
+| `practice[4].options[2]` | これ | これ is for things. | これ untuk benda. |
+| `practice[4].options[3]` | ここ | ここ is a place: here. | ここ ialah tempat: di sini. |
+| `practice[4].cue` |  | You introduce your colleague. | Anda memperkenalkan rakan sekerja. |
+| `practice[5]` | マレーシア から 来(き)ました。 | The place comes first, then から, then the verb at the end. | Tempat dahulu, kemudian から, kemudian kata kerja di hujung. |
+| `practice[5].distractors[1]` | まで |  |  |
+| `practice[6]` | お仕事(しごと) は 何(なん) ですか。 | か at the end makes a question. The word order stays the same. | か di hujung menjadikannya soalan. Susunan kata tidak berubah. |
+| `practice[6].distractors[1]` | ます |  |  |
+| `practice[7].options[1]` | エンジニアです。 | enjinia = an engineer. | enjinia = jurutera. |
+| `practice[7].options[2]` | マレーシアです。 | marēshia = Malaysia. | marēshia = Malaysia. |
+| `practice[7].options[3]` | 会社員(かいしゃいん)です。 | kaishain = a company employee. | kaishain = pekerja syarikat. |
+| `practice[7].rule` |  | Job or country? Listen to the first sound. | Pekerjaan atau negara? Dengar bunyi pertama. |
+| `practice[8]` | はじめまして。私(わたし)はリーです。マレーシアから来(き)ました。 | マレーシア: hold レー for two beats, ma-re-e-shi-a. | マレーシア: tahan レー selama dua rentak, ma-re-e-shi-a. |
+| `practice[8].focus[1]` | マレーシア |  |  |
+| `talk.task` |  | Introduce yourself to a new colleague: name, where you are from, your job. Then ask for their name. | Perkenalkan diri kepada rakan sekerja baharu: nama, asal dan pekerjaan. Kemudian tanya nama mereka. |
+| `talk.phrases[1]` | 私(わたし)は…です。 |  |  |
+| `talk.phrases[2]` | …から来(き)ました。 |  |  |
+| `talk.phrases[3]` | お名前(なまえ)は？ |  |  |
+| `talk.models[1]` | はじめまして。私(わたし)はタンです。マレーシアのペナンから来(き)ました。エンジニアです。お名前(なまえ)は？ |  |  |
+| `talk.models[2]` | こんにちは。営業(えいぎょう)のプリヤです。マレーシアから来(き)ました。日本(にほん)は初(はじ)めてです。よろしくお願(ねが)いします。 |  |  |
+
+## first steps: primer/ja/03-ja-help
+
+| Key | 日本語 | English | Bahasa Melayu |
+|---|---|---|---|
+| `title` | 聞き返す・助けを求める | Asking for help | Meminta bantuan |
+| `summary` | もう一度言ってもらったり、言葉の意味を聞いたりします。 | Ask someone to repeat, slow down or explain a word. | Meminta orang mengulang, bercakap perlahan atau menerangkan perkataan. |
+| `goal` |  | You can say you do not understand, ask people to repeat or slow down, and ask what a word means. | Anda boleh menyatakan anda tidak faham, meminta orang mengulang atau bercakap perlahan, dan bertanya maksud perkataan. |
+| `phrases[1]` | すみません。 | Excuse me. | Maafkan saya. |
+| `phrases[2]` | わかりません。 | I don't understand. / I don't know. | Saya tidak faham. / Saya tidak tahu. |
+| `phrases[3]` | わかりました。 | I understand. / Got it. | Saya faham. / Baiklah. |
+| `phrases[3].note` |  | Say わかりました only when you really understand. Japanese colleagues will act on it. | Sebut わかりました hanya apabila anda benar-benar faham. Rakan sekerja akan bertindak berdasarkannya. |
+| `phrases[4]` | もう一度(いちど)お願(ねが)いします。 | Once more, please. | Tolong ulang sekali lagi. |
+| `phrases[5]` | ゆっくり話(はな)してください。 | Please speak slowly. | Tolong cakap perlahan-lahan. |
+| `phrases[6]` | ここに書(か)いてください。 | Please write it here. | Tolong tulis di sini. |
+| `phrases[7]` | これは日本語(にほんご)で何(なん)ですか。 | What is this in Japanese? | Apakah ini dalam bahasa Jepun? |
+| `phrases[8]` | どういう意味(いみ)ですか。 | What does it mean? | Apakah maksudnya? |
+| `phrases[9]` | 英語(えいご)でもいいですか。 | Is English OK? | Boleh saya guna bahasa Inggeris? |
+| `phrases[10]` | 手伝(てつだ)ってください。 | Please help me. | Tolong bantu saya. |
+| `phrases[10].note` |  | For help with a task. In danger, shout 助(たす)けて! | Untuk bantuan dalam kerja. Jika dalam bahaya, jerit 助(たす)けて! |
+| `phrases[11]` | 大丈夫(だいじょうぶ)です。 | It's OK. / No, thank you. | Tidak apa-apa. / Tidak perlu, terima kasih. |
+| `phrases[11].note` |  | Often a polite "no, thank you". The bag, the receipt: 大丈夫(だいじょうぶ)です means you do not need it. | Sering bermaksud "tidak perlu" dengan sopan. Untuk beg atau resit, 大丈夫(だいじょうぶ)です bermaksud anda tidak memerlukannya. |
+| `patterns[1]` | ___をお願(ねが)いします。 | Thing + をお願(ねが)いします = "…, please". It works almost everywhere. | Benda + をお願(ねが)いします = "Tolong beri/buat …". Boleh digunakan hampir di mana-mana. |
+| `patterns[1].examples[1]` | 英語(えいご)をお願(ねが)いします。 |  |  |
+| `patterns[1].examples[2]` | 住所(じゅうしょ)をお願(ねが)いします。 |  |  |
+| `patterns[1].examples[3]` | サインをお願(ねが)いします。 |  |  |
+| `patterns[2]` | ___は日本語(にほんご)で何(なん)ですか。 | で = "in" a language. Point and say これ, or say the word you know. | で = "dalam" sesuatu bahasa. Tunjuk dan sebut これ, atau sebut perkataan yang anda tahu. |
+| `patterns[2].examples[1]` | これは日本語(にほんご)で何(なん)ですか。 |  |  |
+| `patterns[2].examples[2]` | "parcel"は日本語(にほんご)で何(なん)ですか。 |  |  |
+| `dialogue.title` |  | At a delivery counter. The staff member speaks fast. | Di kaunter penghantaran. Kakitangan bercakap laju. |
+| `dialogue.lines[1]` | こちらにご記入(きにゅう)ください。 | Please fill this in. | Sila isi di sini. |
+| `dialogue.lines[2]` | すみません、わかりません。もう一度(いちど)お願(ねが)いします。 | Sorry, I don't understand. Once more, please. | Maaf, saya tidak faham. Tolong ulang sekali lagi. |
+| `dialogue.lines[3]` | ここに、お名前(なまえ)を書(か)いてください。 | Please write your name here. | Tolong tulis nama anda di sini. |
+| `dialogue.lines[4]` | 名前(なまえ)ですね。わかりました。これは日本語(にほんご)で何(なん)ですか。 | My name. Got it. What is this in Japanese? | Nama, ya. Faham. Apakah ini dalam bahasa Jepun? |
+| `dialogue.lines[5]` | 「荷物(にもつ)」です。 | It's "nimotsu" (parcel). | "Nimotsu" (bungkusan). |
+| `dialogue.lines[6]` | にもつ。ありがとうございます。 | Nimotsu. Thank you. | Nimotsu. Terima kasih. |
+| `practice[1]` | すみません、___お願(ねが)いします。 | もう + 一度(いちど) = one more time. | もう + 一度(いちど) = sekali lagi. |
+| `practice[1].options[1]` | もう一度(いちど) | Right: once more. | Betul: sekali lagi. |
+| `practice[1].options[2]` | 一度(いちど)も | 一度(いちど)も goes with a negative: "not even once". | 一度(いちど)も digunakan dengan ayat negatif: "tidak pernah sekali pun". |
+| `practice[1].options[3]` | もう少(すこ)し | This means "a little more". | Ini bermaksud "sedikit lagi". |
+| `practice[1].cue` |  | You did not hear the announcement. | Anda tidak dengar pengumuman itu. |
+| `practice[2]` | ゆっくり話(はな)して___。 | Verb て form + ください = a polite request. | Bentuk て + ください = permintaan yang sopan. |
+| `practice[2].options[1]` | ください | Right: て + ください = please do. | Betul: て + ください = tolong buat. |
+| `practice[2].options[2]` | です | です does not follow the て form. | です tidak mengikut bentuk て. |
+| `practice[2].options[3]` | ありがとう | You are asking now, so use ください. | Anda sedang meminta, jadi guna ください. |
+| `practice[3]` | これは日本語(にほんご)___何(なん)ですか。 | Language + で: 日本語(にほんご)で, 英語(えいご)で. | Bahasa + で: 日本語(にほんご)で, 英語(えいご)で. |
+| `practice[3].options[1]` | で | Right: で = in (a language). | Betul: で = dalam (bahasa). |
+| `practice[3].options[2]` | に | に does not mark the language you use. | に tidak menunjukkan bahasa yang digunakan. |
+| `practice[3].options[3]` | を | を marks the thing you act on. | を menandakan benda yang dikenakan perbuatan. |
+| `practice[4]` | A：わかりましたか。　B：___。 | If you did not understand, say すみません first, then わかりません. | Jika tidak faham, sebut すみません dahulu, kemudian わかりません. |
+| `practice[4].options[1]` | すみません、わかりません | Right: honest and polite. | Betul: jujur dan sopan. |
+| `practice[4].options[2]` | はい、わかりました | This tells them you understood, so they will not explain again. | Ini memberitahu mereka anda faham, jadi mereka tidak akan menerangkan lagi. |
+| `practice[4].options[3]` | いいえ、大丈夫(だいじょうぶ)です | This sounds like "No need, thank you". | Ini kedengaran seperti "Tidak perlu, terima kasih". |
+| `practice[4].cue` |  | You did not understand. | Anda tidak faham. |
+| `practice[5]` | ここ に 書(か)いて ください。 | に = the place where the writing goes. | に = tempat tulisan itu diletakkan. |
+| `practice[5].distractors[1]` | を |  |  |
+| `practice[6]` | これ は どういう 意味(いみ) ですか。 | どういう意味(いみ) = what kind of meaning. | どういう意味(いみ) = maksud yang bagaimana. |
+| `practice[6].distractors[1]` | だれ |  |  |
+| `practice[7].options[1]` | わかりました。 | …mashita = understood. | …mashita = sudah faham. |
+| `practice[7].options[2]` | わかりません。 | …masen = do not understand. | …masen = tidak faham. |
+| `practice[7].options[3]` | わかりますか。 | …masu ka = do you understand? | …masu ka = adakah anda faham? |
+| `practice[7].rule` |  | The ending changes the meaning: ました, ません, ますか. | Hujung kata mengubah maksud: ました, ません, ますか. |
+| `practice[8]` | すみません、もう一度(いちど)ゆっくりお願(ねが)いします。 | ゆっくり has a small っ: stop for one beat, yu-k-ku-ri. | ゆっくり ada っ kecil: berhenti satu rentak, yu-k-ku-ri. |
+| `practice[8].focus[1]` | ゆっくり |  |  |
+| `talk.task` |  | At a city office, the officer speaks fast. Say you do not understand, ask them to repeat slowly, and ask what one word means. | Di pejabat bandar raya, pegawai bercakap laju. Nyatakan anda tidak faham, minta ulang perlahan-lahan dan tanya maksud satu perkataan. |
+| `talk.phrases[1]` | すみません、わかりません。 |  |  |
+| `talk.phrases[2]` | もう一度(いちど)お願(ねが)いします。 |  |  |
+| `talk.phrases[3]` | ゆっくり話(はな)してください。 |  |  |
+| `talk.phrases[4]` | どういう意味(いみ)ですか。 |  |  |
+| `talk.models[1]` | すみません、わかりません。もう一度(いちど)、ゆっくりお願(ねが)いします。「住所(じゅうしょ)」はどういう意味(いみ)ですか。 |  |  |
+| `talk.models[2]` | すみません、日本語(にほんご)は少(すこ)しだけです。ゆっくり話(はな)してください。ここに書(か)いてください。ありがとうございます。 |  |  |
+
+## first steps: primer/ja/04-ja-numbers
+
+| Key | 日本語 | English | Bahasa Melayu |
+|---|---|---|---|
+| `title` | 数字と値段 | Numbers and prices | Nombor dan harga |
+| `summary` | 数字、値段、電話番号を言い、物を数えます。 | Say numbers, prices and phone numbers, and count things. | Menyebut nombor, harga dan nombor telefon, serta membilang benda. |
+| `goal` |  | You can say and understand prices up to ten thousand yen and more, give a phone number, and order one, two or three of something. | Anda boleh menyebut dan memahami harga hingga sepuluh ribu yen dan lebih, memberi nombor telefon, dan memesan satu, dua atau tiga benda. |
+| `phrases[1]` | いち、に、さん、よん、ご | one, two, three, four, five | satu, dua, tiga, empat, lima |
+| `phrases[1].note` |  | 4 is よん (or し), 7 is なな (or しち), 9 is きゅう (or く). よん, なな and きゅう are the safe ones. | 4 ialah よん (atau し), 7 ialah なな (atau しち), 9 ialah きゅう (atau く). よん, なな dan きゅう paling selamat. |
+| `phrases[2]` | ろく、なな、はち、きゅう、じゅう | six, seven, eight, nine, ten | enam, tujuh, lapan, sembilan, sepuluh |
+| `phrases[3]` | 百(ひゃく)、千(せん)、一万(いちまん) | a hundred, a thousand, ten thousand | seratus, seribu, sepuluh ribu |
+| `phrases[3].note` |  | Japanese counts in 万(まん) = 10,000. So 25,000 is 二万五千(にまんごせん): "two ten-thousands, five thousand". | Bahasa Jepun membilang dengan 万(まん) = 10,000. Jadi 25,000 ialah 二万五千(にまんごせん): "dua puluh-ribu, lima ribu". |
+| `phrases[4]` | いくらですか。 | How much is it? | Berapa harganya? |
+| `phrases[5]` | 八百円(はっぴゃくえん)です。 | It's 800 yen. | 800 yen. |
+| `phrases[5].note` |  | Watch the sound changes: 三百(さんびゃく) 300, 六百(ろっぴゃく) 600, 八百(はっぴゃく) 800, 三千(さんぜん) 3,000. | Perhatikan perubahan bunyi: 三百(さんびゃく) 300, 六百(ろっぴゃく) 600, 八百(はっぴゃく) 800, 三千(さんぜん) 3,000. |
+| `phrases[6]` | 全部(ぜんぶ)でいくらですか。 | How much is it altogether? | Berapa jumlah semuanya? |
+| `phrases[7]` | 一(ひと)つください。 | One, please. | Beri saya satu. |
+| `phrases[7].note` |  | To count things use ひとつ, ふたつ, みっつ, よっつ, いつつ. It works for almost anything up to nine. | Untuk membilang benda guna ひとつ, ふたつ, みっつ, よっつ, いつつ. Boleh untuk hampir semua benda hingga sembilan. |
+| `phrases[8]` | 電話番号(でんわばんごう)は何番(なんばん)ですか。 | What is your phone number? | Berapakah nombor telefon anda? |
+| `phrases[9]` | ゼロ九(きゅう)ゼロの… | zero nine zero, … | kosong sembilan kosong, … |
+| `phrases[9].note` |  | Say each digit, and の for the dash. | Sebut setiap digit, dan の untuk tanda sengkang. |
+| `phrases[10]` | カードで払(はら)えますか。 | Can I pay by card? | Boleh bayar dengan kad? |
+| `phrases[11]` | おつりです。 | Here is your change. | Ini baki wang anda. |
+| `patterns[1]` | ___円(えん)です。 | Number + 円(えん). Build big numbers from the left: 万(まん), 千(せん), 百(ひゃく), 十(じゅう). | Nombor + 円(えん). Bina nombor besar dari kiri: 万(まん), 千(せん), 百(ひゃく), 十(じゅう). |
+| `patterns[1].examples[1]` | 五百円(ごひゃくえん)です。 |  |  |
+| `patterns[1].examples[2]` | 千二百円(せんにひゃくえん)です。 |  |  |
+| `patterns[1].examples[3]` | 三万円(さんまんえん)です。 |  |  |
+| `patterns[2]` | それを___ください。 | The number comes after を, before ください. Not "two of that" but "that, two, please". | Nombor datang selepas を, sebelum ください. Bukan "dua itu" tetapi "itu, dua, tolong". |
+| `patterns[2].examples[1]` | それを一(ひと)つください。 |  |  |
+| `patterns[2].examples[2]` | それを二(ふた)つください。 |  |  |
+| `patterns[2].examples[3]` | それを三(みっ)つください。 |  |  |
+| `dialogue.title` |  | At a bakery counter. | Di kaunter kedai roti. |
+| `dialogue.lines[1]` | いらっしゃいませ。 | Welcome. | Selamat datang. |
+| `dialogue.lines[2]` | すみません、このパンはいくらですか。 | Excuse me, how much is this bread? | Tumpang tanya, roti ini berapa? |
+| `dialogue.lines[3]` | 一(ひと)つ二百八十円(にひゃくはちじゅうえん)です。 | They're 280 yen each. | 280 yen satu. |
+| `dialogue.lines[4]` | じゃあ、三(みっ)つください。 | Then three, please. | Kalau begitu, beri saya tiga. |
+| `dialogue.lines[5]` | はい。全部(ぜんぶ)で八百四十円(はっぴゃくよんじゅうえん)です。 | OK. That's 840 yen altogether. | Baik. Semuanya 840 yen. |
+| `dialogue.lines[6]` | 千円(せんえん)でお願(ねが)いします。 | Here's 1,000 yen. | Ini 1,000 yen. |
+| `dialogue.lines[7]` | 百六十円(ひゃくろくじゅうえん)のおつりです。ありがとうございました。 | 160 yen change. Thank you. | Baki 160 yen. Terima kasih. |
+| `practice[1].options[1]` | 三百円(さんびゃくえん)です。 | sanbyaku = 300: ひゃく changes to びゃく. | sanbyaku = 300: ひゃく berubah menjadi びゃく. |
+| `practice[1].options[2]` | 六百円(ろっぴゃくえん)です。 | roppyaku = 600. | roppyaku = 600. |
+| `practice[1].options[3]` | 八百円(はっぴゃくえん)です。 | happyaku = 800. | happyaku = 800. |
+| `practice[1].rule` |  | 300 びゃく, 600 and 800 ぴゃく; the others are ひゃく. | 300 びゃく, 600 dan 800 ぴゃく; yang lain ひゃく. |
+| `practice[2].options[1]` | 七時(しちじ)です。 | shichi-ji = 7 o'clock. | shichi-ji = pukul 7. |
+| `practice[2].options[2]` | 八時(はちじ)です。 | hachi-ji = 8 o'clock. | hachi-ji = pukul 8. |
+| `practice[2].options[3]` | 一時(いちじ)です。 | ichi-ji = 1 o'clock. | ichi-ji = pukul 1. |
+| `practice[2].rule` |  | しち, はち and いち end the same way. Listen to the start. | しち, はち dan いち berakhir dengan bunyi sama. Dengar permulaannya. |
+| `practice[3]` | 15,000円(えん) = ___ | From 10,000 up, count in 万(まん). | Dari 10,000 ke atas, bilang dengan 万(まん). |
+| `practice[3].options[1]` | 一万五千円(いちまんごせんえん) | Right: one 万(まん), five 千(せん). | Betul: satu 万(まん), lima 千(せん). |
+| `practice[3].options[2]` | 十五千円(じゅうごせんえん) | Japanese does not say "fifteen thousand". Use 万(まん). | Bahasa Jepun tidak menyebut "lima belas ribu". Guna 万(まん). |
+| `practice[3].options[3]` | 五万千円(ごまんせんえん) | This is 51,000. | Ini 51,000. |
+| `practice[4]` | コーヒーを___ください。 | Things: ひとつ, ふたつ, みっつ. People: ひとり, ふたり, さんにん. | Benda: ひとつ, ふたつ, みっつ. Orang: ひとり, ふたり, さんにん. |
+| `practice[4].options[1]` | 二(ふた)つ | Right: ふたつ = two things. | Betul: ふたつ = dua benda. |
+| `practice[4].options[2]` | 二(に) | A bare number does not count things. Use ふたつ. | Nombor sahaja tidak membilang benda. Guna ふたつ. |
+| `practice[4].options[3]` | 二人(ふたり) | 二人(ふたり) counts people. | 二人(ふたり) membilang orang. |
+| `practice[5]` | これは___ですか。 | いくら = how much. いくつ = how many. | いくら = berapa harga. いくつ = berapa banyak. |
+| `practice[5].options[1]` | いくら | Right: いくら asks the price. | Betul: いくら bertanya harga. |
+| `practice[5].options[2]` | いくつ | いくつ asks how many. | いくつ bertanya berapa banyak. |
+| `practice[5].options[3]` | いつ | いつ asks when. | いつ bertanya bila. |
+| `practice[6]` | 全部(ぜんぶ) で いくら ですか。 | 全部(ぜんぶ)で = in total. | 全部(ぜんぶ)で = jumlah semua. |
+| `practice[6].distractors[1]` | を |  |  |
+| `practice[7]` | この パン を 三(みっ)つ ください。 | Thing + を + number + ください. | Benda + を + nombor + ください. |
+| `practice[7].distractors[1]` | は |  |  |
+| `practice[8]` | 全部(ぜんぶ)で千八百円(せんはっぴゃくえん)です。 | はっぴゃく: a small stop at っ, then "pya" in one beat. | はっぴゃく: berhenti seketika pada っ, kemudian "pya" dalam satu rentak. |
+| `practice[8].focus[1]` | 八百(はっぴゃく) |  |  |
+| `talk.task` |  | You are at a market stall. Ask the price of one thing, buy three, and ask for the total. | Anda di gerai pasar. Tanya harga satu barang, beli tiga dan tanya jumlahnya. |
+| `talk.phrases[1]` | これはいくらですか。 |  |  |
+| `talk.phrases[2]` | 三(みっ)つください。 |  |  |
+| `talk.phrases[3]` | 全部(ぜんぶ)でいくらですか。 |  |  |
+| `talk.models[1]` | すみません、このりんごはいくらですか。……百五十円(ひゃくごじゅうえん)ですね。じゃあ、三(みっ)つください。全部(ぜんぶ)でいくらですか。 |  |  |
+| `talk.models[2]` | これはいくらですか。……二(ふた)つください。カードで払(はら)えますか。 |  |  |
+
+## first steps: primer/ja/05-ja-time
+
+| Key | 日本語 | English | Bahasa Melayu |
+|---|---|---|---|
+| `title` | 時間と曜日 | Time and days | Masa dan hari |
+| `summary` | 時間と曜日を言い、会う約束をします。 | Tell the time, name the days, and arrange when to meet. | Menyebut masa dan hari, serta menetapkan masa untuk berjumpa. |
+| `goal` |  | You can ask and tell the time, say the day and the date, and agree on a time to meet. | Anda boleh bertanya dan memberitahu masa, menyebut hari dan tarikh, dan bersetuju tentang masa untuk berjumpa. |
+| `phrases[1]` | 今(いま)、何時(なんじ)ですか。 | What time is it now? | Sekarang pukul berapa? |
+| `phrases[2]` | 九時半(くじはん)です。 | It's half past nine. | Pukul sembilan setengah. |
+| `phrases[2].note` |  | Three hours have their own sound: 4 = よじ, 7 = しちじ, 9 = くじ. | Tiga waktu ada bunyi khas: 4 = よじ, 7 = しちじ, 9 = くじ. |
+| `phrases[3]` | 午前(ごぜん) / 午後(ごご) | a.m. / p.m. | pagi / petang |
+| `phrases[3].note` |  | It comes before the time: 午後三時(ごごさんじ), "p.m. three o'clock". | Datang sebelum waktu: 午後三時(ごごさんじ), "petang pukul tiga". |
+| `phrases[4]` | 月曜日(げつようび)、火曜日(かようび)、水曜日(すいようび) | Monday, Tuesday, Wednesday | Isnin, Selasa, Rabu |
+| `phrases[5]` | 木曜日(もくようび)、金曜日(きんようび)、土曜日(どようび)、日曜日(にちようび) | Thursday, Friday, Saturday, Sunday | Khamis, Jumaat, Sabtu, Ahad |
+| `phrases[6]` | 今日(きょう)、明日(あした)、昨日(きのう) | today, tomorrow, yesterday | hari ini, esok, semalam |
+| `phrases[7]` | 会議(かいぎ)は何時(なんじ)からですか。 | What time does the meeting start? | Mesyuarat mula pukul berapa? |
+| `phrases[8]` | 十時(じゅうじ)から十一時(じゅういちじ)までです。 | From ten to eleven. | Dari pukul sepuluh hingga sebelas. |
+| `phrases[9]` | 土曜日(どようび)はどうですか。 | How about Saturday? | Bagaimana dengan hari Sabtu? |
+| `phrases[10]` | すみません、土曜日(どようび)はちょっと…。 | Sorry, Saturday is a bit… | Maaf, hari Sabtu agak… |
+| `phrases[10].note` |  | Stopping at ちょっと… is a clear, polite "no". You need not finish the sentence. | Berhenti pada ちょっと… ialah "tidak" yang jelas dan sopan. Tidak perlu habiskan ayat. |
+| `phrases[11]` | じゃあ、三時(さんじ)に会(あ)いましょう。 | Then let's meet at three. | Kalau begitu, jom jumpa pukul tiga. |
+| `patterns[1]` | ___に会(あ)いましょう。 | Clock times, days and dates take に. 今日(きょう), 明日(あした) and 来週(らいしゅう) do not: 明日(あした)会(あ)いましょう. | Waktu jam, hari dan tarikh guna に. 今日(きょう), 明日(あした) dan 来週(らいしゅう) tidak: 明日(あした)会(あ)いましょう. |
+| `patterns[1].examples[1]` | 三時(さんじ)に会(あ)いましょう。 |  |  |
+| `patterns[1].examples[2]` | 金曜日(きんようび)に会(あ)いましょう。 |  |  |
+| `patterns[1].examples[3]` | 二十日(はつか)に会(あ)いましょう。 |  |  |
+| `patterns[2]` | ___はどうですか。 | Suggest a time with はどうですか = "how about …?". | Cadangkan masa dengan はどうですか = "bagaimana dengan …?". |
+| `patterns[2].examples[1]` | 土曜日(どようび)はどうですか。 |  |  |
+| `patterns[2].examples[2]` | 二時(にじ)はどうですか。 |  |  |
+| `patterns[2].examples[3]` | 来週(らいしゅう)はどうですか。 |  |  |
+| `dialogue.title` |  | Two colleagues plan lunch. | Dua rakan sekerja merancang makan tengah hari. |
+| `dialogue.lines[1]` | リーさん、金曜日(きんようび)に昼(ひる)ご飯(はん)を食(た)べませんか。 | Lee, shall we have lunch on Friday? | Lee, jom makan tengah hari pada hari Jumaat? |
+| `dialogue.lines[2]` | いいですね。でも、金曜日(きんようび)はちょっと…。 | That's nice. But Friday is a bit… | Bagus. Tetapi hari Jumaat agak… |
+| `dialogue.lines[3]` | じゃあ、木曜日(もくようび)はどうですか。 | Then how about Thursday? | Kalau begitu, bagaimana dengan Khamis? |
+| `dialogue.lines[4]` | 木曜日(もくようび)は大丈夫(だいじょうぶ)です。何時(なんじ)ですか。 | Thursday is fine. What time? | Khamis boleh. Pukul berapa? |
+| `dialogue.lines[5]` | 十二時(じゅうにじ)に、一階(いっかい)で会(あ)いましょう。 | Let's meet at twelve, on the ground floor. | Jom jumpa pukul dua belas di tingkat bawah. |
+| `dialogue.lines[6]` | 十二時(じゅうにじ)に一階(いっかい)ですね。わかりました。 | Twelve, ground floor. Got it. | Pukul dua belas, tingkat bawah. Baiklah. |
+| `practice[1]` | 4:00 = ___ | 4 よじ, 7 しちじ, 9 くじ. | 4 よじ, 7 しちじ, 9 くじ. |
+| `practice[1].options[1]` | よじ | Right: 4 o'clock is よじ. | Betul: pukul 4 ialah よじ. |
+| `practice[1].options[2]` | よんじ | よん loses its ん before 時(じ). | よん hilang ん sebelum 時(じ). |
+| `practice[1].options[3]` | しじ | し is not used for the hour. | し tidak digunakan untuk waktu. |
+| `practice[2]` | 三時(さんじ)___会(あ)いましょう。 | Clock time, day, date + に. | Waktu jam, hari, tarikh + に. |
+| `practice[2].options[1]` | に | Right: a clock time takes に. | Betul: waktu jam guna に. |
+| `practice[2].options[2]` | で | で marks a place where something happens. | で menunjukkan tempat sesuatu berlaku. |
+| `practice[2].options[3]` | を | を marks an object, not a time. | を menandakan objek, bukan masa. |
+| `practice[3]` | ___行(い)きます。 | Words like today, tomorrow and next week stand alone. | Perkataan seperti hari ini, esok dan minggu depan berdiri sendiri. |
+| `practice[3].options[1]` | 明日(あした) | Right: 明日(あした) takes no に. | Betul: 明日(あした) tidak perlu に. |
+| `practice[3].options[2]` | 明日(あした)に | No に after 今日(きょう), 明日(あした) or 来週(らいしゅう). | Tiada に selepas 今日(きょう), 明日(あした) atau 来週(らいしゅう). |
+| `practice[3].options[3]` | 明日(あした)で | で is not used for time like this. | で tidak digunakan untuk masa seperti ini. |
+| `practice[3].cue` |  | You will go tomorrow. | Anda akan pergi esok. |
+| `practice[4]` | A：日曜日(にちようび)はどうですか。　B：すみません、日曜日(にちようび)は___。 | Refuse a day with … はちょっと… | Tolak sesuatu hari dengan … はちょっと… |
+| `practice[4].options[1]` | ちょっと… | Right: a soft, clear no. | Betul: penolakan yang lembut dan jelas. |
+| `practice[4].options[2]` | いいえ | いいえ alone is too hard here. | いいえ sahaja terlalu keras di sini. |
+| `practice[4].options[3]` | だめです | だめです sounds like a scolding. | だめです kedengaran seperti memarahi. |
+| `practice[4].cue` |  | Sunday does not suit you. | Hari Ahad tidak sesuai untuk anda. |
+| `practice[5].options[1]` | 火曜日(かようび)です。 | kayōbi = Tuesday. | kayōbi = Selasa. |
+| `practice[5].options[2]` | 土曜日(どようび)です。 | doyōbi = Saturday. | doyōbi = Sabtu. |
+| `practice[5].options[3]` | 木曜日(もくようび)です。 | mokuyōbi = Thursday. | mokuyōbi = Khamis. |
+| `practice[5].rule` |  | Only the first part changes: か, ど or もく. | Hanya bahagian pertama berubah: か, ど atau もく. |
+| `practice[6]` | 会議(かいぎ) は 十時(じゅうじ) から 十一時(じゅういちじ) まで です。 | から = from, まで = until. Each comes after its time. | から = dari, まで = hingga. Setiap satu datang selepas waktunya. |
+| `practice[7]` | 金曜日(きんようび) の 三時(さんじ) は どう ですか。 | Big to small, joined with の: Friday's three o'clock. | Besar ke kecil, disambung dengan の: Jumaat pukul tiga. |
+| `practice[7].distractors[1]` | に |  |  |
+| `practice[8]` | 木曜日(もくようび)の二時(にじ)はどうですか。 | どう is long: do-o. Lift your voice at か. | どう dipanjangkan: do-o. Naikkan suara pada か. |
+| `practice[8].focus[1]` | どう |  |  |
+| `talk.task` |  | Arrange to meet a friend for coffee. Suggest a day and time. The first day does not suit you, so suggest another. | Aturkan pertemuan minum kopi dengan kawan. Cadangkan hari dan masa. Hari pertama tidak sesuai, jadi cadangkan hari lain. |
+| `talk.phrases[1]` | …はどうですか。 |  |  |
+| `talk.phrases[2]` | …はちょっと…。 |  |  |
+| `talk.phrases[3]` | …に会(あ)いましょう。 |  |  |
+| `talk.models[1]` | 土曜日(どようび)にコーヒーを飲(の)みませんか。……土曜日(どようび)はちょっと…。じゃあ、日曜日(にちようび)の三時(さんじ)はどうですか。……じゃあ、三時(さんじ)に駅(えき)で会(あ)いましょう。 |  |  |
+| `talk.models[2]` | 来週(らいしゅう)の水曜日(すいようび)はどうですか。六時(ろくじ)からです。……わかりました。じゃあ、水曜日(すいようび)に。 |  |  |
+
+## first steps: primer/ja/06-ja-food
+
+| Key | 日本語 | English | Bahasa Melayu |
+|---|---|---|---|
+| `title` | 食べ物と飲み物の注文 | Ordering food and drinks | Memesan makanan dan minuman |
+| `summary` | 席に着いて注文し、料理に入っているものを聞いて、お会計をします。 | Get a table, order, ask what is in a dish, and pay. | Mendapatkan meja, memesan, bertanya bahan dalam hidangan dan membayar. |
+| `goal` |  | You can order a meal, ask whether it has pork or alcohol in it, and ask for the bill. | Anda boleh memesan makanan, bertanya sama ada hidangan mengandungi daging babi atau alkohol, dan meminta bil. |
+| `phrases[1]` | 二人(ふたり)です。 | Two people. | Dua orang. |
+| `phrases[1].note` |  | The first question is 何名様(なんめいさま)ですか, "how many people?". | Soalan pertama ialah 何名様(なんめいさま)ですか, "berapa orang?". |
+| `phrases[2]` | メニューをください。 | The menu, please. | Tolong beri menu. |
+| `phrases[3]` | ラーメンを一(ひと)つお願(ねが)いします。 | One ramen, please. | Tolong beri satu ramen. |
+| `phrases[4]` | これは何(なん)ですか。 | What is this? | Ini apa? |
+| `phrases[5]` | 豚肉(ぶたにく)は入(はい)っていますか。 | Does it have pork in it? | Ada daging babi di dalamnya? |
+| `phrases[5].note` |  | Ask about soup and sauce too: スープに豚肉(ぶたにく)は入(はい)っていますか. | Tanya juga tentang sup dan sos: スープに豚肉(ぶたにく)は入(はい)っていますか. |
+| `phrases[6]` | お酒(さけ)は入(はい)っていますか。 | Does it have alcohol in it? | Ada alkohol di dalamnya? |
+| `phrases[6].note` |  | みりん and 料理酒(りょうりしゅ) in sauces contain alcohol. | みりん dan 料理酒(りょうりしゅ) dalam sos mengandungi alkohol. |
+| `phrases[7]` | 肉(にく)は食(た)べません。 | I don't eat meat. | Saya tidak makan daging. |
+| `phrases[8]` | お水(みず)をください。 | Water, please. | Tolong beri air. |
+| `phrases[8].note` |  | Water and tea are usually free. お makes the word polite. | Air dan teh biasanya percuma. お menjadikan perkataan itu sopan. |
+| `phrases[9]` | 辛(から)くないのはありますか。 | Do you have something that isn't spicy? | Ada yang tidak pedas? |
+| `phrases[10]` | いただきます。 | (before eating) | (sebelum makan) |
+| `phrases[10].note` |  | Say it before you eat, and ごちそうさまでした when you finish. | Sebut sebelum makan, dan ごちそうさまでした apabila selesai. |
+| `phrases[11]` | 持(も)ち帰(かえ)りでお願(ねが)いします。 | Takeaway, please. | Bungkus, ya. |
+| `phrases[12]` | お会計(かいけい)をお願(ねが)いします。 | The bill, please. | Tolong beri bil. |
+| `patterns[1]` | ___をください。 | Thing + をください = "…, please". お願(ねが)いします is a little more polite. | Benda + をください = "Tolong beri …". お願(ねが)いします sedikit lebih sopan. |
+| `patterns[1].examples[1]` | お茶(ちゃ)をください。 |  |  |
+| `patterns[1].examples[2]` | 水(みず)をください。 |  |  |
+| `patterns[1].examples[3]` | カレーをください。 |  |  |
+| `patterns[2]` | ___は入(はい)っていますか。 | Literally "is … inside?". Use it for anything you cannot eat. | Secara harfiah "adakah … di dalam?". Gunakan untuk apa-apa yang tidak boleh anda makan. |
+| `patterns[2].examples[1]` | 豚肉(ぶたにく)は入(はい)っていますか。 |  |  |
+| `patterns[2].examples[2]` | 卵(たまご)は入(はい)っていますか。 |  |  |
+| `patterns[2].examples[3]` | お酒(さけ)は入(はい)っていますか。 |  |  |
+| `dialogue.title` |  | A small restaurant at lunchtime. | Restoran kecil pada waktu tengah hari. |
+| `dialogue.lines[1]` | いらっしゃいませ。何名様(なんめいさま)ですか。 | Welcome. How many people? | Selamat datang. Berapa orang? |
+| `dialogue.lines[2]` | 二人(ふたり)です。すみません、このカレーに豚肉(ぶたにく)は入(はい)っていますか。 | Two. Excuse me, does this curry have pork in it? | Dua orang. Tumpang tanya, ada daging babi dalam kari ini? |
+| `dialogue.lines[3]` | はい、入(はい)っています。野菜(やさい)カレーは入(はい)っていません。 | Yes, it does. The vegetable curry doesn't. | Ya, ada. Kari sayur tiada. |
+| `dialogue.lines[4]` | じゃあ、野菜(やさい)カレーを二(ふた)つお願(ねが)いします。お水(みず)もください。 | Then two vegetable curries, please. And some water. | Kalau begitu, tolong beri dua kari sayur. Air juga, ya. |
+| `dialogue.lines[5]` | かしこまりました。 | Certainly. | Baik. |
+| `dialogue.lines[6]` | ごちそうさまでした。お会計(かいけい)をお願(ねが)いします。 | That was good, thank you. The bill, please. | Terima kasih atas hidangan. Tolong beri bil. |
+| `practice[1]` | このスープに豚肉(ぶたにく)は___か。 | Ask about ingredients with … は入(はい)っていますか. | Tanya tentang bahan dengan … は入(はい)っていますか. |
+| `practice[1].options[1]` | 入(はい)っています | Right: 入(はい)っています = is in it. | Betul: 入(はい)っています = ada di dalamnya. |
+| `practice[1].options[2]` | 入(い)れます | 入(い)れます = (someone) puts in. You ask what is already there. | 入(い)れます = (seseorang) memasukkan. Anda bertanya apa yang sudah ada. |
+| `practice[1].options[3]` | 食(た)べます | This asks if the pork eats. | Ini bertanya sama ada babi itu makan. |
+| `practice[2]` | お水(みず)___ください。 | Thing + を + ください. | Benda + を + ください. |
+| `practice[2].options[1]` | を | Right: を marks what you want. | Betul: を menandakan apa yang anda mahu. |
+| `practice[2].options[2]` | が | が goes with ほしいです or あります, not ください. | が digunakan dengan ほしいです atau あります, bukan ください. |
+| `practice[2].options[3]` | に | に marks a time or a goal. | に menandakan masa atau tujuan. |
+| `practice[3]` | A：何名様(なんめいさま)ですか。　B：___です。 | People: 一人(ひとり), 二人(ふたり), 三人(さんにん), 四人(よにん). | Orang: 一人(ひとり), 二人(ふたり), 三人(さんにん), 四人(よにん). |
+| `practice[3].options[1]` | 三人(さんにん) | Right: three people. | Betul: tiga orang. |
+| `practice[3].options[2]` | 三(みっ)つ | みっつ counts things, not people. | みっつ membilang benda, bukan orang. |
+| `practice[3].options[3]` | 三名様(さんめいさま) | 様(さま) is polite for others. Do not use it for yourself. | 様(さま) ialah hormat untuk orang lain. Jangan guna untuk diri sendiri. |
+| `practice[4]` | ___。 | Before: いただきます. After: ごちそうさまでした. | Sebelum: いただきます. Selepas: ごちそうさまでした. |
+| `practice[4].options[1]` | ごちそうさまでした | Right: thanks for the meal, said at the end. | Betul: terima kasih atas hidangan, disebut pada akhirnya. |
+| `practice[4].options[2]` | いただきます | いただきます is said before eating. | いただきます disebut sebelum makan. |
+| `practice[4].options[3]` | いらっしゃいませ | Only the staff say this. | Hanya kakitangan kedai yang menyebutnya. |
+| `practice[4].cue` |  | You finish your lunch and stand up. | Anda selesai makan tengah hari dan bangun. |
+| `practice[5]` | 野菜(やさい) カレー を 二(ふた)つ お願(ねが)いします。 | Dish + を + number + お願(ねが)いします. | Hidangan + を + nombor + お願(ねが)いします. |
+| `practice[5].distractors[1]` | 二人(ふたり) |  |  |
+| `practice[6]` | お酒(さけ) は 入(はい)って いますか。 | Use は for the thing you are worried about. | Guna は untuk benda yang anda risaukan. |
+| `practice[6].distractors[1]` | を |  |  |
+| `practice[7].options[1]` | お茶(ちゃ)をください。 | ocha = tea. | ocha = teh. |
+| `practice[7].options[2]` | お水(みず)をください。 | omizu = water. | omizu = air. |
+| `practice[7].options[3]` | お皿(さら)をください。 | osara = a plate. | osara = pinggan. |
+| `practice[7].rule` |  | Listen to the word after お. | Dengar perkataan selepas お. |
+| `practice[8]` | すみません、これに豚肉(ぶたにく)は入(はい)っていますか。 | はいって has a small っ: ha-i-t-te. Point at the dish as you ask. | はいって ada っ kecil: ha-i-t-te. Tunjuk hidangan itu ketika bertanya. |
+| `practice[8].focus[1]` | 入(はい)って |  |  |
+| `talk.task` |  | You are at a noodle shop with a friend. Order two dishes, ask about one thing you do not eat, then ask for the bill. | Anda di kedai mi bersama kawan. Pesan dua hidangan, tanya tentang satu bahan yang anda tidak makan, kemudian minta bil. |
+| `talk.phrases[1]` | 二人(ふたり)です。 |  |  |
+| `talk.phrases[2]` | …は入(はい)っていますか。 |  |  |
+| `talk.phrases[3]` | …を二(ふた)つお願(ねが)いします。 |  |  |
+| `talk.phrases[4]` | お会計(かいけい)をお願(ねが)いします。 |  |  |
+| `talk.models[1]` | 二人(ふたり)です。すみません、うどんのスープにお酒(さけ)は入(はい)っていますか。……じゃあ、うどんを二(ふた)つお願(ねが)いします。……お会計(かいけい)をお願(ねが)いします。 |  |  |
+| `talk.models[2]` | すみません、私(わたし)は肉(にく)を食(た)べません。この天(てん)ぷらに肉(にく)は入(はい)っていますか。……じゃあ、これとお茶(ちゃ)をください。 |  |  |
+
+## first steps: primer/ja/07-ja-shop
+
+| Key | 日本語 | English | Bahasa Melayu |
+|---|---|---|---|
+| `title` | 買い物 | Shopping | Membeli-belah |
+| `summary` | ほしい物、サイズ、色を聞き、店員に返事をします。 | Ask for things, sizes and colours, and say yes or no to the shop staff. | Meminta barang, saiz dan warna, serta menjawab jurujual. |
+| `goal` |  | You can ask if a shop has something, ask for another size or colour, and buy it or politely say no. | Anda boleh bertanya sama ada kedai mempunyai sesuatu, meminta saiz atau warna lain, dan membelinya atau menolak dengan sopan. |
+| `phrases[1]` | 傘(かさ)はありますか。 | Do you have umbrellas? | Ada payung? |
+| `phrases[2]` | これをください。 | I'll take this. | Saya ambil yang ini. |
+| `phrases[3]` | 見(み)ているだけです。 | I'm just looking. | Saya hanya melihat-lihat. |
+| `phrases[4]` | もっと大(おお)きいのはありますか。 | Do you have a bigger one? | Ada yang lebih besar? |
+| `phrases[4].note` |  | の means "one": 大(おお)きいの = a big one, 赤(あか)いの = a red one. | の bermaksud "yang": 大(おお)きいの = yang besar, 赤(あか)いの = yang merah. |
+| `phrases[5]` | ほかの色(いろ)はありますか。 | Do you have other colours? | Ada warna lain? |
+| `phrases[6]` | 着(き)てみてもいいですか。 | May I try it on? | Boleh saya cuba? |
+| `phrases[6].note` |  | 着(き)る is for tops and suits. For shoes and trousers say はいてみてもいいですか. | 着(き)る untuk baju dan sut. Untuk kasut dan seluar, sebut はいてみてもいいですか. |
+| `phrases[7]` | ちょっと小(ちい)さいです。 | It's a little small. | Kecil sedikit. |
+| `phrases[8]` | ちょっと高(たか)いです。 | It's a little expensive. | Mahal sedikit. |
+| `phrases[9]` | 袋(ふくろ)はいりますか。 | Do you need a bag? | Perlukan beg? |
+| `phrases[9].note` |  | Shop staff ask this. Answer お願(ねが)いします or いりません. | Jurujual bertanya begini. Jawab お願(ねが)いします atau いりません. |
+| `phrases[10]` | いりません。 | I don't need it. | Tidak perlu. |
+| `phrases[11]` | 考(かんが)えます。 | I'll think about it. | Saya fikirkan dahulu. |
+| `phrases[11].note` |  | A polite way to leave without buying. | Cara sopan untuk pergi tanpa membeli. |
+| `patterns[1]` | もっと___のはありますか。 | もっと + adjective + の = a more … one. The adjective comes before の, not after as in Malay. | もっと + kata sifat + の = yang lebih …. Kata sifat datang sebelum の, bukan selepasnya. |
+| `patterns[1].examples[1]` | もっと大(おお)きいのはありますか。 |  |  |
+| `patterns[1].examples[2]` | もっと安(やす)いのはありますか。 |  |  |
+| `patterns[1].examples[3]` | もっと軽(かる)いのはありますか。 |  |  |
+| `patterns[2]` | この___をください。 | この + noun = this …; その = that (near you); あの = that over there. この never stands alone: use これ. | この + kata nama = … ini; その = … itu (dekat anda); あの = … di sana. この tidak berdiri sendiri: guna これ. |
+| `patterns[2].examples[1]` | このシャツをください。 |  |  |
+| `patterns[2].examples[2]` | この傘(かさ)をください。 |  |  |
+| `patterns[2].examples[3]` | この赤(あか)いかばんをください。 |  |  |
+| `dialogue.title` |  | In a clothes shop. | Di kedai pakaian. |
+| `dialogue.lines[1]` | いらっしゃいませ。何(なに)かお探(さが)しですか。 | Welcome. Are you looking for something? | Selamat datang. Sedang mencari apa-apa? |
+| `dialogue.lines[2]` | この青(あお)いシャツのLサイズはありますか。 | Do you have this blue shirt in L? | Baju biru ini ada saiz L? |
+| `dialogue.lines[3]` | はい、こちらです。 | Yes, here you are. | Ada, ini dia. |
+| `dialogue.lines[4]` | 着(き)てみてもいいですか。 | May I try it on? | Boleh saya cuba? |
+| `dialogue.lines[5]` | どうぞ。……いかがですか。 | Please. … How is it? | Silakan. … Bagaimana? |
+| `dialogue.lines[6]` | ちょうどいいです。これをください。 | It's just right. I'll take it. | Muat elok. Saya ambil yang ini. |
+| `dialogue.lines[7]` | 袋(ふくろ)はいりますか。 | Do you need a bag? | Perlukan beg? |
+| `dialogue.lines[8]` | いいえ、大丈夫(だいじょうぶ)です。 | No, thank you. | Tidak, terima kasih. |
+| `practice[1]` | もっと大(おお)きい___はありますか。 | Adjective + の = the … one. | Kata sifat + の = yang …. |
+| `practice[1].options[1]` | の | Right: の stands for the thing: a bigger one. | Betul: の menggantikan benda itu: yang lebih besar. |
+| `practice[1].options[2]` | を | を cannot follow an adjective. | を tidak boleh mengikut kata sifat. |
+| `practice[1].options[3]` | は | There is already a は. You need "one". | Sudah ada は. Anda perlukan "yang". |
+| `practice[2]` | ___シャツをください。 | この + noun; これ alone. | この + kata nama; これ sahaja. |
+| `practice[2].options[1]` | この | Right: この + noun. | Betul: この + kata nama. |
+| `practice[2].options[2]` | これ | これ stands alone: これをください. | これ berdiri sendiri: これをください. |
+| `practice[2].options[3]` | ここ | ここ means "here". | ここ bermaksud "di sini". |
+| `practice[3]` | A：袋(ふくろ)はいりますか。　B：___。 | No, thank you: いいえ、大丈夫(だいじょうぶ)です. Yes: はい、お願(ねが)いします. | Tidak: いいえ、大丈夫(だいじょうぶ)です. Ya: はい、お願(ねが)いします. |
+| `practice[3].options[1]` | いいえ、大丈夫(だいじょうぶ)です | Right: a polite "no, thank you". | Betul: "tidak, terima kasih" yang sopan. |
+| `practice[3].options[2]` | はい、いいです | はい、いいです is confusing: yes or no? Avoid it. | はい、いいです mengelirukan: ya atau tidak? Elakkan. |
+| `practice[3].options[3]` | いいえ、ありません | This means "there isn't one". | Ini bermaksud "tiada". |
+| `practice[3].cue` |  | You have your own bag. | Anda ada beg sendiri. |
+| `practice[4]` | この靴(くつ)、___もいいですか。 | Upper body 着(き)る, below the waist はく, hats かぶる. | Bahagian atas 着(き)る, bawah pinggang はく, topi かぶる. |
+| `practice[4].options[1]` | はいてみて | Right: はく is for shoes, socks, trousers and skirts. | Betul: はく untuk kasut, stoking, seluar dan skirt. |
+| `practice[4].options[2]` | 着(き)てみて | 着(き)る is for shirts, coats and suits. | 着(き)る untuk baju, kot dan sut. |
+| `practice[4].options[3]` | 食(た)べてみて | That means "try eating". | Itu bermaksud "cuba makan". |
+| `practice[4].cue` |  | You want to try on shoes. | Anda mahu mencuba kasut. |
+| `practice[5]` | もっと 安(やす)い の は ありますか。 | もっと = more. It comes before the adjective. | もっと = lebih. Datang sebelum kata sifat. |
+| `practice[5].distractors[1]` | です |  |  |
+| `practice[6]` | この 赤(あか)い かばん を ください。 | この, then the colour, then the thing. Malay is the other way round: beg merah ini. | この, kemudian warna, kemudian benda. Bahasa Melayu terbalik: beg merah ini. |
+| `practice[6].distractors[1]` | これ |  |  |
+| `practice[7].options[1]` | 高(たか)いです。 | takai = expensive. | takai = mahal. |
+| `practice[7].options[2]` | 安(やす)いです。 | yasui = cheap. | yasui = murah. |
+| `practice[7].options[3]` | 小(ちい)さいです。 | chiisai = small. | chiisai = kecil. |
+| `practice[7].rule` |  | Price or size? | Harga atau saiz? |
+| `practice[8]` | すみません、もっと小(ちい)さいのはありますか。 | もっと: stop for a beat at っ. ちいさい starts with a long "chii". | もっと: berhenti serentak pada っ. ちいさい bermula dengan "chii" yang panjang. |
+| `practice[8].focus[1]` | もっと |  |  |
+| `talk.task` |  | You want a bag. Ask if they have it in another colour and a cheaper one. Then buy it, or say you will think about it. | Anda mahu sebuah beg. Tanya sama ada ada warna lain dan yang lebih murah. Kemudian beli, atau sebut anda akan fikirkan dahulu. |
+| `talk.phrases[1]` | …はありますか。 |  |  |
+| `talk.phrases[2]` | もっと…のはありますか。 |  |  |
+| `talk.phrases[3]` | これをください。 |  |  |
+| `talk.phrases[4]` | 考(かんが)えます。 |  |  |
+| `talk.models[1]` | すみません、このかばんの黒(くろ)いのはありますか。……ちょっと高(たか)いです。もっと安(やす)いのはありますか。……じゃあ、これをください。 |  |  |
+| `talk.models[2]` | すみません、もっと大(おお)きいのはありますか。……そうですか。すみません、考(かんが)えます。ありがとうございます。 |  |  |
+
+## first steps: primer/ja/08-ja-around
+
+| Key | 日本語 | English | Bahasa Melayu |
+|---|---|---|---|
+| `title` | 移動する | Getting around | Bergerak ke sana sini |
+| `summary` | 場所を聞き、電車に乗り、簡単な道案内を聞きます。 | Find a place, take the train, and follow simple directions. | Mencari tempat, menaiki tren dan mengikut arahan mudah. |
+| `goal` |  | You can ask where something is, check that you are on the right train, and follow simple directions. | Anda boleh bertanya lokasi sesuatu, memastikan anda menaiki tren yang betul, dan mengikut arahan mudah. |
+| `phrases[1]` | 駅(えき)はどこですか。 | Where is the station? | Stesen di mana? |
+| `phrases[2]` | トイレはどこですか。 | Where is the toilet? | Tandas di mana? |
+| `phrases[3]` | 東京駅(とうきょうえき)に行(い)きたいです。 | I want to go to Tokyo Station. | Saya mahu ke Stesen Tokyo. |
+| `phrases[4]` | この電車(でんしゃ)は新宿(しんじゅく)に行(い)きますか。 | Does this train go to Shinjuku? | Tren ini pergi ke Shinjuku? |
+| `phrases[5]` | 何番線(なんばんせん)ですか。 | Which platform is it? | Platform nombor berapa? |
+| `phrases[6]` | まっすぐ行(い)ってください。 | Go straight. | Jalan terus. |
+| `phrases[7]` | 右(みぎ)に曲(ま)がってください。 | Turn right. | Belok kanan. |
+| `phrases[7].note` |  | Left is 左(ひだり): 左(ひだり)に曲(ま)がってください. | Kiri ialah 左(ひだり): 左(ひだり)に曲(ま)がってください. |
+| `phrases[8]` | 次(つぎ)の駅(えき)で降(お)ります。 | I get off at the next station. | Saya turun di stesen seterusnya. |
+| `phrases[8].note` |  | You ride with に and get off at a station with で: 電車(でんしゃ)に乗(の)ります, 次(つぎ)の駅(えき)で降(お)ります. | Naik guna に, turun di stesen guna で: 電車(でんしゃ)に乗(の)ります, 次(つぎ)の駅(えき)で降(お)ります. |
+| `phrases[9]` | 歩(ある)いて何分(なんぷん)ですか。 | How many minutes on foot? | Berapa minit berjalan kaki? |
+| `phrases[10]` | ここまでお願(ねが)いします。 | To here, please. (showing a map to a taxi driver) | Tolong ke sini. (menunjukkan peta kepada pemandu teksi) |
+| `phrases[11]` | 道(みち)に迷(まよ)いました。 | I'm lost. | Saya sesat. |
+| `patterns[1]` | ___はどこですか。 | Place + はどこですか. The question word stays where the answer goes: 駅(えき)はあそこです. | Tempat + はどこですか. Kata tanya kekal di tempat jawapan: 駅(えき)はあそこです. |
+| `patterns[1].examples[1]` | 駅(えき)はどこですか。 |  |  |
+| `patterns[1].examples[2]` | 出口(でぐち)はどこですか。 |  |  |
+| `patterns[1].examples[3]` | エレベーターはどこですか。 |  |  |
+| `patterns[2]` | 駅(えき)は___です。 | Landmark + の + position. Again the reverse of Malay: "di sebelah bank" = 銀行(ぎんこう)の隣(となり). | Mercu tanda + の + kedudukan. Terbalik daripada bahasa Melayu: "di sebelah bank" = 銀行(ぎんこう)の隣(となり). |
+| `patterns[2].examples[1]` | 駅(えき)は銀行(ぎんこう)の隣(となり)です。 |  |  |
+| `patterns[2].examples[2]` | 駅(えき)は銀行(ぎんこう)の前(まえ)です。 |  |  |
+| `patterns[2].examples[3]` | 駅(えき)は銀行(ぎんこう)の後(うし)ろです。 |  |  |
+| `dialogue.title` |  | On the street near a big station. | Di jalan berdekatan stesen besar. |
+| `dialogue.lines[1]` | すみません。東口(ひがしぐち)はどこですか。 | Excuse me. Where is the east exit? | Tumpang tanya. Pintu timur di mana? |
+| `dialogue.lines[2]` | 東口(ひがしぐち)ですか。まっすぐ行(い)って、右(みぎ)に曲(ま)がってください。 | The east exit? Go straight and turn right. | Pintu timur? Jalan terus, kemudian belok kanan. |
+| `dialogue.lines[3]` | まっすぐ行(い)って、右(みぎ)ですね。 | Straight, then right. | Terus, kemudian kanan, ya. |
+| `dialogue.lines[4]` | はい。銀行(ぎんこう)の隣(となり)です。 | Yes. It's next to the bank. | Ya. Di sebelah bank. |
+| `dialogue.lines[5]` | 歩(ある)いて何分(なんぷん)ですか。 | How many minutes on foot? | Berapa minit berjalan kaki? |
+| `dialogue.lines[6]` | 五分(ごふん)ぐらいです。 | About five minutes. | Kira-kira lima minit. |
+| `dialogue.lines[7]` | ありがとうございます。 | Thank you. | Terima kasih. |
+| `practice[1]` | 次(つぎ)の駅(えき)___降(お)ります。 | Action at a place + で. | Perbuatan di sesuatu tempat + で. |
+| `practice[1].options[1]` | で | Right: getting off happens at the station: で. | Betul: turun berlaku di stesen: で. |
+| `practice[1].options[2]` | へ | へ is for a direction you go to. | へ untuk arah yang dituju. |
+| `practice[1].options[3]` | が | が would make the station get off. | が menjadikan stesen itu yang turun. |
+| `practice[2]` | 電車(でんしゃ)___乗(の)ります。 | 電車(でんしゃ)に乗(の)る, but 電車(でんしゃ)で行(い)く. | 電車(でんしゃ)に乗(の)る, tetapi 電車(でんしゃ)で行(い)く. |
+| `practice[2].options[1]` | に | Right: 乗(の)る takes に. | Betul: 乗(の)る guna に. |
+| `practice[2].options[2]` | を | English and Malay "ride the train" / "naik tren" has no particle, but Japanese needs に. | Dalam bahasa Melayu "naik tren" tiada partikel, tetapi bahasa Jepun perlukan に. |
+| `practice[2].options[3]` | で | 電車(でんしゃ)で行(い)きます is right, but 乗(の)る needs に. | 電車(でんしゃ)で行(い)きます betul, tetapi 乗(の)る perlukan に. |
+| `practice[3]` | 銀行(ぎんこう)は駅(えき)の___です。 | Place + の + 隣(となり), 前(まえ), 後(うし)ろ. | Tempat + の + 隣(となり), 前(まえ), 後(うし)ろ. |
+| `practice[3].options[1]` | 隣(となり) | Right: 駅(えき)の隣(となり) = next to the station. | Betul: 駅(えき)の隣(となり) = di sebelah stesen. |
+| `practice[3].options[2]` | 近(ちか)い | 近(ちか)い is an adjective: 駅(えき)から近(ちか)いです. | 近(ちか)い ialah kata sifat: 駅(えき)から近(ちか)いです. |
+| `practice[3].options[3]` | まっすぐ | まっすぐ = straight on. It is a direction, not a position. | まっすぐ = terus. Ini arah, bukan kedudukan. |
+| `practice[4]` | 京都(きょうと)に行(い)き___。 | Want to do: 行(い)きたい, 食(た)べたい, 見(み)たい. | Mahu melakukan: 行(い)きたい, 食(た)べたい, 見(み)たい. |
+| `practice[4].options[1]` | たいです | Right: ます form + たいです = want to. | Betul: bentuk ます + たいです = mahu. |
+| `practice[4].options[2]` | ほしいです | ほしい is for things: 傘(かさ)がほしいです. | ほしい untuk benda: 傘(かさ)がほしいです. |
+| `practice[4].options[3]` | ください | ください follows the て form: 行(い)ってください. | ください mengikut bentuk て: 行(い)ってください. |
+| `practice[4].cue` |  | You want to go to Kyoto. | Anda mahu ke Kyoto. |
+| `practice[5]` | 右(みぎ) に 曲(ま)がって ください。 | Direction + に + 曲(ま)がる. | Arah + に + 曲(ま)がる. |
+| `practice[5].distractors[1]` | で |  |  |
+| `practice[6]` | この 電車(でんしゃ) は 新宿(しんじゅく) に 行(い)きますか。 | この + thing + は, then the place + に. | この + benda + は, kemudian tempat + に. |
+| `practice[6].distractors[1]` | を |  |  |
+| `practice[7].options[1]` | 右(みぎ)に曲(ま)がってください。 | migi = right. | migi = kanan. |
+| `practice[7].options[2]` | 左(ひだり)に曲(ま)がってください。 | hidari = left. | hidari = kiri. |
+| `practice[7].options[3]` | まっすぐ行(い)ってください。 | massugu = straight. | massugu = terus. |
+| `practice[7].rule` |  | みぎ, ひだり or まっすぐ? | みぎ, ひだり atau まっすぐ? |
+| `practice[8]` | すみません、切符売(きっぷう)り場(ば)はどこですか。 | きっぷ: a short stop at っ. Say it in one breath: kip-pu-u-ri-ba. | きっぷ: berhenti seketika pada っ. Sebut dalam satu nafas: kip-pu-u-ri-ba. |
+| `practice[8].focus[1]` | 切符売(きっぷう)り場(ば) |  |  |
+| `talk.task` |  | You are at a station and want to go to a museum. Ask which train to take, which platform, and how long it takes. | Anda di stesen dan mahu ke muzium. Tanya tren mana, platform mana dan berapa lama. |
+| `talk.phrases[1]` | …に行(い)きたいです。 |  |  |
+| `talk.phrases[2]` | 何番線(なんばんせん)ですか。 |  |  |
+| `talk.phrases[3]` | …何分(なんぷん)ですか。 |  |  |
+| `talk.models[1]` | すみません、上野(うえの)に行(い)きたいです。何番線(なんばんせん)ですか。……二番線(にばんせん)ですね。何分(なんぷん)ぐらいですか。ありがとうございます。 |  |  |
+| `talk.models[2]` | すみません、この電車(でんしゃ)は上野(うえの)に行(い)きますか。……そうですか。美術館(びじゅつかん)は駅(えき)から歩(ある)いて何分(なんぷん)ですか。 |  |  |
+
+## first steps: primer/ja/09-ja-work
+
+| Key | 日本語 | English | Bahasa Melayu |
+|---|---|---|---|
+| `title` | 職場で | At work | Di tempat kerja |
+| `summary` | 同僚に頼んだり、許可をもらったり、今していることを言ったりします。 | Ask colleagues to do things, ask permission, and say what you are doing. | Meminta rakan sekerja melakukan sesuatu, meminta izin dan menyebut apa yang sedang anda lakukan. |
+| `goal` |  | You can ask for something politely at work, ask permission, and say what you are doing now and what is finished. | Anda boleh meminta sesuatu dengan sopan di tempat kerja, meminta izin, dan menyebut apa yang sedang dilakukan dan apa yang sudah siap. |
+| `phrases[1]` | 今(いま)、いいですか。 | Do you have a moment? | Ada masa sekejap? |
+| `phrases[1].note` |  | Ask this before you start talking to a busy person. | Tanya begini sebelum bercakap dengan orang yang sibuk. |
+| `phrases[2]` | これをコピーしてください。 | Please copy this. | Tolong buat salinan ini. |
+| `phrases[3]` | 手伝(てつだ)いましょうか。 | Shall I help? | Boleh saya bantu? |
+| `phrases[4]` | ここに座(すわ)ってもいいですか。 | May I sit here? | Boleh saya duduk di sini? |
+| `phrases[5]` | はい、どうぞ。 | Yes, please do. | Ya, silakan. |
+| `phrases[6]` | 今(いま)、会議中(かいぎちゅう)です。 | (Someone) is in a meeting now. | Sedang bermesyuarat sekarang. |
+| `phrases[7]` | 今(いま)、書(か)いています。 | I'm writing it now. | Saya sedang menulisnya. |
+| `phrases[8]` | もう終(お)わりました。 | It's finished already. | Sudah siap. |
+| `phrases[9]` | まだです。 | Not yet. | Belum. |
+| `phrases[10]` | 少々(しょうしょう)お待(ま)ちください。 | Please wait a moment. (to clients) | Sila tunggu sebentar. (kepada pelanggan) |
+| `phrases[10].note` |  | To a colleague, ちょっと待(ま)ってください is enough. | Kepada rakan sekerja, ちょっと待(ま)ってください sudah memadai. |
+| `phrases[11]` | 承知(しょうち)しました。 | Certainly. (to your boss or a client) | Baik. (kepada ketua atau pelanggan) |
+| `phrases[11].note` |  | わかりました is fine with colleagues. 了解(りょうかい)です can sound too casual to a boss. | わかりました sesuai dengan rakan sekerja. 了解(りょうかい)です boleh kedengaran terlalu santai kepada ketua. |
+| `phrases[12]` | 遅(おく)れてすみません。 | Sorry I'm late. | Maaf saya lambat. |
+| `patterns[1]` | ___てもいいですか。 | て form + もいいですか = "may I …?". Answer はい、どうぞ, or すみません、ちょっと… for no. | Bentuk て + もいいですか = "boleh saya …?". Jawab はい、どうぞ, atau すみません、ちょっと… untuk tidak. |
+| `patterns[1].examples[1]` | 座(すわ)ってもいいですか。 |  |  |
+| `patterns[1].examples[2]` | 帰(かえ)ってもいいですか。 |  |  |
+| `patterns[1].examples[3]` | 使(つか)ってもいいですか。 |  |  |
+| `patterns[2]` | 今(いま)、___ています。 | て form + います = doing it now, like "sedang". For finished work use ました. | Bentuk て + います = sedang melakukannya. Untuk kerja yang sudah siap guna ました. |
+| `patterns[2].examples[1]` | 今(いま)、書(か)いています。 |  |  |
+| `patterns[2].examples[2]` | 今(いま)、調(しら)べています。 |  |  |
+| `patterns[2].examples[3]` | 今(いま)、待(ま)っています。 |  |  |
+| `dialogue.title` |  | In the office, before a meeting. | Di pejabat, sebelum mesyuarat. |
+| `dialogue.lines[1]` | リーさん、今(いま)、いいですか。 | Lee, do you have a moment? | Lee, ada masa sekejap? |
+| `dialogue.lines[2]` | はい、何(なん)でしょうか。 | Yes, what is it? | Ya, ada apa? |
+| `dialogue.lines[3]` | 会議(かいぎ)の資料(しりょう)はもうできましたか。 | Are the meeting papers ready? | Bahan mesyuarat sudah siap? |
+| `dialogue.lines[4]` | すみません、まだです。今(いま)、作(つく)っています。三時(さんじ)までに送(おく)ります。 | Sorry, not yet. I'm making them now. I'll send them by three. | Maaf, belum. Saya sedang menyediakannya. Saya hantar sebelum pukul tiga. |
+| `dialogue.lines[5]` | わかりました。手伝(てつだ)いましょうか。 | OK. Shall I help? | Baik. Boleh saya bantu? |
+| `dialogue.lines[6]` | ありがとうございます。じゃあ、これをコピーしてください。 | Thank you. Then please copy this. | Terima kasih. Kalau begitu, tolong buat salinan ini. |
+| `practice[1]` | ここに座(すわ)っ___か。 | Permission: て + もいいですか. | Izin: て + もいいですか. |
+| `practice[1].options[1]` | てもいいです | Right: may I …? | Betul: boleh saya …? |
+| `practice[1].options[2]` | てください | This asks the other person to sit. | Ini meminta orang lain duduk. |
+| `practice[1].options[3]` | ています | This asks "are you sitting?". | Ini bertanya "adakah anda sedang duduk?". |
+| `practice[1].cue` |  | You want to sit down. | Anda mahu duduk. |
+| `practice[2]` | A：もう終(お)わりましたか。　B：いいえ、___です。 | もう…ました = already. まだです = not yet. | もう…ました = sudah. まだです = belum. |
+| `practice[2].options[1]` | まだ | Right: まだです = not yet. | Betul: まだです = belum. |
+| `practice[2].options[2]` | もう | もう means "already". | もう bermaksud "sudah". |
+| `practice[2].options[3]` | ない | Say まだです, not ないです. | Sebut まだです, bukan ないです. |
+| `practice[3]` | ___。 | To a boss: 承知(しょうち)しました. To colleagues: わかりました. | Kepada ketua: 承知(しょうち)しました. Kepada rakan sekerja: わかりました. |
+| `practice[3].options[1]` | 承知(しょうち)しました | Right: polite for a boss or client. | Betul: sopan untuk ketua atau pelanggan. |
+| `practice[3].options[2]` | うん、いいよ | This is for friends and family. | Ini untuk kawan dan keluarga. |
+| `practice[3].options[3]` | 大丈夫(だいじょうぶ)です | It can sound like "no need". | Boleh kedengaran seperti "tidak perlu". |
+| `practice[3].cue` |  | Your manager asks you to send a file today. | Pengurus meminta anda menghantar fail hari ini. |
+| `practice[4]` | 今(いま)、レポートを書(か)い___。 | Now, in progress: ています. | Sekarang, sedang berlangsung: ています. |
+| `practice[4].options[1]` | ています | Right: in progress now. | Betul: sedang berlangsung. |
+| `practice[4].options[2]` | ました | ました means you finished writing. | ました bermaksud anda sudah selesai menulis. |
+| `practice[4].options[3]` | てください | This asks someone else to write. | Ini meminta orang lain menulis. |
+| `practice[5]` | 三時(さんじ) までに 送(おく)ります。 | までに = by a deadline. まで = until, all the way to that time. | までに = sebelum/selewat-lewatnya. まで = hingga, sepanjang masa itu. |
+| `practice[5].distractors[1]` | まで |  |  |
+| `practice[6]` | この 部屋(へや) を 使(つか)っても いいですか。 | Thing + を + て form + もいいですか. | Benda + を + bentuk て + もいいですか. |
+| `practice[6].distractors[1]` | です |  |  |
+| `practice[7].options[1]` | もう送(おく)りました。 | okurimashita = sent. | okurimashita = sudah dihantar. |
+| `practice[7].options[2]` | 今(いま)、送(おく)っています。 | okutte imasu = sending now. | okutte imasu = sedang dihantar. |
+| `practice[7].options[3]` | あとで送(おく)ります。 | okurimasu = will send. | okurimasu = akan dihantar. |
+| `practice[7].rule` |  | Listen for もう, 今(いま) or あとで, and the ending. | Dengar もう, 今(いま) atau あとで, dan hujung kata. |
+| `practice[8]` | すみません、今(いま)、いいですか。 | いい is long. Drop your voice a little at すみません, then pause. | いい dipanjangkan. Rendahkan sedikit suara pada すみません, kemudian berhenti seketika. |
+| `practice[8].focus[1]` | いいですか |  |  |
+| `talk.task` |  | You want to use the meeting room and you need a colleague to print something. Ask both politely, and say what you are working on. | Anda mahu menggunakan bilik mesyuarat dan memerlukan rakan sekerja mencetak sesuatu. Minta kedua-duanya dengan sopan dan sebut apa yang sedang anda lakukan. |
+| `talk.phrases[1]` | 今(いま)、いいですか。 |  |  |
+| `talk.phrases[2]` | …てもいいですか。 |  |  |
+| `talk.phrases[3]` | …てください。 |  |  |
+| `talk.phrases[4]` | 今(いま)、…ています。 |  |  |
+| `talk.models[1]` | すみません、今(いま)、いいですか。会議室(かいぎしつ)を使(つか)ってもいいですか。……ありがとうございます。それから、これを印刷(いんさつ)してください。今(いま)、資料(しりょう)を作(つく)っています。 |  |  |
+| `talk.models[2]` | 森(もり)さん、すみません。二時(にじ)から会議室(かいぎしつ)を使(つか)ってもいいですか。それから、この資料(しりょう)を五枚(ごまい)コピーしてください。お願(ねが)いします。 |  |  |
+
+## first steps: primer/ja/10-ja-health
+
+| Key | 日本語 | English | Bahasa Melayu |
+|---|---|---|---|
+| `title` | 体調が悪いとき | Feeling unwell | Kurang sihat |
+| `summary` | 痛いところを言い、会社を休む連絡をして、薬の飲み方を聞きます。 | Say what hurts, call in sick, and understand how to take medicine. | Menyebut bahagian yang sakit, memberitahu tidak dapat bekerja dan memahami cara makan ubat. |
+| `goal` |  | You can say what is wrong and since when, ask for time off, and follow simple instructions about medicine. | Anda boleh menyebut masalah anda dan sejak bila, meminta cuti, dan mengikut arahan mudah tentang ubat. |
+| `phrases[1]` | 頭(あたま)が痛(いた)いです。 | I have a headache. | Saya sakit kepala. |
+| `phrases[2]` | 熱(ねつ)があります。 | I have a fever. | Saya demam. |
+| `phrases[3]` | 気分(きぶん)が悪(わる)いです。 | I feel sick. | Saya rasa tidak sihat. |
+| `phrases[4]` | 昨日(きのう)からです。 | Since yesterday. | Sejak semalam. |
+| `phrases[5]` | 今日(きょう)、休(やす)んでもいいですか。 | May I take today off? | Boleh saya bercuti hari ini? |
+| `phrases[6]` | 病院(びょういん)に行(い)きます。 | I'm going to the hospital. | Saya pergi ke hospital. |
+| `phrases[6].note` |  | Japanese people say 病院(びょういん) for a small clinic too. | Orang Jepun menyebut 病院(びょういん) untuk klinik kecil juga. |
+| `phrases[7]` | アレルギーがあります。 | I have an allergy. | Saya ada alahan. |
+| `phrases[8]` | 一日(いちにち)三回(さんかい)、飲(の)んでください。 | Take it three times a day. | Ambil tiga kali sehari. |
+| `phrases[8].note` |  | You "drink" medicine in Japanese, even tablets: 薬(くすり)を飲(の)みます. | Dalam bahasa Jepun ubat "diminum", termasuk pil: 薬(くすり)を飲(の)みます. |
+| `phrases[9]` | 食後(しょくご)に飲(の)んでください。 | Take it after meals. | Ambil ubat ini selepas makan. |
+| `phrases[9].note` |  | 食前(しょくぜん) = before meals, 食後(しょくご) = after meals. Look for these words on the bag. | 食前(しょくぜん) = sebelum makan, 食後(しょくご) = selepas makan. Cari perkataan ini pada beg ubat. |
+| `phrases[10]` | お大事(だいじ)に。 | Take care. / Get well soon. | Semoga cepat sembuh. |
+| `phrases[11]` | 救急車(きゅうきゅうしゃ)を呼(よ)んでください。 | Please call an ambulance. | Tolong panggil ambulans. |
+| `phrases[11].note` |  | The number in Japan is 119. | Nombor di Jepun ialah 119. |
+| `patterns[1]` | ___が痛(いた)いです。 | Body part + が痛(いた)いです. You do not say "my": 頭(あたま)が痛(いた)いです. | Bahagian badan + が痛(いた)いです. Tidak perlu sebut "saya punya": 頭(あたま)が痛(いた)いです. |
+| `patterns[1].examples[1]` | 頭(あたま)が痛(いた)いです。 |  |  |
+| `patterns[1].examples[2]` | おなかが痛(いた)いです。 |  |  |
+| `patterns[1].examples[3]` | のどが痛(いた)いです。 |  |  |
+| `patterns[2]` | ___からです。 | から = since, from. Answer いつからですか with it. | から = sejak, dari. Gunakannya untuk menjawab いつからですか. |
+| `patterns[2].examples[1]` | 昨日(きのう)からです。 |  |  |
+| `patterns[2].examples[2]` | 今朝(けさ)からです。 |  |  |
+| `patterns[2].examples[3]` | 月曜日(げつようび)からです。 |  |  |
+| `dialogue.title` |  | At a clinic. | Di klinik. |
+| `dialogue.lines[1]` | どうしましたか。 | What's the matter? | Kenapa? |
+| `dialogue.lines[2]` | のどが痛(いた)いです。熱(ねつ)もあります。 | My throat hurts. I have a fever too. | Tekak saya sakit. Saya demam juga. |
+| `dialogue.lines[3]` | いつからですか。 | Since when? | Sejak bila? |
+| `dialogue.lines[4]` | 昨日(きのう)からです。 | Since yesterday. | Sejak semalam. |
+| `dialogue.lines[5]` | 薬(くすり)のアレルギーはありますか。 | Do you have any drug allergies? | Ada alahan ubat? |
+| `dialogue.lines[6]` | いいえ、ありません。 | No, I don't. | Tidak ada. |
+| `dialogue.lines[7]` | この薬(くすり)を一日(いちにち)三回(さんかい)、食後(しょくご)に飲(の)んでください。 | Take this medicine three times a day, after meals. | Ambil ubat ini tiga kali sehari, selepas makan. |
+| `dialogue.lines[8]` | 三回(さんかい)、食後(しょくご)ですね。わかりました。 | Three times, after meals. I see. | Tiga kali, selepas makan. Faham. |
+| `dialogue.lines[9]` | お大事(だいじ)に。 | Take care. | Semoga cepat sembuh. |
+| `practice[1]` | おなか___痛(いた)いです。 | Part of the body + が + 痛(いた)いです. | Bahagian badan + が + 痛(いた)いです. |
+| `practice[1].options[1]` | が | Right: が marks the part that hurts. | Betul: が menandakan bahagian yang sakit. |
+| `practice[1].options[2]` | を | 痛(いた)い is an adjective, so it takes が, not を. | 痛(いた)い ialah kata sifat, jadi guna が, bukan を. |
+| `practice[1].options[3]` | に | に does not mark what hurts. | に tidak menandakan apa yang sakit. |
+| `practice[2]` | 薬(くすり)を___ください。 | 薬(くすり)を飲(の)む = take medicine. | 薬(くすり)を飲(の)む = makan ubat. |
+| `practice[2].options[1]` | 飲(の)んで | Right: Japanese "drinks" medicine. | Betul: ubat "diminum" dalam bahasa Jepun. |
+| `practice[2].options[2]` | 食(た)べて | Malay says "makan ubat", but Japanese does not eat medicine. | Bahasa Melayu menyebut "makan ubat", tetapi bahasa Jepun tidak. |
+| `practice[2].options[3]` | 取(と)って | English "take medicine" does not become 取(と)る. | "Take medicine" tidak menjadi 取(と)る. |
+| `practice[3]` | A：いつからですか。　B：今朝(けさ)___です。 | Time + からです = since … | Masa + からです = sejak … |
+| `practice[3].options[1]` | から | Right: since this morning. | Betul: sejak pagi tadi. |
+| `practice[3].options[2]` | まで | まで = until. | まで = hingga. |
+| `practice[3].options[3]` | ごろ | ごろ = around a time. It does not mean "since". | ごろ = lebih kurang waktu. Bukan "sejak". |
+| `practice[4]` | 熱(ねつ)が___。 | 熱(ねつ), アレルギー, 予約(よやく) + があります. | 熱(ねつ), アレルギー, 予約(よやく) + があります. |
+| `practice[4].options[1]` | あります | Right: Japanese says a fever "exists". | Betul: bahasa Jepun menyebut demam itu "ada". |
+| `practice[4].options[2]` | です | 熱(ねつ)がです is not a sentence. | 熱(ねつ)がです bukan ayat. |
+| `practice[4].options[3]` | います | います is for people and animals. | います untuk orang dan haiwan. |
+| `practice[5]` | 今日(きょう) 会社(かいしゃ) を 休(やす)んでも いいですか。 | 会社(かいしゃ)を休(やす)む = take a day off work. | 会社(かいしゃ)を休(やす)む = bercuti dari kerja. |
+| `practice[5].distractors[1]` | に |  |  |
+| `practice[6]` | 一日(いちにち) に 二回(にかい) 飲(の)みます。 | Period + に + number of times. | Tempoh + に + bilangan kali. |
+| `practice[6].distractors[1]` | から |  |  |
+| `practice[7].options[1]` | 食後(しょくご)に飲(の)んでください。 | shokugo = after meals. | shokugo = selepas makan. |
+| `practice[7].options[2]` | 食前(しょくぜん)に飲(の)んでください。 | shokuzen = before meals. | shokuzen = sebelum makan. |
+| `practice[7].options[3]` | 寝(ね)る前(まえ)に飲(の)んでください。 | neru mae = before bed. | neru mae = sebelum tidur. |
+| `practice[7].rule` |  | This matters for medicine: listen twice, then repeat it back. | Ini penting untuk ubat: dengar dua kali, kemudian ulang semula. |
+| `practice[8]` | すみません、昨日(きのう)から頭(あたま)が痛(いた)いです。 | いたい has three beats: i-ta-i. Say when it started first, then what hurts. | いたい ada tiga rentak: i-ta-i. Sebut sejak bila dahulu, kemudian apa yang sakit. |
+| `practice[8].focus[1]` | 痛(いた)い |  |  |
+| `talk.task` |  | Call your manager. Say you feel unwell and since when, ask for the day off, and say you will go to a clinic. | Telefon pengurus anda. Sebut anda tidak sihat dan sejak bila, minta cuti hari ini, dan sebut anda akan ke klinik. |
+| `talk.phrases[1]` | …が痛(いた)いです。 |  |  |
+| `talk.phrases[2]` | …からです。 |  |  |
+| `talk.phrases[3]` | 休(やす)んでもいいですか。 |  |  |
+| `talk.phrases[4]` | 病院(びょういん)に行(い)きます。 |  |  |
+| `talk.models[1]` | おはようございます。リーです。すみません、昨日(きのう)から熱(ねつ)があります。今日(きょう)、休(やす)んでもいいですか。これから病院(びょういん)に行(い)きます。 |  |  |
+| `talk.models[2]` | おはようございます。アミルです。今朝(けさ)からおなかが痛(いた)いです。すみませんが、今日(きょう)は休(やす)んでもいいですか。午後(ごご)、病院(びょういん)に行(い)きます。 |  |  |
+
+## first steps: kana/ja
+
+| Key | 日本語 | English | Bahasa Melayu |
+|---|---|---|---|
+| `sets[1].title` | あ行・か行 | A and KA rows | Baris A dan KA |
+| `sets[1].chars[1]` | あ (a) |  |  |
+| `sets[1].chars[2]` | い (i) |  |  |
+| `sets[1].chars[3]` | う (u) |  |  |
+| `sets[1].chars[4]` | え (e) |  |  |
+| `sets[1].chars[5]` | お (o) |  |  |
+| `sets[1].chars[6]` | か (ka) |  |  |
+| `sets[1].chars[7]` | き (ki) |  |  |
+| `sets[1].chars[8]` | く (ku) |  |  |
+| `sets[1].chars[9]` | け (ke) |  |  |
+| `sets[1].chars[10]` | こ (ko) |  |  |
+| `sets[1].words[1]` | あお (ao) | blue | biru |
+| `sets[1].words[2]` | いえ (ie) | house | rumah |
+| `sets[1].words[3]` | かお (kao) | face | muka |
+| `sets[1].words[4]` | えき (eki) | station | stesen |
+| `sets[1].words[5]` | いけ (ike) | pond | kolam |
+| `sets[1].words[6]` | あき (aki) | autumn | musim luruh |
+| `sets[1].words[7]` | こえ (koe) | voice | suara |
+| `sets[1].words[8]` | うえ (ue) | above, top | atas |
+| `sets[1].words[9]` | いか (ika) | squid | sotong |
+| `sets[1].words[10]` | きく (kiku) | to listen | mendengar |
+| `sets[1].look[1]` | あお |  |  |
+| `sets[1].look[2]` | いこ |  |  |
+| `sets[1].look[3]` | きけ |  |  |
+| `sets[1].note` |  | Japanese has five vowels, close to Malay a, i, u, e (as in "esok" said clearly) and o. Every kana is one beat. | Bahasa Jepun ada lima vokal, hampir sama dengan a, i, u, e taling dan o dalam bahasa Melayu. Setiap kana satu rentak. |
+| `sets[2].title` | さ行・た行 | SA and TA rows | Baris SA dan TA |
+| `sets[2].chars[1]` | さ (sa) |  |  |
+| `sets[2].chars[2]` | し (shi) |  |  |
+| `sets[2].chars[3]` | す (su) |  |  |
+| `sets[2].chars[4]` | せ (se) |  |  |
+| `sets[2].chars[5]` | そ (so) |  |  |
+| `sets[2].chars[6]` | た (ta) |  |  |
+| `sets[2].chars[7]` | ち (chi) |  |  |
+| `sets[2].chars[8]` | つ (tsu) |  |  |
+| `sets[2].chars[9]` | て (te) |  |  |
+| `sets[2].chars[10]` | と (to) |  |  |
+| `sets[2].words[1]` | あさ (asa) | morning | pagi |
+| `sets[2].words[2]` | すし (sushi) | sushi | sushi |
+| `sets[2].words[3]` | くち (kuchi) | mouth | mulut |
+| `sets[2].words[4]` | いす (isu) | chair | kerusi |
+| `sets[2].words[5]` | つき (tsuki) | moon | bulan |
+| `sets[2].words[6]` | しお (shio) | salt | garam |
+| `sets[2].words[7]` | とけい (tokei) | clock, watch | jam |
+| `sets[2].words[8]` | せかい (sekai) | world | dunia |
+| `sets[2].words[9]` | かさ (kasa) | umbrella | payung |
+| `sets[2].words[10]` | ちかてつ (chikatetsu) | subway | kereta api bawah tanah |
+| `sets[2].words[11]` | あした (ashita) | tomorrow | esok |
+| `sets[2].words[12]` | そと (soto) | outside | luar |
+| `sets[2].look[1]` | さち |  |  |
+| `sets[2].look[2]` | さき |  |  |
+| `sets[2].look[3]` | しつ |  |  |
+| `sets[2].look[4]` | たこ |  |  |
+| `sets[2].note` |  | Three odd ones: し is shi, ち is chi and つ is tsu. For つ, start with "t" and slide into "su". | Tiga yang ganjil: し ialah shi, ち ialah chi dan つ ialah tsu. Untuk つ, mulakan dengan "t" dan terus ke "su". |
+| `sets[3].title` | な行・は行 | NA and HA rows | Baris NA dan HA |
+| `sets[3].chars[1]` | な (na) |  |  |
+| `sets[3].chars[2]` | に (ni) |  |  |
+| `sets[3].chars[3]` | ぬ (nu) |  |  |
+| `sets[3].chars[4]` | ね (ne) |  |  |
+| `sets[3].chars[5]` | の (no) |  |  |
+| `sets[3].chars[6]` | は (ha) |  |  |
+| `sets[3].chars[7]` | ひ (hi) |  |  |
+| `sets[3].chars[8]` | ふ (fu) |  |  |
+| `sets[3].chars[9]` | へ (he) |  |  |
+| `sets[3].chars[10]` | ほ (ho) |  |  |
+| `sets[3].words[1]` | ねこ (neko) | cat | kucing |
+| `sets[3].words[2]` | いぬ (inu) | dog | anjing |
+| `sets[3].words[3]` | はな (hana) | flower | bunga |
+| `sets[3].words[4]` | ひと (hito) | person | orang |
+| `sets[3].words[5]` | ふね (fune) | ship | kapal |
+| `sets[3].words[6]` | さかな (sakana) | fish | ikan |
+| `sets[3].words[7]` | にく (niku) | meat | daging |
+| `sets[3].words[8]` | ほし (hoshi) | star | bintang |
+| `sets[3].words[9]` | なつ (natsu) | summer | musim panas |
+| `sets[3].words[10]` | はし (hashi) | chopsticks | penyepit |
+| `sets[3].words[11]` | はこ (hako) | box | kotak |
+| `sets[3].words[12]` | ほね (hone) | bone | tulang |
+| `sets[3].look[1]` | ぬね |  |  |
+| `sets[3].look[2]` | はほ |  |  |
+| `sets[3].look[3]` | にこ |  |  |
+| `sets[3].look[4]` | へく |  |  |
+| `sets[3].note` |  | ふ is a soft "fu": blow gently, without touching your lip with your teeth. | ふ ialah "fu" yang lembut: tiup perlahan, gigi tidak menyentuh bibir. |
+| `sets[4].title` | ま行・や行・ら行・わ行・ん | MA, YA, RA, WA rows and N | Baris MA, YA, RA, WA dan N |
+| `sets[4].chars[1]` | ま (ma) |  |  |
+| `sets[4].chars[2]` | み (mi) |  |  |
+| `sets[4].chars[3]` | む (mu) |  |  |
+| `sets[4].chars[4]` | め (me) |  |  |
+| `sets[4].chars[5]` | も (mo) |  |  |
+| `sets[4].chars[6]` | や (ya) |  |  |
+| `sets[4].chars[7]` | ゆ (yu) |  |  |
+| `sets[4].chars[8]` | よ (yo) |  |  |
+| `sets[4].chars[9]` | ら (ra) |  |  |
+| `sets[4].chars[10]` | り (ri) |  |  |
+| `sets[4].chars[11]` | る (ru) |  |  |
+| `sets[4].chars[12]` | れ (re) |  |  |
+| `sets[4].chars[13]` | ろ (ro) |  |  |
+| `sets[4].chars[14]` | わ (wa) |  |  |
+| `sets[4].chars[15]` | を (o) |  |  |
+| `sets[4].chars[16]` | ん (n) |  |  |
+| `sets[4].words[1]` | やま (yama) | mountain | gunung |
+| `sets[4].words[2]` | みみ (mimi) | ear | telinga |
+| `sets[4].words[3]` | あめ (ame) | rain | hujan |
+| `sets[4].words[4]` | よる (yoru) | night | malam |
+| `sets[4].words[5]` | ゆき (yuki) | snow | salji |
+| `sets[4].words[6]` | わたし (watashi) | I | saya |
+| `sets[4].words[7]` | くるま (kuruma) | car | kereta |
+| `sets[4].words[8]` | さくら (sakura) | cherry blossom | bunga sakura |
+| `sets[4].words[9]` | にほん (nihon) | Japan | Jepun |
+| `sets[4].words[10]` | とり (tori) | bird | burung |
+| `sets[4].words[11]` | ほん (hon) | book | buku |
+| `sets[4].words[12]` | むし (mushi) | insect | serangga |
+| `sets[4].words[13]` | もしもし (moshimoshi) | hello (phone) | helo (telefon) |
+| `sets[4].words[14]` | れきし (rekishi) | history | sejarah |
+| `sets[4].look[1]` | ぬめ |  |  |
+| `sets[4].look[2]` | ねれわ |  |  |
+| `sets[4].look[3]` | るろ |  |  |
+| `sets[4].look[4]` | まほ |  |  |
+| `sets[4].look[5]` | らちろ |  |  |
+| `sets[4].note` |  | The R row is one quick tap of the tongue, between r and l. を is said "o" and only marks the object of a verb. | Baris R ialah satu ketukan lidah yang pantas, antara r dengan l. を disebut "o" dan hanya menandakan objek. |
+| `sets[5].title` | 濁音・半濁音 | Two dots and a circle | Dua titik dan bulatan |
+| `sets[5].chars[1]` | が (ga) |  |  |
+| `sets[5].chars[2]` | ぎ (gi) |  |  |
+| `sets[5].chars[3]` | ぐ (gu) |  |  |
+| `sets[5].chars[4]` | げ (ge) |  |  |
+| `sets[5].chars[5]` | ご (go) |  |  |
+| `sets[5].chars[6]` | ざ (za) |  |  |
+| `sets[5].chars[7]` | じ (ji) |  |  |
+| `sets[5].chars[8]` | ず (zu) |  |  |
+| `sets[5].chars[9]` | ぜ (ze) |  |  |
+| `sets[5].chars[10]` | ぞ (zo) |  |  |
+| `sets[5].chars[11]` | だ (da) |  |  |
+| `sets[5].chars[12]` | ぢ (ji) |  |  |
+| `sets[5].chars[13]` | づ (zu) |  |  |
+| `sets[5].chars[14]` | で (de) |  |  |
+| `sets[5].chars[15]` | ど (do) |  |  |
+| `sets[5].chars[16]` | ば (ba) |  |  |
+| `sets[5].chars[17]` | び (bi) |  |  |
+| `sets[5].chars[18]` | ぶ (bu) |  |  |
+| `sets[5].chars[19]` | べ (be) |  |  |
+| `sets[5].chars[20]` | ぼ (bo) |  |  |
+| `sets[5].chars[21]` | ぱ (pa) |  |  |
+| `sets[5].chars[22]` | ぴ (pi) |  |  |
+| `sets[5].chars[23]` | ぷ (pu) |  |  |
+| `sets[5].chars[24]` | ぺ (pe) |  |  |
+| `sets[5].chars[25]` | ぽ (po) |  |  |
+| `sets[5].words[1]` | みず (mizu) | water | air |
+| `sets[5].words[2]` | かぞく (kazoku) | family | keluarga |
+| `sets[5].words[3]` | たまご (tamago) | egg | telur |
+| `sets[5].words[4]` | くだもの (kudamono) | fruit | buah-buahan |
+| `sets[5].words[5]` | ごはん (gohan) | rice, meal | nasi, makanan |
+| `sets[5].words[6]` | てがみ (tegami) | letter | surat |
+| `sets[5].words[7]` | かぎ (kagi) | key | kunci |
+| `sets[5].words[8]` | どこ (doko) | where | di mana |
+| `sets[5].words[9]` | えんぴつ (enpitsu) | pencil | pensel |
+| `sets[5].words[10]` | でんわ (denwa) | telephone | telefon |
+| `sets[5].words[11]` | でぐち (deguchi) | exit | pintu keluar |
+| `sets[5].words[12]` | ぶた (buta) | pig | babi |
+| `sets[5].words[13]` | さんぽ (sanpo) | a walk | bersiar-siar |
+| `sets[5].words[14]` | かぜ (kaze) | wind, a cold | angin, selesema |
+| `sets[5].look[1]` | ばぱ |  |  |
+| `sets[5].look[2]` | びぴ |  |  |
+| `sets[5].look[3]` | ぶぷ |  |  |
+| `sets[5].look[4]` | べぺ |  |  |
+| `sets[5].look[5]` | ぼぽ |  |  |
+| `sets[5].look[6]` | さざ |  |  |
+| `sets[5].look[7]` | かが |  |  |
+| `sets[5].note` |  | Two dots add voice: か ka, が ga. A circle makes は into ぱ pa. ぢ and づ are rare: use じ and ず. | Dua titik menambah suara: か ka, が ga. Bulatan menjadikan は sebagai ぱ pa. ぢ dan づ jarang: guna じ dan ず. |
+| `sets[6].title` | 小さい「ゃゅょっ」と長音 | Small kana and long vowels | Kana kecil dan vokal panjang |
+| `sets[6].chars[1]` | きゃ (kya) |  |  |
+| `sets[6].chars[2]` | きゅ (kyu) |  |  |
+| `sets[6].chars[3]` | きょ (kyo) |  |  |
+| `sets[6].chars[4]` | しゃ (sha) |  |  |
+| `sets[6].chars[5]` | しゅ (shu) |  |  |
+| `sets[6].chars[6]` | しょ (sho) |  |  |
+| `sets[6].chars[7]` | ちゃ (cha) |  |  |
+| `sets[6].chars[8]` | ちゅ (chu) |  |  |
+| `sets[6].chars[9]` | ちょ (cho) |  |  |
+| `sets[6].chars[10]` | にゃ (nya) |  |  |
+| `sets[6].chars[11]` | にゅ (nyu) |  |  |
+| `sets[6].chars[12]` | にょ (nyo) |  |  |
+| `sets[6].chars[13]` | ひゃ (hya) |  |  |
+| `sets[6].chars[14]` | ひゅ (hyu) |  |  |
+| `sets[6].chars[15]` | ひょ (hyo) |  |  |
+| `sets[6].chars[16]` | みゃ (mya) |  |  |
+| `sets[6].chars[17]` | みゅ (myu) |  |  |
+| `sets[6].chars[18]` | みょ (myo) |  |  |
+| `sets[6].chars[19]` | りゃ (rya) |  |  |
+| `sets[6].chars[20]` | りゅ (ryu) |  |  |
+| `sets[6].chars[21]` | りょ (ryo) |  |  |
+| `sets[6].chars[22]` | ぎゃ (gya) |  |  |
+| `sets[6].chars[23]` | ぎゅ (gyu) |  |  |
+| `sets[6].chars[24]` | ぎょ (gyo) |  |  |
+| `sets[6].chars[25]` | じゃ (ja) |  |  |
+| `sets[6].chars[26]` | じゅ (ju) |  |  |
+| `sets[6].chars[27]` | じょ (jo) |  |  |
+| `sets[6].chars[28]` | びゃ (bya) |  |  |
+| `sets[6].chars[29]` | びゅ (byu) |  |  |
+| `sets[6].chars[30]` | びょ (byo) |  |  |
+| `sets[6].chars[31]` | ぴゃ (pya) |  |  |
+| `sets[6].chars[32]` | ぴゅ (pyu) |  |  |
+| `sets[6].chars[33]` | ぴょ (pyo) |  |  |
+| `sets[6].chars[34]` | っ ((stop)) |  |  |
+| `sets[6].words[1]` | おちゃ (ocha) | tea | teh |
+| `sets[6].words[2]` | きって (kitte) | stamp | setem |
+| `sets[6].words[3]` | がっこう (gakkō) | school | sekolah |
+| `sets[6].words[4]` | びょういん (byōin) | hospital, clinic | hospital, klinik |
+| `sets[6].words[5]` | おかあさん (okāsan) | mother | ibu |
+| `sets[6].words[6]` | おとうさん (otōsan) | father | bapa |
+| `sets[6].words[7]` | とうきょう (tōkyō) | Tokyo | Tokyo |
+| `sets[6].words[8]` | きょう (kyō) | today | hari ini |
+| `sets[6].words[9]` | しゃしん (shashin) | photo | gambar |
+| `sets[6].words[10]` | りょこう (ryokō) | trip | perjalanan |
+| `sets[6].words[11]` | ざっし (zasshi) | magazine | majalah |
+| `sets[6].words[12]` | でんしゃ (densha) | train | tren |
+| `sets[6].words[13]` | じゅう (jū) | ten | sepuluh |
+| `sets[6].words[14]` | ぎゅうにゅう (gyūnyū) | milk | susu lembu |
+| `sets[6].look[1]` | ゃや |  |  |
+| `sets[6].look[2]` | ゅゆ |  |  |
+| `sets[6].look[3]` | ょよ |  |  |
+| `sets[6].look[4]` | っつ |  |  |
+| `sets[6].note` |  | Size matters. きや is two beats, きゃ is one. Small っ is a silent beat: きて "come", きって "stamp". Long vowels are two beats: おばさん "aunt", おばあさん "grandmother". | Saiz penting. きや dua rentak, きゃ satu. っ kecil ialah satu rentak senyap: きて "datang", きって "setem". Vokal panjang dua rentak: おばさん "mak cik", おばあさん "nenek". |
+| `sets[7].title` | ア行・カ行・サ行 | A, KA and SA rows | Baris A, KA dan SA |
+| `sets[7].chars[1]` | ア (a) |  |  |
+| `sets[7].chars[2]` | イ (i) |  |  |
+| `sets[7].chars[3]` | ウ (u) |  |  |
+| `sets[7].chars[4]` | エ (e) |  |  |
+| `sets[7].chars[5]` | オ (o) |  |  |
+| `sets[7].chars[6]` | カ (ka) |  |  |
+| `sets[7].chars[7]` | キ (ki) |  |  |
+| `sets[7].chars[8]` | ク (ku) |  |  |
+| `sets[7].chars[9]` | ケ (ke) |  |  |
+| `sets[7].chars[10]` | コ (ko) |  |  |
+| `sets[7].chars[11]` | サ (sa) |  |  |
+| `sets[7].chars[12]` | シ (shi) |  |  |
+| `sets[7].chars[13]` | ス (su) |  |  |
+| `sets[7].chars[14]` | セ (se) |  |  |
+| `sets[7].chars[15]` | ソ (so) |  |  |
+| `sets[7].chars[16]` | ー ((long)) |  |  |
+| `sets[7].words[1]` | ケーキ (kēki) | cake | kek |
+| `sets[7].words[2]` | アイス (aisu) | ice cream | aiskrim |
+| `sets[7].words[3]` | スキー (sukī) | skiing | ski |
+| `sets[7].words[4]` | ソース (sōsu) | sauce | sos |
+| `sets[7].words[5]` | ココア (kokoa) | cocoa | koko |
+| `sets[7].words[6]` | コース (kōsu) | course | kursus, set hidangan |
+| `sets[7].words[7]` | サーカス (sākasu) | circus | sarkas |
+| `sets[7].words[8]` | スイカ (suika) | watermelon | tembikai |
+| `sets[7].look[1]` | シツ |  |  |
+| `sets[7].look[2]` | ソン |  |  |
+| `sets[7].look[3]` | クケ |  |  |
+| `sets[7].look[4]` | ウワ |  |  |
+| `sets[7].look[5]` | コユ |  |  |
+| `sets[7].note` |  | Katakana is for loanwords, foreign names (yours too) and menus. ー makes the vowel before it long. | Katakana untuk kata pinjaman, nama asing (termasuk nama anda) dan menu. ー memanjangkan vokal sebelumnya. |
+| `sets[8].title` | タ行・ナ行・ハ行 | TA, NA and HA rows | Baris TA, NA dan HA |
+| `sets[8].chars[1]` | タ (ta) |  |  |
+| `sets[8].chars[2]` | チ (chi) |  |  |
+| `sets[8].chars[3]` | ツ (tsu) |  |  |
+| `sets[8].chars[4]` | テ (te) |  |  |
+| `sets[8].chars[5]` | ト (to) |  |  |
+| `sets[8].chars[6]` | ナ (na) |  |  |
+| `sets[8].chars[7]` | ニ (ni) |  |  |
+| `sets[8].chars[8]` | ヌ (nu) |  |  |
+| `sets[8].chars[9]` | ネ (ne) |  |  |
+| `sets[8].chars[10]` | ノ (no) |  |  |
+| `sets[8].chars[11]` | ハ (ha) |  |  |
+| `sets[8].chars[12]` | ヒ (hi) |  |  |
+| `sets[8].chars[13]` | フ (fu) |  |  |
+| `sets[8].chars[14]` | ヘ (he) |  |  |
+| `sets[8].chars[15]` | ホ (ho) |  |  |
+| `sets[8].words[1]` | テスト (tesuto) | test | ujian |
+| `sets[8].words[2]` | タクシー (takushī) | taxi | teksi |
+| `sets[8].words[3]` | ノート (nōto) | notebook | buku nota |
+| `sets[8].words[4]` | ネクタイ (nekutai) | necktie | tali leher |
+| `sets[8].words[5]` | コーヒー (kōhī) | coffee | kopi |
+| `sets[8].words[6]` | スカーフ (sukāfu) | scarf | selendang |
+| `sets[8].words[7]` | ナイフ (naifu) | knife | pisau |
+| `sets[8].words[8]` | スーツ (sūtsu) | suit | sut |
+| `sets[8].words[9]` | コート (kōto) | coat | kot |
+| `sets[8].words[10]` | セーター (sētā) | sweater | baju sejuk |
+| `sets[8].words[11]` | ハート (hāto) | heart | hati (bentuk) |
+| `sets[8].words[12]` | シーツ (shītsu) | bed sheet | cadar |
+| `sets[8].look[1]` | シツ |  |  |
+| `sets[8].look[2]` | タクケ |  |  |
+| `sets[8].look[3]` | ヌスフ |  |  |
+| `sets[8].look[4]` | チテ |  |  |
+| `sets[8].look[5]` | ノソ |  |  |
+| `sets[8].note` |  | The hard pair: シ (shi) has its strokes stacked at the left, ツ (tsu) has them in a line at the top. | Pasangan sukar: シ (shi) garisannya bersusun di kiri, ツ (tsu) garisannya sebaris di atas. |
+| `sets[9].title` | マ行・ヤ行・ラ行・ワ・ン | MA, YA, RA, WA rows and N | Baris MA, YA, RA, WA dan N |
+| `sets[9].chars[1]` | マ (ma) |  |  |
+| `sets[9].chars[2]` | ミ (mi) |  |  |
+| `sets[9].chars[3]` | ム (mu) |  |  |
+| `sets[9].chars[4]` | メ (me) |  |  |
+| `sets[9].chars[5]` | モ (mo) |  |  |
+| `sets[9].chars[6]` | ヤ (ya) |  |  |
+| `sets[9].chars[7]` | ユ (yu) |  |  |
+| `sets[9].chars[8]` | ヨ (yo) |  |  |
+| `sets[9].chars[9]` | ラ (ra) |  |  |
+| `sets[9].chars[10]` | リ (ri) |  |  |
+| `sets[9].chars[11]` | ル (ru) |  |  |
+| `sets[9].chars[12]` | レ (re) |  |  |
+| `sets[9].chars[13]` | ロ (ro) |  |  |
+| `sets[9].chars[14]` | ワ (wa) |  |  |
+| `sets[9].chars[15]` | ン (n) |  |  |
+| `sets[9].words[1]` | マスク (masuku) | mask | pelitup muka |
+| `sets[9].words[2]` | メール (mēru) | email | e-mel |
+| `sets[9].words[3]` | ホテル (hoteru) | hotel | hotel |
+| `sets[9].words[4]` | レストラン (resutoran) | restaurant | restoran |
+| `sets[9].words[5]` | カメラ (kamera) | camera | kamera |
+| `sets[9].words[6]` | ミルク (miruku) | milk | susu |
+| `sets[9].words[7]` | トイレ (toire) | toilet | tandas |
+| `sets[9].words[8]` | タオル (taoru) | towel | tuala |
+| `sets[9].words[9]` | マレーシア (marēshia) | Malaysia | Malaysia |
+| `sets[9].words[10]` | ラーメン (rāmen) | ramen | ramen |
+| `sets[9].words[11]` | カレー (karē) | curry | kari |
+| `sets[9].words[12]` | エアコン (eakon) | air conditioner | penyaman udara |
+| `sets[9].look[1]` | ソン |  |  |
+| `sets[9].look[2]` | マム |  |  |
+| `sets[9].look[3]` | ユコ |  |  |
+| `sets[9].look[4]` | ラフ |  |  |
+| `sets[9].look[5]` | ルレ |  |  |
+| `sets[9].look[6]` | メノ |  |  |
+| `sets[9].look[7]` | ワウ |  |  |
+| `sets[9].note` |  | ン (n) goes up from the left, ソ (so) comes down from the top. | ン (n) naik dari kiri, ソ (so) turun dari atas. |
+| `sets[10].title` | 濁音・半濁音 | Two dots and a circle | Dua titik dan bulatan |
+| `sets[10].chars[1]` | ガ (ga) |  |  |
+| `sets[10].chars[2]` | ギ (gi) |  |  |
+| `sets[10].chars[3]` | グ (gu) |  |  |
+| `sets[10].chars[4]` | ゲ (ge) |  |  |
+| `sets[10].chars[5]` | ゴ (go) |  |  |
+| `sets[10].chars[6]` | ザ (za) |  |  |
+| `sets[10].chars[7]` | ジ (ji) |  |  |
+| `sets[10].chars[8]` | ズ (zu) |  |  |
+| `sets[10].chars[9]` | ゼ (ze) |  |  |
+| `sets[10].chars[10]` | ゾ (zo) |  |  |
+| `sets[10].chars[11]` | ダ (da) |  |  |
+| `sets[10].chars[12]` | デ (de) |  |  |
+| `sets[10].chars[13]` | ド (do) |  |  |
+| `sets[10].chars[14]` | バ (ba) |  |  |
+| `sets[10].chars[15]` | ビ (bi) |  |  |
+| `sets[10].chars[16]` | ブ (bu) |  |  |
+| `sets[10].chars[17]` | ベ (be) |  |  |
+| `sets[10].chars[18]` | ボ (bo) |  |  |
+| `sets[10].chars[19]` | パ (pa) |  |  |
+| `sets[10].chars[20]` | ピ (pi) |  |  |
+| `sets[10].chars[21]` | プ (pu) |  |  |
+| `sets[10].chars[22]` | ペ (pe) |  |  |
+| `sets[10].chars[23]` | ポ (po) |  |  |
+| `sets[10].words[1]` | バス (basu) | bus | bas |
+| `sets[10].words[2]` | テレビ (terebi) | television | televisyen |
+| `sets[10].words[3]` | パン (pan) | bread | roti |
+| `sets[10].words[4]` | ドア (doa) | door | pintu |
+| `sets[10].words[5]` | ビル (biru) | office building | bangunan pejabat |
+| `sets[10].words[6]` | デパート (depāto) | department store | gedung beli-belah |
+| `sets[10].words[7]` | ズボン (zubon) | trousers | seluar |
+| `sets[10].words[8]` | スーパー (sūpā) | supermarket | pasar raya |
+| `sets[10].words[9]` | サイズ (saizu) | size | saiz |
+| `sets[10].words[10]` | ボールペン (bōrupen) | ballpoint pen | pen mata bola |
+| `sets[10].words[11]` | パソコン (pasokon) | computer | komputer |
+| `sets[10].words[12]` | アルバイト (arubaito) | part-time job | kerja sambilan |
+| `sets[10].look[1]` | バパ |  |  |
+| `sets[10].look[2]` | ビピ |  |  |
+| `sets[10].look[3]` | ブプ |  |  |
+| `sets[10].look[4]` | ベペ |  |  |
+| `sets[10].look[5]` | ボポ |  |  |
+| `sets[10].look[6]` | ジヅ |  |  |
+| `sets[10].look[7]` | グゲ |  |  |
+| `sets[10].note` |  | Many loanwords are shortened: パソコン is "personal computer", デパート is "department store". | Banyak kata pinjaman dipendekkan: パソコン ialah "personal computer", デパート ialah "department store". |
+| `sets[11].title` | 小さいカタカナと新しい音 | Small kana and new sounds | Kana kecil dan bunyi baharu |
+| `sets[11].chars[1]` | キャ (kya) |  |  |
+| `sets[11].chars[2]` | シャ (sha) |  |  |
+| `sets[11].chars[3]` | シュ (shu) |  |  |
+| `sets[11].chars[4]` | ショ (sho) |  |  |
+| `sets[11].chars[5]` | チャ (cha) |  |  |
+| `sets[11].chars[6]` | チュ (chu) |  |  |
+| `sets[11].chars[7]` | チョ (cho) |  |  |
+| `sets[11].chars[8]` | ジャ (ja) |  |  |
+| `sets[11].chars[9]` | ジュ (ju) |  |  |
+| `sets[11].chars[10]` | ジョ (jo) |  |  |
+| `sets[11].chars[11]` | ニュ (nyu) |  |  |
+| `sets[11].chars[12]` | シェ (she) |  |  |
+| `sets[11].chars[13]` | チェ (che) |  |  |
+| `sets[11].chars[14]` | ジェ (je) |  |  |
+| `sets[11].chars[15]` | ティ (ti) |  |  |
+| `sets[11].chars[16]` | ディ (di) |  |  |
+| `sets[11].chars[17]` | ファ (fa) |  |  |
+| `sets[11].chars[18]` | フィ (fi) |  |  |
+| `sets[11].chars[19]` | フェ (fe) |  |  |
+| `sets[11].chars[20]` | フォ (fo) |  |  |
+| `sets[11].chars[21]` | ウィ (wi) |  |  |
+| `sets[11].chars[22]` | ウェ (we) |  |  |
+| `sets[11].chars[23]` | ッ ((stop)) |  |  |
+| `sets[11].words[1]` | シャツ (shatsu) | shirt | kemeja |
+| `sets[11].words[2]` | ニュース (nyūsu) | news | berita |
+| `sets[11].words[3]` | メニュー (menyū) | menu | menu |
+| `sets[11].words[4]` | コップ (koppu) | glass, cup | gelas |
+| `sets[11].words[5]` | ベッド (beddo) | bed | katil |
+| `sets[11].words[6]` | チケット (chiketto) | ticket | tiket |
+| `sets[11].words[7]` | ジュース (jūsu) | juice | jus |
+| `sets[11].words[8]` | シャワー (shawā) | shower | pancuran mandi |
+| `sets[11].words[9]` | パーティー (pātī) | party | parti |
+| `sets[11].words[10]` | ファイル (fairu) | file | fail |
+| `sets[11].words[11]` | フォーク (fōku) | fork | garpu |
+| `sets[11].words[12]` | チェック (chekku) | check | semakan |
+| `sets[11].words[13]` | カフェ (kafe) | café | kafe |
+| `sets[11].words[14]` | ミーティング (mītingu) | meeting | mesyuarat |
+| `sets[11].words[15]` | キャンセル (kyanseru) | cancellation | pembatalan |
+| `sets[11].look[1]` | シツ |  |  |
+| `sets[11].look[2]` | シュショ |  |  |
+| `sets[11].look[3]` | チュチョ |  |  |
+| `sets[11].look[4]` | ファフォ |  |  |
+| `sets[11].look[5]` | ティディ |  |  |
+| `sets[11].note` |  | Write your own name in katakana: Lee is リー, Amir is アミル, Priya is プリヤ, Tan is タン. | Tulis nama anda dalam katakana: Lee ialah リー, Amir ialah アミル, Priya ialah プリヤ, Tan ialah タン. |
+| `sets[12].title` | 数字 | Numbers | Nombor |
+| `sets[12].chars[1]` | 一 (いち・ひと) | one | satu |
+| `sets[12].chars[2]` | 二 (に・ふた) | two | dua |
+| `sets[12].chars[3]` | 三 (さん・みっ) | three | tiga |
+| `sets[12].chars[4]` | 四 (よん・し・よ) | four | empat |
+| `sets[12].chars[5]` | 五 (ご) | five | lima |
+| `sets[12].chars[6]` | 六 (ろく・ろっ) | six | enam |
+| `sets[12].chars[7]` | 七 (なな・しち) | seven | tujuh |
+| `sets[12].chars[8]` | 八 (はち・はっ) | eight | lapan |
+| `sets[12].chars[9]` | 九 (きゅう・く) | nine | sembilan |
+| `sets[12].chars[10]` | 十 (じゅう) | ten | sepuluh |
+| `sets[12].words[1]` | 一つ (ひとつ) | one (thing) | satu (benda) |
+| `sets[12].words[2]` | 二つ (ふたつ) | two (things) | dua (benda) |
+| `sets[12].words[3]` | 三つ (みっつ) | three (things) | tiga (benda) |
+| `sets[12].words[4]` | 四時 (よじ) | four o'clock | pukul empat |
+| `sets[12].words[5]` | 五分 (ごふん) | five minutes | lima minit |
+| `sets[12].words[6]` | 六月 (ろくがつ) | June | Jun |
+| `sets[12].words[7]` | 七時 (しちじ) | seven o'clock | pukul tujuh |
+| `sets[12].words[8]` | 八日 (ようか) | the 8th | 8 hari bulan |
+| `sets[12].words[9]` | 九時 (くじ) | nine o'clock | pukul sembilan |
+| `sets[12].words[10]` | 十分 (じゅっぷん) | ten minutes | sepuluh minit |
+| `sets[12].note` |  | A kanji carries a meaning, and its reading changes with the word: 一 is いち alone, but ひと in 一つ(ひとつ). Learn the word, not a list of readings. | Kanji membawa maksud, dan bacaannya berubah mengikut perkataan: 一 ialah いち sahaja, tetapi ひと dalam 一つ(ひとつ). Belajar perkataannya, bukan senarai bacaan. |
+| `sets[13].title` | お金と曜日 | Money and days of the week | Wang dan hari |
+| `sets[13].chars[1]` | 百 (ひゃく) | hundred | ratus |
+| `sets[13].chars[2]` | 千 (せん) | thousand | ribu |
+| `sets[13].chars[3]` | 万 (まん) | ten thousand | puluh ribu |
+| `sets[13].chars[4]` | 円 (えん) | yen | yen |
+| `sets[13].chars[5]` | 月 (げつ・がつ) | moon, month, Monday | bulan, Isnin |
+| `sets[13].chars[6]` | 火 (か・ひ) | fire, Tuesday | api, Selasa |
+| `sets[13].chars[7]` | 水 (すい・みず) | water, Wednesday | air, Rabu |
+| `sets[13].chars[8]` | 木 (もく・き) | tree, Thursday | pokok, Khamis |
+| `sets[13].chars[9]` | 金 (きん・かね) | gold, money, Friday | emas, wang, Jumaat |
+| `sets[13].chars[10]` | 土 (ど・つち) | soil, Saturday | tanah, Sabtu |
+| `sets[13].chars[11]` | 日 (にち・ひ) | sun, day, Sunday | matahari, hari, Ahad |
+| `sets[13].words[1]` | 千円 (せんえん) | 1,000 yen | 1,000 yen |
+| `sets[13].words[2]` | 一万円 (いちまんえん) | 10,000 yen | 10,000 yen |
+| `sets[13].words[3]` | 三百円 (さんびゃくえん) | 300 yen | 300 yen |
+| `sets[13].words[4]` | 月曜日 (げつようび) | Monday | Isnin |
+| `sets[13].words[5]` | 火曜日 (かようび) | Tuesday | Selasa |
+| `sets[13].words[6]` | 水曜日 (すいようび) | Wednesday | Rabu |
+| `sets[13].words[7]` | 木曜日 (もくようび) | Thursday | Khamis |
+| `sets[13].words[8]` | 金曜日 (きんようび) | Friday | Jumaat |
+| `sets[13].words[9]` | 土曜日 (どようび) | Saturday | Sabtu |
+| `sets[13].words[10]` | 日曜日 (にちようび) | Sunday | Ahad |
+| `sets[13].words[11]` | お金 (おかね) | money | wang |
+| `sets[13].note` |  | On signs and calendars the days are one kanji: 月 火 水 木 金 土 日. | Pada papan tanda dan kalendar, hari ditulis dengan satu kanji: 月 火 水 木 金 土 日. |
+| `sets[14].title` | 時間 | Time | Masa |
+| `sets[14].chars[1]` | 年 (ねん・とし) | year | tahun |
+| `sets[14].chars[2]` | 時 (じ・とき) | time, o'clock | waktu, pukul |
+| `sets[14].chars[3]` | 分 (ふん・ぷん) | minute | minit |
+| `sets[14].chars[4]` | 半 (はん) | half | setengah |
+| `sets[14].chars[5]` | 今 (いま・こん) | now | sekarang |
+| `sets[14].chars[6]` | 前 (まえ・ぜん) | before, front | sebelum, depan |
+| `sets[14].chars[7]` | 後 (あと・ご) | after, behind | selepas, belakang |
+| `sets[14].chars[8]` | 午 (ご) | noon | tengah hari |
+| `sets[14].chars[9]` | 毎 (まい) | every | setiap |
+| `sets[14].chars[10]` | 週 (しゅう) | week | minggu |
+| `sets[14].words[1]` | 今年 (ことし) | this year | tahun ini |
+| `sets[14].words[2]` | 一時半 (いちじはん) | half past one | pukul satu setengah |
+| `sets[14].words[3]` | 午前 (ごぜん) | a.m. | pagi |
+| `sets[14].words[4]` | 午後 (ごご) | p.m. | petang |
+| `sets[14].words[5]` | 毎日 (まいにち) | every day | setiap hari |
+| `sets[14].words[6]` | 毎週 (まいしゅう) | every week | setiap minggu |
+| `sets[14].words[7]` | 今週 (こんしゅう) | this week | minggu ini |
+| `sets[14].words[8]` | 今日 (きょう) | today | hari ini |
+| `sets[14].words[9]` | 今月 (こんげつ) | this month | bulan ini |
+| `sets[14].words[10]` | 二年前 (にねんまえ) | two years ago | dua tahun lalu |
+| `sets[15].title` | 人 | People | Orang |
+| `sets[15].chars[1]` | 人 (ひと・じん・にん) | person | orang |
+| `sets[15].chars[2]` | 男 (おとこ) | man | lelaki |
+| `sets[15].chars[3]` | 女 (おんな) | woman | perempuan |
+| `sets[15].chars[4]` | 子 (こ) | child | anak |
+| `sets[15].chars[5]` | 父 (ちち・とう) | father | bapa |
+| `sets[15].chars[6]` | 母 (はは・かあ) | mother | ibu |
+| `sets[15].chars[7]` | 友 (とも) | friend | kawan |
+| `sets[15].chars[8]` | 私 (わたし) | I | saya |
+| `sets[15].chars[9]` | 名 (な・めい) | name | nama |
+| `sets[15].chars[10]` | 何 (なに・なん) | what | apa |
+| `sets[15].words[1]` | 男の人 (おとこのひと) | a man | orang lelaki |
+| `sets[15].words[2]` | 女の人 (おんなのひと) | a woman | orang perempuan |
+| `sets[15].words[3]` | 女の子 (おんなのこ) | a girl | budak perempuan |
+| `sets[15].words[4]` | 子ども (こども) | child, children | kanak-kanak |
+| `sets[15].words[5]` | お父さん (おとうさん) | father | bapa |
+| `sets[15].words[6]` | お母さん (おかあさん) | mother | ibu |
+| `sets[15].words[7]` | 友だち (ともだち) | friend | kawan |
+| `sets[15].words[8]` | 日本人 (にほんじん) | a Japanese person | orang Jepun |
+| `sets[15].words[9]` | 三人 (さんにん) | three people | tiga orang |
+| `sets[15].words[10]` | 名前 (なまえ) | name | nama |
+| `sets[15].words[11]` | 何時 (なんじ) | what time | pukul berapa |
+| `sets[15].note` |  | On toilets you will see 男 (men) and 女 (women) with no other words. | Di tandas anda akan nampak 男 (lelaki) dan 女 (perempuan) tanpa perkataan lain. |
+| `sets[16].title` | 位置と方向 | Positions and directions | Kedudukan dan arah |
+| `sets[16].chars[1]` | 上 (うえ) | up, above | atas |
+| `sets[16].chars[2]` | 下 (した) | down, below | bawah |
+| `sets[16].chars[3]` | 中 (なか・ちゅう) | inside, middle | dalam, tengah |
+| `sets[16].chars[4]` | 外 (そと・がい) | outside | luar |
+| `sets[16].chars[5]` | 左 (ひだり) | left | kiri |
+| `sets[16].chars[6]` | 右 (みぎ) | right | kanan |
+| `sets[16].chars[7]` | 東 (ひがし・とう) | east | timur |
+| `sets[16].chars[8]` | 西 (にし) | west | barat |
+| `sets[16].chars[9]` | 南 (みなみ) | south | selatan |
+| `sets[16].chars[10]` | 北 (きた) | north | utara |
+| `sets[16].words[1]` | 上手 (じょうず) | good at | mahir |
+| `sets[16].words[2]` | 地下 (ちか) | underground | bawah tanah |
+| `sets[16].words[3]` | 外国 (がいこく) | foreign country | luar negara |
+| `sets[16].words[4]` | 会議中 (かいぎちゅう) | in a meeting | sedang bermesyuarat |
+| `sets[16].words[5]` | 左手 (ひだりて) | left hand | tangan kiri |
+| `sets[16].words[6]` | 右手 (みぎて) | right hand | tangan kanan |
+| `sets[16].words[7]` | 東口 (ひがしぐち) | east exit | pintu timur |
+| `sets[16].words[8]` | 西口 (にしぐち) | west exit | pintu barat |
+| `sets[16].words[9]` | 南口 (みなみぐち) | south exit | pintu selatan |
+| `sets[16].words[10]` | 北口 (きたぐち) | north exit | pintu utara |
+| `sets[16].note` |  | Big stations name their exits by direction: 東口(ひがしぐち), 西口(にしぐち). | Stesen besar menamakan pintu keluar mengikut arah: 東口(ひがしぐち), 西口(にしぐち). |
+| `sets[17].title` | 駅・店・会社 | Station, shops and work | Stesen, kedai dan pejabat |
+| `sets[17].chars[1]` | 入 (い・はい・にゅう) | enter | masuk |
+| `sets[17].chars[2]` | 出 (で・しゅつ) | go out | keluar |
+| `sets[17].chars[3]` | 口 (くち・ぐち) | mouth, opening | mulut, pintu |
+| `sets[17].chars[4]` | 駅 (えき) | station | stesen |
+| `sets[17].chars[5]` | 車 (くるま・しゃ) | car, vehicle | kereta, kenderaan |
+| `sets[17].chars[6]` | 電 (でん) | electricity | elektrik |
+| `sets[17].chars[7]` | 店 (みせ・てん) | shop | kedai |
+| `sets[17].chars[8]` | 国 (くに・こく) | country | negara |
+| `sets[17].chars[9]` | 会 (かい・あ) | meet | berjumpa |
+| `sets[17].chars[10]` | 社 (しゃ) | company | syarikat |
+| `sets[17].chars[11]` | 道 (みち・どう) | road, way | jalan |
+| `sets[17].words[1]` | 入口 (いりぐち) | entrance | pintu masuk |
+| `sets[17].words[2]` | 出口 (でぐち) | exit | pintu keluar |
+| `sets[17].words[3]` | 東京駅 (とうきょうえき) | Tokyo Station | Stesen Tokyo |
+| `sets[17].words[4]` | 電車 (でんしゃ) | train | tren |
+| `sets[17].words[5]` | 電話 (でんわ) | telephone | telefon |
+| `sets[17].words[6]` | お店 (おみせ) | shop | kedai |
+| `sets[17].words[7]` | 店員 (てんいん) | shop staff | jurujual |
+| `sets[17].words[8]` | 会社 (かいしゃ) | company | syarikat |
+| `sets[17].words[9]` | 会社員 (かいしゃいん) | company employee | pekerja syarikat |
+| `sets[17].words[10]` | 国会 (こっかい) | parliament | parlimen |
+| `sets[17].words[11]` | 水道 (すいどう) | water supply | bekalan air |
+| `sets[17].note` |  | 入口 is the way in, 出口 is the way out. You need these two every day. | 入口 ialah pintu masuk, 出口 ialah pintu keluar. Anda perlukan kedua-duanya setiap hari. |
+| `sets[18].title` | 食べ物と買い物 | Food and shopping | Makanan dan membeli-belah |
+| `sets[18].chars[1]` | 食 (た・しょく) | eat | makan |
+| `sets[18].chars[2]` | 飲 (の) | drink | minum |
+| `sets[18].chars[3]` | 肉 (にく) | meat | daging |
+| `sets[18].chars[4]` | 魚 (さかな) | fish | ikan |
+| `sets[18].chars[5]` | 茶 (ちゃ) | tea | teh |
+| `sets[18].chars[6]` | 買 (か) | buy | beli |
+| `sets[18].chars[7]` | 大 (おお・だい) | big | besar |
+| `sets[18].chars[8]` | 小 (ちい・しょう) | small | kecil |
+| `sets[18].chars[9]` | 高 (たか・こう) | expensive, high | mahal, tinggi |
+| `sets[18].chars[10]` | 安 (やす) | cheap | murah |
+| `sets[18].chars[11]` | 新 (あたら・しん) | new | baharu |
+| `sets[18].words[1]` | 食べます (たべます) | eat | makan |
+| `sets[18].words[2]` | 飲みます (のみます) | drink | minum |
+| `sets[18].words[3]` | 牛肉 (ぎゅうにく) | beef | daging lembu |
+| `sets[18].words[4]` | 豚肉 (ぶたにく) | pork | daging babi |
+| `sets[18].words[5]` | 鶏肉 (とりにく) | chicken | daging ayam |
+| `sets[18].words[6]` | お茶 (おちゃ) | tea | teh |
+| `sets[18].words[7]` | 買い物 (かいもの) | shopping | membeli-belah |
+| `sets[18].words[8]` | 大きい (おおきい) | big | besar |
+| `sets[18].words[9]` | 小さい (ちいさい) | small | kecil |
+| `sets[18].words[10]` | 高い (たかい) | expensive, high | mahal, tinggi |
+| `sets[18].words[11]` | 安い (やすい) | cheap | murah |
+| `sets[18].words[12]` | 新しい (あたらしい) | new | baharu |
+| `sets[18].note` |  | On labels, look for 豚 (pig) and 酒 (alcohol) if you avoid them. 豚 also hides in words like 豚骨(とんこつ), pork-bone soup. | Pada label, cari 豚 (babi) dan 酒 (alkohol) jika anda mengelakkannya. 豚 juga ada dalam perkataan seperti 豚骨(とんこつ), sup tulang babi. |
+| `sets[19].title` | 動作 | Things you do | Perbuatan |
+| `sets[19].chars[1]` | 行 (い・こう) | go | pergi |
+| `sets[19].chars[2]` | 来 (き・く・らい) | come | datang |
+| `sets[19].chars[3]` | 見 (み) | see | lihat |
+| `sets[19].chars[4]` | 聞 (き) | listen, ask | dengar, tanya |
+| `sets[19].chars[5]` | 読 (よ) | read | baca |
+| `sets[19].chars[6]` | 書 (か・しょ) | write | tulis |
+| `sets[19].chars[7]` | 話 (はな・わ) | talk | cakap |
+| `sets[19].chars[8]` | 休 (やす・きゅう) | rest | rehat |
+| `sets[19].chars[9]` | 待 (ま) | wait | tunggu |
+| `sets[19].chars[10]` | 使 (つか) | use | guna |
+| `sets[19].words[1]` | 行きます (いきます) | go | pergi |
+| `sets[19].words[2]` | 来ます (きます) | come | datang |
+| `sets[19].words[3]` | 来週 (らいしゅう) | next week | minggu depan |
+| `sets[19].words[4]` | 見ます (みます) | see, watch | lihat, tonton |
+| `sets[19].words[5]` | 聞きます (ききます) | listen, ask | dengar, tanya |
+| `sets[19].words[6]` | 読みます (よみます) | read | baca |
+| `sets[19].words[7]` | 書きます (かきます) | write | tulis |
+| `sets[19].words[8]` | 話します (はなします) | talk | cakap |
+| `sets[19].words[9]` | 休みます (やすみます) | rest, take a day off | berehat, bercuti |
+| `sets[19].words[10]` | 待ちます (まちます) | wait | tunggu |
+| `sets[19].words[11]` | 使います (つかいます) | use | guna |
+| `sets[19].words[12]` | 定休日 (ていきゅうび) | regular closing day | hari cuti kedai |
+| `sets[19].note` |  | The kanji holds the meaning and the kana after it shows the form: 行きます, 行って, 行かない. | Kanji membawa maksud, dan kana selepasnya menunjukkan bentuk: 行きます, 行って, 行かない. |
+| `sets[20].title` | 病院と標識 | Health and signs | Kesihatan dan papan tanda |
+| `sets[20].chars[1]` | 病 (びょう) | illness | penyakit |
+| `sets[20].chars[2]` | 院 (いん) | institution | institusi |
+| `sets[20].chars[3]` | 薬 (くすり・やく) | medicine | ubat |
+| `sets[20].chars[4]` | 医 (い) | medical | perubatan |
+| `sets[20].chars[5]` | 者 (しゃ) | person who does | orang yang membuat |
+| `sets[20].chars[6]` | 止 (と・し) | stop | berhenti |
+| `sets[20].chars[7]` | 押 (お) | push | tolak |
+| `sets[20].chars[8]` | 引 (ひ) | pull | tarik |
+| `sets[20].chars[9]` | 開 (あ・ひら・かい) | open | buka |
+| `sets[20].chars[10]` | 閉 (し・と・へい) | close | tutup |
+| `sets[20].chars[11]` | 危 (あぶ・き) | dangerous | bahaya |
+| `sets[20].words[1]` | 病院 (びょういん) | hospital, clinic | hospital, klinik |
+| `sets[20].words[2]` | 医者 (いしゃ) | doctor | doktor |
+| `sets[20].words[3]` | 薬 (くすり) | medicine | ubat |
+| `sets[20].words[4]` | 薬局 (やっきょく) | pharmacy | farmasi |
+| `sets[20].words[5]` | 止まれ (とまれ) | stop (road sign) | berhenti (papan tanda jalan) |
+| `sets[20].words[6]` | 中止 (ちゅうし) | cancelled | dibatalkan |
+| `sets[20].words[7]` | 押す (おす) | push | tolak |
+| `sets[20].words[8]` | 引く (ひく) | pull | tarik |
+| `sets[20].words[9]` | 開く (あく) | (a door) opens | (pintu) terbuka |
+| `sets[20].words[10]` | 閉まる (しまる) | (a door) closes | (pintu) tertutup |
+| `sets[20].words[11]` | 危ない (あぶない) | dangerous | bahaya |
+| `sets[20].words[12]` | 立入禁止 (たちいりきんし) | no entry | dilarang masuk |
+| `sets[20].note` |  | 押 and 引 are on every glass door, 開 and 閉 are in every lift. | 押 dan 引 ada pada setiap pintu kaca, 開 dan 閉 ada dalam setiap lif. |
 
 # Free talk arena (en)
 

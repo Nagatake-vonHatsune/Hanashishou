@@ -1,0 +1,446 @@
+{
+  "id": "ja-help",
+  "order": 3,
+  "icon": "🙏",
+  "title": {
+    "en": "Asking for help",
+    "ja": "聞き返す・助けを求める",
+    "ms": "Meminta bantuan"
+  },
+  "summary": {
+    "en": "Ask someone to repeat, slow down or explain a word.",
+    "ja": "もう一度言ってもらったり、言葉の意味を聞いたりします。",
+    "ms": "Meminta orang mengulang, bercakap perlahan atau menerangkan perkataan."
+  },
+  "goal": {
+    "en": "You can say you do not understand, ask people to repeat or slow down, and ask what a word means.",
+    "ms": "Anda boleh menyatakan anda tidak faham, meminta orang mengulang atau bercakap perlahan, dan bertanya maksud perkataan."
+  },
+  "phrases": [
+    {
+      "text": "すみません。",
+      "gloss": {
+        "en": "Excuse me.",
+        "ms": "Maafkan saya."
+      },
+      "romaji": "Sumimasen."
+    },
+    {
+      "text": "わかりません。",
+      "gloss": {
+        "en": "I don't understand. / I don't know.",
+        "ms": "Saya tidak faham. / Saya tidak tahu."
+      },
+      "romaji": "Wakarimasen."
+    },
+    {
+      "text": "わかりました。",
+      "gloss": {
+        "en": "I understand. / Got it.",
+        "ms": "Saya faham. / Baiklah."
+      },
+      "romaji": "Wakarimashita.",
+      "note": {
+        "en": "Say わかりました only when you really understand. Japanese colleagues will act on it.",
+        "ms": "Sebut わかりました hanya apabila anda benar-benar faham. Rakan sekerja akan bertindak berdasarkannya."
+      }
+    },
+    {
+      "text": "もう{一度|いちど}お{願|ねが}いします。",
+      "gloss": {
+        "en": "Once more, please.",
+        "ms": "Tolong ulang sekali lagi."
+      },
+      "romaji": "Mō ichido onegai shimasu."
+    },
+    {
+      "text": "ゆっくり{話|はな}してください。",
+      "gloss": {
+        "en": "Please speak slowly.",
+        "ms": "Tolong cakap perlahan-lahan."
+      },
+      "romaji": "Yukkuri hanashite kudasai."
+    },
+    {
+      "text": "ここに{書|か}いてください。",
+      "gloss": {
+        "en": "Please write it here.",
+        "ms": "Tolong tulis di sini."
+      },
+      "romaji": "Koko ni kaite kudasai."
+    },
+    {
+      "text": "これは{日本語|にほんご}で{何|なん}ですか。",
+      "gloss": {
+        "en": "What is this in Japanese?",
+        "ms": "Apakah ini dalam bahasa Jepun?"
+      },
+      "romaji": "Kore wa Nihongo de nan desu ka."
+    },
+    {
+      "text": "どういう{意味|いみ}ですか。",
+      "gloss": {
+        "en": "What does it mean?",
+        "ms": "Apakah maksudnya?"
+      },
+      "romaji": "Dō iu imi desu ka."
+    },
+    {
+      "text": "{英語|えいご}でもいいですか。",
+      "gloss": {
+        "en": "Is English OK?",
+        "ms": "Boleh saya guna bahasa Inggeris?"
+      },
+      "romaji": "Eigo demo ii desu ka."
+    },
+    {
+      "text": "{手伝|てつだ}ってください。",
+      "gloss": {
+        "en": "Please help me.",
+        "ms": "Tolong bantu saya."
+      },
+      "romaji": "Tetsudatte kudasai.",
+      "note": {
+        "en": "For help with a task. In danger, shout 助(たす)けて!",
+        "ms": "Untuk bantuan dalam kerja. Jika dalam bahaya, jerit 助(たす)けて!"
+      }
+    },
+    {
+      "text": "{大丈夫|だいじょうぶ}です。",
+      "gloss": {
+        "en": "It's OK. / No, thank you.",
+        "ms": "Tidak apa-apa. / Tidak perlu, terima kasih."
+      },
+      "romaji": "Daijōbu desu.",
+      "note": {
+        "en": "Often a polite \"no, thank you\". The bag, the receipt: 大丈夫(だいじょうぶ)です means you do not need it.",
+        "ms": "Sering bermaksud \"tidak perlu\" dengan sopan. Untuk beg atau resit, 大丈夫(だいじょうぶ)です bermaksud anda tidak memerlukannya."
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "___をお{願|ねが}いします。",
+      "examples": [
+        "{英語|えいご}をお{願|ねが}いします。",
+        "{住所|じゅうしょ}をお{願|ねが}いします。",
+        "サインをお{願|ねが}いします。"
+      ],
+      "note": {
+        "en": "Thing + をお願(ねが)いします = \"…, please\". It works almost everywhere.",
+        "ms": "Benda + をお願(ねが)いします = \"Tolong beri/buat …\". Boleh digunakan hampir di mana-mana."
+      }
+    },
+    {
+      "frame": "___は{日本語|にほんご}で{何|なん}ですか。",
+      "examples": [
+        "これは{日本語|にほんご}で{何|なん}ですか。",
+        "\"parcel\"は{日本語|にほんご}で{何|なん}ですか。"
+      ],
+      "note": {
+        "en": "で = \"in\" a language. Point and say これ, or say the word you know.",
+        "ms": "で = \"dalam\" sesuatu bahasa. Tunjuk dan sebut これ, atau sebut perkataan yang anda tahu."
+      }
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "At a delivery counter. The staff member speaks fast.",
+      "ms": "Di kaunter penghantaran. Kakitangan bercakap laju."
+    },
+    "lines": [
+      {
+        "speaker": "{店員|てんいん}",
+        "text": "こちらにご{記入|きにゅう}ください。",
+        "gloss": {
+          "en": "Please fill this in.",
+          "ms": "Sila isi di sini."
+        },
+        "romaji": "Kochira ni go-kinyū kudasai."
+      },
+      {
+        "speaker": "リー",
+        "text": "すみません、わかりません。もう{一度|いちど}お{願|ねが}いします。",
+        "gloss": {
+          "en": "Sorry, I don't understand. Once more, please.",
+          "ms": "Maaf, saya tidak faham. Tolong ulang sekali lagi."
+        },
+        "romaji": "Sumimasen, wakarimasen. Mō ichido onegai shimasu."
+      },
+      {
+        "speaker": "{店員|てんいん}",
+        "text": "ここに、お{名前|なまえ}を{書|か}いてください。",
+        "gloss": {
+          "en": "Please write your name here.",
+          "ms": "Tolong tulis nama anda di sini."
+        },
+        "romaji": "Koko ni, onamae o kaite kudasai."
+      },
+      {
+        "speaker": "リー",
+        "text": "{名前|なまえ}ですね。わかりました。これは{日本語|にほんご}で{何|なん}ですか。",
+        "gloss": {
+          "en": "My name. Got it. What is this in Japanese?",
+          "ms": "Nama, ya. Faham. Apakah ini dalam bahasa Jepun?"
+        },
+        "romaji": "Namae desu ne. Wakarimashita. Kore wa Nihongo de nan desu ka."
+      },
+      {
+        "speaker": "{店員|てんいん}",
+        "text": "「{荷物|にもつ}」です。",
+        "gloss": {
+          "en": "It's \"nimotsu\" (parcel).",
+          "ms": "\"Nimotsu\" (bungkusan)."
+        },
+        "romaji": "\"Nimotsu\" desu."
+      },
+      {
+        "speaker": "リー",
+        "text": "にもつ。ありがとうございます。",
+        "gloss": {
+          "en": "Nimotsu. Thank you.",
+          "ms": "Nimotsu. Terima kasih."
+        },
+        "romaji": "Nimotsu. Arigatō gozaimasu."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "ja-help-1",
+      "type": "choose",
+      "prompt": "すみません、___お{願|ねが}いします。",
+      "options": [
+        {
+          "text": "もう{一度|いちど}",
+          "why": {
+            "en": "Right: once more.",
+            "ms": "Betul: sekali lagi."
+          }
+        },
+        {
+          "text": "{一度|いちど}も",
+          "why": {
+            "en": "一度(いちど)も goes with a negative: \"not even once\".",
+            "ms": "一度(いちど)も digunakan dengan ayat negatif: \"tidak pernah sekali pun\"."
+          }
+        },
+        {
+          "text": "もう{少|すこ}し",
+          "why": {
+            "en": "This means \"a little more\".",
+            "ms": "Ini bermaksud \"sedikit lagi\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "もう + 一度(いちど) = one more time.",
+        "ms": "もう + 一度(いちど) = sekali lagi."
+      },
+      "cue": {
+        "en": "You did not hear the announcement.",
+        "ms": "Anda tidak dengar pengumuman itu."
+      }
+    },
+    {
+      "id": "ja-help-2",
+      "type": "choose",
+      "prompt": "ゆっくり{話|はな}して___。",
+      "options": [
+        {
+          "text": "ください",
+          "why": {
+            "en": "Right: て + ください = please do.",
+            "ms": "Betul: て + ください = tolong buat."
+          }
+        },
+        {
+          "text": "です",
+          "why": {
+            "en": "です does not follow the て form.",
+            "ms": "です tidak mengikut bentuk て."
+          }
+        },
+        {
+          "text": "ありがとう",
+          "why": {
+            "en": "You are asking now, so use ください.",
+            "ms": "Anda sedang meminta, jadi guna ください."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Verb て form + ください = a polite request.",
+        "ms": "Bentuk て + ください = permintaan yang sopan."
+      }
+    },
+    {
+      "id": "ja-help-3",
+      "type": "choose",
+      "prompt": "これは{日本語|にほんご}___{何|なん}ですか。",
+      "options": [
+        {
+          "text": "で",
+          "why": {
+            "en": "Right: で = in (a language).",
+            "ms": "Betul: で = dalam (bahasa)."
+          }
+        },
+        {
+          "text": "に",
+          "why": {
+            "en": "に does not mark the language you use.",
+            "ms": "に tidak menunjukkan bahasa yang digunakan."
+          }
+        },
+        {
+          "text": "を",
+          "why": {
+            "en": "を marks the thing you act on.",
+            "ms": "を menandakan benda yang dikenakan perbuatan."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Language + で: 日本語(にほんご)で, 英語(えいご)で.",
+        "ms": "Bahasa + で: 日本語(にほんご)で, 英語(えいご)で."
+      }
+    },
+    {
+      "id": "ja-help-4",
+      "type": "choose",
+      "prompt": "A：わかりましたか。　B：___。",
+      "options": [
+        {
+          "text": "すみません、わかりません",
+          "why": {
+            "en": "Right: honest and polite.",
+            "ms": "Betul: jujur dan sopan."
+          }
+        },
+        {
+          "text": "はい、わかりました",
+          "why": {
+            "en": "This tells them you understood, so they will not explain again.",
+            "ms": "Ini memberitahu mereka anda faham, jadi mereka tidak akan menerangkan lagi."
+          }
+        },
+        {
+          "text": "いいえ、{大丈夫|だいじょうぶ}です",
+          "why": {
+            "en": "This sounds like \"No need, thank you\".",
+            "ms": "Ini kedengaran seperti \"Tidak perlu, terima kasih\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "If you did not understand, say すみません first, then わかりません.",
+        "ms": "Jika tidak faham, sebut すみません dahulu, kemudian わかりません."
+      },
+      "cue": {
+        "en": "You did not understand.",
+        "ms": "Anda tidak faham."
+      }
+    },
+    {
+      "id": "ja-help-5",
+      "type": "build",
+      "target": "ここ に {書|か}いて ください。",
+      "rule": {
+        "en": "に = the place where the writing goes.",
+        "ms": "に = tempat tulisan itu diletakkan."
+      },
+      "distractors": [
+        "を"
+      ]
+    },
+    {
+      "id": "ja-help-6",
+      "type": "build",
+      "target": "これ は どういう {意味|いみ} ですか。",
+      "rule": {
+        "en": "どういう意味(いみ) = what kind of meaning.",
+        "ms": "どういう意味(いみ) = maksud yang bagaimana."
+      },
+      "distractors": [
+        "だれ"
+      ]
+    },
+    {
+      "id": "ja-help-7",
+      "type": "listen",
+      "options": [
+        {
+          "text": "わかりました。",
+          "why": {
+            "en": "…mashita = understood.",
+            "ms": "…mashita = sudah faham."
+          }
+        },
+        {
+          "text": "わかりません。",
+          "why": {
+            "en": "…masen = do not understand.",
+            "ms": "…masen = tidak faham."
+          }
+        },
+        {
+          "text": "わかりますか。",
+          "why": {
+            "en": "…masu ka = do you understand?",
+            "ms": "…masu ka = adakah anda faham?"
+          }
+        }
+      ],
+      "rule": {
+        "en": "The ending changes the meaning: ました, ません, ますか.",
+        "ms": "Hujung kata mengubah maksud: ました, ません, ますか."
+      }
+    },
+    {
+      "id": "ja-help-8",
+      "type": "say",
+      "text": "すみません、もう{一度|いちど}ゆっくりお{願|ねが}いします。",
+      "focus": [
+        "ゆっくり"
+      ],
+      "rule": {
+        "en": "ゆっくり has a small っ: stop for one beat, yu-k-ku-ri.",
+        "ms": "ゆっくり ada っ kecil: berhenti satu rentak, yu-k-ku-ri."
+      }
+    }
+  ],
+  "talk": {
+    "task": {
+      "en": "At a city office, the officer speaks fast. Say you do not understand, ask them to repeat slowly, and ask what one word means.",
+      "ms": "Di pejabat bandar raya, pegawai bercakap laju. Nyatakan anda tidak faham, minta ulang perlahan-lahan dan tanya maksud satu perkataan."
+    },
+    "phrases": [
+      "すみません、わかりません。",
+      "もう{一度|いちど}お{願|ねが}いします。",
+      "ゆっくり{話|はな}してください。",
+      "どういう{意味|いみ}ですか。"
+    ],
+    "models": [
+      "すみません、わかりません。もう{一度|いちど}、ゆっくりお{願|ねが}いします。「{住所|じゅうしょ}」はどういう{意味|いみ}ですか。",
+      "すみません、{日本語|にほんご}は{少|すこ}しだけです。ゆっくり{話|はな}してください。ここに{書|か}いてください。ありがとうございます。"
+    ]
+  },
+  "next": [
+    {
+      "kind": "episode",
+      "pack": "home-condo",
+      "episode": "ceiling_leak"
+    },
+    {
+      "kind": "episode",
+      "pack": "daily-life",
+      "episode": "grab_pickup"
+    },
+    {
+      "kind": "focus",
+      "pack": "ja-polite",
+      "topic": "requests"
+    }
+  ]
+}

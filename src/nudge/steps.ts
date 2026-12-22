@@ -98,7 +98,7 @@ export function nextStep(root: ParentNode = document): NudgeStep | null {
       return check ? step(check, t('nudge.many_check', { btn: bare(check.textContent ?? '') })) : step(open(scope, '.quiz-options'), t('nudge.many'));
     }
     case 'listen': {
-      const play = all(scope, '[data-testid=focus-listen]')[0];
+      const play = all(scope, '[data-testid=focus-listen], [data-testid=kana-listen]')[0];
       const options = open(scope, '.quiz-options');
       return play && options ? { els: [play, options], text: t('nudge.listen', { btn: bare(play.textContent ?? '') }), chars } : null;
     }
