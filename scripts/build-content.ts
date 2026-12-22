@@ -163,7 +163,7 @@ for (const target of TARGETS) {
       const mw = `${where}/minigames.json "${id}"`;
       if (g.type === 'sentence_builder') {
         if (!g.target) err(mw, 'has no target');
-        if (!['front', 'back'].includes(g.direction)) err(mw, 'direction must be "front" or "back"');
+        if (g.direction !== undefined && g.direction !== 'front') err(mw, 'direction must be "front" (or left out): the Sentence Builder only builds front to back (Sam, 22 Dec 2026)');
       } else if (g.type === 'phrase_fit') {
         if (!Array.isArray(g.chunks) || g.chunks.length < 2) err(mw, 'needs at least two chunks');
         for (const c of g.chunks ?? []) if (!(CHUNK_ROLES as readonly string[]).includes(c.role)) err(mw, `unknown chunk role "${c.role}"`);

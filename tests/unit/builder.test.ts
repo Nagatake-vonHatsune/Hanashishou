@@ -16,8 +16,9 @@ describe('tile games: free placement', () => {
     s = place(s, 2);
     expect(s.slots).toEqual([2, 1, null]);
   });
-  it('builds from the back when asked', () => {
-    expect(place(newBuilder(3), 0, true).slots).toEqual([null, null, 0]);
+  it('always builds front to back: a tile goes in the first free slot (no backwards mode, Sam 22 Dec 2026)', () => {
+    expect(place(newBuilder(3), 0).slots).toEqual([0, null, null]);
+    expect(place(place(newBuilder(3), 0), 1).slots).toEqual([0, 1, null]);
   });
   it('on Check, sends wrong tiles back, marks their slots and counts the mistakes', () => {
     let s = newBuilder(3);

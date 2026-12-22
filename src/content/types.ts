@@ -78,7 +78,8 @@ export type Ladder = Record<'1' | '2' | '3' | '4', LadderStep>;
 
 export interface SentenceBuilderData {
   type: 'sentence_builder';
-  direction: 'front' | 'back';
+  /** Optional; the only direction is from the front (Sam, 22 Dec 2026: no backwards building). */
+  direction?: 'front';
   target: string;
   distractors?: string[];
 }
