@@ -139,7 +139,12 @@ The opener shows only when the episode starts at its first scene (not on resume 
 - Malay: standard forms in notices, emails and announcements; Malaysian, not Indonesian; no «set», «lupakan» or «fon»
   (the build checks these and the Indonesian forms listed under Malay content). Malay and Japanese openers are drafts
   for native review. Japanese openers get furigana like the stories: run `node scripts/furigana.mjs` after changing
-  one (a unit test fails when a part with kanji has no readings).
+  one (a unit test fails when a part with kanji has no readings). The same command writes the readings for everything
+  outside the scenes (Focus packs, lessons, emails, talk cards, the Level Check, the word deck, ladders, warm-ups, and the
+  Japanese quoted in English and Malay notes) to `content/targets/ja/furigana.json`; `src/app/readings.tsx` draws them
+  on every screen, so a new screen needs nothing. Correct a wrong reading in `OVERRIDES` or `COUNTERS` in the script,
+  never in the JSON. New Japanese content in a new file: add the file to `jaFiles` in `scripts/ja-texts.mjs`.
+  The readings come from a tool and were read through once by Claude; they are drafts for native review.
 - The build checks that each opener belongs to an episode, has a kind, text and a check with three or four different
   options, and warns when only some of a pack's episodes have one.
 
