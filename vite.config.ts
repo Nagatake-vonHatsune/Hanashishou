@@ -43,5 +43,6 @@ export default defineConfig({
   ],
   test: {
     include: ['tests/unit/**/*.test.ts'],
+    globalSetup: ['tests/build-content.setup.ts'],
   },
 });

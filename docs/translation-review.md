@@ -1179,6 +1179,7 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `classlesson.tip.trouble` | A round on a slip Japanese speakers often make. Ask the class why the wrong options are wrong. | 日本語話者がよく間違える点のラウンド。間違いの選択肢がなぜ違うのかをクラスに聞きます。 |  | Pusingan tentang kesilapan yang sering dibuat oleh penutur bahasa Jepun. Tanya kelas mengapa pilihan yang salah itu salah. |
 | `classlesson.tip.talk` | Pairs talk for 60 to 90 seconds using the card's questions and phrases, then listen to the model answers together. | カードの質問と表現を使ってペアで60〜90秒話し、そのあと一緒にモデル回答を聞きます。 |  | Pasangan bercakap selama 60 hingga 90 saat menggunakan soalan dan frasa pada kad, kemudian dengar jawapan model bersama-sama. |
 | `classlesson.tip.check` | Ten TOEIC-style sentence questions. Everyone writes an answer before you reveal; note what to go over next time. | TOEIC形式の文の問題10問。全員が答えを書いてから表示し、次回復習することをメモします。 |  | Sepuluh soalan ayat gaya TOEIC. Semua orang menulis jawapan sebelum anda mendedahkannya; catat apa yang perlu diulang kali seterusnya. |
+| `games.mistakes.later` | {n} cleared, coming back for a quick check (the next in {days} days) | {n}件は確認待ち（次は{days}日後） |  | {n} sudah dibetulkan, akan kembali untuk semakan ringkas (seterusnya dalam {days} hari) |
 
 ## shared
 
