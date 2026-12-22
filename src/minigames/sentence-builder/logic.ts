@@ -17,6 +17,9 @@ export function shuffle<T>(items: T[], seed: number): T[] {
   return out;
 }
 
+/** A per-showing salt for the tile shuffle (so a game shown again does not lay its tiles out the same way). */
+export const tileSalt = () => Math.floor(Math.random() * 100000);
+
 export function makeTiles(target: string, distractors: string[] = [], seed = target.length * 7919): Tile[] {
   const all = [...tiles(target), ...distractors].map((text, id) => ({ id, text }));
   return shuffle(all, seed);

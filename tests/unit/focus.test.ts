@@ -144,24 +144,33 @@ describe('Focus content (Sam, 15 Nov 2026 brief)', () => {
   });
 
   // Trouble spots for Japanese speakers (Sam, 12 Dec 2026): their own shelf on Focus home.
-  it('trouble-spot grammar packs: 45 items, 15 per band, all three item types, on the trouble shelf', () => {
+  // 45 items each, 15 per band; the variety pass (Sam, 22 Dec 2026) added items where a topic had fewer than 6.
+  it('trouble-spot grammar packs: 45 items or more, 15 to 18 per band, all three item types, on the trouble shelf', () => {
     for (const id of ['articles', 'countables', 'in-on-at', 'present-perfect']) {
       const g = read<GrammarPack>(`${id}.json`);
       expect(g.group, id).toBe('trouble');
-      expect(g.items, id).toHaveLength(45);
-      for (const b of FOCUS_BANDS) expect(g.items.filter((i) => i.band === b).length, `${id} band ${b}`).toBe(15);
+      expect(g.items.length, id).toBeGreaterThanOrEqual(45);
+      for (const b of FOCUS_BANDS) {
+        const n = g.items.filter((i) => i.band === b).length;
+        expect(n, `${id} band ${b}`).toBeGreaterThanOrEqual(15);
+        expect(n, `${id} band ${b}`).toBeLessThanOrEqual(18);
+      }
       expect(new Set(g.items.map((i) => i.type))).toEqual(new Set(['choose', 'fix', 'build']));
       for (const i of g.items) if (i.type === 'fix') expect(applyFix(i.sentence, i.options[0].text), i.id).toBe(i.corrected);
     }
   });
 
   // The sounds pack (L/R and th): device voice only, practice only (no level signal).
-  it('sounds pack: 45 practice items, hear-and-pick minimal pairs and say-it sentences, 15 per band', () => {
+  it('sounds pack: 45 practice items or more, hear-and-pick minimal pairs and say-it sentences, 15 to 17 per band', () => {
     const g = read<GrammarPack>('sounds.json');
     expect(g.group).toBe('trouble');
     expect(g.practice).toBe(true);
-    expect(g.items).toHaveLength(45);
-    for (const b of FOCUS_BANDS) expect(g.items.filter((i) => i.band === b).length, `band ${b}`).toBe(15);
+    expect(g.items.length).toBeGreaterThanOrEqual(45);
+    for (const b of FOCUS_BANDS) {
+      const n = g.items.filter((i) => i.band === b).length;
+      expect(n, `band ${b}`).toBeGreaterThanOrEqual(15);
+      expect(n, `band ${b}`).toBeLessThanOrEqual(17);
+    }
     expect(new Set(g.items.map((i) => i.type))).toEqual(new Set(['listen', 'say']));
     for (const i of g.items) {
       if (i.type === 'listen') {

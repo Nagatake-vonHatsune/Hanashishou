@@ -85,11 +85,23 @@ export interface SavedPhrase {
   savedAt: number;
 }
 
-/** Something to try again in "Redo my mistakes": a missed recall question or a minigame with mistakes. */
-export type Mistake =
+/** Something to try again in "Redo my mistakes": a missed recall question, a minigame with mistakes, a Focus item or
+ *  email gap, or an exam question. Since 22 Dec 2026 a record is one concept (src/concepts): `concept` is what was
+ *  missed and `missed` the ids of the questions missed on it, so Redo asks a different question of that concept.
+ *  Records saved before then have neither; src/mistakes derives them from the record's ids. */
+interface ConceptFields {
+  concept?: string;
+  missed?: string[];
+  /** Spaced review (src/mistakes): how many spaced checks are scheduled or passed, and when the next one opens (ms). */
+  step?: number;
+  due?: number;
+}
+export type Mistake = (
   | { id: string; kind: 'recall'; target: TargetLang; packId: string; episodeId: string; sceneId: string; label: string; prompt: string; options: string[]; answer: number; at: number }
   | { id: string; kind: 'game'; target: TargetLang; packId: string; episodeId: string; gameId: string; at: number }
-  | { id: string; kind: 'focus'; target: TargetLang; focusPack: string; unitId: string; at: number; lesson?: boolean }; // lesson: focusPack is a lesson id
+  | { id: string; kind: 'focus'; target: TargetLang; focusPack: string; unitId: string; at: number; lesson?: boolean } // lesson: focusPack is a lesson id; an email gap's unitId is "<email>/<gap>"
+  | { id: string; kind: 'exam'; target: TargetLang; setId: string; questionId: string; at: number }
+) & ConceptFields;
 
 /** Focus packs (src/focus): how each grammar item, email and talk card went, and the learner's own email drafts.
  *  Key: "<focus pack>/<unit id>". Drafts never leave the device (only in a backup file the student makes). */
@@ -111,7 +123,10 @@ export interface PrimerRecord {
  *  played, so a session takes sets the learner has not seen first. English only for now. */
 export interface ExamRun {
   at: number;
-  kind: 5 | 6 | 7 | 'mini';
+  kind: 5 | 6 | 7 | 'mini' | 'mixed'; // 'mixed': the mixed test (src/exam/mixed.ts), always timed
+  size?: number; // mixed test: 20 or 40 questions
+  /** Mixed test: right and total for each concept asked (src/concepts). */
+  byConcept?: Record<string, { right: number; total: number }>;
   mode: 'practice' | 'timed';
   right: number;
   total: number;
@@ -121,6 +136,8 @@ export interface ExamRun {
 export interface ExamProgress {
   runs: ExamRun[];
   seen: Record<string, number>;
+  /** Question ids of the last mixed test, so the next one avoids them where it can. */
+  lastMixed?: string[];
 }
 export const MAX_EXAM_RUNS = 30;
 

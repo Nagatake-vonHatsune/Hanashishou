@@ -143,6 +143,26 @@ The opener shows only when the episode starts at its first scene (not on resume 
 - The build checks that each opener belongs to an episode, has a kind, text and a check with three or four different
   options, and warns when only some of a pack's episodes have one.
 
+## Scene pictures (`content/visuals/scenes.json`; Sam, 22 Dec 2026)
+
+A text-free picture can sit at the top of an episode's opener card, to set the scene before the passage. Sam's rule: Canva
+only makes the pictures; every word stays in the app, and no lesson or slide is kept in Canva. The pictures live in the
+Canva folder "Teaching apps visuals (Kata-Kata, Hanashishou)".
+
+- One entry per episode id: `file` (lowercase, `_` or `-`), `canva` (the Canva media id, to remake or replace it),
+  `ready`, and `alt` in `en`, `ms` and `ja` (the interface languages). Describe what is in the picture, plainly; the
+  passage itself still carries the facts the question asks about.
+- Files: `public/visuals/scenes/<file>-640.webp` and `<file>-1280.webp`, 16:9 (1280×720 and 640×360), under 250 KB each.
+- Set `ready` to true only once both files are in. Until then the card shows no picture. The build fails a ready entry
+  with a missing file, an oversized file or a missing alt text, and warns about a file with no entry.
+- The card loads the picture lazily with its size set (no jump), picks the width for the screen, and hides it if it
+  fails to load. The service worker precaches the files, so they work offline.
+- What a good picture is: no text, letters, numbers or logos; people that suit Japanese working adults in Malaysia; no
+  recognisable real people, brands or known characters (so the cameo episodes get none).
+- Kata-Kata has the same set-up for its chapter readings (`content/visuals/bacaan.json` there).
+- Batch 1 (22 Dec 2026), in and ready: grab_pickup, mamak_order, airport_checkin, clinic_visit, team_dinner,
+  pantry_banter. Made from Canva's full-size image, checked for stray text, cropped 16:9, WebP quality 80 (17 to 95 KB).
+
 ## Tags
 
 Line tags go at the end of the line. **Choice tags go inside the brackets**:
@@ -287,6 +307,16 @@ English learners' packs; Malay and Japanese learners have their own (see "Focus 
   Aozora Electronics, Tsubame Components, Kenari Foods, Seri Mas Logistics, Hoshizora Trading, Mutiara Digital,
   Midori Engineering. Keep grammar rules to mainstream modern usage, as in standard learner grammars.
 
+**Concepts and variety** (Sam, 22 Dec 2026): every question has a concept (`src/concepts`), and Redo my mistakes asks a
+different question of the concept the learner missed. Most concepts come from data you already write: a grammar item's
+`<pack>:<topic>`, a lesson item's slip (`slip:<lang>:<error type>`, the type most of its wrong options share; `register`
+when only blunt options miss), an email gap's part (`email:<lang>:<part>`), an exam question's `skill`, a scene
+minigame's type. So pick topics, error types and parts with care: they decide which questions stand in for each other.
+An item, lesson item, gap or exam question may set `"concept"` to override the derived key (rarely needed). Give every
+concept at least 6 different questions; `tests/unit/variety.test.ts` fails below that unless the concept is in
+`VARIETY_ALLOWLIST` (scripts/variety-lib.ts) with a reason. After adding questions run `npm run variety:doc` to refresh
+`docs/variety.md`.
+
 **Grammar** (`kind: "grammar"`): `topics` (key → label) and `items`. Each item has `id`, `band`, `topic`, `context`
 (one line: the work situation) and `rule` (the short rule note), plus one of:
 
@@ -303,8 +333,8 @@ home then lists it under that group's heading after the other packs. The trouble
 on the English that Japanese speakers most often get wrong: `articles` (a, an, the, no article), `countables`
 (plurals, uncountable nouns, many/much, fewer/less, verb agreement), `in-on-at` (in, on, at for time, place and
 transport, and no preposition before next, last, every, this) and `present-perfect` (present perfect or past simple,
-since/for/ago, yet/already, ever and been/gone, with have been doing and had done at band 4). Each has 45 items, 15 per
-band. Keep them apart from
+since/for/ago, yet/already, ever and been/gone, with have been doing and had done at band 4). Each has 45 items or more,
+15 to 18 per band (45 and 15 at first; more since the variety pass of 22 Dec 2026). Keep them apart from
 `tenses` and `prepositions`: reuse none of those packs' sentences, and point the rule notes at why the slip happens for
 a Japanese speaker (no articles, no plural marking, no countable/uncountable split, one particle に for in/on/at,
 and 〜しています covering both is doing and has done).

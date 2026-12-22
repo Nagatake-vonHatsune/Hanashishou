@@ -1,10 +1,10 @@
 // Sentence Builder (SPEC 8): assemble a sentence from word tiles, from the front or from the back.
 
-import { useMemo } from 'preact/hooks';
+import { useMemo, useState } from 'preact/hooks';
 import { t } from '../../i18n';
 import { plain, tiles as splitTiles } from '../../i18n/text';
 import { BilingualText } from '../../nodes/BilingualText';
-import { builderScore, makeTiles } from './logic';
+import { builderScore, makeTiles, tileSalt } from './logic';
 import { check, CHECKS_BEFORE_REVEAL, place, remove, reveal, useBuilder } from './useBuilder';
 import type { MinigameModule, MinigameProps } from '../types';
 import type { SentenceBuilderData } from '../../content/types';
@@ -12,7 +12,9 @@ import type { SentenceBuilderData } from '../../content/types';
 function SentenceBuilder({ data, hint, onDone, say }: MinigameProps<SentenceBuilderData>) {
   const target = useMemo(() => splitTiles(data.target), [data.target]);
   const spoken = plain(data.target);
-  const tiles = useMemo(() => makeTiles(data.target, data.distractors), [data.target, data.distractors]);
+  // Tile order: fixed while the game is on screen, new each time it is shown again (no memorising where words sat).
+  const [salt] = useState(tileSalt);
+  const tiles = useMemo(() => makeTiles(data.target, data.distractors, data.target.length * 7919 + salt), [data.target, data.distractors, salt]);
   const [s, setS] = useBuilder(target.length);
   const back = data.direction === 'back';
   const textOf = (id: number) => tiles.find((x) => x.id === id)!.text;

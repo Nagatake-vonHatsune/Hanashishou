@@ -535,7 +535,8 @@ try {
   const mistakeTile = page.getByTestId('game-mistakes');
   if (!(await mistakeTile.evaluate((el) => el.classList.contains('empty')))) {
     await mistakeTile.click();
-    await page.locator('[data-testid=recall-redo], .sentence-builder, .phrase-fit').first().waitFor({ timeout: 3000 });
+    // Each redo view shows its note (a new question of the concept) once loaded; a recall check is asked again.
+    await page.locator('[data-testid=redo-note], [data-testid=recall-redo], [data-testid=redo-next]').first().waitFor({ timeout: 5000 });
     await shot('19-redo-mistakes');
   } else throw new Error('game room: no mistakes recorded after playing with first options');
 
@@ -618,7 +619,7 @@ try {
   await page.getByTestId('focus-view-personal').click();
   await page.evaluate(() => (location.hash = '#/games'));
   await page.getByTestId('game-mistakes').click();
-  await page.locator('[data-testid^=focus-item-], [data-testid=recall-redo], .sentence-builder, .phrase-fit').first().waitFor({ timeout: 3000 });
+  await page.locator('[data-testid=redo-note], [data-testid=recall-redo], [data-testid=redo-next]').first().waitFor({ timeout: 5000 });
   console.log(`  ✓ Focus packs work offline: grammar round (${[...focusTypes].join(', ')}), email with models and self-check, free talk in class view`);
 
   // 10c. Exam practice (English only): a Part 7 set in practice mode with feedback, then a timed Part 6 run to results.
@@ -655,6 +656,27 @@ try {
   await page.evaluate(() => (location.hash = '#/exam'));
   await page.getByText('Recent results').waitFor({ timeout: 3000 });
   console.log('  ✓ Exam practice works offline: Part 7 in practice mode with feedback and review, timed Part 6 to results, history saved');
+
+  // 10c-2. Mixed test (timed, scored by idea): no answers during the test, one right and one wrong, finish early, then
+  // results by idea and the review (blank questions count as not right).
+  await page.getByTestId('exam-mixed-20').click();
+  await page.getByTestId('mixed-run').waitFor({ timeout: 5000 });
+  await page.getByTestId('exam-timer').waitFor({ timeout: 3000 });
+  await page.locator('[data-testid=exam-option][data-right]').first().click();
+  if (await page.getByTestId('exam-feedback').count()) throw new Error('Mixed test: no answers should show during the test');
+  await shot('29b-mixed-test');
+  await page.getByTestId('exam-next').click();
+  await page.locator('[data-testid=exam-option]:not([data-right])').first().click();
+  for (let i = 0; i < 25 && (await page.getByTestId('exam-next').isVisible().catch(() => false)); i++) await page.getByTestId('exam-next').click();
+  await page.getByTestId('exam-finish').click();
+  await page.getByTestId('mixed-by-idea').waitFor({ timeout: 3000 });
+  if ((await page.getByTestId('mixed-idea').count()) < 2) throw new Error('Mixed test: results should list the ideas asked');
+  if ((await page.getByTestId('exam-miss').count()) !== 19) throw new Error('Mixed test: the review should list the wrong and blank questions (19)');
+  if (!(await page.getByTestId('exam-score').innerText()).startsWith('1 of 20')) throw new Error('Mixed test: one right answer should score 1 of 20');
+  await shot('29c-mixed-results');
+  await page.getByTestId('exam-home-link').click();
+  await page.getByText('Mixed test (20)').waitFor({ timeout: 3000 });
+  console.log('  ✓ Mixed test works offline: timed, no answers until the end, results by idea and a review of every miss');
 
   // 10d. English primer (English only): the Home tile, the chapter list, then chapter 1 through every step to its links.
   await page.evaluate(() => (location.hash = '#/'));

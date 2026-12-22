@@ -13,7 +13,8 @@ import { currentTarget, update } from '../store';
 import { BilingualText } from '../nodes/BilingualText';
 import type { SpeakRating } from '../level';
 import { DEFAULT_TIMER, TALK_TIMERS, tx, txIn } from './logic';
-import { exitCheck, flatten, isItem, notRight, reorderPractice, stageStarts } from './lesson';
+import { exitCheck, flatten, isItem, lessonItems, notRight, reorderPractice, stageStarts } from './lesson';
+import { lessonConcept } from '../concepts';
 import { clearLessonPos, lessonPos, recordScored, recordTalk, saveLessonPos } from './record';
 import { useFocusKeys } from './keys';
 import { BandChips, FocusHeader, LevelUp, useFocusView } from './ui';
@@ -251,7 +252,8 @@ export function LessonRun({ lesson, meta }: { lesson: Lesson; meta: LessonMeta }
       // Lesson items feed the level as minigame accuracy, and one that did not go perfectly (a wrong or a blunt pick)
       // goes to Redo my mistakes. After a reload, an item recorded before it is scored again but not recorded twice.
       if (!recorded.includes(id)) {
-        const r = recordScored(lesson.id, id, band as never, score, { record, lesson: true });
+        const item = lessonItems(lesson).find((x) => x.item.id === id)?.item;
+        const r = recordScored(lesson.id, id, band as never, score, { record, lesson: true, ...(item ? { concept: lessonConcept(currentTarget(), item) } : {}) });
         if (r.levelUp) setLevelUp(r.levelUp);
         setRecorded([...recorded, id]);
       }

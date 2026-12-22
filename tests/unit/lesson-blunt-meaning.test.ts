@@ -120,7 +120,7 @@ describe('the meaning rule', () => {
     const counts = meaningCounts(CONTENT, res.lessons);
     expect(counts.map((c) => c.where).sort()).toEqual(['articles (pack)', 'biz-calls', 'biz-meetings', 'biz-negotiating', 'biz-numbers', 'biz-team-presentation', 'biz-uncertain-finding', 'biz-workshop-change', 'countables (pack)', 'daily-health', 'daily-home', 'daily-services', 'daily-social', 'emails (pack)', 'in-on-at (pack)', 'prepositions (pack)', 'prepositions-lesson', 'present-perfect (pack)', 'softening (pack)', 'softening-lesson', 'sounds (pack)', 'tenses (pack)', 'tenses-lesson']);
     for (const c of counts) expect(c.withMeaning, c.where).toBe(c.options);
-    expect(counts.reduce((n, c) => n + c.options, 0)).toBe(2300);
+    expect(counts.reduce((n, c) => n + c.options, 0)).toBe(2343); // 2300, then 43 options in the variety pass (22 Dec 2026)
   });
 
   it('the lesson checker fails a right, a wrong or a blunt option without a meaning', () => {

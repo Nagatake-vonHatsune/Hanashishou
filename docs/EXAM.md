@@ -26,7 +26,7 @@ Exam practice gives English learners TOEIC-style reading practice in the layout 
 
 - `band` 2 to 4 (about B1 to C1), as elsewhere in the app.
 - `docs[].kind`: email, notice, ad, article, chat, schedule, form, letter, memo, review, invoice, web. Paragraphs are split by a blank line.
-- `skill`: word-form, tense, agreement, preposition, conjunction, pronoun, vocabulary, comparison, insert, main-idea, detail, inference, not-true, synonym, purpose, cross-reference.
+- `skill`: word-form, tense, agreement, preposition, conjunction, pronoun, vocabulary, comparison, insert, main-idea, detail, inference, not-true, synonym, purpose, cross-reference. The skill is the question's concept (`exam:<skill>`, src/concepts): a wrong answer goes to Redo my mistakes, which asks another question of the same skill, so keep at least 6 questions per skill (`tests/unit/variety.test.ts`, `docs/variety.md`). An optional `concept` on a question overrides it.
 - `why`: English is required; add Japanese (Malay falls back to English). Explain the rule or point to the line in the text, in a sentence or two.
 
 ## Rules the build checks
@@ -40,6 +40,12 @@ Exam practice gives English learners TOEIC-style reading practice in the layout 
 ## Sessions
 
 Practice one part (Part 5: 10 questions; Part 6: 2 texts; Part 7: 3 sets) or a mini test with all three. Sets the learner has not seen come first, then the ones seen longest ago. Each session shuffles every question's options, so a set met again is not answered from where the right option sat last time; the spread rules below still keep the bank itself balanced. Practice mode shows the answer and the why after each question; timed mode allows 45 seconds a question (the reading section's pace), lets the learner move back and forward, and finishes by itself when time runs out.
+
+## Mixed test
+
+A timed set across concepts for pre-test revision: 20 questions in 12 minutes or 40 in 25 (`src/exam/mixed.ts`, `src/screens/MixedTest.tsx`, SPEC 8.3). It takes the choose and fix items of the English grammar packs (not the sounds pack) and every exam question; Part 6 and 7 questions come one at a time with their text (Part 6: the other blanks filled in) and take at most a fifth of the test. Concepts take turns, pending Redo concepts first; no question twice; the last test's questions only when a concept has nothing else; options shuffled. Results list each concept (`exam:<skill>` names are `exam.skill.<skill>` in the interface strings; grammar concepts use their pack's topic names) weakest first, then every miss with its reason.
+
+So that every concept stays usable here, keep each exam skill at 6 or more questions (the variety check) and give a new skill an `exam.skill.<skill>` name in English, Japanese and Malay (`tests/unit/mixed.test.ts` checks it). A new grammar topic needs its topic name in all three languages.
 
 ## Next steps
 
