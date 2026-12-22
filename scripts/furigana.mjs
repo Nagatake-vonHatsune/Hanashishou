@@ -542,6 +542,14 @@ kuromoji.builder({ dicPath }).build((err, tokenizer) => {
     if (best.spans.length) map[part] = best.spans;
     if (rest.length && process.env.VERBOSE) console.log(`two readings: ${part}\n   ${JSON.stringify(best.spans)}  ${best.from}\n   ${rest.map((r) => `${JSON.stringify(r.spans)}  ${r.from}`).join('\n   ')}`);
   }
+  // The trouble-spot packs are full of deliberately wrong forms and counters, which the tokenizer misreads. Their readings were
+  // written and read through by hand, so a text found only in those packs keeps the reading it has. Delete an entry to redo it.
+  const before = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/targets/ja/furigana.json'), 'utf8'));
+  const HAND = /ja-(forms|pairs|counters|giving|sounds)\.json$/;
+  const elsewhere = new Set();
+  const byHand = new Set();
+  for (const { full, parts, file } of jaTexts(ROOT)) for (const [a, b] of parts) (HAND.test(file) ? byHand : elsewhere).add(full.slice(a, b));
+  for (const part of byHand) if (!elsewhere.has(part) && before[part]) map[part] = before[part];
   fs.writeFileSync(path.join(ROOT, 'content/targets/ja/furigana.json'), JSON.stringify(map, null, 0).replace(/\],"/g, '],\n"') + '\n');
   console.log(`furigana for ${Object.keys(map).length} Japanese texts outside the scenes`);
 });

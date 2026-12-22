@@ -24,6 +24,7 @@ import { buildExam } from './exam-content';
 import { checkVisuals } from './visuals-check';
 import { buildPrimer } from './primer-content';
 import { buildRolePlays } from './roleplay-content';
+import { buildKana } from './kana-content';
 import { buildFreeTalk } from './freetalk-content';
 import { HIGH_KINDS, LOW_KINDS } from '../src/replies/traps';
 import { buildPaper } from './paper-content';
@@ -535,8 +536,9 @@ writeJson(path.join(OUT, 'index.json'), index);
 const focus = buildFocus({ src: SRC, out: OUT, frameworks, supportLangs: languages.filter((l) => l !== BASE_LANG), err, warn });
 // Exam practice (English only for now): TOEIC-style reading sets.
 const exam = buildExam({ src: SRC, out: OUT, err, warn });
-// The English primer (English learners only): short beginner chapters that lead into the episodes.
+// First steps (English and Japanese learners): short beginner chapters that lead into the episodes; kana and first kanji.
 const primer = buildPrimer({ src: SRC, out: OUT, supportLangs: languages.filter((l) => l !== BASE_LANG), err, warn });
+const kana = buildKana({ src: SRC, out: OUT, err });
 
 // Role-plays: each episode's situation again, spoken, for every learnt language.
 const roleplays = buildRolePlays({
@@ -567,4 +569,4 @@ const summary = TARGETS.map((t) => {
   const eps = packs.reduce((n, p) => n + p.chapters.reduce((m, c) => m + c.episodes.length, 0), 0);
   return `${t}: ${eps} episode(s)`;
 }).join(', ');
-console.log(`Content built: ${summary}; ${vocabTotal} vocabulary card(s) in total; ${focus.packs} Focus pack(s) with ${focus.units} item(s) and ${focus.lessons} lesson(s); ${exam.sets} exam set(s) with ${exam.questions} question(s); ${primer.chapters} primer chapter(s) with ${primer.tasks} task(s); ${freetalk.places} free talk place(s) with ${freetalk.partners} partner(s) and ${freetalk.lines} idea(s); ${paper.episodes} episode script(s) on paper; ${roleplays.count} role-play(s); ${visuals.ready} of ${visuals.total} scene picture(s) ready; support languages: ${languages.join(', ')}.`);
+console.log(`Content built: ${summary}; ${vocabTotal} vocabulary card(s) in total; ${focus.packs} Focus pack(s) with ${focus.units} item(s) and ${focus.lessons} lesson(s); ${exam.sets} exam set(s) with ${exam.questions} question(s); ${primer.chapters} primer chapter(s) with ${primer.tasks} task(s); ${kana.sets} kana and kanji set(s); ${freetalk.places} free talk place(s) with ${freetalk.partners} partner(s) and ${freetalk.lines} idea(s); ${paper.episodes} episode script(s) on paper; ${roleplays.count} role-play(s); ${visuals.ready} of ${visuals.total} scene picture(s) ready; support languages: ${languages.join(', ')}.`);

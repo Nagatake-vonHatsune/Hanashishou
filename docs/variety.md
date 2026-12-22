@@ -11,15 +11,15 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 
 | Kind | Questions | Concepts | Fewest per concept | Below 6 (allowlisted) |
 |---|---:|---:|---:|---:|
-| Focus grammar packs and trouble spots | 647 | 59 | 6 | 0 (0) |
+| Focus grammar packs and trouble spots | 1073 | 95 | 6 | 0 (0) |
 | Lesson items | 1340 | 27 | 20 | 0 (0) |
 | Finish the email: gaps | 112 | 15 | 6 | 0 (0) |
 | Exam practice (TOEIC-style reading) | 150 | 16 | 6 | 0 (0) |
 | Level Check | 360 | 45 | 8 | 0 (0) |
 | Minigames in scenes | 249 | 9 | 9 | 0 (0) |
 | Recall checks in scenes | 225 | 225 | 1 | 225 (225) |
-| English primer practice (practice only, never in Redo) | 80 | 10 | 8 | 0 (0) |
-| **All** | **3163** | **406** | | |
+| First steps practice (practice only, never in Redo) | 160 | 20 | 8 | 0 (0) |
+| **All** | **3669** | **452** | | |
 
 ## Allowlist
 
@@ -47,6 +47,22 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | `ja-aspect:progress` | Japanese | 11 |
 | `ja-aspect:state` | Japanese | 10 |
 | `ja-aspect:ta_teiru` | Japanese | 15 |
+| `ja-counters:order` | Japanese | 9 |
+| `ja-counters:people_days` | Japanese | 12 |
+| `ja-counters:things` | Japanese | 15 |
+| `ja-counters:time_money` | Japanese | 10 |
+| `ja-forms:i_na` | Japanese | 12 |
+| `ja-forms:modifiers` | Japanese | 12 |
+| `ja-forms:nai_ta` | Japanese | 14 |
+| `ja-forms:te_form` | Japanese | 15 |
+| `ja-giving:causative` | Japanese | 13 |
+| `ja-giving:favours` | Japanese | 14 |
+| `ja-giving:polite` | Japanese | 9 |
+| `ja-giving:things` | Japanese | 10 |
+| `ja-pairs:blame` | Japanese | 9 |
+| `ja-pairs:pairs` | Japanese | 15 |
+| `ja-pairs:state` | Japanese | 14 |
+| `ja-pairs:work` | Japanese | 10 |
 | `ja-particles:ni_de` | Japanese | 12 |
 | `ja-particles:people` | Japanese | 12 |
 | `ja-particles:time` | Japanese | 11 |
@@ -55,10 +71,26 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | `ja-polite:keigo` | Japanese | 16 |
 | `ja-polite:requests` | Japanese | 12 |
 | `ja-polite:soft` | Japanese | 10 |
+| `ja-sounds:long` | Japanese | 16 |
+| `ja-sounds:n_yo` | Japanese | 10 |
+| `ja-sounds:small_tsu` | Japanese | 14 |
+| `ja-sounds:tsu` | Japanese | 9 |
+| `ms-affixes:ber_ter` | Malay | 13 |
+| `ms-affixes:kan_i` | Malay | 12 |
+| `ms-affixes:men` | Malay | 12 |
+| `ms-affixes:nouns` | Malay | 9 |
 | `ms-aspect:done` | Malay | 13 |
 | `ms-aspect:future` | Malay | 8 |
 | `ms-aspect:not_yet` | Malay | 13 |
 | `ms-aspect:progress` | Malay | 11 |
+| `ms-linkers:contrast` | Malay | 10 |
+| `ms-linkers:reason` | Malay | 12 |
+| `ms-linkers:time_if` | Malay | 11 |
+| `ms-linkers:yang` | Malay | 12 |
+| `ms-passive:di` | Malay | 13 |
+| `ms-passive:japanese` | Malay | 12 |
+| `ms-passive:notices` | Malay | 9 |
+| `ms-passive:self` | Malay | 12 |
 | `ms-polite:address` | Malay | 11 |
 | `ms-polite:conditions` | Malay | 10 |
 | `ms-polite:formal` | Malay | 13 |
@@ -67,6 +99,10 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | `ms-prepositions:people` | Malay | 15 |
 | `ms-prepositions:place` | Malay | 9 |
 | `ms-prepositions:time` | Malay | 12 |
+| `ms-sounds:e_u` | Malay | 10 |
+| `ms-sounds:ending` | Malay | 18 |
+| `ms-sounds:katakana` | Malay | 7 |
+| `ms-sounds:lr` | Malay | 12 |
 | `prepositions:dependent` | English | 17 |
 | `prepositions:jp_errors` | English | 10 |
 | `prepositions:place` | English | 6 |
@@ -251,7 +287,7 @@ Each recall check is its own concept (one question; allowlisted above).
 | Malay · social | 24 |
 | Malay · tutorial | 1 |
 
-## English primer practice (practice only, never in Redo)
+## First steps practice (practice only, never in Redo)
 
 | Concept | Learnt language | Questions |
 |---|---|---:|
@@ -265,4 +301,14 @@ Each recall check is its own concept (one question; allowlisted above).
 | `primer:en:shop` | English | 8 |
 | `primer:en:time` | English | 8 |
 | `primer:en:work` | English | 8 |
+| `primer:ja:ja-around` | Japanese | 8 |
+| `primer:ja:ja-food` | Japanese | 8 |
+| `primer:ja:ja-health` | Japanese | 8 |
+| `primer:ja:ja-hello` | Japanese | 8 |
+| `primer:ja:ja-help` | Japanese | 8 |
+| `primer:ja:ja-me` | Japanese | 8 |
+| `primer:ja:ja-numbers` | Japanese | 8 |
+| `primer:ja:ja-shop` | Japanese | 8 |
+| `primer:ja:ja-time` | Japanese | 8 |
+| `primer:ja:ja-work` | Japanese | 8 |
 

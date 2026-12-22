@@ -8,6 +8,7 @@ import { t } from '../i18n';
 import { say } from '../app/say';
 import { useProfile } from '../app/hooks';
 import { BilingualText } from '../nodes/BilingualText';
+import { Furi } from '../nodes/Furigana';
 import { minigames } from '../minigames/registry';
 import type { MinigameResult } from '../minigames/types';
 import type { PackData, SentenceBuilderData } from '../content/types';
@@ -45,7 +46,7 @@ function AllWhys({ options, label }: { options: Option[]; label: (o: Option) => 
     <ul class="focus-whys">
       {options.map((o, i) => (
         <li key={i} class={i === 0 ? 'right' : 'wrong'}>
-          <strong>{i === 0 ? '✓' : '✗'} {label(o)}</strong>
+          <strong>{i === 0 ? '✓' : '✗'} <Furi text={label(o)} /></strong>
           <Meaning value={o.meaning} />
           <BilingualText value={tx(o.why, profile.settings.supportLang)} />
         </li>
@@ -91,9 +92,9 @@ function Choose({ item, onDone, review }: ItemProps<TaskOf<'choose'>>) {
   return (
     <>
       <p class="focus-prompt" lang={currentTarget()}>
-        {before}
-        <span class={`focus-gap${solved ? ' filled' : ''}`}>{solved ? item.options[0].text : '____'}</span>
-        {after}
+        <Furi text={before} />
+        <span class={`focus-gap${solved ? ' filled' : ''}`}>{solved ? <Furi text={item.options[0].text} /> : '____'}</span>
+        <Furi text={after} />
       </p>
       <div class="quiz-options" lang={currentTarget()}>
         {order.map((i, n) => (
@@ -106,7 +107,7 @@ function Choose({ item, onDone, review }: ItemProps<TaskOf<'choose'>>) {
             data-testid="focus-option"
             data-right={i === 0 ? '1' : undefined}
           >
-            <span class="focus-key" aria-hidden="true">{n + 1}</span> {item.options[i].text}
+            <span class="focus-key" aria-hidden="true">{n + 1}</span> <Furi text={item.options[i].text} />
           </button>
         ))}
       </div>
@@ -120,7 +121,7 @@ function Choose({ item, onDone, review }: ItemProps<TaskOf<'choose'>>) {
       {solved && (
         <div class="quiz-feedback good" aria-live="polite">
           <span class="verdict">{revealed ? '👁' : '✓'} {t(verdictKey(tried[0] === 0, revealed))}</span>
-          <p class="focus-full" lang={currentTarget()}>{full} <SpeakButtons text={full} /></p>
+          <p class="focus-full" lang={currentTarget()}><Furi text={full} /> <SpeakButtons text={full} /></p>
           <AllWhys options={item.options} label={(o) => o.text} />
           <Rule item={item} />
           <button type="button" class="btn primary" onClick={finish} data-testid="focus-next">{t('focus.next')}</button>
@@ -166,7 +167,7 @@ function Fix({ item, onDone, review }: ItemProps<TaskOf<'fix'>>) {
             data-testid="focus-token"
             data-right={i === parts.wrong ? '1' : undefined}
           >
-            {solved && i === parts.wrong ? (item.options[0].text || '∅') : tok}
+            <Furi text={solved && i === parts.wrong ? (item.options[0].text || '∅') : tok} />
           </button>
         ))}
       </p>
@@ -183,7 +184,7 @@ function Fix({ item, onDone, review }: ItemProps<TaskOf<'fix'>>) {
               data-testid="focus-option"
               data-right={i === 0 ? '1' : undefined}
             >
-              <span class="focus-key" aria-hidden="true">{n + 1}</span> {label(item.options[i])}
+              <span class="focus-key" aria-hidden="true">{n + 1}</span> <Furi text={label(item.options[i])} />
             </button>
           ))}
         </div>
@@ -197,7 +198,7 @@ function Fix({ item, onDone, review }: ItemProps<TaskOf<'fix'>>) {
       {solved && (
         <div class="quiz-feedback good" aria-live="polite">
           <span class="verdict">{revealed ? '👁' : '✓'} {t(verdictKey(taps[0] === parts.wrong && tried[0] === 0, revealed))}</span>
-          <p class="focus-full" lang={currentTarget()}>{plain(item.corrected)} <SpeakButtons text={plain(item.corrected)} /></p>
+          <p class="focus-full" lang={currentTarget()}><Furi text={plain(item.corrected)} /> <SpeakButtons text={plain(item.corrected)} /></p>
           <AllWhys options={item.options} label={label} />
           <Rule item={item} />
           <button type="button" class="btn primary" onClick={finish} data-testid="focus-next">{t('focus.next')}</button>
@@ -233,7 +234,7 @@ function Build({ item, onDone, review }: ItemProps<TaskOf<'build'>>) {
   ) : (
     <div class="quiz-feedback good">
       {revealed && <span class="verdict">👁 {t('focus.revealed')}</span>}
-      <p class="focus-full" lang={currentTarget()}>{plain(item.target)} <SpeakButtons text={plain(item.target)} /></p>
+      <p class="focus-full" lang={currentTarget()}><Furi text={plain(item.target)} /> <SpeakButtons text={plain(item.target)} /></p>
       <Rule item={item} />
       <button type="button" class="btn primary" onClick={() => onDone(score)} data-testid="focus-next">{t('focus.next')}</button>
     </div>
@@ -287,7 +288,7 @@ function Listen({ item, onDone, review }: ItemProps<TaskOf<'listen'>>) {
       {item.frame && (
         <p class="focus-prompt" lang={currentTarget()}>
           {item.frame.split('___')[0]}
-          <span class={`focus-gap${solved ? ' filled' : ''}`}>{solved ? item.options[target].text : '____'}</span>
+          <span class={`focus-gap${solved ? ' filled' : ''}`}>{solved ? <Furi text={item.options[target].text} /> : '____'}</span>
           {item.frame.split('___')[1]}
         </p>
       )}
@@ -302,7 +303,7 @@ function Listen({ item, onDone, review }: ItemProps<TaskOf<'listen'>>) {
             data-testid="focus-option"
             data-right={i === target ? '1' : undefined}
           >
-            <span class="focus-key" aria-hidden="true">{n + 1}</span> {item.options[i].text}
+            <span class="focus-key" aria-hidden="true">{n + 1}</span> <Furi text={item.options[i].text} />
           </button>
         ))}
       </div>
@@ -319,7 +320,7 @@ function Listen({ item, onDone, review }: ItemProps<TaskOf<'listen'>>) {
           <ul class="focus-whys">
             {tips.map((i) => (
               <li key={i} class={i === target ? 'right' : 'wrong'}>
-                <strong lang={currentTarget()}>{item.options[i].text}</strong> <SpeakButtons text={spoken(i)} />
+                <strong lang={currentTarget()}><Furi text={item.options[i].text} /></strong> <SpeakButtons text={spoken(i)} />
                 <Meaning value={item.options[i].meaning} />
                 <BilingualText value={tx(item.options[i].why, profile.settings.supportLang)} />
               </li>
@@ -333,11 +334,24 @@ function Listen({ item, onDone, review }: ItemProps<TaskOf<'listen'>>) {
   );
 }
 
+const JAPANESE = /[\p{Script=Hiragana}\p{Script=Katakana}]/u;
+
 /** The sentence with its focus words marked. */
 function Marked({ text, focus }: { text: string; focus: string[] }) {
   const esc = focus.map((f) => f.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
-  const parts = text.split(new RegExp(`\\b(${esc.join('|')})\\b`, 'i'));
-  return <>{parts.map((p, i) => (i % 2 ? <mark key={i} class="focus-sound">{p}</mark> : p))}</>;
+  // Japanese has no word boundaries to match on.
+  const parts = text.split(new RegExp(JAPANESE.test(text) ? `(${esc.join('|')})` : `\\b(${esc.join('|')})\\b`, 'i'));
+  let at = 0;
+  return (
+    <>
+      {parts.map((p, i) => {
+        const start = at;
+        at += p.length;
+        const node = <Furi text={p} full={text} start={start} />;
+        return i % 2 ? <mark key={i} class="focus-sound">{node}</mark> : node;
+      })}
+    </>
+  );
 }
 
 /** Say it: hear the model, say it aloud (nothing is recorded), then a self-rating. */

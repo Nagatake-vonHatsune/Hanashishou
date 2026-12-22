@@ -4,6 +4,7 @@ import { useMemo, useState } from 'preact/hooks';
 import { t } from '../../i18n';
 import { plain, tiles as splitTiles } from '../../i18n/text';
 import { BilingualText } from '../../nodes/BilingualText';
+import { Furi } from '../../nodes/Furigana';
 import { builderScore, makeTiles, tileSalt } from './logic';
 import { check, CHECKS_BEFORE_REVEAL, place, remove, reveal, useBuilder } from './useBuilder';
 import type { MinigameModule, MinigameProps } from '../types';
@@ -31,7 +32,7 @@ function SentenceBuilder({ data, hint, onDone, say }: MinigameProps<SentenceBuil
         {s.slots.map((id, i) =>
           id !== null ? (
             <button key={i} type="button" class={`sb-word placed${s.marks[i] === 'ok' ? ' ok' : ''}`} disabled={s.solved} onClick={() => setS(remove(s, i))} aria-label={t('game.takeBack', { word: textOf(id) })}>
-              {textOf(id)}
+              <Furi text={textOf(id)} />
             </button>
           ) : (
             <span key={i} class={`sb-slot${s.marks[i] === 'bad' ? ' bad' : ''}`} aria-label={s.marks[i] === 'bad' ? t('game.slotWrong') : undefined}>{s.marks[i] === 'bad' ? '✗' : ''}</span>
@@ -50,7 +51,7 @@ function SentenceBuilder({ data, hint, onDone, say }: MinigameProps<SentenceBuil
                 onClick={() => setS(place(s, tile.id))}
                 data-tile={tile.text}
               >
-                {tile.text}
+                <Furi text={tile.text} />
               </button>
             ))}
           </div>

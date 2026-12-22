@@ -1,0 +1,441 @@
+{
+  "id": "ja-food",
+  "order": 6,
+  "icon": "🍜",
+  "title": {
+    "en": "Ordering food and drinks",
+    "ja": "食べ物と飲み物の注文",
+    "ms": "Memesan makanan dan minuman"
+  },
+  "summary": {
+    "en": "Get a table, order, ask what is in a dish, and pay.",
+    "ja": "席に着いて注文し、料理に入っているものを聞いて、お会計をします。",
+    "ms": "Mendapatkan meja, memesan, bertanya bahan dalam hidangan dan membayar."
+  },
+  "goal": {
+    "en": "You can order a meal, ask whether it has pork or alcohol in it, and ask for the bill.",
+    "ms": "Anda boleh memesan makanan, bertanya sama ada hidangan mengandungi daging babi atau alkohol, dan meminta bil."
+  },
+  "phrases": [
+    {
+      "text": "{二人|ふたり}です。",
+      "gloss": {
+        "en": "Two people.",
+        "ms": "Dua orang."
+      },
+      "note": {
+        "en": "The first question is 何名様(なんめいさま)ですか, \"how many people?\".",
+        "ms": "Soalan pertama ialah 何名様(なんめいさま)ですか, \"berapa orang?\"."
+      }
+    },
+    {
+      "text": "メニューをください。",
+      "gloss": {
+        "en": "The menu, please.",
+        "ms": "Tolong beri menu."
+      }
+    },
+    {
+      "text": "ラーメンを{一|ひと}つお{願|ねが}いします。",
+      "gloss": {
+        "en": "One ramen, please.",
+        "ms": "Tolong beri satu ramen."
+      }
+    },
+    {
+      "text": "これは{何|なん}ですか。",
+      "gloss": {
+        "en": "What is this?",
+        "ms": "Ini apa?"
+      }
+    },
+    {
+      "text": "{豚肉|ぶたにく}は{入|はい}っていますか。",
+      "gloss": {
+        "en": "Does it have pork in it?",
+        "ms": "Ada daging babi di dalamnya?"
+      },
+      "note": {
+        "en": "Ask about soup and sauce too: スープに豚肉(ぶたにく)は入(はい)っていますか.",
+        "ms": "Tanya juga tentang sup dan sos: スープに豚肉(ぶたにく)は入(はい)っていますか."
+      }
+    },
+    {
+      "text": "お{酒|さけ}は{入|はい}っていますか。",
+      "gloss": {
+        "en": "Does it have alcohol in it?",
+        "ms": "Ada alkohol di dalamnya?"
+      },
+      "note": {
+        "en": "みりん and 料理酒(りょうりしゅ) in sauces contain alcohol.",
+        "ms": "みりん dan 料理酒(りょうりしゅ) dalam sos mengandungi alkohol."
+      }
+    },
+    {
+      "text": "{肉|にく}は{食|た}べません。",
+      "gloss": {
+        "en": "I don't eat meat.",
+        "ms": "Saya tidak makan daging."
+      }
+    },
+    {
+      "text": "お{水|みず}をください。",
+      "gloss": {
+        "en": "Water, please.",
+        "ms": "Tolong beri air."
+      },
+      "note": {
+        "en": "Water and tea are usually free. お makes the word polite.",
+        "ms": "Air dan teh biasanya percuma. お menjadikan perkataan itu sopan."
+      }
+    },
+    {
+      "text": "{辛|から}くないのはありますか。",
+      "gloss": {
+        "en": "Do you have something that isn't spicy?",
+        "ms": "Ada yang tidak pedas?"
+      }
+    },
+    {
+      "text": "いただきます。",
+      "gloss": {
+        "en": "(before eating)",
+        "ms": "(sebelum makan)"
+      },
+      "note": {
+        "en": "Say it before you eat, and ごちそうさまでした when you finish.",
+        "ms": "Sebut sebelum makan, dan ごちそうさまでした apabila selesai."
+      }
+    },
+    {
+      "text": "{持|も}ち{帰|かえ}りでお{願|ねが}いします。",
+      "gloss": {
+        "en": "Takeaway, please.",
+        "ms": "Bungkus, ya."
+      }
+    },
+    {
+      "text": "お{会計|かいけい}をお{願|ねが}いします。",
+      "gloss": {
+        "en": "The bill, please.",
+        "ms": "Tolong beri bil."
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "___をください。",
+      "examples": [
+        "お{茶|ちゃ}をください。",
+        "{水|みず}をください。",
+        "カレーをください。"
+      ],
+      "note": {
+        "en": "Thing + をください = \"…, please\". お願(ねが)いします is a little more polite.",
+        "ms": "Benda + をください = \"Tolong beri …\". お願(ねが)いします sedikit lebih sopan."
+      }
+    },
+    {
+      "frame": "___は{入|はい}っていますか。",
+      "examples": [
+        "{豚肉|ぶたにく}は{入|はい}っていますか。",
+        "{卵|たまご}は{入|はい}っていますか。",
+        "お{酒|さけ}は{入|はい}っていますか。"
+      ],
+      "note": {
+        "en": "Literally \"is … inside?\". Use it for anything you cannot eat.",
+        "ms": "Secara harfiah \"adakah … di dalam?\". Gunakan untuk apa-apa yang tidak boleh anda makan."
+      }
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "A small restaurant at lunchtime.",
+      "ms": "Restoran kecil pada waktu tengah hari."
+    },
+    "lines": [
+      {
+        "speaker": "{店員|てんいん}",
+        "text": "いらっしゃいませ。{何名様|なんめいさま}ですか。",
+        "gloss": {
+          "en": "Welcome. How many people?",
+          "ms": "Selamat datang. Berapa orang?"
+        }
+      },
+      {
+        "speaker": "ファラ",
+        "text": "{二人|ふたり}です。すみません、このカレーに{豚肉|ぶたにく}は{入|はい}っていますか。",
+        "gloss": {
+          "en": "Two. Excuse me, does this curry have pork in it?",
+          "ms": "Dua orang. Tumpang tanya, ada daging babi dalam kari ini?"
+        }
+      },
+      {
+        "speaker": "{店員|てんいん}",
+        "text": "はい、{入|はい}っています。{野菜|やさい}カレーは{入|はい}っていません。",
+        "gloss": {
+          "en": "Yes, it does. The vegetable curry doesn't.",
+          "ms": "Ya, ada. Kari sayur tiada."
+        }
+      },
+      {
+        "speaker": "ファラ",
+        "text": "じゃあ、{野菜|やさい}カレーを{二|ふた}つお{願|ねが}いします。お{水|みず}もください。",
+        "gloss": {
+          "en": "Then two vegetable curries, please. And some water.",
+          "ms": "Kalau begitu, tolong beri dua kari sayur. Air juga, ya."
+        }
+      },
+      {
+        "speaker": "{店員|てんいん}",
+        "text": "かしこまりました。",
+        "gloss": {
+          "en": "Certainly.",
+          "ms": "Baik."
+        }
+      },
+      {
+        "speaker": "ファラ",
+        "text": "ごちそうさまでした。お{会計|かいけい}をお{願|ねが}いします。",
+        "gloss": {
+          "en": "That was good, thank you. The bill, please.",
+          "ms": "Terima kasih atas hidangan. Tolong beri bil."
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "ja-food-1",
+      "type": "choose",
+      "prompt": "このスープに{豚肉|ぶたにく}は___か。",
+      "options": [
+        {
+          "text": "{入|はい}っています",
+          "why": {
+            "en": "Right: 入(はい)っています = is in it.",
+            "ms": "Betul: 入(はい)っています = ada di dalamnya."
+          }
+        },
+        {
+          "text": "{入|い}れます",
+          "why": {
+            "en": "入(い)れます = (someone) puts in. You ask what is already there.",
+            "ms": "入(い)れます = (seseorang) memasukkan. Anda bertanya apa yang sudah ada."
+          }
+        },
+        {
+          "text": "{食|た}べます",
+          "why": {
+            "en": "This asks if the pork eats.",
+            "ms": "Ini bertanya sama ada babi itu makan."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Ask about ingredients with … は入(はい)っていますか.",
+        "ms": "Tanya tentang bahan dengan … は入(はい)っていますか."
+      }
+    },
+    {
+      "id": "ja-food-2",
+      "type": "choose",
+      "prompt": "お{水|みず}___ください。",
+      "options": [
+        {
+          "text": "を",
+          "why": {
+            "en": "Right: を marks what you want.",
+            "ms": "Betul: を menandakan apa yang anda mahu."
+          }
+        },
+        {
+          "text": "が",
+          "why": {
+            "en": "が goes with ほしいです or あります, not ください.",
+            "ms": "が digunakan dengan ほしいです atau あります, bukan ください."
+          }
+        },
+        {
+          "text": "に",
+          "why": {
+            "en": "に marks a time or a goal.",
+            "ms": "に menandakan masa atau tujuan."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Thing + を + ください.",
+        "ms": "Benda + を + ください."
+      }
+    },
+    {
+      "id": "ja-food-3",
+      "type": "choose",
+      "prompt": "A：{何名様|なんめいさま}ですか。　B：___です。",
+      "options": [
+        {
+          "text": "{三人|さんにん}",
+          "why": {
+            "en": "Right: three people.",
+            "ms": "Betul: tiga orang."
+          }
+        },
+        {
+          "text": "{三|みっ}つ",
+          "why": {
+            "en": "みっつ counts things, not people.",
+            "ms": "みっつ membilang benda, bukan orang."
+          }
+        },
+        {
+          "text": "{三名様|さんめいさま}",
+          "why": {
+            "en": "様(さま) is polite for others. Do not use it for yourself.",
+            "ms": "様(さま) ialah hormat untuk orang lain. Jangan guna untuk diri sendiri."
+          }
+        }
+      ],
+      "rule": {
+        "en": "People: 一人(ひとり), 二人(ふたり), 三人(さんにん), 四人(よにん).",
+        "ms": "Orang: 一人(ひとり), 二人(ふたり), 三人(さんにん), 四人(よにん)."
+      }
+    },
+    {
+      "id": "ja-food-4",
+      "type": "choose",
+      "prompt": "___。",
+      "options": [
+        {
+          "text": "ごちそうさまでした",
+          "why": {
+            "en": "Right: thanks for the meal, said at the end.",
+            "ms": "Betul: terima kasih atas hidangan, disebut pada akhirnya."
+          }
+        },
+        {
+          "text": "いただきます",
+          "why": {
+            "en": "いただきます is said before eating.",
+            "ms": "いただきます disebut sebelum makan."
+          }
+        },
+        {
+          "text": "いらっしゃいませ",
+          "why": {
+            "en": "Only the staff say this.",
+            "ms": "Hanya kakitangan kedai yang menyebutnya."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Before: いただきます. After: ごちそうさまでした.",
+        "ms": "Sebelum: いただきます. Selepas: ごちそうさまでした."
+      },
+      "cue": {
+        "en": "You finish your lunch and stand up.",
+        "ms": "Anda selesai makan tengah hari dan bangun."
+      }
+    },
+    {
+      "id": "ja-food-5",
+      "type": "build",
+      "target": "{野菜|やさい} カレー を {二|ふた}つ お{願|ねが}いします。",
+      "rule": {
+        "en": "Dish + を + number + お願(ねが)いします.",
+        "ms": "Hidangan + を + nombor + お願(ねが)いします."
+      },
+      "distractors": [
+        "{二人|ふたり}"
+      ]
+    },
+    {
+      "id": "ja-food-6",
+      "type": "build",
+      "target": "お{酒|さけ} は {入|はい}って いますか。",
+      "rule": {
+        "en": "Use は for the thing you are worried about.",
+        "ms": "Guna は untuk benda yang anda risaukan."
+      },
+      "distractors": [
+        "を"
+      ]
+    },
+    {
+      "id": "ja-food-7",
+      "type": "listen",
+      "options": [
+        {
+          "text": "お{茶|ちゃ}をください。",
+          "why": {
+            "en": "ocha = tea.",
+            "ms": "ocha = teh."
+          }
+        },
+        {
+          "text": "お{水|みず}をください。",
+          "why": {
+            "en": "omizu = water.",
+            "ms": "omizu = air."
+          }
+        },
+        {
+          "text": "お{皿|さら}をください。",
+          "why": {
+            "en": "osara = a plate.",
+            "ms": "osara = pinggan."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Listen to the word after お.",
+        "ms": "Dengar perkataan selepas お."
+      }
+    },
+    {
+      "id": "ja-food-8",
+      "type": "say",
+      "text": "すみません、これに{豚肉|ぶたにく}は{入|はい}っていますか。",
+      "focus": [
+        "{入|はい}って"
+      ],
+      "rule": {
+        "en": "はいって has a small っ: ha-i-t-te. Point at the dish as you ask.",
+        "ms": "はいって ada っ kecil: ha-i-t-te. Tunjuk hidangan itu ketika bertanya."
+      }
+    }
+  ],
+  "talk": {
+    "task": {
+      "en": "You are at a noodle shop with a friend. Order two dishes, ask about one thing you do not eat, then ask for the bill.",
+      "ms": "Anda di kedai mi bersama kawan. Pesan dua hidangan, tanya tentang satu bahan yang anda tidak makan, kemudian minta bil."
+    },
+    "phrases": [
+      "{二人|ふたり}です。",
+      "…は{入|はい}っていますか。",
+      "…を{二|ふた}つお{願|ねが}いします。",
+      "お{会計|かいけい}をお{願|ねが}いします。"
+    ],
+    "models": [
+      "{二人|ふたり}です。すみません、うどんのスープにお{酒|さけ}は{入|はい}っていますか。……じゃあ、うどんを{二|ふた}つお{願|ねが}いします。……お{会計|かいけい}をお{願|ねが}いします。",
+      "すみません、{私|わたし}は{肉|にく}を{食|た}べません。この{天|てん}ぷらに{肉|にく}は{入|はい}っていますか。……じゃあ、これとお{茶|ちゃ}をください。"
+    ]
+  },
+  "next": [
+    {
+      "kind": "episode",
+      "pack": "daily-life",
+      "episode": "mamak_order"
+    },
+    {
+      "kind": "episode",
+      "pack": "office",
+      "episode": "team_dinner"
+    },
+    {
+      "kind": "focus",
+      "pack": "ja-counters",
+      "topic": "things"
+    }
+  ]
+}

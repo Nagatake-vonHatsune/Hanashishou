@@ -19,6 +19,7 @@ import { TutorialIntro } from '../screens/TutorialIntro';
 import { WarmupGame } from '../screens/WarmupGame';
 import { Progress } from '../screens/Progress';
 import { FromKatakata } from '../screens/FromKatakata';
+import { Kana } from '../screens/Kana';
 import { Focus } from '../screens/Focus';
 import { Exam } from '../screens/Exam';
 import { Primer } from '../screens/Primer';
@@ -79,7 +80,8 @@ export function App() {
 
   const { uiLang, theme, textSize, contrast } = profile.settings;
   setUiLang(uiLang);
-  setReadings(showFurigana(profile) ? readings : null);
+  // The kana sets ask for the reading, so nothing gives it away there.
+  setReadings(route.name !== 'kana' && showFurigana(profile) ? readings : null);
   useEffect(() => {
     const root = document.documentElement;
     root.lang = uiLang;
@@ -171,6 +173,9 @@ export function App() {
         break;
       case 'roleplay':
         screen = <RolePlayScreen packId={route.packId} episodeId={route.episodeId} key={`${route.packId ?? ''}/${route.episodeId ?? ''}`} />;
+        break;
+      case 'kana':
+        screen = <Kana set={route.set} key={route.set ?? ''} />;
         break;
       case 'arena':
         screen = <FreeTalkScreen placeId={route.place} partnerId={route.partner} from={route.from} />;

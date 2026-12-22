@@ -29,6 +29,13 @@ export function t(key: string, vars?: Record<string, string | number>): string {
   return s;
 }
 
+/** An interface string that differs by learnt language: English learners' text is the base key, the others add ".ms" or
+ *  ".ja" (falling back to the base key where a language has no text of its own). */
+export function tTarget(key: string, vars?: Record<string, string | number>): string {
+  const own = `${key}.${currentTarget()}`;
+  return t(currentTarget() !== 'en' && own in uiEn ? own : key, vars);
+}
+
 /** An interface string in a given language (e.g. the language being learnt), falling back to English. */
 export function tIn(lang: string, key: string, vars?: Record<string, string | number>): string {
   let s = uiByLang[lang]?.[key] ?? (uiEn as Strings)[key] ?? key;

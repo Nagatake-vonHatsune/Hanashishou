@@ -1,0 +1,437 @@
+{
+  "id": "ja-work",
+  "order": 9,
+  "icon": "💼",
+  "title": {
+    "en": "At work",
+    "ja": "職場で",
+    "ms": "Di tempat kerja"
+  },
+  "summary": {
+    "en": "Ask colleagues to do things, ask permission, and say what you are doing.",
+    "ja": "同僚に頼んだり、許可をもらったり、今していることを言ったりします。",
+    "ms": "Meminta rakan sekerja melakukan sesuatu, meminta izin dan menyebut apa yang sedang anda lakukan."
+  },
+  "goal": {
+    "en": "You can ask for something politely at work, ask permission, and say what you are doing now and what is finished.",
+    "ms": "Anda boleh meminta sesuatu dengan sopan di tempat kerja, meminta izin, dan menyebut apa yang sedang dilakukan dan apa yang sudah siap."
+  },
+  "phrases": [
+    {
+      "text": "{今|いま}、いいですか。",
+      "gloss": {
+        "en": "Do you have a moment?",
+        "ms": "Ada masa sekejap?"
+      },
+      "note": {
+        "en": "Ask this before you start talking to a busy person.",
+        "ms": "Tanya begini sebelum bercakap dengan orang yang sibuk."
+      }
+    },
+    {
+      "text": "これをコピーしてください。",
+      "gloss": {
+        "en": "Please copy this.",
+        "ms": "Tolong buat salinan ini."
+      }
+    },
+    {
+      "text": "{手伝|てつだ}いましょうか。",
+      "gloss": {
+        "en": "Shall I help?",
+        "ms": "Boleh saya bantu?"
+      }
+    },
+    {
+      "text": "ここに{座|すわ}ってもいいですか。",
+      "gloss": {
+        "en": "May I sit here?",
+        "ms": "Boleh saya duduk di sini?"
+      }
+    },
+    {
+      "text": "はい、どうぞ。",
+      "gloss": {
+        "en": "Yes, please do.",
+        "ms": "Ya, silakan."
+      }
+    },
+    {
+      "text": "{今|いま}、{会議中|かいぎちゅう}です。",
+      "gloss": {
+        "en": "(Someone) is in a meeting now.",
+        "ms": "Sedang bermesyuarat sekarang."
+      }
+    },
+    {
+      "text": "{今|いま}、{書|か}いています。",
+      "gloss": {
+        "en": "I'm writing it now.",
+        "ms": "Saya sedang menulisnya."
+      }
+    },
+    {
+      "text": "もう{終|お}わりました。",
+      "gloss": {
+        "en": "It's finished already.",
+        "ms": "Sudah siap."
+      }
+    },
+    {
+      "text": "まだです。",
+      "gloss": {
+        "en": "Not yet.",
+        "ms": "Belum."
+      }
+    },
+    {
+      "text": "{少々|しょうしょう}お{待|ま}ちください。",
+      "gloss": {
+        "en": "Please wait a moment. (to clients)",
+        "ms": "Sila tunggu sebentar. (kepada pelanggan)"
+      },
+      "note": {
+        "en": "To a colleague, ちょっと待(ま)ってください is enough.",
+        "ms": "Kepada rakan sekerja, ちょっと待(ま)ってください sudah memadai."
+      }
+    },
+    {
+      "text": "{承知|しょうち}しました。",
+      "gloss": {
+        "en": "Certainly. (to your boss or a client)",
+        "ms": "Baik. (kepada ketua atau pelanggan)"
+      },
+      "note": {
+        "en": "わかりました is fine with colleagues. 了解(りょうかい)です can sound too casual to a boss.",
+        "ms": "わかりました sesuai dengan rakan sekerja. 了解(りょうかい)です boleh kedengaran terlalu santai kepada ketua."
+      }
+    },
+    {
+      "text": "{遅|おく}れてすみません。",
+      "gloss": {
+        "en": "Sorry I'm late.",
+        "ms": "Maaf saya lambat."
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "___てもいいですか。",
+      "examples": [
+        "{座|すわ}ってもいいですか。",
+        "{帰|かえ}ってもいいですか。",
+        "{使|つか}ってもいいですか。"
+      ],
+      "note": {
+        "en": "て form + もいいですか = \"may I …?\". Answer はい、どうぞ, or すみません、ちょっと… for no.",
+        "ms": "Bentuk て + もいいですか = \"boleh saya …?\". Jawab はい、どうぞ, atau すみません、ちょっと… untuk tidak."
+      }
+    },
+    {
+      "frame": "{今|いま}、___ています。",
+      "examples": [
+        "{今|いま}、{書|か}いています。",
+        "{今|いま}、{調|しら}べています。",
+        "{今|いま}、{待|ま}っています。"
+      ],
+      "note": {
+        "en": "て form + います = doing it now, like \"sedang\". For finished work use ました.",
+        "ms": "Bentuk て + います = sedang melakukannya. Untuk kerja yang sudah siap guna ました."
+      }
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "In the office, before a meeting.",
+      "ms": "Di pejabat, sebelum mesyuarat."
+    },
+    "lines": [
+      {
+        "speaker": "{森|もり}",
+        "text": "リーさん、{今|いま}、いいですか。",
+        "gloss": {
+          "en": "Lee, do you have a moment?",
+          "ms": "Lee, ada masa sekejap?"
+        }
+      },
+      {
+        "speaker": "リー",
+        "text": "はい、{何|なん}でしょうか。",
+        "gloss": {
+          "en": "Yes, what is it?",
+          "ms": "Ya, ada apa?"
+        }
+      },
+      {
+        "speaker": "{森|もり}",
+        "text": "{会議|かいぎ}の{資料|しりょう}はもうできましたか。",
+        "gloss": {
+          "en": "Are the meeting papers ready?",
+          "ms": "Bahan mesyuarat sudah siap?"
+        }
+      },
+      {
+        "speaker": "リー",
+        "text": "すみません、まだです。{今|いま}、{作|つく}っています。{三時|さんじ}までに{送|おく}ります。",
+        "gloss": {
+          "en": "Sorry, not yet. I'm making them now. I'll send them by three.",
+          "ms": "Maaf, belum. Saya sedang menyediakannya. Saya hantar sebelum pukul tiga."
+        }
+      },
+      {
+        "speaker": "{森|もり}",
+        "text": "わかりました。{手伝|てつだ}いましょうか。",
+        "gloss": {
+          "en": "OK. Shall I help?",
+          "ms": "Baik. Boleh saya bantu?"
+        }
+      },
+      {
+        "speaker": "リー",
+        "text": "ありがとうございます。じゃあ、これをコピーしてください。",
+        "gloss": {
+          "en": "Thank you. Then please copy this.",
+          "ms": "Terima kasih. Kalau begitu, tolong buat salinan ini."
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "ja-work-1",
+      "type": "choose",
+      "prompt": "ここに{座|すわ}っ___か。",
+      "options": [
+        {
+          "text": "てもいいです",
+          "why": {
+            "en": "Right: may I …?",
+            "ms": "Betul: boleh saya …?"
+          }
+        },
+        {
+          "text": "てください",
+          "why": {
+            "en": "This asks the other person to sit.",
+            "ms": "Ini meminta orang lain duduk."
+          }
+        },
+        {
+          "text": "ています",
+          "why": {
+            "en": "This asks \"are you sitting?\".",
+            "ms": "Ini bertanya \"adakah anda sedang duduk?\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Permission: て + もいいですか.",
+        "ms": "Izin: て + もいいですか."
+      },
+      "cue": {
+        "en": "You want to sit down.",
+        "ms": "Anda mahu duduk."
+      }
+    },
+    {
+      "id": "ja-work-2",
+      "type": "choose",
+      "prompt": "A：もう{終|お}わりましたか。　B：いいえ、___です。",
+      "options": [
+        {
+          "text": "まだ",
+          "why": {
+            "en": "Right: まだです = not yet.",
+            "ms": "Betul: まだです = belum."
+          }
+        },
+        {
+          "text": "もう",
+          "why": {
+            "en": "もう means \"already\".",
+            "ms": "もう bermaksud \"sudah\"."
+          }
+        },
+        {
+          "text": "ない",
+          "why": {
+            "en": "Say まだです, not ないです.",
+            "ms": "Sebut まだです, bukan ないです."
+          }
+        }
+      ],
+      "rule": {
+        "en": "もう…ました = already. まだです = not yet.",
+        "ms": "もう…ました = sudah. まだです = belum."
+      }
+    },
+    {
+      "id": "ja-work-3",
+      "type": "choose",
+      "prompt": "___。",
+      "options": [
+        {
+          "text": "{承知|しょうち}しました",
+          "why": {
+            "en": "Right: polite for a boss or client.",
+            "ms": "Betul: sopan untuk ketua atau pelanggan."
+          }
+        },
+        {
+          "text": "うん、いいよ",
+          "why": {
+            "en": "This is for friends and family.",
+            "ms": "Ini untuk kawan dan keluarga."
+          }
+        },
+        {
+          "text": "{大丈夫|だいじょうぶ}です",
+          "why": {
+            "en": "It can sound like \"no need\".",
+            "ms": "Boleh kedengaran seperti \"tidak perlu\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "To a boss: 承知(しょうち)しました. To colleagues: わかりました.",
+        "ms": "Kepada ketua: 承知(しょうち)しました. Kepada rakan sekerja: わかりました."
+      },
+      "cue": {
+        "en": "Your manager asks you to send a file today.",
+        "ms": "Pengurus meminta anda menghantar fail hari ini."
+      }
+    },
+    {
+      "id": "ja-work-4",
+      "type": "choose",
+      "prompt": "{今|いま}、レポートを{書|か}い___。",
+      "options": [
+        {
+          "text": "ています",
+          "why": {
+            "en": "Right: in progress now.",
+            "ms": "Betul: sedang berlangsung."
+          }
+        },
+        {
+          "text": "ました",
+          "why": {
+            "en": "ました means you finished writing.",
+            "ms": "ました bermaksud anda sudah selesai menulis."
+          }
+        },
+        {
+          "text": "てください",
+          "why": {
+            "en": "This asks someone else to write.",
+            "ms": "Ini meminta orang lain menulis."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Now, in progress: ています.",
+        "ms": "Sekarang, sedang berlangsung: ています."
+      }
+    },
+    {
+      "id": "ja-work-5",
+      "type": "build",
+      "target": "{三時|さんじ} までに {送|おく}ります。",
+      "rule": {
+        "en": "までに = by a deadline. まで = until, all the way to that time.",
+        "ms": "までに = sebelum/selewat-lewatnya. まで = hingga, sepanjang masa itu."
+      },
+      "distractors": [
+        "まで"
+      ]
+    },
+    {
+      "id": "ja-work-6",
+      "type": "build",
+      "target": "この {部屋|へや} を {使|つか}っても いいですか。",
+      "rule": {
+        "en": "Thing + を + て form + もいいですか.",
+        "ms": "Benda + を + bentuk て + もいいですか."
+      },
+      "distractors": [
+        "です"
+      ]
+    },
+    {
+      "id": "ja-work-7",
+      "type": "listen",
+      "options": [
+        {
+          "text": "もう{送|おく}りました。",
+          "why": {
+            "en": "okurimashita = sent.",
+            "ms": "okurimashita = sudah dihantar."
+          }
+        },
+        {
+          "text": "{今|いま}、{送|おく}っています。",
+          "why": {
+            "en": "okutte imasu = sending now.",
+            "ms": "okutte imasu = sedang dihantar."
+          }
+        },
+        {
+          "text": "あとで{送|おく}ります。",
+          "why": {
+            "en": "okurimasu = will send.",
+            "ms": "okurimasu = akan dihantar."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Listen for もう, 今(いま) or あとで, and the ending.",
+        "ms": "Dengar もう, 今(いま) atau あとで, dan hujung kata."
+      }
+    },
+    {
+      "id": "ja-work-8",
+      "type": "say",
+      "text": "すみません、{今|いま}、いいですか。",
+      "focus": [
+        "いいですか"
+      ],
+      "rule": {
+        "en": "いい is long. Drop your voice a little at すみません, then pause.",
+        "ms": "いい dipanjangkan. Rendahkan sedikit suara pada すみません, kemudian berhenti seketika."
+      }
+    }
+  ],
+  "talk": {
+    "task": {
+      "en": "You want to use the meeting room and you need a colleague to print something. Ask both politely, and say what you are working on.",
+      "ms": "Anda mahu menggunakan bilik mesyuarat dan memerlukan rakan sekerja mencetak sesuatu. Minta kedua-duanya dengan sopan dan sebut apa yang sedang anda lakukan."
+    },
+    "phrases": [
+      "{今|いま}、いいですか。",
+      "…てもいいですか。",
+      "…てください。",
+      "{今|いま}、…ています。"
+    ],
+    "models": [
+      "すみません、{今|いま}、いいですか。{会議室|かいぎしつ}を{使|つか}ってもいいですか。……ありがとうございます。それから、これを{印刷|いんさつ}してください。{今|いま}、{資料|しりょう}を{作|つく}っています。",
+      "{森|もり}さん、すみません。{二時|にじ}から{会議室|かいぎしつ}を{使|つか}ってもいいですか。それから、この{資料|しりょう}を{五枚|ごまい}コピーしてください。お{願|ねが}いします。"
+    ]
+  },
+  "next": [
+    {
+      "kind": "episode",
+      "pack": "office",
+      "episode": "report_deadline"
+    },
+    {
+      "kind": "episode",
+      "pack": "office",
+      "episode": "standup_update"
+    },
+    {
+      "kind": "focus",
+      "pack": "ja-aspect",
+      "topic": "progress"
+    }
+  ]
+}

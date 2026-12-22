@@ -1,0 +1,450 @@
+{
+  "id": "ja-me",
+  "order": 2,
+  "icon": "🙋",
+  "title": {
+    "en": "About me",
+    "ja": "自己紹介",
+    "ms": "Tentang saya"
+  },
+  "summary": {
+    "en": "Say your name, where you are from and what you do.",
+    "ja": "名前、出身、仕事を言います。",
+    "ms": "Menyebut nama, asal dan pekerjaan anda."
+  },
+  "goal": {
+    "en": "You can introduce yourself, say where you come from and what your job is, and ask others the same.",
+    "ms": "Anda boleh memperkenalkan diri, menyebut asal dan pekerjaan anda, dan bertanya hal yang sama kepada orang lain."
+  },
+  "phrases": [
+    {
+      "text": "{私|わたし}はリーです。",
+      "gloss": {
+        "en": "I'm Lee.",
+        "ms": "Saya Lee."
+      },
+      "romaji": "Watashi wa Rī desu.",
+      "note": {
+        "en": "は is written \"ha\" but said \"wa\" here. Japanese often drops 私(わたし)は when it is clear.",
+        "ms": "は ditulis \"ha\" tetapi disebut \"wa\" di sini. Orang Jepun sering menggugurkan 私(わたし)は jika sudah jelas."
+      }
+    },
+    {
+      "text": "マレーシアから{来|き}ました。",
+      "gloss": {
+        "en": "I'm from Malaysia.",
+        "ms": "Saya dari Malaysia."
+      },
+      "romaji": "Marēshia kara kimashita."
+    },
+    {
+      "text": "{会社員|かいしゃいん}です。",
+      "gloss": {
+        "en": "I work for a company.",
+        "ms": "Saya pekerja syarikat."
+      },
+      "romaji": "Kaishain desu."
+    },
+    {
+      "text": "エンジニアです。",
+      "gloss": {
+        "en": "I'm an engineer.",
+        "ms": "Saya jurutera."
+      },
+      "romaji": "Enjinia desu."
+    },
+    {
+      "text": "さくら{電気|でんき}のリーです。",
+      "gloss": {
+        "en": "I'm Lee from Sakura Denki.",
+        "ms": "Saya Lee dari Sakura Denki."
+      },
+      "romaji": "Sakura Denki no Rī desu.",
+      "note": {
+        "en": "At work, say the company first, then の, then your name.",
+        "ms": "Di tempat kerja, sebut nama syarikat dahulu, kemudian の, kemudian nama anda."
+      }
+    },
+    {
+      "text": "お{名前|なまえ}は？",
+      "gloss": {
+        "en": "May I ask your name?",
+        "ms": "Siapa nama anda?"
+      },
+      "romaji": "Onamae wa?",
+      "note": {
+        "en": "お makes it polite. Never put お on your own name: 名前(なまえ)はリーです.",
+        "ms": "お menjadikannya sopan. Jangan guna お untuk nama sendiri: 名前(なまえ)はリーです."
+      }
+    },
+    {
+      "text": "お{仕事|しごと}は{何|なん}ですか。",
+      "gloss": {
+        "en": "What do you do?",
+        "ms": "Apakah pekerjaan anda?"
+      },
+      "romaji": "Oshigoto wa nan desu ka."
+    },
+    {
+      "text": "{日本語|にほんご}は{少|すこ}しだけです。",
+      "gloss": {
+        "en": "I only speak a little Japanese.",
+        "ms": "Saya tahu sedikit sahaja bahasa Jepun."
+      },
+      "romaji": "Nihongo wa sukoshi dake desu."
+    },
+    {
+      "text": "{日本|にほん}は{初|はじ}めてです。",
+      "gloss": {
+        "en": "It's my first time in Japan.",
+        "ms": "Ini kali pertama saya di Jepun."
+      },
+      "romaji": "Nihon wa hajimete desu."
+    },
+    {
+      "text": "{東京|とうきょう}に{住|す}んでいます。",
+      "gloss": {
+        "en": "I live in Tokyo.",
+        "ms": "Saya tinggal di Tokyo."
+      },
+      "romaji": "Tōkyō ni sunde imasu."
+    },
+    {
+      "text": "こちらは{同僚|どうりょう}のアミルさんです。",
+      "gloss": {
+        "en": "This is my colleague, Amir.",
+        "ms": "Ini rakan sekerja saya, Amir."
+      },
+      "romaji": "Kochira wa dōryō no Amiru-san desu.",
+      "note": {
+        "en": "Use こちら, not これ, for a person.",
+        "ms": "Guna こちら, bukan これ, untuk orang."
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "{私|わたし}は___です。",
+      "examples": [
+        "{私|わたし}はリーです。",
+        "{私|わたし}はエンジニアです。",
+        "{私|わたし}はマレーシア{人|じん}です。"
+      ],
+      "note": {
+        "en": "A は B です = A is B. です always comes at the end, and it does not change for I, you or they.",
+        "ms": "A は B です = A ialah B. です sentiasa di hujung ayat dan tidak berubah mengikut orang."
+      }
+    },
+    {
+      "frame": "___のリーです。",
+      "examples": [
+        "さくら{電気|でんき}のリーです。",
+        "{営業|えいぎょう}のリーです。",
+        "{三階|さんがい}のリーです。"
+      ],
+      "note": {
+        "en": "の joins two nouns, and the bigger one comes first. It is the opposite of Malay: \"Lee dari Sakura Denki\" becomes さくら電気(でんき)のリー.",
+        "ms": "の menyambung dua kata nama, dan yang lebih besar datang dahulu. Terbalik daripada bahasa Melayu: \"Lee dari Sakura Denki\" menjadi さくら電気(でんき)のリー."
+      }
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Your first day at a new office.",
+      "ms": "Hari pertama anda di pejabat baharu."
+    },
+    "lines": [
+      {
+        "speaker": "{森|もり}",
+        "text": "はじめまして。{森|もり}です。お{名前|なまえ}は？",
+        "gloss": {
+          "en": "Nice to meet you. I'm Mori. May I ask your name?",
+          "ms": "Selamat berkenalan. Saya Mori. Siapa nama anda?"
+        },
+        "romaji": "Hajimemashite. Mori desu. Onamae wa?"
+      },
+      {
+        "speaker": "リー",
+        "text": "リーです。マレーシアから{来|き}ました。",
+        "gloss": {
+          "en": "I'm Lee. I'm from Malaysia.",
+          "ms": "Saya Lee. Saya dari Malaysia."
+        },
+        "romaji": "Rī desu. Marēshia kara kimashita."
+      },
+      {
+        "speaker": "{森|もり}",
+        "text": "そうですか。お{仕事|しごと}は？",
+        "gloss": {
+          "en": "I see. And your job?",
+          "ms": "Oh, begitu. Apa pekerjaan anda?"
+        },
+        "romaji": "Sō desu ka. Oshigoto wa?"
+      },
+      {
+        "speaker": "リー",
+        "text": "エンジニアです。{森|もり}さんは？",
+        "gloss": {
+          "en": "I'm an engineer. And you?",
+          "ms": "Saya jurutera. Encik Mori pula?"
+        },
+        "romaji": "Enjinia desu. Mori-san wa?"
+      },
+      {
+        "speaker": "{森|もり}",
+        "text": "{私|わたし}は{営業|えいぎょう}です。{日本|にほん}は{初|はじ}めてですか。",
+        "gloss": {
+          "en": "I'm in sales. Is this your first time in Japan?",
+          "ms": "Saya di bahagian jualan. Ini kali pertama anda di Jepun?"
+        },
+        "romaji": "Watashi wa eigyō desu. Nihon wa hajimete desu ka."
+      },
+      {
+        "speaker": "リー",
+        "text": "はい、{初|はじ}めてです。よろしくお{願|ねが}いします。",
+        "gloss": {
+          "en": "Yes, it is. I look forward to working with you.",
+          "ms": "Ya, kali pertama. Harap dapat bekerjasama."
+        },
+        "romaji": "Hai, hajimete desu. Yoroshiku onegai shimasu."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "ja-me-1",
+      "type": "choose",
+      "prompt": "{私|わたし}はエンジニア___。",
+      "options": [
+        {
+          "text": "です",
+          "why": {
+            "en": "Right: noun + です.",
+            "ms": "Betul: kata nama + です."
+          }
+        },
+        {
+          "text": "ます",
+          "why": {
+            "en": "ます goes with verbs: 食(た)べます. A noun takes です.",
+            "ms": "ます untuk kata kerja: 食(た)べます. Kata nama guna です."
+          }
+        },
+        {
+          "text": "あります",
+          "why": {
+            "en": "あります means \"there is\", not \"am\".",
+            "ms": "あります bermaksud \"ada\", bukan \"ialah\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "\"I am a …\" = … です.",
+        "ms": "\"Saya (seorang) …\" = … です."
+      }
+    },
+    {
+      "id": "ja-me-2",
+      "type": "choose",
+      "prompt": "マレーシア___{来|き}ました。",
+      "options": [
+        {
+          "text": "から",
+          "why": {
+            "en": "Right: から = from.",
+            "ms": "Betul: から = dari."
+          }
+        },
+        {
+          "text": "まで",
+          "why": {
+            "en": "まで = until, as far as.",
+            "ms": "まで = hingga, sampai."
+          }
+        },
+        {
+          "text": "で",
+          "why": {
+            "en": "で marks where you do something, not where you come from.",
+            "ms": "で menunjukkan tempat melakukan sesuatu, bukan asal."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Place + から来(き)ました = I am from …",
+        "ms": "Tempat + から来(き)ました = Saya dari …"
+      }
+    },
+    {
+      "id": "ja-me-3",
+      "type": "choose",
+      "prompt": "___のリーです。",
+      "options": [
+        {
+          "text": "さくら{電気|でんき}",
+          "why": {
+            "en": "Right: company first, then の, then your name.",
+            "ms": "Betul: syarikat dahulu, kemudian の, kemudian nama anda."
+          }
+        },
+        {
+          "text": "{私|わたし}",
+          "why": {
+            "en": "私(わたし)のリー means \"my Lee\".",
+            "ms": "私(わたし)のリー bermaksud \"Lee milik saya\"."
+          }
+        },
+        {
+          "text": "リーさん",
+          "why": {
+            "en": "Do not repeat your name or add さん to it.",
+            "ms": "Jangan ulang nama sendiri atau tambah さん."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Company + の + name + です.",
+        "ms": "Syarikat + の + nama + です."
+      },
+      "cue": {
+        "en": "You introduce yourself to a client.",
+        "ms": "Anda memperkenalkan diri kepada pelanggan."
+      }
+    },
+    {
+      "id": "ja-me-4",
+      "type": "choose",
+      "prompt": "___はアミルさんです。",
+      "options": [
+        {
+          "text": "こちら",
+          "why": {
+            "en": "Right: こちら is the polite word for a person here.",
+            "ms": "Betul: こちら ialah perkataan sopan untuk orang di sini."
+          }
+        },
+        {
+          "text": "これ",
+          "why": {
+            "en": "これ is for things.",
+            "ms": "これ untuk benda."
+          }
+        },
+        {
+          "text": "ここ",
+          "why": {
+            "en": "ここ is a place: here.",
+            "ms": "ここ ialah tempat: di sini."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Introduce people with こちらは … です.",
+        "ms": "Perkenalkan orang dengan こちらは … です."
+      },
+      "cue": {
+        "en": "You introduce your colleague.",
+        "ms": "Anda memperkenalkan rakan sekerja."
+      }
+    },
+    {
+      "id": "ja-me-5",
+      "type": "build",
+      "target": "マレーシア から {来|き}ました。",
+      "rule": {
+        "en": "The place comes first, then から, then the verb at the end.",
+        "ms": "Tempat dahulu, kemudian から, kemudian kata kerja di hujung."
+      },
+      "distractors": [
+        "まで"
+      ]
+    },
+    {
+      "id": "ja-me-6",
+      "type": "build",
+      "target": "お{仕事|しごと} は {何|なん} ですか。",
+      "rule": {
+        "en": "か at the end makes a question. The word order stays the same.",
+        "ms": "か di hujung menjadikannya soalan. Susunan kata tidak berubah."
+      },
+      "distractors": [
+        "ます"
+      ]
+    },
+    {
+      "id": "ja-me-7",
+      "type": "listen",
+      "options": [
+        {
+          "text": "エンジニアです。",
+          "why": {
+            "en": "enjinia = an engineer.",
+            "ms": "enjinia = jurutera."
+          }
+        },
+        {
+          "text": "マレーシアです。",
+          "why": {
+            "en": "marēshia = Malaysia.",
+            "ms": "marēshia = Malaysia."
+          }
+        },
+        {
+          "text": "{会社員|かいしゃいん}です。",
+          "why": {
+            "en": "kaishain = a company employee.",
+            "ms": "kaishain = pekerja syarikat."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Job or country? Listen to the first sound.",
+        "ms": "Pekerjaan atau negara? Dengar bunyi pertama."
+      }
+    },
+    {
+      "id": "ja-me-8",
+      "type": "say",
+      "text": "はじめまして。{私|わたし}はリーです。マレーシアから{来|き}ました。",
+      "focus": [
+        "マレーシア"
+      ],
+      "rule": {
+        "en": "マレーシア: hold レー for two beats, ma-re-e-shi-a.",
+        "ms": "マレーシア: tahan レー selama dua rentak, ma-re-e-shi-a."
+      }
+    }
+  ],
+  "talk": {
+    "task": {
+      "en": "Introduce yourself to a new colleague: name, where you are from, your job. Then ask for their name.",
+      "ms": "Perkenalkan diri kepada rakan sekerja baharu: nama, asal dan pekerjaan. Kemudian tanya nama mereka."
+    },
+    "phrases": [
+      "{私|わたし}は…です。",
+      "…から{来|き}ました。",
+      "お{名前|なまえ}は？"
+    ],
+    "models": [
+      "はじめまして。{私|わたし}はタンです。マレーシアのペナンから{来|き}ました。エンジニアです。お{名前|なまえ}は？",
+      "こんにちは。{営業|えいぎょう}のプリヤです。マレーシアから{来|き}ました。{日本|にほん}は{初|はじ}めてです。よろしくお{願|ねが}いします。"
+    ]
+  },
+  "next": [
+    {
+      "kind": "episode",
+      "pack": "office",
+      "episode": "new_joiner"
+    },
+    {
+      "kind": "episode",
+      "pack": "health",
+      "episode": "clinic_registration"
+    },
+    {
+      "kind": "focus",
+      "pack": "ja-particles",
+      "topic": "wa_ga"
+    }
+  ]
+}

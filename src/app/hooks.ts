@@ -32,6 +32,7 @@ export type Route =
   | { name: 'primer'; chapter?: string }
   /** Role-plays: #/roleplay, or #/roleplay/<pack>/<episode> (src/roleplay). */
   | { name: 'roleplay'; packId?: string; episodeId?: string }
+  | { name: 'kana'; set?: string }
   /** The free talk arena: #/arena, #/arena/<place>/<partner>, and #/arena/prompt (the prompt builder; `from` presets it). */
   | { name: 'arena'; place?: string; partner?: string; from?: string }
   /** Class lessons: #/class, or #/class/<pack>/<chapter>/<part> (src/classlesson/plan.ts); …/print[/<kind>[-v]] is its booklet
@@ -92,6 +93,8 @@ export function parseRoute(hash: string): Route {
       return { name: 'primer', chapter: parts[1] };
     case 'roleplay':
       return { name: 'roleplay', packId: parts[1], episodeId: parts[2] ? currentEpisodeId(parts[2]) : undefined };
+    case 'kana':
+      return { name: 'kana', set: parts[1] };
     case 'arena':
       return { name: 'arena', place: parts[1], partner: parts[2], from: q.get('from') ?? undefined };
     case 'class':
@@ -134,7 +137,9 @@ export const href = {
     `#/focus${pack ? `/${encodeURIComponent(pack)}` : ''}${pack && opts.unit ? `/${encodeURIComponent(opts.unit)}` : ''}${opts.mode ? `?mode=${encodeURIComponent(opts.mode)}` : ''}`,
   /** Exam practice: #/exam, or #/exam/<5|6|7|mini>?mode=practice|timed. */
   exam: (kind?: string | number, mode?: string) => `#/exam${kind !== undefined ? `/${encodeURIComponent(String(kind))}` : ''}${kind !== undefined && mode ? `?mode=${encodeURIComponent(mode)}` : ''}`,
-  /** The English primer: #/primer, or #/primer/<chapter id>. */
+  /** One kana or first-kanji set (Japanese learners); the list is on #/primer. */
+  kana: (set: string) => `#/kana/${encodeURIComponent(set)}`,
+  /** First steps: #/primer, or #/primer/<chapter id>. */
   primer: (chapter?: string) => `#/primer${chapter ? `/${encodeURIComponent(chapter)}` : ''}`,
   /** Role-plays: #/roleplay (the list), or one episode's. */
   rolePlay: (packId?: string, episodeId?: string) => `#/roleplay${packId && episodeId ? `/${encodeURIComponent(packId)}/${encodeURIComponent(episodeId)}` : ''}`,

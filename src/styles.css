@@ -725,6 +725,9 @@ ruby rt { font-size: 0.55em; font-weight: 400; color: var(--muted); } ruby { rub
 .focus-lesson-group { margin-top: 14px; }
 .focus-lesson-group > h3 { margin: 0 0 8px; }
 .focus-pack-group { margin-top: 18px; }
+[data-testid='focus-silap'] { margin-top: 10px; }
+.focus-silap { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 2px; }
+.focus-silap a { display: inline-block; padding: 6px 0; font-weight: 600; }
 .focus-pack-group > h2 { margin: 0 0 4px; }
 .focus-pack { display: flex; gap: 12px; align-items: flex-start; color: inherit; text-decoration: none; }
 .focus-pack-icon { font-size: 2rem; line-height: 1; }
@@ -1094,6 +1097,32 @@ mark.focus-sound { font-weight: 700; }
   .screen.focus-class .rp-now > .rp-aid { grid-column: 1; }
   .screen.focus-class .rp-now > .card { grid-column: 2; grid-row: 1 / span 3; }
 }
+
+/* Kana and first kanji (src/screens/Kana.tsx), and the Japanese beginner chapters */
+.kana-shelves h2, .kana-shelf h3 { margin: 10px 0 2px; }
+.kana-shelves h2 { font-size: 1.1rem; }
+.kana-shelf h3 { font-size: 0.95rem; }
+.kana-sets { list-style: none; padding: 0; margin: 6px 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(9.5em, 1fr)); gap: 8px; }
+.kana-sets .btn.tile { width: 100%; height: 100%; }
+.kana-set.next { border-color: var(--accent); }
+.kana-sample { display: block; font-size: 1.25em; letter-spacing: 0.04em; white-space: nowrap; }
+.kana-chart { list-style: none; padding: 0; margin: 8px 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+.kana-chart.kanji { grid-template-columns: repeat(auto-fill, minmax(6.5em, 1fr)); }
+.kana-cell { width: 100%; height: 100%; min-height: 64px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding: 6px 2px; font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--line); border-radius: 10px; cursor: pointer; }
+.kana-cell:disabled { cursor: default; opacity: 1; }
+.kana-char { font-size: 1.7em; line-height: 1.2; }
+.kana-sound { font-size: 0.8rem; color: var(--muted); }
+.kana-gloss { font-size: 0.8rem; text-align: center; overflow-wrap: anywhere; }
+.kana-words { list-style: none; padding: 0; margin: 8px 0; display: flex; flex-direction: column; gap: 6px; text-align: left; }
+.kana-words li { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+.kana-word { font-size: 1.25em; }
+.kana-word-gloss { margin-left: auto; text-align: right; }
+.kana-prompt { font-size: 1.6em; text-align: center; margin: 8px 0; }
+.kana-prompt.jp { font-size: 2.6em; line-height: 1.2; }
+.kana-options .quiz-option { font-size: 1.15em; }
+.kana-entry strong { font-size: 1.3em; }
+.primer-romaji { margin: 0; }
+.primer-cue { display: flex; gap: 6px; align-items: flex-start; margin-bottom: 8px; }
 
 /* ---------- class lesson booklets (src/screens/ClassPrint.tsx; Sam, 22 Dec 2026: «print out the lesson ala Cikgu Sensai») ----------
    A paper preview on screen in every theme (the printout is black on white), A4 portrait on paper: Cikgu Sensai style worksheet
