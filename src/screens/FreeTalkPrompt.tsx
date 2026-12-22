@@ -9,7 +9,7 @@ import { AidPicker } from '../aid/AidPicker';
 import type { Band } from '../content/types';
 import { txIn } from '../focus/logic';
 import { FocusHeader, useFocusView } from '../focus/ui';
-import { buildPrompt, CEFR, MAX_WORDS, parseWords, wordsToPractise, type Correct } from '../freetalk/prompt';
+import { buildPrompt, CEFR, MAX_WORDS, ownName, parseWords, wordsToPractise, type Correct } from '../freetalk/prompt';
 import type { FreeTalkIndex } from '../freetalk/types';
 import { cl, t } from '../i18n';
 import { currentTarget, getProfile } from '../store';
@@ -35,10 +35,10 @@ export function FreeTalkPrompt({ index, from }: { index: FreeTalkIndex; from?: s
   const [state, setState] = useState<'copied' | 'failed' | null>(null);
 
   const scene = chosen
-    ? { place: `${txIn(chosen.place.title, ui)}. ${txIn(chosen.place.scene, ui)}`, partner: `${txIn(chosen.partner.role, ui)}. ${txIn(chosen.partner.about, ui)}`, situation: txIn(chosen.partner.situations[sit]?.scene, ui) }
+    ? { place: `${txIn(chosen.place.title, ui)}${ui === 'ja' ? '。' : '. '}${txIn(chosen.place.scene, ui)}`, partner: `${[txIn(chosen.partner.role, ui), ownName(chosen.partner.name, chosen.partner.role.en)].filter(Boolean).join(ui === 'ja' ? '、' : ', ')}${ui === 'ja' ? '。' : '. '}${txIn(chosen.partner.about, ui)}`, situation: txIn(chosen.partner.situations[sit]?.scene, ui) }
     : own;
   const list = [...new Set([...words, ...parseWords(more)])].slice(0, MAX_WORDS);
-  const built = buildPrompt({ target, support: s.supportLang === target ? (ui === target ? 'en' : ui) : s.supportLang, band, ...scene, words: list, aid, correct }, ui);
+  const built = buildPrompt({ target, support: s.supportLang === target ? (ui === target ? 'en' : ui) : s.supportLang, band, ...scene, notes: !!chosen, words: list, aid, correct }, ui);
   const text = edited ?? built;
   // Any choice rebuilds the text, so a hand edit never hides behind changed settings.
   const change = <T,>(set: (v: T) => void) => (v: T) => {

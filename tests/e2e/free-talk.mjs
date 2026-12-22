@@ -133,6 +133,7 @@ try {
   const box = page.getByTestId('prompt-text');
   await box.waitFor();
   check((await page.getByTestId('prompt-scene').inputValue()) === 'mamak/friend', 'the prompt builder opens on the same scene');
+  check((await box.inputValue()).includes('"you" in it means me'), 'the prompt says that "you" in the scene is the learner');
   await page.getByTestId('prompt-more').fill('deposit, tapau');
   const text = await box.inputValue();
   check(text.includes('deposit') && text.includes('tapau'), "the learner's own words are in the prompt");
