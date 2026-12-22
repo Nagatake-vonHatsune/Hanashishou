@@ -9,6 +9,7 @@
 //   public/content/packs/<pack>.json      compiled stories, ladders, minigames, vocab
 //   public/content/packs/<pack>.<lang>.json
 //   public/content/shared.<lang>.json
+//   public/content/ja/furigana.json          from content/targets/ja/furigana.json (small kana outside the scenes)
 //   public/content/<target>/levelcheck.json  from content/levelcheck/<target>.json (Level Check questions)
 //
 // The linter fails the build on broken references so writers find mistakes before players do.
@@ -494,6 +495,9 @@ for (const target of TARGETS) {
 }
 
 index.packs = index.byTarget.en?.packs ?? [];
+// Small kana for the Japanese outside the scenes, written by scripts/furigana.mjs. The unit test reports any text without them.
+writeJson(path.join(OUT, 'ja', 'furigana.json'), JSON.parse(fs.readFileSync(path.join(SRC, 'targets', 'ja', 'furigana.json'), 'utf8')));
+
 writeJson(path.join(OUT, 'index.json'), index);
 
 // Focus packs (English only): grammar, finish the email, free talk.

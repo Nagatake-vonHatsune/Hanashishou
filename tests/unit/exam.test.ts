@@ -92,6 +92,7 @@ describe('the TOEIC-style reading bank', () => {
     for (const x of questionsOf(bank.sets)) {
       expect(x.why.en.length, x.id).toBeGreaterThan(10);
       expect(x.why.ja?.length ?? 0, x.id).toBeGreaterThan(5);
+      expect(x.why.ms?.length ?? 0, `${x.id} Malay`).toBeGreaterThan(20);
     }
   });
 

@@ -78,12 +78,14 @@ try {
     check(!(await vis(page.locator('.kana-sound').first())), `[${id}] the readings can be hidden`);
     await page.getByTestId('kana-start').click();
     const asks = new Set();
+    let given = 0;
     for (let n = 0; n < 14 && !(await vis(page.getByTestId('kana-score'))); n++) {
       const ask = page.getByTestId('kana-ask');
       await ask.waitFor();
       const kind = await ask.getAttribute('data-ask');
       if (!asks.has(kind)) await shot(`fs-kana-${id}-ask-${kind}`);
       asks.add(kind);
+      given += await page.locator('[data-testid=kana-ask] ruby').count();
       if (kind === 'sound') await page.getByTestId('kana-listen').click();
       // The first question is missed on purpose: the miss shows what was picked, then the right one is taken.
       if (n === 0) {
@@ -95,6 +97,7 @@ try {
       await page.getByTestId('focus-next').click();
     }
     await page.getByTestId('kana-score').waitFor();
+    check(given === 0, `[${id}] no question gives the reading away over the kanji`);
     check(asks.size >= 3, `[${id}] a round asks in ${asks.size} ways (${[...asks].join(', ')})`);
     check(await vis(page.getByTestId('kana-missed-again')), `[${id}] and offers the missed one again`);
     await shot(`fs-kana-${id}-score`);
