@@ -11,15 +11,15 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 
 | Kind | Questions | Concepts | Fewest per concept | Below 6 (allowlisted) |
 |---|---:|---:|---:|---:|
-| Focus grammar packs and trouble spots | 630 | 59 | 1 | 7 (0) |
+| Focus grammar packs and trouble spots | 647 | 59 | 6 | 0 (0) |
 | Lesson items | 1340 | 27 | 20 | 0 (0) |
-| Finish the email: gaps | 111 | 15 | 5 | 1 (0) |
-| Exam practice (TOEIC-style reading) | 133 | 16 | 2 | 5 (0) |
+| Finish the email: gaps | 112 | 15 | 6 | 0 (0) |
+| Exam practice (TOEIC-style reading) | 150 | 16 | 6 | 0 (0) |
 | Level Check | 360 | 45 | 8 | 0 (0) |
 | Minigames in scenes | 249 | 9 | 9 | 0 (0) |
 | Recall checks in scenes | 225 | 225 | 1 | 225 (225) |
 | English primer practice (practice only, never in Redo) | 80 | 10 | 8 | 0 (0) |
-| **All** | **3128** | **406** | | |
+| **All** | **3163** | **406** | | |
 
 ## Allowlist
 
@@ -34,15 +34,15 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | `articles:fixed` | English | 14 |
 | `articles:general` | English | 11 |
 | `countables:agree` | English | 6 |
-| `countables:confusing` | English | 5 ⚠️ |
+| `countables:confusing` | English | 6 |
 | `countables:plural` | English | 8 |
 | `countables:quant` | English | 12 |
 | `countables:unc` | English | 14 |
 | `in-on-at:fixed` | English | 16 |
 | `in-on-at:place` | English | 12 |
 | `in-on-at:time` | English | 12 |
-| `in-on-at:transport` | English | 4 ⚠️ |
-| `in-on-at:zero` | English | 1 ⚠️ |
+| `in-on-at:transport` | English | 6 |
+| `in-on-at:zero` | English | 6 |
 | `ja-aspect:plans` | Japanese | 9 |
 | `ja-aspect:progress` | Japanese | 11 |
 | `ja-aspect:state` | Japanese | 10 |
@@ -69,13 +69,13 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | `ms-prepositions:time` | Malay | 12 |
 | `prepositions:dependent` | English | 17 |
 | `prepositions:jp_errors` | English | 10 |
-| `prepositions:place` | English | 4 ⚠️ |
+| `prepositions:place` | English | 6 |
 | `prepositions:time` | English | 14 |
 | `present-perfect:experience` | English | 10 |
-| `present-perfect:perfect_more` | English | 3 ⚠️ |
+| `present-perfect:perfect_more` | English | 6 |
 | `present-perfect:pp_ps` | English | 14 |
 | `present-perfect:since_for` | English | 14 |
-| `present-perfect:yet_already` | English | 4 ⚠️ |
+| `present-perfect:yet_already` | English | 6 |
 | `softening:advanced` | English | 12 |
 | `softening:conditionals` | English | 9 |
 | `softening:modals` | English | 9 |
@@ -83,7 +83,7 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | `sounds:lr` | English | 21 |
 | `sounds:mixed` | English | 8 |
 | `sounds:th` | English | 12 |
-| `sounds:th_voiced` | English | 4 ⚠️ |
+| `sounds:th_voiced` | English | 6 |
 | `tenses:future` | English | 12 |
 | `tenses:plans` | English | 10 |
 | `tenses:pp_ps` | English | 15 |
@@ -139,25 +139,25 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | `email:ms:opening` | Malay | 8 |
 | `email:ms:purpose` | Malay | 8 |
 | `email:ms:request` | Malay | 8 |
-| `email:ms:softener` | Malay | 5 ⚠️ |
+| `email:ms:softener` | Malay | 6 |
 
 ## Exam practice (TOEIC-style reading)
 
 | Concept | Learnt language | Questions |
 |---|---|---:|
 | `exam:agreement` | English | 8 |
-| `exam:comparison` | English | 4 ⚠️ |
+| `exam:comparison` | English | 6 |
 | `exam:conjunction` | English | 9 |
 | `exam:cross-reference` | English | 8 |
-| `exam:detail` | English | 14 |
-| `exam:inference` | English | 9 |
+| `exam:detail` | English | 17 |
+| `exam:inference` | English | 11 |
 | `exam:insert` | English | 8 |
-| `exam:main-idea` | English | 2 ⚠️ |
-| `exam:not-true` | English | 4 ⚠️ |
+| `exam:main-idea` | English | 6 |
+| `exam:not-true` | English | 6 |
 | `exam:preposition` | English | 10 |
 | `exam:pronoun` | English | 6 |
-| `exam:purpose` | English | 5 ⚠️ |
-| `exam:synonym` | English | 3 ⚠️ |
+| `exam:purpose` | English | 6 |
+| `exam:synonym` | English | 6 |
 | `exam:tense` | English | 12 |
 | `exam:vocabulary` | English | 11 |
 | `exam:word-form` | English | 20 |

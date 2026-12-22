@@ -2544,6 +2544,270 @@
     "ja_en": "Experience up to now: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = still there, has been = went and came back.",
     "ms": "Pengalaman sehingga kini: Have you ever been...? This is the first time I've been... the best I've ever seen. has gone = masih di sana; has been = pergi dan sudah kembali."
    }
+  },
+  {
+   "id": "pp-46",
+   "type": "choose",
+   "band": 2,
+   "topic": "yet_already",
+   "context": "Chat with a teammate at Aozora Electronics",
+   "prompt": "Don't worry about the meeting room: I've ___ booked it.",
+   "options": [
+    {
+     "text": "already",
+     "meaning": {
+      "en": "already = sooner than expected; in positives, before the participle: I've already booked it.",
+      "ja": "already ＝ もう（予想より早く）。肯定文で過去分詞の前：I've already booked it。",
+      "ja_en": "already = already (sooner than expected). In positives, before the past participle: I've already booked it.",
+      "ms": "already = lebih awal daripada dijangka; dalam ayat positif, sebelum participle: I've already booked it."
+     },
+     "why": {
+      "en": "Already goes between have and the participle in a positive sentence.",
+      "ja": "肯定文では already は have と過去分詞の間に入ります。",
+      "ja_en": "In positive sentences, already goes between have and the past participle.",
+      "ms": "Already diletakkan antara have dan participle dalam ayat positif."
+     }
+    },
+    {
+     "text": "yet",
+     "meaning": {
+      "en": "yet = in questions and negatives, at the end: Have you booked it yet?",
+      "ja": "yet ＝ 疑問文・否定文の文末：Have you booked it yet?",
+      "ja_en": "yet = at the end of questions and negatives: Have you booked it yet?",
+      "ms": "yet = dalam soalan dan ayat negatif, di hujung: Have you booked it yet?"
+     },
+     "why": {
+      "en": "Yet belongs in questions and negatives. This is a positive sentence: already.",
+      "ja": "yet は疑問文と否定文で使います。これは肯定文なので already。",
+      "ja_en": "yet is for questions and negatives. This is positive, so already.",
+      "ms": "Yet untuk soalan dan ayat negatif. Ini ayat positif: already."
+     }
+    },
+    {
+     "text": "still",
+     "meaning": {
+      "en": "still = something continuing: I'm still waiting; not before booked here.",
+      "ja": "still ＝ まだ続いている：I'm still waiting。ここでは booked の前に置かない。",
+      "ja_en": "still = still continuing: I'm still waiting. Not placed before booked here.",
+      "ms": "still = sesuatu yang masih berterusan: I'm still waiting; bukan sebelum booked di sini."
+     },
+     "why": {
+      "en": "Still means it is going on. The booking is done, so already.",
+      "ja": "still は続いていることを表します。予約は済んでいるので already。",
+      "ja_en": "still shows something continuing. The booking is done, so already.",
+      "ms": "Still bermaksud masih berlaku. Tempahan sudah selesai, jadi already."
+     }
+    }
+   ],
+   "rule": {
+    "en": "yet at the end of questions and negatives (Have you finished yet? He hasn't replied yet); already and just in positives, before the participle (I've just seen it).",
+    "ja": "yet は疑問文・否定文の最後（Have you finished yet? He hasn't replied yet）、already と just は肯定文で過去分詞の前（I've just seen it）。",
+    "ja_en": "yet at the end of questions and negatives (Have you finished yet? He hasn't replied yet), already and just in positives before the past participle (I've just seen it).",
+    "ms": "yet di hujung soalan dan ayat negatif (Have you finished yet? He hasn't replied yet); already dan just dalam ayat positif, sebelum participle (I've just seen it)."
+   }
+  },
+  {
+   "id": "pp-47",
+   "type": "fix",
+   "band": 3,
+   "topic": "yet_already",
+   "context": "Email to a client at Kenari Foods",
+   "sentence": "We have [yet] sent the invoice, so please check your inbox.",
+   "options": [
+    {
+     "text": "already",
+     "meaning": {
+      "en": "already = done sooner than expected, in a positive sentence: have already sent.",
+      "ja": "already ＝ もう済んだ（肯定文）：have already sent。",
+      "ja_en": "already = already done (positive sentence): have already sent.",
+      "ms": "already = sudah dibuat, dalam ayat positif: have already sent."
+     },
+     "why": {
+      "en": "The sentence is positive, so already, before the participle: we have already sent it.",
+      "ja": "肯定文なので already を過去分詞の前に：we have already sent it。",
+      "ja_en": "Since it is positive, already before the past participle: we have already sent it.",
+      "ms": "Ayat ini positif, jadi already, sebelum participle: we have already sent it."
+     }
+    },
+    {
+     "text": "still",
+     "meaning": {
+      "en": "still = continuing; in a negative it goes first: still haven't sent.",
+      "ja": "still ＝ 続いている。否定文では前に：still haven't sent。",
+      "ja_en": "still = continuing. In negatives it comes first: still haven't sent.",
+      "ms": "still = berterusan; dalam ayat negatif di hadapan: still haven't sent."
+     },
+     "why": {
+      "en": "Have still sent says nothing clear. The invoice has gone: already.",
+      "ja": "have still sent では意味が通りません。請求書は送ってあるので already。",
+      "ja_en": "have still sent makes no sense. The invoice has been sent, so already.",
+      "ms": "Have still sent tidak jelas maksudnya. Invois sudah dihantar: already."
+     }
+    },
+    {
+     "text": "ever",
+     "meaning": {
+      "en": "ever = at any time, in questions: Have you ever been to Osaka?",
+      "ja": "ever ＝ 今までに（疑問文）：Have you ever been to Osaka?",
+      "ja_en": "ever = ever, in questions: Have you ever been to Osaka?",
+      "ms": "ever = pada bila-bila masa, dalam soalan: Have you ever been to Osaka?"
+     },
+     "why": {
+      "en": "Ever asks about experience. For a task finished, use already.",
+      "ja": "ever は経験をたずねるときに使います。済んだ用事には already。",
+      "ja_en": "ever asks about experience. For a finished task, already.",
+      "ms": "Ever bertanya tentang pengalaman. Untuk tugas yang selesai, guna already."
+     }
+    }
+   ],
+   "corrected": "We have already sent the invoice, so please check your inbox.",
+   "rule": {
+    "en": "yet at the end of questions and negatives (Have you finished yet? He hasn't replied yet); already and just in positives, before the participle (I've just seen it).",
+    "ja": "yet は疑問文・否定文の最後（Have you finished yet? He hasn't replied yet）、already と just は肯定文で過去分詞の前（I've just seen it）。",
+    "ja_en": "yet at the end of questions and negatives (Have you finished yet? He hasn't replied yet), already and just in positives before the past participle (I've just seen it).",
+    "ms": "yet di hujung soalan dan ayat negatif (Have you finished yet? He hasn't replied yet); already dan just dalam ayat positif, sebelum participle (I've just seen it)."
+   }
+  },
+  {
+   "id": "pp-48",
+   "type": "choose",
+   "band": 4,
+   "topic": "perfect_more",
+   "context": "Business trip report for Midori Engineering",
+   "prompt": "When I got to KLIA, the flight to Osaka ___ already left.",
+   "options": [
+    {
+     "text": "had",
+     "meaning": {
+      "en": "had + participle = done before another past moment: had already left when I got there.",
+      "ja": "had ＋ 過去分詞 ＝ 過去のある時点より前に済んでいた：had already left。",
+      "ja_en": "had + past participle = completed before a point in the past: had already left.",
+      "ms": "had + participle = selesai sebelum satu ketika lalu: had already left when I got there."
+     },
+     "why": {
+      "en": "Two past events: the flight left first, then I arrived. The earlier one takes had.",
+      "ja": "過去の出来事が二つ。飛行機が先に出て、そのあと到着。先の出来事に had を使います。",
+      "ja_en": "Two past events: the plane left first, then I arrived. Use had for the earlier one.",
+      "ms": "Dua peristiwa lalu: pesawat berlepas dahulu, kemudian saya tiba. Yang lebih awal guna had."
+     }
+    },
+    {
+     "text": "has",
+     "meaning": {
+      "en": "has + participle = linked to now; this story is all in the past.",
+      "ja": "has ＋ 過去分詞 ＝ 今とつながる。この話はすべて過去。",
+      "ja_en": "has + past participle = connected to now. This story is all in the past.",
+      "ms": "has + participle = berkait dengan sekarang; cerita ini semuanya pada masa lalu."
+     },
+     "why": {
+      "en": "When I got there is past, so the earlier event needs had, not has.",
+      "ja": "when I got there が過去なので、それより前の出来事は has ではなく had。",
+      "ja_en": "when I got there is past, so the earlier event is had, not has.",
+      "ms": "When I got there ialah masa lalu, jadi peristiwa lebih awal perlu had, bukan has."
+     }
+    },
+    {
+     "text": "was",
+     "meaning": {
+      "en": "was + participle = passive (was left behind); the flight left by itself.",
+      "ja": "was ＋ 過去分詞 ＝ 受け身（was left behind）。飛行機は自分で出発した。",
+      "ja_en": "was + past participle = passive (was left behind). The plane departed by itself.",
+      "ms": "was + participle = pasif (was left behind); pesawat itu berlepas sendiri."
+     },
+     "why": {
+      "en": "Was left would mean someone left the flight somewhere. Say had already left.",
+      "ja": "was left だと誰かが飛行機を置いていった意味になります。had already left です。",
+      "ja_en": "was left would mean someone left the plane somewhere. It is had already left.",
+      "ms": "Was left bermaksud seseorang meninggalkan pesawat itu. Sebut had already left."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Have been + -ing for an activity still going on (since January); had + participle for something done before another past moment.",
+    "ja": "今も続いている活動には have been＋-ing（since January）、過去のある時点より前に終わったことには had＋過去分詞。",
+    "ja_en": "For an activity still continuing, have been + -ing (since January). For something finished before a point in the past, had + past participle.",
+    "ms": "Have been + -ing untuk aktiviti yang masih berterusan (since January); had + participle untuk sesuatu yang selesai sebelum satu titik lampau."
+   }
+  },
+  {
+   "id": "pp-49",
+   "type": "fix",
+   "band": 4,
+   "topic": "perfect_more",
+   "context": "Phone call with a client at Tsubame Components",
+   "sentence": "Sorry for the wait. I [am trying] to call you since ten o'clock.",
+   "options": [
+    {
+     "text": "have been trying",
+     "meaning": {
+      "en": "have been + -ing = an activity that started in the past and is still going on: since ten.",
+      "ja": "have been ＋ -ing ＝ 過去に始まり今も続いている動作：since ten。",
+      "ja_en": "have been + -ing = an action that started in the past and is still continuing: since ten.",
+      "ms": "have been + -ing = aktiviti yang bermula dahulu dan masih berterusan: since ten."
+     },
+     "why": {
+      "en": "Since ten o'clock links the past to now, so have been trying.",
+      "ja": "since ten o'clock は過去と今をつなぐので have been trying。",
+      "ja_en": "since ten o'clock connects the past and now, so have been trying.",
+      "ms": "Since ten o'clock menghubungkan masa lalu dengan sekarang, jadi have been trying."
+     }
+    },
+    {
+     "text": "was trying",
+     "meaning": {
+      "en": "was trying = in progress at a past moment; it does not reach now.",
+      "ja": "was trying ＝ 過去のある時点で進行中。今までは続かない。",
+      "ja_en": "was trying = in progress at a point in the past. It does not continue to now.",
+      "ms": "was trying = sedang berlaku pada satu ketika lalu; tidak sampai sekarang."
+     },
+     "why": {
+      "en": "Was trying stops in the past. With since, use have been trying.",
+      "ja": "was trying は過去で止まります。since と一緒なら have been trying。",
+      "ja_en": "was trying stops in the past. With since, have been trying.",
+      "ms": "Was trying berhenti pada masa lalu. Dengan since, guna have been trying."
+     }
+    },
+    {
+     "text": "tried",
+     "meaning": {
+      "en": "tried = one finished past action; since needs a perfect form.",
+      "ja": "tried ＝ 過去に一度済んだ動作。since には完了形が必要。",
+      "ja_en": "tried = a single completed past action. since needs a perfect form.",
+      "ms": "tried = satu tindakan lalu yang selesai; since perlu bentuk perfect."
+     },
+     "why": {
+      "en": "Since ten o'clock does not go with the past simple. Say have been trying.",
+      "ja": "since ten o'clock は過去形とは使いません。have been trying です。",
+      "ja_en": "since ten o'clock doesn't go with the past simple. It is have been trying.",
+      "ms": "Since ten o'clock tidak digunakan dengan past simple. Sebut have been trying."
+     }
+    }
+   ],
+   "corrected": "Sorry for the wait. I have been trying to call you since ten o'clock.",
+   "rule": {
+    "en": "Have been + -ing for an activity still going on (since January); had + participle for something done before another past moment.",
+    "ja": "今も続いている活動には have been＋-ing（since January）、過去のある時点より前に終わったことには had＋過去分詞。",
+    "ja_en": "For an activity still continuing, have been + -ing (since January). For something finished before a point in the past, had + past participle.",
+    "ms": "Have been + -ing untuk aktiviti yang masih berterusan (since January); had + participle untuk sesuatu yang selesai sebelum satu titik lampau."
+   }
+  },
+  {
+   "id": "pp-50",
+   "type": "build",
+   "band": 4,
+   "topic": "perfect_more",
+   "context": "Explaining a price change to a customer of Seri Mas Logistics",
+   "target": "Your order had shipped before the price went up.",
+   "distractors": [
+    "has"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Have been + -ing for an activity still going on (since January); had + participle for something done before another past moment.",
+    "ja": "今も続いている活動には have been＋-ing（since January）、過去のある時点より前に終わったことには had＋過去分詞。",
+    "ja_en": "For an activity still continuing, have been + -ing (since January). For something finished before a point in the past, had + past participle.",
+    "ms": "Have been + -ing untuk aktiviti yang masih berterusan (since January); had + participle untuk sesuatu yang selesai sebelum satu titik lampau."
+   }
   }
  ]
 }

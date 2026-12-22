@@ -2544,6 +2544,67 @@
     "ja_en": "Countable: many, few, a few, fewer, a number of. Uncountable: much, little, a little, less, an amount of.",
     "ms": "Boleh dikira: many, few, a few, fewer, a number of. Tak boleh dikira: much, little, a little, less, an amount of."
    }
+  },
+  {
+   "id": "cnt-46",
+   "type": "choose",
+   "band": 3,
+   "topic": "confusing",
+   "context": "Notice at the security desk of Aozora Electronics",
+   "prompt": "All ___ must show their pass at the gate.",
+   "options": [
+    {
+     "text": "personnel",
+     "meaning": {
+      "en": "personnel = the people who work somewhere; a group word with no -s.",
+      "ja": "personnel ＝ 職員（全体）。-s はつけない集合名詞。",
+      "ja_en": "personnel = staff (as a whole). A collective noun with no -s.",
+      "ms": "personnel = orang yang bekerja di sesuatu tempat; kata kumpulan tanpa -s."
+     },
+     "why": {
+      "en": "Personnel means the staff as a group: all personnel must show their pass.",
+      "ja": "personnel は職員全体を指します：all personnel must show their pass。",
+      "ja_en": "personnel refers to all the staff: all personnel must show their pass.",
+      "ms": "Personnel bermaksud kakitangan sebagai kumpulan: all personnel must show their pass."
+     }
+    },
+    {
+     "text": "personal",
+     "meaning": {
+      "en": "personal = an adjective meaning private or your own: personal data.",
+      "ja": "personal ＝ 形容詞「個人の」：personal data。",
+      "ja_en": "personal = adjective \"individual, private\": personal data.",
+      "ms": "personal = kata sifat, bermaksud peribadi: personal data."
+     },
+     "why": {
+      "en": "Personal (stress on PER) is an adjective, not people. The people are personnel (stress on NEL).",
+      "ja": "personal（PER を強く）は形容詞で、人ではありません。人は personnel（NEL を強く）。",
+      "ja_en": "personal (stress PER) is an adjective, not people. People are personnel (stress NEL).",
+      "ms": "Personal (tekanan pada PER) ialah kata sifat, bukan orang. Orangnya ialah personnel (tekanan pada NEL)."
+     }
+    },
+    {
+     "text": "personnels",
+     "meaning": {
+      "en": "personnels = not used; personnel is already plural in meaning.",
+      "ja": "personnels ＝ 使わない。personnel は意味がすでに複数。",
+      "ja_en": "personnels = not used. personnel is already plural in meaning.",
+      "ms": "personnels = tidak digunakan; personnel sudah bermaksud ramai."
+     },
+     "why": {
+      "en": "Like staff, personnel takes no -s: all personnel, not all personnels.",
+      "ja": "staff と同じく personnel に -s はつけません：all personnels ではなく all personnel。",
+      "ja_en": "Like staff, personnel takes no -s: all personnel, not all personnels.",
+      "ms": "Seperti staff, personnel tanpa -s: all personnel, bukan all personnels."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Easy to mix up: personnel (the staff, a group word with no -s) vs personal (an adjective: private, your own).",
+    "ja": "間違えやすい：personnel（職員、-s なしの集合名詞）と personal（形容詞：個人の）。",
+    "ja_en": "Easy to confuse: personnel (staff, collective noun with no -s) and personal (adjective: individual).",
+    "ms": "Mudah keliru: personnel (kakitangan, kata kumpulan tanpa -s) dengan personal (kata sifat: peribadi)."
+   }
   }
  ]
 }

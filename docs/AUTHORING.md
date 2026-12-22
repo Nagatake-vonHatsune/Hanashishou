@@ -310,8 +310,8 @@ home then lists it under that group's heading after the other packs. The trouble
 on the English that Japanese speakers most often get wrong: `articles` (a, an, the, no article), `countables`
 (plurals, uncountable nouns, many/much, fewer/less, verb agreement), `in-on-at` (in, on, at for time, place and
 transport, and no preposition before next, last, every, this) and `present-perfect` (present perfect or past simple,
-since/for/ago, yet/already, ever and been/gone, with have been doing and had done at band 4). Each has 45 items, 15 per
-band. Keep them apart from
+since/for/ago, yet/already, ever and been/gone, with have been doing and had done at band 4). Each has 45 items or more,
+15 to 18 per band (45 and 15 at first; more since the variety pass of 22 Dec 2026). Keep them apart from
 `tenses` and `prepositions`: reuse none of those packs' sentences, and point the rule notes at why the slip happens for
 a Japanese speaker (no articles, no plural marking, no countable/uncountable split, one particle に for in/on/at,
 and 〜しています covering both is doing and has done).

@@ -1287,6 +1287,52 @@
           }
         }
       ]
+    },
+    {
+      "id": "p5-057",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "p5-057-q1",
+          "prompt": "Of the three quotations we received, Seri Mas Logistics offered the ___ price.",
+          "options": [
+            "lower",
+            "lowest",
+            "low",
+            "most low"
+          ],
+          "answer": 1,
+          "skill": "comparison",
+          "why": {
+            "en": "\"Of the three\" compares more than two things, so use the superlative \"the lowest\". Short adjectives take -est, not \"most\".",
+            "ja": "「3つのうちで」と3つ以上を比べているので最上級の the lowest を使います。短い形容詞は most ではなく -est をつけます。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-058",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "p5-058-q1",
+          "prompt": "Shipping by sea costs less than shipping by air, but it is also considerably ___.",
+          "options": [
+            "slowly",
+            "slowest",
+            "more slow",
+            "slower"
+          ],
+          "answer": 3,
+          "skill": "comparison",
+          "why": {
+            "en": "The sentence compares sea and air (\"less than\"), so use the comparative \"slower\". \"Considerably\" can come before a comparative; \"more slow\" is not used for a short adjective.",
+            "ja": "海と空を比べている（less than）ので比較級の slower を使います。considerably は比較級の前に置けます。短い形容詞に more slow とは言いません。"
+          }
+        }
+      ]
     }
   ]
 }
