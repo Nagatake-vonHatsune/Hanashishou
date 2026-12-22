@@ -1,4 +1,4 @@
-// Sentence Builder (SPEC 8): assemble a sentence from word tiles, from the front or from the back.
+// Sentence Builder (SPEC 8): assemble a sentence from word tiles, front to back.
 
 import { useMemo, useState } from 'preact/hooks';
 import { t } from '../../i18n';
@@ -16,7 +16,6 @@ function SentenceBuilder({ data, hint, onDone, say }: MinigameProps<SentenceBuil
   const [salt] = useState(tileSalt);
   const tiles = useMemo(() => makeTiles(data.target, data.distractors, data.target.length * 7919 + salt), [data.target, data.distractors, salt]);
   const [s, setS] = useBuilder(target.length);
-  const back = data.direction === 'back';
   const textOf = (id: number) => tiles.find((x) => x.id === id)!.text;
   const full = s.slots.every((x) => x !== null);
   const update = (next: typeof s) => {
@@ -26,9 +25,7 @@ function SentenceBuilder({ data, hint, onDone, say }: MinigameProps<SentenceBuil
 
   return (
     <div class="game sentence-builder">
-      <div class="game-title">
-        {t('game.sentence_builder')} · {back ? t('game.sentence_builder.back') : t('game.sentence_builder.front')}
-      </div>
+      <div class="game-title">{t('game.sentence_builder')}</div>
       {hint && <BilingualText value={hint} class="game-hint" />}
       <div class={`sb-answer${s.solved ? ' done' : ''}`} aria-live="polite" data-testid="sb-answer">
         {s.slots.map((id, i) =>
@@ -50,7 +47,7 @@ function SentenceBuilder({ data, hint, onDone, say }: MinigameProps<SentenceBuil
                 type="button"
                 class={`tile${s.slots.includes(tile.id) ? ' used' : ''}`}
                 disabled={s.slots.includes(tile.id)}
-                onClick={() => setS(place(s, tile.id, back))}
+                onClick={() => setS(place(s, tile.id))}
                 data-tile={tile.text}
               >
                 {tile.text}

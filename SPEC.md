@@ -142,7 +142,7 @@ Each minigame is a self-contained module with a standard interface (input: promp
 
 **MVP minigames:**
 
-1. **Sentence Builder:** assemble a sentence from word tiles. Variants: build from the front, or build from the back (start with the end of the sentence).
+1. **Sentence Builder:** assemble a sentence from word tiles, front to back (the first word first). The build-from-the-back variant was dropped on 22 December 2026 (Sam: "Only have it front to back").
 2. **Phrase Fit:** fit phrase chunks together to complete a longer sentence (for example opener + request + reason + softener).
 
 3. **Vocabulary Trainer:** see section 8.1. Runs both as a standalone mode from Home and as a short minigame inside scenes.
@@ -242,12 +242,25 @@ A gentle way in for the lowest-level English learners, playing the part for Engl
 - Authoring rules and the build checks: docs/AUTHORING.md, "English primer". Logic and tests: `src/primer`, `src/screens/Primer.tsx`, `scripts/primer-content.ts`, `tests/unit/primer.test.ts`, `tests/e2e/offline-smoke.mjs` (step 10d).
 ## 8.5 Class lessons (授業プラン; Sam's request of 22 December 2026)
 
-A ready-to-teach two-hour English class for each part of every chapter, so a whole Saturday class can run from the app on a TV (Sam: "run a full class just using the content built into this system"). Route `#/class` (Home tile "Class lessons", shown when the learnt language is English) lists the lessons by setting; `#/class/<pack>/<chapter>/<part>` runs one. Plan: `src/classlesson/plan.ts` (pure); screen: `src/screens/ClassLesson.tsx`.
+A ready-to-teach two-hour class for each part of every chapter, in each learnt language, so a whole Saturday class can run from the app on a TV (Sam: "run a full class just using the content built into this system"). Route `#/class` (Home tile "Class lessons") lists the lessons by setting; `#/class/<pack>/<chapter>/<part>` runs one. Plan: `src/classlesson/plan.ts` (pure); screen: `src/screens/ClassLesson.tsx`.
 
 - **Lessons:** a chapter's episodes in twos (a lone last episode joins the lesson before it); the tutorial has none. Each lesson has seven timed parts, 120 minutes: warm-up 10 (a core grammar round: tenses, prepositions or softening, in turn), episode 1 with its opener 25, a Focus lesson that fits the chapter's situations 30 (`CHAPTER_FIT`; other chapters use `DEFAULT_FIT`), episode 2 (and 3) 20, a trouble-spot round 10 (a, an and the; plurals; in, on and at; present perfect; L, R and TH, in turn), a talk card that fits the chapter 15, and an exit check 10 (exam practice Part 5, practice mode). A one-episode chapter has no episode 2 part (100 minutes).
+- **Malay and Japanese** (22 December 2026, Sam: the three languages at equal content and quality): the same lessons by route, on that language's own stories, Focus lessons (`ms-…`, `ja-…`), talk cards and core grammar packs (`CLASS_FIT`). They have no exam practice, so the exit check is a grammar round from a core pack other than the warm-up's; the trouble-spot round uses the language's trouble-spot packs, or its third core pack until it has some. The level starts at about B1.
 - **Screen:** a timeline of the parts with their minutes, a clock for the current part (counting only, no sound), a teacher tip, and the part's steps, each a link to an existing screen. Keys: 1 to 4 open a step, → / PageDown the next part, ← / PageUp the previous. A step's screen shows a "Back to the class lesson" chip that returns to the same part. The last part offers to finish the lesson.
 - **Recording:** opening a lesson turns class view on (setting `focusView`), so its Focus steps record nothing unless the Record switch is on. Episodes and the exam check are the normal screens and count for the device's learner. The teacher's place in the lesson is kept in the tab's session storage only.
 - **Tests:** `tests/unit/class-lesson.test.ts` (every episode in exactly one lesson, timings, every step names content that exists, route round trip, place handling), `tests/e2e/class-lesson.mjs` (in the `check` workflow).
+
+## 8.6 Help levels for speaking practice (Sam's request of 22 December 2026)
+
+Role-plays and free talk share three help levels, picked before a round and changed at any time (Sam: "guided in class or solo play with the student given full aid some aid or no aid"). Code: `src/aid` (pure), picker `src/aid/AidPicker.tsx`, last choice in `settings.aid`; the first time, bands 1 and 2 start on Full and bands 3 and 4 on Some.
+
+| Level | The other person's words | The learner's turn |
+|---|---|---|
+| Full aid | heard and written | what to say, key words, a whole line to read out |
+| Some aid | heard; text on a tap | what to say, key words |
+| No aid | heard; text on a tap | what to say only |
+
+What to say always stays, because the other person's next line depends on it. With no usable voice, the other person's words are always written.
 
 # 9. Pattern cards and Framework Library
 

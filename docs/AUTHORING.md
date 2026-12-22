@@ -99,7 +99,7 @@ Every episode also has a `level`: `"starter"`, `"core"` or `"stretch"` (the buil
 - **Core:** everyday work and life with a problem to fix or a detail to check.
 - **Stretch:** more at stake, people who push back, longer replies (negotiation, disagreement, senior people).
 
-Mix the minigames: use `phrase_fit` and `vocab_quiz` as well as `sentence_builder` (and both `front` and `back` directions).
+Mix the minigames: use `phrase_fit` and `vocab_quiz` as well as `sentence_builder`.
 - They show at the top of each scene, in Browse, on Home and in Random.
 - They are visual support only, so screen readers skip them.
 - Keep them language-neutral (the same strip serves English, Japanese and Malay) and literal: place, objects, mood.
@@ -193,7 +193,7 @@ Line tags go at the end of the line. **Choice tags go inside the brackets**:
 "office_words":     { "type": "vocab_quiz", "words": ["deadline", "draft", "revert"], "count": 3 }
 ```
 
-- `direction`: `front` builds from the first word, `back` from the last word.
+- `direction`: optional, and only `front` (build from the first word). Building from the back was dropped on 22 Dec 2026 (Sam); the build rejects `back`.
 - Phrase Fit roles: `opener`, `request`, `reason`, `softener`, `detail`, `time`, `condition`, `check` (shown as slot labels).
 - A hint line can be added as `game.<id>.hint` in the pack's language files.
 
@@ -324,7 +324,7 @@ concept at least 6 different questions; `tests/unit/variety.test.ts` fails below
 |---|---|---|
 | `choose` | `prompt` with one `___`, `options` (3 or 4) | **The first option is right**; the screen shuffles them. Every option has a one-line `why`. The build fails if the right option is the longest (or the shortest) in more than 40% of a pack's choose items. |
 | `fix` | `sentence` with one `[wrong part]`, `options` (3 or 4), `corrected` | The learner taps the wrong part, then picks the correction. The first option is right; an empty `text` means "delete it". The build checks that the first option turns `sentence` into `corrected`. |
-| `build` | `target`, `distractors`, `direction` (`front`/`back`), optional `hint` | Played with the Sentence Builder minigame. |
+| `build` | `target`, `distractors`, optional `direction` (`front` only), optional `hint` | Played with the Sentence Builder minigame. |
 | `listen` | `options` (2 to 4, a minimal set), optional `frame` with one `___` | Practice packs only. The device voice says one option, drawn at random each showing (inside `frame` if given); the learner taps the one they heard. Every option is a real word with a `meaning`, and its `why` is the tip on making its sound. Not in the length-bias check. |
 | `say` | `text`, `focus` (the words with the sound, each in `text`) | Practice packs only. Listen (normal or slow), say it aloud, then rate it (clear, nearly, needs more practice: 1, 0.5, 0). Nothing is recorded or uploaded; the `rule` is the tip. |
 

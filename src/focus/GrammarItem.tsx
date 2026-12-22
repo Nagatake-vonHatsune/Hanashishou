@@ -215,7 +215,7 @@ function Build({ item, onDone, review }: ItemProps<TaskOf<'build'>>) {
   const [score, setScore] = useState<number | null>(review ? 0 : null);
   const [revealed, setRevealed] = useState(!!review);
   const Game = minigames.sentence_builder.component;
-  const data: SentenceBuilderData = { type: 'sentence_builder', direction: item.direction ?? 'front', target: item.target, distractors: item.distractors };
+  const data: SentenceBuilderData = { type: 'sentence_builder', direction: 'front', target: item.target, distractors: item.distractors };
   const hint = item.hint ? tx(item.hint, profile.settings.supportLang) : { en: t('focus.build.hint'), lang: 'en', placeholder: false };
   const reveal = () => {
     if (score !== null) return; // already built: nothing to reveal

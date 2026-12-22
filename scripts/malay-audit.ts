@@ -59,7 +59,7 @@ const NAMES = new Set(
   `aini aisyah arif daniel faiz farah hassan jess jie ken kenji kumar lee lily lim ling mila mina mira nira ong priya raju rina siti tan tanaka wei wong
    gasing ipoh kl kyoto lrt malaysia melaka melbourne osaka pinang sabah sentral tokyo
    bakery co dental grab hanashishou mynet myvi parts skybox smile sunny unlimited seri melayu thai pad mochi
-   alpha kilo tango victor whiskey vbk vkb wva em me my jx aa end rm shishi-ou`.split(/\s+/),
+   alpha kilo tango victor whiskey vbk vkb wva em me my mt aa end rm shishi-ou`.split(/\s+/),
 );
 const DIGITS = new Set('kosong sifar satu dua tiga empat lima enam tujuh lapan sembilan'.split(' '));
 const isSkipped = (t: string): boolean => {
