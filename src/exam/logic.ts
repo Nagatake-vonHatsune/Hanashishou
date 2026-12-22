@@ -115,3 +115,24 @@ export function splitBlanks(body: string): (string | { blank: number })[] {
 }
 
 export const LETTERS = ['A', 'B', 'C', 'D'];
+
+/**
+ * One question of a set on its own, for Redo my mistakes: Part 5 and 7 keep their texts; a Part 6 text shows the
+ * other blanks filled with their right answers and this question's blank as blank 1.
+ */
+export function singleQuestionSet(set: ExamSet, questionId: string): ExamSet | undefined {
+  const qi = set.questions.findIndex((q) => q.id === questionId);
+  if (qi < 0) return undefined;
+  const q = set.questions[qi];
+  if (set.part !== 6) return { ...set, questions: [q] };
+  const docs = (set.docs ?? []).map((d) => ({
+    ...d,
+    body: d.body.replace(/\{\{(\d)\}\}/g, (all, n: string) => {
+      const k = Number(n) - 1;
+      if (k === qi) return '{{1}}';
+      const other = set.questions[k];
+      return other ? other.options[other.answer] : all;
+    }),
+  }));
+  return { ...set, docs, questions: [q] };
+}

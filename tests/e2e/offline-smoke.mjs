@@ -535,7 +535,8 @@ try {
   const mistakeTile = page.getByTestId('game-mistakes');
   if (!(await mistakeTile.evaluate((el) => el.classList.contains('empty')))) {
     await mistakeTile.click();
-    await page.locator('[data-testid=recall-redo], .sentence-builder, .phrase-fit').first().waitFor({ timeout: 3000 });
+    // Each redo view shows its note (a new question of the concept) once loaded; a recall check is asked again.
+    await page.locator('[data-testid=redo-note], [data-testid=recall-redo], [data-testid=redo-next]').first().waitFor({ timeout: 5000 });
     await shot('19-redo-mistakes');
   } else throw new Error('game room: no mistakes recorded after playing with first options');
 
@@ -618,7 +619,7 @@ try {
   await page.getByTestId('focus-view-personal').click();
   await page.evaluate(() => (location.hash = '#/games'));
   await page.getByTestId('game-mistakes').click();
-  await page.locator('[data-testid^=focus-item-], [data-testid=recall-redo], .sentence-builder, .phrase-fit').first().waitFor({ timeout: 3000 });
+  await page.locator('[data-testid=redo-note], [data-testid=recall-redo], [data-testid=redo-next]').first().waitFor({ timeout: 5000 });
   console.log(`  ✓ Focus packs work offline: grammar round (${[...focusTypes].join(', ')}), email with models and self-check, free talk in class view`);
 
   // 10c. Exam practice (English only): a Part 7 set in practice mode with feedback, then a timed Part 6 run to results.

@@ -287,6 +287,16 @@ English learners' packs; Malay and Japanese learners have their own (see "Focus 
   Aozora Electronics, Tsubame Components, Kenari Foods, Seri Mas Logistics, Hoshizora Trading, Mutiara Digital,
   Midori Engineering. Keep grammar rules to mainstream modern usage, as in standard learner grammars.
 
+**Concepts and variety** (Sam, 22 Dec 2026): every question has a concept (`src/concepts`), and Redo my mistakes asks a
+different question of the concept the learner missed. Most concepts come from data you already write: a grammar item's
+`<pack>:<topic>`, a lesson item's slip (`slip:<lang>:<error type>`, the type most of its wrong options share; `register`
+when only blunt options miss), an email gap's part (`email:<lang>:<part>`), an exam question's `skill`, a scene
+minigame's type. So pick topics, error types and parts with care: they decide which questions stand in for each other.
+An item, lesson item, gap or exam question may set `"concept"` to override the derived key (rarely needed). Give every
+concept at least 6 different questions; `tests/unit/variety.test.ts` fails below that unless the concept is in
+`VARIETY_ALLOWLIST` (scripts/variety-lib.ts) with a reason. After adding questions run `npm run variety:doc` to refresh
+`docs/variety.md`.
+
 **Grammar** (`kind: "grammar"`): `topics` (key → label) and `items`. Each item has `id`, `band`, `topic`, `context`
 (one line: the work situation) and `rule` (the short rule note), plus one of:
 

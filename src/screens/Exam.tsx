@@ -10,7 +10,7 @@ import { currentTarget, type ExamRun } from '../store';
 import { tx } from '../focus/logic';
 import { BilingualText } from '../nodes/BilingualText';
 import { clock, guideFor, LETTERS, percent, pickSession, questionsOf, shuffleSessionOptions, scoreSession, splitBlanks, timeLimit, type ExamScore } from '../exam/logic';
-import { examRuns, examSeen, saveRun } from '../exam/record';
+import { examRuns, examSeen, recordExamAnswers, saveRun } from '../exam/record';
 import { EXAM_KINDS, EXAM_PARTS, type ExamBank, type ExamDoc, type ExamKind, type ExamMode, type ExamQuestion, type ExamSet } from '../exam/types';
 
 const parseKind = (k?: string): ExamKind | undefined => (k === 'mini' ? 'mini' : EXAM_PARTS.find((p) => String(p) === k));
@@ -105,6 +105,7 @@ function ExamRunScreen({ bank, kind, mode, onAgain }: { bank: ExamBank; kind: Ex
     const seconds = Math.round((Date.now() - started) / 1000);
     const run: ExamRun = { at: Date.now(), kind, mode, right: score.right, total: score.total, seconds, byPart: score.byPart };
     saveRun(run, sets.map((s) => s.id));
+    recordExamAnswers(sets, answers);
     setResult({ score, seconds });
     window.scrollTo(0, 0);
   };
@@ -186,7 +187,7 @@ function DocView({ doc, set, first, answers, reveal }: { doc: ExamDoc; set: Exam
   );
 }
 
-function SetView({ set, first, answers, mode, onPick }: { set: ExamSet; first: number; answers: Record<string, number>; mode: ExamMode; onPick: (q: ExamQuestion, i: number) => void }) {
+export function SetView({ set, first, answers, mode, onPick }: { set: ExamSet; first: number; answers: Record<string, number>; mode: ExamMode; onPick: (q: ExamQuestion, i: number) => void }) {
   const { settings } = useProfile();
   return (
     <div class="exam-set" data-testid="exam-set" data-part={set.part}>

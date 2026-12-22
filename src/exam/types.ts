@@ -27,6 +27,7 @@ export interface ExamQuestion {
   answer: number; // index of the right option
   skill: string; // what the item tests (see EXAM_SKILLS)
   why: Text3; // why the answer is right (and the trap, where there is one)
+  concept?: string; // overrides the derived concept "exam:<skill>" (src/concepts)
 }
 
 export interface ExamSet {

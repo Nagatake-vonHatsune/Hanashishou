@@ -16,7 +16,8 @@ import type { Band, BuyTimePhrase, ContentIndex, EpisodeMeta, Opener, PackData }
 import { pickBuyTime, shouldOffer } from './buytime';
 import type { MinigameResult } from '../minigames/types';
 import type { FeedbackLine } from '../feedback';
-import { clearGame, clearRecall, missGame, missRecall } from '../mistakes';
+import { missGame, missRecall, rightOnConcept, rightRecall } from '../mistakes';
+import { sceneGameConcept } from '../concepts';
 
 export type Item =
   | { id: string; kind: 'line'; speaker: string; text: string; explain?: string; notes: NoteTag[]; loop: boolean; recall?: RecallCheck }
@@ -223,7 +224,8 @@ export class Player {
       const label = this.lastTags.get('recall') ?? '';
       this.items.push({ id: uid(), kind: 'recall-result', correct, label });
       const where = { target: currentTarget(), packId: this.o.packId, episodeId: this.o.episode.id, sceneId: this.scene.id, label };
-      if (correct) clearRecall(where.target, where.packId, where.sceneId, label);
+      // A right answer clears an earlier miss once some time has passed (not the retry straight after a miss).
+      if (correct) rightRecall(where.target, where.packId, where.episodeId, label);
       else {
         const options = this.interaction.choices.map((c) => c.text);
         missRecall({ ...where, prompt: this.lastText, options, answer: this.interaction.choices.findIndex((c) => c.tags.has('correct')) });
@@ -276,8 +278,11 @@ export class Player {
     if (this.interaction.kind !== 'game') return;
     this.signal({ kind: 'minigame', value: result.score });
     const gameId = this.interaction.gameId;
-    if (result.mistakes.length) missGame({ target: currentTarget(), packId: this.o.packId, episodeId: this.o.episode.id, gameId });
-    else clearGame(currentTarget(), this.o.packId, gameId);
+    // Concept: the minigame type (scene-game:<lang>:<type>); Redo asks another game of that type.
+    const data = this.o.pack.minigames[gameId];
+    const concept = data ? sceneGameConcept(currentTarget(), data) : undefined;
+    if (result.mistakes.length) missGame({ target: currentTarget(), packId: this.o.packId, episodeId: this.o.episode.id, gameId, ...(concept ? { concept } : {}) });
+    else if (concept) rightOnConcept(currentTarget(), concept, `${this.o.packId}/${gameId}`);
     this.items.push({ id: uid(), kind: 'game-result', score: result.score, mistakes: result.mistakes.length });
     this.unblock();
   }

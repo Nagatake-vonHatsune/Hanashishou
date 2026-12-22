@@ -3,7 +3,7 @@
 
 import { applySignal } from '../app/signals';
 import { SPEAK_VALUES, type SpeakRating } from '../level';
-import { clearFocus, missFocus } from '../mistakes';
+import { clearFocus, missFocus, rightOnConcept } from '../mistakes';
 import { currentTarget, getProfile, update } from '../store';
 import { feedsLevel, isClean, isStretch } from './logic';
 import type { Band } from '../content/types';
@@ -45,18 +45,39 @@ function signal(kind: 'minigame' | 'speak', band: FocusBand, value: number): Rec
   return change === 'up' ? { levelUp: state.band } : {};
 }
 
+/** How one answer meets Redo my mistakes (see src/mistakes): the concept it tests and, in Redo, which record it
+ *  answers. Without a concept (older callers and tests), a clean answer clears the same item's record, as before. */
+export interface ConceptOpts {
+  concept?: string;
+  redo?: boolean; // answered in Redo my mistakes: a right answer clears the concept at once
+  repeat?: boolean; // the concept had no other question, so this one was asked again
+}
+
 /** A grammar item, an email (gap choices) or a lesson item (`lesson`: `pack` is then the lesson id): minigame
- *  accuracy, and a mistake unless it went perfectly (for a lesson item, a wrong or a blunt pick). */
-export function recordScored(pack: string, unit: string, band: FocusBand, score: number, opts: { mistakes?: boolean; signal?: boolean; lesson?: boolean } & RecordOpts = {}): Recorded {
+ *  accuracy, and a mistake unless it went perfectly (for a lesson item, a wrong or a blunt pick). With a concept, a
+ *  miss joins that concept's record and a clean answer on a question not missed before clears it (src/mistakes). */
+export function recordScored(pack: string, unit: string, band: FocusBand, score: number, opts: { mistakes?: boolean; signal?: boolean; lesson?: boolean } & ConceptOpts & RecordOpts = {}): Recorded {
   if (opts.record === false) return {};
   saveUnit(pack, unit, score);
   const target = currentTarget();
   if (opts.mistakes !== false) {
-    if (isClean(score)) clearFocus(target, pack, unit);
+    if (opts.concept) {
+      if (isClean(score)) rightOnConcept(target, opts.concept, `${pack}/${unit}`, { redo: opts.redo, repeat: opts.repeat });
+      else missFocus({ target, focusPack: pack, unitId: unit, concept: opts.concept, ...(opts.lesson ? { lesson: true } : {}) });
+    } else if (isClean(score)) clearFocus(target, pack, unit);
     else missFocus({ target, focusPack: pack, unitId: unit, ...(opts.lesson ? { lesson: true } : {}) });
   }
   // Redo my mistakes does not feed the level (as in scenes): it is practice of something already scored.
   return opts.signal === false ? {} : signal('minigame', band, score);
+}
+
+/** One email gap as a question of its concept (email:<lang>:<part>): right register first time or not. Called for
+ *  each gap when the email is finished; the email's own score goes through recordScored with mistakes: false. */
+export function recordGap(pack: string, gapUnit: string, concept: string, clean: boolean, opts: ConceptOpts & RecordOpts = {}) {
+  if (opts.record === false) return;
+  const target = currentTarget();
+  if (clean) rightOnConcept(target, concept, `${pack}/${gapUnit}`, { redo: opts.redo, repeat: opts.repeat });
+  else missFocus({ target, focusPack: pack, unitId: gapUnit, concept });
 }
 
 /** A free-talk card: the learner's own speak-aloud rating. */

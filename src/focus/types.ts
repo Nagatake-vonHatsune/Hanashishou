@@ -86,6 +86,7 @@ interface ItemBase {
   topic: string; // key into the pack's topics
   context: string; // the work situation (Malaysia), in English
   rule: Text3; // the short rule note
+  concept?: string; // overrides the derived concept "<pack>:<topic>" (src/concepts)
 }
 
 /** Choose the right form. The first option is the right one (the screen shuffles them). */
@@ -163,6 +164,7 @@ export interface EmailGap {
   id: string; // appears in the body as {{id}}
   part: GapPart;
   options: GapOption[];
+  concept?: string; // overrides the derived concept "email:<lang>:<part>" (src/concepts)
 }
 
 export interface Email {
@@ -243,6 +245,7 @@ interface LessonItemBase {
   prompt?: string; // English: the question or situation
   options: LessonOption[];
   rule?: Text3;
+  concept?: string; // overrides the derived concept "slip:<lang>:<error type>" (src/concepts)
 }
 /** (a) Tap every sentence that works: correct answers at two or three levels plus one or two wrong ones. */
 export interface ChoiceItem extends LessonItemBase { kind: 'choice' }

@@ -7,6 +7,7 @@ import { t } from '../i18n';
 import { BilingualText } from '../nodes/BilingualText';
 import { pickRound, tx, txIn, type RoundMode } from './logic';
 import { recordScored, unitRecord } from './record';
+import { grammarConcept } from '../concepts';
 import { GrammarItemView } from './GrammarItem';
 import { useFocusKeys } from './keys';
 import { bandLabel, FocusHeader, LevelUp, useFocusView } from './ui';
@@ -42,7 +43,7 @@ export function GrammarRound({ pack, meta, mode, topic }: { pack: GrammarPack; m
     if (i < scores.length) return setI(i + 1);
     const item = items[i];
     // Class view records nothing for the device's learner unless the Record switch is on.
-    const r = recordScored(pack.id, item.id, item.band, score, { record, ...(pack.practice ? { signal: false } : {}) });
+    const r = recordScored(pack.id, item.id, item.band, score, { record, concept: grammarConcept(pack.id, item), ...(pack.practice ? { signal: false } : {}) });
     if (r.levelUp) setLevelUp(r.levelUp);
     setScores([...scores, score]);
     setI(i + 1);

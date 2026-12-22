@@ -26,7 +26,7 @@ Exam practice gives English learners TOEIC-style reading practice in the layout 
 
 - `band` 2 to 4 (about B1 to C1), as elsewhere in the app.
 - `docs[].kind`: email, notice, ad, article, chat, schedule, form, letter, memo, review, invoice, web. Paragraphs are split by a blank line.
-- `skill`: word-form, tense, agreement, preposition, conjunction, pronoun, vocabulary, comparison, insert, main-idea, detail, inference, not-true, synonym, purpose, cross-reference.
+- `skill`: word-form, tense, agreement, preposition, conjunction, pronoun, vocabulary, comparison, insert, main-idea, detail, inference, not-true, synonym, purpose, cross-reference. The skill is the question's concept (`exam:<skill>`, src/concepts): a wrong answer goes to Redo my mistakes, which asks another question of the same skill, so keep at least 6 questions per skill (`tests/unit/variety.test.ts`, `docs/variety.md`). An optional `concept` on a question overrides it.
 - `why`: English is required; add Japanese (Malay falls back to English). Explain the rule or point to the line in the text, in a sentence or two.
 
 ## Rules the build checks

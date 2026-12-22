@@ -9,7 +9,8 @@ import { t } from '../i18n';
 import { say } from '../app/say';
 import { BilingualText } from '../nodes/BilingualText';
 import { tx, txIn, type RoundMode } from './logic';
-import { draftFor, recordScored, saveDraft } from './record';
+import { draftFor, recordGap, recordScored, saveDraft } from './record';
+import { emailGapConcept, emailGapId } from '../concepts';
 import { useFocusKeys } from './keys';
 import { bandLabel, FocusHeader, LevelUp, Meaning, nextUnitHref, useFocusView } from './ui';
 import { newSalt, shuffledIdx } from './shuffle';
@@ -18,7 +19,7 @@ import { FOCUS_BANDS, type Email, type EmailPack, type FocusPackMeta, type Text3
 type Step = 'brief' | 'gaps' | 'write' | 'models';
 
 
-function BriefList({ email, sl }: { email: Email; sl: string }) {
+export function BriefList({ email, sl }: { email: Email; sl: string }) {
   return (
     <dl>
       <dt>{t('focus.email.who')}</dt><dd><BilingualText value={tx(email.brief.who, sl)} /></dd>
@@ -67,8 +68,12 @@ export function EmailRun({ pack, meta, email, selfCheck, mode }: { pack: EmailPa
       recorded.current = true;
       // Right register first time, per gap (a revealed gap does not count): minigame accuracy for the level, and a
       // redo if any slipped. A class run saves nothing unless the Record switch is on.
-      const score = gapOrder.filter((g) => !nextRevealed[g.id] && g.options[nextTries[g.id]?.[0] ?? -1]?.register === 'right').length / gapOrder.length;
-      const r = recordScored(pack.id, email.id, email.band, score, { record });
+      const clean = (g: (typeof gapOrder)[number]) => !nextRevealed[g.id] && g.options[nextTries[g.id]?.[0] ?? -1]?.register === 'right';
+      const score = gapOrder.filter(clean).length / gapOrder.length;
+      // Each gap is a question of its concept (email:<lang>:<part>): a slipped one goes to Redo my mistakes, where a gap
+      // of the same part from another email is asked. A clean email also clears a record saved before concepts.
+      const r = recordScored(pack.id, email.id, email.band, score, { record, mistakes: score >= 1 });
+      for (const g of gapOrder) recordGap(pack.id, emailGapId(email.id, g.id), emailGapConcept(currentTarget(), g), clean(g), { record });
       if (r.levelUp) setLevelUp(r.levelUp);
     }
   };

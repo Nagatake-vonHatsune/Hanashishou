@@ -2,7 +2,7 @@
   "name": "hanashishou",
   "private": true,
   "version": "0.9.0",
-  "description": "Hanashishou 話匠: an offline English speaking-practice game",
+  "description": "Hanashishou \u8a71\u5320: an offline English speaking-practice game",
   "type": "module",
   "scripts": {
     "content": "tsx scripts/build-content.ts",
@@ -18,7 +18,8 @@
     "lang:sync": "tsx scripts/sync-lang.ts",
     "lang:review": "tsx scripts/lang-review.ts",
     "audit:malay": "tsx scripts/malay-audit.ts",
-    "audit:links": "tsx scripts/ledger-links.ts"
+    "audit:links": "tsx scripts/ledger-links.ts",
+    "variety:doc": "tsx scripts/variety-doc.ts"
   },
   "license": "UNLICENSED",
   "dependencies": {
