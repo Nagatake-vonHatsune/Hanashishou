@@ -49,6 +49,11 @@ describe('readings outside the scenes', () => {
     }
   });
 
+  it('leaves no kanji without a reading', () => {
+    const bare = Object.entries(map).filter(([text, spans]) => [...text.matchAll(/\p{Script=Han}/gu)].some((m) => !spans.some(([s, e]) => m.index >= s && m.index < e)));
+    expect(bare.map(([text]) => text).slice(0, 20), 'fix OVERRIDES in scripts/furigana.mjs').toEqual([]);
+  });
+
   it('reads dates and counters by their number', () => {
     const all = Object.entries(map).flatMap(([text, spans]) => spans.map(([s, e, r]) => ({ text, word: text.slice(s, e), before: text.slice(0, s), r })));
     for (const x of all) {
