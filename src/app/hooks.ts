@@ -30,6 +30,8 @@ export type Route =
   | { name: 'focus'; pack?: string; unit?: string; mode?: string; target?: LinkTarget; topic?: string }
   | { name: 'exam'; kind?: string; mode?: string }
   | { name: 'primer'; chapter?: string }
+  /** The free talk arena: #/arena, #/arena/<place>/<partner>, and #/arena/prompt (the prompt builder; `from` presets it). */
+  | { name: 'arena'; place?: string; partner?: string; from?: string }
   /** Class lessons: #/class, or #/class/<pack>/<chapter>/<part> (src/classlesson/plan.ts); …/print[/<kind>[-v]] is its booklet
    *  (src/screens/ClassPrint.tsx; print is '' for the default student copy). */
   | { name: 'class'; id?: string; print?: string };
@@ -86,6 +88,8 @@ export function parseRoute(hash: string): Route {
       return { name: 'exam', kind: parts[1], mode: q.get('mode') ?? undefined };
     case 'primer':
       return { name: 'primer', chapter: parts[1] };
+    case 'arena':
+      return { name: 'arena', place: parts[1], partner: parts[2], from: q.get('from') ?? undefined };
     case 'class':
       return { name: 'class', id: parts.length >= 4 ? parts.slice(1, 4).join('/') : undefined, ...(parts.length >= 5 && parts[4] === 'print' ? { print: parts[5] ?? '' } : {}) };
     case 'focus':
@@ -128,6 +132,10 @@ export const href = {
   exam: (kind?: string | number, mode?: string) => `#/exam${kind !== undefined ? `/${encodeURIComponent(String(kind))}` : ''}${kind !== undefined && mode ? `?mode=${encodeURIComponent(mode)}` : ''}`,
   /** The English primer: #/primer, or #/primer/<chapter id>. */
   primer: (chapter?: string) => `#/primer${chapter ? `/${encodeURIComponent(chapter)}` : ''}`,
+  /** The free talk arena: the places, or one partner. */
+  arena: (place?: string, partner?: string) => `#/arena${place && partner ? `/${encodeURIComponent(place)}/${encodeURIComponent(partner)}` : ''}`,
+  /** Its prompt builder, optionally set to «<place>/<partner>». */
+  arenaPrompt: (from?: string) => `#/arena/prompt${from ? `?from=${encodeURIComponent(from)}` : ''}`,
   /** Class lessons: #/class, or one lesson by its id «<pack>/<chapter>/<part>». */
   classLesson: (id?: string) => `#/class${id ? '/' + id.split('/').map(encodeURIComponent).join('/') : ''}`,
   classPrint: (id: string, arg?: string) => `#/class/${id.split('/').map(encodeURIComponent).join('/')}/print${arg ? '/' + arg : ''}`,
