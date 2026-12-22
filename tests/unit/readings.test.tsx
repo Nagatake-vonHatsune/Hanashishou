@@ -95,6 +95,8 @@ describe('drawing the readings', () => {
     expect(shown(<p>会議</p>)).toBe('会議[かいぎ]');
     expect(shown(<p>「{'会議'}」</p>)).toBe('「会議[かいぎ]」');
     expect(shown(<>{['会議', ' / ', '会議']}</>)).toBe('会議[かいぎ] / 会議[かいぎ]');
+    // one piece in a button, whose children are laid out in a row
+    expect((<button>明日、会議です。</button>).props.children).toMatchObject({ type: 'kana-text' });
     expect(shown(<option>会議</option>)).toBe('会議');
     expect(shown(<p>{withReadings('会議')}</p>)).toBe('会議[かいぎ]');
     expect((<p title="会議">x</p>).props.title).toBe('会議');
