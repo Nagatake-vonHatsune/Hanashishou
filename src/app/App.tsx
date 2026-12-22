@@ -78,7 +78,8 @@ export function App() {
 
   const { uiLang, theme, textSize, contrast } = profile.settings;
   setUiLang(uiLang);
-  setReadings(showFurigana(profile) ? readings : null);
+  // The kana sets ask for the reading, so nothing gives it away there.
+  setReadings(route.name !== 'kana' && showFurigana(profile) ? readings : null);
   useEffect(() => {
     const root = document.documentElement;
     root.lang = uiLang;
