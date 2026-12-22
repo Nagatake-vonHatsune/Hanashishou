@@ -13,6 +13,7 @@ import { t } from '../i18n';
 import { again, kanaKey, kanaRound, setsOf, suggestedSet, type Face, type KanaEntry, type KanaQuestion } from '../kana/logic';
 import { KANA_SCRIPTS, type KanaBank, type KanaSet } from '../kana/types';
 import { BilingualText } from '../nodes/BilingualText';
+import { ActionLine } from '../nudge/ActionLine';
 import { primerRecords, recordChapter } from '../primer/logic';
 import { currentTarget } from '../store';
 
@@ -227,7 +228,7 @@ function Ask({ q, onDone }: { q: KanaQuestion; onDone: (ok: boolean) => void }) 
   const jpAsk = q.ask === 't';
   return (
     <article class="card focus-item kana-ask" data-testid="kana-ask" data-ask={q.ask}>
-      <p class="card-kicker">{t(`kana.ask.${q.ask}.${q.show}`)}</p>
+      <ActionLine kind={q.ask === 'sound' ? 'listen' : 'pick'} text={t(`kana.ask.${q.ask}.${q.show}`)} />
       {q.ask === 'sound' ? (
         <div class="row">
           <button type="button" class="btn primary" onClick={() => play()} data-testid="kana-listen">🔊 {t('focus.listen.play')}</button>

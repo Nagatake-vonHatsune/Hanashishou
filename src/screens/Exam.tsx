@@ -9,6 +9,7 @@ import { t } from '../i18n';
 import { currentTarget, type ExamRun } from '../store';
 import { tx } from '../focus/logic';
 import { BilingualText } from '../nodes/BilingualText';
+import { ActionLine } from '../nudge/ActionLine';
 import { clock, guideFor, LETTERS, percent, pickSession, questionsOf, shuffleSessionOptions, scoreSession, splitBlanks, timeLimit, type ExamScore } from '../exam/logic';
 import { examRuns, examSeen, recordExamAnswers, saveRun } from '../exam/record';
 import { MIXED_SIZE_LIST, MIXED_SIZES, mixedKind, parseMixedKind } from '../exam/mixed';
@@ -207,6 +208,7 @@ export function SetView({ set, first, answers, mode, onPick }: { set: ExamSet; f
   const { settings } = useProfile();
   return (
     <div class="exam-set" data-testid="exam-set" data-part={set.part}>
+      <ActionLine kind="exam" text={set.docs?.length ? undefined : t('exam.mixed.choose')} />
       {(set.docs ?? []).map((d, i) => <DocView key={i} doc={d} set={set} first={first} answers={answers} reveal={mode === 'practice'} />)}
       {set.questions.map((q, qi) => {
         const n = first + qi;

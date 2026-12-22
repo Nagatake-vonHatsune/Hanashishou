@@ -4,9 +4,9 @@ import { useContext, useEffect, useState } from 'preact/hooks';
 import { sayAll, stopAll } from '../app/say';
 import { bi, t, cl } from '../i18n';
 import { minigames } from '../minigames/registry';
-import { getProfile } from '../store';
+import { getProfile, type Settings } from '../store';
 import { PlayContext, type PlayContextValue } from './context';
-import type { Interaction as I, Player } from '../app/player';
+import type { Interaction as I, Item, Player } from '../app/player';
 import type { ReplyOption } from '../replies/traps';
 import type { SpeakRating } from '../level';
 import { assistShows } from '../app/options';
@@ -25,7 +25,7 @@ export function InteractionBar(props: { interaction: I; player: Player; onFinish
   return (
     <>
       {(interaction.kind === 'choices' || interaction.kind === 'speak') && <Asking player={player} />}
-      <Guide key={`${kind}-${player.items.length}`} kind={kind} situation={situationFor(kind, player, ctx)} />
+      <Guide key={`${kind}-${player.items.length}`} kind={kind} who={whoWaits(player, ctx)} situation={situationFor(kind, player, ctx)} said={kind === 'start' && player.openerPending} />
       <Steps {...props} />
     </>
   );
@@ -36,6 +36,19 @@ export function awaitingLines(player: Player) {
   if (player.interaction.kind !== 'choices' && player.interaction.kind !== 'speak') return [];
   const lastYou = player.items.map((i) => i.kind).lastIndexOf('you');
   return player.items.slice(lastYou + 1).flatMap((i) => (i.kind === 'line' ? [i] : []));
+}
+
+/** What to read now, outlined in the conversation: the turn being answered or, while Continue waits, the newest line. */
+export function readNow(player: Player, guidance: Settings['guidance'] = 'full'): Item[] {
+  const last = player.items[player.items.length - 1];
+  if (player.interaction.kind === 'continue' && !player.interaction.start && guidance !== 'minimal' && (last?.kind === 'line' || last?.kind === 'narration')) return [last];
+  return awaitingLines(player);
+}
+
+/** The name of the person whose line is being answered (none when the student speaks first). */
+function whoWaits(player: Player, ctx: PlayContextValue): string | undefined {
+  const last = awaitingLines(player).pop();
+  return last && (ctx.characters[last.speaker]?.name ?? last.speaker);
 }
 
 /**

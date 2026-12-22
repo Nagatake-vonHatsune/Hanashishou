@@ -244,7 +244,7 @@ function Run({ rp, pack, packId, episodeId, nextId }: { rp: RolePlay; pack: Pack
   const past = phase === 'turn' ? turn : phase === 'catch' && picked !== null ? rp.turns.length : 0;
 
   return (
-    <div class={`${cls} roleplay`} data-testid="roleplay" data-phase={phase}>
+    <div class={`${cls} roleplay`} data-testid="roleplay" data-phase={phase} data-no-nudge={person || undefined}>
       <FocusHeader title={`🎭 ${cl(`episode.${episodeId}.title`, packId)}`} back={href.rolePlay()} />
 
       {phase === 'setup' && (

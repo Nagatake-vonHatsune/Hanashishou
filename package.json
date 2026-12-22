@@ -11,7 +11,7 @@
     "build": "npm run content && tsc --noEmit && vite build",
     "preview": "vite preview --host",
     "test": "vitest run",
-    "test:e2e": "node tests/e2e/focus-class.mjs && node tests/e2e/focus-lesson.mjs && node tests/e2e/link-params.mjs && node tests/e2e/offline-smoke.mjs && node tests/e2e/class-lesson.mjs && node tests/e2e/roleplay.mjs && node tests/e2e/first-steps.mjs && node tests/e2e/free-talk.mjs",
+    "test:e2e": "node tests/e2e/focus-class.mjs && node tests/e2e/focus-lesson.mjs && node tests/e2e/nudge.mjs && node tests/e2e/link-params.mjs && node tests/e2e/offline-smoke.mjs && node tests/e2e/class-lesson.mjs && node tests/e2e/roleplay.mjs && node tests/e2e/first-steps.mjs && node tests/e2e/free-talk.mjs",
     "test:e2e:lesson": "node tests/e2e/focus-lesson.mjs",
     "check:lessons": "tsx scripts/check-lessons.ts",
     "deploy": "npm run build && wrangler deploy",

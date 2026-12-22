@@ -4,6 +4,7 @@ import { useMemo, useState } from 'preact/hooks';
 import { t } from '../../i18n';
 import { plain, tiles as splitTiles } from '../../i18n/text';
 import { BilingualText } from '../../nodes/BilingualText';
+import { ActionLine } from '../../nudge/ActionLine';
 import { Furi } from '../../nodes/Furigana';
 import { builderScore, makeTiles, tileSalt } from './logic';
 import { check, CHECKS_BEFORE_REVEAL, place, remove, reveal, useBuilder } from './useBuilder';
@@ -27,6 +28,7 @@ function SentenceBuilder({ data, hint, onDone, say }: MinigameProps<SentenceBuil
   return (
     <div class="game sentence-builder">
       <div class="game-title">{t('game.sentence_builder')}</div>
+      {!s.solved && <ActionLine kind="build" />}
       {hint && <BilingualText value={hint} class="game-hint" />}
       <div class={`sb-answer${s.solved ? ' done' : ''}`} aria-live="polite" data-testid="sb-answer">
         {s.slots.map((id, i) =>

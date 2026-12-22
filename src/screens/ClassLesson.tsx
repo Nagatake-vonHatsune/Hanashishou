@@ -4,7 +4,7 @@
 // The plan is src/classlesson/plan.ts. The teacher's place is kept in the tab's session storage, never in the profile. Opening a
 // lesson turns class view on, so the Focus steps record nothing; episodes and the exam check still count for this device's learner.
 // …/print is the lesson's booklet on A4 (src/screens/ClassPrint.tsx).
-import { useEffect, useMemo, useState } from 'preact/hooks';
+import { useEffect, useLayoutEffect, useMemo, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { CLASS_FIT, classLessons, goStage, parsePlace, placeFor, stepHref, type ClassLesson, type ClassPlace, type ClassStep } from '../classlesson/plan';
 import { loadFocusIndex, loadFocusPack, loadIndex } from '../content/loader';
@@ -152,7 +152,8 @@ function LessonRun({ lesson, labels, uiLang, classView }: { lesson: ClassLesson;
     return () => clearInterval(id);
   }, []);
   const go = (i: number) => setPlace((p) => goStage(p, i, lesson.stages.length, Date.now()));
-  useEffect(() => {
+  // Before the paint (as in focus/keys.ts): a key pressed the moment a part shows goes to that part, not the one before.
+  useLayoutEffect(() => {
     // Keys: 1 to 4 open a step, → / PageDown the next part, ← / PageUp the previous (a two-button clicker is enough).
     const onKey = (e: KeyboardEvent) => {
       if (e.ctrlKey || e.metaKey || e.altKey) return;

@@ -3,6 +3,7 @@
 import { useMemo, useState } from 'preact/hooks';
 import { bi, packOfKey, t } from '../i18n';
 import { BilingualText } from '../nodes/BilingualText';
+import { ActionLine } from '../nudge/ActionLine';
 import { SharedMeanings } from './SharedMeanings';
 import { getProfile } from '../store';
 import { questionFor, seededRng, type ModeChoice, type Question } from './quiz';
@@ -108,6 +109,7 @@ export function VocabQuiz({
         <span class="chip">{t(`vocab.mode.${q.mode}`)}</span>
         {!single && <span class="muted small">{t('vocab.progress', { n: i + 1, total: items.length })}</span>}
       </div>
+      <ActionLine kind="pick" />
       <p class="quiz-prompt">{t(`vocab.q.${q.mode}`, { word: item.word })}</p>
       {q.sentence && <p class="quiz-sentence">{q.sentence}</p>}
       <div class="quiz-options">

@@ -8,6 +8,7 @@ import { href, useProfile } from '../app/hooks';
 import { t } from '../i18n';
 import { say } from '../app/say';
 import { BilingualText } from '../nodes/BilingualText';
+import { ActionLine } from '../nudge/ActionLine';
 import { tx, txIn, type RoundMode } from './logic';
 import { draftFor, recordGap, recordScored, saveDraft } from './record';
 import { emailGapConcept, emailGapId } from '../concepts';
@@ -144,6 +145,7 @@ export function EmailRun({ pack, meta, email, selfCheck, mode }: { pack: EmailPa
       ) : (
         <section class="card focus-brief" data-testid="email-brief">
           <h2 class="card-kicker">📋 {t('focus.email.brief')}</h2>
+          {step === 'brief' && <ActionLine kind="brief" />}
           <BriefList email={email} sl={sl} />
           {step === 'brief' && <button type="button" class="btn primary" onClick={() => setStep('gaps')} data-testid="email-start">✉️ {t('focus.email.start')}</button>}
         </section>
@@ -177,6 +179,7 @@ export function EmailRun({ pack, meta, email, selfCheck, mode }: { pack: EmailPa
       {step === 'gaps' && active && (
         <section class="card" data-testid="email-gap">
           <p class="card-kicker">{t('focus.email.gap', { n: gapOrder.indexOf(active) + 1, total: gapOrder.length, part: t(`focus.part.${active.part}`) })}</p>
+          <ActionLine kind="email" />
           <div class="quiz-options" lang={currentTarget()}>
             {order(`${email.id}-${active.id}`, active.options.length).map((i, n) => {
               const o = active.options[i];
@@ -250,6 +253,7 @@ export function EmailRun({ pack, meta, email, selfCheck, mode }: { pack: EmailPa
       {(step === 'write' || step === 'models') && (
         <section class="card" data-testid="email-own">
           <h2 class="card-kicker">✍️ {t('focus.email.writeOwn')} · {t(`focus.part.${email.write.part}`)}</h2>
+          {step === 'write' && <ActionLine kind="write" />}
           <BilingualText value={tx(email.write.task, sl)} />
           <textarea
             class="focus-draft"

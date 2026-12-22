@@ -10,6 +10,7 @@ import { useProfile } from '../app/hooks';
 import { BilingualText } from '../nodes/BilingualText';
 import { Furi } from '../nodes/Furigana';
 import { minigames } from '../minigames/registry';
+import { ActionLine, type ActionKind } from '../nudge/ActionLine';
 import type { MinigameResult } from '../minigames/types';
 import type { PackData, SentenceBuilderData } from '../content/types';
 import { fixDisplay, itemScore, parseFix, tx, txIn } from './logic';
@@ -155,7 +156,7 @@ function Fix({ item, onDone, review }: ItemProps<TaskOf<'fix'>>) {
   const lastPick = tried[tried.length - 1];
   return (
     <>
-      <p class="muted small">{found ? t('focus.fix.choose') : t('focus.fix.tap')}</p>
+      {found ? <ActionLine kind="correct" text={t('focus.fix.choose')} /> : <ActionLine kind="find" text={t('focus.fix.tap')} />}
       <p class="focus-tokens" lang={currentTarget()} aria-label={plain(fixDisplay(item.sentence))}>
         {parts.tokens.map((tok, i) => (
           <button
@@ -217,7 +218,7 @@ function Build({ item, onDone, review }: ItemProps<TaskOf<'build'>>) {
   const [revealed, setRevealed] = useState(!!review);
   const Game = minigames.sentence_builder.component;
   const data: SentenceBuilderData = { type: 'sentence_builder', direction: 'front', target: item.target, distractors: item.distractors };
-  const hint = item.hint ? tx(item.hint, profile.settings.supportLang) : { en: t('focus.build.hint'), lang: 'en', placeholder: false };
+  const hint = item.hint ? tx(item.hint, profile.settings.supportLang) : undefined;
   const reveal = () => {
     if (score !== null) return; // already built: nothing to reveal
     setRevealed(true);
@@ -396,11 +397,14 @@ function Say({ item, onDone, review }: ItemProps<TaskOf<'say'>>) {
   );
 }
 
-/** The task alone (kicker and item), without the pack's labels: the grammar item card below and the English primer. */
+/** The line at the top of each task. Fix has two steps and Build is the Sentence Builder game: both write their own. */
+const ACTION: Partial<Record<TaskItem['type'], ActionKind>> = { choose: 'gap', listen: 'listen', say: 'say' };
+
+/** The task alone (action line and item), without the pack's labels: the grammar item card below and the English primer. */
 export function GrammarTask({ item, onDone, review }: ItemProps<TaskItem>) {
   return (
     <>
-      <p class="card-kicker">{t(`focus.type.${item.type}`)}</p>
+      {ACTION[item.type] && <ActionLine kind={ACTION[item.type]!} />}
       {item.type === 'choose' && <Choose item={item} onDone={onDone} review={review} />}
       {item.type === 'fix' && <Fix item={item} onDone={onDone} review={review} />}
       {item.type === 'build' && <Build item={item} onDone={onDone} review={review} />}
