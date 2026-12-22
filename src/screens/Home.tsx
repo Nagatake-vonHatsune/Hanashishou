@@ -135,6 +135,9 @@ export function Home() {
             🔥 {t('warmup.title')} <span class="sub">{t('warmup.home.sub')}</span>
           </a>
           {profile.settings.targetLang === 'en' && (
+            <a class="btn tile" href={href.classLesson()} data-testid="home-class">📋 {t('classlesson.title')} <span class="sub">{t('classlesson.home.sub')}</span></a>
+          )}
+          {profile.settings.targetLang === 'en' && (
             <a class="btn tile" href={href.exam()} data-testid="home-exam">📝 {t('exam.title')} <span class="sub">{t('exam.home.sub')}</span></a>
           )}
           {primerTile && profile.level.band !== 1 && primerTile}

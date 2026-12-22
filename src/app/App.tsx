@@ -28,6 +28,7 @@ import { TEXT_SCALE } from './options';
 import { loadProfile, update } from '../store';
 import { loadVoices } from '../speech';
 import { t } from '../i18n';
+import { ClassLessonScreen, loadClassPlace } from '../screens/ClassLesson';
 
 export function App() {
   const [ready, setReady] = useState(false);
@@ -164,17 +165,25 @@ export function App() {
       case 'katakata':
         screen = <FromKatakata ui={route.ui} />;
         break;
+      case 'class':
+        screen = <ClassLessonScreen id={route.id} key={route.id ?? 'list'} />;
+        break;
       default:
         screen = <Home />;
     }
   const onboarding = !profile.settings.firstRunDone && route.name !== 'play' && route.name !== 'katakata';
   const chipUrl = chip && !onboarding ? chipHref(chip.chip) : null;
+  // A step opened from a class lesson: a chip back to the lesson (the place lives in the tab's session storage).
+  const classPlace = !onboarding && route.name !== 'class' && route.name !== 'home' ? loadClassPlace() : null;
   return (
     <>
       {chipUrl && chip && (
         <nav class="return-chip-bar">
           <a class="return-chip" href={chipUrl} rel="noopener" aria-label={t('link.back.aria')} data-testid="return-chip" data-concept={chip.chip.concept}>{t('link.back.katakata')}</a>
         </nav>
+      )}
+      {classPlace && (
+        <a class="class-chip" href={href.classLesson(classPlace.id)} data-testid="class-chip">📋 {t('classlesson.back')}</a>
       )}
       {route.name === 'play' && !askTarget ? screen : <main class="app-main">{screen}</main>}
       <UpdateBanner />

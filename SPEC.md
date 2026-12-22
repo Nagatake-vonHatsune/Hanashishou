@@ -236,6 +236,14 @@ A gentle way in for the lowest-level English learners, playing the part for Engl
 - **Phone or class view:** the Focus switch, class bar and keys (→ next step, ← back; during practice the task's own keys; P plays the conversation; H hides the support text). Class view records nothing unless the Record switch is on.
 - **Support text:** Japanese and Malay for every meaning and explanation, first drafts for native review (`docs/translation-review.md`, "English primer").
 - Authoring rules and the build checks: docs/AUTHORING.md, "English primer". Logic and tests: `src/primer`, `src/screens/Primer.tsx`, `scripts/primer-content.ts`, `tests/unit/primer.test.ts`, `tests/e2e/offline-smoke.mjs` (step 10d).
+## 8.5 Class lessons (授業プラン; Sam's request of 22 December 2026)
+
+A ready-to-teach two-hour English class for each part of every chapter, so a whole Saturday class can run from the app on a TV (Sam: "run a full class just using the content built into this system"). Route `#/class` (Home tile "Class lessons", shown when the learnt language is English) lists the lessons by setting; `#/class/<pack>/<chapter>/<part>` runs one. Plan: `src/classlesson/plan.ts` (pure); screen: `src/screens/ClassLesson.tsx`.
+
+- **Lessons:** a chapter's episodes in twos (a lone last episode joins the lesson before it); the tutorial has none. Each lesson has seven timed parts, 120 minutes: warm-up 10 (a core grammar round: tenses, prepositions or softening, in turn), episode 1 with its opener 25, a Focus lesson that fits the chapter's situations 30 (`CHAPTER_FIT`; other chapters use `DEFAULT_FIT`), episode 2 (and 3) 20, a trouble-spot round 10 (a, an and the; plurals; in, on and at; present perfect; L, R and TH, in turn), a talk card that fits the chapter 15, and an exit check 10 (exam practice Part 5, practice mode). A one-episode chapter has no episode 2 part (100 minutes).
+- **Screen:** a timeline of the parts with their minutes, a clock for the current part (counting only, no sound), a teacher tip, and the part's steps, each a link to an existing screen. Keys: 1 to 4 open a step, → / PageDown the next part, ← / PageUp the previous. A step's screen shows a "Back to the class lesson" chip that returns to the same part. The last part offers to finish the lesson.
+- **Recording:** opening a lesson turns class view on (setting `focusView`), so its Focus steps record nothing unless the Record switch is on. Episodes and the exam check are the normal screens and count for the device's learner. The teacher's place in the lesson is kept in the tab's session storage only.
+- **Tests:** `tests/unit/class-lesson.test.ts` (every episode in exactly one lesson, timings, every step names content that exists, route round trip, place handling), `tests/e2e/class-lesson.mjs` (in the `check` workflow).
 
 # 9. Pattern cards and Framework Library
 
