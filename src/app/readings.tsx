@@ -10,13 +10,13 @@ import { Fragment, options } from 'preact';
 import type { ComponentChildren, VNode } from 'preact';
 import type { Furigana } from '../content/types';
 import type { Profile } from '../store';
-import { rubyNodes } from '../nodes/Furigana';
+import { kanaPiece, rubyNodes } from '../nodes/Furigana';
 
 const HAN = /\p{Script=Han}/u;
 /** A stretch of Japanese inside an English or Malay sentence. Same pattern as scripts/ja-texts.mjs. */
 export const JA_RUN = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}ー々〜～、。！？…・「」（）0-9]*\p{Script=Han}[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}ー々〜～、。！？…・「」（）0-9]*/gu;
 /** Elements whose text is not drawn as normal text, or that already carry readings. */
-const SKIP = new Set(['ruby', 'rt', 'rp', 'option', 'title', 'textarea', 'text', 'tspan', 'style', 'script']);
+const SKIP = new Set(['kana-text', 'ruby', 'rt', 'rp', 'option', 'title', 'textarea', 'text', 'tspan', 'style', 'script']);
 
 let readings: Furigana | null = null;
 /** The readings of the scenes loaded so far, for scene lines shown elsewhere (Phrasebook, results). */
@@ -55,8 +55,7 @@ export function withReadings(text: string, map: Furigana | null = readings): Com
   return out;
 }
 
-const convert = (child: ComponentChildren): ComponentChildren =>
-  typeof child === 'string' ? withReadings(child) : Array.isArray(child) ? child.map(convert) : child;
+const convert = (child: ComponentChildren): ComponentChildren => (typeof child === 'string' ? kanaPiece(withReadings(child)) : Array.isArray(child) ? child.map(convert) : child);
 
 const before = options.vnode;
 options.vnode = (vnode: VNode) => {
