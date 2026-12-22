@@ -92,7 +92,7 @@
       { "q": "What are you doing for the dinner?", "options": ["Helping to plan it", "Cooking all the food", "Paying for everyone"] }
     ]
   },
-  "miku_karaoke": {
+  "karaoke_night": {
     "kind": "scene",
     "easy": "Your colleague Mira loves to sing. She sings at every office party. Tonight she is taking the team to karaoke.",
     "text": "Your colleague Mira loves singing, and she sings at every office event. Tonight, she's taking the whole team to a karaoke centre.",
@@ -102,17 +102,17 @@
       { "q": "Who is going to karaoke tonight?", "options": ["The whole team", "Only you and Mira", "Mira's family"] }
     ]
   },
-  "miku_drinks_run": {
+  "drinks_run": {
     "kind": "scene",
-    "easy": "Your friend Miku has a concert tomorrow. The band practised all afternoon. Everyone is thirsty. Someone needs to buy drinks.",
-    "text": "Your friend Miku has a concert tomorrow, and the band has been rehearsing all afternoon. Everyone is tired and thirsty, and someone needs to go and buy drinks.",
+    "easy": "Your friend, a singer, has a concert tomorrow. The band practised all afternoon. Everyone is thirsty. Someone needs to buy drinks.",
+    "text": "Your friend, a singer, has a concert tomorrow, and the band has been rehearsing all afternoon. Everyone is tired and thirsty, and someone needs to go and buy drinks.",
     "check": { "q": "Why does someone need to buy drinks?", "options": ["Everyone is thirsty after a long rehearsal", "It is someone's birthday", "The concert is starting"] },
     "alts": [
-      { "q": "When is Miku's concert?", "options": ["Tomorrow", "Tonight", "Next week"] },
-      { "q": "Who is Miku?", "options": ["Your friend", "Your manager", "Your sister"] }
+      { "q": "When is the concert?", "options": ["Tomorrow", "Tonight", "Next week"] },
+      { "q": "Who is the singer?", "options": ["Your friend", "Your manager", "Your sister"] }
     ]
   },
-  "miku_market": {
+  "hotpot_market": {
     "kind": "scene",
     "easy": "Tonight there is a concert. After the show, the crew will eat hotpot together. You must buy the vegetables at the market.",
     "text": "There's a concert tonight, and afterwards the whole crew will eat hotpot together. You've been put in charge of buying the vegetables at the market.",
@@ -122,7 +122,7 @@
       { "q": "When will the crew eat together?", "options": ["After the concert", "Before the concert", "Tomorrow morning"] }
     ]
   },
-  "miku_sore_throat": {
+  "sore_throat": {
     "kind": "scene",
     "easy": "You work for a singer on a concert tour. Your job: fix problems, so the singer can think about the music.",
     "text": "You work as an assistant on a singer's concert tour. Your job is to sort out problems quickly, so that the singer can focus on the music.",
@@ -132,7 +132,7 @@
       { "q": "Where do you work?", "options": ["On a concert tour", "At a music school", "In a recording studio"] }
     ]
   },
-  "miku_encore": {
+  "concert_encore": {
     "kind": "scene",
     "easy": "Tonight you are a volunteer at a concert. You work behind the stage. You help the singers before the show.",
     "text": "Tonight you're volunteering backstage at a concert. Your job is to help the performers with anything they need before the show.",
@@ -142,7 +142,7 @@
       { "q": "Why are you at the concert tonight?", "options": ["You are a volunteer", "You bought a ticket", "You are one of the singers"] }
     ]
   },
-  "jinx_board_game": {
+  "board_game_cafe": {
     "kind": "notice",
     "from": "Board game café",
     "title": "Welcome!",
@@ -154,7 +154,7 @@
       { "q": "Where are you?", "options": ["At a board game café", "At a toy shop", "At a library study area"] }
     ]
   },
-  "jinx_library": {
+  "quiet_library": {
     "kind": "notice",
     "from": "City library",
     "title": "Study areas",
@@ -166,7 +166,7 @@
       { "q": "What kind of area is this?", "options": ["A quiet study area", "A children's play area", "A café"] }
     ]
   },
-  "jinx_bike_shop": {
+  "bike_shop": {
     "kind": "notice",
     "from": "Bike repair shop",
     "title": "Repairs",
@@ -178,17 +178,17 @@
       { "q": "What is this notice about?", "options": ["Bike repairs", "Bike rental", "Selling used bikes"] }
     ]
   },
-  "jinx_late_parts": {
+  "late_parts": {
     "kind": "scene",
-    "easy": "Your friend Jinx makes drones in her workshop. She ordered many small motors from a supplier. She needs them for her drones.",
-    "text": "Your friend Jinx builds drones in her own workshop. She ordered a box of tiny motors from a supplier, and she can't finish her drones without them.",
-    "check": { "q": "What did Jinx order?", "options": ["Tiny motors for her drones", "A new welding machine", "Paint"] },
+    "easy": "Your friend, an inventor, makes drones in her workshop. She ordered many small motors from a supplier. She needs them for her drones.",
+    "text": "Your friend, an inventor, builds drones in her own workshop. She ordered a box of tiny motors from a supplier, and she can't finish her drones without them.",
+    "check": { "q": "What did your friend order?", "options": ["Tiny motors for her drones", "A new welding machine", "Paint"] },
     "alts": [
-      { "q": "Where does Jinx work?", "options": ["In her workshop", "In a big factory", "In a shop at the mall"] },
-      { "q": "Who did Jinx order from?", "options": ["A supplier", "Her brother", "A customer"] }
+      { "q": "Where does your friend work?", "options": ["In her workshop", "In a big factory", "In a shop at the mall"] },
+      { "q": "Who did your friend order from?", "options": ["A supplier", "Her brother", "A customer"] }
     ]
   },
-  "jinx_demo_day": {
+  "demo_day": {
     "kind": "announcement",
     "from": "Demo Day organisers",
     "title": "Welcome to Demo Day",
@@ -200,7 +200,7 @@
       { "q": "How long will visitors walk around?", "options": ["All afternoon", "One hour", "All night"] }
     ]
   },
-  "jinx_fireworks": {
+  "rooftop_fireworks": {
     "kind": "announcement",
     "from": "Residents' committee",
     "title": "Rooftop party",
@@ -212,7 +212,7 @@
       { "q": "Where is the party?", "options": ["On the rooftop", "By the pool", "In the car park"] }
     ]
   },
-  "azula_group_project": {
+  "group_project": {
     "kind": "email",
     "from": "Ms Tan",
     "title": "Client presentation",
@@ -224,7 +224,7 @@
       { "q": "Why does Ms Tan write to you?", "options": ["To thank you for helping", "To say the client is unhappy", "To ask you to take a day off"] }
     ]
   },
-  "azula_interview": {
+  "mock_interview": {
     "kind": "scene",
     "easy": "There is a better job at your company. You want it. Your interview is on Monday. You are nervous, but you know your work well.",
     "text": "A promotion has come up at work, and you've applied. Your interview is on Monday. You're a little nervous, but you know your work well.",
@@ -234,7 +234,7 @@
       { "q": "What do you know well?", "options": ["Your work", "The interviewer", "Your new office"] }
     ]
   },
-  "azula_restaurant": {
+  "client_dinner": {
     "kind": "scene",
     "easy": "Tonight you have dinner at a nice restaurant. You are with your manager, Ms Tan, and an important client.",
     "text": "Tonight you're having dinner at a smart restaurant with your manager, Ms Tan, and an important client. Everyone wants the evening to go well.",
@@ -244,14 +244,14 @@
       { "q": "What kind of restaurant is it?", "options": ["A nice, smart restaurant", "A fast-food place", "A noisy mamak stall by the road"] }
     ]
   },
-  "azula_speech": {
+  "chair_speech": {
     "kind": "scene",
-    "easy": "You work for the company chairperson, Azula. You help with her speeches. Tomorrow she gives a big speech at a forum.",
-    "text": "You work on the communications team of the company's chairperson, Azula. Tomorrow she's giving a speech at a leadership forum, and today she wants to practise it in front of you.",
-    "check": { "q": "When is Azula's speech?", "options": ["Tomorrow", "Today", "Next week"] },
+    "easy": "You work for the company chairperson. You help with her speeches. Tomorrow she gives a big speech at a forum.",
+    "text": "You work on the communications team of the company's chairperson. Tomorrow she's giving a speech at a leadership forum, and today she wants to practise it in front of you.",
+    "check": { "q": "When is the chairperson's speech?", "options": ["Tomorrow", "Today", "Next week"] },
     "alts": [
-      { "q": "Where will Azula give her speech?", "options": ["At a forum", "At a wedding", "At a school"] },
-      { "q": "Who is Azula?", "options": ["The company's chairperson", "A new intern", "A reporter from a business newspaper"] }
+      { "q": "Where will the chairperson give her speech?", "options": ["At a forum", "At a wedding", "At a school"] },
+      { "q": "Who is giving the speech?", "options": ["The company's chairperson", "A new intern", "A reporter from a business newspaper"] }
     ]
   }
 }

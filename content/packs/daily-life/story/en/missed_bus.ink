@@ -44,7 +44,7 @@ You explained in one line, didn't fight the rule, and asked for what she could d
 -> DONE
 
 === mb2_the_platform ===
-You pay the 10 ringgit. The man next to you in the queue is reading a business magazine. On the cover is a startup founder called Jinx, holding a robot arm.
+You pay the 10 ringgit. The man next to you in the queue is reading a business magazine. On the cover is a young startup founder, holding a robot arm.
 -> time_check
 
 = time_check

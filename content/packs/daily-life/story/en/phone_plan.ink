@@ -5,7 +5,7 @@ VAR band = 2
 VAR rel_staff = 0
 
 === pp1_the_plan ===
-A phone shop in the mall. The speakers are playing Miku's new single, for the third time in ten minutes. You want a prepaid plan. You watch a lot of videos on the train, and your budget is 50 ringgit a month. #vocab: prepaid
+A phone shop in the mall. The speakers are playing the same pop single for the third time in ten minutes. You want a prepaid plan. You watch a lot of videos on the train, and your budget is 50 ringgit a month. #vocab: prepaid
 Phone shop: Hi! Looking for a new plan?
 * {band <= 2} [Yes. I need a lot of data. My budget is 50 ringgit. #tone: neutral #lvl: 1 #ladder: state_needs #speak]
 * {band <= 3} [Yes, please. I watch videos on the train, so I need a lot of data. My budget is about 50 ringgit. #tone: warm #lvl: 2 #ladder: state_needs #speak]

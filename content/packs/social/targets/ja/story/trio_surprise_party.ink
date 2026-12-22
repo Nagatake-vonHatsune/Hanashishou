@@ -65,7 +65,7 @@ VAR rel_family = 0
   -> spelled
 + {band >= 2} [カタカナでミウです。ミカンのミに、ウサギのウです。プレートは「ミウちゃん、お誕生日おめでとう」でお願いします。 #tone: warm #lvl: 3 #ladder: spell_name #speak]
   -> spelled
-+ {band >= 3} [カタカナで「ミウ」です。ミカンのミに、ウサギのウでございます。プレートには「ミウちゃん、お誕生日おめでとう」と、できればティール色で入れていただけますか。 #tone: warm #lvl: 4 #ladder: spell_name #speak]
++ {band >= 3} [カタカナで「ミウ」です。ミカンのミに、ウサギのウでございます。プレートには「ミウちゃん、お誕生日おめでとう」と、できれば金色で入れていただけますか。 #tone: warm #lvl: 4 #ladder: spell_name #speak]
   -> spelled
 
 = spelled
@@ -86,6 +86,6 @@ VAR rel_family = 0
 
 = confirm
 ケーキ屋に注文を確認しましょう。言葉を並べてください。 #game: sentence_builder:cake_confirm_front
-{rel_family >= 1: 土曜日、ミウがちょうど15時に入ってきます。紙吹雪、風船、ティール色の「ミウちゃん、お誕生日おめでとう」。ミウは泣きだして、それから歌いだしました。|土曜日。ケーキは完璧。ミウはとても驚きました。}
+{rel_family >= 1: 土曜日、ミウがちょうど15時に入ってきます。紙吹雪、風船、金色の「ミウちゃん、お誕生日おめでとう」。ミウは泣きだして、それから歌いだしました。|土曜日。ケーキは完璧。ミウはとても驚きました。}
 名前を一字ずつ、わかりやすい言葉を使って伝えました。 #pattern: clarification #framework: spell_it_out
 -> DONE

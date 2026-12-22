@@ -32,22 +32,25 @@ finished, then shows a smaller "How to play (tutorial)" link at the bottom of th
 every node type once and its explainers (`explain.tut_*`) describe the app, so when a button or label changes in the
 UI, update the tutorial text in all three languages too.
 
-## Cameos: Miku, Jinx and Azula
+## Recurring roles
 
-Sam's rule (2 Nov 2026): they are occasional cameos and passing references, not the main cast. Everyday episodes use ordinary characters (for example Ms Tan, Mira, Jess, Siti).
-- **Their roles:**
-  - Azula is the company's chairperson.
-  - Miku is a popular performer everyone likes.
-  - Jinx runs an inventive startup.
-- **Full cameos (keep to about 1 in 8 episodes):**
-  - Azula's speech (`azula_speech`);
-  - Jinx's fireworks startup at your rooftop party (`jinx_fireworks`);
-  - Miku's concert: the encore, assisting on her tour, catering her hotpot (`miku_encore`, `miku_sore_throat`, `miku_market`).
-- **Passing references:**
-  - a Miku hit at karaoke and on the road-trip playlist;
-  - the chairperson Azula behind a launch date in `meeting_disagree`.
-- **Keep out:** weapon, power, place or item names, plot, art, quotes, and anything from the private Imperial Singularity lore. The app shows no fan notice.
-- **If a rights holder objects:** rename the cameos.
+Episodes use ordinary characters (for example Ms Tan, Mira, Jess, Siti). A few recurring roles are unnamed and
+generic, so no character from a film, game or other work appears in the app (Sam, 22 Dec 2026, before the repository
+went public; this replaced the earlier character cameos):
+- **The chairperson** (`Chairperson`; Malay `Pengerusi`, Japanese `会長`): sharp, demanding, quick-tempered. Address
+  her as "Madam Chair" (Malay «Puan Pengerusi», Japanese 「会長」). Episodes: `chair_speech`, `chair_coffee`,
+  `town_hall`, and a passing mention in `meeting_disagree` and `new_joiner`.
+- **The singer** (`Singer`; `Penyanyi`, `歌手`): a cheerful performer who loves music. Episodes: `concert_encore`,
+  `drinks_run`, `sore_throat`.
+- **The inventor** (`Inventor`; `Pereka`, `発明家`): a friend who tinkers with gadgets and builds drones. Episodes:
+  `demo_day`, `late_parts`.
+- **The fireworks maker** (`Fireworks maker`; `Pembuat bunga api`, `花火職人`): runs a small family fireworks business.
+  Episode: `rooftop_fireworks`.
+- **Keep out:** names, looks, catchphrases, signature items or powers of any existing character (no twin tails, leeks
+  as a running joke, blue fire, braids, explosives obsession and so on), and anything from the private Imperial
+  Singularity lore. Write new roles the same way.
+- Old episode IDs (before 22 Dec 2026) still open: `src/content/renamed.ts` maps them to the new ones for saved
+  progress and links from Kata-Kata.
 
 ## Linked conversations (long sessions)
 

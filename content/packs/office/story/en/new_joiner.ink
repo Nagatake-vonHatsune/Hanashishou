@@ -14,7 +14,7 @@ Farah: Hi... I'm Farah. I'm new.
 * [Hi. #tone: blunt #lvl: 1]
   Farah: ...Hi. #explain: one_word_answers
 -
-Farah: Thanks. The chairperson, Ms Azula, gave the welcome talk at orientation. She's... very sharp. #explain: welcome_new_joiner
+Farah: Thanks. The chairperson gave the welcome talk at orientation. She's... very sharp. #explain: welcome_new_joiner
 -> chat_loop
 
 = chat_loop

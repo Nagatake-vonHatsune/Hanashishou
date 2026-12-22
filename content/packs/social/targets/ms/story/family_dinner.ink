@@ -80,7 +80,7 @@ Mira pandang anda dan senyum. #explain: keep_the_peace
 * {band == 4} [Bagaimana kalau kamu bergilir-gilir? Jess membuka pertunjukan kerana dia pakar, dan Puan Tan mendapat bahagian penutup, yang sebenarnya paling penting. #tone: warm #lvl: 4 #ladder: take_turns #speak #vocab: bergilir-gilir]
   ~ rel_family += 1
 -
-Jess pasang yang pertama sambil sengih. Di akhir, Puan Tan tak ambil pemetik api. Dia petik jari, api biru kecil keluar, dan bunga api terakhir terus nyala terang.
+Jess pasang yang pertama sambil sengih. Di akhir, Puan Tan, yang kata bunga api "tiada dalam jadual", diam-diam nyalakan yang terakhir sendiri.
 Jess: Menunjuk-nunjuk!
 Puan Tan: Pakar.
 {rel_family >= 2: Mira: Terima kasih sebab tolong. Beginilah pasukan kita waktu paling hebat. Sekarang, semua: masa untuk menyanyi!|Mira: Terima kasih sebab datang. Jom nyanyi!}

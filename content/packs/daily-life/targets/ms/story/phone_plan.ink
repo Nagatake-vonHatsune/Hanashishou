@@ -4,7 +4,7 @@ VAR band = 2
 VAR rel_staff = 0
 
 === pp1_the_plan ===
-Sebuah kedai telefon di pusat beli-belah. Pembesar suara sedang main lagu baharu Miku, kali ketiga dalam sepuluh minit. Anda mahu pelan prabayar. Anda selalu tonton video dalam tren, dan bajet anda RM50 sebulan. #vocab: prabayar
+Sebuah kedai telefon di pusat beli-belah. Pembesar suara sedang main lagu pop yang sama, kali ketiga dalam sepuluh minit. Anda mahu pelan prabayar. Anda selalu tonton video dalam tren, dan bajet anda RM50 sebulan. #vocab: prabayar
 Kedai Telefon: Hai! Cari pelan baharu?
 * {band <= 2} [Ya. Saya perlu banyak data. Bajet saya RM50. #tone: neutral #lvl: 1 #ladder: state_needs #speak]
 * {band <= 3} [Ya. Saya selalu tonton video dalam tren, jadi saya perlu banyak data. Bajet saya lebih kurang RM50. #tone: warm #lvl: 2 #ladder: state_needs #speak]

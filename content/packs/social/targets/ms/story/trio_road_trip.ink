@@ -36,7 +36,7 @@ Puan Tan: Kita bertolak pukul 7 pagi tepat, paling banyak dua kali berhenti, dan
 ~ rel_family += 1
 Puan Tan: Dua kali singgah. Boleh diterima.
 Jess: Patung durian dikira satu!
-Mira: Yeay! Lagu-lagu hebat Miku sepanjang jalan! 🎶
+Mira: Yeay! Senarai lagu karaoke saya sepanjang jalan! 🎶
 Anda rumus apa yang setiap orang mahu, cadang satu pelan, dan semak semua setuju. #pattern: negotiation #framework: summarise_propose_check
 -> DONE
 

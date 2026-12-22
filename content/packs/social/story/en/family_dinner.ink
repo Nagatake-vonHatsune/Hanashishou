@@ -81,7 +81,7 @@ Mira looks at you and smiles. #explain: keep_the_peace
 * {band == 4} [Why don't you take turns? Jess opens the show, since she's the expert, and Ms Tan gets the finale, which is the most important one anyway. #tone: warm #lvl: 4 #ladder: take_turns #speak #vocab: finale #vocab: take turns]
   ~ rel_family += 1
 -
-Jess lights the first sparkler with a grin. At the end, Ms Tan doesn't reach for the lighter. She snaps her fingers, and a small blue flame appears, and the last sparkler bursts into light.
+Jess lights the first sparkler with a grin. At the end, Ms Tan, who said sparklers were "not on the schedule", quietly lights the last one herself.
 Jess: Show-off!
 Ms Tan: Expert.
 {rel_family >= 2: Mira: Thank you for helping. This is what our team feels like at its best. Now, everyone: time to sing!|Mira: Thank you for coming. Now, let's sing!}

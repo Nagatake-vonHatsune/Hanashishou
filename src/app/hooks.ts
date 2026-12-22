@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'preact/hooks';
 import { getProfile, subscribe, type Profile } from '../store';
 import { parseLinkParams, type LinkParams, type LinkTarget } from './links';
+import { currentEpisodeId } from '../content/renamed';
 
 export function useProfile(): Profile {
   const [p, setP] = useState(getProfile());
@@ -47,7 +48,7 @@ export function parseRoute(hash: string): Route {
     case 'browse':
       return { name: 'browse', pack: q.get('pack') ?? undefined };
     case 'play':
-      if (parts[1] && parts[2]) return { name: 'play', packId: parts[1], episodeId: parts[2], sceneId: q.get('scene') ?? undefined, resume: q.has('resume'), pair: q.has('pair'), target: parseLink(hash).target };
+      if (parts[1] && parts[2]) return { name: 'play', packId: parts[1], episodeId: currentEpisodeId(parts[2]), sceneId: q.get('scene') ?? undefined, resume: q.has('resume'), pair: q.has('pair'), target: parseLink(hash).target };
       break;
     case 'results':
       if (parts[1]) return { name: 'results', id: parts[1] };
