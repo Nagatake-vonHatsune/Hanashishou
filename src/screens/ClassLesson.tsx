@@ -6,11 +6,11 @@
 // …/print is the lesson's booklet on A4 (src/screens/ClassPrint.tsx).
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
-import { classLessons, goStage, parsePlace, placeFor, stepHref, type ClassLesson, type ClassPlace, type ClassStep } from '../classlesson/plan';
+import { CLASS_FIT, classLessons, goStage, parsePlace, placeFor, stepHref, type ClassLesson, type ClassPlace, type ClassStep } from '../classlesson/plan';
 import { loadFocusIndex, loadFocusPack, loadIndex } from '../content/loader';
 import type { ContentIndex } from '../content/types';
 import { txIn } from '../focus/logic';
-import type { FocusIndex } from '../focus/types';
+import type { FocusIndex, TalkPack } from '../focus/types';
 import { cl, t } from '../i18n';
 import { ClassPrint } from './ClassPrint';
 import { currentTarget, update } from '../store';
@@ -47,6 +47,12 @@ function Head({ title, back }: { title: string; back: string }) {
   );
 }
 
+/** Text that differs by learnt language (the lead and some teacher tips): the English class's string is the base key, the others
+ *  add ".ms" or ".ja". */
+const byTarget = (key: string) => (currentTarget() === 'en' ? t(key) : t(`${key}.${currentTarget()}`));
+const TARGET_TIPS = new Set(['warmup', 'trouble', 'check']);
+const tip = (stage: string) => (TARGET_TIPS.has(stage) ? byTarget(`classlesson.tip.${stage}`) : t(`classlesson.tip.${stage}`));
+
 interface Labels {
   focus: FocusIndex | null;
   talk: Record<string, string>;
@@ -76,27 +82,18 @@ export function ClassLessonScreen({ id, print }: { id?: string; print?: string }
   const uiLang = profile.settings.uiLang;
   const [index, setIndex] = useState<ContentIndex | null>(null);
   const [labels, setLabels] = useState<Labels>({ focus: null, talk: {} });
-  const english = currentTarget() === 'en';
+  const target = currentTarget();
   useEffect(() => {
     void loadIndex().then(setIndex);
-    if (!english) return;
     void loadFocusIndex()
       .then((focus) => setLabels((l) => ({ ...l, focus })))
       .catch(() => undefined);
-    void loadFocusPack<{ cards?: Array<{ id: string; title: Record<string, string> }> } & import('../focus/types').FocusPack>('talk')
-      .then((p) => setLabels((l) => ({ ...l, talk: Object.fromEntries((p.cards ?? []).map((c) => [c.id, txIn(c.title as never, uiLang)])) })))
+    void loadFocusPack<TalkPack>(CLASS_FIT[target].talkPack)
+      .then((p) => setLabels((l) => ({ ...l, talk: Object.fromEntries(p.cards.map((c) => [c.id, txIn(c.topic, uiLang)])) })))
       .catch(() => undefined);
-  }, [english, uiLang]);
-  const lessons = useMemo(() => (index ? classLessons(index.packs) : []), [index]);
+  }, [target, uiLang]);
+  const lessons = useMemo(() => (index ? classLessons(index.packs, target) : []), [index, target]);
 
-  if (!english)
-    return (
-      <div class="screen class-lessons" data-testid="class-lessons">
-        <Head title={`📋 ${t('classlesson.title')}`} back={href.home()} />
-        <p class="card muted" data-testid="class-english-only">{t('classlesson.englishOnly')}</p>
-        <a class="btn" href={href.settings()}>{t('classlesson.toSettings')}</a>
-      </div>
-    );
   if (!index) return <div class="screen center">{t('common.loading')}</div>;
   const lesson = id ? lessons.find((l) => l.id === id) : undefined;
   // The booklet's episode scripts are made from the English stories only (scripts/paper-content.ts).
@@ -108,7 +105,7 @@ export function ClassLessonScreen({ id, print }: { id?: string; print?: string }
   return (
     <div class="screen class-lessons" data-testid="class-lessons">
       <Head title={`📋 ${t('classlesson.title')}`} back={href.home()} />
-      <p>{t('classlesson.lead')}</p>
+      <p>{byTarget('classlesson.lead')}</p>
       {resume && (
         <a class="btn primary wide" href={href.classLesson(resume.id)} data-testid="class-continue">
           ▶ {t('classlesson.continue', { stage: place!.stage + 1 })}
@@ -199,7 +196,7 @@ function LessonRun({ lesson, labels, uiLang, classView }: { lesson: ClassLesson;
         <h2>{t(`classlesson.stage.${st.id}`)}</h2>
         <div class="lesson-teacher">
           <span class="card-kicker">🧑‍🏫 {t('lesson.teacher')}</span>
-          <p>{t(`classlesson.tip.${st.id}`)}</p>
+          <p>{tip(st.id)}</p>
         </div>
         <div class="class-steps">
           {st.steps.map((step, n) => (
