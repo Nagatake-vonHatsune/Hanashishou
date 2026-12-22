@@ -41,7 +41,7 @@ export interface ClassLesson {
 /** Packs with no class lessons: the tutorial teaches the app, not English. */
 export const NO_LESSONS = new Set(['tutorial']);
 /** Settings whose episodes have role-plays (content/roleplays); their class lessons offer them. A test keeps this in step. */
-export const ROLEPLAY_PACKS = new Set(['daily-life']);
+export const ROLEPLAY_PACKS = new Set(['daily-life', 'home-condo', 'health', 'office', 'social']);
 /** Episodes per lesson; a chapter's odd last episode joins the lesson before it (stage B then has two). */
 export const EPISODES_PER_LESSON = 2;
 
