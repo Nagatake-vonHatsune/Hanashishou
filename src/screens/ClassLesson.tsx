@@ -60,6 +60,8 @@ function stepLabel(step: ClassStep, labels: Labels, uiLang: string): string {
   switch (step.kind) {
     case 'episode':
       return `▶ ${cl(`episode.${step.episodeId}.title`, step.packId)}`;
+    case 'roleplay':
+      return `🎭 ${t('roleplay.title')}: ${cl(`episode.${step.episodeId}.title`, step.packId)}`;
     case 'lesson': {
       const l = labels.focus?.lessons?.find((x) => x.id === step.id);
       return `🎓 ${l ? txIn(l.title, uiLang) : step.id}`;

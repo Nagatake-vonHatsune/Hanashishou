@@ -1,6 +1,6 @@
 name: check
 
-# Build, unit tests and the e2e screen tests (tests/e2e/*.mjs, Playwright + headless Chromium; the same eight scripts
+# Build, unit tests and the e2e screen tests (tests/e2e/*.mjs, Playwright + headless Chromium; the same scripts
 # as `npm run test:e2e`) on every pull request and every push to main. Each script starts its own `vite preview`;
 # SHOTS_DIR is left unset, so only failure screenshots are taken (in test-results/, uploaded if a script fails).
 on:
@@ -38,14 +38,14 @@ jobs:
       - name: Run the e2e scripts
         run: |
           failed=""
-          for s in focus-class focus-lesson link-params offline-smoke class-lesson nudge first-steps free-talk; do
+          for s in focus-class focus-lesson link-params offline-smoke class-lesson nudge roleplay first-steps free-talk; do
             echo "::group::$s"
             start=$(date +%s)
             if node "tests/e2e/$s.mjs"; then echo "passed: $s ($(( $(date +%s) - start )) s)"; else echo "::error::e2e failed: $s"; failed="$failed $s"; fi
             echo "::endgroup::"
           done
           if [ -n "$failed" ]; then echo "Failed:$failed"; exit 1; fi
-          echo "All eight e2e scripts passed."
+          echo "All the e2e scripts passed."
       - if: failure()
         uses: actions/upload-artifact@v4
         with:

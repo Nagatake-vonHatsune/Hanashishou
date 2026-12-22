@@ -68,11 +68,28 @@ function talkStep(turn: HTMLElement): NudgeStep | null {
   return { els: [ideas], text, chars: turn.innerText.length + (heard?.innerText.length ?? 0) };
 }
 
+/** Role-play: say the part, with the button for more help named while it is there; then the listening question. */
+function rolePlayStep(now: HTMLElement): NudgeStep | null {
+  const chars = now.innerText.length;
+  const finish = all(now, '[data-testid=rp-finish]')[0];
+  if (finish) return { els: [finish], text: pressText(finish), chars };
+  const options = open(now, '.quiz-options');
+  if (options) return { els: [options], text: t('nudge.pick'), chars };
+  const said = all(now, '[data-testid=rp-said]')[0];
+  if (!said) return null;
+  const btn = bare(said.textContent ?? '');
+  const help = all(now, '[data-testid=rp-help]')[0];
+  if (help) return { els: [said, help], text: t('nudge.roleplay_help', { btn, help: bare(help.textContent ?? '') }), chars };
+  return { els: [said], text: btn === t('roleplay.said') ? t('nudge.roleplay', { btn }) : pressText(said), chars };
+}
+
 export function nextStep(root: ParentNode = document): NudgeStep | null {
   const play = all(root, '.play')[0];
   if (play) return sceneStep(play);
   const turn = all(root, '[data-testid=arena-turn]')[0];
   if (turn) return talkStep(turn);
+  const role = all(root, '.rp-now')[0];
+  if (role) return rolePlayStep(role);
   // The last line on the screen is the step the student is at.
   const line = all(root, '[data-action]').pop();
   const scope = line?.closest<HTMLElement>('.screen') ?? all(root, '.screen')[0];

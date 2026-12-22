@@ -23,6 +23,7 @@ import { Kana } from '../screens/Kana';
 import { Focus } from '../screens/Focus';
 import { Exam } from '../screens/Exam';
 import { Primer } from '../screens/Primer';
+import { RolePlayScreen } from '../screens/RolePlay';
 import { FreeTalkScreen } from '../screens/FreeTalk';
 import { loadIndex, loadReadings } from '../content/loader';
 import type { Furigana } from '../content/types';
@@ -173,6 +174,9 @@ export function App() {
         break;
       case 'primer':
         screen = <Primer chapter={route.chapter} key={route.chapter ?? ''} />;
+        break;
+      case 'roleplay':
+        screen = <RolePlayScreen packId={route.packId} episodeId={route.episodeId} key={`${route.packId ?? ''}/${route.episodeId ?? ''}`} />;
         break;
       case 'kana':
         screen = <Kana set={route.set} key={route.set ?? ''} />;

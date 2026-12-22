@@ -36,6 +36,9 @@ export const loadSharedStrings = (lang: string, target: string = currentTarget()
 export const loadCheckBank = (target: string = currentTarget()) => fetchJson<CheckBank>(`${target}/levelcheck.json`);
 export const loadBuyTime = (target: string = currentTarget()) => fetchJson<{ phrases: BuyTimePhrase[] }>(`${target}/buytime.json`).catch(() => ({ phrases: [] as BuyTimePhrase[] }));
 
+/** Role-plays of a pack (src/roleplay): the scene's situation again, spoken. Empty when the pack has none. */
+export const loadRolePlays = (packId: string, target: string = currentTarget()) =>
+  fetchJson<import('../roleplay').RolePlayPack>(`${target}/roleplays/${encodeURIComponent(packId)}.json`).catch(() => ({}) as import('../roleplay').RolePlayPack);
 /** Small kana for the Japanese shown outside the scenes (src/app/readings.tsx). Without them the kanji are simply plain. */
 export const loadReadings = () => fetchJson<Furigana>('ja/furigana.json').catch(() => ({}) as Furigana);
 

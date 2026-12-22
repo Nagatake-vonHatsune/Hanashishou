@@ -273,6 +273,29 @@ try {
   await shot(page, 'free-talk');
   await page.context().close();
 
+  console.log('Role-play');
+  await learner();
+  await open('#/roleplay/health/gym_membership');
+  await page.getByTestId('rp-setup').waitFor();
+  await page.getByTestId('aid-some').click();
+  await page.getByTestId('rp-start').click();
+  await page.getByTestId('rp-turn').waitFor();
+  await wait(page, 65);
+  s = await state();
+  check((await tip(page)) && s.inView, 'a long pause points at the way on');
+  const rpHelp = (await page.getByTestId('rp-help').innerText()).replace('🛟', '').trim();
+  check((await page.locator('.nudge-tip').innerText()).includes(rpHelp), 'and the tip names the button for more help');
+  await shot(page, 'roleplay');
+  await page.context().close();
+  await learner();
+  await open('#/roleplay/health/gym_membership');
+  await page.getByTestId('rp-person').click();
+  await page.getByTestId('rp-start').click();
+  await page.getByTestId('rp-turn').waitFor();
+  await wait(page, 100);
+  check(!(await tip(page)), 'none when a classmate or the teacher plays the other person');
+  await page.context().close();
+
   console.log('Reduced motion, and a phone held sideways');
   await learner({}, { reducedMotion: 'reduce', viewport: { width: 844, height: 390 } });
   await open(EPISODE);

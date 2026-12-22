@@ -50,6 +50,9 @@ const SCREENS = [
   ['exam-mixed', '#/exam/mixed-20'],
   ['primer', '#/primer'],
   ['primer-chapter', '#/primer/hello'],
+  ['roleplay', '#/roleplay'],
+  ['roleplay-setup', '#/roleplay/daily-life/mamak_order'],
+  ['roleplay-turn', '#/roleplay/daily-life/mamak_order', 'roleplay'],
   ['arena', '#/arena'],
   ['arena-setup', '#/arena/mamak/staff'],
   ['arena-talk', '#/arena/mamak/staff', 'arena'],
@@ -125,6 +128,11 @@ const putSettings = (page, patch) =>
 async function reach(page, hash, how) {
   await page.evaluate((h) => (location.hash = h), hash);
   await page.waitForTimeout(600);
+  if (how === 'roleplay') {
+    await page.getByTestId('rp-start').click();
+    await page.getByTestId('rp-turn').waitFor();
+    return;
+  }
   if (how === 'arena') {
     await page.getByTestId('arena-start').click();
     await page.getByTestId('arena-idea').first().click();
