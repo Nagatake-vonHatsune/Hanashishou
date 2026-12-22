@@ -19,6 +19,9 @@ export const JA_RUN = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}ãƒ¼ã
 const SKIP = new Set(['ruby', 'rt', 'rp', 'option', 'title', 'textarea', 'text', 'tspan', 'style', 'script']);
 
 let readings: Furigana | null = null;
+/** The readings of the scenes loaded so far, for scene lines shown elsewhere (Phrasebook, results). */
+const scenes: Furigana = {};
+export const addSceneReadings = (map: Furigana | undefined) => void Object.assign(scenes, map);
 
 /** Small kana are on when learning Japanese: always, never, or (automatic) at levels 1 and 2. */
 export const showFurigana = ({ settings, level }: Pick<Profile, 'settings' | 'level'>): boolean =>
@@ -32,7 +35,7 @@ export function setReadings(map: Furigana | null) {
 /** One string with its readings, or the string itself when it has none. */
 export function withReadings(text: string, map: Furigana | null = readings): ComponentChildren {
   if (!map || !HAN.test(text)) return text;
-  const own = Object.hasOwn(map, text) ? map[text] : undefined;
+  const own = Object.hasOwn(map, text) ? map[text] : Object.hasOwn(scenes, text) ? scenes[text] : undefined;
   if (own) return rubyNodes(text, own);
   const lead = text.length - text.trimStart().length;
   const core = text.trim();

@@ -4,7 +4,7 @@ import { afterEach, describe, expect, it } from 'vitest';
 import fs from 'node:fs';
 import path from 'node:path';
 import type { VNode } from 'preact';
-import { JA_RUN, setReadings, showFurigana, withReadings } from '../../src/app/readings';
+import { addSceneReadings, JA_RUN, setReadings, showFurigana, withReadings } from '../../src/app/readings';
 import type { Furigana } from '../../src/content/types';
 import { HAN, JA_RUN as JA_RUN_SCRIPT, jaTexts } from '../../scripts/ja-texts.mjs';
 
@@ -80,6 +80,13 @@ describe('drawing the readings', () => {
 
   it('finds Japanese quoted in an English sentence', () => {
     expect(shown(withReadings('Use 会議 for a meeting, not 「会議」 twice.', demo))).toBe('Use 会議[かいぎ] for a meeting, not 「会議[かいぎ]」 twice.');
+  });
+
+  it('knows the lines of the scenes that are loaded, for the Phrasebook', () => {
+    expect(withReadings('場面の文', demo)).toBe('場面の文');
+    addSceneReadings({ 場面の文: [[0, 2, 'ばめん'], [3, 4, 'ぶん']] });
+    expect(shown(withReadings('場面の文', demo))).toBe('場面[ばめん]の文[ぶん]');
+    expect(withReadings('場面の文', null)).toBe('場面の文');
   });
 
   it('works on ordinary elements while it is on, and only then', () => {
