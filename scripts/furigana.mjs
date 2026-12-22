@@ -1,6 +1,8 @@
 // Furigana generator (authoring tool, not part of the app or the build).
 // Reads every Japanese story and opener, works out the text each line, choice and opener part shows on screen, and writes the kanji
 // readings to content/packs/<pack>/targets/ja/furigana.json as { "text": [[start, end, "reading"], ...] }.
+// The other Japanese a learner sees (Focus, lessons, Level Check, word deck, ladders, minigames, and the Japanese quoted in notes;
+// scripts/ja-texts.mjs) goes to content/targets/ja/furigana.json in the same form.
 // The app shows them over kanji (Settings: Furigana). Readings come from a dictionary-based tokenizer and need
 // native review like the rest of the Japanese.
 //
@@ -9,6 +11,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
+import { jaTexts } from './ja-texts.mjs';
 
 const require = createRequire(import.meta.url);
 let kuromoji;
@@ -182,15 +185,185 @@ const OVERRIDES = {
   作業員の方: [['作業員', 'さぎょういん'], ['方', 'かた']],
   お部屋の方: [['部屋', 'へや'], ['方', 'かた']],
   階の方: [['階', 'かい'], ['方', 'かた']],
+  // Focus, lessons, Level Check and the word deck (22 Dec 2026)
+  お手数: [['手数', 'てすう']],
+  その間: [['間', 'あいだ']],
+  間が: [['間', 'ま']],
+  決まっている方: [['決', 'き'], ['方', 'かた']],
+  お書き: [['書', 'か']],
+  仕入先: [['仕入先', 'しいれさき']],
+  入り口: [['入', 'い'], ['口', 'ぐち']],
+  出口: [['出口', 'でぐち']],
+  した後: [['後', 'あと']],
+  後でも: [['後', 'あと']],
+  する後: [['後', 'あと']],
+  と後は: [['後', 'あと']],
+  から行って: [['行', 'い']],
+  '〜時': [['時', 'じ']],
+  '〜年': [['年', 'ねん']],
+  '〜日': [['日', 'にち']],
+  '〜日前': [['日', 'にち'], ['前', 'まえ']],
+  洗濯物: [['洗濯物', 'せんたくもの']],
+  風呂場: [['風呂場', 'ふろば']],
+  注文書: [['注文書', 'ちゅうもんしょ']],
+  今お客様: [['今', 'いま'], ['客様', 'きゃくさま']],
+  今___: [['今', 'いま']],
+  今満: [['今', 'いま'], ['満', 'まん']],
+  長ねぎ: [['長', 'なが']],
+  分別: [['分別', 'ぶんべつ']],
+  緑色: [['緑色', 'みどりいろ']],
+  カチカチ音: [['音', 'おと']],
+  午前中: [['午前中', 'ごぜんちゅう']],
+  せき止め: [['止', 'ど']],
+  痛み止め: [['痛', 'いた'], ['止', 'ど']],
+  御礼: [['御礼', 'おれい']],
+  先に行って: [['先', 'さき'], ['行', 'い']],
+  の端: [['端', 'はし']],
+  夜中: [['夜中', 'よなか']],
+  後ろ倒し: [['後', 'うし'], ['倒', 'だお']],
+  味玉: [['味玉', 'あじたま']],
+  来る: [['来', 'く']],
+  小魚: [['小魚', 'こざかな']],
+  並べ: [['並', 'なら']],
+  行き先: [['行', 'い'], ['先', 'さき']],
+  に堪え: [['堪', 'た']],
+  前職: [['前職', 'ぜんしょく']],
+  商店主: [['商店主', 'しょうてんしゅ']],
+  空く: [['空', 'あ']],
+  教示: [['教示', 'きょうじ']],
+  何人: [['何人', 'なんにん']],
+  折りたたみ傘: [['折', 'お'], ['傘', 'がさ']],
+  一本化: [['一本化', 'いっぽんか']],
+  毎日車: [['毎日', 'まいにち'], ['車', 'くるま']],
+  水が漏: [['水', 'みず'], ['漏', 'も']],
+  上階: [['上階', 'じょうかい']],
+  丸覚え: [['丸覚', 'まるおぼ']],
+  健診: [['健診', 'けんしん']],
+  再診: [['再診', 'さいしん']],
+  半年: [['半年', 'はんとし']],
+  半年に一度: [['半年', 'はんとし'], ['一度', 'いちど']],
+  年休: [['年休', 'ねんきゅう']],
+  '〜強': [['強', 'きょう']],
+  '〜弱': [['弱', 'じゃく']],
+  日本酒: [['日本酒', 'にほんしゅ']],
+  約束: [['約束', 'やくそく']],
+  数日: [['数日', 'すうじつ']],
+  残る: [['残', 'のこ']],
+  熱さまし: [['熱', 'ねつ']],
+  排水口: [['排水口', 'はいすいこう']],
+  一回り: [['一回', 'ひとまわ']],
+  腹痛: [['腹痛', 'ふくつう']],
+  行く行く: [['行', 'い'], ['行', 'い']],
+  一目で: [['一目', 'ひとめ']],
+  行の角: [['行', 'こう'], ['角', 'かど']],
+  日本: [['日本', 'にほん']],
+  何時が: [['何時', 'なんじ']],
+  窓口は何時: [['窓口', 'まどぐち'], ['何時', 'なんじ']],
+  一言: [['一言', 'ひとこと']],
+  明後日: [['明後日', 'あさって']],
+  三重線: [['三重線', 'さんじゅうせん']],
+  今お送: [['今', 'いま'], ['送', 'おく']],
+  今いら: [['今', 'いま']],
+  今むり: [['今', 'いま']],
+  端っこ: [['端', 'はし']],
+  なら端: [['端', 'はし']],
+  'の 端': [['端', 'はし']],
+  空になった: [['空', 'から']],
+  時の間: [['時', 'じ'], ['間', 'あいだ']],
+  留守の間: [['留守', 'るす'], ['間', 'あいだ']],
+  休みの間: [['休', 'やす'], ['間', 'あいだ']],
+  までの間: [['間', 'あいだ']],
+  '___の間、': [['間', 'あいだ']],
+  の角: [['角', 'かど']],
+  辛い: [['辛', 'から']],
+  辛さ: [['辛', 'から']],
+  が開いてい: [['開', 'あ']],
+  まだ開いてい: [['開', 'あ']],
+  まで開いて: [['開', 'あ']],
+  '時に開き': [['時', 'じ'], ['開', 'あ']],
+  あの方: [['方', 'かた']],
+  業者の方: [['業者', 'ぎょうしゃ'], ['方', 'かた']],
+  講師の方: [['講師', 'こうし'], ['方', 'かた']],
+  ほかの方: [['方', 'かた']],
+  会場の方: [['会場', 'かいじょう'], ['方', 'かた']],
+  社外の方: [['社外', 'しゃがい'], ['方', 'かた']],
+  部屋の方: [['部屋', 'へや'], ['方', 'かた']],
+  名の方: [['名', 'めい'], ['方', 'かた']],
+  以外の方: [['以外', 'いがい'], ['方', 'かた']],
+  たい方は: [['方', 'かた']],
+  たい方に: [['方', 'かた']],
+  られない方: [['方', 'かた']],
+  可能な方: [['可能', 'かのう'], ['方', 'かた']],
+  のある方: [['方', 'かた']],
+  がある方: [['方', 'かた']],
+  られた方で: [['方', 'かた']],
+  夜に飲む方: [['夜', 'よる'], ['飲', 'の'], ['方', 'かた']],
 };
 
-function applyOverrides(text, spans) {
+/** Counters after a figure, whose sound depends on the number: [figure + counter, reading of the counter or of the whole]. */
+const DAYS = { 2: 'ふつか', 3: 'みっか', 4: 'よっか', 5: 'いつか', 6: 'むいか', 7: 'なのか', 8: 'ようか', 9: 'ここのか', 10: 'とおか', 14: 'じゅうよっか', 20: 'はつか', 24: 'にじゅうよっか' };
+const bySound = (n, plain, afterThree, sharp, sharpFor) => (/3$/.test(n) && afterThree ? afterThree : sharpFor.test(n) ? sharp : plain);
+const COUNTERS = {
+  日: (n, before) => (/[0-9０-９][、〜～]$/.test(before) && !/月/.test(before.slice(-6)) ? { own: 'にち' } : DAYS[n] ? { whole: DAYS[n] } : n === '1' ? { whole: /月$/.test(before) ? 'ついたち' : 'いちにち' } : { own: 'にち' }),
+  人: (n) => (n === '1' ? { whole: 'ひとり' } : n === '2' ? { whole: 'ふたり' } : { own: 'にん' }),
+  月: () => ({ own: 'がつ' }),
+  分: (n) => ({ own: bySound(n, 'ふん', 'ぷん', 'ぷん', /[134680]$/) }),
+  本: (n) => ({ own: bySound(n, 'ほん', 'ぼん', 'ぽん', /[1680]$/) }),
+  杯: (n) => ({ own: bySound(n, 'はい', 'ばい', 'ぱい', /[1680]$/) }),
+  匹: (n) => ({ own: bySound(n, 'ひき', 'びき', 'ぴき', /[1680]$/) }),
+  泊: (n) => ({ own: bySound(n, 'はく', 'ぱく', 'ぱく', /[14680]$/) }),
+  階: (n) => ({ own: bySound(n, 'かい', 'がい', 'かい', /$^/) }),
+  軒: (n) => ({ own: bySound(n, 'けん', 'げん', 'けん', /$^/) }),
+};
+/** «3分の1» is a fraction, «2人分» and «1日分» are portions, «2本船» and the like are not counters: left to the tokenizer. */
+const COUNTED = /([0-9０-９]+)(日(?!本)|人(?!気|口|事|形)|月(?!曜)|分(?!の[0-9０-９]|別|析|野|割)|本(?![社船日当人])|杯|匹|泊|階|軒)/g;
+
+function applyCounters(text, spans) {
   let out = spans;
-  for (const [word, parts] of Object.entries(OVERRIDES)) {
+  for (const m of text.matchAll(COUNTED)) {
+    if (/[.．,，]$/.test(text.slice(0, m.index)) && m[2] !== '月') continue;
+    const n = m[1].replace(/[０-９]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0xfee0)).replace(/^0+(?=.)/, '');
+    const r = COUNTERS[m[2]](n, text.slice(0, m.index));
+    const end = m.index + m[0].length;
+    const start = r.whole ? m.index : end - 1;
+    // the counter's own reading only, if the tokenizer joined it to the next word (「2日間」)
+    const over = out.filter(([s, e]) => e > start && s < end);
+    if (over.some(([, e]) => e > end)) {
+      const [, e, reading] = over.find(([, x]) => x > end);
+      const tail = text.slice(end, e);
+      const rest = { 間: 'かん', 中: 'じゅう', 前: 'まえ', 後: 'ご', 末: 'まつ', 目: 'め', 分: 'ぶん', 以内: 'いない', 以上: 'いじょう', 当: 'あ' }[tail];
+      if (!rest) {
+        console.log(`counter not split: ${text.slice(m.index, e)} (${reading}) in ${text}`);
+        continue;
+      }
+      out = out.filter((x) => !over.includes(x));
+      out.push([end, e, rest]);
+    }
+    out = out.filter(([s, e]) => e <= start || s >= end);
+    out.push([start, end, r.whole ?? r.own]);
+  }
+  return out.sort((a, b) => a[0] - b[0]);
+}
+
+const LONGEST_FIRST = Object.entries(OVERRIDES).sort(([a], [b]) => b.length - a.length);
+
+/** Words the app also shows with nothing round them, where the tokenizer has no context to go by. */
+const ALONE = { 開いています: ['開', 'あ'], 開いている: ['開', 'あ'], 泊: ['泊', 'はく'], 万: ['万', 'まん'], 千: ['千', 'せん'], 様: ['様', 'さま'], 角: ['角', 'かど'], 端: ['端', 'はし'], 本: ['本', 'ほん'], 働: ['働', 'はたら'], 働ん: ['働', 'はたら'] };
+
+function applyOverrides(text, tokens) {
+  const alone = Object.hasOwn(ALONE, text) && ALONE[text];
+  if (alone) return [[0, alone[0].length, alone[1]]];
+  let out = applyCounters(text, tokens);
+  const done = []; // the longest word at a place wins («試着室» over «試着»)
+  for (const [word, parts] of LONGEST_FIRST) {
     for (let i = text.indexOf(word); i !== -1; i = text.indexOf(word, i + word.length)) {
       // a word that starts with a digit only matches a whole number ('7日' is not the end of '17日')
       if (/^\d/.test(word) && /\d/.test(text[i - 1] ?? '')) continue;
       const end = i + word.length;
+      if (done.some(([s, e]) => s < end && e > i)) continue;
+      // «間が» is not part of 「時間が」: a word never starts inside one the tokenizer kept whole
+      if (out.some(([s, e]) => s < i && e > i)) continue;
+      done.push([i, end]);
       out = out.filter(([s, e]) => e <= i || s >= end);
       let from = i;
       for (const [kanji, reading] of parts) {
@@ -231,4 +404,29 @@ kuromoji.builder({ dicPath }).build((err, tokenizer) => {
     console.log(`${pack}: ${Object.keys(sorted).length} lines`);
   }
   console.log(`furigana for ${total} Japanese lines`);
+
+  // Outside the scenes: each text is read whole, then cut into the parts the app shows on their own. Where the same part is read
+  // differently in two sentences, the reading most sentences give it wins, and the others are listed for a look.
+  const votes = new Map();
+  for (const { full, parts, file } of jaTexts(ROOT)) {
+    const spans = applyOverrides(full, annotate(tokenizer, full));
+    for (const [a, b] of parts) {
+      const part = full.slice(a, b);
+      const own = spans.filter(([s, e]) => s >= a && e <= b).map(([s, e, r]) => [s - a, e - a, r]);
+      if (!KANJI.test(part)) continue;
+      const key = JSON.stringify(own);
+      const v = votes.get(part) ?? votes.set(part, new Map()).get(part);
+      const x = v.get(key) ?? v.set(key, { n: 0, spans: own, from: `${file}: ${full}` }).get(key);
+      // a text shown whole (a tile, an option, a word) counts more than the same letters inside a longer sentence
+      x.n += a === 0 && b === full.length ? 1.5 : 1;
+    }
+  }
+  const map = {};
+  for (const [part, v] of [...votes].sort(([a], [b]) => a.localeCompare(b))) {
+    const [best, ...rest] = [...v.values()].sort((x, y) => y.n - x.n);
+    if (best.spans.length) map[part] = best.spans;
+    if (rest.length && process.env.VERBOSE) console.log(`two readings: ${part}\n   ${JSON.stringify(best.spans)}  ${best.from}\n   ${rest.map((r) => `${JSON.stringify(r.spans)}  ${r.from}`).join('\n   ')}`);
+  }
+  fs.writeFileSync(path.join(ROOT, 'content/targets/ja/furigana.json'), JSON.stringify(map, null, 0).replace(/\],"/g, '],\n"') + '\n');
+  console.log(`furigana for ${Object.keys(map).length} Japanese texts outside the scenes`);
 });
