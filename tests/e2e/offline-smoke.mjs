@@ -435,6 +435,11 @@ try {
     const eps = index.byTarget[target].packs.flatMap((p) => p.chapters.flatMap((c) => c.episodes.map((e) => [p.id, e.id])));
     for (const [packId, episodeId] of eps) await playEpisode(packId, episodeId);
     await shot(`13-evaluator-${target}`);
+    if (target === 'ja') {
+      // the run below finds words by their text, so without the small kana (they are checked in 10b)
+      await page.evaluate(() => (location.hash = '#/settings'));
+      await page.locator('[data-option=furigana] button').nth(2).click();
+    }
     if ((await runCheck(target, 'all')) !== 'C1') throw new Error(`level check (${target}): all-correct run is not C1`);
     if (target === 'ja' && !(await page.getByTestId('lc-jlpt').innerText()).includes('N1')) throw new Error('level check: JLPT guide missing');
   }
@@ -554,6 +559,18 @@ try {
   }
   if (!(await page.locator('.chat ruby rt').count())) throw new Error('furigana not shown over Japanese kanji');
   await shot('21-furigana');
+  // The same small kana outside the scenes: a grammar round and the Level Check words (src/app/readings.tsx).
+  const kanaShown = async (hash, name) => {
+    await page.locator('.app-main ruby rt').first().waitFor({ timeout: 5000 }).catch(() => { throw new Error(`furigana not shown on ${hash}`); });
+    if (await page.locator('ruby ruby').count()) throw new Error(`furigana inside furigana on ${hash}`);
+    await shot(name);
+  };
+  await page.evaluate(() => (location.hash = '#/focus/ja-polite?mode=mix'));
+  await kanaShown('a grammar round', '21b-furigana-focus');
+  await page.evaluate(() => (location.hash = '#/check'));
+  await page.getByTestId('lc-start').click();
+  await page.getByTestId('lc-warmup').waitFor({ timeout: 5000 });
+  await kanaShown('the Level Check', '21c-furigana-levelcheck');
   await page.evaluate(() => (location.hash = '#/settings'));
   await page.locator('[data-option=furigana] button').nth(0).click();
   await page.locator('[data-option=targetLang] button').nth(0).click();

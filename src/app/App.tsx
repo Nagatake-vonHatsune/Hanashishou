@@ -23,7 +23,9 @@ import { Kana } from '../screens/Kana';
 import { Focus } from '../screens/Focus';
 import { Exam } from '../screens/Exam';
 import { Primer } from '../screens/Primer';
-import { loadIndex } from '../content/loader';
+import { loadIndex, loadReadings } from '../content/loader';
+import type { Furigana } from '../content/types';
+import { setReadings, showFurigana } from './readings';
 import { loadStrings, setUiLang } from '../i18n';
 import { TEXT_SCALE } from './options';
 import { loadProfile, update } from '../store';
@@ -39,6 +41,7 @@ export function App() {
 
   const target = profile.settings.targetLang ?? 'en';
   const [loadedTarget, setLoadedTarget] = useState<string | null>(null);
+  const [readings, setReadingMap] = useState<Furigana | null>(null);
   useEffect(() => {
     (async () => {
       try {
@@ -56,7 +59,8 @@ export function App() {
     (async () => {
       try {
         const index = await loadIndex(target);
-        await loadStrings(index.packs.map((p) => p.id), index.languages, target);
+        const [map] = await Promise.all([target === 'ja' ? loadReadings() : null, loadStrings(index.packs.map((p) => p.id), index.languages, target)]);
+        setReadingMap(map);
         setLoadedTarget(target);
       } catch (e) {
         setError((e as Error).message);
@@ -74,6 +78,7 @@ export function App() {
 
   const { uiLang, theme, textSize, contrast } = profile.settings;
   setUiLang(uiLang);
+  setReadings(showFurigana(profile) ? readings : null);
   useEffect(() => {
     const root = document.documentElement;
     root.lang = uiLang;
