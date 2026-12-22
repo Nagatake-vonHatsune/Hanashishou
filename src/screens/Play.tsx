@@ -10,6 +10,7 @@ import { PlayContext, type PlayContextValue } from '../nodes/context';
 import { NotepadPanel } from '../notepad/NotepadPanel';
 import { getProfile } from '../store';
 import { OptionRows } from '../app/OptionRows';
+import { showFurigana } from '../app/readings';
 import { TIMER_SECONDS } from '../app/options';
 import { say, currentVoice } from '../app/say';
 import { useVoices } from '../speech/useVoices';
@@ -87,13 +88,13 @@ export function Play({ route }: { route: PlayRoute }) {
   const { settings } = profile;
   const canSpeak = !!currentVoice();
   const sceneIdx = player?.sceneIndex ?? 0;
-  const showFurigana = settings.targetLang === 'ja' && (settings.furigana === 'on' || (settings.furigana !== 'off' && profile.level.band <= 2));
+  const kana = showFurigana(profile);
   const ctx = useMemo<PlayContextValue | null>(
     () =>
       ctxBase
-        ? { ...ctxBase, episodeId: route.episodeId, sceneId: player?.scene.id ?? '', furigana: showFurigana ? (ctxBase.pack.furigana ?? null) : null, guided: ctxBase.packId === TUTORIAL_PACK, supportLang: settings.supportLang, notepad: settings.notepad, assist: settings.assist, lineText: settings.lineText, canSpeak, say, pairReader: pairNames(pair, sceneIdx)?.reader }
+        ? { ...ctxBase, episodeId: route.episodeId, sceneId: player?.scene.id ?? '', furigana: kana ? (ctxBase.pack.furigana ?? null) : null, guided: ctxBase.packId === TUTORIAL_PACK, supportLang: settings.supportLang, notepad: settings.notepad, assist: settings.assist, lineText: settings.lineText, canSpeak, say, pairReader: pairNames(pair, sceneIdx)?.reader }
         : null,
-    [ctxBase, settings.supportLang, settings.notepad, settings.assist, settings.lineText, canSpeak, pair, sceneIdx, showFurigana],
+    [ctxBase, settings.supportLang, settings.notepad, settings.assist, settings.lineText, canSpeak, pair, sceneIdx, kana],
   );
 
   // Conversation timer: while a reply or a speak-aloud prompt waits, count down; on expiry the other person nudges.
