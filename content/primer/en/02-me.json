@@ -1,0 +1,499 @@
+{
+  "id": "me",
+  "order": 2,
+  "icon": "🙋",
+  "title": {
+    "en": "About me",
+    "ja": "自己紹介",
+    "ja_en": "Self-introduction",
+    "ms": "Tentang saya"
+  },
+  "summary": {
+    "en": "Say your name, where you are from, where you live and what you do.",
+    "ja": "名前、出身、住んでいる所、仕事を言います。",
+    "ja_en": "You say your name, where you are from, where you live and your work.",
+    "ms": "Sebut nama, asal, tempat tinggal dan pekerjaan anda."
+  },
+  "goal": {
+    "en": "You can introduce yourself in four or five short sentences.",
+    "ja": "4〜5つの短い文で自己紹介ができます。",
+    "ja_en": "You can introduce yourself in four or five short sentences.",
+    "ms": "Anda boleh memperkenalkan diri dalam empat atau lima ayat pendek."
+  },
+  "phrases": [
+    {
+      "text": "My name is Ken.",
+      "gloss": {
+        "en": "Your name. \"I'm Ken.\" is the same, and more casual.",
+        "ja": "私の名前はケンです。",
+        "ms": "Nama saya Ken."
+      }
+    },
+    {
+      "text": "Please call me Ken.",
+      "gloss": {
+        "en": "The name you want people to use.",
+        "ja": "ケンと呼んでください。",
+        "ms": "Panggil saya Ken."
+      }
+    },
+    {
+      "text": "I'm from Japan.",
+      "gloss": {
+        "en": "Your country or city.",
+        "ja": "日本から来ました。／日本出身です。",
+        "ms": "Saya dari Jepun."
+      }
+    },
+    {
+      "text": "I live in Mont Kiara.",
+      "gloss": {
+        "en": "The area where you live now.",
+        "ja": "モントキアラに住んでいます。",
+        "ms": "Saya tinggal di Mont Kiara."
+      }
+    },
+    {
+      "text": "I'm an engineer.",
+      "gloss": {
+        "en": "Your job: a or an before it.",
+        "ja": "私はエンジニアです。",
+        "ms": "Saya seorang jurutera."
+      },
+      "note": {
+        "en": "\"an\" before a vowel sound (an engineer), \"a\" before others (a teacher).",
+        "ja": "母音の音の前は \"an\"（an engineer）、それ以外は \"a\"（a teacher）です。",
+        "ja_en": "Before a vowel sound it is \"an\" (an engineer); otherwise it is \"a\" (a teacher).",
+        "ms": "\"an\" sebelum bunyi vokal (an engineer), \"a\" sebelum yang lain (a teacher)."
+      }
+    },
+    {
+      "text": "I work at a car company.",
+      "gloss": {
+        "en": "Where you work.",
+        "ja": "自動車会社で働いています。",
+        "ms": "Saya bekerja di sebuah syarikat kereta."
+      }
+    },
+    {
+      "text": "I've been in Malaysia for two years.",
+      "gloss": {
+        "en": "How long you have lived here.",
+        "ja": "マレーシアに来て2年です。",
+        "ms": "Saya sudah berada di Malaysia selama dua tahun."
+      }
+    },
+    {
+      "text": "I like golf.",
+      "gloss": {
+        "en": "Something you enjoy.",
+        "ja": "ゴルフが好きです。",
+        "ms": "Saya suka golf."
+      }
+    },
+    {
+      "text": "What's your name?",
+      "gloss": {
+        "en": "Ask someone their name.",
+        "ja": "お名前は何ですか？",
+        "ms": "Siapa nama anda?"
+      }
+    },
+    {
+      "text": "Where are you from?",
+      "gloss": {
+        "en": "Ask someone where they are from.",
+        "ja": "どちらのご出身ですか？",
+        "ms": "Anda berasal dari mana?"
+      }
+    },
+    {
+      "text": "What do you do?",
+      "gloss": {
+        "en": "Ask someone about their job.",
+        "ja": "お仕事は何ですか？",
+        "ms": "Apakah pekerjaan anda?"
+      },
+      "note": {
+        "en": "Not \"What is your job?\": \"What do you do?\" sounds more natural.",
+        "ja": "\"What is your job?\" より \"What do you do?\" のほうが自然です。",
+        "ja_en": "\"What do you do?\" is more natural than \"What is your job?\"",
+        "ms": "Bukan \"What is your job?\": \"What do you do?\" lebih biasa."
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "I'm from ___.",
+      "examples": [
+        "I'm from Japan.",
+        "I'm from Osaka.",
+        "I'm from Malaysia."
+      ],
+      "note": {
+        "en": "A country or a city. No \"the\" before most country names.",
+        "ja": "国名や都市名を入れます。ほとんどの国名の前に \"the\" はつけません。",
+        "ja_en": "You put a country or city name. No \"the\" before most country names.",
+        "ms": "Negara atau bandar. Kebanyakan nama negara tidak didahului \"the\"."
+      }
+    },
+    {
+      "frame": "I'm a ___.",
+      "examples": [
+        "I'm a teacher.",
+        "I'm a manager.",
+        "I'm a sales engineer."
+      ],
+      "note": {
+        "en": "Use \"a\" (or \"an\") before a job. Do not drop it: not \"I'm teacher.\"",
+        "ja": "職業の前には \"a\"（または \"an\"）をつけます。落とさないように：\"I'm teacher.\" ではありません。",
+        "ja_en": "Before a job you put \"a\" (or \"an\"). Do not drop it: not \"I'm teacher.\"",
+        "ms": "Gunakan \"a\" (atau \"an\") sebelum pekerjaan. Jangan tinggalkan: bukan \"I'm teacher.\""
+      }
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Your first day at a new office. A colleague says hello.",
+      "ja": "新しいオフィスでの初日。同僚が声をかけてきます。",
+      "ja_en": "First day at a new office. A colleague speaks to you.",
+      "ms": "Hari pertama anda di pejabat baharu. Seorang rakan sekerja menyapa."
+    },
+    "lines": [
+      {
+        "speaker": "Farah",
+        "text": "Hi! I'm Farah. What's your name?",
+        "gloss": {
+          "ja": "こんにちは！ファラです。お名前は？",
+          "ms": "Hai! Saya Farah. Siapa nama anda?"
+        }
+      },
+      {
+        "speaker": "Ken",
+        "text": "My name is Kenji. Please call me Ken.",
+        "gloss": {
+          "ja": "健二です。ケンと呼んでください。",
+          "ms": "Nama saya Kenji. Panggil saya Ken."
+        }
+      },
+      {
+        "speaker": "Farah",
+        "text": "Nice to meet you, Ken. Where are you from?",
+        "gloss": {
+          "ja": "はじめまして、ケン。どちらのご出身ですか？",
+          "ms": "Selamat berkenalan, Ken. Anda berasal dari mana?"
+        }
+      },
+      {
+        "speaker": "Ken",
+        "text": "I'm from Osaka, in Japan. I live in Mont Kiara.",
+        "gloss": {
+          "ja": "日本の大阪出身です。モントキアラに住んでいます。",
+          "ms": "Saya dari Osaka, di Jepun. Saya tinggal di Mont Kiara."
+        }
+      },
+      {
+        "speaker": "Farah",
+        "text": "What do you do?",
+        "gloss": {
+          "ja": "お仕事は何ですか？",
+          "ms": "Apakah pekerjaan anda?"
+        }
+      },
+      {
+        "speaker": "Ken",
+        "text": "I'm an engineer. And you?",
+        "gloss": {
+          "ja": "エンジニアです。あなたは？",
+          "ms": "Saya seorang jurutera. Anda pula?"
+        }
+      },
+      {
+        "speaker": "Farah",
+        "text": "I'm in HR. Welcome to the team!",
+        "gloss": {
+          "ja": "人事部です。チームへようこそ！",
+          "ms": "Saya di bahagian HR. Selamat datang ke pasukan!"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "me-1",
+      "type": "choose",
+      "prompt": "I'm ___ engineer.",
+      "options": [
+        {
+          "text": "an",
+          "why": {
+            "en": "Right: \"engineer\" starts with a vowel sound, so \"an\".",
+            "ja": "正解。\"engineer\" は母音の音で始まるので \"an\" です。",
+            "ja_en": "Correct. \"engineer\" begins with a vowel sound, so \"an\".",
+            "ms": "Betul: \"engineer\" bermula dengan bunyi vokal, jadi \"an\"."
+          }
+        },
+        {
+          "text": "a",
+          "why": {
+            "en": "Before a vowel sound (e, a, i, o, u) use \"an\".",
+            "ja": "母音の音（e, a, i, o, u）の前は \"an\" を使います。",
+            "ja_en": "Before a vowel sound (e, a, i, o, u) use \"an\".",
+            "ms": "Sebelum bunyi vokal (e, a, i, o, u) gunakan \"an\"."
+          }
+        },
+        {
+          "text": "the",
+          "why": {
+            "en": "\"the\" means one we already know. For your job, say \"a\" or \"an\".",
+            "ja": "\"the\" はすでにわかっているものに使います。職業は \"a\" か \"an\" です。",
+            "ja_en": "\"the\" is for something already known. For a job it is \"a\" or \"an\".",
+            "ms": "\"the\" untuk benda yang sudah diketahui. Untuk pekerjaan, sebut \"a\" atau \"an\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "a + consonant sound (a teacher), an + vowel sound (an engineer).",
+        "ja": "子音の音の前は a（a teacher）、母音の音の前は an（an engineer）。",
+        "ja_en": "a before a consonant sound (a teacher), an before a vowel sound (an engineer).",
+        "ms": "a + bunyi konsonan (a teacher), an + bunyi vokal (an engineer)."
+      }
+    },
+    {
+      "id": "me-2",
+      "type": "choose",
+      "prompt": "___ from Japan.",
+      "options": [
+        {
+          "text": "I'm",
+          "why": {
+            "en": "Right: I'm = I am. \"I'm from Japan.\"",
+            "ja": "正解。I'm = I am です。",
+            "ja_en": "Correct. I'm = I am.",
+            "ms": "Betul: I'm = I am. \"I'm from Japan.\""
+          }
+        },
+        {
+          "text": "I",
+          "why": {
+            "en": "You need \"am\": I am (I'm) from Japan.",
+            "ja": "\"am\" が必要です：I am (I'm) from Japan。",
+            "ja_en": "You need \"am\": I am (I'm) from Japan.",
+            "ms": "Anda perlu \"am\": I am (I'm) from Japan."
+          }
+        },
+        {
+          "text": "My",
+          "why": {
+            "en": "\"My\" needs a noun after it: \"My name is …\".",
+            "ja": "\"My\" のあとには名詞が必要です：\"My name is …\"。",
+            "ja_en": "After \"My\" you need a noun: \"My name is …\".",
+            "ms": "\"My\" perlu kata nama selepasnya: \"My name is …\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "English sentences need a verb. \"I from Japan\" has none: say \"I'm from Japan.\"",
+        "ja": "英語の文には動詞が必要です。\"I from Japan\" には動詞がないので \"I'm from Japan\" と言います。",
+        "ja_en": "An English sentence needs a verb. \"I from Japan\" has no verb, so say \"I'm from Japan\".",
+        "ms": "Ayat bahasa Inggeris perlu kata kerja. \"I from Japan\" tiada kata kerja: sebut \"I'm from Japan.\""
+      }
+    },
+    {
+      "id": "me-3",
+      "type": "choose",
+      "prompt": "I live ___ Mont Kiara.",
+      "options": [
+        {
+          "text": "in",
+          "why": {
+            "en": "Right: live in + an area or a city.",
+            "ja": "正解。live in のあとに地域や都市を言います。",
+            "ja_en": "Correct. After live in you say an area or city.",
+            "ms": "Betul: live in + kawasan atau bandar."
+          }
+        },
+        {
+          "text": "at",
+          "why": {
+            "en": "\"at\" is for a point, like \"at the station\". For an area, use \"in\".",
+            "ja": "\"at\" は「駅で」のような地点に使います。地域には \"in\" です。",
+            "ja_en": "\"at\" is for a point like \"at the station\". For an area it is \"in\".",
+            "ms": "\"at\" untuk satu titik, seperti \"at the station\". Untuk kawasan, gunakan \"in\"."
+          }
+        },
+        {
+          "text": "on",
+          "why": {
+            "en": "\"on\" is for a surface or a street name, not an area.",
+            "ja": "\"on\" は表面や通りの名前に使い、地域には使いません。",
+            "ja_en": "\"on\" is for a surface or a street name, not for an area.",
+            "ms": "\"on\" untuk permukaan atau nama jalan, bukan kawasan."
+          }
+        }
+      ],
+      "rule": {
+        "en": "live in + city, country or area.",
+        "ja": "live in のあとに都市・国・地域。",
+        "ja_en": "live in + city, country or area.",
+        "ms": "live in + bandar, negara atau kawasan."
+      }
+    },
+    {
+      "id": "me-4",
+      "type": "choose",
+      "prompt": "What do you do? — ___",
+      "options": [
+        {
+          "text": "I'm a teacher.",
+          "why": {
+            "en": "Right: \"What do you do?\" asks about your job.",
+            "ja": "正解。\"What do you do?\" は仕事を聞く質問です。",
+            "ja_en": "Correct. \"What do you do?\" asks about your job.",
+            "ms": "Betul: \"What do you do?\" bertanya tentang pekerjaan."
+          }
+        },
+        {
+          "text": "I'm from Kobe.",
+          "why": {
+            "en": "That answers \"Where are you from?\"",
+            "ja": "それは \"Where are you from?\" への答えです。",
+            "ja_en": "That is the answer to \"Where are you from?\"",
+            "ms": "Itu jawapan untuk \"Where are you from?\""
+          }
+        },
+        {
+          "text": "I do my best.",
+          "why": {
+            "en": "\"What do you do?\" means \"What is your job?\"",
+            "ja": "\"What do you do?\" は「お仕事は？」という意味です。",
+            "ja_en": "\"What do you do?\" means \"What is your work?\"",
+            "ms": "\"What do you do?\" bermaksud \"Apakah pekerjaan anda?\""
+          }
+        }
+      ],
+      "rule": {
+        "en": "\"What do you do?\" = What is your job? Answer: \"I'm a/an …\" or \"I work at …\".",
+        "ja": "\"What do you do?\" は仕事を聞く質問。\"I'm a/an …\" や \"I work at …\" で答えます。",
+        "ja_en": "\"What do you do?\" asks about work. You answer \"I'm a/an …\" or \"I work at …\".",
+        "ms": "\"What do you do?\" = Apakah pekerjaan anda? Jawab: \"I'm a/an …\" atau \"I work at …\"."
+      }
+    },
+    {
+      "id": "me-5",
+      "type": "build",
+      "target": "My name is Kenji.",
+      "rule": {
+        "en": "My name is + your name.",
+        "ja": "My name is のあとに名前を言います。",
+        "ja_en": "After My name is you say your name.",
+        "ms": "My name is + nama anda."
+      },
+      "distractors": [
+        "am"
+      ]
+    },
+    {
+      "id": "me-6",
+      "type": "build",
+      "target": "I work at a car company.",
+      "rule": {
+        "en": "I work at + a company. Do not forget \"a\".",
+        "ja": "I work at のあとに会社を言います。\"a\" を忘れずに。",
+        "ja_en": "After I work at you say the company. Do not forget \"a\".",
+        "ms": "I work at + syarikat. Jangan lupa \"a\"."
+      }
+    },
+    {
+      "id": "me-7",
+      "type": "listen",
+      "options": [
+        {
+          "text": "I'm from Japan.",
+          "why": {
+            "en": "from = your country or city.",
+            "ja": "from は出身の国や都市です。",
+            "ja_en": "from is your home country or city.",
+            "ms": "from = negara atau bandar asal anda."
+          }
+        },
+        {
+          "text": "I live in Japan.",
+          "why": {
+            "en": "live in = where you live now.",
+            "ja": "live in は今住んでいる所です。",
+            "ja_en": "live in is where you live now.",
+            "ms": "live in = tempat anda tinggal sekarang."
+          }
+        },
+        {
+          "text": "I work in Japan.",
+          "why": {
+            "en": "work in = where your job is.",
+            "ja": "work in は仕事をしている所です。",
+            "ja_en": "work in is where you do your job.",
+            "ms": "work in = tempat anda bekerja."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Listen for the verb: from, live or work.",
+        "ja": "動詞を聞き取りましょう：from、live、work。",
+        "ja_en": "Listen for the verb: from, live, work.",
+        "ms": "Dengar kata kerjanya: from, live atau work."
+      }
+    },
+    {
+      "id": "me-8",
+      "type": "say",
+      "text": "Hello, everyone. My name is Ken. I'm from Japan.",
+      "focus": [
+        "everyone",
+        "name",
+        "Japan"
+      ],
+      "rule": {
+        "en": "Say it slowly and clearly, with a short pause after each sentence.",
+        "ja": "ゆっくりはっきりと、文ごとに少し間をあけて言いましょう。",
+        "ja_en": "Say it slowly and clearly, with a short pause after each sentence.",
+        "ms": "Sebut dengan perlahan dan jelas, berhenti sebentar selepas setiap ayat."
+      }
+    }
+  ],
+  "talk": {
+    "task": {
+      "en": "Introduce yourself to a new colleague: your name, where you are from, where you live, your job and one thing you like.",
+      "ja": "新しい同僚に自己紹介をしましょう。名前、出身、住んでいる所、仕事、好きなことを一つ。",
+      "ja_en": "Introduce yourself to a new colleague: name, home town, where you live, job, and one thing you like.",
+      "ms": "Perkenalkan diri anda kepada rakan sekerja baharu: nama, asal, tempat tinggal, pekerjaan dan satu perkara yang anda suka."
+    },
+    "phrases": [
+      "My name is …",
+      "I'm from …",
+      "I live in …",
+      "I'm a/an …",
+      "I like …"
+    ],
+    "models": [
+      "Hello! My name is Ken. I'm from Osaka, in Japan. I live in Mont Kiara. I'm an engineer, and I like golf.",
+      "Hi, I'm Yuki. I'm from Tokyo. I live in Bangsar with my family. I work at a bank. I like cooking."
+    ]
+  },
+  "next": [
+    {
+      "kind": "episode",
+      "pack": "office",
+      "episode": "new_joiner"
+    },
+    {
+      "kind": "episode",
+      "pack": "health",
+      "episode": "clinic_registration"
+    },
+    {
+      "kind": "focus",
+      "pack": "articles",
+      "topic": "a_an"
+    }
+  ]
+}

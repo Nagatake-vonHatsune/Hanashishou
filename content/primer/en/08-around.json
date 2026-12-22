@@ -1,0 +1,470 @@
+{
+  "id": "around",
+  "order": 8,
+  "icon": "🚕",
+  "title": {
+    "en": "Getting around",
+    "ja": "移動する",
+    "ja_en": "Getting around",
+    "ms": "Bergerak dari satu tempat ke tempat lain"
+  },
+  "summary": {
+    "en": "Ask the way, understand simple directions, and talk to a Grab driver.",
+    "ja": "道をたずね、簡単な道案内を理解し、Grabの運転手と話します。",
+    "ja_en": "You ask the way, understand simple directions, and talk with a Grab driver.",
+    "ms": "Bertanya arah, faham arah yang mudah dan bercakap dengan pemandu Grab."
+  },
+  "goal": {
+    "en": "You can ask where a place is, follow simple directions, and tell a driver where you are.",
+    "ja": "場所をたずね、簡単な道案内についていき、運転手に自分の居場所を伝えられます。",
+    "ja_en": "You can ask where a place is, follow simple directions, and tell a driver where you are.",
+    "ms": "Anda boleh bertanya di mana sesuatu tempat, mengikut arah yang mudah dan memberitahu pemandu di mana anda berada."
+  },
+  "phrases": [
+    {
+      "text": "Excuse me, where is the station?",
+      "gloss": {
+        "en": "Ask the way politely.",
+        "ja": "すみません、駅はどこですか？",
+        "ms": "Maaf, di mana stesen?"
+      }
+    },
+    {
+      "text": "Is it far?",
+      "gloss": {
+        "en": "Ask if it is a long way.",
+        "ja": "遠いですか？",
+        "ms": "Jauh tak?"
+      }
+    },
+    {
+      "text": "Go straight.",
+      "gloss": {
+        "en": "Do not turn.",
+        "ja": "まっすぐ行ってください。",
+        "ms": "Jalan terus."
+      }
+    },
+    {
+      "text": "Turn left. / Turn right.",
+      "gloss": {
+        "en": "left = 左, right = 右.",
+        "ja": "左に曲がってください。／右に曲がってください。",
+        "ms": "Belok kiri. / Belok kanan."
+      }
+    },
+    {
+      "text": "It's next to the bank.",
+      "gloss": {
+        "en": "next to = beside.",
+        "ja": "銀行の隣です。",
+        "ms": "Di sebelah bank."
+      }
+    },
+    {
+      "text": "It's opposite the mall.",
+      "gloss": {
+        "en": "opposite = on the other side of the road.",
+        "ja": "モールの向かい側です。",
+        "ms": "Di seberang pusat beli-belah."
+      }
+    },
+    {
+      "text": "I'm at the main entrance.",
+      "gloss": {
+        "en": "Tell a driver where you are now.",
+        "ja": "正面入口にいます。",
+        "ms": "Saya di pintu masuk utama."
+      }
+    },
+    {
+      "text": "Can you take me to KLCC, please?",
+      "gloss": {
+        "en": "Tell a taxi driver where to go.",
+        "ja": "KLCCまでお願いします。",
+        "ms": "Boleh hantar saya ke KLCC?"
+      }
+    },
+    {
+      "text": "Please stop here.",
+      "gloss": {
+        "en": "Ask the driver to stop.",
+        "ja": "ここで止めてください。",
+        "ms": "Tolong berhenti di sini."
+      }
+    },
+    {
+      "text": "How long does it take?",
+      "gloss": {
+        "en": "Ask how many minutes it takes.",
+        "ja": "どのくらいかかりますか？",
+        "ms": "Berapa lama?"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "Where is the ___?",
+      "examples": [
+        "Where is the station?",
+        "Where is the toilet?",
+        "Where is the lift?"
+      ],
+      "note": {
+        "en": "Where is the + place? Say \"Excuse me\" first.",
+        "ja": "Where is the + 場所？ 最初に \"Excuse me\" と言いましょう。",
+        "ja_en": "Where is the + place? Say \"Excuse me\" first.",
+        "ms": "Where is the + tempat? Sebut \"Excuse me\" dahulu."
+      }
+    },
+    {
+      "frame": "It's ___ the bank.",
+      "examples": [
+        "It's next to the bank.",
+        "It's opposite the bank.",
+        "It's behind the bank."
+      ],
+      "note": {
+        "en": "next to = beside, opposite = across the road, behind = at the back of.",
+        "ja": "next to は「隣」、opposite は「向かい側」、behind は「後ろ」です。",
+        "ja_en": "next to is beside, opposite is across the road, behind is at the back.",
+        "ms": "next to = di sebelah, opposite = di seberang jalan, behind = di belakang."
+      }
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Your phone is dead. You ask a stranger the way to the train station.",
+      "ja": "スマホの電池が切れました。知らない人に駅への道をたずねます。",
+      "ja_en": "Your phone battery is dead. You ask a stranger the way to the station.",
+      "ms": "Telefon anda kehabisan bateri. Anda bertanya arah ke stesen kereta api kepada orang yang tidak dikenali."
+    },
+    "lines": [
+      {
+        "speaker": "You",
+        "text": "Excuse me, where is the LRT station?",
+        "gloss": {
+          "ja": "すみません、LRTの駅はどこですか？",
+          "ms": "Maaf, di mana stesen LRT?"
+        }
+      },
+      {
+        "speaker": "Woman",
+        "text": "Go straight, then turn left at the traffic lights.",
+        "gloss": {
+          "ja": "まっすぐ行って、信号を左に曲がってください。",
+          "ms": "Jalan terus, kemudian belok kiri di lampu isyarat."
+        }
+      },
+      {
+        "speaker": "You",
+        "text": "Straight, then left at the lights. Is it far?",
+        "gloss": {
+          "ja": "まっすぐ行って、信号を左ですね。遠いですか？",
+          "ms": "Jalan terus, kemudian kiri di lampu isyarat. Jauh tak?"
+        }
+      },
+      {
+        "speaker": "Woman",
+        "text": "No, about five minutes. It's opposite the mall.",
+        "gloss": {
+          "ja": "いいえ、5分くらいです。モールの向かい側です。",
+          "ms": "Tidak, kira-kira lima minit. Di seberang pusat beli-belah."
+        }
+      },
+      {
+        "speaker": "You",
+        "text": "Opposite the mall. Thank you so much!",
+        "gloss": {
+          "ja": "モールの向かい側ですね。どうもありがとうございます！",
+          "ms": "Di seberang pusat beli-belah. Terima kasih banyak!"
+        }
+      },
+      {
+        "speaker": "Woman",
+        "text": "No problem.",
+        "gloss": {
+          "ja": "どういたしまして。",
+          "ms": "Sama-sama."
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "around-1",
+      "type": "choose",
+      "prompt": "___, where is the toilet?",
+      "options": [
+        {
+          "text": "Excuse me",
+          "why": {
+            "en": "Right: \"Excuse me\" before a question to a stranger.",
+            "ja": "正解。知らない人に質問する前は \"Excuse me\"。",
+            "ja_en": "Correct. \"Excuse me\" before asking a stranger a question.",
+            "ms": "Betul: \"Excuse me\" sebelum bertanya kepada orang yang tidak dikenali."
+          }
+        },
+        {
+          "text": "Sorry",
+          "why": {
+            "en": "\"Sorry\" is for a mistake or to ask again. To start a question, say \"Excuse me\".",
+            "ja": "\"Sorry\" は謝るときや聞き返すときです。質問を始めるときは \"Excuse me\"。",
+            "ja_en": "\"Sorry\" is for apologising or asking again. To begin a question say \"Excuse me\".",
+            "ms": "\"Sorry\" untuk kesilapan atau bertanya semula. Untuk memulakan soalan, sebut \"Excuse me\"."
+          }
+        },
+        {
+          "text": "Hey you",
+          "why": {
+            "en": "\"Hey you\" is rude. Say \"Excuse me\".",
+            "ja": "\"Hey you\" は失礼です。\"Excuse me\" と言いましょう。",
+            "ja_en": "\"Hey you\" is rude. Say \"Excuse me\".",
+            "ms": "\"Hey you\" biadab. Sebut \"Excuse me\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Excuse me = to get attention politely (すみません before a question).",
+        "ja": "Excuse me は丁寧に声をかける言葉です（質問の前の「すみません」）。",
+        "ja_en": "Excuse me is a polite way to get attention (\"excuse me\" before a question).",
+        "ms": "Excuse me = menarik perhatian dengan sopan (sebelum bertanya)."
+      }
+    },
+    {
+      "id": "around-2",
+      "type": "choose",
+      "prompt": "It's ___ the bank. (on the other side of the road)",
+      "options": [
+        {
+          "text": "opposite",
+          "why": {
+            "en": "Right: opposite = across the road.",
+            "ja": "正解。opposite は「道の向かい側」です。",
+            "ja_en": "Correct. opposite is across the road.",
+            "ms": "Betul: opposite = di seberang jalan."
+          }
+        },
+        {
+          "text": "next to",
+          "why": {
+            "en": "next to = beside, on the same side.",
+            "ja": "next to は「隣」で、同じ側です。",
+            "ja_en": "next to is beside, on the same side.",
+            "ms": "next to = di sebelah, di bahagian yang sama."
+          }
+        },
+        {
+          "text": "behind",
+          "why": {
+            "en": "behind = at the back of the bank.",
+            "ja": "behind は「銀行の後ろ」です。",
+            "ja_en": "behind is at the back of the bank.",
+            "ms": "behind = di belakang bank."
+          }
+        }
+      ],
+      "rule": {
+        "en": "next to (beside), opposite (across the road), behind (at the back), in front of.",
+        "ja": "next to（隣）、opposite（向かい側）、behind（後ろ）、in front of（前）。",
+        "ja_en": "next to (beside), opposite (across the road), behind (at the back), in front of (in front).",
+        "ms": "next to (di sebelah), opposite (di seberang jalan), behind (di belakang), in front of (di hadapan)."
+      }
+    },
+    {
+      "id": "around-3",
+      "type": "choose",
+      "prompt": "Turn left ___ the traffic lights.",
+      "options": [
+        {
+          "text": "at",
+          "why": {
+            "en": "Right: at + a point on the way: at the lights, at the corner.",
+            "ja": "正解。道の途中の地点には at：at the lights、at the corner。",
+            "ja_en": "Correct. at for a point on the way: at the lights, at the corner.",
+            "ms": "Betul: at + satu titik di jalan: at the lights, at the corner."
+          }
+        },
+        {
+          "text": "in",
+          "why": {
+            "en": "\"in\" is for inside a place. Use \"at\" for the lights.",
+            "ja": "\"in\" は中にいるときです。信号には \"at\"。",
+            "ja_en": "\"in\" is for inside a place. For the lights use \"at\".",
+            "ms": "\"in\" untuk di dalam sesuatu tempat. Gunakan \"at\" untuk lampu isyarat."
+          }
+        },
+        {
+          "text": "on",
+          "why": {
+            "en": "\"on the traffic lights\" means on top of them!",
+            "ja": "\"on the traffic lights\" だと信号の上に乗ることになります！",
+            "ja_en": "\"on the traffic lights\" would mean on top of them!",
+            "ms": "\"on the traffic lights\" bermaksud di atas lampu itu!"
+          }
+        }
+      ],
+      "rule": {
+        "en": "at for a point: at the lights, at the corner, at the main entrance.",
+        "ja": "地点には at：at the lights、at the corner、at the main entrance。",
+        "ja_en": "at for a point: at the lights, at the corner, at the main entrance.",
+        "ms": "at untuk satu titik: at the lights, at the corner, at the main entrance."
+      }
+    },
+    {
+      "id": "around-4",
+      "type": "choose",
+      "prompt": "(Your Grab driver calls) \"Where are you?\" — \"___\"",
+      "options": [
+        {
+          "text": "I'm at the main entrance.",
+          "why": {
+            "en": "Right: say exactly where you are.",
+            "ja": "正解。今いる場所を正確に言います。",
+            "ja_en": "Correct. Say exactly where you are now.",
+            "ms": "Betul: sebut dengan tepat di mana anda berada."
+          }
+        },
+        {
+          "text": "I'm fine, thank you.",
+          "why": {
+            "en": "That answers \"How are you?\", not \"Where are you?\"",
+            "ja": "それは \"How are you?\" への答えで、\"Where are you?\" への答えではありません。",
+            "ja_en": "That answers \"How are you?\", not \"Where are you?\"",
+            "ms": "Itu jawapan untuk \"How are you?\", bukan \"Where are you?\""
+          }
+        },
+        {
+          "text": "I go to KLCC.",
+          "why": {
+            "en": "The driver asks where you are now, not where you want to go.",
+            "ja": "運転手が聞いているのは今いる場所で、行き先ではありません。",
+            "ja_en": "The driver is asking where you are now, not where you are going.",
+            "ms": "Pemandu bertanya di mana anda sekarang, bukan ke mana anda mahu pergi."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Where are you? — I'm at / in / next to … Give a place the driver can see.",
+        "ja": "Where are you? — I'm at / in / next to … 運転手が見つけられる場所を言いましょう。",
+        "ja_en": "Where are you? — I'm at / in / next to … Say a place the driver can see.",
+        "ms": "Where are you? — I'm at / in / next to … Beri tempat yang boleh dilihat oleh pemandu."
+      }
+    },
+    {
+      "id": "around-5",
+      "type": "build",
+      "target": "Go straight and turn right.",
+      "rule": {
+        "en": "Directions are short: Go straight. Turn right. Turn left at the lights.",
+        "ja": "道案内は短く：Go straight. Turn right. Turn left at the lights。",
+        "ja_en": "Directions are short: Go straight. Turn right. Turn left at the lights.",
+        "ms": "Arah adalah pendek: Go straight. Turn right. Turn left at the lights."
+      },
+      "distractors": [
+        "to"
+      ]
+    },
+    {
+      "id": "around-6",
+      "type": "build",
+      "target": "Can you take me to the airport?",
+      "rule": {
+        "en": "Can you take me to + place? Tell a driver where to go.",
+        "ja": "Can you take me to + 場所？ 運転手に行き先を伝えます。",
+        "ja_en": "Can you take me to + place? You tell the driver where to go.",
+        "ms": "Can you take me to + tempat? Beritahu pemandu ke mana hendak pergi."
+      }
+    },
+    {
+      "id": "around-7",
+      "type": "listen",
+      "options": [
+        {
+          "text": "Turn left.",
+          "why": {
+            "en": "left: start with L, tongue behind your top teeth.",
+            "ja": "left は L で始まり、舌先を上の歯の裏に。",
+            "ja_en": "left begins with L; tongue behind the top teeth.",
+            "ms": "left: mula dengan L, lidah di belakang gigi atas."
+          }
+        },
+        {
+          "text": "Turn right.",
+          "why": {
+            "en": "right: start with R, tongue does not touch.",
+            "ja": "right は R で始まり、舌はどこにもつけません。",
+            "ja_en": "right begins with R; the tongue touches nothing.",
+            "ms": "right: mula dengan R, lidah tidak menyentuh."
+          }
+        },
+        {
+          "text": "Go straight.",
+          "why": {
+            "en": "straight: do not turn.",
+            "ja": "straight は「曲がらない」です。",
+            "ja_en": "straight means do not turn.",
+            "ms": "straight: jangan belok."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Left and right: listen to the first sound, L or R.",
+        "ja": "left と right：最初の音、L か R を聞きましょう。",
+        "ja_en": "left and right: listen to the first sound, L or R.",
+        "ms": "Left dan right: dengar bunyi pertama, L atau R."
+      }
+    },
+    {
+      "id": "around-8",
+      "type": "say",
+      "text": "Turn right at the lights, then left at the corner.",
+      "focus": [
+        "right",
+        "lights",
+        "left"
+      ],
+      "rule": {
+        "en": "right (R, tongue back) and left, lights (L, tongue up). Go slowly.",
+        "ja": "right（R、舌を後ろに）と left・lights（L、舌を上に）。ゆっくり言いましょう。",
+        "ja_en": "right (R, tongue back) and left, lights (L, tongue up). Say it slowly.",
+        "ms": "right (R, lidah ke belakang) dan left, lights (L, lidah ke atas). Sebut perlahan-lahan."
+      }
+    }
+  ],
+  "talk": {
+    "task": {
+      "en": "Ask a stranger the way to the nearest toilet or station. Repeat the directions back, ask if it is far, and say thank you.",
+      "ja": "知らない人に一番近いトイレか駅への道をたずねましょう。道案内を繰り返して確認し、遠いか聞いて、お礼を言います。",
+      "ja_en": "Ask a stranger the way to the nearest toilet or station. Repeat the directions to check, ask if it is far, and say thanks.",
+      "ms": "Tanya orang yang tidak dikenali arah ke tandas atau stesen terdekat. Ulang semula arah itu, tanya jika jauh, dan ucapkan terima kasih."
+    },
+    "phrases": [
+      "Excuse me, where is …?",
+      "Is it far?",
+      "Straight, then left …",
+      "Thank you so much!"
+    ],
+    "models": [
+      "Excuse me, where is the nearest station? … Straight, then right at the corner. Is it far? … Five minutes. Thank you so much!",
+      "Excuse me, where is the toilet, please? … Turn left, and it's next to the lift? Thank you!"
+    ]
+  },
+  "next": [
+    {
+      "kind": "episode",
+      "pack": "daily-life",
+      "episode": "ask_directions"
+    },
+    {
+      "kind": "episode",
+      "pack": "daily-life",
+      "episode": "grab_ride_chat"
+    },
+    {
+      "kind": "focus",
+      "pack": "in-on-at",
+      "topic": "place"
+    }
+  ]
+}

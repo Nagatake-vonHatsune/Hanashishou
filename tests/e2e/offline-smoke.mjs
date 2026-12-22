@@ -656,6 +656,61 @@ try {
   await page.getByText('Recent results').waitFor({ timeout: 3000 });
   console.log('  ✓ Exam practice works offline: Part 7 in practice mode with feedback and review, timed Part 6 to results, history saved');
 
+  // 10d. English primer (English only): the Home tile, the chapter list, then chapter 1 through every step to its links.
+  await page.evaluate(() => (location.hash = '#/'));
+  await page.getByTestId('home-primer').click();
+  await page.getByTestId('primer-chapter').first().waitFor({ timeout: 5000 });
+  if ((await page.getByTestId('primer-chapter').count()) !== 10) throw new Error('Primer: the list should show 10 chapters');
+  await shot('30-primer-home');
+  await page.getByTestId('primer-chapter').first().click();
+  await page.getByTestId('primer-phrases').waitFor({ timeout: 5000 });
+  await shot('31-primer-phrases');
+  await page.getByTestId('primer-next').click();
+  await page.getByTestId('primer-pattern').first().waitFor({ timeout: 3000 });
+  await page.getByTestId('primer-next').click();
+  await page.getByTestId('primer-dialogue').waitFor({ timeout: 3000 });
+  await shot('32-primer-dialogue');
+  await page.getByTestId('primer-next').click();
+  const primerTypes = new Set();
+  for (let n = 0; n < 14 && !(await page.getByTestId('primer-score').isVisible().catch(() => false)); n++) {
+    const item = page.locator('[data-testid^=primer-task-]');
+    await item.waitFor({ timeout: 3000 });
+    const type = (await item.getAttribute('data-testid')).slice('primer-task-'.length);
+    if (type === 'build') {
+      for (let k = 0; k < 4 && !(await page.locator('.game-done').isVisible().catch(() => false)); k++) {
+        if (await tryClick('[data-testid=game-show]')) break;
+        for (let j = 0; j < 20 && (await page.locator('.sb-tiles .tile:not(.used)').count()); j++) {
+          await page.locator('.sb-tiles .tile:not(.used)').first().click();
+          if (await page.locator('.sb-slot').count() === 0) break;
+        }
+        await tryClick('[data-testid=game-check]');
+      }
+      await page.locator('.game-done .btn.primary').click();
+    } else if (type === 'say') {
+      await page.getByTestId('focus-say-rate').first().click();
+    } else {
+      if (type === 'fix') await page.locator('[data-testid=focus-token][data-right]').click();
+      await page.locator('[data-testid=focus-option][data-right]').click();
+      if (!primerTypes.has(type)) await shot(`33-primer-${type}`);
+    }
+    primerTypes.add(type);
+    await page.getByTestId('focus-next').click();
+  }
+  await page.getByTestId('primer-score').waitFor({ timeout: 3000 });
+  await page.getByTestId('primer-next').click();
+  await page.getByTestId('primer-talk-rate').first().click();
+  await page.getByTestId('primer-models').waitFor({ timeout: 3000 });
+  await page.getByTestId('primer-next').click();
+  await page.getByTestId('primer-next-episode').first().waitFor({ timeout: 3000 });
+  await shot('34-primer-next');
+  const primerEpisode = await page.getByTestId('primer-next-episode').first().getAttribute('href');
+  if (!primerEpisode?.startsWith('#/play/')) throw new Error(`Primer: the episode link should open an episode (got ${primerEpisode})`);
+  await page.getByTestId('primer-next-chapter').click();
+  await page.getByTestId('primer-phrases').waitFor({ timeout: 5000 });
+  await page.evaluate(() => (location.hash = '#/primer'));
+  await page.getByTestId('primer-done').first().waitFor({ timeout: 3000 });
+  console.log(`  ✓ English primer works offline: 10 chapters listed, chapter 1 through phrases, pattern, conversation, practice (${[...primerTypes].join(', ')}), your turn and its episode link, progress saved`);
+
   // 11. Reset progress clears saves, level history and the deck.
   await page.evaluate(() => (location.hash = '#/settings'));
   await page.getByRole('button', { name: 'Reset progress' }).click();

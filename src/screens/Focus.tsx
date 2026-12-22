@@ -5,7 +5,7 @@ import { useEffect, useMemo, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { loadFocusIndex, loadFocusLesson, loadFocusPack } from '../content/loader';
 import { cl, t } from '../i18n';
-import { update, currentTarget } from '../store';
+import { currentTarget } from '../store';
 import { pickRound, txIn, type RoundMode } from '../focus/logic';
 import { unitRecord } from '../focus/record';
 import { FOCUS_BANDS, LESSON_GROUPS, PACK_GROUPS, type FocusBand, type FocusIndex, type FocusPack, type FocusPackMeta, type GrammarPack, type Lesson, type LessonMeta, type Text3 } from '../focus/types';
@@ -13,19 +13,8 @@ import { LessonRun } from '../focus/LessonRun';
 import { GrammarRound } from '../focus/GrammarRound';
 import { EmailRun } from '../focus/EmailRun';
 import { TalkRun } from '../focus/TalkRun';
-import { BandChips, bandLabel, FocusHeader, ICON_FOCUS, toggleSupport, useFocusView, useWakeLock } from '../focus/ui';
+import { BandChips, bandLabel, FocusHeader, ICON_FOCUS, toggleSupport, useFocusView, useWakeLock, ViewToggle } from '../focus/ui';
 import { useFocusKeyListener } from '../focus/keys';
-
-function ViewToggle() {
-  const { view } = useFocusView();
-  const set = (v: 'personal' | 'class') => update('settings', (s) => ({ ...s, focusView: v }));
-  return (
-    <div class="chips" role="group" aria-label={t('focus.view')}>
-      <button type="button" class={`chip${view === 'personal' ? ' on' : ''}`} aria-pressed={view === 'personal'} onClick={() => set('personal')} data-testid="focus-view-personal">📱 {t('focus.view.personal')}</button>
-      <button type="button" class={`chip${view === 'class' ? ' on' : ''}`} aria-pressed={view === 'class'} onClick={() => set('class')} data-testid="focus-view-class">📺 {t('focus.view.class')}</button>
-    </div>
-  );
-}
 
 export function Focus({ pack, unit, mode, topic }: { pack?: string; unit?: string; mode?: string; topic?: string }) {
   const [index, setIndex] = useState<FocusIndex | null>(null);

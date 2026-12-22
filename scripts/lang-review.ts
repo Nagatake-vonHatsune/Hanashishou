@@ -82,6 +82,36 @@ if (fs.existsSync(focusDir)) {
   }
 }
 
+// ---------- English primer (English learners): explanations inline as { en, ja, ja_en, ms } ----------
+const primerDir = path.join(C, 'primer', 'en');
+if (fs.existsSync(primerDir)) {
+  type T3 = { en?: string; ja?: string; ja_en?: string; ms?: string };
+  const walk = (v: unknown, key: string, out: [string, T3][]) => {
+    if (Array.isArray(v)) v.forEach((x, i) => walk(x, `${key}[${i + 1}]`, out));
+    else if (v && typeof v === 'object') {
+      const o = v as Record<string, unknown>;
+      if (typeof o.ja === 'string' || typeof o.ms === 'string') out.push([key, o as T3]);
+      // A dialogue line's meaning has no English of its own: the line is the English.
+      else if (typeof o.text === 'string' && o.gloss && typeof o.speaker === 'string') out.push([key, { ...(o.gloss as T3), en: o.text as string }]);
+      // A phrase: its meaning translates the phrase; the English note on its use follows in brackets.
+      else if (typeof o.text === 'string' && o.gloss) {
+        const g = o.gloss as T3;
+        out.push([`${key}.gloss`, { ...g, en: `${o.text as string} (${g.en ?? ''})` }]);
+        if (o.note) out.push([`${key}.note`, o.note as T3]);
+      }
+      else for (const [k, x] of Object.entries(o)) walk(x, typeof o.id === 'string' && k !== 'id' ? `${o.id}.${k}` : key ? `${key}.${k}` : k, out);
+    }
+  };
+  md += `# English primer\n\nEnglish learners only (content/primer/en/). Phrase and dialogue meanings are translations of the English line; explanations carry a JA → EN back-translation (stored inline as \`ja_en\`). Drafts for native review.\n\n`;
+  for (const f of fs.readdirSync(primerDir).filter((x) => x.endsWith('.json')).sort()) {
+    const rows: [string, T3][] = [];
+    walk(JSON.parse(fs.readFileSync(path.join(primerDir, f), 'utf8')), '', rows);
+    md += `## primer: ${f.replace('.json', '')}\n\n| Key | English | 日本語 | JA → EN | Bahasa Melayu |\n|---|---|---|---|---|\n`;
+    for (const [k, t] of rows) md += `| \`${k.replace(/^\./, '')}\` | ${cell(t.en)} | ${cell(t.ja)} | ${cell(t.ja_en)} | ${cell(t.ms)} |\n`;
+    md += '\n';
+  }
+}
+
 // ---------- Japanese and Malay as the learnt language ----------
 // Story text in these versions is written in the learnt language (content/packs/<pack>/targets/<lang>/story/*.ink)
 // and needs a native-speaker read-through; the tables below cover the explanation strings and the model sentences.

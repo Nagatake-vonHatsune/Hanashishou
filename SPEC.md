@@ -50,7 +50,7 @@ The goal is fast adaptation. Students should learn to recognise conversational p
 
 ## 4.3 Navigation (MVP)
 
-- Home: Continue, Browse, Random, Focus (section 8.2), Vocabulary, Framework Library, My Level, Settings.
+- Home: Continue, Browse, Random, Focus (section 8.2), First steps (English primer, section 8.4), Vocabulary, Framework Library, My Level, Settings.
 - During any scenario: an **End and evaluate** button, available at all times, which stops the scenario and opens the Evaluator (section 6.4).
 - Browse: Setting, then Chapter, then Episode, with completion markers.
 - **Random picker:** picks an unplayed or least-recently-played scene. Optional filters: setting, length, and difficulty band.
@@ -226,6 +226,16 @@ English learners get TOEIC-style reading practice at `#/exam` (Home tile "Exam p
 - Results: right answers, percentage, a plain guide, a by-part line for the mini test, and a review of every miss with its reason. Never a 10 to 990 number; the screen says it is practice, not an official score, and that the feature is not affiliated with or endorsed by ETS (TOEIC is ETS's trademark).
 - Runs stay on the device (profile section `exam`, last 30). Class view: not yet.
 - Authoring rules and the build checks: `docs/EXAM.md`. Logic and tests: `src/exam`, `tests/unit/exam.test.ts`, `tests/e2e/offline-smoke.mjs` (step 10c).
+
+## 8.4 English primer (はじめての英語; Sam's request of 22 December 2026)
+
+A gentle way in for the lowest-level English learners, playing the part for English that Kata-Kata's opening chapters play for Malay. Route `#/primer` (chapter list) and `#/primer/<chapter>`; Home tile "First steps" (ja はじめての英語, ms Langkah pertama), shown when the learnt language is English: first among the practice tiles for a Foundation (band 1) learner, after Exam practice otherwise. Other learnt languages see a note.
+
+- **Ten chapters** (`content/primer/en/NN-<id>.json`): hello and goodbye, about me, asking for help, numbers and prices, time and days, ordering food and drinks, shopping, getting around, at work, feeling unwell. Each is one sitting (about 15 to 20 minutes) in six steps: **phrases** (10 or so, each read by the device voice, normal and slow, with its meaning in the support language), a **pattern** (one or two frames with examples and a note), a short **conversation** (play all, or line by line), **practice** (8 tasks in the Focus item formats without band or topic: choose, build the sentence, hear and pick, say it), **your turn** (a speaking task with useful phrases, a self-rating, then two model answers), and **next**: links to two real episodes and one trouble-spot or grammar pack topic (band 2) that use the chapter.
+- **Practice only:** no level signal and nothing for Redo my mistakes. The chapter's best practice score is kept on the device (profile section `focus.primer`) so the list can show what is finished and where to start.
+- **Phone or class view:** the Focus switch, class bar and keys (→ next step, ← back; during practice the task's own keys; P plays the conversation; H hides the support text). Class view records nothing unless the Record switch is on.
+- **Support text:** Japanese and Malay for every meaning and explanation, first drafts for native review (`docs/translation-review.md`, "English primer").
+- Authoring rules and the build checks: docs/AUTHORING.md, "English primer". Logic and tests: `src/primer`, `src/screens/Primer.tsx`, `scripts/primer-content.ts`, `tests/unit/primer.test.ts`, `tests/e2e/offline-smoke.mjs` (step 10d).
 
 # 9. Pattern cards and Framework Library
 

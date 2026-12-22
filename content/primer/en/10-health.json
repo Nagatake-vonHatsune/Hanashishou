@@ -1,0 +1,479 @@
+{
+  "id": "health",
+  "order": 10,
+  "icon": "🤒",
+  "title": {
+    "en": "Feeling unwell",
+    "ja": "体調が悪いとき",
+    "ja_en": "When you feel unwell",
+    "ms": "Kurang sihat"
+  },
+  "summary": {
+    "en": "Say how you feel, describe simple symptoms, and tell your manager you are sick.",
+    "ja": "体調を伝え、簡単な症状を説明し、上司に病気だと伝えます。",
+    "ja_en": "You say how you feel, explain simple symptoms, and tell your boss you are sick.",
+    "ms": "Beritahu bagaimana perasaan anda, terangkan simptom ringkas dan beritahu pengurus anda bahawa anda sakit."
+  },
+  "goal": {
+    "en": "You can tell a doctor or pharmacist what is wrong and since when, and call in sick.",
+    "ja": "医者や薬剤師に、どこが悪くていつからかを伝え、病欠の連絡ができます。",
+    "ja_en": "You can tell a doctor or pharmacist what is wrong and since when, and call in sick.",
+    "ms": "Anda boleh memberitahu doktor atau ahli farmasi apa masalahnya dan sejak bila, serta memaklumkan cuti sakit."
+  },
+  "phrases": [
+    {
+      "text": "I don't feel well.",
+      "gloss": {
+        "en": "A general way to say you are sick.",
+        "ja": "気分がよくありません。",
+        "ms": "Saya rasa tidak sihat."
+      }
+    },
+    {
+      "text": "I have a headache.",
+      "gloss": {
+        "en": "Pain in your head. Also: a stomachache, a toothache, a sore throat.",
+        "ja": "頭が痛いです。",
+        "ms": "Saya sakit kepala."
+      }
+    },
+    {
+      "text": "I have a fever.",
+      "gloss": {
+        "en": "A high temperature.",
+        "ja": "熱があります。",
+        "ms": "Saya demam."
+      }
+    },
+    {
+      "text": "I have a cough.",
+      "gloss": {
+        "en": "You cough a lot.",
+        "ja": "咳が出ます。",
+        "ms": "Saya batuk."
+      }
+    },
+    {
+      "text": "My back hurts.",
+      "gloss": {
+        "en": "hurt = feel pain. \"My … hurts.\"",
+        "ja": "背中が痛いです。",
+        "ms": "Belakang saya sakit."
+      }
+    },
+    {
+      "text": "since yesterday",
+      "gloss": {
+        "en": "When it started.",
+        "ja": "昨日から",
+        "ms": "sejak semalam"
+      }
+    },
+    {
+      "text": "for two days",
+      "gloss": {
+        "en": "How long it has been.",
+        "ja": "2日間",
+        "ms": "selama dua hari"
+      }
+    },
+    {
+      "text": "I can't come to work today.",
+      "gloss": {
+        "en": "Tell your manager you will not come.",
+        "ja": "今日は出社できません。",
+        "ms": "Saya tidak dapat datang kerja hari ini."
+      }
+    },
+    {
+      "text": "Does this medicine make me sleepy?",
+      "gloss": {
+        "en": "Ask the pharmacist about the medicine.",
+        "ja": "この薬は眠くなりますか？",
+        "ms": "Adakah ubat ini menyebabkan saya mengantuk?"
+      }
+    },
+    {
+      "text": "Take care. / Get well soon.",
+      "gloss": {
+        "en": "Kind words to someone who is sick.",
+        "ja": "お大事に。／早くよくなってね。",
+        "ms": "Jaga diri. / Semoga cepat sembuh."
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "I have a ___.",
+      "examples": [
+        "I have a headache.",
+        "I have a fever.",
+        "I have a sore throat."
+      ],
+      "note": {
+        "en": "In English you \"have\" an illness: I have a cold. Do not drop \"a\".",
+        "ja": "英語では病気を \"have\" で表します：I have a cold。\"a\" を落とさないように。",
+        "ja_en": "In English you \"have\" an illness: I have a cold. Do not drop \"a\".",
+        "ms": "Dalam bahasa Inggeris anda \"have\" penyakit: I have a cold. Jangan tinggalkan \"a\"."
+      }
+    },
+    {
+      "frame": "I've had it ___.",
+      "examples": [
+        "I've had it since Monday.",
+        "I've had it for three days.",
+        "I've had it since this morning."
+      ],
+      "note": {
+        "en": "since + a start time (since Monday); for + a length of time (for three days).",
+        "ja": "since + 始まった時（since Monday）、for + 期間（for three days）。",
+        "ja_en": "since + start time (since Monday); for + length of time (for three days).",
+        "ms": "since + masa bermula (since Monday); for + tempoh masa (for three days)."
+      }
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "At a clinic. The doctor asks what is wrong.",
+      "ja": "クリニックで。医者がどうしたのかたずねます。",
+      "ja_en": "At a clinic. The doctor asks what happened.",
+      "ms": "Di klinik. Doktor bertanya apa masalahnya."
+    },
+    "lines": [
+      {
+        "speaker": "Doctor",
+        "text": "Good morning. What's the problem?",
+        "gloss": {
+          "ja": "おはようございます。どうしましたか？",
+          "ms": "Selamat pagi. Apa masalahnya?"
+        }
+      },
+      {
+        "speaker": "You",
+        "text": "I have a sore throat and a fever.",
+        "gloss": {
+          "ja": "のどが痛くて、熱があります。",
+          "ms": "Saya sakit tekak dan demam."
+        }
+      },
+      {
+        "speaker": "Doctor",
+        "text": "I see. How long have you had it?",
+        "gloss": {
+          "ja": "なるほど。いつからですか？",
+          "ms": "Baiklah. Sudah berapa lama?"
+        }
+      },
+      {
+        "speaker": "You",
+        "text": "Since Sunday. So, for two days.",
+        "gloss": {
+          "ja": "日曜日からです。なので、2日間です。",
+          "ms": "Sejak hari Ahad. Jadi, selama dua hari."
+        }
+      },
+      {
+        "speaker": "Doctor",
+        "text": "OK. Take this medicine three times a day, after meals.",
+        "gloss": {
+          "ja": "わかりました。この薬を一日3回、食後に飲んでください。",
+          "ms": "Baik. Makan ubat ini tiga kali sehari, selepas makan."
+        }
+      },
+      {
+        "speaker": "You",
+        "text": "Does it make me sleepy? I drive to work.",
+        "gloss": {
+          "ja": "眠くなりますか？車で通勤しているので。",
+          "ms": "Adakah ia menyebabkan saya mengantuk? Saya memandu ke tempat kerja."
+        }
+      },
+      {
+        "speaker": "Doctor",
+        "text": "No, it doesn't. Get some rest, and get well soon.",
+        "gloss": {
+          "ja": "いいえ、なりません。よく休んで、お大事に。",
+          "ms": "Tidak. Rehat secukupnya, dan semoga cepat sembuh."
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "health-1",
+      "type": "choose",
+      "prompt": "I ___ a headache.",
+      "options": [
+        {
+          "text": "have",
+          "why": {
+            "en": "Right: in English you \"have\" a headache.",
+            "ja": "正解。英語では頭痛を \"have\" で表します。",
+            "ja_en": "Correct. In English you \"have\" a headache.",
+            "ms": "Betul: dalam bahasa Inggeris anda \"have\" sakit kepala."
+          }
+        },
+        {
+          "text": "am",
+          "why": {
+            "en": "\"I am a headache\" means you are the pain! Say \"I have\".",
+            "ja": "\"I am a headache\" だと「私は頭痛そのもの」になります！\"I have\" と言います。",
+            "ja_en": "\"I am a headache\" would mean you are the pain! Say \"I have\".",
+            "ms": "\"I am a headache\" bermaksud anda ialah kesakitan itu! Sebut \"I have\"."
+          }
+        },
+        {
+          "text": "feel",
+          "why": {
+            "en": "\"I feel\" goes with how you are: I feel sick, I feel tired.",
+            "ja": "\"I feel\" は状態に使います：I feel sick、I feel tired。",
+            "ja_en": "\"I feel\" is for how you are: I feel sick, I feel tired.",
+            "ms": "\"I feel\" digunakan untuk keadaan: I feel sick, I feel tired."
+          }
+        }
+      ],
+      "rule": {
+        "en": "I have a headache / a fever / a cough / a cold. I feel sick / tired.",
+        "ja": "I have a headache／a fever／a cough／a cold。I feel sick／tired。",
+        "ja_en": "I have a headache / a fever / a cough / a cold. I feel sick / tired.",
+        "ms": "I have a headache / a fever / a cough / a cold. I feel sick / tired."
+      }
+    },
+    {
+      "id": "health-2",
+      "type": "choose",
+      "prompt": "I've had a fever ___ Monday.",
+      "options": [
+        {
+          "text": "since",
+          "why": {
+            "en": "Right: since + the day it started.",
+            "ja": "正解。since + 始まった日。",
+            "ja_en": "Correct. since + the day it started.",
+            "ms": "Betul: since + hari ia bermula."
+          }
+        },
+        {
+          "text": "for",
+          "why": {
+            "en": "\"for\" goes with a length of time: for two days.",
+            "ja": "\"for\" は期間と使います：for two days。",
+            "ja_en": "\"for\" goes with a length of time: for two days.",
+            "ms": "\"for\" digunakan dengan tempoh masa: for two days."
+          }
+        },
+        {
+          "text": "from",
+          "why": {
+            "en": "With \"I've had\", use \"since\" for the start: since Monday.",
+            "ja": "\"I've had\" と一緒に始まりを言うときは \"since\"：since Monday。",
+            "ja_en": "With \"I've had\" use \"since\" for the start: since Monday.",
+            "ms": "Dengan \"I've had\", gunakan \"since\" untuk permulaan: since Monday."
+          }
+        }
+      ],
+      "rule": {
+        "en": "since Monday (a start time), for two days (a length of time).",
+        "ja": "since Monday（始まった時）、for two days（期間）。",
+        "ja_en": "since Monday (start time), for two days (length of time).",
+        "ms": "since Monday (masa bermula), for two days (tempoh masa)."
+      }
+    },
+    {
+      "id": "health-3",
+      "type": "choose",
+      "prompt": "My stomach ___. I can't eat.",
+      "options": [
+        {
+          "text": "hurts",
+          "why": {
+            "en": "Right: my stomach hurts = I have pain in my stomach.",
+            "ja": "正解。my stomach hurts は「おなかが痛い」です。",
+            "ja_en": "Correct. my stomach hurts means I have pain in my stomach.",
+            "ms": "Betul: my stomach hurts = perut saya sakit."
+          }
+        },
+        {
+          "text": "is pain",
+          "why": {
+            "en": "\"pain\" is a noun. Say \"My stomach hurts\" or \"I have a stomachache\".",
+            "ja": "\"pain\" は名詞です。\"My stomach hurts\" か \"I have a stomachache\" と言います。",
+            "ja_en": "\"pain\" is a noun. Say \"My stomach hurts\" or \"I have a stomachache\".",
+            "ms": "\"pain\" ialah kata nama. Sebut \"My stomach hurts\" atau \"I have a stomachache\"."
+          }
+        },
+        {
+          "text": "hurt",
+          "why": {
+            "en": "\"My stomach\" is one thing, so add -s: hurts.",
+            "ja": "\"My stomach\" は一つなので -s をつけます：hurts。",
+            "ja_en": "\"My stomach\" is one thing, so you add -s: hurts.",
+            "ms": "\"My stomach\" ialah satu benda, jadi tambah -s: hurts."
+          }
+        }
+      ],
+      "rule": {
+        "en": "My head / back / stomach hurts. One thing: add -s.",
+        "ja": "My head／back／stomach hurts。一つのものには -s。",
+        "ja_en": "My head / back / stomach hurts. One thing takes -s.",
+        "ms": "My head / back / stomach hurts. Satu benda: tambah -s."
+      }
+    },
+    {
+      "id": "health-4",
+      "type": "choose",
+      "prompt": "(A colleague is sick) \"I have a fever.\" — \"Oh no. ___\"",
+      "options": [
+        {
+          "text": "Get well soon!",
+          "why": {
+            "en": "Right: kind words for someone who is sick.",
+            "ja": "正解。病気の人へのやさしい言葉です。",
+            "ja_en": "Correct. Kind words for someone who is sick.",
+            "ms": "Betul: kata-kata baik untuk orang yang sakit."
+          }
+        },
+        {
+          "text": "Congratulations!",
+          "why": {
+            "en": "That is for good news, like a birthday or a new job.",
+            "ja": "それは誕生日や新しい仕事などのうれしい知らせに使います。",
+            "ja_en": "That is for good news, like a birthday or a new job.",
+            "ms": "Itu untuk berita gembira, seperti hari jadi atau kerja baharu."
+          }
+        },
+        {
+          "text": "Have a nice day!",
+          "why": {
+            "en": "Not wrong, but \"Get well soon\" or \"Take care\" shows you care.",
+            "ja": "間違いではありませんが、\"Get well soon\" や \"Take care\" のほうが気づかいが伝わります。",
+            "ja_en": "Not wrong, but \"Get well soon\" or \"Take care\" shows more care.",
+            "ms": "Tidak salah, tetapi \"Get well soon\" atau \"Take care\" menunjukkan anda prihatin."
+          }
+        }
+      ],
+      "rule": {
+        "en": "To someone who is sick: \"Get well soon!\", \"Take care.\", \"Rest well.\"",
+        "ja": "病気の人には \"Get well soon!\"、\"Take care.\"、\"Rest well.\"",
+        "ja_en": "To someone sick: \"Get well soon!\", \"Take care.\", \"Rest well.\"",
+        "ms": "Kepada orang yang sakit: \"Get well soon!\", \"Take care.\", \"Rest well.\""
+      }
+    },
+    {
+      "id": "health-5",
+      "type": "build",
+      "target": "I can't come to work today.",
+      "rule": {
+        "en": "I can't + verb: say what you are not able to do.",
+        "ja": "I can't + 動詞：できないことを言います。",
+        "ja_en": "I can't + verb: you say what you cannot do.",
+        "ms": "I can't + kata kerja: sebut apa yang anda tidak dapat lakukan."
+      }
+    },
+    {
+      "id": "health-6",
+      "type": "build",
+      "target": "I've had a cough for three days.",
+      "rule": {
+        "en": "I've had + illness + for + time.",
+        "ja": "I've had + 病気 + for + 期間。",
+        "ja_en": "I've had + illness + for + time.",
+        "ms": "I've had + penyakit + for + masa."
+      },
+      "distractors": [
+        "since"
+      ]
+    },
+    {
+      "id": "health-7",
+      "type": "listen",
+      "options": [
+        {
+          "text": "a headache",
+          "why": {
+            "en": "headache: pain in your head.",
+            "ja": "headache は頭痛です。",
+            "ja_en": "headache is a pain in the head.",
+            "ms": "headache: sakit kepala."
+          }
+        },
+        {
+          "text": "a stomachache",
+          "why": {
+            "en": "stomachache: pain in your stomach.",
+            "ja": "stomachache は腹痛です。",
+            "ja_en": "stomachache is a pain in the stomach.",
+            "ms": "stomachache: sakit perut."
+          }
+        },
+        {
+          "text": "a toothache",
+          "why": {
+            "en": "toothache: pain in a tooth.",
+            "ja": "toothache は歯痛です。",
+            "ja_en": "toothache is a pain in a tooth.",
+            "ms": "toothache: sakit gigi."
+          }
+        }
+      ],
+      "rule": {
+        "en": "All end in \"-ache\" (said \"ake\"). Listen to the first part: head, stomach or tooth.",
+        "ja": "どれも \"-ache\"（「エイク」と発音）で終わります。最初の部分を聞きましょう：head、stomach、tooth。",
+        "ja_en": "All end in \"-ache\" (said \"ake\"). Listen to the first part: head, stomach, tooth.",
+        "ms": "Semuanya berakhir dengan \"-ache\" (disebut \"ake\"). Dengar bahagian pertama: head, stomach atau tooth."
+      },
+      "frame": "I have ___."
+    },
+    {
+      "id": "health-8",
+      "type": "say",
+      "text": "Good morning. I'm sorry, but I can't come to work today. I have a fever.",
+      "focus": [
+        "sorry",
+        "can't",
+        "fever"
+      ],
+      "rule": {
+        "en": "can't: a long, open \"a\" and a soft \"t\". fever: the f with your top teeth on your lip.",
+        "ja": "can't は長く開いた「ア」とやわらかい「t」。fever の f は上の歯を下くちびるに当てて。",
+        "ja_en": "can't has a long, open \"a\" and a soft \"t\". For the f in fever, put your top teeth on your lower lip.",
+        "ms": "can't: bunyi \"a\" panjang dan terbuka, dan \"t\" lembut. fever: f dengan gigi atas di bibir bawah."
+      }
+    }
+  ],
+  "talk": {
+    "task": {
+      "en": "Call your manager in the morning. Say you are sick, what the problem is, since when, and that you cannot come in today.",
+      "ja": "朝、上司に電話しましょう。病気であること、症状、いつからか、今日は出社できないことを伝えます。",
+      "ja_en": "Phone your boss in the morning. Say you are sick, what the symptoms are, since when, and that you cannot come in today.",
+      "ms": "Telefon pengurus anda pada waktu pagi. Beritahu anda sakit, apa masalahnya, sejak bila, dan anda tidak dapat datang hari ini."
+    },
+    "phrases": [
+      "I don't feel well.",
+      "I have a …",
+      "since … / for …",
+      "I can't come to work today."
+    ],
+    "models": [
+      "Good morning, Ms Tan. I'm sorry, I don't feel well. I have a fever and a sore throat. I've had it since last night. I can't come to work today.",
+      "Hi, it's Ken. I'm sorry, but I can't come in today. I have a bad stomachache. I've had it for two days. I'm going to the clinic this morning."
+    ]
+  },
+  "next": [
+    {
+      "kind": "episode",
+      "pack": "office",
+      "episode": "sick_day"
+    },
+    {
+      "kind": "episode",
+      "pack": "health",
+      "episode": "clinic_visit"
+    },
+    {
+      "kind": "focus",
+      "pack": "present-perfect",
+      "topic": "since_for"
+    }
+  ]
+}

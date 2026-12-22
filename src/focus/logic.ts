@@ -3,7 +3,7 @@
 
 import type { Band } from '../content/types';
 import type { Bilingual } from '../i18n';
-import type { FocusBand, FocusUnit, GrammarItem, Text3 } from './types';
+import type { FocusBand, FocusUnit, TaskItem, Text3 } from './types';
 
 /** A Text3 as the Bilingual value BilingualText shows (English plus the support language). */
 export function tx(text: Text3 | undefined, supportLang: string): Bilingual {
@@ -89,7 +89,7 @@ export const fixDisplay = (sentence: string) => sentence.replace(/\[([^\]]+)\]/,
 
 /** Score of one grammar item: choose and listen = right first time; fix = half for finding the word, half for the fix;
  *  say = the learner's own rating (1, 0.5 or 0). */
-export function itemScore(item: GrammarItem, r: { firstTry?: boolean; foundFirst?: boolean; fixedFirst?: boolean; builder?: number; rating?: number }): number {
+export function itemScore(item: TaskItem, r: { firstTry?: boolean; foundFirst?: boolean; fixedFirst?: boolean; builder?: number; rating?: number }): number {
   if (item.type === 'choose' || item.type === 'listen') return r.firstTry ? 1 : 0;
   if (item.type === 'say') return r.rating ?? 0;
   if (item.type === 'fix') return (r.foundFirst ? 0.5 : 0) + (r.fixedFirst ? 0.5 : 0);

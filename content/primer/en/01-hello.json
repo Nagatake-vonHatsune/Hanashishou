@@ -1,0 +1,495 @@
+{
+  "id": "hello",
+  "order": 1,
+  "icon": "👋",
+  "title": {
+    "en": "Hello and goodbye",
+    "ja": "あいさつ",
+    "ja_en": "Greetings",
+    "ms": "Salam dan selamat tinggal"
+  },
+  "summary": {
+    "en": "Greet people, ask how they are, and say goodbye.",
+    "ja": "人にあいさつし、調子をたずね、別れのあいさつをします。",
+    "ja_en": "You greet people, ask how they are, and say goodbye.",
+    "ms": "Menyapa orang, bertanya khabar dan mengucapkan selamat tinggal."
+  },
+  "goal": {
+    "en": "You can greet people at any time of day, ask how they are, and say goodbye.",
+    "ja": "一日のどの時間でも人にあいさつでき、調子をたずね、別れのあいさつが言えます。",
+    "ja_en": "You can greet people at any time of the day, ask how they are, and say goodbye.",
+    "ms": "Anda boleh menyapa orang pada bila-bila masa, bertanya khabar dan mengucapkan selamat tinggal."
+  },
+  "phrases": [
+    {
+      "text": "Hello.",
+      "gloss": {
+        "en": "A greeting for any time of day.",
+        "ja": "こんにちは。",
+        "ms": "Helo."
+      },
+      "note": {
+        "en": "\"Hi.\" is the same, but more casual: use it with friends and colleagues.",
+        "ja": "\"Hi.\" も同じ意味ですが、よりくだけた言い方です。友人や同僚に使います。",
+        "ja_en": "\"Hi.\" has the same meaning but is a more casual way to say it. You use it with friends and colleagues.",
+        "ms": "\"Hi.\" sama maksudnya, tetapi lebih santai: gunakan dengan kawan dan rakan sekerja."
+      }
+    },
+    {
+      "text": "Good morning.",
+      "gloss": {
+        "en": "Until about 12 noon.",
+        "ja": "おはようございます。",
+        "ms": "Selamat pagi."
+      }
+    },
+    {
+      "text": "Good afternoon.",
+      "gloss": {
+        "en": "From 12 noon to about 6 p.m.",
+        "ja": "こんにちは。（午後）",
+        "ms": "Selamat petang."
+      }
+    },
+    {
+      "text": "Good evening.",
+      "gloss": {
+        "en": "A greeting when you meet someone after about 6 p.m.",
+        "ja": "こんばんは。",
+        "ms": "Selamat malam."
+      }
+    },
+    {
+      "text": "How are you?",
+      "gloss": {
+        "en": "A friendly question when you meet someone.",
+        "ja": "お元気ですか？",
+        "ms": "Apa khabar?"
+      }
+    },
+    {
+      "text": "I'm fine, thank you. And you?",
+      "gloss": {
+        "en": "The usual answer, then ask back.",
+        "ja": "元気です、ありがとう。あなたは？",
+        "ms": "Saya sihat, terima kasih. Anda pula?"
+      }
+    },
+    {
+      "text": "Nice to meet you.",
+      "gloss": {
+        "en": "When you meet someone for the first time.",
+        "ja": "はじめまして。（お会いできてうれしいです）",
+        "ms": "Selamat berkenalan."
+      },
+      "note": {
+        "en": "Answer with \"Nice to meet you, too.\"",
+        "ja": "\"Nice to meet you, too.\"（こちらこそ）と返します。",
+        "ja_en": "You answer with \"Nice to meet you, too.\" (Likewise).",
+        "ms": "Jawab dengan \"Nice to meet you, too.\""
+      }
+    },
+    {
+      "text": "Have a nice day.",
+      "gloss": {
+        "en": "A kind thing to say when you leave someone in the day.",
+        "ja": "よい一日を。",
+        "ms": "Semoga hari anda menyenangkan."
+      }
+    },
+    {
+      "text": "See you tomorrow.",
+      "gloss": {
+        "en": "Goodbye to someone you will see again tomorrow.",
+        "ja": "また明日。",
+        "ms": "Jumpa esok."
+      }
+    },
+    {
+      "text": "Goodbye.",
+      "gloss": {
+        "en": "When you leave. \"Bye.\" is shorter and more casual.",
+        "ja": "さようなら。",
+        "ms": "Selamat tinggal."
+      }
+    },
+    {
+      "text": "Good night.",
+      "gloss": {
+        "en": "When you leave in the evening, or before bed. It is not a greeting.",
+        "ja": "おやすみなさい。／（夜の）さようなら",
+        "ms": "Selamat malam (ketika berpisah atau sebelum tidur)."
+      },
+      "note": {
+        "en": "Not \"Good night\" when you arrive in the evening: say \"Good evening.\"",
+        "ja": "夜に人と会ったときのあいさつは \"Good night\" ではなく \"Good evening\" です。",
+        "ja_en": "When you meet someone at night, the greeting is not \"Good night\" but \"Good evening.\"",
+        "ms": "Jangan sebut \"Good night\" ketika tiba pada waktu malam: sebut \"Good evening.\""
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "Good ___.",
+      "examples": [
+        "Good morning.",
+        "Good afternoon.",
+        "Good evening."
+      ],
+      "note": {
+        "en": "Pick the word by the time: morning until 12, afternoon until about 6, evening after that.",
+        "ja": "時間で言葉を選びます。12時まではmorning、6時ごろまではafternoon、そのあとはeveningです。",
+        "ja_en": "You choose the word by the time. Until 12 it is morning, until about 6 it is afternoon, and after that it is evening.",
+        "ms": "Pilih perkataan mengikut waktu: morning hingga 12 tengah hari, afternoon hingga kira-kira 6 petang, evening selepas itu."
+      }
+    },
+    {
+      "frame": "See you ___.",
+      "examples": [
+        "See you tomorrow.",
+        "See you on Monday.",
+        "See you later."
+      ],
+      "note": {
+        "en": "Say when you will meet again. \"See you!\" alone is fine too.",
+        "ja": "次に会う時を言います。\"See you!\" だけでもOKです。",
+        "ja_en": "You say when you will meet next. Just \"See you!\" is also OK.",
+        "ms": "Sebut bila anda akan berjumpa lagi. \"See you!\" sahaja pun boleh."
+      }
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "In the lift at your condo, in the morning.",
+      "ja": "朝、コンドミニアムのエレベーターで。",
+      "ja_en": "In the morning, in the condominium elevator.",
+      "ms": "Dalam lif di kondominium anda, pada waktu pagi."
+    },
+    "lines": [
+      {
+        "speaker": "Aina",
+        "text": "Good morning!",
+        "gloss": {
+          "ja": "おはようございます！",
+          "ms": "Selamat pagi!"
+        }
+      },
+      {
+        "speaker": "Ken",
+        "text": "Good morning! How are you?",
+        "gloss": {
+          "ja": "おはようございます！お元気ですか？",
+          "ms": "Selamat pagi! Apa khabar?"
+        }
+      },
+      {
+        "speaker": "Aina",
+        "text": "I'm fine, thank you. And you?",
+        "gloss": {
+          "ja": "元気です、ありがとう。あなたは？",
+          "ms": "Saya sihat, terima kasih. Anda pula?"
+        }
+      },
+      {
+        "speaker": "Ken",
+        "text": "I'm good, thanks.",
+        "gloss": {
+          "ja": "元気です、ありがとう。",
+          "ms": "Saya sihat, terima kasih."
+        }
+      },
+      {
+        "speaker": "Aina",
+        "text": "Have a nice day!",
+        "gloss": {
+          "ja": "よい一日を！",
+          "ms": "Semoga hari anda menyenangkan!"
+        }
+      },
+      {
+        "speaker": "Ken",
+        "text": "You too. Bye!",
+        "gloss": {
+          "ja": "あなたも。じゃあね！",
+          "ms": "Anda juga. Bye!"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "hello-1",
+      "type": "choose",
+      "prompt": "(8 a.m., at the office) ___, Mr Lee.",
+      "options": [
+        {
+          "text": "Good morning",
+          "why": {
+            "en": "Right: it is before 12 noon.",
+            "ja": "正解。12時前です。",
+            "ja_en": "Correct. It is before 12 o'clock.",
+            "ms": "Betul: sebelum pukul 12 tengah hari."
+          }
+        },
+        {
+          "text": "Good evening",
+          "why": {
+            "en": "\"Good evening\" is for after about 6 p.m.",
+            "ja": "\"Good evening\" は午後6時ごろ以降です。",
+            "ja_en": "\"Good evening\" is from about 6 p.m.",
+            "ms": "\"Good evening\" untuk selepas kira-kira 6 petang."
+          }
+        },
+        {
+          "text": "Good night",
+          "why": {
+            "en": "\"Good night\" is for leaving at night, not for a greeting.",
+            "ja": "\"Good night\" は夜の別れのあいさつで、出会いのあいさつではありません。",
+            "ja_en": "\"Good night\" is a parting greeting at night, not a greeting when you meet.",
+            "ms": "\"Good night\" untuk berpisah pada waktu malam, bukan untuk menyapa."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Morning until 12, afternoon until about 6, evening after that.",
+        "ja": "12時まではmorning、6時ごろまではafternoon、そのあとはeveningです。",
+        "ja_en": "Until 12 it is morning, until about 6 afternoon, after that evening.",
+        "ms": "Morning hingga 12, afternoon hingga kira-kira 6, evening selepas itu."
+      }
+    },
+    {
+      "id": "hello-2",
+      "type": "choose",
+      "prompt": "How are you? ___",
+      "options": [
+        {
+          "text": "I'm fine, thank you.",
+          "why": {
+            "en": "Right: the usual answer to \"How are you?\"",
+            "ja": "正解。\"How are you?\" へのふつうの答えです。",
+            "ja_en": "Correct. It is the usual answer to \"How are you?\"",
+            "ms": "Betul: jawapan biasa untuk \"How are you?\""
+          }
+        },
+        {
+          "text": "I'm 35.",
+          "why": {
+            "en": "That answers \"How old are you?\"",
+            "ja": "それは \"How old are you?\"（何歳ですか）への答えです。",
+            "ja_en": "That is the answer to \"How old are you?\"",
+            "ms": "Itu jawapan untuk \"How old are you?\""
+          }
+        },
+        {
+          "text": "Yes, I am.",
+          "why": {
+            "en": "\"How are you?\" is not a yes or no question.",
+            "ja": "\"How are you?\" は「はい・いいえ」で答える質問ではありません。",
+            "ja_en": "\"How are you?\" is not a question you answer with yes or no.",
+            "ms": "\"How are you?\" bukan soalan ya atau tidak."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Answer \"How are you?\" with how you feel, then ask back: \"And you?\"",
+        "ja": "\"How are you?\" には自分の調子を答えて、\"And you?\" と聞き返します。",
+        "ja_en": "You answer \"How are you?\" with how you are, then ask back \"And you?\"",
+        "ms": "Jawab \"How are you?\" dengan keadaan anda, kemudian tanya balik: \"And you?\""
+      }
+    },
+    {
+      "id": "hello-3",
+      "type": "choose",
+      "prompt": "(7 p.m., you leave the office) ___! See you tomorrow.",
+      "options": [
+        {
+          "text": "Good night",
+          "why": {
+            "en": "Right: \"Good night\" is for leaving in the evening.",
+            "ja": "正解。\"Good night\" は夜に別れるときに使います。",
+            "ja_en": "Correct. \"Good night\" is used when you part at night.",
+            "ms": "Betul: \"Good night\" untuk berpisah pada waktu malam."
+          }
+        },
+        {
+          "text": "Good evening",
+          "why": {
+            "en": "\"Good evening\" is a greeting when you arrive, not when you leave.",
+            "ja": "\"Good evening\" は会ったときのあいさつで、別れるときではありません。",
+            "ja_en": "\"Good evening\" is the greeting when you meet, not when you part.",
+            "ms": "\"Good evening\" untuk menyapa ketika tiba, bukan ketika pergi."
+          }
+        },
+        {
+          "text": "Good morning",
+          "why": {
+            "en": "It is 7 p.m., not the morning.",
+            "ja": "午後7時なので、朝ではありません。",
+            "ja_en": "It is 7 p.m., so it is not morning.",
+            "ms": "Sekarang pukul 7 malam, bukan pagi."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Arriving in the evening: \"Good evening.\" Leaving in the evening: \"Good night.\"",
+        "ja": "夜に会うときは \"Good evening\"、夜に別れるときは \"Good night\" です。",
+        "ja_en": "When you meet at night it is \"Good evening\"; when you part at night it is \"Good night\".",
+        "ms": "Tiba pada waktu malam: \"Good evening.\" Pergi pada waktu malam: \"Good night.\""
+      }
+    },
+    {
+      "id": "hello-4",
+      "type": "choose",
+      "prompt": "Nice to meet you. — ___",
+      "options": [
+        {
+          "text": "Nice to meet you, too.",
+          "why": {
+            "en": "Right: say it back with \"too\".",
+            "ja": "正解。\"too\" をつけて同じ言葉を返します。",
+            "ja_en": "Correct. You return the same words with \"too\".",
+            "ms": "Betul: ulang semula dengan \"too\"."
+          }
+        },
+        {
+          "text": "See you tomorrow.",
+          "why": {
+            "en": "That is a goodbye, not an answer to a first meeting.",
+            "ja": "それは別れのあいさつで、初対面への返事ではありません。",
+            "ja_en": "That is a parting greeting, not a reply to a first meeting.",
+            "ms": "Itu ucapan selamat tinggal, bukan jawapan semasa berkenalan."
+          }
+        },
+        {
+          "text": "I'm fine.",
+          "why": {
+            "en": "That answers \"How are you?\"",
+            "ja": "それは \"How are you?\" への答えです。",
+            "ja_en": "That is the answer to \"How are you?\"",
+            "ms": "Itu jawapan untuk \"How are you?\""
+          }
+        }
+      ],
+      "rule": {
+        "en": "Many greetings are answered with the same words plus \"too\".",
+        "ja": "多くのあいさつは、同じ言葉に \"too\" をつけて返します。",
+        "ja_en": "Many greetings are answered with the same words plus \"too\".",
+        "ms": "Banyak ucapan dijawab dengan perkataan yang sama ditambah \"too\"."
+      }
+    },
+    {
+      "id": "hello-5",
+      "type": "build",
+      "target": "Nice to meet you.",
+      "rule": {
+        "en": "Nice to meet you: four words, always in this order.",
+        "ja": "Nice to meet you は4語で、いつもこの順番です。",
+        "ja_en": "Nice to meet you is four words, always in this order.",
+        "ms": "Nice to meet you: empat perkataan, sentiasa dalam susunan ini."
+      },
+      "distractors": [
+        "see"
+      ]
+    },
+    {
+      "id": "hello-6",
+      "type": "build",
+      "target": "See you on Monday.",
+      "rule": {
+        "en": "See you + when: \"See you on Monday\", \"See you tomorrow\".",
+        "ja": "See you のあとに「いつ」を言います：\"See you on Monday\"、\"See you tomorrow\"。",
+        "ja_en": "After See you you say when: \"See you on Monday\", \"See you tomorrow\".",
+        "ms": "See you + bila: \"See you on Monday\", \"See you tomorrow\"."
+      }
+    },
+    {
+      "id": "hello-7",
+      "type": "listen",
+      "options": [
+        {
+          "text": "Good morning.",
+          "why": {
+            "en": "Morning: before 12 noon.",
+            "ja": "morning は正午より前です。",
+            "ja_en": "Morning is before noon.",
+            "ms": "Morning: sebelum 12 tengah hari."
+          }
+        },
+        {
+          "text": "Good evening.",
+          "why": {
+            "en": "Evening: a greeting after about 6 p.m.",
+            "ja": "evening は午後6時ごろ以降のあいさつです。",
+            "ja_en": "Evening is a greeting from about 6 p.m.",
+            "ms": "Evening: sapaan selepas kira-kira 6 petang."
+          }
+        },
+        {
+          "text": "Good night.",
+          "why": {
+            "en": "Night: when you leave in the evening or go to bed.",
+            "ja": "night は夜に別れるときや寝る前です。",
+            "ja_en": "Night is when you part at night or before sleeping.",
+            "ms": "Night: ketika pergi pada waktu malam atau sebelum tidur."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Listen for the last word: morning, evening or night.",
+        "ja": "最後の単語を聞き取りましょう：morning、evening、night。",
+        "ja_en": "Listen for the last word: morning, evening, night.",
+        "ms": "Dengar perkataan terakhir: morning, evening atau night."
+      }
+    },
+    {
+      "id": "hello-8",
+      "type": "say",
+      "text": "Hello! Nice to meet you.",
+      "focus": [
+        "Hello",
+        "Nice"
+      ],
+      "rule": {
+        "en": "Hello: the L touches the top of your mouth behind your teeth. Smile on \"Nice\".",
+        "ja": "Hello の L は、舌先を上の歯の裏につけます。\"Nice\" は笑顔で。",
+        "ja_en": "For the L of Hello, put the tip of your tongue behind your top teeth. Say \"Nice\" with a smile.",
+        "ms": "Hello: hujung lidah menyentuh bahagian atas mulut di belakang gigi. Senyum pada \"Nice\"."
+      }
+    }
+  ],
+  "talk": {
+    "task": {
+      "en": "Greet a neighbour in the morning. Ask how they are, answer their question, and say goodbye.",
+      "ja": "朝、近所の人にあいさつしましょう。調子をたずね、相手の質問に答えて、別れのあいさつをします。",
+      "ja_en": "In the morning, greet a neighbour. Ask how they are, answer their question, and say goodbye.",
+      "ms": "Sapa jiran anda pada waktu pagi. Tanya khabar, jawab soalannya dan ucapkan selamat tinggal."
+    },
+    "phrases": [
+      "Good morning!",
+      "How are you?",
+      "I'm fine, thank you.",
+      "Have a nice day!"
+    ],
+    "models": [
+      "Good morning! How are you? I'm fine, thank you. Have a nice day! Bye!",
+      "Good morning, Aina! How are you today? I'm good, thanks. See you later!"
+    ]
+  },
+  "next": [
+    {
+      "kind": "episode",
+      "pack": "home-condo",
+      "episode": "new_neighbour"
+    },
+    {
+      "kind": "episode",
+      "pack": "social",
+      "episode": "monday_catchup"
+    },
+    {
+      "kind": "focus",
+      "pack": "sounds",
+      "topic": "lr"
+    }
+  ]
+}
