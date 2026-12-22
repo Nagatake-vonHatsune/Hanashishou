@@ -50,6 +50,10 @@ const SCREENS = [
   ['exam-mixed', '#/exam/mixed-20'],
   ['primer', '#/primer'],
   ['primer-chapter', '#/primer/hello'],
+  ['arena', '#/arena'],
+  ['arena-setup', '#/arena/mamak/staff'],
+  ['arena-talk', '#/arena/mamak/staff', 'arena'],
+  ['arena-prompt', '#/arena/prompt'],
   ['settings', '#/settings'],
   ['voice', '#/voice'],
 ];
@@ -113,6 +117,12 @@ const putSettings = (page, patch) =>
 async function reach(page, hash, how) {
   await page.evaluate((h) => (location.hash = h), hash);
   await page.waitForTimeout(600);
+  if (how === 'arena') {
+    await page.getByTestId('arena-start').click();
+    await page.getByTestId('arena-idea').first().click();
+    await page.waitForTimeout(400);
+    return;
+  }
   if (how !== 'choice') return;
   for (let i = 0; i < 60; i++) {
     if (await page.locator('.choice').first().isVisible().catch(() => false)) return;

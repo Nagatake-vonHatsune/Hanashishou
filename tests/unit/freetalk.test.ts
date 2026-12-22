@@ -5,6 +5,9 @@ import { checkPartner } from '../../scripts/freetalk-content';
 import { lineAbove, lineAt, nextSkill, review, ScriptedPartner, skillsUsed } from '../../src/freetalk/engine';
 import { isQuestion, normal, polarity } from '../../src/freetalk/match';
 import type { Move, Partner, Place } from '../../src/freetalk/types';
+import { buildPrompt, parseWords, wordsToPractise, type PromptChoice } from '../../src/freetalk/prompt';
+import { keyWords, parts, spoken } from '../../src/freetalk/words';
+import type { VocabEntry } from '../../src/store';
 
 const DIR = path.resolve(import.meta.dirname, '../../content/freetalk/en');
 const places = fs.readdirSync(DIR).filter((f) => f.endsWith('.json')).sort().map((f) => JSON.parse(fs.readFileSync(path.join(DIR, f), 'utf8')) as Place);
@@ -217,5 +220,47 @@ describe('after the talk', () => {
     expect(used.close).toBe(1);
     expect(nextSkill(used)).toBe('ask');
     expect(review(t.log, 2)[0].entry.item!.id).toBe('deep');
+  });
+});
+
+describe('key words and speech', () => {
+  it('shows a few key words that the idea really uses, none inside another', () => {
+    for (const p of places.flatMap((x) => x.partners)) for (const r of p.topics.flatMap((t) => t.beats).flatMap((b) => b.replies)) {
+      const k = keyWords(r);
+      expect(k.length).toBeGreaterThan(0);
+      expect(k.length).toBeLessThanOrEqual(3);
+      expect(k.some((a) => k.some((b) => a !== b && b.includes(a)))).toBe(false);
+    }
+  });
+  it('does not read stage directions aloud', () => {
+    expect(spoken('*stirs her tea* Mm. This is good.')).toBe('Mm. This is good.');
+    expect(parts('*waits* It is slow.')).toEqual([{ text: 'waits', action: true }, { text: 'It is slow.', action: false }]);
+  });
+});
+
+describe('the practice prompt', () => {
+  const word = (w: string, over: Partial<VocabEntry> = {}): VocabEntry => ({ word: w, packId: 'office', addedAt: 1, srs: { ease: 2.5, interval: 1, reps: 1, due: 10, lapses: 0 }, ...over });
+  const choice: PromptChoice = { target: 'en', support: 'ja', band: 2, place: 'A mamak', partner: 'The waiter', situation: 'Lunch rush', words: ['order', 'less sweet'], aid: 'some', correct: 'end' };
+  it('puts missed and due words first, only for the language being learnt', () => {
+    const deck = { a: word('invoice', { addedAt: 9 }), b: word('postpone', { srs: { ease: 2, interval: 1, reps: 1, due: 99, lapses: 2 } }), c: word('mengemas kini', { target: 'ms' }), d: word('agenda', { lastReviewed: 5 }) };
+    expect(wordsToPractise(deck, 'en', 50)).toEqual(['postpone', 'agenda', 'invoice']);
+    expect(wordsToPractise(deck, 'ms', 50)).toEqual(['mengemas kini']);
+  });
+  it('holds the place, partner, level and words, in each interface language', () => {
+    for (const ui of ['en', 'ja', 'ms'] as const) {
+      const p = buildPrompt(choice, ui);
+      for (const x of ['A mamak', 'The waiter', 'Lunch rush', 'B1', 'order', 'less sweet', 'finish']) expect(p).toContain(x);
+      expect(p).not.toMatch(/\{\w+\}|undefined/);
+    }
+  });
+  it('changes with the help level and leaves out what is empty', () => {
+    expect(buildPrompt({ ...choice, aid: 'full' }, 'en')).toContain('two or three things I could say next');
+    expect(buildPrompt({ ...choice, aid: 'none', correct: 'each' }, 'en')).toContain('one short correction');
+    const bare = buildPrompt({ ...choice, words: [], situation: '' }, 'en');
+    expect(bare).not.toContain('Words I am learning');
+    expect(bare).not.toContain('Situation:');
+  });
+  it('reads typed words with any comma and drops repeats', () => {
+    expect(parseWords('order, bill、 bill ;less sweet,,')).toEqual(['order', 'bill', 'less sweet']);
   });
 });

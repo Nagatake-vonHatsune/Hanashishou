@@ -1,4 +1,4 @@
-// The free talk arena (SPEC 8.6; Sam's request of 22 December 2026): the learner picks a place, a partner and a
+// The free talk arena (SPEC 8.8; Sam's request of 22 December 2026): the learner picks a place, a partner and a
 // situation, then talks. Not a scene with one route: a partner has topics, and each topic has a few beats, questions
 // the learner can ask, and lines for coming back to it. Either side can start, change topic, go back or wrap up, and
 // the partner remembers what was said. Authored in content/freetalk/<learnt language>/<NN>-<place>.json, checked by

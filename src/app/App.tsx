@@ -22,6 +22,7 @@ import { FromKatakata } from '../screens/FromKatakata';
 import { Focus } from '../screens/Focus';
 import { Exam } from '../screens/Exam';
 import { Primer } from '../screens/Primer';
+import { FreeTalkScreen } from '../screens/FreeTalk';
 import { loadIndex } from '../content/loader';
 import { loadStrings, setUiLang } from '../i18n';
 import { TEXT_SCALE } from './options';
@@ -161,6 +162,9 @@ export function App() {
         break;
       case 'primer':
         screen = <Primer chapter={route.chapter} key={route.chapter ?? ''} />;
+        break;
+      case 'arena':
+        screen = <FreeTalkScreen placeId={route.place} partnerId={route.partner} from={route.from} />;
         break;
       case 'katakata':
         screen = <FromKatakata ui={route.ui} />;
