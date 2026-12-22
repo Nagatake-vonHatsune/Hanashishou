@@ -1004,3 +1004,28 @@ mark.focus-sound { font-weight: 700; }
 .exam-score { font-size: 1.4rem; font-weight: 700; margin: 0 0 4px; }
 .exam-parts, .exam-history { margin: 6px 0; padding-left: 1.2em; }
 .exam-miss { border-top: 1px solid var(--line, rgba(127,127,127,0.25)); padding-top: 8px; margin-top: 8px; }
+/* English primer (src/screens/Primer.tsx) */
+.primer-list { list-style: none; padding: 0; margin: 8px 0; display: flex; flex-direction: column; gap: 8px; }
+.primer-chapter { display: flex; gap: 12px; align-items: center; color: inherit; text-decoration: none; }
+.primer-chapter.next { border-color: var(--accent); }
+.primer-icon { font-size: 1.6em; line-height: 1; }
+.primer-text { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; }
+.primer-badge { font-size: 0.8rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--text); white-space: nowrap; }
+.primer-badge.done { background: var(--surface-2); }
+.primer-goal { display: flex; gap: 6px; align-items: flex-start; margin: 4px 0 8px; }
+.primer-steps { margin: 6px 0 10px; }
+.primer-body h2 { margin: 6px 0 2px; font-size: 1.1rem; }
+.primer-phrases, .primer-lines, .primer-examples, .primer-useful { list-style: none; padding: 0; margin: 8px 0; display: flex; flex-direction: column; gap: 8px; }
+.primer-useful { flex-direction: row; flex-wrap: wrap; gap: 6px; }
+.primer-phrase { display: flex; gap: 8px; align-items: flex-start; justify-content: space-between; }
+.primer-phrase .bilingual { flex: 1; min-width: 0; }
+.primer-phrase .en { margin: 0; font-size: 1.05em; }
+.primer-speak { flex-wrap: nowrap; gap: 4px; }
+.primer-note { margin-top: 4px; }
+.primer-examples li { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.primer-patterns, .primer-next { display: flex; flex-direction: column; gap: 10px; }
+.primer-scene { font-style: italic; margin-bottom: 6px; }
+.primer-lines li { border-left: 3px solid var(--line); padding-left: 10px; }
+.primer-lines li.speaking { border-left-color: var(--accent); }
+.primer-speaker { font-size: 0.78rem; font-weight: 700; color: var(--muted); }
+.primer-nav { margin-top: 12px; justify-content: space-between; }

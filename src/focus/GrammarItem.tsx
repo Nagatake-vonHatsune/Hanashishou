@@ -13,7 +13,7 @@ import type { MinigameResult } from '../minigames/types';
 import type { PackData, SentenceBuilderData } from '../content/types';
 import { fixDisplay, itemScore, parseFix, tx, txIn } from './logic';
 import { plain } from '../i18n/text';
-import { SAY_RATINGS, type BuildItem, type ChooseItem, type FixItem, type GrammarItem, type GrammarPack, type ListenItem, type Option, type SayItem } from './types';
+import { SAY_RATINGS, type GrammarItem, type GrammarPack, type Option, type TaskItem, type TaskOf } from './types';
 import { useFocusKeys } from './keys';
 import { useRunOrder } from './shuffle';
 import { bandLabel, Meaning } from './ui';
@@ -28,7 +28,7 @@ function SpeakButtons({ text }: { text: string }) {
   );
 }
 
-function Rule({ item }: { item: GrammarItem }) {
+function Rule({ item }: { item: TaskItem }) {
   const profile = useProfile();
   return (
     <div class="focus-rule" data-testid="focus-rule">
@@ -56,7 +56,7 @@ function AllWhys({ options, label }: { options: Option[]; label: (o: Option) => 
 
 export interface ItemProps<I> {
   item: I;
-  pack: GrammarPack;
+  pack?: GrammarPack;
   onDone: (score: number) => void;
   /** Stepping back to an item already done: shown with the answer, scored by nobody. */
   review?: boolean;
@@ -65,7 +65,7 @@ export interface ItemProps<I> {
 /** The wording shown above the answer: right first time, got it after a retry, or revealed by the teacher. */
 const verdictKey = (firstTry: boolean, revealed: boolean) => (revealed ? 'focus.revealed' : firstTry ? 'focus.right' : 'focus.gotIt');
 
-function Choose({ item, onDone, review }: ItemProps<ChooseItem>) {
+function Choose({ item, onDone, review }: ItemProps<TaskOf<'choose'>>) {
   const profile = useProfile();
   const order = useRunOrder(item.options.length, item.id);
   const [tried, setTried] = useState<number[]>([]);
@@ -130,7 +130,7 @@ function Choose({ item, onDone, review }: ItemProps<ChooseItem>) {
   );
 }
 
-function Fix({ item, onDone, review }: ItemProps<FixItem>) {
+function Fix({ item, onDone, review }: ItemProps<TaskOf<'fix'>>) {
   const profile = useProfile();
   const parts = useMemo(() => parseFix(item.sentence), [item.sentence]);
   const order = useRunOrder(item.options.length, item.id);
@@ -209,7 +209,7 @@ function Fix({ item, onDone, review }: ItemProps<FixItem>) {
 
 const NO_PACK = { id: 'focus', vocab: {}, minigames: {} } as unknown as PackData;
 
-function Build({ item, onDone, review }: ItemProps<BuildItem>) {
+function Build({ item, onDone, review }: ItemProps<TaskOf<'build'>>) {
   const profile = useProfile();
   // null: still building. R (or Next) gives up on it: the answer shows and the item scores 0.
   const [score, setScore] = useState<number | null>(review ? 0 : null);
@@ -241,7 +241,7 @@ function Build({ item, onDone, review }: ItemProps<BuildItem>) {
 }
 
 /** Hear and pick: the voice says one option (drawn afresh each showing, never shown before the answer). */
-function Listen({ item, onDone, review }: ItemProps<ListenItem>) {
+function Listen({ item, onDone, review }: ItemProps<TaskOf<'listen'>>) {
   const profile = useProfile();
   const order = useRunOrder(item.options.length, item.id);
   const [target] = useState(() => Math.floor(Math.random() * item.options.length));
@@ -341,7 +341,7 @@ function Marked({ text, focus }: { text: string; focus: string[] }) {
 }
 
 /** Say it: hear the model, say it aloud (nothing is recorded), then a self-rating. */
-function Say({ item, onDone, review }: ItemProps<SayItem>) {
+function Say({ item, onDone, review }: ItemProps<TaskOf<'say'>>) {
   const [rating, setRating] = useState<number | null>(review ? 0 : null);
   const [noVoice, setNoVoice] = useState(false);
   const play = (slow = false) => setNoVoice(!say(item.text, slow));
@@ -382,8 +382,22 @@ function Say({ item, onDone, review }: ItemProps<SayItem>) {
   );
 }
 
+/** The task alone (kicker and item), without the pack's labels: the grammar item card below and the English primer. */
+export function GrammarTask({ item, onDone, review }: ItemProps<TaskItem>) {
+  return (
+    <>
+      <p class="card-kicker">{t(`focus.type.${item.type}`)}</p>
+      {item.type === 'choose' && <Choose item={item} onDone={onDone} review={review} />}
+      {item.type === 'fix' && <Fix item={item} onDone={onDone} review={review} />}
+      {item.type === 'build' && <Build item={item} onDone={onDone} review={review} />}
+      {item.type === 'listen' && <Listen item={item} onDone={onDone} review={review} />}
+      {item.type === 'say' && <Say item={item} onDone={onDone} review={review} />}
+    </>
+  );
+}
+
 /** The item card: band, topic and work context, then the task. */
-export function GrammarItemView({ item, pack, onDone, review }: ItemProps<GrammarItem>) {
+export function GrammarItemView({ item, pack, onDone, review }: ItemProps<GrammarItem> & { pack: GrammarPack }) {
   const profile = useProfile();
   const ui = profile.settings.uiLang;
   return (
@@ -393,12 +407,7 @@ export function GrammarItemView({ item, pack, onDone, review }: ItemProps<Gramma
         <span class="muted small">{txIn(pack.topics[item.topic], ui)}</span>
       </div>
       <p class="focus-context">🏢 {item.context}</p>
-      <p class="card-kicker">{t(`focus.type.${item.type}`)}</p>
-      {item.type === 'choose' && <Choose item={item} pack={pack} onDone={onDone} review={review} />}
-      {item.type === 'fix' && <Fix item={item} pack={pack} onDone={onDone} review={review} />}
-      {item.type === 'build' && <Build item={item} pack={pack} onDone={onDone} review={review} />}
-      {item.type === 'listen' && <Listen item={item} pack={pack} onDone={onDone} review={review} />}
-      {item.type === 'say' && <Say item={item} pack={pack} onDone={onDone} review={review} />}
+      <GrammarTask item={item} onDone={onDone} review={review} />
     </article>
   );
 }

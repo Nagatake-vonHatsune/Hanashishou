@@ -1,0 +1,483 @@
+{
+  "id": "help",
+  "order": 3,
+  "icon": "🙏",
+  "title": {
+    "en": "Asking for help",
+    "ja": "聞き返す・助けを求める",
+    "ja_en": "Asking again, asking for help",
+    "ms": "Meminta bantuan"
+  },
+  "summary": {
+    "en": "Say when you don't understand, ask people to repeat or slow down, and check a word.",
+    "ja": "わからないと伝え、もう一度・ゆっくり言ってもらい、言葉を確認します。",
+    "ja_en": "You say you do not understand, have people say it again or slowly, and check words.",
+    "ms": "Beritahu apabila anda tidak faham, minta orang ulang atau cakap perlahan, dan semak sesuatu perkataan."
+  },
+  "goal": {
+    "en": "You can keep a conversation going even when you don't understand.",
+    "ja": "わからないときでも、会話を続けられます。",
+    "ja_en": "Even when you do not understand, you can continue the conversation.",
+    "ms": "Anda boleh meneruskan perbualan walaupun anda tidak faham."
+  },
+  "phrases": [
+    {
+      "text": "Sorry?",
+      "gloss": {
+        "en": "A short, polite way to ask someone to say it again.",
+        "ja": "すみません、もう一度？",
+        "ms": "Maaf?"
+      },
+      "note": {
+        "en": "Say it with your voice going up at the end.",
+        "ja": "語尾を上げて言います。",
+        "ja_en": "You say it with a rising voice at the end.",
+        "ms": "Sebut dengan nada naik di hujung."
+      }
+    },
+    {
+      "text": "Could you say that again, please?",
+      "gloss": {
+        "en": "Polite: ask someone to repeat.",
+        "ja": "もう一度言っていただけますか？",
+        "ms": "Boleh ulang sekali lagi?"
+      }
+    },
+    {
+      "text": "Could you speak more slowly, please?",
+      "gloss": {
+        "en": "Polite: ask someone to slow down.",
+        "ja": "もう少しゆっくり話していただけますか？",
+        "ms": "Boleh cakap perlahan sedikit?"
+      }
+    },
+    {
+      "text": "I don't understand.",
+      "gloss": {
+        "en": "Say this honestly: it helps people explain.",
+        "ja": "わかりません。",
+        "ms": "Saya tidak faham."
+      }
+    },
+    {
+      "text": "What does \"deadline\" mean?",
+      "gloss": {
+        "en": "Ask the meaning of a word.",
+        "ja": "\"deadline\" とはどういう意味ですか？",
+        "ms": "Apakah maksud \"deadline\"?"
+      }
+    },
+    {
+      "text": "How do you spell that?",
+      "gloss": {
+        "en": "Ask for the letters of a word or a name.",
+        "ja": "つづりを教えてください。",
+        "ms": "Bagaimana ejaannya?"
+      }
+    },
+    {
+      "text": "How do you say \"kaigi\" in English?",
+      "gloss": {
+        "en": "Ask for the English word.",
+        "ja": "「会議」は英語で何と言いますか？",
+        "ms": "Apakah \"kaigi\" dalam bahasa Inggeris?"
+      }
+    },
+    {
+      "text": "Can you help me?",
+      "gloss": {
+        "en": "Ask for help.",
+        "ja": "手伝ってもらえますか？",
+        "ms": "Boleh tolong saya?"
+      }
+    },
+    {
+      "text": "Just a moment, please.",
+      "gloss": {
+        "en": "Ask someone to wait while you think or check.",
+        "ja": "少々お待ちください。",
+        "ms": "Sekejap, ya."
+      }
+    },
+    {
+      "text": "Thank you. — You're welcome.",
+      "gloss": {
+        "en": "Say thanks, and answer thanks.",
+        "ja": "ありがとう。—どういたしまして。",
+        "ms": "Terima kasih. — Sama-sama."
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "Could you ___, please?",
+      "examples": [
+        "Could you say that again, please?",
+        "Could you speak more slowly, please?",
+        "Could you write it down, please?"
+      ],
+      "note": {
+        "en": "\"Could you … please?\" makes a request polite. Use it with anyone.",
+        "ja": "\"Could you … please?\" で丁寧なお願いになります。だれにでも使えます。",
+        "ja_en": "\"Could you … please?\" makes a polite request. You can use it with anyone.",
+        "ms": "\"Could you … please?\" menjadikan permintaan sopan. Boleh digunakan dengan sesiapa sahaja."
+      }
+    },
+    {
+      "frame": "What does ___ mean?",
+      "examples": [
+        "What does \"ASAP\" mean?",
+        "What does \"lah\" mean?"
+      ],
+      "note": {
+        "en": "Put the word you do not know in the gap.",
+        "ja": "わからない言葉を空いているところに入れます。",
+        "ja_en": "You put the word you do not know in the empty place.",
+        "ms": "Masukkan perkataan yang anda tidak tahu dalam ruang kosong."
+      }
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "A technician comes to fix the sink. He speaks fast.",
+      "ja": "修理の人がシンクを直しに来ました。話すのが速いです。",
+      "ja_en": "A repair person came to fix the sink. They speak fast.",
+      "ms": "Seorang juruteknik datang membaiki sinki. Dia bercakap dengan laju."
+    },
+    "lines": [
+      {
+        "speaker": "Technician",
+        "text": "The pipe's blocked, so I'll need to come back on Thursday with a new part.",
+        "gloss": {
+          "ja": "パイプが詰まっているので、木曜日に新しい部品を持ってまた来ます。",
+          "ms": "Paip tersumbat, jadi saya perlu datang semula pada hari Khamis dengan alat ganti baharu."
+        }
+      },
+      {
+        "speaker": "You",
+        "text": "Sorry? Could you speak more slowly, please?",
+        "gloss": {
+          "ja": "すみません、もう少しゆっくり話していただけますか？",
+          "ms": "Maaf? Boleh cakap perlahan sedikit?"
+        }
+      },
+      {
+        "speaker": "Technician",
+        "text": "Sure. The pipe is blocked. I come back on Thursday.",
+        "gloss": {
+          "ja": "いいですよ。パイプが詰まっています。木曜日にまた来ます。",
+          "ms": "Boleh. Paip tersumbat. Saya datang semula hari Khamis."
+        }
+      },
+      {
+        "speaker": "You",
+        "text": "What does \"blocked\" mean?",
+        "gloss": {
+          "ja": "\"blocked\" とはどういう意味ですか？",
+          "ms": "Apakah maksud \"blocked\"?"
+        }
+      },
+      {
+        "speaker": "Technician",
+        "text": "Water cannot go down. Something is stuck inside.",
+        "gloss": {
+          "ja": "水が流れないということです。中に何か詰まっています。",
+          "ms": "Air tidak boleh turun. Ada sesuatu yang tersekat di dalam."
+        }
+      },
+      {
+        "speaker": "You",
+        "text": "I see. Thursday is fine. Thank you!",
+        "gloss": {
+          "ja": "わかりました。木曜日で大丈夫です。ありがとうございます！",
+          "ms": "Oh, faham. Hari Khamis boleh. Terima kasih!"
+        }
+      },
+      {
+        "speaker": "Technician",
+        "text": "You're welcome.",
+        "gloss": {
+          "ja": "どういたしまして。",
+          "ms": "Sama-sama."
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "help-1",
+      "type": "choose",
+      "prompt": "(You didn't hear) ___ Could you say that again?",
+      "options": [
+        {
+          "text": "Sorry?",
+          "why": {
+            "en": "Right: a short, polite way to ask again.",
+            "ja": "正解。短く丁寧に聞き返す言い方です。",
+            "ja_en": "Correct. A short, polite way to ask again.",
+            "ms": "Betul: cara pendek dan sopan untuk bertanya semula."
+          }
+        },
+        {
+          "text": "What?",
+          "why": {
+            "en": "\"What?\" alone can sound rude. Say \"Sorry?\"",
+            "ja": "\"What?\" だけだと失礼に聞こえることがあります。\"Sorry?\" と言いましょう。",
+            "ja_en": "\"What?\" alone can sound rude. Say \"Sorry?\"",
+            "ms": "\"What?\" sahaja boleh kedengaran kasar. Sebut \"Sorry?\""
+          }
+        },
+        {
+          "text": "Yes.",
+          "why": {
+            "en": "Do not say \"yes\" when you did not understand: ask again.",
+            "ja": "わからないときに \"yes\" と言わず、聞き返しましょう。",
+            "ja_en": "Do not say \"yes\" when you did not understand. Ask again.",
+            "ms": "Jangan sebut \"yes\" apabila anda tidak faham: tanya semula."
+          }
+        }
+      ],
+      "rule": {
+        "en": "It is fine to ask again. \"Sorry?\" with your voice going up is short and polite.",
+        "ja": "聞き返すのは大丈夫です。語尾を上げた \"Sorry?\" は短くて丁寧です。",
+        "ja_en": "It is fine to ask again. \"Sorry?\" with a rising voice is short and polite.",
+        "ms": "Tidak salah bertanya semula. \"Sorry?\" dengan nada naik adalah pendek dan sopan."
+      }
+    },
+    {
+      "id": "help-2",
+      "type": "choose",
+      "prompt": "Could you speak more ___, please?",
+      "options": [
+        {
+          "text": "slowly",
+          "why": {
+            "en": "Right: speak more slowly = not so fast.",
+            "ja": "正解。speak more slowly は「もっとゆっくり」です。",
+            "ja_en": "Correct. speak more slowly means \"more slowly\".",
+            "ms": "Betul: speak more slowly = tidak terlalu laju."
+          }
+        },
+        {
+          "text": "slow",
+          "why": {
+            "en": "After \"speak\", use \"slowly\" (how you speak).",
+            "ja": "\"speak\" のあとは、話し方を表す \"slowly\" を使います。",
+            "ja_en": "After \"speak\" you use \"slowly\", which shows how you speak.",
+            "ms": "Selepas \"speak\", gunakan \"slowly\" (cara bercakap)."
+          }
+        },
+        {
+          "text": "little",
+          "why": {
+            "en": "\"more little\" is not English. Say \"more slowly\".",
+            "ja": "\"more little\" という言い方はありません。\"more slowly\" です。",
+            "ja_en": "\"more little\" is not English. It is \"more slowly\".",
+            "ms": "\"more little\" bukan bahasa Inggeris. Sebut \"more slowly\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "How you do something often ends in -ly: slowly, clearly, quickly.",
+        "ja": "「どのように」は -ly で終わることが多いです：slowly, clearly, quickly。",
+        "ja_en": "\"How\" you do something often ends in -ly: slowly, clearly, quickly.",
+        "ms": "Cara melakukan sesuatu biasanya berakhir dengan -ly: slowly, clearly, quickly."
+      }
+    },
+    {
+      "id": "help-3",
+      "type": "choose",
+      "prompt": "What does \"ASAP\" ___?",
+      "options": [
+        {
+          "text": "mean",
+          "why": {
+            "en": "Right: What does … mean?",
+            "ja": "正解。What does … mean? です。",
+            "ja_en": "Correct. What does … mean?",
+            "ms": "Betul: What does … mean?"
+          }
+        },
+        {
+          "text": "means",
+          "why": {
+            "en": "After \"does\", the verb has no -s: \"What does it mean?\"",
+            "ja": "\"does\" のあとの動詞には -s をつけません：\"What does it mean?\"",
+            "ja_en": "After \"does\" the verb has no -s: \"What does it mean?\"",
+            "ms": "Selepas \"does\", kata kerja tiada -s: \"What does it mean?\""
+          }
+        },
+        {
+          "text": "say",
+          "why": {
+            "en": "Ask \"What does it mean?\" for the meaning. (\"ASAP\" = as soon as possible.)",
+            "ja": "意味を聞くときは \"What does it mean?\" です。（\"ASAP\" = できるだけ早く）",
+            "ja_en": "To ask the meaning, it is \"What does it mean?\" (\"ASAP\" = as soon as possible.)",
+            "ms": "Tanya \"What does it mean?\" untuk maksud. (\"ASAP\" = secepat mungkin.)"
+          }
+        }
+      ],
+      "rule": {
+        "en": "What does + word + mean? The -s is on \"does\", not on \"mean\".",
+        "ja": "What does + 言葉 + mean? -s は \"does\" につき、\"mean\" にはつきません。",
+        "ja_en": "What does + word + mean? The -s goes on \"does\", not on \"mean\".",
+        "ms": "What does + perkataan + mean? -s ada pada \"does\", bukan pada \"mean\"."
+      }
+    },
+    {
+      "id": "help-4",
+      "type": "choose",
+      "prompt": "Thank you so much! — ___",
+      "options": [
+        {
+          "text": "You're welcome.",
+          "why": {
+            "en": "Right: the usual answer to \"Thank you\".",
+            "ja": "正解。\"Thank you\" へのふつうの返事です。",
+            "ja_en": "Correct. The usual reply to \"Thank you\".",
+            "ms": "Betul: jawapan biasa untuk \"Thank you\"."
+          }
+        },
+        {
+          "text": "Yes, thank you.",
+          "why": {
+            "en": "That answers an offer (\"Would you like tea?\").",
+            "ja": "それは申し出（\"Would you like tea?\"）への返事です。",
+            "ja_en": "That is the reply to an offer (\"Would you like tea?\").",
+            "ms": "Itu jawapan untuk tawaran (\"Would you like tea?\")."
+          }
+        },
+        {
+          "text": "I don't understand.",
+          "why": {
+            "en": "Use this only when you did not understand.",
+            "ja": "わからなかったときだけ使います。",
+            "ja_en": "You use this only when you did not understand.",
+            "ms": "Gunakan ini hanya apabila anda tidak faham."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Thanks are answered with \"You're welcome\", \"No problem\" or \"My pleasure\".",
+        "ja": "お礼には \"You're welcome\"、\"No problem\"、\"My pleasure\" などで返します。",
+        "ja_en": "You reply to thanks with \"You're welcome\", \"No problem\", \"My pleasure\" and so on.",
+        "ms": "Ucapan terima kasih dijawab dengan \"You're welcome\", \"No problem\" atau \"My pleasure\"."
+      }
+    },
+    {
+      "id": "help-5",
+      "type": "build",
+      "target": "Could you say that again, please?",
+      "rule": {
+        "en": "Could you + verb + please? A polite request.",
+        "ja": "Could you + 動詞 + please? 丁寧なお願いです。",
+        "ja_en": "Could you + verb + please? A polite request.",
+        "ms": "Could you + kata kerja + please? Permintaan yang sopan."
+      }
+    },
+    {
+      "id": "help-6",
+      "type": "build",
+      "target": "How do you spell that?",
+      "rule": {
+        "en": "How do you spell …? Ask for the letters of a name or a word.",
+        "ja": "How do you spell …? 名前や言葉のつづりを聞きます。",
+        "ja_en": "How do you spell …? You ask the spelling of a name or word.",
+        "ms": "How do you spell …? Tanya ejaan nama atau perkataan."
+      },
+      "distractors": [
+        "are"
+      ]
+    },
+    {
+      "id": "help-7",
+      "type": "listen",
+      "options": [
+        {
+          "text": "Could you say that again?",
+          "why": {
+            "en": "Ask someone to repeat.",
+            "ja": "もう一度言ってもらうお願いです。",
+            "ja_en": "A request to say it again.",
+            "ms": "Minta seseorang ulang."
+          }
+        },
+        {
+          "text": "Could you speak more slowly?",
+          "why": {
+            "en": "Ask someone to slow down.",
+            "ja": "ゆっくり話してもらうお願いです。",
+            "ja_en": "A request to speak slowly.",
+            "ms": "Minta seseorang cakap perlahan."
+          }
+        },
+        {
+          "text": "Could you write it down?",
+          "why": {
+            "en": "Ask someone to write it.",
+            "ja": "書いてもらうお願いです。",
+            "ja_en": "A request to write it.",
+            "ms": "Minta seseorang menulisnya."
+          }
+        }
+      ],
+      "rule": {
+        "en": "All three start the same. Listen for the verb after \"Could you\".",
+        "ja": "3つとも始まりは同じです。\"Could you\" のあとの動詞を聞き取りましょう。",
+        "ja_en": "All three begin the same. Listen for the verb after \"Could you\".",
+        "ms": "Ketiga-tiganya bermula sama. Dengar kata kerja selepas \"Could you\"."
+      }
+    },
+    {
+      "id": "help-8",
+      "type": "say",
+      "text": "Sorry, I don't understand. Could you speak more slowly, please?",
+      "focus": [
+        "Sorry",
+        "slowly",
+        "please"
+      ],
+      "rule": {
+        "en": "Say it calmly and with a smile. Asking is normal, not rude.",
+        "ja": "落ち着いて、笑顔で言いましょう。聞き返すのは普通のことで、失礼ではありません。",
+        "ja_en": "Say it calmly with a smile. Asking again is normal and not rude.",
+        "ms": "Sebut dengan tenang dan senyum. Bertanya itu biasa, bukan biadab."
+      }
+    }
+  ],
+  "talk": {
+    "task": {
+      "en": "Someone gives you directions too fast. Ask them to slow down, ask what one word means, then thank them.",
+      "ja": "誰かが速すぎる説明で道を教えてくれます。ゆっくり話してもらい、一つの言葉の意味を聞いてから、お礼を言いましょう。",
+      "ja_en": "Someone tells you the way too fast. Have them speak slowly, ask the meaning of one word, then say thanks.",
+      "ms": "Seseorang memberi arah dengan terlalu laju. Minta dia cakap perlahan, tanya maksud satu perkataan, kemudian ucapkan terima kasih."
+    },
+    "phrases": [
+      "Sorry?",
+      "Could you speak more slowly, please?",
+      "What does … mean?",
+      "Thank you!"
+    ],
+    "models": [
+      "Sorry? Could you speak more slowly, please? … What does \"junction\" mean? … I see. Thank you very much!",
+      "Sorry, I don't understand. Could you say that again, please? … OK, thank you for your help!"
+    ]
+  },
+  "next": [
+    {
+      "kind": "episode",
+      "pack": "home-condo",
+      "episode": "ceiling_leak"
+    },
+    {
+      "kind": "episode",
+      "pack": "daily-life",
+      "episode": "grab_pickup"
+    },
+    {
+      "kind": "focus",
+      "pack": "sounds",
+      "topic": "th"
+    }
+  ]
+}

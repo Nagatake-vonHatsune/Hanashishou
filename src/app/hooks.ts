@@ -27,7 +27,8 @@ export type Route =
   | { name: 'warmup' }
   | { name: 'katakata'; ui?: string }
   | { name: 'focus'; pack?: string; unit?: string; mode?: string; target?: LinkTarget; topic?: string }
-  | { name: 'exam'; kind?: string; mode?: string };
+  | { name: 'exam'; kind?: string; mode?: string }
+  | { name: 'primer'; chapter?: string };
 
 /** The query string of a hash route (after the first "?"). */
 const hashQuery = (hash: string) => {
@@ -79,6 +80,8 @@ export function parseRoute(hash: string): Route {
       return { name: 'katakata', ui: q.get('ui') ?? undefined };
     case 'exam':
       return { name: 'exam', kind: parts[1], mode: q.get('mode') ?? undefined };
+    case 'primer':
+      return { name: 'primer', chapter: parts[1] };
     case 'focus':
       {
       const link = parseLink(hash);
@@ -117,6 +120,8 @@ export const href = {
     `#/focus${pack ? `/${encodeURIComponent(pack)}` : ''}${pack && opts.unit ? `/${encodeURIComponent(opts.unit)}` : ''}${opts.mode ? `?mode=${encodeURIComponent(opts.mode)}` : ''}`,
   /** Exam practice: #/exam, or #/exam/<5|6|7|mini>?mode=practice|timed. */
   exam: (kind?: string | number, mode?: string) => `#/exam${kind !== undefined ? `/${encodeURIComponent(String(kind))}` : ''}${kind !== undefined && mode ? `?mode=${encodeURIComponent(mode)}` : ''}`,
+  /** The English primer: #/primer, or #/primer/<chapter id>. */
+  primer: (chapter?: string) => `#/primer${chapter ? `/${encodeURIComponent(chapter)}` : ''}`,
   games: (game?: string) => `#/games${game ? `/${encodeURIComponent(game)}` : ''}`,
   check: (opts: { resultId?: string; from?: string } = {}) =>
     `#/check${opts.resultId ? `/${encodeURIComponent(opts.resultId)}` : ''}${opts.from ? `?from=${encodeURIComponent(opts.from)}` : ''}`,

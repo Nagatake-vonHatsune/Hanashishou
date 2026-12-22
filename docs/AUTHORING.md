@@ -446,6 +446,16 @@ Redo my mistakes, where it is played again in place. Reloading mid-lesson resume
 earlier parts' scores are kept). In class view nothing is recorded unless "Record for this learner" is on; the place in
 the lesson is then kept for that browser tab only.
 
+## English primer (`content/primer/en/`)
+
+Short beginner chapters for English learners (SPEC 8.4). One file per chapter, `NN-<id>.json` (NN = its order). `scripts/primer-content.ts` checks every chapter; the build fails on any error.
+
+- **Who it is for:** Sam's lowest-level students (A1 to A2): Japanese working adults in Malaysia. Keep sentences short, everyday and set in Malaysia (condo, mamak, Grab, the office). Use words the learner can say tomorrow.
+- **Fields:** `id`, `order`, `icon`, `title`, `summary`, `goal` ("You can …"), `phrases` (6 to 14: `text`, `gloss` with `en` a plain note on when to use it and `ja`, `ms` its meaning, optional `note`), `patterns` (1 to 3: a `frame` with one `___`, 2 to 4 `examples` that follow it, a `note`), `dialogue` (`title` = the situation, 4 to 10 `lines` with `speaker`, `text` and `gloss` in `ja` and `ms`, at least two speakers), `practice` (6 to 12 tasks, at least three kinds; ids start with the chapter id), `talk` (`task`, 2 to 6 `phrases`, 2 or 3 `models`) and `next`.
+- **Practice tasks** use the Focus grammar item formats without `band`, `topic` or `context`: `choose` (3 or 4 options, the first right, a `why` on every option; put the situation in brackets at the start of the prompt), `fix`, `build` (at least 3 tiles), `listen` (2 to 4 options that sound close, each a real phrase with a `why` on how it sounds; optional `frame`), `say` (`text` and its `focus` words). Every task has a `rule` note. `meaning` on options is optional here. The right option must not usually be the longest or the shortest (checked across all chapters).
+- **next:** at least one `{"kind": "episode", "pack", "episode"}`; `{"kind": "focus", "pack", "topic"}` links a Focus grammar pack (English learners), opened at band 2, so pick a topic with band 2 items. The build checks that each exists and adds its titles and icon.
+- **Text:** every title, meaning, note, rule and `why` needs `en`, `ja` and `ms`; explanations (not phrase or line meanings) also carry `ja_en`, a literal back-translation of the Japanese for reviewers, which the build strips. Japanese and Malay are drafts until a native speaker has read them. Malay follows the rules in "Learnt languages" (Malaysian forms).
+
 ## Support languages (Japanese, Malay)
 
 Never put support-language text in English `.ink` files. Support-language text lives only in `lang/` files

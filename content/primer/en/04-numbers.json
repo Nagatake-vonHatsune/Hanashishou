@@ -1,0 +1,481 @@
+{
+  "id": "numbers",
+  "order": 4,
+  "icon": "🔢",
+  "title": {
+    "en": "Numbers and prices",
+    "ja": "数字と値段",
+    "ja_en": "Numbers and prices",
+    "ms": "Nombor dan harga"
+  },
+  "summary": {
+    "en": "Say numbers, prices, phone numbers and your unit number clearly.",
+    "ja": "数字、値段、電話番号、部屋番号をはっきり言います。",
+    "ja_en": "You say numbers, prices, phone numbers and your room number clearly.",
+    "ms": "Sebut nombor, harga, nombor telefon dan nombor unit anda dengan jelas."
+  },
+  "goal": {
+    "en": "You can ask \"How much is it?\", understand the answer, and give your phone and unit numbers.",
+    "ja": "\"How much is it?\" と聞いて答えを理解し、電話番号や部屋番号を伝えられます。",
+    "ja_en": "You can ask \"How much is it?\", understand the answer, and tell your phone number and room number.",
+    "ms": "Anda boleh bertanya \"How much is it?\", faham jawapannya, dan memberi nombor telefon serta nombor unit anda."
+  },
+  "phrases": [
+    {
+      "text": "How much is it?",
+      "gloss": {
+        "en": "Ask the price of one thing.",
+        "ja": "いくらですか？",
+        "ms": "Berapa harganya?"
+      }
+    },
+    {
+      "text": "It's 15 ringgit.",
+      "gloss": {
+        "en": "A price: number + ringgit. \"RM15\" is said \"fifteen ringgit\".",
+        "ja": "15リンギットです。",
+        "ms": "Harganya 15 ringgit."
+      }
+    },
+    {
+      "text": "thirteen, thirty",
+      "gloss": {
+        "en": "13 and 30: the stress is different.",
+        "ja": "13（サーティーン）と30（サーティ）",
+        "ms": "tiga belas, tiga puluh"
+      },
+      "note": {
+        "en": "-teen numbers have stress at the end (thir-TEEN). -ty numbers have stress at the start (THIR-ty).",
+        "ja": "-teen の数字は後ろを強く（thir-TEEN）、-ty の数字は前を強く（THIR-ty）言います。",
+        "ja_en": "Numbers in -teen are stressed at the back (thir-TEEN); numbers in -ty at the front (THIR-ty).",
+        "ms": "Nombor -teen ditekan di hujung (thir-TEEN). Nombor -ty ditekan di awal (THIR-ty)."
+      }
+    },
+    {
+      "text": "fifteen, fifty",
+      "gloss": {
+        "en": "15 and 50.",
+        "ja": "15（フィフティーン）と50（フィフティ）",
+        "ms": "lima belas, lima puluh"
+      }
+    },
+    {
+      "text": "a hundred",
+      "gloss": {
+        "en": "100. 250 is \"two hundred and fifty\".",
+        "ja": "100",
+        "ms": "seratus"
+      }
+    },
+    {
+      "text": "My phone number is 012 345 6789.",
+      "gloss": {
+        "en": "Say phone numbers one digit at a time, in small groups.",
+        "ja": "私の電話番号は012 345 6789です。",
+        "ms": "Nombor telefon saya 012 345 6789."
+      },
+      "note": {
+        "en": "Say 0 as \"oh\" or \"zero\": \"oh one two …\".",
+        "ja": "0 は \"oh\" か \"zero\" と言います：\"oh one two …\"。",
+        "ja_en": "You say 0 as \"oh\" or \"zero\": \"oh one two …\".",
+        "ms": "Sebut 0 sebagai \"oh\" atau \"zero\": \"oh one two …\"."
+      }
+    },
+    {
+      "text": "My unit is 12-3A.",
+      "gloss": {
+        "en": "In a condo: \"twelve, three A\".",
+        "ja": "私の部屋は12-3Aです。",
+        "ms": "Unit saya 12-3A."
+      }
+    },
+    {
+      "text": "Can I pay by card?",
+      "gloss": {
+        "en": "Ask if you can use a card.",
+        "ja": "カードで払えますか？",
+        "ms": "Boleh bayar dengan kad?"
+      }
+    },
+    {
+      "text": "That's too expensive.",
+      "gloss": {
+        "en": "The price is too high for you.",
+        "ja": "それは高すぎます。",
+        "ms": "Itu terlalu mahal."
+      }
+    },
+    {
+      "text": "Can you write it down, please?",
+      "gloss": {
+        "en": "Ask someone to write a number for you.",
+        "ja": "書いていただけますか？",
+        "ms": "Boleh tolong tuliskan?"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "It's ___ ringgit.",
+      "examples": [
+        "It's 15 ringgit.",
+        "It's 50 ringgit.",
+        "It's 120 ringgit."
+      ],
+      "note": {
+        "en": "No -s on ringgit: \"fifty ringgit\", not \"fifty ringgits\".",
+        "ja": "ringgit には -s をつけません：\"fifty ringgits\" ではなく \"fifty ringgit\" です。",
+        "ja_en": "You do not add -s to ringgit: not \"fifty ringgits\" but \"fifty ringgit\".",
+        "ms": "Tiada -s pada ringgit: \"fifty ringgit\", bukan \"fifty ringgits\"."
+      }
+    },
+    {
+      "frame": "My phone number is ___.",
+      "examples": [
+        "My phone number is 012 345 6789.",
+        "My phone number is 016 220 1188."
+      ],
+      "note": {
+        "en": "Say the digits in groups of three or four, with a small pause between groups. 88 can be \"eight eight\" or \"double eight\".",
+        "ja": "3〜4けたずつ区切って、間に少し休みを入れて言います。88 は \"eight eight\" または \"double eight\" と言えます。",
+        "ja_en": "You say the digits three or four at a time, with a small pause between. 88 can be \"eight eight\" or \"double eight\".",
+        "ms": "Sebut digit dalam kumpulan tiga atau empat, dengan jeda kecil antara kumpulan. 88 boleh disebut \"eight eight\" atau \"double eight\"."
+      }
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "At a night market stall.",
+      "ja": "夜市の屋台で。",
+      "ja_en": "At a night market stall.",
+      "ms": "Di gerai pasar malam."
+    },
+    "lines": [
+      {
+        "speaker": "You",
+        "text": "Excuse me. How much is this bag?",
+        "gloss": {
+          "ja": "すみません。このかばんはいくらですか？",
+          "ms": "Maaf. Berapa harga beg ini?"
+        }
+      },
+      {
+        "speaker": "Seller",
+        "text": "Fifty ringgit.",
+        "gloss": {
+          "ja": "50リンギットです。",
+          "ms": "Lima puluh ringgit."
+        }
+      },
+      {
+        "speaker": "You",
+        "text": "Sorry, fifteen or fifty?",
+        "gloss": {
+          "ja": "すみません、15ですか、50ですか？",
+          "ms": "Maaf, lima belas atau lima puluh?"
+        }
+      },
+      {
+        "speaker": "Seller",
+        "text": "Fifty. Five, zero.",
+        "gloss": {
+          "ja": "50です。5、0。",
+          "ms": "Lima puluh. Lima, kosong."
+        }
+      },
+      {
+        "speaker": "You",
+        "text": "That's a bit expensive. Forty?",
+        "gloss": {
+          "ja": "ちょっと高いですね。40では？",
+          "ms": "Mahal sedikit. Empat puluh?"
+        }
+      },
+      {
+        "speaker": "Seller",
+        "text": "OK, forty-five.",
+        "gloss": {
+          "ja": "じゃあ、45で。",
+          "ms": "OK, empat puluh lima."
+        }
+      },
+      {
+        "speaker": "You",
+        "text": "Great. Can I pay by card?",
+        "gloss": {
+          "ja": "いいですね。カードで払えますか？",
+          "ms": "Bagus. Boleh bayar dengan kad?"
+        }
+      },
+      {
+        "speaker": "Seller",
+        "text": "Sorry, cash only.",
+        "gloss": {
+          "ja": "すみません、現金だけです。",
+          "ms": "Maaf, tunai sahaja."
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "numbers-1",
+      "type": "listen",
+      "options": [
+        {
+          "text": "thirteen",
+          "why": {
+            "en": "13: stress at the end, thir-TEEN.",
+            "ja": "13：後ろを強く、thir-TEEN。",
+            "ja_en": "13: strong at the end, thir-TEEN.",
+            "ms": "13: tekanan di hujung, thir-TEEN."
+          }
+        },
+        {
+          "text": "thirty",
+          "why": {
+            "en": "30: stress at the start, THIR-ty.",
+            "ja": "30：前を強く、THIR-ty。",
+            "ja_en": "30: strong at the start, THIR-ty.",
+            "ms": "30: tekanan di awal, THIR-ty."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Listen for the strong part: at the end (-teen) or at the start (-ty)?",
+        "ja": "強いところを聞きましょう。後ろ（-teen）ですか、前（-ty）ですか？",
+        "ja_en": "Listen to the strong part. Is it at the back (-teen) or the front (-ty)?",
+        "ms": "Dengar bahagian yang kuat: di hujung (-teen) atau di awal (-ty)?"
+      },
+      "frame": "It's ___ ringgit."
+    },
+    {
+      "id": "numbers-2",
+      "type": "listen",
+      "options": [
+        {
+          "text": "fifteen",
+          "why": {
+            "en": "15: fif-TEEN, a long \"ee\" at the end.",
+            "ja": "15：fif-TEEN、最後は長い「イー」。",
+            "ja_en": "15: fif-TEEN, with a long \"ee\" at the end.",
+            "ms": "15: fif-TEEN, bunyi \"ee\" panjang di hujung."
+          }
+        },
+        {
+          "text": "fifty",
+          "why": {
+            "en": "50: FIF-ty, a short \"y\" at the end.",
+            "ja": "50：FIF-ty、最後は短い「イ」。",
+            "ja_en": "50: FIF-ty, with a short \"y\" at the end.",
+            "ms": "50: FIF-ty, bunyi \"y\" pendek di hujung."
+          }
+        }
+      ],
+      "rule": {
+        "en": "If you are not sure, ask: \"Fifteen or fifty?\" or \"One five, or five zero?\"",
+        "ja": "自信がなければ \"Fifteen or fifty?\" や \"One five, or five zero?\" と聞きましょう。",
+        "ja_en": "If you are not sure, ask \"Fifteen or fifty?\" or \"One five, or five zero?\"",
+        "ms": "Jika tidak pasti, tanya: \"Fifteen or fifty?\" atau \"One five, or five zero?\""
+      },
+      "frame": "Room ___, please."
+    },
+    {
+      "id": "numbers-3",
+      "type": "choose",
+      "prompt": "It's 20 ___.",
+      "options": [
+        {
+          "text": "ringgit",
+          "why": {
+            "en": "Right: no -s on ringgit.",
+            "ja": "正解。ringgit に -s はつきません。",
+            "ja_en": "Correct. No -s on ringgit.",
+            "ms": "Betul: tiada -s pada ringgit."
+          }
+        },
+        {
+          "text": "ringgits",
+          "why": {
+            "en": "We say \"twenty ringgit\", without -s.",
+            "ja": "\"twenty ringgit\" と言い、-s はつけません。",
+            "ja_en": "We say \"twenty ringgit\", without -s.",
+            "ms": "Kita sebut \"twenty ringgit\", tanpa -s."
+          }
+        },
+        {
+          "text": "RM",
+          "why": {
+            "en": "\"RM\" is written before the number (RM20) but said as \"ringgit\" after it.",
+            "ja": "\"RM\" は数字の前に書きますが（RM20）、言うときは数字のあとに \"ringgit\" と言います。",
+            "ja_en": "\"RM\" is written before the number (RM20), but when you say it you put \"ringgit\" after the number.",
+            "ms": "\"RM\" ditulis sebelum nombor (RM20) tetapi disebut \"ringgit\" selepasnya."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Written RM20, said \"twenty ringgit\".",
+        "ja": "書くときは RM20、言うときは \"twenty ringgit\"。",
+        "ja_en": "Written RM20, said \"twenty ringgit\".",
+        "ms": "Ditulis RM20, disebut \"twenty ringgit\"."
+      }
+    },
+    {
+      "id": "numbers-4",
+      "type": "choose",
+      "prompt": "___ is this shirt?",
+      "options": [
+        {
+          "text": "How much",
+          "why": {
+            "en": "Right: How much is …? asks the price.",
+            "ja": "正解。How much is …? で値段を聞きます。",
+            "ja_en": "Correct. How much is …? asks the price.",
+            "ms": "Betul: How much is …? bertanya harga."
+          }
+        },
+        {
+          "text": "How many",
+          "why": {
+            "en": "\"How many\" asks for a number of things (How many shirts?).",
+            "ja": "\"How many\" は物の数を聞きます（How many shirts?）。",
+            "ja_en": "\"How many\" asks the number of things (How many shirts?).",
+            "ms": "\"How many\" bertanya bilangan benda (How many shirts?)."
+          }
+        },
+        {
+          "text": "What price",
+          "why": {
+            "en": "\"What price is this shirt?\" is not natural. Say \"How much is this shirt?\"",
+            "ja": "\"What price is this shirt?\" は不自然です。\"How much is this shirt?\" と言います。",
+            "ja_en": "\"What price is this shirt?\" is unnatural. You say \"How much is this shirt?\"",
+            "ms": "\"What price is this shirt?\" tidak biasa. Sebut \"How much is this shirt?\""
+          }
+        }
+      ],
+      "rule": {
+        "en": "How much = price or amount. How many = number of things.",
+        "ja": "How much は値段や量、How many は物の数です。",
+        "ja_en": "How much is price or amount; How many is the number of things.",
+        "ms": "How much = harga atau jumlah. How many = bilangan benda."
+      }
+    },
+    {
+      "id": "numbers-5",
+      "type": "choose",
+      "prompt": "My phone number is 012 345 6789. — \"oh one two, ___\"",
+      "options": [
+        {
+          "text": "three four five",
+          "why": {
+            "en": "Right: phone numbers are said digit by digit.",
+            "ja": "正解。電話番号は1けたずつ言います。",
+            "ja_en": "Correct. Phone numbers are said one digit at a time.",
+            "ms": "Betul: nombor telefon disebut satu demi satu digit."
+          }
+        },
+        {
+          "text": "three hundred forty-five",
+          "why": {
+            "en": "Not for phone numbers: say each digit.",
+            "ja": "電話番号ではそう言いません。1けたずつ言います。",
+            "ja_en": "Not for phone numbers. You say each digit.",
+            "ms": "Bukan untuk nombor telefon: sebut setiap digit."
+          }
+        },
+        {
+          "text": "thirty-four five",
+          "why": {
+            "en": "Say each digit on its own: three, four, five.",
+            "ja": "1けたずつ言います：three, four, five。",
+            "ja_en": "You say each digit alone: three, four, five.",
+            "ms": "Sebut setiap digit satu per satu: three, four, five."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Phone numbers, unit numbers and codes: one digit at a time, in groups.",
+        "ja": "電話番号、部屋番号、コードは、1けたずつ区切って言います。",
+        "ja_en": "Phone numbers, room numbers and codes are said one digit at a time, in groups.",
+        "ms": "Nombor telefon, nombor unit dan kod: satu digit demi satu digit, dalam kumpulan."
+      }
+    },
+    {
+      "id": "numbers-6",
+      "type": "build",
+      "target": "Can I pay by card?",
+      "rule": {
+        "en": "pay by card / pay in cash. Questions start with \"Can I …?\"",
+        "ja": "pay by card（カードで払う）／pay in cash（現金で払う）。質問は \"Can I …?\" で始めます。",
+        "ja_en": "pay by card / pay in cash. The question begins with \"Can I …?\"",
+        "ms": "pay by card / pay in cash. Soalan bermula dengan \"Can I …?\""
+      },
+      "distractors": [
+        "with"
+      ]
+    },
+    {
+      "id": "numbers-7",
+      "type": "build",
+      "target": "How much is this bag?",
+      "rule": {
+        "en": "How much + is + the thing?",
+        "ja": "How much + is + 物？",
+        "ja_en": "How much + is + thing?",
+        "ms": "How much + is + benda?"
+      }
+    },
+    {
+      "id": "numbers-8",
+      "type": "say",
+      "text": "Thirteen, thirty. Fourteen, forty. Fifteen, fifty.",
+      "focus": [
+        "Thirteen",
+        "thirty",
+        "Fifteen",
+        "fifty"
+      ],
+      "rule": {
+        "en": "Make the difference big: -TEEN long and strong at the end, -ty short.",
+        "ja": "違いを大きく：-TEEN は後ろを長く強く、-ty は短く。",
+        "ja_en": "Make the difference big: -TEEN long and strong at the end, -ty short.",
+        "ms": "Buat perbezaan yang jelas: -TEEN panjang dan kuat di hujung, -ty pendek."
+      }
+    }
+  ],
+  "talk": {
+    "task": {
+      "en": "Give a delivery driver your phone number and your unit number. Then ask how much the delivery is.",
+      "ja": "配達の人に電話番号と部屋番号を伝えましょう。それから配達料がいくらか聞きます。",
+      "ja_en": "Tell a delivery person your phone number and room number. Then ask how much the delivery costs.",
+      "ms": "Beri pemandu penghantaran nombor telefon dan nombor unit anda. Kemudian tanya berapa caj penghantaran."
+    },
+    "phrases": [
+      "My phone number is …",
+      "My unit is …",
+      "How much is it?",
+      "Can I pay by card?"
+    ],
+    "models": [
+      "My phone number is oh one two, three four five, six seven eight nine. My unit is twelve, three A. How much is it?",
+      "My unit is eight, one two. My phone number is oh one six, two two oh, one one eight eight. How much is the delivery? Can I pay by card?"
+    ]
+  },
+  "next": [
+    {
+      "kind": "episode",
+      "pack": "home-condo",
+      "episode": "guardhouse_parcel"
+    },
+    {
+      "kind": "episode",
+      "pack": "home-condo",
+      "episode": "visitor_parking"
+    },
+    {
+      "kind": "focus",
+      "pack": "sounds",
+      "topic": "th"
+    }
+  ]
+}
