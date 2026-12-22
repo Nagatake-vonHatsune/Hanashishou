@@ -365,7 +365,9 @@ async function flow(browser) {
   await page.getByTestId('game-score').waitFor();
   check(/2/.test(await page.getByTestId('game-score').innerText()), 'both lesson mistakes were redone');
   const after = JSON.parse(await learnerData(page));
-  check(!(after.mistakes ?? []).some((m) => m.focusPack === 'softening-lesson'), 'a clean redo clears the lesson mistakes');
+  // Spaced review: a clean redo takes the lesson mistakes out of Redo until their first check, 2 days later.
+  const left = (after.mistakes ?? []).filter((m) => m.focusPack === 'softening-lesson');
+  check(left.length > 0 && left.every((m) => m.step === 1 && m.due > Date.now() + 86400000), `a clean redo schedules the lesson mistakes for a spaced check (${left.map((m) => m.step).join(', ')})`);
   check(!errors.length, `no page errors (${errors.join(' | ')})`);
   const spoken = await page.evaluate(() => window.__spoken);
   check(!spoken.some((s) => wrongTexts.has(s)), 'no wrong or blunt sentence was read aloud');

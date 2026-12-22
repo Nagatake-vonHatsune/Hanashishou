@@ -14,7 +14,7 @@ import { minigames } from '../minigames/registry';
 import type { MinigameResult } from '../minigames/types';
 import type { Band, MinigameData, PackData, VocabCard } from '../content/types';
 import { phrasePuzzle, phrasesFor } from '../phrases';
-import { clearMistake, mistakesFor } from '../mistakes';
+import { dueMistakesFor, passMistake, upcomingMistakesFor } from '../mistakes';
 import type { SavedPhrase } from '../store';
 import { ExamRedo, FocusRedo, GameRedo, RecallRedo } from './Redo';
 import { cl } from '../i18n';
@@ -191,7 +191,9 @@ function TileRun({ type, packs }: { type: TileGame; packs: PackData[] }) {
 function PersonalTiles() {
   const profile = useProfile();
   const target = profile.settings.targetLang;
-  const mistakes = mistakesFor(target, profile.mistakes).length;
+  // Spaced review: only what is due counts here; cleared concepts waiting for a check later are shown as a line.
+  const mistakes = dueMistakesFor(target, profile.mistakes).length;
+  const later = upcomingMistakesFor(target, profile.mistakes);
   const phrases = phrasesFor(target, profile.phrases).filter((p) => phrasePuzzle(p)).length;
   return (
     <>
@@ -200,6 +202,7 @@ function PersonalTiles() {
         <strong>{t('games.mistakes')}</strong>
         <span class="muted small">{mistakes ? t('games.mistakes.hint') : t('games.mistakes.none')}</span>
         <span class="muted small">{t('games.available', { n: mistakes })}</span>
+        {later.length > 0 && <span class="muted small" data-testid="mistakes-later">🗓️ {t('games.mistakes.later', { n: later.length, days: Math.max(1, Math.ceil((later[0].due! - Date.now()) / 86_400_000)) })}</span>}
       </a>
       <a class={`game-tile personal${phrases ? '' : ' quiet'}`} href={phrases ? href.games('phrases') : href.phrases()} data-testid="game-phrases">
         <span class="game-icon" aria-hidden="true">{ICON.phrases}</span>
@@ -256,7 +259,7 @@ function MistakeRun({ packs }: { packs: PackData[] }) {
   const profile = useProfile();
   const target = profile.settings.targetLang;
   // Each record is one concept; its view asks a different question of that concept (src/screens/Redo.tsx).
-  const [round] = useState(() => mistakesFor(target).filter((m) => m.kind !== 'game' || m.concept || packs.find((p) => p.id === m.packId)?.minigames[m.gameId]).slice(0, PER_ROUND));
+  const [round] = useState(() => dueMistakesFor(target).filter((m) => m.kind !== 'game' || m.concept || packs.find((p) => p.id === m.packId)?.minigames[m.gameId]).slice(0, PER_ROUND));
   const [i, setI] = useState(0);
   const [right, setRight] = useState(0);
   if (!round.length) return <EmptyRound title={`${ICON.mistakes} ${t('games.mistakes')}`} text={t('games.mistakes.none')} />;
@@ -264,7 +267,8 @@ function MistakeRun({ packs }: { packs: PackData[] }) {
   const m = round[Math.min(i, round.length - 1)];
   const next = (clean: boolean) => {
     if (clean) {
-      clearMistake(m.id);
+      // A clean answer schedules the concept's next spaced check (or clears it after the last one).
+      passMistake(m.id);
       setRight(right + 1);
     }
     setI(i + 1);
@@ -275,7 +279,7 @@ function MistakeRun({ packs }: { packs: PackData[] }) {
       {done ? (
         <div class="card game-score" data-testid="game-score">
           <p class="big">{t('games.score', { right, total: round.length })}</p>
-          <p class="muted small">{t('games.mistakes.left', { n: mistakesFor(target, profile.mistakes).length })}</p>
+          <p class="muted small">{t('games.mistakes.left', { n: dueMistakesFor(target, profile.mistakes).length })}</p>
           <a class="btn" href={href.games()}>{t('games.other')}</a>
         </div>
       ) : (

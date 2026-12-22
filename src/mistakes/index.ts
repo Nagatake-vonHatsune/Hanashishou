@@ -5,6 +5,7 @@
 // (fresh sentence, options in a new order); the missed question comes back only when the concept has no other. A right
 // answer on a question of the concept the learner has not missed clears it: in Redo at once, in normal play once the
 // last miss is at least CLEAR_GAP_MS old (so the next item of the same round does not clear it before any review).
+// Cleared, it comes back for spaced checks days later (SPACING_DAYS) before it leaves the list.
 //
 // Records saved before concepts have neither `concept` nor `missed`: conceptOf and missedOf derive what they can from
 // the ids (recall questions at once; Focus items and scene games once their content is loaded, see src/screens/Redo.tsx).
@@ -18,6 +19,30 @@ type New<K extends Mistake['kind']> = Omit<Extract<Mistake, { kind: K }>, 'id' |
 
 /** In normal play, a right answer clears a concept only when its last miss is at least this old. */
 export const CLEAR_GAP_MS = 10 * 60 * 1000;
+
+/**
+ * Spaced review (Sam, 22 Dec 2026: «so what students missed comes back days later»): a concept cleared by a right answer
+ * on a fresh question is not dropped but comes back in Redo my mistakes after these many days, one question each time; a
+ * right answer moves it to the next gap, a miss starts it over, and after the last check it leaves the list. Until a check
+ * is due the record waits out of Redo, and right answers on it do not count.
+ */
+export const SPACING_DAYS = [2, 6, 14];
+const DAY = 86_400_000;
+
+/** True when a record can come up in Redo now: not yet cleared, or its spaced check has come round. */
+export const isDue = (m: Mistake, now = Date.now()) => m.due === undefined || m.due <= now;
+
+/** The record after a right answer: scheduled for its next spaced check, or null when the last check is passed. */
+export function advance(m: Mistake, now = Date.now()): Mistake | null {
+  const step = (m.step ?? 0) + 1;
+  if (step > SPACING_DAYS.length) return null;
+  return { ...m, step, due: now + SPACING_DAYS[step - 1] * DAY };
+}
+
+/** Apply `advance` to the records that match (they are due), dropping those that pass their last check. */
+function advanceWhere(match: (x: Mistake) => boolean, now: number) {
+  update('mistakes', (all) => (all ?? []).flatMap((x) => (match(x) ? (advance(x, now) ?? []) : [x])));
+}
 
 const sameTarget = (m: Mistake, target: TargetLang) => m.target === target;
 
@@ -66,9 +91,16 @@ function put(m: Mistake, questionId: string, legacySame: (x: Mistake) => boolean
 export function rightOnConcept(target: TargetLang, concept: string, questionId: string, opts: { redo?: boolean; repeat?: boolean; now?: number } = {}) {
   const now = opts.now ?? Date.now();
   const clears = (x: Mistake) =>
-    sameTarget(x, target) && conceptOf(x) === concept && (opts.repeat || !missedOf(x).includes(questionId)) && (opts.redo || now - x.at >= CLEAR_GAP_MS);
+    sameTarget(x, target) && conceptOf(x) === concept && isDue(x, now) && (opts.repeat || !missedOf(x).includes(questionId)) && (opts.redo || now - x.at >= CLEAR_GAP_MS);
   if (!(getProfile().mistakes ?? []).some(clears)) return;
-  update('mistakes', (all) => (all ?? []).filter((x) => !clears(x)));
+  advanceWhere(clears, now);
+}
+
+/** A clean answer in Redo on a record found by id: its next spaced check, or gone after the last (no-op if not due). */
+export function passMistake(mistakeId: string, now = Date.now()) {
+  const due = (x: Mistake) => x.id === mistakeId && isDue(x, now);
+  if (!(getProfile().mistakes ?? []).some(due)) return;
+  advanceWhere(due, now);
 }
 
 /** Add a question the learner missed in Redo to a record found by id (its concept may have been derived there). */
@@ -78,7 +110,9 @@ export function missAgain(mistakeId: string, concept: string, questionId: string
     const m = list.find((x) => x.id === mistakeId);
     if (!m) return list;
     const missed = [...new Set([...missedOf(m), questionId])];
-    return [...list.filter((x) => x.id !== mistakeId), { ...m, concept, missed, at: Date.now() }].slice(-MAX_MISTAKES);
+    // A miss starts the spaced checks over.
+    const { step: _step, due: _due, ...rest } = m;
+    return [...list.filter((x) => x.id !== mistakeId), { ...rest, concept, missed, at: Date.now() } as Mistake].slice(-MAX_MISTAKES);
   });
 }
 
@@ -116,8 +150,15 @@ export function clearGame(target: TargetLang, packId: string, gameId: string) {
 
 export const clearMistake = (mistakeId: string) => update('mistakes', (all) => (all ?? []).filter((x) => x.id !== mistakeId));
 
-/** Mistakes for one learnt language, oldest first (so the longest-waiting come up first). */
+/** Mistakes for one learnt language, oldest first (so the longest-waiting come up first), spaced checks not yet due included. */
 export const mistakesFor = (target: TargetLang, all = getProfile().mistakes ?? []) => all.filter((m) => m.target === target);
+/** The ones Redo my mistakes asks now. */
+export const dueMistakesFor = (target: TargetLang, all = getProfile().mistakes ?? [], now = Date.now()) => mistakesFor(target, all).filter((m) => isDue(m, now));
+/** The cleared ones waiting for a spaced check, soonest first. */
+export const upcomingMistakesFor = (target: TargetLang, all = getProfile().mistakes ?? [], now = Date.now()) =>
+  mistakesFor(target, all)
+    .filter((m) => !isDue(m, now))
+    .sort((a, b) => a.due! - b.due!);
 
 // ---------- Focus packs (src/focus): a grammar item, a lesson item or an email gap that did not go perfectly ----------
 

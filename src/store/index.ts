@@ -92,6 +92,9 @@ export interface SavedPhrase {
 interface ConceptFields {
   concept?: string;
   missed?: string[];
+  /** Spaced review (src/mistakes): how many spaced checks are scheduled or passed, and when the next one opens (ms). */
+  step?: number;
+  due?: number;
 }
 export type Mistake = (
   | { id: string; kind: 'recall'; target: TargetLang; packId: string; episodeId: string; sceneId: string; label: string; prompt: string; options: string[]; answer: number; at: number }
