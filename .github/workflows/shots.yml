@@ -2,6 +2,8 @@ name: shots
 on:
   push:
     branches: [claude/roleplay-shots]
+permissions:
+  contents: write
 jobs:
   shots:
     runs-on: ubuntu-latest
@@ -20,5 +22,6 @@ jobs:
       - run: node tests/e2e/roleplay.mjs
         env: { SHOTS_DIR: test-results }
       - if: always()
-        uses: actions/upload-artifact@v4
-        with: { name: shots, path: test-results/, retention-days: 3 }
+        run: |
+          git config user.name shots && git config user.email shots@users.noreply.github.com
+          mkdir -p shots && cp test-results/*.png shots/ && git add -f shots && git commit -qm "Screenshots (temporary)" && git push
