@@ -46,6 +46,7 @@ export interface Settings {
   focusTimer?: { personal: number; class: number }; // free-talk speaking timer per view, in seconds (0 = off)
   focusRecord?: boolean; // Class view: "Record for this learner". Off (absent) by default: class runs save nothing.
   focusHideSupport?: boolean; // Class view: hide the support-language text (key H)
+  aid?: 'full' | 'some' | 'none'; // help level for role-plays and free talk (src/aid): the last one picked
 }
 
 export interface SceneProgress {
