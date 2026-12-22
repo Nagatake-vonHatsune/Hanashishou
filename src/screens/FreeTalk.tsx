@@ -253,7 +253,7 @@ function Arena({ place, partner, cls }: { place: Place; partner: Partner; cls: s
   return (
     <div class={`${cls} arena`} data-testid="arena-talk" data-view={view}>
       {header}
-      <p class="narration small">{txIn(situation.scene, support === 'en' ? 'en' : support)}</p>
+      <div class="narration small"><BilingualText value={tx(situation.scene, support)} /></div>
       <div class="arena-log" role="log" aria-live="polite" aria-label={t('arena.log')}>
         {items.map((x, i) => {
           const latest = i >= items.length - 2;

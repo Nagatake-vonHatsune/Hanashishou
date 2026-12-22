@@ -16,6 +16,9 @@ export interface PromptChoice {
   place: string;
   partner: string;
   situation?: string;
+  /** The partner and situation are the app's own descriptions, where "you" is the learner. The prompt says so, or the
+   *  AI app takes "You are late" to be about the person it is playing. False for a scene in the learner's own words. */
+  notes?: boolean;
   words: string[];
   aid: Aid;
   correct: Correct;
@@ -44,7 +47,7 @@ const LANG: Record<UiLang, Record<'en' | 'ja' | 'ms', string>> = {
 };
 
 type Lines = Record<
-  'intro' | 'scene' | 'you' | 'situation' | 'level' | 'words' | 'rules' | 'short' | 'open' | 'keep' | 'say' | 'help_full' | 'help_some' | 'help_none' | 'each' | 'end' | 'stop' | 'start',
+  'intro' | 'scene' | 'you' | 'situation' | 'notes' | 'who' | 'now' | 'level' | 'words' | 'rules' | 'short' | 'open' | 'keep' | 'say' | 'help_full' | 'help_some' | 'help_none' | 'each' | 'end' | 'stop' | 'used' | 'start',
   string
 >;
 
@@ -54,6 +57,9 @@ const TEXT: Record<UiLang, Lines> = {
     scene: 'Place: {place}',
     you: 'You are: {partner}',
     situation: 'Situation: {situation}',
+    notes: 'Play the person described here. The description was written for me, so "you" in it means me, the learner, not you:',
+    who: '- The person: {partner}',
+    now: '- What is going on: {situation}',
     level: 'My level: about CEFR {cefr}. Speak naturally for that level, and one small step above it now and then.',
     words: 'Words I am learning: {words}. Use some of them where they fit, and give me chances to use them. Do not force them in.',
     rules: 'How to talk:',
@@ -66,7 +72,8 @@ const TEXT: Record<UiLang, Lines> = {
     help_none: '- Do not suggest replies unless I ask.',
     each: '- After each of my turns, first give one short correction or a more natural way to say it (in {support}), then carry on in the role.',
     end: '- Do not correct me during the talk.',
-    stop: 'When I say "finish", step out of the role and tell me in {support}: two things I did well, three lines I could say more naturally with this person and why, and which of my words I used.',
+    stop: 'When I say "finish", step out of the role and tell me in {support}: two things I did well, and three lines I could say more naturally with this person and why.',
+    used: ' Also tell me which of my words I used.',
     start: 'Start now with your first line, in {lang}.',
   },
   ja: {
@@ -74,6 +81,9 @@ const TEXT: Record<UiLang, Lines> = {
     scene: '場所：{place}',
     you: 'あなたの役：{partner}',
     situation: '状況：{situation}',
+    notes: '次に説明する人の役をしてください。説明は私に向けて書かれたものなので、文中の「あなた」は役のあなたではなく、学習者の私のことです：',
+    who: '・その人：{partner}',
+    now: '・状況：{situation}',
     level: '私のレベル：CEFR {cefr}くらい。そのレベルに合わせて自然に話し、ときどき少しだけ上の表現も使ってください。',
     words: '練習中の単語：{words}。合う場面でいくつか使い、私が使う機会も作ってください。無理に入れなくてかまいません。',
     rules: '話し方：',
@@ -86,7 +96,8 @@ const TEXT: Record<UiLang, Lines> = {
     help_none: '・私が頼まない限り、返事の例は出さないでください。',
     each: '・私の発言のたびに、まず短い訂正か、より自然な言い方を一つ（{support}で）伝えてから、役に戻って続けてください。',
     end: '・会話の途中では訂正しないでください。',
-    stop: '私が「finish」と言ったら役を離れ、{support}で次のことを教えてください。よかった点を2つ、この相手ならもっと自然に言える文を3つとその理由、使えた単語。',
+    stop: '私が「finish」と言ったら役を離れ、{support}で次のことを教えてください。よかった点を2つと、この相手ならもっと自然に言える文を3つ（理由も）。',
+    used: '練習中の単語のうち、使えたものも教えてください。',
     start: 'では、{lang}で最初の一言から始めてください。',
   },
   ms: {
@@ -94,6 +105,9 @@ const TEXT: Record<UiLang, Lines> = {
     scene: 'Tempat: {place}',
     you: 'Watak anda: {partner}',
     situation: 'Situasi: {situation}',
+    notes: 'Mainkan watak orang yang diterangkan di sini. Penerangan ini ditulis untuk saya, jadi "anda" di dalamnya bermaksud saya, pelajar, bukan anda:',
+    who: '- Orang itu: {partner}',
+    now: '- Apa yang berlaku: {situation}',
     level: 'Tahap saya: lebih kurang CEFR {cefr}. Bercakaplah secara semula jadi untuk tahap itu, dan sekali-sekala setingkat lebih tinggi.',
     words: 'Perkataan yang sedang saya pelajari: {words}. Gunakan sebahagiannya di tempat yang sesuai dan beri saya peluang menggunakannya. Jangan dipaksa.',
     rules: 'Cara berbual:',
@@ -106,10 +120,15 @@ const TEXT: Record<UiLang, Lines> = {
     help_none: '- Jangan cadangkan jawapan kecuali saya minta.',
     each: '- Selepas setiap giliran saya, beri dahulu satu pembetulan pendek atau cara yang lebih semula jadi (dalam {support}), kemudian sambung dalam watak.',
     end: '- Jangan betulkan saya semasa berbual.',
-    stop: 'Apabila saya berkata "finish", keluar daripada watak dan beritahu saya dalam {support}: dua perkara yang saya buat dengan baik, tiga ayat yang boleh disebut dengan lebih semula jadi kepada orang ini dan sebabnya, serta perkataan saya yang berjaya digunakan.',
+    stop: 'Apabila saya berkata "finish", keluar daripada watak dan beritahu saya dalam {support}: dua perkara yang saya buat dengan baik, dan tiga ayat yang boleh disebut dengan lebih semula jadi kepada orang ini serta sebabnya.',
+    used: ' Beritahu juga perkataan saya yang berjaya digunakan.',
     start: 'Mulakan sekarang dengan ayat pertama anda, dalam {lang}.',
   },
 };
+
+/** A partner's own name, or nothing for one known only by what they do ("Waiter", "Person at your table"). */
+export const ownName = (name: string, role: string): string =>
+  name.split(' ').every((w) => /^[A-Z]/.test(w)) && !role.toLowerCase().includes(name.toLowerCase()) ? name : '';
 
 /** The whole prompt, in the interface language so the learner can read what they are about to share. */
 export function buildPrompt(c: PromptChoice, ui: UiLang): string {
@@ -128,15 +147,16 @@ export function buildPrompt(c: PromptChoice, ui: UiLang): string {
     f(s.intro),
     '',
     ...(vars.place ? [f(s.scene)] : []),
-    ...(vars.partner ? [f(s.you)] : []),
-    ...(vars.situation ? [f(s.situation)] : []),
+    ...(c.notes ? [f(s.notes)] : []),
+    ...(vars.partner ? [f(c.notes ? s.who : s.you)] : []),
+    ...(vars.situation ? [f(c.notes ? s.now : s.situation)] : []),
     f(s.level),
     ...(c.words.length ? [f(s.words)] : []),
     '',
     f(s.rules),
     ...[s.short, s.open, s.keep, s.say, s[`help_${c.aid}`], s[c.correct]].map(f),
     '',
-    f(s.stop),
+    f(s.stop) + (c.words.length ? s.used : ''),
     '',
     f(s.start),
   ].join('\n');

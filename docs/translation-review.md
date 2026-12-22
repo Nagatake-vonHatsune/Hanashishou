@@ -1245,7 +1245,7 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `arena.do.bye` | Wrap up the talk | 会話を終える |  | Tamatkan perbualan |
 | `arena.another` | Another way to say it | 別の言い方 |  | Cara lain menyebutnya |
 | `arena.type` | Or use your own words | 自分の言葉で入力 |  | Atau guna kata-kata sendiri |
-| `arena.type.hint` | Type, or use your keyboard's microphone | 入力、またはキーボードのマイクで |  | Taip, atau guna mikrofon papan kekunci |
+| `arena.type.hint` | Type or dictate here | 入力か音声入力で |  | Taip atau sebut di sini |
 | `arena.send` | Send | 送る |  | Hantar |
 | `arena.tools` | Other things you can do | ほかにできること |  | Perkara lain yang boleh dibuat |
 | `arena.tool.ask` | Ask back | 質問する |  | Tanya balik |
