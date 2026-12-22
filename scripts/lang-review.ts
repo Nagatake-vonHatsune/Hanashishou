@@ -143,6 +143,28 @@ if (fs.existsSync(primerJa)) {
   }
 }
 
+// ---------- Free talk arena: partner lines, ideas and notes inline as { en, ja, ja_en, ms } ----------
+const talkRoot = path.join(C, 'freetalk');
+for (const lang of fs.existsSync(talkRoot) ? fs.readdirSync(talkRoot).sort() : []) {
+  type T3 = { en?: string; ja?: string; ja_en?: string; ms?: string };
+  const walk = (v: unknown, key: string, out: [string, T3][]) => {
+    if (Array.isArray(v)) v.forEach((x, i) => walk(x, x && typeof x === 'object' && 'id' in x ? key : `${key}[${i + 1}]`, out));
+    else if (v && typeof v === 'object') {
+      const o = v as Record<string, unknown>;
+      if (typeof o.ja === 'string' || typeof o.ms === 'string') out.push([key, o as T3]);
+      else for (const [k, x] of Object.entries(o)) walk(x, typeof o.id === 'string' ? `${key ? `${key}.` : ''}${o.id}.${k}` : key ? `${key}.${k}` : k, out);
+    }
+  };
+  md += `# Free talk arena (${lang})\n\ncontent/freetalk/${lang}/. The partner's lines and the ideas are translations of the English; explanations carry a JA → EN back-translation (stored inline as \`ja_en\`). Drafts for native review.\n\n`;
+  for (const f of fs.readdirSync(path.join(talkRoot, lang)).filter((x) => x.endsWith('.json')).sort()) {
+    const rows: [string, T3][] = [];
+    walk(JSON.parse(fs.readFileSync(path.join(talkRoot, lang, f), 'utf8')), '', rows);
+    md += `## free talk (${lang}): ${f.replace('.json', '')}\n\n| Key | English | 日本語 | JA → EN | Bahasa Melayu |\n|---|---|---|---|---|\n`;
+    for (const [k, t] of rows) md += `| \`${k}\` | ${cell(t.en)} | ${cell(t.ja)} | ${cell(t.ja_en)} | ${cell(t.ms)} |\n`;
+    md += '\n';
+  }
+}
+
 // ---------- Japanese and Malay as the learnt language ----------
 // Story text in these versions is written in the learnt language (content/packs/<pack>/targets/<lang>/story/*.ink)
 // and needs a native-speaker read-through; the tables below cover the explanation strings and the model sentences.

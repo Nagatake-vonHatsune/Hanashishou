@@ -24,6 +24,7 @@ import { buildExam } from './exam-content';
 import { checkVisuals } from './visuals-check';
 import { buildPrimer } from './primer-content';
 import { buildKana } from './kana-content';
+import { buildFreeTalk } from './freetalk-content';
 import { HIGH_KINDS, LOW_KINDS } from '../src/replies/traps';
 import { buildPaper } from './paper-content';
 import { KNOWN_TAGS, TONES, parseGame, parseNote, parseTag, type Tag } from '../src/engine/tags';
@@ -538,6 +539,8 @@ const exam = buildExam({ src: SRC, out: OUT, err, warn });
 const primer = buildPrimer({ src: SRC, out: OUT, supportLangs: languages.filter((l) => l !== BASE_LANG), err, warn });
 const kana = buildKana({ src: SRC, out: OUT, err });
 
+// The free talk arena: places, partners and their topics (English learners first; the format takes any language).
+const freetalk = buildFreeTalk({ src: SRC, out: OUT, languages, err, warn });
 // Episodes on paper for the class booklets (English episodes; src/classlesson/paper.ts).
 const paper = buildPaper({ src: SRC, out: OUT, err });
 
@@ -555,4 +558,4 @@ const summary = TARGETS.map((t) => {
   const eps = packs.reduce((n, p) => n + p.chapters.reduce((m, c) => m + c.episodes.length, 0), 0);
   return `${t}: ${eps} episode(s)`;
 }).join(', ');
-console.log(`Content built: ${summary}; ${vocabTotal} vocabulary card(s) in total; ${focus.packs} Focus pack(s) with ${focus.units} item(s) and ${focus.lessons} lesson(s); ${exam.sets} exam set(s) with ${exam.questions} question(s); ${primer.chapters} primer chapter(s) with ${primer.tasks} task(s); ${kana.sets} kana and kanji set(s); ${paper.episodes} episode script(s) on paper; ${visuals.ready} of ${visuals.total} scene picture(s) ready; support languages: ${languages.join(', ')}.`);
+console.log(`Content built: ${summary}; ${vocabTotal} vocabulary card(s) in total; ${focus.packs} Focus pack(s) with ${focus.units} item(s) and ${focus.lessons} lesson(s); ${exam.sets} exam set(s) with ${exam.questions} question(s); ${primer.chapters} primer chapter(s) with ${primer.tasks} task(s); ${kana.sets} kana and kanji set(s); ${freetalk.places} free talk place(s) with ${freetalk.partners} partner(s) and ${freetalk.lines} idea(s); ${paper.episodes} episode script(s) on paper; ${visuals.ready} of ${visuals.total} scene picture(s) ready; support languages: ${languages.join(', ')}.`);
