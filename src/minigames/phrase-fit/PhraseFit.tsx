@@ -1,10 +1,10 @@
 // Phrase Fit (SPEC 8): fit phrase chunks together to complete a longer sentence
 // (for example opener + request + reason + softener). Each slot is labelled with the chunk's job.
 
-import { useMemo } from 'preact/hooks';
+import { useMemo, useState } from 'preact/hooks';
 import { t } from '../../i18n';
 import { BilingualText } from '../../nodes/BilingualText';
-import { builderScore, shuffle } from '../sentence-builder/logic';
+import { builderScore, shuffle, tileSalt } from '../sentence-builder/logic';
 import { joinTiles } from '../../i18n/text';
 import type { MinigameModule, MinigameProps } from '../types';
 import { check, CHECKS_BEFORE_REVEAL, place, remove, reveal, useBuilder } from '../sentence-builder/useBuilder';
@@ -14,9 +14,10 @@ function PhraseFit({ data, hint, onDone, say }: MinigameProps<PhraseFitData>) {
   const target = data.chunks;
   const texts = target.map((c) => c.text);
   const sentence = joinTiles(texts);
+  const [salt] = useState(tileSalt); // a new chunk order each time the game is shown
   const tiles = useMemo(
-    () => shuffle([...texts, ...(data.distractors ?? [])].map((text, id) => ({ id, text })), sentence.length * 31),
-    [sentence],
+    () => shuffle([...texts, ...(data.distractors ?? [])].map((text, id) => ({ id, text })), sentence.length * 31 + salt),
+    [sentence, salt],
   );
   const [s, setS] = useBuilder(target.length);
   const textOf = (id: number) => tiles.find((x) => x.id === id)!.text;

@@ -257,7 +257,7 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `games.phrases.none` | Save lines with ☆ during a conversation to practise them here. | 会話中に☆で行を保存すると、ここで練習できます。 | Save lines with ☆ during a conversation to practise here. | Simpan ayat dengan ☆ semasa perbualan untuk berlatih di sini. |
 | `games.phrases.build` | Put the words in order. | 言葉を正しい順番に並べましょう。 | Put the words in order. | Susun perkataan mengikut urutan. |
 | `games.mistakes` | Redo my mistakes | まちがえた問題 | Questions I got wrong | Ulang kesilapan saya |
-| `games.mistakes.hint` | Try again the notes you missed and the games you slipped on. | まちがえたメモの問題や、ミスしたゲームにもう一度挑戦します。 | Try again the note questions you missed and the games you slipped on. | Cuba semula soalan nota yang salah dan permainan yang tersilap. |
+| `games.mistakes.hint` | Missed points come back as new questions, so you learn the idea, not the answer. | 間違えたポイントが別の問題になって戻ってきます。答えではなく、考え方が身につきます。 | The points you got wrong come back as different questions. Not the answers but the way of thinking will stick. | Perkara yang tersilap datang semula sebagai soalan baharu, jadi anda belajar ideanya, bukan jawapannya. |
 | `games.mistakes.none` | No mistakes waiting. Well done! | やり直す問題はありません。よくできました！ | No questions to redo. Well done! | Tiada kesilapan menunggu. Syabas! |
 | `games.mistakes.left` | {n} left to redo | 残り{n}問 | {n} left | {n} lagi untuk diulang |
 | `games.next` | Next | 次へ | Next | Seterusnya |
@@ -876,6 +876,8 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `focus.talk.next` | Next card | 次のカード | Next card | Kad seterusnya |
 | `focus.redo.open` | Open the email | メールを開く | Open the email | Buka e-mel |
 | `focus.redo.gone` | This item is no longer in the pack. | この問題はもうパックにありません。 | This question is no longer in the pack. | Item ini tiada lagi dalam pek. |
+| `redo.fresh` | Same point, a new question | 同じポイントの別の問題 | A different question on the same point | Perkara yang sama, soalan baharu |
+| `redo.repeat` | No other question on this point yet: the same one, in a new order | このポイントの問題はまだほかにありません。同じ問題を順番を変えて出します | There are no other questions on this point yet. The same question is given with the order changed | Belum ada soalan lain untuk perkara ini: soalan yang sama, dengan susunan baharu |
 | `focus.class.record` | Record for this learner | この学習者として記録する | Record as this learner | Rekod untuk pelajar ini |
 | `focus.class.record.on` | on | オン | On | hidup |
 | `focus.class.record.off` | off | オフ | Off | mati |
