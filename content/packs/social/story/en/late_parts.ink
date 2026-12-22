@@ -6,12 +6,12 @@ VAR rel_inventor = 0
 
 === lp1_the_call ===
 Your friend the inventor's workshop. Two hundred tiny motors for her drones were due on Monday. It's Wednesday. She is welding something and can't stop, so she hands you the phone to call the supplier. #vocab: supplier
-Inventor: Order number JX-42! Be nice, but get a date. A real date! #note: order_no=JX-42
+Inventor: Order number MT-42! Be nice, but get a date. A real date! #note: order_no=MT-42
 Mr Kumar: Kumar Parts, good morning.
-* {band <= 2} [Hello. Our order JX-42 is late. It was for Monday. #tone: neutral #lvl: 1 #ladder: chase_order #speak]
-* {band <= 3} [Good morning. I'm calling about order JX-42. It was due on Monday, but it hasn't come yet. #tone: warm #lvl: 2 #ladder: chase_order #speak]
-* {band >= 3} [Good morning. I'm calling about order JX-42. It was due on Monday, and we haven't received it yet. Could you check on it? #tone: warm #lvl: 3 #ladder: chase_order #speak]
-* {band == 4} [Good morning. I'm just calling to follow up on order JX-42, which was due on Monday. We haven't received it yet, so I was hoping you could look into it. #tone: warm #lvl: 4 #ladder: chase_order #speak]
+* {band <= 2} [Hello. Our order MT-42 is late. It was for Monday. #tone: neutral #lvl: 1 #ladder: chase_order #speak]
+* {band <= 3} [Good morning. I'm calling about order MT-42. It was due on Monday, but it hasn't come yet. #tone: warm #lvl: 2 #ladder: chase_order #speak]
+* {band >= 3} [Good morning. I'm calling about order MT-42. It was due on Monday, and we haven't received it yet. Could you check on it? #tone: warm #lvl: 3 #ladder: chase_order #speak]
+* {band == 4} [Good morning. I'm just calling to follow up on order MT-42, which was due on Monday. We haven't received it yet, so I was hoping you could look into it. #tone: warm #lvl: 4 #ladder: chase_order #speak]
 * [Where is our order? #tone: blunt #lvl: 1]
   Mr Kumar: Which order? We have many customers, ah. #explain: chase_politely
 -
@@ -19,7 +19,7 @@ Mr Kumar: Kumar Parts, good morning.
 
 = date_loop
 {stopping:
-- Mr Kumar: Ah, JX-42. Sorry, the shipment from the factory was late. Maybe next week. #loop: date #stretch #explain: firm_date
+- Mr Kumar: Ah, MT-42. Sorry, the shipment from the factory was late. Maybe next week. #loop: date #stretch #explain: firm_date
 - Mr Kumar: Next week, should be. #loop: date #stretch
 - Mr Kumar: Hard to say, ah. #loop: date #stretch
 }
