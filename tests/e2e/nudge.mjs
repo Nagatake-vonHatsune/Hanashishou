@@ -83,6 +83,16 @@ const open = async (hash) => {
   await page.evaluate(() => (location.hash = '#/'));
   await page.evaluate((h) => (location.hash = h), hash);
 };
+/** Past the introduction of a lesson, to its first exercise. */
+async function toExercise() {
+  for (let i = 0; i < 200; i++) {
+    if (await vis(page.getByTestId('action-line').first())) return;
+    const on = page.locator('[data-testid=lesson-start], [data-testid=lesson-next]').first();
+    if (await vis(on)) await on.click();
+    await page.waitForTimeout(50);
+  }
+  throw new Error(`no action line on ${await page.evaluate(() => location.hash)}`);
+}
 /** Play on until `done` is on the screen: answers the opener, then Continue. */
 async function playTo(done) {
   for (let i = 0; i < 80; i++) {
@@ -117,24 +127,23 @@ const state = () =>
     };
   });
 
-// Each exercise: the route, then what to press to start it.
 const EXERCISES = [
-  ['#/focus/tenses?mode=2', null],
-  ['#/focus/sounds?mode=2', null],
-  ['#/focus/lesson/tenses-lesson', null],
-  ['#/exam/5?mode=practice', null],
-  ['#/exam/7?mode=practice', null],
-  ['#/exam/mixed-20', null],
-  ['#/warmup', null],
-  ['#/primer/hello', null],
+  '#/focus/tenses?mode=2',
+  '#/focus/sounds?mode=2',
+  '#/focus/lesson/tenses-lesson',
+  '#/exam/5?mode=practice',
+  '#/exam/7?mode=practice',
+  '#/exam/mixed-20',
+  '#/warmup',
+  '#/primer/hello',
 ];
 
 try {
   for (const uiLang of ['en', 'ja', 'ms']) {
     await learner({ uiLang });
-    for (const [hash] of EXERCISES) {
+    for (const hash of EXERCISES) {
       await open(hash);
-      await page.getByTestId('action-line').first().waitFor({ timeout: 10000 });
+      await toExercise();
       const o = await page.evaluate(() => {
         const l = document.querySelector('[data-action]');
         const opts = document.querySelector('.quiz-options, .focus-tokens, .sb-tiles, .lesson-lines');
@@ -206,7 +215,7 @@ try {
   await wait(page, 300);
   check(!(await tip(page)), 'and it stays away');
   await open('#/focus/lesson/tenses-lesson');
-  await page.getByTestId('action-line').waitFor();
+  await toExercise();
   await shot(page, 'lesson-line');
   await wait(page, 330);
   check(await tip(page), 'ten minutes after ✕ tips may come again');

@@ -14,7 +14,7 @@ const open = (root: ParentNode, sel: string) => all(root, sel).filter((x) => x.q
 const pressText = (b: HTMLElement) => t('nudge.next', { btn: bare(b.textContent ?? '') });
 
 /** The buttons that go on once something is answered. */
-const NEXT = ['.quiz-feedback .btn.primary', '.game-done .btn.primary', '[data-testid=redo-next]', '[data-testid=reply-next]', '[data-testid=quiz-next]', '[data-testid=focus-next]', '[data-testid=lesson-next]', '[data-testid=email-write]', '[data-testid=focus-next-unit]'].map((s) => `${s}:not(:disabled)`).join(', ');
+const NEXT = ['.quiz-feedback .btn.primary', '.game-done .btn.primary', '[data-testid=redo-next]', '[data-testid=reply-next]', '[data-testid=quiz-next]', '[data-testid=focus-next]', '[data-testid=lesson-start]', '[data-testid=lesson-next]', '[data-testid=email-write]', '[data-testid=focus-next-unit]'].map((s) => `${s}:not(:disabled)`).join(', ');
 
 /** Tiles to place, then Check: the bank while words are left out, Check once it can be pressed. */
 function tilesStep(root: ParentNode, chars: number): NudgeStep | null {
