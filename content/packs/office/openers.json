@@ -144,26 +144,26 @@
       { "q": "What is the second thing on the agenda?", "options": ["Testing", "The app's launch date", "A team lunch"] }
     ]
   },
-  "azula_coffee": {
+  "chair_coffee": {
     "kind": "scene",
-    "easy": "Most people only see the chairperson, Ms Azula, at big events. Today you are in the office pantry. You want a coffee.",
-    "text": "Most staff only ever see the chairperson, Ms Azula, at big company events. This afternoon you need a coffee, so you walk to the office pantry.",
-    "check": { "q": "Where do most staff usually see Ms Azula?", "options": ["At big company events", "In the pantry", "In team meetings"] },
+    "easy": "Most people only see the chairperson at big events. Today you are in the office pantry. You want a coffee.",
+    "text": "Most staff only ever see the company chairperson at big company events. This afternoon you need a coffee, so you walk to the office pantry.",
+    "check": { "q": "Where do most staff usually see the chairperson?", "options": ["At big company events", "In the pantry", "In team meetings"] },
     "alts": [
-      { "q": "What is Ms Azula's job?", "options": ["Chairperson", "Receptionist", "Team lead"] },
+      { "q": "What is her job?", "options": ["Chairperson", "Receptionist", "Team lead"] },
       { "q": "What do you want?", "options": ["A coffee", "Some lunch", "A cup of tea"] }
     ]
   },
-  "azula_town_hall": {
+  "town_hall": {
     "kind": "announcement",
     "from": "Office of the Chairperson",
     "title": "Yearly town hall",
-    "easy": "The yearly town hall is this week in the main hall. Ms Azula will speak. You can ask questions at the end.",
-    "text": "This year's town hall takes place this week in the main hall. The chairperson, Ms Azula, will share the company's plans for next year. There will be time for questions at the end.",
+    "easy": "The yearly town hall is this week in the main hall. The chairperson will speak. You can ask questions at the end.",
+    "text": "This year's town hall takes place this week in the main hall. The chairperson will share the company's plans for next year. There will be time for questions at the end.",
     "check": { "q": "When can staff ask questions?", "options": ["At the end", "Before the speech", "By email only"] },
     "alts": [
       { "q": "Where is the town hall?", "options": ["In the main hall", "In the pantry", "Online, by video call"] },
-      { "q": "Who will speak at the town hall?", "options": ["Ms Azula", "Mr Lim", "Someone from HR"] }
+      { "q": "Who will speak at the town hall?", "options": ["The chairperson", "Mr Lim", "Someone from HR"] }
     ]
   }
 }

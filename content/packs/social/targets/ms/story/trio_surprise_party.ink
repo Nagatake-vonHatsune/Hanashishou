@@ -53,7 +53,7 @@ Kedai kek: Baik. Boleh ambil hari Sabtu mulai pukul 1 tengah hari. Nama apa yang
 - Kedai kek: Maaf, Mina? Nira? #loop: name #stretch #explain: spell_names
 - Kedai kek: Maaf, talian tak jelas. Macam mana ejaannya? #loop: name #stretch
 }
-* [Mira! MIKU! #tone: blunt #lvl: 1]
+* [Mira! MIRA! #tone: blunt #lvl: 1]
   Kedai kek: Mi... Mila? #explain: spell_names
   -> name_loop
 * [Itu nama. #tone: neutral #lvl: 1]
@@ -65,7 +65,7 @@ Kedai kek: Baik. Boleh ambil hari Sabtu mulai pukul 1 tengah hari. Nama apa yang
   -> spelled
 + {band >= 2} [Mira: M macam mata, I macam ikan, R macam rumah, A macam ayam. Tulis "Selamat Hari Jadi Mira", ya. #tone: warm #lvl: 3 #ladder: spell_name #speak]
   -> spelled
-+ {band >= 3} [Baik, namanya Mira, dieja M-I-R-A: M macam mata, I macam ikan, R macam rumah, A macam ayam. Bolehkah ditulis "Selamat Hari Jadi Mira" dalam warna hijau kebiruan, jika boleh? #tone: warm #lvl: 4 #ladder: spell_name #speak #vocab: dieja]
++ {band >= 3} [Baik, namanya Mira, dieja M-I-R-A: M macam mata, I macam ikan, R macam rumah, A macam ayam. Bolehkah ditulis "Selamat Hari Jadi Mira" dalam warna emas, jika boleh? #tone: warm #lvl: 4 #ladder: spell_name #speak #vocab: dieja]
   -> spelled
 
 = spelled
@@ -86,6 +86,6 @@ Puan Tan hantar mesej: "Pukul berapa boleh ambil kek? Masa tepat." #recall: pick
 
 = confirm
 Sahkan pesanan dengan kedai kek. Bina ayat perkataan demi perkataan. #game: sentence_builder:cake_confirm_front
-{rel_family >= 1: Hari Sabtu, Mira masuk tepat pukul 3.00. Konfeti. Belon. "Selamat Hari Jadi Mira" berwarna hijau kebiruan. Dia nangis, kemudian nyanyi.|Hari Sabtu tiba. Kek itu sempurna. Mira sangat terkejut.}
+{rel_family >= 1: Hari Sabtu, Mira masuk tepat pukul 3.00. Konfeti. Belon. "Selamat Hari Jadi Mira" berwarna emas. Dia nangis, kemudian nyanyi.|Hari Sabtu tiba. Kek itu sempurna. Mira sangat terkejut.}
 Anda eja nama itu huruf demi huruf, dengan perkataan untuk huruf yang susah. #pattern: clarification #framework: spell_it_out
 -> DONE

@@ -158,7 +158,7 @@ Not in the ledger (band 1): «ayat», «baharu», «barisan», «bina», «bisne
 
 Only at band 2: «adil» (not in ledger), «begitu» (not in ledger), «pindahkan» (not in ledger), «sanggup» (not in ledger)
 
-Skipped as names or letters: jinx, pinang, rm, terminal
+Skipped as names or letters: pinang, rm, terminal
 
 ## wrong_order (daily-life) · plan chapter 16 (16, optional)
 

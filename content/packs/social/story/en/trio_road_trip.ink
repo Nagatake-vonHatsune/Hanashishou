@@ -36,7 +36,7 @@ Ms Tan: We leave at 7am sharp, two stops maximum, and nobody touches the radio.
 ~ rel_family += 1
 Ms Tan: Two stops. Acceptable.
 Jess: The durian statue counts as one!
-Mira: Yay! Miku's greatest hits, all the way there! 🎶
+Mira: Yay! My karaoke playlist, all the way there! 🎶
 You summed up what each person wanted, proposed one plan, and checked everyone agreed. #pattern: negotiation #framework: summarise_propose_check
 -> DONE
 

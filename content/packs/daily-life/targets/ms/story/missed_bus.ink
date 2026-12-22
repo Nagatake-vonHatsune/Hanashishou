@@ -43,7 +43,7 @@ Anda terangkan dalam satu ayat, tak lawan peraturan, dan minta apa yang dia bole
 -> DONE
 
 === mb2_the_platform ===
-Anda bayar RM10. Lelaki di sebelah anda dalam barisan sedang baca majalah bisnes. Di kulit depan ada pengasas syarikat permulaan, Jinx, dengan lengan robot.
+Anda bayar RM10. Lelaki di sebelah anda dalam barisan sedang baca majalah bisnes. Di kulit depan ada seorang pengasas syarikat permulaan yang muda, dengan lengan robot.
 -> time_check
 
 = time_check
