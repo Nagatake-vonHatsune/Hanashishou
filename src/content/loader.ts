@@ -2,7 +2,7 @@
 // Packs and their strings are per target language (the language being learnt): /content/<target>/...
 
 import { currentTarget } from '../store';
-import type { BuyTimePhrase, CheckBank, ContentIndex, PackData, Strings } from './types';
+import type { BuyTimePhrase, CheckBank, ContentIndex, Furigana, PackData, Strings } from './types';
 
 const base = import.meta.env.BASE_URL + 'content/';
 const cache = new Map<string, Promise<unknown>>();
@@ -34,6 +34,8 @@ export const loadBuyTime = (target: string = currentTarget()) => fetchJson<{ phr
 /** Role-plays of a pack (src/roleplay): the scene's situation again, spoken. Empty when the pack has none. */
 export const loadRolePlays = (packId: string, target: string = currentTarget()) =>
   fetchJson<import('../roleplay').RolePlayPack>(`${target}/roleplays/${encodeURIComponent(packId)}.json`).catch(() => ({}) as import('../roleplay').RolePlayPack);
+/** Small kana for the Japanese shown outside the scenes (src/app/readings.tsx). Without them the kanji are simply plain. */
+export const loadReadings = () => fetchJson<Furigana>('ja/furigana.json').catch(() => ({}) as Furigana);
 
 // Focus packs: public/content/focus/index.json and focus/<pack>.json for English learners, focus/<lang>/... for the others.
 /** Each learnt language has its own Focus: English at focus/, Malay and Japanese at focus/<lang>/. */
