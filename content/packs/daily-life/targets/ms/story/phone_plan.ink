@@ -9,7 +9,7 @@ Kedai Telefon: Hai! Cari pelan baharu?
 * {band <= 2} [Ya. Saya perlu banyak data. Bajet saya RM50. #tone: neutral #lvl: 1 #ladder: state_needs #speak]
 * {band <= 3} [Ya. Saya selalu tonton video dalam tren, jadi saya perlu banyak data. Bajet saya lebih kurang RM50. #tone: warm #lvl: 2 #ladder: state_needs #speak]
 * {band >= 3} [Ya. Saya banyak menstrim video semasa berulang-alik, jadi data paling penting. Sebaik-baiknya bawah RM50 sebulan. #tone: warm #lvl: 3 #ladder: state_needs #speak #vocab: berulang-alik]
-* {band == 4} [Ya, saya sedang mencari pelan prabayar dengan data yang banyak, kerana saya kerap menstrim video semasa berulang-alik. Sebaik-baiknya tidak melebihi RM50 sebulan. #tone: warm #lvl: 4 #ladder: state_needs #speak]
+* {band == 4} [Ya, prabayar. Data kena banyak, sebab dalam LRT saya tengok video saja. Bawah RM50 ada? #tone: warm #lvl: 4 #ladder: state_needs #speak]
 * [Yang murah. #tone: blunt #lvl: 1]
   Kedai Telefon: Murah... untuk panggilan atau data? #explain: say_your_needs
 -
@@ -47,7 +47,7 @@ Kedai Telefon: Hai lagi! Semua okey?
 * {band <= 2} [Data saya tak jalan. Tapi saya ada 35GB lagi. Tengok. #tone: neutral #lvl: 1 #ladder: report_data #speak]
 * {band <= 3} [Data saya tak jalan pagi tadi, tapi saya masih ada 35GB. Ini tangkap layar. #tone: warm #lvl: 2 #ladder: report_data #speak #vocab: tangkap layar]
 * {band >= 3} [Data saya berhenti berfungsi pagi tadi, walaupun aplikasi menunjukkan 35GB lagi. Ini tangkap layarnya. Boleh tolong semak? #tone: warm #lvl: 3 #ladder: report_data #speak]
-* {band == 4} [Data saya terputus pagi tadi, walaupun aplikasi menunjukkan baki 35GB; ini tangkap layarnya. Bolehkah anda menyiasat masalah ini? #tone: warm #lvl: 4 #ladder: report_data #speak]
+* {band == 4} [Data saya mati dari pagi tadi, padahal baki 35GB lagi. Tengok ni. Kenapa ya? #tone: warm #lvl: 4 #ladder: report_data #speak]
 * [Pelan awak rosak. #tone: blunt #lvl: 1]
   Kedai Telefon: Rosak macam mana? Boleh tunjuk? #explain: problem_with_proof
 -

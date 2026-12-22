@@ -4,7 +4,7 @@ import { afterEach, describe, expect, it } from 'vitest';
 import fs from 'node:fs';
 import path from 'node:path';
 import type { VNode } from 'preact';
-import { JA_RUN, setReadings, showFurigana, withReadings } from '../../src/app/readings';
+import { addSceneReadings, JA_RUN, setReadings, showFurigana, withReadings } from '../../src/app/readings';
 import type { Furigana } from '../../src/content/types';
 import { HAN, JA_RUN as JA_RUN_SCRIPT, jaTexts } from '../../scripts/ja-texts.mjs';
 
@@ -49,6 +49,11 @@ describe('readings outside the scenes', () => {
     }
   });
 
+  it('leaves no kanji without a reading', () => {
+    const bare = Object.entries(map).filter(([text, spans]) => [...text.matchAll(/\p{Script=Han}/gu)].some((m) => !spans.some(([s, e]) => m.index >= s && m.index < e)));
+    expect(bare.map(([text]) => text).slice(0, 20), 'fix OVERRIDES in scripts/furigana.mjs').toEqual([]);
+  });
+
   it('reads dates and counters by their number', () => {
     const all = Object.entries(map).flatMap(([text, spans]) => spans.map(([s, e, r]) => ({ text, word: text.slice(s, e), before: text.slice(0, s), r })));
     for (const x of all) {
@@ -77,12 +82,21 @@ describe('drawing the readings', () => {
     expect(shown(withReadings('Use 会議 for a meeting, not 「会議」 twice.', demo))).toBe('Use 会議[かいぎ] for a meeting, not 「会議[かいぎ]」 twice.');
   });
 
+  it('knows the lines of the scenes that are loaded, for the Phrasebook', () => {
+    expect(withReadings('場面の文', demo)).toBe('場面の文');
+    addSceneReadings({ 場面の文: [[0, 2, 'ばめん'], [3, 4, 'ぶん']] });
+    expect(shown(withReadings('場面の文', demo))).toBe('場面[ばめん]の文[ぶん]');
+    expect(withReadings('場面の文', null)).toBe('場面の文');
+  });
+
   it('works on ordinary elements while it is on, and only then', () => {
     expect(shown(<p>会議</p>)).toBe('会議');
     setReadings(demo);
     expect(shown(<p>会議</p>)).toBe('会議[かいぎ]');
     expect(shown(<p>「{'会議'}」</p>)).toBe('「会議[かいぎ]」');
     expect(shown(<>{['会議', ' / ', '会議']}</>)).toBe('会議[かいぎ] / 会議[かいぎ]');
+    // one piece in a button, whose children are laid out in a row
+    expect((<button>明日、会議です。</button>).props.children).toMatchObject({ type: 'kana-text' });
     expect(shown(<option>会議</option>)).toBe('会議');
     expect(shown(<p>{withReadings('会議')}</p>)).toBe('会議[かいぎ]');
     expect((<p title="会議">x</p>).props.title).toBe('会議');

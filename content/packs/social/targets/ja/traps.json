@@ -1,0 +1,250 @@
+{
+  "counter_offer": [
+    {"text": "すみません、日曜日はだめでした。土曜日はいいです。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "Sunday is still to come: だめです.", "ms": "Ahad belum tiba: だめです."}},
+    {"text": "おお、いいね！日曜か…行けたら行くね！", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "行けたら行く means no, but on a mountain trail someone may still wait. Say Sunday's no and offer Saturday.", "ms": "行けたら行く bermaksud tidak, tetapi mungkin ada yang menunggu. Katakan Ahad tidak boleh dan tawarkan Sabtu."}}
+  ],
+  "suggest_time": [
+    {"text": "夜の7時半はどうですか。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "It would be dark! For the morning, say 朝の7時半.", "ms": "Gelap nanti! Untuk pagi, sebut 朝の7時半."}},
+    {"text": "何時でもいいよ！みんなに合わせる！", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "合わせる is considerate once. When everyone says it, nobody knows when to come. Say a time.", "ms": "合わせる bertimbang rasa sekali. Jika semua kata begitu, tiada siapa tahu masanya. Sebut waktu."}}
+  ],
+  "sorry_late": [
+    {"text": "すみません、遅れました。あと10分ぐらいです。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "You're not there yet: 遅れます.", "ms": "Anda belum sampai: 遅れます."}},
+    {"text": "ごめん、電車が止まっちゃって、いつ動くか全然わからない！また連絡する！", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "また連絡する leaves four people standing at the gate. Give a time, and let them start without you.", "ms": "また連絡する membiarkan empat orang menunggu. Beri masa, dan benarkan mereka mula dahulu."}}
+  ],
+  "offer_help_now": [
+    {"text": "私も一緒に探しました。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "You're offering to do it now: 探します.", "ms": "Anda menawarkan bantuan sekarang: 探します."}},
+    {"text": "だから、スマホで撮っておいてって言ったじゃないですか。", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "You did say so, and it helps nobody. With twenty minutes to go, she needs hands, not だから.", "ms": "Memang anda pernah cakap, tetapi tidak membantu. Dengan dua puluh minit lagi, dia perlukan bantuan, bukan だから."}}
+  ],
+  "give_opinion": [
+    {"text": "速い曲がいいです。みんな踊りますできますから。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Can dance\" is 踊れます: みんな踊れますから.", "ms": "\"Boleh menari\" ialah 踊れます: みんな踊れますから."}},
+    {"text": "速い曲一択でしょう！最後の最後にバラードなんて、お客さん、寝ちゃいますよ。", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "一択 and なんて throw away half of her songs. She wanted your view; say what you'd do, and why.", "ms": "一択 dan なんて membuang separuh lagunya. Dia mahu pendapat anda; katakan apa yang anda akan buat, dan sebabnya."}}
+  ],
+  "compliment_show": [
+    {"text": "すごくいいライブです！アンコールを一緒に歌います！", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "It has just finished: いいライブでした.", "ms": "Baru sahaja tamat: いいライブでした."}},
+    {"text": "よかったです！2曲目、ちょっと音が外れてたけど、誰も気づいてないと思います。", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "You noticed, and now she will too, all night. Praise one real thing; keep the notes for tomorrow.", "ms": "Anda perasan, dan kini dia pun akan teringat. Puji satu perkara sebenar; simpan komen untuk esok."}}
+  ],
+  "set_condition": [
+    {"text": "キッチンはだめです。外もだめです。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "That bans both. Outside is fine: 外ならいいです.", "ms": "Itu melarang kedua-duanya. Luar boleh: 外ならいいです."}},
+    {"text": "うーん、キッチンか…。ちょっとこわいけど、小さいのなら…まあ、任せるよ。", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "任せる gives her the kitchen. It's fire: be warm about the present and firm about the place.", "ms": "任せる memberinya kebenaran. Ini api: mesra tentang hadiahnya, tegas tentang tempatnya."}}
+  ],
+  "reassure_friend": [
+    {"text": "すごくいいでした。本当にありがとう。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "The past of いい is よかった: すごくよかったです.", "ms": "Bentuk lampau いい ialah よかった: すごくよかったです."}},
+    {"text": "ううん、大丈夫だったよ。ちょっとびっくりしたけど、まあ、大丈夫。", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "大丈夫だった is what people say after an accident. She wants to know it was good; tell her what they loved.", "ms": "大丈夫だった disebut selepas kemalangan. Dia mahu tahu ia bagus; beritahu apa yang orang suka."}}
+  ],
+  "give_feedback": [
+    {"text": "とてもいいです。もっとゆっくりに話してください。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "ゆっくり needs no に: もっとゆっくり話してください.", "ms": "ゆっくり tidak perlu に: もっとゆっくり話してください."}},
+    {"text": "さすがは会長でいらっしゃいます。直すところなど、わたくしには一つも見つけられませんでした。", "bands": [3, 4], "tone": "formal", "kind": "overdone", "why": {"en": "さすが is exactly the あいまいなほめ言葉 she refuses. Name the pace, and what a pause would do.", "ms": "さすが ialah pujian kabur yang dia tolak. Sebut kelajuannya, dan kesan jeda."}}
+  ],
+  "hold_point": [
+    {"text": "みんな、わかるまで時間がほしいますね。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "Say 時間がいります, or 時間がかかります.", "ms": "Sebut 時間がいります, atau 時間がかかります."}},
+    {"text": "そうですよね、失礼しました。会長のほうがずっとご経験がありますし、今のはどうか忘れてください。", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "She asked you why, and you've taken it back. Respect here is giving your reason, not hiding it.", "ms": "Dia tanya kenapa, dan anda menariknya balik. Hormat di sini bermaksud memberi alasan, bukan menyembunyikannya."}}
+  ],
+  "praise_specific": [
+    {"text": "よかったでした、会長。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "The past of いい is よかったです.", "ms": "Bentuk lampau いい ialah よかったです."}},
+    {"text": "やっぱり、わたしの言ったとおりにしてよかったでしょう？", "bands": [3, 4], "tone": "warm", "kind": "face", "why": {"en": "She has just admitted it, with difficulty, and you've taken the credit. Praise what she did in that hall.", "ms": "Dia baru mengakuinya dengan berat hati, dan anda mengambil pujian. Puji apa yang dia lakukan di dewan itu."}}
+  ],
+  "combine_plans": [
+    {"text": "18時に夕食。それから屋上で歌。それからキッチンで花火。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "No fireworks in the kitchen! Dessert is on the roof, and the songs come last.", "ms": "Jangan main bunga api di dapur! Pencuci mulut di bumbung, dan nyanyian paling akhir."}},
+    {"text": "現実的なのは部長の案ですね。彩花とミウは、今回はちょっと我慢してもらって。", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "One wins, and two are told to put up with it. When you mediate, name something from everyone.", "ms": "Seorang menang, dua orang disuruh bersabar. Bila mendamaikan, sebut kehendak setiap orang."}}
+  ],
+  "take_turns": [
+    {"text": "彩花が先、それから彩花。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "高橋部長 needs a turn too: それから高橋部長.", "ms": "高橋部長 pun perlu giliran: それから高橋部長."}},
+    {"text": "もう、二人とも子どもみたい。じゃあ、曲はいちばん大人のミウに全部任せましょう。", "bands": [3, 4], "tone": "warm", "kind": "face", "why": {"en": "You've praised one by calling the other two children, and one of them is your 部長. Give each a part.", "ms": "Anda memuji seorang dengan memanggil dua lagi budak-budak, dan seorang ialah bos anda. Beri setiap seorang peranan."}}
+  ],
+  "share_weekend": [
+    {"text": "楽しいでした。でも、疲れました。美咲さんは？", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "The past of 楽しい is 楽しかったです.", "ms": "Bentuk lampau 楽しい ialah 楽しかったです."}},
+    {"text": "うーん、別に。山登って、帰って、寝ただけ。", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "別に closes the door. She was looking forward to a chat; one small detail opens it again.", "ms": "別に menutup pintu. Dia ingin berbual; satu perkara kecil sudah cukup untuk membukanya."}}
+  ],
+  "follow_up_q": [
+    {"text": "いいですね！どんな和菓子が食べましたか。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "What she ate takes を: 和菓子を食べましたか.", "ms": "Benda yang dimakan menggunakan を: 和菓子を食べましたか."}},
+    {"text": "へえ。結婚式っていえば、うちのいとこの式なんて四百人も来て、しかも途中で大雨になって…。", "bands": [3, 4], "tone": "neutral", "kind": "timing", "why": {"en": "She's still telling hers. One question first; your cousin can wait for the next coffee.", "ms": "Dia masih bercerita. Satu soalan dahulu; sepupu anda boleh tunggu."}}
+  ],
+  "next_plan": [
+    {"text": "来月、一緒に金沢に行きますか。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "To invite, use the negative: 行きませんか.", "ms": "Untuk mengajak, guna bentuk negatif: 行きませんか."}},
+    {"text": "今度また、どこか行けたらいいね。お互い、仕事が落ち着いたら、ぜひ。", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "今度, 行けたら, 落ち着いたら: this is a polite goodbye, not a plan. A place and a month make it real.", "ms": "今度, 行けたら, 落ち着いたら: ini ucapan sopan yang bermaksud takkan jadi. Tempat dan bulan menjadikannya benar."}}
+  ],
+  "book_room": [
+    {"text": "二人です。二時お願いします。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "二時 is two o'clock. For how long, say 二時間.", "ms": "二時 ialah pukul dua. Untuk tempoh, sebut 二時間."}},
+    {"text": "あの、わたし、カラオケ初めてなんです。歌うのは苦手なんですけど、同僚がどうしてもって言うので…。", "bands": [3, 4], "tone": "warm", "kind": "timing", "why": {"en": "Friendly, but he asked two things and there's a queue. People and hours first.", "ms": "Mesra, tetapi dia tanya dua perkara dan ada barisan. Bilangan orang dan jam dahulu."}}
+  ],
+  "ask_drink": [
+    {"text": "温かいのお茶はありますか。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "No の after an adjective: 温かいお茶.", "ms": "Tiada の selepas kata adjektif: 温かいお茶."}},
+    {"text": "すみません、連れがちょっとうるさくて。温かいのじゃないとだめらしいんです。", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "You're apologising for ミウ while she's standing there. \"For her throat\" is reason enough.", "ms": "Anda minta maaf tentang ミウ sedangkan dia ada di situ. \"Untuk tekaknya\" sudah cukup."}}
+  ],
+  "duet_offer": [
+    {"text": "恥ずかしいです。一緒に歌いますか、ませんか。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "To invite, just say 一緒に歌いませんか.", "ms": "Untuk mengajak, sebut 一緒に歌いませんか sahaja."}},
+    {"text": "いいよいいよ、ミウ、さっきからずっと楽しそうだし。そのまま歌ってて。", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "さっきからずっと says she has had the microphone too long. She's offering you a turn; ask her to share it.", "ms": "さっきからずっと bermaksud dia terlalu lama memegang mikrofon. Ajak dia menyanyi bersama."}}
+  ],
+  "repeat_needs": [
+    {"text": "わかりました。はちみつの薬ですね。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "No honey! She's allergic: はちみつはだめ.", "ms": "Tiada madu! Dia alah: はちみつはだめ."}},
+    {"text": "任せて！のどなら、うちのおばあちゃんの特製ドリンクがいちばん効くから。すぐ作ってくる！", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "Kind, and most home cures for a throat start with honey. She asked you to say it back; do that first.", "ms": "Baik hati, tetapi kebanyakan petua untuk tekak bermula dengan madu. Dia minta anda ulang; buat itu dahulu."}}
+  ],
+  "describe_symptoms": [
+    {"text": "同僚がのどを痛いです。薬はありますか。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "What hurts takes が: のどが痛いです.", "ms": "Bahagian yang sakit menggunakan が: のどが痛いです."}},
+    {"text": "いちばん強いのをください。明日どうしても歌わせないといけないので。", "bands": [3, 4], "tone": "neutral", "kind": "stance", "why": {"en": "歌わせないといけない makes you sound like her manager. Say what's wrong, and let the pharmacist choose.", "ms": "歌わせないといけない kedengaran seperti anda pengurusnya. Terangkan simptomnya, dan biar ahli farmasi memilih."}}
+  ],
+  "buy_veg": [
+    {"text": "ねぎを三枚ください。いくらですか。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "枚 counts flat things. For long things, say 三本.", "ms": "枚 untuk benda nipis. Untuk benda panjang, sebut 三本."}},
+    {"text": "このねぎ、本当に新しいですか。まさか、昨日の残りじゃないですよね？", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "You've insulted the stall before buying. 太いところをお願いします lets him show off instead.", "ms": "Anda menghina gerainya sebelum membeli. 太いところをお願いします memberi dia peluang memilih yang terbaik."}}
+  ],
+  "add_item": [
+    {"text": "はい、しいたけを一人ください。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "一人 counts people. For a pack, say 一パック.", "ms": "一人 untuk mengira orang. Untuk sebungkus, sebut 一パック."}},
+    {"text": "いやあ、お上手ですねえ。もう、負けました。じゃあ、それも一パックください。", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "負けました says he talked you into it. It was on your list; thank him for reminding you.", "ms": "負けました bermaksud dia memujuk anda. Cendawan ada dalam senarai; ucap terima kasih kerana mengingatkan."}}
+  ],
+  "exchange_item": [
+    {"text": "すみません、これは長ねぎです。青ねぎがほしいです。替えてもいいですか。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "Swapped: you got 青ねぎ, and you want 長ねぎ.", "ms": "Terbalik: anda dapat 青ねぎ, dan mahu 長ねぎ."}},
+    {"text": "これ、青ねぎですよ。鍋って言ったら、普通、長ねぎですよね？", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "普通…よね？ tells a greengrocer he doesn't know leeks. Take half the blame and he'll change it with a smile.", "ms": "普通…よね？ memberitahu penjual sayur dia tidak kenal bawang. Akui sedikit salah, dan dia akan menukarnya."}}
+  ],
+  "ask_quiet": [
+    {"text": "さくら、うるさい。", "bands": [1, 2], "tone": "neutral", "kind": "rude", "why": {"en": "うるさい to a friend stings. Say 静かにしてください, or ちょっと静かにしてくれる？", "ms": "うるさい kepada kawan menyakitkan. Sebut 静かにしてください, atau ちょっと静かにしてくれる？"}},
+    {"text": "さくら、歌うまいね。カラオケ行ったほうがいいんじゃない？今すぐ。", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "Funny, and the 今すぐ stings before she knows what you want. Ask for quiet, and say when the break is.", "ms": "Lucu, tetapi 今すぐ menyakitkan sebelum dia tahu kehendak anda. Minta senyap, dan sebut bila waktu rehat."}}
+  ],
+  "apologise_noise": [
+    {"text": "すみません。静かします。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "静か needs に before する: 静かにします.", "ms": "静か perlu に sebelum する: 静かにします."}},
+    {"text": "すみません。でも、あっちの席のほうがずっとうるさいですよね。", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "でも undoes the すみません. Take it, promise, and stop.", "ms": "でも membatalkan すみません. Akui, janji, dan berhenti."}}
+  ],
+  "sum_up_rules": [
+    {"text": "6はポップコーン、里奈のマスはもう一回、負けた人は紙吹雪ですね。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "Mixed up: 6 means roll again, and the loser makes the popcorn.", "ms": "Bercampur: 6 bermaksud baling lagi, dan yang kalah buat bertih jagung."}},
+    {"text": "はいはい、その6はどうせ「里奈が必ず勝つ」でしょ？", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "Funny, but she asked if you understood. Rules first, then the joke; and はいはい sounds bored.", "ms": "Lucu, tetapi dia tanya sama ada anda faham. Peraturan dahulu, kemudian gurau; dan はいはい kedengaran bosan."}}
+  ],
+  "rematch_offer": [
+    {"text": "もう早いです。明日またしましょう。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "It's nearly midnight: もう遅いです. 早い is early.", "ms": "Sudah hampir tengah malam: もう遅いです. 早い bermaksud awal."}},
+    {"text": "えー、里奈、もしかして負けず嫌い？ただのゲームじゃん。もう寝なよ。", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "負けず嫌い and ただのゲーム sting right after losing. Accept, and move it to tomorrow.", "ms": "負けず嫌い dan ただのゲーム menyakitkan selepas kalah. Terima cabaran, dan tangguh ke esok."}}
+  ],
+  "describe_fault": [
+    {"text": "ギアを変えると、音をします。聞いてください。直してください。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "A noise takes が: 音がします.", "ms": "Bunyi menggunakan が: 音がします."}},
+    {"text": "変な音がするんです。まあ、自分でも直せるんですけど、お店、暇そうだったので。", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "You meant it as a joke. She hears that her work is easy and her shop is empty.", "ms": "Anda bergurau. Dia dengar kerjanya mudah dan kedainya kosong."}}
+  ],
+  "agree_extra": [
+    {"text": "わかりました。でも、土曜日に終わりてください。日曜日に使います。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "Say 土曜日までに終わらせてください.", "ms": "Sebut 土曜日までに終わらせてください."}},
+    {"text": "わかりました。でも、これ以上は増えませんよね？そういうのは、最初に全部言ってもらわないと。", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "She called to ask first, which was honest, and this scolds her for it. Say yes, and give your deadline.", "ms": "Dia menelefon dahulu, itu jujur, tetapi ini menegurnya. Setuju, dan beri tarikh akhir anda."}}
+  ],
+  "raise_order": [
+    {"text": "すみません。このステーキはミディアムレアです。ウェルダンを頼みました。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "Swapped: it's ウェルダン, and she ordered ミディアムレア.", "ms": "Terbalik: ia ウェルダン, dan dia pesan ミディアムレア."}},
+    {"text": "連れがかなり怒っているので、早めに替えたほうがいいと思いますよ。", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "と思いますよ dresses a threat as advice, and tells him your guest is difficult. Describe the steak and ask.", "ms": "と思いますよ ialah ugutan yang menyamar nasihat. Terangkan stik itu dan minta."}}
+  ],
+  "thank_waiter": [
+    {"text": "ありがとうございました。とてもおいしいでした。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "Say おいしかったです, or おいしいです.", "ms": "Sebut おいしかったです, atau おいしいです."}},
+    {"text": "あ、これこれ。そうなんですよ、最初からこれが食べたかったんですよね。", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "最初から puts the mistake back on the table. It's fixed; thank him for the fix.", "ms": "最初から membangkitkan semula kesilapan itu. Sudah dibetulkan; ucap terima kasih."}}
+  ],
+  "propose_split": [
+    {"text": "私も手伝いたいです。調査をしてあげてください。私はスライドを作ります。発表も二人でしませんか。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "してあげる is doing a favour. Just say 調査をお願いします.", "ms": "してあげる bermaksud berbudi. Sebut 調査をお願いします sahaja."}},
+    {"text": "あの、これ、グループの課題なんですけど。部長だけで発表するなら、わたしは帰ってもいいですか。", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "You're right, and she'll say yes, go home. Offer a split she can agree to.", "ms": "Anda betul, dan dia akan suruh anda balik. Cadangkan pembahagian yang dia boleh terima."}}
+  ],
+  "ask_specifics": [
+    {"text": "わかりました。どこが直しますか。一つ教えてください。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "What you fix takes を: どこを直しますか.", "ms": "Benda yang dibetulkan menggunakan を: どこを直しますか."}},
+    {"text": "本当に申し訳ありません。全部だめですよね。徹夜で一から作り直します。もう二度とこんなものは…。", "bands": [3, 4], "tone": "warm", "kind": "overdone", "why": {"en": "Such an apology, and you still don't know what to change. Ask which slides, and why.", "ms": "Begitu banyak minta maaf, tetapi anda masih tidak tahu apa perlu diubah. Tanya slaid mana, dan kenapa."}}
+  ],
+  "about_me": [
+    {"text": "今、営業の仕事をしていました。前は店で働きます。これからチームリーダーになりたいです。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "Swapped: now is 仕事をしています, before is 働いていました.", "ms": "Terbalik: sekarang 仕事をしています, dahulu 働いていました."}},
+    {"text": "協調性があり、向上心が強く、どんなことにも前向きに取り組む自信があります。何でもやります。", "bands": [3, 4], "tone": "neutral", "kind": "stance", "why": {"en": "Every candidate says these words. 3年間、店で… can only be you.", "ms": "Semua calon menyebutnya. 3年間、店で… hanya milik anda."}}
+  ],
+  "weakness": [
+    {"text": "ときどき、一人で仕事をしすぎます。今も一人でしています。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "Show that it changed: 今は早めにチームに相談しています.", "ms": "Tunjukkan perubahannya: 今は早めにチームに相談しています."}},
+    {"text": "短所は、仕事が好きすぎるところです。つい頑張りすぎてしまって、周りに心配されます。", "bands": [3, 4], "tone": "neutral", "kind": "stance", "why": {"en": "頑張りすぎ is an advertisement, and every interviewer has heard it. Give a real one, and what you changed.", "ms": "頑張りすぎ hanyalah iklan diri, dan setiap penemu duga pernah mendengarnya. Beri yang sebenar, dan perubahannya."}}
+  ],
+  "trip_plan": [
+    {"text": "じゃあ、夜の7時に出ましょう。音楽で1回、大仏で1回止まりましょう。いいですか。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "She wants an early start: 朝の7時.", "ms": "Dia mahu bertolak awal: 朝の7時."}},
+    {"text": "まあ、とりあえず7時に出て、あとは流れで決めようよ。旅行なんだし。", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "流れで is relaxing for you, but nobody knows if her stop is in. Someone has to decide, so decide.", "ms": "流れで santai bagi anda, tetapi tiada siapa tahu tempatnya termasuk atau tidak. Seseorang perlu buat keputusan."}}
+  ],
+  "check_policy": [
+    {"text": "すみません、「満タン返し」は何ですか。いっぱいがして返しますか。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "Say いっぱいにして返しますか.", "ms": "Sebut いっぱいにして返しますか."}},
+    {"text": "あ、満タン返しですね、はいはい、わかりました、大丈夫です。いつものやつですね。", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "You've never done it, and a wrong guess costs money. One question is normal; he expects it.", "ms": "Anda belum pernah, dan tekaan yang salah memakan duit. Satu soalan itu biasa."}}
+  ],
+  "film_choice": [
+    {"text": "今日はミュージカルを見ましょう。先週はアクションです。いいですか。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "先週 is last week. 彩花 gets 来週.", "ms": "先週 ialah minggu lepas. 彩花 dapat 来週."}},
+    {"text": "ミュージカルにしよう。彩花の爆発は…まあ、一人のときに見てよ。", "bands": [3, 4], "tone": "warm", "kind": "face", "why": {"en": "彩花 loses in front of everyone. Give her next week, and all four go in happy.", "ms": "彩花 kalah di depan semua orang. Beri dia minggu depan, dan semua gembira."}}
+  ],
+  "buy_tickets": [
+    {"text": "ミュージカルを4匹ください。隣の席がいいです。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "匹 counts small animals. For tickets, say 4枚.", "ms": "匹 untuk haiwan kecil. Untuk tiket, sebut 4枚."}},
+    {"text": "こんばんは。いやあ、決めるのに一時間もかかっちゃって。結局ミュージカルなんですけど、面白いですか、これ。", "bands": [3, 4], "tone": "warm", "kind": "timing", "why": {"en": "The film starts in fifteen minutes. How many and which one first; then ask if it's good.", "ms": "Filem bermula lima belas minit lagi. Berapa tiket dan filem mana dahulu."}}
+  ],
+  "choose_seats": [
+    {"text": "F列をお願いします。一緒に座りたいです。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "Row F is two and two. To sit together, choose K列.", "ms": "Barisan F dua dan dua. Untuk duduk bersama, pilih K列."}},
+    {"text": "真ん中、もうないんですか。…はあ、じゃあ端でいいです。仕方ないので。", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "でいいです and 仕方ない blame the person at the counter. Four seats together is good news.", "ms": "でいいです dan 仕方ない menyalahkan staf kaunter. Empat tempat bersama ialah berita baik."}}
+  ],
+  "assign_jobs": [
+    {"text": "彩花は花火と爆発をお願いします。高橋部長はゲストに時間を伝えてください。私はケーキを頼みます。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "No explosions indoors! 彩花 does 風船と紙吹雪.", "ms": "Tiada letupan di dalam bilik! 彩花 buat 風船と紙吹雪."}},
+    {"text": "彩花は風船だけね、それ以外は触らないで。部長、すみませんが、彩花を見張っていただけますか。", "bands": [3, 4], "tone": "warm", "kind": "face", "why": {"en": "You've given 彩花 a small job and a guard, and made your 部長 the guard. A big job with one limit works better.", "ms": "Anda beri 彩花 tugas kecil dan pengawal, dan pengawalnya bos anda. Tugas besar dengan satu had lebih baik."}}
+  ],
+  "order_cake": [
+    {"text": "もしもし。土曜日に誕生日のケーキをほしいです。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "ほしい takes が: ケーキがほしいです.", "ms": "ほしい menggunakan が: ケーキがほしいです."}},
+    {"text": "もしもし、サプライズなので秘密にしてくださいね！風船も紙吹雪もあって、部長の進行表まであるんです。", "bands": [3, 4], "tone": "warm", "kind": "timing", "why": {"en": "The baker wants the day and the size. The secret is safe with her.", "ms": "Tukang kek mahu tahu hari dan saiz. Rahsia itu selamat dengannya."}}
+  ],
+  "spell_name": [
+    {"text": "ミユです。カタカナで、ミ、ユ。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "The name is ミウ. The cake would be wrong!", "ms": "Namanya ミウ. Nanti kek itu salah!"}},
+    {"text": "ミウです、ミ・ウ。二文字しかないんですけど…。", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "The line is bad, not her ears. Help her: ウサギのウ.", "ms": "Talian yang teruk, bukan telinganya. Bantu dia: ウサギのウ."}}
+  ],
+  "raise_money": [
+    {"text": "わあ、いいね！ところで、コンサートのチケット代に払うね…。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "払うね says you will pay. She owes you: チケット代なんだけど….", "ms": "払うね bermaksud anda yang bayar. Dia yang berhutang: チケット代なんだけど…."}},
+    {"text": "わあ、新しいの買ったんだ。いいなあ、お金があって。わたしなんか、チケット代も出てこないよ。", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "お金があって stings, and she may never see the link. Mention the concert, not her money.", "ms": "お金があって menyindir, dan dia mungkin tidak faham. Sebut konsert itu, bukan wangnya."}}
+  ],
+  "ask_date": [
+    {"text": "ありがとう。先週の金曜日に払える？", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "先週 is last week. Say 今週の金曜日.", "ms": "先週 ialah minggu lepas. Sebut 今週の金曜日."}},
+    {"text": "ううん、いつでもいいよ、本当に！今月はもやしだけで何とかするから、気にしないで。", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "いつでもいい wins, so she'll wait; the もやし only makes her feel bad. Name a day and the reason.", "ms": "いつでもいい yang diingat, jadi dia akan tangguh; もやし cuma membuat dia rasa bersalah. Sebut hari dan sebabnya."}}
+  ],
+  "thank_friend": [
+    {"text": "届きますよ、ありがとう！また来週ね。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "It has arrived: 届いたよ.", "ms": "Sudah sampai: 届いたよ."}},
+    {"text": "お、やっと来た！次からは、チケットは各自で買おうね。", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "やっと and 次からは scold her just as she pays. Close it warmly; buy separately next time without saying so.", "ms": "やっと dan 次からは memarahinya ketika dia baru membayar. Tamatkan dengan mesra; lain kali beli asing-asing sahaja."}}
+  ],
+  "rsvp_partial": [
+    {"text": "うん！11時は行けるよ。でも、夜は行けない。研修があるの。", "bands": [1, 2], "tone": "warm", "kind": "meaning", "why": {"en": "Swapped: the training is in the day, so you can come at night.", "ms": "Terbalik: latihan pada siang hari, jadi anda boleh datang malam."}},
+    {"text": "もちろん行きたいよ！研修があるんだけど、何とか、うまく抜けられたら…。うん、頑張ってみるね。", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "頑張ってみる leaves an empty chair in her seating plan. Say no to the day and yes to the evening.", "ms": "頑張ってみる meninggalkan kerusi kosong dalam pelan tempat duduknya. Tolak siang, terima malam."}}
+  ],
+  "hold_kindly": [
+    {"text": "ごめん、無理なの。でも、二次会は来るよ。お母さんにも会うね！", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "From your side it's going: 二次会には行くよ.", "ms": "Dari pihak anda, ia \"pergi\": 二次会には行くよ."}},
+    {"text": "だから、研修だって言ったでしょ。二次会に行くんだから、それでいいじゃん。", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "だから and それでいいじゃん sound tired of her wedding. Say no again, softly.", "ms": "だから dan それでいいじゃん kedengaran bosan dengan majlisnya. Tolak semula dengan lembut."}}
+  ],
+  "table_chat": [
+    {"text": "はい、二次会から来ました。美咲さんが友だちです。あなたは？", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "You're her friend: 美咲さんの友だちです.", "ms": "Anda kawannya: 美咲さんの友だちです."}},
+    {"text": "ええ、二次会からです。ちなみに、ご祝儀って、おいくら包まれました？", "bands": [3, 4], "tone": "neutral", "kind": "timing", "why": {"en": "おいくら包まれました is beautifully polite and quite impossible with a stranger. Ask how they know the couple.", "ms": "おいくら包まれました sangat sopan, tetapi mustahil ditanya kepada orang baru. Tanya hubungan mereka dengan pengantin."}}
+  ],
+  "explain_gadget": [
+    {"text": "こんにちは！これはドローンです。小さい荷物が家に届けます。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "The drone delivers it: 荷物を届けます.", "ms": "Dron yang menghantarnya: 荷物を届けます."}},
+    {"text": "自律飛行型のマルチコプターで、冗長化されたIMUを搭載し、ラストワンマイルの最適化を実現しています。", "bands": [3, 4], "tone": "neutral", "kind": "register", "why": {"en": "Impressive to an engineer. This visitor asked 何ですか. Say what lands on the balcony.", "ms": "Mengagumkan bagi jurutera. Pengunjung ini tanya 何ですか. Katakan apa yang sampai di balkoni."}}
+  ],
+  "answer_safety": [
+    {"text": "いい質問ですね。人の上だけを飛びます。建物を見つけたら止まります。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "Swapped! It flies over buildings and stops for people.", "ms": "Terbalik! Ia terbang di atas bangunan dan berhenti jika ada orang."}},
+    {"text": "大丈夫ですよ、まだ一度も落ちたことありませんから！たぶん、これからも。", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "まだ and たぶん make him imagine the first time. One fact calms better than 大丈夫.", "ms": "まだ dan たぶん membuat dia terbayang kali pertama. Satu fakta lebih menenangkan."}}
+  ],
+  "close_politely": [
+    {"text": "はい！創業者の名刺です。来てあげて、ありがとうございます！", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "He did you the favour: 来てくれて.", "ms": "Dia yang berbudi kepada anda: 来てくれて."}},
+    {"text": "はい、どうぞ。ただ、メールの返事がすごく遅い人なので、気長に待ってあげてください。", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "He wants to say yes, and you've warned him about your friend. Hand over the card with one good reason.", "ms": "Dia berminat, dan anda memberi amaran tentang kawan anda. Beri kad itu dengan satu sebab yang baik."}}
+  ],
+  "chase_order": [
+    {"text": "もしもし。注文番号MT-42です。月曜日が来ませんでした。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "The parts didn't come on Monday: 月曜日に.", "ms": "Alat ganti tidak sampai pada hari Isnin: 月曜日に."}},
+    {"text": "お忙しいところ本当に申し訳ないんですが、こちらの勘違いかもしれないんですけど、小さな注文が一つあったような…。", "bands": [3, 4], "tone": "warm", "kind": "overdone", "why": {"en": "It isn't your mistake, and it isn't small. Give the number and the date; then he can look.", "ms": "Bukan kesilapan anda, dan bukan pesanan kecil. Beri nombor dan tarikh; barulah dia boleh semak."}}
+  ],
+  "pin_down_date": [
+    {"text": "先週の何曜日ですか。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "先週 is last week. Next week is 来週.", "ms": "先週 ialah minggu lepas. Minggu depan ialah 来週."}},
+    {"text": "あ、来週ですね。わかりました、大丈夫です。お忙しいところすみません。よろしくお願いします。", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "来週 could be Friday, and he said たぶん. 大丈夫です is lovely manners and very expensive here.", "ms": "来週 mungkin hari Jumaat, dan dia kata たぶん. 大丈夫です sopan, tetapi mahal harganya di sini."}}
+  ],
+  "brief_inventor": [
+    {"text": "モーターは17日の木曜日に来ます。午後です。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "It's Tuesday the 17th, in the morning: 火曜日、午前中.", "ms": "Selasa 17hb, sebelah pagi: 火曜日、午前中."}},
+    {"text": "それがね、電話したら鈴木さん本人が出て、すごくいい人で、工場の話から始まって…。", "bands": [3, 4], "tone": "warm", "kind": "timing", "why": {"en": "\"Short!\" she said. The date first; Mr Suzuki can wait until the coffee.", "ms": "\"Pendek!\" katanya. Tarikh dahulu; cerita En. Suzuki boleh tunggu."}}
+  ],
+  "repeat_order": [
+    {"text": "うん！黒糖ミルクティー、甘さなし、氷少なめね。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "Swapped: less sugar, no ice. Cold drinks are bad for her voice.", "ms": "Terbalik: kurang gula, tanpa ais. Minuman sejuk tidak baik untuk suaranya."}},
+    {"text": "はいはい。歌手は注文が多いねえ。", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "A tease with a sigh inside, and the order still isn't said back. Repeat it; that's what she needs.", "ms": "Usikan dengan keluhan, dan pesanannya belum diulang. Ulang semula; itu yang dia perlukan."}}
+  ],
+  "order_drink": [
+    {"text": "黒糖ミルクティーを一人。甘さ控えめ、氷なしです。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "一人 counts people. For a drink, say 一つ.", "ms": "一人 untuk mengira orang. Untuk minuman, sebut 一つ."}},
+    {"text": "わあ、いっぱいありますね！人気なのはどれですか。黒糖と黒蜜って、何が違うんですか。", "bands": [3, 4], "tone": "warm", "kind": "timing", "why": {"en": "A nice chat for an empty shop. You know the order and the queue is long, so say it.", "ms": "Perbualan yang baik jika kedai kosong. Anda tahu pesanannya dan barisan panjang, jadi terus pesan."}}
+  ],
+  "hand_over": [
+    {"text": "これだよ！甘くて、氷いっぱい。", "bands": [1, 2], "tone": "warm", "kind": "meaning", "why": {"en": "She asked for less sugar and no ice.", "ms": "Dia minta kurang gula dan tanpa ais."}},
+    {"text": "はい、どうぞ。40分並んだんだからね。感謝して飲んでよ。", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "You meant it sweetly, but now she owes you forty minutes. 好きなとおりにしたよ says the same care for free.", "ms": "Niat anda manis, tetapi kini dia terhutang empat puluh minit. 好きなとおりにしたよ menunjukkan kasih yang sama."}}
+  ],
+  "join_in": [
+    {"text": "うん、行った！", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "You haven't gone yet: うん、行く！", "ms": "Anda belum pergi: うん、行く！"}},
+    {"text": "お誘いいただき、ありがとうございます。ぜひご一緒させていただきます。", "bands": [3, 4], "tone": "formal", "kind": "register", "why": {"en": "Not one mistake, and a cold wind blows. After football together, politeness means distance. 行く行く！", "ms": "Tiada satu pun kesilapan, tetapi terasa dingin. Selepas bermain bola bersama, bahasa hormat bermaksud jarak. 行く行く！"}}
+  ],
+  "answer_askback": [
+    {"text": "いいよ！みんな優しいだ。健太は？忙しい？", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "い-adjectives don't take だ: みんな優しい.", "ms": "Kata adjektif い tidak ambil だ: みんな優しい."}},
+    {"text": "うちの会社、事業部が4つあって、ぼくの部署はその下の6チームのうちの一つで、担当エリアが…。", "bands": [3, 4], "tone": "neutral", "kind": "timing", "why": {"en": "He asked how you are, not for the company chart. One good thing, one hard thing, then ask him.", "ms": "Dia tanya khabar, bukan carta syarikat. Satu yang baik, satu yang susah, kemudian tanya dia."}}
+  ],
+  "accept_treat": [
+    {"text": "ありがとう、健太！次は健太が払うね。", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "That says he pays next time too! 次は私が払うね.", "ms": "Itu bermaksud dia bayar lagi lain kali! 次は私が払うね."}},
+    {"text": "いやいやいや、そんな、悪いよ！自分の分は払うって！本当に！ほら、これ取って！", "bands": [3, 4], "tone": "warm", "kind": "overdone", "why": {"en": "One いいの？ is good manners; the third push returns his present. お言葉に甘えて is made for this moment.", "ms": "Satu いいの？ sudah sopan; tolakan ketiga memulangkan hadiahnya. お言葉に甘えて memang untuk saat ini."}}
+  ]
+}

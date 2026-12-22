@@ -63,7 +63,7 @@ Station staff: Which colour is yours? #recall: colour
 * {band <= 2} [Thank you so much! When can I come? #tone: warm #lvl: 1 #ladder: arrange_pickup #speak]
 * {band <= 3} [Oh, thank you so much! When can I come and get it? #tone: warm #lvl: 2 #ladder: arrange_pickup #speak]
 * {band >= 3} [That's such a relief, thank you! What time is the office open until? I could come by after work. #tone: warm #lvl: 3 #ladder: arrange_pickup #speak #vocab: come by]
-* {band == 4} [What a relief, thank you so much for calling! Would it be all right if I came by after work to collect it? #tone: warm #lvl: 4 #ladder: arrange_pickup #speak #vocab: come by]
+* {band == 4} [Oh, what a relief, thank you! I can be there by six. Will someone still be in? #tone: warm #lvl: 4 #ladder: arrange_pickup #speak]
 -
 Station staff: We're open until 10pm. Bring your... well, bring something with your name on it.
 Tell her when you'll come. Build it word by word. #game: sentence_builder:pickup_time_front

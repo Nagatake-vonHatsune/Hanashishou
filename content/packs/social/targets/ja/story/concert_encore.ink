@@ -47,7 +47,7 @@ VAR rel_singer = 0
 + {band >= 2} [私なら速い曲にします。最後はみんな一緒に歌いたいと思うので。どう思いますか？ #tone: warm #lvl: 3 #ladder: give_opinion #speak]
   ~ rel_singer += 1
   -> decided
-+ {band >= 3} [個人的には、速い曲で締めるのがいいと思います。みんなで歌った思い出を持って、最高の気分で帰れるので。でも、あなたのライブですから、ご自身がいちばんいいと思うのはどちらですか？ #tone: warm #lvl: 4 #ladder: give_opinion #speak #vocab: 締める]
++ {band >= 3} [わたしなら速い曲で締めます。帰り道、まだ口ずさんでる感じにしたくて。でも、歌うのは…どっちが気持ちいいですか。 #tone: warm #lvl: 4 #ladder: give_opinion #speak #vocab: 締める]
   ~ rel_singer += 1
   -> decided
 

@@ -34,7 +34,7 @@ Pengerusi: Terima kasih. Awak dalam pasukan produk, bukan?
   -> request
 + {band >= 2} [Kebanyakannya aplikasi tempahan baru. Saya menjalankan ujian pengguna sebelum pelancaran bulan depan. Puan pula, minggu ini sibuk? #tone: warm #lvl: 3 #ladder: say_project #speak #vocab: pelancaran]
   -> request
-+ {band >= 3} [Terutamanya aplikasi tempahan baru: saya sedang menjalankan ujian pengguna menjelang pelancaran bulan depan. Adakah minggu ini sibuk untuk puan? #tone: warm #lvl: 4 #ladder: say_project #speak #vocab: pelancaran]
++ {band >= 3} [Aplikasi tempahan baru, puan. Saya uji dengan pengguna dulu sebelum bulan depan. Macam-macam yang mereka tekan! #tone: warm #lvl: 4 #ladder: say_project #speak]
   -> request
 
 = request
@@ -63,7 +63,7 @@ Apa yang pengerusi minta? #recall: update
 * {band <= 2} [Ya. Satu muka surat, sebelum Jumaat. #tone: warm #lvl: 1 #ladder: confirm_update #speak]
 * {band <= 3} [Ya, saya hantar laporan satu muka surat sebelum Jumaat. #tone: warm #lvl: 2 #ladder: confirm_update #speak]
 * {band >= 3} [Ya, semuanya mengikut jadual; puan akan terima laporan satu muka surat itu pagi Jumaat. #tone: warm #lvl: 3 #ladder: confirm_update #speak #vocab: mengikut jadual]
-* {band == 4} [Semuanya berjalan mengikut jadual; laporan satu muka surat itu akan berada dalam peti masuk puan awal pagi Jumaat. #tone: warm #lvl: 4 #ladder: confirm_update #speak #vocab: mengikut jadual]
+* {band == 4} [Boleh, puan. Pagi Jumaat, satu muka, sampai pada puan. #tone: warm #lvl: 4 #ladder: confirm_update #speak]
 * [Ya, ya. #tone: blunt #lvl: 1]
   Pengerusi: Dua kali "ya" bunyinya macam "tidak".
 -

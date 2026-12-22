@@ -9,7 +9,7 @@ Farah: Hai... Saya Farah. Saya baru.
 * {band <= 2} [Hai, Farah! Saya dari Pemasaran. Selamat datang! #tone: warm #lvl: 1 #ladder: welcome_new #speak]
 * {band <= 3} [Hai, Farah, selamat datang! Saya kerja di Pemasaran. Kalau perlu apa-apa, tanya saja. #tone: warm #lvl: 2 #ladder: welcome_new #speak]
 * {band >= 3} [Hai, Farah, selamat datang ke pasukan! Saya dari Pemasaran, duduk sebelah awak, jadi panggil saja kalau perlukan apa-apa. #tone: warm #lvl: 3 #ladder: welcome_new #speak]
-* {band == 4} [Selamat menyertai kami, Farah! Saya dari Pemasaran, duduk betul-betul di sebelah, jadi jangan segan bertanya jika ada apa-apa yang kurang jelas. #tone: warm #lvl: 4 #ladder: welcome_new #speak #vocab: jangan segan]
+* {band == 4} [Farah, kan? Selamat datang! Saya duduk sebelah ni. Hari pertama semua orang kelam-kabut, tanya saja apa-apa. #tone: warm #lvl: 4 #ladder: welcome_new #speak #vocab: jangan segan]
 * [Hai. #tone: blunt #lvl: 1]
   Farah: ...Hai. #explain: one_word_answers
 -
@@ -33,7 +33,7 @@ Farah: Terima kasih. Pengerusi syarikat beri ucapan alu-aluan masa orientasi. Di
   -> opened
 + {band >= 2} [Dia memang buat semua orang berjaga-jaga! Jadi, awak buat kerja apa sebelum menyertai kami? #tone: warm #lvl: 3 #ladder: ask_follow_up #speak #vocab: berjaga-jaga]
   -> opened
-+ {band >= 3} [Memang, dia membuatkan kami sentiasa berjaga-jaga! Jadi, bagaimana hari pertama setakat ini? Dan awak bekerja di mana sebelum ini? #tone: warm #lvl: 4 #ladder: ask_follow_up #speak #vocab: berjaga-jaga]
++ {band >= 3} [Haha, memang! Jangan risau, garang di mulut saja. Awak dulu di mana sebelum sini? #tone: warm #lvl: 4 #ladder: ask_follow_up #speak]
   -> opened
 
 = opened
@@ -62,7 +62,7 @@ Farah: Maaf, pencetak di tingkat berapa tadi? #recall: printer
 * {band <= 2} [Tingkat 12. Naik lif, dan ia di sebelah kiri. #tone: warm #lvl: 1 #ladder: give_directions #speak]
 * {band <= 3} [Di Tingkat 12. Bila keluar dari lif, ia di sebelah kiri. #tone: warm #lvl: 2 #ladder: give_directions #speak]
 * {band >= 3} [Tingkat 12. Keluar dari lif, belok kiri, dan ia betul-betul selepas pantri. Awak perlu pas pekerja untuk mencetak. #tone: warm #lvl: 3 #ladder: give_directions #speak #vocab: pantri]
-* {band == 4} [Di Tingkat 12; belok kiri sebaik keluar dari lif dan ia terletak selepas pantri. Oh ya, awak perlu mengimbas pas pekerja untuk melepaskan cetakan. #tone: warm #lvl: 4 #ladder: give_directions #speak #vocab: pantri]
+* {band == 4} [Tingkat 12, keluar lif terus kiri, lepas pantri. Bawa pas, kalau tak, dia tak nak cetak. #tone: warm #lvl: 4 #ladder: give_directions #speak #vocab: pantri]
 -
 Farah: Faham, terima kasih!
 Ajak dia makan tengah hari dengan pasukan. Bina ayat satu demi satu perkataan. #game: sentence_builder:lunch_invite_front

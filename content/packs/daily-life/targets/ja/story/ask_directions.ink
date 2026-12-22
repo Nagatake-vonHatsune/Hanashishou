@@ -9,7 +9,7 @@ VAR rel_aunty = 0
 * {band <= 2} [すみません。駅はどこですか。 #tone: warm #lvl: 1 #ladder: ask_way #speak]
 * {band <= 3} [すみません、駅までの道を教えてください。 #tone: warm #lvl: 2 #ladder: ask_way #speak #vocab: 道]
 * {band >= 3} [お忙しいところすみません。駅へはどう行けばいいか、教えてもらえますか。 #tone: warm #lvl: 3 #ladder: ask_way #speak]
-* {band == 4} [突然すみません。駅までの道を教えていただけないでしょうか。スマホの電池が切れてしまいまして。 #tone: warm #lvl: 4 #ladder: ask_way #speak #vocab: 道]
+* {band == 4} [すみません、駅はこっちで合ってますか。スマホの電池が切れちゃって。 #tone: warm #lvl: 4 #ladder: ask_way #speak]
 * [駅、どこ？ #tone: blunt #lvl: 1]
   ~ rel_aunty -= 1
   女の人：あら…まず「すみません」でしょう。 #explain: ask_a_stranger
@@ -34,7 +34,7 @@ VAR rel_aunty = 0
   -> correct
 + {band >= 2} [確認ですが、まっすぐ行って、銀行の角を左、で合っていますか。 #tone: warm #lvl: 3 #ladder: check_way #speak]
   -> correct
-+ {band >= 3} [このまままっすぐ進んで、銀行の角を左に曲がる、ということでよろしいでしょうか。 #tone: warm #lvl: 4 #ladder: check_way #speak #vocab: 曲がる]
++ {band >= 3} [まっすぐ行って、銀行のところを左ですね。 #tone: warm #lvl: 4 #ladder: check_way #speak]
   -> correct
 
 = correct
@@ -64,7 +64,7 @@ VAR rel_aunty = 0
 * {band <= 2} [はい！ありがとうございました！ #tone: warm #lvl: 1 #ladder: thank_stranger #speak]
 * {band <= 3} [はい、本当にありがとうございました。とてもわかりやすかったです。 #tone: warm #lvl: 2 #ladder: thank_stranger #speak]
 * {band >= 3} [おかげさまで、すぐにわかりました。ありがとうございます！ #tone: warm #lvl: 3 #ladder: thank_stranger #speak]
-* {band == 4} [おかげさまで迷わずに来られました。教えていただかなければ、きっと迷っていたと思います。 #tone: warm #lvl: 4 #ladder: thank_stranger #speak]
+* {band == 4} [はい、おかげさまで！教えてもらってよかったです。 #tone: warm #lvl: 4 #ladder: thank_stranger #speak]
 * [はい。 #tone: blunt #lvl: 1]
   女の人：…そう。
 -

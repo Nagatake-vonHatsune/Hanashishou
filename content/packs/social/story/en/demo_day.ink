@@ -11,7 +11,7 @@ Visitor: Hi. What does this do?
 * {band <= 2} [Hi! This is a drone. It brings small things to your home. #tone: warm #lvl: 1 #ladder: explain_gadget #speak]
 * {band <= 3} [Hi! It's a small drone that delivers parcels to your balcony. #tone: warm #lvl: 2 #ladder: explain_gadget #speak]
 * {band >= 3} [Hi! It's a delivery drone for small parcels. It drops them right onto your balcony, so you don't have to go down to the guardhouse. #tone: warm #lvl: 3 #ladder: explain_gadget #speak]
-* {band == 4} [Hi there! In a nutshell, it's a delivery drone that drops small parcels straight onto your balcony, so no more trips down to the guardhouse. #tone: warm #lvl: 4 #ladder: explain_gadget #speak #vocab: in a nutshell]
+* {band == 4} [It's a delivery drone. Your parcel lands on your balcony, so nobody has to go down to the guardhouse in their pyjamas. #tone: warm #lvl: 4 #ladder: explain_gadget #speak]
 * [Ask her. #tone: blunt #lvl: 1]
   Visitor: Ask... who? The table? #explain: explain_simply
 -
@@ -65,7 +65,7 @@ Visitor: I'd like to talk more. Do you have a card?
 * {band <= 2} [Yes! Here is her card. Thank you for coming! #tone: warm #lvl: 1 #ladder: close_politely #speak]
 * {band <= 3} [Of course! Here's her card. Thanks so much for stopping by! #tone: warm #lvl: 2 #ladder: close_politely #speak]
 * {band >= 3} [Absolutely. Here's the founder's card. She's the brains behind it, so she can tell you everything. Thanks for stopping by! #tone: warm #lvl: 3 #ladder: close_politely #speak #vocab: the brains behind]
-* {band == 4} [Absolutely; here's the founder's card. She's the brains behind the whole thing, so she's the best person to follow up with. Thanks so much for stopping by. #tone: warm #lvl: 4 #ladder: close_politely #speak #vocab: the brains behind]
+* {band == 4} [Of course, here's the founder's card. She'd love to talk numbers. Can I tell her you'll be in touch? #tone: warm #lvl: 4 #ladder: close_politely #speak]
 -
 Inventor: Best. Booth helper. Ever.
 Tell your friend the good news. Build it word by word. #game: sentence_builder:investor_news_front

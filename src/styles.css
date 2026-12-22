@@ -227,6 +227,13 @@ select { min-height: 44px; border-radius: 10px; border: 1px solid var(--line); b
 }
 .choice:active { border-color: var(--accent); }
 .choice-meta { display: flex; gap: 6px; }
+.trap-tried { border: 1px dashed var(--miss); border-radius: 14px; padding: 8px 12px; background: color-mix(in srgb, var(--miss) 8%, var(--surface)); outline: none; }
+.trap-tried p { margin: 0 0 4px; }
+.trap-text { color: var(--text); }
+.trap-tried .trap-text { font-weight: 600; }
+.not-these { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 8px; }
+.not-these ul { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.not-these li { border-left: 3px solid var(--miss); padding: 2px 0 2px 10px; }
 .speak { display: flex; flex-direction: column; gap: 8px; }
 .speak-text { font-size: 1.15rem; font-weight: 600; background: var(--accent-soft); border-radius: 12px; padding: 10px 12px; }
 .speak-rate-label { font-size: 0.8rem; color: var(--muted); }
@@ -1093,3 +1100,60 @@ mark.focus-sound { font-weight: 700; }
 .class-pack-head { margin: 0.8em 0 0.3em; }
 .class-list .class-item { width: 100%; }
 .class-chip { position: fixed; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 60; padding: 10px 14px; border-radius: 999px; background: var(--accent); color: var(--accent-ink); font-weight: 700; text-decoration: none; box-shadow: 0 2px 10px rgb(0 0 0 / 25%); }
+
+/* ---------- class lesson booklets (src/screens/ClassPrint.tsx; Sam, 22 Dec 2026: «print out the lesson ala Cikgu Sensai») ----------
+   A paper preview on screen in every theme (the printout is black on white), A4 portrait on paper: Cikgu Sensai style worksheet
+   sections, numbered items, lettered options (the right one ringed on the teacher copy), writing lines, the key on its own page. */
+.class-print .cp-controls { display: flex; flex-direction: column; gap: 8px; margin-bottom: 12px; }
+.cp-seg { display: flex; flex-wrap: wrap; gap: 6px; }
+.cp-paper { --muted: #4a4a4a; --line: #b9b9b9; background: #fff; color: #111; border: 1.5px solid #d0d0d0; border-radius: 6px; box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12); padding: 18px 20px 24px; max-width: 50rem; margin: 0 auto; font-size: 1rem; line-height: 1.45; overflow-wrap: anywhere; }
+.cp-head { display: flex; flex-direction: column; gap: 2px; padding-bottom: 10px; border-bottom: 2px solid #111; margin-bottom: 6px; }
+.cp-brand { margin: 0; font-size: 0.8rem; color: var(--muted); }
+.cp-title { margin: 0; font-size: 1.35rem; }
+.cp-sub { margin: 0; font-weight: 700; }
+.cp-name { display: grid; grid-template-columns: 3fr 1.3fr 1.6fr; gap: 6px 16px; margin-top: 10px; }
+.cp-field { display: flex; align-items: flex-end; gap: 6px; white-space: nowrap; }
+.cp-fill { flex: 1; min-width: 2rem; border-bottom: 1px solid #111; height: 1.1em; }
+.cp-sec-title { margin: 16px 0 4px; font-size: 1.1rem; padding: 3px 8px; background: #f2f2f2; border-left: 4px solid #1f4d38; }
+.cp-block { margin: 10px 0 2px; font-size: 1rem; }
+.cp-stage h4, .cp-model h4, .cp-talk h4 { margin: 8px 0 2px; font-size: 0.95rem; }
+.cp-instr { margin: 4px 0; font-style: italic; color: var(--muted); }
+.cp-small { margin: 2px 0; font-size: 0.85em; color: var(--muted); }
+.cp-q { margin: 0 0 3px; }
+.cp-items { list-style: none; margin: 4px 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.cp-item { display: grid; grid-template-columns: 2.2em 1fr; align-items: start; }
+.cp-num { font-weight: 700; }
+.cp-body > p { margin: 0 0 3px; }
+.cp-opts { list-style: none; margin: 2px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.cp-opts-col { flex-direction: column; gap: 3px; }
+.cp-opt { display: flex; align-items: baseline; gap: 6px; }
+.cp-letter { display: inline-grid; place-items: center; width: 1.5em; height: 1.5em; border: 1px solid #777; border-radius: 50%; font-size: 0.8em; font-weight: 700; flex: 0 0 auto; }
+.cp-right .cp-letter { background: #111; color: #fff; border-color: #111; }
+.cp-right > span:last-child { font-weight: 700; }
+.cp-tag { font-weight: 400; font-size: 0.8em; color: var(--muted); }
+.cp-tiles { display: flex; flex-wrap: wrap; gap: 6px; margin: 3px 0; }
+.cp-tile { border: 1px solid #555; border-radius: 4px; padding: 1px 8px; }
+.cp-ans { margin: 2px 0; font-weight: 700; }
+.cp-lines { display: flex; flex-direction: column; }
+.cp-line { display: block; height: 1.9em; border-bottom: 1px solid #8a8a8a; }
+.cp-script { list-style: none; margin: 4px 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+.cp-narr { font-style: italic; color: #333; }
+.cp-turn { padding: 4px 0 4px 0; }
+.cp-turn > .cp-opts { margin-left: 2em; }
+.cp-doc-box { border: 1px solid var(--line); border-radius: 4px; padding: 6px 10px; margin: 4px 0; }
+.cp-doc-box p { margin: 2px 0; }
+.cp-points, .cp-phrases, .cp-qs { margin: 2px 0 4px; }
+.cp-model-answer { margin: 4px 0; font-size: 0.92em; }
+.cp-key { margin-top: 16px; }
+.cp-key-list { columns: 2; margin: 0; padding-left: 2em; font-size: 0.92em; }
+.cp-key-list li { break-inside: avoid; }
+.cp-foot { margin-top: 16px; padding-top: 6px; border-top: 1px solid var(--line); }
+@media print {
+  @page { size: A4 portrait; margin: 14mm 13mm 15mm; }
+  .class-print .cp-controls, .return-chip-bar, .class-chip { display: none !important; }
+  .class-print { padding: 0 !important; max-width: none !important; }
+  .cp-paper { border: 0; box-shadow: none; padding: 0; max-width: none; font-size: 10.5pt; }
+  .cp-item, .cp-turn, .cp-doc-box, .cp-name, .cp-say { break-inside: avoid; }
+  .cp-sec-title, .cp-block { break-after: avoid; }
+  .cp-key { break-before: page; }
+}

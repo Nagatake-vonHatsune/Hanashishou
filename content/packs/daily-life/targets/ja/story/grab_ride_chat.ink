@@ -42,7 +42,7 @@ VAR rel_driver = 0
   -> turned
 + {band >= 2} [お話の途中ですみません。ガソリンスタンドのすぐ先の青いビルなので、左の車線に入っていただけますか。 #tone: warm #lvl: 3 #ladder: direct_turn #speak #vocab: 車線]
   -> turned
-+ {band >= 3} [お話の腰を折ってすみません！ガソリンスタンドを過ぎてすぐの青いビルなので、左車線に寄っていただけると助かります。 #tone: warm #lvl: 4 #ladder: direct_turn #speak #vocab: 話の腰を折る]
++ {band >= 3} [あ、すみません、次を左で！ガソリンスタンドのすぐ先です。 #tone: warm #lvl: 4 #ladder: direct_turn #speak #vocab: 話の腰を折る]
   -> turned
 
 = turned
@@ -72,7 +72,7 @@ VAR rel_driver = 0
 * {band <= 2} [ありがとうございました！マレーシア旅行、楽しんでください！ #tone: warm #lvl: 1 #ladder: end_ride #speak]
 * {band <= 3} [ありがとうございました！マレーシア、楽しんでくださいね。傘を忘れないでください！ #tone: warm #lvl: 2 #ladder: end_ride #speak]
 * {band >= 3} [ありがとうございました、楽しかったです。娘さんによろしくお伝えください。雨季の傘もお忘れなく！ #tone: warm #lvl: 3 #ladder: end_ride #speak]
-* {band == 4} [お話しできて楽しかったです。すてきな旅になりますように。向こうのスコールは本当にすごいので、折りたたみ傘は必須ですよ。 #tone: warm #lvl: 4 #ladder: end_ride #speak]
+* {band == 4} [ありがとうございました、楽しかったです。向こうはスコールがすごいので、傘は忘れずに！ #tone: warm #lvl: 4 #ladder: end_ride #speak]
 * [じゃ。 #tone: neutral #lvl: 1]
   運転手：はい、どうも。
 -

@@ -31,7 +31,7 @@ VAR rel_chair = 0
   -> fixed
 + {band >= 2} [お忙しいところすみません。ちょっと行き違いがあったようで、ミディアムレアでお願いしたんですが、ウェルダンになっています。替えていただけますか。 #tone: warm #lvl: 3 #ladder: raise_order #speak]
   -> fixed
-+ {band >= 3} [恐れ入ります。ミディアムレアでお願いしていたのですが、焼き加減がウェルダンになっているようです。お手数ですが、焼き直していただくことは可能でしょうか。 #tone: warm #lvl: 4 #ladder: raise_order #speak #vocab: 焼き加減]
++ {band >= 3} [すみません、これ、ウェルダンみたいなんです。お願いしたのはミディアムレアで。新しく焼いてもらえますか。 #tone: warm #lvl: 4 #ladder: raise_order #speak #vocab: 焼き加減]
   -> fixed
 
 = fixed
@@ -62,7 +62,7 @@ VAR rel_chair = 0
 * {band <= 2} [ありがとうございました。とてもおいしいです。 #tone: warm #lvl: 1 #ladder: thank_waiter #speak]
 * {band <= 3} [すぐに替えてくださって、ありがとうございました。完璧です。 #tone: warm #lvl: 2 #ladder: thank_waiter #speak]
 * {band >= 3} [すぐに対応してくださって助かりました。焼き加減もちょうどいいです。おかげで彼女の機嫌も直りました。 #tone: warm #lvl: 3 #ladder: thank_waiter #speak #vocab: 対応]
-* {band == 4} [迅速かつ丁寧にご対応いただき、ありがとうございました。焼き加減も申し分ありません。おかげさまで、すてきな夜になりました。 #tone: warm #lvl: 4 #ladder: thank_waiter #speak #vocab: 申し分ない]
+* {band == 4} [完璧です。ありがとうございます、おかげで今夜は安泰です。 #tone: warm #lvl: 4 #ladder: thank_waiter #speak #vocab: 申し分ない]
 -
 もう一度、短くお礼を言いましょう。言葉を並べてください。 #game: sentence_builder:restaurant_thanks_front
 {rel_chair >= 1: 高橋部長：うまく対処したわね。レストランには毎回あなたを連れていくことにするわ。|高橋部長：次は私がやるわ。}

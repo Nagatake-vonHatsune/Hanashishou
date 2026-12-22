@@ -42,7 +42,7 @@ VAR rel_singer = 0
 * {band <= 2} [同僚がのどが痛いです。薬はありますか。 #tone: neutral #lvl: 1 #ladder: describe_symptoms #speak]
 * {band <= 3} [同僚が昨日の夜からのどが痛いんです。熱はありません。何かいい薬はありますか。 #tone: warm #lvl: 2 #ladder: describe_symptoms #speak]
 * {band >= 3} [同僚の薬を買いに来たんですが、昨日の夜からのどが痛くて、熱はないそうです。歌手なので、明日までに声を戻したいんです。 #tone: warm #lvl: 3 #ladder: describe_symptoms #speak #vocab: のどが痛い]
-* {band == 4} [友人の代わりに伺ったのですが、昨夜からのどの痛みがあり、熱はないそうです。明日歌わなければならないので、何かおすすめはありますか。 #tone: warm #lvl: 4 #ladder: describe_symptoms #speak #vocab: 代わりに]
+* {band == 4} [わたしじゃなくて、同僚なんです。昨日の夜からのどが痛くて、熱はなし。明日歌うので、何かいいのはありますか。 #tone: warm #lvl: 4 #ladder: describe_symptoms #speak #vocab: 代わりに]
 * [のどの薬。 #tone: blunt #lvl: 1]
   薬剤師：ご本人様ですか。もう少し詳しく教えていただけますか。 #explain: describe_for_someone
 -

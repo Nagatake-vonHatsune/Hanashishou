@@ -7,6 +7,7 @@ import { minigames } from '../minigames/registry';
 import { getProfile, type Settings } from '../store';
 import { PlayContext, type PlayContextValue } from './context';
 import type { Interaction as I, Item, Player } from '../app/player';
+import type { ReplyOption } from '../replies/traps';
 import type { SpeakRating } from '../level';
 import { assistShows } from '../app/options';
 import { Spoiler } from './Spoiler';
@@ -14,6 +15,7 @@ import { BilingualText } from './BilingualText';
 import { Furi } from './Furigana';
 import { Guide, type GuideKind } from './Guide';
 import { ReplyPractice } from '../replies/ReplyPractice';
+import { TrapTried } from '../replies/NotThese';
 import { replyQuestions } from '../replies/practice';
 
 export function InteractionBar(props: { interaction: I; player: Player; onFinish: () => void }) {
@@ -119,9 +121,24 @@ function Steps({ interaction, player, onFinish }: { interaction: I; player: Play
       );
     case 'choices': {
       const band = getProfile().level.band;
+      const replies: ReplyOption[] = interaction.replies ?? interaction.choices.map((choice) => ({ kind: 'choice', choice }));
       return (
         <div class="choices">
-          {interaction.choices.map((c) => {
+          {replies.map((r) => {
+            if (r.kind === 'trap') {
+              if (interaction.tried) return <TrapTried key="trap" trap={r.trap} />;
+              return (
+                <button key="trap" type="button" class="choice" onClick={() => player.tryTrap()} data-testid="choice" data-trap>
+                  <span class="choice-text"><Furi text={r.trap.text} /></span>
+                  {help.toneBeforeChoice && (
+                    <span class="choice-meta">
+                      <span class={`tone tone-${r.trap.tone}`}>{cl(`tone.${r.trap.tone}`)}</span>
+                    </span>
+                  )}
+                </button>
+              );
+            }
+            const c = r.choice;
             const tone = c.tags.get('tone');
             const lvl = c.tags.num('lvl');
             return (

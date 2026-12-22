@@ -1,6 +1,7 @@
 // Content packs: fetched on demand from /content/ (precached by the service worker, so this works offline).
 // Packs and their strings are per target language (the language being learnt): /content/<target>/...
 
+import { addSceneReadings } from '../app/readings';
 import { currentTarget } from '../store';
 import type { BuyTimePhrase, CheckBank, ContentIndex, Furigana, PackData, Strings } from './types';
 
@@ -23,7 +24,11 @@ function fetchJson<T>(path: string): Promise<T> {
 /** The content index, with `packs` set to the packs available for the language being learnt. */
 export const loadIndex = (target: string = currentTarget()) =>
   fetchJson<ContentIndex>('index.json').then((i) => ({ ...i, packs: i.byTarget[target]?.packs ?? [] }));
-export const loadPack = (packId: string, target: string = currentTarget()) => fetchJson<PackData>(`${target}/packs/${packId}.json`);
+export const loadPack = (packId: string, target: string = currentTarget()) =>
+  fetchJson<PackData>(`${target}/packs/${packId}.json`).then((p) => {
+    addSceneReadings(p.furigana);
+    return p;
+  });
 export const loadPackStrings = (packId: string, lang: string, target: string = currentTarget()) =>
   fetchJson<Strings>(`${target}/packs/${packId}.${lang}.json`).catch(() => ({}) as Strings);
 export const loadSharedStrings = (lang: string, target: string = currentTarget()) =>
@@ -48,3 +53,5 @@ export const loadExamBank = () => fetchJson<import('../exam/types').ExamBank>('e
 /** The English primer (English learners only): the chapter list and one chapter, written by scripts/primer-content.ts. */
 export const loadPrimerIndex = () => fetchJson<import('../primer/types').PrimerIndex>('primer/en/index.json');
 export const loadPrimerChapter = (id: string) => fetchJson<import('../primer/types').PrimerChapterOut>(`primer/en/${encodeURIComponent(id)}.json`);
+/** An English pack's episodes on paper, for the class booklets (scripts/paper-content.ts). */
+export const loadPaper = (packId: string) => fetchJson<import('../classlesson/paper').PaperPack>(`paper/${encodeURIComponent(packId)}.json`);

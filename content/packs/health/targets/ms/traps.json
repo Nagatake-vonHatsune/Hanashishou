@@ -1,0 +1,86 @@
+{
+  "ask_clarify": [
+    {"text": "Maaf? Apa maksud itu \"panel\"? Saya tidak faham dia.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Dia\" is a person. Say \"Saya tidak faham.\"", "ja": "dia は人を指します。Saya tidak faham だけで十分です。"}},
+    {"text": "Oh, ya, ya, panel. Tak apa, cik buat saja macam biasa.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "You said yes to something you didn't understand, and it may cost you money. Asking is normal at a clinic counter.", "ja": "わからないまま承知しています。お金に関わるかもしれません。受付で聞くのはふつうのことです。"}}
+  ],
+  "describe_symptoms": [
+    {"text": "Saya ada demam. Dari semalam sampai belum.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "Say \"Saya demam dari semalam.\" No \"ada\", and no \"sampai belum\".", "ja": "Saya demam dari semalam と言います。ada も sampai belum も不要です。"}},
+    {"text": "Tak ada apa sangat, doktor. Biasalah, demam sikit. Sebenarnya saya segan nak datang, orang lain lagi teruk.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "\"Tak ada apa sangat\" is modest with friends. A doctor may believe it and send you home. Give the facts.", "ja": "「大したことはありません」は友人になら謙遜ですが、医者は信じるかもしれません。症状を伝えましょう。"}}
+  ],
+  "ask_mc": [
+    {"text": "Tak perlu. Saya tak pergi kerja hari ini.", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "If you don't work today, you do need an MC: \"Ya, saya perlu MC.\"", "ja": "今日休むなら診断書が必要です：Ya, saya perlu MC."}},
+    {"text": "Ikut doktorlah. Kalau doktor bagi tiga hari pun saya tak tolak, dah lama tak rehat!", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "As a joke it tells her you want a holiday, not a rest. Ask for the days you need and say why.", "ja": "冗談でも「休暇がほしい」と聞こえます。必要な日数と理由を伝えましょう。"}}
+  ],
+  "confirm_instructions": [
+    {"text": "Okey. Tiga biji sekali, lepas makan, ya?", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "It's one, three times a day: \"satu biji, tiga kali sehari\". Not three at once!", "ja": "一回一錠を一日三回です。一度に三錠ではありません！"}},
+    {"text": "Okey, okey, faham. Lebih kurang samalah macam ubat yang dulu tu. Nanti kalau dah sihat saya stop.", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "Relaxed and wrong: antibiotics must be finished. When it's medicine, say the dose back, not \"lebih kurang\".", "ja": "抗生物質は飲みきる必要があります。薬のときは「だいたい」ではなく、量を復唱します。"}}
+  ],
+  "book_appt": [
+    {"text": "Saya hendak jumpa gigi doktor.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "The order is \"doktor gigi\". \"Gigi doktor\" is the doctor's own teeth!", "ja": "語順は doktor gigi です。gigi doktor は「医者の歯」です！"}},
+    {"text": "Hai, saya nak buat temu janji untuk cuci gigi saja. Rutin. Tak ada masalah apa-apa pun, kot.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "The \"kot\" gives you away. If you hide the sore tooth, they'll book fifteen minutes, not enough to treat it.", "ja": "最後の kot に不安が出ています。痛い歯を言わないと、短い予約しか取ってもらえません。"}}
+  ],
+  "reschedule": [
+    {"text": "Saya tidak boleh datang di hari Selasa. Boleh tukar?", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "For days, use \"pada\": \"pada hari Selasa\". \"Di\" is for places.", "ja": "曜日には pada を使います：pada hari Selasa。di は場所です。"}},
+    {"text": "Selasa tak jadilah, ada benda lagi penting. Nanti bila-bila saya lapang saya telefon balik, ya.", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "\"Ada benda lagi penting\" ranks them second, and \"bila-bila\" leaves the slot empty. \"Ada hal\" says enough.", "ja": "「もっと大事な用がある」と言い、いつかも未定です。ada hal だけで十分伝わります。"}}
+  ],
+  "ask_plans": [
+    {"text": "Ya. Berapa umur sebulan?", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "\"Umur\" is age. For the price, \"Berapa sebulan?\"", "ja": "umur は「年齢」です。料金は Berapa sebulan? です。"}},
+    {"text": "Tengok-tengok saja. Gim seberang jalan tu RM30 lagi murah, tahu tak?", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "He'll start defending his price before you know what's in it. Say when you'd come, and let him match a plan.", "ja": "内容を聞く前に値段の言い合いになります。来られる時間を伝えて、合うプランを聞きましょう。"}}
+  ],
+  "choose_plan": [
+    {"text": "Saya datang lepas pukul 7. Saya ambil Luar Waktu Puncak.", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "After 7 is peak time, so that plan won't let you in. Take \"Penuh\".", "ja": "7時以降は混雑時間なので、そのプランでは入れません。Penuh を選びます。"}},
+    {"text": "Awak dengar tak saya cakap tadi? Saya kerja sampai pukul 7. Nak jual pun tengoklah orang.", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "He forgot; you attacked how he does his job. Say when you can come and the plan chooses itself.", "ja": "忘れていただけなのに、仕事ぶりを責めています。来られる時間をもう一度言えばすみます。"}}
+  ],
+  "pause_request": [
+    {"text": "Saya pergi kerja di luar negara enam minggu lepas. Boleh saya stop bayar?", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Enam minggu lepas\" is six weeks ago. For the length, say \"selama enam minggu\".", "ja": "enam minggu lepas は「六週間前」です。期間は selama enam minggu と言います。"}},
+    {"text": "Enam minggu saya tak ada nanti, jadi saya tak bayarlah, ya. Bila balik baru sambung.", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "You've decided for them. They may charge you anyway, and be right. Ask if the membership can be frozen.", "ja": "自分で決めて通告しています。それでも請求されるかもしれません。休会できるかを尋ねます。"}}
+  ],
+  "describe_cold": [
+    {"text": "Saya ada batuk tiga hari depan.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Tiga hari depan\" is in the future. Say \"sudah tiga hari\".", "ja": "tiga hari depan は「三日後」です。sudah tiga hari と言います。"}},
+    {"text": "Bagi saya antibiotik yang paling kuat. Saya tahu badan saya, dulu pun makan ubat yang sama.", "bands": [3, 4], "tone": "neutral", "kind": "stance", "why": {"en": "You've skipped the symptoms and done her job. She can't sell that without a prescription; describe the cough.", "ja": "症状を言わずに薬を決めています。処方箋なしでは出せません。せきの様子を伝えましょう。"}}
+  ],
+  "ask_non_drowsy": [
+    {"text": "Okey. Saya bawa kereta, tapi saya suka mengantuk.", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "That says you like being sleepy! Ask for one that \"tak buat mengantuk\".", "ja": "「眠くなるのが好き」という意味になります。眠くならない薬を頼みましょう。"}},
+    {"text": "Eh, tak apa, sikit saja kan mengantuknya? Saya dah biasa memandu jauh, minum kopi okeylah.", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "You drive for a living, and she warned you for a reason. This is no time for \"tak apa\".", "ja": "仕事で運転するのに、警告を軽く流しています。ここで tak apa は危険です。"}}
+  ],
+  "read_back_dose": [
+    {"text": "Jadi, satu biji, tiga hari sekali, lepas makan?", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "\"Tiga hari sekali\" is once every three days. It's \"tiga kali sehari\".", "ja": "tiga hari sekali は「三日に一回」です。「一日三回」は tiga kali sehari です。"}},
+    {"text": "Satu biji, tiga kali sehari. Kalau tak jalan, saya tambah jadi dua bijilah, boleh, kan?", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "The \"kan\" asks her to agree to a double dose. Ask openly: \"Kalau tak baik, macam mana?\"", "ja": "kan で、倍の量に同意させようとしています。「治らなかったら、どうすれば？」と尋ねましょう。"}}
+  ],
+  "admit_coffee": [
+    {"text": "Ya. Saya minum kopi saja pagi ini.", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "\"Ya\" says you fasted, but coffee breaks the fast. Say \"Tidak. Saya minum kopi.\"", "ja": "ya だと「絶食した」になります。コーヒーを飲んだので Tidak. Saya minum kopi です。"}},
+    {"text": "Puasa... boleh dikatakan puasalah. Makan memang tak makan apa-apa pun.", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "\"Boleh dikatakan\" hides something, and she may not catch it. Your results depend on that coffee; name it.", "ja": "「まあ絶食と言えます」には何か隠れています。検査に関わるので、コーヒーのことをはっきり言います。"}}
+  ],
+  "ask_rebook": [
+    {"text": "Saya mahu keputusan yang salah. Boleh saya datang esok?", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "\"Salah\" is wrong. You want the right result: \"keputusan yang betul\".", "ja": "salah は「まちがった」です。正しい結果は keputusan yang betul です。"}},
+    {"text": "Tak kisahlah, nurse. Alang-alang dah datang, ambil sajalah. Tinggi sikit tak apa, kot.", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "\"Alang-alang dah datang\" is a good reason to eat, not to take a wrong test. She's offering you a better choice.", "ja": "「せっかく来たから」で不正確な検査を受けることになります。よりよい選択肢を選びましょう。"}}
+  ],
+  "ask_results": [
+    {"text": "Terima kasih. Teruk ke? Saya perlu buat apa-apa apa?", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "Use one question word: \"Apa saya perlu buat?\"", "ja": "疑問詞は一つにします：Apa saya perlu buat?"}},
+    {"text": "Nurse yakin ke bacaan tu betul? Boleh saya cakap dengan doktor terus?", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "You may speak to a doctor, but \"yakin ke\" doubts her first. Ask what it means; she'll say if you need him.", "ja": "医者と話してもよいのですが、yakin ke と先に疑っています。まず意味を尋ねましょう。"}}
+  ],
+  "describe_pain": [
+    {"text": "Bawah belakang saya sakit. Tiga minggu akan datang.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Akan datang\" is the future. Say \"sudah tiga minggu\".", "ja": "akan datang は未来です。sudah tiga minggu と言います。"}},
+    {"text": "Entahlah, sakit sana sini. Kadang ada, kadang tak ada. Mungkin sebab umur, mungkin sebab tilam.", "bands": [3, 4], "tone": "neutral", "kind": "stance", "why": {"en": "You sound easy-going, but he can't treat \"sana sini\". Tell him where, since when, and what makes it worse.", "ja": "「あちこち」では治療できません。場所、いつから、どんなときに悪くなるかを伝えます。"}}
+  ],
+  "rate_pain": [
+    {"text": "Lebih kurang 5. Duduk buat ia lega.", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "Sitting makes it worse. Walking helps: \"Jalan buat ia lega.\"", "ja": "座ると悪くなります。歩くと楽になるので Jalan buat ia lega です。"}},
+    {"text": "Alah, 1 kot. Orang lain lagi teruk. Tahan lagi ni.", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "\"Tahan lagi\" is brave, but the scale is about your pain, not theirs. A polite 1 gets the wrong exercises.", "ja": "我慢強さは立派ですが、聞かれたのは自分の痛みです。遠慮して1と言うと、治療が合わなくなります。"}}
+  ],
+  "check_exercise": [
+    {"text": "Jadi, dua kali, sepuluh kali sehari?", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "Swapped: ten times, twice a day: \"10 kali, dua kali sehari\".", "ja": "逆です。10回を一日2セット：10 kali, dua kali sehari."}},
+    {"text": "Okey, saya buat banyak-banyaklah, biar cepat baik. Sakit sikit-sikit tu saya tahan saja.", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "Hard-working, but pain means stop. Check the limit with him instead of promising more.", "ja": "がんばりは立派ですが、痛いのは「止める合図」です。多くやると言わず、限度を確かめます。"}}
+  ],
+  "say_first_visit": [
+    {"text": "Ya. Kali satu.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"First\" is \"pertama\": \"kali pertama\".", "ja": "「初めて」は pertama を使います：kali pertama."}},
+    {"text": "Ya, first time. Klinik yang biasa saya pergi tu penuh, jadi terpaksalah datang sini.", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "\"Terpaksalah datang sini\" says they are your second choice. They only need to know you're new.", "ja": "「仕方なくここに来た」と言っています。初めてだとわかれば十分です。"}}
+  ],
+  "hand_id": [
+    {"text": "Ini saya pasport.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "The owner comes after the thing: \"pasport saya\".", "ja": "持ち主は物のあとに置きます：pasport saya."}},
+    {"text": "Saya orang Jepun, mana ada IC. Tengok muka pun dah tahu, kan?", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "\"Mana ada\" and \"tengok muka pun dah tahu\" make her question look silly. She asks every patient.", "ja": "「顔を見ればわかるでしょう」と、質問をばかにしています。全員に聞いていることです。"}}
+  ],
+  "describe_symptom": [
+    {"text": "Tekak saya sakit. Dua hari sudah lepas lagi.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "Say \"sudah dua hari\".", "ja": "sudah dua hari と言います。"}},
+    {"text": "Teruk sangat, nurse. Tak tahan langsung dah. Tak pernah lagi saya sakit macam ni seumur hidup.", "bands": [3, 4], "tone": "neutral", "kind": "overdone", "why": {"en": "She has to decide how fast you're seen. \"Seumur hidup\" for a sore throat makes her doubt the rest.", "ja": "順番を決めるための質問です。のどの痛みで「生まれて初めて」と言うと、ほかの話まで信じてもらえません。"}}
+  ]
+}

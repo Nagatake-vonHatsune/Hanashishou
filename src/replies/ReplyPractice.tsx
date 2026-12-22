@@ -7,6 +7,7 @@ import { PlayContext } from '../nodes/context';
 import { Furi } from '../nodes/Furigana';
 import { ActionLine } from '../nudge/ActionLine';
 import { replyQuestions } from './practice';
+import { trapWhy } from './traps';
 import type { WeakReply } from '../app/player';
 
 /** The other person's name, or "the other person". */
@@ -46,7 +47,7 @@ export function WeakReplyCard({ reply }: { reply: WeakReply }) {
 
 /** Three to five questions on the weak replies; then a short summary and back to the conversation. */
 export function ReplyPractice({ weak, onDone }: { weak: WeakReply[]; onDone: () => void }) {
-  const { pack } = useContext(PlayContext);
+  const { pack, supportLang } = useContext(PlayContext);
   const nameOf = useNameOf();
   const qs = useMemo(() => replyQuestions(weak, pack.ladders, getProfile().level.band, nameOf), []);
   const [i, setI] = useState(0);
@@ -91,7 +92,7 @@ export function ReplyPractice({ weak, onDone }: { weak: WeakReply[]; onDone: () 
       {picked !== null && (
         <div class={`quiz-feedback card ${picked === q.answer ? 'good' : 'miss'}`}>
           <p class="verdict">{picked === q.answer ? `✓ ${t('vocab.right')}` : `✗ ${t('vocab.wrong')}`}</p>
-          <p>{t(q.explain.key, vars)}</p>
+          <p>{q.explain.why ? trapWhy({ why: q.explain.why }, supportLang) : t(q.explain.key, vars)}</p>
           <button type="button" class="btn primary wide" data-testid="reply-next" onClick={() => { setPicked(null); setI(i + 1); }}>
             {t('common.next')}
           </button>

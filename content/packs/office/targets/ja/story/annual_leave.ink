@@ -10,7 +10,7 @@ VAR rel_lim = 0
 * {band <= 2} [はい。来月14日から18日まで、休んでもいいですか。 #tone: neutral #lvl: 1 #ladder: ask_leave #speak]
 * {band <= 3} [はい、林課長。いとこの結婚式があるので、来月14日から18日までお休みをいただきたいんですが。 #tone: warm #lvl: 2 #ladder: ask_leave #speak]
 * {band >= 3} [はい、お時間ありがとうございます。来月14日から18日まで、有給休暇を取らせていただけないかと思いまして。いとこがメルボルンで結婚するんです。 #tone: warm #lvl: 3 #ladder: ask_leave #speak]
-* {band == 4} [お忙しいところお時間をいただき、ありがとうございます。実は、来月14日から18日まで有給休暇を頂戴できればと考えております。いとこがメルボルンで挙式するものでして。 #tone: warm #lvl: 4 #ladder: ask_leave #speak]
+* {band == 4} [ありがとうございます。来月の14日から18日まで、有休をいただけないでしょうか。いとこの結婚式がメルボルンであるんです。 #tone: warm #lvl: 4 #ladder: ask_leave #speak]
 * [来月、旅行に行きます。 #tone: blunt #lvl: 1]
   ~ rel_lim -= 1
   林課長：それは…報告？相談？ #explain: ask_dont_announce
@@ -34,7 +34,7 @@ VAR rel_lim = 0
   -> approved
 + {band >= 2} [承知しています。発売が10日なので、休みはその後になります。休む前に、中村さんにしっかり引き継ぎをしておきます。 #tone: warm #lvl: 3 #ladder: propose_cover #speak #vocab: 引き継ぎ]
   -> approved
-+ {band >= 3} [ごもっともです。日程は10日の発売後ですので、山場は越えているかと存じます。出発前に、中村さんへ漏れなく引き継ぎを行います。 #tone: warm #lvl: 4 #ladder: propose_cover #speak]
++ {band >= 3} [はい、なので発売の10日が終わってからにしました。中村さんにはもう話してあって、引き継ぎの資料も作ります。 #tone: warm #lvl: 4 #ladder: propose_cover #speak]
   -> approved
 
 = approved
@@ -65,7 +65,7 @@ VAR rel_lim = 0
 * {band <= 2} [中村さん、ありがとうございます。休む前にメモを渡します。 #tone: warm #lvl: 1 #ladder: thank_daniel #speak]
 * {band <= 3} [中村さん、ありがとうございます。休む前に、メモを全部送りますね。 #tone: warm #lvl: 2 #ladder: thank_daniel #speak]
 * {band >= 3} [ありがとうございます。前の週に全部説明しますね。抜けがないようにしておきます。 #tone: warm #lvl: 3 #ladder: thank_daniel #speak #vocab: 抜け]
-* {band == 4} [中村さん、ありがとうございます。助かります。前の週にすべてご説明して、抜け漏れがないようにしておきますね。 #tone: warm #lvl: 4 #ladder: thank_daniel #speak #vocab: 抜け]
+* {band == 4} [中村さん、恩に着ます。前の週に一緒に全部見ておきましょう。お土産、何がいいですか。 #tone: warm #lvl: 4 #ladder: thank_daniel #speak]
 -
 中村：了解です。メルボルン、楽しんできてください！
 日程を確認し、引き継ぎの予定を伝え、同僚にお礼を言いました。 #pattern: request #framework: summarise_propose_check
