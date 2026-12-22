@@ -42,6 +42,9 @@ export const loadFocusPack = <P extends import('../focus/types').FocusPack = imp
 /** Exam practice (English learners only for now): every set in one file, written by scripts/exam-content.ts. */
 export const loadExamBank = () => fetchJson<import('../exam/types').ExamBank>('exam/en/reading.json');
 
-/** The English primer (English learners only): the chapter list and one chapter, written by scripts/primer-content.ts. */
-export const loadPrimerIndex = () => fetchJson<import('../primer/types').PrimerIndex>('primer/en/index.json');
-export const loadPrimerChapter = (id: string) => fetchJson<import('../primer/types').PrimerChapterOut>(`primer/en/${encodeURIComponent(id)}.json`);
+/** First steps (English and Japanese learners): the chapter list and one chapter, written by scripts/primer-content.ts. */
+export const loadPrimerIndex = (target: string = currentTarget()) => fetchJson<import('../primer/types').PrimerIndex>(`primer/${target}/index.json`);
+export const loadPrimerChapter = (id: string, target: string = currentTarget()) =>
+  fetchJson<import('../primer/types').PrimerChapterOut>(`primer/${target}/${encodeURIComponent(id)}.json`);
+/** The kana and first-kanji sets (Japanese learners), written by scripts/kana-content.ts. */
+export const loadKana = () => fetchJson<import('../kana/types').KanaBank>('kana/ja.json');

@@ -1115,7 +1115,6 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `exam.skill.cross-reference` | Linking two texts | 二つの文章を結びつける |  | Menghubungkan dua teks |
 | `primer.title` | First steps | はじめての英語 | First-time English | Langkah pertama |
 | `primer.home.sub` | Beginner English in 10 short chapters | 10の短い章で学ぶ初級英語 | Beginner English learned in 10 short chapters | Bahasa Inggeris asas dalam 10 bab pendek |
-| `primer.englishOnly` | First steps is for English. Switch the language you are learning to English to use it. | 「はじめての英語」は英語用です。使うには、学習中の言語を英語に切り替えてください。 | 'First-time English' is for English. To use it, please switch the language you are studying to English. | Langkah pertama untuk bahasa Inggeris. Tukar bahasa yang anda pelajari kepada bahasa Inggeris untuk menggunakannya. |
 | `primer.intro` | Short chapters for your first steps in English. Each one gives you useful phrases, a pattern, a short conversation and a little practice, then sends you to a real conversation in the game. | 英語の第一歩のための短い章です。各章で、役立つフレーズ、文の型、短い会話、少しの練習を学び、最後にゲームの本物の会話に進みます。 | These are short chapters for the first step in English. In each chapter you learn useful phrases, a sentence pattern, a short conversation and a little practice, and at the end you go on to a real conversation in the game. | Bab pendek untuk langkah pertama anda dalam bahasa Inggeris. Setiap bab memberi frasa berguna, satu pola ayat, perbualan pendek dan sedikit latihan, kemudian membawa anda ke perbualan sebenar dalam permainan. |
 | `primer.progress` | {n} of {total} chapters finished | {total}章中{n}章を完了 | Finished {n} of {total} chapters | {n} daripada {total} bab selesai |
 | `primer.chapter` | Chapter {n} | 第{n}章 | Chapter {n} | Bab {n} |
@@ -1146,6 +1145,46 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `primer.next.pack` | More practice | もっと練習 | More practice | Latihan lagi |
 | `primer.nextChapter` | Next chapter | 次の章 | Next chapter | Bab seterusnya |
 | `primer.all` | All chapters | すべての章 | All chapters | Semua bab |
+| `primer.title.ja` | First steps in Japanese | はじめての日本語 |  | Langkah pertama bahasa Jepun |
+| `primer.title.ms` | First steps in Malay | はじめてのマレー語 |  | Langkah pertama bahasa Melayu |
+| `primer.home.sub.ja` | Kana, first kanji and 10 short chapters | かな、最初の漢字、10の短い章 |  | Kana, kanji pertama dan 10 bab pendek |
+| `primer.home.sub.ms` | The beginner course in Kata-Kata | Kata-Kataの初級コース |  | Kursus permulaan dalam Kata-Kata |
+| `primer.intro.ja` | For your first steps in Japanese. Learn the kana while you work through the chapters: each one gives you useful phrases, a pattern, a short conversation and a little practice, then sends you to a real conversation in the game. Small kana above the kanji show how to read them. | 日本語の第一歩のための章です。かなを覚えながら進めましょう。各章で、役立つフレーズ、文の型、短い会話、少しの練習を学び、最後にゲームの本物の会話に進みます。漢字の上の小さいかなが読み方です。 |  | Untuk langkah pertama anda dalam bahasa Jepun. Belajar kana sambil mengikuti bab: setiap bab memberi frasa berguna, satu pola ayat, perbualan pendek dan sedikit latihan, kemudian membawa anda ke perbualan sebenar dalam permainan. Kana kecil di atas kanji menunjukkan cara membacanya. |
+| `primer.intro.ms` | Kata-Kata is our beginner course for Malay: words, sentence patterns, dialogues and readings in 18 chapters. Start there, then come back here for longer conversations. | Kata-Kataは、マレー語の初級コースです。18の章で、単語、文の型、会話、読み物を学びます。まずそこから始めて、長い会話の練習はこちらに戻ってきましょう。 |  | Kata-Kata ialah kursus permulaan bahasa Melayu kami: perkataan, pola ayat, dialog dan bacaan dalam 18 bab. Mulakan di sana, kemudian kembali ke sini untuk perbualan yang lebih panjang. |
+| `primer.chapters` | Speaking chapters | 会話の章 |  | Bab perbualan |
+| `primer.katakata.a1` | Chapters 1 to 9 (about A1) | 第1章〜第9章（A1くらい） |  | Bab 1 hingga 9 (kira-kira A1) |
+| `primer.katakata.a1.then` | After these, try the Starter conversations here at the Foundation level. | ここまで終わったら、こちらの「入門」の会話を「基礎」レベルで試してみましょう。 |  | Selepas ini, cuba perbualan Permulaan di sini pada tahap Asas. |
+| `primer.katakata.a2` | Chapters 10 to 18 (about A2) | 第10章〜第18章（A2くらい） |  | Bab 10 hingga 18 (kira-kira A2) |
+| `primer.katakata.a2.then` | After these, you are ready for the Developing level, Focus and the class lessons. | ここまで終わったら、「成長」レベル、集中練習、授業プランに進めます。 |  | Selepas ini, anda sedia untuk tahap Berkembang, Fokus dan pelajaran kelas. |
+| `primer.katakata.words` | Bring your Kata-Kata words here | Kata-Kataの単語をここに取り込む |  | Bawa perkataan Kata-Kata anda ke sini |
+| `primer.katakata.note` | The links open Kata-Kata, our other app. It works offline too, once you have opened it. | リンクを押すと、もう一つのアプリKata-Kataが開きます。一度開けば、オフラインでも使えます。 |  | Pautan ini membuka Kata-Kata, aplikasi kami yang satu lagi. Ia juga boleh digunakan luar talian selepas anda membukanya sekali. |
+| `kana.title` | Kana and first kanji | かなと最初の漢字 |  | Kana dan kanji pertama |
+| `kana.intro` | Hiragana first, then katakana, then the kanji you meet every day. Do a set a day. | まずひらがな、次にカタカナ、それから毎日見る漢字へ。一日一セットのペースで。 |  | Hiragana dahulu, kemudian katakana, kemudian kanji yang anda temui setiap hari. Buat satu set sehari. |
+| `kana.progress` | {n} of {total} sets practised | {total}セット中{n}セットを練習済み |  | {n} daripada {total} set telah dilatih |
+| `kana.count` | {n} characters | {n}字 |  | {n} aksara |
+| `kana.script.hiragana` | Hiragana | ひらがな |  | Hiragana |
+| `kana.script.katakana` | Katakana | カタカナ |  | Katakana |
+| `kana.script.kanji` | First kanji | 最初の漢字 |  | Kanji pertama |
+| `kana.japaneseOnly` | The kana sets are for Japanese. Set "I'm learning" to Japanese in Settings to open them. | かなの練習は日本語用です。設定で「学習する言語」を日本語にすると開けます。 |  | Set kana adalah untuk bahasa Jepun. Tetapkan "Saya belajar" kepada bahasa Jepun dalam Tetapan untuk membukanya. |
+| `kana.chart` | The characters | 文字 |  | Aksara |
+| `kana.chart.how` | Tap one to hear it. Say it aloud, and write it on paper a few times. | タップすると音が聞けます。声に出して言い、紙に何回か書いてみましょう。 |  | Ketik untuk mendengarnya. Sebut dengan kuat dan tulis di atas kertas beberapa kali. |
+| `kana.chart.how.kanji` | Tap one to hear its first reading. The meaning is under it. | タップすると最初の読み方が聞けます。下に意味があります。 |  | Ketik untuk mendengar bacaan pertamanya. Maksudnya ada di bawah. |
+| `kana.showSound` | Show how to read them | 読み方を表示する |  | Tunjukkan cara membaca |
+| `kana.stop` | a silent beat | 一拍とめる |  | satu rentak senyap |
+| `kana.long` | long vowel | のばす音 |  | vokal panjang |
+| `kana.look` | Easy to mix up: | まちがえやすい文字： |  | Mudah tertukar: |
+| `kana.words` | Read these words | ことばを読みましょう |  | Baca perkataan ini |
+| `kana.practise` | Practise this set | このセットを練習する |  | Latih set ini |
+| `kana.ask.t.r` | How do you read this? | どう読みますか |  | Bagaimana membacanya? |
+| `kana.ask.t.gloss` | What does this mean? | どんな意味ですか |  | Apakah maksudnya? |
+| `kana.ask.r.t` | Which one is it? | どれですか |  | Yang mana satu? |
+| `kana.ask.gloss.t` | Which word means this? | この意味のことばはどれですか |  | Perkataan mana yang bermaksud ini? |
+| `kana.ask.sound.t` | Listen. Which one do you hear? | 聞いてください。どれですか |  | Dengar. Yang mana satu anda dengar? |
+| `kana.noVoice` | No Japanese voice on this device. The sound is: {sound} | この端末には日本語の音声がありません。音：{sound} |  | Tiada suara bahasa Jepun pada peranti ini. Bunyinya: {sound} |
+| `kana.missed` | Look at these again | もう一度見ておきましょう |  | Lihat ini sekali lagi |
+| `kana.missedAgain` | Practise the ones you missed | まちがえたものを練習する |  | Latih yang tersilap |
+| `kana.backToChart` | Back to the chart | 表に戻る |  | Kembali ke carta |
+| `primer.after.ja` | After the last chapter, play the Daily Life and Office conversations at the Foundation level. | 最後の章のあとは、「日常生活」と「オフィス」の会話を「基礎」レベルで遊んでみましょう。 |  | Selepas bab terakhir, mainkan perbualan Kehidupan Harian dan Pejabat pada tahap Asas. |
 | `classlesson.title` | Class lessons | 授業プラン |  | Pelajaran kelas |
 | `classlesson.home.sub` | A ready-made two-hour class | そのまま使える2時間の授業 |  | Kelas dua jam yang siap digunakan |
 | `classlesson.lead` | A ready-to-teach two-hour English class for each part of every chapter: two episodes with their openers, a Focus lesson on the same kind of situation, a warm-up, a trouble-spot round, a talk card and a short exam-style check. Open one on the TV and go through its seven parts. | 各章のパートごとに、そのまま教えられる2時間の英語の授業があります。導入文つきの2つのエピソード、同じ場面の集中練習レッスン、ウォームアップ、つまずきやすい点のラウンド、トークカード、短い試験形式の確認。テレビで開いて7つのパートを順に進めます。 |  | Kelas bahasa Inggeris dua jam yang sedia diajar untuk setiap bahagian setiap bab: dua episod dengan pengenalannya, pelajaran Fokus untuk situasi yang sama, aktiviti memanaskan badan, pusingan kesilapan lazim, kad perbualan dan semakan pendek gaya peperiksaan. Buka di TV dan ikut tujuh bahagiannya. |
@@ -14947,6 +14986,1365 @@ English learners only (content/primer/en/). Phrase and dialogue meanings are tra
 | `health-7.rule` | All end in "-ache" (said "ake"). Listen to the first part: head, stomach or tooth. | どれも "-ache"（「エイク」と発音）で終わります。最初の部分を聞きましょう：head、stomach、tooth。 | All end in "-ache" (said "ake"). Listen to the first part: head, stomach, tooth. | Semuanya berakhir dengan "-ache" (disebut "ake"). Dengar bahagian pertama: head, stomach atau tooth. |
 | `health-8.rule` | can't: a long, open "a" and a soft "t". fever: the f with your top teeth on your lip. | can't は長く開いた「ア」とやわらかい「t」。fever の f は上の歯を下くちびるに当てて。 | can't has a long, open "a" and a soft "t". For the f in fever, put your top teeth on your lower lip. | can't: bunyi "a" panjang dan terbuka, dan "t" lembut. fever: f dengan gigi atas di bibir bawah. |
 | `health.talk.task` | Call your manager in the morning. Say you are sick, what the problem is, since when, and that you cannot come in today. | 朝、上司に電話しましょう。病気であること、症状、いつからか、今日は出社できないことを伝えます。 | Phone your boss in the morning. Say you are sick, what the symptoms are, since when, and that you cannot come in today. | Telefon pengurus anda pada waktu pagi. Beritahu anda sakit, apa masalahnya, sejak bila, dan anda tidak dapat datang hari ini. |
+
+# First steps in Japanese
+
+Japanese learners only (content/primer/ja/ and content/kana/ja.json). The Japanese is what learners practise, with its readings in brackets; check that it is natural and that the readings are right. The English and Malay columns are the meanings and explanations. Drafts for native review.
+
+## first steps: primer/ja/01-ja-hello
+
+| Key | 日本語 | English | Bahasa Melayu |
+|---|---|---|---|
+| `title` | あいさつ | Greetings | Salam dan sapaan |
+| `summary` | 一日のあいさつ、はじめて会う人へのあいさつ、別れのあいさつをします。 | Greet people through the day, meet someone new, and leave politely. | Menyapa orang sepanjang hari, berkenalan dan meminta diri dengan sopan. |
+| `goal` |  | You can greet people at any time of day, meet someone for the first time, and leave work politely. | Anda boleh menyapa orang pada bila-bila masa, berkenalan dengan orang baharu dan meminta diri dari pejabat dengan sopan. |
+| `phrases[1]` | おはようございます。 | Good morning. | Selamat pagi. |
+| `phrases[1].note` |  | With friends and family, おはよう is enough. | Dengan kawan dan keluarga, おはよう sudah memadai. |
+| `phrases[2]` | こんにちは。 | Hello. (daytime) | Helo. (waktu siang) |
+| `phrases[2].note` |  | For neighbours, shops and visitors. To people in your own office, say おつかれさまです instead. | Untuk jiran, orang kedai dan pelawat. Kepada rakan sepejabat, sebut おつかれさまです. |
+| `phrases[3]` | こんばんは。 | Good evening. | Selamat malam. (ketika bertemu) |
+| `phrases[4]` | はじめまして。リーです。 | Nice to meet you. I'm Lee. | Selamat berkenalan. Saya Lee. |
+| `phrases[4].note` |  | Only the first time you meet. Say your own name without さん. | Hanya pada pertemuan pertama. Sebut nama sendiri tanpa さん. |
+| `phrases[5]` | よろしくお願(ねが)いします。 | Please treat me well. (I look forward to working with you.) | Mohon tunjuk ajar. (Harap dapat bekerjasama.) |
+| `phrases[5].note` |  | Said after you introduce yourself or ask a favour. English and Malay have no exact match. | Disebut selepas memperkenalkan diri atau meminta tolong. Tiada padanan tepat dalam bahasa Melayu. |
+| `phrases[6]` | お元気(げんき)ですか。 | How have you been? | Apa khabar? |
+| `phrases[6].note` |  | For someone you have not seen for a while. It is not a daily greeting like "Apa khabar?". | Untuk orang yang sudah lama tidak ditemui, bukan sapaan harian seperti "Apa khabar?". |
+| `phrases[7]` | はい、元気(げんき)です。 | Yes, I'm well. | Ya, saya sihat. |
+| `phrases[8]` | ありがとうございます。 | Thank you. | Terima kasih. |
+| `phrases[9]` | すみません。 | Excuse me. / I'm sorry. | Maafkan saya. / Tumpang tanya. |
+| `phrases[9].note` |  | Use it to call a waiter, pass someone, or say a small sorry. | Untuk memanggil pelayan, lalu di hadapan orang, atau meminta maaf bagi hal kecil. |
+| `phrases[10]` | お疲(つか)れさまです。 | Thanks for your work. (hello between colleagues) | Terima kasih atas kerja anda. (sapaan sesama rakan sekerja) |
+| `phrases[11]` | お先(さき)に失礼(しつれい)します。 | I'm leaving before you. (when you go home first) | Saya minta diri dahulu. |
+| `phrases[12]` | また明日(あした)。 | See you tomorrow. | Jumpa esok. |
+| `patterns[1]` | 田中(たなか)さん、___。 | Name + さん, then the greeting. さん is for other people, men and women, never for yourself. | Nama + さん, kemudian sapaan. さん untuk orang lain, lelaki atau perempuan, bukan untuk diri sendiri. |
+| `patterns[1].examples[1]` | 田中(たなか)さん、おはようございます。 |  |  |
+| `patterns[1].examples[2]` | 田中(たなか)さん、お疲(つか)れさまです。 |  |  |
+| `patterns[1].examples[3]` | 田中(たなか)さん、お元気(げんき)ですか。 |  |  |
+| `patterns[2]` | また___。 | また means "again". Add the time you will meet. | また bermaksud "lagi". Tambah masa anda akan berjumpa. |
+| `patterns[2].examples[1]` | また明日(あした)。 |  |  |
+| `patterns[2].examples[2]` | また来週(らいしゅう)。 |  |  |
+| `patterns[2].examples[3]` | また月曜日(げつようび)に。 |  |  |
+| `dialogue.title` |  | In the lift of your apartment building, in the morning. | Dalam lif di pangsapuri anda, pada waktu pagi. |
+| `dialogue.lines[1]` | おはようございます。 | Good morning. | Selamat pagi. |
+| `dialogue.lines[2]` | おはようございます。はじめまして。三階(さんがい)のリーです。 | Good morning. Nice to meet you. I'm Lee from the third floor. | Selamat pagi. Selamat berkenalan. Saya Lee dari tingkat tiga. |
+| `dialogue.lines[3]` | はじめまして。佐藤(さとう)です。 | Nice to meet you. I'm Sato. | Selamat berkenalan. Saya Sato. |
+| `dialogue.lines[4]` | よろしくお願(ねが)いします。 | I look forward to being your neighbour. | Harap dapat menjadi jiran yang baik. |
+| `dialogue.lines[5]` | こちらこそ、よろしくお願(ねが)いします。 | Likewise. | Saya juga. |
+| `dialogue.lines[6]` | じゃあ、失礼(しつれい)します。 | Well, excuse me. | Baiklah, saya minta diri. |
+| `dialogue.lines[7]` | いってらっしゃい。 | Have a good day. | Selamat jalan. |
+| `practice[1]` | ___、田中(たなか)さん。 | Morning: おはようございます. Day: こんにちは. Evening: こんばんは. | Pagi: おはようございます. Siang: こんにちは. Malam: こんばんは. |
+| `practice[1].options[1]` | おはようございます | Right: it is morning. | Betul: waktu pagi. |
+| `practice[1].options[2]` | こんばんは | こんばんは is for the evening. | こんばんは untuk waktu malam. |
+| `practice[1].options[3]` | お休(やす)みなさい | This is said before bed. | Ini disebut sebelum tidur. |
+| `practice[1].cue` |  | 8 a.m., at the office. | Pukul 8 pagi, di pejabat. |
+| `practice[2]` | ___。 | Leaving work first: お先(さき)に失礼(しつれい)します. The others answer お疲(つか)れさまでした. | Pulang dahulu: お先(さき)に失礼(しつれい)します. Yang lain menjawab お疲(つか)れさまでした. |
+| `practice[2].options[1]` | お先(さき)に失礼(しつれい)します | Right: you are leaving before the others. | Betul: anda pulang lebih awal daripada yang lain. |
+| `practice[2].options[2]` | さようなら | It sounds like a long goodbye. Colleagues do not say it every day. | Kedengaran seperti perpisahan yang lama. Rakan sekerja tidak menyebutnya setiap hari. |
+| `practice[2].options[3]` | いってきます | You say this when you leave home and will come back. | Ini disebut ketika keluar rumah dan akan kembali. |
+| `practice[2].cue` |  | 6 p.m. You go home; your colleagues are still working. | Pukul 6 petang. Anda pulang; rakan sekerja masih bekerja. |
+| `practice[3]` | ___。リーです。 | First meeting: はじめまして + name + です. | Pertemuan pertama: はじめまして + nama + です. |
+| `practice[3].options[1]` | はじめまして | Right: it is the first meeting. | Betul: ini pertemuan pertama. |
+| `practice[3].options[2]` | お久(ひさ)しぶりです | This means "long time no see". | Ini bermaksud "lama tidak berjumpa". |
+| `practice[3].options[3]` | ただいま | This is said when you come home. | Ini disebut apabila tiba di rumah. |
+| `practice[3].cue` |  | You meet a new client. | Anda bertemu pelanggan baharu. |
+| `practice[4]` | ___、おはようございます。 | At work, always add さん to a name, but not to your own. | Di tempat kerja, sentiasa tambah さん pada nama orang, tetapi bukan nama sendiri. |
+| `practice[4].options[1]` | 田中(たなか)さん | Right: name + さん for a colleague. | Betul: nama + さん untuk rakan sekerja. |
+| `practice[4].options[2]` | 田中(たなか) | A name alone sounds rude at work. | Nama sahaja kedengaran biadab di tempat kerja. |
+| `practice[4].options[3]` | 田中(たなか)ちゃん | ちゃん is for children and close friends. | ちゃん untuk kanak-kanak dan kawan rapat. |
+| `practice[4].cue` |  | You greet a colleague, Mr Tanaka. | Anda menyapa rakan sekerja, Encik Tanaka. |
+| `practice[5]` | どうぞ よろしく お願(ねが)いします。 | どうぞ makes it a little more polite. | どうぞ menjadikannya lebih sopan. |
+| `practice[5].distractors[1]` | ありがとう |  |  |
+| `practice[6]` | じゃあ、 また 明日(あした)。 | じゃあ = "well then". It softens the goodbye. | じゃあ = "baiklah". Perpisahan jadi lebih lembut. |
+| `practice[6].distractors[1]` | 昨日(きのう) |  |  |
+| `practice[7].options[1]` | おはようございます。 | ohayō… = good morning. | ohayō… = selamat pagi. |
+| `practice[7].options[2]` | ありがとうございます。 | arigatō… = thank you. | arigatō… = terima kasih. |
+| `practice[7].options[3]` | お疲(つか)れさまです。 | otsukare… = hello between colleagues. | otsukare… = sapaan sesama rakan sekerja. |
+| `practice[7].rule` |  | Listen to the start: おは, あり or おつ. | Dengar permulaannya: おは, あり atau おつ. |
+| `practice[8]` | はじめまして。リーです。よろしくお願(ねが)いします。 | リー is long: hold the "i" for two beats. Bow a little as you say よろしくお願(ねが)いします. | リー dipanjangkan: tahan bunyi "i" selama dua rentak. Tunduk sedikit ketika menyebut よろしくお願(ねが)いします. |
+| `practice[8].focus[1]` | リー |  |  |
+| `talk.task` |  | You meet a new neighbour in the lift. Greet them, say who you are, and say goodbye. Use your own name. | Anda bertemu jiran baharu di dalam lif. Sapa mereka, perkenalkan diri dan minta diri. Gunakan nama anda sendiri. |
+| `talk.phrases[1]` | おはようございます。 |  |  |
+| `talk.phrases[2]` | はじめまして。 |  |  |
+| `talk.phrases[3]` | よろしくお願(ねが)いします。 |  |  |
+| `talk.phrases[4]` | 失礼(しつれい)します。 |  |  |
+| `talk.models[1]` | おはようございます。はじめまして。五階(ごかい)のタンです。よろしくお願(ねが)いします。じゃあ、失礼(しつれい)します。 |  |  |
+| `talk.models[2]` | こんばんは。はじめまして。アミルです。どうぞよろしくお願(ねが)いします。じゃあ、また。 |  |  |
+
+## first steps: primer/ja/02-ja-me
+
+| Key | 日本語 | English | Bahasa Melayu |
+|---|---|---|---|
+| `title` | 自己紹介 | About me | Tentang saya |
+| `summary` | 名前、出身、仕事を言います。 | Say your name, where you are from and what you do. | Menyebut nama, asal dan pekerjaan anda. |
+| `goal` |  | You can introduce yourself, say where you come from and what your job is, and ask others the same. | Anda boleh memperkenalkan diri, menyebut asal dan pekerjaan anda, dan bertanya hal yang sama kepada orang lain. |
+| `phrases[1]` | 私(わたし)はリーです。 | I'm Lee. | Saya Lee. |
+| `phrases[1].note` |  | は is written "ha" but said "wa" here. Japanese often drops 私(わたし)は when it is clear. | は ditulis "ha" tetapi disebut "wa" di sini. Orang Jepun sering menggugurkan 私(わたし)は jika sudah jelas. |
+| `phrases[2]` | マレーシアから来(き)ました。 | I'm from Malaysia. | Saya dari Malaysia. |
+| `phrases[3]` | 会社員(かいしゃいん)です。 | I work for a company. | Saya pekerja syarikat. |
+| `phrases[4]` | エンジニアです。 | I'm an engineer. | Saya jurutera. |
+| `phrases[5]` | さくら電気(でんき)のリーです。 | I'm Lee from Sakura Denki. | Saya Lee dari Sakura Denki. |
+| `phrases[5].note` |  | At work, say the company first, then の, then your name. | Di tempat kerja, sebut nama syarikat dahulu, kemudian の, kemudian nama anda. |
+| `phrases[6]` | お名前(なまえ)は？ | May I ask your name? | Siapa nama anda? |
+| `phrases[6].note` |  | お makes it polite. Never put お on your own name: 名前(なまえ)はリーです. | お menjadikannya sopan. Jangan guna お untuk nama sendiri: 名前(なまえ)はリーです. |
+| `phrases[7]` | お仕事(しごと)は何(なん)ですか。 | What do you do? | Apakah pekerjaan anda? |
+| `phrases[8]` | 日本語(にほんご)は少(すこ)しだけです。 | I only speak a little Japanese. | Saya tahu sedikit sahaja bahasa Jepun. |
+| `phrases[9]` | 日本(にほん)は初(はじ)めてです。 | It's my first time in Japan. | Ini kali pertama saya di Jepun. |
+| `phrases[10]` | 東京(とうきょう)に住(す)んでいます。 | I live in Tokyo. | Saya tinggal di Tokyo. |
+| `phrases[11]` | こちらは同僚(どうりょう)のアミルさんです。 | This is my colleague, Amir. | Ini rakan sekerja saya, Amir. |
+| `phrases[11].note` |  | Use こちら, not これ, for a person. | Guna こちら, bukan これ, untuk orang. |
+| `patterns[1]` | 私(わたし)は___です。 | A は B です = A is B. です always comes at the end, and it does not change for I, you or they. | A は B です = A ialah B. です sentiasa di hujung ayat dan tidak berubah mengikut orang. |
+| `patterns[1].examples[1]` | 私(わたし)はリーです。 |  |  |
+| `patterns[1].examples[2]` | 私(わたし)はエンジニアです。 |  |  |
+| `patterns[1].examples[3]` | 私(わたし)はマレーシア人(じん)です。 |  |  |
+| `patterns[2]` | ___のリーです。 | の joins two nouns, and the bigger one comes first. It is the opposite of Malay: "Lee dari Sakura Denki" becomes さくら電気(でんき)のリー. | の menyambung dua kata nama, dan yang lebih besar datang dahulu. Terbalik daripada bahasa Melayu: "Lee dari Sakura Denki" menjadi さくら電気(でんき)のリー. |
+| `patterns[2].examples[1]` | さくら電気(でんき)のリーです。 |  |  |
+| `patterns[2].examples[2]` | 営業(えいぎょう)のリーです。 |  |  |
+| `patterns[2].examples[3]` | 三階(さんがい)のリーです。 |  |  |
+| `dialogue.title` |  | Your first day at a new office. | Hari pertama anda di pejabat baharu. |
+| `dialogue.lines[1]` | はじめまして。森(もり)です。お名前(なまえ)は？ | Nice to meet you. I'm Mori. May I ask your name? | Selamat berkenalan. Saya Mori. Siapa nama anda? |
+| `dialogue.lines[2]` | リーです。マレーシアから来(き)ました。 | I'm Lee. I'm from Malaysia. | Saya Lee. Saya dari Malaysia. |
+| `dialogue.lines[3]` | そうですか。お仕事(しごと)は？ | I see. And your job? | Oh, begitu. Apa pekerjaan anda? |
+| `dialogue.lines[4]` | エンジニアです。森(もり)さんは？ | I'm an engineer. And you? | Saya jurutera. Encik Mori pula? |
+| `dialogue.lines[5]` | 私(わたし)は営業(えいぎょう)です。日本(にほん)は初(はじ)めてですか。 | I'm in sales. Is this your first time in Japan? | Saya di bahagian jualan. Ini kali pertama anda di Jepun? |
+| `dialogue.lines[6]` | はい、初(はじ)めてです。よろしくお願(ねが)いします。 | Yes, it is. I look forward to working with you. | Ya, kali pertama. Harap dapat bekerjasama. |
+| `practice[1]` | 私(わたし)はエンジニア___。 | "I am a …" = … です. | "Saya (seorang) …" = … です. |
+| `practice[1].options[1]` | です | Right: noun + です. | Betul: kata nama + です. |
+| `practice[1].options[2]` | ます | ます goes with verbs: 食(た)べます. A noun takes です. | ます untuk kata kerja: 食(た)べます. Kata nama guna です. |
+| `practice[1].options[3]` | あります | あります means "there is", not "am". | あります bermaksud "ada", bukan "ialah". |
+| `practice[2]` | マレーシア___来(き)ました。 | Place + から来(き)ました = I am from … | Tempat + から来(き)ました = Saya dari … |
+| `practice[2].options[1]` | から | Right: から = from. | Betul: から = dari. |
+| `practice[2].options[2]` | まで | まで = until, as far as. | まで = hingga, sampai. |
+| `practice[2].options[3]` | で | で marks where you do something, not where you come from. | で menunjukkan tempat melakukan sesuatu, bukan asal. |
+| `practice[3]` | ___のリーです。 | Company + の + name + です. | Syarikat + の + nama + です. |
+| `practice[3].options[1]` | さくら電気(でんき) | Right: company first, then の, then your name. | Betul: syarikat dahulu, kemudian の, kemudian nama anda. |
+| `practice[3].options[2]` | 私(わたし) | 私(わたし)のリー means "my Lee". | 私(わたし)のリー bermaksud "Lee milik saya". |
+| `practice[3].options[3]` | リーさん | Do not repeat your name or add さん to it. | Jangan ulang nama sendiri atau tambah さん. |
+| `practice[3].cue` |  | You introduce yourself to a client. | Anda memperkenalkan diri kepada pelanggan. |
+| `practice[4]` | ___はアミルさんです。 | Introduce people with こちらは … です. | Perkenalkan orang dengan こちらは … です. |
+| `practice[4].options[1]` | こちら | Right: こちら is the polite word for a person here. | Betul: こちら ialah perkataan sopan untuk orang di sini. |
+| `practice[4].options[2]` | これ | これ is for things. | これ untuk benda. |
+| `practice[4].options[3]` | ここ | ここ is a place: here. | ここ ialah tempat: di sini. |
+| `practice[4].cue` |  | You introduce your colleague. | Anda memperkenalkan rakan sekerja. |
+| `practice[5]` | マレーシア から 来(き)ました。 | The place comes first, then から, then the verb at the end. | Tempat dahulu, kemudian から, kemudian kata kerja di hujung. |
+| `practice[5].distractors[1]` | まで |  |  |
+| `practice[6]` | お仕事(しごと) は 何(なん) ですか。 | か at the end makes a question. The word order stays the same. | か di hujung menjadikannya soalan. Susunan kata tidak berubah. |
+| `practice[6].distractors[1]` | ます |  |  |
+| `practice[7].options[1]` | エンジニアです。 | enjinia = an engineer. | enjinia = jurutera. |
+| `practice[7].options[2]` | マレーシアです。 | marēshia = Malaysia. | marēshia = Malaysia. |
+| `practice[7].options[3]` | 会社員(かいしゃいん)です。 | kaishain = a company employee. | kaishain = pekerja syarikat. |
+| `practice[7].rule` |  | Job or country? Listen to the first sound. | Pekerjaan atau negara? Dengar bunyi pertama. |
+| `practice[8]` | はじめまして。私(わたし)はリーです。マレーシアから来(き)ました。 | マレーシア: hold レー for two beats, ma-re-e-shi-a. | マレーシア: tahan レー selama dua rentak, ma-re-e-shi-a. |
+| `practice[8].focus[1]` | マレーシア |  |  |
+| `talk.task` |  | Introduce yourself to a new colleague: name, where you are from, your job. Then ask for their name. | Perkenalkan diri kepada rakan sekerja baharu: nama, asal dan pekerjaan. Kemudian tanya nama mereka. |
+| `talk.phrases[1]` | 私(わたし)は…です。 |  |  |
+| `talk.phrases[2]` | …から来(き)ました。 |  |  |
+| `talk.phrases[3]` | お名前(なまえ)は？ |  |  |
+| `talk.models[1]` | はじめまして。私(わたし)はタンです。マレーシアのペナンから来(き)ました。エンジニアです。お名前(なまえ)は？ |  |  |
+| `talk.models[2]` | こんにちは。営業(えいぎょう)のプリヤです。マレーシアから来(き)ました。日本(にほん)は初(はじ)めてです。よろしくお願(ねが)いします。 |  |  |
+
+## first steps: primer/ja/03-ja-help
+
+| Key | 日本語 | English | Bahasa Melayu |
+|---|---|---|---|
+| `title` | 聞き返す・助けを求める | Asking for help | Meminta bantuan |
+| `summary` | もう一度言ってもらったり、言葉の意味を聞いたりします。 | Ask someone to repeat, slow down or explain a word. | Meminta orang mengulang, bercakap perlahan atau menerangkan perkataan. |
+| `goal` |  | You can say you do not understand, ask people to repeat or slow down, and ask what a word means. | Anda boleh menyatakan anda tidak faham, meminta orang mengulang atau bercakap perlahan, dan bertanya maksud perkataan. |
+| `phrases[1]` | すみません。 | Excuse me. | Maafkan saya. |
+| `phrases[2]` | わかりません。 | I don't understand. / I don't know. | Saya tidak faham. / Saya tidak tahu. |
+| `phrases[3]` | わかりました。 | I understand. / Got it. | Saya faham. / Baiklah. |
+| `phrases[3].note` |  | Say わかりました only when you really understand. Japanese colleagues will act on it. | Sebut わかりました hanya apabila anda benar-benar faham. Rakan sekerja akan bertindak berdasarkannya. |
+| `phrases[4]` | もう一度(いちど)お願(ねが)いします。 | Once more, please. | Tolong ulang sekali lagi. |
+| `phrases[5]` | ゆっくり話(はな)してください。 | Please speak slowly. | Tolong cakap perlahan-lahan. |
+| `phrases[6]` | ここに書(か)いてください。 | Please write it here. | Tolong tulis di sini. |
+| `phrases[7]` | これは日本語(にほんご)で何(なん)ですか。 | What is this in Japanese? | Apakah ini dalam bahasa Jepun? |
+| `phrases[8]` | どういう意味(いみ)ですか。 | What does it mean? | Apakah maksudnya? |
+| `phrases[9]` | 英語(えいご)でもいいですか。 | Is English OK? | Boleh saya guna bahasa Inggeris? |
+| `phrases[10]` | 手伝(てつだ)ってください。 | Please help me. | Tolong bantu saya. |
+| `phrases[10].note` |  | For help with a task. In danger, shout 助(たす)けて! | Untuk bantuan dalam kerja. Jika dalam bahaya, jerit 助(たす)けて! |
+| `phrases[11]` | 大丈夫(だいじょうぶ)です。 | It's OK. / No, thank you. | Tidak apa-apa. / Tidak perlu, terima kasih. |
+| `phrases[11].note` |  | Often a polite "no, thank you". The bag, the receipt: 大丈夫(だいじょうぶ)です means you do not need it. | Sering bermaksud "tidak perlu" dengan sopan. Untuk beg atau resit, 大丈夫(だいじょうぶ)です bermaksud anda tidak memerlukannya. |
+| `patterns[1]` | ___をお願(ねが)いします。 | Thing + をお願(ねが)いします = "…, please". It works almost everywhere. | Benda + をお願(ねが)いします = "Tolong beri/buat …". Boleh digunakan hampir di mana-mana. |
+| `patterns[1].examples[1]` | 英語(えいご)をお願(ねが)いします。 |  |  |
+| `patterns[1].examples[2]` | 住所(じゅうしょ)をお願(ねが)いします。 |  |  |
+| `patterns[1].examples[3]` | サインをお願(ねが)いします。 |  |  |
+| `patterns[2]` | ___は日本語(にほんご)で何(なん)ですか。 | で = "in" a language. Point and say これ, or say the word you know. | で = "dalam" sesuatu bahasa. Tunjuk dan sebut これ, atau sebut perkataan yang anda tahu. |
+| `patterns[2].examples[1]` | これは日本語(にほんご)で何(なん)ですか。 |  |  |
+| `patterns[2].examples[2]` | "parcel"は日本語(にほんご)で何(なん)ですか。 |  |  |
+| `dialogue.title` |  | At a delivery counter. The staff member speaks fast. | Di kaunter penghantaran. Kakitangan bercakap laju. |
+| `dialogue.lines[1]` | こちらにご記入(きにゅう)ください。 | Please fill this in. | Sila isi di sini. |
+| `dialogue.lines[2]` | すみません、わかりません。もう一度(いちど)お願(ねが)いします。 | Sorry, I don't understand. Once more, please. | Maaf, saya tidak faham. Tolong ulang sekali lagi. |
+| `dialogue.lines[3]` | ここに、お名前(なまえ)を書(か)いてください。 | Please write your name here. | Tolong tulis nama anda di sini. |
+| `dialogue.lines[4]` | 名前(なまえ)ですね。わかりました。これは日本語(にほんご)で何(なん)ですか。 | My name. Got it. What is this in Japanese? | Nama, ya. Faham. Apakah ini dalam bahasa Jepun? |
+| `dialogue.lines[5]` | 「荷物(にもつ)」です。 | It's "nimotsu" (parcel). | "Nimotsu" (bungkusan). |
+| `dialogue.lines[6]` | にもつ。ありがとうございます。 | Nimotsu. Thank you. | Nimotsu. Terima kasih. |
+| `practice[1]` | すみません、___お願(ねが)いします。 | もう + 一度(いちど) = one more time. | もう + 一度(いちど) = sekali lagi. |
+| `practice[1].options[1]` | もう一度(いちど) | Right: once more. | Betul: sekali lagi. |
+| `practice[1].options[2]` | 一度(いちど)も | 一度(いちど)も goes with a negative: "not even once". | 一度(いちど)も digunakan dengan ayat negatif: "tidak pernah sekali pun". |
+| `practice[1].options[3]` | もう少(すこ)し | This means "a little more". | Ini bermaksud "sedikit lagi". |
+| `practice[1].cue` |  | You did not hear the announcement. | Anda tidak dengar pengumuman itu. |
+| `practice[2]` | ゆっくり話(はな)して___。 | Verb て form + ください = a polite request. | Bentuk て + ください = permintaan yang sopan. |
+| `practice[2].options[1]` | ください | Right: て + ください = please do. | Betul: て + ください = tolong buat. |
+| `practice[2].options[2]` | です | です does not follow the て form. | です tidak mengikut bentuk て. |
+| `practice[2].options[3]` | ありがとう | You are asking now, so use ください. | Anda sedang meminta, jadi guna ください. |
+| `practice[3]` | これは日本語(にほんご)___何(なん)ですか。 | Language + で: 日本語(にほんご)で, 英語(えいご)で. | Bahasa + で: 日本語(にほんご)で, 英語(えいご)で. |
+| `practice[3].options[1]` | で | Right: で = in (a language). | Betul: で = dalam (bahasa). |
+| `practice[3].options[2]` | に | に does not mark the language you use. | に tidak menunjukkan bahasa yang digunakan. |
+| `practice[3].options[3]` | を | を marks the thing you act on. | を menandakan benda yang dikenakan perbuatan. |
+| `practice[4]` | A：わかりましたか。　B：___。 | If you did not understand, say すみません first, then わかりません. | Jika tidak faham, sebut すみません dahulu, kemudian わかりません. |
+| `practice[4].options[1]` | すみません、わかりません | Right: honest and polite. | Betul: jujur dan sopan. |
+| `practice[4].options[2]` | はい、わかりました | This tells them you understood, so they will not explain again. | Ini memberitahu mereka anda faham, jadi mereka tidak akan menerangkan lagi. |
+| `practice[4].options[3]` | いいえ、大丈夫(だいじょうぶ)です | This sounds like "No need, thank you". | Ini kedengaran seperti "Tidak perlu, terima kasih". |
+| `practice[4].cue` |  | You did not understand. | Anda tidak faham. |
+| `practice[5]` | ここ に 書(か)いて ください。 | に = the place where the writing goes. | に = tempat tulisan itu diletakkan. |
+| `practice[5].distractors[1]` | を |  |  |
+| `practice[6]` | これ は どういう 意味(いみ) ですか。 | どういう意味(いみ) = what kind of meaning. | どういう意味(いみ) = maksud yang bagaimana. |
+| `practice[6].distractors[1]` | だれ |  |  |
+| `practice[7].options[1]` | わかりました。 | …mashita = understood. | …mashita = sudah faham. |
+| `practice[7].options[2]` | わかりません。 | …masen = do not understand. | …masen = tidak faham. |
+| `practice[7].options[3]` | わかりますか。 | …masu ka = do you understand? | …masu ka = adakah anda faham? |
+| `practice[7].rule` |  | The ending changes the meaning: ました, ません, ますか. | Hujung kata mengubah maksud: ました, ません, ますか. |
+| `practice[8]` | すみません、もう一度(いちど)ゆっくりお願(ねが)いします。 | ゆっくり has a small っ: stop for one beat, yu-k-ku-ri. | ゆっくり ada っ kecil: berhenti satu rentak, yu-k-ku-ri. |
+| `practice[8].focus[1]` | ゆっくり |  |  |
+| `talk.task` |  | At a city office, the officer speaks fast. Say you do not understand, ask them to repeat slowly, and ask what one word means. | Di pejabat bandar raya, pegawai bercakap laju. Nyatakan anda tidak faham, minta ulang perlahan-lahan dan tanya maksud satu perkataan. |
+| `talk.phrases[1]` | すみません、わかりません。 |  |  |
+| `talk.phrases[2]` | もう一度(いちど)お願(ねが)いします。 |  |  |
+| `talk.phrases[3]` | ゆっくり話(はな)してください。 |  |  |
+| `talk.phrases[4]` | どういう意味(いみ)ですか。 |  |  |
+| `talk.models[1]` | すみません、わかりません。もう一度(いちど)、ゆっくりお願(ねが)いします。「住所(じゅうしょ)」はどういう意味(いみ)ですか。 |  |  |
+| `talk.models[2]` | すみません、日本語(にほんご)は少(すこ)しだけです。ゆっくり話(はな)してください。ここに書(か)いてください。ありがとうございます。 |  |  |
+
+## first steps: primer/ja/04-ja-numbers
+
+| Key | 日本語 | English | Bahasa Melayu |
+|---|---|---|---|
+| `title` | 数字と値段 | Numbers and prices | Nombor dan harga |
+| `summary` | 数字、値段、電話番号を言い、物を数えます。 | Say numbers, prices and phone numbers, and count things. | Menyebut nombor, harga dan nombor telefon, serta membilang benda. |
+| `goal` |  | You can say and understand prices up to ten thousand yen and more, give a phone number, and order one, two or three of something. | Anda boleh menyebut dan memahami harga hingga sepuluh ribu yen dan lebih, memberi nombor telefon, dan memesan satu, dua atau tiga benda. |
+| `phrases[1]` | いち、に、さん、よん、ご | one, two, three, four, five | satu, dua, tiga, empat, lima |
+| `phrases[1].note` |  | 4 is よん (or し), 7 is なな (or しち), 9 is きゅう (or く). よん, なな and きゅう are the safe ones. | 4 ialah よん (atau し), 7 ialah なな (atau しち), 9 ialah きゅう (atau く). よん, なな dan きゅう paling selamat. |
+| `phrases[2]` | ろく、なな、はち、きゅう、じゅう | six, seven, eight, nine, ten | enam, tujuh, lapan, sembilan, sepuluh |
+| `phrases[3]` | 百(ひゃく)、千(せん)、一万(いちまん) | a hundred, a thousand, ten thousand | seratus, seribu, sepuluh ribu |
+| `phrases[3].note` |  | Japanese counts in 万(まん) = 10,000. So 25,000 is 二万五千(にまんごせん): "two ten-thousands, five thousand". | Bahasa Jepun membilang dengan 万(まん) = 10,000. Jadi 25,000 ialah 二万五千(にまんごせん): "dua puluh-ribu, lima ribu". |
+| `phrases[4]` | いくらですか。 | How much is it? | Berapa harganya? |
+| `phrases[5]` | 八百円(はっぴゃくえん)です。 | It's 800 yen. | 800 yen. |
+| `phrases[5].note` |  | Watch the sound changes: 三百(さんびゃく) 300, 六百(ろっぴゃく) 600, 八百(はっぴゃく) 800, 三千(さんぜん) 3,000. | Perhatikan perubahan bunyi: 三百(さんびゃく) 300, 六百(ろっぴゃく) 600, 八百(はっぴゃく) 800, 三千(さんぜん) 3,000. |
+| `phrases[6]` | 全部(ぜんぶ)でいくらですか。 | How much is it altogether? | Berapa jumlah semuanya? |
+| `phrases[7]` | 一(ひと)つください。 | One, please. | Beri saya satu. |
+| `phrases[7].note` |  | To count things use ひとつ, ふたつ, みっつ, よっつ, いつつ. It works for almost anything up to nine. | Untuk membilang benda guna ひとつ, ふたつ, みっつ, よっつ, いつつ. Boleh untuk hampir semua benda hingga sembilan. |
+| `phrases[8]` | 電話番号(でんわばんごう)は何番(なんばん)ですか。 | What is your phone number? | Berapakah nombor telefon anda? |
+| `phrases[9]` | ゼロ九(きゅう)ゼロの… | zero nine zero, … | kosong sembilan kosong, … |
+| `phrases[9].note` |  | Say each digit, and の for the dash. | Sebut setiap digit, dan の untuk tanda sengkang. |
+| `phrases[10]` | カードで払(はら)えますか。 | Can I pay by card? | Boleh bayar dengan kad? |
+| `phrases[11]` | おつりです。 | Here is your change. | Ini baki wang anda. |
+| `patterns[1]` | ___円(えん)です。 | Number + 円(えん). Build big numbers from the left: 万(まん), 千(せん), 百(ひゃく), 十(じゅう). | Nombor + 円(えん). Bina nombor besar dari kiri: 万(まん), 千(せん), 百(ひゃく), 十(じゅう). |
+| `patterns[1].examples[1]` | 五百円(ごひゃくえん)です。 |  |  |
+| `patterns[1].examples[2]` | 千二百円(せんにひゃくえん)です。 |  |  |
+| `patterns[1].examples[3]` | 三万円(さんまんえん)です。 |  |  |
+| `patterns[2]` | それを___ください。 | The number comes after を, before ください. Not "two of that" but "that, two, please". | Nombor datang selepas を, sebelum ください. Bukan "dua itu" tetapi "itu, dua, tolong". |
+| `patterns[2].examples[1]` | それを一(ひと)つください。 |  |  |
+| `patterns[2].examples[2]` | それを二(ふた)つください。 |  |  |
+| `patterns[2].examples[3]` | それを三(みっ)つください。 |  |  |
+| `dialogue.title` |  | At a bakery counter. | Di kaunter kedai roti. |
+| `dialogue.lines[1]` | いらっしゃいませ。 | Welcome. | Selamat datang. |
+| `dialogue.lines[2]` | すみません、このパンはいくらですか。 | Excuse me, how much is this bread? | Tumpang tanya, roti ini berapa? |
+| `dialogue.lines[3]` | 一(ひと)つ二百八十円(にひゃくはちじゅうえん)です。 | They're 280 yen each. | 280 yen satu. |
+| `dialogue.lines[4]` | じゃあ、三(みっ)つください。 | Then three, please. | Kalau begitu, beri saya tiga. |
+| `dialogue.lines[5]` | はい。全部(ぜんぶ)で八百四十円(はっぴゃくよんじゅうえん)です。 | OK. That's 840 yen altogether. | Baik. Semuanya 840 yen. |
+| `dialogue.lines[6]` | 千円(せんえん)でお願(ねが)いします。 | Here's 1,000 yen. | Ini 1,000 yen. |
+| `dialogue.lines[7]` | 百六十円(ひゃくろくじゅうえん)のおつりです。ありがとうございました。 | 160 yen change. Thank you. | Baki 160 yen. Terima kasih. |
+| `practice[1].options[1]` | 三百円(さんびゃくえん)です。 | sanbyaku = 300: ひゃく changes to びゃく. | sanbyaku = 300: ひゃく berubah menjadi びゃく. |
+| `practice[1].options[2]` | 六百円(ろっぴゃくえん)です。 | roppyaku = 600. | roppyaku = 600. |
+| `practice[1].options[3]` | 八百円(はっぴゃくえん)です。 | happyaku = 800. | happyaku = 800. |
+| `practice[1].rule` |  | 300 びゃく, 600 and 800 ぴゃく; the others are ひゃく. | 300 びゃく, 600 dan 800 ぴゃく; yang lain ひゃく. |
+| `practice[2].options[1]` | 七時(しちじ)です。 | shichi-ji = 7 o'clock. | shichi-ji = pukul 7. |
+| `practice[2].options[2]` | 八時(はちじ)です。 | hachi-ji = 8 o'clock. | hachi-ji = pukul 8. |
+| `practice[2].options[3]` | 一時(いちじ)です。 | ichi-ji = 1 o'clock. | ichi-ji = pukul 1. |
+| `practice[2].rule` |  | しち, はち and いち end the same way. Listen to the start. | しち, はち dan いち berakhir dengan bunyi sama. Dengar permulaannya. |
+| `practice[3]` | 15,000円(えん) = ___ | From 10,000 up, count in 万(まん). | Dari 10,000 ke atas, bilang dengan 万(まん). |
+| `practice[3].options[1]` | 一万五千円(いちまんごせんえん) | Right: one 万(まん), five 千(せん). | Betul: satu 万(まん), lima 千(せん). |
+| `practice[3].options[2]` | 十五千円(じゅうごせんえん) | Japanese does not say "fifteen thousand". Use 万(まん). | Bahasa Jepun tidak menyebut "lima belas ribu". Guna 万(まん). |
+| `practice[3].options[3]` | 五万千円(ごまんせんえん) | This is 51,000. | Ini 51,000. |
+| `practice[4]` | コーヒーを___ください。 | Things: ひとつ, ふたつ, みっつ. People: ひとり, ふたり, さんにん. | Benda: ひとつ, ふたつ, みっつ. Orang: ひとり, ふたり, さんにん. |
+| `practice[4].options[1]` | 二(ふた)つ | Right: ふたつ = two things. | Betul: ふたつ = dua benda. |
+| `practice[4].options[2]` | 二(に) | A bare number does not count things. Use ふたつ. | Nombor sahaja tidak membilang benda. Guna ふたつ. |
+| `practice[4].options[3]` | 二人(ふたり) | 二人(ふたり) counts people. | 二人(ふたり) membilang orang. |
+| `practice[5]` | これは___ですか。 | いくら = how much. いくつ = how many. | いくら = berapa harga. いくつ = berapa banyak. |
+| `practice[5].options[1]` | いくら | Right: いくら asks the price. | Betul: いくら bertanya harga. |
+| `practice[5].options[2]` | いくつ | いくつ asks how many. | いくつ bertanya berapa banyak. |
+| `practice[5].options[3]` | いつ | いつ asks when. | いつ bertanya bila. |
+| `practice[6]` | 全部(ぜんぶ) で いくら ですか。 | 全部(ぜんぶ)で = in total. | 全部(ぜんぶ)で = jumlah semua. |
+| `practice[6].distractors[1]` | を |  |  |
+| `practice[7]` | この パン を 三(みっ)つ ください。 | Thing + を + number + ください. | Benda + を + nombor + ください. |
+| `practice[7].distractors[1]` | は |  |  |
+| `practice[8]` | 全部(ぜんぶ)で千八百円(せんはっぴゃくえん)です。 | はっぴゃく: a small stop at っ, then "pya" in one beat. | はっぴゃく: berhenti seketika pada っ, kemudian "pya" dalam satu rentak. |
+| `practice[8].focus[1]` | 八百(はっぴゃく) |  |  |
+| `talk.task` |  | You are at a market stall. Ask the price of one thing, buy three, and ask for the total. | Anda di gerai pasar. Tanya harga satu barang, beli tiga dan tanya jumlahnya. |
+| `talk.phrases[1]` | これはいくらですか。 |  |  |
+| `talk.phrases[2]` | 三(みっ)つください。 |  |  |
+| `talk.phrases[3]` | 全部(ぜんぶ)でいくらですか。 |  |  |
+| `talk.models[1]` | すみません、このりんごはいくらですか。……百五十円(ひゃくごじゅうえん)ですね。じゃあ、三(みっ)つください。全部(ぜんぶ)でいくらですか。 |  |  |
+| `talk.models[2]` | これはいくらですか。……二(ふた)つください。カードで払(はら)えますか。 |  |  |
+
+## first steps: primer/ja/05-ja-time
+
+| Key | 日本語 | English | Bahasa Melayu |
+|---|---|---|---|
+| `title` | 時間と曜日 | Time and days | Masa dan hari |
+| `summary` | 時間と曜日を言い、会う約束をします。 | Tell the time, name the days, and arrange when to meet. | Menyebut masa dan hari, serta menetapkan masa untuk berjumpa. |
+| `goal` |  | You can ask and tell the time, say the day and the date, and agree on a time to meet. | Anda boleh bertanya dan memberitahu masa, menyebut hari dan tarikh, dan bersetuju tentang masa untuk berjumpa. |
+| `phrases[1]` | 今(いま)、何時(なんじ)ですか。 | What time is it now? | Sekarang pukul berapa? |
+| `phrases[2]` | 九時半(くじはん)です。 | It's half past nine. | Pukul sembilan setengah. |
+| `phrases[2].note` |  | Three hours have their own sound: 4 = よじ, 7 = しちじ, 9 = くじ. | Tiga waktu ada bunyi khas: 4 = よじ, 7 = しちじ, 9 = くじ. |
+| `phrases[3]` | 午前(ごぜん) / 午後(ごご) | a.m. / p.m. | pagi / petang |
+| `phrases[3].note` |  | It comes before the time: 午後三時(ごごさんじ), "p.m. three o'clock". | Datang sebelum waktu: 午後三時(ごごさんじ), "petang pukul tiga". |
+| `phrases[4]` | 月曜日(げつようび)、火曜日(かようび)、水曜日(すいようび) | Monday, Tuesday, Wednesday | Isnin, Selasa, Rabu |
+| `phrases[5]` | 木曜日(もくようび)、金曜日(きんようび)、土曜日(どようび)、日曜日(にちようび) | Thursday, Friday, Saturday, Sunday | Khamis, Jumaat, Sabtu, Ahad |
+| `phrases[6]` | 今日(きょう)、明日(あした)、昨日(きのう) | today, tomorrow, yesterday | hari ini, esok, semalam |
+| `phrases[7]` | 会議(かいぎ)は何時(なんじ)からですか。 | What time does the meeting start? | Mesyuarat mula pukul berapa? |
+| `phrases[8]` | 十時(じゅうじ)から十一時(じゅういちじ)までです。 | From ten to eleven. | Dari pukul sepuluh hingga sebelas. |
+| `phrases[9]` | 土曜日(どようび)はどうですか。 | How about Saturday? | Bagaimana dengan hari Sabtu? |
+| `phrases[10]` | すみません、土曜日(どようび)はちょっと…。 | Sorry, Saturday is a bit… | Maaf, hari Sabtu agak… |
+| `phrases[10].note` |  | Stopping at ちょっと… is a clear, polite "no". You need not finish the sentence. | Berhenti pada ちょっと… ialah "tidak" yang jelas dan sopan. Tidak perlu habiskan ayat. |
+| `phrases[11]` | じゃあ、三時(さんじ)に会(あ)いましょう。 | Then let's meet at three. | Kalau begitu, jom jumpa pukul tiga. |
+| `patterns[1]` | ___に会(あ)いましょう。 | Clock times, days and dates take に. 今日(きょう), 明日(あした) and 来週(らいしゅう) do not: 明日(あした)会(あ)いましょう. | Waktu jam, hari dan tarikh guna に. 今日(きょう), 明日(あした) dan 来週(らいしゅう) tidak: 明日(あした)会(あ)いましょう. |
+| `patterns[1].examples[1]` | 三時(さんじ)に会(あ)いましょう。 |  |  |
+| `patterns[1].examples[2]` | 金曜日(きんようび)に会(あ)いましょう。 |  |  |
+| `patterns[1].examples[3]` | 二十日(はつか)に会(あ)いましょう。 |  |  |
+| `patterns[2]` | ___はどうですか。 | Suggest a time with はどうですか = "how about …?". | Cadangkan masa dengan はどうですか = "bagaimana dengan …?". |
+| `patterns[2].examples[1]` | 土曜日(どようび)はどうですか。 |  |  |
+| `patterns[2].examples[2]` | 二時(にじ)はどうですか。 |  |  |
+| `patterns[2].examples[3]` | 来週(らいしゅう)はどうですか。 |  |  |
+| `dialogue.title` |  | Two colleagues plan lunch. | Dua rakan sekerja merancang makan tengah hari. |
+| `dialogue.lines[1]` | リーさん、金曜日(きんようび)に昼(ひる)ご飯(はん)を食(た)べませんか。 | Lee, shall we have lunch on Friday? | Lee, jom makan tengah hari pada hari Jumaat? |
+| `dialogue.lines[2]` | いいですね。でも、金曜日(きんようび)はちょっと…。 | That's nice. But Friday is a bit… | Bagus. Tetapi hari Jumaat agak… |
+| `dialogue.lines[3]` | じゃあ、木曜日(もくようび)はどうですか。 | Then how about Thursday? | Kalau begitu, bagaimana dengan Khamis? |
+| `dialogue.lines[4]` | 木曜日(もくようび)は大丈夫(だいじょうぶ)です。何時(なんじ)ですか。 | Thursday is fine. What time? | Khamis boleh. Pukul berapa? |
+| `dialogue.lines[5]` | 十二時(じゅうにじ)に、一階(いっかい)で会(あ)いましょう。 | Let's meet at twelve, on the ground floor. | Jom jumpa pukul dua belas di tingkat bawah. |
+| `dialogue.lines[6]` | 十二時(じゅうにじ)に一階(いっかい)ですね。わかりました。 | Twelve, ground floor. Got it. | Pukul dua belas, tingkat bawah. Baiklah. |
+| `practice[1]` | 4:00 = ___ | 4 よじ, 7 しちじ, 9 くじ. | 4 よじ, 7 しちじ, 9 くじ. |
+| `practice[1].options[1]` | よじ | Right: 4 o'clock is よじ. | Betul: pukul 4 ialah よじ. |
+| `practice[1].options[2]` | よんじ | よん loses its ん before 時(じ). | よん hilang ん sebelum 時(じ). |
+| `practice[1].options[3]` | しじ | し is not used for the hour. | し tidak digunakan untuk waktu. |
+| `practice[2]` | 三時(さんじ)___会(あ)いましょう。 | Clock time, day, date + に. | Waktu jam, hari, tarikh + に. |
+| `practice[2].options[1]` | に | Right: a clock time takes に. | Betul: waktu jam guna に. |
+| `practice[2].options[2]` | で | で marks a place where something happens. | で menunjukkan tempat sesuatu berlaku. |
+| `practice[2].options[3]` | を | を marks an object, not a time. | を menandakan objek, bukan masa. |
+| `practice[3]` | ___行(い)きます。 | Words like today, tomorrow and next week stand alone. | Perkataan seperti hari ini, esok dan minggu depan berdiri sendiri. |
+| `practice[3].options[1]` | 明日(あした) | Right: 明日(あした) takes no に. | Betul: 明日(あした) tidak perlu に. |
+| `practice[3].options[2]` | 明日(あした)に | No に after 今日(きょう), 明日(あした) or 来週(らいしゅう). | Tiada に selepas 今日(きょう), 明日(あした) atau 来週(らいしゅう). |
+| `practice[3].options[3]` | 明日(あした)で | で is not used for time like this. | で tidak digunakan untuk masa seperti ini. |
+| `practice[3].cue` |  | You will go tomorrow. | Anda akan pergi esok. |
+| `practice[4]` | A：日曜日(にちようび)はどうですか。　B：すみません、日曜日(にちようび)は___。 | Refuse a day with … はちょっと… | Tolak sesuatu hari dengan … はちょっと… |
+| `practice[4].options[1]` | ちょっと… | Right: a soft, clear no. | Betul: penolakan yang lembut dan jelas. |
+| `practice[4].options[2]` | いいえ | いいえ alone is too hard here. | いいえ sahaja terlalu keras di sini. |
+| `practice[4].options[3]` | だめです | だめです sounds like a scolding. | だめです kedengaran seperti memarahi. |
+| `practice[4].cue` |  | Sunday does not suit you. | Hari Ahad tidak sesuai untuk anda. |
+| `practice[5].options[1]` | 火曜日(かようび)です。 | kayōbi = Tuesday. | kayōbi = Selasa. |
+| `practice[5].options[2]` | 土曜日(どようび)です。 | doyōbi = Saturday. | doyōbi = Sabtu. |
+| `practice[5].options[3]` | 木曜日(もくようび)です。 | mokuyōbi = Thursday. | mokuyōbi = Khamis. |
+| `practice[5].rule` |  | Only the first part changes: か, ど or もく. | Hanya bahagian pertama berubah: か, ど atau もく. |
+| `practice[6]` | 会議(かいぎ) は 十時(じゅうじ) から 十一時(じゅういちじ) まで です。 | から = from, まで = until. Each comes after its time. | から = dari, まで = hingga. Setiap satu datang selepas waktunya. |
+| `practice[7]` | 金曜日(きんようび) の 三時(さんじ) は どう ですか。 | Big to small, joined with の: Friday's three o'clock. | Besar ke kecil, disambung dengan の: Jumaat pukul tiga. |
+| `practice[7].distractors[1]` | に |  |  |
+| `practice[8]` | 木曜日(もくようび)の二時(にじ)はどうですか。 | どう is long: do-o. Lift your voice at か. | どう dipanjangkan: do-o. Naikkan suara pada か. |
+| `practice[8].focus[1]` | どう |  |  |
+| `talk.task` |  | Arrange to meet a friend for coffee. Suggest a day and time. The first day does not suit you, so suggest another. | Aturkan pertemuan minum kopi dengan kawan. Cadangkan hari dan masa. Hari pertama tidak sesuai, jadi cadangkan hari lain. |
+| `talk.phrases[1]` | …はどうですか。 |  |  |
+| `talk.phrases[2]` | …はちょっと…。 |  |  |
+| `talk.phrases[3]` | …に会(あ)いましょう。 |  |  |
+| `talk.models[1]` | 土曜日(どようび)にコーヒーを飲(の)みませんか。……土曜日(どようび)はちょっと…。じゃあ、日曜日(にちようび)の三時(さんじ)はどうですか。……じゃあ、三時(さんじ)に駅(えき)で会(あ)いましょう。 |  |  |
+| `talk.models[2]` | 来週(らいしゅう)の水曜日(すいようび)はどうですか。六時(ろくじ)からです。……わかりました。じゃあ、水曜日(すいようび)に。 |  |  |
+
+## first steps: primer/ja/06-ja-food
+
+| Key | 日本語 | English | Bahasa Melayu |
+|---|---|---|---|
+| `title` | 食べ物と飲み物の注文 | Ordering food and drinks | Memesan makanan dan minuman |
+| `summary` | 席に着いて注文し、料理に入っているものを聞いて、お会計をします。 | Get a table, order, ask what is in a dish, and pay. | Mendapatkan meja, memesan, bertanya bahan dalam hidangan dan membayar. |
+| `goal` |  | You can order a meal, ask whether it has pork or alcohol in it, and ask for the bill. | Anda boleh memesan makanan, bertanya sama ada hidangan mengandungi daging babi atau alkohol, dan meminta bil. |
+| `phrases[1]` | 二人(ふたり)です。 | Two people. | Dua orang. |
+| `phrases[1].note` |  | The first question is 何名様(なんめいさま)ですか, "how many people?". | Soalan pertama ialah 何名様(なんめいさま)ですか, "berapa orang?". |
+| `phrases[2]` | メニューをください。 | The menu, please. | Tolong beri menu. |
+| `phrases[3]` | ラーメンを一(ひと)つお願(ねが)いします。 | One ramen, please. | Tolong beri satu ramen. |
+| `phrases[4]` | これは何(なん)ですか。 | What is this? | Ini apa? |
+| `phrases[5]` | 豚肉(ぶたにく)は入(はい)っていますか。 | Does it have pork in it? | Ada daging babi di dalamnya? |
+| `phrases[5].note` |  | Ask about soup and sauce too: スープに豚肉(ぶたにく)は入(はい)っていますか. | Tanya juga tentang sup dan sos: スープに豚肉(ぶたにく)は入(はい)っていますか. |
+| `phrases[6]` | お酒(さけ)は入(はい)っていますか。 | Does it have alcohol in it? | Ada alkohol di dalamnya? |
+| `phrases[6].note` |  | みりん and 料理酒(りょうりしゅ) in sauces contain alcohol. | みりん dan 料理酒(りょうりしゅ) dalam sos mengandungi alkohol. |
+| `phrases[7]` | 肉(にく)は食(た)べません。 | I don't eat meat. | Saya tidak makan daging. |
+| `phrases[8]` | お水(みず)をください。 | Water, please. | Tolong beri air. |
+| `phrases[8].note` |  | Water and tea are usually free. お makes the word polite. | Air dan teh biasanya percuma. お menjadikan perkataan itu sopan. |
+| `phrases[9]` | 辛(から)くないのはありますか。 | Do you have something that isn't spicy? | Ada yang tidak pedas? |
+| `phrases[10]` | いただきます。 | (before eating) | (sebelum makan) |
+| `phrases[10].note` |  | Say it before you eat, and ごちそうさまでした when you finish. | Sebut sebelum makan, dan ごちそうさまでした apabila selesai. |
+| `phrases[11]` | 持(も)ち帰(かえ)りでお願(ねが)いします。 | Takeaway, please. | Bungkus, ya. |
+| `phrases[12]` | お会計(かいけい)をお願(ねが)いします。 | The bill, please. | Tolong beri bil. |
+| `patterns[1]` | ___をください。 | Thing + をください = "…, please". お願(ねが)いします is a little more polite. | Benda + をください = "Tolong beri …". お願(ねが)いします sedikit lebih sopan. |
+| `patterns[1].examples[1]` | お茶(ちゃ)をください。 |  |  |
+| `patterns[1].examples[2]` | 水(みず)をください。 |  |  |
+| `patterns[1].examples[3]` | カレーをください。 |  |  |
+| `patterns[2]` | ___は入(はい)っていますか。 | Literally "is … inside?". Use it for anything you cannot eat. | Secara harfiah "adakah … di dalam?". Gunakan untuk apa-apa yang tidak boleh anda makan. |
+| `patterns[2].examples[1]` | 豚肉(ぶたにく)は入(はい)っていますか。 |  |  |
+| `patterns[2].examples[2]` | 卵(たまご)は入(はい)っていますか。 |  |  |
+| `patterns[2].examples[3]` | お酒(さけ)は入(はい)っていますか。 |  |  |
+| `dialogue.title` |  | A small restaurant at lunchtime. | Restoran kecil pada waktu tengah hari. |
+| `dialogue.lines[1]` | いらっしゃいませ。何名様(なんめいさま)ですか。 | Welcome. How many people? | Selamat datang. Berapa orang? |
+| `dialogue.lines[2]` | 二人(ふたり)です。すみません、このカレーに豚肉(ぶたにく)は入(はい)っていますか。 | Two. Excuse me, does this curry have pork in it? | Dua orang. Tumpang tanya, ada daging babi dalam kari ini? |
+| `dialogue.lines[3]` | はい、入(はい)っています。野菜(やさい)カレーは入(はい)っていません。 | Yes, it does. The vegetable curry doesn't. | Ya, ada. Kari sayur tiada. |
+| `dialogue.lines[4]` | じゃあ、野菜(やさい)カレーを二(ふた)つお願(ねが)いします。お水(みず)もください。 | Then two vegetable curries, please. And some water. | Kalau begitu, tolong beri dua kari sayur. Air juga, ya. |
+| `dialogue.lines[5]` | かしこまりました。 | Certainly. | Baik. |
+| `dialogue.lines[6]` | ごちそうさまでした。お会計(かいけい)をお願(ねが)いします。 | That was good, thank you. The bill, please. | Terima kasih atas hidangan. Tolong beri bil. |
+| `practice[1]` | このスープに豚肉(ぶたにく)は___か。 | Ask about ingredients with … は入(はい)っていますか. | Tanya tentang bahan dengan … は入(はい)っていますか. |
+| `practice[1].options[1]` | 入(はい)っています | Right: 入(はい)っています = is in it. | Betul: 入(はい)っています = ada di dalamnya. |
+| `practice[1].options[2]` | 入(い)れます | 入(い)れます = (someone) puts in. You ask what is already there. | 入(い)れます = (seseorang) memasukkan. Anda bertanya apa yang sudah ada. |
+| `practice[1].options[3]` | 食(た)べます | This asks if the pork eats. | Ini bertanya sama ada babi itu makan. |
+| `practice[2]` | お水(みず)___ください。 | Thing + を + ください. | Benda + を + ください. |
+| `practice[2].options[1]` | を | Right: を marks what you want. | Betul: を menandakan apa yang anda mahu. |
+| `practice[2].options[2]` | が | が goes with ほしいです or あります, not ください. | が digunakan dengan ほしいです atau あります, bukan ください. |
+| `practice[2].options[3]` | に | に marks a time or a goal. | に menandakan masa atau tujuan. |
+| `practice[3]` | A：何名様(なんめいさま)ですか。　B：___です。 | People: 一人(ひとり), 二人(ふたり), 三人(さんにん), 四人(よにん). | Orang: 一人(ひとり), 二人(ふたり), 三人(さんにん), 四人(よにん). |
+| `practice[3].options[1]` | 三人(さんにん) | Right: three people. | Betul: tiga orang. |
+| `practice[3].options[2]` | 三(みっ)つ | みっつ counts things, not people. | みっつ membilang benda, bukan orang. |
+| `practice[3].options[3]` | 三名様(さんめいさま) | 様(さま) is polite for others. Do not use it for yourself. | 様(さま) ialah hormat untuk orang lain. Jangan guna untuk diri sendiri. |
+| `practice[4]` | ___。 | Before: いただきます. After: ごちそうさまでした. | Sebelum: いただきます. Selepas: ごちそうさまでした. |
+| `practice[4].options[1]` | ごちそうさまでした | Right: thanks for the meal, said at the end. | Betul: terima kasih atas hidangan, disebut pada akhirnya. |
+| `practice[4].options[2]` | いただきます | いただきます is said before eating. | いただきます disebut sebelum makan. |
+| `practice[4].options[3]` | いらっしゃいませ | Only the staff say this. | Hanya kakitangan kedai yang menyebutnya. |
+| `practice[4].cue` |  | You finish your lunch and stand up. | Anda selesai makan tengah hari dan bangun. |
+| `practice[5]` | 野菜(やさい) カレー を 二(ふた)つ お願(ねが)いします。 | Dish + を + number + お願(ねが)いします. | Hidangan + を + nombor + お願(ねが)いします. |
+| `practice[5].distractors[1]` | 二人(ふたり) |  |  |
+| `practice[6]` | お酒(さけ) は 入(はい)って いますか。 | Use は for the thing you are worried about. | Guna は untuk benda yang anda risaukan. |
+| `practice[6].distractors[1]` | を |  |  |
+| `practice[7].options[1]` | お茶(ちゃ)をください。 | ocha = tea. | ocha = teh. |
+| `practice[7].options[2]` | お水(みず)をください。 | omizu = water. | omizu = air. |
+| `practice[7].options[3]` | お皿(さら)をください。 | osara = a plate. | osara = pinggan. |
+| `practice[7].rule` |  | Listen to the word after お. | Dengar perkataan selepas お. |
+| `practice[8]` | すみません、これに豚肉(ぶたにく)は入(はい)っていますか。 | はいって has a small っ: ha-i-t-te. Point at the dish as you ask. | はいって ada っ kecil: ha-i-t-te. Tunjuk hidangan itu ketika bertanya. |
+| `practice[8].focus[1]` | 入(はい)って |  |  |
+| `talk.task` |  | You are at a noodle shop with a friend. Order two dishes, ask about one thing you do not eat, then ask for the bill. | Anda di kedai mi bersama kawan. Pesan dua hidangan, tanya tentang satu bahan yang anda tidak makan, kemudian minta bil. |
+| `talk.phrases[1]` | 二人(ふたり)です。 |  |  |
+| `talk.phrases[2]` | …は入(はい)っていますか。 |  |  |
+| `talk.phrases[3]` | …を二(ふた)つお願(ねが)いします。 |  |  |
+| `talk.phrases[4]` | お会計(かいけい)をお願(ねが)いします。 |  |  |
+| `talk.models[1]` | 二人(ふたり)です。すみません、うどんのスープにお酒(さけ)は入(はい)っていますか。……じゃあ、うどんを二(ふた)つお願(ねが)いします。……お会計(かいけい)をお願(ねが)いします。 |  |  |
+| `talk.models[2]` | すみません、私(わたし)は肉(にく)を食(た)べません。この天(てん)ぷらに肉(にく)は入(はい)っていますか。……じゃあ、これとお茶(ちゃ)をください。 |  |  |
+
+## first steps: primer/ja/07-ja-shop
+
+| Key | 日本語 | English | Bahasa Melayu |
+|---|---|---|---|
+| `title` | 買い物 | Shopping | Membeli-belah |
+| `summary` | ほしい物、サイズ、色を聞き、店員に返事をします。 | Ask for things, sizes and colours, and say yes or no to the shop staff. | Meminta barang, saiz dan warna, serta menjawab jurujual. |
+| `goal` |  | You can ask if a shop has something, ask for another size or colour, and buy it or politely say no. | Anda boleh bertanya sama ada kedai mempunyai sesuatu, meminta saiz atau warna lain, dan membelinya atau menolak dengan sopan. |
+| `phrases[1]` | 傘(かさ)はありますか。 | Do you have umbrellas? | Ada payung? |
+| `phrases[2]` | これをください。 | I'll take this. | Saya ambil yang ini. |
+| `phrases[3]` | 見(み)ているだけです。 | I'm just looking. | Saya hanya melihat-lihat. |
+| `phrases[4]` | もっと大(おお)きいのはありますか。 | Do you have a bigger one? | Ada yang lebih besar? |
+| `phrases[4].note` |  | の means "one": 大(おお)きいの = a big one, 赤(あか)いの = a red one. | の bermaksud "yang": 大(おお)きいの = yang besar, 赤(あか)いの = yang merah. |
+| `phrases[5]` | ほかの色(いろ)はありますか。 | Do you have other colours? | Ada warna lain? |
+| `phrases[6]` | 着(き)てみてもいいですか。 | May I try it on? | Boleh saya cuba? |
+| `phrases[6].note` |  | 着(き)る is for tops and suits. For shoes and trousers say はいてみてもいいですか. | 着(き)る untuk baju dan sut. Untuk kasut dan seluar, sebut はいてみてもいいですか. |
+| `phrases[7]` | ちょっと小(ちい)さいです。 | It's a little small. | Kecil sedikit. |
+| `phrases[8]` | ちょっと高(たか)いです。 | It's a little expensive. | Mahal sedikit. |
+| `phrases[9]` | 袋(ふくろ)はいりますか。 | Do you need a bag? | Perlukan beg? |
+| `phrases[9].note` |  | Shop staff ask this. Answer お願(ねが)いします or いりません. | Jurujual bertanya begini. Jawab お願(ねが)いします atau いりません. |
+| `phrases[10]` | いりません。 | I don't need it. | Tidak perlu. |
+| `phrases[11]` | 考(かんが)えます。 | I'll think about it. | Saya fikirkan dahulu. |
+| `phrases[11].note` |  | A polite way to leave without buying. | Cara sopan untuk pergi tanpa membeli. |
+| `patterns[1]` | もっと___のはありますか。 | もっと + adjective + の = a more … one. The adjective comes before の, not after as in Malay. | もっと + kata sifat + の = yang lebih …. Kata sifat datang sebelum の, bukan selepasnya. |
+| `patterns[1].examples[1]` | もっと大(おお)きいのはありますか。 |  |  |
+| `patterns[1].examples[2]` | もっと安(やす)いのはありますか。 |  |  |
+| `patterns[1].examples[3]` | もっと軽(かる)いのはありますか。 |  |  |
+| `patterns[2]` | この___をください。 | この + noun = this …; その = that (near you); あの = that over there. この never stands alone: use これ. | この + kata nama = … ini; その = … itu (dekat anda); あの = … di sana. この tidak berdiri sendiri: guna これ. |
+| `patterns[2].examples[1]` | このシャツをください。 |  |  |
+| `patterns[2].examples[2]` | この傘(かさ)をください。 |  |  |
+| `patterns[2].examples[3]` | この赤(あか)いかばんをください。 |  |  |
+| `dialogue.title` |  | In a clothes shop. | Di kedai pakaian. |
+| `dialogue.lines[1]` | いらっしゃいませ。何(なに)かお探(さが)しですか。 | Welcome. Are you looking for something? | Selamat datang. Sedang mencari apa-apa? |
+| `dialogue.lines[2]` | この青(あお)いシャツのLサイズはありますか。 | Do you have this blue shirt in L? | Baju biru ini ada saiz L? |
+| `dialogue.lines[3]` | はい、こちらです。 | Yes, here you are. | Ada, ini dia. |
+| `dialogue.lines[4]` | 着(き)てみてもいいですか。 | May I try it on? | Boleh saya cuba? |
+| `dialogue.lines[5]` | どうぞ。……いかがですか。 | Please. … How is it? | Silakan. … Bagaimana? |
+| `dialogue.lines[6]` | ちょうどいいです。これをください。 | It's just right. I'll take it. | Muat elok. Saya ambil yang ini. |
+| `dialogue.lines[7]` | 袋(ふくろ)はいりますか。 | Do you need a bag? | Perlukan beg? |
+| `dialogue.lines[8]` | いいえ、大丈夫(だいじょうぶ)です。 | No, thank you. | Tidak, terima kasih. |
+| `practice[1]` | もっと大(おお)きい___はありますか。 | Adjective + の = the … one. | Kata sifat + の = yang …. |
+| `practice[1].options[1]` | の | Right: の stands for the thing: a bigger one. | Betul: の menggantikan benda itu: yang lebih besar. |
+| `practice[1].options[2]` | を | を cannot follow an adjective. | を tidak boleh mengikut kata sifat. |
+| `practice[1].options[3]` | は | There is already a は. You need "one". | Sudah ada は. Anda perlukan "yang". |
+| `practice[2]` | ___シャツをください。 | この + noun; これ alone. | この + kata nama; これ sahaja. |
+| `practice[2].options[1]` | この | Right: この + noun. | Betul: この + kata nama. |
+| `practice[2].options[2]` | これ | これ stands alone: これをください. | これ berdiri sendiri: これをください. |
+| `practice[2].options[3]` | ここ | ここ means "here". | ここ bermaksud "di sini". |
+| `practice[3]` | A：袋(ふくろ)はいりますか。　B：___。 | No, thank you: いいえ、大丈夫(だいじょうぶ)です. Yes: はい、お願(ねが)いします. | Tidak: いいえ、大丈夫(だいじょうぶ)です. Ya: はい、お願(ねが)いします. |
+| `practice[3].options[1]` | いいえ、大丈夫(だいじょうぶ)です | Right: a polite "no, thank you". | Betul: "tidak, terima kasih" yang sopan. |
+| `practice[3].options[2]` | はい、いいです | はい、いいです is confusing: yes or no? Avoid it. | はい、いいです mengelirukan: ya atau tidak? Elakkan. |
+| `practice[3].options[3]` | いいえ、ありません | This means "there isn't one". | Ini bermaksud "tiada". |
+| `practice[3].cue` |  | You have your own bag. | Anda ada beg sendiri. |
+| `practice[4]` | この靴(くつ)、___もいいですか。 | Upper body 着(き)る, below the waist はく, hats かぶる. | Bahagian atas 着(き)る, bawah pinggang はく, topi かぶる. |
+| `practice[4].options[1]` | はいてみて | Right: はく is for shoes, socks, trousers and skirts. | Betul: はく untuk kasut, stoking, seluar dan skirt. |
+| `practice[4].options[2]` | 着(き)てみて | 着(き)る is for shirts, coats and suits. | 着(き)る untuk baju, kot dan sut. |
+| `practice[4].options[3]` | 食(た)べてみて | That means "try eating". | Itu bermaksud "cuba makan". |
+| `practice[4].cue` |  | You want to try on shoes. | Anda mahu mencuba kasut. |
+| `practice[5]` | もっと 安(やす)い の は ありますか。 | もっと = more. It comes before the adjective. | もっと = lebih. Datang sebelum kata sifat. |
+| `practice[5].distractors[1]` | です |  |  |
+| `practice[6]` | この 赤(あか)い かばん を ください。 | この, then the colour, then the thing. Malay is the other way round: beg merah ini. | この, kemudian warna, kemudian benda. Bahasa Melayu terbalik: beg merah ini. |
+| `practice[6].distractors[1]` | これ |  |  |
+| `practice[7].options[1]` | 高(たか)いです。 | takai = expensive. | takai = mahal. |
+| `practice[7].options[2]` | 安(やす)いです。 | yasui = cheap. | yasui = murah. |
+| `practice[7].options[3]` | 小(ちい)さいです。 | chiisai = small. | chiisai = kecil. |
+| `practice[7].rule` |  | Price or size? | Harga atau saiz? |
+| `practice[8]` | すみません、もっと小(ちい)さいのはありますか。 | もっと: stop for a beat at っ. ちいさい starts with a long "chii". | もっと: berhenti serentak pada っ. ちいさい bermula dengan "chii" yang panjang. |
+| `practice[8].focus[1]` | もっと |  |  |
+| `talk.task` |  | You want a bag. Ask if they have it in another colour and a cheaper one. Then buy it, or say you will think about it. | Anda mahu sebuah beg. Tanya sama ada ada warna lain dan yang lebih murah. Kemudian beli, atau sebut anda akan fikirkan dahulu. |
+| `talk.phrases[1]` | …はありますか。 |  |  |
+| `talk.phrases[2]` | もっと…のはありますか。 |  |  |
+| `talk.phrases[3]` | これをください。 |  |  |
+| `talk.phrases[4]` | 考(かんが)えます。 |  |  |
+| `talk.models[1]` | すみません、このかばんの黒(くろ)いのはありますか。……ちょっと高(たか)いです。もっと安(やす)いのはありますか。……じゃあ、これをください。 |  |  |
+| `talk.models[2]` | すみません、もっと大(おお)きいのはありますか。……そうですか。すみません、考(かんが)えます。ありがとうございます。 |  |  |
+
+## first steps: primer/ja/08-ja-around
+
+| Key | 日本語 | English | Bahasa Melayu |
+|---|---|---|---|
+| `title` | 移動する | Getting around | Bergerak ke sana sini |
+| `summary` | 場所を聞き、電車に乗り、簡単な道案内を聞きます。 | Find a place, take the train, and follow simple directions. | Mencari tempat, menaiki tren dan mengikut arahan mudah. |
+| `goal` |  | You can ask where something is, check that you are on the right train, and follow simple directions. | Anda boleh bertanya lokasi sesuatu, memastikan anda menaiki tren yang betul, dan mengikut arahan mudah. |
+| `phrases[1]` | 駅(えき)はどこですか。 | Where is the station? | Stesen di mana? |
+| `phrases[2]` | トイレはどこですか。 | Where is the toilet? | Tandas di mana? |
+| `phrases[3]` | 東京駅(とうきょうえき)に行(い)きたいです。 | I want to go to Tokyo Station. | Saya mahu ke Stesen Tokyo. |
+| `phrases[4]` | この電車(でんしゃ)は新宿(しんじゅく)に行(い)きますか。 | Does this train go to Shinjuku? | Tren ini pergi ke Shinjuku? |
+| `phrases[5]` | 何番線(なんばんせん)ですか。 | Which platform is it? | Platform nombor berapa? |
+| `phrases[6]` | まっすぐ行(い)ってください。 | Go straight. | Jalan terus. |
+| `phrases[7]` | 右(みぎ)に曲(ま)がってください。 | Turn right. | Belok kanan. |
+| `phrases[7].note` |  | Left is 左(ひだり): 左(ひだり)に曲(ま)がってください. | Kiri ialah 左(ひだり): 左(ひだり)に曲(ま)がってください. |
+| `phrases[8]` | 次(つぎ)の駅(えき)で降(お)ります。 | I get off at the next station. | Saya turun di stesen seterusnya. |
+| `phrases[8].note` |  | You ride with に and get off at a station with で: 電車(でんしゃ)に乗(の)ります, 次(つぎ)の駅(えき)で降(お)ります. | Naik guna に, turun di stesen guna で: 電車(でんしゃ)に乗(の)ります, 次(つぎ)の駅(えき)で降(お)ります. |
+| `phrases[9]` | 歩(ある)いて何分(なんぷん)ですか。 | How many minutes on foot? | Berapa minit berjalan kaki? |
+| `phrases[10]` | ここまでお願(ねが)いします。 | To here, please. (showing a map to a taxi driver) | Tolong ke sini. (menunjukkan peta kepada pemandu teksi) |
+| `phrases[11]` | 道(みち)に迷(まよ)いました。 | I'm lost. | Saya sesat. |
+| `patterns[1]` | ___はどこですか。 | Place + はどこですか. The question word stays where the answer goes: 駅(えき)はあそこです. | Tempat + はどこですか. Kata tanya kekal di tempat jawapan: 駅(えき)はあそこです. |
+| `patterns[1].examples[1]` | 駅(えき)はどこですか。 |  |  |
+| `patterns[1].examples[2]` | 出口(でぐち)はどこですか。 |  |  |
+| `patterns[1].examples[3]` | エレベーターはどこですか。 |  |  |
+| `patterns[2]` | 駅(えき)は___です。 | Landmark + の + position. Again the reverse of Malay: "di sebelah bank" = 銀行(ぎんこう)の隣(となり). | Mercu tanda + の + kedudukan. Terbalik daripada bahasa Melayu: "di sebelah bank" = 銀行(ぎんこう)の隣(となり). |
+| `patterns[2].examples[1]` | 駅(えき)は銀行(ぎんこう)の隣(となり)です。 |  |  |
+| `patterns[2].examples[2]` | 駅(えき)は銀行(ぎんこう)の前(まえ)です。 |  |  |
+| `patterns[2].examples[3]` | 駅(えき)は銀行(ぎんこう)の後(うし)ろです。 |  |  |
+| `dialogue.title` |  | On the street near a big station. | Di jalan berdekatan stesen besar. |
+| `dialogue.lines[1]` | すみません。東口(ひがしぐち)はどこですか。 | Excuse me. Where is the east exit? | Tumpang tanya. Pintu timur di mana? |
+| `dialogue.lines[2]` | 東口(ひがしぐち)ですか。まっすぐ行(い)って、右(みぎ)に曲(ま)がってください。 | The east exit? Go straight and turn right. | Pintu timur? Jalan terus, kemudian belok kanan. |
+| `dialogue.lines[3]` | まっすぐ行(い)って、右(みぎ)ですね。 | Straight, then right. | Terus, kemudian kanan, ya. |
+| `dialogue.lines[4]` | はい。銀行(ぎんこう)の隣(となり)です。 | Yes. It's next to the bank. | Ya. Di sebelah bank. |
+| `dialogue.lines[5]` | 歩(ある)いて何分(なんぷん)ですか。 | How many minutes on foot? | Berapa minit berjalan kaki? |
+| `dialogue.lines[6]` | 五分(ごふん)ぐらいです。 | About five minutes. | Kira-kira lima minit. |
+| `dialogue.lines[7]` | ありがとうございます。 | Thank you. | Terima kasih. |
+| `practice[1]` | 次(つぎ)の駅(えき)___降(お)ります。 | Action at a place + で. | Perbuatan di sesuatu tempat + で. |
+| `practice[1].options[1]` | で | Right: getting off happens at the station: で. | Betul: turun berlaku di stesen: で. |
+| `practice[1].options[2]` | へ | へ is for a direction you go to. | へ untuk arah yang dituju. |
+| `practice[1].options[3]` | が | が would make the station get off. | が menjadikan stesen itu yang turun. |
+| `practice[2]` | 電車(でんしゃ)___乗(の)ります。 | 電車(でんしゃ)に乗(の)る, but 電車(でんしゃ)で行(い)く. | 電車(でんしゃ)に乗(の)る, tetapi 電車(でんしゃ)で行(い)く. |
+| `practice[2].options[1]` | に | Right: 乗(の)る takes に. | Betul: 乗(の)る guna に. |
+| `practice[2].options[2]` | を | English and Malay "ride the train" / "naik tren" has no particle, but Japanese needs に. | Dalam bahasa Melayu "naik tren" tiada partikel, tetapi bahasa Jepun perlukan に. |
+| `practice[2].options[3]` | で | 電車(でんしゃ)で行(い)きます is right, but 乗(の)る needs に. | 電車(でんしゃ)で行(い)きます betul, tetapi 乗(の)る perlukan に. |
+| `practice[3]` | 銀行(ぎんこう)は駅(えき)の___です。 | Place + の + 隣(となり), 前(まえ), 後(うし)ろ. | Tempat + の + 隣(となり), 前(まえ), 後(うし)ろ. |
+| `practice[3].options[1]` | 隣(となり) | Right: 駅(えき)の隣(となり) = next to the station. | Betul: 駅(えき)の隣(となり) = di sebelah stesen. |
+| `practice[3].options[2]` | 近(ちか)い | 近(ちか)い is an adjective: 駅(えき)から近(ちか)いです. | 近(ちか)い ialah kata sifat: 駅(えき)から近(ちか)いです. |
+| `practice[3].options[3]` | まっすぐ | まっすぐ = straight on. It is a direction, not a position. | まっすぐ = terus. Ini arah, bukan kedudukan. |
+| `practice[4]` | 京都(きょうと)に行(い)き___。 | Want to do: 行(い)きたい, 食(た)べたい, 見(み)たい. | Mahu melakukan: 行(い)きたい, 食(た)べたい, 見(み)たい. |
+| `practice[4].options[1]` | たいです | Right: ます form + たいです = want to. | Betul: bentuk ます + たいです = mahu. |
+| `practice[4].options[2]` | ほしいです | ほしい is for things: 傘(かさ)がほしいです. | ほしい untuk benda: 傘(かさ)がほしいです. |
+| `practice[4].options[3]` | ください | ください follows the て form: 行(い)ってください. | ください mengikut bentuk て: 行(い)ってください. |
+| `practice[4].cue` |  | You want to go to Kyoto. | Anda mahu ke Kyoto. |
+| `practice[5]` | 右(みぎ) に 曲(ま)がって ください。 | Direction + に + 曲(ま)がる. | Arah + に + 曲(ま)がる. |
+| `practice[5].distractors[1]` | で |  |  |
+| `practice[6]` | この 電車(でんしゃ) は 新宿(しんじゅく) に 行(い)きますか。 | この + thing + は, then the place + に. | この + benda + は, kemudian tempat + に. |
+| `practice[6].distractors[1]` | を |  |  |
+| `practice[7].options[1]` | 右(みぎ)に曲(ま)がってください。 | migi = right. | migi = kanan. |
+| `practice[7].options[2]` | 左(ひだり)に曲(ま)がってください。 | hidari = left. | hidari = kiri. |
+| `practice[7].options[3]` | まっすぐ行(い)ってください。 | massugu = straight. | massugu = terus. |
+| `practice[7].rule` |  | みぎ, ひだり or まっすぐ? | みぎ, ひだり atau まっすぐ? |
+| `practice[8]` | すみません、切符売(きっぷう)り場(ば)はどこですか。 | きっぷ: a short stop at っ. Say it in one breath: kip-pu-u-ri-ba. | きっぷ: berhenti seketika pada っ. Sebut dalam satu nafas: kip-pu-u-ri-ba. |
+| `practice[8].focus[1]` | 切符売(きっぷう)り場(ば) |  |  |
+| `talk.task` |  | You are at a station and want to go to a museum. Ask which train to take, which platform, and how long it takes. | Anda di stesen dan mahu ke muzium. Tanya tren mana, platform mana dan berapa lama. |
+| `talk.phrases[1]` | …に行(い)きたいです。 |  |  |
+| `talk.phrases[2]` | 何番線(なんばんせん)ですか。 |  |  |
+| `talk.phrases[3]` | …何分(なんぷん)ですか。 |  |  |
+| `talk.models[1]` | すみません、上野(うえの)に行(い)きたいです。何番線(なんばんせん)ですか。……二番線(にばんせん)ですね。何分(なんぷん)ぐらいですか。ありがとうございます。 |  |  |
+| `talk.models[2]` | すみません、この電車(でんしゃ)は上野(うえの)に行(い)きますか。……そうですか。美術館(びじゅつかん)は駅(えき)から歩(ある)いて何分(なんぷん)ですか。 |  |  |
+
+## first steps: primer/ja/09-ja-work
+
+| Key | 日本語 | English | Bahasa Melayu |
+|---|---|---|---|
+| `title` | 職場で | At work | Di tempat kerja |
+| `summary` | 同僚に頼んだり、許可をもらったり、今していることを言ったりします。 | Ask colleagues to do things, ask permission, and say what you are doing. | Meminta rakan sekerja melakukan sesuatu, meminta izin dan menyebut apa yang sedang anda lakukan. |
+| `goal` |  | You can ask for something politely at work, ask permission, and say what you are doing now and what is finished. | Anda boleh meminta sesuatu dengan sopan di tempat kerja, meminta izin, dan menyebut apa yang sedang dilakukan dan apa yang sudah siap. |
+| `phrases[1]` | 今(いま)、いいですか。 | Do you have a moment? | Ada masa sekejap? |
+| `phrases[1].note` |  | Ask this before you start talking to a busy person. | Tanya begini sebelum bercakap dengan orang yang sibuk. |
+| `phrases[2]` | これをコピーしてください。 | Please copy this. | Tolong buat salinan ini. |
+| `phrases[3]` | 手伝(てつだ)いましょうか。 | Shall I help? | Boleh saya bantu? |
+| `phrases[4]` | ここに座(すわ)ってもいいですか。 | May I sit here? | Boleh saya duduk di sini? |
+| `phrases[5]` | はい、どうぞ。 | Yes, please do. | Ya, silakan. |
+| `phrases[6]` | 今(いま)、会議中(かいぎちゅう)です。 | (Someone) is in a meeting now. | Sedang bermesyuarat sekarang. |
+| `phrases[7]` | 今(いま)、書(か)いています。 | I'm writing it now. | Saya sedang menulisnya. |
+| `phrases[8]` | もう終(お)わりました。 | It's finished already. | Sudah siap. |
+| `phrases[9]` | まだです。 | Not yet. | Belum. |
+| `phrases[10]` | 少々(しょうしょう)お待(ま)ちください。 | Please wait a moment. (to clients) | Sila tunggu sebentar. (kepada pelanggan) |
+| `phrases[10].note` |  | To a colleague, ちょっと待(ま)ってください is enough. | Kepada rakan sekerja, ちょっと待(ま)ってください sudah memadai. |
+| `phrases[11]` | 承知(しょうち)しました。 | Certainly. (to your boss or a client) | Baik. (kepada ketua atau pelanggan) |
+| `phrases[11].note` |  | わかりました is fine with colleagues. 了解(りょうかい)です can sound too casual to a boss. | わかりました sesuai dengan rakan sekerja. 了解(りょうかい)です boleh kedengaran terlalu santai kepada ketua. |
+| `phrases[12]` | 遅(おく)れてすみません。 | Sorry I'm late. | Maaf saya lambat. |
+| `patterns[1]` | ___てもいいですか。 | て form + もいいですか = "may I …?". Answer はい、どうぞ, or すみません、ちょっと… for no. | Bentuk て + もいいですか = "boleh saya …?". Jawab はい、どうぞ, atau すみません、ちょっと… untuk tidak. |
+| `patterns[1].examples[1]` | 座(すわ)ってもいいですか。 |  |  |
+| `patterns[1].examples[2]` | 帰(かえ)ってもいいですか。 |  |  |
+| `patterns[1].examples[3]` | 使(つか)ってもいいですか。 |  |  |
+| `patterns[2]` | 今(いま)、___ています。 | て form + います = doing it now, like "sedang". For finished work use ました. | Bentuk て + います = sedang melakukannya. Untuk kerja yang sudah siap guna ました. |
+| `patterns[2].examples[1]` | 今(いま)、書(か)いています。 |  |  |
+| `patterns[2].examples[2]` | 今(いま)、調(しら)べています。 |  |  |
+| `patterns[2].examples[3]` | 今(いま)、待(ま)っています。 |  |  |
+| `dialogue.title` |  | In the office, before a meeting. | Di pejabat, sebelum mesyuarat. |
+| `dialogue.lines[1]` | リーさん、今(いま)、いいですか。 | Lee, do you have a moment? | Lee, ada masa sekejap? |
+| `dialogue.lines[2]` | はい、何(なん)でしょうか。 | Yes, what is it? | Ya, ada apa? |
+| `dialogue.lines[3]` | 会議(かいぎ)の資料(しりょう)はもうできましたか。 | Are the meeting papers ready? | Bahan mesyuarat sudah siap? |
+| `dialogue.lines[4]` | すみません、まだです。今(いま)、作(つく)っています。三時(さんじ)までに送(おく)ります。 | Sorry, not yet. I'm making them now. I'll send them by three. | Maaf, belum. Saya sedang menyediakannya. Saya hantar sebelum pukul tiga. |
+| `dialogue.lines[5]` | わかりました。手伝(てつだ)いましょうか。 | OK. Shall I help? | Baik. Boleh saya bantu? |
+| `dialogue.lines[6]` | ありがとうございます。じゃあ、これをコピーしてください。 | Thank you. Then please copy this. | Terima kasih. Kalau begitu, tolong buat salinan ini. |
+| `practice[1]` | ここに座(すわ)っ___か。 | Permission: て + もいいですか. | Izin: て + もいいですか. |
+| `practice[1].options[1]` | てもいいです | Right: may I …? | Betul: boleh saya …? |
+| `practice[1].options[2]` | てください | This asks the other person to sit. | Ini meminta orang lain duduk. |
+| `practice[1].options[3]` | ています | This asks "are you sitting?". | Ini bertanya "adakah anda sedang duduk?". |
+| `practice[1].cue` |  | You want to sit down. | Anda mahu duduk. |
+| `practice[2]` | A：もう終(お)わりましたか。　B：いいえ、___です。 | もう…ました = already. まだです = not yet. | もう…ました = sudah. まだです = belum. |
+| `practice[2].options[1]` | まだ | Right: まだです = not yet. | Betul: まだです = belum. |
+| `practice[2].options[2]` | もう | もう means "already". | もう bermaksud "sudah". |
+| `practice[2].options[3]` | ない | Say まだです, not ないです. | Sebut まだです, bukan ないです. |
+| `practice[3]` | ___。 | To a boss: 承知(しょうち)しました. To colleagues: わかりました. | Kepada ketua: 承知(しょうち)しました. Kepada rakan sekerja: わかりました. |
+| `practice[3].options[1]` | 承知(しょうち)しました | Right: polite for a boss or client. | Betul: sopan untuk ketua atau pelanggan. |
+| `practice[3].options[2]` | うん、いいよ | This is for friends and family. | Ini untuk kawan dan keluarga. |
+| `practice[3].options[3]` | 大丈夫(だいじょうぶ)です | It can sound like "no need". | Boleh kedengaran seperti "tidak perlu". |
+| `practice[3].cue` |  | Your manager asks you to send a file today. | Pengurus meminta anda menghantar fail hari ini. |
+| `practice[4]` | 今(いま)、レポートを書(か)い___。 | Now, in progress: ています. | Sekarang, sedang berlangsung: ています. |
+| `practice[4].options[1]` | ています | Right: in progress now. | Betul: sedang berlangsung. |
+| `practice[4].options[2]` | ました | ました means you finished writing. | ました bermaksud anda sudah selesai menulis. |
+| `practice[4].options[3]` | てください | This asks someone else to write. | Ini meminta orang lain menulis. |
+| `practice[5]` | 三時(さんじ) までに 送(おく)ります。 | までに = by a deadline. まで = until, all the way to that time. | までに = sebelum/selewat-lewatnya. まで = hingga, sepanjang masa itu. |
+| `practice[5].distractors[1]` | まで |  |  |
+| `practice[6]` | この 部屋(へや) を 使(つか)っても いいですか。 | Thing + を + て form + もいいですか. | Benda + を + bentuk て + もいいですか. |
+| `practice[6].distractors[1]` | です |  |  |
+| `practice[7].options[1]` | もう送(おく)りました。 | okurimashita = sent. | okurimashita = sudah dihantar. |
+| `practice[7].options[2]` | 今(いま)、送(おく)っています。 | okutte imasu = sending now. | okutte imasu = sedang dihantar. |
+| `practice[7].options[3]` | あとで送(おく)ります。 | okurimasu = will send. | okurimasu = akan dihantar. |
+| `practice[7].rule` |  | Listen for もう, 今(いま) or あとで, and the ending. | Dengar もう, 今(いま) atau あとで, dan hujung kata. |
+| `practice[8]` | すみません、今(いま)、いいですか。 | いい is long. Drop your voice a little at すみません, then pause. | いい dipanjangkan. Rendahkan sedikit suara pada すみません, kemudian berhenti seketika. |
+| `practice[8].focus[1]` | いいですか |  |  |
+| `talk.task` |  | You want to use the meeting room and you need a colleague to print something. Ask both politely, and say what you are working on. | Anda mahu menggunakan bilik mesyuarat dan memerlukan rakan sekerja mencetak sesuatu. Minta kedua-duanya dengan sopan dan sebut apa yang sedang anda lakukan. |
+| `talk.phrases[1]` | 今(いま)、いいですか。 |  |  |
+| `talk.phrases[2]` | …てもいいですか。 |  |  |
+| `talk.phrases[3]` | …てください。 |  |  |
+| `talk.phrases[4]` | 今(いま)、…ています。 |  |  |
+| `talk.models[1]` | すみません、今(いま)、いいですか。会議室(かいぎしつ)を使(つか)ってもいいですか。……ありがとうございます。それから、これを印刷(いんさつ)してください。今(いま)、資料(しりょう)を作(つく)っています。 |  |  |
+| `talk.models[2]` | 森(もり)さん、すみません。二時(にじ)から会議室(かいぎしつ)を使(つか)ってもいいですか。それから、この資料(しりょう)を五枚(ごまい)コピーしてください。お願(ねが)いします。 |  |  |
+
+## first steps: primer/ja/10-ja-health
+
+| Key | 日本語 | English | Bahasa Melayu |
+|---|---|---|---|
+| `title` | 体調が悪いとき | Feeling unwell | Kurang sihat |
+| `summary` | 痛いところを言い、会社を休む連絡をして、薬の飲み方を聞きます。 | Say what hurts, call in sick, and understand how to take medicine. | Menyebut bahagian yang sakit, memberitahu tidak dapat bekerja dan memahami cara makan ubat. |
+| `goal` |  | You can say what is wrong and since when, ask for time off, and follow simple instructions about medicine. | Anda boleh menyebut masalah anda dan sejak bila, meminta cuti, dan mengikut arahan mudah tentang ubat. |
+| `phrases[1]` | 頭(あたま)が痛(いた)いです。 | I have a headache. | Saya sakit kepala. |
+| `phrases[2]` | 熱(ねつ)があります。 | I have a fever. | Saya demam. |
+| `phrases[3]` | 気分(きぶん)が悪(わる)いです。 | I feel sick. | Saya rasa tidak sihat. |
+| `phrases[4]` | 昨日(きのう)からです。 | Since yesterday. | Sejak semalam. |
+| `phrases[5]` | 今日(きょう)、休(やす)んでもいいですか。 | May I take today off? | Boleh saya bercuti hari ini? |
+| `phrases[6]` | 病院(びょういん)に行(い)きます。 | I'm going to the hospital. | Saya pergi ke hospital. |
+| `phrases[6].note` |  | Japanese people say 病院(びょういん) for a small clinic too. | Orang Jepun menyebut 病院(びょういん) untuk klinik kecil juga. |
+| `phrases[7]` | アレルギーがあります。 | I have an allergy. | Saya ada alahan. |
+| `phrases[8]` | 一日(いちにち)三回(さんかい)、飲(の)んでください。 | Take it three times a day. | Ambil tiga kali sehari. |
+| `phrases[8].note` |  | You "drink" medicine in Japanese, even tablets: 薬(くすり)を飲(の)みます. | Dalam bahasa Jepun ubat "diminum", termasuk pil: 薬(くすり)を飲(の)みます. |
+| `phrases[9]` | 食後(しょくご)に飲(の)んでください。 | Take it after meals. | Ambil ubat ini selepas makan. |
+| `phrases[9].note` |  | 食前(しょくぜん) = before meals, 食後(しょくご) = after meals. Look for these words on the bag. | 食前(しょくぜん) = sebelum makan, 食後(しょくご) = selepas makan. Cari perkataan ini pada beg ubat. |
+| `phrases[10]` | お大事(だいじ)に。 | Take care. / Get well soon. | Semoga cepat sembuh. |
+| `phrases[11]` | 救急車(きゅうきゅうしゃ)を呼(よ)んでください。 | Please call an ambulance. | Tolong panggil ambulans. |
+| `phrases[11].note` |  | The number in Japan is 119. | Nombor di Jepun ialah 119. |
+| `patterns[1]` | ___が痛(いた)いです。 | Body part + が痛(いた)いです. You do not say "my": 頭(あたま)が痛(いた)いです. | Bahagian badan + が痛(いた)いです. Tidak perlu sebut "saya punya": 頭(あたま)が痛(いた)いです. |
+| `patterns[1].examples[1]` | 頭(あたま)が痛(いた)いです。 |  |  |
+| `patterns[1].examples[2]` | おなかが痛(いた)いです。 |  |  |
+| `patterns[1].examples[3]` | のどが痛(いた)いです。 |  |  |
+| `patterns[2]` | ___からです。 | から = since, from. Answer いつからですか with it. | から = sejak, dari. Gunakannya untuk menjawab いつからですか. |
+| `patterns[2].examples[1]` | 昨日(きのう)からです。 |  |  |
+| `patterns[2].examples[2]` | 今朝(けさ)からです。 |  |  |
+| `patterns[2].examples[3]` | 月曜日(げつようび)からです。 |  |  |
+| `dialogue.title` |  | At a clinic. | Di klinik. |
+| `dialogue.lines[1]` | どうしましたか。 | What's the matter? | Kenapa? |
+| `dialogue.lines[2]` | のどが痛(いた)いです。熱(ねつ)もあります。 | My throat hurts. I have a fever too. | Tekak saya sakit. Saya demam juga. |
+| `dialogue.lines[3]` | いつからですか。 | Since when? | Sejak bila? |
+| `dialogue.lines[4]` | 昨日(きのう)からです。 | Since yesterday. | Sejak semalam. |
+| `dialogue.lines[5]` | 薬(くすり)のアレルギーはありますか。 | Do you have any drug allergies? | Ada alahan ubat? |
+| `dialogue.lines[6]` | いいえ、ありません。 | No, I don't. | Tidak ada. |
+| `dialogue.lines[7]` | この薬(くすり)を一日(いちにち)三回(さんかい)、食後(しょくご)に飲(の)んでください。 | Take this medicine three times a day, after meals. | Ambil ubat ini tiga kali sehari, selepas makan. |
+| `dialogue.lines[8]` | 三回(さんかい)、食後(しょくご)ですね。わかりました。 | Three times, after meals. I see. | Tiga kali, selepas makan. Faham. |
+| `dialogue.lines[9]` | お大事(だいじ)に。 | Take care. | Semoga cepat sembuh. |
+| `practice[1]` | おなか___痛(いた)いです。 | Part of the body + が + 痛(いた)いです. | Bahagian badan + が + 痛(いた)いです. |
+| `practice[1].options[1]` | が | Right: が marks the part that hurts. | Betul: が menandakan bahagian yang sakit. |
+| `practice[1].options[2]` | を | 痛(いた)い is an adjective, so it takes が, not を. | 痛(いた)い ialah kata sifat, jadi guna が, bukan を. |
+| `practice[1].options[3]` | に | に does not mark what hurts. | に tidak menandakan apa yang sakit. |
+| `practice[2]` | 薬(くすり)を___ください。 | 薬(くすり)を飲(の)む = take medicine. | 薬(くすり)を飲(の)む = makan ubat. |
+| `practice[2].options[1]` | 飲(の)んで | Right: Japanese "drinks" medicine. | Betul: ubat "diminum" dalam bahasa Jepun. |
+| `practice[2].options[2]` | 食(た)べて | Malay says "makan ubat", but Japanese does not eat medicine. | Bahasa Melayu menyebut "makan ubat", tetapi bahasa Jepun tidak. |
+| `practice[2].options[3]` | 取(と)って | English "take medicine" does not become 取(と)る. | "Take medicine" tidak menjadi 取(と)る. |
+| `practice[3]` | A：いつからですか。　B：今朝(けさ)___です。 | Time + からです = since … | Masa + からです = sejak … |
+| `practice[3].options[1]` | から | Right: since this morning. | Betul: sejak pagi tadi. |
+| `practice[3].options[2]` | まで | まで = until. | まで = hingga. |
+| `practice[3].options[3]` | ごろ | ごろ = around a time. It does not mean "since". | ごろ = lebih kurang waktu. Bukan "sejak". |
+| `practice[4]` | 熱(ねつ)が___。 | 熱(ねつ), アレルギー, 予約(よやく) + があります. | 熱(ねつ), アレルギー, 予約(よやく) + があります. |
+| `practice[4].options[1]` | あります | Right: Japanese says a fever "exists". | Betul: bahasa Jepun menyebut demam itu "ada". |
+| `practice[4].options[2]` | です | 熱(ねつ)がです is not a sentence. | 熱(ねつ)がです bukan ayat. |
+| `practice[4].options[3]` | います | います is for people and animals. | います untuk orang dan haiwan. |
+| `practice[5]` | 今日(きょう) 会社(かいしゃ) を 休(やす)んでも いいですか。 | 会社(かいしゃ)を休(やす)む = take a day off work. | 会社(かいしゃ)を休(やす)む = bercuti dari kerja. |
+| `practice[5].distractors[1]` | に |  |  |
+| `practice[6]` | 一日(いちにち) に 二回(にかい) 飲(の)みます。 | Period + に + number of times. | Tempoh + に + bilangan kali. |
+| `practice[6].distractors[1]` | から |  |  |
+| `practice[7].options[1]` | 食後(しょくご)に飲(の)んでください。 | shokugo = after meals. | shokugo = selepas makan. |
+| `practice[7].options[2]` | 食前(しょくぜん)に飲(の)んでください。 | shokuzen = before meals. | shokuzen = sebelum makan. |
+| `practice[7].options[3]` | 寝(ね)る前(まえ)に飲(の)んでください。 | neru mae = before bed. | neru mae = sebelum tidur. |
+| `practice[7].rule` |  | This matters for medicine: listen twice, then repeat it back. | Ini penting untuk ubat: dengar dua kali, kemudian ulang semula. |
+| `practice[8]` | すみません、昨日(きのう)から頭(あたま)が痛(いた)いです。 | いたい has three beats: i-ta-i. Say when it started first, then what hurts. | いたい ada tiga rentak: i-ta-i. Sebut sejak bila dahulu, kemudian apa yang sakit. |
+| `practice[8].focus[1]` | 痛(いた)い |  |  |
+| `talk.task` |  | Call your manager. Say you feel unwell and since when, ask for the day off, and say you will go to a clinic. | Telefon pengurus anda. Sebut anda tidak sihat dan sejak bila, minta cuti hari ini, dan sebut anda akan ke klinik. |
+| `talk.phrases[1]` | …が痛(いた)いです。 |  |  |
+| `talk.phrases[2]` | …からです。 |  |  |
+| `talk.phrases[3]` | 休(やす)んでもいいですか。 |  |  |
+| `talk.phrases[4]` | 病院(びょういん)に行(い)きます。 |  |  |
+| `talk.models[1]` | おはようございます。リーです。すみません、昨日(きのう)から熱(ねつ)があります。今日(きょう)、休(やす)んでもいいですか。これから病院(びょういん)に行(い)きます。 |  |  |
+| `talk.models[2]` | おはようございます。アミルです。今朝(けさ)からおなかが痛(いた)いです。すみませんが、今日(きょう)は休(やす)んでもいいですか。午後(ごご)、病院(びょういん)に行(い)きます。 |  |  |
+
+## first steps: kana/ja
+
+| Key | 日本語 | English | Bahasa Melayu |
+|---|---|---|---|
+| `sets[1].title` | あ行・か行 | A and KA rows | Baris A dan KA |
+| `sets[1].chars[1]` | あ (a) |  |  |
+| `sets[1].chars[2]` | い (i) |  |  |
+| `sets[1].chars[3]` | う (u) |  |  |
+| `sets[1].chars[4]` | え (e) |  |  |
+| `sets[1].chars[5]` | お (o) |  |  |
+| `sets[1].chars[6]` | か (ka) |  |  |
+| `sets[1].chars[7]` | き (ki) |  |  |
+| `sets[1].chars[8]` | く (ku) |  |  |
+| `sets[1].chars[9]` | け (ke) |  |  |
+| `sets[1].chars[10]` | こ (ko) |  |  |
+| `sets[1].words[1]` | あお (ao) | blue | biru |
+| `sets[1].words[2]` | いえ (ie) | house | rumah |
+| `sets[1].words[3]` | かお (kao) | face | muka |
+| `sets[1].words[4]` | えき (eki) | station | stesen |
+| `sets[1].words[5]` | いけ (ike) | pond | kolam |
+| `sets[1].words[6]` | あき (aki) | autumn | musim luruh |
+| `sets[1].words[7]` | こえ (koe) | voice | suara |
+| `sets[1].words[8]` | うえ (ue) | above, top | atas |
+| `sets[1].words[9]` | いか (ika) | squid | sotong |
+| `sets[1].words[10]` | きく (kiku) | to listen | mendengar |
+| `sets[1].look[1]` | あお |  |  |
+| `sets[1].look[2]` | いこ |  |  |
+| `sets[1].look[3]` | きけ |  |  |
+| `sets[1].note` |  | Japanese has five vowels, close to Malay a, i, u, e (as in "esok" said clearly) and o. Every kana is one beat. | Bahasa Jepun ada lima vokal, hampir sama dengan a, i, u, e taling dan o dalam bahasa Melayu. Setiap kana satu rentak. |
+| `sets[2].title` | さ行・た行 | SA and TA rows | Baris SA dan TA |
+| `sets[2].chars[1]` | さ (sa) |  |  |
+| `sets[2].chars[2]` | し (shi) |  |  |
+| `sets[2].chars[3]` | す (su) |  |  |
+| `sets[2].chars[4]` | せ (se) |  |  |
+| `sets[2].chars[5]` | そ (so) |  |  |
+| `sets[2].chars[6]` | た (ta) |  |  |
+| `sets[2].chars[7]` | ち (chi) |  |  |
+| `sets[2].chars[8]` | つ (tsu) |  |  |
+| `sets[2].chars[9]` | て (te) |  |  |
+| `sets[2].chars[10]` | と (to) |  |  |
+| `sets[2].words[1]` | あさ (asa) | morning | pagi |
+| `sets[2].words[2]` | すし (sushi) | sushi | sushi |
+| `sets[2].words[3]` | くち (kuchi) | mouth | mulut |
+| `sets[2].words[4]` | いす (isu) | chair | kerusi |
+| `sets[2].words[5]` | つき (tsuki) | moon | bulan |
+| `sets[2].words[6]` | しお (shio) | salt | garam |
+| `sets[2].words[7]` | とけい (tokei) | clock, watch | jam |
+| `sets[2].words[8]` | せかい (sekai) | world | dunia |
+| `sets[2].words[9]` | かさ (kasa) | umbrella | payung |
+| `sets[2].words[10]` | ちかてつ (chikatetsu) | subway | kereta api bawah tanah |
+| `sets[2].words[11]` | あした (ashita) | tomorrow | esok |
+| `sets[2].words[12]` | そと (soto) | outside | luar |
+| `sets[2].look[1]` | さち |  |  |
+| `sets[2].look[2]` | さき |  |  |
+| `sets[2].look[3]` | しつ |  |  |
+| `sets[2].look[4]` | たこ |  |  |
+| `sets[2].note` |  | Three odd ones: し is shi, ち is chi and つ is tsu. For つ, start with "t" and slide into "su". | Tiga yang ganjil: し ialah shi, ち ialah chi dan つ ialah tsu. Untuk つ, mulakan dengan "t" dan terus ke "su". |
+| `sets[3].title` | な行・は行 | NA and HA rows | Baris NA dan HA |
+| `sets[3].chars[1]` | な (na) |  |  |
+| `sets[3].chars[2]` | に (ni) |  |  |
+| `sets[3].chars[3]` | ぬ (nu) |  |  |
+| `sets[3].chars[4]` | ね (ne) |  |  |
+| `sets[3].chars[5]` | の (no) |  |  |
+| `sets[3].chars[6]` | は (ha) |  |  |
+| `sets[3].chars[7]` | ひ (hi) |  |  |
+| `sets[3].chars[8]` | ふ (fu) |  |  |
+| `sets[3].chars[9]` | へ (he) |  |  |
+| `sets[3].chars[10]` | ほ (ho) |  |  |
+| `sets[3].words[1]` | ねこ (neko) | cat | kucing |
+| `sets[3].words[2]` | いぬ (inu) | dog | anjing |
+| `sets[3].words[3]` | はな (hana) | flower | bunga |
+| `sets[3].words[4]` | ひと (hito) | person | orang |
+| `sets[3].words[5]` | ふね (fune) | ship | kapal |
+| `sets[3].words[6]` | さかな (sakana) | fish | ikan |
+| `sets[3].words[7]` | にく (niku) | meat | daging |
+| `sets[3].words[8]` | ほし (hoshi) | star | bintang |
+| `sets[3].words[9]` | なつ (natsu) | summer | musim panas |
+| `sets[3].words[10]` | はし (hashi) | chopsticks | penyepit |
+| `sets[3].words[11]` | はこ (hako) | box | kotak |
+| `sets[3].words[12]` | ほね (hone) | bone | tulang |
+| `sets[3].look[1]` | ぬね |  |  |
+| `sets[3].look[2]` | はほ |  |  |
+| `sets[3].look[3]` | にこ |  |  |
+| `sets[3].look[4]` | へく |  |  |
+| `sets[3].note` |  | ふ is a soft "fu": blow gently, without touching your lip with your teeth. | ふ ialah "fu" yang lembut: tiup perlahan, gigi tidak menyentuh bibir. |
+| `sets[4].title` | ま行・や行・ら行・わ行・ん | MA, YA, RA, WA rows and N | Baris MA, YA, RA, WA dan N |
+| `sets[4].chars[1]` | ま (ma) |  |  |
+| `sets[4].chars[2]` | み (mi) |  |  |
+| `sets[4].chars[3]` | む (mu) |  |  |
+| `sets[4].chars[4]` | め (me) |  |  |
+| `sets[4].chars[5]` | も (mo) |  |  |
+| `sets[4].chars[6]` | や (ya) |  |  |
+| `sets[4].chars[7]` | ゆ (yu) |  |  |
+| `sets[4].chars[8]` | よ (yo) |  |  |
+| `sets[4].chars[9]` | ら (ra) |  |  |
+| `sets[4].chars[10]` | り (ri) |  |  |
+| `sets[4].chars[11]` | る (ru) |  |  |
+| `sets[4].chars[12]` | れ (re) |  |  |
+| `sets[4].chars[13]` | ろ (ro) |  |  |
+| `sets[4].chars[14]` | わ (wa) |  |  |
+| `sets[4].chars[15]` | を (o) |  |  |
+| `sets[4].chars[16]` | ん (n) |  |  |
+| `sets[4].words[1]` | やま (yama) | mountain | gunung |
+| `sets[4].words[2]` | みみ (mimi) | ear | telinga |
+| `sets[4].words[3]` | あめ (ame) | rain | hujan |
+| `sets[4].words[4]` | よる (yoru) | night | malam |
+| `sets[4].words[5]` | ゆき (yuki) | snow | salji |
+| `sets[4].words[6]` | わたし (watashi) | I | saya |
+| `sets[4].words[7]` | くるま (kuruma) | car | kereta |
+| `sets[4].words[8]` | さくら (sakura) | cherry blossom | bunga sakura |
+| `sets[4].words[9]` | にほん (nihon) | Japan | Jepun |
+| `sets[4].words[10]` | とり (tori) | bird | burung |
+| `sets[4].words[11]` | ほん (hon) | book | buku |
+| `sets[4].words[12]` | むし (mushi) | insect | serangga |
+| `sets[4].words[13]` | もしもし (moshimoshi) | hello (phone) | helo (telefon) |
+| `sets[4].words[14]` | れきし (rekishi) | history | sejarah |
+| `sets[4].look[1]` | ぬめ |  |  |
+| `sets[4].look[2]` | ねれわ |  |  |
+| `sets[4].look[3]` | るろ |  |  |
+| `sets[4].look[4]` | まほ |  |  |
+| `sets[4].look[5]` | らちろ |  |  |
+| `sets[4].note` |  | The R row is one quick tap of the tongue, between r and l. を is said "o" and only marks the object of a verb. | Baris R ialah satu ketukan lidah yang pantas, antara r dengan l. を disebut "o" dan hanya menandakan objek. |
+| `sets[5].title` | 濁音・半濁音 | Two dots and a circle | Dua titik dan bulatan |
+| `sets[5].chars[1]` | が (ga) |  |  |
+| `sets[5].chars[2]` | ぎ (gi) |  |  |
+| `sets[5].chars[3]` | ぐ (gu) |  |  |
+| `sets[5].chars[4]` | げ (ge) |  |  |
+| `sets[5].chars[5]` | ご (go) |  |  |
+| `sets[5].chars[6]` | ざ (za) |  |  |
+| `sets[5].chars[7]` | じ (ji) |  |  |
+| `sets[5].chars[8]` | ず (zu) |  |  |
+| `sets[5].chars[9]` | ぜ (ze) |  |  |
+| `sets[5].chars[10]` | ぞ (zo) |  |  |
+| `sets[5].chars[11]` | だ (da) |  |  |
+| `sets[5].chars[12]` | ぢ (ji) |  |  |
+| `sets[5].chars[13]` | づ (zu) |  |  |
+| `sets[5].chars[14]` | で (de) |  |  |
+| `sets[5].chars[15]` | ど (do) |  |  |
+| `sets[5].chars[16]` | ば (ba) |  |  |
+| `sets[5].chars[17]` | び (bi) |  |  |
+| `sets[5].chars[18]` | ぶ (bu) |  |  |
+| `sets[5].chars[19]` | べ (be) |  |  |
+| `sets[5].chars[20]` | ぼ (bo) |  |  |
+| `sets[5].chars[21]` | ぱ (pa) |  |  |
+| `sets[5].chars[22]` | ぴ (pi) |  |  |
+| `sets[5].chars[23]` | ぷ (pu) |  |  |
+| `sets[5].chars[24]` | ぺ (pe) |  |  |
+| `sets[5].chars[25]` | ぽ (po) |  |  |
+| `sets[5].words[1]` | みず (mizu) | water | air |
+| `sets[5].words[2]` | かぞく (kazoku) | family | keluarga |
+| `sets[5].words[3]` | たまご (tamago) | egg | telur |
+| `sets[5].words[4]` | くだもの (kudamono) | fruit | buah-buahan |
+| `sets[5].words[5]` | ごはん (gohan) | rice, meal | nasi, makanan |
+| `sets[5].words[6]` | てがみ (tegami) | letter | surat |
+| `sets[5].words[7]` | かぎ (kagi) | key | kunci |
+| `sets[5].words[8]` | どこ (doko) | where | di mana |
+| `sets[5].words[9]` | えんぴつ (enpitsu) | pencil | pensel |
+| `sets[5].words[10]` | でんわ (denwa) | telephone | telefon |
+| `sets[5].words[11]` | でぐち (deguchi) | exit | pintu keluar |
+| `sets[5].words[12]` | ぶた (buta) | pig | babi |
+| `sets[5].words[13]` | さんぽ (sanpo) | a walk | bersiar-siar |
+| `sets[5].words[14]` | かぜ (kaze) | wind, a cold | angin, selesema |
+| `sets[5].look[1]` | ばぱ |  |  |
+| `sets[5].look[2]` | びぴ |  |  |
+| `sets[5].look[3]` | ぶぷ |  |  |
+| `sets[5].look[4]` | べぺ |  |  |
+| `sets[5].look[5]` | ぼぽ |  |  |
+| `sets[5].look[6]` | さざ |  |  |
+| `sets[5].look[7]` | かが |  |  |
+| `sets[5].note` |  | Two dots add voice: か ka, が ga. A circle makes は into ぱ pa. ぢ and づ are rare: use じ and ず. | Dua titik menambah suara: か ka, が ga. Bulatan menjadikan は sebagai ぱ pa. ぢ dan づ jarang: guna じ dan ず. |
+| `sets[6].title` | 小さい「ゃゅょっ」と長音 | Small kana and long vowels | Kana kecil dan vokal panjang |
+| `sets[6].chars[1]` | きゃ (kya) |  |  |
+| `sets[6].chars[2]` | きゅ (kyu) |  |  |
+| `sets[6].chars[3]` | きょ (kyo) |  |  |
+| `sets[6].chars[4]` | しゃ (sha) |  |  |
+| `sets[6].chars[5]` | しゅ (shu) |  |  |
+| `sets[6].chars[6]` | しょ (sho) |  |  |
+| `sets[6].chars[7]` | ちゃ (cha) |  |  |
+| `sets[6].chars[8]` | ちゅ (chu) |  |  |
+| `sets[6].chars[9]` | ちょ (cho) |  |  |
+| `sets[6].chars[10]` | にゃ (nya) |  |  |
+| `sets[6].chars[11]` | にゅ (nyu) |  |  |
+| `sets[6].chars[12]` | にょ (nyo) |  |  |
+| `sets[6].chars[13]` | ひゃ (hya) |  |  |
+| `sets[6].chars[14]` | ひゅ (hyu) |  |  |
+| `sets[6].chars[15]` | ひょ (hyo) |  |  |
+| `sets[6].chars[16]` | みゃ (mya) |  |  |
+| `sets[6].chars[17]` | みゅ (myu) |  |  |
+| `sets[6].chars[18]` | みょ (myo) |  |  |
+| `sets[6].chars[19]` | りゃ (rya) |  |  |
+| `sets[6].chars[20]` | りゅ (ryu) |  |  |
+| `sets[6].chars[21]` | りょ (ryo) |  |  |
+| `sets[6].chars[22]` | ぎゃ (gya) |  |  |
+| `sets[6].chars[23]` | ぎゅ (gyu) |  |  |
+| `sets[6].chars[24]` | ぎょ (gyo) |  |  |
+| `sets[6].chars[25]` | じゃ (ja) |  |  |
+| `sets[6].chars[26]` | じゅ (ju) |  |  |
+| `sets[6].chars[27]` | じょ (jo) |  |  |
+| `sets[6].chars[28]` | びゃ (bya) |  |  |
+| `sets[6].chars[29]` | びゅ (byu) |  |  |
+| `sets[6].chars[30]` | びょ (byo) |  |  |
+| `sets[6].chars[31]` | ぴゃ (pya) |  |  |
+| `sets[6].chars[32]` | ぴゅ (pyu) |  |  |
+| `sets[6].chars[33]` | ぴょ (pyo) |  |  |
+| `sets[6].chars[34]` | っ ((stop)) |  |  |
+| `sets[6].words[1]` | おちゃ (ocha) | tea | teh |
+| `sets[6].words[2]` | きって (kitte) | stamp | setem |
+| `sets[6].words[3]` | がっこう (gakkō) | school | sekolah |
+| `sets[6].words[4]` | びょういん (byōin) | hospital, clinic | hospital, klinik |
+| `sets[6].words[5]` | おかあさん (okāsan) | mother | ibu |
+| `sets[6].words[6]` | おとうさん (otōsan) | father | bapa |
+| `sets[6].words[7]` | とうきょう (tōkyō) | Tokyo | Tokyo |
+| `sets[6].words[8]` | きょう (kyō) | today | hari ini |
+| `sets[6].words[9]` | しゃしん (shashin) | photo | gambar |
+| `sets[6].words[10]` | りょこう (ryokō) | trip | perjalanan |
+| `sets[6].words[11]` | ざっし (zasshi) | magazine | majalah |
+| `sets[6].words[12]` | でんしゃ (densha) | train | tren |
+| `sets[6].words[13]` | じゅう (jū) | ten | sepuluh |
+| `sets[6].words[14]` | ぎゅうにゅう (gyūnyū) | milk | susu lembu |
+| `sets[6].look[1]` | ゃや |  |  |
+| `sets[6].look[2]` | ゅゆ |  |  |
+| `sets[6].look[3]` | ょよ |  |  |
+| `sets[6].look[4]` | っつ |  |  |
+| `sets[6].note` |  | Size matters. きや is two beats, きゃ is one. Small っ is a silent beat: きて "come", きって "stamp". Long vowels are two beats: おばさん "aunt", おばあさん "grandmother". | Saiz penting. きや dua rentak, きゃ satu. っ kecil ialah satu rentak senyap: きて "datang", きって "setem". Vokal panjang dua rentak: おばさん "mak cik", おばあさん "nenek". |
+| `sets[7].title` | ア行・カ行・サ行 | A, KA and SA rows | Baris A, KA dan SA |
+| `sets[7].chars[1]` | ア (a) |  |  |
+| `sets[7].chars[2]` | イ (i) |  |  |
+| `sets[7].chars[3]` | ウ (u) |  |  |
+| `sets[7].chars[4]` | エ (e) |  |  |
+| `sets[7].chars[5]` | オ (o) |  |  |
+| `sets[7].chars[6]` | カ (ka) |  |  |
+| `sets[7].chars[7]` | キ (ki) |  |  |
+| `sets[7].chars[8]` | ク (ku) |  |  |
+| `sets[7].chars[9]` | ケ (ke) |  |  |
+| `sets[7].chars[10]` | コ (ko) |  |  |
+| `sets[7].chars[11]` | サ (sa) |  |  |
+| `sets[7].chars[12]` | シ (shi) |  |  |
+| `sets[7].chars[13]` | ス (su) |  |  |
+| `sets[7].chars[14]` | セ (se) |  |  |
+| `sets[7].chars[15]` | ソ (so) |  |  |
+| `sets[7].chars[16]` | ー ((long)) |  |  |
+| `sets[7].words[1]` | ケーキ (kēki) | cake | kek |
+| `sets[7].words[2]` | アイス (aisu) | ice cream | aiskrim |
+| `sets[7].words[3]` | スキー (sukī) | skiing | ski |
+| `sets[7].words[4]` | ソース (sōsu) | sauce | sos |
+| `sets[7].words[5]` | ココア (kokoa) | cocoa | koko |
+| `sets[7].words[6]` | コース (kōsu) | course | kursus, set hidangan |
+| `sets[7].words[7]` | サーカス (sākasu) | circus | sarkas |
+| `sets[7].words[8]` | スイカ (suika) | watermelon | tembikai |
+| `sets[7].look[1]` | シツ |  |  |
+| `sets[7].look[2]` | ソン |  |  |
+| `sets[7].look[3]` | クケ |  |  |
+| `sets[7].look[4]` | ウワ |  |  |
+| `sets[7].look[5]` | コユ |  |  |
+| `sets[7].note` |  | Katakana is for loanwords, foreign names (yours too) and menus. ー makes the vowel before it long. | Katakana untuk kata pinjaman, nama asing (termasuk nama anda) dan menu. ー memanjangkan vokal sebelumnya. |
+| `sets[8].title` | タ行・ナ行・ハ行 | TA, NA and HA rows | Baris TA, NA dan HA |
+| `sets[8].chars[1]` | タ (ta) |  |  |
+| `sets[8].chars[2]` | チ (chi) |  |  |
+| `sets[8].chars[3]` | ツ (tsu) |  |  |
+| `sets[8].chars[4]` | テ (te) |  |  |
+| `sets[8].chars[5]` | ト (to) |  |  |
+| `sets[8].chars[6]` | ナ (na) |  |  |
+| `sets[8].chars[7]` | ニ (ni) |  |  |
+| `sets[8].chars[8]` | ヌ (nu) |  |  |
+| `sets[8].chars[9]` | ネ (ne) |  |  |
+| `sets[8].chars[10]` | ノ (no) |  |  |
+| `sets[8].chars[11]` | ハ (ha) |  |  |
+| `sets[8].chars[12]` | ヒ (hi) |  |  |
+| `sets[8].chars[13]` | フ (fu) |  |  |
+| `sets[8].chars[14]` | ヘ (he) |  |  |
+| `sets[8].chars[15]` | ホ (ho) |  |  |
+| `sets[8].words[1]` | テスト (tesuto) | test | ujian |
+| `sets[8].words[2]` | タクシー (takushī) | taxi | teksi |
+| `sets[8].words[3]` | ノート (nōto) | notebook | buku nota |
+| `sets[8].words[4]` | ネクタイ (nekutai) | necktie | tali leher |
+| `sets[8].words[5]` | コーヒー (kōhī) | coffee | kopi |
+| `sets[8].words[6]` | スカーフ (sukāfu) | scarf | selendang |
+| `sets[8].words[7]` | ナイフ (naifu) | knife | pisau |
+| `sets[8].words[8]` | スーツ (sūtsu) | suit | sut |
+| `sets[8].words[9]` | コート (kōto) | coat | kot |
+| `sets[8].words[10]` | セーター (sētā) | sweater | baju sejuk |
+| `sets[8].words[11]` | ハート (hāto) | heart | hati (bentuk) |
+| `sets[8].words[12]` | シーツ (shītsu) | bed sheet | cadar |
+| `sets[8].look[1]` | シツ |  |  |
+| `sets[8].look[2]` | タクケ |  |  |
+| `sets[8].look[3]` | ヌスフ |  |  |
+| `sets[8].look[4]` | チテ |  |  |
+| `sets[8].look[5]` | ノソ |  |  |
+| `sets[8].note` |  | The hard pair: シ (shi) has its strokes stacked at the left, ツ (tsu) has them in a line at the top. | Pasangan sukar: シ (shi) garisannya bersusun di kiri, ツ (tsu) garisannya sebaris di atas. |
+| `sets[9].title` | マ行・ヤ行・ラ行・ワ・ン | MA, YA, RA, WA rows and N | Baris MA, YA, RA, WA dan N |
+| `sets[9].chars[1]` | マ (ma) |  |  |
+| `sets[9].chars[2]` | ミ (mi) |  |  |
+| `sets[9].chars[3]` | ム (mu) |  |  |
+| `sets[9].chars[4]` | メ (me) |  |  |
+| `sets[9].chars[5]` | モ (mo) |  |  |
+| `sets[9].chars[6]` | ヤ (ya) |  |  |
+| `sets[9].chars[7]` | ユ (yu) |  |  |
+| `sets[9].chars[8]` | ヨ (yo) |  |  |
+| `sets[9].chars[9]` | ラ (ra) |  |  |
+| `sets[9].chars[10]` | リ (ri) |  |  |
+| `sets[9].chars[11]` | ル (ru) |  |  |
+| `sets[9].chars[12]` | レ (re) |  |  |
+| `sets[9].chars[13]` | ロ (ro) |  |  |
+| `sets[9].chars[14]` | ワ (wa) |  |  |
+| `sets[9].chars[15]` | ン (n) |  |  |
+| `sets[9].words[1]` | マスク (masuku) | mask | pelitup muka |
+| `sets[9].words[2]` | メール (mēru) | email | e-mel |
+| `sets[9].words[3]` | ホテル (hoteru) | hotel | hotel |
+| `sets[9].words[4]` | レストラン (resutoran) | restaurant | restoran |
+| `sets[9].words[5]` | カメラ (kamera) | camera | kamera |
+| `sets[9].words[6]` | ミルク (miruku) | milk | susu |
+| `sets[9].words[7]` | トイレ (toire) | toilet | tandas |
+| `sets[9].words[8]` | タオル (taoru) | towel | tuala |
+| `sets[9].words[9]` | マレーシア (marēshia) | Malaysia | Malaysia |
+| `sets[9].words[10]` | ラーメン (rāmen) | ramen | ramen |
+| `sets[9].words[11]` | カレー (karē) | curry | kari |
+| `sets[9].words[12]` | エアコン (eakon) | air conditioner | penyaman udara |
+| `sets[9].look[1]` | ソン |  |  |
+| `sets[9].look[2]` | マム |  |  |
+| `sets[9].look[3]` | ユコ |  |  |
+| `sets[9].look[4]` | ラフ |  |  |
+| `sets[9].look[5]` | ルレ |  |  |
+| `sets[9].look[6]` | メノ |  |  |
+| `sets[9].look[7]` | ワウ |  |  |
+| `sets[9].note` |  | ン (n) goes up from the left, ソ (so) comes down from the top. | ン (n) naik dari kiri, ソ (so) turun dari atas. |
+| `sets[10].title` | 濁音・半濁音 | Two dots and a circle | Dua titik dan bulatan |
+| `sets[10].chars[1]` | ガ (ga) |  |  |
+| `sets[10].chars[2]` | ギ (gi) |  |  |
+| `sets[10].chars[3]` | グ (gu) |  |  |
+| `sets[10].chars[4]` | ゲ (ge) |  |  |
+| `sets[10].chars[5]` | ゴ (go) |  |  |
+| `sets[10].chars[6]` | ザ (za) |  |  |
+| `sets[10].chars[7]` | ジ (ji) |  |  |
+| `sets[10].chars[8]` | ズ (zu) |  |  |
+| `sets[10].chars[9]` | ゼ (ze) |  |  |
+| `sets[10].chars[10]` | ゾ (zo) |  |  |
+| `sets[10].chars[11]` | ダ (da) |  |  |
+| `sets[10].chars[12]` | デ (de) |  |  |
+| `sets[10].chars[13]` | ド (do) |  |  |
+| `sets[10].chars[14]` | バ (ba) |  |  |
+| `sets[10].chars[15]` | ビ (bi) |  |  |
+| `sets[10].chars[16]` | ブ (bu) |  |  |
+| `sets[10].chars[17]` | ベ (be) |  |  |
+| `sets[10].chars[18]` | ボ (bo) |  |  |
+| `sets[10].chars[19]` | パ (pa) |  |  |
+| `sets[10].chars[20]` | ピ (pi) |  |  |
+| `sets[10].chars[21]` | プ (pu) |  |  |
+| `sets[10].chars[22]` | ペ (pe) |  |  |
+| `sets[10].chars[23]` | ポ (po) |  |  |
+| `sets[10].words[1]` | バス (basu) | bus | bas |
+| `sets[10].words[2]` | テレビ (terebi) | television | televisyen |
+| `sets[10].words[3]` | パン (pan) | bread | roti |
+| `sets[10].words[4]` | ドア (doa) | door | pintu |
+| `sets[10].words[5]` | ビル (biru) | office building | bangunan pejabat |
+| `sets[10].words[6]` | デパート (depāto) | department store | gedung beli-belah |
+| `sets[10].words[7]` | ズボン (zubon) | trousers | seluar |
+| `sets[10].words[8]` | スーパー (sūpā) | supermarket | pasar raya |
+| `sets[10].words[9]` | サイズ (saizu) | size | saiz |
+| `sets[10].words[10]` | ボールペン (bōrupen) | ballpoint pen | pen mata bola |
+| `sets[10].words[11]` | パソコン (pasokon) | computer | komputer |
+| `sets[10].words[12]` | アルバイト (arubaito) | part-time job | kerja sambilan |
+| `sets[10].look[1]` | バパ |  |  |
+| `sets[10].look[2]` | ビピ |  |  |
+| `sets[10].look[3]` | ブプ |  |  |
+| `sets[10].look[4]` | ベペ |  |  |
+| `sets[10].look[5]` | ボポ |  |  |
+| `sets[10].look[6]` | ジヅ |  |  |
+| `sets[10].look[7]` | グゲ |  |  |
+| `sets[10].note` |  | Many loanwords are shortened: パソコン is "personal computer", デパート is "department store". | Banyak kata pinjaman dipendekkan: パソコン ialah "personal computer", デパート ialah "department store". |
+| `sets[11].title` | 小さいカタカナと新しい音 | Small kana and new sounds | Kana kecil dan bunyi baharu |
+| `sets[11].chars[1]` | キャ (kya) |  |  |
+| `sets[11].chars[2]` | シャ (sha) |  |  |
+| `sets[11].chars[3]` | シュ (shu) |  |  |
+| `sets[11].chars[4]` | ショ (sho) |  |  |
+| `sets[11].chars[5]` | チャ (cha) |  |  |
+| `sets[11].chars[6]` | チュ (chu) |  |  |
+| `sets[11].chars[7]` | チョ (cho) |  |  |
+| `sets[11].chars[8]` | ジャ (ja) |  |  |
+| `sets[11].chars[9]` | ジュ (ju) |  |  |
+| `sets[11].chars[10]` | ジョ (jo) |  |  |
+| `sets[11].chars[11]` | ニュ (nyu) |  |  |
+| `sets[11].chars[12]` | シェ (she) |  |  |
+| `sets[11].chars[13]` | チェ (che) |  |  |
+| `sets[11].chars[14]` | ジェ (je) |  |  |
+| `sets[11].chars[15]` | ティ (ti) |  |  |
+| `sets[11].chars[16]` | ディ (di) |  |  |
+| `sets[11].chars[17]` | ファ (fa) |  |  |
+| `sets[11].chars[18]` | フィ (fi) |  |  |
+| `sets[11].chars[19]` | フェ (fe) |  |  |
+| `sets[11].chars[20]` | フォ (fo) |  |  |
+| `sets[11].chars[21]` | ウィ (wi) |  |  |
+| `sets[11].chars[22]` | ウェ (we) |  |  |
+| `sets[11].chars[23]` | ッ ((stop)) |  |  |
+| `sets[11].words[1]` | シャツ (shatsu) | shirt | kemeja |
+| `sets[11].words[2]` | ニュース (nyūsu) | news | berita |
+| `sets[11].words[3]` | メニュー (menyū) | menu | menu |
+| `sets[11].words[4]` | コップ (koppu) | glass, cup | gelas |
+| `sets[11].words[5]` | ベッド (beddo) | bed | katil |
+| `sets[11].words[6]` | チケット (chiketto) | ticket | tiket |
+| `sets[11].words[7]` | ジュース (jūsu) | juice | jus |
+| `sets[11].words[8]` | シャワー (shawā) | shower | pancuran mandi |
+| `sets[11].words[9]` | パーティー (pātī) | party | parti |
+| `sets[11].words[10]` | ファイル (fairu) | file | fail |
+| `sets[11].words[11]` | フォーク (fōku) | fork | garpu |
+| `sets[11].words[12]` | チェック (chekku) | check | semakan |
+| `sets[11].words[13]` | カフェ (kafe) | café | kafe |
+| `sets[11].words[14]` | ミーティング (mītingu) | meeting | mesyuarat |
+| `sets[11].words[15]` | キャンセル (kyanseru) | cancellation | pembatalan |
+| `sets[11].look[1]` | シツ |  |  |
+| `sets[11].look[2]` | シュショ |  |  |
+| `sets[11].look[3]` | チュチョ |  |  |
+| `sets[11].look[4]` | ファフォ |  |  |
+| `sets[11].look[5]` | ティディ |  |  |
+| `sets[11].note` |  | Write your own name in katakana: Lee is リー, Amir is アミル, Priya is プリヤ, Tan is タン. | Tulis nama anda dalam katakana: Lee ialah リー, Amir ialah アミル, Priya ialah プリヤ, Tan ialah タン. |
+| `sets[12].title` | 数字 | Numbers | Nombor |
+| `sets[12].chars[1]` | 一 (いち・ひと) | one | satu |
+| `sets[12].chars[2]` | 二 (に・ふた) | two | dua |
+| `sets[12].chars[3]` | 三 (さん・みっ) | three | tiga |
+| `sets[12].chars[4]` | 四 (よん・し・よ) | four | empat |
+| `sets[12].chars[5]` | 五 (ご) | five | lima |
+| `sets[12].chars[6]` | 六 (ろく・ろっ) | six | enam |
+| `sets[12].chars[7]` | 七 (なな・しち) | seven | tujuh |
+| `sets[12].chars[8]` | 八 (はち・はっ) | eight | lapan |
+| `sets[12].chars[9]` | 九 (きゅう・く) | nine | sembilan |
+| `sets[12].chars[10]` | 十 (じゅう) | ten | sepuluh |
+| `sets[12].words[1]` | 一つ (ひとつ) | one (thing) | satu (benda) |
+| `sets[12].words[2]` | 二つ (ふたつ) | two (things) | dua (benda) |
+| `sets[12].words[3]` | 三つ (みっつ) | three (things) | tiga (benda) |
+| `sets[12].words[4]` | 四時 (よじ) | four o'clock | pukul empat |
+| `sets[12].words[5]` | 五分 (ごふん) | five minutes | lima minit |
+| `sets[12].words[6]` | 六月 (ろくがつ) | June | Jun |
+| `sets[12].words[7]` | 七時 (しちじ) | seven o'clock | pukul tujuh |
+| `sets[12].words[8]` | 八日 (ようか) | the 8th | 8 hari bulan |
+| `sets[12].words[9]` | 九時 (くじ) | nine o'clock | pukul sembilan |
+| `sets[12].words[10]` | 十分 (じゅっぷん) | ten minutes | sepuluh minit |
+| `sets[12].note` |  | A kanji carries a meaning, and its reading changes with the word: 一 is いち alone, but ひと in 一つ(ひとつ). Learn the word, not a list of readings. | Kanji membawa maksud, dan bacaannya berubah mengikut perkataan: 一 ialah いち sahaja, tetapi ひと dalam 一つ(ひとつ). Belajar perkataannya, bukan senarai bacaan. |
+| `sets[13].title` | お金と曜日 | Money and days of the week | Wang dan hari |
+| `sets[13].chars[1]` | 百 (ひゃく) | hundred | ratus |
+| `sets[13].chars[2]` | 千 (せん) | thousand | ribu |
+| `sets[13].chars[3]` | 万 (まん) | ten thousand | puluh ribu |
+| `sets[13].chars[4]` | 円 (えん) | yen | yen |
+| `sets[13].chars[5]` | 月 (げつ・がつ) | moon, month, Monday | bulan, Isnin |
+| `sets[13].chars[6]` | 火 (か・ひ) | fire, Tuesday | api, Selasa |
+| `sets[13].chars[7]` | 水 (すい・みず) | water, Wednesday | air, Rabu |
+| `sets[13].chars[8]` | 木 (もく・き) | tree, Thursday | pokok, Khamis |
+| `sets[13].chars[9]` | 金 (きん・かね) | gold, money, Friday | emas, wang, Jumaat |
+| `sets[13].chars[10]` | 土 (ど・つち) | soil, Saturday | tanah, Sabtu |
+| `sets[13].chars[11]` | 日 (にち・ひ) | sun, day, Sunday | matahari, hari, Ahad |
+| `sets[13].words[1]` | 千円 (せんえん) | 1,000 yen | 1,000 yen |
+| `sets[13].words[2]` | 一万円 (いちまんえん) | 10,000 yen | 10,000 yen |
+| `sets[13].words[3]` | 三百円 (さんびゃくえん) | 300 yen | 300 yen |
+| `sets[13].words[4]` | 月曜日 (げつようび) | Monday | Isnin |
+| `sets[13].words[5]` | 火曜日 (かようび) | Tuesday | Selasa |
+| `sets[13].words[6]` | 水曜日 (すいようび) | Wednesday | Rabu |
+| `sets[13].words[7]` | 木曜日 (もくようび) | Thursday | Khamis |
+| `sets[13].words[8]` | 金曜日 (きんようび) | Friday | Jumaat |
+| `sets[13].words[9]` | 土曜日 (どようび) | Saturday | Sabtu |
+| `sets[13].words[10]` | 日曜日 (にちようび) | Sunday | Ahad |
+| `sets[13].words[11]` | お金 (おかね) | money | wang |
+| `sets[13].note` |  | On signs and calendars the days are one kanji: 月 火 水 木 金 土 日. | Pada papan tanda dan kalendar, hari ditulis dengan satu kanji: 月 火 水 木 金 土 日. |
+| `sets[14].title` | 時間 | Time | Masa |
+| `sets[14].chars[1]` | 年 (ねん・とし) | year | tahun |
+| `sets[14].chars[2]` | 時 (じ・とき) | time, o'clock | waktu, pukul |
+| `sets[14].chars[3]` | 分 (ふん・ぷん) | minute | minit |
+| `sets[14].chars[4]` | 半 (はん) | half | setengah |
+| `sets[14].chars[5]` | 今 (いま・こん) | now | sekarang |
+| `sets[14].chars[6]` | 前 (まえ・ぜん) | before, front | sebelum, depan |
+| `sets[14].chars[7]` | 後 (あと・ご) | after, behind | selepas, belakang |
+| `sets[14].chars[8]` | 午 (ご) | noon | tengah hari |
+| `sets[14].chars[9]` | 毎 (まい) | every | setiap |
+| `sets[14].chars[10]` | 週 (しゅう) | week | minggu |
+| `sets[14].words[1]` | 今年 (ことし) | this year | tahun ini |
+| `sets[14].words[2]` | 一時半 (いちじはん) | half past one | pukul satu setengah |
+| `sets[14].words[3]` | 午前 (ごぜん) | a.m. | pagi |
+| `sets[14].words[4]` | 午後 (ごご) | p.m. | petang |
+| `sets[14].words[5]` | 毎日 (まいにち) | every day | setiap hari |
+| `sets[14].words[6]` | 毎週 (まいしゅう) | every week | setiap minggu |
+| `sets[14].words[7]` | 今週 (こんしゅう) | this week | minggu ini |
+| `sets[14].words[8]` | 今日 (きょう) | today | hari ini |
+| `sets[14].words[9]` | 今月 (こんげつ) | this month | bulan ini |
+| `sets[14].words[10]` | 二年前 (にねんまえ) | two years ago | dua tahun lalu |
+| `sets[15].title` | 人 | People | Orang |
+| `sets[15].chars[1]` | 人 (ひと・じん・にん) | person | orang |
+| `sets[15].chars[2]` | 男 (おとこ) | man | lelaki |
+| `sets[15].chars[3]` | 女 (おんな) | woman | perempuan |
+| `sets[15].chars[4]` | 子 (こ) | child | anak |
+| `sets[15].chars[5]` | 父 (ちち・とう) | father | bapa |
+| `sets[15].chars[6]` | 母 (はは・かあ) | mother | ibu |
+| `sets[15].chars[7]` | 友 (とも) | friend | kawan |
+| `sets[15].chars[8]` | 私 (わたし) | I | saya |
+| `sets[15].chars[9]` | 名 (な・めい) | name | nama |
+| `sets[15].chars[10]` | 何 (なに・なん) | what | apa |
+| `sets[15].words[1]` | 男の人 (おとこのひと) | a man | orang lelaki |
+| `sets[15].words[2]` | 女の人 (おんなのひと) | a woman | orang perempuan |
+| `sets[15].words[3]` | 女の子 (おんなのこ) | a girl | budak perempuan |
+| `sets[15].words[4]` | 子ども (こども) | child, children | kanak-kanak |
+| `sets[15].words[5]` | お父さん (おとうさん) | father | bapa |
+| `sets[15].words[6]` | お母さん (おかあさん) | mother | ibu |
+| `sets[15].words[7]` | 友だち (ともだち) | friend | kawan |
+| `sets[15].words[8]` | 日本人 (にほんじん) | a Japanese person | orang Jepun |
+| `sets[15].words[9]` | 三人 (さんにん) | three people | tiga orang |
+| `sets[15].words[10]` | 名前 (なまえ) | name | nama |
+| `sets[15].words[11]` | 何時 (なんじ) | what time | pukul berapa |
+| `sets[15].note` |  | On toilets you will see 男 (men) and 女 (women) with no other words. | Di tandas anda akan nampak 男 (lelaki) dan 女 (perempuan) tanpa perkataan lain. |
+| `sets[16].title` | 位置と方向 | Positions and directions | Kedudukan dan arah |
+| `sets[16].chars[1]` | 上 (うえ) | up, above | atas |
+| `sets[16].chars[2]` | 下 (した) | down, below | bawah |
+| `sets[16].chars[3]` | 中 (なか・ちゅう) | inside, middle | dalam, tengah |
+| `sets[16].chars[4]` | 外 (そと・がい) | outside | luar |
+| `sets[16].chars[5]` | 左 (ひだり) | left | kiri |
+| `sets[16].chars[6]` | 右 (みぎ) | right | kanan |
+| `sets[16].chars[7]` | 東 (ひがし・とう) | east | timur |
+| `sets[16].chars[8]` | 西 (にし) | west | barat |
+| `sets[16].chars[9]` | 南 (みなみ) | south | selatan |
+| `sets[16].chars[10]` | 北 (きた) | north | utara |
+| `sets[16].words[1]` | 上手 (じょうず) | good at | mahir |
+| `sets[16].words[2]` | 地下 (ちか) | underground | bawah tanah |
+| `sets[16].words[3]` | 外国 (がいこく) | foreign country | luar negara |
+| `sets[16].words[4]` | 会議中 (かいぎちゅう) | in a meeting | sedang bermesyuarat |
+| `sets[16].words[5]` | 左手 (ひだりて) | left hand | tangan kiri |
+| `sets[16].words[6]` | 右手 (みぎて) | right hand | tangan kanan |
+| `sets[16].words[7]` | 東口 (ひがしぐち) | east exit | pintu timur |
+| `sets[16].words[8]` | 西口 (にしぐち) | west exit | pintu barat |
+| `sets[16].words[9]` | 南口 (みなみぐち) | south exit | pintu selatan |
+| `sets[16].words[10]` | 北口 (きたぐち) | north exit | pintu utara |
+| `sets[16].note` |  | Big stations name their exits by direction: 東口(ひがしぐち), 西口(にしぐち). | Stesen besar menamakan pintu keluar mengikut arah: 東口(ひがしぐち), 西口(にしぐち). |
+| `sets[17].title` | 駅・店・会社 | Station, shops and work | Stesen, kedai dan pejabat |
+| `sets[17].chars[1]` | 入 (い・はい・にゅう) | enter | masuk |
+| `sets[17].chars[2]` | 出 (で・しゅつ) | go out | keluar |
+| `sets[17].chars[3]` | 口 (くち・ぐち) | mouth, opening | mulut, pintu |
+| `sets[17].chars[4]` | 駅 (えき) | station | stesen |
+| `sets[17].chars[5]` | 車 (くるま・しゃ) | car, vehicle | kereta, kenderaan |
+| `sets[17].chars[6]` | 電 (でん) | electricity | elektrik |
+| `sets[17].chars[7]` | 店 (みせ・てん) | shop | kedai |
+| `sets[17].chars[8]` | 国 (くに・こく) | country | negara |
+| `sets[17].chars[9]` | 会 (かい・あ) | meet | berjumpa |
+| `sets[17].chars[10]` | 社 (しゃ) | company | syarikat |
+| `sets[17].chars[11]` | 道 (みち・どう) | road, way | jalan |
+| `sets[17].words[1]` | 入口 (いりぐち) | entrance | pintu masuk |
+| `sets[17].words[2]` | 出口 (でぐち) | exit | pintu keluar |
+| `sets[17].words[3]` | 東京駅 (とうきょうえき) | Tokyo Station | Stesen Tokyo |
+| `sets[17].words[4]` | 電車 (でんしゃ) | train | tren |
+| `sets[17].words[5]` | 電話 (でんわ) | telephone | telefon |
+| `sets[17].words[6]` | お店 (おみせ) | shop | kedai |
+| `sets[17].words[7]` | 店員 (てんいん) | shop staff | jurujual |
+| `sets[17].words[8]` | 会社 (かいしゃ) | company | syarikat |
+| `sets[17].words[9]` | 会社員 (かいしゃいん) | company employee | pekerja syarikat |
+| `sets[17].words[10]` | 国会 (こっかい) | parliament | parlimen |
+| `sets[17].words[11]` | 水道 (すいどう) | water supply | bekalan air |
+| `sets[17].note` |  | 入口 is the way in, 出口 is the way out. You need these two every day. | 入口 ialah pintu masuk, 出口 ialah pintu keluar. Anda perlukan kedua-duanya setiap hari. |
+| `sets[18].title` | 食べ物と買い物 | Food and shopping | Makanan dan membeli-belah |
+| `sets[18].chars[1]` | 食 (た・しょく) | eat | makan |
+| `sets[18].chars[2]` | 飲 (の) | drink | minum |
+| `sets[18].chars[3]` | 肉 (にく) | meat | daging |
+| `sets[18].chars[4]` | 魚 (さかな) | fish | ikan |
+| `sets[18].chars[5]` | 茶 (ちゃ) | tea | teh |
+| `sets[18].chars[6]` | 買 (か) | buy | beli |
+| `sets[18].chars[7]` | 大 (おお・だい) | big | besar |
+| `sets[18].chars[8]` | 小 (ちい・しょう) | small | kecil |
+| `sets[18].chars[9]` | 高 (たか・こう) | expensive, high | mahal, tinggi |
+| `sets[18].chars[10]` | 安 (やす) | cheap | murah |
+| `sets[18].chars[11]` | 新 (あたら・しん) | new | baharu |
+| `sets[18].words[1]` | 食べます (たべます) | eat | makan |
+| `sets[18].words[2]` | 飲みます (のみます) | drink | minum |
+| `sets[18].words[3]` | 牛肉 (ぎゅうにく) | beef | daging lembu |
+| `sets[18].words[4]` | 豚肉 (ぶたにく) | pork | daging babi |
+| `sets[18].words[5]` | 鶏肉 (とりにく) | chicken | daging ayam |
+| `sets[18].words[6]` | お茶 (おちゃ) | tea | teh |
+| `sets[18].words[7]` | 買い物 (かいもの) | shopping | membeli-belah |
+| `sets[18].words[8]` | 大きい (おおきい) | big | besar |
+| `sets[18].words[9]` | 小さい (ちいさい) | small | kecil |
+| `sets[18].words[10]` | 高い (たかい) | expensive, high | mahal, tinggi |
+| `sets[18].words[11]` | 安い (やすい) | cheap | murah |
+| `sets[18].words[12]` | 新しい (あたらしい) | new | baharu |
+| `sets[18].note` |  | On labels, look for 豚 (pig) and 酒 (alcohol) if you avoid them. 豚 also hides in words like 豚骨(とんこつ), pork-bone soup. | Pada label, cari 豚 (babi) dan 酒 (alkohol) jika anda mengelakkannya. 豚 juga ada dalam perkataan seperti 豚骨(とんこつ), sup tulang babi. |
+| `sets[19].title` | 動作 | Things you do | Perbuatan |
+| `sets[19].chars[1]` | 行 (い・こう) | go | pergi |
+| `sets[19].chars[2]` | 来 (き・く・らい) | come | datang |
+| `sets[19].chars[3]` | 見 (み) | see | lihat |
+| `sets[19].chars[4]` | 聞 (き) | listen, ask | dengar, tanya |
+| `sets[19].chars[5]` | 読 (よ) | read | baca |
+| `sets[19].chars[6]` | 書 (か・しょ) | write | tulis |
+| `sets[19].chars[7]` | 話 (はな・わ) | talk | cakap |
+| `sets[19].chars[8]` | 休 (やす・きゅう) | rest | rehat |
+| `sets[19].chars[9]` | 待 (ま) | wait | tunggu |
+| `sets[19].chars[10]` | 使 (つか) | use | guna |
+| `sets[19].words[1]` | 行きます (いきます) | go | pergi |
+| `sets[19].words[2]` | 来ます (きます) | come | datang |
+| `sets[19].words[3]` | 来週 (らいしゅう) | next week | minggu depan |
+| `sets[19].words[4]` | 見ます (みます) | see, watch | lihat, tonton |
+| `sets[19].words[5]` | 聞きます (ききます) | listen, ask | dengar, tanya |
+| `sets[19].words[6]` | 読みます (よみます) | read | baca |
+| `sets[19].words[7]` | 書きます (かきます) | write | tulis |
+| `sets[19].words[8]` | 話します (はなします) | talk | cakap |
+| `sets[19].words[9]` | 休みます (やすみます) | rest, take a day off | berehat, bercuti |
+| `sets[19].words[10]` | 待ちます (まちます) | wait | tunggu |
+| `sets[19].words[11]` | 使います (つかいます) | use | guna |
+| `sets[19].words[12]` | 定休日 (ていきゅうび) | regular closing day | hari cuti kedai |
+| `sets[19].note` |  | The kanji holds the meaning and the kana after it shows the form: 行きます, 行って, 行かない. | Kanji membawa maksud, dan kana selepasnya menunjukkan bentuk: 行きます, 行って, 行かない. |
+| `sets[20].title` | 病院と標識 | Health and signs | Kesihatan dan papan tanda |
+| `sets[20].chars[1]` | 病 (びょう) | illness | penyakit |
+| `sets[20].chars[2]` | 院 (いん) | institution | institusi |
+| `sets[20].chars[3]` | 薬 (くすり・やく) | medicine | ubat |
+| `sets[20].chars[4]` | 医 (い) | medical | perubatan |
+| `sets[20].chars[5]` | 者 (しゃ) | person who does | orang yang membuat |
+| `sets[20].chars[6]` | 止 (と・し) | stop | berhenti |
+| `sets[20].chars[7]` | 押 (お) | push | tolak |
+| `sets[20].chars[8]` | 引 (ひ) | pull | tarik |
+| `sets[20].chars[9]` | 開 (あ・ひら・かい) | open | buka |
+| `sets[20].chars[10]` | 閉 (し・と・へい) | close | tutup |
+| `sets[20].chars[11]` | 危 (あぶ・き) | dangerous | bahaya |
+| `sets[20].words[1]` | 病院 (びょういん) | hospital, clinic | hospital, klinik |
+| `sets[20].words[2]` | 医者 (いしゃ) | doctor | doktor |
+| `sets[20].words[3]` | 薬 (くすり) | medicine | ubat |
+| `sets[20].words[4]` | 薬局 (やっきょく) | pharmacy | farmasi |
+| `sets[20].words[5]` | 止まれ (とまれ) | stop (road sign) | berhenti (papan tanda jalan) |
+| `sets[20].words[6]` | 中止 (ちゅうし) | cancelled | dibatalkan |
+| `sets[20].words[7]` | 押す (おす) | push | tolak |
+| `sets[20].words[8]` | 引く (ひく) | pull | tarik |
+| `sets[20].words[9]` | 開く (あく) | (a door) opens | (pintu) terbuka |
+| `sets[20].words[10]` | 閉まる (しまる) | (a door) closes | (pintu) tertutup |
+| `sets[20].words[11]` | 危ない (あぶない) | dangerous | bahaya |
+| `sets[20].words[12]` | 立入禁止 (たちいりきんし) | no entry | dilarang masuk |
+| `sets[20].note` |  | 押 and 引 are on every glass door, 開 and 閉 are in every lift. | 押 dan 引 ada pada setiap pintu kaca, 開 dan 閉 ada dalam setiap lif. |
 
 # Learning Japanese
 

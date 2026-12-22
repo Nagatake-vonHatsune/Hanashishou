@@ -19,6 +19,7 @@ import { TutorialIntro } from '../screens/TutorialIntro';
 import { WarmupGame } from '../screens/WarmupGame';
 import { Progress } from '../screens/Progress';
 import { FromKatakata } from '../screens/FromKatakata';
+import { Kana } from '../screens/Kana';
 import { Focus } from '../screens/Focus';
 import { Exam } from '../screens/Exam';
 import { Primer } from '../screens/Primer';
@@ -161,6 +162,9 @@ export function App() {
         break;
       case 'primer':
         screen = <Primer chapter={route.chapter} key={route.chapter ?? ''} />;
+        break;
+      case 'kana':
+        screen = <Kana set={route.set} key={route.set ?? ''} />;
         break;
       case 'katakata':
         screen = <FromKatakata ui={route.ui} />;

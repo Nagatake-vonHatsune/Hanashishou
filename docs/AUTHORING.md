@@ -479,15 +479,29 @@ Redo my mistakes, where it is played again in place. Reloading mid-lesson resume
 earlier parts' scores are kept). In class view nothing is recorded unless "Record for this learner" is on; the place in
 the lesson is then kept for that browser tab only.
 
-## English primer (`content/primer/en/`)
+## First steps (`content/primer/<en|ja>/`, `content/kana/ja.json`)
 
-Short beginner chapters for English learners (SPEC 8.4). One file per chapter, `NN-<id>.json` (NN = its order). `scripts/primer-content.ts` checks every chapter; the build fails on any error.
+Short beginner chapters for English and Japanese learners (SPEC 8.4). This describes the English ones; the Japanese differences follow. One file per chapter, `NN-<id>.json` (NN = its order). `scripts/primer-content.ts` checks every chapter; the build fails on any error.
 
 - **Who it is for:** Sam's lowest-level students (A1 to A2): Japanese working adults in Malaysia. Keep sentences short, everyday and set in Malaysia (condo, mamak, Grab, the office). Use words the learner can say tomorrow.
 - **Fields:** `id`, `order`, `icon`, `title`, `summary`, `goal` ("You can …"), `phrases` (6 to 14: `text`, `gloss` with `en` a plain note on when to use it and `ja`, `ms` its meaning, optional `note`), `patterns` (1 to 3: a `frame` with one `___`, 2 to 4 `examples` that follow it, a `note`), `dialogue` (`title` = the situation, 4 to 10 `lines` with `speaker`, `text` and `gloss` in `ja` and `ms`, at least two speakers), `practice` (6 to 12 tasks, at least three kinds; ids start with the chapter id), `talk` (`task`, 2 to 6 `phrases`, 2 or 3 `models`) and `next`.
 - **Practice tasks** use the Focus grammar item formats without `band`, `topic` or `context`: `choose` (3 or 4 options, the first right, a `why` on every option; put the situation in brackets at the start of the prompt), `fix`, `build` (at least 3 tiles), `listen` (2 to 4 options that sound close, each a real phrase with a `why` on how it sounds; optional `frame`), `say` (`text` and its `focus` words). Every task has a `rule` note. `meaning` on options is optional here. The right option must not usually be the longest or the shortest (checked across all chapters).
 - **next:** at least one `{"kind": "episode", "pack", "episode"}`; `{"kind": "focus", "pack", "topic"}` links a Focus grammar pack (English learners), opened at band 2, so pick a topic with band 2 items. The build checks that each exists and adds its titles and icon.
 - **Text:** every title, meaning, note, rule and `why` needs `en`, `ja` and `ms`; explanations (not phrase or line meanings) also carry `ja_en`, a literal back-translation of the Japanese for reviewers, which the build strips. Japanese and Malay are drafts until a native speaker has read them. Malay follows the rules in "Learnt languages" (Malaysian forms).
+
+### Japanese chapters (`content/primer/ja/`)
+
+- **Ids** start with `ja-` (`01-ja-hello.json`, tasks `ja-hello-1`): progress is saved by chapter id, so an id is used in one language only.
+- **Readings are written inline**, `{漢字|かんじ}`, over the kanji only (`お{願|ねが}いします`). The build turns them into plain text and the chapter's `ruby` map, and fails on a kanji with no reading. In notes, whys and rules (English and Malay) write the reading in brackets instead: 薬(くすり).
+- **Build and fix sentences** have a space between tiles, as in the Focus packs. `focus` words of a say-it task keep their readings.
+- **Meanings and explanations** are `en` and `ms` (`gloss.en` is the English meaning); titles and summaries carry `ja` too. No `ja_en`. A task's situation goes in `cue` (`en`, `ms`), not in the Japanese prompt, so the voice reads only Japanese.
+- `romaji` on phrases and lines in chapters 1 to 3 only.
+- **Grammar:** Minna no Nihongo Shokyu I (lessons 1 to 25), as for band 1. Explain by comparing with Malay where that helps (word order in noun phrases, "naik tren", "makan ubat").
+- **next** links go to Japanese Focus packs (`ja-…`).
+
+### Kana and first kanji (`content/kana/ja.json`)
+
+`sets`, in teaching order: `id` (a letter and a number), `script` (`hiragana`, `katakana`, `kanji`), `title`, optional `note` (`en`, `ms`), `chars` (`c`, `r`; kanji also `en`, `ms`), `words` (`t`, `r`, `en`, `ms`; at least 8) and `look` (look-alikes, one string per group). `r` is romaji for kana (`(stop)` for small っ, `(long)` for ー) and hiragana for kanji. The build checks that a kana set's words use only characters taught by then, and that a kanji set's words use its kanji. Two words in a set must not sound the same.
 
 ## Support languages (Japanese, Malay)
 

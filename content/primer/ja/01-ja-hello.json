@@ -1,0 +1,484 @@
+{
+  "id": "ja-hello",
+  "order": 1,
+  "icon": "👋",
+  "title": {
+    "en": "Greetings",
+    "ja": "あいさつ",
+    "ms": "Salam dan sapaan"
+  },
+  "summary": {
+    "en": "Greet people through the day, meet someone new, and leave politely.",
+    "ja": "一日のあいさつ、はじめて会う人へのあいさつ、別れのあいさつをします。",
+    "ms": "Menyapa orang sepanjang hari, berkenalan dan meminta diri dengan sopan."
+  },
+  "goal": {
+    "en": "You can greet people at any time of day, meet someone for the first time, and leave work politely.",
+    "ms": "Anda boleh menyapa orang pada bila-bila masa, berkenalan dengan orang baharu dan meminta diri dari pejabat dengan sopan."
+  },
+  "phrases": [
+    {
+      "text": "おはようございます。",
+      "gloss": {
+        "en": "Good morning.",
+        "ms": "Selamat pagi."
+      },
+      "romaji": "Ohayō gozaimasu.",
+      "note": {
+        "en": "With friends and family, おはよう is enough.",
+        "ms": "Dengan kawan dan keluarga, おはよう sudah memadai."
+      }
+    },
+    {
+      "text": "こんにちは。",
+      "gloss": {
+        "en": "Hello. (daytime)",
+        "ms": "Helo. (waktu siang)"
+      },
+      "romaji": "Konnichiwa.",
+      "note": {
+        "en": "For neighbours, shops and visitors. To people in your own office, say おつかれさまです instead.",
+        "ms": "Untuk jiran, orang kedai dan pelawat. Kepada rakan sepejabat, sebut おつかれさまです."
+      }
+    },
+    {
+      "text": "こんばんは。",
+      "gloss": {
+        "en": "Good evening.",
+        "ms": "Selamat malam. (ketika bertemu)"
+      },
+      "romaji": "Konbanwa."
+    },
+    {
+      "text": "はじめまして。リーです。",
+      "gloss": {
+        "en": "Nice to meet you. I'm Lee.",
+        "ms": "Selamat berkenalan. Saya Lee."
+      },
+      "romaji": "Hajimemashite. Rī desu.",
+      "note": {
+        "en": "Only the first time you meet. Say your own name without さん.",
+        "ms": "Hanya pada pertemuan pertama. Sebut nama sendiri tanpa さん."
+      }
+    },
+    {
+      "text": "よろしくお{願|ねが}いします。",
+      "gloss": {
+        "en": "Please treat me well. (I look forward to working with you.)",
+        "ms": "Mohon tunjuk ajar. (Harap dapat bekerjasama.)"
+      },
+      "romaji": "Yoroshiku onegai shimasu.",
+      "note": {
+        "en": "Said after you introduce yourself or ask a favour. English and Malay have no exact match.",
+        "ms": "Disebut selepas memperkenalkan diri atau meminta tolong. Tiada padanan tepat dalam bahasa Melayu."
+      }
+    },
+    {
+      "text": "お{元気|げんき}ですか。",
+      "gloss": {
+        "en": "How have you been?",
+        "ms": "Apa khabar?"
+      },
+      "romaji": "Ogenki desu ka.",
+      "note": {
+        "en": "For someone you have not seen for a while. It is not a daily greeting like \"Apa khabar?\".",
+        "ms": "Untuk orang yang sudah lama tidak ditemui, bukan sapaan harian seperti \"Apa khabar?\"."
+      }
+    },
+    {
+      "text": "はい、{元気|げんき}です。",
+      "gloss": {
+        "en": "Yes, I'm well.",
+        "ms": "Ya, saya sihat."
+      },
+      "romaji": "Hai, genki desu."
+    },
+    {
+      "text": "ありがとうございます。",
+      "gloss": {
+        "en": "Thank you.",
+        "ms": "Terima kasih."
+      },
+      "romaji": "Arigatō gozaimasu."
+    },
+    {
+      "text": "すみません。",
+      "gloss": {
+        "en": "Excuse me. / I'm sorry.",
+        "ms": "Maafkan saya. / Tumpang tanya."
+      },
+      "romaji": "Sumimasen.",
+      "note": {
+        "en": "Use it to call a waiter, pass someone, or say a small sorry.",
+        "ms": "Untuk memanggil pelayan, lalu di hadapan orang, atau meminta maaf bagi hal kecil."
+      }
+    },
+    {
+      "text": "お{疲|つか}れさまです。",
+      "gloss": {
+        "en": "Thanks for your work. (hello between colleagues)",
+        "ms": "Terima kasih atas kerja anda. (sapaan sesama rakan sekerja)"
+      },
+      "romaji": "Otsukaresama desu."
+    },
+    {
+      "text": "お{先|さき}に{失礼|しつれい}します。",
+      "gloss": {
+        "en": "I'm leaving before you. (when you go home first)",
+        "ms": "Saya minta diri dahulu."
+      },
+      "romaji": "Osaki ni shitsurei shimasu."
+    },
+    {
+      "text": "また{明日|あした}。",
+      "gloss": {
+        "en": "See you tomorrow.",
+        "ms": "Jumpa esok."
+      },
+      "romaji": "Mata ashita."
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "{田中|たなか}さん、___。",
+      "examples": [
+        "{田中|たなか}さん、おはようございます。",
+        "{田中|たなか}さん、お{疲|つか}れさまです。",
+        "{田中|たなか}さん、お{元気|げんき}ですか。"
+      ],
+      "note": {
+        "en": "Name + さん, then the greeting. さん is for other people, men and women, never for yourself.",
+        "ms": "Nama + さん, kemudian sapaan. さん untuk orang lain, lelaki atau perempuan, bukan untuk diri sendiri."
+      }
+    },
+    {
+      "frame": "また___。",
+      "examples": [
+        "また{明日|あした}。",
+        "また{来週|らいしゅう}。",
+        "また{月曜日|げつようび}に。"
+      ],
+      "note": {
+        "en": "また means \"again\". Add the time you will meet.",
+        "ms": "また bermaksud \"lagi\". Tambah masa anda akan berjumpa."
+      }
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "In the lift of your apartment building, in the morning.",
+      "ms": "Dalam lif di pangsapuri anda, pada waktu pagi."
+    },
+    "lines": [
+      {
+        "speaker": "{佐藤|さとう}",
+        "text": "おはようございます。",
+        "gloss": {
+          "en": "Good morning.",
+          "ms": "Selamat pagi."
+        },
+        "romaji": "Ohayō gozaimasu."
+      },
+      {
+        "speaker": "リー",
+        "text": "おはようございます。はじめまして。{三階|さんがい}のリーです。",
+        "gloss": {
+          "en": "Good morning. Nice to meet you. I'm Lee from the third floor.",
+          "ms": "Selamat pagi. Selamat berkenalan. Saya Lee dari tingkat tiga."
+        },
+        "romaji": "Ohayō gozaimasu. Hajimemashite. Sangai no Rī desu."
+      },
+      {
+        "speaker": "{佐藤|さとう}",
+        "text": "はじめまして。{佐藤|さとう}です。",
+        "gloss": {
+          "en": "Nice to meet you. I'm Sato.",
+          "ms": "Selamat berkenalan. Saya Sato."
+        },
+        "romaji": "Hajimemashite. Satō desu."
+      },
+      {
+        "speaker": "リー",
+        "text": "よろしくお{願|ねが}いします。",
+        "gloss": {
+          "en": "I look forward to being your neighbour.",
+          "ms": "Harap dapat menjadi jiran yang baik."
+        },
+        "romaji": "Yoroshiku onegai shimasu."
+      },
+      {
+        "speaker": "{佐藤|さとう}",
+        "text": "こちらこそ、よろしくお{願|ねが}いします。",
+        "gloss": {
+          "en": "Likewise.",
+          "ms": "Saya juga."
+        },
+        "romaji": "Kochira koso, yoroshiku onegai shimasu."
+      },
+      {
+        "speaker": "リー",
+        "text": "じゃあ、{失礼|しつれい}します。",
+        "gloss": {
+          "en": "Well, excuse me.",
+          "ms": "Baiklah, saya minta diri."
+        },
+        "romaji": "Jā, shitsurei shimasu."
+      },
+      {
+        "speaker": "{佐藤|さとう}",
+        "text": "いってらっしゃい。",
+        "gloss": {
+          "en": "Have a good day.",
+          "ms": "Selamat jalan."
+        },
+        "romaji": "Itterasshai."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "ja-hello-1",
+      "type": "choose",
+      "prompt": "___、{田中|たなか}さん。",
+      "options": [
+        {
+          "text": "おはようございます",
+          "why": {
+            "en": "Right: it is morning.",
+            "ms": "Betul: waktu pagi."
+          }
+        },
+        {
+          "text": "こんばんは",
+          "why": {
+            "en": "こんばんは is for the evening.",
+            "ms": "こんばんは untuk waktu malam."
+          }
+        },
+        {
+          "text": "お{休|やす}みなさい",
+          "why": {
+            "en": "This is said before bed.",
+            "ms": "Ini disebut sebelum tidur."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Morning: おはようございます. Day: こんにちは. Evening: こんばんは.",
+        "ms": "Pagi: おはようございます. Siang: こんにちは. Malam: こんばんは."
+      },
+      "cue": {
+        "en": "8 a.m., at the office.",
+        "ms": "Pukul 8 pagi, di pejabat."
+      }
+    },
+    {
+      "id": "ja-hello-2",
+      "type": "choose",
+      "prompt": "___。",
+      "options": [
+        {
+          "text": "お{先|さき}に{失礼|しつれい}します",
+          "why": {
+            "en": "Right: you are leaving before the others.",
+            "ms": "Betul: anda pulang lebih awal daripada yang lain."
+          }
+        },
+        {
+          "text": "さようなら",
+          "why": {
+            "en": "It sounds like a long goodbye. Colleagues do not say it every day.",
+            "ms": "Kedengaran seperti perpisahan yang lama. Rakan sekerja tidak menyebutnya setiap hari."
+          }
+        },
+        {
+          "text": "いってきます",
+          "why": {
+            "en": "You say this when you leave home and will come back.",
+            "ms": "Ini disebut ketika keluar rumah dan akan kembali."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Leaving work first: お先(さき)に失礼(しつれい)します. The others answer お疲(つか)れさまでした.",
+        "ms": "Pulang dahulu: お先(さき)に失礼(しつれい)します. Yang lain menjawab お疲(つか)れさまでした."
+      },
+      "cue": {
+        "en": "6 p.m. You go home; your colleagues are still working.",
+        "ms": "Pukul 6 petang. Anda pulang; rakan sekerja masih bekerja."
+      }
+    },
+    {
+      "id": "ja-hello-3",
+      "type": "choose",
+      "prompt": "___。リーです。",
+      "options": [
+        {
+          "text": "はじめまして",
+          "why": {
+            "en": "Right: it is the first meeting.",
+            "ms": "Betul: ini pertemuan pertama."
+          }
+        },
+        {
+          "text": "お{久|ひさ}しぶりです",
+          "why": {
+            "en": "This means \"long time no see\".",
+            "ms": "Ini bermaksud \"lama tidak berjumpa\"."
+          }
+        },
+        {
+          "text": "ただいま",
+          "why": {
+            "en": "This is said when you come home.",
+            "ms": "Ini disebut apabila tiba di rumah."
+          }
+        }
+      ],
+      "rule": {
+        "en": "First meeting: はじめまして + name + です.",
+        "ms": "Pertemuan pertama: はじめまして + nama + です."
+      },
+      "cue": {
+        "en": "You meet a new client.",
+        "ms": "Anda bertemu pelanggan baharu."
+      }
+    },
+    {
+      "id": "ja-hello-4",
+      "type": "choose",
+      "prompt": "___、おはようございます。",
+      "options": [
+        {
+          "text": "{田中|たなか}さん",
+          "why": {
+            "en": "Right: name + さん for a colleague.",
+            "ms": "Betul: nama + さん untuk rakan sekerja."
+          }
+        },
+        {
+          "text": "{田中|たなか}",
+          "why": {
+            "en": "A name alone sounds rude at work.",
+            "ms": "Nama sahaja kedengaran biadab di tempat kerja."
+          }
+        },
+        {
+          "text": "{田中|たなか}ちゃん",
+          "why": {
+            "en": "ちゃん is for children and close friends.",
+            "ms": "ちゃん untuk kanak-kanak dan kawan rapat."
+          }
+        }
+      ],
+      "rule": {
+        "en": "At work, always add さん to a name, but not to your own.",
+        "ms": "Di tempat kerja, sentiasa tambah さん pada nama orang, tetapi bukan nama sendiri."
+      },
+      "cue": {
+        "en": "You greet a colleague, Mr Tanaka.",
+        "ms": "Anda menyapa rakan sekerja, Encik Tanaka."
+      }
+    },
+    {
+      "id": "ja-hello-5",
+      "type": "build",
+      "target": "どうぞ よろしく お{願|ねが}いします。",
+      "rule": {
+        "en": "どうぞ makes it a little more polite.",
+        "ms": "どうぞ menjadikannya lebih sopan."
+      },
+      "distractors": [
+        "ありがとう"
+      ]
+    },
+    {
+      "id": "ja-hello-6",
+      "type": "build",
+      "target": "じゃあ、 また {明日|あした}。",
+      "rule": {
+        "en": "じゃあ = \"well then\". It softens the goodbye.",
+        "ms": "じゃあ = \"baiklah\". Perpisahan jadi lebih lembut."
+      },
+      "distractors": [
+        "{昨日|きのう}"
+      ]
+    },
+    {
+      "id": "ja-hello-7",
+      "type": "listen",
+      "options": [
+        {
+          "text": "おはようございます。",
+          "why": {
+            "en": "ohayō… = good morning.",
+            "ms": "ohayō… = selamat pagi."
+          }
+        },
+        {
+          "text": "ありがとうございます。",
+          "why": {
+            "en": "arigatō… = thank you.",
+            "ms": "arigatō… = terima kasih."
+          }
+        },
+        {
+          "text": "お{疲|つか}れさまです。",
+          "why": {
+            "en": "otsukare… = hello between colleagues.",
+            "ms": "otsukare… = sapaan sesama rakan sekerja."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Listen to the start: おは, あり or おつ.",
+        "ms": "Dengar permulaannya: おは, あり atau おつ."
+      }
+    },
+    {
+      "id": "ja-hello-8",
+      "type": "say",
+      "text": "はじめまして。リーです。よろしくお{願|ねが}いします。",
+      "focus": [
+        "リー"
+      ],
+      "rule": {
+        "en": "リー is long: hold the \"i\" for two beats. Bow a little as you say よろしくお願(ねが)いします.",
+        "ms": "リー dipanjangkan: tahan bunyi \"i\" selama dua rentak. Tunduk sedikit ketika menyebut よろしくお願(ねが)いします."
+      }
+    }
+  ],
+  "talk": {
+    "task": {
+      "en": "You meet a new neighbour in the lift. Greet them, say who you are, and say goodbye. Use your own name.",
+      "ms": "Anda bertemu jiran baharu di dalam lif. Sapa mereka, perkenalkan diri dan minta diri. Gunakan nama anda sendiri."
+    },
+    "phrases": [
+      "おはようございます。",
+      "はじめまして。",
+      "よろしくお{願|ねが}いします。",
+      "{失礼|しつれい}します。"
+    ],
+    "models": [
+      "おはようございます。はじめまして。{五階|ごかい}のタンです。よろしくお{願|ねが}いします。じゃあ、{失礼|しつれい}します。",
+      "こんばんは。はじめまして。アミルです。どうぞよろしくお{願|ねが}いします。じゃあ、また。"
+    ]
+  },
+  "next": [
+    {
+      "kind": "episode",
+      "pack": "home-condo",
+      "episode": "new_neighbour"
+    },
+    {
+      "kind": "episode",
+      "pack": "social",
+      "episode": "monday_catchup"
+    },
+    {
+      "kind": "focus",
+      "pack": "ja-polite",
+      "topic": "keigo"
+    }
+  ]
+}

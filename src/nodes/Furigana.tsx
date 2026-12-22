@@ -2,7 +2,7 @@
 // content/packs/<pack>/targets/ja/furigana.json, keyed by the exact text shown. Text with no entry shows plain.
 
 import { useContext } from 'preact/hooks';
-import type { ComponentChildren } from 'preact';
+import { createContext, type ComponentChildren } from 'preact';
 import { PlayContext } from './context';
 import type { Furigana } from '../content/types';
 
@@ -31,8 +31,13 @@ export function rubyNodes(part: string, spans: Span[] | undefined, start = 0): C
   return out;
 }
 
-/** A line of learnt-language text, with furigana when it is switched on for this scene. */
+/** Readings for screens outside a scene (First steps), keyed by the exact text shown; undefined when furigana is off. */
+export const RubyContext = createContext<Furigana | undefined>(undefined);
+
+/** A line of learnt-language text, with furigana when it is switched on for this scene or screen. */
 export function Furi({ text, start = 0, full }: { text: string; start?: number; full?: string }) {
   const { furigana } = useContext(PlayContext) ?? {};
-  return <>{rubyNodes(text, furigana?.[full ?? text], start)}</>;
+  const ruby = useContext(RubyContext);
+  const key = full ?? text;
+  return <>{rubyNodes(text, ruby?.[key] ?? furigana?.[key], start)}</>;
 }

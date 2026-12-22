@@ -1,0 +1,450 @@
+{
+  "id": "ja-shop",
+  "order": 7,
+  "icon": "🛍️",
+  "title": {
+    "en": "Shopping",
+    "ja": "買い物",
+    "ms": "Membeli-belah"
+  },
+  "summary": {
+    "en": "Ask for things, sizes and colours, and say yes or no to the shop staff.",
+    "ja": "ほしい物、サイズ、色を聞き、店員に返事をします。",
+    "ms": "Meminta barang, saiz dan warna, serta menjawab jurujual."
+  },
+  "goal": {
+    "en": "You can ask if a shop has something, ask for another size or colour, and buy it or politely say no.",
+    "ms": "Anda boleh bertanya sama ada kedai mempunyai sesuatu, meminta saiz atau warna lain, dan membelinya atau menolak dengan sopan."
+  },
+  "phrases": [
+    {
+      "text": "{傘|かさ}はありますか。",
+      "gloss": {
+        "en": "Do you have umbrellas?",
+        "ms": "Ada payung?"
+      }
+    },
+    {
+      "text": "これをください。",
+      "gloss": {
+        "en": "I'll take this.",
+        "ms": "Saya ambil yang ini."
+      }
+    },
+    {
+      "text": "{見|み}ているだけです。",
+      "gloss": {
+        "en": "I'm just looking.",
+        "ms": "Saya hanya melihat-lihat."
+      }
+    },
+    {
+      "text": "もっと{大|おお}きいのはありますか。",
+      "gloss": {
+        "en": "Do you have a bigger one?",
+        "ms": "Ada yang lebih besar?"
+      },
+      "note": {
+        "en": "の means \"one\": 大(おお)きいの = a big one, 赤(あか)いの = a red one.",
+        "ms": "の bermaksud \"yang\": 大(おお)きいの = yang besar, 赤(あか)いの = yang merah."
+      }
+    },
+    {
+      "text": "ほかの{色|いろ}はありますか。",
+      "gloss": {
+        "en": "Do you have other colours?",
+        "ms": "Ada warna lain?"
+      }
+    },
+    {
+      "text": "{着|き}てみてもいいですか。",
+      "gloss": {
+        "en": "May I try it on?",
+        "ms": "Boleh saya cuba?"
+      },
+      "note": {
+        "en": "着(き)る is for tops and suits. For shoes and trousers say はいてみてもいいですか.",
+        "ms": "着(き)る untuk baju dan sut. Untuk kasut dan seluar, sebut はいてみてもいいですか."
+      }
+    },
+    {
+      "text": "ちょっと{小|ちい}さいです。",
+      "gloss": {
+        "en": "It's a little small.",
+        "ms": "Kecil sedikit."
+      }
+    },
+    {
+      "text": "ちょっと{高|たか}いです。",
+      "gloss": {
+        "en": "It's a little expensive.",
+        "ms": "Mahal sedikit."
+      }
+    },
+    {
+      "text": "{袋|ふくろ}はいりますか。",
+      "gloss": {
+        "en": "Do you need a bag?",
+        "ms": "Perlukan beg?"
+      },
+      "note": {
+        "en": "Shop staff ask this. Answer お願(ねが)いします or いりません.",
+        "ms": "Jurujual bertanya begini. Jawab お願(ねが)いします atau いりません."
+      }
+    },
+    {
+      "text": "いりません。",
+      "gloss": {
+        "en": "I don't need it.",
+        "ms": "Tidak perlu."
+      }
+    },
+    {
+      "text": "{考|かんが}えます。",
+      "gloss": {
+        "en": "I'll think about it.",
+        "ms": "Saya fikirkan dahulu."
+      },
+      "note": {
+        "en": "A polite way to leave without buying.",
+        "ms": "Cara sopan untuk pergi tanpa membeli."
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "もっと___のはありますか。",
+      "examples": [
+        "もっと{大|おお}きいのはありますか。",
+        "もっと{安|やす}いのはありますか。",
+        "もっと{軽|かる}いのはありますか。"
+      ],
+      "note": {
+        "en": "もっと + adjective + の = a more … one. The adjective comes before の, not after as in Malay.",
+        "ms": "もっと + kata sifat + の = yang lebih …. Kata sifat datang sebelum の, bukan selepasnya."
+      }
+    },
+    {
+      "frame": "この___をください。",
+      "examples": [
+        "このシャツをください。",
+        "この{傘|かさ}をください。",
+        "この{赤|あか}いかばんをください。"
+      ],
+      "note": {
+        "en": "この + noun = this …; その = that (near you); あの = that over there. この never stands alone: use これ.",
+        "ms": "この + kata nama = … ini; その = … itu (dekat anda); あの = … di sana. この tidak berdiri sendiri: guna これ."
+      }
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "In a clothes shop.",
+      "ms": "Di kedai pakaian."
+    },
+    "lines": [
+      {
+        "speaker": "{店員|てんいん}",
+        "text": "いらっしゃいませ。{何|なに}かお{探|さが}しですか。",
+        "gloss": {
+          "en": "Welcome. Are you looking for something?",
+          "ms": "Selamat datang. Sedang mencari apa-apa?"
+        }
+      },
+      {
+        "speaker": "プリヤ",
+        "text": "この{青|あお}いシャツのLサイズはありますか。",
+        "gloss": {
+          "en": "Do you have this blue shirt in L?",
+          "ms": "Baju biru ini ada saiz L?"
+        }
+      },
+      {
+        "speaker": "{店員|てんいん}",
+        "text": "はい、こちらです。",
+        "gloss": {
+          "en": "Yes, here you are.",
+          "ms": "Ada, ini dia."
+        }
+      },
+      {
+        "speaker": "プリヤ",
+        "text": "{着|き}てみてもいいですか。",
+        "gloss": {
+          "en": "May I try it on?",
+          "ms": "Boleh saya cuba?"
+        }
+      },
+      {
+        "speaker": "{店員|てんいん}",
+        "text": "どうぞ。……いかがですか。",
+        "gloss": {
+          "en": "Please. … How is it?",
+          "ms": "Silakan. … Bagaimana?"
+        }
+      },
+      {
+        "speaker": "プリヤ",
+        "text": "ちょうどいいです。これをください。",
+        "gloss": {
+          "en": "It's just right. I'll take it.",
+          "ms": "Muat elok. Saya ambil yang ini."
+        }
+      },
+      {
+        "speaker": "{店員|てんいん}",
+        "text": "{袋|ふくろ}はいりますか。",
+        "gloss": {
+          "en": "Do you need a bag?",
+          "ms": "Perlukan beg?"
+        }
+      },
+      {
+        "speaker": "プリヤ",
+        "text": "いいえ、{大丈夫|だいじょうぶ}です。",
+        "gloss": {
+          "en": "No, thank you.",
+          "ms": "Tidak, terima kasih."
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "ja-shop-1",
+      "type": "choose",
+      "prompt": "もっと{大|おお}きい___はありますか。",
+      "options": [
+        {
+          "text": "の",
+          "why": {
+            "en": "Right: の stands for the thing: a bigger one.",
+            "ms": "Betul: の menggantikan benda itu: yang lebih besar."
+          }
+        },
+        {
+          "text": "を",
+          "why": {
+            "en": "を cannot follow an adjective.",
+            "ms": "を tidak boleh mengikut kata sifat."
+          }
+        },
+        {
+          "text": "は",
+          "why": {
+            "en": "There is already a は. You need \"one\".",
+            "ms": "Sudah ada は. Anda perlukan \"yang\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Adjective + の = the … one.",
+        "ms": "Kata sifat + の = yang …."
+      }
+    },
+    {
+      "id": "ja-shop-2",
+      "type": "choose",
+      "prompt": "___シャツをください。",
+      "options": [
+        {
+          "text": "この",
+          "why": {
+            "en": "Right: この + noun.",
+            "ms": "Betul: この + kata nama."
+          }
+        },
+        {
+          "text": "これ",
+          "why": {
+            "en": "これ stands alone: これをください.",
+            "ms": "これ berdiri sendiri: これをください."
+          }
+        },
+        {
+          "text": "ここ",
+          "why": {
+            "en": "ここ means \"here\".",
+            "ms": "ここ bermaksud \"di sini\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "この + noun; これ alone.",
+        "ms": "この + kata nama; これ sahaja."
+      }
+    },
+    {
+      "id": "ja-shop-3",
+      "type": "choose",
+      "prompt": "A：{袋|ふくろ}はいりますか。　B：___。",
+      "options": [
+        {
+          "text": "いいえ、{大丈夫|だいじょうぶ}です",
+          "why": {
+            "en": "Right: a polite \"no, thank you\".",
+            "ms": "Betul: \"tidak, terima kasih\" yang sopan."
+          }
+        },
+        {
+          "text": "はい、いいです",
+          "why": {
+            "en": "はい、いいです is confusing: yes or no? Avoid it.",
+            "ms": "はい、いいです mengelirukan: ya atau tidak? Elakkan."
+          }
+        },
+        {
+          "text": "いいえ、ありません",
+          "why": {
+            "en": "This means \"there isn't one\".",
+            "ms": "Ini bermaksud \"tiada\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "No, thank you: いいえ、大丈夫(だいじょうぶ)です. Yes: はい、お願(ねが)いします.",
+        "ms": "Tidak: いいえ、大丈夫(だいじょうぶ)です. Ya: はい、お願(ねが)いします."
+      },
+      "cue": {
+        "en": "You have your own bag.",
+        "ms": "Anda ada beg sendiri."
+      }
+    },
+    {
+      "id": "ja-shop-4",
+      "type": "choose",
+      "prompt": "この{靴|くつ}、___もいいですか。",
+      "options": [
+        {
+          "text": "はいてみて",
+          "why": {
+            "en": "Right: はく is for shoes, socks, trousers and skirts.",
+            "ms": "Betul: はく untuk kasut, stoking, seluar dan skirt."
+          }
+        },
+        {
+          "text": "{着|き}てみて",
+          "why": {
+            "en": "着(き)る is for shirts, coats and suits.",
+            "ms": "着(き)る untuk baju, kot dan sut."
+          }
+        },
+        {
+          "text": "{食|た}べてみて",
+          "why": {
+            "en": "That means \"try eating\".",
+            "ms": "Itu bermaksud \"cuba makan\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Upper body 着(き)る, below the waist はく, hats かぶる.",
+        "ms": "Bahagian atas 着(き)る, bawah pinggang はく, topi かぶる."
+      },
+      "cue": {
+        "en": "You want to try on shoes.",
+        "ms": "Anda mahu mencuba kasut."
+      }
+    },
+    {
+      "id": "ja-shop-5",
+      "type": "build",
+      "target": "もっと {安|やす}い の は ありますか。",
+      "rule": {
+        "en": "もっと = more. It comes before the adjective.",
+        "ms": "もっと = lebih. Datang sebelum kata sifat."
+      },
+      "distractors": [
+        "です"
+      ]
+    },
+    {
+      "id": "ja-shop-6",
+      "type": "build",
+      "target": "この {赤|あか}い かばん を ください。",
+      "rule": {
+        "en": "この, then the colour, then the thing. Malay is the other way round: beg merah ini.",
+        "ms": "この, kemudian warna, kemudian benda. Bahasa Melayu terbalik: beg merah ini."
+      },
+      "distractors": [
+        "これ"
+      ]
+    },
+    {
+      "id": "ja-shop-7",
+      "type": "listen",
+      "options": [
+        {
+          "text": "{高|たか}いです。",
+          "why": {
+            "en": "takai = expensive.",
+            "ms": "takai = mahal."
+          }
+        },
+        {
+          "text": "{安|やす}いです。",
+          "why": {
+            "en": "yasui = cheap.",
+            "ms": "yasui = murah."
+          }
+        },
+        {
+          "text": "{小|ちい}さいです。",
+          "why": {
+            "en": "chiisai = small.",
+            "ms": "chiisai = kecil."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Price or size?",
+        "ms": "Harga atau saiz?"
+      }
+    },
+    {
+      "id": "ja-shop-8",
+      "type": "say",
+      "text": "すみません、もっと{小|ちい}さいのはありますか。",
+      "focus": [
+        "もっと"
+      ],
+      "rule": {
+        "en": "もっと: stop for a beat at っ. ちいさい starts with a long \"chii\".",
+        "ms": "もっと: berhenti serentak pada っ. ちいさい bermula dengan \"chii\" yang panjang."
+      }
+    }
+  ],
+  "talk": {
+    "task": {
+      "en": "You want a bag. Ask if they have it in another colour and a cheaper one. Then buy it, or say you will think about it.",
+      "ms": "Anda mahu sebuah beg. Tanya sama ada ada warna lain dan yang lebih murah. Kemudian beli, atau sebut anda akan fikirkan dahulu."
+    },
+    "phrases": [
+      "…はありますか。",
+      "もっと…のはありますか。",
+      "これをください。",
+      "{考|かんが}えます。"
+    ],
+    "models": [
+      "すみません、このかばんの{黒|くろ}いのはありますか。……ちょっと{高|たか}いです。もっと{安|やす}いのはありますか。……じゃあ、これをください。",
+      "すみません、もっと{大|おお}きいのはありますか。……そうですか。すみません、{考|かんが}えます。ありがとうございます。"
+    ]
+  },
+  "next": [
+    {
+      "kind": "episode",
+      "pack": "daily-life",
+      "episode": "shoe_size"
+    },
+    {
+      "kind": "episode",
+      "pack": "daily-life",
+      "episode": "return_item"
+    },
+    {
+      "kind": "focus",
+      "pack": "ja-polite",
+      "topic": "soft"
+    }
+  ]
+}

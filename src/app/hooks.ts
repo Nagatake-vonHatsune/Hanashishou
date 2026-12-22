@@ -30,6 +30,7 @@ export type Route =
   | { name: 'focus'; pack?: string; unit?: string; mode?: string; target?: LinkTarget; topic?: string }
   | { name: 'exam'; kind?: string; mode?: string }
   | { name: 'primer'; chapter?: string }
+  | { name: 'kana'; set?: string }
   /** Class lessons: #/class, or #/class/<pack>/<chapter>/<part> (src/classlesson/plan.ts). */
   | { name: 'class'; id?: string };
 
@@ -85,6 +86,8 @@ export function parseRoute(hash: string): Route {
       return { name: 'exam', kind: parts[1], mode: q.get('mode') ?? undefined };
     case 'primer':
       return { name: 'primer', chapter: parts[1] };
+    case 'kana':
+      return { name: 'kana', set: parts[1] };
     case 'class':
       return { name: 'class', id: parts.length >= 4 ? parts.slice(1, 4).join('/') : undefined };
     case 'focus':
@@ -125,7 +128,9 @@ export const href = {
     `#/focus${pack ? `/${encodeURIComponent(pack)}` : ''}${pack && opts.unit ? `/${encodeURIComponent(opts.unit)}` : ''}${opts.mode ? `?mode=${encodeURIComponent(opts.mode)}` : ''}`,
   /** Exam practice: #/exam, or #/exam/<5|6|7|mini>?mode=practice|timed. */
   exam: (kind?: string | number, mode?: string) => `#/exam${kind !== undefined ? `/${encodeURIComponent(String(kind))}` : ''}${kind !== undefined && mode ? `?mode=${encodeURIComponent(mode)}` : ''}`,
-  /** The English primer: #/primer, or #/primer/<chapter id>. */
+  /** One kana or first-kanji set (Japanese learners); the list is on #/primer. */
+  kana: (set: string) => `#/kana/${encodeURIComponent(set)}`,
+  /** First steps: #/primer, or #/primer/<chapter id>. */
   primer: (chapter?: string) => `#/primer${chapter ? `/${encodeURIComponent(chapter)}` : ''}`,
   /** Class lessons: #/class, or one lesson by its id «<pack>/<chapter>/<part>». */
   classLesson: (id?: string) => `#/class${id ? '/' + id.split('/').map(encodeURIComponent).join('/') : ''}`,

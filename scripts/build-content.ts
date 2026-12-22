@@ -22,6 +22,7 @@ import { buildFocus } from './focus-content';
 import { buildExam } from './exam-content';
 import { checkVisuals } from './visuals-check';
 import { buildPrimer } from './primer-content';
+import { buildKana } from './kana-content';
 import { KNOWN_TAGS, TONES, parseGame, parseNote, parseTag, type Tag } from '../src/engine/tags';
 import { isPlaceholder } from '../src/i18n/placeholder';
 import { CHUNK_ROLES, CEFR_LEVELS, CHECK_SKILLS, OPENER_KINDS, type CheckBank } from '../src/content/types';
@@ -499,8 +500,9 @@ writeJson(path.join(OUT, 'index.json'), index);
 const focus = buildFocus({ src: SRC, out: OUT, frameworks, supportLangs: languages.filter((l) => l !== BASE_LANG), err, warn });
 // Exam practice (English only for now): TOEIC-style reading sets.
 const exam = buildExam({ src: SRC, out: OUT, err, warn });
-// The English primer (English learners only): short beginner chapters that lead into the episodes.
+// First steps (English and Japanese learners): short beginner chapters that lead into the episodes; kana and first kanji.
 const primer = buildPrimer({ src: SRC, out: OUT, supportLangs: languages.filter((l) => l !== BASE_LANG), err, warn });
+const kana = buildKana({ src: SRC, out: OUT, err });
 
 // Scene pictures (content/visuals/scenes.json): ready entries need both files and alt text in every interface language.
 const visuals = checkVisuals({ root: ROOT, src: SRC, err, warn });

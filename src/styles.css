@@ -1049,3 +1049,29 @@ mark.focus-sound { font-weight: 700; }
 .class-pack-head { margin: 0.8em 0 0.3em; }
 .class-list .class-item { width: 100%; }
 .class-chip { position: fixed; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 60; padding: 10px 14px; border-radius: 999px; background: var(--accent); color: var(--accent-ink); font-weight: 700; text-decoration: none; box-shadow: 0 2px 10px rgb(0 0 0 / 25%); }
+
+/* Kana and first kanji (src/screens/Kana.tsx), and the Japanese beginner chapters */
+.kana-shelves h2, .kana-shelf h3 { margin: 10px 0 2px; }
+.kana-shelves h2 { font-size: 1.1rem; }
+.kana-shelf h3 { font-size: 0.95rem; }
+.kana-sets { list-style: none; padding: 0; margin: 6px 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(9.5em, 1fr)); gap: 8px; }
+.kana-sets .btn.tile { width: 100%; height: 100%; }
+.kana-set.next { border-color: var(--accent); }
+.kana-sample { display: block; font-size: 1.35em; letter-spacing: 0.1em; }
+.kana-chart { list-style: none; padding: 0; margin: 8px 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+.kana-chart.kanji { grid-template-columns: repeat(auto-fill, minmax(6.5em, 1fr)); }
+.kana-cell { width: 100%; height: 100%; min-height: 64px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding: 6px 2px; font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--line); border-radius: 10px; cursor: pointer; }
+.kana-cell:disabled { cursor: default; opacity: 1; }
+.kana-char { font-size: 1.7em; line-height: 1.2; }
+.kana-sound { font-size: 0.8rem; color: var(--muted); }
+.kana-gloss { font-size: 0.8rem; text-align: center; overflow-wrap: anywhere; }
+.kana-words { list-style: none; padding: 0; margin: 8px 0; display: flex; flex-direction: column; gap: 6px; text-align: left; }
+.kana-words li { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+.kana-word { font-size: 1.25em; }
+.kana-word-gloss { margin-left: auto; text-align: right; }
+.kana-prompt { font-size: 1.6em; text-align: center; margin: 8px 0; }
+.kana-prompt.jp { font-size: 2.6em; line-height: 1.2; }
+.kana-options .quiz-option { font-size: 1.15em; }
+.kana-entry strong { font-size: 1.3em; }
+.primer-romaji { margin: 0; }
+.primer-cue { display: flex; gap: 6px; align-items: flex-start; margin-bottom: 8px; }

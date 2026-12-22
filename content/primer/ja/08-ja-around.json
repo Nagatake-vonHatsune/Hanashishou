@@ -1,0 +1,429 @@
+{
+  "id": "ja-around",
+  "order": 8,
+  "icon": "🚉",
+  "title": {
+    "en": "Getting around",
+    "ja": "移動する",
+    "ms": "Bergerak ke sana sini"
+  },
+  "summary": {
+    "en": "Find a place, take the train, and follow simple directions.",
+    "ja": "場所を聞き、電車に乗り、簡単な道案内を聞きます。",
+    "ms": "Mencari tempat, menaiki tren dan mengikut arahan mudah."
+  },
+  "goal": {
+    "en": "You can ask where something is, check that you are on the right train, and follow simple directions.",
+    "ms": "Anda boleh bertanya lokasi sesuatu, memastikan anda menaiki tren yang betul, dan mengikut arahan mudah."
+  },
+  "phrases": [
+    {
+      "text": "{駅|えき}はどこですか。",
+      "gloss": {
+        "en": "Where is the station?",
+        "ms": "Stesen di mana?"
+      }
+    },
+    {
+      "text": "トイレはどこですか。",
+      "gloss": {
+        "en": "Where is the toilet?",
+        "ms": "Tandas di mana?"
+      }
+    },
+    {
+      "text": "{東京駅|とうきょうえき}に{行|い}きたいです。",
+      "gloss": {
+        "en": "I want to go to Tokyo Station.",
+        "ms": "Saya mahu ke Stesen Tokyo."
+      }
+    },
+    {
+      "text": "この{電車|でんしゃ}は{新宿|しんじゅく}に{行|い}きますか。",
+      "gloss": {
+        "en": "Does this train go to Shinjuku?",
+        "ms": "Tren ini pergi ke Shinjuku?"
+      }
+    },
+    {
+      "text": "{何番線|なんばんせん}ですか。",
+      "gloss": {
+        "en": "Which platform is it?",
+        "ms": "Platform nombor berapa?"
+      }
+    },
+    {
+      "text": "まっすぐ{行|い}ってください。",
+      "gloss": {
+        "en": "Go straight.",
+        "ms": "Jalan terus."
+      }
+    },
+    {
+      "text": "{右|みぎ}に{曲|ま}がってください。",
+      "gloss": {
+        "en": "Turn right.",
+        "ms": "Belok kanan."
+      },
+      "note": {
+        "en": "Left is 左(ひだり): 左(ひだり)に曲(ま)がってください.",
+        "ms": "Kiri ialah 左(ひだり): 左(ひだり)に曲(ま)がってください."
+      }
+    },
+    {
+      "text": "{次|つぎ}の{駅|えき}で{降|お}ります。",
+      "gloss": {
+        "en": "I get off at the next station.",
+        "ms": "Saya turun di stesen seterusnya."
+      },
+      "note": {
+        "en": "You ride with に and get off at a station with で: 電車(でんしゃ)に乗(の)ります, 次(つぎ)の駅(えき)で降(お)ります.",
+        "ms": "Naik guna に, turun di stesen guna で: 電車(でんしゃ)に乗(の)ります, 次(つぎ)の駅(えき)で降(お)ります."
+      }
+    },
+    {
+      "text": "{歩|ある}いて{何分|なんぷん}ですか。",
+      "gloss": {
+        "en": "How many minutes on foot?",
+        "ms": "Berapa minit berjalan kaki?"
+      }
+    },
+    {
+      "text": "ここまでお{願|ねが}いします。",
+      "gloss": {
+        "en": "To here, please. (showing a map to a taxi driver)",
+        "ms": "Tolong ke sini. (menunjukkan peta kepada pemandu teksi)"
+      }
+    },
+    {
+      "text": "{道|みち}に{迷|まよ}いました。",
+      "gloss": {
+        "en": "I'm lost.",
+        "ms": "Saya sesat."
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "___はどこですか。",
+      "examples": [
+        "{駅|えき}はどこですか。",
+        "{出口|でぐち}はどこですか。",
+        "エレベーターはどこですか。"
+      ],
+      "note": {
+        "en": "Place + はどこですか. The question word stays where the answer goes: 駅(えき)はあそこです.",
+        "ms": "Tempat + はどこですか. Kata tanya kekal di tempat jawapan: 駅(えき)はあそこです."
+      }
+    },
+    {
+      "frame": "{駅|えき}は___です。",
+      "examples": [
+        "{駅|えき}は{銀行|ぎんこう}の{隣|となり}です。",
+        "{駅|えき}は{銀行|ぎんこう}の{前|まえ}です。",
+        "{駅|えき}は{銀行|ぎんこう}の{後|うし}ろです。"
+      ],
+      "note": {
+        "en": "Landmark + の + position. Again the reverse of Malay: \"di sebelah bank\" = 銀行(ぎんこう)の隣(となり).",
+        "ms": "Mercu tanda + の + kedudukan. Terbalik daripada bahasa Melayu: \"di sebelah bank\" = 銀行(ぎんこう)の隣(となり)."
+      }
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "On the street near a big station.",
+      "ms": "Di jalan berdekatan stesen besar."
+    },
+    "lines": [
+      {
+        "speaker": "アミル",
+        "text": "すみません。{東口|ひがしぐち}はどこですか。",
+        "gloss": {
+          "en": "Excuse me. Where is the east exit?",
+          "ms": "Tumpang tanya. Pintu timur di mana?"
+        }
+      },
+      {
+        "speaker": "{女|おんな}の{人|ひと}",
+        "text": "{東口|ひがしぐち}ですか。まっすぐ{行|い}って、{右|みぎ}に{曲|ま}がってください。",
+        "gloss": {
+          "en": "The east exit? Go straight and turn right.",
+          "ms": "Pintu timur? Jalan terus, kemudian belok kanan."
+        }
+      },
+      {
+        "speaker": "アミル",
+        "text": "まっすぐ{行|い}って、{右|みぎ}ですね。",
+        "gloss": {
+          "en": "Straight, then right.",
+          "ms": "Terus, kemudian kanan, ya."
+        }
+      },
+      {
+        "speaker": "{女|おんな}の{人|ひと}",
+        "text": "はい。{銀行|ぎんこう}の{隣|となり}です。",
+        "gloss": {
+          "en": "Yes. It's next to the bank.",
+          "ms": "Ya. Di sebelah bank."
+        }
+      },
+      {
+        "speaker": "アミル",
+        "text": "{歩|ある}いて{何分|なんぷん}ですか。",
+        "gloss": {
+          "en": "How many minutes on foot?",
+          "ms": "Berapa minit berjalan kaki?"
+        }
+      },
+      {
+        "speaker": "{女|おんな}の{人|ひと}",
+        "text": "{五分|ごふん}ぐらいです。",
+        "gloss": {
+          "en": "About five minutes.",
+          "ms": "Kira-kira lima minit."
+        }
+      },
+      {
+        "speaker": "アミル",
+        "text": "ありがとうございます。",
+        "gloss": {
+          "en": "Thank you.",
+          "ms": "Terima kasih."
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "ja-around-1",
+      "type": "choose",
+      "prompt": "{次|つぎ}の{駅|えき}___{降|お}ります。",
+      "options": [
+        {
+          "text": "で",
+          "why": {
+            "en": "Right: getting off happens at the station: で.",
+            "ms": "Betul: turun berlaku di stesen: で."
+          }
+        },
+        {
+          "text": "へ",
+          "why": {
+            "en": "へ is for a direction you go to.",
+            "ms": "へ untuk arah yang dituju."
+          }
+        },
+        {
+          "text": "が",
+          "why": {
+            "en": "が would make the station get off.",
+            "ms": "が menjadikan stesen itu yang turun."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Action at a place + で.",
+        "ms": "Perbuatan di sesuatu tempat + で."
+      }
+    },
+    {
+      "id": "ja-around-2",
+      "type": "choose",
+      "prompt": "{電車|でんしゃ}___{乗|の}ります。",
+      "options": [
+        {
+          "text": "に",
+          "why": {
+            "en": "Right: 乗(の)る takes に.",
+            "ms": "Betul: 乗(の)る guna に."
+          }
+        },
+        {
+          "text": "を",
+          "why": {
+            "en": "English and Malay \"ride the train\" / \"naik tren\" has no particle, but Japanese needs に.",
+            "ms": "Dalam bahasa Melayu \"naik tren\" tiada partikel, tetapi bahasa Jepun perlukan に."
+          }
+        },
+        {
+          "text": "で",
+          "why": {
+            "en": "電車(でんしゃ)で行(い)きます is right, but 乗(の)る needs に.",
+            "ms": "電車(でんしゃ)で行(い)きます betul, tetapi 乗(の)る perlukan に."
+          }
+        }
+      ],
+      "rule": {
+        "en": "電車(でんしゃ)に乗(の)る, but 電車(でんしゃ)で行(い)く.",
+        "ms": "電車(でんしゃ)に乗(の)る, tetapi 電車(でんしゃ)で行(い)く."
+      }
+    },
+    {
+      "id": "ja-around-3",
+      "type": "choose",
+      "prompt": "{銀行|ぎんこう}は{駅|えき}の___です。",
+      "options": [
+        {
+          "text": "{隣|となり}",
+          "why": {
+            "en": "Right: 駅(えき)の隣(となり) = next to the station.",
+            "ms": "Betul: 駅(えき)の隣(となり) = di sebelah stesen."
+          }
+        },
+        {
+          "text": "{近|ちか}い",
+          "why": {
+            "en": "近(ちか)い is an adjective: 駅(えき)から近(ちか)いです.",
+            "ms": "近(ちか)い ialah kata sifat: 駅(えき)から近(ちか)いです."
+          }
+        },
+        {
+          "text": "まっすぐ",
+          "why": {
+            "en": "まっすぐ = straight on. It is a direction, not a position.",
+            "ms": "まっすぐ = terus. Ini arah, bukan kedudukan."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Place + の + 隣(となり), 前(まえ), 後(うし)ろ.",
+        "ms": "Tempat + の + 隣(となり), 前(まえ), 後(うし)ろ."
+      }
+    },
+    {
+      "id": "ja-around-4",
+      "type": "choose",
+      "prompt": "{京都|きょうと}に{行|い}き___。",
+      "options": [
+        {
+          "text": "たいです",
+          "why": {
+            "en": "Right: ます form + たいです = want to.",
+            "ms": "Betul: bentuk ます + たいです = mahu."
+          }
+        },
+        {
+          "text": "ほしいです",
+          "why": {
+            "en": "ほしい is for things: 傘(かさ)がほしいです.",
+            "ms": "ほしい untuk benda: 傘(かさ)がほしいです."
+          }
+        },
+        {
+          "text": "ください",
+          "why": {
+            "en": "ください follows the て form: 行(い)ってください.",
+            "ms": "ください mengikut bentuk て: 行(い)ってください."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Want to do: 行(い)きたい, 食(た)べたい, 見(み)たい.",
+        "ms": "Mahu melakukan: 行(い)きたい, 食(た)べたい, 見(み)たい."
+      },
+      "cue": {
+        "en": "You want to go to Kyoto.",
+        "ms": "Anda mahu ke Kyoto."
+      }
+    },
+    {
+      "id": "ja-around-5",
+      "type": "build",
+      "target": "{右|みぎ} に {曲|ま}がって ください。",
+      "rule": {
+        "en": "Direction + に + 曲(ま)がる.",
+        "ms": "Arah + に + 曲(ま)がる."
+      },
+      "distractors": [
+        "で"
+      ]
+    },
+    {
+      "id": "ja-around-6",
+      "type": "build",
+      "target": "この {電車|でんしゃ} は {新宿|しんじゅく} に {行|い}きますか。",
+      "rule": {
+        "en": "この + thing + は, then the place + に.",
+        "ms": "この + benda + は, kemudian tempat + に."
+      },
+      "distractors": [
+        "を"
+      ]
+    },
+    {
+      "id": "ja-around-7",
+      "type": "listen",
+      "options": [
+        {
+          "text": "{右|みぎ}に{曲|ま}がってください。",
+          "why": {
+            "en": "migi = right.",
+            "ms": "migi = kanan."
+          }
+        },
+        {
+          "text": "{左|ひだり}に{曲|ま}がってください。",
+          "why": {
+            "en": "hidari = left.",
+            "ms": "hidari = kiri."
+          }
+        },
+        {
+          "text": "まっすぐ{行|い}ってください。",
+          "why": {
+            "en": "massugu = straight.",
+            "ms": "massugu = terus."
+          }
+        }
+      ],
+      "rule": {
+        "en": "みぎ, ひだり or まっすぐ?",
+        "ms": "みぎ, ひだり atau まっすぐ?"
+      }
+    },
+    {
+      "id": "ja-around-8",
+      "type": "say",
+      "text": "すみません、{切符売|きっぷう}り{場|ば}はどこですか。",
+      "focus": [
+        "{切符売|きっぷう}り{場|ば}"
+      ],
+      "rule": {
+        "en": "きっぷ: a short stop at っ. Say it in one breath: kip-pu-u-ri-ba.",
+        "ms": "きっぷ: berhenti seketika pada っ. Sebut dalam satu nafas: kip-pu-u-ri-ba."
+      }
+    }
+  ],
+  "talk": {
+    "task": {
+      "en": "You are at a station and want to go to a museum. Ask which train to take, which platform, and how long it takes.",
+      "ms": "Anda di stesen dan mahu ke muzium. Tanya tren mana, platform mana dan berapa lama."
+    },
+    "phrases": [
+      "…に{行|い}きたいです。",
+      "{何番線|なんばんせん}ですか。",
+      "…{何分|なんぷん}ですか。"
+    ],
+    "models": [
+      "すみません、{上野|うえの}に{行|い}きたいです。{何番線|なんばんせん}ですか。……{二番線|にばんせん}ですね。{何分|なんぷん}ぐらいですか。ありがとうございます。",
+      "すみません、この{電車|でんしゃ}は{上野|うえの}に{行|い}きますか。……そうですか。{美術館|びじゅつかん}は{駅|えき}から{歩|ある}いて{何分|なんぷん}ですか。"
+    ]
+  },
+  "next": [
+    {
+      "kind": "episode",
+      "pack": "daily-life",
+      "episode": "ask_directions"
+    },
+    {
+      "kind": "episode",
+      "pack": "daily-life",
+      "episode": "grab_ride_chat"
+    },
+    {
+      "kind": "focus",
+      "pack": "ja-particles",
+      "topic": "ni_de"
+    }
+  ]
+}
