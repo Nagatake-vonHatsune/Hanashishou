@@ -518,4 +518,4 @@ const summary = TARGETS.map((t) => {
   const eps = packs.reduce((n, p) => n + p.chapters.reduce((m, c) => m + c.episodes.length, 0), 0);
   return `${t}: ${eps} episode(s)`;
 }).join(', ');
-console.log(`Content built: ${summary}; ${vocabTotal} vocabulary card(s) in total; ${focus.packs} Focus pack(s) with ${focus.units} item(s) and ${focus.lessons} lesson(s); ${exam.sets} exam set(s) with ${exam.questions} question(s); ${primer.chapters} primer chapter(s) with ${primer.tasks} task(s); ${visuals.ready} of ${visuals.total} scene picture(s) ready; support languages: ${languages.join(', ')}.`);
+console.log(`Content built: ${summary}; ${vocabTotal} vocabulary card(s) in total; ${focus.packs} Focus pack(s) with ${focus.units} item(s) and ${focus.lessons} lesson(s); ${exam.sets} exam set(s) with ${exam.questions} question(s); ${primer.chapters} primer chapter(s) with ${primer.tasks} task(s); ${kana.sets} kana and kanji set(s); ${visuals.ready} of ${visuals.total} scene picture(s) ready; support languages: ${languages.join(', ')}.`);
