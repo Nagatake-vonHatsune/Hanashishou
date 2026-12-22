@@ -114,6 +114,12 @@ export interface FocusProgress {
   lessons?: Record<string, { stage: number; scores: Record<string, number>; recorded: string[]; at: number }>;
   /** The English primer (src/primer): each finished chapter's best practice score and when it was last finished. */
   primer?: Record<string, PrimerRecord>;
+  /** The free talk arena (src/freetalk): talks finished with each partner, by <language>:<place>/<partner>. */
+  freetalk?: Record<string, FreeTalkRecord>;
+}
+export interface FreeTalkRecord {
+  times: number;
+  at: number;
 }
 export interface PrimerRecord {
   best: number; // practice tasks right first time, best run

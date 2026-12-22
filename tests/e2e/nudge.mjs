@@ -257,6 +257,22 @@ try {
   check(!(await page.locator('.guide-path').count()), 'Minimal instructions leave the path out');
   await page.context().close();
 
+  console.log('Free talk');
+  await learner();
+  await open('#/arena/mamak/staff');
+  await page.getByTestId('aid-some').click();
+  await page.getByTestId('arena-start').click();
+  await page.getByTestId('arena-turn').waitFor();
+  await wait(page, 15);
+  check(!(await tip(page)), 'no tip while there is still time to think');
+  await wait(page, 50);
+  s = await state();
+  check((await tip(page)) && s.inView, 'a long pause outlines the ideas to say');
+  const helpBtn = (await page.getByTestId('arena-help').innerText()).replace('🛟', '').trim();
+  check((await page.locator('.nudge-tip').innerText()).includes(helpBtn), 'and the tip names the button for more help');
+  await shot(page, 'free-talk');
+  await page.context().close();
+
   console.log('Reduced motion, and a phone held sideways');
   await learner({}, { reducedMotion: 'reduce', viewport: { width: 844, height: 390 } });
   await open(EPISODE);

@@ -58,9 +58,21 @@ function sceneStep(play: HTMLElement): NudgeStep | null {
   return go ? { els: [...lines, go], text: lines.length ? t('nudge.continue', { btn: bare(go.textContent ?? '') }) : pressText(go), chars, at } : null;
 }
 
+/** Free talk: the ideas to say, with the button for more help named while there is more to give. */
+function talkStep(turn: HTMLElement): NudgeStep | null {
+  const ideas = open(turn, '.arena-ideas, .card-kicker + .chips');
+  if (!ideas) return null;
+  const help = all(turn, '[data-testid=arena-help]')[0];
+  const heard = [...document.querySelectorAll<HTMLElement>('[data-testid=arena-them] .bubble')].pop();
+  const text = help ? t('nudge.talk_help', { btn: bare(help.textContent ?? '') }) : t('nudge.talk');
+  return { els: [ideas], text, chars: turn.innerText.length + (heard?.innerText.length ?? 0) };
+}
+
 export function nextStep(root: ParentNode = document): NudgeStep | null {
   const play = all(root, '.play')[0];
   if (play) return sceneStep(play);
+  const turn = all(root, '[data-testid=arena-turn]')[0];
+  if (turn) return talkStep(turn);
   // The last line on the screen is the step the student is at.
   const line = all(root, '[data-action]').pop();
   const scope = line?.closest<HTMLElement>('.screen') ?? all(root, '.screen')[0];

@@ -528,6 +528,19 @@ Short beginner chapters for English learners (SPEC 8.4). One file per chapter, `
 - **next:** at least one `{"kind": "episode", "pack", "episode"}`; `{"kind": "focus", "pack", "topic"}` links a Focus grammar pack (English learners), opened at band 2, so pick a topic with band 2 items. The build checks that each exists and adds its titles and icon.
 - **Text:** every title, meaning, note, rule and `why` needs `en`, `ja` and `ms`; explanations (not phrase or line meanings) also carry `ja_en`, a literal back-translation of the Japanese for reviewers, which the build strips. Japanese and Malay are drafts until a native speaker has read them. Malay follows the rules in "Learnt languages" (Malaysian forms).
 
+## Free talk arena (`content/freetalk/<learnt language>/`)
+
+People to have an open conversation with (SPEC 8.8). One file per place, `NN-<id>.json`. `scripts/freetalk-content.ts` checks every file and the build fails on any error; types and field notes are in `src/freetalk/types.ts`.
+
+- **Place:** `id`, `order`, `icon`, `title`, `scene`, `partners` (two or more, as different from each other as the place allows: a waiter, a stranger, a colleague and a friend are four different ways of talking at one table).
+- **Partner:** `name`, `avatar`, `role`, `about` (who they are, what they care about), `style` (how to talk to them), `situations` (two or more; `hello` or a topic to open with, `without` for topics that do not fit), `topics`, and their own lines for the moments every talk has: `floor` (your turn to bring something up), `lost`, `moveOn`, `wait`, `dropped` (coming back to a question you put off), `wrap`, `hold`, `goodbye`.
+- **Topic:** `open` is how the learner raises it; `beats` are the partner's lines, each with replies; `asks` are questions the learner can ask at any time; `later` are beats that only make sense after something has happened; `back` is how the partner picks it up again. `start` says who may raise it.
+- **Replies:** two to five per beat that lead to different places, not one right answer and two wrong ones. `react` is what the partner says straight back. `set` stores a fact, used as `{food}` in later lines; a line that uses one must list it in `needs`. `later: true` marks a reply that puts the question off. `tone: "blunt"` or a too-formal line gets an `off` note saying what the listener hears and what to say instead.
+- **Levels in `say`:** 1 is a short correct line, 2 everyday, 3 what a fluent speaker would choose with this person, 4 (optional) finer still. Higher is not longer or rarer. If level 3 only adds words, rewrite it. Say why it works in `note`.
+- **`keys`:** words or short phrases that show the idea in a line typed freely. Prefer words that only this idea would use; give the simple words too.
+- **Stage directions** go in `*asterisks*`: shown, never read aloud. The partner speaks in short turns. Malaysian English particles are fine for the partner and never for the learner's model lines.
+- **Text:** every partner line needs `en`, `ja` and `ms`; explanations (`about`, `style`, `note`, `off`) also carry `ja_en`. Japanese and Malay are drafts until a native speaker has read them.
+
 ## Support languages (Japanese, Malay)
 
 Never put support-language text in English `.ink` files. Support-language text lives only in `lang/` files

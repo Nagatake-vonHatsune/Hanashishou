@@ -1157,3 +1157,41 @@ mark.focus-sound { font-weight: 700; }
   .cp-sec-title, .cp-block { break-after: avoid; }
   .cp-key { break-before: page; }
 }
+
+/* the free talk arena and its prompt builder (src/screens/FreeTalk.tsx, FreeTalkPrompt.tsx) */
+.arena h2 { margin: 6px 0 4px; font-size: 1.1rem; }
+.arena .card-kicker { margin: 10px 0 4px; }
+.arena-place .tiles { margin-top: 4px; }
+.arena-options { display: grid; gap: 6px; }
+.arena-log { display: flex; flex-direction: column; gap: 12px; margin: 10px 0; }
+.arena-log .msg { scroll-margin-top: 12px; }
+.arena-log .bubble p { margin: 0 0 6px; }
+.arena-log .bubble p:last-child { margin-bottom: 0; }
+.arena-log .bubble em { color: var(--muted); }
+.arena-log .bubble .support { display: block; color: var(--muted); }
+.arena-log .bubble .link-btn { margin: 0; padding: 4px 0; min-height: 32px; color: var(--text); }
+.arena-log .line-tools { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.arena-log .speech-controls { margin-left: 0; }
+.arena-turn { display: grid; gap: 10px; border-color: var(--accent); }
+.arena-turn .card-kicker { margin: 0; }
+.arena-ideas { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.arena-ideas li { display: flex; gap: 6px; align-items: center; }
+.arena-ideas .choice { flex: 1; min-width: 0; }
+.arena-ideas .choice-text { display: flex; flex-direction: column; gap: 2px; }
+.arena-ideas .choice-text strong { font-weight: 600; }
+.arena-ideas .choice-text .support { color: var(--muted); }
+.arena-idea-tools { display: flex; flex-direction: column; gap: 2px; }
+.arena-own { display: grid; gap: 4px; }
+.arena-own label, .arena-field span { font-size: 0.85rem; font-weight: 600; color: var(--muted); }
+.arena-own .row { flex-wrap: nowrap; }
+.arena-own input, .arena-field input { flex: 1; min-width: 0; width: 100%; min-height: 44px; box-sizing: border-box; font: inherit; padding: 8px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg); color: var(--text); }
+.arena-field { display: grid; gap: 4px; }
+.arena-aid summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; }
+.arena-skills, .arena-review { list-style: none; margin: 8px 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.arena-review { gap: 14px; }
+.arena-review p { margin: 0 0 2px; }
+.arena-review li { border-left: 3px solid var(--line); padding-left: 10px; }
+.arena-up { font-weight: 600; }
+.arena-off { background: var(--accent-soft); border-radius: 12px; padding: 8px 12px; }
+.arena-prompt-text { font: inherit; font-size: 0.95rem; line-height: 1.45; width: 100%; box-sizing: border-box; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg); color: var(--text); resize: vertical; }
+.screen.focus-class .arena-ideas .choice { font-size: 1.05em; }
