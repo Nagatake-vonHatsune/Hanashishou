@@ -3,7 +3,7 @@
 
 import { useEffect, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
-import { loadIndex } from '../content/loader';
+import { loadIndex, loadPack } from '../content/loader';
 import { t, cl } from '../i18n';
 import { say } from '../app/say';
 import { canListen } from '../store';
@@ -16,6 +16,12 @@ export function Phrasebook() {
   const [query, setQuery] = useState('');
   useEffect(() => void loadIndex(), []);
   const all = phrasesFor(target, profile.phrases);
+  // Japanese lines get the small kana of the scenes they came from, once those packs are in (src/app/readings.tsx).
+  const [, setReady] = useState(0);
+  const packs = target === 'ja' ? [...new Set(all.map((p) => p.packId))].sort().join() : '';
+  useEffect(() => {
+    if (packs) void Promise.all(packs.split(',').map((id) => loadPack(id, 'ja').catch(() => null))).then(() => setReady((n) => n + 1));
+  }, [packs]);
   const q = normalise(query);
   const list = q ? all.filter((p) => normalise(p.text).includes(q)) : all;
   const practisable = all.filter((p) => phraseTiles(p.text, p.target)).length;

@@ -1207,6 +1207,41 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `classlesson.tip.trouble.ja` | A round on a point learners of Japanese often get wrong. Ask the class why the wrong options are wrong. | 日本語の学習者がよく間違える点のラウンド。間違いの選択肢がなぜ違うのかをクラスに聞きます。 |  | Pusingan tentang perkara yang kerap disalah guna oleh pelajar bahasa Jepun. Tanya kelas mengapa pilihan yang salah itu salah. |
 | `classlesson.tip.talk` | Pairs talk for 60 to 90 seconds using the card's questions and phrases, then listen to the model answers together. | カードの質問と表現を使ってペアで60〜90秒話し、そのあと一緒にモデル回答を聞きます。 |  | Pasangan bercakap selama 60 hingga 90 saat menggunakan soalan dan frasa pada kad, kemudian dengar jawapan model bersama-sama. |
 | `classlesson.tip.check` | Ten TOEIC-style sentence questions. Everyone writes an answer before you reveal; note what to go over next time. | TOEIC形式の文の問題10問。全員が答えを書いてから表示し、次回復習することをメモします。 |  | Sepuluh soalan ayat gaya TOEIC. Semua orang menulis jawapan sebelum anda mendedahkannya; catat apa yang perlu diulang kali seterusnya. |
+| `classprint.open` | Print this lesson as a booklet | この授業をブックレットとして印刷 |  | Cetak pelajaran ini sebagai buku kecil |
+| `classprint.what` | What to print | 印刷するもの |  | Apa yang hendak dicetak |
+| `classprint.version` | Version | バージョン |  | Versi |
+| `classprint.versionN` | Version {v} | バージョン {v} |  | Versi {v} |
+| `classprint.kind.student` | Student booklet | 生徒用ブックレット |  | Buku kecil pelajar |
+| `classprint.kind.teacher` | Teacher booklet | 先生用ブックレット |  | Buku kecil guru |
+| `classprint.hint.student` | For learners: the whole lesson on paper, part by part, without answers. Print the same version as your teacher booklet so the key matches; versions B and C are fresh papers for another class. | 生徒用：授業の全体をパートごとに紙で。答えはありません。答えが合うように、先生用と同じバージョンを印刷してください。BとCは別のクラス用の新しい問題です。 |  | Untuk pelajar: seluruh pelajaran di atas kertas, bahagian demi bahagian, tanpa jawapan. Cetak versi yang sama dengan buku kecil guru supaya skema jawapan sepadan; versi B dan C ialah kertas baharu untuk kelas lain. |
+| `classprint.hint.teacher` | For the teacher: the same booklet with each part's tip, every reply's level and tone, the answers marked, and the key at the end. | 先生用：同じブックレットに、各パートのヒント、返事のレベルとトーン、答えの印、最後に解答。 |  | Untuk guru: buku kecil yang sama dengan tip setiap bahagian, tahap dan nada setiap jawapan, jawapan bertanda, dan skema jawapan di akhir. |
+| `classprint.print` | Print or save as PDF | 印刷またはPDFで保存 |  | Cetak atau simpan sebagai PDF |
+| `classprint.name` | Name | 名前 |  | Nama |
+| `classprint.class` | Class | クラス |  | Kelas |
+| `classprint.date` | Date | 日付 |  | Tarikh |
+| `classprint.foot` | Hanashishou 話匠 class lesson. Everything here also runs in the app; A4 portrait. | Hanashishou 話匠 の授業。ここにあるものはすべてアプリでも使えます。A4縦。 |  | Pelajaran kelas Hanashishou 話匠. Semua di sini juga boleh digunakan dalam aplikasi; A4 menegak. |
+| `classprint.key` | Teacher key · version {v} | 解答・バージョン {v} |  | Skema jawapan · versi {v} |
+| `classprint.noWord` | (no word) | （語なし） |  | (tiada perkataan) |
+| `classprint.fix` | Find the mistake and write the sentence correctly. | 間違いを見つけて、正しい文を書きましょう。 |  | Cari kesilapan dan tulis ayat yang betul. |
+| `classprint.build` | Put the words in order. One or two words don't belong. | 単語を正しい順に並べましょう。使わない単語が1つか2つあります。 |  | Susun perkataan mengikut urutan. Satu atau dua perkataan tidak diperlukan. |
+| `classprint.listen` | Your teacher says one word. Circle it. | 先生が1つの単語を言います。〇をつけましょう。 |  | Guru menyebut satu perkataan. Bulatkan perkataan itu. |
+| `classprint.sayThis` | Say: {w} | 読む語：{w} |  | Sebut: {w} |
+| `classprint.say` | Read it aloud. Take care with the words in bold. | 声に出して読みましょう。太字の語に気をつけて。 |  | Baca dengan kuat. Beri perhatian kepada perkataan bercetak tebal. |
+| `classprint.level` | Level {n} | レベル {n} |  | Tahap {n} |
+| `classprint.blunt` | too direct here | この場面では直接的すぎる |  | terlalu terus terang di sini |
+| `classprint.loops` | doesn't move the talk on | 会話が先に進まない |  | tidak menggerakkan perbualan |
+| `classprint.recall` | Check your notes: which is right? | メモを確認：正しいのは？ |  | Semak nota anda: yang mana betul? |
+| `classprint.yourTurn` | Your turn: choose a reply and say it. Try a longer one. | あなたの番：返事を選んで言いましょう。長めのものにも挑戦。 |  | Giliran anda: pilih satu jawapan dan sebut. Cuba yang lebih panjang. |
+| `classprint.richest` | {l} says the most | {l} がいちばん詳しい |  | {l} paling lengkap |
+| `classprint.missing` | This episode's script is in the app. | このエピソードの台本はアプリにあります。 |  | Skrip episod ini ada dalam aplikasi. |
+| `classprint.opener` | Read this first, then answer. | まずこれを読んで、答えましょう。 |  | Baca ini dahulu, kemudian jawab. |
+| `classprint.do.script` | Read the scene with a partner. At each numbered turn, choose a reply and say it. | ペアで場面を読みましょう。番号のところで返事を選んで言いましょう。 |  | Baca babak ini bersama pasangan. Pada setiap giliran bernombor, pilih satu jawapan dan sebut. |
+| `classprint.format.choice` | Tick every sentence that works. | 使える文すべてに✓をつけましょう。 |  | Tandakan setiap ayat yang sesuai. |
+| `classprint.format.spot` | One sentence has a mistake. Which one? Say it correctly. | 1つの文に間違いがあります。どれ？正しく言いましょう。 |  | Satu ayat ada kesilapan. Yang mana? Sebut dengan betul. |
+| `classprint.format.pair` | Which one is right? | 正しいのはどちら？ |  | Yang mana betul? |
+| `classprint.format.slip` | Find the line with the slip and fix it. | ミスのある行を見つけて直しましょう。 |  | Cari baris yang ada kesilapan dan betulkan. |
+| `classprint.phrases` | Useful phrases | 役に立つ表現 |  | Frasa berguna |
+| `classprint.model` | Model answer: | 模範解答： |  | Contoh jawapan: |
 | `classlesson.tip.check.ms` | Ten questions on a different grammar point from the warm-up. Everyone writes an answer before you reveal; note what to go over next time. | ウォームアップとは別の文法の問題10問。全員が答えを書いてから表示し、次回復習することをメモします。 |  | Sepuluh soalan tentang tatabahasa yang berbeza daripada aktiviti memanaskan badan. Semua orang menulis jawapan sebelum anda mendedahkannya; catat apa yang perlu diulang kali seterusnya. |
 | `classlesson.tip.check.ja` | Ten questions on a different grammar point from the warm-up. Everyone writes an answer before you reveal; note what to go over next time. | ウォームアップとは別の文法の問題10問。全員が答えを書いてから表示し、次回復習することをメモします。 |  | Sepuluh soalan tentang tatabahasa yang berbeza daripada aktiviti memanaskan badan. Semua orang menulis jawapan sebelum anda mendedahkannya; catat apa yang perlu diulang kali seterusnya. |
 | `games.mistakes.later` | {n} cleared, coming back for a quick check (the next in {days} days) | {n}件は確認待ち（次は{days}日後） |  | {n} sudah dibetulkan, akan kembali untuk semakan ringkas (seterusnya dalam {days} hari) |

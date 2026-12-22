@@ -586,6 +586,9 @@ try {
   await page.getByTestId('lc-start').click();
   await page.getByTestId('lc-warmup').waitFor({ timeout: 5000 });
   await kanaShown('the Level Check', '21c-furigana-levelcheck');
+  // A word stays in one piece in its button: the kanji and the kana after it on one line, side by side.
+  const gap = await page.getByTestId('lc-word').filter({ has: page.locator('ruby') }).first().evaluate((el) => el.querySelectorAll(':scope > ruby').length);
+  if (gap) throw new Error('furigana: a button lays out the parts of a word separately');
   await page.evaluate(() => (location.hash = '#/settings'));
   await page.locator('[data-option=furigana] button').nth(0).click();
   await page.locator('[data-option=targetLang] button').nth(0).click();
