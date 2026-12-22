@@ -20,6 +20,7 @@ import path from 'node:path';
 import { lengthBias, MAX_LONGEST_SHARE } from '../src/levelcheck';
 import { buildFocus } from './focus-content';
 import { buildExam } from './exam-content';
+import { checkVisuals } from './visuals-check';
 import { KNOWN_TAGS, TONES, parseGame, parseNote, parseTag, type Tag } from '../src/engine/tags';
 import { isPlaceholder } from '../src/i18n/placeholder';
 import { CHUNK_ROLES, CEFR_LEVELS, CHECK_SKILLS, OPENER_KINDS, type CheckBank } from '../src/content/types';
@@ -498,6 +499,9 @@ const focus = buildFocus({ src: SRC, out: OUT, frameworks, supportLangs: languag
 // Exam practice (English only for now): TOEIC-style reading sets.
 const exam = buildExam({ src: SRC, out: OUT, err, warn });
 
+// Scene pictures (content/visuals/scenes.json): ready entries need both files and alt text in every interface language.
+const visuals = checkVisuals({ root: ROOT, src: SRC, err, warn });
+
 for (const w of warnings) console.warn(`  warn  ${w}`);
 if (errors.length) {
   for (const e of errors) console.error(`  ERROR ${e}`);
@@ -509,4 +513,4 @@ const summary = TARGETS.map((t) => {
   const eps = packs.reduce((n, p) => n + p.chapters.reduce((m, c) => m + c.episodes.length, 0), 0);
   return `${t}: ${eps} episode(s)`;
 }).join(', ');
-console.log(`Content built: ${summary}; ${vocabTotal} vocabulary card(s) in total; ${focus.packs} Focus pack(s) with ${focus.units} item(s) and ${focus.lessons} lesson(s); ${exam.sets} exam set(s) with ${exam.questions} question(s); support languages: ${languages.join(', ')}.`);
+console.log(`Content built: ${summary}; ${vocabTotal} vocabulary card(s) in total; ${focus.packs} Focus pack(s) with ${focus.units} item(s) and ${focus.lessons} lesson(s); ${exam.sets} exam set(s) with ${exam.questions} question(s); ${visuals.ready} of ${visuals.total} scene picture(s) ready; support languages: ${languages.join(', ')}.`);

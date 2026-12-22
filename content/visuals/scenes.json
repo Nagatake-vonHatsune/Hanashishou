@@ -1,0 +1,65 @@
+{
+  "_about": "Scene pictures shown at the top of an episode's opener card (docs/AUTHORING.md \"Scene pictures\"). Keyed by episode id. Text-free pictures made in Canva (Sam, 22 Dec 2026: Canva makes the images only; all words stay in the app). Files: public/visuals/scenes/<file>-640.webp and <file>-1280.webp. An entry shows only when ready is true; the content build fails a ready entry whose files or alt texts are missing.",
+  "scenes": {
+    "grab_pickup": {
+      "file": "grab_pickup",
+      "canva": "MAHecW4qoEI",
+      "ready": false,
+      "alt": {
+        "en": "Outside a shopping mall, a passenger holding a phone waits at the pickup point as a silver hatchback pulls up.",
+        "ms": "Di luar pusat beli-belah, seorang penumpang yang memegang telefon menunggu di tempat menunggu kereta. Sebuah kereta hatchback berwarna perak berhenti di tepi jalan.",
+        "ja": "ショッピングモールの前で、スマホを持った人が乗車場所で待っています。銀色のハッチバックが止まるところです。"
+      }
+    },
+    "mamak_order": {
+      "file": "mamak_order",
+      "canva": "MAHecT06Epc",
+      "ready": false,
+      "alt": {
+        "en": "A mamak restaurant at night: a waiter takes an order from two office workers at an outdoor table with roti canai and teh tarik.",
+        "ms": "Restoran mamak pada waktu malam: seorang pelayan mengambil pesanan daripada dua orang pekerja pejabat di meja luar, dengan roti canai dan teh tarik.",
+        "ja": "夜のママック食堂。外のテーブルで、店員が会社員二人から注文を取っています。テーブルにはロティチャナイとテタリ。"
+      }
+    },
+    "airport_checkin": {
+      "file": "airport_checkin",
+      "canva": "MAHeccR5JTk",
+      "ready": false,
+      "alt": {
+        "en": "At an airport check-in counter, a traveller hands over a passport. A suitcase and a cabin bag stand nearby, and a plane waits outside the window.",
+        "ms": "Di kaunter daftar masuk lapangan terbang, seorang pengembara menyerahkan pasport. Sebuah beg pakaian dan beg kabin ada berdekatan, dan sebuah kapal terbang menunggu di luar tingkap.",
+        "ja": "空港のチェックインカウンターで、旅行者がパスポートを渡しています。近くにスーツケースと機内持ち込みのかばん、窓の外には飛行機。"
+      }
+    },
+    "clinic_visit": {
+      "file": "clinic_visit",
+      "canva": "MAHecSHZvXc",
+      "ready": false,
+      "alt": {
+        "en": "In a clinic consultation room, a doctor with a stethoscope listens to a patient who looks a little unwell.",
+        "ms": "Di bilik rawatan klinik, seorang doktor yang memakai stetoskop mendengar seorang pesakit yang kelihatan kurang sihat.",
+        "ja": "クリニックの診察室で、聴診器をかけた医師が、少し具合の悪そうな患者の話を聞いています。"
+      }
+    },
+    "team_dinner": {
+      "file": "team_dinner",
+      "canva": "MAHecYTHb3w",
+      "ready": false,
+      "alt": {
+        "en": "Colleagues share dishes at a round table in a Chinese restaurant, smiling under warm lanterns.",
+        "ms": "Rakan sekerja berkongsi hidangan di meja bulat di sebuah restoran Cina, tersenyum di bawah tanglung yang terang.",
+        "ja": "中華料理店の丸いテーブルで、同僚たちが料理を分け合い、ちょうちんの下で笑っています。"
+      }
+    },
+    "pantry_banter": {
+      "file": "pantry_banter",
+      "canva": "MAHecfiHCX0",
+      "ready": false,
+      "alt": {
+        "en": "Three colleagues chat and laugh with mugs in a bright office pantry.",
+        "ms": "Tiga orang rakan sekerja berbual dan ketawa sambil memegang cawan di pantri pejabat yang terang.",
+        "ja": "明るいオフィスのパントリーで、同僚三人がマグカップを手に話して笑っています。"
+      }
+    }
+  }
+}

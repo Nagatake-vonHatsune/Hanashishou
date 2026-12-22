@@ -139,6 +139,24 @@ The opener shows only when the episode starts at its first scene (not on resume 
 - The build checks that each opener belongs to an episode, has a kind, text and a check with three or four different
   options, and warns when only some of a pack's episodes have one.
 
+## Scene pictures (`content/visuals/scenes.json`; Sam, 22 Dec 2026)
+
+A text-free picture can sit at the top of an episode's opener card, to set the scene before the passage. Sam's rule: Canva
+only makes the pictures; every word stays in the app, and no lesson or slide is kept in Canva. The pictures live in the
+Canva folder "Teaching apps visuals (Kata-Kata, Hanashishou)".
+
+- One entry per episode id: `file` (lowercase, `_` or `-`), `canva` (the Canva media id, to remake or replace it),
+  `ready`, and `alt` in `en`, `ms` and `ja` (the interface languages). Describe what is in the picture, plainly; the
+  passage itself still carries the facts the question asks about.
+- Files: `public/visuals/scenes/<file>-640.webp` and `<file>-1280.webp`, 16:9 (1280×720 and 640×360), under 250 KB each.
+- Set `ready` to true only once both files are in. Until then the card shows no picture. The build fails a ready entry
+  with a missing file, an oversized file or a missing alt text, and warns about a file with no entry.
+- The card loads the picture lazily with its size set (no jump), picks the width for the screen, and hides it if it
+  fails to load. The service worker precaches the files, so they work offline.
+- What a good picture is: no text, letters, numbers or logos; people that suit Japanese working adults in Malaysia; no
+  recognisable real people, brands or known characters (so the cameo episodes get none).
+- Kata-Kata has the same set-up for its chapter readings (`content/visuals/bacaan.json` there).
+
 ## Tags
 
 Line tags go at the end of the line. **Choice tags go inside the brackets**:
