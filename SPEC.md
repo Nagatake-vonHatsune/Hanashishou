@@ -250,6 +250,18 @@ A ready-to-teach two-hour English class for each part of every chapter, so a who
 - **Tests:** `tests/unit/class-lesson.test.ts` (every episode in exactly one lesson, timings, every step names content that exists, route round trip, place handling), `tests/e2e/class-lesson.mjs` (in the `check` workflow).
 - **Booklets** (Sam, 22 Dec 2026: "print out the lesson ala Cikgu Sensai so the digital class can also be made into printed materials"): `#/class/<pack>/<chapter>/<part>/print` is the lesson on A4 as a student booklet, `/print/teacher` as a teacher booklet, `-b` or `-c` for another version (the lesson screen links to it). Cikgu Sensai style worksheet sections for the seven parts: the warm-up and trouble-spot rounds as 8 items each (choose with lettered options, fix and build with writing lines, listen as «your teacher says one; circle it», say as read-aloud), each episode's opener with its check question and the episode as a script (narration and lines in order; at each choice every reply the app offers, lettered; recall questions as choices), the Focus lesson's steps (models with their target forms in bold, talk tasks, choice, spot, pair and slip items), the talk card with its questions and phrases, and 6 Part 5 questions. Learner copies: name, class and date lines, no answers. Teacher copy: each part's tip, every reply's level and tone (blunt and dead-end replies marked), answers marked, model answers, and the key on its own page. A version is drawn from a seed (lesson + letter), so a student copy and the key match. Episode scripts are made at build time from the English ink (`src/classlesson/paper.ts`, `scripts/paper-content.ts` → `public/content/paper/<pack>.json`; main path only, first branches of alternatives, a memory callback's first-time branch). Draws: `src/classlesson/booklet.ts`; screen: `src/screens/ClassPrint.tsx`. Tests: `tests/unit/class-print.test.ts`, more checks in `tests/e2e/class-lesson.mjs`.
 
+## 8.6 Help levels for speaking practice (Sam's request of 22 December 2026)
+
+Role-plays and free talk share three help levels, picked before a round and changed at any time (Sam: "guided in class or solo play with the student given full aid some aid or no aid"). Code: `src/aid` (pure), picker `src/aid/AidPicker.tsx`, last choice in `settings.aid`; the first time, bands 1 and 2 start on Full and bands 3 and 4 on Some.
+
+| Level | The other person's words | The learner's turn |
+|---|---|---|
+| Full aid | heard and written | what to say, key words, a whole line to read out |
+| Some aid | heard; text on a tap | what to say, key words |
+| No aid | heard; text on a tap | what to say only |
+
+What to say always stays, because the other person's next line depends on it. With no usable voice, the other person's words are always written.
+
 # 9. Pattern cards and Framework Library
 
 - Every scene is tagged with its exchange type: request, refusal, complaint, small talk, negotiation, apology, clarification, and so on.

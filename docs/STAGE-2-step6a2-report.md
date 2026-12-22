@@ -1705,7 +1705,7 @@ One row per distinct word (lemma as it appears in the lines), alphabetical. **St
 | «bunyi» | sound; ring | Ada bunyi bila saya tukar gear. Dengar. Boleh baiki? (`bike_shop`) | 11 | daily-life, home-condo, office |  |
 | «butiran» | details | Selasa MANA? Selasa ini? Pagi? Butiran, butiran! (`late_parts`) | 19 | daily-life, health, home-condo, office, tutorial |  |
 | «cadang» | suggest, propose | Anda tolak "sekarang", beri sebab, dan cadang masa yang jelas. (`board_game_cafe`) | 10 | home-condo, office, tutorial |  |
-| «call» | call (phone) | Selamat pagi. Saya call tentang pesanan JX-42. Patut sampai hari Isnin, tapi belum sampai lagi. (`late_parts`) | 1 | — |  |
+| «call» | call (phone) | Selamat pagi. Saya call tentang pesanan MT-42. Patut sampai hari Isnin, tapi belum sampai lagi. (`late_parts`) | 1 | — |  |
 | «campur» | mix ("masuk campur" = get involved) | Tak masuk campur. (`family_dinner`) | 1 | — |  |
 | «capai» | reach for, grab | Atas bumbung, Jess dan Puan Tan capai kotak bunga api tangan pada masa yang sama. (`family_dinner`) | 1 | — |  |
 | «cara» | way, method | Anda sahkan jumlah, beritahu cara bayar, dan kekal mesra. (`borrowed_money`) | 14 | daily-life, health, home-condo, office, tutorial |  |
@@ -1733,7 +1733,7 @@ One row per distinct word (lemma as it appears in the lines), alphabetical. **St
 | «duet» | duet | Saya agak malu. Boleh kita nyanyi duet? (`karaoke_night`) | 1 | — |  |
 | «duga» | test, probe (as in "temu duga", interview) | Soalan terakhir: temu duga sebenar pukul berapa? (`mock_interview`) | 1 | — |  |
 | «eee» | eee (expressive interjection) | Eee. Sudah tentu. (`family_dinner`) | 1 | — |  |
-| «elok-elok» | carefully, properly | Nombor pesanan JX-42! Cakap elok-elok, tapi dapatkan tarikh. Tarikh yang betul! (`late_parts`) | 1 | — |  |
+| «elok-elok» | carefully, properly | Nombor pesanan MT-42! Cakap elok-elok, tapi dapatkan tarikh. Tarikh yang betul! (`late_parts`) | 1 | — |  |
 | «encore» | encore | Cepat, lagu encore yang mana? Kami nak sediakan lampu! (`concert_encore`) | 1 | — |  |
 | «er» | er (hesitation) | Er... "okey" je? Terima kasih pun jadilah. 😅 (`mamak_lepak`) | 1 | — |  |
 | «fikiran» | mind, thoughts | Fikiran anda kosong. Puan Tan tunggu, renung anda. (`mock_interview`) | 1 | — |  |
