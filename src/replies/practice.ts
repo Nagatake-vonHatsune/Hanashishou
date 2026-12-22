@@ -9,7 +9,7 @@ export interface ReplyQuestion {
   prompt: { key: string; vars?: Record<string, string> };
   options: string[];
   answer: number;
-  explain: { key: string; vars?: Record<string, string> };
+  explain: { key: string; vars?: Record<string, string>; why?: Record<string, string> }; // why: a wrong reply's own reason, by support language
   /** Options are lines in the learnt language (works, up) or explanations in the interface language (why). */
   learnt: boolean;
 }
@@ -39,7 +39,7 @@ export function replyQuestions(weak: WeakReply[], ladders: Record<string, Ladder
   const out: ReplyQuestion[] = [];
   for (const w of usable.slice(0, 3)) {
     const who = nameOf(w.who);
-    out.push(ask('works', { key: 'reply.q.works', vars: { who } }, w.better!, [w.text, ...w.others.filter((o) => o !== w.text).slice(0, 1)], { key: `reply.why.${w.reason}`, vars: { who } }, true, rng));
+    out.push(ask('works', { key: 'reply.q.works', vars: { who } }, w.better!, [w.text, ...w.others.filter((o) => o !== w.text).slice(0, 1)], { key: `reply.why.${w.reason}`, vars: { who }, ...(w.why ? { why: w.why } : {}) }, true, rng));
   }
   const first = usable[0];
   if (first) {

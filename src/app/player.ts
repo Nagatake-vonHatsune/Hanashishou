@@ -12,7 +12,8 @@ import { evaluate, type EvalResult, type SessionRecord } from '../evaluator';
 import { canSpeakAloud, currentTarget, getProfile, sceneKey, update } from '../store';
 import { addToDeck } from '../vocab/deck';
 import { hasContent } from '../i18n';
-import type { Band, BuyTimePhrase, ContentIndex, EpisodeMeta, Opener, PackData } from '../content/types';
+import type { Band, BuyTimePhrase, ContentIndex, EpisodeMeta, Opener, PackData, Trap } from '../content/types';
+import { ladderOf, mixReplies, notThese, pickTrap, type NotThis, type ReplyOption } from '../replies/traps';
 import { pickBuyTime, shouldOffer } from './buytime';
 import type { MinigameResult } from '../minigames/types';
 import type { FeedbackLine } from '../feedback';
@@ -24,7 +25,8 @@ export type Item =
   | { id: string; kind: 'narration'; text: string; explain?: string }
   | { id: string; kind: 'you'; text: string; tone?: string; lvl?: Band; ladder?: string; stretch?: boolean; guess?: boolean; rating?: SpeakRating; late?: boolean }
   | { id: string; kind: 'nudge'; speaker?: string }
-  | { id: string; kind: 'ladder'; key: string; lvl: Band }
+  | { id: string; kind: 'ladder'; key: string; lvl: Band; not?: NotThis[] }
+  | { id: string; kind: 'not-these'; not: NotThis[]; speaker?: string }
   | { id: string; kind: 'recall-result'; correct: boolean; label: string; explain?: string }
   | { id: string; kind: 'game-result'; score: number; mistakes: number }
   | { id: string; kind: 'pattern'; pattern?: string; framework?: string; prediction?: Prediction }
@@ -35,9 +37,10 @@ export type Item =
   | { id: string; kind: 'buy-time'; good: boolean; why?: Record<string, string>; speaker?: string }
   | { id: string; kind: 'weak-reply'; reply: WeakReply };
 
-/** A reply that did not do the job: blunt, or a dead end in a loop that made the other person ask again. */
+/** A reply that did not do the job: wrong, blunt, or a dead end in a loop that made the other person ask again. */
 export interface WeakReply {
-  reason: 'loop' | 'blunt';
+  reason: 'loop' | 'blunt' | 'trap';
+  why?: Record<string, string>; // a wrong reply's own reason, by support language
   text: string; // what the student chose
   better?: string; // a reply from the same moment that works, near the student's level
   betterLvl?: Band;
@@ -46,16 +49,36 @@ export interface WeakReply {
   who?: string; // who the student was answering (speaker id)
 }
 
+const works = (c: InkChoice) => c.tags.has('ladder') && c.tags.get('tone') !== 'blunt';
+
+/** The working reply closest to the student's band. */
+function nearestWorking(all: InkChoice[], band: Band): InkChoice | undefined {
+  const dist = (c: InkChoice) => Math.abs((c.tags.num('lvl') ?? band) - band);
+  return all.filter(works).sort((a, b) => dist(a) - dist(b))[0];
+}
+
+/** A wrong reply the student picked, kept for the practice round at the end of the scene. */
+export function trapReply(trap: Trap, all: InkChoice[], band: Band, who?: string): WeakReply {
+  const better = nearestWorking(all, band);
+  return {
+    reason: 'trap',
+    why: trap.why,
+    text: trap.text,
+    better: better?.text,
+    betterLvl: better?.tags.num('lvl') as Band | undefined,
+    others: all.filter((c) => !works(c)).map((c) => c.text),
+    ladder: better?.tags.get('ladder'),
+    who,
+  };
+}
+
 /** Is this choice weak, given the other options at the same moment? Returns the explainer data, or undefined. */
 export function weakReply(choice: InkChoice, all: InkChoice[], inLoop: boolean, band: Band, who?: string): WeakReply | undefined {
   const tone = choice.tags.get('tone');
-  const works = (c: InkChoice) => c.tags.has('ladder') && c.tags.get('tone') !== 'blunt';
   if (works(choice)) return undefined;
   const reason = tone === 'blunt' ? 'blunt' : inLoop && !choice.tags.has('ladder') ? 'loop' : undefined;
   if (!reason) return undefined;
-  const good = all.filter(works);
-  const dist = (c: InkChoice) => Math.abs((c.tags.num('lvl') ?? band) - band);
-  const better = [...good].sort((a, b) => dist(a) - dist(b))[0];
+  const better = nearestWorking(all, band);
   return {
     reason,
     text: choice.text,
@@ -75,7 +98,7 @@ export interface Prediction {
 
 export type Interaction =
   | { kind: 'continue'; start: boolean }
-  | { kind: 'choices'; mode: 'normal' | 'recall' | 'predict'; choices: InkChoice[]; stretch: boolean }
+  | { kind: 'choices'; mode: 'normal' | 'recall' | 'predict'; choices: InkChoice[]; stretch: boolean; replies?: ReplyOption[]; tried?: boolean }
   | { kind: 'speak'; text: string; youItemId?: string }
   | { kind: 'game'; gameId: string; hintKey: string }
   | { kind: 'scene-end'; last: boolean };
@@ -91,6 +114,12 @@ export interface PlayerOptions {
   onChange: () => void;
 }
 
+/** The wrong reply on offer, if any. */
+const trapIn = (replies?: ReplyOption[]): Trap | undefined => {
+  const r = replies?.find((x) => x.kind === 'trap');
+  return r?.kind === 'trap' ? r.trap : undefined;
+};
+
 const uid = () => Math.random().toString(36).slice(2, 10);
 
 export class Player {
@@ -101,6 +130,7 @@ export class Player {
   /** The episode's opener is on screen and its question not yet answered (the Start button waits, but can skip it). */
   openerPending = false;
   session: SessionRecord;
+  private trapsShown = new Set<string>(); // moments whose wrong reply has been on screen in this scene (a loop asks again without it)
   weak: WeakReply[] = []; // weak replies in this scene, offered again as practice at the scene end
   private pendingWeak?: WeakReply; // shown after the other person's answer
 
@@ -177,6 +207,7 @@ export class Player {
     this.items = this.scene.pattern || this.scene.framework ? [{ id: uid(), kind: 'goal', pattern: this.scene.pattern, framework: this.scene.framework }] : [];
     this.prediction = undefined;
     this.weak = [];
+    this.trapsShown.clear();
     this.pendingWeak = undefined;
     this.lastTags = new TagSet();
     this.load(this.runner.step());
@@ -201,6 +232,27 @@ export class Player {
     if (line) this.reveal(line);
     if (this.interaction.kind === 'continue') this.settle();
     this.o.onChange();
+  }
+
+  /**
+   * The student picked the wrong reply. Nothing is said: the reason shows in its place and they choose again
+   * (no fail state). It counts like any other choice that did not work, and comes back in the practice round.
+   */
+  tryTrap() {
+    if (this.interaction.kind !== 'choices' || this.interaction.tried) return;
+    const { replies, choices } = this.interaction;
+    const trap = trapIn(replies);
+    if (!trap) return;
+    const band = getProfile().level.band;
+    this.signal({ kind: 'choice', value: 0 });
+    this.weak.push(trapReply(trap, choices, band, this.lastSpeaker()));
+    this.interaction = { ...this.interaction, tried: true };
+    this.o.onChange();
+  }
+
+  private lastSpeaker(): string | undefined {
+    const last = [...this.items].reverse().find((i) => i.kind === 'line');
+    return last?.kind === 'line' ? last.speaker : undefined;
   }
 
   choose(choice: InkChoice) {
@@ -234,9 +286,12 @@ export class Player {
       this.signal({ kind: 'choice', value: Math.max(0, choiceValue(lvl, band) - (late ? Player.LATE_PENALTY : 0)), lvl, stretch });
       this.session.picks.push({ sceneId: this.scene.id, text: choice.text, ladder: choice.tags.get('ladder'), lvl, tone: choice.tags.get('tone'), stretch });
     }
+    const who = this.lastSpeaker();
+    const trap = trapIn(this.interaction.replies);
+    // What the other options would have done, shown with the ladder (every option gets its reason, whatever was picked).
+    const not = mode === 'normal' && trap ? notThese(this.interaction.choices, choice, this.lastTags.has('loop'), { trap, tried: !!this.interaction.tried }) : [];
     if (mode === 'normal') {
-      const last = [...this.items].reverse().find((i) => i.kind === 'line');
-      const weak = weakReply(choice, this.interaction.choices, this.lastTags.has('loop'), band, last?.kind === 'line' ? last.speaker : undefined);
+      const weak = weakReply(choice, this.interaction.choices, this.lastTags.has('loop'), band, who);
       if (weak) {
         this.weak.push(weak);
         this.pendingWeak = weak;
@@ -248,7 +303,8 @@ export class Player {
 
     const ladder = choice.tags.get('ladder');
     const showLadder = () => {
-      if (ladder && lvl && this.o.pack.ladders[ladder]) this.items.push({ id: uid(), kind: 'ladder', key: ladder, lvl });
+      if (ladder && lvl && this.o.pack.ladders[ladder]) this.items.push({ id: uid(), kind: 'ladder', key: ladder, lvl, ...(not.length ? { not } : {}) });
+      else if (not.length) this.items.push({ id: uid(), kind: 'not-these', not, speaker: who });
     };
     // Say-it-aloud prompts are skipped when the student can't speak (Audio: no speaking / silent).
     if (choice.tags.has('speak') && canSpeakAloud()) {
@@ -417,7 +473,10 @@ export class Player {
     } else if (this.choices.length) {
       this.flushWeak();
       const mode = this.lastTags.has('recall') ? 'recall' : this.lastTags.has('predict') ? 'predict' : 'normal';
-      this.interaction = { kind: 'choices', mode, choices: this.choices, stretch: this.lastTags.has('stretch') };
+      const key = mode === 'normal' ? ladderOf(this.choices) : undefined;
+      const trap = key && !this.trapsShown.has(key) ? pickTrap(this.o.pack.traps?.[key], getProfile().level.band) : undefined;
+      if (key && trap) this.trapsShown.add(key);
+      this.interaction = { kind: 'choices', mode, choices: this.choices, stretch: this.lastTags.has('stretch'), ...(trap ? { replies: mixReplies(this.choices, trap) } : {}) };
     } else {
       this.endScene();
     }

@@ -65,7 +65,7 @@ When will the motors arrive? #recall: new_date
 * {band <= 2} [The motors come on Tuesday, the 17th. Before noon. #tone: warm #lvl: 1 #ladder: brief_inventor #speak]
 * {band <= 3} [Good news: the motors will come on Tuesday the 17th, before noon. They'll send a tracking number. #tone: warm #lvl: 2 #ladder: brief_inventor #speak]
 * {band >= 3} [Short version: the factory was late, but the motors will arrive on Tuesday the 17th, before noon. That's three days before the demo. #tone: warm #lvl: 3 #ladder: brief_inventor #speak]
-* {band == 4} [In short: the factory held things up, but they've committed to Tuesday the 17th, before noon, which gives us three days' breathing room before the demo. #tone: warm #lvl: 4 #ladder: brief_inventor #speak #vocab: breathing room]
+* {band == 4} [Tuesday the 17th, before noon. That gives us three days' breathing room. #tone: warm #lvl: 4 #ladder: brief_inventor #speak #vocab: breathing room]
 * [Tuesday. Done. #tone: blunt #lvl: 1]
   Inventor: Tuesday WHICH? This Tuesday? Morning? Details, details!
 -

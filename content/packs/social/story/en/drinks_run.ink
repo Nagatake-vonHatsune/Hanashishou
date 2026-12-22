@@ -35,7 +35,7 @@ At the bubble tea shop, there's a long queue. Finally it's your turn.
   -> ordered
 + {band >= 2} [Could I get a brown sugar milk tea, please? Less sugar and no ice. #tone: warm #lvl: 3 #ladder: order_drink #speak]
   -> ordered
-+ {band >= 3} [Could I have a brown sugar milk tea, please? Quarter sugar level, and no ice at all. #tone: warm #lvl: 4 #ladder: order_drink #speak #vocab: sugar level]
++ {band >= 3} [Brown sugar milk tea, quarter sugar, no ice, please. #tone: warm #lvl: 4 #ladder: order_drink #speak #vocab: sugar level]
   -> ordered
 
 = ordered

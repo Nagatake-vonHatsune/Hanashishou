@@ -13,6 +13,7 @@ import { Spoiler } from './Spoiler';
 import { StarPhrase } from './StarPhrase';
 import { Furi } from './Furigana';
 import { WeakReplyCard } from '../replies/ReplyPractice';
+import { NotThese } from '../replies/NotThese';
 import { OpenerCard } from './OpenerCard';
 import { assistShows } from '../app/options';
 import type { Item } from '../app/player';
@@ -106,7 +107,14 @@ export function ChatItem({ item, onNotepadCheck, onOpenerAnswer, awaiting = fals
         </div>
       );
     case 'ladder':
-      return <LadderCard k={item.key} lvl={item.lvl} />;
+      return <LadderCard k={item.key} lvl={item.lvl} not={item.not} />;
+    case 'not-these':
+      return (
+        <details class="card ladder" open={help.laddersOpen}>
+          <summary>🦁 {t('trap.others')}</summary>
+          <NotThese not={item.not} who={item.speaker} />
+        </details>
+      );
     case 'weak-reply':
       return <WeakReplyCard reply={item.reply} />;
     case 'recall-result':
