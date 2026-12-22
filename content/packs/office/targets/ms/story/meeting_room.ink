@@ -10,7 +10,7 @@ Daniel: Oh, hai! Awak perlu bilik ini?
 * {band <= 2} [Ya, maaf. Saya tempah bilik ini pukul 2. #tone: warm #lvl: 1 #ladder: say_booked #speak]
 * {band <= 3} [Maaf, saya tempah bilik ini untuk pukul 2. Awak dah nak habis? #tone: warm #lvl: 2 #ladder: say_booked #speak]
 * {band >= 3} [Maaf ganggu. Saya sudah tempah bilik ini dari pukul 2. Hampir selesai? #tone: warm #lvl: 3 #ladder: say_booked #speak #vocab: ganggu]
-* {band == 4} [Maaf mengganggu, tetapi saya rasa bilik ini sudah saya tempah dari pukul 2. Adakah awak akan selesai tidak lama lagi? #tone: warm #lvl: 4 #ladder: say_booked #speak]
+* {band == 4} [Maaf kacau. Bilik ni saya tempah pukul 2. Dah nak habis ke? #tone: warm #lvl: 4 #ladder: say_booked #speak]
 * [Bilik saya. Keluar. #tone: blunt #lvl: 1]
   ~ rel_daniel -= 1
   Daniel: Eh... okey. #explain: ask_for_your_room
@@ -35,7 +35,7 @@ Daniel: Oh, hai! Awak perlu bilik ini?
   -> deal
 + {band >= 2} [Boleh, lima minit tak apa. Pelanggan saya telefon pukul 2:15, jadi saya perlu bersiap sebelum itu. #tone: warm #lvl: 3 #ladder: agree_time #speak #vocab: bersiap]
   -> deal
-+ {band >= 3} [Tiada masalah, ambillah lima minit. Tetapi pelanggan saya akan menelefon pada 2:15, jadi saya perlukan sedikit masa untuk bersiap. #tone: warm #lvl: 4 #ladder: agree_time #speak #vocab: bersiap]
++ {band >= 3} [Okey, lima minit. Pelanggan saya telefon 2.15, saya kena bersedia dulu. #tone: warm #lvl: 4 #ladder: agree_time #speak]
   -> deal
 
 = deal
@@ -65,7 +65,7 @@ Daniel: Maaf tadi! Terima kasih sebab tunggu.
 * {band <= 2} [Tak apa. Terima kasih juga. #tone: warm #lvl: 1 #ladder: accept_thanks #speak]
 * {band <= 3} [Tak apa! Terima kasih sebab habis cepat. #tone: warm #lvl: 2 #ladder: accept_thanks #speak]
 * {band >= 3} [Tak mengapa. Terima kasih sebab selesaikan dengan cepat. #tone: warm #lvl: 3 #ladder: accept_thanks #speak]
-* {band == 4} [Tidak mengapa. Terima kasih kerana menyelesaikannya dengan cepat; saya sempat bersiap. #tone: warm #lvl: 4 #ladder: accept_thanks #speak #vocab: bersiap]
+* {band == 4} [Tak ada hal. Ngam-ngam sempat. #tone: warm #lvl: 4 #ladder: accept_thanks #speak]
 * [Lain kali, ikut masa. #tone: blunt #lvl: 1]
   Daniel: Aduh. Okey, betul juga.
 -

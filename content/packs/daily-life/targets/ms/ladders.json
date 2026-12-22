@@ -52,12 +52,10 @@
       ]
     },
     "4": {
-      "text": "Baiklah, saya datang ke Pintu B. Kalau encik tidak keberatan, tunggu di tempat menunggu teksi, ya? Saya sampai dalam tiga minit.",
+      "text": "Tak apa, saya jalan ke Pintu B. Encik tunggu dekat tempat teksi, ya? Tiga minit saya sampai.",
       "features": [
-        "indirect_request",
-        "address_term",
-        "time_estimate",
-        "affixed_verbs"
+        "right_weight",
+        "time_estimate"
       ]
     }
   },
@@ -83,12 +81,10 @@
       ]
     },
     "4": {
-      "text": "Maaf atas salah faham tentang pintu tadi. Saya sangat menghargai encik sudi menunggu.",
+      "text": "Maaf ya, encik, pusing jauh dah dibuatnya. Terima kasih sebab tunggu.",
       "features": [
-        "precise_detail",
-        "appreciation_verb",
-        "address_term",
-        "affixed_verbs"
+        "takes_blame",
+        "shows_empathy"
       ]
     }
   },
@@ -173,10 +169,9 @@
       ]
     },
     "4": {
-      "text": "Hai, saya membeli baju ini di sini semalam, tetapi ternyata saiznya terlalu kecil. Bolehkah saya menukarnya? Saya ada resit.",
+      "text": "Hai, baju ni saya beli semalam, tapi kecil pula bila cuba di rumah. Boleh tukar? Resit ada.",
       "features": [
         "natural_idiom",
-        "possibility_question",
         "shows_proof"
       ]
     }
@@ -203,11 +198,10 @@
       ]
     },
     "4": {
-      "text": "Tiada masalah, pertukaran pun baik. Bolehkah saya menukarnya dengan saiz M? Kalau stok saiz M sudah habis, saiz L pun sesuai.",
+      "text": "Boleh, tukar pun okey. Saiz M ada? Kalau dah habis, L pun boleh.",
       "features": [
         "positive_agreement",
-        "offers_alternative",
-        "affixed_verbs"
+        "says_less"
       ]
     }
   },
@@ -231,11 +225,10 @@
       ]
     },
     "4": {
-      "text": "Ya, fesyen yang sama warna biru, saiz M. Bolehkah saya mencubanya dahulu, untuk memastikan saiznya betul?",
+      "text": "Ha, yang biru tu, M juga. Saya cuba sekejap, ya, takut tersilap lagi.",
       "features": [
-        "indirect_request",
-        "gives_reason",
-        "affixed_verbs"
+        "light_touch",
+        "says_less"
       ]
     }
   },
@@ -259,11 +252,10 @@
       ]
     },
     "4": {
-      "text": "Hai, saya ingin menghantar bungkusan ini ke Osaka, Jepun. Isinya hanya makanan ringan dan beberapa buah buku, tiada barang yang mudah pecah.",
+      "text": "Ke Osaka, Jepun. Makanan ringan dengan buku saja, tak ada barang pecah.",
       "features": [
-        "formal_request",
-        "precise_detail",
-        "adds_detail"
+        "says_less",
+        "fits_moment"
       ]
     }
   },
@@ -288,10 +280,10 @@
       ]
     },
     "4": {
-      "text": "Pos udara, ya. Dua bulan agak lama; sesetengah makanan ringan itu akan tamat tempoh pada masa itu.",
+      "text": "Udaralah. Dua bulan nanti, keropok pun dah masuk angin.",
       "features": [
-        "hedge",
-        "gives_reason"
+        "natural_idiom",
+        "light_touch"
       ]
     }
   },
@@ -318,11 +310,10 @@
       ]
     },
     "4": {
-      "text": "Hai, saya ingin membuat susulan tentang bungkusan yang saya hantar ke Jepun melalui pos udara sepuluh hari lalu. Bungkusan itu masih belum sampai. Bolehkah tolong semak statusnya?",
+      "text": "Selamat pagi. Bungkusan saya ke Jepun, pos udara, dah sepuluh hari tak sampai-sampai. Boleh semak statusnya? Nombor penjejakan ada dengan saya.",
       "features": [
-        "formal_request",
-        "precise_noun",
-        "affixed_verbs"
+        "natural_idiom",
+        "next_step"
       ]
     }
   },
@@ -349,11 +340,10 @@
       ]
     },
     "4": {
-      "text": "Hai, kad debit saya ditolak dua kali di sebuah pasar raya kira-kira sepuluh minit lalu, dan saya tidak pasti sebabnya. Bolehkah tolong semak sama ada kad saya disekat?",
+      "text": "Kad debit saya kena tolak dua kali di pasar raya, baru sekejap tadi. Boleh tolong semak, kena sekat ke?",
       "features": [
-        "time_estimate",
-        "hedge",
-        "passive_di"
+        "says_less",
+        "checks_guess"
       ]
     }
   },
@@ -379,11 +369,10 @@
       ]
     },
     "4": {
-      "text": "Kalau boleh, saya lebih suka sekatan dibuka daripada mendapat kad baharu. Kad itu masih ada pada saya, dan saya sudah menyemak PIN.",
+      "text": "Buka sekatan sajalah, kad pun ada dengan saya. Tadi saya guna PIN lama rupanya.",
       "features": [
-        "conditional_softener",
-        "offers_options",
-        "affixed_verbs"
+        "takes_blame",
+        "gives_reason"
       ]
     }
   },
@@ -410,11 +399,10 @@
       ]
     },
     "4": {
-      "text": "Maaf, saya tidak pernah berkongsi PIN atau kod TAC melalui telefon. Saya akan menghubungi bank terus, melalui nombor yang tertera pada kad saya.",
+      "text": "Bank tak pernah minta PIN. Saya telefon bank sendiri. Selamat tinggal.",
       "features": [
-        "softened_refusal",
-        "precise_detail",
-        "affixed_verbs"
+        "says_less",
+        "fits_moment"
       ]
     }
   },
@@ -438,11 +426,10 @@
       ]
     },
     "4": {
-      "text": "Selamat malam. Ya, saya telah membuat tempahan atas nama Tanaka untuk dua malam. Saya menempah dalam talian minggu lepas.",
+      "text": "Ya, selamat malam. Tanaka, dua malam.",
       "features": [
-        "polite_opener",
-        "adds_detail",
-        "affixed_verbs"
+        "says_less",
+        "fits_moment"
       ]
     }
   },
@@ -498,11 +485,10 @@
       ]
     },
     "4": {
-      "text": "Hai, saya Encik Tanaka dari bilik 1208. Saya ingin bertanya sama ada daftar keluar lewat dibenarkan, katakan pukul 1 petang? Bas saya hanya bertolak pukul 3.",
+      "text": "Hai, bilik 1208. Kalau saya keluar lewat sikit, pukul satu macam tu, boleh tak? Bas saya pukul tiga.",
       "features": [
-        "formal_request",
-        "passive_di",
-        "gives_reason"
+        "right_weight",
+        "implied_request"
       ]
     }
   },
@@ -562,12 +548,10 @@
       ]
     },
     "4": {
-      "text": "Maaf, sekejap ya! Pejabat saya di menara biru sejurus selepas stesen minyak, jadi jika encik boleh mengambil lorong kiri, itu sangat membantu.",
+      "text": "Maaf, encik, kiri depan tu, ya! Lepas stesen minyak terus nampak.",
       "features": [
-        "natural_idiom",
-        "precise_landmark",
-        "conditional_softener",
-        "affixed_verbs"
+        "fits_moment",
+        "says_less"
       ]
     }
   },
@@ -594,11 +578,10 @@
       ]
     },
     "4": {
-      "text": "Terima kasih, saya seronok berbual. Semoga perjalanan encik menyeronokkan, dan bawalah jaket yang betul-betul tebal; musim sejuk Osaka bukan main-main.",
+      "text": "Terima kasih, encik, seronok berbual. Kirim salam pada anak, dan bawa jaket tebal. Osaka sejuk betul!",
       "features": [
-        "considers_others",
-        "natural_idiom",
-        "affixed_verbs"
+        "says_less",
+        "light_touch"
       ]
     }
   },
@@ -625,12 +608,10 @@
       ]
     },
     "4": {
-      "text": "Ya, saya sedang mencari pelan prabayar dengan data yang banyak, kerana saya kerap menstrim video semasa berulang-alik. Sebaik-baiknya tidak melebihi RM50 sebulan.",
+      "text": "Ya, prabayar. Data kena banyak, sebab dalam LRT saya tengok video saja. Bawah RM50 ada?",
       "features": [
-        "natural_idiom",
-        "reason_phrase",
-        "hedge",
-        "affixed_verbs"
+        "precise_detail",
+        "natural_idiom"
       ]
     }
   },
@@ -692,13 +673,10 @@
       ]
     },
     "4": {
-      "text": "Data saya terputus pagi tadi, walaupun aplikasi menunjukkan baki 35GB; ini tangkap layarnya. Bolehkah anda menyiasat masalah ini?",
+      "text": "Data saya mati dari pagi tadi, padahal baki 35GB lagi. Tengok ni. Kenapa ya?",
       "features": [
-        "contrast",
         "shows_proof",
-        "indirect_request",
-        "phrasal_verb",
-        "affixed_verbs"
+        "natural_idiom"
       ]
     }
   },
@@ -725,12 +703,10 @@
       ]
     },
     "4": {
-      "text": "Hai, saya tertinggal dompet dalam tren 8.15 ke KL Sentral pagi tadi. Saya ingin bertanya sama ada sesiapa telah menyerahkannya.",
+      "text": "Encik, dompet saya tertinggal dalam tren 8.15 ke KL Sentral pagi tadi. Ada orang hantar ke sini tak?",
       "features": [
-        "apology_opener",
-        "precise_detail",
-        "indirect_request",
-        "affixed_verbs"
+        "says_less",
+        "precise_detail"
       ]
     }
   },
@@ -788,12 +764,10 @@
       ]
     },
     "4": {
-      "text": "Leganya, terima kasih banyak kerana menelefon! Bolehkah saya singgah selepas kerja untuk mengambilnya?",
+      "text": "Aduh, leganya! Terima kasih banyak, encik. Lepas kerja saya terus ke sana. Pukul enam masih buka?",
       "features": [
-        "appreciation_verb",
-        "phrasal_verb",
-        "indirect_request",
-        "affixed_verbs"
+        "shows_empathy",
+        "next_step"
       ]
     }
   },
@@ -822,12 +796,10 @@
       ]
     },
     "4": {
-      "text": "Sebelum saya membuat pesanan, saya ingin memaklumkan bahawa saya mempunyai alahan kacang tanah yang agak serius. Hidangan manakah yang selamat?",
+      "text": "Sebelum tu, saya alah kacang tanah, teruk juga. Yang mana selamat untuk saya?",
       "features": [
-        "polite_opener",
-        "intensifier",
-        "indirect_request",
-        "affixed_verbs"
+        "says_less",
+        "precise_detail"
       ]
     }
   },
@@ -891,12 +863,10 @@
       ]
     },
     "4": {
-      "text": "Maaf menyusahkan, tetapi ada kacang tumbuk ditabur di atasnya, sedangkan saya sudah memaklumkan tentang alahan saya semasa membuat pesanan.",
+      "text": "Maaf, yang ini saya tak boleh sentuh, ada kacang. Boleh buat yang baru, guna kuali bersih?",
       "features": [
-        "natural_idiom",
         "precise_detail",
-        "reason_phrase",
-        "affixed_verbs"
+        "next_step"
       ]
     }
   },
@@ -925,12 +895,10 @@
       ]
     },
     "4": {
-      "text": "Hai, saya baru sahaja terlepas bas pukul 10 ke Pulau Pinang kerana kesesakan yang teruk. Adakah apa-apa yang boleh dilakukan?",
+      "text": "Alamak, saya terlepas bas pukul 10 ke Penang, jalan sesak teruk. Boleh tolong saya tak?",
       "features": [
-        "apology_opener",
-        "natural_idiom",
-        "indirect_request",
-        "affixed_verbs"
+        "implied_request",
+        "natural_idiom"
       ]
     }
   },
@@ -959,12 +927,10 @@
       ]
     },
     "4": {
-      "text": "Saya faham, saya pun tidak mengharapkannya. Bolehkah tiket saya dipindahkan ke perjalanan seterusnya, walaupun dikenakan caj?",
+      "text": "Saya faham, salah saya pun. Kalau tukar ke bas berikutnya boleh? Caj sikit tak apa.",
       "features": [
-        "natural_idiom",
-        "offers_alternative",
-        "conditional_offer",
-        "affixed_verbs"
+        "takes_blame",
+        "offers_own_action"
       ]
     }
   },
@@ -990,11 +956,10 @@
       ]
     },
     "4": {
-      "text": "Platform 7, menaiki bas mulai 11.15. Terima kasih kerana begitu memahami; anda telah menyelamatkan perjalanan saya.",
+      "text": "Platform 7, 11.15. Terima kasih banyak, puan. Selamat saya hari ini!",
       "features": [
-        "full_summary",
-        "explains_effect",
-        "affixed_verbs"
+        "impact_statement",
+        "address_term"
       ]
     }
   },
@@ -1022,11 +987,10 @@
       ]
     },
     "4": {
-      "text": "Hai! Sudah lama saya perhatikan beg ini. Berapakah harga yang diminta?",
+      "text": "Hai! Cantik beg ni. Berapa ni, kak?",
       "features": [
-        "natural_idiom",
-        "precise_noun",
-        "affixed_verbs"
+        "says_less",
+        "address_term"
       ]
     }
   },
@@ -1055,12 +1019,10 @@
       ]
     },
     "4": {
-      "text": "Saya sangat menyukainya, tetapi harganya agak tinggi bagi saya. Jika saya membayar tunai sekarang, bolehkah RM55?",
+      "text": "Alah, kak, kurang sikitlah. RM55, tunai sekarang juga. Boleh?",
       "features": [
-        "natural_idiom",
-        "conditional_offer",
-        "hedge",
-        "affixed_verbs"
+        "reads_person",
+        "natural_idiom"
       ]
     }
   },
@@ -1088,12 +1050,10 @@
       ]
     },
     "4": {
-      "text": "Bolehkah kita ambil jalan tengah pada RM60? Tunai, sekarang juga, dan saya akan ceritakan tentang gerai awak kepada kawan-kawan.",
+      "text": "RM60, kak. Jalan tengah, sama-sama senang hati. Tunai ni.",
       "features": [
-        "natural_idiom",
-        "offers_own_action",
-        "adds_second_point",
-        "affixed_verbs"
+        "shared_framing",
+        "says_less"
       ]
     }
   },
@@ -1121,12 +1081,10 @@
       ]
     },
     "4": {
-      "text": "Maaf, saya tersilap anggar. Bolehkah saya memindahkan beberapa buku ke bagasi kabin dan bukannya membayar caj lebihan?",
+      "text": "Alamak, silap kira saya. Kalau saya pindahkan buku ke beg tangan, lepas tak?",
       "features": [
-        "face_saving",
-        "softer_modal",
-        "offers_alternative",
-        "affixed_verbs"
+        "takes_blame",
+        "offers_own_action"
       ]
     }
   },
@@ -1155,12 +1113,10 @@
       ]
     },
     "4": {
-      "text": "Lebih kurang 4 kilo, jadi dengan memindahkan 3 kilo buku, kedua-dua beg tepat pada had. Adakah itu boleh diterima?",
+      "text": "Yang ni empat kilo. Tambah buku tiga kilo, dua-dua beg cukup-cukup had. Boleh, kan?",
       "features": [
         "precise_detail",
-        "condition_clause",
-        "softer_modal",
-        "affixed_verbs"
+        "tag_check"
       ]
     }
   },
@@ -1190,13 +1146,10 @@
       ]
     },
     "4": {
-      "text": "Maaf menyusahkan: penerbangan saya dijadualkan menaiki pesawat di Pintu 12, tetapi pintunya telah bertukar. Adakah anda tahu ke mana ia dipindahkan?",
+      "text": "Maaf, tumpang tanya. Pintu 12 ni dah tukar, ya? Penerbangan saya sekarang di pintu mana?",
       "features": [
-        "apology_opener",
-        "adds_detail",
-        "indirect_request",
-        "softer_modal",
-        "affixed_verbs"
+        "polite_opener",
+        "checks_guess"
       ]
     }
   },
@@ -1226,12 +1179,10 @@
       ]
     },
     "4": {
-      "text": "Maaf mengganggu, tetapi saya rasa pesanan ini tersilap: saya memesan nasi goreng kampung, tanpa cili. Mungkin ini untuk meja lain?",
+      "text": "Bos, maaf, ni bukan saya punya kot. Saya pesan nasi goreng kampung, tak nak cili.",
       "features": [
-        "apology_opener",
-        "face_saving",
-        "offers_alternative",
-        "affixed_verbs"
+        "reads_person",
+        "face_saving"
       ]
     }
   },
@@ -1261,13 +1212,10 @@
       ]
     },
     "4": {
-      "text": "Tak mengapa, saya tidak kisah menunggu. Bolehkah tolong pastikan ia tanpa cili? Saya memang tidak tahan makanan pedas.",
+      "text": "Saya tunggu, bos, tak apa. Tapi betul-betul tanpa cili, ya. Nanti saya menangis di sini.",
       "features": [
-        "reassurance",
-        "indirect_request",
-        "gives_reason",
-        "intensifier",
-        "affixed_verbs"
+        "light_touch",
+        "right_weight"
       ]
     }
   },
@@ -1297,12 +1245,10 @@
       ]
     },
     "4": {
-      "text": "Maaf, satu perkara sahaja: nampaknya mee goreng tadi termasuk dalam bil saya secara tidak sengaja. Saya hanya makan nasi goreng.",
+      "text": "Bos, tolong tengok sekejap. Mee goreng tadi masuk dalam bil saya. Saya makan nasi goreng saja.",
       "features": [
-        "apology_opener",
-        "natural_idiom",
-        "hedge",
-        "affixed_verbs"
+        "face_saving",
+        "says_less"
       ]
     }
   },
@@ -1364,12 +1310,10 @@
       ]
     },
     "4": {
-      "text": "Maksudnya, saya teruskan berjalan dan membelok ke kiri di bank. Betul begitu, mak cik?",
+      "text": "Jadi terus, sampai bank baru belok kiri. Betul, mak cik?",
       "features": [
-        "check_opener",
-        "phrasal_verb",
-        "checks_guess",
-        "affixed_verbs"
+        "says_less",
+        "tag_check"
       ]
     }
   },
@@ -1396,12 +1340,10 @@
       ]
     },
     "4": {
-      "text": "Sudah! Arah mak cik sangat tepat; kalau tidak, saya pasti sudah sesat.",
+      "text": "Dah jumpa, mak cik! Senang saja rupanya. Kalau tak, memang sesat saya tadi.",
       "features": [
-        "specific_praise",
         "impact_statement",
-        "intensifier",
-        "affixed_verbs"
+        "light_touch"
       ]
     }
   },
@@ -1431,13 +1373,10 @@
       ]
     },
     "4": {
-      "text": "Malangnya, ia sedikit ketat. Bolehkah awak tolong semak sama ada saiz 42 masih ada?",
+      "text": "Ketat sikit di depan ni. Saiz 42 ada lagi tak?",
       "features": [
-        "face_saving",
-        "hedge",
-        "softer_modal",
-        "indirect_request",
-        "affixed_verbs"
+        "precise_detail",
+        "says_less"
       ]
     }
   },
@@ -1466,12 +1405,10 @@
       ]
     },
     "4": {
-      "text": "Sebenarnya hitam pun sesuai. Bolehkah saya mencuba saiz 42?",
+      "text": "Hitam pun cantik juga. Bagi saya cuba 42, ya.",
       "features": [
         "positive_agreement",
-        "natural_idiom",
-        "possibility_question",
-        "affixed_verbs"
+        "says_less"
       ]
     }
   },
@@ -1500,13 +1437,10 @@
       ]
     },
     "4": {
-      "text": "Ia muat dengan sempurna. Saya ambil yang ini; terima kasih banyak kerana menyemak stok di belakang.",
+      "text": "Ha, ini baru betul! Saya ambil. Terima kasih sebab rajin cari di belakang.",
       "features": [
         "natural_idiom",
-        "appreciation_verb",
-        "specific_praise",
-        "intensifier",
-        "affixed_verbs"
+        "impact_statement"
       ]
     }
   }

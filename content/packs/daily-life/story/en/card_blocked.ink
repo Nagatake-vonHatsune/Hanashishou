@@ -47,7 +47,7 @@ You remember: this morning you typed your old PIN by mistake.
   -> fixed
 + {band >= 2} [Could you unblock it today, please? I still have the card, and I know the right PIN now. #tone: warm #lvl: 3 #ladder: choose_fix #speak #vocab: unblock]
   -> fixed
-+ {band >= 3} [If possible, I'd rather unblock it than get a new card. I still have it, and I've checked the PIN. #tone: warm #lvl: 4 #ladder: choose_fix #speak]
++ {band >= 3} [Unblocking it is fine, thanks. I think I know what happened: I used my old PIN. #tone: warm #lvl: 4 #ladder: choose_fix #speak]
   -> fixed
 
 = fixed
@@ -90,7 +90,7 @@ Caller: Hello, this is your bank. There is a problem with your card. To fix it, 
   -> safe
 + {band >= 2} [I'm not comfortable sharing my PIN on the phone. I'll call the number on my card instead. #tone: neutral #lvl: 3 #ladder: refuse_scam #speak]
   -> safe
-+ {band >= 3} [I'm afraid I never share my PIN or one-time codes over the phone. I'll contact the bank directly, on the number printed on my card. #tone: formal #lvl: 4 #ladder: refuse_scam #speak #vocab: one-time code]
++ {band >= 3} [I don't give out codes on the phone. I'll ring the bank myself. Goodbye. #tone: formal #lvl: 4 #ladder: refuse_scam #speak #vocab: one-time code]
   -> safe
 
 = safe

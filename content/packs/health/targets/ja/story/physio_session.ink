@@ -10,7 +10,7 @@ VAR rel_physio = 0
 * {band <= 2} [腰が痛いです。3週間です。夕方が痛いです。 #tone: neutral #lvl: 1 #ladder: describe_pain #speak]
 * {band <= 3} [3週間前から腰が痛くて、仕事のあとの夕方になると、ひどくなるんです。 #tone: warm #lvl: 2 #ladder: describe_pain #speak]
 * {band >= 3} [3週間ほど前から、腰に鈍い痛みがあります。一日中デスクに座ったあとの夕方が、いちばんつらいです。 #tone: warm #lvl: 3 #ladder: describe_pain #speak #vocab: 鈍い]
-* {band == 4} [ここ3週間ほど、腰全体に鈍い痛みが続いておりまして。一日の中で少しずつ強くなり、長時間デスクワークをした夕方にピークになります。 #tone: warm #lvl: 4 #ladder: describe_pain #speak #vocab: 鈍い]
+* {band == 4} [3週間前から腰が重くて。朝はまだいいんですけど、座りっぱなしだと夕方にはもうつらいです。 #tone: warm #lvl: 4 #ladder: describe_pain #speak]
 * [腰。 #tone: blunt #lvl: 1]
   理学療法士：腰のどのあたりですか。いつからですか。 #explain: describe_pain_well
 -
@@ -33,7 +33,7 @@ VAR rel_physio = 0
   -> examined
 + {band >= 2} [夕方で5ぐらい、朝は2ぐらいです。歩くと少し和らぐ気がします。 #tone: warm #lvl: 3 #ladder: rate_pain #speak #vocab: 和らぐ]
   -> examined
-+ {band >= 3} [夕方には5ほど、朝一番は2程度です。立ち上がって歩くと、多少和らぐように感じます。 #tone: warm #lvl: 4 #ladder: rate_pain #speak #vocab: 和らぐ]
++ {band >= 3} [夕方が5で、朝は2。動くとちょっと楽になります。 #tone: warm #lvl: 4 #ladder: rate_pain #speak]
   -> examined
 
 = examined
@@ -61,7 +61,7 @@ VAR rel_physio = 0
 * {band <= 2} [やるとき、痛くてもいいですか。 #tone: warm #lvl: 1 #ladder: check_exercise #speak]
 * {band <= 3} [確認ですが、1日2回、10回ずつですね。少し痛くても大丈夫ですか。 #tone: warm #lvl: 2 #ladder: check_exercise #speak]
 * {band >= 3} [1日2回、10回ずつですね。伸びている感じがすればいいのか、痛くなったらやめたほうがいいのか、教えていただけますか。 #tone: warm #lvl: 3 #ladder: check_exercise #speak]
-* {band == 4} [1日2回、10回ずつ、承知しました。軽く伸びる感覚があれば適切なのか、痛みが出た場合は中止すべきなのか、伺ってもよろしいでしょうか。 #tone: warm #lvl: 4 #ladder: check_exercise #speak]
+* {band == 4} [10回を1日2セットですね。伸びてる感じはOKで、痛かったらやめる、でいいですか。 #tone: warm #lvl: 4 #ladder: check_exercise #speak]
 -
 理学療法士：軽く伸びるくらいがちょうどいいです。鋭い痛みが出たら、やめて連絡してください。それから、仕事中は1時間ごとに立ち上がってくださいね！
 次の予約をお願いしましょう。言葉を順番に並べてください。 #game: sentence_builder:physio_return_front

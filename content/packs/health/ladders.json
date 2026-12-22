@@ -432,11 +432,10 @@
       ]
     },
     "4": {
-      "text": "Thanks for the call. Just so I understand: is it borderline, or something I should be concerned about? And would you recommend medication at this stage?",
+      "text": "Thanks for calling. Is that borderline, or do I need to do something about it?",
       "features": [
-        "check_opener",
-        "offers_options",
-        "precise_noun"
+        "picks_up",
+        "says_less"
       ]
     }
   },
@@ -528,11 +527,10 @@
       ]
     },
     "4": {
-      "text": "Ten reps, twice a day; got it. Should I be feeling a gentle stretch, or is it a sign to stop if it becomes painful?",
+      "text": "Ten times, twice a day. And a bit of a stretch is fine, but pain means stop?",
       "features": [
-        "full_summary",
-        "natural_idiom",
-        "offers_options"
+        "says_less",
+        "checks_guess"
       ]
     }
   },
@@ -558,11 +556,10 @@
       ]
     },
     "4": {
-      "text": "Yes, this is my first visit; is there a registration form I should fill in first?",
+      "text": "Yes, first time here. What do you need from me?",
       "features": [
-        "adds_detail",
-        "softer_modal",
-        "indirect_request"
+        "says_less",
+        "next_step"
       ]
     }
   },
@@ -589,11 +586,10 @@
       ]
     },
     "4": {
-      "text": "Of course, here's my passport. I don't have an IC, as I'm not Malaysian; I hope that's all right?",
+      "text": "Here's my passport. I don't have an IC, I'm afraid.",
       "features": [
-        "positive_agreement",
-        "explains_why",
-        "hedge"
+        "says_less",
+        "softened_refusal"
       ]
     }
   },

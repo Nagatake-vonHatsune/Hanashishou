@@ -18,7 +18,7 @@ VAR mem_neighbour = ""
   ~ rel_hassan += 1
 * {band >= 3} [少しずつ慣れてきました。前の家よりずっと静かで、助かっています。 #tone: warm #lvl: 3 #ladder: settling_in #speak #vocab: 慣れる]
   ~ rel_hassan += 1
-* {band == 4} [おかげさまで、少しずつですが。以前の住まいよりはるかに静かで、本当にありがたいです。 #tone: warm #lvl: 4 #ladder: settling_in #speak]
+* {band == 4} [おかげさまで。静かで、もう前の家には戻れないです。 #tone: warm #lvl: 4 #ladder: settling_in #speak]
   ~ rel_hassan += 1
 * [はい。 #tone: blunt #lvl: 1]
   中島：あ…そうですか。 #explain: one_word_answers
@@ -78,7 +78,7 @@ VAR mem_neighbour = ""
 * {band <= 2} [どうもありがとうございました。とても親切ですね。 #tone: warm #lvl: 1 #ladder: thank_neighbour #speak]
 * {band <= 3} [預かっていただいて、本当にありがとうございました。あとでお菓子を持っていきますね。 #tone: warm #lvl: 2 #ladder: thank_neighbour #speak]
 * {band >= 3} [中に入れておいてくださって助かりました。外に置いたままだったら、なくなっていたかもしれません。あとでお菓子をお持ちします。 #tone: warm #lvl: 3 #ladder: thank_neighbour #speak #vocab: 預かる]
-* {band == 4} [わざわざ保管してくださり、本当にありがとうございました。あのままでは紛失していたかもしれません。ささやかですが、のちほどお礼にお菓子をお届けします。 #tone: warm #lvl: 4 #ladder: thank_neighbour #speak]
+* {band == 4} [よかった、助かりました！預かってくださって、ありがとうございます。あとでお菓子、持っていきますね。 #tone: warm #lvl: 4 #ladder: thank_neighbour #speak]
 * [あ、どうも。 #tone: neutral #lvl: 1]
   中島：…いいえ。
 -

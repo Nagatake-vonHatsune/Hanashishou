@@ -10,7 +10,7 @@ VAR rel_clerk = 0
 * {band <= 2} [すみません。バスに乗れませんでした。10時の仙台行きです。 #tone: neutral #lvl: 1 #ladder: explain_missed #speak]
 * {band <= 3} [すみません、10時の仙台行きに乗り遅れてしまったんです。道がすごく混んでいて。 #tone: warm #lvl: 2 #ladder: explain_missed #speak #vocab: 乗り遅れる]
 * {band >= 3} [すみません、渋滞に巻き込まれて、10時の仙台行きに乗り遅れてしまいました。どうしたらいいでしょうか。 #tone: warm #lvl: 3 #ladder: explain_missed #speak #vocab: 渋滞]
-* {band == 4} [恐れ入ります。ひどい渋滞に巻き込まれてしまい、10時発の仙台行きに乗り遅れてしまいました。何か方法はございますでしょうか。 #tone: warm #lvl: 4 #ladder: explain_missed #speak #vocab: 渋滞]
+* {band == 4} [すみません、渋滞で10時の仙台行きに乗れなかったんです。何とかなりますか。 #tone: warm #lvl: 4 #ladder: explain_missed #speak #vocab: 渋滞]
 * [バスが勝手に行っちゃった！ #tone: blunt #lvl: 1]
   ~ rel_clerk -= 1
   窓口：バスは時間どおりに出発いたしますので…。 #explain: change_not_refund
@@ -34,7 +34,7 @@ VAR rel_clerk = 0
   -> changed
 + {band >= 2} [そうですよね。それなら、次の便に変更していただけますか。手数料がかかってもかまいません。 #tone: warm #lvl: 3 #ladder: ask_change #speak]
   -> changed
-+ {band >= 3} [ごもっともです。払い戻しは結構ですので、手数料がかかっても、次の便に振り替えていただくことは可能でしょうか。 #tone: warm #lvl: 4 #ladder: ask_change #speak #vocab: 振り替える]
++ {band >= 3} [ですよね、わかりました。手数料は払うので、次の便に替えてもらえますか。 #tone: warm #lvl: 4 #ladder: ask_change #speak #vocab: 振り替える]
   -> changed
 
 = changed
@@ -65,7 +65,7 @@ VAR rel_clerk = 0
 * {band <= 2} [C7番ですね。ありがとうございました！ #tone: warm #lvl: 1 #ladder: thank_clerk #speak]
 * {band <= 3} [C7番乗り場で、15分前からですね。助かりました、ありがとうございます！ #tone: warm #lvl: 2 #ladder: thank_clerk #speak]
 * {band >= 3} [C7番乗り場、11時15分から乗車ですね。手続きしていただいて、本当にありがとうございました。 #tone: warm #lvl: 3 #ladder: thank_clerk #speak]
-* {band == 4} [C7番乗り場、11時15分から乗車ですね。ご丁寧に対応していただき、ありがとうございました。おかげで旅行があきらめずにすみました。 #tone: warm #lvl: 4 #ladder: thank_clerk #speak]
+* {band == 4} [C7、11時15分ですね。助かりました、本当に。 #tone: warm #lvl: 4 #ladder: thank_clerk #speak]
 -
 窓口：いえいえ。よいご旅行を！
 声をかけ、質問を一つはっきりして、お礼を言いました。 #pattern: thanks #framework: excuse_ask_thank

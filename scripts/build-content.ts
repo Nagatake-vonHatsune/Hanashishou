@@ -24,12 +24,13 @@ import { buildExam } from './exam-content';
 import { checkVisuals } from './visuals-check';
 import { buildPrimer } from './primer-content';
 import { buildFreeTalk } from './freetalk-content';
+import { HIGH_KINDS, LOW_KINDS } from '../src/replies/traps';
 import { buildPaper } from './paper-content';
 import { KNOWN_TAGS, TONES, parseGame, parseNote, parseTag, type Tag } from '../src/engine/tags';
 import { isPlaceholder } from '../src/i18n/placeholder';
 import { CHUNK_ROLES, CEFR_LEVELS, CHECK_SKILLS, OPENER_KINDS, type CheckBank } from '../src/content/types';
 import type {
-  Band, ContentIndex, Opener, EpisodeMeta, FrameworkMeta, Ladder, MinigameData, PackData, PackMeta, SceneMeta, Strings, VocabCard,
+  Band, ContentIndex, Opener, EpisodeMeta, FrameworkMeta, Ladder, MinigameData, PackData, PackMeta, SceneMeta, Strings, Trap, VocabCard,
 } from '../src/content/types';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
@@ -44,6 +45,7 @@ const warn = (where: string, msg: string) => warnings.push(`${where}: ${msg}`);
 
 const readJson = <T>(file: string): T => JSON.parse(fs.readFileSync(file, 'utf8')) as T;
 const readJsonIf = <T>(file: string, fallback: T): T => (fs.existsSync(file) ? readJson<T>(file) : fallback);
+const TRAP_WHY_MAX = 28; // a reason is read between two turns of a conversation
 const listDirs = (dir: string) =>
   fs.existsSync(dir) ? fs.readdirSync(dir, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name).sort() : [];
 const writeJson = (file: string, data: unknown) => {
@@ -161,6 +163,32 @@ for (const target of TARGETS) {
         if (!step?.text) err(`${where}/ladders.json`, `"${key}" is missing band ${b} (every key choice needs all four bands)`);
         for (const f of step?.features ?? []) if (!tSharedEn[`feature.${f}`]) err(`${where}/ladders.json`, `"${key}" band ${b}: unknown feature "${f}"`);
       }
+    }
+    // Wrong replies beside the graded right ones (docs/AUTHORING.md "Wrong replies").
+    const traps = readJsonIf<Record<string, Trap[]>>(path.join(dir, 'traps.json'), {});
+    const tw = `${where}/traps.json`;
+    for (const [key, list] of Object.entries(traps)) {
+      if (!ladders[key]) err(tw, `"${key}" is not in ladders.json`);
+      const right = new Set(Object.values(ladders[key] ?? {}).map((s) => s.text));
+      const seen = new Set<string>();
+      for (const trap of list) {
+        const w = `${tw} "${key}" bands ${trap.bands?.join(',')}`;
+        if (!trap.text?.trim()) err(w, 'has no text');
+        if (right.has(trap.text) || seen.has(trap.text)) err(w, `"${trap.text}" is also a right reply or repeated`);
+        seen.add(trap.text);
+        const kinds = trap.bands?.every((b) => b <= 2) ? LOW_KINDS : trap.bands?.every((b) => b >= 3) ? HIGH_KINDS : [];
+        if (!kinds.length || !trap.bands.length) err(w, 'bands must be from 1 and 2, or from 3 and 4');
+        else if (!kinds.includes(trap.kind)) err(w, `kind "${trap.kind}" must be one of ${kinds.join(', ')}`);
+        if (!(TONES as readonly string[]).includes(trap.tone)) err(w, `unknown tone "${trap.tone}"`);
+        for (const lang of languages.filter((l) => l !== target || target === 'en')) if (!trap.why?.[lang]?.trim()) err(w, `has no reason in "${lang}"`);
+        const n = trap.why?.en?.trim().split(/\s+/).length ?? 0;
+        if (n > TRAP_WHY_MAX) err(w, `the English reason has ${n} words (max ${TRAP_WHY_MAX})`);
+      }
+      for (const b of [1, 2, 3, 4] as Band[]) if (!list.some((x) => x.bands.includes(b))) err(tw, `"${key}" has no wrong reply for band ${b}`);
+    }
+    if (packId !== 'tutorial') {
+      const without = Object.keys(ladders).filter((k) => !traps[k]);
+      if (without.length) warn(tw, `${without.length} of ${Object.keys(ladders).length} key moments have no wrong reply yet`);
     }
     for (const [id, g] of Object.entries(minigames)) {
       const mw = `${where}/minigames.json "${id}"`;
@@ -419,6 +447,7 @@ for (const target of TARGETS) {
     if (withOpener && withOpener < episodeIds.size) warn(`${where}/openers.json`, `${episodeIds.size - withOpener} of ${episodeIds.size} episodes have no opener yet`);
     if (withOpener) packData.openers = openers;
 
+    if (Object.keys(traps).length) packData.traps = traps;
     writeJson(path.join(OUT, target, 'packs', `${packId}.json`), packData);
     for (const lang of languages) writeJson(path.join(OUT, target, 'packs', `${packId}.${lang}.json`), strings[lang]);
     if (packMeta.chapters.length) packsOut.push(packMeta);

@@ -1,0 +1,86 @@
+{
+  "ask_clarify": [
+    {"text": "Sorry, could you say again me that?", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "The order is wrong: \"Could you say that again?\"", "ja": "語順が違います：Could you say that again?", "ms": "Susunan kata salah: \"Could you say that again?\""}},
+    {"text": "Sorry, that doesn't make sense. What are you trying to say?", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "\"Doesn't make sense\" says she speaks badly. The gap is yours, so say which word you don't know.", "ja": "doesn't make sense は相手の話し方を責めます。わからないのは自分なので、どの言葉かを伝えます。", "ms": "\"Doesn't make sense\" menyalahkan cara dia bercakap. Anda yang tidak faham, jadi sebut perkataan mana."}}
+  ],
+  "describe_symptoms": [
+    {"text": "I've had a fever and a sore throat for yesterday.", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "\"For\" needs a length of time. With a starting point, use \"since yesterday\".", "ja": "for は期間に使います。始まった時点なら since yesterday です。", "ms": "\"For\" perlukan tempoh masa. Untuk masa bermula, guna \"since yesterday\"."}},
+    {"text": "Oh, it's nothing really, just a bit of a fever. I'm sorry to waste your time when there are people outside who are properly ill.", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "Modesty is dangerous here. The doctor needs facts, and \"nothing really\" may be believed.", "ja": "ここでの遠慮は危険です。医師に必要なのは事実で、「大したことない」は本気にされるかもしれません。", "ms": "Merendah diri di sini berbahaya. Doktor perlukan fakta, dan \"nothing really\" mungkin dipercayai."}}
+  ],
+  "ask_mc": [
+    {"text": "Yes, could I have MC for take today, please?", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "Say \"an MC for today\". \"Take\" isn't needed.", "ja": "an MC for today と言います。take は不要です。", "ms": "Sebut \"an MC for today\". \"Take\" tidak diperlukan."}},
+    {"text": "Yes, please. Could you make it three days? I could do with a break.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "\"I could do with a break\" tells a doctor you want a holiday. Ask for the days you need, with the medical reason.", "ja": "I could do with a break は「休みたいだけ」と聞こえます。必要な日数と、体の理由を伝えます。", "ms": "\"I could do with a break\" memberitahu doktor anda mahu bercuti. Minta hari yang perlu, dengan sebab kesihatan."}}
+  ],
+  "confirm_instructions": [
+    {"text": "So, three tablets once a day after food, right?", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "That's the numbers swapped. It's one tablet, three times a day.", "ja": "数が逆です。1回1錠を、1日3回です。", "ms": "Nombor terbalik. Satu biji, tiga kali sehari."}},
+    {"text": "Got it, thanks. It all sounds straightforward, and I'm sure it's written on the packet anyway, so I won't hold up the queue any longer.", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "It sounds easy-going, but nobody knows if you understood. With medicine, say the dose back.", "ja": "気楽に聞こえますが、理解したかどうか伝わりません。薬は、量を声に出して確認します。", "ms": "Bunyinya santai, tetapi tiada siapa tahu sama ada anda faham. Untuk ubat, ulang dosnya."}}
+  ],
+  "book_appt": [
+    {"text": "Hello, I'd like to make a reservation the dentist, please.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "For a dentist, it's \"an appointment with the dentist\". \"Reservation\" is for tables and rooms.", "ja": "歯医者は an appointment with the dentist です。reservation は席や部屋の予約に使います。", "ms": "Untuk doktor gigi, \"an appointment with the dentist\". \"Reservation\" untuk meja dan bilik."}},
+    {"text": "Hi. So, last Tuesday I was eating ice cream, and I felt this pain, and my wife said it might be nothing, but...", "bands": [3, 4], "tone": "warm", "kind": "timing", "why": {"en": "Tell the dentist this. The receptionist first needs to know you want an appointment.", "ja": "その話は歯医者さんに。受付がまず知りたいのは、予約したいということです。", "ms": "Ceritakan ini kepada doktor gigi. Penyambut tetamu perlu tahu dahulu bahawa anda mahu temu janji."}}
+  ],
+  "reschedule": [
+    {"text": "Sorry, I can't come on Tuesday. Can I change to my appointment?", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "\"Change\" takes its object directly: \"Can I change my appointment?\"", "ja": "change は目的語をそのまま続けます：Can I change my appointment?", "ms": "\"Change\" terus diikuti objek: \"Can I change my appointment?\""}},
+    {"text": "I'm afraid something more important has come up on Tuesday, so I'll need you to move my appointment to Thursday or Friday morning.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "\"More important\" ranks her clinic second. \"Something's come up\" is enough.", "ja": "more important だと「歯医者より大事な用」と言うことになります。Something's come up で十分です。", "ms": "\"More important\" meletakkan klinik itu di tempat kedua. \"Something's come up\" sudah cukup."}}
+  ],
+  "ask_plans": [
+    {"text": "Yes, please. How much cost a monthly membership?", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "Say \"How much is a monthly membership?\" or \"How much does it cost?\"", "ja": "How much is a monthly membership? か How much does it cost? と言います。", "ms": "Sebut \"How much is a monthly membership?\" atau \"How much does it cost?\""}},
+    {"text": "Maybe. I'm just comparing prices with the gym across the road, to be honest. What's the lowest you can do?", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "True, perhaps, but now he'll sell instead of explaining. Say when you'd come and ask about the plans.", "ja": "本当だとしても、説明ではなく売り込みが始まります。来られる時間を伝えて、プランを聞きましょう。", "ms": "Mungkin benar, tetapi kini dia akan menjual, bukan menerangkan. Beritahu bila anda boleh datang dan tanya pakejnya."}}
+  ],
+  "choose_plan": [
+    {"text": "I can only come after 7pm, so the off-peak plan is better for me.", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "Off-peak ends at 5pm. If you come after 7, you need the full plan.", "ja": "オフピークは午後5時までです。7時以降ならフルプランが必要です。", "ms": "Luar waktu puncak hanya sebelum pukul 5. Kalau datang selepas pukul 7, anda perlukan pakej penuh."}},
+    {"text": "It's only a deal if I can use it, isn't it? The full plan, please.", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "Clever, but the tag question makes him look foolish. \"It's tempting, but...\" says the same thing kindly.", "ja": "気がきいていますが、付加疑問で相手に恥をかかせます。It's tempting, but... なら同じことをやさしく言えます。", "ms": "Bijak, tetapi soalan ekor itu memalukan dia. \"It's tempting, but...\" menyampaikan perkara sama dengan baik."}}
+  ],
+  "pause_request": [
+    {"text": "I'm travelling for work during six weeks. Can I pause my membership?", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "For a length of time, use \"for\": \"for six weeks\".", "ja": "期間の長さには for を使います：for six weeks.", "ms": "Untuk tempoh masa, guna \"for\": \"for six weeks\"."}},
+    {"text": "I won't be paying for the next six weeks, because I'll be abroad.", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "You've announced it instead of asking. A pause is something they agree to, so make it a question.", "ja": "お願いではなく通告になっています。休会は相手が認めるものなので、質問の形にします。", "ms": "Anda mengumumkannya, bukan meminta. Penangguhan perlu persetujuan mereka, jadi jadikan soalan."}}
+  ],
+  "describe_cold": [
+    {"text": "Hi. I have cough and blocked nose since three days.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Since\" needs a starting point. For a length of time: \"I've had a cough for three days.\"", "ja": "since は始まった時点に使います。期間なら I've had a cough for three days です。", "ms": "\"Since\" perlukan masa bermula. Untuk tempoh: \"I've had a cough for three days.\""}},
+    {"text": "Hi. I need antibiotics, please, something strong. I know my own body, and this is exactly what I had last year.", "bands": [3, 4], "tone": "neutral", "kind": "stance", "why": {"en": "You've skipped the symptoms and chosen the drug yourself. Describe the problem and let the pharmacist recommend.", "ja": "症状を言わず、自分で薬を決めています。困っていることを伝え、選ぶのは薬剤師に任せます。", "ms": "Anda melangkau simptom dan memilih ubat sendiri. Terangkan masalahnya dan biar ahli farmasi mencadangkan."}}
+  ],
+  "ask_non_drowsy": [
+    {"text": "Actually, I drive for work. Is there one that makes me sleepy?", "bands": [1, 2], "tone": "warm", "kind": "meaning", "why": {"en": "You want the opposite: one that won't make you sleepy.", "ja": "反対です。眠くならない薬がほしいのです。", "ms": "Anda mahu yang sebaliknya: ubat yang tidak membuat anda mengantuk."}},
+    {"text": "Hmm, I do drive quite a bit, most of the day, in fact, but I've got a strong constitution, so I'm sure it'll be fine.", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "You raised the danger, then waved it away. She'll take \"fine\" as your answer. Ask for the other one.", "ja": "危険に触れておいて、自分で打ち消しています。fine が答えだと受け取られます。別の薬を頼みましょう。", "ms": "Anda menyebut bahaya, kemudian menolaknya sendiri. Dia akan menerima \"fine\" sebagai jawapan. Minta yang lain."}}
+  ],
+  "read_back_dose": [
+    {"text": "Just to check: three tablets, once a day, before meals?", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "It's one tablet, three times a day, after food.", "ja": "1回1錠、1日3回、食後です。", "ms": "Satu biji, tiga kali sehari, selepas makan."}},
+    {"text": "One tablet, three times a day, and I can double it if it isn't working?", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "Said smoothly, but it slips in a dangerous idea. Ask it as a real question: \"What if it doesn't help?\"", "ja": "さらりと言っていますが、危険な考えが混ざっています。What if it doesn't help? と尋ねましょう。", "ms": "Disebut dengan lancar, tetapi ada idea berbahaya. Tanya betul-betul: \"What if it doesn't help?\""}}
+  ],
+  "admit_coffee": [
+    {"text": "Actually, I'm sorry, I didn't drink anything this morning.", "bands": [1, 2], "tone": "warm", "kind": "meaning", "why": {"en": "That isn't true: you had a sweet coffee. The nurse needs to know.", "ja": "本当は甘いコーヒーを飲みました。看護師に伝える必要があります。", "ms": "Itu tidak benar: anda minum kopi manis. Jururawat perlu tahu."}},
+    {"text": "Mostly, yes. Well, more or less. It depends what you mean by fasting, doesn't it? I certainly haven't had what I'd call breakfast.", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "You're hiding the coffee inside vague words. She can't judge \"more or less\"; she can judge one coffee with sugar.", "ja": "あいまいな言葉でコーヒーを隠しています。more or less では判断できません。「砂糖入り1杯」なら判断できます。", "ms": "Anda menyembunyikan kopi dalam kata-kata kabur. Dia tidak boleh menilai \"more or less\"; dia boleh menilai secawan kopi manis."}}
+  ],
+  "ask_rebook": [
+    {"text": "I'd like the results right. Could I come back in tomorrow morning?", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "No \"in\" before \"tomorrow morning\". And say \"I'd like the results to be right.\"", "ja": "tomorrow morning の前に in は不要です。I'd like the results to be right とします。", "ms": "Tiada \"in\" sebelum \"tomorrow morning\". Dan sebut \"I'd like the results to be right.\""}},
+    {"text": "Oh, please, I don't want to cause any trouble, not after you've got everything ready. Whatever's easiest for you is fine with me.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "Kind, but it gives your health decision away. She asked which one you want.", "ja": "気づかいはよいのですが、自分の健康の判断を相手に任せています。どちらがよいか聞かれています。", "ms": "Baik hati, tetapi anda menyerahkan keputusan tentang kesihatan anda. Dia tanya yang mana anda mahu."}}
+  ],
+  "ask_results": [
+    {"text": "Thanks for calling. Is it something serious? Do I need take medicine?", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Need\" takes \"to\": \"Do I need to take medicine?\"", "ja": "need のあとには to が必要です：Do I need to take medicine?", "ms": "\"Need\" perlukan \"to\": \"Do I need to take medicine?\""}},
+    {"text": "Are you qualified to tell me this, or should I speak to the doctor?", "bands": [3, 4], "tone": "neutral", "kind": "stance", "why": {"en": "You may want a doctor, but this insults the nurse. Ask your question; she'll say if the doctor should answer.", "ja": "医師と話したくても、看護師に失礼です。まず質問すれば、必要なら医師につないでくれます。", "ms": "Anda mungkin mahu doktor, tetapi ini menghina jururawat. Tanya soalan anda; dia akan beritahu jika doktor perlu menjawab."}}
+  ],
+  "describe_pain": [
+    {"text": "My lower back hurts since three weeks. It gets worse in the evening.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "Use \"has been hurting for three weeks\". \"Since\" needs a starting date.", "ja": "has been hurting for three weeks と言います。since は始まった時点に使います。", "ms": "Guna \"has been hurting for three weeks\". \"Since\" perlukan tarikh bermula."}},
+    {"text": "It's agony, honestly. I can't sleep, I can't think, and I've tried everything. I can't live like this any more, so please just make it stop.", "bands": [3, 4], "tone": "neutral", "kind": "stance", "why": {"en": "Strong feelings, no facts. A physio needs where, since when, and what makes it worse.", "ja": "気持ちは強く伝わりますが、事実がありません。どこが、いつから、どんなときに痛むかが必要です。", "ms": "Perasaan kuat, tiada fakta. Ahli fisioterapi perlu tahu di mana, sejak bila, dan apa yang memburukkannya."}}
+  ],
+  "rate_pain": [
+    {"text": "About 5 in the evening. Walking around makes it worse.", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "Walking makes it better for you, not worse. The wrong word would give you the wrong exercise.", "ja": "歩くと楽になるので better です。言いまちがえると、合わない運動を勧められます。", "ms": "Berjalan melegakan anda, bukan memburukkan. Perkataan yang salah akan memberi senaman yang salah."}},
+    {"text": "Oh, I'm sure other people have it much worse than me. I don't like to make a fuss, so shall we say a 1? Maybe a 2 on a bad day.", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "The scale is about your pain, not other people's. A polite 1 gets you the wrong treatment.", "ja": "比べるのは他人ではなく、あなたの痛みです。遠慮して1と言うと、治療が合わなくなります。", "ms": "Skala itu tentang kesakitan anda, bukan orang lain. Angka 1 kerana sopan akan memberi rawatan yang salah."}}
+  ],
+  "check_exercise": [
+    {"text": "Just to check: 2 times, ten times a day. Right?", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "That's twenty stretches in the wrong pattern. It's 10 times, twice a day.", "ja": "数が逆です。10回を、1日2回です。", "ms": "Nombor terbalik. 10 kali, dua kali sehari."}},
+    {"text": "Perfect, thanks. I'll do as many as I can, morning and night, and push through it. No pain, no gain, as they say!", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "A cheerful saying, but here it's bad advice: pain means stop. Check the limit with her.", "ja": "明るい決まり文句ですが、ここでは逆効果です。痛みは中止の合図。限度を確認しましょう。", "ms": "Ungkapan yang ceria, tetapi nasihat yang salah di sini: sakit bermaksud berhenti. Semak hadnya."}}
+  ],
+  "say_first_visit": [
+    {"text": "Yes, it's my first time to visit here. Do I need write a form?", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "Say \"my first visit\", and \"Do I need to fill in a form?\"", "ja": "my first visit、そして Do I need to fill in a form? と言います。", "ms": "Sebut \"my first visit\", dan \"Do I need to fill in a form?\""}},
+    {"text": "Yes, I usually go to a much better clinic near my old place.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "You only meant \"I'm new\", but you've compared her clinic badly before you even sit down.", "ja": "「初めてです」と言いたいだけなのに、この医院を低く見ているように聞こえます。", "ms": "Anda cuma mahu kata \"saya baru\", tetapi anda sudah merendahkan klinik ini."}}
+  ],
+  "hand_id": [
+    {"text": "Here you go. This is my bus pass. Is that OK?", "bands": [1, 2], "tone": "warm", "kind": "meaning", "why": {"en": "She asked for an IC or passport. A bus pass can't register you.", "ja": "求められたのは IC かパスポートです。バスの定期券では登録できません。", "ms": "Dia minta IC atau pasport. Pas bas tidak boleh digunakan untuk pendaftaran."}},
+    {"text": "I'm a foreigner, so obviously I don't have an IC.", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "\"Obviously\" tells her the question was silly. She asks every patient the same thing.", "ja": "obviously は「聞くまでもない」という響きです。彼女は全員に同じことを聞いています。", "ms": "\"Obviously\" membayangkan soalannya bodoh. Dia bertanya perkara yang sama kepada semua pesakit."}}
+  ],
+  "describe_symptom": [
+    {"text": "My throat is pain. It started two days ago.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Pain\" is a noun. Say \"My throat hurts\" or \"I have a sore throat.\"", "ja": "pain は名詞です。My throat hurts または I have a sore throat と言います。", "ms": "\"Pain\" ialah kata nama. Sebut \"My throat hurts\" atau \"I have a sore throat.\""}},
+    {"text": "Well, I looked it up online, and I think it could be about six different things.", "bands": [3, 4], "tone": "warm", "kind": "timing", "why": {"en": "She asked what's wrong, not what you read. Start with what you feel and since when.", "ja": "聞かれたのは症状で、調べた内容ではありません。何を感じるか、いつからかを先に伝えます。", "ms": "Dia tanya masalah anda, bukan apa yang anda baca. Mulakan dengan apa yang anda rasa dan sejak bila."}}
+  ]
+}

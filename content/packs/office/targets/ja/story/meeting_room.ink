@@ -10,7 +10,7 @@ VAR rel_daniel = 0
 * {band <= 2} [はい、すみません。2時から予約しています。 #tone: warm #lvl: 1 #ladder: say_booked #speak]
 * {band <= 3} [すみません、2時からこの会議室を予約しているんですが、もうすぐ終わりますか。 #tone: warm #lvl: 2 #ladder: say_booked #speak]
 * {band >= 3} [お話し中すみません。2時からこちらを予約しているんですが、そろそろ終わりそうですか。 #tone: warm #lvl: 3 #ladder: say_booked #speak]
-* {band == 4} [お話し中、失礼いたします。2時からこちらの会議室を予約しておりまして、そろそろお使い終わりになりますでしょうか。 #tone: warm #lvl: 4 #ladder: say_booked #speak #vocab: 会議室]
+* {band == 4} [ごめんなさい、2時からここ、予約してて。そろそろ大丈夫そうですか。 #tone: warm #lvl: 4 #ladder: say_booked #speak]
 * [わたしの部屋です。出てください。 #tone: blunt #lvl: 1]
   ~ rel_daniel -= 1
   中村：え…あ、うん…。 #explain: ask_for_your_room
@@ -35,7 +35,7 @@ VAR rel_daniel = 0
   -> deal
 + {band >= 2} [どうぞ、5分なら大丈夫です。ただ、2時15分からお客様と電話なので、それまでに準備したいんです。 #tone: warm #lvl: 3 #ladder: agree_time #speak]
   -> deal
-+ {band >= 3} [5分くらいでしたら、どうぞ。ただ、お客様から2時15分にお電話をいただくので、少し準備の時間をいただけると助かります。 #tone: warm #lvl: 4 #ladder: agree_time #speak]
++ {band >= 3} [5分ならどうぞ。2時15分にお客様から電話が来るので、それだけお願いします。 #tone: warm #lvl: 4 #ladder: agree_time #speak]
   -> deal
 
 = deal
@@ -65,7 +65,7 @@ VAR rel_daniel = 0
 * {band <= 2} [いいえ、大丈夫です。ありがとうございました。 #tone: warm #lvl: 1 #ladder: accept_thanks #speak]
 * {band <= 3} [いえいえ、早く終わってくれて、ありがとうございます。 #tone: warm #lvl: 2 #ladder: accept_thanks #speak]
 * {band >= 3} [いえいえ、こちらこそ。すぐに切り上げてもらって助かりました。 #tone: warm #lvl: 3 #ladder: accept_thanks #speak]
-* {band == 4} [とんでもないです。すぐに切り上げていただいたおかげで、準備の時間が取れました。 #tone: warm #lvl: 4 #ladder: accept_thanks #speak]
+* {band == 4} [いえいえ、余裕で間に合いましたよ。 #tone: warm #lvl: 4 #ladder: accept_thanks #speak]
 * [次は時間を守ってください。 #tone: blunt #lvl: 1]
   中村：うっ…。はい、そうだね。
 -

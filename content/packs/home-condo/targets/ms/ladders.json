@@ -55,10 +55,10 @@
       ]
     },
     "4": {
-      "text": "Malangnya, saya bekerja sehingga pukul 6. Bolehkah juruteknik dihantar selepas itu, atau pada pagi Sabtu kalau itu lebih mudah?",
+      "text": "Esok petang saya kerja, pukul 6 baru balik. Lepas tu boleh? Kalau tak, Sabtu pagi.",
       "features": [
-        "passive_di",
-        "considers_other_side"
+        "offers_options",
+        "says_less"
       ]
     }
   },
@@ -84,11 +84,10 @@
       ]
     },
     "4": {
-      "text": "Supaya saya lebih jelas: saya perlu mengelak daripada menggunakan bilik air ini selama dua hari, dan pejabat pengurusan akan menghubungi pemilik unit di atas. Betul begitu?",
+      "text": "Dua hari tak boleh guna bilik air, pejabat uruskan dengan orang atas. Lepas tu encik datang semula?",
       "features": [
-        "full_summary",
-        "standard_form",
-        "affixed_verbs"
+        "says_less",
+        "adds_second_point"
       ]
     }
   },
@@ -115,12 +114,10 @@
       ]
     },
     "4": {
-      "text": "Maaf, saya terpaksa bangkitkan hal ini, tetapi saya bekerja dari rumah pada hari Sabtu dan bunyi gerudi menyukarkan saya membuat panggilan. Bolehkah kerja yang paling bising dimulakan selepas pukul 10?",
+      "text": "Tak apa, Puan Lee, saya faham. Cuma Sabtu saya kerja dari rumah, ada mesyuarat. Yang paling bising tu, boleh mula lepas pukul 10?",
       "features": [
-        "explains_effect",
-        "passive_di",
-        "precise_detail",
-        "affixed_verbs"
+        "shows_empathy",
+        "right_weight"
       ]
     }
   },
@@ -176,11 +173,10 @@
       ]
     },
     "4": {
-      "text": "Hai, ya, saya Kenji. Saya berpindah ke 12-3A minggu lepas, jadi saya masih menyesuaikan diri di sini. Gembira dapat berkenalan dengan encik.",
+      "text": "Ya, saya Kenji. Baru seminggu, encik, lif mana ke parkir pun masih tersalah lagi. Encik tinggal tingkat ni juga?",
       "features": [
-        "natural_idiom",
-        "address_term",
-        "affixed_verbs"
+        "light_touch",
+        "asks_back"
       ]
     }
   },
@@ -235,11 +231,10 @@
       ]
     },
     "4": {
-      "text": "Maaf mengganggu. Saya masih belum biasa dengan bangunan ini: di mana sampah perlu dibuang, dan adakah hari khusus untuk kitar semula?",
+      "text": "Encik, sampah di sini buang di mana, ya? Yang kitar semula tu kena asing ke?",
       "features": [
-        "explains_why",
-        "passive_di",
-        "adds_second_point"
+        "natural_idiom",
+        "address_term"
       ]
     }
   },
@@ -265,11 +260,10 @@
       ]
     },
     "4": {
-      "text": "Perlahan-lahan, terima kasih. Suasananya jauh lebih tenang berbanding kediaman saya dahulu, dan saya sangat menghargainya.",
+      "text": "Sikit-sikit, encik. Yang paling best, senyap! Rumah lama saya tepi jalan besar.",
       "features": [
-        "appreciation_verb",
-        "contrast",
-        "affixed_verbs"
+        "light_touch",
+        "gives_reason"
       ]
     }
   },
@@ -296,12 +290,10 @@
       ]
     },
     "4": {
-      "text": "Saya pun teringin melihatnya! Sebenarnya, itu mengingatkan saya: bungkusan saya mungkin diletakkan di hadapan pintu encik secara tidak sengaja. Encik ada terjumpa sebuah kotak coklat kecil?",
+      "text": "Merah jambu! Biar betul, encik? Eh, sebelum terlupa, bungkusan saya macam tersalah pintu. Ada nampak kotak kecil coklat?",
       "features": [
-        "natural_idiom",
-        "precise_detail",
-        "softer_modal",
-        "affixed_verbs"
+        "picks_up",
+        "face_saving"
       ]
     }
   },
@@ -328,12 +320,10 @@
       ]
     },
     "4": {
-      "text": "Saya sangat menghargai kesudian encik menjaganya; bungkusan itu mungkin hilang jika tidak. Izinkan saya menghantar sedikit kuih nanti sebagai tanda terima kasih.",
+      "text": "Terima kasih banyak, encik. Nasib baik encik simpan, kalau tak entah ke mana. Nanti saya hantar kuih, ya.",
       "features": [
-        "appreciation_verb",
-        "explains_effect",
-        "offers_own_action",
-        "affixed_verbs"
+        "natural_idiom",
+        "offers_own_action"
       ]
     }
   },
@@ -360,11 +350,10 @@
       ]
     },
     "4": {
-      "text": "Hai, ibu bapa saya akan melawat Sabtu ini. Bolehkah saya mendaftarkan kereta mereka lebih awal untuk parkir pelawat?",
+      "text": "Bang, Sabtu ni mak ayah saya datang. Nak daftar kereta untuk parkir pelawat, boleh buat sekarang?",
       "features": [
-        "possibility_question",
-        "precise_noun",
-        "affixed_verbs"
+        "reads_person",
+        "next_step"
       ]
     }
   },
@@ -419,11 +408,10 @@
       ]
     },
     "4": {
-      "text": "Terima kasih kerana menguruskan parkir pada hari Sabtu; ibu bapa saya terus menemui petak pelawat, jadi lawatan mereka jauh lebih mudah.",
+      "text": "Bang, terima kasih hari tu. Mak ayah saya sampai-sampai terus dapat parkir. Senang hati mereka.",
       "features": [
-        "appreciation_verb",
-        "explains_effect",
-        "affixed_verbs"
+        "impact_statement",
+        "natural_idiom"
       ]
     }
   },
@@ -484,12 +472,10 @@
       ]
     },
     "4": {
-      "text": "Sebenarnya saya mengambil gambar pada hari berpindah masuk. Ini kesan yang sama, lengkap dengan tarikh. Jadi saya harap saya tidak perlu membayar untuk itu.",
+      "text": "Ini gambar hari saya masuk, puan. Kesan sama, tarikh pun ada. Jadi rasanya bukan dari sayalah.",
       "features": [
         "shows_proof",
-        "precise_detail",
-        "softened_refusal",
-        "affixed_verbs"
+        "face_saving"
       ]
     }
   },
@@ -516,12 +502,10 @@
       ]
     },
     "4": {
-      "text": "Terima kasih, Puan Ong. Bolehkah puan mengesahkannya melalui mesej, supaya kita berdua mempunyai rekod bertulis?",
+      "text": "Terima kasih, Puan Ong. Nanti saya WhatsApp jumlah dengan tarikh, puan balas okey saja. Senang kita sama-sama.",
       "features": [
-        "softer_modal",
-        "natural_idiom",
-        "purpose_clause",
-        "affixed_verbs"
+        "offers_own_action",
+        "shared_framing"
       ]
     }
   },
@@ -550,12 +534,10 @@
       ]
     },
     "4": {
-      "text": "Itu agak melebihi bajet saya. Bolehkah encik terangkan pecahan kos bagi RM450 itu?",
+      "text": "Banyak juga tu, encik. RM450 tu apa saja, ya?",
       "features": [
         "natural_idiom",
-        "softer_modal",
-        "phrasal_verb",
-        "affixed_verbs"
+        "says_less"
       ]
     }
   },
@@ -583,12 +565,10 @@
       ]
     },
     "4": {
-      "text": "Saya yakin harganya berpatutan. Saya cuma ingin melihat pecahannya sebelum bersetuju, jika tidak keberatan.",
+      "text": "Saya percaya, encik. Cuma nak tahu satu-satu berapa, senang saya nak pilih.",
       "features": [
-        "reassurance",
-        "phrasal_verb",
-        "conditional_softener",
-        "affixed_verbs"
+        "shows_empathy",
+        "implied_request"
       ]
     }
   },
@@ -617,12 +597,10 @@
       ]
     },
     "4": {
-      "text": "Bagaimana jika kita mulakan dengan servis dan penggantian alat salur air, berjumlah RM270, dan tangguhkan gas melainkan ia masih tidak menyejuk dengan baik?",
+      "text": "Kita buat servis dengan salur air dulu, RM270. Gas tu tunggu dulu, kalau masih tak sejuk baru tambah. Boleh?",
       "features": [
-        "possibility_question",
-        "phrasal_verb",
-        "condition_clause",
-        "affixed_verbs"
+        "two_step_plan",
+        "natural_idiom"
       ]
     }
   },
@@ -652,12 +630,10 @@
       ]
     },
     "4": {
-      "text": "Saya mohon maaf, Encik Hassan; ini sepenuhnya salah saya. Saya mengangkat kotak ke atas dan langsung tidak sedar masa berlalu. Saya akan mengalihkannya sekarang.",
+      "text": "Aduh, maaf, Encik Hassan! Salah saya. Saya alih sekarang.",
       "features": [
-        "apology_opener",
-        "face_saving",
-        "natural_idiom",
-        "affixed_verbs"
+        "takes_blame",
+        "fits_moment"
       ]
     }
   },
@@ -687,12 +663,10 @@
       ]
     },
     "4": {
-      "text": "Encik memang betul, dan saya memohon maaf kerana menyebabkan encik lewat ke mesyuarat. Ia tidak akan berulang; saya alihkan sekarang juga.",
+      "text": "Betul, encik, saya yang salah. Sepuluh saat, encik boleh keluar terus.",
       "features": [
-        "intensifier",
-        "explains_effect",
-        "offers_own_action",
-        "affixed_verbs"
+        "takes_blame",
+        "says_less"
       ]
     }
   },
@@ -722,12 +696,10 @@
       ]
     },
     "4": {
-      "text": "Encik Hassan, saya ingin memohon maaf sekali lagi atas kejadian pagi tadi. Saya harap encik sempat ke mesyuarat pukul 9; sila ambil kuih ini sebagai tanda maaf.",
+      "text": "Encik Hassan, pasal pagi tadi, saya masih rasa bersalah. Sempat tak mesyuarat? Ni ada kuih sikit.",
       "features": [
-        "apology_opener",
-        "shows_empathy",
-        "natural_idiom",
-        "affixed_verbs"
+        "takes_blame",
+        "shows_empathy"
       ]
     }
   },
@@ -790,12 +762,10 @@
       ]
     },
     "4": {
-      "text": "Itu sangat masuk akal; tentu dia kesunyian. Bagaimana jika seseorang membawanya berjalan pada waktu tengah hari? Saya sendiri sanggup melakukannya sekali seminggu, jika itu membantu.",
+      "text": "Kesian dia, mesti sunyi. Kalau ada orang bawa jalan tengah hari, macam mana? Seminggu sekali, saya pun boleh.",
       "features": [
         "shows_empathy",
-        "offers_alternative",
-        "conditional_offer",
-        "affixed_verbs"
+        "offers_own_action"
       ]
     }
   },
@@ -824,12 +794,10 @@
       ]
     },
     "4": {
-      "text": "Dia gembira sekali! Petang tadi ketara lebih senyap, jadi saya rasa pembawa anjing itu benar-benar membawa perubahan. Terima kasih kerana bertindak begitu pantas.",
+      "text": "Seronok betul dia! Petang tadi senyap saja, sampai saya pula rasa lain. Pandai puan cari orang.",
       "features": [
-        "natural_idiom",
-        "explains_effect",
-        "specific_praise",
-        "affixed_verbs"
+        "light_touch",
+        "specific_praise"
       ]
     }
   },
@@ -859,12 +827,10 @@
       ]
     },
     "4": {
-      "text": "Selamat pagi! Saya ingin bertanya sama ada tempat BBQ masih kosong pada Sabtu petang ini. Saya bercadang menempahnya untuk majlis hari jadi yang kecil.",
+      "text": "Selamat pagi. Sabtu ni, petang, tempat BBQ kosong tak? Nak buat hari jadi kecil-kecilan.",
       "features": [
-        "polite_opener",
-        "indirect_request",
-        "purpose_clause",
-        "affixed_verbs"
+        "says_less",
+        "natural_idiom"
       ]
     }
   },
@@ -894,12 +860,10 @@
       ]
     },
     "4": {
-      "text": "Kami sekitar 15 orang, dari pukul 6 petang hingga selewat-lewatnya pukul 10, jadi kami akan selesai sebelum waktu senyap.",
+      "text": "Dalam 15 orang, pukul 6 sampai 10. Sebelum waktu senyap kami dah kemas.",
       "features": [
-        "hedge",
-        "natural_idiom",
-        "considers_others",
-        "affixed_verbs"
+        "fits_moment",
+        "considers_others"
       ]
     }
   },
@@ -929,13 +893,10 @@
       ]
     },
     "4": {
-      "text": "Selamat pagi! Saya datang untuk menuntut deposit RM100. Kami telah mengemas kawasan BBQ sebelum pukul 10, dan saya ada mengambil beberapa gambar sebagai bukti.",
+      "text": "Selamat pagi. Nak ambil balik deposit RM100. Tempat BBQ semalam dah kami kemas, gambar pun ada kalau nak tengok.",
       "features": [
-        "polite_opener",
-        "precise_detail",
         "shows_proof",
-        "natural_idiom",
-        "affixed_verbs"
+        "right_weight"
       ]
     }
   },
@@ -965,13 +926,10 @@
       ]
     },
     "4": {
-      "text": "Hai, saya menerima notifikasi bahawa ada barang ditinggalkan untuk saya di sini. Bolehkah saya mengambilnya?",
+      "text": "Bang, ada notifikasi masuk tadi. Barang saya dah sampai, ya?",
       "features": [
-        "polite_opener",
-        "explains_why",
-        "softer_modal",
-        "phrasal_verb",
-        "affixed_verbs"
+        "implied_request",
+        "says_less"
       ]
     }
   },
@@ -998,12 +956,10 @@
       ]
     },
     "4": {
-      "text": "Sepatutnya atas nama Unit B-12-3; iaitu Blok B, tingkat dua belas, unit tiga.",
+      "text": "B-12-3, bang. Nama Kenji.",
       "features": [
-        "hedge",
-        "precise_detail",
-        "adds_detail",
-        "affixed_verbs"
+        "says_less",
+        "fits_moment"
       ]
     }
   },
@@ -1033,13 +989,10 @@
       ]
     },
     "4": {
-      "text": "Maaf, sekadar memastikan: rasanya sepatutnya ada dua, kotak besar dan satu lagi yang lebih kecil?",
+      "text": "Eh, bang, patut ada satu lagi. Kotak kecil. Ada terselit di mana-mana tak?",
       "features": [
-        "apology_opener",
-        "check_opener",
-        "hedge",
-        "precise_detail",
-        "affixed_verbs"
+        "face_saving",
+        "natural_idiom"
       ]
     }
   },
@@ -1069,13 +1022,10 @@
       ]
     },
     "4": {
-      "text": "Hai, talian internet rumah kami terputus sejak lebih kurang pukul 8 pagi; penghala itu menunjukkan lampu merah yang berkelip-kelip.",
+      "text": "Internet rumah saya mati sejak pukul 8 pagi. Lampu penghala berkelip merah.",
       "features": [
-        "polite_opener",
-        "duration",
-        "precise_detail",
-        "phrasal_verb",
-        "affixed_verbs"
+        "says_less",
+        "precise_detail"
       ]
     }
   },
@@ -1104,13 +1054,10 @@
       ]
     },
     "4": {
-      "text": "Sudah: saya mencabut plag selama seminit penuh dan menghidupkannya semula dua kali, tetapi lampunya masih berkelip merah.",
+      "text": "Dah, dua kali. Cabut plag, tunggu seminit, pasang balik. Masih merah.",
       "features": [
-        "positive_agreement",
-        "precise_detail",
-        "phrasal_verb",
-        "contrast",
-        "affixed_verbs"
+        "says_less",
+        "precise_detail"
       ]
     }
   },
@@ -1139,12 +1086,10 @@
       ]
     },
     "4": {
-      "text": "Ya, sila; esok antara pukul 2 dan 4 sesuai untuk saya. Adakah mungkin juruteknik itu menelefon saya setengah jam lebih awal?",
+      "text": "Dua sampai empat okey, saya ada di rumah. Minta dia telefon setengah jam sebelum, boleh?",
       "features": [
         "positive_agreement",
-        "indirect_request",
-        "time_estimate",
-        "affixed_verbs"
+        "indirect_request"
       ]
     }
   }

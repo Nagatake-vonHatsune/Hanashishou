@@ -10,7 +10,7 @@ VAR rel_staff = 0
 * {band <= 2} [はい。データがたくさんほしいです。予算は3,000円です。 #tone: neutral #lvl: 1 #ladder: state_needs #speak]
 * {band <= 3} [はい。電車で動画をよく見るので、データが多いプランがいいんですが。予算は3,000円くらいです。 #tone: warm #lvl: 2 #ladder: state_needs #speak]
 * {band >= 3} [はい。通勤中に動画をよく見るので、データ量を重視したいです。できれば月3,000円以内で。 #tone: warm #lvl: 3 #ladder: state_needs #speak #vocab: 通勤]
-* {band == 4} [はい、データ容量の多いプランを探しておりまして。通勤中に動画を見ることが多いので。予算は月3,000円以内で考えております。 #tone: warm #lvl: 4 #ladder: state_needs #speak]
+* {band == 4} [通勤で動画ばかり見るので、とにかくデータ多めで。月3,000円以内だとありがたいです。 #tone: warm #lvl: 4 #ladder: state_needs #speak]
 * [安いの。 #tone: blunt #lvl: 1]
   ショップ店員：安い…通話とデータ、どちらを重視されますか。 #explain: say_your_needs
 -
@@ -48,7 +48,7 @@ VAR rel_staff = 0
 * {band <= 2} [データが使えません。でも、20GB残っています。見てください。 #tone: neutral #lvl: 1 #ladder: report_data #speak]
 * {band <= 3} [今朝からデータが使えないんですが、まだ20GB残っているんです。これがスクリーンショットです。 #tone: warm #lvl: 2 #ladder: report_data #speak #vocab: スクリーンショット]
 * {band >= 3} [今朝からデータ通信ができなくなってしまって。アプリでは20GB残っているのに、です。スクショを撮ってきたので、確認していただけますか。 #tone: warm #lvl: 3 #ladder: report_data #speak]
-* {band == 4} [今朝から急にデータ通信が使えなくなりまして。アプリ上ではまだ20GB残っております。こちらが画面のスクリーンショットですので、お調べいただけますでしょうか。 #tone: warm #lvl: 4 #ladder: report_data #speak]
+* {band == 4} [今朝から急にネットが使えないんです。残りは20GBもあるのに。これ、画面です。 #tone: warm #lvl: 4 #ladder: report_data #speak]
 * [このプラン、壊れてます。 #tone: blunt #lvl: 1]
   ショップ店員：壊れている…と言いますと？画面を見せていただけますか。 #explain: problem_with_proof
 -

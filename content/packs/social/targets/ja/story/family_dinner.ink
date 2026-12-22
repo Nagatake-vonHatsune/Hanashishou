@@ -77,7 +77,7 @@ VAR rel_family = 0
   ~ rel_family += 1
 * {band >= 3} [交代でやるのはどうですか。彩花が最初で、部長が最後の大きいフィナーレです。 #tone: warm #lvl: 3 #ladder: take_turns #speak #vocab: 交代]
   ~ rel_family += 1
-* {band == 4} [交代でつけるのはいかがでしょうか。専門家の彩花がオープニングを飾り、部長にはフィナーレをお願いする。結局、それがいちばん大事な一本ですから。 #tone: warm #lvl: 4 #ladder: take_turns #speak #vocab: 交代]
+* {band == 4} [じゃあ、交代で。最初は専門の彩花。最後の一本は、やっぱり部長に締めてもらわないと。 #tone: warm #lvl: 4 #ladder: take_turns #speak #vocab: 交代]
   ~ rel_family += 1
 -
 彩花が、にやっと笑って最初の一本に火をつけました。最後は、「花火は予定にない」と言っていた高橋部長が、自分でそっと最後の一本に火をつけました。

@@ -14,7 +14,7 @@ Hanashishouへようこそ！この短い練習で、使い方をひととおり
 * {band <= 2} [こんにちは。はじめまして。 #tone: neutral #lvl: 1 #ladder: tut_greet #speak #vocab: はじめまして]
 * {band <= 3} [こんにちは！はじめまして。今日から始めました。 #tone: warm #lvl: 2 #ladder: tut_greet #speak #vocab: はじめまして]
 * {band >= 3} [はじめまして！Hanashishouを使い始めたばかりです。よろしくお願いします。 #tone: warm #lvl: 3 #ladder: tut_greet #speak]
-* {band == 4} [はじめまして。使い始めたばかりですので、ご案内を楽しみにしております。どうぞよろしくお願いいたします。 #tone: warm #lvl: 4 #ladder: tut_greet #speak #vocab: 楽しみ]
+* {band == 4} [はじめまして。今日が初日なので、お手やわらかにお願いします！ #tone: warm #lvl: 4 #ladder: tut_greet #speak #vocab: 楽しみ]
 * [あ、どうも。 #tone: blunt #lvl: 1]
   師匠：ふむ。短くて、少し冷たいですね。トーンの表示を見てみましょう！ #explain: tut_tone
 -
@@ -39,7 +39,7 @@ Hanashishouへようこそ！この短い練習で、使い方をひととおり
   -> asked
 + {band >= 2} [教えることの、どんなところが好きですか。 #tone: warm #lvl: 3 #ladder: tut_ask_back #speak]
   -> asked
-+ {band >= 3} [差し支えなければ、教えることのどんなところに魅力を感じていらっしゃるか、伺ってもよろしいですか。 #tone: warm #lvl: 4 #ladder: tut_ask_back #speak #vocab: 差し支えなければ]
++ {band >= 3} [師匠は、どうして教える仕事を選んだんですか。何かきっかけが？ #tone: warm #lvl: 4 #ladder: tut_ask_back #speak #vocab: 差し支えなければ]
   -> asked
 
 = asked
@@ -70,7 +70,7 @@ Hanashishouへようこそ！この短い練習で、使い方をひととおり
 * {band <= 2} [ありがとうございました。よくわかりました。 #tone: warm #lvl: 1 #ladder: tut_thanks #speak]
 * {band <= 3} [ありがとうございました！とても役に立ちました。 #tone: warm #lvl: 2 #ladder: tut_thanks #speak]
 * {band >= 3} [ありがとうございます。とてもわかりやすくて、本番のシーンをやる準備ができました。 #tone: warm #lvl: 3 #ladder: tut_thanks #speak #vocab: 準備]
-* {band == 4} [わかりやすいご案内を、ありがとうございました。おかげさまで、実際のシーンに挑戦する準備が整いました。 #tone: warm #lvl: 4 #ladder: tut_thanks #speak #vocab: 準備]
+* {band == 4} [ちょうど知りたかったことです。ありがとうございます。じゃあ、まず何から始めましょうか。 #tone: warm #lvl: 4 #ladder: tut_thanks #speak]
 -
 師匠：最後にもう一つ。次の画面で、レベルチェックをやってみてください。10分ぐらいです。あなたに合ったレベルを教えます。 #explain: tut_levelcheck
 師匠：準備はできましたね。さあ、練習に行きましょう。間違いは、上達のもとですよ。

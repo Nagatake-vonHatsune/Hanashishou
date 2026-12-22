@@ -224,10 +224,10 @@
       ]
     },
     "4": {
-      "text": "Yes, please: the same style in blue, in a medium. Would it be OK if I tried it on first, just to be sure?",
+      "text": "Yes, the blue in a medium, please. I'll just try it on first, if that's OK.",
       "features": [
-        "indirect_request",
-        "gives_reason"
+        "says_less",
+        "right_weight"
       ]
     }
   },
@@ -279,10 +279,10 @@
       ]
     },
     "4": {
-      "text": "Air, please. Two months is a bit long: some of the snacks would expire by then.",
+      "text": "Air, please. The snacks wouldn't survive two months.",
       "features": [
-        "hedge",
-        "gives_reason"
+        "says_less",
+        "light_touch"
       ]
     }
   },
@@ -367,10 +367,10 @@
       ]
     },
     "4": {
-      "text": "If possible, I'd rather unblock it than get a new card. I still have it, and I've checked the PIN.",
+      "text": "Unblocking it is fine, thanks. I think I know what happened: I used my old PIN.",
       "features": [
-        "conditional_softener",
-        "offers_options"
+        "takes_blame",
+        "next_step"
       ]
     }
   },
@@ -396,10 +396,10 @@
       ]
     },
     "4": {
-      "text": "I'm afraid I never share my PIN or one-time codes over the phone. I'll contact the bank directly, on the number printed on my card.",
+      "text": "I don't give out codes on the phone. I'll ring the bank myself. Goodbye.",
       "features": [
-        "softened_refusal",
-        "precise_detail"
+        "says_less",
+        "fits_moment"
       ]
     }
   },
@@ -424,10 +424,10 @@
       ]
     },
     "4": {
-      "text": "Good evening. Yes, I've got a reservation under Tanaka for two nights. I booked online last week.",
+      "text": "Good evening. Yes, Tanaka, two nights.",
       "features": [
-        "polite_opener",
-        "adds_detail"
+        "says_less",
+        "fits_moment"
       ]
     }
   },
@@ -542,11 +542,10 @@
       ]
     },
     "4": {
-      "text": "Sorry, hold that thought! It's the blue tower just past the petrol station, so if you could keep left, that would be perfect.",
+      "text": "Sorry, hold that thought! Next left, just after the petrol station.",
       "features": [
-        "natural_idiom",
-        "precise_landmark",
-        "conditional_softener"
+        "fits_moment",
+        "says_less"
       ]
     }
   },
@@ -754,11 +753,10 @@
       ]
     },
     "4": {
-      "text": "What a relief, thank you so much for calling! Would it be all right if I came by after work to collect it?",
+      "text": "Oh, what a relief, thank you! I can be there by six. Will someone still be in?",
       "features": [
-        "appreciation_verb",
-        "phrasal_verb",
-        "indirect_request"
+        "implied_request",
+        "right_weight"
       ]
     }
   },
@@ -851,11 +849,10 @@
       ]
     },
     "4": {
-      "text": "Sorry to be a pain, but this has crushed peanuts sprinkled on top, and I did mention my allergy when I ordered.",
+      "text": "Sorry, I can't touch this: it's got peanuts on it, and I'm allergic. Could they make a fresh one, in a clean pan?",
       "features": [
-        "natural_idiom",
         "precise_detail",
-        "reason_phrase"
+        "indirect_request"
       ]
     }
   },
@@ -915,11 +912,10 @@
       ]
     },
     "4": {
-      "text": "Fair enough, I wouldn't expect one. Would it be possible to transfer my ticket to the next departure instead, even with a fee?",
+      "text": "Fair enough, I wouldn't expect one. Could you put me on the next departure? I'm happy to pay a change fee.",
       "features": [
-        "natural_idiom",
-        "offers_alternative",
-        "conditional_offer"
+        "positive_agreement",
+        "offers_own_action"
       ]
     }
   },
@@ -974,10 +970,10 @@
       ]
     },
     "4": {
-      "text": "Hi there! I've had my eye on this bag. What are you asking for it?",
+      "text": "Hi! Nice bag, this one. What are you asking for it?",
       "features": [
-        "natural_idiom",
-        "precise_noun"
+        "implied_request",
+        "says_less"
       ]
     }
   },
@@ -1099,11 +1095,10 @@
       ]
     },
     "4": {
-      "text": "It's around 4 kilos, so moving the 3 kilos of books puts both bags exactly at the limit. Would that be acceptable?",
+      "text": "About 4. Move three kilos of books across, and both bags are on the limit. OK?",
       "features": [
-        "precise_detail",
-        "condition_clause",
-        "softer_modal"
+        "fits_moment",
+        "says_less"
       ]
     }
   },
@@ -1132,12 +1127,10 @@
       ]
     },
     "4": {
-      "text": "Sorry to trouble you: my flight was due to board at Gate 12, but there's been a gate change. Would you happen to know where it's moved to?",
+      "text": "Excuse me, Gate 12's been changed. Do you know where it's gone?",
       "features": [
-        "apology_opener",
-        "adds_detail",
-        "indirect_request",
-        "softer_modal"
+        "fits_moment",
+        "says_less"
       ]
     }
   },
@@ -1199,12 +1192,10 @@
       ]
     },
     "4": {
-      "text": "That's fine, I don't mind waiting. Would you mind double-checking it comes without chilli? I really can't handle spicy food.",
+      "text": "I'll wait, no rush. Just double-check there's no chilli this time, please, or I'll be in tears.",
       "features": [
-        "reassurance",
-        "indirect_request",
-        "gives_reason",
-        "intensifier"
+        "light_touch",
+        "says_less"
       ]
     }
   },
@@ -1296,11 +1287,10 @@
       ]
     },
     "4": {
-      "text": "So I keep going straight and take a left at the bank. Have I got that right?",
+      "text": "Straight, then left at the bank. And I'll see it from there?",
       "features": [
-        "check_opener",
-        "phrasal_verb",
-        "checks_guess"
+        "says_less",
+        "next_step"
       ]
     }
   },
@@ -1359,12 +1349,10 @@
       ]
     },
     "4": {
-      "text": "They're just a touch too tight, unfortunately. Would you mind checking whether you have them in a 42?",
+      "text": "Nearly! They pinch a bit at the toe. Have you got a 42?",
       "features": [
-        "face_saving",
-        "hedge",
-        "softer_modal",
-        "indirect_request"
+        "right_weight",
+        "precise_detail"
       ]
     }
   },

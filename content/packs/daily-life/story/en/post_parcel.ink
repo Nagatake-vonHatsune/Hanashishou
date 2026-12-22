@@ -44,7 +44,7 @@ Clerk: Air or surface? Air is about one week, RM98. Surface is about two months,
   -> form
 + {band >= 2} [I'll go with air, please. The snacks might expire if it takes two months. #tone: warm #lvl: 3 #ladder: choose_speed #speak #vocab: expire]
   -> form
-+ {band >= 3} [Air, please. Two months is a bit long: some of the snacks would expire by then. #tone: warm #lvl: 4 #ladder: choose_speed #speak #vocab: expire]
++ {band >= 3} [Air, please. The snacks wouldn't survive two months. #tone: warm #lvl: 4 #ladder: choose_speed #speak]
   -> form
 
 = form

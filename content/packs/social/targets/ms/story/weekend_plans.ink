@@ -12,7 +12,7 @@ Anda memang nak pergi, tapi pagi Ahad anda ada panggilan video dengan keluarga d
   ~ rel_aisyah += 1
 * {band >= 3} [Saya memang nak ikut, tetapi pagi Ahad saya ada panggilan dengan keluarga. Hari Sabtu boleh tak untuk awak? #tone: warm #lvl: 3 #ladder: counter_offer #speak]
   ~ rel_aisyah += 1
-* {band == 4} [Seronoknya! Malangnya, pagi Ahad saya ada panggilan video dengan keluarga. Ada kemungkinan tak kita pergi hari Sabtu? Saya lapang sepanjang hari. #tone: warm #lvl: 4 #ladder: counter_offer #speak #vocab: ada kemungkinan]
+* {band == 4} [Nak sangat! Tapi pagi Ahad waktu saya telefon keluarga. Sabtu, jadi tak? #tone: warm #lvl: 4 #ladder: counter_offer #speak #vocab: ada kemungkinan]
   ~ rel_aisyah += 1
 * [Tak boleh. Ahad tak sesuai. #tone: blunt #lvl: 1]
   ~ rel_aisyah -= 1
@@ -37,7 +37,7 @@ Anda memang nak pergi, tapi pagi Ahad anda ada panggilan video dengan keluarga d
   -> agreed
 + {band >= 2} [Apa kata pukul 7.30 pagi? Kita boleh habis sebelum terlalu panas, dan sarapan selepas itu. #tone: warm #lvl: 3 #ladder: suggest_time #speak]
   -> agreed
-+ {band >= 3} [Bagaimana kalau pukul 7.30 pagi? Dengan cara itu kita dapat mengelak cuaca panas, dan boleh bersarapan berdekatan selepas mendaki. #tone: warm #lvl: 4 #ladder: suggest_time #speak]
++ {band >= 3} [7.30 pagi? Turun nanti baru panas, terus cari sarapan. #tone: warm #lvl: 4 #ladder: suggest_time #speak]
   -> agreed
 
 = agreed
@@ -68,7 +68,7 @@ Pukul berapa anda janji nak jumpa? #recall: plan
   ~ rel_aisyah += 1
 * {band >= 3} [Maaf sangat, saya tersangkut dalam kesesakan. Saya sampai dalam kira-kira 10 minit. Mulalah dulu tanpa saya! #tone: warm #lvl: 3 #ladder: sorry_late #speak #vocab: tersangkut]
   ~ rel_aisyah += 1
-* {band == 4} [Maaf sangat, saya tersangkut dalam kesesakan di lebuh raya. Saya sepatutnya sampai sekitar pukul 7.40. Kalau semua sudah bersedia, jangan tunggu saya; saya akan menyusul. #tone: warm #lvl: 4 #ladder: sorry_late #speak #vocab: menyusul]
+* {band == 4} [Maaf! Sangkut di lebuh raya, 7.40 baru sampai. Naik dulu, nanti saya kejar! #tone: warm #lvl: 4 #ladder: sorry_late #speak #vocab: menyusul]
   ~ rel_aisyah += 1
 * [Datang. #tone: blunt #lvl: 1]
   ~ rel_aisyah -= 1

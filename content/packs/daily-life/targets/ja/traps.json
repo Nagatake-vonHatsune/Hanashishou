@@ -1,0 +1,190 @@
+{
+  "tell_location": [
+    {"text": "南口があります。銀行の前です。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "For people, use います: 南口にいます. あります is for things.", "ms": "Untuk orang, guna います: 南口にいます. あります untuk benda."}},
+    {"text": "南口ですよ。さっきから銀行の前にずっと立ってるんですけど、見えませんか。", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "けど and 見えませんか sound impatient, and it was you who chose the wrong exit. Say so, then give the landmark.", "ms": "けど dan 見えませんか berbunyi tidak sabar, sedangkan anda yang salah pintu. Akui dahulu, kemudian beri tanda tempat."}}
+  ],
+  "meeting_point": [
+    {"text": "北口で行きます。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "The place you go to takes に or へ: 北口に行きます.", "ms": "Tempat yang dituju menggunakan に atau へ: 北口に行きます."}},
+    {"text": "じゃあ、もういいです。わたしが北口まで行きますよ、行けばいいんでしょう。", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "もういいです and 行けばいいんでしょう agree in words and slam the door in tone. わかりました is enough.", "ms": "もういいです dan 行けばいいんでしょう setuju dengan kata-kata tetapi marah dengan nada. わかりました sudah cukup."}}
+  ],
+  "apologise_thank": [
+    {"text": "すみません。いただきます。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "いただきます is said before eating. To thank him, say ありがとうございます.", "ms": "いただきます disebut sebelum makan. Untuk berterima kasih, sebut ありがとうございます."}},
+    {"text": "待たせてごめんね。ご苦労さま。いやあ、けっこう歩いたよ。", "bands": [3, 4], "tone": "neutral", "kind": "register", "why": {"en": "ご苦労さま and ごめんね talk down to him, as a boss to staff. A customer still says お待たせしました and thanks him.", "ms": "ご苦労さま dan ごめんね bercakap seperti bos kepada pekerja. Pelanggan pun menyebut お待たせしました dan berterima kasih."}}
+  ],
+  "order_food": [
+    {"text": "醤油ラーメンと餃子が、ください。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "What you want takes を, or nothing: 醤油ラーメンと餃子、ください.", "ms": "Benda yang diminta menggunakan を, atau tiada partikel: 醤油ラーメンと餃子、ください."}},
+    {"text": "醤油ラーメンを一つと、餃子を一つ、頂戴できますでしょうか。麺はかためで結構でございます。", "bands": [3, 4], "tone": "formal", "kind": "register", "why": {"en": "Polite enough for a hotel lounge. In a ramen shop, it's strange from a customer. お願いします is the right height.", "ms": "Cukup sopan untuk lounge hotel. Di kedai ramen, ia pelik daripada pelanggan. お願いします paling sesuai."}}
+  ],
+  "fix_order": [
+    {"text": "これ、違うです。醤油ラーメンを頼みました。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "違う is a verb: say これ、違います.", "ms": "違う ialah kata kerja: sebut これ、違います."}},
+    {"text": "さっき、醤油って言いましたよね。これ、どう見ても味噌じゃないですか。", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "よね and どう見ても corner him in front of the counter. Offer him a way out: ほかのお客さんのかも.", "ms": "よね dan どう見ても memalukan dia di depan kaunter. Beri dia jalan keluar: ほかのお客さんのかも."}}
+  ],
+  "explain_return": [
+    {"text": "このシャツ、小さいでした。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "The past of 小さい is 小さかったです.", "ms": "Bentuk lampau 小さい ialah 小さかったです."}},
+    {"text": "昨日こちらで、サイズの合わないシャツを買わされたんですが。", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "買わされた says they made you buy it. You chose the size. 小さくて… is the whole story.", "ms": "買わされた bermaksud anda dipaksa membeli. Anda yang pilih saiznya. 小さくて… sudah cukup."}}
+  ],
+  "choose_exchange": [
+    {"text": "じゃあ、Sサイズをお願いします。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "S is smaller. You need a bigger one: Mサイズ.", "ms": "S lebih kecil. Anda perlukan yang lebih besar: Mサイズ."}},
+    {"text": "はあ、返金はできないんですか。…まあ、そういう決まりなら仕方ないですね。じゃあ、Mで。", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "はあ, まあ and 仕方ない sigh at someone who can't change the rule. 交換で大丈夫です costs you nothing.", "ms": "はあ, まあ dan 仕方ない mengeluh kepada orang yang tidak boleh mengubah peraturan. 交換で大丈夫です lebih elok."}}
+  ],
+  "buy_again": [
+    {"text": "はい。青いのMをください。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "With a noun, use 青の or 青い, not both: 青のMをください.", "ms": "Guna 青の atau 青い, bukan kedua-duanya: 青のMをください."}},
+    {"text": "はい、Mで。昨日のもMって書いてあったら、また来ることになりますけど。", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "You bought the wrong size yourself, and this warns the shop. また失敗したくない puts the joke on you.", "ms": "Anda sendiri yang salah saiz, tetapi ini memberi amaran kepada kedai. また失敗したくない bergurau tentang diri sendiri."}}
+  ],
+  "send_parcel": [
+    {"text": "マレーシアからお願いします。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "から is \"from\". You're sending it to Malaysia: マレーシアまで.", "ms": "から ialah \"dari\". Anda menghantarnya ke Malaysia: マレーシアまで."}},
+    {"text": "マレーシアの母になんです。日本のお菓子が大好きで、去年来たときも、スーツケースの半分がお菓子で…。", "bands": [3, 4], "tone": "warm", "kind": "timing", "why": {"en": "A sweet story with a queue behind you. He asked where to and what's in it.", "ms": "Cerita yang manis, tetapi ada barisan di belakang. Dia tanya ke mana dan apa isinya."}}
+  ],
+  "choose_speed": [
+    {"text": "船便でお願いします。速いですから。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "船便 (sea mail) takes two months. The fast one is 航空便.", "ms": "船便 (pos laut) ambil dua bulan. Yang cepat ialah 航空便."}},
+    {"text": "船便って2か月ですよね。それ、使う人いるんですか。航空便で。", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "You've made fun of a service he sells all day. Choose, and let the snacks be the reason.", "ms": "Anda mempersendakan perkhidmatan yang dia jual setiap hari. Pilih saja, dan jadikan makanan itu alasannya."}}
+  ],
+  "follow_up": [
+    {"text": "小包がもう届きません。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "もう届きません means it will never arrive. For \"not yet\", say まだ届きません.", "ms": "もう届きません bermaksud takkan sampai lagi. Untuk \"belum\", sebut まだ届きません."}},
+    {"text": "荷物が届かないんですけど。10日ですよ、10日。そちらの管理はどうなっているんですか。", "bands": [3, 4], "tone": "neutral", "kind": "stance", "why": {"en": "どうなっているんですか is what you say after they fail to help. On the first call, give the date and the number.", "ms": "どうなっているんですか disebut selepas mereka gagal membantu. Pada panggilan pertama, beri tarikh dan nombor."}}
+  ],
+  "report_card": [
+    {"text": "カードを使えないです、ました。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "Say カードが使えません, or 使えませんでした for the past.", "ms": "Sebut カードが使えません, atau 使えませんでした untuk lampau."}},
+    {"text": "勝手にカードを止めましたよね？レジで恥をかいたんですけど、どうしてくれるんですか。", "bands": [3, 4], "tone": "neutral", "kind": "stance", "why": {"en": "You don't know yet that they stopped it. どうしてくれるんですか demands payment; say what happened and ask.", "ms": "Anda belum tahu sama ada mereka yang menyekatnya. どうしてくれるんですか menuntut ganti rugi; cerita dahulu dan tanya."}}
+  ],
+  "choose_fix": [
+    {"text": "カードをロックしてください。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "It's already locked! Ask them to open it: ロックを解除してください.", "ms": "Kad itu sudah dikunci! Minta buka: ロックを解除してください."}},
+    {"text": "えーと、どちらでも。そちらでやりやすいほうで大丈夫です。", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "どちらでも is thoughtful at dinner. Here only you know which you need, and she'll have to ask again.", "ms": "どちらでも baik ketika memilih makanan. Di sini hanya anda yang tahu, dan dia perlu tanya lagi."}}
+  ],
+  "refuse_scam": [
+    {"text": "はい。暗証番号は…ちょっと待ってください。", "bands": [1, 2], "tone": "warm", "kind": "meaning", "why": {"en": "Never! A bank doesn't ask for it. Say いいえ and hang up.", "ms": "Jangan sekali-kali! Bank tidak memintanya. Sebut いいえ dan letak telefon."}},
+    {"text": "すみません、疑っているわけではないんですが、今ちょっと手が離せなくて。またかけ直していただけますか。", "bands": [3, 4], "tone": "warm", "kind": "overdone", "why": {"en": "You're saving a thief's face and inviting him to call again. This is the one time to be blunt.", "ms": "Anda menjaga air muka pencuri dan menjemputnya menelefon lagi. Inilah masanya untuk berterus terang."}}
+  ],
+  "check_in": [
+    {"text": "はい。リーさんです。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "Don't put さん on your own name: リーです.", "ms": "Jangan letak さん pada nama sendiri: リーです."}},
+    {"text": "こんばんは。いやあ、疲れました。新幹線が2時間も遅れて。あ、お水ってどこかで買えますか。", "bands": [3, 4], "tone": "warm", "kind": "timing", "why": {"en": "She'd love to help, but she doesn't know who you are yet. Name first; the water comes with the key.", "ms": "Dia mahu membantu, tetapi belum tahu siapa anda. Nama dahulu; kemudian tanya tentang air."}}
+  ],
+  "ask_room": [
+    {"text": "静か部屋がいいです。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "静か needs な before a noun: 静かな部屋.", "ms": "静か perlu な sebelum kata nama: 静かな部屋."}},
+    {"text": "エレベーターの隣ですか。これ、ちゃんと予約を確認してから部屋を決めてるんですよね？", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "You want a favour, and this doubts her work first. 眠りが浅くて gets you moved much faster.", "ms": "Anda mahu bantuan, tetapi mempersoalkan kerjanya dahulu. 眠りが浅くて lebih cepat berkesan."}}
+  ],
+  "late_checkout": [
+    {"text": "13時にチェックインしてもいいですか。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "チェックイン is arriving. You're leaving: チェックアウト.", "ms": "チェックイン ialah mendaftar masuk. Anda keluar: チェックアウト."}},
+    {"text": "812のリーです。明日は13時に出ますので。よろしくお願いします。", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "ので。よろしくお願いします announces it as decided. A late check-out is a favour; let them give it.", "ms": "ので。よろしくお願いします memaklumkan, bukan meminta. Daftar keluar lewat ialah ihsan; biar mereka memberinya."}}
+  ],
+  "where_from": [
+    {"text": "マレーシアに来ました。今、東京に住んでいます。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "Where you're from takes から: マレーシアから来ました. に来ました means you came to Malaysia.", "ms": "Tempat asal menggunakan から: マレーシアから来ました. に来ました bermaksud anda datang ke Malaysia."}},
+    {"text": "マレーシアです。日本人って、みんな最初にそれを聞きますよね。もう慣れましたけど。", "bands": [3, 4], "tone": "warm", "kind": "face", "why": {"en": "みんな聞きますよね and もう慣れました tell him his question is tiresome. He's only being friendly; give him something to talk about.", "ms": "\"Semua orang tanya itu\" memberitahu dia soalannya membosankan. Dia cuma ramah; beri dia bahan untuk berbual."}}
+  ],
+  "direct_turn": [
+    {"text": "すみません、ガソリンスタンドの先です。そこで右に曲がってください。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "The office is on the left: 左に曲がってください. 右 is right.", "ms": "Pejabat di sebelah kiri: 左に曲がってください. 右 ialah kanan."}},
+    {"text": "へえ、クアラルンプールですか！どちらの大学に？あそこは本当に毎日暑いですよね。あ、あれ、今の角…。", "bands": [3, 4], "tone": "warm", "kind": "timing", "why": {"en": "You're a good listener, and you've missed the turning. In a car the direction comes first; the chat can wait.", "ms": "Anda pendengar yang baik, tetapi simpang sudah terlepas. Dalam kereta, arah dahulu; berbual kemudian."}}
+  ],
+  "end_ride": [
+    {"text": "ありがとうございました！マレーシア旅行、楽しいでください！", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "The verb is 楽しむ: 楽しんでください.", "ms": "Kata kerjanya 楽しむ: 楽しんでください."}},
+    {"text": "ありがとうございました。途中ちょっとひやっとしましたけど、お話はとても楽しかったです。", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "Meant as a joke, but it leaves him with a complaint about his driving. End on the good part only.", "ms": "Niatnya bergurau, tetapi dia ditinggalkan dengan rungutan tentang pemanduannya. Tamatkan dengan yang baik sahaja."}}
+  ],
+  "state_needs": [
+    {"text": "はい。データをたくさんほしいです。予算は3,000円です。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "ほしい takes が: データがたくさんほしいです.", "ms": "ほしい menggunakan が: データがたくさんほしいです."}},
+    {"text": "うーん、あまりよくわからないので、おすすめでお願いします。何でもいいです。", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "何でもいい to a salesman is the 7,000 yen plan. You do have a limit; say it first.", "ms": "何でもいい kepada jurujual ialah pelan 7,000 yen. Anda ada had; sebut dahulu."}}
+  ],
+  "decline_upsell": [
+    {"text": "はい、けっこうです。7,000円は高いです。3,000円までのプランはありますか。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "はい with けっこうです can sound like yes! Say いいえ、けっこうです.", "ms": "はい dengan けっこうです boleh kedengaran seperti ya! Sebut いいえ、けっこうです."}},
+    {"text": "へえ、イヤホンもつくんですか。いいですね。じゃあ、ちょっと検討させてください。", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "検討します is a soft no in business. A salesman hears an open door. If it's double your budget, say so kindly.", "ms": "検討します ialah penolakan lembut dalam perniagaan. Jurujual mendengar peluang. Jika melebihi bajet, katakan dengan baik."}}
+  ],
+  "report_data": [
+    {"text": "データが使えません。でも、20GB残ります。見てください。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "It's the state now: 残っています.", "ms": "Ini keadaan sekarang: 残っています."}},
+    {"text": "この前、大丈夫だって言いましたよね。なのに、全然つながらないじゃないですか。", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "You've made it his personal lie before showing the problem. The screenshot is stronger than よね and じゃないですか.", "ms": "Anda menuduh dia berbohong sebelum menunjukkan masalahnya. Tangkapan layar lebih kuat daripada よね."}}
+  ],
+  "report_lost": [
+    {"text": "今朝、電車で財布を買いました。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "You left it, you didn't buy it: 電車に財布を忘れました.", "ms": "Anda tertinggal dompet, bukan membelinya: 電車に財布を忘れました."}},
+    {"text": "今朝の8時15分の電車で、財布を盗まれたんです。防犯カメラ、見せてもらえますか。", "bands": [3, 4], "tone": "neutral", "kind": "stance", "why": {"en": "You left it behind; nobody stole it, as far as you know. 盗まれた turns a lost item into a police matter.", "ms": "Anda tertinggal dompet; setakat ini tiada siapa mencurinya. 盗まれた menjadikannya kes polis."}}
+  ],
+  "describe_wallet": [
+    {"text": "茶色いです。マイナンバーカードと猫の写真に入っています。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "The things that are inside take が: 猫の写真が入っています.", "ms": "Benda yang ada di dalam menggunakan が: 猫の写真が入っています."}},
+    {"text": "たぶん茶色だったと思うんですけど、黒に近いかもしれません。まあ、普通の財布です。", "bands": [3, 4], "tone": "neutral", "kind": "stance", "why": {"en": "たぶん and かも are modest for opinions. About your own wallet, they make it sound like someone else's.", "ms": "たぶん dan かも sesuai untuk pendapat. Tentang dompet sendiri, ia kedengaran seperti milik orang lain."}}
+  ],
+  "arrange_pickup": [
+    {"text": "ありがとうございます！いつ行くもいいですか。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "For permission, use the て-form: いつ行ってもいいですか.", "ms": "Untuk kebenaran, guna bentuk て: いつ行ってもいいですか."}},
+    {"text": "よかったです。あの、念のためですが、中身は全部そのままですよね？現金が3万円ほど入っていたんですが。", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "You may worry, but asked first, it suggests the staff took some. Thank them now; look inside when you collect it.", "ms": "Anda mungkin risau, tetapi jika ditanya dahulu, ia membayangkan staf mengambilnya. Ucap terima kasih; semak semasa mengambilnya."}}
+  ],
+  "say_allergy": [
+    {"text": "はい。ピーナッツを食べません。ピーナッツがない料理はどれですか。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "食べません is a choice. If you can't, say 食べられません.", "ms": "食べません ialah pilihan. Jika tidak boleh, sebut 食べられません."}},
+    {"text": "あ、ピーナッツはちょっと…。まあ、少しくらいなら大丈夫だと思うんですけど。", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "ちょっと… is a lovely soft no for a drink. For an allergy, the kitchen hears \"a little is fine\". Say アレルギー.", "ms": "ちょっと… sesuai untuk menolak minuman. Untuk alahan, dapur mendengar \"sikit tak apa\". Sebut アレルギー."}}
+  ],
+  "insist_allergy": [
+    {"text": "そうですか。じゃあ、パッタイをお願いします。", "bands": [1, 2], "tone": "warm", "kind": "meaning", "why": {"en": "You've ordered the peanuts! Even a little is dangerous: 少しでもだめです.", "ms": "Anda sudah memesan kacang! Sikit pun bahaya: 少しでもだめです."}},
+    {"text": "あ、じゃあ、よけて食べます。せっかくおすすめしてくださったので。", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "せっかく shows lovely manners and puts you in hospital. Here you may disappoint him.", "ms": "せっかく menunjukkan budi bahasa, dan menghantar anda ke hospital. Di sini anda boleh menghampakan dia."}}
+  ],
+  "send_back": [
+    {"text": "すみません。これ、ピーナッツがいます。食べられません。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "Things take あります: ピーナッツがあります. います is for people and animals.", "ms": "Benda menggunakan あります: ピーナッツがあります. います untuk orang dan haiwan."}},
+    {"text": "あ、大丈夫です、ピーナッツは自分で取りますから。お忙しいのにすみません、気にしないでください。", "bands": [3, 4], "tone": "warm", "kind": "overdone", "why": {"en": "Kind to the waiter, bad for you: traces stay on the rice. This is the time to ask for a new one.", "ms": "Baik kepada pelayan, buruk untuk anda: sisa kacang masih ada. Inilah masa untuk minta yang baharu."}}
+  ],
+  "explain_missed": [
+    {"text": "すみません。バスを乗りませんでした。10時の仙台行きです。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "乗る takes に, and you couldn't: バスに乗れませんでした.", "ms": "乗る menggunakan に, dan anda tidak sempat: バスに乗れませんでした."}},
+    {"text": "10時のバス、行っちゃったんですけど。2分遅れただけですよ。普通、待ちませんか。", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "You were late, but this makes the bus guilty. 普通 lectures her. Ask what she can do now.", "ms": "Anda yang lambat, tetapi ini menyalahkan bas. 普通 menegur dia. Tanya apa yang boleh dibuat sekarang."}}
+  ],
+  "ask_change": [
+    {"text": "わかりました。お金を返してもらえますか。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "She has just said no refund. Ask for the next bus: 次のバスに乗れますか.", "ms": "Dia baru kata tiada bayaran balik. Minta bas seterusnya: 次のバスに乗れますか."}},
+    {"text": "そうですか…。じゃあ、今日はもう帰れないんですね。困ったな、どうしよう…。", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "You hope she'll feel sorry and offer. She may just bow. Ask for something she can do.", "ms": "Anda berharap dia kasihan dan menawarkan bantuan. Dia mungkin hanya tunduk. Minta sesuatu yang boleh dibuat."}}
+  ],
+  "thank_clerk": [
+    {"text": "C17番ですね。ありがとうございました！", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "It's C7, not C17. You'd miss this one too!", "ms": "C7, bukan C17. Nanti terlepas lagi!"}},
+    {"text": "C7ですね。なんだ、替えられるんじゃないですか。よかった。", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "なんだ and んじゃないですか say she could have told you sooner. She has just helped you; thank her.", "ms": "なんだ dan んじゃないですか bermaksud dia patut beritahu lebih awal. Dia baru membantu; ucap terima kasih."}}
+  ],
+  "ask_price": [
+    {"text": "こんにちは！このバッグ、かわいいでした。いくらですか。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "It's cute now: かわいいですね.", "ms": "Ia comel sekarang: かわいいですね."}},
+    {"text": "うわあ、これ、ずっと探してたんです！もう絶対これがいいです。いくらですか。", "bands": [3, 4], "tone": "warm", "kind": "timing", "why": {"en": "You've told her you'll pay anything. At a flea market, like it a little less until you hear the price.", "ms": "Anda sudah beritahu dia anda sanggup bayar berapa pun. Di pasar lambak, tahan sedikit sebelum dengar harga."}}
+  ],
+  "make_offer": [
+    {"text": "かわいいけど、3,000円はちょっと高いでした。1,800円はどうですか。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "It's expensive now: 高いです.", "ms": "Ia mahal sekarang: 高いです."}},
+    {"text": "3,000円ですか。手作りにしては、ちょっと強気ですね。ユニクロなら1,000円で買えますよ。", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "手作りにしては and 強気 insult the thing she made herself. Talk about your budget, not her work.", "ms": "手作りにしては dan 強気 menghina hasil tangannya. Bercakap tentang bajet anda, bukan kerjanya."}}
+  ],
+  "meet_middle": [
+    {"text": "2,800円はどうですか。今払います。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "She said 2,500. 2,800 is more! The middle is 2,000円.", "ms": "Dia kata 2,500. 2,800 lebih mahal! Tengahnya 2,000円."}},
+    {"text": "2,000円。それ以上は出せません。だめなら、ほかで買いますから。", "bands": [3, 4], "tone": "neutral", "kind": "stance", "why": {"en": "Correct Japanese, and a threat over five hundred yen. Bargaining is a game for two; leave her a way to smile and say yes.", "ms": "Bahasa Jepunnya betul, tetapi ugutan demi lima ratus yen. Tawar-menawar permainan dua orang; beri dia ruang untuk senyum."}}
+  ],
+  "propose_move": [
+    {"text": "6,000円は高いです。少し出すもいいですか。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "For permission, use the て-form: 出してもいいですか.", "ms": "Untuk kebenaran, guna bentuk て: 出してもいいですか."}},
+    {"text": "たった3キロですよ。そこをなんとか、今回だけ、見なかったことにしてもらえませんか。", "bands": [3, 4], "tone": "warm", "kind": "face", "why": {"en": "見なかったことに asks her to break the rule, and she'd have to refuse. Offer to move things instead.", "ms": "見なかったことに meminta dia melanggar peraturan. Tawarkan untuk memindahkan barang."}}
+  ],
+  "check_weight": [
+    {"text": "4キロです。本を4キロ入れます。8キロです。いいですか。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "8 is over the limit of 7. Move 3 kilos.", "ms": "8 melebihi had 7. Pindahkan 3 kilo."}},
+    {"text": "どうでしょう、4キロか5キロか…たぶん大丈夫だと思うんですけど、入れてみましょうか。", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "たぶん is easy-going, but she needs a number to say yes. Give the sum.", "ms": "たぶん kedengaran santai, tetapi dia perlukan angka. Beri kiraannya."}}
+  ],
+  "ask_gate": [
+    {"text": "すみません。12番ゲートの飛行機です。今、どこがですか。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "Ask 今、どこですか.", "ms": "Tanya 今、どこですか."}},
+    {"text": "また変更ですか。さっき12番って言ったばかりですよね。結局どこなんですか。", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "結局どこなんですか blames her for the change. She's the only one who can help you now.", "ms": "結局どこなんですか menyalahkan dia kerana perubahan itu. Hanya dia yang boleh membantu sekarang."}}
+  ],
+  "point_out_mistake": [
+    {"text": "すみません、塩ラーメンに頼みました。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "What you ordered takes を: 塩ラーメンを頼みました.", "ms": "Benda yang dipesan menggunakan を: 塩ラーメンを頼みました."}},
+    {"text": "へえ、ここの塩ラーメンは赤いんですね。", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "Sarcasm with a smile. He may explain the soup, or feel stupid when he understands. Just say what you ordered.", "ms": "Sindiran dengan senyuman. Dia mungkin terangkan supnya, atau rasa bodoh kemudian. Sebut saja pesanan anda."}}
+  ],
+  "pick_fix": [
+    {"text": "待ちます。辛いしないでください。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "Before する, 辛い becomes 辛く: 辛くしないでください.", "ms": "Sebelum する, 辛い menjadi 辛く: 辛くしないでください."}},
+    {"text": "待ちますけど、今度は絶対に間違えないでくださいね。15分ですよね、15分。", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "けど, 今度は and the repeated 15分 scold a man who has already apologised. Choose, and give the one thing that matters.", "ms": "けど, 今度は dan 15分 yang diulang memarahi orang yang sudah minta maaf. Pilih, dan sebut satu perkara penting."}}
+  ],
+  "check_bill": [
+    {"text": "すみません、ラーメンが二人あります。わたしは一つです。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "二人 counts people. For dishes, say 二つ.", "ms": "二人 untuk mengira orang. Untuk hidangan, sebut 二つ."}},
+    {"text": "これ、計算おかしくないですか。食べてないものまで払わないといけないんですか、普通。", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "おかしくないですか and 普通 make it a fight. Point to the line; he'll see it himself.", "ms": "おかしくないですか dan 普通 menjadikannya pergaduhan. Tunjuk barisnya; dia akan nampak sendiri."}}
+  ],
+  "ask_way": [
+    {"text": "すみません。駅はどれですか。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "For a place, ask どこ: 駅はどこですか. どれ chooses one from several things.", "ms": "Untuk tempat, tanya どこ: 駅はどこですか. どれ memilih satu daripada beberapa benda."}},
+    {"text": "突然お声がけいたしまして、誠に申し訳ございません。駅までの道順をご教示いただけますと幸いです。", "bands": [3, 4], "tone": "formal", "kind": "overdone", "why": {"en": "Perfect for an email to a client. At a bus stop, she'll look for a hidden camera. すみません is enough.", "ms": "Sesuai untuk e-mel kepada pelanggan. Di hentian bas, ia sangat pelik. すみません sudah cukup."}}
+  ],
+  "check_way": [
+    {"text": "まっすぐ、銀行の角を右ですね。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "She said left: 左. 右 is right.", "ms": "Dia kata kiri: 左. 右 ialah kanan."}},
+    {"text": "左？本当に左ですか。さっきの人は右って言ってたんですけど…まあ、行ってみます。", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "You're doubting the person who is helping you, and まあ says you don't expect much. Repeat her words and let her say yes.", "ms": "Anda meragui orang yang membantu, dan まあ bermaksud anda tidak berharap sangat. Ulang kata-katanya dan biar dia sahkan."}}
+  ],
+  "thank_stranger": [
+    {"text": "はい！ありがとうございますでした！", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "The past form is ありがとうございました.", "ms": "Bentuk lampaunya ialah ありがとうございました."}},
+    {"text": "はい！思ったより近かったです。バス停からすぐじゃないですか。", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "じゃないですか sounds as if she'd made it difficult. Tell her that her directions worked.", "ms": "じゃないですか kedengaran seolah-olah dia menyusahkannya. Beritahu dia bahawa arahannya tepat."}}
+  ],
+  "ask_size": [
+    {"text": "大きいです。26.5センチはありますか。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "They're too small, not too big: 小さいです.", "ms": "Kasut itu kecil, bukan besar: 小さいです."}},
+    {"text": "ここのサイズ、ちょっとおかしくないですか。いつもは26で入るんですけど。", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "It blames the shop for your foot. ちょっときついですね is a fact she can act on.", "ms": "Ia menyalahkan kedai kerana kaki anda. ちょっときついですね ialah fakta yang boleh dia bantu."}}
+  ],
+  "decide_colour": [
+    {"text": "はい。黒ははいてください。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "はいてください asks her to wear them! Say はいてみます.", "ms": "はいてください menyuruh dia memakainya! Sebut はいてみます."}},
+    {"text": "まあ、黒でいいです。茶色がないなら。", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "黒でいい means \"black will have to do\". 黒がいい, or 黒もいいですね, says you're happy with it.", "ms": "黒でいい bermaksud \"hitam pun bolehlah\". 黒がいい, atau 黒もいいですね, menunjukkan anda suka."}}
+  ],
+  "say_fit": [
+    {"text": "いいです！これがください。ありがとうございます。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "What you're buying takes を: これをください.", "ms": "Benda yang dibeli menggunakan を: これをください."}},
+    {"text": "あ、ちゃんと入りました。最初からこっちを出してもらえればよかったですね。", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "よかったですね scolds her for the wait. She went to the back for you twice; thank her for that.", "ms": "よかったですね memarahi dia kerana lambat. Dia ke belakang dua kali untuk anda; ucap terima kasih."}}
+  ]
+}

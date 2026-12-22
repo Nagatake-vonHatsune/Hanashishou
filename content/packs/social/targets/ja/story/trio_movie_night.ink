@@ -30,7 +30,7 @@ VAR rel_family = 0
   -> chosen
 + {band >= 2} [今日はミュージカルはどうですか。ミウはずっと選んでいなかったので。来週は彩花、その次は部長の番。どう思いますか。 #tone: warm #lvl: 3 #ladder: film_choice #speak]
   -> chosen
-+ {band >= 3} [私はミュージカルに一票です。ミウは久しく選んでいませんし。そのあとは順番で、来週彩花、再来週部長。それでいかがでしょうか。 #tone: warm #lvl: 4 #ladder: film_choice #speak #vocab: 一票]
++ {band >= 3} [ミュージカルに一票。だってミウ、ずっと譲ってくれてたし。来週は彩花、再来週は部長。どう？ #tone: warm #lvl: 4 #ladder: film_choice #speak #vocab: 一票]
   -> chosen
 
 = chosen
@@ -46,7 +46,7 @@ VAR rel_family = 0
 * {band <= 2} [ミュージカルを4枚ください。隣の席がいいです。 #tone: neutral #lvl: 1 #ladder: buy_tickets #speak]
 * {band <= 3} [20時のミュージカルを4枚お願いします。並んで座れますか。 #tone: warm #lvl: 2 #ladder: buy_tickets #speak]
 * {band >= 3} [20時のミュージカルを4枚お願いできますか。できれば4人並びで、真ん中あたりがいいんですが。 #tone: warm #lvl: 3 #ladder: buy_tickets #speak]
-* {band == 4} [20時からのミュージカルを4名分お願いします。可能でしたら4席並びで、中央付近ですと助かります。 #tone: warm #lvl: 4 #ladder: buy_tickets #speak]
+* {band == 4} [20時のミュージカル、4枚。できれば並びで、真ん中あたりを。 #tone: warm #lvl: 4 #ladder: buy_tickets #speak]
 * [4枚。ミュージカル。 #tone: blunt #lvl: 1]
   映画館：…はい。 #explain: one_word_answers
 -
@@ -54,7 +54,7 @@ VAR rel_family = 0
 * {band <= 2} [K列をお願いします。一緒に座りたいです。 #tone: warm #lvl: 1 #ladder: choose_seats #speak]
 * {band <= 3} [K列でいいです。みんなで並んで座りたいので。 #tone: warm #lvl: 2 #ladder: choose_seats #speak]
 * {band >= 3} [K列でお願いします。見やすさより、並んで座れるほうが大事なので。 #tone: warm #lvl: 3 #ladder: choose_seats #speak #vocab: 見やすさ]
-* {band == 4} [では、K列でお願いいたします。私たちにとっては、眺めより一緒に座れることのほうが大切ですので。 #tone: warm #lvl: 4 #ladder: choose_seats #speak]
+* {band == 4} [K列で。端でも、みんな一緒がいいので。 #tone: warm #lvl: 4 #ladder: choose_seats #speak]
 -
 -> row_check
 

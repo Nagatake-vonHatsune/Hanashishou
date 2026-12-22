@@ -11,7 +11,7 @@ VAR rel_inventor = 0
 * {band <= 2} [こんにちは！これはドローンです。小さい荷物を家に届けます。 #tone: warm #lvl: 1 #ladder: explain_gadget #speak]
 * {band <= 3} [こんにちは！小さい荷物を、ベランダまで届けてくれるドローンです。 #tone: warm #lvl: 2 #ladder: explain_gadget #speak]
 * {band >= 3} [こんにちは！小さな荷物用の配達ドローンです。ベランダに直接届けるので、宅配ボックスまで取りに行かなくていいんです。 #tone: warm #lvl: 3 #ladder: explain_gadget #speak #vocab: 宅配ボックス]
-* {band == 4} [こんにちは。ひと言で申しますと、小さな荷物をベランダまで直接お届けする配達ドローンです。宅配ボックスまで下りる手間がなくなります。 #tone: warm #lvl: 4 #ladder: explain_gadget #speak]
+* {band == 4} [配達ドローンです。ベランダに荷物が来るので、もうパジャマで下まで行かなくていいんです。 #tone: warm #lvl: 4 #ladder: explain_gadget #speak]
 * [あの人に聞いて。 #tone: blunt #lvl: 1]
   来場者：あの人…って、テーブルですか。 #explain: explain_simply
 -
@@ -34,7 +34,7 @@ VAR rel_inventor = 0
   -> answered
 + {band >= 2} [ごもっともな心配です。決まったルートで建物の上だけを飛んで、下に人を感知すると空中で止まります。 #tone: warm #lvl: 3 #ladder: answer_safety #speak #vocab: 感知]
   -> answered
-+ {band >= 3} [ごもっともなご懸念です。建物の上空の決まったルートのみを飛行し、センサーが下に人を感知した場合は、その人が離れるまで空中で待機いたします。 #tone: warm #lvl: 4 #ladder: answer_safety #speak #vocab: 感知]
++ {band >= 3} [心配ですよね。飛ぶのは建物の上だけです。もし下に人がいたら、その人が離れるまで空中で待ってます。 #tone: warm #lvl: 4 #ladder: answer_safety #speak]
   -> answered
 
 = answered
@@ -65,7 +65,7 @@ VAR rel_inventor = 0
 * {band <= 2} [はい！創業者の名刺です。来てくれて、ありがとうございます！ #tone: warm #lvl: 1 #ladder: close_politely #speak]
 * {band <= 3} [もちろんです！創業者の名刺をどうぞ。立ち寄っていただいて、ありがとうございます！ #tone: warm #lvl: 2 #ladder: close_politely #speak]
 * {band >= 3} [ぜひ。こちらが創業者の名刺です。開発したのは彼女なので、くわしいことは何でも聞いてください。お立ち寄りありがとうございました！ #tone: warm #lvl: 3 #ladder: close_politely #speak #vocab: 立ち寄る]
-* {band == 4} [もちろんでございます。こちらが創業者の名刺です。開発の中心は彼女ですので、今後のご連絡は彼女にお願いできれば幸いです。本日はお立ち寄りいただき、ありがとうございました。 #tone: warm #lvl: 4 #ladder: close_politely #speak #vocab: 立ち寄る]
+* {band == 4} [はい、創業者の名刺です。話すのが大好きな人なので、喜びますよ。ご連絡があると伝えておきましょうか。 #tone: warm #lvl: 4 #ladder: close_politely #speak]
 -
 発明家：最高のブース係！
 友だちにいい知らせを伝えましょう。言葉を順番に並べてください。 #game: sentence_builder:investor_news_front

@@ -227,6 +227,13 @@ select { min-height: 44px; border-radius: 10px; border: 1px solid var(--line); b
 }
 .choice:active { border-color: var(--accent); }
 .choice-meta { display: flex; gap: 6px; }
+.trap-tried { border: 1px dashed var(--miss); border-radius: 14px; padding: 8px 12px; background: color-mix(in srgb, var(--miss) 8%, var(--surface)); outline: none; }
+.trap-tried p { margin: 0 0 4px; }
+.trap-text { color: var(--text); }
+.trap-tried .trap-text { font-weight: 600; }
+.not-these { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 8px; }
+.not-these ul { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.not-these li { border-left: 3px solid var(--miss); padding: 2px 0 2px 10px; }
 .speak { display: flex; flex-direction: column; gap: 8px; }
 .speak-text { font-size: 1.15rem; font-weight: 600; background: var(--accent-soft); border-radius: 12px; padding: 10px 12px; }
 .speak-rate-label { font-size: 0.8rem; color: var(--muted); }

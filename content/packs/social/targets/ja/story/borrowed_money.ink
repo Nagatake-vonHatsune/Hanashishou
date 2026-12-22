@@ -10,7 +10,7 @@ VAR rel_aisyah = 0
 * {band <= 2} [わあ、いいね！ところで、コンサートのチケット代なんだけど…。 #tone: warm #lvl: 1 #ladder: raise_money #speak]
 * {band <= 3} [わあ、すごくいいね！あ、そういえば、コンサートのチケットのことなんだけど…。 #tone: warm #lvl: 2 #ladder: raise_money #speak]
 * {band >= 3} [きれいだね！あ、そういえば、コンサートのチケット代のこと、聞こうと思ってたんだ。 #tone: warm #lvl: 3 #ladder: raise_money #speak]
-* {band == 4} [そのカメラ、すごいね！お金の話が出たついでに言うと、コンサートのチケット代のこと、ちょっと聞きたかったんだ。 #tone: warm #lvl: 4 #ladder: raise_money #speak #vocab: ついでに]
+* {band == 4} [きれいに撮れるね！あ、写真で思い出した。この前のコンサートのチケット代って、もうもらったっけ？ #tone: warm #lvl: 4 #ladder: raise_money #speak #vocab: ついでに]
 * [お金、返して。 #tone: blunt #lvl: 1]
   ~ rel_aisyah -= 1
   美咲：え…うん。いきなりだね。 #explain: money_with_friends
@@ -34,7 +34,7 @@ VAR rel_aisyah = 0
   -> settled
 + {band >= 2} [大丈夫だよ。ただ、来週家賃の支払いがあるから、金曜日までにお願いできるかな。 #tone: warm #lvl: 3 #ladder: ask_date #speak]
   -> settled
-+ {band >= 3} [急かすつもりはないんだけど、来週家賃の引き落としがあって。金曜日までに何とかしてもらえると助かるな。 #tone: warm #lvl: 4 #ladder: ask_date #speak #vocab: 急かす]
++ {band >= 3} [来週、家賃の引き落としがあってさ。金曜までにもらえると、すごく助かる！ #tone: warm #lvl: 4 #ladder: ask_date #speak #vocab: 急かす]
   -> settled
 
 = settled

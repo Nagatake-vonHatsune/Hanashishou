@@ -9,7 +9,7 @@ A night market. You like a canvas bag at a stall. There's no price tag. Your bud
 * {band <= 2} [Hi! This bag is nice. How much is it? #tone: warm #lvl: 1 #ladder: ask_price #speak]
 * {band <= 3} [Hi, I really like this bag. How much is it? #tone: warm #lvl: 2 #ladder: ask_price #speak]
 * {band >= 3} [Hi! This bag is lovely. How much are you asking for it? #tone: warm #lvl: 3 #ladder: ask_price #speak #vocab: asking]
-* {band == 4} [Hi there! I've had my eye on this bag. What are you asking for it? #tone: warm #lvl: 4 #ladder: ask_price #speak #vocab: asking]
+* {band == 4} [Hi! Nice bag, this one. What are you asking for it? #tone: warm #lvl: 4 #ladder: ask_price #speak #vocab: asking]
 * [How much? #tone: blunt #lvl: 1]
   Stallholder: How much for what? #explain: one_word_answers
 -

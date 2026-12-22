@@ -10,7 +10,7 @@ Farah: OK, the main thing: the Tan & Co invoice must go out by Thursday. Everyth
 * {band <= 2} [OK. The invoice first. By Thursday. #tone: neutral #lvl: 1 #ladder: confirm_priority #speak]
 * {band <= 3} [OK, so the invoice is the most important. It must go out by Thursday, right? #tone: warm #lvl: 2 #ladder: confirm_priority #speak]
 * {band >= 3} [Got it, so the Tan & Co invoice is the priority, and it needs to go out by Thursday. Is that right? #tone: warm #lvl: 3 #ladder: confirm_priority #speak #vocab: priority]
-* {band == 4} [Just so I've got it right: the Tan & Co invoice takes priority and has to go out by Thursday, and the rest can wait until you're back? #tone: warm #lvl: 4 #ladder: confirm_priority #speak #vocab: priority]
+* {band == 4} [Tan & Co, out by Thursday. Everything else waits till you're back. Got it. #tone: warm #lvl: 4 #ladder: confirm_priority #speak]
 * [Fine. Anything else? #tone: blunt #lvl: 1]
   ~ rel_farah -= 1
   Farah: Um... yes. I'd feel better if you said the date back to me. #explain: handover_questions
@@ -34,7 +34,7 @@ Farah: OK, the main thing: the Tan & Co invoice must go out by Thursday. Everyth
   -> answered
 + {band >= 2} [If any problems come up with the invoice, who should I go to while you're away? #tone: warm #lvl: 3 #ladder: ask_backup #speak #vocab: come up]
   -> answered
-+ {band >= 3} [Who would be the best person to go to if anything should come up with the invoice while you're away? #tone: warm #lvl: 4 #ladder: ask_backup #speak #vocab: come up]
++ {band >= 3} [And if Tan & Co throw me a surprise, who do I go to? #tone: warm #lvl: 4 #ladder: ask_backup #speak]
   -> answered
 
 = answered

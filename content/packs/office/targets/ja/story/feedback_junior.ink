@@ -39,7 +39,7 @@ VAR mem_farah_from = ""
   -> reassured
 + {band >= 2} [全然そんなことないですよ。いちばん大変なところはもう終わっています。1枚に要点を一つにして、細かいことはメモに回すだけです。 #tone: warm #lvl: 3 #ladder: reassure_junior #speak #vocab: 要点]
   -> reassured
-+ {band >= 3} [そんなことはまったくありません。大変な部分はもうできていますから。1枚につき要点を一つに絞って、詳細はノートに移すだけです。20分もあれば直せると思いますよ。 #tone: warm #lvl: 4 #ladder: reassure_junior #speak #vocab: 要点]
++ {band >= 3} [いえいえ、いちばん大変なところは終わってますよ。1枚に一つだけ残して、あとはメモへ。20分で直ります。 #tone: warm #lvl: 4 #ladder: reassure_junior #speak]
   -> reassured
 
 = reassured

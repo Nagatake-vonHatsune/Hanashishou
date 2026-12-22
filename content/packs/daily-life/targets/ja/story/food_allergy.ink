@@ -10,7 +10,7 @@ VAR rel_waiter = 0
 * {band <= 2} [はい。ピーナッツが食べられません。ピーナッツがない料理はどれですか。 #tone: neutral #lvl: 1 #ladder: say_allergy #speak]
 * {band <= 3} [はい。でも、ピーナッツのアレルギーがあるんですが、入っていない料理はどれですか。 #tone: warm #lvl: 2 #ladder: say_allergy #speak]
 * {band >= 3} [注文の前に、お伝えしておきたいんですが、ピーナッツのアレルギーがあるんです。食べられる料理はどれでしょうか。 #tone: warm #lvl: 3 #ladder: say_allergy #speak]
-* {band == 4} [注文の前に申し上げておきたいのですが、ピーナッツのアレルギーがありまして、わりと重いほうなんです。どの料理なら大丈夫でしょうか。 #tone: warm #lvl: 4 #ladder: say_allergy #speak]
+* {band == 4} [先にすみません、ピーナッツアレルギーなんです。けっこう重くて。食べられるものはありますか。 #tone: warm #lvl: 4 #ladder: say_allergy #speak]
 * [ピーナッツ、だめ。 #tone: blunt #lvl: 1]
   タイ料理店：ピーナッツ…何がでしょうか。 #explain: one_word_answers
 -
@@ -63,7 +63,7 @@ VAR rel_waiter = 0
 * {band <= 2} [すみません。これ、ピーナッツがあります。食べられません。 #tone: warm #lvl: 1 #ladder: send_back #speak]
 * {band <= 3} [すみません、これにピーナッツがかかっているんですが。アレルギーのこと、お伝えしたんですが…。 #tone: warm #lvl: 2 #ladder: send_back #speak]
 * {band >= 3} [お忙しいところすみません。上にくだいたピーナッツがかかっているんです。注文のときにアレルギーのことをお伝えしたんですが。 #tone: warm #lvl: 3 #ladder: send_back #speak]
-* {band == 4} [お手数をおかけしてすみません。こちら、くだいたピーナッツがかかっておりまして。注文の際にアレルギーのことは申し上げたのですが…。 #tone: warm #lvl: 4 #ladder: send_back #speak]
+* {band == 4} [すみません、これ、ピーナッツがのっていて食べられないんです。新しく作り直してもらえますか。 #tone: warm #lvl: 4 #ladder: send_back #speak]
 -
 タイ料理店：申し訳ございません！厨房がいつもかけてしまうんです。
 作り直してもらいましょう。言葉を順番に並べてください。 #game: sentence_builder:allergy_new_front

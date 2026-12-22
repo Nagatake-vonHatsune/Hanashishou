@@ -64,7 +64,7 @@ Nurse: And next time, how long is the fast before the test? #recall: fast
 * {band <= 2} [Thank you. Is it serious? What should I do? #tone: warm #lvl: 1 #ladder: ask_results #speak]
 * {band <= 3} [Thanks for calling. Is it something serious? Do I need medicine? #tone: warm #lvl: 2 #ladder: ask_results #speak]
 * {band >= 3} [Thanks for letting me know. Is it high enough that I need medicine, or is it more about diet for now? #tone: warm #lvl: 3 #ladder: ask_results #speak]
-* {band == 4} [Thanks for the call. Just so I understand: is it borderline, or something I should be concerned about? And would you recommend medication at this stage? #tone: warm #lvl: 4 #ladder: ask_results #speak #vocab: borderline]
+* {band == 4} [Thanks for calling. Is that borderline, or do I need to do something about it? #tone: warm #lvl: 4 #ladder: ask_results #speak #vocab: borderline]
 -
 Nurse: Nothing to worry about. No medicine for now. Diet and exercise first.
 Ask her to send the report. Build it word by word. #game: sentence_builder:results_email_front

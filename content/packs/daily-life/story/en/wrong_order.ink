@@ -37,7 +37,7 @@ Waiter: Here you go, boss!
   -> fixed
 + {band >= 2} [No problem, I'll wait for the nasi goreng. Could you make sure there's no chilli? I can't eat spicy food. #tone: warm #lvl: 3 #ladder: pick_fix #speak]
   -> fixed
-+ {band >= 3} [That's fine, I don't mind waiting. Would you mind double-checking it comes without chilli? I really can't handle spicy food. #tone: warm #lvl: 4 #ladder: pick_fix #speak #vocab: double-check]
++ {band >= 3} [I'll wait, no rush. Just double-check there's no chilli this time, please, or I'll be in tears. #tone: warm #lvl: 4 #ladder: pick_fix #speak #vocab: double-check]
   -> fixed
 
 = fixed
