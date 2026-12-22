@@ -31,8 +31,9 @@ export type Route =
   | { name: 'exam'; kind?: string; mode?: string }
   | { name: 'primer'; chapter?: string }
   | { name: 'kana'; set?: string }
-  /** Class lessons: #/class, or #/class/<pack>/<chapter>/<part> (src/classlesson/plan.ts). */
-  | { name: 'class'; id?: string };
+  /** Class lessons: #/class, or #/class/<pack>/<chapter>/<part> (src/classlesson/plan.ts); …/print[/<kind>[-v]] is its booklet
+   *  (src/screens/ClassPrint.tsx; print is '' for the default student copy). */
+  | { name: 'class'; id?: string; print?: string };
 
 /** The query string of a hash route (after the first "?"). */
 const hashQuery = (hash: string) => {
@@ -89,7 +90,7 @@ export function parseRoute(hash: string): Route {
     case 'kana':
       return { name: 'kana', set: parts[1] };
     case 'class':
-      return { name: 'class', id: parts.length >= 4 ? parts.slice(1, 4).join('/') : undefined };
+      return { name: 'class', id: parts.length >= 4 ? parts.slice(1, 4).join('/') : undefined, ...(parts.length >= 5 && parts[4] === 'print' ? { print: parts[5] ?? '' } : {}) };
     case 'focus':
       {
       const link = parseLink(hash);
@@ -134,6 +135,7 @@ export const href = {
   primer: (chapter?: string) => `#/primer${chapter ? `/${encodeURIComponent(chapter)}` : ''}`,
   /** Class lessons: #/class, or one lesson by its id «<pack>/<chapter>/<part>». */
   classLesson: (id?: string) => `#/class${id ? '/' + id.split('/').map(encodeURIComponent).join('/') : ''}`,
+  classPrint: (id: string, arg?: string) => `#/class/${id.split('/').map(encodeURIComponent).join('/')}/print${arg ? '/' + arg : ''}`,
   games: (game?: string) => `#/games${game ? `/${encodeURIComponent(game)}` : ''}`,
   check: (opts: { resultId?: string; from?: string } = {}) =>
     `#/check${opts.resultId ? `/${encodeURIComponent(opts.resultId)}` : ''}${opts.from ? `?from=${encodeURIComponent(opts.from)}` : ''}`,
