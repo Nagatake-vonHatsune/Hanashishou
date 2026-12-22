@@ -20,7 +20,7 @@ Priya: Hai! Maaf, sibuk sangat hari ni, tutup akaun hujung bulan. Ada apa? #expl
 * {band >= 3} [Boleh tolong hantar fail itu sebelum mesyuarat hari Khamis? Saya hendak menyemaknya dahulu. #tone: warm #lvl: 3 #ladder: ask_file #speak #vocab: menyemak]
   ~ rel_priya += 1
   Priya: Boleh. Angka jualan suku ketiga, kan? #explain: ms_kan
-* {band == 4} [Kalau tidak menyusahkan, boleh hantar fail itu sebelum hari Khamis? Dengan itu, saya boleh kenal pasti apa-apa isu sebelum mesyuarat. #tone: warm #lvl: 4 #ladder: ask_file #speak #vocab: menyusahkan #vocab: kenal pasti]
+* {band == 4} [Hujung bulan, faham sangat! Hari ini tak payah. Cuma kalau dapat sebelum Khamis, senang saya semak dulu. #tone: warm #lvl: 4 #ladder: ask_file #speak #vocab: menyusahkan #vocab: kenal pasti]
   ~ rel_priya += 1
   Priya: Boleh, idea yang bagus. Angka jualan suku ketiga, kan? #explain: ms_kan
 * [Saya perlu fail itu sekarang. #tone: blunt #lvl: 1]
@@ -61,7 +61,7 @@ Priya: Maaf sangat, angka belum disahkan lagi. Bos saya masih semak.
 + {band >= 2} [Tiada masalah. Boleh hantar draf hari ini, dan angka muktamad selepas disahkan? #tone: warm #lvl: 3 #ladder: accept_draft #speak #vocab: muktamad]
   ~ rel_priya += 1
   -> agreed
-+ {band >= 3} [Itu sesuai untuk saya. Kalau awak boleh hantar draf hari ini, saya akan mula menyemaknya, dan awak boleh hantar angka yang disahkan apabila sudah siap. #tone: warm #lvl: 4 #ladder: accept_draft #speak]
++ {band >= 3} [Elok sangat. Saya mula tengok draf dulu, angka tu susul bila dah sah. Tak payah kejar. #tone: warm #lvl: 4 #ladder: accept_draft #speak]
   ~ rel_priya += 1
   -> agreed
 

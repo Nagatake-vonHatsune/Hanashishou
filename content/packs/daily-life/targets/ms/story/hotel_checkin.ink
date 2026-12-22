@@ -15,7 +15,7 @@ Kaunter Hotel: Selamat malam, selamat datang! Nak daftar masuk?
   ~ rel_hotel += 1
 * {band >= 3} [Ya, saya ada tempahan untuk dua malam, atas nama Kenji Tanaka. #tone: warm #lvl: 3 #ladder: check_in #speak #vocab: atas nama]
   ~ rel_hotel += 1
-* {band == 4} [Selamat malam. Ya, saya telah membuat tempahan atas nama Tanaka untuk dua malam. Saya menempah dalam talian minggu lepas. #tone: warm #lvl: 4 #ladder: check_in #speak #vocab: dalam talian]
+* {band == 4} [Ya, selamat malam. Tanaka, dua malam. #tone: warm #lvl: 4 #ladder: check_in #speak #vocab: dalam talian]
   ~ rel_hotel += 1
 * [Bilik. Tanaka. #tone: blunt #lvl: 1]
   ~ rel_hotel -= 1
@@ -76,7 +76,7 @@ Bas anda pukul 3 petang, tapi waktu daftar keluar pukul 12. Anda telefon kaunter
 * {band <= 2} [Boleh saya daftar keluar pukul 1 petang? #tone: neutral #lvl: 1 #ladder: late_checkout #speak]
 * {band <= 3} [Helo, ini bilik 1208. Boleh saya daftar keluar lambat sikit, pukul 1 petang? #tone: warm #lvl: 2 #ladder: late_checkout #speak #vocab: daftar keluar]
 * {band >= 3} [Hai, ini bilik 1208. Bolehkah saya daftar keluar lewat, sekitar pukul 1 petang? Bas saya pukul 3. #tone: warm #lvl: 3 #ladder: late_checkout #speak #vocab: daftar keluar lewat]
-* {band == 4} [Hai, saya Encik Tanaka dari bilik 1208. Saya ingin bertanya sama ada daftar keluar lewat dibenarkan, katakan pukul 1 petang? Bas saya hanya bertolak pukul 3. #tone: warm #lvl: 4 #ladder: late_checkout #speak #vocab: daftar keluar lewat]
+* {band == 4} [Hai, bilik 1208. Kalau saya keluar lewat sikit, pukul satu macam tu, boleh tak? Bas saya pukul tiga. #tone: warm #lvl: 4 #ladder: late_checkout #speak #vocab: daftar keluar lewat]
 -
 Kaunter Hotel: Ya, pukul 1 boleh, tiada caj tambahan. Selamat bercuti!
 Anda minta satu perkara, cakap bila, dan beri sebab. #pattern: request #framework: request_reason_deadline

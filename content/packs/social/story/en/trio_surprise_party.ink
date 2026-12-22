@@ -43,7 +43,7 @@ Baker: Hello, Sunny Bakery! How can I help?
 * {band <= 2} [Hello. I want a birthday cake for Saturday, please. #tone: neutral #lvl: 1 #ladder: order_cake #speak]
 * {band <= 3} [Hi, I'd like to order a birthday cake for this Saturday, please. #tone: warm #lvl: 2 #ladder: order_cake #speak]
 * {band >= 3} [Hi, I'd like to order a birthday cake for Saturday. Something for about eight people. #tone: warm #lvl: 3 #ladder: order_cake #speak]
-* {band == 4} [Hi there, I'm hoping to order a birthday cake for this Saturday, enough for about eight people. #tone: warm #lvl: 4 #ladder: order_cake #speak]
+* {band == 4} [Hi, can you still do a birthday cake for this Saturday? There'll be about eight of us. #tone: warm #lvl: 4 #ladder: order_cake #speak]
 -
 Baker: Lovely. You can pick it up on Saturday from 1pm. What name should we write on it? #note: pickup=1pm #explain: cake_order
 -> name_loop

@@ -18,7 +18,7 @@ Anda masuk lif. Jiran anda sudah ada di dalam.
   ~ rel_hassan += 1
 * {band >= 3} [Sedikit demi sedikit, terima kasih! Di sini jauh lebih senyap berbanding rumah lama saya. #tone: warm #lvl: 3 #ladder: settling_in #speak]
   ~ rel_hassan += 1
-* {band == 4} [Perlahan-lahan, terima kasih. Suasananya jauh lebih tenang berbanding kediaman saya dahulu, dan saya sangat menghargainya. #tone: warm #lvl: 4 #ladder: settling_in #speak]
+* {band == 4} [Sikit-sikit, encik. Yang paling best, senyap! Rumah lama saya tepi jalan besar. #tone: warm #lvl: 4 #ladder: settling_in #speak]
   ~ rel_hassan += 1
 * [Ya. #tone: blunt #lvl: 1]
   Encik Hassan: Ah... baguslah. #explain: one_word_answers
@@ -48,7 +48,7 @@ Anda masuk lif. Jiran anda sudah ada di dalam.
   -> asked
 + {band >= 2} [Merah jambu memang luar biasa! Bercakap pasal penghantaran, saya rasa bungkusan saya tersalah hantar ke pintu encik. Encik ada nampak? #tone: warm #lvl: 3 #ladder: steer_back #speak]
   -> asked
-+ {band >= 3} [Saya pun teringin melihatnya! Sebenarnya, itu mengingatkan saya: bungkusan saya mungkin diletakkan di hadapan pintu encik secara tidak sengaja. Encik ada terjumpa sebuah kotak coklat kecil? #tone: warm #lvl: 4 #ladder: steer_back #speak]
++ {band >= 3} [Merah jambu! Biar betul, encik? Eh, sebelum terlupa, bungkusan saya macam tersalah pintu. Ada nampak kotak kecil coklat? #tone: warm #lvl: 4 #ladder: steer_back #speak]
   -> asked
 
 = asked
@@ -78,7 +78,7 @@ Encik Hassan bagi kotak itu. Bina ucapan terima kasih anda perkataan demi perkat
 * {band <= 2} [Terima kasih banyak! Encik baik sangat. #tone: warm #lvl: 1 #ladder: thank_neighbour #speak]
 * {band <= 3} [Terima kasih sebab simpan bungkusan saya! Nanti saya bawa kopi untuk encik, ya? #tone: warm #lvl: 2 #ladder: thank_neighbour #speak]
 * {band >= 3} [Terima kasih banyak kerana menyimpannya; kalau tidak, mungkin ada orang yang mengambilnya. Nanti saya hantar kuih untuk encik. #tone: warm #lvl: 3 #ladder: thank_neighbour #speak #vocab: menyimpan]
-* {band == 4} [Saya sangat menghargai kesudian encik menjaganya; bungkusan itu mungkin hilang jika tidak. Izinkan saya menghantar sedikit kuih nanti sebagai tanda terima kasih. #tone: warm #lvl: 4 #ladder: thank_neighbour #speak #vocab: kesudian]
+* {band == 4} [Terima kasih banyak, encik. Nasib baik encik simpan, kalau tak entah ke mana. Nanti saya hantar kuih, ya. #tone: warm #lvl: 4 #ladder: thank_neighbour #speak #vocab: kesudian]
 * [Okey, terima kasih. #tone: neutral #lvl: 1]
   Encik Hassan: Okey... sama-sama.
 -

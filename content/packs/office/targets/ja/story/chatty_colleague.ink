@@ -15,7 +15,7 @@ VAR mem_dinner_place = ""
 * {band <= 2} [はい、おいしかったです。すみません、休暇届にサインをお願いします。 #tone: neutral #lvl: 1 #ladder: ask_signature #speak]
 * {band <= 3} [はい、とてもおいしかったです。急いでいてすみませんが、休暇届にサインしていただけませんか。今日までなんです。 #tone: warm #lvl: 2 #ladder: ask_signature #speak]
 * {band >= 3} [本当においしかったですね！いきなりですみません、休暇届にサインをいただけますか。人事に今日の17時までに出さなければならなくて。 #tone: warm #lvl: 3 #ladder: ask_signature #speak]
-* {band == 4} [ええ、絶品でしたね！ゆっくりお話ししたいところなんですが、時間との勝負でして。休暇届にサインをいただけないでしょうか。人事の締め切りが17時なんです。 #tone: warm #lvl: 4 #ladder: ask_signature #speak]
+* {band == 4} [おいしかったですね！もっと話したいんですけど、人事が5時までで。これ、サインもらってもいいですか。 #tone: warm #lvl: 4 #ladder: ask_signature #speak]
 -
 山田：うん、いいよ、貸して。あ、そうだ！来月、北海道に行くって話したっけ？ #explain: diversions
 -> drift
@@ -43,7 +43,7 @@ VAR mem_dinner_place = ""
   -> signed
 + {band >= 2} [すごく楽しそうですね。ぜひお昼に聞かせてください。あ、忘れないうちに、サインをお願いできますか。17時締め切りなので。 #tone: warm #lvl: 3 #ladder: steer_back #speak #vocab: 忘れないうちに]
   -> signed
-+ {band >= 3} [ラーメン屋巡りのお話、明日のお昼にでもじっくり伺いたいです。人事の17時の締め切りに間に合うよう、先にこちらにサインをいただけますか。 #tone: warm #lvl: 4 #ladder: steer_back #speak #vocab: じっくり]
++ {band >= 3} [全店制覇ですか！その話、明日のお昼に全部聞かせてください。で、先にここ、サインを。5時なんです。 #tone: warm #lvl: 4 #ladder: steer_back #speak #vocab: じっくり]
   -> signed
 
 = signed
@@ -73,7 +73,7 @@ VAR mem_dinner_place = ""
 * {band <= 2} [大丈夫です！明日、お昼に北海道の話を聞かせてください。 #tone: warm #lvl: 1 #ladder: offer_later #speak]
 * {band <= 3} [全然大丈夫です！北海道の話、本当に聞きたいんです。明日お昼、どうですか。 #tone: warm #lvl: 2 #ladder: offer_later #speak]
 * {band >= 3} [謝らないでください、本当に興味があったんです！明日のお昼、どうですか。ラーメン屋リスト、全部見たいです。 #tone: warm #lvl: 3 #ladder: offer_later #speak]
-* {band == 4} [とんでもないです、人事の締め切りで焦っていただけなので。明日のお昼にでも、ラーメン屋リストのご説明をじっくり伺えればうれしいです。 #tone: warm #lvl: 4 #ladder: offer_later #speak #vocab: とんでもない]
+* {band == 4} [全然！人事の5時に追われてただけです。明日のお昼、ラーメンリスト持ってきてくださいね。 #tone: warm #lvl: 4 #ladder: offer_later #speak #vocab: とんでもない]
 -
 {rel_meiling >= 1: 山田：いいね！リスト持っていくよ。😄|山田：うん、またね。}
 あとで相手の話題に戻ったので、話をさえぎっても冷たい感じになりませんでした。 #pattern: steer_back #framework: acknowledge_bridge_return

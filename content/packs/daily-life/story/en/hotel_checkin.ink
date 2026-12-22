@@ -16,7 +16,7 @@ Front desk: Good evening, welcome! Checking in?
   ~ rel_hotel += 1
 * {band >= 3} [Yes, I have a reservation for two nights, under Kenji Tanaka. #tone: warm #lvl: 3 #ladder: check_in #speak #vocab: reservation]
   ~ rel_hotel += 1
-* {band == 4} [Good evening. Yes, I've got a reservation under Tanaka for two nights. I booked online last week. #tone: warm #lvl: 4 #ladder: check_in #speak #vocab: reservation]
+* {band == 4} [Good evening. Yes, Tanaka, two nights. #tone: warm #lvl: 4 #ladder: check_in #speak]
   ~ rel_hotel += 1
 * [Room. Tanaka. #tone: blunt #lvl: 1]
   ~ rel_hotel -= 1

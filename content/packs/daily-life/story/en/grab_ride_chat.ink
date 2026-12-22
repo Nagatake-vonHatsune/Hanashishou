@@ -42,7 +42,7 @@ Driver: So, where are you from? First time in KL? #explain: driver_small_talk
   -> turned
 + {band >= 2} [Sorry to cut in, but it's the blue building just after the petrol station. Could you keep left? #tone: warm #lvl: 3 #ladder: direct_turn #speak #vocab: cut in]
   -> turned
-+ {band >= 3} [Sorry, hold that thought! It's the blue tower just past the petrol station, so if you could keep left, that would be perfect. #tone: warm #lvl: 4 #ladder: direct_turn #speak #vocab: hold that thought]
++ {band >= 3} [Sorry, hold that thought! Next left, just after the petrol station. #tone: warm #lvl: 4 #ladder: direct_turn #speak #vocab: hold that thought]
   -> turned
 
 = turned

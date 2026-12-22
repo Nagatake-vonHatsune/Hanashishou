@@ -10,7 +10,7 @@ VAR rel_staff = 0
 * {band <= 2} [はい。1か月いくらですか。 #tone: neutral #lvl: 1 #ladder: ask_plans #speak]
 * {band <= 3} [はい、入会したいんですが、月会費はいくらですか。 #tone: warm #lvl: 2 #ladder: ask_plans #speak]
 * {band >= 3} [はい、入会を考えているんですが、どんなプランがあって、月いくらになりますか。 #tone: warm #lvl: 3 #ladder: ask_plans #speak]
-* {band == 4} [はい、入会を検討しておりまして。主に平日の夜に通う予定なのですが、プランについてご説明いただけますか。 #tone: warm #lvl: 4 #ladder: ask_plans #speak #vocab: 検討]
+* {band == 4} [はい。来られるのは平日の夜なんですけど、どのプランが合いそうですか。 #tone: warm #lvl: 4 #ladder: ask_plans #speak #vocab: 検討]
 * [値段は？ #tone: blunt #lvl: 1]
   スタッフ：ええと、どちらのプランでしょうか。 #explain: one_word_answers
 -
@@ -34,7 +34,7 @@ VAR rel_staff = 0
   -> joined
 + {band >= 2} [デイタイムもいいんですが、仕事のあと19時ごろしか行けないので、レギュラーにします。 #tone: warm #lvl: 3 #ladder: choose_plan #speak]
   -> joined
-+ {band >= 3} [魅力的なプランですが、19時以降しか伺えないので、デイタイムでは難しいかと思います。レギュラー会員でお願いいたします。 #tone: warm #lvl: 4 #ladder: choose_plan #speak]
++ {band >= 3} [お得なのはわかるんですけど、19時からしか来られないんで、レギュラーで。 #tone: warm #lvl: 4 #ladder: choose_plan #speak]
   -> joined
 
 = joined
@@ -63,7 +63,7 @@ VAR rel_staff = 0
 * {band <= 2} [6週間、出張に行きます。6週間、お金を払いたくないです。 #tone: neutral #lvl: 1 #ladder: pause_request #speak]
 * {band <= 3} [仕事で6週間いないんですが、会員を休むことはできますか。 #tone: warm #lvl: 2 #ladder: pause_request #speak]
 * {band >= 3} [6週間ほど出張で留守にするので、退会ではなく、休会することはできますか。 #tone: warm #lvl: 3 #ladder: pause_request #speak #vocab: 休会]
-* {band == 4} [実は6週間の海外出張が決まりまして、退会ではなく、その間だけ休会させていただくことは可能でしょうか。 #tone: warm #lvl: 4 #ladder: pause_request #speak #vocab: 休会]
+* {band == 4} [海外出張で6週間来られないんです。退会じゃなくて、休会ってできますか。 #tone: warm #lvl: 4 #ladder: pause_request #speak #vocab: 休会]
 * [やめます。 #tone: blunt #lvl: 1]
   スタッフ：ご退会ですか？退会の手数料が3,000円かかりますが、よろしいですか。 #explain: pause_not_cancel
 -

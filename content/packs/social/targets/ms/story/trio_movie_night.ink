@@ -54,7 +54,7 @@ Kaunter: Maaf, tiada barisan tengah dengan empat tempat bersebelahan. Barisan K 
 * {band <= 2} [Barisan K, tolong. Kami nak duduk sama-sama. #tone: warm #lvl: 1 #ladder: choose_seats #speak]
 * {band <= 3} [Barisan K pun okey, terima kasih. Kami nak duduk sama-sama. #tone: warm #lvl: 2 #ladder: choose_seats #speak]
 * {band >= 3} [Kami ambil barisan K, terima kasih. Duduk bersama lebih penting daripada pemandangan. #tone: warm #lvl: 3 #ladder: choose_seats #speak]
-* {band == 4} [Barisan K sudah sangat baik, terima kasih; dapat duduk bersama lebih bermakna bagi kami berbanding pemandangan yang sempurna. #tone: warm #lvl: 4 #ladder: choose_seats #speak #vocab: bermakna]
+* {band == 4} [Barisan K-lah. Tepi pun tepi, janji sebelah-sebelah. #tone: warm #lvl: 4 #ladder: choose_seats #speak #vocab: bermakna]
 -
 -> row_check
 

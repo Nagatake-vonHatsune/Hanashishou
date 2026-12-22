@@ -43,7 +43,7 @@ VAR rel_family = 0
 * {band <= 2} [もしもし。土曜日に誕生日のケーキがほしいです。 #tone: neutral #lvl: 1 #ladder: order_cake #speak]
 * {band <= 3} [もしもし、今週の土曜日に誕生日ケーキを注文したいんですが。 #tone: warm #lvl: 2 #ladder: order_cake #speak]
 * {band >= 3} [もしもし、土曜日に誕生日ケーキをお願いしたいんですが。8人ぐらいで食べられる大きさでお願いします。 #tone: warm #lvl: 3 #ladder: order_cake #speak]
-* {band == 4} [お世話になります。今週土曜日に、8名ほどで召し上がれる誕生日ケーキを予約させていただきたいのですが。 #tone: warm #lvl: 4 #ladder: order_cake #speak]
+* {band == 4} [今週の土曜って、まだ誕生日ケーキの予約できますか。8人くらいで食べるんですけど。 #tone: warm #lvl: 4 #ladder: order_cake #speak]
 -
 ケーキ屋：かしこまりました。土曜日の13時からお受け取りいただけます。プレートのお名前はどうなさいますか。 #note: pickup=13時 #explain: cake_order
 -> name_loop
@@ -65,7 +65,7 @@ VAR rel_family = 0
   -> spelled
 + {band >= 2} [カタカナでミウです。ミカンのミに、ウサギのウです。プレートは「ミウちゃん、お誕生日おめでとう」でお願いします。 #tone: warm #lvl: 3 #ladder: spell_name #speak]
   -> spelled
-+ {band >= 3} [カタカナで「ミウ」です。ミカンのミに、ウサギのウでございます。プレートには「ミウちゃん、お誕生日おめでとう」と、できれば金色で入れていただけますか。 #tone: warm #lvl: 4 #ladder: spell_name #speak]
++ {band >= 3} [カタカナで、ミカンのミ、ウサギのウ。「ミウちゃん、お誕生日おめでとう」で、できれば金色の字だとうれしいです。 #tone: warm #lvl: 4 #ladder: spell_name #speak]
   -> spelled
 
 = spelled

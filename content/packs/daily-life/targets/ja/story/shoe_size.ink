@@ -10,7 +10,7 @@ VAR rel_assistant = 0
 * {band <= 2} [小さいです。26.5センチはありますか。 #tone: neutral #lvl: 1 #ladder: ask_size #speak]
 * {band <= 3} [ちょっと小さいです。26.5センチのサイズはありますか。 #tone: warm #lvl: 2 #ladder: ask_size #speak #vocab: サイズ]
 * {band >= 3} [少しきついので、26.5センチがあるか見てもらえますか。 #tone: warm #lvl: 3 #ladder: ask_size #speak]
-* {band == 4} [少々きつく感じまして。恐れ入りますが、26.5センチがあるかどうか、確認していただけますか。 #tone: warm #lvl: 4 #ladder: ask_size #speak]
+* {band == 4} [ちょっときついですね。26.5ってありますか。 #tone: warm #lvl: 4 #ladder: ask_size #speak]
 * [小さい。大きいの。 #tone: blunt #lvl: 1]
   ~ rel_assistant -= 1
   スタッフ：大きいの…何センチでしょうか。 #explain: ask_for_a_size
@@ -36,7 +36,7 @@ VAR rel_assistant = 0
   -> bring
 + {band >= 2} [大丈夫です。黒の26.5センチを、はいてみたいです。 #tone: warm #lvl: 3 #ladder: decide_colour #speak]
   -> bring
-+ {band >= 3} [黒でも構いません。26.5センチを試着させていただけますか。 #tone: warm #lvl: 4 #ladder: decide_colour #speak #vocab: 試着]
++ {band >= 3} [黒もいいですね。じゃあ、26.5をはかせてください。 #tone: warm #lvl: 4 #ladder: decide_colour #speak #vocab: 試着]
   -> bring
 
 = bring
@@ -66,7 +66,7 @@ VAR rel_assistant = 0
 * {band <= 2} [いいです！これをください。ありがとうございます。 #tone: warm #lvl: 1 #ladder: say_fit #speak]
 * {band <= 3} [ちょうどいいです。これをください。ありがとうございます！ #tone: warm #lvl: 2 #ladder: say_fit #speak]
 * {band >= 3} [ぴったりです。これにします。探してくださって、ありがとうございます！ #tone: warm #lvl: 3 #ladder: say_fit #speak #vocab: ぴったり]
-* {band == 4} [サイズもぴったりです。こちらをいただきます。わざわざ在庫を確認していただき、ありがとうございました。 #tone: warm #lvl: 4 #ladder: say_fit #speak #vocab: ぴったり]
+* {band == 4} [あ、これはぴったり！これにします。奥まで見に行ってもらって、すみません。 #tone: warm #lvl: 4 #ladder: say_fit #speak #vocab: ぴったり]
 * [はい。払います。 #tone: blunt #lvl: 1]
   スタッフ：あ…レジはあちらです。
 -

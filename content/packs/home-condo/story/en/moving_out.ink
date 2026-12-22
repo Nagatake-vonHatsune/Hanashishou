@@ -64,7 +64,7 @@ Sum up the deal so there's no confusion later. Put it in order. #game: phrase_fi
 * {band <= 2} [Thank you, Mrs Ong. Can you send it in a message? #tone: warm #lvl: 1 #ladder: confirm_refund #speak]
 * {band <= 3} [Thanks, Mrs Ong. Could you send me that in a message, just so we both have it? #tone: warm #lvl: 2 #ladder: confirm_refund #speak]
 * {band >= 3} [Thanks, Mrs Ong. Would you mind putting that in a message, so we both have it in writing? #tone: warm #lvl: 3 #ladder: confirm_refund #speak #vocab: in writing]
-* {band == 4} [Thank you, Mrs Ong. Would you mind confirming that by message, so we've both got it in writing? #tone: warm #lvl: 4 #ladder: confirm_refund #speak #vocab: in writing]
+* {band == 4} [Thanks, Mrs Ong. I'll message you the amount and the date. Could you just reply OK? #tone: warm #lvl: 4 #ladder: confirm_refund #speak]
 -
 Mrs Ong: Of course. Good luck in the new place!
 You summed up the amount and the deadline, then asked for it in writing. #pattern: negotiation #framework: summarise_and_check

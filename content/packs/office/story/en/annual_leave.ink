@@ -65,7 +65,7 @@ Write the leave note in the system. Put it in order. #game: phrase_fit:leave_not
 * {band <= 2} [Thank you, Daniel. I will give you my notes before I go. #tone: warm #lvl: 1 #ladder: thank_daniel #speak]
 * {band <= 3} [Thanks, Daniel. I'll send you all my notes before I go. #tone: warm #lvl: 2 #ladder: thank_daniel #speak]
 * {band >= 3} [Thanks, Daniel. I'll walk you through everything the week before, so nothing falls through the cracks. #tone: warm #lvl: 3 #ladder: thank_daniel #speak #vocab: fall through the cracks]
-* {band == 4} [Thanks, Daniel; I owe you. I'll walk you through everything the week before so nothing falls through the cracks. #tone: warm #lvl: 4 #ladder: thank_daniel #speak #vocab: fall through the cracks]
+* {band == 4} [Daniel, you're a star. I'll walk you through it all the week before, and I'm bringing you something from Melbourne. #tone: warm #lvl: 4 #ladder: thank_daniel #speak #vocab: fall through the cracks]
 -
 Daniel: No problem. Have fun in Melbourne!
 You confirmed the dates, gave the handover plan, and thanked your colleague. #pattern: request #framework: summarise_propose_check

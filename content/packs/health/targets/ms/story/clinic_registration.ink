@@ -10,7 +10,7 @@ Penyambut Tetamu: Selamat pagi. Ini kali pertama datang?
 * {band <= 2} [Ya. Kali pertama. #tone: neutral #lvl: 1 #ladder: say_first_visit #speak #vocab: kali pertama]
 * {band <= 3} [Ya, ini kali pertama. Saya perlu isi borang? #tone: warm #lvl: 2 #ladder: say_first_visit #speak #vocab: isi borang]
 * {band >= 3} [Ya, ini kali pertama saya di sini. Ada borang yang saya perlu isi? #tone: warm #lvl: 3 #ladder: say_first_visit #speak]
-* {band == 4} [Ya, ini lawatan pertama saya; adakah borang pendaftaran yang perlu saya isi dahulu? #tone: warm #lvl: 4 #ladder: say_first_visit #speak]
+* {band == 4} [Ya, kali pertama. Nak kena isi apa-apa dulu? #tone: warm #lvl: 4 #ladder: say_first_visit #speak]
 * [Ya. Doktor. #tone: blunt #lvl: 1]
   ~ rel_clinic -= 1
   Penyambut Tetamu: Ya, nanti jumpa doktor. Tapi saya perlu maklumat anda dulu. #explain: register_first
@@ -35,7 +35,7 @@ Penyambut Tetamu: Selamat pagi. Ini kali pertama datang?
   -> numbered
 + {band >= 2} [Boleh, ini pasport saya. Saya tak ada IC. Tak apa, kan? #tone: warm #lvl: 3 #ladder: hand_id #speak #vocab: pasport]
   -> numbered
-+ {band >= 3} [Sudah tentu, ini pasport saya. Saya tidak mempunyai IC kerana saya bukan warganegara; harap tidak menjadi masalah? #tone: warm #lvl: 4 #ladder: hand_id #speak #vocab: pasport]
++ {band >= 3} [Ini pasport saya. IC tak ada, boleh guna ni, kan? #tone: warm #lvl: 4 #ladder: hand_id #speak #vocab: pasport]
   -> numbered
 
 = numbered
@@ -65,7 +65,7 @@ Jururawat: Nombor 27? Hai! Jadi, apa masalah hari ini?
 * {band <= 2} [Tekak saya sakit. Sudah dua hari. #tone: neutral #lvl: 1 #ladder: describe_symptom #speak]
 * {band <= 3} [Saya sakit tekak. Mula dua hari lepas. #tone: warm #lvl: 2 #ladder: describe_symptom #speak #vocab: sakit tekak]
 * {band >= 3} [Saya sakit tekak sejak dua hari lepas, dan lebih teruk waktu pagi. #tone: warm #lvl: 3 #ladder: describe_symptom #speak #vocab: sakit tekak]
-* {band == 4} [Saya mengalami sakit tekak sejak dua hari lalu; ia paling teruk sebaik sahaja bangun pagi. #tone: warm #lvl: 4 #ladder: describe_symptom #speak #vocab: sakit tekak]
+* {band == 4} [Sakit tekak, dah dua hari. Bangun pagi paling perit, nak telan air liur pun susah. #tone: warm #lvl: 4 #ladder: describe_symptom #speak #vocab: sakit tekak]
 * [Sakit. #tone: blunt #lvl: 1]
   Jururawat: Sakit macam mana? Di mana sakit?
 -

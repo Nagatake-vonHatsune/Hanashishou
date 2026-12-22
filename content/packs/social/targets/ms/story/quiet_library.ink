@@ -42,7 +42,7 @@ Pustakawan: Maaf. Semuanya okey? Ini kawasan senyap. #explain: library_rules
 * {band <= 2} [Maaf. Kami akan senyap. #tone: warm #lvl: 1 #ladder: apologise_noise #speak]
 * {band <= 3} [Maaf sebab bising. Kami akan lebih senyap. #tone: warm #lvl: 2 #ladder: apologise_noise #speak]
 * {band >= 3} [Maaf tentang itu. Rakan sekelas saya agak teruja. Kami akan perlahankan suara. #tone: warm #lvl: 3 #ladder: apologise_noise #speak #vocab: teruja]
-* {band == 4} [Saya benar-benar minta maaf; kami terbawa-bawa tadi. Kami akan menjaga suara mulai sekarang, dan terima kasih kerana menegur. #tone: warm #lvl: 4 #ladder: apologise_noise #speak #vocab: terbawa-bawa]
+* {band == 4} [Maaf, puan, kami terbawa-bawa tadi. Lepas ni memang senyap. #tone: warm #lvl: 4 #ladder: apologise_noise #speak #vocab: terbawa-bawa]
 * [Bukan saya. #tone: blunt #lvl: 1]
   Pustakawan: Hmm. Baiklah, tolong senyap, ya. #explain: library_rules
 -

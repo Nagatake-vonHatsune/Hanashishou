@@ -10,7 +10,7 @@ VAR rel_office = 0
 * {band <= 2} [集会室を予約したいです。土曜日の夜です。 #tone: neutral #lvl: 1 #ladder: book_facility #speak]
 * {band <= 3} [おはようございます。土曜日の夜、集会室を予約できますか。 #tone: warm #lvl: 2 #ladder: book_facility #speak]
 * {band >= 3} [おはようございます。今週の土曜日の夜、集会室が空いていれば予約したいんですが。 #tone: warm #lvl: 3 #ladder: book_facility #speak]
-* {band == 4} [おはようございます。今週土曜日の夜、集会室は空いておりますでしょうか。ささやかな誕生日の集まりのために、お借りできればと思いまして。 #tone: warm #lvl: 4 #ladder: book_facility #speak]
+* {band == 4} [今週の土曜の夜、集会室は空いてますか。小さな誕生日会をしたくて。 #tone: warm #lvl: 4 #ladder: book_facility #speak]
 * [集会室。土曜日。 #tone: blunt #lvl: 1]
   管理事務所：土曜日の…朝ですか、夜ですか。 #explain: facility_booking
 -
@@ -34,7 +34,7 @@ VAR rel_office = 0
   -> booked
 + {band >= 2} [15人ほどで、6時から、閉まる9時まで使わせてもらえますか。 #tone: warm #lvl: 3 #ladder: give_details #speak]
   -> booked
-+ {band >= 3} [15名ほどで、18時から、遅くとも21時までには片付けて退室いたします。 #tone: warm #lvl: 4 #ladder: give_details #speak #vocab: 遅くとも]
++ {band >= 3} [15人くらいで、6時から9時までです。片付けもその時間に入ってます。 #tone: warm #lvl: 4 #ladder: give_details #speak #vocab: 遅くとも]
   -> booked
 
 = booked
@@ -62,7 +62,7 @@ VAR rel_office = 0
 * {band <= 2} [こんにちは。保証金を返してください。片付けました。 #tone: warm #lvl: 1 #ladder: ask_refund #speak #vocab: 片付け]
 * {band <= 3} [こんにちは。保証金の3,000円を返してもらえますか。昨日、集会室をきれいにしました。 #tone: warm #lvl: 2 #ladder: ask_refund #speak]
 * {band >= 3} [こんにちは。保証金の3,000円をいただきに来ました。昨日の夜、ちゃんと片付けましたし、必要なら写真もあります。 #tone: warm #lvl: 3 #ladder: ask_refund #speak]
-* {band == 4} [おはようございます。保証金3,000円の返金をお願いしたく伺いました。9時までに片付けを済ませ、念のため写真も撮っております。 #tone: warm #lvl: 4 #ladder: ask_refund #speak]
+* {band == 4} [おはようございます。集会室の保証金、3,000円をいただきに来ました。片付けた後の写真もあります。 #tone: warm #lvl: 4 #ladder: ask_refund #speak]
 * [お金、返して。 #tone: blunt #lvl: 1]
   管理事務所：お金…保証金のことですね。まず申込書を確認します。 #explain: refundable_deposit
 -

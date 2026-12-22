@@ -77,7 +77,7 @@ Mira pandang anda dan senyum. #explain: keep_the_peace
   ~ rel_family += 1
 * {band >= 3} [Apa kata bergilir-gilir? Jess mulakan pertunjukan, dan Puan Tan nyalakan yang terakhir, yang paling besar. #tone: warm #lvl: 3 #ladder: take_turns #speak #vocab: bergilir-gilir]
   ~ rel_family += 1
-* {band == 4} [Bagaimana kalau kamu bergilir-gilir? Jess membuka pertunjukan kerana dia pakar, dan Puan Tan mendapat bahagian penutup, yang sebenarnya paling penting. #tone: warm #lvl: 4 #ladder: take_turns #speak #vocab: bergilir-gilir]
+* {band == 4} [Jess buka, dia kan pakar. Tapi penutupnya mesti Puan Tan, baru kemas. Adil, kan? #tone: warm #lvl: 4 #ladder: take_turns #speak]
   ~ rel_family += 1
 -
 Jess pasang yang pertama sambil sengih. Di akhir, Puan Tan, yang kata bunga api "tiada dalam jadual", diam-diam nyalakan yang terakhir sendiri.

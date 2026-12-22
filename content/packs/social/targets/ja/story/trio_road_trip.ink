@@ -29,7 +29,7 @@ VAR rel_family = 0
   -> agreed
 + {band >= 2} [部長は早く出たい、ミウは音楽、彩花は変な像ですね。7時に出て、それぞれ1回ずつ寄って、音楽はミウが選ぶのはどうですか。皆さん、それでいいですか。 #tone: warm #lvl: 3 #ladder: trip_plan #speak]
   -> agreed
-+ {band >= 3} [整理しますと、部長は早めの出発、ミウはライブ、彩花は最高に変な像。7時ちょうどに出発して寄り道は2回、BGMはミウに任せる、ということでいかがでしょうか。 #tone: warm #lvl: 4 #ladder: trip_plan #speak #vocab: 整理する]
++ {band >= 3} [部長は早起き、ミウはライブ、彩花は変な像。7時きっかりに出て寄り道二回、曲はミウの担当。これでどう？ #tone: warm #lvl: 4 #ladder: trip_plan #speak #vocab: 整理する]
   -> agreed
 
 = agreed
@@ -62,7 +62,7 @@ VAR rel_family = 0
   -> clear
 + {band >= 2} [すみません、「満タン返し」について教えていただけますか。ガソリンを満タンにしてから返す、という意味でしょうか。 #tone: warm #lvl: 3 #ladder: check_policy #speak #vocab: 満タン]
   -> clear
-+ {band >= 3} [念のため確認させてください。「満タン返し」というのは、今満タンなので、満タンにして返却し、そうでない場合は料金がかかる、ということでしょうか。 #tone: warm #lvl: 4 #ladder: check_policy #speak #vocab: 返却]
++ {band >= 3} [つまり、満タンで借りて、満タンで返す。減ってたら追加料金、ですよね。 #tone: warm #lvl: 4 #ladder: check_policy #speak #vocab: 返却]
   -> clear
 
 = clear

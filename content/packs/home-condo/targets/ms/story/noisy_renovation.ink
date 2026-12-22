@@ -16,7 +16,7 @@ Puan Lee: Oh, helo! Awak jiran sebelah, kan? Maaf ya, bising sangat, kan? Kami t
   ~ rel_lee += 1
 * {band >= 3} [Maaf mengganggu. Saya bekerja dari rumah pada hari Sabtu, dan bunyi gerudi agak kuat. Bolehkah mula lewat sedikit? #tone: warm #lvl: 3 #ladder: raise_noise #speak]
   ~ rel_lee += 1
-* {band == 4} [Maaf, saya terpaksa bangkitkan hal ini, tetapi saya bekerja dari rumah pada hari Sabtu dan bunyi gerudi menyukarkan saya membuat panggilan. Bolehkah kerja yang paling bising dimulakan selepas pukul 10? #tone: warm #lvl: 4 #ladder: raise_noise #speak #vocab: menyukarkan]
+* {band == 4} [Tak apa, Puan Lee, saya faham. Cuma Sabtu saya kerja dari rumah, ada mesyuarat. Yang paling bising tu, boleh mula lepas pukul 10? #tone: warm #lvl: 4 #ladder: raise_noise #speak #vocab: menyukarkan]
   ~ rel_lee += 1
 * [Stop bunyi itu sekarang. #tone: blunt #lvl: 1]
   ~ rel_lee -= 1

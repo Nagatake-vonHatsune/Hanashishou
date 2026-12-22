@@ -1,0 +1,142 @@
+{
+  "report_problem": [
+    {"text": "Ada air di siling saya. Air turun ke atas.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "Water comes down: \"turun dari atas\". \"Ke atas\" is up.", "ja": "水は上から落ちます：turun dari atas。ke atas は「上へ」です。"}},
+    {"text": "Helo, maaf ganggu, tak urgent pun. Ada air sikit di siling, tapi kalau sibuk minggu depan pun tak apa.", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "You've told her to come next week. If it's getting worse, say so; reporting a leak isn't a favour.", "ja": "「来週でもいい」と言っています。悪化しているなら伝えましょう。水漏れの連絡は遠慮する話ではありません。"}}
+  ],
+  "decline_slot": [
+    {"text": "Saya tidak lapang esok kemarin. Boleh datang selepas pukul 6?", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Esok\" is tomorrow; \"kemarin\" is a past day. Use one.", "ja": "esok は明日、kemarin は過ぎた日です。一つだけ使います。"}},
+    {"text": "Esok petang ya... saya cuba dululah. Kalau tak sempat, tengoklah macam mana nanti.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "\"Saya cuba\" and \"tengoklah\" are a gentle no to a friend, but she'll book the man. Say you're at work, then offer a time.", "ja": "「なんとかやってみます」は遠回しな断りですが、予約されてしまいます。仕事だと言い、別の時間を出します。"}}
+  ],
+  "check_understanding": [
+    {"text": "Okey. Dua hari, guna bilik air ini saja.", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "That means only use this bathroom. He said don't use it: \"jangan guna\".", "ja": "「この浴室だけ使う」という意味です。使わないように言われました：jangan guna."}},
+    {"text": "Okey, dua hari. Kalau mandi sekejap-sekejap tu tak apa, kan? Saya buka air perlahan saja.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "You say \"okey\" and then break it. He'll think you agreed, and the leak will go on.", "ja": "okey と言いながら守らないつもりです。承知したと思われ、水漏れが続きます。"}}
+  ],
+  "raise_noise": [
+    {"text": "Bunyi itu bising. Berhenti sekarang.", "bands": [1, 2], "tone": "neutral", "kind": "rude", "why": {"en": "Too strong for a neighbour. Add \"tolong\" and a time: \"Tolong mula lepas pukul 10.\"", "ja": "隣人には強すぎます。tolong と時間を付けます：Tolong mula lepas pukul 10."}},
+    {"text": "Rajinnya kontraktor puan, pagi-pagi lagi dah mula! Bergegar cawan kopi saya tadi, haha.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "You're hoping she'll understand the hint. Some will; she may laugh and drill on. Say what you need, warmly.", "ja": "遠回しな皮肉です。笑って終わるかもしれません。温かく、でもはっきり頼みましょう。"}}
+  ],
+  "remind_politely": [
+    {"text": "Tolong cakap kontraktor: pukul 10 petang mula.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "10 in the morning is \"pukul 10 pagi\".", "ja": "午前10時は pukul 10 pagi です。"}},
+    {"text": "Tak apalah, Puan Lee. Saya ni siapalah nak larang. Biarlah saya buat kerja di tangga saja.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "\"Saya ni siapalah\" is \"merajuk\": sulking politely. She'll feel guilty and still not know what to do.", "ja": "saya ni siapalah は、すねて見せる言い方です。罪悪感を与えるだけで、何をすればよいか伝わりません。"}}
+  ],
+  "introduce_self": [
+    {"text": "Helo. Saya Kenji. Saya tinggal ke 12-3A.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "Living in a place takes \"di\": \"tinggal di 12-3A\".", "ja": "住んでいる場所には di を使います：tinggal di 12-3A."}},
+    {"text": "Ya, aku Kenji, baru pindah. Kau pula tinggal mana? Dah lama duduk sini?", "bands": [3, 4], "tone": "neutral", "kind": "register", "why": {"en": "\"Aku\" and \"kau\" are for close friends. To an older neighbour at first meeting, use \"saya\" and \"encik\".", "ja": "aku / kau は親しい友人用です。初対面の年上の隣人には saya と encik を使います。"}}
+  ],
+  "small_talk_answer": [
+    {"text": "Saya datang Jepun. Saya kerja di KL.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Saya datang Jepun\" sounds like you came to Japan. Say \"Saya dari Jepun.\"", "ja": "「日本に来た」と聞こえます。出身は Saya dari Jepun です。"}},
+    {"text": "Dari Osaka. Sana lain sikit, semua orang ikut peraturan. Sini... biasalah, kan, encik pun tahu.", "bands": [3, 4], "tone": "warm", "kind": "face", "why": {"en": "\"Biasalah\" invites him to agree that his country is messy. Too soon, and it's his home. Ask about him.", "ja": "「ここは、まあね」と、相手の国の悪口に誘っています。初対面では、相手のことを尋ねましょう。"}}
+  ],
+  "ask_rules": [
+    {"text": "Saya buang di mana sampah?", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "The order is \"Saya buang sampah di mana?\"", "ja": "語順は Saya buang sampah di mana? です。"}},
+    {"text": "Encik, orang sini memang letak sampah tepi lif ke? Di Jepun kami asingkan semua.", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "You wanted the rule, but it sounds like a comparison he loses. Ask only where and how.", "ja": "規則を聞きたいのに、比べて見下しているように聞こえます。場所と分け方だけ尋ねましょう。"}}
+  ],
+  "settling_in": [
+    {"text": "Ya, terima kasih. Tempat ini adalah bagus.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "No \"adalah\" before a describing word: \"Tempat ini bagus.\"", "ja": "形容詞の前に adalah は不要です：Tempat ini bagus."}},
+    {"text": "Bolehlah. Lif lambat, air pun kecil, tapi nak buat macam mana, dah sewa setahun.", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "\"Bolehlah\" means \"just about\". He asked kindly; start with one thing you like. The lift can wait.", "ja": "bolehlah は「まあ、なんとか」です。親切な質問なので、まず気に入った点を一つ言いましょう。"}}
+  ],
+  "steer_back": [
+    {"text": "Haha! Encik, ada bungkusan saya di pintu kamu?", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "You called him \"encik\", so stay polite: \"di pintu encik\", not \"kamu\".", "ja": "encik と呼んだら、最後まで encik です。kamu は使いません：di pintu encik."}},
+    {"text": "Oh, ya ke. Encik, saya nak cepat sebenarnya. Bungkusan saya ada dengan encik tak?", "bands": [3, 4], "tone": "neutral", "kind": "timing", "why": {"en": "\"Saya nak cepat\" shuts his story down, and \"ada dengan encik\" sounds like he took it. React first, then ask.", "ja": "話を打ち切ったうえに、彼が持って行ったように聞こえます。まず反応して、それから尋ねましょう。"}}
+  ],
+  "thank_neighbour": [
+    {"text": "Terima kasih banyak! Encik sangat baik sekali.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "\"Sangat\" and \"sekali\" do the same job. Use one: \"baik sekali\".", "ja": "sangat と sekali は同じ働きです。一つだけ使います：baik sekali."}},
+    {"text": "Ha, ada pun! Dari semalam saya cari. Kenapa tak ketuk pintu saya? Tapi terima kasihlah.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "\"Kenapa tak ketuk\" and \"terima kasihlah\" turn thanks into a telling-off. He kept it safe for you.", "ja": "「どうしてノックしなかったの」で、お礼が小言になっています。預かってくれた人です。"}}
+  ],
+  "register_visitor": [
+    {"text": "Ibu bapa saya datang pada Sabtu hari. Boleh mereka parkir sini?", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "The order is \"hari Sabtu\".", "ja": "語順は hari Sabtu です。"}},
+    {"text": "Bang, Sabtu ni tolong simpankan satu petak depan untuk mak ayah saya, ya. Mereka dah tua.", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "You've asked him to break the queue, and used your parents to do it. Ask how visitors' cars are registered.", "ja": "親を理由に、特別扱いを頼んでいます。来客の車の登録方法を尋ねましょう。"}}
+  ],
+  "spell_plate": [
+    {"text": "W, V, A, lapan, satu, satu, dua.", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "The plate is 8-8-1-2: \"lapan, lapan, satu, dua\".", "ja": "ナンバーは 8812 です：lapan, lapan, satu, dua."}},
+    {"text": "WVA 8812. Senang saja, tulis sajalah. Takkan nak eja satu-satu?", "bands": [3, 4], "tone": "neutral", "kind": "timing", "why": {"en": "He asked because letters are easy to mishear. If he writes it wrong, your parents wait outside.", "ja": "聞きまちがえやすいから確かめているのです。まちがえると、ご両親が外で待つことになります。"}}
+  ],
+  "thank_guard": [
+    {"text": "Terima kasih untuk tolong mereka kepada saya hari Sabtu.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "Say \"Terima kasih sebab tolong saya hari Sabtu.\"", "ja": "Terima kasih sebab tolong saya hari Sabtu と言います。"}},
+    {"text": "Terima kasih, bang. Kali ni okeylah, tak macam jiran saya, tetamu dia kena halau hari tu!", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "You've thanked him and reminded him of a mistake together. Leave the neighbour out.", "ja": "お礼といっしょに、過去の失敗を持ち出しています。隣人の話は不要です。"}}
+  ],
+  "dispute_marks": [
+    {"text": "Maaf, tapi kesan itu sudah ada nanti.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Nanti\" is later. It was there before: \"sudah ada dulu\".", "ja": "nanti は「あとで」です。前からあったので sudah ada dulu です。"}},
+    {"text": "Mana ada! Kesan ni dari dulu lagi. Puan jangan nak reka-reka cerita semata-mata nak potong deposit.", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "\"Reka-reka cerita\" calls her a liar. She may just not remember. Say you understand, then show the photo.", "ja": "「話を作るな」とうそつき扱いです。覚えていないだけかもしれません。理解を示して、写真を見せます。"}}
+  ],
+  "show_photos": [
+    {"text": "Saya ada gambar dari hari pertama. Tengok, kesan ini tiada.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Tiada\" says the mark isn't there. You need \"ada\".", "ja": "tiada だと「跡がない」になります。ada と言います。"}},
+    {"text": "Ha, tengok betul-betul, puan. Siapa yang betul sekarang? Tarikh pun ada tu.", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "You've won with the photo. \"Siapa yang betul sekarang\" makes her lose in front of you, and she holds the deposit.", "ja": "写真でもう勝っています。「どちらが正しい？」と追いつめると、敷金を持っている相手を怒らせます。"}}
+  ],
+  "confirm_refund": [
+    {"text": "Terima kasih, Puan Ong. Boleh hantar kepada mesej?", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "A message is the way you send it: \"dalam mesej\" or \"melalui mesej\".", "ja": "メッセージは手段です：dalam mesej か melalui mesej と言います。"}},
+    {"text": "Terima kasih, puan. Tapi saya nak hitam putih, ya. Bukan apa, takut nanti puan lupa lagi.", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "\"Takut puan lupa lagi\" reminds her of the argument you've just finished. Offer to write the message yourself.", "ja": "「また忘れると困るので」と、終わった話をむし返しています。自分がメッセージを送ると申し出ましょう。"}}
+  ],
+  "ask_breakdown": [
+    {"text": "RM450 murah. Untuk apa?", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "\"Murah\" is cheap. You think it's a lot: \"mahal\".", "ja": "murah は「安い」です。高いと思うなら mahal です。"}},
+    {"text": "RM450? Encik ingat saya orang luar, saya tak tahu harga ke?", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "You may be right, but it accuses him before he has explained. Ask what's in the 450; the list will tell you.", "ja": "正しくても、説明の前に責めています。内訳を聞けば、妥当かどうかわかります。"}}
+  ],
+  "ask_each": [
+    {"text": "Saya faham. Tapi satu setiap berapa?", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "The order is \"setiap satu berapa?\"", "ja": "語順は setiap satu berapa? です。"}},
+    {"text": "Semua orang bayar sama? Kawan saya RM200 saja, siap minum teh lagi dengan tukang tu.", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "Now you're arguing about your friend's aircon. Ask for each price on yours.", "ja": "友人のエアコンの話で言い争いになります。自分の分の内訳を尋ねましょう。"}}
+  ],
+  "propose_step": [
+    {"text": "Jadi, servis dan tambah gas dulu. Itu RM270, betul?", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "The gas can wait. RM270 is the service and the drain part: \"servis dan alat salur air\".", "ja": "ガスは後でよいです。270は点検と排水部品です：servis dan alat salur air."}},
+    {"text": "Ha, tadi nak caj gas juga, sekarang kata tak perlu pula. Buat yang RM270 tu sajalah.", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "He was honest just now, and you've punished him for it. Propose the first step and he'll look after you.", "ja": "正直に話してくれたのに、それを責めています。まず最初の作業を提案しましょう。"}}
+  ],
+  "apologise_block": [
+    {"text": "Maaf! Ya, itu kereta saya. Saya alih sudah.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Alih sudah\" says it's done, but it's still there. Say \"Saya alih sekarang.\"", "ja": "alih sudah は「もう動かした」です。まだなので Saya alih sekarang と言います。"}},
+    {"text": "Maaf, encik, sekejap saja sebenarnya. Petak lain semua penuh, saya pun tak ada pilihan tadi.", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "An apology with \"sebenarnya\" and \"tak ada pilihan\" is a defence. Move the car; explain tomorrow with kuih.", "ja": "言い訳になっています。まず車を動かして、説明は明日お菓子といっしょにしましょう。"}}
+  ],
+  "own_it": [
+    {"text": "Encik betul. Saya lewat. Encik alih sekarang.", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "It's your car, so you move it: \"Saya alih sekarang.\"", "ja": "動かすのは自分の車です：Saya alih sekarang."}},
+    {"text": "Mesyuarat dengan siapa, encik? Kalau ikut MRR2 sempat lagi ni, pagi-pagi tak sesak sangat.", "bands": [3, 4], "tone": "warm", "kind": "timing", "why": {"en": "You're giving him advice from the driver's seat of the car that blocks him. Say sorry and move.", "ja": "道をふさいだまま助言しています。謝って、すぐ動かしましょう。"}}
+  ],
+  "make_amends": [
+    {"text": "Hai, Encik Hassan. Maaf untuk esok pagi. Ini untuk encik.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "\"Esok pagi\" is tomorrow morning. It was \"pagi tadi\".", "ja": "esok pagi は「明日の朝」です。今朝は pagi tadi です。"}},
+    {"text": "Encik Hassan! Nah, kuih. Pagi tadi kira selesailah, ya? Kosong-kosong!", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "\"Kosong-kosong\" (we're even) is his to say, not yours. Give the kuih, ask about the meeting, and wait.", "ja": "kosong-kosong（おあいこ）は相手が言う言葉です。お菓子を渡して、会議のことを尋ねましょう。"}}
+  ],
+  "raise_dog": [
+    {"text": "Helo, Puan Lee. Anjing puan bising. Tolong buang.", "bands": [1, 2], "tone": "neutral", "kind": "rude", "why": {"en": "\"Buang\" means throw away! Start with \"maaf ganggu\" and say when he barks.", "ja": "buang は「捨てる」です！まず「おじゃましてすみません」と言い、ほえる時間を伝えます。"}},
+    {"text": "Puan Lee, bukan saya nak mengadu, tapi satu tingkat ni dah bercakap pasal anjing puan. Baik puan tahu dari saya.", "bands": [3, 4], "tone": "warm", "kind": "face", "why": {"en": "\"Satu tingkat dah bercakap\" shames her in front of everyone. Speak for yourself: when, and how it affects you.", "ja": "「階のみんなが話題にしている」と恥をかかせています。自分がいつ、どう困っているかだけ話します。"}}
+  ],
+  "suggest_fix": [
+    {"text": "Saya faham. Dia sunyi. Mungkin ada orang bawa jalan waktu tengah malam?", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "\"Tengah malam\" is midnight. Midday is \"tengah hari\".", "ja": "tengah malam は真夜中です。昼は tengah hari です。"}},
+    {"text": "Saya faham, puan. Tapi kalau dah tahu sibuk, kenapa bela anjing? Kesian dia, puan.", "bands": [3, 4], "tone": "warm", "kind": "face", "why": {"en": "You start with \"faham\" and end with a judgement. She needs an idea for tomorrow, not a question about last year.", "ja": "「わかります」のあとに責めています。必要なのは批判ではなく、明日できる案です。"}}
+  ],
+  "report_back": [
+    {"text": "Dia sangat gembira! Dan senyap sebelum jalan. Terima kasih.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "He was quiet after the walk: \"lepas jalan\". \"Sebelum\" is before.", "ja": "静かだったのは散歩の後です：lepas jalan。sebelum は「前」です。"}},
+    {"text": "Okey dia. Tengok, senang saja kan sebenarnya, puan? Kalau dari dulu buat macam ni...", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "\"Kalau dari dulu\" leaves the blame hanging in the air. She did it; say how well it worked.", "ja": "「もっと早くやっていれば」という非難が残ります。うまくいったことをほめましょう。"}}
+  ],
+  "book_facility": [
+    {"text": "Saya nak tempah tempat BBQ. Sabtu malam lepas.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Sabtu lepas\" is last Saturday. For the coming one, say \"Sabtu ini\".", "ja": "Sabtu lepas は「先週の土曜」です。今度の土曜は Sabtu ini です。"}},
+    {"text": "Selamat pagi. Sabtu ni kami nak guna tempat BBQ. Kalau ada orang lain tempah, boleh cakap dengan saya.", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "You've taken it before asking, and sent the others to argue with you. Ask if it's free.", "ja": "尋ねる前に使うと決めています。まず空いているか聞きましょう。"}}
+  ],
+  "give_details": [
+    {"text": "15 orang. Dari pukul 6 sampai 10 pagi.", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "10 at night is \"10 malam\". \"10 pagi\" is the next morning!", "ja": "夜10時は 10 malam です。10 pagi だと翌朝になります！"}},
+    {"text": "Dalam sepuluh ke tiga puluh orang, tengoklah siapa datang. Habis... bila dah habis, habislah.", "bands": [3, 4], "tone": "neutral", "kind": "stance", "why": {"en": "Funny with friends. For a form, she needs one number and one time, or she can't approve it.", "ja": "友人には面白い返事ですが、書類には人数と終わる時間が必要です。"}}
+  ],
+  "ask_refund": [
+    {"text": "Hai. Boleh saya bayar deposit saya? Kami sudah kemas.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "You want it back, not to pay again: \"ambil deposit saya\".", "ja": "払うのではなく、返してもらいます：ambil deposit saya."}},
+    {"text": "Selamat pagi. Deposit saya RM100. Saya dah ambil gambar siap-siap, takut nanti ada yang kata kotor.", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "\"Takut nanti ada yang kata\" accuses them before they've looked. \"Kalau nak tengok\" offers the same photos kindly.", "ja": "見る前から疑っています。「よかったら見てください」と言えば、同じ写真が親切になります。"}}
+  ],
+  "ask_parcel": [
+    {"text": "Helo. Barang saya ada di sini. Boleh awak ambil?", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Awak ambil\" asks him to take it. You collect it: \"Boleh saya ambil?\"", "ja": "awak ambil だと相手が取ることになります。Boleh saya ambil? です。"}},
+    {"text": "Bang, barang saya dari pagi kan di sini? Kenapa tak call saya?", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "He looks after parcels for the whole block. \"Kenapa tak call\" makes a favour into a fault.", "ja": "棟全体の荷物を預かっている人です。「なぜ電話しなかった」と、好意を落ち度にしています。"}}
+  ],
+  "give_unit": [
+    {"text": "Unit B-3-12.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "It's B-12-3: floor twelve, unit three.", "ja": "B-12-3 です。12階の3号室です。"}},
+    {"text": "B-12-3, bang. Hari-hari lalu depan ni, takkan tak ingat lagi?", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "Said with a big laugh it could pass, but it still scolds his memory. There are hundreds of units.", "ja": "笑って言っても、記憶力を責めています。部屋は何百もあります。"}}
+  ],
+  "ask_second": [
+    {"text": "Maaf. Saya ada kotak dua buah-buah, kan?", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "Say \"dua buah kotak\" or just \"dua kotak\".", "ja": "dua buah kotak か dua kotak と言います。"}},
+    {"text": "Satu saja? Pelik. Semalam aplikasi kata dua. Ada sesiapa lagi pegang barang di sini?", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "\"Ada sesiapa lagi pegang barang\" hints at a thief. A small box is easy to miss; ask him to look again.", "ja": "「ほかにだれが触るの」と盗みを疑っています。小さい箱は見落としやすいので、もう一度見てもらいましょう。"}}
+  ],
+  "report_fault": [
+    {"text": "Hai. Internet saya tak boleh guna. Sejak esok.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Esok\" is tomorrow. It started \"sejak pagi tadi\".", "ja": "esok は明日です。sejak pagi tadi（今朝から）と言います。"}},
+    {"text": "Hai, internet mati lagi. Bulan ni dah berapa kali entah. Bayar tiap-tiap bulan, tapi hari-hari macam ni.", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "All true, maybe, but she still can't start. Give the time and the red light; the complaint works better after.", "ja": "本当でも、これでは対応を始められません。時間と赤いランプを先に伝え、苦情はその後にします。"}}
+  ],
+  "already_tried": [
+    {"text": "Belum. Saya tutup dan buka. Lampu masih merah.", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "\"Belum\" is not yet. You've done it: \"Sudah.\"", "ja": "belum は「まだ」です。もうやったので Sudah です。"}},
+    {"text": "Dah, dah. Saya tekan macam-macam dah tadi, cabut sana cabut sini, semua tak jadi.", "bands": [3, 4], "tone": "neutral", "kind": "stance", "why": {"en": "\"Macam-macam\" sounds busy, but she can't cross anything off her list. Say exactly what and how long.", "ja": "「いろいろ」では何も除外できません。何をどのくらいしたか、具体的に言います。"}}
+  ],
+  "confirm_slot": [
+    {"text": "Ya, pukul 2 hingga 4 okey. Saya tak ada di rumah.", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "Then he can't come in! Say \"Saya ada di rumah.\"", "ja": "それでは入れません！Saya ada di rumah（家にいます）と言います。"}},
+    {"text": "Dua sampai empat? Betul ke ni? Hari tu pun kata pukul dua, sampai ke malam saya tunggu.", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "\"Betul ke ni?\" brings back an old complaint just when she has helped you. Say yes and ask for a call before he comes.", "ja": "助けてくれた直後に、昔の不満を持ち出しています。承知して、「来る前に電話を」と頼みましょう。"}}
+  ]
+}

@@ -16,7 +16,7 @@ VAR rel_hotel = 0
   ~ rel_hotel += 1
 * {band >= 3} [はい、リーの名前で2泊予約しているんですが。 #tone: warm #lvl: 3 #ladder: check_in #speak #vocab: 泊]
   ~ rel_hotel += 1
-* {band == 4} [こんばんは。先週インターネットで予約いたしました、リーと申します。2泊でお願いしております。 #tone: warm #lvl: 4 #ladder: check_in #speak #vocab: 泊]
+* {band == 4} [リーです。2泊でお願いします。 #tone: warm #lvl: 4 #ladder: check_in #speak #vocab: 泊]
   ~ rel_hotel += 1
 * [部屋。リー。 #tone: blunt #lvl: 1]
   ~ rel_hotel -= 1
@@ -46,7 +46,7 @@ VAR rel_hotel = 0
 + {band >= 2} [もし可能でしたら、エレベーターから離れた部屋にしていただけますか。眠りが浅いもので。 #tone: warm #lvl: 3 #ladder: ask_room #speak]
   ~ rel_hotel += 1
   -> room
-+ {band >= 3} [恐れ入りますが、エレベーターから離れた、できれば上の階のお部屋に変えていただくことは可能でしょうか。眠りが浅いもので。難しければ、このままで結構です。 #tone: warm #lvl: 4 #ladder: ask_room #speak]
++ {band >= 3} [できれば、エレベーターから離れた部屋にしてもらえますか。眠りが浅くて。無理なら大丈夫です。 #tone: warm #lvl: 4 #ladder: ask_room #speak]
   ~ rel_hotel += 1
   -> room
 
@@ -77,7 +77,7 @@ VAR rel_hotel = 0
 * {band <= 2} [13時にチェックアウトしてもいいですか。 #tone: neutral #lvl: 1 #ladder: late_checkout #speak]
 * {band <= 3} [812号室のリーです。少し遅く、13時にチェックアウトできますか。 #tone: warm #lvl: 2 #ladder: late_checkout #speak #vocab: チェックアウト]
 * {band >= 3} [812号室のリーです。13時ごろまでレイトチェックアウトをお願いすることはできますか。新幹線が15時なので。 #tone: warm #lvl: 3 #ladder: late_checkout #speak #vocab: レイトチェックアウト]
-* {band == 4} [812号室のリーと申します。恐れ入りますが、13時ごろまでのレイトチェックアウトは可能でしょうか。新幹線が15時発なもので。 #tone: warm #lvl: 4 #ladder: late_checkout #speak #vocab: レイトチェックアウト]
+* {band == 4} [812のリーです。明日、13時くらいまで部屋にいられますか。新幹線が15時なんです。 #tone: warm #lvl: 4 #ladder: late_checkout #speak]
 -
 フロント：13時まででしたら、追加料金なしで承ります。どうぞごゆっくりお過ごしください。
 ひとつのことを、時間と理由を添えて頼みました。 #pattern: request #framework: request_reason_deadline

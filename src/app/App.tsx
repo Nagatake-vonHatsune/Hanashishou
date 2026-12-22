@@ -175,7 +175,7 @@ export function App() {
         screen = <FromKatakata ui={route.ui} />;
         break;
       case 'class':
-        screen = <ClassLessonScreen id={route.id} key={route.id ?? 'list'} />;
+        screen = <ClassLessonScreen id={route.id} print={route.print} key={`${route.id ?? 'list'}/${route.print ?? ''}`} />;
         break;
       default:
         screen = <Home />;

@@ -10,7 +10,7 @@ VAR rel_singer = 0
 * {band <= 2} [うん！黒糖ミルクティー、甘さ控えめ、氷なしね。 #tone: warm #lvl: 1 #ladder: repeat_order #speak #vocab: 甘さ控えめ]
 * {band <= 3} [いいよ！黒糖ミルクティーで、甘さ控えめ、氷なしだよね？ #tone: warm #lvl: 2 #ladder: repeat_order #speak #vocab: 氷なし]
 * {band >= 3} [任せて！黒糖ミルクティーの甘さ控えめで、氷なし、で合ってる？ #tone: warm #lvl: 3 #ladder: repeat_order #speak #vocab: 甘さ控えめ]
-* {band == 4} [喜んで！黒糖ミルクティーを一つ、甘さ控えめの氷抜きね。のどのためにも、常温がいいもんね。 #tone: warm #lvl: 4 #ladder: repeat_order #speak]
+* {band == 4} [黒糖ミルクティー、甘さ控えめ、氷なし。のど優先ね。行ってくる！ #tone: warm #lvl: 4 #ladder: repeat_order #speak]
 * [わかった。 #tone: blunt #lvl: 1]
   ~ rel_singer -= 1
   歌手：えっと…ちゃんと覚えてる？ #explain: repeat_an_order
@@ -35,7 +35,7 @@ VAR rel_singer = 0
   -> ordered
 + {band >= 2} [黒糖ミルクティーを一つお願いします。甘さは控えめ、氷なしにしてもらえますか。 #tone: warm #lvl: 3 #ladder: order_drink #speak]
   -> ordered
-+ {band >= 3} [黒糖ミルクティーを一つお願いいたします。甘さは25%で、氷はなしでお願いできますか。 #tone: warm #lvl: 4 #ladder: order_drink #speak]
++ {band >= 3} [黒糖ミルクティー、甘さ25％、氷なしで。 #tone: warm #lvl: 4 #ladder: order_drink #speak]
   -> ordered
 
 = ordered

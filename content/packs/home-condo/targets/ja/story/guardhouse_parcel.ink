@@ -10,7 +10,7 @@ VAR rel_guard = 0
 * {band <= 2} [こんばんは。荷物がありますか。 #tone: warm #lvl: 1 #ladder: ask_parcel #speak]
 * {band <= 3} [こんばんは。わたしの荷物があると思うんですが、受け取ることはできますか。 #tone: warm #lvl: 2 #ladder: ask_parcel #speak #vocab: 受け取る]
 * {band >= 3} [こんばんは。荷物を預かっていただいていると通知が来たので、受け取りに来ました。 #tone: warm #lvl: 3 #ladder: ask_parcel #speak #vocab: 通知]
-* {band == 4} [夜分に失礼いたします。こちらで荷物を預かっていただいているとの通知をいただきまして、受け取りに伺いました。 #tone: warm #lvl: 4 #ladder: ask_parcel #speak #vocab: 通知]
+* {band == 4} [こんばんは。荷物が届いたって通知が来たんですけど。 #tone: warm #lvl: 4 #ladder: ask_parcel #speak #vocab: 通知]
 * [荷物。ください。 #tone: blunt #lvl: 1]
   ~ rel_guard -= 1
   管理人：荷物…どちらのお部屋の方ですか。 #explain: give_your_unit
@@ -34,7 +34,7 @@ VAR rel_guard = 0
   -> found
 + {band >= 2} [B棟の1203号室です。12階の3号室です。 #tone: warm #lvl: 3 #ladder: give_unit #speak #vocab: 号室]
   -> found
-+ {band >= 3} [B棟1203号室で届いているかと思います。12階の3号室です。 #tone: warm #lvl: 4 #ladder: give_unit #speak #vocab: 号室]
++ {band >= 3} [Bの1203、リーです。 #tone: warm #lvl: 4 #ladder: give_unit #speak]
   -> found
 
 = found
@@ -62,7 +62,7 @@ VAR rel_guard = 0
 * {band <= 2} [すみません。荷物は二つですよね。 #tone: warm #lvl: 1 #ladder: ask_second #speak]
 * {band <= 3} [すみません、荷物は二つだと思うんですが、小さいほうはどこですか。 #tone: warm #lvl: 2 #ladder: ask_second #speak]
 * {band >= 3} [すみません、たしか二つあったと思うんですが。大きい箱と、小さい箱が。 #tone: warm #lvl: 3 #ladder: ask_second #speak]
-* {band == 4} [恐れ入ります、念のための確認ですが、大きい箱のほかに、小さいお荷物ももう一つあったかと思うのですが。 #tone: warm #lvl: 4 #ladder: ask_second #speak]
+* {band == 4} [あれ、もう一つ、小さいのがありませんでしたか。 #tone: warm #lvl: 4 #ladder: ask_second #speak]
 * [もう一つは？ #tone: blunt #lvl: 1]
   管理人：はいはい、今探してますよ。
 -

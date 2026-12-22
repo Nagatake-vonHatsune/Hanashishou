@@ -65,7 +65,7 @@ First, how long is Mochi alone each day? #recall: alone
 * {band <= 2} [He was very happy! And it was quiet after the walk. Thank you. #tone: warm #lvl: 1 #ladder: report_back #speak]
 * {band <= 3} [He loved it! And it was much quieter in the afternoon, so thank you for booking the walker. #tone: warm #lvl: 2 #ladder: report_back #speak]
 * {band >= 3} [He had a great time! And the afternoon was so much quieter, so the walker idea's clearly working. Thanks for sorting it so quickly. #tone: warm #lvl: 3 #ladder: report_back #speak]
-* {band == 4} [He had a whale of a time! The afternoon was noticeably quieter too, so I think the walker's made all the difference. Thanks for acting on it so quickly. #tone: warm #lvl: 4 #ladder: report_back #speak #vocab: make all the difference]
+* {band == 4} [He loved it! And it was so quiet this afternoon, I almost missed him. The walker's made all the difference. #tone: warm #lvl: 4 #ladder: report_back #speak #vocab: make all the difference]
 -
 Send a friendly follow-up. Build it word by word. #game: sentence_builder:dog_next_front
 Mrs Lee: Next Wednesday, then! Mochi says thank you. 🐶

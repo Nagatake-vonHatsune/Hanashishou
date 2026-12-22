@@ -10,7 +10,7 @@ Mr Hassan: Is this your car? I've been waiting fifteen minutes! #explain: apolog
 * {band <= 2} [Sorry! Yes, it's my car. I will move it now. #tone: warm #lvl: 1 #ladder: apologise_block #speak]
 * {band <= 3} [I'm so sorry, Mr Hassan! That's my car. I'll move it right now. #tone: warm #lvl: 2 #ladder: apologise_block #speak]
 * {band >= 3} [I'm really sorry, Mr Hassan, that's mine. I was carrying boxes up and lost track of time. I'll move it right away. #tone: warm #lvl: 3 #ladder: apologise_block #speak #vocab: lose track of time]
-* {band == 4} [I'm so sorry, Mr Hassan; that's entirely my fault. I was hauling boxes upstairs and completely lost track of time. Let me move it this second. #tone: warm #lvl: 4 #ladder: apologise_block #speak #vocab: lose track of time]
+* {band == 4} [Mr Hassan, I'm so sorry. My fault entirely. Moving it now. #tone: warm #lvl: 4 #ladder: apologise_block #speak]
 * [Relax, it's only five minutes. #tone: blunt #lvl: 1]
   ~ rel_hassan -= 1
   Mr Hassan: Five?! Fifteen! #explain: apology_brief
@@ -34,7 +34,7 @@ Mr Hassan: Is this your car? I've been waiting fifteen minutes! #explain: apolog
   -> moved
 + {band >= 2} [You're completely right, and I'm sorry I've made you late. It won't happen again. I'm moving it now. #tone: warm #lvl: 3 #ladder: own_it #speak]
   -> moved
-+ {band >= 3} [You're absolutely right, and I'm sorry I've made you late for your meeting. It won't happen again; I'm moving it now. #tone: warm #lvl: 4 #ladder: own_it #speak]
++ {band >= 3} [You're right, and I've made you late. I'm so sorry. Ten seconds and you're out. #tone: warm #lvl: 4 #ladder: own_it #speak]
   -> moved
 
 = moved

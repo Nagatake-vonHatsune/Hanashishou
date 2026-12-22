@@ -12,7 +12,7 @@ Klinik Gigi: Selamat pagi, Smile Dental. Boleh saya bantu?
 * {band <= 2} [Saya hendak jumpa doktor gigi. #tone: neutral #lvl: 1 #ladder: book_appt #speak]
 * {band <= 3} [Helo, saya hendak buat temu janji dengan doktor gigi. #tone: warm #lvl: 2 #ladder: book_appt #speak #vocab: temu janji]
 * {band >= 3} [Hai, saya hendak tempah pemeriksaan dan cuci gigi. #tone: warm #lvl: 3 #ladder: book_appt #speak #vocab: pemeriksaan]
-* {band == 4} [Hai, saya ingin menempah pemeriksaan gigi dan pembersihan karang gigi. Salah satu gigi saya agak ngilu sejak seminggu. #tone: warm #lvl: 4 #ladder: book_appt #speak #vocab: pemeriksaan]
+* {band == 4} [Hai, nak buat temu janji. Cuci gigi, tapi sambil tu nak minta tengok sebatang gigi yang dah seminggu ngilu. #tone: warm #lvl: 4 #ladder: book_appt #speak]
 * [Doktor gigi. Hari ini. #tone: blunt #lvl: 1]
   Klinik Gigi: Hari ini penuh, tapi saya boleh tempahkan hari lain.
 -
@@ -67,7 +67,7 @@ Klinik Gigi: Baik. Bila temu janji anda sekarang? #recall: appt
 * {band <= 2} [Saya tidak boleh datang pada hari Selasa. Boleh tukar? #tone: neutral #lvl: 1 #ladder: reschedule #speak]
 * {band <= 3} [Maaf, saya tidak boleh datang pada hari Selasa. Boleh saya tukar temu janji? #tone: warm #lvl: 2 #ladder: reschedule #speak]
 * {band >= 3} [Maaf, ada urusan mendadak pada hari Selasa. Bolehkah temu janji saya dipindahkan ke hari lain lewat minggu ini? #tone: warm #lvl: 3 #ladder: reschedule #speak #vocab: urusan mendadak]
-* {band == 4} [Malangnya, ada urusan mendadak pada hari Selasa. Bolehkah temu janji saya dipindahkan ke hari Khamis atau Jumaat, sebaik-baiknya pada waktu pagi? #tone: warm #lvl: 4 #ladder: reschedule #speak #vocab: sebaik-baiknya]
+* {band == 4} [Maaf, Selasa tu saya ada hal pula. Boleh tukar ke Khamis atau Jumaat? Pagi lagi elok. #tone: warm #lvl: 4 #ladder: reschedule #speak #vocab: sebaik-baiknya]
 -
 Klinik Gigi: Tiada masalah. Khamis pukul 9.30 pagi, okey? Ingat, datang 10 minit lebih awal. #note: new_appt=Khamis pukul 9.30 pagi
 Anda beri sebab, minta tukar, dan setuju dengan masa baharu. #pattern: negotiation #framework: propose_reason_confirm

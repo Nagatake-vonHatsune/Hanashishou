@@ -38,7 +38,7 @@ Farah: Hai! Boleh tengok slaid saya sebelum saya hantar?
   -> reassured
 + {band >= 2} [Langsung tidak, bahagian yang susah sudah siap! Cuma satu ubah suai: satu perkara utama setiap slaid, dan butiran dalam nota. #tone: warm #lvl: 3 #ladder: reassure_junior #speak]
   -> reassured
-+ {band >= 3} [Sama sekali tidak; bahagian yang sukar sudah selesai. Cuma satu ubah suai: satu mesej utama bagi setiap slaid, dengan butiran dalam nota penyampai. Dua puluh minit sahaja. #tone: warm #lvl: 4 #ladder: reassure_junior #speak]
++ {band >= 3} [Eh, taklah! Yang susah semua dah siap. Satu slaid satu mesej, yang lain masuk nota. Dua puluh minit siap. #tone: warm #lvl: 4 #ladder: reassure_junior #speak]
   -> reassured
 
 = reassured
@@ -67,7 +67,7 @@ Farah: Sempat tak tunjuk kepada Encik Lim sebelum mesyuarat pelanggan? Bila ya? 
 * {band <= 2} [Ini lebih bagus! Nombornya jelas sekarang. #tone: warm #lvl: 1 #ladder: praise_result #speak]
 * {band <= 3} [Ini jauh lebih bagus! Nombornya betul-betul jelas sekarang. #tone: warm #lvl: 2 #ladder: praise_result #speak]
 * {band >= 3} [Ini peningkatan yang besar. Nombornya menonjol, dan tajuknya sendiri sudah bercerita. #tone: warm #lvl: 3 #ladder: praise_result #speak #vocab: menonjol]
-* {band == 4} [Peningkatan yang sangat ketara; nombornya jelas menonjol, dan jalan ceritanya boleh difahami melalui tajuk sahaja. #tone: warm #lvl: 4 #ladder: praise_result #speak]
+* {band == 4} [Ha, ini baru padu! Baca tajuk saja saya dah faham ceritanya. #tone: warm #lvl: 4 #ladder: praise_result #speak]
 -
 Farah: Terima kasih! Saya gementar sangat tadi.
 Galakkan dia tunjuk kepada Encik Lim. Bina ayat satu demi satu perkataan. #game: sentence_builder:show_lim_front

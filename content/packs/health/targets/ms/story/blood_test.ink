@@ -9,7 +9,7 @@ Jururawat: Selamat pagi! Awak sudah puasa sejak malam tadi, kan? #explain: be_ho
 * {band <= 2} [Maaf. Saya minum kopi pagi ini, dengan gula. #tone: warm #lvl: 1 #ladder: admit_coffee #speak]
 * {band <= 3} [Sebenarnya, maaf, saya minum kopi manis pagi ini. Saya terlupa. #tone: warm #lvl: 2 #ladder: admit_coffee #speak #vocab: terlupa]
 * {band >= 3} [Maaf, sebenarnya tidak. Saya terminum kopi manis pagi ini tanpa sedar. Adakah itu masalah? #tone: warm #lvl: 3 #ladder: admit_coffee #speak]
-* {band == 4} [Saya perlu berterus terang: saya minum kopi manis pagi ini tanpa sedar. Adakah ia akan menjejaskan keputusan? #tone: warm #lvl: 4 #ladder: admit_coffee #speak #vocab: berterus terang]
+* {band == 4} [Alamak, nurse, saya terminum kopi pagi tadi. Manis pula tu. Kena buat lain kali ke? #tone: warm #lvl: 4 #ladder: admit_coffee #speak #vocab: berterus terang]
 * [Ya. #tone: blunt #lvl: 1]
   Anda kata ya, tapi itu tak betul. Keputusan mungkin salah. #explain: be_honest_with_staff
 -
@@ -33,7 +33,7 @@ Jururawat: Terima kasih sebab beritahu. Gula itu akan ubah bacaan glukosa awak.
   -> rebooked
 + {band >= 2} [Saya lebih suka keputusan yang tepat. Boleh saya tukar ke esok pagi? #tone: warm #lvl: 3 #ladder: ask_rebook #speak]
   -> rebooked
-+ {band >= 3} [Saya tidak mahu keputusannya terjejas. Bolehkah saya menempah semula untuk awal pagi esok? #tone: warm #lvl: 4 #ladder: ask_rebook #speak]
++ {band >= 3} [Kalau macam tu, biar tepat sekali terus. Esok pagi-pagi boleh? #tone: warm #lvl: 4 #ladder: ask_rebook #speak]
   -> rebooked
 
 = rebooked
@@ -63,7 +63,7 @@ Jururawat: Dan lain kali, berapa lama perlu puasa sebelum ujian? #recall: fast
 * {band <= 2} [Terima kasih. Teruk ke? Apa saya perlu buat? #tone: warm #lvl: 1 #ladder: ask_results #speak]
 * {band <= 3} [Terima kasih sebab telefon. Teruk ke? Saya perlu makan ubat? #tone: warm #lvl: 2 #ladder: ask_results #speak]
 * {band >= 3} [Terima kasih kerana maklumkan. Adakah ia cukup tinggi sampai perlu ubat, atau buat masa ini cukup jaga makan? #tone: warm #lvl: 3 #ladder: ask_results #speak]
-* {band == 4} [Terima kasih kerana menelefon. Untuk memastikan saya faham: adakah bacaan itu di sempadan, atau sesuatu yang membimbangkan? Dan adakah ubat disyorkan pada peringkat ini? #tone: warm #lvl: 4 #ladder: ask_results #speak]
+* {band == 4} [Terima kasih, nurse. Yang tinggi sikit tu, kena jaga makan saja ke, atau dah kena makan ubat? #tone: warm #lvl: 4 #ladder: ask_results #speak]
 -
 Jururawat: Tak perlu risau. Tiada ubat buat masa ini. Makan dan senaman dulu.
 Minta dia hantar laporan. Bina ayat satu demi satu perkataan. #game: sentence_builder:results_email_front

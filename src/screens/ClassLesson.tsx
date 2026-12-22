@@ -3,6 +3,7 @@
 // a teacher tip and the part's steps, each an existing screen. A chip on those screens brings the teacher back (App.tsx).
 // The plan is src/classlesson/plan.ts. The teacher's place is kept in the tab's session storage, never in the profile. Opening a
 // lesson turns class view on, so the Focus steps record nothing; episodes and the exam check still count for this device's learner.
+// …/print is the lesson's booklet on A4 (src/screens/ClassPrint.tsx).
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { CLASS_FIT, classLessons, goStage, parsePlace, placeFor, stepHref, type ClassLesson, type ClassPlace, type ClassStep } from '../classlesson/plan';
@@ -11,6 +12,7 @@ import type { ContentIndex } from '../content/types';
 import { txIn } from '../focus/logic';
 import type { FocusIndex, TalkPack } from '../focus/types';
 import { cl, t } from '../i18n';
+import { ClassPrint } from './ClassPrint';
 import { currentTarget, update } from '../store';
 
 const KEY = 'hanashishou.classLesson';
@@ -77,7 +79,7 @@ function stepLabel(step: ClassStep, labels: Labels, uiLang: string): string {
   }
 }
 
-export function ClassLessonScreen({ id }: { id?: string }) {
+export function ClassLessonScreen({ id, print }: { id?: string; print?: string }) {
   const profile = useProfile();
   const uiLang = profile.settings.uiLang;
   const [index, setIndex] = useState<ContentIndex | null>(null);
@@ -96,6 +98,8 @@ export function ClassLessonScreen({ id }: { id?: string }) {
 
   if (!index) return <div class="screen center">{t('common.loading')}</div>;
   const lesson = id ? lessons.find((l) => l.id === id) : undefined;
+  // The booklet's episode scripts are made from the English stories only (scripts/paper-content.ts).
+  if (lesson && print !== undefined && target === 'en') return <ClassPrint lesson={lesson} arg={print || undefined} uiLang={uiLang} />;
   if (lesson) return <LessonRun lesson={lesson} labels={labels} uiLang={uiLang} classView={profile.settings.focusView === 'class'} />;
   const place = loadClassPlace();
   const resume = place && lessons.find((l) => l.id === place.id);
@@ -214,6 +218,7 @@ function LessonRun({ lesson, labels, uiLang, classView }: { lesson: ClassLesson;
       </footer>
       <p class="muted small">{t('classlesson.keys')}</p>
       <p class="muted small">{t('classlesson.recordNote')}</p>
+      {currentTarget() === 'en' && <a class="btn" href={href.classPrint(lesson.id)} data-testid="class-print-link">🖨 {t('classprint.open')}</a>}
     </div>
   );
 }

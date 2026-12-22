@@ -61,7 +61,7 @@ How often should you do the stretch? #recall: reps
 * {band <= 2} [Should it hurt when I do it? #tone: warm #lvl: 1 #ladder: check_exercise #speak]
 * {band <= 3} [Just to check: 10 times, twice a day. Is it OK if it hurts a little? #tone: warm #lvl: 2 #ladder: check_exercise #speak]
 * {band >= 3} [So, 10 times, twice a day. Should I feel a stretch, or should I stop if it starts to hurt? #tone: warm #lvl: 3 #ladder: check_exercise #speak]
-* {band == 4} [Ten reps, twice a day; got it. Should I be feeling a gentle stretch, or is it a sign to stop if it becomes painful? #tone: warm #lvl: 4 #ladder: check_exercise #speak]
+* {band == 4} [Ten times, twice a day. And a bit of a stretch is fine, but pain means stop? #tone: warm #lvl: 4 #ladder: check_exercise #speak]
 -
 Physio: A gentle stretch is good. Sharp pain means stop and call me. And stand up every hour at work!
 Ask to come back. Build it word by word. #game: sentence_builder:physio_return_front

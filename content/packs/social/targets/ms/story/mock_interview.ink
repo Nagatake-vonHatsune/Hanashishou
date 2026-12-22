@@ -60,7 +60,7 @@ Fikiran anda kosong. Puan Tan tunggu, renung anda.
 * {band <= 2} [Kadang-kadang saya buat terlalu banyak kerja seorang diri. Sekarang saya minta tolong pasukan lebih awal. #tone: warm #lvl: 1 #ladder: weakness #speak]
 * {band <= 3} [Kadang-kadang saya cuba buat semua sendiri. Sekarang saya cuba minta tolong lebih awal. #tone: warm #lvl: 2 #ladder: weakness #speak]
 * {band >= 3} [Saya cenderung memikul terlalu banyak tugas sendiri. Saya mula membahagikan tugas lebih awal dalam projek, dan tarikh akhir kini kurang menekan. #tone: warm #lvl: 3 #ladder: weakness #speak #vocab: cenderung]
-* {band == 4} [Saya mempunyai tabiat memikul terlalu banyak tugas sendiri. Saya memperbaikinya dengan mengagihkan kerja lebih awal dan berhubung dengan pasukan secara berkala, dan kesannya amat ketara pada pengurusan tarikh akhir. #tone: warm #lvl: 4 #ladder: weakness #speak #vocab: tabiat]
+* {band == 4} [Saya selalu pikul semua kerja sendiri. Sekarang saya bahagi dari awal, dan sudah tiga projek siap tanpa kerja malam. #tone: warm #lvl: 4 #ladder: weakness #speak #vocab: tabiat]
 * [Saya seorang yang perfeksionis. #tone: neutral #lvl: 1]
   Puan Tan: Semua orang cakap begitu. Penemu duga sudah bosan dengar. #explain: weakness_answer
 -

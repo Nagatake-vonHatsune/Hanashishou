@@ -19,7 +19,7 @@ Pegawai: Selamat petang, terima kasih kerana menghubungi kami. Boleh saya bantu?
   ~ rel_bank += 1
 * {band >= 3} [Hai, kad debit saya ditolak dua kali di pasar raya tadi. Boleh tolong semak apa masalahnya? #tone: warm #lvl: 3 #ladder: report_card #speak #vocab: ditolak]
   ~ rel_bank += 1
-* {band == 4} [Hai, kad debit saya ditolak dua kali di sebuah pasar raya kira-kira sepuluh minit lalu, dan saya tidak pasti sebabnya. Bolehkah tolong semak sama ada kad saya disekat? #tone: warm #lvl: 4 #ladder: report_card #speak #vocab: disekat]
+* {band == 4} [Kad debit saya kena tolak dua kali di pasar raya, baru sekejap tadi. Boleh tolong semak, kena sekat ke? #tone: warm #lvl: 4 #ladder: report_card #speak #vocab: disekat]
   ~ rel_bank += 1
 * [Bank awak sekat kad saya! Baiki sekarang. #tone: blunt #lvl: 1]
   ~ rel_bank -= 1
@@ -47,7 +47,7 @@ Anda ingat: pagi tadi anda tekan PIN lama secara tak sengaja.
   -> fixed
 + {band >= 2} [Boleh tolong buka sekatan hari ini? Kad itu masih ada dengan saya, dan saya sudah ingat PIN yang betul. #tone: warm #lvl: 3 #ladder: choose_fix #speak #vocab: buka sekatan]
   -> fixed
-+ {band >= 3} [Kalau boleh, saya lebih suka sekatan dibuka daripada mendapat kad baharu. Kad itu masih ada pada saya, dan saya sudah menyemak PIN. #tone: warm #lvl: 4 #ladder: choose_fix #speak]
++ {band >= 3} [Buka sekatan sajalah, kad pun ada dengan saya. Tadi saya guna PIN lama rupanya. #tone: warm #lvl: 4 #ladder: choose_fix #speak]
   -> fixed
 
 = fixed
@@ -90,7 +90,7 @@ Pemanggil: Helo, saya dari bank. Ada masalah dengan kad encik. Untuk baiki, sila
   -> safe
 + {band >= 2} [Saya tidak selesa memberi PIN melalui telefon. Saya akan telefon nombor pada kad saya. #tone: neutral #lvl: 3 #ladder: refuse_scam #speak]
   -> safe
-+ {band >= 3} [Maaf, saya tidak pernah berkongsi PIN atau kod TAC melalui telefon. Saya akan menghubungi bank terus, melalui nombor yang tertera pada kad saya. #tone: formal #lvl: 4 #ladder: refuse_scam #speak #vocab: kod TAC]
++ {band >= 3} [Bank tak pernah minta PIN. Saya telefon bank sendiri. Selamat tinggal. #tone: formal #lvl: 4 #ladder: refuse_scam #speak #vocab: kod TAC]
   -> safe
 
 = safe

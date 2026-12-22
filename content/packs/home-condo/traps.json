@@ -1,0 +1,142 @@
+{
+  "report_problem": [
+    {"text": "Hello, I'd like to report a leak. The water is come from my ceiling.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "Say \"Water is coming from my ceiling.\" After \"is\", use -ing.", "ja": "Water is coming from my ceiling と言います。is のあとは -ing です。", "ms": "Sebut \"Water is coming from my ceiling.\" Selepas \"is\", guna -ing."}},
+    {"text": "Hi, it's probably nothing, but there's a tiny bit of water. No hurry at all.", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "You've told her not to come soon. If it's getting worse, say so; that isn't rude.", "ja": "「急がなくていい」と言ってしまっています。ひどくなっているなら、そう伝えるのは失礼ではありません。", "ms": "Anda memberitahu dia tidak perlu segera. Kalau semakin teruk, katakan; itu tidak biadab."}}
+  ],
+  "decline_slot": [
+    {"text": "Sorry, I'm at work then. Is it possible come after 6pm?", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "\"Possible\" needs \"to\": \"Is it possible to come after 6pm?\"", "ja": "possible のあとに to が必要です：Is it possible to come after 6pm?", "ms": "\"Possible\" perlukan \"to\": \"Is it possible to come after 6pm?\""}},
+    {"text": "Tomorrow afternoon might be a little difficult, actually, because I'm usually at work until about six. But thank you for being so quick.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "In Japanese, \"difficult\" can mean no. In English, she'll hear \"maybe\" and book it. Say you can't, then offer a time.", "ja": "日本語の「難しい」は断りですが、英語の difficult は「たぶん可能」と聞こえます。断って別の時間を出します。", "ms": "Dalam bahasa Jepun, \"sukar\" boleh bermaksud tidak. Dalam bahasa Inggeris, dia dengar \"mungkin\". Kata tidak boleh, kemudian beri masa lain."}}
+  ],
+  "check_understanding": [
+    {"text": "So I should use this bathroom for two days, right?", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "You must NOT use it for two days: \"I shouldn't use this bathroom.\"", "ja": "2日間使っては「いけません」：I shouldn't use this bathroom.", "ms": "Anda TIDAK boleh menggunakannya selama dua hari: \"I shouldn't use this bathroom.\""}},
+    {"text": "Two days without the bathroom, understood. I'll just use it carefully, then, and only for quick showers. That should be all right, shouldn't it?", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "\"Understood\" followed by the opposite. He'll think you agreed, and the leak will continue.", "ja": "understood と言いながら、逆のことを言っています。同意したと思われ、水漏れが続きます。", "ms": "\"Understood\" tetapi diikuti perkara sebaliknya. Dia sangka anda setuju, dan kebocoran berterusan."}}
+  ],
+  "raise_noise": [
+    {"text": "Sorry to bother you. The drilling is very noise in the morning. Could it start later?", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "\"Noise\" is a noun. Say \"very noisy\" or \"very loud\".", "ja": "noise は名詞です。very noisy または very loud と言います。", "ms": "\"Noise\" ialah kata nama. Sebut \"very noisy\" atau \"very loud\"."}},
+    {"text": "Wow, you're all up early today! That drill has some power, doesn't it? I could feel it through the floor on my video call just now. Impressive.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "You're hinting and hoping. She may just laugh and agree. Say the effect on you and ask for a time.", "ja": "ほのめかして気づくのを待っています。相手は笑って同意するだけかも。影響と希望の時間を伝えます。", "ms": "Anda membayangkan sahaja. Dia mungkin ketawa dan setuju. Sebut kesannya dan minta masa tertentu."}}
+  ],
+  "remind_politely": [
+    {"text": "No problem, but could you remind the contractor to finish at 10?", "bands": [1, 2], "tone": "warm", "kind": "meaning", "why": {"en": "You agreed on a 10am start, not a finish.", "ja": "約束したのは10時「開始」で、「終了」ではありません。", "ms": "Anda bersetuju mula pukul 10, bukan tamat."}},
+    {"text": "It's fine, honestly, don't worry about me. I'll just take my client calls in the bathroom. It's the only quiet room left, and they never ask.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "You say \"fine\" and mean the opposite. It makes her feel guilty but doesn't tell her what to do.", "ja": "fine と言いながら、本心は逆です。相手に罪悪感は与えても、してほしいことが伝わりません。", "ms": "Anda kata \"fine\" tetapi maksudnya sebaliknya. Dia rasa bersalah tetapi tidak tahu apa yang perlu dibuat."}}
+  ],
+  "introduce_self": [
+    {"text": "Hello, yes, I'm Kenji. I move into 12-3A last week. Nice to meet you.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "Last week is past: \"I moved into 12-3A last week.\"", "ja": "先週のことなので過去形です：I moved into 12-3A last week.", "ms": "Minggu lepas sudah berlalu: \"I moved into 12-3A last week.\""}},
+    {"text": "Good evening. Kenji Tanaka, 12-3A. It is an honour to make your acquaintance.", "bands": [3, 4], "tone": "formal", "kind": "register", "why": {"en": "\"An honour to make your acquaintance\" is for ceremonies. In a lift lobby, it puts distance between you.", "ja": "式典のような言い方です。エレベーターホールでは、かえって距離ができてしまいます。", "ms": "Ini untuk majlis rasmi. Di lobi lif, ia mewujudkan jarak."}}
+  ],
+  "small_talk_answer": [
+    {"text": "I'm come from Osaka, in Japan. I work near KL Sentral.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"I'm from Osaka\" or \"I come from Osaka\", not both together.", "ja": "I'm from Osaka か I come from Osaka のどちらかです。混ぜません。", "ms": "\"I'm from Osaka\" atau \"I come from Osaka\", bukan kedua-duanya sekali."}},
+    {"text": "Osaka. It's a bit more organised than here, but I'm getting used to it.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "It sounds like small talk, but you've criticised his home in your first minute. Ask about him instead.", "ja": "世間話のようで、会って1分で相手の住む場所をけなしています。相手について尋ねましょう。", "ms": "Bunyinya macam bual kosong, tetapi anda mengkritik tempat tinggalnya pada minit pertama. Tanya tentang dia."}}
+  ],
+  "ask_rules": [
+    {"text": "Sorry to bother you. Where do I throwing my rubbish?", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "After \"do I\", use the base verb: \"Where do I throw my rubbish?\"", "ja": "do I のあとは動詞の原形です：Where do I throw my rubbish?", "ms": "Selepas \"do I\", guna kata kerja dasar: \"Where do I throw my rubbish?\""}},
+    {"text": "Sorry to bother you. Is there any system for rubbish here, or do people just leave it anywhere?", "bands": [3, 4], "tone": "warm", "kind": "face", "why": {"en": "The second half insults the building and everyone in it. Ask how it works.", "ja": "後半は、建物と住民みんなへの悪口です。仕組みを尋ねるだけで十分です。", "ms": "Bahagian kedua menghina bangunan dan semua penghuninya. Tanya sahaja caranya."}}
+  ],
+  "settling_in": [
+    {"text": "Yes, thanks! Everyone here is very friend.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "\"Friend\" is a person. The adjective is \"friendly\".", "ja": "friend は「友だち」です。形容詞は friendly です。", "ms": "\"Friend\" ialah orang. Kata adjektif ialah \"friendly\"."}},
+    {"text": "Well, the water pressure is low, the lift is slow, and the gym closes too early, but otherwise, yes.", "bands": [3, 4], "tone": "warm", "kind": "timing", "why": {"en": "\"Settling in OK?\" is a greeting, not a survey. One light detail is enough in a lift.", "ja": "Settling in OK? はあいさつで、アンケートではありません。エレベーターでは軽い一言で十分です。", "ms": "\"Settling in OK?\" ialah sapaan, bukan tinjauan. Satu perkara ringan sudah cukup dalam lif."}}
+  ],
+  "steer_back": [
+    {"text": "Pink, wow! By the way, did a parcel came to your unit?", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "After \"did\", use the base verb: \"did a parcel come\".", "ja": "did のあとは原形です：did a parcel come.", "ms": "Selepas \"did\", guna kata dasar: \"did a parcel come\"."}},
+    {"text": "Fascinating. Anyway, moving on: have you got my parcel? A small brown box, and the app says it was delivered to somebody on this floor.", "bands": [3, 4], "tone": "warm", "kind": "face", "why": {"en": "\"Fascinating. Anyway, moving on\" tells him he's boring. And \"have you got my parcel\" sounds as if he took it.", "ja": "「さて、次の話」と退屈そうに切り、「私の荷物を持っていますか」は取ったかのように聞こえます。", "ms": "\"Anyway, moving on\" memberitahu dia membosankan. Dan \"have you got my parcel\" seolah-olah dia mengambilnya."}}
+  ],
+  "thank_neighbour": [
+    {"text": "Thank you so much for keep it safe!", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "After \"for\", use -ing: \"for keeping it safe\".", "ja": "for のあとは -ing です：for keeping it safe.", "ms": "Selepas \"for\", guna -ing: \"for keeping it safe\"."}},
+    {"text": "Thanks so much for keeping it! You could have messaged me yesterday, I was looking for it all evening, but never mind. It's here now.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "A complaint hidden inside a thank-you. He'll remember the second half.", "ja": "お礼の中に文句が隠れています。相手の記憶に残るのは後半です。", "ms": "Rungutan tersembunyi dalam ucapan terima kasih. Yang dia ingat ialah bahagian kedua."}}
+  ],
+  "register_visitor": [
+    {"text": "My parents are visit on Saturday. Can I register them for parking?", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "Say \"are visiting\" or \"will visit\", not \"are visit\".", "ja": "are visiting か will visit と言います。are visit は誤りです。", "ms": "Sebut \"are visiting\" atau \"will visit\", bukan \"are visit\"."}},
+    {"text": "My parents will be parking here on Saturday, so please keep a space for them.", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "You've given him an order and promised yourself a space. Ask what the rule is first.", "ja": "命令になり、場所も勝手に決めています。まず決まりを尋ねましょう。", "ms": "Anda memberi arahan dan menjanjikan ruang kepada diri sendiri. Tanya peraturannya dahulu."}}
+  ],
+  "spell_plate": [
+    {"text": "It's W, B, A, then eight, eight, one, two.", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "The plate is W-V-A. \"V\" and \"B\" sound alike on the phone, so it matters.", "ja": "ナンバーは W-V-A です。V と B は聞きまちがえやすいので注意します。", "ms": "Nombor plat ialah W-V-A. \"V\" dan \"B\" bunyinya hampir sama, jadi ini penting."}},
+    {"text": "It's W-V-A-8-8-1-2, it's a silver Toyota, they'll come around noon, and my dad drives slowly.", "bands": [3, 4], "tone": "neutral", "kind": "timing", "why": {"en": "He has already misheard once, and the plate is lost in the rest. One thing at a time, slowly.", "ja": "ナンバーが他の情報に埋もれています。ゆっくり、一つずつ伝えます。", "ms": "Nombor plat tenggelam dalam maklumat lain. Satu perkara pada satu masa, perlahan-lahan."}}
+  ],
+  "thank_guard": [
+    {"text": "Thanks for register the car. My parents found the bays easy.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "\"For registering\", and \"easily\": how they found it.", "ja": "for registering、そして見つけ方なので easily です。", "ms": "\"For registering\", dan \"easily\": cara mereka menjumpainya."}},
+    {"text": "I wish to express my heartfelt gratitude for your exceptional assistance with the parking arrangements.", "bands": [3, 4], "tone": "formal", "kind": "overdone", "why": {"en": "That's a retirement speech. For a guard you pass every day, a short, specific thank-you feels warmer.", "ja": "退職式のスピーチのようです。毎日会う警備員さんには、短く具体的なお礼のほうが温かく伝わります。", "ms": "Ini macam ucapan persaraan. Untuk pengawal yang anda jumpa setiap hari, ucapan pendek dan khusus lebih mesra."}}
+  ],
+  "dispute_marks": [
+    {"text": "Sorry, Mrs Ong. I made those marks after I moved in.", "bands": [1, 2], "tone": "warm", "kind": "meaning", "why": {"en": "This accepts the blame! The marks were there before you moved in.", "ja": "これでは自分の責任だと認めています。汚れは入居前からありました。", "ms": "Ini mengaku salah! Kesan itu sudah ada sebelum anda berpindah masuk."}},
+    {"text": "With respect, Mrs Ong, that's simply not true. I think you'll find those marks were there long before I was.", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "\"With respect\" doesn't soften it; you've called her a liar. Say what you remember and offer to show her.", "ja": "With respect を付けても「うそだ」と言っているのと同じです。覚えていることを伝え、証拠を見せましょう。", "ms": "\"With respect\" tidak melembutkannya; anda menuduh dia menipu. Sebut apa yang anda ingat dan tunjukkan bukti."}}
+  ],
+  "show_photos": [
+    {"text": "I took photos on my first day. Here, you can see already the marks.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Already\" goes after the object or before the verb: \"you can already see the marks\".", "ja": "already は see の前に置きます：you can already see the marks.", "ms": "\"Already\" diletakkan sebelum kata kerja: \"you can already see the marks\"."}},
+    {"text": "There you are: the same marks, and the date's right there in the corner. Now, who's telling the truth?", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "The photo has already won. Rubbing it in may cost you the rest of the deposit.", "ja": "写真でもう決着しています。勝ち誇ると、残りの敷金まで危なくなります。", "ms": "Gambar itu sudah membuktikannya. Mengungkit kemenangan boleh merugikan baki deposit anda."}}
+  ],
+  "confirm_refund": [
+    {"text": "Thanks, Mrs Ong. Could you send to me that in a message?", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "Say \"Could you send me that\" or \"send that to me\".", "ja": "Could you send me that か send that to me と言います。", "ms": "Sebut \"Could you send me that\" atau \"send that to me\"."}},
+    {"text": "Thanks. I'd like that in writing, though, given what happened earlier. The full amount and the date, please, before I hand over the keys.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "\"Given what happened earlier\" says you don't trust her. \"So we both have it\" gets the same message, kindly.", "ja": "「さっきのこともあるので」は、信用していないという意味です。so we both have it なら角が立ちません。", "ms": "\"Given what happened earlier\" bermaksud anda tidak percaya kepadanya. \"So we both have it\" lebih baik."}}
+  ],
+  "ask_breakdown": [
+    {"text": "Hmm, that's quite a lot. Can you tell me what includes the 450?", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "The order is wrong: \"what the 450 includes\".", "ja": "語順が違います：what the 450 includes.", "ms": "Susunan kata salah: \"what the 450 includes\"."}},
+    {"text": "450? Is that the foreigner price, or does everyone in the building get it?", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "Even as a joke, it accuses him of cheating. Ask what the 450 covers; the answer will show if it's fair.", "ja": "冗談でも「ぼったくり」と言っています。内訳を尋ねれば、妥当かどうかわかります。", "ms": "Walaupun gurauan, ia menuduh dia menipu. Tanya apa yang termasuk; jawapannya akan menunjukkan sama ada ia adil."}}
+  ],
+  "ask_each": [
+    {"text": "I understand. Could you tell me how much is each part?", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "After \"tell me\", use normal order: \"how much each part is\".", "ja": "tell me のあとは普通の語順です：how much each part is.", "ms": "Selepas \"tell me\", guna susunan biasa: \"how much each part is\"."}},
+    {"text": "Everybody pays the same? That's interesting, because my friend paid 200 for hers last month, and she said it was perfectly good work.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "Now it's an argument about your friend, not an answer about your aircon. Ask for each price.", "ja": "友だちの話になり、エアコンの話が進みません。項目ごとの値段を尋ねます。", "ms": "Kini ia menjadi pertengkaran tentang kawan anda. Tanya harga setiap bahagian."}}
+  ],
+  "propose_step": [
+    {"text": "So let's do the gas first. That's 270, right?", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "The 270 is for the service and the drain part. Gas is separate, and may not be needed.", "ja": "270は点検と排水部品の値段です。ガスは別で、必要ないかもしれません。", "ms": "RM270 ialah untuk servis dan alat salur air. Gas berasingan, dan mungkin tidak perlu."}},
+    {"text": "So you were going to charge me 180 for gas I don't need. Just do the 270.", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "True, but he has just been honest with you. Accuse him now and he'll regret it. Propose the first step.", "ja": "事実でも、相手は正直に話してくれたところです。責めずに、最初の段階を提案しましょう。", "ms": "Betul, tetapi dia baru sahaja jujur dengan anda. Jangan tuduh; cadangkan langkah pertama."}}
+  ],
+  "apologise_block": [
+    {"text": "I'm so sorry, Mr Hassan! That's my car. I move it right now.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "For a promise made now, use \"I'll\": \"I'll move it right now.\"", "ja": "その場の約束には I'll を使います：I'll move it right now.", "ms": "Untuk janji yang dibuat sekarang, guna \"I'll\": \"I'll move it right now.\""}},
+    {"text": "I'm sorry you had to wait. There was nowhere else to park.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "\"Sorry you had to wait\" plus an excuse isn't an apology. Say it's your fault and move the car.", "ja": "sorry you had to wait に言い訳を足しても、謝罪になりません。自分の責任だと言い、すぐ動かします。", "ms": "\"Sorry you had to wait\" dengan alasan bukan permohonan maaf. Akui salah dan alihkan kereta."}}
+  ],
+  "own_it": [
+    {"text": "You're right, and I'm sorry you late because of me.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "The verb is missing: \"you're late because of me\".", "ja": "動詞が抜けています：you're late because of me.", "ms": "Kata kerja tertinggal: \"you're late because of me\"."}},
+    {"text": "I know, I know. But if you leave now, you'll still make it!", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "Helpful in your head, but he hears \"stop complaining\". Agree with him first, then move.", "ja": "助言のつもりでも「文句を言わないで」と聞こえます。まず認めて、すぐに動かします。", "ms": "Anda berniat membantu, tetapi dia dengar \"jangan merungut\". Setuju dahulu, kemudian alihkan."}}
+  ],
+  "make_amends": [
+    {"text": "Hi, Mr Hassan. Sorry again for this morning. Did you made your nine o'clock?", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "After \"did\", use the base verb: \"Did you make your nine o'clock?\"", "ja": "did のあとは原形です：Did you make your nine o'clock?", "ms": "Selepas \"did\", guna kata dasar: \"Did you make your nine o'clock?\""}},
+    {"text": "Mr Hassan! I'm glad I caught you. Here's some kuih for this morning, the good ones from downstairs, so now we're even. No hard feelings?", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "\"We're even\" makes your gift a payment and closes the matter for him. That's his to decide.", "ja": "We're even だと、お菓子が「支払い」になります。許すかどうかを決めるのは相手です。", "ms": "\"We're even\" menjadikan kuih itu bayaran. Dia yang patut memutuskan sama ada perkara itu selesai."}}
+  ],
+  "raise_dog": [
+    {"text": "Hi, Mrs Lee. Sorry to bother you. Your dog bark quite a lot in the day.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "\"Your dog\" is one, so the verb needs -s: \"Your dog barks\".", "ja": "Your dog は一匹なので -s が必要です：Your dog barks.", "ms": "\"Your dog\" ialah seekor, jadi kata kerja perlukan -s: \"Your dog barks\"."}},
+    {"text": "Hi, Mrs Lee. I don't want to complain, but everyone on this floor is talking about your dog.", "bands": [3, 4], "tone": "warm", "kind": "face", "why": {"en": "\"Everyone is talking\" shames her in front of the whole floor. Speak for yourself: when it happens and how it affects you.", "ja": "「みんなが言っている」は、相手に恥をかかせます。自分のこととして、いつ・どう困るかを話します。", "ms": "\"Everyone is talking\" memalukan dia di hadapan semua jiran. Bercakap bagi diri sendiri sahaja."}}
+  ],
+  "suggest_fix": [
+    {"text": "I understand; he's lonely. Could someone walks him at lunchtime?", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "After \"could\", use the base verb: \"Could someone walk him\".", "ja": "could のあとは原形です：Could someone walk him.", "ms": "Selepas \"could\", guna kata dasar: \"Could someone walk him\"."}},
+    {"text": "I understand, it must be hard with your hours. But have you thought about whether a dog's really right for people who work full time?", "bands": [3, 4], "tone": "warm", "kind": "face", "why": {"en": "You sound understanding, then judge her life. She needs a solution she can use this week.", "ja": "理解しているようで、相手の暮らしを批判しています。今週から使える解決策を出しましょう。", "ms": "Anda kedengaran memahami, kemudian menghakimi hidupnya. Dia perlukan penyelesaian yang boleh digunakan minggu ini."}}
+  ],
+  "report_back": [
+    {"text": "He loved it! And it was much more quieter in the afternoon.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "\"Quieter\" already means \"more quiet\". Say \"much quieter\".", "ja": "quieter だけで比較級です。much quieter と言います。", "ms": "\"Quieter\" sudah bermaksud \"lebih senyap\". Sebut \"much quieter\"."}},
+    {"text": "He was absolutely fine, and there wasn't a sound all afternoon. It's amazing how easy it was to fix, really, after all these months.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "\"How easy it was to fix\" suggests she should have done it long ago. Praise the idea instead.", "ja": "「こんなに簡単だったのに」は、もっと早くすべきだったという意味になります。案をほめましょう。", "ms": "\"How easy it was to fix\" membayangkan dia patut buat lebih awal. Puji ideanya."}}
+  ],
+  "book_facility": [
+    {"text": "Good morning. Can I booking the BBQ pit for Saturday evening?", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "After \"can I\", use the base verb: \"Can I book\".", "ja": "can I のあとは原形です：Can I book.", "ms": "Selepas \"can I\", guna kata dasar: \"Can I book\"."}},
+    {"text": "Morning! We're having a big party on Saturday, so I hope nobody minds the noise.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "You've made the office worry before asking for anything. Ask if the pit is free, and say it's small.", "ja": "頼む前に心配させています。空いているかを尋ね、小さな集まりだと伝えます。", "ms": "Anda membuat pejabat risau sebelum meminta apa-apa. Tanya sama ada tempat itu kosong dan katakan majlisnya kecil."}}
+  ],
+  "give_details": [
+    {"text": "About 50 people, from 6 pm to 10 pm.", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "You're inviting about 15, and the limit is 20.", "ja": "招くのは約15人で、上限は20人です。", "ms": "Anda menjemput lebih kurang 15 orang, dan hadnya 20."}},
+    {"text": "Roughly 15 to 30 people, and we'll finish when we finish.", "bands": [3, 4], "tone": "neutral", "kind": "stance", "why": {"en": "She needs a number and an end time for the form. \"When we finish\" sounds as if the rule isn't for you.", "ja": "申込書には人数と終わる時間が必要です。「終わるまで」では、規則を守る気がないように聞こえます。", "ms": "Dia perlukan bilangan dan masa tamat untuk borang. \"When we finish\" seolah-olah peraturan bukan untuk anda."}}
+  ],
+  "ask_refund": [
+    {"text": "Hi, I'd like my RM100 deposit back, please. We cleaned BBQ area since last night.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "Finished last night: \"We cleaned the BBQ area last night.\" No \"since\".", "ja": "昨夜終わったことなので We cleaned the BBQ area last night です。since は不要です。", "ms": "Selesai malam tadi: \"We cleaned the BBQ area last night.\" Tiada \"since\"."}},
+    {"text": "Morning! I've come for my RM100 deposit. I took photos of everything after we cleaned up, in case you try to keep any of it.", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "The photos are useful, but \"in case you try\" accuses them first. \"Just in case\" is enough.", "ja": "写真は役立ちますが、「返さないつもりなら」と先に疑っています。just in case だけで十分です。", "ms": "Gambar itu berguna, tetapi \"in case you try\" menuduh dahulu. \"Just in case\" sudah cukup."}}
+  ],
+  "ask_parcel": [
+    {"text": "Hi, I think my parcel is here. Can I collect?", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "\"Collect\" needs an object: \"Can I collect it?\"", "ja": "collect には目的語が必要です：Can I collect it?", "ms": "\"Collect\" perlukan objek: \"Can I collect it?\""}},
+    {"text": "Hi. The app says you've had my parcel since this morning.", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "\"You've had it since this morning\" sounds as if he's keeping it from you. Just say there's one for you.", "ja": "「朝から持っていますよね」は、渡さないと責めているようです。荷物が来ているとだけ伝えます。", "ms": "\"You've had it since this morning\" seolah-olah dia menyimpannya. Katakan sahaja ada bungkusan untuk anda."}}
+  ],
+  "give_unit": [
+    {"text": "It's for Unit B-3-12, please.", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "You live in B-12-3. The order of the numbers matters.", "ja": "あなたの部屋は B-12-3 です。数字の順番に注意します。", "ms": "Unit anda B-12-3. Susunan nombor penting."}},
+    {"text": "You should know me by now, I come past every day.", "bands": [3, 4], "tone": "neutral", "kind": "stance", "why": {"en": "With a hundred parcels, he needs the number, not your face. It also makes him feel bad for asking.", "ja": "100個も荷物があるので、必要なのは顔ではなく部屋番号です。尋ねた相手も気まずくなります。", "ms": "Dengan seratus bungkusan, dia perlukan nombor, bukan muka anda. Dia juga rasa bersalah kerana bertanya."}}
+  ],
+  "ask_second": [
+    {"text": "Excuse me, I think there is two parcels. Where is the small one?", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "Two parcels are plural: \"there are two parcels\".", "ja": "二つなので複数形です：there are two parcels.", "ms": "Dua bungkusan ialah jamak: \"there are two parcels\"."}},
+    {"text": "And the other one? Or did somebody take it?", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "You've suggested theft before he has looked. Say there should be two.", "ja": "探す前に、盗難を疑っています。「二つあるはずです」と伝えましょう。", "ms": "Anda membayangkan kecurian sebelum dia mencari. Katakan sepatutnya ada dua."}}
+  ],
+  "report_fault": [
+    {"text": "Hi, my home internet don't work. It stopped this morning.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Internet\" is singular: \"doesn't work\" or \"isn't working\".", "ja": "internet は単数です：doesn't work または isn't working.", "ms": "\"Internet\" ialah tunggal: \"doesn't work\" atau \"isn't working\"."}},
+    {"text": "Hi, I've been your customer for four years, I work from home, I had a meeting at nine, and honestly this is not good enough.", "bands": [3, 4], "tone": "neutral", "kind": "timing", "why": {"en": "Everything except the problem. Say what's wrong and since when; he can only fix that.", "ja": "肝心の問題がありません。何が、いつから起きているか。直せるのはそこだけです。", "ms": "Semuanya kecuali masalahnya. Sebut apa yang rosak dan sejak bila; itu sahaja yang dia boleh baiki."}}
+  ],
+  "already_tried": [
+    {"text": "Yes, I turned off it and on two times. The light is still red.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"It\" goes in the middle: \"I turned it off and on twice.\"", "ja": "it は間に入ります：I turned it off and on twice.", "ms": "\"It\" diletakkan di tengah: \"I turned it off and on twice.\""}},
+    {"text": "I think so? I pressed something at the back, anyway, and then something else, and a light went off or came on. It didn't help.", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "He can't rule anything out with \"something\". Say what you did and what the light did after.", "ja": "something では原因を絞れません。何をして、そのあとランプがどうなったかを伝えます。", "ms": "Dia tidak dapat menolak apa-apa dengan \"something\". Sebut apa yang anda buat dan keadaan lampu selepas itu."}}
+  ],
+  "confirm_slot": [
+    {"text": "Yes, today from 2 to 4 is fine. Can he call me before he comes?", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "The slot is tomorrow. If you wait at home today, nobody will come.", "ja": "予約は明日です。今日待っていても、だれも来ません。", "ms": "Slot itu esok. Kalau anda tunggu hari ini, tiada siapa akan datang."}},
+    {"text": "Two to four, great. I'll believe it when I see it, but I'll be at home just in case!", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "A joke for a friend. To a stranger who has just helped you, it says you don't trust him.", "ja": "友だちになら冗談になります。助けてくれた初対面の人には「信用していない」と聞こえます。", "ms": "Gurauan untuk kawan. Kepada orang yang baru membantu anda, ia bermaksud anda tidak percaya."}}
+  ]
+}

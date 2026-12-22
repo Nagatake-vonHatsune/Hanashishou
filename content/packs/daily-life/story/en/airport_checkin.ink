@@ -34,7 +34,7 @@ Check-in: Your bag is 23 kilos. The limit is 20. That's 150 ringgit for excess b
   -> sorted
 + {band >= 2} [It's about 4 kilos, so if I move 3 kilos of books across, both bags will be right on the limit. Does that work? #tone: warm #lvl: 3 #ladder: check_weight #speak]
   -> sorted
-+ {band >= 3} [It's around 4 kilos, so moving the 3 kilos of books puts both bags exactly at the limit. Would that be acceptable? #tone: warm #lvl: 4 #ladder: check_weight #speak]
++ {band >= 3} [About 4. Move three kilos of books across, and both bags are on the limit. OK? #tone: warm #lvl: 4 #ladder: check_weight #speak]
   -> sorted
 
 = sorted
@@ -63,7 +63,7 @@ Which gate was on your boarding pass? #recall: gate
 * {band <= 2} [Excuse me. My flight was at Gate 12. Where is it now? #tone: warm #lvl: 1 #ladder: ask_gate #speak]
 * {band <= 3} [Excuse me, my flight was at Gate 12, but there's a gate change. Do you know the new gate? #tone: warm #lvl: 2 #ladder: ask_gate #speak]
 * {band >= 3} [Sorry to bother you; my flight was meant to leave from Gate 12, but the screen says it's changed. Could you tell me where it's moved to? #tone: warm #lvl: 3 #ladder: ask_gate #speak]
-* {band == 4} [Sorry to trouble you: my flight was due to board at Gate 12, but there's been a gate change. Would you happen to know where it's moved to? #tone: warm #lvl: 4 #ladder: ask_gate #speak]
+* {band == 4} [Excuse me, Gate 12's been changed. Do you know where it's gone? #tone: warm #lvl: 4 #ladder: ask_gate #speak]
 -
 Airport staff: Let me look... Gate 31. It's a ten-minute walk, so go now!
 Thank her quickly. Build it word by word. #game: sentence_builder:gate_thanks_front

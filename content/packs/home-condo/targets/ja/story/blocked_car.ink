@@ -10,7 +10,7 @@ VAR rel_hassan = 0
 * {band <= 2} [すみません！わたしの車です。すぐ動かします。 #tone: warm #lvl: 1 #ladder: apologise_block #speak]
 * {band <= 3} [本当にすみません、中島さん！わたしの車です。今すぐ動かします。 #tone: warm #lvl: 2 #ladder: apologise_block #speak]
 * {band >= 3} [大変申し訳ありません、中島さん。わたしの車です。荷物を運んでいて、時間を忘れてしまいました。すぐに動かします。 #tone: warm #lvl: 3 #ladder: apologise_block #speak #vocab: 時間を忘れる]
-* {band == 4} [誠に申し訳ございません、中島さん。完全にわたしの不注意です。荷物を運んでいるうちに、すっかり時間を忘れてしまいました。ただちに移動いたします。 #tone: warm #lvl: 4 #ladder: apologise_block #speak]
+* {band == 4} [すみません、わたしのです！すぐ動かします！ #tone: warm #lvl: 4 #ladder: apologise_block #speak]
 * [ちょっとだけですよ。 #tone: blunt #lvl: 1]
   ~ rel_hassan -= 1
   中島：ちょっと？15分ですよ！ #explain: apology_brief
@@ -34,7 +34,7 @@ VAR rel_hassan = 0
   -> moved
 + {band >= 2} [本当におっしゃるとおりです。ご迷惑をおかけしてすみません。二度としません。今すぐ動かします。 #tone: warm #lvl: 3 #ladder: own_it #speak #vocab: 二度と]
   -> moved
-+ {band >= 3} [おっしゃるとおりです。会議に遅れるようなご迷惑をおかけし、申し訳ございません。二度とこのようなことがないようにいたします。すぐ移動します。 #tone: warm #lvl: 4 #ladder: own_it #speak #vocab: 二度と]
++ {band >= 3} [本当にすみません。今出します。10秒で通れます！ #tone: warm #lvl: 4 #ladder: own_it #speak]
   -> moved
 
 = moved
@@ -62,7 +62,7 @@ VAR rel_hassan = 0
 * {band <= 2} [中島さん、今朝はすみませんでした。9時の会議に間に合いましたか。これ、どうぞ。 #tone: warm #lvl: 1 #ladder: make_amends #speak]
 * {band <= 3} [中島さん、今朝は本当にすみませんでした。9時の会議、間に合いましたか。お菓子を持ってきました。 #tone: warm #lvl: 2 #ladder: make_amends #speak]
 * {band >= 3} [中島さん、今朝は改めてすみませんでした。9時の会議に間に合っているといいんですが。おわびのしるしに、これをどうぞ。 #tone: warm #lvl: 3 #ladder: make_amends #speak #vocab: おわびのしるし]
-* {band == 4} [中島さん、今朝は大変失礼いたしました。9時の会議に間に合われたでしょうか。ほんのおわびのしるしですが、よろしければお召し上がりください。 #tone: warm #lvl: 4 #ladder: make_amends #speak #vocab: おわびのしるし]
+* {band == 4} [中島さん、今朝は本当にすみませんでした。会議、間に合いましたか。これ、よかったら。 #tone: warm #lvl: 4 #ladder: make_amends #speak]
 -
 中島：ああ、ぎりぎり間に合いました。ありがとう、ご丁寧に。もう気にしないでください。
 わかってくれたことにお礼を言いましょう。言葉を順番に並べてください。 #game: sentence_builder:hassan_thanks_front

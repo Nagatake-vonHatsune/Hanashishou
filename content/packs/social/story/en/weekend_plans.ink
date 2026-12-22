@@ -13,7 +13,7 @@ You'd love to go, but on Sunday morning you have a video call with your family i
   ~ rel_aisyah += 1
 * {band >= 3} [I'd love to, but I have a call with my family on Sunday morning. Would Saturday work for you? #tone: warm #lvl: 3 #ladder: counter_offer #speak]
   ~ rel_aisyah += 1
-* {band == 4} [That sounds great! Unfortunately, I've got a video call with my family on Sunday morning. Any chance we could go on Saturday instead? I'm free all day. #tone: warm #lvl: 4 #ladder: counter_offer #speak #vocab: any chance]
+* {band == 4} [Ah, I'd love to, but Sunday mornings are family call time. Any chance of Saturday? #tone: warm #lvl: 4 #ladder: counter_offer #speak #vocab: any chance]
   ~ rel_aisyah += 1
 * [No. Sunday is bad. #tone: blunt #lvl: 1]
   ~ rel_aisyah -= 1

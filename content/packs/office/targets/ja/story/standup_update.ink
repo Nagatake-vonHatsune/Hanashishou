@@ -10,7 +10,7 @@ VAR rel_lim = 0
 * {band <= 2} [アンケートは終わりました。今、答えを見ています。報告書は金曜日にできます。 #tone: neutral #lvl: 1 #ladder: give_update #speak]
 * {band <= 3} [アンケートは先週終わりました。今は回答を見ていて、報告書は金曜日にできる予定です。 #tone: warm #lvl: 2 #ladder: give_update #speak]
 * {band >= 3} [アンケートは金曜日に締め切りました。現在は回答を分析していて、報告書は予定どおり今週の金曜日に提出できる見込みです。 #tone: warm #lvl: 3 #ladder: give_update #speak #vocab: 予定どおり]
-* {band == 4} [簡単にご報告いたします。アンケートは金曜日に締め切り、現在は回答の分析を進めております。報告書は予定どおり、今週金曜日に提出いたします。 #tone: warm #lvl: 4 #ladder: give_update #speak #vocab: 予定どおり]
+* {band == 4} [アンケートは締め切って、今は回答を分析中です。報告書は予定どおり、今週金曜に出します。 #tone: warm #lvl: 4 #ladder: give_update #speak #vocab: 予定どおり]
 * [アンケートは大丈夫です。 #tone: blunt #lvl: 1]
   林課長：大丈夫って、終わったってこと？ #explain: done_now_next
 -
@@ -33,7 +33,7 @@ VAR rel_lim = 0
   -> noted
 + {band >= 2} [正確な数字が手元にないので、確認して、このあとすぐメールでお送りします。 #tone: warm #lvl: 3 #ladder: admit_check #speak]
   -> noted
-+ {band >= 3} [うろ覚えで不正確な数字をお伝えするのは避けたいので、確認のうえ、会議後すぐにメールでご報告いたします。 #tone: warm #lvl: 4 #ladder: admit_check #speak #vocab: うろ覚え]
++ {band >= 3} [すみません、今すぐ正確には出ません。会議のあと、すぐメールします。 #tone: warm #lvl: 4 #ladder: admit_check #speak #vocab: うろ覚え]
   -> noted
 
 = noted
@@ -64,7 +64,7 @@ VAR rel_lim = 0
 * {band <= 2} [林課長に数字を送りました。ありがとうございます、佐々木さん。 #tone: warm #lvl: 1 #ladder: close_loop #speak]
 * {band <= 3} [林課長には、さっき数字をメールしたので、もう届いていると思います。ありがとうございます。 #tone: warm #lvl: 2 #ladder: close_loop #speak]
 * {band >= 3} [先ほど林課長に回答率をお送りして、佐々木さんにもCCを入れておきました。これで情報がそろいますね。 #tone: warm #lvl: 3 #ladder: close_loop #speak]
-* {band == 4} [先ほど林課長に数字をお送りし、佐々木さんもCCに入れておきました。金曜日の前に、皆さんと認識をそろえておければと思います。 #tone: warm #lvl: 4 #ladder: close_loop #speak]
+* {band == 4} [林課長に数字を送りました。佐々木さんにもCCしてあります。これで金曜は安心ですね。 #tone: warm #lvl: 4 #ladder: close_loop #speak]
 -
 佐々木：さすが、早いね！
 言ったとおりにフォローし、事実と次の日にちを伝えました。 #pattern: description #framework: summarise_propose_check

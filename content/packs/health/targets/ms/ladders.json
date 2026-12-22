@@ -50,12 +50,10 @@
       ]
     },
     "4": {
-      "text": "Saya demam sejak semalam, dan tekak saya sangat sakit, terutamanya semasa menelan. Saya juga berasa sangat letih.",
+      "text": "Demam dari semalam, doktor. Tekak pun perit, lagi-lagi bila telan air. Badan rasa lemah saja.",
       "features": [
         "natural_idiom",
-        "adds_symptom",
-        "standard_form",
-        "affixed_verbs"
+        "precise_detail"
       ]
     }
   },
@@ -80,11 +78,10 @@
       ]
     },
     "4": {
-      "text": "Kalau boleh, ya. Bolehkah saya dapatkan MC untuk hari ini dan esok? Saya tidak mahu menjangkiti rakan sekerja.",
+      "text": "Ya, doktor. Kalau dapat sampai esok lagi baik, takut kawan-kawan di pejabat berjangkit pula.",
       "features": [
-        "conditional_softener",
         "considers_others",
-        "affixed_verbs"
+        "implied_request"
       ]
     }
   },
@@ -136,12 +133,10 @@
       ]
     },
     "4": {
-      "text": "Hai, saya ingin menempah pemeriksaan gigi dan pembersihan karang gigi. Salah satu gigi saya agak ngilu sejak seminggu.",
+      "text": "Hai, nak buat temu janji. Cuci gigi, tapi sambil tu nak minta tengok sebatang gigi yang dah seminggu ngilu.",
       "features": [
-        "formal_request",
-        "adds_detail",
-        "duration",
-        "affixed_verbs"
+        "precise_detail",
+        "natural_idiom"
       ]
     }
   },
@@ -169,11 +164,10 @@
       ]
     },
     "4": {
-      "text": "Malangnya, ada urusan mendadak pada hari Selasa. Bolehkah temu janji saya dipindahkan ke hari Khamis atau Jumaat, sebaik-baiknya pada waktu pagi?",
+      "text": "Maaf, Selasa tu saya ada hal pula. Boleh tukar ke Khamis atau Jumaat? Pagi lagi elok.",
       "features": [
-        "softened_refusal",
-        "specifies_time",
-        "affixed_verbs"
+        "natural_idiom",
+        "offers_options"
       ]
     }
   },
@@ -199,11 +193,10 @@
       ]
     },
     "4": {
-      "text": "Ya, saya sedang mempertimbangkan untuk menyertai. Boleh terangkan pakej yang ada? Saya biasanya datang waktu malam.",
+      "text": "Ya, nak tengok-tengok dulu. Saya biasa lapang lepas kerja saja. Pakej mana yang sesuai?",
       "features": [
-        "indirect_request",
-        "adds_detail",
-        "affixed_verbs"
+        "reads_person",
+        "precise_detail"
       ]
     }
   },
@@ -229,11 +222,10 @@
       ]
     },
     "4": {
-      "text": "Memang menarik, tetapi saya hanya dapat datang selepas pukul 7, jadi pakej itu tidak sesuai. Saya memilih pakej Penuh.",
+      "text": "Murah memang murah, tapi lepas pukul 7 baru saya boleh sampai. Rugi pula nanti. Ambil Penuh sajalah.",
       "features": [
-        "softened_refusal",
-        "phrasal_verb",
-        "affixed_verbs"
+        "natural_idiom",
+        "gives_reason"
       ]
     }
   },
@@ -261,12 +253,10 @@
       ]
     },
     "4": {
-      "text": "Saya ditugaskan ke luar negara selama enam minggu, jadi saya ingin bertanya sama ada keahlian saya boleh dibekukan buat sementara, bukannya dibatalkan terus.",
+      "text": "Saya kena kerja di luar negara enam minggu. Boleh bekukan dulu tak keahlian saya? Sayang nak batal.",
       "features": [
-        "indirect_request",
-        "offers_alternative",
         "natural_idiom",
-        "affixed_verbs"
+        "implied_request"
       ]
     }
   },
@@ -295,13 +285,10 @@
       ]
     },
     "4": {
-      "text": "Hai. Sejak tiga hari lalu, hidung saya tersumbat dan batuk kering saya tidak berhenti-henti, lebih teruk pada waktu malam. Apakah yang anda cadangkan?",
+      "text": "Hidung sumbat, batuk kering, dah tiga hari. Malam lagi teruk, tak boleh tidur. Ada ubat apa yang elok?",
       "features": [
-        "duration",
-        "precise_noun",
-        "adds_detail",
-        "indirect_request",
-        "affixed_verbs"
+        "precise_detail",
+        "says_less"
       ]
     }
   },
@@ -329,12 +316,10 @@
       ]
     },
     "4": {
-      "text": "Terima kasih kerana memberitahu. Saya memandu sebagai pekerjaan, jadi mengantuk bukan pilihan. Adakah alternatif yang tidak menyebabkan rasa mengantuk?",
+      "text": "Oh, nasib baik cakap. Saya memandu untuk cari makan, tak boleh mengantuk langsung. Ada yang lain?",
       "features": [
-        "appreciation_verb",
         "natural_idiom",
-        "precise_noun",
-        "affixed_verbs"
+        "gives_reason"
       ]
     }
   },
@@ -361,12 +346,10 @@
       ]
     },
     "4": {
-      "text": "Untuk memastikan saya faham: satu biji tiga kali sehari selepas makan, dan jika tiada perubahan dalam seminggu, saya perlu berjumpa doktor?",
+      "text": "Satu biji, tiga kali sehari, lepas makan. Kalau seminggu tak kebah, saya jumpa doktor. Betul?",
       "features": [
-        "check_opener",
-        "full_summary",
-        "condition_clause",
-        "affixed_verbs"
+        "says_less",
+        "adds_second_point"
       ]
     }
   },
@@ -395,12 +378,10 @@
       ]
     },
     "4": {
-      "text": "Saya perlu berterus terang: saya minum kopi manis pagi ini tanpa sedar. Adakah ia akan menjejaskan keputusan?",
+      "text": "Alamak, nurse, saya terminum kopi pagi tadi. Manis pula tu. Kena buat lain kali ke?",
       "features": [
-        "natural_idiom",
-        "admits_missing",
-        "indirect_request",
-        "affixed_verbs"
+        "takes_blame",
+        "checks_guess"
       ]
     }
   },
@@ -427,12 +408,10 @@
       ]
     },
     "4": {
-      "text": "Saya tidak mahu keputusannya terjejas. Bolehkah saya menempah semula untuk awal pagi esok?",
+      "text": "Kalau macam tu, biar tepat sekali terus. Esok pagi-pagi boleh?",
       "features": [
-        "natural_idiom",
-        "possibility_question",
-        "specifies_time",
-        "affixed_verbs"
+        "picks_up",
+        "says_less"
       ]
     }
   },
@@ -459,12 +438,10 @@
       ]
     },
     "4": {
-      "text": "Terima kasih kerana menelefon. Untuk memastikan saya faham: adakah bacaan itu di sempadan, atau sesuatu yang membimbangkan? Dan adakah ubat disyorkan pada peringkat ini?",
+      "text": "Terima kasih, nurse. Yang tinggi sikit tu, kena jaga makan saja ke, atau dah kena makan ubat?",
       "features": [
-        "check_opener",
         "offers_options",
-        "precise_noun",
-        "affixed_verbs"
+        "natural_idiom"
       ]
     }
   },
@@ -493,12 +470,10 @@
       ]
     },
     "4": {
-      "text": "Sejak tiga minggu lalu, saya mengalami sakit tumpul di seluruh belakang bawah; ia bertambah sepanjang hari dan memuncak pada waktu petang, selepas berjam-jam di meja.",
+      "text": "Bawah belakang ni, dah tiga minggu. Pagi okey lagi, makin petang makin sengal, lagi-lagi kalau lama duduk.",
       "features": [
-        "precise_noun",
-        "duration",
-        "adds_development",
-        "affixed_verbs"
+        "natural_idiom",
+        "adds_development"
       ]
     }
   },
@@ -528,13 +503,10 @@
       ]
     },
     "4": {
-      "text": "Saya rasa 5 menjelang petang, turun ke 2 awal pagi. Bangun dan berjalan seolah-olah melegakannya sedikit.",
+      "text": "Petang dalam 5, pagi 2 saja. Kalau bangun jalan sikit, kurang.",
       "features": [
-        "precise_detail",
-        "contrast",
-        "natural_idiom",
-        "hedge",
-        "affixed_verbs"
+        "says_less",
+        "adds_development"
       ]
     }
   },
@@ -561,12 +533,10 @@
       ]
     },
     "4": {
-      "text": "Sepuluh ulangan, dua kali sehari; saya faham. Adakah saya sepatutnya merasa regangan yang lembut, atau perlu berhenti jika ia menjadi sakit?",
+      "text": "Sepuluh kali, pagi petang. Rasa tegang tu biasa, tapi kalau sakit, berhenti. Macam tu?",
       "features": [
-        "full_summary",
-        "natural_idiom",
-        "offers_options",
-        "affixed_verbs"
+        "says_less",
+        "checks_guess"
       ]
     }
   },
@@ -593,12 +563,10 @@
       ]
     },
     "4": {
-      "text": "Ya, ini lawatan pertama saya; adakah borang pendaftaran yang perlu saya isi dahulu?",
+      "text": "Ya, kali pertama. Nak kena isi apa-apa dulu?",
       "features": [
-        "adds_detail",
-        "softer_modal",
-        "indirect_request",
-        "affixed_verbs"
+        "says_less",
+        "next_step"
       ]
     }
   },
@@ -626,12 +594,10 @@
       ]
     },
     "4": {
-      "text": "Sudah tentu, ini pasport saya. Saya tidak mempunyai IC kerana saya bukan warganegara; harap tidak menjadi masalah?",
+      "text": "Ini pasport saya. IC tak ada, boleh guna ni, kan?",
       "features": [
-        "positive_agreement",
-        "explains_why",
-        "hedge",
-        "affixed_verbs"
+        "says_less",
+        "tag_check"
       ]
     }
   },
@@ -660,13 +626,10 @@
       ]
     },
     "4": {
-      "text": "Saya mengalami sakit tekak sejak dua hari lalu; ia paling teruk sebaik sahaja bangun pagi.",
+      "text": "Sakit tekak, dah dua hari. Bangun pagi paling perit, nak telan air liur pun susah.",
       "features": [
-        "precise_noun",
-        "duration",
-        "natural_idiom",
-        "specifies_time",
-        "affixed_verbs"
+        "precise_detail",
+        "natural_idiom"
       ]
     }
   }

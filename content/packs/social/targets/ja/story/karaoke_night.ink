@@ -14,7 +14,7 @@ VAR rel_singer = 0
 * {band <= 2} [二人です。二時間お願いします。 #tone: neutral #lvl: 1 #ladder: book_room #speak]
 * {band <= 3} [二人で二時間お願いします。小さい部屋はありますか。 #tone: warm #lvl: 2 #ladder: book_room #speak]
 * {band >= 3} [二人で、二時間お願いできますか。部屋は小さめでかまいません。 #tone: warm #lvl: 3 #ladder: book_room #speak #vocab: 小さめ]
-* {band == 4} [二名で二時間、空いているお部屋はありますか。狭いお部屋で十分です。 #tone: warm #lvl: 4 #ladder: book_room #speak]
+* {band == 4} [二人で二時間です。いちばん小さい部屋で大丈夫です。 #tone: warm #lvl: 4 #ladder: book_room #speak]
 * [部屋。二人。 #tone: blunt #lvl: 1]
   店員：…お二人様ですね。 #explain: karaoke_booking
 -
@@ -39,7 +39,7 @@ VAR rel_singer = 0
   -> booked
 + {band >= 2} [すみません、もう一つ。温かい飲み物はありますか。同僚がのどのために温かいものを飲みたいそうで。 #tone: warm #lvl: 3 #ladder: ask_drink #speak]
   -> booked
-+ {band >= 3} [すみません、もう一点だけ。飲み放題に温かいものも含まれていますか。連れが大事な曲のためにのどを温めておきたいそうで。 #tone: warm #lvl: 4 #ladder: ask_drink #speak #vocab: 含まれる]
++ {band >= 3} [すみません、飲み放題に温かいのってありますか。のどを大事にしたいみたいで。 #tone: warm #lvl: 4 #ladder: ask_drink #speak #vocab: 含まれる]
   -> booked
 
 = booked

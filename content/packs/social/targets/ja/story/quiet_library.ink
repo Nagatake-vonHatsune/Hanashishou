@@ -42,7 +42,7 @@ VAR rel_inventor = 0
 * {band <= 2} [すみません。静かにします。 #tone: warm #lvl: 1 #ladder: apologise_noise #speak]
 * {band <= 3} [うるさくして、すみませんでした。静かにします。 #tone: warm #lvl: 2 #ladder: apologise_noise #speak]
 * {band >= 3} [すみません、同級生がちょっとはしゃいでしまって。これから気をつけます。 #tone: warm #lvl: 3 #ladder: apologise_noise #speak #vocab: はしゃぐ]
-* {band == 4} [大変申し訳ありません。つい盛り上がってしまいました。以後気をつけます。ご注意いただき、ありがとうございます。 #tone: warm #lvl: 4 #ladder: apologise_noise #speak #vocab: 以後]
+* {band == 4} [すみません、つい盛り上がっちゃって。もう静かにします。 #tone: warm #lvl: 4 #ladder: apologise_noise #speak #vocab: 以後]
 * [私じゃないです。 #tone: blunt #lvl: 1]
   司書：そうですか。では、お静かにお願いしますね。 #explain: library_rules
 -

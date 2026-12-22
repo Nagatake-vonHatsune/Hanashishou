@@ -34,7 +34,7 @@ Aunty: LRT? Easy. Go straight, then turn left at the bank. About five minutes. #
   -> correct
 + {band >= 2} [Just to check: straight ahead, then left at the bank, right? #tone: warm #lvl: 3 #ladder: check_way #speak]
   -> correct
-+ {band >= 3} [So I keep going straight and take a left at the bank. Have I got that right? #tone: warm #lvl: 4 #ladder: check_way #speak]
++ {band >= 3} [Straight, then left at the bank. And I'll see it from there? #tone: warm #lvl: 4 #ladder: check_way #speak]
   -> correct
 
 = correct

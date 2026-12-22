@@ -15,7 +15,7 @@ Mei Ling: Hai! Jumaat malam ni kita ada makan malam pasukan, majlis perpisahan A
   ~ rel_mei += 1
 * {band >= 3} [Boleh, saya memang hendak datang, terima kasih! Pukul berapa majlis bermula? #tone: warm #lvl: 3 #ladder: accept_invite #speak]
   ~ rel_mei += 1
-* {band == 4} [Terima kasih kerana menjemput saya, saya memang ingin hadir. Di mana tempatnya, dan pukul berapa saya patut sampai? #tone: warm #lvl: 4 #ladder: accept_invite #speak #vocab: hadir]
+* {band == 4} [Mestilah! Nak juga ucap selamat pada Arif. Di mana, pukul berapa? #tone: warm #lvl: 4 #ladder: accept_invite #speak #vocab: hadir]
   ~ rel_mei += 1
 * [Mungkin. Tengoklah nanti. #tone: neutral #lvl: 1]
   Mei Ling: Okey... bagi tahu saya sebelum esok, ya? Kami perlu tempah meja. #explain: maybe_unclear_dinner
@@ -42,7 +42,7 @@ Mei Ling: Jumaat, pukul 7.30 malam, di Restoran Seri Melayu, lima minit dari pej
   -> noted
 + {band >= 2} [Saya boleh makan pedas sedikit, tetapi tak tahan makanan yang sangat pedas. Boleh ada satu dua lauk yang kurang pedas? #tone: warm #lvl: 3 #ladder: say_preference #speak #vocab: tak tahan #vocab: lauk]
   -> noted
-+ {band >= 3} [Pedas sedikit tidak menjadi masalah, tetapi makanan yang terlalu pedas kurang sesuai dengan perut saya. Bolehkah dipesan beberapa lauk yang kurang pedas? #tone: warm #lvl: 4 #ladder: say_preference #speak #vocab: sesuai dengan]
++ {band >= 3} [Pedas sikit saya layan. Kalau yang sampai berasap telinga, saya mengaku kalah. Boleh minta satu dua lauk biasa? #tone: warm #lvl: 4 #ladder: say_preference #speak #vocab: sesuai dengan]
   -> noted
 
 = noted
@@ -74,7 +74,7 @@ Sebelum balas, anda semak rancangan. Makan malam mula pukul berapa? #recall: din
   ~ rel_mei += 1
 * {band >= 3} [Maaf sangat, mesyuarat saya terlajak masa. Saya sampai dalam kira-kira 20 minit. Mulalah dulu, jangan tunggu saya! #tone: warm #lvl: 3 #ladder: say_late #speak #vocab: terlajak]
   ~ rel_mei += 1
-* {band == 4} [Maaf sangat-sangat, mesyuarat saya berlarutan. Saya bertolak sekarang dan sepatutnya sampai kira-kira pukul 7.50. Silakan pesan makanan dahulu tanpa saya. #tone: warm #lvl: 4 #ladder: say_late #speak #vocab: berlarutan]
+* {band == 4} [Maaf, mesyuarat tak habis-habis. Baru keluar ni, 7.50 sampai. Pesan dulu, jangan tunggu! #tone: warm #lvl: 4 #ladder: say_late #speak #vocab: berlarutan]
   ~ rel_mei += 1
 * [Saya datang. #tone: blunt #lvl: 1]
   ~ rel_mei -= 1
