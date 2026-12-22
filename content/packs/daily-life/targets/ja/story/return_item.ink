@@ -16,7 +16,7 @@ VAR rel_shop = 0
   ~ rel_shop += 1
 * {band >= 3} [すみません、昨日こちらで買ったんですが、サイズが少し小さかったんです。大きいサイズに交換していただけますか。 #tone: warm #lvl: 3 #ladder: explain_return #speak #vocab: 交換]
   ~ rel_shop += 1
-* {band == 4} [恐れ入ります。昨日こちらで購入したシャツなんですが、着てみたらサイズが合わなくて。交換していただくことは可能でしょうか。レシートはこちらです。 #tone: warm #lvl: 4 #ladder: explain_return #speak #vocab: 購入]
+* {band == 4} [昨日ここで買ったんですけど、家で着たら小さくて。一つ上のサイズに替えられますか。レシートはあります。 #tone: warm #lvl: 4 #ladder: explain_return #speak #vocab: 購入]
   ~ rel_shop += 1
 * [このシャツ、だめです。お金を返してください。 #tone: blunt #lvl: 1]
   ~ rel_shop -= 1
@@ -47,7 +47,7 @@ VAR rel_shop = 0
 + {band >= 2} [大丈夫です。Mサイズに交換していただけますか。Mがなければ、Lでもかまいません。 #tone: warm #lvl: 3 #ladder: choose_exchange #speak #vocab: かまわない]
   ~ rel_shop += 1
   -> exchanged
-+ {band >= 3} [承知しました。では、Mサイズと交換していただけますか。もしMの在庫がなければ、Lでも結構です。 #tone: warm #lvl: 4 #ladder: choose_exchange #speak #vocab: 在庫]
++ {band >= 3} [交換で大丈夫です。Mはありますか。なければLでも。 #tone: warm #lvl: 4 #ladder: choose_exchange #speak #vocab: 在庫]
   ~ rel_shop += 1
   -> exchanged
 
@@ -77,7 +77,7 @@ VAR rel_shop = 0
 * {band <= 2} [はい。青のMをください。 #tone: neutral #lvl: 1 #ladder: buy_again #speak]
 * {band <= 3} [はい、お願いします。同じシャツの青で、Mサイズです。 #tone: warm #lvl: 2 #ladder: buy_again #speak]
 * {band >= 3} [はい、同じものの青で、Mをお願いします。先に試着してもいいですか。 #tone: warm #lvl: 3 #ladder: buy_again #speak #vocab: 試着]
-* {band == 4} [はい、同じデザインの青で、Mサイズをお願いします。念のため、先に試着させていただいてもよろしいですか。 #tone: warm #lvl: 4 #ladder: buy_again #speak #vocab: 試着]
+* {band == 4} [はい、青のMで。また失敗したくないので、先に着てみてもいいですか。 #tone: warm #lvl: 4 #ladder: buy_again #speak]
 -
 スタッフ：もちろんです。試着室は奥にございます。 #vocab: 試着室
 ほしいものを正確に伝え、先に確かめたので、もう交換はいりません。 #pattern: request #framework: order_item_detail

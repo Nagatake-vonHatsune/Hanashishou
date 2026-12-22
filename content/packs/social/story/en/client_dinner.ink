@@ -62,7 +62,7 @@ Ms Tan cuts into the steak. Perfect. She nods once: high praise.
 * {band <= 2} [Thank you very much. It's perfect now. #tone: warm #lvl: 1 #ladder: thank_waiter #speak]
 * {band <= 3} [Thank you so much for changing it so quickly. It's perfect. #tone: warm #lvl: 2 #ladder: thank_waiter #speak]
 * {band >= 3} [Thanks so much for sorting that out so quickly; it's cooked perfectly. You've made her evening. #tone: warm #lvl: 3 #ladder: thank_waiter #speak #vocab: sort out]
-* {band == 4} [Thank you for sorting that out so quickly and so graciously; it's spot on. That's turned the whole evening around. #tone: warm #lvl: 4 #ladder: thank_waiter #speak #vocab: spot on]
+* {band == 4} [Spot on, thank you. You've rescued the evening. #tone: warm #lvl: 4 #ladder: thank_waiter #speak #vocab: spot on]
 -
 Thank him once more, in a few words. Build it word by word. #game: sentence_builder:restaurant_thanks_front
 {rel_chair >= 1: Ms Tan: You handled that well. Remind me to take you to every restaurant.|Ms Tan: Next time, I'll handle it.}

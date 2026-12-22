@@ -34,7 +34,7 @@ Mak Cik: LRT? Senang saja. Jalan terus, lepas itu belok kiri di bank. Lebih kura
   -> correct
 + {band >= 2} [Saya nak pastikan: jalan terus, kemudian belok kiri di bank, betul? #tone: warm #lvl: 3 #ladder: check_way #speak]
   -> correct
-+ {band >= 3} [Maksudnya, saya teruskan berjalan dan membelok ke kiri di bank. Betul begitu, mak cik? #tone: warm #lvl: 4 #ladder: check_way #speak]
++ {band >= 3} [Jadi terus, sampai bank baru belok kiri. Betul, mak cik? #tone: warm #lvl: 4 #ladder: check_way #speak]
   -> correct
 
 = correct
@@ -64,7 +64,7 @@ Mak Cik: Eh, dah jumpa!
 * {band <= 2} [Ya! Terima kasih, mak cik! #tone: warm #lvl: 1 #ladder: thank_stranger #speak]
 * {band <= 3} [Ya, terima kasih banyak! Arah mak cik sangat jelas. #tone: warm #lvl: 2 #ladder: thank_stranger #speak #vocab: arah]
 * {band >= 3} [Dah, terima kasih kepada mak cik! Senang sangat nak cari. #tone: warm #lvl: 3 #ladder: thank_stranger #speak]
-* {band == 4} [Sudah! Arah mak cik sangat tepat; kalau tidak, saya pasti sudah sesat. #tone: warm #lvl: 4 #ladder: thank_stranger #speak #vocab: arah]
+* {band == 4} [Dah jumpa, mak cik! Senang saja rupanya. Kalau tak, memang sesat saya tadi. #tone: warm #lvl: 4 #ladder: thank_stranger #speak]
 * [Ya. #tone: blunt #lvl: 1]
   Mak Cik: Hmm. Okeylah.
 -

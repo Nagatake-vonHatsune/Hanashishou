@@ -10,7 +10,7 @@ Khidmat Pelanggan: Selamat petang, khidmat pelanggan MyNet. Boleh saya bantu?
 * {band <= 2} [Hai. Internet saya tak boleh guna. Sejak pagi tadi. #tone: neutral #lvl: 1 #ladder: report_fault #speak]
 * {band <= 3} [Hai, internet rumah saya tak jalan. Ia mati pagi tadi. #tone: warm #lvl: 2 #ladder: report_fault #speak]
 * {band >= 3} [Hai, internet rumah saya terputus sejak pagi tadi, dan lampu pada penghala berkelip merah. #tone: warm #lvl: 3 #ladder: report_fault #speak #vocab: berkelip]
-* {band == 4} [Hai, talian internet rumah kami terputus sejak lebih kurang pukul 8 pagi; penghala itu menunjukkan lampu merah yang berkelip-kelip. #tone: warm #lvl: 4 #ladder: report_fault #speak #vocab: talian]
+* {band == 4} [Internet rumah saya mati sejak pukul 8 pagi. Lampu penghala berkelip merah. #tone: warm #lvl: 4 #ladder: report_fault #speak #vocab: talian]
 * [Internet rosak. Baiki. #tone: blunt #lvl: 1]
   ~ rel_support -= 1
   Khidmat Pelanggan: Saya cuba, tapi saya perlu beberapa maklumat dulu. #explain: describe_tech_problem
@@ -35,7 +35,7 @@ Khidmat Pelanggan: Selamat petang, khidmat pelanggan MyNet. Boleh saya bantu?
   -> found
 + {band >= 2} [Ya, saya sudah cabut plag selama seminit dan hidupkan semula dua kali, tapi lampu masih merah. #tone: warm #lvl: 3 #ladder: already_tried #speak]
   -> found
-+ {band >= 3} [Sudah: saya mencabut plag selama seminit penuh dan menghidupkannya semula dua kali, tetapi lampunya masih berkelip merah. #tone: warm #lvl: 4 #ladder: already_tried #speak #vocab: berkelip]
++ {band >= 3} [Dah, dua kali. Cabut plag, tunggu seminit, pasang balik. Masih merah. #tone: warm #lvl: 4 #ladder: already_tried #speak]
   -> found
 
 = found
@@ -63,7 +63,7 @@ Bila juruteknik boleh datang? #recall: slot
 * {band <= 2} [Ya, pukul 2 hingga 4 okey. Tolong telefon saya dulu. #tone: warm #lvl: 1 #ladder: confirm_slot #speak]
 * {band <= 3} [Ya, esok pukul 2 hingga 4 boleh. Boleh dia telefon saya sebelum datang? #tone: warm #lvl: 2 #ladder: confirm_slot #speak]
 * {band >= 3} [Ya, esok antara pukul 2 dan 4 sesuai. Boleh juruteknik itu telefon saya lebih kurang 30 minit sebelum datang? #tone: warm #lvl: 3 #ladder: confirm_slot #speak #vocab: juruteknik]
-* {band == 4} [Ya, sila; esok antara pukul 2 dan 4 sesuai untuk saya. Adakah mungkin juruteknik itu menelefon saya setengah jam lebih awal? #tone: warm #lvl: 4 #ladder: confirm_slot #speak]
+* {band == 4} [Dua sampai empat okey, saya ada di rumah. Minta dia telefon setengah jam sebelum, boleh? #tone: warm #lvl: 4 #ladder: confirm_slot #speak]
 * [Okey. Jangan lambat. #tone: blunt #lvl: 1]
   Khidmat Pelanggan: Kami akan cuba sebaik mungkin...
 -

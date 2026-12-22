@@ -9,7 +9,7 @@ Encik Raju: Okey, bos. Servis penuh, tambah gas, dan alat ganti baharu. Jumlah R
 * {band <= 2} [RM450 mahal. Untuk apa? #tone: neutral #lvl: 1 #ladder: ask_breakdown #speak]
 * {band <= 3} [Hmm, itu agak mahal. Boleh beritahu RM450 itu untuk apa saja? #tone: warm #lvl: 2 #ladder: ask_breakdown #speak]
 * {band >= 3} [Itu lebih sikit daripada yang saya jangka. Boleh beri pecahan kos RM450 itu? #tone: warm #lvl: 3 #ladder: ask_breakdown #speak #vocab: pecahan kos]
-* {band == 4} [Itu agak melebihi bajet saya. Bolehkah encik terangkan pecahan kos bagi RM450 itu? #tone: warm #lvl: 4 #ladder: ask_breakdown #speak #vocab: pecahan kos]
+* {band == 4} [Banyak juga tu, encik. RM450 tu apa saja, ya? #tone: warm #lvl: 4 #ladder: ask_breakdown #speak]
 * [Mahal sangat! #tone: blunt #lvl: 1]
   ~ rel_raju -= 1
   Encik Raju: Mahal? Ini harga biasa, bos. #explain: ask_whats_included
@@ -33,7 +33,7 @@ Encik Raju: Okey, bos. Servis penuh, tambah gas, dan alat ganti baharu. Jumlah R
   -> broken_down
 + {band >= 2} [Ya, saya faham. Cuma saya nak tahu kos setiap bahagian sebelum buat keputusan. #tone: warm #lvl: 3 #ladder: ask_each #speak]
   -> broken_down
-+ {band >= 3} [Saya yakin harganya berpatutan. Saya cuma ingin melihat pecahannya sebelum bersetuju, jika tidak keberatan. #tone: warm #lvl: 4 #ladder: ask_each #speak]
++ {band >= 3} [Saya percaya, encik. Cuma nak tahu satu-satu berapa, senang saya nak pilih. #tone: warm #lvl: 4 #ladder: ask_each #speak]
   -> broken_down
 
 = broken_down
@@ -62,7 +62,7 @@ Cadangkan langkah pertama. Bina ayat satu demi satu perkataan. #game: sentence_b
 * {band <= 2} [Jadi, servis dan alat salur air dulu. Itu RM270, betul? #tone: warm #lvl: 1 #ladder: propose_step #speak]
 * {band <= 3} [Jadi, kita buat servis dan alat salur air dulu. Itu RM270, kan? Gas kalau perlu saja. #tone: warm #lvl: 2 #ladder: propose_step #speak]
 * {band >= 3} [Apa kata kita mula dengan servis dan alat salur air, jadi RM270, dan tambah gas hanya kalau masih tak sejuk? #tone: warm #lvl: 3 #ladder: propose_step #speak]
-* {band == 4} [Bagaimana jika kita mulakan dengan servis dan penggantian alat salur air, berjumlah RM270, dan tangguhkan gas melainkan ia masih tidak menyejuk dengan baik? #tone: warm #lvl: 4 #ladder: propose_step #speak]
+* {band == 4} [Kita buat servis dengan salur air dulu, RM270. Gas tu tunggu dulu, kalau masih tak sejuk baru tambah. Boleh? #tone: warm #lvl: 4 #ladder: propose_step #speak]
 -
 Encik Raju: Boleh, bos. Bijak. Saya mula sekarang.
 Anda rumuskan nombor, cadangkan langkah pertama yang kecil, dan semak dia setuju. #pattern: negotiation #framework: summarise_propose_check

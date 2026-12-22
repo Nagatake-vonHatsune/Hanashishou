@@ -21,10 +21,9 @@
       ]
     },
     "4": {
-      "text": "申し訳ありません、出口を間違えてしまったようです。南口の、銀行のすぐ前におります。",
+      "text": "すみません、出口を間違えたみたいです。南口の、銀行のすぐ前にいます。",
       "features": [
-        "shared_framing",
-        "humble_keigo",
+        "takes_blame",
         "precise_landmark"
       ]
     }
@@ -52,11 +51,10 @@
       ]
     },
     "4": {
-      "text": "承知しました。北口へ向かいます。恐れ入りますが、タクシー乗り場の前でお待ちいただけますか。3分ほどで着きます。",
+      "text": "わかりました、北口まで歩きますね。3分くらいです。タクシー乗り場の前でいいですか。",
       "features": [
-        "cushion_word",
-        "indirect_request",
-        "time_estimate"
+        "time_estimate",
+        "checks_guess"
       ]
     }
   },
@@ -172,11 +170,10 @@
       ]
     },
     "4": {
-      "text": "恐れ入ります。昨日こちらで購入したシャツなんですが、着てみたらサイズが合わなくて。交換していただくことは可能でしょうか。レシートはこちらです。",
+      "text": "昨日ここで買ったんですけど、家で着たら小さくて。一つ上のサイズに替えられますか。レシートはあります。",
       "features": [
-        "cushion_word",
-        "possibility_question",
-        "shows_proof"
+        "shows_proof",
+        "says_less"
       ]
     }
   },
@@ -202,11 +199,10 @@
       ]
     },
     "4": {
-      "text": "承知しました。では、Mサイズと交換していただけますか。もしMの在庫がなければ、Lでも結構です。",
+      "text": "交換で大丈夫です。Mはありますか。なければLでも。",
       "features": [
-        "humble_keigo",
-        "offers_alternative",
-        "precise_noun"
+        "positive_agreement",
+        "says_less"
       ]
     }
   },
@@ -230,9 +226,9 @@
       ]
     },
     "4": {
-      "text": "はい、同じデザインの青で、Mサイズをお願いします。念のため、先に試着させていただいてもよろしいですか。",
+      "text": "はい、青のMで。また失敗したくないので、先に着てみてもいいですか。",
       "features": [
-        "indirect_request",
+        "light_touch",
         "gives_reason"
       ]
     }
@@ -257,10 +253,10 @@
       ]
     },
     "4": {
-      "text": "こちらの小包を、マレーシアのクアラルンプールまでお願いしたいんですが。中身はお菓子と本だけで、壊れやすいものは入っていません。",
+      "text": "マレーシアまで。中はお菓子と本で、割れ物はないです。",
       "features": [
-        "precise_detail",
-        "adds_detail"
+        "says_less",
+        "fits_moment"
       ]
     }
   },
@@ -285,10 +281,10 @@
       ]
     },
     "4": {
-      "text": "航空便でお願いします。2か月ですと、お菓子の賞味期限が切れてしまうおそれがありますので。",
+      "text": "航空便で。2か月もかかったら、お菓子がだめになっちゃうので。",
       "features": [
-        "gives_reason",
-        "polite_form"
+        "natural_idiom",
+        "gives_reason"
       ]
     }
   },
@@ -314,10 +310,10 @@
       ]
     },
     "4": {
-      "text": "10日前に航空便で発送した小包についてお問い合わせしたいのですが。まだ届いていないようなので、状況を確認していただけますでしょうか。",
+      "text": "10日前にマレーシアへ航空便で送った荷物が、まだ着かないんです。追跡番号があるので、調べてもらえますか。",
       "features": [
-        "humble_keigo",
-        "precise_noun"
+        "precise_detail",
+        "next_step"
       ]
     }
   },
@@ -344,11 +340,10 @@
       ]
     },
     "4": {
-      "text": "10分ほど前にスーパーでデビットカードが2回とも通らなかったのですが、原因がわからなくて。利用停止になっていないか、確認していただけますでしょうか。",
+      "text": "さっきスーパーで、デビットカードが2回はじかれたんです。止まっていないか、見てもらえますか。",
       "features": [
-        "time_estimate",
-        "open_ending",
-        "indirect_request"
+        "natural_idiom",
+        "checks_guess"
       ]
     }
   },
@@ -375,11 +370,10 @@
       ]
     },
     "4": {
-      "text": "もし可能でしたら、再発行ではなくロックの解除でお願いできますでしょうか。カードは手元にあり、暗証番号も確認済みです。",
+      "text": "解除でお願いします。カードは手元にあります。古い暗証番号を押していたみたいで。",
       "features": [
-        "conditional_softener",
-        "offers_options",
-        "polite_form"
+        "takes_blame",
+        "says_less"
       ]
     }
   },
@@ -405,11 +399,10 @@
       ]
     },
     "4": {
-      "text": "申し訳ありませんが、暗証番号や確認コードを電話でお伝えすることはいたしません。カードに記載されている番号に、直接問い合わせます。",
+      "text": "暗証番号は言いません。銀行には自分でかけます。失礼します。",
       "features": [
-        "softened_refusal",
-        "humble_keigo",
-        "precise_detail"
+        "says_less",
+        "fits_moment"
       ]
     }
   },
@@ -434,10 +427,10 @@
       ]
     },
     "4": {
-      "text": "こんばんは。先週インターネットで予約いたしました、リーと申します。2泊でお願いしております。",
+      "text": "リーです。2泊でお願いします。",
       "features": [
-        "humble_keigo",
-        "adds_detail"
+        "says_less",
+        "fits_moment"
       ]
     }
   },
@@ -464,11 +457,10 @@
       ]
     },
     "4": {
-      "text": "恐れ入りますが、エレベーターから離れた、できれば上の階のお部屋に変えていただくことは可能でしょうか。眠りが浅いもので。難しければ、このままで結構です。",
+      "text": "できれば、エレベーターから離れた部屋にしてもらえますか。眠りが浅くて。無理なら大丈夫です。",
       "features": [
-        "cushion_word",
-        "possibility_question",
-        "considers_other_side"
+        "right_weight",
+        "leaves_room"
       ]
     }
   },
@@ -494,11 +486,10 @@
       ]
     },
     "4": {
-      "text": "812号室のリーと申します。恐れ入りますが、13時ごろまでのレイトチェックアウトは可能でしょうか。新幹線が15時発なもので。",
+      "text": "812のリーです。明日、13時くらいまで部屋にいられますか。新幹線が15時なんです。",
       "features": [
-        "humble_keigo",
-        "cushion_word",
-        "gives_reason"
+        "right_weight",
+        "implied_request"
       ]
     }
   },
@@ -556,12 +547,10 @@
       ]
     },
     "4": {
-      "text": "お話の腰を折ってすみません！ガソリンスタンドを過ぎてすぐの青いビルなので、左車線に寄っていただけると助かります。",
+      "text": "あ、すみません、次を左で！ガソリンスタンドのすぐ先です。",
       "features": [
-        "natural_idiom",
-        "precise_landmark",
-        "conditional_softener",
-        "humble_keigo"
+        "fits_moment",
+        "says_less"
       ]
     }
   },
@@ -587,11 +576,10 @@
       ]
     },
     "4": {
-      "text": "お話しできて楽しかったです。すてきな旅になりますように。向こうのスコールは本当にすごいので、折りたたみ傘は必須ですよ。",
+      "text": "ありがとうございました、楽しかったです。向こうはスコールがすごいので、傘は忘れずに！",
       "features": [
-        "considers_others",
-        "natural_idiom",
-        "humble_keigo"
+        "says_less",
+        "reads_person"
       ]
     }
   },
@@ -617,12 +605,10 @@
       ]
     },
     "4": {
-      "text": "はい、データ容量の多いプランを探しておりまして。通勤中に動画を見ることが多いので。予算は月3,000円以内で考えております。",
+      "text": "通勤で動画ばかり見るので、とにかくデータ多めで。月3,000円以内だとありがたいです。",
       "features": [
-        "natural_idiom",
-        "reason_phrase",
-        "hedge",
-        "humble_keigo"
+        "precise_detail",
+        "natural_idiom"
       ]
     }
   },
@@ -682,13 +668,10 @@
       ]
     },
     "4": {
-      "text": "今朝から急にデータ通信が使えなくなりまして。アプリ上ではまだ20GB残っております。こちらが画面のスクリーンショットですので、お調べいただけますでしょうか。",
+      "text": "今朝から急にネットが使えないんです。残りは20GBもあるのに。これ、画面です。",
       "features": [
-        "contrast",
         "shows_proof",
-        "indirect_request",
-        "phrasal_verb",
-        "humble_keigo"
+        "implied_request"
       ]
     }
   },
@@ -714,12 +697,10 @@
       ]
     },
     "4": {
-      "text": "恐れ入ります。今朝8時15分ごろの渋谷行きの電車に、財布を置き忘れてしまいまして。もしかして届いていないかと思いまして。",
+      "text": "すみません、今朝8時15分ごろの渋谷行きに財布を忘れたみたいなんですが、届いていませんか。",
       "features": [
-        "apology_opener",
         "precise_detail",
-        "indirect_request",
-        "humble_keigo"
+        "right_weight"
       ]
     }
   },
@@ -775,12 +756,10 @@
       ]
     },
     "4": {
-      "text": "ああ、ほっとしました。お電話いただき、ありがとうございます。仕事のあとに受け取りに伺ってもよろしいでしょうか。",
+      "text": "よかった、ほっとしました！ありがとうございます。仕事帰りに寄りますね。6時ごろでも大丈夫ですか。",
       "features": [
-        "appreciation_verb",
-        "phrasal_verb",
-        "indirect_request",
-        "humble_keigo"
+        "shows_empathy",
+        "time_estimate"
       ]
     }
   },
@@ -808,12 +787,10 @@
       ]
     },
     "4": {
-      "text": "注文の前に申し上げておきたいのですが、ピーナッツのアレルギーがありまして、わりと重いほうなんです。どの料理なら大丈夫でしょうか。",
+      "text": "先にすみません、ピーナッツアレルギーなんです。けっこう重くて。食べられるものはありますか。",
       "features": [
-        "polite_opener",
-        "intensifier",
-        "indirect_request",
-        "humble_keigo"
+        "says_less",
+        "precise_detail"
       ]
     }
   },
@@ -875,12 +852,10 @@
       ]
     },
     "4": {
-      "text": "お手数をおかけしてすみません。こちら、くだいたピーナッツがかかっておりまして。注文の際にアレルギーのことは申し上げたのですが…。",
+      "text": "すみません、これ、ピーナッツがのっていて食べられないんです。新しく作り直してもらえますか。",
       "features": [
-        "natural_idiom",
-        "precise_detail",
-        "reason_phrase",
-        "humble_keigo"
+        "next_step",
+        "precise_detail"
       ]
     }
   },
@@ -908,12 +883,10 @@
       ]
     },
     "4": {
-      "text": "恐れ入ります。ひどい渋滞に巻き込まれてしまい、10時発の仙台行きに乗り遅れてしまいました。何か方法はございますでしょうか。",
+      "text": "すみません、渋滞で10時の仙台行きに乗れなかったんです。何とかなりますか。",
       "features": [
-        "apology_opener",
-        "natural_idiom",
-        "indirect_request",
-        "humble_keigo"
+        "implied_request",
+        "natural_idiom"
       ]
     }
   },
@@ -941,12 +914,10 @@
       ]
     },
     "4": {
-      "text": "ごもっともです。払い戻しは結構ですので、手数料がかかっても、次の便に振り替えていただくことは可能でしょうか。",
+      "text": "ですよね、わかりました。手数料は払うので、次の便に替えてもらえますか。",
       "features": [
-        "natural_idiom",
-        "offers_alternative",
-        "conditional_offer",
-        "humble_keigo"
+        "positive_agreement",
+        "offers_own_action"
       ]
     }
   },
@@ -971,11 +942,10 @@
       ]
     },
     "4": {
-      "text": "C7番乗り場、11時15分から乗車ですね。ご丁寧に対応していただき、ありがとうございました。おかげで旅行があきらめずにすみました。",
+      "text": "C7、11時15分ですね。助かりました、本当に。",
       "features": [
-        "full_summary",
-        "explains_effect",
-        "humble_keigo"
+        "says_less",
+        "impact_statement"
       ]
     }
   },
@@ -1002,11 +972,10 @@
       ]
     },
     "4": {
-      "text": "こんにちは。先ほどから、こちらのバッグが気になっておりまして。おいくらでお譲りいただけますか。",
+      "text": "こんにちは。このバッグ、いいですね。おいくらですか。",
       "features": [
-        "natural_idiom",
-        "precise_noun",
-        "humble_keigo"
+        "says_less",
+        "fits_moment"
       ]
     }
   },
@@ -1034,12 +1003,10 @@
       ]
     },
     "4": {
-      "text": "とても気に入ったのですが、少々予算を超えておりまして。今この場で現金でお支払いしますので、1,800円でいかがでしょうか。",
+      "text": "すごく気に入ったんですけど、ちょっと予算が…。現金で今すぐなら、1,800円ってどうですか。",
       "features": [
-        "natural_idiom",
-        "conditional_offer",
-        "hedge",
-        "humble_keigo"
+        "implied_request",
+        "natural_idiom"
       ]
     }
   },
@@ -1066,12 +1033,10 @@
       ]
     },
     "4": {
-      "text": "間を取りまして、2,000円でお願いできませんでしょうか。現金ですぐにお支払いしますし、友人にもこちらのお店を紹介しますので。",
+      "text": "じゃあ、間を取って2,000円！これでどうでしょう。",
       "features": [
         "natural_idiom",
-        "offers_own_action",
-        "adds_second_point",
-        "humble_keigo"
+        "says_less"
       ]
     }
   },
@@ -1098,12 +1063,10 @@
       ]
     },
     "4": {
-      "text": "申し訳ございません、重さを読み違えておりました。超過料金をお支払いする代わりに、本を何冊か機内持ち込みの荷物に移させていただけますでしょうか。",
+      "text": "あ、すみません、重さを甘く見てました。本を何冊か手荷物に移せば大丈夫ですか。",
       "features": [
-        "face_saving",
-        "softer_modal",
-        "offers_alternative",
-        "humble_keigo"
+        "takes_blame",
+        "checks_guess"
       ]
     }
   },
@@ -1131,12 +1094,10 @@
       ]
     },
     "4": {
-      "text": "現在4キロほどですので、本を3キロ移しますと、両方ともちょうど上限に収まります。それでよろしいでしょうか。",
+      "text": "今4キロなので、本を3キロ足して、ちょうど7キロ。ぎりぎりセーフですか。",
       "features": [
         "precise_detail",
-        "condition_clause",
-        "softer_modal",
-        "humble_keigo"
+        "light_touch"
       ]
     }
   },
@@ -1165,13 +1126,10 @@
       ]
     },
     "4": {
-      "text": "恐れ入ります。12番ゲートから搭乗予定の便なのですが、ゲートが変更になったようでして。変更先をご存じでしたら、教えていただけますでしょうか。",
+      "text": "すみません、12番ゲートの便って、どこに変わりましたか。",
       "features": [
-        "apology_opener",
-        "adds_detail",
-        "indirect_request",
-        "softer_modal",
-        "humble_keigo"
+        "says_less",
+        "fits_moment"
       ]
     }
   },
@@ -1200,12 +1158,10 @@
       ]
     },
     "4": {
-      "text": "お忙しいところ申し訳ありません。どうやら取り違えがあったようで、わたしは塩ラーメンをお願いしておりました。ほかのお席のものかもしれません。",
+      "text": "あ、すみません、たぶんほかの席のだと思います。わたし、塩ラーメンなんです。",
       "features": [
-        "apology_opener",
         "face_saving",
-        "offers_alternative",
-        "humble_keigo"
+        "says_less"
       ]
     }
   },
@@ -1234,13 +1190,10 @@
       ]
     },
     "4": {
-      "text": "お気になさらないでください、待ちますので。ただ、辛いものがまったく食べられないので、念のため辛味が入っていないか確認していただけますか。",
+      "text": "大丈夫、待ちます。辛いのだけは本当に無理なので、そこだけお願いします。",
       "features": [
         "reassurance",
-        "indirect_request",
-        "gives_reason",
-        "intensifier",
-        "humble_keigo"
+        "says_less"
       ]
     }
   },
@@ -1269,12 +1222,10 @@
       ]
     },
     "4": {
-      "text": "恐れ入ります、一点だけ。先ほどの辛味噌ラーメンが、誤って伝票に含まれているようでして。いただいたのは塩ラーメンのみです。",
+      "text": "すみません、これ、辛味噌の分も入ってませんか。食べたのは塩だけなんですけど。",
       "features": [
-        "apology_opener",
-        "natural_idiom",
-        "hedge",
-        "humble_keigo"
+        "face_saving",
+        "says_less"
       ]
     }
   },
@@ -1302,12 +1253,10 @@
       ]
     },
     "4": {
-      "text": "突然すみません。駅までの道を教えていただけないでしょうか。スマホの電池が切れてしまいまして。",
+      "text": "すみません、駅はこっちで合ってますか。スマホの電池が切れちゃって。",
       "features": [
-        "apology_opener",
-        "softer_modal",
-        "gives_reason",
-        "humble_keigo"
+        "implied_request",
+        "right_weight"
       ]
     }
   },
@@ -1334,12 +1283,10 @@
       ]
     },
     "4": {
-      "text": "このまままっすぐ進んで、銀行の角を左に曲がる、ということでよろしいでしょうか。",
+      "text": "まっすぐ行って、銀行のところを左ですね。",
       "features": [
-        "check_opener",
-        "phrasal_verb",
-        "checks_guess",
-        "humble_keigo"
+        "says_less",
+        "tag_check"
       ]
     }
   },
@@ -1365,12 +1312,10 @@
       ]
     },
     "4": {
-      "text": "おかげさまで迷わずに来られました。教えていただかなければ、きっと迷っていたと思います。",
+      "text": "はい、おかげさまで！教えてもらってよかったです。",
       "features": [
-        "specific_praise",
-        "impact_statement",
-        "intensifier",
-        "humble_keigo"
+        "says_less",
+        "shows_empathy"
       ]
     }
   },
@@ -1399,13 +1344,10 @@
       ]
     },
     "4": {
-      "text": "少々きつく感じまして。恐れ入りますが、26.5センチがあるかどうか、確認していただけますか。",
+      "text": "ちょっときついですね。26.5ってありますか。",
       "features": [
-        "face_saving",
-        "hedge",
-        "softer_modal",
-        "indirect_request",
-        "humble_keigo"
+        "says_less",
+        "fits_moment"
       ]
     }
   },
@@ -1433,12 +1375,10 @@
       ]
     },
     "4": {
-      "text": "黒でも構いません。26.5センチを試着させていただけますか。",
+      "text": "黒もいいですね。じゃあ、26.5をはかせてください。",
       "features": [
         "positive_agreement",
-        "natural_idiom",
-        "possibility_question",
-        "humble_keigo"
+        "says_less"
       ]
     }
   },
@@ -1466,13 +1406,10 @@
       ]
     },
     "4": {
-      "text": "サイズもぴったりです。こちらをいただきます。わざわざ在庫を確認していただき、ありがとうございました。",
+      "text": "あ、これはぴったり！これにします。奥まで見に行ってもらって、すみません。",
       "features": [
         "natural_idiom",
-        "appreciation_verb",
-        "specific_praise",
-        "intensifier",
-        "humble_keigo"
+        "shows_empathy"
       ]
     }
   }

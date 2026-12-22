@@ -10,7 +10,7 @@ VAR rel_farah = 0
 * {band <= 2} [小川さん、はじめまして。マーケティング部です。よろしくお願いします。 #tone: warm #lvl: 1 #ladder: welcome_new #speak]
 * {band <= 3} [小川さん、ようこそ！マーケティング部です。何かあったら、いつでも聞いてくださいね。 #tone: warm #lvl: 2 #ladder: welcome_new #speak]
 * {band >= 3} [小川さん、ようこそ！マーケティング部で、すぐとなりの席なので、わからないことがあったら遠慮なく声をかけてくださいね。 #tone: warm #lvl: 3 #ladder: welcome_new #speak #vocab: 遠慮なく]
-* {band == 4} [小川さん、ようこそいらっしゃいました。マーケティング部の者で、となりの席におりますので、何かご不明な点があれば、どうぞ遠慮なくおっしゃってください。 #tone: warm #lvl: 4 #ladder: welcome_new #speak #vocab: 遠慮なく]
+* {band == 4} [小川さんですね、待ってましたよ！となりの席です。初日って緊張しますよね。何でも聞いてください。 #tone: warm #lvl: 4 #ladder: welcome_new #speak]
 * [どうも。 #tone: blunt #lvl: 1]
   小川：…どうも。 #explain: one_word_answers
 -
@@ -34,7 +34,7 @@ VAR rel_farah = 0
   -> opened
 + {band >= 2} [会長の前だと、みんな背筋が伸びますよね！ところで、前はどんなお仕事をされていたんですか。 #tone: warm #lvl: 3 #ladder: ask_follow_up #speak #vocab: 背筋が伸びる]
   -> opened
-+ {band >= 3} [会長の前では、だれでも背筋が伸びますよね。ところで、初日はいかがですか。こちらに来られる前は、どちらにいらっしゃったんですか。 #tone: warm #lvl: 4 #ladder: ask_follow_up #speak #vocab: 背筋が伸びる]
++ {band >= 3} [会長、迫力ありますよね。最初はみんなああなります。前はどんなお仕事だったんですか。 #tone: warm #lvl: 4 #ladder: ask_follow_up #speak]
   -> opened
 
 = opened
@@ -63,7 +63,7 @@ VAR rel_farah = 0
 * {band <= 2} [12階です。エレベーターを降りて、左にあります。 #tone: warm #lvl: 1 #ladder: give_directions #speak]
 * {band <= 3} [12階です。エレベーターを降りると、左側にありますよ。 #tone: warm #lvl: 2 #ladder: give_directions #speak]
 * {band >= 3} [12階です。エレベーターを降りて左に曲がると、給湯室のすぐ先にあります。印刷には社員証が要りますよ。 #tone: warm #lvl: 3 #ladder: give_directions #speak #vocab: 給湯室]
-* {band == 4} [12階でございます。エレベーターを降りて左に進むと、給湯室を過ぎたところにございます。なお、印刷の際は社員証をかざす必要がありますので、ご注意ください。 #tone: warm #lvl: 4 #ladder: give_directions #speak #vocab: 給湯室]
+* {band == 4} [12階です。エレベーターを出て左、給湯室の先。社員証がないと印刷できないので、持っていってくださいね。 #tone: warm #lvl: 4 #ladder: give_directions #speak #vocab: 給湯室]
 -
 小川：わかりました、ありがとうございます！
 チームのランチに誘いましょう。言葉を順番に並べてください。 #game: sentence_builder:lunch_invite_front

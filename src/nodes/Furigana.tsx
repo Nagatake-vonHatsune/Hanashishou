@@ -1,6 +1,7 @@
 // Furigana: small hiragana readings over kanji (Japanese only; Settings → Furigana). Readings come from
 // content/packs/<pack>/targets/ja/furigana.json, keyed by the exact text shown. Text with no entry shows plain.
 
+import { h } from 'preact';
 import { useContext } from 'preact/hooks';
 import { createContext, type ComponentChildren } from 'preact';
 import { PlayContext } from './context';
@@ -34,10 +35,13 @@ export function rubyNodes(part: string, spans: Span[] | undefined, start = 0): C
 /** Readings for screens outside a scene (First steps), keyed by the exact text shown; undefined when furigana is off. */
 export const RubyContext = createContext<Furigana | undefined>(undefined);
 
+/** Text with its kana as one piece: buttons lay out their children in a row or a column, which would pull 「謝る」 apart. */
+export const kanaPiece = (nodes: ComponentChildren) => (typeof nodes === 'string' ? nodes : h('kana-text', null, nodes));
+
 /** A line of learnt-language text, with furigana when it is switched on for this scene or screen. */
 export function Furi({ text, start = 0, full }: { text: string; start?: number; full?: string }) {
   const { furigana } = useContext(PlayContext) ?? {};
   const ruby = useContext(RubyContext);
   const key = full ?? text;
-  return <>{rubyNodes(text, ruby?.[key] ?? furigana?.[key], start)}</>;
+  return <>{kanaPiece(rubyNodes(text, ruby?.[key] ?? furigana?.[key], start))}</>;
 }

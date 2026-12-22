@@ -10,7 +10,7 @@ Assistant: Hi! How are they?
 * {band <= 2} [They are small. Do you have size 42? #tone: neutral #lvl: 1 #ladder: ask_size #speak]
 * {band <= 3} [They're a bit small. Do you have them in size 42? #tone: warm #lvl: 2 #ladder: ask_size #speak]
 * {band >= 3} [They're a little tight. Could you check if you have them in a 42? #tone: warm #lvl: 3 #ladder: ask_size #speak]
-* {band == 4} [They're just a touch too tight, unfortunately. Would you mind checking whether you have them in a 42? #tone: warm #lvl: 4 #ladder: ask_size #speak]
+* {band == 4} [Nearly! They pinch a bit at the toe. Have you got a 42? #tone: warm #lvl: 4 #ladder: ask_size #speak]
 * [Too small. Bigger. #tone: blunt #lvl: 1]
   ~ rel_assistant -= 1
   Assistant: Bigger... which size? #explain: ask_for_a_size

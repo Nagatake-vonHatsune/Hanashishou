@@ -77,7 +77,7 @@ VAR rel_clinic = 0
 * {band <= 2} [はい。診断書、お願いします。 #tone: neutral #lvl: 1 #ladder: ask_mc #speak]
 * {band <= 3} [はい、今日の分の診断書をお願いできますか。 #tone: warm #lvl: 2 #ladder: ask_mc #speak]
 * {band >= 3} [はい、お願いします。今日の分の診断書をいただけますか。この状態では仕事ができそうにないので。 #tone: warm #lvl: 3 #ladder: ask_mc #speak]
-* {band == 4} [もし可能でしたら、今日と明日の分の診断書をお願いできますか。同僚にうつしたくないので。 #tone: warm #lvl: 4 #ladder: ask_mc #speak #vocab: うつす]
+* {band == 4} [お願いします。できれば明日の分も。職場でうつしたくないので。 #tone: warm #lvl: 4 #ladder: ask_mc #speak #vocab: うつす]
 * [大丈夫です、仕事に戻ります。 #tone: neutral #lvl: 1]
   渡辺先生：熱があるなら、休んだほうがいいですよ。念のため書いておきますね。 #vocab: 休む
 -

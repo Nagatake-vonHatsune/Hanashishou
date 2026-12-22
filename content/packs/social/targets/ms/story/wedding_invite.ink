@@ -9,7 +9,7 @@ Aisyah: Jadi... awak datang, kan? Tolong cakap ya! #explain: msian_wedding
 * {band <= 2} [Ya! Tapi saya tak boleh datang pukul 11. Saya ada latihan. Saya boleh datang malam. #tone: warm #lvl: 1 #ladder: rsvp_partial #speak]
 * {band <= 3} [Mestilah! Tapi saya ada latihan sampai pukul 5, jadi saya cuma boleh datang makan malam. Okey tak? #tone: warm #lvl: 2 #ladder: rsvp_partial #speak]
 * {band >= 3} [Saya takkan lepaskan peluang ini! Cuma, saya ada latihan sampai pukul 5, jadi saya boleh hadir makan malam tapi bukan akad nikah. Tak apa? #tone: warm #lvl: 3 #ladder: rsvp_partial #speak #vocab: lepaskan peluang]
-* {band == 4} [Saya takkan lepaskan peluang ini! Malangnya, saya terikat dengan latihan sehingga pukul 5, jadi terpaksa terlepas akad nikah, tetapi saya pasti hadir untuk makan malam. #tone: warm #lvl: 4 #ladder: rsvp_partial #speak #vocab: lepaskan peluang]
+* {band == 4} [Mestilah datang! Cuma akad nikah tu tak sempat, latihan habis pukul 5. Malam nanti saya orang pertama sampai. #tone: warm #lvl: 4 #ladder: rsvp_partial #speak]
 * [Tak boleh. Sibuk. #tone: blunt #lvl: 1]
   ~ rel_aisyah -= 1
   Aisyah: Oh... makan malam pun tak boleh? #explain: yes_with_condition_tip
@@ -33,7 +33,7 @@ Aisyah: Jadi... awak datang, kan? Tolong cakap ya! #explain: msian_wedding
   -> confirmed
 + {band >= 2} [Saya pun harap boleh, sungguh. Tapi saya terus datang ke makan malam, dan saya pasti tegur mak awak. #tone: warm #lvl: 3 #ladder: hold_kindly #speak]
   -> confirmed
-+ {band >= 3} [Saya benar-benar berharap boleh, tetapi ini urusan kerja yang tidak dapat dielakkan. Saya akan terus ke majlis makan malam, dan saya pasti akan mencari mak awak. #tone: warm #lvl: 4 #ladder: hold_kindly #speak]
++ {band >= 3} [Kalau boleh memang saya lari datang, sungguh. Tapi malam tu mak awak mesti saya cari dulu. #tone: warm #lvl: 4 #ladder: hold_kindly #speak]
   -> confirmed
 
 = confirmed
@@ -61,7 +61,7 @@ Tetamu: Hai! Baru sampai? Saya tak nampak awak pagi tadi. #recall: wedding_dinne
 * {band <= 2} [Ya, saya datang untuk makan malam. Saya kawan Aisyah. Awak pula? #tone: warm #lvl: 1 #ladder: table_chat #speak]
 * {band <= 3} [Ya, saya cuma boleh datang makan malam. Saya kawan Aisyah dari universiti. Awak kenal mereka macam mana? #tone: warm #lvl: 2 #ladder: table_chat #speak]
 * {band >= 3} [Ya, sayangnya saya cuma sempat makan malam. Saya kenal Aisyah dari universiti. Awak pula, pihak pengantin perempuan atau lelaki? #tone: warm #lvl: 3 #ladder: table_chat #speak #vocab: pengantin]
-* {band == 4} [Ya, malangnya kerja menghalang saya pagi tadi. Saya dan Aisyah sudah lama berkawan, sejak universiti. Awak pula, pihak pengantin perempuan atau lelaki? #tone: warm #lvl: 4 #ladder: table_chat #speak #vocab: pengantin]
+* {band == 4} [Ha'ah, pagi tadi kerja pula. Saya kawan Aisyah masa universiti. Awak sebelah mana, perempuan ke lelaki? #tone: warm #lvl: 4 #ladder: table_chat #speak]
 -
 Tetamu: Pihak pengantin lelaki! Saya sepupu dia. Majlis ini cantik, kan?
 Setuju dan tambah sesuatu. Bina ayat satu demi satu perkataan. #game: sentence_builder:wedding_lovely_front

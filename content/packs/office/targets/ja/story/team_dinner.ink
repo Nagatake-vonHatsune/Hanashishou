@@ -16,7 +16,7 @@ VAR rel_mei = 0
   ~ rel_mei += 1
 * {band >= 3} [ありがとうございます、ぜひ参加させてください。何時からですか。 #tone: warm #lvl: 3 #ladder: accept_invite #speak #vocab: 参加]
   ~ rel_mei += 1
-* {band == 4} [お声がけいただき、ありがとうございます。ぜひ参加させていただきます。場所と開始時間を教えていただけますか。 #tone: warm #lvl: 4 #ladder: accept_invite #speak #vocab: お声がけ]
+* {band == 4} [もちろん行きます！小川さんにも、ちゃんとお礼を言いたいので。場所はどこですか。 #tone: warm #lvl: 4 #ladder: accept_invite #speak #vocab: お声がけ]
   ~ rel_mei += 1
 * [たぶん…。考えておきます。 #tone: neutral #lvl: 1]
   山田：あ…じゃあ、明日までに教えてもらえますか？お店の予約があるので。 #explain: maybe_unclear_dinner
@@ -43,7 +43,7 @@ VAR rel_mei = 0
   -> noted
 + {band >= 2} [実はお酒が飲めないんです。ソフトドリンクで参加してもかまいませんか。 #tone: warm #lvl: 3 #ladder: say_preference #speak #vocab: 実は]
   -> noted
-+ {band >= 3} [せっかくなのですが、お酒は控えておりまして。ソフトドリンクで参加させていただいてもよろしいでしょうか。 #tone: warm #lvl: 4 #ladder: say_preference #speak #vocab: せっかく]
++ {band >= 3} [実は飲めないんです。でも飲み会の雰囲気は好きなので、ウーロン茶で最後までいますよ。 #tone: warm #lvl: 4 #ladder: say_preference #speak #vocab: せっかく]
   -> noted
 
 = noted
@@ -75,7 +75,7 @@ VAR rel_mei = 0
   ~ rel_mei += 1
 * {band >= 3} [申し訳ありません、会議が長引いてしまって。20分ほどで着きますので、先に始めていてください。 #tone: warm #lvl: 3 #ladder: say_late #speak #vocab: 長引く]
   ~ rel_mei += 1
-* {band == 4} [大変申し訳ありません、会議が長引いてしまいました。今出ますので、19時50分ごろには着くと思います。どうぞ先に始めていてください。 #tone: warm #lvl: 4 #ladder: say_late #speak]
+* {band == 4} [すみません、会議が長引きました！今出たので、19時50分には着きます。先に始めててください。 #tone: warm #lvl: 4 #ladder: say_late #speak]
   ~ rel_mei += 1
 * [今行きます。 #tone: blunt #lvl: 1]
   ~ rel_mei -= 1

@@ -22,11 +22,11 @@
       ]
     },
     "4": {
-      "text": "いいね、行きたい！ただ、あいにく日曜の朝は家族とビデオ通話の予定が入ってて。もしよかったら、土曜日にできないかな？一日空いてるから。",
+      "text": "行きたい！でも日曜の朝は、家族と電話の日なんだ。土曜じゃだめ？",
       "features": [
         "positive_framing",
-        "softened_refusal",
-        "adds_detail"
+        "offers_alternative",
+        "says_less"
       ]
     }
   },
@@ -51,10 +51,10 @@
       ]
     },
     "4": {
-      "text": "じゃあ、7時半に待ち合わせるのはどう？それなら混雑を避けられるし、下山したらふもとでそばでも食べようよ。",
+      "text": "7時半は？空いてるうちに登って、下りたら、ふもとのそば！",
       "features": [
-        "natural_idiom",
-        "purpose_clause"
+        "says_less",
+        "adds_detail"
       ]
     }
   },
@@ -139,11 +139,10 @@
       ]
     },
     "4": {
-      "text": "個人的には、速い曲で締めるのがいいと思います。みんなで歌った思い出を持って、最高の気分で帰れるので。でも、あなたのライブですから、ご自身がいちばんいいと思うのはどちらですか？",
+      "text": "わたしなら速い曲で締めます。帰り道、まだ口ずさんでる感じにしたくて。でも、歌うのは…どっちが気持ちいいですか。",
       "features": [
-        "natural_idiom",
-        "considers_other_side",
-        "asks_back"
+        "gives_reason",
+        "leaves_room"
       ]
     }
   },
@@ -256,10 +255,10 @@
       ]
     },
     "4": {
-      "text": "これまで聞いた中でいちばん説得力のある主張だと思います。特に出だしです。ひとつ提案するなら、要点のあとで少しゆっくり、間を取ってみてはどうでしょう。聞き手が内容をのみこむ時間ができますから。",
+      "text": "出だしが力強いです。直すなら一点、要点のあとに間を。聞き手がのみこめます。",
       "features": [
+        "says_less",
         "specific_praise",
-        "conditional_softener",
         "purpose_clause"
       ]
     }
@@ -315,7 +314,7 @@
       ]
     },
     "4": {
-      "text": "見事でした。要点のあとの間で、言葉がしっかり届いていました。会場全体が引き込まれていたのがわかりました。",
+      "text": "あの間、会場がしんとなりました。鳥肌が立ちました。",
       "features": [
         "specific_praise",
         "impact_statement"
@@ -372,11 +371,10 @@
       ]
     },
     "4": {
-      "text": "交代でつけるのはいかがでしょうか。専門家の彩花がオープニングを飾り、部長にはフィナーレをお願いする。結局、それがいちばん大事な一本ですから。",
+      "text": "じゃあ、交代で。最初は専門の彩花。最後の一本は、やっぱり部長に締めてもらわないと。",
       "features": [
-        "offers_options",
-        "gives_reason",
-        "face_saving"
+        "reads_person",
+        "shared_framing"
       ]
     }
   },
@@ -494,11 +492,10 @@
       ]
     },
     "4": {
-      "text": "二名で二時間、空いているお部屋はありますか。狭いお部屋で十分です。",
+      "text": "二人で二時間です。いちばん小さい部屋で大丈夫です。",
       "features": [
-        "natural_idiom",
-        "possibility_question",
-        "humble_keigo"
+        "says_less",
+        "fits_moment"
       ]
     }
   },
@@ -524,12 +521,10 @@
       ]
     },
     "4": {
-      "text": "すみません、もう一点だけ。飲み放題に温かいものも含まれていますか。連れが大事な曲のためにのどを温めておきたいそうで。",
+      "text": "すみません、飲み放題に温かいのってありますか。のどを大事にしたいみたいで。",
       "features": [
-        "polite_opener",
-        "gives_reason",
-        "natural_idiom",
-        "humble_keigo"
+        "right_weight",
+        "gives_reason"
       ]
     }
   },
@@ -618,12 +613,10 @@
       ]
     },
     "4": {
-      "text": "友人の代わりに伺ったのですが、昨夜からのどの痛みがあり、熱はないそうです。明日歌わなければならないので、何かおすすめはありますか。",
+      "text": "わたしじゃなくて、同僚なんです。昨日の夜からのどが痛くて、熱はなし。明日歌うので、何かいいのはありますか。",
       "features": [
-        "natural_idiom",
-        "duration",
-        "indirect_request",
-        "humble_keigo"
+        "precise_detail",
+        "says_less"
       ]
     }
   },
@@ -649,11 +642,10 @@
       ]
     },
     "4": {
-      "text": "こんにちは。鍋に使うので、ねぎを三本いただけますか。立派なのがあればそれで。おいくらになりますか。",
+      "text": "こんにちは！ねぎ三本、太いところをお願いします。今日は鍋なんです。",
       "features": [
-        "natural_idiom",
-        "gives_reason",
-        "humble_keigo"
+        "reads_person",
+        "natural_idiom"
       ]
     }
   },
@@ -678,11 +670,10 @@
       ]
     },
     "4": {
-      "text": "ちょうどリストに入っていました。しいたけも一パックいただけますか。以上でお願いします。",
+      "text": "あ、そうだ、しいたけ！忘れるところでした。一パックください。それで全部です。",
       "features": [
-        "positive_agreement",
-        "natural_idiom",
-        "humble_keigo"
+        "picks_up",
+        "natural_idiom"
       ]
     }
   },
@@ -777,12 +768,10 @@
       ]
     },
     "4": {
-      "text": "大変申し訳ありません。つい盛り上がってしまいました。以後気をつけます。ご注意いただき、ありがとうございます。",
+      "text": "すみません、つい盛り上がっちゃって。もう静かにします。",
       "features": [
-        "apology_opener",
-        "natural_idiom",
-        "appreciation_verb",
-        "humble_keigo"
+        "takes_blame",
+        "says_less"
       ]
     }
   },
@@ -910,13 +899,10 @@
       ]
     },
     "4": {
-      "text": "承知しました、その部品でお願いします。一点だけ、日曜の朝一番に使う予定なので、土曜日の午後までに必ず仕上げていただけると助かります。",
+      "text": "いいですよ、交換しちゃってください。でも日曜の朝に乗るので、土曜の午後には欲しいです。",
       "features": [
         "positive_agreement",
-        "natural_idiom",
-        "condition_clause",
-        "indirect_request",
-        "humble_keigo"
+        "condition_clause"
       ]
     }
   },
@@ -945,12 +931,10 @@
       ]
     },
     "4": {
-      "text": "恐れ入ります。ミディアムレアでお願いしていたのですが、焼き加減がウェルダンになっているようです。お手数ですが、焼き直していただくことは可能でしょうか。",
+      "text": "すみません、これ、ウェルダンみたいなんです。お願いしたのはミディアムレアで。新しく焼いてもらえますか。",
       "features": [
-        "apology_opener",
         "face_saving",
-        "indirect_request",
-        "humble_keigo"
+        "precise_detail"
       ]
     }
   },
@@ -977,13 +961,10 @@
       ]
     },
     "4": {
-      "text": "迅速かつ丁寧にご対応いただき、ありがとうございました。焼き加減も申し分ありません。おかげさまで、すてきな夜になりました。",
+      "text": "完璧です。ありがとうございます、おかげで今夜は安泰です。",
       "features": [
-        "reason_phrase",
-        "specific_praise",
-        "natural_idiom",
-        "impact_statement",
-        "humble_keigo"
+        "light_touch",
+        "says_less"
       ]
     }
   },
@@ -1076,12 +1057,10 @@
       ]
     },
     "4": {
-      "text": "現在は営業職として、中小企業のお客様を担当しております。以前は3年間小売業に携わり、相手の要望をすばやくつかむ力を身につけました。今後はチームを率いる立場でさらに貢献したいと考え、御社を志望いたしました。",
+      "text": "今は営業で、中小企業のお客様を担当しています。その前の3年間は販売員でした。毎日、買わない理由を聞いていました。その経験を、次はチームのために使いたいです。",
       "features": [
-        "natural_idiom",
-        "explains_effect",
-        "adds_development",
-        "humble_keigo"
+        "precise_detail",
+        "shows_proof"
       ]
     }
   },
@@ -1109,13 +1088,10 @@
       ]
     },
     "4": {
-      "text": "何でも自分で抱え込んでしまう傾向があります。改善のため、早い段階で業務を割り振り、こまめにチームと共有するよう心がけており、締め切り管理に大きな効果が出ております。",
+      "text": "つい一人で抱え込むんです。今は、始めた日に「どこを頼むか」を決めています。この半年、徹夜はゼロです。",
       "features": [
-        "hedge",
-        "natural_idiom",
-        "offers_own_action",
-        "impact_statement",
-        "humble_keigo"
+        "shows_proof",
+        "precise_detail"
       ]
     }
   },
@@ -1143,12 +1119,10 @@
       ]
     },
     "4": {
-      "text": "整理しますと、部長は早めの出発、ミウはライブ、彩花は最高に変な像。7時ちょうどに出発して寄り道は2回、BGMはミウに任せる、ということでいかがでしょうか。",
+      "text": "部長は早起き、ミウはライブ、彩花は変な像。7時きっかりに出て寄り道二回、曲はミウの担当。これでどう？",
       "features": [
-        "full_summary",
-        "natural_idiom",
-        "tag_check",
-        "humble_keigo"
+        "sums_up_views",
+        "says_less"
       ]
     }
   },
@@ -1176,12 +1150,10 @@
       ]
     },
     "4": {
-      "text": "念のため確認させてください。「満タン返し」というのは、今満タンなので、満タンにして返却し、そうでない場合は料金がかかる、ということでしょうか。",
+      "text": "つまり、満タンで借りて、満タンで返す。減ってたら追加料金、ですよね。",
       "features": [
-        "check_opener",
-        "full_summary",
         "checks_guess",
-        "humble_keigo"
+        "says_less"
       ]
     }
   },
@@ -1210,13 +1182,10 @@
       ]
     },
     "4": {
-      "text": "私はミュージカルに一票です。ミウは久しく選んでいませんし。そのあとは順番で、来週彩花、再来週部長。それでいかがでしょうか。",
+      "text": "ミュージカルに一票。だってミウ、ずっと譲ってくれてたし。来週は彩花、再来週は部長。どう？",
       "features": [
-        "hedge",
         "gives_reason",
-        "natural_idiom",
-        "asks_back",
-        "humble_keigo"
+        "sums_up_views"
       ]
     }
   },
@@ -1242,12 +1211,10 @@
       ]
     },
     "4": {
-      "text": "20時からのミュージカルを4名分お願いします。可能でしたら4席並びで、中央付近ですと助かります。",
+      "text": "20時のミュージカル、4枚。できれば並びで、真ん中あたりを。",
       "features": [
-        "specifies_time",
-        "precise_detail",
-        "conditional_softener",
-        "humble_keigo"
+        "says_less",
+        "fits_moment"
       ]
     }
   },
@@ -1274,12 +1241,10 @@
       ]
     },
     "4": {
-      "text": "では、K列でお願いいたします。私たちにとっては、眺めより一緒に座れることのほうが大切ですので。",
+      "text": "K列で。端でも、みんな一緒がいいので。",
       "features": [
-        "positive_agreement",
-        "appreciation_verb",
-        "gives_reason",
-        "humble_keigo"
+        "says_less",
+        "gives_reason"
       ]
     }
   },
@@ -1337,12 +1302,10 @@
       ]
     },
     "4": {
-      "text": "お世話になります。今週土曜日に、8名ほどで召し上がれる誕生日ケーキを予約させていただきたいのですが。",
+      "text": "今週の土曜って、まだ誕生日ケーキの予約できますか。8人くらいで食べるんですけど。",
       "features": [
-        "polite_opener",
-        "specifies_time",
-        "precise_detail",
-        "humble_keigo"
+        "considers_other_side",
+        "right_weight"
       ]
     }
   },
@@ -1368,11 +1331,10 @@
       ]
     },
     "4": {
-      "text": "カタカナで「ミウ」です。ミカンのミに、ウサギのウでございます。プレートには「ミウちゃん、お誕生日おめでとう」と、できれば金色で入れていただけますか。",
+      "text": "カタカナで、ミカンのミ、ウサギのウ。「ミウちゃん、お誕生日おめでとう」で、できれば金色の字だとうれしいです。",
       "features": [
         "precise_detail",
-        "conditional_softener",
-        "humble_keigo"
+        "right_weight"
       ]
     }
   },
@@ -1399,12 +1361,10 @@
       ]
     },
     "4": {
-      "text": "そのカメラ、すごいね！お金の話が出たついでに言うと、コンサートのチケット代のこと、ちょっと聞きたかったんだ。",
+      "text": "きれいに撮れるね！あ、写真で思い出した。この前のコンサートのチケット代って、もうもらったっけ？",
       "features": [
-        "specific_praise",
-        "natural_idiom",
-        "face_saving",
-        "humble_keigo"
+        "shared_framing",
+        "implied_request"
       ]
     }
   },
@@ -1431,12 +1391,10 @@
       ]
     },
     "4": {
-      "text": "急かすつもりはないんだけど、来週家賃の引き落としがあって。金曜日までに何とかしてもらえると助かるな。",
+      "text": "来週、家賃の引き落としがあってさ。金曜までにもらえると、すごく助かる！",
       "features": [
-        "reassurance",
-        "gives_reason",
-        "phrasal_verb",
-        "humble_keigo"
+        "implied_request",
+        "gives_reason"
       ]
     }
   },
@@ -1495,12 +1453,10 @@
       ]
     },
     "4": {
-      "text": "何があっても行くよ！ただ、あいにく5時まで研修があって、挙式と披露宴は欠席させてもらうことになるんだけど、二次会には必ず行くね。",
+      "text": "行くに決まってるじゃん！昼は研修でどうしても無理なんだけど、二次会はいちばんに着くから。",
       "features": [
-        "natural_idiom",
-        "phrasal_verb",
-        "condition_clause",
-        "humble_keigo"
+        "positive_framing",
+        "offers_alternative"
       ]
     }
   },
@@ -1592,12 +1548,10 @@
       ]
     },
     "4": {
-      "text": "こんにちは。ひと言で申しますと、小さな荷物をベランダまで直接お届けする配達ドローンです。宅配ボックスまで下りる手間がなくなります。",
+      "text": "配達ドローンです。ベランダに荷物が来るので、もうパジャマで下まで行かなくていいんです。",
       "features": [
-        "natural_idiom",
-        "precise_noun",
-        "explains_effect",
-        "humble_keigo"
+        "light_touch",
+        "reads_person"
       ]
     }
   },
@@ -1626,12 +1580,10 @@
       ]
     },
     "4": {
-      "text": "ごもっともなご懸念です。建物の上空の決まったルートのみを飛行し、センサーが下に人を感知した場合は、その人が離れるまで空中で待機いたします。",
+      "text": "心配ですよね。飛ぶのは建物の上だけです。もし下に人がいたら、その人が離れるまで空中で待ってます。",
       "features": [
         "shows_empathy",
-        "phrasal_verb",
-        "condition_clause",
-        "humble_keigo"
+        "precise_detail"
       ]
     }
   },
@@ -1660,12 +1612,10 @@
       ]
     },
     "4": {
-      "text": "もちろんでございます。こちらが創業者の名刺です。開発の中心は彼女ですので、今後のご連絡は彼女にお願いできれば幸いです。本日はお立ち寄りいただき、ありがとうございました。",
+      "text": "はい、創業者の名刺です。話すのが大好きな人なので、喜びますよ。ご連絡があると伝えておきましょうか。",
       "features": [
-        "natural_idiom",
-        "offers_alternative",
-        "phrasal_verb",
-        "humble_keigo"
+        "next_step",
+        "reads_person"
       ]
     }
   },
@@ -1694,12 +1644,10 @@
       ]
     },
     "4": {
-      "text": "いつもお世話になっております。月曜日に納品予定だった注文番号MT-42の件で、確認させていただきたくお電話いたしました。まだこちらに届いておりませんので、ご確認いただけますでしょうか。",
+      "text": "お世話になっております。MT-42、月曜着の予定がまだ届いておりません。今どちらにあるか、わかりますか。",
       "features": [
-        "polite_opener",
-        "phrasal_verb",
-        "indirect_request",
-        "humble_keigo"
+        "precise_detail",
+        "says_less"
       ]
     }
   },
@@ -1726,13 +1674,10 @@
       ]
     },
     "4": {
-      "text": "事情は承知いたしました。恐れ入りますが、確実な納品日を教えていただけますでしょうか。20日のデモまでに、手元にそろえておく必要がございまして。",
+      "text": "工場のご事情はわかります。ただ、20日がデモなんです。最悪でも何日までに、と言えますか。",
       "features": [
         "shows_empathy",
-        "softer_modal",
-        "natural_idiom",
-        "deadline",
-        "humble_keigo"
+        "deadline"
       ]
     }
   },
@@ -1761,12 +1706,10 @@
       ]
     },
     "4": {
-      "text": "要するに、工場の都合で遅れてたけど、17日火曜の午前中で確約してもらった。デモまで3日、余裕があるってこと。",
+      "text": "17日の火曜、午前中。デモまで3日あるよ。",
       "features": [
-        "natural_idiom",
-        "contrast",
-        "impact_statement",
-        "humble_keigo"
+        "says_less",
+        "fits_moment"
       ]
     }
   },
@@ -1794,13 +1737,10 @@
       ]
     },
     "4": {
-      "text": "喜んで！黒糖ミルクティーを一つ、甘さ控えめの氷抜きね。のどのためにも、常温がいいもんね。",
+      "text": "黒糖ミルクティー、甘さ控えめ、氷なし。のど優先ね。行ってくる！",
       "features": [
-        "positive_agreement",
-        "natural_idiom",
-        "full_summary",
-        "tag_check",
-        "humble_keigo"
+        "reads_person",
+        "says_less"
       ]
     }
   },
@@ -1827,12 +1767,10 @@
       ]
     },
     "4": {
-      "text": "黒糖ミルクティーを一つお願いいたします。甘さは25%で、氷はなしでお願いできますか。",
+      "text": "黒糖ミルクティー、甘さ25％、氷なしで。",
       "features": [
-        "softer_modal",
-        "precise_detail",
-        "intensifier",
-        "humble_keigo"
+        "fits_moment",
+        "says_less"
       ]
     }
   },

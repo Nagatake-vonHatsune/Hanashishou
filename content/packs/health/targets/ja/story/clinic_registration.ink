@@ -10,7 +10,7 @@ VAR rel_clinic = 0
 * {band <= 2} [はい。初診です。 #tone: neutral #lvl: 1 #ladder: say_first_visit #speak #vocab: 初診]
 * {band <= 3} [はい、初めてです。何か書く紙はありますか。 #tone: warm #lvl: 2 #ladder: say_first_visit #speak]
 * {band >= 3} [はい、初診です。問診票に記入したほうがいいですか。 #tone: warm #lvl: 3 #ladder: say_first_visit #speak #vocab: 記入]
-* {band == 4} [はい、初めて伺いました。先に問診票などに記入する必要はございますか。 #tone: warm #lvl: 4 #ladder: say_first_visit #speak #vocab: 記入]
+* {band == 4} [はい、初めてです。何か書くものはありますか。 #tone: warm #lvl: 4 #ladder: say_first_visit #speak]
 * [はい。先生。 #tone: blunt #lvl: 1]
   ~ rel_clinic -= 1
   受付：はい、先生に診ていただけますよ。でも、その前に受付をお願いします。 #explain: register_first
@@ -35,7 +35,7 @@ VAR rel_clinic = 0
   -> numbered
 + {band >= 2} [はい、保険証です。在留カードも必要ですか。 #tone: warm #lvl: 3 #ladder: hand_id #speak #vocab: 保険証]
   -> numbered
-+ {band >= 3} [こちら、保険証でございます。在留カードもお見せしたほうがよろしいでしょうか。 #tone: warm #lvl: 4 #ladder: hand_id #speak #vocab: 保険証]
++ {band >= 3} [はい、どうぞ。在留カードもいりますか。 #tone: warm #lvl: 4 #ladder: hand_id #speak]
   -> numbered
 
 = numbered
@@ -65,7 +65,7 @@ VAR rel_clinic = 0
 * {band <= 2} [のどが痛いです。二日前からです。 #tone: neutral #lvl: 1 #ladder: describe_symptom #speak #vocab: のど]
 * {band <= 3} [のどが痛いんです。おとといから痛くなりました。 #tone: warm #lvl: 2 #ladder: describe_symptom #speak #vocab: のど]
 * {band >= 3} [二日前からのどが痛くて、朝起きたときが特にひどいんです。 #tone: warm #lvl: 3 #ladder: describe_symptom #speak #vocab: のど]
-* {band == 4} [二日ほど前からのどの痛みが続いておりまして、特に朝起きたときがいちばんつらいです。 #tone: warm #lvl: 4 #ladder: describe_symptom #speak #vocab: のど]
+* {band == 4} [おとといから、のどが痛くて。朝がいちばんひどくて、つばを飲むのもつらいです。 #tone: warm #lvl: 4 #ladder: describe_symptom #speak #vocab: のど]
 * [病気です。 #tone: blunt #lvl: 1]
   看護師：病気…どこが痛いですか。
 -

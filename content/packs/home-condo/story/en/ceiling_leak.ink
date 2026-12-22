@@ -102,7 +102,7 @@ Mr Raju: Management will inform the owner. You must not use this bathroom for tw
   Mr Raju: Right, two days.
 * {band >= 3} [Just to check: I shouldn't use this bathroom for two days, and the office will contact the owner upstairs? #tone: warm #lvl: 3 #ladder: check_understanding #speak #vocab: inform]
   Mr Raju: Correct, both.
-* {band == 4} [Just so I'm clear: I should avoid using this bathroom for the next two days, and the management office will get in touch with the owner upstairs. Is that right? #tone: warm #lvl: 4 #ladder: check_understanding #speak #vocab: avoid #vocab: get in touch]
+* {band == 4} [So we avoid the bathroom for two days, the office gets in touch with upstairs, and then you're back to check? #tone: warm #lvl: 4 #ladder: check_understanding #speak #vocab: avoid #vocab: get in touch]
   Mr Raju: Yes, exactly right.
 * [Two days? That's too long. #tone: blunt #lvl: 1]
   Mr Raju: Sorry, boss. The ceiling needs time to dry.

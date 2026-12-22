@@ -10,7 +10,7 @@ VAR rel_agent = 0
 * {band <= 2} [6,000円は高いです。少し出してもいいですか。 #tone: neutral #lvl: 1 #ladder: propose_move #speak]
 * {band <= 3} [すみません。代わりに、少し手荷物に移してもいいですか。 #tone: warm #lvl: 2 #ladder: propose_move #speak #vocab: 手荷物]
 * {band >= 3} [すみません。料金を払う代わりに、本を何冊か手荷物に移してもよろしいでしょうか。 #tone: warm #lvl: 3 #ladder: propose_move #speak #vocab: 手荷物]
-* {band == 4} [申し訳ございません、重さを読み違えておりました。超過料金をお支払いする代わりに、本を何冊か機内持ち込みの荷物に移させていただけますでしょうか。 #tone: warm #lvl: 4 #ladder: propose_move #speak #vocab: 機内持ち込み]
+* {band == 4} [あ、すみません、重さを甘く見てました。本を何冊か手荷物に移せば大丈夫ですか。 #tone: warm #lvl: 4 #ladder: propose_move #speak #vocab: 機内持ち込み]
 * [高すぎます！ #tone: blunt #lvl: 1]
   ~ rel_agent -= 1
   チェックイン：規定の料金でございますので…。 #explain: baggage_options
@@ -34,7 +34,7 @@ VAR rel_agent = 0
   -> sorted
 + {band >= 2} [だいたい4キロなので、本を3キロ移せば、どちらもちょうど上限になります。それで大丈夫でしょうか。 #tone: warm #lvl: 3 #ladder: check_weight #speak]
   -> sorted
-+ {band >= 3} [現在4キロほどですので、本を3キロ移しますと、両方ともちょうど上限に収まります。それでよろしいでしょうか。 #tone: warm #lvl: 4 #ladder: check_weight #speak]
++ {band >= 3} [今4キロなので、本を3キロ足して、ちょうど7キロ。ぎりぎりセーフですか。 #tone: warm #lvl: 4 #ladder: check_weight #speak]
   -> sorted
 
 = sorted
@@ -63,7 +63,7 @@ VAR rel_agent = 0
 * {band <= 2} [すみません。12番ゲートの飛行機です。今、どこですか。 #tone: warm #lvl: 1 #ladder: ask_gate #speak]
 * {band <= 3} [すみません、12番ゲートの便なんですが、ゲートが変わったみたいで。新しいゲートはどこですか。 #tone: warm #lvl: 2 #ladder: ask_gate #speak]
 * {band >= 3} [お忙しいところすみません。12番ゲートから出発する予定の便なんですが、ゲート変更と出ていて。どこに変わったか教えていただけますか。 #tone: warm #lvl: 3 #ladder: ask_gate #speak]
-* {band == 4} [恐れ入ります。12番ゲートから搭乗予定の便なのですが、ゲートが変更になったようでして。変更先をご存じでしたら、教えていただけますでしょうか。 #tone: warm #lvl: 4 #ladder: ask_gate #speak]
+* {band == 4} [すみません、12番ゲートの便って、どこに変わりましたか。 #tone: warm #lvl: 4 #ladder: ask_gate #speak]
 -
 空港スタッフ：確認しますね…31番ゲートです。歩いて10分かかるので、お急ぎください！
 急いでお礼を言いましょう。言葉を順番に並べてください。 #game: sentence_builder:gate_thanks_front

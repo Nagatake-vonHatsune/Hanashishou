@@ -9,7 +9,7 @@ Aisyah: Tengok, telefon baharu saya! Kameranya hebat. #explain: money_with_frien
 * {band <= 2} [Wah, cantik! Oh ya, duit tiket konsert itu... #tone: warm #lvl: 1 #ladder: raise_money #speak]
 * {band <= 3} [Wah, cantik betul! Oh ya, pasal tiket konsert hari itu... #tone: warm #lvl: 2 #ladder: raise_money #speak]
 * {band >= 3} [Cantiknya! Oh, baru saya teringat, saya memang nak tanya pasal tiket konsert itu. #tone: warm #lvl: 3 #ladder: raise_money #speak #vocab: teringat]
-* {band == 4} [Kamera itu memang hebat! Oh, bercakap tentang duit yang berbaloi, saya memang hendak bertanya tentang tiket konsert itu. #tone: warm #lvl: 4 #ladder: raise_money #speak]
+* {band == 4} [Cantiknya gambar dia! Eh, baru teringat, tiket konsert hari tu kita dah kira belum, ya? #tone: warm #lvl: 4 #ladder: raise_money #speak]
 * [Awak hutang saya. #tone: blunt #lvl: 1]
   ~ rel_aisyah -= 1
   Aisyah: Wah. Okey. Helo juga. #explain: money_with_friends
@@ -33,7 +33,7 @@ Aisyah: Tengok, telefon baharu saya! Kameranya hebat. #explain: money_with_frien
   -> settled
 + {band >= 2} [Tak apa, tapi Jumaat boleh? Sebab sewa rumah saya kena bayar minggu depan. #tone: warm #lvl: 3 #ladder: ask_date #speak]
   -> settled
-+ {band >= 3} [Tak perlu tergesa-gesa, cuma sewa rumah saya perlu dibayar minggu depan. Bolehkah awak selesaikan sebelum Jumaat? #tone: warm #lvl: 4 #ladder: ask_date #speak #vocab: tergesa-gesa]
++ {band >= 3} [Kalau dapat Jumaat ni, lega saya. Minggu depan sewa dah nak kena bayar. #tone: warm #lvl: 4 #ladder: ask_date #speak #vocab: tergesa-gesa]
   -> settled
 
 = settled

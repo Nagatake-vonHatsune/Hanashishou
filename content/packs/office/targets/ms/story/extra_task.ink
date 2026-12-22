@@ -36,7 +36,7 @@ Daniel: Bro, boleh tolong tak? Jumaat pukul 3, ada panggilan dengan klien, Encik
 + {band >= 2} [Maaf, saya tidak dapat ambil panggilan itu pada hari Jumaat sebab ada deadline pukul 4. Bolehkah Aisyah tolong? #tone: warm #lvl: 3 #ladder: decline_favour #speak]
   ~ rel_daniel += 1
   -> declined
-+ {band >= 3} [Saya memang hendak membantu, tetapi saya terikat dengan tarikh akhir pukul 4 pada hari Jumaat. Adakah membantu kalau saya beri taklimat kepada Aisyah, atau saya ambil panggilan susulan minggu depan? #tone: warm #lvl: 4 #ladder: decline_favour #speak #vocab: terikat #vocab: taklimat #vocab: susulan]
++ {band >= 3} [Aduh, Jumaat saya ada deadline pukul 4. Panggilan tu tak dapat, tapi saya boleh bagi taklimat pada Aisyah. Boleh macam tu? #tone: warm #lvl: 4 #ladder: decline_favour #speak #vocab: terikat #vocab: taklimat #vocab: susulan]
   ~ rel_daniel += 1
   -> declined
 
@@ -68,7 +68,7 @@ Daniel: Maaf sebab minta tolong lambat minggu lepas. Lain kali boleh saya minta 
 * {band <= 2} [Lain kali, cakap awal. Saya boleh tolong. #tone: neutral #lvl: 1 #ladder: offer_help #speak]
 * {band <= 3} [Lain kali, kalau cakap lebih awal, saya boleh tolong. #tone: warm #lvl: 2 #ladder: offer_help #speak]
 * {band >= 3} [Kalau awak beritahu beberapa hari lebih awal lain kali, saya sudi membantu. #tone: warm #lvl: 3 #ladder: offer_help #speak]
-* {band == 4} [Saya sudi membantu lain kali. Kalau beri notis dua tiga hari lebih awal, saya boleh rancang kerja saya. #tone: warm #lvl: 4 #ladder: offer_help #speak #vocab: notis]
+* {band == 4} [Tak ada hal. Lain kali cakap awal dua tiga hari, senang saya susun kerja. #tone: warm #lvl: 4 #ladder: offer_help #speak #vocab: notis]
 * [Tidak, jangan minta tolong saya lagi. #tone: blunt #lvl: 1]
   ~ rel_daniel -= 1
 -

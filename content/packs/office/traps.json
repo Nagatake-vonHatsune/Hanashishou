@@ -1,0 +1,178 @@
+{
+  "ask_file": [
+    {"text": "Could you send me the file when you will have a moment?", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "After \"when\" about the future, use the present: \"when you have a moment\".", "ja": "未来のことでも when のあとは現在形です：when you have a moment.", "ms": "Selepas \"when\" tentang masa depan, guna kala kini: \"when you have a moment\"."}},
+    {"text": "Hi! I know you're super busy, so no worries if you can't, but if you do ever get a chance, there's a file I might need.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "So soft that nothing is asked: no file name, no date. A busy person will put it last.", "ja": "やわらかすぎて、頼みごとが消えています。何のファイルか、いつまでかがなく、後回しにされます。", "ms": "Terlalu lembut sehingga tiada permintaan: tiada nama fail, tiada tarikh. Orang sibuk akan letak ia terakhir."}}
+  ],
+  "accept_draft": [
+    {"text": "That's fine. Can you send the final version today and the draft later?", "bands": [1, 2], "tone": "warm", "kind": "meaning", "why": {"en": "Backwards: the draft is ready today, and the final version comes later.", "ja": "逆です。今日出せるのは下書きで、最終版はあとです。", "ms": "Terbalik: draf sudah siap hari ini, versi akhir kemudian."}},
+    {"text": "The draft is fine. I'll just tell Mr Lim the numbers are yours if anything's wrong.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "It sounds cooperative, but it's a warning: you'll blame her. She'll now wait until everything is checked.", "ja": "協力的なようで「まちがいはあなたの責任」という警告です。彼女は確認が終わるまで送らなくなります。", "ms": "Kedengaran bekerjasama, tetapi itu amaran: anda akan menyalahkan dia. Dia akan tunggu sehingga semuanya disemak."}}
+  ],
+  "thank_colleague": [
+    {"text": "Thank you for send the figures so quickly.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "After \"for\", use -ing: \"Thank you for sending\".", "ja": "for のあとは -ing です：Thank you for sending.", "ms": "Selepas \"for\", guna -ing: \"Thank you for sending\"."}},
+    {"text": "Thanks. Cutting it fine, but you made it in the end!", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "You mean it cheerfully, but it scolds her for being late, when she sent them exactly when she promised.", "ja": "明るく言ったつもりでも「ぎりぎりだった」と責めています。彼女は約束どおりに送りました。", "ms": "Anda maksudkan dengan ceria, tetapi ia menegur dia kerana lambat, sedangkan dia hantar tepat pada masanya."}}
+  ],
+  "decline_favour": [
+    {"text": "Sorry, I can't on Friday. I have deadline. Maybe ask to Aisyah?", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "\"I have a deadline\", and \"ask Aisyah\" with no \"to\".", "ja": "I have a deadline、そして ask Aisyah（to は不要）です。", "ms": "\"I have a deadline\", dan \"ask Aisyah\" tanpa \"to\"."}},
+    {"text": "Friday's a bit tight, I've got something due at four, but let me see what I can do. Leave it with me and I'll try to move things around.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "You know it's impossible. Daniel hears a yes and stops looking for help. A kind no today is better.", "ja": "無理だとわかっているのに、ダニエルには「OK」に聞こえます。今日きちんと断るほうが親切です。", "ms": "Anda tahu itu mustahil. Daniel dengar \"ya\" dan berhenti mencari bantuan. Penolakan yang baik hari ini lebih elok."}}
+  ],
+  "offer_help": [
+    {"text": "Next time, if you will tell me earlier, I can help.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "After \"if\", use the present: \"if you tell me earlier\".", "ja": "if のあとは現在形です：if you tell me earlier.", "ms": "Selepas \"if\", guna kala kini: \"if you tell me earlier\"."}},
+    {"text": "Of course! Just don't leave it to the last minute like you always do.", "bands": [3, 4], "tone": "warm", "kind": "face", "why": {"en": "\"Like you always do\" turns one late request into his character. Say how much notice you need.", "ja": "like you always do で、一度のことが「いつもの性格」になります。何日前に必要かを伝えましょう。", "ms": "\"Like you always do\" menjadikan satu kelewatan sebagai sikapnya. Sebut berapa hari notis yang anda perlukan."}}
+  ],
+  "accept_invite": [
+    {"text": "Yes, I'd like come. Thanks for asking!", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "\"I'd like\" needs \"to\": \"I'd like to come.\"", "ja": "I'd like のあとに to が必要です：I'd like to come.", "ms": "\"I'd like\" perlukan \"to\": \"I'd like to come.\""}},
+    {"text": "I suppose I should show my face. What time does it finish?", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "\"Should\" and \"what time does it finish\" say you don't want to be there. If you're coming, sound glad.", "ja": "should と「何時に終わる？」で、行きたくない気持ちが伝わります。行くなら、うれしそうに。", "ms": "\"Should\" dan \"what time does it finish\" menunjukkan anda tidak mahu pergi. Kalau datang, biar kedengaran gembira."}}
+  ],
+  "say_preference": [
+    {"text": "Very spicy is OK, but not a little spicy, please.", "bands": [1, 2], "tone": "warm", "kind": "meaning", "why": {"en": "This is the wrong way round. A little is OK; very spicy isn't.", "ja": "逆です。大丈夫なのは「少し」で、「とても辛い」はだめです。", "ms": "Terbalik. Sedikit pedas boleh; sangat pedas tidak boleh."}},
+    {"text": "Oh, please don't worry about me, I'll just have the rice. Honestly, I can always eat something at home afterwards, so order whatever you like.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "It sounds modest, but now she must worry: a guest with only rice. A small request is easier for the host.", "ja": "遠慮のつもりでも、かえって気を使わせます。小さなお願いをするほうが、幹事は助かります。", "ms": "Bunyinya merendah diri, tetapi dia akan lebih risau. Permintaan kecil lebih mudah untuk tuan rumah."}}
+  ],
+  "say_late": [
+    {"text": "Sorry, my meeting is late. I'll be there after 20 minutes.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "From now, use \"in\": \"in 20 minutes\".", "ja": "今から数えるときは in を使います：in 20 minutes.", "ms": "Dari sekarang, guna \"in\": \"in 20 minutes\"."}},
+    {"text": "I'm so, so sorry. This is unforgivable. I feel terrible. Please tell everyone how sorry I am.", "bands": [3, 4], "tone": "formal", "kind": "overdone", "why": {"en": "Four apologies and no arrival time. They only need to know when to expect you and whether to start.", "ja": "謝罪が四つあって、到着時間がありません。必要なのは、いつ着くか、先に始めてよいかです。", "ms": "Empat maaf tetapi tiada masa tiba. Mereka cuma perlu tahu bila anda sampai dan sama ada boleh mula."}}
+  ],
+  "raise_concern": [
+    {"text": "I understand, but I think 1 March is too early. Testing isn't finish yet.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "After \"isn't\", use \"finished\": \"Testing isn't finished yet.\"", "ja": "isn't のあとは finished です：Testing isn't finished yet.", "ms": "Selepas \"isn't\", guna \"finished\": \"Testing isn't finished yet.\""}},
+    {"text": "Sounds good, and I can see why sales would love it. Testing's only about halfway, but I'm sure we'll manage somehow, as we always do.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "In the meeting it's agreement. If the launch fails, he'll ask why nobody spoke. Raise it now, politely.", "ja": "会議では同意になります。失敗すれば「なぜ言わなかった」と言われます。今、丁寧に伝えましょう。", "ms": "Dalam mesyuarat, itu persetujuan. Kalau gagal, dia akan tanya kenapa tiada yang bersuara. Bangkitkan sekarang, dengan sopan."}}
+  ],
+  "propose_plan": [
+    {"text": "Can customers use it first, on 1 March? Then staff on 15 March, after testing.", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "The other way round: staff test it first, then customers get it.", "ja": "逆です。先に社員が試し、そのあとでお客様です。", "ms": "Terbalik: kakitangan guna dahulu, kemudian pelanggan."}},
+    {"text": "As I said, we need to finish testing first. Everything else is secondary, however much marketing would like something to announce.", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "\"As I said\" and \"secondary\" dismiss his need. He asked for something he can do in March.", "ja": "as I said と secondary で、相手の事情を切り捨てています。3月にできる案を求められています。", "ms": "\"As I said\" dan \"secondary\" menolak keperluannya. Dia minta sesuatu yang boleh dibuat pada bulan Mac."}}
+  ],
+  "summarise_actions": [
+    {"text": "We decided: public launch on 1 March, staff launch on 15 March.", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "The dates are swapped. Staff on 1 March, public on 15 March.", "ja": "日付が逆です。社内は3月1日、一般公開は3月15日です。", "ms": "Tarikh terbalik. Kakitangan 1 Mac, awam 15 Mac."}},
+    {"text": "So first Mr Lim said 1 March, then I said testing wasn't done, then he wasn't happy, and then...", "bands": [3, 4], "tone": "warm", "kind": "timing", "why": {"en": "She asked what you decided, not how. Give the two dates and her task; save the story for lunch.", "ja": "聞かれたのは結論で、経緯ではありません。二つの日付と彼女の仕事を伝えます。", "ms": "Dia tanya keputusan, bukan ceritanya. Beri dua tarikh dan tugasnya."}}
+  ],
+  "ask_signature": [
+    {"text": "Hi! It was great. Sorry to rush, but could you sign me my leave form?", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "Say \"sign my leave form\". No \"me\".", "ja": "sign my leave form と言います。me は不要です。", "ms": "Sebut \"sign my leave form\". Tiada \"me\"."}},
+    {"text": "Hi. Sorry, I don't have time to chat today, lovely as it sounds. I just need you to sign this so I can go. Can you do it now?", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "The reason is real, but it makes her friendliness the problem. Blame the deadline, not the chat.", "ja": "理由は本当でも、相手の親しさを迷惑扱いしています。急ぐ理由は締め切りにしましょう。", "ms": "Sebabnya benar, tetapi ia menjadikan kemesraan dia satu masalah. Salahkan tarikh akhir, bukan perbualan."}}
+  ],
+  "steer_back": [
+    {"text": "Wow, I want to hear about it! But first, could you signing my form?", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "After \"could you\", use the base verb: \"could you sign\".", "ja": "could you のあとは原形です：could you sign.", "ms": "Selepas \"could you\", guna kata dasar: \"could you sign\"."}},
+    {"text": "Sounds lovely. Sorry, were you going to sign that, or...?", "bands": [3, 4], "tone": "warm", "kind": "face", "why": {"en": "\"Or...?\" sounds impatient, as if she'd forgotten on purpose. Give the deadline and ask directly.", "ja": "Or...? で、いらいらが伝わります。締め切りを言って、はっきり頼みましょう。", "ms": "\"Or...?\" kedengaran tidak sabar. Sebut tarikh akhir dan minta terus."}}
+  ],
+  "offer_later": [
+    {"text": "No worries at all! I really want hear about Japan. Lunch tomorrow?", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "\"Want\" needs \"to\": \"I really want to hear\".", "ja": "want のあとに to が必要です：I really want to hear.", "ms": "\"Want\" perlukan \"to\": \"I really want to hear\"."}},
+    {"text": "It's OK, I know you can't help it. Once you get started on ramen, there's no stopping you! Lunch tomorrow, when I've got more time?", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "\"You can't help it\" agrees that she talks too much. She apologised; tell her there's no need.", "ja": "「しかたない」は、話しすぎだと認めています。謝ってくれたのだから「気にしないで」と返します。", "ms": "\"You can't help it\" mengakui dia terlalu banyak bercakap. Dia sudah minta maaf; katakan tidak perlu."}}
+  ],
+  "sick_message": [
+    {"text": "Good morning, Mr Lim. I have a fever, so I can't to come in today.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "After \"can't\", no \"to\": \"I can't come in today.\"", "ja": "can't のあとに to は不要です：I can't come in today.", "ms": "Selepas \"can't\", tiada \"to\": \"I can't come in today.\""}},
+    {"text": "Morning, Mr Lim. I'm not feeling 100%, so I might be in later, or possibly not, let's see.", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "He has to plan the day. \"Might\" and \"possibly\" leave him with nothing; with 38.5°C, say you're off today.", "ja": "課長は予定を立てる必要があります。38.5度なら「今日は休みます」とはっきり伝えます。", "ms": "Dia perlu merancang hari itu. \"Might\" dan \"possibly\" tidak membantu; dengan 38.5°C, katakan anda cuti hari ini."}}
+  ],
+  "suggest_cover": [
+    {"text": "Could Daniel finishes it? My notes are in the shared folder.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "After \"could\", use the base verb: \"Could Daniel finish it?\"", "ja": "could のあとは原形です：Could Daniel finish it?", "ms": "Selepas \"could\", guna kata dasar: \"Could Daniel finish it?\""}},
+    {"text": "Daniel could do it, I suppose. He's free, and he knows the client, though he'll probably need some checking before anything goes out.", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "You've recommended him and doubted him in one line, to his boss. Name him and say what makes it easy.", "ja": "推薦しながら、上司の前で能力を疑っています。名前と、やりやすくなる情報だけを伝えます。", "ms": "Anda mencadangkan dan meragui dia dalam satu ayat, kepada ketuanya. Sebut namanya dan apa yang memudahkan."}}
+  ],
+  "thank_cover": [
+    {"text": "Thank you so much, Daniel. You really save me today, yesterday.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "Choose one time, and use the past: \"You really saved me today.\"", "ja": "時を一つにして過去形で：You really saved me today.", "ms": "Pilih satu masa dan guna kala lampau: \"You really saved me today.\""}},
+    {"text": "Thanks, Daniel. Do send it to me before it goes out, just so I can fix it.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "\"So I can fix it\" expects mistakes. He's doing you a favour, so trust him, and rest.", "ja": "so I can fix it は「まちがえるだろう」という意味です。引き受けてくれたのだから、任せて休みましょう。", "ms": "\"So I can fix it\" menjangka kesilapan. Dia menolong anda, jadi percayalah dan berehat."}}
+  ],
+  "welcome_new": [
+    {"text": "Hi, Farah, welcome! I'm belong to Marketing. Let me know if you need anything.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "\"Belong\" is a verb, so no \"am\". More natural: \"I work in Marketing.\"", "ja": "belong は動詞なので am は不要です。I work in Marketing のほうが自然です。", "ms": "\"Belong\" ialah kata kerja, jadi tiada \"am\". Lebih semula jadi: \"I work in Marketing.\""}},
+    {"text": "Hi, Farah! Don't look so nervous, we don't fire people on the first day.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "You meant to relax her, but you've told her she looks nervous and mentioned firing. Offer help instead.", "ja": "緊張をほぐすつもりが、緊張ぶりを指摘し、「クビ」の話までしています。手助けを申し出ましょう。", "ms": "Anda mahu menenangkan dia, tetapi anda menyebut dia gugup dan soal dipecat. Tawarkan bantuan."}}
+  ],
+  "ask_follow_up": [
+    {"text": "Ha, she is! So, where did you worked before?", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "After \"did\", use the base verb: \"where did you work\".", "ja": "did のあとは原形です：where did you work.", "ms": "Selepas \"did\", guna kata dasar: \"where did you work\"."}},
+    {"text": "Ha, wait until you see her angry. So why did you leave your last job?", "bands": [3, 4], "tone": "warm", "kind": "face", "why": {"en": "Gossip about the chair, then a question that may be painful, to someone you met a minute ago.", "ja": "会長のうわさ話のあと、初対面の人に答えにくい質問をしています。前の仕事を軽く尋ねましょう。", "ms": "Gosip tentang pengerusi, kemudian soalan yang mungkin sensitif, kepada orang yang baru anda jumpa."}}
+  ],
+  "give_directions": [
+    {"text": "It's on Level 20. When you get out of the lift, it's on your left.", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "The printer is on Level 12. \"Twelve\" and \"twenty\" are easy to mix up.", "ja": "プリンターは12階です。twelve と twenty は混同しやすいので注意します。", "ms": "Pencetak di Tingkat 12. \"Twelve\" dan \"twenty\" mudah terkeliru."}},
+    {"text": "Level 12, like I said. Left out of the lift, past the pantry, and tap your pass to print. You might want to write things down.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "She said sorry for asking again. \"Like I said\" makes sure she won't ask next time, even when she should.", "ja": "相手は謝りながら聞いています。like I said と言うと、次から必要なときも聞けなくなります。", "ms": "Dia sudah minta maaf kerana bertanya semula. \"Like I said\" membuatkan dia takut bertanya lagi."}}
+  ],
+  "give_update": [
+    {"text": "We finished the survey last week. Now I'm look at the answers.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "After \"I'm\", use -ing: \"I'm looking at the answers.\"", "ja": "I'm のあとは -ing です：I'm looking at the answers.", "ms": "Selepas \"I'm\", guna -ing: \"I'm looking at the answers.\""}},
+    {"text": "So, the survey has been a real journey. We had some interesting challenges with question 7, which I'd love to talk about...", "bands": [3, 4], "tone": "warm", "kind": "timing", "why": {"en": "One minute each. \"A real journey\" says nothing. Lead with where it stands and when it's due.", "ja": "一人1分です。a real journey では何も伝わりません。今どこまで進み、いつ終わるかを先に。", "ms": "Seorang satu minit. \"A real journey\" tidak bermakna apa-apa. Mulakan dengan status dan tarikh siap."}}
+  ],
+  "admit_check": [
+    {"text": "I'm not sure right now. I'll check and send you it to after the meeting.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "Say \"send it to you after the meeting\".", "ja": "send it to you after the meeting と言います。", "ms": "Sebut \"send it to you after the meeting\"."}},
+    {"text": "I'm so sorry, I should have known that. I'm really sorry, that's my fault. I should have prepared better.", "bands": [3, 4], "tone": "warm", "kind": "overdone", "why": {"en": "Three apologies and no plan. Not having one number is normal; say when you'll send it.", "ja": "謝罪が三つで、対応がありません。数字が手元にないのは普通です。いつ送るかを伝えます。", "ms": "Tiga maaf dan tiada rancangan. Tidak ingat satu nombor itu biasa; sebut bila anda akan hantar."}}
+  ],
+  "close_loop": [
+    {"text": "I've just emailed to Mr Lim the number, so he has it now. Thanks, Priya.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "\"Email\" takes the person directly: \"I've emailed Mr Lim the number.\"", "ja": "email は人をそのまま続けます：I've emailed Mr Lim the number.", "ms": "\"Email\" terus diikuti orang: \"I've emailed Mr Lim the number.\""}},
+    {"text": "Sent. Just in case anyone says I never replied!", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "A joke that sounds like you're building evidence. \"He has it now\" is all she needs.", "ja": "冗談でも「証拠を残した」と聞こえます。「もう送った」とだけ伝えれば十分です。", "ms": "Gurauan yang kedengaran seperti mengumpul bukti. \"He has it now\" sudah cukup."}}
+  ],
+  "give_feedback": [
+    {"text": "Sure! Your data is really good. Maybe use more less text on each slide?", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "\"Less\" is already the comparative: \"Maybe use less text\".", "ja": "less だけで比較級です：Maybe use less text.", "ms": "\"Less\" sudah perbandingan: \"Maybe use less text\"."}},
+    {"text": "It's great! Really great. Well... I'm sure the client won't mind all the text.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "She'll hear \"great\" or worry about the rest, but she won't know what to change. Kind feedback is still clear.", "ja": "great しか伝わらないか、不安だけが残ります。やさしくても、直す点ははっきり伝えます。", "ms": "Dia akan dengar \"great\" atau risau, tetapi tidak tahu apa yang perlu diubah. Maklum balas yang baik tetap jelas."}}
+  ],
+  "reassure_junior": [
+    {"text": "Yes, it is! It's good. Just put one main idea on each slide.", "bands": [1, 2], "tone": "warm", "kind": "meaning", "why": {"en": "She asked, \"Is it bad?\" \"Yes, it is\" agrees that it's bad. Say \"No, not at all!\"", "ja": "「だめですか」への Yes, it is は「だめです」になります。No, not at all! と答えます。", "ms": "Dia tanya, \"Is it bad?\" \"Yes, it is\" bermaksud memang teruk. Sebut \"No, not at all!\""}},
+    {"text": "Don't worry, everyone's first deck is terrible. Mine was too, and I promise you, by the third or fourth one, people do start listening.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "You tried to share the feeling, but you've confirmed hers is terrible. Say what's already good.", "ja": "共感のつもりが「ひどい」と認めてしまいました。もうできている点を伝えましょう。", "ms": "Anda mahu berkongsi perasaan, tetapi anda mengesahkan slaidnya teruk. Sebut apa yang sudah bagus."}}
+  ],
+  "praise_result": [
+    {"text": "This is so much good! The numbers really stand out now.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "Use the comparative: \"This is so much better!\"", "ja": "比較級を使います：This is so much better!", "ms": "Guna perbandingan: \"This is so much better!\""}},
+    {"text": "See? I told you it needed less text. It's exactly what I said this morning: once you trust the headings, the numbers do the work.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "That praises you, not her. She did the work, so name what she did well.", "ja": "それは自分をほめています。直したのは彼女なので、よくなった点を具体的にほめます。", "ms": "Itu memuji diri anda, bukan dia. Dia yang buat kerja, jadi sebut apa yang dia buat dengan baik."}}
+  ],
+  "ask_leave": [
+    {"text": "Yes, Mr Lim. I'd like to take leave from the 14th until to the 18th next month.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "Use \"from ... to\" or \"until\", not both.", "ja": "from ... to か until のどちらかです。両方は使いません。", "ms": "Guna \"from ... to\" atau \"until\", bukan kedua-duanya."}},
+    {"text": "I've booked my flights for the 14th, so I'll need my leave approved.", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "Leave comes before flights. This gives him a decision already made, and a reason to say no.", "ja": "休暇の許可が先で、航空券はあとです。もう決まったことを突きつけると、断られやすくなります。", "ms": "Cuti dahulu, tiket kemudian. Ini memberi dia keputusan yang sudah dibuat, dan alasan untuk menolak."}}
+  ],
+  "propose_cover": [
+    {"text": "I know. But the launch is on the 14th, and I'll leave before it.", "bands": [1, 2], "tone": "warm", "kind": "meaning", "why": {"en": "The launch is on the 10th, and your leave starts on the 14th, after it. That's your best argument!", "ja": "発売は10日、休暇はその後の14日からです。それが一番の説得材料です！", "ms": "Pelancaran 10 hari bulan, dan cuti anda bermula 14 hari bulan, selepasnya. Itulah hujah terbaik anda!"}},
+    {"text": "I'm sure the team can manage without me for a few days. It's only a week, and nobody's that important. They probably won't even notice I'm gone!", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "Perhaps, but it tells him you haven't thought about how. Give him a name and a handover.", "ja": "そうかもしれませんが、対策を考えていないと伝わります。担当者と引き継ぎを示しましょう。", "ms": "Mungkin, tetapi ini menunjukkan anda belum memikirkan caranya. Beri nama dan rancangan serah tugas."}}
+  ],
+  "thank_daniel": [
+    {"text": "Thanks, Daniel. I'll send you all my notes before I will go.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "After \"before\", use the present: \"before I go\".", "ja": "before のあとは現在形です：before I go.", "ms": "Selepas \"before\", guna kala kini: \"before I go\"."}},
+    {"text": "Thanks, Daniel. It's only five days, so it shouldn't be much work for you.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "You're deciding how big his favour is. Let him say it's easy; you say thank you and make it easier.", "ja": "相手の親切の大きさを、自分で決めています。「簡単だよ」と言うのは相手です。", "ms": "Anda menentukan besarnya pertolongan dia. Biar dia yang kata senang; anda ucap terima kasih."}}
+  ],
+  "ask_chair": [
+    {"text": "Good morning, Madam Chair. I'm from Marketing. Could I ask you about remote-work policy is?", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "End at the topic: \"Could I ask about the remote-work policy?\"", "ja": "話題で終わります：Could I ask about the remote-work policy?", "ms": "Berhenti pada topik: \"Could I ask about the remote-work policy?\""}},
+    {"text": "Good morning, Madam Chair. A lot of people are unhappy about the remote-work policy. Would you like to comment?", "bands": [3, 4], "tone": "formal", "kind": "face", "why": {"en": "\"Would you like to comment?\" is what reporters say. It corners her in front of 300 people. Ask what you want to know.", "ja": "Would you like to comment? は記者の言い方です。300人の前で追いつめず、知りたいことを尋ねます。", "ms": "\"Would you like to comment?\" ialah gaya wartawan. Jangan sudutkan dia di hadapan 300 orang; tanya apa yang anda mahu tahu."}}
+  ],
+  "narrow_question": [
+    {"text": "Sorry. My question is: when it starts, and is it for every team?", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "A direct question needs \"does\": \"When does it start?\"", "ja": "直接の質問には does が必要です：When does it start?", "ms": "Soalan terus perlukan \"does\": \"When does it start?\""}},
+    {"text": "Of course, my apologies, I should have been clearer, thank you for pointing that out. What I meant to ask was, essentially...", "bands": [3, 4], "tone": "formal", "kind": "overdone", "why": {"en": "She said 299 people are waiting, and you still haven't asked. One \"fair enough\", then the question.", "ja": "299人が待っているのに、まだ質問が出ていません。一言受けて、すぐ質問します。", "ms": "Dia kata 299 orang menunggu, dan anda masih belum bertanya. Sebut \"fair enough\", kemudian soalannya."}}
+  ],
+  "sum_up_chair": [
+    {"text": "Yes, thank you. So it starts with every team on 1 January?", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "Only Finance and IT start on 1 January. Everyone else joins in June, if it works.", "ja": "1月1日に始まるのは財務とITだけです。ほかは、うまくいけば6月からです。", "ms": "Hanya Kewangan dan IT bermula 1 Januari. Yang lain menyusul bulan Jun, jika berjaya."}},
+    {"text": "It did, thank you, that's very clear. So the pilot starts on 1 January, and then we'll all be working from home by June. The staff will be delighted.", "bands": [3, 4], "tone": "neutral", "kind": "stance", "why": {"en": "You've dropped \"if the pilot goes well\" and turned a maybe into a promise, in front of everyone.", "ja": "「うまくいけば」を落とし、可能性を約束に変えています。しかも全員の前です。", "ms": "Anda tertinggal \"jika rintis berjaya\" dan menukar kemungkinan menjadi janji, di hadapan semua orang."}}
+  ],
+  "confirm_priority": [
+    {"text": "OK, so the invoice is the most important. It must go out after Thursday, right?", "bands": [1, 2], "tone": "warm", "kind": "meaning", "why": {"en": "It must go out by Thursday: Thursday is the last day. \"After\" would be late.", "ja": "木曜日「まで」なので by Thursday です。after だと遅れてしまいます。", "ms": "Mesti dihantar selewat-lewatnya Khamis: \"by Thursday\". \"After\" bermaksud lewat."}},
+    {"text": "Relax, go and enjoy your holiday. It's all under control, I've read your notes, and nothing's going to happen that we can't handle.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "Friendly, but she'll worry all the way to the airport. Repeat the one date and she can relax.", "ja": "親切ですが、彼女は空港まで心配します。期限を一つ復唱すれば安心できます。", "ms": "Mesra, tetapi dia akan risau sampai ke lapangan terbang. Ulang tarikh itu dan dia boleh tenang."}}
+  ],
+  "ask_backup": [
+    {"text": "If there's a problem with the invoice, who can I ask to?", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Ask\" doesn't need \"to\": \"who can I ask?\"", "ja": "ask のあとに to は不要です：who can I ask?", "ms": "\"Ask\" tidak perlukan \"to\": \"who can I ask?\""}},
+    {"text": "This list is quite hard to follow. Is there someone who actually understands it?", "bands": [3, 4], "tone": "warm", "kind": "face", "why": {"en": "On her last day before leave, that hurts. You need a name, so ask for the name.", "ja": "休暇前の最後の日に、きつい一言です。必要なのは名前なので、名前を尋ねます。", "ms": "Pada hari terakhir sebelum cuti, itu menyakitkan. Anda perlukan nama, jadi tanya nama."}}
+  ],
+  "promise_callback": [
+    {"text": "I'm not sure about the discount. I'll check with Daniel and call back you today.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "The order is wrong: \"call you back\".", "ja": "語順が違います：call you back.", "ms": "Susunan kata salah: \"call you back\"."}},
+    {"text": "If Farah promised it, then of course we'll honour it. That's 10% off the whole order, and I'm so sorry you had to chase us about it.", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "Generous, but you've just agreed to 10% on her word alone. Take the request; don't decide it.", "ja": "気前はよいのですが、相手の話だけで10%引きを認めています。受け止めて、決めずに確認します。", "ms": "Murah hati, tetapi anda baru bersetuju 10% berdasarkan kata-katanya sahaja. Terima permintaan; jangan putuskan."}}
+  ],
+  "say_booked": [
+    {"text": "Sorry, I booked this room at 2 pm to. Are you nearly done?", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "The booking is \"for 2 pm\" or \"from 2\".", "ja": "予約は for 2 pm か from 2 と言います。", "ms": "Tempahan ialah \"for 2 pm\" atau \"from 2\"."}},
+    {"text": "No, no, it's fine, please take your time. I did book it from 2, but I'm sure we can work something out...", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "They'll believe you and stay, and your client calls at 2:15. Polite words can still say when you need it.", "ja": "本気にされて、部屋が空きません。2時15分に電話が来るのに。丁寧に、必要な時間を伝えましょう。", "ms": "Mereka akan percaya dan terus di situ, sedangkan pelanggan anda telefon pukul 2:15. Sebut bila anda perlukannya."}}
+  ],
+  "agree_time": [
+    {"text": "OK, five minutes is fine. My call will starts at 2:15.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Starts\" or \"will start\", not \"will starts\".", "ja": "starts か will start です。will starts は誤りです。", "ms": "\"Starts\" atau \"will start\", bukan \"will starts\"."}},
+    {"text": "Five minutes, then. I'll be timing you, so please don't make me come back and ask a third time.", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "From a friend with a smile it might work. Written flat, it's a threat. Give the reason, and they'll hurry by themselves.", "ja": "笑顔の友人なら通じても、そのままでは脅しです。理由を言えば、自分から急いでくれます。", "ms": "Daripada kawan yang tersenyum, mungkin boleh. Tanpa itu, ia ugutan. Beri sebab, dan mereka akan cepat sendiri."}}
+  ],
+  "accept_thanks": [
+    {"text": "No problem! Thanks for finish so fast.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "After \"for\", use -ing: \"Thanks for finishing so fast.\"", "ja": "for のあとは -ing です：Thanks for finishing so fast.", "ms": "Selepas \"for\", guna -ing: \"Thanks for finishing so fast.\""}},
+    {"text": "No worries! It's not as if I had an important client waiting or anything.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "Sarcasm. He has apologised and it's over; this starts it again.", "ja": "皮肉です。謝ってもう終わった話を、また蒸し返しています。", "ms": "Sindiran. Dia sudah minta maaf dan perkara itu selesai; ini memulakannya semula."}}
+  ],
+  "offer_turn": [
+    {"text": "Please go away, Madam Chair.", "bands": [1, 2], "tone": "warm", "kind": "meaning", "why": {"en": "\"Go ahead\" means \"you first\". \"Go away\" means \"leave\"!", "ja": "go ahead は「お先にどうぞ」、go away は「あっちへ行って」です！", "ms": "\"Go ahead\" bermaksud \"silakan dulu\". \"Go away\" bermaksud \"pergi dari sini\"!"}},
+    {"text": "Oh! Madam Chair! I'm so sorry, I didn't see you, please, please, take mine, I don't even need coffee.", "bands": [3, 4], "tone": "formal", "kind": "overdone", "why": {"en": "Too much. It makes a scene in a pantry, and she now has to calm you down. Three words do it.", "ja": "やりすぎです。給湯室が騒ぎになり、相手が気を使います。三語で足ります。", "ms": "Terlalu berlebihan. Dia pula perlu menenangkan anda. Tiga perkataan sudah cukup."}}
+  ],
+  "say_project": [
+    {"text": "I'm test the new booking app. We launch next month.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "After \"I'm\", use -ing: \"I'm testing\".", "ja": "I'm のあとは -ing です：I'm testing.", "ms": "Selepas \"I'm\", guna -ing: \"I'm testing\"."}},
+    {"text": "Oh, nothing you'd be interested in, just some testing for the booking app. It's all rather technical, and I'm only a small part of it.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "Too modest: it tells the chair your work doesn't matter, and that she wouldn't follow it. One plain fact is better.", "ja": "謙遜しすぎです。仕事が重要でなく、会長にはわからないとまで聞こえます。事実を一つ伝えましょう。", "ms": "Terlalu merendah diri: seolah-olah kerja anda tidak penting dan dia tidak akan faham. Satu fakta lebih baik."}}
+  ],
+  "confirm_update": [
+    {"text": "Yes, I'll send you the one-page update until Friday.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"By Friday\" is the deadline. \"Until Friday\" means you'd keep sending it every day!", "ja": "締め切りは by Friday です。until Friday だと、金曜日まで送り続けることになります。", "ms": "Tarikh akhir ialah \"by Friday\". \"Until Friday\" bermaksud anda terus menghantarnya setiap hari!"}},
+    {"text": "Yes, absolutely, hopefully by Friday, if nothing else comes up.", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "\"Absolutely\" and \"hopefully\" fight each other. She'll hear the weaker one. Give the time and stand by it.", "ja": "absolutely と hopefully が打ち消し合っています。残るのは弱いほう。時間を言い切りましょう。", "ms": "\"Absolutely\" dan \"hopefully\" bercanggah. Dia akan dengar yang lemah. Beri masa dan pegang padanya."}}
+  ],
+  "take_compliment": [
+    {"text": "Thanks! I bought it on the weekend ago.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "Say \"at the weekend\" or \"last weekend\". \"Ago\" needs a length of time.", "ja": "at the weekend か last weekend と言います。ago は期間と一緒に使います。", "ms": "Sebut \"at the weekend\" atau \"last weekend\". \"Ago\" perlukan tempoh masa."}},
+    {"text": "Thanks! You should get one too, it might help.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "\"It might help\" says he needs help with his looks. A compliment needs a thank-you, not a comparison.", "ja": "it might help だと「あなたも見た目を直したら」に聞こえます。お礼だけで十分です。", "ms": "\"It might help\" membayangkan penampilannya perlu diperbaiki. Pujian perlukan terima kasih, bukan perbandingan."}}
+  ],
+  "tease_back": [
+    {"text": "Haha, no date, just I have a meeting with Mr Lim! How about you?", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "\"Just\" goes before the noun: \"just a meeting with Mr Lim\".", "ja": "just は名詞の前です：just a meeting with Mr Lim.", "ms": "\"Just\" diletakkan sebelum kata nama: \"just a meeting with Mr Lim\"."}},
+    {"text": "At least I have someone to dress up for. When was your last date?", "bands": [3, 4], "tone": "warm", "kind": "face", "why": {"en": "A joke must be about the same size as his. This one hits something real. Tease his good mood, not his life.", "ja": "からかいは同じ強さで返します。これは相手の私生活に刺さります。機嫌のよさを冷やかす程度に。", "ms": "Gurauan mesti sama kuat dengan gurauannya. Yang ini terlalu peribadi. Usik kecerian dia, bukan hidupnya."}}
+  ],
+  "laugh_it_off": [
+    {"text": "Ha, you got me there! OK, see you in the mamak on 12.30.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "\"At\" for both: \"at the mamak at 12.30\".", "ja": "どちらも at です：at the mamak at 12.30.", "ms": "Guna \"at\" untuk kedua-duanya: \"at the mamak at 12.30\"."}},
+    {"text": "Yes, yes, very funny. I actually knew the whole time, I just didn't want to spoil it for everyone else.", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "\"Very funny\" said flat, plus denial, kills the joke. Let him win this one.", "ja": "冷たい very funny と「知ってた」で、冗談が台なしです。ここは負けてあげましょう。", "ms": "\"Very funny\" yang mendatar dan penafian mematikan gurauan. Biar dia menang kali ini."}}
+  ]
+}

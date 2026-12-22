@@ -33,7 +33,7 @@ Encik Lim: Ya? Awak nak bercakap dengan saya?
   -> approved
 + {band >= 2} [Saya faham. Pelancaran pada 10 hari bulan, jadi cuti saya jauh selepas itu. Saya akan serah tugas kepada Daniel sebelum pergi. #tone: warm #lvl: 3 #ladder: propose_cover #speak #vocab: serah tugas]
   -> approved
-+ {band >= 3} [Itu wajar. Tarikh cuti saya selepas pelancaran pada 10 hari bulan, jadi waktu paling genting sudah berlalu. Saya akan pastikan Daniel menerima serahan tugas yang lengkap sebelum saya pergi. #tone: warm #lvl: 4 #ladder: propose_cover #speak]
++ {band >= 3} [Betul, encik, sebab tu saya pilih lepas 10 hari bulan. Kerja saya serah pada Daniel dulu, siap dengan nota. #tone: warm #lvl: 4 #ladder: propose_cover #speak]
   -> approved
 
 = approved
@@ -64,7 +64,7 @@ Tulis nota cuti dalam sistem. Susun ikut urutan. #game: phrase_fit:leave_note
 * {band <= 2} [Terima kasih, Daniel. Saya beri nota saya sebelum pergi. #tone: warm #lvl: 1 #ladder: thank_daniel #speak]
 * {band <= 3} [Terima kasih, Daniel. Saya hantar semua nota saya sebelum pergi. #tone: warm #lvl: 2 #ladder: thank_daniel #speak]
 * {band >= 3} [Terima kasih, Daniel. Saya akan terangkan semuanya minggu sebelumnya, supaya tiada yang tercicir. #tone: warm #lvl: 3 #ladder: thank_daniel #speak #vocab: tercicir]
-* {band == 4} [Terima kasih, Daniel; saya terhutang budi. Saya akan menerangkan semuanya pada minggu sebelumnya supaya tiada perkara yang tercicir. #tone: warm #lvl: 4 #ladder: thank_daniel #speak #vocab: tercicir]
+* {band == 4} [Daniel, awak memang penyelamat. Seminggu sebelum tu kita duduk sekali, saya tunjuk satu-satu. Nak ole-ole apa dari Melbourne? #tone: warm #lvl: 4 #ladder: thank_daniel #speak]
 -
 Daniel: Tak ada masalah. Seronok-seronok di Melbourne!
 Anda sahkan tarikh, beri rancangan serahan tugas, dan ucap terima kasih kepada rakan sekerja. #pattern: request #framework: summarise_propose_check

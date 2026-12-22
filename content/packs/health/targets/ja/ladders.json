@@ -77,9 +77,9 @@
       ]
     },
     "4": {
-      "text": "もし可能でしたら、今日と明日の分の診断書をお願いできますか。同僚にうつしたくないので。",
+      "text": "お願いします。できれば明日の分も。職場でうつしたくないので。",
       "features": [
-        "conditional_softener",
+        "says_less",
         "considers_others"
       ]
     }
@@ -162,10 +162,10 @@
       ]
     },
     "4": {
-      "text": "あいにく火曜日に予定が入ってしまいまして。木曜日か金曜日、できれば午前中に変更していただくことは可能でしょうか。",
+      "text": "すみません、火曜に用事が入っちゃって。木曜か金曜の午前、空いてますか。",
       "features": [
-        "softened_refusal",
-        "specifies_time"
+        "offers_options",
+        "says_less"
       ]
     }
   },
@@ -190,11 +190,10 @@
       ]
     },
     "4": {
-      "text": "はい、入会を検討しておりまして。主に平日の夜に通う予定なのですが、プランについてご説明いただけますか。",
+      "text": "はい。来られるのは平日の夜なんですけど、どのプランが合いそうですか。",
       "features": [
-        "indirect_request",
-        "adds_detail",
-        "humble_keigo"
+        "precise_detail",
+        "reads_person"
       ]
     }
   },
@@ -219,11 +218,10 @@
       ]
     },
     "4": {
-      "text": "魅力的なプランですが、19時以降しか伺えないので、デイタイムでは難しいかと思います。レギュラー会員でお願いいたします。",
+      "text": "お得なのはわかるんですけど、19時からしか来られないんで、レギュラーで。",
       "features": [
-        "softened_refusal",
-        "phrasal_verb",
-        "humble_keigo"
+        "positive_framing",
+        "gives_reason"
       ]
     }
   },
@@ -250,12 +248,10 @@
       ]
     },
     "4": {
-      "text": "実は6週間の海外出張が決まりまして、退会ではなく、その間だけ休会させていただくことは可能でしょうか。",
+      "text": "海外出張で6週間来られないんです。退会じゃなくて、休会ってできますか。",
       "features": [
-        "indirect_request",
-        "offers_alternative",
-        "natural_idiom",
-        "humble_keigo"
+        "gives_reason",
+        "right_weight"
       ]
     }
   },
@@ -283,13 +279,10 @@
       ]
     },
     "4": {
-      "text": "ここ3日ほど鼻づまりと、しつこいから咳が続いておりまして。特に夜がひどいのですが、何かおすすめはございますか。",
+      "text": "3日前から鼻づまりと、から咳です。夜、眠れなくて。何がいいですか。",
       "features": [
-        "duration",
-        "precise_noun",
-        "adds_detail",
-        "indirect_request",
-        "humble_keigo"
+        "precise_detail",
+        "says_less"
       ]
     }
   },
@@ -316,12 +309,10 @@
       ]
     },
     "4": {
-      "text": "教えていただいてありがとうございます。運転の仕事をしておりますので、眠気が出るものは避けたいのですが、ほかに何かございますか。",
+      "text": "あ、それは困ります。運転の仕事なんです。眠くならないのはありますか。",
       "features": [
-        "appreciation_verb",
-        "natural_idiom",
-        "precise_noun",
-        "humble_keigo"
+        "gives_reason",
+        "says_less"
       ]
     }
   },
@@ -347,12 +338,10 @@
       ]
     },
     "4": {
-      "text": "確認させていただきます。1回1錠を1日3回食後に服用し、1週間たってもよくならなければ、病院を受診すればよろしいでしょうか。",
+      "text": "1回1錠、1日3回、食後。1週間たってもだめなら、病院ですね。",
       "features": [
-        "check_opener",
-        "full_summary",
-        "condition_clause",
-        "humble_keigo"
+        "says_less",
+        "adds_second_point"
       ]
     }
   },
@@ -380,12 +369,10 @@
       ]
     },
     "4": {
-      "text": "正直に申し上げますと、今朝、無意識に甘いコーヒーを飲んでしまいました。検査結果に影響はございますか。",
+      "text": "あっ、すみません！つい、いつもの甘いコーヒーを飲んじゃいました。まずいですか。",
       "features": [
-        "natural_idiom",
-        "admits_missing",
-        "indirect_request",
-        "humble_keigo"
+        "takes_blame",
+        "natural_idiom"
       ]
     }
   },
@@ -411,12 +398,10 @@
       ]
     },
     "4": {
-      "text": "結果に影響が出るのは避けたいので、恐れ入りますが、明日の朝一番に予約を取り直していただけますでしょうか。",
+      "text": "じゃあ、ちゃんと出直します。明日の朝一番って空いてますか。",
       "features": [
-        "natural_idiom",
-        "possibility_question",
-        "specifies_time",
-        "humble_keigo"
+        "takes_blame",
+        "next_step"
       ]
     }
   },
@@ -442,12 +427,10 @@
       ]
     },
     "4": {
-      "text": "ご連絡ありがとうございます。確認させていただきたいのですが、境界域ということでしょうか、それとも注意が必要な数値でしょうか。また、現段階で服薬は必要でしょうか。",
+      "text": "高めっていうのは、食事で何とかなるくらいですか。それとも、もう薬ですか。",
       "features": [
-        "check_opener",
-        "offers_options",
-        "precise_noun",
-        "humble_keigo"
+        "picks_up",
+        "offers_options"
       ]
     }
   },
@@ -475,12 +458,10 @@
       ]
     },
     "4": {
-      "text": "ここ3週間ほど、腰全体に鈍い痛みが続いておりまして。一日の中で少しずつ強くなり、長時間デスクワークをした夕方にピークになります。",
+      "text": "3週間前から腰が重くて。朝はまだいいんですけど、座りっぱなしだと夕方にはもうつらいです。",
       "features": [
-        "precise_noun",
-        "duration",
-        "adds_development",
-        "humble_keigo"
+        "natural_idiom",
+        "adds_development"
       ]
     }
   },
@@ -509,13 +490,10 @@
       ]
     },
     "4": {
-      "text": "夕方には5ほど、朝一番は2程度です。立ち上がって歩くと、多少和らぐように感じます。",
+      "text": "夕方が5で、朝は2。動くとちょっと楽になります。",
       "features": [
-        "precise_detail",
-        "contrast",
-        "natural_idiom",
-        "hedge",
-        "humble_keigo"
+        "says_less",
+        "adds_development"
       ]
     }
   },
@@ -541,12 +519,10 @@
       ]
     },
     "4": {
-      "text": "1日2回、10回ずつ、承知しました。軽く伸びる感覚があれば適切なのか、痛みが出た場合は中止すべきなのか、伺ってもよろしいでしょうか。",
+      "text": "10回を1日2セットですね。伸びてる感じはOKで、痛かったらやめる、でいいですか。",
       "features": [
-        "full_summary",
-        "natural_idiom",
-        "offers_options",
-        "humble_keigo"
+        "says_less",
+        "checks_guess"
       ]
     }
   },
@@ -572,12 +548,10 @@
       ]
     },
     "4": {
-      "text": "はい、初めて伺いました。先に問診票などに記入する必要はございますか。",
+      "text": "はい、初めてです。何か書くものはありますか。",
       "features": [
-        "adds_detail",
-        "softer_modal",
-        "indirect_request",
-        "humble_keigo"
+        "next_step",
+        "says_less"
       ]
     }
   },
@@ -604,12 +578,10 @@
       ]
     },
     "4": {
-      "text": "こちら、保険証でございます。在留カードもお見せしたほうがよろしいでしょうか。",
+      "text": "はい、どうぞ。在留カードもいりますか。",
       "features": [
-        "positive_agreement",
-        "explains_why",
-        "hedge",
-        "humble_keigo"
+        "says_less",
+        "next_step"
       ]
     }
   },
@@ -637,13 +609,10 @@
       ]
     },
     "4": {
-      "text": "二日ほど前からのどの痛みが続いておりまして、特に朝起きたときがいちばんつらいです。",
+      "text": "おとといから、のどが痛くて。朝がいちばんひどくて、つばを飲むのもつらいです。",
       "features": [
-        "precise_noun",
-        "duration",
-        "natural_idiom",
-        "specifies_time",
-        "humble_keigo"
+        "precise_detail",
+        "natural_idiom"
       ]
     }
   }

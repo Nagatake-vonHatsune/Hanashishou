@@ -9,7 +9,7 @@ Pengawal: Ya, bos? Boleh saya tolong? #explain: msian_boss
 * {band <= 2} [Ibu bapa saya datang hari Sabtu. Boleh mereka parkir sini? #tone: neutral #lvl: 1 #ladder: register_visitor #speak]
 * {band <= 3} [Ibu bapa saya datang hari Sabtu. Boleh saya daftar kereta mereka untuk parkir pelawat? #tone: warm #lvl: 2 #ladder: register_visitor #speak #vocab: pelawat]
 * {band >= 3} [Hai, ibu bapa saya akan datang hari Sabtu. Boleh saya mendaftarkan kereta mereka untuk parkir pelawat? #tone: warm #lvl: 3 #ladder: register_visitor #speak]
-* {band == 4} [Hai, ibu bapa saya akan melawat Sabtu ini. Bolehkah saya mendaftarkan kereta mereka lebih awal untuk parkir pelawat? #tone: warm #lvl: 4 #ladder: register_visitor #speak]
+* {band == 4} [Bang, Sabtu ni mak ayah saya datang. Nak daftar kereta untuk parkir pelawat, boleh buat sekarang? #tone: warm #lvl: 4 #ladder: register_visitor #speak]
 * [Parkir. Sabtu. #tone: blunt #lvl: 1]
   Pengawal: Parkir untuk siapa? #explain: one_word_answers
 -
@@ -63,7 +63,7 @@ Semasa keluar, anda lalu di pondok pengawal.
 * {band <= 2} [Terima kasih sebab tolong saya hari Sabtu. #tone: warm #lvl: 1 #ladder: thank_guard #speak]
 * {band <= 3} [Terima kasih sebab daftar kereta itu. Ibu bapa saya senang jumpa petak parkir. #tone: warm #lvl: 2 #ladder: thank_guard #speak]
 * {band >= 3} [Terima kasih kerana uruskan parkir itu. Ibu bapa saya terus jumpa petak pelawat. #tone: warm #lvl: 3 #ladder: thank_guard #speak]
-* {band == 4} [Terima kasih kerana menguruskan parkir pada hari Sabtu; ibu bapa saya terus menemui petak pelawat, jadi lawatan mereka jauh lebih mudah. #tone: warm #lvl: 4 #ladder: thank_guard #speak]
+* {band == 4} [Bang, terima kasih hari tu. Mak ayah saya sampai-sampai terus dapat parkir. Senang hati mereka. #tone: warm #lvl: 4 #ladder: thank_guard #speak]
 -
 Ucap selamat tinggal. Bina ayat satu demi satu perkataan. #game: sentence_builder:guard_thanks_front
 {rel_guard >= 1: Pengawal: Sama-sama, bos! Bila-bila masa.|Pengawal: Okey.}

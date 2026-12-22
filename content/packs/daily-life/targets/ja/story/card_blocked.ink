@@ -19,7 +19,7 @@ VAR rel_bank = 0
   ~ rel_bank += 1
 * {band >= 3} [さきほどスーパーでデビットカードが2回使えなかったんです。どうなっているか確認していただけますか。 #tone: warm #lvl: 3 #ladder: report_card #speak]
   ~ rel_bank += 1
-* {band == 4} [10分ほど前にスーパーでデビットカードが2回とも通らなかったのですが、原因がわからなくて。利用停止になっていないか、確認していただけますでしょうか。 #tone: warm #lvl: 4 #ladder: report_card #speak #vocab: 利用停止]
+* {band == 4} [さっきスーパーで、デビットカードが2回はじかれたんです。止まっていないか、見てもらえますか。 #tone: warm #lvl: 4 #ladder: report_card #speak #vocab: 利用停止]
   ~ rel_bank += 1
 * [おたくの銀行がカードを止めたんでしょう！早く直して。 #tone: blunt #lvl: 1]
   ~ rel_bank -= 1
@@ -47,7 +47,7 @@ VAR rel_bank = 0
   -> fixed
 + {band >= 2} [今日中にロックを解除していただけますか。カードは手元にありますし、正しい暗証番号もわかりました。 #tone: warm #lvl: 3 #ladder: choose_fix #speak #vocab: 解除]
   -> fixed
-+ {band >= 3} [もし可能でしたら、再発行ではなくロックの解除でお願いできますでしょうか。カードは手元にあり、暗証番号も確認済みです。 #tone: warm #lvl: 4 #ladder: choose_fix #speak]
++ {band >= 3} [解除でお願いします。カードは手元にあります。古い暗証番号を押していたみたいで。 #tone: warm #lvl: 4 #ladder: choose_fix #speak]
   -> fixed
 
 = fixed
@@ -90,7 +90,7 @@ VAR rel_bank = 0
   -> safe
 + {band >= 2} [電話で暗証番号をお伝えすることはできません。カードに書いてある番号に、こちらからかけ直します。 #tone: neutral #lvl: 3 #ladder: refuse_scam #speak #vocab: かけ直す]
   -> safe
-+ {band >= 3} [申し訳ありませんが、暗証番号や確認コードを電話でお伝えすることはいたしません。カードに記載されている番号に、直接問い合わせます。 #tone: formal #lvl: 4 #ladder: refuse_scam #speak #vocab: 確認コード]
++ {band >= 3} [暗証番号は言いません。銀行には自分でかけます。失礼します。 #tone: formal #lvl: 4 #ladder: refuse_scam #speak #vocab: 確認コード]
   -> safe
 
 = safe

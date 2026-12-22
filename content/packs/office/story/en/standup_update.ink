@@ -64,7 +64,7 @@ Now write the follow-up email to Mr Lim. Put it in order. #game: phrase_fit:foll
 * {band <= 2} [I sent the number to Mr Lim. Thank you, Priya. #tone: warm #lvl: 1 #ladder: close_loop #speak]
 * {band <= 3} [I've just emailed Mr Lim the number, so he has it now. Thanks, Priya. #tone: warm #lvl: 2 #ladder: close_loop #speak]
 * {band >= 3} [I've just sent Mr Lim the response rate, and copied you in, so we're all on the same page. #tone: warm #lvl: 3 #ladder: close_loop #speak #vocab: on the same page]
-* {band == 4} [I've just sent the figure over to Mr Lim and copied you in, so we're all on the same page before Friday. #tone: warm #lvl: 4 #ladder: close_loop #speak #vocab: on the same page]
+* {band == 4} [Done! Mr Lim has the number, and you're copied in. #tone: warm #lvl: 4 #ladder: close_loop #speak]
 -
 Priya: Nice. That was quick!
 You followed up when you said you would, with the facts and the next date. #pattern: description #framework: summarise_propose_check

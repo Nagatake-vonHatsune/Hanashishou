@@ -12,7 +12,7 @@ Pukul 7 pagi. Anda bangun dengan demam 38.5°C. Anda perlu hantar mesej kepada p
 * {band <= 2} [Selamat pagi, Encik Lim. Saya sakit hari ini. Saya tak boleh datang kerja. #tone: neutral #lvl: 1 #ladder: sick_message #speak]
 * {band <= 3} [Selamat pagi, Encik Lim. Saya demam, jadi saya tak dapat masuk pejabat hari ini. Maaf. #tone: warm #lvl: 2 #ladder: sick_message #speak]
 * {band >= 3} [Selamat pagi, Encik Lim. Saya bangun dengan demam, jadi saya tidak dapat masuk hari ini. Saya akan pantau e-mel. #tone: warm #lvl: 3 #ladder: sick_message #speak #vocab: pantau]
-* {band == 4} [Selamat pagi, Encik Lim. Maaf, saya diserang demam dan tidak dapat hadir hari ini. Saya akan menyemak e-mel apabila boleh dan memaklumkan perkembangan esok. #tone: warm #lvl: 4 #ladder: sick_message #speak]
+* {band == 4} [Selamat pagi, Encik Lim. Saya demam 38.5, jadi hari ini saya rehat dulu. Hal penting, e-mel saya. Esok saya beritahu lagi. #tone: warm #lvl: 4 #ladder: sick_message #speak]
 * [Hari ini tak datang. #tone: blunt #lvl: 1]
   ~ rel_lim -= 1
   Encik Lim: ...Okey. Awak tak apa-apa? #explain: sick_message_tips
@@ -68,7 +68,7 @@ Daniel: Tak ada masalah! Saya dah buka folder itu. Rehatlah, saya uruskan.
 * {band <= 2} [Terima kasih, Daniel. Awak banyak tolong saya. #tone: warm #lvl: 1 #ladder: thank_cover #speak]
 * {band <= 3} [Terima kasih banyak, Daniel. Awak betul-betul tolong saya hari ini. #tone: warm #lvl: 2 #ladder: thank_cover #speak]
 * {band >= 3} [Terima kasih kerana ambil alih tugas ini, Daniel. Saya terhutang budi. Saya belanja makan tengah hari bila saya balik. #tone: warm #lvl: 3 #ladder: thank_cover #speak #vocab: terhutang budi]
-* {band == 4} [Saya sangat menghargai bantuan awak, Daniel; awak telah meringankan beban fikiran saya. Makan tengah hari saya belanja apabila saya kembali. #tone: warm #lvl: 4 #ladder: thank_cover #speak]
+* {band == 4} [Terima kasih, Daniel. Lega saya, boleh tidur. Nanti saya belanja, awak pilih tempat. #tone: warm #lvl: 4 #ladder: thank_cover #speak]
 -
 Daniel: Setuju! Sembuh dulu!
 Anda serah tugas dengan jelas: apa, bila, dan di mana semuanya. Kemudian anda ucap terima kasih dengan betul. #pattern: thanks #framework: thank_specific_impact

@@ -178,6 +178,11 @@ for (const target of fs.existsSync(path.join(C, 'targets')) ? fs.readdirSync(pat
     const ladders = JSON.parse(fs.readFileSync(path.join(dir, 'ladders.json'), 'utf8')) as Record<string, Record<string, { text: string }>>;
     md += `\nModel sentences by band (${info.name}):\n\n| Ladder | Band 1 | Band 2 | Band 3 | Band 4 |\n|---|---|---|---|---|\n`;
     for (const [k, l] of Object.entries(ladders)) md += `| \`${k}\` | ${['1', '2', '3', '4'].map((b) => cell(l[b]?.text)).join(' | ')} |\n`;
+    const traps = read(path.join(dir, 'traps.json')) as unknown as Record<string, { text: string; bands: number[]; kind: string; why: Record<string, string> }[]>;
+    if (Object.keys(traps).length) {
+      md += `\nWrong replies (${info.name}; meant to be wrong, please check that each is wrong for the reason given):\n\n| Ladder | Bands | Wrong reply | Kind | ${['English', ...support.map((l) => LANG_NAMES[l])].join(' | ')} |\n|---|---|---|---|${['en', ...support].map(() => '---').join('|')}|\n`;
+      for (const [k, list] of Object.entries(traps)) for (const x of list) md += `| \`${k}\` | ${x.bands.join(', ')} | ${cell(x.text)} | ${x.kind} | ${['en', ...support].map((l) => cell(x.why[l])).join(' | ')} |\n`;
+    }
     md += '\n';
   }
 }

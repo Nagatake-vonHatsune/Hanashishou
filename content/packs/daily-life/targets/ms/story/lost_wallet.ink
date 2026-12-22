@@ -9,7 +9,7 @@ Petugas Stesen: Selamat pagi. Boleh saya bantu?
 * {band <= 2} [Dompet saya hilang dalam tren pagi tadi. #tone: neutral #lvl: 1 #ladder: report_lost #speak]
 * {band <= 3} [Hai, saya rasa saya tertinggal dompet dalam tren pagi tadi, sekitar pukul 8.15. #tone: warm #lvl: 2 #ladder: report_lost #speak #vocab: tertinggal]
 * {band >= 3} [Hai, saya tertinggal dompet dalam tren ke KL Sentral pagi tadi, lebih kurang pukul 8.15. Ada sesiapa serahkan dompet? #tone: warm #lvl: 3 #ladder: report_lost #speak]
-* {band == 4} [Hai, saya tertinggal dompet dalam tren 8.15 ke KL Sentral pagi tadi. Saya ingin bertanya sama ada sesiapa telah menyerahkannya. #tone: warm #lvl: 4 #ladder: report_lost #speak]
+* {band == 4} [Encik, dompet saya tertinggal dalam tren 8.15 ke KL Sentral pagi tadi. Ada orang hantar ke sini tak? #tone: warm #lvl: 4 #ladder: report_lost #speak]
 * [Dompet hilang! #tone: blunt #lvl: 1]
   Petugas Stesen: Hilang di mana? Perlahan-lahan, ya. #explain: one_word_answers
 -
@@ -62,7 +62,7 @@ Petugas Stesen: Dompet awak warna apa? #recall: colour
 * {band <= 2} [Terima kasih banyak! Bila saya boleh datang? #tone: warm #lvl: 1 #ladder: arrange_pickup #speak]
 * {band <= 3} [Oh, terima kasih banyak! Bila saya boleh datang ambil? #tone: warm #lvl: 2 #ladder: arrange_pickup #speak]
 * {band >= 3} [Lega saya, terima kasih! Pejabat buka sampai pukul berapa? Saya boleh singgah lepas kerja. #tone: warm #lvl: 3 #ladder: arrange_pickup #speak #vocab: singgah]
-* {band == 4} [Leganya, terima kasih banyak kerana menelefon! Bolehkah saya singgah selepas kerja untuk mengambilnya? #tone: warm #lvl: 4 #ladder: arrange_pickup #speak #vocab: singgah]
+* {band == 4} [Aduh, leganya! Terima kasih banyak, encik. Lepas kerja saya terus ke sana. Pukul enam masih buka? #tone: warm #lvl: 4 #ladder: arrange_pickup #speak]
 -
 Petugas Stesen: Kami buka sampai pukul 10 malam. Bawa... err, bawa apa-apa yang ada nama awak.
 Beritahu dia bila anda datang. Bina ayat satu demi satu perkataan. #game: sentence_builder:pickup_time_front

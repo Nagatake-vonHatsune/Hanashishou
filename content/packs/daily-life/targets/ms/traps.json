@@ -1,0 +1,190 @@
+{
+  "tell_location": [
+    {"text": "Saya ke Pintu A. Bukan Pintu B.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Ke\" is movement towards a place. You are already there, so use \"di\".", "ja": "ke は「〜へ」という移動です。今いる場所には di を使います。"}},
+    {"text": "Encik salah pintu ni. Saya dah beritahu tadi, Pintu A, sebelah bank. Boleh tengok papan tanda, kan?", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "You may be right, but blaming him first makes the pick-up a quarrel. Say \"kita\" are at different gates and give the landmark.", "ja": "正しくても、最初に相手のせいにしています。「kita（私たち）が別の入口にいる」と言って、目印を伝えましょう。"}}
+  ],
+  "meeting_point": [
+    {"text": "Okey, saya jalan di Pintu B. Tunggu sana, ya.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "\"Jalan di Pintu B\" means walking around at Gate B. To go there, say \"jalan ke Pintu B\".", "ja": "jalan di は「〜の中を歩き回る」です。「B門へ歩いて行く」は jalan ke です。"}},
+    {"text": "Yalah, saya jalan ke Pintu B. Nak buat macam mana, encik yang tak boleh masuk sini, kan?", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "\"Yalah\" and \"nak buat macam mana\" are a sigh in words. You agree, but he hears that it's his fault.", "ja": "Yalah や nak buat macam mana は、ため息のように聞こえます。承知しても、相手のせいだと伝わります。"}}
+  ],
+  "apologise_thank": [
+    {"text": "Maaf lambat. Terima kasih untuk tunggu.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "The reason for your thanks takes \"sebab\" or \"kerana\": \"Terima kasih sebab tunggu.\"", "ja": "お礼の理由には sebab か kerana を使います：Terima kasih sebab tunggu."}},
+    {"text": "Tak apa, bukan salah awak seorang. Awak pun mesti dah biasa tunggu orang, kan?", "bands": [3, 4], "tone": "neutral", "kind": "register", "why": {"en": "\"Awak\" to an older driver, and forgiving him when he waited for you. Use \"encik\" and thank him.", "ja": "年上の運転手に awak は失礼で、待ってもらった側が許す言い方です。encik と呼び、お礼を言います。"}}
+  ],
+  "order_food": [
+    {"text": "Saya nak dua roti canai dan tarik teh satu.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "The drink is \"teh tarik\", and you only want one roti: \"roti canai satu\".", "ja": "飲み物は teh tarik です。注文は一枚なので roti canai satu です。"}},
+    {"text": "Selamat petang. Saya ingin memesan sekeping roti canai serta secawan teh tarik yang kurang manis, sekiranya boleh.", "bands": [3, 4], "tone": "formal", "kind": "register", "why": {"en": "Perfect grammar, wrong place. At a mamak, \"ingin memesan sekeping\" sounds like a hotel. Item, number, how you like it.", "ja": "文法は正しくても、場所に合いません。ママックでは「品物、数、好み」だけで十分です。"}}
+  ],
+  "fix_order": [
+    {"text": "Ini tidak saya punya. Saya pesan teh tarik.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "With a noun, \"not\" is \"bukan\": \"Ini bukan saya punya.\"", "ja": "名詞を否定するときは bukan です：Ini bukan saya punya."}},
+    {"text": "Bos, saya cakap teh tarik, kan? Teh O dengan teh tarik pun tak boleh beza ke?", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "\"Pun tak boleh beza ke?\" calls him stupid in front of the customers. Point at the glass and say what you ordered.", "ja": "「区別もできないの？」と客の前で言っています。グラスを示して、注文したものを言えば十分です。"}}
+  ],
+  "explain_return": [
+    {"text": "Baju ini adalah kecil sangat. Boleh tukar?", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "No \"adalah\" before a describing word: \"Baju ini kecil sangat.\"", "ja": "形容詞の前に adalah は不要です：Baju ini kecil sangat."}},
+    {"text": "Hai, semalam saya dijual baju yang salah saiz di sini. Macam mana ya nak selesaikan perkara ni?", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "\"Dijual baju yang salah\" says they cheated you, and \"selesaikan perkara ni\" sounds like a dispute. You just need a bigger size.", "ja": "「まちがったサイズを売られた」だと店の責任になり、もめごとに聞こえます。大きいサイズに替えたいだけです。"}}
+  ],
+  "choose_exchange": [
+    {"text": "Okey. Saiz S, ya.", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "S is smaller. You need a bigger one: \"Saiz M, ya.\"", "ja": "S はもっと小さいサイズです。大きいサイズなので Saiz M です。"}},
+    {"text": "Hmm, tak apalah kalau macam tu. Dah polisi kedai, nak buat macam mana. M sajalah.", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "\"Tak apalah\" and \"M sajalah\" mean you give up unhappily. She can't change the policy; a plain \"boleh\" is kinder.", "ja": "tak apalah と M sajalah は、不満だけどあきらめる言い方です。店員は規則を変えられません。"}}
+  ],
+  "buy_again": [
+    {"text": "Ya. Biru baju, saiz M.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "The colour comes after the noun: \"baju biru\".", "ja": "色は名詞のあとに置きます：baju biru."}},
+    {"text": "Ya, biru. Harap yang ini betul-betul M, bukan M macam yang semalam. Saya cuba dulu, ya.", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "\"Bukan M macam yang semalam\" blames their sizes for your choice. \"Takut tersilap lagi\" makes the same joke about yourself.", "ja": "自分が選んだサイズを店のせいにしています。「また間違えるといけないから」と自分の冗談にしましょう。"}}
+  ],
+  "send_parcel": [
+    {"text": "Ke Jepun, ya. Saya mahu hantar ini dari Jepun.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Dari\" is \"from\". You're sending it \"ke Jepun\", to Japan.", "ja": "dari は「〜から」です。日本へ送るので ke Jepun です。"}},
+    {"text": "Ke Jepun, untuk mak saya. Dia suka betul keropok ikan, sejak datang melawat tahun lepas, jadi saya janji...", "bands": [3, 4], "tone": "warm", "kind": "timing", "why": {"en": "A sweet story with a queue behind you. She's asked where and what; the rest can wait.", "ja": "いい話ですが、後ろに列があります。聞かれたのは行き先と中身です。"}}
+  ],
+  "choose_speed": [
+    {"text": "Laut, ya. Lebih cepat.", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "\"Laut\" (surface) takes two months. The fast one is \"udara\".", "ja": "laut（船便）は二か月かかります。速いのは udara（航空便）です。"}},
+    {"text": "Udara sajalah. Dua bulan tu macam tak payah hantar pun tak apa.", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "You've made fun of a service she sells all day. Choose, and let the snacks be the reason.", "ja": "相手が毎日扱うサービスをからかっています。理由はお菓子の期限だけで十分です。"}}
+  ],
+  "follow_up": [
+    {"text": "Bungkusan saya tidak sampai lagi belum.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Belum\" already means \"not yet\": \"belum sampai\".", "ja": "belum だけで「まだ〜ない」です：belum sampai."}},
+    {"text": "Selamat pagi. Dah sepuluh hari, bungkusan saya entah ke mana. Janji seminggu. Pos Malaysia ni boleh diharap ke tidak?", "bands": [3, 4], "tone": "neutral", "kind": "stance", "why": {"en": "\"Boleh diharap ke tidak?\" attacks the whole company before he has checked anything. Dates first; pressure later, if needed.", "ja": "調べる前に会社全体を責めています。まず日付を伝え、強く言うのは必要になってからにします。"}}
+  ],
+  "report_card": [
+    {"text": "Kad saya tidak ada boleh guna.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "Use one: \"tak boleh guna\". \"Ada\" isn't needed.", "ja": "ada は不要です。tak boleh guna と言います。"}},
+    {"text": "Kenapa kad saya disekat tanpa beritahu? Malu saya di kaunter tadi, orang beratur tengok saya.", "bands": [3, 4], "tone": "neutral", "kind": "stance", "why": {"en": "You don't know yet that they blocked it. Tell him what happened and ask; \"kenapa\" makes him defend, not check.", "ja": "まだ「止められた」とは限りません。kenapa と責めず、起きたことを伝えて調べてもらいます。"}}
+  ],
+  "choose_fix": [
+    {"text": "Tolong hantar kad baharu. Kad ini ada dengan saya.", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "You still have your card, so you don't need a new one: \"Tolong buka sekatan.\"", "ja": "カードは手元にあるので、新しいカードは不要です：Tolong buka sekatan."}},
+    {"text": "Eh, terpulanglah pada encik. Yang mana senang untuk encik, saya ikut saja.", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "\"Terpulang\" sounds generous, but only you know which you need. He'll have to ask again.", "ja": "terpulang は控えめですが、決められるのはあなただけです。相手はもう一度聞くことになります。"}}
+  ],
+  "refuse_scam": [
+    {"text": "Okey. PIN saya... sekejap, ya.", "bands": [1, 2], "tone": "warm", "kind": "meaning", "why": {"en": "Never! A bank doesn't ask for a PIN. Say \"Tak\" and end the call.", "ja": "絶対にだめです。銀行は暗証番号を聞きません。Tak と言って電話を切ります。"}},
+    {"text": "Maaf ya, encik, bukan saya tak percaya, saya faham encik cuma buat kerja. Boleh encik telefon semula petang nanti?", "bands": [3, 4], "tone": "warm", "kind": "overdone", "why": {"en": "You're saving a thief's face, and inviting him to call again. This is the one time to be short.", "ja": "詐欺師の顔を立てて、もう一度かけるよう誘っています。ここは短く断る場面です。"}}
+  ],
+  "check_in": [
+    {"text": "Ya. Saya punya nama ialah Encik Kenji Tanaka.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "Don't call yourself \"Encik\". Say \"Nama saya Kenji Tanaka.\"", "ja": "自分に Encik は付けません。Nama saya Kenji Tanaka と言います。"}},
+    {"text": "Selamat malam! Penat betul, kapal terbang lambat tiga jam, lepas tu teksi pula sesat. Ada air sejuk tak?", "bands": [3, 4], "tone": "warm", "kind": "timing", "why": {"en": "She'd like to help, but she still doesn't know who you are. Name first; then the water comes with the key.", "ja": "助けたくても、だれなのかまだわかりません。まず名前を言えば、その後に水も出てきます。"}}
+  ],
+  "ask_room": [
+    {"text": "Boleh saya dapat bilik dekat lif?", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "Near the lift is noisy. You want one far from it: \"jauh dari lif\".", "ja": "エレベーターの近くはうるさいです。遠い部屋は jauh dari lif です。"}},
+    {"text": "Sebelah lif? Hotel empat bintang bagi tetamu tidur sebelah lif? Tolong tukarkan sekarang juga, ya.", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "The \"ya\" can't save it. She gave you a room, not an insult. Your reason, \"saya mudah terjaga\", works better.", "ja": "最後の ya では和らぎません。「目が覚めやすい」という理由のほうが、ずっと効果があります。"}}
+  ],
+  "late_checkout": [
+    {"text": "Boleh saya daftar masuk pukul 1 petang?", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Daftar masuk\" is check in. You're leaving: \"daftar keluar\".", "ja": "daftar masuk はチェックインです。チェックアウトは daftar keluar です。"}},
+    {"text": "Hai, bilik 1208. Saya keluar pukul satu nanti, ya, bukan pukul dua belas. Sekadar nak maklumkan.", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "\"Sekadar nak maklumkan\" tells them, it doesn't ask. A late check-out is a favour; let them give it.", "ja": "「お知らせまで」では通告です。延長は相手の好意なので、お願いの形にします。"}}
+  ],
+  "where_from": [
+    {"text": "Saya dari Jepun. Saya tinggal di sini untuk satu tahun sudah.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "For time until now, say \"sudah setahun saya tinggal di sini\". \"Untuk\" isn't needed.", "ja": "今まで続く期間は sudah setahun と言います。untuk は不要です。"}},
+    {"text": "Dari Jepun. Biasalah, semua orang tanya soalan yang sama. Nanti encik mesti tanya pasal sushi pula, kan?", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "\"Semua orang tanya\" tells him his question is boring, though he's only being friendly. Give him something to talk about.", "ja": "「みんな同じことを聞く」は、相手の質問がつまらないと言うのと同じです。話の種を返しましょう。"}}
+  ],
+  "direct_turn": [
+    {"text": "Maaf, belok kanan di stesen minyak, ya.", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "The office is on the left: \"belok kiri\". \"Kanan\" is right.", "ja": "会社は左側です：belok kiri。kanan は右です。"}},
+    {"text": "Wah, menariknya pasal Osaka tu! Anak encik ambil bidang apa? Eh, sekejap, rasanya kita dah terlepas simpang tadi.", "bands": [3, 4], "tone": "warm", "kind": "timing", "why": {"en": "Polite to listen, but the turning won't wait. In a car, the direction comes first and the chat after.", "ja": "話を聞くのは礼儀ですが、曲がり角は待ってくれません。車では道案内が先、おしゃべりは後です。"}}
+  ],
+  "end_ride": [
+    {"text": "Terima kasih! Selamat tinggal ke Osaka!", "bands": [1, 2], "tone": "warm", "kind": "meaning", "why": {"en": "\"Selamat tinggal\" is said to the person who stays. For his trip, say \"Selamat jalan\".", "ja": "Selamat tinggal は残る人に言う言葉です。旅に出る人には Selamat jalan です。"}},
+    {"text": "Terima kasih. Hampir terlepas simpang tadi sebab sembang, tapi tak apalah, sampai juga akhirnya!", "bands": [3, 4], "tone": "warm", "kind": "face", "why": {"en": "\"Tak apalah\" and \"akhirnya\" complain while sounding friendly. His last memory of you is the mistake.", "ja": "tak apalah や akhirnya は、にこやかな文句です。最後に残るのは失敗の話になります。"}}
+  ],
+  "state_needs": [
+    {"text": "Ya. Saya perlu data banyak-banyak orang. Bajet saya RM50.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Banyak data\" is enough. \"Orang\" means people.", "ja": "banyak data だけで十分です。orang は「人」です。"}},
+    {"text": "Tak kisah, yang mana-mana pun boleh. Awak lagi pakar, apa yang awak rasa okey, saya ambil saja.", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "\"Tak kisah\" to a salesperson means the most expensive plan. You do mind: lots of data, under RM50.", "ja": "店員に tak kisah と言うと、一番高いプランになります。データ多め、RM50以下という条件を伝えます。"}}
+  ],
+  "decline_upsell": [
+    {"text": "Tak apa, terima kasih. RM99 lebih mahal. Ada pelan atas RM50?", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Atas RM50\" is over 50. You want \"bawah RM50\".", "ja": "atas RM50 は「50より上」です。bawah RM50 と言います。"}},
+    {"text": "Wah, menarik tu, dapat earphone lagi! Nanti saya fikir-fikirkan dululah, ya. Bagus juga tawaran ni.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "\"Nanti saya fikirkan\" is a soft no between friends, but a salesman hears \"nearly yes\". Say it's over your budget.", "ja": "「考えておきます」は友人同士なら断りですが、店員には「あと一押し」です。予算オーバーだと言いましょう。"}}
+  ],
+  "report_data": [
+    {"text": "Data saya tak jalan. Tapi saya masih belum ada 35GB. Tengok.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Masih belum ada\" says you don't have it yet. You still have it: \"masih ada 35GB\".", "ja": "masih belum ada は「まだない」です。まだ残っているので masih ada 35GB です。"}},
+    {"text": "Hari tu janji macam-macam, sekarang data tak jalan. Pelan apa yang awak jual pada saya ni?", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "You've made it his personal lie before showing the problem. The screenshot is stronger than the accusation.", "ja": "問題を見せる前に、店員がうそをついたことにしています。画面を見せるほうが効果があります。"}}
+  ],
+  "report_lost": [
+    {"text": "Saya jumpa dompet dalam tren pagi tadi.", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "\"Jumpa\" means you found one. Yours is lost: \"Dompet saya hilang.\"", "ja": "jumpa は「見つけた」です。なくしたときは Dompet saya hilang と言います。"}},
+    {"text": "Dompet saya kena curi dalam tren 8.15 tadi. Ada CCTV, kan? Encik tolong cari siapa yang ambil.", "bands": [3, 4], "tone": "neutral", "kind": "stance", "why": {"en": "You left it behind; nobody stole it, as far as you know. \"Kena curi\" turns a lost item into a police matter.", "ja": "置き忘れたのであって、盗まれたとは限りません。kena curi と言うと警察の話になってしまいます。"}}
+  ],
+  "describe_wallet": [
+    {"text": "Coklat dompet. Ada IC saya dan gambar kucing saya.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "The describing word comes after the noun: \"dompet coklat\".", "ja": "形容詞は名詞のあとに置きます：dompet coklat."}},
+    {"text": "Kalau tak silap saya, mungkin coklat, atau coklat gelap sikit. Bentuknya... macam dompet biasa, begitulah lebih kurang.", "bands": [3, 4], "tone": "neutral", "kind": "stance", "why": {"en": "\"Kalau tak silap\" and \"lebih kurang\" are polite for opinions. About your own wallet, they make it sound like someone else's.", "ja": "「たぶん」「だいたい」は意見なら控えめですが、自分の財布の説明では他人の物のように聞こえます。"}}
+  ],
+  "arrange_pickup": [
+    {"text": "Terima kasih! Bila saya boleh pergi sana untuk ambil saya punya dompet?", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "\"Saya punya dompet\" is market Malay. Say \"dompet saya\".", "ja": "saya punya dompet はくだけた市場の言い方です。dompet saya と言います。"}},
+    {"text": "Leganya! Duit di dalam tu cukup tak, encik? Tolong kira dulu, takut nanti ada yang kurang.", "bands": [3, 4], "tone": "warm", "kind": "face", "why": {"en": "Asking them to count it suggests someone there took some. Thank them now; look inside when you collect it.", "ja": "「数えて」と頼むと、だれかが取ったと疑うことになります。今はお礼を言い、中身は受け取るときに確かめます。"}}
+  ],
+  "say_allergy": [
+    {"text": "Ya. Saya bukan boleh makan kacang. Yang mana tiada kacang?", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "Before a verb, \"not\" is \"tidak\" or \"tak\": \"Saya tak boleh makan kacang.\"", "ja": "動詞の否定は tidak / tak です：Saya tak boleh makan kacang."}},
+    {"text": "Saya tak berapa gemar kacang sebenarnya, tapi kalau ada sikit-sikit tu, tengoklah macam mana. Mana yang sedap?", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "\"Tak berapa gemar\" is about taste, and \"tengoklah\" says maybe. The kitchen will add some. Say \"alah\".", "ja": "tak berapa gemar は好みの話で、tengoklah は「まあ様子を見て」です。alah（アレルギー）と言いましょう。"}}
+  ],
+  "insist_allergy": [
+    {"text": "Okey, boleh. Asingkan kacang itu, ya.", "bands": [1, 2], "tone": "warm", "kind": "meaning", "why": {"en": "You've agreed! Even a little is dangerous. Say \"Sikit pun tak boleh.\"", "ja": "承知してしまいました。少しでも危険なので Sikit pun tak boleh と言います。"}},
+    {"text": "Eh, tak apa, tak apa, jangan susah-susah. Asingkan sajalah kacang tu, nanti saya makan perlahan-lahan.", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "\"Jangan susah-susah\" is lovely as a guest, dangerous here. You are putting manners before your health.", "ja": "jangan susah-susah は客としては美しい遠慮ですが、ここでは危険です。礼儀より体を守りましょう。"}}
+  ],
+  "send_back": [
+    {"text": "Maaf. Ini ada kacang. Saya sudah tak boleh makan.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Sudah tak boleh\" means you can't any more. You never could: \"Saya tak boleh makan.\"", "ja": "sudah tak boleh は「もう〜できない」です。もともと食べられないので Saya tak boleh makan です。"}},
+    {"text": "Tak apalah, saya buang sendiri kacang ni. Bukan salah awak pun, orang ramai hari ini.", "bands": [3, 4], "tone": "warm", "kind": "timing", "why": {"en": "Kind to the waiter, bad for you: traces stay on the rice. This is the moment to be a little troublesome.", "ja": "店員にはやさしくても、ご飯に成分が残ります。ここは遠慮しないで、作り直しを頼みましょう。"}}
+  ],
+  "explain_missed": [
+    {"text": "Hai. Saya lepas bas. Bas pukul 10 ke Pulau Pinang.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "Missing a bus is \"terlepas bas\". \"Lepas\" is \"after\" or \"let go\".", "ja": "乗り遅れるのは terlepas bas です。lepas は「〜の後」「放す」です。"}},
+    {"text": "Hai, bas pukul 10 tadi tak tunggu saya. Dua minit saja saya lambat. Memang tak boleh tunggu langsung ke?", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "You were late, but this makes the bus guilty. She can't call it back; ask what she can do now.", "ja": "遅れたのは自分なのに、バスを責めています。今できることを尋ねましょう。"}}
+  ],
+  "ask_change": [
+    {"text": "Okey, saya faham. Boleh pulangkan duit saya?", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "She has just said no refund. Ask for the next bus: \"Boleh saya naik bas seterusnya?\"", "ja": "返金はないと言われたばかりです。次のバスを頼みます：Boleh saya naik bas seterusnya?"}},
+    {"text": "Yalah, polisi, kan. Tak apalah, saya duduk sini dululah. Entah macam mana nak balik Penang ni...", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "You hope she'll feel sorry and offer. She may just say \"maaf\" again. Ask for something she can do.", "ja": "同情を待っていますが、また「すみません」で終わるかもしれません。できることを頼みましょう。"}}
+  ],
+  "thank_clerk": [
+    {"text": "Platform 11, pukul 7. Terima kasih banyak!", "bands": [1, 2], "tone": "warm", "kind": "meaning", "why": {"en": "Swapped: platform 7, at 11.15.", "ja": "逆です。7番乗り場、11時15分です。"}},
+    {"text": "Platform 7, okey. Terima kasih. Tengok, boleh pun kalau nak tolong!", "bands": [3, 4], "tone": "warm", "kind": "face", "why": {"en": "\"Boleh pun kalau nak\" says she could have helped earlier and didn't want to. Just thank her.", "ja": "「その気になればできるじゃない」という意味になります。素直にお礼だけ言いましょう。"}}
+  ],
+  "ask_price": [
+    {"text": "Hai! Cantik beg. Berapa banyak harga?", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "For a price, just \"Berapa harga?\" \"Berapa banyak\" asks how many.", "ja": "値段は Berapa harga? だけです。berapa banyak は数や量を聞く言い方です。"}},
+    {"text": "Cantiknya beg ni! Memang ini yang saya cari dari tadi, satu pasar saya pusing. Berapa, kak?", "bands": [3, 4], "tone": "warm", "kind": "timing", "why": {"en": "You've told her you'll pay anything. In a market, like it, but not too much, before you hear the price.", "ja": "「いくらでも払う」と言ったのと同じです。市場では、値段を聞く前にほめすぎないようにします。"}}
+  ],
+  "make_offer": [
+    {"text": "Cantik, tapi RM80 terlalu mahal sangat. Boleh RM55?", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "\"Terlalu\" and \"sangat\" do the same job. Use one: \"mahal sangat\".", "ja": "terlalu と sangat は同じ働きです。どちらか一つにします：mahal sangat."}},
+    {"text": "RM80? Kain macam ni, jahitan macam ni? Di Shopee RM40 saja, kak. RM55 pun saya dah tolong ni.", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "\"Saya dah tolong\" says you are doing her a favour, after insulting her sewing. Talk about your budget, not her bag.", "ja": "縫い目をけなしたうえに「助けてあげる」と言っています。かばんではなく、自分の予算の話をしましょう。"}}
+  ],
+  "meet_middle": [
+    {"text": "Boleh RM70? Saya bayar sekarang.", "bands": [1, 2], "tone": "warm", "kind": "meaning", "why": {"en": "She said RM65. RM70 is more! The middle is RM60.", "ja": "相手は RM65 と言いました。70は高くなってしまいます。間は RM60 です。"}},
+    {"text": "RM60, itu harga muktamad saya. Kalau tak boleh, saya cari gerai lain saja.", "bands": [3, 4], "tone": "neutral", "kind": "stance", "why": {"en": "Grammatical, but a threat over five ringgit. Bargaining here is a game for two; leave her a way to say yes with a smile.", "ja": "たった5リンギットで最後通告です。値切りは二人のゲームなので、笑って応じられる余地を残します。"}}
+  ],
+  "propose_move": [
+    {"text": "RM150? Mahal. Boleh saya bayar buku ke beg tangan?", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Bayar\" is \"pay\". To move the books, say \"pindah buku\".", "ja": "bayar は「払う」です。本を移すのは pindah です。"}},
+    {"text": "Alah, tiga kilo saja pun. Tak boleh tutup sebelah mata sikit ke, dik?", "bands": [3, 4], "tone": "warm", "kind": "face", "why": {"en": "\"Tutup sebelah mata\" asks her to break the rule, and \"dik\" talks down to her. Offer to move things instead.", "ja": "「目をつぶって」は規則破りを頼むこと、dik は目下扱いです。自分で荷物を移すと申し出ましょう。"}}
+  ],
+  "check_weight": [
+    {"text": "Ia 4 kilo. Saya pindah 4 kilo buku. Jadi 7. Okey?", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "4 + 4 is 8, over the limit. Move 3 kilos of books.", "ja": "4＋4は8で、制限を超えます。動かす本は3キロです。"}},
+    {"text": "Entahlah, dalam empat ke lima kilo kot. Rasanya muat, kita cuba dulu, nanti kalau lebih kira kemudian.", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "\"Kot\" and \"nanti kira kemudian\" are easy-going, but she needs a number to say yes. Give the sum.", "ja": "kot や「後で考えよう」は気楽ですが、係員には数字が必要です。計算を伝えましょう。"}}
+  ],
+  "ask_gate": [
+    {"text": "Maaf. Penerbangan saya di Pintu 12. Sekarang mana di?", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "The order is \"di mana\".", "ja": "語順は di mana です。"}},
+    {"text": "Tadi kata Pintu 12, sekarang kata tukar. Sebenarnya pintu mana satu ni? Tolong pastikan betul-betul.", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "She didn't change the gate. \"Tolong pastikan betul-betul\" scolds the only person who can help.", "ja": "変更したのはこの人ではありません。助けてくれる唯一の人を叱っています。"}}
+  ],
+  "point_out_mistake": [
+    {"text": "Maaf, saya tak pesan nasi goreng.", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "You did order nasi goreng! This one is wrong: \"Saya pesan nasi goreng.\"", "ja": "ナシゴレンは注文しました。来た料理がちがいます：Saya pesan nasi goreng."}},
+    {"text": "Wah, ini nasi goreng kampung ke? Merahnya. Kampung mana ni, bos?", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "A good joke, but he may just laugh and walk away. After the smile, say \"tak nak cili\" clearly.", "ja": "うまい冗談ですが、笑って終わるかもしれません。「唐辛子なし」とはっきり伝えましょう。"}}
+  ],
+  "pick_fix": [
+    {"text": "Saya tunggu. Jangan cili, ya.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Jangan\" goes with an action. For a thing, say \"tak nak cili\" or \"tanpa cili\".", "ja": "jangan は動作に使います。物には tak nak cili か tanpa cili と言います。"}},
+    {"text": "Saya tunggu sajalah. Harap kali ini betul, sebab lima belas minit lagi dah habis waktu makan saya.", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "\"Sajalah\" and \"harap kali ini betul\" press on a cook who has said sorry twice. Choose, and give the one detail that matters.", "ja": "sajalah や「今度は正しいといいけど」で、もう謝った相手を責めています。選んで、大事な点だけ伝えます。"}}
+  ],
+  "check_bill": [
+    {"text": "Maaf, bil ini salah. Saya makan hanya satu nasi goreng-nasi goreng.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "Repeating the noun makes it plural. You had one: \"satu nasi goreng\".", "ja": "名詞を繰り返すと複数になります。一皿なので satu nasi goreng です。"}},
+    {"text": "Bos, kenapa caj saya mee goreng? Tak makan pun kena bayar ke di sini?", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "\"Kenapa caj saya\" accuses, and \"di sini\" blames the whole shop. Ask him to look; he'll see it himself.", "ja": "kenapa と「この店では」で責めています。「ちょっと見て」と言えば、自分で気づいてくれます。"}}
+  ],
+  "ask_way": [
+    {"text": "Maaf, mak cik. Di mana stesen LRT ada?", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Di mana\" already asks the place. Say \"Stesen LRT di mana?\"", "ja": "di mana だけで場所を聞けます。Stesen LRT di mana? と言います。"}},
+    {"text": "Maaf, awak. Tolong beritahu saya di manakah letaknya stesen LRT yang paling hampir dengan kawasan ini.", "bands": [3, 4], "tone": "formal", "kind": "register", "why": {"en": "\"Awak\" to an older woman is too direct, and \"di manakah letaknya\" is exam Malay. \"Mak cik\" and a short question sound kind.", "ja": "年上の女性に awak は失礼で、di manakah letaknya は試験の文章です。mak cik と呼んで短く聞きましょう。"}}
+  ],
+  "check_way": [
+    {"text": "Terus, kemudian kanan di bank?", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "She said \"kiri\" (left), not \"kanan\" (right).", "ja": "言われたのは kiri（左）です。kanan は右です。"}},
+    {"text": "Betul ke, mak cik? Bukan sebelah kanan? Tadi macam ada orang cakap lain, tapi tak apalah, saya cuba dulu.", "bands": [3, 4], "tone": "warm", "kind": "face", "why": {"en": "You're doubting the person who is helping you. Repeat what she said and let her say yes.", "ja": "助けてくれている人を疑っています。教わったとおりに繰り返して、確かめてもらいましょう。"}}
+  ],
+  "thank_stranger": [
+    {"text": "Ya! Saya sudah jumpa ia. Terima kasih, mak cik!", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "No \"ia\" is needed. \"Sudah jumpa!\" is complete.", "ja": "ia は不要です。Sudah jumpa! だけで伝わります。"}},
+    {"text": "Dah jumpa, mak cik. Dekat saja rupanya, mak cik kata jauh! Tapi terima kasihlah.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "\"Mak cik kata jauh\" and \"terima kasihlah\" make the thanks sound like a correction. Tell her she saved you.", "ja": "「遠いと言ったのに」と terima kasihlah で、お礼が訂正に聞こえます。助かったと伝えましょう。"}}
+  ],
+  "ask_size": [
+    {"text": "Besar. Ada saiz 42?", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "Too big would need a smaller size. They're too small: \"Kecil.\"", "ja": "大きいなら小さいサイズが必要です。きついので Kecil です。"}},
+    {"text": "Maaf sangat-sangat menyusahkan awak sekali lagi. Kalau tidak keberatan, bolehkah saya mohon saiz 42, jika masih ada?", "bands": [3, 4], "tone": "formal", "kind": "overdone", "why": {"en": "Three apologies for doing her normal job. It makes her uncomfortable. \"Ketat sikit. Saiz 42 ada?\" is polite enough.", "ja": "ふつうの仕事を頼むのに謝りすぎで、相手が困ります。「少しきつい。42ある？」で十分ていねいです。"}}
+  ],
+  "decide_colour": [
+    {"text": "Okey. Saya cuba hitam yang.", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"Yang\" comes before the colour: \"yang hitam\".", "ja": "yang は色の前に置きます：yang hitam."}},
+    {"text": "Hitam pun hitamlah, dah tak ada warna lain, kan?", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "\"Hitam pun hitamlah\" means you're settling for it. She may give up, or feel bad. If it's a yes, sound like one.", "ja": "hitam pun hitamlah は「仕方ないから黒で」です。買う気があるなら、前向きに言いましょう。"}}
+  ],
+  "say_fit": [
+    {"text": "Bagus! Saya ambil dia. Terima kasih.", "bands": [1, 2], "tone": "warm", "kind": "grammar", "why": {"en": "\"Dia\" is for people. For the shoes, say \"Saya ambil yang ini.\"", "ja": "dia は人に使います。靴には Saya ambil yang ini と言います。"}},
+    {"text": "Ha, muat pun! Kan senang kalau dari tadi bagi yang ini. Saya ambil, ya.", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "\"Kan senang kalau dari tadi\" scolds her for the wait. She went to the back twice for you; thank her for that.", "ja": "「最初からこれを出してくれれば」と責めています。二度も探しに行ってくれたお礼を言いましょう。"}}
+  ]
+}
