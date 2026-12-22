@@ -36,9 +36,11 @@ export function buildExam(ctx: Ctx): { sets: number; questions: number } {
   const setIds = new Set<string>();
   const qIds = new Set<string>();
   let missingJa = 0;
+  let missingMs = 0;
   const text = (where: string, t: Text3 | undefined) => {
     if (!t?.en?.trim()) err(where, 'needs an English explanation');
     if (!t?.ja?.trim()) missingJa++;
+    if (!t?.ms?.trim()) missingMs++;
   };
   if (!fs.existsSync(dir)) {
     fs.writeFileSync(path.join(outDir, 'reading.json'), JSON.stringify(bank));
@@ -109,6 +111,7 @@ export function buildExam(ctx: Ctx): { sets: number; questions: number } {
     }
   }
   if (missingJa) warn('exam/en', `${missingJa} explanation(s) have no Japanese yet (English is shown)`);
+  if (missingMs) warn('exam/en', `${missingMs} explanation(s) have no Malay yet (English is shown)`);
   fs.writeFileSync(path.join(outDir, 'reading.json'), JSON.stringify(strip(bank)));
   const questions = bank.sets.reduce((n, s) => n + s.questions.length, 0);
   return { sets: bank.sets.length, questions };

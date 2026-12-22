@@ -48,3 +48,5 @@ export const loadExamBank = () => fetchJson<import('../exam/types').ExamBank>('e
 /** The English primer (English learners only): the chapter list and one chapter, written by scripts/primer-content.ts. */
 export const loadPrimerIndex = () => fetchJson<import('../primer/types').PrimerIndex>('primer/en/index.json');
 export const loadPrimerChapter = (id: string) => fetchJson<import('../primer/types').PrimerChapterOut>(`primer/en/${encodeURIComponent(id)}.json`);
+/** An English pack's episodes on paper, for the class booklets (scripts/paper-content.ts). */
+export const loadPaper = (packId: string) => fetchJson<import('../classlesson/paper').PaperPack>(`paper/${encodeURIComponent(packId)}.json`);
