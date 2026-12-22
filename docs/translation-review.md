@@ -1246,6 +1246,105 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `classlesson.tip.trouble.ja` | A round on a point learners of Japanese often get wrong. Ask the class why the wrong options are wrong. | 日本語の学習者がよく間違える点のラウンド。間違いの選択肢がなぜ違うのかをクラスに聞きます。 |  | Pusingan tentang perkara yang kerap disalah guna oleh pelajar bahasa Jepun. Tanya kelas mengapa pilihan yang salah itu salah. |
 | `classlesson.tip.talk` | Pairs talk for 60 to 90 seconds using the card's questions and phrases, then listen to the model answers together. | カードの質問と表現を使ってペアで60〜90秒話し、そのあと一緒にモデル回答を聞きます。 |  | Pasangan bercakap selama 60 hingga 90 saat menggunakan soalan dan frasa pada kad, kemudian dengar jawapan model bersama-sama. |
 | `classlesson.tip.check` | Ten TOEIC-style sentence questions. Everyone writes an answer before you reveal; note what to go over next time. | TOEIC形式の文の問題10問。全員が答えを書いてから表示し、次回復習することをメモします。 |  | Sepuluh soalan ayat gaya TOEIC. Semua orang menulis jawapan sebelum anda mendedahkannya; catat apa yang perlu diulang kali seterusnya. |
+| `games.mistakes.later` | {n} cleared, coming back for a quick check (the next in {days} days) | {n}件は確認待ち（次は{days}日後） |  | {n} sudah dibetulkan, akan kembali untuk semakan ringkas (seterusnya dalam {days} hari) |
+| `arena.title` | Free talk arena | フリートーク道場 |  | Arena berbual bebas |
+| `arena.home.sub` | Pick a place and a person, then just talk | 場所と相手を選んで、自由に話そう |  | Pilih tempat dan orang, kemudian berbual |
+| `arena.lead` | Pick a place and who you meet there. There is no script: they react to you, ask things, change the subject and come back to what you said. So can you. | 場所と相手を選びます。台本はありません。相手はあなたの言葉に反応し、質問し、話題を変え、前の話に戻ります。あなたも同じようにできます。 |  | Pilih tempat dan orang yang anda jumpa di sana. Tiada skrip: mereka memberi reaksi, bertanya, menukar topik dan kembali kepada kata-kata anda. Anda pun boleh. |
+| `arena.none` | The written talks are in English for now. You can still build a practice prompt for your own AI app in the language you are learning, below. | アプリ内の会話は、今のところ英語だけです。学習中の言語でも、下から自分のAIアプリ用の練習プロンプトを作れます。 |  | Perbualan bertulis buat masa ini dalam bahasa Inggeris sahaja. Anda masih boleh membina prompt latihan untuk aplikasi AI anda dalam bahasa yang dipelajari, di bawah. |
+| `arena.who` | Who do you talk to? | だれと話す？ |  | Berbual dengan siapa? |
+| `arena.talks` | {n} talk(s) | {n}回話した |  | {n} perbualan |
+| `arena.style` | How people talk here | ここでの話し方 |  | Cara orang berbual di sini |
+| `arena.situation` | Situation | 状況 |  | Situasi |
+| `arena.situation.any` | Surprise me | おまかせ |  | Mana-mana |
+| `arena.starts` | Who speaks first? | どちらから話す？ |  | Siapa mula dahulu? |
+| `arena.starts.them` | They do | 相手から |  | Mereka |
+| `arena.starts.you` | I do | 自分から |  | Saya |
+| `arena.length` | How long? | 長さ |  | Berapa lama? |
+| `arena.length.short` | Short chat | 短め |  | Sekejap |
+| `arena.length.long` | Longer talk | 長め |  | Lama sedikit |
+| `arena.start` | Enter the arena | 道場に入る |  | Masuk arena |
+| `arena.honest` | The app does not listen or record. Say your line aloud, then tap it. The partner answers from lines we have written, so it works offline. | アプリは音声を聞いたり録音したりしません。声に出して言ってから、タップしてください。相手はあらかじめ書かれた文で答えるので、オフラインで使えます。 |  | Aplikasi tidak mendengar atau merakam. Sebut ayat anda dengan kuat, kemudian ketik. Rakan berbual menjawab daripada ayat yang telah ditulis, jadi ia berfungsi di luar talian. |
+| `arena.log` | The conversation | 会話 |  | Perbualan |
+| `arena.own` | You, in your own words | あなた（自分の言葉） |  | Anda, dengan kata-kata sendiri |
+| `arena.oneWay` | You · one way to say it | あなた・言い方の一例 |  | Anda · satu cara menyebutnya |
+| `arena.showWords` | Heard it? Tap to read | 聞こえた？タップで文字 |  | Dengar? Ketik untuk baca |
+| `arena.meaning` | Meaning | 意味 |  | Maksud |
+| `arena.meaning.hide` | Hide the meaning | 意味を隠す |  | Sembunyikan maksud |
+| `arena.how.circle` | ↩ comes back to it | ↩ 話を戻した |  | ↩ kembali kepadanya |
+| `arena.how.topic` | new topic | 新しい話題 |  | topik baharu |
+| `arena.how.floor` | your turn to lead | あなたから話を |  | giliran anda memulakan |
+| `arena.how.wrap` | wrapping up | そろそろ終わり |  | mahu berhenti |
+| `arena.do.full` | Say one aloud, then tap it | 一つ声に出してから、タップ |  | Sebut satu dengan kuat, kemudian ketik |
+| `arena.do.some` | Pick an idea, say it your way, then tap it | 言うことを選び、自分の言葉で言ってからタップ |  | Pilih idea, sebut dengan cara sendiri, kemudian ketik |
+| `arena.do.none` | Answer aloud, then tap what you meant | 声に出して答えてから、言ったことに近いものをタップ |  | Jawab dengan kuat, kemudian ketik maksud anda |
+| `arena.do.lead` | Nobody is asking. Start something | 質問はありません。あなたから話を始めよう |  | Tiada siapa bertanya. Mulakan sesuatu |
+| `arena.do.ask` | Ask them something | 相手に質問する |  | Tanya mereka sesuatu |
+| `arena.do.topic` | Change the subject | 話題を変える |  | Tukar topik |
+| `arena.do.back` | Go back to something | 前の話に戻る |  | Kembali kepada sesuatu |
+| `arena.do.bye` | Wrap up the talk | 会話を終える |  | Tamatkan perbualan |
+| `arena.another` | Another way to say it | 別の言い方 |  | Cara lain menyebutnya |
+| `arena.type` | Or use your own words | 自分の言葉で入力 |  | Atau guna kata-kata sendiri |
+| `arena.type.hint` | Type, or use your keyboard's microphone | 入力、またはキーボードのマイクで |  | Taip, atau guna mikrofon papan kekunci |
+| `arena.send` | Send | 送る |  | Hantar |
+| `arena.tools` | Other things you can do | ほかにできること |  | Perkara lain yang boleh dibuat |
+| `arena.tool.ask` | Ask back | 質問する |  | Tanya balik |
+| `arena.tool.topic` | New topic | 話題を変える |  | Topik baharu |
+| `arena.tool.back` | Go back | 前の話へ |  | Kembali |
+| `arena.tool.repeat` | Say it again? | もう一度？ |  | Ulang? |
+| `arena.tool.time` | Buy time | 時間をかせぐ |  | Beli masa |
+| `arena.tool.bye` | Wrap up | 終わりにする |  | Tamatkan |
+| `arena.done` | Good talk! | いい会話でした！ |  | Perbualan yang bagus! |
+| `arena.done.sub` | What you did to keep it going. This counts what you chose, not how your English sounded. | 会話を続けるためにしたこと。選んだ行動を数えたもので、発音や文法の評価ではありません。 |  | Apa yang anda buat untuk meneruskan perbualan. Ini mengira pilihan anda, bukan sebutan anda. |
+| `arena.skill.answer` | Answered | 答えた |  | Menjawab |
+| `arena.skill.ask` | Asked a question | 質問した |  | Bertanya soalan |
+| `arena.skill.topic` | Raised a topic | 話題を出した |  | Membuka topik |
+| `arena.skill.back` | Went back to an earlier topic | 前の話題に戻った |  | Kembali kepada topik tadi |
+| `arena.skill.check` | Asked to hear it again or bought time | 聞き返した・時間をかせいだ |  | Minta ulang atau beli masa |
+| `arena.skill.own` | Used your own words | 自分の言葉で話した |  | Guna kata-kata sendiri |
+| `arena.skill.close` | Closed the talk well | きちんと会話を終えた |  | Menutup perbualan dengan baik |
+| `arena.tryNext` | Next time: | 次は： |  | Lain kali: |
+| `arena.try.ask` | ask one question back. Good talkers do not only answer. | 質問を一つ返してみよう。話し上手は、答えるだけでは終わりません。 |  | tanya satu soalan balik. Orang yang pandai berbual tidak hanya menjawab. |
+| `arena.try.topic` | raise a topic yourself with New topic. | 「話題を変える」で、自分から話題を出してみよう。 |  | buka satu topik sendiri dengan Topik baharu. |
+| `arena.try.back` | go back to something from earlier. It shows you listened. | 前に出た話に戻ってみよう。聞いていたことが伝わります。 |  | kembali kepada sesuatu yang disebut tadi. Ia menunjukkan anda mendengar. |
+| `arena.try.check` | if you miss something, ask to hear it again instead of guessing. | 聞き取れなかったら、推測せずに聞き返してみよう。 |  | jika terlepas sesuatu, minta diulang daripada meneka. |
+| `arena.try.own` | type one answer in your own words. | 一度、自分の言葉で答えを入力してみよう。 |  | taip satu jawapan dengan kata-kata sendiri. |
+| `arena.try.close` | end the talk yourself with Wrap up, and leave on something warm. | 「終わりにする」で自分から会話を閉じ、温かい一言で別れよう。 |  | tamatkan perbualan sendiri dengan Tamatkan, dan akhiri dengan sesuatu yang mesra. |
+| `arena.review` | Worth another look | もう一度見ておきたい文 |  | Patut dilihat semula |
+| `arena.you.said` | You said | あなたの言葉 |  | Anda kata |
+| `arena.you.own` | You said, in your own words | 自分の言葉で言ったこと |  | Anda kata, dengan kata-kata sendiri |
+| `arena.again` | Talk again (it will go differently) | もう一度話す（次は違う展開に） |  | Berbual lagi (jalannya akan berbeza) |
+| `arena.samePlace` | Same place, someone else | 同じ場所で、別の人と |  | Tempat sama, orang lain |
+| `arena.all` | All places | すべての場所 |  | Semua tempat |
+| `arena.prompt.title` | Practise with your own AI app | 自分のAIアプリで練習 |  | Berlatih dengan aplikasi AI sendiri |
+| `arena.prompt.sub` | Build a prompt with your level and your words, then paste it into the AI app you already use. | レベルと練習中の単語を入れたプロンプトを作り、いつも使っているAIアプリに貼り付けます。 |  | Bina prompt dengan tahap dan perkataan anda, kemudian tampal dalam aplikasi AI yang anda sudah guna. |
+| `arena.prompt.open` | Build a prompt | プロンプトを作る |  | Bina prompt |
+| `arena.prompt.this` | Practise this one in your own AI app | この場面を自分のAIアプリで練習 |  | Latih yang ini dalam aplikasi AI sendiri |
+| `arena.prompt.lead` | For a talk with no written lines at all, use an AI app you already have. Choose below, read the text, then copy or share it. | 書かれた文のない、完全に自由な会話には、お手持ちのAIアプリを使いましょう。下で選び、文章を読んでから、コピーか共有をしてください。 |  | Untuk perbualan tanpa ayat bertulis langsung, guna aplikasi AI yang anda sudah ada. Pilih di bawah, baca teksnya, kemudian salin atau kongsi. |
+| `arena.prompt.scene` | Place and person | 場所と相手 |  | Tempat dan orang |
+| `arena.prompt.own` | My own scene | 自分で決める |  | Situasi sendiri |
+| `arena.prompt.own.place` | Where? | どこで？ |  | Di mana? |
+| `arena.prompt.own.place.hint` | a hospital reception | 病院の受付 |  | kaunter hospital |
+| `arena.prompt.own.partner` | Who are you talking to? | 相手はだれ？ |  | Berbual dengan siapa? |
+| `arena.prompt.own.partner.hint` | a patient but busy nurse | やさしいけれど忙しい看護師 |  | jururawat yang sabar tetapi sibuk |
+| `arena.prompt.own.situation` | What is going on? (optional) | どんな状況？（なくてもOK） |  | Apa yang berlaku? (pilihan) |
+| `arena.prompt.own.situation.hint` | I need to change my appointment | 予約を変更したい |  | Saya perlu menukar temu janji |
+| `arena.prompt.level` | Your level | レベル |  | Tahap anda |
+| `arena.prompt.words` | Your words | 練習する単語 |  | Perkataan anda |
+| `arena.prompt.noWords` | Your word deck is empty for now. Play a conversation or open Vocabulary to fill it, or type words below. | 単語帳はまだ空です。会話をプレイするか「単語」を開いて増やすか、下に入力してください。 |  | Dek perkataan anda masih kosong. Main satu perbualan atau buka Kosa kata untuk mengisinya, atau taip di bawah. |
+| `arena.prompt.more` | Add words (with commas) | 単語を足す（コンマ区切り） |  | Tambah perkataan (dengan koma) |
+| `arena.prompt.more.hint` | for example: invoice, postpone | 例：invoice, postpone |  | contohnya: invoice, postpone |
+| `arena.prompt.wordCount` | {n} words in the prompt (up to {max}) | プロンプトに入る単語：{n}語（最大{max}語） |  | {n} perkataan dalam prompt (paling banyak {max}) |
+| `arena.prompt.katakata` | Bring your words from Kata-Kata | Kata-Kataから単語を持ってくる |  | Bawa perkataan anda dari Kata-Kata |
+| `arena.prompt.correct` | Corrections | 訂正 |  | Pembetulan |
+| `arena.prompt.correct.end` | At the end | 最後にまとめて |  | Di akhir |
+| `arena.prompt.correct.each` | After each turn | 毎回その場で |  | Selepas setiap giliran |
+| `arena.prompt.see` | Your prompt (you can edit it) | できたプロンプト（編集できます） |  | Prompt anda (boleh diedit) |
+| `arena.prompt.privacy` | This is everything that leaves Hanashishou, and only when you copy or share it. It has no name or progress in it. The AI app you choose has its own privacy rules, so do not add private or company details. | Hanashishouから出るのはこの文章だけで、コピーか共有をしたときに限ります。名前や学習記録は入っていません。使うAIアプリには独自のプライバシー規約があるので、個人情報や会社の情報は書き足さないでください。 |  | Inilah semua yang keluar dari Hanashishou, dan hanya apabila anda menyalin atau mengongsinya. Tiada nama atau kemajuan anda di dalamnya. Aplikasi AI pilihan anda ada peraturan privasi sendiri, jadi jangan tambah maklumat peribadi atau syarikat. |
+| `arena.prompt.copy` | Copy | コピー |  | Salin |
+| `arena.prompt.share` | Share | 共有 |  | Kongsi |
+| `arena.prompt.copied` | Copied. Paste it into your AI app. | コピーしました。AIアプリに貼り付けてください。 |  | Disalin. Tampal dalam aplikasi AI anda. |
+| `arena.prompt.failed` | This browser did not allow copying. The text is selected: copy it by hand. | このブラウザではコピーできませんでした。文章を選択したので、手動でコピーしてください。 |  | Pelayar ini tidak membenarkan salinan. Teks sudah dipilih: salin sendiri. |
+| `arena.prompt.how` | Many AI apps have a voice mode: paste the text first, then talk. Say "finish" when you want feedback. | 音声モードのあるAIアプリも多くあります。先に文章を貼り付け、それから話しましょう。感想が欲しいときは「finish」と言ってください。 |  | Banyak aplikasi AI ada mod suara: tampal teks dahulu, kemudian bercakap. Sebut "finish" apabila anda mahu maklum balas. |
 | `classprint.open` | Print this lesson as a booklet | この授業をブックレットとして印刷 |  | Cetak pelajaran ini sebagai buku kecil |
 | `classprint.what` | What to print | 印刷するもの |  | Apa yang hendak dicetak |
 | `classprint.version` | Version | バージョン |  | Versi |
@@ -1283,7 +1382,6 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `classprint.model` | Model answer: | 模範解答： |  | Contoh jawapan: |
 | `classlesson.tip.check.ms` | Ten questions on a different grammar point from the warm-up. Everyone writes an answer before you reveal; note what to go over next time. | ウォームアップとは別の文法の問題10問。全員が答えを書いてから表示し、次回復習することをメモします。 |  | Sepuluh soalan tentang tatabahasa yang berbeza daripada aktiviti memanaskan badan. Semua orang menulis jawapan sebelum anda mendedahkannya; catat apa yang perlu diulang kali seterusnya. |
 | `classlesson.tip.check.ja` | Ten questions on a different grammar point from the warm-up. Everyone writes an answer before you reveal; note what to go over next time. | ウォームアップとは別の文法の問題10問。全員が答えを書いてから表示し、次回復習することをメモします。 |  | Sepuluh soalan tentang tatabahasa yang berbeza daripada aktiviti memanaskan badan. Semua orang menulis jawapan sebelum anda mendedahkannya; catat apa yang perlu diulang kali seterusnya. |
-| `games.mistakes.later` | {n} cleared, coming back for a quick check (the next in {days} days) | {n}件は確認待ち（次は{days}日後） |  | {n} sudah dibetulkan, akan kembali untuk semakan ringkas (seterusnya dalam {days} hari) |
 
 ## shared
 
@@ -16416,6 +16514,1106 @@ Japanese learners only (content/primer/ja/ and content/kana/ja.json). The Japane
 | `sets[20].words[11]` | 危ない (あぶない) | dangerous | bahaya |
 | `sets[20].words[12]` | 立入禁止 (たちいりきんし) | no entry | dilarang masuk |
 | `sets[20].note` |  | 押 and 引 are on every glass door, 開 and 閉 are in every lift. | 押 dan 引 ada pada setiap pintu kaca, 開 dan 閉 ada dalam setiap lif. |
+
+# Free talk arena (en)
+
+content/freetalk/en/. The partner's lines and the ideas are translations of the English; explanations carry a JA → EN back-translation (stored inline as `ja_en`). Drafts for native review.
+
+## free talk (en): 01-mamak
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `mamak.title` | The mamak | ママック（大衆食堂） |  | Kedai mamak |
+| `mamak.scene` | Plastic chairs, hot tea and a television that is always on. Open all night. | プラスチックの椅子、熱いお茶、つけっぱなしのテレビ。一晩中開いています。 |  | Kerusi plastik, teh panas dan televisyen yang sentiasa terpasang. Buka sepanjang malam. |
+| `mamak.partners.staff.role` | The waiter | 店員さん |  | Pelayan |
+| `mamak.partners.staff.about` | Works the evening shift and looks after fifteen tables. Wants your order quickly and clearly, but likes a chat when it is quiet. | 夕方からのシフトで、15のテーブルを担当しています。注文は早くはっきり聞きたいけれど、暇なときはおしゃべり好きです。 | Is on the evening shift and is in charge of 15 tables. Wants to hear orders quickly and clearly, but likes chatting when it is quiet. | Bekerja syif petang dan menjaga lima belas meja. Mahu pesanan yang cepat dan jelas, tetapi suka berbual apabila kedai lengang. |
+| `mamak.partners.staff.style` | Short and friendly works best. One clear line beats a long polite one when the shop is full. | 短く、感じよく話すのが一番です。混んでいるときは、長くてていねいな文より、はっきりした一言が喜ばれます。 | Speaking briefly and pleasantly is best. When it is busy, one clear phrase is appreciated more than a long polite sentence. | Pendek dan mesra paling sesuai. Apabila kedai penuh, satu ayat yang jelas lebih baik daripada ayat sopan yang panjang. |
+| `mamak.partners.staff.situations.rush.label` | Lunch rush | 昼の混雑 |  | Waktu tengah hari yang sibuk |
+| `mamak.partners.staff.situations.rush.scene` | It is 1 pm and every table is full. The waiter stops at your table with a notepad, already looking at the next one. | 午後1時、どのテーブルも満席です。店員がメモを持って来ましたが、もう次のテーブルを見ています。 |  | Pukul 1 tengah hari dan semua meja penuh. Pelayan berhenti di meja anda dengan buku nota, sambil memandang meja seterusnya. |
+| `mamak.partners.staff.situations.rush.hello` | Yes boss! Sit, sit. | はい、どうぞどうぞ、座って！ |  | Ya bos! Duduk, duduk. |
+| `mamak.partners.staff.situations.late.label` | Late and quiet | 夜遅く、静かな店 |  | Lewat malam dan lengang |
+| `mamak.partners.staff.situations.late.scene` | It is almost midnight. Two tables are taken, a football match is on the big screen, and the waiter has time. | もうすぐ真夜中。お客さんは2組だけで、大画面ではサッカーの試合が流れ、店員にも余裕があります。 |  | Hampir tengah malam. Hanya dua meja berisi, perlawanan bola sepak di skrin besar, dan pelayan ada masa. |
+| `mamak.partners.staff.situations.late.hello` | Hello boss, still awake ah? | こんばんは、まだ起きてるんですか？ |  | Helo bos, belum tidur lagi? |
+| `mamak.partners.staff.situations.rain.label` | Stuck in the rain | 雨宿り |  | Terperangkap dalam hujan |
+| `mamak.partners.staff.situations.rain.scene` | It is pouring outside. You only wanted a drink, but nobody is leaving until the rain stops. | 外は土砂降り。飲み物だけのつもりでしたが、雨がやむまで誰も帰りません。 |  | Hujan lebat di luar. Anda cuma mahu minum, tetapi tiada siapa akan balik sehingga hujan berhenti. |
+| `mamak.partners.staff.situations.rain.hello` | Wah, heavy rain! Lucky you came inside. | わあ、すごい雨！中に入ってよかったですね。 |  | Wah, hujan lebat! Nasib baik masuk dalam. |
+| `mamak.partners.staff.greet.call.cue` | Call the waiter over | 店員を呼ぶ |  | Panggil pelayan |
+| `mamak.partners.staff.greet.call.note` | "Whenever you're ready" calls the waiter but shows you can see they are busy. Same request, kinder pressure. | 「Whenever you're ready」は店員を呼びつつ、忙しいのはわかっていると伝えます。頼むことは同じで、圧力がやわらかくなります。 | "Whenever you're ready" calls the staff while telling them you know they are busy. The request is the same and the pressure becomes softer. | "Whenever you're ready" memanggil pelayan sambil menunjukkan anda faham mereka sibuk. Permintaan sama, tekanan lebih lembut. |
+| `mamak.partners.staff.greet.call.react[1]` | Yes boss, coming! | はい、今行きます！ |  | Ya bos, datang! |
+| `mamak.partners.staff.greet.call.react[2]` | Yes, yes. I'm here. | はいはい、来ましたよ。 |  | Ya, ya. Saya di sini. |
+| `mamak.partners.staff.greet.table.cue` | Ask for a table | 席があるか聞く |  | Tanya tentang meja |
+| `mamak.partners.staff.greet.table.react[1]` | Sit anywhere, boss. That one I clean already. | どこでもどうぞ。そこはもう片づけましたよ。 |  | Duduk mana-mana, bos. Meja itu saya sudah lap. |
+| `mamak.partners.staff.topics.order.label` | Food | 食べ物 |  | Makanan |
+| `mamak.partners.staff.topics.order.open.ready.cue` | Say you are ready to order food | 食べ物を注文したいと言う |  | Kata anda sedia memesan makanan |
+| `mamak.partners.staff.topics.order.open.ready.react[1]` | Yes boss, tell me. | はい、どうぞ。 |  | Ya bos, cakap saja. |
+| `mamak.partners.staff.topics.order.beats.what.say[1]` | So, eat what? | それで、何を食べますか？ |  | Jadi, nak makan apa? |
+| `mamak.partners.staff.topics.order.beats.what.say[2]` | OK boss, what do you want to eat? | はい、食べ物は何にしますか？ |  | Okey bos, nak makan apa? |
+| `mamak.partners.staff.topics.order.beats.what.again` | So boss, eat what? | それで、食べ物は何にしますか？ |  | Jadi bos, nak makan apa? |
+| `mamak.partners.staff.topics.order.beats.what.replies.roti.cue` | Order roti canai | ロティチャナイを注文する |  | Pesan roti canai |
+| `mamak.partners.staff.topics.order.beats.what.replies.roti.react[1]` | One roti canai. Drink? | ロティチャナイ一つ。飲み物は？ |  | Roti canai satu. Minum? |
+| `mamak.partners.staff.topics.order.beats.what.replies.roti.set.food` | roti canai | ロティチャナイ |  | roti canai |
+| `mamak.partners.staff.topics.order.beats.what.replies.nasi.cue` | Order fried rice, not too spicy | 辛さ控えめの炒飯を注文する |  | Pesan nasi goreng, kurang pedas |
+| `mamak.partners.staff.topics.order.beats.what.replies.nasi.note` | "Go easy on the chilli" is what regulars say. It is friendly because it trusts the cook to judge. | 「Go easy on the chilli」は常連らしい言い方です。加減を料理人に任せるので、親しみが出ます。 | "Go easy on the chilli" is how a regular would say it. It sounds friendly because it leaves the amount to the cook. | "Go easy on the chilli" ialah cara pelanggan tetap bercakap. Ia mesra kerana anda mempercayai budi bicara tukang masak. |
+| `mamak.partners.staff.topics.order.beats.what.replies.nasi.react[1]` | Nasi goreng, less chilli. Can! Drink? | ナシゴレン、辛さ控えめ。大丈夫！飲み物は？ |  | Nasi goreng, kurang cili. Boleh! Minum? |
+| `mamak.partners.staff.topics.order.beats.what.replies.nasi.set.food` | nasi goreng | ナシゴレン |  | nasi goreng |
+| `mamak.partners.staff.topics.order.beats.what.replies.rec.cue` | Ask what is good here | おすすめを聞く |  | Tanya apa yang sedap di sini |
+| `mamak.partners.staff.topics.order.beats.what.replies.rec.note` | "What would you have?" is four words, but it treats the waiter as someone with taste. You often get a more honest answer than with "recommend". | 「What would you have?」はたった4語ですが、店員を「味のわかる人」として扱います。recommendより正直な答えが返ってきやすいです。 | "What would you have?" is only four words, but it treats the staff as a person who knows taste. You tend to get a more honest answer than with recommend. | "What would you have?" cuma empat patah perkataan, tetapi ia menghormati selera pelayan. Jawapannya selalunya lebih jujur daripada "recommend". |
+| `mamak.partners.staff.topics.order.beats.what.replies.rec.react[1]` | Here? Roti telur, boss. Everybody orders it. | ここなら、ロティテロールですね。みんな頼みますよ。 |  | Di sini? Roti telur, bos. Semua orang pesan. |
+| `mamak.partners.staff.topics.order.beats.what.replies.wait.cue` | Say you need a minute | 少し待ってもらう |  | Minta masa sekejap |
+| `mamak.partners.staff.topics.order.beats.what.replies.wait.react[1]` | Can, can. You look first. | はいはい、ゆっくり見てください。 |  | Boleh, boleh. Tengok dulu. |
+| `mamak.partners.staff.topics.order.beats.what.replies.quick.cue` | Tell the waiter to hurry | 早くしてと言う |  | Suruh pelayan cepat |
+| `mamak.partners.staff.topics.order.beats.what.replies.quick.react[1]` | ...One roti canai. Drink? | …ロティチャナイ一つ。飲み物は？ |  | ...Roti canai satu. Minum? |
+| `mamak.partners.staff.topics.order.beats.what.replies.quick.set.food` | roti canai | ロティチャナイ |  | roti canai |
+| `mamak.partners.staff.topics.order.beats.what.replies.quick.off` | This sounds like an order to a servant. If you are short of time, give the reason instead: "I'm in a bit of a rush. What's quickest?" | 召使いに命令しているように聞こえます。急いでいるなら理由を言いましょう。"I'm in a bit of a rush. What's quickest?" | It sounds as if you are commanding a servant. If you are in a hurry, say the reason. | Ini berbunyi seperti arahan kepada orang suruhan. Jika kesuntukan masa, beri sebabnya: "I'm in a bit of a rush. What's quickest?" |
+| `mamak.partners.staff.topics.order.beats.rec.say[1]` | Got egg inside, very crispy. Want to try one? | 中に卵が入っていて、カリカリですよ。食べてみますか？ |  | Ada telur di dalam, rangup. Nak cuba satu? |
+| `mamak.partners.staff.topics.order.beats.rec.again` | So, roti telur, want or not? | それで、ロティテロールはどうします？ |  | Jadi, roti telur, nak tak? |
+| `mamak.partners.staff.topics.order.beats.rec.replies.yes.cue` | Try it | それにする |  | Cuba |
+| `mamak.partners.staff.topics.order.beats.rec.replies.yes.react[1]` | Good choice, boss! Drink? | いいですね！飲み物は？ |  | Pilihan bagus, bos! Minum? |
+| `mamak.partners.staff.topics.order.beats.rec.replies.yes.set.food` | roti telur | ロティテロール |  | roti telur |
+| `mamak.partners.staff.topics.order.beats.rec.replies.no.cue` | Say no, you want something light | 断って、軽いものがいいと言う |  | Tolak, nak yang ringan |
+| `mamak.partners.staff.topics.order.beats.rec.replies.no.note` | "Tempting, but..." says no to the food and yes to the person. It is the easiest polite refusal in English. | 「Tempting, but...」は料理は断っても、勧めてくれた人は受け入れる言い方。英語で一番楽な、ていねいな断り方です。 | "Tempting, but..." refuses the dish but accepts the person who recommended it. It is the easiest polite way to refuse in English. | "Tempting, but..." menolak makanannya tetapi menghargai orangnya. Inilah cara menolak dengan sopan yang paling mudah. |
+| `mamak.partners.staff.topics.order.beats.rec.replies.no.react[1]` | Then plain roti canai. Very light. | じゃあ普通のロティチャナイ。とても軽いですよ。 |  | Kalau begitu roti canai kosong. Ringan saja. |
+| `mamak.partners.staff.topics.order.beats.rec.replies.no.set.food` | roti canai | ロティチャナイ |  | roti canai |
+| `mamak.partners.staff.topics.order.beats.rec.replies.in.cue` | Ask if there is meat in it | 肉が入っているか聞く |  | Tanya sama ada ada daging |
+| `mamak.partners.staff.topics.order.beats.rec.replies.in.react[1]` | No meat, only egg and onion. So, one? | 肉はなし、卵と玉ねぎだけです。じゃあ一つ？ |  | Tiada daging, telur dan bawang saja. Jadi, satu? |
+| `mamak.partners.staff.topics.order.beats.rec.replies.in.set.food` | roti telur | ロティテロール |  | roti telur |
+| `mamak.partners.staff.topics.order.beats.d_what.say[1]` | Teh tarik, Milo, lime juice? | テタレ、ミロ、ライムジュース？ |  | Teh tarik, Milo, air limau? |
+| `mamak.partners.staff.topics.order.beats.d_what.again` | And drink? You haven't told me. | それで飲み物は？まだ聞いてませんよ。 |  | Minum pula? Bos belum cakap. |
+| `mamak.partners.staff.topics.order.beats.d_what.replies.teh.cue` | Order teh tarik, less sweet | 甘さ控えめのテタレを注文する |  | Pesan teh tarik, kurang manis |
+| `mamak.partners.staff.topics.order.beats.d_what.replies.teh.react[1]` | Teh tarik kurang manis. OK! | テタレ、甘さ控えめ。了解！ |  | Teh tarik kurang manis. Okey! |
+| `mamak.partners.staff.topics.order.beats.d_what.replies.teh.set.drink` | teh tarik | テタレ |  | teh tarik |
+| `mamak.partners.staff.topics.order.beats.d_what.replies.lime.cue` | Order lime juice | ライムジュースを注文する |  | Pesan air limau |
+| `mamak.partners.staff.topics.order.beats.d_what.replies.lime.react[1]` | Limau ais, one! | ライムジュース、氷入り一つ！ |  | Limau ais satu! |
+| `mamak.partners.staff.topics.order.beats.d_what.replies.lime.set.drink` | iced lime juice | アイスライムジュース |  | limau ais |
+| `mamak.partners.staff.topics.order.beats.d_what.replies.water.cue` | Just have water | 水だけでいいと言う |  | Air kosong saja |
+| `mamak.partners.staff.topics.order.beats.d_what.replies.water.react[1]` | Plain water. OK, OK. | お水ですね。はいはい。 |  | Air kosong. Okey, okey. |
+| `mamak.partners.staff.topics.order.beats.d_what.replies.water.set.drink` | plain water | 水 |  | air kosong |
+| `mamak.partners.staff.topics.order.beats.d_ice.say[1]` | Hot or ice? | ホットですか、アイスですか？ |  | Panas atau ais? |
+| `mamak.partners.staff.topics.order.beats.d_ice.replies.hot.cue` | Hot | ホット |  | Panas |
+| `mamak.partners.staff.topics.order.beats.d_ice.replies.hot.react[1]` | Hot one, can. | ホット、了解。 |  | Panas, boleh. |
+| `mamak.partners.staff.topics.order.beats.d_ice.replies.hot.set.drink` | hot teh tarik | ホットのテタレ |  | teh tarik panas |
+| `mamak.partners.staff.topics.order.beats.d_ice.replies.ice.cue` | With ice | アイス |  | Pakai ais |
+| `mamak.partners.staff.topics.order.beats.d_ice.replies.ice.react[1]` | Teh tarik ais! | アイステタレ！ |  | Teh tarik ais! |
+| `mamak.partners.staff.topics.order.beats.d_ice.replies.ice.set.drink` | iced teh tarik | アイステタレ |  | teh tarik ais |
+| `mamak.partners.staff.topics.order.beats.d_ice.replies.which.cue` | Ask what most people have | 普通はどっちか聞く |  | Tanya yang mana biasa |
+| `mamak.partners.staff.topics.order.beats.d_ice.replies.which.note` | "Surprise me" is playful: it hands over a small choice as a sign of trust. Use it only when either answer is fine. | 「Surprise me」は遊び心のある言い方。小さな選択を任せて、信頼を示します。どちらでもいいときだけ使いましょう。 | "Surprise me" is a playful way of speaking. It entrusts a small choice and shows trust. Use it only when either is fine. | "Surprise me" ialah gurauan: anda menyerahkan pilihan kecil sebagai tanda percaya. Guna hanya jika kedua-duanya tidak mengapa. |
+| `mamak.partners.staff.topics.order.beats.d_ice.replies.which.react[1]` | At this hour? Hot, boss. Better for you. | この時間なら、ホットですよ。体にいいし。 |  | Waktu begini? Panas, bos. Lebih elok. |
+| `mamak.partners.staff.topics.order.beats.d_ice.replies.which.set.drink` | hot teh tarik | ホットのテタレ |  | teh tarik panas |
+| `mamak.partners.staff.topics.order.beats.confirm.say[1]` | So, {food} and {drink}. Eat here or take away? | {food}と{drink}ですね。ここで食べますか、持ち帰りですか？ |  | Jadi, {food} dan {drink}. Makan sini atau bungkus? |
+| `mamak.partners.staff.topics.order.beats.confirm.again` | So {food} and {drink}: here or take away? | {food}と{drink}、ここで？持ち帰り？ |  | Jadi {food} dan {drink}: sini atau bungkus? |
+| `mamak.partners.staff.topics.order.beats.confirm.replies.here.cue` | Eat here | ここで食べる |  | Makan di sini |
+| `mamak.partners.staff.topics.order.beats.confirm.replies.here.react[1]` | OK, five minutes! | はい、5分で！ |  | Okey, lima minit! |
+| `mamak.partners.staff.topics.order.beats.confirm.replies.here.set.ordered` | your order | ご注文 |  | pesanan bos |
+| `mamak.partners.staff.topics.order.beats.confirm.replies.away.cue` | Take away | 持ち帰る |  | Bungkus |
+| `mamak.partners.staff.topics.order.beats.confirm.replies.away.react[1]` | Tapau, can. You wait here. | 持ち帰りですね。ここで待っててください。 |  | Tapau, boleh. Tunggu sini. |
+| `mamak.partners.staff.topics.order.beats.confirm.replies.away.set.ordered` | your order | ご注文 |  | pesanan bos |
+| `mamak.partners.staff.topics.order.beats.confirm.replies.change.cue` | Change your mind about the food | 食べ物を変える |  | Tukar makanan |
+| `mamak.partners.staff.topics.order.beats.confirm.replies.change.note` | "Is it too late to...?" lets the waiter say yes easily. You ask about the timing, not for a favour. | 「Is it too late to...?」なら店員が「大丈夫」と言いやすいです。お願いではなく、タイミングを聞く形だからです。 | With "Is it too late to...?" the staff can easily say "it's fine", because it asks about timing rather than a favour. | "Is it too late to...?" memudahkan pelayan berkata boleh. Anda bertanya tentang masa, bukan meminta jasa. |
+| `mamak.partners.staff.topics.order.beats.confirm.replies.change.react[1]` | Can, not cooking yet. So eat what? | 大丈夫、まだ作ってませんよ。何にします？ |  | Boleh, belum masak lagi. Jadi nak makan apa? |
+| `mamak.partners.staff.topics.order.asks.spicy.cue` | Ask if it is spicy | 辛いか聞く |  | Tanya pedas atau tidak |
+| `mamak.partners.staff.topics.order.asks.spicy.note` | "How spicy are we talking?" gets a real answer, because "yes" and "no" no longer fit. It is casual, so keep it for relaxed places. | 「How spicy are we talking?」なら、yesやnoでは答えられないので、本当の辛さを教えてもらえます。くだけた言い方なので、気楽な店で。 | With "How spicy are we talking?" you are told the real spiciness because yes or no does not answer it. It is casual, so use it in relaxed shops. | "How spicy are we talking?" mendapat jawapan sebenar kerana "ya" atau "tidak" tidak sesuai. Ini santai, jadi guna di tempat biasa. |
+| `mamak.partners.staff.topics.order.asks.spicy.answer[1]` | Little bit only. For you, I give dhal, not spicy. | ちょっとだけ。お客さんには辛くないダルを付けますよ。 |  | Sikit saja. Untuk bos, saya bagi dal, tak pedas. |
+| `mamak.partners.staff.topics.order.asks.long.cue` | Ask how long it will take | どのくらいかかるか聞く |  | Tanya berapa lama |
+| `mamak.partners.staff.topics.order.asks.long.answer[1]` | Five minutes, boss. Mamak five minutes. | 5分です。まあ、ママック時間の5分ですけどね。 |  | Lima minit, bos. Lima minit mamak. |
+| `mamak.partners.staff.topics.order.later.how.say[1]` | Boss, the {food} OK or not? | {food}、どうでした？ |  | Bos, {food} okey tak? |
+| `mamak.partners.staff.topics.order.later.how.replies.good.cue` | Say it is good | おいしいと言う |  | Kata sedap |
+| `mamak.partners.staff.topics.order.later.how.replies.good.note` | "Dangerous" is a joke compliment: so good that you cannot stop. Native speakers often praise by pretending to complain. | 「Dangerous」は冗談のほめ言葉で、「おいしすぎて危険」という意味。ネイティブは文句のふりをしてほめることがよくあります。 | "Dangerous" is a joking compliment meaning "so tasty it is dangerous". Native speakers often praise by pretending to complain. | "Dangerous" ialah pujian bergurau: terlalu sedap sampai tidak boleh berhenti. Penutur asli sering memuji sambil berpura-pura merungut. |
+| `mamak.partners.staff.topics.order.later.how.replies.good.react[1]` | Ha! I tell the cook. | はは！料理人に伝えます。 |  | Ha! Saya beritahu tukang masak. |
+| `mamak.partners.staff.topics.order.later.how.replies.cold.cue` | Say it is a bit cold | 少し冷めていると言う |  | Kata agak sejuk |
+| `mamak.partners.staff.topics.order.later.how.replies.cold.note` | Good news first ("It's good, but...") and a request the waiter can say yes to. Nobody has to be wrong. | いいことを先に言い（It's good, but...）、店員が応じやすい頼み方をします。誰も悪者になりません。 | Say the good thing first, and ask in a way the staff can easily accept. Nobody becomes the bad one. | Berita baik dahulu ("It's good, but..."), kemudian permintaan yang mudah dipenuhi. Tiada siapa perlu dipersalahkan. |
+| `mamak.partners.staff.topics.order.later.how.replies.cold.react[1]` | Aiyo, sorry! I change for you. | あっ、すみません！取り替えます。 |  | Aiyo, sori! Saya tukarkan. |
+| `mamak.partners.staff.topics.order.later.how.replies.bad.cue` | Say it is bad | まずいと言う |  | Kata tidak sedap |
+| `mamak.partners.staff.topics.order.later.how.replies.bad.react[1]` | Oh... sorry, boss. | あ…すみません。 |  | Oh... sori, bos. |
+| `mamak.partners.staff.topics.order.later.how.replies.bad.off` | True, but it leaves the waiter nothing to fix. Say what is wrong: "It's a bit salty for me." | 本当でも、店員は何を直せばいいかわかりません。どこが問題かを言いましょう。"It's a bit salty for me." | Even if true, the staff do not know what to fix. Say where the problem is. | Betul, tetapi pelayan tidak tahu apa yang perlu dibaiki. Sebut masalahnya: "It's a bit salty for me." |
+| `mamak.partners.staff.topics.order.back` | Food again? OK! | また食べ物？いいですよ！ |  | Makan lagi? Okey! |
+| `mamak.partners.staff.topics.drink.label` | Drinks | 飲み物 |  | Minuman |
+| `mamak.partners.staff.topics.drink.open.drink.cue` | Order a drink | 飲み物を頼む |  | Pesan minuman |
+| `mamak.partners.staff.topics.drink.open.drink.react[1]` | Of course, boss. | もちろんです。 |  | Mestilah, bos. |
+| `mamak.partners.staff.topics.drink.beats.d1.say[1]` | Rain like this, you want something hot? | こんな雨だし、温かいものにします？ |  | Hujan begini, nak yang panas? |
+| `mamak.partners.staff.topics.drink.beats.d1.again` | So, hot drink, boss? | それで、温かい飲み物は？ |  | Jadi, minuman panas, bos? |
+| `mamak.partners.staff.topics.drink.beats.d1.replies.ginger.cue` | Ask for ginger tea | ジンジャーティーを頼む |  | Minta teh halia |
+| `mamak.partners.staff.topics.drink.beats.d1.replies.ginger.note` | "You wouldn't have..., would you?" expects a no, so the waiter loses nothing if there is none. It is a very gentle way to ask. | 「You wouldn't have..., would you?」は「ないですよね」と前提にするので、なくても相手は気まずくありません。とてもやわらかい聞き方です。 | "You wouldn't have..., would you?" assumes "you don't have it", so the other person does not feel awkward if there is none. It is a very soft way to ask. | "You wouldn't have..., would you?" menjangka jawapan tidak, jadi pelayan tidak segan jika tiada. Cara bertanya yang sangat lembut. |
+| `mamak.partners.staff.topics.drink.beats.d1.replies.ginger.react[1]` | Teh halia, got! One hot one. | テハリア、ありますよ！ホット一つ。 |  | Teh halia, ada! Satu panas. |
+| `mamak.partners.staff.topics.drink.beats.d1.replies.ginger.set.cup` | teh halia | テハリア |  | teh halia |
+| `mamak.partners.staff.topics.drink.beats.d1.replies.ginger.set.ordered` | your order | ご注文 |  | pesanan bos |
+| `mamak.partners.staff.topics.drink.beats.d1.replies.coffee.cue` | Ask for coffee | コーヒーを頼む |  | Minta kopi |
+| `mamak.partners.staff.topics.drink.beats.d1.replies.coffee.react[1]` | Kopi, one! Strong one, careful. | コーヒー一つ！濃いですよ、気をつけて。 |  | Kopi satu! Pekat, hati-hati. |
+| `mamak.partners.staff.topics.drink.beats.d1.replies.coffee.set.cup` | coffee | コーヒー |  | kopi |
+| `mamak.partners.staff.topics.drink.beats.d1.replies.coffee.set.ordered` | your order | ご注文 |  | pesanan bos |
+| `mamak.partners.staff.topics.drink.beats.d1.replies.nothanks.cue` | Say you are only waiting for the rain | 雨宿りだけだと言う |  | Kata cuma tunggu hujan |
+| `mamak.partners.staff.topics.drink.beats.d1.replies.nothanks.note` | "Would it be OK if..." admits you are using a table for free and lets the waiter be generous. | 「Would it be OK if...」は、注文せずに席を使うことを自覚していると伝え、店員に親切にする余地を残します。 | "Would it be OK if..." conveys that you are aware of using a seat without ordering and leaves the staff room to be kind. | "Would it be OK if..." mengaku anda menggunakan meja tanpa membeli dan memberi peluang pelayan bermurah hati. |
+| `mamak.partners.staff.topics.drink.beats.d1.replies.nothanks.react[1]` | Sit, sit. No need to buy. Rain is rain. | どうぞどうぞ、買わなくていいですよ。雨は仕方ない。 |  | Duduk, duduk. Tak payah beli. Hujan memang hujan. |
+| `mamak.partners.staff.topics.drink.asks.kinds.cue` | Ask about the teh drinks | テの種類を聞く |  | Tanya jenis teh |
+| `mamak.partners.staff.topics.drink.asks.kinds.note` | "Help me out here" shows you tried and got lost. People enjoy explaining when you make it light. | 「Help me out here」は、考えたけれど混乱した、と軽く伝えます。軽く頼まれると、人は喜んで説明してくれます。 | "Help me out here" lightly conveys that you thought about it but got confused. People gladly explain when asked lightly. | "Help me out here" menunjukkan anda sudah cuba tetapi keliru. Orang suka menerangkan jika anda santai. |
+| `mamak.partners.staff.topics.drink.asks.kinds.answer[1]` | Teh got milk. Teh O no milk. Teh C, different milk. Easy! | テはミルク入り。テオはミルクなし。テCは別のミルク。簡単でしょ！ |  | Teh ada susu. Teh O tiada susu. Teh C, susu lain. Senang! |
+| `mamak.partners.staff.topics.drink.later.more.say[1]` | One more {cup}? Rain not stopping. | {cup}、もう一杯どうです？雨、やみませんよ。 |  | Satu lagi {cup}? Hujan tak berhenti. |
+| `mamak.partners.staff.topics.drink.later.more.replies.more.cue` | Yes, one more | もう一杯もらう |  | Ya, satu lagi |
+| `mamak.partners.staff.topics.drink.later.more.replies.more.note` | "You've twisted my arm" jokes that you were forced, when really you are happy to say yes. | 「You've twisted my arm」は「無理やり言わされた」という冗談で、本当は喜んでいます。 | "You've twisted my arm" is a joke that you were forced to say it, but really you are happy. | "You've twisted my arm" bergurau seolah-olah anda dipaksa, sedangkan anda gembira bersetuju. |
+| `mamak.partners.staff.topics.drink.later.more.replies.more.react[1]` | Coming! | すぐ持ってきます！ |  | Datang! |
+| `mamak.partners.staff.topics.drink.later.more.replies.enough.cue` | No, that is enough | もう十分だと言う |  | Tidak, cukup |
+| `mamak.partners.staff.topics.drink.later.more.replies.enough.react[1]` | Ha, true, true. | はは、たしかに。 |  | Ha, betul, betul. |
+| `mamak.partners.staff.topics.drink.back` | Drink again, boss? | また飲み物ですか？ |  | Minum lagi, bos? |
+| `mamak.partners.staff.topics.football.label` | The match on TV | テレビの試合 |  | Perlawanan di TV |
+| `mamak.partners.staff.topics.football.open.match.cue` | Comment on the match | 試合の話をする |  | Sebut tentang perlawanan |
+| `mamak.partners.staff.topics.football.open.match.react[1]` | Very tense, boss! One-one, ten minutes more. | すごい緊迫感ですよ！1対1、あと10分。 |  | Tegang betul, bos! Satu sama, sepuluh minit lagi. |
+| `mamak.partners.staff.topics.football.beats.who.say[1]` | You watch football, boss? Malaysia is playing. | サッカー見ますか？マレーシアの試合ですよ。 |  | Bos tengok bola? Malaysia sedang main. |
+| `mamak.partners.staff.topics.football.beats.who.again` | So boss, you watch football or not? | それで、サッカーは見るんですか？ |  | Jadi bos, tengok bola tak? |
+| `mamak.partners.staff.topics.football.beats.who.replies.yes.cue` | Say yes, and ask the score | 見ると言って、スコアを聞く |  | Ya, dan tanya skor |
+| `mamak.partners.staff.topics.football.beats.who.replies.yes.note` | "Dare I ask...?" pretends to be afraid of the answer. It is a warm way to touch bad news. | 「Dare I ask...?」は、答えを聞くのが怖いふりをする言い方。悪い話かもしれないことに、温かく触れられます。 | "Dare I ask...?" pretends to be scared to hear the answer. You can touch on something that may be bad news warmly. | "Dare I ask...?" berpura-pura takut akan jawapannya. Cara mesra untuk menyentuh berita yang mungkin buruk. |
+| `mamak.partners.staff.topics.football.beats.who.replies.yes.react[1]` | One-one. My heart cannot take it. | 1対1。心臓がもちませんよ。 |  | Satu sama. Jantung saya tak tahan. |
+| `mamak.partners.staff.topics.football.beats.who.replies.no.cue` | Say you do not follow football | サッカーは見ないと言う |  | Kata tidak ikut bola sepak |
+| `mamak.partners.staff.topics.football.beats.who.replies.no.note` | Saying what you do like keeps the door open. A plain "no" closes the topic; this gives the waiter something to pick up. | 好きなものを言えば、話が続きます。「No」だけだと話題が終わりますが、これなら相手が拾えます。 | If you say what you like, the talk continues. With only "No" the topic ends, but the other person can pick this up. | Menyebut apa yang anda suka membuka ruang. "No" sahaja menutup topik; ini memberi pelayan sesuatu untuk disambung. |
+| `mamak.partners.staff.topics.football.beats.who.replies.no.react[1]` | Baseball! Here nobody plays. You teach me the rules. | 野球！ここじゃ誰もやらないなあ。ルール教えてくださいよ。 |  | Besbol! Di sini tiada orang main. Bos ajar saya peraturannya. |
+| `mamak.partners.staff.topics.football.beats.pred.say[1]` | Last ten minutes. You think we can win? | あと10分。勝てると思います？ |  | Sepuluh minit terakhir. Bos rasa kita boleh menang? |
+| `mamak.partners.staff.topics.football.beats.pred.replies.win.cue` | Say yes, hopefully | 勝てると言う |  | Kata boleh |
+| `mamak.partners.staff.topics.football.beats.pred.replies.win.note` | Gentle teasing about a team you both support brings you closer. Avoid it when the other side's fans are listening. | 同じチームを応援しながら軽くからかうと、距離が縮まります。相手チームのファンの前ではやめましょう。 | Lightly teasing while supporting the same team shortens the distance. Avoid it in front of fans of the other team. | Mengusik pasukan yang sama-sama disokong merapatkan hubungan. Elakkan jika penyokong lawan ada di situ. |
+| `mamak.partners.staff.topics.football.beats.pred.replies.win.react[1]` | From your mouth, boss! I bring you free tea if we win. | その言葉、信じますよ！勝ったらお茶をおごります。 |  | Masin mulut bos! Kalau menang, saya belanja teh. |
+| `mamak.partners.staff.topics.football.beats.pred.replies.win.set.bet` | free tea | 無料のお茶 |  | teh percuma |
+| `mamak.partners.staff.topics.football.beats.pred.replies.draw.cue` | Say it will be a draw | 引き分けだと思うと言う |  | Kata seri |
+| `mamak.partners.staff.topics.football.beats.pred.replies.draw.react[1]` | Aiyo, so negative! Watch, watch. | ええ、弱気だなあ！見てて見てて。 |  | Aiyo, negatif betul! Tengok, tengok. |
+| `mamak.partners.staff.topics.football.beats.rules.say[1]` | Is it very long, a baseball game? | 野球の試合って、すごく長いんですか？ |  | Lama sangat ke perlawanan besbol? |
+| `mamak.partners.staff.topics.football.beats.rules.replies.long.cue` | Yes, about three hours | 3時間くらいだと言う |  | Ya, kira-kira tiga jam |
+| `mamak.partners.staff.topics.football.beats.rules.replies.long.react[1]` | Eating and talking three hours? That one is called mamak, boss. | 食べてしゃべって3時間？それは「ママック」って言うんですよ。 |  | Makan dan berbual tiga jam? Itu namanya mamak, bos. |
+| `mamak.partners.staff.topics.football.beats.rules.replies.explain.cue` | Explain the game in one line | 一言で説明する |  | Terangkan dalam satu ayat |
+| `mamak.partners.staff.topics.football.beats.rules.replies.explain.note` | Comparing to something the listener knows (cricket) beats a full explanation. "Think X, but Y" is a useful frame. | 相手が知っているもの（クリケット）にたとえるほうが、長い説明より伝わります。「Think X, but Y」は便利な型です。 | Comparing with something the listener knows gets across better than a long explanation. "Think X, but Y" is a handy pattern. | Membandingkan dengan sesuatu yang dikenali (kriket) lebih baik daripada penerangan panjang. "Think X, but Y" rangka yang berguna. |
+| `mamak.partners.staff.topics.football.beats.rules.replies.explain.react[1]` | OK, OK, like cricket but fast. I understand! | なるほど、速いクリケットですね。わかった！ |  | Okey, macam kriket tetapi laju. Faham! |
+| `mamak.partners.staff.topics.football.asks.team.cue` | Ask which team the waiter supports | どのチームのファンか聞く |  | Tanya pasukan pilihan |
+| `mamak.partners.staff.topics.football.asks.team.answer[1]` | Penang, since small. My father brought me to the stadium. | 小さいころからペナンです。父がスタジアムに連れて行ってくれて。 |  | Pulau Pinang, sejak kecil. Ayah saya bawa ke stadium. |
+| `mamak.partners.staff.topics.football.later.goal.say[1]` | GOAL! Boss! You see that? {bet}, I promised! | ゴール！見ました？{bet}、約束しましたからね！ |  | GOL! Bos! Nampak tak? {bet}, saya sudah janji! |
+| `mamak.partners.staff.topics.football.later.goal.replies.cheer.cue` | Celebrate | 一緒に喜ぶ |  | Raikan |
+| `mamak.partners.staff.topics.football.later.goal.replies.cheer.note` | "Never doubted them" is funny because you clearly did. Shared exaggeration is how fans bond. | 「Never doubted them」は、実は疑っていたから面白いのです。一緒に大げさに言うのがファンの楽しみ方。 | "Never doubted them" is funny because actually you doubted. Exaggerating together is how fans enjoy it. | "Never doubted them" lucu kerana anda jelas ragu tadi. Peminat menjadi rapat dengan melebih-lebih bersama. |
+| `mamak.partners.staff.topics.football.later.goal.replies.cheer.react[1]` | Ha ha! You bring luck. Come every week! | ははは！幸運のお客さんだ。毎週来てくださいよ！ |  | Ha ha! Bos bawa tuah. Datang setiap minggu! |
+| `mamak.partners.staff.topics.football.later.goal.replies.missed.cue` | Say you missed it | 見逃したと言う |  | Kata terlepas |
+| `mamak.partners.staff.topics.football.later.goal.replies.missed.react[1]` | Aiyo! Wait, wait, they show again. | ああ！待って、もう一回流しますから。 |  | Aiyo! Tunggu, mereka tayang semula. |
+| `mamak.partners.staff.topics.football.back` | Ah, the match! Still one-one. | ああ、試合ね！まだ1対1。 |  | Ah, perlawanan tadi! Masih satu sama. |
+| `mamak.partners.staff.topics.chat.label` | Getting to know the waiter | 店員と親しくなる |  | Berkenalan dengan pelayan |
+| `mamak.partners.staff.topics.chat.open.busy.cue` | Ask if it is a quiet night | 今日は静かか聞く |  | Tanya sama ada malam ini lengang |
+| `mamak.partners.staff.topics.chat.open.busy.react[1]` | Quiet now. Two hours ago, crazy! | 今は静かです。2時間前はすごかったですよ！ |  | Sekarang lengang. Dua jam tadi, gila! |
+| `mamak.partners.staff.topics.chat.beats.from.say[1]` | I see you here before. You stay near here? | 前にも来てましたよね。この近くですか？ |  | Saya pernah nampak bos. Tinggal dekat sini? |
+| `mamak.partners.staff.topics.chat.beats.from.again` | So, you stay near here, boss? | それで、この近くにお住まい？ |  | Jadi, tinggal dekat sini, bos? |
+| `mamak.partners.staff.topics.chat.beats.from.replies.near.cue` | Say yes, you live nearby | 近くに住んでいると言う |  | Ya, tinggal dekat |
+| `mamak.partners.staff.topics.chat.beats.from.replies.near.note` | The joke answers the question without giving an address. You stay friendly and keep your privacy. | 冗談で答えれば、住所を言わずにすみます。親しさを保ちながら、プライバシーも守れます。 | If you answer with a joke you do not have to say your address. You keep friendliness and protect privacy too. | Gurauan ini menjawab tanpa memberi alamat. Anda tetap mesra dan menjaga privasi. |
+| `mamak.partners.staff.topics.chat.beats.from.replies.near.react[1]` | Ha! Then you must come more often. | はは！じゃあもっと来てもらわないと。 |  | Ha! Kalau begitu, kenalah datang selalu. |
+| `mamak.partners.staff.topics.chat.beats.from.replies.near.set.near` | yes | はい |  | ya |
+| `mamak.partners.staff.topics.chat.beats.from.replies.work.cue` | Say you work nearby | 近くで働いていると言う |  | Kata bekerja dekat |
+| `mamak.partners.staff.topics.chat.beats.from.replies.work.react[1]` | Office people always hungry. I know. | 会社の人はいつもお腹をすかせてますよね。わかります。 |  | Orang pejabat memang selalu lapar. Saya tahu. |
+| `mamak.partners.staff.topics.chat.asks.shift.cue` | Ask what time they finish | 何時に終わるか聞く |  | Tanya pukul berapa habis kerja |
+| `mamak.partners.staff.topics.chat.asks.shift.note` | "Long night ahead?" is three words and full of sympathy. It invites a story instead of a fact. | 「Long night ahead?」は3語で、思いやりが伝わります。事実だけでなく、話を引き出します。 | "Long night ahead?" is three words and conveys sympathy. It draws out a story, not only a fact. | "Long night ahead?" tiga patah perkataan tetapi penuh simpati. Ia mengundang cerita, bukan sekadar fakta. |
+| `mamak.partners.staff.topics.chat.asks.shift.answer[1]` | Six in the morning, boss. Then I sleep until lunch. | 朝の6時ですよ。それから昼まで寝ます。 |  | Pukul enam pagi, bos. Lepas itu tidur sampai tengah hari. |
+| `mamak.partners.staff.topics.chat.asks.years.cue` | Ask how long they have worked here | どのくらい働いているか聞く |  | Tanya sudah berapa lama bekerja |
+| `mamak.partners.staff.topics.chat.asks.years.note` | A guess ("You must know everyone") invites more than a question does. The other person can agree, correct you or tell a story. | 質問より「きっと〜でしょうね」という推測のほうが、話を引き出せます。相手は同意も訂正も、思い出話もできます。 | A guess draws out more talk than a question. The other person can agree, correct or tell a memory. | Tekaan ("You must know everyone") mengundang lebih daripada soalan. Orang itu boleh setuju, membetulkan atau bercerita. |
+| `mamak.partners.staff.topics.chat.asks.years.answer[1]` | Eight years. I know who is coming from the sound of the motorbike. | 8年です。バイクの音で、誰が来たかわかりますよ。 |  | Lapan tahun. Bunyi motosikal pun saya tahu siapa datang. |
+| `mamak.partners.staff.topics.chat.back` | Ya, what were we saying? | ええと、何の話でしたっけ？ |  | Ya, kita cakap apa tadi? |
+| `mamak.partners.staff.topics.bill.label` | Paying | 会計 |  | Bayar |
+| `mamak.partners.staff.topics.bill.open.bill.cue` | Ask for the bill | お会計を頼む |  | Minta bil |
+| `mamak.partners.staff.topics.bill.open.bill.note` | "Whenever you have a second" says you noticed they are busy. In a rush, the short "Bill, please" with a smile is just as good. | 「Whenever you have a second」は、忙しいのに気づいていると伝えます。混雑時は、笑顔の「Bill, please」でも十分です。 | "Whenever you have a second" conveys that you notice they are busy. When crowded, "Bill, please" with a smile is also enough. | "Whenever you have a second" menunjukkan anda sedar mereka sibuk. Waktu sibuk, "Bill, please" dengan senyuman pun memadai. |
+| `mamak.partners.staff.topics.bill.open.bill.react[1]` | OK, I count first. | はい、まず計算しますね。 |  | Okey, saya kira dulu. |
+| `mamak.partners.staff.topics.bill.beats.total.say[1]` | Total nine ringgit. Cash or QR? | 合計9リンギットです。現金？QR？ |  | Semua sembilan ringgit. Tunai atau QR? |
+| `mamak.partners.staff.topics.bill.beats.total.again` | So, cash or QR, boss? | それで、現金？QR？ |  | Jadi, tunai atau QR, bos? |
+| `mamak.partners.staff.topics.bill.beats.total.replies.qr.cue` | Pay by QR | QRで払う |  | Bayar dengan QR |
+| `mamak.partners.staff.topics.bill.beats.total.replies.qr.react[1]` | Scan at the counter, boss. Show me after. | カウンターでスキャンして、あとで見せてください。 |  | Imbas di kaunter, bos. Lepas itu tunjuk saya. |
+| `mamak.partners.staff.topics.bill.beats.total.replies.cash.cue` | Pay cash and give a little extra | 現金で払い、お釣りはいいと言う |  | Bayar tunai, baki simpan |
+| `mamak.partners.staff.topics.bill.beats.total.replies.cash.react[1]` | Thank you, boss! See you. | ありがとうございます！またどうぞ。 |  | Terima kasih, bos! Jumpa lagi. |
+| `mamak.partners.staff.topics.bill.beats.total.replies.check.cue` | Ask what the nine ringgit is for | 9リンギットの内訳を聞く |  | Tanya butiran sembilan ringgit |
+| `mamak.partners.staff.topics.bill.beats.total.replies.check.note` | "I made it seven" means "by my count, seven". It leaves room for either of you to be mistaken. | 「I made it seven」は「私の計算では7」という意味。どちらが間違っていてもいい余地を残します。 | "I made it seven" means "by my calculation, 7". It leaves room for either to be wrong. | "I made it seven" bermaksud "menurut kiraan saya, tujuh". Ia memberi ruang bahawa sesiapa pun mungkin silap. |
+| `mamak.partners.staff.topics.bill.beats.total.replies.check.react[1]` | Wait... sorry, sorry! That is the next table. Yours is seven. | ええと…すみません！隣のテーブルのでした。7リンギットです。 |  | Sekejap... sori, sori! Itu meja sebelah. Bos punya tujuh. |
+| `mamak.partners.staff.floor[1]` | OK boss, I'm here. Anything, call me. | 何かあったら呼んでくださいね。 |  | Okey bos, saya di sini. Apa-apa, panggil saja. |
+| `mamak.partners.staff.floor[2]` | Anything else, boss? | ほかに何か？ |  | Ada apa-apa lagi, bos? |
+| `mamak.partners.staff.lost[1]` | Sorry boss, what? Very noisy here. | すみません、何ですって？うるさくて。 |  | Sori bos, apa? Bising sini. |
+| `mamak.partners.staff.lost[2]` | Ah? One more time, boss. | え？もう一回お願いします。 |  | Ha? Sekali lagi, bos. |
+| `mamak.partners.staff.moveOn[1]` | OK, OK, never mind. I come back. | ああ、大丈夫です。また来ますね。 |  | Okey, okey, tak apa. Nanti saya datang balik. |
+| `mamak.partners.staff.wait[1]` | Slowly, boss. No rush. | ゆっくりどうぞ。 |  | Perlahan-lahan, bos. Tak payah gopoh. |
+| `mamak.partners.staff.dropped` | Eh boss, just now I asked you. | あ、さっき聞いた件ですけど。 |  | Eh bos, tadi saya tanya. |
+| `mamak.partners.staff.wrap` | OK boss, I go to that table first, ya? | じゃあ、あっちのテーブルに行きますね。 |  | Okey bos, saya pergi meja sana dulu, ya? |
+| `mamak.partners.staff.hold` | Wait, boss, before you go. | あ、帰る前に。 |  | Sekejap bos, sebelum balik. |
+| `mamak.partners.staff.goodbye.thanks.cue` | Say thank you and leave | お礼を言って帰る |  | Ucap terima kasih dan beredar |
+| `mamak.partners.staff.goodbye.thanks.note` | "That hit the spot" means it was just what you needed. Praise first, then goodbye, and the talk ends warmly. | 「That hit the spot」は「まさに欲しかったもの」という意味。ほめてから別れると、温かく終われます。 | "That hit the spot" means it was exactly what you wanted. If you praise and then part, it ends warmly. | "That hit the spot" bermaksud tepat seperti yang diperlukan. Puji dahulu, kemudian ucap selamat, perbualan berakhir mesra. |
+| `mamak.partners.staff.goodbye.thanks.react[1]` | Thank you, boss! Come again. | ありがとうございました！またどうぞ。 |  | Terima kasih, bos! Datang lagi. |
+| `mamak.partners.staff.goodbye.later.cue` | Say you will come again | また来ると言う |  | Kata akan datang lagi |
+| `mamak.partners.staff.goodbye.later.react[1]` | I keep your table, boss! | 席、取っておきますよ！ |  | Saya simpan meja bos! |
+| `mamak.partners.stranger.role` | A stranger | 知らない人 |  | Orang yang tidak dikenali |
+| `mamak.partners.stranger.about` | Sharing a table because the shop is full. Friendly, curious about foreigners, and happy with either a chat or a quiet meal. | 店が満席なので相席しています。気さくで、外国人に興味があり、おしゃべりでも静かな食事でもかまわない人です。 | Sharing a table because the shop is full. Friendly, interested in foreigners, and fine with chatting or a quiet meal. | Berkongsi meja kerana kedai penuh. Mesra, ingin tahu tentang orang asing, dan tidak kisah sama ada berbual atau makan dengan senyap. |
+| `mamak.partners.stranger.style` | Start with what you both can see: the food, the crowd, the rain. Keep questions light, and leave the other person an easy way out. | 料理、混雑、雨など、二人に見えているものから始めましょう。質問は軽くし、相手が話を終えやすいようにします。 | Start from things both can see such as food, crowd, rain. Keep questions light and make it easy for the other person to end the talk. | Mulakan dengan apa yang anda berdua nampak: makanan, orang ramai, hujan. Soalan biar ringan, dan beri orang itu jalan mudah untuk berhenti. |
+| `mamak.partners.stranger.situations.full.label` | The shop is full | 満席 |  | Kedai penuh |
+| `mamak.partners.stranger.situations.full.scene` | Every table is taken. There is one empty chair, across from someone who is eating nasi lemak alone. | どのテーブルも埋まっています。空いているのは、一人でナシレマを食べている人の向かいの席だけです。 |  | Semua meja penuh. Ada satu kerusi kosong, di depan seseorang yang makan nasi lemak seorang diri. |
+| `mamak.partners.stranger.situations.full.hello` | Are you looking for a seat? You can sit here. | 席を探してますか？ここ、どうぞ。 |  | Cari tempat duduk? Boleh duduk sini. |
+| `mamak.partners.stranger.situations.rain.label` | Waiting out the rain | 雨宿り |  | Menunggu hujan berhenti |
+| `mamak.partners.stranger.situations.rain.scene` | You are both stuck at the same table, watching the rain. Both of you have finished eating. | 同じテーブルで足止めされ、二人で雨を眺めています。食事はもう終わりました。 |  | Anda berdua terperangkap di meja yang sama, memandang hujan. Kedua-duanya sudah habis makan. |
+| `mamak.partners.stranger.situations.rain.hello` | Looks like we're going to be here a while. | しばらくここにいることになりそうですね。 |  | Nampaknya kita akan lama di sini. |
+| `mamak.partners.stranger.greet.seat.cue` | Ask if the seat is free | 席が空いているか聞く |  | Tanya sama ada kerusi kosong |
+| `mamak.partners.stranger.greet.seat.note` | "It's packed today" gives the reason and starts a chat at the same time. A stranger can answer it or just nod. | 「It's packed today」は理由であり、会話のきっかけでもあります。相手は返事をしても、うなずくだけでもかまいません。 | "It's packed today" is a reason and also a conversation starter. The other person may reply or just nod. | "It's packed today" memberi sebab dan memulakan perbualan serentak. Orang itu boleh menjawab atau sekadar mengangguk. |
+| `mamak.partners.stranger.greet.seat.react[1]` | No, no, please, sit. | いえいえ、どうぞ。 |  | Tak, tak, silakan duduk. |
+| `mamak.partners.stranger.greet.nod.cue` | Say hello and comment on the crowd | あいさつして混雑に触れる |  | Sapa dan sebut tentang orang ramai |
+| `mamak.partners.stranger.greet.nod.react[1]` | Always. The food is worth it, though. | いつもですよ。でも、並ぶ価値のある味です。 |  | Selalu. Tapi makanannya memang berbaloi. |
+| `mamak.partners.stranger.topics.seat.label` | Sharing the table | 相席 |  | Berkongsi meja |
+| `mamak.partners.stranger.topics.seat.beats.ok.say[1]` | Just move my bag if it's in your way. | かばん、邪魔だったらどけてくださいね。 |  | Alihkan saja beg saya kalau menghalang. |
+| `mamak.partners.stranger.topics.seat.beats.ok.replies.thanks.cue` | Say thank you, it is fine | ありがとう、大丈夫と言う |  | Terima kasih, tidak mengapa |
+| `mamak.partners.stranger.topics.seat.beats.ok.replies.thanks.react[1]` | No problem. Nobody should eat standing up. | いえいえ。立って食べるわけにいきませんから。 |  | Sama-sama. Tak patut orang makan berdiri. |
+| `mamak.partners.stranger.topics.seat.beats.ok.replies.sure.cue` | Check that you are not disturbing them | 邪魔でないか確かめる |  | Pastikan anda tidak mengganggu |
+| `mamak.partners.stranger.topics.seat.beats.ok.replies.sure.note` | This gives the other person a real chance to say "Actually, I'm waiting for someone" without feeling rude. | 相手が「実は人を待っていて」と、気まずくならずに言える余地を作ります。 | It makes room for the other person to say "actually I'm waiting for someone" without awkwardness. | Ini memberi orang itu peluang berkata "Sebenarnya saya tunggu orang" tanpa rasa biadab. |
+| `mamak.partners.stranger.topics.seat.beats.ok.replies.sure.react[1]` | Not at all. I eat alone every day. Company is nice. | 全然。毎日一人で食べてるので、誰かいるとうれしいです。 |  | Langsung tidak. Saya makan seorang setiap hari. Seronok ada teman. |
+| `mamak.partners.stranger.topics.seat.beats.ok.replies.sure.set.alone` | yes | はい |  | ya |
+| `mamak.partners.stranger.topics.food.label` | Their food | 相手の料理 |  | Makanan mereka |
+| `mamak.partners.stranger.topics.food.open.smell.cue` | Say their food looks good | おいしそうだと言う |  | Kata makanan mereka nampak sedap |
+| `mamak.partners.stranger.topics.food.open.smell.note` | Food on the table is the safest opener there is. "Trying not to stare" admits you were looking, and makes it charming. | テーブルの料理は一番安全な話題です。「Trying not to stare」は見ていたことを認めつつ、感じよくします。 | The food on the table is the safest topic. "Trying not to stare" admits you were looking and makes it pleasant. | Makanan di meja ialah pembuka paling selamat. "Trying not to stare" mengaku anda memandang, dengan cara yang menawan. |
+| `mamak.partners.stranger.topics.food.open.smell.react[1]` | This? Nasi lemak with squid. The best thing here. | これ？イカのナシレマです。ここで一番おいしいですよ。 |  | Ini? Nasi lemak sotong. Paling sedap di sini. |
+| `mamak.partners.stranger.topics.food.beats.tried.say[1]` | Have you tried the sambal here? Be careful, it bites. | ここのサンバル、食べたことあります？気をつけて、かみつかれますよ。 |  | Pernah cuba sambal di sini? Hati-hati, menggigit. |
+| `mamak.partners.stranger.topics.food.beats.tried.again` | So, the sambal: brave or not? | それで、サンバルに挑戦しますか？ |  | Jadi, sambal itu: berani tak? |
+| `mamak.partners.stranger.topics.food.beats.tried.replies.yes.cue` | Say yes, and it was too hot for you | 食べたけど辛すぎたと言う |  | Ya, tetapi terlalu pedas |
+| `mamak.partners.stranger.topics.food.beats.tried.replies.yes.note` | "I could hear colours" is a wild exaggeration, and strangers laugh at it easily because you are the joke, not them. | 「I could hear colours（色が聞こえた）」は大げさな冗談。笑われるのは自分なので、初対面でも気軽に笑ってもらえます。 | "I could hear colours" is an exaggerated joke. Because you are the one laughed at, even people you first meet laugh easily. | "I could hear colours" melebih-lebih, dan orang mudah ketawa kerana andalah bahan jenaka, bukan mereka. |
+| `mamak.partners.stranger.topics.food.beats.tried.replies.yes.react[1]` | Ha ha! That's how you know it's good. | ははは！それがおいしい証拠です。 |  | Ha ha! Itulah tandanya sedap. |
+| `mamak.partners.stranger.topics.food.beats.tried.replies.yes.set.spice` | sambal | サンバル |  | sambal |
+| `mamak.partners.stranger.topics.food.beats.tried.replies.no.cue` | Say no, and ask how hot it is | まだだと言って、辛さを聞く |  | Belum, dan tanya kepedasannya |
+| `mamak.partners.stranger.topics.food.beats.tried.replies.no.react[1]` | For me, two. For you... maybe seven. | 私には2ですけど、あなたには…7かな。 |  | Untuk saya, dua. Untuk awak... mungkin tujuh. |
+| `mamak.partners.stranger.topics.food.beats.tried.replies.no.set.spice` | sambal | サンバル |  | sambal |
+| `mamak.partners.stranger.topics.food.beats.tried.replies.cannot.cue` | Say you cannot eat spicy food | 辛いものは苦手だと言う |  | Kata tidak tahan pedas |
+| `mamak.partners.stranger.topics.food.beats.tried.replies.cannot.react[1]` | Then the roti here is safe. Very safe. | それならここのロティは安全ですよ。とても安全。 |  | Kalau begitu roti di sini selamat. Sangat selamat. |
+| `mamak.partners.stranger.topics.food.asks.best.cue` | Ask what they usually order | いつも何を頼むか聞く |  | Tanya apa yang biasa dipesan |
+| `mamak.partners.stranger.topics.food.asks.best.note` | "You look like a regular" is a small, safe compliment. It explains why you are asking this person. | 「You look like a regular」は小さくて安全なほめ言葉。なぜこの人に聞くのか、理由にもなります。 | "You look like a regular" is a small safe compliment. It also becomes the reason for asking this person. | "You look like a regular" ialah pujian kecil yang selamat. Ia menerangkan mengapa anda bertanya kepada orang ini. |
+| `mamak.partners.stranger.topics.food.asks.best.answer[1]` | Nasi lemak before ten, roti after ten. That's my rule. | 10時前はナシレマ、10時以降はロティ。それが私のルールです。 |  | Nasi lemak sebelum pukul sepuluh, roti selepas sepuluh. Itu peraturan saya. |
+| `mamak.partners.stranger.topics.food.later.brave.say[1]` | So, did you try the {spice}? | それで、{spice}、試しました？ |  | Jadi, sudah cuba {spice}? |
+| `mamak.partners.stranger.topics.food.later.brave.replies.did.cue` | Say you tried a little | 少し試したと言う |  | Kata sudah cuba sedikit |
+| `mamak.partners.stranger.topics.food.later.brave.replies.did.react[1]` | Ha ha! You survived. Now you're local. | ははは！生き延びましたね。もう地元の人ですよ。 |  | Ha ha! Awak selamat. Sekarang awak orang tempatan. |
+| `mamak.partners.stranger.topics.food.later.brave.replies.not.cue` | Say you were not brave enough | 勇気がなかったと言う |  | Kata tidak cukup berani |
+| `mamak.partners.stranger.topics.food.later.brave.replies.not.note` | "It looked back" is dry humour: a flat voice, a silly picture. Say it with a serious face. | 「It looked back」は真顔で言うタイプのユーモア。平らな声で、ばかばかしい絵を見せます。 | "It looked back" is the kind of humour said with a straight face. Show a silly picture in a flat voice. | "It looked back" ialah jenaka bersahaja: suara mendatar, gambaran yang lucu. Sebut dengan muka serius. |
+| `mamak.partners.stranger.topics.food.later.brave.replies.not.react[1]` | Next time. The sambal will wait for you. | 次回ですね。サンバルは待ってますよ。 |  | Lain kali. Sambal itu akan tunggu. |
+| `mamak.partners.stranger.topics.food.back` | Ah yes, the food. Most important topic. | ああ、食べ物の話ね。一番大事な話題です。 |  | Ah ya, makanan. Topik paling penting. |
+| `mamak.partners.stranger.topics.you.label` | Where you are from | 出身 |  | Asal anda |
+| `mamak.partners.stranger.topics.you.beats.from.say[1]` | Are you visiting, or do you live here? | ご旅行ですか、それともお住まい？ |  | Melancong, atau tinggal di sini? |
+| `mamak.partners.stranger.topics.you.beats.from.again` | So, do you live around here? | それで、この辺にお住まいですか？ |  | Jadi, awak tinggal sekitar sini? |
+| `mamak.partners.stranger.topics.you.beats.from.replies.live.cue` | Say you live and work here | 住んで働いていると言う |  | Kata tinggal dan bekerja di sini |
+| `mamak.partners.stranger.topics.you.beats.from.replies.live.note` | A small honest detail (lost in the car park) gives the other person something to answer. Facts alone stop the talk. | 小さな正直な話（駐車場で迷う）があると、相手は返しやすくなります。事実だけでは会話が止まります。 | With a small honest story it is easy for the other person to respond. With facts only the talk stops. | Butiran kecil yang jujur (sesat di tempat letak kereta) memberi orang itu sesuatu untuk dijawab. Fakta semata-mata mematikan perbualan. |
+| `mamak.partners.stranger.topics.you.beats.from.replies.live.react[1]` | Japan! I went to Hokkaido once. I thought I would die of cold. | 日本！北海道に行ったことあります。寒くて死ぬかと思いました。 |  | Jepun! Saya pernah ke Hokkaido. Ingatkan mati kesejukan. |
+| `mamak.partners.stranger.topics.you.beats.from.replies.live.set.home` | Japan | 日本 |  | Jepun |
+| `mamak.partners.stranger.topics.you.beats.from.replies.guess.cue` | Let them guess | 当ててもらう |  | Biar mereka teka |
+| `mamak.partners.stranger.topics.you.beats.from.replies.guess.react[1]` | Hmm... the way you thanked the waiter? Japan. | うーん…店員さんへのお礼の言い方からして、日本？ |  | Hmm... cara awak ucap terima kasih tadi? Jepun. |
+| `mamak.partners.stranger.topics.you.beats.from.replies.guess.set.home` | Japan | 日本 |  | Jepun |
+| `mamak.partners.stranger.topics.you.beats.from.replies.short.cue` | Give a short answer to keep it quiet | 静かに過ごしたいので短く答える |  | Jawab pendek supaya senyap |
+| `mamak.partners.stranger.topics.you.beats.from.replies.short.note` | "Just having a quiet one" politely says you do not feel like talking. It is about your mood, not about them. | 「Just having a quiet one」は「今日は静かに過ごしたい」とていねいに伝えます。相手ではなく、自分の気分の話です。 | "Just having a quiet one" politely says "I want to spend today quietly". It is about your mood, not the other person. | "Just having a quiet one" menyatakan dengan sopan bahawa anda tidak mahu berbual. Ia tentang mood anda, bukan tentang mereka. |
+| `mamak.partners.stranger.topics.you.beats.from.replies.short.react[1]` | Ah, nice. I'll let you eat. | ああ、いいですね。ごゆっくりどうぞ。 |  | Ah, baguslah. Saya biar awak makan. |
+| `mamak.partners.stranger.topics.you.beats.trip.say[1]` | If I go back, where should I go? Not Tokyo. Everybody says Tokyo. | また行くなら、どこがいいですか？東京以外で。みんな東京って言うので。 |  | Kalau saya pergi lagi, patut ke mana? Bukan Tokyo. Semua orang kata Tokyo. |
+| `mamak.partners.stranger.topics.you.beats.trip.replies.kyushu.cue` | Suggest Kyushu for food and hot springs | 九州を勧める |  | Cadangkan Kyushu |
+| `mamak.partners.stranger.topics.you.beats.trip.replies.kyushu.react[1]` | Hot springs, no clothes? I need to train my courage first. | 温泉って裸で？まず勇気を鍛えないと。 |  | Kolam air panas, tanpa baju? Saya kena latih keberanian dulu. |
+| `mamak.partners.stranger.topics.you.beats.trip.replies.kyushu.set.place` | Kyushu | 九州 |  | Kyushu |
+| `mamak.partners.stranger.topics.you.beats.trip.replies.home.cue` | Suggest your home town | 自分の地元を勧める |  | Cadangkan pekan anda |
+| `mamak.partners.stranger.topics.you.beats.trip.replies.home.note` | "I'm biased, but..." admits your opinion is personal. It makes strong advice sound modest. | 「I'm biased, but...」は個人的な意見だと先に認める言い方。強いおすすめも控えめに聞こえます。 | "I'm biased, but..." first admits it is a personal opinion. Even a strong recommendation sounds modest. | "I'm biased, but..." mengaku pendapat anda peribadi. Nasihat yang kuat pun kedengaran merendah diri. |
+| `mamak.partners.stranger.topics.you.beats.trip.replies.home.react[1]` | A place nobody goes! Now I want to go. | 誰も行かない場所！行きたくなりました。 |  | Tempat yang tiada orang pergi! Sekarang saya nak pergi. |
+| `mamak.partners.stranger.topics.you.beats.trip.replies.home.set.place` | your home town | あなたの地元 |  | pekan awak |
+| `mamak.partners.stranger.topics.you.beats.trip.replies.season.cue` | Say it depends on the season | 季節によると言う |  | Kata bergantung pada musim |
+| `mamak.partners.stranger.topics.you.beats.trip.replies.season.react[1]` | No snow! Spring. Definitely spring. | 雪はもういい！春です。絶対に春。 |  | Tak nak salji! Musim bunga. Mesti musim bunga. |
+| `mamak.partners.stranger.topics.you.beats.trip2.say[1]` | Spring, no snow. So where? | 春で、雪なし。じゃあどこ？ |  | Musim bunga, tiada salji. Jadi di mana? |
+| `mamak.partners.stranger.topics.you.beats.trip2.replies.kyoto.cue` | Suggest somewhere with cherry blossoms | 桜の名所を勧める |  | Cadangkan tempat bunga sakura |
+| `mamak.partners.stranger.topics.you.beats.trip2.replies.kyoto.react[1]` | Before seven! On holiday! OK, for flowers, I try. | 7時前！休暇なのに！でも花のためなら、頑張ります。 |  | Sebelum tujuh! Waktu cuti! Okey, demi bunga, saya cuba. |
+| `mamak.partners.stranger.topics.you.beats.trip2.replies.kyoto.set.place` | Kyoto | 京都 |  | Kyoto |
+| `mamak.partners.stranger.topics.you.beats.trip2.replies.north.cue` | Suggest going north a little later | 少し遅めに北へ行くことを勧める |  | Cadangkan ke utara lewat sedikit |
+| `mamak.partners.stranger.topics.you.beats.trip2.replies.north.react[1]` | Fewer people. You understand me. | 人が少ない。わかってますね。 |  | Kurang orang. Awak memang faham saya. |
+| `mamak.partners.stranger.topics.you.beats.trip2.replies.north.set.place` | Tohoku | 東北 |  | Tohoku |
+| `mamak.partners.stranger.topics.you.asks.them.cue` | Ask if they are from here | 地元の人か聞く |  | Tanya sama ada mereka orang sini |
+| `mamak.partners.stranger.topics.you.asks.them.note` | Giving the same question back keeps the talk balanced. "And you?" is enough. | 同じ質問を返すと、会話のバランスが取れます。「And you?」だけで十分です。 | Returning the same question balances the conversation. "And you?" alone is enough. | Memulangkan soalan yang sama mengimbangkan perbualan. "And you?" sudah cukup. |
+| `mamak.partners.stranger.topics.you.asks.them.answer[1]` | Kota Bharu, in the east. I came for university and forgot to go home. | 東のコタバルです。大学で来て、帰るのを忘れました。 |  | Kota Bharu, di timur. Datang untuk universiti, terlupa balik. |
+| `mamak.partners.stranger.topics.you.asks.hokkaido.cue` | Ask about their Hokkaido trip | 北海道旅行のことを聞く |  | Tanya tentang perjalanan ke Hokkaido |
+| `mamak.partners.stranger.topics.you.asks.hokkaido.answer[1]` | I ate crab for five days. My wallet is still crying. | 5日間カニを食べました。財布はまだ泣いています。 |  | Saya makan ketam lima hari. Dompet saya masih menangis. |
+| `mamak.partners.stranger.topics.you.later.note.say[1]` | Sorry, what was that place again? {place}? I want to write it down. | すみません、さっきの場所、{place}でしたっけ？メモしたくて。 |  | Maaf, apa nama tempat tadi? {place}? Saya nak catat. |
+| `mamak.partners.stranger.topics.you.later.note.replies.yes.cue` | Say yes and add one tip | そうだと言って、一言加える |  | Ya, dan beri satu petua |
+| `mamak.partners.stranger.topics.you.later.note.replies.yes.react[1]` | Go hungry. My favourite kind of travel advice. | お腹を空かせて行け、か。一番好きな旅のアドバイスです。 |  | Pergi dengan perut kosong. Nasihat perjalanan kegemaran saya. |
+| `mamak.partners.stranger.topics.you.later.note.replies.spell.cue` | Offer to write it down | 書いてあげると言う |  | Tawar untuk menulisnya |
+| `mamak.partners.stranger.topics.you.later.note.replies.spell.react[1]` | Thank you! I'll keep this. | ありがとうございます！取っておきます。 |  | Terima kasih! Saya simpan ini. |
+| `mamak.partners.stranger.topics.you.back` | You were telling me about Japan. | 日本の話の途中でしたね。 |  | Tadi awak cerita tentang Jepun. |
+| `mamak.partners.stranger.topics.private.label` | A question that is too personal | 立ち入った質問 |  | Soalan yang terlalu peribadi |
+| `mamak.partners.stranger.topics.private.beats.salary.say[1]` | Working for a Japanese company must pay well. How much do you get? | 日系企業なら給料いいでしょう。いくらもらってるんですか？ |  | Kerja syarikat Jepun mesti gaji besar. Dapat berapa? |
+| `mamak.partners.stranger.topics.private.beats.salary.again` | Sorry, I asked about your salary. My mother says I ask too much. | すみません、給料なんて聞いて。聞きすぎだって母にも言われます。 |  | Maaf, saya tanya pasal gaji. Mak saya kata saya terlalu banyak tanya. |
+| `mamak.partners.stranger.topics.private.beats.salary.replies.dodge.cue` | Avoid the question with a smile | 笑ってかわす |  | Elak soalan dengan senyuman |
+| `mamak.partners.stranger.topics.private.beats.salary.replies.dodge.note` | You do not have to answer. A light joke closes the topic and nobody feels scolded. Money questions are often just small talk here. | 答える必要はありません。軽い冗談で話題は終わり、誰も叱られた気になりません。ここではお金の質問はただの世間話のことも多いです。 | You need not answer. A light joke ends the topic and no one feels told off. Here money questions are often just small talk. | Anda tidak perlu menjawab. Gurauan ringan menutup topik tanpa menyinggung. Soalan wang di sini selalunya sekadar berbual kosong. |
+| `mamak.partners.stranger.topics.private.beats.salary.replies.dodge.react[1]` | Ha ha! Same as me. | ははは！私と同じだ。 |  | Ha ha! Sama macam saya. |
+| `mamak.partners.stranger.topics.private.beats.salary.replies.turn.cue` | Move to a safer topic | 話題をそらす |  | Alih ke topik lebih selamat |
+| `mamak.partners.stranger.topics.private.beats.salary.replies.turn.note` | "I can't complain" answers without a number, and the question back moves the light onto the other person. | 「I can't complain（まあまあです）」は金額を言わずに答える表現。質問を返せば、話の中心が相手に移ります。 | "I can't complain" is an expression answering without giving the amount. Returning a question moves the focus to the other person. | "I can't complain" menjawab tanpa angka, dan soalan balas mengalihkan tumpuan kepada orang itu. |
+| `mamak.partners.stranger.topics.private.beats.salary.replies.turn.react[1]` | Me, I repair lifts. Up and down every day. | 私ですか、エレベーターの修理です。毎日上がったり下がったり。 |  | Saya baiki lif. Setiap hari naik turun. |
+| `mamak.partners.stranger.topics.private.beats.salary.replies.turn.set.job` | lifts | エレベーター |  | lif |
+| `mamak.partners.stranger.topics.private.beats.salary.replies.cold.cue` | Say it is private | 個人的なことだと言う |  | Kata itu peribadi |
+| `mamak.partners.stranger.topics.private.beats.salary.replies.cold.react[1]` | Oh. Sorry, sorry. | あ。すみません。 |  | Oh. Maaf, maaf. |
+| `mamak.partners.stranger.topics.private.beats.salary.replies.cold.off` | You have every right to say this, but it ends the friendly mood. Keep it for someone who asks twice. | そう言う権利はありますが、なごやかな空気は終わります。しつこく聞かれたときに取っておきましょう。 | You have the right to say so, but the friendly mood ends. Save it for when you are asked persistently. | Anda berhak berkata begitu, tetapi suasana mesra akan tamat. Simpan untuk orang yang bertanya dua kali. |
+| `mamak.partners.stranger.topics.private.asks.job.cue` | Ask what they do | 仕事を聞く |  | Tanya pekerjaan mereka |
+| `mamak.partners.stranger.topics.private.asks.job.note` | "What keeps you busy?" lets people talk about work, children or badminton, whatever matters to them. | 「What keeps you busy?」なら、仕事でも子どもでもバドミントンでも、相手が大事にしていることを話せます。 | With "What keeps you busy?" they can talk about work, children or badminton, whatever they value. | "What keeps you busy?" membolehkan orang bercakap tentang kerja, anak atau badminton, apa sahaja yang penting bagi mereka. |
+| `mamak.partners.stranger.topics.private.asks.job.answer[1]` | I repair lifts. If you're ever stuck, call me. | エレベーターの修理です。閉じ込められたら電話してください。 |  | Saya baiki lif. Kalau tersangkut, telefon saya. |
+| `mamak.partners.stranger.topics.rain.label` | The weather | 天気 |  | Cuaca |
+| `mamak.partners.stranger.topics.rain.open.rain.cue` | Comment on the rain | 雨の話をする |  | Sebut tentang hujan |
+| `mamak.partners.stranger.topics.rain.open.rain.react[1]` | Every day at five. Like it has a job. | 毎日5時ですよ。仕事みたいに。 |  | Setiap hari pukul lima. Macam ada kerja. |
+| `mamak.partners.stranger.topics.rain.beats.home.say[1]` | I left my laundry outside. All of it. | 洗濯物、外に干したままなんです。全部。 |  | Saya tinggalkan kain di ampaian. Semuanya. |
+| `mamak.partners.stranger.topics.rain.beats.home.replies.sorry.cue` | Show sympathy | 同情する |  | Tunjuk simpati |
+| `mamak.partners.stranger.topics.rain.beats.home.replies.sorry.note` | Small troubles between strangers want a light touch. A joke that looks on the bright side fits better than deep sympathy. | 知らない人の小さな災難には、軽い受け答えが合います。深い同情より、明るい面を見る冗談のほうが自然です。 | For a stranger's small trouble, a light response fits. A joke that looks at the bright side is more natural than deep sympathy. | Masalah kecil antara orang yang tidak dikenali memerlukan sentuhan ringan. Gurauan yang positif lebih sesuai daripada simpati mendalam. |
+| `mamak.partners.stranger.topics.rain.beats.home.replies.sorry.react[1]` | Ha! Yes, nature's washing machine. | はは！そう、天然の洗濯機です。 |  | Ha! Ya, mesin basuh alam semula jadi. |
+| `mamak.partners.stranger.topics.rain.beats.home.replies.same.cue` | Say the same thing happened to you | 自分も同じだと言う |  | Kata anda pun sama |
+| `mamak.partners.stranger.topics.rain.beats.home.replies.same.react[1]` | Oh, you win. You definitely win. | ああ、負けました。完全に負けです。 |  | Oh, awak menang. Memang awak menang. |
+| `mamak.partners.stranger.topics.rain.beats.wait.say[1]` | What do you think, ten more minutes? Or do we run? | あと10分くらいかな？それとも走ります？ |  | Agaknya sepuluh minit lagi? Atau kita lari? |
+| `mamak.partners.stranger.topics.rain.beats.wait.replies.stay.cue` | Say you will wait | 待つと言う |  | Kata akan tunggu |
+| `mamak.partners.stranger.topics.rain.beats.wait.replies.stay.react[1]` | Sensible. I'll join you. | 賢明ですね。付き合います。 |  | Bijak. Saya pun sama. |
+| `mamak.partners.stranger.topics.rain.beats.wait.replies.share.cue` | Offer to share your umbrella | 傘に入らないか誘う |  | Tawar kongsi payung |
+| `mamak.partners.stranger.topics.rain.beats.wait.replies.share.note` | The "if you're going..." makes the offer easy to refuse. A good offer to a stranger never traps them. | 「if you're going...」があるので断りやすくなります。知らない人への親切は、相手を困らせない形で。 | With "if you're going..." it becomes easy to decline. Kindness to a stranger should be in a form that does not trouble them. | "if you're going..." memudahkan orang menolak. Tawaran yang baik kepada orang asing tidak memerangkap mereka. |
+| `mamak.partners.stranger.topics.rain.beats.wait.replies.share.react[1]` | Really? That's very kind. I'm at the end there. | 本当ですか？ご親切に。あの端に停めてます。 |  | Betul? Baiknya. Kereta saya di hujung sana. |
+| `mamak.partners.stranger.topics.rain.beats.wait.replies.share.set.umbrella` | your umbrella | あなたの傘 |  | payung awak |
+| `mamak.partners.stranger.topics.rain.back` | Still raining, by the way. | まだ降ってますね。 |  | Masih hujan, nampaknya. |
+| `mamak.partners.stranger.topics.favour.label` | A small favour | ちょっとしたお願い |  | Permintaan kecil |
+| `mamak.partners.stranger.topics.favour.open.bag.cue` | Ask them to watch your bag | かばんを見ていてもらう |  | Minta tolong jaga beg |
+| `mamak.partners.stranger.topics.favour.open.bag.note` | The time limit ("two minutes") matters more than the politeness. People say yes when they know how long. | ていねいさより「2分」という時間が大事です。どのくらいかわかれば、人は引き受けやすくなります。 | The time "two minutes" matters more than politeness. People accept easily if they know how long. | Had masa ("two minutes") lebih penting daripada kesopanan. Orang bersetuju apabila tahu berapa lama. |
+| `mamak.partners.stranger.topics.favour.open.bag.react[1]` | Of course. I'll guard it with my life. | もちろん。命がけで守りますよ。 |  | Mestilah. Saya jaga dengan nyawa saya. |
+| `mamak.partners.stranger.floor[1]` | *smiles and goes back to eating* | （にっこりして、また食べ始める） |  | *senyum dan sambung makan* |
+| `mamak.partners.stranger.floor[2]` | Mm. Nice evening, though. | うん、いい夜ですね。 |  | Mm. Malam yang elok, kan. |
+| `mamak.partners.stranger.floor[3]` | *looks around at the crowd* | （混んだ店内を見回す） |  | *memandang sekeliling* |
+| `mamak.partners.stranger.lost[1]` | Sorry, I didn't catch that. It's loud here. | すみません、聞き取れませんでした。うるさくて。 |  | Maaf, saya tak dengar. Bising di sini. |
+| `mamak.partners.stranger.lost[2]` | Sorry, say that again? | すみません、もう一度？ |  | Maaf, ulang sekali lagi? |
+| `mamak.partners.stranger.moveOn[1]` | Ah, yes, yes. | ああ、ええ、ええ。 |  | Ah, ya, ya. |
+| `mamak.partners.stranger.wait[1]` | No rush. I'm listening. | ゆっくりどうぞ。聞いてますよ。 |  | Tak perlu gopoh. Saya dengar. |
+| `mamak.partners.stranger.dropped` | By the way, just now... | そういえば、さっきの話ですけど。 |  | Oh ya, tadi... |
+| `mamak.partners.stranger.wrap` | Well, I should get back to work. | さて、仕事に戻らないと。 |  | Baiklah, saya perlu balik bekerja. |
+| `mamak.partners.stranger.goodbye.nice.cue` | Say it was nice to meet them | お会いできてよかったと言う |  | Kata seronok berkenalan |
+| `mamak.partners.stranger.goodbye.nice.note` | Ending on something they told you shows you listened. It is the nicest goodbye a stranger can get. | 相手が話したことに触れて終わると、聞いていたことが伝わります。初対面の人への一番すてきな別れ方です。 | If you end by touching on what they told you, it conveys you were listening. It is the nicest way to part with someone new. | Menamatkan dengan sesuatu yang mereka ceritakan menunjukkan anda mendengar. Inilah ucapan selamat paling manis untuk orang yang baru dikenali. |
+| `mamak.partners.stranger.goodbye.nice.react[1]` | Same to you. Maybe see you here again. | こちらこそ。またここで会うかもしれませんね。 |  | Sama-sama. Mungkin jumpa lagi di sini. |
+| `mamak.partners.stranger.goodbye.go.cue` | Say you have to go | もう行かなければと言う |  | Kata anda perlu pergi |
+| `mamak.partners.stranger.goodbye.go.react[1]` | Take care! Mind the wet floor. | お気をつけて！床が濡れてますよ。 |  | Jaga diri! Hati-hati, lantai basah. |
+| `mamak.partners.colleague.role` | A colleague | 同僚 |  | Rakan sekerja |
+| `mamak.partners.colleague.about` | Works two desks away. You get on well, but you are not close friends yet. Whatever you say at lunch may come back to the office. | 席が二つ隣の同僚です。仲はいいですが、まだ親友ではありません。昼に話したことは、会社に伝わるかもしれません。 | A colleague two desks away. On good terms but not best friends yet. What you say at lunch may reach the office. | Bekerja dua meja dari anda. Hubungan baik, tetapi belum kawan rapat. Apa yang disebut waktu makan mungkin sampai ke pejabat. |
+| `mamak.partners.colleague.style` | Friendly but careful. Agree with feelings, not with gossip, and keep opinions about people one step softer than your real ones. | 親しく、でも慎重に。気持ちには共感しても、うわさには乗らない。人についての意見は、本音より一段やわらかく。 | Friendly but careful. Empathise with feelings but do not join gossip. Opinions about people should be one step softer than your real view. | Mesra tetapi berhati-hati. Setuju dengan perasaan, bukan dengan gosip, dan lembutkan pendapat tentang orang. |
+| `mamak.partners.colleague.situations.lunch.label` | Team lunch | 職場の昼休み |  | Makan tengah hari bersama |
+| `mamak.partners.colleague.situations.lunch.scene` | Just the two of you came today. Mira has ordered already and puts the phone face down on the table. | 今日は二人だけ。ミラはもう注文を済ませ、スマホを伏せてテーブルに置きました。 |  | Hari ini cuma anda berdua. Mira sudah memesan dan meletakkan telefon menghadap ke bawah. |
+| `mamak.partners.colleague.situations.lunch.hello` | Finally, out of that office. | やっとあのオフィスから出られた。 |  | Akhirnya, keluar dari pejabat. |
+| `mamak.partners.colleague.situations.late.label` | After a long day | 残業のあと |  | Selepas hari yang panjang |
+| `mamak.partners.colleague.situations.late.scene` | It is 9 pm. The report is finally sent. Mira suggested teh tarik before going home. | 夜9時。やっと報告書を送りました。帰る前にテタレでも、とミラが誘ってくれました。 |  | Pukul 9 malam. Laporan akhirnya dihantar. Mira mengajak minum teh tarik sebelum balik. |
+| `mamak.partners.colleague.situations.late.hello` | We did it. I can't believe we did it. | 終わった。信じられない、終わったね。 |  | Kita berjaya. Tak percaya kita berjaya. |
+| `mamak.partners.colleague.greet.hi.cue` | Say hi and thank her for waiting | 待っていてくれたお礼を言う |  | Sapa dan ucap terima kasih kerana menunggu |
+| `mamak.partners.colleague.greet.hi.react[1]` | Yes, I ordered for both of us. Trust me. | うん、二人分頼んでおいた。信じて。 |  | Ya, saya pesan untuk kita berdua. Percayalah. |
+| `mamak.partners.colleague.greet.day.cue` | Say it has been a long day | 長い一日だったと言う |  | Kata hari ini panjang |
+| `mamak.partners.colleague.greet.day.note` | "Is it Friday yet?" is a shared office joke. It says "I'm tired too" without complaining about anyone. | 「Is it Friday yet?」は職場の定番の冗談。誰の悪口も言わずに「私も疲れた」と伝わります。 | "Is it Friday yet?" is a standard office joke. It conveys "I'm tired too" without speaking ill of anyone. | "Is it Friday yet?" ialah jenaka pejabat. Ia menyatakan "saya pun penat" tanpa merungut tentang sesiapa. |
+| `mamak.partners.colleague.greet.day.react[1]` | Don't. It's only been one day. | やめて。まだ一日なのに。 |  | Jangan. Baru sehari. |
+| `mamak.partners.colleague.topics.boss.label` | The new rule at work | 会社の新しいルール |  | Peraturan baharu di pejabat |
+| `mamak.partners.colleague.topics.boss.beats.rule.say[1]` | So. Back to the office five days a week. What do you think? | それで、週5日出社に戻るって話。どう思う？ |  | Jadi. Balik ke pejabat lima hari seminggu. Apa pendapat awak? |
+| `mamak.partners.colleague.topics.boss.beats.rule.again` | But the five days thing. Really, what do you think? | でも、週5日の話。本当のところ、どう思う？ |  | Tapi pasal lima hari itu. Betul-betul, apa pendapat awak? |
+| `mamak.partners.colleague.topics.boss.beats.rule.replies.both.cue` | See both sides | 両方の見方を言う |  | Lihat kedua-dua belah |
+| `mamak.partners.colleague.topics.boss.beats.rule.replies.both.note` | You agree with the reason and complain about the traffic, which nobody will report to the boss. | 理由には理解を示し、不満は渋滞に向けます。これなら上司に伝わっても困りません。 | You show understanding of the reason and aim the complaint at the traffic. This is no problem even if it reaches the boss. | Anda bersetuju dengan sebabnya dan merungut tentang jalan sesak, sesuatu yang tidak akan dilaporkan kepada bos. |
+| `mamak.partners.colleague.topics.boss.beats.rule.replies.both.react[1]` | Exactly. The reason is fine. The road is not. | そうなの。理由はわかる。道路がだめ。 |  | Betul. Sebabnya okey. Jalan raya yang tak okey. |
+| `mamak.partners.colleague.topics.boss.beats.rule.replies.both.set.rule` | the five days | 週5日の件 |  | lima hari itu |
+| `mamak.partners.colleague.topics.boss.beats.rule.replies.angry.cue` | Say the boss is wrong | 上司が間違っていると言う |  | Kata bos salah |
+| `mamak.partners.colleague.topics.boss.beats.rule.replies.angry.react[1]` | Shh! He eats here too, you know. | しーっ！あの人もここに来るのよ。 |  | Shh! Dia pun makan di sini, tahu. |
+| `mamak.partners.colleague.topics.boss.beats.rule.replies.angry.set.rule` | the five days | 週5日の件 |  | lima hari itu |
+| `mamak.partners.colleague.topics.boss.beats.rule.replies.angry.off` | Mira may agree, but this sentence can travel. Complain about the effect, not the person: "The commute's going to hurt." | ミラも同意見かもしれませんが、この一言は広まるおそれがあります。人ではなく影響について言いましょう。"The commute's going to hurt." | Mira may also agree, but this phrase may spread. Talk about the effect, not the person. | Mira mungkin setuju, tetapi ayat ini boleh tersebar. Rungutkan kesannya, bukan orangnya: "The commute's going to hurt." |
+| `mamak.partners.colleague.topics.boss.beats.rule.replies.ask.cue` | Ask what she thinks first | 先に彼女の考えを聞く |  | Tanya pendapatnya dahulu |
+| `mamak.partners.colleague.topics.boss.beats.rule.replies.ask.note` | Remembering her long drive turns a dodge into kindness. You learn her view before you give yours. | 彼女の長い通勤を覚えていることで、質問返しが思いやりになります。自分の意見の前に、相手の考えもわかります。 | By remembering her long commute, returning the question becomes consideration. You also learn her view before giving yours. | Mengingati perjalanannya yang jauh menukar elakan menjadi keprihatinan. Anda tahu pendapatnya sebelum memberi pendapat sendiri. |
+| `mamak.partners.colleague.topics.boss.beats.rule.replies.ask.react[1]` | Me? Two hours in the car every day. I'm learning to eat breakfast with one hand. | 私？毎日車で2時間よ。片手で朝ごはんを食べる練習中。 |  | Saya? Dua jam dalam kereta setiap hari. Tengah belajar makan sarapan dengan sebelah tangan. |
+| `mamak.partners.colleague.topics.boss.beats.rule.replies.ask.set.rule` | the five days | 週5日の件 |  | lima hari itu |
+| `mamak.partners.colleague.topics.boss.beats.rule.replies.ask.set.drive` | the drive | 通勤 |  | perjalanan itu |
+| `mamak.partners.colleague.topics.boss.beats.ask.say[1]` | Should we say something to Mr Lim? You're good with words. | リムさんに言ってみるべきかな。あなた、話すのうまいし。 |  | Patutkah kita cakap dengan Encik Lim? Awak pandai bercakap. |
+| `mamak.partners.colleague.topics.boss.beats.ask.again` | So, do we talk to Mr Lim or not? | それで、リムさんに話す？話さない？ |  | Jadi, kita cakap dengan Encik Lim tak? |
+| `mamak.partners.colleague.topics.boss.beats.ask.replies.together.cue` | Suggest asking together for one day at home | 一緒に、週1日の在宅を頼もうと提案する |  | Cadang minta sehari di rumah, bersama-sama |
+| `mamak.partners.colleague.topics.boss.beats.ask.replies.together.note` | "As a trial" makes a request small and reversible. Managers say yes to things they can stop. | 「As a trial（お試しで）」とすると、小さくて元に戻せる頼みになります。上司は、やめられることには応じやすいです。 | With "as a trial" it becomes a small and reversible request. Bosses agree easily to things that can be stopped. | "As a trial" menjadikan permintaan kecil dan boleh dibatalkan. Pengurus mudah bersetuju dengan perkara yang boleh dihentikan. |
+| `mamak.partners.colleague.topics.boss.beats.ask.replies.together.react[1]` | A trial! That's clever. You write it, I'll bring the coffee. | お試し！賢いね。文章はお願い、コーヒーは私が。 |  | Percubaan! Bijak. Awak tulis, saya bawa kopi. |
+| `mamak.partners.colleague.topics.boss.beats.ask.replies.together.set.trial` | the trial idea | お試し案 |  | idea percubaan itu |
+| `mamak.partners.colleague.topics.boss.beats.ask.replies.wait.cue` | Say it is better to wait a little | 少し待ったほうがいいと言う |  | Kata lebih baik tunggu |
+| `mamak.partners.colleague.topics.boss.beats.ask.replies.wait.react[1]` | Ha! Yes, let the traffic complain first. | はは！まず渋滞に文句を言ってもらおう。 |  | Ha! Ya, biar jalan sesak merungut dahulu. |
+| `mamak.partners.colleague.topics.boss.beats.ask.replies.you.cue` | Say she should do it, kindly | 彼女がやるほうがいいと言う |  | Kata dia lebih sesuai |
+| `mamak.partners.colleague.topics.boss.beats.ask.replies.you.react[1]` | Flattery. It's working. Let me think. | お世辞ね。効いてるわ。考えさせて。 |  | Puji-pujian. Berkesan pula. Biar saya fikir. |
+| `mamak.partners.colleague.topics.boss.asks.others.cue` | Ask what the others think | ほかの人の意見を聞く |  | Tanya pendapat orang lain |
+| `mamak.partners.colleague.topics.boss.asks.others.note` | "What's the mood?" asks about feelings, not names. It gets honest news without asking anyone to gossip. | 「What's the mood?」は名前ではなく雰囲気を聞きます。うわさ話をさせずに、本当の様子がわかります。 | "What's the mood?" asks about atmosphere, not names. You learn the real situation without making anyone gossip. | "What's the mood?" bertanya tentang suasana, bukan nama. Anda mendapat khabar jujur tanpa menggalakkan gosip. |
+| `mamak.partners.colleague.topics.boss.asks.others.answer[1]` | Quiet. Too quiet. Everybody is updating their CV, I think. | 静か。静かすぎる。みんな履歴書を更新してる気がする。 |  | Senyap. Terlalu senyap. Rasanya semua tengah kemas kini resume. |
+| `mamak.partners.colleague.topics.boss.later.write.say[1]` | About {trial}: did you mean it? | {trial}のことだけど、本気？ |  | Pasal {trial}: awak serius ke? |
+| `mamak.partners.colleague.topics.boss.later.write.replies.yes.cue` | Say yes, and say when | 本気だと言って、いつやるか伝える |  | Ya, dan beritahu bila |
+| `mamak.partners.colleague.topics.boss.later.write.replies.yes.react[1]` | Deal. I'll take out half the "kindly". | 決まり。「kindly」は半分消しておくね。 |  | Setuju. Saya buang separuh "kindly". |
+| `mamak.partners.colleague.topics.boss.later.write.replies.sleep.cue` | Say you want to sleep on it | 一晩考えたいと言う |  | Kata mahu fikir dahulu |
+| `mamak.partners.colleague.topics.boss.later.write.replies.sleep.note` | "Sleep on it" is a respected way to slow down. It is not a no, and nobody hears it as one. | 「Sleep on it」は慎重になるための、きちんとした言い方。断りではなく、そう受け取られることもありません。 | "Sleep on it" is a proper way to say you will be careful. It is not a refusal and is not taken as one. | "Sleep on it" cara yang dihormati untuk bertenang. Ia bukan penolakan, dan tiada siapa menganggapnya begitu. |
+| `mamak.partners.colleague.topics.boss.later.write.replies.sleep.react[1]` | Fair. Everything looks brave at the mamak. | それもそう。ママックでは何でも大胆に思えるからね。 |  | Betul juga. Di mamak semua nampak berani. |
+| `mamak.partners.colleague.topics.boss.back` | Right, the office thing. | そうそう、会社の話ね。 |  | Ya, hal pejabat tadi. |
+| `mamak.partners.colleague.topics.gossip.label` | Office gossip | 職場のうわさ |  | Gosip pejabat |
+| `mamak.partners.colleague.topics.gossip.beats.hear.say[1]` | Did you hear about Daniel? They say he's leaving. | ダニエルの話、聞いた？辞めるらしいよ。 |  | Dengar tak pasal Daniel? Katanya dia nak berhenti. |
+| `mamak.partners.colleague.topics.gossip.beats.hear.again` | So you really heard nothing about Daniel? | ダニエルのこと、本当に何も聞いてない？ |  | Jadi awak memang tak dengar apa-apa pasal Daniel? |
+| `mamak.partners.colleague.topics.gossip.beats.hear.replies.neutral.cue` | Do not take part, but stay friendly | 乗らずに、感じよく返す |  | Tidak ikut serta, tetapi kekal mesra |
+| `mamak.partners.colleague.topics.gossip.beats.hear.replies.neutral.note` | The joke asks "Is it true?" without calling her a gossip. She can laugh and step back. | この冗談は「本当なの？」と聞きつつ、うわさ好きと責めません。相手も笑って引けます。 | This joke asks "is it true?" without blaming her as a gossip. The other person can also laugh and back off. | Gurauan ini bertanya "betulkah?" tanpa menuduhnya suka bergosip. Dia boleh ketawa dan berundur. |
+| `mamak.partners.colleague.topics.gossip.beats.hear.replies.neutral.react[1]` | ...The pantry. OK, good point. | …給湯室情報。まあ、そうだね。 |  | ...Dari pantri. Okey, betul juga. |
+| `mamak.partners.colleague.topics.gossip.beats.hear.replies.know.cue` | Say you know but it is his news | 知っているけど本人から聞いてと言う |  | Kata anda tahu, tetapi itu hal dia |
+| `mamak.partners.colleague.topics.gossip.beats.hear.replies.know.react[1]` | So it IS true! I mean... of course. I'll ask him. | やっぱり本当なんだ！いや…そうよね。本人に聞くわ。 |  | Jadi betullah! Maksud saya... ya. Saya tanya dia. |
+| `mamak.partners.colleague.topics.gossip.beats.hear.replies.know.off` | Loyal words, but they confirm the rumour. If you want to protect him, use the neutral answer: "I haven't heard anything from him." | 誠実な言葉ですが、うわさを認めてしまいます。彼を守りたいなら "I haven't heard anything from him." が安全です。 | Sincere words, but they confirm the rumour. If you want to protect him, "I haven't heard anything from him." is safe. | Kata-kata yang setia, tetapi mengesahkan khabar itu. Untuk melindunginya, guna jawapan neutral: "I haven't heard anything from him." |
+| `mamak.partners.colleague.topics.gossip.beats.hear.replies.wish.cue` | Say something kind about Daniel | ダニエルをほめる |  | Kata sesuatu yang baik tentang Daniel |
+| `mamak.partners.colleague.topics.gossip.beats.hear.replies.wish.note` | Say about people only what you would be happy for them to hear. This line passes that test. | 本人に聞かれてもうれしいことだけを言う。この一言はそのテストに合格です。 | Say only what you would be happy for the person to hear. This phrase passes that test. | Sebut tentang orang hanya apa yang anda gembira jika mereka dengar. Ayat ini lulus ujian itu. |
+| `mamak.partners.colleague.topics.gossip.beats.hear.replies.wish.react[1]` | That's true. Who else fixes the projector? | ほんと。プロジェクターを直せるの、彼だけだし。 |  | Betul. Siapa lagi yang boleh baiki projektor? |
+| `mamak.partners.colleague.topics.report.label` | The project | プロジェクト |  | Projek |
+| `mamak.partners.colleague.topics.report.open.work.cue` | Say something nice about her work | 彼女の仕事をほめる |  | Puji kerjanya |
+| `mamak.partners.colleague.topics.report.open.work.note` | Praise the effect ("ended the argument"), not just the quality. She learns what her work did. | 質だけでなく「議論が終わった」という効果をほめます。自分の仕事が何をもたらしたか、相手に伝わります。 | Praise not only the quality but the effect "the argument ended". The other person learns what their work brought. | Puji kesannya ("ended the argument"), bukan mutunya sahaja. Dia tahu apa yang dicapai oleh kerjanya. |
+| `mamak.partners.colleague.topics.report.open.work.react[1]` | Really? Nobody said anything, so I was worried. | 本当？誰も何も言わないから心配してたの。 |  | Betul? Tiada siapa cakap apa-apa, jadi saya risau. |
+| `mamak.partners.colleague.topics.report.beats.thanks.say[1]` | You saved us with those numbers, you know. | あの数字、本当に助かったよ。 |  | Awak selamatkan kita dengan angka-angka itu, tahu. |
+| `mamak.partners.colleague.topics.report.beats.thanks.replies.share.cue` | Accept the thanks and share the credit | お礼を受けて、手柄を分ける |  | Terima pujian dan kongsi jasa |
+| `mamak.partners.colleague.topics.report.beats.thanks.replies.share.note` | First accept ("Thanks, that's kind"), then point to one exact thing she did. Saying "No, no" would push her thanks away. | まず受け取り（Thanks, that's kind）、次に相手がしたことを一つ具体的に挙げます。「いえいえ」では、感謝を押し返してしまいます。 | First receive it, then mention one specific thing the other person did. With "no, no" you push back the thanks. | Terima dahulu ("Thanks, that's kind"), kemudian sebut satu perkara yang dia buat. "No, no" menolak penghargaannya. |
+| `mamak.partners.colleague.topics.report.beats.thanks.replies.share.react[1]` | Page nine. I will tell my grandchildren. | 9ページね。孫に話すわ。 |  | Muka surat sembilan. Saya akan cerita kepada cucu. |
+| `mamak.partners.colleague.topics.report.beats.thanks.replies.share.set.nine` | page nine | 9ページ |  | muka surat sembilan |
+| `mamak.partners.colleague.topics.report.beats.thanks.replies.deny.cue` | Say it was nothing, many times | 何度も「いえいえ」と言う |  | Menafikan berkali-kali |
+| `mamak.partners.colleague.topics.report.beats.thanks.replies.deny.react[1]` | Um... you did, though. Just take the thank you! | えっと…やってくれたじゃない。素直に受け取ってよ！ |  | Um... awak buatlah. Terima saja! |
+| `mamak.partners.colleague.topics.report.beats.thanks.replies.deny.off` | Modest in Japanese, but in English it can sound as if she is wrong. Try "Thanks, I'm glad it helped." | 日本語では謙虚ですが、英語では相手が間違っているように聞こえることも。"Thanks, I'm glad it helped." と言ってみましょう。 | Humble in Japanese, but in English it can sound as if the other person is wrong. Try saying "Thanks, I'm glad it helped." | Merendah diri dalam bahasa Jepun, tetapi dalam bahasa Inggeris seolah-olah dia salah. Cuba "Thanks, I'm glad it helped." |
+| `mamak.partners.colleague.topics.report.beats.swap.say[1]` | Can I ask you something? Could you do Tuesday's presentation? I have the dentist. | 一つお願いしていい？火曜の発表、代わってもらえないかな。歯医者なの。 |  | Boleh saya minta sesuatu? Boleh tak buat pembentangan hari Selasa? Saya ada temu janji doktor gigi. |
+| `mamak.partners.colleague.topics.report.beats.swap.again` | So, Tuesday? The dentist is waiting for me. | それで、火曜は？歯医者が待ってるの。 |  | Jadi, Selasa? Doktor gigi menunggu saya. |
+| `mamak.partners.colleague.topics.report.beats.swap.replies.yes.cue` | Say yes, and ask for her slides | 引き受けて、スライドを頼む |  | Setuju, dan minta slaidnya |
+| `mamak.partners.colleague.topics.report.beats.swap.replies.yes.note` | A yes with one condition ("by Monday") is still generous, and it protects you. Say the condition in the same breath. | 「月曜までに」という条件つきの「はい」でも、十分親切です。自分も守れます。条件は同時に言いましょう。 | A yes with the condition "by Monday" is still kind enough. You also protect yourself. Say the condition at the same time. | Ya dengan satu syarat ("by Monday") masih murah hati, dan melindungi anda. Sebut syarat itu serentak. |
+| `mamak.partners.colleague.topics.report.beats.swap.replies.yes.react[1]` | You are an angel. Monday morning, promise. | 天使！月曜の朝に送る、約束。 |  | Awak baik sangat. Isnin pagi, janji. |
+| `mamak.partners.colleague.topics.report.beats.swap.replies.yes.set.slides` | the slides | スライド |  | slaid |
+| `mamak.partners.colleague.topics.report.beats.swap.replies.no.cue` | Say no, but offer something else | 断って、別の案を出す |  | Tolak, tetapi tawar cara lain |
+| `mamak.partners.colleague.topics.report.beats.swap.replies.no.note` | Say no to the request early, then spend your words on the other way. Long apologies make people wait for the answer. | 断りは早めに言い、言葉は代案に使います。長い謝罪は、相手に答えを待たせるだけです。 | Say the refusal early and use your words for the alternative. A long apology only makes them wait for the answer. | Tolak awal, kemudian gunakan kata-kata untuk cara lain. Maaf yang panjang hanya membuat orang menunggu jawapan. |
+| `mamak.partners.colleague.topics.report.beats.swap.replies.no.react[1]` | That could work. Let me ask Farah. | それならいけるかも。ファラに聞いてみる。 |  | Boleh juga. Saya tanya Farah. |
+| `mamak.partners.colleague.topics.report.beats.swap.replies.think.cue` | Say you need to check first | 確認してから返事すると言う |  | Kata perlu semak dahulu |
+| `mamak.partners.colleague.topics.report.beats.swap.replies.think.react[1]` | Of course. No pressure. Well, a little pressure. | もちろん。プレッシャーはないよ。まあ、ちょっとだけ。 |  | Boleh. Tiada tekanan. Ya, sikit tekanan. |
+| `mamak.partners.colleague.topics.report.asks.client.cue` | Ask what the client said | お客さんの反応を聞く |  | Tanya apa kata pelanggan |
+| `mamak.partners.colleague.topics.report.asks.client.answer[1]` | One line: "Received with thanks." I'm trying not to think about it. | 一行だけ。「受領しました」。考えないようにしてる。 |  | Satu baris: "Received with thanks." Saya cuba tak fikirkan. |
+| `mamak.partners.colleague.topics.report.later.slides.say[1]` | I'll send {slides} on Monday, by the way. Promise. | {slides}、月曜に送るからね。約束。 |  | Saya hantar {slides} hari Isnin ya. Janji. |
+| `mamak.partners.colleague.topics.report.later.slides.replies.trust.cue` | Say you trust her, no rush | 信じている、急がないと言う |  | Kata percaya, tidak perlu gopoh |
+| `mamak.partners.colleague.topics.report.later.slides.replies.trust.react[1]` | That's the nicest thing anyone said today. | 今日言われた中で一番うれしい言葉だわ。 |  | Itu kata-kata paling manis hari ini. |
+| `mamak.partners.colleague.topics.report.later.slides.replies.remind.cue` | Joke that you will remind her | 催促すると冗談を言う |  | Gurau akan mengingatkannya |
+| `mamak.partners.colleague.topics.report.later.slides.replies.remind.react[1]` | Fair. I would also remind me. | それがいいわ。私でもそうする。 |  | Patut pun. Saya pun akan ingatkan diri saya. |
+| `mamak.partners.colleague.topics.report.back` | Ah yes, the project. | ああ、プロジェクトの話ね。 |  | Ah ya, projek itu. |
+| `mamak.partners.colleague.topics.home.label` | Life outside work | 仕事以外のこと |  | Kehidupan di luar kerja |
+| `mamak.partners.colleague.topics.home.open.plans.cue` | Ask about the holidays | 休みの予定を聞く |  | Tanya tentang cuti |
+| `mamak.partners.colleague.topics.home.open.plans.react[1]` | Soon! I'm counting. But you first. | もうすぐ！指折り数えてる。でもあなたが先。 |  | Tak lama lagi! Saya tengah kira. Tapi awak dulu. |
+| `mamak.partners.colleague.topics.home.beats.leave.say[1]` | Are you going home to Japan for New Year? | お正月は日本に帰るの？ |  | Awak balik Jepun untuk Tahun Baharu? |
+| `mamak.partners.colleague.topics.home.beats.leave.again` | So, are you going back for New Year? | それで、お正月は帰るの？ |  | Jadi, awak balik untuk Tahun Baharu? |
+| `mamak.partners.colleague.topics.home.beats.leave.replies.yes.cue` | Say yes, to see your family | 家族に会いに帰ると言う |  | Ya, jumpa keluarga |
+| `mamak.partners.colleague.topics.home.beats.leave.replies.yes.react[1]` | Bring back something sweet. That's an order. | 甘いもの買ってきて。命令よ。 |  | Bawa balik sesuatu yang manis. Itu arahan. |
+| `mamak.partners.colleague.topics.home.beats.leave.replies.yes.set.sweet` | something sweet | 甘いもの |  | sesuatu yang manis |
+| `mamak.partners.colleague.topics.home.beats.leave.replies.no.cue` | Say no, the flights are too expensive | 飛行機が高いので帰らないと言う |  | Tidak, tiket terlalu mahal |
+| `mamak.partners.colleague.topics.home.beats.leave.replies.no.react[1]` | Then come to our place. My mum cooks for twenty people anyway. | じゃあうちに来て。母はどうせ20人分作るから。 |  | Kalau begitu datanglah rumah kami. Mak saya memang masak untuk dua puluh orang. |
+| `mamak.partners.colleague.topics.home.beats.invite.say[1]` | I'm serious. Will you come? | 本気よ。来る？ |  | Saya serius. Nak datang? |
+| `mamak.partners.colleague.topics.home.beats.invite.replies.yes.cue` | Accept, and ask what to bring | 喜んで受けて、何を持っていくか聞く |  | Terima, dan tanya nak bawa apa |
+| `mamak.partners.colleague.topics.home.beats.invite.replies.yes.note` | Everyone here says "just bring yourself", and nobody means it. Joking about it shows you know the custom. | ここでは誰もが「手ぶらで来て」と言いますが、本気ではありません。それを冗談にすると、習慣を知っていることが伝わります。 | Here everybody says "come empty-handed" but does not mean it. Joking about it conveys that you know the custom. | Semua orang di sini kata "bawa diri saja", tetapi tiada siapa maksudkannya. Bergurau tentangnya menunjukkan anda faham adat. |
+| `mamak.partners.colleague.topics.home.beats.invite.replies.yes.react[1]` | ...I was going to say "just yourself". OK, fruit! | …「手ぶらで」って言うところだった。じゃあ果物！ |  | ...Saya baru nak cakap "bawa diri saja". Okey, buah! |
+| `mamak.partners.colleague.topics.home.beats.invite.replies.soft.cue` | Say thank you, but you are not sure yet | お礼を言って、まだわからないと伝える |  | Terima kasih, tetapi belum pasti |
+| `mamak.partners.colleague.topics.home.beats.invite.replies.soft.note` | Thank first, then give a day. An invitation left without a date is heard as a quiet no. | 先にお礼、次に返事の期限。期限のない保留は、遠回しの断りに聞こえます。 | First thanks, then a deadline for the reply. Holding without a deadline sounds like an indirect refusal. | Ucap terima kasih dahulu, kemudian beri hari. Jemputan tanpa tarikh jawapan dianggap penolakan halus. |
+| `mamak.partners.colleague.topics.home.beats.invite.replies.soft.react[1]` | Of course. The food won't run away. My cousins might. | もちろん。料理は逃げないから。いとこたちは逃げるかも。 |  | Boleh. Makanan tak lari. Sepupu saya mungkin lari. |
+| `mamak.partners.colleague.topics.home.asks.her.cue` | Ask about her plans | 彼女の予定を聞く |  | Tanya rancangannya |
+| `mamak.partners.colleague.topics.home.asks.her.note` | "Please tell me you're..." is a warm way to say "I hope you rest" to a colleague without sounding like a parent. | 「Please tell me you're...」は、同僚に「ちゃんと休んでね」と、親のようにならずに温かく伝える言い方です。 | "Please tell me you're..." is a warm way to tell a colleague "rest properly" without sounding like a parent. | "Please tell me you're..." cara mesra untuk berharap rakan sekerja berehat, tanpa berbunyi seperti ibu bapa. |
+| `mamak.partners.colleague.topics.home.asks.her.answer[1]` | Sleeping. Then eating. Then sleeping. I have a spreadsheet. | 寝る。食べる。また寝る。表も作ったの。 |  | Tidur. Kemudian makan. Kemudian tidur. Saya ada jadualnya. |
+| `mamak.partners.colleague.topics.home.later.sweetie.say[1]` | And {sweet} from Japan. Don't forget. | それと、日本から{sweet}。忘れないでね。 |  | Dan {sweet} dari Jepun. Jangan lupa. |
+| `mamak.partners.colleague.topics.home.later.sweetie.replies.what.cue` | Ask what she would like | 何がいいか聞く |  | Tanya apa yang dia mahu |
+| `mamak.partners.colleague.topics.home.later.sweetie.replies.what.react[1]` | Anything with matcha. Anything. | 抹茶なら何でも。何でも。 |  | Apa-apa dengan matcha. Apa-apa saja. |
+| `mamak.partners.colleague.topics.home.later.sweetie.replies.promise.cue` | Promise | 約束する |  | Janji |
+| `mamak.partners.colleague.topics.home.later.sweetie.replies.promise.react[1]` | This is why you're my favourite colleague today. | 今日一番好きな同僚はあなたよ。 |  | Sebab itulah awak rakan kegemaran saya hari ini. |
+| `mamak.partners.colleague.topics.home.back` | Anyway, holidays! | とにかく、休みの話！ |  | Apa pun, cuti! |
+| `mamak.partners.colleague.floor[1]` | *stirs her tea* Mm. This is good. | （お茶をかき混ぜながら）うん、おいしい。 |  | *mengacau teh* Mm. Sedapnya. |
+| `mamak.partners.colleague.floor[2]` | So... what's new with you? | それで…最近どう？ |  | Jadi... apa cerita awak? |
+| `mamak.partners.colleague.floor[3]` | Aah. I don't want to go back yet. | ああ、まだ戻りたくないな。 |  | Aah. Belum nak balik lagi. |
+| `mamak.partners.colleague.lost[1]` | Sorry, I missed that. Say it again? | ごめん、聞き逃した。もう一回？ |  | Maaf, terlepas. Ulang sekali? |
+| `mamak.partners.colleague.lost[2]` | Hmm? How do you mean? | ん？どういうこと？ |  | Hmm? Maksud awak? |
+| `mamak.partners.colleague.moveOn[1]` | Right, right. I think I get you. | うんうん、なんとなくわかる。 |  | Ya, ya. Rasanya saya faham. |
+| `mamak.partners.colleague.wait[1]` | Take your time. We have twenty minutes. | ゆっくりでいいよ。あと20分あるし。 |  | Ambil masa. Kita ada dua puluh minit. |
+| `mamak.partners.colleague.dropped` | Oh, you didn't answer me before. | あ、さっきの答え、まだだったよね。 |  | Oh, tadi awak belum jawab. |
+| `mamak.partners.colleague.wrap` | We should head back, before they notice. | そろそろ戻ろう、ばれないうちに。 |  | Kita patut balik, sebelum mereka perasan. |
+| `mamak.partners.colleague.hold` | Wait, before we go. | 待って、戻る前に。 |  | Sekejap, sebelum kita pergi. |
+| `mamak.partners.colleague.goodbye.thanks.cue` | Say thanks, that was nice | 楽しかったとお礼を言う |  | Ucap terima kasih, seronok tadi |
+| `mamak.partners.colleague.goodbye.thanks.note` | "I feel human again" thanks her for the break, not only the food. "On me" quietly sets the next one. | 「I feel human again（生き返った）」は食事だけでなく、息抜きへのお礼になります。「On me」でさりげなく次の約束もできます。 | "I feel human again" becomes thanks for the break, not only the meal. With "on me" you casually make the next appointment. | "I feel human again" berterima kasih atas rehat itu, bukan makanan sahaja. "On me" menetapkan pertemuan seterusnya secara halus. |
+| `mamak.partners.colleague.goodbye.thanks.react[1]` | Yes, please. Next week, same table. | ぜひ。来週も同じ席でね。 |  | Ya, boleh. Minggu depan, meja sama. |
+| `mamak.partners.colleague.goodbye.back.cue` | Say you have to get back to work | 仕事に戻ると言う |  | Kata perlu balik bekerja |
+| `mamak.partners.colleague.goodbye.back.react[1]` | Ha! After you. | はは！お先にどうぞ。 |  | Ha! Silakan dulu. |
+| `mamak.partners.friend.role` | A friend | 友だち |  | Kawan |
+| `mamak.partners.friend.about` | You play futsal together on Thursdays. Wei Jie teases everyone, eats a lot, and wants to know what is really going on with you. | 木曜にいっしょにフットサルをする仲間です。みんなをからかい、よく食べ、あなたの本音を聞きたがっています。 | A mate you play futsal with on Thursdays. Teases everyone, eats well and wants to hear your real feelings. | Anda bermain futsal bersama setiap Khamis. Wei Jie suka mengusik, kuat makan, dan mahu tahu apa yang sebenarnya berlaku pada anda. |
+| `mamak.partners.friend.style` | Drop the polite openers. With a friend, short lines, teasing and honest answers sound close; "Would you mind" sounds cold. | ていねいな前置きはいりません。友だちには、短い文、軽い冗談、正直な答えが親しく聞こえ、"Would you mind" はよそよそしく聞こえます。 | Polite preambles are not needed. To a friend, short sentences, light jokes and honest answers sound close, and "Would you mind" sounds distant. | Tinggalkan mukadimah yang sopan. Dengan kawan, ayat pendek, usikan dan jawapan jujur terasa rapat; "Would you mind" terasa dingin. |
+| `mamak.partners.friend.situations.late.label` | You are late | あなたが遅刻した |  | Anda lambat |
+| `mamak.partners.friend.situations.late.scene` | You said 9 pm. It is 9:25. Wei Jie has already finished one roti canai and is looking at the clock with a grin. | 9時の約束が、もう9時25分。ウェイジエはロティチャナイを一枚食べ終え、にやにやしながら時計を見ています。 |  | Janji pukul 9 malam. Sekarang 9:25. Wei Jie sudah habis sekeping roti canai dan memandang jam sambil tersengih. |
+| `mamak.partners.friend.situations.late.hello` | Wah, look who's here. I thought you moved back to Japan. | おっ、やっと来た。日本に帰ったのかと思ったよ。 |  | Wah, tengok siapa datang. Ingatkan sudah balik Jepun. |
+| `mamak.partners.friend.situations.game.label` | After futsal | フットサルのあと |  | Selepas futsal |
+| `mamak.partners.friend.situations.game.scene` | Your team just lost 5 to 1. You are both tired, sweaty and hungry. | チームは5対1で負けたところ。二人とも疲れて、汗だくで、お腹がぺこぺこです。 |  | Pasukan anda baru kalah 5-1. Anda berdua penat, berpeluh dan lapar. |
+| `mamak.partners.friend.situations.game.hello` | Five one. FIVE. ONE. | 5対1だよ。5。対。1。 |  | Lima satu. LIMA. SATU. |
+| `mamak.partners.friend.situations.quiet.label` | Your friend is quiet | 友だちが元気がない |  | Kawan anda diam |
+| `mamak.partners.friend.situations.quiet.scene` | Wei Jie asked you to come for a drink on a Tuesday, which never happens, and is stirring the tea without drinking it. | 火曜に飲みに誘われました。めったにないことです。ウェイジエはお茶をかき混ぜるだけで、飲んでいません。 |  | Wei Jie mengajak anda minum pada hari Selasa, sesuatu yang tidak pernah berlaku, dan asyik mengacau teh tanpa meminumnya. |
+| `mamak.partners.friend.situations.quiet.hello` | Hey. Thanks for coming. | よう。来てくれてありがとう。 |  | Hei. Terima kasih sebab datang. |
+| `mamak.partners.friend.greet.hey.cue` | Say hi casually | 気軽にあいさつする |  | Sapa dengan santai |
+| `mamak.partners.friend.greet.hey.react[1]` | Hey hey! Sit, sit. | よう！座って座って。 |  | Hei! Duduk, duduk. |
+| `mamak.partners.friend.greet.hey.react[2]` | Finally! Sit down. | やっとだ！座れよ。 |  | Akhirnya! Duduklah. |
+| `mamak.partners.friend.greet.formal.cue` | Greet very politely | とてもていねいにあいさつする |  | Sapa dengan sangat sopan |
+| `mamak.partners.friend.greet.formal.react[1]` | Good evening?! Are you here to sell me insurance? | こんばんは？！保険の勧誘に来たの？ |  | Selamat malam?! Kau datang nak jual insurans ke? |
+| `mamak.partners.friend.topics.late.label` | Being late | 遅刻 |  | Kelewatan |
+| `mamak.partners.friend.topics.late.beats.why.say[1]` | So what's the story this time? Traffic? Rain? Lost your shoes? | で、今日の言い訳は？渋滞？雨？靴でもなくした？ |  | Jadi apa cerita kali ini? Jem? Hujan? Kasut hilang? |
+| `mamak.partners.friend.topics.late.beats.why.again` | You still haven't told me why you're late. | で、なんで遅れたか、まだ聞いてないよ。 |  | Kau belum beritahu kenapa lambat. |
+| `mamak.partners.friend.topics.late.beats.why.replies.sorry.cue` | Say sorry and give the real reason | 謝って、本当の理由を言う |  | Minta maaf dan beri sebab sebenar |
+| `mamak.partners.friend.topics.late.beats.why.replies.sorry.note` | "My bad" is the apology size for friends. The joke about the email gives the reason without a long excuse. | 「My bad」は友だちに合う大きさの謝り方。メールで済む会議だった、という冗談で、長い言い訳なしに理由が伝わります。 | "My bad" is an apology of the right size for friends. With the joke that the meeting could have been an email, the reason gets across without a long excuse. | "My bad" ialah maaf yang padan untuk kawan. Gurauan tentang e-mel memberi sebab tanpa alasan panjang. |
+| `mamak.partners.friend.topics.late.beats.why.replies.sorry.react[1]` | Your boss again? That person needs a hobby. | また上司？あの人、趣味が必要だな。 |  | Bos kau lagi? Orang itu perlu cari hobi. |
+| `mamak.partners.friend.topics.late.beats.why.replies.sorry.set.work` | your boss | 上司 |  | bos kau |
+| `mamak.partners.friend.topics.late.beats.why.replies.tease.cue` | Joke back | 冗談で返す |  | Balas dengan gurauan |
+| `mamak.partners.friend.topics.late.beats.why.replies.tease.note` | Teasing back is not rude here. Between friends it says "we are fine" faster than an apology. | ここでは言い返しても失礼ではありません。友だち同士なら、謝るより早く「大丈夫だよね」が伝わります。 | Answering back is not rude here. Between friends, "we are OK, right" gets across faster than apologising. | Mengusik balik bukan biadab di sini. Antara kawan, ia menyatakan "kita okey" lebih cepat daripada maaf. |
+| `mamak.partners.friend.topics.late.beats.why.replies.tease.react[1]` | Ha! OK, that one is good. You pay for the roti. | はは！うまいこと言うね。じゃあロティはおごりで。 |  | Ha! Okey, yang itu bagus. Kau bayar roti ini. |
+| `mamak.partners.friend.topics.late.beats.why.replies.tease.set.debt` | the roti | ロティ代 |  | duit roti |
+| `mamak.partners.friend.topics.late.beats.why.replies.deep.cue` | Apologise very formally | とても改まって謝る |  | Minta maaf secara sangat formal |
+| `mamak.partners.friend.topics.late.beats.why.replies.deep.react[1]` | Eh, relax lah! I'm not your client. | おいおい、力抜けよ！お客さんじゃないんだから。 |  | Eh, relakslah! Aku bukan klien kau. |
+| `mamak.partners.friend.topics.late.beats.why.replies.deep.off` | Perfect for a client, strange for a friend: it creates distance. "Sorry, my bad!" is enough. | 取引先には完璧でも、友だちには距離ができて変です。"Sorry, my bad!" で十分です。 | Perfect for a client, but strange for a friend because it creates distance. "Sorry, my bad!" is enough. | Sesuai untuk klien, janggal untuk kawan kerana mewujudkan jarak. "Sorry, my bad!" sudah cukup. |
+| `mamak.partners.friend.topics.late.later.pay.say[1]` | So... who's paying for {debt}? Just asking. | で…{debt}は誰が払うんだっけ？聞いただけ。 |  | Jadi... siapa bayar {debt}? Tanya saja. |
+| `mamak.partners.friend.topics.late.later.pay.replies.ok.cue` | Say you will pay | 払うと言う |  | Kata anda bayar |
+| `mamak.partners.friend.topics.late.later.pay.replies.ok.note` | "You're getting the next one" says there will be a next time. Taking turns to pay is how the friendship keeps going. | 「You're getting the next one」は「また会おう」という意味にもなります。交代でおごることで、友情が続きます。 | "You're getting the next one" also means "let's meet again". By taking turns treating, the friendship continues. | "You're getting the next one" bermaksud akan ada lain kali. Bergilir belanja mengekalkan persahabatan. |
+| `mamak.partners.friend.topics.late.later.pay.replies.ok.react[1]` | This is why we are friends. | だから友だちなんだよ。 |  | Sebab itulah kita berkawan. |
+| `mamak.partners.friend.topics.late.later.pay.replies.no.cue` | Refuse, joking | 冗談で断る |  | Tolak sambil bergurau |
+| `mamak.partners.friend.topics.late.later.pay.replies.no.react[1]` | Worth a try. | 言うだけタダだからな。 |  | Cuba-cuba saja. |
+| `mamak.partners.friend.topics.match.label` | The futsal match | フットサルの試合 |  | Perlawanan futsal |
+| `mamak.partners.friend.topics.match.open.match.cue` | Talk about the match | 試合の話をする |  | Sebut tentang perlawanan |
+| `mamak.partners.friend.topics.match.open.match.react[1]` | Don't. I'm still in pain. | やめて。まだ立ち直れてない。 |  | Jangan. Aku masih sakit hati. |
+| `mamak.partners.friend.topics.match.beats.what.say[1]` | What happened to us out there? | 俺たち、どうしちゃったんだろうな。 |  | Apa jadi dengan kita tadi? |
+| `mamak.partners.friend.topics.match.beats.what.again` | But seriously, five one. What happened? | いや真面目な話、5対1だよ？何があったんだ。 |  | Tapi serius, lima satu. Apa jadi? |
+| `mamak.partners.friend.topics.match.beats.what.replies.tired.cue` | Say everyone was tired | みんな疲れていたと言う |  | Kata semua orang penat |
+| `mamak.partners.friend.topics.match.beats.what.replies.tired.note` | Laughing at yourself first makes it safe to talk about a bad game. Nobody else is blamed. | まず自分を笑いにすると、負けた試合の話がしやすくなります。誰も責めません。 | If you make fun of yourself first, it becomes easier to talk about a lost match. You blame no one. | Ketawakan diri sendiri dahulu supaya mudah bercakap tentang kekalahan. Tiada orang lain disalahkan. |
+| `mamak.partners.friend.topics.match.beats.what.replies.tired.react[1]` | Furniture! That goalkeeper of ours, also furniture. | 家具！うちのキーパーも家具だったな。 |  | Perabot! Penjaga gol kita pun perabot juga. |
+| `mamak.partners.friend.topics.match.beats.what.replies.mine.cue` | Say it was partly your fault | 自分のせいでもあると言う |  | Kata sebahagiannya salah anda |
+| `mamak.partners.friend.topics.match.beats.what.replies.mine.react[1]` | Nah. We all went to sleep. Eat something. | いや、みんな寝てたよ。何か食えよ。 |  | Tak. Semua tertidur. Makanlah. |
+| `mamak.partners.friend.topics.match.beats.what.replies.blame.cue` | Blame Arif | アリフのせいにする |  | Salahkan Arif |
+| `mamak.partners.friend.topics.match.beats.what.replies.blame.note` | "I'm not saying who" turns blame into a joke. Everyone knows, but nobody has been accused. | 「I'm not saying who」で、責める話が冗談になります。みんなわかっていても、名指しはしていません。 | With "I'm not saying who" blaming turns into a joke. Everyone knows, but you have not named anyone. | "I'm not saying who" menukar tuduhan menjadi gurauan. Semua tahu, tetapi tiada yang dituduh. |
+| `mamak.partners.friend.topics.match.beats.what.replies.blame.react[1]` | Ha, careful. He's joining us in ten minutes. | はは、気をつけろ。あいつ、あと10分で来るぞ。 |  | Ha, hati-hati. Dia sampai sepuluh minit lagi. |
+| `mamak.partners.friend.topics.match.beats.what.replies.blame.set.gossip` | Arif | アリフ |  | Arif |
+| `mamak.partners.friend.topics.match.beats.next.say[1]` | Next Thursday, same time? We need revenge. | 来週の木曜、同じ時間？リベンジしないと。 |  | Khamis depan, masa sama? Kita kena balas dendam. |
+| `mamak.partners.friend.topics.match.beats.next.replies.in.cue` | Say yes | 行くと言う |  | Setuju |
+| `mamak.partners.friend.topics.match.beats.next.replies.in.react[1]` | I'll believe it when I see it. | 見るまでは信じないからな。 |  | Bila nampak baru aku percaya. |
+| `mamak.partners.friend.topics.match.beats.next.replies.in.set.plan` | futsal on Thursday | 木曜のフットサル |  | futsal hari Khamis |
+| `mamak.partners.friend.topics.match.beats.next.replies.maybe.cue` | Say you may have to work | 仕事かもしれないと言う |  | Kata mungkin perlu bekerja |
+| `mamak.partners.friend.topics.match.beats.next.replies.maybe.note` | An honest "maybe" with a date is kinder than a yes you will cancel. "Put me down as a maybe" is relaxed but clear. | あとで断る「はい」より、期限つきの正直な「たぶん」のほうが親切です。「Put me down as a maybe」は気楽ではっきりした言い方。 | An honest "maybe" with a deadline is kinder than a "yes" you later cancel. "Put me down as a maybe" is a relaxed and clear way to say it. | "Mungkin" yang jujur dengan tarikh lebih baik daripada "ya" yang kemudian dibatalkan. "Put me down as a maybe" santai tetapi jelas. |
+| `mamak.partners.friend.topics.match.beats.next.replies.maybe.react[1]` | Tuesday. I'm writing it down. | 火曜だな。メモしたぞ。 |  | Selasa. Aku tulis ini. |
+| `mamak.partners.friend.topics.match.beats.next.replies.maybe.set.plan` | futsal on Thursday | 木曜のフットサル |  | futsal hari Khamis |
+| `mamak.partners.friend.topics.match.asks.knee.cue` | Ask about the knee | 膝の具合を聞く |  | Tanya tentang lutut |
+| `mamak.partners.friend.topics.match.asks.knee.note` | "You were limping" shows you noticed. Saying what you saw is warmer than a general "Are you OK?" | 「You were limping」は、気づいていたことを示します。漠然と「大丈夫？」と聞くより、見たことを言うほうが温かいです。 | "You were limping" shows that you had noticed. Saying what you saw is warmer than a vague "Are you OK?" | "You were limping" menunjukkan anda perasan. Menyebut apa yang dilihat lebih mesra daripada "Are you OK?" yang umum. |
+| `mamak.partners.friend.topics.match.asks.knee.answer[1]` | Pain only when I run. So, always. | 走るときだけ痛い。つまり、いつも。 |  | Sakit bila berlari saja. Maksudnya, selalu. |
+| `mamak.partners.friend.topics.match.back` | OK, back to our tragedy. | よし、俺たちの悲劇の話に戻ろう。 |  | Okey, balik kepada tragedi kita. |
+| `mamak.partners.friend.topics.job.label` | Your friend's job | 友だちの仕事 |  | Kerja kawan anda |
+| `mamak.partners.friend.topics.job.open.quiet.cue` | Say your friend looks quiet | 元気がないと言う |  | Kata kawan nampak diam |
+| `mamak.partners.friend.topics.job.open.quiet.note` | Pointing out what is missing (no insults today) is a funny, very close way to ask "Are you OK?" | 「今日は悪口がない」と、ないものを指摘するのは、親しい間柄ならではの面白い「大丈夫？」です。 | Pointing out what is missing, "no insults today", is a funny "are you OK?" only close people can use. | Menyebut apa yang tiada (tiada ejekan hari ini) ialah cara lucu dan sangat rapat untuk bertanya "Are you OK?" |
+| `mamak.partners.friend.topics.job.open.quiet.react[1]` | Ha. You noticed. | はは。気づいたか。 |  | Ha. Kau perasan. |
+| `mamak.partners.friend.topics.job.beats.offer.say[1]` | Actually... I got a job offer. In Singapore. | 実はさ…シンガポールの会社から内定が出たんだ。 |  | Sebenarnya... aku dapat tawaran kerja. Di Singapura. |
+| `mamak.partners.friend.topics.job.beats.offer.again` | Can I tell you about the job thing? | 仕事の話、聞いてくれる？ |  | Boleh aku cerita pasal kerja tadi? |
+| `mamak.partners.friend.topics.job.beats.offer.replies.congrats.cue` | Congratulate your friend | お祝いを言う |  | Ucap tahniah |
+| `mamak.partners.friend.topics.job.beats.offer.replies.congrats.note` | The best line answers the news and the face. "Why do you look like that?" is only possible because you are close. | 一番いい返しは、ニュースと表情の両方に反応すること。「Why do you look like that?」は、親しいからこそ言えます。 | The best reply reacts to both the news and the expression. "Why do you look like that?" can be said only because you are close. | Jawapan terbaik membalas berita dan air muka. "Why do you look like that?" hanya boleh disebut kerana anda rapat. |
+| `mamak.partners.friend.topics.job.beats.offer.replies.congrats.react[1]` | Thanks. I should be happy, right? | ありがとう。喜ぶべきだよな？ |  | Terima kasih. Patutnya aku gembira, kan? |
+| `mamak.partners.friend.topics.job.beats.offer.replies.ask.cue` | Ask how they feel about it | どう思っているか聞く |  | Tanya perasaannya |
+| `mamak.partners.friend.topics.job.beats.offer.replies.ask.react[1]` | Good question. Fifty fifty. | いい質問だ。半々かな。 |  | Soalan bagus. Lima puluh lima puluh. |
+| `mamak.partners.friend.topics.job.beats.offer.replies.money.cue` | Ask about the salary first | 先に給料を聞く |  | Tanya gaji dahulu |
+| `mamak.partners.friend.topics.job.beats.offer.replies.money.react[1]` | Ha. Good money. That's not the problem. | はは。給料はいいんだ。問題はそこじゃなくて。 |  | Ha. Gajinya bagus. Bukan itu masalahnya. |
+| `mamak.partners.friend.topics.job.beats.offer.replies.money.off` | Fine between close friends, but it skips the feeling. The slow tea was a hint: ask about the person first. | 親しい友だちなら大丈夫ですが、気持ちを飛ばしています。お茶を飲まずに混ぜていたのがヒント。まず本人のことを聞きましょう。 | OK with close friends, but it skips the feelings. Stirring the tea without drinking was the hint. Ask about the person first. | Boleh antara kawan rapat, tetapi ia melangkau perasaan. Teh yang tidak diminum itu petunjuk: tanya tentang orangnya dahulu. |
+| `mamak.partners.friend.topics.job.beats.feel.say[1]` | My mother is alone here. And, you know, futsal. This. If I go, who eats with you? | 母さんはここで一人だし、それにフットサルとか、こういう時間とか。俺が行ったら、誰がお前と食うんだよ。 |  | Mak aku seorang di sini. Dan, tahulah, futsal. Lepak begini. Kalau aku pergi, siapa makan dengan kau? |
+| `mamak.partners.friend.topics.job.beats.feel.again` | It's my mother I worry about, you know? | やっぱり母さんのことが心配でさ。 |  | Mak aku yang aku risaukan, tahu? |
+| `mamak.partners.friend.topics.job.beats.feel.replies.listen.cue` | Show you understand, do not solve it | わかると伝える（解決しようとしない） |  | Tunjuk anda faham, jangan selesaikan |
+| `mamak.partners.friend.topics.job.beats.feel.replies.listen.note` | Short and slow is right here. A long clever answer would be about you; this one leaves room for your friend. | ここでは短く、ゆっくりが正解。長く気の利いた答えは自分の話になりますが、これなら友だちが話せます。 | Here short and slow is right. A long clever answer becomes about yourself, but this lets your friend talk. | Pendek dan perlahan itulah yang sesuai. Jawapan panjang yang bijak berkisar tentang anda; ini memberi ruang kepada kawan. |
+| `mamak.partners.friend.topics.job.beats.feel.replies.listen.react[1]` | Yeah. Thanks for not saying "follow your dreams". | うん。「夢を追え」とか言わないでくれて助かるよ。 |  | Ya. Terima kasih sebab tak cakap "kejar impian". |
+| `mamak.partners.friend.topics.job.beats.feel.replies.listen.set.heard` | yes | はい |  | ya |
+| `mamak.partners.friend.topics.job.beats.feel.replies.advice.cue` | Suggest trying it for a year | 一年だけ試すことを勧める |  | Cadangkan cuba setahun |
+| `mamak.partners.friend.topics.job.beats.feel.replies.advice.note` | "You could..." offers an idea; "You should..." gives an order. Friends who are deciding need the first. | 「You could...」は案を出す言い方、「You should...」は指示に聞こえます。迷っている友だちには前者を。 | "You could..." offers an idea, "You should..." sounds like an instruction. Use the former for a friend who is deciding. | "You could..." memberi idea; "You should..." seperti arahan. Kawan yang sedang berfikir memerlukan yang pertama. |
+| `mamak.partners.friend.topics.job.beats.feel.replies.advice.react[1]` | One year. Hmm. My mother said the same thing. | 一年か。うーん。母さんも同じこと言ってた。 |  | Setahun. Hmm. Mak aku pun cakap begitu. |
+| `mamak.partners.friend.topics.job.beats.feel.replies.advice.set.heard` | yes | はい |  | ya |
+| `mamak.partners.friend.topics.job.beats.feel.replies.joke.cue` | Joke, then be serious | 冗談のあとで真面目に話す |  | Bergurau, kemudian serius |
+| `mamak.partners.friend.topics.job.beats.feel.replies.joke.note` | "But seriously" is the bridge from joke to care. Use the joke to lighten the moment, not to leave it. | 「But seriously」は冗談から思いやりへの橋です。冗談は場を軽くするために使い、逃げるためには使いません。 | "But seriously" is a bridge from a joke to care. Use the joke to lighten the moment, not to run away. | "But seriously" ialah jambatan daripada gurauan kepada keprihatinan. Guna gurauan untuk meringankan suasana, bukan untuk mengelak. |
+| `mamak.partners.friend.topics.job.beats.feel.replies.joke.react[1]` | My gut says go. My stomach says stay near this roti. | 直感は「行け」。胃袋は「このロティの近くにいろ」。 |  | Gerak hati kata pergi. Perut kata duduk dekat roti ini. |
+| `mamak.partners.friend.topics.job.beats.feel.replies.joke.set.heard` | yes | はい |  | ya |
+| `mamak.partners.friend.topics.job.asks.when.cue` | Ask when they must decide | いつまでに決めるか聞く |  | Tanya bila perlu buat keputusan |
+| `mamak.partners.friend.topics.job.asks.when.answer[1]` | Friday. So this roti is very important. | 金曜。だからこのロティは大事なんだ。 |  | Jumaat. Jadi roti ini sangat penting. |
+| `mamak.partners.friend.topics.job.asks.what.cue` | Ask what the job is | どんな仕事か聞く |  | Tanya apa kerjanya |
+| `mamak.partners.friend.topics.job.asks.what.answer[1]` | Same thing as now, but the coffee machine works. | 今と同じ。でもコーヒーメーカーが壊れてない。 |  | Sama macam sekarang, tapi mesin kopinya berfungsi. |
+| `mamak.partners.friend.topics.job.later.thanks.say[1]` | Hey. About the job. Thanks for listening just now. | なあ、仕事の話だけど。さっきは聞いてくれてありがとう。 |  | Hei. Pasal kerja tadi. Terima kasih sebab dengar. |
+| `mamak.partners.friend.topics.job.later.thanks.replies.any.cue` | Say any time | いつでもと言う |  | Kata bila-bila masa |
+| `mamak.partners.friend.topics.job.later.thanks.replies.any.react[1]` | I would. But I'd charge you. | そうだな。でも有料だけどな。 |  | Memang. Tapi aku caj. |
+| `mamak.partners.friend.topics.job.later.thanks.replies.tell.cue` | Ask to be told what they decide | 決まったら教えてと言う |  | Minta diberitahu keputusannya |
+| `mamak.partners.friend.topics.job.later.thanks.replies.tell.note` | "Either way" tells your friend that both answers are fine with you. It is support without pushing. | 「Either way」は、どちらを選んでも応援すると伝えます。押しつけない励まし方です。 | "Either way" conveys that you support whichever they choose. It is encouragement without pushing. | "Either way" memberitahu kawan bahawa kedua-dua keputusan tidak mengapa. Sokongan tanpa mendesak. |
+| `mamak.partners.friend.topics.job.later.thanks.replies.tell.react[1]` | Either way, dinner. Deal. | どっちにしても飯な。決まり。 |  | Apa-apa pun, makan malam. Jadi. |
+| `mamak.partners.friend.topics.job.back` | The job... I don't know lah. | 仕事かあ…わかんないなあ。 |  | Kerja itu... entahlah. |
+| `mamak.partners.friend.topics.weekend.label` | Weekend plans | 週末の予定 |  | Rancangan hujung minggu |
+| `mamak.partners.friend.topics.weekend.open.plans.cue` | Ask about the weekend | 週末の予定を聞く |  | Tanya rancangan hujung minggu |
+| `mamak.partners.friend.topics.weekend.open.plans.react[1]` | I'm glad you asked. | よくぞ聞いてくれた。 |  | Bagus kau tanya. |
+| `mamak.partners.friend.topics.weekend.beats.ipoh.say[1]` | Saturday, Ipoh. Food trip. You, me, Arif. Yes or yes? | 土曜、イポー。食い倒れの旅。お前と俺とアリフ。行く？行くよな？ |  | Sabtu, Ipoh. Jalan-jalan cari makan. Kau, aku, Arif. Ya atau ya? |
+| `mamak.partners.friend.topics.weekend.beats.ipoh.again` | So, Ipoh. You didn't say yes. | で、イポー。まだ「行く」って聞いてないぞ。 |  | Jadi, Ipoh. Kau belum cakap ya. |
+| `mamak.partners.friend.topics.weekend.beats.ipoh.replies.yes.cue` | Say yes and ask what time | 行くと言って、時間を聞く |  | Setuju dan tanya masa |
+| `mamak.partners.friend.topics.weekend.beats.ipoh.replies.yes.note` | "You had me at food" means the word "food" was enough. It shows more excitement than "Yes, very much". | 「You had me at food」は「foodと聞いただけで決まり」という意味。「Yes, very much」よりわくわくが伝わります。 | "You had me at food" means "just hearing food decided it". It conveys more excitement than "Yes, very much". | "You had me at food" bermaksud perkataan "food" sudah cukup. Lebih teruja daripada "Yes, very much". |
+| `mamak.partners.friend.topics.weekend.beats.ipoh.replies.yes.react[1]` | Six am. Don't make that face. | 朝6時。そんな顔するなよ。 |  | Enam pagi. Jangan buat muka begitu. |
+| `mamak.partners.friend.topics.weekend.beats.ipoh.replies.no.cue` | Say you have to teach or work | 用事があると言う |  | Kata ada hal |
+| `mamak.partners.friend.topics.weekend.beats.ipoh.replies.no.note` | "I wish" is a whole refusal in two words: you want to go and you cannot. Friends need no longer explanation. | 「I wish」は2語で完全な断り。「行きたいけど行けない」が伝わります。友だちにはこれ以上の説明は不要です。 | "I wish" is a complete refusal in two words. "I want to go but can't" gets across. A friend needs no more explanation. | "I wish" ialah penolakan lengkap dalam dua patah kata: mahu, tetapi tidak dapat. Kawan tidak perlukan penjelasan lanjut. |
+| `mamak.partners.friend.topics.weekend.beats.ipoh.replies.no.react[1]` | Tell them you're sick. Food sick. | 病気だって言えよ。食いしん病。 |  | Cakap kau sakit. Sakit nak makan. |
+| `mamak.partners.friend.topics.weekend.beats.ipoh.replies.who.cue` | Ask who is driving | 誰が運転するか聞く |  | Tanya siapa memandu |
+| `mamak.partners.friend.topics.weekend.beats.ipoh.replies.who.react[1]` | Arif is driving. Bring a helmet. | アリフの運転だ。ヘルメット持参で。 |  | Arif memandu. Bawa topi keledar. |
+| `mamak.partners.friend.topics.weekend.beats.six.say[1]` | So, six at your place? | じゃあ、6時にお前の家でいい？ |  | Jadi, pukul enam di rumah kau? |
+| `mamak.partners.friend.topics.weekend.beats.six.replies.ok.cue` | Agree | いいと言う |  | Setuju |
+| `mamak.partners.friend.topics.weekend.beats.six.replies.ok.react[1]` | I'll call until you hate me. | 嫌になるまで電話するよ。 |  | Aku telefon sampai kau benci. |
+| `mamak.partners.friend.topics.weekend.beats.six.replies.ok.set.trip` | Ipoh | イポー |  | Ipoh |
+| `mamak.partners.friend.topics.weekend.beats.six.replies.later.cue` | Ask to go a little later | もう少し遅くしてと頼む |  | Minta lewat sedikit |
+| `mamak.partners.friend.topics.weekend.beats.six.replies.later.note` | "Six is a crime. Seven?" complains and offers in five words. With friends you can bargain like this; with a boss, never. | 「Six is a crime. Seven?」は5語で文句と提案。友だちとならこう交渉できますが、上司にはだめです。 | "Six is a crime. Seven?" is a complaint and a proposal in five words. You can bargain this way with friends, but not with a boss. | "Six is a crime. Seven?" merungut dan mencadang dalam lima patah kata. Dengan kawan boleh; dengan bos, jangan. |
+| `mamak.partners.friend.topics.weekend.beats.six.replies.later.react[1]` | Six thirty. Final offer. | 6時半。これ以上は無理。 |  | Enam setengah. Tawaran akhir. |
+| `mamak.partners.friend.topics.weekend.beats.six.replies.later.set.trip` | Ipoh | イポー |  | Ipoh |
+| `mamak.partners.friend.topics.weekend.beats.when.say[1]` | Then the week after? | じゃあ、その次の週は？ |  | Kalau begitu, minggu selepas itu? |
+| `mamak.partners.friend.topics.weekend.beats.when.replies.ok.cue` | Say that works | 大丈夫と言う |  | Kata boleh |
+| `mamak.partners.friend.topics.weekend.beats.when.replies.ok.react[1]` | Done. No more excuses. | 決まり。もう言い訳なしな。 |  | Jadi. Tiada alasan lagi. |
+| `mamak.partners.friend.topics.weekend.beats.when.replies.ok.set.trip` | Ipoh | イポー |  | Ipoh |
+| `mamak.partners.friend.topics.weekend.beats.when.replies.tell.cue` | Say you will let him know | また連絡すると言う |  | Kata akan beritahu |
+| `mamak.partners.friend.topics.weekend.beats.when.replies.tell.react[1]` | Ha! OK. Tell both of them it's for culture. | はは！両方に「文化体験だ」って言っとけ。 |  | Ha! Okey. Beritahu dua-dua, ini untuk budaya. |
+| `mamak.partners.friend.topics.weekend.asks.eat.cue` | Ask what to eat in Ipoh | イポーで何を食べるか聞く |  | Tanya makan apa di Ipoh |
+| `mamak.partners.friend.topics.weekend.asks.eat.answer[1]` | Bean sprout chicken, white coffee, then bean sprout chicken again. | もやしチキン、ホワイトコーヒー、そしてまたもやしチキン。 |  | Ayam taugeh, kopi putih, kemudian ayam taugeh lagi. |
+| `mamak.partners.friend.topics.weekend.later.bring.say[1]` | Oh, for {trip}: you bring snacks, OK? | あ、{trip}だけど、お菓子担当な。 |  | Oh, untuk {trip}: kau bawa makanan ringan, okey? |
+| `mamak.partners.friend.topics.weekend.later.bring.replies.ok.cue` | Agree, and suggest Japanese snacks | 日本のお菓子を持っていくと言う |  | Setuju, bawa snek Jepun |
+| `mamak.partners.friend.topics.weekend.later.bring.replies.ok.react[1]` | Now we're talking. | そうこなくっちゃ。 |  | Ha, macam itulah. |
+| `mamak.partners.friend.topics.weekend.later.bring.replies.why.cue` | Ask why you, joking | なんで自分がと冗談で聞く |  | Tanya kenapa anda, bergurau |
+| `mamak.partners.friend.topics.weekend.later.bring.replies.why.react[1]` | Two hours, no food. You want to see me like that? | 2時間、食べ物なし。そんな俺を見たいか？ |  | Dua jam tanpa makanan. Kau nak tengok aku begitu? |
+| `mamak.partners.friend.topics.weekend.back` | Right, the weekend. | そうそう、週末ね。 |  | Ya, hujung minggu itu. |
+| `mamak.partners.friend.topics.you.label` | How you have been | 最近のこと |  | Khabar anda |
+| `mamak.partners.friend.topics.you.beats.how.say[1]` | You look tired, you know. Work or love? | 疲れた顔してるぞ。仕事か、恋か？ |  | Kau nampak letih, tahu. Kerja atau cinta? |
+| `mamak.partners.friend.topics.you.beats.how.again` | Eh, you didn't answer. Work or love? | おい、答えてないぞ。仕事か恋か？ |  | Eh, kau belum jawab. Kerja atau cinta? |
+| `mamak.partners.friend.topics.you.beats.how.replies.work.cue` | Say work is busy | 仕事が忙しいと言う |  | Kata sibuk bekerja |
+| `mamak.partners.friend.topics.you.beats.how.replies.work.note` | "I'm three people at the moment" is an image, not a complaint. A picture gets a laugh and sympathy together. | 「I'm three people at the moment」は愚痴ではなく、たとえです。絵が浮かぶ言い方は、笑いと共感を同時に呼びます。 | "I'm three people at the moment" is a metaphor rather than a complaint. A picturesque phrase brings laughter and sympathy at once. | "I'm three people at the moment" ialah gambaran, bukan rungutan. Ia mengundang ketawa dan simpati serentak. |
+| `mamak.partners.friend.topics.you.beats.how.replies.work.react[1]` | Tell the three of you to rest. | その3人全員に休めって言っとけ。 |  | Suruh ketiga-tiga kau berehat. |
+| `mamak.partners.friend.topics.you.beats.how.replies.sleep.cue` | Say you just need sleep | 寝不足だと言う |  | Kata cuma kurang tidur |
+| `mamak.partners.friend.topics.you.beats.how.replies.sleep.react[1]` | One more episode! The biggest lie in the world. | 「あと1話だけ」！世界最大のうそだな。 |  | Satu episod lagi! Penipuan terbesar di dunia. |
+| `mamak.partners.friend.topics.you.beats.how.replies.fine.cue` | Say you are fine and turn it round | 元気だと言って、相手に聞き返す |  | Kata okey dan tanya balik |
+| `mamak.partners.friend.topics.you.beats.how.replies.fine.react[1]` | Me? Always beautiful. | 俺？いつでも男前よ。 |  | Aku? Sentiasa menawan. |
+| `mamak.partners.friend.topics.you.back` | OK, about you. | よし、お前の話な。 |  | Okey, pasal kau. |
+| `mamak.partners.friend.floor[1]` | *steals a piece of your roti* | （あなたのロティを一切れ盗む） |  | *mencuri secebis roti anda* |
+| `mamak.partners.friend.floor[2]` | So. Talk to me. | で、何か話せよ。 |  | Jadi. Ceritalah. |
+| `mamak.partners.friend.floor[3]` | Hmm. This curry, though. | うーん、このカレー、うまいな。 |  | Hmm. Kari ini, memang terbaik. |
+| `mamak.partners.friend.lost[1]` | Hah? Say again, my mouth was full. | は？もう一回、口がいっぱいで。 |  | Hah? Ulang, mulut aku penuh tadi. |
+| `mamak.partners.friend.lost[2]` | Wait, what? I lost you. | ん？ちょっとわからなかった。 |  | Sekejap, apa? Aku tak dapat tangkap. |
+| `mamak.partners.friend.moveOn[1]` | I have no idea what you said, but I support you. | 何言ってるかわからんけど、応援するよ。 |  | Aku tak faham kau cakap apa, tapi aku sokong. |
+| `mamak.partners.friend.wait[1]` | Loading... loading... | 読み込み中…読み込み中… |  | Memuatkan... memuatkan... |
+| `mamak.partners.friend.wait[2]` | Take your time. I have roti. | ゆっくりでいいよ。ロティあるし。 |  | Ambil masa kau. Aku ada roti. |
+| `mamak.partners.friend.dropped` | Eh, don't change the subject just now. | おい、さっき話そらしただろ。 |  | Eh, tadi kau ubah topik. |
+| `mamak.partners.friend.wrap` | OK lah, I need to go. My mother is calling already. | さて、そろそろ行くわ。母さんから電話だ。 |  | Okeylah, aku kena balik. Mak aku sudah telefon. |
+| `mamak.partners.friend.hold` | So early? Wait, wait, one thing. | もう？待って待って、一つだけ。 |  | Awalnya? Sekejap, satu perkara. |
+| `mamak.partners.friend.goodbye.bye.cue` | Say goodbye like a friend | 友だちらしく別れる |  | Ucap selamat macam kawan |
+| `mamak.partners.friend.goodbye.bye.note` | "Say hi to your mum" keeps the friendship wider than two people. Small messages like this matter more than a long goodbye. | 「Say hi to your mum」は、二人だけでなく家族まで気にかける言葉。長い別れの挨拶より、こういう一言が効きます。 | "Say hi to your mum" is a phrase that cares for the family beyond the two of you. Such a phrase works better than a long goodbye. | "Say hi to your mum" meluaskan persahabatan kepada keluarga. Pesanan kecil begini lebih bermakna daripada salam perpisahan yang panjang. |
+| `mamak.partners.friend.goodbye.bye.react[1]` | See you! Don't be late! | またな！遅れるなよ！ |  | Jumpa lagi! Jangan lambat! |
+| `mamak.partners.friend.goodbye.fun.cue` | Say it was good to talk | 話せてよかったと言う |  | Kata seronok berbual |
+| `mamak.partners.friend.goodbye.fun.react[1]` | Same time next week. You pay. | 来週も同じ時間。お前のおごりで。 |  | Minggu depan, masa sama. Kau bayar. |
+
+## free talk (en): 02-pantry
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `pantry.title` | The office pantry | 会社の給湯室 |  | Pantri pejabat |
+| `pantry.scene` | A coffee machine, two chairs and thin walls. Most talks here last three minutes. | コーヒーメーカー、椅子が二つ、薄い壁。ここでの会話はたいてい3分です。 |  | Mesin kopi, dua kerusi dan dinding nipis. Kebanyakan perbualan di sini tiga minit sahaja. |
+| `pantry.partners.boss.role` | Your manager | 上司 |  | Pengurus anda |
+| `pantry.partners.boss.about` | Busy, fair and a little shy about small talk. He uses pantry chats to find out how people really are. | 忙しく、公平で、雑談は少し苦手な人です。給湯室での立ち話で、みんなの本当の様子を知ろうとしています。 | Busy, fair, slightly bad at small talk. Tries to learn how everyone really is through chats in the pantry. | Sibuk, adil dan agak segan berbual kosong. Dia menggunakan perbualan di pantri untuk tahu keadaan sebenar orang. |
+| `pantry.partners.boss.style` | Relaxed but not careless. Short, positive, true: say how things are, name one problem with one idea, and let him go. | 気楽に、でも雑にならないように。短く、前向きに、正直に。状況を伝え、問題は解決案とセットで一つだけ。長く引き止めないこと。 | Relaxed but not sloppy. Short, positive, honest. Convey the situation, one problem paired with a solution. Do not hold him long. | Santai tetapi tidak cuai. Pendek, positif, jujur: beritahu keadaan, sebut satu masalah dengan satu idea, dan biarkan dia pergi. |
+| `pantry.partners.boss.situations.monday.label` | Monday morning coffee | 月曜の朝のコーヒー |  | Kopi pagi Isnin |
+| `pantry.partners.boss.situations.monday.scene` | Monday, 8:50 am. Mr Lim is waiting for the coffee machine. There are two minutes and no phone to hide behind. | 月曜、朝8時50分。リムさんがコーヒーを待っています。2分間、スマホに逃げることもできません。 |  | Isnin, 8:50 pagi. Encik Lim menunggu mesin kopi. Ada dua minit dan tiada telefon untuk bersembunyi. |
+| `pantry.partners.boss.situations.monday.hello` | Morning. Good weekend? | おはよう。週末はどうだった？ |  | Selamat pagi. Hujung minggu seronok? |
+| `pantry.partners.boss.situations.deadline.label` | Before a deadline | 締め切り前 |  | Sebelum tarikh akhir |
+| `pantry.partners.boss.situations.deadline.scene` | The client report is due tomorrow. Mr Lim looks up from his tea when you walk in. | お客さんへの報告書の締め切りは明日。給湯室に入ると、お茶を飲んでいたリムさんが顔を上げました。 |  | Laporan pelanggan perlu dihantar esok. Encik Lim memandang anda ketika anda masuk. |
+| `pantry.partners.boss.situations.deadline.hello` | Ah, just the person I wanted to see. | ああ、ちょうど会いたかったんだ。 |  | Ah, orang yang saya cari. |
+| `pantry.partners.boss.greet.morning.cue` | Say good morning | おはようと言う |  | Ucap selamat pagi |
+| `pantry.partners.boss.greet.morning.note` | A comment on something you both face (the machine) is easier for a shy boss than "How are you?" | 口べたな上司には、「お元気ですか」より、二人の目の前にあるもの（コーヒーメーカー）の話が楽です。 | For a boss who is not good at talking, something in front of both of you is easier than "how are you". | Komen tentang sesuatu di depan anda berdua (mesin itu) lebih mudah bagi bos yang segan daripada "How are you?" |
+| `pantry.partners.boss.greet.morning.react[1]` | Morning. Fine, fine. Once this coffee is ready. | おはよう。まあまあだよ。このコーヒーができればね。 |  | Selamat pagi. Baik, baik. Selepas kopi ini siap. |
+| `pantry.partners.boss.greet.hey.cue` | Greet him like a friend | 友だちのようにあいさつする |  | Sapa macam kawan |
+| `pantry.partners.boss.greet.hey.react[1]` | Er... not much is up. Good morning. | えー…特に何もないよ。おはよう。 |  | Er... tiada apa-apa. Selamat pagi. |
+| `pantry.partners.boss.topics.weekend.label` | The weekend | 週末 |  | Hujung minggu |
+| `pantry.partners.boss.topics.weekend.open.ask.cue` | Ask about his weekend first | 先に週末のことを聞く |  | Tanya hujung minggunya dahulu |
+| `pantry.partners.boss.topics.weekend.open.ask.react[1]` | Survived, yes. And yours? | なんとかね。君は？ |  | Selamat, ya. Awak pula? |
+| `pantry.partners.boss.topics.weekend.beats.yours.say[1]` | Did you do anything nice? | 何か楽しいことをした？ |  | Ada buat apa-apa yang seronok? |
+| `pantry.partners.boss.topics.weekend.beats.yours.again` | So, the weekend. Anything nice? | それで週末は、何かした？ |  | Jadi, hujung minggu. Ada yang seronok? |
+| `pantry.partners.boss.topics.weekend.beats.yours.replies.trip.cue` | Say you went somewhere, and ask back | 出かけたと言って、聞き返す |  | Kata anda berjalan, dan tanya balik |
+| `pantry.partners.boss.topics.weekend.beats.yours.replies.trip.note` | One detail and one question back: that is the whole recipe for small talk with a manager. | 具体的なことを一つ、そして質問を一つ返す。上司との雑談はこれで十分です。 | One specific thing, then one question back. This is enough for small talk with a boss. | Satu butiran dan satu soalan balas: itulah resipi berbual dengan pengurus. |
+| `pantry.partners.boss.topics.weekend.beats.yours.replies.trip.react[1]` | I assembled a cupboard. It leans a little. | 棚を組み立てたよ。少し傾いてるけど。 |  | Saya pasang almari. Senget sikit. |
+| `pantry.partners.boss.topics.weekend.beats.yours.replies.trip.set.shelf` | the cupboard | あの棚 |  | almari itu |
+| `pantry.partners.boss.topics.weekend.beats.yours.replies.rest.cue` | Say you rested | 休んだと言う |  | Kata berehat |
+| `pantry.partners.boss.topics.weekend.beats.yours.replies.rest.react[1]` | Good. I tell people to do that. I never do it. | いいね。みんなにそう勧めてるけど、自分はできない。 |  | Bagus. Saya suruh orang buat begitu. Saya sendiri tak buat. |
+| `pantry.partners.boss.topics.weekend.beats.yours.replies.fine.cue` | Answer with one word | 一言だけ答える |  | Jawab satu perkataan |
+| `pantry.partners.boss.topics.weekend.beats.yours.replies.fine.react[1]` | Good. Good. | そうか。よかった。 |  | Bagus. Bagus. |
+| `pantry.partners.boss.topics.weekend.beats.yours.replies.fine.off` | Correct, but the talk stops and he has to start again. Add one small thing: "Fine, thanks. I finally tried that noodle place." | 正しいですが会話が止まり、相手がまた話題を探すことに。小さなことを一つ足しましょう。"Fine, thanks. I finally tried that noodle place." | Correct but the talk stops, and the other person has to look for a topic again. Add one small thing. | Betul, tetapi perbualan terhenti dan dia terpaksa mula semula. Tambah satu perkara kecil: "Fine, thanks. I finally tried that noodle place." |
+| `pantry.partners.boss.topics.weekend.asks.his.cue` | Ask about his weekend | 彼の週末を聞く |  | Tanya hujung minggunya |
+| `pantry.partners.boss.topics.weekend.asks.his.note` | "Did you actually rest?" shows you know he works too much. The word "actually" carries the care. | 「Did you actually rest?」は、働きすぎを知っているという気づかい。actuallyの一語に思いやりがこもります。 | "Did you actually rest?" is consideration showing you know he overworks. The one word actually carries care. | "Did you actually rest?" menunjukkan anda tahu dia terlalu banyak bekerja. Perkataan "actually" membawa keprihatinan itu. |
+| `pantry.partners.boss.topics.weekend.asks.his.answer[1]` | My daughter made me watch the same cartoon four times. | 娘に同じアニメを4回見せられたよ。 |  | Anak saya suruh saya tengok kartun yang sama empat kali. |
+| `pantry.partners.boss.topics.weekend.later.lean.say[1]` | I looked at {shelf} again this morning. It leans more. | 今朝また{shelf}を見たんだが、もっと傾いてた。 |  | Saya tengok {shelf} lagi pagi tadi. Makin senget. |
+| `pantry.partners.boss.topics.weekend.later.lean.replies.joke.cue` | Make a gentle joke | やさしく冗談を言う |  | Bergurau dengan lembut |
+| `pantry.partners.boss.topics.weekend.later.lean.replies.joke.note` | Blame the floor, not the boss. A joke with a manager should always let him win. | 悪いのは床で、上司ではありません。上司との冗談は、相手が得をする形に。 | It is the floor that is bad, not the boss. A joke with a boss should be in a form where he comes off well. | Salahkan lantai, bukan bos. Gurauan dengan pengurus mesti membiarkan dia menang. |
+| `pantry.partners.boss.topics.weekend.later.lean.replies.joke.react[1]` | Ha! I'll tell my wife you said so. | はは！妻に君がそう言ったと伝えるよ。 |  | Ha! Saya beritahu isteri saya awak yang cakap. |
+| `pantry.partners.boss.topics.weekend.later.lean.replies.help.cue` | Offer a tip | コツを伝える |  | Beri petua |
+| `pantry.partners.boss.topics.weekend.later.lean.replies.help.react[1]` | Card. That's cheaper than a new cupboard. | 厚紙か。新しい棚より安いな。 |  | Kadbod. Lebih murah daripada almari baharu. |
+| `pantry.partners.boss.topics.weekend.back` | Ah, yes, the weekend. Long ago now. | ああ、週末ね。もう昔のことみたいだ。 |  | Ah ya, hujung minggu. Rasa lama sudah. |
+| `pantry.partners.boss.topics.report.label` | The client report | お客さんへの報告書 |  | Laporan pelanggan |
+| `pantry.partners.boss.topics.report.open.update.cue` | Give him a quick update | 手短に報告する |  | Beri kemas kini ringkas |
+| `pantry.partners.boss.topics.report.open.update.note` | Naming the length ("thirty seconds") is the politest thing you can offer a busy person. Then keep to it. | 長さを言うこと（30秒）が、忙しい人への一番の礼儀です。そして、必ず守りましょう。 | Saying the length, 30 seconds, is the best courtesy to a busy person. And always keep to it. | Menyebut tempoh ("thirty seconds") ialah perkara paling sopan untuk orang sibuk. Kemudian patuhilah. |
+| `pantry.partners.boss.topics.report.open.update.react[1]` | Please. | どうぞ。 |  | Silakan. |
+| `pantry.partners.boss.topics.report.beats.status.say[1]` | How is the report coming along? | 報告書の進み具合は？ |  | Bagaimana kemajuan laporan itu? |
+| `pantry.partners.boss.topics.report.beats.status.again` | And the report? Are we all right for tomorrow? | それで報告書は？明日は大丈夫かな？ |  | Dan laporan itu? Esok okey? |
+| `pantry.partners.boss.topics.report.beats.status.replies.ontrack.cue` | Say it is on track, and what is left | 順調だと言い、残りを伝える |  | Kata berjalan lancar, dan apa yang tinggal |
+| `pantry.partners.boss.topics.report.beats.status.replies.ontrack.note` | Status, what is left, when: three facts in one breath. He can stop thinking about it, which is what he wanted. | 状況、残り、期限。三つを一息で。上司は安心してその件を忘れられます。それが一番の望みです。 | Status, remainder, deadline. Three in one breath. The boss can relax and forget the matter. That is what he wants most. | Status, baki, bila: tiga fakta dalam satu nafas. Dia boleh berhenti memikirkannya, itulah yang dia mahu. |
+| `pantry.partners.boss.topics.report.beats.status.replies.ontrack.react[1]` | By four is good. I'll read it on the train. | 4時までなら助かる。電車で読むよ。 |  | Pukul empat bagus. Saya baca dalam tren. |
+| `pantry.partners.boss.topics.report.beats.status.replies.ontrack.set.when` | four o'clock | 4時 |  | pukul empat |
+| `pantry.partners.boss.topics.report.beats.status.replies.late.cue` | Say there is a problem, with an idea | 問題を、案と一緒に伝える |  | Sebut masalah bersama satu idea |
+| `pantry.partners.boss.topics.report.beats.status.replies.late.note` | Bad news travels best with a plan and a time. "If... I'd..." asks for his OK, not for him to solve it. | 悪い知らせは、計画と時間とセットで。「If... I'd...」なら、解決ではなく承認だけを求められます。 | Bad news goes with a plan and a time. With "If... I'd..." you ask only for approval, not for a solution. | Berita buruk sampai dengan baik bersama rancangan dan masa. "If... I'd..." meminta persetujuannya, bukan supaya dia menyelesaikannya. |
+| `pantry.partners.boss.topics.report.beats.status.replies.late.react[1]` | Good that you told me now. Send it with a note if you must. | 今言ってくれてよかった。必要なら注記をつけて送っていい。 |  | Bagus awak beritahu sekarang. Hantar dengan nota kalau perlu. |
+| `pantry.partners.boss.topics.report.beats.status.replies.late.set.when` | noon | 正午 |  | tengah hari |
+| `pantry.partners.boss.topics.report.beats.status.replies.vague.cue` | Say you are doing your best | 頑張っていますと言う |  | Kata sedang cuba sedaya upaya |
+| `pantry.partners.boss.topics.report.beats.status.replies.vague.react[1]` | I'm sure you are. But will it be ready? | それはわかってる。でも間に合うの？ |  | Saya tahu. Tapi siap tak nanti? |
+| `pantry.partners.boss.topics.report.beats.status.replies.vague.off` | "I'll do my best" comforts people in Japanese, but an English-speaking manager hears "maybe not". Give a time instead. | 「頑張ります」は日本語では安心を与えますが、英語の上司には「無理かも」と聞こえます。時間を伝えましょう。 | "I'll do my best" gives reassurance in Japanese, but to an English-speaking boss it sounds like "maybe impossible". Give a time. | "I'll do my best" melegakan dalam bahasa Jepun, tetapi pengurus berbahasa Inggeris mendengar "mungkin tidak". Beri masa. |
+| `pantry.partners.boss.topics.report.beats.ready.say[1]` | Give me a time. Even a rough one. | 時間を教えて。大体でいい。 |  | Beri saya masa. Anggaran pun boleh. |
+| `pantry.partners.boss.topics.report.beats.ready.replies.four.cue` | Give a time | 時間を伝える |  | Beri masa |
+| `pantry.partners.boss.topics.report.beats.ready.replies.four.react[1]` | Four. Thank you. Now I can enjoy my tea. | 4時だね。ありがとう。これで安心してお茶が飲める。 |  | Pukul empat. Terima kasih. Sekarang boleh saya nikmati teh. |
+| `pantry.partners.boss.topics.report.beats.ready.replies.four.set.when` | four o'clock | 4時 |  | pukul empat |
+| `pantry.partners.boss.topics.report.beats.ready.replies.help.cue` | Ask for help with one part | 一部だけ手伝いを頼む |  | Minta bantuan untuk satu bahagian |
+| `pantry.partners.boss.topics.report.beats.ready.replies.help.note` | "Four, if..." puts the promise first and the need second. It sounds in control, even while asking for help. | 「Four, if...」は約束が先、必要なものが後。助けを頼みながらも、落ち着いて聞こえます。 | "Four, if..." puts the promise first, the need after. Even while asking for help, you sound composed. | "Four, if..." meletakkan janji dahulu dan keperluan kemudian. Kedengaran terkawal walaupun meminta bantuan. |
+| `pantry.partners.boss.topics.report.beats.ready.replies.help.react[1]` | Ask Farah. Tell her I said yes. | ファラに頼んで。私がいいと言ったと伝えて。 |  | Minta Farah. Beritahu dia saya setuju. |
+| `pantry.partners.boss.topics.report.beats.ready.replies.help.set.when` | four o'clock | 4時 |  | pukul empat |
+| `pantry.partners.boss.topics.report.asks.need.cue` | Ask what he needs most from it | 何を一番重視するか聞く |  | Tanya apa yang paling penting |
+| `pantry.partners.boss.topics.report.asks.need.note` | A concrete "if" question gets a clear answer from a busy person, where "Any comments?" gets "Looks fine". | 忙しい人には、具体的な「もし」の質問が効きます。「Any comments?」だと「いいんじゃない」で終わりがちです。 | For busy people a concrete "if" question works. With "Any comments?" it tends to end with "looks fine". | Soalan "if" yang konkrit mendapat jawapan jelas daripada orang sibuk; "Any comments?" mendapat "Looks fine". |
+| `pantry.partners.boss.topics.report.asks.need.answer[1]` | The costs. They always go to the costs first. | 費用だ。必ず費用から見るからね。 |  | Kosnya. Mereka selalu tengok kos dahulu. |
+| `pantry.partners.boss.topics.report.later.sure.say[1]` | So, {when} for the report. I'm writing it down. | じゃあ報告書は{when}だね。メモしておく。 |  | Jadi, {when} untuk laporan. Saya catat. |
+| `pantry.partners.boss.topics.report.later.sure.replies.yes.cue` | Confirm | はいと確認する |  | Sahkan |
+| `pantry.partners.boss.topics.report.later.sure.replies.yes.note` | "Before then, not after" promises no surprises. Managers remember that more than the report. | 「後ではなく前に」は、不意打ちはしないという約束。上司は報告書より、それを覚えています。 | "Before, not after" is a promise of no surprises. The boss remembers that more than the report. | "Before then, not after" menjanjikan tiada kejutan. Pengurus lebih mengingati itu daripada laporan. |
+| `pantry.partners.boss.topics.report.later.sure.replies.yes.react[1]` | That's all I ask. | それで十分だ。 |  | Itu saja yang saya minta. |
+| `pantry.partners.boss.topics.report.later.sure.replies.more.cue` | Ask for a little more time | 少し時間をもらう |  | Minta masa sedikit lagi |
+| `pantry.partners.boss.topics.report.later.sure.replies.more.react[1]` | One hour. For fresh eyes, OK. | 1時間ね。見直しのためなら、いいよ。 |  | Satu jam. Untuk semakan, okey. |
+| `pantry.partners.boss.topics.report.back` | Back to the report, then. | じゃあ報告書の話に戻ろう。 |  | Balik kepada laporan, kalau begitu. |
+| `pantry.partners.boss.topics.leave.label` | Asking for a day off | 休みを頼む |  | Minta cuti |
+| `pantry.partners.boss.topics.leave.open.off.cue` | Ask for a day off | 休みを頼む |  | Minta cuti sehari |
+| `pantry.partners.boss.topics.leave.open.off.note` | "I was hoping..." and "Is now a bad time?" both leave him in charge of the moment. That softness costs nothing. | 「I was hoping...」と「Is now a bad time?」は、どちらも主導権を相手に渡します。ひと手間のやわらかさです。 | Both hand the initiative to the other person. It is softness for a small effort. | "I was hoping..." dan "Is now a bad time?" membiarkan dia mengawal masa itu. Kelembutan itu percuma. |
+| `pantry.partners.boss.topics.leave.open.off.react[1]` | Now is fine. | 今で大丈夫だよ。 |  | Sekarang boleh. |
+| `pantry.partners.boss.topics.leave.beats.when.say[1]` | Which day? | いつ？ |  | Hari apa? |
+| `pantry.partners.boss.topics.leave.beats.when.again` | And the day off, which day was it? | それで休みは、いつだっけ？ |  | Dan cuti itu, hari apa tadi? |
+| `pantry.partners.boss.topics.leave.beats.when.replies.friday.cue` | Say which day, and how work is covered | 日と、仕事の引き継ぎを伝える |  | Sebut hari dan siapa ganti |
+| `pantry.partners.boss.topics.leave.beats.when.replies.friday.note` | The cover plan does the persuading. He never needs to ask "But what about...?" | 引き継ぎの計画が、一番の説得になります。「でも、あれは？」と聞かれずにすみます。 | The handover plan is the best persuasion. You avoid being asked "but what about...?" | Rancangan gantian itulah yang meyakinkan. Dia tidak perlu bertanya "Tapi bagaimana dengan...?" |
+| `pantry.partners.boss.topics.leave.beats.when.replies.friday.react[1]` | If Daniel is covering, no problem. Enjoy. | ダニエルが代わるなら問題ない。楽しんで。 |  | Kalau Daniel ganti, tiada masalah. Bercutilah. |
+| `pantry.partners.boss.topics.leave.beats.when.replies.friday.set.off` | Friday | 金曜 |  | hari Jumaat |
+| `pantry.partners.boss.topics.leave.beats.when.replies.reason.cue` | Say it is a family matter | 家の用事だと言う |  | Kata urusan keluarga |
+| `pantry.partners.boss.topics.leave.beats.when.replies.reason.note` | "Nothing serious" stops him from worrying and from asking. You owe no more detail than that. | 「Nothing serious」で心配も質問も防げます。それ以上説明する必要はありません。 | With "Nothing serious" you prevent both worry and questions. You need not explain more. | "Nothing serious" menghalang dia daripada risau dan bertanya. Anda tidak perlu memberi butiran lagi. |
+| `pantry.partners.boss.topics.leave.beats.when.replies.reason.react[1]` | Of course. Take the day. | もちろん。休んで。 |  | Sudah tentu. Ambillah cuti. |
+| `pantry.partners.boss.topics.leave.beats.when.replies.reason.set.off` | Friday | 金曜 |  | hari Jumaat |
+| `pantry.partners.boss.topics.howru.label` | How work is going | 仕事の調子 |  | Keadaan kerja |
+| `pantry.partners.boss.topics.howru.beats.load.say[1]` | You've been staying late. Is it too much? | 遅くまで残っているね。仕事が多すぎる？ |  | Awak asyik balik lewat. Terlalu banyak kerja ke? |
+| `pantry.partners.boss.topics.howru.beats.load.again` | You didn't say: is the work too much? | さっきの答えがまだだ。仕事、多すぎる？ |  | Awak belum jawab: kerja terlalu banyak? |
+| `pantry.partners.boss.topics.howru.beats.load.replies.honest.cue` | Be honest, and suggest one change | 正直に言って、一つ提案する |  | Jujur, dan cadangkan satu perubahan |
+| `pantry.partners.boss.topics.howru.beats.load.replies.honest.note` | "If one thing could slip, I'd pick..." gives him a choice he can make in a second. A complaint gives him a problem. | 「If one thing could slip, I'd pick...」なら、上司は一秒で決められます。不満だけだと、問題を渡すことになります。 | With "If one thing could slip, I'd pick..." the boss can decide in a second. With only a complaint you hand him a problem. | "If one thing could slip, I'd pick..." memberinya pilihan yang boleh dibuat sesaat. Rungutan pula memberinya masalah. |
+| `pantry.partners.boss.topics.howru.beats.load.replies.honest.react[1]` | The newsletter can wait. Thank you for telling me. | ニュースレターは後でいい。言ってくれてありがとう。 |  | Surat berita boleh tunggu. Terima kasih sebab beritahu. |
+| `pantry.partners.boss.topics.howru.beats.load.replies.honest.set.wait` | the newsletter | ニュースレター |  | surat berita |
+| `pantry.partners.boss.topics.howru.beats.load.replies.ok.cue` | Say you are fine | 大丈夫ですと言う |  | Kata okey |
+| `pantry.partners.boss.topics.howru.beats.load.replies.ok.react[1]` | Good. But go home before me today. | よかった。でも今日は私より先に帰ること。 |  | Bagus. Tapi hari ini balik sebelum saya. |
+| `pantry.partners.boss.topics.howru.later.news.say[1]` | I told them {wait} moves to January. | {wait}は1月に延ばすと伝えておいたよ。 |  | Saya sudah beritahu mereka, {wait} dialihkan ke Januari. |
+| `pantry.partners.boss.topics.howru.later.news.replies.thanks.cue` | Thank him, briefly | 短くお礼を言う |  | Ucap terima kasih ringkas |
+| `pantry.partners.boss.topics.howru.later.news.replies.thanks.react[1]` | Quick is my only talent. | 早いのだけが取り柄でね。 |  | Pantas saja kebolehan saya. |
+| `pantry.partners.boss.topics.howru.later.news.replies.sorry.cue` | Apologise for the trouble | 迷惑をかけたと謝る |  | Minta maaf kerana menyusahkan |
+| `pantry.partners.boss.topics.howru.later.news.replies.sorry.react[1]` | What trouble? It was one email. | 迷惑？メール一通だよ。 |  | Susah apa? Satu e-mel saja. |
+| `pantry.partners.boss.topics.howru.later.news.replies.sorry.off` | When someone helps you, English wants thanks, not "sorry". "Thank you, that really helps" makes him glad he did it. | 助けてもらったとき、英語では「すみません」ではなくお礼を。"Thank you, that really helps." なら相手もうれしくなります。 | When helped, in English say thanks rather than sorry. With "Thank you, that really helps." the other person is happy too. | Apabila dibantu, bahasa Inggeris mahukan terima kasih, bukan "sorry". "Thank you, that really helps" membuat dia gembira. |
+| `pantry.partners.boss.floor[1]` | *waits for the machine* It's slow today. | （コーヒーを待ちながら）今日は遅いな。 |  | *menunggu mesin* Lambat hari ini. |
+| `pantry.partners.boss.floor[2]` | Hmm. So. | うーん、それで。 |  | Hmm. Jadi. |
+| `pantry.partners.boss.lost[1]` | Sorry, say that again? | ごめん、もう一度？ |  | Maaf, ulang sekali lagi? |
+| `pantry.partners.boss.lost[2]` | I didn't quite follow. What do you mean? | ちょっとわからなかった。どういう意味？ |  | Saya kurang faham. Maksudnya? |
+| `pantry.partners.boss.moveOn[1]` | I see. Let me think about that. | なるほど。考えておくよ。 |  | Begitu. Biar saya fikirkan. |
+| `pantry.partners.boss.wait[1]` | Take your time. The coffee isn't ready. | ゆっくりでいいよ。コーヒーもまだだし。 |  | Ambil masa. Kopi pun belum siap. |
+| `pantry.partners.boss.dropped` | Going back to what I asked. | さっき聞いたことだけど。 |  | Berbalik kepada soalan saya tadi. |
+| `pantry.partners.boss.wrap` | Right. I have a meeting at nine. | さて、9時から会議だ。 |  | Baik. Saya ada mesyuarat pukul sembilan. |
+| `pantry.partners.boss.hold` | Oh, before you go. | あ、行く前に。 |  | Oh, sebelum awak pergi. |
+| `pantry.partners.boss.goodbye.day.cue` | Wish him a good day | よい一日をと言う |  | Ucap selamat bekerja |
+| `pantry.partners.boss.goodbye.day.note` | "I'll let you get to..." ends the talk for his benefit, not yours. It is the smoothest exit with someone senior. | 「I'll let you get to...」は相手のために話を終える言い方。目上の人との、一番なめらかな終わり方です。 | "I'll let you get to..." ends the talk for the other person's sake. It is the smoothest ending with a superior. | "I'll let you get to..." menamatkan perbualan demi dia, bukan anda. Inilah cara paling lancar dengan orang atasan. |
+| `pantry.partners.boss.goodbye.day.react[1]` | Thank you. You too. | ありがとう。君もね。 |  | Terima kasih. Awak juga. |
+| `pantry.partners.boss.goodbye.thanks.cue` | Thank him for his time | 時間のお礼を言う |  | Ucap terima kasih atas masanya |
+| `pantry.partners.boss.goodbye.thanks.react[1]` | Any time. Well, any time before nine. | いつでも。まあ、9時前ならね。 |  | Bila-bila masa. Maksud saya, sebelum pukul sembilan. |
+| `pantry.partners.newbie.role` | A new colleague | 新しい同僚 |  | Rakan sekerja baharu |
+| `pantry.partners.newbie.about` | Started on Monday and knows nobody. Has many questions but does not want to be a burden. | 月曜に入社したばかりで、知り合いがいません。聞きたいことは多いけれど、迷惑をかけたくないと思っています。 | Joined on Monday, knows no one. Has many things to ask but does not want to be a bother. | Mula bekerja hari Isnin dan tidak mengenali sesiapa. Banyak soalan tetapi tidak mahu menyusahkan orang. |
+| `pantry.partners.newbie.style` | You are the host this time. Offer small useful things, share one mistake of your own, and make it easy to ask again. | 今回はあなたが迎える側です。小さくて役立つことを教え、自分の失敗談を一つ話し、また聞きやすい雰囲気を作りましょう。 | This time you are the host. Teach small useful things, tell one failure of your own, and make it easy to ask again. | Kali ini andalah tuan rumah. Tawarkan perkara kecil yang berguna, ceritakan satu kesilapan sendiri, dan mudahkan dia bertanya lagi. |
+| `pantry.partners.newbie.situations.lost.label` | Lost in the pantry | 給湯室で困っている |  | Keliru di pantri |
+| `pantry.partners.newbie.situations.lost.scene` | Farah is standing in front of the coffee machine, pressing the same button again and again. | ファラがコーヒーメーカーの前で、同じボタンを何度も押しています。 |  | Farah berdiri di depan mesin kopi, menekan butang yang sama berulang kali. |
+| `pantry.partners.newbie.situations.lost.hello` | Sorry, is this machine broken, or is it me? | すみません、この機械、壊れてます？それとも私のせい？ |  | Maaf, mesin ini rosak, atau saya yang salah? |
+| `pantry.partners.newbie.situations.lunch.label` | Eating alone | 一人でお昼 |  | Makan seorang diri |
+| `pantry.partners.newbie.situations.lunch.scene` | Farah is having lunch alone in the pantry, looking at a phone that has no messages. | ファラが給湯室で一人でお昼を食べながら、通知のないスマホを見ています。 |  | Farah makan tengah hari seorang diri di pantri, memandang telefon yang tiada mesej. |
+| `pantry.partners.newbie.situations.lunch.hello` | Oh, hi. Did you want this table? | あ、こんにちは。この席、使いますか？ |  | Oh, hai. Awak nak guna meja ini? |
+| `pantry.partners.newbie.greet.intro.cue` | Introduce yourself | 自己紹介する |  | Perkenalkan diri |
+| `pantry.partners.newbie.greet.intro.note` | A small joke about yourself lowers the wall for a nervous newcomer. She now has something to tease you about. | 自分をネタにした小さな冗談で、緊張している新人の壁が下がります。相手もからかいやすくなります。 | A small joke about yourself lowers the wall for a nervous newcomer. It becomes easier for them to tease you too. | Gurauan kecil tentang diri merendahkan tembok bagi orang baharu yang gementar. Kini dia ada bahan untuk mengusik anda. |
+| `pantry.partners.newbie.greet.intro.react[1]` | Yes! Hi! Finally, a name to go with the... keyboard. | はい！やっとお顔とキーボードの音が一致しました。 |  | Ya! Hai! Akhirnya, kenal juga orang di sebalik... papan kekunci itu. |
+| `pantry.partners.newbie.greet.week.cue` | Ask how her first week is going | 最初の週はどうか聞く |  | Tanya minggu pertamanya |
+| `pantry.partners.newbie.greet.week.react[1]` | Good! I think. I've met forty people and remember three. | いい感じです！たぶん。40人に会って、覚えたのは3人です。 |  | Baik! Rasanya. Saya jumpa empat puluh orang dan ingat tiga. |
+| `pantry.partners.newbie.topics.machine.label` | The coffee machine | コーヒーメーカー |  | Mesin kopi |
+| `pantry.partners.newbie.topics.machine.open.coffee.cue` | Offer to make her a coffee | コーヒーをいれようかと言う |  | Tawar buatkan kopi |
+| `pantry.partners.newbie.topics.machine.open.coffee.react[1]` | Yes, please! I've been scared of that machine. | お願いします！あの機械、怖くて。 |  | Ya, tolong! Saya takut dengan mesin itu. |
+| `pantry.partners.newbie.topics.machine.beats.how.say[1]` | I pressed the green one. Four times. Nothing. | 緑のボタンを押したんです。4回。何も起きません。 |  | Saya tekan yang hijau. Empat kali. Tiada apa-apa. |
+| `pantry.partners.newbie.topics.machine.beats.how.again` | So, this machine. What do I do? | それで、この機械、どうすればいいですか？ |  | Jadi, mesin ini. Apa saya patut buat? |
+| `pantry.partners.newbie.topics.machine.beats.how.replies.show.cue` | Show her how it works | 使い方を教える |  | Tunjuk caranya |
+| `pantry.partners.newbie.topics.machine.beats.how.replies.show.note` | "Nobody tells you" takes the blame away from her. The machine is strange; she is not slow. | 「Nobody tells you（誰も教えてくれない）」で、彼女のせいではなくなります。変なのは機械のほうです。 | With "Nobody tells you" it is no longer her fault. What is strange is the machine. | "Nobody tells you" membuang rasa bersalah daripadanya. Mesin itu yang pelik; dia tidak lembap. |
+| `pantry.partners.newbie.topics.machine.beats.how.replies.show.react[1]` | Red first! Why is red first? | 赤が先！なんで赤が先なんですか？ |  | Merah dahulu! Kenapa merah dahulu? |
+| `pantry.partners.newbie.topics.machine.beats.how.replies.show.set.coffee` | red, wait, green | 赤、待つ、緑 |  | merah, tunggu, hijau |
+| `pantry.partners.newbie.topics.machine.beats.how.replies.me.cue` | Say it took you a week too | 自分も一週間かかったと言う |  | Kata anda pun ambil seminggu |
+| `pantry.partners.newbie.topics.machine.beats.how.replies.me.note` | Your own small failure is the best welcome gift. It tells her that asking is normal here. | 自分の小さな失敗談は、最高の歓迎です。ここでは聞いてもいいんだ、と伝わります。 | Your own small failure story is the best welcome. It conveys it is fine to ask here. | Kegagalan kecil anda ialah hadiah selamat datang terbaik. Ia memberitahunya bahawa bertanya itu biasa di sini. |
+| `pantry.partners.newbie.topics.machine.beats.how.replies.me.react[1]` | Really? That makes me feel so much better. | 本当ですか？すごく気が楽になりました。 |  | Betul? Lega rasanya. |
+| `pantry.partners.newbie.topics.machine.beats.how.replies.me.set.coffee` | red, wait, green | 赤、待つ、緑 |  | merah, tunggu, hijau |
+| `pantry.partners.newbie.topics.machine.beats.how.replies.read.cue` | Tell her to read the sign | 張り紙を読むように言う |  | Suruh baca notis |
+| `pantry.partners.newbie.topics.machine.beats.how.replies.read.react[1]` | Oh. Yes. Sorry. | あ。はい。すみません。 |  | Oh. Ya. Maaf. |
+| `pantry.partners.newbie.topics.machine.beats.how.replies.read.off` | Correct and cold. She will not ask you a second question. Point to the sign and smile: "It's on the sign, but nobody can read it." | 正しいけれど冷たく、もう質問してもらえません。張り紙を指しつつ笑顔で。"It's on the sign, but nobody can read it." | Correct but cold, and she will no longer ask you. Point at the sign with a smile. | Betul tetapi dingin. Dia tidak akan bertanya lagi. Tunjuk notis sambil senyum: "It's on the sign, but nobody can read it." |
+| `pantry.partners.newbie.topics.machine.later.memo.say[1]` | OK, let me check I've got it: {coffee}? | 確認していいですか。{coffee}、ですよね？ |  | Okey, biar saya semak: {coffee}? |
+| `pantry.partners.newbie.topics.machine.later.memo.replies.yes.cue` | Say yes, she is an expert now | そのとおり、もう達人だと言う |  | Ya, sekarang dia pakar |
+| `pantry.partners.newbie.topics.machine.later.memo.replies.yes.react[1]` | I'm putting that on my CV. | 履歴書に書いておきます。 |  | Saya nak letak dalam resume. |
+| `pantry.partners.newbie.topics.machine.later.memo.replies.extra.cue` | Add one more tip | もう一つコツを教える |  | Tambah satu petua |
+| `pantry.partners.newbie.topics.machine.later.memo.replies.extra.react[1]` | Noted. Never at nine. | 了解です。9時は避けます。 |  | Faham. Jangan pukul sembilan. |
+| `pantry.partners.newbie.topics.machine.back` | That machine is still looking at me. | あの機械、まだ私を見てます。 |  | Mesin itu masih memandang saya. |
+| `pantry.partners.newbie.topics.first.label` | Her first week | 最初の一週間 |  | Minggu pertamanya |
+| `pantry.partners.newbie.topics.first.open.join.cue` | Ask if you can join her | 一緒にいいか聞く |  | Tanya boleh duduk bersama |
+| `pantry.partners.newbie.topics.first.open.join.react[1]` | Please, ruin it! | どうぞ、にぎやかにしてください！ |  | Silakan, riuhkan! |
+| `pantry.partners.newbie.topics.first.beats.feel.say[1]` | Can I be honest? I feel like I'm always in the way. | 正直に言っていいですか？いつも邪魔してる気がして。 |  | Boleh saya jujur? Saya rasa macam sentiasa menghalang orang. |
+| `pantry.partners.newbie.topics.first.beats.feel.again` | Do you ever feel in the way here? | ここで邪魔してるなって思うこと、ありますか？ |  | Awak pernah rasa menghalang orang di sini? |
+| `pantry.partners.newbie.topics.first.beats.feel.replies.normal.cue` | Say everyone feels that at first | 最初はみんなそうだと言う |  | Kata semua orang rasa begitu |
+| `pantry.partners.newbie.topics.first.beats.feel.replies.normal.note` | Comfort plus one tiny secret. "Everyone does" alone can sound like "stop complaining"; the biscuits make it kind. | 慰めに、小さな秘密を一つ。「みんなそう」だけだと「文句を言うな」にも聞こえますが、ビスケットの話で温かくなります。 | Comfort plus one small secret. Only "everyone does" can sound like "don't complain", but the biscuit makes it warm. | Pujukan serta satu rahsia kecil. "Everyone does" sahaja boleh berbunyi "jangan merungut"; biskut itu menjadikannya baik hati. |
+| `pantry.partners.newbie.topics.first.beats.feel.replies.normal.react[1]` | There are good biscuits? | おいしいビスケットがあるんですか？ |  | Ada biskut sedap ke? |
+| `pantry.partners.newbie.topics.first.beats.feel.replies.normal.set.biscuits` | the good biscuits | おいしいビスケット |  | biskut sedap itu |
+| `pantry.partners.newbie.topics.first.beats.feel.replies.why.cue` | Ask what happened | 何かあったのか聞く |  | Tanya apa yang berlaku |
+| `pantry.partners.newbie.topics.first.beats.feel.replies.why.note` | "That sounds like..." is a guess, not an interrogation. She can tell you or laugh it off. | 「That sounds like...」は尋問ではなく推測。話してもいいし、笑って流してもいいのです。 | "That sounds like..." is a guess, not an interrogation. She may talk or laugh it off. | "That sounds like..." ialah tekaan, bukan soal siasat. Dia boleh bercerita atau ketawa sahaja. |
+| `pantry.partners.newbie.topics.first.beats.feel.replies.why.react[1]` | I sat in someone's chair. Nobody said anything, they just... stood there. | 誰かの席に座っちゃって。誰も何も言わず、ただ…立ってたんです。 |  | Saya duduk di kerusi orang. Tiada siapa cakap apa-apa, mereka cuma... berdiri. |
+| `pantry.partners.newbie.topics.first.beats.feel.replies.fix.cue` | Tell her not to worry | 気にしないでと言う |  | Suruh jangan risau |
+| `pantry.partners.newbie.topics.first.beats.feel.replies.fix.react[1]` | Right. Sorry. | ですよね。すみません。 |  | Ya. Maaf. |
+| `pantry.partners.newbie.topics.first.beats.feel.replies.fix.off` | Meant kindly, but "You shouldn't feel" tells her the feeling is wrong. Accept it first: "I know that feeling." | 親切のつもりでも、「You shouldn't feel」は気持ちを否定します。まず受け止めましょう。"I know that feeling." | Even if meant kindly, "You shouldn't feel" denies the feeling. Accept it first. | Niatnya baik, tetapi "You shouldn't feel" menyatakan perasaannya salah. Terima dahulu: "I know that feeling." |
+| `pantry.partners.newbie.topics.first.beats.chair.say[1]` | Whose chair was it, do you think? | 誰の席だったと思います？ |  | Agaknya kerusi siapa? |
+| `pantry.partners.newbie.topics.first.beats.chair.replies.priya.cue` | Guess, and make it light | 軽く当ててみる |  | Teka dengan santai |
+| `pantry.partners.newbie.topics.first.beats.chair.replies.priya.react[1]` | Sacred! OK. I'll bring her a coffee to say sorry. | 聖域！わかりました。お詫びにコーヒーを持って行きます。 |  | Suci! Okey. Saya bawakan kopi untuk minta maaf. |
+| `pantry.partners.newbie.topics.first.beats.chair.replies.tell.cue` | Offer to introduce her to the team | みんなに紹介しようかと言う |  | Tawar perkenalkan kepada pasukan |
+| `pantry.partners.newbie.topics.first.beats.chair.replies.tell.note` | "Come round with me" is an offer she can simply follow. "Let me know if you need help" leaves all the work to her. | 「Come round with me」なら、ついて行くだけです。「何かあれば言って」だと、すべて彼女任せになります。 | With "Come round with me" she just follows. With "tell me if anything" everything is left to her. | "Come round with me" ialah tawaran yang boleh terus diikut. "Let me know if you need help" menyerahkan semua usaha kepadanya. |
+| `pantry.partners.newbie.topics.first.beats.chair.replies.tell.react[1]` | Would you? That would be amazing. | いいんですか？すごく助かります。 |  | Boleh? Bagusnya. |
+| `pantry.partners.newbie.topics.first.beats.chair.replies.tell.set.tour` | the tour | みんなへの紹介 |  | sesi berkenalan itu |
+| `pantry.partners.newbie.topics.first.asks.before.cue` | Ask what she did before | 前の仕事を聞く |  | Tanya kerja sebelum ini |
+| `pantry.partners.newbie.topics.first.asks.before.note` | "Where did they steal you from?" hides a compliment: you were worth stealing. | 「Where did they steal you from?」には「引き抜く価値がある人」というほめ言葉が隠れています。 | "Where did they steal you from?" hides the compliment "a person worth headhunting". | "Where did they steal you from?" menyembunyikan pujian: anda berbaloi untuk dicuri. |
+| `pantry.partners.newbie.topics.first.asks.before.answer[1]` | A bank. It had better coffee and worse people. | 銀行です。コーヒーはおいしくて、人はいまいちでした。 |  | Bank. Kopinya lebih sedap, orangnya kurang. |
+| `pantry.partners.newbie.topics.first.asks.live.cue` | Ask how far she travels | 通勤の距離を聞く |  | Tanya jauh atau tidak perjalanannya |
+| `pantry.partners.newbie.topics.first.asks.live.answer[1]` | An hour by train. I've started reading again, so that's nice. | 電車で1時間です。また本を読むようになったので、それはよかったです。 |  | Sejam naik tren. Saya mula membaca semula, seronok juga. |
+| `pantry.partners.newbie.topics.first.later.bisc.say[1]` | You mentioned {biscuits}. I need details. | {biscuits}の話、詳しくお願いします。 |  | Awak sebut {biscuits}. Saya perlukan butirannya. |
+| `pantry.partners.newbie.topics.first.later.bisc.replies.tell.cue` | Tell her where they are | 場所を教える |  | Beritahu tempatnya |
+| `pantry.partners.newbie.topics.first.later.bisc.replies.tell.note` | "You didn't hear it from me" makes the two of you a team of two. Sharing a small secret is how colleagues become friends. | 「You didn't hear it from me（私から聞いたことは内緒）」で、二人だけの仲間になります。小さな秘密の共有が、同僚を友だちにします。 | With "You didn't hear it from me" you become allies. Sharing small secrets makes colleagues friends. | "You didn't hear it from me" menjadikan anda sepasukan. Berkongsi rahsia kecil menukar rakan sekerja menjadi kawan. |
+| `pantry.partners.newbie.topics.first.later.bisc.replies.tell.react[1]` | Your secret is safe. Mostly. | 秘密は守ります。だいたい。 |  | Rahsia awak selamat. Lebih kurang. |
+| `pantry.partners.newbie.topics.first.later.bisc.replies.trade.cue` | Offer a trade | 交換条件を出す |  | Tawar pertukaran |
+| `pantry.partners.newbie.topics.first.later.bisc.replies.trade.react[1]` | Deal! I'll put it in my calendar right now. | 決まり！今すぐ予定に入れます。 |  | Setuju! Saya masukkan dalam kalendar sekarang. |
+| `pantry.partners.newbie.topics.first.back` | Anyway, my first week. | とにかく、最初の一週間ですね。 |  | Apa pun, minggu pertama saya. |
+| `pantry.partners.newbie.topics.tips.label` | Tips about the office | 職場の豆知識 |  | Petua pejabat |
+| `pantry.partners.newbie.topics.tips.beats.lim.say[1]` | What's Mr Lim like? I have my first meeting with him at three. | リムさんって、どんな方ですか？3時に初めての面談なんです。 |  | Encik Lim macam mana orangnya? Pukul tiga saya ada mesyuarat pertama dengannya. |
+| `pantry.partners.newbie.topics.tips.beats.lim.again` | And Mr Lim? Should I be scared? | それでリムさんは？怖がったほうがいいですか？ |  | Dan Encik Lim? Patutkah saya takut? |
+| `pantry.partners.newbie.topics.tips.beats.lim.replies.kind.cue` | Say he is kind, and give a tip | いい人だと言って、コツを教える |  | Kata baik, dan beri petua |
+| `pantry.partners.newbie.topics.tips.beats.lim.replies.kind.note` | "Kinder than he looks" is honest and affectionate. It prepares her for his face without criticising him. | 「Kinder than he looks」は正直で愛情のある言い方。彼を悪く言わずに、怖そうな顔への心構えをさせます。 | "Kinder than he looks" is honest and affectionate. Without speaking ill of him it prepares her for the scary-looking face. | "Kinder than he looks" jujur dan penuh kasih. Ia menyediakannya untuk wajah Encik Lim tanpa mengkritik. |
+| `pantry.partners.newbie.topics.tips.beats.lim.replies.kind.react[1]` | Answer first, then stop. I can do that. Maybe. | 答えが先、そこで止まる。できます。たぶん。 |  | Jawapan dahulu, kemudian berhenti. Boleh. Mungkin. |
+| `pantry.partners.newbie.topics.tips.beats.lim.replies.kind.set.meeting` | the meeting with Mr Lim | リムさんとの面談 |  | mesyuarat dengan Encik Lim |
+| `pantry.partners.newbie.topics.tips.beats.lim.replies.ask.cue` | Suggest one question she can ask him | 聞くといい質問を勧める |  | Cadangkan satu soalan untuknya |
+| `pantry.partners.newbie.topics.tips.beats.lim.replies.ask.react[1]` | Ooh. I'm writing that down. | わあ、メモします。 |  | Ooh. Saya catat. |
+| `pantry.partners.newbie.topics.tips.beats.lim.replies.ask.set.meeting` | the meeting with Mr Lim | リムさんとの面談 |  | mesyuarat dengan Encik Lim |
+| `pantry.partners.newbie.topics.tips.beats.lim.replies.bad.cue` | Say something negative about him | 悪く言う |  | Kata sesuatu yang negatif |
+| `pantry.partners.newbie.topics.tips.beats.lim.replies.bad.react[1]` | Oh no. Now I'm nervous. | ええっ。緊張してきました。 |  | Alamak. Sekarang saya gementar. |
+| `pantry.partners.newbie.topics.tips.beats.lim.replies.bad.set.meeting` | the meeting with Mr Lim | リムさんとの面談 |  | mesyuarat dengan Encik Lim |
+| `pantry.partners.newbie.topics.tips.beats.lim.replies.bad.off` | A newcomer cannot use this, and she may repeat it. Turn it into advice: "He likes short answers." | 新人には役立たず、ほかで話してしまうかもしれません。助言に変えましょう。"He likes short answers." | Not useful for a newcomer and she may repeat it elsewhere. Turn it into advice. | Orang baharu tidak dapat menggunakannya, dan mungkin mengulanginya. Jadikan nasihat: "He likes short answers." |
+| `pantry.partners.newbie.topics.tips.later.luck.say[1]` | I'm still nervous about {meeting}. | まだ{meeting}が不安です。 |  | Saya masih gementar tentang {meeting}. |
+| `pantry.partners.newbie.topics.tips.later.luck.replies.luck.cue` | Encourage her | 励ます |  | Beri semangat |
+| `pantry.partners.newbie.topics.tips.later.luck.replies.luck.note` | Showing that the other side is human is stronger than "Good luck!" | 相手も同じ人間だと伝えるほうが、「Good luck!」より力になります。 | Conveying that the other side is also human gives more strength than "Good luck!" | Menunjukkan pihak sana juga manusia lebih kuat daripada "Good luck!" |
+| `pantry.partners.newbie.topics.tips.later.luck.replies.luck.react[1]` | Him? Nervous? That helps a lot, actually. | あの方が？緊張？それ、すごく助かります。 |  | Dia? Gementar? Itu sangat membantu. |
+| `pantry.partners.newbie.topics.tips.later.luck.replies.after.cue` | Offer a coffee afterwards | 終わったらコーヒーに誘う |  | Ajak minum kopi selepas itu |
+| `pantry.partners.newbie.topics.tips.later.luck.replies.after.react[1]` | Red, wait, green. My treat! | 赤、待つ、緑。私のおごりで！ |  | Merah, tunggu, hijau. Saya belanja! |
+| `pantry.partners.newbie.floor[1]` | *looks around the pantry* It's a nice office. | （給湯室を見回して）いい職場ですね。 |  | *memandang sekeliling* Pejabat yang selesa. |
+| `pantry.partners.newbie.floor[2]` | Um. So... yes. | えっと。それで…はい。 |  | Um. Jadi... ya. |
+| `pantry.partners.newbie.lost[1]` | Sorry, could you say that again? I'm still learning everything. | すみません、もう一度いいですか？まだ何もかも勉強中で。 |  | Maaf, boleh ulang? Saya masih belajar semuanya. |
+| `pantry.partners.newbie.lost[2]` | Sorry, how do you mean? | すみません、どういうことですか？ |  | Maaf, apa maksudnya? |
+| `pantry.partners.newbie.moveOn[1]` | Oh! OK. I'll remember that. | あ、はい。覚えておきます。 |  | Oh! Okey. Saya akan ingat. |
+| `pantry.partners.newbie.wait[1]` | No rush at all. | ゆっくりで大丈夫ですよ。 |  | Tak perlu gopoh langsung. |
+| `pantry.partners.newbie.dropped` | Sorry, can I go back to something? | すみません、さっきの話に戻ってもいいですか？ |  | Maaf, boleh saya balik kepada tadi? |
+| `pantry.partners.newbie.wrap` | I'd better get back. I don't want to be late in my first week. | そろそろ戻りますね。初週から遅刻はしたくないので。 |  | Saya patut balik. Tak mahu lambat dalam minggu pertama. |
+| `pantry.partners.newbie.hold` | Oh, wait, one quick question! | あ、待って、一つだけ質問！ |  | Oh, sekejap, satu soalan! |
+| `pantry.partners.newbie.goodbye.ask.cue` | Tell her to ask you any time | いつでも聞いてと言う |  | Kata boleh tanya bila-bila masa |
+| `pantry.partners.newbie.goodbye.ask.note` | Tell her where to find you, not only that she may ask. Help with an address gets used. | 「聞いていいよ」だけでなく、どこにいるかも伝えます。場所のわかる助けは、使ってもらえます。 | Tell not only "you may ask" but also where you are. Help with a location gets used. | Beritahu di mana anda boleh ditemui, bukan sekadar boleh bertanya. Bantuan yang ada alamat akan digunakan. |
+| `pantry.partners.newbie.goodbye.ask.react[1]` | Thank you. Really. You made my day. | ありがとうございます、本当に。いい日になりました。 |  | Terima kasih. Betul-betul. Awak ceriakan hari saya. |
+| `pantry.partners.newbie.goodbye.welcome.cue` | Welcome her to the team | チームへ歓迎する |  | Alu-alukan ke pasukan |
+| `pantry.partners.newbie.goodbye.welcome.react[1]` | Thank you! I'm glad too. | ありがとうございます！私もうれしいです。 |  | Terima kasih! Saya pun gembira. |
+
+## free talk (en): 03-condo
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `condo.title` | The condo | コンドミニアム |  | Kondo |
+| `condo.scene` | The lift, the corridor and the guardhouse: the places where you meet the same people every day. | エレベーター、廊下、警備室。毎日同じ人と会う場所です。 |  | Lif, koridor dan pondok pengawal: tempat anda berjumpa orang yang sama setiap hari. |
+| `condo.partners.neighbour.role` | Your neighbour | お隣さん |  | Jiran anda |
+| `condo.partners.neighbour.about` | Lives next door, grows plants in the corridor and hears everything. Kind, and quietly worried about noise. | 隣に住んでいて、廊下で植物を育て、何でも聞こえています。親切ですが、実は音のことを少し気にしています。 | Lives next door, grows plants in the corridor and hears everything. Kind but in fact a little concerned about noise. | Tinggal di sebelah, menanam pokok di koridor dan mendengar segalanya. Baik hati, dan sebenarnya risau tentang bunyi bising. |
+| `condo.partners.neighbour.style` | Warm and unhurried. You will meet again tomorrow, so say sorry early, ask gently, and end on something kind. | 温かく、急がずに。明日もまた会う人です。謝るのは早めに、頼みごとはやさしく、最後は感じよく。 | Warm and unhurried. Someone you will meet again tomorrow. Apologise early, ask gently, end pleasantly. | Mesra dan tidak tergesa-gesa. Esok anda berjumpa lagi, jadi minta maaf awal, minta dengan lembut, dan akhiri dengan baik. |
+| `condo.partners.neighbour.situations.lift.label` | In the lift | エレベーターで |  | Di dalam lif |
+| `condo.partners.neighbour.situations.lift.scene` | The lift doors close. It is just you, Mrs Lee, a large plant and twelve floors. | エレベーターのドアが閉まります。あなたとリーさん、大きな鉢植え、そして12階分の時間。 |  | Pintu lif tertutup. Hanya anda, Puan Lee, sepokok tumbuhan besar dan dua belas tingkat. |
+| `condo.partners.neighbour.situations.lift.hello` | Oh, hello! Could you press twelve? My hands are full. | あら、こんにちは！12階を押してもらえる？手がふさがってて。 |  | Oh, helo! Boleh tolong tekan dua belas? Tangan saya penuh. |
+| `condo.partners.neighbour.situations.party.label` | The morning after your party | パーティーの翌朝 |  | Pagi selepas parti anda |
+| `condo.partners.neighbour.situations.party.scene` | You had friends over last night, and it got late. Mrs Lee is watering her plants when you open your door. | 昨夜は友だちが来て、遅くまでにぎやかでした。ドアを開けると、リーさんが水やりをしています。 |  | Malam tadi kawan anda datang dan berlanjutan hingga lewat. Puan Lee sedang menyiram pokok ketika anda membuka pintu. |
+| `condo.partners.neighbour.situations.party.hello` | Good morning. You had visitors last night? | おはよう。昨日はお客さんだったの？ |  | Selamat pagi. Malam tadi ada tetamu? |
+| `condo.partners.neighbour.greet.hello.cue` | Say hello | あいさつする |  | Ucap helo |
+| `condo.partners.neighbour.greet.hello.note` | A true, small compliment about her plants does more than "How are you?" It says you notice her work. | 植物への小さな本音のほめ言葉は、「お元気ですか」より効きます。手入れに気づいていると伝わるからです。 | A small sincere compliment about the plants works better than "how are you", because it conveys you notice the care. | Pujian kecil yang benar tentang pokoknya lebih berkesan daripada "How are you?" kerana menunjukkan anda perasan usahanya. |
+| `condo.partners.neighbour.greet.hello.react[1]` | Hello, dear! I'm well, thank you. | こんにちは！元気よ、ありがとう。 |  | Helo! Saya sihat, terima kasih. |
+| `condo.partners.neighbour.greet.help.cue` | Offer to hold something | 持ちましょうかと言う |  | Tawar memegang sesuatu |
+| `condo.partners.neighbour.greet.help.react[1]` | Oh, you're very kind. Mind the pot. | まあ、ご親切に。鉢に気をつけてね。 |  | Oh, baiknya awak. Hati-hati dengan pasu. |
+| `condo.partners.neighbour.topics.plant.label` | Her plants | 植物 |  | Pokok-pokoknya |
+| `condo.partners.neighbour.topics.plant.open.nice.cue` | Say something nice about the plants | 植物をほめる |  | Puji pokoknya |
+| `condo.partners.neighbour.topics.plant.open.nice.react[1]` | Thank you! Forty years of practice. | ありがとう！40年やってるもの。 |  | Terima kasih! Empat puluh tahun berlatih. |
+| `condo.partners.neighbour.topics.plant.beats.kind.say[1]` | Do you know what this one is? It only flowers at night. | これ、何かわかる？夜だけ花が咲くのよ。 |  | Tahu tak ini pokok apa? Bunganya kembang waktu malam saja. |
+| `condo.partners.neighbour.topics.plant.beats.kind.again` | You haven't guessed what this plant is. | この植物、まだ当ててないわよ。 |  | Awak belum teka pokok apa ini. |
+| `condo.partners.neighbour.topics.plant.beats.kind.replies.ask.cue` | Say no, and ask to see it flower | 知らないと言って、咲くところを見たいと言う |  | Tidak, dan minta tengok bunganya |
+| `condo.partners.neighbour.topics.plant.beats.kind.replies.ask.note` | "You have to knock" is an order that is really a gift: you invite her to disturb you. | 「You have to knock」は命令形ですが、実は「いつでも起こして」という贈り物です。 | "You have to knock" is imperative but actually a gift, "wake me any time". | "You have to knock" kedengaran seperti arahan tetapi sebenarnya hadiah: anda menjemputnya mengganggu anda. |
+| `condo.partners.neighbour.topics.plant.beats.kind.replies.ask.react[1]` | I will knock! Even at midnight? | 呼びに行くわね！真夜中でもいい？ |  | Saya akan ketuk! Walaupun tengah malam? |
+| `condo.partners.neighbour.topics.plant.beats.kind.replies.guess.cue` | Guess | 当ててみる |  | Teka |
+| `condo.partners.neighbour.topics.plant.beats.kind.replies.guess.react[1]` | Close! It's a night cactus. My mother had one. | 惜しい！月下美人よ。母も育てていたの。 |  | Hampir! Ini bunga bakawali. Mak saya pun ada satu. |
+| `condo.partners.neighbour.topics.plant.beats.kind.replies.guess.set.flower` | the night flower | 月下美人 |  | bunga bakawali |
+| `condo.partners.neighbour.topics.plant.beats.midnight.say[1]` | It may be at one in the morning, you know. | 夜中の1時かもしれないわよ。 |  | Mungkin pukul satu pagi, tahu. |
+| `condo.partners.neighbour.topics.plant.beats.midnight.replies.yes.cue` | Say that is fine | かまわないと言う |  | Kata tidak mengapa |
+| `condo.partners.neighbour.topics.plant.beats.midnight.replies.yes.react[1]` | Then it's a date. I'll make tea. | じゃあ約束ね。お茶をいれるわ。 |  | Kalau begitu, janji ya. Saya buat teh. |
+| `condo.partners.neighbour.topics.plant.beats.midnight.replies.yes.set.flower` | the night flower | 月下美人 |  | bunga bakawali |
+| `condo.partners.neighbour.topics.plant.beats.midnight.replies.photo.cue` | Ask for a photo instead | 代わりに写真を頼む |  | Minta gambar sahaja |
+| `condo.partners.neighbour.topics.plant.beats.midnight.replies.photo.note` | "If my lights are off" says no to one in the morning without saying no to her. You give a sign, not a rule. | 「If my lights are off」なら、彼女を断らずに、夜中の1時だけを断れます。規則ではなく合図を伝えるのです。 | With "If my lights are off" you refuse only 1 am without refusing her. You give a sign, not a rule. | "If my lights are off" menolak pukul satu pagi tanpa menolaknya. Anda memberi isyarat, bukan peraturan. |
+| `condo.partners.neighbour.topics.plant.beats.midnight.replies.photo.react[1]` | Good idea. I just learned how to send photos. | いい考えね。写真の送り方、覚えたばかりなの。 |  | Idea bagus. Saya baru belajar hantar gambar. |
+| `condo.partners.neighbour.topics.plant.beats.midnight.replies.photo.set.flower` | the night flower | 月下美人 |  | bunga bakawali |
+| `condo.partners.neighbour.topics.plant.asks.water.cue` | Ask how often she waters them | 水やりの頻度を聞く |  | Tanya berapa kerap menyiram |
+| `condo.partners.neighbour.topics.plant.asks.water.answer[1]` | Talk to them. And water. But mostly talk. | 話しかけるの。水もね。でも大事なのは話すこと。 |  | Bercakap dengan mereka. Dan siram. Tapi yang penting, bercakap. |
+| `condo.partners.neighbour.topics.plant.later.bloom.say[1]` | Oh! About {flower}: I think it's this week. | そうそう！{flower}ね、今週咲きそうよ。 |  | Oh! Pasal {flower}: rasanya minggu ini. |
+| `condo.partners.neighbour.topics.plant.later.bloom.replies.wow.cue` | Say you cannot wait | 楽しみだと言う |  | Kata tidak sabar |
+| `condo.partners.neighbour.topics.plant.later.bloom.replies.wow.react[1]` | You're a good neighbour, you know that? | あなた、いいお隣さんねえ。 |  | Awak jiran yang baik, tahu? |
+| `condo.partners.neighbour.topics.plant.later.bloom.replies.bring.cue` | Offer to bring something | 何か持っていくと言う |  | Tawar bawa sesuatu |
+| `condo.partners.neighbour.topics.plant.later.bloom.replies.bring.react[1]` | Perfect. A party for one flower. | 完璧。花一輪のためのパーティーね。 |  | Bagus. Parti untuk sekuntum bunga. |
+| `condo.partners.neighbour.topics.plant.back` | Ah, you like plants after all. | あら、やっぱり植物が好きなのね。 |  | Ah, rupanya awak suka pokok. |
+| `condo.partners.neighbour.topics.noise.label` | Noise at night | 夜の音 |  | Bunyi bising waktu malam |
+| `condo.partners.neighbour.topics.noise.open.own.cue` | Bring up last night yourself | 自分から昨夜の話をする |  | Buka cerita malam tadi sendiri |
+| `condo.partners.neighbour.topics.noise.open.own.note` | Raising it first is the most powerful line in this whole talk. The complaint disappears before she makes it. | 先に自分から言うのが、一番効果的です。苦情は、言われる前に消えます。 | Saying it first yourself is the most effective. The complaint disappears before it is said. | Menyebutnya dahulu ialah ayat paling berkuasa. Aduan hilang sebelum dia membuatnya. |
+| `condo.partners.neighbour.topics.noise.open.own.react[1]` | Oh! That's good of you to mention it. | あら！自分から言ってくれるなんて。 |  | Oh! Baiknya awak sebut sendiri. |
+| `condo.partners.neighbour.topics.noise.beats.loud.say[1]` | I heard singing. At one o'clock. | 歌声が聞こえたわ。1時に。 |  | Saya dengar orang menyanyi. Pukul satu. |
+| `condo.partners.neighbour.topics.noise.beats.loud.again` | About the singing, dear. | 歌のことなんだけどね。 |  | Pasal nyanyian itu. |
+| `condo.partners.neighbour.topics.noise.beats.loud.replies.sorry.cue` | Apologise and say it will be quieter | 謝って、次は静かにすると言う |  | Minta maaf dan janji lebih senyap |
+| `condo.partners.neighbour.topics.noise.beats.loud.replies.sorry.note` | Own it ("That was us"), then promise something she can check ("by eleven"). A time is worth more than ten sorrys. | まず認め（That was us）、確かめられる約束（11時まで）をします。具体的な時間は、10回の「すみません」より価値があります。 | First admit it, then make a promise that can be checked, by eleven. A specific time is worth more than ten sorrys. | Akui dahulu ("That was us"), kemudian janjikan sesuatu yang boleh disemak ("by eleven"). Satu masa lebih bernilai daripada sepuluh maaf. |
+| `condo.partners.neighbour.topics.noise.beats.loud.replies.sorry.react[1]` | Thank you for saying so. The second song was quite good. | そう言ってくれてありがとう。2曲目はなかなかよかったわ。 |  | Terima kasih kerana berkata begitu. Lagu kedua boleh tahan. |
+| `condo.partners.neighbour.topics.noise.beats.loud.replies.sorry.set.eleven` | eleven o'clock | 11時 |  | pukul sebelas |
+| `condo.partners.neighbour.topics.noise.beats.loud.replies.excuse.cue` | Say it was a birthday | 誕生日だったと言う |  | Kata itu hari jadi |
+| `condo.partners.neighbour.topics.noise.beats.loud.replies.excuse.note` | "Explains it but doesn't excuse it" gives the reason and still takes the blame. That is a full apology in one line. | 「説明にはなっても言い訳にはならない」。理由を言いつつ責任も取る、一文で完全な謝罪です。 | "It explains but does not excuse." It states the reason while taking responsibility, a complete apology in one sentence. | "Explains it but doesn't excuse it" memberi sebab dan tetap mengaku salah. Maaf yang lengkap dalam satu ayat. |
+| `condo.partners.neighbour.topics.noise.beats.loud.replies.excuse.react[1]` | A birthday. Well. Then there is cake? | 誕生日。まあ。じゃあケーキがあるのね？ |  | Hari jadi. Begitu. Jadi ada keklah? |
+| `condo.partners.neighbour.topics.noise.beats.loud.replies.excuse.set.cake` | the birthday cake | 誕生日ケーキ |  | kek hari jadi itu |
+| `condo.partners.neighbour.topics.noise.beats.loud.replies.deny.cue` | Say it was not you | 自分ではないと言う |  | Kata bukan anda |
+| `condo.partners.neighbour.topics.noise.beats.loud.replies.deny.react[1]` | Dear, I know your voice. | あなたの声、知ってるのよ。 |  | Saya kenal suara awak, tahu. |
+| `condo.partners.neighbour.topics.noise.beats.loud.replies.deny.off` | The walls are thin and you will meet every day. Losing face for ten seconds is cheaper than losing a neighbour. | 壁は薄く、毎日顔を合わせます。10秒恥をかくほうが、隣人を失うよりずっとましです。 | The walls are thin and you meet every day. Being embarrassed for 10 seconds is far better than losing a neighbour. | Dinding nipis dan anda berjumpa setiap hari. Malu sepuluh saat lebih murah daripada kehilangan jiran. |
+| `condo.partners.neighbour.topics.noise.asks.bother.cue` | Ask if other sounds bother her | ほかに気になる音がないか聞く |  | Tanya bunyi lain yang mengganggu |
+| `condo.partners.neighbour.topics.noise.asks.bother.note` | She would never have told you. "Be honest" plus an exact example makes it safe for her to say it. | 聞かなければ、彼女は言わなかったでしょう。「Be honest」と具体例があると、言いやすくなります。 | If you had not asked she would not have said. With "Be honest" and a concrete example it is easier to say. | Dia tidak akan beritahu. "Be honest" bersama contoh yang tepat memudahkannya berterus terang. |
+| `condo.partners.neighbour.topics.noise.asks.bother.answer[1]` | Only on Sundays. At six in the morning. Just a little. | 日曜だけ。朝の6時に。ちょっとだけね。 |  | Hari Ahad saja. Pukul enam pagi. Sikit saja. |
+| `condo.partners.neighbour.topics.noise.later.slice.say[1]` | So, is there any of {cake} left? | それで、{cake}はまだ残ってる？ |  | Jadi, {cake} ada lagi tak? |
+| `condo.partners.neighbour.topics.noise.later.slice.replies.yes.cue` | Say you will bring her some | 持っていくと言う |  | Kata akan bawakan |
+| `condo.partners.neighbour.topics.noise.later.slice.replies.yes.react[1]` | Now you are forgiven. | これで許してあげる。 |  | Sekarang awak dimaafkan. |
+| `condo.partners.neighbour.topics.noise.later.slice.replies.no.cue` | Say it is finished, but offer something | もうないけど、代わりを申し出る |  | Kata habis, tetapi tawar yang lain |
+| `condo.partners.neighbour.topics.noise.later.slice.replies.no.react[1]` | Mochi! Even better. | お餅！もっといいわ。 |  | Mochi! Lagi bagus. |
+| `condo.partners.neighbour.topics.noise.back` | Yes, the noise. I'm not angry, you know. | ええ、音のことね。怒ってはいないのよ。 |  | Ya, bunyi itu. Saya tak marah, tahu. |
+| `condo.partners.neighbour.topics.favour.label` | Asking a favour | お願い |  | Minta tolong |
+| `condo.partners.neighbour.topics.favour.open.ask.cue` | Ask her to take in a parcel | 荷物の受け取りを頼む |  | Minta tolong terima bungkusan |
+| `condo.partners.neighbour.topics.favour.open.ask.note` | "Could I be a nuisance" invites her to say "Not at all". Asking small favours makes neighbours closer, not further apart. | 「Could I be a nuisance」と言えば、「全然」と返してもらえます。小さなお願いは、隣人との距離を縮めます。 | If you say "Could I be a nuisance" you get "not at all" back. Small favours shorten the distance with neighbours. | "Could I be a nuisance" mengundang jawapan "Not at all". Permintaan kecil merapatkan jiran. |
+| `condo.partners.neighbour.topics.favour.open.ask.react[1]` | You're never a nuisance. | 迷惑なんてことないわよ。 |  | Awak tak pernah menyusahkan. |
+| `condo.partners.neighbour.topics.favour.beats.parcel.say[1]` | Of course. When is it coming? | もちろん。いつ届くの？ |  | Boleh. Bila sampai? |
+| `condo.partners.neighbour.topics.favour.beats.parcel.replies.when.cue` | Say when, and make it easy to refuse | 時間を言い、断りやすくする |  | Sebut masa, dan mudahkan dia menolak |
+| `condo.partners.neighbour.topics.favour.beats.parcel.replies.when.note` | A favour with an exit ("If you're out, don't give it a thought") is easier to accept, because it is easy to refuse. | 逃げ道のあるお願いは、断りやすいからこそ引き受けやすいのです。 | A request with an escape route is easy to accept precisely because it is easy to refuse. | Permintaan yang ada jalan keluar lebih mudah diterima, kerana ia mudah ditolak. |
+| `condo.partners.neighbour.topics.favour.beats.parcel.replies.when.react[1]` | I'm always home. I'll listen for the bell. | いつも家にいるわ。チャイムに気をつけておくわね。 |  | Saya memang selalu di rumah. Saya dengar locengnya nanti. |
+| `condo.partners.neighbour.topics.favour.beats.parcel.replies.size.cue` | Warn her that it is big | 大きい荷物だと伝える |  | Beri amaran ia besar |
+| `condo.partners.neighbour.topics.favour.beats.parcel.replies.size.react[1]` | Then it can stand next to the plants. | じゃあ、植物の隣に置いておくわ。 |  | Kalau begitu, boleh letak sebelah pokok. |
+| `condo.partners.neighbour.topics.japan.label` | About you | あなたのこと |  | Tentang anda |
+| `condo.partners.neighbour.topics.japan.beats.miss.say[1]` | Do you miss your family in Japan? | 日本のご家族が恋しい？ |  | Awak rindu keluarga di Jepun? |
+| `condo.partners.neighbour.topics.japan.beats.miss.again` | You didn't say. Do you miss them? | まだ聞いてないわ。ご家族、恋しい？ |  | Awak belum jawab. Rindu mereka? |
+| `condo.partners.neighbour.topics.japan.beats.miss.replies.yes.cue` | Say yes, and you call them | 恋しいけど電話していると言う |  | Ya, dan anda telefon mereka |
+| `condo.partners.neighbour.topics.japan.beats.miss.replies.yes.note` | "You'd get on well" brings the two mothers together in one line. It is the warmest thing you can say here. | 「You'd get on well」の一言で、母とリーさんがつながります。ここで一番温かい言葉です。 | With one phrase "You'd get on well" your mother and Mrs Lee are connected. It is the warmest phrase here. | "You'd get on well" menyatukan dua orang ibu dalam satu ayat. Inilah kata-kata paling mesra di sini. |
+| `condo.partners.neighbour.topics.japan.beats.miss.replies.yes.react[1]` | Then eat! You're too thin. I'll bring soup. | じゃあ食べなさい！やせすぎよ。スープを持っていくわ。 |  | Kalau begitu makanlah! Awak kurus sangat. Saya bawakan sup. |
+| `condo.partners.neighbour.topics.japan.beats.miss.replies.yes.set.soup` | the soup | スープ |  | sup itu |
+| `condo.partners.neighbour.topics.japan.beats.miss.replies.some.cue` | Say sometimes, but this is home now | 時々。でも今はここが家だと言う |  | Kadang-kadang, tetapi ini rumah sekarang |
+| `condo.partners.neighbour.topics.japan.beats.miss.replies.some.note` | "That's partly your fault" turns blame upside down into thanks. Say it with a smile, or it can confuse. | 「That's partly your fault」は、責める言葉を逆さにしたお礼。笑顔で言わないと誤解されるかも。 | "That's partly your fault" is thanks made by reversing words of blame. Without a smile it may be misunderstood. | "That's partly your fault" menterbalikkan tuduhan menjadi terima kasih. Sebut sambil senyum supaya tidak mengelirukan. |
+| `condo.partners.neighbour.topics.japan.beats.miss.replies.some.react[1]` | Oh, stop. Now I have to bring you soup. | もう、やめて。スープを持っていかなくちゃ。 |  | Oh, janganlah. Sekarang saya kena bawakan sup. |
+| `condo.partners.neighbour.topics.japan.beats.miss.replies.some.set.soup` | the soup | スープ |  | sup itu |
+| `condo.partners.neighbour.topics.japan.later.soup.say[1]` | Are you home at seven? For {soup}. | 7時には家にいる？{soup}を持っていくから。 |  | Pukul tujuh ada di rumah? Untuk {soup}. |
+| `condo.partners.neighbour.topics.japan.later.soup.replies.yes.cue` | Accept gratefully | ありがたく受ける |  | Terima dengan gembira |
+| `condo.partners.neighbour.topics.japan.later.soup.replies.yes.react[1]` | Good. Bring back the bowl. Eventually. | よかった。お椀は返してね。いつかでいいから。 |  | Bagus. Pulangkan mangkuk. Nanti-nanti pun boleh. |
+| `condo.partners.neighbour.topics.japan.later.soup.replies.refuse.cue` | Refuse politely, as in Japan | 日本風に遠慮する |  | Tolak dengan sopan, cara Jepun |
+| `condo.partners.neighbour.topics.japan.later.soup.replies.refuse.react[1]` | ...You don't like soup? | …スープ、嫌い？ |  | ...Awak tak suka sup? |
+| `condo.partners.neighbour.topics.japan.later.soup.replies.refuse.off` | In English a polite refusal is often believed. If you would like the soup, say yes the first time. | 英語では、遠慮はそのまま「いらない」と受け取られがちです。欲しければ、最初から「はい」と言いましょう。 | In English, holding back tends to be taken as "don't want". If you want it, say yes from the start. | Dalam bahasa Inggeris, penolakan sopan selalunya dipercayai. Jika mahu sup itu, kata ya pada kali pertama. |
+| `condo.partners.neighbour.floor[1]` | *hums and adjusts the plant* | （鼻歌を歌いながら鉢を直す） |  | *bersenandung sambil membetulkan pokok* |
+| `condo.partners.neighbour.floor[2]` | Well, well. So hot today. | まあまあ、今日は暑いわね。 |  | Hai, hai. Panasnya hari ini. |
+| `condo.partners.neighbour.lost[1]` | Sorry, dear? My ears are not so good. | え、何て？耳が遠くてね。 |  | Maaf? Telinga saya kurang baik. |
+| `condo.partners.neighbour.lost[2]` | Say it once more for me? | もう一度言ってくれる？ |  | Boleh ulang sekali lagi? |
+| `condo.partners.neighbour.moveOn[1]` | Yes, yes, dear. Of course. | そうね、そうね。もちろんよ。 |  | Ya, ya. Mestilah. |
+| `condo.partners.neighbour.wait[1]` | Take your time, dear. This lift is slow. | ゆっくりでいいのよ。このエレベーター、遅いから。 |  | Ambil masa. Lif ini lambat. |
+| `condo.partners.neighbour.dropped` | Oh, I was asking you something. | そうそう、聞きたいことがあったの。 |  | Oh, tadi saya tanya sesuatu. |
+| `condo.partners.neighbour.wrap` | Well, I must go in. My soup is on the stove. | さて、戻らなきゃ。スープを火にかけたままなの。 |  | Baiklah, saya kena masuk. Sup saya atas dapur. |
+| `condo.partners.neighbour.hold` | One moment, dear, before you go. | ちょっと待って、行く前に。 |  | Sekejap, sebelum awak pergi. |
+| `condo.partners.neighbour.goodbye.care.cue` | Say goodbye warmly | 温かく別れる |  | Ucap selamat dengan mesra |
+| `condo.partners.neighbour.goodbye.care.note` | Including the plants says goodbye to what she loves as well. It takes two seconds and she will remember it. | 植物にも挨拶すれば、彼女が大切にしているものにも触れられます。2秒で済み、ずっと覚えてもらえます。 | If you greet the plants too, you touch on what she cherishes. It takes two seconds and is remembered long. | Menyertakan pokok bermaksud mengucap selamat kepada apa yang dia sayangi. Dua saat sahaja, dan dia akan ingat. |
+| `condo.partners.neighbour.goodbye.care.react[1]` | Take care, dear. Eat something! | 気をつけてね。ちゃんと食べるのよ！ |  | Jaga diri. Makan sesuatu! |
+| `condo.partners.neighbour.goodbye.door.cue` | Hold the door for her | ドアを押さえてあげる |  | Pegang pintu untuknya |
+| `condo.partners.neighbour.goodbye.door.react[1]` | Such manners. Your mother did well. | いいお行儀ね。お母さまのおかげね。 |  | Sopannya. Mak awak mendidik dengan baik. |
+| `condo.partners.guard.role` | The security guard | 警備員さん |  | Pengawal keselamatan |
+| `condo.partners.guard.about` | Has watched this gate for six years. Must follow the visitor rules, but helps people who are polite and quick. | この門を6年守っています。来客のルールは守らなければなりませんが、感じよく手短な人には力を貸してくれます。 | Has guarded this gate for 6 years. Must follow visitor rules but helps those who are pleasant and brief. | Menjaga pintu ini enam tahun. Perlu mengikut peraturan pelawat, tetapi membantu orang yang sopan dan ringkas. |
+| `condo.partners.guard.style` | Give the facts he needs in order: your unit, who, when. Then a kind word. He hears a hundred people a day. | 必要な情報を順番に。部屋番号、誰が、いつ。それから一言ねぎらいを。一日に100人の話を聞いている人です。 | The necessary information in order: unit number, who, when. Then a word of appreciation. He hears 100 people a day. | Beri maklumat mengikut turutan: unit anda, siapa, bila. Kemudian kata-kata yang baik. Dia mendengar seratus orang sehari. |
+| `condo.partners.guard.situations.visitor.label` | A friend is coming | 友だちが来る |  | Kawan akan datang |
+| `condo.partners.guard.situations.visitor.scene` | Your friend is ten minutes away. At this condo, visitors need to be registered first. | 友だちがあと10分で着きます。このコンドミニアムでは、来客は事前登録が必要です。 |  | Kawan anda sampai dalam sepuluh minit. Di kondo ini, pelawat perlu didaftarkan dahulu. |
+| `condo.partners.guard.situations.visitor.hello` | Good evening. Anything I can help? | こんばんは。何かお手伝いしましょうか？ |  | Selamat petang. Ada apa yang boleh saya bantu? |
+| `condo.partners.guard.situations.night.label` | Coming home late | 夜遅い帰宅 |  | Balik lewat |
+| `condo.partners.guard.situations.night.scene` | It is after eleven, raining, and your access card is not in your bag. | 11時過ぎ、雨。そして、かばんの中に入館カードがありません。 |  | Sudah lepas pukul sebelas, hujan, dan kad akses anda tiada dalam beg. |
+| `condo.partners.guard.situations.night.hello` | Evening. Late today, ah? | こんばんは。今日は遅いですね。 |  | Selamat malam. Lewat hari ini ya? |
+| `condo.partners.guard.greet.hi.cue` | Greet the guard | あいさつする |  | Sapa pengawal |
+| `condo.partners.guard.greet.hi.react[1]` | Evening! So far so good. | こんばんは！今のところ順調です。 |  | Selamat petang! Setakat ini okey. |
+| `condo.partners.guard.greet.busy.cue` | Ask if he has a moment | 少しいいか聞く |  | Tanya ada masa sekejap |
+| `condo.partners.guard.greet.busy.note` | "Quick one" promises to be short, so he relaxes. Then be short. | 「Quick one」は「すぐ終わります」という約束で、相手は安心します。そして本当に短く。 | "Quick one" is a promise of "it will be over soon", and the other person relaxes. Then really be brief. | "Quick one" menjanjikan ringkas, jadi dia lega. Kemudian memang ringkaslah. |
+| `condo.partners.guard.greet.busy.react[1]` | Yes, yes. Go ahead. | はい、どうぞ。 |  | Ya, ya. Silakan. |
+| `condo.partners.guard.topics.visitor.label` | A visitor | 来客 |  | Pelawat |
+| `condo.partners.guard.topics.visitor.open.visitor.cue` | Say a friend is coming | 友だちが来ると言う |  | Kata kawan akan datang |
+| `condo.partners.guard.topics.visitor.open.visitor.react[1]` | OK, no problem. | はい、大丈夫ですよ。 |  | Okey, tiada masalah. |
+| `condo.partners.guard.topics.visitor.beats.who.say[1]` | You have a visitor? Which unit, and what's the name? | 来客ですか？お部屋番号と、お名前は？ |  | Ada pelawat? Unit mana, dan siapa namanya? |
+| `condo.partners.guard.topics.visitor.beats.who.again` | So, your visitor. Which unit, what name? | それで来客の件、部屋番号とお名前は？ |  | Jadi, pelawat itu. Unit mana, siapa nama? |
+| `condo.partners.guard.topics.visitor.beats.who.replies.full.cue` | Give unit, name and time together | 部屋番号、名前、時間をまとめて伝える |  | Beri unit, nama dan masa sekali |
+| `condo.partners.guard.topics.visitor.beats.who.replies.full.note` | With a guard, the best English is a list. Being complete is the kindness; polite openers only slow him down. | 警備員には、一番いい英語は「リスト」です。情報がそろっていることが親切で、ていねいな前置きは時間を取るだけ。 | To a guard the best English is a list. Complete information is kindness; polite preambles only take time. | Dengan pengawal, bahasa Inggeris terbaik ialah senarai. Maklumat lengkap itulah kebaikan; mukadimah sopan hanya melambatkan. |
+| `condo.partners.guard.topics.visitor.beats.who.replies.full.react[1]` | Very clear. I wish everybody was like this. | とてもわかりやすい。みんなこうだといいんですが。 |  | Jelas sekali. Kalaulah semua orang begini. |
+| `condo.partners.guard.topics.visitor.beats.who.replies.full.set.guest` | your friend | お友だち |  | kawan awak |
+| `condo.partners.guard.topics.visitor.beats.who.replies.rules.cue` | Ask what he needs from the visitor | 来客に何が必要か聞く |  | Tanya apa yang perlu daripada pelawat |
+| `condo.partners.guard.topics.visitor.beats.who.replies.rules.react[1]` | IC or passport, and the car number. Two minutes only. | 身分証かパスポート、それと車のナンバー。2分で済みます。 |  | IC atau pasport, dan nombor kereta. Dua minit saja. |
+| `condo.partners.guard.topics.visitor.beats.who.replies.just.cue` | Ask him to just let the friend in | そのまま通してと頼む |  | Minta dia benarkan masuk terus |
+| `condo.partners.guard.topics.visitor.beats.who.replies.just.react[1]` | Cannot, sorry. Rule is rule. My job, you know. | すみません、できません。規則なので。私の仕事ですから。 |  | Tak boleh, maaf. Peraturan tetap peraturan. Kerja saya. |
+| `condo.partners.guard.topics.visitor.beats.who.replies.just.off` | "Just" and "Can't you" ask him to break a rule he will be blamed for. Ask how to do it fast: "What's the quickest way?" | 「Just」や「Can't you」は、彼が責任を問われる規則破りを求める言い方。早い方法を聞きましょう。"What's the quickest way?" | "Just" and "Can't you" ask him to break a rule for which he would be held responsible. Ask for the fast way. | "Just" dan "Can't you" memintanya melanggar peraturan yang akan dipersalahkan kepadanya. Tanya cara cepat: "What's the quickest way?" |
+| `condo.partners.guard.topics.visitor.beats.who2.say[1]` | So, which unit, and who is coming? | では、お部屋番号と、どなたが来ますか？ |  | Jadi, unit mana, dan siapa yang datang? |
+| `condo.partners.guard.topics.visitor.beats.who2.replies.give.cue` | Give unit, name and time | 部屋番号、名前、時間を伝える |  | Beri unit, nama dan masa |
+| `condo.partners.guard.topics.visitor.beats.who2.replies.give.react[1]` | Good. I'll look out for the car. | わかりました。車に気をつけておきます。 |  | Baik. Saya perhatikan kereta itu. |
+| `condo.partners.guard.topics.visitor.beats.who2.replies.give.set.guest` | your friend | お友だち |  | kawan awak |
+| `condo.partners.guard.topics.visitor.beats.who2.replies.down.cue` | Say you will wait here for him | ここで待つと言う |  | Kata akan tunggu di sini |
+| `condo.partners.guard.topics.visitor.beats.who2.replies.down.react[1]` | Even better. Sit, sit. | そのほうがいいですね。どうぞ座って。 |  | Lagi bagus. Duduk, duduk. |
+| `condo.partners.guard.topics.visitor.beats.who2.replies.down.set.guest` | your friend | お友だち |  | kawan awak |
+| `condo.partners.guard.topics.visitor.asks.park.cue` | Ask where visitors park | 来客用の駐車場を聞く |  | Tanya tempat letak kereta pelawat |
+| `condo.partners.guard.topics.visitor.asks.park.note` | "Any chance of...?" is short, hopeful and easy to refuse. It suits people who are bound by rules. | 「Any chance of...?」は短く、期待を込めつつ断りやすい言い方。規則のある相手に合います。 | "Any chance of...?" is short, hopeful and easy to refuse. It suits people with rules. | "Any chance of...?" pendek, penuh harapan dan mudah ditolak. Sesuai untuk orang yang terikat dengan peraturan. |
+| `condo.partners.guard.topics.visitor.asks.park.answer[1]` | Bay 7 is free. After eleven, they lock the wheel, careful. | 7番が空いてます。11時を過ぎると車輪をロックされるので注意。 |  | Petak 7 kosong. Lepas pukul sebelas, tayar dikunci, hati-hati. |
+| `condo.partners.guard.topics.visitor.later.arrived.say[1]` | I think {guest} is here. White car, looking lost. | {guest}が来たみたいですよ。白い車で、迷ってます。 |  | Rasanya {guest} sudah sampai. Kereta putih, nampak sesat. |
+| `condo.partners.guard.topics.visitor.later.arrived.replies.yes.cue` | Say yes, that is him | はい、そうですと言う |  | Ya, itulah dia |
+| `condo.partners.guard.topics.visitor.later.arrived.replies.yes.note` | The affectionate insult ("Looking lost? Definitely him") is safe because the friend will laugh too. | 愛のあるからかい。友だち本人も笑うので安心して言えます。 | Affectionate teasing. You can say it safely because the friend will laugh too. | Usikan penuh kasih ("Looking lost? Definitely him") selamat kerana kawan itu pun akan ketawa. |
+| `condo.partners.guard.topics.visitor.later.arrived.replies.yes.react[1]` | I open the gate for him. | 門を開けますね。 |  | Saya buka pintu pagar untuknya. |
+| `condo.partners.guard.topics.visitor.later.arrived.replies.go.cue` | Say you will go and get him | 迎えに行くと言う |  | Kata akan pergi menjemputnya |
+| `condo.partners.guard.topics.visitor.later.arrived.replies.go.react[1]` | Take the umbrella. There, behind the door. | 傘をどうぞ。そこ、ドアの後ろに。 |  | Ambil payung. Itu, belakang pintu. |
+| `condo.partners.guard.topics.visitor.back` | Yes, the visitor. | はい、来客の件ですね。 |  | Ya, pelawat itu. |
+| `condo.partners.guard.topics.card.label` | A lost access card | 入館カードをなくした |  | Kad akses hilang |
+| `condo.partners.guard.topics.card.open.card.cue` | Say you have lost your card | カードをなくしたと言う |  | Kata kad anda hilang |
+| `condo.partners.guard.topics.card.open.card.react[1]` | Aiyo. Happens every week, don't worry. | あらら。毎週ありますよ、大丈夫。 |  | Aiyo. Setiap minggu ada, jangan risau. |
+| `condo.partners.guard.topics.card.beats.lost.say[1]` | Your card not working? | カードが反応しませんか？ |  | Kad tak berfungsi? |
+| `condo.partners.guard.topics.card.beats.lost.again` | So, the card. You find it already? | それで、カードは見つかりました？ |  | Jadi, kad itu. Sudah jumpa? |
+| `condo.partners.guard.topics.card.beats.lost.replies.lost.cue` | Say you cannot find it, and give your unit | 見つからないと言って、部屋番号を伝える |  | Kata tidak jumpa, dan beri unit |
+| `condo.partners.guard.topics.card.beats.lost.replies.lost.note` | "If you want to check" invites him to do his job. People who offer proof are trusted faster. | 「If you want to check」は、確認してくださいと自分から言う形。先に証明を申し出る人は、早く信用されます。 | "If you want to check" is offering to be checked. Those who offer proof first are trusted quickly. | "If you want to check" menjemputnya menjalankan tugas. Orang yang menawarkan bukti lebih cepat dipercayai. |
+| `condo.partners.guard.topics.card.beats.lost.replies.lost.react[1]` | 12-3A. I know your face. But I need to see something with your name. | 12-3Aですね。お顔はわかりますが、お名前のわかるものが必要です。 |  | 12-3A. Saya kenal muka awak. Tapi saya perlu tengok sesuatu yang ada nama. |
+| `condo.partners.guard.topics.card.beats.lost.replies.push.cue` | Say you live here and want to go in | 住んでいるから入れてと言う |  | Kata tinggal di sini dan mahu masuk |
+| `condo.partners.guard.topics.card.beats.lost.replies.push.react[1]` | I know, I know. But if I don't check, tomorrow I have no job. | わかってます。でも確認しないと、明日から仕事がなくなります。 |  | Saya tahu. Tapi kalau saya tak semak, esok saya tiada kerja. |
+| `condo.partners.guard.topics.card.beats.lost.replies.push.off` | True, but he hears "break the rule for me". Offer something he can check: "I'm in 12-3A. What can I show you?" | 事実でも「私のために規則を破って」と聞こえます。確認できるものを申し出ましょう。"I'm in 12-3A. What can I show you?" | Even if a fact, it sounds like "break the rule for me". Offer something that can be checked. | Betul, tetapi dia mendengar "langgar peraturan untuk saya". Tawar sesuatu yang boleh disemak: "I'm in 12-3A. What can I show you?" |
+| `condo.partners.guard.topics.card.beats.id.say[1]` | Anything with your name is OK. | お名前があれば何でもいいですよ。 |  | Apa-apa yang ada nama pun boleh. |
+| `condo.partners.guard.topics.card.beats.id.replies.licence.cue` | Show your driving licence | 運転免許証を見せる |  | Tunjuk lesen memandu |
+| `condo.partners.guard.topics.card.beats.id.replies.licence.note` | The tiny joke thanks him for his patience. It costs nothing and turns a check into a chat. | 小さな冗談が、待ってもらったお礼になります。確認作業が、ちょっとした会話に変わります。 | A small joke becomes thanks for his patience. The check turns into a little chat. | Gurauan kecil itu berterima kasih atas kesabarannya. Semakan bertukar menjadi perbualan. |
+| `condo.partners.guard.topics.card.beats.id.replies.licence.react[1]` | Ha! Everybody says that. OK, please go up. | はは！みんなそう言います。はい、どうぞ。 |  | Ha! Semua orang cakap begitu. Okey, silakan naik. |
+| `condo.partners.guard.topics.card.beats.id.replies.licence.set.in` | the new card | 新しいカード |  | kad baharu itu |
+| `condo.partners.guard.topics.card.beats.id.replies.app.cue` | Offer to show a bill on your phone | スマホの請求書を見せると言う |  | Tawar tunjuk bil di telefon |
+| `condo.partners.guard.topics.card.beats.id.replies.app.react[1]` | Unit number and name. Yes, can. | 部屋番号とお名前。はい、大丈夫です。 |  | Nombor unit dan nama. Ya, boleh. |
+| `condo.partners.guard.topics.card.beats.id.replies.app.set.in` | the new card | 新しいカード |  | kad baharu itu |
+| `condo.partners.guard.topics.card.asks.new.cue` | Ask how to get a new card | 新しいカードのもらい方を聞く |  | Tanya cara dapatkan kad baharu |
+| `condo.partners.guard.topics.card.asks.new.answer[1]` | Management office, tomorrow from nine. Fifty ringgit, sorry. | 管理事務所へ、明日9時から。50リンギットです、すみません。 |  | Pejabat pengurusan, esok dari pukul sembilan. Lima puluh ringgit, maaf. |
+| `condo.partners.guard.topics.card.later.tip.say[1]` | Don't forget, for {in}: bring your form, and the fifty ringgit. | {in}の件、申請書と50リンギットをお忘れなく。 |  | Jangan lupa, untuk {in}: bawa borang dan lima puluh ringgit. |
+| `condo.partners.guard.topics.card.later.tip.replies.check.cue` | Check: nine o'clock, right? | 9時からですよね、と確認する |  | Semak: pukul sembilan, kan? |
+| `condo.partners.guard.topics.card.later.tip.replies.check.note` | Repeating three facts back in one line is the best way to avoid a second trip. | 三つの情報を一文で復唱すれば、二度手間を防げます。 | Repeating three pieces of information in one sentence prevents doing it twice. | Mengulang tiga fakta dalam satu ayat ialah cara terbaik mengelak perjalanan kedua. |
+| `condo.partners.guard.topics.card.later.tip.replies.check.react[1]` | Correct. You have a good memory for a person with no card. | そのとおり。カードをなくした割に、記憶力がいいですね。 |  | Betul. Ingatan awak baik untuk orang yang hilang kad. |
+| `condo.partners.guard.topics.card.later.tip.replies.thanks.cue` | Thank him for his help | お礼を言う |  | Ucap terima kasih |
+| `condo.partners.guard.topics.card.later.tip.replies.thanks.react[1]` | My pleasure. Go, sleep. | どういたしまして。もう寝てください。 |  | Sama-sama. Pergilah tidur. |
+| `condo.partners.guard.topics.card.back` | The card, yes. | カードの件ですね。 |  | Kad itu, ya. |
+| `condo.partners.guard.topics.him.label` | Getting to know the guard | 警備員さんと話す |  | Berbual dengan pengawal |
+| `condo.partners.guard.topics.him.open.night.cue` | Ask how his night is | 今夜の様子を聞く |  | Tanya keadaan malam ini |
+| `condo.partners.guard.topics.him.open.night.react[1]` | Exciting? One cat. Very suspicious. | 面白いこと？猫が一匹。とても怪しいです。 |  | Menarik? Seekor kucing. Sangat mencurigakan. |
+| `condo.partners.guard.topics.him.beats.eat.say[1]` | Have you eaten? My wife packed too much again. | もう食べました？妻がまた作りすぎて。 |  | Sudah makan? Isteri saya bekalkan terlalu banyak lagi. |
+| `condo.partners.guard.topics.him.beats.eat.again` | So, eaten or not? | それで、もう食べました？ |  | Jadi, sudah makan ke belum? |
+| `condo.partners.guard.topics.him.beats.eat.replies.yes.cue` | Say you have eaten, and thank him | もう食べたと言って、お礼を言う |  | Kata sudah makan, terima kasih |
+| `condo.partners.guard.topics.him.beats.eat.replies.yes.note` | "Have you eaten?" is a greeting here, not always an offer. Asking what she cooked is the friendliest answer. | ここでは「もう食べた？」は挨拶のことも多く、必ずしも誘いではありません。何を作ったか聞くのが一番感じのいい返しです。 | Here "have you eaten?" is often a greeting, not necessarily an invitation. Asking what was cooked is the friendliest reply. | "Have you eaten?" di sini ialah sapaan, bukan semestinya pelawaan. Bertanya apa yang dimasak ialah jawapan paling mesra. |
+| `condo.partners.guard.topics.him.beats.eat.replies.yes.react[1]` | Fish curry. The whole lobby knows already. | フィッシュカレーです。ロビー中に匂いが広がってますよ。 |  | Kari ikan. Satu lobi sudah tahu. |
+| `condo.partners.guard.topics.him.beats.eat.replies.no.cue` | Say not yet, but he should enjoy it | まだだけど、どうぞ召し上がってと言う |  | Belum, tetapi suruh dia nikmati |
+| `condo.partners.guard.topics.him.beats.eat.replies.no.react[1]` | Ha! Next time I tell her to pack for two. | はは！次は二人分頼んでおきます。 |  | Ha! Lain kali saya suruh dia bekalkan untuk dua orang. |
+| `condo.partners.guard.topics.him.asks.long.cue` | Ask how long he works tonight | 今夜は何時までか聞く |  | Tanya sampai pukul berapa malam ini |
+| `condo.partners.guard.topics.him.asks.long.note` | "Again" shows you have noticed his long nights. One word makes it a question from someone who cares. | 「again」の一語で、いつも夜勤なのに気づいていると伝わります。気づかいのある質問になります。 | With the one word "again" it conveys you notice he is always on night shift. It becomes a caring question. | "Again" menunjukkan anda perasan malamnya yang panjang. Satu perkataan menjadikannya soalan daripada orang yang prihatin. |
+| `condo.partners.guard.topics.him.asks.long.answer[1]` | Until seven. Twelve hours. My feet know every tile. | 7時まで。12時間です。足がタイルを全部覚えてますよ。 |  | Sampai pukul tujuh. Dua belas jam. Kaki saya kenal setiap jubin. |
+| `condo.partners.guard.topics.him.asks.strange.cue` | Ask about the strangest thing he has seen | 一番変わった出来事を聞く |  | Tanya perkara paling pelik yang dilihat |
+| `condo.partners.guard.topics.him.asks.strange.note` | "You must have stories" is not even a question, but nobody can resist it. | 「You must have stories」は質問の形ですらないのに、誰も黙っていられません。 | "You must have stories" is not even a question, but no one can stay silent. | "You must have stories" bukan pun soalan, tetapi tiada siapa dapat menahan diri. |
+| `condo.partners.guard.topics.him.asks.strange.answer[1]` | A monkey. In the lift. It pressed twelve. | サルです。エレベーターに。12階を押しました。 |  | Seekor monyet. Dalam lif. Ia tekan dua belas. |
+| `condo.partners.guard.topics.him.back` | Ya, what else? | ええ、ほかには？ |  | Ya, apa lagi? |
+| `condo.partners.guard.floor[1]` | *writes something in the logbook* | （日誌に何か書いている） |  | *menulis sesuatu dalam buku log* |
+| `condo.partners.guard.floor[2]` | OK. Anything else? | はい。ほかに何か？ |  | Okey. Ada apa-apa lagi? |
+| `condo.partners.guard.lost[1]` | Sorry, one more time? The radio is noisy. | すみません、もう一度。無線がうるさくて。 |  | Maaf, sekali lagi? Radio bising. |
+| `condo.partners.guard.lost[2]` | Ah? Slowly, please. | え？ゆっくりお願いします。 |  | Ha? Perlahan sikit. |
+| `condo.partners.guard.moveOn[1]` | OK, OK. I make a note. | はいはい、メモしておきます。 |  | Okey, okey. Saya catat. |
+| `condo.partners.guard.wait[1]` | Take your time. I'm here until seven. | ごゆっくり。7時までここにいますから。 |  | Ambil masa. Saya di sini sampai pukul tujuh. |
+| `condo.partners.guard.dropped` | Just now I was asking. | さっきお聞きした件ですが。 |  | Tadi saya tanya. |
+| `condo.partners.guard.wrap` | OK, I have to do my round now. | さて、見回りの時間です。 |  | Okey, saya kena buat rondaan sekarang. |
+| `condo.partners.guard.hold` | Eh, one thing first. | あ、その前に一つ。 |  | Eh, satu perkara dulu. |
+| `condo.partners.guard.goodbye.night.cue` | Say good night and thank him | おやすみと、お礼を言う |  | Ucap selamat malam dan terima kasih |
+| `condo.partners.guard.goodbye.night.note` | Ending on something he said earlier (the cat) shows he is a person to you, not a gate. | 彼が話したこと（猫）に触れて終わると、「門」ではなく一人の人として見ていると伝わります。 | Ending on something he said, the cat, conveys you see him as a person, not a gate. | Mengakhiri dengan sesuatu yang disebutnya tadi (kucing itu) menunjukkan anda melihatnya sebagai manusia, bukan pintu pagar. |
+| `condo.partners.guard.goodbye.night.react[1]` | Good night! Mind the wet steps. | おやすみなさい！階段が濡れてますよ。 |  | Selamat malam! Hati-hati tangga basah. |
+| `condo.partners.guard.goodbye.dry.cue` | Tell him to stay dry | 濡れないようにと言う |  | Pesan jangan basah |
+| `condo.partners.guard.goodbye.dry.react[1]` | Boring is good. Boring is best. | 退屈が一番。最高です。 |  | Bosan itu bagus. Paling bagus. |
 
 # Learning Japanese
 

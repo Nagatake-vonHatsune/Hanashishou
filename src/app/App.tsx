@@ -23,6 +23,7 @@ import { Kana } from '../screens/Kana';
 import { Focus } from '../screens/Focus';
 import { Exam } from '../screens/Exam';
 import { Primer } from '../screens/Primer';
+import { FreeTalkScreen } from '../screens/FreeTalk';
 import { loadIndex, loadReadings } from '../content/loader';
 import type { Furigana } from '../content/types';
 import { setReadings, showFurigana } from './readings';
@@ -171,6 +172,9 @@ export function App() {
         break;
       case 'kana':
         screen = <Kana set={route.set} key={route.set ?? ''} />;
+        break;
+      case 'arena':
+        screen = <FreeTalkScreen placeId={route.place} partnerId={route.partner} from={route.from} />;
         break;
       case 'katakata':
         screen = <FromKatakata ui={route.ui} />;

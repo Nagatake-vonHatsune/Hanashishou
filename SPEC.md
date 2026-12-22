@@ -277,6 +277,19 @@ Role-plays and free talk share three help levels, picked before a round and chan
 
 What to say always stays, because the other person's next line depends on it. With no usable voice, the other person's words are always written.
 
+## 8.8 Free talk arena (フリートーク道場; Sam's request of 22 December 2026)
+
+The learner picks a place and who is there, then has a conversation with no fixed route (Sam: "they can enter an arena per se and start a conversation ... Say they pick free talk mamak and then their 相手 is the staff or a stranger or a colleague or friend"). It works offline and uses no AI (Sam: "Let's keep that offline for now"). Routes: `#/arena` (Home tile), `#/arena/<place>/<partner>`, `#/arena/prompt?from=<place>/<partner>`. Screens: `src/screens/FreeTalk.tsx`, `src/screens/FreeTalkPrompt.tsx`; the rest is in `src/freetalk` (pure).
+
+- **Content:** `content/freetalk/<learnt language>/<NN>-<place>.json`. English has the mamak (waiter, stranger sharing the table, colleague, friend), the office pantry (boss, new colleague) and the condo (neighbour, guard). The same place feels different with each person: their own topics, manner, what they like and what jars with them. Malay and Japanese have no places yet, and the arena says so.
+- **How a talk moves:** a partner has topics, each a few beats, questions the learner can ask, and lines for coming back to it. Either side can start, ask, change the subject, go back or wrap up. The partner remembers facts (what was ordered), comes back to a question the learner put off, opens a new topic when one rests, hands the learner the floor, and wraps up after about 7 turns (short) or 14 (long). Situation, start, topic order and wording vary, so no two talks need be alike.
+- **The learner's turn:** say it aloud, then tap the idea; or type any line, which is matched to an idea by its key words, a yes or no, and whether it is a question. When nothing matches, the partner asks once more, then moves on. "Say that again", "Buy a moment", "Ask", "Change topic", "Go back" and "Say goodbye" are always one tap away. Help levels as in 8.6; "a little more help" lifts one turn only.
+- **Levels:** each idea has up to four lines. Level 3 and 4 are what a fluent speaker would choose with this person (a hint, an easy way out, a shared joke), not longer or rarer words, and a `note` says why. A unit test fails if level 3 lines are on average more than 2.5 words longer than level 2 lines.
+- **After a talk:** what the learner did to keep it going (asked back, changed topic, asked for a repeat ...), one thing to try next, and up to three of their lines with a more natural version or the reason one jarred. Practice only: it counts talks per partner (`focus.freetalk`), gives no level signal and never saves what was typed.
+- **Swappable partner:** the screen talks to a `TalkPartner` (`start`, `respond`, `options`, `log`), which the scripted partner implements. Another kind of partner could replace it without changing the screen. None is built.
+- **Prompt builder:** makes a practice prompt for whichever AI app the learner already uses, in the language of the interface: place, partner and situation (or their own), level, up to 12 words from their word cards or typed in, help level, and when to correct. The whole text is on screen and can be edited. It leaves the app only when the learner presses Copy or Share, and holds no name or progress data. Works for English, Japanese and Malay.
+- **Tests:** `tests/unit/freetalk.test.ts` (random talks with every partner end with no dead end and no missing fact, circle-backs, matching, prompt text), `tests/e2e/free-talk.mjs` (in the `check` workflow, also checks that nothing is sent to another site).
+
 # 9. Pattern cards and Framework Library
 
 - Every scene is tagged with its exchange type: request, refusal, complaint, small talk, negotiation, apology, clarification, and so on.
