@@ -31,6 +31,10 @@ export const loadSharedStrings = (lang: string, target: string = currentTarget()
 export const loadCheckBank = (target: string = currentTarget()) => fetchJson<CheckBank>(`${target}/levelcheck.json`);
 export const loadBuyTime = (target: string = currentTarget()) => fetchJson<{ phrases: BuyTimePhrase[] }>(`${target}/buytime.json`).catch(() => ({ phrases: [] as BuyTimePhrase[] }));
 
+/** Role-plays of a pack (src/roleplay): the scene's situation again, spoken. Empty when the pack has none. */
+export const loadRolePlays = (packId: string, target: string = currentTarget()) =>
+  fetchJson<import('../roleplay').RolePlayPack>(`${target}/roleplays/${encodeURIComponent(packId)}.json`).catch(() => ({}) as import('../roleplay').RolePlayPack);
+
 // Focus packs: public/content/focus/index.json and focus/<pack>.json for English learners, focus/<lang>/... for the others.
 /** Each learnt language has its own Focus: English at focus/, Malay and Japanese at focus/<lang>/. */
 export const focusBase = (target: string = currentTarget()) => (target === 'en' ? 'focus' : `focus/${target}`);

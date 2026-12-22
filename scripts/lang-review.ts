@@ -151,5 +151,36 @@ for (const target of fs.existsSync(path.join(C, 'targets')) ? fs.readdirSync(pat
   }
 }
 
+// ---------- Role-plays (content/roleplays/): the situation and goals, then the Malay and Japanese talk itself ----------
+const playsDir = path.join(C, 'roleplays');
+if (fs.existsSync(playsDir)) {
+  type T3 = { en?: string; ja?: string; ms?: string };
+  type Talk = { who: string; setup?: T3; goals?: Record<string, T3>; turns: { them?: string; keys: string[]; easy: string; full: string }[]; end: string; catch: { q: string; options: string[] } };
+  md += `# Role-plays\n\nAfter each episode (content/roleplays/). First the situation and what to say in each turn, then the talk in Malay and in Japanese: the other person's line, the easy line (bands 1 and 2) and the full line (bands 3 and 4). Drafts for native review.\n\n`;
+  for (const f of fs.readdirSync(playsDir).filter((x) => x.endsWith('.json')).sort()) {
+    const plays = JSON.parse(fs.readFileSync(path.join(playsDir, f), 'utf8')) as Record<string, { setup: T3; goals: T3[]; targets: Record<string, Talk> }>;
+    md += `## role-plays: ${f.replace('.json', '')}\n\n| Key | English | 日本語 | Bahasa Melayu |\n|---|---|---|---|\n`;
+    const row = (k: string, v?: T3) => v && (md += `| \`${k}\` | ${cell(v.en)} | ${cell(v.ja)} | ${cell(v.ms)} |\n`);
+    for (const [id, p] of Object.entries(plays)) {
+      row(`${id}.setup`, p.setup);
+      p.goals.forEach((g, n) => row(`${id}.${n + 1}`, g));
+      for (const [l, x] of Object.entries(p.targets)) {
+        row(`${id}.${l}.setup`, x.setup);
+        for (const [n, g] of Object.entries(x.goals ?? {})) row(`${id}.${l}.${n}`, g);
+      }
+    }
+    for (const l of ['ms', 'ja']) {
+      md += `\n### ${f.replace('.json', '')}: the talk in ${LANG_NAMES[l]}\n\n| Turn | Other person | Easy | Full | Key words |\n|---|---|---|---|---|\n`;
+      for (const [id, p] of Object.entries(plays)) {
+        const x = p.targets[l];
+        if (!x) continue;
+        x.turns.forEach((t, n) => (md += `| \`${id}.${n + 1}\` | ${cell(t.them)} | ${cell(t.easy)} | ${cell(t.full)} | ${cell(t.keys.join('; '))} |\n`));
+        md += `| \`${id}.end\` | ${cell(x.end)} | ${cell(x.catch.q)} | ${cell(x.catch.options.join(' / '))} | |\n`;
+      }
+    }
+    md += '\n';
+  }
+}
+
 fs.writeFileSync(path.join(ROOT, 'docs', 'translation-review.md'), md);
 console.log('Wrote docs/translation-review.md');

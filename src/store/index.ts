@@ -113,6 +113,13 @@ export interface FocusProgress {
   lessons?: Record<string, { stage: number; scores: Record<string, number>; recorded: string[]; at: number }>;
   /** The English primer (src/primer): each finished chapter's best practice score and when it was last finished. */
   primer?: Record<string, PrimerRecord>;
+  /** Role-plays (src/roleplay): each finished one, by <language>:<pack>/<episode>. */
+  roleplays?: Record<string, RolePlayRecord>;
+}
+export interface RolePlayRecord {
+  aid: 'full' | 'some' | 'none'; // the least help it was finished with
+  times: number;
+  at: number;
 }
 export interface PrimerRecord {
   best: number; // practice tasks right first time, best run

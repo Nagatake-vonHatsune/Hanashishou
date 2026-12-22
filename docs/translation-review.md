@@ -12,6 +12,53 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `app.tagline` | Train with the master. Speak like a lion. | 師匠と鍛え、ライオンのように話そう。 | Train with the master, and let's speak like a lion. | Berlatih bersama sifu. Bercakap seperti singa. |
 | `app.offlineNote` | Everything is saved on this device. After your first visit, Hanashishou works in airplane mode. | データはすべてこの端末に保存されます。一度開いた後は、機内モードでも Hanashishou を使えます。 | All data is saved on this device. After opening it once, you can use Hanashishou even in airplane mode. | Semuanya disimpan dalam peranti ini. Selepas lawatan pertama, Hanashishou berfungsi dalam mod kapal terbang. |
 | `about.privacy` | Privacy: everything you do in Hanashishou stays on this device. No accounts, no tracking, no analytics. The app never sends your progress anywhere; only you can share a report, a results card or feedback, using your phone's share or copy. | プライバシー：Hanashishouでの記録は、すべてこの端末の中だけに保存されます。アカウントも追跡も分析もありません。アプリが進み具合をどこかへ送ることはありません。レポートや結果カード、フィードバックを共有できるのは、スマホの共有やコピーを使うあなただけです。 | Privacy: all records in Hanashishou are saved only inside this device. No account, no tracking, no analytics. The app never sends your progress anywhere. Only you can share a report, results card or feedback, using your phone's share or copy. | Privasi: semua yang anda lakukan dalam Hanashishou kekal pada peranti ini. Tiada akaun, tiada penjejakan, tiada analitik. Aplikasi tidak pernah menghantar kemajuan anda ke mana-mana; hanya anda boleh berkongsi laporan, kad keputusan atau maklum balas, menggunakan fungsi kongsi atau salin telefon anda. |
+| `aid.title` | Help level | お助けレベル |  | Tahap bantuan |
+| `aid.full` | Full aid | フルサポート |  | Bantuan penuh |
+| `aid.some` | Some aid | すこしサポート |  | Sedikit bantuan |
+| `aid.none` | No aid | サポートなし |  | Tanpa bantuan |
+| `aid.full.hint` | You see the other person's words, what to say, key words and a whole line you can read out. | 相手のことば、言うこと、キーワード、そのまま読める文が全部見えます。 |  | Anda nampak kata-kata orang itu, apa yang perlu disampaikan, kata kunci dan ayat penuh untuk dibaca. |
+| `aid.some.hint` | You hear the other person first. You see what to say and key words, and make the sentence yourself. | まず相手の話を聞きます。言うこととキーワードを見て、文は自分で作ります。 |  | Anda dengar orang itu dahulu. Anda nampak apa yang perlu disampaikan dan kata kunci, lalu bina ayat sendiri. |
+| `aid.none.hint` | You hear the other person first. You only see what you need to get across. | まず相手の話を聞きます。見えるのは、伝えることだけです。 |  | Anda dengar orang itu dahulu. Anda hanya nampak perkara yang perlu disampaikan. |
+| `aid.more` | Help me with this one | ここだけヒント |  | Bantu saya di sini |
+| `roleplay.title` | Role-play | ロールプレイ |  | Main peranan |
+| `roleplay.home.sub` | Play the scene for real, aloud | 場面を声に出して演じる |  | Lakonkan babak dengan suara sendiri |
+| `roleplay.lead` | The same kind of situation as the scene, with new details. Listen to the other person, say your part aloud, and choose how much help you want. | 場面と同じような状況を、新しい設定で演じます。相手の話を聞いて、自分のせりふを声に出しましょう。お助けレベルは自分で選べます。 |  | Situasi yang serupa dengan babak, dengan butiran baharu. Dengar orang itu, sebut bahagian anda dengan kuat, dan pilih tahap bantuan anda. |
+| `roleplay.notYet` | Not played yet | まだです |  | Belum dimainkan |
+| `roleplay.scene` | The situation | 状況 |  | Situasi |
+| `roleplay.with` | You talk to | 話す相手： |  | Anda bercakap dengan |
+| `roleplay.whoPlays` | Who plays {who}? | {who}の役は？ |  | Siapa jadi {who}? |
+| `roleplay.byApp` | The app's voice | アプリの声 |  | Suara aplikasi |
+| `roleplay.byPerson` | A classmate or teacher | クラスメートか先生 |  | Rakan sekelas atau guru |
+| `roleplay.readAloud` | Your partner reads this aloud. | 相手役の人が声に出して読みます。 |  | Rakan anda membaca ini dengan kuat. |
+| `roleplay.start` | Start the role-play | ロールプレイを始める |  | Mulakan main peranan |
+| `roleplay.honest` | The app does not listen or record. Your own words are fine, as long as they do the job. | アプリは音声を聞いたり録音したりしません。伝わるなら、自分のことばで大丈夫です。 |  | Aplikasi tidak mendengar atau merakam. Guna ayat sendiri pun boleh, asalkan maksudnya sampai. |
+| `roleplay.turn` | Turn {n} of {total} | {total}回中{n}回目 |  | Giliran {n} daripada {total} |
+| `roleplay.you` | You | あなた |  | Anda |
+| `roleplay.youStart` | You speak first. | あなたから話しかけます。 |  | Anda bercakap dahulu. |
+| `roleplay.yourTurn` | Your turn: say it aloud | あなたの番：声に出して |  | Giliran anda: sebut dengan kuat |
+| `roleplay.keys` | Key words | キーワード |  | Kata kunci |
+| `roleplay.showWords` | Show the words | ことばを見る |  | Tunjuk teks |
+| `roleplay.sayThis` | You can say | こう言えます |  | Anda boleh kata |
+| `roleplay.oneWay` | One way to say it | 言い方の例 |  | Satu cara untuk menyebutnya |
+| `roleplay.said` | I said it | 言いました |  | Sudah sebut |
+| `roleplay.catch` | Did you catch it? | 聞き取れましたか |  | Dapat tangkap? |
+| `roleplay.catch.right` | Yes, you caught it. | 聞き取れました。 |  | Ya, anda dapat menangkapnya. |
+| `roleplay.catch.miss` | Not this time. The right answer is marked ✓. Tap 🔊 to hear the lines again. | 今回は聞き取れませんでした。正解に✓がついています。🔊でもう一度聞けます。 |  | Belum kali ini. Jawapan betul bertanda ✓. Tekan 🔊 untuk dengar semula. |
+| `roleplay.finish` | Finish | 終わる |  | Selesai |
+| `roleplay.done` | Role-play finished: {aid} | ロールプレイ終了：{aid} |  | Main peranan selesai: {aid} |
+| `roleplay.howWent` | How did it go? | どうでしたか。 |  | Bagaimana tadi? |
+| `roleplay.well` | It came out well | うまく言えた |  | Lancar |
+| `roleplay.hard` | I got stuck a lot | 何度も詰まった |  | Banyak kali tersekat |
+| `roleplay.next.less` | Good. Try the same scene again with less help. | いいですね。同じ場面を、サポートを減らしてもう一度やってみましょう。 |  | Bagus. Cuba babak yang sama sekali lagi dengan kurang bantuan. |
+| `roleplay.next.top` | You did it with no aid. Try saying each part a different way, or take the next one. | サポートなしでできました。別の言い方を試すか、次に進みましょう。 |  | Anda berjaya tanpa bantuan. Cuba cara lain untuk setiap bahagian, atau teruskan ke yang berikutnya. |
+| `roleplay.next.same` | That's normal. A second round is usually much easier. | よくあることです。2回目はずっと楽になります。 |  | Itu biasa. Pusingan kedua biasanya jauh lebih mudah. |
+| `roleplay.again` | Set it up again | 設定からもう一度 |  | Tetapkan semula |
+| `roleplay.next` | Next role-play | 次のロールプレイ |  | Main peranan seterusnya |
+| `roleplay.toScene` | Back to the scene | 場面に戻る |  | Kembali ke babak |
+| `roleplay.results.title` | Now play it for real | 次は本番のつもりで |  | Sekarang cuba betul-betul |
+| `roleplay.results.text` | Same kind of situation, new details. You listen and speak, with as much help as you want. | 同じような状況で、設定は新しくなります。聞いて話しましょう。サポートの量は選べます。 |  | Situasi serupa, butiran baharu. Anda dengar dan bercakap, dengan bantuan sebanyak yang anda mahu. |
+| `roleplay.tip.setup` | One student answers the voice, or a pair takes both parts. Before you press Next, ask the class for another way to say it. Start on full aid with a quiet class, and drop a level for the second round. | 生徒1人がアプリの声に答えるか、ペアで両方の役をします。「次へ」を押す前に、別の言い方をクラスに聞きましょう。静かなクラスはフルサポートから始め、2回目でレベルを1つ下げます。 |  | Seorang pelajar menjawab suara aplikasi, atau sepasang pelajar mengambil kedua-dua peranan. Sebelum tekan Seterusnya, minta kelas beri cara lain. Mulakan dengan bantuan penuh untuk kelas yang pendiam, dan kurangkan satu tahap pada pusingan kedua. |
+| `roleplay.tip.done` | Swap parts and play it again with one level less help. Ask who said something different from the screen, and whether it did the job. | 役を交代し、サポートを1つ減らしてもう一度。画面と違う言い方をした人に、それで伝わったかどうか聞いてみましょう。 |  | Tukar peranan dan main semula dengan bantuan kurang satu tahap. Tanya siapa yang menyebut ayat lain daripada skrin, dan sama ada maksudnya sampai. |
 | `fb.button` | Send feedback | フィードバックを送る | Send feedback | Hantar maklum balas |
 | `fb.scene` | Feedback on this scene | このシーンへのフィードバック | Feedback on this scene | Maklum balas tentang babak ini |
 | `fb.question` | Report this question | この問題を報告する | Report this question | Laporkan soalan ini |
@@ -18187,4 +18234,316 @@ Model sentences by band (Malay):
 | `tut_greet` | Helo. Gembira jumpa awak. | Helo! Gembira jumpa awak. Saya baru di sini. | Hai, gembira dapat berkenalan! Saya baru mula menggunakan Hanashishou. | Hai, saya berbesar hati dapat berkenalan. Saya baru bermula, jadi saya tidak sabar untuk mengikuti lawatan ini. |
 | `tut_ask_back` | Apa khabar? | Sudah berapa lama Sifu jadi guru? | Apa yang Sifu paling suka tentang kerja sebagai guru? | Saya ingin tahu: apa yang Sifu paling gemari tentang mengajar, dan sudah berapa lama Sifu melakukannya? |
 | `tut_thanks` | Terima kasih. Saya faham sekarang. | Terima kasih! Sekarang saya tahu cara guna. | Terima kasih banyak. Penerangan itu sangat jelas, dan saya rasa sudah bersedia untuk cuba babak sebenar. | Terima kasih atas pengenalan yang sangat jelas. Saya kini bersedia untuk mencuba babak sebenar. |
+
+# Role-plays
+
+After each episode (content/roleplays/). First the situation and what to say in each turn, then the talk in Malay and in Japanese: the other person's line, the easy line (bands 1 and 2) and the full line (bands 3 and 4). Drafts for native review.
+
+## role-plays: daily-life
+
+| Key | English | 日本語 | Bahasa Melayu |
+|---|---|---|---|
+| `grab_pickup.setup` | Your driver has arrived at your condo, but at the wrong tower. You are in the lobby of Tower B with two suitcases. | 運転手がマンションに着きましたが、違う棟にいます。あなたはスーツケース2つを持って、B棟のロビーにいます。 | Pemandu sudah sampai di kondominium anda, tetapi di menara yang salah. Anda berada di lobi Menara B dengan dua buah beg besar. |
+| `grab_pickup.1` | Say where you are: Tower B, in the lobby. | 自分の場所を言う（B棟のロビー）。 | Beritahu tempat anda: Menara B, di lobi. |
+| `grab_pickup.2` | Tell the driver how to get to you: past the pool, then left. | 来かたを教える（プールを過ぎて左）。 | Terangkan jalan: lepas kolam renang, belok kiri. |
+| `grab_pickup.3` | Say how to recognise you: a red shirt and two suitcases. | 目印を言う（赤いシャツ、スーツケース2つ）。 | Beritahu cara mengenali anda: baju merah dan dua buah beg. |
+| `grab_pickup.4` | Say one is big and one is small. Ask if they will fit. | 1つは大きく、1つは小さいと言い、車に入るか聞く。 | Kata satu besar dan satu kecil. Tanya sama ada muat. |
+| `grab_pickup.5` | Thank the driver and say there is no rush. | お礼を言い、急がなくていいと伝える。 | Ucapkan terima kasih dan kata tidak perlu tergesa-gesa. |
+| `grab_ride_chat.setup` | You are in a car on the way to a friend's house. The driver likes to talk, and you want to stop at a bakery first. | 友だちの家へ向かう車の中です。運転手は話し好きです。あなたは先にパン屋に寄りたいと思っています。 | Anda di dalam kereta ke rumah kawan. Pemandu suka berbual, dan anda mahu singgah di kedai roti dahulu. |
+| `grab_ride_chat.1` | Say you've been here about two years and you like the food. | 住んで2年ぐらいで、食べ物が好きだと言う。 | Kata sudah kira-kira dua tahun di sini dan anda suka makanannya. |
+| `grab_ride_chat.2` | Name a food you like, and ask what the driver recommends. | 好きな食べ物を1つ言い、おすすめを聞く。 | Sebut satu makanan kegemaran dan minta cadangan pemandu. |
+| `grab_ride_chat.3` | Say it sounds good. Then politely cut in: ask to stop at the bakery ahead. | おいしそうと言ってから、丁寧に話を切り、先のパン屋に寄ってほしいと頼む。 | Kata bunyinya sedap. Kemudian mencelah dengan sopan: minta berhenti di kedai roti di depan. |
+| `grab_ride_chat.4` | Say it will only take five minutes, and ask if the driver can wait. | 5分だけだと言い、待ってもらえるか聞く。 | Kata lima minit saja dan tanya sama ada pemandu boleh tunggu. |
+| `grab_ride_chat.5` | Thank the driver and offer to bring something back. | お礼を言い、何か買ってこようかと聞く。 | Ucapkan terima kasih dan tawarkan untuk belikan sesuatu. |
+| `lost_wallet.setup` | You left your umbrella and a bag of books on the train yesterday evening. You are at the lost property counter. | 昨日の夕方、電車に傘と本の入った袋を忘れました。今、忘れ物の窓口にいます。 | Petang semalam, anda tertinggal payung dan satu beg buku di dalam tren. Anda berada di kaunter barang hilang. |
+| `lost_wallet.1` | Say you left something on the train yesterday evening. | 昨日の夕方、電車に忘れ物をしたと言う。 | Beritahu anda tertinggal barang di dalam tren petang semalam. |
+| `lost_wallet.2` | Say what it was: a blue umbrella and a bag of books. | 何を忘れたか言う（青い傘と、本の入った袋）。 | Beritahu barangnya: payung biru dan satu beg buku. |
+| `lost_wallet.3` | Say which train and roughly what time: towards the city, about six. | 電車と時間を言う（市内行き、6時ごろ）。 | Beritahu tren dan waktu: ke arah bandar, lebih kurang pukul enam. |
+| `lost_wallet.4` | Say the umbrella isn't yours, but the books are. | 傘は違うが、本は自分のだと言う。 | Kata payung itu bukan milik anda, tetapi buku itu ya. |
+| `lost_wallet.5` | Thank them, and ask them to call you if the umbrella turns up. | お礼を言い、傘が見つかったら電話してほしいと頼む。 | Ucapkan terima kasih dan minta mereka telefon jika payung itu dijumpai. |
+| `ask_directions.setup` | You want to go to the post office before it closes. You stop someone near the bus stop. | 郵便局が閉まる前に行きたいです。バス停の近くで人に声をかけます。 | Anda mahu ke pejabat pos sebelum tutup. Anda bertanya kepada seseorang dekat perhentian bas. |
+| `ask_directions.1` | Say excuse me, and ask where the post office is. | 声をかけて、郵便局がどこか聞く。 | Minta maaf dahulu, kemudian tanya di mana pejabat pos. |
+| `ask_directions.2` | Ask if you can walk there. | 歩いて行けるか聞く。 | Tanya sama ada boleh berjalan kaki ke sana. |
+| `ask_directions.3` | Say the directions back: over the bridge, then right at the school. | 道順を繰り返す（橋を渡って、学校のところを右）。 | Ulang arah jalan: seberang jambatan, kemudian belok kanan di sekolah. |
+| `ask_directions.4` | Ask what time it closes. | 何時に閉まるか聞く。 | Tanya pukul berapa pejabat pos tutup. |
+| `ask_directions.5` | Thank the person and say you had better go. | お礼を言い、もう行かなければと言う。 | Ucapkan terima kasih dan kata anda perlu pergi sekarang. |
+| `mamak_order.setup` | It is Sunday morning, and you are ordering for yourself and a friend who is still parking the car. | 日曜日の朝です。友だちはまだ車を止めているので、あなたが2人分を注文します。 | Pagi Ahad. Kawan anda masih mencari parkir, jadi anda memesan untuk dua orang. |
+| `mamak_order.1` | Say there will be two of you, and your friend is coming. | 2人で、友だちはあとから来ると言う。 | Kata dua orang, kawan anda sedang datang. |
+| `mamak_order.2` | Order two of the same thing to eat. | 食べ物を同じもの2つ注文する。 | Pesan dua makanan yang sama. |
+| `mamak_order.3` | Order one hot drink and one cold drink. | 温かい飲み物1つと、冷たい飲み物1つを注文する。 | Pesan satu minuman panas dan satu minuman sejuk. |
+| `mamak_order.4` | Say your friend can't eat spicy food, and ask if it is spicy. | 友だちは辛いものが食べられないと言い、辛いか聞く。 | Kata kawan anda tidak boleh makan pedas, dan tanya sama ada makanan itu pedas. |
+| `mamak_order.5` | Say that's perfect, and ask how long it will take. | それでお願いしますと言い、どのくらいかかるか聞く。 | Kata itu bagus, dan tanya berapa lama perlu tunggu. |
+| `mamak_order.ja.setup` | It is Sunday lunchtime at a busy ramen shop. Your friend is still parking the car, so you order for both of you. |  | Waktu tengah hari Ahad di kedai ramen yang sibuk. Kawan anda masih mencari parkir, jadi anda memesan untuk dua orang. |
+| `food_allergy.setup` | You are at the same restaurant with your sister, who is allergic to prawns. You order for both of you. | 妹と同じレストランに来ました。妹はえびアレルギーです。あなたが2人分を注文します。 | Anda di restoran yang sama bersama adik perempuan anda, yang alah kepada udang. Anda memesan untuk dua orang. |
+| `food_allergy.1` | Say your sister is allergic to prawns. | 妹がえびアレルギーだと言う。 | Kata adik anda alah kepada udang. |
+| `food_allergy.2` | Say no: even a little makes her very sick. | 断る。少しでも具合がとても悪くなると言う。 | Tolak: sedikit pun boleh buat dia sakit teruk. |
+| `food_allergy.3` | Ask which dish has no prawns at all. | えびがまったく入っていない料理を聞く。 | Tanya hidangan mana yang langsung tiada udang. |
+| `food_allergy.4` | Order it, and ask them to use a clean pan. | それを注文し、きれいなフライパンを使ってほしいと頼む。 | Pesan hidangan itu, dan minta mereka guna kuali yang bersih. |
+| `food_allergy.5` | Thank them for taking it seriously. | きちんと対応してくれたことにお礼を言う。 | Ucapkan terima kasih kerana mereka mengambil berat. |
+| `wrong_order.setup` | At a café, you ordered a hot soup. It has arrived cold, and you have to leave in twenty minutes. | カフェで温かいスープを頼みましたが、冷たいまま来ました。20分後には出なければなりません。 | Di sebuah kafe, anda memesan sup panas. Sup itu sampai dalam keadaan sejuk, dan anda perlu pergi dalam dua puluh minit. |
+| `wrong_order.1` | Get the waiter's attention and say the soup is cold. | 店員に声をかけ、スープが冷たいと言う。 | Panggil pelayan dan kata sup anda sejuk. |
+| `wrong_order.2` | Say you'd like it warmed up, not a new one. | 新しいものではなく、温め直してほしいと言う。 | Kata anda mahu sup itu dipanaskan, bukan yang baharu. |
+| `wrong_order.3` | Say you have to leave in twenty minutes, and ask if there is time. | 20分後に出ると言い、間に合うか聞く。 | Kata anda perlu pergi dalam dua puluh minit, dan tanya sama ada sempat. |
+| `wrong_order.4` | Say no thank you to the free cake: you have no time. | 無料のケーキは時間がないので断る。 | Tolak kek percuma dengan sopan: anda tidak sempat. |
+| `wrong_order.5` | Say the soup is good now, and ask to pay. | スープがおいしくなったと言い、会計を頼む。 | Kata sup itu sedap sekarang, dan minta bil. |
+| `return_item.setup` | The lamp you bought yesterday does not turn on. You go back to the shop with the box and the receipt. | 昨日買ったランプがつきません。箱とレシートを持って店に戻りました。 | Lampu yang anda beli semalam tidak menyala. Anda kembali ke kedai dengan kotak dan resitnya. |
+| `return_item.1` | Say you bought the lamp yesterday and it doesn't work. | 昨日ランプを買ったが、つかないと言う。 | Kata anda beli lampu ini semalam, tetapi tidak berfungsi. |
+| `return_item.2` | Say you tried a new bulb and another socket. | 新しい電球と別のコンセントも試したと言う。 | Kata anda sudah cuba mentol baharu dan soket lain. |
+| `return_item.3` | Say yes, you have the receipt, and give it to them. | レシートがあると言い、渡す。 | Kata ya, anda ada resit, dan hulurkan. |
+| `return_item.4` | Say you'd like the same lamp again, if they can test it first. | 同じランプがいいが、先につくか試してほしいと言う。 | Kata anda mahu lampu yang sama, kalau boleh diuji dahulu. |
+| `return_item.5` | Say it works, and thank them. | ついたと言い、お礼を言う。 | Kata lampu itu menyala, dan ucapkan terima kasih. |
+| `price_haggle.setup` | You are back at the market, this time for two cushions. You want to pay about fifty for both. | また市場に来ました。今日はクッションを2つ買いたいです。2つで50ぐらいにしたいと思っています。 | Anda kembali ke pasar, kali ini untuk dua biji kusyen. Anda mahu bayar kira-kira lima puluh untuk kedua-duanya. |
+| `price_haggle.1` | Say you like the cushions, and ask the price for two. | クッションが気に入ったと言い、2つの値段を聞く。 | Kata anda suka kusyen itu, dan tanya harga untuk dua. |
+| `price_haggle.2` | Say that's a bit more than you wanted to pay. Offer fifty for the two. | 予算より少し高いと言い、2つで50を提案する。 | Kata itu lebih sedikit daripada bajet anda. Tawarkan lima puluh untuk dua. |
+| `price_haggle.3` | Say you'd meet in the middle, and you can pay cash now. | 間をとろうと言い、今、現金で払えると言う。 | Cadangkan harga di tengah-tengah, dan kata anda boleh bayar tunai sekarang. |
+| `price_haggle.4` | Accept, and ask for one blue and one green. | 買うと言い、青と緑を1つずつ頼む。 | Setuju, dan minta satu biru dan satu hijau. |
+| `price_haggle.5` | Say no to the rug today, but say you'll come back. | 今日はラグは買わないが、また来ると言う。 | Kata tidak mahu permaidani hari ini, tetapi anda akan datang lagi. |
+| `price_haggle.ja.setup` | You are back at the flea market, this time for two cushions. You want to pay about 2,500 yen for both. |  | Anda kembali ke pasar lambak, kali ini untuk dua biji kusyen. Anda mahu bayar kira-kira 2,500 yen untuk kedua-duanya. |
+| `price_haggle.ja.2` | Say that's a bit more than you wanted to pay. Offer 2,500 yen for the two. |  | Kata itu lebih sedikit daripada bajet anda. Tawarkan 2,500 yen untuk dua. |
+| `price_haggle.ja.3` | Suggest 3,000 yen, the middle, and say you can pay now. |  | Cadangkan 3,000 yen, harga di tengah-tengah, dan kata anda boleh bayar sekarang. |
+| `shoe_size.setup` | You are looking for a jacket for a cold trip next week. | 来週、寒い所へ旅行に行くので、ジャケットを探しています。 | Anda mencari jaket untuk perjalanan ke tempat sejuk minggu depan. |
+| `shoe_size.1` | Say you're looking for a warm jacket for a trip. | 旅行用の暖かいジャケットを探していると言う。 | Kata anda mencari jaket yang panas untuk melancong. |
+| `shoe_size.2` | Say your size is M, and you'd like something dark. | サイズはM、暗い色がいいと言う。 | Kata saiz anda M, dan anda mahu warna gelap. |
+| `shoe_size.3` | Say it's a little tight here, and ask for a bigger one. | 少しきついと言い、大きいサイズを頼む。 | Kata ketat sedikit, dan minta saiz lebih besar. |
+| `shoe_size.4` | Say this one fits, and ask if you can wash it at home. | ぴったりだと言い、家で洗えるか聞く。 | Kata yang ini padan, dan tanya sama ada boleh dibasuh di rumah. |
+| `shoe_size.5` | Say you'll take it, and that you'll pay by card. | 買うと言い、カードで払うと言う。 | Kata anda ambil, dan mahu bayar dengan kad. |
+| `post_parcel.setup` | You want to send a birthday present to a friend in another city. It must arrive by Friday, and it can break. | 別の町に住む友だちに、誕生日プレゼントを送ります。金曜日までに着かなければなりません。こわれやすい物です。 | Anda mahu menghantar hadiah hari jadi kepada kawan di bandar lain. Hadiah itu mesti sampai sebelum atau pada hari Jumaat, dan mudah pecah. |
+| `post_parcel.1` | Say you want to send a parcel, and it must arrive by Friday. | 荷物を送りたい、金曜日までに着いてほしいと言う。 | Kata anda mahu hantar bungkusan, dan mesti sampai selewat-lewatnya hari Jumaat. |
+| `post_parcel.2` | Say what's inside: two cups. Say they can break. | 中身を言う（カップ2つ、割れやすい）。 | Beritahu isinya: dua biji cawan. Kata barang itu mudah pecah. |
+| `post_parcel.3` | Choose the faster service and say why. | 速いほうを選び、理由を言う。 | Pilih perkhidmatan yang lebih cepat, dan beri sebab. |
+| `post_parcel.4` | Ask if your friend has to be at home to sign. | 友だちが家にいてサインする必要があるか聞く。 | Tanya sama ada kawan anda perlu ada di rumah untuk tandatangan. |
+| `post_parcel.5` | Say that's fine, and ask for a receipt. | それで大丈夫だと言い、領収書を頼む。 | Kata itu tidak menjadi masalah, dan minta resit. |
+| `card_blocked.setup` | You have lost your bank card. You think you left it in a restaurant last night. You call the bank. | 銀行のカードをなくしました。昨日の夜、レストランに忘れたようです。銀行に電話します。 | Kad bank anda hilang. Anda rasa kad itu tertinggal di restoran malam tadi. Anda menelefon bank. |
+| `card_blocked.1` | Say you have lost your card and want to block it. | カードをなくしたので、止めたいと言う。 | Kata kad anda hilang dan anda mahu menyekatnya. |
+| `card_blocked.2` | Say when you last used it: last night, at a restaurant. | 最後に使った時を言う（昨日の夜、レストランで）。 | Beritahu bila kali terakhir digunakan: malam tadi, di restoran. |
+| `card_blocked.3` | Say you only made one payment, about sixty. Ask if there are any others. | 支払いは1回だけ、60ぐらいだと言い、ほかにないか聞く。 | Kata hanya ada satu bayaran, kira-kira enam puluh. Tanya sama ada ada bayaran lain. |
+| `card_blocked.4` | Ask how long a new card will take. | 新しいカードは何日かかるか聞く。 | Tanya berapa lama untuk dapat kad baharu. |
+| `card_blocked.5` | Ask them to send it to your office, not your home. | 家ではなく、会社に送ってほしいと頼む。 | Minta kad itu dihantar ke pejabat anda, bukan ke rumah. |
+| `card_blocked.ja.3` | Say you only made one payment, about 3,000 yen. Ask if there are any others. |  | Kata hanya ada satu bayaran, kira-kira 3,000 yen. Tanya sama ada ada bayaran lain. |
+| `phone_plan.setup` | Your mother is visiting for two weeks. She needs a simple phone plan, mostly for video calls with the family. | お母さんが2週間遊びに来ます。家族とのビデオ通話に使う、簡単な携帯プランが必要です。 | Ibu anda datang melawat selama dua minggu. Dia perlukan pelan telefon yang mudah, terutamanya untuk panggilan video dengan keluarga. |
+| `phone_plan.1` | Say you need a plan for your mother, for two weeks. | 母のために、2週間のプランが欲しいと言う。 | Kata anda perlukan pelan untuk ibu anda, selama dua minggu. |
+| `phone_plan.2` | Say she mostly makes video calls, and doesn't need local calls. | ビデオ通話が中心で、普通の電話はいらないと言う。 | Kata dia kebanyakannya buat panggilan video, dan tidak perlu panggilan biasa. |
+| `phone_plan.3` | Ask what happens if she uses all the data. | データを全部使ったらどうなるか聞く。 | Tanya apa akan jadi kalau datanya habis. |
+| `phone_plan.4` | Say no to the yearly plan: she goes home in two weeks. | 1年プランを断る。2週間で帰るからと言う。 | Tolak pelan setahun: dia balik dalam dua minggu. |
+| `phone_plan.5` | Take the small plan, and ask them to put the card in the phone. | 小さいプランにして、カードを入れてほしいと頼む。 | Ambil pelan kecil, dan minta mereka masukkan kad ke dalam telefon. |
+| `hotel_checkin.setup` | You arrive at a hotel two hours before check-in. You are tired and you have a big bag. | チェックインの2時間前にホテルに着きました。疲れていて、大きい荷物があります。 | Anda sampai di hotel dua jam sebelum waktu daftar masuk. Anda penat dan membawa beg besar. |
+| `hotel_checkin.1` | Give your name, and say you know you are early. | 名前を言い、早く着いたことは分かっていると言う。 | Beritahu nama anda, dan kata anda tahu anda sampai awal. |
+| `hotel_checkin.2` | Ask if your room is ready by any chance. | もう部屋に入れるか聞いてみる。 | Tanya sama ada bilik anda kebetulan sudah siap. |
+| `hotel_checkin.3` | Ask if you can leave your bag here. | 荷物を預けられるか聞く。 | Tanya sama ada boleh tinggalkan beg di sini. |
+| `hotel_checkin.4` | Ask for a good place nearby for lunch. | 近くで昼ごはんにいい所を聞く。 | Tanya tempat makan tengah hari yang bagus berdekatan. |
+| `hotel_checkin.5` | Say you'll be back at three, and give your phone number if the room is ready earlier. | 3時に戻ると言い、早く用意できたら電話してほしいと頼む。 | Kata anda akan kembali pukul tiga, dan minta mereka telefon jika bilik siap lebih awal. |
+| `missed_bus.setup` | You are at the bus terminal with a ticket for the 10 o'clock bus tomorrow. You need to go this evening instead. | 明日10時のバスの切符を持って、バスターミナルにいます。でも、今日の夕方に出発しなければならなくなりました。 | Anda di terminal bas dengan tiket bas pukul 10 pagi esok. Tetapi anda perlu bertolak petang ini. |
+| `missed_bus.1` | Say you'd like to change your ticket from tomorrow to this evening. | 切符を明日から今日の夕方に変えたいと言う。 | Kata anda mahu tukar tiket daripada esok kepada petang ini. |
+| `missed_bus.2` | Choose the later bus, and say why. | 遅いほうのバスを選び、理由を言う。 | Pilih bas yang lebih lewat, dan beri sebab. |
+| `missed_bus.3` | Ask for a window seat near the front. | 前のほうの窓側の席を頼む。 | Minta tempat duduk tepi tingkap di bahagian depan. |
+| `missed_bus.4` | Say the fee is fine, and ask if you can pay by card. | 手数料は大丈夫だと言い、カードで払えるか聞く。 | Kata bayaran itu tidak menjadi masalah, dan tanya sama ada boleh bayar dengan kad. |
+| `missed_bus.5` | Ask how early you should be here. | どのくらい前に来ればいいか聞く。 | Tanya berapa awal anda perlu sampai. |
+| `airport_checkin.setup` | You are flying home with your old parents. You want seats together, and your father walks slowly. | 年をとった両親と一緒に飛行機で帰ります。隣同士の席に座りたいです。お父さんは歩くのがゆっくりです。 | Anda terbang balik bersama ibu bapa anda yang sudah tua. Anda mahu duduk bersama, dan ayah anda berjalan perlahan. |
+| `airport_checkin.1` | Say there are three of you, and give the passports. | 3人だと言い、パスポートを渡す。 | Kata bertiga, dan hulurkan pasport. |
+| `airport_checkin.2` | Ask to sit together. | 一緒に座りたいと頼む。 | Minta duduk bersama-sama. |
+| `airport_checkin.3` | Say yes to the back row, and ask to be near the toilet. | 後ろの列でいいと言い、トイレの近くを頼む。 | Setuju dengan baris belakang, dan minta tempat dekat tandas. |
+| `airport_checkin.4` | Say your father walks slowly, and ask for help getting to the gate. | 父は歩くのが遅いと言い、ゲートまでの手伝いを頼む。 | Kata ayah anda berjalan perlahan, dan minta bantuan untuk ke pintu berlepas. |
+| `airport_checkin.5` | Thank them, and ask where to wait. | お礼を言い、どこで待てばいいか聞く。 | Ucapkan terima kasih, dan tanya di mana perlu tunggu. |
+
+### daily-life: the talk in Bahasa Melayu
+
+| Turn | Other person | Easy | Full | Key words |
+|---|---|---|---|---|
+| `grab_pickup.1` | Helo, saya dah sampai kat pondok pengawal. Awak kat mana? | Saya di Menara B, di lobi. | Saya di Menara B. Saya tunggu di dalam lobi, ya. | Menara B; lobi |
+| `grab_pickup.2` | Menara B? Saya kat Menara A ni. Macam mana nak pergi situ? | Lepas kolam renang, belok kiri. | Dekat saja. Jalan terus lepas kolam renang, kemudian belok kiri. | lepas kolam renang; belok kiri |
+| `grab_pickup.3` | Lepas kolam, belok kiri. Okey. Macam mana saya nak kenal awak? | Saya pakai baju merah. Saya ada dua buah beg. | Saya pakai baju merah dan bawa dua buah beg pakaian. Senang nampak. | baju merah; dua buah beg besar |
+| `grab_pickup.4` | Dua beg? Kereta saya kecil, tau. | Satu besar, satu kecil. Muat tak? | Satu besar, tapi yang satu lagi kecil saja. Rasanya muat tak? | satu besar; satu kecil; muat |
+| `grab_pickup.5` | Boleh kot. Bagi saya tiga minit. | Terima kasih! Tak perlu tergesa-gesa. | Terima kasih, ya. Ambil masa, saya tak kejar apa-apa. | terima kasih; tak perlu tergesa-gesa |
+| `grab_pickup.end` | Okey, saya datang. Cari Proton putih, nombor plat 5521. | Kereta apa yang perlu anda cari? | Proton putih / Proton merah / Myvi putih | |
+| `grab_ride_chat.1` | Dah lama ke tinggal kat sini? | Kira-kira dua tahun. Saya suka makanan di sini. | Dah dekat dua tahun. Datang sebab kerja, tapi rasanya saya tinggal terus sebab makanan. | kira-kira dua tahun; makanan |
+| `grab_ride_chat.2` | Ha, bagus jawapan tu! Suka makan apa? | Saya suka nasi lemak. Kedai mana yang sedap? | Nasi lemak, hari-hari pun boleh. Abang ada cadangan kedai yang sedap? | paling suka; cadangkan |
+| `grab_ride_chat.3` | Ada gerai dekat rumah saya, sedap gila. Kena pergi awal. Pukul sembilan dah habis! | Macam sedap! Maaf, boleh berhenti di kedai roti itu? | Nanti saya cuba! Maaf mencelah, boleh berhenti sekejap di kedai roti di depan tu? | macam sedap; maaf; berhenti di kedai roti |
+| `grab_ride_chat.4` | Kedai roti? Boleh, tapi tak boleh parkir lama kat situ. | Lima minit saja. Boleh tunggu saya? | Sekejap saja, paling lama lima minit. Boleh tolong tunggu, tak? | lima minit; tunggu |
+| `grab_ride_chat.5` | Lima minit, okey. Saya tunggu kat stesen minyak sebelah. | Terima kasih! Nak saya belikan apa-apa? | Terima kasih banyak. Nak saya belikan apa-apa dari dalam? | terima kasih; belikan |
+| `grab_ride_chat.end` | Eh, tak payah susah-susah. Tapi awak beli tart telur dia. Cepat habis tu. | Pemandu suruh anda beli apa? | Tart telur / Kek pisang / Karipap | |
+| `lost_wallet.1` | Selamat pagi, kaunter barang hilang. Boleh saya bantu? | Saya tertinggal barang di dalam tren petang semalam. | Selamat pagi. Rasanya saya tertinggal barang di dalam tren petang semalam. | tertinggal; dalam tren; petang semalam |
+| `lost_wallet.2` | Okey. Barang apa yang hilang? | Payung biru dan satu beg buku. | Sebatang payung biru, dan sebuah beg kain yang ada beberapa buah buku di dalamnya. | payung biru; satu beg buku |
+| `lost_wallet.3` | Tren yang mana? Ingat tak pukul berapa? | Tren ke bandar, lebih kurang pukul enam. | Tren yang menuju ke bandar, rasanya dalam pukul enam. | ke arah bandar; lebih kurang pukul enam |
+| `lost_wallet.4` | Kejap saya tengok... Ada satu beg buku, dan payung biru bertitik putih. Ni barang awak ke? | Payung itu bukan milik saya, tapi buku itu milik saya. | Buku itu memang milik saya. Payung itu bukan, sebab payung saya biru kosong. | bukan milik saya; buku itu milik saya |
+| `lost_wallet.5` | Okey, tak apa. Ini buku awak. Tolong tandatangan di sini. | Terima kasih. Tolong telefon saya kalau jumpa payung itu. | Terima kasih banyak. Kalau payung itu dijumpai, boleh telefon saya? | terima kasih; telefon saya; kalau jumpa |
+| `lost_wallet.end` | Boleh. Kami simpan semua barang selama tiga puluh hari, jadi jangan putus asa dulu. | Berapa lama mereka simpan barang hilang? | Tiga puluh hari / Tiga belas hari / Tiga hari | |
+| `ask_directions.1` |  | Tumpang tanya, pejabat pos di mana? | Maaf mengganggu, mak cik. Mak cik tahu tak pejabat pos di mana? | tumpang tanya; pejabat pos |
+| `ask_directions.2` | Pejabat pos? Bukan kat jalan ni. Kat seberang sungai sana. | Jauh tak? Boleh jalan kaki? | Oh, begitu. Agak-agak boleh jalan kaki ke sana, tak? | jalan kaki; jauh |
+| `ask_directions.3` | Boleh, sepuluh minit je. Seberang jambatan, lepas tu belok kanan kat sekolah. | Seberang jambatan, belok kanan di sekolah? | Jadi, seberang jambatan, kemudian belok kanan bila sampai di sekolah. Betul tak? | seberang jambatan; belok kanan; sekolah |
+| `ask_directions.4` | Betul. Senang nampak. Ada papan tanda merah yang besar. | Pukul berapa pejabat pos tutup? | Mak cik tahu tak, hari ini tutup pukul berapa? | pukul berapa; tutup |
+| `ask_directions.5` | Hari ni Jumaat, pukul empat setengah rasanya. | Terima kasih banyak, mak cik! Saya pergi dulu. | Kalau begitu, saya kena cepat. Terima kasih banyak, mak cik! | terima kasih banyak; saya pergi dulu |
+| `ask_directions.end` | Cepat, cepat! Naik tangga kat jambatan tu, ya. Lif dia rosak. | Apa masalah di jambatan? | Lif rosak / Tangga ditutup / Jalan ditutup | |
+| `mamak_order.1` | Pagi, bos! Berapa orang? | Dua orang. Kawan saya sedang datang. | Dua orang saja. Kawan saya tengah cari parkir. | dua orang; kawan saya; sedang datang |
+| `mamak_order.2` | Okey, duduk mana-mana. Nak makan apa? | Bagi roti telur dua. | Boleh bagi roti telur dua dulu, ya. | dua; roti telur |
+| `mamak_order.3` | Dua, okey. Minum? | Kopi panas satu, teh limau ais satu. | Kopi panas satu untuk saya, dan teh limau ais satu untuk kawan saya. | satu panas; satu ais |
+| `mamak_order.4` | Okey. Nak kuah kari asing? | Kawan saya tak boleh makan pedas. Kari itu pedas tak? | Kawan saya tak tahan pedas sangat. Kari itu pedas sangat ke? | tak boleh makan pedas; pedas tak |
+| `mamak_order.5` | Kari pedas sikit. Dal tak pedas. Saya bagi dal, ya. | Bagus. Berapa lama kena tunggu? | Dal pun bagus. Lama tak kena tunggu? Nampak ramai orang hari ini. | bagus; berapa lama |
+| `mamak_order.end` | Dalam lima belas minit. Hari Ahad, semua orang lapar! | Berapa lama anda perlu tunggu? | Lima belas minit / Lima puluh minit / Lima minit | |
+| `food_allergy.1` | Sedia nak pesan? Tom yam kami paling sedap kat sini. | Adik saya alah kepada udang. | Sebelum pesan, saya nak beritahu, adik saya alah kepada udang. | adik saya; alah; udang |
+| `food_allergy.2` | Oh. Kami boleh asingkan udang. Kalau sikit, boleh tak? | Tak boleh, maaf. Sikit pun dia sakit teruk. | Maaf, memang tak boleh. Sikit pun boleh buat dia sakit teruk. | sikit pun; sakit teruk |
+| `food_allergy.3` | Oh, saya faham. Jadi, langsung tak ada udang, ya. | Hidangan mana yang langsung tiada udang? | Ada tak hidangan yang langsung tiada udang, dalam sos pun tiada? | hidangan mana; langsung tiada udang |
+| `food_allergy.4` | Ayam selasih. Tak ada udang, tak ada belacan. | Ayam selasih dua. Boleh guna kuali yang bersih? | Kami ambil itu dua, ya. Boleh minta dapur guna kuali yang bersih? | dua; kuali bersih |
+| `food_allergy.5` | Boleh. Saya sendiri beritahu tukang masak. | Terima kasih sebab berhati-hati. | Terima kasih, saya hargai sangat sebab ambil berat hal ini. | terima kasih; ambil berat |
+| `food_allergy.end` | Sama-sama. Saya letak bendera merah pada pinggan dia, jadi awak tahu yang mana selamat. | Apa yang ada pada pinggan yang selamat? | Bendera merah / Daun hijau / Kad putih | |
+| `wrong_order.1` |  | Maaf, sup saya sejuk. | Maaf ya, rasanya sup ini dah lama siap. Dah sejuk. | maaf; sup; sejuk |
+| `wrong_order.2` | Alamak, maaf sangat. Nak saya bawa yang baharu? | Tak apa. Boleh tolong panaskan? | Tak perlu yang baharu. Kalau boleh panaskan yang ini pun dah cukup. | tak apa; panaskan |
+| `wrong_order.3` | Boleh, saya buat sekarang. | Saya perlu pergi dalam dua puluh minit. Sempat tak? | Terima kasih. Saya kena gerak dalam dua puluh minit. Rasanya sempat, tak? | perlu pergi; dua puluh minit; sempat |
+| `wrong_order.4` | Sempat, dua minit saja. Nanti saya bagi kek percuma sekali. | Baiknya, tapi saya tak sempat. Terima kasih. | Baik betul, terima kasih. Tapi saya tak sempat nak makan. Lain kali, ya! | baiknya; tak sempat |
+| `wrong_order.5` | Ini dia. Hati-hati, panas sangat sekarang. | Sekarang lagi sedap. Boleh minta bil? | Sedap, terima kasih. Boleh saya bayar sekarang, supaya senang nanti? | lagi sedap; minta bil |
+| `wrong_order.end` | Boleh. Saya dah tolak harga sup. Dua belas ringgit untuk minuman dan roti. | Anda bayar untuk apa? | Minuman dan roti / Sup dan minuman / Sup dan kek | |
+| `return_item.1` | Selamat datang. Boleh saya bantu? | Saya beli lampu ini semalam, tapi tak menyala. | Helo, saya beli lampu ini di sini semalam, tapi langsung tak mahu menyala. | beli; semalam; tak menyala |
+| `return_item.2` | Oh, maaf. Mungkin mentolnya kut? | Saya dah cuba mentol baharu dan soket lain. | Saya pun ingat begitu, jadi saya dah cuba mentol baharu dan soket lain. Tak menyala juga. | dah cuba; mentol baharu; soket lain |
+| `return_item.3` | Hmm, kalau macam tu, lampu ni yang rosak. Ada resit tak? | Ada. Ini dia. | Ada, ini resitnya. Kotaknya pun saya simpan. | ada; ini dia |
+| `return_item.4` | Terima kasih. Nak duit balik, atau nak lampu lain? | Saya mahu lampu yang sama. Boleh uji dulu? | Saya masih suka lampu ini, jadi bagi yang sama saja. Boleh kita uji dulu sebelum saya bawa balik? | lampu yang sama; uji dulu |
+| `return_item.5` | Bagus juga. Saya pasang, ya... Ha, tengok! | Dah menyala! Terima kasih. | Ha, dah elok! Terima kasih sebab cepat tolong saya. | dah menyala; terima kasih |
+| `return_item.end` | Sama-sama. Resit baharu ada di dalam kotak, dan jaminannya setahun. | Berapa lama jaminannya? | Setahun / Sebulan / Dua tahun | |
+| `price_haggle.1` | Mari, mari! Semua buatan tangan. Ada yang berkenan? | Saya suka kusyen ini. Dua biji berapa? | Cantik kusyen ini. Kalau ambil dua, berapa boleh? | kusyen ini; dua biji; berapa |
+| `price_haggle.2` | Satu empat puluh. Kalau dua, saya bagi tujuh puluh. | Mahal sikit. Dua, lima puluh boleh? | Alamak, lebih sikit daripada bajet saya. Kalau dua, lima puluh, boleh tak? | mahal sikit; dua, lima puluh |
+| `price_haggle.3` | Lima puluh? Aduh, saya pun nak cari makan. Enam puluh lima. | Enam puluh, boleh? Saya bayar tunai sekarang. | Kita ambil tengah-tengah, enam puluh. Saya bayar tunai terus. | tengah-tengah; bayar tunai |
+| `price_haggle.4` | Enam puluh... okeylah, sebab awak pandai senyum. Nak warna apa? | Okey, setuju! Satu biru, satu hijau. | Cantik! Bagi saya satu biru, satu hijau, ya. | setuju; satu biru; satu hijau |
+| `price_haggle.5` | Pandai pilih. Permaidani tak nak sekali? Warna sama, cantik. | Bukan hari ini, terima kasih. Tapi saya akan datang lagi! | Memang cantik, tapi bukan hari ini. Nanti saya datang lagi! | bukan hari ini; datang lagi |
+| `price_haggle.end` | Okey, okey. Kami ada kat sini setiap Khamis, sampai pukul sepuluh. | Bila gerai ini buka? | Setiap Khamis / Setiap Sabtu / Setiap Selasa | |
+| `shoe_size.1` | Hai! Cari apa-apa yang khas ke? | Ya, saya cari jaket yang panas untuk melancong. | Ya, minggu depan saya nak pergi tempat sejuk, jadi saya perlukan jaket yang panas. | jaket; panas; melancong |
+| `shoe_size.2` | Wah, seronoknya! Saiz apa, dan suka warna apa? | Saiz M. Warna gelap. | Selalunya saya pakai M, dan saya lebih suka warna gelap. | saiz M; warna gelap |
+| `shoe_size.3` | Cuba yang ini. Warna biru tua... Macam mana, selesa? | Ketat sikit. Ada yang lebih besar? | Cantik, tapi ketat sikit di bahu. Ada saiz yang besar sikit daripada ini? | ketat sikit; lebih besar |
+| `shoe_size.4` | Ini saiz L. Okey tak? | Ya, yang ini padan. Boleh basuh di rumah? | Ha, yang ini lebih selesa. Boleh basuh sendiri di rumah, tak? | padan; basuh di rumah |
+| `shoe_size.5` | Boleh, guna air sejuk. Jangan masuk mesin pengering, ya. | Okey, saya ambil. Boleh bayar dengan kad? | Baik, saya ambil yang ini. Bayar dengan kad, boleh? | saya ambil; dengan kad |
+| `shoe_size.end` | Boleh. Minggu ini jaket ada potongan dua puluh peratus, jadi memang rezeki awak. | Berapa potongan harganya? | Dua puluh peratus / Dua belas peratus / Lima puluh peratus | |
+| `post_parcel.1` | Seterusnya! Ya, boleh saya bantu? | Saya nak hantar bungkusan ini. Mesti sampai hari Jumaat. | Saya nak hantar ini. Kalau boleh, paling lewat hari Jumaat dah sampai. | hantar; bungkusan; hari Jumaat |
+| `post_parcel.2` | Hari Jumaat, okey. Apa isinya? | Dua biji cawan. Mudah pecah. | Sepasang cawan, jadi memang mudah pecah. | dua biji cawan; mudah pecah |
+| `post_parcel.3` | Saya lekat pelekat, ya. Pos biasa lapan ringgit, tapi saya tak janji sampai Jumaat. Pos laju lima belas. | Pos laju. Ini hadiah hari jadi. | Saya pilih pos lajulah. Ini hadiah hari jadi, tak seronok kalau lewat. | pos laju; hari jadi |
+| `post_parcel.4` | Pos laju, okey. Hari Khamis sampai. | Kawan saya perlu ada di rumah untuk tandatangan? | Bagus. Perlu ada orang di rumah untuk tandatangan ke? | ada di rumah; tandatangan |
+| `post_parcel.5` | Ya, kena ada orang tandatangan. Dari pukul sembilan sampai pukul satu. | Tak apa. Boleh bagi saya resit? | Tak jadi masalah, nanti saya beritahu dia. Boleh saya dapatkan resit? | tak apa; resit |
+| `post_parcel.end` | Ini resitnya. Kalau tak ada orang, mereka cuba lagi pagi Jumaat. | Kalau tiada orang di rumah, bila mereka cuba lagi? | Pagi Jumaat / Petang Khamis / Pagi Sabtu | |
+| `card_blocked.1` | Selamat pagi, bahagian kad. Boleh saya bantu? | Kad saya hilang. Boleh tolong sekat? | Selamat pagi. Kad saya hilang, jadi saya nak minta disekat sekarang juga. | kad saya hilang; sekat |
+| `card_blocked.2` | Saya faham. Bila kali terakhir kad itu digunakan? | Malam tadi, di restoran. | Malam tadi, masa saya bayar makan malam. Rasanya tertinggal di restoran itu. | malam tadi; restoran |
+| `card_blocked.3` | Baik. Kad itu sudah disekat. Mari kita semak bayaran malam tadi. | Ada satu bayaran saja, kira-kira enam puluh ringgit. Ada bayaran lain? | Sepatutnya satu saja, dalam enam puluh ringgit. Ada nampak bayaran lain, tak? | satu saja; enam puluh; bayaran lain |
+| `card_blocked.4` | Tiada, yang itu saja. Jadi duit anda selamat. Hendak kad baharu? | Ya. Berapa lama baru sampai? | Lega saya. Ya, saya nak. Agak-agak bila boleh dapat? | ya; berapa lama |
+| `card_blocked.5` | Lebih kurang lima hari bekerja. Kami akan poskan ke rumah anda. | Boleh hantar ke pejabat saya? Bukan ke rumah. | Kalau boleh, tolong hantar ke pejabat saya. Siang hari tiada orang di rumah. | pejabat saya; bukan ke rumah |
+| `card_blocked.end` | Boleh, tiada masalah. Anda akan terima mesej apabila kad itu sudah dihantar. | Bagaimana anda tahu kad itu sudah dihantar? | Dapat mesej / Dapat panggilan telefon / Dapat surat | |
+| `phone_plan.1` | Hai! Cari telefon baharu, atau pelan? | Saya nak pelan untuk ibu saya. Untuk dua minggu. | Pelan saja. Untuk ibu saya, dia datang melawat dua minggu. | pelan; ibu saya; dua minggu |
+| `phone_plan.2` | Boleh. Dia guna telefon untuk apa? | Dia buat panggilan video. Dia tak perlu panggilan biasa. | Kebanyakannya panggilan video dengan keluarga. Panggilan biasa memang tak perlu. | panggilan video; tak perlu |
+| `phone_plan.3` | Kalau macam tu, dia perlukan data. Yang ini dua puluh gigabait untuk lima belas hari. | Apa jadi kalau data habis? | Macam cukup tu. Tapi kalau data habis awal, macam mana? | apa jadi; data habis |
+| `phone_plan.4` | Jadi perlahan saja. Boleh tambah dalam aplikasi. Tapi pelan setahun lagi berbaloi! | Tak apa, terima kasih. Dia balik dalam dua minggu. | Memang berbaloi, tapi dia di sini dua minggu saja. Rugi kalau ambil setahun. | tak apa; balik |
+| `phone_plan.5` | Okey, okey. Jadi yang kecil, ya? | Ya. Boleh tolong masukkan kad itu ke dalam telefon? | Ya, ambil yang itu. Boleh tolong pasangkan terus untuk ibu saya? | ya; masukkan kad |
+| `phone_plan.end` | Siap! Boleh guna dari sekarang sampai tengah malam hari ke-15. | Bila pelan itu tamat? | Tengah malam hari ke-15 / Tengah hari hari ke-15 / Tengah malam hari ke-50 | |
+| `hotel_checkin.1` | Selamat tengah hari, selamat datang. Boleh saya bantu? | Helo, nama saya Mori. Saya tahu saya sampai awal. | Helo, saya ada tempahan atas nama Mori. Maaf, saya sampai awal sikit. | nama saya; awal |
+| `hotel_checkin.2` | Selamat datang! Ya, tempahannya ada. Daftar masuk bermula pukul tiga. | Bilik saya sudah siap? | Ya, saya faham. Kebetulan bilik saya dah siap ke? | bilik saya; sudah siap |
+| `hotel_checkin.3` | Maaf, belum lagi. Bilik masih dibersihkan. | Okey. Boleh saya tinggalkan beg di sini? | Tak apa. Kalau begitu, boleh saya tumpang letak beg di sini dulu? | tinggalkan beg; di sini |
+| `hotel_checkin.4` | Boleh. Saya simpan di belakang kaunter. | Terima kasih. Di mana boleh makan tengah hari dekat sini? | Terima kasih, ringan sikit saya. Ada tempat makan yang sedap dekat sini? | makan tengah hari; dekat sini |
+| `hotel_checkin.5` | Ada kedai mi yang sedap di selekoh sana. Kami semua makan di situ. | Terima kasih. Saya balik pukul tiga. Tolong telefon saya kalau bilik siap. | Bagus. Dalam pukul tiga saya balik, tapi kalau siap awal, boleh telefon saya? | pukul tiga; telefon saya |
+| `hotel_checkin.end` | Boleh. Cuba sup bebola ikan dia. Kata hotel yang hantar, teh dapat percuma. | Apa yang percuma? | Teh / Sup / Pencuci mulut | |
+| `missed_bus.1` | Seterusnya. Nak ke mana? | Saya nak tukar tiket esok kepada petang ini. | Saya ada tiket pagi esok, tapi kalau boleh, saya nak tukar ke petang ini. | tukar tiket; petang ini |
+| `missed_bus.2` | Kejap saya tengok... Petang ini ada pukul lima dan pukul tujuh setengah. | Pukul tujuh setengah. Saya habis kerja pukul enam. | Saya ambil yang tujuh setengah. Pukul enam baru saya habis kerja. | pukul tujuh setengah; habis kerja |
+| `missed_bus.3` | Tujuh setengah, okey. Nak duduk mana? | Tepi tingkap, di depan. | Kalau ada, tepi tingkap dan depan sikit. Saya mabuk kalau duduk belakang. | tepi tingkap; depan |
+| `missed_bus.4` | Tempat duduk 3A, tepi tingkap. Bayaran tukar lima ringgit. | Tak apa. Boleh bayar dengan kad? | Tak jadi masalah. Di sini terima kad, tak? | tak apa; dengan kad |
+| `missed_bus.5` | Terima. Ini tiket baharu. | Terima kasih. Berapa awal saya perlu sampai? | Terima kasih banyak. Kena sampai berapa minit sebelum bas bertolak? | berapa awal; sampai |
+| `missed_bus.end` | Dua puluh minit sebelum. Hari ini bas dari platform 9, bukan 6, ya. | Hari ini bas dari platform berapa? | Platform 9 / Platform 6 / Platform 3 | |
+| `airport_checkin.1` | Selamat pagi. Minta pasport. Berapa orang semuanya? | Tiga orang. Ini dia. | Selamat pagi. Kami bertiga, saya dan ibu bapa saya. Ini pasportnya. | tiga orang; ini dia |
+| `airport_checkin.2` | Terima kasih. Ada dua tempat bersebelahan, dan satu lagi jauh sikit. | Boleh kami duduk bersama? | Kalau boleh, kami nak duduk bertiga. Ibu bapa saya jarang naik kapal terbang. | duduk bersama |
+| `airport_checkin.3` | Saya semak, ya. Ada tiga tempat bersebelahan, tapi di baris paling belakang. | Tak apa. Dekat dengan tandas, tak? | Belakang pun tak apa. Dekat dengan tandas, kan? Itu lagi bagus. | tak apa; dekat tandas |
+| `airport_checkin.4` | Ya, betul-betul sebelah. Ada apa-apa lagi yang boleh saya bantu? | Ayah saya berjalan perlahan. Boleh sesiapa bantu dia ke pintu berlepas? | Ada satu lagi. Ayah saya tak larat berjalan jauh. Boleh sesiapa bantu kami ke pintu berlepas? | ayah saya; berjalan perlahan; bantu |
+| `airport_checkin.5` | Boleh. Saya minta kerusi roda untuk dia. Percuma. | Terima kasih banyak. Kami tunggu di mana? | Terima kasih, lega saya. Kami patut tunggu di mana, ya? | terima kasih; tunggu di mana |
+| `airport_checkin.end` | Di kerusi biru, sebelah kedai kopi. Petugas akan datang pukul sembilan suku. | Pukul berapa petugas akan datang? | Pukul sembilan suku / Pukul lapan suku / Pukul sembilan setengah | |
+
+### daily-life: the talk in 日本語
+
+| Turn | Other person | Easy | Full | Key words |
+|---|---|---|---|---|
+| `grab_pickup.1` | もしもし、今、守衛所の前に着きました。どちらですか。 | B棟のロビーにいます。 | B棟のほうです。ロビーの中で待っています。 | B棟; ロビー |
+| `grab_pickup.2` | B棟ですか。今、A棟の前なんですが、どう行けばいいですか。 | プールを過ぎて、左に曲がってください。 | すぐ近くです。プールを過ぎて、最初の角を左に曲がっていただけますか。 | プールを過ぎて; 左 |
+| `grab_pickup.3` | プールを過ぎて左ですね。わかりました。何か目印はありますか。 | 赤いシャツを着ています。スーツケースが二つあります。 | 赤いシャツで、スーツケースを二つ持っているので、すぐわかると思います。 | 赤いシャツ; スーツケース二つ |
+| `grab_pickup.4` | スーツケース二つですか。小さい車なんですが…。 | 一つは大きいですが、一つは小さいです。入りますか。 | 一つは大きめですが、もう一つは小さいです。入りそうでしょうか。 | 一つは大きい; 小さい; 入る |
+| `grab_pickup.5` | たぶん大丈夫です。三分ほどで着きます。 | ありがとうございます。急がなくて大丈夫です。 | 助かります。急いでいませんので、ゆっくりいらしてください。 | ありがとうございます; 急がなくて |
+| `grab_pickup.end` | はい、今行きます。白いトヨタで、ナンバーは5521です。 | どんな車を探しますか。 | 白いトヨタ / 赤いトヨタ / 白いホンダ | |
+| `grab_ride_chat.1` | この辺には、もう長く住んでいらっしゃるんですか。 | 二年ぐらいです。ここの食べ物が好きです。 | もう二年ほどになります。仕事で来たんですが、食べ物がおいしくて気に入っています。 | 二年ぐらい; 食べ物 |
+| `grab_ride_chat.2` | それはうれしいですねえ。何がお好きなんですか。 | ラーメンが好きです。おすすめの店はありますか。 | ラーメンなら毎日でもいいくらいです。どこかおすすめはありますか。 | が好き; おすすめ |
+| `grab_ride_chat.3` | うちの近くに、いい店がありますよ。でも早く行かないと。夜九時には売り切れます。 | おいしそうですね。すみません、あのパン屋に寄ってもらえますか。 | 今度行ってみます。お話の途中ですみませんが、あの先のパン屋に寄っていただけますか。 | おいしそう; すみません; パン屋に寄る |
+| `grab_ride_chat.4` | パン屋ですか。いいですけど、あそこは長く止められないんですよ。 | 五分だけです。待ってもらえますか。 | 五分もかからないと思います。待っていただけると助かるんですが。 | 五分だけ; 待って |
+| `grab_ride_chat.5` | 五分ですね。じゃあ、隣のガソリンスタンドで待っています。 | ありがとうございます。何か買ってきましょうか。 | 助かります。よかったら、何か買ってきましょうか。 | ありがとうございます; 買ってきましょうか |
+| `grab_ride_chat.end` | いえいえ、お気持ちだけで。でも、エッグタルトは買ったほうがいいですよ。すぐなくなりますから。 | 運転手は何を買ったほうがいいと言いましたか。 | エッグタルト / バナナケーキ / カレーパン | |
+| `lost_wallet.1` | おはようございます。お忘れ物ですか。 | 昨日の夕方、電車に忘れ物をしました。 | はい、昨日の夕方、電車に忘れ物をしてしまったんですが。 | 昨日の夕方; 電車に; 忘れました |
+| `lost_wallet.2` | わかりました。何をお忘れになりましたか。 | 青い傘と、本が入った袋です。 | 青い傘と、本が何冊か入った布の袋です。 | 青い傘; 本の入った袋 |
+| `lost_wallet.3` | どちら行きの電車でしたか。時間は覚えていますか。 | 市内行きの電車で、六時ごろです。 | 市内のほうへ行く電車で、たしか六時ごろだったと思います。 | 市内行き; 六時ごろ |
+| `lost_wallet.4` | お調べしますね。…本の袋と、白い水玉の青い傘がありました。こちらですか。 | 傘は違いますが、本は私のです。 | 本は私のです。よかった。ただ、傘は違うみたいです。私のは無地なので。 | 傘は違います; 本は私のです |
+| `lost_wallet.5` | そうですか。では、こちらの本をお返しします。ここにサインをお願いします。 | ありがとうございます。傘が見つかったら、電話してください。 | ありがとうございました。もし傘が見つかったら、お電話をいただけますか。 | ありがとうございます; 見つかったら; 電話 |
+| `lost_wallet.end` | かしこまりました。お忘れ物は三十日間お預かりしていますので、また届くかもしれませんよ。 | 忘れ物は、どのくらい預かってもらえますか。 | 三十日間 / 十三日間 / 三日間 | |
+| `ask_directions.1` |  | すみません、郵便局はどこですか。 | すみません、ちょっとお聞きしたいんですが、郵便局はどちらでしょうか。 | すみません; 郵便局 |
+| `ask_directions.2` | 郵便局？この通りじゃなくて、川の向こう側ですよ。 | 遠いですか。歩いて行けますか。 | そうなんですか。ここから歩いて行ける距離ですか。 | 歩いて; 遠い |
+| `ask_directions.3` | ええ、十分ぐらいですよ。橋を渡って、学校のところを右に曲がってください。 | 橋を渡って、学校を右ですね。 | 橋を渡って、学校のところを右に曲がるんですね。 | 橋を渡って; 学校; 右 |
+| `ask_directions.4` | そうそう。大きい赤い看板があるから、すぐわかりますよ。 | 何時に閉まりますか。 | 今日は何時まで開いているか、ご存じですか。 | 何時; 閉まる |
+| `ask_directions.5` | 今日は金曜日だから、たしか五時までじゃないかしら。 | ありがとうございました。もう行きます。 | じゃあ、急がないといけませんね。ご親切に、ありがとうございました。 | ありがとうございました; もう行かないと |
+| `ask_directions.end` | 気をつけてね。あ、橋は階段を使ってください。エレベーターが故障中だから。 | 橋で何が故障していますか。 | エレベーター / 信号 / 自動ドア | |
+| `mamak_order.1` | いらっしゃいませ！何名様ですか。 | 二人です。友だちはあとから来ます。 | 二人です。もう一人は、今、車を止めているところです。 | 二人; 友だち; あとから |
+| `mamak_order.2` | かしこまりました。こちらへどうぞ。ご注文は？ | 塩ラーメンを二つお願いします。 | とりあえず、塩ラーメンを二つお願いできますか。 | 二つ; お願いします |
+| `mamak_order.3` | 塩ラーメンをお二つですね。お飲み物はいかがですか。 | 温かいお茶を一つと、冷たいウーロン茶を一つください。 | 私は温かいお茶で、友だちには冷たいウーロン茶をお願いします。 | 温かい; 冷たい |
+| `mamak_order.4` | かしこまりました。上に、特製の赤いたれをおかけしますか。 | 友だちは辛いものが食べられません。それは辛いですか。 | 友だちが辛いものが苦手なんですが、そのたれは辛いでしょうか。 | 辛いもの; 食べられません; 辛いですか |
+| `mamak_order.5` | 赤いたれは少し辛いです。では、たれなしでお作りしますね。 | はい、それでお願いします。どのくらいかかりますか。 | それで結構です。混んでいるようですが、時間はかかりますか。 | それでお願いします; どのくらい |
+| `mamak_order.end` | 十五分ほどお待ちください。日曜日は混むんですよ。 | どのくらい待ちますか。 | 十五分ぐらい / 五十分ぐらい / 五分ぐらい | |
+| `food_allergy.1` | ご注文はお決まりですか。うちのトムヤムクンはおすすめですよ。 | 妹はえびのアレルギーがあります。 | 注文の前にお伝えしたいんですが、妹がえびアレルギーなんです。 | 妹; えび; アレルギー |
+| `food_allergy.2` | そうですか。えびは抜けますよ。少しなら大丈夫ですか。 | すみません、だめです。少しでも具合が悪くなります。 | 申し訳ないんですが、少しでも入っていると、ひどく具合が悪くなってしまうんです。 | 少しでも; 具合が悪くなる |
+| `food_allergy.3` | わかりました。えびは一切なし、ですね。 | えびが全然入っていない料理はどれですか。 | ソースも含めて、えびがまったく入っていない料理はありますか。 | どの料理; 全然入っていない |
+| `food_allergy.4` | 鶏肉のバジル炒めなら、えびもえびペーストも使っていません。 | じゃあ、それを二つください。きれいなフライパンを使ってもらえますか。 | では、それを二つお願いします。できれば、洗ったフライパンで作っていただけますか。 | 二つ; きれいなフライパン |
+| `food_allergy.5` | もちろんです。私からシェフに直接伝えます。 | 気をつけてくださって、ありがとうございます。 | きちんと対応していただいて、本当に助かります。 | ありがとうございます; 気をつけて |
+| `food_allergy.end` | いいえ。妹さんのお皿には赤い旗を立てておきますから、それが目印です。 | 妹さんのお皿の目印は何ですか。 | 赤い旗 / 緑の葉 / 白いカード | |
+| `wrong_order.1` |  | すみません、スープが冷たいです。 | すみません、このスープ、ちょっと冷めてしまっているみたいなんですが。 | すみません; スープ; 冷たい |
+| `wrong_order.2` | あっ、大変失礼しました。新しいものをお持ちしましょうか。 | いいえ、大丈夫です。温めてもらえますか。 | 新しくなくて大丈夫です。これを温め直していただければ十分です。 | 大丈夫です; 温めて |
+| `wrong_order.3` | かしこまりました。すぐに温めます。 | 二十分後に出ます。間に合いますか。 | お願いします。あと二十分ほどで出ないといけないんですが、間に合いますか。 | 二十分後; 出ます; 間に合う |
+| `wrong_order.4` | はい、二分ほどでできます。お詫びに、ケーキもお持ちしますね。 | ありがとうございます。でも、時間がないので、大丈夫です。 | お気持ちはうれしいんですが、ゆっくり食べる時間がなくて…。また今度お願いします。 | ありがとうございます; 時間がない |
+| `wrong_order.5` | お待たせしました。熱いので、お気をつけください。 | おいしいです。お会計をお願いします。 | ありがとうございます、おいしいです。先にお会計だけお願いできますか。 | おいしい; お会計 |
+| `wrong_order.end` | はい。スープの分はいただきません。お飲み物とパンで、六百円です。 | 何の代金を払いますか。 | 飲み物とパン / スープと飲み物 / スープとケーキ | |
+| `return_item.1` | いらっしゃいませ。いかがなさいましたか。 | 昨日このランプを買いましたが、つきません。 | 昨日こちらでこのランプを買ったんですが、どうしてもつかないんです。 | 昨日; 買いました; つきません |
+| `return_item.2` | 申し訳ございません。電球のせいかもしれませんね。 | 新しい電球と、別のコンセントも試しました。 | 私もそう思って、新しい電球と別のコンセントで試したんですが、だめでした。 | 新しい電球; 別のコンセント; 試しました |
+| `return_item.3` | そうですか。では、本体の問題ですね。レシートはお持ちですか。 | はい、あります。こちらです。 | はい、こちらです。箱も持ってきました。 | はい; こちらです |
+| `return_item.4` | ありがとうございます。返金と交換、どちらになさいますか。 | 同じものがいいです。先に試してもらえますか。 | 気に入っているので、同じものに交換をお願いします。持って帰る前に、一度試していただけますか。 | 同じもの; 先に; 試す |
+| `return_item.5` | もちろんです。では、つないでみますね。…はい、いかがですか。 | つきました！ありがとうございます。 | あ、つきましたね。すぐに対応してくださって、ありがとうございます。 | つきました; ありがとうございます |
+| `return_item.end` | とんでもないです。新しいレシートは箱の中です。保証は一年間です。 | 保証はどのくらいですか。 | 一年間 / 一か月 / 二年間 | |
+| `price_haggle.1` | どうぞ、見ていってください。全部手作りですよ。 | このクッションがいいですね。二つでいくらですか。 | すてきなクッションですね。二つ買ったら、おいくらになりますか。 | このクッション; 二つで |
+| `price_haggle.2` | 一つ二千円ですが、二つなら三千五百円でいいですよ。 | 少し高いです。二つで二千五百円はどうですか。 | うーん、予算をちょっと超えてしまって…。二つで二千五百円になりませんか。 | 少し高い; 二つで二千五百円 |
+| `price_haggle.3` | 二千五百円ですか。それはちょっと厳しいなあ。三千三百円では？ | 三千円はどうですか。今、払います。 | では、間をとって三千円でいかがでしょう。すぐお支払いします。 | 間をとって; 三千円; 今払います |
+| `price_haggle.4` | 三千円…。わかりました、いいですよ。色はどうしますか。 | ありがとうございます。青と緑を一つずつください。 | 助かります。じゃあ、青と緑を一つずついただけますか。 | お願いします; 青と緑; 一つずつ |
+| `price_haggle.5` | はい、どうぞ。同じ色のラグもありますが、いかがですか。 | 今日は大丈夫です。でも、また来ます。 | すてきですけど、今日はクッションだけにしておきます。また寄らせてもらいますね。 | 今日は; また来ます |
+| `price_haggle.end` | ぜひ。ここには毎月、第一日曜日に出ていますから。 | この店は、いつ出ていますか。 | 毎月、第一日曜日 / 毎週、日曜日 / 毎月、第三土曜日 | |
+| `shoe_size.1` | いらっしゃいませ。何かお探しですか。 | 旅行に着る、暖かいジャケットを探しています。 | はい、来週寒い所へ行くので、暖かいジャケットを探しているんです。 | 旅行; 暖かいジャケット |
+| `shoe_size.2` | いいですね。サイズと、お好きな色を教えていただけますか。 | サイズはMです。暗い色がいいです。 | いつもMです。色は、落ち着いた暗めのものがいいですね。 | サイズはM; 暗い色 |
+| `shoe_size.3` | こちらの紺色はいかがですか。…着心地はどうでしょう。 | 少しきついです。もっと大きいサイズはありますか。 | すてきなんですが、肩が少しきつくて…。一つ上のサイズはありますか。 | 少しきつい; 大きいサイズ |
+| `shoe_size.4` | こちらがLサイズです。いかがですか。 | はい、ちょうどいいです。家で洗えますか。 | あ、これならセーターの上からでも着られますね。家で洗っても大丈夫ですか。 | ちょうどいい; 家で洗えますか |
+| `shoe_size.5` | はい、水で洗えます。乾燥機は使わないでくださいね。 | これにします。カードで払えますか。 | わかりました。では、これをいただきます。支払いはカードでお願いします。 | これにします; カードで |
+| `shoe_size.end` | かしこまりました。今週はジャケットが二割引きですので、お得ですよ。 | いくら割引になりますか。 | 二割引き / 一割引き / 五割引き | |
+| `post_parcel.1` | 次の方、どうぞ。 | この荷物を送りたいです。金曜日までに着きますか。 | これを送りたいんですが、できれば金曜日までに届くようにお願いします。 | 荷物; 送りたい; 金曜日まで |
+| `post_parcel.2` | 金曜日までですね。中身は何ですか。 | カップが二つです。割れやすいです。 | ペアのカップなので、割れ物なんです。 | カップ二つ; 割れやすい |
+| `post_parcel.3` | では、割れ物のシールを貼りますね。普通便は八百円ですが、金曜日に着くかどうかはお約束できません。速達なら千二百円です。 | 速達でお願いします。誕生日のプレゼントです。 | じゃあ、速達にします。誕生日のプレゼントなので、遅れると困るんです。 | 速達で; 誕生日 |
+| `post_parcel.4` | 速達ですね。木曜日に着きます。 | 友だちが家にいて、サインしなければなりませんか。 | よかったです。受け取るときに、サインが必要でしょうか。 | 家にいる; サイン |
+| `post_parcel.5` | はい、どなたかのサインが必要です。午前九時から午後一時の間にお届けします。 | 大丈夫です。領収書をください。 | わかりました、伝えておきます。領収書をいただけますか。 | 大丈夫です; 領収書 |
+| `post_parcel.end` | こちらです。お留守の場合は、金曜日の朝にもう一度伺います。 | 留守のときは、いつもう一度来ますか。 | 金曜日の朝 / 木曜日の夕方 / 土曜日の朝 | |
+| `card_blocked.1` | おはようございます。カードサービスでございます。ご用件をどうぞ。 | カードをなくしました。止めてください。 | おはようございます。カードをなくしてしまったので、すぐに止めていただきたいんですが。 | カードをなくした; 止めて |
+| `card_blocked.2` | かしこまりました。最後にお使いになったのはいつでしょうか。 | 昨日の夜、レストランで使いました。 | 昨日の夜、食事の支払いで使いました。その店に忘れてきたんだと思います。 | 昨日の夜; レストラン |
+| `card_blocked.3` | ありがとうございます。カードは今、お止めしました。昨夜のご利用を確認いたしますね。 | 一回だけです。三千円ぐらいです。ほかにありますか。 | 三千円ほどの支払いが一回だけのはずです。ほかに何かありますか。 | 一回だけ; 三千円ぐらい; ほかに |
+| `card_blocked.4` | いいえ、その一件だけです。ご安心ください。新しいカードをお作りしますか。 | はい、お願いします。何日ぐらいかかりますか。 | 安心しました。はい、お願いします。どのくらいで届きますか。 | お願いします; 何日ぐらい |
+| `card_blocked.5` | 五営業日ほどでご自宅にお送りします。 | 家ではなく、会社に送ってもらえますか。 | 昼間は家にだれもいないので、できれば会社のほうに送っていただけますか。 | 会社に; 家ではなく |
+| `card_blocked.end` | かしこまりました。発送しましたら、携帯電話にメッセージでお知らせします。 | カードの発送は、どうやってわかりますか。 | 携帯のメッセージ / 電話 / 手紙 | |
+| `phone_plan.1` | いらっしゃいませ。機種のご購入ですか、プランのご相談ですか。 | 母のプランをお願いします。二週間だけです。 | プランのほうです。母が二週間こちらに来るので、短い期間のものを探しています。 | 母; 二週間; プラン |
+| `phone_plan.2` | かしこまりました。お母様は、主に何にお使いになりますか。 | ビデオ通話です。普通の電話はいりません。 | 家族とのビデオ通話がほとんどです。普通の電話は使わないと思います。 | ビデオ通話; いりません |
+| `phone_plan.3` | では、データ専用ですね。こちらは十五日間で二十ギガです。 | 全部使ったら、どうなりますか。 | それくらいで足りそうですね。もし途中で使い切ったら、どうなりますか。 | 全部使ったら; どうなりますか |
+| `phone_plan.4` | 速度が遅くなりますが、アプリで追加できます。でも、一年プランのほうがお得ですよ。 | 大丈夫です。母は二週間で帰りますから。 | お得なのはわかるんですが、二週間で帰るので、一年だともったいなくて…。 | 二週間で; 帰ります |
+| `phone_plan.5` | そうですか。では、小さいほうのプランでよろしいですか。 | はい、お願いします。カードを入れてもらえますか。 | はい、それでお願いします。設定までしていただけると助かります。 | お願いします; カードを入れて |
+| `phone_plan.end` | はい、できました。今から十五日目の夜十二時までお使いいただけます。 | プランはいつ終わりますか。 | 十五日目の夜十二時 / 十五日目の昼十二時 / 五十日目の夜十二時 | |
+| `hotel_checkin.1` | いらっしゃいませ。ご用件をお伺いします。 | 森です。少し早く着きました。 | 予約している森と申します。少し早く着いてしまったんですが。 | 森です; 早く着きました |
+| `hotel_checkin.2` | 森様ですね。ご予約を承っております。チェックインは三時からでございます。 | 部屋には、もう入れますか。 | はい。もし準備ができていたら、もう入れないでしょうか。 | 部屋; もう入れますか |
+| `hotel_checkin.3` | 申し訳ございません。ただいま清掃中でございます。 | わかりました。荷物を預かってもらえますか。 | わかりました。では、それまで荷物を預かっていただけますか。 | 荷物; 預かって |
+| `hotel_checkin.4` | かしこまりました。フロントでお預かりいたします。 | ありがとうございます。近くに昼ごはんのいい店はありますか。 | 助かります。この近くで、お昼におすすめのところはありますか。 | 近く; 昼ごはん |
+| `hotel_checkin.5` | 角におそば屋がございます。私たちもよく参ります。 | ありがとうございます。三時に戻ります。部屋ができたら、電話してください。 | 行ってみます。三時ごろ戻りますが、早く準備ができたら、お電話をいただけますか。 | 三時に戻ります; 電話してください |
+| `hotel_checkin.end` | かしこまりました。天ぷらそばがおすすめです。このホテルに泊まると言えば、お茶が無料になりますよ。 | 何が無料になりますか。 | お茶 / 天ぷら / デザート | |
+| `missed_bus.1` | 次の方、どうぞ。どちらまでですか。 | 切符を、明日から今日の夕方に変えたいです。 | 明日の朝の切符を持っているんですが、今日の夕方に変更できますか。 | 切符; 明日から; 今日の夕方に |
+| `missed_bus.2` | お調べしますね。今日の夕方ですと、五時と七時半があります。 | 七時半をお願いします。仕事が六時に終わりますから。 | では、七時半でお願いします。六時まで仕事なので、五時は間に合わなくて。 | 七時半; 仕事が終わる |
+| `missed_bus.3` | 七時半ですね。お席のご希望はありますか。 | 前のほうの、窓側をお願いします。 | できれば前のほうの窓側がいいんですが。後ろだと酔いやすいので。 | 窓側; 前のほう |
+| `missed_bus.4` | では、3Aの窓側をお取りします。変更の手数料が五百円かかります。 | 大丈夫です。カードで払えますか。 | はい、かまいません。支払いはカードでもいいですか。 | 大丈夫です; カードで |
+| `missed_bus.5` | はい、大丈夫です。こちらが新しい切符です。 | ありがとうございます。どのくらい前に来ればいいですか。 | 助かりました。何分前までに来ておけばいいでしょうか。 | どのくらい前; 来れば |
+| `missed_bus.end` | 二十分前にはお越しください。今日は6番ではなく、9番乗り場から出ますので、ご注意ください。 | 今日は何番乗り場ですか。 | 9番 / 6番 / 3番 | |
+| `airport_checkin.1` | おはようございます。パスポートをお願いします。何名様ですか。 | 三人です。お願いします。 | おはようございます。両親と私の三人です。お願いします。 | 三人; お願いします |
+| `airport_checkin.2` | ありがとうございます。お二人分は隣同士ですが、もうお一人は少し離れたお席になります。 | 三人で一緒に座れますか。 | 両親が飛行機に慣れていないので、できれば三人並んで座りたいんですが。 | 一緒に; 座れますか |
+| `airport_checkin.3` | お調べします。三席並びはございますが、一番後ろの列になります。 | 大丈夫です。トイレの近くですか。 | 後ろでかまいません。トイレに近いですよね。そのほうが助かります。 | 大丈夫です; トイレの近く |
+| `airport_checkin.4` | はい、すぐ隣です。ほかに何かお手伝いできることはございますか。 | 父は歩くのがゆっくりです。ゲートまで手伝ってもらえますか。 | 実は、父が長く歩けないんです。ゲートまでお手伝いいただくことはできますか。 | 父; ゆっくり; 手伝って |
+| `airport_checkin.5` | もちろんです。車いすをご用意します。無料でお使いいただけます。 | ありがとうございます。どこで待てばいいですか。 | 本当に助かります。どちらでお待ちすればよろしいですか。 | ありがとうございます; どこで待てば |
+| `airport_checkin.end` | コーヒー店の隣の、青いいすでお待ちください。九時十五分に係の者が参ります。 | 係の人は何時に来ますか。 | 九時十五分 / 八時四十五分 / 九時半 | |
 

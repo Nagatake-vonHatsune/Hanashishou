@@ -22,6 +22,7 @@ import { FromKatakata } from '../screens/FromKatakata';
 import { Focus } from '../screens/Focus';
 import { Exam } from '../screens/Exam';
 import { Primer } from '../screens/Primer';
+import { RolePlayScreen } from '../screens/RolePlay';
 import { loadIndex } from '../content/loader';
 import { loadStrings, setUiLang } from '../i18n';
 import { TEXT_SCALE } from './options';
@@ -161,6 +162,9 @@ export function App() {
         break;
       case 'primer':
         screen = <Primer chapter={route.chapter} key={route.chapter ?? ''} />;
+        break;
+      case 'roleplay':
+        screen = <RolePlayScreen packId={route.packId} episodeId={route.episodeId} key={`${route.packId ?? ''}/${route.episodeId ?? ''}`} />;
         break;
       case 'katakata':
         screen = <FromKatakata ui={route.ui} />;

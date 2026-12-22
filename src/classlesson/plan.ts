@@ -13,6 +13,7 @@ export const CLASS_STAGE_MINUTES: Record<ClassStageId, number> = { warmup: 10, e
 /** A screen to open for a step. `kind` says what it is, for its label. */
 export type ClassStep =
   | { kind: 'episode'; packId: string; episodeId: string }
+  | { kind: 'roleplay'; packId: string; episodeId: string }
   | { kind: 'lesson'; id: string }
   | { kind: 'grammar'; pack: string }
   | { kind: 'talk'; id: string }
@@ -39,6 +40,8 @@ export interface ClassLesson {
 
 /** Packs with no class lessons: the tutorial teaches the app, not English. */
 export const NO_LESSONS = new Set(['tutorial']);
+/** Settings whose episodes have role-plays (content/roleplays); their class lessons offer them. A test keeps this in step. */
+export const ROLEPLAY_PACKS = new Set(['daily-life']);
 /** Episodes per lesson; a chapter's odd last episode joins the lesson before it (stage B then has two). */
 export const EPISODES_PER_LESSON = 2;
 
@@ -83,12 +86,16 @@ export function classLessons(packs: PackMeta[]): ClassLesson[] {
       const groups = chunkEpisodes(ch.episodes.map((e) => e.id));
       const fit = CHAPTER_FIT[ch.id] ?? DEFAULT_FIT;
       groups.forEach((eps, i) => {
-        const ep = (id: string): ClassStep => ({ kind: 'episode', packId: pack.id, episodeId: id });
+        // Each episode, then its role-play: the same kind of situation again, spoken (src/roleplay).
+        const ep = (id: string): ClassStep[] => [
+          { kind: 'episode', packId: pack.id, episodeId: id },
+          ...(ROLEPLAY_PACKS.has(pack.id) ? [{ kind: 'roleplay' as const, packId: pack.id, episodeId: id }] : []),
+        ];
         const steps: Record<ClassStageId, ClassStep[]> = {
           warmup: [{ kind: 'grammar', pack: pickIn(WARMUP_PACKS, n) }],
-          episodeA: [ep(eps[0])],
+          episodeA: ep(eps[0]),
           lesson: [{ kind: 'lesson', id: pickIn(fit.lessons, i) }],
-          episodeB: eps.slice(1).map(ep),
+          episodeB: eps.slice(1).flatMap(ep),
           trouble: [{ kind: 'grammar', pack: pickIn(TROUBLE_PACKS, n) }],
           talk: [{ kind: 'talk', id: pickIn(fit.talk, i) }],
           check: [{ kind: 'exam', part: 5 }],
@@ -107,6 +114,8 @@ export function stepHref(step: ClassStep): string {
   switch (step.kind) {
     case 'episode':
       return `#/play/${encodeURIComponent(step.packId)}/${encodeURIComponent(step.episodeId)}`;
+    case 'roleplay':
+      return `#/roleplay/${encodeURIComponent(step.packId)}/${encodeURIComponent(step.episodeId)}`;
     case 'lesson':
       return `#/focus/lesson/${encodeURIComponent(step.id)}`;
     case 'grammar':

@@ -1,5 +1,5 @@
 // Furigana generator (authoring tool, not part of the app or the build).
-// Reads every Japanese story and opener, works out the text each line, choice and opener part shows on screen, and writes the kanji
+// Reads every Japanese story, opener and role-play, works out the text each line, choice and opener part shows on screen, and writes the kanji
 // readings to content/packs/<pack>/targets/ja/furigana.json as { "text": [[start, end, "reading"], ...] }.
 // The app shows them over kanji (Settings: Furigana). Readings come from a dictionary-based tokenizer and need
 // native review like the rest of the Japanese.
@@ -70,6 +70,18 @@ export function openerTexts(openers) {
   for (const o of Object.values(openers)) {
     const checks = [o.check, o.easyCheck, ...(o.alts ?? [])].filter(Boolean);
     const parts = [o.from, o.title, ...[o.easy, o.text].filter(Boolean).flatMap((t) => t.split('\n')), ...checks.flatMap((c) => [c.q, ...c.options])];
+    for (const t of parts) if (t && KANJI.test(t)) out.add(t);
+  }
+  return [...out];
+}
+
+/** The strings a pack's Japanese role-plays can put on screen (src/screens/RolePlay.tsx): both parts, key words, the listening question. */
+export function rolePlayTexts(plays) {
+  const out = new Set();
+  for (const p of Object.values(plays)) {
+    const ja = p.targets?.ja;
+    if (!ja) continue;
+    const parts = [...ja.turns.flatMap((t) => [t.them, ...t.keys, t.easy, t.full]), ja.end, ja.catch.q, ...ja.catch.options];
     for (const t of parts) if (t && KANJI.test(t)) out.add(t);
   }
   return [...out];
@@ -178,6 +190,31 @@ const OVERRIDES = {
   たいていの方: [['方', 'かた']],
   いらっしゃった方: [['方', 'かた']],
   番の方: [['番', 'ばん'], ['方', 'かた']],
+  // Role-plays (22 Dec 2026): clock times, counters and prices written in kanji
+  四時: [['四時', 'よじ']],
+  七時: [['七時', 'しちじ']],
+  九時: [['九時', 'くじ']],
+  何時に: [['何時', 'なんじ']],
+  三分: [['三分', 'さんぷん']],
+  十三分: [['十三分', 'じゅうさんぷん']],
+  十分ぐらい: [['十分', 'じゅっぷん']],
+  二十分: [['二十分', 'にじゅっぷん']],
+  三十分: [['三十分', 'さんじゅっぷん']],
+  四十分: [['四十分', 'よんじゅっぷん']],
+  五十分: [['五十分', 'ごじゅっぷん']],
+  三百: [['三百', 'さんびゃく']],
+  六百: [['六百', 'ろっぴゃく']],
+  八百円: [['八百', 'はっぴゃく'], ['円', 'えん']],
+  三千: [['三千', 'さんぜん']],
+  三日: [['三日', 'みっか']],
+  十三日: [['十三日', 'じゅうさんにち']],
+  一か月: [['一', 'いっ'], ['月', 'げつ']],
+  一つ上: [['一', 'ひと'], ['上', 'うえ']],
+  一時の間: [['一時', 'いちじ'], ['間', 'あいだ']],
+  今度行: [['今度', 'こんど'], ['行', 'い']],
+  角に: [['角', 'かど']],
+  辛いです: [['辛', 'から']],
+  辛いでしょ: [['辛', 'から']],
   隣の方: [['隣', 'となり'], ['方', 'かた']],
   作業員の方: [['作業員', 'さぎょういん'], ['方', 'かた']],
   お部屋の方: [['部屋', 'へや'], ['方', 'かた']],
@@ -221,6 +258,13 @@ kuromoji.builder({ dicPath }).build((err, tokenizer) => {
     const openersFile = path.join(dir, 'openers.json');
     if (fs.existsSync(openersFile)) {
       for (const text of openerTexts(JSON.parse(fs.readFileSync(openersFile, 'utf8')))) {
+        const spans = applyOverrides(text, annotate(tokenizer, text));
+        if (spans.length) map[text] = spans;
+      }
+    }
+    const playsFile = path.join(ROOT, 'content', 'roleplays', `${pack}.json`);
+    if (fs.existsSync(playsFile)) {
+      for (const text of rolePlayTexts(JSON.parse(fs.readFileSync(playsFile, 'utf8')))) {
         const spans = applyOverrides(text, annotate(tokenizer, text));
         if (spans.length) map[text] = spans;
       }

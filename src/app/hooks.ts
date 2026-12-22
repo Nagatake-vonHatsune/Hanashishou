@@ -30,6 +30,8 @@ export type Route =
   | { name: 'focus'; pack?: string; unit?: string; mode?: string; target?: LinkTarget; topic?: string }
   | { name: 'exam'; kind?: string; mode?: string }
   | { name: 'primer'; chapter?: string }
+  /** Role-plays: #/roleplay, or #/roleplay/<pack>/<episode> (src/roleplay). */
+  | { name: 'roleplay'; packId?: string; episodeId?: string }
   /** Class lessons: #/class, or #/class/<pack>/<chapter>/<part> (src/classlesson/plan.ts). */
   | { name: 'class'; id?: string };
 
@@ -85,6 +87,8 @@ export function parseRoute(hash: string): Route {
       return { name: 'exam', kind: parts[1], mode: q.get('mode') ?? undefined };
     case 'primer':
       return { name: 'primer', chapter: parts[1] };
+    case 'roleplay':
+      return { name: 'roleplay', packId: parts[1], episodeId: parts[2] ? currentEpisodeId(parts[2]) : undefined };
     case 'class':
       return { name: 'class', id: parts.length >= 4 ? parts.slice(1, 4).join('/') : undefined };
     case 'focus':
@@ -127,6 +131,8 @@ export const href = {
   exam: (kind?: string | number, mode?: string) => `#/exam${kind !== undefined ? `/${encodeURIComponent(String(kind))}` : ''}${kind !== undefined && mode ? `?mode=${encodeURIComponent(mode)}` : ''}`,
   /** The English primer: #/primer, or #/primer/<chapter id>. */
   primer: (chapter?: string) => `#/primer${chapter ? `/${encodeURIComponent(chapter)}` : ''}`,
+  /** Role-plays: #/roleplay (the list), or one episode's. */
+  rolePlay: (packId?: string, episodeId?: string) => `#/roleplay${packId && episodeId ? `/${encodeURIComponent(packId)}/${encodeURIComponent(episodeId)}` : ''}`,
   /** Class lessons: #/class, or one lesson by its id «<pack>/<chapter>/<part>». */
   classLesson: (id?: string) => `#/class${id ? '/' + id.split('/').map(encodeURIComponent).join('/') : ''}`,
   games: (game?: string) => `#/games${game ? `/${encodeURIComponent(game)}` : ''}`,
