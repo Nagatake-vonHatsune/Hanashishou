@@ -97,7 +97,7 @@ export function ClassLessonScreen({ id, print }: { id?: string; print?: string }
   if (!index) return <div class="screen center">{t('common.loading')}</div>;
   const lesson = id ? lessons.find((l) => l.id === id) : undefined;
   // The booklet's episode scripts are made from the English stories only (scripts/paper-content.ts).
-  if (lesson && print !== undefined && english) return <ClassPrint lesson={lesson} arg={print || undefined} uiLang={uiLang} />;
+  if (lesson && print !== undefined && target === 'en') return <ClassPrint lesson={lesson} arg={print || undefined} uiLang={uiLang} />;
   if (lesson) return <LessonRun lesson={lesson} labels={labels} uiLang={uiLang} classView={profile.settings.focusView === 'class'} />;
   const place = loadClassPlace();
   const resume = place && lessons.find((l) => l.id === place.id);
