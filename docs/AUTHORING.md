@@ -188,7 +188,7 @@ Line tags go at the end of the line. **Choice tags go inside the brackets**:
 | `#loop: key` | line | Marks a loop pass (shown as ↻ again) |
 | `#game: type:id` | line | Launches a minigame from `minigames.json`; the line text is the instruction |
 | `#pattern: type` + `#framework: key` | last line of a scene | Pattern card naming the framework |
-| `#vocab: word` | line or choice | Adds the word to the student's deck (card in `vocab.json`) |
+| `#vocab: word` | line or choice | Adds the word to the student's deck (card in `vocab.json`). On a spoken band 4 reply it may name the formal twin of what the reply says |
 | `#speaker: Name` | line | Optional; overrides the `Name:` prefix |
 
 ## Minigames (`minigames.json`)

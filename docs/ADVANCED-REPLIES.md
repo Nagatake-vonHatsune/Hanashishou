@@ -55,9 +55,26 @@ Every band 4 reply in all 75 episodes: 212 moments in each language.
 | Learnt language | Checked | Pass | Fail | Main reasons for failing |
 |---|---|---|---|---|
 | English | 212 | 159 | 53 | band 3 with rarer words or more clauses (15), more politeness than the request needs (11), padding (8), too long for the moment (6) |
+| Malay (draft) | 212 | 40 | 172 | too formal for this person (81), band 3 with rarer words or more clauses (37), padding (31), more politeness than the request needs (10) |
+| Japanese (draft) | 212 | 59 | 153 | too formal for this person (61), more politeness than the request needs (45), padding (21), band 3 with rarer words or more clauses (13) |
 
-All 53 English replies that failed are rewritten. In 49 of them the better reply is the *shorter* one: before the check, 6 of the 212
-band 4 replies were shorter than band 3; now 45 are. Malay and Japanese follow.
+Every reply that failed is rewritten. In most of them the better reply is the *shorter* one (English 49 of 53, Malay 171 of 172,
+Japanese 151 of 153). Replies at band 4 that are shorter than band 3 went from 6 to 45 in English, 7 to 129 in Malay and 2 to 122 in
+Japanese.
+
+**What went wrong in Malay and Japanese** was mostly one thing: band 4 had been read as "the most formal". Friends, stall owners and
+neighbours were answered in letter Malay (*saya ingin memohon*) and shop-counter keigo (*〜ていただけますでしょうか*). The rewrites follow
+the person instead:
+
+- **Malay:** everyday spoken Malay (*nak, tak, dah, ni*) with friends, neighbours, drivers and stalls; standard Malay, still short,
+  with officials, a chairman or an interviewer. Band 4 is where a learner meets the Malay that people around them speak.
+- **Japanese:** plain style with close friends, light です・ます with shops and colleagues, keigo only where the relationship calls for
+  it, and never keigo for your own side (「8名ほどで召し上がれるケーキ」 for your own party was an error).
+
+A `#vocab` tag on a rewritten Malay or Japanese reply can name the formal twin of what the reply says (*memadai* for *cukup*). The
+word still reaches the student's deck with its own examples.
+
+The Malay and Japanese rewrites, verdicts and wrong replies are drafts until a native speaker has read them.
 
 ## Wrong replies
 
