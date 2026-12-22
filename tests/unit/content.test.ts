@@ -1,7 +1,7 @@
 // Walks every branch of every compiled story at every band: no dead ends, every loop can exit,
 // every scene finishes, and every choice is reachable at some band.
 
-import { describe, expect, it, beforeAll } from 'vitest';
+import { describe, expect, it } from 'vitest';
 import { execSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -14,9 +14,7 @@ import type { Band, ContentIndex, PackData } from '../../src/content/types';
 const ROOT = path.resolve(import.meta.dirname, '../..');
 const OUT = path.join(ROOT, 'public', 'content');
 
-beforeAll(() => {
-  execSync('npx tsx scripts/build-content.ts', { cwd: ROOT, stdio: 'pipe' });
-});
+// public/content is built once by tests/build-content.setup.ts before any test file runs.
 
 const index = (): ContentIndex => JSON.parse(fs.readFileSync(path.join(OUT, 'index.json'), 'utf8'));
 const pack = (target: string, id: string): PackData => JSON.parse(fs.readFileSync(path.join(OUT, target, 'packs', `${id}.json`), 'utf8'));

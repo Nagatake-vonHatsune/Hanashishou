@@ -1,7 +1,6 @@
 // Openers: the passage read or heard before an episode starts (src/nodes/OpenerCard.tsx, docs/AUTHORING.md "Openers").
 
-import { describe, expect, it, beforeAll } from 'vitest';
-import { execSync } from 'node:child_process';
+import { describe, expect, it } from 'vitest';
 import fs from 'node:fs';
 import path from 'node:path';
 import { openerFor, openerSpeech } from '../../src/nodes/OpenerCard';
@@ -10,9 +9,7 @@ import type { ContentIndex, Opener, PackData } from '../../src/content/types';
 const ROOT = path.resolve(import.meta.dirname, '../..');
 const OUT = path.join(ROOT, 'public', 'content');
 
-beforeAll(() => {
-  if (!fs.existsSync(path.join(OUT, 'index.json'))) execSync('npx tsx scripts/build-content.ts', { cwd: ROOT, stdio: 'pipe' });
-});
+// public/content is built once by tests/build-content.setup.ts before any test file runs.
 
 const sample: Opener = {
   kind: 'email',
