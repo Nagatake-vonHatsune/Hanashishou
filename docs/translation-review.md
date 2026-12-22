@@ -12,6 +12,14 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `app.tagline` | Train with the master. Speak like a lion. | 師匠と鍛え、ライオンのように話そう。 | Train with the master, and let's speak like a lion. | Berlatih bersama sifu. Bercakap seperti singa. |
 | `app.offlineNote` | Everything is saved on this device. After your first visit, Hanashishou works in airplane mode. | データはすべてこの端末に保存されます。一度開いた後は、機内モードでも Hanashishou を使えます。 | All data is saved on this device. After opening it once, you can use Hanashishou even in airplane mode. | Semuanya disimpan dalam peranti ini. Selepas lawatan pertama, Hanashishou berfungsi dalam mod kapal terbang. |
 | `about.privacy` | Privacy: everything you do in Hanashishou stays on this device. No accounts, no tracking, no analytics. The app never sends your progress anywhere; only you can share a report, a results card or feedback, using your phone's share or copy. | プライバシー：Hanashishouでの記録は、すべてこの端末の中だけに保存されます。アカウントも追跡も分析もありません。アプリが進み具合をどこかへ送ることはありません。レポートや結果カード、フィードバックを共有できるのは、スマホの共有やコピーを使うあなただけです。 | Privacy: all records in Hanashishou are saved only inside this device. No account, no tracking, no analytics. The app never sends your progress anywhere. Only you can share a report, results card or feedback, using your phone's share or copy. | Privasi: semua yang anda lakukan dalam Hanashishou kekal pada peranti ini. Tiada akaun, tiada penjejakan, tiada analitik. Aplikasi tidak pernah menghantar kemajuan anda ke mana-mana; hanya anda boleh berkongsi laporan, kad keputusan atau maklum balas, menggunakan fungsi kongsi atau salin telefon anda. |
+| `aid.title` | Help level | お助けレベル |  | Tahap bantuan |
+| `aid.full` | Full aid | フルサポート |  | Bantuan penuh |
+| `aid.some` | Some aid | すこしサポート |  | Sedikit bantuan |
+| `aid.none` | No aid | サポートなし |  | Tanpa bantuan |
+| `aid.full.hint` | You see the other person's words, what to say, key words and a whole line you can read out. | 相手のことば、言うこと、キーワード、そのまま読める文が全部見えます。 |  | Anda nampak kata-kata orang itu, apa yang perlu disampaikan, kata kunci dan ayat penuh untuk dibaca. |
+| `aid.some.hint` | You hear the other person first. You see what to say and key words, and make the sentence yourself. | まず相手の話を聞きます。言うこととキーワードを見て、文は自分で作ります。 |  | Anda dengar orang itu dahulu. Anda nampak apa yang perlu disampaikan dan kata kunci, lalu bina ayat sendiri. |
+| `aid.none.hint` | You hear the other person first. You only see what you need to get across. | まず相手の話を聞きます。見えるのは、伝えることだけです。 |  | Anda dengar orang itu dahulu. Anda hanya nampak perkara yang perlu disampaikan. |
+| `aid.more` | Help me with this one | ここだけヒント |  | Bantu saya di sini |
 | `fb.button` | Send feedback | フィードバックを送る | Send feedback | Hantar maklum balas |
 | `fb.scene` | Feedback on this scene | このシーンへのフィードバック | Feedback on this scene | Maklum balas tentang babak ini |
 | `fb.question` | Report this question | この問題を報告する | Report this question | Laporkan soalan ini |
