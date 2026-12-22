@@ -1,0 +1,1900 @@
+{
+  "id": "ja-pairs",
+  "kind": "grammar",
+  "icon": "🚪",
+  "order": 7,
+  "group": "trouble",
+  "title": {
+    "en": "Open or opened? Verb pairs",
+    "ja": "開く？開ける？ 自動詞と他動詞",
+    "ms": "Buka atau terbuka? Pasangan kata kerja"
+  },
+  "summary": {
+    "en": "開ける and 開く, 決める and 決まる: one verb for doing it, one for it happening. Then ている and てある.",
+    "ja": "開ける と 開く、決める と 決まる。人がすることと、ひとりでに起こることで動詞が変わります。ている と てある も練習します。",
+    "ms": "開ける dan 開く, 決める dan 決まる: satu kata kerja untuk membuatnya, satu untuk ia berlaku. Kemudian ている dan てある."
+  },
+  "topics": {
+    "pairs": {
+      "en": "Doing it or it happening",
+      "ja": "する動詞と起こる動詞",
+      "ms": "Membuatnya atau ia berlaku"
+    },
+    "state": {
+      "en": "How things are now: ている / てある",
+      "ja": "今の状態：ている／てある",
+      "ms": "Keadaan sekarang: ている / てある"
+    },
+    "work": {
+      "en": "Pairs at work: 決まる, 進む, 見つかる",
+      "ja": "仕事でよく使う組：決まる・進む・見つかる",
+      "ms": "Pasangan di tempat kerja: 決まる, 進む, 見つかる"
+    },
+    "blame": {
+      "en": "Whose doing? Soft and clear ways",
+      "ja": "だれがした？ やわらかい言い方とはっきりした言い方",
+      "ms": "Siapa yang buat? Cara lembut dan cara jelas"
+    }
+  },
+  "items": [
+    {
+      "id": "ja-pai-01",
+      "type": "choose",
+      "band": 2,
+      "topic": "pairs",
+      "context": "It is hot in the meeting room",
+      "prompt": "暑いですね。窓を___もいいですか。",
+      "options": [
+        {
+          "text": "開けて",
+          "meaning": {
+            "en": "開けて = open (something); goes with を",
+            "ms": "開けて = buka (sesuatu); digunakan dengan を"
+          },
+          "why": {
+            "en": "You open the window: 窓を開ける.",
+            "ms": "Anda membuka tingkap: 窓を開ける."
+          }
+        },
+        {
+          "text": "開いて",
+          "meaning": {
+            "en": "開いて = (it) opens; read あいて, goes with が",
+            "ms": "開いて = terbuka; dibaca あいて, digunakan dengan が"
+          },
+          "why": {
+            "en": "窓が開く is the window opening. After を use 開ける.",
+            "ms": "窓が開く ialah tingkap terbuka. Selepas を guna 開ける."
+          }
+        },
+        {
+          "text": "開けられて",
+          "meaning": {
+            "en": "開けられて = being opened (by someone)",
+            "ms": "開けられて = dibuka (oleh seseorang)"
+          },
+          "why": {
+            "en": "You are asking to do it, so no passive.",
+            "ms": "Anda minta izin untuk membuatnya, jadi bukan pasif."
+          }
+        }
+      ],
+      "rule": {
+        "en": "を + the \"do it\" verb (ドアを開ける). が + the \"it happens\" verb (ドアが開く). Malay often uses one word, buka, for both.",
+        "ms": "を + kata kerja \"membuat\" (ドアを開ける). が + kata kerja \"berlaku\" (ドアが開く). Bahasa Melayu sering guna satu kata, buka, untuk kedua-duanya."
+      }
+    },
+    {
+      "id": "ja-pai-02",
+      "type": "choose",
+      "band": 2,
+      "topic": "pairs",
+      "context": "Standing in front of the lift",
+      "prompt": "あ、ドアが___。乗りましょう。",
+      "options": [
+        {
+          "text": "開きました",
+          "meaning": {
+            "en": "開きました = (it) opened; read あきました",
+            "ms": "開きました = terbuka; dibaca あきました"
+          },
+          "why": {
+            "en": "The door opens by itself: ドアが開く.",
+            "ms": "Pintu terbuka sendiri: ドアが開く."
+          }
+        },
+        {
+          "text": "開けました",
+          "meaning": {
+            "en": "開けました = opened (something); needs を",
+            "ms": "開けました = membuka (sesuatu); perlukan を"
+          },
+          "why": {
+            "en": "With が, 開けました makes the door the one who opens something.",
+            "ms": "Dengan が, 開けました menjadikan pintu sebagai pembuka."
+          }
+        },
+        {
+          "text": "開かれました",
+          "meaning": {
+            "en": "開かれました = was held or opened; for events, read ひらかれました",
+            "ms": "開かれました = diadakan atau dibuka; untuk acara, dibaca ひらかれました"
+          },
+          "why": {
+            "en": "The passive 開かれる is for meetings and events, not a lift door.",
+            "ms": "Pasif 開かれる untuk mesyuarat dan acara, bukan pintu lif."
+          }
+        }
+      ],
+      "rule": {
+        "en": "を + the \"do it\" verb (ドアを開ける). が + the \"it happens\" verb (ドアが開く). Malay often uses one word, buka, for both.",
+        "ms": "を + kata kerja \"membuat\" (ドアを開ける). が + kata kerja \"berlaku\" (ドアが開く). Bahasa Melayu sering guna satu kata, buka, untuk kedua-duanya."
+      }
+    },
+    {
+      "id": "ja-pai-03",
+      "type": "choose",
+      "band": 2,
+      "topic": "pairs",
+      "context": "Leaving the office at night",
+      "prompt": "帰る人は、電気を___ください。",
+      "options": [
+        {
+          "text": "消して",
+          "meaning": {
+            "en": "消して = turn off (something)",
+            "ms": "消して = padamkan (sesuatu)"
+          },
+          "why": {
+            "en": "を needs the \"do it\" verb 消す.",
+            "ms": "を memerlukan kata kerja \"membuat\" 消す."
+          }
+        },
+        {
+          "text": "消えて",
+          "meaning": {
+            "en": "消えて = go off, disappear",
+            "ms": "消えて = terpadam, hilang"
+          },
+          "why": {
+            "en": "消えてください would tell the person to disappear.",
+            "ms": "消えてください bermaksud menyuruh orang itu hilang."
+          }
+        },
+        {
+          "text": "消されて",
+          "meaning": {
+            "en": "消されて = be erased",
+            "ms": "消されて = dipadamkan"
+          },
+          "why": {
+            "en": "You cannot ask someone to be erased. Use 消して.",
+            "ms": "Anda tidak boleh minta seseorang dipadamkan. Guna 消して."
+          }
+        }
+      ],
+      "rule": {
+        "en": "を + the \"do it\" verb (ドアを開ける). が + the \"it happens\" verb (ドアが開く). Malay often uses one word, buka, for both.",
+        "ms": "を + kata kerja \"membuat\" (ドアを開ける). が + kata kerja \"berlaku\" (ドアが開く). Bahasa Melayu sering guna satu kata, buka, untuk kedua-duanya."
+      }
+    },
+    {
+      "id": "ja-pai-04",
+      "type": "fix",
+      "band": 2,
+      "topic": "pairs",
+      "context": "Meeting a visitor at KL Sentral",
+      "sentence": "電車が [止めました] から、 降りましょう。",
+      "options": [
+        {
+          "text": "止まりました",
+          "meaning": {
+            "en": "止まりました = (it) stopped",
+            "ms": "止まりました = berhenti (sendiri)"
+          },
+          "why": {
+            "en": "電車が止まる: the train stops.",
+            "ms": "電車が止まる: kereta api berhenti."
+          }
+        },
+        {
+          "text": "止められました",
+          "meaning": {
+            "en": "止められました = was stopped (by someone)",
+            "ms": "止められました = dihentikan (oleh seseorang)"
+          },
+          "why": {
+            "en": "Nobody forced it to stop. It simply arrived.",
+            "ms": "Tiada siapa memaksanya berhenti. Ia cuma tiba."
+          }
+        },
+        {
+          "text": "止みました",
+          "meaning": {
+            "en": "止みました = stopped falling; for rain and snow",
+            "ms": "止みました = reda; untuk hujan dan salji"
+          },
+          "why": {
+            "en": "止む (やむ) is for rain, wind and noise.",
+            "ms": "止む (やむ) untuk hujan, angin dan bunyi."
+          }
+        }
+      ],
+      "corrected": "電車が 止まりました から、 降りましょう。",
+      "rule": {
+        "en": "を + the \"do it\" verb (ドアを開ける). が + the \"it happens\" verb (ドアが開く). Malay often uses one word, buka, for both.",
+        "ms": "を + kata kerja \"membuat\" (ドアを開ける). が + kata kerja \"berlaku\" (ドアが開く). Bahasa Melayu sering guna satu kata, buka, untuk kedua-duanya."
+      }
+    },
+    {
+      "id": "ja-pai-05",
+      "type": "choose",
+      "band": 2,
+      "topic": "pairs",
+      "context": "The class is about to begin",
+      "prompt": "もうすぐ日本語のクラスが___。",
+      "options": [
+        {
+          "text": "始まります",
+          "meaning": {
+            "en": "始まります = (it) starts",
+            "ms": "始まります = bermula"
+          },
+          "why": {
+            "en": "The class starts: クラスが始まる.",
+            "ms": "Kelas bermula: クラスが始まる."
+          }
+        },
+        {
+          "text": "始めます",
+          "meaning": {
+            "en": "始めます = start (something)",
+            "ms": "始めます = memulakan (sesuatu)"
+          },
+          "why": {
+            "en": "The teacher says クラスを始めます. The class itself 始まります.",
+            "ms": "Guru berkata クラスを始めます. Kelas itu sendiri 始まります."
+          }
+        },
+        {
+          "text": "始まらせます",
+          "meaning": {
+            "en": "始まらせます = an unnatural \"make it start\"",
+            "ms": "始まらせます = \"menyebabkan bermula\" yang janggal"
+          },
+          "why": {
+            "en": "Japanese already has 始める for that.",
+            "ms": "Bahasa Jepun sudah ada 始める untuk itu."
+          }
+        }
+      ],
+      "rule": {
+        "en": "を + the \"do it\" verb (ドアを開ける). が + the \"it happens\" verb (ドアが開く). Malay often uses one word, buka, for both.",
+        "ms": "を + kata kerja \"membuat\" (ドアを開ける). が + kata kerja \"berlaku\" (ドアが開く). Bahasa Melayu sering guna satu kata, buka, untuk kedua-duanya."
+      }
+    },
+    {
+      "id": "ja-pai-06",
+      "type": "build",
+      "band": 2,
+      "topic": "pairs",
+      "context": "Asking a colleague to put drinks in the fridge",
+      "target": "この 飲み物を 冷蔵庫に 入れて ください。",
+      "distractors": [
+        "入って"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "入れる = put in (を). 入る = go in (が). 冷蔵庫に入ってください tells the person to get in.",
+        "ms": "入れる = memasukkan (を). 入る = masuk (が). 冷蔵庫に入ってください menyuruh orang itu masuk ke dalam peti sejuk."
+      }
+    },
+    {
+      "id": "ja-pai-07",
+      "type": "choose",
+      "band": 2,
+      "topic": "state",
+      "context": "Walking past a dark office",
+      "prompt": "あの部屋は電気が___から、だれもいませんね。",
+      "options": [
+        {
+          "text": "消えています",
+          "meaning": {
+            "en": "消えています = is off; the state now",
+            "ms": "消えています = terpadam; keadaan sekarang"
+          },
+          "why": {
+            "en": "You see the state: 電気が消えている.",
+            "ms": "Anda melihat keadaannya: 電気が消えている."
+          }
+        },
+        {
+          "text": "消しています",
+          "meaning": {
+            "en": "消しています = is turning (something) off",
+            "ms": "消しています = sedang memadamkan (sesuatu)"
+          },
+          "why": {
+            "en": "This says the light is turning something off.",
+            "ms": "Ini bermaksud lampu sedang memadamkan sesuatu."
+          }
+        },
+        {
+          "text": "消えます",
+          "meaning": {
+            "en": "消えます = will go off",
+            "ms": "消えます = akan terpadam"
+          },
+          "why": {
+            "en": "It is already off, so use ている.",
+            "ms": "Lampu sudah padam, jadi guna ている."
+          }
+        }
+      ],
+      "rule": {
+        "en": "\"It happens\" verb + ている = the state you see (電気がついている). \"Do it\" verb + てある = someone did it for a reason (電気がつけてある).",
+        "ms": "Kata kerja \"berlaku\" + ている = keadaan yang dilihat (電気がついている). Kata kerja \"membuat\" + てある = seseorang sengaja membuatnya (電気がつけてある)."
+      }
+    },
+    {
+      "id": "ja-pai-08",
+      "type": "choose",
+      "band": 2,
+      "topic": "state",
+      "context": "Telling a visitor about the door",
+      "prompt": "入口のドアが___ので、そのまま入ってください。",
+      "options": [
+        {
+          "text": "開いています",
+          "meaning": {
+            "en": "開いています = is open; read あいています",
+            "ms": "開いています = terbuka; dibaca あいています"
+          },
+          "why": {
+            "en": "The door is open now: 開いている.",
+            "ms": "Pintu terbuka sekarang: 開いている."
+          }
+        },
+        {
+          "text": "開けています",
+          "meaning": {
+            "en": "開けています = is opening (something)",
+            "ms": "開けています = sedang membuka (sesuatu)"
+          },
+          "why": {
+            "en": "This is a person in the middle of opening it.",
+            "ms": "Ini ialah seseorang yang sedang membukanya."
+          }
+        },
+        {
+          "text": "開きます",
+          "meaning": {
+            "en": "開きます = opens, will open",
+            "ms": "開きます = terbuka, akan terbuka"
+          },
+          "why": {
+            "en": "Malay \"pintu terbuka\" is a state, and Japanese shows a state with ている.",
+            "ms": "\"Pintu terbuka\" ialah keadaan, dan bahasa Jepun menunjukkan keadaan dengan ている."
+          }
+        }
+      ],
+      "rule": {
+        "en": "\"It happens\" verb + ている = the state you see (電気がついている). \"Do it\" verb + てある = someone did it for a reason (電気がつけてある).",
+        "ms": "Kata kerja \"berlaku\" + ている = keadaan yang dilihat (電気がついている). Kata kerja \"membuat\" + てある = seseorang sengaja membuatnya (電気がつけてある)."
+      }
+    },
+    {
+      "id": "ja-pai-09",
+      "type": "choose",
+      "band": 2,
+      "topic": "state",
+      "context": "Finding something on the floor",
+      "prompt": "すみません、かばんが___よ。",
+      "options": [
+        {
+          "text": "開いています",
+          "meaning": {
+            "en": "開いています = is open; read あいています",
+            "ms": "開いています = terbuka; dibaca あいています"
+          },
+          "why": {
+            "en": "A kind warning about what you see: 開いていますよ.",
+            "ms": "Teguran baik tentang apa yang dilihat: 開いていますよ."
+          }
+        },
+        {
+          "text": "開けてあります",
+          "meaning": {
+            "en": "開けてあります = has been opened on purpose",
+            "ms": "開けてあります = sengaja dibuka"
+          },
+          "why": {
+            "en": "てある says someone opened it for a reason. This is an accident.",
+            "ms": "てある bermaksud sengaja dibuka. Ini tidak sengaja."
+          }
+        },
+        {
+          "text": "開けましょう",
+          "meaning": {
+            "en": "開けましょう = let us open",
+            "ms": "開けましょう = mari kita buka"
+          },
+          "why": {
+            "en": "You are telling them, not suggesting to open it.",
+            "ms": "Anda memberitahu, bukan mencadangkan supaya dibuka."
+          }
+        }
+      ],
+      "rule": {
+        "en": "\"It happens\" verb + ている = the state you see (電気がついている). \"Do it\" verb + てある = someone did it for a reason (電気がつけてある).",
+        "ms": "Kata kerja \"berlaku\" + ている = keadaan yang dilihat (電気がついている). Kata kerja \"membuat\" + てある = seseorang sengaja membuatnya (電気がつけてある)."
+      }
+    },
+    {
+      "id": "ja-pai-10",
+      "type": "fix",
+      "band": 2,
+      "topic": "state",
+      "context": "Telling the technician about the printer",
+      "sentence": "プリンターが [壊して いて]、 使えません。",
+      "options": [
+        {
+          "text": "壊れて いて",
+          "meaning": {
+            "en": "壊れていて = is broken, so",
+            "ms": "壊れていて = rosak, jadi"
+          },
+          "why": {
+            "en": "The state \"rosak\" is 壊れている.",
+            "ms": "Keadaan \"rosak\" ialah 壊れている."
+          }
+        },
+        {
+          "text": "壊れると",
+          "meaning": {
+            "en": "壊れると = whenever it breaks",
+            "ms": "壊れると = setiap kali rosak"
+          },
+          "why": {
+            "en": "と means \"whenever\". The printer is broken now.",
+            "ms": "と bermaksud \"setiap kali\". Pencetak rosak sekarang."
+          }
+        },
+        {
+          "text": "壊れた いて",
+          "meaning": {
+            "en": "壊れたいて = not a form; ている needs て",
+            "ms": "壊れたいて = bukan bentuk yang wujud; ている perlukan て"
+          },
+          "why": {
+            "en": "ている follows the て-form, not た.",
+            "ms": "ている mengikuti bentuk て, bukan た."
+          }
+        }
+      ],
+      "corrected": "プリンターが 壊れて いて、 使えません。",
+      "rule": {
+        "en": "\"It happens\" verb + ている = the state you see (電気がついている). \"Do it\" verb + てある = someone did it for a reason (電気がつけてある).",
+        "ms": "Kata kerja \"berlaku\" + ている = keadaan yang dilihat (電気がついている). Kata kerja \"membuat\" + てある = seseorang sengaja membuatnya (電気がつけてある)."
+      }
+    },
+    {
+      "id": "ja-pai-11",
+      "type": "build",
+      "band": 2,
+      "topic": "state",
+      "context": "Asking about a light on the machine",
+      "target": "赤い ランプが ついて いる ときは、 さわらないで ください。",
+      "distractors": [
+        "つけて"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "ランプがついている = the lamp is on. ランプをつける = turn the lamp on.",
+        "ms": "ランプがついている = lampu menyala. ランプをつける = menyalakan lampu."
+      }
+    },
+    {
+      "id": "ja-pai-12",
+      "type": "choose",
+      "band": 2,
+      "topic": "work",
+      "context": "Good news about the meeting",
+      "prompt": "会議の時間が___ました。あさっての十時です。",
+      "options": [
+        {
+          "text": "決まり",
+          "meaning": {
+            "en": "決まり = with ました, \"has been decided\"",
+            "ms": "決まり = dengan ました, \"sudah ditetapkan\""
+          },
+          "why": {
+            "en": "With が the time \"gets decided\": 決まる.",
+            "ms": "Dengan が masa itu \"ditetapkan\": 決まる."
+          }
+        },
+        {
+          "text": "決め",
+          "meaning": {
+            "en": "決め = with ました, \"decided (something)\"",
+            "ms": "決め = dengan ました, \"menetapkan (sesuatu)\""
+          },
+          "why": {
+            "en": "決める needs を: 時間を決めました.",
+            "ms": "決める perlukan を: 時間を決めました."
+          }
+        },
+        {
+          "text": "決めて",
+          "meaning": {
+            "en": "決めて = て-form; it cannot take ました",
+            "ms": "決めて = bentuk て; tidak boleh menerima ました"
+          },
+          "why": {
+            "en": "ました follows the ます stem, not て.",
+            "ms": "ました mengikuti pangkal ます, bukan て."
+          }
+        }
+      ],
+      "rule": {
+        "en": "At work, use the \"it happens\" verb for results (日程が決まりました) and the \"do it\" verb for what you do (日程を決めます).",
+        "ms": "Di tempat kerja, guna kata kerja \"berlaku\" untuk hasil (日程が決まりました) dan kata kerja \"membuat\" untuk tindakan (日程を決めます)."
+      }
+    },
+    {
+      "id": "ja-pai-13",
+      "type": "choose",
+      "band": 2,
+      "topic": "work",
+      "context": "Someone has lost a phone",
+      "prompt": "なくした携帯電話が___よ。受付にあります。",
+      "options": [
+        {
+          "text": "見つかりました",
+          "meaning": {
+            "en": "見つかりました = (it) was found, turned up",
+            "ms": "見つかりました = dijumpai"
+          },
+          "why": {
+            "en": "The phone turned up: 携帯が見つかる.",
+            "ms": "Telefon itu dijumpai: 携帯が見つかる."
+          }
+        },
+        {
+          "text": "見つけました",
+          "meaning": {
+            "en": "見つけました = found (something); needs を",
+            "ms": "見つけました = menjumpai (sesuatu); perlukan を"
+          },
+          "why": {
+            "en": "With が the phone itself would be the finder.",
+            "ms": "Dengan が, telefon itu pula yang menjumpai sesuatu."
+          }
+        },
+        {
+          "text": "見つけています",
+          "meaning": {
+            "en": "見つけています = is finding; an odd form",
+            "ms": "見つけています = sedang menjumpai; bentuk janggal"
+          },
+          "why": {
+            "en": "Finding happens in a moment. For looking, say 探しています.",
+            "ms": "Menjumpai berlaku sekelip mata. Untuk mencari, sebut 探しています."
+          }
+        }
+      ],
+      "rule": {
+        "en": "At work, use the \"it happens\" verb for results (日程が決まりました) and the \"do it\" verb for what you do (日程を決めます).",
+        "ms": "Di tempat kerja, guna kata kerja \"berlaku\" untuk hasil (日程が決まりました) dan kata kerja \"membuat\" untuk tindakan (日程を決めます)."
+      }
+    },
+    {
+      "id": "ja-pai-14",
+      "type": "fix",
+      "band": 2,
+      "topic": "work",
+      "context": "Talking about the size of the team",
+      "sentence": "今年は 新しい 社員が 三人 [増やしました]。",
+      "options": [
+        {
+          "text": "増えました",
+          "meaning": {
+            "en": "増えました = increased (by itself)",
+            "ms": "増えました = bertambah"
+          },
+          "why": {
+            "en": "社員が増える: the number goes up.",
+            "ms": "社員が増える: bilangan bertambah."
+          }
+        },
+        {
+          "text": "増えられました",
+          "meaning": {
+            "en": "増えられました = not a natural form",
+            "ms": "増えられました = bentuk yang tidak semula jadi"
+          },
+          "why": {
+            "en": "増える is already \"bertambah\". It takes no passive here.",
+            "ms": "増える sudah bermaksud \"bertambah\". Tiada pasif di sini."
+          }
+        },
+        {
+          "text": "増やされます",
+          "meaning": {
+            "en": "増やされます = will be increased by someone",
+            "ms": "増やされます = akan ditambah oleh seseorang"
+          },
+          "why": {
+            "en": "It already happened, and nobody is blamed or named.",
+            "ms": "Ia sudah berlaku, dan tiada pelaku disebut."
+          }
+        }
+      ],
+      "corrected": "今年は 新しい 社員が 三人 増えました。",
+      "rule": {
+        "en": "増える (が) = bertambah. 増やす (を) = menambah: 社員を増やす. In the same way 減る and 減らす.",
+        "ms": "増える (が) = bertambah. 増やす (を) = menambah: 社員を増やす. Begitu juga 減る dan 減らす."
+      }
+    },
+    {
+      "id": "ja-pai-15",
+      "type": "choose",
+      "band": 2,
+      "topic": "blame",
+      "context": "Apologising after dropping a cup",
+      "prompt": "すみません、カップを___しまいました。",
+      "options": [
+        {
+          "text": "割って",
+          "meaning": {
+            "en": "割って = break (a cup, a plate)",
+            "ms": "割って = memecahkan (cawan, pinggan)"
+          },
+          "why": {
+            "en": "You broke it, so 割る with を, and てしまう shows regret.",
+            "ms": "Anda yang memecahkannya, jadi 割る dengan を, dan てしまう menunjukkan kesal."
+          }
+        },
+        {
+          "text": "割れて",
+          "meaning": {
+            "en": "割れて = (it) breaks",
+            "ms": "割れて = pecah (sendiri)"
+          },
+          "why": {
+            "en": "を does not go with 割れる. カップが割れた hides who did it.",
+            "ms": "を tidak digunakan dengan 割れる. カップが割れた menyembunyikan pelakunya."
+          }
+        },
+        {
+          "text": "割らせて",
+          "meaning": {
+            "en": "割らせて = make or let someone break",
+            "ms": "割らせて = menyuruh atau membiarkan orang memecahkan"
+          },
+          "why": {
+            "en": "This says you made someone else break it.",
+            "ms": "Ini bermaksud anda menyuruh orang lain memecahkannya."
+          }
+        }
+      ],
+      "rule": {
+        "en": "The \"it happens\" verb leaves out who did it, so it sounds soft. When it was your doing, say so with the \"do it\" verb.",
+        "ms": "Kata kerja \"berlaku\" tidak menyebut pelakunya, jadi ia lembut. Jika anda yang melakukannya, katakan dengan kata kerja \"membuat\"."
+      }
+    },
+    {
+      "id": "ja-pai-16",
+      "type": "build",
+      "band": 2,
+      "topic": "blame",
+      "context": "Telling a friend you lost your keys",
+      "target": "昨日 会社の かぎを なくして しまいました。",
+      "distractors": [
+        "なくなって"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "なくす (を) = I lost it. なくなる (が) = it went missing. Say なくす when it was you.",
+        "ms": "なくす (を) = saya hilangkan. なくなる (が) = ia hilang. Guna なくす jika anda yang menghilangkannya."
+      }
+    },
+    {
+      "id": "ja-pai-17",
+      "type": "choose",
+      "band": 3,
+      "topic": "pairs",
+      "context": "Explaining a machine to a new worker",
+      "prompt": "このボタンを押すと、ベルトが___。",
+      "options": [
+        {
+          "text": "動きます",
+          "meaning": {
+            "en": "動きます = (it) moves",
+            "ms": "動きます = bergerak"
+          },
+          "why": {
+            "en": "と + what happens as a result: ベルトが動く.",
+            "ms": "と + apa yang berlaku: ベルトが動く."
+          }
+        },
+        {
+          "text": "動かします",
+          "meaning": {
+            "en": "動かします = move (something)",
+            "ms": "動かします = menggerakkan (sesuatu)"
+          },
+          "why": {
+            "en": "The belt is not moving something else.",
+            "ms": "Tali sawat itu tidak menggerakkan benda lain."
+          }
+        },
+        {
+          "text": "動いてください",
+          "meaning": {
+            "en": "動いてください = please move",
+            "ms": "動いてください = sila bergerak"
+          },
+          "why": {
+            "en": "After と comes a fact, not a request.",
+            "ms": "Selepas と ialah fakta, bukan permintaan."
+          }
+        }
+      ],
+      "rule": {
+        "en": "A と B: when A is done, B happens by itself. B often takes an \"it happens\" verb: 押すと動く, 回すと開く.",
+        "ms": "A と B: apabila A dibuat, B berlaku sendiri. B sering guna kata kerja \"berlaku\": 押すと動く, 回すと開く."
+      }
+    },
+    {
+      "id": "ja-pai-18",
+      "type": "choose",
+      "band": 3,
+      "topic": "pairs",
+      "context": "Asking for the volume to be changed",
+      "prompt": "後ろの席まで聞こえないので、マイクの音をもう少し___いただけますか。",
+      "options": [
+        {
+          "text": "上げて",
+          "meaning": {
+            "en": "上げて = raise (something)",
+            "ms": "上げて = naikkan (sesuatu)"
+          },
+          "why": {
+            "en": "音を上げる: you ask someone to raise it.",
+            "ms": "音を上げる: anda minta seseorang menaikkannya."
+          }
+        },
+        {
+          "text": "上がって",
+          "meaning": {
+            "en": "上がって = go up",
+            "ms": "上がって = naik"
+          },
+          "why": {
+            "en": "上がっていただけますか asks a person to come up.",
+            "ms": "上がっていただけますか meminta orang itu naik."
+          }
+        },
+        {
+          "text": "上がらせて",
+          "meaning": {
+            "en": "上がらせて = let (me) go up",
+            "ms": "上がらせて = benarkan (saya) naik"
+          },
+          "why": {
+            "en": "This asks permission for yourself to go up.",
+            "ms": "Ini meminta izin untuk anda sendiri naik."
+          }
+        }
+      ],
+      "rule": {
+        "en": "を + the \"do it\" verb (ドアを開ける). が + the \"it happens\" verb (ドアが開く). Malay often uses one word, buka, for both.",
+        "ms": "を + kata kerja \"membuat\" (ドアを開ける). が + kata kerja \"berlaku\" (ドアが開く). Bahasa Melayu sering guna satu kata, buka, untuk kedua-duanya."
+      }
+    },
+    {
+      "id": "ja-pai-19",
+      "type": "choose",
+      "band": 3,
+      "topic": "pairs",
+      "context": "Problems with the shared printer",
+      "prompt": "紙が___しまったので、だれか取っていただけませんか。",
+      "options": [
+        {
+          "text": "詰まって",
+          "meaning": {
+            "en": "詰まって = (it) gets stuck",
+            "ms": "詰まって = tersekat"
+          },
+          "why": {
+            "en": "Paper jam: 紙が詰まる.",
+            "ms": "Kertas tersekat: 紙が詰まる."
+          }
+        },
+        {
+          "text": "詰めて",
+          "meaning": {
+            "en": "詰めて = pack or stuff (something)",
+            "ms": "詰めて = memadatkan (sesuatu)"
+          },
+          "why": {
+            "en": "詰める is filling a box, with を.",
+            "ms": "詰める ialah mengisi kotak, dengan を."
+          }
+        },
+        {
+          "text": "詰まれて",
+          "meaning": {
+            "en": "詰まれて = not a form of 詰まる",
+            "ms": "詰まれて = bukan bentuk bagi 詰まる"
+          },
+          "why": {
+            "en": "詰まる is group 1: 詰まって.",
+            "ms": "詰まる ialah kumpulan 1: 詰まって."
+          }
+        }
+      ],
+      "rule": {
+        "en": "を + the \"do it\" verb (ドアを開ける). が + the \"it happens\" verb (ドアが開く). Malay often uses one word, buka, for both.",
+        "ms": "を + kata kerja \"membuat\" (ドアを開ける). が + kata kerja \"berlaku\" (ドアが開く). Bahasa Melayu sering guna satu kata, buka, untuk kedua-duanya."
+      }
+    },
+    {
+      "id": "ja-pai-20",
+      "type": "fix",
+      "band": 3,
+      "topic": "pairs",
+      "context": "Talking about a delay on the train line",
+      "sentence": "事故で 電車が [遅らせて] います。",
+      "options": [
+        {
+          "text": "遅れて",
+          "meaning": {
+            "en": "遅れて = is running late",
+            "ms": "遅れて = sedang lewat"
+          },
+          "why": {
+            "en": "The train is late: 電車が遅れる.",
+            "ms": "Kereta api lewat: 電車が遅れる."
+          }
+        },
+        {
+          "text": "遅くて",
+          "meaning": {
+            "en": "遅くて = slow and ...; an adjective",
+            "ms": "遅くて = lambat dan ...; kata adjektif"
+          },
+          "why": {
+            "en": "います needs a verb before it.",
+            "ms": "います memerlukan kata kerja sebelumnya."
+          }
+        },
+        {
+          "text": "遅れられて",
+          "meaning": {
+            "en": "遅れられて = not a natural form",
+            "ms": "遅れられて = bentuk yang tidak semula jadi"
+          },
+          "why": {
+            "en": "遅れる takes no passive here.",
+            "ms": "遅れる tidak menggunakan pasif di sini."
+          }
+        }
+      ],
+      "corrected": "事故で 電車が 遅れて います。",
+      "rule": {
+        "en": "遅れる (が) = be late. 遅らせる (を) = put off on purpose: 会議を遅らせる.",
+        "ms": "遅れる (が) = lewat. 遅らせる (を) = sengaja melewatkan: 会議を遅らせる."
+      }
+    },
+    {
+      "id": "ja-pai-21",
+      "type": "build",
+      "band": 3,
+      "topic": "pairs",
+      "context": "Telling guests how the gate works",
+      "target": "カードを 当てると、 ゲートが 自動で 開きます。",
+      "distractors": [
+        "開けます"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "A と B: B happens as a result, so ゲートが開く (あく). Malay \"terbuka\", not \"buka\".",
+        "ms": "A と B: B berlaku sebagai akibat, jadi ゲートが開く (あく). \"Terbuka\", bukan \"buka\"."
+      }
+    },
+    {
+      "id": "ja-pai-22",
+      "type": "choose",
+      "band": 3,
+      "topic": "state",
+      "context": "Preparing a room for guests",
+      "prompt": "会議室にはもうプロジェクターが___から、すぐ始められます。",
+      "options": [
+        {
+          "text": "置いてあります",
+          "meaning": {
+            "en": "置いてあります = has been put there, ready",
+            "ms": "置いてあります = sudah diletakkan, sedia"
+          },
+          "why": {
+            "en": "Someone put it there for the meeting: てある.",
+            "ms": "Seseorang meletakkannya untuk mesyuarat: てある."
+          }
+        },
+        {
+          "text": "置いています",
+          "meaning": {
+            "en": "置いています = is putting (something)",
+            "ms": "置いています = sedang meletakkan (sesuatu)"
+          },
+          "why": {
+            "en": "With が, the projector would be putting something down.",
+            "ms": "Dengan が, projektor pula yang meletakkan sesuatu."
+          }
+        },
+        {
+          "text": "置かれます",
+          "meaning": {
+            "en": "置かれます = will be placed",
+            "ms": "置かれます = akan diletakkan"
+          },
+          "why": {
+            "en": "It is already there, so a future form does not fit.",
+            "ms": "Ia sudah ada di situ, jadi bentuk masa depan tidak sesuai."
+          }
+        }
+      ],
+      "rule": {
+        "en": "\"It happens\" verb + ている = the state you see (電気がついている). \"Do it\" verb + てある = someone did it for a reason (電気がつけてある).",
+        "ms": "Kata kerja \"berlaku\" + ている = keadaan yang dilihat (電気がついている). Kata kerja \"membuat\" + てある = seseorang sengaja membuatnya (電気がつけてある)."
+      }
+    },
+    {
+      "id": "ja-pai-23",
+      "type": "choose",
+      "band": 3,
+      "topic": "state",
+      "context": "Answering a question about the address list",
+      "prompt": "A：お客様の住所は分かりますか。\nB：はい、この表に___。",
+      "options": [
+        {
+          "text": "書いてあります",
+          "meaning": {
+            "en": "書いてあります = is written there",
+            "ms": "書いてあります = tertulis di situ"
+          },
+          "why": {
+            "en": "書く has no \"it happens\" partner, so the state is 書いてある.",
+            "ms": "書く tiada pasangan \"berlaku\", jadi keadaannya 書いてある."
+          }
+        },
+        {
+          "text": "書いています",
+          "meaning": {
+            "en": "書いています = is writing",
+            "ms": "書いています = sedang menulis"
+          },
+          "why": {
+            "en": "This says someone is writing now.",
+            "ms": "Ini bermaksud seseorang sedang menulis sekarang."
+          }
+        },
+        {
+          "text": "書けています",
+          "meaning": {
+            "en": "書けています = is well written, or done",
+            "ms": "書けています = siap atau elok ditulis"
+          },
+          "why": {
+            "en": "書けている judges the writing. It does not say where the address is.",
+            "ms": "書けている menilai tulisan. Ia tidak menyatakan di mana alamat itu."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Malay ter- (tertulis, tertera) is often てある in Japanese: 書いてある, はってある, 並べてある.",
+        "ms": "Awalan ter- (tertulis, tertera) sering menjadi てある: 書いてある, はってある, 並べてある."
+      }
+    },
+    {
+      "id": "ja-pai-24",
+      "type": "choose",
+      "band": 3,
+      "topic": "state",
+      "context": "The boss asks about the window",
+      "prompt": "A：どうして窓が開けてあるんですか。\nB：すみません、空気を入れ替えるために___。",
+      "options": [
+        {
+          "text": "開けておきました",
+          "meaning": {
+            "en": "開けておきました = opened it (for a purpose) and left it so",
+            "ms": "開けておきました = dibuka (untuk tujuan) dan dibiarkan"
+          },
+          "why": {
+            "en": "ておく is what you did. てある is the state it left.",
+            "ms": "ておく ialah perbuatan anda. てある ialah keadaan selepasnya."
+          }
+        },
+        {
+          "text": "開いておきました",
+          "meaning": {
+            "en": "開いておきました = 開く (あく) does not take ておく",
+            "ms": "開いておきました = 開く (あく) tidak menerima ておく"
+          },
+          "why": {
+            "en": "A window cannot do something on purpose.",
+            "ms": "Tingkap tidak boleh melakukan sesuatu dengan sengaja."
+          }
+        },
+        {
+          "text": "開いてしまいました",
+          "meaning": {
+            "en": "開いてしまいました = came open, sadly",
+            "ms": "開いてしまいました = terbuka, malangnya"
+          },
+          "why": {
+            "en": "You had a purpose, so it was no accident.",
+            "ms": "Anda ada tujuan, jadi ia bukan kebetulan."
+          }
+        }
+      ],
+      "rule": {
+        "en": "ておく = do it now for later. The result is てある: 開けておいた → 開けてある.",
+        "ms": "ておく = buat sekarang untuk kemudian. Hasilnya てある: 開けておいた → 開けてある."
+      }
+    },
+    {
+      "id": "ja-pai-25",
+      "type": "fix",
+      "band": 3,
+      "topic": "state",
+      "context": "Checking the shop before opening",
+      "sentence": "看板の 電気が [つけて います] か。 まだ 暗いですね。",
+      "options": [
+        {
+          "text": "ついて います",
+          "meaning": {
+            "en": "ついています = is on",
+            "ms": "ついています = menyala"
+          },
+          "why": {
+            "en": "電気が + ついている.",
+            "ms": "電気が + ついている."
+          }
+        },
+        {
+          "text": "つきて います",
+          "meaning": {
+            "en": "つきています = not a form of つく",
+            "ms": "つきています = bukan bentuk bagi つく"
+          },
+          "why": {
+            "en": "つく is group 1: ついて.",
+            "ms": "つく ialah kumpulan 1: ついて."
+          }
+        },
+        {
+          "text": "つけられます",
+          "meaning": {
+            "en": "つけられます = can be turned on",
+            "ms": "つけられます = boleh dinyalakan"
+          },
+          "why": {
+            "en": "You are asking whether it is on, not whether it can be.",
+            "ms": "Anda bertanya sama ada ia menyala, bukan sama ada boleh."
+          }
+        }
+      ],
+      "corrected": "看板の 電気が ついて います か。 まだ 暗いですね。",
+      "rule": {
+        "en": "\"It happens\" verb + ている = the state you see (電気がついている). \"Do it\" verb + てある = someone did it for a reason (電気がつけてある).",
+        "ms": "Kata kerja \"berlaku\" + ている = keadaan yang dilihat (電気がついている). Kata kerja \"membuat\" + てある = seseorang sengaja membuatnya (電気がつけてある)."
+      }
+    },
+    {
+      "id": "ja-pai-26",
+      "type": "build",
+      "band": 3,
+      "topic": "state",
+      "context": "Leaving a note for the next shift",
+      "target": "部品は 棚に 並べて あるので、 数だけ 確認して ください。",
+      "distractors": [
+        "並んで"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "並べてある: someone lined them up. 並んでいる: they are in a line. てある takes the \"do it\" verb.",
+        "ms": "並べてある: seseorang menyusunnya. 並んでいる: ia tersusun. てある menerima kata kerja \"membuat\"."
+      }
+    },
+    {
+      "id": "ja-pai-27",
+      "type": "choose",
+      "band": 3,
+      "topic": "work",
+      "context": "Reporting on progress at a weekly meeting",
+      "prompt": "工事が予定どおり___おります。",
+      "options": [
+        {
+          "text": "進んで",
+          "meaning": {
+            "en": "進んで = go forward, make progress",
+            "ms": "進んで = maju, berjalan"
+          },
+          "why": {
+            "en": "The work progresses: 工事が進む.",
+            "ms": "Kerja berjalan: 工事が進む."
+          }
+        },
+        {
+          "text": "進めて",
+          "meaning": {
+            "en": "進めて = push (something) forward",
+            "ms": "進めて = menggerakkan (sesuatu) ke hadapan"
+          },
+          "why": {
+            "en": "With を it is fine: 工事を進めております, what your team does. With が the work itself moves.",
+            "ms": "Dengan を ia betul: 工事を進めております, perbuatan pasukan anda. Dengan が, kerja itu sendiri berjalan."
+          }
+        },
+        {
+          "text": "進まれて",
+          "meaning": {
+            "en": "進まれて = respectful or passive; for a person",
+            "ms": "進まれて = hormat atau pasif; untuk orang"
+          },
+          "why": {
+            "en": "Building work needs no respect form.",
+            "ms": "Kerja pembinaan tidak memerlukan bentuk hormat."
+          }
+        }
+      ],
+      "rule": {
+        "en": "At work, use the \"it happens\" verb for results (日程が決まりました) and the \"do it\" verb for what you do (日程を決めます).",
+        "ms": "Di tempat kerja, guna kata kerja \"berlaku\" untuk hasil (日程が決まりました) dan kata kerja \"membuat\" untuk tindakan (日程を決めます)."
+      }
+    },
+    {
+      "id": "ja-pai-28",
+      "type": "choose",
+      "band": 3,
+      "topic": "work",
+      "context": "Explaining a change in the schedule",
+      "prompt": "台風のため、出荷の予定が___。",
+      "options": [
+        {
+          "text": "変わりました",
+          "meaning": {
+            "en": "変わりました = (it) changed",
+            "ms": "変わりました = berubah"
+          },
+          "why": {
+            "en": "The typhoon did it, not you: 予定が変わる.",
+            "ms": "Taufan penyebabnya, bukan anda: 予定が変わる."
+          }
+        },
+        {
+          "text": "変えました",
+          "meaning": {
+            "en": "変えました = changed (something)",
+            "ms": "変えました = mengubah (sesuatu)"
+          },
+          "why": {
+            "en": "変える needs を and a person who decides.",
+            "ms": "変える perlukan を dan orang yang membuat keputusan."
+          }
+        },
+        {
+          "text": "代わりました",
+          "meaning": {
+            "en": "代わりました = took someone's place; same sound",
+            "ms": "代わりました = menggantikan seseorang; bunyi sama"
+          },
+          "why": {
+            "en": "代わる is for people, as in お電話代わりました.",
+            "ms": "代わる untuk orang, seperti お電話代わりました."
+          }
+        }
+      ],
+      "rule": {
+        "en": "At work, use the \"it happens\" verb for results (日程が決まりました) and the \"do it\" verb for what you do (日程を決めます).",
+        "ms": "Di tempat kerja, guna kata kerja \"berlaku\" untuk hasil (日程が決まりました) dan kata kerja \"membuat\" untuk tindakan (日程を決めます)."
+      }
+    },
+    {
+      "id": "ja-pai-29",
+      "type": "choose",
+      "band": 3,
+      "topic": "work",
+      "context": "A colleague asks about the sample",
+      "prompt": "サンプルがまだ___んですが、いつごろになりますか。",
+      "options": [
+        {
+          "text": "届いていない",
+          "meaning": {
+            "en": "届いていない = has not arrived yet",
+            "ms": "届いていない = belum sampai"
+          },
+          "why": {
+            "en": "届く with が, and まだ + ていない = \"belum\".",
+            "ms": "届く dengan が, dan まだ + ていない = \"belum\"."
+          }
+        },
+        {
+          "text": "届けていない",
+          "meaning": {
+            "en": "届けていない = have not delivered (it)",
+            "ms": "届けていない = belum menghantarnya"
+          },
+          "why": {
+            "en": "届ける is what the sender does, with を.",
+            "ms": "届ける ialah perbuatan penghantar, dengan を."
+          }
+        },
+        {
+          "text": "届かない",
+          "meaning": {
+            "en": "届かない = does not reach, never arrives",
+            "ms": "届かない = tidak sampai"
+          },
+          "why": {
+            "en": "まだ needs ていない, because it may still come.",
+            "ms": "まだ memerlukan ていない, kerana ia masih mungkin sampai."
+          }
+        }
+      ],
+      "rule": {
+        "en": "At work, use the \"it happens\" verb for results (日程が決まりました) and the \"do it\" verb for what you do (日程を決めます).",
+        "ms": "Di tempat kerja, guna kata kerja \"berlaku\" untuk hasil (日程が決まりました) dan kata kerja \"membuat\" untuk tindakan (日程を決めます)."
+      }
+    },
+    {
+      "id": "ja-pai-30",
+      "type": "fix",
+      "band": 3,
+      "topic": "work",
+      "context": "Reporting a decision to the team",
+      "sentence": "来年の 予算が 部長会議で [決めました]。 四月から 変わります。",
+      "options": [
+        {
+          "text": "決まりました",
+          "meaning": {
+            "en": "決まりました = was decided",
+            "ms": "決まりました = telah diputuskan"
+          },
+          "why": {
+            "en": "You only report the result, so 決まる.",
+            "ms": "Anda hanya melaporkan hasilnya, jadi 決まる."
+          }
+        },
+        {
+          "text": "決まれました",
+          "meaning": {
+            "en": "決まれました = not a form of 決まる",
+            "ms": "決まれました = bukan bentuk bagi 決まる"
+          },
+          "why": {
+            "en": "決まる already means \"be decided\" and has no passive.",
+            "ms": "決まる sudah bermaksud \"diputuskan\" dan tiada pasif."
+          }
+        },
+        {
+          "text": "決めてありました",
+          "meaning": {
+            "en": "決めてありました = had been decided beforehand",
+            "ms": "決めてありました = sudah diputuskan terlebih dahulu"
+          },
+          "why": {
+            "en": "This says it was fixed before the meeting.",
+            "ms": "Ini bermaksud ia ditetapkan sebelum mesyuarat."
+          }
+        }
+      ],
+      "corrected": "来年の 予算が 部長会議で 決まりました。 四月から 変わります。",
+      "rule": {
+        "en": "At work, use the \"it happens\" verb for results (日程が決まりました) and the \"do it\" verb for what you do (日程を決めます).",
+        "ms": "Di tempat kerja, guna kata kerja \"berlaku\" untuk hasil (日程が決まりました) dan kata kerja \"membuat\" untuk tindakan (日程を決めます)."
+      }
+    },
+    {
+      "id": "ja-pai-31",
+      "type": "choose",
+      "band": 3,
+      "topic": "blame",
+      "context": "Telling a colleague about a file",
+      "prompt": "すみません、間違えてファイルを___しまいました。バックアップはありますか。",
+      "options": [
+        {
+          "text": "消して",
+          "meaning": {
+            "en": "消して = delete (something)",
+            "ms": "消して = memadamkan (sesuatu)"
+          },
+          "why": {
+            "en": "You did it, and を shows it: ファイルを消す.",
+            "ms": "Anda yang melakukannya, dan を menunjukkannya: ファイルを消す."
+          }
+        },
+        {
+          "text": "消えて",
+          "meaning": {
+            "en": "消えて = disappear",
+            "ms": "消えて = hilang"
+          },
+          "why": {
+            "en": "間違えて says it was your mistake, so the file did not vanish by itself.",
+            "ms": "間違えて menunjukkan kesilapan anda, jadi fail itu tidak hilang sendiri."
+          }
+        },
+        {
+          "text": "消させて",
+          "meaning": {
+            "en": "消させて = make or let someone delete",
+            "ms": "消させて = menyuruh atau membiarkan orang memadam"
+          },
+          "why": {
+            "en": "That blames another person.",
+            "ms": "Itu menyalahkan orang lain."
+          }
+        }
+      ],
+      "rule": {
+        "en": "The \"it happens\" verb leaves out who did it, so it sounds soft. When it was your doing, say so with the \"do it\" verb.",
+        "ms": "Kata kerja \"berlaku\" tidak menyebut pelakunya, jadi ia lembut. Jika anda yang melakukannya, katakan dengan kata kerja \"membuat\"."
+      }
+    },
+    {
+      "id": "ja-pai-32",
+      "type": "choose",
+      "band": 3,
+      "topic": "blame",
+      "context": "Serving tea to a guest politely",
+      "prompt": "お茶が___。どうぞ。",
+      "options": [
+        {
+          "text": "入りました",
+          "meaning": {
+            "en": "入りました = is ready (tea, coffee)",
+            "ms": "入りました = sudah siap (teh, kopi)"
+          },
+          "why": {
+            "en": "Polite and modest: it leaves out that you made it.",
+            "ms": "Sopan dan rendah diri: ia tidak menyebut bahawa anda yang membuatnya."
+          }
+        },
+        {
+          "text": "入れました",
+          "meaning": {
+            "en": "入れました = made (tea); needs を",
+            "ms": "入れました = membancuh (teh); perlukan を"
+          },
+          "why": {
+            "en": "お茶を入れました is correct with を, but it draws attention to you.",
+            "ms": "お茶を入れました betul dengan を, tetapi ia menonjolkan anda."
+          }
+        },
+        {
+          "text": "作りました",
+          "meaning": {
+            "en": "作りました = made, produced (something)",
+            "ms": "作りました = membuat, menghasilkan (sesuatu)"
+          },
+          "why": {
+            "en": "お茶を作る means growing or producing tea.",
+            "ms": "お茶を作る bermaksud menanam atau menghasilkan teh."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Japanese often hides the doer to be polite: お茶が入りました, 準備ができました.",
+        "ms": "Bahasa Jepun sering menyembunyikan pelaku untuk bersopan: お茶が入りました, 準備ができました."
+      }
+    },
+    {
+      "id": "ja-pai-33",
+      "type": "build",
+      "band": 3,
+      "topic": "blame",
+      "context": "Explaining that dinner is ready",
+      "target": "夕食の 準備が できましたので、 こちらへ どうぞ。",
+      "distractors": [
+        "作りました"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "準備ができる (が) = it is ready. It is softer than 準備をしました, which points to your effort.",
+        "ms": "準備ができる (が) = sudah siap. Ia lebih lembut daripada 準備をしました, yang menonjolkan usaha anda."
+      }
+    },
+    {
+      "id": "ja-pai-34",
+      "type": "choose",
+      "band": 4,
+      "topic": "pairs",
+      "context": "Email about a change in the exchange rate",
+      "prompt": "円安の影響で、輸入コストが大幅に___おります。",
+      "options": [
+        {
+          "text": "膨らんで",
+          "meaning": {
+            "en": "膨らんで = has swollen, grown",
+            "ms": "膨らんで = membengkak"
+          },
+          "why": {
+            "en": "コストが膨らむ is a set business phrase.",
+            "ms": "コストが膨らむ ialah frasa perniagaan yang tetap."
+          }
+        },
+        {
+          "text": "膨らませて",
+          "meaning": {
+            "en": "膨らませて = blow up, inflate (something)",
+            "ms": "膨らませて = mengembungkan (sesuatu)"
+          },
+          "why": {
+            "en": "It needs を and a person, as with a balloon.",
+            "ms": "Ia perlukan を dan orang, seperti belon."
+          }
+        },
+        {
+          "text": "膨れさせて",
+          "meaning": {
+            "en": "膨れさせて = an unnatural \"make it swell\"",
+            "ms": "膨れさせて = \"menyebabkan bengkak\" yang janggal"
+          },
+          "why": {
+            "en": "膨れる is for faces and bellies.",
+            "ms": "膨れる untuk muka dan perut."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Common pairs in reports: 膨らむ/膨らませる, 縮まる/縮める, 広がる/広げる.",
+        "ms": "Pasangan biasa dalam laporan: 膨らむ/膨らませる, 縮まる/縮める, 広がる/広げる."
+      }
+    },
+    {
+      "id": "ja-pai-35",
+      "type": "choose",
+      "band": 4,
+      "topic": "pairs",
+      "context": "Presenting the aim of a project",
+      "prompt": "来年度は東南アジアでの販路をさらに___方針です。",
+      "options": [
+        {
+          "text": "広げる",
+          "meaning": {
+            "en": "広げる = widen, expand (something)",
+            "ms": "広げる = meluaskan (sesuatu)"
+          },
+          "why": {
+            "en": "The company does it on purpose: 販路を広げる.",
+            "ms": "Syarikat melakukannya dengan sengaja: 販路を広げる."
+          }
+        },
+        {
+          "text": "広がる",
+          "meaning": {
+            "en": "広がる = spread, widen by itself",
+            "ms": "広がる = meluas sendiri"
+          },
+          "why": {
+            "en": "を and 方針 (a plan) need a verb of doing.",
+            "ms": "を dan 方針 (dasar) memerlukan kata kerja membuat."
+          }
+        },
+        {
+          "text": "広い",
+          "meaning": {
+            "en": "広い = wide; an adjective",
+            "ms": "広い = luas; kata adjektif"
+          },
+          "why": {
+            "en": "を needs a verb.",
+            "ms": "を memerlukan kata kerja."
+          }
+        }
+      ],
+      "rule": {
+        "en": "を + 方針です or 予定です = you will do it, so the \"do it\" verb. Results take が: 販路が広がりました.",
+        "ms": "を + 方針です atau 予定です = anda akan melakukannya, jadi kata kerja \"membuat\". Hasil menerima が: 販路が広がりました."
+      }
+    },
+    {
+      "id": "ja-pai-36",
+      "type": "fix",
+      "band": 4,
+      "topic": "pairs",
+      "context": "Report on a quality problem",
+      "sentence": "検査を 強化した 結果、 不良品の 数が [減らしました]。",
+      "options": [
+        {
+          "text": "減りました",
+          "meaning": {
+            "en": "減りました = decreased",
+            "ms": "減りました = berkurang"
+          },
+          "why": {
+            "en": "The number went down: 数が減る.",
+            "ms": "Bilangan berkurang: 数が減る."
+          }
+        },
+        {
+          "text": "減らされました",
+          "meaning": {
+            "en": "減らされました = was cut by someone",
+            "ms": "減らされました = dikurangkan oleh seseorang"
+          },
+          "why": {
+            "en": "It sounds as if someone cut the count against your wish.",
+            "ms": "Bunyinya seolah-olah seseorang mengurangkannya tanpa kerelaan anda."
+          }
+        },
+        {
+          "text": "減ってありました",
+          "meaning": {
+            "en": "減ってありました = not a form; てある needs a \"do it\" verb",
+            "ms": "減ってありました = tidak wujud; てある perlukan kata kerja \"membuat\""
+          },
+          "why": {
+            "en": "減る happens by itself, so てある cannot follow.",
+            "ms": "減る berlaku sendiri, jadi てある tidak boleh mengikutinya."
+          }
+        }
+      ],
+      "corrected": "検査を 強化した 結果、 不良品の 数が 減りました。",
+      "rule": {
+        "en": "結果 is followed by what happened: 数が減りました, 売り上げが伸びました.",
+        "ms": "結果 diikuti dengan apa yang berlaku: 数が減りました, 売り上げが伸びました."
+      }
+    },
+    {
+      "id": "ja-pai-37",
+      "type": "choose",
+      "band": 4,
+      "topic": "state",
+      "context": "Written notice at reception",
+      "prompt": "入館の手順が、受付横のパネルに___おります。",
+      "options": [
+        {
+          "text": "掲示されて",
+          "meaning": {
+            "en": "掲示されて = is posted; formal passive state",
+            "ms": "掲示されて = dipaparkan; keadaan pasif yang formal"
+          },
+          "why": {
+            "en": "In formal notices, されている or されております describes a state.",
+            "ms": "Dalam notis formal, されている atau されております menerangkan keadaan."
+          }
+        },
+        {
+          "text": "掲示して",
+          "meaning": {
+            "en": "掲示して = post (something); needs を",
+            "ms": "掲示して = memaparkan (sesuatu); perlukan を"
+          },
+          "why": {
+            "en": "With 手順が it says the steps are posting something.",
+            "ms": "Dengan 手順が, ia bermaksud langkah itu yang memaparkan sesuatu."
+          }
+        },
+        {
+          "text": "掲示させて",
+          "meaning": {
+            "en": "掲示させて = make or let someone post",
+            "ms": "掲示させて = menyuruh atau membiarkan orang memaparkan"
+          },
+          "why": {
+            "en": "Nobody is being made to do it.",
+            "ms": "Tiada siapa disuruh melakukannya."
+          }
+        }
+      ],
+      "rule": {
+        "en": "In formal writing, てある often becomes されている: 書いてある → 記載されています.",
+        "ms": "Dalam tulisan formal, てある sering menjadi されている: 書いてある → 記載されています."
+      }
+    },
+    {
+      "id": "ja-pai-38",
+      "type": "choose",
+      "band": 4,
+      "topic": "state",
+      "context": "Checking before an audit",
+      "prompt": "監査に備えて、関係書類がすべて一つのフォルダーに___。",
+      "options": [
+        {
+          "text": "まとめてあります",
+          "meaning": {
+            "en": "まとめてあります = have been put together, ready",
+            "ms": "まとめてあります = sudah dikumpulkan, sedia"
+          },
+          "why": {
+            "en": "Done on purpose for the audit: まとめる + てある.",
+            "ms": "Sengaja dibuat untuk audit: まとめる + てある."
+          }
+        },
+        {
+          "text": "まとまってあります",
+          "meaning": {
+            "en": "まとまってあります = not a form; まとまる happens by itself",
+            "ms": "まとまってあります = tidak wujud; まとまる berlaku sendiri"
+          },
+          "why": {
+            "en": "てある needs the \"do it\" verb まとめる.",
+            "ms": "てある memerlukan kata kerja \"membuat\" まとめる."
+          }
+        },
+        {
+          "text": "まとめています",
+          "meaning": {
+            "en": "まとめています = are putting together now",
+            "ms": "まとめています = sedang mengumpulkan"
+          },
+          "why": {
+            "en": "With が, the papers would be the ones doing the collecting.",
+            "ms": "Dengan が, dokumen itu pula yang mengumpulkan sesuatu."
+          }
+        }
+      ],
+      "rule": {
+        "en": "\"It happens\" verb + ている = the state you see (電気がついている). \"Do it\" verb + てある = someone did it for a reason (電気がつけてある).",
+        "ms": "Kata kerja \"berlaku\" + ている = keadaan yang dilihat (電気がついている). Kata kerja \"membuat\" + てある = seseorang sengaja membuatnya (電気がつけてある)."
+      }
+    },
+    {
+      "id": "ja-pai-39",
+      "type": "build",
+      "band": 4,
+      "topic": "state",
+      "context": "Reassuring a client about their data",
+      "target": "お客様の データは、 国内の サーバーに 保管されて おります。",
+      "distractors": [
+        "保管して"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "For things that are kept or shown, business Japanese uses されております: 保管されて, 公開されて.",
+        "ms": "Untuk benda yang disimpan atau dipaparkan, bahasa Jepun perniagaan guna されております: 保管されて, 公開されて."
+      }
+    },
+    {
+      "id": "ja-pai-40",
+      "type": "choose",
+      "band": 4,
+      "topic": "work",
+      "context": "Announcing an agreement",
+      "prompt": "長年の協議の末、両社の間で合意が___しました。",
+      "options": [
+        {
+          "text": "成立",
+          "meaning": {
+            "en": "成立 = come into being; an agreement is reached",
+            "ms": "成立 = tercapai; persetujuan terbentuk"
+          },
+          "why": {
+            "en": "合意が成立する is the set phrase. It takes が.",
+            "ms": "合意が成立する ialah frasa tetap. Ia menerima が."
+          }
+        },
+        {
+          "text": "確認",
+          "meaning": {
+            "en": "確認 = confirm (something)",
+            "ms": "確認 = mengesahkan (sesuatu)"
+          },
+          "why": {
+            "en": "確認する needs を and a person who checks.",
+            "ms": "確認する perlukan を dan orang yang menyemak."
+          }
+        },
+        {
+          "text": "締結",
+          "meaning": {
+            "en": "締結 = conclude or sign (a contract); needs を",
+            "ms": "締結 = memeterai (kontrak); perlukan を"
+          },
+          "why": {
+            "en": "契約を締結する is what the two sides do.",
+            "ms": "契約を締結する ialah perbuatan kedua-dua pihak."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Kanji verbs also split: が成立する, が発生する, が完了する against を締結する, を実施する.",
+        "ms": "Kata kerja kanji juga berbeza: が成立する, が発生する, が完了する berbanding を締結する, を実施する."
+      }
+    },
+    {
+      "id": "ja-pai-41",
+      "type": "choose",
+      "band": 4,
+      "topic": "work",
+      "context": "Reporting a system fault",
+      "prompt": "本日午前九時ごろ、社内システムに障害が___いたしました。",
+      "options": [
+        {
+          "text": "発生",
+          "meaning": {
+            "en": "発生 = occur, break out",
+            "ms": "発生 = berlaku"
+          },
+          "why": {
+            "en": "Trouble occurs by itself: 障害が発生する.",
+            "ms": "Gangguan berlaku sendiri: 障害が発生する."
+          }
+        },
+        {
+          "text": "実施",
+          "meaning": {
+            "en": "実施 = carry out (a plan); needs を",
+            "ms": "実施 = melaksanakan (rancangan); perlukan を"
+          },
+          "why": {
+            "en": "Nobody carries out a fault.",
+            "ms": "Tiada siapa melaksanakan gangguan."
+          }
+        },
+        {
+          "text": "起こし",
+          "meaning": {
+            "en": "起こし = cause (something); needs を",
+            "ms": "起こし = menyebabkan (sesuatu); perlukan を"
+          },
+          "why": {
+            "en": "With が use 起こる: 障害が起こりました.",
+            "ms": "Dengan が guna 起こる: 障害が起こりました."
+          }
+        }
+      ],
+      "rule": {
+        "en": "が発生する = occur. を起こす = cause. A report says が発生しました first, then the cause.",
+        "ms": "が発生する = berlaku. を起こす = menyebabkan. Laporan menyebut が発生しました dahulu, kemudian puncanya."
+      }
+    },
+    {
+      "id": "ja-pai-42",
+      "type": "fix",
+      "band": 4,
+      "topic": "work",
+      "context": "Reporting to head office on a tender",
+      "sentence": "先週の 入札の 結果、 弊社の 案が [採用しました]。",
+      "options": [
+        {
+          "text": "採用されました",
+          "meaning": {
+            "en": "採用されました = was chosen",
+            "ms": "採用されました = telah dipilih"
+          },
+          "why": {
+            "en": "Someone else chose your plan, so it is passive.",
+            "ms": "Pihak lain memilih cadangan anda, jadi pasif."
+          }
+        },
+        {
+          "text": "採用になられました",
+          "meaning": {
+            "en": "採用になられました = respectful; for a person",
+            "ms": "採用になられました = hormat; untuk orang"
+          },
+          "why": {
+            "en": "A plan needs no respect form.",
+            "ms": "Cadangan tidak memerlukan bentuk hormat."
+          }
+        },
+        {
+          "text": "採用させました",
+          "meaning": {
+            "en": "採用させました = made them choose it",
+            "ms": "採用させました = memaksa mereka memilihnya"
+          },
+          "why": {
+            "en": "This sounds as if you forced the client.",
+            "ms": "Ini kedengaran seperti anda memaksa pelanggan."
+          }
+        }
+      ],
+      "corrected": "先週の 入札の 結果、 弊社の 案が 採用されました。",
+      "rule": {
+        "en": "する verbs with no \"it happens\" partner use the passive: 案が採用されました, 契約が延長されました.",
+        "ms": "Kata kerja する tanpa pasangan \"berlaku\" guna pasif: 案が採用されました, 契約が延長されました."
+      }
+    },
+    {
+      "id": "ja-pai-43",
+      "type": "choose",
+      "band": 4,
+      "topic": "blame",
+      "context": "Formal apology for wrong information",
+      "prompt": "弊社の確認不足により、誤った情報を___しまいました。深くおわび申し上げます。",
+      "options": [
+        {
+          "text": "お伝えして",
+          "meaning": {
+            "en": "お伝えして = told you (humble); you take the blame",
+            "ms": "お伝えして = menyampaikan (merendah diri); anda mengaku salah"
+          },
+          "why": {
+            "en": "An honest apology names your own act: お伝えしてしまいました.",
+            "ms": "Permohonan maaf yang jujur menyebut perbuatan sendiri: お伝えしてしまいました."
+          }
+        },
+        {
+          "text": "伝わって",
+          "meaning": {
+            "en": "伝わって = got passed on, spread",
+            "ms": "伝わって = tersebar"
+          },
+          "why": {
+            "en": "を does not go with 伝わる, and it hides who did it.",
+            "ms": "を tidak digunakan dengan 伝わる, dan ia menyembunyikan pelakunya."
+          }
+        },
+        {
+          "text": "お伝えになって",
+          "meaning": {
+            "en": "お伝えになって = you told (respectful)",
+            "ms": "お伝えになって = tuan/puan menyampaikan (hormat)"
+          },
+          "why": {
+            "en": "This makes the client the one who gave wrong information.",
+            "ms": "Ini menjadikan pelanggan sebagai pemberi maklumat yang salah."
+          }
+        }
+      ],
+      "rule": {
+        "en": "In a serious apology, do not hide behind 伝わりました or なりました. Use the \"do it\" verb + てしまいました.",
+        "ms": "Dalam permohonan maaf yang serius, jangan berlindung di sebalik 伝わりました atau なりました. Guna kata kerja \"membuat\" + てしまいました."
+      }
+    },
+    {
+      "id": "ja-pai-44",
+      "type": "choose",
+      "band": 4,
+      "topic": "blame",
+      "context": "Announcing a store closure softly",
+      "prompt": "誠に勝手ながら、当店は今月末をもちまして閉店することに___。",
+      "options": [
+        {
+          "text": "なりました",
+          "meaning": {
+            "en": "なりました = it has come about that; soft",
+            "ms": "なりました = keputusan telah dibuat; lembut"
+          },
+          "why": {
+            "en": "ことになりました presents the decision without \"we decided\".",
+            "ms": "ことになりました menyampaikan keputusan tanpa \"kami memutuskan\"."
+          }
+        },
+        {
+          "text": "しました",
+          "meaning": {
+            "en": "しました = (we) decided; direct",
+            "ms": "しました = (kami) memutuskan; terus terang"
+          },
+          "why": {
+            "en": "Correct grammar, but it sounds abrupt in a public notice.",
+            "ms": "Tatabahasa betul, tetapi kedengaran mendadak dalam notis awam."
+          }
+        },
+        {
+          "text": "あります",
+          "meaning": {
+            "en": "あります = there is; ことにあります means \"lies in\"",
+            "ms": "あります = ada; ことにあります bermaksud \"terletak pada\""
+          },
+          "why": {
+            "en": "ことにあります is for a reason or an aim, not a decision.",
+            "ms": "ことにあります untuk sebab atau tujuan, bukan keputusan."
+          }
+        }
+      ],
+      "rule": {
+        "en": "ことにしました = I or we decided. ことになりました = it was decided. Notices use the softer one.",
+        "ms": "ことにしました = saya atau kami memutuskan. ことになりました = telah diputuskan. Notis guna yang lebih lembut."
+      }
+    }
+  ]
+}
